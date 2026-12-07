@@ -1,4 +1,5 @@
 # Empirical Approaches to Altruism
+
 **First published Mon Jan 6, 2020; substantive revision Mon Mar 31, 2025**
 
 *Doris, John, Stich, Stephen, Walmsley, Lachlan, Schulz, Armin*
@@ -20,9 +21,9 @@ There are related implications for political philosophy. If the egoists are righ
 It is easy to find philosophers suggesting that altruism is required for morality or that egoism is incompatible with morality—and easier still to find philosophers who claim that other philosophers think this. Here are a few examples culled from a standard reference work that happened to be close at hand:
 
 > Moral behavior is, at the most general level, altruistic behavior, motivated by the desire to promote not only our own welfare but the welfare of others. (Rachels 2000: 81)[^rachels-2000]
-
+>
 > [O]ne central assumption motivating ethical theory in the Analytic tradition is that the function of ethics is to combat the inherent egoism or selfishness of individuals. Indeed, many thinkers define the basic goal of morality as “selflessness” or “altruism”. (W. Schroeder 2000: 396)[^schroeder-2000]
-
+>
 > Philosophers since Socrates worried that humans might be capable of acting only to promote their own self-interest. But if that is all we can do, then it seems morality is impossible. (LaFollette 2000a: 5)[^lafollette-2000a][^note-4]
 
 While the egoism/altruism debate has historically been of great philosophical interest, the issue centrally concerns psychological questions about the nature of human motivation, so it’s no surprise that psychologists have done a great deal of empirical research aimed at determining which view is correct. The psychological literature will be center-stage in section 5, the longest section in this entry, and in section 7. But before considering that literature, it is important to be clear on what the debate is about.
@@ -46,7 +47,7 @@ Other examples include the desire that great works of art be preserved and the d
 Though interpretations of “altruism” that approximate the standard account predominate in the philosophical literature, some philosophers use the term in a very different way. A paper by Thomas Schramme (2017)[^schramme-2017] provides a clear example.
 
 > [A]ltruism need not be reduced to its opposition to egoism. In this chapter, altruism is discussed as a psychological basis for moral conduct more generally, not just in terms of motivations to benefit others. Here altruism stands for the capacity to take the moral point of view and be disposed to act accordingly…. Seen in this way, altruism is a short word for the psychological phenomenon of the internalized pull of morality… (2017: 203–204).
-
+>
 > Altruism is then basically identical with taking the moral point of view, i.e., an individual appreciation of the normative force of morality. (2017: 209).[^note-10]
 
 Schramme is, of course, aware that many authors reject “such a close connection of general moral motivation and altruistic motivation” but he maintains that this account of altruism “can certainly be found in the philosophical debate” (2017: 209). Much the same claim is made by Badhwar (1993: 90)[^badhwar-1993]:
@@ -143,19 +144,11 @@ One of the more popular egoist alternatives to the empathy-altruism hypothesis i
 
 To test this hypothesis—which Batson calls the socially administered empathy-specific punishment hypothesis—against the empathy-altruism hypothesis, Batson and his associates (Fultz et al. 1986)[^fultz-1986] designed an experiment in which they manipulated both the level of empathy that subjects felt for the target and the perceived likelihood that anyone would know whether or not the subject had opted to help a person in need. Others can form a negative evaluation of your decision not to help only if they know the choice you are facing and the decision you have made; if your decision is secret, you need have no fear of social sanctions. Thus the socially administered empathy-specific punishment hypothesis predicts that subjects who exhibit high empathy on a given occasion will be more likely to help when they believe others will know if they fail to do so. On the empathy-altruism hypothesis, by contrast, high empathy subjects are motivated by an ultimate desire to help, and thus their helping levels should be high whether or not others would know if they decided not to help. In the low empathy condition, both hypotheses predict that levels of helping will be low. These predictions are summarized in Tables 1 and 2.
 
-| <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="width:10em"><em>Potential for Negative Social Evaluation</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>High</em></td> <td>Low</td> <td>High</td> </tr> <tr> <td><em>Low</em></td> <td>Low</td> <td>Low</td> </tr> </tbody> </table> |   |
-| --- | --- |
-| ← | **Level of Empathy** |
-| ← | **Level of Helping** |
-|   |   |
+<table> <tbody> <tr> <td rowspan="4"> <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="width:10em"><em>Potential for Negative Social Evaluation</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>High</em></td> <td>Low</td> <td>High</td> </tr> <tr> <td><em>Low</em></td> <td>Low</td> <td>Low</td> </tr> </tbody> </table> </td> <td style="height:2.3ex">&nbsp;</td> </tr> <tr> <td>&larr;</td> <td><strong>Level of Empathy</strong></td> </tr> <tr> <td rowspan="2" style="border-left:1px solid black">&larr;</td> <td rowspan="2"><strong>Level of Helping</strong></td> </tr> <tr> <td>&nbsp;</td> </tr> </tbody> </table>
 
 *Table 1.* Predictions About the Amount of Helping (Low or High) on the Socially Administered Empathy-Specific Punishment Hypothesis.
 
-| <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="width:10em"><em>Potential for Negative Social Evaluation</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>High</em></td> <td>Low</td> <td>High</td> </tr> <tr> <td><em>Low</em></td> <td>Low</td> <td>High</td> </tr> </tbody> </table> |   |
-| --- | --- |
-| ← | **Level of Empathy** |
-| ← | **Level of Helping** |
-|   |   |
+<table> <tbody> <tr> <td rowspan="4"> <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="width:10em"><em>Potential for Negative Social Evaluation</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>High</em></td> <td>Low</td> <td>High</td> </tr> <tr> <td><em>Low</em></td> <td>Low</td> <td>High</td> </tr> </tbody> </table> </td> <td style="height:2.3ex">&nbsp;</td> </tr> <tr> <td>&larr;</td> <td><strong>Level of Empathy</strong></td> </tr> <tr> <td rowspan="2" style="border-left:1px solid black">&larr;</td> <td rowspan="2"><strong>Level of Helping</strong></td> </tr> <tr> <td>&nbsp;</td> </tr> </tbody> </table>
 
 *Table 2.* Predictions About the Amount of Helping (Low or High) on the Empathy-Altruism Hypothesis.
 
@@ -186,11 +179,7 @@ As Batson notes, procedures in the high-potential condition
 
 > were designed to highlight the possibility of negative social evaluation if the participant decided not to volunteer to spend time with Janet.
 
-| <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="width:10em"><em>Potential for Negative Social Evaluation</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>High</em></td> <td>0.67</td> <td>1.71</td> </tr> <tr> <td><em>Low</em></td> <td>1.29</td> <td>2.44</td> </tr> </tbody> </table> |   |
-| --- | --- |
-| ← | **Level of Empathy** |
-| ← | **Level of Helping** |
-|   |   |
+<table> <tbody> <tr> <td rowspan="4"> <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="width:10em"><em>Potential for Negative Social Evaluation</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>High</em></td> <td>0.67</td> <td>1.71</td> </tr> <tr> <td><em>Low</em></td> <td>1.29</td> <td>2.44</td> </tr> </tbody> </table> </td> <td style="height:2.3ex">&nbsp;</td> </tr> <tr> <td>&larr;</td> <td><strong>Level of Empathy</strong></td> </tr> <tr> <td rowspan="2" style="border-left:1px solid black">&larr;</td> <td rowspan="2"><strong>Level of Helping</strong></td> </tr> <tr> <td>&nbsp;</td> </tr> </tbody> </table>
 
 *Table 3.* Amount of Help Offered Janet, given as the mean amount of time participants offered to spend with Janet (Fultz et al. 1986, Study 2)[^fultz-1986]
 
@@ -206,19 +195,11 @@ Another popular egoistic strategy for explaining the link between empathy and he
 
 Altruism and egoism both allow that even in the absence of empathy, an emotionally disturbing situation involving a person in need will produce feelings of personal distress, thus they would both predict that people in a low empathy condition will be more inclined to help when escape is difficult, and less inclined when escape is easy. Batson summarizes these predictions in Tables 4 and 5 (Batson 1991: 111)[^batson-1991].
 
-| <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="vertical-align:middle"><em>Escape</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>Easy</em></td> <td>Low</td> <td>Low</td> </tr> <tr> <td><em>Difficult</em></td> <td>High</td> <td>High/Very High</td> </tr> </tbody> </table> |   |
-| --- | --- |
-| ← | **Level of Empathy** |
-| ← | **Level of Helping** |
-|   |   |
+<table> <tbody> <tr> <td rowspan="4"> <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="vertical-align:middle"><em>Escape</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>Easy</em></td> <td>Low</td> <td>Low</td> </tr> <tr> <td><em>Difficult</em></td> <td>High</td> <td>High/Very High</td> </tr> </tbody> </table> </td> <td style="height:2.3ex">&nbsp;</td> </tr> <tr> <td>&larr;</td> <td><strong>Level of Empathy</strong></td> </tr> <tr> <td rowspan="2" style="border-left:1px solid black">&larr;</td> <td rowspan="2"><strong>Level of Helping</strong></td> </tr> <tr> <td>&nbsp;</td> </tr> </tbody> </table>
 
 *Table 4.* Predictions from the Aversive-Arousal Reduction Hypothesis for the Rate of Helping in an Escape X Empathy Design
 
-| <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="vertical-align:middle"><em>Escape</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>Easy</em></td> <td>Low</td> <td>High</td> </tr> <tr> <td><em>Difficult</em></td> <td>High</td> <td>High</td> </tr> </tbody> </table> |   |
-| --- | --- |
-| ← | **Level of Empathy** |
-| ← | **Level of Helping** |
-|   |   |
+<table> <tbody> <tr> <td rowspan="4"> <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="vertical-align:middle"><em>Escape</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>Easy</em></td> <td>Low</td> <td>High</td> </tr> <tr> <td><em>Difficult</em></td> <td>High</td> <td>High</td> </tr> </tbody> </table> </td> <td style="height:2.3ex">&nbsp;</td> </tr> <tr> <td>&larr;</td> <td><strong>Level of Empathy</strong></td> </tr> <tr> <td rowspan="2" style="border-left:1px solid black">&larr;</td> <td rowspan="2"><strong>Level of Helping</strong></td> </tr> <tr> <td>&nbsp;</td> </tr> </tbody> </table>
 
 *Table 5.* Predictions from the Empathy-Altruism Hypothesis for the Rate of Helping in an Escape X Empathy Design
 
@@ -226,11 +207,7 @@ To test these predictions, Batson and his associates conducted a total of six ex
 
 The results, given in Table 6, clearly exhibit the pattern predicted by the empathy-altruism hypothesis, not the pattern predicted by the aversive-arousal reduction hypothesis.
 
-| <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="vertical-align:middle"><em>Escape</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>Easy</em></td> <td>0.18</td> <td>0.91</td> </tr> <tr> <td><em>Difficult</em></td> <td>0.64</td> <td>0.82</td> </tr> </tbody> </table> |   |
-| --- | --- |
-| ← | **Level of Empathy** |
-| ← | **Level of Helping** |
-|   |   |
+<table> <tbody> <tr> <td rowspan="4"> <table class="avoid-break cellpad-med-dense centered two-hrules vert-bot"> <tbody> <tr> <td rowspan="2" style="vertical-align:middle"><em>Escape</em></td> <td class="center rule-below" colspan="2"><em>Empathy</em></td> </tr> <tr> <td><em>Low</em></td> <td><em>High</em></td> </tr> <tr class="rule-above"> <td><em>Easy</em></td> <td>0.18</td> <td>0.91</td> </tr> <tr> <td><em>Difficult</em></td> <td>0.64</td> <td>0.82</td> </tr> </tbody> </table> </td> <td style="height:2.3ex">&nbsp;</td> </tr> <tr> <td>&larr;</td> <td><strong>Level of Empathy</strong></td> </tr> <tr> <td rowspan="2" style="border-left:1px solid black">&larr;</td> <td rowspan="2"><strong>Level of Helping</strong></td> </tr> <tr> <td>&nbsp;</td> </tr> </tbody> </table>
 
 *Table 6.* Proportion of Subjects Agreeing to Take Shocks for Elaine (Batson, Duncan, et al. 1981, Experiment 1)[^batson-1981]
 
@@ -326,26 +303,22 @@ On a more positive note, it seems that Batson and his associates have shown quit
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism-empirical). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/altruism-empirical/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=altruism-empirical&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/altruism-empirical/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism-empirical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/altruism-empirical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=altruism-empirical&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/altruism-empirical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Moral Psychology Research Group](http://www.moralpsychology.net/)
-- [Papers on Altruism and Psychological Egoism](http://www.philpapers.org/browse/altruism-and-psychological-egoism/), at PhilPapers.org
-- [Papers on Evolution of Altruism](https://philpapers.org/browse/evolution-of-altruism) at PhilPapers.org
-- [Papers on Empathy & Sympathy](https://philpapers.org/browse/empathy-and-sympathy/) at PhilPapers.ord
+* [Moral Psychology Research Group](http://www.moralpsychology.net/)
+* [Papers on Altruism and Psychological Egoism](http://www.philpapers.org/browse/altruism-and-psychological-egoism/), at PhilPapers.org
+* [Papers on Evolution of Altruism](https://philpapers.org/browse/evolution-of-altruism) at PhilPapers.org
+* [Papers on Empathy & Sympathy](https://philpapers.org/browse/empathy-and-sympathy/) at PhilPapers.ord
 
 ## Related Entries
 
-altruism | altruism: biological | Comte, Auguste | culture: and cognitive science | egoism | empathy | experimental moral philosophy | hedonism | personal identity: and ethics | social norms
+[altruism](../a/altruism.md) | [altruism: biological](../a/altruism-biological.md) | [Comte, Auguste](../c/comte.md) | [culture: and cognitive science](../c/culture-cogsci.md) | [egoism](../e/egoism.md) | [empathy](../e/empathy.md) | [experimental moral philosophy](../e/experimental-moral.md) | [hedonism](../h/hedonism.md) | [personal identity: and ethics](../i/identity-ethics.md) | [social norms](../s/social-norms.md)
 
 ### Acknowledgments
 
-This entry expands and updates the “Egoism and Altruism” section in Doris, Stich, Phillips and Walmsley, [“Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition)](https://plato.stanford.edu/archives/win2017/entries/moral-psych-emp/). Some material in this entry is borrowed from Stich, Doris and Roedder (2010).
+This entry expands and updates the “Egoism and Altruism” section in Doris, Stich, Phillips and Walmsley, [“Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition)](../m/moral-psych-emp.md). Some material in this entry is borrowed from Stich, Doris and Roedder (2010).
 
 For helpful suggestions, we are grateful to Mark Alfano, C. Daniel Batson, William J. FitzPatrick, Adam Lerner, Joshua May, Samir Okasha, Gualtiero Piccinini, Alejandro Rosas, Thomas Schramme, Elliott Sober, Kim Sterelny, Valerie Tiberius and David Sloan Wilson. Our thanks to Zhao Wang who helped assemble and check the references.
 

@@ -1,4 +1,5 @@
 # Richard FitzRalph
+
 **First published Mon Jul 8, 2013; substantive revision Thu May 9, 2024**
 
 *Dunne, Michael W.*
@@ -129,11 +130,7 @@ Already in his own lifetime, the *Lectura on the Sentences* was quoted by every 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fitzralph). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fitzralph/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fitzralph&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fitzralph/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fitzralph" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fitzralph/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fitzralph&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fitzralph/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -141,7 +138,7 @@ Already in his own lifetime, the *Lectura on the Sentences* was quoted by every 
 
 ## Related Entries
 
-Chatton, Walter | Crathorn, William | Gregory of Rimini | Henry of Ghent | Holkot [Holcot], Robert | Kilvington, Richard | Ockham [Occam], William | Wodeham, Adam de | Wyclif, John
+[Chatton, Walter](../w/walter-chatton.md) | [Crathorn, William](../c/crathorn.md) | [Gregory of Rimini](../g/gregory-rimini.md) | [Henry of Ghent](../h/henry-ghent.md) | [Holkot \[Holcot\], Robert](../h/holkot.md) | [Kilvington, Richard](../k/kilvington.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Wodeham, Adam de](../w/wodeham.md) | [Wyclif, John](../w/wyclif.md)
 
 [^fitzralph-2024]: R. FitzRalph, *Lectura in Sententias* (selected questions), https://scta.lombardpress.org/text?resourceid=http://scta.info/resource/fitzralphcommentary, accessed March 18, 2024.
 

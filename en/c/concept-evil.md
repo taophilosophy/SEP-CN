@@ -1,4 +1,5 @@
 # The Concept of Evil
+
 **First published Tue Nov 26, 2013; substantive revision Mon Oct 3, 2022**
 
 *Calder, Todd*
@@ -309,11 +310,7 @@ Critics argue that even if Card is correct that it is reasonably foreseeable tha
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-evil). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/concept-evil/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=concept-evil&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/concept-evil/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-evil" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/concept-evil/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=concept-evil&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/concept-evil/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -321,7 +318,7 @@ Critics argue that even if Card is correct that it is reasonably foreseeable tha
 
 ## Related Entries
 
-Augustine of Hippo | evil: problem of | Kant, Immanuel: moral philosophy | Kant, Immanuel: philosophy of religion | moral motivation | moral responsibility | moral skepticism | Nietzsche, Friedrich: moral and political philosophy | Plato: middle period metaphysics and epistemology | Plotinus | reasons for action: internal vs. external | responsibility: collective
+[Augustine of Hippo](../a/augustine.md) | [evil: problem of](../e/evil.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [moral motivation](../m/moral-motivation.md) | [moral responsibility](../m/moral-responsibility.md) | [moral skepticism](../s/skepticism-moral.md) | [Nietzsche, Friedrich: moral and political philosophy](../n/nietzsche-moral-political.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plotinus](../p/plotinus.md) | [reasons for action: internal vs. external](../r/reasons-internal-external.md) | [responsibility: collective](../c/collective-responsibility.md)
 
 [^aharoni-2012]: Aharoni, E., K.A. Kiehl, and W. Sinnott-Armstrong, 2012, “Can Psychopathic Offenders Discern Moral Wrongs? A New Look at the Moral/Conventional Distinction,” *Journal of Abnormal Psychology*, 121 (2): 484–497.
 
@@ -499,7 +496,7 @@ Augustine of Hippo | evil: problem of | Kant, Immanuel: moral philosophy | Kant,
 
 [^pocock-1985]: Pocock, D., 1985, “Unruly Evil,” in *The Anthropology of Evil*, D. Parkin (ed.), Oxford: Basil Blackwell Ltd, pp. 42–56.
 
-[^rosati-2008]: Rosati, C. S., 2008, “Moral Motivation”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/moral-motivation/](https://plato.stanford.edu/archives/fall2008/entries/moral-motivation/)>.
+[^rosati-2008]: Rosati, C. S., 2008, “Moral Motivation”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/moral-motivation/](../m/moral-motivation.md)>.
 
 [^russell-2006]: Russell, L., 2006, “Evil-Revivalism Versus Evil-Skepticism,” *Journal of Value Inquiry*, 40: 89–105.
 

@@ -1,4 +1,5 @@
 # Agent-Based Modeling in the Philosophy of Science
+
 **First published Thu Sep 7, 2023**
 
 *Šešelja, Dunja*
@@ -135,9 +136,9 @@ The framework of epistemic landscapes has been applied to a variety of research 
 
 Weisberg and Muldoon’s ABM employs a three-dimensional landscape (see Figure 2), built on a discrete toroidal grid, with two peaks representing the highest points of epistemic significance. To study cognitive diversity, the model examines three research strategies, implemented as three types of agents:
 
-- The “controls” who aim to find a higher point on the landscape than their current location, while ignoring the exploration of other agents.
-- The “followers” who aim to find already explored approaches in their direct neighborhood, which have a higher significance than their current location.
-- The “mavericks” who also aim to find points of higher significance given previously explored points, but rather than following in the footsteps of other scientists, they prioritize the discovery of new, so far unvisited, points.
+* The “controls” who aim to find a higher point on the landscape than their current location, while ignoring the exploration of other agents.
+* The “followers” who aim to find already explored approaches in their direct neighborhood, which have a higher significance than their current location.
+* The “mavericks” who also aim to find points of higher significance given previously explored points, but rather than following in the footsteps of other scientists, they prioritize the discovery of new, so far unvisited, points.
 
 The control strategy represents individual learning that disregards social information, while the follower and the maverick strategies represent different ways of taking the latter into account. The model examines how homogeneous populations of each type of explorers, or heterogeneous populations consisting of diverse groups of explorers, impact the efficiency of the community in discovering the highest points on the landscape, and in covering all points of non-zero significance.
 
@@ -213,7 +214,7 @@ Subsequent applications of the framework in social epistemology and philosophy o
 
 ### 3.4 Evolutionary game-theoretic models of bargaining
 
-Game theory studies situations in which the outcome of one’s action depends not only on one’s choice of an action, but also on actions of others. A “game” in this sense is a model of a strategic interaction between agents (“players”), each of whom has a set of available actions or strategies. Each combination of the players’ strategic responses has a designated outcome or a “payoff”. In contrast to traditional game theory, which focuses on agents’ rational decision-making aimed at maximizing their payoff in one-off interactions, the evolutionary approach focuses on repeated interactions in a population. A game is assumed to be played over and over again by players who are randomly drawn from a large population. While agents start with a certain strategic behavior, they learn and gradually adjust their responses according to specific rules called “dynamics” (for example, by imitating other players or by considering their own past interactions). As a result, successful strategies will diffuse across the community. In this way, evolutionary game-theoretic models can be used to explain how a distribution of strategies across the population changes over time as an outcome of long-term population-level processes. While the standard approach to game theory has primarily focused on combinations of players’ strategies that lead to a “stable” state, such as the Nash equilibrium—a state in which no player can improve their payoff by unilaterally changing their strategy—the evolutionary approach has been used to study how equilibria emerge in a community (see the entries on game theory and on evolutionary game theory).
+Game theory studies situations in which the outcome of one’s action depends not only on one’s choice of an action, but also on actions of others. A “game” in this sense is a model of a strategic interaction between agents (“players”), each of whom has a set of available actions or strategies. Each combination of the players’ strategic responses has a designated outcome or a “payoff”. In contrast to traditional game theory, which focuses on agents’ rational decision-making aimed at maximizing their payoff in one-off interactions, the evolutionary approach focuses on repeated interactions in a population. A game is assumed to be played over and over again by players who are randomly drawn from a large population. While agents start with a certain strategic behavior, they learn and gradually adjust their responses according to specific rules called “dynamics” (for example, by imitating other players or by considering their own past interactions). As a result, successful strategies will diffuse across the community. In this way, evolutionary game-theoretic models can be used to explain how a distribution of strategies across the population changes over time as an outcome of long-term population-level processes. While the standard approach to game theory has primarily focused on combinations of players’ strategies that lead to a “stable” state, such as the Nash equilibrium—a state in which no player can improve their payoff by unilaterally changing their strategy—the evolutionary approach has been used to study how equilibria emerge in a community (see the entries on [game theory](../g/game-theory.md) and on [evolutionary game theory](../g/game-evolutionary.md)).
 
 Evolutionary game theory was originally introduced in biology (Lewontin 1961; Maynard Smith 1982)[^lewontin-1961][^maynard-1982]. It subsequently gained interest of social scientists and philosophers as a tool for studying cultural evolution, that is, for investigations into how beliefs and norms change over time (Axelrod 1984; Skyrms 1996)[^axelrod-1984][^skyrms-1996]. The models can be implemented using a mathematical treatment based on differential equations, or using agent-based modeling. While the former approach employs certain idealizations, such as an infinite population size or perfect mixing of populations, ABMs were introduced to study scenarios in which such assumptions are relaxed (see, e.g., Adami, Schossau, & Hintze 2016)[^adami-2016].
 
@@ -225,11 +226,7 @@ Evolutionary game-theoretic models have been used to study these and related que
 
 The game, originating in the work of John Nash (1950)[^nash-1950], is called the “Nash demand game” (or the “mini-Nash demand game”). Each player in the game makes their demand (Low, Med or High). If the demands do not jointly exceed a given resource, each player gets what they asked for. If they do exceed the available resource, no-one gets anything. In the example above, High can be interpreted as demanding to work less than the other on the organization of the conference, or demanding the first authorship in a joint paper while putting relatively lower effort into it. Similarly, Low corresponds to the willingness to take on a larger portion of the work (relative to the order of authors in case of the joint paper), while Med corresponds to demanding a fair distribution of labor. Table 1 displays the payoffs in such a game. Any combination of demands that gives a joint payoff of 10 is a Nash equilibrium, which means that either player’s strategy is the best response to the other player’s one. While a Nash equilibrium may correspond to a fair distribution of resources (if both players demand Med), it may also correspond to an unfair one (if one player demands Low and the other one High). This raises the question: which equilibrium will the community achieve if agents learn from their previous interactions? In particular, if the individuals are divided into sub-groups (which may be of different sizes), where their membership can be identified by means of markers visible to other agents, they can develop strategies conditional on the group membership of their co-players. Which equilibrium state will such a community evolve to? To study such questions, evolutionary models employ rules or dynamics that determine how players update their strategies and how the distribution of strategies across the community changes over time.[^note-6]
 
-|   | Low | Med | High |
-| --- | --- | --- | --- |
-| Low | L,L | L,5 | L,H |
-| Med | 5,L | 5,5 | 0,0 |
-| High | H,L | 0,0 | 0,0 |
+<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="3"> </colgroup> <thead> <tr class="header"> <th></th> <th>Low</th> <th>Med</th> <th>High</th> </tr> </thead> <tbody> <tr> <th>Low</th> <td>L,L</td> <td>L,5</td> <td>L,H</td> </tr> <tr> <th>Med</th> <td>5,L</td> <td>5,5</td> <td>0,0</td> </tr> <tr> <th>High</th> <td>H,L</td> <td>0,0</td> <td>0,0</td> </tr> </tbody> </table>
 
 *Table 1:* A payoff table in the Nash demand game. The rows show the strategic options of Player1 and the columns the options of Player2. Each cell shows the payoff Player1 gets for the given combination of options, followed by the payoff for Player2. Players can make three demands: Low, Med and High for the total resource of 10. The payoffs are represented as L, M and H, where $\mathrm{M}= 5$, $\mathrm{L} < 5 < \mathrm{H}$, and $\mathrm{L} + \mathrm{H} = 10$. (cf. O’Connor & Bruner 2019; Rubin & O’Connor 2018)[^bruner-2019][^o’connor-2019][^o’connor-2019-2][^o’connor-2018][^rubin-2018]
 
@@ -237,7 +234,7 @@ The modeling framework based on bargaining has been used to study norms in scien
 
 ### 3.5 Summing up
 
-Besides the above frameworks, numerous additional approaches have been used to build simulations in social epistemology and philosophy of science. Some prominent frameworks not mentioned above include the Bayesian framework “Laputa” developed by Angere (2010—in Other Internet Resources) and Olsson (2011)[^olsson-2011], aimed at studying social networks of information and trust, the model of argumentation dynamics by Betz (2013)[^betz-2013], or the influential framework by Hong and Page (2004) utilized in the study of cognitive diversity (for more on these frameworks see the entry on computational philosophy). Another evolutionary framework used in philosophy of science was proposed by Smaldino and McElreath (2016). The model represents a scientific community as a population consisting of scientific labs that employ culturally transmitted methodological practices, where the practices undergo natural selection from one generation of scientists to the next, and it has been employed, for example, to study the selection of conservative and risk-taking science (O’Connor 2019)[^o’connor-2019][^o’connor-2019-2]. In the next section we take a look at some of the central results obtained by ABMs in philosophy of science, based on the above and some other frameworks.
+Besides the above frameworks, numerous additional approaches have been used to build simulations in social epistemology and philosophy of science. Some prominent frameworks not mentioned above include the Bayesian framework “Laputa” developed by Angere (2010—in Other Internet Resources) and Olsson (2011)[^olsson-2011], aimed at studying social networks of information and trust, the model of argumentation dynamics by Betz (2013)[^betz-2013], or the influential framework by Hong and Page (2004) utilized in the study of cognitive diversity (for more on these frameworks see the entry on [computational philosophy](../c/computational-philosophy.md)). Another evolutionary framework used in philosophy of science was proposed by Smaldino and McElreath (2016). The model represents a scientific community as a population consisting of scientific labs that employ culturally transmitted methodological practices, where the practices undergo natural selection from one generation of scientists to the next, and it has been employed, for example, to study the selection of conservative and risk-taking science (O’Connor 2019)[^o’connor-2019][^o’connor-2019-2]. In the next section we take a look at some of the central results obtained by ABMs in philosophy of science, based on the above and some other frameworks.
 
 ## 4. Central Results
 
@@ -317,7 +314,7 @@ As mentioned in Section 2.8, ABMs have been applied to the study of many additio
 
 ## 5. Epistemology of Agent-Based Modeling
 
-In the previous section we delved into various results obtained by means of agent-based modeling. But how seriously should we take each of these findings? What exactly do they tell us about science? Given that one of the main cognitive functions of models in science is to help us to learn about the world (cf. the entry on models in science), this raises the question: what exactly can we learn with ABMs, and which methodological steps do we have to follow to acquire such knowledge? These issues are a matter of the epistemology of agent-based modeling.[^note-13]
+In the previous section we delved into various results obtained by means of agent-based modeling. But how seriously should we take each of these findings? What exactly do they tell us about science? Given that one of the main cognitive functions of models in science is to help us to learn about the world (cf. the entry on [models in science](../m/models-science.md)), this raises the question: what exactly can we learn with ABMs, and which methodological steps do we have to follow to acquire such knowledge? These issues are a matter of the epistemology of agent-based modeling.[^note-13]
 
 ### 5.1 The challenge of abstract modeling
 
@@ -369,21 +366,17 @@ Another emerging line of inquiry comes from the recent developments in artificia
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=agent-modeling-philscience). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/agent-modeling-philscience/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=agent-modeling-philscience&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/agent-modeling-philscience/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=agent-modeling-philscience" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/agent-modeling-philscience/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=agent-modeling-philscience&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/agent-modeling-philscience/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Angere, Staffan, 2010, “[Knowledge in a Social Network](https://lucris.lub.lu.se/ws/portalfiles/portal/6180842/4393835.pdf)”, Lund University, unpublished manuscript.
-- [the CoMSES Model Library, a digital repository of ABMs](https://www.comses.net/)
-- [NetLogo](https://ccl.northwestern.edu/netlogo/)
+* Angere, Staffan, 2010, “[Knowledge in a Social Network](https://lucris.lub.lu.se/ws/portalfiles/portal/6180842/4393835.pdf)”, Lund University, unpublished manuscript.
+* [the CoMSES Model Library, a digital repository of ABMs](https://www.comses.net/)
+* [NetLogo](https://ccl.northwestern.edu/netlogo/)
 
 ## Related Entries
 
-computational philosophy | epistemology, formal | epistemology: social | game theory | game theory: evolutionary | models in science | scientific knowledge: social dimensions of
+[computational philosophy](../c/computational-philosophy.md) | [epistemology, formal](../f/formal-epistemology.md) | [epistemology: social](../e/epistemology-social.md) | [game theory](../g/game-theory.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [models in science](../m/models-science.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md)
 
 ### Acknowledgments
 
@@ -419,11 +412,11 @@ where $\varepsilon \in [0,1]$ is the confidence interval determining the agents 
 
 [^note-10]: Šešelja (2021b) argues that the results of these models concern methodological norms, rather than the epistemic ones. See also Douven and Kelp (2011) for an overview of arguments on the problem of peer disagreement in science obtained by means of ABMs.
 
-[^note-11]: For an earlier model of polarization by Axelrod (1997)[^axelrod-1997], see the entry on computational philosophy.
+[^note-11]: For an earlier model of polarization by Axelrod (1997)[^axelrod-1997], see the entry on [computational philosophy](../c/computational-philosophy.md).
 
 [^note-12]: The reason for this is that agents in the minority learn how to interact with the majority members at a faster rate than the other way around, leading them to learn faster that making low demands is a safe strategy. Bruner (2019)[^bruner-2019] and O’Connor (2017)[^o’connor-2017] call this phenomenon the “cultural Red King effect” in analogy to the “Red King effect” in biology, according to which organisms in mutualistic relationships may under certain conditions evolve slowly to gain advantage over the other. Mohseni, O’Connor, & Rubin (2021)[^rubin-2021] obtained similar findings by means of an experimental study.
 
-[^note-13]: For a collection of papers on the epistemology of computer simulations in social sciences see Squazzoni (2009)[^squazzoni-2009]; for a discussion of various cognitive functions of simulations see Epstein (2008)[^epstein-2008] and Edmonds (2017)[^edmonds-2017]; for an overview of discussions on the cognitive functions of models in science in general see the entry on models in science.
+[^note-13]: For a collection of papers on the epistemology of computer simulations in social sciences see Squazzoni (2009)[^squazzoni-2009]; for a discussion of various cognitive functions of simulations see Epstein (2008)[^epstein-2008] and Edmonds (2017)[^edmonds-2017]; for an overview of discussions on the cognitive functions of models in science in general see the entry on [models in science](../m/models-science.md).
 
 [^note-14]: See, e.g., Epstein & Axtell (1996), Axelrod (1997)[^axelrod-1997], Hegselmann & Krause (2002), Epstein (2006)[^epstein-2006]. In contrast to the KISS approach, Edmonds & Moss (2004), argued for an alternative ‘KIDS’ (*Keep it Descriptive, Stupid*) approach, which emphasizes integration of ABMs and empirical studies and aims at developing models that are descriptively adequate with respect to central features of the empirical target, where any simplification has to be justified.
 

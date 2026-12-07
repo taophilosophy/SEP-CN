@@ -2,7 +2,7 @@
 
 > （《authority》词条补充材料，源：plato.stanford.edu/entries/authority/legitimate-authority.html）
 
-#### Supplement to Authority
+## Supplement to Authority
 
 ## Legitimate Political Authority in International Institutions
 

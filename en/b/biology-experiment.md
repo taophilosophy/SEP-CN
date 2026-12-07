@@ -1,4 +1,5 @@
 # Experiment in Biology
+
 **First published Tue Feb 14, 2012; substantive revision Thu May 17, 2018**
 
 *Weber, Marcel*
@@ -170,7 +171,7 @@ Levy and Currie (2015) have criticized this idea. On their view, scientific mode
 
 However, this does not mean that living organisms or populations of organisms cannot be used as models. Levy and Currie accept that certain model systems in experimental ecology and experimental evolution are scientific models that are akin to the Lotka-Volterra model. A case in point are Thomas Park’s (1948)[^park-1948] famous competition experiments using the flour beetle Tribolium. What characterizes such experimental models, in contrast to model organisms, is that they can be used to represent generalized biologically phenomena (e.g., interspecific competition in Park’s case) that can be applied to radically different and taxonomically unrelated target systems (see also Weber 2014)[^weber-2014].
 
-No matter whether model organisms are considered as scientific models or as something else, it is widely agreed that they serve many different purposes, only some of which are representational. The development of model organisms such as *Drosophila* (fruit fly), *Arabidopsis* (Thale cress), *Caenorhabditis* (roundworm) and the associated databases such as FlyBase, Wormbase etc. has had a profound impact on the way in which biological research is organized (e.g., Geison and Creager 1999, Clarke and Fujimura 1992, Creager 2002, Leonelli and Ankeny 2012)[^clarke-1992][^creager-2002][^geison-1999][^leonelli-2012]. Furthermore, model organisms are also important sources of research materials such as genetically well-defined laboratory strains or genetically modified organisms without which cutting-edge biological experimentation is no longer possible today. Weber (2005)[^weber-2005] has introduced the notion of preparative experimentation to capture this role of model organisms. For further discussion, see the entry on model organisms.
+No matter whether model organisms are considered as scientific models or as something else, it is widely agreed that they serve many different purposes, only some of which are representational. The development of model organisms such as *Drosophila* (fruit fly), *Arabidopsis* (Thale cress), *Caenorhabditis* (roundworm) and the associated databases such as FlyBase, Wormbase etc. has had a profound impact on the way in which biological research is organized (e.g., Geison and Creager 1999, Clarke and Fujimura 1992, Creager 2002, Leonelli and Ankeny 2012)[^clarke-1992][^creager-2002][^geison-1999][^leonelli-2012]. Furthermore, model organisms are also important sources of research materials such as genetically well-defined laboratory strains or genetically modified organisms without which cutting-edge biological experimentation is no longer possible today. Weber (2005)[^weber-2005] has introduced the notion of preparative experimentation to capture this role of model organisms. For further discussion, see the entry on [model organisms](../m/model-organisms.md).
 
 ### 3.2 Experimental Systems
 
@@ -262,22 +263,18 @@ In a similar way, it can be argued that Meselson’s and Stahl’s evidence for 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=biology-experiment). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/biology-experiment/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=biology-experiment&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/biology-experiment/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=biology-experiment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/biology-experiment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=biology-experiment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/biology-experiment/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Model organisms such as *Drosophila melanogaster*, or *Caenorhabditis elegans*, are associated with elaborate databases where scientists share information on genes, gene products, strains, etc. To mention a few:
-- [The *Drosophila* database](http://flybase.org/).
-- [The *C. elegans* database](http://wormbase.org/).
-- [Human Genome Project](http://www.genome.gov/), a host of online educational materials on genetics and genomics.
+* Model organisms such as *Drosophila melanogaster*, or *Caenorhabditis elegans*, are associated with elaborate databases where scientists share information on genes, gene products, strains, etc. To mention a few:
+* [The *Drosophila* database](http://flybase.org/).
+* [The *C. elegans* database](http://wormbase.org/).
+* [Human Genome Project](http://www.genome.gov/), a host of online educational materials on genetics and genomics.
 
 ## Related Entries
 
-abduction | artifact | Bayes’ Theorem | conditionals: counterfactual | confirmation | determinism: causal | Duhem, Pierre | epistemology: Bayesian | epistemology: social | evolution | genetics | genetics: molecular | incommensurability: of scientific theories | Kuhn, Thomas | logic: inductive | Mill, John Stuart | molecular biology | Popper, Karl | scientific realism
+[abduction](../a/abduction.md) | [artifact](../a/artifact.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [conditionals: counterfactual](../c/counterfactuals.md) | [confirmation](../c/confirmation.md) | [determinism: causal](../d/determinism-causal.md) | [Duhem, Pierre](../d/duhem.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [epistemology: social](../e/epistemology-social.md) | [evolution](../e/evolution.md) | [genetics](../g/genetics.md) | [genetics: molecular](../m/molecular-genetics.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [logic: inductive](../l/logic-inductive.md) | [Mill, John Stuart](../m/mill.md) | [molecular biology](../m/molecular-biology.md) | [Popper, Karl](../p/popper.md) | [scientific realism](../s/scientific-realism.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Comparative Philosophy: Chinese and Western
+
 **First published Tue Jul 31, 2001; substantive revision Thu Sep 5, 2024**
 
 *Wong, David*
@@ -137,23 +138,19 @@ In epistemology, Amy Olberding’s groundbreaking interpretation (2012) of the *
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=comparphil-chiwes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/comparphil-chiwes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=comparphil-chiwes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/comparphil-chiwes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=comparphil-chiwes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/comparphil-chiwes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=comparphil-chiwes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/comparphil-chiwes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Chinese Philosophical Etext Archive](http://sangle.web.wesleyan.edu/etext/), maintained by Stephen C. Angle.
-- [Chinese Text Project](http://ctext.org/), A site containing electronic versions of Pre-Qin, Han, and post-Han Chinese texts, often with an accompanying English translation
-- [Readings on the Less Commonly Taught Philosophies](https://www.bryanvannorden.com/suggestions-for-further-reading), An informative bibliography by Bryan Van Norden, including recommendations on translations, articles and books on Chinese Philosophy
-- [Chad Hansen’s Chinese Philosophy Pages](http://www.hku.hk/philodep/ch/), Information and links related to Hansen’s “Daoist-oriented” interpretation of the Chinese tradition
-- [Warp, Weft, and Way: A Group Blog of Chinese and Comparative Philosophy](http://warpweftandway.com/), A glimpse of work in progress by scholars in Chinese and comparative philosophy, and commentary and discussion recent and older work
+* [Chinese Philosophical Etext Archive](http://sangle.web.wesleyan.edu/etext/), maintained by Stephen C. Angle.
+* [Chinese Text Project](http://ctext.org/), A site containing electronic versions of Pre-Qin, Han, and post-Han Chinese texts, often with an accompanying English translation
+* [Readings on the Less Commonly Taught Philosophies](https://www.bryanvannorden.com/suggestions-for-further-reading), An informative bibliography by Bryan Van Norden, including recommendations on translations, articles and books on Chinese Philosophy
+* [Chad Hansen’s Chinese Philosophy Pages](http://www.hku.hk/philodep/ch/), Information and links related to Hansen’s “Daoist-oriented” interpretation of the Chinese tradition
+* [Warp, Weft, and Way: A Group Blog of Chinese and Comparative Philosophy](http://warpweftandway.com/), A glimpse of work in progress by scholars in Chinese and comparative philosophy, and commentary and discussion recent and older work
 
 ## Related Entries
 
-Chinese Philosophy: ethics | Chinese Philosophy: mind (heart-mind) | Chinese Philosophy: Mohism | Confucius | Daoism | Mencius | Xunzi | Zhuangzi
+[Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: mind (heart-mind)](../c/chinese-mind.md) | [Chinese Philosophy: Mohism](../m/mohism.md) | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Mencius](../m/mencius.md) | [Xunzi](../x/xunzi.md) | [Zhuangzi](../z/zhuangzi.md)
 
 [^amarantidou-nd]: Amarantidou, Dimitria, and D’Ambrosio, Paul J., “Philosophy Pizza: On the Possibility of Trans-Cultural Pizza and/or Philosophy,” *Asian Studies*, 10(3): 183–199.
 
@@ -315,7 +312,7 @@ Chinese Philosophy: ethics | Chinese Philosophy: mind (heart-mind) | Chinese Phi
 
 [^park-2013]: Park, Peter K.J., 2013, *Africa, Asia, and the History of Philosophy: Racism in the Formation of the Philosophical Canon, 1780–1830*, Albany: State University of New York Press.
 
-[^perkins-2019]: Perkins, Franklin, 2019, “Metaphysics in Chinese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/chinese-metaphysics](https://plato.stanford.edu/archives/sum2019/entries/chinese-metaphysics)>.
+[^perkins-2019]: Perkins, Franklin, 2019, “Metaphysics in Chinese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/chinese-metaphysics](../c/chinese-metaphysics.md)>.
 
 [^putnam-1975]: Putnam, Hilary, 1975, “The Meaning of ‘Meaning’,” in *Mind, Language, and Reality* (Volume 2), Cambridge: Cambridge University Press, pp. 215–271.
 

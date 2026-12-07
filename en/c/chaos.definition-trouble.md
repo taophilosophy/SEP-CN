@@ -2,7 +2,7 @@
 
 > （《chaos》词条补充材料，源：plato.stanford.edu/entries/chaos/definition-trouble.html）
 
-#### Supplement to Chaos
+## Supplement to Chaos
 
 ## Chaos Definition Counterexamples
 

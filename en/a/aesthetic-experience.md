@@ -1,4 +1,5 @@
 # Aesthetic Experience
+
 **First published Fri Jan 20, 2023**
 
 *Peacocke, Antonia*
@@ -407,23 +408,19 @@ There is a new efflorescence of philosophical research into aesthetic normativit
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-experience). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetic-experience/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetic-experience&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetic-experience/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-experience" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetic-experience/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetic-experience&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetic-experience/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Aesthetic Attitude](https://iep.utm.edu/aesthetic-attitude/), entry in the *Internet Encyclopedia of Philosophy*, by Alex King (Simon Fraser University).
-- [Aesthetics for Birds blog](https://aestheticsforbirds.com/tag/aesthetic-experience/), list of articles related to Aesthetic Experience, also managed by Alex King.
-- [The Aesthetic Experience](https://www.britannica.com/topic/aesthetics/The-aesthetic-experience), section of an *Encyclopaedia Britannica* article on aesthetics.
-- [American Society for Aesthetics](https://aesthetics-online.org/).
-- [British Society of Aesthetics](https://british-aesthetics.org/events/).
+* [Aesthetic Attitude](https://iep.utm.edu/aesthetic-attitude/), entry in the *Internet Encyclopedia of Philosophy*, by Alex King (Simon Fraser University).
+* [Aesthetics for Birds blog](https://aestheticsforbirds.com/tag/aesthetic-experience/), list of articles related to Aesthetic Experience, also managed by Alex King.
+* [The Aesthetic Experience](https://www.britannica.com/topic/aesthetics/The-aesthetic-experience), section of an *Encyclopaedia Britannica* article on aesthetics.
+* [American Society for Aesthetics](https://aesthetics-online.org/).
+* [British Society of Aesthetics](https://british-aesthetics.org/events/).
 
 ## Related Entries
 
-aesthetics-adorno-frankfurt | aesthetics: 19th Century Romantic | aesthetics: aesthetic judgment | aesthetics: and the philosophy of art | aesthetics: British, in the 18th century | aesthetics: French, in the 18th century | aesthetics: German, in the 18th century | aesthetics of the everyday | Aristotle, General Topics: aesthetics | art, definition of | Beardsley, Monroe C.: aesthetics | Collingwood, Robin George: aesthetics | Croce, Benedetto: aesthetics | Dewey, John: aesthetics | Gadamer, Hans-Georg: aesthetics | Goodman, Nelson: aesthetics | Hegel, Georg Wilhelm Friedrich: aesthetics | Heidegger, Martin: aesthetics | Hume, David: aesthetics | Japanese Philosophy: aesthetics | Kant, Immanuel: aesthetics and teleology | Nietzsche, Friedrich: aesthetics | Plato: aesthetics | Schopenhauer, Arthur: aesthetics | Wittgenstein, Ludwig: aesthetics Yoruba Philosophy: ethics and aesthetics
+aesthetics-adorno-frankfurt | [aesthetics: 19th Century Romantic](../a/aesthetics-19th-romantic.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | aesthetics: and the philosophy of art | [aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [aesthetics of the everyday](../a/aesthetics-of-everyday.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [art, definition of](../a/art-definition.md) | [Beardsley, Monroe C.: aesthetics](../b/beardsley-aesthetics.md) | [Collingwood, Robin George: aesthetics](../c/collingwood-aesthetics.md) | Croce, Benedetto: aesthetics | [Dewey, John: aesthetics](../d/dewey-aesthetics.md) | [Gadamer, Hans-Georg: aesthetics](../g/gadamer-aesthetics.md) | [Goodman, Nelson: aesthetics](../g/goodman-aesthetics.md) | [Hegel, Georg Wilhelm Friedrich: aesthetics](../h/hegel-aesthetics.md) | [Heidegger, Martin: aesthetics](../h/heidegger-aesthetics.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Japanese Philosophy: aesthetics](../j/japanese-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Nietzsche, Friedrich: aesthetics](../n/nietzsche-aesthetics.md) | [Plato: aesthetics](../p/plato-aesthetics.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md) | [Wittgenstein, Ludwig: aesthetics](../w/wittgenstein-aesthetics.md) Yoruba Philosophy: ethics and aesthetics
 
 [^adorno-1970]: Adorno, Theodor, 1970 [1997], *Aesthetic Theory*, Gretel Adorno and Rolf Tiedemann (eds.), Robert Hullot-Kentor (trans.), Minneapolis: University of Minnesota Press.
 
@@ -611,7 +608,7 @@ aesthetics-adorno-frankfurt | aesthetics: 19th Century Romantic | aesthetics: ae
 
 [^guyer-2014c]: –––, 2014c, *A History of Modern Aesthetics* (Volume III: The Twentieth Century), Cambridge: Cambridge University Press.
 
-[^guyer-2020]: –––, 2020, “18th Century German Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/aesthetics-18th-german/](https://plato.stanford.edu/archives/fall2020/entries/aesthetics-18th-german/)>.
+[^guyer-2020]: –––, 2020, “18th Century German Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/aesthetics-18th-german/](../a/aesthetics-18th-german.md)>.
 
 [^haldane-2013]: Haldane, John, 2013, “Medieval Aesthetics,” in Berys Gaut and Dominic McIver Lopes (eds.) 2013, pp. 25–35.
 

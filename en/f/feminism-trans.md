@@ -1,9 +1,10 @@
 # Feminist Perspectives on Trans Issues
+
 **First published Sat Sep 26, 2009; substantive revision Fri Nov 21, 2025**
 
 *Bettcher, Talia*
 
-The relationship between feminist and trans theory and politics is surprisingly fraught. The goal in this entry is to outline some of the key philosophical issues at the intersections, and this can be accomplished only by attending to the history thereof. This entry will therefore follow a roughly chronological order, although there will also be some deviations in the timeline to provide sustained philosophical engagements on specific points. While the early theorizing about trans issues did not occur in the discipline of philosophy, some of it has been included because of its philosophical character and pertinence to subsequent disciplinary discussions. Further, because much of the theory arose from on-the-ground political engagements, this entry will mention those engagements. And for additional coverage on the topic more broadly construed, see the general entry on trans philosophy.
+The relationship between feminist and trans theory and politics is surprisingly fraught. The goal in this entry is to outline some of the key philosophical issues at the intersections, and this can be accomplished only by attending to the history thereof. This entry will therefore follow a roughly chronological order, although there will also be some deviations in the timeline to provide sustained philosophical engagements on specific points. While the early theorizing about trans issues did not occur in the discipline of philosophy, some of it has been included because of its philosophical character and pertinence to subsequent disciplinary discussions. Further, because much of the theory arose from on-the-ground political engagements, this entry will mention those engagements. And for additional coverage on the topic more broadly construed, see the general entry on [trans philosophy](../t/trans.md).
 
 Although there are many topics that might be covered, this entry will focus on some of the most general sets of questions. The first are prima facie metaphysical ones. They include the questions what women and men are – questions which might be understood as questions about concepts, meanings of terms, or kinds. They also include the question whether trans self-identifying claims are typically valid (e.g., whether a trans woman who says she is a woman, is a woman). Sometimes this last sort of question is framed as the question whether trans women are women and trans men are men. However, since some trans women and men self-identify as nonbinary, the initial formulation ought to be considered more precise.
 
@@ -211,31 +212,27 @@ While early (nontrans) feminist perspectives on trans issues were marked by host
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-trans). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-trans/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-trans&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-trans/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-trans" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-trans/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-trans&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-trans/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [“The death of the transgender umbrella”, *The Bilerico Project*](http://www.bilerico.com/2011/06/the_death_of_transgender.php)
-- [Eminism.org](http://eminism.org/)
-- [“Exploring Transgender Law and Politics” ](https://signsjournal.org/exploring-transgender-law-and-politics/)
-- [Feminists Fighting Transphobia](http://feministsfightingtransphobia.wordpress.com/)
-- Finlayson, Lorna, Katharine Jenkins, and Rosie Worsdale, 2018, [“‘I’m not transphobic, but …’: A feminist case against the feminist case against trans inclusivity”, Verso Books ](https://www.versobooks.com/blogs/news/4090-i-m-not-transphobic-but-a-feminist-case-against-the-feminist-case-against-trans-inclusivity?srsltid=AfmBOop67Vc5x5hk8lKMZnD61p84DQgkGZmk2sqGfSYQ0eTFRCdAVF_s)
-- [National Center for Transgender Equality](http://www.nctequality.org/)
-- [“Trans Experience in Philosophy”, *Blog of the APA*](https://blog.apaonline.org/2016/08/11/trans-experience-in-philosophy/)
-- [Trans-Health](http://www.trans-health.com/)
-- [Transgender Law Center](http://www.transgenderlawcenter.org/)
-- [Suggested Rules for Non-Transsexuals Writing about Transsexuals, Transsexuality, Transsexualism, or Trans____](http://sandystone.com/hale.rules.html), by C. Jacob Hale, 1997
-- [“When tables speak: On the existence of trans philosophy”, *Daily Nous* ](http://dailynous.com/2018/05/30/tables-speak-existence-trans-philosophy-gue)
-- [“While Tables Burn: On the (Non) Existence of Trans People and the Failure of Philosophy”, Daily Nous](https://dailynous.com/2025/02/10/while-tables-burn-on-the-non-existence-of-trans-people-and-the-failure-of-philosophy-guest-post/)
-- [“Why we use the asterisk”, *Candiuessell* *Corner*](http://candiussellcorner.blogspot.com/2012/10/why-we-use-asterisk-sevan.html)
+* [“The death of the transgender umbrella”, *The Bilerico Project*](http://www.bilerico.com/2011/06/the_death_of_transgender.php)
+* [Eminism.org](http://eminism.org/)
+* [“Exploring Transgender Law and Politics” ](https://signsjournal.org/exploring-transgender-law-and-politics/)
+* [Feminists Fighting Transphobia](http://feministsfightingtransphobia.wordpress.com/)
+* Finlayson, Lorna, Katharine Jenkins, and Rosie Worsdale, 2018, [“‘I’m not transphobic, but …’: A feminist case against the feminist case against trans inclusivity”, Verso Books ](https://www.versobooks.com/blogs/news/4090-i-m-not-transphobic-but-a-feminist-case-against-the-feminist-case-against-trans-inclusivity?srsltid=AfmBOop67Vc5x5hk8lKMZnD61p84DQgkGZmk2sqGfSYQ0eTFRCdAVF_s)
+* [National Center for Transgender Equality](http://www.nctequality.org/)
+* [“Trans Experience in Philosophy”, *Blog of the APA*](https://blog.apaonline.org/2016/08/11/trans-experience-in-philosophy/)
+* [Trans-Health](http://www.trans-health.com/)
+* [Transgender Law Center](http://www.transgenderlawcenter.org/)
+* [Suggested Rules for Non-Transsexuals Writing about Transsexuals, Transsexuality, Transsexualism, or Trans____](http://sandystone.com/hale.rules.html), by C. Jacob Hale, 1997
+* [“When tables speak: On the existence of trans philosophy”, *Daily Nous* ](http://dailynous.com/2018/05/30/tables-speak-existence-trans-philosophy-gue)
+* [“While Tables Burn: On the (Non) Existence of Trans People and the Failure of Philosophy”, Daily Nous](https://dailynous.com/2025/02/10/while-tables-burn-on-the-non-existence-of-trans-people-and-the-failure-of-philosophy-guest-post/)
+* [“Why we use the asterisk”, *Candiuessell* *Corner*](http://candiussellcorner.blogspot.com/2012/10/why-we-use-asterisk-sevan.html)
 
 ## Related Entries
 
-feminist philosophy, approaches: intersections between analytic and continental philosophy | feminist philosophy, topics: perspectives on power | feminist philosophy, topics: perspectives on sex and gender | feminist philosophy, topics: perspectives on the body | feminist philosophy, topics: perspectives on the self | trans philosophy
+[feminist philosophy, approaches: intersections between analytic and continental philosophy](../f/femapproach-analy-cont.md) | [feminist philosophy, topics: perspectives on power](../f/feminist-power.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [feminist philosophy, topics: perspectives on the body](../f/feminist-body.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [trans philosophy](../t/trans.md)
 
 [^adler-2017]: Adler, Matthew Salett, 2017, “Gender identity and exclusion”, *Ethics*, 127(4): 883–894.
 

@@ -1,4 +1,5 @@
 # Constructive Empiricism
+
 **First published Wed Oct 1, 2008; substantive revision Wed Jul 30, 2025**
 
 *Mohler, Chad, Monton, Bradley*
@@ -230,7 +231,7 @@ Putnam’s basic idea is as follows: if the scientific theories are false, why w
 
 > I claim that the success of current scientific theories is no miracle. It is not even surprising to the scientific (Darwinist) mind. For any scientific theory is born into a life of fierce competition, a jungle red in tooth and claw. Only the successful theories survive—the ones which *in fact* latched on to actual regularities in nature. (van Fraassen 1980, 40)[^fraassen-1980]
 
-Van Fraassen’s point is that a theory can be empirically adequate, and hence latch on to the observable regularities in nature, without being true. The scientific competition between theories hinges on which theory accurately describes the observable world; it does not hinge on which theory is actually true. Thus, it would not be miraculous for science to arrive at an empirically adequate, scientifically successful, yet false theory. (See the discussion of the Miracle Argument in the entry on scientific realism for more on the miracle argument as a consideration in favor of scientific realism.)
+Van Fraassen’s point is that a theory can be empirically adequate, and hence latch on to the observable regularities in nature, without being true. The scientific competition between theories hinges on which theory accurately describes the observable world; it does not hinge on which theory is actually true. Thus, it would not be miraculous for science to arrive at an empirically adequate, scientifically successful, yet false theory. (See the discussion of the Miracle Argument in the entry on [scientific realism](../s/scientific-realism.md) for more on the miracle argument as a consideration in favor of scientific realism.)
 
 ### 3.2 Inference to the Best Explanation
 
@@ -238,12 +239,12 @@ Inference to the Best Explanation is the controversial rule of inference which b
 
 The constructive empiricist might offer several responses to this challenge:
 
-- Inference to the Best Explanation doesn’t automatically win as a description of scientists’ actual inferential practice, since that practice may be equally well described by saying that scientists believe our best explanatory theories to be empirically adequate (rather than true) (van Fraassen 1980, 20–21)[^fraassen-1980]. Note, though, that the constructive empiricist does not actually endorse the rule that we should believe that the best explanation is empirically adequate (contrary to how van Fraassen, for instance, has sometimes been read; see, e.g., Bandyopadhyay 1997)[^bandyopadhyay-1997].
-- The scientific realist thinks that theories can only adequately explain regularities in nature if we take the theories to be true. But theories can explain if we merely take the theories to be empirically adequate. So even if we allow Inference to the Best Explanation as a legitimate rule of inference, the realist has to offer some additional reason to think “T is true” is a better explanation than “T is empirically adequate” (van Fraassen 1980, 21)[^fraassen-1980].
-- It may be that all the potential explanations we have are bad, and hence we would be unwise to believe that one of those explanations is the true one (van Fraassen 1989, 143–145)[^fraassen-1989]. It’s plausible to think any argument is mistaken that suggests that we are privileged to hit on the right range of potential explanations to begin with.
-- Any probabilistic formulation of Inference to the Best Explanation is probabilistically incoherent. A Bayesian will coherently update in light of new evidence, but then the proponent of Inference to the Best Explanation wants the Bayesian to unwarrantedly give extra probabilistic weight to the hypothesis that is the best explanation (van Fraassen 1989, 160–70)[^fraassen-1989].
+* Inference to the Best Explanation doesn’t automatically win as a description of scientists’ actual inferential practice, since that practice may be equally well described by saying that scientists believe our best explanatory theories to be empirically adequate (rather than true) (van Fraassen 1980, 20–21)[^fraassen-1980]. Note, though, that the constructive empiricist does not actually endorse the rule that we should believe that the best explanation is empirically adequate (contrary to how van Fraassen, for instance, has sometimes been read; see, e.g., Bandyopadhyay 1997)[^bandyopadhyay-1997].
+* The scientific realist thinks that theories can only adequately explain regularities in nature if we take the theories to be true. But theories can explain if we merely take the theories to be empirically adequate. So even if we allow Inference to the Best Explanation as a legitimate rule of inference, the realist has to offer some additional reason to think “T is true” is a better explanation than “T is empirically adequate” (van Fraassen 1980, 21)[^fraassen-1980].
+* It may be that all the potential explanations we have are bad, and hence we would be unwise to believe that one of those explanations is the true one (van Fraassen 1989, 143–145)[^fraassen-1989]. It’s plausible to think any argument is mistaken that suggests that we are privileged to hit on the right range of potential explanations to begin with.
+* Any probabilistic formulation of Inference to the Best Explanation is probabilistically incoherent. A Bayesian will coherently update in light of new evidence, but then the proponent of Inference to the Best Explanation wants the Bayesian to unwarrantedly give extra probabilistic weight to the hypothesis that is the best explanation (van Fraassen 1989, 160–70)[^fraassen-1989].
 
-In sum, because the constructive empiricist rejects Inference to the Best Explanation, she is not moved by arguments for scientific realism that make use of that rule of inference. (See the discussion of skepticism about inference to the best explanation in the entry on scientific realism for an elaboration of doubts about the use of inference to the best explanation as a motivating consideration in favor of scientific realism.)
+In sum, because the constructive empiricist rejects Inference to the Best Explanation, she is not moved by arguments for scientific realism that make use of that rule of inference. (See the discussion of skepticism about inference to the best explanation in the entry on [scientific realism](../s/scientific-realism.md) for an elaboration of doubts about the use of inference to the best explanation as a motivating consideration in favor of scientific realism.)
 
 ### 3.3 The Observable/Unobservable Distinction
 
@@ -282,7 +283,7 @@ That, however, is not true of the objects—the paramecia, say—that are purpor
 Alspector-Kelly (2004)[^alspector-kelly-2004] claims that there is not the difference described here between aided and unaided perception. If the constructive empiricist insists that rainbows, reflections, and the like constitute publicly observable phenomena despite not amounting to actually existing objects, then what we experience in the case of unaided veridical perception is also some kind of image-like observable phenomena:
 
 > …when we look directly at the tree we are also postulating an appropriate relation between object, image, and vantage point, namely, between the tree itself, our perceptual experience of the tree, and the vantage point of our bodily location. (Alspector-Kelly 2004, 336)[^alspector-kelly-2004]
-
+>
 > Insofar as it is appropriate to speak of a perceptual image when characterizing the view through the microscope—even when, so far as the science of microscopy informs us, that view is veridical—it is appropriate to speak of a perceptual image when characterizing naked-eye visualization, even when that view is veridical. (Alspector-Kelly 2004, 338)[^alspector-kelly-2004]
 
 If this is true, then unaided veridical perception is not distinguished from aided perception in the way van Fraassen suggests. Unaided veridical perception is as much mediated by image-like observable phenomena as aided perception is.
@@ -377,7 +378,7 @@ If such circularity were avoidable, then it would be good for us to avoid it. Un
 The Hermeneutic Circle objection was prefaced on the claim that what counts as observable is, according to the constructive empiricist, determined by scientific theory. Another worry based on that presupposition, raised by Alspector-Kelly (2004)[^alspector-kelly-2004], is that scientific theory determines much more to be observable than the constructive empiricist typically allows. On Alspector-Kelly’s view, we should countenance as observable whatever science says we can have reliable information about on the basis of perceptual experience, and science says we can have reliable information about what is perceptually revealed to us via microscopes.
 
 > The electron microscope is a window on the microcosm because it generates reliable images… We know of that reliability in virtue of knowing the science behind it, just as the constructive empiricist knows the limits of unaided human observation by knowing the science behind the perceptual process. (Alspector-Kelly 2004, 347)[^alspector-kelly-2004]
-
+>
 > Given what it is for experience to provide us with information about the world, electron microscopes and the rest do precisely that for our community… even a relatively conservative estimation of our perceptual abilities, concerned with both reliability and fidelity, has them extending much farther into the microcosm than the overly conservative constructive empiricist is willing to recognize. (Alspector-Kelly 2004, 348)[^alspector-kelly-2004]
 
 In response to Alspector-Kelly, Kusch (2015)[^kusch-2015] insists that the constructive empiricist can rely on science to determine what counts as observable, *without* at the same time countenancing the microscopic as observable. That’s because “the phenomenon of naked-eye observation calls for one (kind of) theory; the phenomenon of instrumentally-aided eye-use calls for at least two (kinds of) theories: the theory covering naked-eye observation and theories of the instrument and its interaction with our naked eyes” (179). As noted earlier, constructive empiricists value epistemic modesty. If a constructive empiricist can rely on science to give us an account of the kind of unaided observation in which all science is grounded, without at the same time having to make use of scientific theories that go farther afield, then by the constructive empiricist’s lights, that more modest invocation of science is to be preferred in deciding the question of observability.
@@ -426,11 +427,7 @@ How might a constructive empiricist reply? As noted in §1.4 above, constructive
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructive-empiricism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/constructive-empiricism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=constructive-empiricism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/constructive-empiricism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructive-empiricism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/constructive-empiricism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=constructive-empiricism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/constructive-empiricism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -438,7 +435,7 @@ How might a constructive empiricist reply? As noted in §1.4 above, constructive
 
 ## Related Entries
 
-belief | fictionalism | laws of nature | models in science | physics: experiment in | scientific explanation: 20th century theories | scientific realism
+[belief](../b/belief.md) | [fictionalism](../f/fictionalism.md) | [laws of nature](../l/laws-of-nature.md) | [models in science](../m/models-science.md) | [physics: experiment in](../p/physics-experiment.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific realism](../s/scientific-realism.md)
 
 ### Acknowledgments
 

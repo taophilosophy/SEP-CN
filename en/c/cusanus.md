@@ -1,4 +1,5 @@
 # Cusanus, Nicolaus [Nicolas of Cusa]
+
 **First published Fri Jul 10, 2009; substantive revision Tue Nov 9, 2021**
 
 *Miller, Clyde Lee*
@@ -229,22 +230,18 @@ Even after he changed allegiance to the side of papal supremacy, Nicholas used h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cusanus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cusanus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cusanus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cusanus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cusanus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cusanus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cusanus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cusanus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Institut für Cusanus Forschung](http://www.uni-trier.de/~cusanus).
-- [Cusanusstift](http://www.cusanus.de/)
-- [American Cusanus Society](http://www.haverford.edu/library/reference/mschaus/cusanus/cusanus.html)
-- [Jean Marie Nicolle](http://jm.nicolle.pagesperso-orange.fr/cusa)
+* [Institut für Cusanus Forschung](http://www.uni-trier.de/~cusanus).
+* [Cusanusstift](http://www.cusanus.de/)
+* [American Cusanus Society](http://www.haverford.edu/library/reference/mschaus/cusanus/cusanus.html)
+* [Jean Marie Nicolle](http://jm.nicolle.pagesperso-orange.fr/cusa)
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Bruno, Giordano | Eriugena, John Scottus | Meister Eckhart | Neoplatonism | Proclus | Pseudo-Dionysius the Areopagite
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Bruno, Giordano](../b/bruno.md) | [Eriugena, John Scottus](../s/scottus-eriugena.md) | [Meister Eckhart](../m/meister-eckhart.md) | [Neoplatonism](../n/neoplatonism.md) | [Proclus](../p/proclus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md)
 
 [^nicolai-1932]: *Nicolai de Cusa Opera Omnia jussu et auctoritate Academicae Litterarum Heidelbergensis*, 1932–2007, Leipzig-Hamburg: Meiner.
 

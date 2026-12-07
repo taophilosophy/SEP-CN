@@ -1,4 +1,5 @@
 # al-Ghazali
+
 **First published Tue Aug 14, 2007; substantive revision Thu Jan 15, 2026**
 
 *Griffel, Frank*
@@ -155,19 +156,15 @@ In all this al-Ghazālī accepted the unchanging character of this creation. Onc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-ghazali). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-ghazali/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-ghazali&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-ghazali/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-ghazali" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-ghazali/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-ghazali&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-ghazali/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Abu Hamid al-Ghazali](http://www.ghazali.org/), site maintained by Muhammad Hozien
+* [Abu Hamid al-Ghazali](http://www.ghazali.org/), site maintained by Muhammad Hozien
 
 ## Related Entries
 
-al-Farabi | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | causation: medieval theories of | Duns Scotus, John | future contingents: medieval theories of | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Maimonides: the influence of Islamic thought on | modality: medieval theories of | Philoponus
+[al-Farabi](../a/al-farabi.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [causation: medieval theories of](../c/causation-medieval.md) | [Duns Scotus, John](../d/duns-scotus.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Maimonides: the influence of Islamic thought on](../m/maimonides-islamic.md) | [modality: medieval theories of](../m/modality-medieval.md) | [Philoponus](../p/philoponus.md)
 
 [^avicenna-2005]: Avicenna, 2005, *The Metaphysics of The Healing: A Parallel English-Arabic Text*, M.E. Marmura (ed. and trans.). Provo (Utah): Brigham Young University Press.
 

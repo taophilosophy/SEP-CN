@@ -1,4 +1,5 @@
 # Delusion
+
 **First published Wed Sep 16, 2009; substantive revision Sat Nov 21, 2026**
 
 *Bortolotti, Lisa*
@@ -194,7 +195,7 @@ Although delusions can be irrational to a higher degree than normal beliefs, as 
 
 ### 4.2 Are delusions beliefs?
 
-According to the doxastic conception of delusions (dominant among psychologists and psychiatrists), delusions are belief states – it is an important diagnostic features of delusions that they can lead to action and that they can be reported with conviction, and thus that they behave as typical beliefs. (See the entry on belief.) But there is an increasingly influential view in philosophy warning that the doxastic characterization of delusions would lead to an oversimplification of the phenomenon. Although some of the alternative accounts of delusions (e.g., experiential, phenomenological, and metarepresentational) are critical towards standard doxastic conceptions, they do not necessarily deny that the phenomenon of delusions involves the formation of beliefs. Rather, the central idea seems to be that, even if we report false or irrational beliefs when we experience delusions, paying attention only to our first-order cognitive states and to the doxastic dimension of our mental life can lead to a partial and incorrect view of the phenomenon of delusions (see also Radden 2010)[^radden-2010].
+According to the doxastic conception of delusions (dominant among psychologists and psychiatrists), delusions are belief states – it is an important diagnostic features of delusions that they can lead to action and that they can be reported with conviction, and thus that they behave as typical beliefs. (See the entry on [belief](../b/belief.md).) But there is an increasingly influential view in philosophy warning that the doxastic characterization of delusions would lead to an oversimplification of the phenomenon. Although some of the alternative accounts of delusions (e.g., experiential, phenomenological, and metarepresentational) are critical towards standard doxastic conceptions, they do not necessarily deny that the phenomenon of delusions involves the formation of beliefs. Rather, the central idea seems to be that, even if we report false or irrational beliefs when we experience delusions, paying attention only to our first-order cognitive states and to the doxastic dimension of our mental life can lead to a partial and incorrect view of the phenomenon of delusions (see also Radden 2010)[^radden-2010].
 
 Some authors emphasize the *experiential* and *phenomenological* character of delusions over the doxastic one (e.g., Sass 1994; Gold and Hohwy 2000; Feyaerts et al. 2021)[^feyaerts-2021][^gold-2000][^sass-1994], and others conceive of delusions not as mere representations of our experienced reality, but as attitudes towards representations (e.g., Currie 2000; Currie and Jureidini 2001; Stephens and Graham 2006)[^currie-2000][^currie-2001][^stephens-2006]. Gallagher 2009 argues that an explanation of the delusion as a mere cognitive error would be inadequate, and introduces the terminology of *delusional realities*, modes of experience which involve shifts in familiarity and sense of reality and encompass cognition, bodily changes, affect, social and environmental factors.
 
@@ -250,21 +251,17 @@ In sum, the views summarized here show that it can be very difficult to justify 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=delusion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/delusion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=delusion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/delusion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=delusion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/delusion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=delusion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/delusion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Network for Philosophy and Psychiatry](http://www.inpponline.com/).
-- [Delusions](http://philpapers.org/), list of papers in PhilPapers.
-- [Blog on Imperfect Cognitions](http://www.imperfectcognitions.blogspot.com/).
+* [International Network for Philosophy and Psychiatry](http://www.inpponline.com/).
+* [Delusions](http://philpapers.org/), list of papers in PhilPapers.
+* [Blog on Imperfect Cognitions](http://www.imperfectcognitions.blogspot.com/).
 
 ## Related Entries
 
-belief | dreams and dreaming | imagination | mental disorder | psychiatry, philosophy of | self-deception
+[belief](../b/belief.md) | [dreams and dreaming](../d/dreams-dreaming.md) | [imagination](../i/imagination.md) | [mental disorder](../m/mental-disorder.md) | [psychiatry, philosophy of](../p/psychiatry.md) | [self-deception](../s/self-deception.md)
 
 [^aimola-2009]: Aimola Davies, A.M. and Davies, M., 2009. “Explaining pathologies of belief,” in M.R. Broome and L. Bortolotti (eds.) *Psychiatry as Cognitive Neuroscience: Philosophical Perspectives*, Oxford: Oxford University Press, 285–326.
 

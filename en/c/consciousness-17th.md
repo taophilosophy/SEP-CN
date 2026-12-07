@@ -1,4 +1,5 @@
 # Seventeenth-Century Theories of Consciousness
+
 **First published Thu Jul 29, 2010; substantive revision Sat Jul 12, 2025**
 
 *Jorgensen, Larry M.*
@@ -386,19 +387,15 @@ But the overall transition has been made. The initial transition from a morally-
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-17th). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consciousness-17th/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consciousness-17th&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consciousness-17th/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-17th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-17th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-17th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-17th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Early English Books Online](http://eebo.chadwyck.com/home) and [Gallica](https://gallica.bnf.fr/) have online facsimiles of many seventeenth-century texts, including some of the ones cited above.
+* [Early English Books Online](http://eebo.chadwyck.com/home) and [Gallica](https://gallica.bnf.fr/) have online facsimiles of many seventeenth-century texts, including some of the ones cited above.
 
 ## Related Entries
 
-animal: consciousness | Arnauld, Antoine | Cambridge Platonists | consciousness | Descartes, René | Descartes, René: theory of ideas | Desgabets, Robert | Hobbes, Thomas | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: philosophy of mind | Locke, John | Malebranche, Nicolas | Spinoza, Baruch | Spinoza, Baruch: psychological theory
+[animal: consciousness](../c/consciousness-animal.md) | [Arnauld, Antoine](../a/arnauld.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [consciousness](../c/consciousness.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: theory of ideas](../d/descartes-ideas.md) | [Desgabets, Robert](../d/desgabets.md) | [Hobbes, Thomas](../h/hobbes.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: philosophy of mind](../l/leibniz-mind.md) | [Locke, John](../l/locke.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: psychological theory](../s/spinoza-psychological.md)
 
 ### Acknowledgements
 

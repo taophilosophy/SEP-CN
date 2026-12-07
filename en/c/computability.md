@@ -1,4 +1,5 @@
 # Computability and Complexity
+
 **First published Thu Jun 24, 2004; substantive revision Mon Oct 18, 2021**
 
 *Immerman, Neil*
@@ -35,10 +36,10 @@ In his 1936 paper, “On Computable Numbers, with an Application to the Entschei
 
 He thought clearly and abstractly about what it would mean for a machine to perform a computational task. Turing defined his machines to consist of the following:
 
-- a finite set, $Q$, of possible states, because any device must be in one of finitely many possible states;
-- a potentially infinite tape, consisting of consecutive cells, $\sigma_{1}, \sigma_{2}, \sigma_{3}$, from some finite alphabet, $\Sigma$; $(\Sigma$ may be any finite set containing at least two symbols. It is convenient to fix $\Sigma = \{0, 1, b\}$ consisting of the binary alphabet plus the blank cell symbol. We usually assume that a finite initial segment of the tape contains binary symbols, and the rest is blank.)
-- a read/write tape head, $h \ge 1$, scanning tape cell $\sigma_{h}$; and finally,
-- a transition function, $\delta : Q \times \Sigma \rightarrow Q \times \Sigma \times \{-1,0,1\}$. (The meaning of the transition function is that from any given state, $q$, looking at any given symbol, $\sigma_{h}, \delta$ tells us the new state the machine should enter, the new symbol that should be written in the current square, and the new head position, $h' = h + d$, where $d \in \{-1,0,1\}$ is the displacement given by *δ*.)
+* a finite set, $Q$, of possible states, because any device must be in one of finitely many possible states;
+* a potentially infinite tape, consisting of consecutive cells, $\sigma_{1}, \sigma_{2}, \sigma_{3}$, from some finite alphabet, $\Sigma$; $(\Sigma$ may be any finite set containing at least two symbols. It is convenient to fix $\Sigma = \{0, 1, b\}$ consisting of the binary alphabet plus the blank cell symbol. We usually assume that a finite initial segment of the tape contains binary symbols, and the rest is blank.)
+* a read/write tape head, $h \ge 1$, scanning tape cell $\sigma_{h}$; and finally,
+* a transition function, $\delta : Q \times \Sigma \rightarrow Q \times \Sigma \times \{-1,0,1\}$. (The meaning of the transition function is that from any given state, $q$, looking at any given symbol, $\sigma_{h}, \delta$ tells us the new state the machine should enter, the new symbol that should be written in the current square, and the new head position, $h' = h + d$, where $d \in \{-1,0,1\}$ is the displacement given by *δ*.)
 
 The linear nature of its memory tape, as opposed to random access memory, is a limitation on computation speed but not power: a Turing machine can find any memory location, i.e., tape cell, but this may be time consuming because it has to move its head step by step along its tape.
 
@@ -118,14 +119,14 @@ We next define the class of *Primitive Recursive Functions*. This is a very inte
 
 We begin with the three *initial* primitive recursive functions:
 
-- *ζ*, the zero function of arity $0, \zeta$( ) $= 0$;
-- *η*, the identity function of arity $1, \eta(n) = n$; and,
-- *σ*, the successor function of arity $1, \sigma(n) = n +1$.
+* *ζ*, the zero function of arity $0, \zeta$( ) $= 0$;
+* *η*, the identity function of arity $1, \eta(n) = n$; and,
+* *σ*, the successor function of arity $1, \sigma(n) = n +1$.
 
 Now consider the following two operations:
 
-- **Composition**: if $f$ is a primitive recursive function of arity $a$, and $g_{1}, \ldots ,g_{a}$ are primitive recursive functions of arities $r_{1}, \ldots ,r_{a}$, and $k\in \mathbf{N}$, then the following is a primitive recursive function of arity $k$: $$ h(x_{1}, \ldots ,x_{k}) = f(g_{1}(w_{1}), \ldots ,g_{a}(w_{a})), $$ where each $w_{i}$ is a list of $r_{i}$ arguments, perhaps with repetition, from $x_{1}, \ldots ,x_{k}$; and,
-- **Primitive recursion**: if $f$ and $g$ are primitive recursive functions of arity $k$ and $k+2$, respectively, then there is a primitive recursive function, $h$, of arity $k+1$ satisfying the following conditions: $$\begin{align} h(0,x_{1},\ldots ,x_{k}) &= f(x_{1},\ldots ,x_{k}); \text{ and,} \\ h(n+1,x_{1},\ldots ,x_{k}) &= g(h(n,x_{1},\ldots ,x_{k}), n,x_{1},\ldots ,x_{k}). \end{align}$$
+* **Composition**: if $f$ is a primitive recursive function of arity $a$, and $g_{1}, \ldots ,g_{a}$ are primitive recursive functions of arities $r_{1}, \ldots ,r_{a}$, and $k\in \mathbf{N}$, then the following is a primitive recursive function of arity $k$: $$ h(x_{1}, \ldots ,x_{k}) = f(g_{1}(w_{1}), \ldots ,g_{a}(w_{a})), $$ where each $w_{i}$ is a list of $r_{i}$ arguments, perhaps with repetition, from $x_{1}, \ldots ,x_{k}$; and,
+* **Primitive recursion**: if $f$ and $g$ are primitive recursive functions of arity $k$ and $k+2$, respectively, then there is a primitive recursive function, $h$, of arity $k+1$ satisfying the following conditions: $$\begin{align} h(0,x_{1},\ldots ,x_{k}) &= f(x_{1},\ldots ,x_{k}); \text{ and,} \\ h(n+1,x_{1},\ldots ,x_{k}) &= g(h(n,x_{1},\ldots ,x_{k}), n,x_{1},\ldots ,x_{k}). \end{align}$$
 
 Here composition is the natural way to combine functions, and primitive recursion is a restricted kind of recursion in which $h$ with first argument $n+1$ is defined in terms of $h$ with first argument $n$, and all the other arguments unchanged.
 
@@ -275,7 +276,7 @@ The class NP is very important practically and philosophically. It is the class 
 
 The boolean satisfiability problem, SAT, was the first problem proved NP complete [Cook, 1971][^cook-1971], i.e., it is a hardest NP problem. The fact that SAT is NP complete means that all problems in NP are reducible to SAT. Over the years, researchers have built very efficient SAT solvers which can quickly solve many SAT instances – i.e., find a satisfying assignment or prove that there is none -- even for instances with millions of variables. Thus, SAT solvers are being used as general purpose problem solvers. On the other hand, there are known classes of small instances for which current SAT solvers fail. Thus part of the P versus NP question concerns the practical and theoretical complexity of SAT [Nordström, 2015][^nordström-2015].
 
-There is an extensive theory of computational complexity. This entry briefly describes the area, putting it into the context of the question of what is computable in principle versus in practice. For readers interested in learning more about complexity, there are excellent books, for example, [Papadimitriou, 1994][^papadimitriou-1994] and [Arora and Barak, 2009][^arora-2009]. There is also the entry on Computational Complexity Theory.
+There is an extensive theory of computational complexity. This entry briefly describes the area, putting it into the context of the question of what is computable in principle versus in practice. For readers interested in learning more about complexity, there are excellent books, for example, [Papadimitriou, 1994][^papadimitriou-1994] and [Arora and Barak, 2009][^arora-2009]. There is also the entry on [Computational Complexity Theory](../c/computational-complexity.md).
 
 ## References（引用注释）
 
@@ -283,20 +284,16 @@ There is an extensive theory of computational complexity. This entry briefly des
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computability). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/computability/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=computability&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/computability/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/computability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=computability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/computability/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Descriptive Complexity](http://people.cs.umass.edu/~immerman/descriptive_complexity.html): a webpage describing research in Descriptive Complexity which is Computational Complexity from a Logical Point of View (with a diagram showing the World of Computability and Complexity). Maintained by Neil Immerman, University of Massachusetts, Amherst.
-- [Mass, Size, and Density of the Universe](http://www.cs.umass.edu/~immerman/stanford/universe.html), from the National Solar Observatory/Sacramento Peak.
+* [Descriptive Complexity](http://people.cs.umass.edu/~immerman/descriptive_complexity.html): a webpage describing research in Descriptive Complexity which is Computational Complexity from a Logical Point of View (with a diagram showing the World of Computability and Complexity). Maintained by Neil Immerman, University of Massachusetts, Amherst.
+* [Mass, Size, and Density of the Universe](http://www.cs.umass.edu/~immerman/stanford/universe.html), from the National Solar Observatory/Sacramento Peak.
 
 ## Related Entries
 
-Church, Alonzo: logic, contributions to | Church-Turing Thesis | computational complexity theory | Gödel, Kurt | quantum theory: quantum computing | recursive functions | set theory | Turing, Alan | Turing machines
+Church, Alonzo: logic, contributions to | [Church-Turing Thesis](../c/church-turing.md) | [computational complexity theory](../c/computational-complexity.md) | [Gödel, Kurt](../g/goedel.md) | [quantum theory: quantum computing](../q/qt-quantcomp.md) | [recursive functions](../r/recursive-functions.md) | [set theory](../s/set-theory.md) | [Turing, Alan](../t/turing.md) | [Turing machines](../t/turing-machine.md)
 
 [^allender-2009]: Allender, E., M. Bauland, N. Immerman, H. Schnoor and H. Vollmer, 2009, “The Complexity of Satisfiability Problems: Refining Schaefer’s Theorem”, *Journal of Computer and System Science* 75(4): 245–254.
 

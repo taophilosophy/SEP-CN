@@ -1,4 +1,5 @@
 # Mysticism in Arabic and Islamic Philosophy
+
 **First published Sat Mar 7, 2009; substantive revision Tue Jan 19, 2021**
 
 *Aminrazavi, Mehdi*
@@ -215,19 +216,15 @@ The impact of mysticism on Islamic philosophy has been so profound that it has c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-mysticism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-mysticism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-mysticism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-mysticism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-mysticism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-mysticism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-mysticism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-mysticism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Islamic Philosophy Online](http://www.muslimphilosophy.com/), host for *The Journal of Islamic Philosophy*.
+* [Islamic Philosophy Online](http://www.muslimphilosophy.com/), host for *The Journal of Islamic Philosophy*.
 
 ## Related Entries
 
-al-Farabi | al-Ghazali | Ibn ‘Arabī | Ibn Sina [Avicenna] | Ikhwān al-Safā’ | Mulla Sadra | mysticism | Suhrawardi
+[al-Farabi](../a/al-farabi.md) | [al-Ghazali](../a/al-ghazali.md) | [Ibn ‘Arabī](../i/ibn-arabi.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Ikhwān al-Safā’](../i/ikhwan-al-safa.md) | [Mulla Sadra](../m/mulla-sadra.md) | [mysticism](../m/mysticism.md) | [Suhrawardi](../s/suhrawardi.md)
 
 ## Notes（原文脚注）
 

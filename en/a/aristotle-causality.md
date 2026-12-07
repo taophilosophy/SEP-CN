@@ -1,4 +1,5 @@
 # Aristotle on Causality
+
 **First published Wed Jan 11, 2006; substantive revision Tue Mar 7, 2023**
 
 *Falcon, Andrea*
@@ -27,10 +28,10 @@ This last statement calls for a few words of elaboration. To be sure, not all wh
 
 In *Physics* II 3 and *Metaphysics* V 2, Aristotle offers his general account of the four causes. This account is general in the sense that it applies to everything that requires an explanation, including artistic production and human action. Here Aristotle recognizes four different explanatory roles that a thing can play. As a result, there are four different (kinds of) causes :
 
-- *The material cause* or that which is given in reply to the question “What is it made out of?” What is singled out in the answer need not be material objects such as bricks, stones, or planks. By Aristotle’s lights, A and B are the material cause of the syllable BA.
-- *The formal cause* or that which is given in reply to the question “"What is it?”. What is singled out in the answer is the essence or the what-it-is-to-be something.
-- *The efficient cause* or that which is given in reply to the question: “Where does change (or motion) come from?”. What is singled out in the answer is the whence of change (or motion).
-- *The final cause* is that which is given in reply to the question: “What is its good?”. What is singled out in the answer is that for the sake of which something is done or takes place.
+* *The material cause* or that which is given in reply to the question “What is it made out of?” What is singled out in the answer need not be material objects such as bricks, stones, or planks. By Aristotle’s lights, A and B are the material cause of the syllable BA.
+* *The formal cause* or that which is given in reply to the question “"What is it?”. What is singled out in the answer is the essence or the what-it-is-to-be something.
+* *The efficient cause* or that which is given in reply to the question: “Where does change (or motion) come from?”. What is singled out in the answer is the whence of change (or motion).
+* *The final cause* is that which is given in reply to the question: “What is its good?”. What is singled out in the answer is that for the sake of which something is done or takes place.
 
 All the four (kinds of) causes may enter in a non-coincidental way in the explanation of something. Consider the production of an artifact like a bronze statue. The bronze enters in the explanation of the production of the statue as *the material cause*. Note that the bronze is not only the material out of which the statue is made but it is also the subject of change, that is, the thing that undergoes the change and results in a statue. The bronze is melted and poured in order to acquire a new shape, the shape of the statue. This shape enters in the explanation of the production of the statue as *the formal cause*. However, an adequate explanation of the production of a statue requires also a reference to *the efficient cause* or the principle that produces the statue. For Aristotle, this principle is the art of bronze-casting the statue (*Phys*. II 3, 195 a 6–8. Cf. *Metaph*. V 2, 1013 b 6–9).
 
@@ -102,23 +103,23 @@ Consider, briefly, the case of Aristotle’s *Metaphysics*. Here Aristotle is se
 
 ## 8. Glossary of Aristotelian Terminology
 
-- account: *logos*
-- art: *technê*
-- artisan: *technitês*, *demiourgos*
-- cause: *aitia*, *aition*
-- difficulty: *aporia*
-- end: *telos*
-- essence: *to ti ên einai*
-- form: *eidos*
-- generation: *genesis*
-- goal: *telos*
-- knowledge: *epistêmê*
-- hypothesis: *hypothesis*
-- necessity: *anankê*
-- principle: *archê*
-- substance:*ousia*
-- why: *dia ti, dioti*
-- wisdom: *sophia*
+* account: *logos*
+* art: *technê*
+* artisan: *technitês*, *demiourgos*
+* cause: *aitia*, *aition*
+* difficulty: *aporia*
+* end: *telos*
+* essence: *to ti ên einai*
+* form: *eidos*
+* generation: *genesis*
+* goal: *telos*
+* knowledge: *epistêmê*
+* hypothesis: *hypothesis*
+* necessity: *anankê*
+* principle: *archê*
+* substance:*ousia*
+* why: *dia ti, dioti*
+* wisdom: *sophia*
 
 ## References（引用注释）
 
@@ -136,19 +137,15 @@ Consider, briefly, the case of Aristotle’s *Metaphysics*. Here Aristotle is se
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-causality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-causality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-causality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-causality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-causality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-causality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-causality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-causality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Form and Function: Aristotle’s Four Causes](http://www.historyofphilosophy.net/aristotle-four-causes), Podcast: *The History of Philosophy ... without any gaps*, by Peter Adamson.
+* [Form and Function: Aristotle’s Four Causes](http://www.historyofphilosophy.net/aristotle-four-causes), Podcast: *The History of Philosophy ... without any gaps*, by Peter Adamson.
 
 ## Related Entries
 
-Aristotle, General Topics: logic | Aristotle, General Topics: metaphysics | Aristotle, General Topics: psychology | causation: medieval theories of | *episteme* and *techne* [= scientific knowledge and expertise]
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [causation: medieval theories of](../c/causation-medieval.md) | [*episteme* and *techne* \[= scientific knowledge and expertise\]](../e/episteme-techne.md)
 
 ### Acknowledgments
 

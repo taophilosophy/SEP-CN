@@ -1,4 +1,5 @@
 # Marsilio Ficino
+
 **First published Thu Jun 9, 2011; substantive revision Tue May 28, 2024**
 
 *Celenza, Christopher S.*
@@ -113,19 +114,15 @@ As the new science took hold in the seventeenth century and as, in the eighteent
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ficino). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ficino/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ficino&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ficino/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ficino" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ficino/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ficino&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ficino/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Société Marsile Ficin](http://www.ficino.it)”, maintained by Stéphane Toussaint.
+* “[Société Marsile Ficin](http://www.ficino.it)”, maintained by Stéphane Toussaint.
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Neoplatonism | Pico della Mirandola, Giovanni | Plato | Plotinus | Porphyry | Proclus
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Neoplatonism](../n/neoplatonism.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md)
 
 [^philebum-1975]: [FCPh] *In Philebum*. Translated in *The Philebus Commentary* (Center for Medieval and Renaissance Studies 9), Latin and English, M.J.B. Allen (ed./tr.), Berkeley, CA: University of California Press, 1975. Reprinted Tempe, Arizona: MRTS, 2000.
 

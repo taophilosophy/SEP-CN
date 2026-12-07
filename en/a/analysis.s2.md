@@ -2,17 +2,17 @@
 
 > （《analysis》词条补充材料，源：plato.stanford.edu/entries/analysis/s2.html）
 
-#### Supplement to Analysis
+## Supplement to Analysis
 
 ## Ancient Conceptions of Analysis
 
-- 1. Introduction
-- 2. Ancient Greek Geometry
-- 3. Plato
-- 4. Aristotle
-- 5. Ancient Chinese Philosophy
-- 6. Ancient Indian Philosophy
-- 7. Conclusion
+* 1\. Introduction
+* 2\. Ancient Greek Geometry
+* 3\. Plato
+* 4\. Aristotle
+* 5\. Ancient Chinese Philosophy
+* 6\. Ancient Indian Philosophy
+* 7\. Conclusion
 
 ### 1. Introduction
 
@@ -68,14 +68,13 @@ Just as it is in Euclidean geometry, however, the regressive conception of analy
 
 While the *Prior Analytics* is concerned with the theory of the syllogism in general, the *Posterior Analytics* is concerned with one particular type of syllogism, the demonstrative or scientific syllogism. A demonstrative syllogism is “one in virtue of which, by having it, we understand something” (71b17–19), that is, one in which the premises are “true and primitive and immediate and more familiar than and prior to and explanatory of the conclusion” (71b21–2). Aristotle distinguishes between understanding ‘the fact’ (*to hoti*) and understanding ‘the reason why’ (*to dioti*). He gives the example of the following two syllogisms (I, 13):
 
-> | <table> <tbody> <tr> <td><em>First Syllogism</em></td> </tr> <tr> <td>The planets do not twinkle</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">What does not twinkle is near</td> </tr> <tr> <td>The planets are near</td> </tr> </tbody> </table> |   | <table> <tbody> <tr> <td><em>Second Syllogism</em></td> </tr> <tr> <td>The planets are near</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">What is near does not twinkle</td> </tr> <tr> <td>The planets do not twinkle</td> </tr> </tbody> </table> |
-> | --- | --- | --- |
+> <table> <tbody> <tr> <td> <table> <tbody> <tr> <td><em>First Syllogism</em></td> </tr> <tr> <td>The planets do not twinkle</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">What does not twinkle is near</td> </tr> <tr> <td>The planets are near</td> </tr> </tbody> </table> </td> <td>&nbsp;</td> <td> <table> <tbody> <tr> <td><em>Second Syllogism</em></td> </tr> <tr> <td>The planets are near</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">What is near does not twinkle</td> </tr> <tr> <td>The planets do not twinkle</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
 
 Both are valid arguments, but whilst the first merely ‘gives the fact’, the second ‘gives the reason why’, that is, the second provides an explanation of what is stated in the conclusion in terms of the more basic facts expressed by the premises. That the planets do not twinkle is hardly an explanation of why they are near; but that they are near, according to Aristotle, is (part of) an explanation of why they do not twinkle (78a23–b3).
 
 This distinction, and indeed the model of explanation involved here, was to play a crucial role in subsequent conceptions of analysis. For causal explanation itself became identified with logical deduction, and the movement from cause to effect was represented as the passage from premises to conclusion in a logical argument, and the finding of the cause of something as a matter of determining appropriate premises—something which could itself be done in a logical argument. On this conception, then, there could be a logic of discovery as well as a logic of proof. In the first case above, we start with an effect (the planets not twinkling) and determine its cause (the planets being near) by finding an appropriate additional premise, and in the second case, having determined the cause, we reverse the process to display the passage from cause to effect. The first was understood as *analysis*, providing a method of discovery, and the second as *synthesis*, providing a method of proof. Such a conception presupposes that the steps are reversible (i.e., in this case, the convertibility of ‘What does not twinkle is near’ and ‘What is near does not twinkle’), but with this assumption, there is a nice symmetry between analysis and synthesis. This conception of analysis and synthesis was to take center stage in the European Renaissance and early modern period.
 
-For more on the *Analytics*, see the entry on Aristotle’s Logic. For an account of ancient Greek and Latin logic, more generally, see the entry on Ancient Logic.
+For more on the *Analytics*, see the entry on [Aristotle’s Logic](../a/aristotle-logic.md). For an account of ancient Greek and Latin logic, more generally, see the entry on [Ancient Logic](../l/logic-ancient.md).
 
 Annotated Bibliography, §2.4
 
@@ -99,7 +98,7 @@ According to the Mohists, then, reasoning consists in ‘going back’ to someth
 
 In summary, then, there are points of connection between ancient Greek analytic methodologies and ancient Chinese methodologies, and the connections help throw light on both sets of methodologies. There is value in describing some of the Chinese methodologies and philosophies as ‘analytic’ to direct us to these connections, but it is important to understand them in detail to appreciate the deeper differences as well as surface similarities, and there is increasing scholarship to help us do just this. (Good places to start include the works by Fraser cited in §2.5 of the annotated bibliography and the chapters in Fung 2020; see also Harbsmeier 1998.)
 
-For more detailed discussion, see the entries on Logic and Language in Early Chinese Philosophy, Mohism, and Mohist Canons.
+For more detailed discussion, see the entries on [Logic and Language in Early Chinese Philosophy](../c/chinese-logic-language.md), [Mohism](../m/mohism.md), and [Mohist Canons](../m/mohist-canons.md).
 
 Annotated Bibliography, §2.5
 
@@ -139,7 +138,7 @@ There is a crucial difference, however, between Aristotle and the Nyāya logicia
 
 Anyone who engages with the Nyāya school of Indian philosophy, and their debates with the Buddhists, in particular, cannot fail to appreciate their ‘analytic’ concerns. As Western philosophers finally recognize the Eurocentrism of much of their thinking today, and gradually take steps to overcome it, Indian philosophy will begin to take its long overdue and rightful place in a broader history of analytic philosophy.
 
-(For an excellent ‘analytic’ introduction to Indian philosophy, see Perrett 2015, which has chapters on knowledge, reasoning, and philosophy of language. For an introduction to Indian logic, see Matilal 1998a, and for a more detailed account, see Ganeri 2004 and the papers collected in Ganeri 2001a (which includes Matilal 1998a), and the entry on Logic in Classical Indian Philosophy.)
+(For an excellent ‘analytic’ introduction to Indian philosophy, see Perrett 2015, which has chapters on knowledge, reasoning, and philosophy of language. For an introduction to Indian logic, see Matilal 1998a, and for a more detailed account, see Ganeri 2004 and the papers collected in Ganeri 2001a (which includes Matilal 1998a), and the entry on [Logic in Classical Indian Philosophy](../l/logic-ancient.md).)
 
 Annotated Bibliography, §2.6
 

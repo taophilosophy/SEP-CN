@@ -2,15 +2,15 @@
 
 > （《chance-randomness》词条补充材料，源：plato.stanford.edu/entries/chance-randomness/algorithmic-randomness.html）
 
-#### Supplement to Chance versus Randomness
+## Supplement to Chance versus Randomness
 
 ## B. Further Details Concerning Algorithmic Randomness
 
-- B.1 Further Details Concerning Martin-Löf Randomness
-- B.1.1 Statistical Tests in Martin-Löf’s Framework
-- B.1.2 Relations between Martin-Löf Randomness, von Mises Randomness, and other Measure Theoretic Accounts, including Schnorr Randomness
-- B.1.3 Some Subtleties Involving Computable Measures
-- B.2 Lebesgue Measure and Effective Measure
+* B.1 Further Details Concerning Martin-Löf Randomness
+* B.1.1 Statistical Tests in Martin-Löf’s Framework
+* B.1.2 Relations between Martin-Löf Randomness, von Mises Randomness, and other Measure Theoretic Accounts, including Schnorr Randomness
+* B.1.3 Some Subtleties Involving Computable Measures
+* B.2 Lebesgue Measure and Effective Measure
 
 ### B.1 Further Details Concerning Martin-Löf Randomness
 

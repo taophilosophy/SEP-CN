@@ -1,4 +1,5 @@
 # Joseph Albo
+
 **First published Thu Jul 20, 2006; substantive revision Sun Apr 14, 2024**
 
 *Ehrlich, Dror, Weiss, Shira*
@@ -111,19 +112,15 @@ The second half of the fourth treatise of *Sefer ha-‘Ikkarim* presents Albo’
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=albo-joseph). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/albo-joseph/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=albo-joseph&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/albo-joseph/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=albo-joseph" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/albo-joseph/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=albo-joseph&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/albo-joseph/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Joseph Albo](http://www.jewishencyclopedia.com/view.jsp?artid=1084&letter=A), entry by Kaufmann Kohler and Emil Hirsch at JewishEncyclopedia.com
+* [Joseph Albo](http://www.jewishencyclopedia.com/view.jsp?artid=1084&letter=A), entry by Kaufmann Kohler and Emil Hirsch at JewishEncyclopedia.com
 
 ## Related Entries
 
-Aquinas, Thomas | Crescas, Hasdai | evil: problem of | Halevi, Judah | Ibn Rushd [Averroes] | Maimonides | Mendelssohn, Moses | nature of law: natural law theories | prophecy | providence, divine | Spinoza, Baruch | time
+[Aquinas, Thomas](../a/aquinas.md) | [Crescas, Hasdai](../c/crescas.md) | [evil: problem of](../e/evil.md) | [Halevi, Judah](../h/halevi.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Maimonides](../m/maimonides.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [prophecy](../p/prophecy.md) | [providence, divine](../p/providence-divine.md) | [Spinoza, Baruch](../s/spinoza.md) | [time](../t/time.md)
 
 [^albo-1929]: Albo, Joseph, 1929, *Sefer ha-‘Ikkarim* [Book of Principles], I. Husik (trans. and ed.), Philadelphia: The Jewish Publication Society of America.
 

@@ -1,4 +1,5 @@
 # Dai Zhen
+
 **First published Fri May 2, 2025**
 
 *Chong, Frank Y. C., Fraser, Chris*
@@ -29,11 +30,11 @@ Dai passed the provincial civil service examination in 1762 at the age of 40, fi
 
 Before his unexpected death, Dai completed what he considered his greatest work, the philosophical masterpiece *Mengzi Ziyi Shuzheng* 孟子字義疏證 (*Evidential Commentary on the Meaning of Terms in the Mencius*). He spent over a decade revising this book, possibly starting as early as 1765, and completed the first draft in 1772, when he feigned illness to take leave and write it. Various early drafts were circulated among his friends and associates, resulting in many different versions. For instance, Dai’s *Xuyan* 緒言 (*Prologue*) is believed to be one of the early drafts of the *Evidential Commentary*. Dai’s dedication to revising this work stemmed from a writing principle he adopted from Fang Muru 方楘如: “Being good at composing is not as good as being good at revising, and being good at revising is not as good as being good at deleting” (DZQS 7, 204). The *Evidential Commentary* was meant to be part of an ambitious project Dai was unable to finish, to be called *Qijing Xiaoji* 七經小記 (*Remarks on the Seven Classics*). The “seven classics” referred to the *Odes* (*Shi* 詩), *Documents* (*Shu* 書), *Rites* (*Li* 禮), *Changes* (*Yi* 易), *Annals* (*Chunqiu* 春秋), *Analects*, and *Mencius*, which Dai believed jointly conveyed the *dao*. The *Remarks* was to be divided into five parts, approaching the seven classics from five perspectives, namely
 
-- *Xugupian* 訓詁篇 (containing works in philology and phonology),
-- *Yuanxiangpian* 原象篇 (mathematics and astronomy),
-- *Xuelipian* 學禮篇 (rituals and institutions),
-- *Shuidipian* 水地篇 (geography and chorography), and
-- *Yuanshanpian* 原善篇 (philosophy, construed primarily as ethics and metaethics).
+* *Xugupian* 訓詁篇 (containing works in philology and phonology),
+* *Yuanxiangpian* 原象篇 (mathematics and astronomy),
+* *Xuelipian* 學禮篇 (rituals and institutions),
+* *Shuidipian* 水地篇 (geography and chorography), and
+* *Yuanshanpian* 原善篇 (philosophy, construed primarily as ethics and metaethics).
 
 All of Dai’s works can be categorized into these five areas. For example, his *Illustrated Research on Artisans’ Records* fits under the *Xuelipian*, his *Commentaries on the Water Classic* belong under *Shuidipian*, and his *Evidential Commentary on the Meaning of Terms of the Mencius* falls under *Yuanshanpian*. The relationship between these five areas can be inferred from Dai’s methodology, by which evidential learning is the means to discover the *dao*. Research in the first four areas serves as the foundation for work in the fifth (philosophy).[^note-2]
 
@@ -277,21 +278,17 @@ Works by Dai Zhen 戴震.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dai-zhen). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dai-zhen/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dai-zhen&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dai-zhen/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dai-zhen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dai-zhen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dai-zhen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dai-zhen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Chinese Text Project](https://ctext.org/), a large database of Chinese philosophical texts, translations, and other resources edited by Donald Sturgeon
-- [List of China-related links](https://sangle.web.wesleyan.edu/china.html), maintained by Stephen C. Angle (Wesleyan University)
-- [Hong Kong Society for Humanistic Philosophy](http://hksh.site/e-index.html)
+* [Chinese Text Project](https://ctext.org/), a large database of Chinese philosophical texts, translations, and other resources edited by Donald Sturgeon
+* [List of China-related links](https://sangle.web.wesleyan.edu/china.html), maintained by Stephen C. Angle (Wesleyan University)
+* [Hong Kong Society for Humanistic Philosophy](http://hksh.site/e-index.html)
 
 ## Related Entries
 
-Chinese Confucianism: Modern Confucianism | Chinese Philosophy: ethics | Chinese Philosophy: metaphysics | Chinese Philosophy: Qing philosophy | Chinese Philosophy: Song-Ming Confucianism | comparative philosophy: Chinese and Western | Mencius Wang Yangming | Zhu Xi
+[Chinese Confucianism: Modern Confucianism](../c/confucianism-modern.md) | [Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: metaphysics](../c/chinese-metaphysics.md) | [Chinese Philosophy: Qing philosophy](../q/qing-philosophy.md) | [Chinese Philosophy: Song-Ming Confucianism](../s/song-ming-confucianism.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [Mencius](../m/mencius.md) [Wang Yangming](../w/wang-yangming.md) | Zhu Xi
 
 ## Notes（原文脚注）
 

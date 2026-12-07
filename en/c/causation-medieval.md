@@ -1,4 +1,5 @@
 # Medieval Theories of Causation
+
 **First published Fri Aug 10, 2001; substantive revision Mon Apr 23, 2018**
 
 *White, Graham*
@@ -123,11 +124,7 @@ The medieval literature is far from unanimous on these questions. William of Ock
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/causation-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=causation-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/causation-medieval/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/causation-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -135,7 +132,7 @@ The medieval literature is far from unanimous on these questions. William of Ock
 
 ## Related Entries
 
-Buridan, John [Jean] | Duns Scotus, John | Marsilius of Inghen | Ockham [Occam], William | Olivi, Peter John | Oresme, Nicole
+[Buridan, John \[Jean\]](../b/buridan.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Marsilius of Inghen](../m/marsilius-inghen.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Olivi, Peter John](../o/olivi.md) | [Oresme, Nicole](../n/nicole-oresme.md)
 
 [^john-1942]: John Buridan, *Quaestiones super Libros Quattuor de Caelo et Mundo*, ed. E. A. Moody, Cambridge, MA: Medieval Academy of America, 1942.
 

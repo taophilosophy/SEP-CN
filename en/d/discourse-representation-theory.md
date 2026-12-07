@@ -1,4 +1,5 @@
 # Discourse Representation Theory
+
 **First published Tue May 22, 2007; substantive revision Thu Jul 11, 2024**
 
 *Geurts, Bart, Beaver, David I., Maier, Emar*
@@ -13,10 +14,10 @@ Two features that set DRT apart from other varieties of dynamic semantics is tha
 
 A theory of the DRT family consists of the following ingredients:
 
-- A formal definition of the representation language, consisting of:
-- a recursive definition of the set of all well-formed DRSs, and
-- a model-theoretic semantics for the members of this set;
-- a construction procedure, which specifies how to extend a given DRS when a sentence comes in.
+* A formal definition of the representation language, consisting of:
+* a recursive definition of the set of all well-formed DRSs, and
+* a model-theoretic semantics for the members of this set;
+* a construction procedure, which specifies how to extend a given DRS when a sentence comes in.
 
 Technically, this is very similar to earlier work in formal semantics, with two exceptions: the interpretation process always takes the previous discourse into account, and the level of semantic representations is claimed to be essential. What has worried some semanticists is not so much the fact that DRSs are mental representations, but that an additional level is needed, and used in ways that render the theory non-compositional; we will return to this issue in Section 7.
 
@@ -40,7 +41,7 @@ It is fairly obvious that the bound-variable construal of pronouns is subject to
 
 > *A* c-commands *B* iff *B* is, or is contained in, a sister constituent of *A*’s.
 
-The constituent structure of sentence [2] is [_{S} [_{NP} No farmer][_{VP} beat [_{NP} his donkey]]]. Here the pronoun is contained in the sister of its antecedent, so the c-command constraint is met. In [3] “no farmer” does not c-command “his”, and so we predict, correctly, that the pronoun cannot be bound.
+The constituent structure of sentence [2] is [<sub>S</sub> [<sub>NP</sub> No farmer][<sub>VP</sub> beat [<sub>NP</sub> his donkey]]]. Here the pronoun is contained in the sister of its antecedent, so the c-command constraint is met. In [3] “no farmer” does not c-command “his”, and so we predict, correctly, that the pronoun cannot be bound.
 
 **[3]**
 
@@ -92,7 +93,7 @@ Every farmer who owns a donkey beats it.
 
 These are the infamous “donkey sentences” that were already discussed by scholastic philosophers, and in modern times were reintroduced into philosophy by Geach (1962)[^geach-1962]. In these cases it is obvious that the pronouns don’t refer, so they can’t be coreferential with their antecedents, either. Nor are the pronouns bound by their antecedents, for they aren’t c-commanded by them. The constituent structure of [7b] is roughly as follows:
 
-> [_{S} [_{NP} Every [_{N} farmer who owns [_{NP} a donkey]]] [_{VP} beats it]]
+> [<sub>S</sub> [<sub>NP</sub> Every [<sub>N</sub> farmer who owns [<sub>NP</sub> a donkey]]] [<sub>VP</sub> beats it]]
 
 Whatever the syntactical details, “a donkey” is too deeply embedded for it to c-command “it”. The same goes for [7a]. Hence, the neuter pronouns in [7a,b] cannot be construed as bound variables.
 
@@ -302,15 +303,15 @@ The choice between these formats is one of convenience, and does not have any th
 
 Accessibility is a relation between DRSs that is transitive and reflexive, i.e., it is a preorder. More in particular, it is the smallest preorder for which the following holds, for all DRSs $K$, $K'$, and $K''$: if $\textit{Con}_{K}$ contains a condition of the form …
 
-- $\cb{\neg} K',$ then $K$ is accessible to $K'$
-- $K'\cb{\lor} K'',$ then $K$ is accessible to $K'$ and $K''$
-- $K' \cb{\rightarrow} K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
-- $K'(\cb{\forall} x)K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
+* $\cb{\neg} K',$ then $K$ is accessible to $K'$
+* $K'\cb{\lor} K'',$ then $K$ is accessible to $K'$ and $K''$
+* $K' \cb{\rightarrow} K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
+* $K'(\cb{\forall} x)K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
 
 To illustrate, in the following schematic representations, every DRS is accessible to all and only those DRSs whose number doesn’t precede its own (so every DRS is accessible to itself):
 
-- $\cb{[_{1} \ldots [_{2} \ldots ](\forall x)[_{3} \ldots \neg [_{4} \ldots ] ] ]}$
-- $\cb{[_{1} \ldots [_{2} \ldots ] \rightarrow [_{3} \ldots \neg [_{4} \ldots ] ] ]}$
+* $\cb{[_{1} \ldots [_{2} \ldots ](\forall x)[_{3} \ldots \neg [_{4} \ldots ] ] ]}$
+* $\cb{[_{1} \ldots [_{2} \ldots ] \rightarrow [_{3} \ldots \neg [_{4} \ldots ] ] ]}$
 
 The **accessible domain** of a DRS $K,$ $A_{K},$ is the set of discourse referents that occur in some $K'$ that is accessible to $K$, i.e., $A_{K} = \{x : K'$ is accessible to $K$ and $x \in U_{K'}\}.$ The main constraint which DRT imposes on the interpretation of anaphora is this:
 
@@ -346,7 +347,7 @@ $f$ verifies a DRS $K$ iff $f$ verifies all conditions in $\textit{Con}_{K}.$ $f
 
 The last clause gives a strong interpretation to universal duplex conditions (cf. Section 3.2); the weak interpretation is obtainable as follows:
 
-- $f$ verifies $K(\cb{\forall }x)K'$ iff, for all individuals $d \in D_{M}$ for which there is a $g$ such that $f[K]g,$ $g(x) = d,$ and $g$ verifies $K$, there is an $h$ such that $g$[K']h\\) and $h$ verifies $K'.$
+* $f$ verifies $K(\cb{\forall }x)K'$ iff, for all individuals $d \in D_{M}$ for which there is a $g$ such that $f[K]g,$ $g(x) = d,$ and $g$ verifies $K$, there is an $h$ such that $g$[K']h\\) and $h$ verifies $K'.$
 
 A DRS is true in a given model iff we can find a verifying embedding for it, as follows:
 
@@ -621,14 +622,14 @@ Representationalism and compositionality are issues that have produced great dis
 
 ## 8. Further reading
 
-- **General introductions:** Kamp and Reyle (1993), Kamp (1995)[^kamp-1995], Blackburn and Bos (2005), van Eijck (2006)[^eijck-2006], van Eijck and Kamp (1997), Kamp et al. (2011).
-- **Donkey anaphora:** Heim (1990)[^heim-1990], Evans (1980)[^evans-1980], Neale (1990)[^neale-1990], Kanazawa (1994)[^kanazawa-1994], Geurts (2002)[^geurts-2002], Krifka (1996)[^krifka-1996].
-- **Presupposition:** van der Sandt (1992)[^sandt-1992], Geurts (1999)[^geurts-1999], Beaver (2002)[^beaver-2002], Beaver and Zeevat (2007), Kamp (2001a)[^kamp-2001a], Kamp and Roßdeutscher (1994), Krahmer (1998)[^krahmer-1998].
-- **Tense and aspect:** Kamp and Reyle (1993), Kamp et al. (2011), Partee (1984)[^partee-1984].
-- **Quantification and plurality:** Kamp and Reyle (1993).
-- **Attitude reports:** Asher (1986, 1989)[^asher-1986][^asher-1989], Zeevat (1996)[^zeevat-1996], Kamp (1990)[^kamp-1990], Geurts (1999)[^geurts-1999], Maier (2009b)[^maier-2009b].
-- **Discourse structure and SDRT:** Asher (1993)[^asher-1993], Asher and Lascarides (2003), van Leusen (2007)[^leusen-2007].
-- **Inference systems for DRT:** Kamp and Reyle (1996), Saurer (1993)[^saurer-1993].
+* **General introductions:** Kamp and Reyle (1993), Kamp (1995)[^kamp-1995], Blackburn and Bos (2005), van Eijck (2006)[^eijck-2006], van Eijck and Kamp (1997), Kamp et al. (2011).
+* **Donkey anaphora:** Heim (1990)[^heim-1990], Evans (1980)[^evans-1980], Neale (1990)[^neale-1990], Kanazawa (1994)[^kanazawa-1994], Geurts (2002)[^geurts-2002], Krifka (1996)[^krifka-1996].
+* **Presupposition:** van der Sandt (1992)[^sandt-1992], Geurts (1999)[^geurts-1999], Beaver (2002)[^beaver-2002], Beaver and Zeevat (2007), Kamp (2001a)[^kamp-2001a], Kamp and Roßdeutscher (1994), Krahmer (1998)[^krahmer-1998].
+* **Tense and aspect:** Kamp and Reyle (1993), Kamp et al. (2011), Partee (1984)[^partee-1984].
+* **Quantification and plurality:** Kamp and Reyle (1993).
+* **Attitude reports:** Asher (1986, 1989)[^asher-1986][^asher-1989], Zeevat (1996)[^zeevat-1996], Kamp (1990)[^kamp-1990], Geurts (1999)[^geurts-1999], Maier (2009b)[^maier-2009b].
+* **Discourse structure and SDRT:** Asher (1993)[^asher-1993], Asher and Lascarides (2003), van Leusen (2007)[^leusen-2007].
+* **Inference systems for DRT:** Kamp and Reyle (1996), Saurer (1993)[^saurer-1993].
 
 ## References（引用注释）
 
@@ -636,11 +637,7 @@ Representationalism and compositionality are issues that have produced great dis
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discourse-representation-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/discourse-representation-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=discourse-representation-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/discourse-representation-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discourse-representation-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/discourse-representation-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=discourse-representation-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/discourse-representation-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -648,7 +645,7 @@ Representationalism and compositionality are issues that have produced great dis
 
 ## Related Entries
 
-anaphora | compositionality | descriptions | events | indexicals | presupposition | semantics: dynamic
+[anaphora](../a/anaphora.md) | [compositionality](../c/compositionality.md) | [descriptions](../d/descriptions.md) | [events](../e/events.md) | [indexicals](../i/indexicals.md) | [presupposition](../p/presupposition.md) | [semantics: dynamic](../d/dynamic-semantics.md)
 
 ### Acknowledgments
 

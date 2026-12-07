@@ -1,4 +1,5 @@
 # Epistemology in Chinese Philosophy
+
 **First published Fri Sep 26, 2014; substantive revision Wed Mar 26, 2025**
 
 *Rošker, Jana*
@@ -273,26 +274,22 @@ In the above, “CTP” refers to the Chinese Text Project.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-epistemology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/chinese-epistemology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=chinese-epistemology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/chinese-epistemology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chinese-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chinese-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chinese-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Chinese Philosophical Etext Archive](http://sangle.web.wesleyan.edu/etext/), an excellent collection of original Chinese texts on classical Chinese philosophy from the pre-Qin till the Republican era, mostly containing Confucian or Confucian-inspired texts.]
-- [Internet Guide for Chinese Studies](http://www.sino.uni-heidelberg.de/igcs/), (Philosophy and Religion), edited by Hanno E. Lecher (Leiden University); a list of websites on Chinese and East Asian thought and literature.
-- [Chinese Classics](http://www.cnd.org/Classics/), a collection of classical Chinese literature, including pre-Qin philosophy.
-- [Chad Hansen’s Chinese philosophy pages](http://www.philosophy.hku.hk/ch/), edited by Chad Hansen (University of Hong Kong); contains segments of an interpretive theory of Classical Chinese philosophy that takes Daoism as the philosophical center, but also including the Mohist and Legalist school and the School of Names.
-- [Chinese philosophy links](http://cjfraser.net/links/), edited by Chris Fraser (University of Hong Kong); selected links pertaining to Chinese philosophy.
-- [Chinese Text Project](http://ctext.org/), Donald Sturgeon (University of Hong Kong), author and administrator; a wide range of texts, particularly those relating to Chinese philosophy, especially from pre-Qin and Han dynasty sources, but also including crucial texts from the post-Han era. In addition, it implies a dictionary search for each character. English and modern Chinese translations are also provided wherever copyright allows.
-- [Soothill, Edward and Lewis Hodous](http://mahajana.net/texts/kopia_lokalna/soothill-hodous.html), 2014, *A Dictionary of Chinese Buddhist Terms*, edited by Charles Muller.
-- Zhu Xi, “[Zhuzi yulei](http://sangle.web.wesleyan.edu/etext/song-qing/song-qing.html),” in Chinese Philosophical Etext Archive – Song through Qing Texts, Stephen C. Angle (ed.), 2014.
+* [Chinese Philosophical Etext Archive](http://sangle.web.wesleyan.edu/etext/), an excellent collection of original Chinese texts on classical Chinese philosophy from the pre-Qin till the Republican era, mostly containing Confucian or Confucian-inspired texts.]
+* [Internet Guide for Chinese Studies](http://www.sino.uni-heidelberg.de/igcs/), (Philosophy and Religion), edited by Hanno E. Lecher (Leiden University); a list of websites on Chinese and East Asian thought and literature.
+* [Chinese Classics](http://www.cnd.org/Classics/), a collection of classical Chinese literature, including pre-Qin philosophy.
+* [Chad Hansen’s Chinese philosophy pages](http://www.philosophy.hku.hk/ch/), edited by Chad Hansen (University of Hong Kong); contains segments of an interpretive theory of Classical Chinese philosophy that takes Daoism as the philosophical center, but also including the Mohist and Legalist school and the School of Names.
+* [Chinese philosophy links](http://cjfraser.net/links/), edited by Chris Fraser (University of Hong Kong); selected links pertaining to Chinese philosophy.
+* [Chinese Text Project](http://ctext.org/), Donald Sturgeon (University of Hong Kong), author and administrator; a wide range of texts, particularly those relating to Chinese philosophy, especially from pre-Qin and Han dynasty sources, but also including crucial texts from the post-Han era. In addition, it implies a dictionary search for each character. English and modern Chinese translations are also provided wherever copyright allows.
+* [Soothill, Edward and Lewis Hodous](http://mahajana.net/texts/kopia_lokalna/soothill-hodous.html), 2014, *A Dictionary of Chinese Buddhist Terms*, edited by Charles Muller.
+* Zhu Xi, “[Zhuzi yulei](http://sangle.web.wesleyan.edu/etext/song-qing/song-qing.html),” in Chinese Philosophical Etext Archive – Song through Qing Texts, Stephen C. Angle (ed.), 2014.
 
 ## Related Entries
 
-Chinese Philosophy: ethics | Chinese Philosophy: metaphysics | Chinese Philosophy: mind (heart-mind) | Chinese Philosophy: Mohism | Chinese Philosophy: Mohist Canons | comparative philosophy: Chinese and Western | Confucius | Daoism | Laozi | Mencius | Neo-Daoism | School of Names | Xunzi | Zhuangzi
+[Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: metaphysics](../c/chinese-metaphysics.md) | [Chinese Philosophy: mind (heart-mind)](../c/chinese-mind.md) | [Chinese Philosophy: Mohism](../m/mohism.md) | [Chinese Philosophy: Mohist Canons](../m/mohist-canons.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Laozi](../l/laozi.md) | [Mencius](../m/mencius.md) | [Neo-Daoism](../n/neo-daoism.md) | [School of Names](../s/school-names.md) | [Xunzi](../x/xunzi.md) | [Zhuangzi](../z/zhuangzi.md)
 
 [^gongsun-nd]: Gongsun Lonzi, *Pre-Qin and Han*, URL = <[http://ctext.org/gongsunlongzi](http://ctext.org/gongsunlongzi)>.
 

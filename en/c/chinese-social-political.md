@@ -1,4 +1,5 @@
 # Social and Political Thought in Chinese Philosophy
+
 **First published Thu Jul 21, 2016; substantive revision Thu Jan 13, 2022**
 
 *Angle, Stephen C.*
@@ -247,42 +248,38 @@ Philosophers have differed in their evaluations of Mou’s argument, but it can 
 
 ### Primary Texts
 
-| [DDJ] | *Dao De Jing*; see the entry on Laozi. |
-| --- | --- |
+| [DDJ] | *Dao De Jing*; see the entry on [Laozi](../l/laozi.md). |
+| ----- | ------------------------------------------------------- |
 | [GL] | *Greater Learning*: for a translation, see Wing-tsit Chan, *A Sourcebook in Chinese Philosophy*, Princeton: Princeton University Press, 1963. |
 | [GZ] | *Guanzi*; for a translation see W. Allyn Rickett (ed. and trans.), *Guanzi: Political, Economic, and Philosophical Essays from Early China*, Princeton: Princeton University Press, 1985. |
 | [HCT] | *Readings in Han Chinese Thought*, Mark Csikszentmihalyi (ed. and trans.), Indianapolis: Hackett Press, 2006. (Cited texts include Jia Yi, “Protecting and Tutoring” and “The Platform Steps”; Chao Cuo, “Responses to an Imperial Edict”; and Dong Zhongshu, “The Meaning of the Five Phases.”) |
-| [HFZ] | *Han Feizi*; for a translation, see *Han Fei Tzu: Basic Writings*, Burton Watrson (trans.), New York: Columbia University Press, 1964; and see the entry on Legalism in Chinese Philosophy. |
+| [HFZ] | *Han Feizi*; for a translation, see *Han Fei Tzu: Basic Writings*, Burton Watrson (trans.), New York: Columbia University Press, 1964; and see the entry on [Legalism in Chinese Philosophy](../c/chinese-legalism.md). |
 | [HHJ] | *Hu Hong Ji*; Hu Hong 胡宏, 《胡宏集》 [Collected Works of Hu Hong], Beijing: Zhonghua Shuju, 1987. |
-| [LY] | *Lunyu* (*Analects*); for a translation, see *The Original Analects*, E. Bruce and A. Taeko Brooks (eds. and trans.), New York: Columbia University Press, 1998; see the entry on [Confucius](https://plato.stanford.edu/entries/confucius/). |
-| [MC] | *Mencius* (or *Mengzi*); see the entry on Mencius. |
-| [MZ] | *Mozi*: for a translation, see *The Mozi: A Complete Translation*, Ian Johnston (trans.), New York: Columbia University Press, 2010; see the entry on [Mohism](https://plato.stanford.edu/entries/mohism/). |
+| [LY] | *Lunyu* (*Analects*); for a translation, see *The Original Analects*, E. Bruce and A. Taeko Brooks (eds. and trans.), New York: Columbia University Press, 1998; see the entry on [Confucius](../c/confucius.md). |
+| [MC] | *Mencius* (or *Mengzi*); see the entry on [Mencius](../m/mencius.md). |
+| [MZ] | *Mozi*: for a translation, see *The Mozi: A Complete Translation*, Ian Johnston (trans.), New York: Columbia University Press, 2010; see the entry on [Mohism](../m/mohism.md). |
 | [SBH] | Shen Buhai; Cited from the collection of fragments: Herrlee G. Creel, *Shen Pu-hai: A Chinese Political Philosopher of the Fourth Century B.C.*, Chicago: University of Chicago Press, 1974. |
-| [SJS] | *Book of Lord Shang*: for a translation, see Yuri Pines (ed. and trans.), *The Book of Lord Shang: Apologetics of State Power in Early China*, New York: Columbia University Press, 2017; see the entry on Legalism in Chinese Philosophy. |
-| [WJ] | Zhu Xi’s *Wenji* (Collected Writings); Zhu Xi 朱熹, 《朱 子全書》 [*Complete Works of Master Zhu*], Shanghai and Hefei: Shanghai Guji chubanshe and Anhui Jiaoyu chubanshe, 2002; see the entry on [Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/). |
-| [XZ] | *Xunzi*; for a translation, see *Xunzi: The Complete Text*, Eric L. Hutton (trans.), Princeton: Princeton University Press, 2014; see the entry on [Xunzi](https://plato.stanford.edu/entries/xunzi/). |
+| [SJS] | *Book of Lord Shang*: for a translation, see Yuri Pines (ed. and trans.), *The Book of Lord Shang: Apologetics of State Power in Early China*, New York: Columbia University Press, 2017; see the entry on [Legalism in Chinese Philosophy](../c/chinese-legalism.md). |
+| [WJ] | Zhu Xi’s *Wenji* (Collected Writings); Zhu Xi 朱熹, 《朱 子全書》 [*Complete Works of Master Zhu*], Shanghai and Hefei: Shanghai Guji chubanshe and Anhui Jiaoyu chubanshe, 2002; see the entry on [Zhu Xi](../z/zhu-xi.md). |
+| [XZ] | *Xunzi*; for a translation, see *Xunzi: The Complete Text*, Eric L. Hutton (trans.), Princeton: Princeton University Press, 2014; see the entry on [Xunzi](../x/xunzi.md). |
 | [YF] | Huang Zongxi’s “Yuan Fa” (“On Standards”); for a translation, see Huang Zongxi, “On Law”, in Justin Tiwald and Bryan W. Van Norden (ed.), *Readings in Later Chinese Philosophy: Han Dynasty to the 20th Century*, Cambridge: Hackett, 2014, 315–18. |
-| [ZZ] | *Zhuangzi*; for a translation, see *Zhuangzi: The Essential Writings*, Brook Ziporyn (trans.), Indianapolis: Hackett Press, 2009; see the entry on [Zhuangzi](https://plato.stanford.edu/entries/zhuangzi/). |
+| [ZZ] | *Zhuangzi*; for a translation, see *Zhuangzi: The Essential Writings*, Brook Ziporyn (trans.), Indianapolis: Hackett Press, 2009; see the entry on [Zhuangzi](../z/zhuangzi.md). |
 
 ### Secondary Texts
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-social-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/chinese-social-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=chinese-social-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/chinese-social-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-social-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chinese-social-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chinese-social-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chinese-social-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Warp, Weft, and Way: Chinese and Comparative Philosophy](http://warpweftandway.com/), with [numerous contributors](http://warpweftandway.com/contributors/).
-- [Modern Chinese Political Thought](http://www.oxfordbibliographies.com/view/document/obo-9780199920082/obo-9780199920082-0083.xml) an Oxford Bibliography online, by Leigh Jenco (LSE).
-- [Chinese Political Philosophy](http://philpapers.org/browse/chinese-political-philosophy), bibliography at philpapers.org, maintained by Shaojin Chai (University of Notre Dame).
+* [Warp, Weft, and Way: Chinese and Comparative Philosophy](http://warpweftandway.com/), with [numerous contributors](http://warpweftandway.com/contributors/).
+* [Modern Chinese Political Thought](http://www.oxfordbibliographies.com/view/document/obo-9780199920082/obo-9780199920082-0083.xml) an Oxford Bibliography online, by Leigh Jenco (LSE).
+* [Chinese Political Philosophy](http://philpapers.org/browse/chinese-political-philosophy), bibliography at philpapers.org, maintained by Shaojin Chai (University of Notre Dame).
 
 ## Related Entries
 
-Chinese Philosophy: ethics | Chinese Philosophy: legalism in | Chinese Philosophy: Mohism | Chinese Philosophy: translating and interpreting | Confucius | Laozi | Mencius | Wang Yangming | Xunzi | Zhuangzi | Zhu Xi
+[Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: legalism in](../c/chinese-legalism.md) | [Chinese Philosophy: Mohism](../m/mohism.md) | [Chinese Philosophy: translating and interpreting](../c/chinese-translate-interpret.md) | [Confucius](../c/confucius.md) | [Laozi](../l/laozi.md) | [Mencius](../m/mencius.md) | [Wang Yangming](../w/wang-yangming.md) | [Xunzi](../x/xunzi.md) | [Zhuangzi](../z/zhuangzi.md) | [Zhu Xi](../z/zhu-xi.md)
 
 ### Acknowledgments
 

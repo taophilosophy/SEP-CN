@@ -2,7 +2,7 @@
 
 > （《dynamic-epistemic》词条补充材料，源：plato.stanford.edu/entries/dynamic-epistemic/appendix-M-preferences.html）
 
-#### Supplement to Dynamic Epistemic Logic
+## Supplement to Dynamic Epistemic Logic
 
 ## Appendix M: Preference dynamics
 
@@ -24,14 +24,14 @@ $$\begin{align*} \taglabel{RIPL} F \ccoloneqq &p \mid F\land F \mid \lnot F \mid
 
 We recall that the dual existential modality $[\exists]$ is defined by $[\exists]F\coloneqq\lnot[\forall]\lnot F$. The dual modalities for the preference relation, which are written between angled brackets, are defined similarly; for example, $\may{\succeq_a}F\coloneqq\lnot[\succeq_a]\lnot F$. The language \\eqref{RIPL} is interpreted over pointed preference models as follows.
 
-- $M,w\models p$ holds if and only if $w\in V(p)$.
-- $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
-- $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
-- $M,w\models[\forall]F$ holds if and only if $M,v\models F$ for each $v\in W$.
-- $M,w\models[\succeq_a]F$ holds if and only if $M,v\models F$ for each $v\succeq_a w$.
-- $M,w\models[\preceq_a]F$ holds if and only if $M,v\models F$ for each $v\preceq_a w$.
-- $M,w\models[\succ_a]F$ holds if and only if $M,v\models F$ for each $v\succ_a w$.
-- $M,w\models[\prec_a]F$ holds if and only if $M,v\models F$ for each $v\prec_a w$.
+* $M,w\models p$ holds if and only if $w\in V(p)$.
+* $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
+* $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
+* $M,w\models[\forall]F$ holds if and only if $M,v\models F$ for each $v\in W$.
+* $M,w\models[\succeq_a]F$ holds if and only if $M,v\models F$ for each $v\succeq_a w$.
+* $M,w\models[\preceq_a]F$ holds if and only if $M,v\models F$ for each $v\preceq_a w$.
+* $M,w\models[\succ_a]F$ holds if and only if $M,v\models F$ for each $v\succ_a w$.
+* $M,w\models[\prec_a]F$ holds if and only if $M,v\models F$ for each $v\prec_a w$.
 
 Van Benthem et al. (2009) show that \\eqref{RIPL} allows us to express eight distinct notions of “agent *a* prefers *G* to *F*”. A number of these notions arise in choosing best moves in a game-theoretic setting (van Benthem 2009).
 
@@ -58,45 +58,45 @@ $$\begin{align*} \taglabel{DEPL} F \ccoloneqq &p \mid F\land F \mid \lnot F \mid
 
 Formulas of this language are interpreted at pointed epistemic preference models using the appropriate clauses from \\eqref{RIPL} and from (ML) along with the following clauses:
 
-- $M,w\models[a]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_av$.
-- $M,w\models[F!']G$ holds if and only if we have that $M[F!'],w\models G$, where the model $$ M[F!']=(W[F!'],{\succeq}[F!'],R[F!'],V[F!']) $$ is defined by:
-- $W[F!'] \coloneqq W$ — retain all worlds,
-- $x{\succeq}[F!']_a y$ if and only if $x\succeq_a y$ — leave preferences as before,
-- $xR[F!']_ay$ if and only if $xR_ay$ and we have $M,x\models F$ if and only if $M,y\models F$ — delete only those epistemic connections between *F*-worlds and $\lnot F$-worlds, and
-- $v\in V[F!'](p)$ holds if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
-- $M,w\models[\sharp F]G$ holds if and only if we have that $M[\sharp F],w\models G$, where the model $$ M[\sharp F]=(W[\sharp F],{\succeq}[\sharp F],R[\sharp F],V[\sharp F]) $$ is defined by:
-- $W[\sharp F]\coloneqq W$ — retain all worlds,
-- $x{\succeq}[\sharp F]_ay$ if and only if $x\succeq_a y$ and it is not the case that both $M,w\not\models F$ and $M,y\models F$ — delete only those preferences for $\lnot F$-worlds over *F*-worlds,
-- $x R[\sharp F]_ay$ if and only if $x R_a y$ — leave epistemic relations as before, and
-- $v\in V[\sharp F](p)$ if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
+* $M,w\models[a]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_av$.
+* $M,w\models[F!']G$ holds if and only if we have that $M[F!'],w\models G$, where the model $$ M[F!']=(W[F!'],{\succeq}[F!'],R[F!'],V[F!']) $$ is defined by:
+* $W[F!'] \coloneqq W$ — retain all worlds,
+* $x{\succeq}[F!']_a y$ if and only if $x\succeq_a y$ — leave preferences as before,
+* $xR[F!']_ay$ if and only if $xR_ay$ and we have $M,x\models F$ if and only if $M,y\models F$ — delete only those epistemic connections between *F*-worlds and $\lnot F$-worlds, and
+* $v\in V[F!'](p)$ holds if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
+* $M,w\models[\sharp F]G$ holds if and only if we have that $M[\sharp F],w\models G$, where the model $$ M[\sharp F]=(W[\sharp F],{\succeq}[\sharp F],R[\sharp F],V[\sharp F]) $$ is defined by:
+* $W[\sharp F]\coloneqq W$ — retain all worlds,
+* $x{\succeq}[\sharp F]_ay$ if and only if $x\succeq_a y$ and it is not the case that both $M,w\not\models F$ and $M,y\models F$ — delete only those preferences for $\lnot F$-worlds over *F*-worlds,
+* $x R[\sharp F]_ay$ if and only if $x R_a y$ — leave epistemic relations as before, and
+* $v\in V[\sharp F](p)$ if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
 
 Van Benthem and Liu (2007) axiomatize the \\eqref{DEPL}-validities and call the resulting logic Dynamic Epistemic Upgrade Logic $\DEUL$.
 
 **The axiomatic theory $\DEUL$.**
 
-- Axiom schemes and rules for classical propositional logic
-- $\mathsf{S5}$ axiom schemes and rules for $[a]$
-- $\mathsf{S4}$ axiom schemes and rules for $[\preceq_a]$
-- Universal modality axioms:
-- $\mathsf{S5}$ axiom schemes and rules for $[\forall]$
-- $[\forall]F\to[a]F$
-- $[\forall]F\to[\preceq_a]F$
-- Link-cutting public announcements:
-- $[F!']p\leftrightarrow(F\to p)$ for letters $p\in\sP$ “After a false announcement, every letter holds—a contradiction. After a true announcement, letters retain their truth values.”
-- $[F!'](G\land H)\leftrightarrow([F!']G\land[F!']H)$ “A conjunction is true after an announcement iff each conjunct is.”
-- $[F!']\lnot G\leftrightarrow(F\to\lnot[F!']G)$ “*G* is false after an announcement iff the announcement, whenever truthful, does not make *G* true.”
-- $[F!'][a]G\leftrightarrow(F\to[a][F!']G)$ “*a* knows *G* after an announcement iff the announcement, whenever truthful, is known by *a* to make *G* true.”
-- $[F!'][\preceq_a]G\leftrightarrow(F\to[\preceq_a][F!']G)$ “*a* prefers *G* after an announcement iff *a* prefers that *G* is true after the announcement is truthfully made.”
-- $[F!'][\forall]G\leftrightarrow (F\to[\forall]([F!']G\land[\lnot F!']G))$ “*G* is true everywhere after an announcement of *F* iff whenever *F* is true, it is true everywhere that both the announcement of *F* and the announcement of its negation makes *G* true.”
-- Link-Cutting Announcement Necessitation Rule: from *F*, infer $[G!']F$. “A validity holds after any announcement.”
-- Preference upgrades:
-- $[\sharp F]p\leftrightarrow p$ for letters $p\in\sP$ “*p* holds after an upgrade iff *p* held before the upgrade.”
-- $[\sharp F](G\land H)\leftrightarrow ([\sharp F]G\land[\sharp F]H)$ “A conjunction is true after an upgrade iff each conjunct is.”
-- $[\sharp F]\lnot G\leftrightarrow\lnot[\sharp F]G$ “A negation is true after an upgrade iff it is false before the upgrade.”
-- $[\sharp F][a]G\leftrightarrow[a][\sharp F]G$ “*a* knows *G* after an upgrade iff the upgrade is known by *a* to make *G* true.”
-- $[\sharp F][\preceq_a]G\leftrightarrow ([\preceq_a](F\to[\sharp F]G)\land (\lnot F\to[\preceq_a][\sharp F]G))$ “*a* prefers *G* after an upgrade by *F* iff *a* prefers that ‘the upgrade by *F* make *G* true at *F*-worlds,’ and, in case *F* is false, *a* also prefers that the upgrade of *F* make *G* true.”
-- $[\sharp F][\forall]G\leftrightarrow[\forall][\sharp F]G$ “*G* is true everywhere after an upgrade of *F* iff it is true everywhere that the upgrade makes *G* true.”
-- Preference Upgrade Necessitation Rule: from *F*, infer $[\sharp G]F$. “A validity holds after any upgrade.”
+* Axiom schemes and rules for classical propositional logic
+* $\mathsf{S5}$ axiom schemes and rules for $[a]$
+* $\mathsf{S4}$ axiom schemes and rules for $[\preceq_a]$
+* Universal modality axioms:
+* $\mathsf{S5}$ axiom schemes and rules for $[\forall]$
+* $[\forall]F\to[a]F$
+* $[\forall]F\to[\preceq_a]F$
+* Link-cutting public announcements:
+* $[F!']p\leftrightarrow(F\to p)$ for letters $p\in\sP$ “After a false announcement, every letter holds—a contradiction. After a true announcement, letters retain their truth values.”
+* $[F!'](G\land H)\leftrightarrow([F!']G\land[F!']H)$ “A conjunction is true after an announcement iff each conjunct is.”
+* $[F!']\lnot G\leftrightarrow(F\to\lnot[F!']G)$ “*G* is false after an announcement iff the announcement, whenever truthful, does not make *G* true.”
+* $[F!'][a]G\leftrightarrow(F\to[a][F!']G)$ “*a* knows *G* after an announcement iff the announcement, whenever truthful, is known by *a* to make *G* true.”
+* $[F!'][\preceq_a]G\leftrightarrow(F\to[\preceq_a][F!']G)$ “*a* prefers *G* after an announcement iff *a* prefers that *G* is true after the announcement is truthfully made.”
+* $[F!'][\forall]G\leftrightarrow (F\to[\forall]([F!']G\land[\lnot F!']G))$ “*G* is true everywhere after an announcement of *F* iff whenever *F* is true, it is true everywhere that both the announcement of *F* and the announcement of its negation makes *G* true.”
+* Link-Cutting Announcement Necessitation Rule: from *F*, infer $[G!']F$. “A validity holds after any announcement.”
+* Preference upgrades:
+* $[\sharp F]p\leftrightarrow p$ for letters $p\in\sP$ “*p* holds after an upgrade iff *p* held before the upgrade.”
+* $[\sharp F](G\land H)\leftrightarrow ([\sharp F]G\land[\sharp F]H)$ “A conjunction is true after an upgrade iff each conjunct is.”
+* $[\sharp F]\lnot G\leftrightarrow\lnot[\sharp F]G$ “A negation is true after an upgrade iff it is false before the upgrade.”
+* $[\sharp F][a]G\leftrightarrow[a][\sharp F]G$ “*a* knows *G* after an upgrade iff the upgrade is known by *a* to make *G* true.”
+* $[\sharp F][\preceq_a]G\leftrightarrow ([\preceq_a](F\to[\sharp F]G)\land (\lnot F\to[\preceq_a][\sharp F]G))$ “*a* prefers *G* after an upgrade by *F* iff *a* prefers that ‘the upgrade by *F* make *G* true at *F*-worlds,’ and, in case *F* is false, *a* also prefers that the upgrade of *F* make *G* true.”
+* $[\sharp F][\forall]G\leftrightarrow[\forall][\sharp F]G$ “*G* is true everywhere after an upgrade of *F* iff it is true everywhere that the upgrade makes *G* true.”
+* Preference Upgrade Necessitation Rule: from *F*, infer $[\sharp G]F$. “A validity holds after any upgrade.”
 
 **$\DEUL$ Soundness and Completeness (van Benthem and Liu 2007).** $\DEUL$ is sound and complete with respect to the collection $\sC_*$ of pointed epistemic preference models. That is, for each \\eqref{DEPL}-formula *F*, we have that $\DEUL\vdash F$ if and only if $\sC_*\models F$.
 

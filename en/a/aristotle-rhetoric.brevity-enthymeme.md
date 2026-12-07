@@ -2,7 +2,7 @@
 
 > （《aristotle-rhetoric》词条补充材料，源：plato.stanford.edu/entries/aristotle-rhetoric/brevity-enthymeme.html）
 
-#### Supplement to Aristotle’s Rhetoric
+## Supplement to Aristotle’s Rhetoric
 
 ## The Brevity of the Enthymeme
 

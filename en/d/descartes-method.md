@@ -1,4 +1,5 @@
 # Descartes’ Method
+
 **First published Wed Jun 3, 2020**
 
 *Dika, Tarek R.*
@@ -393,7 +394,7 @@ The doubts entertained in *Meditations* I are entirely structured by enumeration
 
 The famous intuition of the proposition, “I am, I exist” in *Meditations* II is discovered by means of enumeration₃: the proposition “I am, I exist”, cannot be placed into any of the classes of dubitable opinions enumerated in *Meditations* I because not even the most malicious demon “can bring it about that I am nothing so long as I think that I am something” (AT 7: 25, CSM 2: 17). Here, intuition comes after enumeration₃ has prepared the way.
 
-These examples show that enumeration both orders and enables Descartes to solve a variety of problems in *Meditations* (see Section 2.4 above and Dubouclez 2013: 307–331)[^dubouclez-2013]. Intuition and deduction are mobilized only after enumeration has prepared the way. Descartes effectively deals with a series of imperfectly understood problems in *Meditations*, and he solves these problems by means of three operations: enumeration (principally enumeration_{2–4}), intuition, and deduction.
+These examples show that enumeration both orders and enables Descartes to solve a variety of problems in *Meditations* (see Section 2.4 above and Dubouclez 2013: 307–331)[^dubouclez-2013]. Intuition and deduction are mobilized only after enumeration has prepared the way. Descartes effectively deals with a series of imperfectly understood problems in *Meditations*, and he solves these problems by means of three operations: enumeration (principally enumeration<sub>2–4</sub>), intuition, and deduction.
 
 Not everyone agrees that the method employed in *Meditations* is the method described in the *Discourse* and the *Rules*. Some scholars have very plausibly argued that the “method of doubt” in *Meditations* constitutes a distinct method. In *Meditations*, Descartes actively resolves “to doubt all previous beliefs by searching for grounds of doubt” (Curley 1978: 43–44; cf. Broughton 2002: 2–7)[^broughton-2002][^curley-1978]. Descartes does not resolve to doubt all of his former opinions in the *Rules*. Furthermore, in the case of the anaclastic, the method of the *Rules* requires reducing complex problems to a series of simpler problems; solving the simplest problem by means of intuition; and solving the more complex problems by means of deduction (see Section 3). It is difficult to discern any such procedure in *Meditations* (Garber 1992: 49–50 and 2001: 44–47; Newman 2019)[^garber-1992][^garber-2001][^newman-2019]. Other scholars have argued that Descartes’ method in the *Rules* does play an important role in *Meditations*. Descartes’ metaphysical principles are discovered by combining simple natures, such as the combination of thought and existence in the performance of the *cogito* in *Discourse* IV and *Meditations* II (see Marion 1992 and the examples of intuition discussed in Section 2.2 above)[^marion-1992]. A recent line of interpretation maintains more broadly that Descartes’ method can be applied in different ways. Different types of problems must be solved differently (Dika and Kambouchner forthcoming). The method of doubt is not a distinct method, but rather an application of the same method to a different problem.
 
@@ -411,22 +412,18 @@ Other primary sources include:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-method). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-method/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-method&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-method/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-method" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-method/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-method&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/descartes-method/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 The following links are to digitized photographic reproductions of early editions of Descartes’ works:
 
-- [French text of *Direction of the Mind*.](https://books.google.com/books?id=tw-vqFBPPpoC&printsec=frontcover&source=gbs_atb#v=onepage&q&f=false)
-- [French text of *Discourse on the Method*.](https://books.google.com/books?id=rLf9Px7lXcQC&pg=PA3&dq=Discours+de+la+méthode:+pour+bien+conduire+sa+raison,+et+chercher+la+vér%20ité&hl=en&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwir6_SknsjpAhVEiOAKHWqGDz8Q6wEwAHoECAEQAQ#v=onepage&q&f=false)
+* [French text of *Direction of the Mind*.](https://books.google.com/books?id=tw-vqFBPPpoC&printsec=frontcover&source=gbs_atb#v=onepage&q&f=false)
+* [French text of *Discourse on the Method*.](https://books.google.com/books?id=rLf9Px7lXcQC&pg=PA3&dq=Discours+de+la+méthode:+pour+bien+conduire+sa+raison,+et+chercher+la+vér%20ité&hl=en&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwir6_SknsjpAhVEiOAKHWqGDz8Q6wEwAHoECAEQAQ#v=onepage&q&f=false)
 
 ## Related Entries
 
-demonstration: medieval theories of | Descartes, René | Descartes, René: epistemology | Descartes, René: life and works | Descartes, René: mathematics | Descartes, René: physics | logic: ancient | science: unity of | scientific method
+[demonstration: medieval theories of](../d/demonstration-medieval.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Descartes, René: mathematics](../d/descartes-mathematics.md) | [Descartes, René: physics](../d/descartes-physics.md) | [logic: ancient](../l/logic-ancient.md) | [science: unity of](../s/scientific-unity.md) | [scientific method](../s/scientific-method.md)
 
 [^oeuvres-1996]: [AT] *Oeuvres de Descartes*, 11 volumes, Charles Adam and Paul Tannery (eds), Paris: Vrin, 1996.
 

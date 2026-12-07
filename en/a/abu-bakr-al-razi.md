@@ -1,4 +1,5 @@
 # Abu Bakr al-Razi
+
 **First published Wed May 19, 2021; substantive revision Wed May 14, 2025**
 
 *Adamson, Peter*
@@ -96,7 +97,7 @@ In his primary vocation of medicine, too, al-Rāzī had his critics, including I
 #### Works by Abū Bakr Muhammad al-Rāzī
 
 | [RF] | al-Rāzī, 1939, *Rasāʾil falsafiyya* (*The Philosophical Way of Life*), Paul Kraus (ed.), Cairo: Paul Barbey. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------ |
 | [SPR] | Rhazes, *The Spiritual Physick of Rhazes*, Arthur J. Arberry (trans.), London: John Murray, 1950. |
 | [SM] | Rhazes, *A Treatise on the Small-Pox and Measles*, William Alexander Greenhill (trans.), London: Sydenham Society, 1848. [[available online](https://archive.org/details/39002086344042.med.yale.edu/page/n5/mode/2up)] |
 | [PWL] | al-Rāzī, selections from several works, in *Classical Arabic Philosophy: an Anthology of Sources*, Jon McGinnis and David C. Reisman (trans.), Indianapolis, IN: Hackett, 2007, 36–43. |
@@ -105,7 +106,7 @@ In his primary vocation of medicine, too, al-Rāzī had his critics, including I
 #### Works by other authors
 
 | [AHR] | Abū Ḥātim al-Rāzī, *The Proofs of Prophecy: A Parallel English-Arabic Text* (*Aʻlām al-nubūwah*), Tarif Khalidi, Provo, UT: Brigham Young University Press, 2011. |
-| --- | --- |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | • | Abū Hātim al-Rāzī, 1989, “Le temps, l’espace et la genèse du monde selon Abū Bakr al-Rāzī. Présentation et traduction des chapitres I, 3–4 du *Kitāb al-nubuwwa* d’Abū Hātim al-Rāzī”, Brion, Fabienne (trans.), *Revue philosophique de Louvain*, 87(74): 139–164. |
 | [FDR] | Fakhr al-Dīn al-Rāzī, *al-Maṭālib al-ʿāliya*, A.Ḥ. Al-Saqqā (ed.), 9 vols, Beirut: Dār al-Kitāb al-ʿArabī, 1987. |
 | [*In Phys.*] | Philoponus, John, 517, *Commentary on Aristotle’s ‘Physics’*, H. Vitelli (ed.), *Commentaria in Aristotelem Graeca* [*CAG*] XVI–XVII, Berlin: Reimer, 1887–88. |
@@ -119,19 +120,15 @@ In his primary vocation of medicine, too, al-Rāzī had his critics, including I
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abu-bakr-al-razi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/abu-bakr-al-razi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=abu-bakr-al-razi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/abu-bakr-al-razi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abu-bakr-al-razi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/abu-bakr-al-razi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=abu-bakr-al-razi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/abu-bakr-al-razi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Episode on al-Rāzī](https://historyofphilosophy.net/al-razi) in the History of Philosophy podcast.
+* [Episode on al-Rāzī](https://historyofphilosophy.net/al-razi) in the History of Philosophy podcast.
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Galen | Ibn Sina [Avicenna] | Philoponus
+[Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Galen](../g/galen.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Philoponus](../p/philoponus.md)
 
 [^adamson-2008a]: Adamson, Peter, 2008a, “Platonic Pleasures in Epicurus and al-Rāzī”, in Adamson 2008b: 71–94.
 

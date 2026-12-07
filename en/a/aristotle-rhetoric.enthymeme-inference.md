@@ -2,7 +2,7 @@
 
 > （《aristotle-rhetoric》词条补充材料，源：plato.stanford.edu/entries/aristotle-rhetoric/enthymeme-inference.html）
 
-#### Supplement to Aristotle’s Rhetoric
+## Supplement to Aristotle’s Rhetoric
 
 ## The Thesis that Enthymemes are Relaxed Inferences
 

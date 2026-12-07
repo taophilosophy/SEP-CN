@@ -1,4 +1,5 @@
 # Liberal Feminism
+
 **First published Thu Oct 18, 2007; substantive revision Thu Dec 31, 2020**
 
 *Baehr, Amy R.*
@@ -321,23 +322,19 @@ Some criticism addresses non-consequentialist arguments for classical-liberal fe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-liberal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-liberal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-liberal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-liberal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-liberal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-liberal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-liberal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-liberal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Heckert, Jamie, 2004, “[Towards Consenting Relations: Anarchism and Sexuality](https://www.academia.edu/316669/Towards_Consenting_Relations_Anarchism_and_Sexuality/)”, presented at the meeting on *Past and Present of Radical Sexual Politics* in the series *Socialism and Sexuality*, 3–4 October 2003, University of Amsterdam.
-- Long, Roderick T., 1997, “[Beyond Patriarchy: A Libertarian Model of the Family](http://www.freenation.org/a/f43l2.html)”, *Formuation*, Free Nation Foundation, Spring 1997.
-- –––, 2001, “[Equality: The Unknown Ideal](https://mises.org/library/equality-unknown-ideal)”, *Mises Daily Articles*, 16 October 2001.
-- Long, Roderick and Charles Johnson, 2005, “[Libertarian Feminism: Can This Marriage Be Saved?](http://charleswjohnson.name/essays/libertarian-feminism/)” Draft of 1 May 2005.
-- McElroy, Wendy, 1998c, “[An Exchange of E-Mail Letters on Gertrude B. Kelly](https://web.archive.org/web/20021014224548/http://alf.org/alfnews/alf68.html)”, *Association of Libertarian Feminists (ALF) News*, 68.
+* Heckert, Jamie, 2004, “[Towards Consenting Relations: Anarchism and Sexuality](https://www.academia.edu/316669/Towards_Consenting_Relations_Anarchism_and_Sexuality/)”, presented at the meeting on *Past and Present of Radical Sexual Politics* in the series *Socialism and Sexuality*, 3–4 October 2003, University of Amsterdam.
+* Long, Roderick T., 1997, “[Beyond Patriarchy: A Libertarian Model of the Family](http://www.freenation.org/a/f43l2.html)”, *Formuation*, Free Nation Foundation, Spring 1997.
+* –––, 2001, “[Equality: The Unknown Ideal](https://mises.org/library/equality-unknown-ideal)”, *Mises Daily Articles*, 16 October 2001.
+* Long, Roderick and Charles Johnson, 2005, “[Libertarian Feminism: Can This Marriage Be Saved?](http://charleswjohnson.name/essays/libertarian-feminism/)” Draft of 1 May 2005.
+* McElroy, Wendy, 1998c, “[An Exchange of E-Mail Letters on Gertrude B. Kelly](https://web.archive.org/web/20021014224548/http://alf.org/alfnews/alf68.html)”, *Association of Libertarian Feminists (ALF) News*, 68.
 
 ## Related Entries
 
-democracy | feminist philosophy | feminist philosophy, topics: perspectives on autonomy | feminist philosophy, topics: perspectives on power | feminist philosophy, topics: perspectives on reproduction and the family | justice: distributive | liberalism | libertarianism | liberty: positive and negative | pornography: and censorship | rights
+[democracy](../d/democracy.md) | [feminist philosophy](../f/feminist-philosophy.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [feminist philosophy, topics: perspectives on power](../f/feminist-power.md) | [feminist philosophy, topics: perspectives on reproduction and the family](../f/feminism-family.md) | [justice: distributive](../j/justice-distributive.md) | [liberalism](../l/liberalism.md) | [libertarianism](../l/libertarianism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [pornography: and censorship](../p/pornography-censorship.md) | [rights](../r/rights.md)
 
 [^abbey-2007]: Abbey, Ruth, 2007, “Back toward a Comprehensive Liberalism?: Justice as Fairness, Gender, and Families”, *Political Theory*, 35(1): 5–28. doi:10.1177/0090591706295052
 
@@ -453,7 +450,7 @@ democracy | feminist philosophy | feminist philosophy, topics: perspectives on a
 
 [^fraser-2013]: Fraser, Nancy, 2013, *Fortunes of Feminism: From State-Managed Capitalism to Neoliberal Crisis*, Brooklyn: Verso.
 
-[^gaus-2018]: Gaus, Gerald, Shane D. Courtland, and David Schmidts, 2018, “Liberalism”,, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/liberalism/](https://plato.stanford.edu/archives/spr2018/entries/liberalism/)>.
+[^gaus-2018]: Gaus, Gerald, Shane D. Courtland, and David Schmidts, 2018, “Liberalism”,, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/liberalism/](../l/liberalism.md)>.
 
 [^gheaus-2008]: Gheaus, Anca, 2008, “Basic Income, Gender Justice and the Costs of Gender-Symmetrical Lifestyles”, *Basic Income Studies*, 3(3): art. 8. doi:10.2202/1932-0183.1134
 

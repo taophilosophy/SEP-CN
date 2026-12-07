@@ -2,7 +2,7 @@
 
 > （《common-knowledge》词条补充材料，源：plato.stanford.edu/entries/common-knowledge/example2-1.html）
 
-#### Supplement to Common Knowledge
+## Supplement to Common Knowledge
 
 ## Example of a Nonpartitional Knowledge function
 

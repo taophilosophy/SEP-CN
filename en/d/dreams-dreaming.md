@@ -1,4 +1,5 @@
 # Dreams and Dreaming
+
 **First published Thu Apr 9, 2015; substantive revision Mon Jan 26, 2026**
 
 *Windt, Jennifer M.*
@@ -303,21 +304,17 @@ Philosophical questions about dreaming from epistemology, ontology, philosophy o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dreams-dreaming). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dreams-dreaming/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dreams-dreaming&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dreams-dreaming/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dreams-dreaming" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dreams-dreaming/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dreams-dreaming&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dreams-dreaming/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Philosophy of Dreaming](http://www.iep.utm.edu/dreaming/), entry in the *Internet Encyclopedia of Philosophy*.
-- [Dreams](http://philpapers.org/browse/dreams/), *PhilPapers* collection.
-- [Dreams and Skepticism](http://philpapers.org/browse/dreams-and-skepticism/), *PhilPapers* collection.
+* [Philosophy of Dreaming](http://www.iep.utm.edu/dreaming/), entry in the *Internet Encyclopedia of Philosophy*.
+* [Dreams](http://philpapers.org/browse/dreams/), *PhilPapers* collection.
+* [Dreams and Skepticism](http://philpapers.org/browse/dreams-and-skepticism/), *PhilPapers* collection.
 
 ## Related Entries
 
-belief | Berkeley, George | delusion | Descartes, René: epistemology | imagination | Locke, John | perception: the problem of | personal identity | personal identity: and ethics | Plato: on knowledge in the *Theaetetus* | sense data | skepticism | skepticism: and content externalism
+[belief](../b/belief.md) | [Berkeley, George](../b/berkeley.md) | [delusion](../d/delusion.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [imagination](../i/imagination.md) | [Locke, John](../l/locke.md) | [perception: the problem of](../p/perception-problem.md) | [personal identity](../i/identity-personal.md) | [personal identity: and ethics](../i/identity-ethics.md) | [Plato: on knowledge in the *Theaetetus*](../p/plato-theaetetus.md) | [sense data](../s/sense-data.md) | [skepticism](../s/skepticism.md) | [skepticism: and content externalism](../s/skepticism-content-externalism.md)
 
 ### Acknowledgments
 
@@ -419,7 +416,7 @@ I wish to thank Regina Fabry and two anonymous reviewers for helpful comments an
 
 [^copenhaver-2024]: Copenhaver, R., 2024, “Dreams, Remembering, and Remembering Dreams: An Intentionalist, Direct Realist, Acquaintance Account”, in Gregory & Michaelian 2024a, pp. 11–37.
 
-[^crane-2021]: Crane, Tim and Craig French, “The Problem of Perception”, The Stanford Encyclopedia of Philosophy (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/perception-problem/](https://plato.stanford.edu/archives/fall2021/entries/perception-problem/)>.
+[^crane-2021]: Crane, Tim and Craig French, “The Problem of Perception”, The Stanford Encyclopedia of Philosophy (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/perception-problem/](../p/perception-problem.md)>.
 
 [^crespin-2025]: Crespin, L. and Rosen, M.G., 2025, “Why Do We Remember Our Dreams So Well? Implications of Dream Recollection on the Imagination Vs. Hallucination Debate”, *Philosophy and the Mind Sciences*, 6. doi:10.33735/phimisci.2025.10225
 
@@ -525,7 +522,7 @@ I wish to thank Regina Fabry and two anonymous reviewers for helpful comments an
 
 [^grundmann-2002]: Grundmann, T., 2002, “Die Struktur des skeptischen Traumarguments”, *Grazer Philosophische Studien*, 64: 57–81.
 
-[^hatfield-2024]: Hatfield, Gary, “René Descartes”, The Stanford Encyclopedia of Philosophy (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/descartes/](https://plato.stanford.edu/archives/sum2024/entries/descartes/)>.
+[^hatfield-2024]: Hatfield, Gary, “René Descartes”, The Stanford Encyclopedia of Philosophy (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/descartes/](../d/descartes.md)>.
 
 [^hartmann-1998]: Hartmann, E., 1998, *Dreams and Nightmares: The New Theory on the Origin and Meaning of Dreams*, Cambridge: Perseus Books.
 
@@ -583,7 +580,7 @@ I wish to thank Regina Fabry and two anonymous reviewers for helpful comments an
 
 [^lewis-1969]: Lewis, H.D., 1969, *The Elusive Mind*, London: George Allan & Unwin LTD.
 
-[^liao-2020]: Liao, Shen-yi and Tamar Gendler, “Imagination”, The Stanford Encyclopedia of Philosophy (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/imagination/](https://plato.stanford.edu/archives/sum2020/entries/imagination/)>.
+[^liao-2020]: Liao, Shen-yi and Tamar Gendler, “Imagination”, The Stanford Encyclopedia of Philosophy (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/imagination/](../i/imagination.md)>.
 
 [^limosani-2011a]: Limosani, I., A. D’Agostino, M.L. Manzone, and S. Scarone, 2011a, “The Dreaming Brain/Mind, Consciousness and Psychosis”, *Consciousness & Cognition*, 20(4): 987–992.
 
@@ -641,7 +638,7 @@ I wish to thank Regina Fabry and two anonymous reviewers for helpful comments an
 
 [^nemeth-2023]: Nemeth, Georgina, 2023, “The Route to Recall a Dream: Theoretical Considerations and Methodological Implications,”, *Psychological Research*, 87(4): 964–987.
 
-[^newman-2023]: Newman, Lex, “Descartes’ Epistemology”, The Stanford Encyclopedia of Philosophy (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/descartes-epistemology/](https://plato.stanford.edu/archives/win2023/entries/descartes-epistemology/)>.
+[^newman-2023]: Newman, Lex, “Descartes’ Epistemology”, The Stanford Encyclopedia of Philosophy (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/descartes-epistemology/](../d/descartes-epistemology.md)>.
 
 [^nielsen-2000]: Nielsen, T.A., 2000, “A Review of Mentation in REM and NREM Sleep: ‘Covert’ REM Sleep as a Possible Reconciliation of Two Opposing Models”, *Behavioral and Brain Sciences*, 23(6): 851–866.
 

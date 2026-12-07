@@ -1,4 +1,5 @@
 # John Langshaw Austin
+
 **First published Tue Dec 11, 2012; substantive revision Mon Jun 9, 2025**
 
 *Longworth, Guy*
@@ -99,8 +100,8 @@ The two obvious sources of potential misdirection in the formula that Austin end
 
 In giving an account of correspondence, Austin makes appeal to two types of (what he calls) *conventions* (as per (3) above):[^note-8]
 
-- *Descriptive conventions*. These correlate *sentences* with *types* of situation, thing, event, etc., in the world.
-- *Demonstrative conventions*. These correlate *statements* (*statings*) with *historic* (particular, concrete) situations, things, events, etc., in the world. (1950a: 121–122)[^note-9]
+* *Descriptive conventions*. These correlate *sentences* with *types* of situation, thing, event, etc., in the world.
+* *Demonstrative conventions*. These correlate *statements* (*statings*) with *historic* (particular, concrete) situations, things, events, etc., in the world. (1950a: 121–122)[^note-9]
 
 The *descriptive* conventions associate sentences with (types of) ways for things to be: ways for situations, things, events, etc. to be. For instance, the sentence “The cat is on the mat” is associated with a type of way for things to be in which the cat is on the mat. A variety of different historic situations might be of that type. For instance, one historic situation of that type might involve Logos (Derrida’s cat), while a different historic situation of the same type might involve Nothing (Sartre’s cat). Similarly, cat-mat pairings that took place at different times would be different historic situations or events and yet might be of the same type.
 
@@ -208,9 +209,9 @@ Attempts to make a statement are liable both to misfires and abuses. For example
 
 From the wreckage of the initial distinction, Austin assembles a new model (topic (3) above). The new model is founded on distinctions among various kinds of thing speakers do—various *acts* they perform—when they produce an utterance.
 
-- *The locutionary act*: the production of an utterance that can be classified by its phonetic, grammatical, and lexical characteristics, up to sentence meaning (the *phatic* act). It is also the performance of an act that can be classified by its *content* (the *rhetic* act)—a feature distinctively of acts of speech. If I promise *that I’ll be home for dinner* and then promise *that I’ll work late*, my actions are instances of two different locutionary acts: one with the content that I’ll be home for dinner, and one with the content that I’ll work late (1962b: 94–98).
-- *The illocutionary act*: an act classifiable not only by its content—as with the locutionary act—but also by its *force* (stating, warning, promising, etc.). If I *promise* that I’ll be home for dinner and later *state* that I’ll be home for dinner, my actions are instances of the same locutionary act: both actions involve the content that I’ll be home for dinner. However, my actions are instances of different illocutionary acts: one has the force of a promise, while the other has the force of a statement (1962b: 98–101).
-- *The perlocutionary act*: an act classifiable by its “ … consequential effects upon the feelings, thoughts, or actions of the audience, or of the speaker, or of other persons … ”. If I warn that the ice is thin, and so perform one illocutionary act, I may thereby perform a variety of perlocutionary acts: I may *persuade* someone to avoid it, or *encourage* someone to take a risk, and so forth (1962b: 101).
+* *The locutionary act*: the production of an utterance that can be classified by its phonetic, grammatical, and lexical characteristics, up to sentence meaning (the *phatic* act). It is also the performance of an act that can be classified by its *content* (the *rhetic* act)—a feature distinctively of acts of speech. If I promise *that I’ll be home for dinner* and then promise *that I’ll work late*, my actions are instances of two different locutionary acts: one with the content that I’ll be home for dinner, and one with the content that I’ll work late (1962b: 94–98).
+* *The illocutionary act*: an act classifiable not only by its content—as with the locutionary act—but also by its *force* (stating, warning, promising, etc.). If I *promise* that I’ll be home for dinner and later *state* that I’ll be home for dinner, my actions are instances of the same locutionary act: both actions involve the content that I’ll be home for dinner. However, my actions are instances of different illocutionary acts: one has the force of a promise, while the other has the force of a statement (1962b: 98–101).
+* *The perlocutionary act*: an act classifiable by its “ … consequential effects upon the feelings, thoughts, or actions of the audience, or of the speaker, or of other persons … ”. If I warn that the ice is thin, and so perform one illocutionary act, I may thereby perform a variety of perlocutionary acts: I may *persuade* someone to avoid it, or *encourage* someone to take a risk, and so forth (1962b: 101).
 
 Austin’s interest in the types of act so distinguished was “…essentially to fasten on the second, illocutionary act and contrast it with the other two…” (1962b: 103). What did Austin think was important about the illocutionary act? And what did he think were the dangers inherent in failing to mark it off from the other types?
 
@@ -402,21 +403,17 @@ We have here, then, a point at which Austin expresses his view that ordinary att
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=austin-jl). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/austin-jl/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=austin-jl&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/austin-jl/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=austin-jl" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/austin-jl/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=austin-jl&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/austin-jl/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Martin, M.G.F., 2007, “[Austin: *Sense & Sensibilia* Revisited](http://sas-space.sas.ac.uk/631/)”, online manuscript.
-- [A recording of Austin’s voice (1959)](http://olponline.wordpress.com/2010/07/29/audio-j-l-austins-voice/)
-- [Wikipedia Entry for J.L. Austin](http://en.wikipedia.org/wiki/J._L._Austin)
+* Martin, M.G.F., 2007, “[Austin: *Sense & Sensibilia* Revisited](http://sas-space.sas.ac.uk/631/)”, online manuscript.
+* [A recording of Austin’s voice (1959)](http://olponline.wordpress.com/2010/07/29/audio-j-l-austins-voice/)
+* [Wikipedia Entry for J.L. Austin](http://en.wikipedia.org/wiki/J._L._Austin)
 
 ## Related Entries
 
-abilities | action | Ayer, Alfred Jules | compatibilism | contextualism, epistemic | epistemic closure | free will | Grice, Paul | incompatibilism: arguments for | knowledge: analysis of | Moore, George Edward | moral responsibility | perception: the disjunctive theory of | perception: the problem of | pragmatics | Prichard, Harold Arthur | sense data | speech acts | states of affairs | Strawson, Peter Frederick | tropes | truth | truth: deflationism about | Wilson, John Cook
+[abilities](../a/abilities.md) | [action](../a/action.md) | [Ayer, Alfred Jules](../a/ayer.md) | [compatibilism](../c/compatibilism.md) | [contextualism, epistemic](../c/contextualism-epistemology.md) | [epistemic closure](../c/closure-epistemic.md) | [free will](../f/freewill.md) | [Grice, Paul](../g/grice.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [Moore, George Edward](../m/moore.md) | [moral responsibility](../m/moral-responsibility.md) | [perception: the disjunctive theory of](../p/perception-disjunctive.md) | [perception: the problem of](../p/perception-problem.md) | [pragmatics](../p/pragmatics.md) | [Prichard, Harold Arthur](../p/prichard.md) | [sense data](../s/sense-data.md) | [speech acts](../s/speech-acts.md) | [states of affairs](../s/states-of-affairs.md) | [Strawson, Peter Frederick](../s/strawson.md) | [tropes](../t/tropes.md) | [truth](../t/truth.md) | [truth: deflationism about](../t/truth-deflationary.md) | [Wilson, John Cook](../w/wilson.md)
 
 ### Acknowledgments
 
@@ -542,7 +539,7 @@ However, there is a flaw in Austin’s argument, arising from its dependence on 
 
 [^bach-1979]: Bach, Kent and Robert M. Harnish, 1979, *Linguistic Communication and Speech Acts*, Cambridge, MA: MIT Press.
 
-[^baldwin-2010]: Baldwin, Tom, 2010, “George Edward Moore”, *The Stanford Encyclopedia of Philosophy (Summer 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/moore/](https://plato.stanford.edu/archives/sum2010/entries/moore/)>
+[^baldwin-2010]: Baldwin, Tom, 2010, “George Edward Moore”, *The Stanford Encyclopedia of Philosophy (Summer 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/moore/](../m/moore.md)>
 
 [^barwise-1987]: Barwise, Jon and John Etchemendy, 1987, *The Liar: An Essay on Truth and Circularity*, Oxford: Oxford University Press.
 
@@ -580,7 +577,7 @@ However, there is a flaw in Austin’s argument, arising from its dependence on 
 
 [^crary-2002]: Crary, Alice, 2002, “The Happy Truth: J.L. Austin’s *How to Do Things with Words*”, *Inquiry*, 45(1): 59–80. doi:10.1080/002017402753556616
 
-[^dancy-2010]: Dancy, J., 2010, “Harold Arthur Prichard”, *The Stanford Encyclopedia of Philosophy (Spring 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/prichard/](https://plato.stanford.edu/archives/spr2010/entries/prichard/)>.
+[^dancy-2010]: Dancy, J., 2010, “Harold Arthur Prichard”, *The Stanford Encyclopedia of Philosophy (Spring 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/prichard/](../p/prichard.md)>.
 
 [^davidson-1969]: Davidson, Donald, 1969, “True to the Facts”, *Journal of Philosophy*, 66(21): 748–764. doi:10.2307/2023778
 
@@ -694,7 +691,7 @@ However, there is a flaw in Austin’s argument, arising from its dependence on 
 
 [^marion-2000b]: –––, 2000b, “Oxford Realism: Knowledge and Perception II”, *British Journal for the History of Philosophy*, 8(3): 485–519. doi:10.1080/096087800442156
 
-[^marion-2009]: –––, 2009, “John Cook Wilson”, *The Stanford Encyclopedia of Philosophy (Spring 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/wilson/](https://plato.stanford.edu/archives/spr2010/entries/wilson/)>.
+[^marion-2009]: –––, 2009, “John Cook Wilson”, *The Stanford Encyclopedia of Philosophy (Spring 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/wilson/](../w/wilson.md)>.
 
 [^martin-1997]: Martin, M.G.F., 1997, “The Reality of Appearances”, in *Thought and Ontology*, M. Sainsbury (ed.), Milan: Franco Angeli, pp. 77–96.
 
@@ -790,7 +787,7 @@ However, there is a flaw in Austin’s argument, arising from its dependence on 
 
 [^soames-2003]: Soames, Scott, 2003, *Philosophical Analysis in the Twentieth Century, Volume 2: The Age of Meaning*, Princeton, NJ: Princeton University Press.
 
-[^soteriou-2009]: Soteriou, Matthew, 2009, “The Disjunctive Theory of Perception”, *The Stanford Encyclopedia of Philosophy (Winter 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/perception-disjunctive/](https://plato.stanford.edu/archives/win2010/entries/perception-disjunctive/)>.
+[^soteriou-2009]: Soteriou, Matthew, 2009, “The Disjunctive Theory of Perception”, *The Stanford Encyclopedia of Philosophy (Winter 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/perception-disjunctive/](../p/perception-disjunctive.md)>.
 
 [^strawson-1949]: Strawson, P.F., 1949, “Truth”, *Analysis*, 9(6): 83–97. doi:10.1093/analys/9.6.83
 

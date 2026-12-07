@@ -2,7 +2,7 @@
 
 > （《critical-thinking》词条补充材料，源：plato.stanford.edu/entries/critical-thinking/history.html）
 
-#### Supplement to Critical Thinking
+## Supplement to Critical Thinking
 
 ## History
 
@@ -42,9 +42,9 @@ Bloom’s taxonomy has six major categories. From lowest to highest, they are kn
 
 Comprehension and application objectives, as their names imply, involve understanding and applying information. Critical thinking abilities and skills show up in the three highest categories of analysis, synthesis and evaluation. The condensed version of Bloom’s taxonomy (Bloom et al. 1956: 201–207) gives the following examples of objectives at these levels:
 
-- *analysis objectives*: ability to recognize unstated assumptions, ability to check the consistency of hypotheses with given information and assumptions, ability to recognize the general techniques used in advertising, propaganda and other persuasive materials
-- *synthesis objectives*: organizing ideas and statements in writing, ability to propose ways of testing a hypothesis, ability to formulate and modify hypotheses
-- *evaluation objectives*: ability to indicate logical fallacies, comparison of major theories about particular cultures
+* *analysis objectives*: ability to recognize unstated assumptions, ability to check the consistency of hypotheses with given information and assumptions, ability to recognize the general techniques used in advertising, propaganda and other persuasive materials
+* *synthesis objectives*: organizing ideas and statements in writing, ability to propose ways of testing a hypothesis, ability to formulate and modify hypotheses
+* *evaluation objectives*: ability to indicate logical fallacies, comparison of major theories about particular cultures
 
 The analysis, synthesis and evaluation objectives in Bloom’s taxonomy collectively came to be called the “higher-order thinking skills” (Tankersley 2005: chap. 5). Although the analysis-synthesis-evaluation sequence mimics phases in Dewey’s (1933) logical analysis of the reflective thinking process, it has not generally been adopted as a model of a critical thinking process. While commending the inspirational value of its ratio of five categories of thinking objectives to one category of recall objectives, Ennis (1981b) points out that the categories lack criteria applicable across topics and domains. For example, analysis in chemistry is so different from analysis in literature that there is not much point in teaching analysis as a general type of thinking. Further, the postulated hierarchy seems questionable at the higher levels of Bloom’s taxonomy. For example, ability to indicate logical fallacies hardly seems more complex than the ability to organize statements and ideas in writing.
 

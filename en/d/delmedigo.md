@@ -1,4 +1,5 @@
 # Elijah Delmedigo
+
 **First published Tue Jan 29, 2019; substantive revision Fri Jun 2, 2023**
 
 *Engel, Michael*
@@ -17,17 +18,17 @@ A common trait of Del Medigo’s literary output is a clear taste for Aristoteli
 
 As mentioned above, the bulk of Del Medigo’s creative period was spent in Northern Italy, approximately between the years 1480–1490. This fact is significant, as the Italian intellectual environment had a decisive impact on the shaping of Del Medigo’s philosophical taste. Padua, in which Del Medigo lived, wrote, and taught, was at that time a major center for the study of the works of Averroes, with his works being widely circulated, discussed and commented upon. Averroes’ impact was so significant there that that modern scholars later coined the term “Paduan Averroism”. While the validity of a robust notion of a Paduan Averroist school has been put into question, it is beyond doubt that Del Medigo’s Italian works reflect the intellectual climate of his time and place (see Engel 2015: 496)[^engel-2015]. What set Del Medigo additionally apart from his fellow Christian scholars was his ability to read the works of Averroes which had survived in medieval Hebrew translations. Del Medigo therefore could bridge these philosophical traditions, commenting upon Averroes’ works that circulated among the Latin readers in Christian Padua while also relying on works by Averroes which only survived in Hebrew. In addition, Del Medigo was translating these Hebrew versions into Latin, engaging in a “twofold exercise of translation and commentary” (Montada 2013: 163)[^montada-2013]. The full list of Averroes’ works translated by Del Medigo from Hebrew into Latin includes the following (source in brackets):
 
-- Epitome of the *Meteorologica* (Vat lat. 4550, ff. 1v–52r)
-- Middle Commentary on the *Meteorologica* (Vat. lat. 4550, ff. 53r–61v)
-- Preface to the Long Commentary on *Metaphysica* XII (Del Medigo translated the preface twice. BnF lat. 6508, ff. 78r–81r and the 1488 edition of *In meteora Aristotelis*)
-- Quaestiones in *Analitica priora* (Vat. lat. 4552 and several Renaissance editions)
-- Middle Commentary on the *Metaphysica* , books I–VII and a fragment of book VIII (1560 printed edition)
-- Fragment from the Epitome of the *Metaphysica* (BnF lat. 6508)
-- *De spermata*
-- Sections from the Middle Commentary on the *De partibus animalium* (Vat. lat. 4549, ff. 21r–57v)
-- Epitome of Plato’s *Republic* (modern critical edition, 1992)
-- A section from Averroes’ Epitome of the *De anima* (Vat. lat. 4549, ff. 11r–18r)
-- *Liber de proprietatibus elementorum* (Vat. lat. 4549, ff. 1–6r, Giunta edition 1496)
+* Epitome of the *Meteorologica* (Vat lat. 4550, ff. 1v–52r)
+* Middle Commentary on the *Meteorologica* (Vat. lat. 4550, ff. 53r–61v)
+* Preface to the Long Commentary on *Metaphysica* XII (Del Medigo translated the preface twice. BnF lat. 6508, ff. 78r–81r and the 1488 edition of *In meteora Aristotelis*)
+* Quaestiones in *Analitica priora* (Vat. lat. 4552 and several Renaissance editions)
+* Middle Commentary on the *Metaphysica* , books I–VII and a fragment of book VIII (1560 printed edition)
+* Fragment from the Epitome of the *Metaphysica* (BnF lat. 6508)
+* *De spermata*
+* Sections from the Middle Commentary on the *De partibus animalium* (Vat. lat. 4549, ff. 21r–57v)
+* Epitome of Plato’s *Republic* (modern critical edition, 1992)
+* A section from Averroes’ Epitome of the *De anima* (Vat. lat. 4549, ff. 11r–18r)
+* *Liber de proprietatibus elementorum* (Vat. lat. 4549, ff. 1–6r, Giunta edition 1496)
 
 Del Medigo’s activity as a translator was part of a larger wave of Hebrew-into-Latin translations of Averroes during the fifteenth and the sixteenth centuries (see Hasse 2006)[^hasse-2006]. In addition to the translations themselves, we also find correspondences between Del Medigo and his patrons, in which the translations were discussed.
 
@@ -98,20 +99,16 @@ In the Hebrew versions of his philosophical works, as well as in *Beḥinat ha-D
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=delmedigo). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/delmedigo/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=delmedigo&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/delmedigo/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=delmedigo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/delmedigo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=delmedigo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/delmedigo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Ross, Jacob, “Elijah Delmedigo”, *Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/delmedigo/](https://plato.stanford.edu/archives/win2018/entries/delmedigo/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=delmedigo).]
-- [DARE: Digital Averroes Research Environment](https://dare.uni-koeln.de/), a database containing bibliographical data on works and translations of Averroes, including detailed information on translations made by Del Medigo from Hebrew into Latin.
+* Ross, Jacob, “Elijah Delmedigo”, *Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/delmedigo/](../d/delmedigo.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=delmedigo).]
+* [DARE: Digital Averroes Research Environment](https://dare.uni-koeln.de/), a database containing bibliographical data on works and translations of Averroes, including detailed information on translations made by Del Medigo from Hebrew into Latin.
 
 ## Related Entries
 
-Ibn Rushd [Averroes] | Maimonides | Pico della Mirandola, Giovanni
+[Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Maimonides](../m/maimonides.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md)
 
 [^del-1969]: Del Medigo, Elijah, 1480a, *Quaestio de primo motore* (facsimile edition 1969, Frankfurt: Minerva).
 

@@ -1,4 +1,5 @@
 # Doctrine of Double Effect
+
 **First published Wed Jul 28, 2004; substantive revision Mon Jul 17, 2023**
 
 *McIntyre, Alison*
@@ -69,7 +70,7 @@ Does the principle of double effect play the important explanatory role that has
 
 First, the Doctrine of Double Effect does not claim that the fact that a harm was foreseen and not intended by an agent is sufficient to explain the permissibility of causing it. Applications of double effect always presuppose that some kind of proportionality condition has been satisfied and plausible accounts of double effect require agents to minimize harms brought about as side effects. Classifying civilian casualties during wartime as merely foreseen but unintended side effects of pursuing a military objective does not show that the agents were not morally responsible for these consequences or that they were permissibly brought about. Quite obviously, a physician’s justification for administering drugs to relieve a patient’s pain while foreseeing the hastening of death as a side effect does not depend only on the fact that the physician foresees but does not intend the hastening of death; that explanation could not justify treating the pain of kidney stones with a lethal dose of morphine.
 
-A second misinterpretation is fostered by applications of double effect that contrast the foreseen harms that one permissibly *allows* to occur with intended harms that one impermissibly *causes* by acting to promote a good end. The distinction between causing and allowing can be distinguished from the distinction between intended and merely foreseen consequences of acting (see Doing vs. Allowing Harm).
+A second misinterpretation is fostered by applications of double effect that contrast the foreseen harms that one permissibly *allows* to occur with intended harms that one impermissibly *causes* by acting to promote a good end. The distinction between causing and allowing can be distinguished from the distinction between intended and merely foreseen consequences of acting (see [Doing vs. Allowing Harm](../d/doing-allowing.md)).
 
 A third misinterpretation of double effect bases the impermissibility of causing harm as a means to a good end on the fact that it is wrongful in itself to intend to cause harm. There are many circumstances in which agents may cause harms as a means to a good end and in such cases, producing a harm as a means to a good end is compatible with having an appropriate attitude toward the harm. Surgeons may amputate limbs to save lives while regretting the damage, the disfigurement, and the disability that their actions will cause. A dentist may apologetically probe while instructing her patient “tell me where it hurts”. This is why plausible accounts of double effect insist on the importance of the proportionality condition and the requirement to minimize harm and to seek less harmful alternatives: it is directed at agents who aim at good ends and seek guidance about what they may do to promote them.
 
@@ -77,7 +78,7 @@ A third misinterpretation of double effect bases the impermissibility of causing
 
 ### 4.1 Consequentialist Objections
 
-Those who defend the principle of double effect often assume that their opponents deny that an agent’s intentions, motives, and attitudes are important factors in determining the permissibility of a course of action. If the permissibility of an action depended only on the consequences of the action, or only on the foreseen or foreseeable consequences of the action, then the distinction that grounds the principle of double effect would not have the moral significance claimed for it (see the related entry on consequentialism). Some opponents of the principle of double effect do indeed deny that the distinction between intended and merely foreseen consequences ever has any kind of moral significance.
+Those who defend the principle of double effect often assume that their opponents deny that an agent’s intentions, motives, and attitudes are important factors in determining the permissibility of a course of action. If the permissibility of an action depended only on the consequences of the action, or only on the foreseen or foreseeable consequences of the action, then the distinction that grounds the principle of double effect would not have the moral significance claimed for it (see the related entry on [consequentialism](../c/consequentialism.md)). Some opponents of the principle of double effect do indeed deny that the distinction between intended and merely foreseen consequences ever has any kind of moral significance.
 
 Nevertheless, many criticisms of the principle of double effect do not proceed from consequentialist assumptions or skepticism about the importance and moral significance of distinguishing between what an agent intends and what an agent merely foresees. Instead, critics ask whether the principle adequately codifies the moral intuitions at play in the cases that have been taken to be illustrations of it.
 
@@ -177,24 +178,20 @@ Some have developed this kind of criticism by arguing that the appeal of the pri
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=double-effect). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/double-effect/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=double-effect&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/double-effect/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=double-effect" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/double-effect/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=double-effect&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/double-effect/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [List of References for the Principle of Double Effect [PDF]](http://www.ethikseite.de/bib/bpdw.pdf), maintained by Jörg Schroth.
-- [Whether it is lawful to kill a man in self-defense?](https://www.newadvent.org/summa/3064.htm#article7), St. Thomas Aquinas, *Summa Theologica*, Second Part of the Second Part, Question 64, Article 7.
-- [Just War Theory](https://iep.utm.edu/justwar/), Internet Encyclopedia of Philosophy.
-- [The Rules of Customary International Humanitarian Law](https://ihl-databases.icrc.org/en/customary-ihl), International Committee of the Red Cross.
-- [U.S. Supreme Court decision *Vacco v. Quill*](https://www.law.cornell.edu/supct/html/95-1858.ZO.html), concerning the challenge to laws prohibiting assisted suicide posed by Quill, *et al*., Legal Information Institute, Supreme Court Collection.
-- [The International Association for Hospice and Palliative Care](https://www.hospicecare.com/).
+* [List of References for the Principle of Double Effect [PDF]](http://www.ethikseite.de/bib/bpdw.pdf), maintained by Jörg Schroth.
+* [Whether it is lawful to kill a man in self-defense?](https://www.newadvent.org/summa/3064.htm#article7), St. Thomas Aquinas, *Summa Theologica*, Second Part of the Second Part, Question 64, Article 7.
+* [Just War Theory](https://iep.utm.edu/justwar/), Internet Encyclopedia of Philosophy.
+* [The Rules of Customary International Humanitarian Law](https://ihl-databases.icrc.org/en/customary-ihl), International Committee of the Red Cross.
+* [U.S. Supreme Court decision *Vacco v. Quill*](https://www.law.cornell.edu/supct/html/95-1858.ZO.html), concerning the challenge to laws prohibiting assisted suicide posed by Quill, *et al*., Legal Information Institute, Supreme Court Collection.
+* [The International Association for Hospice and Palliative Care](https://www.hospicecare.com/).
 
 ## Related Entries
 
-Aquinas, Thomas | consequentialism | doing vs. allowing harm | euthanasia: voluntary | suicide
+[Aquinas, Thomas](../a/aquinas.md) | [consequentialism](../c/consequentialism.md) | [doing vs. allowing harm](../d/doing-allowing.md) | [euthanasia: voluntary](../e/euthanasia-voluntary.md) | [suicide](../s/suicide.md)
 
 [^allmark-2010]: Allmark, Peter; Cobb, Mark; Liddle, Jane B.; and Tod, Angela M., 2010. “Is the doctrine of double effect irrelevant in end-of-life decision making?” *Nursing Philosophy*, 11: 170–7.
 

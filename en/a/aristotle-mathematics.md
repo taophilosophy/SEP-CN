@@ -1,4 +1,5 @@
 # Aristotle and Mathematics
+
 **First published Fri Mar 26, 2004**
 
 *Mendell, Henry*
@@ -21,7 +22,7 @@ There are two important senses in which Aristotle never presents a philosophy of
 
 ## 2. The Structure of a Mathematical Science: First Principles
 
-Aristotle's discussions on the best format for a deductive science in the *Posterior Analytics* reflect the practice of contemporary mathematics as taught and practiced in Plato's Academy, discussions there about the nature of mathematical sciences, and Aristotle's own discoveries in logic. Aristotle has two separate concerns. One evolves from his argument that there must be first, unprovable principles for any science, in order to avoid both circularity and infinite regresses. The other evolves from his view that demonstrations must be explanatory. (See subsections A, B, and C of §6, Demonstrations and Demonstrative Sciences, of the entry Aristotle's logic.)
+Aristotle's discussions on the best format for a deductive science in the *Posterior Analytics* reflect the practice of contemporary mathematics as taught and practiced in Plato's Academy, discussions there about the nature of mathematical sciences, and Aristotle's own discoveries in logic. Aristotle has two separate concerns. One evolves from his argument that there must be first, unprovable principles for any science, in order to avoid both circularity and infinite regresses. The other evolves from his view that demonstrations must be explanatory. (See subsections A, B, and C of §6, Demonstrations and Demonstrative Sciences, of the entry [Aristotle's logic](../a/aristotle-logic.md).)
 
 Aristotle distinguishes (*Posterior Analytics* i.2) Two sorts of starting points for demonstration, **axioms** and **posits**.
 
@@ -47,7 +48,7 @@ For more information, see the following supplementary document:
 
 ## 3. Three Notions in Demonstration: ‘Of Every’, ‘Per se’, ‘Universal’
 
-In the *Posterior Analytics* i.4, Aristotle also develops three notions crucial to his theory of scientific claims: ‘of every’, ‘per se’ (*kath’ hauto*) or ‘in virtue of itself’ (in four ways) and ‘universally’ (*katholou*). Although his exposition of these notions is tailored to his proof theory, the notions are designed also to characterize the basic features of any scientific claim, where the principal examples come mostly from mathematics. (See §6 Demonstrations and Demonstrative Sciences of the entry on Aristotle's logic.)
+In the *Posterior Analytics* i.4, Aristotle also develops three notions crucial to his theory of scientific claims: ‘of every’, ‘per se’ (*kath’ hauto*) or ‘in virtue of itself’ (in four ways) and ‘universally’ (*katholou*). Although his exposition of these notions is tailored to his proof theory, the notions are designed also to characterize the basic features of any scientific claim, where the principal examples come mostly from mathematics. (See §6 Demonstrations and Demonstrative Sciences of the entry on [Aristotle's logic](../a/aristotle-logic.md).)
 
 > *A* holds true ‘of every’ *B* iff *A* holds of *B* in every case always. Note that this is a stronger condition than is meant in the *Prior Analytics* by ‘*A* belongs to all *B*’. Mathematical example: point is on every line (i.e., every line has points on it).
 >
@@ -77,7 +78,7 @@ It should be noted that the proof theory of Aristotle requires that all predicat
 
 ## 4. Demonstration and Mathematics
 
-Because of the formal success of his logical theory, Aristotle also considers most mathematical proofs as having the form of a **universal affirmative syllogism**, namely Barbara. (See the section on The Syllogistic in the entry on Aristotle's logic.) This means that most mathematical theorems are one thing *A* said of another *C* and that every mathematical demonstration has a middle term *B* which explains the connection between *A* and *C*. Aristotle provides several examples of such triads of terms in mathematics, e.g., two right angles-angles about a point-triangle, or right angle-half two right angles-angle in a semicircle. It has long been noted by commentators that mathematical proofs work with a particular case through universal instantiation (*ekthesis*) and then universalize to the general claim, and that not all propositions have the form: *A* is said of *B*, e.g., *Elements* 1 1, “To construct an equilateral triangle on a given line.” A more modern objection is that the formal theory of the syllogism as presented in Prior Analytics 1 1, 3-7 is woefully inadequate to express a theory involving conditionals and many-many relations, as is the case with all ancient mathematics. Nonetheless, Aristotle does think that most mathematical proofs actually do have this form. Those that wouldn't would certainly be negative propositions and possibly existential propositions. (We simply do not know enough about how Aristotle conceived of the logical form of existential propositions.) From a careful reading of the rest of the *Prior Analytics*, it becomes clear that Aristotle has a flexible notion of “one thing said of another” and that he regards standard mathematical proofs as really being in a universal form, which we express for purposes of comprehension as particular.
+Because of the formal success of his logical theory, Aristotle also considers most mathematical proofs as having the form of a **universal affirmative syllogism**, namely Barbara. (See the section on The Syllogistic in the entry on [Aristotle's logic](../a/aristotle-logic.md).) This means that most mathematical theorems are one thing *A* said of another *C* and that every mathematical demonstration has a middle term *B* which explains the connection between *A* and *C*. Aristotle provides several examples of such triads of terms in mathematics, e.g., two right angles-angles about a point-triangle, or right angle-half two right angles-angle in a semicircle. It has long been noted by commentators that mathematical proofs work with a particular case through universal instantiation (*ekthesis*) and then universalize to the general claim, and that not all propositions have the form: *A* is said of *B*, e.g., *Elements* 1 1, “To construct an equilateral triangle on a given line.” A more modern objection is that the formal theory of the syllogism as presented in Prior Analytics 1 1, 3-7 is woefully inadequate to express a theory involving conditionals and many-many relations, as is the case with all ancient mathematics. Nonetheless, Aristotle does think that most mathematical proofs actually do have this form. Those that wouldn't would certainly be negative propositions and possibly existential propositions. (We simply do not know enough about how Aristotle conceived of the logical form of existential propositions.) From a careful reading of the rest of the *Prior Analytics*, it becomes clear that Aristotle has a flexible notion of “one thing said of another” and that he regards standard mathematical proofs as really being in a universal form, which we express for purposes of comprehension as particular.
 
 ## 5. The Relation Between Different Sciences: Autonomy and Subalternation
 
@@ -85,12 +86,7 @@ A science is defined by the genus or kind it studies and by a group of specifiab
 
 Here are the sciences along with their relations which Aristotle mentions in the *Analytics:*
 
-> | Geometry |   | Stereometry (solid geometry) | Arithmetic |
-> | --- | --- | --- | --- |
-> | \| |   | \| | \| |
-> | Optics (mathematical) | Astronomy (mathematical) | Mechanics | Harmonics (mathematical) |
-> | \| | \| |   | \| |
-> | Concerning the Rainbow | Nautical Astronomy, Phenomena, Empirical |   | Acoustical Science |
+> <table> <tr> <td> <center>Geometry</center> </td> <td></td> <td> <center>Stereometry (solid geometry)</center> </td> <td> <center>Arithmetic</center> </td> </tr> <tr> <td> <center> &#124; </center> </td> <td></td> <td> <center> &#124; </center> </td> <td> <center> &#124; </center> </td> </tr> <tr> <td> <center>Optics <br /> (mathematical)</center> </td> <td> <center>Astronomy <br /> (mathematical)</center> </td> <td> <center>Mechanics</center> </td> <td> <center>Harmonics <br /> (mathematical)</center> </td> </tr> <tr> <td> <center> &#124; </center> </td> <td> <center> &#124; </center> </td> <td></td> <td> <center> &#124; </center> </td> </tr> <tr> <td> <center>Concerning the Rainbow</center> </td> <td> <center>Nautical Astronomy, <br /> Phenomena, <br /> Empirical</center> </td> <td></td> <td> <center>Acoustical Science</center> </td> </tr> </table>
 
 Aristotle treats the science at the lowest level, descriptions of the rainbow, astronomical phenomena, and acoustical harmonics, as descriptive, providing the fact that something is the case, but not the explanation, which is provided by the higher science. It is very easy to speculate how Aristotle would fill in the relations in the table; e.g., would he put stereometry below geometry, as Plato does in *Rep.* vii? Similarly, the explanatory relation between mathematical optics and geometry is not the same as the relation of optics to empirical optics. This example of the rainbow seems to refer to the argument in *Meteorology* iii.5, where the observed fact that rainbows are never more than a semicircle (true in flat lands) is explained by a proof in optics that is thoroughly geometrical in character. Once the basic set-up and principle of reflection is provided, the rest is geometrical.
 
@@ -322,24 +318,24 @@ For more information, see the following supplementary document:
 
 The standard English translation is given first, and, where appropirate, other more idiomatic translations. Greek is in parentheses.
 
-- a this (*tode ti*)
-- abstraction, by removal, by subtraction, by taking away (*aphairesis*)
-- axiom (*axiôma*)
-- common notion (*koinê ennoia*)
-- definition (*horismos*), (*horos*)
-- hypothesis (*hupothesis*)
-- infinite (*apeiron*)
-- intelligible matter (*noêtikê hulê*)
-- intermediates (*ta metaxu*); also mathematicals (*ta mathêmatika*)
-- of everything (*kata pantos*)
-- per se, in virtue of itself (*kath hauto*)
-- per se accidens, per se accidents or per se consequences (*kath’ hauto sembebêkôs*)
-- posits (*thesis*)
-- postulate (*aitêma*)
-- qua, in respect that, because of the fact that — also sometime translated as ‘in so far as’ (*hêi*)
-- subalternate (*hupo*)
-- unit (*monas*)
-- universal (*katholou*)
+* a this (*tode ti*)
+* abstraction, by removal, by subtraction, by taking away (*aphairesis*)
+* axiom (*axiôma*)
+* common notion (*koinê ennoia*)
+* definition (*horismos*), (*horos*)
+* hypothesis (*hupothesis*)
+* infinite (*apeiron*)
+* intelligible matter (*noêtikê hulê*)
+* intermediates (*ta metaxu*); also mathematicals (*ta mathêmatika*)
+* of everything (*kata pantos*)
+* per se, in virtue of itself (*kath hauto*)
+* per se accidens, per se accidents or per se consequences (*kath’ hauto sembebêkôs*)
+* posits (*thesis*)
+* postulate (*aitêma*)
+* qua, in respect that, because of the fact that — also sometime translated as ‘in so far as’ (*hêi*)
+* subalternate (*hupo*)
+* unit (*monas*)
+* universal (*katholou*)
 
 ## References（引用注释）
 
@@ -348,7 +344,7 @@ The standard English translation is given first, and, where appropirate, other m
 ### Collections of essays and journals referred to below with abbreviations
 
 | Barnes (1975-9): | Barnes, Jonathan, Schofield, Malcolm, and Sorabji, Richard, eds., 1975-9, *Articles on Aristotle*. Vol. 1: Science. Vol. 2: Ethics and Politics. Vol. 3: Metaphysics. Vol. 4: Psychology and Aesthetics. London: Duckworth. |
-| --- | --- |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Berti (1981): | Berti, Enrico, ed.. 1981, *Aristotle on Science the «Posterior Analytics.*» Proceedings of the eigth Symposium Aristotelicum, 1978. Padova: Editrice Antenore. |
 | Graeser (1987): | Graeser, A. ed., 1987, *Mathematics and Metaphysics in Aristotle*. Akten des X. Symposium Aristotelicum. Bern: Haupt. |
 | *QS*: | *Quellen und Studien zur Geschichte der Mathematik Astronomie und Physik* Abt. B: Studien |
@@ -361,21 +357,17 @@ The standard English translation is given first, and, where appropirate, other m
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/aristotle-mathematics/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/aristotle-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 [Please contact the author with suggestions.]
 
-- [Vignettes of Ancient Mathematics](https://web.archive.org/web/20131004171551/http://www.calstatela.edu/faculty/hmendel/Ancient%20Mathematics/VignettesAncientMath.html) This is a resource of translations of Ancient Mathematics, including examples from Aristotle.
+* [Vignettes of Ancient Mathematics](https://web.archive.org/web/20131004171551/http://www.calstatela.edu/faculty/hmendel/Ancient%20Mathematics/VignettesAncientMath.html) This is a resource of translations of Ancient Mathematics, including examples from Aristotle.
 
 ## Related Entries
 
-Aristotle | Aristotle, General Topics: logic
+[Aristotle](../a/aristotle.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md)
 
 ## Notes（原文脚注）
 

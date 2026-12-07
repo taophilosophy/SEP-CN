@@ -1,4 +1,5 @@
 # François Poulain de la Barre
+
 **First published Thu Oct 3, 2019; substantive revision Wed Jan 29, 2025**
 
 *Reuter, Martina*
@@ -287,22 +288,18 @@ In addition to being an excellent summary of Poulain’s argument, this passage 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francois-barre). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/francois-barre/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=francois-barre&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/francois-barre/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francois-barre" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/francois-barre/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=francois-barre&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/francois-barre/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Clarke, Desmond, “François Poulain de la Barre,” *Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/francois-barre/](https://plato.stanford.edu/archives/fall2019/entries/francois-barre/)>. [This was the previous entry on François Barre in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francois-barre).]
-- [Querelle](https://querelle.ca/).
-- [Project Vox](https://projectvox.library.duke.edu/)
-- [New Narratives in the History of Philosophy](http://www.newnarrativesinphilosophy.net/)
+* Clarke, Desmond, “François Poulain de la Barre,” *Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/francois-barre/](../f/francois-barre.md)>. [This was the previous entry on François Barre in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francois-barre).]
+* [Querelle](https://querelle.ca/).
+* [Project Vox](https://projectvox.library.duke.edu/)
+* [New Narratives in the History of Philosophy](http://www.newnarrativesinphilosophy.net/)
 
 ## Related Entries
 
-Agrippa von Nettesheim, Heinrich Cornelius | Astell, Mary | Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism | Descartes, René | Descartes, René: ethics | Elisabeth, Princess of Bohemia | feminist philosophy, interventions: history of philosophy | Marinella, Lucrezia
+[Agrippa von Nettesheim, Heinrich Cornelius](../a/agrippa-nettesheim.md) | [Astell, Mary](../a/astell.md) | [Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism](../h/histfem-condorcet.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: ethics](../d/descartes-ethics.md) | [Elisabeth, Princess of Bohemia](../e/elisabeth-bohemia.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [Marinella, Lucrezia](../l/lucrezia-marinella.md)
 
 ### Acknowledgments
 

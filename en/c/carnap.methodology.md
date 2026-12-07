@@ -2,7 +2,7 @@
 
 > （《carnap》词条补充材料，源：plato.stanford.edu/entries/carnap/methodology.html）
 
-#### Supplement to Rudolf Carnap
+## Supplement to Rudolf Carnap
 
 ## D. Methodology
 
@@ -14,9 +14,9 @@ This constructive project took many different forms, but was always gradualist a
 
 Both rational reconstruction and explication, understood in Carnap’s constructive sense, are expressions of the voluntaristic conceptual engineering ethos we describe in the main entry (Section 1). From this viewpoint, though he was strongly influenced by Frege, Russell, and Wittgenstein, and though he himself influenced Quine and other later analytic philosophers, *analysis* as such is not as central to his philosophy as it had been to theirs. Neither “reductive” analysis of the sort originally championed by Russell (and later continued by Quine) nor “connective” analysis of the kind engaged in by Wittgenstein, Ryle, or Strawson plays a pivotal role in his philosophical program. The role of analysis (of any sort) is, rather, largely confined to the preliminary *clarification* step of explication (see below, section 1), which is certainly important in principle, but to which Carnap hardly devotes much explicit attention. In that sense he does not strictly belong in the tradition of “analytic” philosophy, since his top priority was not analysis but *construction*, the design and building of new concepts and new conceptual systems. In a broader, less literal sense it is of course appropriate to classify him as an “analytic” philosopher.
 
-- 1. Explication
-- 2. Later Discussion of Explication
-- 3. Rational Reconstruction
+* 1\. Explication
+* 2\. Later Discussion of Explication
+* 3\. Rational Reconstruction
 
 ### 1. Explication
 

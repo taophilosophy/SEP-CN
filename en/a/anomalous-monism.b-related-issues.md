@@ -2,7 +2,7 @@
 
 > （《anomalous-monism》词条补充材料，源：plato.stanford.edu/entries/anomalous-monism/b-related-issues.html）
 
-#### Supplement to Anomalous Monism
+## Supplement to Anomalous Monism
 
 ## B. Related Issues
 

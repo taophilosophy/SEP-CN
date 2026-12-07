@@ -1,4 +1,5 @@
 # Disagreement
+
 **First published Fri Feb 23, 2018; substantive revision Thu Feb 29, 2024**
 
 *Frances, Bryan, Matheson, Jonathan*
@@ -67,8 +68,8 @@ Consider a more mundane case. Jack hears a bump in the night and irrationally th
 
 These two stories show that one’s action of retaining one’s belief—that intellectual action—can be epistemically fine even though the retained belief is not. And, more importantly, we have to distinguish two questions about the acquisition of new information (which need not have anything at all to do with disagreement):
 
-- After you acquire some new information relevant to a certain belief $B$ of yours, what should your new level of confidence in $B$ be in order for *your new level of confidence regarding* $B$ to be rational?
-- After you acquire some new information relevant to a certain belief $B$ of yours, what should your new level of confidence in $B$ be in order for *your response to the new information* to be rational?
+* After you acquire some new information relevant to a certain belief $B$ of yours, what should your new level of confidence in $B$ be in order for *your new level of confidence regarding* $B$ to be rational?
+* After you acquire some new information relevant to a certain belief $B$ of yours, what should your new level of confidence in $B$ be in order for *your response to the new information* to be rational?
 
 The latter question concerns an *intellectual action* (an intellectual response to the acquisition of new information), whereas the former question concerns the *subsequent level of confidence* itself, the new confidence level you end up with, which comes about partially as a causal result of the intellectual action. As we have seen with the Japan and intruder stories the epistemic reasonableness of the one is partially independent of that of the other.
 
@@ -82,14 +83,14 @@ You can make judgments about how likely someone is compared to you when it comes
 
 There are many factors that help determine one’s epistemic position, or how likely one is to answer ‘Is belief $B$ true?’ correctly. Here are the main ones (Frances 2014)[^frances-2014]:
 
-- cognitive ability had while answering the question
-- evidence brought to bear in answering the question
-- relevant background knowledge
-- time devoted to answering the question
-- distractions encountered in answering the question
-- relevant biases
-- attentiveness when answering the question
-- intellectual virtues possessed
+* cognitive ability had while answering the question
+* evidence brought to bear in answering the question
+* relevant background knowledge
+* time devoted to answering the question
+* distractions encountered in answering the question
+* relevant biases
+* attentiveness when answering the question
+* intellectual virtues possessed
 
 Call these *Disagreement Factors*. Presumably, what determines that $X$ is more likely than $Y$ to answer ‘Is $B$ true?’ correctly are the differences in the Disagreement Factors for $X$ and $Y$.
 
@@ -231,11 +232,11 @@ Applied to cases of peer disagreement, the first-order evidence is the evidence 
 
 The Right Reasons View is a steadfast view of peer disagreement that emphasizes the role of the shared first-order evidence in peer disagreements. Following Kelly 2005 we can represent the discovery of a peer disagreement as follows:
 
-- At $t$, my body of evidence consists of $E$ (the original first-order evidence for $P$).
-- At $t'$, having discovered the peer disagreement, my body of evidence consists of the following:
-- $E$ (the original first-order evidence for $P$).
-- The fact that I am competent and believe $P$ on the basis of $E$.
-- The fact that my peer is competent and believes not-$P$ on the basis of $E$.
+* At $t$, my body of evidence consists of $E$ (the original first-order evidence for $P$).
+* At $t'$, having discovered the peer disagreement, my body of evidence consists of the following:
+* $E$ (the original first-order evidence for $P$).
+* The fact that I am competent and believe $P$ on the basis of $E$.
+* The fact that my peer is competent and believes not-$P$ on the basis of $E$.
 
 According to the Right Reasons View, the two pieces of higher-order evidence (ii) and (iii) are to be accorded equal weight. Having weighed (ii) and (iii) equally, they neutralize in my total body of evidence at t’. However, with (ii) and (iii) neutralized, I am left with (i) and am justified in believing what (i) supports. The Right Reasons View then notes that what I am justified in believing at $t$ and what I am justified in believing at t’ is exactly the same. In both cases what I should believe is entirely a matter of what $E$ supports, so what matters in a case of peer disagreement is what the first-order evidence supports. If I believed in accordance with my evidence at $t$, then learning of the peer disagreement does nothing to alter what I should believe about $P$ at $t_2$. Having rightly responded to my reasons at $t$, nothing epistemically changes regarding what attitude I should have toward $P$.
 
@@ -359,10 +360,10 @@ For instance, I might have some opinion regarding the nature of free will or the
 
 The person who knows (i)–(viii) is robbed of the reasonableness of several comforting responses to the discovery of controversy. If she is reasonable, then she realizes that she can’t make, at least with confidence, anything like the following remarks:
 
-- Well, the people who agree with me are smarter than the people who disagree with me.
-- We have crucial evidence they don’t have.
-- We have studied the key issue a great deal more than they have.
-- They are a lot more biased than we are.
+* Well, the people who agree with me are smarter than the people who disagree with me.
+* We have crucial evidence they don’t have.
+* We have studied the key issue a great deal more than they have.
+* They are a lot more biased than we are.
 
 This phenomenon is particularly prevalent with regard to religion, politics, morality, and philosophy. If when it comes to debates about free will, capital punishment, affirmative action, and many other standard controversial topics you say to yourself regarding the experts who disagree with you ‘Those people just don’t understand the issues’, ‘They aren’t very smart’, ‘They haven’t thought about it much’, et cetera, then you are doing so irrationally in the sense that *you should know better* than to say that, at least if you’re honest with yourself and informed of the state of the debate over free will.
 
@@ -380,21 +381,17 @@ A related point is that the consequences discussed here are doxastic consequence
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disagreement). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/disagreement/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=disagreement&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/disagreement/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disagreement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/disagreement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=disagreement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/disagreement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Religious Disagreement](http://www.iep.utm.edu/rel-disa/) entry by John Pittard, in the Internet Encyclopedia of Philosophy.
+* [Religious Disagreement](http://www.iep.utm.edu/rel-disa/) entry by John Pittard, in the Internet Encyclopedia of Philosophy.
 
 [Please contact the authors with other suggestions.]
 
 ## Related Entries
 
-[higher-order evidence](https://plato.stanford.edu/entries/higher-order-evidence/) | epistemology: social | testimony: epistemological problems of
+[higher-order evidence](../h/higher-order-evidence.md) | [epistemology: social](../e/epistemology-social.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)
 
 ### Acknowledgments
 

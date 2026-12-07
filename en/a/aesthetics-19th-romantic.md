@@ -1,4 +1,5 @@
 # 19th Century Romantic Aesthetics
+
 **First published Tue Jun 14, 2016**
 
 *Gorodeisky, Keren*
@@ -450,11 +451,7 @@ All citations from these German editions are cited by these abbreviations, and a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-19th-romantic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetics-19th-romantic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetics-19th-romantic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/aesthetics-19th-romantic/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-19th-romantic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetics-19th-romantic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetics-19th-romantic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="http://philpapers.org/sep/aesthetics-19th-romantic/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -462,7 +459,7 @@ All citations from these German editions are cited by these abbreviations, and a
 
 ## Related Entries
 
-Enlightenment | Kant, Immanuel | Novalis [Georg Friedrich Philipp von Hardenberg] | Schlegel, Friedrich | Schleiermacher, Friedrich Daniel Ernst
+[Enlightenment](../e/enlightenment.md) | [Kant, Immanuel](../k/kant.md) | [Novalis \[Georg Friedrich Philipp von Hardenberg\]](../n/novalis.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md)
 
 ## Notes（原文脚注）
 

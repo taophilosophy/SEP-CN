@@ -1,4 +1,5 @@
 # Fatalism
+
 **First published Wed Dec 18, 2002; substantive revision Thu Feb 23, 2023**
 
 *Rice, Hugh*
@@ -95,7 +96,7 @@ But finally we should not forget that, even if we wish to retain a correspondenc
 
 ### 1.4 A-theories and B-theories of time
 
-On a B-theory of time an event’s being past, present or future is simply a relational matter; it is simply a matter of its occurring at a time which is earlier than, or simultaneous with, or later than some time which is taken as the reference point – the time at which I am having this thought, say. On an A-theory, on the other hand, that this time (or this event) is now is an absolute (if temporary) fact about it. But, in addition, a B-theory will typically hold that all times are equally *real*, whereas, typically, an A-theory will hold either that only the present and the past are real (type 1), or that only the present is real (type 2). So, on a B-theory, there can be future facts to make propositions about the future true; but, on an A-theory of type 1, a proposition about the future can be made true only by present and past facts together with timeless facts; and, on an A-theory of type 2, propositions both about the future and about the past, can be made true only by present facts together with timeless facts. And, evidently, on either type of A-theory a proposition may be true at one time, but not true at another, depending on what facts exist at the time. (For a fuller description of the A-theory and B-theory, see the Section 5 of the entry on time.)
+On a B-theory of time an event’s being past, present or future is simply a relational matter; it is simply a matter of its occurring at a time which is earlier than, or simultaneous with, or later than some time which is taken as the reference point – the time at which I am having this thought, say. On an A-theory, on the other hand, that this time (or this event) is now is an absolute (if temporary) fact about it. But, in addition, a B-theory will typically hold that all times are equally *real*, whereas, typically, an A-theory will hold either that only the present and the past are real (type 1), or that only the present is real (type 2). So, on a B-theory, there can be future facts to make propositions about the future true; but, on an A-theory of type 1, a proposition about the future can be made true only by present and past facts together with timeless facts; and, on an A-theory of type 2, propositions both about the future and about the past, can be made true only by present facts together with timeless facts. And, evidently, on either type of A-theory a proposition may be true at one time, but not true at another, depending on what facts exist at the time. (For a fuller description of the A-theory and B-theory, see the Section 5 of the entry on [time](../t/time.md).)
 
 Suppose, then, that we hold a correspondence view of truth, and that we espouse a version of the A-theory of time which says that there are no future facts. In that case we will naturally be attracted by the Aristotelian solution. If, on the other hand, we espouse a version of the B-theory which allows that there are future facts, we will naturally reject this solution.
 
@@ -349,19 +350,15 @@ So it is possible that both fatalism and the Aristotelian solution are wrong. An
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fatalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fatalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fatalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fatalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fatalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fatalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fatalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fatalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Todd, Patrick, 2014, “[Fatalism](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0116.xml)”, *Oxford Bibliographies in Philosophy*, doi:10.1093/OBO/9780195396577-0116.
+* Todd, Patrick, 2014, “[Fatalism](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0116.xml)”, *Oxford Bibliographies in Philosophy*, doi:10.1093/OBO/9780195396577-0116.
 
 ## Related Entries
 
-causation: backward | free will | free will: divine foreknowledge and | future contingents | moral responsibility | Prior, Arthur | providence, divine | Stoicism | time | truth: correspondence theory of
+[causation: backward](../c/causation-backwards.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [future contingents](../f/future-contingents.md) | [moral responsibility](../m/moral-responsibility.md) | [Prior, Arthur](../p/prior.md) | [providence, divine](../p/providence-divine.md) | [Stoicism](../s/stoicism.md) | [time](../t/time.md) | [truth: correspondence theory of](../t/truth-correspondence.md)
 
 [^adams-1987]: Adams, Marilyn McCord, 1987, *William Ockham*, Notre Dame, Ind.: University of Notre Dame Press.
 

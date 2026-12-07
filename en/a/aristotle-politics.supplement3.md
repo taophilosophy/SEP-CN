@@ -2,7 +2,7 @@
 
 > （《aristotle-politics》词条补充材料，源：plato.stanford.edu/entries/aristotle-politics/supplement3.html）
 
-#### Supplement to Aristotle’s Political Theory
+## Supplement to Aristotle’s Political Theory
 
 ## Political Naturalism
 

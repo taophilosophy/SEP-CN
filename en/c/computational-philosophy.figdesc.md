@@ -2,7 +2,7 @@
 
 > （《computational-philosophy》词条补充材料，源：plato.stanford.edu/entries/computational-philosophy/figdesc.html）
 
-#### Supplement to Computational Philosophy
+## Supplement to Computational Philosophy
 
 ## Figure descriptions for Computational Philosophy
 
@@ -22,28 +22,15 @@ The diagram has seven nodes either consisting of two premise sentences and a con
 
 At the core of this diagram are three nodes *Rain* pointing to *Sprinkler* and to *Grass Wet* and *Sprinkler* pointing to *Grass Wet*. Each node has an associated truth table
 
-- *Rain* has the table
+* *Rain* has the table
 
-  |   | Rain |   |
-  | --- | --- | --- |
-  |   | T | F |
-  |   | 0.2 | 0.8 |
-- *Sprinkler* has the table
+  <table class="cell-center cellpad-small-dense"> <tr> <td>&nbsp;</td> <td colspan="2">Rain</td></tr> <tr> <td></td> <td>T</td> <td>F</td></tr> <tr> <td></td> <td>0.2</td> <td>0.8</td></tr> </table>
+* *Sprinkler* has the table
 
-  |   | Sprinkler |   |
-  | --- | --- | --- |
-  | Rain | T | F |
-  | F | 0.4 | 0.6 |
-  | T | 0.01 | 0.99 |
-- *Grass Wet* has the table
+  <table class="cell-center cellpad-small-dense"> <tr> <td></td> <td colspan="2">Sprinkler</td></tr> <tr> <td>Rain</td> <td>T</td> <td>F</td></tr> <tr> <td>F</td> <td>0.4</td> <td>0.6</td></tr> <tr> <td>T</td> <td>0.01</td> <td>0.99</td></tr> </table>
+* *Grass Wet* has the table
 
-  |   |   | Grass Wet |   |
-  | --- | --- | --- | --- |
-  | Sprinkler | Rain | T | F |
-  | F | F | 0.0 | 1.0 |
-  | F | T | 0.8 | 0.2 |
-  | T | F | 0.9 | 0.1 |
-  | T | T | 0.99 | 0.01 |
+  <table class="cell-center cellpad-small-dense"> <tr> <td></td> <td></td> <td colspan="2">Grass Wet</td></tr> <tr> <td>Sprinkler</td> <td>Rain</td> <td>T</td> <td>F</td></tr> <tr> <td>F</td> <td>F</td> <td>0.0</td> <td>1.0</td></tr> <tr> <td>F</td> <td>T</td> <td>0.8</td> <td>0.2</td></tr> <tr> <td>T</td> <td>F</td> <td>0.9</td> <td>0.1</td></tr> <tr> <td>T</td> <td>T</td> <td>0.99</td> <td>0.01</td></tr> </table>
 
 ### Figure 8 description
 
@@ -61,10 +48,10 @@ The diagram is labeled “Heuristic [2 4 7]”. A line starting at the vertical 
 
 This is a graph of how the proportions of the population change through 12,000 generations for an initial pool of 121 stochastic strategies $\langle c,d\rangle$ at .1 intervals, with the full value of 0 and 1 replaced with 0.01 and 0.99. It has
 
-- A blue line that rises immediately, holds for a short while then descends and is near the bottom for the rest. It is labeled $\langle .99,.1\rangle$.
-- A green line that stays low for as long as the blue line is high then rises to intersect at the vertical halfway point the descending blue line. Stays high for a while before gradually descending. It is labeled $\langle .99,.2\rangle$.
-- A purple line that stays low before rising to intersect at the vertical halfway point the descending green line. it then stays high. It is labeled $\langle .99,.3\rangle$.
-- Two lines labelled TFT and AAID that exist only as tiny humps near the beginning of the graph. The AAID line goes about halfway up the graph and then down to zero. The TFT line increases as AAID decreases, but then quickly goes to zero right where the blue line starts.
+* A blue line that rises immediately, holds for a short while then descends and is near the bottom for the rest. It is labeled $\langle .99,.1\rangle$.
+* A green line that stays low for as long as the blue line is high then rises to intersect at the vertical halfway point the descending blue line. Stays high for a while before gradually descending. It is labeled $\langle .99,.2\rangle$.
+* A purple line that stays low before rising to intersect at the vertical halfway point the descending green line. it then stays high. It is labeled $\langle .99,.3\rangle$.
+* Two lines labelled TFT and AAID that exist only as tiny humps near the beginning of the graph. The AAID line goes about halfway up the graph and then down to zero. The TFT line increases as AAID decreases, but then quickly goes to zero right where the blue line starts.
 
 ### Figure 18 description
 

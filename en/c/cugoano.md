@@ -1,4 +1,5 @@
 # Ottobah Cugoano
+
 **First published Mon Mar 9, 2026**
 
 *LoLordo, Antonia*
@@ -227,19 +228,15 @@ One topic is central to the natural law/natural rights interpretation, the theoc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cugoano). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cugoano/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cugoano&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cugoano/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cugoano" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cugoano/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cugoano&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cugoano/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Garrett, Aaron, n.d., “[Gew Gaws, Baubles, Frivolous Objects, and Trinkets: Adam Smith (and Cugoano) on Slavery.](https://philpapers.org/archive/GARGGB.pdf)”
+* Garrett, Aaron, n.d., “[Gew Gaws, Baubles, Frivolous Objects, and Trinkets: Adam Smith (and Cugoano) on Slavery.](https://philpapers.org/archive/GARGGB.pdf)”
 
 ## Related Entries
 
-Africana Philosophy | Enlightenment | ethics: natural law tradition | moral sentimentalism | race
+[Africana Philosophy](../a/africana.md) | [Enlightenment](../e/enlightenment.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [race](../r/race.md)
 
 ### Acknowledgments
 

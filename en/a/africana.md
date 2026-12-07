@@ -1,4 +1,5 @@
 # Africana Philosophy
+
 **First published Mon Oct 11, 2010; substantive revision Wed Apr 29, 2026**
 
 *Outlaw Jr., Lucius T.*
@@ -333,24 +334,20 @@ The work constituting Africana philosophy, on the African continent and througho
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=africana). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/africana/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=africana&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/africana/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=africana" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/africana/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=africana&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/africana/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [African Philosophical Bibliography](https://sites.uclouvain.be/sisp/sites/philafr/default.htm): An extensive bibliography, according to the [Introduction](https://sites.uclouvain.be/sisp/sites/philafr/intro.html), of “philosophical Literature on Black Africa” that includes “Philosophy books, articles or texts written by Africans, including Afro-Americans of the Diaspora, as well as all philosophical works published on Africa or edited in Africa, whatever the origins and nationalities of the authors” (Hountondji, Paulin J. (ed), Bilan de recherche philosophique africaine. Répertoire alphabétique / Philosophical Research in Africa. A Bibliographic Survey. 1ère partie/Part l: 1900–1985, Cotonou, Conseil Interafricain de Philosophie / Inter-African Council for Philosophy., 1987, pp.VIII–XI, X–XV).
-- [Conference on The Role of Africana Philosophy in 21st Century Struggles](http://pbos.com/): at Texas A&M, in 2016.
-- [Caribbean Philosophical Association](https://caribbeanphilosophy.org/).
-- [African Resource](http://www.africaresource.com/), hosted by the Africa Knowledge Project.
-- [Africana Philosophy](http://philpapers.org/browse/africanafricana-philosophy), section at PhilPapers.org devoted to African/Africana Philosophy.
-- [*History of Philosophy Without Any Gaps: Africana*](https://historyofphilosophy.net/), a series of 142 podcasts.
+* [African Philosophical Bibliography](https://sites.uclouvain.be/sisp/sites/philafr/default.htm): An extensive bibliography, according to the [Introduction](https://sites.uclouvain.be/sisp/sites/philafr/intro.html), of “philosophical Literature on Black Africa” that includes “Philosophy books, articles or texts written by Africans, including Afro-Americans of the Diaspora, as well as all philosophical works published on Africa or edited in Africa, whatever the origins and nationalities of the authors” (Hountondji, Paulin J. (ed), Bilan de recherche philosophique africaine. Répertoire alphabétique / Philosophical Research in Africa. A Bibliographic Survey. 1ère partie/Part l: 1900–1985, Cotonou, Conseil Interafricain de Philosophie / Inter-African Council for Philosophy., 1987, pp.VIII–XI, X–XV).
+* [Conference on The Role of Africana Philosophy in 21st Century Struggles](http://pbos.com/): at Texas A&M, in 2016.
+* [Caribbean Philosophical Association](https://caribbeanphilosophy.org/).
+* [African Resource](http://www.africaresource.com/), hosted by the Africa Knowledge Project.
+* [Africana Philosophy](http://philpapers.org/browse/africanafricana-philosophy), section at PhilPapers.org devoted to African/Africana Philosophy.
+* [*History of Philosophy Without Any Gaps: Africana*](https://historyofphilosophy.net/), a series of 142 podcasts.
 
 ## Related Entries
 
-Africana Philosophy: contemporary | African Philosophy: ethics | African Philosophy: sage philosophy | Akan Philosophy: of the person | double consciousness | Douglass, Frederick | Locke, Alain LeRoy | Négritude | reparations, Black
+[Africana Philosophy: contemporary](../a/africana-contemporary.md) | [African Philosophy: ethics](../a/african-ethics.md) | [African Philosophy: sage philosophy](../a/african-sage.md) | [Akan Philosophy: of the person](../a/akan-person.md) | [double consciousness](../d/double-consciousness.md) | [Douglass, Frederick](../f/frederick-douglass.md) | [Locke, Alain LeRoy](../a/alain-locke.md) | [Négritude](../n/negritude.md) | [reparations, Black](../b/black-reparations.md)
 
 [^amin-1989]: Amin, Samir, 1989, *Eurocentrism*, New York: Monthly Review Press.
 

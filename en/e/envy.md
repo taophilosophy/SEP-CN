@@ -1,4 +1,5 @@
 # Envy
+
 **First published Wed Dec 18, 2002; substantive revision Thu Dec 22, 2016**
 
 *D’Arms, Justin*
@@ -99,19 +100,15 @@ Rawls’ discussion is in some tension with the received view of envy. He suppos
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=envy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/envy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=envy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/envy/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=envy" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/envy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=envy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/envy/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Links to web-based content on ethics and emotions](http://web.archive.org/web/20101230191437/http://philosophyofmind.net/) (maintained by Michael Speer)
+* [Links to web-based content on ethics and emotions](http://web.archive.org/web/20101230191437/http://philosophyofmind.net/) (maintained by Michael Speer)
 
 ## Related Entries
 
-egalitarianism | equality | justice: distributive
+[egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [justice: distributive](../j/justice-distributive.md)
 
 ## Notes（原文脚注）
 
@@ -153,7 +150,7 @@ egalitarianism | equality | justice: distributive
 
 [^note-19]: Of course, defenders of the genetic thesis may also hold the occurrent one, and Freud at least seems to have thought them closely connected. For Freud, emotional energies are highly labile, so that occurrent moral resentment may be an outlet of psychic forces springing from envy.
 
-[^note-20]: One particularly careful effort to defend egalitarianism in this context is Young. He points out that the charge would be more promising if egalitarians were committed to “levelling down” differences in cases where redistribution is not available, but argues that none of the most prominent egalitarians are so committed. For a discussion of varieties of egalitarianism, see egalitarianism and equality.
+[^note-20]: One particularly careful effort to defend egalitarianism in this context is Young. He points out that the charge would be more promising if egalitarians were committed to “levelling down” differences in cases where redistribution is not available, but argues that none of the most prominent egalitarians are so committed. For a discussion of varieties of egalitarianism, see [egalitarianism](../e/egalitarianism.md) and [equality](../e/equality.md).
 
 [^note-21]: This reply is offered by Neu and by Rawls.
 
@@ -167,7 +164,7 @@ egalitarianism | equality | justice: distributive
 
 [^note-26]: This rationale is also somewhat problematic, since it is plausible that one's absolute share of some primary goods, such as power, is determined by ones relative share of other goods.
 
-[^note-27]: See the entry on distributive justice
+[^note-27]: See the entry on [distributive justice](../j/justice-distributive.md)
 
 [^note-28]: It might be supposed that the phenomenon Rawls is concerned with is not envy at all, then, but resentment. But the supposition that a society is well-ordered ensures that the imagined underclass accepts the principles of justice. They must therefore grant that there is no complaint of justice against the better off. Yet it seems undeniable that gross differences in distribution would likely occasion some sort of rancorous feelings. It is tempting then to characterize the responses as resentment that is unfitting by the subjects' own lights. But Rawls wants to grant that such feelings are rational, if in fact the differences are damaging to the subjects' self-esteem.
 

@@ -1,4 +1,5 @@
 # Counterfactuals
+
 **First published Fri Jan 18, 2019; substantive revision Tue Aug 19, 2025**
 
 *Starr, Willow, Kocurek, Alex*
@@ -57,7 +58,7 @@ If Bob had danced, Leland would have danced. **(Subjunctive)**
 
 If Bob were to dance, Leland would dance. **(Subjunctive)**
 
-We return to the significance of this distinction in section 7.3. This entry sets aside indicatives until then. See the entries on indicative conditionals and the logic of conditionals (see also Edgington 1995; J. Bennett 2003; Gillies 2012; von Fintel 2012)[^bennett-2003][^edgington-1995][^fintel-2012][^gillies-2012].
+We return to the significance of this distinction in section 7.3. This entry sets aside indicatives until then. See the entries on [indicative conditionals](../c/conditionals.md) and [the logic of conditionals](../l/logic-conditionals.md) (see also Edgington 1995; J. Bennett 2003; Gillies 2012; von Fintel 2012)[^bennett-2003][^edgington-1995][^fintel-2012][^gillies-2012].
 
 ### 1.3 *Would* vs. *Might*
 
@@ -87,13 +88,13 @@ On the dependency side, consider *causation*. Why did Suzy’s throwing a rock a
 
 This illustrates the close connection between causal claims and counterfactuals: the former can often be paraphrased in terms of the latter. Why is that? A simple explanation is that causal claims *are* counterfactual claims: an (actual) event *c* causes an (actual) event *e* just in case if *c* had not occurred, *e* would not have occurred. This analysis, inspired by David Hume (1748)[^hume-1748] and developed by David Lewis (1973a,c) (cf. Mackie 1974)[^mackie-1974], is the main starting point for much of the literature on causation.
 
-Despite its influence, it is now generally agreed that this simple counterfactual analysis is problematic and needs refinement (Collins, Hall, and Paul 2004; Paul and Hall 2013)[^collins-2004][^paul-2013]. Still, even critics agree they must account for the intimate connection between counterfactuals and causation (Chisholm 1955)[^chisholm-1955]. More recently, a new wave of counterfactual analyses has emerged using “causal models” (section 6.3; Hitchcock 2001, 2007; Woodward 2002, 2003: ch.5)[^hitchcock-2001][^hitchcock-2007][^woodward-2002][^woodward-2003]. See the entries on counterfactual theories of causation, causal models, and causation and manipulability.
+Despite its influence, it is now generally agreed that this simple counterfactual analysis is problematic and needs refinement (Collins, Hall, and Paul 2004; Paul and Hall 2013)[^collins-2004][^paul-2013]. Still, even critics agree they must account for the intimate connection between counterfactuals and causation (Chisholm 1955)[^chisholm-1955]. More recently, a new wave of counterfactual analyses has emerged using “causal models” (section 6.3; Hitchcock 2001, 2007; Woodward 2002, 2003: ch.5)[^hitchcock-2001][^hitchcock-2007][^woodward-2002][^woodward-2003]. See the entries on [counterfactual theories of causation](../c/causation-counterfactual.md), [causal models](../c/causal-models.md), and [causation and manipulability](../c/causation-mani.md).
 
-Counterfactuals likewise figure in many theories of *non-causal explanation*. Wilson (2018)[^wilson-2018] analyzes metaphysical explanation, or “grounding”, in terms of counterfactuals (cf. Schaffer 2016; Lange 2017; for criticism, see Koslicki 2016; K. Bennett 2017: §3.3)[^bennett-2017][^koslicki-2016][^lange-2017][^schaffer-2016]. Baron et al. (2017, 2020) give a parallel analysis of mathematical explanation (cf. Lange 2013; for criticism, see Kasirzadeh 2023; Povich 2023)[^kasirzadeh-2023][^lange-2013][^povich-2023]. Lange (1999, 2000, 2009)[^lange-1999][^lange-2000][^lange-2009] analyzes laws in terms of a counterfactual notion of stability (cf. Woodward 2004). Conversely, some analyze counterfactuals in terms of laws (Maudlin 2007)[^maudlin-2007] or explanations (Kment 2006, 2014)[^kment-2006][^kment-2014]. As with causation, these analyses are enlightening albeit controversial starting points for theorizing. See the entries on 20th century theories of scientific explanation, causal approaches to scientific explanation, laws of nature, metaphysical grounding, and metaphysical explanation.
+Counterfactuals likewise figure in many theories of *non-causal explanation*. Wilson (2018)[^wilson-2018] analyzes metaphysical explanation, or “grounding”, in terms of counterfactuals (cf. Schaffer 2016; Lange 2017; for criticism, see Koslicki 2016; K. Bennett 2017: §3.3)[^bennett-2017][^koslicki-2016][^lange-2017][^schaffer-2016]. Baron et al. (2017, 2020) give a parallel analysis of mathematical explanation (cf. Lange 2013; for criticism, see Kasirzadeh 2023; Povich 2023)[^kasirzadeh-2023][^lange-2013][^povich-2023]. Lange (1999, 2000, 2009)[^lange-1999][^lange-2000][^lange-2009] analyzes laws in terms of a counterfactual notion of stability (cf. Woodward 2004). Conversely, some analyze counterfactuals in terms of laws (Maudlin 2007)[^maudlin-2007] or explanations (Kment 2006, 2014)[^kment-2006][^kment-2014]. As with causation, these analyses are enlightening albeit controversial starting points for theorizing. See the entries on [20th century theories of scientific explanation](../s/scientific-explanation-20th.md), [causal approaches to scientific explanation](../c/causal-explanation-science.md), [laws of nature](../l/laws-of-nature.md), [metaphysical grounding](../g/grounding.md), and [metaphysical explanation](../m/metaphysical-explanation.md).
 
-On the tendency side, consider *dispositions*. What does it mean to say a wine glass is disposed to break when dropped? Arguably, it means the glass *would* break *if* it *were* dropped. Indeed, many dispositional claims can be rephrased as counterfactuals in this way: an object *x* is disposed to *M* under condition *C* just in case if *C* were to obtain, *x* would *M*. Like with causation, this counterfactual analysis has historically been the starting point for work on dispositions (Ryle 1949; Quine 1960; N. Goodman 1955; E. Prior 1985; D. Lewis 1997; Fara 2005; Manley and Wasserman 2008, 2011)[^fara-2005][^lewis-1997][^manley-2008][^manley-2011][^prior-1985][^quine-1960][^ryle-1949]. And again, even those who reject the analysis will acknowledge, and must account for, this tight connection. See the entry on dispositions.
+On the tendency side, consider *dispositions*. What does it mean to say a wine glass is disposed to break when dropped? Arguably, it means the glass *would* break *if* it *were* dropped. Indeed, many dispositional claims can be rephrased as counterfactuals in this way: an object *x* is disposed to *M* under condition *C* just in case if *C* were to obtain, *x* would *M*. Like with causation, this counterfactual analysis has historically been the starting point for work on dispositions (Ryle 1949; Quine 1960; N. Goodman 1955; E. Prior 1985; D. Lewis 1997; Fara 2005; Manley and Wasserman 2008, 2011)[^fara-2005][^lewis-1997][^manley-2008][^manley-2011][^prior-1985][^quine-1960][^ryle-1949]. And again, even those who reject the analysis will acknowledge, and must account for, this tight connection. See the entry on [dispositions](../d/dispositions.md).
 
-For one more example, consider *ability*. You are able to take a break from reading this entry and grab a cup of tea. What does that mean? It doesn’t just mean it is *possible* for you to take a tea break: theoretically, it’s possible for you to teleport to Jupiter, but, alas, you are unable to do so. A natural thought, tracing back to Hume (1748)[^hume-1748] and Moore (1912)[^moore-1912], is this: you are able to take a tea break in that if you had tried to, you would have succeeded. By contrast, even if you were to try, you would not teleport to Jupiter. Indeed, many ability claims seem paraphrasable in this way, suggesting a conditional analysis: *S* is able to *V* just in case if *S* tried to *V*, they would succeed. Like with other analyses discussed above, this analysis has been both influential and controversial, with many proposed counterexamples and refinements (Chisholm 1964; Davidson 1973; Lehrer 1976; Ginet 1980; Cross 1986; Thomason 2005; Mandelkern, Shultheis, and Boylan 2017; Schwarz 2020; Willer 2021; Kittle 2023)[^chisholm-1964][^cross-1986][^davidson-1973][^ginet-1980][^kittle-2023][^lehrer-1976][^mandelkern-2017][^schwarz-2020][^thomason-2005][^willer-2021]. But also like other concepts discussed above, an adequate analysis of ability must still account for the tight connection between ability ascriptions and counterfactuals. See the entry on abilities.
+For one more example, consider *ability*. You are able to take a break from reading this entry and grab a cup of tea. What does that mean? It doesn’t just mean it is *possible* for you to take a tea break: theoretically, it’s possible for you to teleport to Jupiter, but, alas, you are unable to do so. A natural thought, tracing back to Hume (1748)[^hume-1748] and Moore (1912)[^moore-1912], is this: you are able to take a tea break in that if you had tried to, you would have succeeded. By contrast, even if you were to try, you would not teleport to Jupiter. Indeed, many ability claims seem paraphrasable in this way, suggesting a conditional analysis: *S* is able to *V* just in case if *S* tried to *V*, they would succeed. Like with other analyses discussed above, this analysis has been both influential and controversial, with many proposed counterexamples and refinements (Chisholm 1964; Davidson 1973; Lehrer 1976; Ginet 1980; Cross 1986; Thomason 2005; Mandelkern, Shultheis, and Boylan 2017; Schwarz 2020; Willer 2021; Kittle 2023)[^chisholm-1964][^cross-1986][^davidson-1973][^ginet-1980][^kittle-2023][^lehrer-1976][^mandelkern-2017][^schwarz-2020][^thomason-2005][^willer-2021]. But also like other concepts discussed above, an adequate analysis of ability must still account for the tight connection between ability ascriptions and counterfactuals. See the entry on [abilities](../a/abilities.md).
 
 ### 2.2 Epistemology and Mind
 
@@ -101,22 +102,22 @@ Counterfactuals are frequently invoked in discussions of knowledge, justificatio
 
 Start with knowledge. It was once thought that knowledge is justified true belief: *S* knows that *P* just in case *P* is true, *S* believes *P*, and *S*’s belief is justified. Famously, however, Gettier (1963)[^gettier-1963] presented devastating counterexamples to this analysis. Something more (or other) than justification is needed to turn a true belief into knowledge. But what? Intuitively, the belief can’t be “accidentally” true: the formation of the belief has to, in some sense, *depend* on its truth. But “depend” in what sense? One natural answer, of course, is counterfactual dependence. Indeed, this notion of dependence is often construed in one of two ways, both of which invoke counterfactuals:
 
-- **Sensitivity:** If *P* were false, *S* would not believe that *P* (Nozick 1981)[^nozick-1981].
-- **Safety:** If *S* were to believe that *P*, *P* would not be false (Sosa 1999)[^sosa-1999].[^note-3]
+* **Sensitivity:** If *P* were false, *S* would not believe that *P* (Nozick 1981)[^nozick-1981].
+* **Safety:** If *S* were to believe that *P*, *P* would not be false (Sosa 1999)[^sosa-1999].[^note-3]
 
-While there’s much debate over the adequacy of these criteria, they play a crucial role in contemporary discussions in epistemology. They are used not just in the analysis of knowledge, but also to articulate related epistemological notions, such as “defeaters” or “reliable” belief formation processes. See the entries on the analysis of knowledge and reliabilist epistemology.
+While there’s much debate over the adequacy of these criteria, they play a crucial role in contemporary discussions in epistemology. They are used not just in the analysis of knowledge, but also to articulate related epistemological notions, such as “defeaters” or “reliable” belief formation processes. See the entries on [the analysis of knowledge](../k/knowledge-analysis.md) and [reliabilist epistemology](../r/reliabilism.md).
 
-Certain ways of obtaining knowledge, such as thought experiments or imagination, often involve counterfactual reasoning. While thought experiments and imagination differ from counterfactual thinking in important respects (e.g., the former often have an “experiential” component), these notions are clearly related. In this vein, Williamson (2007)[^williamson-2007] argues for a unified epistemology of thought experiments and counterfactuals. See the entries on thought experiments and imagination.
+Certain ways of obtaining knowledge, such as thought experiments or imagination, often involve counterfactual reasoning. While thought experiments and imagination differ from counterfactual thinking in important respects (e.g., the former often have an “experiential” component), these notions are clearly related. In this vein, Williamson (2007)[^williamson-2007] argues for a unified epistemology of thought experiments and counterfactuals. See the entries on [thought experiments](../t/thought-experiment.md) and [imagination](../i/imagination.md).
 
-More generally, the epistemology of modality is fruitfully informed by counterfactual theorizing. Some philosophers are skeptical we can ever know what is metaphysically possible or necessary (van Inwagen 1998)[^inwagen-1998]. But using standard counterfactual logic, Williamson (2007)[^williamson-2007] shows how such modal knowledge can be derived from a more general capacity to know counterfactual conditionals, suggesting knowledge of metaphysical modality is within reach. This approach to modal epistemology has sparked much discussion and continues to be a central focus of the field (Jenkins 2008; Malmgren 2011; Roca-Royes 2011; Casullo 2012; Tahko 2012; Yli-Vakkuri 2013; Deng 2016; Vetter 2016b; Gregory 2017; Berto et al. 2018; Mallozzi 2021; Vaidya and Wallner 2021; Thomasson 2021)[^berto-2018][^casullo-2012][^deng-2016][^gregory-2017][^jenkins-2008][^mallozzi-2021][^malmgren-2011][^roca-royes-2011][^tahko-2012][^thomasson-2021][^vaidya-2021][^vetter-2016b][^yli-vakkuri-2013]. One point of contention is that Williamson’s principles require vacuism about counterpossibles, which we return to later (section 7.2). See the entry on the epistemology of modality.
+More generally, the epistemology of modality is fruitfully informed by counterfactual theorizing. Some philosophers are skeptical we can ever know what is metaphysically possible or necessary (van Inwagen 1998)[^inwagen-1998]. But using standard counterfactual logic, Williamson (2007)[^williamson-2007] shows how such modal knowledge can be derived from a more general capacity to know counterfactual conditionals, suggesting knowledge of metaphysical modality is within reach. This approach to modal epistemology has sparked much discussion and continues to be a central focus of the field (Jenkins 2008; Malmgren 2011; Roca-Royes 2011; Casullo 2012; Tahko 2012; Yli-Vakkuri 2013; Deng 2016; Vetter 2016b; Gregory 2017; Berto et al. 2018; Mallozzi 2021; Vaidya and Wallner 2021; Thomasson 2021)[^berto-2018][^casullo-2012][^deng-2016][^gregory-2017][^jenkins-2008][^mallozzi-2021][^malmgren-2011][^roca-royes-2011][^tahko-2012][^thomasson-2021][^vaidya-2021][^vetter-2016b][^yli-vakkuri-2013]. One point of contention is that Williamson’s principles require vacuism about counterpossibles, which we return to later (section 7.2). See the entry on [the epistemology of modality](../m/modality-epistemology.md).
 
-Finally, counterfactuals arise in debates over the analysis of informational content. For example, tree rings “carry information” about the age of a tree (Dretske 2011)[^dretske-2011]. Likewise, certain brain states carry informational content: one might be in a brain state corresponding to thinking about cats. But what does it mean for such states to “carry information”? Why, for example, does *that* brain state represent cats and not something else? One prominent answer uses counterfactuals (Loewer 1983: 76; Cohen and Meskin 2006; cf. Fodor 1987, 1990)[^cohen-2006][^fodor-1987][^fodor-1990][^loewer-1983]. For example, Cohen and Meskin argue a state carries information that *a* is *F* just in case it is nonvacuously true that that state would not obtain if *a* were not *F*. See the entries on causal theories of mental content and semantic conceptions of information.
+Finally, counterfactuals arise in debates over the analysis of informational content. For example, tree rings “carry information” about the age of a tree (Dretske 2011)[^dretske-2011]. Likewise, certain brain states carry informational content: one might be in a brain state corresponding to thinking about cats. But what does it mean for such states to “carry information”? Why, for example, does *that* brain state represent cats and not something else? One prominent answer uses counterfactuals (Loewer 1983: 76; Cohen and Meskin 2006; cf. Fodor 1987, 1990)[^cohen-2006][^fodor-1987][^fodor-1990][^loewer-1983]. For example, Cohen and Meskin argue a state carries information that *a* is *F* just in case it is nonvacuously true that that state would not obtain if *a* were not *F*. See the entries on [causal theories of mental content](../c/content-causal.md) and [semantic conceptions of information](../i/information-semantic.md).
 
 ### 2.3 Agency and Rationality
 
 Counterfactual reasoning is crucial for learning, planning, and deliberation and thus stars in many influential analyses of agency and rationality.
 
-According to the standard view, a choice is a kind of intentional action, i.e., an action caused in part by one’s intentions. Empirical evidence suggests counterfactual thinking is central to forming rational intentions. Ruth Byrne (2005, 2016: 138)[^byrne-2005][^byrne-2016] presents experiments showing people who engage in certain counterfactual thinking after particular events to formulate plans improve the outcome of their actions in related scenarios. However, those who dwell on how things could have been worse, or do not counterfactually reflect at all, show less persistence and no improvement in performance. This process can become further disordered when counterfactual thinking goes astray, e.g., in depression, anxiety, and schizophrenia (Byrne 2016: 140–143)[^byrne-2016]. This suggests counterfactual thinking strongly influences our ability to rationally plan and act. See the entries on agency, action, and intention.
+According to the standard view, a choice is a kind of intentional action, i.e., an action caused in part by one’s intentions. Empirical evidence suggests counterfactual thinking is central to forming rational intentions. Ruth Byrne (2005, 2016: 138)[^byrne-2005][^byrne-2016] presents experiments showing people who engage in certain counterfactual thinking after particular events to formulate plans improve the outcome of their actions in related scenarios. However, those who dwell on how things could have been worse, or do not counterfactually reflect at all, show less persistence and no improvement in performance. This process can become further disordered when counterfactual thinking goes astray, e.g., in depression, anxiety, and schizophrenia (Byrne 2016: 140–143)[^byrne-2016]. This suggests counterfactual thinking strongly influences our ability to rationally plan and act. See the entries on [agency](../a/agency.md), [action](../a/action.md), and [intention](../i/intention.md).
 
 For an intentional action to be a choice, it must be *free* or *voluntary*. What does that mean, though? A standard answer is that free action requires an *ability to do otherwise*. We saw already how counterfactuals may fruitfully elucidate abilities (section 2.1). They can also help clarify the “do otherwise” part. You arguably don’t choose whether to take a tea break unless the following is true:
 
@@ -126,9 +127,9 @@ If you had wanted to (not) take a tea break, you could have done so.
 
 Experiments in social psychology support this link, suggesting belief in free will is linked to increased counterfactual thinking (Alquist et al. 2015)[^alquist-2015] and that counterfactually reflecting on past events and choices is one significant way humans imbue life experiences with meaning and create a sense of self (Galinsky et al. 2005; Heintzelman et al. 2013; Kray et al. 2010; Seto et al. 2015)[^galinsky-2005][^heintzelman-2013][^kray-2010][^seto-2015]. This might even be used as part of a pragmatic argument for believing in free will: because counterfactual thinking is so practically important, the belief in free will accompanying it is justified.[^note-4]
 
-The idea that choice entails a certain counterfactual claim immediately leads to a classic problem, however: if the future is determined by the past and the physical laws, then every action of every agent, including their “choices”, are predetermined (van Inwagen 1975)[^inwagen-1975]. In that case, it looks like counterfactuals like (8) are false. Incompatibilist theories of free will accept this conclusion arguing we must either reject determinism or reject free will. Compatibilists reject this argument, seeking instead to understand agency in a way that is compatible with living in a deterministic universe either by denying choice requires counterfactuals like (8) or by explaining how (8) is compatible with determinism. See the entries on free will, arguments for incompatibilism, incompatibilist theories of free will, and compatibilism.
+The idea that choice entails a certain counterfactual claim immediately leads to a classic problem, however: if the future is determined by the past and the physical laws, then every action of every agent, including their “choices”, are predetermined (van Inwagen 1975)[^inwagen-1975]. In that case, it looks like counterfactuals like (8) are false. Incompatibilist theories of free will accept this conclusion arguing we must either reject determinism or reject free will. Compatibilists reject this argument, seeking instead to understand agency in a way that is compatible with living in a deterministic universe either by denying choice requires counterfactuals like (8) or by explaining how (8) is compatible with determinism. See the entries on [free will](../f/freewill.md), [arguments for incompatibilism](../i/incompatibilism-arguments.md), [incompatibilist theories of free will](../i/incompatibilism-theories.md), and [compatibilism](../c/compatibilism.md).
 
-Finally, counterfactuals are helpful in understanding what constitutes *rational* choice. The standard view from decision theory, game theory, and economics is that an action is rational iff it maximizes one’s expected utility. But how exactly one defines expected utility is a controversial matter. Examples like Newcomb’s Problem (Nozick 1969)[^nozick-1969] suggest there are competing definitions one could adopt. One prominent proposal, known as causal decision theory, uses counterfactuals: one should choose the action that *would* most likely bring about good outcomes *were* one to do it (Stalnaker 1972 [1981]; Gibbard and Harper 1978; Joyce 1999)[^gibbard-1978][^joyce-1999][^stalnaker-1972]. Indeed, some authors suggest “causal” decision theory would be better called *counterfactual* decision theory (Collins 1996; Hedden 2023; Gallow 2024)[^collins-1996][^gallow-2024][^hedden-2023] and have used features of counterfactuals to inform the theory (Hedden 2023; McNamara 2024; for dissent, see DeRose 2010; Korzukhin 2014)[^derose-2010][^hedden-2023][^korzukhin-2014]. Related work on belief revision explores how rational agents should revise their beliefs when they are inconsistent with something previously learned—much like a counterfactual antecedent demands—and uses structures that formally parallel those used in the semantics of counterfactuals (Harper 1975; Gärdenfors 1978, 1982; D. Lewis 1979b, 1981a; Levi 1988)[^gärdenfors-1978][^gärdenfors-1982][^harper-1975][^levi-1988][^lewis-1979b][^lewis-1981a]. See the entries on decision theory, causal decision theory, and formal representations of belief.
+Finally, counterfactuals are helpful in understanding what constitutes *rational* choice. The standard view from decision theory, game theory, and economics is that an action is rational iff it maximizes one’s expected utility. But how exactly one defines expected utility is a controversial matter. Examples like Newcomb’s Problem (Nozick 1969)[^nozick-1969] suggest there are competing definitions one could adopt. One prominent proposal, known as [causal decision theory](../d/decision-causal.md), uses counterfactuals: one should choose the action that *would* most likely bring about good outcomes *were* one to do it (Stalnaker 1972 [1981]; Gibbard and Harper 1978; Joyce 1999)[^gibbard-1978][^joyce-1999][^stalnaker-1972]. Indeed, some authors suggest “causal” decision theory would be better called *counterfactual* decision theory (Collins 1996; Hedden 2023; Gallow 2024)[^collins-1996][^gallow-2024][^hedden-2023] and have used features of counterfactuals to inform the theory (Hedden 2023; McNamara 2024; for dissent, see DeRose 2010; Korzukhin 2014)[^derose-2010][^hedden-2023][^korzukhin-2014]. Related work on belief revision explores how rational agents should revise their beliefs when they are inconsistent with something previously learned—much like a counterfactual antecedent demands—and uses structures that formally parallel those used in the semantics of counterfactuals (Harper 1975; Gärdenfors 1978, 1982; D. Lewis 1979b, 1981a; Levi 1988)[^gärdenfors-1978][^gärdenfors-1982][^harper-1975][^levi-1988][^lewis-1979b][^lewis-1981a]. See the entries on [decision theory](../d/decision-theory.md), [causal decision theory](../d/decision-causal.md), and [formal representations of belief](../f/formal-belief.md).
 
 ## 3. Semantic Puzzles
 
@@ -196,16 +197,16 @@ If I were an Olympic athlete and had a broken leg but were racing a bunch of sna
 
 $\vdots$
 
-This feature of counterfactual antecedents—that strengthening them doesn’t preserve truth—is known as **non-monotonicity** (or, more precisely, **downward non-monotonicity**).[^note-9] Not all analyses agree that counterfactuals are non-monotonic in this sense (section 4.2). But the *apparent* non-monotonicity of counterfactuals, as illustrated by Sobel sequences like (12), is a striking feature that all accounts must explain. For more on non-monotonicity, see the entries on non-monotonic logic and defeasible reasoning.
+This feature of counterfactual antecedents—that strengthening them doesn’t preserve truth—is known as **non-monotonicity** (or, more precisely, **downward non-monotonicity**).[^note-9] Not all analyses agree that counterfactuals are non-monotonic in this sense (section 4.2). But the *apparent* non-monotonicity of counterfactuals, as illustrated by Sobel sequences like (12), is a striking feature that all accounts must explain. For more on non-monotonicity, see the entries on [non-monotonic logic](../l/logic-nonmonotonic.md) and [defeasible reasoning](../r/reasoning-defeasible.md).
 
 ### 3.3 Counterfactual Fallacies
 
 Non-monotonicity leads to failures of several counterfactual principles. Specifically, monotonicity corresponds to four principles of counterfactual reasoning. In fact, given modest auxiliary assumptions, these principles are equivalent to one another.[^note-10] (Notation: “$A_1,\dots,A_n \vDash B$” stands for “$A_1,\dots,A_n$ entail $B$”.)
 
-- **Antecedent Strengthening:** $A \gt C \vDash (A \wedge B) \gt C$
-- **Transitivity:** $A \gt B, B \gt C \vDash A \gt C$
-- **Contraposition:** $A \gt C \vDash \neg C \gt \neg A$
-- **Simplification of Disjunctive Antecedents (SDA):** $(A \vee B) \gt C \vDash (A \gt C) \wedge (B \gt C)$
+* **Antecedent Strengthening:** $A \gt C \vDash (A \wedge B) \gt C$
+* **Transitivity:** $A \gt B, B \gt C \vDash A \gt C$
+* **Contraposition:** $A \gt C \vDash \neg C \gt \neg A$
+* **Simplification of Disjunctive Antecedents (SDA):** $(A \vee B) \gt C \vDash (A \gt C) \wedge (B \gt C)$
 
 These principles are all prone to counterexamples. David Lewis (1973b: 31)[^lewis-1973b] refers to the first three as **counterfactual fallacies**. Whether the fourth, SDA, is a “fallacy” is much more controversial (section A.4 of the supplement [Debates over Counterfactual Principles](counterfactuals.debates.md)).
 
@@ -249,13 +250,13 @@ Not everyone accepts these counterexamples (section 4.2). Still, all analyses mu
 
 Arguably, the simplest analysis of counterfactuals is the **strict conditional analysis** (or just the **strict analysis**). On this approach, counterfactuals are “strict conditionals”: they are true only when their antecedent *strictly necessitates*, i.e., *necessarily implies*, their consequent.
 
-The strict analysis was first articulated by Charles Sanders Peirce (1896: 33)[^peirce-1896].[^note-11] C. I. Lewis (1912, 1914)[^lewis-1912][^lewis-1914] defended this analysis and developed an axiomatic system for it. A precise model-theoretic semantics for the strict conditional was first developed by Rudolf Carnap (1956: Ch.5). Saul Kripke (1963)[^kripke-1963] introduced a modal semantics featuring an accessibility relation, which is crucially exploited by more modern forms of this analysis. (For more historical context, see the entry on modern origins of modal logic.)
+The strict analysis was first articulated by [Charles Sanders Peirce](../p/peirce.md) (1896: 33).[^note-11] [C. I. Lewis](../l/lewis-ci.md) (1912, 1914) defended this analysis and developed an axiomatic system for it. A precise model-theoretic semantics for the strict conditional was first developed by [Rudolf Carnap](../c/carnap.md) (1956: Ch.5). Saul Kripke (1963)[^kripke-1963] introduced a modal semantics featuring an accessibility relation, which is crucially exploited by more modern forms of this analysis. (For more historical context, see the entry on [modern origins of modal logic](../l/logic-modal-origins.md).)
 
-Despite its simplicity, the strict analysis has not been as popular amongst philosophers as its main rival, the variably strict analysis (section 5). But strict analyses have recently made a comeback thanks to the rise of dynamic semantics (section 4.3).
+Despite its simplicity, the strict analysis has not been as popular amongst philosophers as its main rival, the variably strict analysis (section 5). But strict analyses have recently made a comeback thanks to the rise of [dynamic semantics](../d/dynamic-semantics.md) (section 4.3).
 
 ### 4.1 Strict Conditionals
 
-According to the strict analysis, counterfactuals are **strict conditionals**, meaning their antecedent necessarily implies their consequent. C. I. Lewis introduced $A \strictif C$ for the strict conditional from $A$ to $C$. Nowadays, this is canonically expressed using tools from [modal logic](https://plato.stanford.edu/entries/logic-modal).
+According to the strict analysis, counterfactuals are **strict conditionals**, meaning their antecedent necessarily implies their consequent. C. I. Lewis introduced $A \strictif C$ for the strict conditional from $A$ to $C$. Nowadays, this is canonically expressed using tools from [modal logic](../l/logic-modal.md).
 
 Modal logic extends standard propositional logic with two operators: $\Box$ (necessity) and $\Diamond$ (possibility). Roughly, $\Box A$ says “it is necessary that $A$”, while $\Diamond A$ says “it is possible that $A$”. These are analyzed using the notion of an “accessible world”. Intuitively, an accessible world is just a world that is possible in the relevant sense, be it metaphysical, nomological, epistemic, or deontic. Formally, accessibility is represented as a binary relation $R$ over a set of worlds $W$. Thus, $wRv$ says that $v$ is possible from $w$’s perspective, i.e., $w$ can “access” $v$. So $\Box A$ says that $A$ is true at every accessible world, while $\Diamond A$ says that $A$ is true at some accessible world.[^note-12]
 
@@ -269,16 +270,16 @@ Figure 1 illustrates this semantics. In this minimal model, $A \strictif C$ is t
 
 *Figure 1:* A model illustrating the strict conditional analysis. An arrow from $x$ to $y$ means $y$ is accessible from $x$, i.e., $xRy$.
 
-The logic of strict conditionals we obtain from this semantics depends on the constraints we place on accessibility. See the entry on the [logic of conditionals](https://plato.stanford.edu/entries/logic-conditionals).
+The logic of strict conditionals we obtain from this semantics depends on the constraints we place on accessibility. See the entry on the [logic of conditionals](../l/logic-conditionals.md).
 
 ### 4.2 Are the Counterfactual Fallacies Real Fallacies?
 
 While the strict analysis seems relatively simple and straightforward, it faces an immediate problem: it validates all of the counterfactual fallacies (section 3.3).
 
-- **Antecedent Strengthening:** $A \strictif C \vDash (A \wedge B) \strictif C$
-- **Transitivity:** $A \strictif B, B \strictif C \vDash A \strictif C$
-- **Contraposition:** $A \strictif C \vDash \neg C \strictif \neg A$
-- **SDA:** $(A \vee B) \strictif C \vDash (A \strictif C) \wedge (B \strictif C)$
+* **Antecedent Strengthening:** $A \strictif C \vDash (A \wedge B) \strictif C$
+* **Transitivity:** $A \strictif B, B \strictif C \vDash A \strictif C$
+* **Contraposition:** $A \strictif C \vDash \neg C \strictif \neg A$
+* **SDA:** $(A \vee B) \strictif C \vDash (A \strictif C) \wedge (B \strictif C)$
 
 The reason Antecedent Strengthening holds for $\strictif$ is simple: since $A \wedge B$ entails $A$, every $(A \wedge B)$-world is an $A$-world. Thus, if every accessible $A$-world is a $C$-world (i.e., $A \strictif C$), then so is every accessible $(A \wedge B)$-world (i.e., $(A \wedge B) \strictif C$). The other counterfactual fallacies are validated for similar reasons.
 
@@ -362,7 +363,7 @@ Even given all of this, strict theorists must provide an alternative explanation
 
 ### 4.3 Second Wave Strict Analyses
 
-In this vein, there was a subsequent wave of strict analyses aimed at addressing the appearance of non-monotonicity in counterfactuals, beginning with Daniels and Freeman (1980) and Warmbrōd (1981a,b), and followed by Lowe (1983, 1990)[^lowe-1983][^lowe-1990] and Lycan (2001)[^lycan-2001]. Later, von Fintel (2001)[^fintel-2001] and Gillies (2007)[^gillies-2007] spearheaded a related approach using dynamic semantics.
+In this vein, there was a subsequent wave of strict analyses aimed at addressing the appearance of non-monotonicity in counterfactuals, beginning with Daniels and Freeman (1980) and Warmbrōd (1981a,b), and followed by Lowe (1983, 1990)[^lowe-1983][^lowe-1990] and Lycan (2001)[^lycan-2001]. Later, von Fintel (2001)[^fintel-2001] and Gillies (2007)[^gillies-2007] spearheaded a related approach using [dynamic semantics](../d/dynamic-semantics.md).
 
 These “second wave” strict analyses all invoke some version of the following ideas (though even rival theories accept the first two):
 
@@ -389,7 +390,7 @@ The variably strict analysis is commonly attributed to David Lewis and Robert St
 
 > When we allow for the possibility of the antecedent’s being true in the case of a counterfactual, we are hypothetically substituting a different world for the actual one. It has to be supposed that this hypothetical world is as much like the actual one as possible so that we will have grounds for saying that the consequent would be realized in such a world. (W. Todd 1964: 107)[^todd-1964]
 
-The variably strict analysis has received both the most support and the most criticism in the literature, leading to many reformulations and refinements over the years. For ease of exposition, we present a popular version of the semantics, due to David Lewis, known as the **ordering semantics**. Another popular formulation due to Robert Stalnaker, using selection functions, is discussed in the logic of conditionals (see also Starr 2019: §2)[^starr-2019].
+The variably strict analysis has received both the most support and the most criticism in the literature, leading to many reformulations and refinements over the years. For ease of exposition, we present a popular version of the semantics, due to David Lewis, known as the **ordering semantics**. Another popular formulation due to Robert Stalnaker, using selection functions, is discussed in [the logic of conditionals](../l/logic-conditionals.md) (see also Starr 2019: §2)[^starr-2019].
 
 ### 5.1 Closeness and Similarity
 
@@ -405,15 +406,15 @@ Talk of worlds being “close” or “far” is metaphorical. What does it actu
 
 We can represent this idea more precisely using **world-orderings**. The idea is that each world $w$ is associated with an ordering relation $\leq_w$ over the set of its accessible worlds $R(w)$, which we can think of as the “outermost” sphere. Here is a quick translation key:
 
-- $x \leq_w y$ says $x$ is at least as close to $w$ as $y$ is
-- $x <_w y$ says $x$ is strictly closer to $w$ than $y$ is
-- $x \equiv_w y$ says $x$ and $y$ are equally close to $w$
+* $x \leq_w y$ says $x$ is at least as close to $w$ as $y$ is
+* $x <_w y$ says $x$ is strictly closer to $w$ than $y$ is
+* $x \equiv_w y$ says $x$ and $y$ are equally close to $w$
 
 Most ordering theorists require $\leq_w$ to be a “total preorder” over $R(w)$, meaning it is reflexive ($x \leq_w x$), transitive ($x \leq_w y \leq_w z$ implies $x \leq_w z$), and total (either $x \leq_w y$ or $y \leq_w x$) over $R(w)$ (totality is the most controversial; see section 6.1). They also require $R$ to be reflexive, i.e., $wRw$. Further constraints are often imposed to make $\leq_w$ behave more like the intuitive notion of closeness or similarity. Below are some common ones.
 
-- **centering:** every world is the unique closest world to itself if $x \in R(w)$ and $x \neq w$, then $w <_w x$
-- **uniqueness (linearity):** there are no ties, i.e., distinct worlds cannot be equally close if $x \equiv_w y$, then $x = y$
-- **limit assumption (well-foundedness):** there are no “infinite descending chains” of ever closer and closer worlds there are no $x_1,x_2,x_3,\dots$ where $x_1 >_w x_2 >_w x_3 > \cdots$ ad infinitum
+* **centering:** every world is the unique closest world to itself if $x \in R(w)$ and $x \neq w$, then $w <_w x$
+* **uniqueness (linearity):** there are no ties, i.e., distinct worlds cannot be equally close if $x \equiv_w y$, then $x = y$
+* **limit assumption (well-foundedness):** there are no “infinite descending chains” of ever closer and closer worlds there are no $x_1,x_2,x_3,\dots$ where $x_1 >_w x_2 >_w x_3 > \cdots$ ad infinitum
 
 These constraints each correspond to substantive principles of counterfactual reasoning (section 5.3).
 
@@ -452,15 +453,15 @@ Many of the debates surrounding the variably strict analysis are internal to its
 
 The supplemental entry, [Debates over Counterfactual Principles](counterfactuals.debates.md), surveys some of the most influential of such debates, including debates over:
 
-- Centering principles, such as And-to-If and Modus Ponens
-- Conditional Excluded Middle (CEM)
-- The Limit Assumption
-- Duality of *might*- and *would*-counterfactuals
-- Simplification of Disjunctive Antecedents (SDA) and Replacement of Equivalent Antecedents (REA)
-- Uniformity principles (e.g., CSO)
-- Import-Export
+* Centering principles, such as And-to-If and Modus Ponens
+* Conditional Excluded Middle (CEM)
+* The Limit Assumption
+* Duality of *might*- and *would*-counterfactuals
+* Simplification of Disjunctive Antecedents (SDA) and Replacement of Equivalent Antecedents (REA)
+* Uniformity principles (e.g., CSO)
+* Import-Export
 
-For more about the logic of variably strict conditionals, see the entry on the [logic of conditionals](https://plato.stanford.edu/entries/logic-conditionals).
+For more about the logic of variably strict conditionals, see the entry on the [logic of conditionals](../l/logic-conditionals.md).
 
 ### 5.4 Objections to Similarity
 
@@ -501,7 +502,7 @@ Unfortunately, even Lewis’s 1979 System of Weights is refutable. Particular ma
 
 [You’re invited to bet heads on a coin toss. You decline. The coin comes up heads.] See, if you had bet heads, you would have won! (Slote 1978: 27)[^slote-1978]
 
-Lewis (1979a: 472)[^lewis-1979a] admits not knowing what to make of such cases. Additional problems have been discussed (Bowie 1979; Elga 2000; Edgington 2004; Schaffer 2004; Kment 2006; Wasserman 2006; Dorr 2016)[^bowie-1979][^dorr-2016][^edgington-2004][^elga-2000][^kment-2006][^schaffer-2004][^wasserman-2006].[^note-18] Morreau (2010)[^morreau-2010] even presents a formal argument, based on Arrow’s Theorem in social choice theory, suggesting there is no unproblematic way to aggregate respects of similarity into a coherent notion of overall similarity.
+Lewis (1979a: 472)[^lewis-1979a] admits not knowing what to make of such cases. Additional problems have been discussed (Bowie 1979; Elga 2000; Edgington 2004; Schaffer 2004; Kment 2006; Wasserman 2006; Dorr 2016)[^bowie-1979][^dorr-2016][^edgington-2004][^elga-2000][^kment-2006][^schaffer-2004][^wasserman-2006].[^note-18] Morreau (2010)[^morreau-2010] even presents a formal argument, based on [Arrow’s Theorem](../a/arrows-theorem.md) in [social choice theory](../s/social-choice.md), suggesting there is no unproblematic way to aggregate respects of similarity into a coherent notion of overall similarity.
 
 Independently, critics have questioned the very idea that counterfactuals rely on similarity. Horwich (1987: 172)[^horwich-1987] pointedly asks “why we should have evolved such a baroque notion of counterfactual dependence”. Bowie (1979: 496–497)[^bowie-1979] argues no such system of weights can be given an independent, non-circular justification given how complex they must be to correctly predict our counterfactual judgments. Relatedly, Hájek (2014b: 250)[^hájek-2014b] objects that similarity is not well suited for the kinds of counterfactuals commonly used in science:
 
@@ -537,7 +538,7 @@ One might complain this approach does not address the worry of making concrete p
 
 While premise semantics has been prominent among linguists, probabilistic analyses have been more prominent among epistemologists and philosophers of science.
 
-Broadly, there are two kinds of probabilistic analyses, corresponding to two notions of probability. First, there are accounts based on *subjective* probability. These are often inspired by Bayesian epistemology, which replaces the ordinary binary conception of belief with the gradated notion of *credence*. Second, there are accounts based on *objective* probability, i.e., chance. These are typically inspired by modern physical theories such as statistical mechanics or quantum mechanics. For more on different notions of probability, see the entry on interpretations of probability.
+Broadly, there are two kinds of probabilistic analyses, corresponding to two notions of probability. First, there are accounts based on *subjective* probability. These are often inspired by Bayesian epistemology, which replaces the ordinary binary conception of belief with the gradated notion of *credence*. Second, there are accounts based on *objective* probability, i.e., chance. These are typically inspired by modern physical theories such as statistical mechanics or quantum mechanics. For more on different notions of probability, see the entry on [interpretations of probability](../p/probability-interpret.md).
 
 On the subjective side, Ernest Adams (1965, 1975)[^adams-1965][^adams-1975] made a seminal proposal, based on his analysis of indicative conditionals:
 
@@ -571,15 +572,15 @@ To check whether a counterfactual is true in a structural equation model, one pe
 
 **Interventionist Semantics** $A \gt C$ is true iff after intervening to make $A$ true, $C$ is true.
 
-Structural equation models have many applications in cognitive science (Glymour 2001; Gopnik et al. 2004; Sloman 2005; Sloman and Lagnado 2005; Gopnik and Tenenbaum 2007; Chater et al. 2010; Rips 2010; Lucas and Kemp 2015)[^chater-2010][^glymour-2001][^gopnik-2004][^gopnik-2007][^lucas-2015][^rips-2010][^sloman-2005][^sloman-2005-2] and artificial intelligence (see Pearl 2002, 2009, 2013; see also the entry on logic-based artificial intelligence)[^pearl-2002][^pearl-2009][^pearl-2013]. Interventionist counterfactuals are also used in robotics to develop safer autonomous vehicles (Thrun et al. 2006; Parisien and Thagard 2008; Chen et al. 2021)[^chen-2021][^parisien-2008][^thrun-2006], in climate science to attribute extreme weather events to climate change (Hannart et al. 2016; Stott et al. 2016; Hannart and Naveau 2018; Mengel et al. 2021; Mérel, Paroissien, and Gammans 2024)[^hannart-2018][^hannart-2016][^mengel-2021][^mérel-2024][^stott-2016], and in explainable AI (XAI) to address the “black box” problem (Wachter, Mittelstadt, and Russell 2018; Asher et al. 2022; Chou et al. 2022; Baron 2023; Celar and Byrne 2023; Verma et al. 2024; see Kasirzadeh and Smart 2021 for criticism)[^asher-2022][^baron-2023][^chou-2022][^kasirzadeh-2021][^verma-2024][^wachter-2018].
+Structural equation models have many applications in cognitive science (Glymour 2001; Gopnik et al. 2004; Sloman 2005; Sloman and Lagnado 2005; Gopnik and Tenenbaum 2007; Chater et al. 2010; Rips 2010; Lucas and Kemp 2015)[^chater-2010][^glymour-2001][^gopnik-2004][^gopnik-2007][^lucas-2015][^rips-2010][^sloman-2005][^sloman-2005-2] and [artificial intelligence](../a/artificial-intelligence.md) (see Pearl 2002, 2009, 2013; see also the entry on [logic-based artificial intelligence](../l/logic-ai.md)). Interventionist counterfactuals are also used in robotics to develop safer autonomous vehicles (Thrun et al. 2006; Parisien and Thagard 2008; Chen et al. 2021)[^chen-2021][^parisien-2008][^thrun-2006], in climate science to attribute extreme weather events to climate change (Hannart et al. 2016; Stott et al. 2016; Hannart and Naveau 2018; Mengel et al. 2021; Mérel, Paroissien, and Gammans 2024)[^hannart-2018][^hannart-2016][^mengel-2021][^mérel-2024][^stott-2016], and in explainable AI (XAI) to address the “black box” problem (Wachter, Mittelstadt, and Russell 2018; Asher et al. 2022; Chou et al. 2022; Baron 2023; Celar and Byrne 2023; Verma et al. 2024; see Kasirzadeh and Smart 2021 for criticism)[^asher-2022][^baron-2023][^chou-2022][^kasirzadeh-2021][^verma-2024][^wachter-2018].
 
-As a semantic analysis, interventionism faces challenges. Some question whether even causal counterfactuals are best modeled in interventionist terms (Hiddleston 2005; Fisher 2017a,b; Zhang, Lam, and De Clercq 2019; see Starr 2019: §3.3 for discussion)[^fisher-2017a][^hiddleston-2005][^starr-2019][^zhang-2019]. Some raise questions over how to interpret these structural equations and whether they can, or must, be understood in non-counterfactual terms (cf. Goodman’s problem; see Spirtes, Glymour, and Scheines 1993, 2000; Pearl 2000, 2009; Woodward 2002, 2003; Halpern and Pearl 2005a,b)[^halpern-2005a][^pearl-2000][^pearl-2009][^spirtes-1993][^spirtes-2000][^woodward-2002][^woodward-2003]. Finally, most interventionist accounts only accommodate very simple antecedents (e.g., a conjunction of atomics or negated atomics). Generalizing the semantics to incorporate more complex antecedents is an open research task. There are indications of progress on this front by combining the structural equation approach with others or employing more sophisticated techniques for computing interventions (K. Schulz 2007, 2011; Briggs 2012 (cf. Fine 2012a,b)[^fine-2012a]; Kaufmann 2013; Santorio 2014, 2019; Lucas and Kemp 2015; Snider and Bjorndahl 2015; Champollion, Ciardelli, and Zhang 2016; Günther 2017; Ciardelli, Zhang, and Champollion 2018; Stern 2021; Khoo 2022a; Wysocki 2023, forthcoming). See the entries on causal models, causation and manipulability, and counterfactual theories of causation.
+As a semantic analysis, interventionism faces challenges. Some question whether even causal counterfactuals are best modeled in interventionist terms (Hiddleston 2005; Fisher 2017a,b; Zhang, Lam, and De Clercq 2019; see Starr 2019: §3.3 for discussion)[^fisher-2017a][^hiddleston-2005][^starr-2019][^zhang-2019]. Some raise questions over how to interpret these structural equations and whether they can, or must, be understood in non-counterfactual terms (cf. Goodman’s problem; see Spirtes, Glymour, and Scheines 1993, 2000; Pearl 2000, 2009; Woodward 2002, 2003; Halpern and Pearl 2005a,b)[^halpern-2005a][^pearl-2000][^pearl-2009][^spirtes-1993][^spirtes-2000][^woodward-2002][^woodward-2003]. Finally, most interventionist accounts only accommodate very simple antecedents (e.g., a conjunction of atomics or negated atomics). Generalizing the semantics to incorporate more complex antecedents is an open research task. There are indications of progress on this front by combining the structural equation approach with others or employing more sophisticated techniques for computing interventions (K. Schulz 2007, 2011; Briggs 2012 (cf. Fine 2012a,b)[^fine-2012a]; Kaufmann 2013; Santorio 2014, 2019; Lucas and Kemp 2015; Snider and Bjorndahl 2015; Champollion, Ciardelli, and Zhang 2016; Günther 2017; Ciardelli, Zhang, and Champollion 2018; Stern 2021; Khoo 2022a; Wysocki 2023, forthcoming). See the entries on [causal models](../c/causal-models.md), [causation and manipulability](../c/causation-mani.md), and [counterfactual theories of causation](../c/causation-counterfactual.md).
 
 ## 7. Recent Debates
 
 ### 7.1 Counterfactual Skepticism and Counterfactual Probability
 
-One burgeoning area of research is the interaction between counterfactuals and probability. While this topic has been extensively explored for indicatives (see the entries on indicative conditionals and the logic of conditionals), theorists have only begun to scratch the surface on how to carry over these lessons to counterfactuals (Skyrms 1981; Edgington 2004, 2008; Williams 2012; Moss 2013; Hájek 2014a,b; M. Schulz 2014, 2017; Schwarz 2018; Khoo 2022a,b; Kocurek 2022; Santorio 2022, 2023; Schultheis 2023; Willer 2025)[^edgington-2004][^edgington-2008][^hájek-2014a][^khoo-2022a][^kocurek-2022][^moss-2013][^santorio-2022][^santorio-2023][^schultheis-2023][^schulz-2014][^schulz-2017][^schulz-2014-2][^schwarz-2018][^skyrms-1981][^willer-2025][^williams-2012].
+One burgeoning area of research is the interaction between counterfactuals and probability. While this topic has been extensively explored for indicatives (see the entries on [indicative conditionals](../c/conditionals.md) and [the logic of conditionals](../l/logic-conditionals.md)), theorists have only begun to scratch the surface on how to carry over these lessons to counterfactuals (Skyrms 1981; Edgington 2004, 2008; Williams 2012; Moss 2013; Hájek 2014a,b; M. Schulz 2014, 2017; Schwarz 2018; Khoo 2022a,b; Kocurek 2022; Santorio 2022, 2023; Schultheis 2023; Willer 2025)[^edgington-2004][^edgington-2008][^hájek-2014a][^khoo-2022a][^kocurek-2022][^moss-2013][^santorio-2022][^santorio-2023][^schultheis-2023][^schulz-2014][^schulz-2017][^schulz-2014-2][^schwarz-2018][^skyrms-1981][^willer-2025][^williams-2012].
 
 Reflecting on counterfactual probability leads to a puzzle. Theorists generally think that, in most ordinary contexts, counterfactuals like (27) are true.
 
@@ -605,7 +606,7 @@ One option appeals to context-shifting. Karen Lewis (2016)[^lewis-2016] argues t
 
 Another option holds that (27) and (29) are compatible (thus denying the duality of *would* and *might*; see section A.2 of [Debates over Counterfactual Principles](counterfactuals.debates.md)). Stefánsson (2018)[^stefánsson-2018] argues that (29) does not undermine the truth of (27) but only our ability to know it. He develops this idea using primitive counterfactual facts, or **counterfacts** (see Hawthorne 2005)[^hawthorne-2005]. The metaphysics of counterfacts is controversial, however (Hájek 2021a; Khoo 2022b)[^hájek-2021a][^khoo-2022b]. Kocurek (2022)[^kocurek-2022] argues that the apparent tension between (27) and (29) is explained by the fact they cannot both be settled true. On this view, Hájek’s argument only supports **counterfactual indeterminism**, the view that most ordinary counterfactuals are unsettled, not that they’re false (cf. M. Schulz 2014, 2017)[^schulz-2014][^schulz-2017][^schulz-2014-2]. This draws parallels with ordinary indeterminism about future contingents (cf. Cariani 2022a; Boylan 2024; see P. Todd 2021 for skepticism about future contingents)[^boylan-2024][^cariani-2022a][^todd-2021].
 
-This connection between future contingents and counterfactuals may go even deeper. Cariani and Santorio (2018)[^santorio-2018] and Cariani (2021)[^cariani-2021] defend a semantics for future *will* that closely resembles the variably strict semantics for counterfactuals. Indeed, linguists hypothesize both *will* and *would* derive from a common modal morpheme, sometimes called *woll* (Abusch 1997, 1998; Condoravdi 2002; Kaufmann 2005b)[^abusch-1997][^abusch-1998][^condoravdi-2002][^kaufmann-2005b], suggesting a unified treatment between counterfactuals and future contingents (for discussion, see Boylan 2023; Ninan 2024; P. Todd 2024; see also the entry on future contingents)[^boylan-2023][^ninan-2024][^todd-2024].
+This connection between future contingents and counterfactuals may go even deeper. Cariani and Santorio (2018)[^santorio-2018] and Cariani (2021)[^cariani-2021] defend a semantics for future *will* that closely resembles the variably strict semantics for counterfactuals. Indeed, linguists hypothesize both *will* and *would* derive from a common modal morpheme, sometimes called *woll* (Abusch 1997, 1998; Condoravdi 2002; Kaufmann 2005b)[^abusch-1997][^abusch-1998][^condoravdi-2002][^kaufmann-2005b], suggesting a unified treatment between counterfactuals and future contingents (for discussion, see Boylan 2023; Ninan 2024; P. Todd 2024; see also the entry on [future contingents](../f/future-contingents.md)).
 
 ### 7.2 Counterpossibles
 
@@ -631,7 +632,7 @@ If water were hydrogen peroxide, we would all be just fine.
 
 According to **vacuism**, the standard semantic analyses are correct: all counterpossibles are vacuously true (Lewis 1973b; Stalnaker 1968, 1996; Kratzer 1979; J. Bennett 2003; Williamson 2007, 2017, 2020; Emery and Hill 2017)[^bennett-2003][^emery-2017][^kratzer-1979][^lewis-1973b][^stalnaker-1968][^stalnaker-1996][^williamson-2007][^williamson-2017][^williamson-2020]. Vacuists postulate pragmatic explanations for why (32) and (33) seem false. Emery and Hill (2017) defend a Gricean story on which the apparent falsity of counterpossibles arises from an implicature. Williamson (2007, 2017, 2020)[^williamson-2007][^williamson-2017][^williamson-2020] argues counterpossibles seem false due to our reliance on a heuristic for evaluating counterfactuals that, while generally reliable, fails in these cases.
 
-According to **nonvacuism**, the standard analyses are wrong: some counterpossibles are indeed false (Cohen 1987, 1990; Mares 1997; Nolan 1997; J. Goodman 2004; Vander Laan 2004; Krakauer 2012; Brogaard and Salerno 2013; Jago 2014; Kment 2014; Bernstein 2016; Berto, French, Priest, and Ripley 2018; Berto and Jago 2019)[^bernstein-2016][^berto-2018][^berto-2019][^brogaard-2013][^cohen-1987][^cohen-1990][^goodman-2004][^jago-2014][^kment-2014][^krakauer-2012][^mares-1997][^nolan-1997][^vander-2004]. While there are many ways of implementing this idea, the simplest “quick fix” for most semantic analyses is to add impossible worlds to their models. If possible worlds are ways the world could have been, impossible worlds are ways the world *could not* have been. While some reject the coherence of this notion (Lewis 1986a: 7)[^lewis-1986a], many philosophers adopt relatively harmless conceptions of impossible worlds as abstract objects (e.g., sets of sentences or propositions; see Nolan 1997)[^nolan-1997]. Thus, we might amend variably strict analyses as follows: a counterfactual is true iff the consequent is true at all of the closest antecedent-worlds, regardless of whether those worlds are possible.
+According to **nonvacuism**, the standard analyses are wrong: some counterpossibles are indeed false (Cohen 1987, 1990; Mares 1997; Nolan 1997; J. Goodman 2004; Vander Laan 2004; Krakauer 2012; Brogaard and Salerno 2013; Jago 2014; Kment 2014; Bernstein 2016; Berto, French, Priest, and Ripley 2018; Berto and Jago 2019)[^bernstein-2016][^berto-2018][^berto-2019][^brogaard-2013][^cohen-1987][^cohen-1990][^goodman-2004][^jago-2014][^kment-2014][^krakauer-2012][^mares-1997][^nolan-1997][^vander-2004]. While there are many ways of implementing this idea, the simplest “quick fix” for most semantic analyses is to add [impossible worlds](../i/impossible-worlds.md) to their models. If possible worlds are ways the world could have been, impossible worlds are ways the world *could not* have been. While some reject the coherence of this notion (Lewis 1986a: 7)[^lewis-1986a], many philosophers adopt relatively harmless conceptions of impossible worlds as abstract objects (e.g., sets of sentences or propositions; see Nolan 1997)[^nolan-1997]. Thus, we might amend variably strict analyses as follows: a counterfactual is true iff the consequent is true at all of the closest antecedent-worlds, regardless of whether those worlds are possible.
 
 There is much debate over these general strategies. On the pragmatic side, nonvacuists criticize pragmatic explanations as insufficiently general just-so stories (see Byrne 2024 for recent empirical tests)[^byrne-2024]. On the semantic side, the use of impossible worlds raises many difficult questions. For example, what determines whether one impossible world is closer than another? Are there any constraints? Can an impossible world be “closer” than a possible world? (See Nolan 1997; Vander Laan 2004; Krakauer 2012; Kment 2014; Bernstein 2016.)[^bernstein-2016][^kment-2014][^krakauer-2012][^nolan-1997][^vander-2004] What does the logic of counterfactuals look like with impossible worlds? Do any counterfactual principles survive this amendment? (See Nolan 1997; Brogaard and Salerno 2013; Berto, French, Priest, and Ripley 2018; Kocurek 2020; Kocurek and Jerzak 2021.)[^berto-2018][^brogaard-2013][^kocurek-2020][^kocurek-2020-2][^nolan-1997]
 
@@ -639,7 +640,7 @@ Some authors defend intermediate positions. Vetter (2016a,b) utilizes Edgington�
 
 Another recent debate concerns counterpossibles with *logically* impossible antecedents, or *counterlogicals* (e.g., *If it were both raining and not raining…* or *If the law of excluded middle had failed…*).[^note-27] Even nonvacuists disagree over whether counterlogicals are all vacuous: some nonvacuists say yes (e.g., Downing 1959; J. Goodman 2004; Kment 2014)[^downing-1959][^goodman-2004][^kment-2014] while others say no (e.g., Cohen 1987, 1990; Mares 1997; Nolan 1997; Vander Laan 2004; Krakauer 2012; Brogaard and Salerno 2013; Berto et al. 2018)[^berto-2018][^brogaard-2013][^cohen-1987][^cohen-1990][^krakauer-2012][^mares-1997][^nolan-1997][^vander-2004]. Kocurek and Jerzak (2021) summarize the arguments on both sides. This issue is significant for the study of counterfactuals. For example, some argue that counterlogicals trivialize the logic of counterfactuals: nearly every counterfactual principle, with few exceptions, can be undermined by a suitably chosen counterlogical (Cohen 1990: 131; Nolan 1997: 554–555)[^cohen-1990][^nolan-1997]. By contrast, Kocurek and Jerzak (2021) show how analyzing counterlogicals as counterconventionals avoids this consequence and leads to a non-trivial logic of counterfactuals (see Kocurek 2024a,b for an axiomatization of this logic)[^kocurek-2024a]. But what to make of this argument, and counterlogicals more generally, is still a live issue.
 
-There are still many questions about counterpossibles and the field is actively growing. Kocurek (2021a)[^kocurek-2021a] provides a general overview of the literature on counterpossibles. See also the entries on impossible worlds and hyperintensionality.
+There are still many questions about counterpossibles and the field is actively growing. Kocurek (2021a)[^kocurek-2021a] provides a general overview of the literature on counterpossibles. See also the entries on [impossible worlds](../i/impossible-worlds.md) and [hyperintensionality](../h/hyperintensionality.md).
 
 ### 7.3 A Unified Theory of *If*s
 
@@ -659,7 +660,7 @@ This suggests there should be a “unified” theory of conditionals, which assi
 
 Stalnaker (1975)[^stalnaker-1975] postulates indicative and subjunctive conditionals are variably strict, but indicatives carry an additional pragmatic constraint that subjunctives lack: for an indicative to sound felicitous, the closest antecedent-worlds to worlds in the “context set”—i.e., the set of worlds that are compatible with everything the conversational participants mutually assume—must also be within the context set (see Edgington 1995; Leahy 2011; Mandelkern 2018; Boylan and Schultheis 2022; Cariani 2022b for discussion)[^boylan-2022][^cariani-2022b][^edgington-1995][^leahy-2011]. But at most, this *characterizes* an important difference between indicatives and subjunctives; it does little to *explain* why or how this difference arises in the first place.
 
-Weatherson (2001)[^weatherson-2001] suggests these differences are explained by different flavors of modality: indicatives are epistemic conditionals, concerning our knowledge and uncertainty, whereas subjunctives are metaphysical, concerning objective dependency and tendency relations. See the entry on varieties of modality.
+Weatherson (2001)[^weatherson-2001] suggests these differences are explained by different flavors of modality: indicatives are epistemic conditionals, concerning our knowledge and uncertainty, whereas subjunctives are metaphysical, concerning objective dependency and tendency relations. See the entry on [varieties of modality](../m/modality-varieties.md).
 
 There is a complication, however: Dorothy Edgington (2008)[^edgington-2008] observes counterfactuals can have an epistemic reading.[^note-29] Imagine the FBI narrowed the possible Kennedy assassins to Oswald and Jones. After bringing both in for questioning, the FBI arrests Oswald. When asked why the FBI director brought Jones in, she might say:
 
@@ -723,21 +724,17 @@ To summarize: While it is tempting to develop a unified theory of *if*s, it is q
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=counterfactuals). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/counterfactuals/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=counterfactuals&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/counterfactuals/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=counterfactuals" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/counterfactuals/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=counterfactuals&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/counterfactuals/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Byrne, Ruth, 2017, “[Counterfactual Reasoning](http://www.oxfordbibliographies.com/view/document/obo-9780199828340/obo-9780199828340-0017.xml)”, Oxford Bibliographies. (Surveys important psychological research on counterfactual reasoning.)
+* Byrne, Ruth, 2017, “[Counterfactual Reasoning](http://www.oxfordbibliographies.com/view/document/obo-9780199828340/obo-9780199828340-0017.xml)”, Oxford Bibliographies. (Surveys important psychological research on counterfactual reasoning.)
 
 [Please contact the author with suggestions.]
 
 ## Related Entries
 
-causal models | causation: counterfactual theories of | conditionals | decision theory: causal | hyperintensionality | impossible worlds | logic: conditionals | logic: modal | modality: epistemology of | modality: varieties of | possibilism-actualism debate | possible worlds
+[causal models](../c/causal-models.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [conditionals](../c/conditionals.md) | [decision theory: causal](../d/decision-causal.md) | [hyperintensionality](../h/hyperintensionality.md) | [impossible worlds](../i/impossible-worlds.md) | [logic: conditionals](../l/logic-conditionals.md) | [logic: modal](../l/logic-modal.md) | [modality: epistemology of](../m/modality-epistemology.md) | [modality: varieties of](../m/modality-varieties.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible worlds](../p/possible-worlds.md)
 
 ### Acknowledgments
 
@@ -745,7 +742,7 @@ Many thanks to Fabrizio Cariani, Eddy Chen, Alan Hájek, Justin Khoo, Gianni Kle
 
 ## Notes（原文脚注）
 
-[^note-1]: The actual pair in Adams 1970 is *If Oswald hadn’t shot Kennedy, Kennedy would be alive today* and *If Oswald didn’t shoot Kennedy, Kennedy is alive today*. Adams only claims that the former is *justified* while the latter is unjustified. Adams did not claim the former is true while the latter is false, as he denied conditionals could be true or false in the first place. See section 6.2 and the entries on indicative conditionals and the logic of conditionals.
+[^note-1]: The actual pair in Adams 1970 is *If Oswald hadn’t shot Kennedy, Kennedy would be alive today* and *If Oswald didn’t shoot Kennedy, Kennedy is alive today*. Adams only claims that the former is *justified* while the latter is unjustified. Adams did not claim the former is true while the latter is false, as he denied conditionals could be true or false in the first place. See section 6.2 and the entries on [indicative conditionals](../c/conditionals.md) and the [logic of conditionals](../l/logic-conditionals.md).
 
 [^note-2]: These labels are used to distinguish two broad functional categories of verbal mood across languages that indicates different commitments toward the reality of the event described (Palmer 1986: §1.1.2)[^palmer-1986]. Indicative indicates the clause is being committed to, while the subjunctive is noncommittal (it often includes imperatives, optatives, interrogatives). Some languages have a widely used subjunctive mood, but do not employ it in the relevant conditionals (Palmer 1986; Iatridou 2000)[^iatridou-2000][^palmer-1986]. Many linguists working on non-Indo-European languages use the labels “realis” and “irrealis” in a related but different way (Palmer 1986: §§6-7)[^palmer-1986]. Stone (1997: 8)[^stone-1997] suggests the terminology *remote* vs. *vivid* modality. von Fintel and Iatridou (2023) prefer the term “X-marking”, since subjunctive marking is also found in other constructions, such as wish reports and ought claims. Some theorists argue the indicative-subjunctive is more of a spectrum than a binary distinction (Comrie 1986)[^comrie-1986].
 
@@ -755,7 +752,7 @@ Many thanks to Fabrizio Cariani, Eddy Chen, Alan Hájek, Justin Khoo, Gianni Kle
 
 [^note-5]: Both notations have an important limitation: they combine the modal *would* and *if…then…* into a single connective. This makes it difficult to adequately represent certain subjunctive conditionals, e.g., *If Maya had run for Senator, she either would have been elected or she might have run again in the next election*. Because of this, some theorists advocate for semantic treatments of *if* and *were*/*would* as separate devices (Kratzer 2012; Starr 2014a; Khoo 2022)[^kratzer-2012][^starr-2014a].
 
-[^note-6]: Goodman thought the problem was especially acute for laws, as he saw no obvious way to specify which generalizations count as laws except that they support counterfactuals. However, this characterization of laws is controversial. See the entry on laws of nature.
+[^note-6]: Goodman thought the problem was especially acute for laws, as he saw no obvious way to specify which generalizations count as laws except that they support counterfactuals. However, this characterization of laws is controversial. See the entry on [laws of nature](../l/laws-of-nature.md).
 
 [^note-7]: A further problem is that two facts can be individually cotenable with the antecedent but not collectively: e.g., *The room is dark* and *The room is dark only if I did not strike the match* are each true and compatible with the antecedent, but collectively they are incompatible with the antecedent.
 
@@ -765,17 +762,17 @@ Many thanks to Fabrizio Cariani, Eddy Chen, Alan Hájek, Justin Khoo, Gianni Kle
 
 [^note-10]: The auxiliary assumptions needed to prove these are mutually equivalent are as follows:
 
-- **Identity:** $\vDash {{A}} \mathbin{>} {{A}}$
-- **Entailment:** if ${{B}}_1,\dots,{{B}}_n \vDash {{C}}$, then ${{A}} \mathbin{>} {{B}}_1, \dots, {{A}} \mathbin{>} {{B}}_n \vDash {{A}} \mathbin{>} {{C}}$
-- **Replacement of Equivalent Antecedents (REA):** if $\vDash {{A}} \equiv {{B}}$, then $\vDash ({{A}} \mathbin{>} {{C}}) \equiv ({{B}} \mathbin{>} {{C}})$
-- **Necessity Condition:** $\neg{{C}} \mathbin{>} \bot \vDash {{A}} \mathbin{>} {{C}}$
-- **Limited Transitivity:** ${{A}} \mathbin{>} {{B}}, ({{A}} \wedge {{B}}) \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} {{C}}$
+* **Identity:** $\vDash {{A}} \mathbin{>} {{A}}$
+* **Entailment:** if ${{B}}_1,\dots,{{B}}_n \vDash {{C}}$, then ${{A}} \mathbin{>} {{B}}_1, \dots, {{A}} \mathbin{>} {{B}}_n \vDash {{A}} \mathbin{>} {{C}}$
+* **Replacement of Equivalent Antecedents (REA):** if $\vDash {{A}} \equiv {{B}}$, then $\vDash ({{A}} \mathbin{>} {{C}}) \equiv ({{B}} \mathbin{>} {{C}})$
+* **Necessity Condition:** $\neg{{C}} \mathbin{>} \bot \vDash {{A}} \mathbin{>} {{C}}$
+* **Limited Transitivity:** ${{A}} \mathbin{>} {{B}}, ({{A}} \wedge {{B}}) \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} {{C}}$
 
 We leave it as an exercise to the reader to show the counterfactual fallacies are equivalent given these assumptions. *Hint:* First show that SDA is equivalent to Antecedent Strengthening (use REA; see also section A.4 of [Debates over Counterfactual Principles](counterfactuals.debates.md)). Then show that Antecedent Strengthening implies Transitivity (use Limited Transitivity) and Contraposition (use Necessity Condition). Finally, show that Transitivity implies SDA and that Contraposition implies SDA.
 
 [^note-11]: Peirce (1896: 33)[^peirce-1896] attributes this view to Philo the Logician, a member of the early Hellenistic Dialectical School. However, Bobzien and Duncombe (2023: §3.1) presents Philo as a material implication theorist. For these historical issues see Sanford 1989: Ch.2; Zeman 1997; Copeland 2002.
 
-[^note-12]: For accessible introductions to modal logic, see Priest 2008, van Benthem 2010, Sider 2010, and the entry on [modal logic](https://plato.stanford.edu/entries/logic-modal/). For more advanced treatments, see Chellas 1980, Hughes and Cresswell 1996, and Blackburn, de Rijke, and Venema 2001.
+[^note-12]: For accessible introductions to modal logic, see Priest 2008, van Benthem 2010, Sider 2010, and the entry on [modal logic](../l/logic-modal.md). For more advanced treatments, see Chellas 1980, Hughes and Cresswell 1996, and Blackburn, de Rijke, and Venema 2001.
 
 [^note-13]: Note that *any* has another “free choice” use that is licensed outside of downward-monotonic environments. For example, one can say *You may choose any flavor of ice cream*, even though *may* is not downward-monotonic.
 
@@ -830,7 +827,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^adams-1976]: –––, 1976, “Prior Probabilities and Counterfactual Conditionals”, in *Foundations of Probability Theory, Statistical Inference, and Statistical Theories of Science*, William L. Harper and Clifford A. Hooker (eds.), (The University of Western Ontario Series in Philosophy of Science), vol. 6a, Springer Netherlands:1–21. doi:10.1007/978-94-010-1853-1_1
 
-[^adams-2021]: Adams, Fred and Ken Aizawa, 2021, “Causal Theories of Mental Content”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/content-causal/](https://plato.stanford.edu/archives/fall2021/entries/content-causal/)>
+[^adams-2021]: Adams, Fred and Ken Aizawa, 2021, “Causal Theories of Mental Content”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/content-causal/](../c/content-causal.md)>
 
 [^ahmed-2011]: Ahmed, Arif, 2011, “Walters on Conjunction Conditionalization”, *Proceedings of the Aristotelian Society*, 111(1): 115–122. doi:10.1111/j.1467-9264.2011.00301.x
 
@@ -850,7 +847,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^bacon-2023]: –––, 2023, “Counterfactuals, Infinity, and Paradox”, in *Kit Fine on Truthmakers, Relevance, and Non-classical Logic*, Federico L. G. Faroldi and Frederik Van De Putte (eds.), Springer, 349–388. doi:10.1007/978-3-031-29415-0_17
 
-[^ballarin-2021]: Ballarin, Roberta, 2021, “Modern Origins of Modal Logic”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-modal-origins/](https://plato.stanford.edu/archives/sum2021/entries/logic-modal-origins/)>
+[^ballarin-2021]: Ballarin, Roberta, 2021, “Modern Origins of Modal Logic”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-modal-origins/](../l/logic-modal-origins.md)>
 
 [^barker-2018]: Barker, Chris, 2018, “Negative Polarity as Scope Marking”, *Linguistics and Philosophy*, 41: 483–510. doi:10.1007/s10988-018-9234-2
 
@@ -880,9 +877,9 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^berto-2019]: Berto, Francesco and Mark Jago, 2019, *Impossible Worlds*, Oxford:Oxford University Press.
 
-[^berto-2023]: –––, 2023, “Impossible Worlds”, in *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/impossible-worlds/](https://plato.stanford.edu/archives/sum2023/entries/impossible-worlds/)>
+[^berto-2023]: –––, 2023, “Impossible Worlds”, in *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/impossible-worlds/](../i/impossible-worlds.md)>
 
-[^berto-2021]: Berto, Francesco and Daniel Nolan, 2021, “Hyperintensionality”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/hyperintensionality/](https://plato.stanford.edu/archives/spr2021/entries/hyperintensionality/)>
+[^berto-2021]: Berto, Francesco and Daniel Nolan, 2021, “Hyperintensionality”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/hyperintensionality/](../h/hyperintensionality.md)>
 
 [^bittner-2011]: Bittner, Maria, 2011, “Time and Modality without Tenses or Modals”, in *Tense Across Languages*, Renate Musan and Monika Rathers (eds.), Tübingen: Niemeyer, 147–188. [[Bittner 2011 available online](http://semanticsarchive.net/Archive/zliYmQxY/bittner11_tam.pdf)]
 
@@ -890,9 +887,9 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^bledin-2015]: Bledin, Justin, 2015, “Modus Ponens Defended”, *Journal of Philosophy*, 112(2): 57–83. doi:10.5840/jphil201511225
 
-[^bliss-2020]: Bliss, Ricki and Kelly Trogdon, 2020, “Metaphysical Grounding”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/grounding/](https://plato.stanford.edu/archives/win2021/entries/grounding/)>
+[^bliss-2020]: Bliss, Ricki and Kelly Trogdon, 2020, “Metaphysical Grounding”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/grounding/](../g/grounding.md)>
 
-[^bobzien-2023]: Bobzien, Susanne, and Matthew Duncombe, 2023, “Dialectical School”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023 edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[http://plato.stanford.edu/archives/fall2011/entries/dialectical-school/](https://plato.stanford.edu/archives/fall2023/entries/dialectical-school/)>
+[^bobzien-2023]: Bobzien, Susanne, and Matthew Duncombe, 2023, “Dialectical School”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023 edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[http://plato.stanford.edu/archives/fall2011/entries/dialectical-school/](../d/dialectical-school.md)>
 
 [^bowie-1979]: Bowie, G. Lee, 1979, “The Similarity Approach to Counterfactuals: Some Problems”, *Noûs*, 13(4): 477–498. doi:10.2307/2215340
 
@@ -906,15 +903,15 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^brée-1982]: Brée, D.S., 1982, “Counterfactuals and Causality”, *Journal of Semantics*, 1(2): 147–185. doi:10.1093/jos/1.2.147
 
-[^brenner-2021]: Brenner, Andrew, Anna-Sofia Maurin, Alexander Skiles, Robin Stenwall, and Naomi Thompson, 2021, “Metaphysical Explanation”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/metaphysical-explanation/](https://plato.stanford.edu/archives/win2021/entries/metaphysical-explanation/)>
+[^brenner-2021]: Brenner, Andrew, Anna-Sofia Maurin, Alexander Skiles, Robin Stenwall, and Naomi Thompson, 2021, “Metaphysical Explanation”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/metaphysical-explanation/](../m/metaphysical-explanation.md)>
 
 [^briggs-2012]: Briggs, R. A., 2012, “Interventionist Counterfactuals”, *Philosophical Studies*, 160(1): 139–166. doi:10.1007/s11098-012-9908-5
 
-[^bringsjord-2018]: Bringsjord, Selmer and Naveen Sundar Govindarajulu, 2018, “Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/artificial-intelligence/](https://plato.stanford.edu/archives/fall2018/entries/artificial-intelligence/)>
+[^bringsjord-2018]: Bringsjord, Selmer and Naveen Sundar Govindarajulu, 2018, “Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/artificial-intelligence/](../a/artificial-intelligence.md)>
 
 [^brogaard-2013]: Brogaard, Berit, and Joe Salerno, 2013, “Remarks on Counterpossibles”, *Synthese*, 190: 639–660. doi: 10.1007/s11229-012-0196-6
 
-[^burch-2021]: Burch, Robert, 2021, “Charles Sanders Peirce”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/peirce/](https://plato.stanford.edu/archives/spr2021/entries/peirce/)>
+[^burch-2021]: Burch, Robert, 2021, “Charles Sanders Peirce”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/peirce/](../p/peirce.md)>
 
 [^byrne-2005]: Byrne, Ruth M. J., 2005, *The Rational Imagination: How People Create Alternatives to Reality*, Cambridge, MA: MIT Press.
 
@@ -922,7 +919,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^byrne-2024]: –––, 2024, “How People Think about the Truth of Hypothetical Impossibilities”, *Memory and Cognition*, 52: 182–196. doi:10.3758/s13421-023-01454-y
 
-[^capes-2021]: Capes, Justin and Philip Swenson, 2021, “Incompatibilist (Nondeterministic) Theories of Free Will”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/incompatibilism-theories/](https://plato.stanford.edu/archives/fall2021/entries/incompatibilism-theories/)>
+[^capes-2021]: Capes, Justin and Philip Swenson, 2021, “Incompatibilist (Nondeterministic) Theories of Free Will”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/incompatibilism-theories/](../i/incompatibilism-theories.md)>
 
 [^cariani-2021]: Cariani, Fabrizio, 2021, *The Modal Future: A Theory of Future-Directed Thought and Talk*, Cambridge: Cambridge University Press.
 
@@ -936,7 +933,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^carnap-1956]: Carnap, Rudolf, 1956, *Meaning and Necessity*, second edition, Chicago: Chicago University Press.
 
-[^carroll-2020]: Carroll, John W., 2020, “Laws of Nature”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/laws-of-nature/](https://plato.stanford.edu/archives/win2020/entries/laws-of-nature/)>
+[^carroll-2020]: Carroll, John W., 2020, “Laws of Nature”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/laws-of-nature/](../l/laws-of-nature.md)>
 
 [^carter-2023]: Carter, Sam, 2023, “Conditional Collapse”, *Mind*, 132(528): 971–1004. doi:10.1093/mind/fzac035
 
@@ -960,7 +957,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^chisholm-1964]: –––, 1964, “J. L. Austin’s Philosophical Papersa”, *Mind*, 73(289):1–26. doi:10.1093/mind/LXXIII.289.1
 
-[^choi-2018]: Choi, Sungho and Michael Fara, 2018, “Dispositions”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/dispositions/](https://plato.stanford.edu/archives/fall2018/entries/dispositions/)>
+[^choi-2018]: Choi, Sungho and Michael Fara, 2018, “Dispositions”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/dispositions/](../d/dispositions.md)>
 
 [^chou-2022]: Chou, Yu-Liang, Catarina Moreira, Peter Bruza, Chun Ouyang, and Joaquim Jorge, 2022, “Counterfactuals and Causability in Explainable Artificial Intelligence: Theory, Algorithms, and Applications”, *Information Fusion*, 81: 59–83. doi:10.1016/j.inffus.2021.11.003
 
@@ -1030,9 +1027,9 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^edgington-2008]: –––, 2008, “Counterfactuals’, *Proceedings of the Aristotelian Society*, 108(1): 1–21. doi:10.1111/j.1467-9264.2008.00233.x
 
-[^edgington-2020]: –––, 2020, “Indicative Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/conditionals/](https://plato.stanford.edu/archives/fall2021/entries/conditionals/)>
+[^edgington-2020]: –––, 2020, “Indicative Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/conditionals/](../c/conditionals.md)>
 
-[^egré-2021]: Egré, Paul and Hans Rott, 2021, “The Logic of Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/logic-conditionals/](https://plato.stanford.edu/archives/fall2021/entries/logic-conditionals/)>
+[^egré-2021]: Egré, Paul and Hans Rott, 2021, “The Logic of Conditionals”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/logic-conditionals/](../l/logic-conditionals.md)>
 
 [^einheuser-2006]: Einheuser, Iris, 2006, “Counterconventional Conditionals”, *Philosophical Studies*, 127: 459–482. doi:10.1007/s11098-004-7790-5
 
@@ -1086,11 +1083,11 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^gärdenfors-1982]: –––, 1982, “Imaging and Conditionalization”, *Journal of Philosophy*, 79(12): 747–760. doi:10.2307/2026039
 
-[^garson-2023]: Garson, James, 2023, “Modal Logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/logic-modal/](https://plato.stanford.edu/archives/spr2023/entries/logic-modal/)>
+[^garson-2023]: Garson, James, 2023, “Modal Logic”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/logic-modal/](../l/logic-modal.md)>
 
 [^gettier-1963]: Gettier, Edmund L., 1963, “Is Justified True Belief Knowledge?”, *Analysis*, 23(6): 121–123. doi:10.2307/3326922
 
-[^genin-2020]: Genin, Konstantin and Franz Huber, 2020, “Formal Representations of Belief”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/formal-belief/](https://plato.stanford.edu/archives/win2020/entries/formal-belief/)>
+[^genin-2020]: Genin, Konstantin and Franz Huber, 2020, “Formal Representations of Belief”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/formal-belief/](../f/formal-belief.md)>
 
 [^giannakidou-2002]: Giannakidou, Anastasia, 2002, “Licensing and Sensitivity in Polarity Items: From Downward Entailment to Nonveridicality”, in *Proceedings of the Annual Meeting of the Chicago Linguistics Society*, A. Pycha, Andronis, M. and K. Yoshimura (eds.), 38, 29–53.
 
@@ -1112,7 +1109,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^glymour-2001]: Glymour, Clark, 2001, *The Mind’s Arrows: Bayes Nets and Graphical Causal Models in Psychology*, Cambridge, MA: MIT Press.
 
-[^goldman-2020]: Goldman, Alvin and Bob Beddor, 2020, “Reliabilist Epistemology”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/reliabilism/](https://plato.stanford.edu/archives/sum2021/entries/reliabilism/)>
+[^goldman-2020]: Goldman, Alvin and Bob Beddor, 2020, “Reliabilist Epistemology”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/reliabilism/](../r/reliabilism.md)>
 
 [^goldstein-2019]: Goldstein, Simon, 2019, “A Theory of Conditional Assertion”, *Journal of Philosophy*, 116(6): 293–318. doi:10.5840/jphil2019116620
 
@@ -1144,7 +1141,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^hájek-2021b]: –––, 2021b, “ Counterfactual Scepticism and Antecedent-Contextualism”, *Synthese*, 199: 637–659. doi:10.1007/s11229-020-02686-0
 
-[^hájek-2023]: –––, 2023, “Interpretations of Probability”, in *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/probability-interpret/](https://plato.stanford.edu/archives/win2023/entries/probability-interpret/)>
+[^hájek-2023]: –––, 2023, “Interpretations of Probability”, in *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/probability-interpret/](../p/probability-interpret.md)>
 
 [^hájek-2025]: –––, 2025, “Similarity Accounts of Counterfactuals: A Reality Check”, *Philosophy and Phenomenological Research*, Early Access, 1–29. doi:10.1111/phpr.13138
 
@@ -1182,7 +1179,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^hitchcock-2007]: –––, 2007, “Prevention, Preemption, and the Principle of Sufficient Reason”, *Philosophical Review*, 116(4): 495–532. doi:10.1215/00318108-2007-012
 
-[^hitchcock-2018]: –––, 2018, “Causal Models”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/causal-models/](https://plato.stanford.edu/archives/fall2018/entries/causal-models/)>
+[^hitchcock-2018]: –––, 2018, “Causal Models”, in *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/causal-models/](../c/causal-models.md)>
 
 [^holguín-2020]: Holguín, Ben, 2020, “Knowledge in the Face of Conspiracy Conditionals”, *Linguistics and Philosophy*, 44(3): 737–771. doi:10.1007/s10988-020-09301-y
 
@@ -1192,13 +1189,13 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^hume-1748]: Hume, David, 1748, *An Enquiry Concerning Human Understanding*.
 
-[^hunter-2021]: Hunter, Bruce, 2021, “Clarence Irving Lewis”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/lewis-ci/](https://plato.stanford.edu/archives/spr2021/entries/lewis-ci/)>
+[^hunter-2021]: Hunter, Bruce, 2021, “Clarence Irving Lewis”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/lewis-ci/](../l/lewis-ci.md)>
 
 [^iatridou-2000]: Iatridou, Sabine, 2000, “The Grammatical Ingredients of Counterfactuality”, *Linguistic Inquiry*, 31(2): 231–270. doi:10.1162/002438900554352
 
 [^ichikawa-2011]: Ichikawa, Jonathan, 2011, “Quantifiers, Knowledge, and Counterfactuals”, *Philosophy and Phenomenological Research*, 82(2): 287–313. doi:10.1111/j.1933-1592.2010.00427.x
 
-[^ichikawa-2017]: Ichikawa, Jonathan and Mattias Steup, 2017, “The Analysis of Knowledge”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/knowledge-analysis/](https://plato.stanford.edu/archives/spr2017/entries/knowledge-analysis/)>
+[^ichikawa-2017]: Ichikawa, Jonathan and Mattias Steup, 2017, “The Analysis of Knowledge”, in *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/knowledge-analysis/](../k/knowledge-analysis.md)>
 
 [^ippolito-2006]: Ippolito, Michela, 2006, “Semantic Composition and Presupposition Projection in Subjunctive Conditionals”, *Linguistics and Philosophy*, 29(6): 631–672. doi:10.1007/s10988-006-9006-2
 
@@ -1270,7 +1267,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^kment-2014]: –––, 2014, *Modality and Explanatory Reasoning*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199604685.001.0001
 
-[^kment-2021]: –––, 2021, “Varieties of Modality”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/modality-varieties/](https://plato.stanford.edu/archives/spr2021/entries/modality-varieties/)>
+[^kment-2021]: –––, 2021, “Varieties of Modality”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/modality-varieties/](../m/modality-varieties.md)>
 
 [^knowles-2023]: Knowles, William B., 2023, “Is Imagining Impossibilities Impossible?”, *Inquiry*: 1–22. doi:10.1080/0020174X.2023.2238283
 
@@ -1298,7 +1295,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^kolodny-2010]: Kolodny, Niko and John MacFarlane, 2010, “Ifs and Oughts”, *Journal of Philosophy*, 107(3): 115–143. doi:10.5840/jphil2010107310
 
-[^koons-2021]: Koons, Robert, 2021, “Defeasible Reasoning”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/reasoning-defeasible/](https://plato.stanford.edu/archives/fall2021/entries/reasoning-defeasible/)>
+[^koons-2021]: Koons, Robert, 2021, “Defeasible Reasoning”, in *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/reasoning-defeasible/](../r/reasoning-defeasible.md)>
 
 [^korzukhin-2014]: Korzukhin, Theodore, 2014, “Dominance Conditionals and the Newcomb Problem”, *Philosophers’ Imprint*, 14(9): 1–20. [[Korzukhin 2014 available online](https://quod.lib.umich.edu/cgi/p/pod/dod-idx/dominance-conditionals-and-the-newcomb-problem.pdf?c=phimp;idno=3521354.0014.009;format=pdf)]
 
@@ -1356,7 +1353,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^leitgeb-2012b]: –––, 2012b, “A Probabilistic Semantics for Counterfactuals: Part B”, *The Review of Symbolic Logic*, 5(1): 85–121. doi:10.1017/S1755020311000165
 
-[^leitgeb-2020]: Leitgeb, Hannes and André Carus, 2020, “Rudolf Carnap”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/carnap/](https://plato.stanford.edu/archives/sum2020/entries/carnap/)>
+[^leitgeb-2020]: Leitgeb, Hannes and André Carus, 2020, “Rudolf Carnap”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/carnap/](../c/carnap.md)>
 
 [^levi-1988]: Levi, Isaac, 1988, “The Iteration of Conditionals and the Ramsey Test”, *Synthese*, 76(1): 49–81. doi:10.1007/BF00869641
 
@@ -1392,7 +1389,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^lewis-2018]: –––, 2018, “Counterfactual Discourse in Context”, *Noûs*, 52(3): 481–507. doi:10.1111/nous.12194
 
-[^list-2022]: List, Christian, 2022, “Social Choice Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/social-choice/](https://plato.stanford.edu/archives/win2022/entries/social-choice/)>
+[^list-2022]: List, Christian, 2022, “Social Choice Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/social-choice/](../s/social-choice.md)>
 
 [^locke-2021]: Locke, Theodore D., 2021, “Counterpossibles for Modal Normativists”, *Synthese*, 198: 1235–1257. doi:10.1007/ s11229-019-02103-1
 
@@ -1428,11 +1425,11 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^mackay-2023]: –––, 2023, “Counterfactual Epistemic Scenarios”, *Noûs*, 57(1): 188–208. doi:10.1111/nous.12403
 
-[^maier-2020]: Maier, John, 2020, “Abilities”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/abilities/](https://plato.stanford.edu/archives/win2020/entries/abilities/)>
+[^maier-2020]: Maier, John, 2020, “Abilities”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/abilities/](../a/abilities.md)>
 
 [^mallozzi-2021]: Mallozzi, Antonella, 2021, “Superexplanations for Counterfactual Knowledge”, *Philosophical Studies*, 178(4):1315–1337. doi:10.1007/s11098-020-01477-0
 
-[^mallozzi-2023]: Mallozzi, Antonella, Anand Vaidya, and Michael Wallner, 2023, “The Epistemology of Modality”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/modality-epistemology/](https://plato.stanford.edu/archives/fall2023/entries/modality-epistemology/)>
+[^mallozzi-2023]: Mallozzi, Antonella, Anand Vaidya, and Michael Wallner, 2023, “The Epistemology of Modality”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/modality-epistemology/](../m/modality-epistemology.md)>
 
 [^malmgren-2011]: Malmgren, Anna-Sara, 2011, “Rationalism and the Content of Intuitive Judgements”, *Mind*, 120(478): 263–327. doi:10.1093/mind/fzr039
 
@@ -1468,15 +1465,15 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^mckay-1977]: McKay, Thomas J. and Peter van Inwagen, 1977, “Counterfactuals with Disjunctive Antecedents”, *Philosophical Studies*, 31(5): 353–356. doi:10.1007/BF01873862
 
-[^mckenna-2022]: McKenna, Michael and D. Justin Coates, 2022, “Compatibilism”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/compatibilism/](https://plato.stanford.edu/archives/sum2024/entries/compatibilism/)>
+[^mckenna-2022]: McKenna, Michael and D. Justin Coates, 2022, “Compatibilism”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/compatibilism/](../c/compatibilism.md)>
 
 [^mcnamara-2023]: McNamara, Calum, 2023, “Causal Decision Theory, Context, and Determinism”, *Philosophy and Phenomenological Research*, 109(1): 226–260. doi:10.1111/phpr.13021
 
 [^mengel-2021]: Mengel, Matthias, Simon Treu, Stefan Lange, and Katja Frieler, 2021, “ATTRICI v1.1—Counterfactual Climate for Impact Attribution”, *Geoscientific Model Development*, 14: 5269–5284. doi:10.5194/gmd-14-5269-2021
 
-[^menzel-2016]: Menzel, Christopher, 2016, “Possible Worlds”, in *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/possible-worlds/](https://plato.stanford.edu/archives/spr2016/entries/possible-worlds/)>
+[^menzel-2016]: Menzel, Christopher, 2016, “Possible Worlds”, in *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/possible-worlds/](../p/possible-worlds.md)>
 
-[^menzies-2024]: Menzies, Peter and Helen Beebee, 2024, “Counterfactual Theories of Causation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/causation-counterfactual/](https://plato.stanford.edu/archives/sum2024/entries/causation-counterfactual/)>
+[^menzies-2024]: Menzies, Peter and Helen Beebee, 2024, “Counterfactual Theories of Causation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/causation-counterfactual/](../c/causation-counterfactual.md)>
 
 [^mérel-2024]: Mérel, Pierre, Emmanuel Paroissien, and Matthew Gammans, 2024, “Sufficient Statistics for Climate Change Counterfactuals”, *Journal of Environmental Economics and Management*, 124: 102940. doi:10.1016/j.jeem.2024.102940
 
@@ -1484,7 +1481,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^morreau-2010]: Morreau, Michael, 2010, “It Simply Does Not Add Up: Trouble with Overall Similarity”, *The Journal of Philosophy*, 107(9): 469–490. doi:10.5840/jphil2010107931
 
-[^morreau-2019]: –––, 2019, “Arrow’s Theorem”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/arrows-theorem/](https://plato.stanford.edu/archives/win2019/entries/arrows-theorem/)>
+[^morreau-2019]: –––, 2019, “Arrow’s Theorem”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/arrows-theorem/](../a/arrows-theorem.md)>
 
 [^morton-1981]: Morton, Adam, 1981, “Would Cause”, *Proceedings of the Aristotelian Society*, 81: 139–151. doi:10.1093/aristotelian/81.1.139
 
@@ -1504,7 +1501,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^nolan-1997]: Nolan, Daniel, 1997, “Impossible Worlds: A Modest Approach”, *Notre Dame Journal of Formal Logic*, 38(4): 535–572. doi:10.1305/ndjfl/1039540769
 
-[^nouwen-2016]: Nouwen, Rick, Adrian Brasoveanu, Jan van Eijck, and Albert Visser, 2016, “Dynamic Semantics”, in *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/dynamic-semantics/](https://plato.stanford.edu/archives/fall2016/entries/dynamic-semantics/)>
+[^nouwen-2016]: Nouwen, Rick, Adrian Brasoveanu, Jan van Eijck, and Albert Visser, 2016, “Dynamic Semantics”, in *The Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/dynamic-semantics/](../d/dynamic-semantics.md)>
 
 [^nozick-1969]: Nozick, Robert, 1969, “Newcomb’s Problem and Two Principles of Choice”, in *Essays in Honor of Carl G. Hempel*, Nicholas Rescher (ed.), Dordrecht: D. Reidel, 114–146.
 
@@ -1518,9 +1515,9 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^nute-1980b]: –––, (ed.), 1980b, *Topics in Conditional Logic*, Dordrecht: Reidel.
 
-[^o’connor-2022]: O’Connor, Timothy and Christopher Franklin, 2022, “Free Will”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/freewill/](https://plato.stanford.edu/archives/win2022/entries/freewill/)>
+[^o’connor-2022]: O’Connor, Timothy and Christopher Franklin, 2022, “Free Will”, in *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/freewill/](../f/freewill.md)>
 
-[^øhrstrøm-2024]: Øhrstrøm, Peter and Per Hasle, 2024, “Future Contingents”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/future-contingents/](https://plato.stanford.edu/archives/fall2024/entries/future-contingents/)>
+[^øhrstrøm-2024]: Øhrstrøm, Peter and Per Hasle, 2024, “Future Contingents”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/future-contingents/](../f/future-contingents.md)>
 
 [^palmer-1986]: Palmer, Frank Robert, 1986, *Mood and Modality*, Cambridge: Cambridge University Press.
 
@@ -1544,7 +1541,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^pereboom-2014]: Pereboom, Derk, 2014, *Free Will, Agency, and Meaning in Life*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199685516.001.0001
 
-[^piñeros-2023]: Piñeros Glasscock, Juan S. and Sergio Tenenbaum, 2023, “Action”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/action/](https://plato.stanford.edu/archives/spr2023/entries/action/)>
+[^piñeros-2023]: Piñeros Glasscock, Juan S. and Sergio Tenenbaum, 2023, “Action”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/action/](../a/action.md)>
 
 [^pollock-1976]: Pollock, John L., 1976, *Subjunctive Reasoning*, Dordrecht: D. Reidel Publishing Co., doi:10.1007/978-94-010-1500-4
 
@@ -1602,7 +1599,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^schaffer-2016]: –––, 2016, “Grounding in the Image of Causation”, *Philosophical Studies*, 173(1): 49–100. doi:10.1007/s11098-014-0438-1
 
-[^schlosser-2019]: Schlosser, Markus, 2019, “Agency”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/agency/](https://plato.stanford.edu/archives/win2019/entries/agency/)>
+[^schlosser-2019]: Schlosser, Markus, 2019, “Agency”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/agency/](../a/agency.md)>
 
 [^schultheis-2023]: Schultheis, Ginger, 2023, “Counterfactual Probability”, *Journal of Philosophy*, 120(11): 581–614. doi:10.5840/jphil20231201133
 
@@ -1628,9 +1625,9 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^schwarz-2025]: –––, 2025, “Unspecific Antecedents”, Manuscript.
 
-[^sequoiah-grayson-2022]: Sequoiah-Grayson, Sebastian, 2022, “Semantic Conceptions of Information”, in *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/information-semantic/](https://plato.stanford.edu/archives/spr2022/entries/information-semantic/)>
+[^sequoiah-grayson-2022]: Sequoiah-Grayson, Sebastian, 2022, “Semantic Conceptions of Information”, in *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/information-semantic/](../i/information-semantic.md)>
 
-[^setiya-2022]: Setiya, Kieran, 2022, “Intention”, in *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/intention/](https://plato.stanford.edu/archives/fall2022/entries/intention/)>
+[^setiya-2022]: Setiya, Kieran, 2022, “Intention”, in *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/intention/](../i/intention.md)>
 
 [^seto-2015]: Seto, Elizabeth, Joshua A. Hicks, William E. Davis, and Rachel Smallman, 2015, “Free Will, Counterfactual Reflection, and the Meaningfulness of Life Events”, *Social Psychological and Personality Science*, 6(3): 243–250. doi:10.1177/1948550614559603
 
@@ -1680,9 +1677,9 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^starr-2014b]: –––, 2014b, “What ‘If’?”, *Philosophers’ Imprint*, 14(10): 1–27. [[Starr 2014b available online](https://quod.lib.umich.edu/cgi/p/pod/dod-idx/what-if.pdf?c=phimp;idno=3521354.0014.010;format=pdf)]
 
-[^starr-2019]: –––, 2019, “Counterfactuals”, in *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/counterfactuals/](https://plato.stanford.edu/archives/spr2019/entries/counterfactuals/)>
+[^starr-2019]: –––, 2019, “Counterfactuals”, in *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/counterfactuals/](../c/counterfactuals.md)>
 
-[^steele-2020]: Steele, Katie and H. Orri Stefánsson, 2020, “Decision Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/decision-theory/](https://plato.stanford.edu/archives/win2020/entries/decision-theory/)>
+[^steele-2020]: Steele, Katie and H. Orri Stefánsson, 2020, “Decision Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/decision-theory/](../d/decision-theory.md)>
 
 [^stefánsson-2018]: Stefánsson, H. Orri, 2018, “Counterfactual Skepticism and Multidimensional Semantics”, *Erkenntnis*, 83(5): 875–898. doi:10.1007/s10670-017-9918-y
 
@@ -1694,7 +1691,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^stott-2016]: Stott, Peter A., Nikolaos Christidis, Friederike E. L. Otto, Ying Sun, Jean-Paul Vanderlinden, Geert Jan van Oldenborgh, Robert Vautard, Hans von Storch, Peter Walton, Pascal Yiou, and Francis W. Zwiers, 2016, “Attribution of Extreme Weather and Climate-Related Events”, *WIREs Climate Change*, 7:23–41. doi:10.1002/wcc.380
 
-[^strasser-2024]: Strasser, Christian, 2024, “Non-Monotonic Logic”, in *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/logic-nonmonotonic/](https://plato.stanford.edu/archives/win2024/entries/logic-nonmonotonic/)>
+[^strasser-2024]: Strasser, Christian, 2024, “Non-Monotonic Logic”, in *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/logic-nonmonotonic/](../l/logic-nonmonotonic.md)>
 
 [^swanson-2012]: Swanson, Eric, 2012, “Conditional Excluded Middle without the Limit Assumption”, *Philosophy and Phenomenological Research*, 85(2): 301–321. doi:10.1111/j.1933-1592.2011.00507.x
 
@@ -1704,7 +1701,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^thomason-2005]: Thomason, Richmond H., 2005, “Ability, Action, and Context”, Manuscript, University of Michigan. [[Thomason 2005 available online](http://web.eecs.umich.edu/~rthomaso/documents/action/ability.pdf)].
 
-[^thomason-2024]: –––, 2024, “Logic-Based Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/logic-ai/](https://plato.stanford.edu/archives/spr2024/entries/logic-ai/)>
+[^thomason-2024]: –––, 2024, “Logic-Based Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/logic-ai/](../l/logic-ai.md)>
 
 [^thomason-1981]: Thomason, Richmond H. and Anil Gupta, 1981, “A Theory of Conditionals in the Context of Branching Time”, in Harper, Stalnaker, and Pearce 1981, 299–322.
 
@@ -1748,7 +1745,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^vetter-2016b]: –––, 2016b, “Williamsonian Modal Epistemology, Possibility-Based”, *Canadian Journal of Philosophy*, 46(4-5): 766–795. doi:10.1080/00455091.2016.1170652
 
-[^vihvelin-2022]: Vihvelin, Kadri, 2022, “Arguments for Incompatibilism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/incompatibilism-arguments/](https://plato.stanford.edu/archives/fall2022/entries/incompatibilism-arguments/)>
+[^vihvelin-2022]: Vihvelin, Kadri, 2022, “Arguments for Incompatibilism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/incompatibilism-arguments/](../i/incompatibilism-arguments.md)>
 
 [^wachter-2018]: Wachter, Sandra, Brent Mittelstadt, and Chris Russell, 2018, “Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR”, *Harvard Journal of Law and Technology*, 31: 841–887. [[Wachter et al. 2018 available online](https://jolt.law.harvard.edu/assets/articlePDFs/v31/Counterfactual-Explanations-without-Opening-the-Black-Box-Sandra-Wachter-et-al.pdf)]
 
@@ -1770,7 +1767,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^weatherson-2001]: Weatherson, Brian, 2001, “Indicative and Subjunctive Conditionals”, *The Philosophical Quarterly*, 51(203): 200–216. doi:10.1111/j.0031-8094.2001.00224.x
 
-[^weirich-2024]: Weirich, Paul, 2024, “Causal Decision Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/decision-causal/](https://plato.stanford.edu/archives/win2024/entries/decision-causal/)>
+[^weirich-2024]: Weirich, Paul, 2024, “Causal Decision Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/decision-causal/](../d/decision-causal.md)>
 
 [^willer-2015]: Willer, Malte, 2015, “Simplifying Counterfactuals”, in *20th Amsterdam Colloquium*, Thomas Brochhagen, Floris Roelofsen, and Nadine Theiler (eds.), Amsterdam: ILLC, 428–437. [[Willer 2015 available online](http://semanticsarchive.net/Archive/mVkOTk2N/AC2015-proceedings.pdf)]
 
@@ -1802,11 +1799,11 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^woodward-2003]: –––, 2003, *Making Things Happen: A Theory of Causal Explanation*, Oxford: Oxford University Press. doi:10.1093/0195155270.001.0001
 
-[^woodward-2023]: –––, 2023, “Causation and Manipulability”, in *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/causation-mani/](https://plato.stanford.edu/archives/sum2023/entries/causation-mani/)>
+[^woodward-2023]: –––, 2023, “Causation and Manipulability”, in *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/causation-mani/](../c/causation-mani.md)>
 
-[^woodward-2021]: Woodward, James and Lauren Ross, 2021, “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/scientific-explanation/](https://plato.stanford.edu/archives/sum2021/entries/scientific-explanation/)>
+[^woodward-2021]: Woodward, James and Lauren Ross, 2021, “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/scientific-explanation/](../s/scientific-explanation.md)>
 
-[^woodward-2023-2]: –––, 2023, “Causal Approaches to Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/causal-explanation-science/](https://plato.stanford.edu/archives/spr2023/entries/causal-explanation-science/)>
+[^woodward-2023-2]: –––, 2023, “Causal Approaches to Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/causal-explanation-science/](../c/causal-explanation-science.md)>
 
 [^wysocki-2023]: Wysocki, Tomasz, 2023, “An Event Algebra for Causal Counterfactuals”, *Philosophical Studies*, 180(12): 3533–3565. doi:10.1007/s11098-023-02015-4
 

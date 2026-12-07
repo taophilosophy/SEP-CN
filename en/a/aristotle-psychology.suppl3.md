@@ -2,7 +2,7 @@
 
 > （《aristotle-psychology》词条补充材料，源：plato.stanford.edu/entries/aristotle-psychology/suppl3.html）
 
-#### Supplement to Aristotle’s Psychology
+## Supplement to Aristotle’s Psychology
 
 ## Controversies Surrounding Aristotle's Theory of Perception
 

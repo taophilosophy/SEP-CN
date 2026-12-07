@@ -1,4 +1,5 @@
 # Contemporary Approaches to the Social Contract
+
 **First published Sun Mar 3, 1996; substantive revision Mon Sep 27, 2021**
 
 *D’Agostino, Fred, Gaus, Gerald, Thrasher, John*
@@ -33,7 +34,7 @@ Models involve abstraction and idealization, but they do more than that: they he
 
 Given this, we can think of social contract theories as having a general schematic form. Social contract theories are models of justification with several general parameters that are set differently in different theories. What distinguishes contractarian theories is how they specify these general parameters (Thrasher 2019)[^thrasher-2019]. The goal of the model is to represent our reasons for endorsing and complying with some set of social rules, principles, or norms. This is done by showing that our representatives in the model would agree to a given set of these rules, principles, or norms in a suitably constructed choice situation. What “suitably constructed” means here will depend on the other parameters in the model.
 
-Critically, there are two sets of relevant individuals (*N* and N*\**). The first set is the representative choosers (*N*) constructed in the “device of representation” such as the original position (Rawls 1996, 27)[^rawls-1996]. The second set (*N\**) is composed of real individuals whose terms of interaction are to be guided by the contract/agreement. If the deliberations of the contractors (*N*) are to be relevant to the actual participants (*N\**), the reasoning of the former must, in some way, be shared by the latter. There is, however, considerable debate about what it means for reasons to be shared in this sense (see Public Reason and Public Justification). The other main parameter in the model is the deliberative setting (*M*), in which the model choosers (*N*) endorse some rules, principles, or norms (*R*).
+Critically, there are two sets of relevant individuals (*N* and N*\**). The first set is the representative choosers (*N*) constructed in the “device of representation” such as the original position (Rawls 1996, 27)[^rawls-1996]. The second set (*N\**) is composed of real individuals whose terms of interaction are to be guided by the contract/agreement. If the deliberations of the contractors (*N*) are to be relevant to the actual participants (*N\**), the reasoning of the former must, in some way, be shared by the latter. There is, however, considerable debate about what it means for reasons to be shared in this sense (see [Public Reason](../p/public-reason.md) and [Public Justificatio](../j/justification-public.md)n). The other main parameter in the model is the deliberative setting (*M*), in which the model choosers (*N*) endorse some rules, principles, or norms (*R*).
 
 Given all of this, we can identify a general model of social contract theories:
 
@@ -45,7 +46,7 @@ Each of these parameters (*N,M,R,N\**) can be specified in any number of ways. T
 
 ### 2.1 Reductionist vs. Non-Reductionist
 
-How contract theorists model the representative choosers (*N*) is determined by *our* (actual) justificatory problem and what is relevant to solving it. A major divide among contemporary social contract theories thus involves defining the justificatory problem. A distinction is often drawn between the Hobbesian/Lockean (“contractarian”) and Rousseavian/Kantian (“contractualist”) interpretations of the justificatory problem. These categories are imprecise, and there is often as much difference within these two approaches as between them, yet, nevertheless, the distinction can be useful for isolating some key disputes in contemporary social contract theory.
+How contract theorists model the representative choosers (*N*) is determined by *our* (actual) justificatory problem and what is relevant to solving it. A major divide among contemporary social contract theories thus involves defining the justificatory problem. A distinction is often drawn between the Hobbesian/Lockean (“[contractarian](../c/contractarianism.md)”) and Rousseavian/Kantian (“[contractualist](../c/contractualism.md)”) interpretations of the justificatory problem. These categories are imprecise, and there is often as much difference within these two approaches as between them, yet, nevertheless, the distinction can be useful for isolating some key disputes in contemporary social contract theory.
 
 Among those “contractarians” who—*very* roughly—can be called followers of Hobbes and/or Locke, the crucial justificatory task is, as Gauthier (1991, 16)[^gauthier-1991] puts it, to resolve the “foundational crisis” of morality:
 
@@ -160,11 +161,7 @@ There is a long tradition of thinking of the social contract as a kind of equili
 
 Let 3 be the best outcome, and let 1 be the worst in each person’s ranking (Alf’s ranking is first in each pair). We thus get Figure 1
 
-|   | ALF |   |   |
-| --- | --- | --- | --- |
-|   | *Hunt Stag* | *Hunt Hare* |   |
-| BETTY | *Hunt Stag* | 3,3 | 2,1 |
-| *Hunt Hare* | 1,2 | 2,2 |   |
+<table> <tbody> <tr> <td colspan="2"> </td> <td colspan="2">ALF</td> </tr> <tr> <td colspan="2"> </td> <td><em>Hunt Stag</em></td> <td><em>Hunt Hare</em></td> </tr> <tr> <td rowspan="2">BETTY</td> <td><em>Hunt Stag</em></td> <td>3,3</td> <td>2,1</td> </tr> <tr> <td><em>Hunt Hare</em></td> <td>1,2</td> <td>2,2</td> </tr> </tbody> </table>
 
 *Figure 1:* A Stag Hunt
 
@@ -210,19 +207,15 @@ The social contract theories of Hobbes, Locke, and Rousseau all stressed that th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contractarianism-contemporary). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/contractarianism-contemporary/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=contractarianism-contemporary&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/contractarianism-contemporary/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contractarianism-contemporary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/contractarianism-contemporary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=contractarianism-contemporary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/contractarianism-contemporary/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Papers on Social Contract](https://philpapers.org/browse/social-contract), at philpapers.org.
+* [Papers on Social Contract](https://philpapers.org/browse/social-contract), at philpapers.org.
 
 ## Related Entries
 
-contractarianism | contractualism | ethics: deontological | game theory: evolutionary | justification, political: public | liberalism | original position | political obligation
+[contractarianism](../c/contractarianism.md) | [contractualism](../c/contractualism.md) | [ethics: deontological](../e/ethics-deontological.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [justification, political: public](../j/justification-public.md) | [liberalism](../l/liberalism.md) | [original position](../o/original-position.md) | [political obligation](../p/political-obligation.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Philosophy and Christian Theology
+
 **First published Fri Oct 15, 2021**
 
 *Wood, William*
@@ -117,7 +118,7 @@ Philosophical responses to the logical problem of the Trinity do not divide exha
 
 Scott Williams defends a hybrid “Latin social” model of the Trinity on which the Father, Son, and Spirit are each constituted by the single divine nature, without being numerically identical to the divine nature or to any other person (2013, 2017). Unlike other Latin models, on Williams’s account each of the persons is a distinct agent; unlike other social models, they share numerically one set of powers, including one will (2017). Even so, according to Williams, the persons can each token the indexical “I” with different senses. Critics argue that Williams’s model falters at precisely this point (Hasker 2018b; see also S. Williams 2020)[^hasker-2018b][^williams-2020].
 
-For an extended discussion, see the entry, Trinity.
+For an extended discussion, see the entry, [Trinity](../t/trinity.md).
 
 ### 2.2 Incarnation and Christology
 
@@ -161,7 +162,7 @@ Several other models, also prominent in the Patristic and medieval tradition, ha
 
 The doctrine of sin and the doctrine of atonement are correlative in the same way that a disease and its remedy are correlative. If sin is that from which Christ saves us, then the strength of the remedy (atonement) must vary according the severity of the disease (sin). As a first approximation, a sinful act can be thought of as a morally bad act for which the sinner is responsible. But the language of “sin” adds something to the language of moral wrongdoing: a sin is a failure or fault with respect to God. Like other Christian doctrines, the doctrine of sin poses tricky philosophical problems. To see those problems more clearly, it is useful to disambiguate the doctrine of sin into several distinct components: the first sin, the Fall, original sin, and personal sin.
 
-For extended discussion, see the entry sin in Christian thought.
+For extended discussion, see the entry [sin in Christian thought](../s/sin-christian.md).
 
 #### 2.4.1 The First Sin
 
@@ -245,19 +246,15 @@ Notwithstanding the sharp rhetoric, there has been very little direct engagement
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=christiantheology-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/christiantheology-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=christiantheology-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/christiantheology-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=christiantheology-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/christiantheology-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=christiantheology-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/christiantheology-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Murray, Michael and Michael Rea, “Philosophy and Christian Theology”, *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/christiantheology-philosophy/](https://plato.stanford.edu/archives/fall2021/entries/christiantheology-philosophy/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=christiantheology-philosophy).]
+* Murray, Michael and Michael Rea, “Philosophy and Christian Theology”, *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/christiantheology-philosophy/](../c/christiantheology-philosophy.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=christiantheology-philosophy).]
 
 ## Related Entries
 
-atonement | Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | Augustine of Hippo | faith | heaven and hell in Christian thought | Kierkegaard, Søren | Luther, Martin | medieval philosophy | religion: epistemology of | religion: philosophy of | sin, in Christian thought | theology, natural and natural religion | trinity
+atonement | [Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [faith](../f/faith.md) | [heaven and hell in Christian thought](../h/heaven-hell.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Luther, Martin](../l/luther.md) | [medieval philosophy](../m/medieval-philosophy.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religion: philosophy of](../p/philosophy-religion.md) | [sin, in Christian thought](../s/sin-christian.md) | [theology, natural and natural religion](../n/natural-theology.md) | [trinity](../t/trinity.md)
 
 [^adams-1991]: Adams, Marilyn McCord, 1991, “Sin as Uncleanness”, in special issue *Philosophy of Religion* of *Philosophical Perspectives*, 5: 1–27. doi:10.2307/2214089
 
@@ -481,7 +478,7 @@ atonement | Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | Augustine o
 
 [^murphy-2009]: Murphy, Mark C., 2009, “Not Penal Substitution but Vicarious Punishment”, *Faith and Philosophy*, 26(3): 253–273. doi:10.5840/faithphil200926314
 
-[^murray-2008]: Murray, Michael J. and Michael Rea, 2008 [2021], “Philosophy and Christian Theology”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2021/entries/christiantheology-philosophy/](https://plato.stanford.edu/archives/fall2021/entries/christiantheology-philosophy/)>
+[^murray-2008]: Murray, Michael J. and Michael Rea, 2008 [2021], “Philosophy and Christian Theology”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2021/entries/christiantheology-philosophy/](../c/christiantheology-philosophy.md)>
 
 [^oliver-2010]: Oliver, Simon, 2010, “Analytic Theology”, *International Journal of Systematic Theology*, 12(4): 464–475. doi:10.1111/j.1468-2400.2010.00522.x
 

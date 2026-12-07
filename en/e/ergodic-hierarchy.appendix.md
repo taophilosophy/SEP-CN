@@ -2,7 +2,7 @@
 
 > （《ergodic-hierarchy》词条补充材料，源：plato.stanford.edu/entries/ergodic-hierarchy/appendix.html）
 
-#### Supplement to The Ergodic Hierarchy
+## Supplement to The Ergodic Hierarchy
 
 ## Appendix
 
@@ -50,17 +50,17 @@ The strategy underlying ergodic theory is to focus on simple yet relevant models
 
 A set $\Sigma$ is an *algebra of subsets* of $X$ if and only if the following conditions hold:
 
-- The union of any pair of elements of $\Sigma$ is in $\Sigma$,
-- the complement of each element of $\Sigma$ is in $\Sigma$, and
-- the empty set $\varnothing$ is in $\Sigma$.
+* The union of any pair of elements of $\Sigma$ is in $\Sigma$,
+* the complement of each element of $\Sigma$ is in $\Sigma$, and
+* the empty set $\varnothing$ is in $\Sigma$.
 
 In other words, for every $A, B \in \Sigma$, $A \cap B \in \Sigma$ and $X - A \in \Sigma$, where $X - A$ denotes the set of all elements of $X$ that are not in $A$. An algebra $\Sigma$ of subsets of $X$ is a *σ*-algebra if and only $\Sigma$ contains every countable union of countable collections of its elements. In other words, if $\{A_i\} \subseteq \Sigma$ is countable, the countable union $\cup A_i$ is in $\Sigma$.
 
 By definition, $\mu$ is a *probability measure* on $\Sigma$ if and only if the following conditions hold:
 
-- $\mu$ assigns each element of $\Sigma$ a value in the unit interval,
-- $\mu$ assigns 1 to $X$, and
-- $\mu$ assigns the same value to the unions of finite or countable disjoint elements of $\Sigma$ that it does to the sum of the values that it assigns to those elements.
+* $\mu$ assigns each element of $\Sigma$ a value in the unit interval,
+* $\mu$ assigns 1 to $X$, and
+* $\mu$ assigns the same value to the unions of finite or countable disjoint elements of $\Sigma$ that it does to the sum of the values that it assigns to those elements.
 
 In other words, $\mu :\Sigma \rightarrow [0,1]$, $\mu(X)=1$, $\mu(\varnothing)=0$, and $\mu(\bigcup B_i)=\sum \mu(B_i)$ whenever $\{B_i\}$ is finite or countable and $B_j \cap B_k =\varnothing$ for each pair of distinct elements $B_j$ and $B_k$ of $\{B_i\}$. The probability measure $\mu$ is the abstract counterpart in ergodic theory to the density function in classical statistical mechanics.
 
@@ -127,7 +127,6 @@ The system is stationary if the chance element is constant in time, that is iff 
 $$\begin{align} \mu \{y &\mid y+1_i = w_i, m \le i \le m+n\} \\ &= \mu \{y \mid y_i = w_i, m \le i \le m+n\} \end{align}$$
 
 holds. An invertible measure-preserving transformation $T: X \rightarrow X$, the so-called shift map, is naturally associated with every stationary stochastic process: $Tx= \{y_i\}^{+\infty}_{i = -\infty}$, where $y_i = x_{i+1}$ for all $i \in Z$. It is straightforward to see that the measure $\mu$ is invariant under $T$ (i.e., that $T$ is measure preserving) and that $T$ is invertible. This construction is commonly referred to as a ‘Bernoulli Scheme’ and denoted by ‘$B(p_1 ,\ldots ,p_n)$’. From this it follows that the quadruple $[X,C,\mu ,T]$ is a dynamical system.
-
 
 ## Notes（原文脚注，引自主文）
 

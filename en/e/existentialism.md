@@ -1,4 +1,5 @@
 # Existentialism
+
 **First published Fri Jan 6, 2023**
 
 *Aho, Kevin*
@@ -9,12 +10,12 @@ What distinguishes existentialism from other movements in the intellectual histo
 
 With this broad and diverse range of incarnations, it is difficult to explain what the term “existentialism” refers to. The word, first introduced by Marcel in 1943, is certainly not a reference to a coherent system or philosophical school.[^note-1] Indeed, the major contributors are anything but systematic and have widely divergent views, and of these, only Sartre and Beauvoir explicitly self-identified as “existentialists.” In surveying its representative thinkers, one finds secular and religious existentialists, philosophers who embrace a conception of radical freedom and others who reject it. And there are those who regard our relations with others as largely mired in conflict and self-deception and others who recognize a deep capacity for self-less love and interdependence. Given these disparate threads and the fact that there is no unifying doctrine, one can nonetheless distill a set of overlapping ideas that bind the movement together.
 
-- *Nihilism*: The emergence of existentialism as an intellectual movement was influenced by the rise of nihilism in late nineteenth century Europe as the pre-modern religious worldview was replaced with one that was increasingly secular and scientific. This historical transition resulted in the loss of a transcendent moral framework and contributed to the rise of modernity’s signature experiences: anxiety, alienation, boredom, and meaninglessness.
-- *Engagement vs. Detachment*: Against a philosophical tradition that privileges the standpoint of theoretical detachment and objectivity, existentialism generally begins *in medias res*, amidst our own situated, first-person experience. The human condition is revealed through an examination of the ways we concretely engage with the world in our everyday lives and struggle to make sense of and give meaning to our existence.
-- *Existence Precedes Essence*: Existentialists forward a novel conception of the self not as a substance or thing with some pre-given nature (or “essence”) but as a situated activity or way of being whereby we are always in the process of making or creating who we are as our life unfolds. This means our essence is not given in advance; we are contingently thrown into existence and are burdened with the task of creating ourselves through our choices and actions.
-- *Freedom*: Existentialists agree that what distinguishes our existence from that of other beings is that we are self-conscious and exist *for* ourselves, which means we are free and responsible for who we are and what we do. This does not mean we are wholly undetermined but, rather, that we are always *beyond* or *more* *than* ourselves because of our capacity to interpret and give meaning to whatever limits or determines us.
-- *Authenticity*: Existentialists are critical of our ingrained tendency to conform to the norms and expectations of the public world because it prevents us from being authentic or true to ourselves. An authentic life is one that is willing to break with tradition and social convention and courageously affirm the freedom and contingency of our condition. It is generally understood to refer to a life lived with a sense of urgency and commitment based on the meaning-giving projects that matter to each of us as individuals.
-- *Ethics*: Although they reject the idea of moral absolutes and universalizing judgments about right conduct, existentialism should not be dismissed for promoting moral nihilism. For the existentialist, a moral or praiseworthy life is possible. It is one where we acknowledge and own up to our freedom, take full responsibility for our choices, and act in such a way as to help others realize their freedom.
+* *Nihilism*: The emergence of existentialism as an intellectual movement was influenced by the rise of nihilism in late nineteenth century Europe as the pre-modern religious worldview was replaced with one that was increasingly secular and scientific. This historical transition resulted in the loss of a transcendent moral framework and contributed to the rise of modernity’s signature experiences: anxiety, alienation, boredom, and meaninglessness.
+* *Engagement vs. Detachment*: Against a philosophical tradition that privileges the standpoint of theoretical detachment and objectivity, existentialism generally begins *in medias res*, amidst our own situated, first-person experience. The human condition is revealed through an examination of the ways we concretely engage with the world in our everyday lives and struggle to make sense of and give meaning to our existence.
+* *Existence Precedes Essence*: Existentialists forward a novel conception of the self not as a substance or thing with some pre-given nature (or “essence”) but as a situated activity or way of being whereby we are always in the process of making or creating who we are as our life unfolds. This means our essence is not given in advance; we are contingently thrown into existence and are burdened with the task of creating ourselves through our choices and actions.
+* *Freedom*: Existentialists agree that what distinguishes our existence from that of other beings is that we are self-conscious and exist *for* ourselves, which means we are free and responsible for who we are and what we do. This does not mean we are wholly undetermined but, rather, that we are always *beyond* or *more* *than* ourselves because of our capacity to interpret and give meaning to whatever limits or determines us.
+* *Authenticity*: Existentialists are critical of our ingrained tendency to conform to the norms and expectations of the public world because it prevents us from being authentic or true to ourselves. An authentic life is one that is willing to break with tradition and social convention and courageously affirm the freedom and contingency of our condition. It is generally understood to refer to a life lived with a sense of urgency and commitment based on the meaning-giving projects that matter to each of us as individuals.
+* *Ethics*: Although they reject the idea of moral absolutes and universalizing judgments about right conduct, existentialism should not be dismissed for promoting moral nihilism. For the existentialist, a moral or praiseworthy life is possible. It is one where we acknowledge and own up to our freedom, take full responsibility for our choices, and act in such a way as to help others realize their freedom.
 
 These ideas serve to structure the entry.
 
@@ -190,37 +191,33 @@ Beyond its ascendency in the healing arts, its myriad cultural influences, and i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=existentialism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/existentialism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=existentialism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/existentialism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=existentialism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/existentialism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=existentialism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/existentialism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Crowell, Steven, “Existentialism”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/existentialism/](https://plato.stanford.edu/archives/win2022/entries/existentialism/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=existentialism).]
-- [Society for Phenomenology and Existential Philosoph](https://www.spep.org/)
-- [The Society for Existential Analysis](http://existentialanalysis.org.uk/)
-- [Existentialism](https://iep.utm.edu/existent/), entry at the *Internet Encyclopedia of Philosophy*
-- [Norther American Sartre Society](https://www.northamericansartresociety.org/)
-- [The Albert Camus Society](https://camus-society.com/)
-- Web sites on Simone de Beauvoir
-- [Simone de Beauvoir](https://iep.utm.edu/simone-de-beauvoir/), entry at the *Internet Encyclopedia of Philosophy*
-- [The International Simone de Beauvoir Society](https://beauvoir.weebly.com/)
-- [The International Merleau-Ponty Circle](https://www.merleauponty.org/)
-- [The North American Nietzsche Society](http://www.northamericannietzschesociety.com/)
-- [Karl Jaspers Society of North America](https://www.bu.edu/paideia/kjsna/)
-- Web sites on Heidegger
-- [Ereignis](https://www.beyng.com/)
-- [Heidegger Circle](https://heidegger-circle.org/)
-- [Society for Interdisciplinary Feminist Phenomenology](https://feministphilosophers.wordpress.com/2008/02/13/society-for-interdisciplinary-feminist-phenomenology/)
-- [The Caribbean Philosophical Association](https://caribbeanphilosophy.org/)
-- [The North American Society for Philosophical Hermeneutics](https://nasph.org/)
-- [Phenomenological Reviews](https://reviews.ophen.org/)
+* Crowell, Steven, “Existentialism”, *Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/existentialism/](../e/existentialism.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=existentialism).]
+* [Society for Phenomenology and Existential Philosoph](https://www.spep.org/)
+* [The Society for Existential Analysis](http://existentialanalysis.org.uk/)
+* [Existentialism](https://iep.utm.edu/existent/), entry at the *Internet Encyclopedia of Philosophy*
+* [Norther American Sartre Society](https://www.northamericansartresociety.org/)
+* [The Albert Camus Society](https://camus-society.com/)
+* Web sites on Simone de Beauvoir
+* [Simone de Beauvoir](https://iep.utm.edu/simone-de-beauvoir/), entry at the *Internet Encyclopedia of Philosophy*
+* [The International Simone de Beauvoir Society](https://beauvoir.weebly.com/)
+* [The International Merleau-Ponty Circle](https://www.merleauponty.org/)
+* [The North American Nietzsche Society](http://www.northamericannietzschesociety.com/)
+* [Karl Jaspers Society of North America](https://www.bu.edu/paideia/kjsna/)
+* Web sites on Heidegger
+* [Ereignis](https://www.beyng.com/)
+* [Heidegger Circle](https://heidegger-circle.org/)
+* [Society for Interdisciplinary Feminist Phenomenology](https://feministphilosophers.wordpress.com/2008/02/13/society-for-interdisciplinary-feminist-phenomenology/)
+* [The Caribbean Philosophical Association](https://caribbeanphilosophy.org/)
+* [The North American Society for Philosophical Hermeneutics](https://nasph.org/)
+* [Phenomenological Reviews](https://reviews.ophen.org/)
 
 ## Related Entries
 
-Beauvoir, Simone de | Buber, Martin | Heidegger, Martin | hermeneutics | Husserl, Edmund | Jaspers, Karl | Kierkegaard, Søren | Marcel, Gabriel (-Honoré) | Merleau-Ponty, Maurice | Nietzsche, Friedrich | Ortega y Gasset, José | phenomenology | Sartre, Jean-Paul
+[Beauvoir, Simone de](../b/beauvoir.md) | [Buber, Martin](../b/buber.md) | [Heidegger, Martin](../h/heidegger.md) | [hermeneutics](../h/hermeneutics.md) | [Husserl, Edmund](../h/husserl.md) | [Jaspers, Karl](../j/jaspers.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Marcel, Gabriel (-Honoré)](../m/marcel.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Ortega y Gasset, José](../g/gasset.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 ## Notes（原文脚注）
 

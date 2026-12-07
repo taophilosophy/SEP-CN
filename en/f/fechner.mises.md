@@ -2,7 +2,7 @@
 
 > （《fechner》词条补充材料，源：plato.stanford.edu/entries/fechner/mises.html）
 
-#### Supplement to Gustav Theodor Fechner
+## Supplement to Gustav Theodor Fechner
 
 ## Dr. Mises’ Merry Pranks
 

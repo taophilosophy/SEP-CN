@@ -1,4 +1,5 @@
 # Ancient Atomism
+
 **First published Tue Aug 23, 2005; substantive revision Tue Oct 18, 2022**
 
 *Berryman, Sylvia*
@@ -219,22 +220,18 @@ For works on atomism in the Indian philosophical traditions, on Leucippus, Democ
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atomism-ancient). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/atomism-ancient/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=atomism-ancient&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/atomism-ancient/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atomism-ancient" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/atomism-ancient/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=atomism-ancient&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/atomism-ancient/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Atomism](http://faculty.washington.edu/smcohen/320/atomism.htm), maintained by S. Marc Cohen, University of Washington
-- [The Final Cut: Democritus and Leucippus](http://www.historyofphilosophy.net/democritus-and-leucippus), at *History of Philosophy Without Gaps*, maintained by Peter Adamson, King’s College London
-- [Atomism](https://en.wikipedia.org/w/index.php?title=Atomism&oldid=1113841441), entry in Wikipedia.
-- [Christopher Taylor](https://oxford.academia.edu/ChristopherTaylor), site at Academia.edu – this website gives access to CCW Taylor’s English translation of the fragments of Democritus as collected by S. Luria.
+* [Atomism](http://faculty.washington.edu/smcohen/320/atomism.htm), maintained by S. Marc Cohen, University of Washington
+* [The Final Cut: Democritus and Leucippus](http://www.historyofphilosophy.net/democritus-and-leucippus), at *History of Philosophy Without Gaps*, maintained by Peter Adamson, King’s College London
+* [Atomism](https://en.wikipedia.org/w/index.php?title=Atomism&oldid=1113841441), entry in Wikipedia.
+* [Christopher Taylor](https://oxford.academia.edu/ChristopherTaylor), site at Academia.edu – this website gives access to CCW Taylor’s English translation of the fragments of Democritus as collected by S. Luria.
 
 ## Related Entries
 
-al-Razi, Abu Bakr | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Aristotle | atomism: 17th to 20th century | Democritus | Early Modern India, analytic philosophy in | Epicurus | Indian Philosophy (Classical): naturalism | Leucippus | Lucretius | natural philosophy: in the Renaissance | Plato | Pythagoras | Zeno of Elea: Zeno’s paradoxes
+[al-Razi, Abu Bakr](../a/abu-bakr-al-razi.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Aristotle](../a/aristotle.md) | [atomism: 17th to 20th century](../a/atomism-modern.md) | [Democritus](../d/democritus.md) | [Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [Epicurus](../e/epicurus.md) | [Indian Philosophy (Classical): naturalism](../n/naturalism-india.md) | [Leucippus](../l/leucippus.md) | [Lucretius](../l/lucretius.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | [Plato](../p/plato.md) | [Pythagoras](../p/pythagoras.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 ### Acknowledgments
 
@@ -270,13 +267,13 @@ In expanding the article to a more comprehensive crosscultural treatment, I part
 
 [^carpenter-2021]: Carpenter, Amber with Ngaserin, Sherice, 2021. ‘Atoms and Orientation: Vasubandhu’s solution to the problem of contact,’ in Ugo Zilioli (ed.), *Atomism in Philosophy*, London: Bloomsbury Academic Publishing, 159–81.
 
-[^chatterjee-2017]: Chatterjee, Amita, 2017. ‘Naturalism in Classical Indian Philosophy’, *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/naturalism-india/](https://plato.stanford.edu/archives/win2017/entries/naturalism-india/)>.
+[^chatterjee-2017]: Chatterjee, Amita, 2017. ‘Naturalism in Classical Indian Philosophy’, *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/naturalism-india/](../n/naturalism-india.md)>.
 
 [^dasgupta-1987]: Dasgupta, Surendranath, 1987. *Natural Science of the Ancient Hindus*, edited by Debiprasad Chattopadhyaya. New Delhi: Indian Council of Philosophical Research
 
 [^ganeri-2001]: Ganeri, Jonardon, 2001. *Philosophy in Classical India*, London: Routledge.
 
-[^ganeri-2019]: –––, 2019. ‘Analytic Philosophy in Early Modern India’, *Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/sum2019/entries/early-modern-india/](https://plato.stanford.edu/archives/sum2019/entries/early-modern-india/)>.
+[^ganeri-2019]: –––, 2019. ‘Analytic Philosophy in Early Modern India’, *Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/sum2019/entries/early-modern-india/](../e/early-modern-india.md)>.
 
 [^gangopadhyaya-1980]: Gangopadhyaya, M., 1980. *Indian Atomism: History and Sources*, Calcutta: K.P. Bagchi.
 

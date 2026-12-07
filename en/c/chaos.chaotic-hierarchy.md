@@ -2,11 +2,11 @@
 
 > （《chaos》词条补充材料，源：plato.stanford.edu/entries/chaos/chaotic-hierarchy.html）
 
-#### Supplement to Chaos
+## Supplement to Chaos
 
 ## The Chaotic Hierarchy
 
-Some authors have defined chaos as a hierarchy from weak to strong drawing on the ergodic hierarchy (e.g., Zhilinskii 2009; Ullmo 2016). The ergodic hierarchy is an ordering of properties dynamical systems may possess: ergodicity, weak mixing, strong mixing, K-systems, and B-systems (see The Ergodic Hierarchy for details).
+Some authors have defined chaos as a hierarchy from weak to strong drawing on the ergodic hierarchy (e.g., Zhilinskii 2009; Ullmo 2016). The ergodic hierarchy is an ordering of properties dynamical systems may possess: ergodicity, weak mixing, strong mixing, K-systems, and B-systems (see [The Ergodic Hierarchy](../e/ergodic-hierarchy.md) for details).
 
 1. Ergodicity: A single trajectory on an energy surface, starting from almost any initial condition, explores the entire available state space densely; in other words, for all initial conditions except a set of measure zero, the time average and the space average of the function describing the trajectory on an energy surface are equal.
 

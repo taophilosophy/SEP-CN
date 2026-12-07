@@ -1,4 +1,5 @@
 # Aesthetic Judgment
+
 **First published Fri Feb 28, 2003; substantive revision Thu Feb 16, 2023**
 
 *Zangwill, Nick*
@@ -229,21 +230,17 @@ Substantive aesthetic judgments attracted much attention in the latter half of t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-judgment). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetic-judgment/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetic-judgment&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetic-judgment/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-judgment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetic-judgment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetic-judgment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetic-judgment/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 [Please contact the author with suggestions.]
 
-- [American Society for Aesthetics](https://www.aesthetics-online.org/)
+* [American Society for Aesthetics](https://www.aesthetics-online.org/)
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetic experience | Aristotle, General Topics: aesthetics | Hume, David: aesthetics | Kant, Immanuel: aesthetics and teleology | pleasure | relativism
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetic experience](../a/aesthetic-experience.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [pleasure](../p/pleasure.md) | [relativism](../r/relativism.md)
 
 ## Notes（原文脚注）
 
@@ -323,7 +320,7 @@ aesthetic, concept of the | aesthetic experience | Aristotle, General Topics: ae
 
 [^scruton-1979]: –––, 1979, *The Aesthetics of Architecture*, London: Methuen. A superb discussion of architecture, but also contains much material relevant to more central topics in aesthetics.
 
-[^schellekens-2007]: Schellekens, Elisabeth 2007 [2017], “Conceptual Art”, *Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2017/entries/conceptual-art/](https://plato.stanford.edu/archives/win2017/entries/conceptual-art/)> A sympathetic interpretation of some of the claims of conceptual artists about their work.
+[^schellekens-2007]: Schellekens, Elisabeth 2007 [2017], “Conceptual Art”, *Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2017/entries/conceptual-art/](../c/conceptual-art.md)> A sympathetic interpretation of some of the claims of conceptual artists about their work.
 
 [^sibley-1959]: Sibley, Frank, 1959, “Aesthetic Concepts”, *Philosophical Review*, 68(4): 421–450; reprinted in Sibley 2001: 1–23. 10.2307/2182490 & doi:10.1093/0198238991.003.0001 Sibley’s classic paper, which makes the notion of the aesthetic central. The target of Cohen and Kivy’s critiques.
 

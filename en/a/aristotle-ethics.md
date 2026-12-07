@@ -1,4 +1,5 @@
 # Aristotle’s Ethics
+
 **First published Tue May 1, 2001; substantive revision Tue Aug 11, 2026**
 
 *Kraut, Richard*
@@ -227,38 +228,38 @@ The study of the human good has therefore led to two conclusions: The best life 
 
 ## Glossary
 
-- appearances: *phainomena*
-- beautiful: *kalon*
-- clear: *saphes*
-- complete (verb, also: to perfect): *telein*
-- condition: *hexis*
-- continence (literally: mastery): *enkrateia*
-- continent: *enkratês*
-- disposition: *hexis*
-- emotion: *pathos*
-- evil: *kakos*, *phaulos*
-- excellence: *aretê*
-- feeling: *pathos*
-- fine: *kalon*
-- flourishing: *eudaimonia*
-- friendship: *philia*; *philein* (the verb cognate to the noun “*philia*”, can sometimes be translated “like” or even “love”)
-- function: *ergon*
-- good will: *eunoia*
-- happiness: *eudaimonia*
-- happy: *eudaimon*
-- impetuosity: *propeteia*
-- incontinence (literally: lack of mastery): *akrasia*
-- incontinent: *akratês*
-- intuitive understanding: *nous*
-- live well: *eu zên*
-- practical wisdom: *phronêsis*
-- science: *epistêmê*
-- standard: *horos*
-- state: *hexis*
-- task: *ergon*
-- virtue: *aretê*
-- weakness: *astheneia*
-- work: *ergon*
+* appearances: *phainomena*
+* beautiful: *kalon*
+* clear: *saphes*
+* complete (verb, also: to perfect): *telein*
+* condition: *hexis*
+* continence (literally: mastery): *enkrateia*
+* continent: *enkratês*
+* disposition: *hexis*
+* emotion: *pathos*
+* evil: *kakos*, *phaulos*
+* excellence: *aretê*
+* feeling: *pathos*
+* fine: *kalon*
+* flourishing: *eudaimonia*
+* friendship: *philia*; *philein* (the verb cognate to the noun “*philia*”, can sometimes be translated “like” or even “love”)
+* function: *ergon*
+* good will: *eunoia*
+* happiness: *eudaimonia*
+* happy: *eudaimon*
+* impetuosity: *propeteia*
+* incontinence (literally: lack of mastery): *akrasia*
+* incontinent: *akratês*
+* intuitive understanding: *nous*
+* live well: *eu zên*
+* practical wisdom: *phronêsis*
+* science: *epistêmê*
+* standard: *horos*
+* state: *hexis*
+* task: *ergon*
+* virtue: *aretê*
+* weakness: *astheneia*
+* work: *ergon*
 
 ## Further Reading
 
@@ -322,37 +323,33 @@ Lockwood 2005.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Links to relevant works by Aristotle at Perseus:
-- [Athenian Constitution](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0045), ed. Kenyon. (Greek)
-- [Athenian Constitution](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0046), ed. H. Rackham. (English)
-- [Economics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0047), (Greek)
-- [Economics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0048), (English)
-- [Eudemian Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0049), (Greek)
-- [Eudemian Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0050), (English)
-- [Metaphysics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0051), (Greek)
-- [Metaphysics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0052), (English)
-- [Nicomachean Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0053), ed. J. Bywater. (Greek)
-- [Nicomachean Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0054), ed. H. Rackham. (English)
-- [Poetics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0056), (English)
-- [Politics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0057), (Greek)
-- [Politics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0058), (English)
-- [Rhetoric](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0059), ed. W. D. Ross. (Greek)
-- [Rhetoric](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0060), ed. J. H. Freese. (English)
-- [Virtues and Vices](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0061), ed. I. Bekker. (Greek)
-- [Virtues and Vices](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0062), ed. H. Rackham. (English)
-- [Nikomachische Ethik](http://gutenberg.spiegel.de/aristote/nikomach/nikomach.htm), in German, translated by Eugen Rolfes, Leipzig: F. Meiner, 1911, at the Projekt Gutenberg-DE
+* Links to relevant works by Aristotle at Perseus:
+* [Athenian Constitution](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0045), ed. Kenyon. (Greek)
+* [Athenian Constitution](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0046), ed. H. Rackham. (English)
+* [Economics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0047), (Greek)
+* [Economics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0048), (English)
+* [Eudemian Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0049), (Greek)
+* [Eudemian Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0050), (English)
+* [Metaphysics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0051), (Greek)
+* [Metaphysics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0052), (English)
+* [Nicomachean Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0053), ed. J. Bywater. (Greek)
+* [Nicomachean Ethics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0054), ed. H. Rackham. (English)
+* [Poetics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0056), (English)
+* [Politics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0057), (Greek)
+* [Politics](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0058), (English)
+* [Rhetoric](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0059), ed. W. D. Ross. (Greek)
+* [Rhetoric](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0060), ed. J. H. Freese. (English)
+* [Virtues and Vices](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0061), ed. I. Bekker. (Greek)
+* [Virtues and Vices](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0062), ed. H. Rackham. (English)
+* [Nikomachische Ethik](http://gutenberg.spiegel.de/aristote/nikomach/nikomach.htm), in German, translated by Eugen Rolfes, Leipzig: F. Meiner, 1911, at the Projekt Gutenberg-DE
 
 ## Related Entries
 
-Aristotle | character, moral | egoism | ethics: virtue | friendship | Plato | pleasure | wisdom
+[Aristotle](../a/aristotle.md) | [character, moral](../m/moral-character.md) | [egoism](../e/egoism.md) | [ethics: virtue](../e/ethics-virtue.md) | [friendship](../f/friendship.md) | [Plato](../p/plato.md) | [pleasure](../p/pleasure.md) | wisdom
 
 [^nicomachean-nd]: *Nicomachean Ethics*
 

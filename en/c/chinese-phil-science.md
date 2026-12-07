@@ -1,4 +1,5 @@
 # Science and Chinese Philosophy
+
 **First published Tue Apr 28, 2015; substantive revision Wed Oct 7, 2020**
 
 *Raphals, Lisa*
@@ -157,22 +158,18 @@ In conclusion, this brief account addresses important issues in the complex rela
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-phil-science). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/chinese-phil-science/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=chinese-phil-science&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/chinese-phil-science/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-phil-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chinese-phil-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chinese-phil-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/chinese-phil-science/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Daoism and Daoist Studies](http://www.daoiststudies.org/), James Miller, Duke University.
-- [Golden Elixir](http://www.goldenelixir.com/) (Chinese alchemy), Fabrizio Predagio, University of Erlangen-Nuremberg.
-- [Guides to Research: Chinese Science and Medicine](http://ccat.sas.upenn.edu/~nsivin/refe.html), Nathan Sivin, History and Sociology of Science, University of Pennsylvania.
-- [Needham Research Institute](http://www.nri.org.uk/), a centre for the study of the history of East Asian science, technology and medicine.
+* [Daoism and Daoist Studies](http://www.daoiststudies.org/), James Miller, Duke University.
+* [Golden Elixir](http://www.goldenelixir.com/) (Chinese alchemy), Fabrizio Predagio, University of Erlangen-Nuremberg.
+* [Guides to Research: Chinese Science and Medicine](http://ccat.sas.upenn.edu/~nsivin/refe.html), Nathan Sivin, History and Sociology of Science, University of Pennsylvania.
+* [Needham Research Institute](http://www.nri.org.uk/), a centre for the study of the history of East Asian science, technology and medicine.
 
 ## Related Entries
 
-chinese-han-confucianism | Chinese Philosophy: Chinese medicine | Confucianism | Daoism
+chinese-han-confucianism | [Chinese Philosophy: Chinese medicine](../c/chinese-phil-medicine.md) | Confucianism | [Daoism](../d/daoism.md)
 
 [^bodde-1991]: Bodde, D., 1991, *Chinese Thought, Science, and Society: The Intellectual and Social Background of Science and Technology in Pre-Modern China*, Honolulu: University of Hawai‘i Press.
 
@@ -274,7 +271,7 @@ chinese-han-confucianism | Chinese Philosophy: Chinese medicine | Confucianism |
 
 [^raphals-2013]: –––, 2013, *Divination and Prediction in Early China and Ancient Greece*, Cambridge: Cambridge University Press.
 
-[^raphals-2015]: –––, 2015, “Chinese Philosophy and Chinese Medicine,” *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/chinese-phil-medicine/](https://plato.stanford.edu/archives/sum2015/entries/chinese-phil-medicine/)>.
+[^raphals-2015]: –––, 2015, “Chinese Philosophy and Chinese Medicine,” *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/chinese-phil-medicine/](../c/chinese-phil-medicine.md)>.
 
 [^rickett-1985]: Rickett, W. A., 1985, *Guanzi: Political, Economic and Philosophical Essays from Early China*, Volume 1, Princeton: Princeton University Press.
 

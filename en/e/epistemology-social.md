@@ -1,4 +1,5 @@
 # Social Epistemology
+
 **First published Mon Feb 26, 2001; substantive revision Fri Mar 22, 2024**
 
 *O’Connor, Cailin, Goldberg, Sanford, Goldman, Alvin*
@@ -123,12 +124,7 @@ A sticky problem that emerges is the “doctrinal paradox,” originally formula
 
 Legal doctrine entails that obligation and action are jointly necessary and sufficient for liability. That is, conclusion (3) is true if and only if the two preceding premises are each true. Suppose, however, as shown in the table below, that the three judges form the indicated beliefs, vote accordingly, and the judgment-aggregation function delivers a conclusion guided by majority rule.
 
-|   | Obligation? | Action? | Liable? |
-| --- | --- | --- | --- |
-| Judge 1 | True | True | True |
-| Judge 2 | True | False | False |
-| Judge 3 | False | True | False |
-| Group | True | True | False |
+<table> <tbody> <tr> <td> </td> <td>Obligation?</td> <td>Action?</td> <td>Liable?</td> </tr> <tr> <td>Judge 1</td> <td>True</td> <td>True</td> <td>True</td> </tr> <tr> <td>Judge 2</td> <td>True</td> <td>False</td> <td>False</td> </tr> <tr> <td>Judge 3</td> <td>False</td> <td>True</td> <td>False</td> </tr> <tr> <td>Group</td> <td>True</td> <td>True</td> <td>False</td> </tr> </tbody> </table>
 
 In this example, each of the three judges has a logically self-consistent set of beliefs. Moreover, a majority aggregation function seems eminently reasonable. Nonetheless, the upshot is that the court’s judgments are jointly inconsistent.
 
@@ -268,24 +264,20 @@ To be sure, there are many other types of dysfunction that are discussed by soci
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-social). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-social/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-social&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemology-social/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-social" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-social/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-social&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-social/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Mohseni, Aydin and Cole Randall Williams, 2019, “[Truth and Conformity on Networks](http://philsci-archive.pitt.edu/id/eprint/16350)”, unpublished manuscript at philsci-archive.pitt.edu.
-- Weatherall, James Owen and Cailin O’Connor, 2018, “[Do as I Say, Not as I Do, or, Conformity in Scientific Networks](http://arxiv.org/abs/1803.09905)”, unpublished manuscript at arXiv.org.
-- Zollman, Kevin J.S., 2022, “[The Scientific Ponzi Scheme](https://philpapers.org/rec/ZOLTSP-2)”, unpublished maniscript at PhilPapers.org.
-- [Episteme](https://www.cambridge.org/core/journals/episteme/latest-issue), Journal of Individual and Social Epistemology.
-- [Social Epistemology](http://www.tandfonline.com/toc/tsep20/current#), A Journal of Knowledge, Culture and Policy.
-- [Social Epistemology Review and Reply Collective](https://social-epistemology.com/), an online blog devoted to work in social epistemology.
+* Mohseni, Aydin and Cole Randall Williams, 2019, “[Truth and Conformity on Networks](http://philsci-archive.pitt.edu/id/eprint/16350)”, unpublished manuscript at philsci-archive.pitt.edu.
+* Weatherall, James Owen and Cailin O’Connor, 2018, “[Do as I Say, Not as I Do, or, Conformity in Scientific Networks](http://arxiv.org/abs/1803.09905)”, unpublished manuscript at arXiv.org.
+* Zollman, Kevin J.S., 2022, “[The Scientific Ponzi Scheme](https://philpapers.org/rec/ZOLTSP-2)”, unpublished maniscript at PhilPapers.org.
+* [Episteme](https://www.cambridge.org/core/journals/episteme/latest-issue), Journal of Individual and Social Epistemology.
+* [Social Epistemology](http://www.tandfonline.com/toc/tsep20/current#), A Journal of Knowledge, Culture and Policy.
+* [Social Epistemology Review and Reply Collective](https://social-epistemology.com/), an online blog devoted to work in social epistemology.
 
 ## Related Entries
 
-agency: shared | belief merging and judgment aggregation | democracy | epistemology | evidence | feminist philosophy, interventions: epistemology and philosophy of science | freedom: of speech | knowledge: analysis of | moral epistemology: a priorism in | relativism | reliabilist epistemology | transmission of justification and warrant
+[agency: shared](../s/shared-agency.md) | [belief merging and judgment aggregation](../b/belief-merging.md) | [democracy](../d/democracy.md) | [epistemology](../e/epistemology.md) | [evidence](../e/evidence.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [freedom: of speech](../f/freedom-speech.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [moral epistemology: a priorism in](../m/moral-epistemology-a-priori.md) | [relativism](../r/relativism.md) | [reliabilist epistemology](../r/reliabilism.md) | [transmission of justification and warrant](../t/transmission-justification-warrant.md)
 
 [^abramson-2014]: Abramson, Kate, 2014, “Turning up the Lights on Gaslighting,” *Philosophical Perspectives*, 28(1): 1–30.
 

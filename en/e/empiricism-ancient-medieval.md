@@ -1,4 +1,5 @@
 # Ancient and Medieval Empiricism
+
 **First published Wed Sep 27, 2017; substantive revision Tue Jun 20, 2023**
 
 *Dawes, Gregory W.*
@@ -271,11 +272,7 @@ This article began with the observation that we should not approach ancient thin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empiricism-ancient-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/empiricism-ancient-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=empiricism-ancient-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/empiricism-ancient-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empiricism-ancient-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/empiricism-ancient-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=empiricism-ancient-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/empiricism-ancient-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -283,7 +280,7 @@ This article began with the observation that we should not approach ancient thin
 
 ## Related Entries
 
-Bacon, Roger | divine: illumination | Grosseteste, Robert | rationalism vs. empiricism
+[Bacon, Roger](../r/roger-bacon.md) | [divine: illumination](../i/illumination.md) | [Grosseteste, Robert](../g/grosseteste.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md)
 
 [^albert-1890]: Albert the Great, [*A-DM*] *Liber mineralium*, in *Opera Omnia*, vol. 5, ed. Augustus Borgnet, Paris: Ludovicus Vivès, 1890, pp. 1–103; trans. Dorothy Wyckoff, *Book of Minerals*, Oxford: Clarendon Press, 1967.
 
@@ -499,7 +496,7 @@ Bacon, Roger | divine: illumination | Grosseteste, Robert | rationalism vs. empi
 
 [^grant-2020]: Grant, Edward, 2020, *The Nature of Natural Philosophy in the Late Middle Ages*, Studies in Philosophy and the History of Philosophy 52, Washington, DC: Catholic University of America Press, pp. 225–52.
 
-[^hackett-2015]: Hackett, Jeremiah, 2015, “Roger Bacon”, in *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/roger-bacon/](https://plato.stanford.edu/archives/spr2015/entries/roger-bacon/)>
+[^hackett-2015]: Hackett, Jeremiah, 2015, “Roger Bacon”, in *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/roger-bacon/](../r/roger-bacon.md)>
 
 [^haldane-2018]: Haldane, John, 2018, “Foreword”, in William M. R. Simpson, Robert C. Koons and Nicholas J. Teh (eds.), *Neo-Aristotelian Perspectives on Contemporary Science*, New York: Routledge, pp. 11–16.
 
@@ -519,7 +516,7 @@ Bacon, Roger | divine: illumination | Grosseteste, Robert | rationalism vs. empi
 
 [^henry-2009]: Henry, John, 2009, “Voluntarist Theology at the Origins of Modern Science: A Response to Peter Harrison”, *History of Science*, 47(1): 79–113.
 
-[^huffman-2021]: Huffman, Carl, 2021, “Alcmaeon”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/alcmaeon/](https://plato.stanford.edu/archives/sum2021/entries/alcmaeon/)>
+[^huffman-2021]: Huffman, Carl, 2021, “Alcmaeon”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/alcmaeon/](../a/alcmaeon.md)>
 
 [^hussey-1999]: Hussey, Edward, 1999, “The Beginnings of Epistemology: From Plato to Philolaus”, in Stephen Everson (ed.), *Epistemology*, Companions to Ancient Thought 1, Cambridge: Cambridge University Press, pp. 11–38.
 
@@ -545,7 +542,7 @@ Bacon, Roger | divine: illumination | Grosseteste, Robert | rationalism vs. empi
 
 [^leff-1975]: Leff, Gordon, 1975, *William of Ockham: The Metamorphosis of Scholatic Discourse*, Manchester: Manchester University Press; Totowa, NJ: Rowman and Littlefield.
 
-[^lewis-2013]: Lewis, Neil, 2013, “Robert Grosseteste”, *The Stanford Encyclopedia of Philosophy*, (Summer 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2013/entries/grosseteste/](https://plato.stanford.edu/archives/sum2013/entries/grosseteste/)>
+[^lewis-2013]: Lewis, Neil, 2013, “Robert Grosseteste”, *The Stanford Encyclopedia of Philosophy*, (Summer 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2013/entries/grosseteste/](../g/grosseteste.md)>
 
 [^lloyd-1979]: Lloyd, G. E. R., 1979, *Magic, Reason and Experience: Studies in the Origin and Development of Greek Science*, Cambridge: Cambridge University Press.
 
@@ -561,7 +558,7 @@ Bacon, Roger | divine: illumination | Grosseteste, Robert | rationalism vs. empi
 
 [^mansfeld-2020]: Mansfeld, Jaap & David T. Runia, 2020, *Aëtiana V 1–4: An Edition of the Reconstructed Text of the Placita with a Commentary and a Collection of Related Texts*, Philosophia Antiqua 153: 1–4, Leiden: Brill.
 
-[^markie-2015]: Markie, Peter, 2015, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/rationalism-empiricism/](https://plato.stanford.edu/archives/spr2015/entries/rationalism-empiricism/)>
+[^markie-2015]: Markie, Peter, 2015, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/rationalism-empiricism/](../r/rationalism-empiricism.md)>
 
 [^marrone-1985]: Marrone, Steven P., 1985, *Truth and Scientific Knowledge in the Thought of Henry of Ghent*, Speculum Anniversary Monographs 11, Cambridge, MA: Medieval Academy of America.
 
@@ -591,7 +588,7 @@ Bacon, Roger | divine: illumination | Grosseteste, Robert | rationalism vs. empi
 
 [^pasnau-2013]: –––, 2013, “Epistemology Idealized”, *Mind*, 122(488): 987–1021.
 
-[^pasnau-2015]: –––, 2015, “Divine Illumination”, *The Stanford Encyclopedia of Philosophy*, (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/illumination/](https://plato.stanford.edu/archives/spr2015/entries/illumination/)>
+[^pasnau-2015]: –––, 2015, “Divine Illumination”, *The Stanford Encyclopedia of Philosophy*, (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/illumination/](../i/illumination.md)>
 
 [^polansky-2007]: Polansky, Ronald, 2007, *Aristotle’s De Anima*, Cambridge: Cambridge University Press.
 

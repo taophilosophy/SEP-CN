@@ -1,4 +1,5 @@
 # Cosmology: Methodological Debates in the 1930s and 1940s
+
 **First published Sat May 18, 2002; substantive revision Thu Sep 7, 2023**
 
 *Gale, George*
@@ -277,30 +278,26 @@ And Bondi, true to his philosophy, gave it up.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cosmology-30s). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cosmology-30s/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cosmology-30s&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cosmology-30s/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cosmology-30s" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cosmology-30s/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cosmology-30s&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cosmology-30s/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 Preprints of the following are archived online.
 
-- Moncy, V. J., 2016, [Realistic coasting cosmology from the Milne model](https://arxiv.org/abs/1610.09885).
-- Russo, J. G., 2003, [Cosmological string models from Milne spaces and SL(2,Z) orbifold](https://arxiv.org/abs/hep-th/0305032).
-- Waldron, A., 2004, [Milne and Torus Universes Meet](https://arxiv.org/abs/hep-th/0408088v1).
+* Moncy, V. J., 2016, [Realistic coasting cosmology from the Milne model](https://arxiv.org/abs/1610.09885).
+* Russo, J. G., 2003, [Cosmological string models from Milne spaces and SL(2,Z) orbifold](https://arxiv.org/abs/hep-th/0305032).
+* Waldron, A., 2004, [Milne and Torus Universes Meet](https://arxiv.org/abs/hep-th/0408088v1).
 
 At this time there are few if any internet sites devoted to the history and philosophy of modern cosmology. What is typically available is information relating to cosmology within the history of astronomy, or presentations about contemporary cosmology. The URLs given below are the best sources for history of cosmology; there are no known sites relating to the philosophy of modern cosmology.
 
-- [The Shapley-Curtis Debate in 1920](http://antwrp.gsfc.nasa.gov/diamond_jubilee/debate_1920.html) (maintained by Robert J. Nemiroff, Michigan Technological University and NASA/Goddard)
-- [History of Astronomy](http://www.astro.uni-bonn.de/~pbrosche/astoria.html) (maintained by Prof. Dr. Wolfgang Dick, Astronomische Institute, Universität Bonn)
-- [Cosmology Books and Links](http://web.archive.org/web/20151220071310/http://phys-astro.sonoma.edu/people/faculty/tenn/CosmologyBooksAndLinks.html) (compiled by Joseph S. Tenn, Physics and Astronomy, Sonoma State University)
-- [Cosmology Since 1900](http://web.archive.org/web/20150822104102/http://phys-astro.sonoma.edu/people/faculty/tenn/CosmologySince1900.html) (by Joseph S. Tenn, Physics and Astronomy, Sonoma State University)
+* [The Shapley-Curtis Debate in 1920](http://antwrp.gsfc.nasa.gov/diamond_jubilee/debate_1920.html) (maintained by Robert J. Nemiroff, Michigan Technological University and NASA/Goddard)
+* [History of Astronomy](http://www.astro.uni-bonn.de/~pbrosche/astoria.html) (maintained by Prof. Dr. Wolfgang Dick, Astronomische Institute, Universität Bonn)
+* [Cosmology Books and Links](http://web.archive.org/web/20151220071310/http://phys-astro.sonoma.edu/people/faculty/tenn/CosmologyBooksAndLinks.html) (compiled by Joseph S. Tenn, Physics and Astronomy, Sonoma State University)
+* [Cosmology Since 1900](http://web.archive.org/web/20150822104102/http://phys-astro.sonoma.edu/people/faculty/tenn/CosmologySince1900.html) (by Joseph S. Tenn, Physics and Astronomy, Sonoma State University)
 
 ## Related Entries
 
-epistemology | general relativity: early philosophical interpretations of | induction: problem of | metaphysics | Popper, Karl | rationalism vs. empiricism | scientific method | space and time: inertial frames
+[epistemology](../e/epistemology.md) | [general relativity: early philosophical interpretations of](../g/genrel-early.md) | [induction: problem of](../i/induction-problem.md) | [metaphysics](../m/metaphysics.md) | [Popper, Karl](../p/popper.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [scientific method](../s/scientific-method.md) | [space and time: inertial frames](../s/spacetime-iframes.md)
 
 ### Acknowledgments
 

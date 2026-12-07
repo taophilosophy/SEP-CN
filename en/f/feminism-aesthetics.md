@@ -1,4 +1,5 @@
 # Feminist Aesthetics
+
 **First published Fri May 7, 2004; substantive revision Fri Sep 12, 2025**
 
 *Korsmeyer, Carolyn, Weiser, Peg Brand*
@@ -159,22 +160,18 @@ The topics included under the designation “feminist aesthetics” extend throu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [American Society for Aesthetics](https://www.aesthetics-online.org/page/feminist)
-- [n.paradoxa](https://www.ktpress.co.uk/)
-- [The Feminist Institute](http://www.thefeministinstitute.org/)
-- [Aesthetics for Birds](https://aestheticsforbirds.com/2020/06/23/the-feminist-revolution-continues/)
+* [American Society for Aesthetics](https://www.aesthetics-online.org/page/feminist)
+* [n.paradoxa](https://www.ktpress.co.uk/)
+* [The Feminist Institute](http://www.thefeministinstitute.org/)
+* [Aesthetics for Birds](https://aestheticsforbirds.com/2020/06/23/the-feminist-revolution-continues/)
 
 ## Related Entries
 
-Aristotle, General Topics: aesthetics | feminist philosophy, interventions: history of philosophy | feminist philosophy, topics: perspectives on the self
+[Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md)
 
 [^al-saji-2019]: Al-Saji, Alia, 2019. “Glued to the Image: A Critical Phenomenology of Racialization through Works of Art,” *Journal of Aesthetics and Art Criticism*, 77(4): 475–88.
 

@@ -1,4 +1,5 @@
 # Theodor W. Adorno
+
 **First published Mon May 5, 2003; substantive revision Mon Nov 4, 2024**
 
 *Pickford, Henry, Zuidervaart, Lambert*
@@ -189,23 +190,19 @@ References to the works by Adorno are listed in the following subsections:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=adorno). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/adorno/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=adorno&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/adorno/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=adorno" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/adorno/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=adorno&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/adorno/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Archives Center/University Library J.C. Senckenberg](https://www.ub.uni-frankfurt.de/archive/a-z.html) at the Johann Wolfgang Goethe University in Frankfurt. This university archive contains the literary bequests of Horkheimer, Pollock, and other of Adorno’s colleagues in the Frankfurt School.
-- [Association for Adorno Studies](https://www.adornostudies.org/)
-- [Theodor W. Adorno Archive/Institute of Social Research](https://www.ifs.uni-frankfurt.de/adorno-archive.html), at the Johann Wolfgang Goethe University in Frankfurt.
-- [Theodor W. Adorno Archive in the Walter Benjamin Archive](https://archiv.adk.de/bigobjekt/19345), at the Akademie der Künste in Berlin.
-- [The Adorno and Identity Seminars: Documents and Video Archive](https://adorno-identity.net/documents/), seminars supported by Princeton University, Arizona State University, and the University of California, Berkeley.
+* [Archives Center/University Library J.C. Senckenberg](https://www.ub.uni-frankfurt.de/archive/a-z.html) at the Johann Wolfgang Goethe University in Frankfurt. This university archive contains the literary bequests of Horkheimer, Pollock, and other of Adorno’s colleagues in the Frankfurt School.
+* [Association for Adorno Studies](https://www.adornostudies.org/)
+* [Theodor W. Adorno Archive/Institute of Social Research](https://www.ifs.uni-frankfurt.de/adorno-archive.html), at the Johann Wolfgang Goethe University in Frankfurt.
+* [Theodor W. Adorno Archive in the Walter Benjamin Archive](https://archiv.adk.de/bigobjekt/19345), at the Akademie der Künste in Berlin.
+* [The Adorno and Identity Seminars: Documents and Video Archive](https://adorno-identity.net/documents/), seminars supported by Princeton University, Arizona State University, and the University of California, Berkeley.
 
 ## Related Entries
 
-Benjamin, Walter | contradiction | critical theory | domination | Enlightenment | Habermas, Jürgen | Hegel, Georg Wilhelm Friedrich | Hegel, Georg Wilhelm Friedrich: dialectics | Heidegger, Martin | Horkheimer, Max | Husserl, Edmund | identity | Kant, Immanuel | Lukács, Georg [György] | Marx, Karl | Popper, Karl | postmodernism | rationality | truth | Weber, Max
+[Benjamin, Walter](../b/benjamin.md) | [contradiction](../c/contradiction.md) | [critical theory](../c/critical-theory.md) | [domination](../d/domination.md) | [Enlightenment](../e/enlightenment.md) | [Habermas, Jürgen](../h/habermas.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [Heidegger, Martin](../h/heidegger.md) | [Horkheimer, Max](../h/horkheimer.md) | [Husserl, Edmund](../h/husserl.md) | [identity](../i/identity.md) | [Kant, Immanuel](../k/kant.md) | [Lukács, Georg \[György\]](../l/lukacs.md) | [Marx, Karl](../m/marx.md) | [Popper, Karl](../p/popper.md) | [postmodernism](../p/postmodernism.md) | rationality | [truth](../t/truth.md) | [Weber, Max](../w/weber.md)
 
 ### Acknowledgments
 

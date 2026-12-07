@@ -2,7 +2,7 @@
 
 > （《carnap》词条补充材料，源：plato.stanford.edu/entries/carnap/tolerance-metaphysics.html）
 
-#### Supplement to Rudolf Carnap
+## Supplement to Rudolf Carnap
 
 ## H. Tolerance, Metaphysics, and Meta-Ontology
 
@@ -10,9 +10,9 @@ The principle of tolerance was central to Carnap’s philosophy, as was the plur
 
 It is fair to say that the principle of tolerance taken by itself (independently of, e.g., analyticity) was hardly discussed, or even noticed, before its present, belated reception in the Carnap literature. It is a new idea on the philosophical scene even today, whose consequences are still being digested. It has certainly lost none of its explosive revolutionary force as a radical program for philosophy (Creath 2009), which is what has most divided commentators. Like most revolutionary ideas, it has encountered steadfast and vocal resistance. Most commentators have been concerned to limit the scope of the principle of tolerance, to dilute it or trivialize it, while the appreciative minority has mostly remained defensive. Much of the literature, therefore, is devoted to clarification and the correction of misunderstandings rather than positive explorations of the principle of tolerance and its consequences (with a few exceptions: Carus 2007a; Kitcher 2008; Creath 2009; Yap 2010; Kutz, Mossakowski, and Lücke 2010; and Justus 2012). In section 1, we discuss the context of Carnap’s original introduction of the principle in *Logical Syntax*, and then review some of its consequences for his views concerning metaphysics and ontology in sections 2 and 3. Throughout these sections it should be kept in mind that languages are *calculi* for Carnap (§2 of *Logical Syntax*), including both rules of formation and rules of inference (see the supplement on [*Logical Syntax of Language*](carnap.syntax.md)). So languages in Carnap’s sense are not restricted to specifications of well-formed terms and formulas.
 
-- 1. Tolerance in the *Logical Syntax*
-- 2. Tolerance and Metaphysics
-- 3. Ontology and Meta-Ontology
+* 1\. Tolerance in the *Logical Syntax*
+* 2\. Tolerance and Metaphysics
+* 3\. Ontology and Meta-Ontology
 
 ### 1. Tolerance in the *Logical Syntax*
 

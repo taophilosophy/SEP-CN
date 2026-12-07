@@ -1,4 +1,5 @@
 # Auguste Comte
+
 **First published Wed Oct 1, 2008; substantive revision Tue Jan 13, 2026**
 
 *Bourdeau, Michel*
@@ -193,11 +194,7 @@ While reading Comte, it is useful to have continual reference to Mill, especiall
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=comte). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/comte/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=comte&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/comte/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=comte" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/comte/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=comte&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/comte/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -205,26 +202,26 @@ While reading Comte, it is useful to have continual reference to Mill, especiall
 
 Most of Comte’s works are now accessible on the web. In English, for instance:
 
-- [The Positive Philosophy of Auguste Comte, Volume I](http://books.google.com/books?id=0OXWAAAAMAAJ&dq=auguste%20comte&pg=PP1#v=onepage&q&f=false), translated by Martineau.
-- [A General View of Positivism](http://books.google.com/books?id=SgaHpaeZAewC&printsec=frontcover&dq=auguste+comte&hl=en&ei=v0hgTPPSAZXl4gbs-LHWBw&sa=X&oi=book_result&ct=result&resnum=2&ved=0CC8Q6AEwAQ#v=onepage&q&f=false), translated by J.H. Bridges.
-- [The Philosophy of Mathematics](http://books.google.com/books?id=6agAAAAAMAAJ&dq=auguste%20comte&pg=PR3#v=onepage&q&f=false), from the *Cours de Philosophie Positive*, translated by Gillespie.
-- [The Catechism of Positive Religion](http://books.google.com/books?id=FaMNAAAAYAAJ&dq=auguste%20comte&pg=PR1#v=onepage&q&f=false), translated by Congreve.
+* [The Positive Philosophy of Auguste Comte, Volume I](http://books.google.com/books?id=0OXWAAAAMAAJ&dq=auguste%20comte&pg=PP1#v=onepage&q&f=false), translated by Martineau.
+* [A General View of Positivism](http://books.google.com/books?id=SgaHpaeZAewC&printsec=frontcover&dq=auguste+comte&hl=en&ei=v0hgTPPSAZXl4gbs-LHWBw&sa=X&oi=book_result&ct=result&resnum=2&ved=0CC8Q6AEwAQ#v=onepage&q&f=false), translated by J.H. Bridges.
+* [The Philosophy of Mathematics](http://books.google.com/books?id=6agAAAAAMAAJ&dq=auguste%20comte&pg=PR3#v=onepage&q&f=false), from the *Cours de Philosophie Positive*, translated by Gillespie.
+* [The Catechism of Positive Religion](http://books.google.com/books?id=FaMNAAAAYAAJ&dq=auguste%20comte&pg=PR1#v=onepage&q&f=false), translated by Congreve.
 
 Other texts can be found here:
 
-- [Google search for Auguste Comte](http://www.google.com/search?q=inauthor:%22Auguste+comte%22&hl=en&tbs=bks:1,bkv:f&ei=lFFgTJr2C5Cd4Qb1zeykBw&start=0&sa=N)
-- [Comte’s works at the Bibliothèque Nationale de France](https://gallica.bnf.fr/Search?dateMiseEnLigne=indexDateFrom&idArk=&date=daEx&enreg=&ope4=MUST&firstIndexationDateDebut=&ope5=MUST&ope3=MUST&ope2=MUST&cat1=auguste+comte&sel_provenance_Part=toutPartenaires&cat3=&cat2=&cat5=&cat4=&daFr=&reset=&adv=1&adva=1&t_typedoc=livre&urlReferer=%2Fadvancedsearch%3Flang%3DFR&submit2=Lancer+la+recherche&n=15&catsel5=f_metadata&catsel4=f_tdm&firstIndexationDateFin=&tri=&tri=&catsel2=f_title&catsel3=f_content&p=1&catsel1=f_creator&sel_provenance_Edist=toutSNE&lang=fr).
+* [Google search for Auguste Comte](http://www.google.com/search?q=inauthor:%22Auguste+comte%22&hl=en&tbs=bks:1,bkv:f&ei=lFFgTJr2C5Cd4Qb1zeykBw&start=0&sa=N)
+* [Comte’s works at the Bibliothèque Nationale de France](https://gallica.bnf.fr/Search?dateMiseEnLigne=indexDateFrom&idArk=&date=daEx&enreg=&ope4=MUST&firstIndexationDateDebut=&ope5=MUST&ope3=MUST&ope2=MUST&cat1=auguste+comte&sel_provenance_Part=toutPartenaires&cat3=&cat2=&cat5=&cat4=&daFr=&reset=&adv=1&adva=1&t_typedoc=livre&urlReferer=%2Fadvancedsearch%3Flang%3DFR&submit2=Lancer+la+recherche&n=15&catsel5=f_metadata&catsel4=f_tdm&firstIndexationDateFin=&tri=&tri=&catsel2=f_title&catsel3=f_content&p=1&catsel1=f_creator&sel_provenance_Edist=toutSNE&lang=fr).
 
 ### Other Online Resources
 
-- [Positivist e-texts](http://confucius.chez.com/essai/etexts.xml), a very useful inventory, which gives easy access to 1087 e-texts by Comte and positivists, in nine languages .
-- [Association Internationale Maison d’Auguste Comte](http://www.augustecomte.org/), rich documentation on Comte and the positivists.
-- [Association Positiviste Internationale](http://confucius.chez.com/clotilde/index.xml), not regularly maintained, but presents some useful information.
-- [Les Classiques des Sciences Sociales](https://classiques.uqam.ca/), has many texts by Comte, in French.
+* [Positivist e-texts](http://confucius.chez.com/essai/etexts.xml), a very useful inventory, which gives easy access to 1087 e-texts by Comte and positivists, in nine languages .
+* [Association Internationale Maison d’Auguste Comte](http://www.augustecomte.org/), rich documentation on Comte and the positivists.
+* [Association Positiviste Internationale](http://confucius.chez.com/clotilde/index.xml), not regularly maintained, but presents some useful information.
+* [Les Classiques des Sciences Sociales](https://classiques.uqam.ca/), has many texts by Comte, in French.
 
 ## Related Entries
 
-altruism | authority | consensus | history and historiography, philosophy of | metaphysics | Mill, John Stuart | progress | religion: philosophy of | science: unity of | scientific knowledge: social dimensions of
+[altruism](../a/altruism.md) | [authority](../a/authority.md) | consensus | [history and historiography, philosophy of](../h/history.md) | [metaphysics](../m/metaphysics.md) | [Mill, John Stuart](../m/mill.md) | [progress](../p/progress.md) | [religion: philosophy of](../p/philosophy-religion.md) | [science: unity of](../s/scientific-unity.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md)
 
 ### Acknowledgments
 
@@ -250,7 +247,7 @@ Of course, there may have been some flattery going on.
 
 [^auguste-2012]: Auguste Comte, *Cours de philosophie positive, leçons 46–51*, Paris: Hermann, 2012; *Système de politique positive*, vol. I-2 and 2, Paris: Hermann, 2022.
 
-[^comte-1820]: 1820, “Sommaire appréciation de l’ensemble du passé moderne”, in *L’Organisateur*, 8^{ième} et 9^{ième} lettres; reprinted in 1851 (v. 4, appendix) and 1970; translated in 1974 and 1998.
+[^comte-1820]: 1820, “Sommaire appréciation de l’ensemble du passé moderne”, in *L’Organisateur*, 8<sup>ième</sup> et 9<sup>ième</sup> lettres; reprinted in 1851 (v. 4, appendix) and 1970; translated in 1974 and 1998.
 
 [^comte-1822]: 1822, “Plan des travaux scientifiques nécessaires pour réorganiser la société”, Bourdeau M. (ed.), Paris: Hermann, 2020; translated in 1974 and 1998.
 

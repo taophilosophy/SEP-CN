@@ -2,7 +2,7 @@
 
 > （《aristotle-psychology》词条补充材料，源：plato.stanford.edu/entries/aristotle-psychology/imagination.html）
 
-#### Supplement to Aristotle’s Psychology
+## Supplement to Aristotle’s Psychology
 
 ## F. Imagination
 

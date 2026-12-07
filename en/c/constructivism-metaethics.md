@@ -1,4 +1,5 @@
 # Constructivism in Metaethics
+
 **First published Tue Sep 27, 2011; substantive revision Thu Nov 6, 2025**
 
 *Bagnoli, Carla*
@@ -277,21 +278,17 @@ Over the past three decades, constructivism has established itself as a distinct
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructivism-metaethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/constructivism-metaethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=constructivism-metaethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/constructivism-metaethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructivism-metaethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/constructivism-metaethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=constructivism-metaethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/constructivism-metaethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Jezzi, Nathaniel, 2016, “[Constructivism in Metaethics](http://www.iep.utm.edu/con-ethi/)”, in The *Internet Encyclopedia of Philosophy*.
-- [Bibliography on Moral Constructivism (pdf)](http://www.ethikseite.de/bib/bkonstru.pdf) maintained by J. Schroth
-- [Bibliography “Ethical Constructivism, almost complete”](https://www.academia.edu/24370664/BIBLIOGRAPHY_ETHICAL_CONSTRUCTIVISM_Almost_complete) maintained by Carla Bagnoli
+* Jezzi, Nathaniel, 2016, “[Constructivism in Metaethics](http://www.iep.utm.edu/con-ethi/)”, in The *Internet Encyclopedia of Philosophy*.
+* [Bibliography on Moral Constructivism (pdf)](http://www.ethikseite.de/bib/bkonstru.pdf) maintained by J. Schroth
+* [Bibliography “Ethical Constructivism, almost complete”](https://www.academia.edu/24370664/BIBLIOGRAPHY_ETHICAL_CONSTRUCTIVISM_Almost_complete) maintained by Carla Bagnoli
 
 ## Related Entries
 
-anti-realism | cognitivism vs. non-cognitivism, moral | constructivism: in political philosophy | metaethics | moral anti-realism | moral realism | practical reason | Rawls, John | realism | reflective equilibrium
+anti-realism | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [constructivism: in political philosophy](../c/constructivism-political.md) | [metaethics](../m/metaethics.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral realism](../m/moral-realism.md) | [practical reason](../p/practical-reason.md) | [Rawls, John](../r/rawls.md) | [realism](../r/realism.md) | [reflective equilibrium](../r/reflective-equilibrium.md)
 
 ### Acknowledgments
 
@@ -541,7 +538,7 @@ The author would like to thank Caroline Arruda, Christine M. Korsgaard, Luca Fer
 
 [^johnson-2007]: Johnson, Robert N., 2007, “Value and Autonomy in Kant’s Ethics”, *Oxford Studies in Metaethics*, 2: 133–48.
 
-[^joyce-2015]: Joyce, Richard, 2015, “Moral Anti-Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/moral-anti-realism/](https://plato.stanford.edu/archives/sum2015/entries/moral-anti-realism/)>.
+[^joyce-2015]: Joyce, Richard, 2015, “Moral Anti-Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/moral-anti-realism/](../m/moral-anti-realism.md)>.
 
 [^kain-2006a]: Kain, Patrick, 2006a, “Constructivism, Intrinsic Normativity, and the Motivational Analysis Argument”, *Moralische Motivation. Kant und die Alternativen (Kant-Forschungen*, 16), Heiner Klemme, Manfred Kuehn, and Dieter Schönecker (eds.), Hamburg: Meiner Verlag, pp. 59–78.
 
@@ -661,9 +658,9 @@ The author would like to thank Caroline Arruda, Christine M. Korsgaard, Luca Fer
 
 [^meyers-2012]: Meyers, Chris, 2012, “Expressivism, Constructivism, and the Supervenience of Moral Properties”, *Philosophical Explorations*, 15(1): 17–31. doi:10.1080/13869795.2012.647358
 
-[^miller-2014]: Miller, Alexander, 2014, “Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/realism/](https://plato.stanford.edu/archives/win2014/entries/realism/)>.
+[^miller-2014]: Miller, Alexander, 2014, “Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/realism/](../r/realism.md)>.
 
-[^miller-2015]: –––, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](https://plato.stanford.edu/archives/spr2015/entries/moral-realism/)>.
+[^miller-2015]: –––, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](../m/moral-realism.md)>.
 
 [^miller-2018]: Miller, Christian, 2018, “What Should Theists Say about Constructivist Positions in Metaethics?”, in Kevin Jung (ed.), *Religious Ethics and Constructivism: A Metaethical Inquiry*. New York: Routledge, pp. 82–103.
 
@@ -825,7 +822,7 @@ The author would like to thank Caroline Arruda, Christine M. Korsgaard, Luca Fer
 
 [^sayre-mccord-1988]: Sayre-McCord, Geoffrey, 1988, *Essays on Moral Realism*, Ithaca, NY: Cornell University Press.
 
-[^sayre-mccord-2015]: –––, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](https://plato.stanford.edu/archives/spr2015/entries/moral-realism/)>.
+[^sayre-mccord-2015]: –––, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](../m/moral-realism.md)>.
 
 [^scanlon-1995]: Scanlon, T.M., 1995, “Fear of Relativism”, in *Virtues and Reasons: Philippa Foot and Moral Theory*, Rosalind Hursthouse, Gavin Lawrence, and Warren Quinn (eds.), Oxford: Clarendon Press, 219–246.
 

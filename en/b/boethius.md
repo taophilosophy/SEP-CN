@@ -1,4 +1,5 @@
 # Anicius Manlius Severinus Boethius
+
 **First published Fri May 6, 2005; substantive revision Wed Oct 14, 2026**
 
 *Marenbon, John*
@@ -163,20 +164,16 @@ The preceding paragraphs in this section might seem to indicate that there is no
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boethius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/boethius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=boethius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/boethius/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boethius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/boethius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=boethius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/boethius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Boethius](http://www.georgetown.edu/faculty/jod/boethius.html), maintained by James J. O’Donnell, Georgetown University (includes a line-by-line commentary on the *Consolation*).
-- Spade, P.V. (1996) ‘[Boethius against Universals: The Arguments in the *Second Commentary on Porphyry*](http://pvspade.com/Logic/docs/boethius.pdf)’ (in PDF). See also [Mediaeval Logic and Philosophy website](http://pvspade.com/Logic/), maintained by Paul Spade, Indiana University.
+* [Boethius](http://www.georgetown.edu/faculty/jod/boethius.html), maintained by James J. O’Donnell, Georgetown University (includes a line-by-line commentary on the *Consolation*).
+* Spade, P.V. (1996) ‘[Boethius against Universals: The Arguments in the *Second Commentary on Porphyry*](http://pvspade.com/Logic/docs/boethius.pdf)’ (in PDF). See also [Mediaeval Logic and Philosophy website](http://pvspade.com/Logic/), maintained by Paul Spade, Indiana University.
 
 ## Related Entries
 
-Alexander of Aphrodisias | Augustine of Hippo | free will | free will: divine foreknowledge and | medieval philosophy | medieval philosophy: literary forms of | modality: medieval theories of | syllogism: medieval theories of | universals: the medieval problem of
+[Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Augustine of Hippo](../a/augustine.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [medieval philosophy](../m/medieval-philosophy.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [modality: medieval theories of](../m/modality-medieval.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 [^de-1867]: *De institutione musica*, G. Friedlein (ed.), Leipzig: Teubner, 1867.
 

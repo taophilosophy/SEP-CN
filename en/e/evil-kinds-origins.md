@@ -1,4 +1,5 @@
 # Kinds and Origins of Evil
+
 **First published Fri Dec 10, 2021**
 
 *Chignell, Andrew*
@@ -9,7 +10,7 @@ Does evil always originate in the causal powers of nature? Is it sometimes based
 
 Finally, what is *radical evil*, and how does it differ from other kinds of evil?
 
-These are some of the key *metaphysical* questions that philosophers have raised concerning evil. The goal of this entry is to provide a taxonomy of the most prominent answers: the main theories of evil’s *kinds* and *origins* on offer in the western philosophical tradition. This is meant to supplement the discussion in the entry on the concept of evil, although Section 1 begins with some conceptual and semantic issues.
+These are some of the key *metaphysical* questions that philosophers have raised concerning evil. The goal of this entry is to provide a taxonomy of the most prominent answers: the main theories of evil’s *kinds* and *origins* on offer in the western philosophical tradition. This is meant to supplement the discussion in the entry on [the concept of evil](../c/concept-evil.md), although Section 1 begins with some conceptual and semantic issues.
 
 Section 2 introduces two key distinctions that are then further developed in Sections 3 and 4. The first distinction has to do with the *kinds* of evil: insofar as evil *is* anything at all, is it a deep *metaphysical* feature of things, or is it always (or at least sometimes) merely an *empirical* phenomenon? The second distinction has to do with the *origins* of evil: is evil ever (or always) based in entirely *natural* phenomena, or does it sometimes (or always) have a moral or supernatural origin?
 
@@ -29,7 +30,7 @@ This trend is found in other modern languages, but not in all. Ruppel (2019)[^ru
 
 This slow erasure of “evil” and its cognates from many European languages, which began in the seventeenth century, was due to the rejection of the *concept* of evil, especially by elites. Doctors, moral philosophers, natural scientists, and even theologians shied away from *evil*—preferring more tractable notions like *badness*, *harm*, and *misfortune*, or quasi-quantifiable concepts like *pain*, *suffering*, *trauma*, and *disutility*. Traditional views of ontologically substantive and supernatural evil—something able to possess a body or terrorize a soul—came to be seen as quaint, unscientific, embarrassing (Ruppel 2019)[^ruppel-2019].
 
-Philosophers of religion are a half-exception to the rule. They did and do continue to speak of evil, at least when discussing the “problem” thereof. (See the entry on the problem of evil.) If pressed, though, they typically admit that this is because the great framers of the problem—Augustine, Aquinas, Leibniz, Bayle—used the term (in Latin or French), and then proceed to gloss it generically as, in Michael Tooley’s words, “any undesirable states of affairs” (2002 [2019]). Philosophers of religion in the broadly Continental tradition are less likely to assimilate evil to more general or anodyne notions in this way, and more likely to discuss the nature of evil as opposed to the “problem” it raises for theism (e.g., Kearney 2001 and Matuštík 2008)[^kearney-2001][^matuštík-2008].
+Philosophers of religion are a half-exception to the rule. They did and do continue to speak of evil, at least when discussing the “problem” thereof. (See the entry on [the problem of evil](../e/evil.md).) If pressed, though, they typically admit that this is because the great framers of the problem—Augustine, Aquinas, Leibniz, Bayle—used the term (in Latin or French), and then proceed to gloss it generically as, in Michael Tooley’s words, “any undesirable states of affairs” (2002 [2019]). Philosophers of religion in the broadly Continental tradition are less likely to assimilate evil to more general or anodyne notions in this way, and more likely to discuss the nature of evil as opposed to the “problem” it raises for theism (e.g., Kearney 2001 and Matuštík 2008)[^kearney-2001][^matuštík-2008].
 
 Despite this widespread squeamishness about “evil” in both scientific culture and common parlance, there are moments when the pull of the ancient lexicon is irresistible—at the very least expressively, in the mode of both condemnation and lament. Premeditated mass shootings aren’t just bad or traumatic; rather, they are something else: here people still reach for “evil” or even “radical evil”. The years-long imprisonment and rape of children by their parents is a misfortune that produces negative utility, to be sure, but the transfixing horror of it seems only to be captured by the invocation of “evil”. The same is true of most instances of genocide, sex-trafficking, torture-slaying, terrorism, serial killing, and slavery: these are one and all bad, harmful, and traumatic activities, but they are also something else—something excessive, mesmerizing, and revolting all at once (see Stone 2009 for a psychologist’s account)[^stone-2009]. In the face of such acts, we—along with our spiritual leaders, newscasters, and politicians—are still willing to speak, preach, and tweet about “pure evil”.
 
@@ -65,11 +66,7 @@ Three further preliminary notes:
 2. Although some theorists think that *all* instances of evil (whether metaphysical or empirical) are grounded in just one of these ultimate origins, most will allow that different evils have different ultimate origins. For instance, someone might coherently think that the man’s cancer has a natural origin, that his cruelty has a moral origin, and yet that the ferociousness of the beating has a spooky or “dark force” origin. Section 4 considers some historical efforts to suggest that *all* evils are ultimately moral in origin.
 3. Although these conceptual distinctions are fairly clear, there is terminological variation in the historical and contemporary literature with respect to the term “natural evil”. Some philosophers and theologians use “natural evil” to refer not to an origin but to a kind—the kind that is here called “empirical evil”. When the distinctions are maintained, however, it should be clear that they are orthogonal: both metaphysical evil and empirical evil can have natural, moral, or spooky origins (see Figure 1).
 
-| Origins: | *Natural* | *Moral* | *Spooky non-agential* |
-| --- | --- | --- | --- |
-| Kinds: |   |   |   |
-| *Metaphysical* | The finitude, susceptibility to pain and disease, and other incapacities essential to the coachman and the horse and that are ultimately based in facts about natures | The finitude, susceptibility to pain and disease, and the inclination to cruelty that are essential to the man and the result of damage to his nature and/or that of his species, which damage is ultimately based in facts about immoral acts and intentions (e.g., Original Sin) | The finitude, and susceptibility to pain and disease in the coachman and the horse, and the corruption in the coachman’s nature and/or that of his species, and that are ultimately based in facts about a dark force or shadow-side principle in reality |
-| *Empirical* | The cancer of the coachman, whose ultimate explanation consists in causal facts about natural phenomena | The cruelty of the coachman and the suffering of the horse, whose ultimate explanation consists in facts about the man’s immoral acts and intentions. | The cancer, anger, cruelty, and suffering of the coachman and the horse whose ultimate explanation is based in facts about a dark force or shadow-side principle in reality. |
+<table> <tbody> <tr> <td class="right"><u>Origins:</u></td> <td class="wid25"><em>Natural</em></td> <td><em>Moral</em></td> <td><em>Spooky non-agential</em></td> </tr> <tr> <td><u>Kinds:</u></td> <td colspan="3">&nbsp;</td> </tr> <tr> <td><em>Metaphysical</em></td> <td>The finitude, susceptibility to pain and disease, and other incapacities essential to the coachman and the horse and that are ultimately based in facts about natures</td> <td>The finitude, susceptibility to pain and disease, and the inclination to cruelty that are essential to the man and the result of damage to his nature and/or that of his species, which damage is ultimately based in facts about immoral acts and intentions (e.g., Original Sin)</td> <td>The finitude, and susceptibility to pain and disease in the coachman and the horse, and the corruption in the coachman&rsquo;s nature and/or that of his species, and that are ultimately based in facts about a dark force or shadow-side principle in reality</td> </tr> <tr> <td><em>Empirical</em></td> <td>The cancer of the coachman, whose ultimate explanation consists in causal facts about natural phenomena</td> <td>The cruelty of the coachman and the suffering of the horse, whose ultimate explanation consists in facts about the man&rsquo;s immoral acts and intentions.</td> <td>The cancer, anger, cruelty, and suffering of the coachman and the horse whose ultimate explanation is based in facts about a dark force or shadow-side principle in reality.</td> </tr> </tbody> </table>
 
 *Figure 1.* The Table of Evils, applied to Nietzsche case
 
@@ -193,11 +190,7 @@ If these efforts to locate a moral basis for natural evil (whether empirical or 
 
 Here again is our Table of Evils, now with more examples that go beyond Nietzsche’s horse case:
 
-| Origins: | *Natural* | *Moral* | *Spooky non-agential* |
-| --- | --- | --- | --- |
-| Kinds: |   |   |   |
-| *Metaphysical* | The finitude and other limitations that are essential to an individual or species-nature and that are ultimately based in facts about natures. | The finitude, limitations, and corruption that are essential to an individual or species-nature and the result of damage to natures, which damage is ultimately based in facts about immoral acts and intentions (e.g., Original Sin) | The finitude, limitations, and corruption that are essential to an individual or species-nature and are ultimately based in facts about a dark force or shadow-side principle in reality. |
-| *Empirical* | Pain, suffering, and illness (including mental) whose ultimate explanation consists in causal facts (e.g., aging, accidents, genetic defects, disasters and other natural phenomena). | Pain, suffering, and illness (including mental) whose ultimate explanation consists in facts about immoral acts and intentions (e.g., interpersonal violence, social ills, self-harm) | Pain, suffering, and illness (including mental) whose ultimate explanation consists in facts about a dark force or shadow-side principle in reality. |
+<table> <tbody> <tr> <td class="right"><u>Origins:</u></td> <td class="wid25"><em>Natural</em></td> <td><em>Moral</em></td> <td><em>Spooky non-agential</em></td> </tr> <tr> <td><u>Kinds:</u></td> <td colspan="3">&nbsp;</td> </tr> <tr> <td><em>Metaphysical</em></td> <td>The finitude and other limitations that are essential to an individual or species-nature and that are ultimately based in facts about natures.</td> <td>The finitude, limitations, and corruption that are essential to an individual or species-nature and the result of damage to natures, which damage is ultimately based in facts about immoral acts and intentions (e.g., Original Sin)</td> <td>The finitude, limitations, and corruption that are essential to an individual or species-nature and are ultimately based in facts about a dark force or shadow-side principle in reality.</td> </tr> <tr> <td><em>Empirical</em></td> <td>Pain, suffering, and illness (including mental) whose ultimate explanation consists in causal facts (e.g., aging, accidents, genetic defects, disasters and other natural phenomena).</td> <td>Pain, suffering, and illness (including mental) whose ultimate explanation consists in facts about immoral acts and intentions (e.g., interpersonal violence, social ills, self-harm)</td> <td>Pain, suffering, and illness (including mental) whose ultimate explanation consists in facts about a dark force or shadow-side principle in reality.</td> </tr> </tbody> </table>
 
 *Figure 2.* The Table of Evils, with general examples
 
@@ -303,22 +296,18 @@ In sum: although natural, moral, and spooky non-agential conceptions of the orig
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil-kinds-origins). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/evil-kinds-origins/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=evil-kinds-origins&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/evil-kinds-origins/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil-kinds-origins" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/evil-kinds-origins/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=evil-kinds-origins&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/evil-kinds-origins/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bush, George W., 2002, [State of the Union Address](https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020129-11.html), January 29, 2002.
-- Reagan, Ronald, 1983, [Evil Empire Speech](https://nationalcenter.org/ncppr/2001/11/04/ronal-reagans-evil-empire-speech-to-the-national-association-of-evangelicals-1983/), to the National Association of Evangelicals, March 8, 1983
-- [The Philosophical Lexicon](https://web.archive.org/web/20210415085544/http://www.philosophicallexicon.com/), by Daniel Dennett and Asbjørn Steglich-Peterson
-- “[Anselm of Canterbury 1033–1109](https://iep.utm.edu/anselm/)”, *Internet Encyclopedia of Philosophy*.
+* Bush, George W., 2002, [State of the Union Address](https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020129-11.html), January 29, 2002.
+* Reagan, Ronald, 1983, [Evil Empire Speech](https://nationalcenter.org/ncppr/2001/11/04/ronal-reagans-evil-empire-speech-to-the-national-association-of-evangelicals-1983/), to the National Association of Evangelicals, March 8, 1983
+* [The Philosophical Lexicon](https://web.archive.org/web/20210415085544/http://www.philosophicallexicon.com/), by Daniel Dennett and Asbjørn Steglich-Peterson
+* “[Anselm of Canterbury 1033–1109](https://iep.utm.edu/anselm/)”, *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Arendt, Hannah | evil: concept of | evil: problem of | Kant, Immanuel: philosophy of religion | Leibniz, Gottfried Wilhelm: on the problem of evil | Plotinus | value theory
+[Arendt, Hannah](../a/arendt.md) | [evil: concept of](../c/concept-evil.md) | [evil: problem of](../e/evil.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [Leibniz, Gottfried Wilhelm: on the problem of evil](../l/leibniz-evil.md) | [Plotinus](../p/plotinus.md) | [value theory](../v/value-theory.md)
 
 ### Acknowledgments
 
@@ -350,7 +339,7 @@ The author wishes to thank participants in a workshop at the Princeton Project i
 
 [^bhattacharjee-2018]: Bhattacharjee Yudhijit, 2018, “The Science of Good and Evil”, *National Geographic*, January edition, pp. 116–142.
 
-[^calder-2013]: Calder, Todd, 2013 [2018], “The Concept of Evil”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/fall2018/entries/concept-evil/](https://plato.stanford.edu/archives/fall2018/entries/concept-evil/).
+[^calder-2013]: Calder, Todd, 2013 [2018], “The Concept of Evil”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/fall2018/entries/concept-evil/](../c/concept-evil.md).
 
 [^card-2002]: Card, Claudia, 2002, *The Atrocity Paradigm: A Theory of Evil*, New York: Oxford University Press. doi:10.1093/0195145089.001.0001
 
@@ -428,7 +417,7 @@ The author wishes to thank participants in a workshop at the Princeton Project i
 
 [^newlands-2019]: Newlands, Samuel, 2019, “Evil, Privations, and the Early Moderns”, in Chignell 2019b: 273–305. doi:10.1093/oso/9780199915453.003.0016
 
-[^o’connor-2018]: O’Connor, Timothy and Christopher Franklin, 2018 [2021] “Free Will”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/spr2021/entries/freewill/](https://plato.stanford.edu/archives/spr2021/entries/freewill/).
+[^o’connor-2018]: O’Connor, Timothy and Christopher Franklin, 2018 [2021] “Free Will”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/spr2021/entries/freewill/](../f/freewill.md).
 
 [^o’meara-2019]: O’Meara, Dominic J., 2019, “Explaining Evil in Late Antiquity: Plotinus and his Critics”, in Chignell 2019b: 129–154. doi:10.1093/oso/9780199915453.003.0008
 
@@ -456,7 +445,7 @@ The author wishes to thank participants in a workshop at the Princeton Project i
 
 [^stone-2009]: Stone, Michael, 2009, *The Anatomy of Evil*, Amherst, NY: Prometheus Books.
 
-[^tooley-2002]: Tooley, Michael, 2002 [2019], “The Problem of Evil”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/evil/](https://plato.stanford.edu/archives/spr2019/entries/evil/)>
+[^tooley-2002]: Tooley, Michael, 2002 [2019], “The Problem of Evil”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/evil/](../e/evil.md)>
 
 [^wolterstorff-1988]: Wolterstorff, Nicholas, 1988, “Suffering Love”, in *Philosophy and the Christian Faith*, Thomas V. Morris (ed.), Notre Dame, IN: University of Notre Dame Press, 196–237.
 

@@ -1,4 +1,5 @@
 # Gertrude Elizabeth Margaret Anscombe
+
 **First published Tue Jul 21, 2009; substantive revision Mon May 30, 2022**
 
 *Wiland, Eric, Driver, Julia*
@@ -237,20 +238,16 @@ Major translations by Anscombe include:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anscombe). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anscombe/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anscombe&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/anscombe/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anscombe" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anscombe/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anscombe&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anscombe/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Obituary](http://www.guardian.co.uk/Archive/Article/0,4273,4115443,00.html), in *The Guardian*, January 11, 2001, by Jane O’Grady
-- [Anscombe Papers Project](https://www.collegiuminstitute.org/anscombe-papers-project), Collegium Institute for Catholic Thought & Culture.
+* [Obituary](http://www.guardian.co.uk/Archive/Article/0,4273,4115443,00.html), in *The Guardian*, January 11, 2001, by Jane O’Grady
+* [Anscombe Papers Project](https://www.collegiuminstitute.org/anscombe-papers-project), Collegium Institute for Catholic Thought & Culture.
 
 ## Related Entries
 
-abortion, ethics of | action | consequentialism | Davidson, Donald | double effect, doctrine of | epistemology: social | ethics: natural law tradition | ethics: virtue | Foot, Philippa | moral psychology: empirical approaches | Murdoch, Iris | war | Wittgenstein, Ludwig
+[abortion, ethics of](../a/abortion.md) | [action](../a/action.md) | [consequentialism](../c/consequentialism.md) | [Davidson, Donald](../d/davidson.md) | [double effect, doctrine of](../d/double-effect.md) | [epistemology: social](../e/epistemology-social.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [ethics: virtue](../e/ethics-virtue.md) | [Foot, Philippa](../p/philippa-foot.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [Murdoch, Iris](../m/murdoch.md) | [war](../w/war.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ### Acknowledgments
 

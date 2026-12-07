@@ -1,4 +1,5 @@
 # Doxastic Voluntarism
+
 **First published Tue Oct 1, 2024**
 
 *Boespflug, Mark, Jackson, Elizabeth*
@@ -253,7 +254,7 @@ Further studies by Cusimano and Goodwin suggest that laypeople attribute a great
 
 ## 6. The Ethics of Belief
 
-It has become conventional to understand the ethics of belief to broadly pertain to questions concerning the nature of the norms that govern belief formation (see also entry on the ethics of belief). Yet, the ethics of belief may also be understood more strictly to pertain to the moral or prudential obligations we bear to the process of belief formation. The phrase derives from W.K. Clifford’s classic essay, “The Ethics of Belief” (published in 1877), even though the idea that we have moral duties pertaining to our beliefs is much older. Clifford would notoriously claim that it is always wrong to believe on insufficient evidence, where “wrong” appears to have a distinctively *moral* valence.
+It has become conventional to understand the ethics of belief to broadly pertain to questions concerning the nature of the norms that govern belief formation (see also entry on [the ethics of belief](../e/ethics-belief.md)). Yet, the ethics of belief may also be understood more strictly to pertain to the moral or prudential obligations we bear to the process of belief formation. The phrase derives from W.K. Clifford’s classic essay, “The Ethics of Belief” (published in 1877), even though the idea that we have moral duties pertaining to our beliefs is much older. Clifford would notoriously claim that it is always wrong to believe on insufficient evidence, where “wrong” appears to have a distinctively *moral* valence.
 
 In his famous reply to Clifford, “The Will to Believe”, William James would reject Clifford’s evidentialism on the practical grounds that evidentially undersupported beliefs are sometimes risks worth taking (1896; see also Pace 2011)[^pace-2011]. This pragmatist rejection of evidentialism raises questions at the heart of the ethics of belief: must one always believe on the basis of adequate evidence or epistemic reasons? Is it permissible to believe on the basis of prudential or moral reasons?
 
@@ -293,11 +294,11 @@ A puzzle arises, however, when one asks whether in such a situation one *believe
 
 ### 6.6 Epistemic Virtue and Vice
 
-Even if it is not clear whether we have control over adopting doxastic policies, we do seem to have control over cultivating character traits that shape the process of belief formation (see also §1.1). While one cannot decide to become intellectually humble “just like that”, one can decide to reconsider a position one previously rejected, examine evidence against one’s own positions, and subject the latter to fresh critical scrutiny. Should these practices solidify over time into habits, one would thereby embody the virtue of intellectual humility (see entry on virtue epistemology). Correspondingly, should one not carry out these activities, it may be that one is passively contributing to the cultivation of an opposing epistemic vice—e.g., dogmatism or epistemic pride. In light of the important role such practices play, Clifford, for example, implies that there is a “universal” moral “duty” to engage in virtue-cultivating practices. For in their absence one “may help to…keep alive the fatal superstitions which clog [one’s] race” (1877 [1879: 183]).
+Even if it is not clear whether we have control over adopting doxastic policies, we do seem to have control over cultivating character traits that shape the process of belief formation (see also §1.1). While one cannot decide to become intellectually humble “just like that”, one can decide to reconsider a position one previously rejected, examine evidence against one’s own positions, and subject the latter to fresh critical scrutiny. Should these practices solidify over time into habits, one would thereby embody the virtue of intellectual humility (see entry on [virtue epistemology](../e/epistemology-virtue.md)). Correspondingly, should one not carry out these activities, it may be that one is passively contributing to the cultivation of an opposing epistemic vice—e.g., dogmatism or epistemic pride. In light of the important role such practices play, Clifford, for example, implies that there is a “universal” moral “duty” to engage in virtue-cultivating practices. For in their absence one “may help to…keep alive the fatal superstitions which clog [one’s] race” (1877 [1879: 183]).
 
 ## 7. Religious Faith
 
-Doxastic obligations are a central part of many religious traditions (see entry on faith). For example, in traditions such as Christianity and Islam, believing that God exists or believing certain religious doctrines is often necessary for, or at least a key part of, religious commitment. In Buddhism, those who are following the Eightfold Path are encouraged to believe (or at least accept) the Four Noble Truths (see Siderits 2007)[^siderits-2007]. Furthermore, on some views, faith that *p* requires belief that *p* (see Malcolm & Scott 2016). Other theistic arguments (e.g., Pascal’s wager) conclude that one should form theistic beliefs. However, if doxastic involuntarism is true, then it’s difficult to make sense of doxastic religious obligations. If “ought” implies “can”, and we cannot control our religious beliefs, then it seems like there couldn’t be doxastic religious obligations. Thus, the truth of doxastic voluntarism is central to questions about the rationality of religious belief and religious commitment within many traditions.
+Doxastic obligations are a central part of many religious traditions (see entry on [faith](../f/faith.md)). For example, in traditions such as Christianity and Islam, believing that God exists or believing certain religious doctrines is often necessary for, or at least a key part of, religious commitment. In Buddhism, those who are following the Eightfold Path are encouraged to believe (or at least accept) the Four Noble Truths (see Siderits 2007)[^siderits-2007]. Furthermore, on some views, faith that *p* requires belief that *p* (see Malcolm & Scott 2016). Other theistic arguments (e.g., Pascal’s wager) conclude that one should form theistic beliefs. However, if doxastic involuntarism is true, then it’s difficult to make sense of doxastic religious obligations. If “ought” implies “can”, and we cannot control our religious beliefs, then it seems like there couldn’t be doxastic religious obligations. Thus, the truth of doxastic voluntarism is central to questions about the rationality of religious belief and religious commitment within many traditions.
 
 Authors working on doxastic religious obligations generally fall into four categories (see Jackson 2021)[^jackson-2021]. First, some authors deny that we have religious doxastic obligations at all, and locate these obligations elsewhere: for example, as obligations to act on, or accept religious claims, or as obligation to make a non-doxastic religious commitment. On some strands of Judaism, for instance, how one acts is much more important than what one believes; David Benatar (2006)[^benatar-2006] even suggests that it’s perfectly sensible to be religiously Jewish and also an atheist. Some traditions in Hinduism similarly emphasize action. Gavin Flood, in his introduction to Hinduism, writes:
 
@@ -319,20 +320,16 @@ Finally, others argue that doxastic involuntarism is false, and we have voluntar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=doxastic-voluntarism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/doxastic-voluntarism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=doxastic-voluntarism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/doxastic-voluntarism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=doxastic-voluntarism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/doxastic-voluntarism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=doxastic-voluntarism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/doxastic-voluntarism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Doxastic Voluntarism](https://iep.utm.edu/doxastic-voluntarism/), by Rico Vitz, in the *Internet Encyclopedia of Philosophy*.
-- [Doxastic Voluntarism](https://www.oxfordbibliographies.com/display/document/obo-9780195396577/obo-9780195396577-0436.xml), by Nikolaj Nottelmann, in *Oxford Bibliographies Online*.
+* [Doxastic Voluntarism](https://iep.utm.edu/doxastic-voluntarism/), by Rico Vitz, in the *Internet Encyclopedia of Philosophy*.
+* [Doxastic Voluntarism](https://www.oxfordbibliographies.com/display/document/obo-9780195396577/obo-9780195396577-0436.xml), by Nikolaj Nottelmann, in *Oxford Bibliographies Online*.
 
 ## Related Entries
 
-belief, ethics of | epistemology: virtue | faith
+[belief, ethics of](../e/ethics-belief.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [faith](../f/faith.md)
 
 ### Acknowledgments
 

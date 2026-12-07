@@ -1,4 +1,5 @@
 # Enlightenment
+
 **First published Fri Aug 20, 2010; substantive revision Tue Aug 29, 2017**
 
 *Bristow, William*
@@ -183,19 +184,15 @@ Lessing’s aesthetic writings play an important role in elevating the aesthetic
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=enlightenment). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/enlightenment/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=enlightenment&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/enlightenment/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=enlightenment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/enlightenment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=enlightenment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/enlightenment/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Centre international d’étude XVIIIᵉ siècle](http://www.c18.net/), International Society of 18ᵗʰ Century Studies.
+* [Centre international d’étude XVIIIᵉ siècle](http://www.c18.net/), International Society of 18ᵗʰ Century Studies.
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | aesthetics: French, in the 18th century | aesthetics: German, in the 18th century | Bacon, Francis | Bayle, Pierre | Burke, Edmund | Clarke, Samuel | Collins, Anthony | Condillac, Étienne Bonnot de | Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism | cosmopolitanism | Descartes, René | emotion: 17th and 18th century theories of | ethics: natural law tradition | German Philosophy: in the 18th century, prior to Kant | Holbach, Paul-Henri Thiry (Baron) d’ | Hume, David | Kant, Immanuel | Kant, Immanuel: aesthetics and teleology | Locke, John | Mendelssohn, Moses | Montesquieu, Charles-Louis de Secondat, Baron de | Newton, Isaac | Reid, Thomas | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | toleration | Vico, Giambattista | Voltaire | Wolff, Christian
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Bacon, Francis](../f/francis-bacon.md) | [Bayle, Pierre](../b/bayle.md) | [Burke, Edmund](../b/burke.md) | [Clarke, Samuel](../c/clarke.md) | [Collins, Anthony](../c/collins.md) | [Condillac, Étienne Bonnot de](../c/condillac.md) | [Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de: in the history of feminism](../h/histfem-condorcet.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [Descartes, René](../d/descartes.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [German Philosophy: in the 18th century, prior to Kant](../1/18thGerman-preKant.md) | [Holbach, Paul-Henri Thiry (Baron) d’](../h/holbach.md) | [Hume, David](../h/hume.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Locke, John](../l/locke.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [Montesquieu, Charles-Louis de Secondat, Baron de](../m/montesquieu.md) | [Newton, Isaac](../n/newton.md) | [Reid, Thomas](../r/reid.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [toleration](../t/toleration.md) | [Vico, Giambattista](../v/vico.md) | [Voltaire](../v/voltaire.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 ### Acknowledgments
 

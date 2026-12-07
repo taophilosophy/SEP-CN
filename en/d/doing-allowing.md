@@ -1,4 +1,5 @@
 # Doing vs. Allowing Harm
+
 **First published Tue May 14, 2002; substantive revision Tue Jul 8, 2025**
 
 *Woollard, Fiona, Howard-Snyder, Frances, Unruh, Charlotte*
@@ -188,13 +189,13 @@ The majority of work on the doing/allowing distinction has appealed to the autho
 
 Kahneman and Tversky’s (1983) experiment asked respondents to choose between treatment plans for a deadly disease expected to kill 600 people. The first set of respondents must choose between:
 
-- Option (A): 200 people will be saved.
-- Option (B): There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no one will be saved.
+* Option (A): 200 people will be saved.
+* Option (B): There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no one will be saved.
 
 72% of people prefer (A) and 28% of people prefer (B). The second groups of respondents were asked to choose between:
 
-- Option (C): 400 people will die.
-- Option (D): There is a 1/3 probability that no one will die and a 2/3 probability that 600 people will die.
+* Option (C): 400 people will die.
+* Option (D): There is a 1/3 probability that no one will die and a 2/3 probability that 600 people will die.
 
 This time, 22% preferred C and 78% preferred D.
 
@@ -234,11 +235,7 @@ Further challenges arise from the question how the doing/allowing distinction ap
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=doing-allowing). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/doing-allowing/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=doing-allowing&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/doing-allowing/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=doing-allowing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/doing-allowing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=doing-allowing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/doing-allowing/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -246,7 +243,7 @@ Further challenges arise from the question how the doing/allowing distinction ap
 
 ## Related Entries
 
-causation: counterfactual theories of | causation: the metaphysics of | consequentialism | double effect, doctrine of | euthanasia: voluntary | Foot, Philippa | rights
+[causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [consequentialism](../c/consequentialism.md) | [double effect, doctrine of](../d/double-effect.md) | [euthanasia: voluntary](../e/euthanasia-voluntary.md) | [Foot, Philippa](../p/philippa-foot.md) | [rights](../r/rights.md)
 
 ### Acknowledgments
 
@@ -386,7 +383,7 @@ The editors and authors thank Jack Painter for spotting and notifying us of seve
 
 [^horowitz-1998]: Horowitz, Tamara, 1998, “Philosophical Intuitions and Psychological Theory,” *Ethics*, 108 (2): 367–385.
 
-[^howard-snyder-2002]: Howard-Snyder, Frances, 2002, “Doing vs. Allowing Harm,” *The Stanford Encyclopedia of Philosophy* (Summer 2002 Edition) Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2002/entries/doing-allowing](https://plato.stanford.edu/archives/sum2002/entries/doing-allowing/)>
+[^howard-snyder-2002]: Howard-Snyder, Frances, 2002, “Doing vs. Allowing Harm,” *The Stanford Encyclopedia of Philosophy* (Summer 2002 Edition) Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2002/entries/doing-allowing](../d/doing-allowing.md)>
 
 [^isaacs-1995]: Isaacs, Tracy, 1995, “Moral Theory and Action Theory, Killing and Letting Die,” *American Philosophical Quarterly*, 32 (4): 355–368.
 

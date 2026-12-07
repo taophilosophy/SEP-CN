@@ -1,4 +1,5 @@
 # The Concept of Religion
+
 **First published Mon Mar 28, 2022**
 
 *Schilbrack, Kevin*
@@ -110,14 +111,7 @@ Some have claimed that, lacking an essence, polythetic approaches to *religion* 
 
 Scholars of religion who have used a polythetic approach have typically worked with a “bounded” approach (that is, with a properties set that is fixed), but this is not actually the view for which Wittgenstein himself argues. Wittgenstein’s goal is to draw attention to the fact that the actual use of concepts is typically *not* bound: “the extension of the concept is not closed by a frontier” (Wittgenstein 1953, §67)[^wittgenstein-1953]. We can call this an “open” polythetic approach. To grasp the open approach, consider a group of people who have a concept they apply to a certain range of instances. In time, a member of the group encounters something new that resembles the other instances enough in her eyes that she applies the concept to it. When the linguistic community adopts this novel application, the extension of the concept grows. If their use of the concept is “open”, however, then, as the group adds a new member to the category named by a concept, properties of that new member that had not been part of the earlier uses can be added to the properties set and thereby increase the range of legitimate applications of the concept in the future. We might say that a bounded polythetic approach produces concepts that are fuzzy, and an open polythetic approach produces concepts that are fuzzy *and evolving*. Timothy Williamson calls this “the dynamic quality of family resemblance concepts” (1994: 86). One could symbolize the shift of properties over time this way:
 
-| *Religion 1*: | A | B | C | D | E |
-| --- | --- | --- | --- | --- | --- |
-| *Religion 2*: | B | C | D | E | F |
-| *Religion 3*: | C | D | E | F | G |
-| *Religion 4*: | D | E | F | G | H |
-| *Religion 5*: | E | F | G | H | I |
-| *Religion 6*: | F | G | H | I | J |
-| … | … |   |   |   |   |
+<table> <tbody> <tr> <th scope="row"><em>Religion 1</em>:</th> <td>A</td> <td>B</td> <td>C</td> <td>D</td> <td>E</td> </tr> <tr> <th scope="row"><em>Religion 2</em>:</th> <td>B</td> <td>C</td> <td>D</td> <td>E</td> <td>F</td> </tr> <tr> <th scope="row"><em>Religion 3</em>:</th> <td>C</td> <td>D</td> <td>E</td> <td>F</td> <td>G</td> </tr> <tr> <th scope="row"><em>Religion 4</em>:</th> <td>D</td> <td>E</td> <td>F</td> <td>G</td> <td>H</td> </tr> <tr> <th scope="row"><em>Religion 5</em>:</th> <td>E</td> <td>F</td> <td>G</td> <td>H</td> <td>I</td> </tr> <tr> <th scope="row"><em>Religion 6</em>:</th> <td>F</td> <td>G</td> <td>H</td> <td>I</td> <td>J</td> </tr> </tbody> <tr> <th scope="row" aria-label="and so on">&hellip;</th> <td colspan="5">&hellip;</td> </tr> </table>
 
 Wittgenstein famously illustrated this open polythetic approach with the concept *game*, and he also applied it to the concepts of *language* and *number* (Wittgenstein 1953, §67)[^wittgenstein-1953]. If we substitute our concept as Wittgenstein’s example, however, his treatment fits *religion* just as well:
 
@@ -215,22 +209,18 @@ This realist claim that social structures have existed without being conceptuali
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-religion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/concept-religion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=concept-religion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/concept-religion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/concept-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=concept-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/concept-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nye, Malory, 2020, “[Religion is Not a Thing](https://medium.com/religion-bites/religion-is-not-a-thing-8d99a67fc3d9)”, *Religion Bites*, 31 January 2020.
-- [The Critical Religion Association](https://criticalreligion.org/)
-- [The Religious Studies Project](https://www.religiousstudiesproject.com/)
-- [Centre for Critical Realism](https://centreforcriticalrealism.com/)
+* Nye, Malory, 2020, “[Religion is Not a Thing](https://medium.com/religion-bites/religion-is-not-a-thing-8d99a67fc3d9)”, *Religion Bites*, 31 January 2020.
+* [The Critical Religion Association](https://criticalreligion.org/)
+* [The Religious Studies Project](https://www.religiousstudiesproject.com/)
+* [Centre for Critical Realism](https://centreforcriticalrealism.com/)
 
 ## Related Entries
 
-definitions | religion: philosophy of | skepticism | Wittgenstein, Ludwig
+[definitions](../d/definitions.md) | [religion: philosophy of](../p/philosophy-religion.md) | [skepticism](../s/skepticism.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ## Notes（原文脚注）
 

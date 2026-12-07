@@ -1,4 +1,5 @@
 # Compositionality
+
 **First published Thu Apr 8, 2004; substantive revision Mon Nov 3, 2025**
 
 *Pickel, Bryan, Szabó, Zoltán Gendler*
@@ -77,11 +78,11 @@ Once the relevant notion of constituency has been fixed, it is possible to ask t
 
 There have been many attempts to extend formal semantics to other sorts of representation, including maps (Casati and Varzi 1999, Camp 2007, Rescola 2009, Blumson 2012)[^blumson-2012][^camp-2007][^casati-1999][^rescola-2009], images (Kulvicki, 2006, Greenberg 2021)[^greenberg-2021][^kulvicki-2006], and Venn and Euler diagrams (Shin 1994, Greenberg 2024)[^shin-1994]. In each case, the issue of compositionality can be raised.
 
-A related issue is whether thought is compositional. If thought is a kind of language, it is intelligible to ask whether it is compositional. Thought would not have to be *much* like English, Korean, or Swahili for the question of compositionality to make sense, but thoughts must have meanings and have meaningful constituents. These assumptions follow from the language of thought hypothesis (see entry).
+A related issue is whether thought is compositional. If thought is a kind of language, it is intelligible to ask whether it is compositional. Thought would not have to be *much* like English, Korean, or Swahili for the question of compositionality to make sense, but thoughts must have meanings and have meaningful constituents. These assumptions follow from [the language of thought hypothesis](../l/language-thought.md) (see entry).
 
 Even if thought is not a language, it might be compositional in an extended sense. Compositionality demands that some complex representations be derivable from other representations. However, this derivability does not immediately entail that thought is language-like; cf. van Gelder 1990. If the representational properties (or meaning) of the complex representation are determined by the representational properties of the simpler representations and their structures, then the complex representation is compositional in the extended sense.
 
-These issues arise in the major debate within the philosophy of mind between proponents of classical cognitive architecture and proponents of connectionism (see entry). The debate is sometimes presented as a debate about compositionality. However, the issue tends to be whether there are such things as meaningful constituents of thought, and if there are, whether these contribute the same thing to all thoughts in which they occur. If the answer to the first question is negative, the question of compositionality does not arise. If the answer to the first question is positive, the second is independent of compositionality. The debate about connectionism also raises the question about whether semantic composition is reversible. This notion of *reverse compositionality* is discussed below in section 1.4.2.
+These issues arise in the major debate within the philosophy of mind between proponents of classical cognitive architecture and proponents of [connectionism](../c/connectionism.md) (see entry). The debate is sometimes presented as a debate about compositionality. However, the issue tends to be whether there are such things as meaningful constituents of thought, and if there are, whether these contribute the same thing to all thoughts in which they occur. If the answer to the first question is negative, the question of compositionality does not arise. If the answer to the first question is positive, the second is independent of compositionality. The debate about connectionism also raises the question about whether semantic composition is reversible. This notion of *reverse compositionality* is discussed below in section 1.4.2.
 
 ### 1.2 Meaning
 
@@ -111,7 +112,7 @@ Frege observes that two sentences with the same truth-value can have different *
 
 (4) Cicero is identical to Cicero.
 
-However, (2) is significant while (4) is trivial. Frege posits an additional level of meaning, sense, to explain this difference. The sense of a sentence is the *thought* that the sentence expresses. So, (2) has as its sense the thought that Caesar conquered Gaul, and (4) has as its sense the thought that Cicero is identical to Cicero. A Fregean thought is the object of thinking, belief, and other attitudes. Today, Fregean thoughts are commonly known as propositions (see entry).
+However, (2) is significant while (4) is trivial. Frege posits an additional level of meaning, sense, to explain this difference. The sense of a sentence is the *thought* that the sentence expresses. So, (2) has as its sense the thought that Caesar conquered Gaul, and (4) has as its sense the thought that Cicero is identical to Cicero. A Fregean thought is the object of thinking, belief, and other attitudes. Today, Fregean thoughts are commonly known as [propositions](../p/propositions.md) (see entry).
 
 Frege also posits senses for subsentential expressions such as names and predicates. One reason is that substituting co-referential names in a sentence does not always preserve its sense. The names ‘Cicero’ and ‘Tully’ both refer to the Roman orator Cicero, but sentences (4) and (5) differ in cognitive significance.
 
@@ -417,7 +418,7 @@ I dropped ten marbles and found nine of them. It is probably under the sofa.
 
 Sentence (9) is unproblematic, and sentence (10) is markedly odd. This difference is plausibly a matter of meaning, and so (9) and (10) cannot be synonyms. Nonetheless, the first sentences are at least truth-conditionally equivalent. If necessary equivalence is sufficient for synonymy, then this is an apparent counterexample to compositionality.
 
-One response would deny that the first sentences of (9) and (10) are fully synonymous. What is interesting about this example is that it is not immediately clear how a more fine-grained account of meaning will account for the contrast between these sentences. The difference is obviously due to the fact that ‘one’ occurs in the first sentence of (9), which is available as a proper antecedent for ‘it’ and that there is nothing in the first sentence of (10) that could play a similar role. Some authors have suggested that the right way to approach this problem is to opt for a dynamic conception of meaning, one that can encode anaphoric possibilities for subsequent sentences (Kamp 1981; Heim 1982; Groenendijk & Stokhof 1990, 1991; Zeevat 1989; and Chierchia 1995)[^chierchia-1995][^groenendijk-1990][^groenendijk-1991][^heim-1982][^kamp-1981][^zeevat-1989]. See entries on anaphora, dynamic semantics, and discourse representation theory.
+One response would deny that the first sentences of (9) and (10) are fully synonymous. What is interesting about this example is that it is not immediately clear how a more fine-grained account of meaning will account for the contrast between these sentences. The difference is obviously due to the fact that ‘one’ occurs in the first sentence of (9), which is available as a proper antecedent for ‘it’ and that there is nothing in the first sentence of (10) that could play a similar role. Some authors have suggested that the right way to approach this problem is to opt for a dynamic conception of meaning, one that can encode anaphoric possibilities for subsequent sentences (Kamp 1981; Heim 1982; Groenendijk & Stokhof 1990, 1991; Zeevat 1989; and Chierchia 1995)[^chierchia-1995][^groenendijk-1990][^groenendijk-1991][^heim-1982][^kamp-1981][^zeevat-1989]. See entries on [anaphora](../a/anaphora.md), [dynamic semantics](../d/dynamic-semantics.md), and [discourse representation theory](../d/discourse-representation-theory.md).
 
 #### 4.2.4 Context Sensitivity
 
@@ -447,7 +448,7 @@ Carla believes that book thieves steal.
 
 This pair apparently violates compositionality; cf. Pelletier (1994)[^pelletier-1994].
 
-There is a sizable literature on the semantics of propositional attitude reports (see entry). Some think that considerations like this show that there are no genuine synonyms in natural languages. If so, compositionality is trivialized. Some deny the intuition that (12) and (13) may differ in truth-conditions and seek explanations for the contrary appearance in terms of implicature.[^note-22] Still others abandon compositionality but still provide recursive semantic clauses.[^note-23] Finally, some preserve compositionality by postulating a hidden indexical associated with ‘believe’ (Richard 1990, Crimmins & Perry 1989, and Crimmins 1992)[^crimmins-1992][^crimmins-1989][^richard-1990].
+There is a sizable literature on the semantics of [propositional attitude reports](../p/prop-attitude-reports.md) (see entry). Some think that considerations like this show that there are no genuine synonyms in natural languages. If so, compositionality is trivialized. Some deny the intuition that (12) and (13) may differ in truth-conditions and seek explanations for the contrary appearance in terms of implicature.[^note-22] Still others abandon compositionality but still provide recursive semantic clauses.[^note-23] Finally, some preserve compositionality by postulating a hidden indexical associated with ‘believe’ (Richard 1990, Crimmins & Perry 1989, and Crimmins 1992)[^crimmins-1992][^crimmins-1989][^richard-1990].
 
 ## References（引用注释）
 
@@ -455,11 +456,7 @@ There is a sizable literature on the semantics of propositional attitude reports
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=compositionality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/compositionality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=compositionality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/compositionality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=compositionality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/compositionality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=compositionality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/compositionality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -467,7 +464,7 @@ There is a sizable literature on the semantics of propositional attitude reports
 
 ## Related Entries
 
-ambiguity | anaphora | connectionism | discourse representation theory | Frege, Gottlob | language of thought hypothesis | logical form | meaning, theories of | pragmatics | propositional attitude reports | propositions | reference | semantics: dynamic | semantics: Montague
+[ambiguity](../a/ambiguity.md) | [anaphora](../a/anaphora.md) | [connectionism](../c/connectionism.md) | [discourse representation theory](../d/discourse-representation-theory.md) | [Frege, Gottlob](../f/frege.md) | [language of thought hypothesis](../l/language-thought.md) | [logical form](../l/logical-form.md) | [meaning, theories of](../m/meaning.md) | [pragmatics](../p/pragmatics.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [propositions](../p/propositions.md) | [reference](../r/reference.md) | [semantics: dynamic](../d/dynamic-semantics.md) | [semantics: Montague](../m/montague-semantics.md)
 
 ### Acknowledgments
 

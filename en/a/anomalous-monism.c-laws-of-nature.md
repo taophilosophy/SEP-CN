@@ -2,7 +2,7 @@
 
 > （《anomalous-monism》词条补充材料，源：plato.stanford.edu/entries/anomalous-monism/c-laws-of-nature.html）
 
-#### Supplement to Anomalous Monism
+## Supplement to Anomalous Monism
 
 ## C. Physical Causal Closure, Nomic Generalizations, and the Cause-Law Principle
 

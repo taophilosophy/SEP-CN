@@ -1,4 +1,5 @@
 # Feminist Perspectives on Argumentation
+
 **First published Thu Feb 18, 2021**
 
 *Hundleby, Catherine E.*
@@ -299,31 +300,27 @@ Feminist concerns about argumentation pull in different directions and create a 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-argumentation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-argumentation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-argumentation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-argumentation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-argumentation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-argumentation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-argumentation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-argumentation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Aberdein, Andrew, 2019–, [*Virtues and Arguments; A Bibliography*](https://www.academia.edu/5620761/Virtues_and_Arguments_A_Bibliography), Regularly updated.
-- Alcoff, Linda Martín, 2013, “[What’s Wrong with Philosophy?](http://opinionator.blogs.nytimes.com/2013/09/03/whats-wrong-with-philosophy/?smid=pl-share)”, *The New York Times Opinionator*, 3 September 2013.
-- Blair, J. Anthony, Christopher W. Tindale, and Katharina Stevens (eds.), *[Informal Logic: Reasoning and Argumentation in Theory and Practice](http://www.informallogic.ca)*, online open journal, ISSN 0824-2577.
-- Cohen, Daniel H., 2013, “[For Argument’s Sake](http://www.ted.com/talks/daniel_h_cohen_for_argument_s_sake.html)”, TED Talk (August 2013).
-- Janack, Marianne, (n.d.), “[Feminist Epistemology](https://www.iep.utm.edu/fem-epis/)”, *The Internet Encyclopedia of Philosophy.*
-- Linker, Maureen, (n.d.), [*Intellectual Empathy: Critical Thinking for Social Justice* (Facebook page)](https://www.facebook.com/Intellectual-Empathy-Critical-Thinking-for-Social-Justice-1535069823407042/)
-- Palczewski, Catherine H., (n.d.), [Suffrage Postcard Archive](https://sites.uni.edu/palczews/NEW%20postcard%20webpage/Postcard%20index.html), Cedar Falls, IA: University of Northern Iowa.
-- The [Implicit Association Test](https://implicit.harvard.edu/implicit/) provides recent research evidence of implicit bias. The portal allows you to take classic versions of the test, e.g., regarding race and gender, or participate in new studies. The significance of the test has been subject to some controversy [explored at *The Brains Blog*](https://philosophyofbrains.com/2017/01/17/how-can-we-measure-implicit-bias-a-brains-blog-roundtable.aspx).
-- [“Open for Debate”,](https://blogs.cardiff.ac.uk/openfordebate/) Blog at Cardiff University about public debate including the problem of arrogant and aggressive behaviors.
-- [Proceedings of conferences organized by the Ontario Society for the Study of Argumentation (OSSA)](https://scholar.uwindsor.ca/ossaarchive/).
-- The American Philosophical Association [*Studies on Feminism and Philosophy*](https://www.apaonline.org/page/feminism_apastudies).
+* Aberdein, Andrew, 2019–, [*Virtues and Arguments; A Bibliography*](https://www.academia.edu/5620761/Virtues_and_Arguments_A_Bibliography), Regularly updated.
+* Alcoff, Linda Martín, 2013, “[What’s Wrong with Philosophy?](http://opinionator.blogs.nytimes.com/2013/09/03/whats-wrong-with-philosophy/?smid=pl-share)”, *The New York Times Opinionator*, 3 September 2013.
+* Blair, J. Anthony, Christopher W. Tindale, and Katharina Stevens (eds.), *[Informal Logic: Reasoning and Argumentation in Theory and Practice](http://www.informallogic.ca)*, online open journal, ISSN 0824-2577.
+* Cohen, Daniel H., 2013, “[For Argument’s Sake](http://www.ted.com/talks/daniel_h_cohen_for_argument_s_sake.html)”, TED Talk (August 2013).
+* Janack, Marianne, (n.d.), “[Feminist Epistemology](https://www.iep.utm.edu/fem-epis/)”, *The Internet Encyclopedia of Philosophy.*
+* Linker, Maureen, (n.d.), [*Intellectual Empathy: Critical Thinking for Social Justice* (Facebook page)](https://www.facebook.com/Intellectual-Empathy-Critical-Thinking-for-Social-Justice-1535069823407042/)
+* Palczewski, Catherine H., (n.d.), [Suffrage Postcard Archive](https://sites.uni.edu/palczews/NEW%20postcard%20webpage/Postcard%20index.html), Cedar Falls, IA: University of Northern Iowa.
+* The [Implicit Association Test](https://implicit.harvard.edu/implicit/) provides recent research evidence of implicit bias. The portal allows you to take classic versions of the test, e.g., regarding race and gender, or participate in new studies. The significance of the test has been subject to some controversy [explored at *The Brains Blog*](https://philosophyofbrains.com/2017/01/17/how-can-we-measure-implicit-bias-a-brains-blog-roundtable.aspx).
+* [“Open for Debate”,](https://blogs.cardiff.ac.uk/openfordebate/) Blog at Cardiff University about public debate including the problem of arrogant and aggressive behaviors.
+* [Proceedings of conferences organized by the Ontario Society for the Study of Argumentation (OSSA)](https://scholar.uwindsor.ca/ossaarchive/).
+* The American Philosophical Association [*Studies on Feminism and Philosophy*](https://www.apaonline.org/page/feminism_apastudies).
 
 [Please contact the author with additional suggestions.]
 
 ## Related Entries
 
-Aristotle, General Topics: rhetoric | bias, implicit | consequentialism | critical thinking | epistemology: virtue | ethics: deontological | fallacies | feminist philosophy | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, interventions: ethics | feminist philosophy, interventions: history of philosophy | feminist philosophy, interventions: philosophy of language | feminist philosophy, interventions: social epistemology | feminist philosophy, topics: perspectives on power | feminist philosophy, topics: perspectives on science | feminist philosophy, topics: perspectives on sex and gender | Frege, Gottlob | Kuhn, Thomas | logic: informal | Parmenides | Plato | Popper, Karl | Quine, Willard Van Orman | reasoning: defeasible | scientific explanation: 20th century theories | testimony: epistemological problems of | Vienna Circle
+[Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [bias, implicit](../i/implicit-bias.md) | [consequentialism](../c/consequentialism.md) | [critical thinking](../c/critical-thinking.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [ethics: deontological](../e/ethics-deontological.md) | [fallacies](../f/fallacies.md) | [feminist philosophy](../f/feminist-philosophy.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [feminist philosophy, interventions: philosophy of language](../f/feminism-language.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [feminist philosophy, topics: perspectives on power](../f/feminist-power.md) | [feminist philosophy, topics: perspectives on science](../f/feminist-science.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [Frege, Gottlob](../f/frege.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [logic: informal](../l/logic-informal.md) | [Parmenides](../p/parmenides.md) | [Plato](../p/plato.md) | [Popper, Karl](../p/popper.md) | [Quine, Willard Van Orman](../q/quine.md) | [reasoning: defeasible](../r/reasoning-defeasible.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [testimony: epistemological problems of](../t/testimony-episprob.md) | [Vienna Circle](../v/vienna-circle.md)
 
 ## Notes（原文脚注）
 

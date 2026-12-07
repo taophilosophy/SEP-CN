@@ -2,7 +2,7 @@
 
 > （《ecological-genetics》词条补充材料，源：plato.stanford.edu/entries/ecological-genetics/figdesc.html）
 
-#### Supplement to Ecological Genetics
+## Supplement to Ecological Genetics
 
 ## Long descriptions for some figures in Ecological Genetics
 

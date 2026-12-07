@@ -2,7 +2,7 @@
 
 > （《epistemic-utility》词条补充材料，源：plato.stanford.edu/entries/epistemic-utility/char-ep-ut-cred.html）
 
-#### Supplement to Epistemic Utility Arguments for Epistemic Norms
+## Supplement to Epistemic Utility Arguments for Epistemic Norms
 
 ## Accuracy and Veritist Accounts of Epistemic Utility for Credences
 

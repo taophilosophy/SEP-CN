@@ -2,7 +2,7 @@
 
 > （《artificial-intelligence》词条补充材料，源：plato.stanford.edu/entries/artificial-intelligence/watson.html）
 
-#### Supplement to Artificial Intelligence
+## Supplement to Artificial Intelligence
 
 ## Watson’s DeepQA Architecture
 

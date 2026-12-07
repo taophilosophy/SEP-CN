@@ -1,9 +1,10 @@
 # Collingwood’s Aesthetics
+
 **First published Tue Aug 21, 2007; substantive revision Tue Nov 30, 2021**
 
 *Kemp, Gary*
 
-R. G. Collingwood (1889–1943) was primarily a philosopher of history, a metaphysican and archaeologist, and considered his work in aesthetics—the principal work being his *The Principles of Art* (1938)—as secondary (for more about his general philosophy, see the entry on Robin George Collingwood). But the work in aesthetics has enjoyed a persistent readership that continues into the present. In the years after WWII he was probably the most widely read and influential aesthetician to have written in English since Addison, Hutcheson and Hume (not counting Ruskin as an aesthetician), and to this day continues to make his way into anthologies as a principal proponent of the expressive theory of art. In the field of the philosophy of history, Collingwood famously held the doctrine of ‘Re-enactment’: since the subject is human beings in action, the historian cannot achieve understanding by describing what happened from an external point of view, but must elicit in the reader’s own mind the thoughts that were taking place in the principal actors involved in historical events. Similarly, the aesthetic procedure is one whereby the artist and spectator jointly come to realize, to come to know, certain mental states (see Guyer 2018)[^guyer-2018]. Art is fundamentally expression. Collingwood saw two main obstacles to general understanding and acceptance of this: First, the word ‘art’ has surreptitiously acquired multiple meanings among ordinary folk which should be disentangled; second, a philosophical theory of the phenomenon of expression is needed to show that it is an essential part of the life of the mind, not just a special activity that poets go in for. (Collingwood actually published an earlier theory of art in *Outlines of a Philosophy of Art*, but came to regard that theory as mistaken, superseded by the one in *Principles of Art*; what follows, and all references, concern the latter only).
+R. G. Collingwood (1889–1943) was primarily a philosopher of history, a metaphysican and archaeologist, and considered his work in aesthetics—the principal work being his *The Principles of Art* (1938)—as secondary (for more about his general philosophy, see the entry on [Robin George Collingwood](../c/collingwood.md)). But the work in aesthetics has enjoyed a persistent readership that continues into the present. In the years after WWII he was probably the most widely read and influential aesthetician to have written in English since Addison, Hutcheson and Hume (not counting Ruskin as an aesthetician), and to this day continues to make his way into anthologies as a principal proponent of the expressive theory of art. In the field of the philosophy of history, Collingwood famously held the doctrine of ‘Re-enactment’: since the subject is human beings in action, the historian cannot achieve understanding by describing what happened from an external point of view, but must elicit in the reader’s own mind the thoughts that were taking place in the principal actors involved in historical events. Similarly, the aesthetic procedure is one whereby the artist and spectator jointly come to realize, to come to know, certain mental states (see Guyer 2018)[^guyer-2018]. Art is fundamentally expression. Collingwood saw two main obstacles to general understanding and acceptance of this: First, the word ‘art’ has surreptitiously acquired multiple meanings among ordinary folk which should be disentangled; second, a philosophical theory of the phenomenon of expression is needed to show that it is an essential part of the life of the mind, not just a special activity that poets go in for. (Collingwood actually published an earlier theory of art in *Outlines of a Philosophy of Art*, but came to regard that theory as mistaken, superseded by the one in *Principles of Art*; what follows, and all references, concern the latter only).
 
 ## 1. Art as Craft, Magic, Representation and Amusement
 
@@ -149,11 +150,7 @@ For a more complete bibliography of Collingwood’s writings, see the Bibliograp
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collingwood-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/collingwood-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=collingwood-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/collingwood-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collingwood-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/collingwood-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=collingwood-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/collingwood-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -161,7 +158,7 @@ For a more complete bibliography of Collingwood’s writings, see the Bibliograp
 
 ## Related Entries
 
-Aristotle, General Topics: aesthetics | Collingwood, Robin George | Croce, Benedetto: aesthetics | Davidson, Donald | Wittgenstein, Ludwig | Wittgenstein, Ludwig: aesthetics
+[Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [Collingwood, Robin George](../c/collingwood.md) | Croce, Benedetto: aesthetics | [Davidson, Donald](../d/davidson.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md) | [Wittgenstein, Ludwig: aesthetics](../w/wittgenstein-aesthetics.md)
 
 ## Notes（原文脚注）
 

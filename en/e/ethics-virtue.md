@@ -1,4 +1,5 @@
 # Virtue Ethics
+
 **First published Fri Jul 18, 2003; substantive revision Sun May 3, 2026**
 
 *Hursthouse, Rosalind, Pettigrove, Glen*
@@ -169,19 +170,15 @@ Finally, one of the more productive developments of virtue ethics has come throu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-virtue). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ethics-virtue/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ethics-virtue&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ethics-virtue/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-virtue" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-virtue/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-virtue&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-virtue/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography on Virtue Ethics](http://ethikseite.de/bib/bvirtue.pdf) (in PDF, listed alphabetically), and [Bibliography on Virtue Ethics](http://ethikseite.de/bib/cvirtue.pdf) (in PDF, listed chronologically), by Jörg Schroth.
+* [Bibliography on Virtue Ethics](http://ethikseite.de/bib/bvirtue.pdf) (in PDF, listed alphabetically), and [Bibliography on Virtue Ethics](http://ethikseite.de/bib/cvirtue.pdf) (in PDF, listed chronologically), by Jörg Schroth.
 
 ## Related Entries
 
-Aristotle | character, moral | character, moral: empirical approaches | consequentialism | ethics: deontological | moral dilemmas
+[Aristotle](../a/aristotle.md) | [character, moral](../m/moral-character.md) | [character, moral: empirical approaches](../m/moral-character-empirical.md) | [consequentialism](../c/consequentialism.md) | [ethics: deontological](../e/ethics-deontological.md) | [moral dilemmas](../m/moral-dilemmas.md)
 
 ### Acknowledgments
 

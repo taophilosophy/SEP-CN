@@ -1,9 +1,10 @@
 # Ancient Theories of Freedom and Determinism
+
 **First published Fri Oct 30, 2020; substantive revision Tue Nov 19, 2024**
 
 *O’Keefe, Tim*
 
-From at least Aristotle onwards, ancient philosophers engaged in systematic reflection on human agency. They asked questions about when people are morally responsible for their actions and what must be the case for people to deliberate and act effectively, and in doing so they confronted arguments that tried to establish that humans are not responsible and effective agents. But if we want to understand these philosophers correctly, we should be careful not to assimilate ancient theories of freedom and determinism too quickly to the problem of free will and determinism in contemporary philosophy, which asks whether causal determinism is compatible with the sort of freedom—or alternatively, with the sort of control over our actions—that is necessary for moral responsibility. (See the entries on free will and causal determinism.) While ancient philosophers did argue about whether causal determinism is compatible with moral responsibility, their concerns ranged more widely. We can divide their discussions into two broad areas.
+From at least Aristotle onwards, ancient philosophers engaged in systematic reflection on human agency. They asked questions about when people are morally responsible for their actions and what must be the case for people to deliberate and act effectively, and in doing so they confronted arguments that tried to establish that humans are not responsible and effective agents. But if we want to understand these philosophers correctly, we should be careful not to assimilate ancient theories of freedom and determinism too quickly to the problem of free will and determinism in contemporary philosophy, which asks whether causal determinism is compatible with the sort of freedom—or alternatively, with the sort of control over our actions—that is necessary for moral responsibility. (See the entries on [free will](../f/freewill.md) and [causal determinism](../d/determinism-causal.md).) While ancient philosophers did argue about whether causal determinism is compatible with moral responsibility, their concerns ranged more widely. We can divide their discussions into two broad areas.
 
 The first area is *effective agency*—do humans have the ability to act as they wish to, in order to get what they desire? Aristotle thinks that effective deliberation and action presuppose the openness or contingency of the future—that what is going to happen is not necessary. Aristotle confronts an argument that tries to establish that the future is necessary, and hence that deliberation and action are futile. This argument, however, proceeds not from causal determinism, but from what might be called “logical determinism”—the thesis that, from eternity, statements about the future have had fixed truth values. The Epicureans, Stoics, and academic skeptic Carneades confront the same argument, but they also consider the relationship between “logical determinism” and causal determinism, and whether causal determinism is compatible with effective agency.
 
@@ -237,23 +238,19 @@ The following ancient texts are cited (by abbreviation, where given):
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=freedom-ancient). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/freedom-ancient/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=freedom-ancient&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/freedom-ancient/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=freedom-ancient" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/freedom-ancient/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=freedom-ancient&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/freedom-ancient/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Several episodes of Peter Adamson’s podcast [History of Philosophy Without Any Gaps](https://historyofphilosophy.net/) deal with issues related to ancient theories of freedom and determinism:
-- [Reaping the Harvest: Lucretius (58)](https://historyofphilosophy.net/lucretius)
-- [We Didn’t Start the Fire: the Stoics on Nature (62)](https://historyofphilosophy.net/stoics-physics)
-- [Not Written in Stone: Alexander of Aphrodisias (83)](https://historyofphilosophy.net/alexander-aphrodisias)
-- [On the Horizon: Plotinus on Soul (89)](https://historyofphilosophy.net/plotinus-soul)
+* Several episodes of Peter Adamson’s podcast [History of Philosophy Without Any Gaps](https://historyofphilosophy.net/) deal with issues related to ancient theories of freedom and determinism:
+* [Reaping the Harvest: Lucretius (58)](https://historyofphilosophy.net/lucretius)
+* [We Didn’t Start the Fire: the Stoics on Nature (62)](https://historyofphilosophy.net/stoics-physics)
+* [Not Written in Stone: Alexander of Aphrodisias (83)](https://historyofphilosophy.net/alexander-aphrodisias)
+* [On the Horizon: Plotinus on Soul (89)](https://historyofphilosophy.net/plotinus-soul)
 
 ## Related Entries
 
-Alexander of Aphrodisias | Aristotle | Carneades | Cicero | compatibilism | Diodorus Cronus | Epictetus | Epicurus | fatalism | free will | Lucretius | Plotinus | skepticism: ancient | Stoicism
+[Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Aristotle](../a/aristotle.md) | [Carneades](../c/carneades.md) | [Cicero](../c/cicero.md) | [compatibilism](../c/compatibilism.md) | [Diodorus Cronus](../d/diodorus-cronus.md) | [Epictetus](../e/epictetus.md) | [Epicurus](../e/epicurus.md) | [fatalism](../f/fatalism.md) | [free will](../f/freewill.md) | [Lucretius](../l/lucretius.md) | [Plotinus](../p/plotinus.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Stoicism](../s/stoicism.md)
 
 ### Acknowledgments
 

@@ -2,20 +2,20 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD2Descartes.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Descartes on the Emotions
 
-- 1. Introduction
-- 2. The Project of Theodicy and the Function of the Passions
-- 3. Passions, Medicine and Freedom
-- 4. The Passions and the Nature of Mind-Body Union
-- 5. The Definition of the *Passions of the Soul*
-- 6. The Classification of the Passions
-- 7. Wonder and Generosity
-- 8. The Remedy for the Passions
-- 9. The Influence of the Imagination
-- 10. Influences on Later Authors
+* 1\. Introduction
+* 2\. The Project of Theodicy and the Function of the Passions
+* 3\. Passions, Medicine and Freedom
+* 4\. The Passions and the Nature of Mind-Body Union
+* 5\. The Definition of the *Passions of the Soul*
+* 6\. The Classification of the Passions
+* 7\. Wonder and Generosity
+* 8\. The Remedy for the Passions
+* 9\. The Influence of the Imagination
+* 10\. Influences on Later Authors
 
 ### 1. Introduction
 
@@ -49,7 +49,7 @@ The correspondence with Elisabeth prodded Descartes to produce his most importan
 
 Descartes’s definition of “passion” works by honing in on stricter and stricter senses of the term. In the first place, passions are simply those “functions” of the soul that are not actions: namely, perceptions. But since actions, such as volitions, can themselves be perceived, Descartes prefers to restrict the term to those perceptions caused by the body. Even this is a bit too broad, and so Descartes defines passions proper as “those perceptions, sensations or emotions of the soul which we refer particularly to it, and which are caused, maintained and strengthened by some movement of the spirits” (AT XI 349, CSM I 338–9). Descartes thereby locates passions squarely in *perception*, although he gives a nod to other views by calling them “emotions” (motions, changes, agitations, disturbances). Referring them to the soul allows him to distinguish passions from other bodily-based perceptions, such as the sense-perceptions we refer to external objects. What Descartes means by “referred to the soul” here is none too clear, except insofar as he maintains that the experience of the passions cannot be localized in some part of the body (as can feelings of pain or heat), and indeed, “we do not normally know any proximate cause to which we can refer them” (AT XI 347, CSM I 337). (Note that Descartes uses “cause” in several different senses throughout the *Passions*; cause here cannot be identified with the object.) The last part of the definition – that the passions are “caused, maintained and strengthened by some movement of the spirits” – is also important for differentiating the passions from non-bodily-based perceptions, such as voluntary imaginings. The “spirits” whose movement Descartes discusses here are the animal spirits of Galenist physiology, reinterpreted in light of Harvey’s discovery of the circulatory system and his own mechanist principles: they are simply fine and lively parts of the blood, rarified by the heart and brain, and passing through the brain to the nerves and then to the muscles to produce bodily motions. The physiology of the passions is an important component in the accounts of the causes, effects, functions and regulation of the passions. Each of the main passions receives a detailed description of the bodily changes that accompany it, such as changes in color, body temperature, facial expression, disposition of the limbs and the like, which can in turn be attributed to the movements of the spirits and heart.
 
-The principal effect of the passions is to “move and dispose the soul to want the things for which they prepare the body” (AT XI 359, CSM I 343). They act on the soul by way of “the agitation by which the spirits move the little gland [i.e., the pineal gland] in the middle of the brain” (AT XI 371, CSM I 349), which thereby excite various perceptions in the soul. (For further discussion of this topic, see the retired entry [Descartes and the Pineal Gland](https://plato.stanford.edu/archives/sum2026/entries/pineal-gland/).) But the pineal gland can be moved by many different causes. For this reason, Descartes admits that many other kinds of perceptions and volitions stand in close causal and experiential relations to the passions proper. Particularly important are what Descartes calls “intellectual” or “internal emotions,” such as the intellectual devotion felt when contemplating the idea of the true God, or the sadness that stems from reflecting on my errors. These have the soul as their cause, and so are properly speaking, volitions, but they are also affective states, and in embodied creatures like us are they may be difficult to disentangle from bodily-based passions.
+The principal effect of the passions is to “move and dispose the soul to want the things for which they prepare the body” (AT XI 359, CSM I 343). They act on the soul by way of “the agitation by which the spirits move the little gland [i.e., the pineal gland] in the middle of the brain” (AT XI 371, CSM I 349), which thereby excite various perceptions in the soul. (For further discussion of this topic, see the retired entry [Descartes and the Pineal Gland](../p/pineal-gland.md).) But the pineal gland can be moved by many different causes. For this reason, Descartes admits that many other kinds of perceptions and volitions stand in close causal and experiential relations to the passions proper. Particularly important are what Descartes calls “intellectual” or “internal emotions,” such as the intellectual devotion felt when contemplating the idea of the true God, or the sadness that stems from reflecting on my errors. These have the soul as their cause, and so are properly speaking, volitions, but they are also affective states, and in embodied creatures like us are they may be difficult to disentangle from bodily-based passions.
 
 Each genuine passion is characterized by an account of its motivational force (for which the “reference to the soul” is important), paired with a description of how it “represents” its object, which under normal conditions is also the cause of the series of bodily changes resulting in the passion. Although he does not deny that each passion has some distinctive felt character, Descartes offers no description of it other than the presentation of the object under some evaluative description and its effect on the will. In general, the “principal and most common causes” are objects, considered according to “the various ways in which they may harm or benefit us, or in general have importance for us” (AT XI 372, CSM I 349). Passions are not judgments, since judgments require an act of the will to affirm or deny. But they do have complex, propositional-like contents: through the passion of fear, I perceive that an oncoming train is dangerous to me, viz., I perceive it as dangerous. It is because these contents are evaluative that the passions will be motivating in ways that are normally functional.
 

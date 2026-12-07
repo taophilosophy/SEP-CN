@@ -1,4 +1,5 @@
 # Causation and Manipulability
+
 **First published Fri Aug 17, 2001; substantive revision Sat May 6, 2023**
 
 *Woodward, James*
@@ -51,7 +52,7 @@ One problem with this suggestion has to do with how we are to understand the “
 
 It might be thought that this difficulty can be avoided by the simple expedient of adopting a counterfactual formulation of the manipulability theory. Indeed, it is clear that *some* counterfactual formulation is required if the theory is to be even remotely plausible: after all, no one supposes that $A$ can only be a cause of $B$ if $A$ is in fact manipulated. One thus might consider a formulation along the lines of:
 
-- (CF) $A$ causes $B$ if and only if $B$ would change if an appropriate manipulation [by humans] on $A$ *were* to be carried out.
+* (CF) $A$ causes $B$ if and only if $B$ would change if an appropriate manipulation [by humans] on $A$ *were* to be carried out.
 
 The suggestion under consideration attempts to avoid the difficulties posed by causes that are not manipulable by human beings by contending that for (CF) to be true, it is not required that the manipulation in question be practically possible for human beings to carry out or even that human beings exist. Instead all that is required is that $if$ human beings were to carry out the requisite manipulation of $A$ (e.g., the continental plates), $B$ (whether or not an earthquake occurs) would change. (The possibility of adopting such a counterfactual formulation is sympathetically explored, but not fully endorsed by Ernest Sosa and Michael Tooley in the introduction to their 1993.)[^sosa-1993]
 
@@ -85,34 +86,34 @@ Returning to Pearl, and following his framework, let us represent the propositio
 
 This framework allows for a simple definitions of various causal notions. For example, Pearl defines the “causal effect” of $X$ on $Y$ associated with the “realization” of a particular value $x$ of $X$ as:
 
-- (C)$P(Y \mid{\do x})$
+* (C)$P(Y \mid{\do x})$
 
 that is, as the distribution that $Y$ would assume under an intervention that sets the value of $X$ to the value $x$. Again, it is obvious that this is a version of a counterfactual account of causation.
 
 One of the many attractions of this approach is that it yields a very natural account of what it is to give a causal interpretation to a system of equations of the sort employed in the so-called causal modeling literature. For example, if a linear regression equation $Y = aX + U$ makes a causal claim, it is to be understood as claiming that if an intervention were to occur that sets the value of $X=x_0$ in circumstances $U=u_0$, the value of $Y$ would be $y = ax_0 + u_0$, or alternatively that an intervention that changes $X$ by amount $dx$ will change $Y$ by amount $a\; dx$. As another illustration consider the system of equations
 
-- (1)$Y = aX + U$
-- (2) $Z = bX + cY + V$
+* (1)$Y = aX + U$
+* (2) $Z = bX + cY + V$
 
 We may rewrite these as follows:
 
-- (1)$Y = aX + U$
-- (3) $Z = dX + W$
+* (1)$Y = aX + U$
+* (3) $Z = dX + W$
 
 where $d = b + ac$ and $W = cU + V$. Since (3) has been obtained by substituting (1) into (2), the system (1)–(2) has exactly the same solutions in $X, Y$, and $Z$ as the system (1)–(3). Since $X, Y$ and $Z$ are the only measured variables, (1)–(2) and (1)–(3) are “observationally equivalent” in the sense that they imply or represent exactly the same facts about the patterns of correlations that obtain among the measured variables. Nonetheless, the two systems correspond to different causal structures. (1)–(2) says that $X$ is a direct cause of $Y$ and that $X$ and $Y$ are direct causes of $Z$. By contrast, (1)–(3) says that $X$ is a direct cause of $Y$ and that $X$ is a direct cause of $Z$ but says nothing about a causal relation between $Y$ and $Z$. We can cash this difference out within the interventionist/manipulationist framework described above—(2) claims that an intervention on $Y$ will change $Z$ while (1)–(3) denies this. (Recall that an intervention on $Y$ with respect to $Z$ must not be correlated with any other cause of $Z$ such as $X$, and will break any causal connection between $X$ and $Y$.) Thus while the two systems of equations agree about the correlations so far observed, they disagree about what would happen under an intervention on $Y$. According to an interventionist/manipulationist account of causation, it is the system that gets such counterfactuals right that correctly represents the causal facts.
 
 One possible limitation of the notion of a setting intervention (or at least Pearl’s characterization of it) concerns the scope of the requirement that an intervention on $X_i$ leave intact *all* other mechanisms besides the mechanism that previously determined the value of $X_i$. If, as Pearl apparently intends, we understand this to include the requirement that an intervention on $X_i$ must leave intact the causal mechanism if any, that connects $X_i$ to its possible effects $Y$, then an obvious worry about circularity arises, at least if we want to use the notion of an intervention to characterize what it is for $X_i$ to cause $Y$. A closely related problem is that given the way Pearl characterizes the notion of an intervention, his definition (C) of the causal effect of $X$ on $Y$, seems to give us not the causal contribution made by $X = x$ alone to $Y$ but rather the combined impact on $Y$ of this contribution and whatever contribution is made to the value of $Y$ by other causes of $Y$ besides $X$. For example, in the case of the regression equation $Y = aX+U$, the causal effect in Pearl’s sense of $X=x\ \textrm{on}\ Y$ is apparently $P(Y) = ax + U$, rather than, as one might expect, just $ax$. In part for these reasons (and for other reasons, described below), Woodward (2003)[^woodward-2003][^woodward-2003-2] and Woodward and Hitchcock (2003)[^hitchcock-2003] explore a different way of characterizing the notion of an intervention which does not make reference to the relationship between the variable intervened on and its effects. For Woodward and Hitchcock, in contrast to Pearl, an intervention $I$ on a variable $X$ is always defined with respect to a second variable $Y$ (the intent being to use the notion of an intervention on $X$ with respect to $Y$ to characterize what it is for $X$ to cause $Y)$. Such an intervention $I$ must meet the following requirements (M1–M4):
 
-- (M1)$I$ must be the only cause of $X$; i.e., as with Pearl, the intervention must completely disrupt the causal relationship between $X$ and its previous causes so that the value of $X$ is set entirely by $I$,
-- (M2)$I$ must not directly cause $Y$ via a route that does not go through $X$ as in the placebo example,
-- (M3)$I$ should not itself be caused by any cause that affects $Y$ via a route that does not go through $X$, and
-- (M4)$I$ leaves the values taken by any causes of $Y$ except those that are on the directed path from $I$ to $X$ to $Y$ (should this exist) unchanged.
+* (M1)$I$ must be the only cause of $X$; i.e., as with Pearl, the intervention must completely disrupt the causal relationship between $X$ and its previous causes so that the value of $X$ is set entirely by $I$,
+* (M2)$I$ must not directly cause $Y$ via a route that does not go through $X$ as in the placebo example,
+* (M3)$I$ should not itself be caused by any cause that affects $Y$ via a route that does not go through $X$, and
+* (M4)$I$ leaves the values taken by any causes of $Y$ except those that are on the directed path from $I$ to $X$ to $Y$ (should this exist) unchanged.
 
 This characterization makes explicit reference to conditions that must be satisfied by the intervention variable $I.$ Although perhaps not mandatory, questions about what it means for such an $I$ to be possible and how we are to understand the antecedents of the associated interventionist counterfactuals (“If an intervention satisfying (M1)–(M4) on $X$ were to occur,…”) thus arise in a natural way on this characterization—or at so I will assume in what follows.
 
 Putting aside these issues about possibility for the present, the most natural way of defining the notion of causal effect in the framework associated with (M1)–(M4) is in terms of the *difference* made to the value of $Y$ by a change or difference in the value of $X$. (This is also effectively the definition of causal effect adopted in Rubin 1974. Focusing on differences in this way allows us to isolate the contribution made to $Y$ by $X$ alone from the contribution made to $Y$ by its other causes. Moreover, since in the non-linear case, the change in the value of $Y$ caused by a given change in the value of $X$ will depend on the values of the other causes of $Y$, it seems to follow that the notion of causal effect must be relativized to a background context $B_i$ which incorporates information about these other values. In deterministic contexts, we might thus define the causal effect on $Y$ of a change in the value of $X$ from $X=x$ to $X=x'$ in circumstances $B_i$ as:
 
-- (CD) $Y_{\do x, B_i} - Y_{\do x', B_i}$
+* (CD) $Y_{\do x, B_i} - Y_{\do x', B_i}$
 
 that is, as the difference between the value that $Y$ would take under an intervention that sets $X=x$ in circumstances $B_i$ and the value that $Y$ would take under an intervention that sets $X=x'$ in $B_i$, where the notion of an intervention is now understood in terms of (M1)–(M4) rather than in the way recommended by Pearl. In non-deterministic contexts, the characterization of causal effect is less straightforward, but one natural proposal is to define this notion in terms of expectations: If we let $E P_{\do x, B_{i}}(Y)$ be the expectation of $Y$ with respect to the probability distribution $P$ if $X$ is set to $X=x$ by means of an intervention, then the causal effect on $Y$ of a change in $X$ from $X=x''$ to $X=x$ might be defined as: $E P_{\do x, B_{i}}(Y) - E P_{\do x', B_{i}} (Y)$.
 
@@ -162,7 +163,7 @@ In the versions of a manipulability theory considered under §5ff above, causal 
 
 However, as already intimated, interesting questions arise about how far this framework may be extended to other sorts of cases in which interventions are not “possible”. These also illustrate some additional differences between thinking of interventions as setting or, alternatively, in terms of M1–M4 and as possibility constrained. Consider the (presumably true) causal claim (G):
 
-- (G) The gravitational attraction of the moon causes the motion of the tides.
+* (G) The gravitational attraction of the moon causes the motion of the tides.
 
 Within Pearl’s framework and using the notion of a setting intervention, it might be argued that there is no problem with capturing claims like (G), at least if we assume (as we did above) that the relevant setting operation is always “possible” or legitimate: we just imagine the gravitational attraction of the moon set to some different value via a setting intervention (we don’t need to specify how this comes about—whether the mass of the moon or its distance from the earth etc. is different) and then note (by applying Newtonian gravitational theory) that the motion of the tides would be different.[^note-4]
 
@@ -172,7 +173,7 @@ Suppose, by contrast, we require that interventions be “possible” in some mo
 
 One context in which issues about the range of cases in which interventionist account may be legitimately or fruitfully applied concerns “cosmological” claims in which fundamental physical theories are understood as applying to the whole universe. Consider the following claim
 
-- (4) The state $S_t$ of the entire universe at time $t$ causes the state $S_{t +d}$ of the entire universe at time $t+d$, where $S_t$ and $S_{t+d}$ are specifications in terms of some fundamental physical theory.
+* (4) The state $S_t$ of the entire universe at time $t$ causes the state $S_{t +d}$ of the entire universe at time $t+d$, where $S_t$ and $S_{t+d}$ are specifications in terms of some fundamental physical theory.
 
 On an interventionist construal, (4) is unpacked as a claim to the effect that under some possible intervention that changes $S_t$, there would be an associated change in $S_{t+d}$. This raises the worry that it is unclear what would be involved in such an intervention (given that there is nothing in addition to $S_t$ that might realize the intervention) and unclear how to assess what would happen if it were to occur, given the stipulation that $S_t$ is a specification of the entire state of the universe.
 
@@ -198,7 +199,7 @@ Several statisticians (e.g., Holland 1986; Rubin 1986)[^holland-1986][^rubin-198
 
 A sympathetic reconstruction of the position under discussion might go as follows. On an interventionist account of causation, causes (whether we think of them as events, types of events, properties, facts, or what have you) must be representable by means of *variables*—where this means, at a minimum, that it must be possible for the cause to change or to assume different values, for whatever object, unit or system those values are assigned to, as when it is possible for the same particle to be either at position $p_1$ specified by a position variable $P$ or at some alternative position $p_2$. This is required if we are to have a well-defined notion of manipulating a candidate cause and well-defined answers to counterfactual queries about what would happen if the cause were to be manipulated in some way—matters which are central to what causal claims mean on any version of a manipulability theory worthy of the name. However, for some putative causes, there may be no well-defined notion of change or variation in value and if so, a manipulability theory will not count these as genuine causes. Suppose, for example, we lack any coherent conception of what it is for something to exist but to be non-physical. Then there will be no well-defined notion of intervening to change whether something is or is not a physical object and being a physical object will not be a factor or property that can serve as a cause. (Of course it is consistent with this that there are true and perhaps even lawful generalizations about all physical objects.) For example, although to the best of our knowledge, it is a law of nature that
 
-- (L) no physical object can be accelerated from a velocity less than that of light to a velocity greater than light,
+* (L) no physical object can be accelerated from a velocity less than that of light to a velocity greater than light,
 
 (L) is not, according to this version of a manipulability theory, a *causal* generalization: being a physical object is not a cause of the incapacity in question.
 
@@ -208,7 +209,7 @@ Note that, just as with some of the examples considered in §12, this conclusion
 
 Some readers will take it to be intuitively obvious that, e.g., being a raven can be a cause of some particular organism’s being black, that being a kitten can be a cause of warm-bloodiness and so on. If causal claims like
 
-- (R) “Raveness causes blackness”
+* (R) “Raveness causes blackness”
 
 are true, it will be an important advantage of a setting version of interventionism over a formulation in terms of a possibility constrained notion of intervention that the former but not the latter is able to capture claims like (R). By contrast, others will think that claims like (R) are, if not false, at least unclear and unperspicuous, and that it is a point in favor of a possibility constrained version of the interventionist account that it can capture this. Those who take this second view will think that claims like (R) should be replaced by claims that involve causes that are straightforwardly manipulable. For example, (R) might be replaced by a claim that identified the genetic factors and biochemical pathways that are responsible for raven pigmentation—factors and pathways for which there is a well-defined notion of manipulation and which are such that if they were appropriately manipulated, this would lead to changes in pigmentation. Theorists like Rubin and Holland will think that such a replacement would be clearer and more perspicuous than the original claim (R). Another illustration of this general idea that replacing claims involving non-manipulable candidate causes with claims involving candidate manipulable causes clarifies their meaning is discussed in [The Role of the Manipulability Theory in Clarifying Causal Claims](causation-mani.role-causal.md).
 
@@ -218,7 +219,7 @@ A number of other criticisms besides the classic charges of anthropomorphism and
 
 These claims raise a number of issues that can be explored only briefly. First, let us distinguish between providing an ordinary scientific explanation for why some counterfactual claim is true and providing truth conditions (or identifying a truth maker) in the sense described above, where these truth conditions are specified in non-modal, non-counterfactual terms. The expectation that (i) whenever some macro-level interventionist counterfactual is true, there will be some more fundamental scientific explanation of why it is true seems plausible and well grounded in scientific practice. By contrast, the expectation that (ii) for every true counterfactual there must be a truth maker that can be characterized in non-modal, non-counterfactual terms is a metaphysical doctrine that requires some independent argument; it does not follow just from (i). Suppose that it is true that
 
-- (5) if subjects with disease $D$ were to be assigned treatment via an intervention with drug $G$, they would be more likely to recover.
+* (5) if subjects with disease $D$ were to be assigned treatment via an intervention with drug $G$, they would be more likely to recover.
 
 Then it is very plausible that there will be some explanation, which may or may not be known at present, that explains why (5) is true in terms of more fundamental biochemical mechanisms or physical/chemical laws and various initial and boundary conditions. What is less obviously correct is the further idea that we can elucidate these underlying mechanisms/laws without appealing to counterfactuals. It is this further idea that is appealed to when it is claimed that it must be possible to describe a truth maker for a counterfactual like (5) that does not itself appeal to counterfactual or modal claims. The correctness of this idea is not guaranteed merely by the existence of an explanation in the ordinary sense for why (5) is true; instead it seems to depend on whether a reductivist account of laws, mechanisms, etc. in terms of non-modal primitives can be given—a matter on which the jury is still out.[^note-7]
 
@@ -246,20 +247,16 @@ Another important extension of interventionist ideas, also with a focus on infer
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-mani). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/causation-mani/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=causation-mani&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/causation-mani/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-mani" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-mani/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-mani&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-mani/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Weslake, Brad, 2013, “[A Partial Theory of Actual Causation](http://bweslake.s3.amazonaws.com/research/papers/weslake_ac.pdf)”, unpublished manuscript.
-- [Links to Judea Pearl’s work on causality](http://bayes.cs.ucla.edu/jp_home.html)
+* Weslake, Brad, 2013, “[A Partial Theory of Actual Causation](http://bweslake.s3.amazonaws.com/research/papers/weslake_ac.pdf)”, unpublished manuscript.
+* [Links to Judea Pearl’s work on causality](http://bayes.cs.ucla.edu/jp_home.html)
 
 ## Related Entries
 
-causal models | causation: counterfactual theories of | causation: probabilistic | causation: the metaphysics of | mechanism in science | Salmon, Wesley | scientific explanation: causal approaches to
+[causal models](../c/causal-models.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [mechanism in science](../s/science-mechanisms.md) | [Salmon, Wesley](../w/wesley-salmon.md) | [scientific explanation: causal approaches to](../c/causal-explanation-science.md)
 
 ## Notes（原文脚注）
 
@@ -269,7 +266,7 @@ causal models | causation: counterfactual theories of | causation: probabilistic
 
 [^note-3]: More accurately, the interventionist account of type causation diverges from what seems to be the natural way of extending Lewis’ theory to such causes. Consider a simple example discussed in Woodward, 2003. $C$ is a deterministic direct (type) cause of $E$ but also deterministically causes $E$ indirectly by means of $n$ causal routes that go through $C_1 ,\ldots ,C_n$. Consider the counterfactual
 
-- (a) “If $C_1 ,\ldots ,C_n$ had not occurred, $E$ would not have occurred”.
+* (a) “If $C_1 ,\ldots ,C_n$ had not occurred, $E$ would not have occurred”.
 
 As explained above, any counterfactual theory will need to employ such counterfactuals to capture the notion of direct cause or causation along a route. On the interventionist account of the relationship between causal claims and counterfactuals, (a) is false, since under the assumption of the antecedent of (a), $C$ will still occur and will cause $E$. Intuitively, this the correct assessment of (a). Under Lewis’ theory, we have a choice between two different possible worlds that realize the antecedent of (a). In the first $C$ occurs and each of the $n$ links between $C$ and $C_1 ,\ldots ,C_n$ are broken. This requires $n$ distinct miracles. In the second world, $C$ fails to occur and hence $C_1 ,\ldots ,C_n$ also fail to occur. This second world has less perfect match with the actual world than the first world, but involves only one miracle. At least for large $n$, Lewis’ similarity ordering tells us that this second world is closer to the actual world. Thus (a) comes out true.
 

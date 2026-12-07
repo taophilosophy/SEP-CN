@@ -1,4 +1,5 @@
 # Bruno Bauer
+
 **First published Thu Mar 7, 2002; substantive revision Fri Feb 20, 2026**
 
 *Moggach, Douglas, Schimmenti, Gabriele*
@@ -85,19 +86,15 @@ In recent years, Bauer’s thought has attracted renewed scholarly interest in F
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bauer). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bauer/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bauer&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bauer/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bauer" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bauer/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bauer&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bauer/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Hegel Society of America](http://www.hegel.org/)
+* [Hegel Society of America](http://www.hegel.org/)
 
 ## Related Entries
 
-Feuerbach, Ludwig Andreas | Hegel, Georg Wilhelm Friedrich | idealism | Kant, Immanuel | Kant, Immanuel: social and political philosophy | Marx, Karl | Stirner, Max
+[Feuerbach, Ludwig Andreas](../l/ludwig-feuerbach.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [Marx, Karl](../m/marx.md) | [Stirner, Max](../m/max-stirner.md)
 
 [^de-1996]: *De pulchri principiis*. Prussian royal prize manuscript, first published as *Prinzipien des Schönen. De pulchri principiis. Eine Preisschrift*, hrsg. Douglas Moggach und Winfried Schultze, mit einem Vorwort von Volker Gerhardt, Berlin: Akademie Verlag, 1996. Italian-Latin edition: Douglas Moggach and Gabriele Schimmenti, eds., *Sui principi del bello*, Palermo University Press, Palermo, 2019
 

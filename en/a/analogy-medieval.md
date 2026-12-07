@@ -1,4 +1,5 @@
 # Medieval Theories of Analogy
+
 **First published Mon Nov 29, 1999; substantive revision Wed Dec 3, 2025**
 
 *Ashworth, E. Jennifer, D’Ettore, Domenic*
@@ -101,20 +102,16 @@ Whatever the merits of Cajetan’s writings on analogy are for their insight int
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=analogy-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/analogy-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=analogy-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/analogy-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=analogy-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/analogy-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=analogy-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/analogy-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Paul Vincent Spade’s Mediaeval Logic and Philosophy pages](http://pvspade.com/Logic/)
-- [Post-Reformation Digital Library](https://www.prdl.org/). The PRDL (prdl.org) is an excellent resource for late medieval and early modern texts both in philosophy and in theology.
+* [Paul Vincent Spade’s Mediaeval Logic and Philosophy pages](http://pvspade.com/Logic/)
+* [Post-Reformation Digital Library](https://www.prdl.org/). The PRDL (prdl.org) is an excellent resource for late medieval and early modern texts both in philosophy and in theology.
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle, General Topics: categories | Aristotle, General Topics: logic | Boethius, Anicius Manlius Severinus | Duns Scotus, John | Grosseteste, Robert | Peter of Spain [= Petrus Hispanus] | semiotics: medieval | Suárez, Francisco
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Grosseteste, Robert](../g/grosseteste.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [Suárez, Francisco](../s/suarez.md)
 
 [^aertsen-2012]: Aertsen, Jan A., 2012. *Medieval Philosophy As Transcendental Thought: From Philip the Chancellor (ca. 1225) to Francisco Suárez*, Leiden: Brill.
 

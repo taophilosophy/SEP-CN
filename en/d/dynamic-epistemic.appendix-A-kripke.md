@@ -2,7 +2,7 @@
 
 > （《dynamic-epistemic》词条补充材料，源：plato.stanford.edu/entries/dynamic-epistemic/appendix-A-kripke.html）
 
-#### Supplement to Dynamic Epistemic Logic
+## Supplement to Dynamic Epistemic Logic
 
 ## Appendix A: Kripke models for modal logic
 
@@ -20,9 +20,9 @@ Formally, the notion of Kripke model is defined as follows.
 
 **Kripke model.** Given a nonempty set $\sP$ of propositional letters and a finite nonempty set $\sA$ of agents, a *Kripke model* is a structure $$ M=(W,R,V) $$ consisting of
 
-- a nonempty set *W* of *worlds* identifying the possible states of affairs that might obtain,
-- a function $R:\sA\to \wp(W\times W)$ that assigns to each agent *a* a binary *possibility relation* $R_a\subseteq W\times W$ with $wR_av$ indicating that agent *a* will entertain world *v* as a candidate for the actual world whenever we assume that *w* is in fact actual), and
-- a *propositional valuation* $V:\sP\to \wp(W)$ mapping each propositional letter $p\in\sP$ to the set $V(p)\subseteq W$ of worlds at which that letter is true.
+* a nonempty set *W* of *worlds* identifying the possible states of affairs that might obtain,
+* a function $R:\sA\to \wp(W\times W)$ that assigns to each agent *a* a binary *possibility relation* $R_a\subseteq W\times W$ with $wR_av$ indicating that agent *a* will entertain world *v* as a candidate for the actual world whenever we assume that *w* is in fact actual), and
+* a *propositional valuation* $V:\sP\to \wp(W)$ mapping each propositional letter $p\in\sP$ to the set $V(p)\subseteq W$ of worlds at which that letter is true.
 
 Notation: if *M* is a Kripke model, then adding a superscript *M* to a symbol in $\{W,R,V\}$ is used to denote a component of the triple that makes up *M* in such a way that $(W^M,R^M,V^M)=M$. An *a-arrow* (sometimes also called an *$R_a$-arrow*) is a pair of worlds $(w,v)$ satisfying $wR_av$, which says that the *a*-arrow points from the source world *w* to the target world *v*. A *pointed Kripke model*, sometimes called a *scenario* or a *situation*, is a pair $(M,w)$ consisting of a Kripke model *M* and a world $w\in W^M$ (called the *point*) that designates the state of affairs that we (the formal modelers) currently assume to be actual. In drawing a Kripke model, worlds are indicated as circles labeled by their names, a letter *p* is true at a world *w* (i.e., $w\in V(p)$) if and only if *p* is listed inside the circle for world *w*, and arrows between worlds are drawn explicitly, often with a single arrow labeled by a set or a list of agents denoting a family of arrows, one for each agent in the set or list. If the model is pointed, the point is indicated by a double circle. See Figure A1 above for an example drawing.
 
@@ -46,9 +46,9 @@ The formula $[B*]F$ is read epistemically as “*F* is common knowledge among gr
 
 Each of the modal operators written between square brackets has a “dual” form defined by way of abbreviation and written using angled brackets:
 
-- The dual $\langle a\rangle$ of $[a]$ is an abbreviation defined by setting $\langle a\rangle F \coloneqq \lnot[a]\lnot F$.
-- Given a set *B* of agents, the dual $\langle B\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B\rangle F \coloneqq \lnot[B]\lnot F$.
-- Given a set *B* of agents, the dual $\langle B*\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B*\rangle F \coloneqq \lnot[B*]\lnot F$.
+* The dual $\langle a\rangle$ of $[a]$ is an abbreviation defined by setting $\langle a\rangle F \coloneqq \lnot[a]\lnot F$.
+* Given a set *B* of agents, the dual $\langle B\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B\rangle F \coloneqq \lnot[B]\lnot F$.
+* Given a set *B* of agents, the dual $\langle B*\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B*\rangle F \coloneqq \lnot[B*]\lnot F$.
 
 The dual form of an operator expresses consistency. For example, $\langle a\rangle F$ says, “*F* is consistent with agent *a*’s beliefs”. A knowledge reading is also possible.
 
@@ -56,13 +56,13 @@ Some languages extend \\eqref{ML } by addition of the *universal modality* $\for
 
 The binary truth relation $\models$ between pointed models (written without delimiting parentheses) and formulas is defined inductively as follows:
 
-- $M,w\models p$ holds if and only if $w\in V(p)$.
-- $M,w\models F\land G$ holds if and only if $M,w\models F$ and $M,w\models G$.
-- $M,w\models \lnot F$ holds if and only if $M\not\models F$.
-- $M,w\models [a]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_av$.
-- $M,w\models [B]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_Bv$.
-- $M,w\models [B*]F$ holds if and only if $M,v\models F$ for each *v* satisfying $w(R_B)^*v$.
-- $M,w\models [\forall]F$ holds if and only if $M,v\models F$ for each $v\in W$.
+* $M,w\models p$ holds if and only if $w\in V(p)$.
+* $M,w\models F\land G$ holds if and only if $M,w\models F$ and $M,w\models G$.
+* $M,w\models \lnot F$ holds if and only if $M\not\models F$.
+* $M,w\models [a]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_av$.
+* $M,w\models [B]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_Bv$.
+* $M,w\models [B*]F$ holds if and only if $M,v\models F$ for each *v* satisfying $w(R_B)^*v$.
+* $M,w\models [\forall]F$ holds if and only if $M,v\models F$ for each $v\in W$.
 
 The relation $R_B\coloneqq\bigcup_{a\in A} R_a$ is the union of all relations $R_a$ with *a* in *B*, so that $xR_By$ holds if and only if $xR_ay$ holds for some *a* in *B*. The relation $(R_B)^*$ is the *reflexive-transitive closure* of $R_B$, so that $x(R_B)^*y$ holds if and only if $x=y$ or there is a finite sequence
 
@@ -70,9 +70,9 @@ $$ x R_B z_1 R_B z_2 R_B \cdots R_B z_n R_B y $$
 
 of $R_B$-arrows connecting *x* to *y*. Said roughly, $R_B$ says what is considered possible by any one of the members of group *B*, and $(R_B)^*$ says what is jointly considered possible by members of group *B* when the members’ possibilities are chained together (i.e., one thinks something is possible, which leads another to think something else possible, leading another to consider yet another possibility, and so on, somewhat like a group of paranoid worriers sequentially raising more and more far-fetched possible ways something might go wrong). We write $M,w\models G$ to mean that formula *G* is true at world *w* of the pointed model $(M,w)$; the negation is written $M,w\not\models G$. As an exercise, one can go back to Figure A1 and check that
 
-- $M,w\models p\land[a]p$ — “*p* is true at *w* but agent *a* does not know it”
-- $M,w\models[b]\lnot[a]p$ — “agent *b* knows that agent *a* does not know *p*”; and
-- $M,w\models[C]\lnot([a]p\lor[a]\lnot p)$ — “it is common knowledge that agent *a* does not know whether *p* is true”.
+* $M,w\models p\land[a]p$ — “*p* is true at *w* but agent *a* does not know it”
+* $M,w\models[b]\lnot[a]p$ — “agent *b* knows that agent *a* does not know *p*”; and
+* $M,w\models[C]\lnot([a]p\lor[a]\lnot p)$ — “it is common knowledge that agent *a* does not know whether *p* is true”.
 
 If $\sC_*$ is a collection of pointed Kripke models, then $\sC_*\models G$ means that *G* is true at each pointed model in collection $\sC_*$. Finally, $\models G$ means that *G* is true at all pointed Kripke models. For example, one can readily verify that
 
@@ -80,6 +80,6 @@ $$\begin{equation*}\tag{K} \models[a](F\to G)\to([a]F\to[a]G), \end{equation*}$$
 
 which says that agent *a*’s knowledge is closed under the classical rule of *Modus Ponens*: if agent *a* knows an implication and she knows its antecedent, then she also knows its consequent. The same of course holds for the doxastic reading of the modal operator $[a]$.
 
-For more on Kripke models, we refer the reader to the following entries in the *Stanford Encyclopedia of Philosophy*: Modal Logic, Modern Origins of Modal Logic, and Epistemic Logic.
+For more on Kripke models, we refer the reader to the following entries in the *Stanford Encyclopedia of Philosophy*: [Modal Logic](../l/logic-modal.md), [Modern Origins of Modal Logic](../l/logic-modal-origins.md), and [Epistemic Logic](../l/logic-epistemic.md).
 
 ← beginning of main article

@@ -1,4 +1,5 @@
 # Callicles and Thrasymachus
+
 **First published Wed Aug 11, 2004; substantive revision Fri Sep 5, 2025**
 
 *Barney, Rachel*
@@ -102,7 +103,7 @@ This is also the challenge posed by the sophist Antiphon, in the surviving fragm
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
 
-For general accounts of the *Republic*, see the Bibliography to the entry, Plato’s Ethics and Politics in the *Republic*. The following are works which are cited in or have particular relevance to the present entry:
+For general accounts of the *Republic*, see the Bibliography to the entry, [Plato’s Ethics and Politics in the *Republic*](../p/plato-ethics-politics.md). The following are works which are cited in or have particular relevance to the present entry:
 
 ### The immoralist challenge
 
@@ -114,11 +115,7 @@ For general accounts of the *Republic*, see the Bibliography to the entry, Plato
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=callicles-thrasymachus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/callicles-thrasymachus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=callicles-thrasymachus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/callicles-thrasymachus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=callicles-thrasymachus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/callicles-thrasymachus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=callicles-thrasymachus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/callicles-thrasymachus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -126,7 +123,7 @@ For general accounts of the *Republic*, see the Bibliography to the entry, Plato
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | ethics: ancient | Plato: ethics | Plato: ethics and politics in *The Republic* | Socrates
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [ethics: ancient](../e/ethics-ancient.md) | [Plato: ethics](../p/plato-ethics.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [Socrates](../s/socrates.md)
 
 ## Notes（原文脚注）
 

@@ -2,16 +2,16 @@
 
 > （《analytic-synthetic》词条补充材料，源：plato.stanford.edu/entries/analytic-synthetic/analyticity-chomsky.html）
 
-#### Supplement to The Analytic/Synthetic Distinction
+## Supplement to The Analytic/Synthetic Distinction
 
 ## Analyticity and Chomskyan Linguistics
 
-- A.1 Background
-- A.2 Semantic Features
-- A.3 I- vs E-languages
-- A.4 Persisting Explanatory Burdens
-- A.5 Chomsky’s Doubts and Retreats
-- A.6 Conclusion
+* A.1 Background
+* A.2 Semantic Features
+* A.3 I- vs E-languages
+* A.4 Persisting Explanatory Burdens
+* A.5 Chomsky’s Doubts and Retreats
+* A.6 Conclusion
 
 [References to sections in the main entry are prefixed with “ASD”. Footnotes indicated by small blue superscripts are substantive.]
 
@@ -53,7 +53,7 @@ A particular issue that is implicit in Chomsky’s discussion of language is an 
 
 > the possibility of our *understanding* sentences which we have never heard before rests evidently on this, that we can construct the sense of a sentence out of parts that correspond to words. (Frege, c. 1914 [1979]: 79; emphasis added)
 
-This semantic productivity is made possible by what has come to be called the *compositionality* (see the entry on compositionality) of language, which Frege famously captured on the model of mathematical functions, whereby the semantic value of a complex expression is a function of the semantic values of its parts. To take a familiar example, the truth of “Snow is white and grass is black” is a truth-function of the truth values of its parts (in this case, it would obviously be false, given that one constituent is false).
+This semantic productivity is made possible by what has come to be called the *compositionality* (see the entry on [compositionality](../c/compositionality.md)) of language, which Frege famously captured on the model of mathematical functions, whereby the semantic value of a complex expression is a function of the semantic values of its parts. To take a familiar example, the truth of “Snow is white and grass is black” is a truth-function of the truth values of its parts (in this case, it would obviously be false, given that one constituent is false).
 
 In an (at the time) influential attempt to combine the Fregean insight with Chomsky’s then nascent syntactic program, Jerry Fodor and Jerry Katz (1963) also stressed that meanings were (in a term they introduced) “compositional”:
 
@@ -213,10 +213,10 @@ Aristotelian categories may well have a place in semantics; but one needs to be 
 
 > the qualia structure of a word specifies four aspects of its meaning:
 
-- the relation between it and its constituent parts;
-- that which distinguishes it within a larger domain (its physical characteristics);
-- its purpose and function;
-- whatever brings it about. (2002, p. 418)
+* the relation between it and its constituent parts;
+* that which distinguishes it within a larger domain (its physical characteristics);
+* its purpose and function;
+* whatever brings it about. (2002, p. 418)
 
 and the
 
@@ -232,7 +232,7 @@ Specific proposals of a recent linguistics text about the semantic structure of 
 
 > Trot – requires [+QUADRUPED] subject
 > {The horse, \*the money, \*the spider} trotted home
-
+>
 > Fly – requires [+WINGED] subject
 > {The airplane, the bird, \*the goat} flew north
 >
@@ -383,12 +383,11 @@ Perhaps the best expression of Chomsky’s ultimate view of semantics and the an
 
 Chomsky’s program offers a welcome invitation to explore the aetiologies of judgments regarding the analytic data much more deeply in the internal structure of the mind than did traditional appeals merely to intuitions and behavioral dispositions; but it remains to be seen whether in the end the aetiologies can ultimately ground the analytic-synthetic distinction any better than they did. Perhaps a linguistic distinction is not what is wanted, but rather some independent theory of *concepts* that might better do the work many 20th-Century philosophers hoped the analytic would perform (cf. ASD §2), and is arguably the sort of investigation many philosophers have really had in mind. But here it is reasonable to regard the verdict as still out, the theoretical understanding of our understanding of language, concepts and the mind being a much more complex issue of on-going empirical research than many philosophers have traditionally supposed.
 
-
 ## Notes（原文脚注，引自主文）
 
 [^note-19]: Although this supplement will be focusing largely on Chomsky’s views, “Chomskyan” is used in the title to indicate that the views and the general approach are by no means limited to him, but are shared by a wide number of linguists (cf. ‘Newtonian’). For excellent, non-technical introductions to this work in general see Pinker (1994 [2007]), as well as Newmeyer (1996) for a survey of the range of its influence. For more up-to-date treatments, see Smith and Allott (2016) and Adger (2019). Rey (2020a) addresses a number of philosophical issues surrounding it. For a much richer, but still summary treatment of Chomsky’s views on semantics than is possible here, see Glanzberg (2021).
 
-[^note-20]: These and a plethora of similar examples from the wide range of languages that have now been examined provide some of the crucial data that motivates a Chomskyan linguistics (see standard textbooks such as Haegeman 1994, or Radford 2004, and Rey 2020a, chapter 1 for many more examples). One need only reflect for a moment upon how possibly speakers can so readily reject the likes of (1)-(4) to appreciate the plausibility of Chomsky’s claim that the principles of grammar are largely innate. Most speakers have never heard or produced, much less been corrected for such strings, and so are extremely unlikely to have learned to exclude them as a result of training or convention (see the entry on innateness and language).
+[^note-20]: These and a plethora of similar examples from the wide range of languages that have now been examined provide some of the crucial data that motivates a Chomskyan linguistics (see standard textbooks such as Haegeman 1994, or Radford 2004, and Rey 2020a, chapter 1 for many more examples). One need only reflect for a moment upon how possibly speakers can so readily reject the likes of (1)-(4) to appreciate the plausibility of Chomsky’s claim that the principles of grammar are largely innate. Most speakers have never heard or produced, much less been corrected for such strings, and so are extremely unlikely to have learned to exclude them as a result of training or convention (see the entry on [innateness and language](../i/innateness-language.md)).
 
 [^note-21]: In his early monumental work, *The Logical Structure of Linguistic Theory* (1955 [1975]), Chomsky both expresses agreement with Quine’s reservations about semantics as a basis for linguistics, but, unlike Quine, insists that an adequate linguistic theory must ultimately account for semantic phenomena (see esp. pp. 85–97). Note that his later disagreements in the 1970s with “generative” semanticists had to do not with the legitimacy of semantic issues, but with whether purely semantic considerations entered into syntactic or phonological derivations, or at later stage, as in what he called “interpretive” semantics (see 1965, p. 226fn15), a controversy that, for various reasons, has largely abated (see Newmeyer 1996, and Glanzberg 2021, pp. 420–421).
 

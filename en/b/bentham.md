@@ -1,4 +1,5 @@
 # Jeremy Bentham
+
 **First published Tue Mar 17, 2015; substantive revision Tue Jan 13, 2026**
 
 *Crimmins, James E.*
@@ -229,22 +230,18 @@ Numerous commentaries on Bentham’s philosophy have also appeared, from the ear
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bentham). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bentham/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bentham&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bentham/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bentham" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bentham/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bentham&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bentham/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bentham Project](https://www.ucl.ac.uk/bentham-project), University College London.
-- [*Journal of Bentham Studies*](https://uclpress.scienceopen.com/collection/d9fd23f6-7bde-4c1d-bfb4-052943bdf955)
-- [Centre Bentham](http://www.centrebentham.fr)
-- [Utilitarianism, website written by William MacAskill, Richard Yetter Chappell, and Darius Meissner.](http://www.utilitarianism.net)
+* [Bentham Project](https://www.ucl.ac.uk/bentham-project), University College London.
+* [*Journal of Bentham Studies*](https://uclpress.scienceopen.com/collection/d9fd23f6-7bde-4c1d-bfb4-052943bdf955)
+* [Centre Bentham](http://www.centrebentham.fr)
+* [Utilitarianism, website written by William MacAskill, Richard Yetter Chappell, and Darius Meissner.](http://www.utilitarianism.net)
 
 ## Related Entries
 
-consequentialism | economics: philosophy of | Foucault, Michel | hedonism | Mill, James | Mill, John Stuart | Mill, John Stuart: moral and political philosophy | pleasure | punishment, legal | sovereignty | utilitarianism: history of
+[consequentialism](../c/consequentialism.md) | [economics: philosophy of](../e/economics.md) | [Foucault, Michel](../f/foucault.md) | [hedonism](../h/hedonism.md) | [Mill, James](../j/james-mill.md) | [Mill, John Stuart](../m/mill.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [pleasure](../p/pleasure.md) | [punishment, legal](../l/legal-punishment.md) | [sovereignty](../s/sovereignty.md) | [utilitarianism: history of](../u/utilitarianism-history.md)
 
 ### Acknowledgments
 

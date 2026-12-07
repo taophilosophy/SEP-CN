@@ -1,4 +1,5 @@
 # Decision-Making Capacity
+
 **First published Tue Jan 15, 2008; substantive revision Fri Aug 14, 2020**
 
 *Hawkins, Jennifer, Charland, Louis C.*
@@ -266,20 +267,16 @@ In addition, decision-making capacity is becoming more and more relevant as cert
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-capacity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/decision-capacity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=decision-capacity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/decision-capacity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-capacity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/decision-capacity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=decision-capacity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/decision-capacity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mental Capacity Act 2005 (UK)](http://www.legislation.gov.uk/ukpga/2005/9/contents)
-- [Mental Capacity Act 2005 (UK) Code of Practice](https://www.gov.uk/government/publications/mental-capacity-act-code-of-practice)
+* [Mental Capacity Act 2005 (UK)](http://www.legislation.gov.uk/ukpga/2005/9/contents)
+* [Mental Capacity Act 2005 (UK) Code of Practice](https://www.gov.uk/government/publications/mental-capacity-act-code-of-practice)
 
 ## Related Entries
 
-autonomy: personal | emotion | informed consent | legal obligation and authority | practical reason | rationality | risk
+[autonomy: personal](../p/personal-autonomy.md) | [emotion](../e/emotion.md) | [informed consent](../i/informed-consent.md) | [legal obligation and authority](../l/legal-obligation.md) | [practical reason](../p/practical-reason.md) | rationality | [risk](../r/risk.md)
 
 ### Acknowledgments
 

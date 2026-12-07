@@ -2,21 +2,21 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD5Spinoza.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Spinoza on the Emotions
 
-- 1. Introduction
-- 2. Spinoza’s Influences
-- 3. The Terminology of Affects and Passions
-- 4. The Explanation of the Conatus
-- 5. The Classification of the Affects
-- 6. The Association of Affects
-- 7. The Social Character of the Affects
-- 8. Passions and Reason
-- 9. Adequate Knowledge, Freedom and Beatitude
-- 10. The Passions and Identity
-- 11. Influences on Later Authors
+* 1\. Introduction
+* 2\. Spinoza’s Influences
+* 3\. The Terminology of Affects and Passions
+* 4\. The Explanation of the Conatus
+* 5\. The Classification of the Affects
+* 6\. The Association of Affects
+* 7\. The Social Character of the Affects
+* 8\. Passions and Reason
+* 9\. Adequate Knowledge, Freedom and Beatitude
+* 10\. The Passions and Identity
+* 11\. Influences on Later Authors
 
 ### 1. Introduction
 

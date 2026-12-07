@@ -1,4 +1,5 @@
 # Fitness
+
 **First published Mon Dec 9, 2002; substantive revision Fri Sep 18, 2015**
 
 *Rosenberg, Alexander, Bouchard, Frederic*
@@ -131,11 +132,7 @@ This line of reasoning highlights the next phase of the debate. From a discussio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fitness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fitness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fitness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/fitness/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fitness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fitness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fitness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/fitness/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -143,7 +140,7 @@ This line of reasoning highlights the next phase of the debate. From a discussio
 
 ## Related Entries
 
-adaptationism | altruism: biological | biological individuals | biology: philosophy of | causation: probabilistic | Darwinism | evolution | game theory: evolutionary | genetics: ecological | genetics: molecular | genetics: population | molecular biology | natural selection | natural selection: units and levels of | teleology: teleological arguments for God’s existence | teleology: teleological notions in biology
+[adaptationism](../a/adaptationism.md) | [altruism: biological](../a/altruism-biological.md) | [biological individuals](../b/biology-individual.md) | [biology: philosophy of](../b/biology-philosophy.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [Darwinism](../d/darwinism.md) | [evolution](../e/evolution.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [genetics: ecological](../e/ecological-genetics.md) | [genetics: molecular](../m/molecular-genetics.md) | [genetics: population](../p/population-genetics.md) | [molecular biology](../m/molecular-biology.md) | [natural selection](../n/natural-selection.md) | [natural selection: units and levels of](../s/selection-units.md) | [teleology: teleological arguments for God’s existence](../t/teleological-arguments.md) | [teleology: teleological notions in biology](../t/teleology-biology.md)
 
 ### Acknowledgments
 

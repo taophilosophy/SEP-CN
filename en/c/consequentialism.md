@@ -1,4 +1,5 @@
 # Consequentialism
+
 **First published Tue May 20, 2003; substantive revision Wed Oct 4, 2023**
 
 *Sinnott-Armstrong, Walter*
@@ -209,23 +210,19 @@ Even if none of these arguments proves consequentialism, there still might be no
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentialism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consequentialism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consequentialism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consequentialism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentialism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequentialism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequentialism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequentialism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Society for Utilitarian Studies](https://www.ucl.ac.uk/bentham-project/international-society-utilitarian-studies), Philip Schofield (Law/University College of London
-- [Utilitarian Net](http://www.utilitarian.org/links/), Peter Unger (New York University)
-- [Utilitarian Resources](http://www.utilitarianism.com/)
-- [Utilitas](https://www.cambridge.org/core/journals/utilitas) (Online Journal).
-- [Utilitarianism](https://www.utilitarianism.net/), website with a textbook introduction to utilitarianism at the undergraduate level, by William MacAskill, Richard Yetter Chappell, and Darius Meissner.
+* [International Society for Utilitarian Studies](https://www.ucl.ac.uk/bentham-project/international-society-utilitarian-studies), Philip Schofield (Law/University College of London
+* [Utilitarian Net](http://www.utilitarian.org/links/), Peter Unger (New York University)
+* [Utilitarian Resources](http://www.utilitarianism.com/)
+* [Utilitas](https://www.cambridge.org/core/journals/utilitas) (Online Journal).
+* [Utilitarianism](https://www.utilitarianism.net/), website with a textbook introduction to utilitarianism at the undergraduate level, by William MacAskill, Richard Yetter Chappell, and Darius Meissner.
 
 ## Related Entries
 
-Bentham, Jeremy | consequentialism: rule | consequentializing | hedonism | Mill, John Stuart | Moore, George Edward | reasons for action: agent-neutral vs. agent-relative | Sidgwick, Henry
+[Bentham, Jeremy](../b/bentham.md) | [consequentialism: rule](../c/consequentialism-rule.md) | [consequentializing](../c/consequentializing.md) | [hedonism](../h/hedonism.md) | [Mill, John Stuart](../m/mill.md) | [Moore, George Edward](../m/moore.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [Sidgwick, Henry](../s/sidgwick.md)
 
 [^adams-1976]: Adams, R.M., 1976. “Motive Utilitarianism”, *Journal of Philosophy*, 73: 467–81.
 

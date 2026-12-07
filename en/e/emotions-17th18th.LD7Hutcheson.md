@@ -2,17 +2,17 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD7Hutcheson.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Francis Hutcheson on the Emotions
 
-- 1. Introduction
-- 2. Terminology and Classification of the Senses
-- 3. Affections and Moral Philosophy
-- 4. Psychological Arguments for Benevolence
-- 5. The Fundamental Role of Affections
-- 6. Psychology and Phenomenology of the Passions and Control Over Happiness
-- 7. Influences on Later Authors
+* 1\. Introduction
+* 2\. Terminology and Classification of the Senses
+* 3\. Affections and Moral Philosophy
+* 4\. Psychological Arguments for Benevolence
+* 5\. The Fundamental Role of Affections
+* 6\. Psychology and Phenomenology of the Passions and Control Over Happiness
+* 7\. Influences on Later Authors
 
 ### 1. Introduction
 

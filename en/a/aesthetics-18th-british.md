@@ -1,4 +1,5 @@
 # 18th Century British Aesthetics
+
 **First published Thu Jul 6, 2006; substantive revision Thu Oct 6, 2022**
 
 *Shelley, James*
@@ -201,20 +202,16 @@ Alison’s theory of taste, perhaps more than any other here considered, is apt 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-18th-british). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetics-18th-british/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetics-18th-british&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetics-18th-british/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-18th-british" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetics-18th-british/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetics-18th-british&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetics-18th-british/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Journal of Scottish Philosophy*](http://www.euppublishing.com/journal/jsp/)
-- [*Dictionary of the History of Ideas*](http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaBook/tei/DicHist1.xml&query=Dictionary%20of%20the%20History%20of%20Ideas), at the University of Virginia
+* [*Journal of Scottish Philosophy*](http://www.euppublishing.com/journal/jsp/)
+* [*Dictionary of the History of Ideas*](http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaBook/tei/DicHist1.xml&query=Dictionary%20of%20the%20History%20of%20Ideas), at the University of Virginia
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics: aesthetic judgment | aesthetics: French, in the 18th century | aesthetics: German, in the 18th century | Burke, Edmund | Hume, David: aesthetics | Reid, Thomas | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of]
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Burke, Edmund](../b/burke.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Reid, Thomas](../r/reid.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md)
 
 [^addison-1879]: Addison, J., and Steele, R., 1879, *The Spectator*, A. Chalmers (ed.), New York: D. Appleton.
 

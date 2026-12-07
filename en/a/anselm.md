@@ -1,4 +1,5 @@
 # Anselm of Canterbury
+
 **First published Thu May 18, 2000; substantive revision Sun Jul 16, 2023**
 
 *Williams, Thomas*
@@ -47,7 +48,7 @@ That “single argument” is the one that appears in chapter 2 of the *Proslogi
 
 The proper way to state Anselm’s argument is a matter of dispute, and any detailed statement of the argument will beg interpretative questions. But on a fairly neutral or consensus reading of the argument (which I shall go on to reject), Anselm’s argument goes like this. God is “that than which a greater cannot be thought”; in other words, he is a being so great, so full of metaphysical oomph, that one cannot so much as conceive of a being who would be greater than God. The Psalmist, however, tells us that “The fool has said in his heart, ‘There is no God’ ” (Psalm 14:1; 53:1). Is it possible to convince the fool that he is wrong? It is. All we need is the characterization of God as “that than which a greater cannot be thought.” The fool does at least understand that definition. But whatever is understood exists in the understanding, just as the plan of a painting he has yet to execute already exists in the understanding of the painter. So that than which a greater cannot be thought exists in the understanding. But if it exists in the understanding, it must also exist in reality. For it is greater to exist in reality than to exist merely in the understanding. Therefore, if that than which a greater can be thought existed only in the understanding, it would be possible to think of something greater than it (namely, that same being existing in reality as well). It follows, then, that if that than which a greater cannot be thought existed only in the understanding, it would not be that than which a greater cannot be thought; and that, obviously, is a contradiction. So that than which a greater cannot be thought must exist in reality, not merely in the understanding.
 
-Versions of this argument have been defended and criticized by a succession of philosophers from Anselm’s time through the present day (see [ontological arguments](https://plato.stanford.edu/entries/ontological-arguments/)). Our concern here is with Anselm’s own version, the criticism he encountered, and his response to that criticism. A monk named Gaunilo wrote a “Reply on Behalf of the Fool,” contending that Anselm’s argument gave the Psalmist’s fool no good reason at all to believe that that than which a greater cannot be thought exists in reality. Gaunilo’s most famous objection is an argument intended to be exactly parallel to Anselm’s that generates an obviously absurd conclusion. Gaunilo proposes that instead of “that than which a greater cannot be thought” we consider “that island than which a greater cannot be thought.” We understand what that expression means, so (following Anselm’s reasoning) the greatest conceivable island exists in our understanding. But (again following Anselm’s reasoning) that island must exist in reality as well; for if it did not, we could imagine a greater island – namely, one that existed in reality – and the greatest conceivable island would not be the greatest conceivable island after all. Surely, though, it is absurd to suppose that the greatest conceivable island actually exists in reality. Gaunilo concludes that Anselm’s reasoning is fallacious.
+Versions of this argument have been defended and criticized by a succession of philosophers from Anselm’s time through the present day (see [ontological arguments](../o/ontological-arguments.md)). Our concern here is with Anselm’s own version, the criticism he encountered, and his response to that criticism. A monk named Gaunilo wrote a “Reply on Behalf of the Fool,” contending that Anselm’s argument gave the Psalmist’s fool no good reason at all to believe that that than which a greater cannot be thought exists in reality. Gaunilo’s most famous objection is an argument intended to be exactly parallel to Anselm’s that generates an obviously absurd conclusion. Gaunilo proposes that instead of “that than which a greater cannot be thought” we consider “that island than which a greater cannot be thought.” We understand what that expression means, so (following Anselm’s reasoning) the greatest conceivable island exists in our understanding. But (again following Anselm’s reasoning) that island must exist in reality as well; for if it did not, we could imagine a greater island – namely, one that existed in reality – and the greatest conceivable island would not be the greatest conceivable island after all. Surely, though, it is absurd to suppose that the greatest conceivable island actually exists in reality. Gaunilo concludes that Anselm’s reasoning is fallacious.
 
 Gaunilo’s counterargument is so ingenious that it stands out as by far the most devastating criticism in his catalogue of Anselm’s errors. Not surprisingly, then, interpreters have read Anselm’s reply to Gaunilo primarily in order to find his rejoinder to the Lost Island argument. Sympathetic interpreters (such as Klima 2000 and Ward 2018)[^klima-2000][^ward-2018] have offered ways for Anselm to respond, but at least one commentator (Wolterstorff 1993)[^wolterstorff-1993] argues that Anselm offers no such rejoinder, precisely because he knew Gaunilo’s criticism was unanswerable but could not bring himself to admit that fact.
 
@@ -131,7 +132,7 @@ So the restoration of human beings to the justice they were intended to enjoy re
 References in this article to Anselm’s works use the following abbreviations:
 
 | *DLA* | = | *De libertate arbitrii* |
-| --- | --- | --- |
+| ----- | - | ----------------------- |
 | *DV* | = | *De veritate* |
 | *M* | = | *Monologion* |
 | *P* | = | *Proslogion* |
@@ -146,19 +147,15 @@ All translations are my own.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anselm). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anselm/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anselm&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/anselm/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anselm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anselm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anselm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anselm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Catholic Encyclopedia* article on Anselm](http://www.newadvent.org/cathen/01546a.htm)
+* [*Catholic Encyclopedia* article on Anselm](http://www.newadvent.org/cathen/01546a.htm)
 
 ## Related Entries
 
-Augustine of Hippo | Duns Scotus, John | free will | medieval philosophy | ontological arguments
+[Augustine of Hippo](../a/augustine.md) | [Duns Scotus, John](../d/duns-scotus.md) | [free will](../f/freewill.md) | [medieval philosophy](../m/medieval-philosophy.md) | [ontological arguments](../o/ontological-arguments.md)
 
 ## Notes（原文脚注）
 

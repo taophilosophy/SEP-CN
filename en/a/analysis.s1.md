@@ -2,7 +2,7 @@
 
 > （《analysis》词条补充材料，源：plato.stanford.edu/entries/analysis/s1.html）
 
-#### Supplement to Analysis
+## Supplement to Analysis
 
 ## Definitions and Descriptions of Analysis
 
@@ -10,86 +10,86 @@
 
 This supplement collects together various definitions and descriptions of analysis that have been offered in the history of philosophy (including all the classic ones), to indicate the range of different conceptions and the issues that arise. (There are also some remarks on related topics such as analyticity, definition, and methodology more generally.) In most cases, abbreviated references are given; full details can be found in the Annotated Bibliography on Analysis, in the section mentioned in curly brackets after the relevant definition or description. Where there is more than one passage quoted from a particular author, passages are numbered in chronological order of composition (as far as that can be determined).
 
-- 1. Definitions of Analysis
-- *Cambridge Dictionary of Philosophy*, 1999, ed. Robert Audi
-- *Concise Oxford Dictionary*, 1976, ed. J. B. Sykes
-- *Dictionary of Philosophy and Psychology*, 1925, ed. James Mark Baldwin
-- *A Kant Dictionary*, 1995, by Howard Caygill
-- *Oxford Dictionary of Philosophy*, 1996, by Simon Blackburn
-- *Philosophielexikon*, 1997, ed. A. Hügli and P. Lübcke
-- *Routledge Encyclopedia of Philosophy*, 1998, entry under ‘Analytical Philosophy’ by Thomas Baldwin
-- *Routledge Encyclopedia of Philosophy*, 1998, entry under ‘Conceptual Analysis’ by Robert Hanna
-- 2. Descriptions of Analysis
-- Alexander of Aphrodisias
-- Al-Fārābī, Abū Naṣr Muḥammad
-- Aristotle
-- Arnauld, Antoine and Nicole, Pierre
-- Ayer, A. J.
-- Beaney, Michael
-- Bentham, Jeremy
-- Bergson, Henri
-- Black, Max
-- Bos, Henk J. M.
-- Bradley, F. H.
-- Brandom, Robert B.
-- Carnap, Rudolf
-- Cassirer, Ernst
-- Cohen, L. Jonathan
-- Collingwood, R. G.
-- Dai Zhen
-- Davidson, Donald
-- De Chardin, Teilhard
-- Derrida, Jacques
-- Descartes, René
-- DeStaël, Germaine
-- Euclid
-- Fazang
-- Frege, Gottlob
-- Ganeri, Jonardon
-- Gautama
-- Geertz, Clifford
-- Günderrode, Karoline von
-- Hegel, Georg W.F.
-- Heidegger, Martin
-- Hobbes, Thomas
-- Hodges, Wilfrid
-- Holton, Gerald
-- Husserl, Edmund
-- Ibn Rushd, Abū al-Walīd Muḥammad ibn Aḥmad
-- Ibn Sinān, Ibrāhim
-- Kant, Immanuel
-- Lakatos, Imre
-- Lambert, Johann Heinrich
-- Leibniz, Gottfried Wilhelm
-- Lichtenberg, Georg Christoph
-- Locke, John
-- Lodge, David
-- Matilal, Bimal Krishna
-- Mendelssohn, Moses
-- Moore, G. E.
-- Newton, Isaac
-- Nietzsche, Friedrich
-- Pappus
-- Plato
-- Poincaré, Jules Henri
-- Polya, George
-- Proclus
-- Quine, W.V.O.
-- Rorty, Richard
-- Rosen, Stanley
-- Russell, Bertrand
-- Ryle, Gilbert
-- Schiller, Friedrich
-- Sellars, Wilfrid
-- Soames, Scott
-- Staal, J. F.
-- Stebbing, L. Susan
-- Strawson, F. Peter
-- Urmson, J. O.
-- Westerhoff, Jan
-- Whitehead, Alfred North
-- Wilson, John Cook
-- Wittgenstein, Ludwig
+* 1\. Definitions of Analysis
+* *Cambridge Dictionary of Philosophy*, 1999, ed. Robert Audi
+* *Concise Oxford Dictionary*, 1976, ed. J. B. Sykes
+* *Dictionary of Philosophy and Psychology*, 1925, ed. James Mark Baldwin
+* *A Kant Dictionary*, 1995, by Howard Caygill
+* *Oxford Dictionary of Philosophy*, 1996, by Simon Blackburn
+* *Philosophielexikon*, 1997, ed. A. Hügli and P. Lübcke
+* *Routledge Encyclopedia of Philosophy*, 1998, entry under ‘Analytical Philosophy’ by Thomas Baldwin
+* *Routledge Encyclopedia of Philosophy*, 1998, entry under ‘Conceptual Analysis’ by Robert Hanna
+* 2\. Descriptions of Analysis
+* Alexander of Aphrodisias
+* Al-Fārābī, Abū Naṣr Muḥammad
+* Aristotle
+* Arnauld, Antoine and Nicole, Pierre
+* Ayer, A. J.
+* Beaney, Michael
+* Bentham, Jeremy
+* Bergson, Henri
+* Black, Max
+* Bos, Henk J. M.
+* Bradley, F. H.
+* Brandom, Robert B.
+* Carnap, Rudolf
+* Cassirer, Ernst
+* Cohen, L. Jonathan
+* Collingwood, R. G.
+* Dai Zhen
+* Davidson, Donald
+* De Chardin, Teilhard
+* Derrida, Jacques
+* Descartes, René
+* DeStaël, Germaine
+* Euclid
+* Fazang
+* Frege, Gottlob
+* Ganeri, Jonardon
+* Gautama
+* Geertz, Clifford
+* Günderrode, Karoline von
+* Hegel, Georg W.F.
+* Heidegger, Martin
+* Hobbes, Thomas
+* Hodges, Wilfrid
+* Holton, Gerald
+* Husserl, Edmund
+* Ibn Rushd, Abū al-Walīd Muḥammad ibn Aḥmad
+* Ibn Sinān, Ibrāhim
+* Kant, Immanuel
+* Lakatos, Imre
+* Lambert, Johann Heinrich
+* Leibniz, Gottfried Wilhelm
+* Lichtenberg, Georg Christoph
+* Locke, John
+* Lodge, David
+* Matilal, Bimal Krishna
+* Mendelssohn, Moses
+* Moore, G. E.
+* Newton, Isaac
+* Nietzsche, Friedrich
+* Pappus
+* Plato
+* Poincaré, Jules Henri
+* Polya, George
+* Proclus
+* Quine, W.V.O.
+* Rorty, Richard
+* Rosen, Stanley
+* Russell, Bertrand
+* Ryle, Gilbert
+* Schiller, Friedrich
+* Sellars, Wilfrid
+* Soames, Scott
+* Staal, J. F.
+* Stebbing, L. Susan
+* Strawson, F. Peter
+* Urmson, J. O.
+* Westerhoff, Jan
+* Whitehead, Alfred North
+* Wilson, John Cook
+* Wittgenstein, Ludwig
 
 ### 1. Definitions of Analysis
 

@@ -1,4 +1,5 @@
 # Jane Addams
+
 **First published Wed Jun 7, 2006; substantive revision Tue Aug 11, 2026**
 
 *Hamington, Maurice*
@@ -181,26 +182,22 @@ Abbreviations of Addams’ principal works referred to in this article appear in
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=addams-jane). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/addams-jane/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=addams-jane&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/addams-jane/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=addams-jane" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/addams-jane/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=addams-jane&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/addams-jane/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Jane Addams Hull-House Museum](http://www.uic.edu/jaddams/hull/hull_house.html)
-- [Jane Addams Nobel Peace Prize](http://www.nobelprize.org/nobel_prizes/peace/laureates/1931/addams-bio.html)
-- [Jane Addams Papers Project](http://janeaddams.ramapo.edu/)
-- [The Society for the Advancement of American Philosophy](http://www.american-philosophy.org)
-- [Swarthmore College Peace Collection](http://www.swarthmore.edu/library/peace/)
-- [Urban Experience Hull-House Photogram Collection 1900-1950, University of Illinois Chicago](https://explore.chicagocollections.org/ead/uic/25/nk66/)
-- [Hull-House Oral History collection University of Illinois Chicago](https://archivesspace.uic.edu/repositories/2/resources/1237)
-- [Women’s International League for Peace and Freedom](http://www.wilpf.org/)
+* [Jane Addams Hull-House Museum](http://www.uic.edu/jaddams/hull/hull_house.html)
+* [Jane Addams Nobel Peace Prize](http://www.nobelprize.org/nobel_prizes/peace/laureates/1931/addams-bio.html)
+* [Jane Addams Papers Project](http://janeaddams.ramapo.edu/)
+* [The Society for the Advancement of American Philosophy](http://www.american-philosophy.org)
+* [Swarthmore College Peace Collection](http://www.swarthmore.edu/library/peace/)
+* [Urban Experience Hull-House Photogram Collection 1900-1950, University of Illinois Chicago](https://explore.chicagocollections.org/ead/uic/25/nk66/)
+* [Hull-House Oral History collection University of Illinois Chicago](https://archivesspace.uic.edu/repositories/2/resources/1237)
+* [Women’s International League for Peace and Freedom](http://www.wilpf.org/)
 
 ## Related Entries
 
-Dewey, John | Dewey, John: political philosophy | feminist philosophy, approaches: pragmatism | feminist philosophy, interventions: ethics | feminist philosophy, interventions: history of philosophy | feminist philosophy, interventions: social epistemology | feminist philosophy, topics: perspectives on class and work | James, William | Mead, George Herbert | Peirce, Charles Sanders | Royce, Josiah
+[Dewey, John](../d/dewey.md) | [Dewey, John: political philosophy](../d/dewey-political.md) | [feminist philosophy, approaches: pragmatism](../f/femapproach-pragmatism.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [James, William](../j/james.md) | [Mead, George Herbert](../m/mead.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Royce, Josiah](../r/royce.md)
 
 ## Notes（原文脚注）
 

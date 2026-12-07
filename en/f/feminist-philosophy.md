@@ -1,11 +1,12 @@
 # Feminist Philosophy
+
 **First published Thu Jun 28, 2018; substantive revision Fri Jul 14, 2023**
 
 *McAfee, Noëlle, Garry, Ann, Superson, Anita, Grasswick, Heidi, Khader, Serene*
 
 This entry provides an introduction to the feminist philosophy section of the Stanford Encyclopedia of Philosophy (SEP). Overseen by a board of feminist philosophers, this section primarily takes up feminist philosophy of the twentieth and twenty-first century. It has three subsections of entries (as can be seen in Table of Contents under “feminist philosophy”): (1) approaches to feminist philosophy, (2) feminist interventions in philosophy, and (3) feminist philosophical topics. By “approaches to feminist philosophy” we mean the main philosophical approaches such as analytic, continental, psychoanalytic, pragmatist, and various intersections. We see these as *methodologies* that can be fruitfully employed to engage philosophically isssues of feminist concern. The second group of entries, feminist interventions in philosophy, includes entries on how feminist philosophers have intervened in and begun to transform traditional philosopical areas such as aesthetics, ethics, the history of philosophy, metaphysics, and political philosophy. Entries in the third group, feminist philosophical topics, take up concepts and matters that traditional philosophy has either overlooked or undertheorized, including autonomy, the body, objectification, sex and gender, and reproduction. In short, this third group of entries shows how feminist philosophers have rendered philosophical previously un-problematized topics, such as the body, class and work, disability, the family, human trafficking, reproduction, the self, sex work, and sexuality. Entries in this third group also show how a particularly feminist lens refashions issues of globalization, human rights, popular culture, race and racism, and science. Following a brief overview of feminism as a political and intellectual movement, we provide an overview of these three parts of the feminist section of the SEP.
 
-In addition to the feminist philosophy section of the SEP, there are also a number of entries on women in the history of philosophy, for example, on Mary Wollstonecraft, Mary Astell, Jane Addams, Rosa Luxemburg, Simone de Beauvoir, Iris Murdoch, and others. Additionally, dozens of other entries throughout the SEP discuss facets of feminist philosophy, including, to name just a handful, the entries on global justice, respect, contemporary Africana philosophy, multiculturalism, privacy, and Latinx philosophy.
+In addition to the feminist philosophy section of the SEP, there are also a number of entries on women in the history of philosophy, for example, on [Mary Wollstonecraft](../w/wollstonecraft.md), [Mary Astell](../a/astell.md), [Jane Addams](../a/addams-jane.md), [Rosa Luxemburg](../l/luxemburg.md), [Simone de Beauvoir](../b/beauvoir.md), [Iris Murdoch](../m/murdoch.md), and others. Additionally, dozens of other entries throughout the SEP discuss facets of feminist philosophy, including, to name just a handful, the entries on [global justice](../j/justice-global.md), [respect](../r/respect.md), [contemporary Africana philosophy](../a/africana-contemporary.md), [multiculturalism](../m/multiculturalism.md), [privacy](../p/privacy.md), and [Latinx philosophy](../l/latinx.md).
 
 ## 1. What is Feminism?
 
@@ -21,13 +22,13 @@ Although the term *feminism* has a history in English linked with women’s acti
 
 Much has been made of the methodological differences or “divides” between various philosophical traditions, namely analytic and continental, but also pragmatist and psychoanalytic. But throughout these entries the reader will find a continuity of descriptions on the meaning of feminism, even with the heterogeneity of the philosophical methodologies these entries’ authors employ. The entry on feminist ethics, written by the analytic feminist philosopher Kathryn Norlock, describes that field in a way that is agreeable to almost any feminist philosopher:
 
-> *Feminist Ethics* aims “to understand, criticize, and correct” how gender operates within our moral beliefs and practices (Lindemann 2005, 11) and our methodological approaches to ethical theory. More specifically, feminist ethicists aim to understand, criticize, and correct: (1) the binary view of gender, (2) the privilege historically available to men, and/or (3) the ways that views about gender maintain oppressive social orders or practices that harm others, especially girls and women who historically have been subordinated along gendered dimensions including sexuality and gender-identity. (entry on feminist ethics, introduction)
+> *Feminist Ethics* aims “to understand, criticize, and correct” how gender operates within our moral beliefs and practices (Lindemann 2005, 11) and our methodological approaches to ethical theory. More specifically, feminist ethicists aim to understand, criticize, and correct: (1) the binary view of gender, (2) the privilege historically available to men, and/or (3) the ways that views about gender maintain oppressive social orders or practices that harm others, especially girls and women who historically have been subordinated along gendered dimensions including sexuality and gender-identity. (entry on [feminist ethics](../f/feminism-ethics.md), introduction)
 
-Likewise, the entry on feminist perspectives on power, written by the critical theorist Amy Allen, proposes the idea that “although any general definition of feminism would no doubt be controversial, it seems undeniable that much work in feminist theory is devoted to the tasks of critiquing gender subordination, analyzing its intersections with other forms of subordination such as racism, heterosexism, and class oppression, and envisioning prospects for individual and collective resistance and emancipation.” (entry on feminist perspectives on power, introduction)
+Likewise, the entry on feminist perspectives on power, written by the critical theorist Amy Allen, proposes the idea that “although any general definition of feminism would no doubt be controversial, it seems undeniable that much work in feminist theory is devoted to the tasks of critiquing gender subordination, analyzing its intersections with other forms of subordination such as racism, heterosexism, and class oppression, and envisioning prospects for individual and collective resistance and emancipation.” (entry on [feminist perspectives on power](../f/feminist-power.md), introduction)
 
 Even with general overall shared commitments about the meaning of feminism, numerous differences among feminist philosophers do show up in the array of arenas outlined in this section of the SEP. Some of these may be due to different methodological approaches (whether, for example, continental or analytic), but others show up because of different ontological commitments (such as the category of woman) and beliefs about what kind of political and moral remedies should be sought.
 
-Nonetheless, over the decades there has been a lot of frustration, perhaps because as philosophers these feminist theorists often want to get to the (one) truth of the matter, for example, what is “a woman”? What is freedom? What is autonomy? Yet so far any search for a unified or unifying theory of feminism has yet to bear fruit. Consider the seemingly unproblematic claim that feminism is a commitment to women’s equal rights. Perhaps it is, but framing it this way comes with its own presuppositions. The first is that feminism is committed to a liberal model of politics. Although most feminists would probably agree that there is some sense of rights on which achieving equal rights for women is a necessary condition for feminism to succeed, most would also argue that this would not be sufficient. This is because women’s oppression under male domination rarely if ever consists solely in depriving women of political and legal rights, but also extends into the structure of our society and the content of our culture, and the workings of languages and how they shape perceptions and permeate our consciousness (e.g., Bartky 1988, Postl 2017)[^bartky-1988][^postl-2017]. A second presupposition is that there is some clear and universal definition of what it is to be a woman. The SEP entry, Feminist Perspectives on Sex and Gender, gives a rich overview of what is problematic about this supposition. Any attempt to define “woman,” according to Judith Butler, is also an attempt to exclude some from that category. More recently this debate shows up in discussions about nonbinary and trans people. Previously, it showed up in suppositions that the typical subject of feminism was white and middle class. While feminism would be easier to theorize if it were clear who its subject is, any attempt to define it runs into trouble. (see the entry on feminist perspectives on trans issues)
+Nonetheless, over the decades there has been a lot of frustration, perhaps because as philosophers these feminist theorists often want to get to the (one) truth of the matter, for example, what is “a woman”? What is freedom? What is autonomy? Yet so far any search for a unified or unifying theory of feminism has yet to bear fruit. Consider the seemingly unproblematic claim that feminism is a commitment to women’s equal rights. Perhaps it is, but framing it this way comes with its own presuppositions. The first is that feminism is committed to a liberal model of politics. Although most feminists would probably agree that there is some sense of rights on which achieving equal rights for women is a necessary condition for feminism to succeed, most would also argue that this would not be sufficient. This is because women’s oppression under male domination rarely if ever consists solely in depriving women of political and legal rights, but also extends into the structure of our society and the content of our culture, and the workings of languages and how they shape perceptions and permeate our consciousness (e.g., Bartky 1988, Postl 2017)[^bartky-1988][^postl-2017]. A second presupposition is that there is some clear and universal definition of what it is to be a woman. The SEP entry, Feminist Perspectives on Sex and Gender, gives a rich overview of what is problematic about this supposition. Any attempt to define “woman,” according to Judith Butler, is also an attempt to exclude some from that category. More recently this debate shows up in discussions about nonbinary and trans people. Previously, it showed up in suppositions that the typical subject of feminism was white and middle class. While feminism would be easier to theorize if it were clear who its subject is, any attempt to define it runs into trouble. (see the entry on [feminist perspectives on trans issues](../f/feminism-trans.md))
 
 Is there any point, then, in asking what feminism is? Rather than looking for a unified field theory of feminism, perhaps feminism can be identified as an engagement precisely where there are contradictions over questions of freedom, identity, and agency. These contradictions are not just logical ones but also historical ones. For example, the question of women’s political equality to men arose precisely at those historical moments when “all men” came to be deemed as equal (McAfee 2021)[^mcafee-2021]. During the French Revolution, the French settled the matter by saying that “men” meant men and not women. In the American Revolution, “men” was not so clearly gendered but it was certainly raced as white. Equality becomes an issue precisely where there is a disjunct between what seems to be the case normatively and what is happening empirically. Questions about the category of women arise in the context of political diversity and biological malleability, where peoples of many cultures mingle and sexual or gender identity can be altered. Feminist debates over pornography and sex work become heated in the context, respectively, of a free press and economic precarity. In short, feminist inquiry arises in the context of disagreement and contradiction and it produces new ways of approaching issues and asking questions. Thus, that it lacks a cohesive set of answers may be beside the point.
 
@@ -49,25 +50,25 @@ Important feminist philosophical work has emerged from all the current major phi
 
 As the SEP continues to grow, we anticipate that this subsection on approaches to feminism will expand to address other traditions, including Black feminism. But for now, here are links to entries in this subsection:
 
-- analytic feminism
-- continental feminism
-- Latin American feminism
-- pragmatist feminism
-- intersections between pragmatist and continental feminism
-- intersections between analytic and continental feminism
-- psychoanalytic feminism
+* [analytic feminism](../f/femapproach-analytic.md)
+* [continental feminism](../f/femapproach-continental.md)
+* [Latin American feminism](../f/feminism-latin-america.md)
+* [pragmatist feminism](../f/femapproach-pragmatism.md)
+* [intersections between pragmatist and continental feminism](../f/femapproach-prag-cont.md)
+* [intersections between analytic and continental feminism](../f/femapproach-analy-cont.md)
+* [psychoanalytic feminism](../f/feminism-psychoanalysis.md)
 
-Though not included along with these in the table of contents, another relevant approach can be found in the entry on gender in Confucian philosophy.
+Though not included along with these in the table of contents, another relevant approach can be found in the entry on [gender in Confucian philosophy](../c/confucian-gender.md).
 
-All these approaches share a set of feminist commitments and an overarching criticism of institutions, presuppositions, and practices that have historically favored men over women. They also share a general critique of claims to universality and objectivity that ignore male-dominated theories’ own particularity and specificity. Feminist philosophies of almost any philosophical orientation will be much more perspectival, historical, contextual, and focused on lived experience than their non-feminist counterparts. Unlike mainstream philosophers who can seriously consider the philosophical conundrums of brains in a vat, feminist philosophers always start by seeing people as embodied. Feminists have also argued for the reconfiguration of accepted structures and problems of philosophy. For example, feminists have not only rejected the privileging of epistemological concerns over moral and political concerns common to much of philosophy, they have argued that these two areas of concern are inextricably intertwined. Part 2 of the entry on analytic feminism lays out other areas of commonality across these various approaches. For one, feminist philosophers generally agree that philosophy is a powerful tool for, as Ann Garry states in that entry, “understanding ourselves and our relations to each other, to our communities, and to the state; to appreciate the extent to which we are counted as knowers and moral agents; [and] to uncover the assumptions and methods of various bodies of knowledge.” As such, philosophy is also a powerful tool for understanding how gender itself has been constructed, that is, why and to whose benefit it is to construct some people as lesser and less capable than others. Along these lines, feminist philosophers are keenly attuned to male biases at work in the history of philosophy, such as those regarding “the nature of woman” and supposed value neutrality, which on inspection is hardly neutral at all. Claims to universality, feminist philosophers have found, are usually made from a very specific and particular point of view, contrary to their manifest assertions. Another orientation that feminist philosophers generally share is a commitment to normativity and social change; they are never content to analyze things just as they are but instead look for ways to overcome oppressive practices and institutions.
+All these approaches share a set of feminist commitments and an overarching criticism of institutions, presuppositions, and practices that have historically favored men over women. They also share a general critique of claims to universality and objectivity that ignore male-dominated theories’ own particularity and specificity. Feminist philosophies of almost any philosophical orientation will be much more perspectival, historical, contextual, and focused on lived experience than their non-feminist counterparts. Unlike mainstream philosophers who can seriously consider the philosophical conundrums of brains in a vat, feminist philosophers always start by seeing people as embodied. Feminists have also argued for the reconfiguration of accepted structures and problems of philosophy. For example, feminists have not only rejected the privileging of epistemological concerns over moral and political concerns common to much of philosophy, they have argued that these two areas of concern are inextricably intertwined. Part 2 of the entry on [analytic feminism](../f/femapproach-analytic.md) lays out other areas of commonality across these various approaches. For one, feminist philosophers generally agree that philosophy is a powerful tool for, as Ann Garry states in that entry, “understanding ourselves and our relations to each other, to our communities, and to the state; to appreciate the extent to which we are counted as knowers and moral agents; [and] to uncover the assumptions and methods of various bodies of knowledge.” As such, philosophy is also a powerful tool for understanding how gender itself has been constructed, that is, why and to whose benefit it is to construct some people as lesser and less capable than others. Along these lines, feminist philosophers are keenly attuned to male biases at work in the history of philosophy, such as those regarding “the nature of woman” and supposed value neutrality, which on inspection is hardly neutral at all. Claims to universality, feminist philosophers have found, are usually made from a very specific and particular point of view, contrary to their manifest assertions. Another orientation that feminist philosophers generally share is a commitment to normativity and social change; they are never content to analyze things just as they are but instead look for ways to overcome oppressive practices and institutions.
 
-Such questioning of the problems of mainstream approaches to philosophy has often led to feminists using methods and approaches from more than one philosophical tradition. As Ann Garry notes in Part 3 of the entry on analytic feminism (2017), it is not uncommon to find analytic feminists drawing on non-analytic figures such as Beauvoir, Foucault, or Butler; and because of their motivation to communicate with other feminists, they are more motivated than other philosophers “to search for methodological cross-fertilization.” Moreover, feminist philosophers are generally inclined to incorporate the perspectives of all those who have been oppressed.
+Such questioning of the problems of mainstream approaches to philosophy has often led to feminists using methods and approaches from more than one philosophical tradition. As Ann Garry notes in Part 3 of the entry on [analytic feminism](../f/femapproach-analytic.md) (2017), it is not uncommon to find analytic feminists drawing on non-analytic figures such as Beauvoir, Foucault, or Butler; and because of their motivation to communicate with other feminists, they are more motivated than other philosophers “to search for methodological cross-fertilization.” Moreover, feminist philosophers are generally inclined to incorporate the perspectives of all those who have been oppressed.
 
 Even with their common and overlapping orientations, the differences between the various philosophical approaches to feminism are significant, especially in terms of styles of writing, influences, and overall expectations about what philosophy can and should achieve. Analytic feminist philosophy tends to value analysis and argumentation, though anyone trained in philosophy does so as well. Continental feminist theory puts more emphasis on interpretation and deconstruction, and pragmatist feminism values lived experience and exploration. Coming out of a post-Hegelian tradition, both continental and pragmatist philosophers usually suspect that “truth,” whatever that is, emerges and develops historically. They tend to share with Nietzsche the view that truth claims often mask power plays. Yet where continental and pragmatist philosophers are generally wary about notions of truth, analytic feminists tend to argue that the way to “counter sexism and androcentrism is through forming a clear conception of and pursuing truth, logical consistency, objectivity, rationality, justice, and the good.” (Cudd 1996: 20)[^cudd-1996].
 
-These differences and intersections play out in the ways that various feminists engage topics of common concern. One key area of intersection, noted by Georgia Warnke, is the appropriation of psychoanalytic theory, with Anglo-American feminists generally adopting object-relations theories and continental feminists drawing more on Lacan and contemporary French psychoanalytic theory, though this is already beginning to change as it becomes clearer that continental psychoanalytic theory is also interested, via Julia Kristeva and Melanie Klein, in object-relations theory (see the entry on intersections between analytic and continental feminism). The importance of psychoanalytic approaches is also underscored in Shannon Sullivan’s entry on intersections between pragmatist and continental feminism. Given the importance of psychoanalytic feminism for all three traditions, a separate essay on this approach to feminist theory is included in this section.
+These differences and intersections play out in the ways that various feminists engage topics of common concern. One key area of intersection, noted by Georgia Warnke, is the appropriation of psychoanalytic theory, with Anglo-American feminists generally adopting object-relations theories and continental feminists drawing more on Lacan and contemporary French psychoanalytic theory, though this is already beginning to change as it becomes clearer that continental psychoanalytic theory is also interested, via Julia Kristeva and Melanie Klein, in object-relations theory (see the entry on [intersections between analytic and continental feminism](../f/femapproach-analy-cont.md)). The importance of psychoanalytic approaches is also underscored in Shannon Sullivan’s entry on [intersections between pragmatist and continental feminism](../f/femapproach-prag-cont.md). Given the importance of [psychoanalytic feminism](../f/feminism-psychoanalysis.md) for all three traditions, a separate essay on this approach to feminist theory is included in this section.
 
-No topic is more central to feminist philosophy than sex and gender, but even here many variations on the theme flourish. Where analytic feminism, with its critique of essentialism, holds the sex/gender distinction practically as an article of faith (see the entry on feminist perspectives on sex and gender and Chanter 2009)[^chanter-2009], continental feminists tend to suspect either (1) that even the supposedly purely biological category of sex is itself socially constituted (Butler 1990 and 1993)[^butler-1990][^butler-1993] or (2) that sexual difference itself needs to be valued and theorized (see especially Cixous 1976 and Irigaray 1974)[^cixous-1976][^irigaray-1974].
+No topic is more central to feminist philosophy than sex and gender, but even here many variations on the theme flourish. Where analytic feminism, with its critique of essentialism, holds the sex/gender distinction practically as an article of faith (see the entry on [feminist perspectives on sex and gender](../f/feminism-gender.md) and Chanter 2009), continental feminists tend to suspect either (1) that even the supposedly purely biological category of sex is itself socially constituted (Butler 1990 and 1993)[^butler-1990][^butler-1993] or (2) that sexual difference itself needs to be valued and theorized (see especially Cixous 1976 and Irigaray 1974)[^cixous-1976][^irigaray-1974].
 
 Despite the variety of different approaches, styles, societies, and orientations, feminist philosophers’ commonalities are greater than their differences. Many will borrow freely from each other and find that other orientations contribute to their own work. Even the differences over sex and gender add to a larger conversation about the impact of culture and society on bodies, experience, and pathways for change.
 
@@ -77,45 +78,45 @@ Philosophers who are feminists have, in their work in traditional fields of stud
 
 Entries under the heading of feminist interventions include the following:
 
-- feminist aesthetics
-- feminist bioethics
-- feminist environmental philosophy
-- feminist epistemology and philosophy of science
-- feminist ethics
-- feminist history of philosophy
-- liberal feminism
-- feminist metaphysics
-- feminist moral psychology
-- feminist philosophy of biology
-- feminist philosophy of language
-- feminist philosophy of law
-- feminist philosophy of religion
-- feminist political philosophy
-- feminist social epistemology
+* [feminist aesthetics](../f/feminism-aesthetics.md)
+* [feminist bioethics](../f/feminist-bioethics.md)
+* [feminist environmental philosophy](../f/feminism-environmental.md)
+* [feminist epistemology and philosophy of science](../f/feminism-epistemology.md)
+* [feminist ethics](../f/feminism-ethics.md)
+* [feminist history of philosophy](../f/feminism-femhist.md)
+* [liberal feminism](../f/feminism-liberal.md)
+* [feminist metaphysics](../f/feminism-metaphysics.md)
+* [feminist moral psychology](../f/feminism-moralpsych.md)
+* [feminist philosophy of biology](../f/feminist-philosophy-biology.md)
+* [feminist philosophy of language](../f/feminism-language.md)
+* [feminist philosophy of law](../f/feminism-law.md)
+* [feminist philosophy of religion](../f/feminist-religion.md)
+* [feminist political philosophy](../f/feminism-political.md)
+* [feminist social epistemology](../f/feminist-social-epistemology.md)
 
 ## 5. Topics in Feminism
 
-Feminist critical attention to philosophical practices has revealed the inadequacy of dominant philosophical tropes as well as the need to turn philosophical attention to things that had previously gone unattended. For example, feminists working from the perspective of women’s lives have been influential in bringing philosophical attention to the phenomenon of care and care-giving (Ruddick 1989; Held 1995, 2007; Hamington 2006)[^hamington-2006][^held-1995][^held-2007][^ruddick-1989], dependency (Kittay 1999)[^kittay-1999], disability (Wilkerson 2002; Carlson 2009)[^carlson-2009][^wilkerson-2002], women’s labor (Waring 1999; Delphy 1984; Harley 2007)[^delphy-1984][^harley-2007][^waring-1999], the devaluation of women’s testimonies (see the entry on feminist epistemology and philosophy of science), and scientific bias and objectivity (Longino 1990)[^longino-1990]. In doing so they have revealed weaknesses in existing ethical, political, and epistemological theories. More generally, feminists have called for inquiry into what are typically considered “private” practices and personal concerns, such as the family, sexuality, and the body, in order to balance what has seemed to be a masculine pre-occupation with “public” and impersonal matters. Philosophy presupposes interpretive tools for understanding our everyday lives; feminist work in articulating additional dimensions of experience and aspects of our practices is invaluable in demonstrating the bias in existing tools, and in the search for better ones.
+Feminist critical attention to philosophical practices has revealed the inadequacy of dominant philosophical tropes as well as the need to turn philosophical attention to things that had previously gone unattended. For example, feminists working from the perspective of women’s lives have been influential in bringing philosophical attention to the phenomenon of care and care-giving (Ruddick 1989; Held 1995, 2007; Hamington 2006)[^hamington-2006][^held-1995][^held-2007][^ruddick-1989], dependency (Kittay 1999)[^kittay-1999], disability (Wilkerson 2002; Carlson 2009)[^carlson-2009][^wilkerson-2002], women’s labor (Waring 1999; Delphy 1984; Harley 2007)[^delphy-1984][^harley-2007][^waring-1999], the devaluation of women’s testimonies (see the entry on [feminist epistemology and philosophy of science](../f/feminism-epistemology.md)), and scientific bias and objectivity (Longino 1990)[^longino-1990]. In doing so they have revealed weaknesses in existing ethical, political, and epistemological theories. More generally, feminists have called for inquiry into what are typically considered “private” practices and personal concerns, such as the family, sexuality, and the body, in order to balance what has seemed to be a masculine pre-occupation with “public” and impersonal matters. Philosophy presupposes interpretive tools for understanding our everyday lives; feminist work in articulating additional dimensions of experience and aspects of our practices is invaluable in demonstrating the bias in existing tools, and in the search for better ones.
 
 Feminist explanations of sexism and accounts of sexist practices also raise issues that are within the domain of traditional philosophical inquiry. For example, in thinking about care, feminists have asked questions about the nature of the self; in thinking about gender, feminists have asked what the relationship is between the natural and the social; in thinking about sexism in science, feminists have asked what should count as knowledge. In some such cases, mainstream philosophical accounts provide useful tools; in other cases, alternative proposals have seemed more promising.
 
 In the sub-entries included under “feminism (topics)” in the Table of Contents to this *Encyclopedia*, authors survey some of the recent feminist work on a topic, highlighting the issues that are of particular relevance to philosophy. These entries are:
 
-- feminist perspectives on argumentation
-- feminist perspectives on autonomy
-- feminist perspectives on class and work
-- feminist perspectives on disability
-- feminist perspectives on globalization
-- feminist perspectives on objectification
-- feminist perspectives on power
-- feminist perspectives on rape
-- feminist perspectives on reproduction and the family
-- feminist perspectives on science
-- feminist perspectives on sex and gender
-- feminist perspectives on sex markets
-- feminist perspectives on the body
-- feminist perspectives on the self
-- feminist perspectives on trans issues
+* feminist perspectives on argumentation
+* [feminist perspectives on autonomy](../f/feminism-autonomy.md)
+* [feminist perspectives on class and work](../f/feminism-class.md)
+* [feminist perspectives on disability](../f/feminism-disability.md)
+* [feminist perspectives on globalization](../f/feminism-globalization.md)
+* [feminist perspectives on objectification](../f/feminism-objectification.md)
+* [feminist perspectives on power](../f/feminist-power.md)
+* [feminist perspectives on rape](../f/feminism-rape.md)
+* [feminist perspectives on reproduction and the family](../f/feminism-family.md)
+* [feminist perspectives on science](../f/feminist-science.md)
+* [feminist perspectives on sex and gender](../f/feminism-gender.md)
+* [feminist perspectives on sex markets](../f/feminist-sex-markets.md)
+* [feminist perspectives on the body](../f/feminist-body.md)
+* [feminist perspectives on the self](../f/feminism-self.md)
+* [feminist perspectives on trans issues](../f/feminism-trans.md)
 
 See also the entries in the Related Entries section below.
 
@@ -125,11 +126,7 @@ See also the entries in the Related Entries section below.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminist-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminist-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminist-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminist-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminist-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminist-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -137,84 +134,84 @@ Resources listed below have been chosen to provide only a springboard into the h
 
 ### General
 
-- [Feminist Theory Website](http://www.cddc.vt.edu/feminism/)
-- [Women and Social Movements in the US: 1600–2000](http://womhist.alexanderstreet.com/)
-- [The Path of the Women’s Rights Movement: Detailed Timeline 1848–1997](http://www.ibiblio.org/prism/mar98/path.html)
-- [Documenting Difference: An Illustrated & Annotated Anthology of Documents on Race, Class, Gender & Ethnicity in the United States](http://faculty.uml.edu/sgallagher/DocumentingDifferenceWeb.htm)
-- [Race, Gender, and Affirmative Action Resource Page](http://www-personal.umich.edu./%7Eeandersn/biblio.htm)
+* [Feminist Theory Website](http://www.cddc.vt.edu/feminism/)
+* [Women and Social Movements in the US: 1600–2000](http://womhist.alexanderstreet.com/)
+* [The Path of the Women’s Rights Movement: Detailed Timeline 1848–1997](http://www.ibiblio.org/prism/mar98/path.html)
+* [Documenting Difference: An Illustrated & Annotated Anthology of Documents on Race, Class, Gender & Ethnicity in the United States](http://faculty.uml.edu/sgallagher/DocumentingDifferenceWeb.htm)
+* [Race, Gender, and Affirmative Action Resource Page](http://www-personal.umich.edu./%7Eeandersn/biblio.htm)
 
 ### Associations
 
-- [The Society for Women in Philosophy (SWIP)](http://www.uh.edu/~cfreelan/SWIP/)
-- [Association for Feminist Ethics and Social Theory (FEAST)](http://www.afeast.org/)
-- Feminist Epistemology, Metaphysics, Methodology, and Science Studies (FEMMSS) [http://femmss.org/](http://depts.washington.edu/femmss/)
-- [Feminist Theory Website (Introduction)](http://www.cddc.vt.edu/feminism/enin.html)
-- [philoSOPHIA: A Feminist Society](http://www.philosophiafeministsociety.com/)
-- [Society for Analytical Feminism](https://sites.google.com/site/analyticalfeminism//)
-- [The Society for the Study of Women Philosophers](http://www.societyforthestudyofwomenphilosophers.org//)
+* [The Society for Women in Philosophy (SWIP)](http://www.uh.edu/~cfreelan/SWIP/)
+* [Association for Feminist Ethics and Social Theory (FEAST)](http://www.afeast.org/)
+* Feminist Epistemology, Metaphysics, Methodology, and Science Studies (FEMMSS) [http://femmss.org/](http://depts.washington.edu/femmss/)
+* [Feminist Theory Website (Introduction)](http://www.cddc.vt.edu/feminism/enin.html)
+* [philoSOPHIA: A Feminist Society](http://www.philosophiafeministsociety.com/)
+* [Society for Analytical Feminism](https://sites.google.com/site/analyticalfeminism//)
+* [The Society for the Study of Women Philosophers](http://www.societyforthestudyofwomenphilosophers.org//)
 
 ### “Waves” of Feminism
 
-- [“Waves of Feminism”](http://www.jofreeman.com/feminism/waves.htm) by Jo Freeman (1996).
-- [NOW’s 1966 Statement of Purpose](https://now.org/about/history/statement-of-purpose/)
+* [“Waves of Feminism”](http://www.jofreeman.com/feminism/waves.htm) by Jo Freeman (1996).
+* [NOW’s 1966 Statement of Purpose](https://now.org/about/history/statement-of-purpose/)
 
 ### Feminism and Class
 
 #### Marxist, Socialist, and Materialist Feminisms
 
-- [WMST-L discussion of how to define “Marxist feminism”](http://userpages.umbc.edu/~korenman/wmst/marxist_fem.html) Aug 1994)
-- [Marxist/Materialist Feminism](http://www.cddc.vt.edu/feminism/mar.html) (Feminist Theory Website)
-- [A Marxist Feminist Critique](http://www.colorado.edu/Sociology/gimenez/work/rphil.html)
+* [WMST-L discussion of how to define “Marxist feminism”](http://userpages.umbc.edu/~korenman/wmst/marxist_fem.html) Aug 1994)
+* [Marxist/Materialist Feminism](http://www.cddc.vt.edu/feminism/mar.html) (Feminist Theory Website)
+* [A Marxist Feminist Critique](http://www.colorado.edu/Sociology/gimenez/work/rphil.html)
 
 #### Feminist Economics
 
-- [Feminist Economics](http://www.cddc.vt.edu/feminism/eco.html) (Feminist Theory Website)
-- [International Association for Feminist Economics](http://www.iaffe.org/)
-- [International Center for Research on Women](https://www.icrw.org/)
+* [Feminist Economics](http://www.cddc.vt.edu/feminism/eco.html) (Feminist Theory Website)
+* [International Association for Feminist Economics](http://www.iaffe.org/)
+* [International Center for Research on Women](https://www.icrw.org/)
 
 #### Women and Labor
 
-- [Rights for Working Women](https://www.laborrights.org/issues/women%E2%80%99s-rights)
-- [United States Department of Labor](https://www.dol.gov/wb/)
-- [United States Department of Labor: Audience – Women](https://www.dol.gov/general/audience/aud-women#.ULOf-GfNIQE), a shortcut to information and services the Department of Labor (DOL) offers for women.
+* [Rights for Working Women](https://www.laborrights.org/issues/women%E2%80%99s-rights)
+* [United States Department of Labor](https://www.dol.gov/wb/)
+* [United States Department of Labor: Audience – Women](https://www.dol.gov/general/audience/aud-women#.ULOf-GfNIQE), a shortcut to information and services the Department of Labor (DOL) offers for women.
 
 ### Feminism and Disability
 
-- [Center for Research on Women with Disabilities](https://www.bcm.edu/research/centers/research-on-women-with-disabilities/) (CROWD)
+* [Center for Research on Women with Disabilities](https://www.bcm.edu/research/centers/research-on-women-with-disabilities/) (CROWD)
 
 ### Feminism, Human Rights, Global Feminism, and Human Trafficking
 
-- [Global Feminism](https://www.feminist.org/global/) (Feminist Majority Foundation)
-- [NOW and Global Feminism](https://now.org/now-foundation/global-feminism/)
-- [UN Women](http://www.unwomen.org/)
-- [Sisterhood is Global Institute](https://frontlinewomensfund.org/sisterhood-is-global-institute/)
-- [Polaris Project](https://polarisproject.org/)
-- [Not For Sale Campaign](http://www.notforsalecampaign.org/)
-- [Human Trafficking Search](https://humantraffickingsearch.org) website
+* [Global Feminism](https://www.feminist.org/global/) (Feminist Majority Foundation)
+* [NOW and Global Feminism](https://now.org/now-foundation/global-feminism/)
+* [UN Women](http://www.unwomen.org/)
+* [Sisterhood is Global Institute](https://frontlinewomensfund.org/sisterhood-is-global-institute/)
+* [Polaris Project](https://polarisproject.org/)
+* [Not For Sale Campaign](http://www.notforsalecampaign.org/)
+* [Human Trafficking Search](https://humantraffickingsearch.org) website
 
 ### Feminism and Race/Ethnicity
 
 #### General Resources
 
-- [Office of the Gender and Women’s Studies Librarian (U. Wisconsin)](https://www.library.wisc.edu/gwslibrarian/)
-- [Women of Color Web Sites (WMST-L)](https://userpages.umbc.edu/~korenman/wmst/links_wc.html)
+* [Office of the Gender and Women’s Studies Librarian (U. Wisconsin)](https://www.library.wisc.edu/gwslibrarian/)
+* [Women of Color Web Sites (WMST-L)](https://userpages.umbc.edu/~korenman/wmst/links_wc.html)
 
 #### African-American/Black Feminisms and Womanism
 
-- [Black Feminist/Womanist Works: A Beginning List](https://userpages.umbc.edu/~korenman/wmst/womanistbib.html) (WMST-L)
+* [Black Feminist/Womanist Works: A Beginning List](https://userpages.umbc.edu/~korenman/wmst/womanistbib.html) (WMST-L)
 
 #### Asian-American and Asian Feminisms
 
-- [American Women’s History: A Research Guide (Asian-American Women)](https://web.archive.org/web/20211023175501/http://capone.mtsu.edu/kmiddlet/history/women/wh-asian.html)
-- [South Asian Women’s Studies Bibliography](http://www.lib.berkeley.edu/SSEAL/SouthAsia/sawomen.html) (UC Berkeley)
+* [American Women’s History: A Research Guide (Asian-American Women)](https://web.archive.org/web/20211023175501/http://capone.mtsu.edu/kmiddlet/history/women/wh-asian.html)
+* [South Asian Women’s Studies Bibliography](http://www.lib.berkeley.edu/SSEAL/SouthAsia/sawomen.html) (UC Berkeley)
 
 #### Chicana/Latina Feminisms
 
-- [Chicano/a Latino/a Movimientos](http://culturalpolitics.net/index/social_movements/chicano)
+* [Chicano/a Latino/a Movimientos](http://culturalpolitics.net/index/social_movements/chicano)
 
 ## Related Entries
 
-affirmative action | communitarianism | contractarianism | discrimination | egalitarianism | equality | equality: of opportunity | exploitation | feminist philosophy, approaches: Latin American feminism | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, interventions: ethics | feminist philosophy, interventions: history of philosophy | globalization | homosexuality | identity politics | justice: as a virtue | justice: distributive | legal rights | liberalism | Mill, Harriet Taylor | Mill, John Stuart | multiculturalism | parenthood and procreation | race
+[affirmative action](../a/affirmative-action.md) | [communitarianism](../c/communitarianism.md) | [contractarianism](../c/contractarianism.md) | [discrimination](../d/discrimination.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [equality: of opportunity](../e/equal-opportunity.md) | [exploitation](../e/exploitation.md) | [feminist philosophy, approaches: Latin American feminism](../f/feminism-latin-america.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [globalization](../g/globalization.md) | [homosexuality](../h/homosexuality.md) | [identity politics](../i/identity-politics.md) | [justice: as a virtue](../j/justice-virtue.md) | [justice: distributive](../j/justice-distributive.md) | [legal rights](../l/legal-rights.md) | [liberalism](../l/liberalism.md) | [Mill, Harriet Taylor](../h/harriet-mill.md) | [Mill, John Stuart](../m/mill.md) | [multiculturalism](../m/multiculturalism.md) | [parenthood and procreation](../p/parenthood.md) | [race](../r/race.md)
 
 ### Acknowledgments
 
@@ -352,7 +349,7 @@ Over many revisions, thanks go to Ann Garry, Heidi Grasswick, Elizabeth Harman, 
 
 [^garland-thomson-1997]: Garland-Thomson, Rosemarie, 1997, *Extraordinary Bodies: Figuring Physical Disability in American Culture and Literature*, New York: Columbia University Press.
 
-[^garry-2017]: Garry, Ann, “Analytic Feminism”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/femapproach-analytic/](https://plato.stanford.edu/archives/spr2017/entries/femapproach-analytic/)>.
+[^garry-2017]: Garry, Ann, “Analytic Feminism”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/femapproach-analytic/](../f/femapproach-analytic.md)>.
 
 [^garry-2017-2]: Garry, Ann, Serene J. Khader, and Alison Stone (eds.), 2017, *The Routledge Companion to Feminist Philosophy*, New York: Routledge.
 

@@ -1,4 +1,5 @@
 # Ernst Bloch
+
 **First published Wed Jan 25, 2023**
 
 *Boldyrev, Ivan*
@@ -47,7 +48,7 @@ An important anthropological dimension of Bloch’s ontology is the idea of the 
 
 Bloch’s philosophy is shaped by many previous traditions: he inherits his account of matter from Aristotle and “Left Aristotelianism”; his notions of tendencies and drives are inspired by Leibniz’ idea of *appetitus* that denotes the mode of the future’s existence within the present; Bloch’s insistence on immanent objectivity has Spinoza as one of its origins; the primacy of practical reason, given the fundamental non-transparency of the world, and the appreciation of the non-empirical, non-deterministic reality of normativity are for Bloch associated with Kant; his critical perspective on reality as consisting of self-transcending social entities and practices is prompted by Hegel and Marx; his appreciation of a primordial intensity and contingency, a pre-logical being that precedes and goes beyond the logic or reason, as an irreducible remainder, is following Schelling; his process thinking, the urgency to engage with the irrational, or the Dionysian, the belief in the expressive powers of language, as well as Bloch’s optimism were reflecting his early fascination with Nietzsche; his attention to everyday experiences and mundane cultural forms, as well as to the importance of an “individual law”, was shaped by Simmel.[^note-3]
 
-Hegel’s perspective is also crucial for Bloch’s epistemology. The process of knowing is essentially reconsidered as a process of self-understanding, or self-articulation, of the open world (Cunico 2000)[^cunico-2000]. The epistemic categories are thus the forms of existence, but instead of spirit Bloch deals with matter. Since this material world is unfinished, his epistemology also implies the active involvement in the world, a network of concepts referring to each other (Holz 1975)[^holz-1975], without stable definitions, but rather as being the outcomes of dialectical processes. It is also by recourse to dialectics that Bloch is trying to resolve the difficulty of grasping radical novelty, while maintaining that it has not been revealed. Bloch often uses the dialectical figures of mediation in, e.g., willing to synthesize Kant and Hegel in *The Spirit of Utopia* (Bloch 1918 [2000: 185f.]), or utopias of freedom (as advanced by Thomas More) and order (envisioned by Tommaso Campanella) in *The Principle of Hope* (Bloch 1954–59 [1986a: 528f.]). But Bloch eventually wants to go beyond Hegel because he lacks there the true novelty, the openness, and sees in it the reduction of the existential experience to the movement of the totality (something Bloch also bemoans in the most advanced piece of Hegelian Marxism he was exposed to, namely, Lukács’ *History and Class Consciousness*) (Hudson 1982)[^hudson-1982].
+Hegel’s perspective is also crucial for Bloch’s epistemology. The process of knowing is essentially reconsidered as a process of self-understanding, or self-articulation, of the open world (Cunico 2000)[^cunico-2000]. The epistemic categories are thus the forms of existence, but instead of spirit Bloch deals with matter. Since this material world is unfinished, his epistemology also implies the active involvement in the world, a network of concepts referring to each other (Holz 1975)[^holz-1975], without stable definitions, but rather as being the outcomes of dialectical processes. It is also by recourse to dialectics that Bloch is trying to resolve the difficulty of grasping radical novelty, while maintaining that it has not been revealed. Bloch often uses the dialectical figures of mediation in, e.g., willing to synthesize Kant and Hegel in *The Spirit of Utopia* (Bloch 1918 [2000: 185f.]), or utopias of freedom (as advanced by [Thomas More](../t/thomas-more.md)) and order (envisioned by [Tommaso Campanella](../c/campanella.md)) in *The Principle of Hope* (Bloch 1954–59 [1986a: 528f.]). But Bloch eventually wants to go beyond Hegel because he lacks there the true novelty, the openness, and sees in it the reduction of the existential experience to the movement of the totality (something Bloch also bemoans in the most advanced piece of Hegelian Marxism he was exposed to, namely, Lukács’ *History and Class Consciousness*) (Hudson 1982)[^hudson-1982].
 
 Bloch’s attention to existential experiences and his tendency, in his aesthetic essays, to reflect on specific, rich thingness (like that of an old pitcher in *The Spirit of Utopia*) prompt parallels to Heidegger—to the point that Bloch was sometimes even referred to as a left-­wing Heidegger. Moreover, the political proclivities of Heidegger are paralleled in Bloch’s Stalinist posture of the 1930s (Münster 1987; Zipes 2019)[^münster-1987][^zipes-2019]. Indeed, Bloch poses the question of being as early as 1918 and tries to answer it with the focus on human existence (Riedel 1994)[^riedel-1994], while Heidegger’s gives priority to the future in his analysis of temporality (Levinas 1976)[^levinas-1976]. But for Heidegger, the feeling of thrownness and the existential fear (*Angst*) are central affects pertaining to the future, which is obviously opposed to Bloch’s idea of futurity. Bloch’s *Heimat*, unlike Heidegger’s, is something to be anticipated, as a horizon of the utopian movement, and not something that precedes our experience as its lost foundation (Habermas 1969/1970; Korstvedt 2010)[^habermas-1969][^korstvedt-2010], it is, moreover, something one needs to actively precipitate and not passively expect.
 
@@ -163,22 +164,18 @@ English translations and other primary sources cited in the text (here listed by
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bloch). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bloch/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bloch&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bloch/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bloch" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bloch/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bloch&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bloch/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ernst Bloch Centre for German Thought](https://ilcs.sas.ac.uk/research-policy-training/previous-research-projects/ernst-bloch-centre-german-thought-bloch).
-- [Ernst Bloch Society](https://ernst-bloch-gesellschaft.de/) (in German).
-- [Ernst Bloch Zentrum](https://www.bloch.de/) (in German).
-- [Ernst Bloch Association](https://ernst-bloch-assoziation.de/) (in German).
+* [Ernst Bloch Centre for German Thought](https://ilcs.sas.ac.uk/research-policy-training/previous-research-projects/ernst-bloch-centre-german-thought-bloch).
+* [Ernst Bloch Society](https://ernst-bloch-gesellschaft.de/) (in German).
+* [Ernst Bloch Zentrum](https://www.bloch.de/) (in German).
+* [Ernst Bloch Association](https://ernst-bloch-assoziation.de/) (in German).
 
 ## Related Entries
 
-Benjamin, Walter | Lukács, Georg [György]
+[Benjamin, Walter](../b/benjamin.md) | [Lukács, Georg \[György\]](../l/lukacs.md)
 
 ## Notes（原文脚注）
 

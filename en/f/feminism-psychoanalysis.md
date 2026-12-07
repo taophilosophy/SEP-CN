@@ -1,4 +1,5 @@
 # Psychoanalytic Feminism
+
 **First published Mon May 16, 2011; substantive revision Fri Oct 3, 2025**
 
 *Leeb, Claudia, Zakin, Emily*
@@ -311,24 +312,20 @@ Although they are in often uneasy alliance, the psychoanalytic account of the un
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-psychoanalysis). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-psychoanalysis/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-psychoanalysis&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-psychoanalysis/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-psychoanalysis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-psychoanalysis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-psychoanalysis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-psychoanalysis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [French Feminist Theory](https://web.archive.org/web/20240212182123/http://bailiwick.lib.uiowa.edu/wstudies/frenchfem.html), at the Women’s Studies Resources website, maintained by Karla Tonella, University of Iowa.
-- [philoSOPHIA: A Feminist Society](http://philosophiafeministsociety.org/).
-- [Luce Irigaray](http://www.iep.utm.edu/irigaray/), entry in the Internet Encyclopedia of Philosophy, by Sarah K. Donovan (Villanova).
-- [Literary Theory](http://www.iep.utm.edu/literary/), entry in the Internet Encyclopedia of Philosophy, by Vince Brewton (U. North Alabama).
-- [Jacques Lacan](http://www.iep.utm.edu/lacweb/), entry in the Internet Encyclopedia of Philosophy, by Matthew Sharpe (U. Melbourne).
-- [Sigmund Freud](http://www.iep.utm.edu/freud/), entry in the Internet Encyclopedia of Philosophy, by Stephen Thornton (U. Limerick).
+* [French Feminist Theory](https://web.archive.org/web/20240212182123/http://bailiwick.lib.uiowa.edu/wstudies/frenchfem.html), at the Women’s Studies Resources website, maintained by Karla Tonella, University of Iowa.
+* [philoSOPHIA: A Feminist Society](http://philosophiafeministsociety.org/).
+* [Luce Irigaray](http://www.iep.utm.edu/irigaray/), entry in the Internet Encyclopedia of Philosophy, by Sarah K. Donovan (Villanova).
+* [Literary Theory](http://www.iep.utm.edu/literary/), entry in the Internet Encyclopedia of Philosophy, by Vince Brewton (U. North Alabama).
+* [Jacques Lacan](http://www.iep.utm.edu/lacweb/), entry in the Internet Encyclopedia of Philosophy, by Matthew Sharpe (U. Melbourne).
+* [Sigmund Freud](http://www.iep.utm.edu/freud/), entry in the Internet Encyclopedia of Philosophy, by Stephen Thornton (U. Limerick).
 
 ## Related Entries
 
-Beauvoir, Simone de | feminist philosophy, approaches: continental philosophy | feminist philosophy, approaches: intersections between pragmatist and continental philosophy | feminist philosophy, topics: perspectives on the body | feminist philosophy, topics: perspectives on the self | Freud, Sigmund | Lacan, Jacques
+[Beauvoir, Simone de](../b/beauvoir.md) | [feminist philosophy, approaches: continental philosophy](../f/femapproach-continental.md) | [feminist philosophy, approaches: intersections between pragmatist and continental philosophy](../f/femapproach-prag-cont.md) | [feminist philosophy, topics: perspectives on the body](../f/feminist-body.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | Freud, Sigmund | [Lacan, Jacques](../l/lacan.md)
 
 [^barnard-2002]: Barnard, Suzanne, and Bruce Fink (eds.), 2002, *Reading Seminar XX: Lacan’s Major Work on Love, Knowledge, and Feminine Sexuality* (SUNY Series in Psychoanalysis and Culture), Albany, NY: State University of New York Press.
 

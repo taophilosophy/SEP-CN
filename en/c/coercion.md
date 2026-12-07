@@ -1,4 +1,5 @@
 # Coercion
+
 **First published Fri Feb 10, 2006; substantive revision Mon Jan 23, 2023**
 
 *Anderson, Scott*
@@ -383,22 +384,18 @@ For a discussion of the sub-legal and super-legal uses of coercion in domestic a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=coercion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/coercion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=coercion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/coercion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=coercion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/coercion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=coercion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/coercion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Albert Einstein Institution](http://www.aeinstein.org/), a resource for strategies of non-violent resistance to oppressive powers, featuring the work of Gene Sharp
-- Dugan, Máire. [Coercive Power](http://www.beyondintractability.org/essay/threats/), *Beyond Intractability*, Guy Burgess and Heidi Brugess (eds.), Conflict Research Consortium, University of Colorado, Boulder. Posted September 2003
-- [Executive Summary of MacArthur Coercion Study](https://web.archive.org/web/20210225221141/https://macarthur.virginia.edu/coercion.html), MacArthur Research Study on Mental Health and the Law
-- [Biderman’s Chart of Coercion](https://safeguardingchildren.salford.gov.uk/media/1438/biderman.pdf), as it relates to domestic violence
+* [The Albert Einstein Institution](http://www.aeinstein.org/), a resource for strategies of non-violent resistance to oppressive powers, featuring the work of Gene Sharp
+* Dugan, Máire. [Coercive Power](http://www.beyondintractability.org/essay/threats/), *Beyond Intractability*, Guy Burgess and Heidi Brugess (eds.), Conflict Research Consortium, University of Colorado, Boulder. Posted September 2003
+* [Executive Summary of MacArthur Coercion Study](https://web.archive.org/web/20210225221141/https://macarthur.virginia.edu/coercion.html), MacArthur Research Study on Mental Health and the Law
+* [Biderman’s Chart of Coercion](https://safeguardingchildren.salford.gov.uk/media/1438/biderman.pdf), as it relates to domestic violence
 
 ## Related Entries
 
-Aquinas, Thomas: moral, political, and legal philosophy | authority | ethics of manipulation | exploitation | Hobbes, Thomas: moral and political philosophy | immigration | informed consent | justice: international distributive | justification, political: public | legal obligation and authority | legitimacy, political | liberalism | liberty: positive and negative | limits of law | Locke, John: political philosophy | Mill, John Stuart: moral and political philosophy | naturalism: in legal philosophy | nature of law | paternalism | public reason | punishment, legal | Rawls, John | sale of human organs | social minimum [basic income] | terrorism | torture
+[Aquinas, Thomas: moral, political, and legal philosophy](../a/aquinas-moral-political.md) | [authority](../a/authority.md) | ethics of manipulation | [exploitation](../e/exploitation.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [immigration](../i/immigration.md) | [informed consent](../i/informed-consent.md) | [justice: international distributive](../i/international-justice.md) | [justification, political: public](../j/justification-public.md) | [legal obligation and authority](../l/legal-obligation.md) | [legitimacy, political](../l/legitimacy.md) | [liberalism](../l/liberalism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [limits of law](../l/law-limits.md) | [Locke, John: political philosophy](../l/locke-political.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [naturalism: in legal philosophy](../l/lawphil-naturalism.md) | [nature of law](../l/lawphil-nature.md) | [paternalism](../p/paternalism.md) | [public reason](../p/public-reason.md) | [punishment, legal](../l/legal-punishment.md) | [Rawls, John](../r/rawls.md) | [sale of human organs](../o/organs-sale.md) | [social minimum \[basic income\]](../s/social-minimum.md) | [terrorism](../t/terrorism.md) | [torture](../t/torture.md)
 
 ### Acknowledgments
 

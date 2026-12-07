@@ -1,4 +1,5 @@
 # Deductivism in the Philosophy of Mathematics
+
 **First published Fri Aug 25, 2023**
 
 *Paseau, Alexander, Pregel, Fabian*
@@ -257,11 +258,7 @@ Truth-completeness presents the deductivist with a formidable challenge. To meet
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=deductivism-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/deductivism-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=deductivism-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/deductivism-mathematics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=deductivism-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/deductivism-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=deductivism-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/deductivism-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -269,7 +266,7 @@ Truth-completeness presents the deductivist with a formidable challenge. To meet
 
 ## Related Entries
 
-algebra | Gödel, Kurt: incompleteness theorems | logicism and neologicism | mathematics, philosophy of: fictionalism | mathematics, philosophy of: formalism | mathematics, philosophy of: intuitionism | mathematics, philosophy of: nominalism | mathematics, philosophy of: Platonism | mathematics, philosophy of: structuralism To be completed.
+[algebra](../a/algebra.md) | [Gödel, Kurt: incompleteness theorems](../g/goedel-incompleteness.md) | [logicism and neologicism](../l/logicism.md) | [mathematics, philosophy of: fictionalism](../f/fictionalism-mathematics.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics, philosophy of: nominalism](../n/nominalism-mathematics.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [mathematics, philosophy of: structuralism](../s/structuralism-mathematics.md) To be completed.
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Animal Thought
+
 **First published Thu Sep 24, 2026**
 
 *Danón, Laura*
@@ -179,19 +180,15 @@ Based on these results, among others, Seed and colleagues (2011) conclude that s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=animal-thought). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/animal-thought/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=animal-thought&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/animal-thought/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=animal-thought" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/animal-thought/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=animal-thought&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/animal-thought/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Animal Minds Bibliography](https://philpapers.org/browse/animal-minds), at PhilPapers.org, edited by Colin Allen (University of California, Santa Barbara).
+* [Animal Minds Bibliography](https://philpapers.org/browse/animal-minds), at PhilPapers.org, edited by Colin Allen (University of California, Santa Barbara).
 
 ## Related Entries
 
-animal: cognition | comparative cognition, methods in | concepts | language of thought hypothesis | memory | mental representation | propositions
+[animal: cognition](../c/cognition-animal.md) | [comparative cognition, methods in](../c/comparative-cognition.md) | [concepts](../c/concepts.md) | [language of thought hypothesis](../l/language-thought.md) | [memory](../m/memory.md) | [mental representation](../m/mental-representation.md) | [propositions](../p/propositions.md)
 
 ## Notes（原文脚注）
 
@@ -229,7 +226,7 @@ animal: cognition | comparative cognition, methods in | concepts | language of t
 
 [^andrews-2020]: Andrews, Kristin, 2020, *The Animal Mind: An Introduction to the Philosophy of Animal Cognition*, 2nd edition, New York: Routledge.
 
-[^andrews-2021]: Andrews, Kristin and Susana Monsó, “Animal Cognition”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/](https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/)>.
+[^andrews-2021]: Andrews, Kristin and Susana Monsó, “Animal Cognition”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/](../c/cognition-animal.md)>.
 
 [^auersperg-2013]: Auersperg, Alice M. I., Alex Kacelnik, and Auguste M. P. von Bayern, 2013, “Explorative Learning and Functional Inferences on a Five-Step Means-Means-End Problem in Goffin’s Cockatoos (*Cacatua goffini*)”, *PLoS One*, 8(7): e68979. doi:10.1371/journal.pone.0068979
 
@@ -505,7 +502,7 @@ animal: cognition | comparative cognition, methods in | concepts | language of t
 
 [^rescorla-2018]: –––, 2018, “Maps in the Head?”, in Kristin Andrews and Jacob Beck (eds.), *The Routledge Handbook of Philosophy of Animal Minds*, New York: Routledge, pp. 34–45. doi:10.4324/9781315742250-4
 
-[^rescorla-2024]: –––, “The Language of Thought Hypothesis”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/language-thought/](https://plato.stanford.edu/archives/sum2024/entries/language-thought/)>.
+[^rescorla-2024]: –––, “The Language of Thought Hypothesis”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/language-thought/](../l/language-thought.md)>.
 
 [^roberts-2002]: Roberts, William A., 2002, “Are Animals Stuck in Time?”, *Psychological Bulletin*, 128: 473–489. doi:10.1037/0033-2909.128.3.473
 

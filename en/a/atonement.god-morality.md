@@ -2,7 +2,7 @@
 
 > （《atonement》词条补充材料，源：plato.stanford.edu/entries/atonement/god-morality.html）
 
-#### Supplement to Atonement
+## Supplement to Atonement
 
 ## Atonement, God, and Morality
 

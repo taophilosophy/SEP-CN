@@ -1,4 +1,5 @@
 # Common Ground in Pragmatics
+
 **First published Thu Oct 3, 2024**
 
 *Geurts, Bart*
@@ -162,10 +163,10 @@ Fred tells Wilma that ($p$) there is beer in the fridge. It seems entirely reaso
 
 It is perhaps less evident, but still plausible that Fred and Wilma come to share the belief that they both believe $p$. Hence Fred and Wilma believe$_{\langle 2\rangle}$ $p$. But will the recursion continue? Following Vanderschraaf and Sillari, we now reason as follows:
 
-- Suppose that Fred and Wilma know that both of them can infer from $p$ what the other can infer.
-- Can Wilma then believe that Fred does not believe that she believes $p$? If Wilma considers this question, she may reason that, since she herself knows that Fred’s statement led her to believe $p$, Fred must believe that she believes $p$, so Wilma believes that Fred believes that she believes $p$.
-- Since the same reasoning applies to Fred, we may conclude that Fred and Wilma believe$_{\langle 3\rangle}$ $p$.
-- And thus the recursion continues *ad infinitum*.
+* Suppose that Fred and Wilma know that both of them can infer from $p$ what the other can infer.
+* Can Wilma then believe that Fred does not believe that she believes $p$? If Wilma considers this question, she may reason that, since she herself knows that Fred’s statement led her to believe $p$, Fred must believe that she believes $p$, so Wilma believes that Fred believes that she believes $p$.
+* Since the same reasoning applies to Fred, we may conclude that Fred and Wilma believe$_{\langle 3\rangle}$ $p$.
+* And thus the recursion continues *ad infinitum*.
 
 It isn’t hard to see that this argument is flawed. It offers a description of how Fred and Wilma *may* reason, but given that they believe$_{\langle n\rangle}$ $p$, no argument to the effect that they are entitled or even committed to believe$_{\langle n+1\rangle}$ $p$ will prove that they *actually* believe$_{\langle n+1\rangle}$ $p$. If common ground is defined as an infinite structure of beliefs (say), then no group can have common ground on anything unless each of its members *has* infinitely many beliefs, and no argument proving merely that they are entitled or committed to such-and-such beliefs will suffice to prove that they actually have them.
 
@@ -297,9 +298,9 @@ Lewis claimed that these three conditions, “together with suitable ancillary p
 
 While Lewis’s overriding concern was with the analysis of conventions, it isn’t hard to see how his account of common ground may be applied to speech acts. Suppose that the primary function of an assertion that $p$ is to give the hearer reason to believe that $p$ and requires that a cooperative speaker has reason to believe that $p$ (Grice 1957; Kissine 2013)[^grice-1957][^kissine-2013]. Consider again the incident of Wilma telling Betty that Fred snores (§3.1). It seems reasonable to suppose that, if Wilma says, “Fred snores”, then Wilma must have and Betty is given reason to believe that Fred snores, and that a situation $S$ ensues which meets Lewis’s conditions:
 
-- Both Betty and Wilma have reason to believe that they are in $S$.
-- $S$ indicates to both that both have reason to believe that they are in $S$.
-- $S$ indicates to both that Fred snores.
+* Both Betty and Wilma have reason to believe that they are in $S$.
+* $S$ indicates to both that both have reason to believe that they are in $S$.
+* $S$ indicates to both that Fred snores.
 
 Then a suitably amended version of Lewis’s proof shows that, in this situation, Betty and Wilma have-reason-to-believe$_{\langle n\rangle}$ that Fred snores, for all $n$.
 
@@ -371,8 +372,8 @@ The Acceptance principle is in line with these facts. It generalises Gilbert’s
 
 *Commitment$_{\langle n\rangle}$*
 
-- $C_{\langle 1\rangle}xy(p)$ iff $Cxy(p)$ and $Cyx(p)$.
-- $C_{\langle n+1\rangle}xy(p)$ iff $C_{\langle 1\rangle}xy(C_{\langle n\rangle}xy(p))$.
+* $C_{\langle 1\rangle}xy(p)$ iff $Cxy(p)$ and $Cyx(p)$.
+* $C_{\langle n+1\rangle}xy(p)$ iff $C_{\langle 1\rangle}xy(C_{\langle n\rangle}xy(p))$.
 
 Now, if mutual commitment is defined as $C_{\langle n\rangle}xy(p)$, for all $n$, the following theorems are derivable without much ado:
 
@@ -409,11 +410,11 @@ According to many philosophers, especially those with epistemological agendas, t
 
 Hence, our everyday notion of belief is broader than its philosophical offshoot. In this respect, commitments agree with the former rather than the latter. If construed as social relations that are meant to be shared, commitments are not necessarily concerned with facts (though of course they may serve in our pursuits of truth to the facts). Therefore, all of (1-4) express the kind of things that people may believe and may be committed to. On this understanding of commitments and beliefs, let us now consider how the two are connected.
 
-- Obviously, belief doesn’t imply commitment. All of us take many things to be true without being committed to their truth to anyone.
-- Shared belief doesn’t imply shared commitment. Both of us may believe $p$ without being committed to $p$ to one another.
-- Mutual belief doesn’t entail mutual commitment, but seems to imply it by default. The case of the suggested bribe (§3.2) is an exception. In this scenario the driver is patently suggesting a bribe, but without being upfront about it, and it seems plausible that this is an instance of mutual belief without mutual commitment. However, cases like this are truly exceptional, and therefore they are consistent with the idea that mutual belief implies mutual commitment by default.
-- At first, it might seem that being committed to the truth of $p$ doesn’t imply belief that $p$, because people lie, and lying is a familiar case of commitment without belief. However, this too might be an exception that proves the rule. A more serious concern is the following. If my commitments are closed under such logical relations as entailment, stacking, and acceptance, then I have infinitely many commitments. Unless I can have infinitely many beliefs, which seems unlikely (§3.3.3), I can form matching beliefs for a fraction of my commitments, at best, and therefore it can’t be true that commitment implies belief by default. Note that the same objection could have been raised against reasons to believe (§4.1). There the issue was quietly pre-empted by supposing that we try to track with our beliefs only those reasons to believe that are of practical relevance to us. If a similar proviso holds for commitments, it is plausible that commitment implies belief by default.
-- With the same proviso, it may be argued that mutual commitment implies mutual belief by default.
+* Obviously, belief doesn’t imply commitment. All of us take many things to be true without being committed to their truth to anyone.
+* Shared belief doesn’t imply shared commitment. Both of us may believe $p$ without being committed to $p$ to one another.
+* Mutual belief doesn’t entail mutual commitment, but seems to imply it by default. The case of the suggested bribe (§3.2) is an exception. In this scenario the driver is patently suggesting a bribe, but without being upfront about it, and it seems plausible that this is an instance of mutual belief without mutual commitment. However, cases like this are truly exceptional, and therefore they are consistent with the idea that mutual belief implies mutual commitment by default.
+* At first, it might seem that being committed to the truth of $p$ doesn’t imply belief that $p$, because people lie, and lying is a familiar case of commitment without belief. However, this too might be an exception that proves the rule. A more serious concern is the following. If my commitments are closed under such logical relations as entailment, stacking, and acceptance, then I have infinitely many commitments. Unless I can have infinitely many beliefs, which seems unlikely (§3.3.3), I can form matching beliefs for a fraction of my commitments, at best, and therefore it can’t be true that commitment implies belief by default. Note that the same objection could have been raised against reasons to believe (§4.1). There the issue was quietly pre-empted by supposing that we try to track with our beliefs only those reasons to believe that are of practical relevance to us. If a similar proviso holds for commitments, it is plausible that commitment implies belief by default.
+* With the same proviso, it may be argued that mutual commitment implies mutual belief by default.
 
 Admittedly, these arguments stand in need of further development, but to the extent that they are sound, they invite the hypothesis that, within certain practical limits, mutual belief and mutual commitment tend to be concordant by default, notwithstanding the fact that beliefs and commitments are fundamentally different things.
 
@@ -513,11 +514,7 @@ Even if it is unclear who Pedro might be, this fragment is intelligible, and it 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=common-ground-pragmatics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/common-ground-pragmatics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=common-ground-pragmatics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/common-ground-pragmatics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=common-ground-pragmatics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/common-ground-pragmatics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=common-ground-pragmatics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/common-ground-pragmatics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -525,7 +522,7 @@ Even if it is unclear who Pedro might be, this fragment is intelligible, and it 
 
 ## Related Entries
 
-assertion | belief | common knowledge | descriptions | logic: epistemic | presupposition | promises
+[assertion](../a/assertion.md) | [belief](../b/belief.md) | [common knowledge](../c/common-knowledge.md) | [descriptions](../d/descriptions.md) | [logic: epistemic](../l/logic-epistemic.md) | [presupposition](../p/presupposition.md) | [promises](../p/promises.md)
 
 ### Acknowledgments
 
@@ -553,7 +550,7 @@ For comments, questions, and discussions I’m indebted to Josh Armstrong, Matej
 
 [^bavelas-1997]: Bavelas, Janet Beavin, Sarah Hutchinson, Christine Kenwood, and Deborah Hunt Matheson, 1997, “Using Face-to-Face Dialogue as a Standard for Other Communication Systems”, *Canadian Journal of Communication*, 22(1): 5–24. doi:10.22230/cjc.1997v22n1a973
 
-[^beaver-2021]: Beaver, David I., Bart Geurts, and Kristie Denlinger, 2021, “Presupposition”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/presupposition/](https://plato.stanford.edu/archives/spr2021/entries/presupposition/)>.
+[^beaver-2021]: Beaver, David I., Bart Geurts, and Kristie Denlinger, 2021, “Presupposition”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/presupposition/](../p/presupposition.md)>.
 
 [^brandom-1994]: Brandom, Robert, 1994, *Making It Explicit: Reasoning, Representing, and Discursive Commitment*, Cambridge, MA: Harvard University Press.
 
@@ -611,7 +608,7 @@ For comments, questions, and discussions I’m indebted to Josh Armstrong, Matej
 
 [^grice-1989]: –––, 1989, *Studies in the Way of Words*, Cambridge, MA: Harvard University Press. This includes his 1967 William James lectures.
 
-[^habib-2008]: Habib, Allen, 2008 [2022], “Promises”, *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2022/entries/promises/](https://plato.stanford.edu/archives/win2022/entries/promises/)>.
+[^habib-2008]: Habib, Allen, 2008 [2022], “Promises”, *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2022/entries/promises/](../p/promises.md)>.
 
 [^hamblin-1987]: Hamblin, C. L., 1987, *Imperatives*, New York: Basil Blackwell.
 
@@ -637,13 +634,13 @@ For comments, questions, and discussions I’m indebted to Josh Armstrong, Matej
 
 [^lewis-1978]: –––, 1978, “Truth in Fiction”, *American Philosophical Quarterly*, 15(1): 37–46.
 
-[^ludlow-2004]: Ludlow, Peter, 2004 [2022], “Descriptions”, *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds), <[https://plato.stanford.edu/archives/win2022/entries/descriptions/](https://plato.stanford.edu/archives/win2022/entries/descriptions/)>.
+[^ludlow-2004]: Ludlow, Peter, 2004 [2022], “Descriptions”, *The Stanford Encyclopedia of Philosophy* (Winter 2022), Edward N. Zalta and Uri Nodelman (eds), <[https://plato.stanford.edu/archives/win2022/entries/descriptions/](../d/descriptions.md)>.
 
 [^marsili-2023]: Marsili, Neri, 2023, “Lies, Common Ground and Performative Utterances”, *Erkenntnis*, 88(2): 567–578. doi:10.1007/s10670-020-00368-4
 
 [^marsili-2024]: –––, forthcoming, “The Definition of Assertion: Commitment and Truth”, *Mind & Language*, first online: 28 January 2024. doi:10.1111/mila.12476
 
-[^pagin-2021]: Pagin, Peter and Neri Marsili, 2021, “Assertion”, *The Stanford Encyclopedia of Philosophy* (Winter 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/assertion/](https://plato.stanford.edu/archives/win2021/entries/assertion/)>.
+[^pagin-2021]: Pagin, Peter and Neri Marsili, 2021, “Assertion”, *The Stanford Encyclopedia of Philosophy* (Winter 2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/assertion/](../a/assertion.md)>.
 
 [^pietarinen-2004]: Pietarinen, Ahti-Veikko, 2004, “Grice in the Wake of Peirce”, *Pragmatics & Cognition*, 12(2): 295–315. doi:10.1075/pc.12.2.06pie
 
@@ -653,7 +650,7 @@ For comments, questions, and discussions I’m indebted to Josh Armstrong, Matej
 
 [^portner-2007]: Portner, Paul, 2007, “Imperatives and Modals”, *Natural Language Semantics*, 15(4): 351–383. doi:10.1007/s11050-007-9022-y
 
-[^rendsvig-2023]: Rendsvig, Rasmus, John Symons, and Yanjing Wang, 2023, “Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2023/entries/logic-epistemic/](https://plato.stanford.edu/archives/win2023/entries/logic-epistemic/)>.
+[^rendsvig-2023]: Rendsvig, Rasmus, John Symons, and Yanjing Wang, 2023, “Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2023/entries/logic-epistemic/](../l/logic-epistemic.md)>.
 
 [^roberts-1995]: Roberts, Craige, 1995, “Domain Restriction in Dynamic Semantics”, in *Quantification in Natural Languages* (Studies in Linguistics and Philosophy 54), Emmon Bach, Eloise Jelinek, Angelika Kratzer, and Barbara H. Partee (eds.), Dordrecht/Boston: Kluwer, volume 2, 661–700. doi:10.1007/978-94-017-2817-1_20
 
@@ -665,7 +662,7 @@ For comments, questions, and discussions I’m indebted to Josh Armstrong, Matej
 
 [^schiffer-1972]: Schiffer, Stephen, 1972, *Meaning*, Oxford: Oxford University Press.
 
-[^schwitzgebel-2006]: Schwitzgebel, Eric, 2006 [2023], “Belief”, *The Stanford Encyclopedia of Philosophy* (Fall 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2023/entries/belief/](https://plato.stanford.edu/archives/fall2023/entries/belief/)>.
+[^schwitzgebel-2006]: Schwitzgebel, Eric, 2006 [2023], “Belief”, *The Stanford Encyclopedia of Philosophy* (Fall 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2023/entries/belief/](../b/belief.md)>.
 
 [^searle-1969]: Searle, John R., 1969, *Speech Acts: An Essay in the Philosophy of Language*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139173438
 
@@ -697,7 +694,7 @@ For comments, questions, and discussions I’m indebted to Josh Armstrong, Matej
 
 [^stokke-2018]: Stokke, Andreas, 2018, *Lying and Insincerity*, Oxford/New York: Oxford University Press. doi:10.1093/oso/9780198825968.001.0001
 
-[^vanderschraaf-2023]: Vanderschraaf, Peter and Giacomo Sillari, 2023, “Common Knowledge”, *The Stanford Encyclopedia of Philosophy* (Winter 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2023/entries/common-knowledge/](https://plato.stanford.edu/archives/win2023/entries/common-knowledge/)>.
+[^vanderschraaf-2023]: Vanderschraaf, Peter and Giacomo Sillari, 2023, “Common Knowledge”, *The Stanford Encyclopedia of Philosophy* (Winter 2023), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2023/entries/common-knowledge/](../c/common-knowledge.md)>.
 
 [^vromen-2024]: Vromen, Huub, 2024, “Reasoning with Reasons: Lewis on Common Knowledge”, *Economics and Philosophy*, 40(2): 397–418. doi:10.1017/S0266267123000238
 

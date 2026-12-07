@@ -1,4 +1,5 @@
 # Foreknowledge and Free Will
+
 **First published Tue Jul 6, 2004; substantive revision Tue Feb 17, 2026**
 
 *Hunt, David, Zagzebski, Linda*
@@ -219,7 +220,7 @@ Black, an evil neurosurgeon, wishes to see Smith dead but is unwilling to do the
 
 Most commentators on examples like this agree that the agent is both morally responsible for her act and acts freely in whatever sense of freedom they endorse. They differ on whether she can do otherwise at the time of her act. Determinists generally interpret the case as one in which she exercises compatibilist free will and has no alternate possibilities. Most libertarians interpret it as one in which she exercises libertarian free will and has alternate possibilities, contrary to appearances. As mentioned above, some philosophers have interpreted it as a case in which she exercises libertarian free will but does not have alternate possibilities. If Frankfurt cases can be successfully interpreted in this third way, then they can be used to show the compatibility of infallible foreknowledge and libertarian freedom. Hunt (1999a)[^hunt-1999a] argues that this is essentially the solution put forward by Augustine in *On Free Choice of the Will* III.1–4, though Augustine’s own considered position on free will was not libertarian.
 
-Scenarios like the one involving Black, Smith and Jones have been term ‘Frankfurt-Style Counterexamples,’ or FSCs. There is a vast literature on the question whether FSCs succeed in refuting PAP. See the entry on Moral Responsibility and the Principle of Alternative Possibilities
+Scenarios like the one involving Black, Smith and Jones have been term ‘Frankfurt-Style Counterexamples,’ or FSCs. There is a vast literature on the question whether FSCs succeed in refuting PAP. See the entry on [Moral Responsibility and the Principle of Alternative Possibilities](../a/alternative-possibilities.md)
 
 Suppose they do *not* succeed. An important critique of FSCs is that they contain so-called “flickers of freedom.” One such “flicker” is the alternative of Jones’s exhibiting, rather than not exhibiting, the sign that would trigger Black’s intervention. (Black cannot intervene quickly enough to snuff out the event triggering his intervention.) This is an alternative possibility that’s available in every FSC (Fischer 1994)[^fischer-1994]. Another important critique is the “dilemma defense”: the sign for Black *not* to intervene either causally determines Jones’s decision to murder Smith, in which case Jones lacks alternatives and isn’t morally responsible (on pain of begging the question against libertarians), or it *doesn’t* causally determine Jones’s decision, in which case Black’s non-intervention leaves Jones free to decide otherwise and he *is* morally responsible for murdering Smith. Either way, PAP gives just the right result (Widerker 1995b)[^widerker-1995b]. Considerable debate has arisen over whether the flickers featured in the flicker defense are sufficiently “robust” to satisfy PAP (Fischer 1994, 1999)[^fischer-1994][^fischer-1999], and whether FSCs can be constructed that avoid the dilemma posed in the dilemma defense (e.g., the “buffer cases” proposed in Hunt 1999b and Pereboom 2000)[^hunt-1999b][^pereboom-2000]. But if these or any of the other critiques of FSCs that have been proposed are cogent, then PAP stands, and premise (9) is available to justify step (10).
 
@@ -349,11 +350,7 @@ The problem of the alleged incompatibility of infallible foreknowledge and free 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-will-foreknowledge). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/free-will-foreknowledge/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=free-will-foreknowledge&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/free-will-foreknowledge/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-will-foreknowledge" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/free-will-foreknowledge/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=free-will-foreknowledge&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/free-will-foreknowledge/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -361,7 +358,7 @@ The problem of the alleged incompatibility of infallible foreknowledge and free 
 
 ## Related Entries
 
-Aristotle | Augustine of Hippo | Boethius, Anicius Manlius Severinus | fatalism | freedom: divine | free will | God: and other ultimates | incompatibilism: (nondeterministic) theories of free will | incompatibilism: arguments for | Ockham [Occam], William | voluntarism, theological
+[Aristotle](../a/aristotle.md) | [Augustine of Hippo](../a/augustine.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [fatalism](../f/fatalism.md) | [freedom: divine](../d/divine-freedom.md) | [free will](../f/freewill.md) | [God: and other ultimates](../g/god-ultimates.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [Ockham \[Occam\], William](../o/ockham.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 [^adams-1967]: Adams, Marilyn, 1967, “Is the Existence of God a ‘Hard’ Fact?” *Philosophical Review*, 76(4): 492–503.
 

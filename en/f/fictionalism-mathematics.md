@@ -1,4 +1,5 @@
 # Fictionalism in the Philosophy of Mathematics
+
 **First published Tue Apr 22, 2008; substantive revision Mon Jul 23, 2018**
 
 *Balaguer, Mark*
@@ -217,11 +218,7 @@ There are several different objections to fictionalism out there, but fictionali
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fictionalism-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fictionalism-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fictionalism-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/fictionalism-mathematics/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fictionalism-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fictionalism-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fictionalism-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/fictionalism-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -229,7 +226,7 @@ There are several different objections to fictionalism out there, but fictionali
 
 ## Related Entries
 
-abstract objects | fictionalism | mathematics, philosophy of | mathematics, philosophy of: indispensability arguments in the | mathematics, philosophy of: nominalism | mathematics, philosophy of: Platonism | nominalism: in metaphysics | nonexistent objects | Platonism: in metaphysics | psychologism
+[abstract objects](../a/abstract-objects.md) | [fictionalism](../f/fictionalism.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: indispensability arguments in the](../m/mathphil-indis.md) | [mathematics, philosophy of: nominalism](../n/nominalism-mathematics.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [nonexistent objects](../n/nonexistent-objects.md) | [Platonism: in metaphysics](../p/platonism.md) | [psychologism](../p/psychologism.md)
 
 [^armour-garb-2011]: Armour-Garb, B., 2011, “Understanding Mathematical Fictionalism,” *Philosophia Mathematica*, 19: 335–44.
 

@@ -2,7 +2,7 @@
 
 > （《carnap》词条补充材料，源：plato.stanford.edu/entries/carnap/inductive-logic.html）
 
-#### Supplement to Rudolf Carnap
+## Supplement to Rudolf Carnap
 
 ## C. Inductive Logic
 
@@ -126,7 +126,7 @@ By continually enlarging the class of confirmation measures he regards as adequa
 
 > symmetry must be required of a *C*-function [confirmation measure] only because it is meant to represent credibility, not credence. A nonsymmetric credence function may still be rational… those authors who interpret the term “probability” (often “subjective probability” or “personal probability”) in the sense of credence (as, for example, de Finetti, Savage, and Jeffrey…) are quite right in restricting symmetry to special cases.
 
-Typical criticisms of “classical probability” based on Bertrand’s Paradox (see section 3.1 of the entry on interpretations of probability for a survey) and the logical impossibility of exemplifying *all* possible kinds of symmetry *at once*, miss their target if directed at Carnap: Carnap himself warns against the “uncritical use of the principle of indifference” (1950b: 331) and maintains that “since this principle leads to contradictions, we have to give it up” (1950b: 332). It is only once a linguistic framework has been set up that symmetry *with respect to individuals as specified and identified in the framework* becomes a plausible rationality constraint on prior probabilities *when no specific evidence on individuals has yet been collected*.
+Typical criticisms of “classical probability” based on Bertrand’s Paradox (see section 3.1 of the entry on [interpretations of probability](../p/probability-interpret.md) for a survey) and the logical impossibility of exemplifying *all* possible kinds of symmetry *at once*, miss their target if directed at Carnap: Carnap himself warns against the “uncritical use of the principle of indifference” (1950b: 331) and maintains that “since this principle leads to contradictions, we have to give it up” (1950b: 332). It is only once a linguistic framework has been set up that symmetry *with respect to individuals as specified and identified in the framework* becomes a plausible rationality constraint on prior probabilities *when no specific evidence on individuals has yet been collected*.
 
 Similarly, in Carnap’s philosophy of induction, Goodman’s (1955) well-known worries about the “new problem of induction” and grue-type predicates concern the pragmatic question of which linguistic framework one should presuppose for inductive reasoning: e.g., one with purely “descriptional” primitive predicates, such as “blue” and “green”, or one including also mixed “descriptional-locational” primitive predicates, such as Goodman’s “grue” and “bleen” (see Carnap 1971a: 72–76). This problem of scientific concept choice, which goes beyond induction, is urgent for everyone and leads back to the realist-antirealist debates on the “naturalness” and “fundamentality” of concepts (see the supplement on [Reconstruction of Scientific Theories](carnap.reconstruct-sci-theories.md)). At the very least, given Carnap’s general approach to philosophy and explication or rational reconstruction (see the supplement on [Methodology](carnap.methodology.md)), it should hardly come as a surprise that
 

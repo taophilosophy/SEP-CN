@@ -1,4 +1,5 @@
 # Discrimination
+
 **First published Tue Apr 14, 2026**
 
 *Sangiuliano, Anthony*
@@ -253,19 +254,15 @@ Second, there are views that unify direct and indirect discrimination as the sam
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discrimination). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/discrimination/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=discrimination&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/discrimination/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discrimination" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/discrimination/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=discrimination&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/discrimination/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Altman, Andrew, “Discrimination”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/discrimination/](https://plato.stanford.edu/archives/spr2026/entries/discrimination/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discrimination).]
+* Altman, Andrew, “Discrimination”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/discrimination/](../d/discrimination.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discrimination).]
 
 ## Related Entries
 
-affirmative action | bias, implicit | civil rights | disability: and justice | disability: definitions and models | egalitarianism | equality | equality: of opportunity | ethics: business | fairness: algorithmic | feminist philosophy, interventions: philosophy of law | hate speech | justice: distributive | multiculturalism | prioritarianism as a theory of value | race | rights: human
+[affirmative action](../a/affirmative-action.md) | [bias, implicit](../i/implicit-bias.md) | [civil rights](../c/civil-rights.md) | [disability: and justice](../d/disability-justice.md) | [disability: definitions and models](../d/disability.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [equality: of opportunity](../e/equal-opportunity.md) | [ethics: business](../e/ethics-business.md) | [fairness: algorithmic](../a/algorithmic-fairness.md) | [feminist philosophy, interventions: philosophy of law](../f/feminism-law.md) | [hate speech](../h/hate-speech.md) | [justice: distributive](../j/justice-distributive.md) | [multiculturalism](../m/multiculturalism.md) | [prioritarianism as a theory of value](../p/prioritarianism.md) | [race](../r/race.md) | [rights: human](../r/rights-human.md)
 
 [^albertsen-2025]: Albertsen, Andreas, Hallsson, Bjørn G., Lippert-Rasmussen, Kasper and Pederson, Vicki M.L., 2025, “Does Harm or Disrespect Make Discrimination wrong? An Experimental Approach”, *Philosophical Psychology*, 38(4): 1756–1781.
 

@@ -1,4 +1,5 @@
 # Ammonius
+
 **First published Wed Oct 19, 2005; substantive revision Fri Nov 10, 2017**
 
 *Blank, David*
@@ -41,35 +42,35 @@ One work of Ammonius clearly survives in the written form he gave it, his ‘com
 
 We hear of other works published by Ammonius, but these are mostly single book-rolls, monographs on particular points:
 
-- On *Phaedo* 69d4–6, in which he defended Plato against the charge that in the *Phaedo* he was ambivalent about the immortality of the soul (Olympiodorus, *in Phd.* 8 §17,6–7).
-- On hypothetical syllogisms (fragment at Ammonius, *in An. Pr.* 67,32–69,28).
-- On the fact that Aristotle made God not only the final but also the efficient cause of the whole world (Simplicius, *in Cael.* 271,13–21, *in Phys.* 1363,8–12).
-- On the Astrolabe. That Ammonius wrote on this topic is mentioned by Philoponus at the start of his own book on the use, construction, and inscriptions of the astrolabe. A work entitled “Explanation of the use of the astrolabe”, said in the manuscripts to be by one ‘Aegyptius’, is thought rather to be the work of Ammonius, perhaps an epitome of a lost work of his (cf. Hase 1839, 158–171 and Pingree 1973, 33 n. 7)[^hase-1839][^pingree-1973]. Ammonius taught Damascius Ptolemy’s *Syntaxis* and was known, along with his brother Heliodorus, for his work on astronomy (cf. the observations—one said to have been made by the brothers together, on 22 Feb. 503—recorded by Heliodorus in his copy of Ptolemy: Heiberg 1907, xxxv-xxxvii)[^heiberg-1907].
+* On *Phaedo* 69d4–6, in which he defended Plato against the charge that in the *Phaedo* he was ambivalent about the immortality of the soul (Olympiodorus, *in Phd.* 8 §17,6–7).
+* On hypothetical syllogisms (fragment at Ammonius, *in An. Pr.* 67,32–69,28).
+* On the fact that Aristotle made God not only the final but also the efficient cause of the whole world (Simplicius, *in Cael.* 271,13–21, *in Phys.* 1363,8–12).
+* On the Astrolabe. That Ammonius wrote on this topic is mentioned by Philoponus at the start of his own book on the use, construction, and inscriptions of the astrolabe. A work entitled “Explanation of the use of the astrolabe”, said in the manuscripts to be by one ‘Aegyptius’, is thought rather to be the work of Ammonius, perhaps an epitome of a lost work of his (cf. Hase 1839, 158–171 and Pingree 1973, 33 n. 7)[^hase-1839][^pingree-1973]. Ammonius taught Damascius Ptolemy’s *Syntaxis* and was known, along with his brother Heliodorus, for his work on astronomy (cf. the observations—one said to have been made by the brothers together, on 22 Feb. 503—recorded by Heliodorus in his copy of Ptolemy: Heiberg 1907, xxxv-xxxvii)[^heiberg-1907].
 
 In addition, the commentary by an Ammonius on Aristotle’s *Topics* mentioned in Syriac and Arabic authors was perhaps written by our Ammonius (cf. Stump 1978, 212 and Militello 2014, 92)[^militello-2014].
 
 The other works of Ammonius which survive are all derived, directly or indirectly, from his lectures, taken down by his students and hence mostly described as being ‘from the voice (*apo tēs phōnēs*, or: the lectures [*skholōn*]) of Ammonius’. Two of these are transmitted under the name of Ammonius himself, but are thought to come from the notes of anonymous students from Ammonius’ lectures:
 
-- *On Aristotle’s Categories* (*in Cat.*): ‘Prolegomena to the Ten Categories from the Voice of Ammonius the Philosopher’.
-- *On Aristotle’s Prior Analytics I* (*in An. Pr.*): ‘Notes (*skholia*) on the first book of the *Prior Analytics* from the Voice of Ammonius’.
+* *On Aristotle’s Categories* (*in Cat.*): ‘Prolegomena to the Ten Categories from the Voice of Ammonius the Philosopher’.
+* *On Aristotle’s Prior Analytics I* (*in An. Pr.*): ‘Notes (*skholia*) on the first book of the *Prior Analytics* from the Voice of Ammonius’.
 
 Two courses bear the name of Asclepius (ca. 465- ?):
 
-- *On Aristotle’s Metaphysics* *1–7* (*in Metaph.*); the title of the first book of this commentary is: ‘Notes on the greater first book of the *Metaphysics* of Aristotle coming from Asclepius from the Voice of Ammonius’.
-- *On Nicomachus’ Introduction to Arithmetic* (*in Nicomachi Intro. Arith.*): ‘Asclepius the Philosopher of Tralles’ Notes on the first book of the *Arithmetical Introduction* of Nicomachus’.
+* *On Aristotle’s Metaphysics* *1–7* (*in Metaph.*); the title of the first book of this commentary is: ‘Notes on the greater first book of the *Metaphysics* of Aristotle coming from Asclepius from the Voice of Ammonius’.
+* *On Nicomachus’ Introduction to Arithmetic* (*in Nicomachi Intro. Arith.*): ‘Asclepius the Philosopher of Tralles’ Notes on the first book of the *Arithmetical Introduction* of Nicomachus’.
 
 Four courses are transmitted under the name of John Philoponus (ca. 490-ca. 570):
 
-- *On Aristotle’s Prior Analytics* (*in An. Pr.*): ‘John the Grammarian of Alexandria’s school annotations (*skholikai aposēmeiōseis*) on the first book of the *Prior Analytics* from the seminars of Ammonius son of Hermeias’.
-- *On Aristotle’s Posterior Analytics* (*in An. Post.*): ‘John of Alexandria’s school annotations from the seminars of Ammonius son of Hermeias with some of his own observations (*epistaseis*) on the first book of the *Posterior Analytics*’ (what is transmitted as the commentary on Book II is perhaps spurious).
-- *On Aristotle’s On Generation and Corruption* (*in GC*): ‘John the Grammarian of Alexandria’s school annotations from the seminars of Ammonius son of Hermeias with some of his own observations on the first of the books *On Generation and Corruption* of Aristotle’.
-- *On Aristotle’s On the Soul* (*in DA*; authorship of the commentary on Book III is disputed): ‘John of Alexandria’s school annotations from the seminars of Ammonius son of Hermeias with some of his own observations on Aristotle’s *On the Soul*’.
+* *On Aristotle’s Prior Analytics* (*in An. Pr.*): ‘John the Grammarian of Alexandria’s school annotations (*skholikai aposēmeiōseis*) on the first book of the *Prior Analytics* from the seminars of Ammonius son of Hermeias’.
+* *On Aristotle’s Posterior Analytics* (*in An. Post.*): ‘John of Alexandria’s school annotations from the seminars of Ammonius son of Hermeias with some of his own observations (*epistaseis*) on the first book of the *Posterior Analytics*’ (what is transmitted as the commentary on Book II is perhaps spurious).
+* *On Aristotle’s On Generation and Corruption* (*in GC*): ‘John the Grammarian of Alexandria’s school annotations from the seminars of Ammonius son of Hermeias with some of his own observations on the first of the books *On Generation and Corruption* of Aristotle’.
+* *On Aristotle’s On the Soul* (*in DA*; authorship of the commentary on Book III is disputed): ‘John of Alexandria’s school annotations from the seminars of Ammonius son of Hermeias with some of his own observations on Aristotle’s *On the Soul*’.
 
 The titles of three of Philoponus’ Aristotle courses do not mention Ammonius, and these were probably perceived as representing rather the lectures of Philoponus than those of Ammonius. These are:
 
-- *On Aristotle’s Categories* (*in Cat.*); but this might have been based on the notes published under Ammonius’ own name.
-- *On Aristotle’s Physics* (*in Phys.*): ‘John Philoponus on the first book of Aristotle’s Lecture on Physics’; this mentions the date of 10 May 517, when Ammonius was still alive, but shows signs of later revision.
-- *On Aristotle’s Meteorology* (*in Meteor.*).
+* *On Aristotle’s Categories* (*in Cat.*); but this might have been based on the notes published under Ammonius’ own name.
+* *On Aristotle’s Physics* (*in Phys.*): ‘John Philoponus on the first book of Aristotle’s Lecture on Physics’; this mentions the date of 10 May 517, when Ammonius was still alive, but shows signs of later revision.
+* *On Aristotle’s Meteorology* (*in Meteor.*).
 
 However, *On Nicomachus’ Introduction to Arithmetic* (*in Nicomachi Intro. Arith.*) is thought to be lectures by Philoponus based on Asclepius’ publication (see above) of his own notes on Ammonius’ lectures (cf. Tarán 1969, 10–13)[^tarán-1969].
 
@@ -141,19 +142,15 @@ Ammonius was chiefly influential as the founder of the school of Aristotle-inter
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ammonius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ammonius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ammonius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/ammonius/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ammonius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ammonius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ammonius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/ammonius/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ancient Commentators on Aristotle Project Website](http://www.kcl.ac.uk/artshums/depts/philosophy/research/commentators/index.aspx) at King’s College, London.
+* [Ancient Commentators on Aristotle Project Website](http://www.kcl.ac.uk/artshums/depts/philosophy/research/commentators/index.aspx) at King’s College, London.
 
 ## Related Entries
 
-Alexander of Aphrodisias | Aristotle | Aristotle, commentators on | Boethius, Anicius Manlius Severinus | Damascius | Dialectical School | Diodorus Cronus | freedom: ancient theories of | Iamblichus | Neoplatonism | Olympiodorus | Philoponus | Plato | Porphyry | Proclus | Simplicius | Syrianus
+[Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | Damascius | [Dialectical School](../d/dialectical-school.md) | [Diodorus Cronus](../d/diodorus-cronus.md) | [freedom: ancient theories of](../f/freedom-ancient.md) | [Iamblichus](../i/iamblichus.md) | [Neoplatonism](../n/neoplatonism.md) | [Olympiodorus](../o/olympiodorus.md) | [Philoponus](../p/philoponus.md) | [Plato](../p/plato.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Simplicius](../s/simplicius.md) | [Syrianus](../s/syrianus.md)
 
 [^commentaria-1882]: *Commentaria in Aristotelem Graeca* (= *CAG*), H. Diels (ed.), Berlin, 1882–1909.
 
@@ -169,7 +166,7 @@ Alexander of Aphrodisias | Aristotle | Aristotle, commentators on | Boethius, An
 
 [^tarán-1969]: L. Tarán, 1969. *Asclepius of Tralles, Commentary to Nicomachus’ Introduction to Arithmetic*, *Transactions of the American Philosophical Society* (n.s.), 59: 4. Philadelphia.
 
-[^cag-1898]: *CAG* XIII 1, *Philoponi (olim Ammonii) in Aristotelis Categorias Commentarium*, A. Busse (ed.), Berlin, 1898. [For further details on the commentaries of Philoponus, see the entry on Philoponus.]
+[^cag-1898]: *CAG* XIII 1, *Philoponi (olim Ammonii) in Aristotelis Categorias Commentarium*, A. Busse (ed.), Berlin, 1898. [For further details on the commentaries of Philoponus, see the entry on [Philoponus](../p/philoponus.md).]
 
 [^cag-1905]: *CAG* XIII 2, *Ioannis Philoponi in Aristotelis Analytica Priora Commentaria*, M. Wallies (ed.), Berlin, 1905.
 

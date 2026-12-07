@@ -2,17 +2,17 @@
 
 > （《analysis》词条补充材料，源：plato.stanford.edu/entries/analysis/s3.html）
 
-#### Supplement to Analysis
+## Supplement to Analysis
 
 ## Medieval and Renaissance Conceptions of Analysis
 
-- 1. Introduction
-- 2. Medieval Indian Philosophy
-- 3. Medieval Chinese Philosophy
-- 4. Arabic and Islamic Philosophy
-- 5. Medieval European Philosophy
-- 6. European Renaissance Philosophy
-- 7. Conclusion
+* 1\. Introduction
+* 2\. Medieval Indian Philosophy
+* 3\. Medieval Chinese Philosophy
+* 4\. Arabic and Islamic Philosophy
+* 5\. Medieval European Philosophy
+* 6\. European Renaissance Philosophy
+* 7\. Conclusion
 
 ### 1. Introduction
 
@@ -42,7 +42,7 @@ Clearly, the key to this issue, and to the analysis itself, is the relation of p
 
 There is thus only one fundamental relation. In Indian logic, by contrast, there are two fundamental relations, the relation of occurrence and the relation of pervasion. This complicated the analysis of the Indian inference-form, in finding the best way to express and explain the relations. (See the supplementary section on Indian Analytic Philosophy.)
 
-Aristotle’s treatment of syllogistic inference is one of the models of analysis. There are clear similarities to the Indian—whether Nyāya or Buddhist—treatment of the inference-pattern that they identified as basic. A canonical form is identified, language is regimented to formulate succinctly the various elements (thesis, reason, etc.), and rules and definitions are offered to explain the key concepts and operations. All the aspects of analysis distinguished in §1.1 are here exemplified: regression to the fundamental forms and principles, decomposition into the significant parts of the sentences, ‘translation’ into a more privileged language, with the aim being to see how everything connects, not least as part of the broader epistemological project of explaining the sources of knowledge (*pramāṇas*), of which inference (*anumāna*) was one of the main ones. (For further discussion, see Ganeri 2001a, and especially Staal 1973 and Matilal 1998, contained in Ganeri 2001a. See also the entry on Logic in Classical Indian Philosophy.)
+Aristotle’s treatment of syllogistic inference is one of the models of analysis. There are clear similarities to the Indian—whether Nyāya or Buddhist—treatment of the inference-pattern that they identified as basic. A canonical form is identified, language is regimented to formulate succinctly the various elements (thesis, reason, etc.), and rules and definitions are offered to explain the key concepts and operations. All the aspects of analysis distinguished in §1.1 are here exemplified: regression to the fundamental forms and principles, decomposition into the significant parts of the sentences, ‘translation’ into a more privileged language, with the aim being to see how everything connects, not least as part of the broader epistemological project of explaining the sources of knowledge (*pramāṇas*), of which inference (*anumāna*) was one of the main ones. (For further discussion, see Ganeri 2001a, and especially Staal 1973 and Matilal 1998, contained in Ganeri 2001a. See also the entry on [Logic in Classical Indian Philosophy](../l/logic-india.md).)
 
 ***Dharmakīrti’s analysis of the semantics of the Sanskrit particle* eva**
 
@@ -58,7 +58,7 @@ These are analysed by Dharmakīrti as follows:
 >
 > (2\*) Being-an-archer is excluded from non-connection with Caitra.
 
-On Dharmakīrti’s view, the particle *eva* is a device of quantification, effecting some kind of restriction on the relation between subject and predicate depending on its position in the sentence. Dharmakīrti explains its meaning as ‘exclusion’, which takes one of two basic kinds, exclusion from connection with something else (*anyayoga-vyavaccheda*) and exclusion from non-connection (*ayoga-vyavaccheda*). (The latter is further divided into two, but unlike Dignāga, Dharmakīrti does not regard this as semantically relevant.) The particle operates on either the subject or predicate term. In the first case it functions analogously to ‘only’ in English. To say that only Pārtha (Pārtha alone) is an archer is to say that, in a certain domain of people, being an archer is restricted to just one person, i.e., that all others are excluded. In the second case, it seems to function rather differently, as captured by the use of ‘indeed’ in translating it. But Dharmakīrti also treats *eva* here as meaning ‘exclusion’. To say that Caitra is an archer *eva* is to say that, in the domain of archers, Caitra is (emphatically) within it, i.e., to exclude the case of Caitra not being an archer. Dharmakīrti’s analysis was controversial, though, and was criticized by later logicians, especially in the Navya-Nyāya school. But it is revealing in the way that it aimed to provide a unified account of the Sanskrit particle *eva*, a particle that, so it seems, is impossible to translate by a single term in English that captures all its main uses. (Could we do so, for example, in the pair of sentences ‘Men exclusively are archers’ and ‘Men are archers exclusively’?) Dharmakīrti’s logical analysis was motivated partly (but not only!) by concern to respect Sanskrit grammar. (For further discussion, see Ganeri 2011, ch. 16, on which the account just given draws. See also Gillon and Hayes 1982; Katsura 1986; Ganeri 1999. For more on Dharmakīrti, generally, see the entry on Dharmakīrti.)
+On Dharmakīrti’s view, the particle *eva* is a device of quantification, effecting some kind of restriction on the relation between subject and predicate depending on its position in the sentence. Dharmakīrti explains its meaning as ‘exclusion’, which takes one of two basic kinds, exclusion from connection with something else (*anyayoga-vyavaccheda*) and exclusion from non-connection (*ayoga-vyavaccheda*). (The latter is further divided into two, but unlike Dignāga, Dharmakīrti does not regard this as semantically relevant.) The particle operates on either the subject or predicate term. In the first case it functions analogously to ‘only’ in English. To say that only Pārtha (Pārtha alone) is an archer is to say that, in a certain domain of people, being an archer is restricted to just one person, i.e., that all others are excluded. In the second case, it seems to function rather differently, as captured by the use of ‘indeed’ in translating it. But Dharmakīrti also treats *eva* here as meaning ‘exclusion’. To say that Caitra is an archer *eva* is to say that, in the domain of archers, Caitra is (emphatically) within it, i.e., to exclude the case of Caitra not being an archer. Dharmakīrti’s analysis was controversial, though, and was criticized by later logicians, especially in the Navya-Nyāya school. But it is revealing in the way that it aimed to provide a unified account of the Sanskrit particle *eva*, a particle that, so it seems, is impossible to translate by a single term in English that captures all its main uses. (Could we do so, for example, in the pair of sentences ‘Men exclusively are archers’ and ‘Men are archers exclusively’?) Dharmakīrti’s logical analysis was motivated partly (but not only!) by concern to respect Sanskrit grammar. (For further discussion, see Ganeri 2011, ch. 16, on which the account just given draws. See also Gillon and Hayes 1982; Katsura 1986; Ganeri 1999. For more on Dharmakīrti, generally, see the entry on [Dharmakīrti](../d/dharmakiirti.md).)
 
 ### 3. Medieval Chinese Philosophy
 
@@ -82,7 +82,7 @@ It would be tempting to see Zhu Xi as engaged in some form of regressive analysi
 
 Ultimately, for Zhu Xi and the Neo-Confucians, in general, the aim of their teaching and writing was the harmonious functioning of society, in which everyone plays their allotted role. They may have disagreed on how it is—or should be—manifested, but they all shared the fundamental assumption that there was one single Pattern to be followed.
 
-For more detailed discussion, see the entries on Chan Buddhism, Song-Ming Confucianism, and Zhu Xi. For a collection of readings, with helpful editorial material, see Tiwald and Van Norden 2014.
+For more detailed discussion, see the entries on [Chan Buddhism](../b/buddhism-chan.md), [Song-Ming Confucianism](../s/song-ming-confucianism.md), and [Zhu Xi](../z/zhu-xi.md). For a collection of readings, with helpful editorial material, see Tiwald and Van Norden 2014.
 
 ### 4. Arabic and Islamic Philosophy
 
@@ -94,7 +94,7 @@ As mentioned in the supplementary section on Aristotle, Aristotle, in *Prior Ana
 
 Abū-ʿAlī al-Ḥusayn ibn-ʿAbdallāh Ibn Sīnā (Avicenna) (c. 970–1037), in *Qiyās* (“*Syllogism*”), which is a commentary on Aristotle’s *Prior Analytics*, and a book in his encyclopaedic *al-Shifāʾ* (*The Cure*), picks up on this conception of analysis and adds that for our analyses of arguments to be successful, “we need to have rules in the form of dos and don’ts” (*QI*, 9.6.2) that guide them. Diverging from a direct commentary on *Prior Analytics*, Ibn Sīnā then provides an extensive list of such rules. For instance, he tells us that if our aim is to prove the conclusion ‘Every *C* is an *A*’, and we have found to be true the premises ‘Every *C* is a *B*’ and ‘Every *D* is an *A*’, then, if ‘Every *B* is a *D*’ is clear and true, we can construct a syllogism that does this. If ‘Every *B* is a *D*’ is not clear or true, then, Ibn Sīnā writes, our syllogism “needs a middle”, i.e., further premises that connect the premises we have found to be true such that the inference to ‘Every *C* is an *A*’ can be made (*QI*, 9.6.6).
 
-Aristotle’s conception of analysis as setting arguments out as syllogisms that take valid figures was also picked up and elaborated by Abū al-Walīd Muḥammad ibn Aḥmad Ibn Rushd (Averroes) (1126–98). Before explaining Ibn Rushd’s elaboration, it is necessary to first touch on Aristotle’s notion of a *topos*. In his treatise, *Topics*, on the various *topoi*, Aristotle does not offer a definition of the notion. Nevertheless, in *Rhetoric* he writes, “[b]y an element I mean the same thing as a *topos*; for an element is a *topos* embracing a large number of particular kinds of enthymeme” (*R*, III, 1403a18–19; tr. modified). Unpacking this, we can say that a *topos* is a general argument schema, under which many concrete enthymemes fall. It is by using a *topos* that we are able, from an enthymeme, to construct an argument that takes a valid figure (see the entry on Aristotle’s Rhetoric for further discussion).
+Aristotle’s conception of analysis as setting arguments out as syllogisms that take valid figures was also picked up and elaborated by Abū al-Walīd Muḥammad ibn Aḥmad Ibn Rushd (Averroes) (1126–98). Before explaining Ibn Rushd’s elaboration, it is necessary to first touch on Aristotle’s notion of a *topos*. In his treatise, *Topics*, on the various *topoi*, Aristotle does not offer a definition of the notion. Nevertheless, in *Rhetoric* he writes, “[b]y an element I mean the same thing as a *topos*; for an element is a *topos* embracing a large number of particular kinds of enthymeme” (*R*, III, 1403a18–19; tr. modified). Unpacking this, we can say that a *topos* is a general argument schema, under which many concrete enthymemes fall. It is by using a *topos* that we are able, from an enthymeme, to construct an argument that takes a valid figure (see the entry on [Aristotle’s Rhetoric](../a/aristotle-rhetoric.md) for further discussion).
 
 In his *al-Darūrī fī al-mantiq* (“*What is indispensable in logic*”: *Summary of Logic*), Ibn Rushd explains that analysing arguments by setting them out as syllogisms that take valid forms involves our doing the following: We analyse (in the decompositional sense) a *maṭlūb* (‘objective’ or ‘*quaesitum’—*sometimes a *maṭlūb* takes the form of a two-way question, such as *Is fever foreign hotness?*) into its predicate and subject and review the *topoi* to discover whether the *quaesitum* falls under one of them, and if so, which. If we discover that *quaesitum* falls under a specific *topos*, then, Ibn Rushd claims, “we have there and then found the syllogism which allows us to establish or refute it” (*SL*, §6). Ibn Rushd gives an example of this action in his treatise on *topoi*. The *quaesitum* is that mentioned above: *Is fever foreign hotness?*, which Ibn Rushd analyses into its subject, *fever*, and predicate, *foreign hotness*. Fever, Ibn Rushd claims, divides into three species, “one-day fever, putrid fever, and hectic fever”, each of which belongs to the genus of foreign hotness (*RT*, §3). Accordingly, the *topos* Ibn Rushd claims subsumes the *quaesitum*, and leads to the discovery of the syllogism that (in this case) establishes its positive answer, is “any predicate found in all the species of a certain subject is found in all of the subject” (ibid.). The syllogism Ibn Rushd constructs from this *topos* is:
 
@@ -108,7 +108,7 @@ Therefore: Every fever is a foreign hotness. (Ibid.)
 
 In his discussion of the Aristotelian conception of analysis as setting arguments out as syllogisms that take valid forms, Ibn Rushd does something that Aristotle does not do. He offers an explanation for why the area of logic concerned with this process is called ‘analysis’. It is so called, according to Ibn Rushd, because the action of analysing, in the decompositional sense, a *quaesitum* into its subject and predicate is one of its essential components (*SL*, §6) {Quotation}.
 
-(For more on these two philosophers, see the entries on Ibn Sīnā and Ibn Rushd.)
+(For more on these two philosophers, see the entries on [Ibn Sīnā](../i/ibn-sina.md) and [Ibn Rushd](../i/ibn-rushd.md).)
 
 ***Analysis and the paradigm (*****tamthīl*****)***
 
@@ -124,7 +124,7 @@ _______________________________________
 
 Therefore: The sky is created. (*SY*, 19.2)
 
-(For more on this, see the entry on al-Farabi’s Philosophy of Logic and Language.
+(For more on this, see the entry on [al-Farabi’s Philosophy of Logic and Language](../a/al-farabi-logic.md).
 
 ### 5. Medieval European Philosophy
 
@@ -170,7 +170,7 @@ Here we might represent the two interpretations as follows:
 
 Here the ambiguity depends on the scope of ‘twice’ (‘*bis*’) and ‘not’ (‘*non*’), which Albert recognises in the way he formulates the two alternatives. Albert may not have been able to draw on the resources of modern quantificational logic to formalise the two interpretations, but he clearly has some understanding of the idea of scope.
 
-The medieval literature on sophismata, syncategoremata and exponibilia, then, shows that interpretive analysis had an important role to play long before it became a central tool of (Indian and European) analytic philosophy. In modern analytic philosophy, interpretive analysis is used, in particular, in eliminativist or reductive projects—in minimizing our ontological commitments, or revealing what our underlying ontological commitments are (see the supplement on [Conceptions of Analysis in Analytic Philosophy](analysis.s6.md)). But this too is anticipated in the medieval period—most notably, in the nominalist philosophies of Ockham and Buridan. Ockham is the originator of the principle now known as Ockham’s Razor, and Buridan is often seen as having practised what Ockham preached. (On Ockham’s nominalism, see the section on Metaphysics in the entry on William of Ockham, and on the similarities and differences between Ockham and Buridan, see the section on Language in the entry on John Buridan. Cf. also Klima 2001, xxvii f.) The combination of interpretive analysis and reductionism, in the context of the development of modern logic, may be what characterises one of the central strands in modern analytic philosophy, but the first two elements can also be found in medieval philosophy.
+The medieval literature on sophismata, syncategoremata and exponibilia, then, shows that interpretive analysis had an important role to play long before it became a central tool of (Indian and European) analytic philosophy. In modern analytic philosophy, interpretive analysis is used, in particular, in eliminativist or reductive projects—in minimizing our ontological commitments, or revealing what our underlying ontological commitments are (see the supplement on [Conceptions of Analysis in Analytic Philosophy](analysis.s6.md)). But this too is anticipated in the medieval period—most notably, in the nominalist philosophies of Ockham and Buridan. Ockham is the originator of the principle now known as Ockham’s Razor, and Buridan is often seen as having practised what Ockham preached. (On Ockham’s nominalism, see the section on [Metaphysics](../o/ockham.md) in the entry on William of Ockham, and on the similarities and differences between Ockham and Buridan, see the section on [Language](../b/buridan.md) in the entry on John Buridan. Cf. also Klima 2001, xxvii f.) The combination of interpretive analysis and reductionism, in the context of the development of modern logic, may be what characterises one of the central strands in modern analytic philosophy, but the first two elements can also be found in medieval philosophy.
 
 Annotated Bibliography, §3.5
 

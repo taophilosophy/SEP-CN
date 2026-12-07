@@ -2,7 +2,7 @@
 
 > （《francis-marchia》词条补充材料，源：plato.stanford.edu/entries/francis-marchia/primum.html）
 
-#### Supplement to Francis of Marchia
+## Supplement to Francis of Marchia
 
 ## Reportatio in primum librum Sententiarum by Francis of Marchia
 

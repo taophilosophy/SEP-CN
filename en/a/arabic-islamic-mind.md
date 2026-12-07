@@ -1,4 +1,5 @@
 # Arabic and Islamic Psychology and Philosophy of Mind
+
 **First published Fri Apr 18, 2008; substantive revision Tue May 29, 2012**
 
 *Ivry, Alfred*
@@ -191,19 +192,15 @@ In conclusion, one may say that the psychology of the classical Muslim philosoph
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-mind). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-mind/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-mind&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/arabic-islamic-mind/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-mind" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/arabic-islamic-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Selected articles from the *Encyclopedia of Islam*](http://www.muslimphilosophy.com/ei2/list.htm) (eds. Bearman, Bianquis, Bosworth, van Donzel, and Heinrichs), hosted by [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
+* [Selected articles from the *Encyclopedia of Islam*](http://www.muslimphilosophy.com/ei2/list.htm) (eds. Bearman, Bianquis, Bosworth, van Donzel, and Heinrichs), hosted by [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
 
 ## Related Entries
 
-al-Farabi | al-Kindi | al-razi | Alexander of Aphrodisias | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Aristotle | Aristotle, General Topics: psychology | Galen | Ibn Bâjja [Avempace] | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | imagination | intentionality: in ancient philosophy | intentionality: medieval theories of | memory | mental representation: in medieval philosophy | Plato | Plotinus | soul, ancient theories of
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | al-razi | [Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Aristotle](../a/aristotle.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Galen](../g/galen.md) | [Ibn Bâjja \[Avempace\]](../i/ibn-bajja.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [imagination](../i/imagination.md) | [intentionality: in ancient philosophy](../i/intentionality-ancient.md) | intentionality: medieval theories of | [memory](../m/memory.md) | [mental representation: in medieval philosophy](../r/representation-medieval.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 ## Notes（原文脚注）
 

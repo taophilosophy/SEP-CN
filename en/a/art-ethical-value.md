@@ -1,4 +1,5 @@
 # Art and Ethical Value
+
 **First published Sat Dec 5, 2026**
 
 *Eaton, A. W., Stear, Nils-Hennes*
@@ -9,10 +10,10 @@ And yet, the opposing tendency—to see artistic and ethical values as distinct 
 
 Wherever one’s sympathies lie, it seems uncontroversial that some artworks do put forward ethical contents and that ethical concerns about artworks do sometimes condition audiences’ interpretation, evaluation, appreciation, and general engagement with such works. Here are just some examples:
 
-- We often attribute virtues or vices to fictional characters and praise or condemn their actions on explicitly ethical grounds.
-- Artworks such as Chris Ofili’s *The Holy Virgin Mary* (1996) and Dana Schutz’s *Open Casket* (2016) have provoked moral outrage, albeit for very different reasons.
-- Many video games present players with ethical choices and there is widespread ongoing debate about whether and how this shapes players’ moral sensibilities.
-- Teaching fiction in schools is commonly justified as serving an important role in students’ ethical education.
+* We often attribute virtues or vices to fictional characters and praise or condemn their actions on explicitly ethical grounds.
+* Artworks such as Chris Ofili’s *The Holy Virgin Mary* (1996) and Dana Schutz’s *Open Casket* (2016) have provoked moral outrage, albeit for very different reasons.
+* Many video games present players with ethical choices and there is widespread ongoing debate about whether and how this shapes players’ moral sensibilities.
+* Teaching fiction in schools is commonly justified as serving an important role in students’ ethical education.
 
 This entry reviews some of the ways ethical values have been thought to relate to art and its values. We restrict our investigation primarily to contemporary analytic aesthetics and our artistic examples are drawn predominantly from the artistic traditions of Europe and its diaspora. Our survey is partial and restricted in this way on account of our backgrounds, expertise, and the sheer size of the ecosystem thriving under the title’s broad canopy.
 
@@ -216,11 +217,11 @@ Some consider the wrong of cultural appropriation to be grounded in notions of p
 
 Other ways of construing the ethical wrongs of appropriation include:
 
-- *Profound offense* to members of the group whose cultural products have been appropriated (Young 2006)[^young-2006]. This often involves the misuse or misrepresentation of sacred or politically important artifacts, symbols, styles, or practices; or trivializing symbols associated with deep historical suffering. “Profound offense” goes deeper than ordinary offense by striking at a group’s core values, belief systems, and sense of self (Young 2005, 135)[^young-2005]. Dominic Lopes has suggested replacing the ethical diagnostic tool of *profound offense* with that of *profound disrespect* on the grounds that disrespect merits profound offense, but may not cause it. The thought is that one may fail to be offended by that which ought to offend one, such as profound disrespect. This is particularly true in conditions of social injustice in which one may lack the interpretative tools needed to recognize disrespect (Lopes 2024, 91–93)[^lopes-2024].
-- *Exploitation* by profiting from (a) the cultural achievements or (b) the trauma of the of insiders who are themselves excluded from artworld opportunities due to marginalization, socio-economic disadvantage, and other forms of oppression (Shelby 2007, 189ff)[^shelby-2007].
-- *Claim deference* approaches to explaining the wrongs of cultural appropriation hold that insofar as a member of a group objects to an outsider using their cultural products, then this generates an obligation for outsiders to refrain from using these products (Nguyen and Strohl 2019 and 2023)[^nguyen-2019][^nguyen-2023]. It follows that outsiders’ use of these cultural products without consultation, permission, and perhaps also compensation, is to this extent wrong.
-- The *Intimacy Account* (Nguyen and Strohl 2019)[^nguyen-2019] is related to the claim deference account but focuses on the way in which the appropriation of cultural products can undermine the intimacy of practices that essentially contain these products.
-- The *Oppression Account* holds that cultural appropriation contributes to epistemic violence and epistemic injustice (Matthes 2019)[^matthes-2019]. This account often intersects with the problem of speaking for others, discussed above, and the ways in which it can contribute to silencing.
+* *Profound offense* to members of the group whose cultural products have been appropriated (Young 2006)[^young-2006]. This often involves the misuse or misrepresentation of sacred or politically important artifacts, symbols, styles, or practices; or trivializing symbols associated with deep historical suffering. “Profound offense” goes deeper than ordinary offense by striking at a group’s core values, belief systems, and sense of self (Young 2005, 135)[^young-2005]. Dominic Lopes has suggested replacing the ethical diagnostic tool of *profound offense* with that of *profound disrespect* on the grounds that disrespect merits profound offense, but may not cause it. The thought is that one may fail to be offended by that which ought to offend one, such as profound disrespect. This is particularly true in conditions of social injustice in which one may lack the interpretative tools needed to recognize disrespect (Lopes 2024, 91–93)[^lopes-2024].
+* *Exploitation* by profiting from (a) the cultural achievements or (b) the trauma of the of insiders who are themselves excluded from artworld opportunities due to marginalization, socio-economic disadvantage, and other forms of oppression (Shelby 2007, 189ff)[^shelby-2007].
+* *Claim deference* approaches to explaining the wrongs of cultural appropriation hold that insofar as a member of a group objects to an outsider using their cultural products, then this generates an obligation for outsiders to refrain from using these products (Nguyen and Strohl 2019 and 2023)[^nguyen-2019][^nguyen-2023]. It follows that outsiders’ use of these cultural products without consultation, permission, and perhaps also compensation, is to this extent wrong.
+* The *Intimacy Account* (Nguyen and Strohl 2019)[^nguyen-2019] is related to the claim deference account but focuses on the way in which the appropriation of cultural products can undermine the intimacy of practices that essentially contain these products.
+* The *Oppression Account* holds that cultural appropriation contributes to epistemic violence and epistemic injustice (Matthes 2019)[^matthes-2019]. This account often intersects with the problem of speaking for others, discussed above, and the ways in which it can contribute to silencing.
 
 The ethics of speaker identity, the question of speaking for others, and cultural appropriation are three conceptually distinct ways in which the artist’s social identity can make an artwork amenable to ethical judgment. However, these distinctions often overlap in actual artworks. Consider Dana Schutz’s *Open Casket* (2016, oil on canvas, 99cm x 130cm, artist’s collection, New York) which was featured in the 2017 Whitney Biennial and was widely protested on ethical grounds, especially by Black artists and critics (Kennedy 2017)[^kennedy-2017]. The painting depicts the corpse of Emmett Till, a Black American child lynched in Mississippi in 1955. The ethical controversy surrounding the painting stems from the fact that Schutz is White (Miller 2019)[^miller-2019] in conjunction with other relevant facts. First, Till was murdered as the result of a White woman’s false accusation that prompted his lynching by White men who were acquitted by an all-White jury. Second, Mamie Till-Mobley, Emmett Till’s mother, opted for an open casket funeral and invited only African-American newspapers (*Jet* magazine and *The Chicago Defender*)—and not White-run newspapers that catered primarily to White audiences—to photograph her son; this was so that the world could see the brutal consequences of White supremacy in the U.S.. It would seem that Mrs. Till-Mobley trusted only Black news outlets to cover the story properly. Third, it appears that Schutz did not consult with the family of Emmett Till, nor with the Emmett Till Legacy Foundation, nor with any Black artists or members of the African American community before making the painting. Fourth, the painting was shown at the Whitney Biennial and other prestigious venues. The painting’s purported ethical failings are grounded in whole or in part in the artist’s social identity in conjunction with these facts. These ethical failings include, but are not limited to: (1) unethical speaking for others (Livingstone & Gyarkye 2017; Miller 2019, 3)[^livingstone-2017][^miller-2019]; (2), cultural appropriation, including exploitation by “transmut[ing] Black suffering into profit,” theft of “subject matter that is not Schutz’s” (see Hannah Black’s open letter published in Greenberger 2017)[^greenberger-2017], and profound offense; and (3) aestheticizing Till’s death, in part by opting for “bright and pretty” colours (Livingstone & Gyarkye 2017)[^livingstone-2017]. (For ethico-political defenses of *Open Casket* or its exhibition, see Smith 2017 and Neuendorf 2017; on the question of “canceling” artists and their works, see Willard 2021; and Matthes 2022, Ch. 3)[^matthes-2022][^neuendorf-2017][^smith-2017][^willard-2021].
 
@@ -396,25 +397,21 @@ This omission argument provides a way for Wills & Holt to explain why the aesthe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=art-ethical-value). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/art-ethical-value/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=art-ethical-value&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/art-ethical-value/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=art-ethical-value" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/art-ethical-value/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=art-ethical-value&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/art-ethical-value/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Aesthetics for Birds](https://aestheticsforbirds.com/), blog currently managed by Alex King, Simon Fraser University; of interest to both philosophers of art and those in the art world.
-- Bowles, D., 2022, “[Cummins’ Non-Mexican Crap](https://davidbowles.medium.com/non-mexican-crap-ff3b48a873b5),” *Medium*, January 18.
-- Currie, G., 2013, “[Does Great Literature Make Us Better?](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2013/06/01/does-great-literature-make-us-better/),” *New York Times*, June 1, The Opinionator Blog.
-- Gay, R., 2018, “[Can I Enjoy the Art but Denounce the Artist?](https://www.marieclaire.com/culture/a16105931/roxane-gay-on-predator-legacies/),” *Marie Claire Newsletter*, February 6.
-- Peek, E., n.d., “[Ethical Criticism of Art](https://iep.utm.edu/ethical-criticism-of-art/),” entry in the *Internet Encyclopedia of Philosophy*.
-- Stock, K., 2017, “[Imaginative Resistance and the Woody Allen Problem](https://adpopulumblog.wordpress.com/2017/11/13/guest-post-imaginative-resistance-and-the-woody-allen-problem-kathleen-stock/),” guest post, Ad Populum Blog, November 7.
-- Weinberg, J. et al., 2017, “[Philosophers on the Art of Morally Troubling Artists](https://dailynous.com/2017/11/21/philosophers-art-morally-troubling-artists/)”, *Daily Nous*, November 21.
+* [Aesthetics for Birds](https://aestheticsforbirds.com/), blog currently managed by Alex King, Simon Fraser University; of interest to both philosophers of art and those in the art world.
+* Bowles, D., 2022, “[Cummins’ Non-Mexican Crap](https://davidbowles.medium.com/non-mexican-crap-ff3b48a873b5),” *Medium*, January 18.
+* Currie, G., 2013, “[Does Great Literature Make Us Better?](https://archive.nytimes.com/opinionator.blogs.nytimes.com/2013/06/01/does-great-literature-make-us-better/),” *New York Times*, June 1, The Opinionator Blog.
+* Gay, R., 2018, “[Can I Enjoy the Art but Denounce the Artist?](https://www.marieclaire.com/culture/a16105931/roxane-gay-on-predator-legacies/),” *Marie Claire Newsletter*, February 6.
+* Peek, E., n.d., “[Ethical Criticism of Art](https://iep.utm.edu/ethical-criticism-of-art/),” entry in the *Internet Encyclopedia of Philosophy*.
+* Stock, K., 2017, “[Imaginative Resistance and the Woody Allen Problem](https://adpopulumblog.wordpress.com/2017/11/13/guest-post-imaginative-resistance-and-the-woody-allen-problem-kathleen-stock/),” guest post, Ad Populum Blog, November 7.
+* Weinberg, J. et al., 2017, “[Philosophers on the Art of Morally Troubling Artists](https://dailynous.com/2017/11/21/philosophers-art-morally-troubling-artists/)”, *Daily Nous*, November 21.
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics: aesthetic judgment | aesthetics: and the philosophy of art | cognitivism vs. non-cognitivism, moral | consequentialism | cultural heritage, ethics of | fiction | imagination | morality, definition of | value: intrinsic vs. extrinsic | value: pluralism | value theory
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | aesthetics: and the philosophy of art | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [consequentialism](../c/consequentialism.md) | [cultural heritage, ethics of](../e/ethics-cultural-heritage.md) | [fiction](../f/fiction.md) | [imagination](../i/imagination.md) | [morality, definition of](../m/morality-definition.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md) | [value: pluralism](../v/value-pluralism.md) | [value theory](../v/value-theory.md)
 
 ### Acknowledgments
 
@@ -426,7 +423,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^american-2019]: American Psychological Association Taskforce on Violent Media, 2019, “APA Taskforce Report on Violent Video Games,” Washington, DC: American Psychological Association.
 
-[^anderson-2024]: Anderson, E., 2024, “Feminist Epistemology and Philosophy of Science”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/feminism-epistemology/](https://plato.stanford.edu/archives/fall2024/entries/feminism-epistemology/)>.
+[^anderson-2024]: Anderson, E., 2024, “Feminist Epistemology and Philosophy of Science”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/feminism-epistemology/](../f/feminism-epistemology.md)>.
 
 [^anderson-1998]: Anderson, J., & J. Dean, 1998, “Moderate Autonomism,” *The British Journal of Aesthetics*, 38(2): 150–166.
 
@@ -436,7 +433,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^anderson-2013]: Anderson, L. and E. Lepore, 2013, “Slurring Words,” *Noûs*, 47(1): 25–48.
 
-[^anderson-2025]: Anderson, L., and M. Barnes, 2025, “Hate Speech,” *The Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/hate-speech/](https://plato.stanford.edu/archives/sum2025/entries/hate-speech/)>.
+[^anderson-2025]: Anderson, L., and M. Barnes, 2025, “Hate Speech,” *The Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/hate-speech/](../h/hate-speech.md)>.
 
 [^aristotle-1944]: Aristotle, *Politics*, in Aristotle, *Aristotle in 23 Volumes* (Volume 21), H. Rackham (trans.), London: William Heinemann Ltd., 1944.
 
@@ -524,7 +521,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^doran-2021]: Doran, R. P., 2021, “Moral Beauty, Inside and Out,” *Australasian Journal of Philosophy*, 99(2): 396–414.
 
-[^doris-2014]: Doris, J., & S. Stich, 2014, “Moral Psychology: Empirical Approaches,” *Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/moral-psych-emp/](https://plato.stanford.edu/archives/fall2014/entries/moral-psych-emp/)>.
+[^doris-2014]: Doris, J., & S. Stich, 2014, “Moral Psychology: Empirical Approaches,” *Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/moral-psych-emp/](../m/moral-psych-emp.md)>.
 
 [^dubois-1926]: DuBois, W. E., 1926, “Criteria of Negro Art,” *The Crisis*, 32 (October): 290–297.
 
@@ -586,7 +583,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^gilmore-2020]: Gilmore, J., 2020, *Apt Imaginings: Feelings for Fictions and Other Creatures of the Mind*, New York: Oxford University Press.
 
-[^gilmore-2025]: –––, 2025, “Paradox of Tragedy”, *The Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/paradox-of-tragedy/](https://plato.stanford.edu/archives/spr2025/entries/paradox-of-tragedy)>.
+[^gilmore-2025]: –––, 2025, “Paradox of Tragedy”, *The Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/paradox-of-tragedy/](../p/paradox-of-tragedy.md)>.
 
 [^giovannelli-2013]: Giovannelli, A., 2013, “Ethicism, Particularism, and Artistic Categorization,” *Ethical Perspectives*, 20(3): 375–401.
 
@@ -598,11 +595,11 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^goffin-2022]: Goffin, K., & S. Friend, 2022, “Learning Implicit Biases from Fiction,” *The Journal of Aesthetics and Art Criticism*, 80(2): 129–139.
 
-[^gracyk-2024]: Gracyk, T., 2024, “Hume’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/hume-aesthetics](https://plato.stanford.edu/archives/sum2024/entries/hume-aesthetics)>.
+[^gracyk-2024]: Gracyk, T., 2024, “Hume’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/hume-aesthetics](../h/hume-aesthetics.md)>.
 
 [^green-2017]: Green, M., 2017, “Narrative Fiction as a Source of Knowledge,” in P. Olmos (ed.), *Narration as Argument*, Cham: Springer Verlag: 47–61.
 
-[^green-2024]: –––, 2024, “Speech Acts”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/speech-acts/](https://plato.stanford.edu/archives/fall2021/entries/speech-acts/)>.
+[^green-2024]: –––, 2024, “Speech Acts”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/speech-acts/](../s/speech-acts.md)>.
 
 [^greenberger-2017]: Greenberger, A., 2017, “‘The Painting Must Go’: Hannah Black Pens Open Letter to the Whitney About Controversial Biennial Work,” *ARTnews*, 21 March 2017. [[Greenberger 2017 available online](https://www.artnews.com/artnews/news/the-painting-must-go-hannah-black-pens-open-letter-to-the-whitney-about-controversial-biennial-work-7992/)].
 
@@ -622,7 +619,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^harold-2023]: Harold, J. (ed.), 2023, *The Oxford Handbook of Ethics and Art*, New York: Oxford University Press.
 
-[^howard-2023]: Howard, C., 2023, “Fitting Attitude Theories of Value,” *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/fitting-attitude-theories/](https://plato.stanford.edu/archives/spr2023/entries/fitting-attitude-theories/)>.
+[^howard-2023]: Howard, C., 2023, “Fitting Attitude Theories of Value,” *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/fitting-attitude-theories/](../f/fitting-attitude-theories.md)>.
 
 [^hume-1757]: Hume, D., 1757 [1985], “Of the Standard of Taste,” in D. Hume, *Essays, Moral, Political, and Literary* (Part 1), E. F. Miller (ed.), Indianapolis: Liberty Fund, Incorporated: 226–249.
 
@@ -666,7 +663,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^kivy-1997]: Kivy, P., 1997, “On the Banality of Literal Truths,” *Philosophic Exchange*, 28(1): 17–27.
 
-[^kroon-2024]: Kroon, F., & A. Voltolini, 2024, “Fiction,” *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/fiction/](https://plato.stanford.edu/archives/sum2024/entries/fiction/)>.
+[^kroon-2024]: Kroon, F., & A. Voltolini, 2024, “Fiction,” *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/fiction/](../f/fiction.md)>.
 
 [^lamarque-1981]: Lamarque, P., 1981, “How Can We Fear and Pity Fictions?” *British Journal of Aesthetics*, 21(4): 291–304.
 
@@ -706,7 +703,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^matthes-2022]: –––, 2022, *Drawing the Line: What to Do with the Work of Immoral Artists*, New York: Oxford University Press.
 
-[^matthes-2025]: –––, 2025, “The Ethics of Cultural Heritage,” *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/ethics-cultural-heritage/](https://plato.stanford.edu/archives/win2025/entries/ethics-cultural-heritage/)>.
+[^matthes-2025]: –––, 2025, “The Ethics of Cultural Heritage,” *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/ethics-cultural-heritage/](../e/ethics-cultural-heritage.md)>.
 
 [^mcmahon-2018]: McMahon, A., 2018, “Kendrick Lamar Interrupts Hangout Festival Show to Stop White Fan from Rapping the N-word,” ABC News (online), May 22. [[McMahon 2018 available online](https://www.abc.net.au/news/2018-05-23/rapper-kendrick-lamar-asks-white-fan-not-to-sing-n-word/9789938)]
 
@@ -746,7 +743,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^ofili-1996]: Ofili, C., 1996, *The Holy Virgin Mary*, New York: The Museum of Modern Art.
 
-[^pappas-2020]: Pappas, N., 2020, “Plato’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), URL = [https://plato.stanford.edu/archives/spr2024/entries/plato-aesthetics/](https://plato.stanford.edu/archives/spr2024/entries/plato-aesthetics/)>.
+[^pappas-2020]: Pappas, N., 2020, “Plato’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), URL = [https://plato.stanford.edu/archives/spr2024/entries/plato-aesthetics/](../p/plato-aesthetics.md)>.
 
 [^paris-2018]: Paris, P., 2018, “The ‘Moralism’ in Immoralism: A Critique of Immoralism in Aesthetics,” *The British Journal of Aesthetics*, 59(1): 13–33.
 
@@ -780,7 +777,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^réage-1965]: Réage, P., 1965, *The Story of O.*, S. D’Estrée, (trans.), New York: Grove Press.
 
-[^reutlinger-2024]: Reutlinger, A., G. Schurz, A. Hüttemann, & S. Jaag, 2024, “Ceteris Paribus Laws,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/ceteris-paribus/](https://plato.stanford.edu/archives/spr2024/entries/ceteris-paribus/)>.
+[^reutlinger-2024]: Reutlinger, A., G. Schurz, A. Hüttemann, & S. Jaag, 2024, “Ceteris Paribus Laws,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/ceteris-paribus/](../c/ceteris-paribus.md)>.
 
 [^rivera-1932]: Rivera, D., 1932–1933, *Detroit Industry Murals*, Detroit: Detroit Institute of Arts.
 
@@ -794,7 +791,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^schellekens-2007]: Schellekens, E., 2007, *Aesthetics and Morality*, London: Continuum.
 
-[^shields-2023]: Shields, C., 2023, “Aristotle”, *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/aristotle/](https://plato.stanford.edu/archives/win2023/entries/aristotle/)>.
+[^shields-2023]: Shields, C., 2023, “Aristotle”, *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/aristotle/](../a/aristotle.md)>.
 
 [^shelby-2007]: Shelby, T., 2007, *We Who Are Dark: The Philosophical Foundations of Black Solidarity*, Cambridge, MA: Harvard University Press.
 
@@ -852,7 +849,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^tolstoy-1869]: Tolstoy, L., 1869 [2017], *War & Peace*, A. Mandelker, (ed.), L. Maude & A. Maude (trans.), Oxford: Oxford University Press.
 
-[^tuna-2024]: Tuna, E. H., 2024, “Imaginative Resistance,” *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/imaginative-resistance/](https://plato.stanford.edu/archives/fall2024/entries/imaginative-resistance/)>.
+[^tuna-2024]: Tuna, E. H., 2024, “Imaginative Resistance,” *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/imaginative-resistance/](../i/imaginative-resistance.md)>.
 
 [^van-2014]: Van Leeuwen, N., 2014, “The Meanings of ‘Imagine’ Part II: Attitude and Action,” *Philosophy Compass*, 9(11): 791–802.
 
@@ -878,7 +875,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^woodcock-2023]: Woodcock, S., 2023, “It’s a Fine Line between Sadism and Horror,” *Journal of Ethics and Social Philosophy*, 25(1): 212–226.
 
-[^wreen-2024]: Wreen, M., 2024, “Beardsley’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/beardsley-aesthetics/](https://plato.stanford.edu/archives/fall2024/entries/beardsley-aesthetics/)>.
+[^wreen-2024]: Wreen, M., 2024, “Beardsley’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/beardsley-aesthetics/](../b/beardsley-aesthetics.md)>.
 
 [^yablo-2002]: Yablo, S., 2002, “Coulda, Woulda, Shoulda,” in T. S. Gendler, & J. Hawthorne (eds.), *Conceivability and Possibility*, New York: Oxford University Press: 441–492.
 

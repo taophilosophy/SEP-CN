@@ -1,4 +1,5 @@
 # Philosophy of Film
+
 **First published Wed Aug 18, 2004; substantive revision Thu Jul 30, 2015**
 
 *Wartenberg, Thomas*
@@ -161,19 +162,15 @@ As film and its related digital media continue to expand in their influence upon
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=film). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/film/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=film&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/film/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=film" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/film/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=film&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/film/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Film-Philosophy: A philosophical review of film studies and world cinema](http://www.film-philosophy.com/)
+* [Film-Philosophy: A philosophical review of film studies and world cinema](http://www.film-philosophy.com/)
 
 ## Related Entries
 
-aesthetics: aesthetic judgment | digital art, philosophy of | emotion
+[aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [digital art, philosophy of](../d/digital-art.md) | [emotion](../e/emotion.md)
 
 [^allen-1997]: Allen, Richard, and Murray Smith (eds.), 1997. *Film Theory and Philosophy*, Oxford: Clarendon Press.
 

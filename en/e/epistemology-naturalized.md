@@ -1,4 +1,5 @@
 # Naturalism in Epistemology
+
 **First published Fri Jan 8, 2016; substantive revision Mon Mar 16, 2020**
 
 *Rysiew, Patrick*
@@ -373,22 +374,18 @@ Pagination of in-text citations follows that of the reprint, where page numbers 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-naturalized). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-naturalized/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-naturalized&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/epistemology-naturalized/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-naturalized" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-naturalized/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-naturalized&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/epistemology-naturalized/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Feldman, Richard, “Epistemology Naturalized,” *Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/](https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/)>. [This was the previous entry on naturalized epistemology in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-naturalized).]
-- Janack, Heidi, n.d., “[Feminist Epistemology](http://www.iep.utm.edu/fem-epis/),” *Internet Encyclopedia of Philosophy*.
-- Lammenranta, Markus, n.d., “[Epistemic Circularity](http://www.iep.utm.edu/ep-circ/),” *Internet Encyclopedia of Philosophy*.
-- Wrenn, Chase B., n.d., “[Naturalistic Epistemology](http://www.iep.utm.edu/nat-epis/),” *Internet Encyclopedia of Philosophy*.
+* Feldman, Richard, “Epistemology Naturalized,” *Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/](../e/epistemology-naturalized.md)>. [This was the previous entry on naturalized epistemology in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-naturalized).]
+* Janack, Heidi, n.d., “[Feminist Epistemology](http://www.iep.utm.edu/fem-epis/),” *Internet Encyclopedia of Philosophy*.
+* Lammenranta, Markus, n.d., “[Epistemic Circularity](http://www.iep.utm.edu/ep-circ/),” *Internet Encyclopedia of Philosophy*.
+* Wrenn, Chase B., n.d., “[Naturalistic Epistemology](http://www.iep.utm.edu/nat-epis/),” *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-analytic/synthetic distinction | *a priori* justification and knowledge | epistemology: evolutionary | epistemology: social | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, interventions: social epistemology | innateness: and contemporary theories of cognition | intuition | justification, epistemic: internalist vs. externalist conceptions of | knowledge: analysis of | naturalism | practical reason | pragmatism | psychologism | Quine, Willard Van Orman | reduction, scientific | reliabilist epistemology | supervenience
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [*a priori* justification and knowledge](../a/apriori.md) | [epistemology: evolutionary](../e/epistemology-evolutionary.md) | [epistemology: social](../e/epistemology-social.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [intuition](../i/intuition.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [naturalism](../n/naturalism.md) | [practical reason](../p/practical-reason.md) | [pragmatism](../p/pragmatism.md) | [psychologism](../p/psychologism.md) | [Quine, Willard Van Orman](../q/quine.md) | [reduction, scientific](../s/scientific-reduction.md) | [reliabilist epistemology](../r/reliabilism.md) | [supervenience](../s/supervenience.md)
 
 ### Acknowledgments
 
@@ -474,7 +471,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^almeder-1990]: Almeder, Robert, 1990, “On Naturalizing Epistemology”, *American Philosophical Quarterly*, 27(4): 263–279.
 
-[^anderson-2012]: Anderson, Elizabeth, 2012, “Feminist Epistemology and Philosophy of Science”, *The Stanford Encyclopedia of Philosophy*, (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/feminism-epistemology/](https://plato.stanford.edu/archives/fall2012/entries/feminism-epistemology/)>.
+[^anderson-2012]: Anderson, Elizabeth, 2012, “Feminist Epistemology and Philosophy of Science”, *The Stanford Encyclopedia of Philosophy*, (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/feminism-epistemology/](../f/feminism-epistemology.md)>.
 
 [^anderson-2005]: Anderson. R. Lanier, 2005, “Neo-Kantianism and the Roots of Anti-Psychologism”, *British Journal for the History of Philosophy*, 13(2): 287–323.
 
@@ -502,7 +499,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^bonjour-2006]: –––, 2006, “Kornblith on Knowledge and Epistemology”, *Philosophical Studies*, 127(2): 317–335.
 
-[^bradie-2015]: Bradie, Michael and William Harms, 2015, “Evolutionary Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/epistemology-evolutionary/](https://plato.stanford.edu/archives/sum2015/entries/epistemology-evolutionary/)>.
+[^bradie-2015]: Bradie, Michael and William Harms, 2015, “Evolutionary Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/epistemology-evolutionary/](../e/epistemology-evolutionary.md)>.
 
 [^brandom-1998]: Brandom, Robert 1998, “Insights and Blindspots of Reliabilism”, *The Monist*, 81(3): 371–392.
 
@@ -556,7 +553,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^feldman-1999]: Feldman, Richard, 1999, “Methodological Naturalism in Epistemology”, in John Greco and Ernest Sosa (eds.), *The Blackwell Guide to Epistemology*, Malden, MA: Blackwell, pp. 170–186.
 
-[^feldman-2012]: –––, 2012, “Naturalized Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/](https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/)>.
+[^feldman-2012]: –––, 2012, “Naturalized Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/](../e/epistemology-naturalized.md)>.
 
 [^field-1998]: Field, Hartry, 1998, “Epistemological Nonfactualism and the A Prioricity of Logic”, *Philosophical Studies*, 92(1–2): 1–24.
 
@@ -594,13 +591,13 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^goldman-2010]: –––, 2010, “Philosophical Naturalism and Intuitional Methodology”, *The Proceedings and Addresses of the American Philosophical Association*, 84(2): 115–150. Reprinted in Goldman 2012 and Casullo and Thurow (eds.) 2013.
 
-[^goldman-2011]: –––, 2011, “Reliabilism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/reliabilism/](https://plato.stanford.edu/archives/spr2011/entries/reliabilism/)>.
+[^goldman-2011]: –––, 2011, “Reliabilism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/reliabilism/](../r/reliabilism.md)>.
 
 [^goldman-2012]: –––, 2012, *Reliabilism and Contemporary Epistemology: Essays*, Oxford University Press.
 
 [^goldman-2015]: –––, 2015, “Review of Hilary Kornblith, *A Naturalistic Epistemology: Selected Papers*”, *Notre Dame Philosophical Reviews*, [available online](http://ndpr.nd.edu/news/58423-a-naturalistic-epistemology-selected-papers/).
 
-[^goldman-2015-2]: Goldman, Alvin and Thomas Blanchard, 2015, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/epistemology-social/](https://plato.stanford.edu/archives/sum2015/entries/epistemology-social/)>.
+[^goldman-2015-2]: Goldman, Alvin and Thomas Blanchard, 2015, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/epistemology-social/](../e/epistemology-social.md)>.
 
 [^goldman-1998]: Goldman, Alvin and J. Pust, 1998, “Philosophical Theory and Intuitional Evidence”, in M. DePaul and W. Ramsey (eds.), *Rethinking Intuition: The Psychology of Intuition and Its Role in Philosophical Inquiry*, Lanham, MD: Rowman and Littlefield.
 
@@ -610,7 +607,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^grandy-1994]: Grandy, Richard, 1994, “Epistemology Naturalized and ‘Epistemology Naturalized’”, *Midwest Studies in Philosophy*, XIX: 341–349.
 
-[^grasswick-2013]: Grasswick, Heidi, 2013, “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/feminist-social-epistemology/](https://plato.stanford.edu/archives/spr2013/entries/feminist-social-epistemology/)>.
+[^grasswick-2013]: Grasswick, Heidi, 2013, “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/feminist-social-epistemology/](../f/feminist-social-epistemology.md)>.
 
 [^gregory-2006]: Gregory, Paul A., 2006, “Willard Van Quine”, in *The Philosophy of Science: An Encyclopedia*, Sahotra Sarkar and Jessica Pfeifer (eds.), New York and London: Routledge, pp. 659–669.
 
@@ -622,13 +619,13 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^haug-2013]: Haug, Matthew (ed.), 2013, *Philosophical Methodology: The Armchair or the Laboratory?*, London and New York: Routledge.
 
-[^hookway-2015]: Hookway, Christopher, 2015, “Pragmatism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/pragmatism/](https://plato.stanford.edu/archives/spr2015/entries/pragmatism/)>.
+[^hookway-2015]: Hookway, Christopher, 2015, “Pragmatism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/pragmatism/](../p/pragmatism.md)>.
 
 [^hume-1739]: Hume, David, 1739, *A Treatise of Human Nature*, edited by David Fate Norton and Mary J. Norton, Oxford: Oxford University Press, 2000.
 
 [^husserl-1900]: Husserl, Edmund, 1900, *Logische Untersuchungen. Erster Teil: Prolegomena zur reinen Logik* (*Logical Investigations, Vol. 1*), translated by J.N. Findlay from the 2ⁿᵈ German edition of *Logische Untersuchungen*, with a new Preface by Michael Dummett, London & New York: Routledge, 2001.
 
-[^ichikawa-2014]: Ichikawa, Jonathan Jenkins and Matthias Steup, 2014, “The Analysis of Knowledge”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/knowledge-analysis/](https://plato.stanford.edu/archives/spr2014/entries/knowledge-analysis/)>.
+[^ichikawa-2014]: Ichikawa, Jonathan Jenkins and Matthias Steup, 2014, “The Analysis of Knowledge”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/knowledge-analysis/](../k/knowledge-analysis.md)>.
 
 [^jenkins-2007]: Jenkins, C.S., 2007, “Epistemic Norms and Natural Facts”, *American Philosophical Quarterly*, 44(3): 259–272.
 
@@ -680,7 +677,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^kusch-2002]: Kusch, Martin, 2002, *Knowledge by Agreement: the Programme of Communitarian Epistemology*, Oxford University Press.
 
-[^kusch-2014]: –––, 2014, “Psychologism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/psychologism/](https://plato.stanford.edu/archives/spr2014/entries/psychologism/)>.
+[^kusch-2014]: –––, 2014, “Psychologism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/psychologism/](../p/psychologism.md)>.
 
 [^lackey-2014]: Lackey, Jennifer (ed.), 2014, *Essays in Collective Epistemology*, New York: Oxford University Press.
 
@@ -710,7 +707,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^maffie-1990b]: –––, 1990b, “Naturalism and the Normativity of Epistemology”, *Philosophical Studies*, 59: 333–349.
 
-[^mclaughlin-2014]: McLaughlin, Brian and Karen Bennett, 2014, “Supervenience”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/supervenience/](https://plato.stanford.edu/archives/spr2014/entries/supervenience/)>.
+[^mclaughlin-2014]: McLaughlin, Brian and Karen Bennett, 2014, “Supervenience”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/supervenience/](../s/supervenience.md)>.
 
 [^millikan-1984]: Millikan, Ruth, 1984, “Naturalist Reflections on Knowledge”, *Pacific Philosophical Quarterly*, 65(4): 315–334. Reprinted in *White Queen Psychology and Other Essays for Alice*, Cambridge, MA: MIT Press, 1993.
 
@@ -732,7 +729,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^papineau-1993]: Papineau, David, 1993, *Philosophical Naturalism*, Oxford: Blackwell.
 
-[^pappas-2014]: Pappas, George, 2014, “Internalist vs. Externalist Conceptions of Epistemic Justification”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/justep-intext/](https://plato.stanford.edu/archives/fall2014/entries/justep-intext/)>.
+[^pappas-2014]: Pappas, George, 2014, “Internalist vs. Externalist Conceptions of Epistemic Justification”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/justep-intext/](../j/justep-intext.md)>.
 
 [^pollock-1986]: Pollock, John, 1986, *Contemporary Theories of Knowledge*, Totawa, NJ: Rowman and Littlefield.
 
@@ -740,7 +737,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^pollock-1999]: Pollock, John and J. Cruz, 1999, *Contemporary Theories of Knowledge*, 2ⁿᵈ ed., Oxford: Rowman and Littlefield.
 
-[^pust-2014]: Pust, Joel, 2014, “Intuition”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/intuition/](https://plato.stanford.edu/archives/fall2014/entries/intuition/)>.
+[^pust-2014]: Pust, Joel, 2014, “Intuition”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/intuition/](../i/intuition.md)>.
 
 [^putnam-1982]: Putnam, Hilary, 1982, “Why Reason Can’t Be Naturalized”, *Synthese*, 52(1): 3–23.
 
@@ -778,7 +775,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^roth-1970]: Roth, Michael D. and Leon Galis (eds.), 1970, *Knowing: Essays on the Analysis of Knowledge*, Lanham, New York, London: University Press of America.
 
-[^russell-2014]: Russell, Bruce, 2014, “*A Priori* Justification and Knowledge”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/apriori/](https://plato.stanford.edu/archives/sum2014/entries/apriori/)>.
+[^russell-2014]: Russell, Bruce, 2014, “*A Priori* Justification and Knowledge”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/apriori/](../a/apriori.md)>.
 
 [^rysiew-2002]: Rysiew, Patrick, 2002, “Reid and Epistemic Naturalism”, *The Philosophical Quarterly*, 52(209): 437–56. Reprinted in John Haldane and Stephen Read (eds.), *The Philosophy of Thomas Reid: A Collection of Essays*, Oxford: Blackwell, 2003, pp. 24–43.
 
@@ -788,7 +785,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^rysiew-2017]: –––, 2017, “Veritism, Values, Epistemic Norms”, *Philosophical Topics*, 45(1): 181–203.
 
-[^samet-2014]: Samet, Jerry and Deborah Zaitchik, 2014, “Innateness and Contemporary Theories of Cognition”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/innateness-cognition/](https://plato.stanford.edu/archives/fall2014/entries/innateness-cognition/)>.
+[^samet-2014]: Samet, Jerry and Deborah Zaitchik, 2014, “Innateness and Contemporary Theories of Cognition”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/innateness-cognition/](../i/innateness-cognition.md)>.
 
 [^schmitt-1994]: Schmitt, Frederick F., 1994, “Socializing Epistemology: An Introduction Through Two Sample Issues”, in Frederick Schmitt (ed.), *Socializing Epistemology*, Rowman & Littlefield Publishers, pp. 1–27.
 
@@ -838,9 +835,9 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^van-1995]: Van Fraassen, Bas, 1995, “Against Naturalized Epistemology”, in Paolo Leonardi and Marco Santambrogio (eds), *On Quine: New Essays*, Cambridge and New York: Cambridge University Press, pp. 68–88.
 
-[^van-2014]: Van Riel, Raphael and Robert Van Gulick, 2014, “Scientific Reduction”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/scientific-reduction/](https://plato.stanford.edu/archives/sum2014/entries/scientific-reduction/)>.
+[^van-2014]: Van Riel, Raphael and Robert Van Gulick, 2014, “Scientific Reduction”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/scientific-reduction/](../s/scientific-reduction.md)>.
 
-[^wallace-2014]: Wallace, R. Jay, 2014, “Practical Reason”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/practical-reason/](https://plato.stanford.edu/archives/sum2014/entries/practical-reason/)>.
+[^wallace-2014]: Wallace, R. Jay, 2014, “Practical Reason”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/practical-reason/](../p/practical-reason.md)>.
 
 [^wason-1968]: Wason, P.C., 1968, “Reasoning about a Rule”, *Quarterly Journal of Experimental Psychology*, 20: 273–81.
 

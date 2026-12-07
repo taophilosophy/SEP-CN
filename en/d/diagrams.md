@@ -1,4 +1,5 @@
 # Diagrams and Diagrammatical Reasoning
+
 **First published Tue Aug 28, 2001; substantive revision Mon Sep 15, 2025**
 
 *Shin, Sun-Joo, Lemon, Oliver, Mumma, John*
@@ -11,7 +12,7 @@ The identification of reasoning with sequences of sentences is a 20th century de
 
 Therefore, we recognize two distinct, albeit related, ways to carry out reasoning with diagrams. One is to adopt diagrams as a reasoning aid and the other is to take diagrams as an independent and systematic language. We believe these two directions of research on diagrams—diagrams as a reasoning tool versus diagrams as a formal system—are not only are complementary to each other but also assist each other and open up a related and new territory of research on representation.
 
-The history of syllogism (or term logic) and its diagrammatic representations illustrates how diagrammatic reasoning and diagrammatic systems are closely related to each other. As is well known, [ the square of opposition ](https://plato.stanford.edu/entries/square/) is a time-honored diagrammatic representation of the relations among basic categorical statements. The square itself is not part of a formal diagrammatic system, but diagrammatizes logical relations among basic categorical statements. In the 14th century Buridan expressed logical relations among more fine grained categorical propositions with octagons of opposition.(Read) Syllogistic reasoning itself has been explored for several hundred years through systematic diagrammatic representation. In the 18th century Euler started the train with circles to represent terms, a century later Venn expanded the power of expression, and Peirce’s further extension of term logic diagrams follows in the 20th century. Syllogistic reasoning has not been diagrammatized only by Euler’s or Venn’s circles. Lambert’s linear diagrams, Marquand’s square diagrams, and Lewis Carroll’s somewhat different style of square diagrams are well-known examples. (Chapter 2 of Gardner, and Moktefi and Shin)
+The history of syllogism (or term logic) and its diagrammatic representations illustrates how diagrammatic reasoning and diagrammatic systems are closely related to each other. As is well known, [ the square of opposition ](../s/square.md) is a time-honored diagrammatic representation of the relations among basic categorical statements. The square itself is not part of a formal diagrammatic system, but diagrammatizes logical relations among basic categorical statements. In the 14th century Buridan expressed logical relations among more fine grained categorical propositions with octagons of opposition.(Read) Syllogistic reasoning itself has been explored for several hundred years through systematic diagrammatic representation. In the 18th century Euler started the train with circles to represent terms, a century later Venn expanded the power of expression, and Peirce’s further extension of term logic diagrams follows in the 20th century. Syllogistic reasoning has not been diagrammatized only by Euler’s or Venn’s circles. Lambert’s linear diagrams, Marquand’s square diagrams, and Lewis Carroll’s somewhat different style of square diagrams are well-known examples. (Chapter 2 of Gardner, and Moktefi and Shin)
 
 As various forms of inquiry into syllogisms show, we sometimes utilize diagrams to explore logical reasoning, while sometimes we adopt diagrams as a language to carry out reasoning itself. Acknowledging that these two trends have their own long and extremely rich history, the entry does not aim for a historical investigation but to discuss more recent developments of research on each aspect of diagram use. More specifically, we have the following goals for the entry. The second section takes us to a rather broad topic—various kinds of diagrammatic reasoning practiced in different disciplines. It is challenging to address such a vastly diverse area under one section and we have a plan to add more subsections in the near future. In the third section, we would like to acquaint the reader with the details of some specific diagrammatic systems. The case studies of the section provide us not only with a concrete idea about what it takes for representation to be a system but also with solid material for handling theoretical and general issues involving diagrammatic representation. Stepping out of particular reasoning or specific diagrammatic systems by diagrams, we discuss in the fourth section diagrammatic properties more generally. Being open-ended, the topic invites further fruitful and significant work.
 
@@ -27,8 +28,8 @@ The fascinating issues raised about the practice of diagrammatic reasoning in th
 
 For further discussion, we need to clarify two related but distinct uses of the word ‘diagram’: diagram as internal mental representation and diagram as external representation. The following quotation from Chandrasekaran et al. (1995: p. xvii) succinctly sums up the distinction between internal versus external diagrammatic representations:
 
-- *External diagrammatic representations*: These are constructed by the agent in a medium in the external world (paper, etc), but are meant as representations by the agent.
-- *Internal diagrams or images*: These comprise the (controversial) internal representations that are posited to have some pictorial properties.
+* *External diagrammatic representations*: These are constructed by the agent in a medium in the external world (paper, etc), but are meant as representations by the agent.
+* *Internal diagrams or images*: These comprise the (controversial) internal representations that are posited to have some pictorial properties.
 
 As we will see below, logicians focus on external diagrammatic systems, the imagery debate among philosophers of mind and cognitive scientists is mainly about internal diagrams, and research on the cognitive role of diagrams touches on both forms.
 
@@ -64,7 +65,7 @@ Is our problem-solving discussion limited to human problem solving? Not necessar
 
 Commenting on Barwise and Etchemendy 1991 and Shin 1994, Paolo Mancosu in 2005 articulates a view skeptical of the philosophical value of work that investigates diagrams in relation to issues of proof and justification. Such work, on his view, remains within the confines of a traditional philosophical approach. The capacity of diagrams to further other epistemic goals in mathematics—e.g. discovery, explanation, the genesis of concepts—is where the most fertile philosophical ground lies.
 
-Exploring this philosophical ground is indeed fruitful; for a careful and illuminating discussion that does this, see the entry [ The Epistemology of Visual Thinking in Mathematics](https://plato.stanford.edu/entries/epistemology-visual-thinking/). Nevertheless, understanding diagrams is not a philosophical dead end. In this section we survey the philosophical work that approaches diagrams in mathematics from this perspective, where what is examined are not individual diagrams in relation to individual mathematical propositions or proofs but rather diagrammatic proof methods in relation to mathematical subjects. The most prominent case of a diagrammatic proof method is that of elementary Euclidean geometry. Though it has received the most attention, recent work has also shed light on the systematic use of diagrams in the contemporary mathematical subjects of knot theory and category theory.
+Exploring this philosophical ground is indeed fruitful; for a careful and illuminating discussion that does this, see the entry [ The Epistemology of Visual Thinking in Mathematics](../e/epistemology-visual-thinking.md). Nevertheless, understanding diagrams is not a philosophical dead end. In this section we survey the philosophical work that approaches diagrams in mathematics from this perspective, where what is examined are not individual diagrams in relation to individual mathematical propositions or proofs but rather diagrammatic proof methods in relation to mathematical subjects. The most prominent case of a diagrammatic proof method is that of elementary Euclidean geometry. Though it has received the most attention, recent work has also shed light on the systematic use of diagrams in the contemporary mathematical subjects of knot theory and category theory.
 
 #### 2.2.1 Diagrammatic proof methods: general philosophical issues
 
@@ -331,9 +332,7 @@ The conditions **Eu** imposes on its lines and circles are not, in contrast, pur
 
 The range of distinct co-exact configurations stipulated by the **FG** notion of diagram equivalence is not exactly the same as that stipulated by the **Eu** notion. The main difference between them stems from how segments are understood in both systems. An **FG** segment is not taken to define regions on either side of it while an **Eu** segment is. It is only when an **FG** segment is extended to a line that regions above and below the segment are depicted. Further, **FG** lines are interpreted as representing infinite lines, while **Eu** lines are interpreted as depicting the extendibility of segments. This has consequences for how parallelism is treated in both systems. See section 3.2.2 of Mumma 2019.
 
-| ![Example of FG diagram](../assets/diagrams/fig-5a.png) | ![Example of FG diagram](../assets/diagrams/fig-5b.png) |
-| --- | --- |
-| ![Example of Eu diagram](../assets/diagrams/fig-5c.png) | ![Example of Eu diagram](../assets/diagrams/fig-5d.png) |
+<table> <tbody> <tr> <td> <img alt="Example of FG diagram" src="../assets/diagrams/fig-5a.png" style="width:125px" /> </td> <td> <img alt="Example of FG diagram" src="../assets/diagrams/fig-5b.png" style="width:130px" /> </td> </tr> <tr> <td> <img alt="Example of Eu diagram" src="../assets/diagrams/fig-5c.png" style="width:120px" /> </td> <td> <img alt="Example of Eu diagram" src="../assets/diagrams/fig-5d.png" style="width:120px" /> </td> </tr> </tbody> </table>
 
 *Figure 5:* Two equivalent FG diagrams and two equivalent Eu diagrams
 
@@ -377,7 +376,7 @@ The differences between the **FG** and **Eu** approaches to formalizing Euclid�
 
 ### 3.3 Other Diagrammatic Systems
 
-It is worth noting that many mathematicians and philosophers proposed diagrammatic systems, often with a didactic motivation. Some systems, like Lewis Carroll’s in “The Game of Logic” (1896) are variants on the proposals of Euler and Venn. Others, like Frege (1879)[^frege-1879], used lines rather than plane regions. (For a description of Frege’s notation, see the section on Complex Statements and Generality in the entry on [Gottlob Frege](https://plato.stanford.edu/entries/frege/). See also Englebretsen 1992.) Carroll’s system supersedes Venn’s in that the complements of sets are explicitly represented as regions of the diagram, rather than being left as the background region against which the circles appear. This means that Carroll’s system is able to draw inferences about relations between complements of properties, at the expense of representing some properties as disjoint (i.e., non-connected) regions. This shift closely mirrors the shift in logic from subject-predicate argumentation to a function-argument representation (Stenning 1999)[^stenning-1999]. In the tradition of the work of Venn and Carroll, Frank Thomas Sautter presents four new diagrammatic systems for syllogistic reasoning and discusses them in relation to the systems of Venn and Carroll in 2019.
+It is worth noting that many mathematicians and philosophers proposed diagrammatic systems, often with a didactic motivation. Some systems, like Lewis Carroll’s in “The Game of Logic” (1896) are variants on the proposals of Euler and Venn. Others, like Frege (1879)[^frege-1879], used lines rather than plane regions. (For a description of Frege’s notation, see the section on Complex Statements and Generality in the entry on [Gottlob Frege](../f/frege.md). See also Englebretsen 1992.) Carroll’s system supersedes Venn’s in that the complements of sets are explicitly represented as regions of the diagram, rather than being left as the background region against which the circles appear. This means that Carroll’s system is able to draw inferences about relations between complements of properties, at the expense of representing some properties as disjoint (i.e., non-connected) regions. This shift closely mirrors the shift in logic from subject-predicate argumentation to a function-argument representation (Stenning 1999)[^stenning-1999]. In the tradition of the work of Venn and Carroll, Frank Thomas Sautter presents four new diagrammatic systems for syllogistic reasoning and discusses them in relation to the systems of Venn and Carroll in 2019.
 
 Peirce, a founder of modern quantified logic, also invented a graphical system, called Existential Graphs, which is logically equivalent to predicate logic. Along with Don Robert’s pioneering work on Existential Graphs and John Sowa’s creative application of Peirce’s graphs, a group of diagrammatic researchers provided more diverse approaches to Existential Graphs in a broader theoretical context (Shin 2003)[^shin-2003].
 
@@ -467,24 +466,20 @@ We began by motivating the philosophical interest of diagrams, by way of their r
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=diagrams). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/diagrams/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=diagrams&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/diagrams/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=diagrams" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/diagrams/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=diagrams&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/diagrams/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Theory And Application On Diagrams: An International Conference Series](https://diagrams-conference.org/).
-- [Existential Graphs](http://www.jfsowa.com/peirce/ms514.htm) (Peirce’s MS 514 with commentary by John Sowa).
-- [Edward Tufte’s Visual Display.](https://www.edwardtufte.com/tufte/)
-- [A Survey of Venn Diagrams](http://www.combinatorics.org/Surveys/ds5/VennEJC.html) (University of Victoria, Frank Ruskey).
-- [Lewis Carroll’s Logic Game](https://www.cut-the-knot.org/LewisCarroll/index.shtml).
-- [Researchers on Diagrammatic Reasoning](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:diagrammatic_reasoning), output of search at Google Scholar.
+* [The Theory And Application On Diagrams: An International Conference Series](https://diagrams-conference.org/).
+* [Existential Graphs](http://www.jfsowa.com/peirce/ms514.htm) (Peirce’s MS 514 with commentary by John Sowa).
+* [Edward Tufte’s Visual Display.](https://www.edwardtufte.com/tufte/)
+* [A Survey of Venn Diagrams](http://www.combinatorics.org/Surveys/ds5/VennEJC.html) (University of Victoria, Frank Ruskey).
+* [Lewis Carroll’s Logic Game](https://www.cut-the-knot.org/LewisCarroll/index.shtml).
+* [Researchers on Diagrammatic Reasoning](https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:diagrammatic_reasoning), output of search at Google Scholar.
 
 ## Related Entries
 
-cognitive science | Frege, Gottlob: theorem and foundations for arithmetic | mental imagery | Peirce, Charles Sanders: logic
+[cognitive science](../c/cognitive-science.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [mental imagery](../m/mental-imagery.md) | [Peirce, Charles Sanders: logic](../p/peirce-logic.md)
 
 ## Notes（原文脚注）
 

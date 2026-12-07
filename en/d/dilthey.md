@@ -1,4 +1,5 @@
 # Wilhelm Dilthey
+
 **First published Wed Jan 16, 2008; substantive revision Tue Sep 29, 2020**
 
 *Makkreel, Rudolf*
@@ -19,7 +20,7 @@ The early Dilthey conceived his goal as a broadening of the critical project tha
 
 Through his efforts to work out a kind of *gestaltist* psychology that could frame this third law of imaginative completion, Dilthey came to modify some of his basic assumptions. He came to realize that the overall psychic nexus of an individual was not a sufficient contextual frame to explain human experience. Our experience can only be understood by describing it as it as a continuum that is gradually acquired over time. What he calls the “acquired psychic nexus” is itself historically embedded in a social world. This means that our access to history is much more direct than our access to nature. We feel ourselves as part of history whereas nature has come to increasingly stand apart from us. Although Dilthey is still willing to accept that objects of outer experience are phenomenal, he no longer accepts the Kantian thesis that the contents of inner experience are phenomenal as well. Inner experience is reconceived as lived experience *(Erlebnis)* that is real and the time that relates us to history is not merely the ideal form that Kant had exposited for nature.
 
--
+*
 
 This second phase of Dilthey’s thought is characterized by a stress on the reality of lived experience and on the immediate understanding of human life that this makes possible. It is in the “Ideas for a Descriptive and Analytic Psychology” of 1894 that Dilthey works out his explanation-understanding distinction. “We explain through purely intellectual processes, but we understand through the cooperation of all the powers of the mind activated by apprehension” (1894/SW.II, 147). The human sciences will henceforth be conceived as primarily concerned with understanding the meaning of human action and interaction. Also central to this second phase of Dilthey’s thought is the essay “The Origin of Our Belief in the Reality of the External World and Its Justification” of 1890. Our initial access to the external world is not inferential, but is felt as resistance to the will. The world of lived experience is not merely a theoretical representation, but is directly present to us as embodying values that are relevant to our purposes. The stress on feeling and immediacy in this second phase amounts to a rejection of Hegel’s dialectical approach.
 
@@ -262,7 +263,7 @@ Carnap acknowledges the independent nature of spiritual (*geistigen*) or intersu
 An asterisk (\*) on a date indicates the work was published posthumously.
 
 | 1860\* | *Schleiermacher’s Hermeneutical System in Relation to Earlier Protestant Hermeneutics*, in SW.IV, 33–227. |
-| --- | --- |
+| ------ | --------------------------------------------------------------------------------------------------------- |
 | 1864\* | “Versuch einer Analyse des moralischen Bewußtseins”, in GS.VI, 1–28. |
 | 1867\* | “Die dichterische und philosophische Bewegung in Deutschland 1770–1800,” in GS.V, 12–30. |
 | ca. 1880–93\* | Drafts for Volume II for the *Introduction to the Human Sciences*, in SW.I, 243–458. |
@@ -282,7 +283,7 @@ An asterisk (\*) on a date indicates the work was published posthumously.
 #### Modern Editions and Collections
 
 | [GS] | *Gesammelte Schriften*, 26 vols., Göttingen: Vandenhoeck & Ruprecht, 1914–2006. Cited volumes: *Die Jugendgeschichte Hegels und andere Abhandlungen zur Geschichte des Deutschen Idealismus*, H. Nohl (ed.), 1921. *Die geistige Welt. Einleitung in die Philosophie des Lebens. Erste Hälfte: Abhandlungen zur Grundlegung der Geisteswissenschaften*, G. Misch (ed.), 1924. *Die geistige Welt. Einleitung in die Philosophie des Lebens. Zweite Hälfte: Abhandlungen zur Poetik, Ethik und Pädagogik*, G. Misch (ed.), 1924b. *Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften*, B. Groethuysen (ed.), 1927. *System der Ethik*, H. Nohl (ed.), 1965. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [SW] | *Selected Works*, R.A. Makkreel and F. Rodi (eds.), Princeton, NJ: Princeton University Press, 1985–2010. Cited volumes: *Introduction to the Human Sciences*, 1989. *Understanding the Human World*, 2010. *The Formation of the Historical World in the Human Sciences*, 2002. *Hermeneutics and the Study of History*, 1996. *Poetry and Experience*, 1985. *Ethical and World-View Philosophy*, 2019. |
 | [JD] | *Der junge Dilthey: Ein Lebensbild in Briefen und Tagebüchern, 1852–1870*, C. Misch, née Dilthey (ed.), 2ⁿᵈ edition, Göttingen: Vandenhoeck & Ruprecht, 1960. |
 
@@ -290,20 +291,16 @@ An asterisk (\*) on a date indicates the work was published posthumously.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dilthey). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dilthey/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dilthey&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dilthey/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dilthey" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dilthey/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dilthey&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dilthey/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [List of Dilthey’s Works](http://www.husserlpage.com/dilthey.html), maintained by Bob Sandmeyer.
-- [Dilthey-Forschungsstelle](http://www.ruhr-uni-bochum.de/philosophy/dilthey/index.html.de), maintained at the Ruhr-Universität Bochum.
+* [List of Dilthey’s Works](http://www.husserlpage.com/dilthey.html), maintained by Bob Sandmeyer.
+* [Dilthey-Forschungsstelle](http://www.ruhr-uni-bochum.de/philosophy/dilthey/index.html.de), maintained at the Ruhr-Universität Bochum.
 
 ## Related Entries
 
-Gadamer, Hans-Georg | Hegel, Georg Wilhelm Friedrich | Heidegger, Martin | hermeneutics | history and historiography, philosophy of | Kant, Immanuel | Schleiermacher, Friedrich Daniel Ernst
+[Gadamer, Hans-Georg](../g/gadamer.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heidegger, Martin](../h/heidegger.md) | [hermeneutics](../h/hermeneutics.md) | [history and historiography, philosophy of](../h/history.md) | [Kant, Immanuel](../k/kant.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md)
 
 [^briefwechsel-1877]: *Briefwechsel zwischen Wilhelm Dilthey und dem Grafen Paul Yorck von Wartenburg, 1877–1897*, Halle (Saale), Germany: M. Niemeyer, 1922.
 

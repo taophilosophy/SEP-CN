@@ -2,7 +2,7 @@
 
 > （《epistemology-ai》词条补充材料，源：plato.stanford.edu/entries/epistemology-ai/supplement.html）
 
-#### Supplement to Epistemology of Artificial Intelligence
+## Supplement to Epistemology of Artificial Intelligence
 
 ## AI and Its Varieties From an Epistemological Perspective
 

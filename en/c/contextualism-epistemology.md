@@ -1,4 +1,5 @@
 # Epistemic Contextualism
+
 **First published Fri Sep 7, 2007; substantive revision Wed Aug 12, 2026**
 
 *Rysiew, Patrick*
@@ -56,7 +57,7 @@ But while EC strikes many as quite contentious, according to its proponents it h
 Consider one form of skeptical argument upon which leading contextualists have focused (e.g., Cohen 1986, 1988, 2014; DeRose 1995; Neta 2003a & b; cf. Unger 1975)[^cohen-1986][^cohen-1988][^cohen-2014][^derose-1995][^neta-2003a][^unger-1975]. (We can call it ‘SA’, for ‘skeptical argument’.) Let ‘*h*’ stand for some skeptical hypothesis, e.g., that I am a mere brain in a vat of brain nutrients being stimulated to have just those experiences that I have had. Let ‘*p*’ stand for a mundane external world belief that I seem to know, e.g., that I have hands. Here is the argument:
 
 > | P1. | I don’t know that not-*h*. |
-> | --- | --- |
+> | --- | -------------------------- |
 > | P2. | If I don’t know that not-*h*, then I don’t know that *p.* |
 > | C. | So, I don’t know that *p*. |
 
@@ -196,7 +197,7 @@ Nikola Kompa (2002, 5)[^kompa-2002] has observed that EC would also seemingly pe
 
 Kompa calls this “an unpleasant consequence” of EC. And one might similarly regard claims in which there is explicit relativization of ‘know’ to the relevant standards, as in,
 
-> I know_{S1} that it is a zebra, but I don’t know_{S2} that it is a zebra.
+> I know<sub>S1</sub> that it is a zebra, but I don’t know<sub>S2</sub> that it is a zebra.
 
 As Kent Bach (2005, 58–61)[^bach-2005] says, there is nothing in EC that precludes the legitimacy of such claims. After all, they merely involve making explicit what are, according to EC, the propositions expressed by the relevant utterances. But the contextualist may reply that any unpleasantness or feeling of unfamiliarity attending such claims stems from our failing to be fully aware of the context-sensitivity of the expressions in question. (Compare how Cohen (2001, 89)[^cohen-2001] responds to a certain objection of Feldman’s (2001, 77)[^feldman-2001].) Whether this sort of error theory is problematic is a separate issue, discussed below.
 
@@ -242,7 +243,7 @@ Acknowledging this difference, Cohen notes that we already know that there are �
 
 Bolstering the latter suggestion are cases involving what Thomas Hofweber (1999, 98ff.) calls “hidden relativity”. For example, according to Hofweber, our claim, “August is a summer month,” presumes that we are in the Northern hemisphere.[^note-17] A speaker may not be aware of this, however; and even those who *are* aware of it do not feel compelled to make that parameter explicit whenever they utter the relevant sort of sentence. So, when Schiffer says, “no ordinary person would dream of telling you that what he meant and was implicitly stating was that he knew that *p* relative to such-and-such standard” (1996, 326ff.), that *in itself* does not show that no such relativization is in play.
 
-It is not clear, however, whether Hofweber’s hidden relativities provide a model for our supposed ignorance of the context-sensitivity of ‘knowledge’ sentences. For, while many competent speakers of English are unaware of the (alleged) relativity of ‘summer month’, once they are made aware of it, they do not actively *resist* its being made explicit. Whereas, when the alleged relativizations within knowledge sentences are made explicit—“Smith doesn’t know_{S} that the flight stops in Chicago,” etc. (Bach 2005, Section I)[^bach-2005]—they are often met with resistance and regarded as highlighting the controversial character of EC.[^note-18]
+It is not clear, however, whether Hofweber’s hidden relativities provide a model for our supposed ignorance of the context-sensitivity of ‘knowledge’ sentences. For, while many competent speakers of English are unaware of the (alleged) relativity of ‘summer month’, once they are made aware of it, they do not actively *resist* its being made explicit. Whereas, when the alleged relativizations within knowledge sentences are made explicit—“Smith doesn’t know<sub>S</sub> that the flight stops in Chicago,” etc. (Bach 2005, Section I)[^bach-2005]—they are often met with resistance and regarded as highlighting the controversial character of EC.[^note-18]
 
 Further, as Hofweber says (1999, 101–2), with regard to ‘summer month’, say, there is a plausible explanation of why the relativization in question can be hidden for many speakers and, even among those who are aware of it, rarely be made explicit—namely, that most of the people with whom we discuss such things are geographically close to us. Because of this, the relativity to a hemisphere very rarely makes a difference to uses of ‘summer’. Whereas, the *evidence* for contextualism requires that there be some interesting variation among the standards which determine a ‘knowledge’ sentence’s truth-conditions within this or that linguistic community, *and* it requires that we be guided in our everyday “knowledge”-attributing behavior by an awareness of just this fact.
 
@@ -367,9 +368,9 @@ As Henderson notes (2009, 130–131), the envisaged combination of contexualist 
 
 We have seen that the arrival of EC prompted non-contextualist epistemologists to give more attention to such matters as the psychology and pragmatics of knowledge attributions, and various other features of our actual knowledge-attributing practices. EC has also been instrumental in the development of other competing theories. These are said by their proponents to do a better job of accommodating the data which inspire EC. These views are:
 
-- Contrastivism, of which Jonathan Shaffer (e.g., 2004) is the leading proponent (but see too Karjalainen and Morton 2003)[^karjalainen-2003].
-- Subject Sensitive Invariantism or Interest Relative Invariantism—defended, in various forms, by Jeremy Fantl and Matt McGrath (2002, 2007, 2009), John Hawthorne (2004)[^hawthorne-2004], and Jason Stanley (2005b)[^stanley-2005b].
-- Relativism, of the sort defended by John MacFarlane (2005; 2014, Chapter 8).
+* Contrastivism, of which Jonathan Shaffer (e.g., 2004) is the leading proponent (but see too Karjalainen and Morton 2003)[^karjalainen-2003].
+* Subject Sensitive Invariantism or Interest Relative Invariantism—defended, in various forms, by Jeremy Fantl and Matt McGrath (2002, 2007, 2009), John Hawthorne (2004)[^hawthorne-2004], and Jason Stanley (2005b)[^stanley-2005b].
+* Relativism, of the sort defended by John MacFarlane (2005; 2014, Chapter 8).
 
 According to Contrastivism, ‘knows’ denotes a three-place relation, with a contrast variable included among the relata. The identity of the contrasted propositions may be ‘shifty’ when not explicitly provided. Thus, in the same way that an utterance of ‘Jane prefers vanilla’ may express a true proposition when the contextually-provided contrast is strawberry but a false proposition when the contrast is chocolate, ‘Jane knows that she has hands’ may be true when the contrast is her having lost her hands in an accident, but false when the contrast is her being a handless BIV. (Some see contrastivism as a species of EC; for Schaffer on the differences between Contrastivism and canonical versions of EC, see his 2004b.)
 
@@ -387,20 +388,16 @@ The various strengths and weakness of each of these views — considered both on
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contextualism-epistemology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/contextualism-epistemology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=contextualism-epistemology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/contextualism-epistemology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contextualism-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/contextualism-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=contextualism-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/contextualism-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Contextualism in Epistemology](http://www.iep.utm.edu/c/contextu.htm), by Tim Black, *The Internet Encyclopedia of Philosophy*
-- [Epistemic Contextualism - Bibliography](https://philpapers.org/browse/epistemic-contextualism), by Jonathan Ichikawa
+* [Contextualism in Epistemology](http://www.iep.utm.edu/c/contextu.htm), by Tim Black, *The Internet Encyclopedia of Philosophy*
+* [Epistemic Contextualism - Bibliography](https://philpapers.org/browse/epistemic-contextualism), by Jonathan Ichikawa
 
 ## Related Entries
 
-epistemic closure | epistemic paradoxes | epistemology | epistemology: social | epistemology: virtue | knowledge: analysis of | metaepistemology | relativism | skepticism
+[epistemic closure](../c/closure-epistemic.md) | [epistemic paradoxes](../e/epistemic-paradoxes.md) | [epistemology](../e/epistemology.md) | [epistemology: social](../e/epistemology-social.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [metaepistemology](../m/metaepistemology.md) | [relativism](../r/relativism.md) | [skepticism](../s/skepticism.md)
 
 ## Notes（原文脚注）
 
@@ -456,7 +453,7 @@ epistemic closure | epistemic paradoxes | epistemology | epistemology: social | 
 
 [^adler-2012]: –––, 2012, “Contextualism and Fallibility: Pragmatic Encroachment, Possibility, and Strength of Epistemic Position”, *Synthese*, 188: 247–272.
 
-[^adler-2017]: –––, 2017, “Epistemological Problems of Testimony”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/testimony-episprob/](https://plato.stanford.edu/archives/win2017/entries/testimony-episprob/)>.
+[^adler-2017]: –––, 2017, “Epistemological Problems of Testimony”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/testimony-episprob/](../t/testimony-episprob.md)>.
 
 [^alston-2000]: Alston, W. P., 2000, *Illocutionary Acts and Sentence* Meaning, Ithaca and London: Cornell University Press.
 
@@ -522,7 +519,7 @@ epistemic closure | epistemic paradoxes | epistemology | epistemology: social | 
 
 [^colgrove-2016]: Colgrove, N., and T. Dougherty, 2016, “Hawthorne’s Might-y Failure: A Reply to ‘Knowledge and Epistemic Necessity’”, *Philosophical Studies*, 173(5): 1165–1177.
 
-[^comesaña-2026]: Comesaña, J. and P. Klein, 2026, “Skepticism”, *The Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/skepticism/](https://plato.stanford.edu/archives/spr2026/entries/skepticism/)>.
+[^comesaña-2026]: Comesaña, J. and P. Klein, 2026, “Skepticism”, *The Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/skepticism/](../s/skepticism.md)>.
 
 [^conee-2014]: Conee, E., 2014, “Contextualism Contested” and “Contextualism Contested Some More”, in Steup, Sosa, and Turri (eds.): 60–69, 75–79.
 
@@ -656,7 +653,7 @@ epistemic closure | epistemic paradoxes | epistemology | epistemology: social | 
 
 [^ichikawa-2025]: –––, 2025, “Epistemic Contextualism and the Sociality of Knowledge”, in Lackey and McGlynn (eds.): 802–819.
 
-[^ichikawa-2026]: –––, and M. Steup, 2026, “The Analysis of Knowledge”, *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/knowledge-analysis/](https://plato.stanford.edu/archives/sum2026/entries/knowledge-analysis/)>.
+[^ichikawa-2026]: –––, and M. Steup, 2026, “The Analysis of Knowledge”, *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/knowledge-analysis/](../k/knowledge-analysis.md)>.
 
 [^jackson-2021]: Jackson, A., 2021, “Are Knowledge Ascriptions Sensitive to Social Context?”, *Synthese*, 199: 8579–8610.
 
@@ -696,7 +693,7 @@ epistemic closure | epistemic paradoxes | epistemology | epistemology: social | 
 
 [^ludlow-2005]: Ludlow, P., 2005, “Contextualism and the New Linguistic Turn in Epistemology”, in Preyer and Peter (eds.): pp. 11–50.
 
-[^luper-2020]: Luper, S., 2020, “Epistemic Closure”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/closure-epistemic/](https://plato.stanford.edu/archives/sum2020/entries/closure-epistemic/)>
+[^luper-2020]: Luper, S., 2020, “Epistemic Closure”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/closure-epistemic/](../c/closure-epistemic.md)>
 
 [^macfarlane-2005]: MacFarlane, J., 2005, “The Assessment Sensitivity of Knowledge Attributions”, in T. S. Gendler and J. Hawthorne (eds.), *Oxford Studies in Epistemology 1*, Oxford: Oxford University Press, pp.197–233.
 
@@ -732,9 +729,9 @@ epistemic closure | epistemic paradoxes | epistemology | epistemology: social | 
 
 [^nozick-1981]: Nozick, R., 1981, *Philosophical Explanations*, Harvard, MA: Harvard University Press.
 
-[^o’connor-2024]: O’Connor, Cailin, Sanford Goldberg, and Alvin Goldman, 2024, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/epistemology-social/](https://plato.stanford.edu/archives/sum2024/entries/epistemology-social/)>.
+[^o’connor-2024]: O’Connor, Cailin, Sanford Goldberg, and Alvin Goldman, 2024, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/epistemology-social/](../e/epistemology-social.md)>.
 
-[^pagin-2025]: Pagin, Peter and Neri Marsili, 2025, “Assertion”, *The Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/assertion/](https://plato.stanford.edu/archives/fall2025/entries/assertion/)>.
+[^pagin-2025]: Pagin, Peter and Neri Marsili, 2025, “Assertion”, *The Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/assertion/](../a/assertion.md)>.
 
 [^partee-2004]: Partee, B., 2004, “Comments on Jason Stanley’s ‘On the Linguistic Basis for Contextualism’”, *Philosophical Studies*, 119(1–2): 147–159.
 

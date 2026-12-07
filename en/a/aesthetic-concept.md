@@ -1,4 +1,5 @@
 # The Concept of the Aesthetic
+
 **First published Fri Sep 11, 2009; substantive revision Mon Aug 24, 2026**
 
 *Shelley, James*
@@ -183,8 +184,8 @@ The shift from internalism to externalism has meant that one central ambition of
 
 What is aesthetic value? This question is very widely, though not universally, regarded as complex, reducing to two simpler questions:
 
-- What makes aesthetic value aesthetic?
-- What makes aesthetic value value?
+* What makes aesthetic value aesthetic?
+* What makes aesthetic value value?
 
 The literature refers to the first question sometimes as the aesthetic question (Lopes 2018, 41–43; Shelley 2019, 1)[^lopes-2018][^shelley-2019] and sometimes as the demarcation question (Van der Berg 2020, 2; Matherne 2020, 315; Peacocke 2021, 165)[^matherne-2020][^matherne-2020-2][^peacocke-2021][^van-2020]. It refers to the second sometimes as the value question (Riggle 2022, 16; 2024, 137, 146; Shelley 2024, 26)[^riggle-2022][^shelley-2024] and as the normative question (Lopes 2018, 41–43; Shelley 2019, 1; Matherne 2020, 315)[^lopes-2018][^matherne-2020][^matherne-2020-2][^shelley-2019].
 
@@ -264,20 +265,16 @@ Which kind of theory, then, should one hold? Euthyphronic or Socratic? Socratic 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-concept). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetic-concept/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetic-concept&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetic-concept/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-concept" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetic-concept/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetic-concept&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetic-concept/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [American Society for Aesthetics](https://aesthetics-online.org/).
-- [Aesthetics For Birds](https://aestheticsforbirds.com), Aesthetics and Philosophy of Art for Everyone.
+* [American Society for Aesthetics](https://aesthetics-online.org/).
+* [Aesthetics For Birds](https://aestheticsforbirds.com), Aesthetics and Philosophy of Art for Everyone.
 
 ## Related Entries
 
-aesthetics: 19th Century Romantic | aesthetics: aesthetic judgment | aesthetics: British, in the 18th century | aesthetics: environmental | aesthetics: existentialist | aesthetics: French, in the 18th century | aesthetics: German, in the 18th century | aesthetics of the everyday | Beardsley, Monroe C.: aesthetics | Collingwood, Robin George: aesthetics | Croce, Benedetto: aesthetics | Dewey, John: aesthetics | feminist philosophy, interventions: aesthetics | Gadamer, Hans-Georg: aesthetics | Goodman, Nelson: aesthetics | Hegel, Georg Wilhelm Friedrich: aesthetics | Heidegger, Martin: aesthetics | Hume, David: aesthetics | Japanese Philosophy: aesthetics | Kant, Immanuel: aesthetics and teleology | Plato: aesthetics | Schopenhauer, Arthur: aesthetics | Wittgenstein, Ludwig: aesthetics
+[aesthetics: 19th Century Romantic](../a/aesthetics-19th-romantic.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: environmental](../e/environmental-aesthetics.md) | [aesthetics: existentialist](../a/aesthetics-existentialist.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [aesthetics of the everyday](../a/aesthetics-of-everyday.md) | [Beardsley, Monroe C.: aesthetics](../b/beardsley-aesthetics.md) | [Collingwood, Robin George: aesthetics](../c/collingwood-aesthetics.md) | Croce, Benedetto: aesthetics | [Dewey, John: aesthetics](../d/dewey-aesthetics.md) | [feminist philosophy, interventions: aesthetics](../f/feminism-aesthetics.md) | [Gadamer, Hans-Georg: aesthetics](../g/gadamer-aesthetics.md) | [Goodman, Nelson: aesthetics](../g/goodman-aesthetics.md) | [Hegel, Georg Wilhelm Friedrich: aesthetics](../h/hegel-aesthetics.md) | [Heidegger, Martin: aesthetics](../h/heidegger-aesthetics.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Japanese Philosophy: aesthetics](../j/japanese-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Plato: aesthetics](../p/plato-aesthetics.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md) | [Wittgenstein, Ludwig: aesthetics](../w/wittgenstein-aesthetics.md)
 
 [^augustine-2005]: Augustine, 389–390/2005, *De vera religione* in *Works of Saint Augustine. A Translation for the 21st Century*, Book 1, Volume 8, John E. Rotelle et al. (eds.), New York: New City Press.
 
@@ -405,7 +402,7 @@ aesthetics: 19th Century Romantic | aesthetics: aesthetic judgment | aesthetics:
 
 [^guyer-2004]: –––, 2004, “The Origins of Modern Aesthetics: 1711–1735” in *The Blackwell Guide to Aesthetics*, P. Kivy (ed.), Malden, MA: Blackwell Publishing, 15–44.
 
-[^guyer-2020]: –––, 2020, “18th Century German Aesthetics,” in *The Stanford Encyclopedia of Philosophy* (Fall 2020 edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/aesthetics-18th-german/](https://plato.stanford.edu/archives/fall2020/entries/aesthetics-18th-german/)>.
+[^guyer-2020]: –––, 2020, “18th Century German Aesthetics,” in *The Stanford Encyclopedia of Philosophy* (Fall 2020 edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/aesthetics-18th-german/](../a/aesthetics-18th-german.md)>.
 
 [^hanslick-1986]: Hanslick, E., 1986, *On the Musically Beautiful*, G. Payzant (trans.), Indianapolis: Hackett.
 

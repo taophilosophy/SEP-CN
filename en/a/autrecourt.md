@@ -1,4 +1,5 @@
 # Nicholas of Autrecourt
+
 **First published Sun Oct 14, 2001; substantive revision Thu Sep 10, 2026**
 
 *Thijssen, Hans*
@@ -89,19 +90,15 @@ Five other articles that turn up in Autreourt’s condemnation concern the *comp
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=autrecourt). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/autrecourt/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=autrecourt&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/autrecourt/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=autrecourt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/autrecourt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=autrecourt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/autrecourt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Berger, Harald, 2026, [Nicholas of Autrécourt, Fifth Release of Corrigenda and Addenda as wel las Continuation of the Bibiography to *Herders Bibliothek der Philosophie des Mittelalters*, vol. 62, 2024](https://www.academia.edu/170870221/Nicholas_of_Autrécourt_File_for_Academia_Fünfte_Ausgabe_Fifth_Release)
+* Berger, Harald, 2026, [Nicholas of Autrécourt, Fifth Release of Corrigenda and Addenda as wel las Continuation of the Bibiography to *Herders Bibliothek der Philosophie des Mittelalters*, vol. 62, 2024](https://www.academia.edu/170870221/Nicholas_of_Autrécourt_File_for_Academia_Fünfte_Ausgabe_Fifth_Release)
 
 ## Related Entries
 
-Buridan, John [Jean] | Burley [Burleigh], Walter | Marsilius of Inghen | Ockham [Occam], William
+[Buridan, John \[Jean\]](../b/buridan.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [Marsilius of Inghen](../m/marsilius-inghen.md) | [Ockham \[Occam\], William](../o/ockham.md)
 
 ### Acknowledgments
 

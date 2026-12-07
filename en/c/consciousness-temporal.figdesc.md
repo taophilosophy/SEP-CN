@@ -2,7 +2,7 @@
 
 > （《consciousness-temporal》词条补充材料，源：plato.stanford.edu/entries/consciousness-temporal/figdesc.html）
 
-#### Supplement to Temporal Consciousness
+## Supplement to Temporal Consciousness
 
 ## Long descriptions for some figures in Temporal Consciousness
 
@@ -10,9 +10,9 @@
 
 Three diagrams each at the bottom having a long arrow pointing to the right representing time.
 
-- Figure 1.1a, Cinematic Model, 12 vertical parallel lines each representing a snapshot are above the long arrow.
-- Figure 1.1b, Retentional Model, a vertical line going up from the arrow with two parallel arrows with dashed lines angling down and to the left of the vertical line.
-- Figure 1.1c, Extensional Model, above the long arrow is a wide blue rectangle, from both the left and right sides of the rectangle an arrow with a dashed line points down to the long arrow.
+* Figure 1.1a, Cinematic Model, 12 vertical parallel lines each representing a snapshot are above the long arrow.
+* Figure 1.1b, Retentional Model, a vertical line going up from the arrow with two parallel arrows with dashed lines angling down and to the left of the vertical line.
+* Figure 1.1c, Extensional Model, above the long arrow is a wide blue rectangle, from both the left and right sides of the rectangle an arrow with a dashed line points down to the long arrow.
 
 ### Figure 3.1 description
 
@@ -54,10 +54,10 @@ See paragraphs above Figure 6.2 as well as below the figure for an explanation.
 
 Four part diagram.
 
-- The topmost part is a wide grey rectangle labelled “The 4-D Block Universe (Eternalism)”
-- The second part is an identical grey rectangle except a vertical blue bar is midway in it. The label is “The Moving Spotlight Model”
-- The third part is a grey rectangle that is only as wide as the second part's rectangle from the left side to the blue bar. The label is “The Growing Block Model”.
-- The fourth part is a narrow grey rectangle. The label is “Presentism”.
+* The topmost part is a wide grey rectangle labelled “The 4-D Block Universe (Eternalism)”
+* The second part is an identical grey rectangle except a vertical blue bar is midway in it. The label is “The Moving Spotlight Model”
+* The third part is a grey rectangle that is only as wide as the second part's rectangle from the left side to the blue bar. The label is “The Growing Block Model”.
+* The fourth part is a narrow grey rectangle. The label is “Presentism”.
 
 See paragraph above Figure 8.1 for an explanation.
 

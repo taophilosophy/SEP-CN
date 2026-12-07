@@ -1,4 +1,5 @@
 # Tommaso Campanella
+
 **First published Wed Aug 31, 2005; substantive revision Thu Apr 17, 2025**
 
 *Ernst, Germana, De Lucca, Jean-Paul*
@@ -109,20 +110,16 @@ The most important editions of his writings are:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=campanella). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/campanella/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=campanella&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/campanella/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=campanella" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/campanella/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=campanella&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/campanella/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Archivio Tommaso Campanella](https://www.iliesi.cnr.it/ATC/index_campanella.php), hosted by the Istituto per il Lessico Intellettuale Europeo e Storia delle Idee (ILIESI), CNR – Italian National Research Council. General editor: Eugenio Canone).
-- [The Correspondence of Tommaso Campanella](http://emlo-portal.bodleian.ox.ac.uk/collections/?catalogue=tommaso-campanella), ed. J.P. De Lucca, on *Early Modern Letters Online [EMLO]*, ed. H. Hotson and M. Lewis.
+* [Archivio Tommaso Campanella](https://www.iliesi.cnr.it/ATC/index_campanella.php), hosted by the Istituto per il Lessico Intellettuale Europeo e Storia delle Idee (ILIESI), CNR – Italian National Research Council. General editor: Eugenio Canone).
+* [The Correspondence of Tommaso Campanella](http://emlo-portal.bodleian.ox.ac.uk/collections/?catalogue=tommaso-campanella), ed. J.P. De Lucca, on *Early Modern Letters Online [EMLO]*, ed. H. Hotson and M. Lewis.
 
 ## Related Entries
 
-Ficino, Marsilio | Galileo Galilei | Machiavelli, Niccolò | natural philosophy: in the Renaissance | Porta, Giambattista della | Telesio, Bernardino
+[Ficino, Marsilio](../f/ficino.md) | [Galileo Galilei](../g/galileo.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | [Porta, Giambattista della](../d/della-porta.md) | [Telesio, Bernardino](../t/telesio.md)
 
 ### Acknowledgments
 

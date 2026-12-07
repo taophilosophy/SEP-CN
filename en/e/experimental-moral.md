@@ -1,4 +1,5 @@
 # Experimental Moral Philosophy
+
 **First published Wed Mar 19, 2014; substantive revision Wed Jun 29, 2022**
 
 *Alfano, Mark, Machery, Edouard, Plakias, Alexandra, Loeb, Don*
@@ -295,30 +296,26 @@ Another version of this argument says that fundamental moral philosophical princ
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=experimental-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/experimental-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=experimental-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/experimental-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=experimental-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/experimental-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=experimental-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/experimental-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Cova, F., Strickland, B., Abatista, A. G. F., Allard, A., Andow, J., Attie, M., … Zhou, X., 2018, [Estimating the Reproducibility of Experimental Philosophy](http://doi.org/10.17605/OSF.IO/DVKPR), 21 April 2018, Open Science Framework.
-- [Moral Psychology Research Group](http://www.moralpsychology.net/)
-- [Experimental Philosophy Blog](http://philosophycommons.typepad.com/xphi/)
-- [Replications in Experimental Philosophy](http://experimental-philosophy.yale.edu/xphipage/Experimental%20Philosophy-Replications.html)
-- [Blogging Heads TV: Mind Report](http://bloggingheads.tv/programs/mind-report)
-- [Positive Psychology Center](http://www.ppc.sas.upenn.edu/)
-- [Online Experiments](http://www.philosophyexperiments.com/)
-- [University of Missouri Experimental Philosophy Lab](http://muepl.wordpress.com/)
-- [Yale Experimental Philosophy Lab](http://pantheon.yale.edu/~jk762/lab/Lab.html)
-- [Porto Experimental Philosophy Lab](http://portoxphilab.wordpress.com/)
-- [Moral Foundations](http://www.moralfoundations.org/)
-- [UPenn Behavioral Ethics Lab](http://sites.sas.upenn.edu/behav-ethics/)
+* Cova, F., Strickland, B., Abatista, A. G. F., Allard, A., Andow, J., Attie, M., … Zhou, X., 2018, [Estimating the Reproducibility of Experimental Philosophy](http://doi.org/10.17605/OSF.IO/DVKPR), 21 April 2018, Open Science Framework.
+* [Moral Psychology Research Group](http://www.moralpsychology.net/)
+* [Experimental Philosophy Blog](http://philosophycommons.typepad.com/xphi/)
+* [Replications in Experimental Philosophy](http://experimental-philosophy.yale.edu/xphipage/Experimental%20Philosophy-Replications.html)
+* [Blogging Heads TV: Mind Report](http://bloggingheads.tv/programs/mind-report)
+* [Positive Psychology Center](http://www.ppc.sas.upenn.edu/)
+* [Online Experiments](http://www.philosophyexperiments.com/)
+* [University of Missouri Experimental Philosophy Lab](http://muepl.wordpress.com/)
+* [Yale Experimental Philosophy Lab](http://pantheon.yale.edu/~jk762/lab/Lab.html)
+* [Porto Experimental Philosophy Lab](http://portoxphilab.wordpress.com/)
+* [Moral Foundations](http://www.moralfoundations.org/)
+* [UPenn Behavioral Ethics Lab](http://sites.sas.upenn.edu/behav-ethics/)
 
 ## Related Entries
 
-character, moral | character, moral: empirical approaches | cognitivism vs. non-cognitivism, moral | emotion | ethics: virtue | intuition | moral anti-realism | moral epistemology | morality: and evolutionary biology | moral psychology: empirical approaches | moral realism | moral relativism | well-being
+[character, moral](../m/moral-character.md) | [character, moral: empirical approaches](../m/moral-character-empirical.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [emotion](../e/emotion.md) | [ethics: virtue](../e/ethics-virtue.md) | [intuition](../i/intuition.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral epistemology](../m/moral-epistemology.md) | [morality: and evolutionary biology](../m/morality-biology.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [moral realism](../m/moral-realism.md) | [moral relativism](../m/moral-relativism.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 
@@ -484,7 +481,7 @@ The authors thank James Beebe, Gunnar Björnsson, Wesley Buckwalter, Roxanne Des
 
 [^doris-2015]: –––, 2015. *Talking to Our Selves: Reflection, Ignorance, and Agency*. Oxford: Oxford University Press.
 
-[^doris-2020]: Doris, J., Stich, S. P., Philipps, & Walmsley, L. 2020. “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/moral-psych-emp/](https://plato.stanford.edu/archives/win2012/entries/moral-psych-emp/)>.
+[^doris-2020]: Doris, J., Stich, S. P., Philipps, & Walmsley, L. 2020. “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/moral-psych-emp/](../m/moral-psych-emp.md)>.
 
 [^doris-2017]: Doris, J. M., Machery, E., & Stich, S. P., 2017. “Can psychologists tell us anything about morality?”, *The Philosophers’ Magazine*, 77: 24–29.
 

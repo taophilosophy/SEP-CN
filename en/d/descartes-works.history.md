@@ -2,7 +2,7 @@
 
 > （《descartes-works》词条补充材料，源：plato.stanford.edu/entries/descartes-works/history.html）
 
-#### Supplement to Descartes’ Life and Works
+## Supplement to Descartes’ Life and Works
 
 ## Descartes’ Law Thesis
 

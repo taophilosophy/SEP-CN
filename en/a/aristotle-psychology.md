@@ -1,4 +1,5 @@
 # Aristotle’s Psychology
+
 **First published Tue Jan 11, 2000; substantive revision Mon Nov 9, 2026**
 
 *Shields, Christopher*
@@ -29,10 +30,10 @@ In characterizing the soul and body in these ways, Aristotle applies concepts dr
 
 The notions of form and matter are themselves, however, developed within the context of a general theory of causation and explanation which appears in one guise or another in all of Aristotle’s mature works. According to this theory, when we wish to explain what there is to know, for example, about a bronze statue, a complete account necessarily alludes to at least the following four factors: the statue’s matter, its form or structure, the agent responsible for that matter manifesting its form or structure, and the purpose for which the matter was made to realize that form or structure. These four factors he terms the four causes (*aitiai*):
 
-- The *material cause*: that from which something is generated and out of which it is made, e.g. the bronze of a statue.
-- The *formal cause*: the structure which the matter realizes and in terms of which the matter comes to be something determinate, e.g., the Hermes shape in virtue of which this quantity of bronze is said to be a statue of Hermes.
-- The *efficient cause*: the agent responsible for a quantity of matter’s coming to be informed, e.g. the sculptor who shaped the quantity of bronze into its current Hermes shape.
-- The *final cause*: the purpose or goal of the compound of form and matter, e.g. the statue was created for the purpose of honoring Hermes.
+* The *material cause*: that from which something is generated and out of which it is made, e.g. the bronze of a statue.
+* The *formal cause*: the structure which the matter realizes and in terms of which the matter comes to be something determinate, e.g., the Hermes shape in virtue of which this quantity of bronze is said to be a statue of Hermes.
+* The *efficient cause*: the agent responsible for a quantity of matter’s coming to be informed, e.g. the sculptor who shaped the quantity of bronze into its current Hermes shape.
+* The *final cause*: the purpose or goal of the compound of form and matter, e.g. the statue was created for the purpose of honoring Hermes.
 
 For a broad range of cases, Aristotle implicitly makes twin claims about these four causes: (i) a complete explanation requires reference to all four; and (ii) once such reference is made, no further explanation is required. Thus, when appropriate, appeal to the four causes is both necessary and sufficient for completeness and adequacy in explanation. Although not all things which admit of explanation have all four causes, e.g., geometrical figures are not efficiently caused, even a brief overview of his psychological writings reveals that Aristotle regards all four causes as in play in the explanation of living beings. A monkey, for example, has matter, its body; form, its soul; an efficient cause, its parent; and a final cause, its function. Moreover, he holds that the form is the *actuality* of the body which is its matter: an indeterminate lump of bronze becomes a statue only when it realizes some particular statue-shape. So, Aristotle suggests, matter is *potentially* some *F* until it acquires an actualizing form, when it becomes actually *F*. Given his overarching explanatory schema, it is hardly surprising that Aristotle should advance a hylomorphic account of soul and body; this is, for him, standard explanatory procedure.
 
@@ -106,7 +107,7 @@ Each of these clauses requires unpacking. The plausibility of Aristotle’s theo
 
 ## 7. Mind
 
-Aristotle describes mind (*nous*, often also rendered as “intellect” or “reason”) as “the part of the soul by which it knows and understands” (*De Anima* iii 4, 429a9–10; cf. iii 3, 428a5; iii 9, 432b26; iii 12, 434b3), thus characterizing it in broadly functional terms. It is plain that humans can know and understand things; indeed, Aristotle supposes that it is our very nature to desire knowledge and understanding (*Metaphysics* i 1, 980a21; *De Anima* ii 3, 414b18; iii 3, 429a6–8). In this way, just as the having of sensory faculties is essential to being an animal, so the having of a mind is essential to being a human. Human minds do more than understand, however. It is equally essential to the human being to plan and deliberate, to ponder alternatives and strategize, and generally to chart courses of action. Aristotle ascribes these activities no less than understanding and contemplation to mind and consequently distinguishes the “practical mind” (or “practical intellect” or “practical reason”) from “theoretical mind” (or “theoretical intellect” or “theoretical reason”) (*Nicomachean Ethics* vi 8 1143a35–b5; see the entry on Aristotle’s ethics). In all these ways, investigating this capacity of soul thus has a special significance for Aristotle: in investigating mind, he is investigating what makes humans human.
+Aristotle describes mind (*nous*, often also rendered as “intellect” or “reason”) as “the part of the soul by which it knows and understands” (*De Anima* iii 4, 429a9–10; cf. iii 3, 428a5; iii 9, 432b26; iii 12, 434b3), thus characterizing it in broadly functional terms. It is plain that humans can know and understand things; indeed, Aristotle supposes that it is our very nature to desire knowledge and understanding (*Metaphysics* i 1, 980a21; *De Anima* ii 3, 414b18; iii 3, 429a6–8). In this way, just as the having of sensory faculties is essential to being an animal, so the having of a mind is essential to being a human. Human minds do more than understand, however. It is equally essential to the human being to plan and deliberate, to ponder alternatives and strategize, and generally to chart courses of action. Aristotle ascribes these activities no less than understanding and contemplation to mind and consequently distinguishes the “practical mind” (or “practical intellect” or “practical reason”) from “theoretical mind” (or “theoretical intellect” or “theoretical reason”) (*Nicomachean Ethics* vi 8 1143a35–b5; see the entry on [Aristotle’s ethics](../a/aristotle-ethics.md)). In all these ways, investigating this capacity of soul thus has a special significance for Aristotle: in investigating mind, he is investigating what makes humans human.
 
 His primary investigation of mind occurs in two chapters of *De Anima*, both of which are richly suggestive, but neither of which admits of easy or uncontroversial exposition. In *De Anima* iii 4 and 5, Aristotle approaches the nature of thinking by once again deploying a hylomorphic analysis, given in terms of form reception. Just as perception involves the reception of a sensible form by a suitably qualified sensory faculty, so thinking involves the reception of an intelligible form by a suitably qualified intellectual faculty (*De Anima* iii 4, 429a13–18). According to this model, thinking consists in a mind’s becoming enformed by some object of thought, so that actual thinking occurs whenever some suitably prepared mind is “made like” its object by being affected by it.
 
@@ -158,11 +159,7 @@ All of the translations of quotations from Aristotle’s work, in this main part
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-psychology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-psychology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-psychology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-psychology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-psychology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-psychology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-psychology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-psychology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -170,11 +167,11 @@ All of the translations of quotations from Aristotle’s work, in this main part
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | Aristotle, General Topics: metaphysics
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md)
 
 ## Notes（原文脚注）
 
-[^note-1]: Readers wishing for a fuller introduction may wish to review the relevant section of the entry on Aristotle.
+[^note-1]: Readers wishing for a fuller introduction may wish to review the relevant section of the entry on [Aristotle](../a/aristotle.md).
 
 ### Notes to [Supplement D. Psychic Mereology](aristotle-psychology.psychic-mereology.md)
 

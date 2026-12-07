@@ -1,4 +1,5 @@
 # The Ethics of Clinical Research
+
 **First published Fri Jan 30, 2009; substantive revision Wed Jan 14, 2026**
 
 *Wendler, David*
@@ -119,7 +120,7 @@ To consider an example  much discussed in the research ethics literature, it is
 
 With this in mind, one might regard the limitations on research with competent adults as betraying the paternalism embedded in most approaches to the ethics of clinical research (Miller and Wertheimer 2007)[^miller-2007][^miller-2007-2]. Although the charge of paternalism often carries with it some degree of condemnation, there is a strong history of what is regarded as appropriate paternalism in clinical research. This too may have evolved from clinical medicine. Clinicians are charged with protecting and promoting the interests of the patient “in front of them”. Clinician researchers, who frequently begin their careers as clinicians, may regard themselves as similarly charged.
 
-Paternalism involves interfering with the liberty of agents for their own benefit (Feinberg 1986; see also entry on paternalism)[^feinberg-1986]. As the terms are used in the present debate, ‘soft’ paternalism involves interfering with the liberty of an individual in order to promote their interests on the grounds that the action being interfered with is the result of impaired decision-making: “A freedom-restricting intervention is based on soft paternalism only when the target’s decision-making is substantially impaired, when the agent lacks (or we have reason to suspect that he lacks) the information or capacity to protect his own interests—as when *A* prevents *B* from drinking the liquid in a glass because *A* knows it contains poison but *B* does not” (Miller & Wertheimer 2007)[^miller-2007][^miller-2007-2]. ‘Hard’ paternalism, in contrast, involves interfering with the liberty of an individual in order to promote their interests, despite the fact that the action being interfered with is the result of an informed and voluntary choice by a competent individual.
+Paternalism involves interfering with the liberty of agents for their own benefit (Feinberg 1986; see also entry on [paternalism](../p/paternalism.md)). As the terms are used in the present debate, ‘soft’ paternalism involves interfering with the liberty of an individual in order to promote their interests on the grounds that the action being interfered with is the result of impaired decision-making: “A freedom-restricting intervention is based on soft paternalism only when the target’s decision-making is substantially impaired, when the agent lacks (or we have reason to suspect that he lacks) the information or capacity to protect his own interests—as when *A* prevents *B* from drinking the liquid in a glass because *A* knows it contains poison but *B* does not” (Miller & Wertheimer 2007)[^miller-2007][^miller-2007-2]. ‘Hard’ paternalism, in contrast, involves interfering with the liberty of an individual in order to promote their interests, despite the fact that the action being interfered with is the result of an informed and voluntary choice by a competent individual.
 
 If the myriad restrictions on clinical research were justified on the basis of hard paternalism they would represent restrictions on individuals’ autonomous actions. However, the data on the extent to which otherwise competent adults fail to understand what they need to understand to provide valid consent suggests that the limitations can instead be justified on the grounds of soft paternalism. This suggests that while the restrictions may limit the liberty of adult research participants, they do not limit their autonomy. In this way, one may regard many of the regulations on clinical research not as inconsistent with the libertarian ideal, but instead as starting from that ideal and recognizing that otherwise competent adults often fail to attain it.
 
@@ -233,7 +234,7 @@ The majority of clinical research was once conducted by governmental agencies. F
 
 In addition to transforming the fundamental ethical challenge posed by clinical research, industry sponsored research has the potential to transform the way that many of the specific ethical concerns are addressed within that context. For example, the possibility that investigators and funders may earn significant amounts of money from their participation in clinical research might, it is thought, warp their judgment in ways that conflict with appropriate protection of research participants (Fontanarosa, Flanagin, and DeAngelis 2005)[^fontanarosa-2005]. When applied to investigators and funders this concern calls into question the very significant percentage of research funded by and often conducted by for-profit organizations. Skeptics might wonder whether the goal of making money has any greater potential to influence judgment inappropriately compared to many other motivations that are widely accepted, even esteemed in the context of clinical research, such as gaining tenure and fame, impressing one’s colleagues, or winning the Nobel Prize.
 
-Financial conflicts of interest in clinical research point to a tension between relying on profits to motivate research versus insulating drug development and testing from the profit motive as a way of protecting research participants and future patients (Psaty and Kronmal 2008)[^psaty-2008]. Finally, if a company can make billions of dollars a year from a single drug, one wonders what constitutes an appropriate response to the participants who were vital to its development. On a standard definition, whether a given transaction is fair depends on the risks and burdens that each party to the transaction bears and the extent to which others benefit from the party’s participation in the transaction (see entry on exploitation). A series of clinical research studies can result in a company earning tens of billions of dollars in profits. Recognizing that a fair level of benefit is a complex function of participants’ inputs compared to the inputs of others, and the extent to which third parties benefit from those inputs, it is difficult to see how one might fill in the details of this scenario in a way which shows that the typically minimal, or non-existent compensation offered to research participants is fair.
+Financial conflicts of interest in clinical research point to a tension between relying on profits to motivate research versus insulating drug development and testing from the profit motive as a way of protecting research participants and future patients (Psaty and Kronmal 2008)[^psaty-2008]. Finally, if a company can make billions of dollars a year from a single drug, one wonders what constitutes an appropriate response to the participants who were vital to its development. On a standard definition, whether a given transaction is fair depends on the risks and burdens that each party to the transaction bears and the extent to which others benefit from the party’s participation in the transaction (see entry on [exploitation](../e/exploitation.md)). A series of clinical research studies can result in a company earning tens of billions of dollars in profits. Recognizing that a fair level of benefit is a complex function of participants’ inputs compared to the inputs of others, and the extent to which third parties benefit from those inputs, it is difficult to see how one might fill in the details of this scenario in a way which shows that the typically minimal, or non-existent compensation offered to research participants is fair.
 
 At the same time, addressing this potential for exploitation by offering substantial payments to research participants who contribute to especially lucrative studies would introduce its own set of ethical concerns: is payment an appropriate response to the kind of contribution made by research participants; might payment constitute an undue inducement to participate; will payment undermine other participants’ altruistic motivations; to what extent does payment encourage research participants to provide misleading or false information to investigators in order to enroll and remain in research studies?
 
@@ -255,26 +256,22 @@ The ethical challenge learning health care systems face is whether it is possibl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=clinical-research). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/clinical-research/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=clinical-research&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/clinical-research/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=clinical-research" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/clinical-research/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=clinical-research&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/clinical-research/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bioethicstoday](https://bioethicstoday.org/), organized by the editors of the American Journal of Bioethics
-- [Bioethics Literature Database](http://www.drze.de/BELIT), German site for conducting searches
-- [Clinicaltrials.gov](https://clinicaltrials.gov/), US National Library of Medicine site on clinical trials being conducted around the world
-- [National Reference Center for Bioethics Literature](http://bioethics.georgetown.edu/nrc/), organized by the research library at the Kennedy Institute of Ethics
-- [NIH Pragmatic Trials Collaboratory](https://rethinkingclinicaltrials.org/), NIH site with many resources for pragmatic trials and learning healthcare
-- [Nuffield Council on Bioethics](http://www.nuffieldbioethics.org/), organized by the Nuffield council, the preeminent organization on ethics in Britain
-- [Office for Human Research Protections](http://www.hhs.gov/ohrp/) (OHRP), Department of Health and Human Services, website of the office that oversees U.S. research regulations.
-- [PRIM&R](http://www.primr.org/), Public Responsibility in Medicine and Research
+* [Bioethicstoday](https://bioethicstoday.org/), organized by the editors of the American Journal of Bioethics
+* [Bioethics Literature Database](http://www.drze.de/BELIT), German site for conducting searches
+* [Clinicaltrials.gov](https://clinicaltrials.gov/), US National Library of Medicine site on clinical trials being conducted around the world
+* [National Reference Center for Bioethics Literature](http://bioethics.georgetown.edu/nrc/), organized by the research library at the Kennedy Institute of Ethics
+* [NIH Pragmatic Trials Collaboratory](https://rethinkingclinicaltrials.org/), NIH site with many resources for pragmatic trials and learning healthcare
+* [Nuffield Council on Bioethics](http://www.nuffieldbioethics.org/), organized by the Nuffield council, the preeminent organization on ethics in Britain
+* [Office for Human Research Protections](http://www.hhs.gov/ohrp/) (OHRP), Department of Health and Human Services, website of the office that oversees U.S. research regulations.
+* [PRIM&R](http://www.primr.org/), Public Responsibility in Medicine and Research
 
 ## Related Entries
 
-cloning | contract law, philosophy of | decision-making capacity | exploitation | health | informed consent | original position | paternalism | Rawls, John | risk
+[cloning](../c/cloning.md) | [contract law, philosophy of](../c/contract-law.md) | [decision-making capacity](../d/decision-capacity.md) | [exploitation](../e/exploitation.md) | [health](../h/health-disease.md) | [informed consent](../i/informed-consent.md) | [original position](../o/original-position.md) | [paternalism](../p/paternalism.md) | [Rawls, John](../r/rawls.md) | [risk](../r/risk.md)
 
 [^angell-2008]: Angell, M., 2008. “Industry sponsored clinical research: a broken system,” *Journal of the American Medical Association*, 80: 899–904.
 
@@ -306,7 +303,7 @@ cloning | contract law, philosophy of | decision-making capacity | exploitation 
 
 [^dworkin-1989]: Dworkin, R., 1989, “The original position,” in *Reading Rawls*, Norman Daniels (ed.), Stanford: Stanford University Press, 16–53.
 
-[^dworkin-2005]: Dworkin, G., 2005. “Paternalism,” in *Stanford Encyclopedia of Philosophy* (Winter 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2005/entries/paternalism/](https://plato.stanford.edu/archives/win2005/entries/paternalism/)>.
+[^dworkin-2005]: Dworkin, G., 2005. “Paternalism,” in *Stanford Encyclopedia of Philosophy* (Winter 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2005/entries/paternalism/](../p/paternalism.md)>.
 
 [^elliott-2008]: Elliott, C., 2008, “Guinea-pigging,” *The New Yorker*, January 7, 2008, p. 36.
 
@@ -436,11 +433,11 @@ cloning | contract law, philosophy of | decision-making capacity | exploitation 
 
 [^weinstein-1989]: Weinstein, N., 1989. “Optimistic biases about personal risks,” *Science*, 246: 1232–3.
 
-[^wenar-2008]: Wenar, L., 2008. “John Rawls”, *The Stanford Encyclopedia of Philosophy (Summer 2008 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2008/entries/rawls/](https://plato.stanford.edu/archives/sum2008/entries/rawls/)>.
+[^wenar-2008]: Wenar, L., 2008. “John Rawls”, *The Stanford Encyclopedia of Philosophy (Summer 2008 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2008/entries/rawls/](../r/rawls.md)>.
 
 [^wendler-2010]: Wendler, D., 2010, *The Ethics of Pediatric Research*, Oxford: Oxford University Press.
 
-[^wertheimer-2008]: Wertheimer, A., 2008. “Exploitation”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/exploitation/](https://plato.stanford.edu/archives/fall2008/entries/exploitation/)>.
+[^wertheimer-2008]: Wertheimer, A., 2008. “Exploitation”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/exploitation/](../e/exploitation.md)>.
 
 [^wertheimer-2010]: –––, 2010, *Rethinking the Ethics of Clinical Research: Widening the Lens*, Oxford: Oxford University Press.
 

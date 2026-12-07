@@ -1,4 +1,5 @@
 # Philosophy of Cosmology
+
 **First published Tue Sep 26, 2017**
 
 *Smeenk, Christopher, Ellis, George*
@@ -63,13 +64,13 @@ The SM’s account of the evolution of the matter and radiation in the universe 
 
 There are several distinctive epochs in the history of the universe, according to the SM, including the following:
 
-- *Quantum gravity*: Classical general relativity is expected to fail at early times, when quantum effects will be crucial in describing the gravitational degrees of freedom. There is considerable uncertainty regarding physics at this scale.
-- *Inflation*: A period of exponential, quasi-De Sitter expansion driven by an “inflaton” field (or fields), leading to a uniform, almost flat universe with Gaussian linear nearly scale invariant density perturbations. During inflation pre-existing matter and radiation are rapidly diluted; the universe is repopulated with matter and energy by the decay of the inflaton field into other fields at the end of inflation (“re-heating”).
-- *Big Bang Nucleosynthesis*: At $t \approx 1$ second, the constituents of the universe include neutrons, protons, electrons, photons, and neutrinos, tightly coupled and in local thermal equilibrium. Synthesis of light elements occurs during a burst of nuclear interactions that transpire as the universe falls from a temperature of roughly $10^9$ K to $10^8$ K after neutrinos fall out of equilibrium and consequent onset of neutron decay. The predicted light-element abundances depend on physical features of the universe at this time, such as the total density of baryonic matter and the baryon to photon ratio. Agreement between theory and observation for a specific baryon to photon ratio (Steigman 2007)[^steigman-2007] is a great success of the SM.
-- *Decoupling*: As the temperature drops below $\approx 4,000 K$, electrons become bound in stable atoms, and photons decouple from the matter with a black-body spectrum. With the expansion of the universe, the photons cool adiabatically but retain a black-body spectrum with a temperature $T \propto 1/R$. This “cosmic background radiation” (CBR) has been aptly called the cosmic Rosetta stone because it carries so much information about the state of the universe at decoupling (Ade et al. 2016)[^ade-2016].
-- *Dark Ages*: After decoupling, baryonic matter consists almost entirely of neutral hydrogen and helium. Once the first generation of stars form, the dark ages come to an end with light from the stars, which re-ionizes the universe.
-- *Structure Formation*: Cold dark matter dominates the early stages of the formation of structure. Dark matter halos provide the scaffolding for hierarchical structure formation. The first generation of stars aggregate into galaxies, and galaxies into clusters. Massive stars end their lives in supernova explosions and spread through space heavy elements that have been created in their interiors, enabling formation of second generation stars surrounded by planets.
-- *Dark Energy Domination*: Dark energy (or a non-zero cosmological constant) eventually comes to dominate the expansion of the universe, leading to accelerated expansion.[^note-13] This expansion will be never-ending if the dark energy is in fact a cosmological constant.
+* *Quantum gravity*: Classical general relativity is expected to fail at early times, when quantum effects will be crucial in describing the gravitational degrees of freedom. There is considerable uncertainty regarding physics at this scale.
+* *Inflation*: A period of exponential, quasi-De Sitter expansion driven by an “inflaton” field (or fields), leading to a uniform, almost flat universe with Gaussian linear nearly scale invariant density perturbations. During inflation pre-existing matter and radiation are rapidly diluted; the universe is repopulated with matter and energy by the decay of the inflaton field into other fields at the end of inflation (“re-heating”).
+* *Big Bang Nucleosynthesis*: At $t \approx 1$ second, the constituents of the universe include neutrons, protons, electrons, photons, and neutrinos, tightly coupled and in local thermal equilibrium. Synthesis of light elements occurs during a burst of nuclear interactions that transpire as the universe falls from a temperature of roughly $10^9$ K to $10^8$ K after neutrinos fall out of equilibrium and consequent onset of neutron decay. The predicted light-element abundances depend on physical features of the universe at this time, such as the total density of baryonic matter and the baryon to photon ratio. Agreement between theory and observation for a specific baryon to photon ratio (Steigman 2007)[^steigman-2007] is a great success of the SM.
+* *Decoupling*: As the temperature drops below $\approx 4,000 K$, electrons become bound in stable atoms, and photons decouple from the matter with a black-body spectrum. With the expansion of the universe, the photons cool adiabatically but retain a black-body spectrum with a temperature $T \propto 1/R$. This “cosmic background radiation” (CBR) has been aptly called the cosmic Rosetta stone because it carries so much information about the state of the universe at decoupling (Ade et al. 2016)[^ade-2016].
+* *Dark Ages*: After decoupling, baryonic matter consists almost entirely of neutral hydrogen and helium. Once the first generation of stars form, the dark ages come to an end with light from the stars, which re-ionizes the universe.
+* *Structure Formation*: Cold dark matter dominates the early stages of the formation of structure. Dark matter halos provide the scaffolding for hierarchical structure formation. The first generation of stars aggregate into galaxies, and galaxies into clusters. Massive stars end their lives in supernova explosions and spread through space heavy elements that have been created in their interiors, enabling formation of second generation stars surrounded by planets.
+* *Dark Energy Domination*: Dark energy (or a non-zero cosmological constant) eventually comes to dominate the expansion of the universe, leading to accelerated expansion.[^note-13] This expansion will be never-ending if the dark energy is in fact a cosmological constant.
 
 ### 1.4 Status of the Standard Model
 
@@ -89,15 +90,15 @@ Although cosmology is generally seen as fitting into the general physics paradig
 
 The traditional issues of this kind (Bondi 1960; Ellis & Sciama 1972; Ellis 2002)[^bondi-1960][^ellis-2002][^ellis-1972] are
 
-- *Mach’s Principle*: the idea that the origin of inertia is due to the very distant matter in the universe (Barbour & Pfister 1995)[^barbour-1995], nowadays understood as being due to the fact that the vorticity *ω* of the universe is very low at present (it could have been otherwise);
-- *Olber’s Paradox*: the issue of why the sky is dark at night (Harrison 1984)[^harrison-1984], resolved by evolution of the universe together with the redshift factor of about 1000 since the surface of last scattering (which determines that the temperature of the night sky is the 2.73K of the CMB everywhere except for the small fraction of the sky covered by stars and galaxies)
-- *The Arrow of Time*: where does the arrow of time come from, if the underlying physics is time symmetric? This has to be due to special initial conditions at the start of the universe (Ellis 2007)[^ellis-2007]. This is related to the Sommerfeld outgoing radiation condition and Penrose’s Weyl curvature hypothesis (Penrose 2016)[^penrose-2016].
+* *Mach’s Principle*: the idea that the origin of inertia is due to the very distant matter in the universe (Barbour & Pfister 1995)[^barbour-1995], nowadays understood as being due to the fact that the vorticity *ω* of the universe is very low at present (it could have been otherwise);
+* *Olber’s Paradox*: the issue of why the sky is dark at night (Harrison 1984)[^harrison-1984], resolved by evolution of the universe together with the redshift factor of about 1000 since the surface of last scattering (which determines that the temperature of the night sky is the 2.73K of the CMB everywhere except for the small fraction of the sky covered by stars and galaxies)
+* *The Arrow of Time*: where does the arrow of time come from, if the underlying physics is time symmetric? This has to be due to special initial conditions at the start of the universe (Ellis 2007)[^ellis-2007]. This is related to the Sommerfeld outgoing radiation condition and Penrose’s Weyl curvature hypothesis (Penrose 2016)[^penrose-2016].
 
 In each case, global boundary conditions have an important effect on local physics. More recent ones relate to
 
-- *Nucleosynthesis*, where the course of nuclear reactions is determined by the $T(t)$ relation that is controlled by cosmological evolution (Steigman 2007)[^steigman-2007] (the temperature $T$ being a coarse grained variable with evolution determined by the average density *ρ* of matter in the universe through the Friedmann equation)
-- *Structure formation* due to gravitational instability (Mukhanov et al. 1992)[^mukhanov-1992], which is affected crucially by the expansion of the universe, which turns what would have been an exponential growth of inhomogeneity(in a static universe) to a power law growth. It is because of this effect that studies of structure such as the BAO and CMB anisotropies give us strong limits on the parameters of the background model (Ade et al. 2016)[^ade-2016].
-- *The Anthropic Principle*, discussed below (§4.1), whereby large-scale conditions in the universe (such as the value of the cosmological constant and the initial amplitude of inhomogeneities in the early universe) provide local conditions suitable for life to come into being.
+* *Nucleosynthesis*, where the course of nuclear reactions is determined by the $T(t)$ relation that is controlled by cosmological evolution (Steigman 2007)[^steigman-2007] (the temperature $T$ being a coarse grained variable with evolution determined by the average density *ρ* of matter in the universe through the Friedmann equation)
+* *Structure formation* due to gravitational instability (Mukhanov et al. 1992)[^mukhanov-1992], which is affected crucially by the expansion of the universe, which turns what would have been an exponential growth of inhomogeneity(in a static universe) to a power law growth. It is because of this effect that studies of structure such as the BAO and CMB anisotropies give us strong limits on the parameters of the background model (Ade et al. 2016)[^ade-2016].
+* *The Anthropic Principle*, discussed below (§4.1), whereby large-scale conditions in the universe (such as the value of the cosmological constant and the initial amplitude of inhomogeneities in the early universe) provide local conditions suitable for life to come into being.
 
 Relevant to all this is the idea of an “effective horizon”: the domain that has direct impact on structures existing on the Earth, roughly 1 Mpc co-moving sphere, see Ellis & Stoeger 2009. This is the part of the universe that actually has a significant effect on our history.
 
@@ -153,9 +154,9 @@ There is a distinctive form of underdetermination regarding the use of statistic
 
 This question arises in several concrete cases:
 
-- Existence of low CMB anisotropy power at high and angular scales relative to that predicted by the SM (Schwarz et al. 2016; Knight & Knox 2017)[^knight-2017][^schwarz-2016]
-- Existence of a CMB cold spot of substantial size (Zhang & Huterer 2010; Schwarz et al. 2016)[^schwarz-2016][^zhang-2010].
-- Disagreement about the value of the Hubble parameter as measured directly in the local region on the one hand, and as deduced from CMB anisotropies on the other (Luković et al. 2016; Bernal et al. 2016)[^bernal-2016][^luković-2016].
+* Existence of low CMB anisotropy power at high and angular scales relative to that predicted by the SM (Schwarz et al. 2016; Knight & Knox 2017)[^knight-2017][^schwarz-2016]
+* Existence of a CMB cold spot of substantial size (Zhang & Huterer 2010; Schwarz et al. 2016)[^schwarz-2016][^zhang-2010].
+* Disagreement about the value of the Hubble parameter as measured directly in the local region on the one hand, and as deduced from CMB anisotropies on the other (Luković et al. 2016; Bernal et al. 2016)[^bernal-2016][^luković-2016].
 
 How do we decide? This will depend on the particular measurement (see e.g., Kamionkowski & Loeb 1997; Marra et al. 2013)[^kamionkowski-1997][^marra-2013], but in general because of the uniqueness of the universe, we don’t know if these potential anomalies are real, pointing to serious problems with the models, or not real—just statistical flukes in the way the family of models differs from the one instance that we have at hand, the unique universe that actually exists. In all the physical sciences, this is a unique problem of cosmology.[^note-29]
 
@@ -183,9 +184,9 @@ Second, classical general relativity does not include quantum effects, which are
 
 In practice, cosmologists often take the physical state at the expected boundary of the domain of applicability of GR as the “initial state”. (For example, this might be taken as the state specified on a spatial hypersurface at a very early cosmic time. However, the domain of applicability of GR is not well understood, given uncertainty about quantum gravity.) Projecting observed features of the universe backwards leads to an initial state with three puzzling features:[^note-35]
 
-- *Uniformity*: The FLRW models have a finite particle horizon distance, much smaller than the scales at which we observe the CMB.[^note-36] Yet the isotropy of the CMB, among other observations, indicate that distant regions of the universe have uniform physical properties.
-- *Flatness*: An FLRW model close to the “flat” model, with nearly critical density at some specified early time is driven rapidly away from critical density under FLRW dynamics if $\Lambda = 0$ and $\rho+3p>0$. Given later observations, the initial state has to be *very* close to the flat model (or, equivalently, *very* close to critical density, $\Omega=1$) at very early times.[^note-37]
-- *Perturbations*: The SM includes density perturbations that are coherent on large scales and have a specific amplitude, constrained by observations. It is challenging to explain both properties dynamically. In the standard FLRW models, the perturbations have to be coherent on scales much larger than the Hubble radius at early times.[^note-38]
+* *Uniformity*: The FLRW models have a finite particle horizon distance, much smaller than the scales at which we observe the CMB.[^note-36] Yet the isotropy of the CMB, among other observations, indicate that distant regions of the universe have uniform physical properties.
+* *Flatness*: An FLRW model close to the “flat” model, with nearly critical density at some specified early time is driven rapidly away from critical density under FLRW dynamics if $\Lambda = 0$ and $\rho+3p>0$. Given later observations, the initial state has to be *very* close to the flat model (or, equivalently, *very* close to critical density, $\Omega=1$) at very early times.[^note-37]
+* *Perturbations*: The SM includes density perturbations that are coherent on large scales and have a specific amplitude, constrained by observations. It is challenging to explain both properties dynamically. In the standard FLRW models, the perturbations have to be coherent on scales much larger than the Hubble radius at early times.[^note-38]
 
 On a more phenomenological approach, the gravitational degrees of freedom of the initial state could simply be chosen to fit with later observations, but many proposed “theories of initial conditions” aim to account for these features based on new physical principles. The theory of inflation discussed below aims to explain these issues.
 
@@ -249,10 +250,10 @@ In many familiar cases, our past experience is a good guide to when an apparent 
 
 There are four main responses to fine-tuning:
 
-- *Empiricist Denial*: This response follows Hume in denying that a clear problem has even been identified. One form of this response challenges appeals to probability, undermining the claim that there are unexplained coincidences. Alternatively, fine-tuning is taken to reveal that the laws alone are not sufficient to account for some features of nature; these features are properly explained by the laws in conjunction with various contingent facts.
-- *Designer*: Newton famously argued, for example, that the stability of the solar system provides evidence of providential design. For the hypothesized Designer to be supported by fine-tuning evidence, we require some way of specifying what kind of universe the Designer is likely to create; only such a specific Design hypothesis, based in some theory of the nature of the Designer, can offer an explanation of fine-tuning.
-- *New Physics*: The fine-tuning can be eliminated by modifying physical theory in a variety of ways: altering the dynamical laws, introducing new constraints on the space of physical possibilities (or possible values of the constants of nature), etc.
-- *Multiverse*: Fine-tuning is explained as a result of selection, from among a large space of possible universes (or multiverse).
+* *Empiricist Denial*: This response follows Hume in denying that a clear problem has even been identified. One form of this response challenges appeals to probability, undermining the claim that there are unexplained coincidences. Alternatively, fine-tuning is taken to reveal that the laws alone are not sufficient to account for some features of nature; these features are properly explained by the laws in conjunction with various contingent facts.
+* *Designer*: Newton famously argued, for example, that the stability of the solar system provides evidence of providential design. For the hypothesized Designer to be supported by fine-tuning evidence, we require some way of specifying what kind of universe the Designer is likely to create; only such a specific Design hypothesis, based in some theory of the nature of the Designer, can offer an explanation of fine-tuning.
+* *New Physics*: The fine-tuning can be eliminated by modifying physical theory in a variety of ways: altering the dynamical laws, introducing new constraints on the space of physical possibilities (or possible values of the constants of nature), etc.
+* *Multiverse*: Fine-tuning is explained as a result of selection, from among a large space of possible universes (or multiverse).
 
 In the next section we discuss the last response in more detail; see §3 for further discussion of the third response.
 
@@ -300,20 +301,16 @@ Finally, a key issue is what scope do we expect our theories to have. Ellis (201
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cosmology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cosmology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cosmology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/cosmology/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cosmology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cosmology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cosmology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/cosmology/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hossenfelder, Sabine, 2013, [“What do most physicists work on?”](http://backreaction.blogspot.co.za/2013/05/what-do-most-physicists-work-on.html), blog post in BackRe(Action), 8 May 2013.
-- [BKL singularity](https://en.wikipedia.org/w/index.php?title=BKL_singularity&oldid=799333893), Wikipedia
+* Hossenfelder, Sabine, 2013, [“What do most physicists work on?”](http://backreaction.blogspot.co.za/2013/05/what-do-most-physicists-work-on.html), blog post in BackRe(Action), 8 May 2013.
+* [BKL singularity](https://en.wikipedia.org/w/index.php?title=BKL_singularity&oldid=799333893), Wikipedia
 
 ## Related Entries
 
-confirmation | fine-tuning | laws of nature | space and time: singularities and black holes | time: thermodynamic asymmetry in | underdetermination, of scientific theories
+[confirmation](../c/confirmation.md) | [fine-tuning](../f/fine-tuning.md) | [laws of nature](../l/laws-of-nature.md) | [space and time: singularities and black holes](../s/spacetime-singularities.md) | [time: thermodynamic asymmetry in](../t/time-thermo.md) | [underdetermination, of scientific theories](../s/scientific-underdetermination.md)
 
 ### Acknowledgments
 
@@ -507,9 +504,9 @@ similarly, textbook discussions of the singularity theorems (such as Wald 1984: 
 
 [^colyvan-2005]: Colyvan, Mark, Jay L. Garfield, and Graham Priest, 2005, “Problems with the Argument from Fine Tuning”, *Synthese*, 145(3): 325–338. doi:10.1007/s11229-005-6195-0
 
-[^crupi-2013]: Crupi, Vincenzo, 2013 [2016], “Confirmation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/confirmation/](https://plato.stanford.edu/archives/win2016/entries/confirmation/)>
+[^crupi-2013]: Crupi, Vincenzo, 2013 [2016], “Confirmation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/confirmation/](../c/confirmation.md)>
 
-[^curiel-2009]: Curiel, Erik and Peter Bokulich, 2009 [2012], “Singularities and Black Holes”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/spacetime-singularities/](https://plato.stanford.edu/archives/fall2012/entries/spacetime-singularities/)>
+[^curiel-2009]: Curiel, Erik and Peter Bokulich, 2009 [2012], “Singularities and Black Holes”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/spacetime-singularities/](../s/spacetime-singularities.md)>
 
 [^dicke-1961]: Dicke, R.H., 1961, “Dirac’s Cosmology and Mach's Principle”, *Nature*, 192: 440–441.
 
@@ -675,7 +672,7 @@ similarly, textbook discussions of the singularity theorems (such as Wald 1984: 
 
 [^smith-2014]: Smith, George E., 2014, “Closing the Loop”, in Zvi Biener and Eric Schliesser (eds), *Newton and Empiricism*, Oxford: Oxford University Press, pages 262–351. doi:10.1093/acprof:oso/9780199337095.003.0011
 
-[^stanford-2009]: Stanford, P. Kyle, 2009 [2016], “Underdetermination of Scientific Theory”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/scientific-underdetermination/](https://plato.stanford.edu/archives/spr2016/entries/scientific-underdetermination/)>
+[^stanford-2009]: Stanford, P. Kyle, 2009 [2016], “Underdetermination of Scientific Theory”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/scientific-underdetermination/](../s/scientific-underdetermination.md)>
 
 [^stanford-2006]: –––, 2006, *Exceeding Our Grasp: Science, History, and the Problem of Unconceived Alternatives*, Oxford: Oxford University Press. doi:10.1093/0195174089.001.0001
 

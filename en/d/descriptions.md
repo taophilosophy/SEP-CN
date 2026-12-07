@@ -1,4 +1,5 @@
 # Descriptions
+
 **First published Tue Mar 2, 2004; substantive revision Wed Sep 21, 2022**
 
 *Ludlow, Peter*
@@ -14,7 +15,7 @@ Ordinarily, when philosophers talk about descriptions, they have two kinds of ex
 Second, it is arguable that there are many expressions having surface forms quite different from ‘the *F*’ or ‘an *F*’ that could count as being descriptions. For example, it seems quite plausible that possessives like ‘my father’ are descriptions (as in ‘the father of me’). Russell also proposed that ordinary proper names could be construed as definite descriptions in disguise. Thus a name like ‘Aristotle’ might be taken as shorthand for ‘the student of Plato who taught Alexander, wrote The Nichomachean Ethics etc.’. Furthermore, as we will see, it has been argued that pronouns like ‘it’ might “stand proxy” for descriptions. So, for example, the pronoun in (1) might be taken to stand proxy for the corresponding definite description (indicated by square brackets) in (1′).
 
 > (1) A man came in the room. He turned on the TV.
-
+>
 > (1′) A man came in the room. [The man who came in the room] turned on the TV.
 
 Similarly, Ludlow (2001)[^ludlow-2001] suggested that temporal anaphors like ‘then’ and modal anaphors like ‘that’ (in ‘that would have been unfortunate’) are descriptions in disguise.
@@ -26,13 +27,13 @@ Finally, as noted above, some recent analyses of descriptions have converged on 
 The key idea of Russell’s proposal is that a sentence like (2) containing an indefinite description, is understood to have the logical form in (2′),
 
 > (2) An *F* is *G*.
-
+>
 > (2′) ∃*x*(*Fx* & *Gx*)
 
 and a sentence like (3) containing a definite description is understood to have the logical form in (3′).
 
 > (3) The *F* is *G*.
-
+>
 > (3′) ∃*x*(*Fx* & ∀y(*Fy* → x=y) & *Gx*)
 
 Boiled down to its simplest non-technical form, the idea is that an expression of the form in (3) is shorthand for the conjunction of three claims:
@@ -60,7 +61,7 @@ Consider a negative existential sentence like (4).
 Because definite descriptions are devices of quantification on Russell’s view, they can enter into scope relations with other operators—in this case, for example, negation. Accordingly, there is a kind of ambiguity in (4): on one reading it can be interpreted as asserting that it is not the case that the present king of France exists, while on another reading it can be interpreted as asserting, about the present king of France, that he doesn't exist. These two reading can be captured by a difference in logical form, i.e., by representing the difference using the following two logical forms.
 
 > (4a) not ([the *x*: *x* is a present king of France] *x* exists)
-
+>
 > (4b) [the *x*: *x* is a present king of France] not (*x* exists)
 
 Here we are using the *restricted quantifier* notation adopted in Neale (1990)[^neale-1990]. So for example, we read:
@@ -115,9 +116,9 @@ At best the Russellian can argue that others are in the same boat here. Consider
 
 On the face of it then, a naïve application of the descriptive theory of names faces some serious difficulties. Devitt and Sterelney (1998, 48 ff.) catalogue them as follows:
 
-- *The principled basis objection*. There are a number of different descriptions that people might associate with a name like ‘Aristotle’. An historian might favor the description of ‘the teacher of Alexander the Great’, a Catholic Church historian might know him under the description of ‘the leading influence on Saint Aquinas’, some philosophers might know him under the description of ‘the pupil of Plato and author of *The Metaphysics* and *The Nichomachean Ethics*’, Plato himself might have known him under the description ‘the obnoxious student of mine.’ Which of these descriptions is the correct one, what is the principled basis that determines which description is correct?
-- *The unwanted ambiguity objection*. Suppose that we respond to the principled basis objection by letting many flowers bloom. That is, suppose we argue that there is no single correct description associated with the name but there are many. We now run into the teeth of the problem of unwanted ambiguity. Are there really that many different names, each corresponding to an different description? If so, why does ‘Aristotle was Aristotle’ seem so much less informative than ‘the teacher of Alexander the Great was the leading influence on Saint Aquinas’?
-- *The unwanted necessity objection*. Consider a sentence like ‘Aristotle taught Alexander the Great’. This seems to be a contingent claim—one that is true but matters could have gone otherwise. Aristotle could have decided it was immoral to take the position, or Phillip of Macedonia could have decided that Aristotle was not the best tutor for his young Alexander. We can imagine numerous possible worlds in which the sentence turns out to be false (unlike necessary claims like ‘5+7=12’ which appear to be true in every possible world). But now consider this sentence with the description unpacked. We get something like ‘The pupil of Plato and teacher of Alexander the Great taught Alexander the Great’, and it seems that this would have to be true in every world in which someone satisfies the relevant description. The problem is that the Russellian analysis seems to turn a contingent proposition into a necessary proposition.
+* *The principled basis objection*. There are a number of different descriptions that people might associate with a name like ‘Aristotle’. An historian might favor the description of ‘the teacher of Alexander the Great’, a Catholic Church historian might know him under the description of ‘the leading influence on Saint Aquinas’, some philosophers might know him under the description of ‘the pupil of Plato and author of *The Metaphysics* and *The Nichomachean Ethics*’, Plato himself might have known him under the description ‘the obnoxious student of mine.’ Which of these descriptions is the correct one, what is the principled basis that determines which description is correct?
+* *The unwanted ambiguity objection*. Suppose that we respond to the principled basis objection by letting many flowers bloom. That is, suppose we argue that there is no single correct description associated with the name but there are many. We now run into the teeth of the problem of unwanted ambiguity. Are there really that many different names, each corresponding to an different description? If so, why does ‘Aristotle was Aristotle’ seem so much less informative than ‘the teacher of Alexander the Great was the leading influence on Saint Aquinas’?
+* *The unwanted necessity objection*. Consider a sentence like ‘Aristotle taught Alexander the Great’. This seems to be a contingent claim—one that is true but matters could have gone otherwise. Aristotle could have decided it was immoral to take the position, or Phillip of Macedonia could have decided that Aristotle was not the best tutor for his young Alexander. We can imagine numerous possible worlds in which the sentence turns out to be false (unlike necessary claims like ‘5+7=12’ which appear to be true in every possible world). But now consider this sentence with the description unpacked. We get something like ‘The pupil of Plato and teacher of Alexander the Great taught Alexander the Great’, and it seems that this would have to be true in every world in which someone satisfies the relevant description. The problem is that the Russellian analysis seems to turn a contingent proposition into a necessary proposition.
 
 Searle (1958, 1969; 162 ff.) offers some modifications designed to overcome these difficulties with the descriptive theory of names. Consider a name like ‘Socrates’. Is it really part of the meaning of that name that its bearer drank hemlock, taught Plato and did all of the other things that we are told that he did when we study the history of philosophy? Searle suggests that we needn’t associate the meaning of a name with a description that contains all of these elements—it might be enough that most of them hold, or that a suitably weighted bundle of them hold. (Other versions of this idea were proposed in Strawson (1959; 180 ff.) and Wilson (1959)[^wilson-1959].)
 
@@ -163,7 +164,7 @@ In spite of the great force of Kripke’s criticism of the descriptive theory of
 
 Still, from a linguistic point of view, we should note that there are features of names in natural language that make them appear to be similar to descriptions. Names can take determiners like ‘a’ and ‘the’ (indeed in some languages they routinely do so), which suggests that they are behaving more like nouns than like saturated referring expression. Indeed it is a widespread linguistic analysis of names that they have possibly empty determiner positions, so that a name like Aristotle has at a minimum the following structure, which represents a syntactic structure for a determiner phrase having an empty determiner and the noun ‘Aristotle’ as constituents:
 
-> [_{DP} [_{Det} ∅ ] [_{N} Aristotle]]
+> [<sub>DP</sub> [<sub>Det</sub> ∅ ] [<sub>N</sub> Aristotle]]
 
 In addition, Burge (1973)[^burge-1973] offered a number of arguments in support of the idea that names really are predicates, and further support has come from Hornsby (1976)[^hornsby-1976], Larson and Segal (1995) and Eluguardo (2002)[^eluguardo-2002]. (But see Boer (1975), Bach (1987)[^bach-1987], and Higginbotham (1988)[^higginbotham-1988] for criticism.)
 
@@ -341,10 +342,10 @@ The interesting conceptual issue that arises, whether we opt for standard DRT ac
 
 Not everyone has seen DRT theory and choice functions in this light. Kratzer (1995)[^kratzer-1995] maintained that the choice function provided something like a referential interpretation of an indefinite, here understood as a “pointing gesture within the mind of the speaker,” but as Winter points out this raises some difficult methodological issues, and in the view of Ludlow and Neale (1991) this amounts to a conflation of the notions of referentiality and specificity, and a further confusion about the nature of specificity. On their view, using an expression with a particular individual in mind is not the same thing as referring to that individual. For example, according to Ludlow and Neale, there are a number of possible uses to which we can put indefinite descriptions, including referential uses, specific uses, definite uses, and purely existential uses. To understand this distinction, consider the following cases.
 
-- *Referential use*. A teacher announces the following to the class, with a single red haired student in the front row. “I’m not going to name names, but I have good reason to believe that red haired student in the front row cheated on yesterday’s exam.” In this case the teacher has singular grounds for the utterance, and is communicating directly to the audience the identity of the individual that serves as the grounds for the utterance.
-- *Specific use*. In this case the teacher has singular grounds, and wishes to communicate that fact to the audience, but does not wish to communicate the identity of the cheater to the class. “I’m sorry to announce that yesterday I witnessed a student cheating on the exam.”
-- *Definite use*: In this case the teacher knows that there must have been a unique cheater, but does not know the identity of the cheater and hence does not have singular grounds for the utterance and accordingly is not in a position to communicate the identity of the cheater except under extraordinary circumstances. “I have statistical evidence that a student cheated on the exam. Fortunately there only appears to be one cheater.”
-- *Purely quantificational use*: In this instance not only does the teacher fail to know the identity of the cheater, but also fails to know whether or not there was a unique cheater (perhaps there were several). “I have evidence that a student cheated on the exam. The answer sheet was stolen from my office. Hopefully, there was only one student involved. We will know more pending an investigation.”
+* *Referential use*. A teacher announces the following to the class, with a single red haired student in the front row. “I’m not going to name names, but I have good reason to believe that red haired student in the front row cheated on yesterday’s exam.” In this case the teacher has singular grounds for the utterance, and is communicating directly to the audience the identity of the individual that serves as the grounds for the utterance.
+* *Specific use*. In this case the teacher has singular grounds, and wishes to communicate that fact to the audience, but does not wish to communicate the identity of the cheater to the class. “I’m sorry to announce that yesterday I witnessed a student cheating on the exam.”
+* *Definite use*: In this case the teacher knows that there must have been a unique cheater, but does not know the identity of the cheater and hence does not have singular grounds for the utterance and accordingly is not in a position to communicate the identity of the cheater except under extraordinary circumstances. “I have statistical evidence that a student cheated on the exam. Fortunately there only appears to be one cheater.”
+* *Purely quantificational use*: In this instance not only does the teacher fail to know the identity of the cheater, but also fails to know whether or not there was a unique cheater (perhaps there were several). “I have evidence that a student cheated on the exam. The answer sheet was stolen from my office. Hopefully, there was only one student involved. We will know more pending an investigation.”
 
 According to Ludlow and Neale, it is implausible to think that all of these uses can be chalked up to semantic facts. In each case, the proposition expressed is argued to be that which would be expressed if the indefinite determiner were replaced by the existential quantifier. The different uses of descriptions then stem from the application of Gricean principles of conversational implicature to what was literally said.
 
@@ -383,14 +384,14 @@ Does this whole debate come down to a case of intuition swapping? Thomason (1990
 But truth value judgments for cases like this are extremely sensitive. Lasersohn (1993)[^lasersohn-1993], von Fintel (2004)[^fintel-2004], Yablo (2006, 2009)[^yablo-2006][^yablo-2009] and Schoubye (2009, 2011)[^schoubye-2009][^schoubye-2011] have collected a number of examples where subtle changes to the example give rise to different judgments of truth value. Consider the following minimal pairs, where the examples marked with ‘#’ indicate ambivalence about assigning a truth value, and ‘F’ indicates it is more plausible to assign a value of falsehood.
 
 > | (34) | a. | # The present king of France is bald. |
-> | --- | --- | --- |
-> |   | b. | F The present king of France is a bald Nazi. |
+> | ---- | -- | ------------------------------------- |
+> | | b. | F The present king of France is a bald Nazi. |
 > | (35) | a. | # The present king of France is sitting in a chair. |
-> |   | b. | F The present king of France is sitting that chair. |
+> | | b. | F The present king of France is sitting that chair. |
 > | (36) | a. | # The present king of France read *Anna Karenina*. |
-> |   | b. | F The present king of France wrote *Anna Karenina*. |
+> | | b. | F The present king of France wrote *Anna Karenina*. |
 > | (37) | a. | # The present king of France heard about Goldbach’s conjecture. |
-> |   | b. | F The present king of France proved Goldbach’s conjecture. |
+> | | b. | F The present king of France proved Goldbach’s conjecture. |
 
 Von Fintel and Yablo offer an explanation for these minimal pairs that draws upon the nature of belief revision. Their idea is that the false presupposition is added to the evaluator’s set of beliefs and is tested against that set of beliefs. So, if we test ‘The king of France read Anna Karenina’ against a typical set of beliefs, there is no clash with existing beliefs. But if we test ‘The king of France wrote *Anna Karenina*’ against this set of beliefs, we get a clash. These are the cases where we judge the sentence false.
 
@@ -555,7 +556,7 @@ There are circumstances in which the Russellian gloss in (57) is true, but (56) 
 Schoubye’s (2011)[^schoubye-2011] solution to all these cases bears notice. He argues that the problem can be avoided if we distinguish between the sentence itself, the presupposition, and what is asserted. So, for example, for a sentence like ‘The *F* is *G*’ we have the following:
 
 > | Sentence: | the *F* is *G* |
-> | --- | --- |
+> | --------- | -------------- |
 > | Presupposition: | ∃*x*(*Fx* & ∀*y*(*Fy* → *x*=*y*) & *Gx*) |
 > | Assertion: | *Gx* |
 
@@ -598,8 +599,8 @@ For linguists it is now standard to think of indefinite descriptions following t
 Fara (2001)[^fara-2001] pursued the possibility that *all* uses of definite descriptions are predicational—even descriptions in subject position. The idea is that if I say ‘The present King of France is bald’, I am saying something like the following: some *x* is such that *x* is the unique present king of France and *x* is bald. The interesting riff here is the notion that the uniqueness condition is built into the predicate. Extending the Sharvy (1980)[^sharvy-1980] analysis of plural descriptions, we get the following, where *F* is the set of all *F*s, or the mass of all substance that is *F* (the vertical strokes before ad after and after the expression indicate that we are talking about the semantic value, or meaning, of the bordered expression):
 
 > | (63) | \|\|an *F*\|\| = *F* |
-> | --- | --- |
-> |   | \|\|the *F*\|\| = {*x*: *x* ∈ *F* & ∀*y*(*y*∈*F* → *y*≤*x*)} |
+> | ---- | -------------------- |
+> | | \|\|the *F*\|\| = {*x*: *x* ∈ *F* & ∀*y*(*y*∈*F* → *y*≤*x*)} |
 
 But again we might consider collapsing the distinction between definite and indefinite descriptions here, and say that there is a single rule that interprets all descriptions—definite, indefinite, singular, plural, mass, or generic—as predicates. When we supplement this with the rejection of the uniqueness/maximality clause we get this result:
 
@@ -663,19 +664,15 @@ A close study of the syntax and semantics of natural language suggests that cons
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descriptions). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descriptions/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descriptions&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descriptions/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descriptions" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descriptions/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descriptions&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descriptions/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Parsons, T., 1978. “[Pronouns as Paraphrases](http://philosophy.ucla.edu/wp-content/uploads/2016/10/Pronouns-as-Paraphrases-1.pdf),” manuscript, University of Massachusetts, Amherst.
+* Parsons, T., 1978. “[Pronouns as Paraphrases](http://philosophy.ucla.edu/wp-content/uploads/2016/10/Pronouns-as-Paraphrases-1.pdf),” manuscript, University of Massachusetts, Amherst.
 
 ## Related Entries
 
-anaphora | discourse representation theory | logical constructions | logical form | names | nonexistent objects | reference | rigid designators | Russell, Bertrand
+[anaphora](../a/anaphora.md) | [discourse representation theory](../d/discourse-representation-theory.md) | [logical constructions](../l/logical-construction.md) | [logical form](../l/logical-form.md) | [names](../n/names.md) | [nonexistent objects](../n/nonexistent-objects.md) | [reference](../r/reference.md) | [rigid designators](../r/rigid-designators.md) | [Russell, Bertrand](../r/russell.md)
 
 ### Acknowledgments
 

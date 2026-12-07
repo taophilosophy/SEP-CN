@@ -2,17 +2,13 @@
 
 > （《artificial-intelligence》词条补充材料，源：plato.stanford.edu/entries/artificial-intelligence/bayesian-nets.html）
 
-#### Supplement to Artificial Intelligence
+## Supplement to Artificial Intelligence
 
 ## Bayesian Nets
 
 To explain Bayesian networks, and to provide a contrast between Bayesian probabilistic inference, and argument-based approaches that are likely to be attractive to classically trained philosophers, let us build upon the example of Barolo introduced above. Suppose that we want to compute the posterior probability of the guilt of our murder suspect, Mr. Barolo, from observed evidence. We have three Boolean variables in play: *Guilty*, *Weapon*, and *Intuition*. *Weapon* is true or false based on whether or not a murder weapon (the knife, recall) belonging to Barolo is found at the scene of the bloody crime. The variable *Intuition* is true provided that the very experienced detective in charge of the case, Holmes, has an intuition, without examining any physical evidence in the case, that Barolo is guilty; $\lnot$*intuition* holds just in case Holmes has no intuition either way. Here is a table that holds all the (eight) atomic events in the scenario so far:
 
-|   | *weapon* | $\lnot$*weapon* |   |   |
-| --- | --- | --- | --- | --- |
-|   | *intuition* | $\lnot$*intuition* | *intuition* | $\lnot$*intuition* |
-| *guilty* | 0.208 | 0.016 | 0.072 | 0.008 |
-| $\lnot$*guilty* | 0.013 | 0.063 | 0.134 | 0.486 |
+<table> <tr> <td></td> <td colspan="2"><i>weapon</i></td> <td colspan="2">$\lnot$<i>weapon</i></td> </tr> <tr> <td></td> <td><i>intuition</i></td> <td>$\lnot$<i>intuition</i></td> <td><i>intuition</i></td> <td>$\lnot$<i>intuition</i></td> </tr> <tr> <td><i>guilty</i></td> <td>0.208</td> <td>0.016</td> <td>0.072</td> <td>0.008</td> </tr> <tr> <td>$\lnot$<i>guilty</i></td> <td>0.013</td> <td>0.063</td> <td>0.134</td> <td>0.486</td> </tr> </table>
 
 *Joint Distribution for $\mathbf{P}(\Guilty,\Weapon,\Intuition)$*
 
@@ -51,7 +47,6 @@ Plugging in the values from the Bayes net into the equation gives us:
 $$\begin{aligned} &P\Big(guilty, \lnot weapon, \lnot intuition, PriceTChina =5\Big) \\ &\qquad\qquad= 0.304 \times 0.26 \times 0.08 \times 0.40\\ &\qquad\qquad= 0.0025 \end{aligned}$$
 
 Earlier, we observed that the full joint distribution can be used to infer an answer to queries about the domain. Given this, it follows immediately that Bayesian networks have the same power. But in addition, there are much more efficient methods over such networks for answering queries. These methods, and increasing the expressivity of networks toward the first-order case, are outside the scope of the present entry. Readers are directed to *AIMA*, or any of the other textbooks affirmed in this entry.[^note-b2]
-
 
 ## Notes（原文脚注，引自主文）
 

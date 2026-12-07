@@ -1,4 +1,5 @@
 # Christian von Ehrenfels
+
 **First published Thu May 28, 2015; substantive revision Fri Jun 6, 2025**
 
 *Rollinger, Robin, Ierna, Carlo*
@@ -27,7 +28,7 @@ It is likely that Ehrenfels’ musical interests, particularly Wagner’s music 
 
 The fundamental question with which Ehrenfels begins is the following: “Is a melody (i) a mere sum [*Zusammenfassung*] of elements, or (ii) something novel in relation to this sum, something that certainly goes hand in hand with but is distinguishable from the sum of elements?” (Ehrenfels 1890, tr. Smith 1988, 83)[^ehrenfels-1890][^smith-1988] According to Ehrenfels, insofar as Mach spoke of *Gestalten* as objects of sensation, he could not have considered them as “mere sum of elements”, but rather as something new. Indeed, Stumpf had formulated a similar conclusion, claiming that with fusion the simple elements in sensation appear as parts of one greater whole: “the qualities are not in the least changed [… ] but a new relation is introduced between them, which establishes a closer unity than that between members of a mere sum” (Stumpf 1890, 64)[^stumpf-1890]. According to Ehrenfels, as soon as one is committed to the idea that something other than the sum of the tones makes up the melody, “one has in effect accepted what we call the tonal *Gestalt*” (Ehrenfels 1890; Smith 1988, 91)[^ehrenfels-1890][^smith-1988]. More precisely:
 
-> Let us suppose, on the one hand, that the series of tones *t*₁, *t*₂, *t*₃, …, *t*_{*n*}, on being sounded, is apprehended by a conscious subject *S* as a tonal *Gestalt* (so that the memory-images of all the tones are simultaneously present to him); and let us suppose also that the sum of these *n* tones, each with its particular temporal determination, is brought to presentation by n unities of consciousness in such a way that each of these *n* individuals has in his consciousness only one single tone-presentation. Then the question arises whether the consciousness *S*, in apprehending the melody, brings more to his presentation than the *n* distinct individuals taken together. (Ehrenfels 1890; Smith 1988, 85)[^ehrenfels-1890][^smith-1988]
+> Let us suppose, on the one hand, that the series of tones *t*₁, *t*₂, *t*₃, …, *t*<sub>*n*</sub>, on being sounded, is apprehended by a conscious subject *S* as a tonal *Gestalt* (so that the memory-images of all the tones are simultaneously present to him); and let us suppose also that the sum of these *n* tones, each with its particular temporal determination, is brought to presentation by n unities of consciousness in such a way that each of these *n* individuals has in his consciousness only one single tone-presentation. Then the question arises whether the consciousness *S*, in apprehending the melody, brings more to his presentation than the *n* distinct individuals taken together. (Ehrenfels 1890; Smith 1988, 85)[^ehrenfels-1890][^smith-1988]
 
 Ehrenfels argues that a *Gestalt* is more (or at least other) than the sum of its parts, which helps to explain how people can remember melodies without having absolute pitch and in different keys, which would be incompatible with the view of melodies as mere sums of tones (Ehrenfels 1890; Smith 1988, 90 ff.)[^ehrenfels-1890][^smith-1988]. Based on these preliminary observations and the rejection of simplistic objections, Ehrenfels introduces his definition of a *Gestalt*:
 
@@ -176,20 +177,16 @@ The notion of *Gestalt*, to the contrary, obtained great influence also beyond t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ehrenfels). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ehrenfels/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ehrenfels&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ehrenfels/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ehrenfels" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ehrenfels/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ehrenfels&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ehrenfels/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ehrenfels’ page](http://gams.uni-graz.at/archive/objects/context:bag/methods/sdef:Context/get?mode=generation1-ehrenfels), at the Franz Brentano Archiv Graz, in German.
-- [Ehrenfels](http://www.zeno.org/nid/20001820338), entry in Rudolf Eisler, Philosophen–Lexikon, Berlin: Mittler, 1912.
+* [Ehrenfels’ page](http://gams.uni-graz.at/archive/objects/context:bag/methods/sdef:Context/get?mode=generation1-ehrenfels), at the Franz Brentano Archiv Graz, in German.
+* [Ehrenfels](http://www.zeno.org/nid/20001820338), entry in Rudolf Eisler, Philosophen–Lexikon, Berlin: Mittler, 1912.
 
 ## Related Entries
 
-Brentano, Franz | Husserl, Edmund | intentionality | Mach, Ernst | Meinong, Alexius | Stumpf, Carl | value theory
+[Brentano, Franz](../b/brentano.md) | [Husserl, Edmund](../h/husserl.md) | [intentionality](../i/intentionality.md) | [Mach, Ernst](../e/ernst-mach.md) | [Meinong, Alexius](../m/meinong.md) | [Stumpf, Carl](../s/stumpf.md) | [value theory](../v/value-theory.md)
 
 ### Acknowledgments
 

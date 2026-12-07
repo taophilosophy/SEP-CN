@@ -1,4 +1,5 @@
 # Evolutionary Epistemology
+
 **First published Thu Jan 11, 2001; substantive revision Tue Jan 21, 2020**
 
 *Bradie, Michael, Harms, William*
@@ -130,30 +131,11 @@ In the simplest version, the model is constructed as follows: We imagine that th
 
 Since players will be both sender and receiver, they must have a strategy for each situation. There are sixteen such strategies, and we suppose them to be either inherited (or learned) from biological parents, or imitated on the basis of perceived success in terms of points earned. Strategies $I_1$ and $I_2$ are signaling systems, in that if both players play the same one of these two strategies they will always get their payoff. $I_3$ and $I_4$ are anti-signaling strategies, which result in consistent miscoordination, though they do well against each other. All of the other strategies involve $S_3, S_4, R_3$, or $R_4$, which results in the same act being performed no matter what the external state is.
 
-|   | *Sender Strategies* |
-| --- | --- |
-| $S_1$ | Send $M_1$ if $T_1$; $M_2$ if $T_2$ |
-| $S_2$ | Send $M_2$ if $T_1$; $M_1$ if $T_2$ |
-| $S_3$ | Send $M_1$ if $T_1$ or $T_2$ |
-| $S_4$ | Send $M_2$ if $T_1$ or $T_2$ |
+<table> <tr> <td></td> <td><em>Sender Strategies</em></td></tr> <tr> <td>$S_1$</td> <td>Send $M_1$ if $T_1$; $M_2$ if $T_2$</td> </tr> <tr> <td>$S_2$</td> <td>Send $M_2$ if $T_1$; $M_1$ if $T_2$</td> </tr> <tr> <td>$S_3$</td> <td>Send $M_1$ if $T_1$ or $T_2$</td> </tr> <tr> <td>$S_4$</td> <td>Send $M_2$ if $T_1$ or $T_2$</td> </tr> </table>
 
-|   | *Receiver Strategies* |
-| --- | --- |
-| $R_1$ | Do $A_1$ if $M_1$; $A_2$ if $M_2$ |
-| $R_2$ | Do $A_2$ if $M_1$; $A_1$ if $M_2$ |
-| $R_3$ | Do $A_1$ for $M_1$ or $M_2$ |
-| $R_4$ | Do $A_2$ for $M_1$ or $M_2$ |
+<table> <tr> <td></td> <td><em>Receiver Strategies</em></td></tr> <tr> <td>$R_1$</td> <td>Do $A_1$ if $M_1$; $A_2$ if $M_2$</td> </tr> <tr> <td>$R_2$</td> <td>Do $A_2$ if $M_1$; $A_1$ if $M_2$</td> </tr> <tr> <td>$R_3$</td> <td>Do $A_1$ for $M_1$ or $M_2$</td> </tr> <tr> <td>$R_4$</td> <td>Do $A_2$ for $M_1$ or $M_2$</td> </tr> </table>
 
-| *Complete Strategies* |   |   |   |   |
-| --- | --- | --- | --- | --- |
-| $I_1$: | $S_1,R_1$ |   | $I_9$: | $S_3,R_1$ |
-| $I_2$: | $S_2,R_2$ |   | $I_{10}$: | $S_3,R_2$ |
-| $I_3$: | $S_1,R_2$ |   | $I_{11}$: | $S_3,R_3$ |
-| $I_4$: | $S_2,R_1$ |   | $I_{12}$: | $S_3,R_4$ |
-| $I_5$: | $S_1,R_3$ |   | $I_{13}$: | $S_4,R_1$ |
-| $I_6$: | $S_2,R_3$ |   | $I_{14}$: | $S_4,R_2$ |
-| $I_7$: | $S_1,R_4$ |   | $I_{15}$: | $S_4,R_3$ |
-| $I_8$: | $S_2,R_4$ |   | $I_{16}$: | $S_4,R_4$ |
+<table> <tr> <td colspan="5" class="center"><em>Complete Strategies</em></td></tr> <tr> <td>$I_1$:</td> <td>$S_1,R_1$</td> <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>$I_9$:</td> <td>$S_3,R_1$</td> </tr> <tr> <td>$I_2$:</td> <td>$S_2,R_2$</td> <td>&nbsp;</td> <td>$I_{10}$:</td> <td>$S_3,R_2$</td> </tr> <tr> <td>$I_3$:</td> <td>$S_1,R_2$</td> <td>&nbsp;</td> <td>$I_{11}$:</td> <td>$S_3,R_3$</td> </tr> <tr> <td>$I_4$:</td> <td>$S_2,R_1$</td> <td>&nbsp;</td> <td>$I_{12}$:</td> <td>$S_3,R_4$</td> </tr> <tr> <td>$I_5$:</td> <td>$S_1,R_3$</td> <td>&nbsp;</td> <td>$I_{13}$:</td> <td>$S_4,R_1$</td> </tr> <tr> <td>$I_6$:</td> <td>$S_2,R_3$</td> <td>&nbsp;</td> <td>$I_{14}$:</td> <td>$S_4,R_2$</td> </tr> <tr> <td>$I_7$:</td> <td>$S_1,R_4$</td> <td>&nbsp;</td> <td>$I_{15}$:</td> <td>$S_4,R_3$</td> </tr> <tr> <td>$I_8$:</td> <td>$S_2,R_4$</td> <td>&nbsp;</td> <td>$I_{16}$:</td> <td>$S_4,R_4$</td> </tr> </table>
 
 Simulation results showed that virtually all initial population distributions become dominated by one or the other of the two signaling system strategies. The situation becomes more complex when more realistic payoffs are introduced, for instance, that the sender incurs a cost rather than automatically sharing the benefit that the receiver gets from correct behavior for the environment. Even in such situations, however, the most likely course of evolution is domination by a signaling system.
 
@@ -163,20 +145,16 @@ Simulation results showed that virtually all initial population distributions be
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-evolutionary). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-evolutionary/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-evolutionary&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemology-evolutionary/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-evolutionary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-evolutionary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-evolutionary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-evolutionary/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Evolving Artificial Moral Ecologies](http://www.ethics.ubc.ca/eame/), Centre for Applied Ethics, University of British Columbia
-- [Evolutionary Epistemology](http://www.iep.utm.edu/evo-epis/), entry in the *Internet Encyclopedia of Philosophy*.
+* [Evolving Artificial Moral Ecologies](http://www.ethics.ubc.ca/eame/), Centre for Applied Ethics, University of British Columbia
+* [Evolutionary Epistemology](http://www.iep.utm.edu/evo-epis/), entry in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-epistemology: naturalism in | evolution: cultural | game theory: evolutionary | information: biological | teleology: teleological notions in biology
+[epistemology: naturalism in](../e/epistemology-naturalized.md) | [evolution: cultural](../e/evolution-cultural.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [information: biological](../i/information-biological.md) | [teleology: teleological notions in biology](../t/teleology-biology.md)
 
 [^atran-2001]: Atran, S., 2001, “The trouble with memes: inference versus imitation in cultural creation,” *Human Nature*, 12(4):351–381.
 

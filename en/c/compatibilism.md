@@ -1,4 +1,5 @@
 # Compatibilism
+
 **First published Mon Apr 26, 2004; substantive revision Tue Apr 16, 2024**
 
 *McKenna, Michael, Coates, D. Justin*
@@ -294,20 +295,16 @@ And finally, perhaps the most detailed recent defense of Strawsonian compatibili
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=compatibilism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/compatibilism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=compatibilism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/compatibilism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=compatibilism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/compatibilism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=compatibilism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/compatibilism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Determinism and Freedom Philosophy Website](https://www.homepages.ucl.ac.uk/~uctytho/dfwIntroIndex.htm), edited by Ted Honderich (University College London).
-- [Bibliography on Free Will](http://philpapers.org/browse/free-will), edited by Neil Levy at philpapers.org.
+* [The Determinism and Freedom Philosophy Website](https://www.homepages.ucl.ac.uk/~uctytho/dfwIntroIndex.htm), edited by Ted Honderich (University College London).
+* [Bibliography on Free Will](http://philpapers.org/browse/free-will), edited by Neil Levy at philpapers.org.
 
 ## Related Entries
 
-action | causation: probabilistic | causation: the metaphysics of | determinism: causal | freedom: ancient theories of | freedom: divine | free will | free will: divine foreknowledge and | incompatibilism: (nondeterministic) theories of free will | incompatibilism: arguments for | moral responsibility
+[action](../a/action.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [determinism: causal](../d/determinism-causal.md) | [freedom: ancient theories of](../f/freedom-ancient.md) | [freedom: divine](../d/divine-freedom.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [moral responsibility](../m/moral-responsibility.md)
 
 ### Acknowledgments
 
@@ -359,7 +356,7 @@ For helpful editorial and philosophical advice on an earlier version of this ent
 
 [^clarke-2009]: Clarke, Randolph, 2009. “Dispositions, Abilities to Act, and Free Will: The New Dispositionalism,” *Mind*, 118 (470): 323–51.
 
-[^clarke-2000]: –––, 2000. “Incompatibilist (Nondeterministic) Theories of Free Will”, *The Stanford Encyclopedia of Philosophy* (Fall 2000 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2000/entries/incompatibilism-theories/](https://plato.stanford.edu/archives/fall2000/entries/incompatibilism-theories/)>.
+[^clarke-2000]: –––, 2000. “Incompatibilist (Nondeterministic) Theories of Free Will”, *The Stanford Encyclopedia of Philosophy* (Fall 2000 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2000/entries/incompatibilism-theories/](../i/incompatibilism-theories.md)>.
 
 [^clarke-1993]: –––, 1993. “Toward a Credible Agent-Causal Account of Free Will,” *Noûs*, 27: 191–203.
 
@@ -547,7 +544,7 @@ For helpful editorial and philosophical advice on an earlier version of this ent
 
 [^nozick-1981]: Nozick, Robert, 1981. *Philosophical Explanations*, Cambridge, MA.: Harvard University Press.
 
-[^o’connor-2002]: O’Connor, Timothy, 2002. “Free Will,”, *The Stanford Encyclopedia of Philosophy* (Spring 2002 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2002/entries/freewill/](https://plato.stanford.edu/archives/spr2002/entries/freewill/)>.
+[^o’connor-2002]: O’Connor, Timothy, 2002. “Free Will,”, *The Stanford Encyclopedia of Philosophy* (Spring 2002 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2002/entries/freewill/](../f/freewill.md)>.
 
 [^o’connor-2000]: –––, 2000. *Persons and Causes*, New York: Oxford University Press.
 

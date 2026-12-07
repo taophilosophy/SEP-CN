@@ -1,4 +1,5 @@
 # Jonathan Edwards
+
 **First published Tue Jan 15, 2002; substantive revision Wed Jul 15, 2020**
 
 *Wainwright, William*
@@ -27,7 +28,7 @@ The argument from motivation depends upon Edwards' identification of willing or 
 
 Edwards' most impressive arguments from divine foreknowledge are based on the impossibility of knowing future contingents and on the necessity of the past. One knows p only if one has evidence for it, and evidence “must be one of…two sorts, either *self-evidence* or *proof*.” Propositions about future contingents can't be self-evident, however, because the states of affairs they represent are neither present to the mind nor necessary. But they can't be proved either, for if the state of affairs expressed by the proposition is genuinely contingent, “there is nothing now existent with which the future existence of the contingent event is [necessarily] connected.” Future contingents are thus necessarily unknowable (*Freedom of the Will*, 1754; Edwards 1957–, vol. 1, 259). Since God's knowledge of the future is comprehensive, it follows that no future event (and so no future human action) is genuinely contingent.
 
-The conclusion also follows from the necessity of the past. Suppose I make a decision *D* at time *t*. Since God is omniscient, he has always believed that *D* occurs at *t*. Since he can't be mistaken, God's believing at some earlier time *t*_{*n*} that *D* occurs at *t* entails that *D* occurs at *t*. But God's forebelief is past in relation to *t* and is therefore “now necessary” in the sense that nothing done at *t* can alter it. What is entailed by a necessary fact is itself necessary, however. Therefore, *D* could not fail to occur at *t*. Nor can one evade this conclusion by appealing to God's timelessness as some do. For even if God's ‘forebeliefs’ are timeless and so don't precede the events they are about, divinely inspired prophecies are not. Yet divinely inspired prophecies, too, are necessarily connected with the human actions they foretell and they are clearly past (and hence necessary) in relation to them.
+The conclusion also follows from the necessity of the past. Suppose I make a decision *D* at time *t*. Since God is omniscient, he has always believed that *D* occurs at *t*. Since he can't be mistaken, God's believing at some earlier time *t*<sub>*n*</sub> that *D* occurs at *t* entails that *D* occurs at *t*. But God's forebelief is past in relation to *t* and is therefore “now necessary” in the sense that nothing done at *t* can alter it. What is entailed by a necessary fact is itself necessary, however. Therefore, *D* could not fail to occur at *t*. Nor can one evade this conclusion by appealing to God's timelessness as some do. For even if God's ‘forebeliefs’ are timeless and so don't precede the events they are about, divinely inspired prophecies are not. Yet divinely inspired prophecies, too, are necessarily connected with the human actions they foretell and they are clearly past (and hence necessary) in relation to them.
 
 Necessity is consistent with moral responsibility, however. We are said to be responsible for our actions when we act as we choose and determinism does not deny that our actions often spring from our choices. Nor is necessity incompatible with praise and blame. Even though God and Christ necessarily act for the best, their actions are eminently praiseworthy.
 
@@ -155,11 +156,7 @@ Whatever novelty the sermon series possesses is literary and theological. It par
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=edwards). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/edwards/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=edwards&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/edwards/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=edwards" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/edwards/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=edwards&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/edwards/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -167,7 +164,7 @@ Whatever novelty the sermon series possesses is literary and theological. It par
 
 ## Related Entries
 
-Berkeley, George | Cambridge Platonists | free will | Locke, John | Malebranche, Nicolas | occasionalism | omniscience | religious experience | Scottish Philosophy: in the 18th Century
+[Berkeley, George](../b/berkeley.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [free will](../f/freewill.md) | [Locke, John](../l/locke.md) | [Malebranche, Nicolas](../m/malebranche.md) | [occasionalism](../o/occasionalism.md) | [omniscience](../o/omniscience.md) | [religious experience](../r/religious-experience.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md)
 
 [^works-1957]: *The Works of Jonathan Edwards*, 26 volumes, New Haven, CT: Yale university Press. 1957–2008.
 

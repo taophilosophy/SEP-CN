@@ -1,4 +1,5 @@
 # Descartes’ Physics
+
 **First published Fri Jul 29, 2005; substantive revision Mon Oct 20, 2025**
 
 *Slowik, Edward*
@@ -137,11 +138,7 @@ On the whole, the vortex theory offered the natural philosopher a highly intuiti
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-physics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-physics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-physics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-physics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-physics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-physics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-physics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-physics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -149,7 +146,7 @@ On the whole, the vortex theory offered the natural philosopher a highly intuiti
 
 ## Related Entries
 
-Descartes, René: epistemology | Descartes, René: life and works | Galileo Galilei | Gassendi, Pierre | Newton, Isaac: views on space, time, and motion | space and time: absolute and relational space and motion, post-Newtonian theories
+[Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Galileo Galilei](../g/galileo.md) | [Gassendi, Pierre](../g/gassendi.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md) | [space and time: absolute and relational space and motion, post-Newtonian theories](../s/spacetime-theories.md)
 
 [^aiton-1972]: Aiton, E. J., 1972, *The Vortex Theory of Planetary Motions*, London: MacDonald.
 

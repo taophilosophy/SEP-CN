@@ -1,4 +1,5 @@
 # Anaphora
+
 **First published Tue Feb 24, 2004; substantive revision Wed Oct 27, 2021**
 
 *King, Jeffrey C., Lewis, Karen S.*
@@ -203,7 +204,7 @@ The first two of the theories discussed below, discourse representation theory a
 
 ### 3.1 Discourse Representation Theory
 
-In the early 1980s, Irene Heim (1982)[^heim-1982] and Hans Kamp (1981)[^kamp-1981] independently formulated very similar semantic theories that were in part designed to handle problematic anaphora, particularly donkey and discourse anaphora. The theories developed by Heim and Kamp have come to be known as Discourse Representation Theory or DRT (see entry on Discourse Representation Theory).[^note-10] We shall not attempt to describe differences between the formulations of Heim and Kamp. Indeed, in our exposition we shall combine elements of the two theories. Readers interested in the differences between the two accounts should consult Heim (1982)[^heim-1982] and Kamp (1981)[^kamp-1981] directly.
+In the early 1980s, Irene Heim (1982)[^heim-1982] and Hans Kamp (1981)[^kamp-1981] independently formulated very similar semantic theories that were in part designed to handle problematic anaphora, particularly donkey and discourse anaphora. The theories developed by Heim and Kamp have come to be known as Discourse Representation Theory or DRT (see entry on [Discourse Representation Theory](../d/discourse-representation-theory.md)).[^note-10] We shall not attempt to describe differences between the formulations of Heim and Kamp. Indeed, in our exposition we shall combine elements of the two theories. Readers interested in the differences between the two accounts should consult Heim (1982)[^heim-1982] and Kamp (1981)[^kamp-1981] directly.
 
 We believe it is fair to say that it was the development of DRT that made the semantics of anaphora a central issue in philosophy of language. One reason for this was the following bold statement by Kamp (1981)[^kamp-1981]:
 
@@ -287,7 +288,7 @@ These sentences also appear to have readings on which they attribute general or 
 
 As its name suggests, Discourse Representation Theory was designed to capture the way in which certain features of a discourse, particularly inter-sentential relations such as inter-sentential anaphora, affect the interpretation of sentences in the discourse. At the same time, Discourse Representation Theory as originally formulated in Kamp (1981)[^kamp-1981] failed to be compositional, at least in the sense of that term familiar from Montagovian approaches.[^note-15]
 
-The initial motivation for a dynamic semantic (see entry on dynamic semantics) approach to discourse and donkey anaphora was on the one hand to preserve the “dynamic” elements of DRT, that is the view that what an expression means is given by the way in which the addition of the expression to a discourse changes the information available to a hearer of the discourse, (“meaning as potential for changing the state of information”). On the other hand, dynamic semantic approaches wanted to adhere to compositionality. This is made very clear in the introduction of the classic statement of the dynamic semantic approach to discourse and donkey anaphora, namely Groenendijk and Stokhof (1991). We shall here discuss their treatment of discourse and donkey anaphora, *Dynamic Predicate Logic* (henceforth DPL), and gesture at other treatments in the dynamic semantic tradition. First generation dynamic semantic theories of anaphora like DPL give an account of singular cross-sentential anaphora as well as donkey sentences. Subsequent work in dynamic semantics has adapted and added to these tools to account for things like plural anaphora, quantificational subordination, and other issues. (See for example van den Berg (1996), Krifka (1996a)[^krifka-1996a], Nouwen (2003b)[^nouwen-2003b], Brasoveanu (2007, 2010)[^brasoveanu-2007][^brasoveanu-2010], and Keshet (2018)[^keshet-2018].) Of the theories discussed in this entry, this is the most difficult to explain informally. We shall keep the discussion as informal as possible, and urge interested readers to consult the works cited directly for more detail.
+The initial motivation for a dynamic semantic (see entry on [dynamic semantics](../d/dynamic-semantics.md)) approach to discourse and donkey anaphora was on the one hand to preserve the “dynamic” elements of DRT, that is the view that what an expression means is given by the way in which the addition of the expression to a discourse changes the information available to a hearer of the discourse, (“meaning as potential for changing the state of information”). On the other hand, dynamic semantic approaches wanted to adhere to compositionality. This is made very clear in the introduction of the classic statement of the dynamic semantic approach to discourse and donkey anaphora, namely Groenendijk and Stokhof (1991). We shall here discuss their treatment of discourse and donkey anaphora, *Dynamic Predicate Logic* (henceforth DPL), and gesture at other treatments in the dynamic semantic tradition. First generation dynamic semantic theories of anaphora like DPL give an account of singular cross-sentential anaphora as well as donkey sentences. Subsequent work in dynamic semantics has adapted and added to these tools to account for things like plural anaphora, quantificational subordination, and other issues. (See for example van den Berg (1996), Krifka (1996a)[^krifka-1996a], Nouwen (2003b)[^nouwen-2003b], Brasoveanu (2007, 2010)[^brasoveanu-2007][^brasoveanu-2010], and Keshet (2018)[^keshet-2018].) Of the theories discussed in this entry, this is the most difficult to explain informally. We shall keep the discussion as informal as possible, and urge interested readers to consult the works cited directly for more detail.
 
 To begin with, let’s look at how simple discourse anaphora is handled on DPL. So consider again:
 
@@ -513,7 +514,7 @@ A man murdered Smith, but John does not believe that the man who murdered Smith 
 
 But this is problematic, because (43a) clearly has a salient, true reading, whereas (43b) does not. However, Elbourne observes that (43c) has the same salient true reading as (43a):
 
-- (43c) A man murdered Smith, but John does not believe that the man murdered Smith.
+* (43c) A man murdered Smith, but John does not believe that the man murdered Smith.
 
 Treating pronouns as determiners is motivated more generally by Postal (1966)[^postal-1966]’s arguments that they at least sometimes have the same semantics as determiners based on examples such as:
 
@@ -533,7 +534,7 @@ Every man who has a wife is sitting next to her.
 
 Since NP-deletion generally requires a linguistic antecedent, if pronouns are determiners that have undergone NP-deletion, this explains the contrast.
 
-As mentioned above, pronouns have the semantics of determiners. Specifically, Elbourne proposes a situation semantics (situations in natural language semantics), where the semantics of pronouns (and determiners) are treated in a Fregean way, as follows:
+As mentioned above, pronouns have the semantics of determiners. Specifically, Elbourne proposes a situation semantics ([situations in natural language semantics](../s/situations-semantics.md)), where the semantics of pronouns (and determiners) are treated in a Fregean way, as follows:
 
 $$ [[\mbox{it}]]^g = \lambda_{\langle\langle s,e\rangle\langle s,t\rangle\rangle}. \lambda s: \exists!x(\lambda s'. x)(s) = 1. \iota x\ f(\lambda s'. x)(s) = 1 $$
 
@@ -739,19 +740,15 @@ The second major conclusion from Schlenker’s research is that sign language pr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anaphora). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anaphora/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anaphora&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/anaphora/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anaphora" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anaphora/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anaphora&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/anaphora/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Parsons, Terence, 1978, “Pronouns as Paraphrases”, unpublished ms., Philosophy Department, UCLA. [[Parsons 1978 available online](http://www.philosophy.ucla.edu/people/faculty/tparsons/Pronouns%20as%20Paraphrases/Pronouns%20as%20Paraphrases.pdf)]
+* Parsons, Terence, 1978, “Pronouns as Paraphrases”, unpublished ms., Philosophy Department, UCLA. [[Parsons 1978 available online](http://www.philosophy.ucla.edu/people/faculty/tparsons/Pronouns%20as%20Paraphrases/Pronouns%20as%20Paraphrases.pdf)]
 
 ## Related Entries
 
-discourse representation theory | presupposition | semantics: dynamic | situations: in natural language semantics
+[discourse representation theory](../d/discourse-representation-theory.md) | [presupposition](../p/presupposition.md) | [semantics: dynamic](../d/dynamic-semantics.md) | [situations: in natural language semantics](../s/situations-semantics.md)
 
 ## Notes（原文脚注）
 
@@ -761,7 +758,7 @@ discourse representation theory | presupposition | semantics: dynamic | situatio
 
 And in *The Concise Oxford Dictionary of Linguistics* (Peter Matthews, New York: Oxford University Press, 1997), the entry for “anaphora” begins “The relation between a pronoun and another element, in the same or in an earlier sentence, that supplies its referent”.
 
-[^note-2]: Some people also treat presupposition as a kind of anaphora, giving a uniform treatment to both phenomena. See the SEP entry on presupposition.
+[^note-2]: Some people also treat presupposition as a kind of anaphora, giving a uniform treatment to both phenomena. See the SEP entry on [presupposition](../p/presupposition.md).
 
 [^note-3]: One difference though is that the quantifiers of standard first order logic are unrestricted, whereas natural language quantifiers like “every man” are restricted (here by the nominal “man”). Still, it is easy enough to introduce a first order language with restricted quantifiers that bind variables. The pronouns in sentences like (2) and (12) function just like the bound variables of such a language.
 

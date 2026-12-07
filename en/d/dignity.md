@@ -1,4 +1,5 @@
 # Dignity
+
 **First published Sat Feb 18, 2023**
 
 *Debes, Remy*
@@ -325,24 +326,20 @@ But perhaps the most fitting way to conclude is with a different kind of questio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dignity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dignity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dignity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dignity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dignity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dignity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dignity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dignity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Council of Europe, 1997, “[Convention for the Protection of Human Rights and Dignity of the Human Being with Regard to the Application of Biology and Medicine: Convention on Human Rights and Biomedicine](https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=164)” (ETS No. 164), Oviedo.
-- 1689, “[English Bill of Rights](https://avalon.law.yale.edu/17th_century/england.asp)”
-- 1789, *[Déclaration des Droits de l’Homme et du Citoyen](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789)*.
-- NHS Confederation, Local Government Association, Age UK, 2012, “[Delivering Dignity: Securing Dignity in Care for Older People in Hospitals and Care](https://www.nhsconfed.org/publications/delivering-dignity)”.
-- [The Geneva Conventions of 12 August 1949](https://ihl-databases.icrc.org/en/ihl-treaties/geneva-conventions-1949additional-protocols-and-their-commentaries)
-- UNESCO, 2005, [Universal Declaration on Bioethics and Human Rights](https://en.unesco.org/themes/ethics-science-and-technology/bioethics-and-human-rights), 19 October 2005, Paris.
+* Council of Europe, 1997, “[Convention for the Protection of Human Rights and Dignity of the Human Being with Regard to the Application of Biology and Medicine: Convention on Human Rights and Biomedicine](https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=164)” (ETS No. 164), Oviedo.
+* 1689, “[English Bill of Rights](https://avalon.law.yale.edu/17th_century/england.asp)”
+* 1789, *[Déclaration des Droits de l’Homme et du Citoyen](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789)*.
+* NHS Confederation, Local Government Association, Age UK, 2012, “[Delivering Dignity: Securing Dignity in Care for Older People in Hospitals and Care](https://www.nhsconfed.org/publications/delivering-dignity)”.
+* [The Geneva Conventions of 12 August 1949](https://ihl-databases.icrc.org/en/ihl-treaties/geneva-conventions-1949additional-protocols-and-their-commentaries)
+* UNESCO, 2005, [Universal Declaration on Bioethics and Human Rights](https://en.unesco.org/themes/ethics-science-and-technology/bioethics-and-human-rights), 19 October 2005, Paris.
 
 ## Related Entries
 
-animals: moral status of | cognitive disability and moral status | ethics, biomedical: chimeras, human/non-human | Kant, Immanuel: moral philosophy | moral status, grounds of | recognition | respect | rights: human
+[animals: moral status of](../m/moral-animal.md) | [cognitive disability and moral status](../c/cognitive-disability.md) | [ethics, biomedical: chimeras, human/non-human](../c/chimeras.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [moral status, grounds of](../g/grounds-moral-status.md) | [recognition](../r/recognition.md) | [respect](../r/respect.md) | [rights: human](../r/rights-human.md)
 
 ### Acknowledgments
 
@@ -550,7 +547,7 @@ One wonders exactly what King meant by “dignity.” But that is partly the poi
 
 [^griffin-2017]: Griffin, Miriam, 2017, “Dignity in Roman and Stoic Thought”, in Debes 2017a: 47–65 (ch. 2).
 
-[^gruen-2003]: Gruen, Lori, 2003 [2010], “The Moral Status of Animals”, *The Stanford Encyclopedia of Philosophy* (Fall 2010 edition), in Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/moral-animal/](https://plato.stanford.edu/archives/fall2010/entries/moral-animal/)>.
+[^gruen-2003]: Gruen, Lori, 2003 [2010], “The Moral Status of Animals”, *The Stanford Encyclopedia of Philosophy* (Fall 2010 edition), in Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/moral-animal/](../m/moral-animal.md)>.
 
 [^hanley-2017]: Hanley, Ryan Patrick, 2017, “Rethinking Kant’s Debts to Rousseau”, *Archiv für Geschichte der Philosophie*, 99(4): 380–404. doi:10.1515/agph-2017-0019
 

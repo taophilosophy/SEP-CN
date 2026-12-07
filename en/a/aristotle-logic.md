@@ -1,4 +1,5 @@
 # Aristotle’s Logic
+
 **First published Sat Mar 18, 2000; substantive revision Tue Nov 22, 2022**
 
 *Smith, Robin*
@@ -50,7 +51,7 @@ Despite its wide generality, Aristotle’s definition of deduction is not a prec
 2. The plural “certain things having been supposed” was taken by some ancient commentators to rule out by definition arguments with only one premise, and Aristotle himself says in some places that nothing new follows from just one premise.
 3. The force of the qualification “because of their being so” has sometimes been seen as ruling out arguments in which the conclusion is not ‘relevant’ to the premises, e.g., arguments in which the premises are inconsistent, arguments with conclusions that would follow from any premises whatsoever, or arguments with superfluous premises.
 
-Of these three possible restrictions, the most interesting would be the third. This could be (and has been) interpreted as committing Aristotle to something like a relevance logic. In fact, there are passages that appear to confirm this. However, this is too complex a matter to discuss here.
+Of these three possible restrictions, the most interesting would be the third. This could be (and has been) interpreted as committing Aristotle to something like a [relevance logic](../l/logic-relevance.md). In fact, there are passages that appear to confirm this. However, this is too complex a matter to discuss here.
 
 However the definition is interpreted, it is clear that Aristotle does not mean to restrict it only to a subset of the valid arguments. This is why I have translated *sullogismos* with ‘deduction’ rather than its English cognate. In modern usage, ‘syllogism’ means an argument of a very specific form. Moreover, modern usage distinguishes between valid syllogisms (the conclusions of which follow from their premises) and invalid syllogisms (the conclusions of which do not follow from their premises). The second of these is inconsistent with Aristotle’s use: since he defines a *sullogismos* as an argument in which the conclusion results of necessity from the premises, “invalid *sullogismos*” is a contradiction in terms. The first is also at least highly misleading, since Aristotle does not appear to think that the *sullogismoi* are simply an interesting subset of the valid arguments. Moreover (see below), Aristotle expends great efforts to argue that every valid argument, in a broad sense, can be “reduced” to an argument, or series of arguments, in something like one of the forms traditionally called a syllogism. If we translate *sullogismos* as “syllogism”, this becomes the trivial claim “Every syllogism is a syllogism”,
 
@@ -70,7 +71,7 @@ This distinction is not simply a matter of grammatical function. We can readily 
 
 Consequently, predication for Aristotle is as much a matter of metaphysics as a matter of grammar. The reason that the term *Socrates* is an individual term and not a universal is that the entity which it designates is an individual, not a universal. What makes *white* and *human* universal terms is that they designate universals.
 
-Further discussion of these issues can be found in the entry on Aristotle’s metaphysics.
+Further discussion of these issues can be found in the entry on [Aristotle’s metaphysics](../a/aristotle-metaphysics.md).
 
 ### 4.2 Affirmations, Denials, and Contradictions
 
@@ -80,11 +81,7 @@ Aristotle takes some pains in *On Interpretation* to argue that to every affirma
 
 One major difference between Aristotle’s understanding of predication and modern (i.e., post-Fregean) logic is that Aristotle treats individual predications and general predications as similar in logical form: he gives the same analysis to “Socrates is an animal” and “Humans are animals”. However, he notes that when the subject is a universal, predication takes on two forms: it can be either **universal** or **particular**. These expressions are parallel to those with which Aristotle distinguishes universal and particular terms, and Aristotle is aware of that, explicitly distinguishing between a term being a universal and a term being universally predicated of another.
 
-|   | **Affirmations** | **Denials** |   |   |
-| --- | --- | --- | --- | --- |
-| **Universal** | $P$ affirmed of all of $S$ | Every $S$ is $P$, All $S$ is (are) $P$ | $P$ denied of all of $S$ | No $S$ is $P$ |
-| **Particular** | $P$ affirmed of some of $S$ | Some $S$ is (are) $P$ | $P$ denied of some of $S$ | Some $S$ is not $P$, Not every $S$ is $P$ |
-| **Indefinite** | $P$ affirmed of $S$ | $S$ is $P$ | $P$ denied of $S$ | $S$ is not $P$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td colspan="2"><strong>Affirmations</strong></td> <td colspan="2"><strong>Denials</strong></td> </tr> <tr> <td><strong>Universal</strong></td> <td>$P$ affirmed of all of $S$</td> <td>Every $S$ is $P$, <br /> All $S$ is (are) $P$</td> <td>$P$ denied of all of $S$</td> <td>No $S$ is $P$</td> </tr> <tr> <td><strong>Particular</strong></td> <td>$P$ affirmed of some of $S$</td> <td>Some $S$ is (are) $P$</td> <td>$P$ denied of some of $S$</td> <td>Some $S$ is not $P$, <br /> Not every $S$ is $P$</td> </tr> <tr> <td><strong>Indefinite</strong></td> <td>$P$ affirmed of $S$</td> <td>$S$ is $P$</td> <td>$P$ denied of $S$</td> <td>$S$ is not $P$</td> </tr> </tbody> </table>
 
 Whatever is affirmed or denied of a universal subject may be affirmed or denied of it it **universally** (*katholou* or “of all”, *kata pantos*), **in part** (*kata meros*, *en merei*), or **indefinitely** (*adihoristos*).
 
@@ -92,12 +89,9 @@ Whatever is affirmed or denied of a universal subject may be affirmed or denied 
 
 In *On Interpretation*, Aristotle spells out the relationships of contradiction for sentences with universal subjects as follows:
 
-|   | **Affirmation** | **Denial** |
-| --- | --- | --- |
-| **Universal** | Every $A$ is $B$ | No $A$ is $B$ |
-| **Particular** | Some $A$ is $B$ | Not every $A$ is $B$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td><strong>Affirmation</strong></td> <td><strong>Denial</strong></td> </tr> <tr> <td><strong>Universal</strong></td> <td>Every $A$ is $B$</td> <td>No $A$ is $B$</td> </tr> <tr> <td><strong>Particular</strong></td> <td>Some $A$ is $B$</td> <td>Not every $A$ is $B$</td> </tr> </tbody> </table>
 
-Simple as it appears, this table raises important difficulties of interpretation (for a thorough discussion, see the entry on the square of opposition).
+Simple as it appears, this table raises important difficulties of interpretation (for a thorough discussion, see the entry on the [square of opposition](../s/square.md)).
 
 In the *Prior Analytics*, Aristotle adopts a somewhat artificial way of expressing predications: instead of saying “$X$ is predicated of $Y$” he says “$X$ belongs (*huparchei*) to $Y$”. This should really be regarded as a technical expression. The verb *huparchein* usually means either “begin” or “exist, be present”, and Aristotle’s usage appears to be a development of this latter use.
 
@@ -106,7 +100,7 @@ In the *Prior Analytics*, Aristotle adopts a somewhat artificial way of expressi
 For clarity and brevity, I will use the following semi-traditional abbreviations for Aristotelian categorical sentences (note that the predicate term comes *first* and the subject term *second*):
 
 | **Abbreviation** | **Sentence** |
-| --- | --- |
+| ---------------- | ------------ |
 | $Aab$ | $a$ belongs to all $b$ (Every $b$ is $a$) |
 | $Eab$ | $a$ belongs to no $b$ (No $b$ is $a$) |
 | $Iab$ | $a$ belongs to some $b$ (Some $b$ is $a$) |
@@ -118,12 +112,7 @@ Aristotle’s most famous achievement as logician is his theory of inference, tr
 
 ### 5.1 The Figures
 
-|   | **First Figure** | **Second Figure** | **Third Figure** |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- |
-|   | **Predicate** | **Subject** | **Predicate** | **Subject** | **Predicate** | **Subject** |
-| **Premise** | $a$ | $b$ | $a$ | $b$ | $a$ | $c$ |
-| **Premise** | $b$ | $c$ | $a$ | $c$ | $b$ | $c$ |
-| **Conclusion** | $a$ | $c$ | $b$ | $c$ | $a$ | $b$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td colspan="2"><strong>First Figure</strong></td> <td colspan="2"><strong>Second Figure</strong></td> <td colspan="2"><strong>Third Figure</strong></td> </tr> <tr> <td>&nbsp;</td> <td><strong>Predicate</strong></td> <td><strong>Subject</strong></td> <td><strong>Predicate</strong></td> <td><strong>Subject</strong></td> <td><strong>Predicate</strong></td> <td><strong>Subject</strong></td> </tr> <tr> <td><strong>Premise</strong></td> <td>$a$</td> <td>$b$</td> <td>$a$</td> <td>$b$</td> <td>$a$</td> <td>$c$</td> </tr> <tr> <td><strong>Premise</strong></td> <td>$b$</td> <td>$c$</td> <td>$a$</td> <td>$c$</td> <td>$b$</td> <td>$c$</td> </tr> <tr> <td><strong>Conclusion</strong></td> <td>$a$</td> <td>$c$</td> <td>$b$</td> <td>$c$</td> <td>$a$</td> <td>$b$</td> </tr> </tbody> </table>
 
 Aristotle calls the term which is the predicate of the conclusion the **major** term and the term which is the subject of the conclusion the **minor** term. The premise containing the major term is the **major premise**, and the premise containing the minor term is the **minor premise**.
 
@@ -139,7 +128,7 @@ A direct deduction is a series of steps leading from the premises to the conclus
 
 $$\begin{align} Eab &\rightarrow Eba \\ Iab &\rightarrow Iba \\ Aab &\rightarrow Iba \end{align}$$
 
-He undertakes to justify these in *An. Pr.* I.2. From a modern standpoint, the third is sometimes regarded with suspicion. Using it we can get *Some monsters are chimeras* from the apparently true *All chimeras are monsters*; but the former is often construed as implying in turn *There is something which is a monster and a chimera*, and thus that there are monsters and there are chimeras. In fact, this simply points up something about Aristotle’s system: Aristotle in effect supposes that *all* terms in syllogisms are non-empty. (For further discussion of this point, see the entry on the square of opposition).
+He undertakes to justify these in *An. Pr.* I.2. From a modern standpoint, the third is sometimes regarded with suspicion. Using it we can get *Some monsters are chimeras* from the apparently true *All chimeras are monsters*; but the former is often construed as implying in turn *There is something which is a monster and a chimera*, and thus that there are monsters and there are chimeras. In fact, this simply points up something about Aristotle’s system: Aristotle in effect supposes that *all* terms in syllogisms are non-empty. (For further discussion of this point, see the entry on the [square of opposition](../s/square.md)).
 
 As an example of the procedure, we may take Aristotle’s proof of *Camestres*. He says:
 
@@ -148,10 +137,10 @@ As an example of the procedure, we may take Aristotle’s proof of *Camestres*. 
 From this text, we can extract an exact formal proof, as follows:
 
 | Step | Justification | Aristotle’s Text |
-| --- | --- | --- |
-| 1. $MaN$ |   | *If $M$ belongs to every $N$* |
-| 2. $MeX$ |   | *but to no $X$,* |
-| To prove: $NeX$ |   | *then neither will $N$ belong to any $X$.* |
+| ---- | ------------- | ---------------- |
+| 1. $MaN$ | | *If $M$ belongs to every $N$* |
+| 2. $MeX$ | | *but to no $X$,* |
+| To prove: $NeX$ | | *then neither will $N$ belong to any $X$.* |
 | 3. $MeX$ | (2, premise) | *For if $M$ belongs to no $X$,* |
 | 4. $XeM$ | (3, conversion of $e$) | *then neither does $X$ belong to any $M$;* |
 | 5. $MaN$ | (1, premise) | *but $M$ belonged to every $N$;* |
@@ -161,10 +150,10 @@ From this text, we can extract an exact formal proof, as follows:
 A completion or proof “through the impossible” shows that a certain conclusion follows from a pair of premises by assuming as a third premise the denial of that conclusion and giving a deduction, from it and one of the original premises, the denial (or the contrary) of the other premises. This is the deduction of an “impossible”, and Aristotle’s proof ends at that point. An example is his proof of *Baroco* in 27a36–b1:
 
 | Step | Justification | Aristotle’s Text |
-| --- | --- | --- |
-| 1. $MaN$ |   | *Next, if $M$ belongs to every $N$,* |
-| 2. $MoX$ |   | *but does not belong to some $X$,* |
-| To prove: $NoX$ |   | *then it is necessary for $N$ not to belong to some $X$* |
+| ---- | ------------- | ---------------- |
+| 1. $MaN$ | | *Next, if $M$ belongs to every $N$,* |
+| 2. $MoX$ | | *but does not belong to some $X$,* |
+| To prove: $NoX$ | | *then it is necessary for $N$ not to belong to some $X$* |
 | 3. $NaX$ | Contradictory of the desired conclusion | *For if it belongs to all,* |
 | 4. $MaN$ | Repetition of premise 1 | *and $M$ is predicated of every $N$,* |
 | 5. $MaX$ | (3, 4, Barbara) | *then it is necessary that $M$ belongs to every $X$.* |
@@ -182,25 +171,7 @@ In *Prior Analytics* I.4–6, Aristotle shows that the premise combinations give
 
 In this table, “$\vdash$” separates premises from conclusion; it may be read “therefore”. The second column lists the medieval mnemonic name associated with the inference (these are still widely used, and each is actually a mnemonic for Aristotle’s proof of the mood in question). The third column briefly summarizes Aristotle’s procedure for demonstrating the deduction.
 
-| Form | Mnemonic | Proof |
-| --- | --- | --- |
-| FIRST FIGURE |   |   |
-| $Aab, Abc \vdash Aac$ | *Barbara* | Perfect |
-| $Eab, Abc \vdash Eac$ | *Celarent* | Perfect |
-| $Aab, Ibc \vdash Iac$ | *Darii* | Perfect; also by impossibility, from *Camestres* |
-| $Eab, Ibc \vdash Oac$ | *Ferio* | Perfect; also by impossibility, from *Cesare* |
-| SECOND FIGURE |   |   |
-| $Eab, Aac \vdash Ebc$ | *Cesare* | $(Eab, Aac)\rightarrow (Eba, Aac)$ $\vdash_{Cel} Ebc$ |
-| $Aab, Eac \vdash Ebc$ | *Camestres* | $(Aab, Eac) \rightarrow (Aab, Eca)= (Eca, Aab)$ $\vdash_{Cel} Ecb \rightarrow Ebc$ |
-| $Eab, Iac \vdash Obc$ | *Festino* | $(Eab, Iac) \rightarrow (Eba,Iac)$ $\vdash_{Fer} Obc$ |
-| $Aab, Oac \vdash Obc$ | *Baroco* | $(Aab, Oac +Abc) \vdash_{Bar} (Aac,Oac)$ $\vdash_{Imp} Obc$ |
-| THIRD FIGURE |   |   |
-| $Aac, Abc \vdash Iab$ | *Darapti* | $(Aac, Abc) \rightarrow (Aac,Icb)$ $\vdash_{Dar} Iab$ |
-| $Eac, Abc \vdash Oab$ | *Felapton* | $(Eac, Abc) \rightarrow (Eac,Icb)$ $\vdash_{Fer} Oab$ |
-| $Iac, Abc \vdash Iab$ | *Disamis* | $(Iac, Abc) \rightarrow (Ica, Abc)=(Abc,Ica)$ $\vdash_{Dar} Iba \rightarrow Iab$ |
-| $Aac, Ibc \vdash Iab$ | *Datisi* | $(Aac, Ibc) \rightarrow (Aac,Icb)$ $\vdash_{Dar} Iab$ |
-| $Oac, Abc \vdash Oab$ | *Bocardo* | $(Oac, +Aab, Abc) \vdash_{Bar} (Aac,Oac)$ $\vdash_{Imp} Oab$ |
-| $Eac, Ibc \vdash Oab$ | *Ferison* | $(Eac, Ibc) \rightarrow (Eac, Icb)$ $\vdash_{Fer} Oab$ |
+<table> <tbody> <tr> <td>Form</td> <td>Mnemonic</td> <td>Proof</td> </tr> <tr> <td colspan="3"> <br /> FIRST FIGURE</td> </tr> <tr> <td>$Aab, Abc \vdash Aac$</td> <td><em>Barbara</em></td> <td>Perfect</td> </tr> <tr> <td>$Eab, Abc \vdash Eac$</td> <td><em>Celarent</em></td> <td>Perfect</td> </tr> <tr> <td>$Aab, Ibc \vdash Iac$</td> <td><em>Darii</em></td> <td>Perfect; also by impossibility, from <em>Camestres</em></td> </tr> <tr> <td>$Eab, Ibc \vdash Oac$</td> <td><em>Ferio</em></td> <td>Perfect; also by impossibility, from <em>Cesare</em></td> </tr> <tr> <td colspan="3"> <br /> SECOND FIGURE</td> </tr> <tr> <td>$Eab, Aac \vdash Ebc$</td> <td><em>Cesare</em></td> <td>$(Eab, Aac)\rightarrow (Eba, Aac)$ $\vdash_{Cel} Ebc$</td> </tr> <tr> <td>$Aab, Eac \vdash Ebc$</td> <td><em>Camestres</em></td> <td>$(Aab, Eac) \rightarrow (Aab, Eca)= (Eca, Aab)$ $\vdash_{Cel} Ecb \rightarrow Ebc$</td> </tr> <tr> <td>$Eab, Iac \vdash Obc$</td> <td><em>Festino</em></td> <td>$(Eab, Iac) \rightarrow (Eba,Iac)$ $\vdash_{Fer} Obc$</td> </tr> <tr> <td>$Aab, Oac \vdash Obc$</td> <td><em>Baroco</em></td> <td>$(Aab, Oac +Abc) \vdash_{Bar} (Aac,Oac)$ $\vdash_{Imp} Obc$</td> </tr> <tr> <td colspan="3"> <br /> THIRD FIGURE</td> </tr> <tr> <td>$Aac, Abc \vdash Iab$</td> <td><em>Darapti</em></td> <td>$(Aac, Abc) \rightarrow (Aac,Icb)$ $\vdash_{Dar} Iab$</td> </tr> <tr> <td>$Eac, Abc \vdash Oab$</td> <td><em>Felapton</em></td> <td>$(Eac, Abc) \rightarrow (Eac,Icb)$ $\vdash_{Fer} Oab$</td> </tr> <tr> <td>$Iac, Abc \vdash Iab$</td> <td><em>Disamis</em></td> <td>$(Iac, Abc) \rightarrow (Ica, Abc)=(Abc,Ica)$ $\vdash_{Dar} Iba \rightarrow Iab$</td> </tr> <tr> <td>$Aac, Ibc \vdash Iab$</td> <td><em>Datisi</em></td> <td>$(Aac, Ibc) \rightarrow (Aac,Icb)$ $\vdash_{Dar} Iab$</td> </tr> <tr> <td>$Oac, Abc \vdash Oab$</td> <td><em>Bocardo</em></td> <td>$(Oac, +Aab, Abc) \vdash_{Bar} (Aac,Oac)$ $\vdash_{Imp} Oab$</td> </tr> <tr> <td>$Eac, Ibc \vdash Oab$</td> <td><em>Ferison</em></td> <td>$(Eac, Ibc) \rightarrow (Eac, Icb)$ $\vdash_{Fer} Oab$</td> </tr> </tbody> </table>
 
 Table of the Deductions in the Figures
 
@@ -244,11 +215,11 @@ Modern modal logic treats necessity and possibility as interdefinable: “necess
 
 Aristotle builds his treatment of modal syllogisms on his account of non-modal (**assertoric**) syllogisms: he works his way through the syllogisms he has already proved and considers the consequences of adding a modal qualification to one or both premises. Most often, then, the questions he explores have the form: “Here is an assertoric syllogism; if I add these modal qualifications to the premises, then what modally qualified form of the conclusion (if any) follows?”. A premise can have one of three modalities: it can be necessary, possible, or assertoric. Aristotle works through the combinations of these in order:
 
-- Two necessary premises
-- One necessary and one assertoric premise
-- Two possible premises
-- One assertoric and one possible premise
-- One necessary and one possible premise
+* Two necessary premises
+* One necessary and one assertoric premise
+* Two possible premises
+* One assertoric and one possible premise
+* One necessary and one possible premise
 
 Though he generally considers only premise combinations which syllogize in their assertoric forms, he does sometimes extend this; similarly, he sometimes considers conclusions in addition to those which would follow from purely assertoric premises.
 
@@ -330,7 +301,7 @@ They then argued that demonstration is impossible with the following dilemma:
 
 A second group accepted the agnostics’ view that scientific knowledge comes only from demonstration but rejected their conclusion by rejecting the dilemma. Instead, they maintained:
 
-- Demonstration “in a circle” is possible, so that it is possible for all premises also to be conclusions and therefore demonstrated.
+* Demonstration “in a circle” is possible, so that it is possible for all premises also to be conclusions and therefore demonstrated.
 
 Aristotle does not give us much information about how circular demonstration was supposed to work, but the most plausible interpretation would be supposing that at least for some set of fundamental principles, each principle could be deduced from the others. (Some modern interpreters have compared this position to a coherence theory of knowledge.) However their position worked, the circular demonstrators claimed to have a third alternative avoiding the agnostics’ dilemma, since circular demonstration gives us a regress that is both unending (in the sense that we never reach premises at which it comes to a stop) and finite (because it works its way round the finite circle of premises).
 
@@ -348,7 +319,7 @@ In the case of sensation, the capacity for perception in the sense organ is actu
 
 It is considerably less clear what these objects are and how it is that experience actualizes the relevant potentialities in the soul. Aristotle describes a series of stages of cognition. First is what is common to all animals: perception of what is present. Next is memory, which he regards as a retention of a sensation: only some animals have this capacity. Even fewer have the next capacity, the capacity to form a single experience (*empeiria*) from many repetitions of the same memory. Finally, many experiences repeated give rise to knowledge of a single universal (*katholou*). This last capacity is present only in humans.
 
-See Section 7 of the entry on Aristotle’s psychology for more on his views about mind.
+See Section 7 of the entry on [Aristotle’s psychology](../a/aristotle-psychology.md) for more on his views about mind.
 
 ## 7. Definitions
 
@@ -390,9 +361,9 @@ These two passages give ten-item lists, identical except for their first members
 
 The word “category” (*katêgoria*) means “predication”. Aristotle holds that predications and predicates can be grouped into several largest “kinds of predication” (*genê tôn katêgoriôn*). He refers to this classification frequently, often calling the “kinds of predication” simply “the predications”, and this (by way of Latin) leads to our word “category”.
 
-- First, the categories may be *kinds of predicate*: predicates (or, more precisely, predicate expressions) can be divided into ten separate classes, with each expression belonging to just one class. This comports well with the root meaning of the word *katêgoria* (“predication”). On this interpretation, the categories arise out of considering the most general types of question that can be asked about something: “*What* is it?”; “*How much* is it?”; “*What sort* is it?”; “*Where* is it?”; “*What* is it *doing*?” Answers appropriate to one of these questions are nonsensical in response to another (“When is it?” “A horse”). Thus, the categories may rule out certain kinds of question as ill-formed or confused. This plays an important role in Aristotle’s metaphysics.
-- Second, the categories may be seen as classifications of *predications*, that is, kinds of relation that may hold between the predicate and the subject of a predication. To say of Socrates that he is human is to say what he $is$, whereas to say that he is literate is not to say what he is but rather to give a quality that he *has*. For Aristotle, the relation of predicate to subject in these two sentences is quite different (in this respect he differs both from Plato and from modern logicians). The categories may be interpreted as ten different ways in which a predicate may be related to its subject. This last division has importance for Aristotle’s logic as well as his metaphysics.
-- Third, the categories may be seen as *kinds of entity*, as highest genera or kinds of thing that are. A given thing can be classified under a series of progressively wider genera: Socrates is a human, a mammal, an animal, a living being. The categories are the highest such genera. Each falls under no other genus, and each is completely separate from the others. This distinction is of critical importance to Aristotle’s metaphysics.
+* First, the categories may be *kinds of predicate*: predicates (or, more precisely, predicate expressions) can be divided into ten separate classes, with each expression belonging to just one class. This comports well with the root meaning of the word *katêgoria* (“predication”). On this interpretation, the categories arise out of considering the most general types of question that can be asked about something: “*What* is it?”; “*How much* is it?”; “*What sort* is it?”; “*Where* is it?”; “*What* is it *doing*?” Answers appropriate to one of these questions are nonsensical in response to another (“When is it?” “A horse”). Thus, the categories may rule out certain kinds of question as ill-formed or confused. This plays an important role in Aristotle’s metaphysics.
+* Second, the categories may be seen as classifications of *predications*, that is, kinds of relation that may hold between the predicate and the subject of a predication. To say of Socrates that he is human is to say what he $is$, whereas to say that he is literate is not to say what he is but rather to give a quality that he *has*. For Aristotle, the relation of predicate to subject in these two sentences is quite different (in this respect he differs both from Plato and from modern logicians). The categories may be interpreted as ten different ways in which a predicate may be related to its subject. This last division has importance for Aristotle’s logic as well as his metaphysics.
+* Third, the categories may be seen as *kinds of entity*, as highest genera or kinds of thing that are. A given thing can be classified under a series of progressively wider genera: Socrates is a human, a mammal, an animal, a living being. The categories are the highest such genera. Each falls under no other genus, and each is completely separate from the others. This distinction is of critical importance to Aristotle’s metaphysics.
 
 Which of these interpretations fits best with the two passages above? The answer appears to be different in the two cases. This is most evident if we take note of point in which they differ: the *Categories* lists **substance** (*ousia*) in first place, while the *Topics* list **what-it-is** (*ti esti*). A substance, for Aristotle, is a type of entity, suggesting that the *Categories* list is a list of types of entity.
 
@@ -404,14 +375,14 @@ As Aristotle explains, if I say that Socrates is a man, then I have said what So
 
 This might lead us to conclude that the categories in the *Topics* are only to be interpreted as kinds of predicate or predication, those in the *Categories* as kinds of being. Even so, we would still want to ask what the relationship is between these two nearly-identical lists of terms, given these distinct interpretations. However, the situation is much more complicated. First, there are dozens of other passages in which the categories appear. Nowhere else do we find a list of ten, but we do find shorter lists containing eight, or six, or five, or four of them (with substance/what-it-is, quality, quantity, and relative the most common). Aristotle describes what these lists are lists of in different ways: they tell us “how being is divided”, or “how many ways being is said”, or “the figures of predication” (ta schêmata tês katêgorias). The designation of the first category also varies: we find not only “substance” and “what it is” but also the expressions “this” or “the this” (*tode ti*, *to tode*, *to ti*). These latter expressions are closely associated with, but not synonymous with, substance. He even combines the latter with “what-it-is” (*Metaphysics* Z 1, 1028a10: “… one sense signifies what it is and the this, one signifies quality …”).
 
-Moreover, substances are for Aristotle fundamental for predication as well as metaphysically fundamental. He tells us that everything that exists exists because substances exist: if there were no substances, there would not be anything else. He also conceives of predication as reflecting a metaphysical relationship (or perhaps more than one, depending on the type of predication). The sentence “Socrates is pale” gets its truth from a state of affairs consisting of a substance (Socrates) and a quality (whiteness) which is in that substance. At this point we have gone far outside the realm of Aristotle’s logic into his metaphysics, the fundamental question of which, according to Aristotle, is “What is a substance?”. (For further discussion of this topic, see the entry on Aristotle’s Categories and the entry on Aristotle’s metaphysics, (Section 2).
+Moreover, substances are for Aristotle fundamental for predication as well as metaphysically fundamental. He tells us that everything that exists exists because substances exist: if there were no substances, there would not be anything else. He also conceives of predication as reflecting a metaphysical relationship (or perhaps more than one, depending on the type of predication). The sentence “Socrates is pale” gets its truth from a state of affairs consisting of a substance (Socrates) and a quality (whiteness) which is in that substance. At this point we have gone far outside the realm of Aristotle’s logic into his metaphysics, the fundamental question of which, according to Aristotle, is “What is a substance?”. (For further discussion of this topic, see the entry on [Aristotle’s Categories](../a/aristotle-categories.md) and the entry on [Aristotle’s metaphysics](../a/aristotle-metaphysics.md), (Section 2).
 
 See Frede 1981, Ebert 1985 for additional discussion of Aristotle’s lists of categories.
 
 For convenience of reference, I include a table of the categories, along with Aristotle’s examples and the traditional names often used for them. For reasons explained above, I have treated the first item in the list quite differently, since an example of a substance and an example of a what-it-is are necessarily (as one might put it) in different categories.
 
 | **Traditional name** | **Literally** | **Greek** | **Examples** |
-| --- | --- | --- | --- |
+| -------------------- | ------------- | --------- | ------------ |
 | Substance | substance “this” what-it-is | *ousia* *tode ti* *ti esti* | man, horse Socrates “Socrates is a man” |
 | Quantity | How much | *poson* | four-foot, five-foot |
 | Quality | What sort | *poion* | white, literate |
@@ -441,9 +412,9 @@ Closely related to this is the discussion, in *Posterior Analytics* II.3–10, o
 
 As an example of case 3, Aristotle considers the definition “Thunder is the extinction of fire in the clouds”. He sees this as a compressed and rearranged form of this demonstration:
 
-- Sound accompanies the extinguishing of fire.
-- Fire is extinguished in the clouds.
-- Therefore, a sound occurs in the clouds.
+* Sound accompanies the extinguishing of fire.
+* Fire is extinguished in the clouds.
+* Therefore, a sound occurs in the clouds.
 
 We can see the connection by considering the answers to two questions: “What is thunder?” “The extinction of fire in the clouds” (definition). “Why does it thunder?” “Because fire is extinguished in the clouds” (demonstration).
 
@@ -519,7 +490,7 @@ A number of interpreters (beginning with Owen 1961)[^owen-1961] have built on th
 
 Aristotle says that rhetoric, i.e., the study of persuasive speech, is a “counterpart” (*antistrophos*) of dialectic and that the rhetorical art is a kind of “outgrowth” (*paraphues ti*) of dialectic and the study of character types. The correspondence with dialectical method is straightforward: rhetorical speeches, like dialectical arguments, seek to persuade others to accept certain conclusions on the basis of premises they already accept. Therefore, the same measures useful in dialectical contexts will, mutatis mutandis, be useful here: knowing what premises an audience of a given type is likely to believe, and knowing how to find premises from which the desired conclusion follows.
 
-The *Rhetoric* does fit this general description: Aristotle includes both discussions of types of person or audience (with generalizations about what each type tends to believe) and a summary version (in II.23) of the argument patterns discussed in the *Topics*. For further discussion of his rhetoric see Aristotle’s rhetoric.
+The *Rhetoric* does fit this general description: Aristotle includes both discussions of types of person or audience (with generalizations about what each type tends to believe) and a summary version (in II.23) of the argument patterns discussed in the *Topics*. For further discussion of his rhetoric see [Aristotle’s rhetoric](../a/aristotle-rhetoric.md).
 
 ## 10. Sophistical Arguments
 
@@ -530,9 +501,9 @@ Demonstrations and dialectical arguments are both forms of valid argument, for A
 
 Arguments of the first type in modern terms, appear to be valid but are really invalid. Arguments of the second type are at first more perplexing: given that acceptability is a matter of what people believe, it might seem that whatever appears to be *endoxos* must actually be *endoxos*. However, Aristotle probably has in mind arguments with premises that may at first glance *seem* to be acceptable but which, upon a moment’s reflection, we immediately realize we do not actually accept. Consider this example from Aristotle’s time:
 
-- Whatever you have not lost, you still have.
-- You have not lost horns.
-- Therefore, you still have horns
+* Whatever you have not lost, you still have.
+* You have not lost horns.
+* Therefore, you still have horns
 
 This is transparently bad, but the problem is not that it is invalid: the problem is rather that the first premise, though superficially plausible, is false. In fact, anyone with a little ability to follow an argument will realize that at once upon seeing this very argument.
 
@@ -550,9 +521,9 @@ In *Metaphysics* IV (Γ), however, Aristotle takes what appears to be a differen
 
 This is the most secure of all principles, Aristotle tells us, because “it is impossible to be in error about it”. Since it is a first principle, it cannot be demonstrated; those who think otherwise are “uneducated in analytics”. However, Aristotle then proceeds to give what he calls a “refutative demonstration” (*apodeixai elenktikôs*) of this principle.
 
-Further discussion of this principle and Aristotle’s arguments concerning it belong to a treatment of his metaphysics (see Aristotle: Metaphysics). However, it should be noted that: (1) these arguments draw on Aristotle’s views about logic to a greater extent than any treatise outside the logical works themselves; (2) in the logical works, the principle of non-contradiction is one of Aristotle’s favorite illustrations of the “common principles” (*koinai archai*) that underlie the art of dialectic.
+Further discussion of this principle and Aristotle’s arguments concerning it belong to a treatment of his metaphysics (see [Aristotle: Metaphysics](../a/aristotle-metaphysics.md)). However, it should be noted that: (1) these arguments draw on Aristotle’s views about logic to a greater extent than any treatise outside the logical works themselves; (2) in the logical works, the principle of non-contradiction is one of Aristotle’s favorite illustrations of the “common principles” (*koinai archai*) that underlie the art of dialectic.
 
-See Aristotle’s Metaphysics, Aristotle on non-contradiction, Dancy 1975, and Code 1986 for further discussion.
+See [Aristotle’s Metaphysics](../a/aristotle-metaphysics.md), [Aristotle on non-contradiction](../a/aristotle-noncontradiction.md), Dancy 1975, and Code 1986 for further discussion.
 
 ## 12. Time and Necessity: The Sea-Battle
 
@@ -571,60 +542,60 @@ Such a conclusion is, as Aristotle is quick to note, a problem both for his own 
 
 This much would probably be accepted by most interpreters. What the restriction is, however, and just what motivates it are matters of wide disagreement. It has been proposed, for instance, that Aristotle adopted, or at least flirted with, a three-valued logic for future propositions, or that he countenanced truth-value gaps, or that his solution includes still more abstruse reasoning. The literature is much too complex to summarize: see Anscombe, Hintikka, D. Frede, Whitaker, Waterlow.
 
-Historically, at least, it is likely that Aristotle is responding to an argument originating with the Megarian philosophers. He ascribes the view that only that which happens is possible to the Megarians in *Metaphysics* IX (Θ). The puzzle with which he is concerned strongly recalls the “Master Argument” of Diodorus Cronus especially in certain further details. For instance, Aristotle imagines the statement about tomorrow’s sea battle having been uttered ten thousand years ago. If it was true, then its truth was a fact about the past; if the past is now unchangeable, then so is the truth value of that past utterance. This recalls the Master Argument’s premise that “what is past is necessary”. Diodorus Cronus was active a little after Aristotle, and he was certainly influenced by Megarian views, whether or not it is correct to call him a Megarian (David Sedley 1977 argues that he was instead a member of the Dialectical School which was in any event an offshoot of the Megarians; see Dorion 1995 and Döring 1989, Ebert 2008 and the article Dialectical School)[^döring-1989][^dorion-1995][^ebert-2008][^sedley-1977]. It is therefore likely that Aristotle’s target here is some Megarian argument, perhaps a forerunner of Diodorus’ Master Argument.
+Historically, at least, it is likely that Aristotle is responding to an argument originating with the Megarian philosophers. He ascribes the view that only that which happens is possible to the Megarians in *Metaphysics* IX (Θ). The puzzle with which he is concerned strongly recalls the “Master Argument” of [Diodorus Cronus](../d/diodorus-cronus.md) especially in certain further details. For instance, Aristotle imagines the statement about tomorrow’s sea battle having been uttered ten thousand years ago. If it was true, then its truth was a fact about the past; if the past is now unchangeable, then so is the truth value of that past utterance. This recalls the Master Argument’s premise that “what is past is necessary”. Diodorus Cronus was active a little after Aristotle, and he was certainly influenced by Megarian views, whether or not it is correct to call him a Megarian (David Sedley 1977 argues that he was instead a member of the [Dialectical School](../d/dialectical-school.md) which was in any event an offshoot of the Megarians; see Dorion 1995 and Döring 1989, Ebert 2008 and the article Dialectical School). It is therefore likely that Aristotle’s target here is some Megarian argument, perhaps a forerunner of Diodorus’ Master Argument.
 
 ## 13. Glossary of Aristotelian Terminology
 
-- Accept: *tithenai* (in a dialectical argument)
-- Accepted: *endoxos* (also ‘reputable’ ‘common belief’)
-- Accident: *sumbebêkos* (see *incidental*)
-- Accidental: *kata sumbebêkos*
-- Affirmation: *kataphasis*
-- Affirmative: *kataphatikos*
-- Assertion: *apophansis* (sentence with a truth value, declarative sentence)
-- Assumption: *hupothesis*
-- Belong: *huparchein*
-- Category: *katêgoria* (see the discussion in Section 7.3).
-- Contradict: *antiphanai*
-- Contradiction: *antiphasis* (in the sense “contradictory pair of propositions” and also in the sense “denial of a proposition”)
-- Contrary: *enantion*
-- Deduction: *sullogismos*
-- Definition: *horos*, *horismos*
-- Demonstration: *apodeixis*
-- Denial (of a proposition): *apophasis*
-- Dialectic: *dialektikê* (the *art* of dialectic)
-- Differentia: *diaphora*; specific difference, *eidopoios diaphora*
-- Direct: *deiktikos* (of proofs; opposed to “through the impossible”)
-- Essence: *to ti esti*, *to ti ên einai*
-- Essential: *en tôi ti esti* (of predications)
-- Extreme: *akron* (of the major and minor terms of a deduction)
-- Figure: *schêma*
-- Form: *eidos* (see also Species)
-- Genus: *genos*
-- Immediate: *amesos* (“without a middle”)
-- Impossible: *adunaton*; “through the impossible” (*dia tou adunatou*), of some proofs.
-- Incidental: see Accidental
-- Induction: *epagôgê*
-- Middle, middle term (of a deduction): *meson*
-- Negation (of a term): *apophasis*
-- Objection: *enstasis*
-- Particular: *en merei*, *epi meros* (of a proposition); *kath’hekaston* (of individuals)
-- Peculiar, Peculiar Property: *idios*, *idion*
-- Possible: *dunaton*, *endechomenon*; *endechesthai* (verb: “be possible”)
-- Predicate: *katêgorein* (verb); *katêegoroumenon* (“what is predicated”)
-- Predication: *katêgoria* (act or instance of predicating, type of predication)
-- Primary: *prôton*
-- Principle: *archê* (starting point of a demonstration)
-- Quality: *poion*
-- Reduce, Reduction: *anagein*, *anagôgê*
-- Refute: *elenchein*; refutation, *elenchos*
-- Science: *epistêmê*
-- Species: *eidos*
-- Specific: *eidopoios* (of a differentia that “makes a species”, *eidopoios diaphora*)
-- Subject: *hupokeimenon*
-- Substance: *ousia*
-- Term: *horos*
-- Universal: *katholou* (both of propositions and of individuals)
+* Accept: *tithenai* (in a dialectical argument)
+* Accepted: *endoxos* (also ‘reputable’ ‘common belief’)
+* Accident: *sumbebêkos* (see *incidental*)
+* Accidental: *kata sumbebêkos*
+* Affirmation: *kataphasis*
+* Affirmative: *kataphatikos*
+* Assertion: *apophansis* (sentence with a truth value, declarative sentence)
+* Assumption: *hupothesis*
+* Belong: *huparchein*
+* Category: *katêgoria* (see the discussion in Section 7.3).
+* Contradict: *antiphanai*
+* Contradiction: *antiphasis* (in the sense “contradictory pair of propositions” and also in the sense “denial of a proposition”)
+* Contrary: *enantion*
+* Deduction: *sullogismos*
+* Definition: *horos*, *horismos*
+* Demonstration: *apodeixis*
+* Denial (of a proposition): *apophasis*
+* Dialectic: *dialektikê* (the *art* of dialectic)
+* Differentia: *diaphora*; specific difference, *eidopoios diaphora*
+* Direct: *deiktikos* (of proofs; opposed to “through the impossible”)
+* Essence: *to ti esti*, *to ti ên einai*
+* Essential: *en tôi ti esti* (of predications)
+* Extreme: *akron* (of the major and minor terms of a deduction)
+* Figure: *schêma*
+* Form: *eidos* (see also Species)
+* Genus: *genos*
+* Immediate: *amesos* (“without a middle”)
+* Impossible: *adunaton*; “through the impossible” (*dia tou adunatou*), of some proofs.
+* Incidental: see Accidental
+* Induction: *epagôgê*
+* Middle, middle term (of a deduction): *meson*
+* Negation (of a term): *apophasis*
+* Objection: *enstasis*
+* Particular: *en merei*, *epi meros* (of a proposition); *kath’hekaston* (of individuals)
+* Peculiar, Peculiar Property: *idios*, *idion*
+* Possible: *dunaton*, *endechomenon*; *endechesthai* (verb: “be possible”)
+* Predicate: *katêgorein* (verb); *katêegoroumenon* (“what is predicated”)
+* Predication: *katêgoria* (act or instance of predicating, type of predication)
+* Primary: *prôton*
+* Principle: *archê* (starting point of a demonstration)
+* Quality: *poion*
+* Reduce, Reduction: *anagein*, *anagôgê*
+* Refute: *elenchein*; refutation, *elenchos*
+* Science: *epistêmê*
+* Species: *eidos*
+* Specific: *eidopoios* (of a differentia that “makes a species”, *eidopoios diaphora*)
+* Subject: *hupokeimenon*
+* Substance: *ousia*
+* Term: *horos*
+* Universal: *katholou* (both of propositions and of individuals)
 
 ## References（引用注释）
 
@@ -632,11 +603,7 @@ Historically, at least, it is likely that Aristotle is responding to an argument
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-logic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-logic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-logic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-logic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -644,7 +611,7 @@ Historically, at least, it is likely that Aristotle is responding to an argument
 
 ## Related Entries
 
-Aristotle, General Topics: aesthetics | Aristotle, General Topics: metaphysics | Aristotle, General Topics: rhetoric | Aristotle, Special Topics: mathematics | Aristotle, Special Topics: on non-contradiction | Chrysippus | Diodorus Cronus | future contingents | logic: ancient | logic: relevance | Megaric School | square of opposition | Stoicism
+[Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [Aristotle, Special Topics: mathematics](../a/aristotle-mathematics.md) | [Aristotle, Special Topics: on non-contradiction](../a/aristotle-noncontradiction.md) | Chrysippus | [Diodorus Cronus](../d/diodorus-cronus.md) | [future contingents](../f/future-contingents.md) | [logic: ancient](../l/logic-ancient.md) | [logic: relevance](../l/logic-relevance.md) | Megaric School | [square of opposition](../s/square.md) | [Stoicism](../s/stoicism.md)
 
 ### Acknowledgments
 

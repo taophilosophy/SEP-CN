@@ -1,4 +1,5 @@
 # Alcmaeon
+
 **First published Thu Apr 10, 2003; substantive revision Fri Jul 18, 2025**
 
 *Huffman, Carl*
@@ -123,11 +124,7 @@ Alcmaeon had been somewhat neglected in recent scholarship on early Greek philos
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alcmaeon). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alcmaeon/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alcmaeon&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alcmaeon/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alcmaeon" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alcmaeon/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alcmaeon&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alcmaeon/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -135,7 +132,7 @@ Alcmaeon had been somewhat neglected in recent scholarship on early Greek philos
 
 ## Related Entries
 
-Anaximander | Anaximenes | Aristotle | Empedocles | Philolaus | Plato | Pythagoras | Pythagoreanism
+Anaximander | Anaximenes | [Aristotle](../a/aristotle.md) | [Empedocles](../e/empedocles.md) | [Philolaus](../p/philolaus.md) | [Plato](../p/plato.md) | [Pythagoras](../p/pythagoras.md) | [Pythagoreanism](../p/pythagoreanism.md)
 
 [^année-2019]: Année, M., 2019, *Alcméon de Crotone. Fragments. Traité Scientifique en Prose ou Poème Médical?*, Paris: Vrin. (An edition of the fragments based on the heterodox view that Alcmaeon must be understood as much in light of Spartan song culture as Ionian cosmology.)
 

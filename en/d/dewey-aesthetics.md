@@ -1,4 +1,5 @@
 # Dewey’s Aesthetics
+
 **First published Fri Sep 29, 2006; substantive revision Tue Sep 30, 2025**
 
 *Leddy, Tom, Puolakka, Kalle*
@@ -345,30 +346,26 @@ Other works by Dewey cited in the text:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dewey-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dewey-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dewey-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dewey-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dewey-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dewey-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dewey-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dewey-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Tom Leddy’s blog [*Aesthetics Today*](https://aestheticstoday.blogspot.com/p/additional-materials-not-included-in.html), includes additional material on Dewey’s aesthetics, from Dewey’s early work to *Art as Experience*, and on its critical reaction.
-- [China Institute](https://www.chinainstitute.org/), founded in 1926 by John Dewey, Hu Shih, Paul Monroe, and Dr. Kuo Ping-wen.
-- Yong Ho, 2004, “[China Institute and Columbia University](https://chineselectures.org/cicu.htm)”, presented at the Columbia’s China Connection Conference at Columbia University, September 2004.
-- Library of Congress, “[NAACP: A Century in the Fight for Freedom: Founding and Early Years](https://www.loc.gov/exhibits/naacp/founding-and-early-years.html)”, Exhibition (accessed January 4, 2021).
-- [The Barnes Foundation](https://www.barnesfoundation.org/)
-- [Center for Dewey Studies](https://deweycenter.siu.edu/)
-- [The John Dewey Society](https://www.johndeweysociety.org/).
-- [*Education and Culture*](https://docs.lib.purdue.edu/eandc/), the journal of the John Dewey Society.
-- [Excerpts from *Experience and Nature* (pdf)](http://www.scienzepostmoderne.org/OpereComplete/Dewey.John..Experience%20and%20Nature%20%281925,%201929%29.pdf).
-- [John Dewey](https://iep.utm.edu/dewey/), entry by John Field in the *Internet Encyclopedia of Philosophy*.
-- [John Dewey, American Pragmatist](http://dewey.pragmatism.org/), at pragmatism.org.
-- [John Dewey](https://en.wikipedia.org/wiki/John_Dewey), entry in Wikipedia.
+* Tom Leddy’s blog [*Aesthetics Today*](https://aestheticstoday.blogspot.com/p/additional-materials-not-included-in.html), includes additional material on Dewey’s aesthetics, from Dewey’s early work to *Art as Experience*, and on its critical reaction.
+* [China Institute](https://www.chinainstitute.org/), founded in 1926 by John Dewey, Hu Shih, Paul Monroe, and Dr. Kuo Ping-wen.
+* Yong Ho, 2004, “[China Institute and Columbia University](https://chineselectures.org/cicu.htm)”, presented at the Columbia’s China Connection Conference at Columbia University, September 2004.
+* Library of Congress, “[NAACP: A Century in the Fight for Freedom: Founding and Early Years](https://www.loc.gov/exhibits/naacp/founding-and-early-years.html)”, Exhibition (accessed January 4, 2021).
+* [The Barnes Foundation](https://www.barnesfoundation.org/)
+* [Center for Dewey Studies](https://deweycenter.siu.edu/)
+* [The John Dewey Society](https://www.johndeweysociety.org/).
+* [*Education and Culture*](https://docs.lib.purdue.edu/eandc/), the journal of the John Dewey Society.
+* [Excerpts from *Experience and Nature* (pdf)](http://www.scienzepostmoderne.org/OpereComplete/Dewey.John..Experience%20and%20Nature%20%281925,%201929%29.pdf).
+* [John Dewey](https://iep.utm.edu/dewey/), entry by John Field in the *Internet Encyclopedia of Philosophy*.
+* [John Dewey, American Pragmatist](http://dewey.pragmatism.org/), at pragmatism.org.
+* [John Dewey](https://en.wikipedia.org/wiki/John_Dewey), entry in Wikipedia.
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics: aesthetic judgment | aesthetics of the everyday | Croce, Benedetto: aesthetics | Dewey, John | Goodman, Nelson: aesthetics | music: philosophy of | pragmatism
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [aesthetics of the everyday](../a/aesthetics-of-everyday.md) | Croce, Benedetto: aesthetics | [Dewey, John](../d/dewey.md) | [Goodman, Nelson: aesthetics](../g/goodman-aesthetics.md) | [music: philosophy of](../m/music.md) | [pragmatism](../p/pragmatism.md)
 
 ### Acknowledgments
 
@@ -698,7 +695,7 @@ Kalle Puolakka would like to thank The Finnish Cultural Foundation for financial
 
 [^shearer-1935b]: –––, 1935b, “Dewey’s Esthetic Theory. II”, *The Journal of Philosophy*, 32(24): 650–664. doi:10.2307/2016825
 
-[^shelley-2009]: Shelley, James, 2009 [2017], “The Concept of the Aesthetic”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition) Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/aesthetic-concept/](https://plato.stanford.edu/archives/win2017/entries/aesthetic-concept/)>
+[^shelley-2009]: Shelley, James, 2009 [2017], “The Concept of the Aesthetic”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition) Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/aesthetic-concept/](../a/aesthetic-concept.md)>
 
 [^shusterman-1992]: Shusterman, Richard, 1992, *Pragmatist Aesthetics: Living Beauty, Rethinking Art*, Oxford and Cambridge, MA: Blackwell.
 

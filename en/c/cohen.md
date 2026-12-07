@@ -1,4 +1,5 @@
 # Hermann Cohen
+
 **First published Thu Jul 15, 2010; substantive revision Tue Sep 10, 2024**
 
 *Edgar, Scott*
@@ -199,19 +200,15 @@ A small number of Cohen’s writings are avilable in English. They can be found 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cohen). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cohen/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cohen&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cohen/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cohen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cohen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cohen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cohen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Critical Idealism](http://criticalidealism.blogspot.com/): The North American Hermann Cohen Society
+* [Critical Idealism](http://criticalidealism.blogspot.com/): The North American Hermann Cohen Society
 
 ## Related Entries
 
-Buber, Martin | Cassirer, Ernst | Helmholtz, Hermann von | Kant, Immanuel | Kant, Immanuel: moral philosophy | Kant, Immanuel: views on space and time | Lange, Friedrich Albert | monotheism | Natorp, Paul | psychologism | Rosenzweig, Franz
+[Buber, Martin](../b/buber.md) | [Cassirer, Ernst](../c/cassirer.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: views on space and time](../k/kant-spacetime.md) | [Lange, Friedrich Albert](../f/friedrich-lange.md) | [monotheism](../m/monotheism.md) | [Natorp, Paul](../n/natorp.md) | [psychologism](../p/psychologism.md) | [Rosenzweig, Franz](../r/rosenzweig.md)
 
 [^for-1986]: For a complete bibliography of Cohen’s works, see Holzhey 1986, 1.355–383.
 

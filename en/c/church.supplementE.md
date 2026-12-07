@@ -2,15 +2,15 @@
 
 > （《church》词条补充材料，源：plato.stanford.edu/entries/church/supplementE.html）
 
-#### Supplement to Alonzo Church
+## Supplement to Alonzo Church
 
 ## E. Philosophy of Language
 
-- E.1 Why Formal Semantics?
-- E.2 Intensional Semantics
-- E.3 The Logic of Sense and Denotation
-- E.4 LSD and the Criteria of Identity for Concepts
-- E.5 Russellian Philosophy of Language
+* E.1 Why Formal Semantics?
+* E.2 Intensional Semantics
+* E.3 The Logic of Sense and Denotation
+* E.4 LSD and the Criteria of Identity for Concepts
+* E.5 Russellian Philosophy of Language
 
 ### E.1 Why Formal Semantics?
 
@@ -54,13 +54,13 @@ The *designatum* of a complex name is a function of the *designata* of that name
 
 Another important kind of expression for Church is a *form* (1956a: §02), which is an expression obtained from a complex name by replacing one or more of its constituent names by a free occurrence of a variable (that doesn’t otherwise occur in the original complex). Suppose that we begin with the complex names:
 
-- Venus is the first planet visible in the evening
-- Venus is the last planet visible in the morning.
+* Venus is the first planet visible in the evening
+* Venus is the last planet visible in the morning.
 
 We can then replace the first constituent proper name in each of these with a free occurrence of a variable, to obtain the following (singulary) forms:
 
-- $x$ is the first planet visible in the evening
-- $x$ is the last planet visible in the morning.
+* $x$ is the first planet visible in the evening
+* $x$ is the last planet visible in the morning.
 
 Two (*n*-ary) forms are *concurrent* if they agree in their values—i.e., have the same value or no value—for every assignment of values to their free variables. For example, the two singulary forms just obtained are concurrent, since they both have the value True for the value Venus of $x$ and the value False for all other values of $x$. (Compare the forms “$x$ is the smallest perfect number” and “$x$ is the factorial of 3”.)
 
@@ -74,15 +74,15 @@ If a component form is replaced by another form that is concurrent to it, the en
 
 For example, suppose that we begin with
 
-- Venus is the first planet visible in the evening and also orbits the Sun
+* Venus is the first planet visible in the evening and also orbits the Sun
 
 and obtain the form
 
-- $x$ is the first planet visible in the evening and also orbits $y.$
+* $x$ is the first planet visible in the evening and also orbits $y.$
 
 If we replace the first component form with a concurrent one, the result is concurrent to the original form:
 
-- $x$ is the last planet visible in the morning and also orbits $y.$
+* $x$ is the last planet visible in the morning and also orbits $y.$
 
 Two forms are *concept-concurrent* if they agree in their concept value for every assignment of concept values to their free variables (1956a: fn. 30). This requires another principle for variables, which we omit from our exposition (see 1951b [BE: 284–5]).
 
@@ -124,9 +124,9 @@ The point is that while Alternative (2) can provide insight into modal logic (cf
 
 A more stringent criterion is Alternative (1), which is related to the process of functional abstraction. According to Alternative (1), two complex concepts are identical iff the corresponding complex expressions have the same free variables and can each be obtained from the other by a sequence of applications of:
 
-- Alphabetic changes of bound variables, i.e., alpha-conversion (see [supplement D](church.supplementD.md))
-- The replacement of component expressions by strict synonyms of the same type
-- λ-conversion (see [supplement D](church.supplementD.md)).
+* Alphabetic changes of bound variables, i.e., alpha-conversion (see [supplement D](church.supplementD.md))
+* The replacement of component expressions by strict synonyms of the same type
+* λ-conversion (see [supplement D](church.supplementD.md)).
 
 Alternative (1) raises a constellation of issues (see the citations to follow). However, the basic issue can be seen from the following example adopted from Kripke’s thought experiment (1979), according to which Peter does not realize that Paderewski the great concert pianist is Paderewski the Polish diplomat. Consider examples (1)–(5), where *a =* Paderewski:
 
@@ -184,9 +184,9 @@ Yet someone could believe the proposition expresses by the second without believ
 
 Church made a modification to Carnap’s criterion by weakening Carnap’s excessively strict syntactic requirement and strengthening his rather lax semantic one. According to Alternative (0) two complex concepts are identical iff their corresponding complex expressions are *synonymously isomorphic*; that is, they have the same free variables and can each be obtained from the other by a sequence of applications of:
 
-- Alphabetic changes of bound variables, i.e., alpha-conversion (see [supplement D](church.supplementD.md))
-- The replacement of a component expression of a given type by a simple synonym of the same type
-- The replacement of a component simple expression of a given type by a synonym of the same type
+* Alphabetic changes of bound variables, i.e., alpha-conversion (see [supplement D](church.supplementD.md))
+* The replacement of a component expression of a given type by a simple synonym of the same type
+* The replacement of a component simple expression of a given type by a synonym of the same type
 
 In contrast with Alternative (1), λ-conversion is not allowed, so the main issue here is what Church means by “synonym”. The key point appears to be that while complex expressions of a type can be stipulated to be synonymous with simple expressions of that type, and while simple expressions of a type can be stipulated to be synonymous with complex or simple expressions of that type, *complex expressions cannot be stipulated to be synonymous with other complex expressions*. A plausible reason for this is that complex expressions express corresponding complex concepts, which, if they have different parts and structure, are distinct. (This is related to the aforementioned Russell-Myhill Paradox discussed in section 4.5 of the main text.)
 

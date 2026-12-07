@@ -1,4 +1,5 @@
 # Shem Tov Ibn Falaquera
+
 **First published Mon Jul 2, 2007; substantive revision Fri Aug 28, 2020**
 
 *Harvey, Steve*
@@ -79,11 +80,7 @@ Below is a list of editions and translations of Falaquera’s works. References 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=falaquera). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/falaquera/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=falaquera&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/falaquera/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=falaquera" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/falaquera/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=falaquera&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/falaquera/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -91,7 +88,7 @@ Below is a list of editions and translations of Falaquera’s works. References 
 
 ## Related Entries
 
-al-Farabi | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | Ibn Daud, Abraham | Ibn Rushd [Averroes] | Maimonides
+[al-Farabi](../a/al-farabi.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [Ibn Daud, Abraham](../a/abraham-daud.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Maimonides](../m/maimonides.md)
 
 [^battei-1986]: *Battei Hanhagat Guf ha-Bari’; Battei Hanhagat ha-Nefesh* (Verses on the Regimen of the Healthy Body; Verses on the Regimen of the Soul). Ed. and Spanish trans. María Encarnación Varela Moreno, *Versos para la sana conducción del cuerpo; versos para la conducción del alma de Šem Tob ibn Falaquera*. Granada: Universidad de Granada, 1986.
 

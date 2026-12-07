@@ -2,7 +2,7 @@
 
 > （《essential-accidental》词条补充材料，源：plato.stanford.edu/entries/essential-accidental/origin-essentialism.html）
 
-#### Supplement to Essential vs. Accidental Properties
+## Supplement to Essential vs. Accidental Properties
 
 ## Arguments for Origin Essentialism
 
@@ -12,10 +12,10 @@ Accounts of the first sort (offered by J. L. Mackie (1974) and P. Mackie (2006))
 
 Before beginning the main discussion, there is a minor problem to finesse. The claim that every organism and artifact has its origin essentially is a universally quantified claim and not an existentially quantified one, so it does not by itself make an essentialist claim, on any of the characterizations of essentialism given in §1.3 of the main entry. Nonetheless, its essentialist import is clear, since it is hardly controversial that there are in fact organisms and artifacts. So, in an extended sense, the claim that every organism and artifact has its origin essentially counts as an essentialist claim.
 
-- 1. The Argument(s) from Sufficiency
-- 2. The Recycling Problem
-- 3. The Tolerance Problem
-- 4. The Generality Problem
+* 1\. The Argument(s) from Sufficiency
+* 2\. The Recycling Problem
+* 3\. The Tolerance Problem
+* 4\. The Generality Problem
 
 ### 1. The Argument(s) from Sufficiency
 
@@ -142,7 +142,6 @@ Although this argument is immune from the problem posed by the possibility of re
 Just as it is difficult to say just how serious a problem the recycling problem is, it is also difficult to say just how serious a problem the generality problem is. However the recycling problem and the generality problem make clear that origin essentialists should welcome a new route to origin essentialism—a route that does not demand the acceptance of order essentialism and that serves up a fairly general origin essentialist claim as its conclusion.
 
 Return to main entry
-
 
 ## Notes（原文脚注，引自主文）
 

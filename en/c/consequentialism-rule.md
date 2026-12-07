@@ -1,4 +1,5 @@
 # Rule Consequentialism
+
 **First published Wed Dec 31, 2003; substantive revision Sun Jan 15, 2023**
 
 *Hooker, Brad*
@@ -57,37 +58,17 @@ Note that those pressures concern the distribution of resources. There is a furt
 
 To illustrate this, let us take an artificially simple population, divided into just two groups.
 
-> |   | Units of welfare | Total welfare for both groups |   |
-> | --- | --- | --- | --- |
-> | **Alternative 1** | Per person | Per group |   |
-> | 10,000 people in group A | 1 | 10,000 |   |
-> | 100,000 people in group B | 10 | 1,000,000 |   |
-> |   |   |   | *Impartially* calculated: 1,010,000 |
-
-> |   | Units of welfare | Total welfare for both groups |   |
-> | --- | --- | --- | --- |
-> | **Alternative 2** | Per person | Per group |   |
-> | 10,000 people in group A | 8 | 80,000 |   |
-> | 100,000 people in group B | 9 | 900,000 |   |
-> |   |   |   | *Impartially* calculated: 980,000 |
+> <table> <tbody> <tr> <td>&nbsp;</td> <td colspan="2">Units of welfare</td> <td>Total welfare for both groups</td> </tr> <tr> <td><strong>Alternative 1</strong></td> <td>Per person</td> <td>Per group</td> <td>&nbsp;</td> </tr> <tr> <td>10,000 people in group A</td> <td>1</td> <td>10,000</td> <td>&nbsp;</td> </tr> <tr> <td>100,000 people in group B</td> <td>10</td> <td>1,000,000</td> <td>&nbsp;</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td><em>Impartially</em> calculated: 1,010,000</td> </tr> </tbody> </table>
+>
+> <table> <tbody> <tr> <td>&nbsp;</td> <td colspan="2">Units of welfare</td> <td>Total welfare for both groups</td> </tr> <tr> <td><strong>Alternative 2</strong></td> <td>Per person</td> <td>Per group</td> <td>&nbsp;</td> </tr> <tr> <td>10,000 people in group A</td> <td>8</td> <td>80,000</td> <td>&nbsp;</td> </tr> <tr> <td>100,000 people in group B</td> <td>9</td> <td>900,000</td> <td>&nbsp;</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td><em>Impartially</em> calculated: 980,000</td> </tr> </tbody> </table>
 
 Many people would think Alternative 2 above better than Alternative 1, and might think that the comparison between these alternatives shows that there is always pressure in favor of greater equality of welfare.
 
 As Derek Parfit (1997)[^parfit-1997] in particular has argued, however, we must not be too hasty. Consider the following choice:
 
-> |   | Units of welfare | Total welfare for both groups |   |
-> | --- | --- | --- | --- |
-> | **Alternative 1** | Per person | Per group |   |
-> | 10,000 people in group A | 1 | 10,000 |   |
-> | 100,000 people in group B | 10 | 1,000,000 |   |
-> |   |   |   | *Impartially* calculated: 1,010,000 |
-
-> |   | Units of welfare | Total welfare for both groups |   |
-> | --- | --- | --- | --- |
-> | **Alternative 3** | Per person | Per group |   |
-> | 10,000 people in group A | 1 | 10,000 |   |
-> | 100,000 people in group B | 1 | 100,000 |   |
-> |   |   |   | *Impartially* calculated: 110,000 |
+> <table> <tbody> <tr> <td>&nbsp;</td> <td colspan="2">Units of welfare</td> <td>Total welfare for both groups</td> </tr> <tr> <td><strong>Alternative 1</strong></td> <td>Per person</td> <td>Per group</td> <td>&nbsp;</td> </tr> <tr> <td>10,000 people in group A</td> <td>1</td> <td>10,000</td> <td>&nbsp;</td> </tr> <tr> <td>100,000 people in group B</td> <td>10</td> <td>1,000,000</td> <td>&nbsp;</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td><em>Impartially</em> calculated: 1,010,000</td> </tr> </tbody> </table>
+>
+> <table> <tbody> <tr> <td>&nbsp;</td> <td colspan="2">Units of welfare</td> <td>Total welfare for both groups</td> </tr> <tr> <td><strong>Alternative 3</strong></td> <td>Per person</td> <td>Per group</td> <td>&nbsp;</td> </tr> <tr> <td>10,000 people in group A</td> <td>1</td> <td>10,000</td> <td>&nbsp;</td> </tr> <tr> <td>100,000 people in group B</td> <td>1</td> <td>100,000</td> <td>&nbsp;</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td><em>Impartially</em> calculated: 110,000</td> </tr> </tbody> </table>
 
 Is equality of welfare so important that Alternative 3 is superior to Alternative 1? To take an example of Parfit’s, suppose the only way to make everyone equal with respect to sight is to make everyone totally blind. Is such “levelling down” required by morality? Indeed, is it in any way at all morally desirable?
 
@@ -173,7 +154,7 @@ For example, consider an act of murder that results in slightly more good than a
 
 Or consider someone who gives to her child, or keeps for herself, some resource of her own instead of contributing it to help some stranger who would have gained slightly more from that resource. Such an action hardly seems wrong. Yet the maximising act-consequentialist criterion judges it to be wrong. Indeed, imagine how much self-sacrifice an averagely well-off person would have to make before her further actions satisfied the maximising act-consequentialist criterion of wrongness. She would have to give to the point where further sacrifices from her in order to benefit others would harm her more than they would benefit the others. Thus, the maximising act-consequentialist criterion of wrongness is often accused of being unreasonably demanding.
 
-The objections just directed at maximising act-consequentialism could be side-stepped by a version of act-consequentialism that did not require maximising the good. This sort of act-consequentialism is now called satisficing consequentialism. See the entry on consequentialism/ for more on such a theory.
+The objections just directed at maximising act-consequentialism could be side-stepped by a version of act-consequentialism that did not require maximising the good. This sort of act-consequentialism is now called satisficing consequentialism. See the entry on [consequentialism/](../c/consequentialism.md) for more on such a theory.
 
 ## 6. Formulating Full Rule-consequentialism
 
@@ -313,7 +294,7 @@ The fact that these rules are endorsed by rule-consequentialism makes rule-conse
 
 Rule-consequentialism may agree with Rossian pluralism in endorsing rules against physically attacking the innocent, stealing, promise breaking, and rules requiring various kinds of loyalty and more generally doing good for others. But rule-consequentialism goes beyond Rossian pluralism by specifying an underlying unifying principle that provides impartial justification for such rules. Other moral theories try to do this too. Such theories include some forms of Kantianism (Audi 2001, 2004)[^audi-2001][^audi-2004] and some forms of contractualism (Scanlon 1998; Parfit 2011; Levy 2013)[^levy-2013][^parfit-2011][^scanlon-1998]. In any case, the first way of arguing for rule-consequentialism is to argue that it specifies an underlying principle that provides impartial justification for intuitively plausible moral rules, and that no rival theory does this as well (Urmson 1953; Brandt 1967; Hospers 1972; Hooker 2000)[^brandt-1967][^hooker-2000][^hooker-2000-2][^hospers-1972][^urmson-1953]. (Attacks on this line of argument for rule-consequentialism include Stratton-Lake 1997; Thomas 2000; D. Miller 2000; Montague 2000; Arneson 2005; Moore 2007; Hills 2010; Levy 2014.)[^arneson-2005][^hills-2010][^levy-2014][^miller-2000][^montague-2000][^moore-2007][^stratton-lake-1997][^thomas-2000]
 
-This first way of arguing for rule-consequentialism might be seen as drawing on the idea that a theory is better justified to us to the extent that it increases coherence within our beliefs (Rawls 1951, 1971: 19–21, 46–51; DePaul 1987; Ebertz 1993; Sayre-McCord 1986, 1996)[^ebertz-1993][^rawls-1951][^rawls-1971][^sayre-mccord-1986][^sayre-mccord-1996]. [See the entry on coherentist theories of epistemic justification.] But the approach might also be seen as moderately foundationalist in that it begins with a set of beliefs (in various moral rules) to which it assigns independent credibility though not infallibility (Audi 1996, 2004; Crisp 2000)[^audi-1996][^audi-2004][^crisp-2000]. [See the entry on foundationalist theories of epistemic justification.] Admittedly, coherence with our moral beliefs does not make a moral theory *true*, since our moral beliefs might be mistaken. Nevertheless, if a moral theory fails significantly to cohere with our moral beliefs, this undermines the theory’s ability to be justified to us.
+This first way of arguing for rule-consequentialism might be seen as drawing on the idea that a theory is better justified to us to the extent that it increases coherence within our beliefs (Rawls 1951, 1971: 19–21, 46–51; DePaul 1987; Ebertz 1993; Sayre-McCord 1986, 1996)[^ebertz-1993][^rawls-1951][^rawls-1971][^sayre-mccord-1986][^sayre-mccord-1996]. [See the entry on [coherentist theories of epistemic justification](../j/justep-coherence.md).] But the approach might also be seen as moderately foundationalist in that it begins with a set of beliefs (in various moral rules) to which it assigns independent credibility though not infallibility (Audi 1996, 2004; Crisp 2000)[^audi-1996][^audi-2004][^crisp-2000]. [See the entry on [foundationalist theories of epistemic justification](../j/justep-foundational.md).] Admittedly, coherence with our moral beliefs does not make a moral theory *true*, since our moral beliefs might be mistaken. Nevertheless, if a moral theory fails significantly to cohere with our moral beliefs, this undermines the theory’s ability to be justified to us.
 
 Wolf (2016)[^wolf-2016] and Copp (2020)[^copp-2020] argue that the meta-ethical view that morality is a social practice with a particular function might lead us to rule-consequentialism. However, Hooker (forthcoming) contends that the meta-ethical view that morality is a social practice with a particular function stands in need of justification in terms of whether it coheres with our considered moral principles and more specific considered moral judgements. In other words, that meta-ethical view about the function of morality needs to be judged in terms of whether it helps us achieve a reflective equilibrium among our beliefs or not.
 
@@ -393,19 +374,15 @@ The mechanics of teaching new codes throws up serious questions for forms of rul
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentialism-rule). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consequentialism-rule/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consequentialism-rule&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consequentialism-rule/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentialism-rule" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequentialism-rule/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequentialism-rule&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequentialism-rule/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Utilitarianism: Act and Rule](https://www.iep.utm.edu/util-a-r/#H2), entry in the *Internet Encyclopedia of Philosophy*.
+* [Utilitarianism: Act and Rule](https://www.iep.utm.edu/util-a-r/#H2), entry in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-consequentialism | equality
+[consequentialism](../c/consequentialism.md) | [equality](../e/equality.md)
 
 ### Acknowledgments
 

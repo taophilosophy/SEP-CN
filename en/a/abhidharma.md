@@ -1,4 +1,5 @@
 # Abhidharma
+
 **First published Mon Aug 16, 2010; substantive revision Tue Mar 31, 2026**
 
 *Ronkin, Noa*
@@ -137,27 +138,23 @@ The texts are ordered according to the Pali/Sanskrit alphabet. References to Pal
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abhidharma). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/abhidharma/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=abhidharma&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/abhidharma/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abhidharma" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/abhidharma/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=abhidharma&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/abhidharma/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 Abhidharma translations, information, and lectures:
 
-- [Access to Insight](http://www.accesstoinsight.org) [Theravāda only]
-- [BuddhaNet](http://www.buddhanet.net/)
+* [Access to Insight](http://www.accesstoinsight.org) [Theravāda only]
+* [BuddhaNet](http://www.buddhanet.net/)
 
 Abhidhamma/Abhidharma canonical and exegetical texts in digital Pali and Sanskrit Buddhist canons:
 
-- [Digital Pali Canon of the Vipassana Research Institute](https://www.tipitaka.org/)
-- [Digital Sanskrit Buddhist Canon](https://www.dsbcproject.org/)
+* [Digital Pali Canon of the Vipassana Research Institute](https://www.tipitaka.org/)
+* [Digital Sanskrit Buddhist Canon](https://www.dsbcproject.org/)
 
 ## Related Entries
 
-atomism: 17th to 20th century | atomism: ancient | Buddha | consciousness: and intentionality | contradiction | Dharmakīrti | epistemology | Japanese Philosophy: Kyoto School | Madhyamaka | mind: in Indian Buddhist Philosophy | Nāgārjuna | Śāntarakṣita | Śrīgupta | Vasubandhu | Yogācāra
+[atomism: 17th to 20th century](../a/atomism-modern.md) | [atomism: ancient](../a/atomism-ancient.md) | [Buddha](../b/buddha.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [contradiction](../c/contradiction.md) | [Dharmakīrti](../d/dharmakiirti.md) | [epistemology](../e/epistemology.md) | [Japanese Philosophy: Kyoto School](../k/kyoto-school.md) | [Madhyamaka](../m/madhyamaka.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [Nāgārjuna](../n/nagarjuna.md) | [Śāntarakṣita](../s/saantarak-sita.md) | [Śrīgupta](../s/srigupta.md) | [Vasubandhu](../v/vasubandhu.md) | [Yogācāra](../y/yogacara.md)
 
 ## Notes（原文脚注）
 

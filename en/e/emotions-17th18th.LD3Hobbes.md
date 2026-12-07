@@ -2,17 +2,17 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD3Hobbes.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Hobbes on the Emotions
 
-- 1. Introduction
-- 2. Hobbesian Materialism
-- 3. The Classification of the Passions
-- 4. Power, Felicity and the Passion for Glory
-- 5. The Passions in and out of the State of Nature
-- 6. Passions and Reason
-- 7. Influences on Later Authors
+* 1\. Introduction
+* 2\. Hobbesian Materialism
+* 3\. The Classification of the Passions
+* 4\. Power, Felicity and the Passion for Glory
+* 5\. The Passions in and out of the State of Nature
+* 6\. Passions and Reason
+* 7\. Influences on Later Authors
 
 ### 1. Introduction
 

@@ -1,4 +1,5 @@
 # Causation in Physics
+
 **First published Mon Aug 24, 2020**
 
 *Frisch, Mathias, Blanchard, Thomas*
@@ -208,9 +209,9 @@ The approaches to causation most widely discussed in the philosophical literatur
 
 Structural model accounts propose mathematically rigorous and precise representations of causal structures. On Pearl’s account, a structural causal model (SCM) consists of a directed acyclic graph (representable in terms of a “blobs-and-arrows” diagram) over a set of variables $V={X, Y, \ldots}$ consisting of
 
-- endogenous variables $V_i$ and exogenous variables $U_i$;
-- structural equations $x_{i} = f_{i}(pa_{i}, u_{i}),$ which specify the value of each variable $x_{i}$ in terms of the value of the variable’s causal parents $pa_{i}$ and random exogenous disturbances $u_{i}$; and
-- a probability distribution $P(u_{i})$ over the values $u_{i}$ of the exogenous variables $U_{i}$, which induces a probability distribution over all variables.
+* endogenous variables $V_i$ and exogenous variables $U_i$;
+* structural equations $x_{i} = f_{i}(pa_{i}, u_{i}),$ which specify the value of each variable $x_{i}$ in terms of the value of the variable’s causal parents $pa_{i}$ and random exogenous disturbances $u_{i}$; and
+* a probability distribution $P(u_{i})$ over the values $u_{i}$ of the exogenous variables $U_{i}$, which induces a probability distribution over all variables.
 
 It is part of the definition of a structural model that the exogenous variables are probabilistically independent of one another (e.g., Pearl 2000: 44)[^pearl-2000]. From this together with the assumption that a causal model is complete one can derive the *causal Markov condition*, which is a generalized common cause condition and states that for every variable *X* in *V*, *X* is probabilistically independent of the variables in the set $(V - \textrm{Descendants}(X))$ conditional on the parents of *X*.
 
@@ -312,20 +313,16 @@ Now, the explanation of the heat capacity embeds its *explanandum* into patterns
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-physics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/causation-physics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=causation-physics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/causation-physics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-physics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-physics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-physics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-physics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Chalmers, David, 2018, “[What Is Conceptual Engineering and What Should It Be?](http://consc.net/papers/engineering.pdf)”, transcript of a talk given at the NYU workshop on “Foundations of Conceptual Engineering” on 14 September 2018.
-- “[Cauchy-Lipschitz theorem](https://www.encyclopediaofmath.org//index.php?title=Cauchy-Lipschitz_theorem&oldid=30822)”, in *Encyclopedia of Mathematics*.
+* Chalmers, David, 2018, “[What Is Conceptual Engineering and What Should It Be?](http://consc.net/papers/engineering.pdf)”, transcript of a talk given at the NYU workshop on “Foundations of Conceptual Engineering” on 14 September 2018.
+* “[Cauchy-Lipschitz theorem](https://www.encyclopediaofmath.org//index.php?title=Cauchy-Lipschitz_theorem&oldid=30822)”, in *Encyclopedia of Mathematics*.
 
 ## Related Entries
 
-Bell’s Theorem | causal models | causation: and manipulability | causation: counterfactual theories of | causation: probabilistic | causation: regularity and inferential theories of | causation: the metaphysics of | quantum mechanics: retrocausality | Reichenbach, Hans: common cause principle | scientific explanation: causal approaches to | time: thermodynamic asymmetry in
+[Bell’s Theorem](../b/bell-theorem.md) | [causal models](../c/causal-models.md) | [causation: and manipulability](../c/causation-mani.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [causation: regularity and inferential theories of](../c/causation-regularity.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [quantum mechanics: retrocausality](../q/qm-retrocausality.md) | [Reichenbach, Hans: common cause principle](../p/physics-Rpcc.md) | [scientific explanation: causal approaches to](../c/causal-explanation-science.md) | [time: thermodynamic asymmetry in](../t/time-thermo.md)
 
 ## Notes（原文脚注）
 
@@ -347,7 +344,7 @@ Bell’s Theorem | causal models | causation: and manipulability | causation: co
 
 [^arntzenius-1992]: Arntzenius, Frank, 1992, “The Common Cause Principle”, *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association*, 1992: 227–237.
 
-[^arntzenius-1999]: –––, 1999 [2010], “Reichenbach’s Common Cause Principle”, in *The Stanford Encyclopedia of Philosophy* (Fall 2010 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/physics-Rpcc/](https://plato.stanford.edu/archives/fall2010/entries/physics-Rpcc/)>
+[^arntzenius-1999]: –––, 1999 [2010], “Reichenbach’s Common Cause Principle”, in *The Stanford Encyclopedia of Philosophy* (Fall 2010 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/physics-Rpcc/](../p/physics-Rpcc.md)>
 
 [^atkinson-2006]: Atkinson, David, 2006, “Does Quantum Electrodynamics Have an Arrow of Time?”, *Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of Modern Physics*, 37(3): 528–541. doi:10.1016/j.shpsb.2005.03.003
 
@@ -391,7 +388,7 @@ Bell’s Theorem | causal models | causation: and manipulability | causation: co
 
 [^fletcher-2012]: Fletcher, Samuel Craig, 2012, “What Counts as a Newtonian System? The View from Norton’s Dome”, *European Journal for Philosophy of Science*, 2(3): 275–297. doi:10.1007/s13194-011-0040-8
 
-[^friederich-2019]: Friederich, Simon and Peter W. Evans, 2019, “Retrocausality in Quantum Mechanics”, in *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/qm-retrocausality/](https://plato.stanford.edu/archives/sum2019/entries/qm-retrocausality/)>
+[^friederich-2019]: Friederich, Simon and Peter W. Evans, 2019, “Retrocausality in Quantum Mechanics”, in *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/qm-retrocausality/](../q/qm-retrocausality.md)>
 
 [^frisch-2002]: Frisch, Mathias, 2002, “Non-Locality in Classical Electrodynamics”, *The British Journal for the Philosophy of Science*, 53(1): 1–19. doi:10.1093/bjps/53.1.1
 
@@ -457,7 +454,7 @@ Bell’s Theorem | causal models | causation: and manipulability | causation: co
 
 [^maudlin-2007]: Maudlin, Tim, 2007, *The Metaphysics Within Physics*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199218219.001.0001
 
-[^myrvold-2019]: Myrvold, Wayne, Marco Genovese, and Abner Shimony, 2019, “Bell’s Theorem”, in *The Stanford Encyclopedia of Philosophy* (Spring 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/bell-theorem/](https://plato.stanford.edu/archives/spr2019/entries/bell-theorem/)>
+[^myrvold-2019]: Myrvold, Wayne, Marco Genovese, and Abner Shimony, 2019, “Bell’s Theorem”, in *The Stanford Encyclopedia of Philosophy* (Spring 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/bell-theorem/](../b/bell-theorem.md)>
 
 [^näger-2016]: Näger, Paul M., 2016, “The Causal Problem of Entanglement”, *Synthese*, 193(4): 1127–1155. doi:10.1007/s11229-015-0668-6
 
@@ -537,7 +534,7 @@ Bell’s Theorem | causal models | causation: and manipulability | causation: co
 
 [^woodward-2003a]: –––, 2003a, *Making Things Happen*, Oxford: Oxford University Press. doi:10.1093/0195155270.001.0001
 
-[^woodward-2003b]: –––, 2003b [2019], “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition], Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/scientific-explanation/](https://plato.stanford.edu/archives/spr2017/entries/scientific-explanation/)>
+[^woodward-2003b]: –––, 2003b [2019], “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition], Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/scientific-explanation/](../s/scientific-explanation.md)>
 
 [^woodward-2007]: –––, 2007, “Causation with a Human Face”, in *Causation, Physics, and the Constitution of Reality: Russell’s Republic Revisited*, Huw Price and Richard Corry (eds.), Oxford: Oxford University Press, 66–105.
 

@@ -1,4 +1,5 @@
 # Animal Communication
+
 **First published Wed Oct 23, 2024**
 
 *Moore, Richard, Palazzolo, Giulia*
@@ -325,11 +326,7 @@ Competing parsimony principles encourage contrasting explanations of communicati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=animal-communication). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/animal-communication/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=animal-communication&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/animal-communication/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=animal-communication" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/animal-communication/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=animal-communication&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/animal-communication/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -337,11 +334,11 @@ Competing parsimony principles encourage contrasting explanations of communicati
 
 ## Related Entries
 
-animal: cognition | animal: social cognition | Carnap, Rudolf | emotion | implicature | information: biological | linguistics: philosophy of | pragmatics | speech acts
+[animal: cognition](../c/cognition-animal.md) | [animal: social cognition](../a/animal-social-cognition.md) | [Carnap, Rudolf](../c/carnap.md) | [emotion](../e/emotion.md) | [implicature](../i/implicature.md) | [information: biological](../i/information-biological.md) | [linguistics: philosophy of](../l/linguistics.md) | [pragmatics](../p/pragmatics.md) | [speech acts](../s/speech-acts.md)
 
 [^andrews-2014]: Andrews, Kristin and Brian Huss, 2014, “Anthropomorphism, Anthropectomy, and the Null Hypothesis”, *Biology & Philosophy*, 29: 711–729.
 
-[^andrews-2021]: Andrews, Kristin and Susana Monsó, 2021, “Animal Cognition”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.), URL = >[https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/](https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/)<.
+[^andrews-2021]: Andrews, Kristin and Susana Monsó, 2021, “Animal Cognition”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.), URL = >[https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/](../c/cognition-animal.md)<.
 
 [^axelrod-1984]: Axelrod, Robert, 1984, *The Evolution of Cooperation*, New York: Basic Books.
 

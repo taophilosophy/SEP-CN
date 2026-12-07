@@ -2,7 +2,7 @@
 
 > （《artificial-intelligence》词条补充材料，源：plato.stanford.edu/entries/artificial-intelligence/aixi.html）
 
-#### Supplement to Artificial Intelligence
+## Supplement to Artificial Intelligence
 
 ## The AIXI Architecture
 
@@ -18,7 +18,7 @@ The agent is assumed to have very little knowledge about the environment. We can
 
 $$ P\left(q(h_n)=\hutterresponse \gggiven h_n \bullet a_{n+1}\right) $$
 
-Let us say the agent also has some mechanism for computing prior probabilities of environments $P(q)$. One way that the agent could do this is by subscribing to Occam’s Razor. The agent will then be acting as an ideal scientist and would consider simpler environments more probable, everything else being equal. The agent could then use some measure of complexity for environments. Since environments are just computer programs, measures for complexity of programs abound. For our agent, a measure such as the Kolmogorov complexity would suffice. Let us assume that the agent has a measure of complexity $\mathcal C$ that it uses to compute the prior probability $P_{\mathcal{C}}$. Then the agent could compute the probability that a percept, reward pair is produced as below at the next instant $n+1$:
+Let us say the agent also has some mechanism for computing prior probabilities of environments $P(q)$. One way that the agent could do this is by subscribing to [Occam’s Razor](../s/simplicity.md). The agent will then be acting as an ideal scientist and would consider simpler environments more probable, everything else being equal. The agent could then use some measure of complexity for environments. Since environments are just computer programs, measures for complexity of programs abound. For our agent, a measure such as the [Kolmogorov complexity](../i/information.md) would suffice. Let us assume that the agent has a measure of complexity $\mathcal C$ that it uses to compute the prior probability $P_{\mathcal{C}}$. Then the agent could compute the probability that a percept, reward pair is produced as below at the next instant $n+1$:
 
 $$\begin{align*} &P\left(\hutterresponse \gggiven h_n \bullet \mathbf{a_{n+1}} \right)= \\ &\qquad\sum_{q\in Q_{h_n}} P_{\mathcal{C}}(q) . P\left(q\left(h_n\right)=\hutterresponse \gggiven q, h_n\bullet\mathbf{a_{n+1}}\right) \end{align*}$$
 
@@ -35,7 +35,6 @@ Denote the expected reward from time $a$ to $b$ by $\mathbf{R}_{a:b}$. If the ag
 $$ \mathbf{R}_{n+1:L} = \sum_{\langle p_{n+1}, r_{n+1} \rangle}\left(r_{n+1} + \mathbf{R}_{n+2:L}\right). P\left(\langle p_{n+1}, r_{n+1} \rangle \gggiven h_n \bullet\mathbf{y_{n+1}}\right) $$
 
 The optimal agent is then the agent which maximizes $\mathbf{R}_{1:n}$. Hutter (2005) gives a more extensive treatment in which he considers, among other extensions, environments that are also non-deterministic, agents with non-finite lifespans, etc. This treatment is compatible with Russell’s brand of rational agents. Hutter’s definition has simply stated that rational behavior includes being an ideal scientist. It should be noted that Russell’s/Hutter’s pictures are merely formal models of what AI should be constructing and are far from being a blueprint for a solution. For example, solving the above equation to compute an optimal action in the general case is not only intractable or difficult but *Turing-uncomputable*.
-
 
 ## Notes（原文脚注，引自主文）
 

@@ -1,4 +1,5 @@
 # Anna Julia Cooper
+
 **First published Tue Mar 31, 2015; substantive revision Mon Apr 7, 2025**
 
 *Belle, Kathryn Sophia*
@@ -213,22 +214,18 @@ Cooper continued teaching at M Street High School until 1930. She also taught at
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anna-julia-cooper). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anna-julia-cooper/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anna-julia-cooper&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/anna-julia-cooper/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anna-julia-cooper" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anna-julia-cooper/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anna-julia-cooper&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anna-julia-cooper/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 [Please contact the author with suggestions.]
 
-- [Anna Julia Cooper: Educator, Writer, and Intellectual](https://nmaahc.si.edu/explore/stories/anna-julia-cooper-educator-writer-and-intellectual) National Museum of African American History & Culture.
-- [Anna Julia Cooper](https://www.womenshistory.org/education-resources/biographies/anna-julia-cooper), National Women’s History Museum
+* [Anna Julia Cooper: Educator, Writer, and Intellectual](https://nmaahc.si.edu/explore/stories/anna-julia-cooper-educator-writer-and-intellectual) National Museum of African American History & Culture.
+* [Anna Julia Cooper](https://www.womenshistory.org/education-resources/biographies/anna-julia-cooper), National Women’s History Museum
 
 ## Related Entries
 
-Africana Philosophy | Crummell, Alexander | Douglass, Frederick | Du Bois, W.E.B. | Emerson, Ralph Waldo | feminist philosophy, approaches: pragmatism | Locke, Alain LeRoy
+[Africana Philosophy](../a/africana.md) | [Crummell, Alexander](../a/alexander-crummell.md) | [Douglass, Frederick](../f/frederick-douglass.md) | [Du Bois, W.E.B.](../d/dubois.md) | [Emerson, Ralph Waldo](../e/emerson.md) | [feminist philosophy, approaches: pragmatism](../f/femapproach-pragmatism.md) | [Locke, Alain LeRoy](../a/alain-locke.md)
 
 ### Acknowledgments
 

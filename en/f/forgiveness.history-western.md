@@ -2,7 +2,7 @@
 
 > （《forgiveness》词条补充材料，源：plato.stanford.edu/entries/forgiveness/history-western.html）
 
-#### Supplement to Forgiveness
+## Supplement to Forgiveness
 
 ## A. Forgiveness in the History of Western Philosophy
 

@@ -2,15 +2,15 @@
 
 > （《church》词条补充材料，源：plato.stanford.edu/entries/church/supplementF.html）
 
-#### Supplement to Alonzo Church
+## Supplement to Alonzo Church
 
 ## F. Paradox and Comparison with Tarski
 
-- F.1 The Derivation of GP
-- F.2 Comparison with Tarski
-- F.3 Reducibility, Definability and Truth
-- F.4 Tarski’s Theorem
-- F.5 Church’s Formal Analysis of RM
+* F.1 The Derivation of GP
+* F.2 Comparison with Tarski
+* F.3 Reducibility, Definability and Truth
+* F.4 Tarski’s Theorem
+* F.5 Church’s Formal Analysis of RM
 
 ### F.1 The Derivation of GP
 

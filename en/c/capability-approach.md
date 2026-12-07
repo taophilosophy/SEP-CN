@@ -1,4 +1,5 @@
 # The Capability Approach
+
 **First published Thu Apr 14, 2011; substantive revision Thu Apr 17, 2025**
 
 *Robeyns, Ingrid, Byskov, Morten Fibieger*
@@ -81,9 +82,9 @@ Note that on the most plausible reading of Sen (1985a)[^sen-1985a], he is concer
 
 There are several different types of conversion factors, and the conversion factors discussed are often categorized into three groups. All conversion factors influence how a person can be or is free to convert the characteristics of the resources into a functioning, yet the sources of these factors may differ. Take the example of the bicycle. How much a bicycle contributes to a person’s mobility depends on that person’s physical condition (a personal conversion factor), the social norms, including whether women are socially allowed to ride a bicycle (a social conversion factor), and the available of decent roads or bike paths (an environmental conversion factor).
 
-- *Personal conversion factors* are internal to the person, such as metabolism, physical condition, sex, reading skills, or intelligence. If a person is disabled, is in bad physical condition, or has never learned to cycle, then the bike will be of limited help in enabling the functioning of mobility.
-- *Social conversion factors* are factors from the society in which one lives, such as public policies, social and cultural norms, practices that discriminate, societal hierarchies, or power relations related to, for example, class, gender, race, or caste. If one lives in a society where women are not allowed to bike, then women are less able to convert the resource of a bike into the function of biking than men in that society or women in societies with more gender-egalitarian norms.
-- *Environmental conversion factors* concern the physical or built environment in which a person lives. Among aspects of one’s geographical location are climate, pollution, the proneness to earthquakes, and the presence or absence of seas and oceans. Among aspects of the built environment are the stability of buildings, roads, and bridges, and the means of transportation and communication. Someone living in a place with ample infrastructure for bicycles, such as the Netherlands, is better able to realize the functioning of safely riding a bike than someone living in a city built primarily for car-traffic.
+* *Personal conversion factors* are internal to the person, such as metabolism, physical condition, sex, reading skills, or intelligence. If a person is disabled, is in bad physical condition, or has never learned to cycle, then the bike will be of limited help in enabling the functioning of mobility.
+* *Social conversion factors* are factors from the society in which one lives, such as public policies, social and cultural norms, practices that discriminate, societal hierarchies, or power relations related to, for example, class, gender, race, or caste. If one lives in a society where women are not allowed to bike, then women are less able to convert the resource of a bike into the function of biking than men in that society or women in societies with more gender-egalitarian norms.
+* *Environmental conversion factors* concern the physical or built environment in which a person lives. Among aspects of one’s geographical location are climate, pollution, the proneness to earthquakes, and the presence or absence of seas and oceans. Among aspects of the built environment are the stability of buildings, roads, and bridges, and the means of transportation and communication. Someone living in a place with ample infrastructure for bicycles, such as the Netherlands, is better able to realize the functioning of safely riding a bike than someone living in a city built primarily for car-traffic.
 
 The three types of conversion factors all stress that it is not sufficient to know the resources a person owns or can use in order to be able to assess the well-being that he or she has achieved or could achieve; rather, we need to know much more about the person and the circumstances in which he or she is living. Sen uses “capability” not to refer exclusively to a person’s abilities or other internal powers but to refer to an opportunity made feasible, and constrained by, both internal (personal) and external (social and environmental) conversion factors. The *real freedom* someone has to ride a bicycle is thus dependent on whether these conditions are fulfilled and, in this sense, conversion factors also shape the *needs* of the individuals in question: in a society in which the capability of riding a bicycle is important (e.g., in order to get to work), it becomes crucial to provide decent roads and an adequate infrastructure (Crocker and Robeyns 2009, 68)[^crocker-2009][^robeyns-2009].
 
@@ -257,20 +258,16 @@ The potential applications of the capability approach are wide-ranging and possi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=capability-approach). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/capability-approach/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=capability-approach&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/capability-approach/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=capability-approach" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/capability-approach/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=capability-approach&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/capability-approach/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Human Development and Capability Association](https://hd-ca.org/)
-- [Human Development Reports](http://hdr.undp.org/en/)
+* [Human Development and Capability Association](https://hd-ca.org/)
+* [Human Development Reports](http://hdr.undp.org/en/)
 
 ## Related Entries
 
-consequentialism | economics [normative] and economic justice | egalitarianism | justice: distributive | liberty: positive and negative | Rawls, John | well-being
+[consequentialism](../c/consequentialism.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [egalitarianism](../e/egalitarianism.md) | [justice: distributive](../j/justice-distributive.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Rawls, John](../r/rawls.md) | [well-being](../w/well-being.md)
 
 [^alexander-2010]: Alexander, John M., 2010, “Ending the Liberal Hegemony: Republican Freedom and Amartya Sen’s Theory of Capabilities”, *Contemporary Political Theory*, 9(1): 5–24.
 

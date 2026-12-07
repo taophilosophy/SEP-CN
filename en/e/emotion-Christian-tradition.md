@@ -1,4 +1,5 @@
 # Emotions in the Christian Tradition
+
 **First published Wed Feb 1, 2006; substantive revision Fri Nov 6, 2026**
 
 *Roberts, Robert, Pelser, Adam*
@@ -149,7 +150,7 @@ So one epistemic value of Christian emotions is that of bringing the subject int
 
 Even when religious emotions do not provide evidence for “new” theological beliefs, their epistemic value as reminders can strengthen commitment to, and deepen understanding of, the propositional content that gives them their distinctively religious shape. The Christian emotions discussed here, for example, can serve as evidentiary reminders to Christians of theological beliefs they already hold, such as that God is the giver of all good gifts, that sin is an affront to God but that God is forgiving and merciful, and that those who suffer affliction are loved by “the God of all comfort.” Religious emotions can also deepen theological understanding by helping their bearer to notice and appreciate the ways that particular situations reveal various aspects of God’s character, in much the way that the emotions one experiences when spending time with a friend can deepen one’s understanding and appreciation of the character that one already knows the friend to have.
 
-So the value that the particular religious emotion-types have for adherents of any particular religious tradition is very great. They are a *sine qua non* for genuine adherence to the tradition, and the degree to which they are actual in the life of any adherent is an index of the depth with which that adherent represents his or her tradition and is a successful human specimen by its lights. No wonder, then, that one strand of philosophical reflection about religious emotions, differing even more from the Schleiermacher-Otto and James axes than these differ from each other, is self-consciously criteriological or regulative. Clarificatory reflection about religious emotions serves a purpose of buffering the tradition against the demoralizing corrosions of the spirit of the age. One thinks of the work of Jonathan Edwards and Søren Kierkegaard. (See the entry on Søren Kierkegaard.)
+So the value that the particular religious emotion-types have for adherents of any particular religious tradition is very great. They are a *sine qua non* for genuine adherence to the tradition, and the degree to which they are actual in the life of any adherent is an index of the depth with which that adherent represents his or her tradition and is a successful human specimen by its lights. No wonder, then, that one strand of philosophical reflection about religious emotions, differing even more from the Schleiermacher-Otto and James axes than these differ from each other, is self-consciously criteriological or regulative. Clarificatory reflection about religious emotions serves a purpose of buffering the tradition against the demoralizing corrosions of the spirit of the age. One thinks of the work of Jonathan Edwards and Søren Kierkegaard. (See the entry on [Søren Kierkegaard](../k/kierkegaard.md).)
 
 ## 6. Criteriological work on religious emotions
 
@@ -179,19 +180,15 @@ James seems to be right in claiming that there is no emotion type that is distin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotion-Christian-tradition). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emotion-Christian-tradition/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emotion-Christian-tradition&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/emotion-Christian-tradition/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotion-Christian-tradition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emotion-Christian-tradition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emotion-Christian-tradition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emotion-Christian-tradition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Information about Rudolf Otto](http://www.answers.com/topic/rudolf-otto), maintained by Gregory D. Alles.
+* [Information about Rudolf Otto](http://www.answers.com/topic/rudolf-otto), maintained by Gregory D. Alles.
 
 ## Related Entries
 
-Augustine of Hippo | Edwards, Jonathan | emotion | James, William | Kierkegaard, Søren | Schleiermacher, Friedrich Daniel Ernst
+[Augustine of Hippo](../a/augustine.md) | [Edwards, Jonathan](../e/edwards.md) | [emotion](../e/emotion.md) | [James, William](../j/james.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md)
 
 [^alston-1993]: Alston, William, 1993, *Perceiving God: The Epistemology of Religious Experience*, Ithaca, NY: Cornell University Press.
 

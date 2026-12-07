@@ -1,4 +1,5 @@
 # Friedrich Engels
+
 **First published Sat Oct 3, 2026**
 
 *Shafer, Matt*
@@ -183,20 +184,16 @@ All quotations from Engels in this article follow the translations compiled in t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=engels). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/engels/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=engels&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/engels/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=engels" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/engels/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=engels&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/engels/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Marxists Internet Archive](http://marxists.org/), an extensive online library of work by Marx and Engels and by later figures in the Marxist traditions, along with reference material and other relevant intellectual-historical resources.
-- [*Marx-Engels-Gesamtausgabe* project](https://mega.bbaw.de/) (in German), the critical edition of all extant writing by Marx and Engels (still in progress).
+* [Marxists Internet Archive](http://marxists.org/), an extensive online library of work by Marx and Engels and by later figures in the Marxist traditions, along with reference material and other relevant intellectual-historical resources.
+* [*Marx-Engels-Gesamtausgabe* project](https://mega.bbaw.de/) (in German), the critical edition of all extant writing by Marx and Engels (still in progress).
 
 ## Related Entries
 
-feminist philosophy, interventions: political philosophy | Feuerbach, Ludwig Andreas | Hegel, Georg Wilhelm Friedrich | history and historiography, philosophy of | idealism | ideology | Marx, Karl | Marxism, after Marx | Marxism, analytical | socialism
+[feminist philosophy, interventions: political philosophy](../f/feminism-political.md) | [Feuerbach, Ludwig Andreas](../l/ludwig-feuerbach.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [history and historiography, philosophy of](../h/history.md) | [idealism](../i/idealism.md) | [ideology](../i/ideology.md) | [Marx, Karl](../m/marx.md) | Marxism, after Marx | [Marxism, analytical](../m/marxism-analytical.md) | [socialism](../s/socialism.md)
 
 [^marx-1976]: Marx, Karl and Friedrich Engels, 1976–, *Gesamtausgabe* [“MEGA”], Berlin: De Gruyter.
 
@@ -336,7 +333,7 @@ feminist philosophy, interventions: political philosophy | Feuerbach, Ludwig And
 
 [^rigby-1987]: –––, 1987 [1998], *Marxism and History: A critical introduction*, Manchester: Manchester University Press; second edition, Manchester: Manchester University Press.
 
-[^roberts-2025]: Roberts, William Clare, “Ideology,” *The Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/ideology/](https://plato.stanford.edu/archives/spr2025/entries/ideology/)>.
+[^roberts-2025]: Roberts, William Clare, “Ideology,” *The Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/ideology/](../i/ideology.md)>.
 
 [^schmidt-1962]: Schmidt, Alfred, 1962 [2014], *Der Begriff der Natur in der Lehre von Marx*, Hamburg: Europäische Verlagsanstalt; translated as *The Concept of Nature in Marx* by Ben Fowkes, New York: Verso Books.
 

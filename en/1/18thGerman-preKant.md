@@ -1,4 +1,5 @@
 # 18th Century German Philosophy Prior to Kant
+
 **First published Sun Mar 10, 2002; substantive revision Wed Jul 1, 2026**
 
 *Dyck, Corey, Sassen, Brigitte*
@@ -229,24 +230,20 @@ Following is a general bibliography listing histories of philosophy and referenc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=18thGerman-preKant). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/18thGerman-preKant/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=18thGerman-preKant&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/18thGerman-preKant/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=18thGerman-preKant" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/18thGerman-preKant/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=18thGerman-preKant&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/18thGerman-preKant/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Christian-Wolff-Gesellschaft für die Philosophie der Aufklärung](https://www.christian-wolff-gesellschaft.de/)
-- [Extending New Narratives in the History of Philosophy](https://www.newnarrativesinphilosophy.net/)
-- [International Society for Eighteenth Century Studies](https://www.c18.org/)
-- [Interdisziplinäres Zentrum für die Erforschung der Europäischen Aufklärung](https://www.izea.uni-halle.de/)
-- [Project Vox](https://projectvox.library.duke.edu/)
-- [Women Intellectuals of 18ᵗʰ-Century Germany](https://publish.uwo.ca/~cdyck5/UWOKRG/women.html)
+* [Christian-Wolff-Gesellschaft für die Philosophie der Aufklärung](https://www.christian-wolff-gesellschaft.de/)
+* [Extending New Narratives in the History of Philosophy](https://www.newnarrativesinphilosophy.net/)
+* [International Society for Eighteenth Century Studies](https://www.c18.org/)
+* [Interdisziplinäres Zentrum für die Erforschung der Europäischen Aufklärung](https://www.izea.uni-halle.de/)
+* [Project Vox](https://projectvox.library.duke.edu/)
+* [Women Intellectuals of 18ᵗʰ-Century Germany](https://publish.uwo.ca/~cdyck5/UWOKRG/women.html)
 
 ## Related Entries
 
-aesthetics: German, in the 18th century | Châtelet, Émilie du | feminist philosophy, interventions: history of philosophy | Hobbes, Thomas | Leibniz, Gottfried Wilhelm | Locke, John | Pufendorf, Samuel Freiherr von | rationalism, early modern | Wolff, Christian
+[aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Châtelet, Émilie du](../e/emilie-du-chatelet.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [Hobbes, Thomas](../h/hobbes.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [Pufendorf, Samuel Freiherr von](../p/pufendorf.md) | [rationalism, early modern](../r/rationalism-early-modern.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 [^amo-1734a]: Amo, Anton Wilhelm, 1734a [2020], *Dissertatio Inauguralis Philosophica, de humane mentis apatheia* (*On the Impassivity of the Human Mind*), Wittenberg. Translated in *Anton Wilhelm Amo’s Philosophical Dissertations on Mind and Body*, Stephen Menn and Justin Smith (eds. and trans.), Oxford: Oxford University Press, 2020. doi:10.1093/oso/9780197501627.001.0001
 

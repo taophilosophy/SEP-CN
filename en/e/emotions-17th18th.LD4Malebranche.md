@@ -2,24 +2,24 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD4Malebranche.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Malebranche on the Emotions
 
-- 1. Introduction
-- 2. The Constitutive Structure of the Passions
-- 3. The Classification of the Passions
-- 4. The Function of the Passions
-- 5. The Role of Grace in Correcting the Passions
-- 6. The Passions and Error
-- 7. The Influence of the Imagination on the Passions
-- 8. The Social Character of the Passions
-- 9. Passions, Causation and Consciousness
-- 10. Influences on Later Authors
+* 1\. Introduction
+* 2\. The Constitutive Structure of the Passions
+* 3\. The Classification of the Passions
+* 4\. The Function of the Passions
+* 5\. The Role of Grace in Correcting the Passions
+* 6\. The Passions and Error
+* 7\. The Influence of the Imagination on the Passions
+* 8\. The Social Character of the Passions
+* 9\. Passions, Causation and Consciousness
+* 10\. Influences on Later Authors
 
 ### 1. Introduction
 
-Part V of Nicolas Malebranche’s most famous work, the voluminous *Search after Truth* (1674–5) is devoted entirely to the passions, while other parts treat different kinds of affective states, such as the “inclinations”. Malebranche freely acknowledges his debt to Descartes here and elsewhere, but his treatment of the passions differs on at least two counts: first is the emphasis on original sin and our fallen, corrupted nature, which shows Malebranche’s affinity with Augustine and the Augustinian revival of the 17ᵗʰ century. Second is the rejection of the Cartesian view granting priority to knowledge of our own mind. Although we are capable of clear and distinct ideas through the “vision in God,” Malebranche denies that direct experience of our soul and its modifications provides such ideas. In this way, he gives a very un-Cartesian twist to the Cartesian claim that the passions of the soul (and similar perceptions) are confused. Less important for our purposes is Malebranche’s notorious occasionalism, the view that genuine causal power belongs only to God. We need simply to bear in mind that talk of “natural causes” is shorthand for those states or events that are the regular occasions for God to produce some effect. (For disussion of these topics, see the related entry Malebranche.)
+Part V of Nicolas Malebranche’s most famous work, the voluminous *Search after Truth* (1674–5) is devoted entirely to the passions, while other parts treat different kinds of affective states, such as the “inclinations”. Malebranche freely acknowledges his debt to Descartes here and elsewhere, but his treatment of the passions differs on at least two counts: first is the emphasis on original sin and our fallen, corrupted nature, which shows Malebranche’s affinity with Augustine and the Augustinian revival of the 17ᵗʰ century. Second is the rejection of the Cartesian view granting priority to knowledge of our own mind. Although we are capable of clear and distinct ideas through the “vision in God,” Malebranche denies that direct experience of our soul and its modifications provides such ideas. In this way, he gives a very un-Cartesian twist to the Cartesian claim that the passions of the soul (and similar perceptions) are confused. Less important for our purposes is Malebranche’s notorious occasionalism, the view that genuine causal power belongs only to God. We need simply to bear in mind that talk of “natural causes” is shorthand for those states or events that are the regular occasions for God to produce some effect. (For disussion of these topics, see the related entry [Malebranche](../m/malebranche.md).)
 
 ### 2. The Constitutive Structure of the Passions
 

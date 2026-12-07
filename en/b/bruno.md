@@ -1,4 +1,5 @@
 # Giordano Bruno
+
 **First published Wed May 30, 2018; substantive revision Tue Mar 12, 2024**
 
 *Knox, Dilwyn*
@@ -98,7 +99,7 @@ Bruno recognized that his position conflicted with Christian truth. It denied th
 Now, the universe was the expression, not just of God’s power (*potentia*), but also of his wisdom (*sapientia*) and goodness (*bonitas*) or, synonymously, love (*amor*) (BOL I.1, 14; I.2, 359; I.4, 76; BOI II, 577, 630–631). Scholastic authors and subsequently Renaissance philosophers, too, had assigned these attributes to the three persons of the Trinity—Father, Son and Holy Spirit—with the rider that they denoted aspects of God that reason, without the guidance of faith, could discern by examining the created world (Thomas Aquinas, *Summa theologiae*, Ia.39.8; *Super secundam epistolam ad Corinthios*, XII.3, §544 [1953, 561]; Dante, *Inferno*, III.5–6; Segonds 2000, 553–554; Knox 2020a, 85–86; 2021, 280)[^knox-2020a][^segonds-2000]. During his trial Bruno told his inquisitors that, as a philosopher, he defined the Trinity in this way but then promptly mentioned another formula, one that he admitted was contrary to faith (Firpo 2000, 67–71, 263–265, docs 13, 51§28)[^firpo-2000]. Father, Son and Spirit corresponded to: (a) Mind (*mens*), understood as “absolute substance” or “essence”; (b) Intellect (*intellectus*) or “First Intellect”; and (c) Love (*Amor*). This triad, with Life (*vita*) sometimes standing for Love, feature prominently in his surviving works, with minor variations (BOI, II, 357; BOL I.2, 46, 358–359, 365–366; I.4, 73, 79–80, 102–104; III, 37–62, 183, 509). It characterized God’s intrinsic nature, “God hidden” as Scripture called it (BOL I.4, 79; III, 41; Isaiah 45:15; similarly Romans 1:20), and also his procession. Bruno clarified this last point with an analogy. The sun had: (a) its own intrinsic essence, light and heat, and: (b) a “vestige” generating the existence of things, the light to illuminate things and the heat to warm them. Similarly God was (BOL I.4, 73, 102–103, 113):
 
 | *intrinsically* | *extrinsically* |
-| --- | --- |
+| --------------- | --------------- |
 | Mind, also called First Mind | Mind, causing all existence, i.e. the Being of the Universe |
 | Intellect, also called First Intellect | the Universal Intellect |
 | Love, also called Life | the Universal Soul |
@@ -195,7 +196,7 @@ Circumstances could scarcely have been more propitious for heterodox Renaissance
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
 
-#### Abbreviations
+### Abbreviations
 
 **BOI**
 
@@ -243,22 +244,18 @@ The website *La biblioteca ideale di Giordano Bruno. Le opere e le fonti* (in th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bruno). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bruno/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bruno&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bruno/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bruno" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bruno/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bruno&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bruno/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Archivio Giordano Bruno*](http://www.iliesi.cnr.it/AGB/index_bruno.php), in the [*Archivio dei filosofi italiani del Rinascimento*](http://www.iliesi.cnr.it/afr/index.shtml), principal editor Eugenio Canone, hosted by the Istituto per il Lessico Intellettuale Europeo e Storia delle Idee.
-- [Giordano Bruno Download Page](https://warburg.sas.ac.uk/research-projects/archived-research-projects/giordano-bruno/download-page), Bruno's works, hosted by the Warburg Institute, including the files from the [Bibliotheca Bruniana Electronica](http://www.telesio.eu/styled-40/).
-- [*Corpus corporum repositorium operum latinorum apud universitatem Turicensem*](https://mlat.uzh.ch/), hosted by the University of Zurich under the direction of Philipp Roelli. A searchable (meta–)repository of Latin texts written from antiquity onwards.
-- [*Early English Books Online* (EEBO).](https://eebo.chadwyck.com/home) Digital reproductions of the 1583–85 editions of Bruno’s Italian dialogues and his *Ars reminiscendi*.
+* [*Archivio Giordano Bruno*](http://www.iliesi.cnr.it/AGB/index_bruno.php), in the [*Archivio dei filosofi italiani del Rinascimento*](http://www.iliesi.cnr.it/afr/index.shtml), principal editor Eugenio Canone, hosted by the Istituto per il Lessico Intellettuale Europeo e Storia delle Idee.
+* [Giordano Bruno Download Page](https://warburg.sas.ac.uk/research-projects/archived-research-projects/giordano-bruno/download-page), Bruno's works, hosted by the Warburg Institute, including the files from the [Bibliotheca Bruniana Electronica](http://www.telesio.eu/styled-40/).
+* [*Corpus corporum repositorium operum latinorum apud universitatem Turicensem*](https://mlat.uzh.ch/), hosted by the University of Zurich under the direction of Philipp Roelli. A searchable (meta–)repository of Latin texts written from antiquity onwards.
+* [*Early English Books Online* (EEBO).](https://eebo.chadwyck.com/home) Digital reproductions of the 1583–85 editions of Bruno’s Italian dialogues and his *Ars reminiscendi*.
 
 ## Related Entries
 
-Agrippa von Nettesheim, Heinrich Cornelius | Aquinas, Thomas | Aristotle | Christian theology, philosophy and | condemnation of 1277 | Copernicus, Nicolaus | Cusanus, Nicolaus [Nicolas of Cusa] | Erasmus, Desiderius | Ficino, Marsilio | Heraclitus | Ibn Gabirol, Solomon [Avicebron] | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Jacobi, Friedrich Heinrich | Leibniz, Gottfried Wilhelm | Lucretius | Machiavelli, Niccolò | Mersenne, Marin | panpsychism | pantheism | Parmenides | Patrizi, Francesco | Plato | Plotinus | Pomponazzi, Pietro | Pseudo-Dionysius the Areopagite | Pythagoras | Pythagoreanism | Spinoza, Baruch | Stoicism | trinity
+[Agrippa von Nettesheim, Heinrich Cornelius](../a/agrippa-nettesheim.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [condemnation of 1277](../c/condemnation.md) | [Copernicus, Nicolaus](../c/copernicus.md) | [Cusanus, Nicolaus \[Nicolas of Cusa\]](../c/cusanus.md) | [Erasmus, Desiderius](../e/erasmus.md) | [Ficino, Marsilio](../f/ficino.md) | [Heraclitus](../h/heraclitus.md) | [Ibn Gabirol, Solomon \[Avicebron\]](../i/ibn-gabirol.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Lucretius](../l/lucretius.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [Mersenne, Marin](../m/mersenne.md) | [panpsychism](../p/panpsychism.md) | [pantheism](../p/pantheism.md) | [Parmenides](../p/parmenides.md) | [Patrizi, Francesco](../p/patrizi.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Pomponazzi, Pietro](../p/pomponazzi.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [Pythagoras](../p/pythagoras.md) | [Pythagoreanism](../p/pythagoreanism.md) | [Spinoza, Baruch](../s/spinoza.md) | [Stoicism](../s/stoicism.md) | [trinity](../t/trinity.md)
 
 ### Acknowledgments
 
@@ -358,7 +355,7 @@ My thanks to: Leen Spruit and Richard Blum for their comments on, and correction
 
 [^schelling-1802]: Schelling, Friedrich Wilhelm Joseph, *Bruno oder über das göttliche und natürliche Prinzip der Dinge*, Berlin: J. F. Unger, 1802. English translation: *Bruno, or, On the Natural and the Divine Principle of Things*, tr. Michael G. Vater, Albany: State University of New York Press, 1984.
 
-[^thomas-nd]: Thomas Aquinas; for information on works by Thomas cited in this SEP entry, with guidance on editions and translations of them, see the SEP entry for Thomas Aquinas and the website [Thomas Aquinas in English](https://aquinas-in-english.neocities.org) curated by Thérèse Bonin.
+[^thomas-nd]: Thomas Aquinas; for information on works by Thomas cited in this SEP entry, with guidance on editions and translations of them, see the SEP entry for [Thomas Aquinas](../a/aquinas.md) and the website [Thomas Aquinas in English](https://aquinas-in-english.neocities.org) curated by Thérèse Bonin.
 
 [^thomas-1882]: –––, *Opera omnia*, vol. 1–, Rome: Ex typographia polyglotta S. C. Propaganda Fide, 1882–.
 

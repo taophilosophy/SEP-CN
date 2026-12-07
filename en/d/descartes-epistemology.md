@@ -1,4 +1,5 @@
 # Descartes’ Epistemology
+
 **First published Wed Dec 3, 1997; substantive revision Mon Nov 27, 2023**
 
 *Newman, Lex*
@@ -802,7 +803,7 @@ Arguably, Descartes’ mind-*better*-known-than-body doctrine is intended as a *
 Abbreviations Used:
 
 | *Rules* | = | *Rules for the Direction of our Native Intelligence* |
-| --- | --- | --- |
+| ------- | - | ---------------------------------------------------- |
 | *Discourse* | = | *Discourse on Method* |
 | Synopsis | = | Synopsis of the *Meditations* |
 | *Meditations* | = | *Meditations on First Philosophy* |
@@ -814,27 +815,23 @@ Abbreviations Used:
 | AT | = | *Oeuvres de Descartes*, Adam, Charles, and Paul Tannery (eds.), 1904. Paris: J. Vrin. (References are to volume number and page.) |
 | CSM | = | *The Philosophical Writings of Descartes*, Cottingham, John, and Robert Stoothoff, and Dugald Murdoch. (eds.) 1984. Cambridge: Cambridge University Press. |
 
-Dates in parentheses indicate a reference to Descartes’ correspondence. All quoted texts are from CSM. For full bibliographic information on Descartes’ writings, see the entry on Descartes.
+Dates in parentheses indicate a reference to Descartes’ correspondence. All quoted texts are from CSM. For full bibliographic information on Descartes’ writings, see the entry on [Descartes](../d/descartes.md).
 
 ### Secondary Sources
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-epistemology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-epistemology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-epistemology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/descartes-epistemology/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/descartes-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Latin text of the *Meditations*](http://www.wright.edu/cola/descartes/medl.html) (original version, 1641)
-- [French translation of the *Meditations*](http://www.wright.edu/cola/descartes/medf.html) (by Duc de Luynes, 1647)
-- [English translation of the *Meditations*](http://www.wright.edu/cola/descartes/mede.html) (by John Veitch, 1901)
+* [Latin text of the *Meditations*](http://www.wright.edu/cola/descartes/medl.html) (original version, 1641)
+* [French translation of the *Meditations*](http://www.wright.edu/cola/descartes/medf.html) (by Duc de Luynes, 1647)
+* [English translation of the *Meditations*](http://www.wright.edu/cola/descartes/mede.html) (by John Veitch, 1901)
 
 ## Related Entries
 
-*a priori* justification and knowledge | certainty | Descartes, René | Descartes, René: method | Descartes, René: modal metaphysics | Descartes, René: ontological argument | Descartes, René: theory of ideas | Gassendi, Pierre | idealism | idealism: British | ideas | innateness: historical controversies | justification, epistemic: foundationalist theories of | knowledge: analysis of | moral particularism | original position | perception: epistemological problems of | primary and secondary qualities in early modern philosophy | rationalism vs. empiricism | realism | reasoning: defeasible | sense data | skepticism | truth
+[*a priori* justification and knowledge](../a/apriori.md) | [certainty](../c/certainty.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: method](../d/descartes-method.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [Descartes, René: theory of ideas](../d/descartes-ideas.md) | [Gassendi, Pierre](../g/gassendi.md) | [idealism](../i/idealism.md) | idealism: British | ideas | [innateness: historical controversies](../i/innateness-history.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [moral particularism](../m/moral-particularism.md) | [original position](../o/original-position.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [primary and secondary qualities in early modern philosophy](../q/qualities-prim-sec.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [realism](../r/realism.md) | [reasoning: defeasible](../r/reasoning-defeasible.md) | [sense data](../s/sense-data.md) | [skepticism](../s/skepticism.md) | [truth](../t/truth.md)
 
 ### Acknowledgments
 
@@ -1104,7 +1101,7 @@ Thanks to Robert Audi, Alan Nelson, Ram Neta, and Shaun Nichols, for helpful dis
 
 [^smith-2010]: Smith, Kurt, 2010. *Matter Matters: Metaphysics and Methodology in the Early Modern Period*, Oxford: Oxford University Press.
 
-[^smith-2014]: –––, 2014. “Descartes’ Theory of Ideas,” in *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/descartes-ideas/](https://plato.stanford.edu/archives/fall2017/entries/descartes-ideas/)/>.
+[^smith-2014]: –––, 2014. “Descartes’ Theory of Ideas,” in *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/descartes-ideas/](../d/descartes-ideas.md)/>.
 
 [^sorell-2005]: Sorell, Tom, 2005. *Descartes Reinvented*, Cambridge University Press.
 

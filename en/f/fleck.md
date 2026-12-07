@@ -1,4 +1,5 @@
 # Ludwik Fleck
+
 **First published Mon Mar 19, 2012; substantive revision Thu Dec 18, 2025**
 
 *Sady, Wojciech*
@@ -211,20 +212,16 @@ Today, in the English speaking world, Fleck is mostly considered to be an unappr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fleck). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fleck/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fleck&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fleck/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fleck" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fleck/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fleck&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fleck/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Fleck online](https://afz.ethz.ch/en/about-us/sponsoring-partnerships/project-funds/fleck-online.html/) – open access research documentation and materials from and about Ludwik Fleck at ETH Zürich.
-- [Ludwik Fleck Prize](https://4sonline.org/ludwik_fleck_prize.php/), awarded annually by the Society for Social Studies of Science.
+* [Fleck online](https://afz.ethz.ch/en/about-us/sponsoring-partnerships/project-funds/fleck-online.html/) – open access research documentation and materials from and about Ludwik Fleck at ETH Zürich.
+* [Ludwik Fleck Prize](https://4sonline.org/ludwik_fleck_prize.php/), awarded annually by the Society for Social Studies of Science.
 
 ## Related Entries
 
-epistemology: social | facts | incommensurability: of scientific theories | Kuhn, Thomas | rationality: historicist theories of | relativism | science: theory and observation in | scientific knowledge: social dimensions of | scientific realism | scientific revolutions | style: in mathematics
+[epistemology: social](../e/epistemology-social.md) | [facts](../f/facts.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [relativism](../r/relativism.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [scientific realism](../s/scientific-realism.md) | [scientific revolutions](../s/scientific-revolutions.md) | [style: in mathematics](../m/mathematical-style.md)
 
 ### Acknowledgments
 

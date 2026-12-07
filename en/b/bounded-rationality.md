@@ -1,4 +1,5 @@
 # Bounded Rationality
+
 **First published Fri Nov 30, 2018; substantive revision Fri Dec 13, 2024**
 
 *Wheeler, Gregory*
@@ -177,8 +178,8 @@ That said, what is classified as a behavioral constraint rather than an environm
 
 Bearing in mind the different ways the distinction between behavior and environment have been drawn, and challenges to what precisely follows from drawing such a distinction, ecological approaches to rationality all endorse the thesis that the ways in which an organism manages structural features of its environment are essential to understanding how deliberation occurs and effective behavior arises. In doing so theories of bounded rationality have traditionally focused on at least some of the following features, under this rough classification:
 
-- **Behavioral Constraints**—may refer to bounds on computation, such as the *cost of searching* the best algorithm to run, an appropriate rule to apply, or a satisficing option to choose; the *cost of executing* an optimal algorithm, appropriate rule, or satisficing choice; and *costs of storing* the data structure of an algorithm, the constitutive elements of a rule, or the objects of a decision problem.
-- **Ecological Structure**—may refer to *statistical*, *topological*, or other *perceptible invariances* of the task environment that an organism is adapted to; or to *architectural features* or *biological features* of the computational processes or cognitive mechanisms responsible for effective behavior, respectively.
+* **Behavioral Constraints**—may refer to bounds on computation, such as the *cost of searching* the best algorithm to run, an appropriate rule to apply, or a satisficing option to choose; the *cost of executing* an optimal algorithm, appropriate rule, or satisficing choice; and *costs of storing* the data structure of an algorithm, the constitutive elements of a rule, or the objects of a decision problem.
+* **Ecological Structure**—may refer to *statistical*, *topological*, or other *perceptible invariances* of the task environment that an organism is adapted to; or to *architectural features* or *biological features* of the computational processes or cognitive mechanisms responsible for effective behavior, respectively.
 
 ### 3.2 Brunswik’s Lens Model
 
@@ -256,7 +257,7 @@ However, sometimes effective behavior is aided by inaccurate judgments or cognit
 
 ### 4.2 Game Theory
 
-Pro-social behavior, such as cooperation, is challenging to explain through traditional evolutionary game theory, which predicts that individuals will forgo public goods in favor of personal utility maximization. Although behavior consistent with personal utility maximization is often observed in economic experiments, cooperative behavior is pervasive in broader society (Bowles & Gintis 2011)[^bowles-2011]. Exploring this discrepancy between the global rationality of utility maximization and pro-social behavior has led to a body of work demonstrating how bounded rationality can better account for observed cooperative behaviors. This research suggests that cognitive and environmental constraints, such as limited computational capacity, social network structures, and evolutionary dynamics, play crucial roles in fostering cooperation and other pro-social behaviors.
+Pro-social behavior, such as cooperation, is challenging to explain through traditional [evolutionary game theory](../g/game-evolutionary.md), which predicts that individuals will forgo public goods in favor of personal utility maximization. Although behavior consistent with personal utility maximization is often observed in economic experiments, cooperative behavior is pervasive in broader society (Bowles & Gintis 2011)[^bowles-2011]. Exploring this discrepancy between the global rationality of utility maximization and pro-social behavior has led to a body of work demonstrating how bounded rationality can better account for observed cooperative behaviors. This research suggests that cognitive and environmental constraints, such as limited computational capacity, social network structures, and evolutionary dynamics, play crucial roles in fostering cooperation and other pro-social behaviors.
 
 Traditional evolutionary explanations of human cooperation in terms of *reputation*, *reciprocation*, and *retribution* (Trivers 1971; R. Alexander 1987)[^alexander-1987][^trivers-1971] do not fully explain why cooperation is stable. If a group punishes individuals for failing to perform a behavior, and the punishment costs exceed the benefit of doing that behavior, then this behavior will become stable regardless of its social benefits. Anti-social norms arguably take root through a similar mechanism (Bicchieri & Muldoon 2014)[^bicchieri-2014]. Although reputation, reciprocation, and retribution may explain how large-scale cooperation is sustained in human societies, it does not explain how the behavior emerged (Boyd & Richerson 2005)[^boyd-2005]. Additionally, cooperation is observed in microorganisms (Damore & Gore 2012)[^damore-2012], suggesting that simpler mechanisms are sufficient for cooperative behavior.
 
@@ -321,8 +322,8 @@ For example, consider the systematic biases in people’s perception of randomne
 
 Consider also the risky-choice framing effect that was mentioned briefly in section 2.4. An example is the Asian disease example:
 
-- If program *A* is adopted, 200 people will be saved.
-- If program *B* is adopted, there is a ⅓ probability that 600 people will be saved, and a ⅔ probability that no people will be saved (Tversky & Kahneman 1981: 453)[^tversky-1981].
+* If program *A* is adopted, 200 people will be saved.
+* If program *B* is adopted, there is a ⅓ probability that 600 people will be saved, and a ⅔ probability that no people will be saved (Tversky & Kahneman 1981: 453)[^tversky-1981].
 
 Tversky and Kahneman report that a majority of respondents (72 percent) chose option (a), whereas a majority of respondents (78 percent) shown an equivalent reformulation of the problem in terms of the number of people who would die rather than survive chose (b). A meta-analysis of subsequent experiments has shown that the framing condition accounts for most of the variance, but it also reveals no linear combination of formally specified predictors that are used in prospect theory, cumulative prospect theory, and Markowitz’s utility theory, suffices to capture this framing effect (Kühberger, Schulte-Mecklenbeck, & Perner 1999)[^kühberger-1999]. Furthermore, the use of an indicative conditional in this and other experiments to express the consequences is also not adequately understood. Experimental evidence collected about how people’s judgments change when learning an indicative conditional, while straight-forward and intuitive, cannot be accommodated by existing theoretical frameworks for conditionals (Collins, Krzyżanowska, Hartmann, Wheeler, and Hahn 2020)[^collins-2020][^wheeler-2020].
 
@@ -443,11 +444,7 @@ The second type of normative standard assesses the accuracy of a judgment or dec
 
 The accuracy paradox is one motivation for introducing other measures of predictive performance. For our fraud detection problem there are two ways your prediction can be correct and two ways it can be wrong. A prediction can be correct by predicting that $Y=1$ when in fact a transaction is fraudulent (a *true positive*) or predicting $Y=0$ when in fact a transaction is legitimate (a *true negative*). Correspondingly, one may err by either predicting $\hat{Y}=1$ when in fact $Y=0$ (a *false positive*) or predicting $\hat{Y}=0$ when in fact a transaction is fraudulent (a *false negative*). These four possibilities are presented in the following two-by-two contingency table, which is referred to as a *confusion matrix*:
 
-|   | **Actual Class** |   |   |
-| --- | --- | --- | --- |
-|   | $Y$ | 1 | 0 |
-| **Predicted Class** | 1 | *true positive* | *false positive* |
-| 0 | *false negative* | *true negative* |   |
+<table> <tbody> <tr> <td colspan="2">&nbsp;</td> <td colspan="2"><strong>Actual Class</strong></td> </tr> <tr> <td>&nbsp;</td> <td>$Y$</td> <td>1</td> <td>0</td> </tr> <tr> <td rowspan="2"><strong>Predicted <br /> Class</strong></td> <td>1</td> <td class="smaller"><em>true <br /> positive</em></td> <td class="smaller"><em>false <br /> positive</em></td> </tr> <tr> <td>0</td> <td class="smaller"><em>false <br /> negative</em></td> <td class="smaller"><em>true <br /> negative</em></td> </tr> </tbody> </table>
 
 For a binary classification problem involving *N* examples, each prediction will fall into one of these four categories. The performance of your classifier with respect to those *N* examples can then be assessed. A perfectly inaccurate classifier will have all zeros in the diagonal; a perfectly accurate classifier will have all zeros in the counterdiagonal. The *precision* of your classifier is the ratio of true positives to all positive predictions, that is *true positives* / (*true positives* + *false positives*). The *recall* of your classifier is the ratio of true positives to all true predictions, that is *true positives* / (*true positives* + *false negatives*).
 
@@ -477,21 +474,17 @@ The upshot, then, is that once the methodological differences are controlled for
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bounded-rationality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bounded-rationality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bounded-rationality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bounded-rationality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bounded-rationality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bounded-rationality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bounded-rationality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bounded-rationality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Brickhill, Hazel and Leon Horsten, 2016, “[Popper Functions, Lexicographical Probability, and Non-Archimedean Probability](https://arxiv.org/abs/1608.02850)”, manuscript available at arXiv.org (1608.02850v1).
-- Forscher, Patrick, Calvin K. Lai, Jordan R. Axt, Charles R. Ebersole, Michelle Herman, Patricia G. Devine, and Brian A. Nosek, 2017, “[A Meta-Analysis of Procedures to Change Implicit Measures](https://psyarxiv.com/dv8tu/)”, manuscript at psyarxiv.com.
-- Kahneman, Daniel, 2017, “[Reply to Schimmack, Heene, and Kesavan’s ‘Reconstruction of a Train Wreck: How Priming Research Went Off the Rails’](https://replicationindex.wordpress.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/#comment-1454)”, blog post, *Replicability-Index*, Ulrich Schimmack (ed.), 2 February 2017.
+* Brickhill, Hazel and Leon Horsten, 2016, “[Popper Functions, Lexicographical Probability, and Non-Archimedean Probability](https://arxiv.org/abs/1608.02850)”, manuscript available at arXiv.org (1608.02850v1).
+* Forscher, Patrick, Calvin K. Lai, Jordan R. Axt, Charles R. Ebersole, Michelle Herman, Patricia G. Devine, and Brian A. Nosek, 2017, “[A Meta-Analysis of Procedures to Change Implicit Measures](https://psyarxiv.com/dv8tu/)”, manuscript at psyarxiv.com.
+* Kahneman, Daniel, 2017, “[Reply to Schimmack, Heene, and Kesavan’s ‘Reconstruction of a Train Wreck: How Priming Research Went Off the Rails’](https://replicationindex.wordpress.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/#comment-1454)”, blog post, *Replicability-Index*, Ulrich Schimmack (ed.), 2 February 2017.
 
 ## Related Entries
 
-computational complexity theory | decision theory | decision theory: descriptive | economics: philosophy of | game theory: evolutionary | models in science | normative cognition, psychology of | probabilities, imprecise | rational choice, normative: expected utility | risk | social norms
+[computational complexity theory](../c/computational-complexity.md) | [decision theory](../d/decision-theory.md) | [decision theory: descriptive](../d/decision-theory-descriptive.md) | [economics: philosophy of](../e/economics.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [models in science](../m/models-science.md) | [normative cognition, psychology of](../p/psychology-normative-cognition.md) | [probabilities, imprecise](../i/imprecise-probabilities.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [risk](../r/risk.md) | [social norms](../s/social-norms.md)
 
 ### Acknowledgments
 
@@ -555,7 +548,7 @@ Thanks to Sebastian Ebert, Ulrike Hahn, Ralph Hertwig, Konstantinos Katsikopoulo
 
 [^bicchieri-2005]: Bicchieri, Cristina, 2005, *The Grammar of Society: The Nature and Dynamics of Social Norms*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511616037
 
-[^bicchieri-2014]: Bicchieri, Cristina and Ryan Muldoon, 2014, “Social Norms”, in *The Stanford Encyclopedia of Philosophy*, (Spring 2014), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/social-norms/](https://plato.stanford.edu/archives/spr2014/entries/social-norms/)>
+[^bicchieri-2014]: Bicchieri, Cristina and Ryan Muldoon, 2014, “Social Norms”, in *The Stanford Encyclopedia of Philosophy*, (Spring 2014), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/social-norms/](../s/social-norms.md)>
 
 [^birnbaum-1983]: Birnbaum, Michael H., 1983, “Base Rates in Bayesian Inference: Signal Detection Analysis of the Cab Problem”, *The American Journal of Psychology*, 96(1): 85–94. doi:10.2307/1422211
 

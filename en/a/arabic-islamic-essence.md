@@ -1,4 +1,5 @@
 # Essence and Existence in Arabic and Islamic Philosophy
+
 **First published Sat Aug 24, 2024**
 
 *Benevich, Fedor*
@@ -146,15 +147,11 @@ Mullā Ṣadrā’s doctrine of the primacy of existence signifies an important 
 Note: The following sourcebook of translations was used for a wide selection of primary sources. The citations to [HA] reference the Chapter number and then the selection number(s), i.e., ‘[HA], 3: T3’ references Chapter 3, selection T3 in [HA]. This work is freely available online via the link below.]
 
 > | [HA] | Adamson, Peter and Fedor Benevich (eds.), 2023, *The Heirs of Avicenna: Philosophy in the Islamic East, 12–13th Centuries: Metaphysics and Theology* (Islamicate Intellectual History, 12.1), Leiden/Boston: Brill. doi:10.1163/9789004503991 [[Adamson & Benevich (eds.) 2023 available online](https://brill.com/display/title/61390)] |
-> | --- | --- |
+> | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-essence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-essence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-essence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-essence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-essence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-essence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-essence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-essence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -162,7 +159,7 @@ Note: The following sourcebook of translations was used for a wide selection of 
 
 ## Related Entries
 
-al-Farabi: metaphysics | al-Kindi | al-Razi, Fakhr al-Din | Arabic and Islamic Philosophy, disciplines in: metaphysics | Ibn Sina [Avicenna]: metaphysics | Mulla Sadra | Umar Khayyam
+[al-Farabi: metaphysics](../a/al-farabi-metaphysics.md) | [al-Kindi](../a/al-kindi.md) | [al-Razi, Fakhr al-Din](../a/al-din-al-razi.md) | [Arabic and Islamic Philosophy, disciplines in: metaphysics](../a/arabic-islamic-metaphysics.md) | [Ibn Sina \[Avicenna\]: metaphysics](../i/ibn-sina-metaphysics.md) | [Mulla Sadra](../m/mulla-sadra.md) | [Umar Khayyam](../u/umar-khayyam.md)
 
 [^acar-2005]: Acar, Rahim, 2005, *Talking about God and Talking about Creation: Avicenna’s and Thomas Aquinas’ Positions* (Islamic Philosophy, Theology, and Science 58), Leiden/Boston: Brill.
 

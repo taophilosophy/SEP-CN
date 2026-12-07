@@ -1,12 +1,13 @@
 # Blame
+
 **First published Tue Apr 15, 2014; substantive revision Fri Aug 30, 2024**
 
 *Tognazzini, Neal, Coates, D. Justin*
 
 Blame is a common reaction to something of negative normative significance about someone or their behavior. A paradigm case, perhaps, would be when one person wrongs another, and the latter responds with resentment and a verbal rebuke, but of course we also blame others for their attitudes and characters (Eshleman 2004, Smith 2005, Holroyd 2012)[^eshleman-2004][^holroyd-2012][^smith-2005][^smith-2012]. Thus blaming scenarios typically involve a wide range of inward and outward responses to a wrongful or bad action, attitude, or character (such responses include: beliefs, desires, expectations, emotions, sanctions, and so on). In theorizing about blame, then, philosophers have typically asked two questions:
 
-- Which reactions and interactions constitute blame?
-- When is it appropriate to respond in these ways?
+* Which reactions and interactions constitute blame?
+* When is it appropriate to respond in these ways?
 
 It is common to approach these questions with a larger theoretical agenda in mind: for example, in an effort to understand the conditions of moral responsibility and the nature of freedom. But the questions are interesting in their own right, especially since blame is such a common feature of our lives. This entry will critically discuss the answers that have been offered in response to the above questions concerning blame, with the aim of shedding some light on blame’s nature, ethics, and significance. (It is blame, rather than praise, that has received the lion’s share of attention from philosophers in recent years, despite the fact that they are a natural pair. Though that is perhaps beginning to change—see King 2023, Lippert-Rasmussen 2024, and Shoemaker 2024 for book-length treatments of blame that also pay serious attention to praise.)
 
@@ -220,22 +221,18 @@ Finally, blame is just one among many ways that we respond to failures, and it�
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=blame). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/blame/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=blame&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/blame/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=blame" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/blame/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=blame&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/blame/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Praise and Blame](http://www.iep.utm.edu/praise/)”, entry by Garrath Williams in the *Internet Encyclopedia of Philosophy*.
-- “[Praise and Blame](https://1000wordphilosophy.com/2022/06/06/praise-and-blame/)”, entry by Daniel Miller in the *1000-Word Philosophy* online anthology.
-- “[Beyond Blame](https://www.bostonreview.net/forum/barbara-fried-beyond-blame-moral-responsibility-philosophy-law/)”, an online forum in *Boston Review* with contributions from several philosophers.
-- [Blame](http://www.radiolab.org/story/317421-blame/), an episode of the NPR podcast *Radiolab*.
+* “[Praise and Blame](http://www.iep.utm.edu/praise/)”, entry by Garrath Williams in the *Internet Encyclopedia of Philosophy*.
+* “[Praise and Blame](https://1000wordphilosophy.com/2022/06/06/praise-and-blame/)”, entry by Daniel Miller in the *1000-Word Philosophy* online anthology.
+* “[Beyond Blame](https://www.bostonreview.net/forum/barbara-fried-beyond-blame-moral-responsibility-philosophy-law/)”, an online forum in *Boston Review* with contributions from several philosophers.
+* [Blame](http://www.radiolab.org/story/317421-blame/), an episode of the NPR podcast *Radiolab*.
 
 ## Related Entries
 
-compatibilism | desert | emotion | forgiveness | free will | incompatibilism: arguments for | luck: moral | moral responsibility | punishment, legal | Strawson, Peter Frederick
+[compatibilism](../c/compatibilism.md) | [desert](../d/desert.md) | [emotion](../e/emotion.md) | [forgiveness](../f/forgiveness.md) | [free will](../f/freewill.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [luck: moral](../m/moral-luck.md) | [moral responsibility](../m/moral-responsibility.md) | [punishment, legal](../l/legal-punishment.md) | [Strawson, Peter Frederick](../s/strawson.md)
 
 ### Acknowledgments
 

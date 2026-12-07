@@ -1,4 +1,5 @@
 # Friedrich Heinrich Jacobi
+
 **First published Thu Dec 6, 2001; substantive revision Tue Aug 22, 2023**
 
 *Livieri, Paolo, di Giovanni, George*
@@ -139,11 +140,7 @@ For more information see:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-jacobi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/friedrich-jacobi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=friedrich-jacobi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/friedrich-jacobi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-jacobi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/friedrich-jacobi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=friedrich-jacobi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/friedrich-jacobi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -151,7 +148,7 @@ For more information see:
 
 ## Related Entries
 
-Fichte, Johann Gottlieb | Hegel, Georg Wilhelm Friedrich | Hume, David | Kant, Immanuel | Leibniz, Gottfried Wilhelm | Mendelssohn, Moses | Schelling, Friedrich Wilhelm Joseph von | Spinoza, Baruch
+[Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hume, David](../h/hume.md) | [Kant, Immanuel](../k/kant.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Desert
+
 **First published Fri Oct 9, 2015; substantive revision Tue Sep 22, 2020**
 
 *Feldman, Fred, Skow, Brad*
@@ -198,7 +199,7 @@ Here is a sketch of a theory like this. It treats someone’s desert level as a 
 This theory says plausible things about simple cases. If Smith deserves 10 units of welfare and Jones deserves 20, and you can either ensure that Smith receives 10 units, or that Jones receives 10 units, the theory says that it is better to ensure that Jones receives the 10 units. For if Smith receives the welfare, the total value of the world will be equal to 100, while if Jones does, the total value will be equal to 200. These facts are summarized in the table below (the multiplications in the contribution columns are “welfare level times desert level”):
 
 | Who gets the welfare? | Smith’s contribution | Jones’s contribution | Total value |
-| --- | --- | --- | --- |
+| --------------------- | -------------------- | -------------------- | ----------- |
 | Smith | 10 × 10 = 100 | 0 × 20 = 0 | 100 |
 | Jones | 0 × 10 = 0 | 10 × 20 = 200 | 200 |
 
@@ -207,7 +208,7 @@ The idea behind using deserved welfare levels as multipliers is that the welfare
 While the desert-as-multiplier idea gets some cases right, it gets other cases very wrong. Think again of Smith and Jones, deserving 10 and 20 units of welfare, respectively. Suppose that, if you do nothing, Jones will live a life worth 100 units, and Smith will live a life worth 0 units. Your only two options are to act so that Jones lives a life worth 110 and Smith “stays where he would have been” (he lives a life worth 0), or act so that Jones stays where he would have been, and Smith lives a life worth 10. The table below shows the values of the worlds that correspond to each of your options, according to this theory:
 
 | Option | Smith’s contribution | Jones’ contribution | Total value |
-| --- | --- | --- | --- |
+| ------ | -------------------- | ------------------- | ----------- |
 | Do nothing | 0 × 10 = 0 | 100 × 20 = 2000 | 2000 |
 | Augment Smith | 10 × 10 = 100 | 100 × 20 = 2000 | 2100 |
 | Augment Jones | 0 × 10 = 0 | 110 × 20 = 2200 | 2200 |
@@ -225,7 +226,7 @@ The minus sign is there because someone’s fit value goes up as their welfare l
 This new theory gives a plausible judgment about our second Smith/Jones case. Here are the values it assigns:
 
 | Option | Smith’s contribution | Jones’ contribution | Total value |
-| --- | --- | --- | --- |
+| ------ | -------------------- | ------------------- | ----------- |
 | Do nothing | 0 − \|10−0\| = −10 | 100 − \|20−100\| = 20 | 10 |
 | Augment Smith | 10 − \|10−10\| = 10 | 100 − \|20−100\| = 20 | 30 |
 | Augment Jones | 0 − \|10−0\| = −10 | 110 − \|20−110\| = 20 | 10 |
@@ -315,20 +316,16 @@ However, a defender of a desertist theory of political economic distributive jus
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desert). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/desert/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=desert&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/desert/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desert" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/desert/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=desert&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/desert/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- McLeod, O., “Desert”, *Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/desert/](https://plato.stanford.edu/archives/win2013/entries/desert/)>. [This is the previous entry on Desert in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desert).]
-- [Bibliography on Desert](https://philpapers.org/browse/desert/), at philpapers.org.
+* McLeod, O., “Desert”, *Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/desert/](../d/desert.md)>. [This is the previous entry on Desert in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desert).]
+* [Bibliography on Desert](https://philpapers.org/browse/desert/), at philpapers.org.
 
 ## Related Entries
 
-consequentialism | justice: distributive | justice: retributive | value: intrinsic vs. extrinsic | well-being
+[consequentialism](../c/consequentialism.md) | [justice: distributive](../j/justice-distributive.md) | [justice: retributive](../j/justice-retributive.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 
@@ -390,7 +387,7 @@ The kinds of question about desert that are typically of interest when we consid
 
 [^mcleod-2006]: –––, 2006, “Adjusting Utility for Justice: A Reexamination of the Connections Between Desert and Intrinsic Value,” in Kris McDaniel, Jason Raibley, Richard Feldman, and Michael Zimmerman, eds., *The Good, the Right, Life and Death: Essays in Honor of Fred Feldman*, Burlington, VT: Ashgate, 115–134.
 
-[^mcleod-2013]: –––, 2013, “Desert,” *The Stanford Encyclopedia of Philosophy*, (Winter 2013 Edition), Edward N. Zalta ed., URL = <[https://plato.stanford.edu/archives/win2013/entries/desert/](https://plato.stanford.edu/archives/win2013/entries/desert/)>.
+[^mcleod-2013]: –––, 2013, “Desert,” *The Stanford Encyclopedia of Philosophy*, (Winter 2013 Edition), Edward N. Zalta ed., URL = <[https://plato.stanford.edu/archives/win2013/entries/desert/](../d/desert.md)>.
 
 [^mill-nd]: Mill, John Stuart, *Utilitarianism*.
 

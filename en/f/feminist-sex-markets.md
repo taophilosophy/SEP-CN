@@ -1,9 +1,10 @@
 # Feminist Perspectives on Sex Markets
+
 **First published Fri Jul 17, 2026**
 
 *Watson, Lori*
 
-[*Editor’s Note: The following new entry by Lori Watson replaces the [former entry](https://plato.stanford.edu/archives/sum2026/entries/feminist-sex-markets/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Lori Watson replaces the [former entry](../f/feminist-sex-markets.md) on this topic by the previous author.*]
 
 Critiques of markets in sexually explicit materials (pornography) and sex (prostitution) have been a cornerstone of feminist activism and scholarship throughout the 20ᵗʰ and 21ˢᵗ century. During the 20ᵗʰ century, the mainstream feminist position held that both pornography and prostitution were sexually exploitative practices and feminist efforts ought to be directed at abolishing them. This view was especially prominent in the 1970s with the second wave of feminism emerging at that time. However, there have always been feminists who reject the claims that pornography and prostitution are sexually exploitative. While these voices were once a minority, during the latter part of the 20ᵗʰ century and into the 21ˢᵗ century, the view that pornography and prostitution (sex work) are potential sites of women’s agency and liberation has become a much more common view. Central to the debates among feminists are issues such as: whether pornography and prostitution are harmful (uniquely to women), and if so, in what ways? Whether pornography can be feminist, and if so, how? Whether markets are “morally neutral” or whether markets transform certain exchanges in pernicious ways? What role, in any, should the state have in regulating markets in sex or sexually explicit materials? And, finally, how are pornography, prostitution, and sex trafficking related?
 
@@ -109,7 +110,7 @@ Katherine Jenkins also undertakes a reconstruction of the claim “pornography c
 
 #### 1.2.3 Sexual objectification
 
-The feminist literature on objectification is both enormous and nuanced, covering much broader ground than pornography (see the entry on feminist perspectives on objectification). In the context of pornography, central questions explored include whether pornography constitutes or causes sexual objectification of women and what (if anything) is wrong or harmful about sexual objectification. Exploring the first question requires defining objectification. There are two distinct interpretations of MacKinnon and Dworkin’s use of “sexual objectification” which, in turn, shape subsequent engagement on the topic.
+The feminist literature on objectification is both enormous and nuanced, covering much broader ground than pornography (see the entry on [feminist perspectives on objectification](../f/feminism-objectification.md)). In the context of pornography, central questions explored include whether pornography constitutes or causes sexual objectification of women and what (if anything) is wrong or harmful about sexual objectification. Exploring the first question requires defining objectification. There are two distinct interpretations of MacKinnon and Dworkin’s use of “sexual objectification” which, in turn, shape subsequent engagement on the topic.
 
 Loosely speaking, to objectify a person is to treat them as an object (a thing) in some sense. Martha Nussbaum develops a Kantian interpretation of objectification and attributes a Kantian inspired view to MacKinnon and Dworkin (Nussbaum 1999, 224)[^nussbaum-1999]. Nussbaum understands objectification to be a cluster concept revolving around seven distinct features: instrumentality, denial of autonomy, inertness, fungibility, violability, ownership, and denial of subjectivity. (Nussbaum 1999, 218)[^nussbaum-1999]. She argues that denial of autonomy, denial of subjectivity, and instrumentality, depending on context, appear to be the most salient ways of treating a human being as an object. She interprets MacKinnon and Dworkin as being committed to the view that objectification concerns the failure to treat persons as ends in themselves. However, she argues not all objectification entails such failure and that the “difference between objectionable and benign uses of objectification will be made by the overall context of the human relationship” (Nussbaum 1999, 227)[^nussbaum-1999]. Contexts in which persons stand in a relation of mutual respect may well mitigate (render benign) what otherwise would seem to be objectifying treatment.
 
@@ -255,28 +256,24 @@ Feminist debates about sex work—pornography and prostitution, specifically—c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-sex-markets). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminist-sex-markets/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminist-sex-markets&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminist-sex-markets/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-sex-markets" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminist-sex-markets/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminist-sex-markets&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminist-sex-markets/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Global Network of Sex Work Projects](https://www.nswp.org/)
-- [Coalition Against Trafficking in Women](http://www.catwinternational.org/)
-- [The New Prostitution Wars](http://newprostitutionwars.net/), website by Robert K. Fullinwider
-- [Prostitution](https://www.philosophytalk.org/shows/prostitution), webpage for the Philosophy Talk episode on prostitution.
-- [Amnesty International Policy](https://www.amnesty.org/en/documents/pol30/4062/2016/en/) “State Obligations to Respect, Protect and Fulfil the Human Rights of Sex Workers”
-- [This House Would Legalise Prostitution](https://idebate.net/this-house-would-legalise-prostitution~b1362/), The International Debate Education Association
-- [The Men’s Bibliography: Pornography](https://xyonline.net/books/bibliography/bibliography-24)
-- [The Men’s Bibliography: Sex work, the sex industry, prostitution](https://xyonline.net/books/bibliography/24-sexuality/bibliography-14)
-- [ESPLER Project Inc.](https://esplerp.org/)
-- Shrage, Laurie, “Feminist Perspectives on Sex Markets”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/feminist-sex-markets/](https://plato.stanford.edu/archives/sum2026/entries/feminist-sex-markets/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-sex-markets).]
+* [Global Network of Sex Work Projects](https://www.nswp.org/)
+* [Coalition Against Trafficking in Women](http://www.catwinternational.org/)
+* [The New Prostitution Wars](http://newprostitutionwars.net/), website by Robert K. Fullinwider
+* [Prostitution](https://www.philosophytalk.org/shows/prostitution), webpage for the Philosophy Talk episode on prostitution.
+* [Amnesty International Policy](https://www.amnesty.org/en/documents/pol30/4062/2016/en/) “State Obligations to Respect, Protect and Fulfil the Human Rights of Sex Workers”
+* [This House Would Legalise Prostitution](https://idebate.net/this-house-would-legalise-prostitution~b1362/), The International Debate Education Association
+* [The Men’s Bibliography: Pornography](https://xyonline.net/books/bibliography/bibliography-24)
+* [The Men’s Bibliography: Sex work, the sex industry, prostitution](https://xyonline.net/books/bibliography/24-sexuality/bibliography-14)
+* [ESPLER Project Inc.](https://esplerp.org/)
+* Shrage, Laurie, “Feminist Perspectives on Sex Markets”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/feminist-sex-markets/](../f/feminist-sex-markets.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-sex-markets).]
 
 ## Related Entries
 
-art: erotic | feminist philosophy, interventions: philosophy of language | feminist philosophy, interventions: philosophy of law | feminist philosophy, topics: perspectives on objectification | markets | pornography: and censorship | sex and sexuality | speech acts
+[art: erotic](../e/erotic-art.md) | [feminist philosophy, interventions: philosophy of language](../f/feminism-language.md) | [feminist philosophy, interventions: philosophy of law](../f/feminism-law.md) | [feminist philosophy, topics: perspectives on objectification](../f/feminism-objectification.md) | [markets](../m/markets.md) | [pornography: and censorship](../p/pornography-censorship.md) | [sex and sexuality](../s/sex-sexuality.md) | [speech acts](../s/speech-acts.md)
 
 [^allen-2001]: Allen, Amy, 2001, “Pornography and Power”, *Journal of Social Philosophy*, 32: 512–31.
 
@@ -516,7 +513,7 @@ art: erotic | feminist philosophy, interventions: philosophy of language | femin
 
 [^watson-2020]: Watson, Lori and Jessica Flannigan, 2020, *Debating Sex Work*, New York: Oxford University Press.
 
-[^west-2022]: West, Caroline, “Pornography and Censorship”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/](https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/)>.
+[^west-2022]: West, Caroline, “Pornography and Censorship”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/](../p/pornography-censorship.md)>.
 
 [^zheng-2017]: Zheng, Robin, 2017, “Race and Pornography: The Dilemma of the (Un)Desirable”, in M. Mikkola (ed.), *Beyond Speech: Pornography and Analytic Feminist Philosophy*, Oxford Scholarship Online.
 

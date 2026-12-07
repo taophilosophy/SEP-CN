@@ -1,4 +1,5 @@
 # Pierre Bayle
+
 **First published Fri Feb 7, 2003; substantive revision Thu Jan 12, 2023**
 
 *Hickson, Michael*
@@ -169,20 +170,16 @@ What do we make of an author who might have been an atheist or a Christian, depe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bayle). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bayle/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bayle&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bayle/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bayle" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bayle/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bayle&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bayle/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Correspondance de Pierre Bayle](http://bayle-correspondance.univ-st-etienne.fr) [The richest source of information about Bayle and Bayle scholarship on the Internet. It includes a digital edition of Bayle’s active and passive correspondence up to 1693; numerous videos about Bayle’s life and works; a complete Bibliography of Bayle studies up to 2015 organized both by date and then again by author; and a variety of pdf documents aimed at introducing Bayle to non-specialists. All resources are available only in French.]
-- [Dictionnaire de Bayle](http://artfl-project.uchicago.edu/content/dictionnaire-de-bayle) (The University of Chicago ARTFL Project) [A searchable copy of the authoritative 1740 edition of Bayle’s *Dictionary*.]
+* [Correspondance de Pierre Bayle](http://bayle-correspondance.univ-st-etienne.fr) [The richest source of information about Bayle and Bayle scholarship on the Internet. It includes a digital edition of Bayle’s active and passive correspondence up to 1693; numerous videos about Bayle’s life and works; a complete Bibliography of Bayle studies up to 2015 organized both by date and then again by author; and a variety of pdf documents aimed at introducing Bayle to non-specialists. All resources are available only in French.]
+* [Dictionnaire de Bayle](http://artfl-project.uchicago.edu/content/dictionnaire-de-bayle) (The University of Chicago ARTFL Project) [A searchable copy of the authoritative 1740 edition of Bayle’s *Dictionary*.]
 
 ## Related Entries
 
-conscience | Enlightenment | evil: problem of | fideism | integrity | toleration
+[conscience](../c/conscience.md) | [Enlightenment](../e/enlightenment.md) | [evil: problem of](../e/evil.md) | [fideism](../f/fideism.md) | [integrity](../i/integrity.md) | [toleration](../t/toleration.md)
 
 [^bayle’s-2020]: A bibliography of all Bayle’s primary literature and most secondary literature up to 2020 is contained in Mori 1999 [2020].
 

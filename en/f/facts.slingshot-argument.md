@@ -2,7 +2,7 @@
 
 > （《facts》词条补充材料，源：plato.stanford.edu/entries/facts/slingshot-argument.html）
 
-#### Supplement to Facts
+## Supplement to Facts
 
 ## The Slingshot Argument
 

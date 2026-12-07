@@ -1,4 +1,5 @@
 # Augustine of Hippo
+
 **First published Wed Sep 25, 2019; substantive revision Fri Apr 26, 2024**
 
 *Tornau, Christian*
@@ -183,24 +184,20 @@ Except for the *Confessiones* and the Cassiciacum dialogues, detailed commentari
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=augustine). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/augustine/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=augustine&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/augustine/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=augustine" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/augustine/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=augustine&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/augustine/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Mendelson, Michael, “Saint Augustine,” *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/augustine/](https://plato.stanford.edu/archives/fall2019/entries/augustine/)>. [This was the previous entry on Saint Augustine in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=augustine).]
-- [Augustine of Hippo](http://faculty.georgetown.edu/jod/augustine/), by James J. O’Donnell (Georgetown).
-- [Zentrum für Augustinusforschung (ZAF)](https://www.augustinus.de/), Würzburg (Germany), with [list of critical editions](https://www.augustinus.de/einfuehrung/die-augustinus-editionen-werkeliste), [bibliographical database](https://www.augustinus.de/literatur/literaturdatenbank) and links to [online translations](https://www.augustinus.de/einfuehrung/uebersetzungen-im-www)
-- [Finding Augustine](https://findingaugustine.org/), bibliographical databse by the Augustinian Historical Institute (Leuven, Belgium) and Villanova University.
-- [Sant’Agostino—Augustinus Hipponensis](https://www.augustinus.it/). Augustine’s works in Latin (text of the *PL*), Italian, English, French and Spanish, bibliographical and other tools.
-- [Bibliothek der Kirchenväter](https://bkv.unifr.ch/de/works?authorName=Augustinus). Latin texts and older translations into German, French and English of most of Augustine’s works.
+* Mendelson, Michael, “Saint Augustine,” *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/augustine/](../a/augustine.md)>. [This was the previous entry on Saint Augustine in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=augustine).]
+* [Augustine of Hippo](http://faculty.georgetown.edu/jod/augustine/), by James J. O’Donnell (Georgetown).
+* [Zentrum für Augustinusforschung (ZAF)](https://www.augustinus.de/), Würzburg (Germany), with [list of critical editions](https://www.augustinus.de/einfuehrung/die-augustinus-editionen-werkeliste), [bibliographical database](https://www.augustinus.de/literatur/literaturdatenbank) and links to [online translations](https://www.augustinus.de/einfuehrung/uebersetzungen-im-www)
+* [Finding Augustine](https://findingaugustine.org/), bibliographical databse by the Augustinian Historical Institute (Leuven, Belgium) and Villanova University.
+* [Sant’Agostino—Augustinus Hipponensis](https://www.augustinus.it/). Augustine’s works in Latin (text of the *PL*), Italian, English, French and Spanish, bibliographical and other tools.
+* [Bibliothek der Kirchenväter](https://bkv.unifr.ch/de/works?authorName=Augustinus). Latin texts and older translations into German, French and English of most of Augustine’s works.
 
 ## Related Entries
 
-Christian theology, philosophy and | divine: illumination | emotion: in the Christian tradition | ethics: virtue | free will | free will: divine foreknowledge and | medieval philosophy | moral responsibility | Neoplatonism | Plotinus | political philosophy: ancient | Porphyry | skepticism: ancient | Stoicism
+[Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [divine: illumination](../i/illumination.md) | [emotion: in the Christian tradition](../e/emotion-Christian-tradition.md) | [ethics: virtue](../e/ethics-virtue.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [medieval philosophy](../m/medieval-philosophy.md) | [moral responsibility](../m/moral-responsibility.md) | [Neoplatonism](../n/neoplatonism.md) | [Plotinus](../p/plotinus.md) | [political philosophy: ancient](../a/ancient-political.md) | [Porphyry](../p/porphyry.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Stoicism](../s/stoicism.md)
 
 [^catapano-2000]: Catapano, Giovanni, *L’idea di filosofia in Agostino. Guida bibliografica*, Padova: Il Poligrafo, 2000.
 

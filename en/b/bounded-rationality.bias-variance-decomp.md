@@ -2,7 +2,7 @@
 
 > （《bounded-rationality》词条补充材料，源：plato.stanford.edu/entries/bounded-rationality/bias-variance-decomp.html）
 
-#### Supplement to Bounded Rationality
+## Supplement to Bounded Rationality
 
 ## The Bias-Variance Decomposition of Mean Squared Error
 

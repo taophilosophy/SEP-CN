@@ -1,4 +1,5 @@
 # Descartes’ Modal Metaphysics
+
 **First published Mon Apr 15, 2002; substantive revision Mon Aug 7, 2023**
 
 *Cunning, David*
@@ -72,7 +73,7 @@ Another reason that Descartes’ view is difficult to conceive is that he takes 
 It appears that something in Descartes’ comments about the eternal truths has to give. It might be that, since Descartes is clearly not prepared to adjust his commitment to divine omnipotence, he instead has to abandon his view that they are necessary (Frankfurt 1977; Plantinga 1980, 110–113)[^frankfurt-1977][^plantinga-1980]. On this interpretation, developed and defended by Harry Frankfurt, all eternal truths are inherently contingent because they could have been false, and they could have been false because God could have made their contradictories true. Frankfurt’s interpretation is motivated not only by Descartes’ commitment to divine omnipotence; there are also some texts:
 
 > … God cannot have been determined to make it true that contradictories cannot be true together, and therefore… he could have done the opposite.[^note-8]
-
+>
 > I do not think that we should ever say of anything that it cannot be brought about by God. For since every basis of truth and goodness depends on his omnipotence, I would not dare to say that God cannot make a mountain without a valley, or bring it about that 1 and 2 are not 3.[^note-9]
 
 If Frankfurt is right, Cartesian eternal truths are not really necessary; they “are inherently as contingent as any other propositions” (42). They may appear to be necessary to our rational faculties, but this is just a function of the makeup of our rational faculties and not of the necessity of the truths themselves. Frankfurt then argues more generally that Descartes holds that for all we know our rational faculties may be wrong about other things as well. After all, we are mistaken about the necessity of the eternal truths, which seems so very obvious, and so we might might be mistaken about anything else that is similarly evident. If Frankfurt is correct, Descartes holds that there is a way that reality appears from the viewpoint of the clearest of human reasoning, and the best that we can do as rational agents is to take up that viewpoint. But we can never get outside of it to see how things are absolutely.[^note-10]
@@ -170,7 +171,7 @@ It might of course be the case that Descartes just insists that there are possib
 If possibilities are not creatures that exist in addition to thinking substances and extended substances, another interpretive option is to say that they are ideas in the mind of God, but that God does not actualize. This interpretive option is precluded by Descartes’ commitment to the identity of God’s will, intellect, and creative activity:
 
 > …in God, willing, understanding, and creating are all the same thing without one being prior to the other even conceptually. (“To Mersenne, 27 May 1630,” AT 1:152, CSMK 25–26)
-
+>
 > In God willing and knowing are a single thing in such a way that by the very fact of willing something he knows it and it is only for this reason that such a thing is true. (“To Mersenne, 6 May 1630,” AT 1:149, CSMK 24)
 
 A philosopher like Leibniz will insist on a distinction between God’s understanding and will so as to secure the existence of things in God’s understanding that God does not actually create. A philosopher like Spinoza will point out that a thinker who is committed to the identity of God’s will and intellect is committed to the view that there is nothing that God understands that God does not create. Spinoza will add that such a thinker is not restricting God’s omnipotence if God is the cause of all being and if alleged unactualized possibilities are outside the scope of God’s intellect and will. Descartes appears to be siding with Spinoza here: what is *not* the object of God’s understanding is nothing at all, and what is the object of God’s understanding is created and made actual.[^note-30] If Descartes is seriously committed to the identity of God’s intellect and will, it is difficult to see how he can also be committed to the existence of unactualized possibles.
@@ -220,11 +221,11 @@ But there are passages in Descartes’ corpus that make a surface reading of the
 There are other difficult texts as well:
 
 > …[P]hilosophy by itself is able to discover that the slightest thought could not enter a person’s mind without God’s willing, and having willed from all eternity, that it should so enter.… When Your Highness speaks of the particular providence of God as being the foundation of theology, I do not think that you have in mind some change in God’s decrees occasioned by actions that depend on our free will. No such change is theologically tenable; and when we are told to pray to God, that is not so that we should inform him of our needs, or that we should try to get him to change anything in the order established from all eternity by his providence…[,] but simply to obtain whatever he has from all eternity, willed to be obtained by our prayers. (“To Princess Elisabeth, 6 October 1645,” AT 4:314–6, CSMK 272–73)
-
+>
 > The greater we deem the works of God to be, the better we observe the infinity of his power; and the better known this infinity is to us, the more certain we are that it extends even to the most particular actions of human beings. (“To Princess Elizabeth, 6 October 1645,” AT 4:315, CSMK 273)
-
+>
 > As for free will, I agree that if we think only of ourselves we cannot help regarding ourselves as independent; but when we think of the infinite power of God, we cannot help believing that all things depend on him, and hence that our free will is not exempt from this dependence. … The independence which we experience and feel in ourselves, and which suffices to make our actions praiseworthy or blameworthy, is not incompatible with a dependence of quite another kind, whereby all things are subject to God. (“To Princess Elisabeth, 3 November 1645,” AT 4:332–3, CSMK 277)
-
+>
 > Henceforth, because he [the man who meditates upon God] knows that nothing can befall him which God has not decreed, he no longer fears death, pain or disgrace. He so loves this divine decree, deems it so just and so necessary, and knows that he must be so completely subject to it that even when he expects it to bring death or some other evil, he would not will to change it even if, *per impossible*, he could do so. (“To Chanut, 1 February 1647,” AT 4:609, CSMK 310)
 
 In the *Principles* I.40–41 discussion, Descartes appeals to divine incomprehensibility to make sense of how human freedom and divine preordination are to be reconciled. God is infinitely powerful, and He somehow made a universe in which it is true both that human beings are free and that God has preordained everything from eternity (AT 8A:20, CSM 1:206). Perhaps we should just assume that Descartes thinks that human freedom is inconsistent with divine pre-ordination and that we cannot make sense of human freedom (except by appeal to divine incomprehensibility).
@@ -269,11 +270,7 @@ It is presumably an adequacy condition on the interpretation of the work of any 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-modal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-modal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-modal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-modal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -281,7 +278,7 @@ It is presumably an adequacy condition on the interpretation of the work of any 
 
 ## Related Entries
 
-Descartes, René: epistemology | Descartes, René: ontological argument | Gassendi, Pierre | Leibniz, Gottfried Wilhelm: modal metaphysics | modality: medieval theories of | possibilism-actualism debate | possible objects | possible worlds
+[Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [Gassendi, Pierre](../g/gassendi.md) | [Leibniz, Gottfried Wilhelm: modal metaphysics](../l/leibniz-modal.md) | [modality: medieval theories of](../m/modality-medieval.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible objects](../p/possible-objects.md) | [possible worlds](../p/possible-worlds.md)
 
 ## Notes（原文脚注）
 

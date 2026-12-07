@@ -1,4 +1,5 @@
 # Facts
+
 **First published Fri Sep 21, 2007; substantive revision Tue Jan 13, 2026**
 
 *Mulligan, Kevin, Correia, Fabrice*
@@ -11,9 +12,9 @@ Facts, philosophers like to say, are opposed to theories and to values (cf. Rund
 
 The word “fact” is used in at least two different ways. In the locution “matters of fact”, facts are taken to be what is contingently the case, or that of which we may have empirical or *a posteriori* knowledge. Thus Hume famously writes at the beginning of Section IV of *An Enquiry concerning Human Understanding*: “All the objects of human reason or inquiry may naturally be divided into two kinds, to wit, Relations of Ideas and Matters of Fact”. The word is also used in locutions such as
 
-- It is a fact that Sam is sad
-- That Sam is sad is a fact
-- That $2 + 2 = 4$ is a fact.
+* It is a fact that Sam is sad
+* That Sam is sad is a fact
+* That $2 + 2 = 4$ is a fact.
 
 In this second use, the functor (operator, connective) “It is a fact that” takes a sentence to make a sentence (an alternative view has it that “It is a fact” takes a nominalised sentence, a that-clause, to make a sentence), and the predicate “is a fact” is either elliptic for the functor, or takes a nominalised sentence to make a sentence. It is locutions of this second sort that philosophers have often employed in order to claim (or deny) that facts are part of the inventory of what there is, and play an important role in semantics, ontology, metaphysics, epistemology and the philosophy of mind.
 
@@ -25,9 +26,9 @@ In what follows, we distinguish three types of account of what it is to be a fac
 
 What might a fact be? Three popular views about the nature of facts can be distinguished:
 
-- A fact is just a true truth-bearer,
-- A fact is just an obtaining state of affairs,
-- A fact is just a *sui generis* type of entity in which objects exemplify properties or stand in relations.
+* A fact is just a true truth-bearer,
+* A fact is just an obtaining state of affairs,
+* A fact is just a *sui generis* type of entity in which objects exemplify properties or stand in relations.
 
 In order to understand these claims and the relations between them it is necessary to appeal to some accounts of truth, truth-bearers, states of affairs, obtaining, objects, properties, relations and exemplification. Propositions are a popular candidate for the role of what is true or false. One view of propositions has it that these are composed exclusively of concepts, individual concepts (for example, the concept associated with the proper name “Sam”), general concepts (the concept expressed by the predicates “is sad” and “*est triste*”) and formal concepts (for example, the concept expressed by “or”). Concepts so understood are things we can understand. Properties and relations, we may then say, are not concepts, for they are not the sort of thing we understand. Properties are exemplified by objects and objects fall under concepts. Similarly, objects stand in relations but fall under relational concepts.
 
@@ -127,18 +128,18 @@ According to a common definition, a brute fact is a fact that is unexplained, i.
 
 “Explain”, like many other verbs of interest to philosophers (“mean”, “refer” “name”) can be used personally and impersonally (typically a three-place vs a binary relation). The contrast is for instance between
 
-- Maria explains quantum gravity/how bicycles work to Sam.
+* Maria explains quantum gravity/how bicycles work to Sam.
 
 and
 
-- The fact that *p* explains the fact that *q*.
+* The fact that *p* explains the fact that *q*.
 
 Personal explanations are not truth-bearers but are correct or incorrect and successful or unsuccessful. Impersonal explanations are true or false but not correct or incorrect, successful or unsuccessful. What is the relation between personal and impersonal explanations? Plausibly, one connection between the two is this: if a personal explanation is successful, then the person on the receiving end of the explanation must grasp some true impersonal explanation thanks to the explanation. Personal explanation is arguably irrelevant to the notion of bruteness, and accordingly from now on we will focus on impersonal explanation.
 
 It is common to distinguish between *epistemic* and *metaphysical* (or ontic, or ontological) explanations (see e.g. Barnes 1984 and Salmon 1984)[^salmon-1984]. The distinction can be precisely formulated in many different ways, but the contrast can be illustrated in a simple way by means of an example taken from Bolzano 1837 (§162). The following two statements are (let us suppose) true:
 
-- The thermometer is higher in summer than it is in winter because it is warmer in summer than it is in winter.
-- It is warmer in summer than it is in winter because the thermometer is higher in summer than it is in winter.
+* The thermometer is higher in summer than it is in winter because it is warmer in summer than it is in winter.
+* It is warmer in summer than it is in winter because the thermometer is higher in summer than it is in winter.
 
 Whereas the first one gives a metaphysical (in this case, a causal) explanation of a fact, the second one gives an epistemic explanation (in this case, a reason to believe that a state of affairs obtains). (We find it very plausible to think that every epistemic explanation is a personal explanation, but since this seems to be far from being a majority view, we will not assume it to be correct.)
 
@@ -160,9 +161,9 @@ Dasgupta (2016)[^dasgupta-2016] holds that essentialist facts, such as the fact 
 
 Are modal facts brute? This question has been at the centre of metaphysical inquiry for a large part of the 20ᵗʰ century and is still widely debated. Which notion of bruteness is at stake in the debate is however (very) often unclear. The key question here is whether modal facts have their “source” in other kinds of facts. This can be understood in various ways, some metaphysical, some not. Thus, friends of the view that necessity has its source in essence may be understood as endorsing any of the following claims:
 
-- The fact that a proposition is necessary *is explained by* some essentialist facts (Hale 2013: 158)[^hale-2013].
-- The fact that a proposition is necessary *is grounded in* the fact that it is true in virtue of the nature of some things (Lowe 2012: 939)[^lowe-2012].
-- The fact that a proposition is necessary *consists in* the fact that it is true in virtue of the nature of some things (Fine 1994: 9)[^fine-1994].
+* The fact that a proposition is necessary *is explained by* some essentialist facts (Hale 2013: 158)[^hale-2013].
+* The fact that a proposition is necessary *is grounded in* the fact that it is true in virtue of the nature of some things (Lowe 2012: 939)[^lowe-2012].
+* The fact that a proposition is necessary *consists in* the fact that it is true in virtue of the nature of some things (Fine 1994: 9)[^fine-1994].
 
 On each view, the fact that a given proposition is necessary is never brute. While on the first view, it may be epistemic bruteness that is involved, on the other view it is metaphysical bruteness, in two different forms.
 
@@ -170,7 +171,7 @@ Another example where metaphysical bruteness is understood in terms of the relat
 
 #### 1.5.2 Brute facts and the PSR
 
-The concept of a brute fact is closely related to the Principle of Sufficient Reason (see the entry on the principle of sufficient reason). The PSR comes in various versions. For each sense of “brute”, the claim that there are no brute facts is (logically equivalent to) a version of the PSR. Thus if we appeal to the distinction between epistemically brute and metaphysically brute facts, then some of these versions are epistemic (e.g. “Every fact has a deductive-nomological explanation”) and others metaphysical (e.g. “Every fact is grounded”).
+The concept of a brute fact is closely related to the Principle of Sufficient Reason (see the entry on the [principle of sufficient reason](../s/sufficient-reason.md)). The PSR comes in various versions. For each sense of “brute”, the claim that there are no brute facts is (logically equivalent to) a version of the PSR. Thus if we appeal to the distinction between epistemically brute and metaphysically brute facts, then some of these versions are epistemic (e.g. “Every fact has a deductive-nomological explanation”) and others metaphysical (e.g. “Every fact is grounded”).
 
 Van Inwagen (1983) and Bennett (1984)[^bennett-1984] once put forward a famous argument to the effect that the PSR entails that every truth is necessary. Since some truths are contingent, the argument is in effect an objection against the PSR, and hence potentially in favour of brute facts. The force of the argument strongly depends on which version of the PSR is taken to be involved. The argument, in one version or another, has stimulated much philosophical reflection since then (see e.g. Hudson 1997 and the reply in Feit 1998, Dasgupta 2016, and McDaniel 2019 and the reply in Werner 2020)[^dasgupta-2016][^feit-1998][^hudson-1997][^werner-2020].
 
@@ -212,10 +213,10 @@ We shall say that a set of facts $G$ *characterizes* a set of worlds $V$ iff $\C
 
 We assume the following definitions:
 
-- $F^{\#} =$ the set of all contingent facts (i.e., of all facts whose existence-set is not $W$);
-- $P(F) =$ the set of all sets of facts;
-- $P(F)^* =$ the set of all non-empty sets of facts;
-- $\pi(F) =$ the set of all sets of facts $G$ with $G \ne \varnothing$ and $\CES(G) \ne \varnothing$.
+* $F^{\#} =$ the set of all contingent facts (i.e., of all facts whose existence-set is not $W$);
+* $P(F) =$ the set of all sets of facts;
+* $P(F)^* =$ the set of all non-empty sets of facts;
+* $\pi(F) =$ the set of all sets of facts $G$ with $G \ne \varnothing$ and $\CES(G) \ne \varnothing$.
 
 Of special interest are the following Boolean principles (‘$\setsub$’ refers to the operation of set-theoretic subtraction):
 
@@ -393,18 +394,7 @@ If $G\in \varrho(F)$, then $G^{\textbf{d}} = G^{\delta}$.
 
 Here is a table indicating, for some theories, which operations they allow $(+$ means acceptance and $-$ rejection):
 
-|   | *negation* | *conjunction* | *disjunction* |
-| --- | --- | --- | --- |
-| *Armstrong 1997* | − | + | − |
-| *Fine 1982 \** | + for theory F(A)-Cond − for theory C-Cond | + for F(A)-Cond + for C-Cond | + for F(A)-Cond − for C-Cond |
-| *Restall 2004* | + | + | + |
-| *Russell PLA* | neither + nor − | − | − |
-| *Suszko 1968 \** | + | + restricted to finite collections of facts | + restricted to finite collections of facts |
-| *Taylor 1985* | + | + restricted to finite collections of facts | + restricted to finite collections of facts |
-| *Van Fraassen 1969 (modalized version) \** | + for a distinguished class of “atomic” facts only | + | − |
-| *Wittgenstein* TLP | − | − | − |
-| *Zalta 1991 first interpretation \** | + | + restricted to finite collections of facts | + restricted to finite collections of facts |
-| *Zalta 1991 second interpretation \** | − | + restricted to finite collections of facts | − |
+<table> <tbody> <tr> <td>&nbsp;</td> <td><em>negation</em></td> <td><em>conjunction</em></td> <td><em>disjunction</em></td> </tr> <tr> <td><em>Armstrong 1997</em></td> <td>&minus;</td> <td>+</td> <td>&minus;</td> </tr> <tr> <td><em>Fine 1982 &#42;</em></td> <td>+ for theory F(A)-Cond <br /> &minus; for theory C-Cond</td> <td>+ for F(A)-Cond <br /> + for C-Cond</td> <td>+ for F(A)-Cond <br /> &minus; for C-Cond</td> </tr> <tr> <td><em>Restall 2004</em></td> <td>+</td> <td>+</td> <td>+</td> </tr> <tr> <td><em>Russell PLA</em></td> <td>neither + nor &minus;</td> <td>&minus;</td> <td>&minus;</td> </tr> <tr> <td><em>Suszko 1968 &#42;</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Taylor 1985</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Van Fraassen 1969 (modalized version) &#42;</em></td> <td>+ for a distinguished class of &ldquo;atomic&rdquo; facts only</td> <td>+</td> <td>&minus;</td> </tr> <tr> <td><em>Wittgenstein</em> TLP</td> <td>&minus;</td> <td>&minus;</td> <td>&minus;</td> </tr> <tr> <td><em>Zalta 1991 first interpretation &#42;</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Zalta 1991 second interpretation &#42;</em></td> <td>&minus;</td> <td>+ restricted to finite collections of facts</td> <td>&minus;</td> </tr> </tbody> </table>
 
 (On the entries containing a \*, see the supplementary document [Some Formal Theories in the Literature](facts.formal-theories.md).) In the case of Restall, commitment to all three operations directly follows from the fact that his theory validates W4 and *Modal Criterion*. Taylor in fact has no modal theory of facts, but it seems that in a natural modal extension of his theory the previously mentioned acceptance claims should be correct. The restrictions in Taylor’s case are due to the fact that he works with standard first-order languages. Taylor is concerned with giving a theory of the facts “posited” by standard first-order languages, i.e., of the facts which play a role in determining the truth-values of the sentences of that language. Standard first-order languages admit of conjunction and disjunction only on finite collections of sentences, hence the restrictions relative to facts. But clearly, moving to languages in which infinite conjunctions and disjunctions are freely allowed, the restrictions would vanish.
 
@@ -434,19 +424,19 @@ Say that a set of facts $G$ is *independent* iff $G$ is not empty and any of its
 
 Let $^{\textbf{n}}$, $^{\textbf{c}}$, $^{\textbf{d}}$ be Boolean operations, of negation, conjunction and disjunction, respectively. Where $G$ is any set of facts, we put:
 
-- $\mathbf{n}G =_{df} \{x^\textbf{n}:x\in G\cap F^{\#}\}$ (the *negative image* of $G$);
-- $\mathbf{c}G =_{df} \{H^{\textbf{c}}:H \subseteq G, H\in \pi(F)\}$ (the *conjunctive closure* of $G$);
-- $\mathbf{d}G =_{df} \{H^{\textbf{d}}:G\cap H \ne \varnothing , H\in P(F)^*\}$(the *disjunctive closure* of $G$);
-- $G$ is *consistent* iff for every fact $x$ in $F^{\#}$, not both $x\in G$ and $x^{\textbf{n}} \in G$;
-- $G$ is *maximal* iff $\neg(x\in G)$ implies $x$ in $F^{\#}$ and $x^{\textbf{n}} \in G$.
-- $G$ is *conjunctively complete* iff for every set of facts $H$ in $\pi(F), H^{\textbf{c}} \in G$ iff $H \subseteq G$.
+* $\mathbf{n}G =_{df} \{x^\textbf{n}:x\in G\cap F^{\#}\}$ (the *negative image* of $G$);
+* $\mathbf{c}G =_{df} \{H^{\textbf{c}}:H \subseteq G, H\in \pi(F)\}$ (the *conjunctive closure* of $G$);
+* $\mathbf{d}G =_{df} \{H^{\textbf{d}}:G\cap H \ne \varnothing , H\in P(F)^*\}$(the *disjunctive closure* of $G$);
+* $G$ is *consistent* iff for every fact $x$ in $F^{\#}$, not both $x\in G$ and $x^{\textbf{n}} \in G$;
+* $G$ is *maximal* iff $\neg(x\in G)$ implies $x$ in $F^{\#}$ and $x^{\textbf{n}} \in G$.
+* $G$ is *conjunctively complete* iff for every set of facts $H$ in $\pi(F), H^{\textbf{c}} \in G$ iff $H \subseteq G$.
 
 Each world-domain is maximal consistent. Maximal consistency entails conjunctive closure, so each world-domain is maximal consistent. A maximal set of facts contains all non-contingent facts (if any), and is never empty.
 
 Where $G$ and $H$ are any set of facts, we shall say that:
 
-- $H$ *generates* $G$ *via conjunction* iff $G = \mathbf{c}H$;
-- $H$ *generates* $G$ *via Booleanization* iff $G = \mathbf{dc}(H \cup \mathbf{n}H)$.
+* $H$ *generates* $G$ *via conjunction* iff $G = \mathbf{c}H$;
+* $H$ *generates* $G$ *via Booleanization* iff $G = \mathbf{dc}(H \cup \mathbf{n}H)$.
 
 Notice that $\mathbf{dc}(H \cup \mathbf{n}H)$ is the smallest set of facts containing $H$ closed under the Boolean operations.
 
@@ -496,23 +486,7 @@ $F$ is a bijection from $W$ onto the set of all maximal consistent sets of facts
 
 Some properties of our theories are depicted in the following table, where ‘+’ means ‘holds’, ‘−’ means ‘fails to hold’ and ‘?’ means ‘indeterminate’.
 
-|   | $\textrm{T}_1$ | $\textrm{T}_3$ | $\textrm{T}_4$ |
-| --- | --- | --- | --- |
-| B1 | − | − | + |
-| B2 | − | + | + |
-| B3 | − | − | + |
-| B4 | − | − | + |
-| W1 | − | − | ? |
-| W2 | − | − | ? |
-| W3 | − | − | ? |
-| W4 | − | − | ? |
-| W$1'$ | − | − | + |
-| W$2'$ | − | − | + |
-| W$3'$ | − | − | + |
-| W$4'$ | − | − | + |
-| *Plenitude* | − | − | + |
-| *No Twins* | ? | ? | ? |
-| *Modal Criterion* | + | + | + |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\textrm{T}_1$</td> <td>$\textrm{T}_3$</td> <td>$\textrm{T}_4$</td> </tr> <tr> <td>B1</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>B2</td> <td>&minus;</td> <td>+</td> <td>+</td> </tr> <tr> <td>B3</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>B4</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W1</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W2</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W3</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W4</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W$1'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$2'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$3'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$4'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td><em>Plenitude</em></td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td><em>No Twins</em></td> <td>?</td> <td>?</td> <td>?</td> </tr> <tr> <td><em>Modal Criterion</em></td> <td>+</td> <td>+</td> <td>+</td> </tr> </tbody> </table>
 
 In the presence of *No Twins*, $\textrm{T}_4$ entails all the Ws.
 
@@ -662,11 +636,7 @@ The identity-conditions of a whole often depends upon facts about its parts. Whe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=facts). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/facts/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=facts&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/facts/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=facts" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/facts/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=facts&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/facts/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -674,7 +644,7 @@ The identity-conditions of a whole often depends upon facts about its parts. Whe
 
 ## Related Entries
 
-events | Husserl, Edmund | intentionality | knowledge: analysis of | logical atomism: Russell’s | principle of sufficient reason | properties | propositions: singular | propositions: structured | Russell, Bertrand | states of affairs | truth | truth: correspondence theory of | truthmakers | Wittgenstein, Ludwig
+[events](../e/events.md) | [Husserl, Edmund](../h/husserl.md) | [intentionality](../i/intentionality.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [logical atomism: Russell’s](../l/logical-atomism.md) | [principle of sufficient reason](../s/sufficient-reason.md) | [properties](../p/properties.md) | [propositions: singular](../p/propositions-singular.md) | [propositions: structured](../p/propositions-structured.md) | [Russell, Bertrand](../r/russell.md) | [states of affairs](../s/states-of-affairs.md) | [truth](../t/truth.md) | [truth: correspondence theory of](../t/truth-correspondence.md) | [truthmakers](../t/truthmakers.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ### Acknowledgments
 

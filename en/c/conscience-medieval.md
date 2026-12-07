@@ -1,4 +1,5 @@
 # Medieval Theories of Conscience
+
 **First published Tue Jan 19, 2021**
 
 *Eardley, Peter*
@@ -226,20 +227,16 @@ What is motivating Ockham’s novel suggestion? Even Aquinas admitted that we ha
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/conscience-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=conscience-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/conscience-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conscience-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conscience-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conscience-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Langston, Douglas, “Medieval Theories of Conscience,” *Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/conscience-medieval/](https://plato.stanford.edu/archives/win2020/entries/conscience-medieval/)>. [This was the previous entry on Medieval Theories of Conscience in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience-medieval).]
-- [Medieval Theories of Practical Reason](https://iep.utm.edu/prac-med/), entry by Christopher Toner in the *Internet Encyclopedia of Philosophy*.
+* Langston, Douglas, “Medieval Theories of Conscience,” *Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/conscience-medieval/](../c/conscience-medieval.md)>. [This was the previous entry on Medieval Theories of Conscience in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience-medieval).]
+* [Medieval Theories of Practical Reason](https://iep.utm.edu/prac-med/), entry by Christopher Toner in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Aquinas, Thomas | Aquinas, Thomas: moral, political, and legal philosophy | Aristotle, General Topics: ethics | Augustine of Hippo | Bonaventure | conscience | Duns Scotus, John | Ockham [Occam], William | Philip the Chancellor | Plato | practical reason: medieval theories of | virtue: medieval theories of
+[Aquinas, Thomas](../a/aquinas.md) | [Aquinas, Thomas: moral, political, and legal philosophy](../a/aquinas-moral-political.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Augustine of Hippo](../a/augustine.md) | [Bonaventure](../b/bonaventure.md) | [conscience](../c/conscience.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Philip the Chancellor](../p/philip-chancellor.md) | [Plato](../p/plato.md) | [practical reason: medieval theories of](../p/practical-reason-med.md) | virtue: medieval theories of
 
 [^augustine-1972]: Augustine, *City of God*, translated by Henry Bettenson, Harmondsworth: Penguin, 1972.
 

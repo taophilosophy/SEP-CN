@@ -2,7 +2,7 @@
 
 > （《dispositions》词条补充材料，源：plato.stanford.edu/entries/dispositions/supplement.html）
 
-#### Supplement to Dispositions
+## Supplement to Dispositions
 
 ## Appendix: Quiddistically Different Worlds, Irremediable Ignorance, and Regress of Powers
 

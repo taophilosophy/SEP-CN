@@ -2,17 +2,17 @@
 
 > （《berkeley》词条补充材料，源：plato.stanford.edu/entries/berkeley/meaning.html）
 
-#### Supplement to George Berkeley
+## Supplement to George Berkeley
 
 ## A. Berkeley on meaning
 
-- A.1 Early work and the Lockean theory
-- A.2 Introduction to the *Principles*
-- A.3 *Alciphron*
-- A.3.1 Minor exceptions to the Lockean theory
-- A.3.2 Practical language and significance
-- A.3.3 ‘Force’ and ‘grace’
-- A.3.4 Practical vs. descriptive language
+* A.1 Early work and the Lockean theory
+* A.2 Introduction to the *Principles*
+* A.3 *Alciphron*
+* A.3.1 Minor exceptions to the Lockean theory
+* A.3.2 Practical language and significance
+* A.3.3 ‘Force’ and ‘grace’
+* A.3.4 Practical vs. descriptive language
 
 ### A.1 Early work and the Lockean theory
 
@@ -117,7 +117,6 @@ What, then, does Berkeley mean by suggesting, as he occasionally does, that prop
 At this point we should step back from Berkeley’s account of practical language and see what it is contrasted with in Berkeley’s thought. Language which consists of idea-denoting and/or spirit-denoting terms, because such terms *refer*, is *descriptive*, expresses purported facts. Such language is, of course, meaningful/significant. It seems, from what Berkeley says and fails to say, that descriptive sentences work pretty much as the Lockean theory would have it–they suggest, or can suggest, at any rate, trains of ideas, and their significance is tied to this.[^note-44] The situation is complicated by spirit-denoting terms, which refer and have meaning through some introspective mechanism.[^note-45]
 
 Practical language, however, may contain non-referential terms. Such language may nevertheless guide or influence action through providing rules for us to act by or through provoking certain emotions. The significance or meaning of such language is its role in guiding action. A natural question to ask is *how* non-descriptive language manages to do guide our actions in this way, given that it doesn’t do so by provoking a train of ideas which would constitute a literal understanding of the language, in Berkeley’s view. This question is not really answered in *Alciphron*. For some indication of how this might work for talk of forces, we might look to *De Motu*, discussed in the main article. As for ‘grace’, Berkeley does not directly address the question of how it acquires its ability to provoke emotions which inspire piety and right action. However, in the “Draft Introduction,” when discussing the emotive significance of the doctrine that “the good things which God hath prepared for them that love him are such as eye hath not seen nor ear heard nor hath it enter’d into the heart of man to conceive,” Berkeley posits a gradual process of conditioning by which the promise of “a good thing” comes to habitually stir up “diligence and zeal” in a person.[^note-46] A similar process might be posited in the case of ‘grace’.[^note-47]
-
 
 ## Notes（原文脚注，引自主文）
 

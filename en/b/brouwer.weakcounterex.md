@@ -2,7 +2,7 @@
 
 > （《brouwer》词条补充材料，源：plato.stanford.edu/entries/brouwer/weakcounterex.html）
 
-#### Supplement to Luitzen Egbertus Jan Brouwer
+## Supplement to Luitzen Egbertus Jan Brouwer
 
 ## Weak Counterexamples
 

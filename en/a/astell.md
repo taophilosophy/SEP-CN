@@ -1,14 +1,15 @@
 # Mary Astell
+
 **First published Fri Jul 1, 2005; substantive revision Tue Jun 6, 2023**
 
 *Sowaal, Alice*
 
 Mary Astell (1666–1731) was an English philosopher. She was born in Newcastle, and lived her adult life in London. Her patrons were Lady Ann Coventry, Lady Elizabeth Hastings, and Catherine Jones, and among those in her intellectual circle were Lady Mary Chudleigh, Judith Drake, Elizabeth Elstob, Lady Mary Wortley Montagu, and John Norris. In addition to a number of pamphlets, she wrote the following books:
 
-- *A Serious Proposal to the Ladies, Parts I and II. Wherein a Method is offer’d for the Improvement of their Minds* (1694, 1697)
-- *Letters Concerning the Love of God Between the Author of the Proposal to the Ladies and Mr. John Norris: Wherein his late Discourse, shewing That it ought to be intire and exclusive of all other Loves, is further cleared and justified* (1695)
-- *Some Reflections upon Marriage, Occasion’d by the Duke and Duchess of Mazarine’s Case; which is also considered* (1700)
-- *The Christian Religion, As Profess’d by a Daughter Of the Church of England* (1705)
+* *A Serious Proposal to the Ladies, Parts I and II. Wherein a Method is offer’d for the Improvement of their Minds* (1694, 1697)
+* *Letters Concerning the Love of God Between the Author of the Proposal to the Ladies and Mr. John Norris: Wherein his late Discourse, shewing That it ought to be intire and exclusive of all other Loves, is further cleared and justified* (1695)
+* *Some Reflections upon Marriage, Occasion’d by the Duke and Duchess of Mazarine’s Case; which is also considered* (1700)
+* *The Christian Religion, As Profess’d by a Daughter Of the Church of England* (1705)
 
 Today she is best known for her theories on the education of women and her critiques of Norris and John Locke.
 
@@ -248,19 +249,15 @@ In this way, Astell’s educational plans for the “Ladies” can help these wo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=astell). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/astell/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=astell&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/astell/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=astell" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/astell/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=astell&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/astell/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Selections from Astell’s works](http://www.luminarium.org/eightlit/astell), at Luminarium
+* [Selections from Astell’s works](http://www.luminarium.org/eightlit/astell), at Luminarium
 
 ## Related Entries
 
-Cambridge Platonists | Descartes, René | feminist philosophy, interventions: ethics | Locke, John | marriage and domestic partnership | Norris, John | occasionalism
+[Cambridge Platonists](../c/cambridge-platonists.md) | [Descartes, René](../d/descartes.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [Locke, John](../l/locke.md) | [marriage and domestic partnership](../m/marriage.md) | [Norris, John](../j/john-norris.md) | [occasionalism](../o/occasionalism.md)
 
 [^arnauld-1996]: Arnauld, A. and Nicole, P., *Logic or the Art of Thinking: Containing, besides rules, several new observations appropriate for forming judgment*, J. V. Buroker (tr. and ed.), Cambridge: Cambridge University Press, 1996.
 

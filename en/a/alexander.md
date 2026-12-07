@@ -1,4 +1,5 @@
 # Samuel Alexander
+
 **First published Mon Jun 2, 2014; substantive revision Tue Oct 6, 2026**
 
 *Thomas, Emily A. E.*
@@ -241,21 +242,17 @@ The extent of Alexander’s intellectual relationship with philosopher of histor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alexander/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alexander&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alexander/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alexander/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alexander&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alexander/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Samuel Alexander Papers, held at the John Rylands Library (Manchester, UK)](http://www.socialsciences.manchester.ac.uk/subjects/philosophy/our-research/research-projects/samuel-alexander/)
-- [“Alexander, Samuel (1859–1938)”, *Australian Dictionary of Biography*. (1979).](http://adb.anu.edu.au/biography/alexander-samuel-4994/text8299)
-- “[Samuel Alexander (1859–1938)](http://www.iep.utm.edu/alex-sam/),” entry by Emily Thomas, in *The Internet Encyclopedia of Philosophy*.
+* [The Samuel Alexander Papers, held at the John Rylands Library (Manchester, UK)](http://www.socialsciences.manchester.ac.uk/subjects/philosophy/our-research/research-projects/samuel-alexander/)
+* [“Alexander, Samuel (1859–1938)”, *Australian Dictionary of Biography*. (1979).](http://adb.anu.edu.au/biography/alexander-samuel-4994/text8299)
+* “[Samuel Alexander (1859–1938)](http://www.iep.utm.edu/alex-sam/),” entry by Emily Thomas, in *The Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Anderson, John | Bradley, Francis Herbert | Collingwood, Robin George | emergent properties | ontology of art, history of | pantheism | Spinoza, Baruch
+[Anderson, John](../a/anderson-john.md) | [Bradley, Francis Herbert](../b/bradley.md) | [Collingwood, Robin George](../c/collingwood.md) | [emergent properties](../p/properties-emergent.md) | [ontology of art, history of](../a/art-ontology-history.md) | [pantheism](../p/pantheism.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 ## Notes（原文脚注）
 
@@ -321,7 +318,7 @@ Anderson, John | Bradley, Francis Herbert | Collingwood, Robin George | emergent
 
 [^clayton-2004]: Clayton, Philip, 2004, *Mind and Emergence*, New York: Oxford University Press.
 
-[^cole-2018]: Cole, Creagh McLean, 2018, “John Anderson”, in *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/anderson-john/](https://plato.stanford.edu/archives/spr2018/entries/anderson-john/)>.
+[^cole-2018]: Cole, Creagh McLean, 2018, “John Anderson”, in *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/anderson-john/](../a/anderson-john.md)>.
 
 [^connelly-2021]: Connelly, James M., 2021, “Becoming Real: The Metaphysics of Samuel Alexander and R.G. Collingwood”, in A. R. J. Fisher (ed.), *Marking the Centenary of Samuel Alexander’s Space, Time and Deity*, Cham: Palgrave Macmillan, pp. 193–210.
 
@@ -365,7 +362,7 @@ Anderson, John | Bradley, Francis Herbert | Collingwood, Robin George | emergent
 
 [^murphy-1928]: –––, 1928, “Alexander’s Metaphysic of Space-Time III: Space-Time and Knowledge”, *The Monist*, 38: 18–37.
 
-[^o’connor-2012]: O’Connor, Timothy and Hong Yu Wong, 2012, “Emergent Properties”, *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/properties-emergent/](https://plato.stanford.edu/archives/spr2012/entries/properties-emergent/)>.
+[^o’connor-2012]: O’Connor, Timothy and Hong Yu Wong, 2012, “Emergent Properties”, *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/properties-emergent/](../p/properties-emergent.md)>.
 
 [^o’neill-2006]: O’Neill, Michael, 2006, “On the Role of Time in Collingwood’s Thought”, in Alexander Lyon Macfie (ed.) *The Philosophy of History*, Basingstoke: Palgrave Macmillan.
 

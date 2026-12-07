@@ -1,4 +1,5 @@
 # Collective Intentionality
+
 **First published Thu Jun 13, 2013; substantive revision Wed Dec 9, 2020**
 
 *Schweikard, David P., Schmid, Hans Bernhard*
@@ -134,12 +135,12 @@ Searle’s account of the structure of collective intentionality has been critic
 
 The description of this strand of the debate sidesteps the fact that it is not entirely clear whether the point of Tuomela’s and Miller’s analysis of we-intention is to provide a reductive account of collective intentionality. In fact, Tuomela has repeatedly rejected this interpretation of the analysis (see, for instance Tuomela 1995, chap. 9; Tuomela 2005: 342)[^tuomela-1995][^tuomela-2005]. He clarified that his analysis of we-intention, which remained essentially unchanged throughout subsequent work of his, “is rather meant to elucidate the irreducible notion of we-intention in a functionally informative way” (Tuomela 2005: 358)[^tuomela-2005] and grounded in an “ontically individualistic or, better, interrelational” framework (2005: 342). This suggests reading the analysis not as reductive but as explicative in the sense that it explicates the complex structure of attitudes that constitutes an individual agent’s we-intending. This again provides the core element of Tuomela’s conception of the intentionality that guides joint action, i.e., the analysis of what he calls ‘joint intention:’
 
-> (*JI*) Agents *A*₁, …, *A*_{*i*}, …, *A*_{*m*} have the *joint intention to perform a joint action* *X* if and only if
+> (*JI*) Agents *A*₁, …, *A*<sub>*i*</sub>, …, *A*<sub>*m*</sub> have the *joint intention to perform a joint action* *X* if and only if
 >
 > 1. these agents have the we-intention (or are disposed to form the we-intention) to perform *X*; and
 > 2. there is a mutual belief among them to the effect that (a).
 >
-> In the case of joint intention the conatively used ‘We will do *X*’ is true of each participant *A*_{*i*}. (Tuomela 2005: 342)[^tuomela-2005]
+> In the case of joint intention the conatively used ‘We will do *X*’ is true of each participant *A*<sub>*i*</sub>. (Tuomela 2005: 342)[^tuomela-2005]
 
 This scheme not only makes explicit that on Tuomela’s account each participant in a joint action is viewed as having a we-intention in the sense specified above, it also highlights important similarities between this conception and Bratman’s conception of ‘shared intentions.’ However, as signaled by the respective choice of terminology, Tuomela thinks of the intentional structure of collective action as consisting in individual attitudes *joined together*, whereas Bratman conceives of it as being *shared* among the participants. According to both accounts it is a core element of collective intentionality that each of the individual agents involved refers to the others’ intentions and beliefs regarding the joint activity. However, even if it is granted that the crucial difference between these accounts regards the mode of the constitutive attitudes, it needs to be seen whether the charge of circularity discussed above also affects Tuomela’s account of we-intentions (cf. Miller 2001 and Schmid 2005)[^miller-2001][^miller-2005][^schmid-2005].
 
@@ -253,19 +254,15 @@ Collective or shared intentionality has been assigned a prominent role in recent
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collective-intentionality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/collective-intentionality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=collective-intentionality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/collective-intentionality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collective-intentionality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/collective-intentionality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=collective-intentionality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/collective-intentionality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Collective Intentionality](http://www.iep.utm.edu/coll-int/), entry by Deborah Tollefsen, in the *Internet Encyclopedia of Philosophy*.
+* [Collective Intentionality](http://www.iep.utm.edu/coll-int/), entry by Deborah Tollefsen, in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-agency: shared | intentionality | responsibility: collective
+[agency: shared](../s/shared-agency.md) | [intentionality](../i/intentionality.md) | [responsibility: collective](../c/collective-responsibility.md)
 
 ### Acknowledgments
 

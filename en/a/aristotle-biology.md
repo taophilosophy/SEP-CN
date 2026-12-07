@@ -1,4 +1,5 @@
 # Aristotle’s Biology
+
 **First published Wed Feb 15, 2006; substantive revision Sun Apr 19, 2026**
 
 *Lennox, James, Leunissen, Mariska*
@@ -78,7 +79,7 @@ The *History of Animals* characterizes itself as establishing the attributes and
 A number of texts in Aristotle’s causal investigations reinforce the message of *HA* I 6, stressing that the preliminary work of inquiries that establish and organize the facts at various levels of generality has been accomplished; and they regularly refer to something like what is reported in our *HA* as the place to look for the results of this preliminary work. Two explicit statements to that effect follow, one from the beginning of his study of the causes of the differences in animal locomotion, one from the beginning of his study of the causes of the differences among the parts of animals:
 
 > Clearly there needs to be a study of all of these questions about animal locomotion and any others of the same kind; for *that* (*hoti*) these things are thus is clear from our inquiries into nature (*tês historias tês phusikês*); *the reason why* (*dioti*) must now be investigated. (*IA* 1, 704b7–10)
-
+>
 > From which parts and from how many parts each of the animals is constituted has been exhibited more clearly in the inquiries about them (*en tais historiais tais peri autôn*); it is the *causes* owing to which each animal has this character that must now be examined, by taking separately and on their own (*chorisantas kath’hauta*) the ones mentioned in the inquiries. (*PA* II 1, 646a8–12)
 
 Each of these passages explicitly describes the study of animals with which Aristotle is engaged in the language of Aristotle’s theory of research in *APo*. II 1. Indeed, the passage from *HA* I 6 does so by insisting that the *natural* *method* to use is to first get clear on the differences and attributes to be demonstrated (‘establish the fact *that*…’) before going on to find the causes (‘the reason why, i.e. the cause’) to be appealed to in these demonstrations. Animal inquiries (*historiai*) are a kind of *hoti* inquiry—that is, the *History of Animals* presents the facts to be explained, and organized in a way so as to be prepared for causal demonstration.[^note-7]
@@ -241,11 +242,7 @@ This entry on Aristotle’s biology and its philosophy closes with a puzzle abou
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-biology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-biology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-biology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-biology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-biology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-biology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-biology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-biology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -253,7 +250,7 @@ This entry on Aristotle’s biology and its philosophy closes with a puzzle abou
 
 ## Related Entries
 
-Aristotle | Aristotle, General Topics: logic | Aristotle, General Topics: metaphysics | Aristotle, Special Topics: causality | soul, ancient theories of
+[Aristotle](../a/aristotle.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, Special Topics: causality](../a/aristotle-causality.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 ## Notes（原文脚注）
 

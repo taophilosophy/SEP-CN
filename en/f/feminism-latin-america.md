@@ -1,4 +1,5 @@
 # Latin American Feminism
+
 **First published Wed Dec 12, 2018; substantive revision Fri Apr 21, 2023**
 
 *Rivera Berruz, Stephanie*
@@ -217,23 +218,19 @@ The history of Latin American and Caribbean feminist ideas is extensive. However
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-latin-america). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-latin-america/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-latin-america&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-latin-america/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-latin-america" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-latin-america/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-latin-america&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-latin-america/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Gargallo, Francesca, 2015, “[Las filósofas mexicanas: que las hay, las hay](https://francescagargallo.wordpress.com/2015/07/03/las-filosofas-mexicanas-que-las-hay-las-hay/)”, blog post, July 3, 2015.
-- Gargallo, Francesca, 2007, [Feminismo latinoamericano](https://francescagargallo.wordpress.com/ensayos/feminismo/no-occidental/feminismo-latinoamericano/), originally published in *Revista Venezolana de Estudios de la Mujer*, 12(28) (2007): 17–34.
-- Maffía, Diana and Sara Rietti, 2000, “[Género, ciencia y ciudadanía](http://dianamaffia.com.ar/archivos/G%C3%A9nero-ciencia-y-ciudadan%C3%ADa.pdf),” unpublished manuscript.
-- [GLEFAS: Grupo Latinoamericano de Estudios, Formación y Acción Feminista](https://www.astraeafoundation.org/stories/glefas-grupo-latinoamericano-de-estudios-formacion-y-accion-feminista/).
-- [Mujeres en Red](http://www.mujeresenred.net/) (feminist newsletter in Spanish).
+* Gargallo, Francesca, 2015, “[Las filósofas mexicanas: que las hay, las hay](https://francescagargallo.wordpress.com/2015/07/03/las-filosofas-mexicanas-que-las-hay-las-hay/)”, blog post, July 3, 2015.
+* Gargallo, Francesca, 2007, [Feminismo latinoamericano](https://francescagargallo.wordpress.com/ensayos/feminismo/no-occidental/feminismo-latinoamericano/), originally published in *Revista Venezolana de Estudios de la Mujer*, 12(28) (2007): 17–34.
+* Maffía, Diana and Sara Rietti, 2000, “[Género, ciencia y ciudadanía](http://dianamaffia.com.ar/archivos/G%C3%A9nero-ciencia-y-ciudadan%C3%ADa.pdf),” unpublished manuscript.
+* [GLEFAS: Grupo Latinoamericano de Estudios, Formación y Acción Feminista](https://www.astraeafoundation.org/stories/glefas-grupo-latinoamericano-de-estudios-formacion-y-accion-feminista/).
+* [Mujeres en Red](http://www.mujeresenred.net/) (feminist newsletter in Spanish).
 
 ## Related Entries
 
-autonomy: personal | colonialism | feminist philosophy, interventions: liberal feminism | feminist philosophy, topics: perspectives on class and work | feministphilosophy, topics: perspectives on race andracism | feminist philosophy, topics: perspectives on sex and gender | Latin American Philosophy | race
+[autonomy: personal](../p/personal-autonomy.md) | [colonialism](../c/colonialism.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | feministphilosophy, topics: perspectives on race andracism | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [race](../r/race.md)
 
 ### Acknowledgments
 

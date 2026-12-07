@@ -2,24 +2,24 @@
 
 > （《dynamic-epistemic》词条补充材料，源：plato.stanford.edu/entries/dynamic-epistemic/appendix-B-solutions.html）
 
-#### Supplement to Dynamic Epistemic Logic
+## Supplement to Dynamic Epistemic Logic
 
 ## Appendix B: Solutions to Cheryl’s Birthday, Muddy Children, and Sum and Least Common Multiple
 
-- 1. Cheryl’s Birthday
-- 1.1 Problem Statement
-- 1.2 Solution
-- 1.3 Formalizing the Solution
-- 1.3.1 Syntactic Formalization
-- 1.3.2 Semantic Formalization
-- 2. The Muddy Children
-- 2.1 Problem Statement
-- 2.2 Solution
-- 2.3 Formalizing the Solution
-- 3. The Sum and Least Common Multiple Puzzle
-- 3.1 Problem Statement
-- 3.2 Solution
-- 3.3 Formalizing the Solution
+* 1\. Cheryl’s Birthday
+* 1.1 Problem Statement
+* 1.2 Solution
+* 1.3 Formalizing the Solution
+* 1.3.1 Syntactic Formalization
+* 1.3.2 Semantic Formalization
+* 2\. The Muddy Children
+* 2.1 Problem Statement
+* 2.2 Solution
+* 2.3 Formalizing the Solution
+* 3\. The Sum and Least Common Multiple Puzzle
+* 3.1 Problem Statement
+* 3.2 Solution
+* 3.3 Formalizing the Solution
 
 ### 1. Cheryl’s Birthday
 
@@ -27,16 +27,16 @@
 
 **Cheryl’s Birthday (version of Chang (2015, 15 April)).** Albert and Bernard just met Cheryl. “When’s your birthday?” Albert asked Cheryl. Cheryl thought a second and said, “I’m not going to tell you, but I’ll give you some clues”. She wrote down a list of 10 dates:
 
-- May 15, May 16, May 19
-- June 17, June 18
-- July 14, July 16
-- August 14, August 15, August 17
+* May 15, May 16, May 19
+* June 17, June 18
+* July 14, July 16
+* August 14, August 15, August 17
 
 “My birthday is one of these”, she said. Then Cheryl whispered in Albert’s ear the month—and only the month—of her birthday. To Bernard, she whispered the day, and only the day. “Can you figure it out now?” she asked Albert.
 
-- Albert: I don’t know when your birthday is, but I know Bernard doesn’t know either.
-- Bernard: I didn’t know originally, but now I do.
-- Albert: Well, now I know too!
+* Albert: I don’t know when your birthday is, but I know Bernard doesn’t know either.
+* Bernard: I didn’t know originally, but now I do.
+* Albert: Well, now I know too!
 
 When is Cheryl’s birthday?
 
@@ -58,7 +58,7 @@ It is not too difficult to verify that the arrow structure in Figure B1 correctl
 
 Now let us consider the effect of Albert’s first announcement, which we label as $A_1$:
 
-- $(A_1)$Albert: I don’t know when [Cheryl’s] birthday is, but I know Bernard doesn’t know either.
+* $(A_1)$Albert: I don’t know when [Cheryl’s] birthday is, but I know Bernard doesn’t know either.
 
 The effect of this statement is a public announcement: we eliminate all dates at which this statement is false, thereby retaining only those dates at which it is true. That is, we eliminate all those possibilities at which
 
@@ -71,11 +71,11 @@ Now we return to the second part of Albert’s first public announcement: “I k
 
 Looking to Figure B1, at which dates can we take a red *a*-arrow (including the possibility of a non-drawn reflexive *a*-arrow, which loops us right back to the same date) to a location at which there is no blue *b*-arrow pointing to a different date? These are:
 
-- May 15: from this date, we can take an *a*-arrow to May 19, which has no *b*-arrows to a different date;
-- May 16: same as for May 15;
-- May 19: from this date, we can take a reflexive *a*-arrow (not drawn) right back to May 19, which has no *b*-arrows to a different date;
-- June 17: from this date, we can take an *a*-arrow to June 18, which has no *b*-arrows to a different date; and
-- June 18: from this date, we can take a reflexive *a*-arrow (not drawn) right back to June 18, which has no *b*-arrows to a different date.
+* May 15: from this date, we can take an *a*-arrow to May 19, which has no *b*-arrows to a different date;
+* May 16: same as for May 15;
+* May 19: from this date, we can take a reflexive *a*-arrow (not drawn) right back to May 19, which has no *b*-arrows to a different date;
+* June 17: from this date, we can take an *a*-arrow to June 18, which has no *b*-arrows to a different date; and
+* June 18: from this date, we can take a reflexive *a*-arrow (not drawn) right back to June 18, which has no *b*-arrows to a different date.
 
 These are the dates we should eliminate. All other dates should remain: at these other dates, every *a*-arrow (including the reflexive ones) leads us to a location at which there is indeed a *b*-arrow going to a different date. So after elimination, we obtain the result of Albert’s first public announcement $A_1$: the model $M_{cb}[A_1]$ pictured in Figure B2.
 
@@ -87,7 +87,7 @@ $M_{cb}[A_1]$
 
 Now let us consider the effect of Bernard’s first announcement, which we label as $B_1$:
 
-- $(B_1)$Bernard: I didn’t know [Cheryl’s birthday] originally, but now I do.
+* $(B_1)$Bernard: I didn’t know [Cheryl’s birthday] originally, but now I do.
 
 The first part of this statement (“I didn’t know [Cheryl’s birthday] originally”) is to be interpreted in the model $M_{cb}[A_1]$ of Figure B2; however, this part uses the past tense (“did not know”), which suggests the interpretation must involve looking back at what was true in the original model $M_{cb}$ from Figure B1. The most straightforward way to do this is as follows: at date *D* in $M_{cb}[A_1]$, to determine if it is true that “Bernard did not know [Cheryl’s birthday] originally”, we look back to the same date in the model $M_{cb}$ of Figure B1 and see if Bernard does know the birthday. If he does not, then we say that the statement holds in date *D* of model $M_{cb}[A_1]$; otherwise, we say the statement does not hold at date *D* of $M_{cb}[A_1]$. In this way, we determine whether to eliminate date *D* from $M_{cb}[A_1]$ in terms of what is true of that same date in the original model $M_{cb}$, which provides our straightforward interpretation of the past tense. Proceeding with this interpretation, we find that this first part of Bernard’s announcement holds at every date in $M_{cb}[A_1]$: for each of these dates, if we look back to that same date in Figure B1, we see that Bernard does not know the birthday there (because there is a blue *b*-arrow pointing to a different date in Figure B1). Therefore the first part of this announcement does not cause us to eliminate any worlds.
 
@@ -101,7 +101,7 @@ $M_{cb}[A_1][B_1]$
 
 Now let us look at the effect of Albert’s second announcement, which we label as $A_2$:
 
-- ($A_2$) Albert: Well, now I know [Cheryl’s birthday] too!
+* ($A_2$) Albert: Well, now I know [Cheryl’s birthday] too!
 
 This public announcement has us eliminate from $M_{cb}[A_1][B_1]$ of Figure B3 all dates at which the statement is false: these are the dates in $M_{cb}[A_1][B_1]$ at which Albert does *not* know the birthday, which are the dates in $M_{cb}[A_1][B_1]$ at which there is a red *a*-arrow pointing to a different date. Examining Figure B3, it is clear that there are only two such dates: August 15 and August 17. Therefore, the result of Albert’s second announcement $A_2$ is to eliminate these worlds. This gives us the model $M_{cb}[A_1][B_1][A_2]$ pictured in Figure B4.
 
@@ -170,8 +170,8 @@ $$\begin{align} Z_0 &\,{\coloneqq}\, \{(w_1,w_2)\}, \\ Z_{i+1} &\,{\coloneqq}\, 
 
 Since $w_1Zw_2$, it follows that *Z* is nonempty. By induction on *i*, one can prove that $u_1Z_iu_2$ implies $f_1(u_1)=f_2(u_2)$. The base case, where $i=0$, follows because because $(M_1,w_1)$ and $(M_2,w_2)$ both satisfy the same letter $d_*\in\sP$ (and no others). For the induction step, where $i\gt 0$, the result follows by the definition of $Z_i$. Therefore, $u_1Zu_2$ implies $f_1(u_1)=f_2(u_2)$. Making use of this fact, and referring now to the definition of bisimulation (Appendix G), it follows by the definitions of $f_1$ and $f_2$ that *Z* satisfies Propositional Identity. It shall now be our task to prove that *Z* also satisfies Back. For this, we first note that $u_1Z_iu_2$ implies $u_1\in\cc^{M_1}(w_1)$ and $u_2\in\cc^{M_2}(w_2)$; this is proved by a straightforward induction on *i*. To prove Back, we must show that if $u_1Zu_2$ and $u_2R_x^{M_2}u_2'$ for some $x\in\sA$, then there exists $u_1'\in W^{M_1}$ such that $u_1R_x^{M_1}u_1'$ and $u_1'Zu_2'$. Since $\sA=\{a,b\}$, we may break up this proof into two items, one for $x=a$ and one for $x=b$.
 
-- If $u_1Zu_2$ and $u_2R^{M_2}_au_2'$, then there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_au_1'$ and $u_1'Zu_2'$. Here we will actually prove the following for each $i\geq 0$: if $u_1Z_iu_2$ and $u_2R^{M_2}_au_2'$, then there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_au_1'$ and $u_1'Z_{i+1}u_2'$. Since we have $u_1Zu_2$ if and only if there exists *k* such that $u_1Z_ku_2$, it follows that what we will actually prove implies the desired result. So let us proceed with our proof. Assume $u_1Z_iu_2$ and $u_2R^{M_2}_au_2'$. It follows that $f_1(u_1)=f_2(u_2)$, $u_1\in\cc^{M_1}(w_1)$, and $u_2\in\cc^{M_2}(w_2)$. Since our collection $\mathsf{month}$ (of “months”) consists of pairwise disjoint sets of dates and every date in $\sP$ occurs in exactly one set in the collection, it follows from $M_2,w_2\models \mathsf{A}_1\land \mathsf{A}_2\land \mathsf{A}_3$ and $u_2\in\cc^{M_2}(w_2)$ that we have $M_2,u_2\models\bigvee m$ for some $m\in\mathsf{month}$. Thus $f_2(u_2)\in m$. In words: date $f_2(u_2)$ falls in month *m*. Further, since $M_2,w_2\models \mathsf{A}_3$ and $u_2\in\cc^{M_2}(w_2)$, it follows that $M_2,u_2\models[a](\bigvee m)$. Therefore, since $u_2R^{M_2}_au_2'$, we have $M_2,u_2'\models\bigvee m$. Hence $f_2(u_2')\in m$, so that date $f_2(u_2')$ falls in month *m* as well. Since $f_1(u_1)=f_2(u_2)$, the date $f_1(u_1)$ also falls in month *m*, and so $M_1,u_1\models\bigvee m$. Applying the fact that $M_1,w_1\models \mathsf{A}_3$ and $u_1\in\cc^{M_1}(w_1)$, it follows by $M_1,u_1\models\bigvee m$ and the definition of $\mathsf{A}_3$ that $M_1,u_1\models\bigwedge_{d\in m}\may{a}d$. Since $f_2(u_2')\in m$, we obtain $M_1,u_1\models\may{a}f_2(u_2')$. As a consequence of this, there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_au_1'$ and $M_1,u_1'\models f_2(u_2')$. Hence $f_1(u_1')=f_2(u_2')$. But then we have shown that $f_1(u_1')=f_2(u_2')$, $u_1Z_iu_2$, $u_1R^{M_1}_au_1'$, and $u_2R^{M_2}_au_2'$. Applying the definition of $Z_{i+1}$, it follows that $u_1'Z_{i+1}u_2'$.
-- If $u_1Zu_2$ and $u_2R^{M_2}_bu_2'$, then there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_bu_1'$ and $u_1'Zu_2'$. The argument is almost the same as for the previous item, except that we use *b* instead of *a*, use $\mathsf{A}_4$ instead of $\mathsf{A}_3$, use $\textsf{day}$ instead of $\textsf{month}$, and refer to days instead of months.
+* If $u_1Zu_2$ and $u_2R^{M_2}_au_2'$, then there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_au_1'$ and $u_1'Zu_2'$. Here we will actually prove the following for each $i\geq 0$: if $u_1Z_iu_2$ and $u_2R^{M_2}_au_2'$, then there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_au_1'$ and $u_1'Z_{i+1}u_2'$. Since we have $u_1Zu_2$ if and only if there exists *k* such that $u_1Z_ku_2$, it follows that what we will actually prove implies the desired result. So let us proceed with our proof. Assume $u_1Z_iu_2$ and $u_2R^{M_2}_au_2'$. It follows that $f_1(u_1)=f_2(u_2)$, $u_1\in\cc^{M_1}(w_1)$, and $u_2\in\cc^{M_2}(w_2)$. Since our collection $\mathsf{month}$ (of “months”) consists of pairwise disjoint sets of dates and every date in $\sP$ occurs in exactly one set in the collection, it follows from $M_2,w_2\models \mathsf{A}_1\land \mathsf{A}_2\land \mathsf{A}_3$ and $u_2\in\cc^{M_2}(w_2)$ that we have $M_2,u_2\models\bigvee m$ for some $m\in\mathsf{month}$. Thus $f_2(u_2)\in m$. In words: date $f_2(u_2)$ falls in month *m*. Further, since $M_2,w_2\models \mathsf{A}_3$ and $u_2\in\cc^{M_2}(w_2)$, it follows that $M_2,u_2\models[a](\bigvee m)$. Therefore, since $u_2R^{M_2}_au_2'$, we have $M_2,u_2'\models\bigvee m$. Hence $f_2(u_2')\in m$, so that date $f_2(u_2')$ falls in month *m* as well. Since $f_1(u_1)=f_2(u_2)$, the date $f_1(u_1)$ also falls in month *m*, and so $M_1,u_1\models\bigvee m$. Applying the fact that $M_1,w_1\models \mathsf{A}_3$ and $u_1\in\cc^{M_1}(w_1)$, it follows by $M_1,u_1\models\bigvee m$ and the definition of $\mathsf{A}_3$ that $M_1,u_1\models\bigwedge_{d\in m}\may{a}d$. Since $f_2(u_2')\in m$, we obtain $M_1,u_1\models\may{a}f_2(u_2')$. As a consequence of this, there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_au_1'$ and $M_1,u_1'\models f_2(u_2')$. Hence $f_1(u_1')=f_2(u_2')$. But then we have shown that $f_1(u_1')=f_2(u_2')$, $u_1Z_iu_2$, $u_1R^{M_1}_au_1'$, and $u_2R^{M_2}_au_2'$. Applying the definition of $Z_{i+1}$, it follows that $u_1'Z_{i+1}u_2'$.
+* If $u_1Zu_2$ and $u_2R^{M_2}_bu_2'$, then there exists $u_1'\in W^{M_1}$ such that $u_1R^{M_1}_bu_1'$ and $u_1'Zu_2'$. The argument is almost the same as for the previous item, except that we use *b* instead of *a*, use $\mathsf{A}_4$ instead of $\mathsf{A}_3$, use $\textsf{day}$ instead of $\textsf{month}$, and refer to days instead of months.
 
 So *Z* satisfies Back. By a similar argument (that interchanges $1$'s and $2$'s in the appropriate places), it follows that *Z* satisfies Forth as well. So *Z* is a bisimulation between $M_1$ and $M_2$. To complete the proof, we observe that since $w_1Z_0w_2$, we obtain $w_1Zw_2$. Conclusion: $(M_1,w_1)\bisim(M_2,w_2)$. ■
 
@@ -183,9 +183,9 @@ We will also make use of the following result about preservation of bisimulation
 
 Referring to the model $M_{cb}$ from our picture-based solution (Figure B1), it is not difficult to verify that we have each of the following:
 
-- $M_{cb}$ has $\sA$ as its agent set and $\sP$ as its set of propositional letters; that is, $M_{cb}\in\sC$.
-- We have $M_{cb},w\models\mathsf{Setup}$ for each world $w\in W^{M_{cb}}$.
-- Each world *w* in $M_{mc}$ satisfies exactly one date $d_w\in\sP$, meaning we have $M_{mc},w\models d_w$ and $M_{mc},w\not\models d'$ for each $d'\in\sP-\{d_w\}$.
+* $M_{cb}$ has $\sA$ as its agent set and $\sP$ as its set of propositional letters; that is, $M_{cb}\in\sC$.
+* We have $M_{cb},w\models\mathsf{Setup}$ for each world $w\in W^{M_{cb}}$.
+* Each world *w* in $M_{mc}$ satisfies exactly one date $d_w\in\sP$, meaning we have $M_{mc},w\models d_w$ and $M_{mc},w\not\models d'$ for each $d'\in\sP-\{d_w\}$.
 
 Choose an arbitrary $M\in\sC$ satisfying the property that $M,v\models\mathsf{Setup}$ for each world $v\in W^M$. Since $M\in\sC$ (and so *M* is based on the propositional letter set $\sP$), each world *w* in $M_{cb}$ gives rise to a set $$ g(w) \coloneqq \{ v\in W^M \mid M,v\models d_w \} $$ of worlds in *M* that also satisfy the same date $d_w$. This defines a function $g:W^{M_{cb}}\to\wp(W^M)$ mapping worlds in $M_{cb}$ to sets of worlds in *M*. Since every world in *M* satisfies $\mathsf{Setup}$, it is not difficult to see that $g(w)\neq\emptyset$ for each *w* in $M_{mc}$. Further, since worlds in *M* all satisfy $\mathsf{Setup}$ and since each date in $\sP$ is true at a unique world in $M_{mc}$, it follows that every world $v\in W^M$ gives rise to a unique world $g^{-1}(v)\in W^{M_{mc}}$ such that $g(g^{-1}(v))=v$. Given *w* in $M_{cb}$, since *w* and the worlds in $g(w)$ all satisfy $d_w\land\text{Setup}$, it follows by the Setup Theorem that $(M_{cb},w)\bisim(M,v)$ for each $v\in g(w)$. Therefore, for each sequence $F_1,\dots,F_n$ of (ML)-formulas such that the structures $M_{cb}[F_1]\cdots[F_n]$ and $M[F_1]\cdots[F_n]$ contain nonempty sets of worlds (and therefore these structures are Kripke models), it follows by the Bisimulation Preservation Theorem that
 
@@ -199,9 +199,9 @@ For a Kripke model $M\in\sC$ and a date $d\in\sP$, we shall say that a sequence 
 
 We shall say that a picture-based solution to the Cheryl’s birthday problem is *legitimate* if and only if it satisfies each of the following items:
 
-- The solution starts with a Kripke model *M* based on agent set $\sA$ and propositional letter set $\sP$; that is, we have $M\in\sC$.
-- Each world of the starting model *M* satisfies the initial assumptions of the problem; that is, we have $M,w\models\mathsf{Setup}$ for each world $w\in W^M$.
-- The solution produces date $d\in\sP$ as its answer if and only if the sequence $$\begin{equation*}\taglabel{CBS} \lnot\text{KB}_a\land[a]\lnot\text{KB}_b,\; \text{KB}_b,\; \text{KB}_a \end{equation*}$$ of (ML)-formulas yields date *d* in *M*.
+* The solution starts with a Kripke model *M* based on agent set $\sA$ and propositional letter set $\sP$; that is, we have $M\in\sC$.
+* Each world of the starting model *M* satisfies the initial assumptions of the problem; that is, we have $M,w\models\mathsf{Setup}$ for each world $w\in W^M$.
+* The solution produces date $d\in\sP$ as its answer if and only if the sequence $$\begin{equation*}\taglabel{CBS} \lnot\text{KB}_a\land[a]\lnot\text{KB}_b,\; \text{KB}_b,\; \text{KB}_a \end{equation*}$$ of (ML)-formulas yields date *d* in *M*.
 
 This completes the definition of “legitimate” picture-based solutions. Note that this definition omits the condition that the starting model be finite. One might wish to add this condition so as to guarantee that the picture-based solution can actually be drawn using the notation for Kripke models from [Appendix A](dynamic-epistemic.appendix-A-kripke.md). For those so inclined, this further condition may be added without affecting the remainder of our argument. However, in the interest of having “legitimate” picture-based solutions be the largest class possible, we do not add this requirement here.
 
@@ -233,7 +233,7 @@ In the model $M_{mc}$ of Figure B5, we see that each child knows the status of t
 
 Now let us consider the effect of Father’s first announcement, which we label by *F*:
 
-- (*F*) “At least one of you has mud on your forehead.”
+* (*F*) “At least one of you has mud on your forehead.”
 
 The effect of this public announcement is to eliminate all those worlds at which *F* is false; these are the worlds at which no child is dirty. There is only one such world: $ccc$. Therefore, the public announcement of *F* modifies the initial situation $M_{mc}$ by producing the mode $M_{mc}[F]$ pictured in Figure B6.
 
@@ -245,13 +245,13 @@ $M_{mc}[F]$
 
 Father then says, “If you know whether your forehead is dirty, then step forward now”. This is the first time he says this and no child steps forward. We take Father’s statement followed by no child stepping forward to be equivalent to the following public announcement, which we denote by *N*:
 
-- (*N*) “No child knows whether his own forehead is dirty.”
+* (*N*) “No child knows whether his own forehead is dirty.”
 
 The effect of an announcement of *N* is to eliminate those worlds at which *N* is false; these are the worlds at which some child knows whether his own forehead is dirty. For an agent to know whether his own forehead is dirty at a given world, he must know at that world that his forehead is dirty or he must know at that world that his forehead is clean. And we have that “agent *a* knows *F* at *w*” if and only if *F* is true at each world $w'$ such that there is an *a*-arrow pointing from *w* to $w'$ (of course taking into account non-drawn reflexive arrows). So, taken together, agent *a* knows whether his forehead is dirty just in case every outgoing *a*-arrow points only to worlds having the same clean/dirty status for agent *a*. Therefore, the effect of the public announcement of *N* is to eliminate worlds satisfying this property for one of the children. Referring to Figure B6, we see that the worlds to eliminate are:
 
-- $cdc$, since this world has no 2-arrow pointing to a world with a different clean/dirty status for the second child;
-- $ccd$, since this world has no 3-arrow pointing to a world with a different clean/dirty status for the third child; and
-- $dcc$, since this world has no 1-arrow pointing to a world with a different clean/dirty status for the first child.
+* $cdc$, since this world has no 2-arrow pointing to a world with a different clean/dirty status for the second child;
+* $ccd$, since this world has no 3-arrow pointing to a world with a different clean/dirty status for the third child; and
+* $dcc$, since this world has no 1-arrow pointing to a world with a different clean/dirty status for the first child.
 
 The result of the announcement of *N* is the model $M_{mc}[F][N]$ pictured in Figure B7.
 
@@ -263,7 +263,7 @@ $M_{mc}[F][N]$
 
 Father now makes his announcement for the second time (“If you know whether your forehead is dirty, then step forward now”). But this time some children step forward, thereby conveying that these children know whether their foreheads are dirty. We therefore interpret Father’s statement followed by the actions of the children as a single announcement of the negation $\lnot N$ of our statement *N* from before. That is, we take the net result to be equivalent to the following public announcement:
 
-- ($\lnot N$) “Some child knows whether his forehead is dirty.”
+* ($\lnot N$) “Some child knows whether his forehead is dirty.”
 
 The effect of this announcement is to delete all those worlds at which the statement $\lnot N$ is false: these are the worlds at which no child knows whether is forehead is dirty. That is, we are to delete worlds at which each agent has an arrow pointing to a world at which his forehead is clean and another arrow pointing to another world at which his forehead is dirty (of course taking into account non-drawn reflexive arrows). Examining Figure B7, we see that the only such world is $ddd$: at this world, every agent entertains a possibility at which his own forehead is clean along with a possibility at which his own forehead is dirty. Therefore, the result of the public announcement of $\lnot N$ is to delete this world, thereby yielding the model $M_{mc}[F][N][\lnot N]$ pictured in Figure B8.
 
@@ -297,9 +297,9 @@ Formalization of the Muddy Children Puzzle has certain similarities to the forma
 
 Referee then does as promised. The following dialogue then takes place:
 
-- Mr. S: I know that you don’t know the numbers.
-- Mr. L: Ah, but now I do know them.
-- Mr. S: And so do I!
+* Mr. S: I know that you don’t know the numbers.
+* Mr. L: Ah, but now I do know them.
+* Mr. S: And so do I!
 
 What are the numbers?
 
@@ -315,24 +315,24 @@ $M_{s\ell}$
 
 In Figure B10, we see that Mr. S has uncertainty between worlds having the same sum and Mr. L has uncertainty between worlds having the same LCM. Mr. S then makes his first statement, which we denote by $S_1$:
 
-- ($S_1$) Mr. S: I know that [Mr. L does not] know the numbers.
+* ($S_1$) Mr. S: I know that [Mr. L does not] know the numbers.
 
 The effect of the public announcement of $S_1$ is to delete any world (i.e., possibility) at which $S_1$ is false: these are worlds at which Mr. S does not know that Mr. L does not know the numbers. Such worlds satisfy the property that there is a red *s*-arrow to a world at which Mr. L does know the numbers. And Mr. L knows the numbers at a given world if and only if there is no blue $\ell$-arrow pointing to a different world. Taken together, the public announcement of $S_1$ should delete every world from which we can take a red *s*-arrow (possibly a reflexive one) to a world that has no $\ell$-arrow pointing to a different world. Let us call such $\ell$-arrows “outgoing”. Examining Figure B10, we see that the following worlds are to be deleted:
 
-- (2,7): from this world we can take a reflexive *s*-arrow to the world itself, which has no outgoing $\ell$-arrows;
-- (3,7): as for (2,7);
-- (4,7): as for (2,7);
-- (5,7): as for (2,7);
-- (6,7): as for (2,7);
-- (2,6): from this world we can take an *s*-arrow to (3,5), which has no outgoing $\ell$-arrows;
-- (3,6): from this world we can take an *s*-arrow to (2,7), which has no outgoing $\ell$-arrows;
-- (4,6): from this world we can take an *s*-arrow to (3,7), which has no outgoing $\ell$-arrows;
-- (5,6): as for (2,7);
-- (2,5): as for (2,7);
-- (3,5): as for (2,7);
-- (4,5): as for (2,7);
-- (2,4): as for (2,7); and
-- (3,4): from this world we can take an *s*-arrow to (2,5), which has no outgoing $\ell$-arrows.
+* (2,7): from this world we can take a reflexive *s*-arrow to the world itself, which has no outgoing $\ell$-arrows;
+* (3,7): as for (2,7);
+* (4,7): as for (2,7);
+* (5,7): as for (2,7);
+* (6,7): as for (2,7);
+* (2,6): from this world we can take an *s*-arrow to (3,5), which has no outgoing $\ell$-arrows;
+* (3,6): from this world we can take an *s*-arrow to (2,7), which has no outgoing $\ell$-arrows;
+* (4,6): from this world we can take an *s*-arrow to (3,7), which has no outgoing $\ell$-arrows;
+* (5,6): as for (2,7);
+* (2,5): as for (2,7);
+* (3,5): as for (2,7);
+* (4,5): as for (2,7);
+* (2,4): as for (2,7); and
+* (3,4): from this world we can take an *s*-arrow to (2,5), which has no outgoing $\ell$-arrows.
 
 The result is the model $M[S_1]$ pictured in Figure B11.
 
@@ -344,13 +344,13 @@ $M_{s\ell}[S_1]$
 
 Note that in the model $M_{s\ell}[S_1]$, both agents know the numbers: each of the agents only considers one pair of numbers to be possible. From here we have Mr. L’s first announcement, which we label as *L*:
 
-- (*L*) Mr. L: Ah, but now I do know [the numbers].
+* (*L*) Mr. L: Ah, but now I do know [the numbers].
 
 This announcement has the effect of removing any world at which *L* is false: these are the worlds at which Mr. L does not know the numbers. As we have seen, no such worlds exist. Therefore the model $M_{s\ell}[S_1][L]$ obtained from $M_{s\ell}[S_1]$ by the public announcement of *L* is unchanged: $$ M_{s\ell}[S_1][L] = M_{s\ell}. $$ So Figure B11 also depicts $M_{s\ell}[S_1][L]$.
 
 We then turn to Mr. S’s second announcement, which we label as $S_2$:
 
-- ($S_2$) Mr. S: And now so do I [know the numbers]!
+* ($S_2$) Mr. S: And now so do I [know the numbers]!
 
 This announcement has the effect of removing any world at which $S_2$ is false: these are the worlds at which Mr. S does not know the numbers. But again we saw that there is no such world in the model $M_{s\ell}[S_1][L]$. Therefore, the final model $M_{s\ell}[S_1][L][S_2]$ obtained from $M_{s\ell}[S_1][L]$ via the public announcement of $S_2$ is again unchanged: $$ M_{s\ell}[S_1][L][S_2]=M_{s\ell}[S_1][L]. $$ As a result, Figure B11 depicts the final model obtained at the conclusion of the conversation. From this we obtain the solution: the numbers are 2 and 3.
 

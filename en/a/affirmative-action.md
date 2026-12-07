@@ -1,4 +1,5 @@
 # Affirmative Action
+
 **First published Fri Dec 28, 2001; substantive revision Fri Jun 21, 2024**
 
 *Fullinwider, Robert*
@@ -76,7 +77,7 @@ As to the first reason, Powell dismissed it out of hand.
 As to the second reason, Powell allowed it more force. A state has a legitimate interest in ameliorating the effects of past discrimination. Even so, contended Powell, the Court,
 
 > has never approved a classification that aids persons perceived as members of relatively victimized groups at the expense of other innocent individuals in the absence of judicial, legislative, or administrative findings of constitutional or statutory violations (*Bakke* 1978, 308).
-
+>
 > And the Medical School does not purport to have made, and is in no position to make, such findings. Its broad mission is education, not the formulation of any legislative policy or the adjudication of particular claims of illegality.…[I]solated segments of our vast governmental structures are not competent to make those decisions, at least in the absence of legislative mandates and legislatively determined criteria (*Bakke* 1978, 309).
 
 As to the third reason, Powell found it, too, insufficient. The Medical School provided no evidence that the best way it could contribute to increased medical services to underserved communities was to employ a racially preferential admissions scheme. Indeed, the Medical School provided no evidence that its scheme would result in any benefits at all to such communities (*Bakke* 1978, 311).
@@ -114,9 +115,9 @@ In a series of essays beginning in the 1970s, Ronald Dworkin marked out and deve
 In some cases (voting, for example) equal treatment applies: government must treat every eligible voter the same. In other contexts, however, government distinguishes among groups and individuals in making policy for the common good (marking differences between the young and old in the example noted above). In this classifying process, “[a]n individual’s right to be treated as an equal means that his potential loss must be treated as a matter of concern, but that loss may nevertheless be outweighed by the gain to the community” (Dworkin 1977, 227)[^dworkin-1977]. Treating the individual’s loss “as a matter of concern” means that the ingredients which go into making public policy cannot include public contempt or hatred toward the individual (and the group of which he/she is a member).
 
 > Every citizen has a constitutional right that he not suffer disadvantage, at least in the competition for any public benefit, because the race or religion or region or other artificial group to which he belongs is the subject of prejudice or contempt (Dworkin 1985, 300–301)[^dworkin-1985].
-
+>
 > The equal protection clause is violated, not whenever some group has lost an important decision on the merits of the case or through politics, but when its loss results from its special vulnerability to prejudice or hostility or stereotype and its consequent diminished standing…in the political community. The clause does not guarantee each citizen that he will benefit equally from every political decision; it guarantees him only that he will be treated as an equal—with equal concern and respect—in the political processes and deliberations that produce those decisions (Dworkin 2000, 411)[^dworkin-2000].
-
+>
 > It is true that the equal protection clause lays down a general principle of political morality, and that its contemporary interpreters must remain faithful to that general principle. If racial classifications were inherently morally wrong, then they might well be deemed unconstitutional for that reason. But…racial classifications are not inherently wrong, any more than other classifications based on physical or genetically grounded properties (Dworkin 2000, 417; footnote omitted)[^dworkin-2000].
 
 Carl Cohen disagreed (Cohen 1995, 47)[^cohen-1995]. But he never specified a conception of equality in which bearing unequal burdens on behalf of urgent social ends *invariably* amounts to an assault on dignity if the burden happens to be assigned by race. He insisted (like Lisa Newton above) that “[u]sing race to award benefits now does injustice in precisely the same way injustice was done originally [to blacks], by giving moral weight to skin color itself.” But comparing affirmative action to Jim Crow can’t be right, unless the purpose and effects of a policy have no bearing on its moral standing.[^note-8]
@@ -180,7 +181,7 @@ Leading up to oral arguments in the case, among the *amici* briefs the Court rec
 And then she quickly expanded the scope of her observation:
 
 > We agree that “it requires only a small step from this analysis to conclude that our country’s other most selective institutions must remain both diverse and selective”…The United States as *amicus curiae*, affirms that “ensuring that public institutions are open and available to all segments of American society, including people of all races and ethnicities, represents a paramount government objective” (*Grutter* 2003, 331, citations omitted).
-
+>
 > Moreover, universities, and in particular, law schools, represent the training ground for a large number of our Nation’s leaders…Individuals with law degrees occupy roughly half the state governorships, more than half the seats in the United States Senate, and more than a third of the seats in the United States House of Representatives…The pattern is even more striking when it comes to selective law schools. A handful of these schools accounts for 25 of the United States Senators, 74 United States Court of Appeals judges, and nearly 200 of the more than 600 United States District Court judges…*In order to cultivate a set of leaders with legitimacy in the eyes of the citizenry, it is necessary that the path to leadership be visibly open to talented and qualified individuals of every race and ethnicity. All members of our heterogeneous society must have confidence in the openness and integrity of the educational institutions that provide that training* (*Grutter* 2003, 332; emphasis added).
 
 This new argument has little to do with the standard educational diversity claims. West Point and Annapolis are not seeking new, enlarged, unusual perspectives. They are in the business of molding their students to a uniformly traditional point of view. There is no African American or Hispanic way to fight a war; there’s just an “Army way” and a “Navy way” (Levinson, 584). The armed services seek out African American and Hispanic students to integrate the officer corps. When officers roughly mirror the racial and ethnic profile of the enlisted ranks, military leaders seem legitimate to those they lead; and the military as a whole seems legitimate to the citizens it serves. The history of dysfunction that spread throughout combat operations—especially ground operations—during the Vietnam War testifies to the importance of “seeming legitimate.”
@@ -237,31 +238,27 @@ Roe v Wade, 1973, 410 U.S. 113. University of California Regents v. Bakke, 1978,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=affirmative-action). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/affirmative-action/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=affirmative-action&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/affirmative-action/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=affirmative-action" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/affirmative-action/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=affirmative-action&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/affirmative-action/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [United States Commission on Civil Rights](http://www.usccr.gov/)
-- [U.S. Department of Justice, Civil Rights Division](https://www.justice.gov/crt/appellate-section-affirmative-action), contains briefs by the Department of Justice in many cases involving affirmative action
-- [American Bar Association](https://www.americanbar.org/groups/diversity/resources/affirmative-action-resources/), contains briefs and articles representing the views of the ABA
-- [American Alliance for Equal Rights](https://americanallianceforequalrights.org/), founded by Edward Blum, the leading figure behind Students for Fair Admissions
-- [Pacific Legal Foundation](https://pacificlegal.org/blog/), a conservative organization that litigates against affirmative action
+* [United States Commission on Civil Rights](http://www.usccr.gov/)
+* [U.S. Department of Justice, Civil Rights Division](https://www.justice.gov/crt/appellate-section-affirmative-action), contains briefs by the Department of Justice in many cases involving affirmative action
+* [American Bar Association](https://www.americanbar.org/groups/diversity/resources/affirmative-action-resources/), contains briefs and articles representing the views of the ABA
+* [American Alliance for Equal Rights](https://americanallianceforequalrights.org/), founded by Edward Blum, the leading figure behind Students for Fair Admissions
+* [Pacific Legal Foundation](https://pacificlegal.org/blog/), a conservative organization that litigates against affirmative action
 
 ## Related Entries
 
-equality | equality: of educational opportunity | equality: of opportunity | justice | reparations, Black | rights
+[equality](../e/equality.md) | [equality: of educational opportunity](../e/equal-ed-opportunity.md) | [equality: of opportunity](../e/equal-opportunity.md) | [justice](../j/justice.md) | [reparations, Black](../b/black-reparations.md) | [rights](../r/rights.md)
 
 ## Notes（原文脚注）
 
 [^note-1]: Preferences for women don’t figure into the current controversy because women have no trouble competing for college admissions. 2020 data from the U.S. Census Bureau show women make up 57% of all college students and 60.7% of all graduate students. Regarding elite institutions, the following example is representative. The 2022 entering class at Harvard College consisted of 738 men and 906 women; the 2023 entering class at Harvard Law School was 51% female. The story is quite different for African Americans and Hispanics. Of the 30,631 University-wide enrollment at Harvard in 2022, 6% of students were black and 9% were Hispanic, and these numbers would have been lower had Harvard not been using race-conscious affirmative action in its admissions.
 
-- [Table 5. Type of College and Year Enrolled for College Students 15 Years Old and Older, by Age, Sex, Race, Attendance Status, Control of School, and Enrollment Status: October 2020](https://www.census.gov/data/tables/2020/demo/school-enrollment/2020-cps.html)
-- [Enrollment Harvard College/Harvard University](https://nces.ed.gov/ipeds/use-the-data) [Click “Look Up an Institution”]
-- [Harvard Law School](https://his.hls.hrvard.edu/jdadmissions/apply-to-harvard-law-school/applicants/hls-profile-and-facts/)
+* [Table 5. Type of College and Year Enrolled for College Students 15 Years Old and Older, by Age, Sex, Race, Attendance Status, Control of School, and Enrollment Status: October 2020](https://www.census.gov/data/tables/2020/demo/school-enrollment/2020-cps.html)
+* [Enrollment Harvard College/Harvard University](https://nces.ed.gov/ipeds/use-the-data) [Click “Look Up an Institution”]
+* [Harvard Law School](https://his.hls.hrvard.edu/jdadmissions/apply-to-harvard-law-school/applicants/hls-profile-and-facts/)
 
 [^note-2]: So profound was the shock to the academy that Nicholas Capaldi, writing in 1985, remained under the impression that “[a]ffirmative action as a public policy was first applied on a massive and national scale to institutions of higher learning” (Capaldi 1985, 1)[^capaldi-1985].
 
@@ -283,16 +280,16 @@ While Reynolds found the proposition, “Use race to achieve a colorblind societ
 
 [^note-7]: For an early statement of the anti-caste principle, see Fiss 1976.
 
-[^note-8]: Am I not overlooking one fruitful source of understanding equality, namely the egalitarian principles in John Rawls’ A *Theory of Justice* (1971) and subsequent works? I think not. Rawls’ theory of “justice as fairness” is not designed to provide guidance on practical affairs facing citizens and leaders in this or that historical moment and place. It is foremost an answer to a philosophical question: how is it possible there can be political legitimacy (Rawls 2001, 40)[^rawls-2001]? The problem is framed and addressed at a high level of abstraction. The principles Rawls defends apply to the “basic structure” of a “well-ordered” society understood “as a society … [effectively] regulated by some public (political) conception of justice” (Rawls 2001, 9)[^rawls-2001]. Answers to questions of here-and-now practice and policy require the operations of a thick layer of actually existing institutions (Rawls 2001, 10–11, 51)[^rawls-2001]. Those not familiar with Rawls’ theory should visit the entry on him in this encyclopedia [[available here](https://plato.stanford.edu/entries/rawls)].
+[^note-8]: Am I not overlooking one fruitful source of understanding equality, namely the egalitarian principles in John Rawls’ A *Theory of Justice* (1971) and subsequent works? I think not. Rawls’ theory of “justice as fairness” is not designed to provide guidance on practical affairs facing citizens and leaders in this or that historical moment and place. It is foremost an answer to a philosophical question: how is it possible there can be political legitimacy (Rawls 2001, 40)[^rawls-2001]? The problem is framed and addressed at a high level of abstraction. The principles Rawls defends apply to the “basic structure” of a “well-ordered” society understood “as a society … [effectively] regulated by some public (political) conception of justice” (Rawls 2001, 9)[^rawls-2001]. Answers to questions of here-and-now practice and policy require the operations of a thick layer of actually existing institutions (Rawls 2001, 10–11, 51)[^rawls-2001]. Those not familiar with Rawls’ theory should visit the entry on him in this encyclopedia [[available here](../r/rawls.md)].
 
 Nevertheless, two writers have attempted to wring some substance from Rawls. Robert S. Taylor (2009)[^taylor-2009] argues that Rawls’ principle of fair equality of opportunity implies quite definite policy restrictions on affirmative action. In particular, the principle rules out using racial preferences to overcome the legacy of disadvantage engendered by our society’s long history of racial oppression. The crux of Taylor’s complaint against such preferences is this: the “spirit” of fair equality of opportunity lies in its “pure proceduralism.” A “fair distribution” of jobs and college slots “is simply whatever emerges from a fair procedure, designed as one that neutralizes social contingencies” such as class-position, wealth, and the like (Taylor 2009, 493)[^taylor-2009]. If these contingencies aren’t neutralized and some groups continue to suffer unjust disadvantages, it nevertheless is *not* open to us to use a tool like racial preferences to mimic the distribution of benefits that would have obtained otherwise. “[W]e simply cannot know what the counterfactual results of a ‘clean’ competition would look like” (Taylor 2009, 494)[^taylor-2009]. D. C. Matthew (2015)[^matthew-2015] and Kristen Meshelski (2016)[^meshelski-2016] take issue with Taylor’s argument. They accuse him of misunderstanding how pure procedural justice works (Meshelski 2016, 437, 439)[^meshelski-2016] and what it implies for nonideal circumstances (Matthew 2015, 334)[^matthew-2015]. They dispute that we are hopelessly ignorant of outcomes under ideal conditions (Meshelski, 440–441) or that ignorance is disabling (Matthew, 333–334).
 
 Matthew Adams (2021)[^adams-2021] believes he can step around Taylor’s argument by locating the fulcrum of affirmative action policy in Rawls’ basic liberties principle, which is “lexically prior” to the fair equality of opportunity principle.
 
 > First, I use a contractualist framework to derive a nonideal principle of justice that applies in all empirical conditions. Second…I argue that, given the particular empirical conditions that obtain in the contemporary US, this nonideal principle of justice supports affirmative action [By “nonideal,” Adams means the assumption that all the members of society comply with the principles that apply to them drops out.]
-
+>
 > Although my approach is Rawlsian, it … abandons one Rawlsian orthodoxy. Rawls argues that justice exclusively regulates the basic structure: the main institutions of society.
-
+>
 > In contrast, I assume—at least in nonideal conditions—that justice has direct implications for university policies, like affirmative action (Adams 2021, 319–320)[^adams-2021].
 
 The principle Adams then derives—“baroque” by his own designation—spills over two pages. It is hard to see how this nonideal principle isn’t simply ad hoc. Why, anyway, grapple with the cumbersome and intricate machinery of “justice as fairness,” rather than compose a simpler and intuitive contractualist account like Alan Goldman’s (1979)[^goldman-1979] to buttress a policy like affirmative action?

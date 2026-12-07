@@ -1,9 +1,10 @@
 # Internet Research Ethics
+
 **First published Fri Jun 22, 2012; substantive revision Sun Jul 13, 2025**
 
 *Buchanan, Elizabeth A., Zimmer, Michael*
 
-There is little research that is not impacted in some way on or through the Internet. The Internet, as a field, a tool, and a venue, has specific and far-reaching ethical issues. Internet research ethics is a subdiscipline that fits across many disciplines, ranging from social sciences, arts and humanities, medical/biomedical, and natural sciences. Extant ethical frameworks, including consequentialism, deontology, virtue ethics, and feminist ethics, have contributed to the ways in which ethical issues in Internet research are considered and evaluated.
+There is little research that is not impacted in some way on or through the Internet. The Internet, as a field, a tool, and a venue, has specific and far-reaching ethical issues. Internet research ethics is a subdiscipline that fits across many disciplines, ranging from social sciences, arts and humanities, medical/biomedical, and natural sciences. Extant ethical frameworks, including [consequentialism](../c/consequentialism.md), [deontology](../e/ethics-deontological.md), [virtue ethics](../e/ethics-virtue.md), and [feminist ethics](../f/feminism-ethics.md), have contributed to the ways in which ethical issues in Internet research are considered and evaluated.
 
 Conceptually and historically, Internet research ethics is most related to computer and information ethics and includes such ethical issues as participant knowledge and consent, data privacy, security, anonymity and confidentiality, and integrity of data, intellectual property issues, and community, disciplinary, and professional standards or norms. Throughout the Internet’s evolution, there has been continued debate whether there are new ethical dilemmas emerging, or if the existing dilemmas are similar to dilemmas in other research realms (Elgesem 2002; Walther 2002; Ess & AoIR 2002; Markham & Buchanan 2012)[^elgesem-2002][^ess-2002][^markham-2012][^markham-2012-2][^walther-2002]. These debates are similar to philosophical debates in computer and information ethics. For example, many years ago, James Moor (1985)[^moor-1985] asked “what is special about computers” in order to understand what, if anything, is unique ethically. Reminding us, however, that research itself must be guided by ethical principles, regardless of technological intervention, van Heerden et al. (2020) and Sloan et al. (2020) stress that the “fundamental principles of conducting ethical social research remain the same” (Ess & AoIR 2002; King 1996; Samuel and Buchanan, 2020)[^ess-2002][^king-1996][^samuel-2020].
 
@@ -21,12 +22,12 @@ The commonly accepted definition of Internet research ethics (IRE) has been used
 
 These examples were broadened in 2013 by the United States Secretary’s Advisory Committee to the Office for Human Research Protections (SACHRP 2013), and included under the umbrella term Internet Research:
 
-- Research studying information that is already available on or via the Internet without direct interaction with human subjects (harvesting, mining, profiling, scraping, observation or recording of otherwise-existing data sets, chat room interactions, blogs, social media postings, etc.)
-- Research that uses the Internet as a vehicle for recruiting or interacting, directly or indirectly, with subjects (Self-testing websites, survey tools, Amazon Mechanical Turk, etc.)
-- Research about the Internet itself and its effects (use patterns or effects of social media, search engines, email, etc.; evolution of privacy issues; information contagion; etc.)
-- Research about Internet users: what they do, and how the Internet affects individuals and their behaviors Research that utilizes the Internet as an interventional tool, for example, interventions that influence subjects’ behavior
-- Others (emerging and cross-platform types of research and methods, including m-research (mobile))
-- Recruitment in or through Internet locales or tools, for example social media, push technologies
+* Research studying information that is already available on or via the Internet without direct interaction with human subjects (harvesting, mining, profiling, scraping, observation or recording of otherwise-existing data sets, chat room interactions, blogs, social media postings, etc.)
+* Research that uses the Internet as a vehicle for recruiting or interacting, directly or indirectly, with subjects (Self-testing websites, survey tools, Amazon Mechanical Turk, etc.)
+* Research about the Internet itself and its effects (use patterns or effects of social media, search engines, email, etc.; evolution of privacy issues; information contagion; etc.)
+* Research about Internet users: what they do, and how the Internet affects individuals and their behaviors Research that utilizes the Internet as an interventional tool, for example, interventions that influence subjects’ behavior
+* Others (emerging and cross-platform types of research and methods, including m-research (mobile))
+* Recruitment in or through Internet locales or tools, for example social media, push technologies
 
 A critical distinction in the definition of Internet research ethics is that between the Internet as a research tool versus a research venue. The distinction between tool and venue plays out across disciplinary and methodological orientations. As a tool, Internet research is enabled by search engines, data aggregators, digital archives, application programming interfaces (APIs), online survey platforms, and crowdsourcing platforms. Internet-based research venues include such spaces as conversation applications (instant messaging and discussion forums, for example), online multiplayer games, blogs and interactive websites, and social networking platforms.
 
@@ -236,10 +237,10 @@ Regardless of venue, informed consent documents are undergoing changes in the in
 
 For example, Aycock et al. (2012: 141) describe a continuum of security and access statements used in informed consent documents:
 
-- “No others will have access to the data”
-- “Anonymous identifiers will be used during all data collection and analysis and the link to the subject identifiers will be stored in a secure manner”
-- “Data files that contain summaries of chart reviews and surveys will only have study numbers but no data to identify the subject. The key [linking] subject names and these study identifiers will be kept in a locked file”
-- “Electronic data will be stored on a password protected and secure computer that will be kept in a locked office. The software ‘File Vault’ will be used to protect all study data loaded to portable laptops, flash drives or other storage media. This will encode all data… using Advanced Encryption Standard with 128-bit keys (AES-128)”
+* “No others will have access to the data”
+* “Anonymous identifiers will be used during all data collection and analysis and the link to the subject identifiers will be stored in a secure manner”
+* “Data files that contain summaries of chart reviews and surveys will only have study numbers but no data to identify the subject. The key [linking] subject names and these study identifiers will be kept in a locked file”
+* “Electronic data will be stored on a password protected and secure computer that will be kept in a locked office. The software ‘File Vault’ will be used to protect all study data loaded to portable laptops, flash drives or other storage media. This will encode all data… using Advanced Encryption Standard with 128-bit keys (AES-128)”
 
 This use of encryption in the last statement may be necessary in research including sensitive data, such as medical, sexual, health, financial, and so on. Barratt and Lenton (2010), in their research on illicit drug use and online forum behaviors, also provide guidance about use of secure transmission and encryption as part of the consent process.
 
@@ -337,72 +338,68 @@ Ultimately, Internet research ethics is not a static set of rules but a dynamic,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-internet-research). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ethics-internet-research/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ethics-internet-research&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ethics-internet-research/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-internet-research" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-internet-research/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-internet-research&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-internet-research/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Cited in Entry
 
-- Dittrich, David and Erin Kenneally, 2012, [The Menlo Report: Ethical Principles Guiding Information and Communication Technology Research](https://www.caida.org/publications/papers/2012/menlo_report_actual_formatted/), Homeland Security, United States Government.
-- Hoofnagle, Chris Jay and Jennifer King, 2008, “What Californians Understand About Privacy Online”, Research Report from Samuelson Law Technology & Public Policy Clinic, UC Berkeley Law: Berkeley, CA. doi:10.2139/ssrn.1262130 [[Hoofnagle and King 2008 available online](https://www.law.berkeley.edu/wp-content/uploads/2016/06/Californians.pdf)]
-- Matias, J. Nathan, Susan Benesch, Rebekah Tromble, Alex Abdo, J. Bob Alotta, David Karpf, David Lazer, Nathalie Maréchal, Nabiha Syed, and Ethan Zuckerman, 2022, “Manifesto: The Coalition for Independent Technology Research”, Coalition for Independent Technology Research. [[CITR 2022 available online](https://independenttechresearch.org/manifesto-the-coalition-for-independent-technology-research/)]
-- [NASEM] National Academies of Sciences, Engineering, and Medicine, 2022, “Fostering Responsible Computing Research: Foundations and Practices”. Washington, DC: The National Academies Press. [[https://doi.org/10.17226/26507](https://doi.org/10.17226/26507)]
-- [NHRPAC] National Human Subjects Protection Advisory Committee, 2002, p “[Recommendations on Public Use Data Files](https://web.archive.org/web/20161221060957/http://archive.hhs.gov/ohrp/nhrpac/documents/dataltr.pdf)”.
-- [NIH] National Institutes of Health, 2010, “[Guide for Identifying and Handling Sensitive Information at the NIH](https://oma.od.nih.gov/DMS/Documents/Privacy/Guide%20for%20Handling%20Sensitive%20Information%20at%20NIH.pdf)”
-- –––, 2021, “Certificates of Confidentiality (CoC)”, National Institutes of Health [[NIH 2021 available online](https://grants.nih.gov/policy/humansubjects/coc.htm)]
-- [NTIA] National Telecommunications and Information Administration, 2024. Ethical Guidelines for Research Using Pervasive Data. 89 FR 99844. [[NTIA 2024 available online](https://www.federalregister.gov/d/2024-29064)]
-- Resnik, David and Florian Hofweber, 2025, [Research Ethics Timeline](https://www.niehs.nih.gov/research/resources/bioethics/timeline), National Institutes of Health.
-- Rudder, Christian, 2014, “We Experiment on Humans!”, OkTrends, 28 July 2014. [[Rudder 2014 available online](https://web.archive.org/web/20140801010636/http://blog.okcupid.com/index.php/we-experiment-on-human-beings/)]
-- Stone, Brad, 2009, “Facebook Rolls Out New Privacy Settings”, *New York Times*, 9 December 2009. [[Stone 2009 available online](https://bits.blogs.nytimes.com/2009/12/09/facebook-rolls-out-new-privacy-settings/)]
-- U.K. Data Archive, 2011, “Managing and Sharing Data: Best Practices for Researchers”. [[UK Data Archive available online](https://ukdataservice.ac.uk/media/622417/managingsharing.pdf)]
-- Williams, George, 2010, “[The Ethics of Amazon’s Mechanical Turk](https://web.archive.org/web/20101110165848/http://chronicle.com/blogs/profhacker/the-ethics-of-amazons-mechanical-turk/23010)”, ProfHacker Blog, The Chronicle of Higher Education, 1 March 2010.
-- Zimmer, Michael, 2009, “Facebook’s Privacy Upgrade is a Downgrade for User Privacy”, MichaelZimmer.Org. [[Zimmer 2009 available online](https://michaelzimmer.org/2009/12/10/facebooks-privacy-upgrade-is-a-downgrade-for-user-privacy/)]
+* Dittrich, David and Erin Kenneally, 2012, [The Menlo Report: Ethical Principles Guiding Information and Communication Technology Research](https://www.caida.org/publications/papers/2012/menlo_report_actual_formatted/), Homeland Security, United States Government.
+* Hoofnagle, Chris Jay and Jennifer King, 2008, “What Californians Understand About Privacy Online”, Research Report from Samuelson Law Technology & Public Policy Clinic, UC Berkeley Law: Berkeley, CA. doi:10.2139/ssrn.1262130 [[Hoofnagle and King 2008 available online](https://www.law.berkeley.edu/wp-content/uploads/2016/06/Californians.pdf)]
+* Matias, J. Nathan, Susan Benesch, Rebekah Tromble, Alex Abdo, J. Bob Alotta, David Karpf, David Lazer, Nathalie Maréchal, Nabiha Syed, and Ethan Zuckerman, 2022, “Manifesto: The Coalition for Independent Technology Research”, Coalition for Independent Technology Research. [[CITR 2022 available online](https://independenttechresearch.org/manifesto-the-coalition-for-independent-technology-research/)]
+* [NASEM] National Academies of Sciences, Engineering, and Medicine, 2022, “Fostering Responsible Computing Research: Foundations and Practices”. Washington, DC: The National Academies Press. [[https://doi.org/10.17226/26507](https://doi.org/10.17226/26507)]
+* [NHRPAC] National Human Subjects Protection Advisory Committee, 2002, p “[Recommendations on Public Use Data Files](https://web.archive.org/web/20161221060957/http://archive.hhs.gov/ohrp/nhrpac/documents/dataltr.pdf)”.
+* [NIH] National Institutes of Health, 2010, “[Guide for Identifying and Handling Sensitive Information at the NIH](https://oma.od.nih.gov/DMS/Documents/Privacy/Guide%20for%20Handling%20Sensitive%20Information%20at%20NIH.pdf)”
+* –––, 2021, “Certificates of Confidentiality (CoC)”, National Institutes of Health [[NIH 2021 available online](https://grants.nih.gov/policy/humansubjects/coc.htm)]
+* [NTIA] National Telecommunications and Information Administration, 2024. Ethical Guidelines for Research Using Pervasive Data. 89 FR 99844. [[NTIA 2024 available online](https://www.federalregister.gov/d/2024-29064)]
+* Resnik, David and Florian Hofweber, 2025, [Research Ethics Timeline](https://www.niehs.nih.gov/research/resources/bioethics/timeline), National Institutes of Health.
+* Rudder, Christian, 2014, “We Experiment on Humans!”, OkTrends, 28 July 2014. [[Rudder 2014 available online](https://web.archive.org/web/20140801010636/http://blog.okcupid.com/index.php/we-experiment-on-human-beings/)]
+* Stone, Brad, 2009, “Facebook Rolls Out New Privacy Settings”, *New York Times*, 9 December 2009. [[Stone 2009 available online](https://bits.blogs.nytimes.com/2009/12/09/facebook-rolls-out-new-privacy-settings/)]
+* U.K. Data Archive, 2011, “Managing and Sharing Data: Best Practices for Researchers”. [[UK Data Archive available online](https://ukdataservice.ac.uk/media/622417/managingsharing.pdf)]
+* Williams, George, 2010, “[The Ethics of Amazon’s Mechanical Turk](https://web.archive.org/web/20101110165848/http://chronicle.com/blogs/profhacker/the-ethics-of-amazons-mechanical-turk/23010)”, ProfHacker Blog, The Chronicle of Higher Education, 1 March 2010.
+* Zimmer, Michael, 2009, “Facebook’s Privacy Upgrade is a Downgrade for User Privacy”, MichaelZimmer.Org. [[Zimmer 2009 available online](https://michaelzimmer.org/2009/12/10/facebooks-privacy-upgrade-is-a-downgrade-for-user-privacy/)]
 
 ### Laws and Government Documents
 
 #### United States
 
-- Department of Health and Human Services, Code of Federal Regulations [C.F.R.], United States
-- [45 C.F.R. § 46, “Protection of Human Subjects”,](https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/) and in particular the Common Rule, [45 C.F.R. 46 Subpart A](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46)
-- [45 C.F.R. § 164.514, “Other requirements relating to uses and disclosures of protected health information”](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.514)
-- [OHRP] U.S Department of Health and Human Services, 2008, “Office for Human Research Protections”, [[Office for Human Research Protection](https://www.hhs.gov/ohrp/)]
-- [The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research](https://videocast.nih.gov/pdf/ohrp_belmont_report.pdf)
+* Department of Health and Human Services, Code of Federal Regulations [C.F.R.], United States
+* [45 C.F.R. § 46, “Protection of Human Subjects”,](https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/) and in particular the Common Rule, [45 C.F.R. 46 Subpart A](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46)
+* [45 C.F.R. § 164.514, “Other requirements relating to uses and disclosures of protected health information”](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.514)
+* [OHRP] U.S Department of Health and Human Services, 2008, “Office for Human Research Protections”, [[Office for Human Research Protection](https://www.hhs.gov/ohrp/)]
+* [The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research](https://videocast.nih.gov/pdf/ohrp_belmont_report.pdf)
 
 #### Elsewhere
 
-- [Tri-Council Policy Statement: Ethical Conduct for Research Involving Humans](https://ethics.gc.ca/eng/policy-politique_tcps2-eptc2_2022.html), Canada, 2022
-- European Parliament and Council of European Union (2016) Regulation (EU) 2016/679. ... Data Protection Act 2018, c. 12 [[Data Protection Act 2018 available online](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679&from=EN)]
+* [Tri-Council Policy Statement: Ethical Conduct for Research Involving Humans](https://ethics.gc.ca/eng/policy-politique_tcps2-eptc2_2022.html), Canada, 2022
+* European Parliament and Council of European Union (2016) Regulation (EU) 2016/679. ... Data Protection Act 2018, c. 12 [[Data Protection Act 2018 available online](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679&from=EN)]
 
 ### Professional Standards
 
-- [American Counseling Association: Ethics and Professional Standards](https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf), 2014 revision
-- [American Psychological Association: Advisory Group on Conduction Research on the Internet](https://www.apa.org/science/leadership/bsa/internet/)
-- [Association of Internet Researchers Ethics Guidelines](https://aoir.org/ethics/)
+* [American Counseling Association: Ethics and Professional Standards](https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf), 2014 revision
+* [American Psychological Association: Advisory Group on Conduction Research on the Internet](https://www.apa.org/science/leadership/bsa/internet/)
+* [Association of Internet Researchers Ethics Guidelines](https://aoir.org/ethics/)
 
 ### Journals
 
-- [Accountability in Research](https://www.tandfonline.com/journals/gacr20)
-- [Ethics & Human Research](https://onlinelibrary.wiley.com/journal/25782363)
-- [Journal of Empirical Research on Human Research Ethics](https://journals.sagepub.com/home/jre)
-- [Journal of Medical Internet Research](https://www.jmir.org)
-- [Research Ethics](https://journals.sagepub.com/home/rea)
+* [Accountability in Research](https://www.tandfonline.com/journals/gacr20)
+* [Ethics & Human Research](https://onlinelibrary.wiley.com/journal/25782363)
+* [Journal of Empirical Research on Human Research Ethics](https://journals.sagepub.com/home/jre)
+* [Journal of Medical Internet Research](https://www.jmir.org)
+* [Research Ethics](https://journals.sagepub.com/home/rea)
 
 ### Other Resources
 
-- Bernstein, Michael S., Margaret Levi, David Magnus, Betsy Rajala, Debra Satz, and Charla Waeiss, 2021, “ESR: Ethics and society review of artificial intelligence research” arXiv preprint arXiv:2106.11521 [[Bernstein et al. 2021 available online](https://arxiv.org/abs/2106.11521)]
-- [Data Protection Laws of the World](https://www.dlapiperdataprotection.com), DLA Piper.
-- [Research Ethics Guidelines for Internet Research](https://www.forskningsetikk.no/en/guidelines/), The (Norwegian) National Committee for Research Ethics in the Social Sciences and the Humanities, 2003.
-- [Council of European Social Science Data Archives (CESSDA)](https://www.cessda.org/)
-- [Foundation Texts](https://ccnmtl.columbia.edu/projects/cire/pac/foundation/) of the learning module, *Current Issues in Research Ethics: Privacy and Confidentiality*, Joyce Plaza and Ruth Fischbach, Columbia University, New York: Columbia Center for New Media Teaching & Learning.
-- [Ethical and Legal Aspects of Human Subjects Research in Cyberspace](https://www.aaas.org/resources/ethical-and-legal-aspects-human-subjects-research-cyberspace), American Association for the Advancement of Science.
+* Bernstein, Michael S., Margaret Levi, David Magnus, Betsy Rajala, Debra Satz, and Charla Waeiss, 2021, “ESR: Ethics and society review of artificial intelligence research” arXiv preprint arXiv:2106.11521 [[Bernstein et al. 2021 available online](https://arxiv.org/abs/2106.11521)]
+* [Data Protection Laws of the World](https://www.dlapiperdataprotection.com), DLA Piper.
+* [Research Ethics Guidelines for Internet Research](https://www.forskningsetikk.no/en/guidelines/), The (Norwegian) National Committee for Research Ethics in the Social Sciences and the Humanities, 2003.
+* [Council of European Social Science Data Archives (CESSDA)](https://www.cessda.org/)
+* [Foundation Texts](https://ccnmtl.columbia.edu/projects/cire/pac/foundation/) of the learning module, *Current Issues in Research Ethics: Privacy and Confidentiality*, Joyce Plaza and Ruth Fischbach, Columbia University, New York: Columbia Center for New Media Teaching & Learning.
+* [Ethical and Legal Aspects of Human Subjects Research in Cyberspace](https://www.aaas.org/resources/ethical-and-legal-aspects-human-subjects-research-cyberspace), American Association for the Advancement of Science.
 
 ## Related Entries
 
-ethics, biomedical: clinical research | ethics: deontological | informed consent | privacy
+[ethics, biomedical: clinical research](../c/clinical-research.md) | [ethics: deontological](../e/ethics-deontological.md) | [informed consent](../i/informed-consent.md) | [privacy](../p/privacy.md)
 
 ## Notes（原文脚注）
 
@@ -612,7 +609,7 @@ ethics, biomedical: clinical research | ethics: deontological | informed consent
 
 [^moor-1985]: Moor, James H., 1985, “What Is Computer Ethics?”, *Metaphilosophy*, 16(4): 266–275. doi:10.1111/j.1467-9973.1985.tb00173.x
 
-[^alexander-2007]: Alexander, Larry and Michael Moore, 2007, “Deontological Ethics”, *The Stanford Encyclopedia of Philosophy* (Winter 2007 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2007/entries/ethics-deontological/](https://plato.stanford.edu/archives/win2007/entries/ethics-deontological/)>
+[^alexander-2007]: Alexander, Larry and Michael Moore, 2007, “Deontological Ethics”, *The Stanford Encyclopedia of Philosophy* (Winter 2007 Edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2007/entries/ethics-deontological/](../e/ethics-deontological.md)>
 
 [^narayanan-2008]: Narayanan, Arvind and Vitaly Shmatikov, 2008, “Robust De-anonymization of Large Sparse Datasets”, *Proceedings of the 29ᵗʰ IEEE Symposium on Security and Privacy, Oakland, CA, May 2008*, IEEE, pp. 111–125. doi:10.1109/SP.2008.33 [[Narayanan and Shmatikov 2008 available online (pdf)](http://www.cs.utexas.edu/~shmat/shmat_oak08netflix.pdf)]
 

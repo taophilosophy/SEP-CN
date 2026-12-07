@@ -1,4 +1,5 @@
 # Consequentializing
+
 **First published Mon Aug 22, 2022; substantive revision Fri Oct 30, 2026**
 
 *Portmore, Douglas W.*
@@ -290,20 +291,16 @@ This entry suggests that evaluating the merits of consequentializing is similarl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentializing). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consequentializing/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consequentializing&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consequentializing/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentializing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequentializing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequentializing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequentializing/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Utilitarianism.net](https://www.utilitarianism.net/)
-- PhilPapers’ [Agent-Neutral and Agent-Relative Consequentialism](https://philpapers.org/browse/agent-neutral-and-agent-relative-consequentialism).
+* [Utilitarianism.net](https://www.utilitarianism.net/)
+* PhilPapers’ [Agent-Neutral and Agent-Relative Consequentialism](https://philpapers.org/browse/agent-neutral-and-agent-relative-consequentialism).
 
 ## Related Entries
 
-actualism and possibilism in ethics | Bentham, Jeremy | consequentialism | consequentialism: rule | egoism | hedonism | Kant, Immanuel: moral philosophy | Mill, John Stuart | Moore, George Edward | properties | reasons for action: agent-neutral vs. agent-relative | reflective equilibrium | Ross, William David | Sidgwick, Henry | underdetermination, of scientific theories | utilitarianism: history of | voluntarism, theological
+[actualism and possibilism in ethics](../a/actualism-possibilism-ethics.md) | [Bentham, Jeremy](../b/bentham.md) | [consequentialism](../c/consequentialism.md) | [consequentialism: rule](../c/consequentialism-rule.md) | [egoism](../e/egoism.md) | [hedonism](../h/hedonism.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Mill, John Stuart](../m/mill.md) | [Moore, George Edward](../m/moore.md) | [properties](../p/properties.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [reflective equilibrium](../r/reflective-equilibrium.md) | [Ross, William David](../w/william-david-ross.md) | [Sidgwick, Henry](../s/sidgwick.md) | [underdetermination, of scientific theories](../s/scientific-underdetermination.md) | [utilitarianism: history of](../u/utilitarianism-history.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 ### Acknowledgments
 
@@ -323,7 +320,7 @@ Thanks to Chris Howard, Shyam Nair, Drew Schroeder, and especially an anonymous 
 
 [^colyvan-2010]: Colyvan, Mark, Damian Cox, and Katie Steele, 2010, “Modelling the Moral Dimension of Decisions”, *Noûs*, 44(3): 503–529. doi:10.1111/j.1468-0068.2010.00754.x
 
-[^daniels-2003]: Daniels, Norman, 2003 [2020], “Reflective Equilibrium”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/reflective-equilibrium/](https://plato.stanford.edu/archives/sum2020/entries/reflective-equilibrium/)>.
+[^daniels-2003]: Daniels, Norman, 2003 [2020], “Reflective Equilibrium”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/reflective-equilibrium/](../r/reflective-equilibrium.md)>.
 
 [^dougherty-2013]: Dougherty, Tom, 2013, “Agent-Neutral Deontology”, *Philosophical Studies*, 163(2): 527–537. doi:10.1007/s11098-011-9829-8
 
@@ -425,7 +422,7 @@ Thanks to Chris Howard, Shyam Nair, Drew Schroeder, and especially an anonymous 
 
 [^setiya-2018]: Setiya, Kieran, 2018, “Must Consequentialists Kill?”:, *The Journal of Philosophy*, 115(2): 92–105. doi:10.5840/jphil201811525
 
-[^shaver-2002]: Shaver, Robert, 2002 [2021], “Egoism”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/egoism/](https://plato.stanford.edu/archives/win2021/entries/egoism/)>.
+[^shaver-2002]: Shaver, Robert, 2002 [2021], “Egoism”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/egoism/](../e/egoism.md)>.
 
 [^sider-1993]: Sider, Theodore, 1993, “Asymmetry and Self-Sacrifice”, *Philosophical Studies*, 70(2): 117–132. doi:10.1007/BF00989586
 
@@ -439,7 +436,7 @@ Thanks to Chris Howard, Shyam Nair, Drew Schroeder, and especially an anonymous 
 
 [^tenenbaum-2014]: Tenenbaum, Sergio, 2014, “The Perils of Earnest Consequentializing”, *Philosophy and Phenomenological Research*, 88(1): 233–240. doi:10.1111/phpr.12080
 
-[^timmerman-2019]: Timmerman, Travis and Yishai Cohen, 2019 [2020], “Actualism and Possibilism in Ethics”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/actualism-possibilism-ethics/](https://plato.stanford.edu/archives/fall2020/entries/actualism-possibilism-ethics/)>.
+[^timmerman-2019]: Timmerman, Travis and Yishai Cohen, 2019 [2020], “Actualism and Possibilism in Ethics”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/actualism-possibilism-ethics/](../a/actualism-possibilism-ethics.md)>.
 
 [^thomson-2003]: Thomson, Judith J., 2003, *Goodness and Advice*, Princeton, NJ: Princeton University Press.
 

@@ -1,4 +1,5 @@
 # Common Knowledge
+
 **First published Tue Aug 28, 2001; substantive revision Fri Aug 5, 2022**
 
 *Vanderschraaf, Peter, Sillari, Giacomo*
@@ -81,13 +82,7 @@ The method of backwards induction can be applied to any sequential game of *perf
 
 Schelling’s department store problem is an example of a *pure coordination problem*, that is, an interaction problem in which the interests of the agents coincide perfectly. Schelling (1960)[^schelling-1960] and Lewis (1969)[^lewis-1969][^lewis-1969-2], who were the first to make explicit the role common knowledge plays in social coordination, were also among the first to argue that coordination problems can be modeled using the analytic vocabulary of game theory. A very simple example of such a coordination problem is given in the next figure:
 
-|   |   | Robert |   |   |   |
-| --- | --- | --- | --- | --- | --- |
-|   |   | $s_1$ | $s_2$ | $s_3$ | $s_4$ |
-| Liz | $s_1$ | (4,3) | (1,2) | (1,2) | (3,4) |
-| $s_3$ | (3,4) | (1,3) | (1,3) | (4,3) |   |
-| $s_3$ | (3,4) | (1,3) | (1,3) | (4,3) |   |
-| $s_3$ | (3,4) | (1,3) | (1,3) | (4,3) |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="4">Robert</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$s_1$</th> <th>$s_2$</th> <th>$s_3$</th> <th>$s_4$</th> </tr> </thead> <tbody> <tr> <th rowspan="4">Liz</th> <th>$s_1$</th> <td>(4,3)</td> <td>(1,2)</td> <td>(1,2)</td> <td>(3,4)</td> </tr> <tr> <th>$s_3$</th> <td>(3,4)</td> <td>(1,3)</td> <td>(1,3)</td> <td>(4,3)</td> </tr> <tr> <th>$s_3$</th> <td>(3,4)</td> <td>(1,3)</td> <td>(1,3)</td> <td>(4,3)</td> </tr> <tr> <th>$s_3$</th> <td>(3,4)</td> <td>(1,3)</td> <td>(1,3)</td> <td>(4,3)</td> </tr> </tbody> </table>
 
 $s_i =$ search on floor $i$, $1 \leq i \leq 4$
 
@@ -101,13 +96,13 @@ Lewis’ theory of convention applies to a more general class of games than pure
 
 ## 2. Alternative Accounts of Common Knowledge
 
-- 2.1 The Hierarchical Account
-- 2.2 Lewis’ Account
-- 2.3 Aumann’s Account
-- 2.4 Barwise’s Account
-- 2.5 Gilbert’s Account
+* 2.1 The Hierarchical Account
+* 2.2 Lewis’ Account
+* 2.3 Aumann’s Account
+* 2.4 Barwise’s Account
+* 2.5 Gilbert’s Account
 
-Informally, a proposition $A$ is *mutually known* among a set of agents if each agent knows that $A$. Mutual knowledge by itself implies nothing about what, if any, knowledge anyone attributes to anyone else. Suppose each student arrives for a class meeting knowing that the instructor will be late. That the instructor will be late is mutual knowledge, but each student might think only she knows the instructor will be late. However, if one of the students says openly “Peter told me he will be late again,” then the mutually known fact is now *commonly known.* Each student now knows that the instructor will be late, and so on, *ad infinitum.* The agents have common knowledge in the sense articulated informally by Schelling (1960)[^schelling-1960], and more precisely by Lewis (1969)[^lewis-1969][^lewis-1969-2] and Schiffer (1972)[^schiffer-1972]. Schiffer uses the formal vocabulary of epistemic logic (Hintikka 1962)[^hintikka-1962] to state his definition of common knowledge. Schiffer’s general approach was to augment a system of sentential logic with a set of knowledge operators corresponding to a set of agents, and then to define common knowledge as a hierarchy of propositions in the augmented system. Bacharach (1992)[^bacharach-1992] and Bicchieri (1993)[^bicchieri-1993] adopt this approach, and develop logical theories of common knowledge which include soundness and completeness theorems in the style of (Fagin et al. 1995)[^fagin-1995]. One can also develop formal accounts of common knowledge in set-theoretic terms, as it was done in the early Friedell (1969)[^friedell-1969] and in the economic literature after Aumann (1976)[^aumann-1976][^aumann-1976-2]. Such an approach, easily proven to be equivalent to the ones cast in epistemic logic, is taken also in this article.[^note-8]
+Informally, a proposition $A$ is *mutually known* among a set of agents if each agent knows that $A$. Mutual knowledge by itself implies nothing about what, if any, knowledge anyone attributes to anyone else. Suppose each student arrives for a class meeting knowing that the instructor will be late. That the instructor will be late is mutual knowledge, but each student might think only she knows the instructor will be late. However, if one of the students says openly “Peter told me he will be late again,” then the mutually known fact is now *commonly known.* Each student now knows that the instructor will be late, and so on, *ad infinitum.* The agents have common knowledge in the sense articulated informally by Schelling (1960)[^schelling-1960], and more precisely by Lewis (1969)[^lewis-1969][^lewis-1969-2] and Schiffer (1972)[^schiffer-1972]. Schiffer uses the formal vocabulary of [epistemic logic](../l/logic-epistemic.md) (Hintikka 1962)[^hintikka-1962] to state his definition of common knowledge. Schiffer’s general approach was to augment a system of sentential logic with a set of knowledge operators corresponding to a set of agents, and then to define common knowledge as a hierarchy of propositions in the augmented system. Bacharach (1992)[^bacharach-1992] and Bicchieri (1993)[^bicchieri-1993] adopt this approach, and develop logical theories of common knowledge which include soundness and completeness theorems in the style of (Fagin et al. 1995)[^fagin-1995]. One can also develop formal accounts of common knowledge in set-theoretic terms, as it was done in the early Friedell (1969)[^friedell-1969] and in the economic literature after Aumann (1976)[^aumann-1976][^aumann-1976-2]. Such an approach, easily proven to be equivalent to the ones cast in epistemic logic, is taken also in this article.[^note-8]
 
 ### 2.1 The Hierarchical Account
 
@@ -139,13 +134,7 @@ In many formal analyses of knowledge in the literature, possibility sets are tak
 
 To illustrate the idea of possibility sets, let us return to the Barbecue Problem described in Example 1.2. Suppose there are three diners: Cathy, Jennifer and Mark. Then there are 8 relevant states of the world, summarized by Table 2.1:
 
-*Table 2.1*
-
-|   | $\omega_1$ | $\omega_2$ | $\omega_3$ | $\omega_4$ | $\omega_5$ | $\omega_6$ | $\omega_7$ | $\omega_8$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cathy | clean | messy | clean | clean | messy | messy | clean | messy |
-| Jennifer | clean | clean | messy | clean | messy | clean | messy | messy |
-| Mark | clean | clean | clean | messy | clean | messy | messy | messy |
+<table> <caption>Table 2.1</caption> <tr> <th></th> <th>$\omega_1$</th> <th>$\omega_2$</th> <th>$\omega_3$</th> <th>$\omega_4$</th> <th>$\omega_5$</th> <th>$\omega_6$</th> <th>$\omega_7$</th> <th>$\omega_8$</th> </tr> <tr> <th>Cathy</th> <td>clean</td> <td>messy</td> <td>clean</td> <td>clean</td> <td>messy</td> <td>messy</td> <td>clean</td> <td>messy</td> </tr> <tr> <th>Jennifer</th> <td>clean</td> <td>clean</td> <td>messy</td> <td>clean</td> <td>messy</td> <td>clean</td> <td>messy</td> <td>messy</td> </tr> <tr> <th>Mark</th> <td>clean</td> <td>clean</td> <td>clean</td> <td>messy</td> <td>clean</td> <td>messy</td> <td>messy</td> <td>messy</td> </tr> </table>
 
 Each diner knows the condition of the other diners’ faces, but not her own. Suppose the cook makes no announcement, after all. Then none of the diners knows the true state of the world whatever $\omega \in \Omega$ the actual world turns out to be, but they do know *a priori* that certain propositions are true at various states of the world. For instance, Cathy’s information system before any announcement is made is depicted in Figure 2.1a:
 
@@ -372,7 +361,7 @@ Like Lewis, Gilbert recognizes that human agents do not in fact have unlimited i
 **Definition 2.20** If a set of agents $N$ are in a common knowledge situation $\mathcal{S}_N (A)$ with respect to $A$, then the corresponding set $N'$ of their smooth-reasoner counterparts is in a *parallel situation* $\mathcal{S}'_{N'}(A)$ if, and only if, for each $i' \in N$,
 
 | ($G'_1$) | $i'$ can perceive anything that the counterpart $i$ can perceive. |
-| --- | --- |
+| -------- | ----------------------------------------------------------------- |
 | ($G_2'$) | $G_2$–$G_6$ obtain for $i'$ with respect to $A$ and $N'$, same as for the counterpart $i$ with respect to $A$ and $N$. |
 | ($G_3'$) | $i'$ perceives that all the agents of $N'$ are smooth-reasoners. |
 
@@ -389,7 +378,7 @@ Gilbert argues that, given $\mathcal{S}'_{N'}(A)$, the smooth-reasoner counterpa
 **Definition 2.22** A proposition $E \subseteq \Omega$ is *Gilbert-common knowledge* among the agents of a set $N = \{1, \ldots,n\},$ if and only if,
 
 | ($G_1^*$) | $E$ is open\* to the agents of $N$. |
-| --- | --- |
+| --------- | ----------------------------------- |
 | ($G_2^*$) | For every $i \in N,$ $\mathbf{K}_i(G_1^*).$ |
 
 $\mathbf{G}_N^*(E)$ denotes the proposition defined by $G_1^*$ and $G_2^*$ for a set $N$ of $A^*$-symmetric reasoners, so we can say that $E$ is Lewis-common knowledge for the agents of $N$ iff $\omega \in \mathbf{G}_N^*(E)$.
@@ -400,11 +389,11 @@ One might think that an immediate corollary to Gilbert’s definition is that Gi
 
 Readers primarily interested in philosophical applications of common knowledge may want to focus on the No Disagreement Theorem and Convention subsections. Readers interested in applications of common knowledge in game theory may continue with the Strategic Form Games, and Games of Perfect Information subsections.
 
-- 3.1 The “No Disagreement” Theorem
-- 3.2 Convention
-- 3.3 Strategic Form Games
-- 3.4 Games of Perfect Information
-- 3.5 Communication Networks
+* 3.1 The “No Disagreement” Theorem
+* 3.2 Convention
+* 3.3 Strategic Form Games
+* 3.4 Games of Perfect Information
+* 3.5 Communication Networks
 
 ### 3.1 The “No Disagreement” Theorem
 
@@ -429,7 +418,7 @@ What of the second option, that is, denying the CPA?[^note-19] The main argument
 
 ### 3.2 Convention
 
-Schelling’s Department Store problem of Example 1.5 is a very simple example in which the agents “solve” their coordination problem appropriately by establishing a *convention.* (see also the entry on convention in this encyclopedia.) Using the vocabulary of game theory, Lewis (1969)[^lewis-1969][^lewis-1969-2] defines a convention as a *strict coordination equilibrium* of a game which agents follow on account of their common knowledge that they all prefer to follow this coordination equilibrium in a recurrent coordination problem. A coordination equilibrium of a game is a strategy combination such that no agent is better off if any agent unilaterally deviates from this combination. As with equilibria in general, a coordination equilibrium is *strict* if any agent who deviates unilaterally from the equilibrium is strictly worse off. The strategic form game of Figure 1.3 summarizes Liz’s and Robert’s situation. The Department Store game has four Nash equilibrium outcomes in pure strategies: $(s_1, s_1),$ $(s_2, s_2),$ $(s_3, s_3)$, and $(s_4, s_4)$.[^note-21] These four equilibria are all strict coordination equilibria. If the agents follow either of these equilibria, then they coordinate successfully. For agents to be following a Lewis-convention in this situation, they must follow one of the game’s coordination equilibria. However, for Lewis to follow a coordination equilibrium is not a sufficient condition for agents to be following a convention. For suppose that Liz and Robert fail to analyze their predicament properly at all, but Liz chooses $s_2$ and Robert chooses $s_2$, so that they coordinate at $(s_2, s_2)$ by sheer luck. Lewis does not count accidental coordination of this sort as a convention.
+Schelling’s Department Store problem of Example 1.5 is a very simple example in which the agents “solve” their coordination problem appropriately by establishing a *convention.* (see also the entry on [convention](../c/convention.md) in this encyclopedia.) Using the vocabulary of game theory, Lewis (1969)[^lewis-1969][^lewis-1969-2] defines a convention as a *strict coordination equilibrium* of a game which agents follow on account of their common knowledge that they all prefer to follow this coordination equilibrium in a recurrent coordination problem. A coordination equilibrium of a game is a strategy combination such that no agent is better off if any agent unilaterally deviates from this combination. As with equilibria in general, a coordination equilibrium is *strict* if any agent who deviates unilaterally from the equilibrium is strictly worse off. The strategic form game of Figure 1.3 summarizes Liz’s and Robert’s situation. The Department Store game has four Nash equilibrium outcomes in pure strategies: $(s_1, s_1),$ $(s_2, s_2),$ $(s_3, s_3)$, and $(s_4, s_4)$.[^note-21] These four equilibria are all strict coordination equilibria. If the agents follow either of these equilibria, then they coordinate successfully. For agents to be following a Lewis-convention in this situation, they must follow one of the game’s coordination equilibria. However, for Lewis to follow a coordination equilibrium is not a sufficient condition for agents to be following a convention. For suppose that Liz and Robert fail to analyze their predicament properly at all, but Liz chooses $s_2$ and Robert chooses $s_2$, so that they coordinate at $(s_2, s_2)$ by sheer luck. Lewis does not count accidental coordination of this sort as a convention.
 
 Suppose next that both agents are Bayesian rational, and that part of what each agent knows is the payoff structure of the Intersection game. If the agents expect each other to follow $(s_2, s_2)$ and they consequently coordinate successfully, are they then following a convention? Not necessarily, contends Lewis in a subtle argument on p. 59 of *Convention.* For while each agent knows the game and that she is rational, still she might not attribute the same knowledge to the other agent. If each agent believes that the other agent will follow her end of the $(s_2, s_2)$ equilibrium mindlessly, then her best response is to follow her end of $(s_2, s_2)$. But in this case the agents coordinated as the result of their each falsely believing that the other acts like an automaton, and Lewis thinks that any proper account of convention must require that agents have *correct* beliefs about one another. In particular, Lewis requires that each agent involved in a convention must have mutual expectations that each is acting with the aim of coordinating with the other. The argument can be carried further on. What if both agents believe that they will follow $(s_2, s_2)$, and believe that each other will do so thinking that the other will choose $s_2$ rationally and not mindlessly? Then, say, Liz would coordinate as the result of her false second-order belief that Robert believes that Liz acts mindlessly. Similarly for third-order beliefs and so on for any higher order of knowledge.
 
@@ -480,11 +469,7 @@ $\mu_k(\cdot \mid A)$ denotes $k$’s conditional probability distribution given
 
 Suppose first that the agents have common knowledge of the full payoff structure of the game they are engaged in and that they are all rational, and that no other information is common knowledge. In other words, each agent knows that her opponents are expected utility maximizers, but does not in general know exactly which strategies they will choose or what their probabilities for her acts are. These common knowledge assumptions are the motivational basis for the solution concept for noncooperative games known as *rationalizability*, introduced independently by Bernheim (1984)[^bernheim-1984] and Pearce (1984)[^pearce-1984]. Roughly speaking, a *rationalizable strategy* is any strategy an agent may choose without violating common knowledge of Bayesian rationality. Bernheim and Pearce argue that when only the structure of the game and the agents’ Bayesian rationality are common knowledge, the game should be considered “solved” if every agent plays a rationalizable strategy. For instance, in the “Chicken” game with payoff structure defined by Figure 3.1,
 
-|   |   | Joanna |   |
-| --- | --- | --- | --- |
-|   |   | $s_1$ | $s_2$ |
-| Lizzi | $s_1$ | (3,3) | (2,4) |
-| $s_2$ | (4,2) | (0,0) |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Joanna</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$s_1$</th> <th>$s_2$</th> </tr> </thead> <tbody> <tr> <th rowspan="2">Lizzi</th> <th>$s_1$</th> <td>(3,3)</td> <td>(2,4)</td> </tr> <tr> <th>$s_2$</th> <td>(4,2)</td> <td>(0,0)</td> </tr> </tbody> </table>
 
 *Figure 3.1*
 
@@ -578,11 +563,7 @@ $$\tag{\(\star\)} f(\omega) = \begin{cases} (s_1, s_1) \text{ if } \omega_k = \o
 
 $f$ is a *correlated* strategy system because the agents tie their strategies, by following their recommendations, to the same set of states of the world $\Omega$. $f$ is also a strict *Aumann correlated equilibrium*, for if each agent knows how Ron makes his recommendations, but knows only the recommendation he gives her, either would do strictly worse were she to deviate from her recommendation.[^note-26] Since there are several strict equilibria of Chicken, $f$ corresponds to a convention as defined in Vanderschraaf (1998)[^vanderschraaf-1998]. The overall expected payoff vector of $f$ is (3,3), which lies outside the convex hull of the payoffs for the game’s Nash equilibria and which Pareto-dominates the expected payoff vector (4/3, 4/3), of the mixed Nash equilibrium defined by $\alpha_1 = 2/3$, $i = 1, 2.$[^note-27] The correlated equilibrium f is characterized by the probability distribution of the agents’ play over the strategy profiles, given in Figure 3.3:
 
-|   |   | Joanna |   |
-| --- | --- | --- | --- |
-|   |   | $s_1$ | $s_2$ |
-| Lizzi | $s_1$ | ⅓ | ⅓ |
-| $s_2$ | ⅓ | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Joanna</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$s_1$</th> <th>$s_2$</th> </tr> </thead> <tbody> <tr> <th rowspan="2">Lizzi</th> <th>$s_1$</th> <td>&frac13;</td> <td>&frac13;</td> </tr> <tr> <th>$s_2$</th> <td>&frac13;</td> <td>0</td> </tr> </tbody> </table>
 
 *Figure 3.3*
 
@@ -702,19 +683,11 @@ Another weakening of common knowledge to consider is of course $m$ᵗʰ level mu
 
 Lizzi and Joanna are faced with the coordination problem summarized in the following figure:
 
-|   |   | Joanna |   |
-| --- | --- | --- | --- |
-|   |   | $A$ | $B$ |
-| Lizzi | $A$ | (2,2) | (0,−4) |
-| $B$ | (−4,0) | (0,0) |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Joanna</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$A$</th> <th>$B$</th> </tr> </thead> <tbody> <tr> <th rowspan="2">Lizzi</th> <th>$A$</th> <td>(2,2)</td> <td>(0,&minus;4)</td> </tr> <tr> <th>$B$</th> <td>(&minus;4,0)</td> <td>(0,0)</td> </tr> </tbody> </table>
 
 *Figure 5.1a* $\quad\omega_1, \mu(\omega_1)=0.51$
 
-|   |   | Joanna |   |
-| --- | --- | --- | --- |
-|   |   | $A$ | $B$ |
-| Lizzi | $A$ | (2,2) | (0,−4) |
-| $B$ | (−4,0) | (0,0) |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Joanna</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th>$A$</th> <th>$B$</th> </tr> </thead> <tbody> <tr> <th rowspan="2">Lizzi</th> <th>$A$</th> <td>(2,2)</td> <td>(0,&minus;4)</td> </tr> <tr> <th>$B$</th> <td>(&minus;4,0)</td> <td>(0,0)</td> </tr> </tbody> </table>
 
 *Figure 5.1b* $\quad\omega_2, \mu(\omega_2)=0.49$
 
@@ -790,20 +763,16 @@ One can draw several morals from the e-mail game of Example 5.1. Rubinstein (198
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=common-knowledge). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/common-knowledge/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=common-knowledge&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/common-knowledge/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=common-knowledge" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/common-knowledge/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=common-knowledge&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/common-knowledge/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Applications of Circumscription to Formalizing Common Sense Knowledge](http://www-formal.stanford.edu/jmc/applications/applications.html)
-- [Burkhard C. Schipper’s Unawareness Bibliography](http://www.econ.ucdavis.edu/faculty/schipper/unaw.htm)
+* [Applications of Circumscription to Formalizing Common Sense Knowledge](http://www-formal.stanford.edu/jmc/applications/applications.html)
+* [Burkhard C. Schipper’s Unawareness Bibliography](http://www.econ.ucdavis.edu/faculty/schipper/unaw.htm)
 
 ## Related Entries
 
-convention | game theory | logic: epistemic | prisoner’s dilemma | social norms
+[convention](../c/convention.md) | [game theory](../g/game-theory.md) | [logic: epistemic](../l/logic-epistemic.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md) | [social norms](../s/social-norms.md)
 
 ## Notes（原文脚注）
 
@@ -864,38 +833,40 @@ Moreover, at $\omega = \omega_1$, Agent 1 knows that $\mathcal{H}_2 (\omega) = \
 
 [^note-23]: To show that the containment can be proper and hence that rationalizability is a nontrivial notion, consider the 2-agent game with payoff structure defined by Figure 3.2a:
 
-|   |   | Joanna |   |   |
-| --- | --- | --- | --- | --- |
-|   |   | $s_1$ | $s_2$ | $s_3$ |
+| | | Joanna | | |
+| - | - | ------ | - | - |
+| | | $s_1$ | $s_2$ | $s_3$ |
 | Lizzi | $s_1$ | (4,3) | (1,2) | (3,4) |
-| $s_2$ | (1,1) | (0,5) | (1,1) |   |
-| $s_3$ | (3,4) | (1,3) | (4,3) |   |
+| $s_2$ | (1,1) | (0,5) | (1,1) | |
+| $s_3$ | (3,4) | (1,3) | (4,3) | |
 
 *Figure 3.2a*
 
 In this game, $s_1$ and $s_3$ strictly dominate $s_2$ for Lizzi, so Lizzi cannot play $s_2$ on pain of violating Bayesian rationality. Joanna knows this, so Joanna knows that the only pure strategy profiles which are possible outcomes of the game will be among the six profiles in which Lizzi does not choose $s_2$. In effect, the $3 \times 3$ game is reduced to the $2 \times 3$ game defined by Figure 3.2b:
 
-|   |   | Joanna |   |   |
-| --- | --- | --- | --- | --- |
-|   |   | $s_1$ | $s_2$ | $s_3$ |
+| | | Joanna | | |
+| - | - | ------ | - | - |
+| | | $s_1$ | $s_2$ | $s_3$ |
 | Lizzi | $s_1$ | (4,3) | (1,2) | (3,4) |
-| $s_3$ | (3,4) | (1,3) | (4,3) |   |
+| $s_3$ | (3,4) | (1,3) | (4,3) | |
 
 *Figure 3.2b*
 
 In this reduced game, $s_2$ is strictly dominated for Joanna by $s_1$, and so Joanna will rule out playing $s_2$. Lizzi knows this, and so she rules out strategy combinations in which Joanna plays $s_2$. The rationalizable strategy profiles are the four profiles that remain after deleting all of the strategy combinations in which either Lizzi or Joanna play $s_2$. In effect, common knowledge of Bayesian rationality reduces the $3 \times 3$ game of Figure 3.2a to the $2 \times 2$ game defined by Figure 3.2c:
 
-|   |   | Joanna |   |
-| --- | --- | --- | --- |
-|   |   | $s_1$ | $s_3$ |
+| | | Joanna | |
+| - | - | ------ | - |
+| | | $s_1$ | $s_3$ |
 | Lizzi | $s_1$ | (4,3) | (3,4) |
-| $s_3$ | (3,4) | (4,3) |   |
+| $s_3$ | (3,4) | (4,3) | |
 
 *Figure 3.2c*
 
 since Lizzi and Joanna both know that the only possible outcomes of the game are $(s_1, s_1), (s_1, s_3), (s_3, s_1)$, and $(s_3, s_3)$.
 
-[^note-24]: In their original papers, Bernheim (1984)[^bernheim-1984] and Pearce (1984)[^pearce-1984] included in their definitions of rationalizability the requirement that the agents’ probability distributions over their opponents satisy *probabilistic independence*, that is, for each agent $k$ and for each $$ \mathbf{s}_{-k} = (s_{1j_1}, \ldots ,s_{k-1j_{k-1}}, s_{k+1j_{k+1}}, \ldots ,s_{nj_{ n} }) \in S_{-k} $$
+24\. In their original papers, Bernheim (1984)[^bernheim-1984] and Pearce (1984)[^pearce-1984] included in their definitions of rationalizability the requirement that the agents’ probability distributions over their opponents satisy *probabilistic independence*, that is, for each agent $k$ and for each
+
+$$ \mathbf{s}_{-k} = (s_{1j_1}, \ldots ,s_{k-1j_{k-1}}, s_{k+1j_{k+1}}, \ldots ,s_{nj_{ n} }) \in S_{-k} $$
 
 $k$’s joint probability must equal the product of k’s marginal probabilities, that is,
 
@@ -903,11 +874,13 @@ $$ \mu_k (\mathbf{s}_{-k}) = \mu_k (s_{1j_1}) \cdots \mu_k (s_{k-1j_{k-1}}) \cdo
 
 Brandenburger and Dekel (1987), Skyrms (1990)[^skyrms-1990], and Vanderschraaf (1995)[^vanderschraaf-1995] all argue that the probabilistic independence requirement is not well-motivated, and do not include this requirement in their presentations of rationalizability. Bernheim (1984)[^bernheim-1984] calls a Bayes concordant system of beliefs a “consistent” system of beliefs. Since the term “consistent beliefs” is used in this paper to describe probability distributions that agree with respect to a mutual opponent’s strategies, I use the term “Bayes concordant system of beliefs” rather than Bernheim’s “consistent system of beliefs”.
 
-[^note-25]: A mixed strategy is a propbability distribution $\sigma_k (\cdot)$ defined over $k$’s pure strategies by some random experiment such as the toss of a coin or the spin of a roulette wheel. $k$ plays each pure strategy *s$_{kj}$* with probability $\sigma_k$(*s$_{kj}$*) according to the outcome of the experimentm which is assumed to be probabilistically independent of the others’ experiments. A strategy is *completely mixed* when each pure strategy has a positive probability of being the one selected by the mixing device.
+25\. A mixed strategy is a propbability distribution $\sigma_k (\cdot)$ defined over $k$’s pure strategies by some random experiment such as the toss of a coin or the spin of a roulette wheel. $k$ plays each pure strategy *s$_{kj}$* with probability $\sigma_k$(*s$_{kj}$*) according to the outcome of the experimentm which is assumed to be probabilistically independent of the others’ experiments. A strategy is *completely mixed* when each pure strategy has a positive probability of being the one selected by the mixing device.
 
 Nash (1950, 1951)[^nash-1950][^nash-1951] originally developed the Nash equilibrium concept in terms of mixed strategies. In subsequent years, game theorists have realized that the Nash and more general correlated equilibrium concepts can be defined entirely in terms of agents’ beliefs, without recourse to mixed strategies. See Aumann (1987)[^aumann-1987], Brandenburger and Dekel (1988), and Skyrms (1991)[^skyrms-1991] for an extended discussion of equilibrium-in-beliefs.
 
-[^note-26]: Ron’s private recommendations in effect partition $\Omega$ as follows: $$\begin{align} \mathcal{H}_1 &= \{ \{\omega_1,\omega_2\}, \{\omega_3\} \}, \text{ and} \\ \mathcal{H}_2 &= \{ \{\omega_1,\omega_3\}, \{\omega_2\} \}. \end{align}$$
+26\. Ron’s private recommendations in effect partition $\Omega$ as follows:
+
+$$\begin{align} \mathcal{H}_1 &= \{ \{\omega_1,\omega_2\}, \{\omega_3\} \}, \text{ and} \\ \mathcal{H}_2 &= \{ \{\omega_1,\omega_3\}, \{\omega_2\} \}. \end{align}$$
 
 These partitions are diagrammed below:
 
@@ -923,32 +896,32 @@ and
 
 $$\begin{align} E(u_2 (A_2) \mid \mathcal{H}_2)(\omega_2) &= \quad 4 &\\ &\gt \quad 3 &&= E(u_2 (A_1) \mid \mathcal{H}_1)(\omega_2) \end{align}$$
 
-[^note-27]: An outcome $\mathbf{s}_1$ of a game Pareto-dominates an outcome $\mathbf{s}_2$ if, and only if,
+27\. An outcome $\mathbf{s}_1$ of a game Pareto-dominates an outcome $\mathbf{s}_2$ if, and only if,
 
 1. $E(u_k (\mathbf{s}_1)) \ge E(u_k (\mathbf{s}_2))$ for all $k \in N$.
 2. $\mathbf{s}_1$ strictly dominates $\mathbf{s}_2$ if the inequalities of (i) are all srict.
 
-[^note-28]: While both the endogenous and the Aumann correlated equilibrium concepts generalize the Nash equilibrium, neither correlated equilibrium concept contains the other. See Chapter 2 of Vanderschraaf (1995)[^vanderschraaf-1995] for examples which show this.
+28\. While both the endogenous and the Aumann correlated equilibrium concepts generalize the Nash equilibrium, neither correlated equilibrium concept contains the other. See Chapter 2 of Vanderschraaf (1995)[^vanderschraaf-1995] for examples which show this.
 
-[^note-29]: Aumann (1987)[^aumann-1987] notes that it is possible to extend the definitions of Aumann correlated equilibrium and $\mathcal{H}_i$-measurability to allow for cases in which $\Omega$ is infinite and the $\mathcal{H}_i$’s are not necessarily partitions. However, he argues that there is nothing to be gained conceptually by doing so.
+29\. Aumann (1987)[^aumann-1987] notes that it is possible to extend the definitions of Aumann correlated equilibrium and $\mathcal{H}_i$-measurability to allow for cases in which $\Omega$ is infinite and the $\mathcal{H}_i$’s are not necessarily partitions. However, he argues that there is nothing to be gained conceptually by doing so.
 
-[^note-30]: In general, the method of backwards induction is undefined for games of imperfect information, although backwards induction reasoning can be applied to a limited extent in such games.
+30\. In general, the method of backwards induction is undefined for games of imperfect information, although backwards induction reasoning can be applied to a limited extent in such games.
 
-[^note-31]: By the elementary properties of the knowledge operator, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$, so we needn’t explicitly state that at $I^{22},$ $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and at $I^{11},$ $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$. By the same elementary properties, the knowledge assumptions at the latter two information sets imply that Fiona and Alan have third-order mutual knowledge of the game and second-order mutual knowledge of rationality. For instance, since $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ is given at $I^{22}$, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$ because $\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_1 (\Gamma)$ and so $\mathbf{K}_2\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$. The other statements which characterize third order mutual knowledge of the game and second order mutual knowledge of rationality are similarly derived.
+31\. By the elementary properties of the knowledge operator, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$, so we needn’t explicitly state that at $I^{22},$ $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and at $I^{11},$ $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$. By the same elementary properties, the knowledge assumptions at the latter two information sets imply that Fiona and Alan have third-order mutual knowledge of the game and second-order mutual knowledge of rationality. For instance, since $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ is given at $I^{22}$, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$ because $\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_1 (\Gamma)$ and so $\mathbf{K}_2\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$. The other statements which characterize third order mutual knowledge of the game and second order mutual knowledge of rationality are similarly derived.
 
-[^note-32]: The version of the example Rubinstein presents is more general than the version presented here. Rubinstein notes that this game is closely related to the *coordinated attack problem* analyzed in Halpern (1986).
+32\. The version of the example Rubinstein presents is more general than the version presented here. Rubinstein notes that this game is closely related to the *coordinated attack problem* analyzed in Halpern (1986).
 
-[^note-33]: In the terminology of decision theory, $A$ is each agents’ *maximin* strategy.
+33\. In the terminology of decision theory, $A$ is each agents’ *maximin* strategy.
 
-[^note-34]: This could be achieved if the e-mail systems were constructed so that each $n$ᵗʰ confirmation is sent $2^{-n}$ seconds after receipt of the $n$ᵗʰ message.
+34\. This could be achieved if the e-mail systems were constructed so that each $n$ᵗʰ confirmation is sent $2^{-n}$ seconds after receipt of the $n$ᵗʰ message.
 
-[^note-35]: A blockchain is a distributed ledger constituted by a sequence of blocks of data. The way proof-of-work blockchains are constructed is compatible with different agents holding different versions of the ledger. Moreover, the set of agents (i.e. nodes of the blockchain) changes over time. Some agents are possibly dishonest, because of faultiness or because of maliciousness. Finally, the system is asynchronous (delivery time is bounded but uncertain.) Yet a proof-of-work blockchain allows agents (nodes in the network) to reach a consensus about the distributed ledger. Halpern and Pass (2017) offer a knowledge-based analysis of the blockchain desirable properties that make it possible to reach a distributed consensus. The first property is *T-consistency*: A blockchain protocol is said to be *T-consistent* when, except for the last $T$ transactions, all honest agents agree on the initial part of the ledger up to $T$. *T-consistency* is not strong enough to make the blockchain a useful ledger for transactions, as nothing prevents a transaction $x$ to be in $T$ for agent $i$ and yet never appear on agent $j$’s ledger, because $j$’s ledger never grows to include the block in which $x$ is to be recorded.
+35\. A blockchain is a distributed ledger constituted by a sequence of blocks of data. The way proof-of-work blockchains are constructed is compatible with different agents holding different versions of the ledger. Moreover, the set of agents (i.e. nodes of the blockchain) changes over time. Some agents are possibly dishonest, because of faultiness or because of maliciousness. Finally, the system is asynchronous (delivery time is bounded but uncertain.) Yet a proof-of-work blockchain allows agents (nodes in the network) to reach a consensus about the distributed ledger. Halpern and Pass (2017) offer a knowledge-based analysis of the blockchain desirable properties that make it possible to reach a distributed consensus. The first property is *T-consistency*: A blockchain protocol is said to be *T-consistent* when, except for the last $T$ transactions, all honest agents agree on the initial part of the ledger up to $T$. *T-consistency* is not strong enough to make the blockchain a useful ledger for transactions, as nothing prevents a transaction $x$ to be in $T$ for agent $i$ and yet never appear on agent $j$’s ledger, because $j$’s ledger never grows to include the block in which $x$ is to be recorded.
 
 To avoid this, we need a second property, said $\Delta$-*growth*, stating that if $i$ is honest and her ledger at time $t$ has length $N$, then all honest agents at time $i + \Delta$ will have ledgers of length $N$. A blockchain protocol that satisfies $T$-consistency and $\Delta$-*growth* guarantees that, within time $\Delta$ and from that point in time onwards, all honest agents will know that within time $\Delta$ and from that point in time onwards, all honest agents will know that… etc. This is called $\Delta\text{-}\Box$-*common knowledge*. There are two more factors to take into consideration: one is that the set of agents (nodes in the blockchain) is not constant. The result is shown to hold in that the “all honest agents” above should read as “all honest agents present in the blockchain at that particular point in time.” The way the result is preserved is by introducing indexical formulas and specifying semantical clauses indexed by specific agents. The second element is that, in actual blockchains, neither $T$-consistency nor $\Delta$-*growth* are guaranteed to hold but with high probability, thus the group attitude emerging from the blockchain is $\Delta\text{-}\Box$-*common knowledge*, stating that within time $\Delta$ and from that point in time onwards, all honest agents will know with probability $p$ that within time $\Delta$ and from that point in time onwards, all honest agents will know probability $p$ that… etc.
 
 ### Notes to Rubinstein’s Proof
 
-[^note-rubinsteinsproof-1]: If this does not look immediately obvious, consider that either
+1\. If this does not look immediately obvious, consider that either
 
 $E = [T_2 = t] =$ my (Lizzi’s) $t$ᵗʰ confirmation was lost,
 

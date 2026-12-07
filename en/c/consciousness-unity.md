@@ -1,4 +1,5 @@
 # The Unity of Consciousness
+
 **First published Tue Mar 27, 2001; substantive revision Mon Apr 21, 2025**
 
 *Masrour, Farid, Brook, Andrew, Raymont, Paul*
@@ -15,13 +16,13 @@ The unity of consciousness was a main concern of Western philosophers in what is
 
 To this, Descartes adds that if the mind is not made of parts, it cannot be made of matter because anything material has parts. Descartes thus infers the immateriality of the mind from one sense of its unity: the idea that the mind is indivisible and has no parts.
 
-Unity of consciousness also figures prominently in the work of Leibniz, Hume, and Reid. The idea and the indivisibility that Descartes took to be required for it, seem to have served as Leibniz’s model of a monad, the building block of all reality (see the entry on Leibniz’s philosophy of mind). With Hume, things are more complicated. It should have followed from his atomism that there is no unified consciousness, just “a bundle of different perceptions” (Hume 1739 [1962, 252])[^hume-1739]. Yet, in a famous appendix, he says that there is something he cannot render consistent with his atomism (Hume 1739 [1962, 636])[^hume-1739]. He never tells us what it is, but it may have been that consciousness strongly appears to be more than a bundle of independent ‘perceptions’. Reid also made extensive use of the unity of consciousness, among other things to run Descartes’ argument from unity to indivisibility the other way around (Reid 1785)[^reid-1785].
+Unity of consciousness also figures prominently in the work of Leibniz, Hume, and Reid. The idea and the indivisibility that Descartes took to be required for it, seem to have served as Leibniz’s model of a monad, the building block of all reality (see the entry on [Leibniz’s philosophy of mind](../l/leibniz-mind.md)). With Hume, things are more complicated. It should have followed from his atomism that there is no unified consciousness, just “a bundle of different perceptions” (Hume 1739 [1962, 252])[^hume-1739]. Yet, in a famous appendix, he says that there is something he cannot render consistent with his atomism (Hume 1739 [1962, 636])[^hume-1739]. He never tells us what it is, but it may have been that consciousness strongly appears to be more than a bundle of independent ‘perceptions’. Reid also made extensive use of the unity of consciousness, among other things to run Descartes’ argument from unity to indivisibility the other way around (Reid 1785)[^reid-1785].
 
-Kant rejects Descartes’s argument, but the notion of the unity of consciousness is central to his ‘transcendental deduction of the categories’ (see the entry on Kant’s view of the mind and consciousness of self for a fuller treatment). There, Kant seems to claim that to tie various experiences together into a single unified consciousness of the world, we must be able to apply the concepts of fundamental categories to them and this proves the legitimacy of the categories. Kant’s attempt to link the unity of consciousness to the structure of knowledge continues to capture the imaginations of contemporary philosophers.[^note-2]
+Kant rejects Descartes’s argument, but the notion of the unity of consciousness is central to his ‘transcendental deduction of the categories’ (see the entry on [Kant’s view of the mind and consciousness of self](../k/kant-mind.md) for a fuller treatment). There, Kant seems to claim that to tie various experiences together into a single unified consciousness of the world, we must be able to apply the concepts of fundamental categories to them and this proves the legitimacy of the categories. Kant’s attempt to link the unity of consciousness to the structure of knowledge continues to capture the imaginations of contemporary philosophers.[^note-2]
 
 Brentano (1874 [1973]) argues that all the conscious states of a person at a time will and perhaps must be unified with one another. Arguably, this thesis is the predecessor of the contemporary Unity Thesis, according to which, necessarily all the phenomenally conscious states of a subject at a time are unified with one another. Brentano combined this thesis with another strong thesis that all mental states are conscious.
 
-Finally, late in the 19ᵗʰ century, James developed a detailed treatment of synchronic (or ‘at a time’) unity of consciousness. We will discuss his view later (see also entries on David Hume, Thomas Reid, Franz Brentano, and William James).
+Finally, late in the 19ᵗʰ century, James developed a detailed treatment of synchronic (or ‘at a time’) unity of consciousness. We will discuss his view later (see also entries on [David Hume](../h/hume.md), [Thomas Reid](../r/reid.md), [Franz Brentano](../b/brentano.md), and [William James](../j/james.md)).
 
 With the prominence of logical atomism in philosophy and behaviorism in psychology, the unity of consciousness almost disappeared from research agendas early in the 20ᵗʰ century.[^note-3] Logical atomists focused on the atomic elements of cognition (sense data, simple propositional judgments, protocol sentences, etc.), rather than on how these elements are tied together to form a mind. Behaviorists urged that the mind is either a myth or at least something that we cannot and do not need to study in a science of the human person.
 
@@ -33,16 +34,16 @@ Unity of consciousness has thus been one of the central notions in philosophy of
 
 Several concepts of unity of consciousness have figured in contemporary analytic discussion. The list is long and the exact way to characterize the concepts is itself a substantive topic. Here is a rough characterization of some of them:[^note-6]
 
-- Phenomenal unity: Two conscious states are phenomenally unified when there is something it is like for the subject to be in both conscious states simultaneously. For example, there is something that it is like for Mary to see the line of protesters as she hears Goodnight Irene.
-- Access unity: Conscious states are access unified when their contents are accessible to the same consuming systems. For example, Mary can verbally report both what she sees and what she hears or use both in reasoning.
-- Representational unity: Conscious states are representationally unified when their contents are integrated together. Mary can report what she sees and what she hears. But it does not seem that when she does so, she does it by first reporting what she sees, then what she hears and then inferring what she hears and sees. What she sees and what she hears are integrated in a manner that gives their conjunction the same form of non-inferential access that she has to what she sees (or what she hears).
-- Unity as Singularity: A consciousness state is unified in this sense when it lacks other conscious states as parts. Perhaps, and this is controversial, Mary’s conscious experiences form a unified whole, but this unified whole does not have these conscious experiences (or any other experiences, for that matter) as parts.
-- Mereological unity: Conscious states are mereologically unified when they are parts of a single conscious state. Perhaps, and this is controversial, Mary’s conscious experiences are parts of a single unified whole.
-- Subject unity: Conscious states are subject-unified when they belong to the same subject.
-- Unity of self-consciousness: Consciousness of oneself as the single subject of a multiplicity of conscious states.
-- Objectual unity: Conscious states are objectually unified when they present qualities or parts as qualities or parts of the same object.[^note-7] For example, Mary’s visual experience presents, the shape, color and motion of the car in front of her as the shape, color and the motion of the same object. Or she hears the succession of musical notes that form Goodnight Irene as belonging to the same object (a single song in this case).
-- Spatial unity: Conscious states are spatially unified when they present their objects as located within the same space. For example, Mary experiences the steering wheel that she touches as located in the same single space as the people who she sees crossing the street. In general, in so far as her experiences have spatial content, they present objects as located in the same space.[^note-8]
-- Attentional unity: Conscious states are attentionally unified when they compete for attentional resources. For example, there is an intuitive sense in which Mary’s attending to what she sees will take her attention away from what she hears.
+* Phenomenal unity: Two conscious states are phenomenally unified when there is something it is like for the subject to be in both conscious states simultaneously. For example, there is something that it is like for Mary to see the line of protesters as she hears Goodnight Irene.
+* Access unity: Conscious states are access unified when their contents are accessible to the same consuming systems. For example, Mary can verbally report both what she sees and what she hears or use both in reasoning.
+* Representational unity: Conscious states are representationally unified when their contents are integrated together. Mary can report what she sees and what she hears. But it does not seem that when she does so, she does it by first reporting what she sees, then what she hears and then inferring what she hears and sees. What she sees and what she hears are integrated in a manner that gives their conjunction the same form of non-inferential access that she has to what she sees (or what she hears).
+* Unity as Singularity: A consciousness state is unified in this sense when it lacks other conscious states as parts. Perhaps, and this is controversial, Mary’s conscious experiences form a unified whole, but this unified whole does not have these conscious experiences (or any other experiences, for that matter) as parts.
+* Mereological unity: Conscious states are mereologically unified when they are parts of a single conscious state. Perhaps, and this is controversial, Mary’s conscious experiences are parts of a single unified whole.
+* Subject unity: Conscious states are subject-unified when they belong to the same subject.
+* Unity of self-consciousness: Consciousness of oneself as the single subject of a multiplicity of conscious states.
+* Objectual unity: Conscious states are objectually unified when they present qualities or parts as qualities or parts of the same object.[^note-7] For example, Mary’s visual experience presents, the shape, color and motion of the car in front of her as the shape, color and the motion of the same object. Or she hears the succession of musical notes that form Goodnight Irene as belonging to the same object (a single song in this case).
+* Spatial unity: Conscious states are spatially unified when they present their objects as located within the same space. For example, Mary experiences the steering wheel that she touches as located in the same single space as the people who she sees crossing the street. In general, in so far as her experiences have spatial content, they present objects as located in the same space.[^note-8]
+* Attentional unity: Conscious states are attentionally unified when they compete for attentional resources. For example, there is an intuitive sense in which Mary’s attending to what she sees will take her attention away from what she hears.
 
 The list is not exhaustive. For example, there are several other subject-related senses of unity, including introspective unity (the relation among conscious states in virtue of which they can be the objects of a single act of introspection), self-ascriptive unity (the relation among conscious states in virtue of which they can be self-ascribed by the same subject), and narrative unity (the relation among conscious states that are integrated around goals that a subject attributes to herself).
 
@@ -222,7 +223,7 @@ The hybrid views give rise to interesting questions about the vehicles of consci
 
 One response has been to appeal to a form of vehicle externalism on which reafferent sensorimotor feedback can extend beyond the brain and unify the two hemispheres. A view like this was originally proposed in Hurley (1998)[^hurley-1998] and recently developed and defended in Downey (2018)[^downey-2018], and Godfrey-Smith (2020)[^godfrey-smith-2020]. Godfrey-Smith links this issue with animal consciousness. As he notes, lateralization of cognitive abilities is very common in animals. Moreover, in many animal brains, direct inter-hemispheric connections are sparse. Extensive and direct connections between the two hemispheres are confined to placental mammals. Inter-hemispheric connectivity diminishes when we move to non-placental mammals, shrinks further more among birds, and reaches minimal levels in reptiles and fish. Despite this, most animals exhibit unified agency and unified mindedness. This, Godfrey-Smith argues, lends support to an externalist account of mental and experiential unity.
 
-This form of vehicle externalism invites counter-responses that are familiar from the debate over the extended mind (see the entry on externalism about the mind). Opponents typically argue that sensory and action systems form a boundary around the mind and interaction across this boundary do not count as a form of integration that can unify a mind (Schechter 2018, Bayne 2010)[^bayne-2010][^schechter-2010][^schechter-2018].
+This form of vehicle externalism invites counter-responses that are familiar from the debate over the extended mind (see the entry on [externalism about the mind](../c/content-externalism.md)). Opponents typically argue that sensory and action systems form a boundary around the mind and interaction across this boundary do not count as a form of integration that can unify a mind (Schechter 2018, Bayne 2010)[^bayne-2010][^schechter-2010][^schechter-2018].
 
 #### 3.1.3 The Switch Model
 
@@ -334,11 +335,7 @@ Brain bisection cases in which, some urge, unified consciousness splits in two m
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-unity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consciousness-unity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consciousness-unity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consciousness-unity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-unity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-unity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-unity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-unity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -346,7 +343,7 @@ Brain bisection cases in which, some urge, unified consciousness splits in two m
 
 ## Related Entries
 
-Brentano, Franz | consciousness | consciousness: neuroscience of | externalism about the mind | Hume, David | James, William | Kant, Immanuel: view of mind and consciousness of self | Leibniz, Gottfried Wilhelm: philosophy of mind | Reid, Thomas
+[Brentano, Franz](../b/brentano.md) | [consciousness](../c/consciousness.md) | [consciousness: neuroscience of](../c/consciousness-neuroscience.md) | [externalism about the mind](../c/content-externalism.md) | [Hume, David](../h/hume.md) | [James, William](../j/james.md) | [Kant, Immanuel: view of mind and consciousness of self](../k/kant-mind.md) | [Leibniz, Gottfried Wilhelm: philosophy of mind](../l/leibniz-mind.md) | [Reid, Thomas](../r/reid.md)
 
 ### Acknowledgments
 
@@ -560,7 +557,7 @@ As of the 2025 revision, Farid Masrour has taken over responsibility for updatin
 
 [^dainton-2005]: Dainton, Barry, 2005, *Stream of Consciousness: Unity and Continuity in Conscious Experience*, 2nd edition, London: Routledge
 
-[^dainton-2010]: –––, 2010, “Temporal Consciousness”, *Stanford Encylopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/fall2010/entries/consciousness-temporal/](https://plato.stanford.edu/archives/fall2010/entries/consciousness-temporal/).
+[^dainton-2010]: –––, 2010, “Temporal Consciousness”, *Stanford Encylopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/fall2010/entries/consciousness-temporal/](../c/consciousness-temporal.md).
 
 [^davidson-1980]: Davidson, Donald, 1980, “Paradoxes of Irrationality”, in Richard Wollheim and James Hopkins (eds.), *Philosophical Essays on Freud*, Cambridge: Cambridge University Press, pages 289–305. Reprinted in Davidson’s 2004 *Problems of Rationality*, Oxford, Oxford University Press, pages 169–188. doi:10.1093/0198237545.003.0011
 

@@ -1,4 +1,5 @@
 # Catharine Trotter Cockburn
+
 **First published Sat Jan 8, 2005; substantive revision Fri Nov 10, 2023**
 
 *Sheridan, Patricia*
@@ -47,19 +48,15 @@ Here again, Cockburn sought to distance herself from Hutcheson’s moral sense t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cockburn). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cockburn/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cockburn&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cockburn/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cockburn" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cockburn/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cockburn&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cockburn/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- De Tommaso, Emilio, 2018, “[Catharine Trotter Cockburn](https://iep.utm.edu/catharine-trotter-cockburn/)”, entry in the *Internet Encyclopedia of Philosophy*.
+* De Tommaso, Emilio, 2018, “[Catharine Trotter Cockburn](https://iep.utm.edu/catharine-trotter-cockburn/)”, entry in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Clarke, Samuel | Locke, John | Scottish Philosophy: in the 18th Century
+[Clarke, Samuel](../c/clarke.md) | [Locke, John](../l/locke.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md)
 
 ## Notes（原文脚注）
 

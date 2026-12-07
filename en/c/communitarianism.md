@@ -1,4 +1,5 @@
 # Communitarianism
+
 **First published Thu Oct 4, 2001; substantive revision Fri Jun 7, 2024**
 
 *Bell, Daniel*
@@ -133,23 +134,19 @@ Overall, though, it must be conceded that communitarianism has lost salience as 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=communitarianism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/communitarianism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=communitarianism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/communitarianism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=communitarianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/communitarianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=communitarianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/communitarianism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- D’Antonio, M., 1994, “[The High-Rise Village: Public Housing Creates a Community in Harlem](https://clinton.presidentiallibraries.us/items/show/89420)”, Washington: The Communitarian Network.
-- [Communitarianism](http://www.britannica.com/EBchecked/topic/1366457/communitarianism), entry in Britannica, primary contribution by Amitai Etzioni.
-- [Communitarianism](https://web.archive.org/web/20120327115550/http://www.cpn.org/tools/dictionary/communitarian.html), entry in the Civic Dictionary at the Civic Practices Network (CPN), prepared by Carmen Sirianni and Lewis Friedland.
-- [The ABCs of Communitarianism](http://www.slate.com/articles/briefing/articles/1996/07/the_abcs_of_communitarianism.single.html), article by Fareed Zakaria at Slate.
-- [What the Communitarians Stand For](http://www.crossroad.to/Quotes/communitarian/niki.htm), compiled by Niki Raapana.
+* D’Antonio, M., 1994, “[The High-Rise Village: Public Housing Creates a Community in Harlem](https://clinton.presidentiallibraries.us/items/show/89420)”, Washington: The Communitarian Network.
+* [Communitarianism](http://www.britannica.com/EBchecked/topic/1366457/communitarianism), entry in Britannica, primary contribution by Amitai Etzioni.
+* [Communitarianism](https://web.archive.org/web/20120327115550/http://www.cpn.org/tools/dictionary/communitarian.html), entry in the Civic Dictionary at the Civic Practices Network (CPN), prepared by Carmen Sirianni and Lewis Friedland.
+* [The ABCs of Communitarianism](http://www.slate.com/articles/briefing/articles/1996/07/the_abcs_of_communitarianism.single.html), article by Fareed Zakaria at Slate.
+* [What the Communitarians Stand For](http://www.crossroad.to/Quotes/communitarian/niki.htm), compiled by Niki Raapana.
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | citizenship | civic humanism | democracy | egalitarianism | globalization | liberalism | nationalism
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [citizenship](../c/citizenship.md) | [civic humanism](../h/humanism-civic.md) | [democracy](../d/democracy.md) | [egalitarianism](../e/egalitarianism.md) | [globalization](../g/globalization.md) | [liberalism](../l/liberalism.md) | [nationalism](../n/nationalism.md)
 
 ### Acknowledgments
 

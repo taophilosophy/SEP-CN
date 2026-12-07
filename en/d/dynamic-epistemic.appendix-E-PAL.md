@@ -2,17 +2,17 @@
 
 > （《dynamic-epistemic》词条补充材料，源：plato.stanford.edu/entries/dynamic-epistemic/appendix-E-PAL.html）
 
-#### Supplement to Dynamic Epistemic Logic
+## Supplement to Dynamic Epistemic Logic
 
 ## Appendix E: Technical details of Public Announcement Logic
 
 In this appendix, we take a closer look at some of the technical details of Public Announcement Logic.
 
-- 1. Schematic validity
-- 2. Expressivity and succinctness
-- 3. Gerbrandy-Groeneveld announcements
-- 4. Consistency-preserving announcements and Arrow Update Logic
-- 5. Arbitrary Public Announcement Logic: quantification over announcements
+* 1\. Schematic validity
+* 2\. Expressivity and succinctness
+* 3\. Gerbrandy-Groeneveld announcements
+* 4\. Consistency-preserving announcements and Arrow Update Logic
+* 5\. Arbitrary Public Announcement Logic: quantification over announcements
 
 ### 1. Schematic validity
 
@@ -60,10 +60,10 @@ This gives us two main reasons to stick with the PAL approach despite the seemin
 
 The model-transforming operation brought about by a public announcement of *F* was defined above as a *world-deleting* operation: delete all non-*F* worlds along with any arrows to or from these worlds. This method of *world-deleting* update was introduced by Plaza (1989, 2007). Gerbrandy and Groeneveld (1997) introduced an alternative *arrow-deleting* method: delete only the arrows pointing to non-*F* worlds. Defining new formulas $[F!_g]G$ with the intended meaning that *G* is true after the Gerbrandy–Groeneveld (GG) announcement of *F*, we are led to the following formal semantics:
 
-- $M,w\models[F!_g]G$ holds if and only if $M[F!_g],w\models G$, where the model $$ M[F!_g] = (W[F!_g],R[F!_g],V[F!_g]) $$ is defined by:
-- $W[F!_g]\coloneqq W$ — retain all worlds,
-- $xR[F!_g]_ay$ if and only if $xR_ay$ and $M,y\models F$ — delete arrows if and only if they point to non-*F* worlds, and
-- $v\in V[F!_g](p)$ if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
+* $M,w\models[F!_g]G$ holds if and only if $M[F!_g],w\models G$, where the model $$ M[F!_g] = (W[F!_g],R[F!_g],V[F!_g]) $$ is defined by:
+* $W[F!_g]\coloneqq W$ — retain all worlds,
+* $xR[F!_g]_ay$ if and only if $xR_ay$ and $M,y\models F$ — delete arrows if and only if they point to non-*F* worlds, and
+* $v\in V[F!_g](p)$ if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
 
 Note that this semantics does not require that the announcement be truthful. That is, since we only delete arrows to non-*F* worlds, we do not run into a difficulty if we want to determine what is true of a non-*F* world *w* after the GG-announcement of *F*: we simply delete arrows to non-*F* worlds (including those pointing to *w*) and then check what is true at *w* in the resulting model. This provides a natural way for us to drop the assumption made for Plaza-style world-deleting announcements that announcements are truthful. While this alternative may have some intuitive appeal, the two approaches turn out to be expressively equivalent: the language of modal logic (ML) with GG-announcements is just as expressive as the language (ML) itself, and hence it follows by the PAL Expressivity Theorem that (ML) with GG-announcements is just as expressive as (ML) with Plaza-announcements (= (PAL)).
 
@@ -77,10 +77,10 @@ The language \\eqref{AUL} of arrow update logic is given by the following gramma
 
 An arrow update *U* describes the following Kripke model-transforming operation: save every *a*-arrow from a world *x* to a world $x'$ if *U* contains an *a*-arrow specification $(F,a,F')$ such that *F* is true at the source world *x* and $F'$ is true at the target world $x'$; delete all other arrows in the model. Formally, this is defined as follows.
 
-- $M,w\models[U]F$ holds if and only if $M*U,w\models F$, where the model $$ M*U=(W*U,R*U,V*U) $$ is defined by:
-- $W*U\coloneqq W$ — retain all worlds,
-- $x(R*U)_ax'$ if and only if $xR_ax'$ and there exists $(G,a,G')\in U$ such that $M,x\models G$ and $M,x'\models G'$ — delete arrows that do not satisfy an arrow specification in *U*, and
-- $v\in V*U(p)$ if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
+* $M,w\models[U]F$ holds if and only if $M*U,w\models F$, where the model $$ M*U=(W*U,R*U,V*U) $$ is defined by:
+* $W*U\coloneqq W$ — retain all worlds,
+* $x(R*U)_ax'$ if and only if $xR_ax'$ and there exists $(G,a,G')\in U$ such that $M,x\models G$ and $M,x'\models G'$ — delete arrows that do not satisfy an arrow specification in *U*, and
+* $v\in V*U(p)$ if and only if $v\in V(p)$ — leave the valuation the same at all worlds.
 
 Using the propositional constant $\top$ for truth, the GG-announcement formula $[F!_g]G$ is equivalent to the \\eqref{AUL}-formula $$ [\{(\top,a,F)\mid a\in\sA\}]G, $$ and the Plaza-announcement formula $[F!]G$ is equivalent to the \\eqref{AUL}-formula $$ F\to[\{(\top,a,F)\mid a\in\sA\}]G. $$ Arrow updates are therefore a generalization of both types of public announcement. Steiner’s (2006) consistency-preserving public announcement with *F* is equivalent to Kooi and Renne's (2011a) “cautious update” with *F*, which is the arrow update $\CaU$ (called ”$\CU$” in Kooi and Renne 2011a) defined by
 
@@ -102,40 +102,40 @@ Of course the conjunction above is not a formula in our language (since it is in
 
 Formally, \\eqref{APAL}-formulas are evaluated by extending the binary truth relation $\models$ between pointed Kripke models and (PAL)-formulas as follows:
 
-- $M,w\models[*!]G$ holds if and only if we have $M,w\models[G!]F$ for all $G\in\text{(ML)}$.
+* $M,w\models[*!]G$ holds if and only if we have $M,w\models[G!]F$ for all $G\in\text{(ML)}$.
 
 Balbiani et al. (2008) obtained a number of results on the relative expressivity of \\eqref{APAL}, (PAL), and (ML).
 
 **Theorem (Balbiani et al. 2008).** Over the class of all pointed $\mathsf{S5}$ Kripke models with agent set $\sA$, we have each of the following.
 
-- If $|\sA|=1$ (i.e., there is only one agent), then \\eqref{APAL}, (PAL), and (ML) are equally expressive.
-- If $|\sA|\gt 1$ (i.e., there is more than one agent), then \\eqref{APAL} is strictly more expressive than both (PAL) and (ML).
+* If $|\sA|=1$ (i.e., there is only one agent), then \\eqref{APAL}, (PAL), and (ML) are equally expressive.
+* If $|\sA|\gt 1$ (i.e., there is more than one agent), then \\eqref{APAL} is strictly more expressive than both (PAL) and (ML).
 
 The axiomatic theory of Arbitrary Public Announcement Logic is a deceptively simple extension of $\mathsf{S5}$ Public Announcement Logic obtained by adding one new axiom and one new rule. However, the proof of completeness is difficult and highly technical. We present the axiomatic theory, state the soundness and completeness results, and present two complexity results.
 
 **The axiomatic theory $\APAL$.**
 
-- Axiom schemes and rules for $\PAL$ based on multi-agent $\mathsf{S5}$.
-- $[*!]F\to[G!]F$ for $G\in\text{(ML)}$ “Arbitrary announcements may be instantiated by specific (ML)-formulas.”
-- Arbitrary Announcement Rule: from $F\to[G!][p!]H$ with *p* not occurring in *F*, *G*, or *H*, infer $F\to[G!][*!]H$. “If *H* obtains after an announcement by an otherwise unused letter *p*, then *H* obtains after an arbitrary announcement.”
+* Axiom schemes and rules for $\PAL$ based on multi-agent $\mathsf{S5}$.
+* $[*!]F\to[G!]F$ for $G\in\text{(ML)}$ “Arbitrary announcements may be instantiated by specific (ML)-formulas.”
+* Arbitrary Announcement Rule: from $F\to[G!][p!]H$ with *p* not occurring in *F*, *G*, or *H*, infer $F\to[G!][*!]H$. “If *H* obtains after an announcement by an otherwise unused letter *p*, then *H* obtains after an arbitrary announcement.”
 
 **$\APAL$ Soundness and Completeness (Balbiani et al. 2008).** $\APAL$ is sound and complete with respect to the collection $\sC_*$ of pointed $\mathsf{S5}$ Kripke models. That is, for each \\eqref{APAL}-formula *F*, we have that $\APAL\vdash F$ if and only if $\sC_*\models F$.
 
 **APAL Complexity.** Let $\sC_{\mathsf{S5}}$ be the class of Kripke models such that each binary accessibility relation is reflexive, transitive, and symmetric.
 
-- The satisfiability problem for \\eqref{APAL} over $\sC_{\mathsf{S5}}$ is undecidable (French and van Ditmarsch 2008).
-- The model checking problem for \\eqref{APAL} over $\sC_{\mathsf{S5}}$ is PSPACE-complete (Balbiani et al. 2008).
+* The satisfiability problem for \\eqref{APAL} over $\sC_{\mathsf{S5}}$ is undecidable (French and van Ditmarsch 2008).
+* The model checking problem for \\eqref{APAL} over $\sC_{\mathsf{S5}}$ is PSPACE-complete (Balbiani et al. 2008).
 
 APAL provides a convenient language for reasoning about Fitch’s paradox (Fitch 1963), which concerns the seemingly strange result that the existence of unknown truths implies not all truths are knowable. Following the suggestion of van Benthem (2004), Balbiani et al. (2008) identify “*F* is knowable by agent *a*” with $\may{*!}[a]F$. This equates “knowability” with “being known after some announcement”. We then may express “all truths are knowable” using the scheme $F\to\may{*!}[a]F$. We note that this scheme is not valid: the formula $p\land\lnot[a]p$ (“*p* is true but *a* does not know it”) is satisfiable but can never be known by *a* (because *a*’s knowledge of the first conjunct *p* implies the negation of the second conjunct $\lnot[a]p$). Therefore, if *p* is a truth unknown to agent *a*, then the formula $p\land\lnot[a]p$ is another truth unknown to agent *a* but agent *a* cannot come to know this lattermost truth. That is, the following assumptions are jointly inconsistent:
 
-- $p\land\lnot[a]p$ — “*p* is an unknown truth.”
-- $F\to\may{*!}[a]F$ for each $F\in\eqref{APAL}$ — “All truths are knowable.”
+* $p\land\lnot[a]p$ — “*p* is an unknown truth.”
+* $F\to\may{*!}[a]F$ for each $F\in\eqref{APAL}$ — “All truths are knowable.”
 
 We refer the reader to the discussions in van Benthem (2004), Balbiani et al. (2008), and Brogaard and Salerno (2012) for further details. Also, for an alternative interpretation of “all truths are knowable” based on the \\eqref{APAL}-formula $\may{*!}([a]F\lor[a]\lnot F)$ (“it is possible for *a* to come to know *whether* *F* is true”), see van Ditmarsch et al. (2012b).
 
 Ågotnes et al. (2010) study a variant of APAL known as “group announcement logic”. In this logic, new modal formulas having the form $\may{B!}F$ for a group $B\subseteq\sA$ of agents express that “the group *B* can make an announcement that makes *F* true”. The semantics of these new formulas is given as follows:
 
-- $M,w\models\may{B!}F$ holds if and only if we have $M,w\models\may{\bigwedge_{a\in B}[a]G_a!}F$ for some function $G:B\to\text{(ML)}$ mapping each agent $a\in B$ to a formula $G_a\in\text{(ML)}$.
+* $M,w\models\may{B!}F$ holds if and only if we have $M,w\models\may{\bigwedge_{a\in B}[a]G_a!}F$ for some function $G:B\to\text{(ML)}$ mapping each agent $a\in B$ to a formula $G_a\in\text{(ML)}$.
 
 That is, to say that $\may{B!}F$ is true means that there is a collection of (ML)-formulas $G_a$, one formula for each agent *a* in the group *B*, such that if each agent knows her formula and this knowledge is then announced, then *F* is true. For details, the reader is referred to Ågotnes et al. (2010).
 

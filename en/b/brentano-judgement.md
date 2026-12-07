@@ -1,4 +1,5 @@
 # Brentano’s Theory of Judgement
+
 **First published Wed Nov 22, 2000; substantive revision Tue Dec 13, 2022**
 
 *Brandl, Johannes L., Textor, Mark*
@@ -305,10 +306,10 @@ We already noted that Brentano’s *Psychology* is not just a book about mental 
 
 To begin with, Brentano challenges the logic contained in the traditional square of opposition. This square is made up of the four categorial propositions:
 
-- A (“All *S* are *P*”),
-- E (“No *S* are *P*”),
-- I (“Some *S* are *P*”), and
-- O (“Some *S* are not *P*”).
+* A (“All *S* are *P*”),
+* E (“No *S* are *P*”),
+* I (“Some *S* are *P*”), and
+* O (“Some *S* are not *P*”).
 
 Among others, the following logical relations have been claimed to hold among these propositions (see Parsons 2017)[^parsons-2017]:
 
@@ -401,11 +402,7 @@ In sum, Brentano’s theory of double-judgement shows why a reduction of all cat
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=brentano-judgement). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/brentano-judgement/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=brentano-judgement&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/brentano-judgement/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=brentano-judgement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/brentano-judgement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=brentano-judgement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/brentano-judgement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -413,7 +410,7 @@ In sum, Brentano’s theory of double-judgement shows why a reduction of all cat
 
 ## Related Entries
 
-assertion | Brentano, Franz | negation | propositions | reism | square of opposition | truth: correspondence theory of
+[assertion](../a/assertion.md) | [Brentano, Franz](../b/brentano.md) | [negation](../n/negation.md) | [propositions](../p/propositions.md) | [reism](../r/reism.md) | [square of opposition](../s/square.md) | [truth: correspondence theory of](../t/truth-correspondence.md)
 
 ## Notes（原文脚注）
 
@@ -601,7 +598,7 @@ For critical discussions and further elaborations of Brentano’s logic reform s
 
 [^parsons-2004]: Parsons, Charles, 2004, “Brentano on Judgment and Truth”, in *The Cambridge Companion to Brentano*, Dale Jacquette (ed.), Cambridge: Cambridge University Press, 168–196. doi:10.1017/CCOL0521809800.008
 
-[^parsons-2017]: Parsons, Terence, 2017, “The Traditional Square of Opposition”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/square/](https://plato.stanford.edu/archives/sum2017/entries/square/)>.
+[^parsons-2017]: Parsons, Terence, 2017, “The Traditional Square of Opposition”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/square/](../s/square.md)>.
 
 [^pietroski-2005]: Pietroski, Paul M., 2005, *Events and Semantic Architecture*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199244300.001.0001
 

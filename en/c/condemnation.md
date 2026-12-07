@@ -1,4 +1,5 @@
 # Condemnation of 1277
+
 **First published Thu Jan 30, 2003; substantive revision Mon Dec 18, 2023**
 
 *Thijssen, Hans*
@@ -91,11 +92,7 @@ Wielockx’s thesis of a separate process against Thomas Aquinas has been genera
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=condemnation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/condemnation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=condemnation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/condemnation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=condemnation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/condemnation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=condemnation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/condemnation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -103,7 +100,7 @@ Wielockx’s thesis of a separate process against Thomas Aquinas has been genera
 
 ## Related Entries
 
-Aquinas, Thomas | faith | Giles of Rome Siger of Brabant
+[Aquinas, Thomas](../a/aquinas.md) | [faith](../f/faith.md) | [Giles of Rome](../g/giles.md) Siger of Brabant
 
 [^anzulewicz-1992]: Anzulewicz, Henryk. “*Eine weitere Überlieferung der Collectio errorum in Anglia et Parisius condemnatorum* im *Ms. lat. fol. 456 der Staatsbibliothek Preussischer Kulturbesitz zu Berlin*,” *Franziskanische Studien*, 74 (1992): 375–99.
 

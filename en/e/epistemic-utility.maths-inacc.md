@@ -2,17 +2,17 @@
 
 > （《epistemic-utility》词条补充材料，源：plato.stanford.edu/entries/epistemic-utility/maths-inacc.html）
 
-#### Supplement to Epistemic Utility Arguments for Epistemic Norms
+## Supplement to Epistemic Utility Arguments for Epistemic Norms
 
 ## Agendas, States of the World, and Probability Functions
 
-- A finite set of propositions forms an *algebra* if (i) it contains a tautology and a contradiction, and (ii) it is closed under negation, conjunction, and disjunction.
-- Given a set of propositions $\mathcal{F}$ a world relative to $\mathcal{F}$ is a function $w : \mathcal{F} \rightarrow \{\mathsf{true}, \mathsf{false}\}$ such that
-- $w(\top) = \mathsf{true}$ if $\top$ is a tautology; $w(\bot) = \mathsf{false}$ if $\bot$ is a contradiction;
-- $w(\neg X) = \mathsf{true}$ iff $w(X) = \mathsf{false}$;
-- $w(X \vee Y) = \mathsf{true}$ iff $w(X) = \mathsf{true}$ or $w(Y) = \mathsf{true} $;
-- $w(X\ \&\ Y) = \mathsf{true}$ iff $w(X) = \mathsf{true}$ and $w(Y) = \mathsf{true} $; We write $\mathcal{W}_\mathcal{F}$ for the set of all worlds relative to $\mathcal{F}$.
-- A function $P : \mathcal{F} \rightarrow [0, 1]$ is a probability function if (i) $P(\top) = 1$ and $P(\bot) = 0$, and (ii) $P(X \vee Y) = P(X) + P(Y)$ whenever $X$ and $Y$ are mutually exclusive.
+* A finite set of propositions forms an *algebra* if (i) it contains a tautology and a contradiction, and (ii) it is closed under negation, conjunction, and disjunction.
+* Given a set of propositions $\mathcal{F}$ a world relative to $\mathcal{F}$ is a function $w : \mathcal{F} \rightarrow \{\mathsf{true}, \mathsf{false}\}$ such that
+* $w(\top) = \mathsf{true}$ if $\top$ is a tautology; $w(\bot) = \mathsf{false}$ if $\bot$ is a contradiction;
+* $w(\neg X) = \mathsf{true}$ iff $w(X) = \mathsf{false}$;
+* $w(X \vee Y) = \mathsf{true}$ iff $w(X) = \mathsf{true}$ or $w(Y) = \mathsf{true} $;
+* $w(X\ \&\ Y) = \mathsf{true}$ iff $w(X) = \mathsf{true}$ and $w(Y) = \mathsf{true} $; We write $\mathcal{W}_\mathcal{F}$ for the set of all worlds relative to $\mathcal{F}$.
+* A function $P : \mathcal{F} \rightarrow [0, 1]$ is a probability function if (i) $P(\top) = 1$ and $P(\bot) = 0$, and (ii) $P(X \vee Y) = P(X) + P(Y)$ whenever $X$ and $Y$ are mutually exclusive.
 
 ## Epistemic Utility Arguments concerning Outright Beliefs
 
@@ -28,7 +28,7 @@ Then the Expectation Theorem for the Lockean Thesis follows from this lemma:
 >
 > 1. If $P(X) \gt \frac{W}{R+W}$, then $P(X) \times R + P(\neg X) \times (-W) \gt 0$.
 > 2. If $P(X) = \frac{W}{R+W}$, then $P(X) \times R + P(\neg X) \times (-W) = 0$.
-
+>
 > **Dominance Theorem for Almost Lockean Completeness**. Suppose $\mathbf{B}$ is a belief set and $0 \leq t \leq 1$ is a threshold. Then the following are equivalent:
 >
 > 1. Relative to any Jamesian epistemic utility function with uniform ratio $t$, $\mathbf{B}$ is not strictly dominated;
@@ -44,8 +44,8 @@ $$ d_{ij} = \left \{ \begin{array}{rl} 1-t & w_i(X_j) = \mathsf{true}\ &\ X_j \i
 
 Then, second, we note that:
 
-- $\mathbf{B}$ is not strictly dominated for any epistemic utility function with uniform ratio $t$ iff there is no vector $\mathbf{x}$ such that $\mathbf{x} \geq 0$ and $\mathbf{D}_t \cdot \mathbf{x} \lt 0$.
-- $\mathbf{B}$ is Almost Lockean Complete with threshold $t$ iff there is a vector $\mathbf{y}$ such that $\mathbf{y} \geq 0$ and $\mathbf{y} \neq 0$ and $\mathbf{y} \cdot \mathbf{D}_t \geq 0$.
+* $\mathbf{B}$ is not strictly dominated for any epistemic utility function with uniform ratio $t$ iff there is no vector $\mathbf{x}$ such that $\mathbf{x} \geq 0$ and $\mathbf{D}_t \cdot \mathbf{x} \lt 0$.
+* $\mathbf{B}$ is Almost Lockean Complete with threshold $t$ iff there is a vector $\mathbf{y}$ such that $\mathbf{y} \geq 0$ and $\mathbf{y} \neq 0$ and $\mathbf{y} \cdot \mathbf{D}_t \geq 0$.
 
 And finally we note the following theorem, known as Farkas’ Lemma, which says that the following are equivalent:
 
@@ -91,8 +91,8 @@ as required.
 
 Then:
 
-- the Dominance Theorem for Probabilism follows from this if we let $\mathcal{X}$ be the set of omniscient credence functions, $V_w$ for $w$ in $\mathcal{W}$, since $\mathcal{P}$ is the closed convex hull of that set;
-- the Chance Dominance Theorem for the General Chance-Credence Norm follows if we let $\mathcal{X}$ be the set of possible chance functions.
+* the Dominance Theorem for Probabilism follows from this if we let $\mathcal{X}$ be the set of omniscient credence functions, $V_w$ for $w$ in $\mathcal{W}$, since $\mathcal{P}$ is the closed convex hull of that set;
+* the Chance Dominance Theorem for the General Chance-Credence Norm follows if we let $\mathcal{X}$ be the set of possible chance functions.
 
 ### Conditionalization
 
@@ -137,8 +137,8 @@ as required.
 
 *Proof sketch for the Dominance Theorem for Partitional Plan Conditionalization*. We'll sketch the proof of (i). Suppose $EU(C, w) = \sum_{X \in \mathcal{F}} s(V_w(X), C(X))$. Then we define a measure of distance from one credence function to another as follows:
 
-- First, given two credences, $p$ and $q$, define $d_s(p, q) = (ps(1, p) - (1-p)s(0,p)) - (ps(1, q) - (1-p)s(0,q))$.
-- Second, given two credence functions, $C, C'$, define $D_s(C, C') = \sum_{X \in \mathcal{F}} d_s(C(X), C'(X))$.
+* First, given two credences, $p$ and $q$, define $d_s(p, q) = (ps(1, p) - (1-p)s(0,p)) - (ps(1, q) - (1-p)s(0,q))$.
+* Second, given two credence functions, $C, C'$, define $D_s(C, C') = \sum_{X \in \mathcal{F}} d_s(C(X), C'(X))$.
 
 Next, since $\mathcal{E}$ is partitional, let $\{E(w) : w \in \mathcal{W}\} = \{E_1, \ldots, E_n\}$. Now suppose $R$ is an available updating plan in $\mathcal{E}$, and write $R_i$ for the credence function it endorses at any world at which $E_i$ is true. Next, write $\mathcal{F} = \{X_1, \ldots, X_m\}$, represent a credence function $C$ by the vector $(C(X_1), \ldots, C(X_m))$, write $C \frown C'$ for the concatenation of $C$ and $C'$, which is $(C(X_1), \ldots, C(X_m), C'(X_1), \ldots, C'(X_m))$, and define
 

@@ -1,4 +1,5 @@
 # Francis Bacon
+
 **First published Tue Dec 2, 2025**
 
 *Peltonen, Markku*
@@ -138,12 +139,7 @@ In his natural historical writings, Bacon spelled out his overall understanding 
 
 Bacon distinguished between two quaternions of matter: the Sulphur and Mercury quaternions. Both tangible and pneumatic matter were also divided into two. In the Sulphur quaternion, tangible substances were subterranean Sulphur and terrestrial inflammable oily substances; pneumatic substances were terrestrial fire (sublunary) and sidereal fire (the heavenly bodies). In the Mercury quaternion the corresponding substances were subterranean mercury and terrestrial non-inflammable watery substance; air (sublunary) and ether (medium of the heavenly bodies). The heavens were divided into three regions: comets and the Moon; the planets and the Sun; and the fixed stars. What distinguished the three regions of the heavens from one another was the potency of sidereal fire. It became stronger the higher you went so that in the region of the fixed stars, it dominated the ether completely.
 
-|   | Sulphur quarternion | Salt quarternion | Mercury quarternion |
-| --- | --- | --- | --- |
-| Tangible substances (with attached spirits) | Sulphur (subterranean) | Salt(s) (subterranean and in organic beings) | Mercury (subterranean) |
-| Oily and oily, inflammable substances (terrestrial) | Juices of animals and plants | Water and “crued” non-inflammable substances (terrestrial) |   |
-| Pneumatic substances | Terrestrial fire (sublunar) | Attached animate and inanimate spirits (intangible bodies) | Air (sublunar) |
-| Sidereal fire (planets) | Heaven of the fixed stars | Ether (interplanetary medium) |   |
+<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="3"> </colgroup> <thead> <tr> <td></td> <th style="line-height: 1.5; font-variant: small-caps">Sulphur <br> quarternion</th> <th style="line-height: 1.5; font-variant: small-caps">Salt <br> quarternion</th> <th style="line-height: 1.5; font-variant: small-caps">Mercury <br> quarternion</th> </tr> </thead> <tbody> <tr> <th rowspan="2" style="line-height: 1.5; background-color: white">Tangible substances (with attached spirits)</th> <td style="line-height: 1.5">Sulphur <br> (subterranean)</td> <td style="line-height: 1.5">Salt(s) <br> (subterranean and in organic beings)</td> <td style="line-height: 1.5">Mercury <br> (subterranean)</td> </tr> <tr> <td style="line-height: 1.5">Oily and oily, <br> inflammable substances <br> (terrestrial)</td> <td style="line-height: 1.5">Juices of animals and plants</td> <td style="line-height: 1.5">Water and &ldquo;crued&rdquo; non-inflammable substances <br> (terrestrial)</td> </tr> <tr> <th rowspan="2" style="line-height: 1.5; background-color: white">Pneumatic substances</th> <td style="line-height: 1.5">Terrestrial fire <br> (sublunar)</td> <td style="line-height: 1.5">Attached animate and inanimate spirits (intangible bodies)</td> <td style="line-height: 1.5">Air <br> (sublunar)</td> </tr> <tr> <td style="line-height: 1.5">Sidereal fire (planets)</td> <td style="line-height: 1.5">Heaven of the fixed stars</td> <td style="line-height: 1.5">Ether (interplanetary medium)</td> </tr> </tbody> </table>
 
 To understand Bacon’s theory of matter in the terrestrial context, we need to pay attention to what have been called “intermediates”. These intermediates were combinations of members from both the Sulphur and Mercury quaternions. In so far as the heaven of the fixed stars was concerned, the intermediate was a combination of sidereal fire and ether, where the former was dominant. On the lowest, subterranean level, the intermediate were salt(s), subterranean, organic beings, combining Sulphur and Mercury.
 
@@ -241,20 +237,16 @@ Many British philosophers paid homage to Bacon in the early nineteenth century w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francis-bacon). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/francis-bacon/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=francis-bacon&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/francis-bacon/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francis-bacon" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/francis-bacon/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=francis-bacon&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/francis-bacon/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Six Degrees of Francis Bacon](http://sixdegreesoffrancisbacon.com/?ids=10000473&min_confidence=60&type=network), a digital reconstruction of the early modern social network
-- Klein, Jürgen, “Francis Bacon”, *Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/francis-bacon/](https://plato.stanford.edu/archives/fall2025/entries/francis-bacon/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francis-bacon).]
+* [Six Degrees of Francis Bacon](http://sixdegreesoffrancisbacon.com/?ids=10000473&min_confidence=60&type=network), a digital reconstruction of the early modern social network
+* Klein, Jürgen, “Francis Bacon”, *Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/francis-bacon/](../f/francis-bacon.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francis-bacon).]
 
 ## Related Entries
 
-Aristotelianism: in the Renaissance | civic humanism | natural philosophy: in the Renaissance | scientific method
+[Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [civic humanism](../h/humanism-civic.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | [scientific method](../s/scientific-method.md)
 
 ### Acknowledgments
 

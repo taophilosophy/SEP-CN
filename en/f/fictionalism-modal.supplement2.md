@@ -2,7 +2,7 @@
 
 > （《fictionalism-modal》词条补充材料，源：plato.stanford.edu/entries/fictionalism-modal/supplement2.html）
 
-#### Supplement to Modal Fictionalism
+## Supplement to Modal Fictionalism
 
 ## Rosen’s Incompleteness Worry
 

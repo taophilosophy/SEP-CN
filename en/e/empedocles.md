@@ -1,4 +1,5 @@
 # Empedocles
+
 **First published Thu Sep 26, 2019; substantive revision Wed Sep 25, 2024**
 
 *Kingsley, K. Scarlett, Parry, Richard*
@@ -317,23 +318,19 @@ Part of this success must be attributed to Empedocles’ reputation as a poet ri
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empedocles). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/empedocles/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=empedocles&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/empedocles/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empedocles" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/empedocles/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=empedocles&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/empedocles/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Parry, Richard, “Empedocles,” *Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/empedocles/](https://plato.stanford.edu/archives/fall2019/entries/empedocles/)>. [This was the previous entry on Empedocles in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empedocles).]
-- [Empedocles of Acragas](https://www.iep.utm.edu/empedocl/), The Internet Encyclopedia of Philosophy
-- [empedocles.acragas](https://sites.google.com/site/empedoclesacragas/bibliography-a-z), authoritative and regularly updated online bibliography, initial development by Tomáš Vítek, and maintained by Jean-Claude Picot.
-- [Bibliography A-Z: Supplement](https://sites.google.com/site/empedoclesacragas/bibliography-a-z-supplement), a supplement to Tomáš Vítek and Jean-Claude Picot bibliography.
-- [Empedocles](http://www.historyofphilosophy.net/empedocles), The History of Philosophy Podcast
+* Parry, Richard, “Empedocles,” *Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/empedocles/](../e/empedocles.md)>. [This was the previous entry on Empedocles in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empedocles).]
+* [Empedocles of Acragas](https://www.iep.utm.edu/empedocl/), The Internet Encyclopedia of Philosophy
+* [empedocles.acragas](https://sites.google.com/site/empedoclesacragas/bibliography-a-z), authoritative and regularly updated online bibliography, initial development by Tomáš Vítek, and maintained by Jean-Claude Picot.
+* [Bibliography A-Z: Supplement](https://sites.google.com/site/empedoclesacragas/bibliography-a-z-supplement), a supplement to Tomáš Vítek and Jean-Claude Picot bibliography.
+* [Empedocles](http://www.historyofphilosophy.net/empedocles), The History of Philosophy Podcast
 
 ## Related Entries
 
-Aristotle | doxography of ancient philosophy | Plato | Presocratic Philosophy | Pythagoras
+[Aristotle](../a/aristotle.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Plato](../p/plato.md) | [Presocratic Philosophy](../p/presocratics.md) | [Pythagoras](../p/pythagoras.md)
 
 [^andolfi-2020]: Andolfi, Ilaria, 2020, “Empedocles *Arbiter Symposii*: Luxury, Political Equality, and Bizzare Dinner Parties in Fifth-century Acragas”, *Histos*, 14: 206–30.
 

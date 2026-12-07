@@ -1,4 +1,5 @@
 # Antoine Arnauld
+
 **First published Sat Jan 27, 2007; substantive revision Fri Nov 5, 2021**
 
 *Kremer, Elmar*
@@ -487,21 +488,17 @@ The citations abbreviation *OA* is identified below, in the first reference of P
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arnauld). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arnauld/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arnauld&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arnauld/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arnauld" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arnauld/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arnauld&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arnauld/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bulletin Cartesien](http://www.cartesius.net).
-- [Société des Amis de Port-Royal](http://www.amisdeportroyal.org/societe/).
-- [Antoine Arnauld](http://www.newadvent.org/cathen/01742a.htm), entry in the *Catholic Encyclopedia*.
+* [Bulletin Cartesien](http://www.cartesius.net).
+* [Société des Amis de Port-Royal](http://www.amisdeportroyal.org/societe/).
+* [Antoine Arnauld](http://www.newadvent.org/cathen/01742a.htm), entry in the *Catholic Encyclopedia*.
 
 ## Related Entries
 
-Aquinas, Thomas | Augustine of Hippo | consciousness: seventeenth-century theories of | Descartes, René | Leibniz, Gottfried Wilhelm | Malebranche, Nicolas | Pascal, Blaise | Port Royal Logic | Reid, Thomas
+[Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [consciousness: seventeenth-century theories of](../c/consciousness-17th.md) | [Descartes, René](../d/descartes.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Pascal, Blaise](../p/pascal.md) | [Port Royal Logic](../p/port-royal-logic.md) | [Reid, Thomas](../r/reid.md)
 
 ### Acknowledgments
 

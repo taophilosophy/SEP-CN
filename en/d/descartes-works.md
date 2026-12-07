@@ -79,19 +79,15 @@ In the above, the Adam and Tannery volumes, *Oeuvres De Descartes*, (11 volumes)
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-works). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-works/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-works&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-works/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-works" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-works/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-works&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-works/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Descartes E Il Seicento](http://www.cartesius.net/), maintained by Giulia Belgioioso (Director, Centro Interdipartmentali Di Studi Su Descartes E Il Seicento), Jean-Robert Armogathe (Centre d’Etudes cartésiennes), and their colleagues A superb website on Descartes
+* [Descartes E Il Seicento](http://www.cartesius.net/), maintained by Giulia Belgioioso (Director, Centro Interdipartmentali Di Studi Su Descartes E Il Seicento), Jean-Robert Armogathe (Centre d’Etudes cartésiennes), and their colleagues A superb website on Descartes
 
 ## Related Entries
 
-Arnauld, Antoine | Descartes, René: epistemology | Descartes, René: modal metaphysics | Descartes, René: ontological argument | Descartes, René: theory of ideas | Desgabets, Robert | Mersenne, Marin
+[Arnauld, Antoine](../a/arnauld.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [Descartes, René: theory of ideas](../d/descartes-ideas.md) | [Desgabets, Robert](../d/desgabets.md) | [Mersenne, Marin](../m/mersenne.md)
 
 ### Acknowledgments
 

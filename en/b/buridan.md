@@ -1,4 +1,5 @@
 # John Buridan
+
 **First published Mon May 13, 2002; substantive revision Wed Jan 24, 2024**
 
 *Zupko, Jack*
@@ -141,22 +142,18 @@ It is also in Buridan’s moral psychology that we find the most plausible expla
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buridan). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/buridan/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=buridan&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/buridan/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buridan" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buridan/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buridan&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buridan/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[John Buridan, Commentary On Aristotle’s Ethics, Book 10: Collation Of Early Edition And Manuscripts](http://www.humanities.mq.edu.au/Ockham/wburlat.html),”, translated by R. J. Kilcullen (Macquarie University), 1996.
-- Spade, See Paul Vincent, 1980, “[Why Don’t Mediaeval Logicians Ever Tell Us What They’re Doing? Or, What Is This, A Conspiracy?](https://scholarworks.iu.edu/dspace/bitstream/handle/2022/18941/Conspiracy.pdf)”, manuscript available online.
-- [Mediaeval Logic and Philosophy](http://www.pvspade.com/Logic/) (maintained by Paul Vincent Spade, Indiana University)
-- [Late Medieval and Early Modern Intellectual History](http://www.humanities.mq.edu.au/Ockham/) (maintained by R. J. Kilcullen, Macquarie University)
+* “[John Buridan, Commentary On Aristotle’s Ethics, Book 10: Collation Of Early Edition And Manuscripts](http://www.humanities.mq.edu.au/Ockham/wburlat.html),”, translated by R. J. Kilcullen (Macquarie University), 1996.
+* Spade, See Paul Vincent, 1980, “[Why Don’t Mediaeval Logicians Ever Tell Us What They’re Doing? Or, What Is This, A Conspiracy?](https://scholarworks.iu.edu/dspace/bitstream/handle/2022/18941/Conspiracy.pdf)”, manuscript available online.
+* [Mediaeval Logic and Philosophy](http://www.pvspade.com/Logic/) (maintained by Paul Vincent Spade, Indiana University)
+* [Late Medieval and Early Modern Intellectual History](http://www.humanities.mq.edu.au/Ockham/) (maintained by R. J. Kilcullen, Macquarie University)
 
 ## Related Entries
 
-insolubles [= *insolubilia*] | medieval philosophy | medieval philosophy: literary forms of | modality: medieval theories of | Nicholas of Autrecourt [de Altricuria, Autricuria, Ultricuria, Autricort] | Ockham [Occam], William | Peter of Spain [= Petrus Hispanus] | *sophismata* [= sophisms] | syllogism: medieval theories of | terms, properties of: medieval theories of | universals: the medieval problem of
+[insolubles \[= *insolubilia*\]](../i/insolubles.md) | [medieval philosophy](../m/medieval-philosophy.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [modality: medieval theories of](../m/modality-medieval.md) | [Nicholas of Autrecourt \[de Altricuria, Autricuria, Ultricuria, Autricort\]](../a/autrecourt.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 ## Notes（原文脚注）
 
@@ -172,7 +169,7 @@ insolubles [= *insolubilia*] | medieval philosophy | medieval philosophy: litera
 
 [^note-6]: There is also a commentary on Aristotle’s *Politics* mistakenly attributed to Buridan, which is actually the work of Nicholas of Vaudemont, a late fourteenth-century Parisian Arts Master who was influenced by Buridan. See Flüeler 1992 (Vol. 1, 132–68) and Courtenay 2004b.
 
-[^note-7]: For discussion of Peter of Spain and the teachings of the *Summulae logicales*, see the entry on Peter of Spain (Petrus Hispanus) in this *Encyclopedia*.
+[^note-7]: For discussion of Peter of Spain and the teachings of the *Summulae logicales*, see the entry on [Peter of Spain](../p/peter-spain.md) (Petrus Hispanus) in this *Encyclopedia*.
 
 [^note-8]: By the beginning of the fourteenth century, arts masters were no longer teaching grammar at the University of Paris. The last arts master known to have composed a treatise on grammar is Radulphus Brito (d. 1320). What appears to have happened is that the teaching of grammar was gradually taken over by quasi-independent colleges and other schools that grew up on the periphery of the university.
 
@@ -190,7 +187,7 @@ insolubles [= *insolubilia*] | medieval philosophy | medieval philosophy: litera
 
 [^note-15]: For discussion, see Spade 1982 (192–3), Ashworth 1999 (753–4).
 
-[^note-16]: Thus, Peter of Spain: “Simple supposition is the taking [*acceptio*] of a common term for the universal thing signified by it” (Peter of Spain: Tractatus (called afterwards ‘*Summulae logicales*’), ed. L. M. de Rijk (Assen: van Gorcum, 1972): 81). Early terminist logicians, it should be mentioned, did not all agree about the divisions of supposition. Peter, for example, does not mention material supposition, though William of Sherwood includes it in his *Introductiones in logicam*, 5.2 (Norman Kretzmann, *William of Sherwood’s ‘Introduction to Logic’* (Minneapolis: University of Minnesota Press, 1966): 107). See also the entry on Peter of Spain (Petrus Hispanus) in this *Encyclopedia*.
+[^note-16]: Thus, Peter of Spain: “Simple supposition is the taking [*acceptio*] of a common term for the universal thing signified by it” (Peter of Spain: Tractatus (called afterwards ‘*Summulae logicales*’), ed. L. M. de Rijk (Assen: van Gorcum, 1972): 81). Early terminist logicians, it should be mentioned, did not all agree about the divisions of supposition. Peter, for example, does not mention material supposition, though William of Sherwood includes it in his *Introductiones in logicam*, 5.2 (Norman Kretzmann, *William of Sherwood’s ‘Introduction to Logic’* (Minneapolis: University of Minnesota Press, 1966): 107). See also the entry on [Peter of Spain](../p/peter-spain.md) (Petrus Hispanus) in this *Encyclopedia*.
 
 [^note-17]: William of Ockham, *Summa logicae* I.68; OPh I: 207. For nominalists such as Ockham, personal supposition offers a guide to ontology, since a term can supposit personally only for what exists *per se*.
 
@@ -202,17 +199,17 @@ insolubles [= *insolubilia*] | medieval philosophy | medieval philosophy: litera
 
 [^note-21]: See Spade 1980 [Other Internet Resources].
 
-[^note-22]: Hughes (1989, 97)[^hughes-1989]. See also the entry on medieval theories of modality in this *Encyclopedia*.
+[^note-22]: Hughes (1989, 97)[^hughes-1989]. See also the entry on [medieval theories of modality](../m/modality-medieval.md) in this *Encyclopedia*.
 
-[^note-23]: See Knuuttila 1991 (487); Lagerlund 2000 (162–4). See also Knuuttila 1982, (355–7), and medieval theories of modality, in this *Encyclopedia*.
+[^note-23]: See Knuuttila 1991 (487); Lagerlund 2000 (162–4). See also Knuuttila 1982, (355–7), and [medieval theories of modality](../m/modality-medieval.md), in this *Encyclopedia*.
 
-[^note-24]: See the entry on literary forms of medieval philosophy, in this *Encyclopedia*.
+[^note-24]: See the entry on [literary forms of medieval philosophy](../m/medieval-literary.md), in this *Encyclopedia*.
 
-[^note-25]: A typical list of positions can be found, e.g., in the *Insolubilia* of Thomas Bradwardine, which was written in the 1320s. See the entry on insolubles in this *Encyclopedia*.
+[^note-25]: A typical list of positions can be found, e.g., in the *Insolubilia* of Thomas Bradwardine, which was written in the 1320s. See the entry on [insolubles](../i/insolubles.md) in this *Encyclopedia*.
 
 [^note-26]: Another solution, which concedes that Socrates’s proposition “is true and false at the same time,” is rejected as sacrificing too much. The problem with this theory is that it makes it impossible to give the contradictory of Socrates’s proposition, which means that it has no proper coordinates in Aristotelian logical space.
 
-[^note-27]: This is effectively Thomas Bradwardine’s solution to the Liar (see the entry on insolubles in this *Encyclopedia*). But it was not without precedent. Among the others who defended Buridan’s solution would have been Bonaventure, who, in the course of discussing one of Augustine’s arguments for the existence of God (*Soliloquies* I.15)—i.e., that if no truth exists, then some truth exists; and if some truth exists, a First Truth exists—records the objection that the first inference fails because no proposition can entail its own contradictory. Bonaventure agrees, but adds the following qualification: “one must understand that an affirmative proposition makes a two-fold assertion, one which asserts the predicate of the subject, and the other which asserts that the proposition is true … Contradiction is concerned with the first type of assertion, not the second. So when it is said that no truth exists [*nulla veritas est*], this proposition, insofar as it denies the predicate of the subject, does not imply its opposite, which is that some truth exists. But insofar as it asserts itself to be true, it implies that some truth exists [*infert aliquam veritatem esse*]” (*Quaestiones disputatae de mysterio Trinitatis*, q. 1, a. 1, ad 5; Latin text excerpted in Spade (1975, 53)). For other advocates of this solution, see Spade 1982 (249).
+[^note-27]: This is effectively Thomas Bradwardine’s solution to the Liar (see the entry on [insolubles](../i/insolubles.md) in this *Encyclopedia*). But it was not without precedent. Among the others who defended Buridan’s solution would have been Bonaventure, who, in the course of discussing one of Augustine’s arguments for the existence of God (*Soliloquies* I.15)—i.e., that if no truth exists, then some truth exists; and if some truth exists, a First Truth exists—records the objection that the first inference fails because no proposition can entail its own contradictory. Bonaventure agrees, but adds the following qualification: “one must understand that an affirmative proposition makes a two-fold assertion, one which asserts the predicate of the subject, and the other which asserts that the proposition is true … Contradiction is concerned with the first type of assertion, not the second. So when it is said that no truth exists [*nulla veritas est*], this proposition, insofar as it denies the predicate of the subject, does not imply its opposite, which is that some truth exists. But insofar as it asserts itself to be true, it implies that some truth exists [*infert aliquam veritatem esse*]” (*Quaestiones disputatae de mysterio Trinitatis*, q. 1, a. 1, ad 5; Latin text excerpted in Spade (1975, 53)). For other advocates of this solution, see Spade 1982 (249).
 
 [^note-28]: Cf. Buridan’s earlier claim that contradiction requires not only the logical form of contradiction, but the speaker’s intention (S 9.7, 2ⁿᵈ sophism: 943).
 
@@ -234,7 +231,7 @@ insolubles [= *insolubilia*] | medieval philosophy | medieval philosophy: litera
 
 [^note-37]: For this reason as well, Buridan never tries to compare the methods of philosophy and theology, let alone to suggest how the former might be subsumed by the latter. He is aware of the possibility of rapprochement between the two sides, if only by its absence from the Parisian scene: “it seems to me that this question [about whether it is possible for demonstration to cross disciplinary lines] is difficult first because there has been exceedingly little discussion between the philosophers and the doctors [of theology], and second because it touches on the means of distinguishing the sciences, and it is even more difficult to assign whence, and in what way, the sciences originally received their distinction” (*QAnPo* I.23).
 
-[^note-38]: See the entry on the medieval problems of universals in this *Encyclopedia*, especially sections 8–10.
+[^note-38]: See the entry on the [medieval problems of universals](../u/universals-medieval.md) in this *Encyclopedia*, especially sections 8–10.
 
 [^note-39]: Buridan’s allusions to Plato on universals are fairly typical: see, e.g., QM VII.15: 50va-vb, and de Rijk (1992)[^rijk-1992]. On other topics, however, he is sometimes suspicious about whether a position handed down as Plato’s is in fact Plato’s. For example, after disposing of an argument introduced “on the authority of Plato” for the role of separate substances in the generation of living things, he concludes, “and so in this way Plato’s opinion is destroyed—if he in fact had an opinion of the sort we have ascribed to him” (QM VII.9: 47ra). For discussion of Buridan and Plato, see Schönberger (1994, 292–95)[^schönberger-1994].
 

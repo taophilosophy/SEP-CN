@@ -1,4 +1,5 @@
 # Higher-Order Theories of Consciousness
+
 **First published Tue Apr 3, 2001; substantive revision Fri Jan 9, 2026**
 
 *Carruthers, Peter, Gennaro, Rocco*
@@ -267,21 +268,17 @@ This issue also has important implications for whether or not animals and infant
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-higher). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consciousness-higher/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consciousness-higher&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consciousness-higher/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-higher" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-higher/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-higher&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-higher/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Saxe, Rebecca, unpublished, “[The Right Temporo-Parietal Junction: A Specific Brain Region for Thinking about Thoughts](https://saxelab.mit.edu/wp-content/uploads/2018/11/Saxe_RTPJChapter.pdf)”, unpublished manuscript, 2010.
-- [Bibliography on Higher-Order Theories of Consciousness](https://philpapers.org/browse/higher-order-theories-of-consciousness), at PhilPapers.
-- [Cognitive Science E-print Archive](https://web-archive.southampton.ac.uk/cogprints.org/)
+* Saxe, Rebecca, unpublished, “[The Right Temporo-Parietal Junction: A Specific Brain Region for Thinking about Thoughts](https://saxelab.mit.edu/wp-content/uploads/2018/11/Saxe_RTPJChapter.pdf)”, unpublished manuscript, 2010.
+* [Bibliography on Higher-Order Theories of Consciousness](https://philpapers.org/browse/higher-order-theories-of-consciousness), at PhilPapers.
+* [Cognitive Science E-print Archive](https://web-archive.southampton.ac.uk/cogprints.org/)
 
 ## Related Entries
 
-animal: consciousness | consciousness | consciousness: and intentionality | consciousness: representational theories of
+[animal: consciousness](../c/consciousness-animal.md) | [consciousness](../c/consciousness.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [consciousness: representational theories of](../c/consciousness-representational.md)
 
 ### Acknowledgments
 

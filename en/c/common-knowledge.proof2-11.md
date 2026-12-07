@@ -2,7 +2,7 @@
 
 > （《common-knowledge》词条补充材料，源：plato.stanford.edu/entries/common-knowledge/proof2-11.html）
 
-#### Supplement to Common Knowledge
+## Supplement to Common Knowledge
 
 ## Proof of Proposition 2.11
 
@@ -11,7 +11,7 @@
 **Proof**. (Cubitt and Sugden 2003)
 
 | 1. | $\mathbf{R}_i A$ | (from RCI and the assumption that $A$ holds) |
-| --- | --- | --- |
+| -- | ---------------- | -------------------------------------------- |
 | 2. | $A \indi \mathbf{R}_j A$ | (RCI2) |
 | 3. | $A \indi x$ | (RCI3) |
 | 4. | $\mathbf{R}_i x$ | (from 1 and 3, using CS1) |

@@ -1,4 +1,5 @@
 # Emotional Responses to Fiction
+
 **First published Wed Feb 21, 2024**
 
 *Tullmann, Katie*
@@ -250,21 +251,17 @@ Further reading: Bantinaki 2012; Contesi 2016; Gaut 1993; Friend 2007; Schwarz 2
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fiction-emotion-response). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fiction-emotion-response/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fiction-emotion-response&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fiction-emotion-response/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fiction-emotion-response" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fiction-emotion-response/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fiction-emotion-response&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fiction-emotion-response/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Tugendstein, Gabriel Thomas, 2022, [“What should we do about problematic characters and their bad fans?”](https://aestheticsforbirds.com/2022/09/08/immoral-characters-and-bad-fans/), blog post at *Aesthetics for Birds*
-- Willard, Mary Beth, 2019, [“Reclaiming the Paradox of Fiction”](https://debatesinaesthetics.org/reclaiming-the-paradox-of-fiction/), *Debates in Aesthetics*, Vol. 14.
-- Schneider, Steven, [“The Paradox of Fiction”](https://iep.utm.edu/fict-par/), entry at the *Internet Encyclopedia of Philosophy*.
+* Tugendstein, Gabriel Thomas, 2022, [“What should we do about problematic characters and their bad fans?”](https://aestheticsforbirds.com/2022/09/08/immoral-characters-and-bad-fans/), blog post at *Aesthetics for Birds*
+* Willard, Mary Beth, 2019, [“Reclaiming the Paradox of Fiction”](https://debatesinaesthetics.org/reclaiming-the-paradox-of-fiction/), *Debates in Aesthetics*, Vol. 14.
+* Schneider, Steven, [“The Paradox of Fiction”](https://iep.utm.edu/fict-par/), entry at the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-aesthetic experience | aesthetics: and cognitive science | emotion | empathy | fiction | fiction: fictional entities | film, philosophy of | imagination | imaginative resistance
+[aesthetic experience](../a/aesthetic-experience.md) | [aesthetics: and cognitive science](../a/aesthetics-cogsci.md) | [emotion](../e/emotion.md) | [empathy](../e/empathy.md) | [fiction](../f/fiction.md) | [fiction: fictional entities](../f/fictional-entities.md) | [film, philosophy of](../f/film.md) | [imagination](../i/imagination.md) | [imaginative resistance](../i/imaginative-resistance.md)
 
 [^adair-2019]: Adair, Heather V., 2019, “Updating Thought Theory: Emotion and the Non‐Paradox of Fiction”, *Pacific Philosophical Quarterly*, 100(4): 1055–1073. doi:10.1111/papq.12294
 
@@ -618,7 +615,7 @@ aesthetic experience | aesthetics: and cognitive science | emotion | empathy | f
 
 [^tullmann-2014]: Tullmann, Katherine and Wesley Buckwalter, 2014, “Does the Paradox of Fiction Exist?”, *Erkenntnis*, 79(4): 779–796. doi:10.1007/s10670-013-9563-z
 
-[^tuna-2020]: Tuna, Emine Hande, 2020, “Imaginative Resistance”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/imaginative-resistance/](https://plato.stanford.edu/archives/sum2020/entries/imaginative-resistance/)>.
+[^tuna-2020]: Tuna, Emine Hande, 2020, “Imaginative Resistance”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/imaginative-resistance/](../i/imaginative-resistance.md)>.
 
 [^van-2013]: Van Leeuwen, Neil, 2013, “The Meanings of ‘Imagine’ Part I: Constructive Imagination”, *Philosophy Compass*, 8(3): 220–230. doi:10.1111/j.1747-9991.2012.00508.x
 

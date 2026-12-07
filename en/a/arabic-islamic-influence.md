@@ -1,4 +1,5 @@
 # Influence of Arabic and Islamic Philosophy on the Latin West
+
 **First published Fri Sep 19, 2008; substantive revision Wed Dec 3, 2025**
 
 *Hasse, Dag Nikolaus*
@@ -189,22 +190,18 @@ In 1277, several philosophical theses concerning human happiness and the good li
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-influence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-influence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-influence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-influence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-influence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-influence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-influence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-influence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Arabic and Latin Glossary](https://algloss.de.dariah.eu/), edited by Dag Nikolaus Hasse et alii.
-- [Arabic and Latin Corpus](http://arabic-latin-corpus.philosophie.uni-wuerzburg.de/), edited by Dag Nikolaus Hasse et alii.
-- [Rediscovery Channel: Translations into Latin](https://historyofphilosophy.net/latin-translations), podcast by Peter Adamson, at History of Philosophy Without Any Gaps.
-- [Interview with Charles Burnett and Dag N. Hasse on Arabic-Latin Translations](https://historyofphilosophy.net/translations-burnett-hasse), at History of Philosophy Without Any Gaps.
+* [Arabic and Latin Glossary](https://algloss.de.dariah.eu/), edited by Dag Nikolaus Hasse et alii.
+* [Arabic and Latin Corpus](http://arabic-latin-corpus.philosophie.uni-wuerzburg.de/), edited by Dag Nikolaus Hasse et alii.
+* [Rediscovery Channel: Translations into Latin](https://historyofphilosophy.net/latin-translations), podcast by Peter Adamson, at History of Philosophy Without Any Gaps.
+* [Interview with Charles Burnett and Dag N. Hasse on Arabic-Latin Translations](https://historyofphilosophy.net/translations-burnett-hasse), at History of Philosophy Without Any Gaps.
 
 ## Related Entries
 
-al-Farabi | Albert the Great [= Albertus Magnus] | Aquinas, Thomas | Arabic and Islamic Philosophy, special topics in: essence and existence | Arabic and Islamic Philosophy, special topics in: eternity and time | Arabic and Islamic Philosophy, special topics in: intentions and intentionality | Aristotelianism: in the Renaissance | avicenna | Book of Causes [= *Liber de causis*] | Buridan, John [Jean] | causation: in Arabic and Islamic thought | condemnation of 1277 | Duns Scotus, John | Ficino, Marsilio | Giles of Rome | happiness | Henry of Ghent | Ibn Rushd [Averroes] | Latin Averroism | miracles | Neoplatonism | Pomponazzi, Pietro | prophecy | Siger of Brabant | soul, ancient theories of | William of Auvergne
+[al-Farabi](../a/al-farabi.md) | [Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Aquinas, Thomas](../a/aquinas.md) | [Arabic and Islamic Philosophy, special topics in: essence and existence](../a/arabic-islamic-essence.md) | Arabic and Islamic Philosophy, special topics in: eternity and time | Arabic and Islamic Philosophy, special topics in: intentions and intentionality | [Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | avicenna | Book of Causes [= *Liber de causis*] | [Buridan, John \[Jean\]](../b/buridan.md) | [causation: in Arabic and Islamic thought](../a/arabic-islamic-causation.md) | [condemnation of 1277](../c/condemnation.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Ficino, Marsilio](../f/ficino.md) | [Giles of Rome](../g/giles.md) | [happiness](../h/happiness.md) | [Henry of Ghent](../h/henry-ghent.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | Latin Averroism | [miracles](../m/miracles.md) | [Neoplatonism](../n/neoplatonism.md) | [Pomponazzi, Pietro](../p/pomponazzi.md) | [prophecy](../p/prophecy.md) | Siger of Brabant | [soul, ancient theories of](../a/ancient-soul.md) | [William of Auvergne](../w/william-auvergne.md)
 
 [^aertsen-1996]: Aertsen, J. A., 1996, *Medieval Philosophy and the Transcendentals: the Case of Thomas Aquinas*, Leiden: Brill.
 

@@ -1,4 +1,5 @@
 # The Emotions in Early Chinese Philosophy
+
 **First published Mon Dec 6, 2021; substantive revision Tue Feb 3, 2026**
 
 *Seok, Bongrae*
@@ -140,15 +141,15 @@ Although *qing* does not always mean emotions and feelings in many Chinese texts
 
 The following lists show the general scope of emotions in early Chinese philosophy and how these emotions are compared against Western categories of emotions such as those of Descartes’s (1648 [1989]) list of passions and Ekman’s (1999)[^ekman-1999] basic emotions.
 
-- *Liji* (禮記 9.18) (Fourth Century BCE) 喜怒哀懼愛惡欲 joy, anger, sadness, fear, love, disliking (hate), and liking (desire).
-- *Xunzi* (荀子 17.4, 22.2) (Third Century BCE) 好惡喜怒哀樂 liking, disliking (hate), joy, anger, sadness, pleasure
-- *Xunzi* (荀子 22.5) (Third Century BCE) 說故喜怒哀樂愛惡欲 persuasions and reasons, joy and anger, sadness and pleasure, love and dislike (hate), liking (desire)
-- *Zhuangzi* (莊子 2.2) (Third Century BCE) 喜怒哀樂 慮嘆變 慹 姚佚啟態 joy, anger, grief, delight, worry, regret, fickleness, inflexibility, modesty, willfulness, candor, insolence
-- *Xing Zi Ming Chu* (性自命出 Human Nature Comes from the Heaven’s Decree, 1.1) (Fourth Century BCE) 喜怒哀悲 joy, anger, sadness, sorrow
-- *Neiyei* (內業 *Inward Training*; Roth 1999: 51)[^roth-1999] (Fourth Century BCE) 憂樂喜怒欲利 worry, pleasure, joy, anger, desire, profit (material interest)
-- *Bai Hu Tong* (白虎通 8.2) (First Century CE) 喜怒哀樂愛惡 joy, anger, sadness, pleasure, love, disliking (hate)
-- *The Passions of the Soul* (*Les Passions de l’âme*) (Descartes 1649)[^descartes-1649] wonder, love, hatred, desire, joy, sadness
-- “Basic Emotions” (Ekman 1999)[^ekman-1999] joy, anger, sadness, fear, disgust, surprise
+* *Liji* (禮記 9.18) (Fourth Century BCE) 喜怒哀懼愛惡欲 joy, anger, sadness, fear, love, disliking (hate), and liking (desire).
+* *Xunzi* (荀子 17.4, 22.2) (Third Century BCE) 好惡喜怒哀樂 liking, disliking (hate), joy, anger, sadness, pleasure
+* *Xunzi* (荀子 22.5) (Third Century BCE) 說故喜怒哀樂愛惡欲 persuasions and reasons, joy and anger, sadness and pleasure, love and dislike (hate), liking (desire)
+* *Zhuangzi* (莊子 2.2) (Third Century BCE) 喜怒哀樂 慮嘆變 慹 姚佚啟態 joy, anger, grief, delight, worry, regret, fickleness, inflexibility, modesty, willfulness, candor, insolence
+* *Xing Zi Ming Chu* (性自命出 Human Nature Comes from the Heaven’s Decree, 1.1) (Fourth Century BCE) 喜怒哀悲 joy, anger, sadness, sorrow
+* *Neiyei* (內業 *Inward Training*; Roth 1999: 51)[^roth-1999] (Fourth Century BCE) 憂樂喜怒欲利 worry, pleasure, joy, anger, desire, profit (material interest)
+* *Bai Hu Tong* (白虎通 8.2) (First Century CE) 喜怒哀樂愛惡 joy, anger, sadness, pleasure, love, disliking (hate)
+* *The Passions of the Soul* (*Les Passions de l’âme*) (Descartes 1649)[^descartes-1649] wonder, love, hatred, desire, joy, sadness
+* “Basic Emotions” (Ekman 1999)[^ekman-1999] joy, anger, sadness, fear, disgust, surprise
 
 These lists demonstrate that ancient Chinese philosophers used categories of emotions that are comparable to those of Western philosophy and psychology. In his *The Passions of the Soul* (*Les Passions de l’âme*), Descartes (1649)[^descartes-1649] designates six primitive passions (i.e., aroused, excited, or reactive states of the mind): wonder, love, hatred, desire, joy, and sadness. Except wonder, one can see his primitive passions in early Chinese texts. Ekman’s (1999)[^ekman-1999] list of the basic emotions (emotions that are universally perceived and recognized across cultures and societies, i.e., joy, anger, sadness, fear, disgust, surprise) also overlap substantially with those of early Chinese philosophers. Although the notion of *qing* is quite idiosyncratic and polysemous, the individuation of emotions in early Chinese philosophy seems comparable to that of Western philosophy and psychology.
 
@@ -186,30 +187,30 @@ In other words, *xi nu*, according to Eifring (2019)[^eifring-2019], is a collec
 
 These lists of emotions do not appear in ancient Chinese texts before the Warring States period such as oracle bone inscriptions (甲骨文, *jiaguwen*) and bronze script of the Shang dynasty (second millennium BCE). They began to show up in the mid to late Warring states period. For example, the *Analects* and the *Mencius*, although they discuss affective states of the mind, do not list emotions in the form of *xi nu* (喜怒) or *xi nu ai le* (喜怒哀樂). The *Xunzi* and the *Zhuangzi*, however, list emotions in various forms that include *xi nu ai le* (喜怒哀樂) (Bruya 2003; Eifring 2019; Harbsmeier 2004; Puett 2004)[^bruya-2003][^eifring-2019][^harbsmeier-2004][^puett-2004]. Harbsmeier (2004: 70)[^harbsmeier-2004] reports that terms that refer to emotions such as *xi* (喜 joy), *nu* (怒 anger), *ai* (哀 sadness), *ju* (懼 fear), *ai* (愛 love), *wu* (惡 disliking), and *yu* (欲 desire) are not used in ancient Chinese oracle bone inscriptions. (For example, *xi* [喜] was only used as a proper name but not as a name for an emotion.) He also lists the following terms and points out that they are “absent in oracle bones and gradually emerge in the bronze, bamboo and silk inscriptions of later times” (Harbsmeier 2004: 70)[^harbsmeier-2004].
 
-- *xin* 心 heart [heart-mind]
-- *si* 思 think of, long for
-- *nian* 念 think about
-- *zhi* 志 ambition, aspiration
-- *shen* 愼 be careful about
-- *zhong* 忠 impartial, honest
-- *gong* 恭 respect
-- *ci* 慈 be loving
-- *wu* 悟 understand
-- *wei* 慰 console
-- *mu* 慕 admire
-- *xu* 恤 show compassion
-- *yu* 愚 be stupid
-- *dai* 怠 be lazy
-- *wang* 忘 forget
-- *huo* 惑 be confused
-- *ji* 忌 resent
-- *yuan* 怨 resent
-- *nu* 怒 be angry
-- *hui* 悔 regret
-- *bei* 悲 be sad
-- *gan* 感 be moved
-- *kong* 恐 be terrified
-- *lian* 憐 love
+* *xin* 心 heart [heart-mind]
+* *si* 思 think of, long for
+* *nian* 念 think about
+* *zhi* 志 ambition, aspiration
+* *shen* 愼 be careful about
+* *zhong* 忠 impartial, honest
+* *gong* 恭 respect
+* *ci* 慈 be loving
+* *wu* 悟 understand
+* *wei* 慰 console
+* *mu* 慕 admire
+* *xu* 恤 show compassion
+* *yu* 愚 be stupid
+* *dai* 怠 be lazy
+* *wang* 忘 forget
+* *huo* 惑 be confused
+* *ji* 忌 resent
+* *yuan* 怨 resent
+* *nu* 怒 be angry
+* *hui* 悔 regret
+* *bei* 悲 be sad
+* *gan* 感 be moved
+* *kong* 恐 be terrified
+* *lian* 憐 love
 
 The absence of these terms in the ancient Chinese inscriptions, as Harbsmeier (2004)[^harbsmeier-2004] explains, do not imply that ancient Chinese had no conceptions of emotions or other psychological states. Nor does it mean that these terms were not used in ancient China outside the record keeping purposes of the inscriptions. It simply means that the conception and the public discourse of emotions (including writing and compiling texts with these psychological terms) had been changed and new terms had been developed in ancient China, specifically during the Warring States period. It is important to note that some of the terms in this list (such as “to be lazy” and “to be terrified”) are related to behavioral or embodied states, i.e., states that are experienced by or manifested in the body. That is, in ancient Chinese texts, the domain of the mind is not limited to the internal or representational states. It is extended to bodily states as well.
 
@@ -472,29 +473,25 @@ The chapter and section numbers of the primary sources of early Chinese texts us
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotions-chinese). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emotions-chinese/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emotions-chinese&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/emotions-chinese/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotions-chinese" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emotions-chinese/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emotions-chinese&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emotions-chinese/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ancient Chinese Civilization: Bibliography of Materials in Western Languages](https://www.academia.edu/37490636/Ancient_Chinese_Civilization_Bibliography_of_Materials_in_Western_Languages) (Paul Goldin)
-- [Chad Hansen’s Chinese Philosophy Pages](https://philosophy.hku.hk/ch/) (Chad Hansen)
-- [China Related Links ](http://sangle.web.wesleyan.edu/china.html) (Stephen Angle)
-- [Chinese Philosophy Etext Archive ](http://sangle.web.wesleyan.edu/etext/)(Stephen Angle)
-- [Chinese Philosophy Links ](http://cjfraser.net/links/)(Chris Fraser)
-- [Chinese Philosophy, Overview of Topics ](https://iep.utm.edu/chin-ovr/) (Ronnie Littlejohn) Internet Encyclopedia of Philosophy
-- [Chinese Philosophy and Thought ](http://www.chinaknowledge.de/Literature/Religion/philosophy.html) (Ulrich Theobald) An Encyclopaedia on Chinese History, Literature and Art
-- [Chinese Text Projects ](https://ctext.org/) (Donald Sturgeon)
-- [Resources for East Asian Language and Thought](http://www.acmuller.net/) (Charles Muller)
-- [Theories of Emotion ](https://iep.utm.edu/emotion/) (Gregory Johnson) Internet Encyclopedia of Philosophy
-- [Role of Emotions in Classical Chinese Medicine ](https://www.thehealingorder.com/blog/all-disease-comes-from-heart-pivotal-role-classical-chinese-medicine) (Heiner Fruehauf)
+* [Ancient Chinese Civilization: Bibliography of Materials in Western Languages](https://www.academia.edu/37490636/Ancient_Chinese_Civilization_Bibliography_of_Materials_in_Western_Languages) (Paul Goldin)
+* [Chad Hansen’s Chinese Philosophy Pages](https://philosophy.hku.hk/ch/) (Chad Hansen)
+* [China Related Links ](http://sangle.web.wesleyan.edu/china.html) (Stephen Angle)
+* [Chinese Philosophy Etext Archive ](http://sangle.web.wesleyan.edu/etext/)(Stephen Angle)
+* [Chinese Philosophy Links ](http://cjfraser.net/links/)(Chris Fraser)
+* [Chinese Philosophy, Overview of Topics ](https://iep.utm.edu/chin-ovr/) (Ronnie Littlejohn) Internet Encyclopedia of Philosophy
+* [Chinese Philosophy and Thought ](http://www.chinaknowledge.de/Literature/Religion/philosophy.html) (Ulrich Theobald) An Encyclopaedia on Chinese History, Literature and Art
+* [Chinese Text Projects ](https://ctext.org/) (Donald Sturgeon)
+* [Resources for East Asian Language and Thought](http://www.acmuller.net/) (Charles Muller)
+* [Theories of Emotion ](https://iep.utm.edu/emotion/) (Gregory Johnson) Internet Encyclopedia of Philosophy
+* [Role of Emotions in Classical Chinese Medicine ](https://www.thehealingorder.com/blog/all-disease-comes-from-heart-pivotal-role-classical-chinese-medicine) (Heiner Fruehauf)
 
 ## Related Entries
 
-Chinese Philosophy: epistemology | Chinese Philosophy: ethics | Chinese Philosophy: metaphysics | Chinese Philosophy: mind (heart-mind) | Chinese Philosophy: Mohism | comparative philosophy: Chinese and Western | Confucius | Daoism | emotion | emotion: 17th and 18th century theories of | Laozi | Mencius | Xunzi Zhuangzi |
+[Chinese Philosophy: epistemology](../c/chinese-epistemology.md) | [Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: metaphysics](../c/chinese-metaphysics.md) | [Chinese Philosophy: mind (heart-mind)](../c/chinese-mind.md) | [Chinese Philosophy: Mohism](../m/mohism.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [emotion](../e/emotion.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Laozi](../l/laozi.md) | [Mencius](../m/mencius.md) | [Xunzi](../x/xunzi.md) [Zhuangzi](../z/zhuangzi.md) |
 
 [^chan-1963]: Chan, Wing-Tsit (ed.), 1963, *A Source Book in Chinese Philosophy*, Princeton, NJ: Princeton University Press.
 

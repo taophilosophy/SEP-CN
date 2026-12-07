@@ -1,4 +1,5 @@
 # Peter Abelard
+
 **First published Tue Aug 3, 2004; substantive revision Fri Jul 31, 2026**
 
 *King, Peter, Arlig, Andrew*
@@ -31,54 +32,54 @@ The dates of composition and even the number of Abelard’s writings remain larg
 
 The first category consists of Abelard’s works on *dialectic*—works concerned with logic, philosophy of language, metaphysics, and philosophy of mind. His two masterworks are:
 
-- *Logica* ‘*ingredientibus*’, “Logic” (starting with the words ‘To those beginning…’).
-- *Dialectica*, “Dialectic.”
+* *Logica* ‘*ingredientibus*’, “Logic” (starting with the words ‘To those beginning…’).
+* *Dialectica*, “Dialectic.”
 
 Both of these works follow the pattern of the *logica vetus*, the “old logic” inherited from antiquity: Porphyry’s introduction to Aristotle, the *Isagoge*; Aristotle’s *Categories* and *On Interpretation*; Boethius’s *Introduction to the Categorical Syllogism*, *Categorical Syllogisms*, *Hypothetical Syllogisms*, *On Topical Difference*, and *On Division*. Abelard’s works cover the material presented in the old logic, though they do so in different ways. His *Logica* ‘*ingredientibus*’ is a close textual commentary on the old logic, though only some of it survives, namely the commentaries on the *Isagoge*, the *Categories*, *On Interpretation*, and *On Topical Differences*; his *Dialectica* is an independent treatise on dialectic that treats the same material thematically, though neither the beginning (covering the *Isagoge* and the start of the *Categories*) nor the ending (on division and definition) have been preserved. In addition, there are four lesser works on dialectic:
 
-- *Introductiones parvulorum*, “Introductory Logic.”
-- *Logica* ‘*nostrorum petitioni sociorum*’, “Logic” (starting with the words ‘At the request of our friends…’).
-- *Tractatus de intellectibus*, “A Treatise on Understandings.”
-- *Sententiae secundum Magistrum Petrum*, “Master Peter’s Views.”
+* *Introductiones parvulorum*, “Introductory Logic.”
+* *Logica* ‘*nostrorum petitioni sociorum*’, “Logic” (starting with the words ‘At the request of our friends…’).
+* *Tractatus de intellectibus*, “A Treatise on Understandings.”
+* *Sententiae secundum Magistrum Petrum*, “Master Peter’s Views.”
 
 The first of these is a series of elementary commentaries on the old logic (though again not completely preserved); their simple level has led some scholars to think they must come from early in Abelard’s career, others to deny that they are Abelard’s work at all. Second, the *Logica* ‘*nostrorum petitioni sociorum*’ is something of a work-in-progress: it assumes knowledge of Abelard’s earlier *Logica* ‘*ingredientibus*’ and discusses advanced points not dealt with there, but for long stretches it is also a straightforward paraphrase of or commentary on Porphyry’s *Isagoge*; it has textual parallels with some of Abelard’s other works and shows some knowledge of theology. The third work deals with concepts, or ‘understandings’, from both the point of view of logic (roughly as providing the meanings of terms) and from the point of view of the philosophy of mind (as vehicles for mental content). The last work may be no more than a report of some of Abelard’s lectures, and is concerned with logical and metaphysical puzzles about wholes and parts.
 
 The second category consists of Abelard’s works on ethics:
 
-- *Ethica seu Scito teipsum*, “Ethics, or, Know Yourself.”
-- *Collationes*, “Conversations” a.k.a. *Dialogus inter Philosophum, Iudaeum, et Christianum*, “The Dialogue of a Philosopher with a Jew and a Christian”.
+* *Ethica seu Scito teipsum*, “Ethics, or, Know Yourself.”
+* *Collationes*, “Conversations” a.k.a. *Dialogus inter Philosophum, Iudaeum, et Christianum*, “The Dialogue of a Philosopher with a Jew and a Christian”.
 
 The *Ethics* offers an analysis of moral worth and the degree of praise or blame that should attach to agents and their actions; it breaks off at the beginning of the second book. The *Conversations* is a pair of debates (among characters who appear to Abelard in a dream) over the nature of happiness and the supreme good: the Philosopher, who claims to follow only natural reason, first debates with the Jew, who follows the Old Law; the Philosopher then debates the Christian, who defends Christian ethics from a philosophical point of view. Abelard also wrote a slight work of practical advice for his son:
 
-- *Carmen ad Astralabium*, “Poem for Astralabe.”
+* *Carmen ad Astralabium*, “Poem for Astralabe.”
 
 Moral advice and edifying sentiments are found in this series of distichs.
 
 The third category consists of Abelard’s works of philosophical theology. His three main works are devoted to a philosophical analysis of the Trinity, the several versions representing successive stages of his thought and his attempts at orthodoxy (each rewritten several times):
 
-- *Theologia* ‘*summi boni*’. “Theology” (that begins with the words ‘The highest good…’).
-- *Theologia christiana*, “Christian Theology.”
-- *Theologia* ‘*scholarium*’, “Theology” (that begins with the words ‘In the schools…’).
+* *Theologia* ‘*summi boni*’. “Theology” (that begins with the words ‘The highest good…’).
+* *Theologia christiana*, “Christian Theology.”
+* *Theologia* ‘*scholarium*’, “Theology” (that begins with the words ‘In the schools…’).
 
 The first version of the *Theology* seems to have been the work condemned at the Council of Soisssons, the last the work condemned at the Council of Sens. In addition to these three works, in which problems in philosophical theology are treated thematically, Abelard also wrote several commentaries:
 
-- *Expositio orationis dominicae*, “Analysis of the Lord’s Prayer.”
-- *Expositio symboli Apostolorum*, “Analysis of the Apostle’s Creed.”
-- *Expositio fidei in symbolum Athanasii*, “Analysis of Faith in the Athanasian Creed.”
-- *Hexaëmeron*, “Commentary on *Genesis* 1–2:25.”
-- *Commentaria in Epistolam Pauli ad Romanos*, “Commentary on St. Paul’s Letter to the Romans.”
+* *Expositio orationis dominicae*, “Analysis of the Lord’s Prayer.”
+* *Expositio symboli Apostolorum*, “Analysis of the Apostle’s Creed.”
+* *Expositio fidei in symbolum Athanasii*, “Analysis of Faith in the Athanasian Creed.”
+* *Hexaëmeron*, “Commentary on *Genesis* 1–2:25.”
+* *Commentaria in Epistolam Pauli ad Romanos*, “Commentary on St. Paul’s Letter to the Romans.”
 
 The first three commentaries are brief, but Abelard’s discussions of the first verses of *Genesis* and of Paul’s letter are extensive and detailed (the latter also relevant to Abelard’s ethical theory). Abelard also took up questions about faith and reason in a short work:
 
-- *Soliloquium*, “Soliloquy.”
+* *Soliloquium*, “Soliloquy.”
 
 This brief inner dialogue, modelled on Augustine’s *Soliloquies*, has “Peter” talking things over with “Abelard.” Theological questions of a more practical nature were raised by Héloïse in a series of questions she asked on her behalf and on behalf of the nuns of the Paraclete:
 
-- *Problemata Heloïssae cum Petri Abaelardi solutionibus*, “Héloïse’s Problem-List (with Abelard’s Solutions).”
+* *Problemata Heloïssae cum Petri Abaelardi solutionibus*, “Héloïse’s Problem-List (with Abelard’s Solutions).”
 
 Practical issues are also addressed in Abelard’s sermons, hymns, and lamentations (*planctus*). Finally, Abelard composed an extremely influential theological work that contains no theoretical speculation at all:
 
-- *Sic et non*, “For and Against.”
+* *Sic et non*, “For and Against.”
 
 Abelard assembles a series of 158 questions, each of which is furnished with patristic citations that imply a positive answer (*sic*) to the question and other patristic citations implying a negative answer (*non*). Abelard does not attempt to harmonize these apparently inconsistent remarks, but in his preface he lays down rules for proper hermeneutic investigation: look for ambiguity, check the surrounding context, draw relevant distinctions, and the like.
 
@@ -246,26 +247,22 @@ Now for the payoff. Abelard deploys his theory of identity to shed light on the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abelard). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/abelard/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=abelard&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/abelard/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abelard" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/abelard/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=abelard&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/abelard/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Pierre Abelard of Le Pallet](https://www.abelard.org/abelard/abel-hi.htm) (information and short biography)
-- [Abelard’s Logic and the Origins of Nominalism](http://www.ontology.co/abelard.htm), by Raul Corazzon, which includes an annotated bibliography.
-- [Peter Abelard](http://justus.anglican.org/resources/bio/142.html), by James E. Kiefer.
-- [Prologue](http://www.fordham.edu/halsall/source/Abelard-SicetNon-Prologue.html) to Abelard’s *Sic et non*, by W.J. Lewis (and S. Barney), online at the Internet History Sourcebooks Project (Fordham).
-- [First Lecture on Abelard](https://webarchive.nla.gov.au/wayback/20120503141653/http://pandora.nla.gov.au/pan/98441/20120504-0000/www.humanities.mq.edu.au/Ockham/x52t05.html) and [Second Lecture on Abelard](https://webarchive.nla.gov.au/wayback/20120503141653/http://pandora.nla.gov.au/pan/98441/20120504-0000/www.humanities.mq.edu.au/Ockham/x52t06.html), by R. J. Kilcullen (Politics and International Relations, Macquarie University).
-- [Some older print editions and manuscripts](https://gallica.bnf.fr/accueil/?mode=desktop) (Gallica (gallica.bnf.fr), the website of the Bibliothèque nationale de France, now has images of several older print editions (including Cousin’s still valuable editions) and a few manuscripts, which in some cases are the only known surviving copies of those works)
-- [Logicalia Medievalia](https://pric.unive.it/projects/logicalia-medievalia/home#c2459), website maintained by Caterina Tarlazzi (Ca’ Foscari University of Venice), which aims to draw together recent research on Latin logical texts before 1220 with particular attention to research on William of Champeaux and Peter Abelard.
-- [Medieval Philosophy Digital Resources](https://siepm-digitalresources.bc.edu/), a repository of on-line resources curated by Jen-Luc Solere and Nicola Polloni for the International Society for the Study of Medieval Philosophy (SIEPM). Includes links to several sites that house many of Abelard’s works in electronic format as well as other useful resources.
+* [Pierre Abelard of Le Pallet](https://www.abelard.org/abelard/abel-hi.htm) (information and short biography)
+* [Abelard’s Logic and the Origins of Nominalism](http://www.ontology.co/abelard.htm), by Raul Corazzon, which includes an annotated bibliography.
+* [Peter Abelard](http://justus.anglican.org/resources/bio/142.html), by James E. Kiefer.
+* [Prologue](http://www.fordham.edu/halsall/source/Abelard-SicetNon-Prologue.html) to Abelard’s *Sic et non*, by W.J. Lewis (and S. Barney), online at the Internet History Sourcebooks Project (Fordham).
+* [First Lecture on Abelard](https://webarchive.nla.gov.au/wayback/20120503141653/http://pandora.nla.gov.au/pan/98441/20120504-0000/www.humanities.mq.edu.au/Ockham/x52t05.html) and [Second Lecture on Abelard](https://webarchive.nla.gov.au/wayback/20120503141653/http://pandora.nla.gov.au/pan/98441/20120504-0000/www.humanities.mq.edu.au/Ockham/x52t06.html), by R. J. Kilcullen (Politics and International Relations, Macquarie University).
+* [Some older print editions and manuscripts](https://gallica.bnf.fr/accueil/?mode=desktop) (Gallica (gallica.bnf.fr), the website of the Bibliothèque nationale de France, now has images of several older print editions (including Cousin’s still valuable editions) and a few manuscripts, which in some cases are the only known surviving copies of those works)
+* [Logicalia Medievalia](https://pric.unive.it/projects/logicalia-medievalia/home#c2459), website maintained by Caterina Tarlazzi (Ca’ Foscari University of Venice), which aims to draw together recent research on Latin logical texts before 1220 with particular attention to research on William of Champeaux and Peter Abelard.
+* [Medieval Philosophy Digital Resources](https://siepm-digitalresources.bc.edu/), a repository of on-line resources curated by Jen-Luc Solere and Nicola Polloni for the International Society for the Study of Medieval Philosophy (SIEPM). Includes links to several sites that house many of Abelard’s works in electronic format as well as other useful resources.
 
 ## Related Entries
 
-Alberic of Paris | Aristotle, General Topics: logic | John of Salisbury | mereology: medieval | relations: medieval theories of | syllogism: medieval theories of | universals: the medieval problem of | William of Champeaux
+[Alberic of Paris](../a/alberic-paris.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [John of Salisbury](../j/john-salisbury.md) | [mereology: medieval](../m/mereology-medieval.md) | [relations: medieval theories of](../r/relations-medieval.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md) | [universals: the medieval problem of](../u/universals-medieval.md) | [William of Champeaux](../w/william-champeaux.md)
 
 [^carmen-1987]: *Carmen ad Astralabium*. Edited by J. M. A. Rubingh-Bosscher in *Peter Abelard: Carmen ad Astralabium, a Critical Edition*. Groningen: phil. diss. Rijksuniversiteit 1987.
 

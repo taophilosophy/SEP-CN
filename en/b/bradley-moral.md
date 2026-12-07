@@ -1,9 +1,10 @@
 # Bradley’s Moral Philosophy
+
 **First published Wed Mar 6, 2024**
 
 *Babushkina, Dina, Crossley, David*
 
-[*Editor’s Note: The following entry replaces and includes material from the former entry titled [Bradley’ Moral and Political Philosophy](https://plato.stanford.edu/archives/win2023/entries/bradley-moral-political/).*]
+[*Editor’s Note: The following entry replaces and includes material from the former entry titled [Bradley’ Moral and Political Philosophy](../b/bradley-moral-political.md).*]
 
 F.H. Bradley’s moral philosophy remains a source for debates among the historians of philosophy; its rich—and under-researched—material has much to offer not only to the history of philosophy but also to contemporary normative ethics and meta-ethics (especially moral psychology). Luckily, after a period of neglect, there is a revival of interest in Bradley’s ethics. New attempts are made to reconstruct and reinterpret his ideas, giving them a well-deserved place within the current debates.
 
@@ -177,20 +178,16 @@ The core of Bradley’s argument is the claim that we cannot conclude anything a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bradley-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bradley-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bradley-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bradley-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bradley-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bradley-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bradley-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bradley-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Legacy of British Idealism](https://people.stfx.ca/wsweet/idealism-legacy.htm), webpage put together by Will Sweet (St. Francis Xavier University).
-- [Collingwood and British Idealism Studies](https://www.ingentaconnect.com/content/imp/col) [A list of back issues of the journal; the articles themselves are behind a pay wall.]
+* [The Legacy of British Idealism](https://people.stfx.ca/wsweet/idealism-legacy.htm), webpage put together by Will Sweet (St. Francis Xavier University).
+* [Collingwood and British Idealism Studies](https://www.ingentaconnect.com/content/imp/col) [A list of back issues of the journal; the articles themselves are behind a pay wall.]
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | Bradley, Francis Herbert | character, moral | childhood, the philosophy of | consequentialism | ethics: deontological | ethics: virtue | free will | Green, Thomas Hill | hedonism | Hegel, Georg Wilhelm Friedrich | idealism | intentionality | Kant, Immanuel: moral philosophy | Mill, John Stuart | perfectionism, in moral and political philosophy | Sidgwick, Henry
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Bradley, Francis Herbert](../b/bradley.md) | [character, moral](../m/moral-character.md) | [childhood, the philosophy of](../c/childhood.md) | [consequentialism](../c/consequentialism.md) | [ethics: deontological](../e/ethics-deontological.md) | [ethics: virtue](../e/ethics-virtue.md) | [free will](../f/freewill.md) | [Green, Thomas Hill](../g/green.md) | [hedonism](../h/hedonism.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [idealism](../i/idealism.md) | [intentionality](../i/intentionality.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Mill, John Stuart](../m/mill.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [Sidgwick, Henry](../s/sidgwick.md)
 
 [^appearance-1893]: *Appearance and Reality: A Metaphysical Essay*, Oxford: Clarendon, 1893; second edition, 1897. [[*Appearance and Reality*, second edition, available online](https://archive.org/details/appearanceandrea00braduoft/page/n9/mode/2up)]
 

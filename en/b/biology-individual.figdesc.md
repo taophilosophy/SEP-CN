@@ -2,7 +2,7 @@
 
 > （《biology-individual》词条补充材料，源：plato.stanford.edu/entries/biology-individual/figdesc.html）
 
-#### Supplement to Biological Individuals
+## Supplement to Biological Individuals
 
 ## Long descriptions for some figures in Biological Individuals
 
@@ -26,16 +26,16 @@ Figure 3 is like figure 2 except that a dotted line encloses all the Organism re
 
 Figure 4 is a diagram of a three dimensional space using a Cartesian coordinate system with axes:
 
-- B (for Bottleneck),
-- G (for Reproductive specialization (germ/soma), and
-- I (for Overall integration).
+* B (for Bottleneck),
+* G (for Reproductive specialization (germ/soma), and
+* I (for Overall integration).
 
 A cube is drawn connecting the unit points of (B,G,I) , i.e., (0,0,0) through (1,1,1). Eight small spheres representing examples are inside this cube. The table below gives information on the examples.
 
 *Examples with coordinates*
 
 | Example | B | G | I |
-| --- | --- | --- | --- |
+| ------- | - | - | - |
 | Buffalo herd | 0 | 0 | 0 |
 | Sponge | 0 | 0 | .5 |
 | Slime mold | 0 | .5 | .5 |
@@ -51,15 +51,15 @@ Figure 2, figure 3, and figures 5 and 6 are based on the same overall plan.
 
 Figures 5 and 6 are like figure 3 except that a dot-dash line encloses parts of all the regions created in figure 3 except the dotted line enclosed bit of the original right region (“Some groups of organisms” and “Living agents”). The region delimited by the dot-dash line is labeled “Darwinian (evolutionary) individuals”. Each of the nine subregions is numbered, and, in figure 6, the associated table gives examples for each. The table as a list is repeated below with a description of which subregion:
 
-- Region 1, inside both “Organisms” [hereafter Organisms] (and therefore also “Living agent” [hereafter Living]) and “Darwinian individuals” [hereafter Darwin] : example is a Fruit fly
-- Region 2, inside both “Some parts of organisms” [hereafter Parts] and Darwin but not in Living: example is a Gene
-- Region 3, inside both “Some groups of organisms” [hereafter Groups] and Darwin but not Living: example is an Eusocial insect colony
-- Region 4, inside Parts but not Living nor Darwin: Example is Lysosome
-- Region 5, inside Groups but not Living nor Darwin: Examples are Clades (such as Bryophyta)
-- Region 6, inside Parts and Living but not Darwin: Example is a Heart
-- Region 7, inside Groups and Living but not Darwin: Example is a Coral reef
-- Region 8, inside Parts and Living and Darwin: Example is a Virus
-- Region 9, inside Organisms and Living but not Darwin: Example is Squid+*Vibrio* bacteria
+* Region 1, inside both “Organisms” [hereafter Organisms] (and therefore also “Living agent” [hereafter Living]) and “Darwinian individuals” [hereafter Darwin] : example is a Fruit fly
+* Region 2, inside both “Some parts of organisms” [hereafter Parts] and Darwin but not in Living: example is a Gene
+* Region 3, inside both “Some groups of organisms” [hereafter Groups] and Darwin but not Living: example is an Eusocial insect colony
+* Region 4, inside Parts but not Living nor Darwin: Example is Lysosome
+* Region 5, inside Groups but not Living nor Darwin: Examples are Clades (such as Bryophyta)
+* Region 6, inside Parts and Living but not Darwin: Example is a Heart
+* Region 7, inside Groups and Living but not Darwin: Example is a Coral reef
+* Region 8, inside Parts and Living and Darwin: Example is a Virus
+* Region 9, inside Organisms and Living but not Darwin: Example is Squid+*Vibrio* bacteria
 
 In the text, regions 1, 2, and 3 are referred to as the lower half; regions 4 and 5 as outermost regions to the left and right; and regions 6 and 7 as the upper half.
 
@@ -67,10 +67,10 @@ In the text, regions 1, 2, and 3 are referred to as the lower half; regions 4 an
 
 Figure 7 has two diagrams, 7a and 7b. Each diagram is a quadrant. In both the y-axis is labeled from “less cooperation” (below) to “more cooperation” (above) and the x-axis from “more conflict” (left) to “less conflict” (right). For this description the quadrants are:
 
-- first quadrant (more cooperation and less conflict or above right)
-- second quadrant (more cooperation and more conflict or above left)
-- third quadrant (less cooperation and more conflict or below left)
-- fourth quadrant (less cooperation and more conflict or below right)
+* first quadrant (more cooperation and less conflict or above right)
+* second quadrant (more cooperation and more conflict or above left)
+* third quadrant (less cooperation and more conflict or below left)
+* fourth quadrant (less cooperation and more conflict or below right)
 
 In both diagrams various labeled dots are spread across the four quadrants.
 
@@ -79,7 +79,7 @@ In diagram 7A, the overall title is “Groups of cells” and the table below li
 *Examples with quadrant and coordinates*
 
 | Example | Quadrant | x-coordinate | y-coordinate |
-| --- | --- | --- | --- |
+| ------- | -------- | ------------ | ------------ |
 | Tasmanian devil | first | 7 | 30 |
 | *Plasmodium* in mosquito | first | 5 | 7 |
 | *Myxococcus* | first | 18 | 7 |
@@ -103,7 +103,7 @@ In diagram 7B, the overall title is “Groups of multi-cellular individuals” a
 *Examples with quadrant and coordinates*
 
 | example | quadrant | x-coordinate | y-coordinate |
-| --- | --- | --- | --- |
+| ------- | -------- | ------------ | ------------ |
 | albatross mates | first | 6 | 16 |
 | *Melipona* bee | first | 3 | 23 |
 | honeybee | first | 22 | 26 |

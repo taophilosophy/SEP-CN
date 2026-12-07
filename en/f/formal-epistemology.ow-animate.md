@@ -2,7 +2,7 @@
 
 > （《formal-epistemology》词条补充材料，源：plato.stanford.edu/entries/formal-epistemology/ow-animate.html）
 
-#### Supplement to Formal Epistemology
+## Supplement to Formal Epistemology
 
 ## Example of polarization in the O’Connor-Weatherall model
 

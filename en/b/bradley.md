@@ -143,11 +143,7 @@ In Bradley’s often rhapsodic descriptions of the Absolute, a conception of the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bradley). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bradley/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bradley&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bradley/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bradley" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bradley/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bradley&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bradley/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -155,7 +151,7 @@ In Bradley’s often rhapsodic descriptions of the Absolute, a conception of the
 
 ## Related Entries
 
-Bosanquet, Bernard | Bradley, Francis Herbert: moral philosophy | Frege, Gottlob | Green, Thomas Hill | Hegel, Georg Wilhelm Friedrich | Lotze, Hermann | McTaggart, John M. E. | monism | Moore, George Edward | Russell, Bertrand | truth: identity theory of
+[Bosanquet, Bernard](../b/bosanquet.md) | [Bradley, Francis Herbert: moral philosophy](../b/bradley-moral.md) | [Frege, Gottlob](../f/frege.md) | [Green, Thomas Hill](../g/green.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [McTaggart, John M. E.](../m/mctaggart.md) | [monism](../m/monism.md) | [Moore, George Edward](../m/moore.md) | [Russell, Bertrand](../r/russell.md) | [truth: identity theory of](../t/truth-identity.md)
 
 [^ethical-1876]: *Ethical Studies*, London: Oxford University Press, 1876; second edition, with notes: London: Oxford University Press, 1927.
 

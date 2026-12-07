@@ -1,4 +1,5 @@
 # Dynamic Epistemic Logic
+
 **First published Fri Jun 24, 2016**
 
 *Baltag, Alexandru, Renne, Bryan*
@@ -21,10 +22,10 @@ Public Announcement Logic (PAL) is the modal logic study of knowledge, belief, a
 
 Cheryl thought a second and said, “I’m not going to tell you, but I’ll give you some clues”. She wrote down a list of 10 dates:
 
-- May 15, May 16, May 19
-- June 17, June 18
-- July 14, July 16
-- August 14, August 15, August 17
+* May 15, May 16, May 19
+* June 17, June 18
+* July 14, July 16
+* August 14, August 15, August 17
 
 “My birthday is one of these”, she said.
 
@@ -32,9 +33,9 @@ Then Cheryl whispered in Albert’s ear the month—and only the month—of her 
 
 “Can you figure it out now?” she asked Albert.
 
-- Albert: I don’t know when your birthday is, but I know Bernard doesn’t know either.
-- Bernard: I didn’t know originally, but now I do.
-- Albert: Well, now I know too!
+* Albert: I don’t know when your birthday is, but I know Bernard doesn’t know either.
+* Bernard: I didn’t know originally, but now I do.
+* Albert: Well, now I know too!
 
 When is Cheryl’s birthday?
 
@@ -46,9 +47,9 @@ When is Cheryl’s birthday?
 
 Referee then does as promised. The following dialogue then takes place:
 
-- Mr. S: I know that you don’t know the numbers.
-- Mr. L: Ah, but now I do know them.
-- Mr. S: And so do I!
+* Mr. S: I know that you don’t know the numbers.
+* Mr. L: Ah, but now I do know them.
+* Mr. S: And so do I!
 
 What are the numbers?
 
@@ -70,14 +71,14 @@ $$\begin{gather*} F \ccoloneqq p \mid F \wedge F \mid \neg F \mid [a]F \mid [F!]
 
 Semantically, the formula $[F!]G$ is interpreted in a Kripke model as follows: to say that $[F!]G$ is true means that, whenever *F* is true, *G* is true after we eliminate all not-*F* possibilities (and all arrows to and from these possibilities). This makes sense: since the public announcement of *F* is completely trustworthy, all agents respond by collectively eliminating all non-*F* possibilities from consideration. So to see what obtains after a public announcement of *F* occurs, we eliminate the non-*F* worlds and then see what is true in the resulting situation. Formally, $\eqref{PAL}$-formulas are evaluated as an extension of the binary truth relation $\models$ between pointed Kripke models and \\eqref{ML}-formulas (defined in [Appendix A](dynamic-epistemic.appendix-A-kripke.md)) as follows: given a Kripke model $M=(W,R,V)$ and a world $w\in W$,
 
-- $M,w\models p$ holds if and only if $w\in V(p)$;
-- $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$;
-- $M,w\models\lnot F$ holds if and only if $M,w\not\models F$;
-- $M,w\models[a]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_av$; and
-- $M,w \models [F!]G$ holds if and only if we have that $M,w \not\models F$ or that $M[F!],w \models G$, where the model $$ M[F!] = (W[F!],R[F!],V[F!]) $$ is defined by:
-- $W[F!] \coloneqq \{ v \in W \mid M,v \models F\}$ — retain only the worlds where *F* is true,
-- $xR[F!]_ay$ if and only if $xR_ay$ — leave arrows between remaining worlds unchanged, and
-- $v \in V[F!](p)$ if an only if $v \in V(p)$ — leave the valuation the same at remaining worlds.
+* $M,w\models p$ holds if and only if $w\in V(p)$;
+* $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$;
+* $M,w\models\lnot F$ holds if and only if $M,w\not\models F$;
+* $M,w\models[a]F$ holds if and only if $M,v\models F$ for each *v* satisfying $wR_av$; and
+* $M,w \models [F!]G$ holds if and only if we have that $M,w \not\models F$ or that $M[F!],w \models G$, where the model $$ M[F!] = (W[F!],R[F!],V[F!]) $$ is defined by:
+* $W[F!] \coloneqq \{ v \in W \mid M,v \models F\}$ — retain only the worlds where *F* is true,
+* $xR[F!]_ay$ if and only if $xR_ay$ — leave arrows between remaining worlds unchanged, and
+* $v \in V[F!](p)$ if an only if $v \in V(p)$ — leave the valuation the same at remaining worlds.
 
 Note that the formula $[F!]G$ is vacuously true if *F* is false: the announcement of a false formula is inconsistent with our assumption of truthful announcements, and hence every formula follows after a falsehood is announced (*ex falso quodlibet*). It is worth remarking that the dual announcement operator $\may{F!}$ defined by
 
@@ -91,10 +92,10 @@ See [Appendix C](dynamic-epistemic.appendix-C-relations.md) for the definition o
 
 **Public Announcement Closure Theorem.** Let $M=(W,R,V)$ be a Kripke model and *F* be a formula true at at least one world in *W*.
 
-- If $R_a$ is reflexive, then so is $R[F!]_a$.
-- If $R_a$ is transitive, then so is $R[F!]_a$.
-- If $R_a$ is Euclidean, then so is $R[F!]_a$.
-- If $R_a$ is serial and Euclidean, then so is $R[F\land\bigwedge_{x\in\sA}\may{x} F!]_a$.
+* If $R_a$ is reflexive, then so is $R[F!]_a$.
+* If $R_a$ is transitive, then so is $R[F!]_a$.
+* If $R_a$ is Euclidean, then so is $R[F!]_a$.
+* If $R_a$ is serial and Euclidean, then so is $R[F\land\bigwedge_{x\in\sA}\may{x} F!]_a$.
 
 The Public Announcement Closure Theorem tells us that reflexivity, transitivity, and Euclideanness are always closed under the public announcement operation. Seriality is in general not; however, if seriality comes with Euclideanness, then public announcements of formulas of the form $F\land\bigwedge_{x\in\sA}\may{x} F$ (read, “*F* is true and consistent with each agent’s knowledge”) preserve both seriality and Euclideanness. Therefore, if we wish to study classes of models that are serial, then, to make use of the above theorem, we will need to further restrict to models that are both serial and Euclidean and we will need to restrict the language of public announcements so that all announcement formulas have this form. (One could also restrict to another form, so long as public announcements of this form preserve seriality over some class $\sC$ of serial models.) Restricting the language \\eqref{PAL} by requiring that public announcements have the form $F\land\bigwedge_{x\in\sA}\may{x} F$ leads to the language \\eqref{sPAL} of *serial* Public Announcement Logic, which we may use when interested in serial and Euclidean Kripke models.
 
@@ -104,9 +105,9 @@ Given a class of Kripke models satisfying certain properties and a modal logic $
 
 **PAL-friendly theory.** To say that a logic $\L$ is *PAL-friendly* means we have the following:
 
-- $\L$ is a normal multi-modal logic in the language \\eqref{ML} (i.e., with modals $[a]$ for each agent $a\in\sA$),
-- there is a class of Kripke models $\sC$ such that $\L$ is sound and complete with respect to the collection of pointed Kripke models based on models in $\sC$, and
-- there is a language $\LPAL$ (the “announcement extension of $\L$”) obtained from \\eqref{PAL} by restricting the form of public announcement modals $[F!]$ such that $\sC$ is closed under public announcements of this form (i.e., performing a public announcement of this form on a model in $\sC$ having at least one world at which the announced formula is true yields another model in $\sC$).
+* $\L$ is a normal multi-modal logic in the language \\eqref{ML} (i.e., with modals $[a]$ for each agent $a\in\sA$),
+* there is a class of Kripke models $\sC$ such that $\L$ is sound and complete with respect to the collection of pointed Kripke models based on models in $\sC$, and
+* there is a language $\LPAL$ (the “announcement extension of $\L$”) obtained from \\eqref{PAL} by restricting the form of public announcement modals $[F!]$ such that $\sC$ is closed under public announcements of this form (i.e., performing a public announcement of this form on a model in $\sC$ having at least one world at which the announced formula is true yields another model in $\sC$).
 
 See [Appendix D](dynamic-epistemic.appendix-D-normal-ML.md) for the exact meaning of the first component of a PAL-friendly theory.
 
@@ -114,13 +115,13 @@ Examples of PAL-friendly theories include the common “logic of belief” (mult
 
 **The axiomatic theory $\PAL$.**
 
-- Axiom schemes and rules for the PAL-friendly theory $\L$
-- Reduction axioms (all in the language $\LPAL$):
-- $ [F!]p \leftrightarrow (F\to p) $ for letters $p\in\sP$ “After a false announcement, every letter holds—a contradiction. After a true announcement, letters retain their truth values.”
-- $[F!](G\land H)\leftrightarrow([F!]G\land[F!]H)$ “A conjunction is true after an announcement iff each conjunct is.”
-- $[F]\lnot G\leftrightarrow(F\to\lnot[F!]G)$ “*G* is false after an announcement iff the announcement, whenever truthful, does not make *G* true.”
-- $[F!][a]G \leftrightarrow (F\to[a][F!]G)$ “*a* knows *G* after an announcement iff the announcement, whenever truthful, is known by *a* to make *G* true.”
-- Announcement Necessitation Rule: from *G*, infer $[F!]G$ whenever the latter is in $\LPAL$. “A validity holds after any announcement.”
+* Axiom schemes and rules for the PAL-friendly theory $\L$
+* Reduction axioms (all in the language $\LPAL$):
+* $ [F!]p \leftrightarrow (F\to p) $ for letters $p\in\sP$ “After a false announcement, every letter holds—a contradiction. After a true announcement, letters retain their truth values.”
+* $[F!](G\land H)\leftrightarrow([F!]G\land[F!]H)$ “A conjunction is true after an announcement iff each conjunct is.”
+* $[F]\lnot G\leftrightarrow(F\to\lnot[F!]G)$ “*G* is false after an announcement iff the announcement, whenever truthful, does not make *G* true.”
+* $[F!][a]G \leftrightarrow (F\to[a][F!]G)$ “*a* knows *G* after an announcement iff the announcement, whenever truthful, is known by *a* to make *G* true.”
+* Announcement Necessitation Rule: from *G*, infer $[F!]G$ whenever the latter is in $\LPAL$. “A validity holds after any announcement.”
 
 The reduction axioms characterize truth of an announcement formula $[F!]G$ in terms of the truth of other announcement formulas $[F!]H$ whose post-announcement formula *H* is less complex than the original post-announcement formula *G*. In the case where *G* is just a propositional letter *p*, Reduction Axiom 1 says that the truth of $[F!]p$ can be reduced to a formula not containing any announcements of *F*. So we see that the reduction axioms “reduce” statements of truth of complicated announcements to statements of truth of simpler and simpler announcements until the mention of announcements is not necessary. For example, writing the reduction axiom used in a parenthetical subscript, we have the following sequence of provable equivalences:
 
@@ -144,9 +145,9 @@ We conclude with a few complexity results for Public Announcement Logic.
 
 **PAL Complexity.** Let $\sC$ be the class of all Kripke models. Let $\sC_{\mathsf{S5}}$ be the class of Kripke models such that each binary accessibility relation is reflexive, transitive, and symmetric.
 
-- The satisfiability problem for single-agent \\eqref{PAL} over $\sC_{\mathsf{S5}}$ is NP-complete (Lutz 2006)[^lutz-2006].
-- The satisfiability problem for multi-agent \\eqref{PAL} over $\sC_{\mathsf{S5}}$ is PSPACE-complete (Lutz 2006)[^lutz-2006].
-- The model checking problem for \\eqref{PAL} over $\sC$ is in P (Kooi and van Benthem 2004)[^kooi-2004][^benthem-2004].
+* The satisfiability problem for single-agent \\eqref{PAL} over $\sC_{\mathsf{S5}}$ is NP-complete (Lutz 2006)[^lutz-2006].
+* The satisfiability problem for multi-agent \\eqref{PAL} over $\sC_{\mathsf{S5}}$ is PSPACE-complete (Lutz 2006)[^lutz-2006].
+* The model checking problem for \\eqref{PAL} over $\sC$ is in P (Kooi and van Benthem 2004)[^kooi-2004][^benthem-2004].
 
 One thing to note about the theory $\PAL$ as presented above is that it is parameterized on a PAL-friendly logic $\L$. Therefore, “Public Announcement Logic” as an area of study in fact encompasses a wide-ranging family individual Public Announcement Logics, one for each instance of $\L$. Unless otherwise noted, the results and concepts we present apply to all logics within this family.
 
@@ -174,20 +175,20 @@ For convenience in what follows, we will adopt the epistemic (i.e., knowledge) r
 
 **Theorem.** For each pointed Kripke model $(M,w)$, we have:
 
-- $M,w\models[p!][C]p$ for each propositional letter $p\in\sP$. “A propositional letter becomes common knowledge after it is announced.”
-- If *F* is successful (i.e., $\models[F!]F$), then $M,w\models[F!][C]F$. “A successful formula becomes common knowledge after it is announced.”
+* $M,w\models[p!][C]p$ for each propositional letter $p\in\sP$. “A propositional letter becomes common knowledge after it is announced.”
+* If *F* is successful (i.e., $\models[F!]F$), then $M,w\models[F!][C]F$. “A successful formula becomes common knowledge after it is announced.”
 
 We now examine the axiomatic theory of public announcement logic with common knowledge.
 
 **The axiomatic theory $\PALC$.**
 
-- Axiom schemes and rules for the theory $\PAL$
-- Axiom schemes for common knowledge:
-- $[B*](F\to G)\to([B*]F\to[B*]G)$ “Common knowledge is closed under logical consequence.”
-- $[B*]F\leftrightarrow(F\land[B][B*]F)$, the “Mix axiom” “Common knowledge is equivalent to truth and group knowledge of common knowledge.”
-- $[B*](F\to[B]F)\to(F\to[B*]F)$, the “Induction axiom” “If there is common knowledge that truth implies group knowledge and there is truth, then there is common knowledge.”
-- CK Necessitation Rule: from *F*, infer $[B*]F$ “There is common knowledge of every validity.”
-- Announcement-CK Rule: from $H\to[F!]G$ and $(H\land F)\to[B]H$, infer $H\to[F!][B*]G$ “If *H* guarantees the truth of *G* after *F* is announced and the joint truth of *H* and *F* guarantees group knowledge of *H*, then *H* guarantees the announcement of *F* will lead to common knowledge of *G*.”
+* Axiom schemes and rules for the theory $\PAL$
+* Axiom schemes for common knowledge:
+* $[B*](F\to G)\to([B*]F\to[B*]G)$ “Common knowledge is closed under logical consequence.”
+* $[B*]F\leftrightarrow(F\land[B][B*]F)$, the “Mix axiom” “Common knowledge is equivalent to truth and group knowledge of common knowledge.”
+* $[B*](F\to[B]F)\to(F\to[B*]F)$, the “Induction axiom” “If there is common knowledge that truth implies group knowledge and there is truth, then there is common knowledge.”
+* CK Necessitation Rule: from *F*, infer $[B*]F$ “There is common knowledge of every validity.”
+* Announcement-CK Rule: from $H\to[F!]G$ and $(H\land F)\to[B]H$, infer $H\to[F!][B*]G$ “If *H* guarantees the truth of *G* after *F* is announced and the joint truth of *H* and *F* guarantees group knowledge of *H*, then *H* guarantees the announcement of *F* will lead to common knowledge of *G*.”
 
 **$\PALC$ Soundness and Completeness (Baltag, Moss, and Solecki 1998, 1999; see also van Ditmarsch, van der Hoek, and Kooi 2007)[^baltag-1998][^baltag-1999][^kooi-2007][^ditmarsch-2007][^ditmarsch-2007-2].** $\PALC$ is sound and complete with respect to the collection $\sC_*$ of pointed Kripke models for which the underlying public announcement logic $\PAL$ is sound and complete. That is, for each \\eqref{PAL+C}-formula *F*, we have that $\PALC\vdash F$ if and only if $\sC_*\models F$.
 
@@ -205,7 +206,7 @@ $$\begin{gather*} F \ccoloneqq p \mid F \wedge F \mid \neg F \mid [a]F \mid [F!]
 
 The semantics of \\eqref{RCK} is an extension of the semantics of \\eqref{ML}, and the semantics of \\eqref{RCK+P} is an extension of the semantics of \\eqref{PAL}. In each case, the extension is obtained by adding the following inductive truth clause:
 
-- $M,w\models[B*](F|G)$ holds if and only if $M,v\models F$ for each *v* satisfying $w(R[G!]_B)^*v$
+* $M,w\models[B*](F|G)$ holds if and only if $M,v\models F$ for each *v* satisfying $w(R[G!]_B)^*v$
 
 Here we recall that $R[G!]$ is the function that obtains after the public announcement of *G*; that is, we have $xR[G!]_ay$ if and only if *x* and *y* are in the model after the announcement of *G* (i.e., $M,w\models G$ and $M,y\models G$) and there is an *a*-arrow from *x* to *y* in the original model (i.e., $xR_ay$). The relation $R[G!]_B$ is then the union of the relations for those agents in *B*; that is, we have $xR[G!]_By$ if and only if there is an $a\in B$ with $xR[G!]_ay$. Finally, $(R[G!]_B)^*$ is the reflexive-transitive closure of the relation $R[G!]_B$; that is, we have $x(R[G!]_B)^*y$ if and only if $x=y$ or there is a finite sequence
 
@@ -215,8 +216,8 @@ of $R[G!]_B$-arrows connecting *x* to *y*. So, all together, the formula $[B*](F
 
 As observed by van Benthem, van Eijck, and Kooi (2006), relativized common knowledge is not the same as non-relativized common knowledge after an announcement. For example, over the collection of all pointed Kripke models, the following formulas are not equivalent:
 
-- $\lnot[\{a,b\}*]([a]p\mid p)$ — “it is not the case that, relative to *p*, it is common knowledge among *a* and *b* that *a* knows *p*.”
-- $[p!]\lnot[\{a,b\}*][a]p$ — “after *p* is announced, it is not the case that it is common knowledge among *a* and *b* that *a* knows *p*.”
+* $\lnot[\{a,b\}*]([a]p\mid p)$ — “it is not the case that, relative to *p*, it is common knowledge among *a* and *b* that *a* knows *p*.”
+* $[p!]\lnot[\{a,b\}*][a]p$ — “after *p* is announced, it is not the case that it is common knowledge among *a* and *b* that *a* knows *p*.”
 
 In particular, in the pointed model $(M,w)$ pictured in Figure 1, the formula $\lnot[\{a,b\}*]([a]p\mid p)$ is true because there is a path that begins at *w*, contains only *p*-worlds, uses only arrows in $\{a,b\}$, and ends on the $\lnot[a]p$-world *u*.
 
@@ -240,8 +241,8 @@ We now state two complexity results for the languages of this subsection.
 
 **\\eqref{PAL+C} and \\eqref{RCK} Complexity.** Let $\sC$ be the class of all Kripke models. Let $\sC_{\mathsf{S5}}$ be the class of Kripke models such that each binary accessibility relation is reflexive, transitive, and symmetric.
 
-- The satisfiability problem for each of \\eqref{PAL+C} and \\eqref{RCK} over $\sC_{\mathsf{S5}}$ is EXPTIME-complete (Lutz 2006)[^lutz-2006].
-- The model checking problem for each of \\eqref{PAL+C} and \\eqref{RCK} over $\sC$ is in P (Kooi and van Benthem 2004)[^kooi-2004][^benthem-2004].
+* The satisfiability problem for each of \\eqref{PAL+C} and \\eqref{RCK} over $\sC_{\mathsf{S5}}$ is EXPTIME-complete (Lutz 2006)[^lutz-2006].
+* The model checking problem for each of \\eqref{PAL+C} and \\eqref{RCK} over $\sC$ is in P (Kooi and van Benthem 2004)[^kooi-2004][^benthem-2004].
 
 In the remainder of the article, unless otherwise stated, we will generally assume that we are working with languages that do not contain common knowledge or relativized common knowledge.
 
@@ -253,8 +254,8 @@ Another notion of group knowledge is *distributed knowledge* (Fagin et al. 1995)
 
 It may seem as though public announcements always “succeed”, by which we mean that after something is announced, we are guaranteed that that it is true. After all, this is often the purpose of an announcement: by making the announcement, we wish to inform everyone of its truth. However, it is not hard to come up with announcements that are true when announced but false afterward; that is, not all announcements are successful. Here are a few everyday examples in plain English.
 
-- Agent *a*, who is visiting Amsterdam for the first time, steps off the plane in the Amsterdam Airport Schiphol and truthfully says, “*a* has never made a statement in Amsterdam”. This is unsuccessful because it is “self-defeating”: it rules out various past statements, but it itself is one of those ruled out, so the announcement violates what it says.
-- Agent *a* who does not know it is raining, is told, “It is raining but *a* does not know it”. This is an example of a *Moore formula*, which are sentences of the form “*p* is true but agent *a* does not know *p*.“ In the language \\eqref{ML}, Moore formulas have the form $p\land\lnot[a]p$. An announcement of a Moore formula is unsuccessful because, after the announcement the agent comes to know the first conjunct *p* (the statement “it is raining” in the example), which therefore falsifies the second conjunct $\lnot[a]p$ (the statement “*a* does not know it is raining” in the example).
+* Agent *a*, who is visiting Amsterdam for the first time, steps off the plane in the Amsterdam Airport Schiphol and truthfully says, “*a* has never made a statement in Amsterdam”. This is unsuccessful because it is “self-defeating”: it rules out various past statements, but it itself is one of those ruled out, so the announcement violates what it says.
+* Agent *a* who does not know it is raining, is told, “It is raining but *a* does not know it”. This is an example of a *Moore formula*, which are sentences of the form “*p* is true but agent *a* does not know *p*.“ In the language \\eqref{ML}, Moore formulas have the form $p\land\lnot[a]p$. An announcement of a Moore formula is unsuccessful because, after the announcement the agent comes to know the first conjunct *p* (the statement “it is raining” in the example), which therefore falsifies the second conjunct $\lnot[a]p$ (the statement “*a* does not know it is raining” in the example).
 
 The opposite of unsuccessful formulas are the “successful” ones: these are the formulas that are true after they are announced. Here one should distinguish between “performative announcements” that bring about truth by their very occurrence (e.g., a judge says, “The objection is overruled”, which has the effect of making the objection overruled) and “informative announcements” that simply inform their listeners of truth (e.g., our mutual friend says, “I live on 207th Street”, which has the effect of informing us of something that is already true). Performative announcements are best addressed in a Dynamic Epistemic Logic setting using *factual changes*, a topic discussed in [Appendix G](dynamic-epistemic.appendix-G-EAL.md). For now our concern will be with informative announcements.
 
@@ -262,8 +263,8 @@ The phenomena of (un)successfulness of announcements was noted early on by Hinti
 
 **(Un)successful formula (van Ditmarsch and Kooi 2006; see also Gerbrandy 1999)[^gerbrandy-1999][^ditmarsch-2006][^ditmarsch-2006-2].** Let *F* be a formula in a language with public announcements.
 
-- To say that *F* is *successful* means that $\models[F!]F$. “A successful formula is one that is always true after it is announced.”
-- To say that *F* is *unsuccessful* means that *F*is not successful (i.e., $\not\models[F!]F$). “An unsuccessful formula is one that may be false after it is announced.”
+* To say that *F* is *successful* means that $\models[F!]F$. “A successful formula is one that is always true after it is announced.”
+* To say that *F* is *unsuccessful* means that *F*is not successful (i.e., $\not\models[F!]F$). “An unsuccessful formula is one that may be false after it is announced.”
 
 As we have seen, the Moore formula
 
@@ -279,7 +280,7 @@ In considering (un)successful formulas, a natural question arises: can we provid
 
 Using a slightly different notion of successfulness wherein a formula *F* is said to be *successful* if and only if we have that $M,w\models F\land \may{a}F$ implies $M[F!],w\models F$ for each pointed Kripke model $(M,w)$ coming from a given class $\sC$, Holliday and Icard (2010) provide a comprehensive analysis of (un)successfulness with respect to the class of single-agent $\mathsf{S5}$ Kripke models and with respect to the class of single-agent $\mathsf{KD45}$ Kripke models. In particular, they provide a syntactic characterization of the successful formulas over these classes of Kripke models. This analysis was extended in part to a multi-agent setting by Saraf and Sourabh (2012). The highly technical details of these works are beyond the scope of the present article.
 
-For more on Moore sentences, we refer the reader to Section 5.3 of the *Stanford Encyclopedia of Philosophy* entry on Epistemic Paradoxes (Sorensen 2011)[^sorensen-2011].
+For more on Moore sentences, we refer the reader to [Section 5.3](../e/epistemic-paradoxes.md) of the *Stanford Encyclopedia of Philosophy* entry on [Epistemic Paradoxes](../e/epistemic-paradoxes.md) (Sorensen 2011)[^sorensen-2011].
 
 ## 3. Complex epistemic interactions
 
@@ -299,9 +300,9 @@ In the figure, our two events *e* and *f* are pictured as rectangles (to disting
 
 **Action model (Baltag, Moss, and Solecki 1998, 1999; see also Baltag and Moss 2004)[^baltag-2004][^baltag-1998][^baltag-1999].** Other names in the literature: “event model” or “update model”. Given a set of formulas $\Lang$ and a finite nonempty set $\sA$ of agents, an *action model* is a structure $$ A=(E,R,\pre) $$ consisting of
 
-- a nonempty finite set *E* of the possible communicative *events* that might occur,
-- a function $R:\sA\to P(W\times W)$ that assigns to each agent $a\in\sA$ a binary possibility relation $R_a\subseteq E\times E$, and
-- a function $\pre:E\to\Lang$ that assigns to each event $e\in E$ a *precondition* formula $\pre(e)\in\Lang$. Intuitively, the precondition $\pre(e)$ is announced when event *e* occurs.
+* a nonempty finite set *E* of the possible communicative *events* that might occur,
+* a function $R:\sA\to P(W\times W)$ that assigns to each agent $a\in\sA$ a binary possibility relation $R_a\subseteq E\times E$, and
+* a function $\pre:E\to\Lang$ that assigns to each event $e\in E$ a *precondition* formula $\pre(e)\in\Lang$. Intuitively, the precondition $\pre(e)$ is announced when event *e* occurs.
 
 Notation: if *A* is an action model, then adding a superscript *A* to a symbol in $\{E,R,\pre\}$ is used to denote a component of the triple that makes up *A* in such a way that $(E^A,R^A,\pre^A)=A$. We define a *pointed action model*, sometimes also called an *action*, to be a pair $(A,e)$ consisting of an action model *A* and an event $e\in E^A$ that is called the $point$. In drawing action models, events are drawn as rectangles, and a point (if any) is indicated with a double rectangle. We use many of the same drawing and terminological conventions for action models that we use for (pointed) Kripke models (see [Appendix A](dynamic-epistemic.appendix-A-kripke.md)).
 
@@ -309,9 +310,9 @@ $(\Pri_a(p),e)$ is the action pictured in Figure 3. Given an initial pointed Kri
 
 **Product update (Baltag, Moss, and Solecki 1998, 1999; see also Baltag and Moss 2004)[^baltag-2004][^baltag-1998][^baltag-1999].** Let $(M,w)$ be a pointed Kripke model and $(A,e)$ be a pointed action model. Let $\models$ be a binary satisfaction relation defined between $(M,w)$ and formulas in the language $\Lang$ of the precondition function $\pre^A:E^A\to\Lang$ of the action model *A*. If $M,w\models\pre^A(e)$, then the Kripke model $$ M[A]=(W[A],R[A],V[A]) $$ is defined via the *product update* operation $M\mapsto M[A]$ given as follows:
 
-- $W[A] \coloneqq \{ (v,f)\in W\times E \mid M,v\models\pre^A(f) \}$ — pair worlds with events whose preconditions they satisfy,
-- $(v_1,f_1)R[A]_a(v_2,f_2)$ if and only if $v_1 R^M_a v_2$ and $f_1 R^A_a f_2$ — insert an *a*-arrow in $M[A]$ between a pair just in case there is an *a*-arrow in *M* between the worlds and an *a*-arrow in *A* between the events, and
-- $V[A]((v,f))\coloneqq V^M(p)$ — make the valuation of *p* at the pair $(v,f)$ just as it was at *v*.
+* $W[A] \coloneqq \{ (v,f)\in W\times E \mid M,v\models\pre^A(f) \}$ — pair worlds with events whose preconditions they satisfy,
+* $(v_1,f_1)R[A]_a(v_2,f_2)$ if and only if $v_1 R^M_a v_2$ and $f_1 R^A_a f_2$ — insert an *a*-arrow in $M[A]$ between a pair just in case there is an *a*-arrow in *M* between the worlds and an *a*-arrow in *A* between the events, and
+* $V[A]((v,f))\coloneqq V^M(p)$ — make the valuation of *p* at the pair $(v,f)$ just as it was at *v*.
 
 An action $(A,e)$ operates on an initial situation $(M,w)$ satisfying $M,w\models\pre^A(e)$ via the product update to produce the resultant situation $(M[A],(w,e))$.
 
@@ -333,10 +334,10 @@ $M[\Pri_a(p)]$
 
 Indeed, to produce $M[\Pri_a(p)]$ from *M* via the product update with the action model $\Pri_a(p)$:
 
-- Event *e* has us copy worlds at which $\pre^{\Pri_a(p)}(e)=p$ is true; this is just the world *w*, which we retain in the form $(w,e)$ with the same valuation.
-- Event *f* has us copy worlds at which $\pre^{\Pri_a(p)}(f)=\top$ is true; this is both *w* and *v*, which we retain in the forms $(w,f)$ and $(v,f)$, respectively, with their same respective valuations.
-- We interconnect the worlds in $M[\Pri_a(p)]$ with agent arrows according to the recipe of the product update: place an arrow between pairs just in case we have arrows componentwise in *M* and in $\Pri_a(p)$, respectively. For example, we have a *b*-arrow $(w,e)\to_b(v,f)$ in $M[\Pri_a(p)]$ because we have the *b*-arrow $w\to_b v$ in *M* and the *b*-arrow $e\to_b f$ in $\Pri_a(p)$.
-- The point (i.e., actual world) $(w,e)$ of the resultant situation is obtained by paring together the point *w* from the initial situation $(M,w)$ and the point *e* from the applied action $(\Pri_a(p),e)$.
+* Event *e* has us copy worlds at which $\pre^{\Pri_a(p)}(e)=p$ is true; this is just the world *w*, which we retain in the form $(w,e)$ with the same valuation.
+* Event *f* has us copy worlds at which $\pre^{\Pri_a(p)}(f)=\top$ is true; this is both *w* and *v*, which we retain in the forms $(w,f)$ and $(v,f)$, respectively, with their same respective valuations.
+* We interconnect the worlds in $M[\Pri_a(p)]$ with agent arrows according to the recipe of the product update: place an arrow between pairs just in case we have arrows componentwise in *M* and in $\Pri_a(p)$, respectively. For example, we have a *b*-arrow $(w,e)\to_b(v,f)$ in $M[\Pri_a(p)]$ because we have the *b*-arrow $w\to_b v$ in *M* and the *b*-arrow $e\to_b f$ in $\Pri_a(p)$.
+* The point (i.e., actual world) $(w,e)$ of the resultant situation is obtained by paring together the point *w* from the initial situation $(M,w)$ and the point *e* from the applied action $(\Pri_a(p),e)$.
 
 We therefore obtain the model $M[\Pri_a(p)]$ as pictured above. We note that the product update-induced mapping $$ (M,w) \mapsto (M[A],(w,e)) $$ from the initial situation $(M,w)$ to the resultant situation $(M[A],(w,e))$ has the following effect: we go from an initial situation $(M,w)$ in which neither agent knows whether *p* is true to a resultant situation $(M[A],(w,e))$ in which *a* knows *p* is true but *b* mistakenly believes everyone’s knowledge is unchanged. This is of course just what we want of the private announcement of *p* to agent *a*.
 
@@ -390,7 +391,7 @@ To be clear: in the language \\eqref{EAL}, the precondition $\pre^A(e)$ of an ac
 
 For convenience, we let $\AM$ denote the set of all action models whose preconditions are all in the language \\eqref{EAL}. As we saw in the previous two subsections, the set $\AM_*$ contains pointed action models for public announcements (Figure 4), private announcements (Figure 3), semi-private announcements (Figure 5), and misleading private announcements (Figure 6), along with many others. The satisfaction relation $\models$ between pointed Kripke models and formulas of \\eqref{EAL} is the smallest extension of the relation $\models$ for \\eqref{ML} (see [Appendix A](dynamic-epistemic.appendix-A-kripke.md)) satisfying the following:
 
-- $M,w\models[A,e]G$ holds if and only if $M,w\not\models\pre^A(e)$ or $M[A],(w,e)\models G$, where the Kripke model $M[A]$ is defined via the BMS product update (Baltag, Moss, and Solecki 1999)[^baltag-1999].
+* $M,w\models[A,e]G$ holds if and only if $M,w\not\models\pre^A(e)$ or $M[A],(w,e)\models G$, where the Kripke model $M[A]$ is defined via the BMS product update (Baltag, Moss, and Solecki 1999)[^baltag-1999].
 
 Note that the formula $[A,e]G$ is vacuously true if the precondition $\pre(e)$ of event *e* is false. Accordingly, the action model semantics retains the assumption of truthfulness that we had for public announcements. That is, for an event to actually occur, its precondition must be true. As a consequence, the occurrence of an event *e* implies that its precondition $\pre(e)$ was true, and hence the occurrence of an event conveys its precondition formula as a message. If an event can occur at a given world, then we say that the event is *executable* at that world.
 
@@ -400,30 +401,30 @@ As was the case for PAL, one often wishes to restrict attention to Kripke models
 
 **Action Model Closure Theorem.** Let $M=(W^M,R^M,V)$ be a Kripke model and $A=(W^A,R^A,\pre)$ be an action model executable in *M*.
 
-- If $R^M_a$ and $R^A_a$ are reflexive, then so is $R^M[A]_a$.
-- If $R^M_a$ and $R^A_a$ are transitive, then so is $R^M[A]_a$.
-- If $R^M_a$ and $R^A_a$ are Euclidean, then so is $R^M[A]_a$.
-- If *A* satisfies the condition that every event $e\in W^A$ gives rise to a nonempty set $$ S(e)\subseteq \{f\in W^A\mid eR^A_af\} $$ of events such that $$ \textstyle \models \pre^A(e) \to \may{a}\left(\bigvee_{f\in S(e)}\pre^A(f)\right) \,, $$ then $R^M[A]_a$ is serial. (Note: the condition on *A* and the executability of *A* in *M* together imply that $R^M_a$ is serial.)
+* If $R^M_a$ and $R^A_a$ are reflexive, then so is $R^M[A]_a$.
+* If $R^M_a$ and $R^A_a$ are transitive, then so is $R^M[A]_a$.
+* If $R^M_a$ and $R^A_a$ are Euclidean, then so is $R^M[A]_a$.
+* If *A* satisfies the condition that every event $e\in W^A$ gives rise to a nonempty set $$ S(e)\subseteq \{f\in W^A\mid eR^A_af\} $$ of events such that $$ \textstyle \models \pre^A(e) \to \may{a}\left(\bigvee_{f\in S(e)}\pre^A(f)\right) \,, $$ then $R^M[A]_a$ is serial. (Note: the condition on *A* and the executability of *A* in *M* together imply that $R^M_a$ is serial.)
 
 This theorem, like the analogous theorem for Public Announcement Logic, is used in providing simple sound and complete theories for the Logic of Epistemic Actions based on appropriate “action-friendly” logics.
 
 **Action-friendly logic.** To say that a logic $\L$ is *action-friendly* means we have the following:
 
-- $\L$ is a normal multi-modal logic in the language \\eqref{ML} (i.e., with modals $[a]$ for each agent $a\in\sA$),
-- there is a class of Kripke models $\sC$ such that $\L$ is sound and complete with respect to the collection of pointed Kripke models based on models in $\sC$, and
-- there is a language $\LEAL$ (the “action model extension of $\L$”) obtained from \\eqref{EAL} by restricting the form of action models such that $\sC$ is closed under the product update with executable actions of this form (i.e., performing an executable action model of this form on a model in $\sC$ yields another model in $\sC$).
+* $\L$ is a normal multi-modal logic in the language \\eqref{ML} (i.e., with modals $[a]$ for each agent $a\in\sA$),
+* there is a class of Kripke models $\sC$ such that $\L$ is sound and complete with respect to the collection of pointed Kripke models based on models in $\sC$, and
+* there is a language $\LEAL$ (the “action model extension of $\L$”) obtained from \\eqref{EAL} by restricting the form of action models such that $\sC$ is closed under the product update with executable actions of this form (i.e., performing an executable action model of this form on a model in $\sC$ yields another model in $\sC$).
 
 The various axiomatic theories of modal logic with action models (without common knowledge) are obtained based on the choice of an underlying action-friendly logic $\L$.
 
 **The axiomatic theory $\EAL$.** Other names in the literature: $\DEL$ or $\AM$ (for “action model”; see van Ditmarsch, van der Hoek, and Kooi 2007)[^kooi-2007][^ditmarsch-2007][^ditmarsch-2007-2].
 
-- Axiom schemes and rules for the action-friendly logic $\L$
-- Reduction axioms (each in the language $\LEAL$):
-- $[A,e]p\leftrightarrow(\pre(e)\to p)$ for letters $p\in\sP$ “After a non-executable action, every letter holds—a contradiction. After an executable action, letters retain their truth values.”
-- $[A,e](G\land H)\leftrightarrow([A,e]G\land[A,e]H)$ “A conjunction is true after an action iff each conjunct is.”
-- $[A,e]\lnot G\leftrightarrow(\pre(e)\to\lnot[A,e]G)$ “*G* is false after an action iff the action, whenever executable, does not make *G* true.”
-- $[A,e][a]G\leftrightarrow (\pre(e)\to\bigwedge_{e R_a f} [a][A,f]G)$ “*a* knows *G* after an action iff the action, whenever executable, is known by *a* to make *G* true despite her uncertainty of the actual event.”
-- Action Necessitation Rule: from *G*, infer $[A,e]G$ whenever the latter is in $\LEAL$. “A validity holds after any action.”
+* Axiom schemes and rules for the action-friendly logic $\L$
+* Reduction axioms (each in the language $\LEAL$):
+* $[A,e]p\leftrightarrow(\pre(e)\to p)$ for letters $p\in\sP$ “After a non-executable action, every letter holds—a contradiction. After an executable action, letters retain their truth values.”
+* $[A,e](G\land H)\leftrightarrow([A,e]G\land[A,e]H)$ “A conjunction is true after an action iff each conjunct is.”
+* $[A,e]\lnot G\leftrightarrow(\pre(e)\to\lnot[A,e]G)$ “*G* is false after an action iff the action, whenever executable, does not make *G* true.”
+* $[A,e][a]G\leftrightarrow (\pre(e)\to\bigwedge_{e R_a f} [a][A,f]G)$ “*a* knows *G* after an action iff the action, whenever executable, is known by *a* to make *G* true despite her uncertainty of the actual event.”
+* Action Necessitation Rule: from *G*, infer $[A,e]G$ whenever the latter is in $\LEAL$. “A validity holds after any action.”
 
 The first three reduction axioms are nearly identical to the corresponding reduction axioms for $\PAL$, except that the first and third $\EAL$ reduction axioms check the truth of a precondition in the place where the $\PAL$ reduction axioms would check the truth of the formula to be announced. This is actually the same kind of check: for an event, the precondition must hold in order for the event to be executable; for a public announcement, the formula must be true in order for the public announcement to occur (and hence for the public announcement event in question to be “executable”). The major difference between the $\PAL$ and $\EAL$ reduction axioms is in the fourth $\EAL$ reduction axiom. This axiom specifies the conditions under which an agent has belief (or knowledge) of something after the occurrence of an action. In particular, adopting a doxastic reading for this discussion, the axiom says that agent *a* believes *G* after the occurrence of action $(A,e)$ if and only if the formula $$ \textstyle \pre(e)\to\bigwedge_{e R_af}[a][A,f]G $$ is true. This formula, in turn, says that if the precondition is true—and therefore the action is executable—then, for each of the possible events the agent entertains, she believes that *G* is true if the event in question occurs. This makes sense: *a* cannot be sure which of the events has occurred, and so for her to believe something after the action has occurred, she must be sure that this something is true no matter which of her entertained events might have been the actual one. For example, if *a* sees her friend *b* become elated as he listens to something he hears on the other side of a private phone call, then the *a* may not know exactly what it is that *b* is being told; nevertheless, *a* has reason to believe that *b* is receiving good news because, no matter what it is exactly that he is being told (i.e., no matter which of the events she thinks that he may be hearing), she knows from his reaction that he must be receiving good news.
 
@@ -439,21 +440,21 @@ We saw above that for $\PAL$ it was possible to combine two consecutive announce
 
 **Action model composition.** The *composition* $A\circ B=(E,R,\pre)$ of action models $A=(E^A,R^A,\pre^A)$ and $B=(E^B,R^B,\pre^B)$ is defined as follows:
 
-- $E=E^A\times E^B$ — composed events are pairs $(e,f)$ of constituent events;
-- $(e_1,f_1) R_a (e_2,f_2)$ if and only if $e_1 R^A_a e_2$ and $f_1 R^B_a f_2$ — a composed event is entertained iff its constituent events are; and
-- $\pre((e_1,e_2))=\pre^A(e_1)\land[A,e_1]\pre^B(e_2)$ — a composed event is executable iff the first constituent is executable and, after it occurs, the second constituent is executable as well.
+* $E=E^A\times E^B$ — composed events are pairs $(e,f)$ of constituent events;
+* $(e_1,f_1) R_a (e_2,f_2)$ if and only if $e_1 R^A_a e_2$ and $f_1 R^B_a f_2$ — a composed event is entertained iff its constituent events are; and
+* $\pre((e_1,e_2))=\pre^A(e_1)\land[A,e_1]\pre^B(e_2)$ — a composed event is executable iff the first constituent is executable and, after it occurs, the second constituent is executable as well.
 
 **Composition Theorem.** Each instance of the following schemes is $\EAL$-derivable (so long as they are permitted in the language $\LEAL$).
 
-- Composition Scheme: $[A,e][B,f]G\leftrightarrow[A\circ B,(e,f)]G$
-- Associativity Scheme: $[A\circ B,(e,f)][C,g]H \leftrightarrow [A,e][B\circ C,(f,g)]H$
+* Composition Scheme: $[A,e][B,f]G\leftrightarrow[A\circ B,(e,f)]G$
+* Associativity Scheme: $[A\circ B,(e,f)][C,g]H \leftrightarrow [A,e][B\circ C,(f,g)]H$
 
 We conclude this subsection with two complexity results for \\eqref{EAL}.
 
 **EAL Complexity (Aucher and Schwarzentruber 2013)[^aucher-2013].** Let $\sC$ be the class of all Kripke models.
 
-- The satisfiability problem for \\eqref{EAL} over $\sC$ is NEXPTIME-complete.
-- The model checking problem for \\eqref{EAL} over $\sC$ is PSPACE-complete.
+* The satisfiability problem for \\eqref{EAL} over $\sC$ is NEXPTIME-complete.
+* The model checking problem for \\eqref{EAL} over $\sC$ is PSPACE-complete.
 
 [Appendix G](dynamic-epistemic.appendix-G-EAL.md) provides information on action model equivalence (including the notions of action model bisimulation and emulation), studies a simple modification that enables action models to change the truth value of propositional letters (permitting so-called “factual changes”), and shows how to add common knowledge to $\EAL$.
 
@@ -461,10 +462,10 @@ We conclude this subsection with two complexity results for \\eqref{EAL}.
 
 In this section, we mention some variants of the action model approach to Kripke model transformation.
 
-- **Graph modifier logics.** Aucher et al. (2009) study extensions of \\eqref{ML} that contain modalities for performing certain graph modifying operations.
-- **Generalized Arrow Update Logic.** Kooi and Renne (2011b)[^renne-2011b] introduce a theory of model-changing operations that delete arrows instead of worlds. This theory, which is equivalent to $\EAL$ in terms of language expressivity and update expressivity, is a generalization of a simpler theory called Arrow Update Logic (see Section 4 of [Appendix E](dynamic-epistemic.appendix-E-PAL.md)).
-- **Logic of Communication and Change.** Van Benthem, van Eijck, and Kooi (2006) introduce $\LCC$, the Logic of Communication and Change, as a Propositional Dynamic Logic-like language that incorporates action models with “factual change”.
-- **General Dynamic Dynamic Logic.** Girard, Seligman, and Liu (2012) propose General Dynamic Dynamic Logic $\GDDL$, a Propositional Dynamic Logic-style language that has complex action model-like modalities that themselves contain Propositional Dynamic Logic-style instructions.
+* **Graph modifier logics.** Aucher et al. (2009) study extensions of \\eqref{ML} that contain modalities for performing certain graph modifying operations.
+* **Generalized Arrow Update Logic.** Kooi and Renne (2011b)[^renne-2011b] introduce a theory of model-changing operations that delete arrows instead of worlds. This theory, which is equivalent to $\EAL$ in terms of language expressivity and update expressivity, is a generalization of a simpler theory called Arrow Update Logic (see Section 4 of [Appendix E](dynamic-epistemic.appendix-E-PAL.md)).
+* **Logic of Communication and Change.** Van Benthem, van Eijck, and Kooi (2006) introduce $\LCC$, the Logic of Communication and Change, as a Propositional Dynamic Logic-like language that incorporates action models with “factual change”.
+* **General Dynamic Dynamic Logic.** Girard, Seligman, and Liu (2012) propose General Dynamic Dynamic Logic $\GDDL$, a Propositional Dynamic Logic-style language that has complex action model-like modalities that themselves contain Propositional Dynamic Logic-style instructions.
 
 More on these variants to the action model approach may be found in [Appendix I](dynamic-epistemic.appendix-I-variants.md).
 
@@ -494,8 +495,8 @@ Work on belief change in Dynamic Epistemic Logic incorporates key ideas from Bel
 
 The literature on belief change in Dynamic Epistemic Logic makes an important distinction between “static” and “dynamic” belief change (van Ditmarsch 2005; Baltag and Smets 2008b; van Benthem 2007)[^baltag-2008b][^benthem-2007][^benthem-2007-2][^benthem-2007-3][^ditmarsch-2005][^ditmarsch-2005-2].
 
-- **Static belief change:** the objects of agent belief are fixed external truths that do not change, though the agent’s beliefs about these truths may change. In a motto, static belief change involves “changing beliefs about an *unchanging* situation”.
-- **Dynamic belief change:** the objects of agent belief include not only external truths but also the beliefs themselves, and part or all of these can change. In a motto, dynamic belief change involves “changing beliefs about a *changing* situation that itself includes these very beliefs”.
+* **Static belief change:** the objects of agent belief are fixed external truths that do not change, though the agent’s beliefs about these truths may change. In a motto, static belief change involves “changing beliefs about an *unchanging* situation”.
+* **Dynamic belief change:** the objects of agent belief include not only external truths but also the beliefs themselves, and part or all of these can change. In a motto, dynamic belief change involves “changing beliefs about a *changing* situation that itself includes these very beliefs”.
 
 To better explain and illustrate the difference, let us consider the result of a belief change brought about by the Moore formula
 
@@ -513,7 +514,7 @@ Static belief change occurs in everyday life when we receive information about s
 
 Dynamic belief change is more common in everyday life. It happens whenever we receive information whose truth cannot rapidly become “stale”: we are given the information and this information bears directly on our present situation.
 
-We note that the distinction between static and dynamic belief change may raise a dilemma that bears on the problem of skepticism in Epistemology (see, e.g., entry on Epistemology): our “dynamic belief change skeptic” might claim that *all* belief changes must be static because we cannot really know that then information we have received has not become stale. To the authors’ knowledge, this topic has not yet been explored.
+We note that the distinction between static and dynamic belief change may raise a dilemma that bears on the problem of skepticism in Epistemology (see, e.g., entry on [Epistemology](../e/epistemology.md)): our “dynamic belief change skeptic” might claim that *all* belief changes must be static because we cannot really know that then information we have received has not become stale. To the authors’ knowledge, this topic has not yet been explored.
 
 ### 4.3 Plausibility models and belief change
 
@@ -535,12 +536,12 @@ We write $\leq_a$ (“no less plausible than”) for the *converse plausibility 
 
 We draw plausibility models much like our basic Kripke models from before except that we use dashed arrows (instead of solid ones) in order to indicate the plausibility relations and also to indicate that the picture in question is one of a plausibility model. We adopt the following conventions for drawing plausibility models.
 
-- One-way arrows indicate non-increasing plausibility: ![](../assets/dynamic-epistemic/figure-plaus-conf-1way.jpg) indicates $v\geq_aw$ for each $a\in\{a_0,\dots,a_n\}$
-- Two-way arrows are a shorthand for two one-way arrows, one in each direction: letting *σ* denote a comma-separated list of agents in $\sA$, ![](../assets/dynamic-epistemic/figure-plaus-conf-2way1.jpg) indicates ![](../assets/dynamic-epistemic/figure-plaus-conf-2way2.jpg)
-- Reflexive arrows are implied (so that $\geq_a$ is reflexive for each $a\in\sA$): ![](../assets/dynamic-epistemic/figure-plaus-conf-reflex1.jpg) indicates ![](../assets/dynamic-epistemic/figure-plaus-conf-reflex2.jpg)
-- Transitive arrows are implied (so that $\geq_a$ is transitive for each $a\in\sA$): ![](../assets/dynamic-epistemic/figure-plaus-conf-trans1.jpg) indicates ![](../assets/dynamic-epistemic/figure-plaus-conf-trans2.jpg) The transitive arrow rule and the two-way arrow rule may interact: if one or both of the arrows $u\dashrightarrow_a v$ or $v\dashrightarrow_a w$ were two-way, then we would still obtain the implied transitive arrow $u\dashrightarrow_a w$.
-- An absence of a drawn or implied *a*-arrow from *v* to *w* indicates $v\not\geq_a w$: ![](../assets/dynamic-epistemic/figure-plaus-conf-absence.jpg) indicates $v\not\geq_a w$ The picture above indicates there is no *a*-arrow from *v* to *w* that is either drawn or implied. So we conclude that $v\not\geq_a w$ only after we have taken into account all drawn and implied *a*-arrows and determined that no *a*-arrow from *v* to *w* is indicated.
-- The picture must specify a relation $\geq_a$ that is *locally connected*: defining for each world *w* the *connected component* $$ \cc_a(w) \coloneqq \{ v\in W \mid w({\geq_a}\cup{\leq_a})^*v\} $$ of *w*, we have that $v\in\cc_a(w)$ implies $w\geq_a v$ or $v\geq_a w$. To explain the meaning of this property, we first explain the definition of the connected component $\cc_a(w)$. This set is based on the union relation ${\geq_a}\cup{\leq_a}$, which relates two worlds if and only if they are related according to $\geq_a$ or $\leq_a$; that is, we have $w({\geq_a}\cup{\leq_a})v$ if and only if $w\geq_a v$ or $w\leq_a v$. We then take the union relation and apply the operator $(-)^*$, which forms the *reflexive-transitive closure* $R^*$ of a relation *R*: the relation $R^*$ relates two worlds if and only if they are the same or there exists a sequence of intermediate worlds that are stepwise connected by the underlying relation *R*. Therefore, we have $w({\geq_a}\cup{\leq_a})^*v$ if and only if $w=v$ or there exists a sequence $u_1,\dots,u_n$ of worlds such that $$ w({\geq_a}\cup{\leq_a})u_1 ({\geq_a}\cup{\leq_a})\cdots ({\geq_a}\cup{\leq_a})u_n({\geq_a}\cup{\leq_a})v. $$ So, taken together, we have $v\in\cc_a(w)$ if and only if $v=w$ or there is a sequence $u_1,\dots,u_n$ of worlds connecting *v* to *w* stepwise in terms of plausibility (without regard to whether the relative plausibility is increasing, decreasing, or remaining the same). In terms of our pictures of plausibility models, we have $v\in\cc_a(w)$ if and only if, after taking into account all drawn and implied *a*-arrows and disregarding arrow directionality, *v* and *w* are the same or are linked by a sequence of *a*-arrows (in which each arrow can be followed both forward and backward). The property of local connectedness then tells us that if $v\in\cc_a(w)$, then we must have $w\geq_a v$ or $v\geq_a w$. That is, if there is an undirected *a*-arrow path from *w* to *v*, then there is an *a*-arrow directly linking *w* and *v* in one direction or the other. Therefore, if we think of $\cc_a(w)$ as the set of worlds that the agent *a* considers to be possible whenever *w* is the actual world, local connectedness tells us that agent *a* must always have an opinion as to the relative plausibility between any two worlds that she considers to be possible. It is in this sense that each agent must be “opinionated“ as to the relative plausibility of worlds she considers possible. As an example, the property of local connectivity disallows the following picture: ![](../assets/dynamic-epistemic/figure-plaus-conf-lconnect.jpg) This picture is disallowed because because it violates local connectivity for $\geq_a$: we have $v\in\cc_a(w)$ and yet neither $v\geq_a w$ nor $w\geq_a v$. In detail: we have $v\in\cc_a(w)$ because we have the undirected *a*-arrow path $w\dashleftarrow_a u\dashrightarrow_a v$ from *w* to *v*; and we have neither $y\geq_a z$ nor $z\geq_a y$ because, after adding all implied arrows (in this case only reflexive arrows must be added), we find that we have neither $v\dashrightarrow_a w$ nor $v\dashleftarrow_a w$.
+* One-way arrows indicate non-increasing plausibility: ![](../assets/dynamic-epistemic/figure-plaus-conf-1way.jpg) indicates $v\geq_aw$ for each $a\in\{a_0,\dots,a_n\}$
+* Two-way arrows are a shorthand for two one-way arrows, one in each direction: letting *σ* denote a comma-separated list of agents in $\sA$, ![](../assets/dynamic-epistemic/figure-plaus-conf-2way1.jpg) indicates ![](../assets/dynamic-epistemic/figure-plaus-conf-2way2.jpg)
+* Reflexive arrows are implied (so that $\geq_a$ is reflexive for each $a\in\sA$): ![](../assets/dynamic-epistemic/figure-plaus-conf-reflex1.jpg) indicates ![](../assets/dynamic-epistemic/figure-plaus-conf-reflex2.jpg)
+* Transitive arrows are implied (so that $\geq_a$ is transitive for each $a\in\sA$): ![](../assets/dynamic-epistemic/figure-plaus-conf-trans1.jpg) indicates ![](../assets/dynamic-epistemic/figure-plaus-conf-trans2.jpg) The transitive arrow rule and the two-way arrow rule may interact: if one or both of the arrows $u\dashrightarrow_a v$ or $v\dashrightarrow_a w$ were two-way, then we would still obtain the implied transitive arrow $u\dashrightarrow_a w$.
+* An absence of a drawn or implied *a*-arrow from *v* to *w* indicates $v\not\geq_a w$: ![](../assets/dynamic-epistemic/figure-plaus-conf-absence.jpg) indicates $v\not\geq_a w$ The picture above indicates there is no *a*-arrow from *v* to *w* that is either drawn or implied. So we conclude that $v\not\geq_a w$ only after we have taken into account all drawn and implied *a*-arrows and determined that no *a*-arrow from *v* to *w* is indicated.
+* The picture must specify a relation $\geq_a$ that is *locally connected*: defining for each world *w* the *connected component* $$ \cc_a(w) \coloneqq \{ v\in W \mid w({\geq_a}\cup{\leq_a})^*v\} $$ of *w*, we have that $v\in\cc_a(w)$ implies $w\geq_a v$ or $v\geq_a w$. To explain the meaning of this property, we first explain the definition of the connected component $\cc_a(w)$. This set is based on the union relation ${\geq_a}\cup{\leq_a}$, which relates two worlds if and only if they are related according to $\geq_a$ or $\leq_a$; that is, we have $w({\geq_a}\cup{\leq_a})v$ if and only if $w\geq_a v$ or $w\leq_a v$. We then take the union relation and apply the operator $(-)^*$, which forms the *reflexive-transitive closure* $R^*$ of a relation *R*: the relation $R^*$ relates two worlds if and only if they are the same or there exists a sequence of intermediate worlds that are stepwise connected by the underlying relation *R*. Therefore, we have $w({\geq_a}\cup{\leq_a})^*v$ if and only if $w=v$ or there exists a sequence $u_1,\dots,u_n$ of worlds such that $$ w({\geq_a}\cup{\leq_a})u_1 ({\geq_a}\cup{\leq_a})\cdots ({\geq_a}\cup{\leq_a})u_n({\geq_a}\cup{\leq_a})v. $$ So, taken together, we have $v\in\cc_a(w)$ if and only if $v=w$ or there is a sequence $u_1,\dots,u_n$ of worlds connecting *v* to *w* stepwise in terms of plausibility (without regard to whether the relative plausibility is increasing, decreasing, or remaining the same). In terms of our pictures of plausibility models, we have $v\in\cc_a(w)$ if and only if, after taking into account all drawn and implied *a*-arrows and disregarding arrow directionality, *v* and *w* are the same or are linked by a sequence of *a*-arrows (in which each arrow can be followed both forward and backward). The property of local connectedness then tells us that if $v\in\cc_a(w)$, then we must have $w\geq_a v$ or $v\geq_a w$. That is, if there is an undirected *a*-arrow path from *w* to *v*, then there is an *a*-arrow directly linking *w* and *v* in one direction or the other. Therefore, if we think of $\cc_a(w)$ as the set of worlds that the agent *a* considers to be possible whenever *w* is the actual world, local connectedness tells us that agent *a* must always have an opinion as to the relative plausibility between any two worlds that she considers to be possible. It is in this sense that each agent must be “opinionated“ as to the relative plausibility of worlds she considers possible. As an example, the property of local connectivity disallows the following picture: ![](../assets/dynamic-epistemic/figure-plaus-conf-lconnect.jpg) This picture is disallowed because because it violates local connectivity for $\geq_a$: we have $v\in\cc_a(w)$ and yet neither $v\geq_a w$ nor $w\geq_a v$. In detail: we have $v\in\cc_a(w)$ because we have the undirected *a*-arrow path $w\dashleftarrow_a u\dashrightarrow_a v$ from *w* to *v*; and we have neither $y\geq_a z$ nor $z\geq_a y$ because, after adding all implied arrows (in this case only reflexive arrows must be added), we find that we have neither $v\dashrightarrow_a w$ nor $v\dashleftarrow_a w$.
 
 Worlds in the same connected component are said to be *informationally equivalent*.
 
@@ -568,22 +569,22 @@ We are now ready for the formal definition of plausibility models. This definiti
 
 **Plausibility model.** Given a nonempty set $\sP$ of propositional letters and a finite nonempty set $\sA$ of agents, a *plausibility model* is a structure $$ M=(W,\geq,V) $$ consisting of
 
-- a nonempty set *W* of *worlds* identifying the possible states of affairs that might obtain,
-- a function $\geq$ that assigns to each agent $a\in\sA$ a binary relation $\geq_a$ on *W* satisfying the property of *Plausibility* that we define shortly, and
-- a *propositional valuation* *V* mapping each propositional letter to the set of worlds at which that letter is true.
+* a nonempty set *W* of *worlds* identifying the possible states of affairs that might obtain,
+* a function $\geq$ that assigns to each agent $a\in\sA$ a binary relation $\geq_a$ on *W* satisfying the property of *Plausibility* that we define shortly, and
+* a *propositional valuation* *V* mapping each propositional letter to the set of worlds at which that letter is true.
 
 We define the following relations, with a negation of a relation indicated by placing a slash through the relational symbol:
 
-- *Converse plausibility*: $w\leq_a v$ means we have $v\geq_a w$.
-- *Strict plausibility*: $w\gt_a v$ means we have $w\geq_a v$ and $v\not\geq_a w$.
-- *Strict converse plausibility*: $w\lt_a v$ means we have $v\geq_a w$ and $w\not\geq_a v$.
-- *Equi-plausibility*: $w\simeq_a v$ means we have $w\geq_a v$ and $v\geq_a w$.
+* *Converse plausibility*: $w\leq_a v$ means we have $v\geq_a w$.
+* *Strict plausibility*: $w\gt_a v$ means we have $w\geq_a v$ and $v\not\geq_a w$.
+* *Strict converse plausibility*: $w\lt_a v$ means we have $v\geq_a w$ and $w\not\geq_a v$.
+* *Equi-plausibility*: $w\simeq_a v$ means we have $w\geq_a v$ and $v\geq_a w$.
 
 For each world *w* in *W* and agent *a*, we define the *connected component* of *w*, also called the *a-connected component* if emphasizing *a* is important, as follows: $$ \cc_a(w) \coloneqq \{ v\in W \mid w({\geq_a}\cup{\leq_a})^*v\} . $$ If $\cc_a(w)=\cc_a(w)$, then we say that *w* and *v* are *informationally equivalent* (or that they are *a-informationally equivalent*). The relation $\geq_a$ must satisfy the property of *Plausibility*, which consists of the following three items:
 
-- $\geq_a$ is reflexive and transitive;
-- $\geq_a$ is *locally connected*: $v\in\cc_a(w)$ implies $w\geq_a v$ or $v\geq_a w$; and
-- $\geq_a$ is *converse well-founded*: for each nonempty set $S\subseteq W$ of worlds, the set $$ \textstyle \min_a(S)\coloneqq\{w\in S\mid \forall v\in S:v\not\lt_a w\} $$ of *a-minimal elements* of *S* is itself nonempty.
+* $\geq_a$ is reflexive and transitive;
+* $\geq_a$ is *locally connected*: $v\in\cc_a(w)$ implies $w\geq_a v$ or $v\geq_a w$; and
+* $\geq_a$ is *converse well-founded*: for each nonempty set $S\subseteq W$ of worlds, the set $$ \textstyle \min_a(S)\coloneqq\{w\in S\mid \forall v\in S:v\not\lt_a w\} $$ of *a-minimal elements* of *S* is itself nonempty.
 
 A *pointed plausibility model*, sometimes called a *scenario* or a *situation*, is a pair $(M,w)$ consisting of a plausibility model *M* and a world *w* (called the *point*) that designates the state of affairs that we (the formal modelers) currently assume to be actual.
 
@@ -597,11 +598,11 @@ $$\begin{gather*} F \ccoloneqq p \mid F \wedge F \mid \neg F \mid K_aF \mid \Box
 
 The satisfaction relation $\models$ between pointed plausibility models and formulas of \\eqref{KBox} is defined as follows.
 
-- $M,w\models p$ holds if and only if $w\in V(p)$.
-- $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
-- $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
-- $M,w\models K_aF$ holds if and only if $M,v\models F$ for each $v\in\cc_a(w)$.
-- $M,w\models \Box_aF$ holds if and only if $M,v\models F$ for each $v\leq_a w$.
+* $M,w\models p$ holds if and only if $w\in V(p)$.
+* $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
+* $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
+* $M,w\models K_aF$ holds if and only if $M,v\models F$ for each $v\in\cc_a(w)$.
+* $M,w\models \Box_aF$ holds if and only if $M,v\models F$ for each $v\leq_a w$.
 
 For each \\eqref{KBox}-formula *F* and plausibility model $M = (W, \geq, V)$, we define the set
 
@@ -631,8 +632,8 @@ The notion of conditional belief allows us to connect the notions knowledge poss
 
 **Theorem.** For each pointed plausibility model $(M,w)$, we have each of the following.
 
-- $M,w\models K_aF$ if and only if for each \\eqref{KBox}-formula *G*, we have $M,w\models B_a^GF$. “Information possession $K_a$ is belief that persists under receipt of *any* information.”
-- $M,w\models\Box_aF$ if and only if for each \\eqref{KBox}-formula *G* satisfying $M,w\models G$, we have $M,w\models B_a^GF$. “Defeasible knowledge $\Box_a$ is belief that persists under receipt of *true* information.”
+* $M,w\models K_aF$ if and only if for each \\eqref{KBox}-formula *G*, we have $M,w\models B_a^GF$. “Information possession $K_a$ is belief that persists under receipt of *any* information.”
+* $M,w\models\Box_aF$ if and only if for each \\eqref{KBox}-formula *G* satisfying $M,w\models G$, we have $M,w\models B_a^GF$. “Defeasible knowledge $\Box_a$ is belief that persists under receipt of *true* information.”
 
 Conditional belief gives rise to a notion of *unconditional belief* obtained by taking the trivial condition $\top$ (i.e., the propositional constant for truth) as the condition:
 
@@ -646,10 +647,10 @@ We conclude this section with the axiomatic theory characterizing those formulas
 
 **The axiomatic theory $\KBox$.**
 
-- The $\mathsf{S5}$ axiom schemes and rules for $K_a$ for each $a\in\sA$
-- The $\mathsf{S4}$ axiom schemes and rules for $\Box_a$ for each $a\in\sA$
-- $K_aF\to\Box_a F$ “If *F* follows from *a*’s information, then *a* defeasibly knows *F*.”
-- $K_a(\Box_a F\to G)\lor K_a(\Box_a G\to F)$ “Worlds consistent with the information received are always comparable in terms of plausibility.” (That this axiom has this meaning requires some technical details; see Baltag et al. (2014). In particular, the axiom may be viewed as a slight modification of the .3 scheme from basic modal logic; see, e.g., Blackburn et al. 2002).
+* The $\mathsf{S5}$ axiom schemes and rules for $K_a$ for each $a\in\sA$
+* The $\mathsf{S4}$ axiom schemes and rules for $\Box_a$ for each $a\in\sA$
+* $K_aF\to\Box_a F$ “If *F* follows from *a*’s information, then *a* defeasibly knows *F*.”
+* $K_a(\Box_a F\to G)\lor K_a(\Box_a G\to F)$ “Worlds consistent with the information received are always comparable in terms of plausibility.” (That this axiom has this meaning requires some technical details; see Baltag et al. (2014). In particular, the axiom may be viewed as a slight modification of the .3 scheme from basic modal logic; see, e.g., Blackburn et al. 2002).
 
 **$\KBox$ Soundness and Completeness.** $\KBox$ is sound and complete with respect to the collection $\sC_*$ of pointed plausibility models. That is, for each \\eqref{KBox}-formula *F*, we have that $\KBox\vdash F$ if and only if $\sC_*\models F$.
 
@@ -657,8 +658,8 @@ Instead of taking information possession $K_a$ and defeasible knowledge $\Box_a$
 
 We may define a number of additional propositional attitudes beyond conditional belief $B_a^GF$, defeasible knowledge $\Box_aF$, and information possession $K_aF$. We take a brief look at a two of these that have important connections with the Belief Revision literature.
 
-- The *unary revision operator* $*_aF$ has the semantics: $$M,w\models *_aF \mbox{ means } M,w\models F \mbox{ and } M,v\not\models F \mbox{ for all } v\lt_a w$$ That is, to say that $*_aF$ is true at world *w* means that *F* is true at *w* and that *F* is false at any world *v* that agent *a* ranks strictly more plausible. So to have $*_aF$ true at *w* says that *w* will be among the most plausible after the agent undergoes a belief revision by *F*. The unary revision operator $*_aF$ therefore picks out the worlds that will make up agent *a*’s theory of beliefs after revision by *F*. As such, we have $$ M,w\models B_a^FG \quad\text{ iff } M,w\models K_a(*_aF\to G), $$ which says that agent *a* believes *G* after revision by *F* if and only if she knows that *G* is a consequence of her theory after revision by *F*.
-- For each natural number *n*, we have a *degree-n belief operator* $B_a^nF$. To define the semantics of these operators, we first define formulas $b_a^n$ for each natural number *n* according to the following: $$\begin{align*} b_a^0 &= *_a\top, \\ b_a^{n+1} &= *_a(\lnot b_a^0\land \lnot b_a^1\land\cdots\land\lnot b_a^n) . \end{align*}$$ $b_a^0$ is true at the worlds the agent *a* ranks most plausible overall, $b_a^1$ is true at the worlds the agent *a* ranks next-most plausible after the $b_a^0$-worlds, $b_a^2$ is picks out the next-most plausible after the $b_a^1$-worlds, and so on. The $b_a^n$-worlds thereby pick out agent *a*’s “degree-*n* theory of belief”, which is the collection of beliefs the agent will hold after giving up all theories of lesser degree. This setup allows us to realize Spohn's (1988)[^spohn-1988] notion of “degrees of belief”: $$ M,w\models B_a^nF \mbox{ means } M,w\models K_a(b_a^n\to F)\land \bigwedge_{i\lt n}\lnot K_a(b_a^i\to F), $$ which says that agent *a* believes *F* to degree *n* if and only if she knows it follows from her degree-*n* theory and she does not know it to follow from any of her theories of lesser degree.
+* The *unary revision operator* $*_aF$ has the semantics: $$M,w\models *_aF \mbox{ means } M,w\models F \mbox{ and } M,v\not\models F \mbox{ for all } v\lt_a w$$ That is, to say that $*_aF$ is true at world *w* means that *F* is true at *w* and that *F* is false at any world *v* that agent *a* ranks strictly more plausible. So to have $*_aF$ true at *w* says that *w* will be among the most plausible after the agent undergoes a belief revision by *F*. The unary revision operator $*_aF$ therefore picks out the worlds that will make up agent *a*’s theory of beliefs after revision by *F*. As such, we have $$ M,w\models B_a^FG \quad\text{ iff } M,w\models K_a(*_aF\to G), $$ which says that agent *a* believes *G* after revision by *F* if and only if she knows that *G* is a consequence of her theory after revision by *F*.
+* For each natural number *n*, we have a *degree-n belief operator* $B_a^nF$. To define the semantics of these operators, we first define formulas $b_a^n$ for each natural number *n* according to the following: $$\begin{align*} b_a^0 &= *_a\top, \\ b_a^{n+1} &= *_a(\lnot b_a^0\land \lnot b_a^1\land\cdots\land\lnot b_a^n) . \end{align*}$$ $b_a^0$ is true at the worlds the agent *a* ranks most plausible overall, $b_a^1$ is true at the worlds the agent *a* ranks next-most plausible after the $b_a^0$-worlds, $b_a^2$ is picks out the next-most plausible after the $b_a^1$-worlds, and so on. The $b_a^n$-worlds thereby pick out agent *a*’s “degree-*n* theory of belief”, which is the collection of beliefs the agent will hold after giving up all theories of lesser degree. This setup allows us to realize Spohn's (1988)[^spohn-1988] notion of “degrees of belief”: $$ M,w\models B_a^nF \mbox{ means } M,w\models K_a(b_a^n\to F)\land \bigwedge_{i\lt n}\lnot K_a(b_a^i\to F), $$ which says that agent *a* believes *F* to degree *n* if and only if she knows it follows from her degree-*n* theory and she does not know it to follow from any of her theories of lesser degree.
 
 ### 4.4 The Logic of Doxastic Actions: Action-priority update
 
@@ -668,9 +669,9 @@ For the present theory of conditional belief $B_a^FG$, defeasible knowledge $\Bo
 
 **Plausibility action model.** Given a set of formulas $\Lang$ and a finite nonempty set $\sA$ of agents, a *plausibility action model* is a structure $$ A=(E,\geq,\pre) $$ consisting of
 
-- a nonempty finite set *E* of the possible communicative *events* that might occur,
-- a function $\geq$ that assigns to each agent $a\in\sA$ a binary relation $\geq_a$ on *E* satisfying the property of Plausibility defined earlier, and
-- a function $\pre:E\to\Lang$ that assigns to each event *e* in *E* a formula $\pre(e)\in\Lang$ called the *precondition* of *e*. Intuitively, the precondition is announced when the event occurs.
+* a nonempty finite set *E* of the possible communicative *events* that might occur,
+* a function $\geq$ that assigns to each agent $a\in\sA$ a binary relation $\geq_a$ on *E* satisfying the property of Plausibility defined earlier, and
+* a function $\pre:E\to\Lang$ that assigns to each event *e* in *E* a formula $\pre(e)\in\Lang$ called the *precondition* of *e*. Intuitively, the precondition is announced when the event occurs.
 
 A *pointed plausibility action model*, sometimes also called an *action*, is a pair $(A,e)$ consisting of a plausibility action model *A* and an event *e* in *A* that is called the *point*. In drawing plausibility action models, events are drawn as rectangles, a point (if any) is indicated with a double rectangle, and arrows are drawn using dashes (as for plausibility models). We use many of the same drawing and terminological conventions for plausibility action models that we use for (pointed) plausibility models.
 
@@ -690,11 +691,11 @@ The “action-priority update” is the analog of the product update for plausib
 
 **Action-priority update (Baltag and Smets 2008b)[^baltag-2008b].** Let $(M,w)$ be a pointed plausibility model and $(A,e)$ be a pointed plausibility action model. Let $\models$ be a binary satisfaction relation defined between $(M,w)$ and formulas in the language $\Lang$ of the precondition function $\pre^A:E^A\to\Lang$ of the plausibility action model *A*. If $M,w\models\pre^A(e)$, then the plausibility model $$ M[A]=(W[A],{\geq}[A],V[A]) $$ is defined via the *action-priority update* operation $M\mapsto M[A]$ given as follows:
 
-- $W[A] \coloneqq \{ (v,f)\in W\times E \mid M,v\models\pre^A(f) \}$ — pair worlds with events whose preconditions they satisfy;
-- $(v_1,f_1)\mathrel{{\geq}[A]_a}(v_2,f_2)$ if and only if we have one of the following:
-- $f_1\gt_a f_2$ and $\cc_a(v_1)=\cc_a(v_2)$ — events of strictly differing plausibility are applied to informationally equivalent worlds, or
-- $f_1\simeq_a f_2$ and $v_1\geq_a v_2$ — equi-plausible events are applied to informationally equivalent worlds of differing plausibility;
-- $V[A]((v,f))\coloneqq V^M(p)$ — make the valuation of *p* at the pair $(v,f)$ just as it was at *v*.
+* $W[A] \coloneqq \{ (v,f)\in W\times E \mid M,v\models\pre^A(f) \}$ — pair worlds with events whose preconditions they satisfy;
+* $(v_1,f_1)\mathrel{{\geq}[A]_a}(v_2,f_2)$ if and only if we have one of the following:
+* $f_1\gt_a f_2$ and $\cc_a(v_1)=\cc_a(v_2)$ — events of strictly differing plausibility are applied to informationally equivalent worlds, or
+* $f_1\simeq_a f_2$ and $v_1\geq_a v_2$ — equi-plausible events are applied to informationally equivalent worlds of differing plausibility;
+* $V[A]((v,f))\coloneqq V^M(p)$ — make the valuation of *p* at the pair $(v,f)$ just as it was at *v*.
 
 An action $(A,e)$ operates on an initial situation $(M,w)$ satisfying $M,w\models\pre^A(e)$ via the action-priority update to produce the resultant situation $(M[A],(w,e))$. Note that we may write the plausibility relation $\mathrel{{\geq}[A]_a}$ for agent *a* after the action-priority update by *A* simply as $\geq_a$ when the meaning is clear from context.
 
@@ -704,7 +705,7 @@ $$\begin{gather*} F \ccoloneqq p \mid F \wedge F \mid \neg F \mid K_aF \mid \Box
 
 The satisfaction relation $\models$ between pointed plausibility models and formulas of \\eqref{APUL} is the smallest extension of the above-defined satisfaction relation $\models$ for \\eqref{KBox} satisfying the following:
 
-- $M,w\models[A,e]G$ holds if and only if $M,w\not\models\pre(e)$ or $M[A],(w,e)\models G$, where the model $M[A]$ is given by the action-priority update.
+* $M,w\models[A,e]G$ holds if and only if $M,w\not\models\pre(e)$ or $M[A],(w,e)\models G$, where the model $M[A]$ is given by the action-priority update.
 
 In addition to the revisable public announcement (Figure 9), there are a number of interesting pointed plausibility action models.
 
@@ -720,28 +721,28 @@ The plausibility action model version of the private announcement (Figure 11) is
 
 Finally, van Benthem (2007)[^benthem-2007][^benthem-2007-2][^benthem-2007-3] studied two important operations on multi-agent plausibility models that are representable using the action-priority update.
 
-- The *lexicographic upgrade* $[\Up F]G$ (Rott 1989; van Benthem 2007)[^rott-1989][^benthem-2007][^benthem-2007-2][^benthem-2007-3]: after changing the plausibility relation so that *F*-worlds are ranked over $\lnot F$-worlds but worlds within each of the *F*- and $\lnot F$-regions are ranked as before, *G* is true. The lexicographic upgrade by *F* is just the revisable public announcement of *F* (Figure 9): $$M,w\models[\Up F]G \quad\text{ iff } M,w\models[\rPub(F),e]G.$$
-- The *conservative upgrade* $[\up F]G$ (Boutilier 1993; van Benthem 2007)[^boutilier-1993][^benthem-2007][^benthem-2007-2][^benthem-2007-3]: after changing the plausibility relation so that the best *F*-worlds are ranked over all other worlds but the rankings are otherwise left unchanged, *G* is true. We note that in the case where the set $\sA$ of agents consists of just the one agent *a*, we have $$\begin{align*} M,w\models[\up F]G\quad & \text{ iff } M,w\models[\Up*_aF]G \\ & \text{ iff } M,w\models[\rPub(*_aF),e] \end{align*}$$ which says that the conservative upgrade by *F* is equal to the lexicographic upgrade by $*_aF$ in the case of a single agent *a*. This makes sense: $*_aF$ picks out the most plausible *F*-worlds, and then the lexicographic upgrade $\Up *_aF$ ranks these most plausible *F*-worlds as most plausible overall and leaves all other rankings as before. In the multi-agent case with *n* agents, we observe that a plausibility action model with $2^n$ actions is equivalent to $\Up F$. In particular, let $$ \CU(F) \coloneqq (E,\geq,\pre) $$ be the plausibility action model defined as follows:
-- $E\coloneqq\{e_I \mid I\subseteq\sA\}$ — there is one event $e_I$ for each (possibly empty) subset $I\subseteq\sA$ of agents,
-- $e_I\geq_a e_J$ if and only if $a\in J$ — event $e_J$ is of equal or grader plausibility according to *a* iff *a* is a member of *J*, and
-- $\pre(e_I) \coloneqq (\bigwedge_{i\in I}*_i F)\land (\bigwedge_{j\in(\sA-I)}\lnot *_jF)$ — event $e_I$ picks out the worlds that are best *F*-worlds for agents in *I* and not best *F*-worlds for agents not in *I*. Intuitively, this plausibility action model has each agent *a* split the events into two categories: those that are best *F*-worlds according to *a* make up the first category and are ranked highest, and those that are not best *F*-worlds according to *a* make up the second category and are ranked strictly less plausible than the first category. In particular, since we have $e_I\leq_a e_J$ if and only if *a* is in *I*, it follows that:
-- if $i\in I\cap J$, then $e_I\simeq_a e_J$;
-- if $i\in I-J$, then $e_I\lt_a e_J$;
-- if $i\in J-I$, then $e_I\gt_a e_J$;
-- if $i\in \sA-(I\cup J)$, then $e_I\simeq_a e_J$. So the $e_I$’s having *i* in *I* make up the first category and are all ranked most plausible overall by *a*, and the $e_I$’s not having *i* in *I* make up the second category are ranked strictly less plausible by *a*. The preconditions are arranged so that any two events are pairwise inconsistent: if $I\neq J$, then *I* and *J* differ on at least one agent *a* and therefore they differ on whether their precondition asserts $*_aF$ or its negation $\lnot *_aF$. Further, the preconditions of the events exhaust all possibilities: given a world *w* of a plausibility model, there is a (possibly empty) set of agents *I* such that the agents in *I* rank *w* as a best *F*-world and the agents not in *I* do not rank *w* as a best *F*-world; as such, world *w* satisfies the precondition of $e_I$ for the set *I* in question. Therefore, the events in $\CU(F)$ partition the worlds of a given input plausibility model into a number of pieces, one piece for each subset $I\subseteq\sA$. The piece of the given model corresponding to the subset *I* is picked out by event $e_I$ and consists of those worlds in the given model that satisfy the precondition $\pre(e_I)$; these are the worlds that are best *F*-worlds according to the agents in *I* and not best *F*-worlds according to the agents not in *I*. So we see that $\CU(F)$ breaks up the model into various pieces based on which of the agents think the worlds in the given piece are best *F*-worlds, has the agents rank the pieces so that each agent has her best *F*-worlds outrank all other worlds, and otherwise leaves the ranking as it was. Accordingly, it is not too hard to see that we have $$ M,w\models[\up F]G \quad\text{ iff } M,w\models\bigvee_{I\subseteq\sA}[\CU(F),e_I]G \mbox{ (general case),} $$ which says that the conservative upgrade by *F* is equal to the action-priority update brought about by the pointed plausibility action model $(\CU(F),e_I)$ for some subset $I\subseteq\sA$. As already stated, a world in the initial model will satisfy the precondition of exactly one event $e_J$. Therefore, the truth at *w* of the disjunction $\bigvee_{I\subseteq\sA}[\CU(F),e_I]G$ is determined by evaluating the truth at *w* of the disjunct $[\CU(F),e_J]G$ for the particular *J* corresponding to *w*.
+* The *lexicographic upgrade* $[\Up F]G$ (Rott 1989; van Benthem 2007)[^rott-1989][^benthem-2007][^benthem-2007-2][^benthem-2007-3]: after changing the plausibility relation so that *F*-worlds are ranked over $\lnot F$-worlds but worlds within each of the *F*- and $\lnot F$-regions are ranked as before, *G* is true. The lexicographic upgrade by *F* is just the revisable public announcement of *F* (Figure 9): $$M,w\models[\Up F]G \quad\text{ iff } M,w\models[\rPub(F),e]G.$$
+* The *conservative upgrade* $[\up F]G$ (Boutilier 1993; van Benthem 2007)[^boutilier-1993][^benthem-2007][^benthem-2007-2][^benthem-2007-3]: after changing the plausibility relation so that the best *F*-worlds are ranked over all other worlds but the rankings are otherwise left unchanged, *G* is true. We note that in the case where the set $\sA$ of agents consists of just the one agent *a*, we have $$\begin{align*} M,w\models[\up F]G\quad & \text{ iff } M,w\models[\Up*_aF]G \\ & \text{ iff } M,w\models[\rPub(*_aF),e] \end{align*}$$ which says that the conservative upgrade by *F* is equal to the lexicographic upgrade by $*_aF$ in the case of a single agent *a*. This makes sense: $*_aF$ picks out the most plausible *F*-worlds, and then the lexicographic upgrade $\Up *_aF$ ranks these most plausible *F*-worlds as most plausible overall and leaves all other rankings as before. In the multi-agent case with *n* agents, we observe that a plausibility action model with $2^n$ actions is equivalent to $\Up F$. In particular, let $$ \CU(F) \coloneqq (E,\geq,\pre) $$ be the plausibility action model defined as follows:
+* $E\coloneqq\{e_I \mid I\subseteq\sA\}$ — there is one event $e_I$ for each (possibly empty) subset $I\subseteq\sA$ of agents,
+* $e_I\geq_a e_J$ if and only if $a\in J$ — event $e_J$ is of equal or grader plausibility according to *a* iff *a* is a member of *J*, and
+* $\pre(e_I) \coloneqq (\bigwedge_{i\in I}*_i F)\land (\bigwedge_{j\in(\sA-I)}\lnot *_jF)$ — event $e_I$ picks out the worlds that are best *F*-worlds for agents in *I* and not best *F*-worlds for agents not in *I*. Intuitively, this plausibility action model has each agent *a* split the events into two categories: those that are best *F*-worlds according to *a* make up the first category and are ranked highest, and those that are not best *F*-worlds according to *a* make up the second category and are ranked strictly less plausible than the first category. In particular, since we have $e_I\leq_a e_J$ if and only if *a* is in *I*, it follows that:
+* if $i\in I\cap J$, then $e_I\simeq_a e_J$;
+* if $i\in I-J$, then $e_I\lt_a e_J$;
+* if $i\in J-I$, then $e_I\gt_a e_J$;
+* if $i\in \sA-(I\cup J)$, then $e_I\simeq_a e_J$. So the $e_I$’s having *i* in *I* make up the first category and are all ranked most plausible overall by *a*, and the $e_I$’s not having *i* in *I* make up the second category are ranked strictly less plausible by *a*. The preconditions are arranged so that any two events are pairwise inconsistent: if $I\neq J$, then *I* and *J* differ on at least one agent *a* and therefore they differ on whether their precondition asserts $*_aF$ or its negation $\lnot *_aF$. Further, the preconditions of the events exhaust all possibilities: given a world *w* of a plausibility model, there is a (possibly empty) set of agents *I* such that the agents in *I* rank *w* as a best *F*-world and the agents not in *I* do not rank *w* as a best *F*-world; as such, world *w* satisfies the precondition of $e_I$ for the set *I* in question. Therefore, the events in $\CU(F)$ partition the worlds of a given input plausibility model into a number of pieces, one piece for each subset $I\subseteq\sA$. The piece of the given model corresponding to the subset *I* is picked out by event $e_I$ and consists of those worlds in the given model that satisfy the precondition $\pre(e_I)$; these are the worlds that are best *F*-worlds according to the agents in *I* and not best *F*-worlds according to the agents not in *I*. So we see that $\CU(F)$ breaks up the model into various pieces based on which of the agents think the worlds in the given piece are best *F*-worlds, has the agents rank the pieces so that each agent has her best *F*-worlds outrank all other worlds, and otherwise leaves the ranking as it was. Accordingly, it is not too hard to see that we have $$ M,w\models[\up F]G \quad\text{ iff } M,w\models\bigvee_{I\subseteq\sA}[\CU(F),e_I]G \mbox{ (general case),} $$ which says that the conservative upgrade by *F* is equal to the action-priority update brought about by the pointed plausibility action model $(\CU(F),e_I)$ for some subset $I\subseteq\sA$. As already stated, a world in the initial model will satisfy the precondition of exactly one event $e_J$. Therefore, the truth at *w* of the disjunction $\bigvee_{I\subseteq\sA}[\CU(F),e_I]G$ is determined by evaluating the truth at *w* of the disjunct $[\CU(F),e_J]G$ for the particular *J* corresponding to *w*.
 
 We now study the axiomatic theory of Action-Priority Update Logic.
 
 **The axiomatic theory $\APUL$.**
 
-- Axiom schemes and rules for the theory $\KBox$
-- Reduction axioms:
-- $[A,e]p\leftrightarrow(\pre(e)\to p)$ for letters $p\in\sP$ “After a non-executable action, every letter holds—a contradiction. After an executable action, letters retain their truth values.”
-- $[A,e](G\land H)\leftrightarrow([A,e]G\land[A,e]H)$ “A conjunction is true after an action iff each conjunct is.”
-- $[A,e]\lnot G\leftrightarrow(\pre(e)\to\lnot[A,e]G)$ “*G* is false after an action iff the action, whenever executable, does not make *G* true.”
-- $[A,e]K_aG\leftrightarrow(\pre(e)\to\bigwedge_{e\simeq_a f}K_a[A,f]G)$ “*a* has information that *G* after an action iff the action, whenever executable, provides *a* with information that *G* will become true despite the uncertainty in her information as to the actual event.”
-- $[A,e]\Box_a G\leftrightarrow(\pre(e)\to (\bigwedge_{e\gt_a f}K_a[A,f]G) \land (\bigwedge_{e\simeq_a f}\Box_a[A,f]G))$ “*a* defeasibly knows *G* after an action iff the action, whenever executable, provides *a* with information that *G* will become true after all more plausible events and, further, gives *a* defeasible knowledge that *G* will become true after all equi-plausible events.”
-- Action Necessitation Rule: from *G*, infer $[A,e]G$ “A validity holds after any action.”
+* Axiom schemes and rules for the theory $\KBox$
+* Reduction axioms:
+* $[A,e]p\leftrightarrow(\pre(e)\to p)$ for letters $p\in\sP$ “After a non-executable action, every letter holds—a contradiction. After an executable action, letters retain their truth values.”
+* $[A,e](G\land H)\leftrightarrow([A,e]G\land[A,e]H)$ “A conjunction is true after an action iff each conjunct is.”
+* $[A,e]\lnot G\leftrightarrow(\pre(e)\to\lnot[A,e]G)$ “*G* is false after an action iff the action, whenever executable, does not make *G* true.”
+* $[A,e]K_aG\leftrightarrow(\pre(e)\to\bigwedge_{e\simeq_a f}K_a[A,f]G)$ “*a* has information that *G* after an action iff the action, whenever executable, provides *a* with information that *G* will become true despite the uncertainty in her information as to the actual event.”
+* $[A,e]\Box_a G\leftrightarrow(\pre(e)\to (\bigwedge_{e\gt_a f}K_a[A,f]G) \land (\bigwedge_{e\simeq_a f}\Box_a[A,f]G))$ “*a* defeasibly knows *G* after an action iff the action, whenever executable, provides *a* with information that *G* will become true after all more plausible events and, further, gives *a* defeasible knowledge that *G* will become true after all equi-plausible events.”
+* Action Necessitation Rule: from *G*, infer $[A,e]G$ “A validity holds after any action.”
 
 The first three reduction axioms are identical to the corresponding reduction axioms for $\EAL$. The fourth $\APUL$ reduction axiom is almost identical to the fourth $\EAL$ reduction axiom. In particular, the fourth $\EAL$ reduction axiom, which reads
 
@@ -751,8 +752,8 @@ differs only in the conjunction on the right-hand side: the $\EAL$ axiom has its
 
 The fifth $\APUL$ reduction axiom is new. This axiom captures the essence of the action-priority update: for an agent to have defeasible knowledge after an action, she must have information about what happens as a result of more plausible actions and, further, she must have defeasible knowledge about the outcome of equi-plausible actions. The reason for this follows from the definition of the resulting plausibility relation ${\geq}[A]_a$. As a reminder, this is defined by setting $(v_1,f_1)\mathrel{{\geq}[A]_a}(v_2,f_2)$ if and only if we have one of the following:
 
-- $f_1\gt_a f_2$ and $\cc_a(v_1)=\cc_a(v_2)$ — events of strictly differing plausibility are applied to informationally equivalent worlds; or
-- $f_1\simeq_a f_2$ and $v_1\geq_a v_2$ — equi-plausible events are applied to informationally equivalent worlds of differing plausibility.
+* $f_1\gt_a f_2$ and $\cc_a(v_1)=\cc_a(v_2)$ — events of strictly differing plausibility are applied to informationally equivalent worlds; or
+* $f_1\simeq_a f_2$ and $v_1\geq_a v_2$ — equi-plausible events are applied to informationally equivalent worlds of differing plausibility.
 
 Looking to the fifth $\APUL$ reduction axiom, the conjunct $\bigwedge_{e\gt_a f}K_a[A,f]G$ says that *G* is true whenever an event of plausibility strictly greater than *e* is applied to a world within *a*’s current connected component. This tells us that *G* is true at worlds having greater plausibility in light of the first bulleted item above. The other conjunct $\bigwedge_{e\simeq_a f}\Box_a[A,f]G)$ of the fifth $\APUL$ reduction axiom says that *G* is true whenever an event equi-plausible with *e* is applied to world of equal or greater plausibility within *a*’s current connected component. This tells us that *G* is true at worlds having greater or equal plausibility in light of the second bulleted item above. Taken together, since these two bulleted items define when it is that a world has equal or greater plausibility in the resultant model $M[A]$, the truth of these two conjuncts at an initial situation $(M,w)$ at which $(A,e)$ is executable implies that *G* is true at all worlds of equal or greater plausibility than the actual world $(w,e)$ of the resultant model $M[A]$. That is, we have $M[A],(w,e)\models\Box_a G$ and therefore that $M,w\models[A,e]G$. This explains the right-to-left direction of the fifth $\APUL$ reduction axiom. The left-to-right direction is explained similarly.
 
@@ -768,16 +769,16 @@ As is the case for $\EAL$, it is possible to combine two consecutive actions int
 
 **Plausibility action model composition.** The *composition* $A\circ B=(E,\geq,\pre)$ of plausibility action models $A=(E^A,\geq^A,\pre^A)$ and $B=(E^B,\geq^B,\pre^B)$ is defined as follows:
 
-- $E=E^A\times E^B$ — composed events are pairs $(e,f)$ of constituent events;
-- $(e_1,f_1)\geq_a (e_2,f_2)$ if and only if one of the following obtains:
-- $e_1\geq_a e_2$ and $\cc_a(f_1)=\cc_a(f_2)$ — events of differing plausibility are followed by informationally equivalent events, or
-- $e_1\simeq_a e_2$ and $f_1\geq_a f_2$ — equi-plausible events are followed by informationally equivalent events of differing plausibility;
-- $\pre((e_1,e_2)) = \pre^A(e_1)\land[A,e_1]\pre^B(e_2)$ — a composed event is executable iff the first constituent is executable and, after it occurs, the second constituent is executable as well.
+* $E=E^A\times E^B$ — composed events are pairs $(e,f)$ of constituent events;
+* $(e_1,f_1)\geq_a (e_2,f_2)$ if and only if one of the following obtains:
+* $e_1\geq_a e_2$ and $\cc_a(f_1)=\cc_a(f_2)$ — events of differing plausibility are followed by informationally equivalent events, or
+* $e_1\simeq_a e_2$ and $f_1\geq_a f_2$ — equi-plausible events are followed by informationally equivalent events of differing plausibility;
+* $\pre((e_1,e_2)) = \pre^A(e_1)\land[A,e_1]\pre^B(e_2)$ — a composed event is executable iff the first constituent is executable and, after it occurs, the second constituent is executable as well.
 
 **Composition Theorem.** Each instance of the following schemes is $\APUL$-derivable.
 
-- Composition Scheme: $[A,e][B,f]G\leftrightarrow[A\circ B,(e,f)]G$
-- Associativity Scheme: $[A\circ B,(e,f)][C,g]H \leftrightarrow [A,e][B\circ C,(f,g)]H]$
+* Composition Scheme: $[A,e][B,f]G\leftrightarrow[A\circ B,(e,f)]G$
+* Associativity Scheme: $[A\circ B,(e,f)][C,g]H \leftrightarrow [A,e][B\circ C,(f,g)]H]$
 
 It is also possible to add valuation-changing substitutions (i.e., “factual changes”) to plausibility action models. This is done exactly as it is done for action models proper: substitutions are added to plausibility action models, the action-priority update is modified to account for substitutions in the semantics, and the first reduction axiom is changed to account for substitutions in the axiomatics. See [Appendix G](dynamic-epistemic.appendix-G-EAL.md) for details.
 
@@ -785,9 +786,9 @@ It is also possible to add valuation-changing substitutions (i.e., “factual ch
 
 One development in DEL is work aimed toward building logics of evidence, belief, and knowledge for use in Formal Epistemology.
 
-- Velázquez-Quesada (2009)[^velázquez-quesada-2009] and van Benthem and Velázquez-Quesada (2010) study logics of inference and update. These have models containing worlds that explicitly list the formulas of which agents are “aware”, like awareness logics (Fagin et al. 1995)[^fagin-1995], except that DEL-style modalities can change these awareness sets, allowing agents to increase the formulas of which they are aware and make inferences with these formulas over time. In this sense, the “awareness sets” may be though of as evidence for the formulas the agents presently know.
-- Baltag, Renne, and Smets (2014) study a logic of “conclusive” (or “good”) evidence based on a combination of plausibility models with an adaptation of the syntactic bookkeeping mechanisms of Justification Logic (Artemov 2008; Artemov and Fitting 2012)[^artemov-2008][^artemov-2012]. They argue that their work generalizes the awareness logics of Velázquez-Quesada (2009)[^velázquez-quesada-2009] and van Benthem and Velázquez-Quesada (2010) and better addresses updates with higher-order information.
-- A different approach to evidence in Dynamic Epistemic Logic was proposed by van Benthem and Pacuit (2011a,b) and studied further in van Benthem, Fernández-Dunque, and Pacuit (2012, 2014). This approach is much less syntactic than the Justification Logic-style approaches, focusing instead on the semantic notion of modal “neighborhood” (or “minimal”) models that have been repurposed with an evidential twist.
+* Velázquez-Quesada (2009)[^velázquez-quesada-2009] and van Benthem and Velázquez-Quesada (2010) study logics of inference and update. These have models containing worlds that explicitly list the formulas of which agents are “aware”, like awareness logics (Fagin et al. 1995)[^fagin-1995], except that DEL-style modalities can change these awareness sets, allowing agents to increase the formulas of which they are aware and make inferences with these formulas over time. In this sense, the “awareness sets” may be though of as evidence for the formulas the agents presently know.
+* Baltag, Renne, and Smets (2014) study a logic of “conclusive” (or “good”) evidence based on a combination of plausibility models with an adaptation of the syntactic bookkeeping mechanisms of Justification Logic (Artemov 2008; Artemov and Fitting 2012)[^artemov-2008][^artemov-2012]. They argue that their work generalizes the awareness logics of Velázquez-Quesada (2009)[^velázquez-quesada-2009] and van Benthem and Velázquez-Quesada (2010) and better addresses updates with higher-order information.
+* A different approach to evidence in Dynamic Epistemic Logic was proposed by van Benthem and Pacuit (2011a,b) and studied further in van Benthem, Fernández-Dunque, and Pacuit (2012, 2014). This approach is much less syntactic than the Justification Logic-style approaches, focusing instead on the semantic notion of modal “neighborhood” (or “minimal”) models that have been repurposed with an evidential twist.
 
 We refer the reader to [Appendix K](dynamic-epistemic.appendix-K-evidence.md) for further details.
 
@@ -795,8 +796,8 @@ We refer the reader to [Appendix K](dynamic-epistemic.appendix-K-evidence.md) fo
 
 Dynamic Epistemic Logics that incorporate probability have been studied by a number of authors. Van Benthem (2003)[^benthem-2003], Kooi (2003)[^kooi-2003], Baltag and Smets (2008a), and van Benthem, Gerbrandy, and Kooi (2009b) studied logics of finite probability spaces. Sack (2009)[^sack-2009] extended the work of Kooi (2003)[^kooi-2003] and van Benthem, Gerbrandy, and Kooi (2009b) to full probability spaces (based on σ-algebras of events). Of these, we mention two in particular:
 
-- Baltag and Smets (2008a) develop logics of finite probability spaces that connect three areas of work: the Popper–Réyni–de Finetti extension of Bayesian probabilistic conditionalization, the theory of Belief Revision, and Dynamic Epistemic Logic. This leads to a definition of an action-model-style probabilistic product update that permits update on events of probability zero (which is required by belief revision).
-- Van Benthem, Gerbrandy, and Kooi (2009b) have a different approach with action-model-style probabilistic update that takes into account three sources of probabilistic information: prior probabilities, occurrence probabilities, and observation probabilities.
+* Baltag and Smets (2008a) develop logics of finite probability spaces that connect three areas of work: the Popper–Réyni–de Finetti extension of Bayesian probabilistic conditionalization, the theory of Belief Revision, and Dynamic Epistemic Logic. This leads to a definition of an action-model-style probabilistic product update that permits update on events of probability zero (which is required by belief revision).
+* Van Benthem, Gerbrandy, and Kooi (2009b) have a different approach with action-model-style probabilistic update that takes into account three sources of probabilistic information: prior probabilities, occurrence probabilities, and observation probabilities.
 
 We refer the reader to [Appendix L](dynamic-epistemic.appendix-L-probability.md) for further details.
 
@@ -816,10 +817,10 @@ For more on this, we refer the interested reader to [Appendix N](dynamic-epistem
 
 A number of works utilize tools and techniques from Dynamic Epistemic Logic for formal reasoning on topics in mainstream Epistemology.
 
-- Baltag and Smets (2008b) use plausibility models (Section 4.3) and The Logic of Doxastic Actions (Section 4.4) to capture a number of notions of knowledge, including Aumann’s partition-based notion and Stalnaker’s (2006)[^stalnaker-2006] formalization of Lehrer’s (1990, 2000)[^lehrer-1990][^lehrer-2000] defeasibility analysis of knowledge.
-- Building on the work mentioned in the previous item, Baltag, Renne, and Smets (2014) show that a theory $\JBG$ of Justified Belief with “Good” Evidence can be used to reason about certain examples from mainstream Epistemology. For example, Gettier (1963)[^gettier-1963] constructs a famous counterexample to the claim that “knowledge” may be equated with “justified true belief” (i.e., justified *correct* belief). In this example, an agent—let us call her *a*—has evidence for a propositional letter *f*, concludes via logical deduction that $b\lor f$, and therefore has evidence for this disjunction; however, unknown to the agent, *f* is false but *b* is true. She therefore has justified true belief but not knowledge that $b\lor f$ is true (since her reason for believing this disjunction is based on her belief in the wrong disjunct). This example is easily reconstructed in $\JBG$, providing one formal account of an agent whose justified belief is correct and yet the agent does not have knowledge (even in a weakly defeasible sense). See [Appendix K](dynamic-epistemic.appendix-K-evidence.md) for additional details.
-- Baltag, Renne, and Smets (2012) analyze a Gettier-like example due to Lehrer (1990, 2000)[^lehrer-1990][^lehrer-2000] in a variant of $\JBG$ that includes dynamic operations for addition of evidence, stepwise logical reasoning, announcement-like addition of evidence with world elimination, and evidence-based plausibility upgrades of worlds.
-- Fitch’s paradox (Fitch 1963)[^fitch-1963] concerns the seemingly strange result that the existence of unknown truths implies not all truths are knowable. Following the suggestion of van Benthem (2004)[^benthem-2004], Balbiani et al. (2008) equate “knowability” with “being known after some announcement” and show using Arbitrary Public Announcement Logic (see [Appendix E](dynamic-epistemic.appendix-E-PAL.md)) that it is jointly inconsistent to assume that “*p* is an unknown truth” and that “all truths are knowable”. We refer the reader to the discussions in van Benthem (2004)[^benthem-2004], Balbiani et al. (2008), and Brogaard and Salerno (2012) for further details.
+* Baltag and Smets (2008b) use plausibility models (Section 4.3) and The Logic of Doxastic Actions (Section 4.4) to capture a number of notions of knowledge, including Aumann’s partition-based notion and Stalnaker’s (2006)[^stalnaker-2006] formalization of Lehrer’s (1990, 2000)[^lehrer-1990][^lehrer-2000] defeasibility analysis of knowledge.
+* Building on the work mentioned in the previous item, Baltag, Renne, and Smets (2014) show that a theory $\JBG$ of Justified Belief with “Good” Evidence can be used to reason about certain examples from mainstream Epistemology. For example, Gettier (1963)[^gettier-1963] constructs a famous counterexample to the claim that “knowledge” may be equated with “justified true belief” (i.e., justified *correct* belief). In this example, an agent—let us call her *a*—has evidence for a propositional letter *f*, concludes via logical deduction that $b\lor f$, and therefore has evidence for this disjunction; however, unknown to the agent, *f* is false but *b* is true. She therefore has justified true belief but not knowledge that $b\lor f$ is true (since her reason for believing this disjunction is based on her belief in the wrong disjunct). This example is easily reconstructed in $\JBG$, providing one formal account of an agent whose justified belief is correct and yet the agent does not have knowledge (even in a weakly defeasible sense). See [Appendix K](dynamic-epistemic.appendix-K-evidence.md) for additional details.
+* Baltag, Renne, and Smets (2012) analyze a Gettier-like example due to Lehrer (1990, 2000)[^lehrer-1990][^lehrer-2000] in a variant of $\JBG$ that includes dynamic operations for addition of evidence, stepwise logical reasoning, announcement-like addition of evidence with world elimination, and evidence-based plausibility upgrades of worlds.
+* Fitch’s paradox (Fitch 1963)[^fitch-1963] concerns the seemingly strange result that the existence of unknown truths implies not all truths are knowable. Following the suggestion of van Benthem (2004)[^benthem-2004], Balbiani et al. (2008) equate “knowability” with “being known after some announcement” and show using Arbitrary Public Announcement Logic (see [Appendix E](dynamic-epistemic.appendix-E-PAL.md)) that it is jointly inconsistent to assume that “*p* is an unknown truth” and that “all truths are knowable”. We refer the reader to the discussions in van Benthem (2004)[^benthem-2004], Balbiani et al. (2008), and Brogaard and Salerno (2012) for further details.
 
 ## 7. Conclusion
 
@@ -827,20 +828,20 @@ We have surveyed the literature of Dynamic Epistemic Logic, from its early devel
 
 ## Appendices
 
-- [A. Kripke models for modal logic](dynamic-epistemic.appendix-A-kripke.md)
-- [B. Solutions to Cheryl’s Birthday, Muddy Children, and Sum and Least Common Multiple](dynamic-epistemic.appendix-B-solutions.md)
-- [C. Properties of binary relations](dynamic-epistemic.appendix-C-relations.md)
-- [D. Normal modal logic](dynamic-epistemic.appendix-D-normal-ML.md)
-- [E. Technical details of Public Announcement Logic](dynamic-epistemic.appendix-E-PAL.md)
-- [F. The axiomatic theories of Relativized Common Knowledge](dynamic-epistemic.appendix-F-RCK.md)
-- [G. More on action models and the Logic of Epistemic Actions](dynamic-epistemic.appendix-G-EAL.md)
-- [H. Recursive definition of languages with action models](dynamic-epistemic.appendix-H-recursion.md)
-- [I. Variants of the action model approach to Dynamic Epistemic Logic](dynamic-epistemic.appendix-I-variants.md)
-- [J. Conditional Doxastic Logic](dynamic-epistemic.appendix-J-CDL.md)
-- [K. Evidential dynamics and justified belief](dynamic-epistemic.appendix-K-evidence.md)
-- [L. Probabilistic update in Dynamic Epistemic Logic](dynamic-epistemic.appendix-L-probability.md)
-- [M. Preference dynamics](dynamic-epistemic.appendix-M-preferences.md)
-- [N. Temporal aspects of Dynamic Epistemic Logic](dynamic-epistemic.appendix-N-time.md)
+* [A. Kripke models for modal logic](dynamic-epistemic.appendix-A-kripke.md)
+* [B. Solutions to Cheryl’s Birthday, Muddy Children, and Sum and Least Common Multiple](dynamic-epistemic.appendix-B-solutions.md)
+* [C. Properties of binary relations](dynamic-epistemic.appendix-C-relations.md)
+* [D. Normal modal logic](dynamic-epistemic.appendix-D-normal-ML.md)
+* [E. Technical details of Public Announcement Logic](dynamic-epistemic.appendix-E-PAL.md)
+* [F. The axiomatic theories of Relativized Common Knowledge](dynamic-epistemic.appendix-F-RCK.md)
+* [G. More on action models and the Logic of Epistemic Actions](dynamic-epistemic.appendix-G-EAL.md)
+* [H. Recursive definition of languages with action models](dynamic-epistemic.appendix-H-recursion.md)
+* [I. Variants of the action model approach to Dynamic Epistemic Logic](dynamic-epistemic.appendix-I-variants.md)
+* [J. Conditional Doxastic Logic](dynamic-epistemic.appendix-J-CDL.md)
+* [K. Evidential dynamics and justified belief](dynamic-epistemic.appendix-K-evidence.md)
+* [L. Probabilistic update in Dynamic Epistemic Logic](dynamic-epistemic.appendix-L-probability.md)
+* [M. Preference dynamics](dynamic-epistemic.appendix-M-preferences.md)
+* [N. Temporal aspects of Dynamic Epistemic Logic](dynamic-epistemic.appendix-N-time.md)
 
 ## References（引用注释）
 
@@ -850,11 +851,7 @@ Please note that the [enhanced bibliography for this entry](http://philpapers.or
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dynamic-epistemic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dynamic-epistemic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dynamic-epistemic∧redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/dynamic-epistemic/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dynamic-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dynamic-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dynamic-epistemic&and;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/dynamic-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -862,7 +859,7 @@ Please note that the [enhanced bibliography for this entry](http://philpapers.or
 
 ## Related Entries
 
-belief, formal representations of | common knowledge | epistemic paradoxes | epistemology | Fitch’s paradox of knowability | logic, history of: modal logic | logic: and probability | logic: classical | logic: conditionals | logic: epistemic | logic: justification | logic: modal | logic: of belief revision | logic: temporal
+[belief, formal representations of](../f/formal-belief.md) | [common knowledge](../c/common-knowledge.md) | [epistemic paradoxes](../e/epistemic-paradoxes.md) | [epistemology](../e/epistemology.md) | [Fitch’s paradox of knowability](../f/fitch-paradox.md) | [logic, history of: modal logic](../l/logic-modal-origins.md) | [logic: and probability](../l/logic-probability.md) | [logic: classical](../l/logic-classical.md) | [logic: conditionals](../l/logic-conditionals.md) | [logic: epistemic](../l/logic-epistemic.md) | [logic: justification](../l/logic-justification.md) | [logic: modal](../l/logic-modal.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [logic: temporal](../l/logic-temporal.md)
 
 ### Acknowledgments
 
@@ -880,7 +877,7 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^artemov-2008]: Artemov, S.N., 2008, “The logic of justification”, *The Review of Symbolic Logic*, 1(4): 477–513. doi:10.1017/S1755020308090060
 
-[^artemov-2012]: Artemov, S.N. and M. Fitting, 2012, “Justification logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition). URL=<[https://plato.stanford.edu/archives/fall2012/entries/logic-justification/](https://plato.stanford.edu/archives/fall2012/entries/logic-justification/)>
+[^artemov-2012]: Artemov, S.N. and M. Fitting, 2012, “Justification logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition). URL=<[https://plato.stanford.edu/archives/fall2012/entries/logic-justification/](../l/logic-justification.md)>
 
 [^aucher-2003]: Aucher, G., 2003, “A combined system for update logic and belief revision”, Master's thesis, University of Amsterdam. [[Aucher 2003 available online (pdf)](http://www.illc.uva.nl/Research/Reports/MoL-2003-03.text.pdf)]
 
@@ -898,7 +895,7 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^balbiani-2012]: Balbiani, P., H. van Ditmarsch, A. Herzig, and T. De Lima, 2012, “Some truths are best left unsaid”, in Bolander et al. 2012: Vol. 9, pp. 36–54. [[Balbiani et al. 2012 available online (pdf)](http://www.aiml.net/volumes/volume9/Balbiani-Ditmarsch-Herzig-Lima.pdf)]
 
-[^ballarin-2010]: Ballarin, R., 2010, “Modern origins of modal logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition). URL=<[https://plato.stanford.edu/archives/win2014/entries/logic-modal-origins/](https://plato.stanford.edu/archives/win2014/entries/logic-modal-origins/)>
+[^ballarin-2010]: Ballarin, R., 2010, “Modern origins of modal logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition). URL=<[https://plato.stanford.edu/archives/win2014/entries/logic-modal-origins/](../l/logic-modal-origins.md)>
 
 [^baltag-2004]: Baltag, A. and L.S. Moss, 2004, “Logics for epistemic programs”, *Synthese*, 139(2): 165–224. doi:10.1023/B:SYNT.0000024912.56773.5e
 
@@ -926,7 +923,7 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^boutilier-1995]: –––, 1995, “On the revision of probabilistic belief states”, *Notre Dame Journal of Formal Logic*, 36(1): 158–183. doi:10.1305/ndjfl/1040308833
 
-[^brogaard-2012]: Brogaard, B. and J. Salerno, 2012, “Fitch's paradox of knowability”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2013 edition). URL=<[https://plato.stanford.edu/archives/win2013/entries/fitch-paradox/](https://plato.stanford.edu/archives/win2013/entries/fitch-paradox/)>
+[^brogaard-2012]: Brogaard, B. and J. Salerno, 2012, “Fitch's paradox of knowability”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2013 edition). URL=<[https://plato.stanford.edu/archives/win2013/entries/fitch-paradox/](../f/fitch-paradox.md)>
 
 [^bucheli-2010]: Bucheli, S., R. Kuznets, J. Sack, and T. Studer, 2010, “Justified belief change”, in X. Arrazola and M. Ponte (eds.), *LogKCA-10: Proceedings of the 2nd ILCLI International Workshop on Logic and Philosophy of Knowledge, Communication and Action*, pp. 135–155. The University of the Basque Country Press. [[Bucheli et al. available online (pdf)](http://www.iam.unibe.ch/~tstuder/papers/bkrss-justifiedBeliefChange.pdf)]
 
@@ -936,7 +933,7 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^dégrémont-2011]: Dégrémont, C., B. Löwe, and A. Witzel, 2011, “The synchronicity of dynamic epistemic logic”, in K.R. Apt (ed.), *Proceedings of the 13th Conference of Theoretical Aspects of Rationality and Knowledge (TARK XIII)*, Groningen, The Netherlands, pp. 145–152. [[Dégrémont et al. 2011 available online (pdf)](http://tark.org/proceedings/tark_jul11_11/p145-degremont.pdf)]
 
-[^demey-2013]: Demey, L., B. Kooi, and J. Sack, 2013, “Logic and probability”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition). URL=<[https://plato.stanford.edu/archives/fall2014/entries/logic-probability/](https://plato.stanford.edu/archives/fall2014/entries/logic-probability/)>
+[^demey-2013]: Demey, L., B. Kooi, and J. Sack, 2013, “Logic and probability”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition). URL=<[https://plato.stanford.edu/archives/fall2014/entries/logic-probability/](../l/logic-probability.md)>
 
 [^fagin-1990]: Fagin, R., J.Y. Halpern, and N. Megiddo, 1990, “A logic for reasoning about probabilities”, *Information and Computation*, 87, 78–128. doi:10.1016/0890-5401(90)90060-U
 
@@ -954,7 +951,7 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^gärdenfors-1988]: Gärdenfors, P., 1988, *Knowledge in Flux: Modeling the Dynamics of Epistemic States*, Cambridge, MA: MIT Press.
 
-[^garson-2014]: Garson, J., 2014, “Modal logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Summer 2014 edition). URL=<[https://plato.stanford.edu/archives/sum2014/entries/logic-modal/](https://plato.stanford.edu/archives/sum2014/entries/logic-modal/)>
+[^garson-2014]: Garson, J., 2014, “Modal logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Summer 2014 edition). URL=<[https://plato.stanford.edu/archives/sum2014/entries/logic-modal/](../l/logic-modal.md)>
 
 [^gerbrandy-1999]: Gerbrandy, J., 1999, *Bisimulations on Planet Kripke*, Ph. D. thesis, University of Amsterdam. [[Gerbrandy 1999 available online (pdf)](http://www.illc.uva.nl/Research/Dissertations/DS-1999-01.text.pdf)]
 
@@ -974,9 +971,9 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^halpern-2003]: –––, 2003, *Reasoning about Uncertainty*, Cambridge, MA: MIT Press.
 
-[^hansson-2012]: Hansson, S.O., 2012, “Logic of belief revision”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition). URL=<[https://plato.stanford.edu/archives/win2014/entries/logic-belief-revision/](https://plato.stanford.edu/archives/win2014/entries/logic-belief-revision/)>
+[^hansson-2012]: Hansson, S.O., 2012, “Logic of belief revision”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition). URL=<[https://plato.stanford.edu/archives/win2014/entries/logic-belief-revision/](../l/logic-belief-revision.md)>
 
-[^hendricks-2006]: Hendricks, V. and J. Symons, 2006, “Epistemic logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2015 edition). URL=<[https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/](https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/)>
+[^hendricks-2006]: Hendricks, V. and J. Symons, 2006, “Epistemic logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2015 edition). URL=<[https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/](../l/logic-epistemic.md)>
 
 [^hintikka-1962]: Hintikka, J., 1962, *Knowledge and belief: an introduction to the logic of the two notions*, Cornell: Cornell University Press.
 
@@ -1072,7 +1069,7 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^sietsma-2012]: Sietsma, F. and J. van Eijck, 2012, “Action emulation between canonical models”, in *Proceedings of the 10th Conference on Logic and the Foundations of Game and Decision Theory (LOFT 10)*, Sevilla, Spain. [[Sietsma and van Eijck 2012 available online (pdf)](http://homepages.cwi.nl/~jve/papers/13/pdfs/aecmJournal.pdf)]
 
-[^sorensen-2011]: Sorensen, R., 2011, “Epistemic paradoxes”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition). URL=<[https://plato.stanford.edu/archives/spr2014/entries/epistemic-paradoxes/](https://plato.stanford.edu/archives/spr2014/entries/epistemic-paradoxes/)>
+[^sorensen-2011]: Sorensen, R., 2011, “Epistemic paradoxes”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition). URL=<[https://plato.stanford.edu/archives/spr2014/entries/epistemic-paradoxes/](../e/epistemic-paradoxes.md)>
 
 [^spohn-1988]: Spohn, W., 1988, “Ordinal conditional functions: A dynamic theory of epistemic states”, in W.L. Harper and B. Skyrms (eds.), *Causation in Decision, Belief Change, and Statistics: Proceedings of the Irvine Conference on Probability and Causation*, Volume 42 of *The University of Western Ontario Series in Philosophy of Science*, pp. 105–134, Netherlands: Springer. doi:10.1007/978-94-009-2865-7_6
 
@@ -1086,7 +1083,7 @@ Bryan Renne was supported by Innovational Research Incentives Scheme Veni grant 
 
 [^steiner-2007]: Steiner, D. and T. Studer, 2007, “Total public announcements”, in *Logical Foundations of Computer Science: International Symposium, LFCS 2007, New York, NY, USA, June 4–7, 2007, Proceedings*, Volume 4514 of *Lecture Notes in Computer Science*, pp. 498–511, Berlin/Heidelberg: Springer. doi:10.1007/978-3-540-72734-7_35
 
-[^steup-2005]: Steup, M., 2005, “Epistemology”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition). URL=<[https://plato.stanford.edu/archives/spr2014/entries/epistemology/](https://plato.stanford.edu/archives/spr2014/entries/epistemology/)>
+[^steup-2005]: Steup, M., 2005, “Epistemology”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition). URL=<[https://plato.stanford.edu/archives/spr2014/entries/epistemology/](../e/epistemology.md)>
 
 [^benthem-2003]: van Benthem, J., 2003, “Conditional probability meets update logic”, *Journal of Logic, Language and Information*, 12(4): 409–421. doi:10.1023/A:1025002917675
 

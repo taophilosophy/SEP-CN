@@ -2,18 +2,18 @@
 
 > （《dynamic-epistemic》词条补充材料，源：plato.stanford.edu/entries/dynamic-epistemic/appendix-K-evidence.html）
 
-#### Supplement to Dynamic Epistemic Logic
+## Supplement to Dynamic Epistemic Logic
 
 ## Appendix K: Evidential dynamics and justified belief
 
 In this Appendix, we examine work in DEL aimed at reasoning about evidence, belief, and knowledge.
 
-- 1. Connections with Justification Logic
-- 2. Connections with neighborhood models
+* 1\. Connections with Justification Logic
+* 2\. Connections with neighborhood models
 
 ### 1. Connections with Justification Logic
 
-In this section, we overview the Baltag, Renne, and Smets (2014) study of a logic of “conclusive” (or “good”) evidence based on a combination of plausibility models with an adaptation of the syntactic bookkeeping mechanisms of Justification Logic (Artemov 2008; see entry on Justification Logic). The language \\eqref{JBG} of the logic $\JBG$ of *Justified Belief with Good Evidence* is an extension of the language $(K\Box)$ obtained by adding a few additional features. First, \\eqref{JBG} introduces structured objects *t* called *terms* that encode evidence, reasons, or justifications (words we use synonymously here). Second, \\eqref{JBG} adds to $(K\Box)$ two new kinds of formulas for reasoning about terms: $E_at$ (“agent *a* possesses evidence *t*”) and $t\arr F$ (“*t* is admissible (as evidence) for *F*”).
+In this section, we overview the Baltag, Renne, and Smets (2014) study of a logic of “conclusive” (or “good”) evidence based on a combination of plausibility models with an adaptation of the syntactic bookkeeping mechanisms of Justification Logic (Artemov 2008; see entry on [Justification Logic](../l/logic-justification.md)). The language \\eqref{JBG} of the logic $\JBG$ of *Justified Belief with Good Evidence* is an extension of the language $(K\Box)$ obtained by adding a few additional features. First, \\eqref{JBG} introduces structured objects *t* called *terms* that encode evidence, reasons, or justifications (words we use synonymously here). Second, \\eqref{JBG} adds to $(K\Box)$ two new kinds of formulas for reasoning about terms: $E_at$ (“agent *a* possesses evidence *t*”) and $t\arr F$ (“*t* is admissible (as evidence) for *F*”).
 
 $$\begin{align*}\taglabel{JBG} F & \ccoloneqq p \mid F\land F\mid \lnot F \mid \Box_a F \mid K_a F \mid E_at \mid t\arr F \\ t & \ccoloneqq c_F \mid t\cdot t \mid t+t \\ &\quad \small p\in\sP,\; a\in\sA \end{align*}$$
 
@@ -21,20 +21,20 @@ Objects formed using the symbol *F* in the above grammar are called *formulas*. 
 
 $$\begin{align*} \sub(c_F) &= \{c_F\}, \\ \sub(t\cdot s) &= \{t\cdot s\}\cup\sub(t)\cup\sub(s)\text{, and}\\ \sub(t+s) &= \{t+s\}\cup\sub(t)\cup\sub(s). \end{align*}$$
 
-Terms are used to represent evidence, reasons, or justification in support of a formula. A number of evidential relationships between a term and a formula may be introduced. Each depends on two key components. First, the term must be “admissible” for the formula, a technical notion defined in a moment. Roughly speaking, to say a term is admissible for a formula means that the term has the proper “shape” of a logical argument for that formula. Second, the certificates that make up the term must be “conclusive” (or “good”). This means that a formula *F* named in any certificate *c_{F}* occurring in the term must be true. Let us first look at admissibility.
+Terms are used to represent evidence, reasons, or justification in support of a formula. A number of evidential relationships between a term and a formula may be introduced. Each depends on two key components. First, the term must be “admissible” for the formula, a technical notion defined in a moment. Roughly speaking, to say a term is admissible for a formula means that the term has the proper “shape” of a logical argument for that formula. Second, the certificates that make up the term must be “conclusive” (or “good”). This means that a formula *F* named in any certificate *c<sub>F</sub>* occurring in the term must be true. Let us first look at admissibility.
 
 **Admissibility.** *Admissibility* is the smallest binary relation ${\gg}'$ between terms and formulas satisfying the following:
 
-- $c_F\arrp F$,
-- $t\arrp(F\to G)$ and $s\arrp F$ together imply $(t\cdot s)\arrp G$,
-- $t\arrp F$ and $s\arrp G$ together imply $(t+s)\arrp F$, and
-- $t\arrp F$ and $s\arrp G$ together imply $(s+t)\arrp F$.
+* $c_F\arrp F$,
+* $t\arrp(F\to G)$ and $s\arrp F$ together imply $(t\cdot s)\arrp G$,
+* $t\arrp F$ and $s\arrp G$ together imply $(t+s)\arrp F$, and
+* $t\arrp F$ and $s\arrp G$ together imply $(s+t)\arrp F$.
 
 In the forthcoming semantics, we will see that the formula $t\arr F$ is true if and only if $t\arrp F$ holds. So we may sometimes conflate ${\gg}'$ and ${\gg}$ without risking confusion. Further, we see that admissibility does describe terms as having a proper logical “shape”:
 
-- a certificate $c_F$ is admissible for the formula *F* it certifies and so certificates may be used to represent evidence for observations (including introspection as self-observation) or for other basic evidenced assumptions;
-- the (non-commutative) term-combining operator “$\cdot$” combines terms so that admissibility follows via the logical rule of *Modus Ponens*, thereby encoding one step of logical derivation; and
-- the (commutative) term-combining operator “$+$” combines terms so that admissibility follows via simple aggregation without logical inference, thereby encoding the “grouping together” of separate pieces of evidence into a unified whole.
+* a certificate $c_F$ is admissible for the formula *F* it certifies and so certificates may be used to represent evidence for observations (including introspection as self-observation) or for other basic evidenced assumptions;
+* the (non-commutative) term-combining operator “$\cdot$” combines terms so that admissibility follows via the logical rule of *Modus Ponens*, thereby encoding one step of logical derivation; and
+* the (commutative) term-combining operator “$+$” combines terms so that admissibility follows via simple aggregation without logical inference, thereby encoding the “grouping together” of separate pieces of evidence into a unified whole.
 
 The condition on the formula *G* in the definition of admissibility for the “$+$” operation is there to ensure that a term $t+s$ that is admissible for some formula (and “well-shaped”) satisfies the property that each of its component terms is also admissible for some formula (and is also “well-shaped”). We note that the *content* of a term *t*, defined as the set $$ \con(t) \coloneqq \{\theta \mid t\arr\theta\} $$ of formulas for which *t* is admissible, is finite and computable. In particular, by examining the stepwise construction of a term according to the grammar defining terms, we see that each inductive step in the construction specifies either a *Modus Ponens* operation “$\cdot$” or an aggregation operation “$+$”. This enables us to establish a “chain of evidence” that begins with certificates and proceeds stepwise via *Modus Ponens* or aggregation until the full term is constructed and a particular admissible formula *F* is found.
 
@@ -44,12 +44,12 @@ To define the notion of evidential “conclusiveness” (or “goodness”), we 
 
 **Plausibility evidence pre-model.** Given a nonempty set $\sP$ of propositional letters and a finite nonempty set $\sA$ of agents, an *plausibility evidence pre-model* is a structure $$ M=(W,\geq,E,V) $$ for which $(W,\geq,V)$ is a plausibility model and *E* is a function that assigns to each agent *a* and each world *w* a set $E_a(w)$ of terms such that the following are satisfied:
 
-- Trivial Evidence: $c_\top\in E_a(w)$.
-- Certification of Evidence: if $t\in E_a(w)$ and $t\arr F$, then $c_F\in E_a(w)$.
-- Subterm Closure: if $t\in E_a(w)$, then $\sub(t)\subseteq E_a(w)$.
-- Availability of Evidence:
-- if $t\cdot s\in E_a(w)$, $w'\in\cc_a(w)$, and $\{t,s\}\subseteq E_a(w')$, then $t\cdot s\in E_a(w')$; and
-- if $t+s\in E_a(w)$, $w'\in\cc_a(w)$, and $\{t,s\}\subseteq E_a(w')$, then $t+s\in E_a(w')$.
+* Trivial Evidence: $c_\top\in E_a(w)$.
+* Certification of Evidence: if $t\in E_a(w)$ and $t\arr F$, then $c_F\in E_a(w)$.
+* Subterm Closure: if $t\in E_a(w)$, then $\sub(t)\subseteq E_a(w)$.
+* Availability of Evidence:
+* if $t\cdot s\in E_a(w)$, $w'\in\cc_a(w)$, and $\{t,s\}\subseteq E_a(w')$, then $t\cdot s\in E_a(w')$; and
+* if $t+s\in E_a(w)$, $w'\in\cc_a(w)$, and $\{t,s\}\subseteq E_a(w')$, then $t+s\in E_a(w')$.
 
 A *pointed plausibility evidence pre-model* is a pair $(M,w)$ consisting of a plausibility evidence pre-model *M* and a world *w* (called the *point*) that designates the state of affairs that we (the formal modelers) currently assume to be actual.
 
@@ -57,19 +57,19 @@ Trivial Evidence says that each agent always has evidence for *something*, even 
 
 The satisfaction relation $\models$ between pointed plausibility evidence pre-models and formulas of \\eqref{JBG} is defined as follows.
 
-- $M,w\models p$ holds if and only if $w\in V(p)$.
-- $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
-- $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
-- $M,w\models \Box_aF$ holes if and only if $M,v\models F$ for each $v\leq_a w$.
-- $M,w\models K_aF$ holds if and only if $M,v\models F$ for each $v\in\cc_a(w)$.
-- $M,w\models E_at$ holds if and only if $t\in E_a(w)$.
-- $M,w\models t\arr F$ holds if and only if $t\arrp F$.
+* $M,w\models p$ holds if and only if $w\in V(p)$.
+* $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
+* $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
+* $M,w\models \Box_aF$ holes if and only if $M,v\models F$ for each $v\leq_a w$.
+* $M,w\models K_aF$ holds if and only if $M,v\models F$ for each $v\in\cc_a(w)$.
+* $M,w\models E_at$ holds if and only if $t\in E_a(w)$.
+* $M,w\models t\arr F$ holds if and only if $t\arrp F$.
 
 The models of \\eqref{JBG} are the pre-models in which evidence is “conclusive” (or, synonymously, “good”). This means that available certificates are fully reliable: what they certify is true.
 
 **Plausibility evidence model.** Given a nonempty set $\sP$ of propositional letters and a finite nonempty set $\sA$ of agents, a *plausibility evidence model* is a plausibility evidence pre-model *M* (based on $\sP$ and $\sA$) satisfying the following property for each $a\in\sA$ and $F\in\eqref{JBG}$:
 
-- Evidential Goodness: $c_F\in E_a(w)$ implies $M,w\models F$.
+* Evidential Goodness: $c_F\in E_a(w)$ implies $M,w\models F$.
 
 A *pointed plausibility evidence model*, sometimes called a *scenario* or a *situation*, is a pair $(M,w)$ consisting of a plausibility evidence model *M* and a world *w* (called the *point*) that designates the state of affairs that we (the formal modelers) currently assume to be actual.
 
@@ -77,36 +77,36 @@ Because the evidence-combining operations “$\cdot$;” of *Modus Ponens* and �
 
 The following are abbreviations defined notions built upon the simple language \\eqref{JBG}:
 
-- Unconditional belief: $B_aF = \Diamond_a\Box_a F$.
-- Conditional belief: $B_a^GF = \hat K_aG\to \hat K_a(G\land \Box_a(G\to F))$.
-- Implicit justification: $t\col F = (t\arr F)\land\bigwedge\{\theta\mid c_\theta\in\sub(t)\}$.
-- Explicit justification: $t\,{:}_a^e\, F = E_at\land(t\arr F)$.
-- Explicit belief: $B_a^eF = B_aE_ac_F$.
-- Explicit conditional belief: $B_a^{e,G}F = B_a^GE_ac_F$.
-- Explicit defeasible knowledge: $\Box_a^e F = \Box_aE_ac_F$.
-- Explicit information possession: $K_a^e F = K_aE_ac_F$.
+* Unconditional belief: $B_aF = \Diamond_a\Box_a F$.
+* Conditional belief: $B_a^GF = \hat K_aG\to \hat K_a(G\land \Box_a(G\to F))$.
+* Implicit justification: $t\col F = (t\arr F)\land\bigwedge\{\theta\mid c_\theta\in\sub(t)\}$.
+* Explicit justification: $t\,{:}_a^e\, F = E_at\land(t\arr F)$.
+* Explicit belief: $B_a^eF = B_aE_ac_F$.
+* Explicit conditional belief: $B_a^{e,G}F = B_a^GE_ac_F$.
+* Explicit defeasible knowledge: $\Box_a^e F = \Box_aE_ac_F$.
+* Explicit information possession: $K_a^e F = K_aE_ac_F$.
 
 Conditional and unconditional belief are equivalent to the definition of conditional belief and unconditional belief for the language $(K\Box)$. The other notions are new.
 
-- *Implicit Justification*: to say that *t* is implicit justification for *F*, written $t\col F$, means that *t* is admissible for *F* and the certificates that make up *t* are “good” (i.e., what they certify is true). Intuitively, this says that *t* is a piece of evidence that objectively supports *F*, no matter whether any agent actually has *t* in her possession. It is in this sense that the justification is “implicit” as opposed to “explicit”, which would require some agent to have gone to the trouble to gather, process, and make sense of *t*. Implicit justification is closely related to some common schematic principles from Justification Logic; see Baltag, Renne, and Smets (2014) for details.
-- *Explicit Justification*: to say that agent *a* has explicit justification for *F*, written $t\,{:}_a^e\,F$, means that *t* is implicit justification for *F* and *a* actually has *t* in her possession. If this is so then, intuitively, *a* has gone to the trouble to gather, process, and make sense of *t*, and therefore *a* explicitly possesses this evidence for *F*.
-- *Other explicit notions*: the notions of explicit belief, explicit conditional belief, explicit defeasible knowledge, and explicit information concern the agent’s propositional attitude with respect to the certificate $c_F$ for a formula *F*: she believes she has the certificate, she conditionally believes she has it, she defeasibly knows she has it, or she has information that she has it.
+* *Implicit Justification*: to say that *t* is implicit justification for *F*, written $t\col F$, means that *t* is admissible for *F* and the certificates that make up *t* are “good” (i.e., what they certify is true). Intuitively, this says that *t* is a piece of evidence that objectively supports *F*, no matter whether any agent actually has *t* in her possession. It is in this sense that the justification is “implicit” as opposed to “explicit”, which would require some agent to have gone to the trouble to gather, process, and make sense of *t*. Implicit justification is closely related to some common schematic principles from Justification Logic; see Baltag, Renne, and Smets (2014) for details.
+* *Explicit Justification*: to say that agent *a* has explicit justification for *F*, written $t\,{:}_a^e\,F$, means that *t* is implicit justification for *F* and *a* actually has *t* in her possession. If this is so then, intuitively, *a* has gone to the trouble to gather, process, and make sense of *t*, and therefore *a* explicitly possesses this evidence for *F*.
+* *Other explicit notions*: the notions of explicit belief, explicit conditional belief, explicit defeasible knowledge, and explicit information concern the agent’s propositional attitude with respect to the certificate $c_F$ for a formula *F*: she believes she has the certificate, she conditionally believes she has it, she defeasibly knows she has it, or she has information that she has it.
 
 The theory $\JBG$ of *Justified Belief with Good Evidence* is defined as follows.
 
 **The axiomatic theory $\JBG$.**
 
-- Classical Logic: Axiom schemes and rules for classical propositional logic
-- Admissibility: $$\begin{gather*} t\arr F \text{ for each }t \text{ and }F \text{ such that }t\arrp F\\ \lnot(t\arr F) \text{ for each } t \text{ and } F \text{ such that not }t\arrp F \end{gather*}$$
-- Trivial Evidence: $E_ac_\top$
-- Certification of Evidence: $(E_at\land t\arr F)\to E_ac_F$
-- Subterm Closure: $(E_a(t\cdot s)\lor E_a(t+s))\to (E_at\land E_as)$
-- Availability of Evidence: $$\begin{align*} E_a(t\cdot s)&\to K_a((E_at\land E_as)\to E_a(t\cdot s))\\ E_a(t+s)&\to K_a((E_at\land E_as)\to E_a(t+s)) \end{align*}$$
-- Evidential Goodness: $E_ac_F\to F$
-- Information: $\mathsf{S5}$ axiom schemes and rules for $K_a$
-- Defeasible Knowledge: $\mathsf{S4}$ axiom schemes and rules for $\Box_a$
-- Indefeasibility: $K_a F\to\Box_a F$
-- Local Connectedness: $K_a(\Box_a F\to G)\lor K_a(\Box_a G\to F)$
+* Classical Logic: Axiom schemes and rules for classical propositional logic
+* Admissibility: $$\begin{gather*} t\arr F \text{ for each }t \text{ and }F \text{ such that }t\arrp F\\ \lnot(t\arr F) \text{ for each } t \text{ and } F \text{ such that not }t\arrp F \end{gather*}$$
+* Trivial Evidence: $E_ac_\top$
+* Certification of Evidence: $(E_at\land t\arr F)\to E_ac_F$
+* Subterm Closure: $(E_a(t\cdot s)\lor E_a(t+s))\to (E_at\land E_as)$
+* Availability of Evidence: $$\begin{align*} E_a(t\cdot s)&\to K_a((E_at\land E_as)\to E_a(t\cdot s))\\ E_a(t+s)&\to K_a((E_at\land E_as)\to E_a(t+s)) \end{align*}$$
+* Evidential Goodness: $E_ac_F\to F$
+* Information: $\mathsf{S5}$ axiom schemes and rules for $K_a$
+* Defeasible Knowledge: $\mathsf{S4}$ axiom schemes and rules for $\Box_a$
+* Indefeasibility: $K_a F\to\Box_a F$
+* Local Connectedness: $K_a(\Box_a F\to G)\lor K_a(\Box_a G\to F)$
 
 **Soundness, Completeness, and Finite Model Property.** To say an evidence model is *finite* means the set of worlds is finite and each set $E_a(w)$ is also finite. $\JBG$ is sound and complete with respect to the collection $\sC_*$ of pointed finite evidence models. That is, for each \\eqref{JBG}-formula *F*, we have that $\JBG\vdash F$ if and only if $\sC_*\models F$.
 
@@ -126,11 +126,11 @@ A different approach to evidence in Dynamic Epistemic Logic was proposed by van 
 
 **Neighborhood evidence models.** Given a nonempty set $\sP$ of propositional letters and a finite nonempty set $\sA$ of agents, an *neighborhood evidence model* is a structure $$ M=(W,E,V) $$ consisting of
 
-- a nonempty set *W* of *worlds* identifying the possible states of affairs that might obtain;
-- a function $E:W\to \wp(\wp(W))$ that maps each agent *a* and each world *w* to a set $E_a(w)$ of sets of worlds such that
-- $\emptyset\notin E_a(w)$ and
-- $W\in E_a(w)$; and
-- a *propositional valuation* $V:\sP\to \wp(W)$ mapping each propositional letter to the set of worlds at which that letter is true.
+* a nonempty set *W* of *worlds* identifying the possible states of affairs that might obtain;
+* a function $E:W\to \wp(\wp(W))$ that maps each agent *a* and each world *w* to a set $E_a(w)$ of sets of worlds such that
+* $\emptyset\notin E_a(w)$ and
+* $W\in E_a(w)$; and
+* a *propositional valuation* $V:\sP\to \wp(W)$ mapping each propositional letter to the set of worlds at which that letter is true.
 
 A *pointed neighborhood evidence model*, sometimes called a *scenario* or a *situation*, is a pair $(M,w)$ consisting of a neighborhood evidence model *M* and a world *w* (called the *point*) that designates the state of affairs that we (the formal modelers) currently assume to be actual.
 
@@ -146,33 +146,33 @@ $$\begin{gather*}\taglabel{NEL} F \ccoloneqq p \mid F\land F \mid \lnot F \mid B
 
 The satisfaction relation $\models$ between pointed neighborhood evidence models and formulas of \\eqref{NEL} is defined as follows.
 
-- $M,w\models p$ holds if and only if $w\in V(p)$.
-- $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
-- $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
-- $M,w\models B_aF$ holds if and only if there exists a belief set *P* at *w* such that $M,v\models F$ for each $v\in P$.
-- $M,w\models \Box_aF$ holds if and only if there exists $P\in E_a(w)$ such that $M,v\models F$ for each $v\in P$.
-- $M,w\models[\forall]F$ holds if and only if $M,v\models F$ for each $v\in W$.
+* $M,w\models p$ holds if and only if $w\in V(p)$.
+* $M,w\models F\land G$ holds if and only if both $M,w\models F$ and $M,w\models G$.
+* $M,w\models\lnot F$ holds if and only if $M,w\not\models F$.
+* $M,w\models B_aF$ holds if and only if there exists a belief set *P* at *w* such that $M,v\models F$ for each $v\in P$.
+* $M,w\models \Box_aF$ holds if and only if there exists $P\in E_a(w)$ such that $M,v\models F$ for each $v\in P$.
+* $M,w\models[\forall]F$ holds if and only if $M,v\models F$ for each $v\in W$.
 
 Van Benthem and Pacuit (2011a,b) also define extensions of \\eqref{NEL} with conditional evidential existence and conditional belief. The conditional evidential existence formula $\Box_a^GF$ is true at a world *w* if and only if there is an evidenced proposition $P\in E_a(w)$ that is consistent with the set $\sem{G}$ of *G*-worlds and that is contained in the set $\sem{F}$ of *F*-worlds. The conditional belief formula $B_a^GF$ is true at a world *w* if and only if there exists a belief set *P* at *w* that is consistent with $\sem{G}$ and contained in $\sem{F}$. These conditional versions of evidence existence and belief are used in the study of a number of different DEL-style dynamic operations on neighborhood evidence models (van Benthem and Pacuit 2011a,b).
 
-- Public announcement of *F*: this is the straightforward adaptation of public announcements to the neighborhood models setting. In particular, the public announcement of *F* performs the operation $$ (W,E,V)\mapsto (W^{F!},E^{F!},V^{F!}) $$ defined by setting
-- $W^{F!}\coloneqq W\cap\sem{F}$,
-- $E^{F!}_a(w) \coloneqq\{P\cap W^{F!}\mid P\in E_a(W)\}$, and
-- $V^{F!}(p)\coloneqq V(p)\cap W^{F!}$.
-- Addition of evidence for *F*: this adds evidence for *F* at each world according to the operation $$ (W,E,V)\mapsto (W,E^{+F},V) $$ defined by setting $$ E^{+F}_a(w) \coloneqq E_a(w)\cup\{\sem{F}\}. $$
-- Removal of evidence for *F*: this removes evidence at each world for anything that implies *F* via the operation $$ (W,E,V) \mapsto (W,E^{-F},V) $$ defined by setting $$ E^{-F}_a(w) \coloneqq E_a(w) - \{P\in E_a(w)\mid P\subseteq\sem{F}\}. $$
-- Upgrade of evidence for *F*: this makes evidence for *F* “important” by making sure every piece of evidence supports *F*. This is achieved by way of the operation $$ (W,E,V) \mapsto (W,E^{\Up F},V) $$ defined by setting $$ E^{\Up F}_a(w) \coloneqq \{\sem{F}\} \cup \{P\cup\sem{F}\mid P\in E_a(w)\}. $$
-- Evidence combination: this combines evidenced propositions via intersection according to the operation $$ (W,E,V) \mapsto (W,E^\sharp,V) $$ defined by setting $$ E^\sharp_a(w) \coloneqq \textstyle \{\bigcap S\mid S \text{ is a consistent body of evidence at } w\}. $$
+* Public announcement of *F*: this is the straightforward adaptation of public announcements to the neighborhood models setting. In particular, the public announcement of *F* performs the operation $$ (W,E,V)\mapsto (W^{F!},E^{F!},V^{F!}) $$ defined by setting
+* $W^{F!}\coloneqq W\cap\sem{F}$,
+* $E^{F!}_a(w) \coloneqq\{P\cap W^{F!}\mid P\in E_a(W)\}$, and
+* $V^{F!}(p)\coloneqq V(p)\cap W^{F!}$.
+* Addition of evidence for *F*: this adds evidence for *F* at each world according to the operation $$ (W,E,V)\mapsto (W,E^{+F},V) $$ defined by setting $$ E^{+F}_a(w) \coloneqq E_a(w)\cup\{\sem{F}\}. $$
+* Removal of evidence for *F*: this removes evidence at each world for anything that implies *F* via the operation $$ (W,E,V) \mapsto (W,E^{-F},V) $$ defined by setting $$ E^{-F}_a(w) \coloneqq E_a(w) - \{P\in E_a(w)\mid P\subseteq\sem{F}\}. $$
+* Upgrade of evidence for *F*: this makes evidence for *F* “important” by making sure every piece of evidence supports *F*. This is achieved by way of the operation $$ (W,E,V) \mapsto (W,E^{\Up F},V) $$ defined by setting $$ E^{\Up F}_a(w) \coloneqq \{\sem{F}\} \cup \{P\cup\sem{F}\mid P\in E_a(w)\}. $$
+* Evidence combination: this combines evidenced propositions via intersection according to the operation $$ (W,E,V) \mapsto (W,E^\sharp,V) $$ defined by setting $$ E^\sharp_a(w) \coloneqq \textstyle \{\bigcap S\mid S \text{ is a consistent body of evidence at } w\}. $$
 
 Neighborhood evidence models and plausibility models are related, with neighborhood evidence models acting as a generalization of plausibility models, in the sense of the following theorem.
 
 **Theorem (van Benthem and Pacuit 2011a,b).**
 
-- Given a plausibility model $M=(W,\geq,V)$, define the neighborhood evidence model $\mathbb{n}(M)\coloneqq(W,E,V)$ by setting $$ E_a(w) \coloneqq \{P\subseteq W\mid P\neq\emptyset \text{ and } \forall x,\forall y:(x\in P\land y\leq_a x)\Rightarrow {y\in P}\}. $$ That is, $E_a(w)$ consists of all nonempty propositions that are “closed” under increasing plausibility (i.e., if the proposition contains world *x* and world *y* is more plausible in the eyes of *a* than is *x*, then the proposition also contains *y*). Define the translation $$ (-)':\eqref{NEL}\to\text{(\(K\Box\)+\(\forall\))} $$ from \\eqref{NEL}-formulas *F* to $(K\Box)$-formulas $F'$ with a universal modality as follows: $F'$ is obtained from the \\eqref{NEL}-formula *F* by replacing every subformula $\Box_a G$ with $[\exists]\Box_aG'$ and replacing every subformula $B_a G$ with $[\forall]\Diamond_a[\exists]\Box_aG'$. For each \\eqref{NEL}-formula *F*, we have $$ \mathbb{n}(M),w\models F \text{ iff } M,w\models F'. $$ This result can be extended to conditional evidence possession and conditional belief as well (see van Benthem and Pacuit 2011b for details).
-- Let $M=(W,E,V)$ be a neighborhood evidence model. If *M* is *uniform*, meaning $E_a(x)=E_a(y)$ for all worlds *x* and *y*, then we define the plausibility model $\mathbb{p}(M)=(W,\geq,V)$ as follows: $$ x\geq_a y \text{ means } \forall P\in E_a(w): x\in P \text{ implies } y\in P. $$ We have the following:
-- $\mathbb{p}(\mathbb{n}(M))=M$ for each plausibility model *M*.
-- $\mathbb{n}(\mathbb{p}(M))=M^\sharp$ for each neighborhood evidence model *M*.
-- The equality $\mathbb{n}(\mathbb{p}(M))=M$ does not hold for every neighborhood evidence model *M*.
+* Given a plausibility model $M=(W,\geq,V)$, define the neighborhood evidence model $\mathbb{n}(M)\coloneqq(W,E,V)$ by setting $$ E_a(w) \coloneqq \{P\subseteq W\mid P\neq\emptyset \text{ and } \forall x,\forall y:(x\in P\land y\leq_a x)\Rightarrow {y\in P}\}. $$ That is, $E_a(w)$ consists of all nonempty propositions that are “closed” under increasing plausibility (i.e., if the proposition contains world *x* and world *y* is more plausible in the eyes of *a* than is *x*, then the proposition also contains *y*). Define the translation $$ (-)':\eqref{NEL}\to\text{(\(K\Box\)+\(\forall\))} $$ from \\eqref{NEL}-formulas *F* to $(K\Box)$-formulas $F'$ with a universal modality as follows: $F'$ is obtained from the \\eqref{NEL}-formula *F* by replacing every subformula $\Box_a G$ with $[\exists]\Box_aG'$ and replacing every subformula $B_a G$ with $[\forall]\Diamond_a[\exists]\Box_aG'$. For each \\eqref{NEL}-formula *F*, we have $$ \mathbb{n}(M),w\models F \text{ iff } M,w\models F'. $$ This result can be extended to conditional evidence possession and conditional belief as well (see van Benthem and Pacuit 2011b for details).
+* Let $M=(W,E,V)$ be a neighborhood evidence model. If *M* is *uniform*, meaning $E_a(x)=E_a(y)$ for all worlds *x* and *y*, then we define the plausibility model $\mathbb{p}(M)=(W,\geq,V)$ as follows: $$ x\geq_a y \text{ means } \forall P\in E_a(w): x\in P \text{ implies } y\in P. $$ We have the following:
+* $\mathbb{p}(\mathbb{n}(M))=M$ for each plausibility model *M*.
+* $\mathbb{n}(\mathbb{p}(M))=M^\sharp$ for each neighborhood evidence model *M*.
+* The equality $\mathbb{n}(\mathbb{p}(M))=M$ does not hold for every neighborhood evidence model *M*.
 
 The neighborhood approach to evidence has not yet been applied to concrete examples from Epistemology, though perhaps this approach could provide a natural semantic backdrop for a Justification Logic-style approach such as that presented above. There are also possible connections with other Dynamic Epistemic Logic-style of logics of awareness and inference (van Benthem 2008b,c; Velázquez-Quesada 2009; van Benthem and Velázquez-Quesada 2010). Regardless, the neighborhood approach does provide natural and elegant evidence dynamics worth further study. We refer the reader to van Benthem and Pacuit (2011a,b) and van Benthem, Fernández-Dunque, and Pacuit (2012) for further details. Further study of additional structure on neighborhood models and other languages may be found in van Benthem, Fernández-Dunque, and Pacuit (2014).
 

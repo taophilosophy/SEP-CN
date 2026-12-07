@@ -1,4 +1,5 @@
 # Medieval Theories of Demonstration
+
 **First published Fri Aug 12, 2005**
 
 *Longeway, John*
@@ -109,27 +110,23 @@ Ockham thought that the causal power of a most specific natural kind (*infima sp
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=demonstration-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/demonstration-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=demonstration-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/demonstration-medieval/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=demonstration-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/demonstration-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=demonstration-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/demonstration-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Translations by John Longeway of medieval works on demonstrations:
-- Pseudo-Thomas, [Concerning Demonstration](https://longeway.files.wordpress.com/2013/11/ps_thoma.pdf)
-- al-Kindi, [Introduction to the Art of Demonstration](https://longeway.files.wordpress.com/2013/11/al-kindi.pdf)
-- Averroës, [Nine Questions concerning Demonstration on the Posterior Analytics of Aristotle, restored to their original order](https://longeway.files.wordpress.com/2013/11/averroes-9-questions-and-letters.pdf)
-- Richard of Conington, [Quodlibet I: Question 1: Whether the middle term demonstrating in the highest way is the definition of the attribute or of the subject?](https://longeway.files.wordpress.com/2013/11/richard-of-conington.pdf)
-- Walter Burleigh, Questions on the Posterior Analytics:
-- [Question 1: Whether a logician can make a demonstration from first principles?](https://longeway.files.wordpress.com/2013/11/burleigh-question-1.pdf)
-- [Question 2: Whether there is any demonstrative syllogism](https://longeway.files.wordpress.com/2013/11/burleigh-question-2.pdf)
-- [Question 5: Whether every demonstration is a syllogism productive of scientific knowing](https://longeway.files.wordpress.com/2013/11/burleigh-question-5.pdf)
+* Translations by John Longeway of medieval works on demonstrations:
+* Pseudo-Thomas, [Concerning Demonstration](https://longeway.files.wordpress.com/2013/11/ps_thoma.pdf)
+* al-Kindi, [Introduction to the Art of Demonstration](https://longeway.files.wordpress.com/2013/11/al-kindi.pdf)
+* Averroës, [Nine Questions concerning Demonstration on the Posterior Analytics of Aristotle, restored to their original order](https://longeway.files.wordpress.com/2013/11/averroes-9-questions-and-letters.pdf)
+* Richard of Conington, [Quodlibet I: Question 1: Whether the middle term demonstrating in the highest way is the definition of the attribute or of the subject?](https://longeway.files.wordpress.com/2013/11/richard-of-conington.pdf)
+* Walter Burleigh, Questions on the Posterior Analytics:
+* [Question 1: Whether a logician can make a demonstration from first principles?](https://longeway.files.wordpress.com/2013/11/burleigh-question-1.pdf)
+* [Question 2: Whether there is any demonstrative syllogism](https://longeway.files.wordpress.com/2013/11/burleigh-question-2.pdf)
+* [Question 5: Whether every demonstration is a syllogism productive of scientific knowing](https://longeway.files.wordpress.com/2013/11/burleigh-question-5.pdf)
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Aquinas, Thomas | Aristotle, General Topics: logic | Boethius, Anicius Manlius Severinus | Burley [Burleigh], Walter | Duns Scotus, John | Giles of Rome | Grosseteste, Robert | medieval philosophy | Ockham [Occam], William | syllogism: medieval theories of
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Giles of Rome](../g/giles.md) | [Grosseteste, Robert](../g/grosseteste.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Ockham \[Occam\], William](../o/ockham.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md)
 
 [^albert-1890]: Albert the Great. *Posteriorum Analyticorum*. In *Opera Omnia*. Edited by Augustus Borgnet. Vivès: 1890–9, Vol. 2, pp.1-232.
 

@@ -2,7 +2,7 @@
 
 > （《carnap》词条补充材料，源：plato.stanford.edu/entries/carnap/aufbau.html）
 
-#### Supplement to Rudolf Carnap
+## Supplement to Rudolf Carnap
 
 ## A. *Aufbau*
 
@@ -12,10 +12,10 @@ It was long assumed that the sole point of Carnap’s *Aufbau* was the one Quine
 
 A similar conception, though more appreciative of the book’s merits, was endorsed by Nelson Goodman (1951) and in subsequent critiques of the *Aufbau*. Michael Friedman (1987) cast doubt on such a view, pointing out that it is inconsistent with many features of the text, not least its overriding preoccupation with the structural content of predicates and sentences. Friedman (2000, 2007) and subsequent investigators (Richardson 1998; Mormann 2003, 2004; Pincock 2002, 2005; Nasrin 2004; Tsou 2003; Carus 2007a: Ch. 5–6; Schiemer 2020b; the papers in Damböck 2016) have explored these questions further, but can hardly be said to have got to the bottom of this rich and enigmatic book. It continues to fascinate, and cannot be reduced to a single doctrine or preoccupation. The literature on it has grown to formidable proportions. Here we restrict ourselves to a few basic perspectives that recent philosophers have been particularly interested in: the constitution systems of the *Aufbau*, Carnap’s structuralism in the *Aufbau*, the reception and later discussion of the book, and finally a section on one particular response to it, Quine’s criticism of Carnap’s construction of three-dimensional space from the two-dimensional visual field in the *Aufbau*.
 
-- 1. Constitution Systems
-- 2. Structuralism in the *Aufbau*
-- 3. Reception and Later Discussion of the *Aufbau*
-- 4. Quine’s Critique of the Construction of Space and the Limits of Definition
+* 1\. Constitution Systems
+* 2\. Structuralism in the *Aufbau*
+* 3\. Reception and Later Discussion of the *Aufbau*
+* 4\. Quine’s Critique of the Construction of Space and the Limits of Definition
 
 ### 1. Constitution Systems
 

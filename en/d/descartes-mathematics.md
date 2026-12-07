@@ -1,4 +1,5 @@
 # Descartes’ Mathematics
+
 **First published Mon Nov 28, 2011; substantive revision Mon Apr 7, 2025**
 
 *Domski, Mary*
@@ -146,7 +147,7 @@ In the *Collection*, Pappus presents a solution to the three and four line versi
 > Problem: Find the locus of points $P$ such that the following ratios are equal to the given ratio $\beta{:}$
 >
 > | For 3 lines: | $(d_1)^2$ | : $d_2 d_3$ |
-> | --- | --- | --- |
+> | ------------ | --------- | ----------- |
 > | For 4 lines: | $d_1 d_2$ | : $d_3 d_4$ |
 > | For 5 lines: | $d_1 d_2 d_2$ | : $ad_4 d_5$ |
 > | For 6 lines: | $d_1 d_2 d_3$ | : $d_4 d_5 d_6$ |
@@ -154,7 +155,7 @@ In the *Collection*, Pappus presents a solution to the three and four line versi
 > In general,
 >
 > | For an even $2k$ number of lines: | $d_1 \ldots d_k$ | : $d_{k+1}\ldots d_{2k}$ |
-> | --- | --- | --- |
+> | --------------------------------- | ---------------- | ------------------------ |
 > | For an uneven $2k+1$ number of lines: | $d_1 \ldots d_{k+1}$ | : $ad_{k+2}\ldots d_{2k+1}$ |
 
 According to Bos, consideration of the general Pappus Problem “provided [Descartes], in 1632, with a new ordered vision of the realm of geometry and it shaped his convictions about the structure and the proper methods of geometry” (Bos 2001, 283)[^bos-2001]. The best evidence we have of the impact the problem had on Descartes’ approach to geometry is *La Géométrie* itself: In *La Géométrie*, the Pappus problem is given pride of place as Descartes details his “geometrical calculus” and demonstrates the power of his novel program for solving geometrical problems. It is treated in Book One, as Descartes explains his geometrical analysis, and then again in Book Two, where Descartes offers the synthesis, i.e., the geometrical demonstration, of his solution to the Pappus Problem in $n$-lines, a demonstration which relies on the famous distinction between “geometric” and “mechanical” curves that begins this part of the work.
@@ -291,11 +292,7 @@ Whether Descartes had the hidden agenda that Mancosu suggests, the explicit clai
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-mathematics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -303,7 +300,7 @@ Whether Descartes had the hidden agenda that Mancosu suggests, the explicit clai
 
 ## Related Entries
 
-algebra | analysis | Descartes, René | Descartes, René: life and works
+[algebra](../a/algebra.md) | [analysis](../a/analysis.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: life and works](../d/descartes-works.md)
 
 ## Notes（原文脚注）
 

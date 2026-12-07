@@ -1,4 +1,5 @@
 # Isaac Albalag
+
 **First published Thu Aug 20, 2020; substantive revision Wed Jul 2, 2025**
 
 *Abdalla, Bakinaz*
@@ -21,14 +22,14 @@ The first part of the *Tiqqun* (Logic) is a mostly faithful translation of the *
 
 According to Aristotle, syllogisms are composed of two predicative sentences sharing a common (middle) term and two distinct terms (minor and major). He arranges the premises in three figures as follows:
 
-- in the first figure, the middle term is subject in one premise and predicate in the other,
-- in the second, it is subject in both premises, and
-- in the third, it is predicate in both (Manekin 1996: 50)[^manekin-1996].
+* in the first figure, the middle term is subject in one premise and predicate in the other,
+* in the second, it is subject in both premises, and
+* in the third, it is predicate in both (Manekin 1996: 50)[^manekin-1996].
 
 Some later logicians distinguished the order of the major and minor premises with the result that the first figure was divided into two figures:
 
-- in the first, the middle term is the subject in the minor and predicate in the major premises, and
-- in the second, it is the subject in the major and the predicate in the minor premises (*ibid*, 1996: 50).
+* in the first, the middle term is the subject in the minor and predicate in the major premises, and
+* in the second, it is the subject in the major and the predicate in the minor premises (*ibid*, 1996: 50).
 
 The additional fourth figure “is sometimes placed after the first figure, rather than the third” (*ibid*, 1996: 50).
 
@@ -203,21 +204,17 @@ It is evident that these principles fall under the category of those necessary f
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=albalag). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/albalag/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=albalag&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/albalag/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=albalag" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/albalag/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=albalag&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/albalag/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Adamson, Peter, 2016, “[Masters of the University: ‘Latin Averroism’](https://historyofphilosophy.net/latin-averroism)”, in *History of Philosophy without any gaps*, episode 251, King’s College London.
-- Hillier, H. Chad, “[Ibn Rushd (Averroes) (1126–1198)](https://www.iep.utm.edu/ibnrushd/)”, in *Internet Encyclopedia of Philosophy*
-- Horovitz, S., 1905, [“Albalag, Isaac”](http://www.jewishencyclopedia.com/articles/1069-albalag-isaac), *Jewish Encyclopedia* and also the for [Isaac Albag within it](http://www.jewishencyclopedia.com/search?utf8=%C3%A2%C3%BA%C3%AC&keywords=Isaac+Albalag&commit=search).
+* Adamson, Peter, 2016, “[Masters of the University: ‘Latin Averroism’](https://historyofphilosophy.net/latin-averroism)”, in *History of Philosophy without any gaps*, episode 251, King’s College London.
+* Hillier, H. Chad, “[Ibn Rushd (Averroes) (1126–1198)](https://www.iep.utm.edu/ibnrushd/)”, in *Internet Encyclopedia of Philosophy*
+* Horovitz, S., 1905, [“Albalag, Isaac”](http://www.jewishencyclopedia.com/articles/1069-albalag-isaac), *Jewish Encyclopedia* and also the for [Isaac Albag within it](http://www.jewishencyclopedia.com/search?utf8=%C3%A2%C3%BA%C3%AC&keywords=Isaac+Albalag&commit=search).
 
 ## Related Entries
 
-al-Ghazali | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | causation: in Arabic and Islamic thought | Delmedigo, Elijah | Ibn Sina [Avicenna] | Maimonides | Polqar, Isaac
+[al-Ghazali](../a/al-ghazali.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [causation: in Arabic and Islamic thought](../a/arabic-islamic-causation.md) | [Delmedigo, Elijah](../d/delmedigo.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Maimonides](../m/maimonides.md) | [Polqar, Isaac](../p/polqar.md)
 
 ## Notes（原文脚注）
 

@@ -2,7 +2,7 @@
 
 > （《aristotle-de-motu》词条补充材料，源：plato.stanford.edu/entries/aristotle-de-motu/figdesc.html）
 
-#### Supplement to Aristotle’s *De Motu Animalium*
+## Supplement to Aristotle’s *De Motu Animalium*
 
 ## Long descriptions for some figures in Aristotle’s *De Motu Animalium*
 

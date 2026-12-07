@@ -1,4 +1,5 @@
 # *Binarium Famosissimum*
+
 **First published Mon Jul 14, 2003; substantive revision Mon Jun 16, 2008**
 
 *Spade, Paul Vincent*
@@ -23,8 +24,8 @@ Paul Woodruff has defined hylomorphism as “the doctrine, first taught by Arist
 
 This view seems to be the result of two more basic theses:
 
-- the explicit claim that only God is metaphysically simple in all respects, so that all creatures are metaphysically composite;
-- the view, not always explicitly spelled out, that all composition is in some way a composition of matter and form, an indeterminate factor and a determining element.
+* the explicit claim that only God is metaphysically simple in all respects, so that all creatures are metaphysically composite;
+* the view, not always explicitly spelled out, that all composition is in some way a composition of matter and form, an indeterminate factor and a determining element.
 
 The reasoning behind the second thesis is murky. On the other hand, it is easy to find medieval authors who argue in detail for the first claim.[^note-AquinasSimplicity] Still, it is surprisingly hard to find any medieval author who gives a good *motivation* for it. That is, why should it be *important* to maintain that God and only God is metaphysically simple? What rests on the claim?
 
@@ -102,19 +103,15 @@ The issues here are complex and the historical facts are not yet well sorted out
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=binarium). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/binarium/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=binarium&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/binarium/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=binarium" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/binarium/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=binarium&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/binarium/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Spade, Paul Vincent, 1999. “[The Warp and Woof of Metaphysics: How to Get Started on Some Big Themes](http://pvspade.com/Logic/docs/WarpWoo1.pdf).” (Adobe PDF format.)
+* Spade, Paul Vincent, 1999. “[The Warp and Woof of Metaphysics: How to Get Started on Some Big Themes](http://pvspade.com/Logic/docs/WarpWoo1.pdf).” (Adobe PDF format.)
 
 ## Related Entries
 
-Aquinas, Thomas | Bonaventure | Duns Scotus, John | Giles of Rome | Godfrey of Fontaines | medieval philosophy
+[Aquinas, Thomas](../a/aquinas.md) | [Bonaventure](../b/bonaventure.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Giles of Rome](../g/giles.md) | [Godfrey of Fontaines](../g/godfrey.md) | [medieval philosophy](../m/medieval-philosophy.md)
 
 ## Notes（原文脚注）
 
@@ -162,7 +159,7 @@ The letter of John Pecham (or Peckham, Archbishop of Canterbury) mentioned by De
 
 [^note-AquinasAgainstPlurality]: See, e.g., Aquinas [1949], article 3, pp. 48–49.
 
-[^note-GodfreyScotus]: See the articles Godfrey of Fontaines and Duns Scotus, John, in this *Encyclopedia.*
+[^note-GodfreyScotus]: See the articles [Godfrey of Fontaines](../g/godfrey.md) and [Duns Scotus, John](../d/duns-scotus.md), in this *Encyclopedia.*
 
 [^note-SPAgain]: See n. 14 above.
 

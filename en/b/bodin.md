@@ -1,4 +1,5 @@
 # Jean Bodin
+
 **First published Fri Mar 25, 2005; substantive revision Mon Jul 30, 2018**
 
 *Turchetti, Mario*
@@ -166,7 +167,7 @@ Despite this welcome resurgence of interest in Bodin, a remaining deisderatum is
 ### Works by Bodin Cited in the Text
 
 | [*Oppiani*] | *Oppiani De venatione*, Libri IIII, J. Bodino Andegavensi interprete, Paris, apud Michaëlem Vascosanum, 1555. |
-| --- | --- |
+| ----------- | ------------------------------------------------------------------------------------------------------------- |
 | [*Oratio*] | *Oratio de instituenda in republica juventute ad senatum populumque Tolosatem*, Toulosae, ex officina Petri Putei, 1559. Latin text and French trans. in [Me] 30; English trans. in [Mo]. |
 | [*Methodus*] | *Methodus ad facilem historiarum cognitionem*, Parisiis, apud Martinum Juvenem, 1566. Text and French trans. in [Me] 104–269; English translation in [Re]. Italian translation by Sara Miglietti, Pisa, Edizioni della Normale, 2013. |
 | [*Response*] | *Les Paradoxes de Monsieur de Malestroit, conseiller du Roy et maistre ordinaire de ses comptes, sur le faict des monnoyes, presentez à sa Majesté, au moi de mars 1566, avec la response de M. Jean Bodin ausdicts Paradoxes*, Paris, Martin Le Jeune, 1568. English translation in [T]. |
@@ -188,7 +189,7 @@ Despite this welcome resurgence of interest in Bodin, a remaining deisderatum is
 ### Translations and Critical Editions Cited
 
 | [J] | Jerphagnon, Lucien, text and French trans., *Juris universi distributio*, commentary by Simone Goyard-Fabre, notes by René-Marie Rampelberg, Paris, P.U. France, 1985. |
-| --- | --- |
+| --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Kn] | Knolles, R., trans., *The Six Bookes of a Commonweale, Written by I. Bodin a famous Lawyer, and a man of great Experience in matter of State*, based on French and Latin editions, London: Impensis G. Bishop, 1606. |
 | [Ku] | Kuntz, M., trans., *Colloquium of the Seven about Secrets of the Sublime*, Princeton: Princeton University Press, 1975. |
 | [Me] | Mesnard, Pierre, ed.,*Œuvres philosophiques de Jean Bodin*, Paris: Presses Universitaires de France, 1951. (Collection “Corpus géneral des philosophes français. Auteurs modernes”, t. 5, 3); contains Latin texts and Mesnard’s French trans. of “Le discours au Sénat et au peuple de Toulouse”;“Tableau du droit universel”; “La méthode de l’histoire”. |
@@ -208,20 +209,16 @@ Despite this welcome resurgence of interest in Bodin, a remaining deisderatum is
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bodin). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bodin/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bodin&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/bodin/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bodin" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bodin/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bodin&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/bodin/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Six Books of the Commonwealth by Jean Bodin*](https://web.archive.org/web/20170705212304/http://www.constitution.org/bodin/bodin.txt), Abridged and translated by M. J. Tooley, 1955, Oxford: Basil Blackwell.
-- [*Colloquium Heptaplomeres*](http://www.gutenberg.org/etext/17859), Project Gutenberg.
+* [*Six Books of the Commonwealth by Jean Bodin*](https://web.archive.org/web/20170705212304/http://www.constitution.org/bodin/bodin.txt), Abridged and translated by M. J. Tooley, 1955, Oxford: Basil Blackwell.
+* [*Colloquium Heptaplomeres*](http://www.gutenberg.org/etext/17859), Project Gutenberg.
 
 ## Related Entries
 
-Aristotle | Cicero | constitutionalism | history and historiography, philosophy of | Hobbes, Thomas | Locke, John | Machiavelli, Niccolò | Montesquieu, Charles-Louis de Secondat, Baron de | Plato | republicanism | rights | sovereignty | theology, natural and natural religion
+[Aristotle](../a/aristotle.md) | [Cicero](../c/cicero.md) | [constitutionalism](../c/constitutionalism.md) | [history and historiography, philosophy of](../h/history.md) | [Hobbes, Thomas](../h/hobbes.md) | [Locke, John](../l/locke.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [Montesquieu, Charles-Louis de Secondat, Baron de](../m/montesquieu.md) | [Plato](../p/plato.md) | [republicanism](../r/republicanism.md) | [rights](../r/rights.md) | [sovereignty](../s/sovereignty.md) | [theology, natural and natural religion](../n/natural-theology.md)
 
 ### Acknowledgments
 

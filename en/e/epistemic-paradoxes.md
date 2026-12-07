@@ -1,4 +1,5 @@
 # Epistemic Paradoxes
+
 **First published Wed Jun 21, 2006; substantive revision Thu Mar 3, 2022**
 
 *Sorensen, Roy*
@@ -84,7 +85,7 @@ Quine insists that the student’s elimination argument is only a *reductio ad a
 
 Common sense suggests that the students are informed by the announcement. The teacher is assuming that the announcement will enlighten the students. She seems right to assume that the announcement of this intention produces the same sort of knowledge as her other declarations of intentions (about which topics will be selected for lecture, the grading scale, and so on).
 
-There are skeptical premises that could yield Quine’s conclusion that the students do not know the announcement is true. If no one can know anything about the future, as alleged by David Hume’s problem of induction, then the student cannot know that the teacher’s announcement is true. (See the entry on the problem of induction.) But denying all knowledge of the future in order to deny the student’s knowledge of the teacher’s announcement is disproportionate and indiscriminate. Do not kill a fly with cannon — unless it is killer fly and only a cannon will work!
+There are skeptical premises that could yield Quine’s conclusion that the students do not know the announcement is true. If no one can know anything about the future, as alleged by David Hume’s problem of induction, then the student cannot know that the teacher’s announcement is true. (See the entry on [the problem of induction](../i/induction-problem.md).) But denying all knowledge of the future in order to deny the student’s knowledge of the teacher’s announcement is disproportionate and indiscriminate. Do not kill a fly with cannon — unless it is killer fly and only a cannon will work!
 
 In later writings, Quine evinces general reservations about the concept of knowledge. One of his favorite objections is that ‘know’ is vague. If knowledge entails certainty, then too little will count as known. Quine infers that we must equate knowledge with firmly held true belief. Asking just how firm that belief must be is akin to asking just how big something has to be to count as being big. There is no answer to the question because ‘big’ lacks the sort of boundary enjoyed by precise words.
 
@@ -222,7 +223,7 @@ The logical myth that “You cannot prove a universal negative” is itself a un
 
 Trivially, *false* propositions cannot be proved true. Are there any *true* propositions that cannot be proved true?
 
-Yes, there are infinitely many. Kurt Gödel’s incompleteness theorem demonstrated that any system that is strong enough to express arithmetic is also strong enough to express a formal counterpart of the self-referential proposition in the surprise test example ‘This statement cannot be proved in this system’. If the system cannot prove its “Gödel sentence”, then this sentence is true. If the system can prove its Gödel sentence, the system is inconsistent. So either the system is incomplete or inconsistent. (See the entry on Kurt Gödel.)
+Yes, there are infinitely many. Kurt Gödel’s incompleteness theorem demonstrated that any system that is strong enough to express arithmetic is also strong enough to express a formal counterpart of the self-referential proposition in the surprise test example ‘This statement cannot be proved in this system’. If the system cannot prove its “Gödel sentence”, then this sentence is true. If the system can prove its Gödel sentence, the system is inconsistent. So either the system is incomplete or inconsistent. (See the entry on [Kurt Gödel](../g/goedel.md).)
 
 Of course, this result concerns provability relative to a system. One system can prove another system’s Gödel sentence. Kurt Gödel (1983, 271)[^gödel-1983] thought that proof was not needed for knowledge that arithmetic is consistent.
 
@@ -241,7 +242,7 @@ Frederic Fitch (1963)[^fitch-1963] reports that in 1945 he first learned of this
 Assume there is a true sentence of the form ‘$p$ but $p$ is not known’. Although this sentence is consistent, modest principles of epistemic logic imply that sentences of this form are unknowable.
 
 | 1. | $K(p \amp{\sim}Kp)$ | (Assumption) |
-| --- | --- | --- |
+| -- | ------------------- | ------------ |
 | 2. | $Kp \amp K{\sim}Kp$ | 1, Knowledge distributes over conjunction |
 | 3. | ${\sim}Kp$ | 2, Knowledge implies truth (from the second conjunct) |
 | 4. | $Kp \amp{\sim}Kp$ | 2, 3 by conjunction elimination of the first conjunct and then conjunction introduction |
@@ -433,21 +434,17 @@ I cannot specifically anticipate the first acquisition of the true belief that $
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-paradoxes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemic-paradoxes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemic-paradoxes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemic-paradoxes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-paradoxes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemic-paradoxes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemic-paradoxes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemic-paradoxes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Epistemology Page](http://campuspress.yale.edu/keithderose/the-epistemology-page/), maintained by Keith De Rose (Yale University).
-- [The Epistemology Research Guide](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), maintained by Keith Korcz (University of Louisiana/Lafayette).
-- [The Sleeping Beauty Problem](http://barryispuzzled.com/zbeauty.htm), maintained by Barry R. Clarke.
+* [Epistemology Page](http://campuspress.yale.edu/keithderose/the-epistemology-page/), maintained by Keith De Rose (Yale University).
+* [The Epistemology Research Guide](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), maintained by Keith Korcz (University of Louisiana/Lafayette).
+* [The Sleeping Beauty Problem](http://barryispuzzled.com/zbeauty.htm), maintained by Barry R. Clarke.
 
 ## Related Entries
 
-fatalism | Fitch’s paradox of knowability | logic: epistemic | logic: of belief revision | probability, interpretations of | prophecy | self-reference | skepticism | suspense, paradox of | vagueness
+[fatalism](../f/fatalism.md) | [Fitch’s paradox of knowability](../f/fitch-paradox.md) | [logic: epistemic](../l/logic-epistemic.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [probability, interpretations of](../p/probability-interpret.md) | [prophecy](../p/prophecy.md) | [self-reference](../s/self-reference.md) | [skepticism](../s/skepticism.md) | [suspense, paradox of](../p/paradox-suspense.md) | [vagueness](../v/vagueness.md)
 
 [^aikin-2011]: Aikin, K. Scott, 2011, *Epistemology and the Regress Problem*, London: Routledge.
 

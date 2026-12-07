@@ -1,4 +1,5 @@
 # Philosophy of Education
+
 **First published Tue Feb 11, 2025**
 
 *Curren, Randall*
@@ -276,24 +277,20 @@ The immense volume and range of publications in philosophy of education in recen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=education-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/education-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=education-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/education-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=education-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/education-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=education-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/education-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Siegel, Harvey, Denis Phillips, and Eamonn Callan, “Philosophy of Education”, *Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/education-philosophy/](https://plato.stanford.edu/archives/win2024/entries/education-philosophy/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=education-philosophy).]
-- [AME: Association for Moral Education](https://www.amenetwork.org/home)
-- [NAAPE: North American Association for Philosophy & Education](https://www.naape.org/)
-- [PES: Philosophy of Education Society](https://www.philosophyofeducation.org/)
-- [PESA: Philosophy of Education Society of Australasia](https://pesa.org.au/)
-- [PESGB: Philosophy of Education Society of Great Britain](https://www.philosophy-of-education.org/)
+* Siegel, Harvey, Denis Phillips, and Eamonn Callan, “Philosophy of Education”, *Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/education-philosophy/](../e/education-philosophy.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=education-philosophy).]
+* [AME: Association for Moral Education](https://www.amenetwork.org/home)
+* [NAAPE: North American Association for Philosophy & Education](https://www.naape.org/)
+* [PES: Philosophy of Education Society](https://www.philosophyofeducation.org/)
+* [PESA: Philosophy of Education Society of Australasia](https://pesa.org.au/)
+* [PESGB: Philosophy of Education Society of Great Britain](https://www.philosophy-of-education.org/)
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | autonomy: personal | childhood, the philosophy of | children, philosophy for | civic education | critical thinking | Dewey, John | epistemology: virtue | equality: of educational opportunity | equality: of opportunity | freedom: of speech | neoliberalism | perfectionism, in moral and political philosophy | public reason | Rawls, John | rights: of children | well-being
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [childhood, the philosophy of](../c/childhood.md) | [children, philosophy for](../c/children.md) | [civic education](../c/civic-education.md) | [critical thinking](../c/critical-thinking.md) | [Dewey, John](../d/dewey.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [equality: of educational opportunity](../e/equal-ed-opportunity.md) | [equality: of opportunity](../e/equal-opportunity.md) | [freedom: of speech](../f/freedom-speech.md) | [neoliberalism](../n/neoliberalism.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [public reason](../p/public-reason.md) | [Rawls, John](../r/rawls.md) | [rights: of children](../r/rights-children.md) | [well-being](../w/well-being.md)
 
 [^addis-2019]: Addis, Mark and Christopher Winch (eds), 2019, *Education and Expertise* (The Journal of Philosophy of Education Book Series), Hoboken, NJ: Wiley. doi:10.1002/9781119527268
 

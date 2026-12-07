@@ -2,7 +2,7 @@
 
 > （《consciousness-intentionality》词条补充材料，源：plato.stanford.edu/entries/consciousness-intentionality/arguments-intentionalism.html）
 
-#### Supplement to Consciousness and Intentionality
+## Supplement to Consciousness and Intentionality
 
 ## Arguments for Intentionalism
 

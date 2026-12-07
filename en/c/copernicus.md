@@ -1,4 +1,5 @@
 # Nicolaus Copernicus
+
 **First published Tue Nov 30, 2004; substantive revision Fri Sep 29, 2023**
 
 *Rabin, Sheila*
@@ -113,19 +114,15 @@ In 1972 the Polish Academy of Sciences under the direction of J. Dobrzycki publi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=copernicus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/copernicus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=copernicus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/copernicus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=copernicus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/copernicus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=copernicus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/copernicus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Nicolaus Copernicus](https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/), in the *MacTutor History of Mathematics Archive*, maintained by J.J. O’Connor and E.F. Robertson (School of Mathematics and Statistics University of St. Andrews, Scotland).
+* [Nicolaus Copernicus](https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/), in the *MacTutor History of Mathematics Archive*, maintained by J.J. O’Connor and E.F. Robertson (School of Mathematics and Statistics University of St. Andrews, Scotland).
 
 ## Related Entries
 
-Aristotle | Bruno, Giordano | Galileo Galilei | Kepler, Johannes | Kuhn, Thomas
+[Aristotle](../a/aristotle.md) | [Bruno, Giordano](../b/bruno.md) | [Galileo Galilei](../g/galileo.md) | [Kepler, Johannes](../k/kepler.md) | [Kuhn, Thomas](../t/thomas-kuhn.md)
 
 ## Notes（原文脚注）
 

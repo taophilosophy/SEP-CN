@@ -1,4 +1,5 @@
 # Frederick Douglass
+
 **First published Wed Jun 13, 2012; substantive revision Thu Jan 12, 2023**
 
 *Sundstrom, Ronald*
@@ -237,21 +238,17 @@ Those inspiring and challenging words stand as an invitation to us to closely st
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frederick-douglass). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/frederick-douglass/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=frederick-douglass&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/frederick-douglass/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frederick-douglass" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/frederick-douglass/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=frederick-douglass&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/frederick-douglass/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Frederick Douglass Papers, at the Library of Congress](https://www.loc.gov/collections/frederick-douglass-papers/about-this-collection/)
-- [Frederick Douglass Papers, at the National Archives](https://www.archives.gov/nhprc/projects/catalog/frederick-douglass)
-- [Frederick Douglass National Historic Site](https://www.nps.gov/frdo/)
+* [Frederick Douglass Papers, at the Library of Congress](https://www.loc.gov/collections/frederick-douglass-papers/about-this-collection/)
+* [Frederick Douglass Papers, at the National Archives](https://www.archives.gov/nhprc/projects/catalog/frederick-douglass)
+* [Frederick Douglass National Historic Site](https://www.nps.gov/frdo/)
 
 ## Related Entries
 
-Emerson, Ralph Waldo | ethics: natural law tradition | liberalism | Locke, John | Locke, John: political philosophy | republicanism W.E.B. Du Bois |
+[Emerson, Ralph Waldo](../e/emerson.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [liberalism](../l/liberalism.md) | [Locke, John](../l/locke.md) | [Locke, John: political philosophy](../l/locke-political.md) | [republicanism](../r/republicanism.md) [W.E.B. Du Bois](../d/dubois.md) |
 
 ## Notes（原文脚注）
 

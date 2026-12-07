@@ -1,4 +1,5 @@
 # Beardsley’s Aesthetics
+
 **First published Tue Sep 13, 2005; substantive revision Wed Dec 28, 2022**
 
 *Wreen, Michael*
@@ -642,21 +643,17 @@ This article has concentrated on only a few of the many topics that Beardsley wr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beardsley-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/beardsley-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=beardsley-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/beardsley-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beardsley-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/beardsley-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=beardsley-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/beardsley-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 [Please contact the author with suggestions.]
 
-- [Aesthetics On-Line](https://www.aesthetics-online.org/), maintained by the American Society for Aesthetics.
+* [Aesthetics On-Line](https://www.aesthetics-online.org/), maintained by the American Society for Aesthetics.
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics: aesthetic judgment | art, definition of | Austin, John Langshaw | culture | intention | meaning, theories of | music: philosophy of | ontological commitment | ontology of art, history of | speech acts | types and tokens
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [art, definition of](../a/art-definition.md) | [Austin, John Langshaw](../a/austin-jl.md) | [culture](../c/culture.md) | [intention](../i/intention.md) | [meaning, theories of](../m/meaning.md) | [music: philosophy of](../m/music.md) | [ontological commitment](../o/ontological-commitment.md) | [ontology of art, history of](../a/art-ontology-history.md) | [speech acts](../s/speech-acts.md) | [types and tokens](../t/types-tokens.md)
 
 ### Acknowledgments
 

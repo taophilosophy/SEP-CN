@@ -1,4 +1,5 @@
 # Walter Burley
+
 **First published Sun Jul 11, 2004; substantive revision Fri May 10, 2024**
 
 *Conti, Alessandro*
@@ -15,25 +16,25 @@ Burley was born in 1275, probably in or close to the village of Burley-in-Wharfe
 
 Burley’s philosophical and theological production is very impressive. Unfortunately, his Parisian commentary on the *Sentences* has not survived, but almost all of his works on logic and philosophy are extant, among which the following can be listed, along with their approximate dates of composition (if known):
 
-- *Quaestiones circa tertium De anima* (*Questions on the third book of ‘De anima’*) – before 1301
-- *Quaestiones in librum Perihermeneias* (*Questions on ‘De Interpretatione’*) (= *QP*) – 1301
-- *Tractatus de suppositionibus* (*Treatise on [the kinds of] suppositions*) (= *De sup*.) – 1302
-- *Tractatus super Praedicamenta Aristotelis* (*Treatise on Aristotle’s Categories*, or *Middle Commentary on the Categories*) (= *TsP*) – before 1310 (provisional edition by A.D. Conti, available online, see the Other Internet Resources section below)
-- *Commentarius in librum Perihermeneias* (*Commentary on ‘De interpretatione’*, or *Middle Commentary on De interpretatione*) (= *CP*) – before 1310
-- *Quaestiones super librum Posteriorum* (*Questions on the Posterior Analytics*) (= *QPo*) – before 1310
-- *Expositio super libros Topicorum Aristotelis* (*On Aristotle’s Topics*) – before 1310
-- *Expositio libri De anima* (*On ‘De anima’*) (= *Ean*) – before 1310
-- *Expositio librorum Physicorum* (*On the Physics*) – before 1316
-- *De potentiis animae* (*On Soul’s Faculties*) - before 1320
-- *De relativis* (*On relatives*) – before 1320
-- *Tractatus de abstractis* (*Treatise on the abstract*) – before 1320
-- *Expositio in libros octo Physicorum Aristotelis* (*On the eight books of Aristotle’s Physics*) (= *EPhys*) – after 1324
-- *Tractatus de formis* (*Treatise on forms*) – after 1324
-- *De puritate artis logicae. Tractus longior* (*On the purity of the art of logic. Longer treatise*) (= *De puritate*) – between 1325 and 1328
-- *Expositio librorum Ethicorum* (*On the [Nicomachean] Ethics*) – 1334
-- *Expositio super Artem Veterem Porphyrii et Aristotelis* (*On Porphyry’s and Aristotle’s Old Art [of Logic]*) – 1337. This work is made up of the following commentaries: *On Porphyry’s ‘Isagoge’* (= *EIs*); *On the Categories* (= *EP*); *On the Book on the Six Principles* (= *LsP*); *On ‘De interpretatione’* (= *EPh*)
-- *Tractatus de universalibus* (*Treatise on universals*) (= *TdU*) – after 1337
-- *Expositio super libros Politicorum Aristotelis* (*On Aristotle’s Politics*) – 1343
+* *Quaestiones circa tertium De anima* (*Questions on the third book of ‘De anima’*) – before 1301
+* *Quaestiones in librum Perihermeneias* (*Questions on ‘De Interpretatione’*) (= *QP*) – 1301
+* *Tractatus de suppositionibus* (*Treatise on [the kinds of] suppositions*) (= *De sup*.) – 1302
+* *Tractatus super Praedicamenta Aristotelis* (*Treatise on Aristotle’s Categories*, or *Middle Commentary on the Categories*) (= *TsP*) – before 1310 (provisional edition by A.D. Conti, available online, see the Other Internet Resources section below)
+* *Commentarius in librum Perihermeneias* (*Commentary on ‘De interpretatione’*, or *Middle Commentary on De interpretatione*) (= *CP*) – before 1310
+* *Quaestiones super librum Posteriorum* (*Questions on the Posterior Analytics*) (= *QPo*) – before 1310
+* *Expositio super libros Topicorum Aristotelis* (*On Aristotle’s Topics*) – before 1310
+* *Expositio libri De anima* (*On ‘De anima’*) (= *Ean*) – before 1310
+* *Expositio librorum Physicorum* (*On the Physics*) – before 1316
+* *De potentiis animae* (*On Soul’s Faculties*) - before 1320
+* *De relativis* (*On relatives*) – before 1320
+* *Tractatus de abstractis* (*Treatise on the abstract*) – before 1320
+* *Expositio in libros octo Physicorum Aristotelis* (*On the eight books of Aristotle’s Physics*) (= *EPhys*) – after 1324
+* *Tractatus de formis* (*Treatise on forms*) – after 1324
+* *De puritate artis logicae. Tractus longior* (*On the purity of the art of logic. Longer treatise*) (= *De puritate*) – between 1325 and 1328
+* *Expositio librorum Ethicorum* (*On the [Nicomachean] Ethics*) – 1334
+* *Expositio super Artem Veterem Porphyrii et Aristotelis* (*On Porphyry’s and Aristotle’s Old Art [of Logic]*) – 1337. This work is made up of the following commentaries: *On Porphyry’s ‘Isagoge’* (= *EIs*); *On the Categories* (= *EP*); *On the Book on the Six Principles* (= *LsP*); *On ‘De interpretatione’* (= *EPh*)
+* *Tractatus de universalibus* (*Treatise on universals*) (= *TdU*) – after 1337
+* *Expositio super libros Politicorum Aristotelis* (*On Aristotle’s Politics*) – 1343
 
 ## 2. Preliminary Remarks
 
@@ -219,20 +220,16 @@ At the cognitive level, negating any real identity between universals and singul
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=burley). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/burley/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=burley&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/burley/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=burley" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/burley/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=burley&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/burley/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Boehner’s Text of Walter Burley’s *De puritate artis logicae*: Some Corrections and Queries](http://pvspade.com/Logic/docs/boehner3.pdf), (PDF), Paul Vincent Spade, Indiana University.
-- [Walter Burley, From the Beginning of His *Treatise on the kinds of Supposition (De Suppusitionibus)*](http://pvspade.com/Logic/docs/burley.pdf), translated from Stephen F. Brown, “Walter Burleigh’s Treatise *De suppositionibus* and Its Influence on William of Ockham,” *Franciscan Studies*, 32 (1972): 15–64. Translated by Paul Vincent Spade, Indiana University.
+* [Boehner’s Text of Walter Burley’s *De puritate artis logicae*: Some Corrections and Queries](http://pvspade.com/Logic/docs/boehner3.pdf), (PDF), Paul Vincent Spade, Indiana University.
+* [Walter Burley, From the Beginning of His *Treatise on the kinds of Supposition (De Suppusitionibus)*](http://pvspade.com/Logic/docs/burley.pdf), translated from Stephen F. Brown, “Walter Burleigh’s Treatise *De suppositionibus* and Its Influence on William of Ockham,” *Franciscan Studies*, 32 (1972): 15–64. Translated by Paul Vincent Spade, Indiana University.
 
 ## Related Entries
 
-Alyngton, Robert | categories: medieval theories of | Ockham [Occam], William | Paul of Venice | relations: medieval theories of | universals: the medieval problem of | Wyclif, John
+[Alyngton, Robert](../a/alyngton.md) | [categories: medieval theories of](../m/medieval-categories.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Paul of Venice](../p/paul-venice.md) | [relations: medieval theories of](../r/relations-medieval.md) | [universals: the medieval problem of](../u/universals-medieval.md) | [Wyclif, John](../w/wyclif.md)
 
 [^expositio-2001]: *Expositio vetus super librum Porphyrii*, in M. von Perger, “Walter Burley’s *Expositio vetus super librum Porphyrii*. An edition”, *Franciscan Studies*, 59 (2001): 237–269.
 

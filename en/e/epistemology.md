@@ -1,4 +1,5 @@
 # Epistemology
+
 **First published Wed Dec 14, 2005; substantive revision Sat Oct 26, 2024**
 
 *Steup, Matthias, Neta, Ram*
@@ -31,8 +32,8 @@ We’ve used the term “constraint” to denote the bounds of what is epistemic
 
 Compare the following two rules:
 
-- (MP-Narrow) If you believe that *p is true*, and you also believe that *if p is true then q is true*, then you ought to believe that *q is true*.
-- (MP-Wide) You ought not be such that you believe that *p is true*, and believe that *if p is true then q is true*, and not believe that *q is true*.
+* (MP-Narrow) If you believe that *p is true*, and you also believe that *if p is true then q is true*, then you ought to believe that *q is true*.
+* (MP-Wide) You ought not be such that you believe that *p is true*, and believe that *if p is true then q is true*, and not believe that *q is true*.
 
 The first rule, MP-Narrow, is obviously not a rule with which we ought to comply: if *q* is obviously false, then it’s not the case that I ought to believe that *q is true*—not even if I believe that *p is true*, and that *if p is true then q is true*. Nonetheless, if *q* is obviously false, then (perhaps) I ought not both believe that *p is true* and also believe that *if p is true then q is true*. That’s because, even if MP-Narrow is not a rule with which we ought to comply, MP-Wide may still be such a rule. The difference between the two rules is in the scope of the “ought”: in MP-Narrow, its scope includes only one belief (viz., the belief that *q* is true), whereas in MP-Wide, its scope includes a combination of two beliefs (viz., that *p* is true, and that if *p* is true then *q* is true) and one lack of belief (viz., that *q* is true).
 
@@ -136,8 +137,8 @@ Among those who think that justification is internal, there is no unanimity on h
 
 Evidentialism is typically associated with internalism of at least one of these two varieties, and reliabilism with externalism.[^note-33] Let us see why. Evidentialism says, at a minimum, two things:
 
-- E1 What makes one justified in believing *p* is nothing over and above the evidence that one possesses.
-- E2 What evidence one possesses is fixed by one’s mental states.
+* E1 What makes one justified in believing *p* is nothing over and above the evidence that one possesses.
+* E2 What evidence one possesses is fixed by one’s mental states.
 
 E2 seems to make evidentialism a version of mentalist internalism. I should note, however, that the conjunction of E1 and E2 is not always internalist. Williamson (2002)[^williamson-2002] defends a version of evidentialism on which evidence is not shared by you and your corresponding BIV. Whether evidentialism is also an instance of accessibility internalism is a more complicated issue. The conjunction of E1 and E2 by itself implies nothing about the accessibility of justification. But mentalist internalists who endorse the first principle below will also be committed to accessibility internalism, and evidentialists who also endorse the second principle below will be committed to the accessibility of justification:
 
@@ -163,7 +164,7 @@ Before we evaluate this foundationalist account of justification, let us first t
 
 Let’s consider what would, according to DB, qualify as an example of a basic belief. Suppose you notice (for whatever reason) someone’s hat, and you also notice that that hat looks blue to you. So you believe
 
-- (B)It appears to me that that hat is blue.
+* (B)It appears to me that that hat is blue.
 
 Unless something very strange is going on, (B) is an example of a justified belief. DB tells us that (B) is basic if and only if it does not owe its justification to any other beliefs of yours. So if (B) is indeed basic, there might be some item or other to which (B) owes its justification, but that item would not be another belief of yours. We call this kind of basicality “doxastic” because it makes basicality a function of how your doxastic system (your belief system) is structured.
 
@@ -175,7 +176,7 @@ According to a different version of foundationalism, (B) is justified by some fu
 
 Let’s call the two versions of foundationalism we have distinguished *privilege foundationalism* and *experiential foundationalism*. Privilege foundationalism is generally thought to restrict basic beliefs so that beliefs about contingent, mind-independent facts cannot be basic, since beliefs about such facts are generally thought to lack the privilege that attends our introspective beliefs about our own present mental states, or our beliefs about *a priori* necessities. Experiential foundationalism is not restrictive in the same way. Suppose instead of (B), you believe
 
-- (H) That hat is blue.
+* (H) That hat is blue.
 
 Unlike (B), (H) is about the hat itself, and not the way the hat appears to you. Such a belief is not one about which we are infallible or otherwise epistemically privileged. Privilege foundationalism would, therefore, classify (H) as nonbasic. It is, however, quite plausible to think that (E) justifies not only (B) but (H) as well. If (E) is indeed what justifies (H), and (H) does not receive any additional justification from any further beliefs of yours, then (H) qualifies, according to DB, as basic.
 
@@ -209,14 +210,14 @@ Foundationalism says that knowledge and justification are structured like a buil
 
 Let us apply this thought to the hat example we considered in Section 3.1. Suppose again you notice someone’s hat and believe
 
-- (H) That hat is blue.
+* (H) That hat is blue.
 
 Let’s agree that (H) is justified. According to coherentism, (H) receives its justification from other beliefs in the epistemic vicinity of (H). They constitute your evidence or your reasons for taking (H) to be true. Which beliefs might make up this set of justification-conferring neighborhood beliefs?
 
 We will consider two approaches to answering this question. The first is known as *inference to the best explanation*. Such inferences generate what is called *explanatory coherence* (see chapter 7 in Harman 1986)[^harman-1986]. According to this approach, we must suppose you form a belief about the way the hat appears to you in your perceptual experiences, and a second belief to the effect that your perceptual experience, the hat’s looking blue to you, is best explained by the hypothesis that (H) is true. So the relevant set of beliefs is the following:
 
-- (1) I am having a visual experience (E): the hat looks blue to me.
-- (2) My having (E) is best explained by assuming that (H) is true.
+* (1) I am having a visual experience (E): the hat looks blue to me.
+* (2) My having (E) is best explained by assuming that (H) is true.
 
 There are of course alternative explanations of why you have (E). Perhaps you are hallucinating that the hat is blue. Perhaps an evil demon makes the hat look blue to you when in fact it is red. Perhaps you are the sort of person to whom hats always look blue. An explanatory coherentist would say that, compared with these, the hat’s actual blueness is a superior explanation. That’s why you are justified in believing (H). Note that an explanatory coherentist can also explain the *lack* of justification. Suppose you remember that you just took a hallucinatory drug that makes things look blue to you. That would prevent you from being justified in believing (H). The explanatory coherentist can account for this by pointing out that, in the case we are considering now, the truth of (H) would not be the *best* explanation of why you are having experience (E). Rather, your having taken the hallucinatory drug would explain your having (E) at least as well as the hypothesis (H) would explain it. That’s why, according to the explanatory coherentist, in this variation of our original case you are not justified in believing (H).
 
@@ -224,8 +225,8 @@ One challenge for explanatory coherentists is to explain what makes one explanat
 
 Let us move on to the second way in which the coherentist approach might be carried out. Recall what a subject’s justification for believing *p* is all about: possessing a link between the belief that *p* and *p*’s truth. Suppose the subject knows that the origin of her belief that *p* is reliable. So she knows that beliefs coming from this source tend to be true. Such knowledge would give her an excellent link between the belief and its truth. So we might say that the neighborhood beliefs which confer justification on (H) are the following:
 
-- (1) I am having a visual experience (E): the hat looks blue to me.
-- (3)Experiences like (E) are reliable.
+* (1) I am having a visual experience (E): the hat looks blue to me.
+* (3)Experiences like (E) are reliable.
 
 Call coherentism of this kind *reliability coherentism*. If you believe (1) and (3), you are in possession of a good reason for thinking that the hat is indeed blue. So you are in possession of a good reason for thinking that the belief in question, (H), is true. That’s why, according to reliability coherentism, you are justified in believing (H).
 
@@ -327,10 +328,10 @@ Much of modern epistemology aims to address one or another kind of skepticism. S
 
 Selective skepticism, in contrast, is typically motivated by appeal to one or another skeptical hypothesis. A skeptical hypothesis is a hypothesis according to which the facts that you claim to know (whether these facts concern the past, or the mind of others, or the mind-independent world, or what have you) may, for all you can tell, be radically different from how they appear to you to be. Thus, a skeptical hypothesis is a hypothesis that distinguishes between the way things appear to you, on the one hand, and the way they really are, on the other; and this distinction is deployed in such a way as to pose a challenge to your cognitive success concerning the latter. Here are some famous examples of skeptical hypotheses:
 
-- All the other humans around me are automata who simply act exactly as if they have thoughts and feelings.
-- The whole universe was created no more than 5 minutes ago, replete with fake memories and other misleading evidence concerning a distant past.
-- I’m lying in my bed dreaming everything that I’m aware of right now.
-- I’m a mere brain-in-a-vat (a BIV, for short) being electrochemically stimulated to have all these states of mind that I’m now having.
+* All the other humans around me are automata who simply act exactly as if they have thoughts and feelings.
+* The whole universe was created no more than 5 minutes ago, replete with fake memories and other misleading evidence concerning a distant past.
+* I’m lying in my bed dreaming everything that I’m aware of right now.
+* I’m a mere brain-in-a-vat (a BIV, for short) being electrochemically stimulated to have all these states of mind that I’m now having.
 
 Skeptics can make use of such hypotheses in constructing various arguments that challenge our pre-philosophical picture of ourselves as cognitively successful. Consider, for instance, the BIV hypothesis, and some ways in which this hypothesis can be employed in a skeptical argument.
 
@@ -338,12 +339,12 @@ Here is one way of doing so. According to the BIV hypothesis, the experiences yo
 
 **The BIV-Knowledge Closure Argument** (BKCA)
 
-- (C1) I don’t know that I’m not a BIV.
-- (C2) If I don’t know that I’m not a BIV, then I don’t know that I have hands.
+* (C1) I don’t know that I’m not a BIV.
+* (C2) If I don’t know that I’m not a BIV, then I don’t know that I have hands.
 
 Therefore:
 
-- (C3) I don’t know that I have hands.
+* (C3) I don’t know that I have hands.
 
 As we have just seen, (C1) and (C2) are very plausible premises. It would seem, therefore, that BKCA is sound. If it is, we must conclude we don’t know we have hands. But surely that conclusion can’t be right: if it turns out that I don’t know that I have hands, that must be because of something very peculiar about my cognitive relation to the issue of whether I have hands—*not* because of the completely anodyne considerations mentioned in BKCA. So we are confronted with a difficult challenge: The conclusion of the BKCA seems plainly false, but on what grounds can we reject it?[^note-61]
 
@@ -351,36 +352,36 @@ Here are some other ways of using the BIV hypothesis to generate a skeptical arg
 
 **The BIV-Justification Underdetermination Argument** (BJUA)
 
-- (U1) The way things appear to me could be equally well explained by the BIV hypothesis as by my ordinary beliefs that things appear to me the way they do because I perceive mind-independent objects.
-- (U2) If the way things appear to me could be equally well explained by either of two hypotheses, then I am not justified in believing one of those hypotheses rather than the other.
+* (U1) The way things appear to me could be equally well explained by the BIV hypothesis as by my ordinary beliefs that things appear to me the way they do because I perceive mind-independent objects.
+* (U2) If the way things appear to me could be equally well explained by either of two hypotheses, then I am not justified in believing one of those hypotheses rather than the other.
 
 Therefore:
 
-- (U3) I am not justified in believing that I perceive mind-independent objects.
+* (U3) I am not justified in believing that I perceive mind-independent objects.
 
 **The BIV-Knowledge Defeasibility Argument** (BKDA)
 
-- (D1) If I know that I have hands, then I know that any evidence indicating that I don’t have hands is misleading evidence.
-- (D2) If I know that some evidence is misleading, then I know that I should disregard that evidence.
+* (D1) If I know that I have hands, then I know that any evidence indicating that I don’t have hands is misleading evidence.
+* (D2) If I know that some evidence is misleading, then I know that I should disregard that evidence.
 
 Therefore:
 
-- (D3) If I know that I have hands, then I know that I should disregard any evidence to the contrary.
-- (D4) I do not know that I should disregard any evidence to the contrary.
+* (D3) If I know that I have hands, then I know that I should disregard any evidence to the contrary.
+* (D4) I do not know that I should disregard any evidence to the contrary.
 
 Therefore:
 
-- (D5) I do not know that I have hands.
+* (D5) I do not know that I have hands.
 
 **The BIV-Epistemic Possibility Argument** (BEPA)
 
-- (P1) It’s at least *possible* that I’m a BIV.
-- (P2) If it’s possible that I’m a BIV, then it’s possible that I don’t have hands.
-- (P3) If it’s possible that I don’t have hands, then I don’t know that I have hands.
+* (P1) It’s at least *possible* that I’m a BIV.
+* (P2) If it’s possible that I’m a BIV, then it’s possible that I don’t have hands.
+* (P3) If it’s possible that I don’t have hands, then I don’t know that I have hands.
 
 Therefore:
 
-- (P4) I don’t know that I have hands.
+* (P4) I don’t know that I have hands.
 
 Obviously, this list of skeptical arguments could be extended by varying either (a) the skeptical hypothesis employed, or (b) the kind of cognitive success being challenged, or (c) the epistemological principles that link the hypothesis in (a) and the challenge in (b). Some of the resulting skeptical arguments are more plausible than others, and some are historically more prominent than others, but there isn’t space for a comprehensive survey. Here, we will review some of the more influential replies to BKCA, BJUA, BKDA, and BEPA.
 
@@ -398,12 +399,12 @@ Next, let us consider a response to BKCA according to which it’s not the secon
 
 **Counter BIV**
 
-- (~C3) I know that I have hands.
-- (C2) If I don’t know that I’m not a BIV, then I don’t know that I have hands.
+* (~C3) I know that I have hands.
+* (C2) If I don’t know that I’m not a BIV, then I don’t know that I have hands.
 
 Therefore:
 
-- (~C1) I know that I am not a BIV.
+* (~C1) I know that I am not a BIV.
 
 Unless we are skeptics or opponents of closure, we would have to concede that this argument is sound. It is valid, and its premises are true. Yet few philosophers would agree that Counter BIV amounts to a satisfying response to the BIV argument. It fails to explain *how* one can know that one is not a BIV. The observation that the premises of the BIV argument are less plausible than the denial of its conclusion doesn’t help us understand how such knowledge is possible. That’s why the Moorean response, unsupplemented with an account of how one can know that one is not a BIV, is widely thought to be an unsuccessful rebuttal of BKCA.[^note-63]
 
@@ -441,20 +442,16 @@ But a couple of influential writers—most notably Rogers Albritton and Thompson
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Epistemology Page](https://campuspress.yale.edu/keithderose/the-epistemology-page/), maintained by Keith DeRose (Yale University).
-- [The Epistemology Research Guide](https://userweb.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), maintained by Keith Korcz (University of Lousiana/Lafayette).
+* [Epistemology Page](https://campuspress.yale.edu/keithderose/the-epistemology-page/), maintained by Keith DeRose (Yale University).
+* [The Epistemology Research Guide](https://userweb.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), maintained by Keith Korcz (University of Lousiana/Lafayette).
 
 ## Related Entries
 
-contextualism, epistemic | epistemic closure | epistemology: naturalism in | epistemology: social | epistemology: virtue | feminist philosophy, interventions: epistemology and philosophy of science | justification, epistemic: coherentist theories of | justification, epistemic: foundationalist theories of | justification, epistemic: internalist vs. externalist conceptions of | knowledge: analysis of | knowledge: by acquaintance vs. description | memory: epistemological problems of | perception: epistemological problems of | perception: the problem of | religion: epistemology of | self-knowledge
+[contextualism, epistemic](../c/contextualism-epistemology.md) | [epistemic closure](../c/closure-epistemic.md) | [epistemology: naturalism in](../e/epistemology-naturalized.md) | [epistemology: social](../e/epistemology-social.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [justification, epistemic: coherentist theories of](../j/justep-coherence.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [knowledge: by acquaintance vs. description](../k/knowledge-acquaindescrip.md) | [memory: epistemological problems of](../m/memory-episprob.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [perception: the problem of](../p/perception-problem.md) | [religion: epistemology of](../r/religion-epistemology.md) | [self-knowledge](../s/self-knowledge.md)
 
 ## Notes（原文脚注）
 
@@ -488,7 +485,7 @@ contextualism, epistemic | epistemic closure | epistemology: naturalism in | epi
 
 [^note-15]: For a book-length discussion of epistemic luck and the conceptual tools employed to capture the way knowledge and epistemic luck are incompatible, see Pritchard 2005. For an ingenious argument that what counts as epistemic luck cannot be fixed independently of how the epistemic agent conceives of her reasons for belief, see Lando 2016. For an argument that true belief alone suffices for knowledge, see Sartwell 1992 and Hetherington 2001.
 
-[^note-16]: For further reading, see the entry the analysis of knowledge in this Encyclopedia. See also Shope 1983 and Steup 1996: chapters 1 and 2. For an altogether different approach to the analysis of knowledge, see Williamson 2002.
+[^note-16]: For further reading, see the entry [the analysis of knowledge](../k/knowledge-analysis.md) in this Encyclopedia. See also Shope 1983 and Steup 1996: chapters 1 and 2. For an altogether different approach to the analysis of knowledge, see Williamson 2002.
 
 [^note-17]: They are referred to as Gettier cases because, in his 1963 paper “Is Justified True belief Knowledge”, Edmund Gettier described two cases that are widely taken to decisively refute the analyses of knowledge as justified true belief. For an excellent discussion of the Gettier problem, see the appendix in Pollock 1986.
 
@@ -545,7 +542,7 @@ is not (2) by itself but the conjunction of (1) and (2). When some internalists 
 
 [^note-38]: Externalists typically also reject Luminosity and Necessity.
 
-[^note-39]: For literature on the internalism-externalism issue, see Goldberg 2015, Kornblith 2001, and the encyclopedia entry on internalist vs. externalist conceptions of epistemic justification.
+[^note-39]: For literature on the internalism-externalism issue, see Goldberg 2015, Kornblith 2001, and the encyclopedia entry on [internalist vs. externalist conceptions of epistemic justification](../j/justep-intext.md).
 
 [^note-40]: For literature on the foundationalism-coherentism issue, see Audi and Wolterstorff 1997; BonJour 1999, 2001, 2002: chapter 2; BonJour and Sosa 2003; Chisholm 1982, [1966, third edition] 1989; chapters 4, 8, and 9 in Dancy 1985; DePaul 2001; chapter 4 in R. Feldman 2003; Fumerton 2001; Haack 1993; Pryor 2005 [2013]; Sosa 1980a [1991], 1980b [1991], 1999; chapters 5–7 in Steup 1996; the exchanges between Klein and Ginet (2005 [2013]), and between Elgin and Van Cleve (2005 [2013]); Williams 1977 [1999], 2005; and Van Cleve 1985.
 
@@ -581,7 +578,7 @@ See also Alston 1993 for an excellent discussion of the problems involved in arg
 
 [^note-54]: Schellenberg 2013 argues that some perceptual experiences—the factive ones—provide knowledge of external objects, whereas others—mere appearances—provide weaker justification for those same beliefs. Siegel 2017 agrees that different perceptual experiences can provide different levels of warrant, or justification, but for Siegel, these difference perceptual experiences can themselves be more or less justified.
 
-[^note-55]: For literature on the epistemological problems of perception, see Alston 1999 and chapters 10 and 11 in Dancy 1985. More bibliographical references can be found on p. 442 in Greco and Sosa 1999. See also the entries on epistemological problems of perception and the problem of perception in this encyclopedia.
+[^note-55]: For literature on the epistemological problems of perception, see Alston 1999 and chapters 10 and 11 in Dancy 1985. More bibliographical references can be found on p. 442 in Greco and Sosa 1999. See also the entries on [epistemological problems of perception](../p/perception-episprob.md) and [the problem of perception](../p/perception-problem.md) in this encyclopedia.
 
 [^note-56]: For an introductory article and bibliographical references, see Brie Gertler’s article “Self-Knowledge” in this encyclopedia, linked at the end of this article.
 

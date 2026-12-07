@@ -1,4 +1,5 @@
 # Climate Science
+
 **First published Fri May 11, 2018; substantive revision Thu Mar 20, 2025**
 
 *Parker, Wendy*
@@ -189,28 +190,24 @@ Beyond the IPCC context, there is growing demand for climate-related information
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=climate-science). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/climate-science/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=climate-science&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/climate-science/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=climate-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/climate-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=climate-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/climate-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Dee, Dick, John Fasullo, Dennis Shea, et al. (eds.), 2016, “[The Climate Data Guide: Atmospheric Reanalysis: Overview & Comparison Tables](https://climatedataguide.ucar.edu/climate-data/atmospheric-reanalysis-overview-comparison-tables)”, University Corportation for Atmospheric Research.
-- [Annotated Bibliography: Epistemology of Climate Science](https://philoclimate.ch/bib/)
-- [RealClimate Blog](http://www.realclimate.org/)
-- [Intergovernmental Panel on Climate Change (IPCC)](http://ipcc.ch/)
-- [Spencer Weart: The Discovery of Global Warming](https://history.aip.org/climate/index.htm)
-- [Classic Papers on Global Warming Online, with Interpretive Essays by J.R. Fleming](http://nsdl.library.cornell.edu/websites/wiki/index.php/PALE_ClassicArticles/GlobalWarming.html)
-- Goosse, Hugues, Pierre-Yves Barriat, Marie-France Loutre, and Violette Zunz, 2010, [*Introduction to climate dynamics and climate modeling*](http://hdl.handle.net/20.500.12279/286), online text, at Open Eductational Resources, UC Louvain.
-- [Online Course: From Meteorology to Mitigation: Understanding Global Warming](https://www.e-education.psu.edu/meteo469/)
-- [NCAR Climate Data Guide](https://climatedataguide.ucar.edu/)
-- [Old Weather](https://www.oldweather.org/)
+* Dee, Dick, John Fasullo, Dennis Shea, et al. (eds.), 2016, “[The Climate Data Guide: Atmospheric Reanalysis: Overview & Comparison Tables](https://climatedataguide.ucar.edu/climate-data/atmospheric-reanalysis-overview-comparison-tables)”, University Corportation for Atmospheric Research.
+* [Annotated Bibliography: Epistemology of Climate Science](https://philoclimate.ch/bib/)
+* [RealClimate Blog](http://www.realclimate.org/)
+* [Intergovernmental Panel on Climate Change (IPCC)](http://ipcc.ch/)
+* [Spencer Weart: The Discovery of Global Warming](https://history.aip.org/climate/index.htm)
+* [Classic Papers on Global Warming Online, with Interpretive Essays by J.R. Fleming](http://nsdl.library.cornell.edu/websites/wiki/index.php/PALE_ClassicArticles/GlobalWarming.html)
+* Goosse, Hugues, Pierre-Yves Barriat, Marie-France Loutre, and Violette Zunz, 2010, [*Introduction to climate dynamics and climate modeling*](http://hdl.handle.net/20.500.12279/286), online text, at Open Eductational Resources, UC Louvain.
+* [Online Course: From Meteorology to Mitigation: Understanding Global Warming](https://www.e-education.psu.edu/meteo469/)
+* [NCAR Climate Data Guide](https://climatedataguide.ucar.edu/)
+* [Old Weather](https://www.oldweather.org/)
 
 ## Related Entries
 
-justice: climate | models in science | simulations in science
+[justice: climate](../j/justice-climate.md) | [models in science](../m/models-science.md) | [simulations in science](../s/simulations-science.md)
 
 [^adams-2015]: Adams, Peter, Erika Eitland, Bruce Hewitson, Catherine Vaughan, Robert Wilby, and Stephen Zebiak, 2015, “Toward an Ethical Framework for Climate Services: A White Paper of the Climate Services Partnership Working Group on Climate Services Ethics”, Climate Services Partnership Paper, 12 pp. [[Adams et al. 2015 available online](https://www.climate-services.org/imperia/md/assets/microsites/csp/pdf/cs-ethics-white-paper-oct-2015.pdf)]
 

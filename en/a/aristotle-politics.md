@@ -1,4 +1,5 @@
 # Aristotle’s Political Theory
+
 **First published Wed Jul 1, 1998; substantive revision Fri Jul 1, 2022**
 
 *Miller, Fred*
@@ -9,7 +10,7 @@ Aristotle (b. 384–d. 322 BCE), was a Greek philosopher, logician, and scientis
 
 The modern word ‘political’ derives from the Greek *politikos*, ‘of, or pertaining to, the polis’. (The Greek term *polis* will be translated here as ‘city-state’. It is also commonly translated as ‘city’ or simply anglicized as ‘polis’. City-states like Athens and Sparta were relatively small and cohesive units, in which political, religious, and cultural concerns were intertwined. The extent of their similarity to modern nation-states is controversial.) Aristotle’s word for ‘politics’ is *politikê*, which is short for *politikê epistêmê* or ‘political science’. It belongs to one of the three main branches of science, which Aristotle distinguishes by their ends or objects. Contemplative science (including physics and metaphysics) is concerned with truth or knowledge for its own sake; practical science with good action; and productive science with making useful or beautiful objects (*Top*. VI.6.145a14–16, *Met*. VI.1.1025b24, XI.7.1064a16–19, *EN* VI.2.1139a26–8). Politics is a practical science, since it is concerned with the noble action or happiness of the citizens (although it resembles a productive science in that it seeks to create, preserve, and reform political systems). Aristotle thus understands politics as a normative or prescriptive discipline rather than as a purely empirical or descriptive inquiry.
 
-In the *Nicomachean Ethics* Aristotle describes his subject matter as ‘political science’, which he characterizes as the most authoritative science. It prescribes which sciences are to be studied in the city-state, and the others — such as military science, household management, and rhetoric — fall under its authority. Since it governs the other practical sciences, their ends serve as means to its end, which is nothing less than the human good. “Even if the end is the same for an individual and for a city-state, that of the city-state seems at any rate greater and more complete to attain and preserve. For although it is worthy to attain it for only an individual, it is nobler and more divine to do so for a nation or city-state” (*EN* I.2.1094b7–10). The two ethical works (the *Nicomachean* Ethics and the *Eudemian Ethics*) explain the principles that form the foundations for the *Politics*: that happiness is the highest human good, that happiness is the activity of moral virtue defined in terms of the mean, and that justice or the common advantage is the political good. Aristotle’s political science thus encompasses the two fields which modern philosophers distinguish as ethics and political philosophy. (See the entry on Aristotle’s ethics.) Political philosophy in the narrow sense is roughly speaking the subject of his treatise called the *Politics*. For a further discussion of this topic, see the following supplementary document:
+In the *Nicomachean Ethics* Aristotle describes his subject matter as ‘political science’, which he characterizes as the most authoritative science. It prescribes which sciences are to be studied in the city-state, and the others — such as military science, household management, and rhetoric — fall under its authority. Since it governs the other practical sciences, their ends serve as means to its end, which is nothing less than the human good. “Even if the end is the same for an individual and for a city-state, that of the city-state seems at any rate greater and more complete to attain and preserve. For although it is worthy to attain it for only an individual, it is nobler and more divine to do so for a nation or city-state” (*EN* I.2.1094b7–10). The two ethical works (the *Nicomachean* Ethics and the *Eudemian Ethics*) explain the principles that form the foundations for the *Politics*: that happiness is the highest human good, that happiness is the activity of moral virtue defined in terms of the mean, and that justice or the common advantage is the political good. Aristotle’s political science thus encompasses the two fields which modern philosophers distinguish as ethics and political philosophy. (See the entry on [Aristotle’s ethics](../a/aristotle-ethics.md).) Political philosophy in the narrow sense is roughly speaking the subject of his treatise called the *Politics*. For a further discussion of this topic, see the following supplementary document:
 
 [Supplement: Characteristics and Problems of Aristotle’s Politics](aristotle-politics.supplement1.md)
 
@@ -17,7 +18,7 @@ In the *Nicomachean Ethics* Aristotle describes his subject matter as ‘politic
 
 Political science studies the tasks of the politician or statesman (*politikos*), in much the way that medical science concerns the work of the physician (see *Politics* IV.1). It is, in fact, the body of knowledge that such practitioners, if truly expert, will also wield in pursuing their tasks. The most important task for the politician is, in the role of lawgiver (*nomothetês*), to frame the appropriate constitution for the city-state. This involves enduring laws, customs, and institutions (including a system of moral education) for the citizens. Once the constitution is in place, the politician needs to take the appropriate measures to maintain it, to introduce reforms when he finds them necessary, and to prevent developments which might subvert the political system. This is the province of legislative science, which Aristotle regards as more important than politics as exercised in everyday political activity such as the passing of decrees (see *EN* VI.8).
 
-Aristotle frequently compares the politician to a craftsman. The analogy is imprecise because politics, in the strict sense of legislative science, is a form of practical knowledge, while a craft like architecture or medicine is a form of productive knowledge. However, the comparison is valid to the extent that the politician produces, operates, maintains a legal system according to universal principles (*EN* VI.8 and X.9). In order to appreciate this analogy it is helpful to observe that Aristotle explains the production of an artifact such as a drinking cup in terms of four causes: the material, formal, efficient, and final causes (*Phys*. II.3 and *Met*. A.2). For example, clay (material cause) is molded into a roughly cylindrical shape closed at one end (formal cause) by a potter (efficient or moving cause) so that it can contain a beverage (final cause). (For discussion of the four causes see the entry on Aristotle’s physics.)
+Aristotle frequently compares the politician to a craftsman. The analogy is imprecise because politics, in the strict sense of legislative science, is a form of practical knowledge, while a craft like architecture or medicine is a form of productive knowledge. However, the comparison is valid to the extent that the politician produces, operates, maintains a legal system according to universal principles (*EN* VI.8 and X.9). In order to appreciate this analogy it is helpful to observe that Aristotle explains the production of an artifact such as a drinking cup in terms of four causes: the material, formal, efficient, and final causes (*Phys*. II.3 and *Met*. A.2). For example, clay (material cause) is molded into a roughly cylindrical shape closed at one end (formal cause) by a potter (efficient or moving cause) so that it can contain a beverage (final cause). (For discussion of the four causes see the entry on [Aristotle’s physics](../a/aristotle-natphil.md).)
 
 One can also explain the existence of the city-state in terms of the four causes. It is a kind of community (*koinônia*), that is, a collection of parts having some functions and interests in common (*Pol*. II.1.1261a18, III.1.1275b20). Hence, it is made up of parts, which Aristotle describes in various ways in different contexts: as households, or economic classes (e.g., the rich and the poor), or demes (i.e., local political units). But, ultimately, the city-state is composed of individual citizens (see III.1.1274a38–41), who, along with natural resources, are the “material” or “equipment” out of which the city-state is fashioned (see VII.14.1325b38–41).
 
@@ -51,11 +52,7 @@ Aristotle is persuasive when he argues that children need adult supervision beca
 
 The distinction between correct and deviant constitutions is combined with the observation that the government may consist of one person, a few, or a multitude. Hence, there are six possible constitutional forms (*Politics* III.7):
 
-|   | **Correct** | **Deviant** |
-| --- | --- | --- |
-| **One Ruler** | Kingship | Tyranny |
-| **Few Rulers** | Aristocracy | Oligarchy |
-| **Many Rulers** | Polity | Democracy |
+<table> <tbody> <tr> <td> </td> <td><strong>Correct</strong></td> <td><strong>Deviant</strong></td> </tr> <tr> <td><strong>One Ruler</strong></td> <td>Kingship</td> <td>Tyranny</td> </tr> <tr> <td><strong>Few Rulers</strong></td> <td>Aristocracy</td> <td>Oligarchy</td> </tr> <tr> <td><strong>Many Rulers</strong></td> <td>Polity</td> <td>Democracy</td> </tr> </tbody> </table>
 
 This six-fold classification (which is doubtless adapted from Plato’s *Statesman* 302c–d) sets the stage for Aristotle’s inquiry into the best constitution, although it is modified in various ways throughout the *Politics*. For example, he observes that the dominant class in oligarchy (literally rule of the *oligoi*, i.e., few) is typically the wealthy, whereas in democracy (literally rule of the *dêmos*, i.e., people) it is the poor, so that these economic classes should be included in the definition of these forms (see *Politics* III.8, IV.4, and VI.2 for alternative accounts). Also, polity is later characterized as a kind of “mixed” constitution typified by rule of the “middle” group of citizens, a moderately wealthy class between the rich and poor (*Politics* IV.11).
 
@@ -93,37 +90,37 @@ Most scholars of Aristotle advisedly make no attempt to show that he is aligned 
 
 ## Glossary of Aristotelian Terms
 
-- action: *praxis*
-- citizen: *politês*
-- city-state: *polis* (also ‘city’ or ‘state’)
-- community: *koinônia*
-- constitution: *politeia* (also ‘regime’)
-- faction: *stasis* (also ‘civil war’)
-- free: *eleutheros*
-- friendship: *philia*
-- good: *agathos*
-- happiness: *eudaimonia*
-- happy: *eudaimôn*
-- justice: *dikaiosunê*
-- law: *nomos*
-- lawgiver: *nomothetês*
-- master: *despotês*
-- nature: *phusis*
-- noble: *kalon* (also ‘beautiful’ or ‘fine’)
-- people (*dêmos*)
-- political: *politikos* (of, or pertaining to, the *polis*)
-- political science: *politikê epistêmê*
-- politician: *politikos* (also ‘statesman’)
-- practical: *praktikos*
-- practical wisdom: *phronêsis*
-- revolution: *metabolê* (also ‘change’)
-- right: *exousia* (also ‘liberty’)
-- ruler: *archôn*
-- self-sufficient: *autarkês*
-- sovereign: *kurios*
-- virtue: *aretê* (also ‘excellence’)
-- without qualification: *haplôs* (also ‘absolute’)
-- without authority: *akuron*
+* action: *praxis*
+* citizen: *politês*
+* city-state: *polis* (also ‘city’ or ‘state’)
+* community: *koinônia*
+* constitution: *politeia* (also ‘regime’)
+* faction: *stasis* (also ‘civil war’)
+* free: *eleutheros*
+* friendship: *philia*
+* good: *agathos*
+* happiness: *eudaimonia*
+* happy: *eudaimôn*
+* justice: *dikaiosunê*
+* law: *nomos*
+* lawgiver: *nomothetês*
+* master: *despotês*
+* nature: *phusis*
+* noble: *kalon* (also ‘beautiful’ or ‘fine’)
+* people (*dêmos*)
+* political: *politikos* (of, or pertaining to, the *polis*)
+* political science: *politikê epistêmê*
+* politician: *politikos* (also ‘statesman’)
+* practical: *praktikos*
+* practical wisdom: *phronêsis*
+* revolution: *metabolê* (also ‘change’)
+* right: *exousia* (also ‘liberty’)
+* ruler: *archôn*
+* self-sufficient: *autarkês*
+* sovereign: *kurios*
+* virtue: *aretê* (also ‘excellence’)
+* without qualification: *haplôs* (also ‘absolute’)
+* without authority: *akuron*
 
 ## References（引用注释）
 
@@ -171,11 +168,7 @@ The Clarendon Aristotle Series (Oxford University Press) includes translation an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-politics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-politics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-politics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-politics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-politics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-politics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-politics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-politics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -183,7 +176,7 @@ The Clarendon Aristotle Series (Oxford University Press) includes translation an
 
 ## Related Entries
 
-Aristotle, General Topics: biology | Aristotle, General Topics: ethics | Aristotle, Special Topics: natural philosophy
+[Aristotle, General Topics: biology](../a/aristotle-biology.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Aristotle, Special Topics: natural philosophy](../a/aristotle-natphil.md)
 
 [^note-1831]: **Note on Citations**. Passages in Aristotle are cited as follows: title of treatise (italics), book (Roman numeral), chapter (Arabic numeral), line reference. Line references are keyed to the 1831 edition of Immanuel Bekker which had two columns (“a” and “b”) on each page. *Politics* is abbreviated as *Pol.* and *Nicomachean Ethics* as *NE*. In this article, “*Pol*. I.2.1252b27”, for example, refers to *Politics* book I, chapter 2, page 1252, column b, line 27. Most translations include the Bekker page number with column letter in the margin followed by every fifth line number.
 

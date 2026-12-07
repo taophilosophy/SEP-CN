@@ -1,4 +1,5 @@
 # Autonomy in Moral and Political Philosophy
+
 **First published Mon Jul 28, 2003; substantive revision Fri Aug 22, 2025**
 
 *Christman, John*
@@ -193,19 +194,15 @@ These charges are stated here much too generally to give an adequate response in
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=autonomy-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/autonomy-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=autonomy-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/autonomy-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=autonomy-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/autonomy-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=autonomy-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/autonomy-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Autonomy](http://journals.cambridge.org/action/displayIssue?decade=2000&jid=SOY&volumeId=20&issueId=02&iid=191518), list of articles in the special issue (Vol. 20, No. 2, 2003) of *Social Philosophy & Policy*
+* [Autonomy](http://journals.cambridge.org/action/displayIssue?decade=2000&jid=SOY&volumeId=20&issueId=02&iid=191518), list of articles in the special issue (Vol. 20, No. 2, 2003) of *Social Philosophy & Policy*
 
 ## Related Entries
 
-autonomy: personal | communitarianism | feminist philosophy, topics: perspectives on the self | free will | identity politics | liberalism | paternalism | privacy | well-being
+[autonomy: personal](../p/personal-autonomy.md) | [communitarianism](../c/communitarianism.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [free will](../f/freewill.md) | [identity politics](../i/identity-politics.md) | [liberalism](../l/liberalism.md) | [paternalism](../p/paternalism.md) | [privacy](../p/privacy.md) | [well-being](../w/well-being.md)
 
 ## Notes（原文脚注）
 

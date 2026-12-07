@@ -1,4 +1,5 @@
 # The Ethics of Manipulation
+
 **First published Fri Mar 30, 2018; substantive revision Tue Mar 31, 2026**
 
 *Noggle, Robert*
@@ -26,7 +27,7 @@ The term “manipulation” is commonly used to indicate moral disapproval: To s
 
 ### 1.1 Ordinary versus Global Manipulation
 
-Manipulative tactics like those listed above are commonplace in ordinary life. This distinguishes them from forms of influence described as “manipulation” in the free will literature. There, the term “manipulation” typically refers to radical programming or reprogramming of all or most of an agent’s mental states. Such global manipulation (as we might call it) is also typically imagined as happening via extra-ordinary methods, such as supernatural intervention, direct neurological engineering, or radical programs of indoctrination or brainwashing. Global manipulation is typically thought to deprive its victim of free will. This common intuition drives the “manipulation argument”, which seeks to defend incompatibilism by claiming that living in a deterministic universe is analogous to being the victim of global manipulation. (For a detailed discussion of this argument, see the discussion of manipulation arguments in the entry on [arguments for incompatibilism](https://plato.stanford.edu/entries/incompatibilism-arguments/#ManiArgu).)
+Manipulative tactics like those listed above are commonplace in ordinary life. This distinguishes them from forms of influence described as “manipulation” in the free will literature. There, the term “manipulation” typically refers to radical programming or reprogramming of all or most of an agent’s mental states. Such global manipulation (as we might call it) is also typically imagined as happening via extra-ordinary methods, such as supernatural intervention, direct neurological engineering, or radical programs of indoctrination or brainwashing. Global manipulation is typically thought to deprive its victim of free will. This common intuition drives the “manipulation argument”, which seeks to defend incompatibilism by claiming that living in a deterministic universe is analogous to being the victim of global manipulation. (For a detailed discussion of this argument, see the discussion of manipulation arguments in the entry on [arguments for incompatibilism](../i/incompatibilism-arguments.md).)
 
 Despite the differences between what we might call “ordinary manipulation” and the forms of manipulation in the free will literature, we might still wonder about the relationship between them. If global manipulation completely deprives its victim of free will, might ordinary forms of manipulation do something similar, on a limited scale? If Tonya succumbs to one of Irving’s tactics, should we regard her as being less free—and perhaps less responsible—for doing *X*? So far, few people have explored the connections between ordinary manipulation and the forms of global manipulation discussed in the free will literature. (Two exceptions are Long 2014 and Todd 2013)[^long-2014][^todd-2013].
 
@@ -270,11 +271,11 @@ Several accounts of manipulation tie its moral status to the fact that it influe
 
 The point here is that a manipulator treats his target not as a fellow rational agent, for that would require giving good reasons for doing as the manipulator proposes. Instead, the manipulator treats his target as a being whose behavior is to be elicited by pressing the most effective “causal levers.”
 
-Of course, the idea that treating a person as a mere object is immoral is a prominent feature of Kant’s account of respect for persons (see the entry on [respect](https://plato.stanford.edu/entries/respect/#KanAccResForPer)). Thus, it would be natural to appeal to Kantian ideas to help elaborate the idea that manipulation is wrong because of the way that it treats its target. As Thomas E. Hill writes,
+Of course, the idea that treating a person as a mere object is immoral is a prominent feature of Kant’s account of respect for persons (see the entry on [respect](../r/respect.md)). Thus, it would be natural to appeal to Kantian ideas to help elaborate the idea that manipulation is wrong because of the way that it treats its target. As Thomas E. Hill writes,
 
 > The idea that one should try to reason with others rather than to manipulate them by nonrational techniques is manifest in Kant’s discussion of the duty to respect others. (Hill 1980: 96)[^hill-1980]
 
-Although Kant’s moral philosophy is a natural place to look for the idea that the wrongfulness of manipulation derives from a failure to treat the target as a person, there are potential drawbacks to tying the account too tightly to Kant. For Kant’s notion of rational agency appears to be of the hyper-cognitive, hyper-intellectual variety. Hence, if it is unethical to fail to treat someone as *that* kind of rational agent, we might be pushed toward the conclusion that the only acceptable basis for human interaction is the kind of coldly intellectual rational persuasion that excludes any appeal to emotions. But as we saw earlier, there are good reasons for regarding such a conclusion as implausible.
+Although [Kant’s moral philosophy](../k/kant-moral.md) is a natural place to look for the idea that the wrongfulness of manipulation derives from a failure to treat the target as a person, there are potential drawbacks to tying the account too tightly to Kant. For Kant’s notion of rational agency appears to be of the hyper-cognitive, hyper-intellectual variety. Hence, if it is unethical to fail to treat someone as *that* kind of rational agent, we might be pushed toward the conclusion that the only acceptable basis for human interaction is the kind of coldly intellectual rational persuasion that excludes any appeal to emotions. But as we saw earlier, there are good reasons for regarding such a conclusion as implausible.
 
 In a recent paper, Massimo Renzo offers a more subtle account of how manipulation violates the Kantian prohibition against treating a person as a mere means. Renzo writes that
 
@@ -358,19 +359,15 @@ It is also worth noting that the idea that manipulation undermines autonomous ch
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-manipulation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ethics-manipulation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ethics-manipulation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ethics-manipulation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-manipulation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-manipulation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-manipulation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-manipulation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Skwire, Sarah, 2015, “[Cinnabon, Caskets, Catfood, and the Tyranny of Experts](http://bleedingheartlibertarians.com/2015/11/cinnabon/)”, Bleeding Heart Libertarians (blog), November 3, 2015, accessed November 15, 2017.
+* Skwire, Sarah, 2015, “[Cinnabon, Caskets, Catfood, and the Tyranny of Experts](http://bleedingheartlibertarians.com/2015/11/cinnabon/)”, Bleeding Heart Libertarians (blog), November 3, 2015, accessed November 15, 2017.
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | autonomy: personal | coercion | ethics: business | exploitation | free will | informed consent | Kant, Immanuel: moral philosophy | lying and deception: definition of | Machiavelli, Niccolò | paternalism | Plato: Callicles and Thrasymachus | public health: ethics
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [coercion](../c/coercion.md) | [ethics: business](../e/ethics-business.md) | [exploitation](../e/exploitation.md) | [free will](../f/freewill.md) | [informed consent](../i/informed-consent.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [lying and deception: definition of](../l/lying-definition.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [paternalism](../p/paternalism.md) | [Plato: Callicles and Thrasymachus](../c/callicles-thrasymachus.md) | [public health: ethics](../p/publichealth-ethics.md)
 
 [^abramson-2024]: Abramson, Kate, 2024, *On Gaslighting*, Princeton: Princeton University Press.
 

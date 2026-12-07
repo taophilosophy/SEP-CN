@@ -1,4 +1,5 @@
 # William Crathorn
+
 **First published Fri Aug 12, 2005; substantive revision Thu Feb 24, 2022**
 
 *Robert, Aurélien*
@@ -69,11 +70,7 @@ Although Crathorn does not describe himself this way, he seems to be one of the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=crathorn). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/crathorn/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=crathorn&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/crathorn/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=crathorn" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/crathorn/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=crathorn&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/crathorn/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -81,7 +78,7 @@ Although Crathorn does not describe himself this way, he seems to be one of the 
 
 ## Related Entries
 
-Aristotle | atomism: ancient | Bacon, Roger | Buridan, John [Jean] | Chatton, Walter | Holkot [Holcot], Robert | Ockham [Occam], William
+[Aristotle](../a/aristotle.md) | [atomism: ancient](../a/atomism-ancient.md) | [Bacon, Roger](../r/roger-bacon.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Chatton, Walter](../w/walter-chatton.md) | [Holkot \[Holcot\], Robert](../h/holkot.md) | [Ockham \[Occam\], William](../o/ockham.md)
 
 [^quaestiones-1988]: *Quaestiones super librum sententiarum*, ed. F. Hoffmann in *Quästionen Zum ersten Sentenzenbuch*, Beiträge zur Geschichte der Philosophie und Theologie des Mittelalters, Band 29, Aschendorff: Münster, 1988.
 

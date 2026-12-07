@@ -1,4 +1,5 @@
 # Robin George Collingwood
+
 **First published Wed Jan 11, 2006; substantive revision Tue Jan 20, 2026**
 
 *D’Oro, Giuseppina, Connelly, James*
@@ -11,7 +12,7 @@ He is often described as one of the British Idealists, although the label fails 
 
 From the mid-thirties onwards Collingwood’s work increasingly engaged in a dialogue with the newly emerging school of analytic philosophy. In *An Essay on Metaphysics* (1940) he attacked the neo-empiricist assumptions prevalent in early analytic philosophy and advocated a logical transformation of metaphysics from a study of being or ontology to a study of the absolute presuppositions or heuristic principles which govern different forms of enquiry. Collingwood thus occupies a distinctive position in the history of British philosophy in the first half of the twentieth century. He rejects equally the neo-empiricist assumptions that prevailed in early analytic philosophy and the kind of metaphysics that the analytical school sought to overthrow. His logical reform of metaphysics also ensures a distinctive role and subject matter for philosophical enquiry and is thus far from advocating a merely therapeutic conception of philosophy or the dissolution of philosophical into linguistic analysis in the manner of ordinary language philosophy.
 
-See the separate entry for a discussion of Collingwood’s aesthetics.
+See the separate entry for a discussion of [Collingwood’s aesthetics](../c/collingwood-aesthetics.md).
 
 ## 1. Biographical Sketch
 
@@ -267,20 +268,16 @@ If Collingwood’s philosophy of history is an attempt to identify the distincti
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collingwood). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/collingwood/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=collingwood&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/collingwood/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collingwood" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/collingwood/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=collingwood&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/collingwood/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [British Idealism and Collingwood Centre](https://sites.cardiff.ac.uk/collingwood/)
-- [The Collingwood Discussion List 1999–2007 (archive)](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=collingwood)
+* [British Idealism and Collingwood Centre](https://sites.cardiff.ac.uk/collingwood/)
+* [The Collingwood Discussion List 1999–2007 (archive)](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=collingwood)
 
 ## Related Entries
 
-action | Collingwood, Robin George: aesthetics | Davidson, Donald | Gadamer, Hans-Georg | mental causation
+[action](../a/action.md) | [Collingwood, Robin George: aesthetics](../c/collingwood-aesthetics.md) | [Davidson, Donald](../d/davidson.md) | [Gadamer, Hans-Georg](../g/gadamer.md) | [mental causation](../m/mental-causation.md)
 
 ### Acknowledgments
 

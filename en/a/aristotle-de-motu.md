@@ -1,4 +1,5 @@
 # Aristotle’s *De Motu Animalium*
+
 **First published Wed Dec 3, 2025**
 
 *Corcilius, Klaus*
@@ -99,9 +100,9 @@ Aristotle starts his account of the common cause of animal self-motion with a re
 
 Aristotle’s account of the causation of animal self-motion is *commensurately universal* with the phenomenon of animal self-motion (see introduction), meaning that it applies to all animals capable of moving themselves, as he himself points out in the beginning of the treatise in *Mot. An.* 1, 698a4–7. This plays out even in the terminology that Aristotle uses. Already in *An.* III 10, 433a9 sqq. he had coined an abstract vocabulary, specifically designed for the purposes of a common account of animal self-motion, which he also uses in *Mot. An.* 6, when starting with his proper account of how the soul moves the body. Thus, even though the internal “movers” of animals are diverse in different and sometimes even in the same animals, they can be grouped together in two main classes, which will play equivalent roles in the accounts of their respective self-motions. Aristotle says that all cognitive and conative attitudes can be “reduced (*anagesthai*)” to “thought (*nous*)” and “desire (*orexis*)”. In the case of thought this is because other cognitive attitudes, such as perception or mental representation (*phantasia*), can “take the same place (*chôra*)” as thought because they are all discriminative so as to provide the animal with information relevant for its self-motion. Nussbaum aptly paraphrases that expression as saying that they can take the same “slots of explanation” (1978: 333). Desire on the other hand comprises all of its three kinds, namely appetite (*epithymia*), which is the biologically basic desire for pleasure, spiritedness (*thymos*), the desire for honor and social recognition, and wish (*boulēsis*), which is rational desire. Choice (*prohairesis*) is a mixture of the two because it involves both desire and cognition. This “inclusive” terminology of “thought” and “desire” allows Aristotle to conveniently refer to the common psychological factors that are operative in all animal self-motion, without having to take into account the specific features of different species of animals. *Mot. An.* is more interested in the explanatory roles that these factors play in his common theory of animal self-motion than the specific features of different species of self-moving animals. Now, on this basis, Aristotle moves on to the corresponding objects, saying that the *object* of thought (*noêton*) and the *object* of desire (*orekton*) are the “first movers”. Here, the underlying idea is that these objects affect the corresponding psychic capacities of the animal and therefore come “first” in the causal chain of events. As we know from the *De anima* this does not mean that the objects of desire and thought “out there” are the movers of the animal without further qualification but that they are so *in virtue of being cognized by the self-moving animal* (*An.* III 10, 433b12). Before he moves on to insert the moving factors into his threefold causal scheme from *Physics* VIII and *De anima* III 10, Aristotle adds that not all objects of thought and desire qualify as objects of animal self-motion. Only such objects of cognition and desire whose realization lies within the animal’s power do. They have to be “achievable by action” (*prakta*, 700b25) in the sense that the animal needs to deem their realization as something it can achieve. This excludes unfulfillable wishes of human beings but also all other practical goods that animal do not feel are in their reach. The resulting line-up of the causal factors of animal self-motion is as follows.
 
-- Unmoved mover: the object of thought and desire insofar as it is cognized
-- Moved mover: desire (as an occurrent event)
-- Moved thing: the animal
+* Unmoved mover: the object of thought and desire insofar as it is cognized
+* Moved mover: desire (as an occurrent event)
+* Moved thing: the animal
 
 Chapter 6 closes with the remark that “For the animal moves and progresses in virtue of desire or choice, when some alteration has taken place in respect of perception or *phantasia*”. (701a4–6) This statement goes beyond the mere line-up of causal factors we’ve learned about previously in the chapter. Aristotle points forward to the way in which the above causal structure of unmoved mover, moved mover, and moved thing is put into action by the *perception of an object of desire*. This will be the topic of the next section.
 
@@ -112,7 +113,7 @@ Aristotle explains this first triggering step in the coming about of episodes of
 *The “Practical Syllogism” in Aristotle*
 
 | Drawing a theoretical conclusion in the mind | Drawing a practical “conclusion” in acting / self-moving |
-| --- | --- |
+| -------------------------------------------- | -------------------------------------------------------- |
 | Thinking two premises concerning theoretical, i.e., unmoved, things | Two ‘premises’ leading to action / movement: the premise of the ‘good’ and the premise of the “possible” |
 | **↓** | **↓** |
 | Result in: contemplation of a theoretical proposition (= the conclusion) | Result in: an episode of action / self-movement of the agent / animal |
@@ -148,7 +149,7 @@ Chapter 10 of the treatise discusses the connate *pneuma*, which was already men
 Having completed his account of the efficient causation of episodes of animal self-motion in the second half of chapter 10, Aristotle now offers a very interesting comparison of the organic cohesion and unity of the animal with a city with good laws. Just as a political community with good laws does not need a ruler (monarch) in each of its parts to carry out its work in the common interest, so the self-moving organism does not need a soul in each of its parts to perform its due function. The role that habit plays in a good community, where each citizen is supposed to fulfil his particular duty out of habit, is played in the organism by the particular nature of each part of the body.
 
 | Political community with good laws | Animal organism |
-| --- | --- |
+| ---------------------------------- | --------------- |
 | [King] | [Soul] |
 | Citizens / Political mandate holders | Parts of the body |
 | Do their job well out of habit | Do their job by nature |
@@ -159,11 +160,7 @@ The point of the analogy is to show how each of the functionally diverse parts o
 
 The account of voluntary animal self-motion is followed by a treatment of pseudo self-motions, namely non-voluntary and involuntary movements. This discussion serves not only to distinguish the explanandum of Aristotle’s theory from apparently similar but crucially different phenomena, but also to bring out his own view of what is important about animal self-motion. Aristotle thinks of voluntary animal self-motion as the motions of the animal as a whole, while he thinks of non-voluntary and involuntary motions not as motions of the animal as a whole but of movement of their parts or subsystems. Movements like those of the digestive system or other non-conscious processes that take place in the body are non-voluntary. They involve neither cognition nor desire. Involuntary motions, by contrast, do involve cognition but not desire. They are motions of certain (causally relatively autonomous) parts of the body such as the heart in palpitation or the erection of the male penis. They are involuntary insofar as they can take place not only in the absence of a corresponding desire but also in cases when the agent has a desire that they may not occur. In such cases, the cause of the movements lies in the cognition of an object in a context in which physical conditions inside the animal are extremely conducive to the involuntary motion so that they produce the resulting movement without corresponding desire (see Primavesi & Corcilius 2018: 171–177; Morel 2020)[^primavesi-2018][^morel-2020].
 
-|   | non-voluntary | voluntary | involuntary |
-| --- | --- | --- | --- |
-| Cognition / *phantasia* | — | X | X |
-| Desire | — | X | — |
-| “natural” internal and external thermic changes | X | — | X |
+<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="3"> </colgroup> <thead> <tr> <td> </td> <th>non-voluntary</th> <th>voluntary</th> <th>involuntary</th> </tr> </thead> <tbody> <tr> <th class="left">Cognition / <br /> <em>phantasia</em></th> <td>&mdash;</td> <td>X</td> <td>X</td> </tr> <tr> <th class="left">Desire</th> <td>&mdash;</td> <td>X</td> <td>&mdash;</td> </tr> <tr> <th class="left">&ldquo;natural&rdquo; internal <br /> and external <br /> thermic changes</th> <td>X</td> <td>&mdash;</td> <td>X</td> </tr> </tbody> </table>
 
 The treatise ends with a highly informative schematic description of the animal as a kinematic system. The cross-shaped diagram (see Figure 4) has recently been restored from manuscript evidence by Oliver Primavesi. Letter *A* represents the cognitive center of the system, which is also the origin of animal self-motion, i.e., the perceptual soul. The other letters represent parts in the periphery of the system: while incoming sensory affections come from the peripheral sense organs represented by letters *D* and *E*, letters *B* and *C* stand for active extremities that are instrumental for self-motion (legs, wings, fins and the like) and which are the endpoints of the outgoing motions proceeding from the cognitive center. But *B* and *C* can also stand for any other active endpoints of outgoing motion such as, e.g., the motion of the penis or the palpitating motions of the heart.
 
@@ -185,11 +182,7 @@ All in all, and according to his own standards, Aristotle’s theory of animal s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-de-motu). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-de-motu/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-de-motu&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-de-motu/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-de-motu" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-de-motu/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-de-motu&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-de-motu/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -197,7 +190,7 @@ All in all, and according to his own standards, Aristotle’s theory of animal s
 
 ## Related Entries
 
-Aristotle | Aristotle, General Topics: biology | Aristotle, General Topics: psychology | Aristotle, Special Topics: causality | soul, ancient theories of [To be completed prior to publication.]
+[Aristotle](../a/aristotle.md) | [Aristotle, General Topics: biology](../a/aristotle-biology.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Aristotle, Special Topics: causality](../a/aristotle-causality.md) | [soul, ancient theories of](../a/ancient-soul.md) [To be completed prior to publication.]
 
 ### Acknowledgments
 

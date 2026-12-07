@@ -2,11 +2,11 @@
 
 > （《aristotle-psychology》词条补充材料，源：plato.stanford.edu/entries/aristotle-psychology/metaphysics-souls.html）
 
-#### Supplement to Aristotle’s Psychology
+## Supplement to Aristotle’s Psychology
 
 ## C. A Question about the Metaphysics of Souls
 
-In Section 10 of his exceptionally clear entry on Aristotle’s Metaphysics in this encyclopedia, S. Marc Cohen briefly recapitulates the lively debate among Aristotelian commentators regarding the status of particular forms in Aristotle. As Cohen notes, some things Aristotle says in his *Metaphysics* suggest that forms, as substances, must be particulars; other things he says suggest that forms, as objects of knowledge, must be universals. If nothing can be both a universal and a particular, then something must give: if Aristotle is to avoid contradicting himself on a topic of such central importance to his entire metaphysical system, then one set of textual data will need to be subordinated to the other. Cohen argues with considerable force that it is particularity which must give way: forms are universals and, though they are substances, nothing said by Aristotle entails that they are therefore particulars.
+In Section 10 of his exceptionally clear entry on [Aristotle’s Metaphysics](../a/aristotle-metaphysics.md) in this encyclopedia, S. Marc Cohen briefly recapitulates the lively debate among Aristotelian commentators regarding the status of particular forms in Aristotle. As Cohen notes, some things Aristotle says in his *Metaphysics* suggest that forms, as substances, must be particulars; other things he says suggest that forms, as objects of knowledge, must be universals. If nothing can be both a universal and a particular, then something must give: if Aristotle is to avoid contradicting himself on a topic of such central importance to his entire metaphysical system, then one set of textual data will need to be subordinated to the other. Cohen argues with considerable force that it is particularity which must give way: forms are universals and, though they are substances, nothing said by Aristotle entails that they are therefore particulars.
 
 As Cohen rightly reports, most of the data for this debate is drawn from Aristotle’s *Metaphysics*. Consequently, any fully defensible argument on behalf of particular forms will need to engage that data. Moreover, any such argument will also now need to address Cohen’s lucid deployment of that data. Naturally, a discussion of Aristotle’s psychology is not the place to conduct such a discussion.
 

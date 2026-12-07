@@ -2,11 +2,11 @@
 
 > （《church》词条补充材料，源：plato.stanford.edu/entries/church/supplementB.html）
 
-#### Supplement to Alonzo Church
+## Supplement to Alonzo Church
 
 ## B. Early Philosophy of Logic and Metaphysics
 
-Absolutism about logic is the doctrine that classical logic is objective and correct for everyone and every kind of rational inquiry. Absolutism can be contrasted with pluralism, which is the doctrine that in addition to classical logic and its augmentations (such as modal logic) there are different alternative logics that are correct for different branches of rational inquiry (cf. the entry on logical pluralism). Church was a pluralist about logic and, in his early work, denied absolutism about both the Law of Excluded Middle (LEM) and the Distributive laws. For example, he writes:
+Absolutism about logic is the doctrine that classical logic is objective and correct for everyone and every kind of rational inquiry. Absolutism can be contrasted with pluralism, which is the doctrine that in addition to classical logic and its augmentations (such as modal logic) there are different alternative logics that are correct for different branches of rational inquiry (cf. the entry on [logical pluralism](../l/logical-pluralism.md)). Church was a pluralist about logic and, in his early work, denied absolutism about both the Law of Excluded Middle (LEM) and the Distributive laws. For example, he writes:
 
 > In connection with geometry and other branches of mathematics it is commonly recognized that it is meaningless to ask about the absolute truth of a postulate and that the choice between one of two contrary postulates must be made on the basis of simplicity and serviceability. It seems reasonable to recognize the same thing with regard to the postulates of logic, in particular the law of excluded middle, and to say on this basis that it is meaningless to ask about the truth of the law of excluded middle. (1928 [BE: 44])
 
@@ -28,7 +28,7 @@ In the same work, he also notes that:
 
 > It is, of course, a corollary of this position that the advance of an experimental science may some day require revision of the system of logic on which the mathematical theory of the science is based. (ibid)
 
-In particular, Church seems to consider it an open question whether quantum mechanics demands a revision of the distributive laws (see the entry on quantum logic). He writes:
+In particular, Church seems to consider it an open question whether quantum mechanics demands a revision of the distributive laws (see the entry on [quantum logic](../q/qt-quantlog.md)). He writes:
 
 > Of course these proposals are at present tentative in character and may well in the end prove to be unacceptable. But it would seem to the reviewer that, as intended, they are of the same character as alterations of physical theory which have occurred in the past. (1945 [BE: 953])
 

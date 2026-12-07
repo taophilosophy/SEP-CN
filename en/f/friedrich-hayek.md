@@ -1,4 +1,5 @@
 # Friedrich Hayek
+
 **First published Sat Sep 15, 2012; substantive revision Fri Feb 28, 2025**
 
 *Schmidtz, David, Boettke, Peter*
@@ -13,7 +14,7 @@ This essay concentrates mainly on this enduring theme of Hayek’s work, and on 
 
 ### 1.1 Order Without Design
 
-Over hundreds of millions of years, order emerged in the natural world. How? It is only human to wonder. In contemplating the order of nature and of society, and moving from observation to explanation, “design arguments” come to mind, but like most philosophers, Hayek deems it fallacious to argue that we need to posit a designer to explain the emergence of order in nature. (See the entry on teleological arguments for God’s existence.) Hayek, however, was frustrated to find an analogously fallacious argument from design leading people to treat the emergence of order in society as requiring a designer (Hayek 1960, 59). Just as no one had to invent natural selection, no one had to invent the process by which natural languages evolve. A language is a massively path-dependent process of unending mutual adjustment. Language evolves spontaneously.
+Over hundreds of millions of years, order emerged in the natural world. How? It is only human to wonder. In contemplating the order of nature and of society, and moving from observation to explanation, “design arguments” come to mind, but like most philosophers, Hayek deems it fallacious to argue that we need to posit a designer to explain the emergence of order in nature. (See the entry on [teleological arguments for God’s existence](../t/teleological-arguments.md).) Hayek, however, was frustrated to find an analogously fallacious argument from design leading people to treat the emergence of order in society as requiring a designer (Hayek 1960, 59). Just as no one had to invent natural selection, no one had to invent the process by which natural languages evolve. A language is a massively path-dependent process of unending mutual adjustment. Language evolves spontaneously.
 
 > It would be no exaggeration to say that social theory begins with—and has an object only because of—the discovery that there exist orderly structures which are the product of the action of many men but are not the result of human design. In some fields this is now universally accepted. Although there was a time when men believed that even language and morals had been invented by some genius of the past, everybody recognizes now that they are the outcome of a process of evolution whose results nobody foresaw or designed (Hayek 1973, 37).
 
@@ -23,7 +24,7 @@ Crucially, it would make no sense to call any language optimally efficient, yet 
 
 Natural selection operates on mutations, making the path of natural selection unpredictable, regardless of how well we understand the underlying principles. To Hayek, social and cultural evolution are much the same: driven by innovation, fashion, and shocks that “mutate” people’s plans in unpredictable ways with unpredictable results. The system may be more or less logical. Most things seem in retrospect to have happened for a reason.
 
-Yet, however logical the system may be, its logic does not render the system deterministic. We can make predictions in the broadest sense, such as when we say that increasing the money supply causes prices to rise, other things equal. However, we have no basis for predicting the fine details. The system is technically chaotic, to such a degree that even something as straightforward as prices on next week’s stock exchanges will always remain a matter of guesswork even for experts. (See the entry on chaos.)
+Yet, however logical the system may be, its logic does not render the system deterministic. We can make predictions in the broadest sense, such as when we say that increasing the money supply causes prices to rise, other things equal. However, we have no basis for predicting the fine details. The system is technically chaotic, to such a degree that even something as straightforward as prices on next week’s stock exchanges will always remain a matter of guesswork even for experts. (See the entry on [chaos](../c/chaos.md).)
 
 ### 1.3 Order Can Embody Essentially Decentralized Information
 
@@ -73,7 +74,7 @@ When consumers are not paying for what they receive, their demand is effectively
 
 A central planner could have the world’s most powerful computer, beyond anything imagined when Hayek published “Use of Knowledge” in 1945. No computer, however, could solve the problem that Hayek was trying to articulate. The problem is not lack of processing power so much as a lack of access to the information in the first place. That much seems clear enough, but the problem has a deeper level. The problem is not merely lack of *access* to information; rather the information does not exist. There is no truth about what prices should be, accessible or otherwise, except to the extent that sellers are learning what customers want, deciding prices at which they are willing to sell, while buyers are deciding how much they want to buy at a given price, or (if prevailing norms allow haggling) deciding on a counter-offer. When this is the process that culminates in prices, sellers are learning how to provide a range of affordable services to buyers and buyers are learning what it takes to finance the provision of such services. This is what prices can be, and this is how prices can serve a community (1944, 51–52; see also Boettke and Candela 2023)[^boettke-2023].
 
-Hayek says with a thought more characteristic of neoclassical economists: “Only prices determined on the free market will bring it about that demand equals supply” (Hayek 1960, 63). Price controls—floors and ceilings—make buyers and sellers less able to respond to the signals they would send each other if they could raise their offer or lower their asking price. If price cannot rise, then buyers cannot signal producers that demand has increased and that producers would sell more if they were to increase supply. And if producers do not increase supply, rising demand results in shortages rather than economic growth. (See especially Zwolinski 2008 for further elaboration.)[^zwolinski-2008]^{ }
+Hayek says with a thought more characteristic of neoclassical economists: “Only prices determined on the free market will bring it about that demand equals supply” (Hayek 1960, 63). Price controls—floors and ceilings—make buyers and sellers less able to respond to the signals they would send each other if they could raise their offer or lower their asking price. If price cannot rise, then buyers cannot signal producers that demand has increased and that producers would sell more if they were to increase supply. And if producers do not increase supply, rising demand results in shortages rather than economic growth. (See especially Zwolinski 2008 for further elaboration.)[^zwolinski-2008]<sup> </sup>
 
 By contrast, under central planning, if a product is readily available on official markets, it must be because it has been over-priced by the central planner. The only exception occurs when planners are so inhumanly well-informed or inhumanly lucky that they set a price exactly where the market would set it if the planner had left it alone. A more likely result: when the official price is too high, consumers stop buying. Then producers sound the alarm: no one wants their product! Central planners respond with price supports, buying an unwanted product themselves, then giving it away at subsidized prices to people (foreign or domestic) who do not want the product at its official price. But citizens ends up paying the official price anyway, involuntarily, in the form of the taxes that underwrite the price supports. As consumers they are thwarted. As taxpayers they are impoverished (Hayek 1945, 527).
 
@@ -225,21 +226,17 @@ In addition to the sources below, as a general reference, see the *Review of Aus
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-hayek). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/friedrich-hayek/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=friedrich-hayek&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/friedrich-hayek/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-hayek" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/friedrich-hayek/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=friedrich-hayek&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/friedrich-hayek/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Jackson, Ben, 2022. “[The Remarkable Influence of Friedrich Hayek](https://www.prospectmagazine.co.uk/culture/60233/the-remarkable-influence-of-friedrich-hayek),” *Prospect*.
-- Munger, Michael, 2013. [“They Clapped: Can Price-Gouging Laws Prohibit Scarcity?”](http://www.econlib.org/library/Columns/y2007/Mungergouging.html) entry in the *Library of Economics and Liberty*.
-- Zwolinski, Matt, 2008. [Libertarianism](http://www.iep.utm.edu/libertar/), entry in the *Internet Encyclopedia of Philosophy*.
+* Jackson, Ben, 2022. “[The Remarkable Influence of Friedrich Hayek](https://www.prospectmagazine.co.uk/culture/60233/the-remarkable-influence-of-friedrich-hayek),” *Prospect*.
+* Munger, Michael, 2013. [“They Clapped: Can Price-Gouging Laws Prohibit Scarcity?”](http://www.econlib.org/library/Columns/y2007/Mungergouging.html) entry in the *Library of Economics and Liberty*.
+* Zwolinski, Matt, 2008. [Libertarianism](http://www.iep.utm.edu/libertar/), entry in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-desert | ecology | economics: philosophy of | economics [normative] and economic justice | justice | libertarianism | liberty: positive and negative | neoliberalism | Rawls, John | rule of law and procedural fairness | Smith, Adam: moral and political philosophy
+[desert](../d/desert.md) | [ecology](../e/ecology.md) | [economics: philosophy of](../e/economics.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [justice](../j/justice.md) | [libertarianism](../l/libertarianism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [neoliberalism](../n/neoliberalism.md) | [Rawls, John](../r/rawls.md) | [rule of law and procedural fairness](../r/rule-of-law.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md)
 
 ### Acknowledgments
 
@@ -253,7 +250,7 @@ Thanks to the Georgetown Institute for the Study of Markets and Ethics at George
 
 [^note-3]: Although it does not seem that Hayek ever stresses the point, one gets the sense that he saw this learning as moral education, not only as economic education.
 
-[^note-4]: On pareto-criteria, see the entries on philosophy of economics and game theory and ethics.
+[^note-4]: On pareto-criteria, see the entries on [philosophy of economics](../e/economics.md) and [game theory and ethics](../g/game-ethics.md).
 
 [^note-5]: One might ask here whether Hayek assumes that the point of law is to protect property rights conceived as existing prior to legislation. The answer is not clear. Hayek does not, apparently, argue the point. Arguing against any assumption about natural rights is the fact that his hostility toward redistribution is targeted specifically against implicit redistribution through price controls.
 

@@ -2,7 +2,7 @@
 
 > （《ancient-soul》词条补充材料，源：plato.stanford.edu/entries/ancient-soul/supplement.html）
 
-#### Supplement to Ancient Theories of Soul
+## Supplement to Ancient Theories of Soul
 
 ## Burnet on the Greek notion of soul
 

@@ -2,7 +2,7 @@
 
 > （《cellular-automata》词条补充材料，源：plato.stanford.edu/entries/cellular-automata/supplement.html）
 
-#### Supplement to Cellular Automata
+## Supplement to Cellular Automata
 
 ## The 256 Rules
 

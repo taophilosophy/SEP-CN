@@ -1,4 +1,5 @@
 # Emotion
+
 **First published Tue Sep 25, 2018**
 
 *Scarantino, Andrea, de Sousa, Ronald*
@@ -39,10 +40,10 @@ The Feeling Tradition takes the way emotions feel to be their most essential cha
 
 Each tradition faces the task of articulating a prescriptive definition of emotions that is theoretically fruitful and compatible at least to some degree with ordinary linguistic usage. And although there are discipline-specific theoretical objectives, there also is a core set of explanatory challenges that tends to be shared across disciplines:
 
-- *Differentiation*: How are emotions different from one another, and from things that are not emotions?
-- *Motivation*: Do emotions motivate behavior, and if so how?
-- *Intentionality*: Do emotions have object-directedness, and if so can they be appropriate or inappropriate to their objects?
-- *Phenomenology*: Do emotions always involve subjective experiences, and if so of what kind?
+* *Differentiation*: How are emotions different from one another, and from things that are not emotions?
+* *Motivation*: Do emotions motivate behavior, and if so how?
+* *Intentionality*: Do emotions have object-directedness, and if so can they be appropriate or inappropriate to their objects?
+* *Phenomenology*: Do emotions always involve subjective experiences, and if so of what kind?
 
 For example, a viable account of anger should tell us how anger differs from fear and from non-emotional states (differentiation), whether and how anger motivates aggressive behaviors (motivation), whether and how anger can be about a given state of affairs and be considered appropriate with respect to such state of affairs (intentionality), and whether and how anger involves a distinctive subjective experience (phenomenology).
 
@@ -429,26 +430,22 @@ The exploration of these insights and the resolution of the disagreements around
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emotion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emotion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/emotion/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emotion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emotion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/emotion/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Emotion Researcher](http://emotionresearcher.com/)
-- [International Society for Research on Emotion (ISRE](https://isre.org/))
-- [Society for Affective Science](https://society-for-affective-science.org/) (SAS)
-- [Swiss Center for Affective Sciences (CISA)](http://www.affective-sciences.org/)
-- [European Philosophical Society for the Study of Emotions](https://www.epsse.org/)
-- de Sousa, Ronald, “Emotion”, *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/fall2018/entries/emotion/](http://plato.stanford.edu/archives/fall2018/entries/emotion/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](http://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotion).]
+* [Emotion Researcher](http://emotionresearcher.com/)
+* [International Society for Research on Emotion (ISRE](https://isre.org/))
+* [Society for Affective Science](https://society-for-affective-science.org/) (SAS)
+* [Swiss Center for Affective Sciences (CISA)](http://www.affective-sciences.org/)
+* [European Philosophical Society for the Study of Emotions](https://www.epsse.org/)
+* de Sousa, Ronald, “Emotion”, *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/fall2018/entries/emotion/](../e/emotion.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](http://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotion).]
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-action-based theories of perception | bodily awareness | consciousness | decision-making capacity | definitions | desire | emotion: 17th and 18th century theories of | emotion: in the Christian tradition | emotion: medieval theories of | empathy | envy | fitting attitude theories of value | frame problem | Indian Philosophy (Classical): concept of emotion | intentionality | intentionality: phenomenal | love | moral sentimentalism | natural kinds | pleasure | practical reason | rationality: instrumental | self-deception | social construction: naturalistic approaches to
+[action-based theories of perception](../a/action-perception.md) | [bodily awareness](../b/bodily-awareness.md) | [consciousness](../c/consciousness.md) | [decision-making capacity](../d/decision-capacity.md) | [definitions](../d/definitions.md) | [desire](../d/desire.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [emotion: in the Christian tradition](../e/emotion-Christian-tradition.md) | [emotion: medieval theories of](../m/medieval-emotions.md) | [empathy](../e/empathy.md) | [envy](../e/envy.md) | [fitting attitude theories of value](../f/fitting-attitude-theories.md) | [frame problem](../f/frame-problem.md) | [Indian Philosophy (Classical): concept of emotion](../c/concept-emotion-india.md) | [intentionality](../i/intentionality.md) | [intentionality: phenomenal](../p/phenomenal-intentionality.md) | [love](../l/love.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [natural kinds](../n/natural-kinds.md) | [pleasure](../p/pleasure.md) | [practical reason](../p/practical-reason.md) | [rationality: instrumental](../r/rationality-instrumental.md) | [self-deception](../s/self-deception.md) | [social construction: naturalistic approaches to](../s/social-construction-naturalistic.md)
 
 ### Acknowledgments
 

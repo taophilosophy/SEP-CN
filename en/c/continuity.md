@@ -1,4 +1,5 @@
 # Continuity and Infinitesimals
+
 **First published Wed Jul 27, 2005; substantive revision Wed Mar 16, 2022**
 
 *Bell, John L.*
@@ -45,7 +46,7 @@ The development of nonstandard and smooth infinitesimal analysis has breathed ne
 
 The opposition between Continuity and Discreteness played a significant role in ancient Greek philosophy. This probably derived from the still more fundamental question concerning the One and the Many, an antithesis lying at the heart of early Greek thought (Stokes 1971)[^stokes-1971]. The Greek debate over the continuous and the discrete seems to have been ignited by the efforts of Eleatic philosophers such as Parmenides (c. 515 BCE), and Zeno (c. 460 BCE) to establish their doctrine of absolute monism.[^note-6] They were concerned to show that the divisibility of Being into parts leads to contradiction, so forcing the conclusion that the apparently diverse world is a static, changeless unity.[^note-7] In his *Way of Truth* Parmenides asserts that Being is *homogeneous* and *continuous*. However in asserting the continuity of Being Parmenides is likely no more than underscoring its essential unity. Parmenides seems to be claiming that Being is more than merely continuous—that it is, in fact, a single whole, indeed an *indivisible* whole. The single Parmenidean existent is a continuum without parts, at once a continuum and an atom. If Parmenides was a synechist, his absolute monism precluded his being at the same time a divisionist.
 
-In support of Parmenides’ doctrine of changelessness Zeno formulated his famous paradoxes of motion. (see entry on Zeno’s paradoxes) The *Dichotomy* and *Achilles* paradoxes both rest explicitly on the limitless divisibility of space and time.
+In support of Parmenides’ doctrine of changelessness Zeno formulated his famous paradoxes of motion. (see entry on [Zeno’s paradoxes](../p/paradox-zeno.md)) The *Dichotomy* and *Achilles* paradoxes both rest explicitly on the limitless divisibility of space and time.
 
 The doctrine of *Atomism*,[^note-8] which seems to have arisen as an attempt at escaping the Eleatic dilemma, was first and foremost a physical theory. It was mounted by Leucippus (fl. 440 BCE) and Democritus (b. 460–457 BCE) who maintained that matter was not divisible without limit, but composed of indivisible, solid, homogeneous, spatially extended corpuscles, all below the level of visibility.
 
@@ -164,7 +165,7 @@ Leibniz’s calculus of differentials, resting as it did on somewhat insecure fo
 The major differences between Nieuwentijdt’s and Leibniz’s calculi of infinitesimals are summed up in the following table:
 
 | **Leibniz** | **Nieuwentijdt** |
-| --- | --- |
+| ----------- | ---------------- |
 | Infinitesimals are variables | Infinitesimals are constants |
 | Higher-order infinitesimals exist | Higher-order infinitesimals do not exist |
 | Products of infinitesimals are not absolute zeros | Products of infinitesimals are absolute zeros |
@@ -341,14 +342,14 @@ A hyperreal $a$ is *finite* if it is not infinite; this means that $\lvert a\rve
 
 Much of the usefulness of nonstandard analysis stems from the fact that statements of classical analysis involving limits or the $(\varepsilon , \delta)$ criterion admit succinct, intuitive translations into statements involving infinitesimals or infinite numbers, in turn enabling comparatively straightforward proofs to be given of classical theorems. Here are some examples of such translations:[^note-43]
 
-- Let $\langle s_n\rangle$ be a standard infinite sequence of real numbers and let $s$ be a standard real number. Then $s$ is the limit of $\langle s_n\rangle$ within $\Re$, $\lim_{n\rightarrow \infty} s_n = s$ in the classical sense, if and only if $s_n \approx s$ *for all* infinite subscripts $n$.
-- A standard sequence $\langle s_n\rangle$ converges if and only if $s_n \approx s_m$ for all infinite $n$ and $m$. (Cauchy’s criterion for convergence.)
+* Let $\langle s_n\rangle$ be a standard infinite sequence of real numbers and let $s$ be a standard real number. Then $s$ is the limit of $\langle s_n\rangle$ within $\Re$, $\lim_{n\rightarrow \infty} s_n = s$ in the classical sense, if and only if $s_n \approx s$ *for all* infinite subscripts $n$.
+* A standard sequence $\langle s_n\rangle$ converges if and only if $s_n \approx s_m$ for all infinite $n$ and $m$. (Cauchy’s criterion for convergence.)
 
 Now suppose that $f$ is a real-valued function defined on some open interval $(a, b)$. We have remarked above that $f$ automatically extends to a function—also written $f$—on $\widehat{(a,b)}$.
 
-- In order that the standard real number $c$ be the limit of $f(x)$ as $x$ approaches $x_0$, $\lim_{x\rightarrow x_0}f(x) = c$, with $x_0$ a standard real number in $(a, b)$, it is necessary and sufficient that $f(x) \approx f(x_0)$ for all $x \approx x_0$.
-- The function $f$ is continuous at a standard real number $x_0$ in $(a, b)$ if and only if $f(x) \approx f(x_0)$ for all $x \approx x_0$. (This is equivalent to saying that $f$ maps the monad of $x_0$ into the monad of $f(x_0$.)
-- In order that the standard number $c$ be the derivative of $f$ at $x_0$ it is necessary and sufficient that $$ \frac{f(x) - f(x_0)}{x - x_0} \approx c $$ for all $x \ne x_0$ in the monad of $x_0$.
+* In order that the standard real number $c$ be the limit of $f(x)$ as $x$ approaches $x_0$, $\lim_{x\rightarrow x_0}f(x) = c$, with $x_0$ a standard real number in $(a, b)$, it is necessary and sufficient that $f(x) \approx f(x_0)$ for all $x \approx x_0$.
+* The function $f$ is continuous at a standard real number $x_0$ in $(a, b)$ if and only if $f(x) \approx f(x_0)$ for all $x \approx x_0$. (This is equivalent to saying that $f$ maps the monad of $x_0$ into the monad of $f(x_0$.)
+* In order that the standard number $c$ be the derivative of $f$ at $x_0$ it is necessary and sufficient that $$ \frac{f(x) - f(x_0)}{x - x_0} \approx c $$ for all $x \ne x_0$ in the monad of $x_0$.
 
 Many other branches of mathematics admit neat and fruitful nonstandard formulations.
 
@@ -356,18 +357,18 @@ Many other branches of mathematics admit neat and fruitful nonstandard formulati
 
 The original motivation for the development of constructive mathematics was to put the idea of mathematical existence on a constructive or computable basis. While there are a number of varieties of constructive mathematics (Bridges & Richman 1987)[^bridges-1987], here we shall focus on Bishop’s constructive analysis (Bishop & Bridges 1985; Bridges 1994, 1999; and Bridges & Richman 1987)[^bishop-1985][^bridges-1994][^bridges-1999][^bridges-1987] and Brouwer’s intuitionistic analysis (Dummett 1977)[^dummett-1977].
 
-In constructive mathematics a problem is counted as solved only if an explicit solution can, in principle at least, be produced. Thus, for example, “There is an $x$ such that $P(x)$” means that, in principle at least, we can explicitly produce an $x$ such that $P(x)$. This fact led to the questioning of certain principles of classical logic, in particular, the law of excluded middle, and the creation of a new logic, intuitionistic logic (see entry on intuitionistic logic). It also led to the introduction of a sharpened definition of real numbers—the constructive real numbers. A constructive real number is a sequence of rationals $(r_n) = r_1, r_2,\ldots$ such that, for any $k$, a number $n$ can be computed in such a way that $\lvert r_{n+p} - r_{n}\rvert \le 1/k$. Each rational number a may be regarded as a real number by identifying it with the real number $(\alpha , \alpha ,\ldots)$. The set $R$ of all constructive real numbers is the constructive real line.
+In constructive mathematics a problem is counted as solved only if an explicit solution can, in principle at least, be produced. Thus, for example, “There is an $x$ such that $P(x)$” means that, in principle at least, we can explicitly produce an $x$ such that $P(x)$. This fact led to the questioning of certain principles of classical logic, in particular, the law of excluded middle, and the creation of a new logic, intuitionistic logic (see entry on [intuitionistic logic](../l/logic-intuitionistic.md)). It also led to the introduction of a sharpened definition of real numbers—the constructive real numbers. A constructive real number is a sequence of rationals $(r_n) = r_1, r_2,\ldots$ such that, for any $k$, a number $n$ can be computed in such a way that $\lvert r_{n+p} - r_{n}\rvert \le 1/k$. Each rational number a may be regarded as a real number by identifying it with the real number $(\alpha , \alpha ,\ldots)$. The set $R$ of all constructive real numbers is the constructive real line.
 
 Now of course, for any “given” real number there are a variety of ways of giving explicit approximating sequences for it. Thus it is necessary to define an equivalence relation, “equality on the reals”. The correct definition here is: $r =_{\Re} s$ iff for any $k$, a number $n$ can be found so that $\lvert r_{n+p} - s_{n+p}\rvert \le 1/k$, for all $p$. To say that two real numbers are equal is to say that they are equivalent in this sense.
 
 The real number line can be furnished with an axiomatic description. We begin by assuming the existence of a set $R$ with
 
-- a binary relation $\gt$ (*greater than*)
-- a corresponding *apartness relation* $\apart$ defined by $x \apart y \Leftrightarrow x \gt y$ or $y \gt x$
-- a unary operation $x \mapsto -x$
-- binary operations $(x, y) \mapsto (x + y$ (*addition*) and $(x, y) \mapsto xy$ (*multiplication*)
-- distinguished elements 0 (*zero*) and 1 (*one*) with $0 \ne 1$
-- a unary operation $x \mapsto x^{-1}$ on the set of elements $\ne 0$.
+* a binary relation $\gt$ (*greater than*)
+* a corresponding *apartness relation* $\apart$ defined by $x \apart y \Leftrightarrow x \gt y$ or $y \gt x$
+* a unary operation $x \mapsto -x$
+* binary operations $(x, y) \mapsto (x + y$ (*addition*) and $(x, y) \mapsto xy$ (*multiplication*)
+* distinguished elements 0 (*zero*) and 1 (*one*) with $0 \ne 1$
+* a unary operation $x \mapsto x^{-1}$ on the set of elements $\ne 0$.
 
 The elements of $R$ are called *real numbers*. A real number $x$ is *positive* if $x \gt 0$ and *negative* if $-x \gt 0$. The relation $\ge$ (*greater than or equal to*) is defined by
 
@@ -381,59 +382,59 @@ These relations and operations are subject to the following three groups of axio
 
 **Field Axioms**
 
-- $x + y = y + x$
-- $(x + y) + z = x + (y + z)$
-- $0 + x = x$
-- $x + (-x) = 0 xy = yx$
-- $(xy)z = x(yz)$
-- $1 x = x$
-- $xx^{-1} = 1$ if $x \apart 0$
-- $x(y + z) = xy + xz$
+* $x + y = y + x$
+* $(x + y) + z = x + (y + z)$
+* $0 + x = x$
+* $x + (-x) = 0 xy = yx$
+* $(xy)z = x(yz)$
+* $1 x = x$
+* $xx^{-1} = 1$ if $x \apart 0$
+* $x(y + z) = xy + xz$
 
 **Order Axioms**
 
-- $\neg(x \gt y \wland y \gt x)$
-- $x \gt y \Longrightarrow \forall z(x \gt z \wlor z \gt y)$
-- $\neg(x \apart y) \Longrightarrow x = y$
-- $x \gt y \Longrightarrow \forall z(x + z \gt y + z)$
-- $(x \gt 0 \wland y \gt 0) \Longrightarrow xy \gt 0$.
+* $\neg(x \gt y \wland y \gt x)$
+* $x \gt y \Longrightarrow \forall z(x \gt z \wlor z \gt y)$
+* $\neg(x \apart y) \Longrightarrow x = y$
+* $x \gt y \Longrightarrow \forall z(x + z \gt y + z)$
+* $(x \gt 0 \wland y \gt 0) \Longrightarrow xy \gt 0$.
 
 The last two axioms introduce special properties of $\gt$ and $\ge$. In the second of these the notions *bounded above, bounded below, and bounded* are defined as in classical mathematics, and the *least upper bound*, if it exists, of a nonempty[^note-44] set $S$ of real numbers is the unique real number $b$ such that
 
-- $b$ is an upper bound for $S$, and
-- for each $c \lt b$ there exists $s \in S$ with $s \gt c$.
+* $b$ is an upper bound for $S$, and
+* for each $c \lt b$ there exists $s \in S$ with $s \gt c$.
 
 **Special Properties of $\gt$.**
 
-- *Archimedean axiom*. For each $x \in R$ such that $x \ge 0$ there exists $n \in N$ such that $x \lt n$.
-- *The least upper bound principle*. Let $S$ be a nonempty subset of $R$ that is bounded above relative to the relation $\ge$, such that for all real numbers $a, b$ with $a \lt b$, either $b$ is an upper bound for $S$ or else there exists $s \in S$ with $s \gt a$. Then $S$ has a least upper bound.
+* *Archimedean axiom*. For each $x \in R$ such that $x \ge 0$ there exists $n \in N$ such that $x \lt n$.
+* *The least upper bound principle*. Let $S$ be a nonempty subset of $R$ that is bounded above relative to the relation $\ge$, such that for all real numbers $a, b$ with $a \lt b$, either $b$ is an upper bound for $S$ or else there exists $s \in S$ with $s \gt a$. Then $S$ has a least upper bound.
 
 The following basic properties of $\gt$ and $\ge$ can then be established.
 
-- $\neg(x \gt x)$
-- $x \ge x$
-- $x \gt y \wland y \gt z \Longrightarrow x \gt z$
-- $\neg(x \gt y \wland y \ge x)$
-- $(x \gt y \ge z) \Longrightarrow x \gt z$
-- $\neg(x \gt y) \Longleftrightarrow y \ge x$
-- $\neg \neg(x \ge y) \Longleftrightarrow \neg \neg(y \gt x)$
-- $(x \ge y \ge z) \Longrightarrow x \ge z$
-- $(x \ge y \wland y \ge x) \Longrightarrow x = y$
-- $\neg(x \gt y \wland x = y)$
-- $x \ge 0 \Longleftrightarrow \forall \varepsilon \gt 0(x \lt \varepsilon)$
-- $x + y \gt 0 \Longrightarrow (x \gt 0 \wlor y \gt 0)$
-- $x \gt 0 \Longrightarrow -x \lt 0$
-- $(x \gt y \wland z \lt 0) \Longrightarrow yz \gt xz$
-- $x \apart 0 \Longrightarrow x^2 \gt 0$
-- $1 \gt 0$
-- $x^2 \gt 0$
-- $0 \lt x \lt 1 \Longrightarrow x \gt x^2$
-- $x^2 \gt 0 \Longrightarrow x \apart 0$
-- $n \in N^{+} \Longrightarrow n^{-1} \gt 0$
-- if $x \gt 0$ and $y \ge 0$, then $\exists n\in Z(nx \gt y)$
-- $x \gt 0 \Longrightarrow x^{-1} \gt 0$
-- $xy \gt 0 \Longrightarrow(x \ne 0 \wlor y \ne 0)$
-- if $a \lt b$, then $\exists r\in Q(a \lt r \lt b)$
+* $\neg(x \gt x)$
+* $x \ge x$
+* $x \gt y \wland y \gt z \Longrightarrow x \gt z$
+* $\neg(x \gt y \wland y \ge x)$
+* $(x \gt y \ge z) \Longrightarrow x \gt z$
+* $\neg(x \gt y) \Longleftrightarrow y \ge x$
+* $\neg \neg(x \ge y) \Longleftrightarrow \neg \neg(y \gt x)$
+* $(x \ge y \ge z) \Longrightarrow x \ge z$
+* $(x \ge y \wland y \ge x) \Longrightarrow x = y$
+* $\neg(x \gt y \wland x = y)$
+* $x \ge 0 \Longleftrightarrow \forall \varepsilon \gt 0(x \lt \varepsilon)$
+* $x + y \gt 0 \Longrightarrow (x \gt 0 \wlor y \gt 0)$
+* $x \gt 0 \Longrightarrow -x \lt 0$
+* $(x \gt y \wland z \lt 0) \Longrightarrow yz \gt xz$
+* $x \apart 0 \Longrightarrow x^2 \gt 0$
+* $1 \gt 0$
+* $x^2 \gt 0$
+* $0 \lt x \lt 1 \Longrightarrow x \gt x^2$
+* $x^2 \gt 0 \Longrightarrow x \apart 0$
+* $n \in N^{+} \Longrightarrow n^{-1} \gt 0$
+* if $x \gt 0$ and $y \ge 0$, then $\exists n\in Z(nx \gt y)$
+* $x \gt 0 \Longrightarrow x^{-1} \gt 0$
+* $xy \gt 0 \Longrightarrow(x \ne 0 \wlor y \ne 0)$
+* if $a \lt b$, then $\exists r\in Q(a \lt r \lt b)$
 
 The constructive real line $R$ as introduced above is a model of **CA**. Are there any other models, that is, models not isomorphic to $R$. If classical logic is assumed, **CA** is a categorical theory and so the answer is no. But this is not the case within intuitionistic logic, for there it is possible for the Dedekind and Cantor reals to fail to be isomorphic, despite the fact that they are both models of **CA**.
 
@@ -584,7 +585,7 @@ $$\In = \{x \in K: x \ne 0\}$$
 
 of invertible elements of $K$ are naturally identified as *invertible* infinitesimals. Being obtained as inverses of “infinitely large” reals (i.e., reals $r$ satisfying $\forall n\in \bN (n \lt r) \lor \forall n\in \bN (r \lt -n)$) the members of $\In$ are the counterparts in SIA of the infinitesimals of nonstandard analysis.
 
-Finally, a brief word on the *models* of SIA. These are the so-called smooth toposes, categories (see entry on category theory) of a certain kind in which all the usual mathematical operations can be performed but whose internal logic is intuitionistic and in which every map between spaces is smooth, that is, differentiable without limit. It is this “universal smoothness” that makes the presence of infinitesimal objects such as $\Delta$ possible. The construction of smooth toposes (Moerdijk & Reyes 1991)[^moerdijk-1991] guarantees the consistency of SIA with intuitionistic logic. This is so despite the evident fact that SIA is not consistent with classical logic.
+Finally, a brief word on the *models* of SIA. These are the so-called smooth toposes, categories (see entry on [category theory](../c/category-theory.md)) of a certain kind in which all the usual mathematical operations can be performed but whose internal logic is intuitionistic and in which every map between spaces is smooth, that is, differentiable without limit. It is this “universal smoothness” that makes the presence of infinitesimal objects such as $\Delta$ possible. The construction of smooth toposes (Moerdijk & Reyes 1991)[^moerdijk-1991] guarantees the consistency of SIA with intuitionistic logic. This is so despite the evident fact that SIA is not consistent with classical logic.
 
 ## References（引用注释）
 
@@ -592,11 +593,7 @@ Finally, a brief word on the *models* of SIA. These are the so-called smooth top
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=continuity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/continuity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=continuity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/continuity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=continuity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/continuity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=continuity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/continuity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -604,7 +601,7 @@ Finally, a brief word on the *models* of SIA. These are the so-called smooth top
 
 ## Related Entries
 
-Aristotle | Aristotle, General Topics: categories | Berkeley, George | Bolzano, Bernard | Brentano, Franz | Brouwer, Luitzen Egbertus Jan | category theory | change: and inconsistency | Cusanus, Nicolaus [Nicolas of Cusa] | Democritus | Descartes, René | Duns Scotus, John | Epicurus | Galileo Galilei | geometry: finitism in | Kant, Immanuel | Kepler, Johannes | Leibniz, Gottfried Wilhelm | Leucippus | logic: intuitionistic | mathematics: constructive | Newton, Isaac | Ockham [Occam], William | Parmenides | Peirce, Charles Sanders | Weyl, Hermann | Zeno of Elea: Zeno’s paradoxes
+[Aristotle](../a/aristotle.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Berkeley, George](../b/berkeley.md) | [Bolzano, Bernard](../b/bolzano.md) | [Brentano, Franz](../b/brentano.md) | [Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [category theory](../c/category-theory.md) | [change: and inconsistency](../c/change.md) | [Cusanus, Nicolaus \[Nicolas of Cusa\]](../c/cusanus.md) | [Democritus](../d/democritus.md) | [Descartes, René](../d/descartes.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Epicurus](../e/epicurus.md) | [Galileo Galilei](../g/galileo.md) | [geometry: finitism in](../g/geometry-finitism.md) | [Kant, Immanuel](../k/kant.md) | [Kepler, Johannes](../k/kepler.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leucippus](../l/leucippus.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [Newton, Isaac](../n/newton.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Parmenides](../p/parmenides.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Weyl, Hermann](../w/weyl.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 ### Acknowledgments
 

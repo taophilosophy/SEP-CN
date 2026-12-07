@@ -1,9 +1,10 @@
 # Descartes’ Theory of Ideas
+
 **First published Wed Mar 14, 2007; substantive revision Thu Sep 18, 2025**
 
 *Smith, Kurt*
 
-Ideas are among the most important items in Descartes’ philosophy. They serve to unify his ontology and epistemology. As he says in a letter to Guillaume Gibieuf (1583–1650), dated 19 January 1642, “I am certain that I can have no knowledge of what is outside me except by means of the ideas I have within me.”[^note-1] Descartes never published anything that specifically worked out a theory of ideas. Even so, he said enough in published and unpublished work, as well as in correspondence, that allows for a basic reconstruction of a theory. This entry will focus principally on the theory of ideas and how it relates to Descartes’ ontology, though in Section 6 of this entry, which includes discussion of simple natures and Descartes’ concepts of clarity and distinctness, certain components of his epistemology are briefly considered. For more on the epistemology, see the related entry Descartes, René: epistemology.
+Ideas are among the most important items in Descartes’ philosophy. They serve to unify his ontology and epistemology. As he says in a letter to Guillaume Gibieuf (1583–1650), dated 19 January 1642, “I am certain that I can have no knowledge of what is outside me except by means of the ideas I have within me.”[^note-1] Descartes never published anything that specifically worked out a theory of ideas. Even so, he said enough in published and unpublished work, as well as in correspondence, that allows for a basic reconstruction of a theory. This entry will focus principally on the theory of ideas and how it relates to Descartes’ ontology, though in Section 6 of this entry, which includes discussion of simple natures and Descartes’ concepts of clarity and distinctness, certain components of his epistemology are briefly considered. For more on the epistemology, see the related entry [Descartes, René: epistemology](../d/descartes-epistemology.md).
 
 ## 1. Ideas Understood as Modes of Thinking
 
@@ -43,7 +44,7 @@ To see the formal-objective reality distinction at work within the context of De
 
 > Now it is manifest by the natural light that there must be at least as much (reality) in the efficient and total cause as in the effect of that cause. For where, I ask, could the effect get its reality from, if not from the cause? And how could the cause give it to the effect unless it possessed it? It follows from this both that something cannot arise from nothing, and also that what is more perfect — that is, contains in itself more reality — cannot arise from what is less perfect. And this is transparently true not only in the case of effects which possess (what the philosophers call) actual or formal reality, but also in the case of ideas, where one is considering only (what they call) objective reality. A stone, for example, which previously did not exist, cannot begin to exist unless it is produced by something which contains, either formally or eminently everything to be found in the stone; similarly, heat cannot be produced in an object which was not previously hot, except by something of at least the same order (degree or kind) of perfection as heat, and so on. But it is also true that the *idea* of heat, or of a stone, cannot exist in me unless it is put there by some cause which contains at least as much reality as I conceive to be in the heat or in the stone. For although this cause does not transfer any of its actual or formal reality to my idea, it should not on that account be supposed that it must be less real. The nature of an idea is such that of itself it requires no formal reality except what it derives from my thought, of which it is a mode. But in order for a given idea to contain such and such objective reality, it must surely derive it from some cause which contains at least as much formal reality as there is objective reality in the idea. For if we suppose that an idea contains something which was not in its cause, it must have got this from nothing; yet the mode of being by which a thing exists objectively (or representatively) in the intellect by way of an idea, imperfect though it may be, is certainly not nothing, and so it cannot come from nothing. (AT VII 40–1; CSM II 28–9)
 
-The challenge in the examination of the idea of God is to account for the origin of the idea’s level of objective reality. He determines that the formal reality possessed by his own mind cannot be its origin. He concludes that there must be some being that in fact possesses the requisite level of formal reality, which in this case will be greater than that of a finite substance. (For more, see the SEP entry on Descartes’ epistemology.) Notice how this differs from what he says about the formal reality of an idea, namely, that his mind is the cause or origin of an idea’s formal reality.
+The challenge in the examination of the idea of God is to account for the origin of the idea’s level of objective reality. He determines that the formal reality possessed by his own mind cannot be its origin. He concludes that there must be some being that in fact possesses the requisite level of formal reality, which in this case will be greater than that of a finite substance. (For more, see the SEP entry on [Descartes’ epistemology](../d/descartes-epistemology.md).) Notice how this differs from what he says about the formal reality of an idea, namely, that his mind is the cause or origin of an idea’s formal reality.
 
 The examination of the idea of God follows almost directly upon the introduction of the possible connection between the objective reality of some of his ideas and the formal reality of extra-ideational or extra-mental objects. Descartes’ analysis of the idea of God suggests a principle of representation, which is discussed in Section 4 of this entry.
 
@@ -126,26 +127,22 @@ That said, there is trouble lurking in Hoffman’s suggestion. Descartes very cl
 #### Descartes
 
 | [AT] | *Oeuvres de Descartes*, eds. C. Adam & P. Tannery (Paris: 1897–1910 and 1964–1978; Paris: Librairie Philosophique J. Vrin, 1996). References are to volume and page number. |
-| --- | --- |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [CSM] | *The Philosophical Writings of Descartes, v. I, II*, transl. J. Cottingham, R. Stoothoff, & D. Murdoch, and *v. III*, transl. J. Cottingham, R. Stoothoff, D. Murdoch, & A. Kenny (Cambridge: Cambridge University Press, 1984, 1985, 1991). References are to volume and page number. |
 
 ### Secondary Sources
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ideas). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-ideas/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-ideas&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-ideas/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ideas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-ideas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-ideas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-ideas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Pessin, Andrew, “Descartes’ Theory of Ideas”, *Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/descartes-ideas/](https://plato.stanford.edu/archives/fall2008/entries/descartes-ideas/)>. [This was the previous entry on Descartes’ Theory of Ideas in the *Stanford Encyclopedia of Philosophy* — see the [version history](http://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ideas).]
+* Pessin, Andrew, “Descartes’ Theory of Ideas”, *Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/descartes-ideas/](../d/descartes-ideas.md)>. [This was the previous entry on Descartes’ Theory of Ideas in the *Stanford Encyclopedia of Philosophy* — see the [version history](http://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ideas).]
 
 ## Related Entries
 
-Aristotle, General Topics: psychology | Descartes, René: epistemology | Descartes, René: modal metaphysics | properties | universals: the medieval problem of
+[Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [properties](../p/properties.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 ### Acknowledgments
 

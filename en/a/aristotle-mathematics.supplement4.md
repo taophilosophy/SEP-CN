@@ -2,7 +2,7 @@
 
 > （《aristotle-mathematics》词条补充材料，源：plato.stanford.edu/entries/aristotle-mathematics/supplement4.html）
 
-#### Supplement to Aristotle and Mathematics
+## Supplement to Aristotle and Mathematics
 
 ## Aristotle and Greek Mathematics
 

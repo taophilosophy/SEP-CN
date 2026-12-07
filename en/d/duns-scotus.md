@@ -1,4 +1,5 @@
 # John Duns Scotus
+
 **First published Thu May 31, 2001; substantive revision Mon Dec 15, 2025**
 
 *Williams, Thomas*
@@ -35,7 +36,7 @@ In addition to these works, we have a number of short disputations called *Colla
 
 Natural theology is, roughly, the effort to establish the existence and nature of God by arguments that in no way depend on the contents of a purported revelation. But is it even *possible* for human beings to come to know God apart from revelation? Scotus certainly thinks so. Like any good Aristotelian, he thinks all our knowledge begins in some way with our experience of sensible things. But he is confident that even from such humble beginnings we can come to grasp God.
 
-Scotus agrees with Thomas Aquinas that all our knowledge of God starts from creatures, and that as a result we can only prove the existence and nature of God by what the medievals call an argument *quia* (reasoning from effect to cause), not by an argument *propter quid* (reasoning from essence to characteristic). Aquinas and Scotus further agree that, for that same reason, we cannot know the essence of God in this life. The main difference between the two authors is that Scotus believes we can apply certain predicates univocally—with exactly the same meaning—to God and creatures, whereas Aquinas insists that this is impossible, and that we can only use analogical predication, in which a word as applied to God has a meaning different from, although related to, the meaning of that same word as applied to creatures. (See medieval theories of analogy for details.)
+Scotus agrees with Thomas Aquinas that all our knowledge of God starts from creatures, and that as a result we can only prove the existence and nature of God by what the medievals call an argument *quia* (reasoning from effect to cause), not by an argument *propter quid* (reasoning from essence to characteristic). Aquinas and Scotus further agree that, for that same reason, we cannot know the essence of God in this life. The main difference between the two authors is that Scotus believes we can apply certain predicates univocally—with exactly the same meaning—to God and creatures, whereas Aquinas insists that this is impossible, and that we can only use analogical predication, in which a word as applied to God has a meaning different from, although related to, the meaning of that same word as applied to creatures. (See [medieval theories of analogy](../a/analogy-medieval.md) for details.)
 
 Scotus has a number of arguments for univocal predication and against the doctrine of analogy (*Ordinatio* 1, d. 3, pars 1, q. 1–2, nn. 26–55). One of the most compelling uses Aquinas’s own view against him. Aquinas had said that all our concepts come from creatures. Scotus says, very well, where will that analogous concept come from? It can’t come from anywhere. If all our concepts come from creatures (and Scotus doesn’t deny this), then the concepts we apply to God will also come from creatures. They won’t just be *like* the concepts that come from creatures, as in analogous predication; they will have to be *the very same* concepts that come from creatures, as in univocal predication. Those are the only concepts we can have—the only concepts we can possibly get. So if we can’t use the concepts we get from creatures, we can’t use any concepts at all, and so we can’t talk about God—which is false.
 
@@ -64,14 +65,14 @@ In an essentially ordered series, by contrast, the causal activity of later memb
 With that distinction in mind, we can examine Scotus’s argument for the existence of a first efficient cause:
 
 | (1) | No effect can produce itself. |
-| --- | --- |
+| --- | ----------------------------- |
 | (2) | No effect can be produced by just nothing at all. |
 | (3) | A circle of causes is impossible. |
 | (4) | Therefore, an effect must be produced by something else. (from 1, 2, and 3) |
 | (5) | There is no infinite regress in an essentially ordered series of causes. |
 
 | (5a) | It is not necessarily the case that a being possessing a causal power C possesses C in an imperfect way. |
-| --- | --- |
+| ---- | -------------------------------------------------------------------------------------------------------- |
 | (5b) | Therefore, it is possible that C is possessed without imperfection by some item. |
 | (5c) | If it is not possible for any item to possess C without dependence on some prior item, then it is not possible that there is any item that possesses C without imperfection (since dependence is a kind of imperfection). |
 | (5d) | Therefore, it is possible that some item possesses C without dependence on some prior item. (from 5b and 5c by modus tollens) |
@@ -81,17 +82,17 @@ With that distinction in mind, we can examine Scotus’s argument for the existe
 | (5h) | Therefore, something is a first agent (i.e., an agent that is not subsequent to any prior causes in an essentially ordered series—Scotus still has to prove that there is an agent that is not subsequent to any prior causes in an accidentally ordered series either. That’s what he does in step (6) below). (from 5f and 5g) |
 
 | (6) | It is not possible for there to be an accidentally ordered series of causes unless there is an essentially ordered series. |
-| --- | --- |
+| --- | -------------------------------------------------------------------------------------------------------------------------- |
 
 | (6a) | In an accidentally ordered series, each member of the series (except the first, if there is a first) comes into existence as a result of the causal activity of a prior member of the series. |
-| --- | --- |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | (6b) | That causal activity is exercised in virtue of a certain form. |
 | (6c) | Therefore, each member of the series depends on that form for its causal activity. |
 | (6d) | The form is not itself a member of the series. |
 | (6e) | Therefore, the accidentally ordered series is essentially dependent on a higher-order cause. |
 
 | (7) | Therefore, there is a first agent. (from 4, 5, and 6) |
-| --- | --- |
+| --- | ----------------------------------------------------- |
 
 Scotus then goes on to argue that there is an ultimate goal of activity (a being that is first in final causality), and a maximally excellent being (a being that is first in what Scotus calls “pre-eminence”).
 
@@ -195,7 +196,7 @@ But Scotus insists that mere intellectual appetite is not enough to guarantee fr
 
 These considerations illustrate two claims that Scotus makes consistently throughout his career. First, synchronic contingency is necessary for freedom. (See Dumont 1995 and MacDonald 1995 for an account of Scotus’s understanding of synchronic contingency and its historical background.)[^dumont-1995][^macdonald-1995] That is, for a volition to be free, the agent must, at the very moment of willing, have the power to will otherwise. Second, freedom is ultimately rooted in the will, not in the intellect. Aquinas had held that freedom is in the will as subject but in reason as cause: that is, the will is *what* is free but reason is *why* it’s free. For Scotus the will is free in its own right. These two claims are closely connected. “The will can be drawn freely to different things,” Aquinas had written, “in virtue of the fact that reason can have diverse conceptions of the good” (*ST* I-II.17.1 ad 2)—not, of course, synchronically, but diachronically. Scotus insists that the will does not depend on the intellect for its freedom. Freedom is not a byproduct of our power of thought and deliberation; it does not rest on the possibility that we can, over time, revise our thoughts about what is good. Freedom is intrinsic to the will itself, and in any moment of free choice the will can either accept or disregard the intellect’s judgment.
 
-Where Scotus is not so consistent is in his use of Anselm’s theory of the two affections of the will. Anselm had used the two affections to explain free choice, and in particular the primal angelic choice. The angels had both an affection for advantage—the motivation to chose whatever they thought would constitute or contribute to their happiness—and an affection for justice—the motivation to choose what is just, and to choose it for its own sake. Which of the two motivations they acted on was up to the angels themselves. (See [Anselm: Freedom and Sin](https://plato.stanford.edu/entries/anselm/#FreSin).) Although the two affections show up in various places in Scotus’s *Sentences* commentaries—and once in the *Notabilia Scoti*—his most extensive discussion always comes (not surprisingly) in Book II, d. 6, q. 2, where he investigates the fall of the angels. We have three versions of Scotus’s treatment of this question: first in the *Lectura*, then in the *Ordinatio*, and finally in the *Reportatio*. Scotus became progressively less Anselmian with each iteration (see King 2010)[^king-2010], and even the *Lectura* version is not wholeheartedly Anselmian, since Scotus identifies the angels’ primal sins—first excessive self-love, then an inordinate willing of happiness for themselves, and then, finally, rejection of God—without any appeal to the two affections. By the time we get to the *Reportatio*, nothing is left of Anselm’s two affections but the names: “the affection for the advantageous and the affection for justice are not distinct from the will, as if they were something added over and above it” (*Rep*. II d. 6 q. 2 n. 26; thanks to Garrett Smith for providing a critically edited text, a translation of which is linked into the Other Internet Resources section). When we speak of the affection for the advantageous, we are simply speaking of the will as intellectual appetite; when we speak of the affection for justice, we are simply speaking of the will as free.
+Where Scotus is not so consistent is in his use of Anselm’s theory of the two affections of the will. Anselm had used the two affections to explain free choice, and in particular the primal angelic choice. The angels had both an affection for advantage—the motivation to chose whatever they thought would constitute or contribute to their happiness—and an affection for justice—the motivation to choose what is just, and to choose it for its own sake. Which of the two motivations they acted on was up to the angels themselves. (See [Anselm: Freedom and Sin](../a/anselm.md).) Although the two affections show up in various places in Scotus’s *Sentences* commentaries—and once in the *Notabilia Scoti*—his most extensive discussion always comes (not surprisingly) in Book II, d. 6, q. 2, where he investigates the fall of the angels. We have three versions of Scotus’s treatment of this question: first in the *Lectura*, then in the *Ordinatio*, and finally in the *Reportatio*. Scotus became progressively less Anselmian with each iteration (see King 2010)[^king-2010], and even the *Lectura* version is not wholeheartedly Anselmian, since Scotus identifies the angels’ primal sins—first excessive self-love, then an inordinate willing of happiness for themselves, and then, finally, rejection of God—without any appeal to the two affections. By the time we get to the *Reportatio*, nothing is left of Anselm’s two affections but the names: “the affection for the advantageous and the affection for justice are not distinct from the will, as if they were something added over and above it” (*Rep*. II d. 6 q. 2 n. 26; thanks to Garrett Smith for providing a critically edited text, a translation of which is linked into the Other Internet Resources section). When we speak of the affection for the advantageous, we are simply speaking of the will as intellectual appetite; when we speak of the affection for justice, we are simply speaking of the will as free.
 
 ## References（引用注释）
 
@@ -211,23 +212,19 @@ Where Scotus is not so consistent is in his use of Anselm’s theory of the two 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=duns-scotus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/duns-scotus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=duns-scotus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/duns-scotus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=duns-scotus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/duns-scotus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=duns-scotus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/duns-scotus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Duns Scotus, [*Reportatio* IIA d. 6 q. 2](https://ethicascoti.com/Reportatio%20IIA%20d%206%20q%202.pdf), translated by Thomas Williams from critical edition by Garrett Smith.
-- Duns Scotus, [*Ordinatio*](https://www.aristotelophile.com/current.htm), translated by Peter Simpson, CUNY/Graduate Center.
-- [Duns Scotus Bibliography](https://abelard.hypotheses.org/scotus-bibliography), from 1950 to the present. This very valuable bibliography of work on Duns Scotus is maintained by Tobias Hoffmann.
-- [The Franciscan Archive: John Duns Scotus](http://www.franciscan-archive.org/scotus/). Offers Latin texts, translations, scholarly papers, and other resources.
-- [The Ethics of John Duns Scotus: Additional Translations](https://ethicascoti.com/additionaltranslations.html). Offers translations of some of Scotus’s ethical writings.
+* Duns Scotus, [*Reportatio* IIA d. 6 q. 2](https://ethicascoti.com/Reportatio%20IIA%20d%206%20q%202.pdf), translated by Thomas Williams from critical edition by Garrett Smith.
+* Duns Scotus, [*Ordinatio*](https://www.aristotelophile.com/current.htm), translated by Peter Simpson, CUNY/Graduate Center.
+* [Duns Scotus Bibliography](https://abelard.hypotheses.org/scotus-bibliography), from 1950 to the present. This very valuable bibliography of work on Duns Scotus is maintained by Tobias Hoffmann.
+* [The Franciscan Archive: John Duns Scotus](http://www.franciscan-archive.org/scotus/). Offers Latin texts, translations, scholarly papers, and other resources.
+* [The Ethics of John Duns Scotus: Additional Translations](https://ethicascoti.com/additionaltranslations.html). Offers translations of some of Scotus’s ethical writings.
 
 ## Related Entries
 
-analogy: medieval theories of | Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | conscience: medieval theories of | divine: illumination | free will | future contingents: medieval theories of | haecceity: medieval theories of | intentionality: medieval theories of | medieval philosophy | modality: medieval theories of | Ockham [Occam], William | practical reason: medieval theories of | relations: medieval theories of | universals: the medieval problem of
+[analogy: medieval theories of](../a/analogy-medieval.md) | [Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [conscience: medieval theories of](../c/conscience-medieval.md) | [divine: illumination](../i/illumination.md) | [free will](../f/freewill.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [haecceity: medieval theories of](../m/medieval-haecceity.md) | intentionality: medieval theories of | [medieval philosophy](../m/medieval-philosophy.md) | [modality: medieval theories of](../m/modality-medieval.md) | [Ockham \[Occam\], William](../o/ockham.md) | [practical reason: medieval theories of](../p/practical-reason-med.md) | [relations: medieval theories of](../r/relations-medieval.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 [^collatione-2016]: *Collatione Oxonienses*, ed. Guido Alliney and Marina Fedeli, 2016. Corpus Philosophorum Medii Aevi. Testi e Studi, 24.
 

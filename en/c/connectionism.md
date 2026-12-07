@@ -1,4 +1,5 @@
 # Connectionism
+
 **First published Sun May 18, 1997; substantive revision Fri Aug 16, 2019**
 
 *Buckner, Cameron, Garson, James*
@@ -171,11 +172,11 @@ The need for explainable deep nets is all the more pressing because of the disco
 
 Although deep learning has received an enormous amount of attention in computer science and from the popular press, there is surprisingly little published about it directly among philosophers (though this is beginning to change—Buckner 2018, 2019 [OIR]; Miracchi 2019; Shevlin & Halina 2019; and Zednik 2019 [OIR])[^buckner-2018][^miracchi-2019][^shevlin-2019]. However, there are rich opportunities for philosophical research on deep learning. Examples of some relevant questions include:
 
-- What kinds of explanation or justification are needed to satisfy our worries about the reliability of deep neural networks in practical applications? What results in deep net research would be needed to assure us that the relevant explanations or justifications are at hand?
-- Can deep nets serve as explanatory models of biological cognition in cognitive neuroscience? If so, what kind of scientific explanations do they provide? Are they mechanistic, functional, or non-causal in nature?
-- What are the prospects for new breakthroughs in deep net natural language processing, and what would it take for these to throw new light on the systematicity controversy?
-- Does deep learning research change the terms of the conflict between radical connectionists and those who claim that symbolic processing models are required to explain higher level cognitive functioning?
-- Do deep nets like AlphaZero vindicate classical empiricism about higher reasoning? Or must they ultimately replicate more human biases and domain-specific knowledge to reason in the way that humans do?
+* What kinds of explanation or justification are needed to satisfy our worries about the reliability of deep neural networks in practical applications? What results in deep net research would be needed to assure us that the relevant explanations or justifications are at hand?
+* Can deep nets serve as explanatory models of biological cognition in cognitive neuroscience? If so, what kind of scientific explanations do they provide? Are they mechanistic, functional, or non-causal in nature?
+* What are the prospects for new breakthroughs in deep net natural language processing, and what would it take for these to throw new light on the systematicity controversy?
+* Does deep learning research change the terms of the conflict between radical connectionists and those who claim that symbolic processing models are required to explain higher level cognitive functioning?
+* Do deep nets like AlphaZero vindicate classical empiricism about higher reasoning? Or must they ultimately replicate more human biases and domain-specific knowledge to reason in the way that humans do?
 
 ## References（引用注释）
 
@@ -183,28 +184,24 @@ Although deep learning has received an enormous amount of attention in computer 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=connectionism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/connectionism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=connectionism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/connectionism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=connectionism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/connectionism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=connectionism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/connectionism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bengio, Yoshua, Aaron Courville, and Pascal Vincent, 2014, “[Representation Learning: A Review and New Perspectives](http://arxiv.org/abs/1206.5538)”, manuscript at arXiv.org, original submission 2012.
-- Buckner, C., 2019, “[Deep Learning: A Philosophical Introduction](https://philsci-archive.pitt.edu/id/eprint/16326/contents)”, preprint at PhilSci Archives.
-- [Explainable Artificial Intelligence](https://www.darpa.mil/program/explainable-artificial-intelligence) (XAI), DARPA /I2O program.
-- Guest, Olivia and Bradley C. Love, 2019, “[Levels of Representation in a Deep Learning Model of Categorization](https://www.biorxiv.org/content/10.1101/626374v1)”, manuscript at bioRxiv.org.
-- Hendricks, Lisa Anne, Zeynep Akata, Marcus Rohrbach, Jeff Donahue, Bernt Schiele, and Trevor Darrell, 2016, “[Generating Visual Explanations](http://arxiv.org/abs/1603.08507)”, manuscript at arXiv.org, 28 March 2016.
-- Ilyas, Andrew, Shibani Santurkar, Dimitris Tsipras, Logan Engstrom, Brandon Tran, and Aleksander Madry, 2019, “[Adversarial Examples Are Not Bugs, They Are Features](http://arxiv.org/abs/1905.02175)”, manuscript at arXiv.org, 19 June 2019.
-- Lipton, Zachary C., 2016, “[The Mythos of Model Interpretability](https://arxiv.org/abs/1606.03490)”, manuscript at arXiv.org.
-- Zednik, Carlos, 2019, “[Solving the Black Box Problem: A General-Purpose Recipe for Explainable Artificial Intelligence](https://arxiv.org/abs/1903.04361)”, manuscript at arXiv.org.
-- Zhang, Chiyuan, Samy Bengio, Moritz Hardt, Benjamin Recht, and Oriol Vinyals, 2016, “[Understanding Deep Learning Requires Rethinking Generalization](https://arxiv.org/abs/1611.03530)”, manuscript at arXiv.org.
-- [Papers on Connectionism](https://philpapers.org/s/connectionism), search result fot the topic “connectionism” at philpapers.org.
+* Bengio, Yoshua, Aaron Courville, and Pascal Vincent, 2014, “[Representation Learning: A Review and New Perspectives](http://arxiv.org/abs/1206.5538)”, manuscript at arXiv.org, original submission 2012.
+* Buckner, C., 2019, “[Deep Learning: A Philosophical Introduction](https://philsci-archive.pitt.edu/id/eprint/16326/contents)”, preprint at PhilSci Archives.
+* [Explainable Artificial Intelligence](https://www.darpa.mil/program/explainable-artificial-intelligence) (XAI), DARPA /I2O program.
+* Guest, Olivia and Bradley C. Love, 2019, “[Levels of Representation in a Deep Learning Model of Categorization](https://www.biorxiv.org/content/10.1101/626374v1)”, manuscript at bioRxiv.org.
+* Hendricks, Lisa Anne, Zeynep Akata, Marcus Rohrbach, Jeff Donahue, Bernt Schiele, and Trevor Darrell, 2016, “[Generating Visual Explanations](http://arxiv.org/abs/1603.08507)”, manuscript at arXiv.org, 28 March 2016.
+* Ilyas, Andrew, Shibani Santurkar, Dimitris Tsipras, Logan Engstrom, Brandon Tran, and Aleksander Madry, 2019, “[Adversarial Examples Are Not Bugs, They Are Features](http://arxiv.org/abs/1905.02175)”, manuscript at arXiv.org, 19 June 2019.
+* Lipton, Zachary C., 2016, “[The Mythos of Model Interpretability](https://arxiv.org/abs/1606.03490)”, manuscript at arXiv.org.
+* Zednik, Carlos, 2019, “[Solving the Black Box Problem: A General-Purpose Recipe for Explainable Artificial Intelligence](https://arxiv.org/abs/1903.04361)”, manuscript at arXiv.org.
+* Zhang, Chiyuan, Samy Bengio, Moritz Hardt, Benjamin Recht, and Oriol Vinyals, 2016, “[Understanding Deep Learning Requires Rethinking Generalization](https://arxiv.org/abs/1611.03530)”, manuscript at arXiv.org.
+* [Papers on Connectionism](https://philpapers.org/s/connectionism), search result fot the topic “connectionism” at philpapers.org.
 
 ## Related Entries
 
-artificial intelligence | language of thought hypothesis | mental representation
+[artificial intelligence](../a/artificial-intelligence.md) | [language of thought hypothesis](../l/language-thought.md) | [mental representation](../m/mental-representation.md)
 
 [^aizawa-1994]: Aizawa, Kenneth, 1994, “Representations without Rules, Connectionism and the Syntactic Argument”, *Synthese*, 101(3): 465–492. doi:10.1007/BF01063898
 

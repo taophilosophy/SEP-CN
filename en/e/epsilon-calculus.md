@@ -1,4 +1,5 @@
 # The Epsilon Calculus
+
 **First published Fri May 3, 2002; substantive revision Thu Jul 18, 2024**
 
 *Avigad, Jeremy, Zach, Richard*
@@ -11,7 +12,7 @@ By the turn of the century David Hilbert and Henri Poincaré were recognized as 
 
 Following the publication of Russell’s paradox, Hilbert presented an address to the Third International Congress of Mathematicians in 1904, where, for the first time, he sketched his plan to provide a rigorous foundation for mathematics via syntactic consistency proofs. But he did not return to the subject in earnest until 1917, when he began a series of lectures on the foundations of mathematics with the assistance of Paul Bernays. Although Hilbert was impressed by the work of Russell and Whitehead in their *Principia Mathematica*, he became convinced that the logicist attempt to reduce mathematics to logic could not succeed, due in particular to the non-logical character of their axiom of reducibility. At the same time, he judged the intuitionistic rejection of the law of the excluded middle as unacceptable to mathematics. Therefore, in order to counter concerns raised by the discovery of the logical and set-theoretic paradoxes, a new approach was needed to justify modern mathematical methods.
 
-By the summer of 1920, Hilbert had formulated such an approach. First, modern mathematical methods were to be represented in formal deductive systems. Second, these formal systems were to be proved syntactically consistent, not by exhibiting a model or reducing their consistency to another system, but by a direct metamathematical argument of an explicit, “finitary” character. The approach became known as Hilbert’s program. The epsilon calculus was to provide the first component of this program, while his epsilon substitution method was to provide the second.
+By the summer of 1920, Hilbert had formulated such an approach. First, modern mathematical methods were to be represented in formal deductive systems. Second, these formal systems were to be proved syntactically consistent, not by exhibiting a model or reducing their consistency to another system, but by a direct metamathematical argument of an explicit, “finitary” character. The approach became known as [Hilbert’s program](../h/hilbert-program.md). The epsilon calculus was to provide the first component of this program, while his epsilon substitution method was to provide the second.
 
 The epsilon calculus is, in its most basic form, an extension of first-order predicate logic with an “epsilon operation” that picks out, for any true existential formula, a witness to the existential quantifier. The extension is conservative in the sense that it does not add any new first-order consequences. But, conversely, quantifiers can be defined in terms of the epsilons, so first-order logic can be understood in terms of quantifier-free reasoning involving the epsilon operation. It is this latter feature that makes the calculus convenient for the purpose of proving consistency. Suitable extensions of the epsilon calculus make it possible to embed stronger, quantificational theories of numbers and sets in quantifier-free calculi. Hilbert expected that it would be possible to demonstrate the consistency of such extensions.
 
@@ -23,18 +24,18 @@ This section will describe a version of the calculus corresponding to first-orde
 
 Let $L$ be a first-order language, which is to say, a list of constant, function, and relation symbols with specified arities. The set of epsilon terms and the set of formulae of $L$ are defined inductively, simultaneously, as follows:
 
-- Each constant of $L$ is a term.
-- Each variable is a term.
-- If $s$ and $t$ are terms, then $s = t$ is a formula.
-- If $s_1, \ldots, s_k$ are terms and $F$ is a $k$-ary function symbol of $L, F(s_1, \ldots, s_k)$ is a term.
-- If $s_1, \ldots, s_k$ are terms and $R$ is a $k$-ary relation symbol of $L, R(s_1, \ldots, s_k)$ is a formula.
-- If $A$ and $B$ are formulae, so are $(A \wedge B)$, $(A \vee B)$, $(A \rightarrow B)$, and $\neg A$.
-- If $A$ is a formula and $x$ is a variable, $\varepsilon x A$ is a term.
+* Each constant of $L$ is a term.
+* Each variable is a term.
+* If $s$ and $t$ are terms, then $s = t$ is a formula.
+* If $s_1, \ldots, s_k$ are terms and $F$ is a $k$-ary function symbol of $L, F(s_1, \ldots, s_k)$ is a term.
+* If $s_1, \ldots, s_k$ are terms and $R$ is a $k$-ary relation symbol of $L, R(s_1, \ldots, s_k)$ is a formula.
+* If $A$ and $B$ are formulae, so are $(A \wedge B)$, $(A \vee B)$, $(A \rightarrow B)$, and $\neg A$.
+* If $A$ is a formula and $x$ is a variable, $\varepsilon x A$ is a term.
 
 Parentheses may be dropped when there is no ambiguity. Substitution and the notions of free and bound variable, are defined in the usual way; in particular, the variable $x$ becomes bound in the term $\varepsilon x A$. The intended interpretation is that $\varepsilon x A$ denotes *some* $x$ satisfying $A$, if there is one. Thus, the epsilon terms are governed by the following axiom (Hilbert’s “transfinite axiom”): $$ A(x) \rightarrow A(\varepsilon x A) $$ In addition, the epsilon calculus includes a complete set of axioms governing the classical propositional connectives, and axioms governing the equality symbol. The only rules of the calculus are the following:
 
-- Modus ponens
-- Substitution: from $A(x)$, conclude $A(t)$, for any term $t.$
+* Modus ponens
+* Substitution: from $A(x)$, conclude $A(t)$, for any term $t.$
 
 Earlier forms of the epsilon calculus (such as that presented in Hilbert 1923)[^hilbert-1923] use a dual form of the epsilon operator, in which $\varepsilon x A$ returns a value *falsifying* $A(x)$. The version above was used in Ackermann’s dissertation (1924), and has become standard.
 
@@ -76,8 +77,8 @@ The second clause of the theorem below, in this particular instance, says that t
 
 More generally, suppose $A$ is any prenex formula, of the form $$ \mathbf{Q}_1 x_1 \ldots \mathbf{Q}_n x_n B(x_1, \ldots, x_n), $$ where $B$ is quantifier-free. Then $B$ is said to be the *matrix* of $A$, and an *instance of* $B$ is obtained by substituting terms in the language of $B$ for some of its variables. The *Herbrand normal form* $A^H$ of $A$ is obtained by
 
-- deleting each universal quantifier, and
-- replacing each universally quantified variable $x_i$ by $f_i (x_{i}^1,\ldots, x_{i}^{k(i)})$, where $x_{i}^1,\ldots, x_{i}^{k(i)}$ are the variables corresponding to the existential quantifiers preceding $\mathbf{Q}_i$ in $A$ (in order), and $f_i$ is a new function symbol designated for this role.
+* deleting each universal quantifier, and
+* replacing each universally quantified variable $x_i$ by $f_i (x_{i}^1,\ldots, x_{i}^{k(i)})$, where $x_{i}^1,\ldots, x_{i}^{k(i)}$ are the variables corresponding to the existential quantifiers preceding $\mathbf{Q}_i$ in $A$ (in order), and $f_i$ is a new function symbol designated for this role.
 
 When we refer to an *instance* of the matrix of $A^H$, we mean a formula that is obtained by substituting terms in the expanded language in the matrix of $A^H$. We can now state Hilbert and Bernays’s formulation of
 
@@ -85,8 +86,8 @@ When we refer to an *instance* of the matrix of $A^H$, we mean a formula that is
 
 (2) A prenex formula $A$ is derivable in the predicate calculus if and only if there is a disjunction $\bigvee_j B_j$ of instances of the matrix of $A$, such that $\bigvee_j B_j$ is a quasi-tautology, and $A$ is derivable from $\bigvee_j B_j$ using the following rules:
 
-- from $C_1 \vee \ldots \vee C_i (t) \vee \ldots \vee C_m$ conclude $C_1 \vee \ldots \vee \exists x C_i (x) \vee \ldots \vee C_m$ and
-- from $C_1 \vee \ldots \vee C_i (x) \vee \ldots \vee C_m$ conclude $C_1 \vee \ldots \vee \forall xC_i (x) \vee \ldots \vee C_m$ (if $x$ not in $C_j$ for $j \ne i)$,
+* from $C_1 \vee \ldots \vee C_i (t) \vee \ldots \vee C_m$ conclude $C_1 \vee \ldots \vee \exists x C_i (x) \vee \ldots \vee C_m$ and
+* from $C_1 \vee \ldots \vee C_i (x) \vee \ldots \vee C_m$ conclude $C_1 \vee \ldots \vee \forall xC_i (x) \vee \ldots \vee C_m$ (if $x$ not in $C_j$ for $j \ne i)$,
 
 as well as the idempotence of $\vee$ (from $C \vee C \vee D$ conclude $C \vee D)$.
 
@@ -102,8 +103,8 @@ A striking application of Herbrand’s theorem and related methods is found in L
 
 As noted above, historically, the primary interest in the epsilon calculus was as a means to obtaining consistency proofs. Hilbert’s lectures from 1917–1918 already note that one can easily prove the consistency of propositional logic, by taking propositional variables and formulae to range over truth values 0 and 1, and interpreting the logical connectives as the corresponding arithmetic operations. Similarly, one can prove the consistency of predicate logic (or the pure epsilon calculus), by specializing to interpretations where the universe of discourse has a single element. These considerations suggest the following more general program for proving consistency:
 
-- Extend the epsilon calculus in such a way as to represent larger portions of mathematics.
-- Show, using finitary methods, that each proof in the extended system has a consistent interpretation.
+* Extend the epsilon calculus in such a way as to represent larger portions of mathematics.
+* Show, using finitary methods, that each proof in the extended system has a consistent interpretation.
 
 For example, consider the language of arithmetic, with symbols for $0$, $1$, $+$, $\times$, $\lt$. Along with quantifier-free axioms defining the basic symbols, one can specify that the epsilon terms $\varepsilon x A(x)$ picks out the least value satisfying $A$, if there is one, with the following axiom: $$ \tag{*} A(x) \rightarrow A(\varepsilon x A(x)) \wedge \varepsilon x A(x) \le x $$ The result is a system that is strong enough to interpret first-order (Peano) arithmetic. Alternatively, one can take the epsilon symbol to satisfy the following axiom: $$ A(y) \rightarrow A(\varepsilon x A(x)) \wedge \varepsilon x A(x) \ne y + 1. $$
 
@@ -113,9 +114,9 @@ Suppose we wish to show that the system above is consistent; in other words, we 
 
 Hilbert’s *epsilon substitution method* can be described, roughly, as follows:
 
-- Given a finite set of axioms, start by interpreting all epsilon terms as 0.
-- Find an instance of the axiom (\*) above that is false under the interpretation. This can only happen if one has a term t such that $A(t)$ is true in the interpretation, but either $A(\varepsilon x A(x))$ is false or the value of $t$ is smaller than the value of $\varepsilon x A(x)$.
-- “Repair” the assignment by assigning to $\varepsilon x A(x)$ the value of $t$, and repeat the process.
+* Given a finite set of axioms, start by interpreting all epsilon terms as 0.
+* Find an instance of the axiom (\*) above that is false under the interpretation. This can only happen if one has a term t such that $A(t)$ is true in the interpretation, but either $A(\varepsilon x A(x))$ is false or the value of $t$ is smaller than the value of $\varepsilon x A(x)$.
+* “Repair” the assignment by assigning to $\varepsilon x A(x)$ the value of $t$, and repeat the process.
 
 A finitary consistency proof is obtained once it is shown in a finitarily acceptable manner that this process of successive “repairs” terminates. If it does, all critical formulas are true formulas without epsilon-terms.
 
@@ -129,7 +130,7 @@ Ackermann’s procedure applied to a system of second-order arithmetic, in which
 
 Even though Ackermann’s attempts at a consistency proof for second-order arithmetic were unsuccessful, they provided a clearer understanding of the use of second-order epsilon terms in the formalization of mathematics. Ackermann used second-order epsilon terms $\varepsilon f\ A(f)$, where $f$ is a function variable. In analogy with the first-order case, $\varepsilon f\ A(f)$ is a function for which $A(f)$ is true, e.g., $\varepsilon f (x + f(x) = 2x)$ is the identity function $f(x) = x$. Again in analogy with the first-order case, one can use second-order epsilons to interpret second-order quantifiers. In particular, for any second-order formula $A(x)$ one can find a term $t(x)$ such that $$ A(x) \leftrightarrow t(x) = 1 $$ is derivable in the calculus (the formula $A$ may have other free variables, in which case these appear in the term $t$ as well). One can then use this fact to interpret *comprehension* principles. In a language with function symbols, these take the form $$ \exists f \forall x (A(x) \leftrightarrow f(x) = 1) $$ for an arbitrary formula $A(x)$. Comprehension is more commonly expressed in terms of set variables, in which case it takes the form $$ \exists Y \forall x (A(x) \leftrightarrow x \in Y), $$ asserting that every second order formula, with parameters, defines a set.
 
-*Analysis*, or *second-order arithmetic*, is the extension of first-order arithmetic with the comprehension schema for arbitrary second-order formulae. The theory is *impredicative* in that it allows one to define sets of natural numbers using quantifiers that range over the entire universe of sets, including, implicitly, the set being defined. One can obtain *predicative* fragments of this theory by restricting the type of formulae allowed in the comprehension axiom. For example, the restriction discussed in connection with Ackermann above corresponds to the *arithmetic comprehension schema*, in which formulae do not involve second-order quantifiers. There are various ways of obtaining stronger fragments of analysis that are nonetheless predicatively justified. For example, one obtains *ramified analysis* by associating an ordinal rank to set variables; roughly, in the definition of a set of a given rank, quantifiers range only over sets of lower rank, i.e., those whose definitions are logically prior.
+[*Analysis*](../p/proof-theory.md), or *second-order arithmetic*, is the extension of first-order arithmetic with the comprehension schema for arbitrary second-order formulae. The theory is *impredicative* in that it allows one to define sets of natural numbers using quantifiers that range over the entire universe of sets, including, implicitly, the set being defined. One can obtain *predicative* fragments of this theory by restricting the type of formulae allowed in the comprehension axiom. For example, the restriction discussed in connection with Ackermann above corresponds to the *arithmetic comprehension schema*, in which formulae do not involve second-order quantifiers. There are various ways of obtaining stronger fragments of analysis that are nonetheless predicatively justified. For example, one obtains *ramified analysis* by associating an ordinal rank to set variables; roughly, in the definition of a set of a given rank, quantifiers range only over sets of lower rank, i.e., those whose definitions are logically prior.
 
 *Further Reading*. Hilbert’s and Ackermann’s early proofs are discussed in Zach 2003; 2004. Von Neumann’s proof is the topic of Bellotti 2016. Ackermann’s 1940 proof is discussed in Hilbert & Bernays 1970, and Wang 1963. A modern presentation is given by Moser 2006. An early application of epsilon substitution is the no-counterexample interpretation (Kreisel 1951)[^kreisel-1951].
 
@@ -137,7 +138,7 @@ Even though Ackermann’s attempts at a consistency proof for second-order arith
 
 In this section we discuss the development of the epsilon-substitution method for obtaining consistency results for strong systems; these results are of a mathematical nature. We cannot, unfortunately, discuss the details of the proofs here but would like to indicate that the epsilon-substitution method did not die with Hilbert’s program, and that a significant amount of current research is carried out in epsilon-formalisms.
 
-Gentzen’s consistency proofs for arithmetic launched a field of research known as *ordinal analysis*, and the program of measuring the strength of mathematical theories using ordinal notations is still pursued today. This is particularly relevant to the *extended Hilbert’s program*, where the goal is to justify classical mathematics relative to constructive, or quasi-constructive, systems. Gentzen’s methods of cut-elimination (and extensions to infinitary logic developed by Paul Lorentzen, Petr Novikov, and Kurt Schütte) have, in large part, supplanted epsilon substitution methods in these pursuits. But epsilon calculus methods provide an alternative approach, and there is still active research on ways to extend Hilbert-Ackermann methods to stronger theories. The general pattern remains the same:
+[Gentzen’s consistency proofs for arithmetic](../p/proof-theory.md) launched a field of research known as *ordinal analysis*, and the program of measuring the strength of mathematical theories using ordinal notations is still pursued today. This is particularly relevant to the *extended Hilbert’s program*, where the goal is to justify classical mathematics relative to constructive, or quasi-constructive, systems. Gentzen’s methods of cut-elimination (and extensions to infinitary logic developed by Paul Lorentzen, Petr Novikov, and Kurt Schütte) have, in large part, supplanted epsilon substitution methods in these pursuits. But epsilon calculus methods provide an alternative approach, and there is still active research on ways to extend Hilbert-Ackermann methods to stronger theories. The general pattern remains the same:
 
 1. Embed the theory under investigation in an appropriate epsilon calculus.
 2. Describe a process for updating assignments to the epsilon terms.
@@ -151,7 +152,7 @@ Some first steps have been taken in using the epsilon substitution method in the
 
 A variation on step 3 above involves showing that the normalization procedure is not sensitive to the choice of updates, which is to say, *any* sequence of updates terminates. This is called *strong normalization.* Mints 1996 has shown that many of the procedures considered have this stronger property.
 
-In addition to the traditional, foundational branch of proof theory, today there is a good deal of interest in *structural proof theory*, a branch of the subject that focuses on logical deductive calculi and their properties. This research is closely linked with issues relevant to computer science, having to do with automated deduction, functional programming, and computer aided verification. Here, too, Gentzen-style methods tend to dominate (see again the entry on proof theory). But the epsilon calculus can also provide valuable insights; cf. for example Aguilera & Baaz 2019, or the discussion of Herbrand’s theorem above.
+In addition to the traditional, foundational branch of proof theory, today there is a good deal of interest in *structural proof theory*, a branch of the subject that focuses on logical deductive calculi and their properties. This research is closely linked with issues relevant to computer science, having to do with automated deduction, functional programming, and computer aided verification. Here, too, Gentzen-style methods tend to dominate (see again the [entry on proof theory](../p/proof-theory.md)). But the epsilon calculus can also provide valuable insights; cf. for example Aguilera & Baaz 2019, or the discussion of Herbrand’s theorem above.
 
 Aside from the investigations of the epsilon calculus in proof theory, two applications should be mentioned. One is the use of epsilon notation in Bourbaki’s *Theorie des ensembles* (1958). The second, of perhaps greater current interest, is the use of the epsilon-operator in the theorem-proving systems [HOL](https://www.cl.cam.ac.uk/Research/HVG/HOL/) and [Isabelle](https://www.cl.cam.ac.uk/Research/HVG/Isabelle/), where the expressive power of epsilon-terms yields significant practical advantages.
 
@@ -204,21 +205,17 @@ Meyer Viol’s papers 1995a, 1995b contain further proof- and model-theoretic st
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epsilon-calculus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epsilon-calculus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epsilon-calculus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epsilon-calculus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epsilon-calculus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epsilon-calculus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epsilon-calculus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epsilon-calculus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Epsilon Calculi](http://www.utm.edu/research/iep/e/ep-calc.htm) by B. Hartley Slater (Internet Encyclopedia of Philosophy).
+* [Epsilon Calculi](http://www.utm.edu/research/iep/e/ep-calc.htm) by B. Hartley Slater (Internet Encyclopedia of Philosophy).
 
 Please contact the authors with further suggestions.
 
 ## Related Entries
 
-anaphora | finitism | Hilbert, David | Hilbert, David: program in the foundations of mathematics | logic: classical | mathematics, philosophy of | proof theory | quantifiers and quantification | theoretical terms in science
+[anaphora](../a/anaphora.md) | finitism | Hilbert, David | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [logic: classical](../l/logic-classical.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [proof theory](../p/proof-theory.md) | [quantifiers and quantification](../q/quantification.md) | [theoretical terms in science](../t/theoretical-terms-science.md)
 
 [^aguilera-2019]: Aguilera, J.P., and M. Baaz, 2019, ‘Unsound inferences make proofs shorter’. *Journal of Symbolic Logic*, 84: 102–122.
 

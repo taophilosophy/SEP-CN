@@ -1,4 +1,5 @@
 # Democritus
+
 **First published Sun Aug 15, 2004; substantive revision Sat Jan 7, 2023**
 
 *Berryman, Sylvia*
@@ -11,7 +12,7 @@ According to ancient reports, Democritus was born about 460 BCE (thus, he was a 
 
 The work of Democritus has survived only in secondhand reports, sometimes unreliable or conflicting: the reasoning behind the positions taken often needs to be reconstructed. Much of the best evidence is that reported by Aristotle, who regarded him as an important rival in natural philosophy. Aristotle wrote a monograph on Democritus, of which only a few passages quoted in other sources have survived. Democritus seems to have taken over and systematized the views of Leucippus, of whom little is known. Although it is possible to distinguish some contributions as those of Leucippus, the overwhelming majority of reports refer either to both figures, or to Democritus alone; the developed atomist system is often regarded as essentially Democritus’.
 
-Diogenes Laertius lists a large number of works by Democritus on many fields, including ethics, physics, mathematics, music and cosmology. Two works, the *Great World System* and the *Little World System* (see the entry on doxography of ancient philosophy), are sometimes ascribed to Democritus, although Theophrastus reports that the former is by Leucippus (DK 68A33). There is more uncertainty concerning the authenticity of the reports of Democritus’ ethical sayings. Two collections of sayings are recorded in the fifth-century anthology of Stobaeus, one ascribed to Democritus and another ascribed to an otherwise unknown philosopher ‘Democrates’. DK accepts both as relating to Democritus, but the authenticity of sayings in both collections is a matter of scholarly discussion, as is the relationship between Democritus’ atomism and his ethics.
+Diogenes Laertius lists a large number of works by Democritus on many fields, including ethics, physics, mathematics, music and cosmology. Two works, the *Great World System* and the *Little World System* (see the entry on [doxography of ancient philosophy](../d/doxography-ancient.md)), are sometimes ascribed to Democritus, although Theophrastus reports that the former is by Leucippus (DK 68A33). There is more uncertainty concerning the authenticity of the reports of Democritus’ ethical sayings. Two collections of sayings are recorded in the fifth-century anthology of Stobaeus, one ascribed to Democritus and another ascribed to an otherwise unknown philosopher ‘Democrates’. DK accepts both as relating to Democritus, but the authenticity of sayings in both collections is a matter of scholarly discussion, as is the relationship between Democritus’ atomism and his ethics.
 
 ## 2. Atomist Doctrine
 
@@ -101,19 +102,15 @@ For the reception and subsequent history of Democritean atomism, see the related
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=democritus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/democritus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=democritus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/democritus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=democritus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/democritus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=democritus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/democritus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Translation of S. Luria’s *Demokrit*](https://oxford.academia.edu/ChristopherTaylor), by C.C.W. Taylor (must be registered at academia.edu).
+* [Translation of S. Luria’s *Demokrit*](https://oxford.academia.edu/ChristopherTaylor), by C.C.W. Taylor (must be registered at academia.edu).
 
 ## Related Entries
 
-atomism: ancient | doxography of ancient philosophy | Epicurus | Leucippus | Lucretius | Melissus | Parmenides | Zeno of Elea | Zeno of Elea: Zeno’s paradoxes
+[atomism: ancient](../a/atomism-ancient.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Epicurus](../e/epicurus.md) | [Leucippus](../l/leucippus.md) | [Lucretius](../l/lucretius.md) | Melissus | [Parmenides](../p/parmenides.md) | [Zeno of Elea](../z/zeno-elea.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 ### Acknowledgments
 

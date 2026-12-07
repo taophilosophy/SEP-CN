@@ -1,4 +1,5 @@
 # Alienation
+
 **First published Thu Aug 30, 2018; substantive revision Thu Oct 6, 2022**
 
 *Leopold, David*
@@ -100,7 +101,7 @@ Subjective alienation is sometimes disparaged – treated, for example, as conce
 This distinction between subjective and objective alienation can give us a useful diagnostic schema. Let us assume—no doubt controversially—that all combinations of these two forms of alienation are possible. That gives us four social outcomes to discuss:
 
 > | Social Situation: | Subjective Alienation: | Objective Alienation: |
-> | --- | --- | --- |
+> | ----------------- | ---------------------- | --------------------- |
 > | (i) | ◼ | ◼ |
 > | (ii) | ◻ | ◼ |
 > | (iii) | ◼ | ◻ |
@@ -222,11 +223,7 @@ My aim here is not to make significant progress in resolving any of these empiri
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alienation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alienation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alienation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alienation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alienation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alienation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alienation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alienation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -234,7 +231,7 @@ My aim here is not to make significant progress in resolving any of these empiri
 
 ## Related Entries
 
-existentialism | feminist philosophy, topics: perspectives on class and work | Hegel, Georg Wilhelm Friedrich | Marx, Karl | Rousseau, Jean Jacques | socialism
+[existentialism](../e/existentialism.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Marx, Karl](../m/marx.md) | [Rousseau, Jean Jacques](../r/rousseau.md) | [socialism](../s/socialism.md)
 
 ### Acknowledgments
 

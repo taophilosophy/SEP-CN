@@ -1,4 +1,5 @@
 # Albert Camus
+
 **First published Thu Oct 27, 2011; substantive revision Mon Dec 13, 2021**
 
 *Aronson, Ronald*
@@ -205,21 +206,17 @@ Reference marks are given for cited English translations.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=camus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/camus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=camus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/camus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=camus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/camus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=camus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/camus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Camus Studies Association](http://www.clas.ufl.edu/users/gaycros/Camus.htm)
-- [The Albert Camus Society of the UK](http://www.camus-society.com/)
-- Ovid, “[Heroides](http://www.poetryintranslation.com/PITBR/Latin/Heroides1-7.htm)”, trans. A. S. Kline
+* [The Camus Studies Association](http://www.clas.ufl.edu/users/gaycros/Camus.htm)
+* [The Albert Camus Society of the UK](http://www.camus-society.com/)
+* Ovid, “[Heroides](http://www.poetryintranslation.com/PITBR/Latin/Heroides1-7.htm)”, trans. A. S. Kline
 
 ## Related Entries
 
-aesthetics: existentialist | existentialism | Husserl, Edmund | life: meaning of | Nietzsche, Friedrich | phenomenology | Sartre, Jean-Paul | suicide
+[aesthetics: existentialist](../a/aesthetics-existentialist.md) | [existentialism](../e/existentialism.md) | [Husserl, Edmund](../h/husserl.md) | [life: meaning of](../l/life-meaning.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md) | [suicide](../s/suicide.md)
 
 ## Notes（原文脚注）
 

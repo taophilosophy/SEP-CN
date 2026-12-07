@@ -1,9 +1,10 @@
 # Ernst Mach
+
 **First published Tue Sep 15, 2026**
 
 *Gori, Pietro, Guzzardi, Luca*
 
-[*Editor’s Note: The following new entry by Pietro Gori and Luca Guzzardi replaces the [former entry](https://plato.stanford.edu/archives/sum2026/entries/ernst-mach/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Pietro Gori and Luca Guzzardi replaces the [former entry](../e/ernst-mach.md) on this topic by the previous author.*]
 
 The work of Ernst Mach (1838–1916) has been influential in physics, physiological psychology, and philosophy, shaping debates on both the foundations of physics and the nature and scope of scientific knowledge. Trained and active primarily as an experimental physicist, Mach conducted significant research on acoustics, shock waves, and the physiology of the sense organs, as well as on problems concerning motion, space, and measurement. In physics, the speed of sound famously bears his name, as he was the first to systematically study supersonic motion. Moreover, his critique of Newtonian ideas of absolute space and time inspired the young Einstein, who credited Mach as the philosophical forerunner of relativity theory. Ranging from experimental studies of perception to analyses of mechanical concepts, Mach’s scientific inquiries formed the empirical basis of a broader epistemological program concerned with the analysis of experience and the conceptual structure of science.
 
@@ -177,22 +178,18 @@ The phenomenalist received view was challenged in the early 1970s, when the publ
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ernst-mach). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ernst-mach/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ernst-mach&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ernst-mach/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ernst-mach" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ernst-mach/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ernst-mach&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ernst-mach/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Pojman, Paul, “Ernst Mach”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/ernst-mach/](https://plato.stanford.edu/archives/sum2026/entries/ernst-mach/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ernst-mach).]
-- [Ernst Mach’s Archives](https://www.deutsches-museum.de/forschung/archiv/nachlaesse/nachlass/m/mach-ernst), catalogued by [Wilhelm Füßl and Margrit Prussat](https://www.deutsches-museum.de/museum/verlag/publikation/der-wissenschaftliche-nachlass-von-ernst-mach); [Der wissenschaftliche Nachlass von Ernst Mach (1838-1916)](https://www.deutsches-museum.de/museum/verlag/publikation/der-wissenschaftliche-nachlass-von-ernst-mach).
-- [Complete bibliography of Ernst Mach’s Publications 1860–1916](https://web.archive.org/web/20240313175621/https:/homepage.univie.ac.at/peter.mahr/2016.1.html), by Peter Mahr, 2016, University of Vienna, available at the Internet Archive.
-- [Exposition “Licht und Schatten. Ernst Mach, Ludwig Mach”](https://blog.deutsches-museum.de/2017/01/13/licht-und-schatten), Deutsches Museum Munich, 2017
+* Pojman, Paul, “Ernst Mach”, *Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/ernst-mach/](../e/ernst-mach.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ernst-mach).]
+* [Ernst Mach’s Archives](https://www.deutsches-museum.de/forschung/archiv/nachlaesse/nachlass/m/mach-ernst), catalogued by [Wilhelm Füßl and Margrit Prussat](https://www.deutsches-museum.de/museum/verlag/publikation/der-wissenschaftliche-nachlass-von-ernst-mach); [Der wissenschaftliche Nachlass von Ernst Mach (1838-1916)](https://www.deutsches-museum.de/museum/verlag/publikation/der-wissenschaftliche-nachlass-von-ernst-mach).
+* [Complete bibliography of Ernst Mach’s Publications 1860–1916](https://web.archive.org/web/20240313175621/https:/homepage.univie.ac.at/peter.mahr/2016.1.html), by Peter Mahr, 2016, University of Vienna, available at the Internet Archive.
+* [Exposition “Licht und Schatten. Ernst Mach, Ludwig Mach”](https://blog.deutsches-museum.de/2017/01/13/licht-und-schatten), Deutsches Museum Munich, 2017
 
 ## Related Entries
 
-Carnap, Rudolf | Darwinism | Ehrenfels, Christian von | Einstein, Albert: philosophy of science | epistemology: evolutionary | evolution: from the *Origin of Species* to the *Descent of Man* | Fechner, Gustav Theodor | Feyerabend, Paul | idealism | Kant, Immanuel | laws of nature | neutral monism | Newton, Isaac: views on space, time, and motion | perception: the contents of | Popper, Karl | pragmatism | realism | Schlick, Moritz | scientific method | scientific realism | space and time: absolute and relational space and motion, post-Newtonian theories | Stumpf, Carl | thought experiments | Vienna Circle
+[Carnap, Rudolf](../c/carnap.md) | [Darwinism](../d/darwinism.md) | [Ehrenfels, Christian von](../e/ehrenfels.md) | [Einstein, Albert: philosophy of science](../e/einstein-philscience.md) | [epistemology: evolutionary](../e/epistemology-evolutionary.md) | [evolution: from the *Origin of Species* to the *Descent of Man*](../o/origin-descent.md) | [Fechner, Gustav Theodor](../f/fechner.md) | [Feyerabend, Paul](../f/feyerabend.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [laws of nature](../l/laws-of-nature.md) | [neutral monism](../n/neutral-monism.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md) | [perception: the contents of](../p/perception-contents.md) | [Popper, Karl](../p/popper.md) | [pragmatism](../p/pragmatism.md) | [realism](../r/realism.md) | [Schlick, Moritz](../s/schlick.md) | [scientific method](../s/scientific-method.md) | [scientific realism](../s/scientific-realism.md) | [space and time: absolute and relational space and motion, post-Newtonian theories](../s/spacetime-theories.md) | [Stumpf, Carl](../s/stumpf.md) | [thought experiments](../t/thought-experiment.md) | [Vienna Circle](../v/vienna-circle.md)
 
 [^ernst-mach-1860]: 1860, “Über die Änderung des Tones und der Farbe durch Bewegung”, *Sitzungsberichte* *der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-naturwissenschaftliche Classe*, 41: 543–560.
 

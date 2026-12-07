@@ -1,4 +1,5 @@
 # Benedetto Croce
+
 **First published Mon Nov 23, 2026**
 
 *Bellamy, Richard, Kemp, Gary*
@@ -285,24 +286,20 @@ Four abbreviations are used for citations in the above text:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=croce). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/croce/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=croce&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/croce/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=croce" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/croce/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=croce&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/croce/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Fondazione Biblioteca Benedetto Croce](http://www.fondazionebenedettocroce.it).
-- [È online la bibliografia crociana (1882–1963) di Silvano Borsari](https://www.iiss.it/e-online-la-bibliografia-crociana-1882-1963-di-silvano-borsari/), Napoli, Istituto italiano per gli studi storici, 1964
+* [Fondazione Biblioteca Benedetto Croce](http://www.fondazionebenedettocroce.it).
+* [È online la bibliografia crociana (1882–1963) di Silvano Borsari](https://www.iiss.it/e-online-la-bibliografia-crociana-1882-1963-di-silvano-borsari/), Napoli, Istituto italiano per gli studi storici, 1964
 
 ## Related Entries
 
-aesthetic experience | art, definition of | autocracy | Collingwood, Robin George | Hegel, Georg Wilhelm Friedrich | history and historiography, philosophy of | idealism | Kant, Immanuel | liberalism | Marx, Karl | Vico, Giambattista
+[aesthetic experience](../a/aesthetic-experience.md) | [art, definition of](../a/art-definition.md) | autocracy | [Collingwood, Robin George](../c/collingwood.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [history and historiography, philosophy of](../h/history.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [liberalism](../l/liberalism.md) | [Marx, Karl](../m/marx.md) | [Vico, Giambattista](../v/vico.md)
 
 ### Acknowledgments
 
-This entry includes, in section 1.3, a revised and edited version of Gary Kemp’s, former entry “Croce’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/croce-aesthetics/](https://plato.stanford.edu/archives/win2025/entries/croce-aesthetics/)>.
+This entry includes, in section 1.3, a revised and edited version of Gary Kemp’s, former entry “Croce’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/croce-aesthetics/](../c/croce-aesthetics.md)>.
 
 [^opere-1902]: The *Opere di Benedetto Croce* published by Laterza of Bari from 1902–55, and organised according to Croce’s own plan and consisting of the last editions of each book as approved by the author, comes to 53 vols. The best bibliography of these works and their various editions is Silvano Borsari, *L’opera di Benedetto Croce. Bibliografia*, Napoli, Istituto italiano per gli studi storici, 1964. To these works can be added his voluminous correspondance with Gentile, Sorel and other major figures of the time, which are still in the process of publication by a variety of different publishers. The National Edition of his works, involving a full scholarly apparatus, has at the time of writing reached 29 volumes. Various digital resources are available from the web site of the Library of the Croce Foundation, including a link to an on line version of Borsari’s bibliography -- see the Other Internet Resources section below.
 

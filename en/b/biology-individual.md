@@ -1,4 +1,5 @@
 # Biological Individuals
+
 **First published Thu Aug 9, 2007; substantive revision Wed Jan 17, 2024**
 
 *Wilson, Robert A., Barker, Matthew J.*
@@ -11,10 +12,10 @@ The biological world contains an incredibly diverse variety of individuals. At t
 
 What we will call the *Focal Question*—what are biological individuals?—can be paraphrased in a number of ways:
 
-- What constitutes being a biological individual?
-- What makes something a biological individual?
-- What is the nature of the category *biological individual*?
-- What is the best explicative definition of the term “biological individual”?
+* What constitutes being a biological individual?
+* What makes something a biological individual?
+* What is the nature of the category *biological individual*?
+* What is the best explicative definition of the term “biological individual”?
 
 In the rapidly expanding literature on biological individuals (cf. Hull 1992 with Guay & Pradeu 2016a, 2016b, and Lidgard & Nyhart 2017b)[^guay-2016a][^guay-2016b][^hull-1992][^lidgard-2017b][^pradeu-2016a][^pradeu-2016b], such questions take *biological individual* as a general category that may subsume several kinds of biological individual (e.g., evolutionary, developmental, genetic, metabolic; cf. Okasha forthcoming).
 
@@ -70,8 +71,8 @@ This should occasion no surprise, since, as section 1 indicated, organisms have 
 
 So one way in which the traditional focus on organisms can hinder us in thinking about biological individuals is if, by equating the two, there is too little attention focused on biological individuals that are not organisms. But hindrance here could take a different form, as some have argued. One might think that a focus on organisms, particularly those identified at the ground level of common sense, commits not just this kind of error of omission, but also proves *positively misleading* about what biological individuals are. Consider two positions that challenge the privileging of organisms in discussions of The Focal Question:
 
-- *Microbialism*: Understanding the living world requires focusing on *collaborations* between macrobes and a variety of microbes (e.g., viruses, prions, plasmids, symbionts), taking seriously the idea that the biological individuals identified at the ground level of common sense constitute a small part of that world (Dupré & O’Malley 2007, 2009)[^dupré-2007][^dupré-2009].
-- *Eliminativism:* Far from being *paradigmatic* biological individuals, organisms may be marginal or unusual special cases of biological individuals and should be eliminated from our ontology (Haber 2013, Okasha 2011)[^haber-2013][^okasha-2011].
+* *Microbialism*: Understanding the living world requires focusing on *collaborations* between macrobes and a variety of microbes (e.g., viruses, prions, plasmids, symbionts), taking seriously the idea that the biological individuals identified at the ground level of common sense constitute a small part of that world (Dupré & O’Malley 2007, 2009)[^dupré-2007][^dupré-2009].
+* *Eliminativism:* Far from being *paradigmatic* biological individuals, organisms may be marginal or unusual special cases of biological individuals and should be eliminated from our ontology (Haber 2013, Okasha 2011)[^haber-2013][^okasha-2011].
 
 Microbialism has been part and parcel of Dupré and O’Malley’s plaint against the *macrobist bias* in the philosophy of biology and the positive case they have made for the significance of the microbial world for reconceptualizing biological individuals (O’Malley 2014, 2015; O’Malley, Simpson, & Roger 2013; Dupré 2010)[^dupré-2010][^o’malley-2014][^o’malley-2015][^o’malley-2013]. One direction that this has been taken is Dupré’s (2012)[^dupré-2012] *promiscuous individualism* (for the relationship between this view and processualism, see Morgan 2022: 616–617)[^morgan-2022].
 
@@ -135,9 +136,9 @@ So far some of the pluralistic directions that discussions of Distinctions and C
 
 Pepper and Herron pose the question of whether any given biological individual is an organism, a part of an organism, or a group of organisms. Consider then a framework that holds that biological individuals include exactly:
 
-- *organisms* (such as wasps and whales)
-- some *parts* of organisms (such as placentas and plasmids) and
-- some *groups* of organisms (such as zebra lineages and colonies of bacteria).
+* *organisms* (such as wasps and whales)
+* some *parts* of organisms (such as placentas and plasmids) and
+* some *groups* of organisms (such as zebra lineages and colonies of bacteria).
 
 Figure 2 depicts this framework visually.
 
@@ -264,7 +265,7 @@ Figure 6 completes this running visual summary of conceptual space that biologic
 *Regions with their examples*
 
 | region | example |
-| --- | --- |
+| ------ | ------- |
 | 1 | Fruit fly |
 | 2 | Gene |
 | 3 | Eusocial insect colony |
@@ -339,24 +340,20 @@ Fifth, many authors have recognized that whatever trends or tendencies there are
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=biology-individual). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/biology-individual/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=biology-individual&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/biology-individual/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=biology-individual" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/biology-individual/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=biology-individual&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/biology-individual/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Society for the History, Philosophy, and Social Studies of Biology](http://ishpssb.org/).
-- [History and Philosophy of Biology Resources](http://www.rlm.net/philbio.html), by Roberta Millstein.
-- [Philosophy, Theory, and Practice in Biology](https://www.ptpbio.org/), edited by Chris Elliott, Jonathan Kaplan, Joanna Masel, and Roberta Millstein.
-- [Biology and Philosophy](https://link.springer.com/journal/10539), Editor-in-chief Michael Weisberg.
-- [Studies in the History and Philosophy of Science Part C](https://www.journals.elsevier.com/studies-in-history-and-philosophy-of-science-part-c-studies-in-history-and-philosophy-of-biological-and-biomedical-sciences), general editor Rachel Ankeny.
-- [Philosophy of Biology Graduate Programs](http://philbio.net/Main_Page), an editable wiki by Shawn Miller.
+* [International Society for the History, Philosophy, and Social Studies of Biology](http://ishpssb.org/).
+* [History and Philosophy of Biology Resources](http://www.rlm.net/philbio.html), by Roberta Millstein.
+* [Philosophy, Theory, and Practice in Biology](https://www.ptpbio.org/), edited by Chris Elliott, Jonathan Kaplan, Joanna Masel, and Roberta Millstein.
+* [Biology and Philosophy](https://link.springer.com/journal/10539), Editor-in-chief Michael Weisberg.
+* [Studies in the History and Philosophy of Science Part C](https://www.journals.elsevier.com/studies-in-history-and-philosophy-of-science-part-c-studies-in-history-and-philosophy-of-biological-and-biomedical-sciences), general editor Rachel Ankeny.
+* [Philosophy of Biology Graduate Programs](http://philbio.net/Main_Page), an editable wiki by Shawn Miller.
 
 ## Related Entries
 
-altruism: biological | Aristotle, General Topics: biology | Darwinism | ecology: biodiversity | evolution | gene | genetics: ecological | immunology, philosophy of | levels of organization in biology | life | natural selection: units and levels of | replication and reproduction | scientific pluralism | sociobiology | sortals | species
+[altruism: biological](../a/altruism-biological.md) | [Aristotle, General Topics: biology](../a/aristotle-biology.md) | [Darwinism](../d/darwinism.md) | [ecology: biodiversity](../b/biodiversity.md) | [evolution](../e/evolution.md) | [gene](../g/gene.md) | [genetics: ecological](../e/ecological-genetics.md) | [immunology, philosophy of](../i/immunology.md) | [levels of organization in biology](../l/levels-org-biology.md) | [life](../l/life.md) | [natural selection: units and levels of](../s/selection-units.md) | [replication and reproduction](../r/replication.md) | [scientific pluralism](../s/scientific-pluralism.md) | [sociobiology](../s/sociobiology.md) | [sortals](../s/sortals.md) | [species](../s/species.md)
 
 ### Acknowledgments
 

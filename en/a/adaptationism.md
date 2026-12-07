@@ -1,4 +1,5 @@
 # Adaptationism
+
 **First published Thu Jul 22, 2010**
 
 *Orzack, Steven Hecht, Forber, Patrick*
@@ -163,20 +164,16 @@ The debate over adaptationism will continue to be important to philosophers of b
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=adaptationism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/adaptationism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=adaptationism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/adaptationism/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=adaptationism" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/adaptationism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=adaptationism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/adaptationism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Gould, Stephen Jay, [The Pleasures of Pluralism](http://cogweb.ucla.edu/Debate/Gould.html), in the *New York Review of Books*, June 26, 1997.
-- [Adaptationism](http://en.wikipedia.org/wiki/Adaptationism), entry in *Wikipedia*.
+* Gould, Stephen Jay, [The Pleasures of Pluralism](http://cogweb.ucla.edu/Debate/Gould.html), in the *New York Review of Books*, June 26, 1997.
+* [Adaptationism](http://en.wikipedia.org/wiki/Adaptationism), entry in *Wikipedia*.
 
 ## Related Entries
 
-biology: philosophy of | Darwinism | developmental biology: evolution and development | evolution | evolution: concept before Darwin | game theory: evolutionary | genetics | genetics: ecological | genetics: genotype/phenotype distinction | genetics: molecular | genetics: population | models in science | morality: and evolutionary biology | natural selection | natural selection: units and levels of | psychology: evolutionary | science: theory and observation in | sociobiology
+[biology: philosophy of](../b/biology-philosophy.md) | [Darwinism](../d/darwinism.md) | [developmental biology: evolution and development](../e/evolution-development.md) | [evolution](../e/evolution.md) | [evolution: concept before Darwin](../e/evolution-before-darwin.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [genetics](../g/genetics.md) | [genetics: ecological](../e/ecological-genetics.md) | [genetics: genotype/phenotype distinction](../g/genotype-phenotype.md) | [genetics: molecular](../m/molecular-genetics.md) | [genetics: population](../p/population-genetics.md) | [models in science](../m/models-science.md) | [morality: and evolutionary biology](../m/morality-biology.md) | [natural selection](../n/natural-selection.md) | [natural selection: units and levels of](../s/selection-units.md) | [psychology: evolutionary](../e/evolutionary-psychology.md) | [science: theory and observation in](../s/science-theory-observation.md) | [sociobiology](../s/sociobiology.md)
 
 ### Acknowledgments
 
@@ -222,7 +219,7 @@ S. O. was partially supported by NIH R01 DA015789–01, NIA P01–AG0225000–01
 
 [^dietrich-1994]: Dietrich, M. R., 1994. “The origins of the neutral theory of molecular evolution,” *Journal of the History of Biology*, 27: 21–59.
 
-[^dowe-2008]: Dowe, P., 2008. “Causal processes,” The Stanford Encyclopedia of Philosophy, Edward N. Zalta(ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/causation-process/](https://plato.stanford.edu/archives/fall2008/entries/causation-process/)>.
+[^dowe-2008]: Dowe, P., 2008. “Causal processes,” The Stanford Encyclopedia of Philosophy, Edward N. Zalta(ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/causation-process/](../c/causation-process.md)>.
 
 [^dupré-1987]: Dupré, J. (ed.), 1987. *The latest on the best*, Cambridge: MIT Press.
 
@@ -272,7 +269,7 @@ S. O. was partially supported by NIH R01 DA015789–01, NIA P01–AG0225000–01
 
 [^harvey-1991]: Harvey, P. H., and M. D. Pagel., 1991. *The comparative method in evolutionary biology*, New York: Oxford University Press.
 
-[^hitchcock-2008]: Hitchcock, C., 2008. “Probabilistic causation,” The Stanford Encyclopedia of Philosophy, Edward N. Zalta(ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/causation-probabilistic/](https://plato.stanford.edu/archives/fall2008/entries/causation-probabilistic/)>.
+[^hitchcock-2008]: Hitchcock, C., 2008. “Probabilistic causation,” The Stanford Encyclopedia of Philosophy, Edward N. Zalta(ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/causation-probabilistic/](../c/causation-probabilistic.md)>.
 
 [^hull-1988]: Hull, D., 1988. *Science as a process*, Chicago: University of Chicago Press.
 

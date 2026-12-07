@@ -1,4 +1,5 @@
 # Anaxagoras
+
 **First published Wed Aug 22, 2007; substantive revision Sun Aug 9, 2026**
 
 *Sisko, John, Curd, Patricia*
@@ -287,19 +288,15 @@ Anaxagoras was famous as a prognosticator of everything from meteor falls to rai
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anaxagoras). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anaxagoras/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anaxagoras&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/anaxagoras/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anaxagoras" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anaxagoras/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anaxagoras&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anaxagoras/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Anaxagoras](http://www.historyofphilosophy.net/anaxagoras/), a short podcast by Peter Adamson (Philosophy, Kings College London).
+* [Anaxagoras](http://www.historyofphilosophy.net/anaxagoras/), a short podcast by Peter Adamson (Philosophy, Kings College London).
 
 ## Related Entries
 
-Democritus | doxography of ancient philosophy | Empedocles | Parmenides | Plato | Presocratic Philosophy | soul, ancient theories of | Zeno of Elea
+[Democritus](../d/democritus.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Empedocles](../e/empedocles.md) | [Parmenides](../p/parmenides.md) | [Plato](../p/plato.md) | [Presocratic Philosophy](../p/presocratics.md) | [soul, ancient theories of](../a/ancient-soul.md) | [Zeno of Elea](../z/zeno-elea.md)
 
 [^diels-1974]: [DK] Diels, H., and W. Kranz (eds.), 1974, *Die Fragmente der Vorsokratiker*, 3 volumes, reprint of sixth edition, Berlin: Weidmann. (Chapter 59 presents Anaxagoras’ texts in testimonia (A) and fragments (B).)
 

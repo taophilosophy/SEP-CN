@@ -2,23 +2,23 @@
 
 > （《church》词条补充材料，源：plato.stanford.edu/entries/church/supplementA.html）
 
-#### Supplement to Alonzo Church
+## Supplement to Alonzo Church
 
 ## A. Computability and the Church-Turing Thesis
 
-- A.1 Church’s Unsolvable Problem
-- A.2 Church’s “Step by recursive Step” Argument
+* A.1 Church’s Unsolvable Problem
+* A.2 Church’s “Step by recursive Step” Argument
 
 ### A.1 Church’s Unsolvable Problem
 
-The following is a brief description of the results of Church’s (1936a) and (1936b), including a sketch of Church’s proof of the main theorem of (1936a). Without some understanding of these matters it is impossible to comprehend the content of CT and its role in logic, as Church saw it, in the midst of revolutionary developments in logic. (Note: Definitions of key concepts of the λ-calculus used in Church’s proof are taken directly from Church’s paper. For further discussion of the untyped λ-calculus, see [supplement D](church.supplementD.md) as well as the entry on the lambda calculus.)
+The following is a brief description of the results of Church’s (1936a) and (1936b), including a sketch of Church’s proof of the main theorem of (1936a). Without some understanding of these matters it is impossible to comprehend the content of CT and its role in logic, as Church saw it, in the midst of revolutionary developments in logic. (Note: Definitions of key concepts of the λ-calculus used in Church’s proof are taken directly from Church’s paper. For further discussion of the untyped λ-calculus, see [supplement D](church.supplementD.md) as well as the entry on the [lambda calculus](../l/lambda-calculus.md).)
 
 Church’s paper exploits notions from both the λ-calculus and the then incipient recursion theory—in particular, he uses the equivalence of recursiveness and λ-definability, which he proves. But he observes (in 1936a: fn. 3) that with little alteration, the results might be presented solely in terms of the λ-calculus. Commentators have wondered why Church chose to state his thesis in terms of recursiveness rather than λ-definability but as this footnote indicates, the reasons cannot have been purely logical or mathematical. It is likely that Church was reacting to Gödel’s doubts about λ-definability as a representation of intuitive computability. See A.2 below.
 
 The main theorems of (1936a) read as follows:
 
-- Theorem XVIII: *There is no recursive function of a formula $C$ whose value is 2 or 1 according as $C$ has a normal form or not.*
-- Theorem XIX: *There is no recursive function of two formulas $A$ and $B$ whose value is 2 or 1 according as $A \conv B$ or not.*
+* Theorem XVIII: *There is no recursive function of a formula $C$ whose value is 2 or 1 according as $C$ has a normal form or not.*
+* Theorem XIX: *There is no recursive function of two formulas $A$ and $B$ whose value is 2 or 1 according as $A \conv B$ or not.*
 
 “$A \conv B$” ($A$ converts to $B$) means that $B$ results from $A$ by a series of applications of the rules of λ-conversion; and to say that $C$ is in *normal form* is to say that neither it nor any part of it is of the form $\lambda x \hdot M(N)$. (For the rules of λ-conversion and the notion of being in normal form see [supplement D](church.supplementD.md).)
 

@@ -2,11 +2,11 @@
 
 > （《frege-logic》词条补充材料，源：plato.stanford.edu/entries/frege-logic/supp-after.html）
 
-#### Supplement to Frege’s Logic
+## Supplement to Frege’s Logic
 
 ## Frege’s Logic After the Paradox
 
-As is well known, the logic of *Grundgesetze* is inconsistent: Basic Law V falls prey to Russell’s Paradox (see Sections 2.5–2.7 in the entry Frege’s Theorem and Foundations for Arithmetic for a discussion of how the paradox arises in Frege's system). Unsurprisingly, however, Frege continued to write about, and teach, logic well after the discovery of the Russell paradox that rendered the system of *Grundgesetze* inconsistent.
+As is well known, the logic of *Grundgesetze* is inconsistent: Basic Law V falls prey to [Russell’s Paradox](../r/russell-paradox.md) (see Sections 2.5–2.7 in the entry Frege’s Theorem and Foundations for Arithmetic for a discussion of how the paradox arises in Frege's system). Unsurprisingly, however, Frege continued to write about, and teach, logic well after the discovery of the Russell paradox that rendered the system of *Grundgesetze* inconsistent.
 
 Frege did not, at any point after the discovery of the paradox that plagued the logic of *Grundgesetze*, provide a full characterization of his logic of the sort found in *Begriffsschrift* and *Grundgesetze*. But it is clear from his later writings (for example, his extensive replies to Jourdain, which were published as footnotes in the latter’s essay on Frege’s logic [Jourdain 1912]) that he did not abandon his formal logic entirely. On the contrary, he continued to teach a semester-long course titled “Begriffsschrift” regularly until the end of his teaching career in 1918, and occasionally taught a sequel, titled “Begriffsschrift II”. Fortunately, Rudolf Carnap took both courses—the first in the Winter semester of 1910–1911, and the second in the Summer semester of 1913—and we have (most of) his lecture notes (RA04, edited by Erich H. Reck and Steve Awodey), from which we can re-construct a relatively good picture of what portions of Frege’s logic were retained after the paradox forced him to abandon Basic Law V and, eventually, his logicism.
 

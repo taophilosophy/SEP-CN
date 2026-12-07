@@ -2,7 +2,7 @@
 
 > （《bounded-rationality》词条补充材料，源：plato.stanford.edu/entries/bounded-rationality/figdesc.html）
 
-#### Supplement to Bounded Rationality
+## Supplement to Bounded Rationality
 
 ## Long descriptions for figures in Bounded Rationality
 
@@ -10,8 +10,8 @@
 
 Two graphs labeled (a) and (b):
 
-- Graph (a) is a four quadrant graph with an origin at (0,0). The x-axis is labeled $v(x)$ and goes from −100 to 100; the left side is labeled ‘losses’ and the right side ‘gains’. The y-axis is labeled *x* and goes from −30 to 30. A single curved line starts at the lower left (approx. (−100,−24)) at about a 30 degree angle, goes through the origin at almost a 90 degree angle then goes back to a 30 degree angle by the end (approx. (100,10)).
-- Graph (b) is a 10 by 10 layout with *x* and *y* both going from 0 to 1. The y-axis is labeled $w(p)$ and the x-x-axis *p*. A straight dashed line goes from (0,0) to (1,1). A solid curved line also goes between the same points. It is above the dashed line from (0,0) to about (.35,.35) and below the dashed line after that point.
+* Graph (a) is a four quadrant graph with an origin at (0,0). The x-axis is labeled $v(x)$ and goes from −100 to 100; the left side is labeled ‘losses’ and the right side ‘gains’. The y-axis is labeled *x* and goes from −30 to 30. A single curved line starts at the lower left (approx. (−100,−24)) at about a 30 degree angle, goes through the origin at almost a 90 degree angle then goes back to a 30 degree angle by the end (approx. (100,10)).
+* Graph (b) is a 10 by 10 layout with *x* and *y* both going from 0 to 1. The y-axis is labeled $w(p)$ and the x-x-axis *p*. A straight dashed line goes from (0,0) to (1,1). A solid curved line also goes between the same points. It is above the dashed line from (0,0) to about (.35,.35) and below the dashed line after that point.
 
 ### Figure 2 description
 

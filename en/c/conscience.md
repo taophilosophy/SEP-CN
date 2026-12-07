@@ -1,4 +1,5 @@
 # Conscience
+
 **First published Mon Mar 14, 2016; substantive revision Tue Oct 1, 2024**
 
 *Giubilini, Alberto*
@@ -193,19 +194,15 @@ Far from being a conversation-stopper, conscience can only find its proper place
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/conscience/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=conscience&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/conscience/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conscience/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conscience&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conscience/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Uehiro Centre for Practical Ethics YouTube Channels](https://www.youtube.com/channel/UCk2P1JGcQvli4Ny4hfecKVw), with some interviews to philosophers and ethicists about conscience and conscientious objection in healthcare
+* [Uehiro Centre for Practical Ethics YouTube Channels](https://www.youtube.com/channel/UCk2P1JGcQvli4Ny4hfecKVw), with some interviews to philosophers and ethicists about conscience and conscientious objection in healthcare
 
 ## Related Entries
 
-Aquinas, Thomas: moral, political, and legal philosophy | conscience: medieval theories of | consciousness: seventeenth-century theories of | ethics, biomedical: privacy in health care and research | integrity | moral epistemology | moral sentimentalism
+[Aquinas, Thomas: moral, political, and legal philosophy](../a/aquinas-moral-political.md) | [conscience: medieval theories of](../c/conscience-medieval.md) | [consciousness: seventeenth-century theories of](../c/consciousness-17th.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [integrity](../i/integrity.md) | [moral epistemology](../m/moral-epistemology.md) | [moral sentimentalism](../m/moral-sentimentalism.md)
 
 [^aharoni-2012]: Aharoni, E., W. Sinnott-Armstrong, and K.A. Kiehl, 2012, “Can psychopathic offenders discern moral wrongs? A new look at the moral/conventional distinction”, *Journal of Abnormal Psychology*, 121(2): 484–497. doi:10.1037/a0024796
 
@@ -235,7 +232,7 @@ Aquinas, Thomas: moral, political, and legal philosophy | conscience: medieval t
 
 [^clarke-2014]: Clarke, Steve, 2014, *The Justification of Religious Violence*, Chichester: Wiley Blackwell.
 
-[^cox-2013]: Cox, Damian, Marguerite La Caze, and Michael Levine, 2013, “Integrity”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/integrity/](https://plato.stanford.edu/archives/fall2013/entries/integrity/)>.
+[^cox-2013]: Cox, Damian, Marguerite La Caze, and Michael Levine, 2013, “Integrity”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/integrity/](../i/integrity.md)>.
 
 [^d’arcy-1961]: D’Arcy, Eric, 1961, *Conscience and its right to freedom*, New York: Sheed and Ward.
 
@@ -281,7 +278,7 @@ Aquinas, Thomas: moral, political, and legal philosophy | conscience: medieval t
 
 [^joffe-1995]: Joffe, Carole E., 1995, *Doctors of Conscience. The Struggle to Provide Abortions Before and After Roe V. Wade*, Boston: Beacon Press.
 
-[^jorgensen-2014]: Jorgensen, Larry M., 2014, “Seventeenth-century theories of consciousness”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/consciousness-17th/](https://plato.stanford.edu/archives/win2014/entries/consciousness-17th/)>.
+[^jorgensen-2014]: Jorgensen, Larry M., 2014, “Seventeenth-century theories of consciousness”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/consciousness-17th/](../c/consciousness-17th.md)>.
 
 [^kant-1797]: Kant, Immanuel, 1797, *The Metaphysic of Morals*, Cambridge: Cambridge University Press, 1991.
 
@@ -289,7 +286,7 @@ Aquinas, Thomas: moral, political, and legal philosophy | conscience: medieval t
 
 [^langston-2000]: Langston, Douglas C., 2000, *Conscience and Other Virtues: From Bonaventure to MacIntyre*, Pennsylvania State University Press.
 
-[^langston-2015]: –––, 2015, “Medieval theories of conscience”, *The Stanford Encyclopedia of Philosophy* (Fall 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2015/entries/conscience-medieval/](https://plato.stanford.edu/archives/fall2015/entries/conscience-medieval/)>.
+[^langston-2015]: –––, 2015, “Medieval theories of conscience”, *The Stanford Encyclopedia of Philosophy* (Fall 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2015/entries/conscience-medieval/](../c/conscience-medieval.md)>.
 
 [^locke-1660]: Locke, John, 1660, *Two Tracts on Government*, Philip Abrams (ed.), Cambridge: Cambridge University Press, 1967.
 
@@ -337,7 +334,7 @@ Aquinas, Thomas: moral, political, and legal philosophy | conscience: medieval t
 
 [^schaich-2013]: Schaich, Jana Borg and Walter Sinnott-Armstrong, 2013, “Do psychopaths make moral judgments?” in *Handbook on Psychopathy and Law*, Kent Kiehl and Walter Sinnott-Armstrong (eds.), New York: Oxford University Press, 2013: 107–128.
 
-[^schwitzgebel-2014]: Schwitzgebel, Eric, 2014, “Introspection”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/introspection/](https://plato.stanford.edu/archives/sum2014/entries/introspection/)>.
+[^schwitzgebel-2014]: Schwitzgebel, Eric, 2014, “Introspection”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/introspection/](../i/introspection.md)>.
 
 [^shaftesbury-1711]: Shaftesbury, 1711, *An Enquiry Concerning Virtue and Merit*, reprinted in L.A. Selby-Bigge (ed.), *British Moralists*, Oxford: Oxford University Press, 1897.
 

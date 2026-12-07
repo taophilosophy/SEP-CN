@@ -1,4 +1,5 @@
 # Contractualism
+
 **First published Thu Aug 30, 2007; substantive revision Fri Apr 20, 2018**
 
 *Ashford, Elizabeth, Mulgan, Tim*
@@ -200,11 +201,7 @@ In chapter 21 of *On What Matters*, Parfit presents further arguments that can b
 
 > *Case Six*: The only possible alternatives are these:
 >
-> |   | Blue will live to the age of: | Each of some number of other people will live to: |
-> | --- | --- | --- |
-> | We do nothing | 30 | 30 |
-> | We do *A* | 70 | 30 |
-> | We do *B* | 35 | 35 |
+> <table> <tr> <td></td> <th scope="col" style="text-align: left; width: 1in">Blue will live to the age of:</th> <th scope="col" style="text-align: left; width: 1.5in">Each of some number of other people will live to:</th> </tr> <tr> <th scope="row" style="text-align: left">We do nothing</th> <td align="center">30</td> <td align="center">30</td> </tr> <tr> <th scope="row" style="text-align: left">We do <em>A</em></th> <td align="center">70</td> <td align="center">30</td> </tr> <tr> <th scope="row" style="text-align: left">We do <em>B</em></th> <td align="center">35</td> <td align="center">35</td> </tr> </table>
 
 Following Parfit, utilitarians will object that, if we endorse the individualist restriction, then “we ought to give Blue her 40 more years of life rather than giving 5 more years to Blue and to as many as a *million* of these other people. … this is clearly false” (Parfit 2011, volume 2, p. 200)[^parfit-2011].
 
@@ -212,12 +209,7 @@ Second, Parfit offers a new argument that, when the individualist restriction do
 
 > *Case Three*: The only possible alternatives are these:
 >
-> |   | Future days of pain |   |
-> | --- | --- | --- |
-> |   | for Blue: | for each of some number of other people: |
-> | We do nothing | 100 | 10 |
-> | We treat Blue | 0 | 10 |
-> | We treat the others | 100 | 0 |
+> <table> <tr> <td></td> <th colspan="2">Future days of pain</th> </tr> <tr> <td></td> <th scope="col" style="text-align: center; width:1in">for Blue:</th> <th scope="col" style="text-align: left; width:1.5in">for each of some number of other people:</th> </tr> <tr> <th scope="row" style="text-align: left">We do nothing</th> <td align="center">100</td> <td align="center">10</td> </tr> <tr> <th scope="row" style="text-align: left">We treat Blue</th> <td align="center">0</td> <td align="center">10</td> </tr> <tr> <th scope="row" style="text-align: left">We treat the others</th> <td align="center">100</td> <td align="center">0</td> </tr> </table>
 
 Here, the utilitarian says that, if the number of other people exceeds ten, then we should treat the others, as this maximises total well-being. Parfit argues that “most of us would reject this utilitarian claim, believing instead that we ought to save Blue from her great ordeal. We might even believe that we ought to save Blue from her 100 days of pain rather than saving *any* number of such other people from their much smaller burden of 10 days of pain” (Parfit 2011, volume 2, pp. 196–7)[^parfit-2011].
 
@@ -387,19 +379,15 @@ Another emerging debate is whether contractualism can deliver plausible verdicts
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contractualism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/contractualism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=contractualism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/contractualism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contractualism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/contractualism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=contractualism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/contractualism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Utilitarianism Resources](http://www.utilitarianism.com/)
+* [Utilitarianism Resources](http://www.utilitarianism.com/)
 
 ## Related Entries
 
-action | animals: moral status of | consequentialism | contractarianism | impartiality | Kant, Immanuel: moral philosophy | Kant, Immanuel: social and political philosophy | liberalism | Mill, John Stuart | morality, definition of | moral particularism | political obligation | practical reason | practical reason: and the structure of actions | Rawls, John | reasons for action: agent-neutral vs. agent-relative | social contract: contemporary approaches to | utilitarianism: history of
+[action](../a/action.md) | [animals: moral status of](../m/moral-animal.md) | [consequentialism](../c/consequentialism.md) | [contractarianism](../c/contractarianism.md) | [impartiality](../i/impartiality.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [liberalism](../l/liberalism.md) | [Mill, John Stuart](../m/mill.md) | [morality, definition of](../m/morality-definition.md) | [moral particularism](../m/moral-particularism.md) | [political obligation](../p/political-obligation.md) | [practical reason](../p/practical-reason.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [Rawls, John](../r/rawls.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md) | [utilitarianism: history of](../u/utilitarianism-history.md)
 
 [^adams-2001]: Adams, R. M., 2001. “Scanlon’s Contractualism: Critical Notice of T. M. Scanlon, What We Owe to Each Other”, *Philosophical Review*, 110(4): 563–586.
 

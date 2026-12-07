@@ -1,4 +1,5 @@
 # Epiphenomenalism
+
 **First published Mon Jan 18, 1999; substantive revision Thu Jun 15, 2023**
 
 *Robinson, William*
@@ -9,7 +10,7 @@ Ancient theories of the soul gave rise to debates among Aristotle’s successors
 
 ## 1. Traditional Arguments (A) Pro
 
-Many philosophers recognize a distinction between two kinds of mental events. (A) The first goes by many names, e.g., phenomenal experiences, occurrences of qualitative consciousness, the what-it-is-like of experience, qualia. Pains, afterimages, and tastes can serve as examples. (B) Mental events of the second kind are occurrent propositional attitudes, e.g., (occurrent) beliefs and desires. Arguments about epiphenomenalism may concern either type of mental event, and (as made clear in Campbell 1970)[^campbell-1970] it should not be assumed that an argument given for one type can be rephrased without loss for the other. The two types can often be connected, however, through beliefs that one has one’s experiences. Thus, if it is held that pains have no physical effects, then one must say either (i) pains do not cause beliefs that one is in pain, or (ii) beliefs that one is in pain are epiphenomenal. For, if pains caused beliefs that one is in pain, and the latter had physical effects, then pains would, after all, have effects in the physical world (albeit indirectly). But epiphenomenalism says mental events have *no* effects in the physical world.[^note-1]
+Many philosophers recognize a distinction between two kinds of mental events. (A) The first goes by many names, e.g., phenomenal experiences, occurrences of qualitative consciousness, the what-it-is-like of experience, [qualia](../q/qualia.md). Pains, afterimages, and tastes can serve as examples. (B) Mental events of the second kind are occurrent propositional attitudes, e.g., (occurrent) beliefs and desires. Arguments about epiphenomenalism may concern either type of mental event, and (as made clear in Campbell 1970)[^campbell-1970] it should not be assumed that an argument given for one type can be rephrased without loss for the other. The two types can often be connected, however, through beliefs that one has one’s experiences. Thus, if it is held that pains have no physical effects, then one must say either (i) pains do not cause beliefs that one is in pain, or (ii) beliefs that one is in pain are epiphenomenal. For, if pains caused beliefs that one is in pain, and the latter had physical effects, then pains would, after all, have effects in the physical world (albeit indirectly). But epiphenomenalism says mental events have *no* effects in the physical world.[^note-1]
 
 The central motivation for epiphenomenalism lies in the premise that whenever there is a sufficient cause of a physical event, there is a sufficient *physical* cause of that event. If a mental event is something other than a physical event, then for it to make any causal contribution of its own in the physical world would require a violation of physical law. Descartes’ (1649) interactionist model proposed that nonphysical events could cause small changes in the shape of the pineal gland. But such nonphysical effects, however slight, would mean that the physical account of motion is *false* — for that account says that there will be no such change of shape unless there is a physical force that causes it.
 
@@ -173,19 +174,15 @@ Two extensive bibliographies are available on line under entries for epiphenomen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epiphenomenalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epiphenomenalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epiphenomenalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epiphenomenalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epiphenomenalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epiphenomenalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epiphenomenalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epiphenomenalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Browse papers in Epiphenomenalism](http://philpapers.org/browse/epiphenomenalism), at PhilPapers.org.
+* [Browse papers in Epiphenomenalism](http://philpapers.org/browse/epiphenomenalism), at PhilPapers.org.
 
 ## Related Entries
 
-consciousness | Descartes, René | dualism | emergent properties | functionalism | mental causation | multiple realizability | qualia | supervenience
+[consciousness](../c/consciousness.md) | [Descartes, René](../d/descartes.md) | [dualism](../d/dualism.md) | [emergent properties](../p/properties-emergent.md) | [functionalism](../f/functionalism.md) | [mental causation](../m/mental-causation.md) | [multiple realizability](../m/multiple-realizability.md) | [qualia](../q/qualia.md) | [supervenience](../s/supervenience.md)
 
 ## Notes（原文脚注）
 

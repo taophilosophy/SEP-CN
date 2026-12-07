@@ -1,4 +1,5 @@
 # Aristotelianism in the Renaissance
+
 **First published Fri Apr 5, 2024**
 
 *Lines, David*
@@ -135,17 +136,17 @@ Finally, some scholars have published more targeted repertories. In 2006 Lawrenc
 
 Although these tools can provide substantial advances for the study of Renaissance Aristotelianism, many of its facets continue to be poorly understood. Several other aspects require further research, including the following:
 
-- the extent to which Aristotle’s thought was really followed in teaching contexts
-- the effectiveness of both Catholic and Protestant ecclesiastical authorities in containing “heretical” interpretations of Aristotle’s writings
-- the proportion between Latin and vernacular works on Aristotle
-- the development and significance of anti-Aristotelianism
-- humanism and Aristotelianism
-- women writers on Aristotle
-- the role played by Greek scholars such as Johannes Argyropoulos and Theodore Gaza
-- the influence of the ancient and medieval (Byzantine) Greek commentaries
-- the changes to Aristotelianism brought about by print
-- the distinctive features of medieval and Renaissance Aristotelianism
-- the language(s) and form(s) in which Aristotelianism was expressed
+* the extent to which Aristotle’s thought was really followed in teaching contexts
+* the effectiveness of both Catholic and Protestant ecclesiastical authorities in containing “heretical” interpretations of Aristotle’s writings
+* the proportion between Latin and vernacular works on Aristotle
+* the development and significance of anti-Aristotelianism
+* humanism and Aristotelianism
+* women writers on Aristotle
+* the role played by Greek scholars such as Johannes Argyropoulos and Theodore Gaza
+* the influence of the ancient and medieval (Byzantine) Greek commentaries
+* the changes to Aristotelianism brought about by print
+* the distinctive features of medieval and Renaissance Aristotelianism
+* the language(s) and form(s) in which Aristotelianism was expressed
 
 In addition to confronting some of these issues, future research ought to edit or translate the most significant works on Aristotle produced in the Renaissance. Kraye 1997 already provides a helpful series of translated extracts of philosophical works, including from commentaries and other works on ethics and politics. More recently, Emidio Campi and Joseph McLelland supplied an English translation of the *Ethics* commentary of Pier Martire Vermigli (Vermigli 1563 [2006]) and Luca Baschera and Christian Moser reedited the Latin text (Vermigli 2011)[^vermigli-2011], while Vittoria Perrone Compagni has produced a number of commented Italian translations of Pomponazzi’s works. This kind of difficult (but indispensable) work will need to be complemented by continuing attention to other features of Aristotle’s reception, including the cultural and institutional contexts in which it took place.
 
@@ -163,20 +164,16 @@ In addition to confronting some of these issues, future research ought to edit o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotelianism-renaissance). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotelianism-renaissance/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotelianism-renaissance&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotelianism-renaissance/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotelianism-renaissance" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotelianism-renaissance/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotelianism-renaissance&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotelianism-renaissance/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Vernacular Aristotelianism in Renaissance Italy c.1400-c.1650 (University of Warwick)](https://vari.warwick.ac.uk/)
-- Kuhn, Heinrich, “Aristotelianism in the Renaissance”, *Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/aristotelianism-renaissance/](https://plato.stanford.edu/archives/spr2024/entries/aristotelianism-renaissance/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotelianism-renaissance).]
+* [Vernacular Aristotelianism in Renaissance Italy c.1400-c.1650 (University of Warwick)](https://vari.warwick.ac.uk/)
+* Kuhn, Heinrich, “Aristotelianism in the Renaissance”, *Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/aristotelianism-renaissance/](../a/aristotelianism-renaissance.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotelianism-renaissance).]
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotle | Aristotle, commentators on | Aristotle, General Topics: psychology | Bacon, Francis | Bessarion, Basil [Cardinal] | Bruno, Giordano | Cambridge Platonists | Campanella, Tommaso | Cardano, Girolamo [Geronimo] | Copernicus, Nicolaus | Cudworth, Ralph | Descartes, René | Erasmus, Desiderius | Ficino, Marsilio | Gassendi, Pierre | Giles of Rome | Ibn Rushd [Averroes] | Lefèvre d’Étaples, Jacques | Lipsius, Justus | Machiavelli, Niccolò | Mersenne, Marin | Montaigne, Michel de | More, Henry | Patrizi, Francesco | Paul of Venice | Pico della Mirandola, Giovanni | Pomponazzi, Pietro | Ramus, Petrus | Sanches, Francisco | School of Salamanca | Taurellus, Nicolaus | Telesio, Bernardino | Valla, Lorenzo | Vives, Juan Luis | Zabarella, Giacomo
+[Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Bacon, Francis](../f/francis-bacon.md) | [Bessarion, Basil \[Cardinal\]](../b/bessarion.md) | [Bruno, Giordano](../b/bruno.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Campanella, Tommaso](../c/campanella.md) | [Cardano, Girolamo \[Geronimo\]](../c/cardano.md) | [Copernicus, Nicolaus](../c/copernicus.md) | [Cudworth, Ralph](../c/cudworth.md) | [Descartes, René](../d/descartes.md) | [Erasmus, Desiderius](../e/erasmus.md) | [Ficino, Marsilio](../f/ficino.md) | [Gassendi, Pierre](../g/gassendi.md) | [Giles of Rome](../g/giles.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Lefèvre d’Étaples, Jacques](../l/lefevre-etaples.md) | [Lipsius, Justus](../j/justus-lipsius.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [Mersenne, Marin](../m/mersenne.md) | [Montaigne, Michel de](../m/montaigne.md) | [More, Henry](../h/henry-more.md) | [Patrizi, Francesco](../p/patrizi.md) | [Paul of Venice](../p/paul-venice.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Pomponazzi, Pietro](../p/pomponazzi.md) | [Ramus, Petrus](../r/ramus.md) | [Sanches, Francisco](../f/francisco-sanches.md) | [School of Salamanca](../s/school-salamanca.md) | [Taurellus, Nicolaus](../t/taurellus.md) | [Telesio, Bernardino](../t/telesio.md) | [Valla, Lorenzo](../l/lorenzo-valla.md) | [Vives, Juan Luis](../v/vives.md) | [Zabarella, Giacomo](../z/zabarella.md)
 
 [^aristotle-1984]: Aristotle, *The Complete Works of Aristotle: The Revised Oxford Translation*, 2 volumes, Jonathan Barnes (ed.), Princeton: Princeton University Press, 1984.
 

@@ -1,4 +1,5 @@
 # al-Farabi’s Philosophy of Society and Religion
+
 **First published Wed Jun 15, 2016; substantive revision Wed Jan 20, 2021**
 
 *Germann, Nadja*
@@ -25,7 +26,7 @@ It is for this reason that society for al-Farabi constitutes an indispensable ob
 
 ### 2.1 Happiness and the afterlife
 
-In line with Aristotle, al-Farabi leaves no doubt whatsoever that there is one kind of happiness which constitutes the *telos* of every human being. Occasionally, he distinguishes between “earthly” and “ultimate felicity” (*Attainment* i, 1: 13), however, from the majority of his writings it is clear that happiness in the strict sense of the word, that is, as the concomitant of the highest human perfection, is ultimate felicity.[^note-3] Yet, in contrast to Aristotle’s notion of *eudaimonia*, al-Farabi’s ultimate happiness is a state associated with the afterlife, when, according to his theory of the soul, the soul has separated from the body (see the entry on al-Farabi’s psychology). The achievement of this state is contingent upon a number of preconditions.[^note-4] However, before these preconditions can be broached (see section 2.2), further scrutiny of al-Farabi’s concepts of human perfection and the afterlife is required.
+In line with Aristotle, al-Farabi leaves no doubt whatsoever that there is one kind of happiness which constitutes the *telos* of every human being. Occasionally, he distinguishes between “earthly” and “ultimate felicity” (*Attainment* i, 1: 13), however, from the majority of his writings it is clear that happiness in the strict sense of the word, that is, as the concomitant of the highest human perfection, is ultimate felicity.[^note-3] Yet, in contrast to Aristotle’s notion of *eudaimonia*, al-Farabi’s ultimate happiness is a state associated with the afterlife, when, according to his theory of the soul, the soul has separated from the body (see the entry on [al-Farabi’s psychology](../a/al-farabi-psych.md)). The achievement of this state is contingent upon a number of preconditions.[^note-4] However, before these preconditions can be broached (see section 2.2), further scrutiny of al-Farabi’s concepts of human perfection and the afterlife is required.
 
 Human perfection is defined by humanity’s place within the cosmic order. Prior to death, human beings are hybrids—corporeal entities, on the one hand, yet also immaterial, on the other, due to their intellects, that is, the rational faculty of their souls which can survive death—and as such exposed to two sets of powers. Just like every other inhabitant of the sublunary world,[^note-5] human beings are subject to the natural laws determining corporeal substances. In contrast, however, to all the other species belonging to the sphere of generation and corruption, human beings moreover experience a certain influence by the so-called ‘active intellect’, an immaterial, incorruptible, supralunary entity whose existence is pure thinking.[^note-6] This active intellect does not affect the body of a human being, but rather her intellect and imagination, i.e., those psychic faculties involved in thinking. The most fundamental influence which the active intellect exerts on the human soul consists in, first, the provision and, second, the basic ‘formatting’ of the rational faculty:
 
@@ -159,19 +160,15 @@ While these are serious threats on the practical level, it appears that as far a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-soc-rel). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-farabi-soc-rel/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-farabi-soc-rel&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-farabi-soc-rel/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-soc-rel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi-soc-rel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi-soc-rel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi-soc-rel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Al-Farabi](http://www.muslimphilosophy.com/farabi/index.html), at Islamic Philosophy Online
+* [Al-Farabi](http://www.muslimphilosophy.com/farabi/index.html), at Islamic Philosophy Online
 
 ## Related Entries
 
-al-Farabi | al-Farabi: metaphysics | al-Farabi: psychology and epistemology | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Aristotle, General Topics: ethics | Aristotle, General Topics: political theory | Plato: ethics and politics in *The Republic*
+[al-Farabi](../a/al-farabi.md) | [al-Farabi: metaphysics](../a/al-farabi-metaphysics.md) | [al-Farabi: psychology and epistemology](../a/al-farabi-psych.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Aristotle, General Topics: political theory](../a/aristotle-politics.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md)
 
 ## Notes（原文脚注）
 

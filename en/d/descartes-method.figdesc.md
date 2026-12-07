@@ -2,7 +2,7 @@
 
 > （《descartes-method》词条补充材料，源：plato.stanford.edu/entries/descartes-method/figdesc.html）
 
-#### Supplement to Descartes’ Method
+## Supplement to Descartes’ Method
 
 ## Long descriptions for some figures in Descartes’ Method
 
@@ -34,24 +34,24 @@ The image is of a person looking to the right at a double rainbow (and raindrops
 
 Descartes’ deduction of the rainbow (Garber 2001: 100). This is a series of linked questions followed by some linked deductions.
 
-- Q1. What causes the rainbow (two regions of color)?
-- note: [Rainbows appear only in the presence of water droplets; size is irrelevant to the phenomenon.]
-- Q2. What causes the two regions of color in any spherical ball? This has two sets of linked questions. First
-- Q2a. What causes the two regions?
-- note: [The two regions result from two combinations of reflection and refraction.]
-- Q3a. Why do the two combinations of reflection and refraction result in *discrete* regions? Then
-- Q2b. What causes the color?
-- note: [Color is produced without a curved surface and without reflection; it requires a restricted stream of light, and a refraction.]
-- Q3b. How does *refraction* cause color under appropriate circumstances?
-- Q4. How does light pass through media?
-- Q5. What is light?
-- *Intuition.* The nature of light, and how it passes through media [Cf. Q5, Q4]. From the intuition there is two sets of linked deductions which eventually merge. First,
-- D1a. Law of refraction
-- D2a. All parallel rays of light converge into two discrete streams after two refractions and one or two reflections, emerging from the drop (flask) in two discrete regions [Cf. Q3a]. Second,
-- D1b. The only change in a restricted stream of light passing from one medium to another (refraction aside) is a differential tendency to rotation.
-- D2b. Color can only be the differential tendency to rotation produced in passing from one medium to another in refraction [Cf. Q3b].
-- D3. Parallel rays of light produce two discrete regions of color on a spherical ball of water [Cf. Q2].
-- D4. Sunlight (parallel rays of light) on a region of water droplets will produce two regions of color [Cf. Q1].
+* Q1. What causes the rainbow (two regions of color)?
+* note: [Rainbows appear only in the presence of water droplets; size is irrelevant to the phenomenon.]
+* Q2. What causes the two regions of color in any spherical ball? This has two sets of linked questions. First
+* Q2a. What causes the two regions?
+* note: [The two regions result from two combinations of reflection and refraction.]
+* Q3a. Why do the two combinations of reflection and refraction result in *discrete* regions? Then
+* Q2b. What causes the color?
+* note: [Color is produced without a curved surface and without reflection; it requires a restricted stream of light, and a refraction.]
+* Q3b. How does *refraction* cause color under appropriate circumstances?
+* Q4. How does light pass through media?
+* Q5. What is light?
+* *Intuition.* The nature of light, and how it passes through media [Cf. Q5, Q4]. From the intuition there is two sets of linked deductions which eventually merge. First,
+* D1a. Law of refraction
+* D2a. All parallel rays of light converge into two discrete streams after two refractions and one or two reflections, emerging from the drop (flask) in two discrete regions [Cf. Q3a]. Second,
+* D1b. The only change in a restricted stream of light passing from one medium to another (refraction aside) is a differential tendency to rotation.
+* D2b. Color can only be the differential tendency to rotation produced in passing from one medium to another in refraction [Cf. Q3b].
+* D3. Parallel rays of light produce two discrete regions of color on a spherical ball of water [Cf. Q2].
+* D4. Sunlight (parallel rays of light) on a region of water droplets will produce two regions of color [Cf. Q1].
 
 ### Figure 8 description
 

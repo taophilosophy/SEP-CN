@@ -1,4 +1,5 @@
 # Albert of Saxony
+
 **First published Mon Jan 29, 2001; substantive revision Thu Mar 30, 2023**
 
 *Biard, Joél*
@@ -73,21 +74,17 @@ Albert played an essential role in the diffusion throughout Italy and central Eu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=albert-saxony). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/albert-saxony/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=albert-saxony&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/albert-saxony/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=albert-saxony" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/albert-saxony/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=albert-saxony&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/albert-saxony/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Informations about the birthplace of Albert of Saxony (search: Rickensdorf, or Albert von Sachsen)](http://www.velpke.de).
+* [Informations about the birthplace of Albert of Saxony (search: Rickensdorf, or Albert von Sachsen)](http://www.velpke.de).
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-Bradwardine, Thomas | Buridan, John [Jean] | Burley [Burleigh], Walter | Heytesbury, William | Ockham [Occam], William
+Bradwardine, Thomas | [Buridan, John \[Jean\]](../b/buridan.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [Heytesbury, William](../h/heytesbury.md) | [Ockham \[Occam\], William](../o/ockham.md)
 
 ### Acknowledgments
 

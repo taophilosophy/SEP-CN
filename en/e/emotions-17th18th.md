@@ -1,4 +1,5 @@
 # 17th and 18th Century Theories of Emotions
+
 **First published Thu May 25, 2006; substantive revision Thu Apr 8, 2021**
 
 *Schmitter, Amy M.*
@@ -101,13 +102,13 @@ The emotions did, however, play a special role for some philosophers who defende
 
 Supplementary documents are available for the philosophers:
 
-- [Descartes](emotions-17th18th.LD2Descartes.md)
-- [Hobbes](emotions-17th18th.LD3Hobbes.md)
-- [Malebranche](emotions-17th18th.LD4Malebranche.md)
-- [Spinoza](emotions-17th18th.LD5Spinoza.md)
-- [Shaftesbury](emotions-17th18th.LD6Shaftesbury.md)
-- [Hutcheson](emotions-17th18th.LD7Hutcheson.md)
-- [Hume](emotions-17th18th.LD8Hume.md)
+* [Descartes](emotions-17th18th.LD2Descartes.md)
+* [Hobbes](emotions-17th18th.LD3Hobbes.md)
+* [Malebranche](emotions-17th18th.LD4Malebranche.md)
+* [Spinoza](emotions-17th18th.LD5Spinoza.md)
+* [Shaftesbury](emotions-17th18th.LD6Shaftesbury.md)
+* [Hutcheson](emotions-17th18th.LD7Hutcheson.md)
+* [Hume](emotions-17th18th.LD8Hume.md)
 
 ## References（引用注释）
 
@@ -157,20 +158,16 @@ Supplementary documents are available for the philosophers:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotions-17th18th). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emotions-17th18th/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emotions-17th18th&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/emotions-17th18th/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotions-17th18th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emotions-17th18th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emotions-17th18th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emotions-17th18th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[The OnLine Library of Liberty](http://oll.libertyfund.org/)” [texts from the Liberty Fund].
-- “[Hume Texts On-Line](https://davidhume.org/)”
+* “[The OnLine Library of Liberty](http://oll.libertyfund.org/)” [texts from the Liberty Fund].
+* “[Hume Texts On-Line](https://davidhume.org/)”
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | aesthetics: French, in the 18th century | aesthetics: German, in the 18th century | Aquinas, Thomas | Aristotle, General Topics: ethics | Aristotle, General Topics: psychology | Aristotle, General Topics: rhetoric | Augustine of Hippo | Burke, Edmund | Condillac, Étienne Bonnot de | Descartes, René: ethics | emotion | emotion: in the Christian tradition | emotion: medieval theories of | Epicurus | feminist philosophy, interventions: history of philosophy | Hartley, David | Hobbes, Thomas | Hobbes, Thomas: moral and political philosophy | Hume, David | Hume, David: aesthetics | Hume, David: moral philosophy | Lipsius, Justus | Machiavelli, Niccolò | Malebranche, Nicolas | Montaigne, Michel de | Reid, Thomas | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | Smith, Adam: moral and political philosophy | Spinoza, Baruch | Spinoza, Baruch: psychological theory | Stoicism | Suárez, Francisco
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [Augustine of Hippo](../a/augustine.md) | [Burke, Edmund](../b/burke.md) | [Condillac, Étienne Bonnot de](../c/condillac.md) | [Descartes, René: ethics](../d/descartes-ethics.md) | [emotion](../e/emotion.md) | [emotion: in the Christian tradition](../e/emotion-Christian-tradition.md) | [emotion: medieval theories of](../m/medieval-emotions.md) | [Epicurus](../e/epicurus.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [Hartley, David](../h/hartley.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Hume, David](../h/hume.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [Lipsius, Justus](../j/justus-lipsius.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Montaigne, Michel de](../m/montaigne.md) | [Reid, Thomas](../r/reid.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: psychological theory](../s/spinoza-psychological.md) | [Stoicism](../s/stoicism.md) | [Suárez, Francisco](../s/suarez.md)
 
 ### Acknowledgments
 
@@ -376,7 +373,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^baier-1991]: Baier, A., 1991, *A Progress of Sentiments*, Cambridge, MA: Harvard University Press.
 
-[^baltzly-2004]: Baltzly, D., 2004, ”Stoicism“, *The Stanford Encyclopedia of Philosophy* (Winter 2004 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/win2004/entries/stoicism/](https://plato.stanford.edu/archives/win2004/entries/stoicism/)>.
+[^baltzly-2004]: Baltzly, D., 2004, ”Stoicism“, *The Stanford Encyclopedia of Philosophy* (Winter 2004 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/win2004/entries/stoicism/](../s/stoicism.md)>.
 
 [^broughton-1978]: Broughton, J. and R. Mattern, 1978, ”Reinterpreting Descartes on the Notion of the Union of Mind and Body,“ *Journal of the History of Philosophy*, 16: 23–32.
 
@@ -460,7 +457,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^kovaleff-2000]: Kovaleff Baker, Nancy, 2000. “History of the Concept of Expression: Before 1800,” in *The New Grove Dictionary of Music and Musicians*, 20 vols., Oxford: Oxford University Press.
 
-[^kraut-2005]: Kraut, R., 2005, “Aristotle’s Ethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2005 Edition), Edward N. Zalta (ed.), <[ https://plato.stanford.edu/archives/sum2005/entries/aristotle-ethics/](https://plato.stanford.edu/archives/sum2005/entries/aristotle-ethics/)>.
+[^kraut-2005]: Kraut, R., 2005, “Aristotle’s Ethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2005 Edition), Edward N. Zalta (ed.), <[ https://plato.stanford.edu/archives/sum2005/entries/aristotle-ethics/](../a/aristotle-ethics.md)>.
 
 [^kraye-1998]: Kraye, J., 1998, “Conceptions of Moral Philosophy,” in *The Cambridge History of Seventeenth-Century Philosophy*, vol. II, ed. D. Garber and M. Ayers, Cambridge/N.Y.: Cambridge University Press.
 
@@ -486,7 +483,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^pacchi-1987]: Pacchi, A., 1987, “Hobbes and the Passions,” *Topoi*, 6: 111–19.
 
-[^papy-2004]: Papy, Jan, 2004, “Justus Lipsius”, *The Stanford Encyclopedia of Philosophy* (Fall 2004 Edition), Edward N. Zalta (ed.). <[https://plato.stanford.edu/archives/fall2004/entries/justus-lipsius/](https://plato.stanford.edu/archives/fall2004/entries/justus-lipsius/)>.
+[^papy-2004]: Papy, Jan, 2004, “Justus Lipsius”, *The Stanford Encyclopedia of Philosophy* (Fall 2004 Edition), Edward N. Zalta (ed.). <[https://plato.stanford.edu/archives/fall2004/entries/justus-lipsius/](../j/justus-lipsius.md)>.
 
 [^popkin-1998]: Popkin, R., 1998, “Charron, Pierre,” in *Routledge Encyclopedia of Philosophy*, ed. E. Craig, London: Routledge.
 
@@ -494,7 +491,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^radcliffe-2018]: Radcliffe, Elizabeth, 2018, *Hume, Passion and Action*, Oxford: Oxford University Press.
 
-[^rapp-2002]: Rapp, Christof, 2002, “Aristotle’s Rhetoric”, *The Stanford Encyclopedia of Philosophy* (Summer 2002 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/sum2002/entries/aristotle-rhetoric/](https://plato.stanford.edu/archives/sum2002/entries/aristotle-rhetoric/)>.
+[^rapp-2002]: Rapp, Christof, 2002, “Aristotle’s Rhetoric”, *The Stanford Encyclopedia of Philosophy* (Summer 2002 Edition), Edward N. Zalta (ed.), <[https://plato.stanford.edu/archives/sum2002/entries/aristotle-rhetoric/](../a/aristotle-rhetoric.md)>.
 
 [^rogers-1998]: Rogers, G.A.J., 1998 “Charleton, Walter,” in *Routledge Encyclopedia of Philosophy*, ed. E. Craig, London: Routledge.
 

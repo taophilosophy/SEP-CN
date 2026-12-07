@@ -1,4 +1,5 @@
 # Arabic and Islamic Philosophy of Mathematics
+
 **First published Sat Apr 9, 2022**
 
 *Zarepour, Mohammad Saleh*
@@ -13,8 +14,8 @@ It is very well known that the medieval Islamic civilization played a pivotal ro
 
 Traces of the philosophical views of Pythagoras and Plato regarding the nature of mathematical objects can be found in the works of early Muslim thinkers. This could be partially due to the early Arabic translations of works by Pythagorean and Platonist mathematicians. Most of the mathematicians in the tradition of Nicomachus, Proclus, and Iamblichus were Pythagorean and Platonist (Endress 2003)[^endress-2003]. Some of their most important works have been translated into Arabic and have influenced Muslim mathematicians and philosophers. For example, Nicomachus’s *Introduction to Arithmetic* was translated into Arabic by Ḥabīb Ibn Bahrīz (d. early ninth century) from Syriac and by Thābit Ibn Qurra (d. 901) from Greek (Brentjes 2022: sec. 1)[^brentjes-2022]. The inspiration of the Pythagorean and Platonist approaches to the philosophy of mathematics is easily detectable in, for example, the works of the Brethren of Purity (*Ikhwān al-ṣafāʾ*) and early Mutazilites (The Brethren of Purity [Epistles]; Endress 2003: 132–33; Marquet 2006; Fazlıoğlu 2014: 2; El-Bizri 2018; Baffioni 2022)[^baffioni-2022][^el-bizri-2018][^endress-2003][^fazlıoğlu-2014][^marquet-2006]. The main characteristics of Pythagoreanism and Platonism regarding the ontology of mathematics can be captured by the following theses (Zarepour 2019: 198)[^zarepour-2019]:
 
-- **Separateness of Mathematical Objects (SM):** Mathematical objects are independent immaterial substances, fully separate (*mufāriq*) from matter and material objects.
-- **Principalness of Mathematical Objects (PM):** Mathematical objects are the principles (*mabādiʾ*) of natural things. Mathematical objects have some sort of primacy over natural forms which makes the latter dependent on (or grounded in or caused by) the former.
+* **Separateness of Mathematical Objects (SM):** Mathematical objects are independent immaterial substances, fully separate (*mufāriq*) from matter and material objects.
+* **Principalness of Mathematical Objects (PM):** Mathematical objects are the principles (*mabādiʾ*) of natural things. Mathematical objects have some sort of primacy over natural forms which makes the latter dependent on (or grounded in or caused by) the former.
 
 Plato was committed to both of these theses. By contrast, the Pythagoreans endorsed only the latter thesis. This is so at least if we trust Aristotle’s report (*Metaphysics* 987b23–987b25). Although Pythagoreanism considers numbers to be the causes and principles of all other existing things, it does not treat numbers as entities that are necessarily separate from matter (Zhmud 1989; De Smet 2022). From our perspective today, this is to some extent surprising because, compared to (PM), (SM) seems to enjoy more *prima facie* plausibility. But precisely because of the presence of strong tendencies towards Pythagoreanism in early Islamic thought (Brentjes 2022)[^brentjes-2022], (PM) was more explicitly defended than (SM). In any case, Avicenna’s brutal criticism of these two theses (along with his more general criticism of the Platonic theory of separate universal forms) made Pythagoreanism and Platonism extremely unpopular in post-Avicennian philosophy. In the *Metaphysics of “The Healing”*, Avicenna (d. 937) argues against (SM) and (PM) not only by rejecting arguments attributed to the defenders of these two theses (Avicenna [Mph]: chap. VII.2) but also by developing his own positive arguments against them (Avicenna [MPh]: chap. VII.3).
 
@@ -174,11 +175,7 @@ What is presented here is just a brief report of the interesting philosophical v
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-phil-math). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-phil-math/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-phil-math&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-phil-math/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-phil-math" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-phil-math/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-phil-math&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-phil-math/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -186,7 +183,7 @@ What is presented here is just a brief report of the interesting philosophical v
 
 ## Related Entries
 
-al-Farabi | al-Kindi | Arabic and Islamic Philosophy, disciplines in: metaphysics | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Aristotle, Special Topics: mathematics | continuity and infinitesimals | Ibn al-Haytham | Ibn Sina [Avicenna] | infinity | mathematics, philosophy of | mathematics, philosophy of: Platonism
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Arabic and Islamic Philosophy, disciplines in: metaphysics](../a/arabic-islamic-metaphysics.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Aristotle, Special Topics: mathematics](../a/aristotle-mathematics.md) | [continuity and infinitesimals](../c/continuity.md) | Ibn al-Haytham | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [infinity](../i/infinity.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md)
 
 [^abū-1939]: Abū al-Barakāt, *Al-Muʿtabar fī al-ḥikma*, ʿAbdallāh al-ʿAlawī al-Ḥaḍramī (ed.), Hyderabad: Dāʾira al-maʿārif al-ʿuthmānīya, 1939.
 

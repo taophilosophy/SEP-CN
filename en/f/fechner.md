@@ -1,4 +1,5 @@
 # Gustav Theodor Fechner
+
 **First published Sun Jan 12, 2020**
 
 *Beiser, Frederick C.*
@@ -218,11 +219,7 @@ All translations are by the author of this entry, unless otherwise noted.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fechner). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fechner/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fechner&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fechner/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fechner" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fechner/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fechner&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fechner/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -230,7 +227,7 @@ All translations are by the author of this entry, unless otherwise noted.
 
 ## Related Entries
 
-Hegel, Georg Wilhelm Friedrich | Herbart, Johann Friedrich | Lotze, Hermann | measurement: in science | neutral monism | panpsychism | Schelling, Friedrich Wilhelm Joseph von
+[Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Herbart, Johann Friedrich](../j/johann-herbart.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [measurement: in science](../m/measurement-science.md) | [neutral monism](../n/neutral-monism.md) | [panpsychism](../p/panpsychism.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md)
 
 ## Notes（原文脚注）
 

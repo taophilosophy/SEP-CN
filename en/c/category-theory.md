@@ -1,4 +1,5 @@
 # Category Theory
+
 **First published Fri Dec 6, 1996; substantive revision Thu Aug 29, 2019**
 
 *Marquis, Jean-Pierre*
@@ -120,8 +121,7 @@ Adjoint functors can be thought of as being conceptual inverses. This is probabl
 
 The fact that $U$ and $F$ are conceptual inverses expresses itself formally as follows: applying $F$ first and then $U$ does not yield the original set $X$, but there is a fundamental relationship between $X$ and $UF(X).$ Indeed, there is a function *η*: $X \rightarrow UF(X)$, called the *unit of the adjunction*, that simply sends each element of $X$ to itself in $UF(X)$ and this function satisfies the following universal property: given any function $\boldsymbol{g}: X \rightarrow U(G)$, there is a unique *group homomorphism* $\boldsymbol{h}: F(X) \rightarrow G$ such that $U(\boldsymbol{h}) \circ \eta = \boldsymbol{g}.$ In other words, $UF(X)$ is the best possible solution to the problem of inserting elements of $X$ into a group (what is called “insertion of generators” in the mathematical jargon). Composing $U$ and $F$ in the opposite order, we get a morphism $\xi : FU(G) \rightarrow G$, called the *counit of the adjunction*, satisfying the following universal property: for any group homomorphism $\boldsymbol{g}: F(X) \rightarrow G$, there is a unique function $\boldsymbol{h}: X \rightarrow U(G)$ such that $\xi \circ F(\boldsymbol{h}) = \boldsymbol{g}$. In other words, $FU(G)$ constitutes the best possible solution to the problem of finding a representation of $G$ as a quotient of a free group. If $U$ and $F$ were simple algebraic inverses to one another, we would have the following identity: $UF = I_{\mathbf{Set}}$ and $FU = I_{\mathbf{Grp}}$, where $I_{\mathbf{Set}}$ denotes the identity functor on $\mathbf{Set}$ and $I_{\mathbf{Grp}}$ the identity functor on $\mathbf{Grp}.$ As we have indicated, these identities certainly do not hold in this case. However, some identities do hold: they are best expressed with the help of the commutative diagrams:
 
-| $\begin{array}{rcl} U & \xrightarrow{\eta\,\circ\,U} & UFU \\ & \searrow & \downarrow \scriptsize{U \circ \xi} \\ & & U \end{array}$ |   | \\begin{array}{rcl} F & \\xrightarrow{F\\,\\circ\\,\\eta} & FUF \\\\ & \\searrow & \\downarrow \\scriptsize{\\xi \\circ F} \\\\ & & F \\end{array} |
-| --- | --- | --- |
+<table> <tr><td> $\begin{array}{rcl} U &amp; \xrightarrow{\eta\,\circ\,U} &amp; UFU \\ &amp; \searrow &amp; \downarrow \scriptsize{U \circ \xi} \\ &amp; &amp; U \end{array}$ </td> <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td> \begin{array}{rcl} F &amp; \xrightarrow{F\,\circ\,\eta} &amp; FUF \\ &amp; \searrow &amp; \downarrow \scriptsize{\xi \circ F} \\ &amp; &amp; F \end{array} </td></tr> </table>
 
 where the diagonal arrows denote the appropriate identity natural transformations.
 
@@ -177,11 +177,11 @@ With these developments, category theory became an autonomous field of research,
 
 Over the course of the 1960s, Lawvere outlined the basic framework for an entirely original approach to logic and the foundations of mathematics. He achieved the following:
 
-- Axiomatized the category of sets (Lawvere 1964)[^lawvere-1964] and of categories (Lawvere 1966)[^lawvere-1966];
-- Gave a categorical description of theories that was independent of syntactical choices and sketched how completeness theorems for logical systems could be obtained by categorical methods (Lawvere 1967);
-- Characterized Cartesian closed categories and showed their connections to logical systems and various logical paradoxes (Lawvere 1969);
-- Showed that the quantifiers and the comprehension schemes could be captured as adjoint functors to given elementary operations (Lawvere 1966, 1969, 1970, 1971)[^lawvere-1966][^lawvere-1970][^lawvere-1971];
-- Argued that adjoint functors should generally play a major foundational role through the notion of “categorical doctrines” (Lawvere 1969).
+* Axiomatized the category of sets (Lawvere 1964)[^lawvere-1964] and of categories (Lawvere 1966)[^lawvere-1966];
+* Gave a categorical description of theories that was independent of syntactical choices and sketched how completeness theorems for logical systems could be obtained by categorical methods (Lawvere 1967);
+* Characterized Cartesian closed categories and showed their connections to logical systems and various logical paradoxes (Lawvere 1969);
+* Showed that the quantifiers and the comprehension schemes could be captured as adjoint functors to given elementary operations (Lawvere 1966, 1969, 1970, 1971)[^lawvere-1966][^lawvere-1970][^lawvere-1971];
+* Argued that adjoint functors should generally play a major foundational role through the notion of “categorical doctrines” (Lawvere 1969).
 
 Meanwhile, Lambek (1968, 1969, 1972)[^lambek-1968][^lambek-1969][^lambek-1972] described categories in terms of deductive systems and employed categorical methods for proof-theoretical purposes.
 
@@ -219,18 +219,18 @@ This matter is further complicated by the fact that the foundations of category 
 
 It is an established fact that category theory is employed to study logic and philosophy. Indeed, categorical logic, the study of logic by categorical means, has been under way for about 40 years now and still vigorous. Some of the philosophically relevant results obtained in categorical logic are:
 
-- The hierarchy of categorical doctrines: regular categories, coherent categories, Heyting categories and Boolean categories; all these correspond to well-defined logical systems, together with deductive systems and completeness theorems; they suggest that logical notions, including quantifiers, arise naturally in a specific order and are not haphazardly organized (see Walsh 2017 for a philosophical justification of logical connectives using category theory and Halvorson & Tsementzis 2018 for a look from the point of view of scientific theories)[^walsh-2017];
-- Joyal’s generalization of Kripke-Beth semantics for intuitionistic logic to sheaf semantics (Lambek & Scott 1986, Mac Lane & Moerdijk 1992)[^lambek-1986][^lambek-1986-2][^mac-1992];
-- Coherent and geometric logic, so-called, whose practical and conceptual significance has yet to be explored (Makkai & Reyes 1977, Mac Lane & Moerdiejk 1992, Johnstone 2002, Caramello 2011b, 2012a)[^caramello-2012a][^mac-1992][^makkai-1977];
-- The notions of generic model and classifying topos of a theory (Makkai & Reyes 1977, Boileau & Joyal 1981, Bell 1988, Mac Lane & Moerdijk 1992, Johnstone 2002, Caramello 2012b)[^bell-1988][^bell-1988-2][^boileau-1981][^caramello-2012b][^mac-1992][^makkai-1988][^makkai-1977][^moerdijk-2002];
-- The notion of strong conceptual completeness and the associated theorems (Makkai & Reyes 1977, Butz & Moerdijk 1999, Makkai 1981, Pitts 1989, Johnstone 2002)[^makkai-1999][^makkai-1989][^makkai-1977][^moerdijk-2002][^pitts-1989][^pitts-1989-2];
-- Geometric proofs of the independence of the continuum hypothesis and other strong axioms of set theory (Tierney 1972, Bunge 1974, Freyd 1980, 1987, Blass & Scedrov 1983, 1989, 1992, Mac Lane & Moerdijk 1992)[^blass-1983][^blass-1989][^blass-1992][^bunge-1974][^freyd-1980][^freyd-1987][^freyd-1987-2][^mac-1992][^tierney-1972];
-- Models and development of constructive mathematics (see bibliography below);
-- Synthetic differential geometry, an alternative to standard and non-standard analysis (Kock 1981, Bell 1998, 2001, 2006)[^bell-1998][^bell-2001][^kock-2006];
-- The construction of the so-called effective topos, in which every function on the natural numbers is recursive (McLarty 1992, Hyland 1982, 1991, Van Oosten 2002, Van Oosten 2008)[^hyland-1982][^hyland-1991][^hyland-2002][^mclarty-1991][^mclarty-1992][^van-2002][^van-2008];
-- Categorical models of linear logic, modal logic, fuzzy sets, and general higher-order type theories (Reyes 1991, Reyes & Zawadoski 1993, Reyes & Zolfaghari 1991, 1996, Makkai & Reyes 1995, Ghilardi & Zawadowski 2002, Rodabaugh & Klement 2003, Jacobs 1999, Taylor 1999, Johnstone 2002, Blute & Scott 2004, Awodey & Warren 2009, Awodey et al. 2013, Kishida 2018, Cockett &Seely 2018)[^awodey-2013][^awodey-2009][^blute-2004][^cockett-2018][^ghilardi-2002][^jacobs-1999][^kishida-2018][^makkai-1995][^reyes-1991][^reyes-1993][^reyes-1991-2][^reyes-1996][^taylor-1999];
-- A graphical syntax called “sketches” (Barr & Wells 1985, 1999, Makkai 1997a, 1997b, 1997c, Johnstone 2002)[^barr-1985][^barr-1999][^makkai-1997a][^makkai-1997b][^makkai-1997c].
-- Quantum logic, the foundations of quantum physics and quantum field theory (Brunetti et al. 2003, Abramsky & Duncan 2006, Heunen et al. 2009, Baez & Stay 2010, Baez & Lauda 2011, Coecke 2011, Isham 2011, Döring 2011, Eva 2017, Coecke & Kissinger 2018)[^abramsky-2006][^baez-2011][^baez-2010][^baez-2010-2][^brunetti-2003][^coecke-2011][^coecke-2018][^döring-2011][^eva-2017][^heunen-2009][^isham-2011].
+* The hierarchy of categorical doctrines: regular categories, coherent categories, Heyting categories and Boolean categories; all these correspond to well-defined logical systems, together with deductive systems and completeness theorems; they suggest that logical notions, including quantifiers, arise naturally in a specific order and are not haphazardly organized (see Walsh 2017 for a philosophical justification of logical connectives using category theory and Halvorson & Tsementzis 2018 for a look from the point of view of scientific theories)[^walsh-2017];
+* Joyal’s generalization of Kripke-Beth semantics for intuitionistic logic to sheaf semantics (Lambek & Scott 1986, Mac Lane & Moerdijk 1992)[^lambek-1986][^lambek-1986-2][^mac-1992];
+* Coherent and geometric logic, so-called, whose practical and conceptual significance has yet to be explored (Makkai & Reyes 1977, Mac Lane & Moerdiejk 1992, Johnstone 2002, Caramello 2011b, 2012a)[^caramello-2012a][^mac-1992][^makkai-1977];
+* The notions of generic model and classifying topos of a theory (Makkai & Reyes 1977, Boileau & Joyal 1981, Bell 1988, Mac Lane & Moerdijk 1992, Johnstone 2002, Caramello 2012b)[^bell-1988][^bell-1988-2][^boileau-1981][^caramello-2012b][^mac-1992][^makkai-1988][^makkai-1977][^moerdijk-2002];
+* The notion of strong conceptual completeness and the associated theorems (Makkai & Reyes 1977, Butz & Moerdijk 1999, Makkai 1981, Pitts 1989, Johnstone 2002)[^makkai-1999][^makkai-1989][^makkai-1977][^moerdijk-2002][^pitts-1989][^pitts-1989-2];
+* Geometric proofs of the independence of the continuum hypothesis and other strong axioms of set theory (Tierney 1972, Bunge 1974, Freyd 1980, 1987, Blass & Scedrov 1983, 1989, 1992, Mac Lane & Moerdijk 1992)[^blass-1983][^blass-1989][^blass-1992][^bunge-1974][^freyd-1980][^freyd-1987][^freyd-1987-2][^mac-1992][^tierney-1972];
+* Models and development of constructive mathematics (see bibliography below);
+* Synthetic differential geometry, an alternative to standard and non-standard analysis (Kock 1981, Bell 1998, 2001, 2006)[^bell-1998][^bell-2001][^kock-2006];
+* The construction of the so-called effective topos, in which every function on the natural numbers is recursive (McLarty 1992, Hyland 1982, 1991, Van Oosten 2002, Van Oosten 2008)[^hyland-1982][^hyland-1991][^hyland-2002][^mclarty-1991][^mclarty-1992][^van-2002][^van-2008];
+* Categorical models of linear logic, modal logic, fuzzy sets, and general higher-order type theories (Reyes 1991, Reyes & Zawadoski 1993, Reyes & Zolfaghari 1991, 1996, Makkai & Reyes 1995, Ghilardi & Zawadowski 2002, Rodabaugh & Klement 2003, Jacobs 1999, Taylor 1999, Johnstone 2002, Blute & Scott 2004, Awodey & Warren 2009, Awodey et al. 2013, Kishida 2018, Cockett &Seely 2018)[^awodey-2013][^awodey-2009][^blute-2004][^cockett-2018][^ghilardi-2002][^jacobs-1999][^kishida-2018][^makkai-1995][^reyes-1991][^reyes-1993][^reyes-1991-2][^reyes-1996][^taylor-1999];
+* A graphical syntax called “sketches” (Barr & Wells 1985, 1999, Makkai 1997a, 1997b, 1997c, Johnstone 2002)[^barr-1985][^barr-1999][^makkai-1997a][^makkai-1997b][^makkai-1997c].
+* Quantum logic, the foundations of quantum physics and quantum field theory (Brunetti et al. 2003, Abramsky & Duncan 2006, Heunen et al. 2009, Baez & Stay 2010, Baez & Lauda 2011, Coecke 2011, Isham 2011, Döring 2011, Eva 2017, Coecke & Kissinger 2018)[^abramsky-2006][^baez-2011][^baez-2010][^baez-2010-2][^brunetti-2003][^coecke-2011][^coecke-2018][^döring-2011][^eva-2017][^heunen-2009][^isham-2011].
 
 Categorical tools in logic offer considerable flexibility, as is illustrated by the fact that almost all the surprising results of constructive and intuitionistic mathematics can be modeled in a proper categorical setting. At the same time, the standard set-theoretic notions, e.g. Tarski’s semantics, have found natural generalizations in categories. Thus, categorical logic has roots in logic as it was developed in the twentieth century, while at the same time providing a powerful and novel framework with numerous links to other parts of mathematics.
 
@@ -250,26 +250,22 @@ The citations in this guide and in the text above can all be found in the list b
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=category-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/category-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=category-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/category-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=category-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/category-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=category-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/category-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Cheng, E. & Lauda, A., 2004, [*Higher-Dimensional Categories: an illustrated guide book*](http://eugeniacheng.com/wp-content/uploads/2017/02/cheng-lauda-guidebook.pdf).
-- Fong, B. and Spivak, D., 2019, “[Graphical Regular Logic](https://arxiv.org/pdf/1812.05765v2.pdf)”, available at arXiv.org.
-- [The category theory mailing list](http://www.mta.ca/~cat-dist/) (with many links and useful information)
-- [The n-category Cafe, A blog on higher-dimensional categories, physics and philosophy](http://golem.ph.utexas.edu/category/)
-- [The nLab](https://ncatlab.org/nlab/show/HomePage/) (an open access resource on categories and higher-dimensional categories)
-- [Logic Matters](https://www.logicmatters.net/categories/) Peter Smith’s blog on logic. It contains a page on category theory with many references and discussions.
-- [The Catsters’ Category Theory Videos, introducing the basic concepts of category theory](https://www.youtube.com/watch?v=yeQcmxM2e5I&list=PLlGXNwjYhXYxKVa67r0pKuYufECy713bv/)
-- [Math3Ma](https://www.math3ma.com/categories/) A math blog that contains introductions to the main concepts of category theory, set theory and other mathematical topics
+* Cheng, E. & Lauda, A., 2004, [*Higher-Dimensional Categories: an illustrated guide book*](http://eugeniacheng.com/wp-content/uploads/2017/02/cheng-lauda-guidebook.pdf).
+* Fong, B. and Spivak, D., 2019, “[Graphical Regular Logic](https://arxiv.org/pdf/1812.05765v2.pdf)”, available at arXiv.org.
+* [The category theory mailing list](http://www.mta.ca/~cat-dist/) (with many links and useful information)
+* [The n-category Cafe, A blog on higher-dimensional categories, physics and philosophy](http://golem.ph.utexas.edu/category/)
+* [The nLab](https://ncatlab.org/nlab/show/HomePage/) (an open access resource on categories and higher-dimensional categories)
+* [Logic Matters](https://www.logicmatters.net/categories/) Peter Smith’s blog on logic. It contains a page on category theory with many references and discussions.
+* [The Catsters’ Category Theory Videos, introducing the basic concepts of category theory](https://www.youtube.com/watch?v=yeQcmxM2e5I&list=PLlGXNwjYhXYxKVa67r0pKuYufECy713bv/)
+* [Math3Ma](https://www.math3ma.com/categories/) A math blog that contains introductions to the main concepts of category theory, set theory and other mathematical topics
 
 ## Related Entries
 
-logic: classical | mathematics, philosophy of | set theory
+[logic: classical](../l/logic-classical.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [set theory](../s/set-theory.md)
 
 [^abramsky-2006]: Abramsky, S. & Duncan, R., 2006, “A Categorical Quantum Logic”, *Mathematical Structures in Computer Science*, 16 (3): 469–489.
 

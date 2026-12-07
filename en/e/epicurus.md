@@ -1,4 +1,5 @@
 # Epicurus
+
 **First published Mon Jan 10, 2005; substantive revision Fri Jul 8, 2022**
 
 *Konstan, David*
@@ -115,20 +116,16 @@ When Epicurus spoke of friendship, he may have had at least partly in mind speci
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epicurus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epicurus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epicurus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epicurus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epicurus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epicurus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epicurus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epicurus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Epicurus](http://www.utm.edu/research/iep/e/epicur.htm), by Tim O’Keefe (Georgia State University), in the *Internet Encyclopedia of Philosophy*.
-- [Epicurus and his Principles](http://www.historyofphilosophy.net/epicurus-principles/), a short podcast by Peter Adamson (Philosophy, LMU Munich).
+* [Epicurus](http://www.utm.edu/research/iep/e/epicur.htm), by Tim O’Keefe (Georgia State University), in the *Internet Encyclopedia of Philosophy*.
+* [Epicurus and his Principles](http://www.historyofphilosophy.net/epicurus-principles/), a short podcast by Peter Adamson (Philosophy, LMU Munich).
 
 ## Related Entries
 
-Aristotle | atomism: ancient | continuity and infinitesimals | contractarianism | Cyrenaics | Democritus | friendship | hedonism | Lucretius | physicalism
+[Aristotle](../a/aristotle.md) | [atomism: ancient](../a/atomism-ancient.md) | [continuity and infinitesimals](../c/continuity.md) | [contractarianism](../c/contractarianism.md) | [Cyrenaics](../c/cyrenaics.md) | [Democritus](../d/democritus.md) | [friendship](../f/friendship.md) | [hedonism](../h/hedonism.md) | [Lucretius](../l/lucretius.md) | [physicalism](../p/physicalism.md)
 
 [^annas-2001]: Annas, Julia (ed.), and Raphael Woolf (trans.), 2001. *Cicero: On Moral Ends*, Cambridge: Cambridge University Press.
 

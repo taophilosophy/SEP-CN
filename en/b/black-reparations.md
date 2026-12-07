@@ -1,4 +1,5 @@
 # Black Reparations
+
 **First published Tue Dec 14, 2010; substantive revision Thu Jan 13, 2022**
 
 *Boxill, Bernard, Corlett, J. Angelo*
@@ -145,11 +146,7 @@ But also owed to U.S. blacks are non-compensatory reparations. Among other thing
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=black-reparations). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/black-reparations/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=black-reparations&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/black-reparations/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=black-reparations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/black-reparations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=black-reparations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/black-reparations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -157,7 +154,7 @@ But also owed to U.S. blacks are non-compensatory reparations. Among other thing
 
 ## Related Entries
 
-justice: intergenerational | Locke, John: political philosophy | Négritude | race-black-identity | responsibility: collective
+[justice: intergenerational](../j/justice-intergenerational.md) | [Locke, John: political philosophy](../l/locke-political.md) | [Négritude](../n/negritude.md) | race-black-identity | [responsibility: collective](../c/collective-responsibility.md)
 
 ### Acknowledgments
 

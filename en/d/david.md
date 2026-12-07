@@ -1,4 +1,5 @@
 # David
+
 **First published Mon Sep 8, 2003; substantive revision Fri May 18, 2018**
 
 *Wildberg, Christian*
@@ -39,11 +40,7 @@ The third difficulty concerns the Greek manuscript tradition. All of our older m
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=david). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/david/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=david&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/david/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=david" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/david/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=david&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/david/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -51,7 +48,7 @@ The third difficulty concerns the Greek manuscript tradition. All of our older m
 
 ## Related Entries
 
-Ammonius | Aristotle | Elias | Olympiodorus | Philoponus | Porphyry
+[Ammonius](../a/ammonius.md) | [Aristotle](../a/aristotle.md) | [Elias](../e/elias.md) | [Olympiodorus](../o/olympiodorus.md) | [Philoponus](../p/philoponus.md) | [Porphyry](../p/porphyry.md)
 
 [^aversatjan-1981]: Aversatjan, S., 1981. “David l’Invincible et sa doctrine philosophique,” *Revue des études arméniennes*, 15: 33–43.
 

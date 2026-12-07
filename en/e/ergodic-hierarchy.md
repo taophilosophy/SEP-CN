@@ -1,4 +1,5 @@
 # The Ergodic Hierarchy
+
 **First published Wed Apr 13, 2011; substantive revision Wed Oct 8, 2025**
 
 *Frigg, Roman, Berkovitz, Joseph, Kronz, Fred*
@@ -105,9 +106,7 @@ Bernoulli $\subset$ Kolmogorov $\subset$ Strong Mixing $\subset$ Weak Mixing $\s
 
 The diagram is intended to indicate that all Bernoulli systems are Kolmogorov systems, all Kolmogorov systems are strong mixing systems, and so on. Hence all systems in EH are ergodic. However, the converse relations do not hold: not all ergodic systems are weak mixing, and so on. In what follows a system that is ergodic but not weak mixing is referred to as *merely ergodic* and similarly for the next three levels.[^note-8]
 
-| ![Figure 4a](../assets/ergodic-hierarchy/figure4a.jpg) | ![Figure 4b](../assets/ergodic-hierarchy/figure4b.jpg) |
-| --- | --- |
-| (4a) | (4b) |
+<table> <tbody> <tr> <td> <img alt="Figure 4a" src="../assets/ergodic-hierarchy/figure4a.jpg" /> </td> <td> <img alt="Figure 4b" src="../assets/ergodic-hierarchy/figure4b.jpg" /> </td> </tr> <tr> <td>(4a)</td> <td>(4b)</td> </tr> </tbody> </table>
 
 *Figure 4:* Mixing
 
@@ -191,7 +190,7 @@ There are two further notions that are crucial to the theory of Bernoulli system
 
 The concepts of EH, and in particular ergodicity itself, play important roles in the foundation of statistical mechanics (SM). In this section we review what these roles are.
 
-A discussion of SM faces an immediate problem. Foundational debates in many other fields of physics can take as their point of departure a generally accepted formalism. Things are different in SM. Unlike, say, relativity theory, SM has not yet found a generally accepted theoretical framework, let alone a canonical formulation.[^note-12] What we find in SM is plethora of different approaches and schools, each with its own programme and mathematical apparatus.[^note-13] However, all these schools use (slight variants) of either of two theoretical frameworks, one of which can be associated with Boltzmann (1877)[^boltzmann-1877] and the other with Gibbs (1902)[^gibbs-1902], and can thereby be classify either as ‘Boltzmannian’ or ‘Gibbsian’. For this reason we divide our presentation of SM into a two parts, one for each of these families of approaches. For further discussions of SM see the entry [Philosophy of Statistical Mechanics](https://plato.stanford.edu/entries/statphys-statmech/).
+A discussion of SM faces an immediate problem. Foundational debates in many other fields of physics can take as their point of departure a generally accepted formalism. Things are different in SM. Unlike, say, relativity theory, SM has not yet found a generally accepted theoretical framework, let alone a canonical formulation.[^note-12] What we find in SM is plethora of different approaches and schools, each with its own programme and mathematical apparatus.[^note-13] However, all these schools use (slight variants) of either of two theoretical frameworks, one of which can be associated with Boltzmann (1877)[^boltzmann-1877] and the other with Gibbs (1902)[^gibbs-1902], and can thereby be classify either as ‘Boltzmannian’ or ‘Gibbsian’. For this reason we divide our presentation of SM into a two parts, one for each of these families of approaches. For further discussions of SM see the entry [Philosophy of Statistical Mechanics](../s/statphys-statmech.md).
 
 ### 4.1 Boltzmannian SM
 
@@ -199,9 +198,7 @@ We first introduce the main elements of the Boltzmannian framework and then turn
 
 It is one of the fundamental posits of the Boltzmann approach that macrostates supervene on microstates, meaning that a change in a system’s macrostate must be accompanied by a change in its microstate (for a discussion of supervenience see McLaughlin and Bennett 2005, and references therein). For instance, it is not possible to change the pressure of a system and at the same time keep its micro-state constant. Hence, to every given microstate $x$ there corresponds *exactly one* macrostate. Let us refer to this macrostate as $M(x)$. This determination relation is not one-to-one; in fact many different $x$ can correspond to the same macrostate. We now group together all microstates $x$ that correspond to the same macro-state, which yields a partitioning of the phase space in non-overlapping regions, each corresponding to a macro-state. For this reason we also use the same letters, $M_1 ,\ldots ,M_k$, to refer to macro-states and the corresponding regions in phase space. This is illustrated in Figure 6a.
 
-| ![Figure 6b](../assets/ergodic-hierarchy/figure6a.jpg) | ![Figure 6b](../assets/ergodic-hierarchy/figure6b.jpg) |
-| --- | --- |
-| (6a) | (6b) |
+<table> <tbody> <tr> <td> <img alt="Figure 6b" src="../assets/ergodic-hierarchy/figure6a.jpg" /> </td> <td> <img alt="Figure 6b" src="../assets/ergodic-hierarchy/figure6b.jpg" /> </td> </tr> <tr> <td>(6a)</td> <td>(6b)</td> </tr> </tbody> </table>
 
 *Figure 6:* The macrostate structure of $X$.
 
@@ -379,21 +376,17 @@ Ergodic theory plays an important role in statistical physics, and EH, or some m
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ergodic-hierarchy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ergodic-hierarchy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ergodic-hierarchy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ergodic-hierarchy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ergodic-hierarchy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ergodic-hierarchy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ergodic-hierarchy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ergodic-hierarchy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Simanyi, N., 2010, “[The Boltzmann-Sinai Ergodic Hypothesis in Full Generality](https://arxiv.org/abs/1007.1206)”, manuscript at arxiv.org 1007.1206.
-- Maroney, O., 2008, “[The Physical Basis of the Gibbs-von Neumann entropy](https://arxiv.org/abs/quant-ph/0701127),” manuscript at arXiv.org.
-- [Ergodic Theory](http://mathworld.wolfram.com/ErgodicTheory.html), from Wolfram MathWorld
+* Simanyi, N., 2010, “[The Boltzmann-Sinai Ergodic Hypothesis in Full Generality](https://arxiv.org/abs/1007.1206)”, manuscript at arxiv.org 1007.1206.
+* Maroney, O., 2008, “[The Physical Basis of the Gibbs-von Neumann entropy](https://arxiv.org/abs/quant-ph/0701127),” manuscript at arXiv.org.
+* [Ergodic Theory](http://mathworld.wolfram.com/ErgodicTheory.html), from Wolfram MathWorld
 
 ## Related Entries
 
-statistical physics: Boltzmann’s work in | supervenience
+[statistical physics: Boltzmann’s work in](../s/statphys-Boltzmann.md) | [supervenience](../s/supervenience.md)
 
 ## Notes（原文脚注）
 

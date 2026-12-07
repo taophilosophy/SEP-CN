@@ -1,4 +1,5 @@
 # Robert Alyngton
+
 **First published Wed Jul 25, 2001; substantive revision Mon Jan 17, 2022**
 
 *Conti, Alessandro*
@@ -11,10 +12,10 @@ Not a great deal is known of Robert Alyngton’s life. Most of the information a
 
 According to Emden 1957–59 and Ashworth & Spade 1992, Alyngton was of considerable repute as a logician. Among his extant works, the following can be mentioned (the most complete list of his writings is found in Bale 1557–59 [pp. 519–20]):
 
-- A commentary on Aristotle’s *Categories* (*Litteralis sententia super Praedicamenta Aristotelis* [henceforward *In Cat*.]), partially edited in Conti 1993 (pp. 242–306). (All references are to the pages of this edition or, for the unedited portions, to the ms. London, Lambeth Palace 393.)
-- A treatise on the supposition of terms (*Tractatus de suppositionibus terminorum*).
-- A commentary on the *Liber sex principiorum*.
-- A treatise on the genera of being (*Tractatus generum*).
+* A commentary on Aristotle’s *Categories* (*Litteralis sententia super Praedicamenta Aristotelis* [henceforward *In Cat*.]), partially edited in Conti 1993 (pp. 242–306). (All references are to the pages of this edition or, for the unedited portions, to the ms. London, Lambeth Palace 393.)
+* A treatise on the supposition of terms (*Tractatus de suppositionibus terminorum*).
+* A commentary on the *Liber sex principiorum*.
+* A treatise on the genera of being (*Tractatus generum*).
 
 ## 2. Being and Categories
 
@@ -120,11 +121,7 @@ Alyngton’s theory of categories is an interesting example of that partial diss
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alyngton). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alyngton/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alyngton&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alyngton/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alyngton" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alyngton/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alyngton&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alyngton/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -132,7 +129,7 @@ Alyngton’s theory of categories is an interesting example of that partial diss
 
 ## Related Entries
 
-Burley [Burleigh], Walter | Penbygull, William | Sharpe, Johannes | Wyclif, John
+[Burley \[Burleigh\], Walter](../b/burley.md) | [Penbygull, William](../p/penbygull.md) | [Sharpe, Johannes](../s/sharpe.md) | [Wyclif, John](../w/wyclif.md)
 
 [^litteralis-1993]: *Litteralis sententia super Praedicamenta Aristotelis*, in A.D. Conti, “Linguaggio e realtà nel commento alle *Categorie* di Robert Alyngton,” *Documenti e studi sulla tradizione filosofica medievale* 4 (1993), pp. 179–306, at pp. 242–306. Partial edition: only chaps. 2, 3, 4, and 7, and the first section of chap. 5.
 

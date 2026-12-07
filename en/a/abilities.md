@@ -1,4 +1,5 @@
 # Abilities
+
 **First published Tue Jan 26, 2010; substantive revision Tue Apr 22, 2025**
 
 *Maier, John, Kikkert, Sophie*
@@ -47,7 +48,7 @@ Whatever our view of ability’s relation to know how, there is a further questi
 
 Alternatively, one might suggest that having a skill is best understood as having an ability that meets certain further conditions. One oft-mentioned condition that is thought to distinguish skills from other abilities is that developing and maintaining a skill requires practice (e.g., McGeer 2018; Robb 2020; Shepherd 2021; Fridland 2021)[^fridland-2021][^mcgeer-2018][^robb-2020][^shepherd-2021]. Another influential suggestion concerning what sets skills apart is that their exercise involves “strategic control” (Fridland 2014, 2021)[^fridland-2014][^fridland-2021]. This is to say that “skilled agents are able to modify, adjust and adapt their practical intentions in ways that are appropriate, effective, and flexible given their overall goals” (Fridland 2021, p. 5939)[^fridland-2021]. This view allows that knowledge of certain propositions (e.g., ‘it is best to wait with *A*’ing given my circumstances’) plays an important role in skilled action, without suggesting that skill reduces to propositional knowledge.
 
-Ultimately, accurately accounting for the nature of know how, skill, and their relationship to abilities remains an open and intriguing problem. For further discussion of the relation between ability and know how, see the entry on knowledge how.
+Ultimately, accurately accounting for the nature of know how, skill, and their relationship to abilities remains an open and intriguing problem. For further discussion of the relation between ability and know how, see the entry on [knowledge how](../k/knowledge-how.md).
 
 ## 2. Distinctions in ability
 
@@ -215,7 +216,7 @@ Two points about (MA) bear noting. First, sometimes ‘modal’ is used loosely 
 
 Second, while (MA) has been presented as an alternative to (CA), (CA) is arguably just one particular version of (MA). For, as noted above, (CA) appeals to a subjunctive conditional, and the standard semantics for the subjunctive conditional (developed in slightly different ways in Stalnaker 1968 and Lewis 1973)[^lewis-1973][^stalnaker-1968] involve quantification over possible worlds. Specifically, (on Stalnaker’s version) a subjunctive conditional is true just in case its consequent is true at the world where its antecedent is true that is otherwise maximally similar to the actual world. In these terms, (CA) is roughly equivalent to the following:
 
-**(CA_{modal})**
+**(CA<sub>modal</sub>)**
 
 *S* has the ability to *A* iff *S* does *A* at a world at which *S* tries to *A* that is otherwise maximally similar to the actual world.
 
@@ -259,7 +260,7 @@ $\Diamond(A \lor B) \to (\Diamond A \lor \Diamond B).$
 
 Informally, (2) expresses the principle that if an agent has the ability to perform one of two actions, then she has the ability to perform either the first action or the second action. This is, Kenny argues, false of ability.
 
-Let us begin with (1). Kenny claims that this principle is false in light of cases like the following: ‘A hopeless darts player may, once in a lifetime, hit the bull, but be unable to repeat the performance because he does not have the ability to hit the bull’ (Kenny 1975, 136)[^kenny-1975]. This kind of ‘fluky success’ has been extensively discussed in the philosophical literature — perhaps most famously in Austin (1956)[^austin-1956] — in order to make a variety of points. Kenny’s insight is to observe that these simple cases tell against the modal analysis of ability, as they violate an axiom of many modal logics, namely any system as strong as the system **T** (for an introduction to various systems and their axioms, see the entry on modal logic).
+Let us begin with (1). Kenny claims that this principle is false in light of cases like the following: ‘A hopeless darts player may, once in a lifetime, hit the bull, but be unable to repeat the performance because he does not have the ability to hit the bull’ (Kenny 1975, 136)[^kenny-1975]. This kind of ‘fluky success’ has been extensively discussed in the philosophical literature — perhaps most famously in Austin (1956)[^austin-1956] — in order to make a variety of points. Kenny’s insight is to observe that these simple cases tell against the modal analysis of ability, as they violate an axiom of many modal logics, namely any system as strong as the system **T** (for an introduction to various systems and their axioms, see the entry on [modal logic](../l/logic-modal.md)).
 
 A simple response to this point is to deny that **T** (or any stronger logic) is the correct logic for ability. To deny this is still to allow for a treatment of ability within the framework of possible worlds. Notably, the modal logic **K** is one that fails to validate (1). A natural response to Kenny’s first point, then, is to say that **K**, rather than **T** or some stronger system, is the correct modal logic of ability.
 
@@ -335,11 +336,7 @@ A second challenge arises on the common assumption that having abilities is valu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abilities). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/abilities/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=abilities&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/abilities/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abilities" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/abilities/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=abilities&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/abilities/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -347,7 +344,7 @@ A second challenge arises on the common assumption that having abilities is valu
 
 ## Related Entries
 
-[disability: definitions and models](https://plato.stanford.edu/entries/disability/) | action | compatibilism | conditionals | dispositions | incompatibilism: arguments for | knowledge how | logic: modal
+[disability: definitions and models](../d/disability.md) | [action](../a/action.md) | [compatibilism](../c/compatibilism.md) | [conditionals](../c/conditionals.md) | [dispositions](../d/dispositions.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [knowledge how](../k/knowledge-how.md) | [logic: modal](../l/logic-modal.md)
 
 ### Acknowledgments
 

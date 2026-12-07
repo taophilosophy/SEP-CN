@@ -1,4 +1,5 @@
 # Heinrich Cornelius Agrippa von Nettesheim
+
 **First published Wed Feb 15, 2017; substantive revision Fri Mar 28, 2025**
 
 *Compagni, Vittoria Perrone*
@@ -101,19 +102,15 @@ Agrippa’s overall *oeuvre* may be regarded as an uninterrupted meditation on h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=agrippa-nettesheim). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/agrippa-nettesheim/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=agrippa-nettesheim&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/agrippa-nettesheim/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=agrippa-nettesheim" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/agrippa-nettesheim/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=agrippa-nettesheim&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/agrippa-nettesheim/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nauert, Charles, “Heinrich Cornelius Agrippa von Nettesheim,” *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/agrippa-nettesheim/](https://plato.stanford.edu/archives/win2016/entries/agrippa-nettesheim/)>. [This was the previous entry on von Nettesheim in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=agrippa-nettesheim).]
+* Nauert, Charles, “Heinrich Cornelius Agrippa von Nettesheim,” *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/agrippa-nettesheim/](../a/agrippa-nettesheim.md)>. [This was the previous entry on von Nettesheim in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=agrippa-nettesheim).]
 
 ## Related Entries
 
-Ficino, Marsilio | hermetism | humanism: in the Renaissance | Neoplatonism: in the Renaissance | Pico della Mirandola, Giovanni | Plotinus | skepticism
+[Ficino, Marsilio](../f/ficino.md) | hermetism | humanism: in the Renaissance | Neoplatonism: in the Renaissance | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Plotinus](../p/plotinus.md) | [skepticism](../s/skepticism.md)
 
 [^opera-1972]: *Opera*, 2 volumes, Lyon, per Beringos fratres, [n.d.]. [The imprint of this edition is false, since the Bering firm had ceased publishing several decades before. Zambelli (1972: 149–50) suggested attributing it to the publisher Tommaso Guarino of Basel in 1580.] Reprinted Hildesheim-New York: Olms, 1970.
 

@@ -1,4 +1,5 @@
 # Epistemology in Classical Indian Philosophy
+
 **First published Thu Mar 3, 2011; substantive revision Wed Mar 13, 2024**
 
 *Phillips, Stephen, Vaidya, Anand*
@@ -107,17 +108,17 @@ However, one should not think that the epistemologists’ inference is non-monot
 
 Targeting the relationship of pervasion in Uddyotakara’s second condition, *vyāpti-smaraṇa*, which appears to be the ontological underpinning of Dignāga’s conditions (2) and (3), Dharmakīrti divides inferences into three kinds:
 
-- *sva-bhāva* (self-nature: “It’s a tree because it’s a *śiṃśapā* oak”)
-- *tad-utpatti* (causality: “Fire is there because smoke is there”)
-- *anupalabdhi* (non-perception: “There is no pot here because none is perceived”).
+* *sva-bhāva* (self-nature: “It’s a tree because it’s a *śiṃśapā* oak”)
+* *tad-utpatti* (causality: “Fire is there because smoke is there”)
+* *anupalabdhi* (non-perception: “There is no pot here because none is perceived”).
 
 Yogācāra holds that with the first type of inference the underpinning pervasion is “internal” (*antar-vyāpti*). We may think of this as an internal relation between concepts and thus as similar to the *a priori* of Western philosophy. But it is actually a technical point about whether the term that picks out the inferential subject or subjects—think of the *pakṣa* as a set—closes it off from being included in the inductive base of the generalization (or extrapolation, according to Ganeri 2001b)[^ganeri-2001b] that gives us knowledge of a pervasion relationship. Mīmāṃsā and Nyāya rule out this kind of inference as begging the question: we want to know whether the inferential subject possesses the probandum property and so to cite that subject itself, even a part of it, runs counter to the very purpose of inference.
 
 Later Nyāya divides inferences not according to the ontology of pervasion (which is mapped onto the Nyāya-Vaiśeṣika ontology and causal theory, sometimes not very successfully) but rather by the way a pervasion is known:
 
-- *anvaya-vyatireka* (“positive and negative”): inferences based on positive and negative correlations where both are available, i.e., cases where, for example, smokiness and fieriness have been known to occur together, kitchen hearths, campfires, etc., like (it is claimed) yonder smoky mountain where being-fiery is to be proved, taken along with negative examples where the prover as well as the probandum is known not to occur
-- *kevala-anvaya* (“positive only”): inferences based on positive correlations only, where there are no known examples of an absence of the probandum property, such as would have to be the case with the universally present property, knowability (there is nothing that is not knowable)
-- *kevala-vyatireka* (“negative only”): inferences based on negative correlations only where outside of the inferential subject there are no known cases of the probandum.
+* *anvaya-vyatireka* (“positive and negative”): inferences based on positive and negative correlations where both are available, i.e., cases where, for example, smokiness and fieriness have been known to occur together, kitchen hearths, campfires, etc., like (it is claimed) yonder smoky mountain where being-fiery is to be proved, taken along with negative examples where the prover as well as the probandum is known not to occur
+* *kevala-anvaya* (“positive only”): inferences based on positive correlations only, where there are no known examples of an absence of the probandum property, such as would have to be the case with the universally present property, knowability (there is nothing that is not knowable)
+* *kevala-vyatireka* (“negative only”): inferences based on negative correlations only where outside of the inferential subject there are no known cases of the probandum.
 
 Many of the inferences that Buddhists identify as hinging on an “internal pervasion” (*antar-vyāpti*) Nyāya philosophers see as “negative only” (*kevala-vyatireka*). Taking a particular *śiṃśapā* oak as the *pakṣa*, we have the negative correlation proving it is a tree: whatever is not a tree, is not a *śiṃśapā* oak, for example, a lotus.
 
@@ -260,11 +261,7 @@ Vaidya (2013)[^vaidya-2013] argues that the evidence in favor of disjunctivism p
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemology-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -272,7 +269,7 @@ Vaidya (2013)[^vaidya-2013] argues that the evidence in favor of disjunctivism p
 
 ## Related Entries
 
-analogy and analogical reasoning | Bhartṛhari | certainty | concepts | contradiction | Dharmakīrti | dispositions | Early Modern India, analytic philosophy in | epistemology | Gaṅgeśa | God: and other ultimates | Indian Philosophy (Classical): language and testimony | individuals and individuation | induction: problem of | intentionality | knowledge: analysis of | Kumārila | memory | Nāgārjuna | perception: the problem of | predication | presupposition | properties | reasons for action: justification, motivation, explanation | reference | skepticism | Śrīharṣa | substance | truth | Yogācāra
+[analogy and analogical reasoning](../r/reasoning-analogy.md) | Bhartṛhari | [certainty](../c/certainty.md) | [concepts](../c/concepts.md) | [contradiction](../c/contradiction.md) | [Dharmakīrti](../d/dharmakiirti.md) | [dispositions](../d/dispositions.md) | [Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [epistemology](../e/epistemology.md) | [Gaṅgeśa](../g/gangesa.md) | [God: and other ultimates](../g/god-ultimates.md) | [Indian Philosophy (Classical): language and testimony](../l/language-india.md) | individuals and individuation | [induction: problem of](../i/induction-problem.md) | [intentionality](../i/intentionality.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [Kumārila](../k/kumaarila.md) | [memory](../m/memory.md) | [Nāgārjuna](../n/nagarjuna.md) | [perception: the problem of](../p/perception-problem.md) | predication | [presupposition](../p/presupposition.md) | [properties](../p/properties.md) | [reasons for action: justification, motivation, explanation](../r/reasons-just-vs-expl.md) | [reference](../r/reference.md) | [skepticism](../s/skepticism.md) | [Śrīharṣa](../s/sriharsa.md) | [substance](../s/substance.md) | [truth](../t/truth.md) | [Yogācāra](../y/yogacara.md)
 
 ### Acknowledgments
 
@@ -376,7 +373,7 @@ Portions of the present entry were taken from the first author’s *Epistemology
 
 [^jha-1978]: Jha, Ganganatha, 1978 (reprint). *The Prābhākara School of Pūrva Mīmāṃsā*, Delhi: Motilal Banarsidass.
 
-[^koons-2013]: Koons, Robert, 2013. “Defeasible Reasoning,” *Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/reasoning-defeasible/](https://plato.stanford.edu/archives/spr2013/entries/reasoning-defeasible/)>.
+[^koons-2013]: Koons, Robert, 2013. “Defeasible Reasoning,” *Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/reasoning-defeasible/](../r/reasoning-defeasible.md)>.
 
 [^kumar-1980]: Kumar, Shiv, 1980. *Upamāna in Indian Philosophy*, Delhi: Eastern Book Linkers.
 

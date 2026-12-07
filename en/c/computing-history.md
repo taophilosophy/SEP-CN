@@ -1,4 +1,5 @@
 # The Modern History of Computing
+
 **First published Mon Dec 18, 2000; substantive revision Fri Jun 9, 2006**
 
 *Copeland, B. Jack*
@@ -145,14 +146,14 @@ The Los Alamos physicist Stanley Frankel, responsible with von Neumann and other
 
 Other notable early stored-program electronic digital computers were:
 
-- EDSAC, 1949, built at Cambridge University by Maurice Wilkes
-- BINAC, 1949, built by Eckert's and Mauchly's Electronic Control Co., Philadelphia (opinions differ over whether BINAC ever actually worked)
-- Whirlwind I, 1949, Digital Computer Laboratory, Massachusetts Institute of Technology, Jay Forrester
-- SEAC, 1950, US Bureau of Standards Eastern Division, Washington D.C., Samuel Alexander, Ralph Slutz
-- SWAC, 1950, US Bureau of Standards Western Division, Institute for Numerical Analysis, University of California at Los Angeles, Harry Huskey
-- UNIVAC, 1951, Eckert-Mauchly Computer Corporation, Philadelphia (the first computer to be available commercially in the U.S.)
-- the IAS computer, 1952, Institute for Advanced Study, Princeton University, Julian Bigelow, Arthur Burks, Herman Goldstine, von Neumann, and others (thanks to von Neumann's publishing the specifications of the IAS machine, it became the model for a group of computers known as the Princeton Class machines; the IAS computer was also a strong influence on the IBM 701)
-- IBM 701, 1952, International Business Machine's first mass-produced electronic stored-program computer.
+* EDSAC, 1949, built at Cambridge University by Maurice Wilkes
+* BINAC, 1949, built by Eckert's and Mauchly's Electronic Control Co., Philadelphia (opinions differ over whether BINAC ever actually worked)
+* Whirlwind I, 1949, Digital Computer Laboratory, Massachusetts Institute of Technology, Jay Forrester
+* SEAC, 1950, US Bureau of Standards Eastern Division, Washington D.C., Samuel Alexander, Ralph Slutz
+* SWAC, 1950, US Bureau of Standards Western Division, Institute for Numerical Analysis, University of California at Los Angeles, Harry Huskey
+* UNIVAC, 1951, Eckert-Mauchly Computer Corporation, Philadelphia (the first computer to be available commercially in the U.S.)
+* the IAS computer, 1952, Institute for Advanced Study, Princeton University, Julian Bigelow, Arthur Burks, Herman Goldstine, von Neumann, and others (thanks to von Neumann's publishing the specifications of the IAS machine, it became the model for a group of computers known as the Princeton Class machines; the IAS computer was also a strong influence on the IBM 701)
+* IBM 701, 1952, International Business Machine's first mass-produced electronic stored-program computer.
 
 ## High-Speed Memory
 
@@ -182,26 +183,22 @@ Once the absolute reliability, relative cheapness, high capacity and permanent l
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computing-history). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/computing-history/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=computing-history&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/computing-history/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computing-history" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/computing-history/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=computing-history&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/computing-history/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Alan Turing Home Page](http://www.turing.org.uk/turing/)
-- [Australian Computer Museum Society](https://www.acms.org.au/)
-- [The Bletchley Park Home Page](https://bletchleypark.org.uk/)
-- [Charles Babbage Institute](http://www.cbi.umn.edu/)
-- [Frode Weierud's CryptoCellar](http://cryptocellar.org/)
-- [Logic and Computation Group at Penn](http://www.cis.upenn.edu/~lc/home.html)
-- [National Archive for the History of Computing](http://www.chstm.manchester.ac.uk/research/nahc/)
-- [National Cryptologic Museum](https://www.nsa.gov/about/cryptologic-heritage/museum/)
+* [The Alan Turing Home Page](http://www.turing.org.uk/turing/)
+* [Australian Computer Museum Society](https://www.acms.org.au/)
+* [The Bletchley Park Home Page](https://bletchleypark.org.uk/)
+* [Charles Babbage Institute](http://www.cbi.umn.edu/)
+* [Frode Weierud's CryptoCellar](http://cryptocellar.org/)
+* [Logic and Computation Group at Penn](http://www.cis.upenn.edu/~lc/home.html)
+* [National Archive for the History of Computing](http://www.chstm.manchester.ac.uk/research/nahc/)
+* [National Cryptologic Museum](https://www.nsa.gov/about/cryptologic-heritage/museum/)
 
 ## Related Entries
 
-computability and complexity | recursive functions | Turing, Alan | Turing machines
+[computability and complexity](../c/computability.md) | [recursive functions](../r/recursive-functions.md) | [Turing, Alan](../t/turing.md) | [Turing machines](../t/turing-machine.md)
 
 [^babbage-1994]: Babbage, C. (ed. by Campbell-Kelly, M.), 1994, *Passages from the Life of a Philosopher*, New Brunswick: Rutgers University Press
 

@@ -1,4 +1,5 @@
 # The Equivalence of Mass and Energy
+
 **First published Wed Sep 12, 2001; substantive revision Thu Oct 1, 2026**
 
 *Fernflores, Francisco*
@@ -60,7 +61,7 @@ Furthermore, there are conceptual reasons why both Einstein and many contemporar
 Henceforth, we will adopt the accepted convention, though it is admittedly not universally followed especially in older sources, of using the following symbols with their stated meanings (see Table 1):
 
 | *Symbol* | *Meaning* |
-| --- | --- |
+| -------- | --------- |
 | $E$ | The total energy of a physical system, unless otherwise indicated |
 | $E_o$ | The rest energy of a physical system or an amount of energy as measured in the rest frame of an object (typically energy that is emitted or absorbed by an object) |
 | $m$ | The mass (i.e., rest-mass) of a physical system |
@@ -221,10 +222,7 @@ Interpretations of mass-energy equivalence can be organized according to how the
 
 The only combination of answers to questions (1) and (2) that is inconsistent is to say that mass and energy are the same property of physical systems but that the conversion of mass into energy (or vice versa) is a genuine physical process. All the other three combinations of answers to questions (1) and (2) are viable and have been held, at one time or another, by physicists or philosophers as indicated by the examples given in Table 2.
 
-|   | *Conversion* | *No Conversion* |
-| --- | --- | --- |
-| *Same Property* | X | Torretti (1996)[^torretti-1996], Eddington (1929)[^eddington-1929] |
-| *Different Properties* | Rindler (1977)[^rindler-1977] (conversion is *possible*) | Bondi & Spurgin (1987) |
+<table> <thead> <tr> <td></td> <th class="left" scope="col"><em>Conversion</em></th> <th class="left" scope="col"><em>No Conversion</em></th> </tr> </thead> <tbody> <tr> <th class="left" scope="row"><em>Same Property</em></th> <td>X</td> <td>Torretti (1996)[^torretti-1996], Eddington (1929)[^eddington-1929]</td> </tr> <tr> <th class="left" scope="row"><em>Different Properties</em></th> <td>Rindler (1977)[^rindler-1977] <br /> (conversion is <em>possible</em>)</td> <td>Bondi &amp; Spurgin (1987)</td> </tr> </tbody> </table>
 
 *Table 2.* Interpretations of mass-energy equivalence
 
@@ -380,11 +378,7 @@ In this entry, we have presented the physics of mass-energy equivalence as widel
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=equivME). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/equivME/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=equivME&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/equivME/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=equivME" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/equivME/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=equivME&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/equivME/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -392,7 +386,7 @@ In this entry, we have presented the physics of mass-energy equivalence as widel
 
 ## Related Entries
 
-Einstein, Albert: philosophy of science | ontological commitment | space and time: inertial frames
+[Einstein, Albert: philosophy of science](../e/einstein-philscience.md) | [ontological commitment](../o/ontological-commitment.md) | [space and time: inertial frames](../s/spacetime-iframes.md)
 
 [^baierlein-1991]: Baierlein, R., 1991, “Teaching $E = mc^2$: An Exploration of Some Issues,” *The Physics Teacher*, 29: 170–175
 

@@ -345,31 +345,27 @@ Ordered chronologically. Not exhaustive.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 Links to digitized photographic reproductions of early editions of Descartes’ works may be found under Original editions and early translations of major works. The following links are to other online editions:
 
-- [French *Meditations* and *Discourse*](http://abu.cnam.fr/BIB/auteurs/descartesr.html), online French text of the six Meditations and the *Discourse* (from the Association de Bibliophiles Universels, [http://abu.cnam.fr/](http://abu.cnam.fr/))
-- [French *Dioptrics*](https://classiques.uqam.ca/classiques/Descartes/dioptrique/dioptrique.html), online French text of *La dioptrique* (from Les classiques des sciences sociales, University of Quebec at Chicoutimi)
-- [French *Discourse* and *Meditations*](http://www.gutenberg.org/ebooks/13846), online French text of the *Discourse* and six Meditations plus the first three Objections and Replies, from the edition of Descartes’ works by Victor Cousin (Project Gutenburg)
-- [Latin *Meditations*](https://www.thelatinlibrary.com/des.html), online Latin text of the six Meditations (from The Latin Library, Classics Page, Neo-Latin, Descartes)
-- [Latin *Meditations*](http://www.gutenberg.org/ebooks/23306), online Latin text of the six Meditations, ed. Artur Buchenau. Leipzig: Felix Meiner, 1913 (from Project Gutenburg)
-- [French and English Passions](https://research.cgu.edu/descartes/) (1649/1650), side by side (Descartes Web Project, Claremont Graduate University)
+* [French *Meditations* and *Discourse*](http://abu.cnam.fr/BIB/auteurs/descartesr.html), online French text of the six Meditations and the *Discourse* (from the Association de Bibliophiles Universels, [http://abu.cnam.fr/](http://abu.cnam.fr/))
+* [French *Dioptrics*](https://classiques.uqam.ca/classiques/Descartes/dioptrique/dioptrique.html), online French text of *La dioptrique* (from Les classiques des sciences sociales, University of Quebec at Chicoutimi)
+* [French *Discourse* and *Meditations*](http://www.gutenberg.org/ebooks/13846), online French text of the *Discourse* and six Meditations plus the first three Objections and Replies, from the edition of Descartes’ works by Victor Cousin (Project Gutenburg)
+* [Latin *Meditations*](https://www.thelatinlibrary.com/des.html), online Latin text of the six Meditations (from The Latin Library, Classics Page, Neo-Latin, Descartes)
+* [Latin *Meditations*](http://www.gutenberg.org/ebooks/23306), online Latin text of the six Meditations, ed. Artur Buchenau. Leipzig: Felix Meiner, 1913 (from Project Gutenburg)
+* [French and English Passions](https://research.cgu.edu/descartes/) (1649/1650), side by side (Descartes Web Project, Claremont Graduate University)
 
 The following provide access to digital photographic reproductions of many additional texts:
 
-- [An Analytic Bibliography of On-Line Neo-Latin Texts](https://philological.cal.bham.ac.uk/bibliography/t.html), has links to more than 46,000 neo-Latin texts, including many by Descartes (Dana F. Sutton)
-- [Gallica](https://gallica.bnf.fr/), a search engine for a large digital collection (Bibliothèque nationale de France)
+* [An Analytic Bibliography of On-Line Neo-Latin Texts](https://philological.cal.bham.ac.uk/bibliography/t.html), has links to more than 46,000 neo-Latin texts, including many by Descartes (Dana F. Sutton)
+* [Gallica](https://gallica.bnf.fr/), a search engine for a large digital collection (Bibliothèque nationale de France)
 
 ## Related Entries
 
-Arnauld, Antoine | Cordemoy, Géraud de | Descartes, René: epistemology | Descartes, René: ethics | Descartes, René: life and works | Descartes, René: mathematics | Descartes, René: modal metaphysics | Descartes, René: ontological argument | Descartes, René: physics | Descartes, René: theory of ideas | Elisabeth, Princess of Bohemia | emotion: 17th and 18th century theories of | Gassendi, Pierre | La Forge, Louis de | Le Grand, Antoine | Malebranche, Nicolas | Mersenne, Marin | More, Henry | occasionalism | Poulain de la Barre, François | Regius, Henricus
+[Arnauld, Antoine](../a/arnauld.md) | [Cordemoy, Géraud de](../c/cordemoy.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: ethics](../d/descartes-ethics.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Descartes, René: mathematics](../d/descartes-mathematics.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [Descartes, René: physics](../d/descartes-physics.md) | [Descartes, René: theory of ideas](../d/descartes-ideas.md) | [Elisabeth, Princess of Bohemia](../e/elisabeth-bohemia.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Gassendi, Pierre](../g/gassendi.md) | [La Forge, Louis de](../l/la-forge.md) | [Le Grand, Antoine](../l/legrand.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Mersenne, Marin](../m/mersenne.md) | [More, Henry](../h/henry-more.md) | [occasionalism](../o/occasionalism.md) | [Poulain de la Barre, François](../f/francois-barre.md) | [Regius, Henricus](../h/henricus-regius.md)
 
 ### Acknowledgments
 
@@ -547,7 +543,7 @@ The author thanks Elle Kirsch, who served as research assistant and offered many
 
 [^des-2001]: Des Chene, Dennis, 2001, *Spirits and Clocks: Machine and Organism in Descartes*, Ithaca, NY: Cornell University Press.
 
-[^domski-2022]: Domski, Mary, 2022, “Descartes’ Mathematics”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/](https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/)>.
+[^domski-2022]: Domski, Mary, 2022, “Descartes’ Mathematics”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/](../d/descartes-mathematics.md)>.
 
 [^doney-1987]: Doney, Willis (ed.), 1987, *Eternal Truth and the Cartesian Circle*, New York: Garland Publishing.
 
@@ -583,9 +579,9 @@ The author thanks Elle Kirsch, who served as research assistant and offered many
 
 [^james-1997]: James, Susan, 1997, *Passion and Action: The Emotions in Seventheetnth-Century Philosophy*, Oxford: Clarendon Press.
 
-[^jorgensen-2020]: Jorgensen, Larry M., 2020, “Seventeenth-Century Theories of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/consciousness-17th/](https://plato.stanford.edu/archives/spr2020/entries/consciousness-17th/)>.
+[^jorgensen-2020]: Jorgensen, Larry M., 2020, “Seventeenth-Century Theories of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/consciousness-17th/](../c/consciousness-17th.md)>.
 
-[^lee-2020]: Lee, Sukjae, 2020, “Occasionalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/occasionalism/](https://plato.stanford.edu/archives/fall2020/entries/occasionalism/)>.
+[^lee-2020]: Lee, Sukjae, 2020, “Occasionalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/occasionalism/](../o/occasionalism.md)>.
 
 [^leech-2013]: Leech, David, 2013, *The Hammer of the Cartesians: Henry More’s Philosophy of Spirit and the Origins of Modern Atheism*, Leuven: Peeters.
 
@@ -603,11 +599,11 @@ The author thanks Elle Kirsch, who served as research assistant and offered many
 
 [^morison-1936]: Morison, Samuel Eliot, 1936, *Harvard College in the Seventeenth Century*, 2 vols., Cambridge, Mass.: Harvard University Press.
 
-[^newman-2019]: Newman, Lex, 2019, “Descartes’ Epistemology”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/descartes-epistemology/](https://plato.stanford.edu/archives/spr2019/entries/descartes-epistemology/)>.
+[^newman-2019]: Newman, Lex, 2019, “Descartes’ Epistemology”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/descartes-epistemology/](../d/descartes-epistemology.md)>.
 
 [^nolan-2014]: Nolan, Lawrence (ed.), 2014, *The Cambridge Descartes Lexicon*, Cambridge: Cambridge University Press.
 
-[^nolan-2021]: –––, 2021, “Descartes’ Ontological Argument”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/descartes-ontological/](https://plato.stanford.edu/archives/spr2021/entries/descartes-ontological/)>.
+[^nolan-2021]: –––, 2021, “Descartes’ Ontological Argument”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/descartes-ontological/](../d/descartes-ontological.md)>.
 
 [^otegem-2002]: Otegem, Matthijs van, 2002, *A Bibliography of the Works of Descartes (1637–1704) = Een bibliografie van de werken van Descartes (1637–1704)*, 2 vols., Utrecht: Zeno.
 
@@ -621,7 +617,7 @@ The author thanks Elle Kirsch, who served as research assistant and offered many
 
 [^russell-1914]: Russell, Bertrand, 1914, *Our Knowledge of the External World as a Field for Scientific Method in Philosophy*, Chicago: Open Court.
 
-[^rutherford-2021]: Rutherford, Donald, 2021, “Descartes’ Ethics”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/descartes-ethics/](https://plato.stanford.edu/archives/win2021/entries/descartes-ethics/)>.
+[^rutherford-2021]: Rutherford, Donald, 2021, “Descartes’ Ethics”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/descartes-ethics/](../d/descartes-ethics.md)>.
 
 [^sabra-1967]: Sabra, A. I., 1967, *Theories of Light from Descartes to Newton*, London: Oldbourne Press.
 
@@ -639,7 +635,7 @@ The author thanks Elle Kirsch, who served as research assistant and offered many
 
 [^simmons-2003]: Simmons, Alison, 2003, “Descartes on the Cognitive Structure of Sensory Experience”, *Philosophy and Phenomenological Research*, 67: 549–79.
 
-[^slowik-2021]: Slowik, Edward, 2021, “Descartes’ Physics”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/descartes-physics/](https://plato.stanford.edu/archives/win2021/entries/descartes-physics/)>.
+[^slowik-2021]: Slowik, Edward, 2021, “Descartes’ Physics”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/descartes-physics/](../d/descartes-physics.md)>.
 
 [^underkuffler-2019]: Underkuffler, Wilson, 2019, “Teresa, Descartes, and de Sales: The Art of Augustinian Meditation”, *Intellectual History Review*, 30(4): 561–84.
 

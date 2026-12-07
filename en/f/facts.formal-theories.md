@@ -2,7 +2,7 @@
 
 > （《facts》词条补充材料，源：plato.stanford.edu/entries/facts/formal-theories.html）
 
-#### Supplement to Facts
+## Supplement to Facts
 
 ## Some Formal Theories in the Literature
 

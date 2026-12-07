@@ -1,4 +1,5 @@
 # Cosmopolitanism
+
 **First published Sat Feb 23, 2002; substantive revision Thu Oct 17, 2019**
 
 *Kleingeld, Pauline, Brown, Eric*
@@ -157,11 +158,7 @@ In sum, a range of interesting and difficult philosophical issues is raised by t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cosmopolitanism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cosmopolitanism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cosmopolitanism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cosmopolitanism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cosmopolitanism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cosmopolitanism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cosmopolitanism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cosmopolitanism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -169,7 +166,7 @@ In sum, a range of interesting and difficult philosophical issues is raised by t
 
 ## Related Entries
 
-Augustine of Hippo | Chrysippus | Cicero | citizenship | communitarianism | Cynics, in ancient Greek philosophy | Diogenes of Sinope | globalization | Grotius, Hugo | justice: international distributive | Kant, Immanuel | Marxism, analytical | nationalism | obligations: special | rights: human | Socrates | world government
+[Augustine of Hippo](../a/augustine.md) | Chrysippus | [Cicero](../c/cicero.md) | [citizenship](../c/citizenship.md) | [communitarianism](../c/communitarianism.md) | Cynics, in ancient Greek philosophy | Diogenes of Sinope | [globalization](../g/globalization.md) | [Grotius, Hugo](../g/grotius.md) | [justice: international distributive](../i/international-justice.md) | [Kant, Immanuel](../k/kant.md) | [Marxism, analytical](../m/marxism-analytical.md) | [nationalism](../n/nationalism.md) | [obligations: special](../s/special-obligations.md) | [rights: human](../r/rights-human.md) | [Socrates](../s/socrates.md) | [world government](../w/world-government.md)
 
 [^augustine-1929]: Augustine of Hippo, *City of God*, in *De Civitate Dei Libri XXII*, A. Kalb (ed.), Leipzig: B.G. Teubner, 1929; and in *The City of God against the Pagans*, R.W. Dyson (ed. and trans.), Cambridge: Cambridge University Press, 1998.
 

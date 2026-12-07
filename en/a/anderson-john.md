@@ -88,7 +88,7 @@ Anderson wrote a Textbook on Logic in the early 1920s (*JAA*, Textbook on Logic,
 Logic for Anderson is concerned with statements, and not with questions, commands, prescriptions, exhortations or other forms of expression. Logic is concerned fundamentally with statements that raise an “objective issue” and these other forms of speech do so only indirectly (*JAA*, Lectures on Scientific Method, c.1950). Discourse implies a common logic of assertion, implication and definition (*EMP*, 6). Apparent differences in logical form are due simply to different modes of expression. Any statement, if it is saying anything at all, can be shown by transformation into logical form to be asserting some matter of fact: a description of a certain thing as being of a certain kind, a claim that something is the case. Anderson’s students were set a range of statements to be transformed into one of the four Aristotelian propositional forms, traditionally designated as the A, E, I and O forms. In any field, until questions or issues are posed in one of these four propositional forms they will inevitably be confused and potentially misleading bases for inquiry.
 
 | **A** | *All* *A*s are *B* | (AaB) |
-| --- | --- | --- |
+| ----- | ------------------ | ----- |
 | **E** | *No* *A*s are *B* | (AeB) |
 | **I** | *Some* *A*s are *B* | (AiB) |
 | **O** | *Some* *A*s are *not* *B* | (AoB) |
@@ -223,13 +223,13 @@ In the end the issue concerns the value and depth of a tradition of philosophica
 #### Published in his lifetime
 
 | [*EAP*] | *Education and Politics*, Sydney: Angus and Robertson, 1931. |
-| --- | --- |
+| ------- | ------------------------------------------------------------ |
 | [*EMP*] | *Studies in Empirical Philosophy*, Sydney: Angus and Robertson, 1962. |
 
 #### Selections published after his death
 
 | [*AAR*] | *Art and Reality: John Anderson on Literature and Aesthetics*, Janet Anderson, Graham Cullum and Kim Lycos (eds.), Sydney: Hale and Iremonger, 1982. |
-| --- | --- |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [*EAI*] | *Education and Inquiry*, D. Z. Phillips (ed.), Oxford: Basil Blackwell, 1980. |
 | [*JAA*] | The John Anderson Archive, online archive of Anderson’s unpublished lectures and other works available at the University of Sydney Library. |
 | [*LGP*] | *Lectures on Greek Philosophy 1928*, with an Introduction by Graham Cullum, Sydney: Sydney University Press, 2008. |
@@ -243,19 +243,15 @@ In the end the issue concerns the value and depth of a tradition of philosophica
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anderson-john). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anderson-john/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anderson-john&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/anderson-john/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anderson-john" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anderson-john/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anderson-john&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anderson-john/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The John Anderson Archive](https://adc.library.usyd.edu.au/index.jsp?page=home&database=anderson), the online archive of Anderson’s lectures and articles at the University of Sydney Library (compiled 2006–2010).
+* [The John Anderson Archive](https://adc.library.usyd.edu.au/index.jsp?page=home&database=anderson), the online archive of Anderson’s lectures and articles at the University of Sydney Library (compiled 2006–2010).
 
 ## Related Entries
 
-Aristotle, General Topics: logic | Bosanquet, Bernard | categories: medieval theories of | causation: counterfactual theories of | ethics: virtue | facts | Green, Thomas Hill | Heraclitus | logic: and ontology | logic: classical | logic: informal | metaphysics | Parmenides | realism: challenges to metaphysical | Reid, Thomas | Russell, Bertrand | Ryle, Gilbert | Scottish Philosophy: in the 19th century | square of opposition | states of affairs
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Bosanquet, Bernard](../b/bosanquet.md) | [categories: medieval theories of](../m/medieval-categories.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [ethics: virtue](../e/ethics-virtue.md) | [facts](../f/facts.md) | [Green, Thomas Hill](../g/green.md) | [Heraclitus](../h/heraclitus.md) | [logic: and ontology](../l/logic-ontology.md) | [logic: classical](../l/logic-classical.md) | [logic: informal](../l/logic-informal.md) | [metaphysics](../m/metaphysics.md) | [Parmenides](../p/parmenides.md) | [realism: challenges to metaphysical](../r/realism-sem-challenge.md) | [Reid, Thomas](../r/reid.md) | [Russell, Bertrand](../r/russell.md) | [Ryle, Gilbert](../r/ryle.md) | [Scottish Philosophy: in the 19th century](../s/scottish-19th.md) | [square of opposition](../s/square.md) | [states of affairs](../s/states-of-affairs.md)
 
 ### Acknowledgments
 

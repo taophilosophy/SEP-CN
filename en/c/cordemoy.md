@@ -1,4 +1,5 @@
 # Géraud de Cordemoy
+
 **First published Sat Jan 8, 2005; substantive revision Thu May 7, 2026**
 
 *Ablondi, Fred*
@@ -79,11 +80,7 @@ Though it is in the *Discernement* that we find the basics of Cordemoy’s philo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cordemoy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cordemoy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cordemoy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cordemoy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cordemoy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cordemoy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cordemoy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cordemoy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -91,7 +88,7 @@ Though it is in the *Discernement* that we find the basics of Cordemoy’s philo
 
 ## Related Entries
 
-Descartes, René | Desgabets, Robert | La Forge, Louis de | Malebranche, Nicolas
+[Descartes, René](../d/descartes.md) | [Desgabets, Robert](../d/desgabets.md) | [La Forge, Louis de](../l/la-forge.md) | [Malebranche, Nicolas](../m/malebranche.md)
 
 [^cordemoy-1968]: Cordemoy, Géraud de, *Oeuvres philosophiques*, Pierre Clair & François Girbal (eds.), Paris: Presses Universitaires de France, 1968.
 

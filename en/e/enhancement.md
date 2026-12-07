@@ -1,4 +1,5 @@
 # Human Enhancement
+
 **First published Tue Apr 7, 2015; substantive revision Sun Nov 15, 2026**
 
 *Moseley, Daniel, Juengst, Eric*
@@ -21,10 +22,10 @@ First, it means that simple line-drawing exercises aimed at isolating enhancemen
 
 Second, the term ‘enhancement’ as it is standardly used in these debates restricts its scope to biomedical interventions, even though other methods of increasing normal human capacities raise ethical issues as well. Electronic and robotic tools that enable us to listen, observe, help or harm at a distance, training designed to maximize particular talents, and social practices that foster new forms of human relationship all come with their own trade-offs and moral concerns. But the focus of the enhancement ethics literature is overwhelmingly on interventions that make biological changes in human bodies and brains, using pharmaceutical, surgical, nanotechnological, robotics or genetic techniques (Clarke, et al. 2016, Agar 2013)[^agar-2013][^clarke-2016]. Standard examples include:
 
-- cosmetic surgery (Miller, Brody and Chung, 2000; Little, 1998)[^little-1998][^miller-2000],
-- the use of performance enhancing drugs to improve athletic endurance and strength (Miah 2004; Murray 2009; Tolleneer 2013; Devine 2023)[^devine-2023][^miah-2004][^murray-2009][^tolleneer-2013],
-- psychopharmaceutical approaches to increasing memory, elevating mood, and improving cognitive capacities (Elliott 1998; Whitehouse, et al. 1997; Savulescu, et al. 2011; Glannon 2011; Levy, Douglas, Kahane, et al. 2014a; Duncan 2016; Earp 2018, May 2023)[^duncan-2016][^earp-2018][^elliott-1998][^glannon-2011][^levy-2014a][^may-2023][^savulescu-2011][^whitehouse-1997], and
-- genetic and neurological interventions to increase the human life span, acquire new sensory-motor abilities, and, through “moral enhancement”, live together in more peaceable, generous, and just ways (cf. Savulescu, ter Meulen and Kahane 2011; Harris 2016; Wiseman 2016; Johnson, Bishop and Toner 2019; May 2023)[^harris-2016][^johnson-2019][^may-2023][^savulescu-2011][^wiseman-2016].
+* cosmetic surgery (Miller, Brody and Chung, 2000; Little, 1998)[^little-1998][^miller-2000],
+* the use of performance enhancing drugs to improve athletic endurance and strength (Miah 2004; Murray 2009; Tolleneer 2013; Devine 2023)[^devine-2023][^miah-2004][^murray-2009][^tolleneer-2013],
+* psychopharmaceutical approaches to increasing memory, elevating mood, and improving cognitive capacities (Elliott 1998; Whitehouse, et al. 1997; Savulescu, et al. 2011; Glannon 2011; Levy, Douglas, Kahane, et al. 2014a; Duncan 2016; Earp 2018, May 2023)[^duncan-2016][^earp-2018][^elliott-1998][^glannon-2011][^levy-2014a][^may-2023][^savulescu-2011][^whitehouse-1997], and
+* genetic and neurological interventions to increase the human life span, acquire new sensory-motor abilities, and, through “moral enhancement”, live together in more peaceable, generous, and just ways (cf. Savulescu, ter Meulen and Kahane 2011; Harris 2016; Wiseman 2016; Johnson, Bishop and Toner 2019; May 2023)[^harris-2016][^johnson-2019][^may-2023][^savulescu-2011][^wiseman-2016].
 
 Finally, our definition implies that enhancement interventions attempt to improve specific human capacities and traits, rather than whole persons. Unlike such comprehensive personal-improvement strategies such as psychoanalysis or “the power of positive thinking”, biomedical enhancements offer a piecemeal approach to human perfectibility. As a result, biomedical enhancements involve trade-offs. Comparative thinking about the value of enhancements along different dimensions of desirability is unavoidable and is usually more of an exercise in optimization than idealization (Brennan and Moseley 2013)[^brennan-2013]. If extended life span comes with prolonged frailty, or if enhanced altruism compromises survival skills, the overall value of the enhancement can be called into question.
 
@@ -226,21 +227,17 @@ Finally, like the treatment/enhancement distinction in medicine, military enhanc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=enhancement). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/enhancement/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=enhancement&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/enhancement/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=enhancement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/enhancement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=enhancement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/enhancement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [PREPARE: PReemptive Expression of Protective Alleles and Response Elements](https://www.darpa.mil/research/programs/preemptive-expression-of-protective-alleles-and-response-elements), DARPA program.
+* [PREPARE: PReemptive Expression of Protective Alleles and Response Elements](https://www.darpa.mil/research/programs/preemptive-expression-of-protective-alleles-and-response-elements), DARPA program.
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-animalism | authenticity | dehumanization | disability: definitions and models | ethics, biomedical: chimeras, human/non-human | eugenics | health | human genome project | mental disorder | morality: and evolutionary biology | moral status, grounds of | neuroethics | parenthood and procreation | personal identity: and ethics | species | sport, philosophy of | technology, philosophy of | teleology: teleological notions in biology | well-being
+[animalism](../a/animalism.md) | [authenticity](../a/authenticity.md) | [dehumanization](../d/dehumanization.md) | [disability: definitions and models](../d/disability.md) | [ethics, biomedical: chimeras, human/non-human](../c/chimeras.md) | [eugenics](../e/eugenics.md) | [health](../h/health-disease.md) | [human genome project](../h/human-genome.md) | [mental disorder](../m/mental-disorder.md) | [morality: and evolutionary biology](../m/morality-biology.md) | [moral status, grounds of](../g/grounds-moral-status.md) | [neuroethics](../n/neuroethics.md) | [parenthood and procreation](../p/parenthood.md) | [personal identity: and ethics](../i/identity-ethics.md) | [species](../s/species.md) | [sport, philosophy of](../s/sport.md) | [technology, philosophy of](../t/technology.md) | [teleology: teleological notions in biology](../t/teleology-biology.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 

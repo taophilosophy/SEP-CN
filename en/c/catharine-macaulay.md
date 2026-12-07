@@ -1,4 +1,5 @@
 # Catharine Macaulay
+
 **First published Thu Jul 5, 2012; substantive revision Tue Jun 4, 2024**
 
 *Green, Karen*
@@ -233,22 +234,18 @@ Catharine Macaulay was a significant contributor to eighteenth century debates o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=catharine-macaulay). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/catharine-macaulay/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=catharine-macaulay&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/catharine-macaulay/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=catharine-macaulay" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/catharine-macaulay/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=catharine-macaulay&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/catharine-macaulay/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The *New* Historia compilation on Catharine Macaulay Graham](https://thenewhistoria.org/schema/catharine-macaulay-graham/)
-- [Wikipedia entry on Catharine Macaulay](https://en.wikipedia.org/w/index.php?title=Catharine_Macaulay&oldid=1217158322)
-- [Digital Encyclopedia of George Washington entry on Catharine Sawbridge Macaulay Graham ](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/catharine-sawbridge-macaulay-graham-1731-1791/)
-- [Portraits of Catharine Macaulay in the National Portrait Gallery](https://www.npg.org.uk/collections/search/person/mp02856/catharine-macaulay-nee-sawbridge)
+* [The *New* Historia compilation on Catharine Macaulay Graham](https://thenewhistoria.org/schema/catharine-macaulay-graham/)
+* [Wikipedia entry on Catharine Macaulay](https://en.wikipedia.org/w/index.php?title=Catharine_Macaulay&oldid=1217158322)
+* [Digital Encyclopedia of George Washington entry on Catharine Sawbridge Macaulay Graham ](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/catharine-sawbridge-macaulay-graham-1731-1791/)
+* [Portraits of Catharine Macaulay in the National Portrait Gallery](https://www.npg.org.uk/collections/search/person/mp02856/catharine-macaulay-nee-sawbridge)
 
 ## Related Entries
 
-Burke, Edmund | Clarke, Samuel | Cockburn, Catharine Trotter | feminist philosophy | free will | Hobbes, Thomas | Hume, David | Locke, John | republicanism | Wollstonecraft, Mary
+[Burke, Edmund](../b/burke.md) | [Clarke, Samuel](../c/clarke.md) | [Cockburn, Catharine Trotter](../c/cockburn.md) | [feminist philosophy](../f/feminist-philosophy.md) | [free will](../f/freewill.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Locke, John](../l/locke.md) | [republicanism](../r/republicanism.md) | [Wollstonecraft, Mary](../w/wollstonecraft.md)
 
 [^account-1783]: “Account of the Life and Writings of Mrs. Catharine Macaulay Graham,” 1783, *The European Magazine*, 4: 330–4.
 

@@ -1,9 +1,10 @@
 # al-Farabi’s Philosophy of Logic and Language
+
 **First published Tue Apr 16, 2019; substantive revision Tue May 9, 2023**
 
 *Hodges, Wilfrid, Druart, Therese-Anne*
 
-Abū Naṣr al-Fārābī (Iraq, c. 870–c. 950) devoted his career to introducing the work of Aristotle to educated Arabic-speaking citizens of the Islamic Empire. Several of his major writings are lost in whole or part. But many of his books explaining Aristotle’s *Organon* (the collection of Aristotle’s writings on logic and related subjects) have survived, and the number of them available in Western translations is increasing steadily. For general information on al-Fārābī see the entry on Al-Farabi.
+Abū Naṣr al-Fārābī (Iraq, c. 870–c. 950) devoted his career to introducing the work of Aristotle to educated Arabic-speaking citizens of the Islamic Empire. Several of his major writings are lost in whole or part. But many of his books explaining Aristotle’s *Organon* (the collection of Aristotle’s writings on logic and related subjects) have survived, and the number of them available in Western translations is increasing steadily. For general information on al-Fārābī see the entry on [Al-Farabi](../a/al-farabi.md).
 
 Al-Fārābī studies the various roles of language in human life and society. He emphasises the use of language to convey information, to ask questions and resolve disagreements, and to describe distinctions and classifications. He believes that language in some sense copies meanings, and that mismatches between language and meanings need to be avoided. He presents Aristotle’s logic as a collection of methods for exercising persuasion, regulating debate, discovering truth and achieving certainty. He also explores its applications in poetry. Along the way he makes many acute observations on issues ranging from the sources of metaphysical questions to the temporal structure of events and the relationship between poetry and music.
 
@@ -350,21 +351,17 @@ And even if some blatant lies do occur, we would surely admit (though al-Fārāb
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-logic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-farabi-logic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-farabi-logic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-farabi-logic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Al-Fārābī at Islamic Philosophy Online, last update 2 September 2007.](http://www.muslimphilosophy.com/farabi)
-- [“Fārābī ii. Logic” by Deborah L. Black, in *Encyclopaedia Iranica*, last update January 24 2012.](http://www.iranicaonline.org/articles/farabi-ii)
-- [Mahadurot: Modular Hebrew Digitally Rendered Texts, editor-in-chief Yehuda Halper: retrieved 27 April 2023.](http://www.mahadurot.com) The Hebrew texts online are critical editions of medieval texts. They include a translation of [*Debate*], and a translation of [*Sophistry*] is promised.
+* [Al-Fārābī at Islamic Philosophy Online, last update 2 September 2007.](http://www.muslimphilosophy.com/farabi)
+* [“Fārābī ii. Logic” by Deborah L. Black, in *Encyclopaedia Iranica*, last update January 24 2012.](http://www.iranicaonline.org/articles/farabi-ii)
+* [Mahadurot: Modular Hebrew Digitally Rendered Texts, editor-in-chief Yehuda Halper: retrieved 27 April 2023.](http://www.mahadurot.com) The Hebrew texts online are critical editions of medieval texts. They include a translation of [*Debate*], and a translation of [*Sophistry*] is promised.
 
 ## Related Entries
 
-al-Farabi | al-Farabi: philosophy of society and religion | al-Farabi: psychology and epistemology | Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Aristotle, General Topics: logic | compositionality | future contingents: medieval theories of | Ibn Rushd [Averroes] | Ibn Sina [Avicenna]: logic | logical constants | Neoplatonism | questions
+[al-Farabi](../a/al-farabi.md) | [al-Farabi: philosophy of society and religion](../a/al-farabi-soc-rel.md) | [al-Farabi: psychology and epistemology](../a/al-farabi-psych.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic](../a/arabic-islamic-language.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [compositionality](../c/compositionality.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]: logic](../i/ibn-sina-logic.md) | [logical constants](../l/logical-constants.md) | [Neoplatonism](../n/neoplatonism.md) | [questions](../q/questions.md)
 
 ### Acknowledgments
 
@@ -552,9 +549,9 @@ His skill as a performer was the stuff of legends; Netton (1992: 6)[^netton-1992
 
 [^chatti-2019]: –––, 2019, *Arabic Logic from Al-Fārābī to Averroes: A Study of the Early Arabic Categorical, Modal, and Hypothetical Syllogistics*, Cham, Switzerland: Birkhäuser.
 
-[^cross-2018]: Cross, Charles and Floris Roelofsen, 2018, “Questions”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/questions/](https://plato.stanford.edu/archives/spr2018/entries/questions/)>.
+[^cross-2018]: Cross, Charles and Floris Roelofsen, 2018, “Questions”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/questions/](../q/questions.md)>.
 
-[^d’ancona-2022]: D’Ancona, Cristina, 2022, “Greek Sources in Arabic and Islamic Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/arabic-islamic-greek/](https://plato.stanford.edu/archives/spr2022/entries/arabic-islamic-greek/)>.
+[^d’ancona-2022]: D’Ancona, Cristina, 2022, “Greek Sources in Arabic and Islamic Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/arabic-islamic-greek/](../a/arabic-islamic-greek.md)>.
 
 [^d’arcy-2010]: D’Arcy, Guillaume de Vaulx, 2010, “La *Naqla*, Étude du Concept de Transfert dans L’œuvre d’al-Fārābī”, *Arabic Sciences and Philosophy*, 20(1): 125–176. doi:10.1017/S0957423909990129
 
@@ -566,13 +563,13 @@ His skill as a performer was the stuff of legends; Netton (1992: 6)[^netton-1992
 
 [^druart-2015]: –––, 2015/6, “Why music matters for language and interpretation: al-Fārābī”, *Mélanges de l’Université Saint-Joseph*, 66: 167–179.
 
-[^druart-2021]: –––, 2021, “Al-Fārābī”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/al-farabi/](https://plato.stanford.edu/archives/win2021/entries/al-farabi/)>
+[^druart-2021]: –––, 2021, “Al-Fārābī”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/al-farabi/](../a/al-farabi.md)>
 
 [^druart-2022]: –––, 2022, “Al-Fārābī: The happy marriage between logic and music”, *Ishraq*, 10: 72–88.
 
 [^elamrani-jamal-1983]: Elamrani-Jamal, Abdelali, 1983, *Logique Aristotélicienne et Grammaire Arabe*, (Études musulmanes, 26 ), Paris: Vrin.
 
-[^elias-1890]: Elias [attr., 6th century CE], 1890, *In Categorias Prooemium*, in Adolph Busse (ed.), *Eliae in Porphyrii Isagogen et Aristotelis Categorias Commentaria*, (Commentaria in Aristotelem Graeca 18.1), Berlin: Reimer, pp. 107–134. [[*In Categorias Prooemium* available online](https://archive.org/details/inporphyriiisago00elia/page/106)] See also entry on Elias.
+[^elias-1890]: Elias [attr., 6th century CE], 1890, *In Categorias Prooemium*, in Adolph Busse (ed.), *Eliae in Porphyrii Isagogen et Aristotelis Categorias Commentaria*, (Commentaria in Aristotelem Graeca 18.1), Berlin: Reimer, pp. 107–134. [[*In Categorias Prooemium* available online](https://archive.org/details/inporphyriiisago00elia/page/106)] See also entry on [Elias](../e/elias.md).
 
 [^eskenasy-1988]: Eskenasy, Pauline E., 1988, “Al-Fārābī’s Classification of the Parts of Speech”, *Jerusalem Studies in Arabic and Islam*, 11: 55–82.
 
@@ -666,7 +663,7 @@ His skill as a performer was the stuff of legends; Netton (1992: 6)[^netton-1992
 
 [^kleven-2023]: –––, 2023, “Al-Farabi on what is known prior to the syllogistic arts in his Introductory *Letter*, the *Five Aphorisms*, and the *Book of Dialectic*”, in Katja Krause et al. (eds.), *Contextualising Premodern Philosophy: Explorations of the Greek, Hebrew, Arabic, and Latin traditions*, New York/London: Routledge, pp. 276–292.
 
-[^knuuttila-2020]: Knuuttila, Simo, 2020, “Medieval Theories of Future Contingents”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/medieval-futcont/](https://plato.stanford.edu/archives/sum2020/entries/medieval-futcont/)>
+[^knuuttila-2020]: Knuuttila, Simo, 2020, “Medieval Theories of Future Contingents”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/medieval-futcont/](../m/medieval-futcont.md)>
 
 [^kolman-2004]: Kolman, Oren, 2004, “Transfer principles for generalized interval systems”, *Perspectives of New Music*, 42(1): 150–190.
 
@@ -680,9 +677,9 @@ His skill as a performer was the stuff of legends; Netton (1992: 6)[^netton-1992
 
 [^lee-1984]: Lee, Tae-Soo, 1984, *Die Griechische Tradition der Aristotelischen Syllogistik in der Spätantike*, Göttingen: Vandenhoeck and Ruprecht.
 
-[^lópez-farjeat-2020]: López-Farjeat, Luis Xavier, 2020, “Al-Farabi’s Psychology and Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/al-farabi-psych/](https://plato.stanford.edu/archives/sum2020/entries/al-farabi-psych/)>
+[^lópez-farjeat-2020]: López-Farjeat, Luis Xavier, 2020, “Al-Farabi’s Psychology and Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/al-farabi-psych/](../a/al-farabi-psych.md)>
 
-[^macfarlane-2017]: MacFarlane, John, 2017, “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logical-constants/](https://plato.stanford.edu/archives/win2017/entries/logical-constants/)>
+[^macfarlane-2017]: MacFarlane, John, 2017, “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logical-constants/](../l/logical-constants.md)>
 
 [^mahdi-2001]: Mahdi, Muhsin, 2001, *Alfarabi, Philosophy of Plato and Aristotle*, Ithaca, NY: Cornell University Press.
 
@@ -716,19 +713,19 @@ His skill as a performer was the stuff of legends; Netton (1992: 6)[^netton-1992
 
 [^schoeler-1983]: Schoeler, Gregor, 1983, “Der poetische Syllogismus: Ein Beitrag zum Verständnis der ‘logischen’ Poetik der Araber”, *Zeitschrift der Deutschen Morgenländischen Gesellschaft*, 133(1): 43–92.
 
-[^smith-2022]: Smith, Robin, 2022, “Aristotle’s Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win20228/entries/aristotle-logic/](https://plato.stanford.edu/archives/win2022/entries/aristotle-logic/)>
+[^smith-2022]: Smith, Robin, 2022, “Aristotle’s Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win20228/entries/aristotle-logic/](../a/aristotle-logic.md)>
 
 [^stetkevych-2002]: Stetkevych, Suzanne Pinckney, 2002, *The Poetics of Islamic Legitimacy: Myth, Gender, and Ceremony in the Classical Arabic Ode*, Bloomington, IN: Indiana University Press.
 
 [^street-2001]: Street, Tony, 2001, “‘The Eminent Later Scholar’ in Avicenna’s Book of the Syllogism”, *Arabic Sciences and Philosophy*, 11(2): 205–218. doi:10.1017/S0957423901001096
 
-[^street-2021]: Street, Tony and Nadja Germann, 2021, “Arabic and Islamic Philosophy of Language and Logic”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/arabic-islamic-language/](https://plato.stanford.edu/archives/spr2021/entries/arabic-islamic-language/)>
+[^street-2021]: Street, Tony and Nadja Germann, 2021, “Arabic and Islamic Philosophy of Language and Logic”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/arabic-islamic-language/](../a/arabic-islamic-language.md)>
 
 [^strobino-2019]: Strobino, Riccardo, 2019, “Varieties of demonstration in Alfarabi”, *History and Philosophy of Logic*, 40(1): 42–62.
 
 [^strobino-2021]: –––, 2021, *Avicenna’s Theory of Science: Logic, Metaphysics, Epistemology*, Oakland, California: University of California Press.
 
-[^szabó-2022]: Szabó, Zoltán Gendler, 2022, “Compositionality”,*The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/compositionality/](https://plato.stanford.edu/archives/fall2022/entries/compositionality/)>
+[^szabó-2022]: Szabó, Zoltán Gendler, 2022, “Compositionality”,*The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2022/entries/compositionality/](../c/compositionality.md)>
 
 [^thom-2008]: Thom, Paul, 2008, “Al-Fārābī on Indefinite and Privative Names”, *Arabic Sciences and Philosophy*, 18(2): 193–209. doi:10.1017/S0957423908000544
 
@@ -746,7 +743,7 @@ His skill as a performer was the stuff of legends; Netton (1992: 6)[^netton-1992
 
 [^watt-2008]: Watt, John W., 2008, “Al-Fārābī and the History of the Syriac Organon”, in *Malphono w-Rabo d-Malphone: Studies in Honor of Sebastian P. Brock*, George A. Kiraz (ed.), Piscataway, NJ: Gorgias Press, pp. 703–731.
 
-[^wildberg-2021]: Wildberg, Christian, 2021, “Neoplatonism”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/neoplatonism/](https://plato.stanford.edu/archives/win2021/entries/neoplatonism/)>
+[^wildberg-2021]: Wildberg, Christian, 2021, “Neoplatonism”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/neoplatonism/](../n/neoplatonism.md)>
 
 [^woerther-2022]: Woerther, Frédérique, 2022, “Définitions et usages de la rhétorique d’après les Didascalia in Rethoricam Aristotilis ex Glosa Alpharabii”, *Ishraq*, 10: 327–346.
 

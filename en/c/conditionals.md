@@ -1,4 +1,5 @@
 # Indicative Conditionals
+
 **First published Wed Aug 8, 2001; substantive revision Tue Jun 3, 2025**
 
 *Edgington, Dorothy*
@@ -7,7 +8,7 @@ Take a sentence in the indicative mood, suitable for making a statement: “We�
 
 ## 1. Introduction
 
-First let us delimit our field. The examples with which we began are traditionally called “indicative conditionals”. There are also “subjunctive” or “counterfactual” conditionals like “Tom would have cooked the dinner if Mary had not done so”, “We would have been home by ten if the train had been on time”. Counterfactuals are the subject of a separate entry, and theories addressing them will not be discussed here (see the entry on counterfactuals). That there is some difference between indicatives and counterfactuals is shown by pairs of examples like “If Oswald didn’t kill Kennedy, someone else did” and “If Oswald hadn’t killed Kennedy, someone else would have”: you can accept the first yet reject the second (Adams (1970)[^adams-1970]). That there is not a huge difference between them is shown by examples like the following: “Don’t go in there”, I say, “If you go in you will get hurt”. You look sceptical but stay outside, when there is large crash as the roof collapses. “You see”, I say, “if you had gone in you would have got hurt. I told you so.”
+First let us delimit our field. The examples with which we began are traditionally called “indicative conditionals”. There are also “subjunctive” or “counterfactual” conditionals like “Tom would have cooked the dinner if Mary had not done so”, “We would have been home by ten if the train had been on time”. Counterfactuals are the subject of a separate entry, and theories addressing them will not be discussed here (see the entry on [counterfactuals](../c/counterfactuals.md)). That there is some difference between indicatives and counterfactuals is shown by pairs of examples like “If Oswald didn’t kill Kennedy, someone else did” and “If Oswald hadn’t killed Kennedy, someone else would have”: you can accept the first yet reject the second (Adams (1970)[^adams-1970]). That there is not a huge difference between them is shown by examples like the following: “Don’t go in there”, I say, “If you go in you will get hurt”. You look sceptical but stay outside, when there is large crash as the roof collapses. “You see”, I say, “if you had gone in you would have got hurt. I told you so.”
 
 It is controversial how best to classify conditionals. According to some theorists, the forward-looking “indicatives” (those with a “will” in the main clause) belong with the “subjunctives” (those with a “would” in the main clause), and not with the other “indicatives”. (See Gibbard (1981, pp. 222–6), Dudman (1984, 1988)[^dudman-1984][^dudman-1988], Bennett (1988)[^bennett-1988]. Bennett (1995)[^bennett-1995] changed his mind. Jackson (1990)[^jackson-1990] defends the traditional view.) The easy transition from typical “wills” to “woulds” is indeed a datum to be explained. Still, straightforward statements about the past, present or future, to which a conditional clause is attached — the traditional class of indicative conditionals — do (in my view) constitute a single semantic kind. The theories to be discussed do not fare better or worse when restricted to a particular subspecies.
 
@@ -31,25 +32,9 @@ Non-truth-functional accounts agree that “If $A, B$” is false when $A$ is tr
 
 Let $A$ and $B$ be two logically independent propositions. The four lines below represent the four incompatible logical possibilities for the truth values of $A$ and $B$. “If $A, B$”, “If ${\sim}A, B$” and “If $A, {\sim}B$” are interpreted truth-functionally in columns (i)–(iii), and non-truth-functionally (when their antecedents are false) in columns (iv)–(vi). The non-truth-functional interpretation we write “$A \rightarrow B$”. “T/F” means both truth values are possible for the corresponding assignment of truth values to $A$ and $B$. For instance, line 4, column (iv), represents two possibilities for $A, B$, If $A, B$, (F, F, T) and (F, F, F).
 
-*Truth-Functional Interpretation*
+<table> <caption>Truth-Functional Interpretation</caption> <tbody> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>(i)</td> <td>(ii)</td> <td>(iii)</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td>$A$</td> <td>$B$</td> <td>$A \supset B$</td> <td>${\sim}A \supset B$</td> <td>$A \supset{\sim}B$</td> </tr> <tr> <td>1.</td> <td>T</td> <td>T</td> <td>T</td> <td>T</td> <td>F</td> </tr> <tr> <td>2.</td> <td>T</td> <td>F</td> <td>F</td> <td>T</td> <td>T</td> </tr> <tr> <td>3.</td> <td>F</td> <td>T</td> <td>T</td> <td>T</td> <td>T</td> </tr> <tr> <td>4.</td> <td>F</td> <td>F</td> <td>T</td> <td>F</td> <td>T</td> </tr> </tbody> </table>
 
-|   |   |   | (i) | (ii) | (iii) |
-| --- | --- | --- | --- | --- | --- |
-|   | $A$ | $B$ | $A \supset B$ | ${\sim}A \supset B$ | $A \supset{\sim}B$ |
-| 1. | T | T | T | T | F |
-| 2. | T | F | F | T | T |
-| 3. | F | T | T | T | T |
-| 4. | F | F | T | F | T |
-
-*Non-Truth-Functional Interpretation*
-
-|   |   |   | (iv) | (v) | (vi) |
-| --- | --- | --- | --- | --- | --- |
-|   | $A$ | $B$ | $A \rightarrow B$ | ${\sim}A \rightarrow B$ | $A \rightarrow{\sim}B$ |
-| 1. | T | T | T | T/F | F |
-| 2. | T | F | F | T/F | T |
-| 3. | F | T | T/F | T | T/F |
-| 4. | F | F | T/F | F | T/F |
+<table> <caption>Non-Truth-Functional Interpretation</caption> <tbody> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>(iv)</td> <td>(v)</td> <td>(vi)</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td>$A$</td> <td>$B$</td> <td>$A \rightarrow B$</td> <td>${\sim}A \rightarrow B$</td> <td>$A \rightarrow{\sim}B$</td> </tr> <tr> <td>1.</td> <td>T</td> <td>T</td> <td>T</td> <td>T/F</td> <td>F</td> </tr> <tr> <td>2.</td> <td>T</td> <td>F</td> <td>F</td> <td>T/F</td> <td>T</td> </tr> <tr> <td>3.</td> <td>F</td> <td>T</td> <td>T/F</td> <td>T</td> <td>T/F</td> </tr> <tr> <td>4.</td> <td>F</td> <td>F</td> <td>T/F</td> <td>F</td> <td>T/F</td> </tr> </tbody> </table>
 
 ### 2.2 Arguments for Truth-Functionality
 
@@ -169,7 +154,7 @@ $$ \bp(B \text{ if } A) = \bp_A (B) = \frac{\bp(A \amp B)}{\bp(A)}, \text{ provi
 Call a set of mutually exclusive and jointly exhaustive propositions a partition. The lines of a truth table constitute a partition. One’s degrees of belief in the members of a partition, idealized as precise, should sum to 100%. That is all there is to the claim that degrees of belief should have the structure of probabilities. Consider a partition of the form $\{A \amp B, A \amp{\sim}B, {\sim}A\}$. Suppose someone X thinks it 50% likely that ${\sim}A$ (hence 50% likely that $A), 40$% likely that $A \amp B$, and 10% likely that $A \amp{\sim}B$. Think of this distribution as displayed geometrically, as follows. Draw a long narrow horizontal rectangle. Divide it in half by a vertical line. Write “${\sim}A$” in the right-hand half. Divide the left-hand half with another vertical line, in the ratio 4:1, with the larger part on the left. Write “$A \amp B$” and “$A \amp{\sim}B$” in the larger and smaller cells respectively.
 
 | $A \amp B$ | $A \amp{\sim}B$ | ${\sim}A$ |
-| --- | --- | --- |
+| ---------- | --------------- | --------- |
 
 (Note that as $\{A \amp B, A \amp{\sim}B, {\sim}A\}$ and $\{A, {\sim}A\}$ are both partitions, it follows that $\bp(A) = \bp(A \amp B) + \bp(A \amp{\sim}B)$.)
 
@@ -185,8 +170,8 @@ Hook and the suppositional theorist (call her Supp) come spectacularly apart whe
 
 Now let us compare Hook, Arrow, and Supp with respect to two questions raised in §2.
 
-- Question 1. You are certain that ${\sim}(A \amp{\sim}B)$, but not certain that ${\sim}A$. Should you be certain that if $A, B$? Hook: yes. Because “$A \supset B$” is true whenever $A \amp{\sim}B$ is false. Supp: yes. Because $A \amp B$ is as likely as $A. \bp_A (B) = 1$. Arrow: no, not necessarily. For “$A \rightarrow B$” may be false when $A \amp{\sim}B$ is false. With just the information that $A \amp{\sim}B$ is false, I should not be certain that if $A, B$.
-- Question 2. If you think it likely that ${\sim}A$, might you still think it unlikely that if $A, B$? Hook: no. “$A \supset B$” is true in all the possible situations in which ${\sim}A$ is true. If I think it likely that ${\sim}A$, I think it likely that a sufficient condition for the truth of “$A \supset B$” obtains. I must, therefore, think it likely that if $A, B$. Supp: yes. We had an example above. That most of my probability goes to ${\sim}A$ leaves open the question whether or not $A \amp B$ is more probable than $A \amp{\sim}B$. If $\bp(A \amp{\sim}B)$ is greater than $\bp(A \amp B)$, I think it’s unlikely that if $A, B$. That’s compatible with thinking it likely that ${\sim}A$. Arrow: yes. “If $A, B$” may be false when $A$ is false. And I might well think it likely that that possibility obtains, i.e. unlikely that “If $A, B$” is true.
+* Question 1. You are certain that ${\sim}(A \amp{\sim}B)$, but not certain that ${\sim}A$. Should you be certain that if $A, B$? Hook: yes. Because “$A \supset B$” is true whenever $A \amp{\sim}B$ is false. Supp: yes. Because $A \amp B$ is as likely as $A. \bp_A (B) = 1$. Arrow: no, not necessarily. For “$A \rightarrow B$” may be false when $A \amp{\sim}B$ is false. With just the information that $A \amp{\sim}B$ is false, I should not be certain that if $A, B$.
+* Question 2. If you think it likely that ${\sim}A$, might you still think it unlikely that if $A, B$? Hook: no. “$A \supset B$” is true in all the possible situations in which ${\sim}A$ is true. If I think it likely that ${\sim}A$, I think it likely that a sufficient condition for the truth of “$A \supset B$” obtains. I must, therefore, think it likely that if $A, B$. Supp: yes. We had an example above. That most of my probability goes to ${\sim}A$ leaves open the question whether or not $A \amp B$ is more probable than $A \amp{\sim}B$. If $\bp(A \amp{\sim}B)$ is greater than $\bp(A \amp B)$, I think it’s unlikely that if $A, B$. That’s compatible with thinking it likely that ${\sim}A$. Arrow: yes. “If $A, B$” may be false when $A$ is false. And I might well think it likely that that possibility obtains, i.e. unlikely that “If $A, B$” is true.
 
 Supp has squared the circle: she gets the intuitively right answer to both questions. In this she differs from both Hook and Arrow. Supp’s way of assessing conditionals is incompatible with the truth-functional way (they answer Question 2 differently); and incompatible with stronger-than-truth-functional truth conditions (they answer Question 1 differently). It follows that Supp’s way of assessing conditionals is incompatible with either kind of truth condition. $\bp_A (B)$ does not measure the probability of the truth of any proposition. Suppose it did measure the probability of the truth of some proposition $A*B$. Either $A*B$ is entailed by “$A \supset B$”, or it is not. If it is, it is true whenever ${\sim}A$ is true, and hence cannot be improbable when ${\sim}A$ is probable. That is, it cannot agree with Supp in its answer to Question 2. If $A*B$ is not entailed by “$A \supset B$”, it may be false when ${\sim}(A \amp{\sim}B)$ is true, and hence certainty that ${\sim}(A \amp{\sim}B)$ (in the absence of certainty that ${\sim}A)$ is insufficient for certainty that $A*B$; it cannot agree with Supp in its answer to Question 1.
 
@@ -473,12 +458,7 @@ He accepts centering: if $A$ is true, the potential $A$-world is the actual worl
 
 Here is a simple model. There are just three possible worlds: at $w_1$, $A$ and $B$ are true; at $w_2, A$ is true and $B$ is false; at $w_3, A$ is false. These generate the following possibilities for the conditional if $A$, $B$.
 
-|   |   |   | If $A, B$ |
-| --- | --- | --- | --- |
-| $w_1$ | $A,B$ | $\langle w_1,w_1\rangle$ | T |
-| $w_2$ | $A,{\sim}B$ | $\langle w_2,w_2\rangle$ | F |
-| $w_3$ | ${\sim}A$ | $\langle w_3,w_1\rangle$ | T |
-| $w_3$ | ${\sim}A$ | $\langle w_3,w_2\rangle$ | F |
+<table> <tbody> <tr class="rule-below"> <td>&nbsp; </td> <td>&nbsp; </td> <td>&nbsp;</td> <td>If $A, B$</td> </tr> <tr> <td>$w_1$</td> <td>$A,B$</td> <td>$\langle w_1,w_1\rangle$</td> <td>T</td> </tr> <tr> <td>$w_2$</td> <td>$A,{\sim}B$</td> <td>$\langle w_2,w_2\rangle$</td> <td>F</td> </tr> <tr> <td>$w_3$</td> <td>${\sim}A$</td> <td>$\langle w_3,w_1\rangle$</td> <td>T</td> </tr> <tr> <td>$w_3$</td> <td>${\sim}A$</td> <td>$\langle w_3,w_2\rangle$</td> <td>F</td> </tr> </tbody> </table>
 
 The probabilities of these four lines sum to 1. [Note: world are being construed as coarse-grained. We divide logical space into a partition, fine enough for the present purpose, and call the members of the partition “worlds”, as probability theorists often do.]
 
@@ -526,11 +506,7 @@ Widening our perspective to include these other conditionals tends to confirm Su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conditionals). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/conditionals/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=conditionals&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/conditionals/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conditionals" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conditionals/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conditionals&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conditionals/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -538,7 +514,7 @@ Widening our perspective to include these other conditionals tends to confirm Su
 
 ## Related Entries
 
-conditionals: counterfactual | Lewis, David | logic: classical | logic: conditionals | possible worlds | probability, interpretations of | Ramsey, Frank
+[conditionals: counterfactual](../c/counterfactuals.md) | [Lewis, David](../d/david-lewis.md) | [logic: classical](../l/logic-classical.md) | [logic: conditionals](../l/logic-conditionals.md) | [possible worlds](../p/possible-worlds.md) | [probability, interpretations of](../p/probability-interpret.md) | [Ramsey, Frank](../r/ramsey.md)
 
 [^bennett-2003]: Bennett, Jonathan, 2003. *A Philosophical Guide to Conditionals*, Oxford: Clarendon Press.
 

@@ -1,4 +1,5 @@
 # Computation in Physical Systems
+
 **First published Wed Jul 21, 2010; substantive revision Wed Aug 20, 2025**
 
 *Piccinini, Gualtiero*
@@ -33,7 +34,7 @@ The above result should not be confused with the common claim that computers can
 
 TMs and most modern computers are known as (classical) *digital computers*, that is, computers that manipulate strings of discrete, unambiguously distinguishable states by performing discrete operations that are sensitive to the position of a state within the string. Digital computers are sometimes contrasted with *analog* *computers*, which manipulate variables that can be continuous via operations such as integration and differentiation. Continuous variables are variables that can change their value continuously over time while taking any value within a certain interval. Analog computers are used primarily to solve certain systems of differential equations (Pour-El 1974, Rubel 1993)[^pour-el-1974][^rubel-1993].
 
-Classical digital computers may also be contrasted with *quantum* *computers*. Quantum computers manipulate quantum states called qudits (usually *binary* qudits, known as qubits). Unlike the computational states of digital computers, qubits are not unambiguously distinguishable from one another. This entry will focus primarily on classical computation. For more on quantum computation, see the entry on quantum computing.
+Classical digital computers may also be contrasted with *quantum* *computers*. Quantum computers manipulate quantum states called qudits (usually *binary* qudits, known as qubits). Unlike the computational states of digital computers, qubits are not unambiguously distinguishable from one another. This entry will focus primarily on classical computation. For more on quantum computation, see the [entry on quantum computing](../q/qt-quantcomp.md).
 
 The same objects studied in the mathematical theory of computation — TMs, algorithms, and so on — are typically said to be implemented by concrete physical systems. This poses a problem: how can a concrete, physical system perform a computation when computation is defined by an abstract mathematical formalism? This may be called the problem of computational implementation.
 
@@ -109,7 +110,7 @@ A third question is what gives representations their semantic content. There are
 
 The semantic account of computation is closely related to the common view that computation is information processing. This idea is less clear than it may seem, because there are several notions of information. The connection between information processing and computation is different depending on which notion of information is at stake. What follows is a brief disambiguation of the view that computation is information processing based on four important notions of information (cf. Piccinini and Scarantino 2011)[^piccinini-2011].
 
-1. Entropy: Information in the sense of thermodynamics is closely related to *thermodynamic entropy*. Entropy is a property of every physical system. Thermodynamic entropy is, roughly, a measure of an observer’s uncertainty about the microscopic state of a system after she considers the observable macroscopic properties of the system. The study of the thermodynamics of computation and physical information theory is a lively field with many implications in the foundations of physics (Leff and Rex 2003, Cuffaro and Fletcher 2018, Lent et al. 2019, Anderson 2022 and other articles in the same issue of the journal *Entropy*, entry on information processing and thermodynamic entropy)[^anderson-2022][^cuffaro-2018][^fletcher-2018][^leff-2003][^lent-2019]. In this thermodynamic sense of “information,” any difference between two distinguishable states of a system may be said to carry information. Computation may well be said to be information processing in this sense, but this has little to do with semantics in the senses that matter to philosophers of mind. However, the connections between thermodynamics, computation, and information theory are one possible source of inspiration for the view that every physical system is a computing system (see Section 3.4).
+1. Entropy: Information in the sense of thermodynamics is closely related to *thermodynamic entropy*. Entropy is a property of every physical system. Thermodynamic entropy is, roughly, a measure of an observer’s uncertainty about the microscopic state of a system after she considers the observable macroscopic properties of the system. The study of the thermodynamics of computation and physical information theory is a lively field with many implications in the foundations of physics (Leff and Rex 2003, Cuffaro and Fletcher 2018, Lent et al. 2019, Anderson 2022 and other articles in the same issue of the journal *Entropy*, entry on [information processing and thermodynamic entropy](../i/information-entropy.md)). In this thermodynamic sense of “information,” any difference between two distinguishable states of a system may be said to carry information. Computation may well be said to be information processing in this sense, but this has little to do with semantics in the senses that matter to philosophers of mind. However, the connections between thermodynamics, computation, and information theory are one possible source of inspiration for the view that every physical system is a computing system (see Section 3.4).
 2. Mutual information: Information in one sense of communication theory is a measure of the average likelihood that a given message is transmitted between a source and a receiver (Shannon and Weaver 1949)[^shannon-1949]. It can also be used to derive bounds on physical costs of computation, which pertains to physical information theory (Anderson 2017)[^anderson-2017]. Mutual information is not a semantic notion per se, but it can be used to help articulate accounts of natural semantic information (Isaac 2019, Heemskerk 2025)[^heemskerk-2025][^isaac-2019].
 3. Natural semantic information: Information in one semantic sense is information carried by signals that have “natural meaning” (Grice 1957)[^grice-1957]. A signal carries information in this sense just in case it reliably correlates with the state of a source (Dretske 1981)[^dretske-1981]. The view that computation is information processing in this sense is prima facie implausible, because many computations — such as arithmetical calculations carried out on digital computers — do not seem to carry any natural meaning. Nevertheless, this notion of semantic information is relevant here because it has been used by some theorists to ground an account of representation (e.g., Dretske 1981, Fodor 2008)[^dretske-1981][^fodor-2008].
 4. Nonnatural semantic information: Information in another semantic sense is just ordinary semantic content or “non-natural meaning” (Grice 1957)[^grice-1957]. This is the kind of semantic content that most philosophers discuss. The view that computation is information processing in this sense is similar to a generic semantic account of computation.
@@ -252,10 +253,10 @@ In one sense, “intuitively computable” means computable by following an algo
 
 There is compelling evidence that Mathematical CTT is true (Kleene 1952, §62, §67; cf. also Sieg 2006)[^kleene-1952][^sieg-2006]:
 
-- There are no known counterexamples.
-- Diagonalization over TMs, contrary to what may be expected, does not yield a function that is not Turing-computable.
-- Argument from confluence: all the formalisms proposed to capture the intuitive notion of computability by effective procedure — formalisms such as general recursiveness (Gödel 1934)[^gödel-1934], λ-definability (Church 1932, Kleene 1935)[^church-1932][^kleene-1935], Turing-computability (Turing 1936–7)[^turing-1936], and reckonability (Gödel 1936)[^gödel-1936] — turn out to capture the same class of functions.
-- A TM seems capable of reproducing any operation that a human being can perform while following an effective procedure (Turing 1936–7’s main argument for CTT)[^turing-1936].
+* There are no known counterexamples.
+* Diagonalization over TMs, contrary to what may be expected, does not yield a function that is not Turing-computable.
+* Argument from confluence: all the formalisms proposed to capture the intuitive notion of computability by effective procedure — formalisms such as general recursiveness (Gödel 1934)[^gödel-1934], λ-definability (Church 1932, Kleene 1935)[^church-1932][^kleene-1935], Turing-computability (Turing 1936–7)[^turing-1936], and reckonability (Gödel 1936)[^gödel-1936] — turn out to capture the same class of functions.
+* A TM seems capable of reproducing any operation that a human being can perform while following an effective procedure (Turing 1936–7’s main argument for CTT)[^turing-1936].
 
 In another sense, “intuitively computable” means computable by physical means. When CTT is so interpreted, it may be called *Physical CTT* (following Pitowsky 1990)[^pitowsky-1990], because the relevant evidence is more physical than logical or mathematical.
 
@@ -376,22 +377,18 @@ In conclusion, the candidate hypercomputers proposed so far have not been shown 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computation-physicalsystems). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/computation-physicalsystems/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=computation-physicalsystems&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/computation-physicalsystems/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computation-physicalsystems" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/computation-physicalsystems/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=computation-physicalsystems&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/computation-physicalsystems/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Gandy, R., 1993, “[ target="other">On the Impossibility of Using Analogue Machines to Calculate Non-computable Functions](https://arxiv.org/abs/2311.09239),” manuscript at arXiv.org.
-- Hodges, A., 2005, “[Can quantum computing solve classically unsolvable problems?](http://arxiv.org/pdf/quant-ph/0512248)” [PDF].
-- [Bibliography on Computation and Physical Systems](http://philpapers.org/browse/computation-and-physical-systems), at the [PhilPapers](http://www.philpapers.org/) website.
-- [special issue of the journal *Entropy*](https://www.mdpi.com/journal/entropy/special_issues/information_computation), published by MDPI (aka Multidisciplinary Digital Publishing Institute).
+* Gandy, R., 1993, “[ target="other">On the Impossibility of Using Analogue Machines to Calculate Non-computable Functions](https://arxiv.org/abs/2311.09239),” manuscript at arXiv.org.
+* Hodges, A., 2005, “[Can quantum computing solve classically unsolvable problems?](http://arxiv.org/pdf/quant-ph/0512248)” [PDF].
+* [Bibliography on Computation and Physical Systems](http://philpapers.org/browse/computation-and-physical-systems), at the [PhilPapers](http://www.philpapers.org/) website.
+* [special issue of the journal *Entropy*](https://www.mdpi.com/journal/entropy/special_issues/information_computation), published by MDPI (aka Multidisciplinary Digital Publishing Institute).
 
 ## Related Entries
 
-Church-Turing Thesis | computability and complexity | computing: modern history of | information processing: and thermodynamic entropy | mathematics, philosophy of | mind: computational theory of | models in science | quantum theory: quantum computing | quantum theory: quantum entanglement and information | recursive functions | Turing machines
+[Church-Turing Thesis](../c/church-turing.md) | [computability and complexity](../c/computability.md) | [computing: modern history of](../c/computing-history.md) | [information processing: and thermodynamic entropy](../i/information-entropy.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mind: computational theory of](../c/computational-mind.md) | [models in science](../m/models-science.md) | [quantum theory: quantum computing](../q/qt-quantcomp.md) | [quantum theory: quantum entanglement and information](../q/qt-entangle.md) | [recursive functions](../r/recursive-functions.md) | [Turing machines](../t/turing-machine.md)
 
 ### Acknowledgments
 

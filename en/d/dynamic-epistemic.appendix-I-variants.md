@@ -2,7 +2,7 @@
 
 > （《dynamic-epistemic》词条补充材料，源：plato.stanford.edu/entries/dynamic-epistemic/appendix-I-variants.html）
 
-#### Supplement to Dynamic Epistemic Logic
+## Supplement to Dynamic Epistemic Logic
 
 ## Appendix I: Variants of the action model approach to Dynamic Epistemic Logic
 
@@ -10,12 +10,12 @@
 
 Aucher et al. (2009) study highly expressive extensions of (ML) that contain modalities for performing the following Kripke model-transforming operations:
 
-- add a new world that is disconnected from all others and at which all propositional letters are false;
-- add a new world as above but then consider this new world to be the “actual” one (i.e., consider it the new point of evaluation);
-- given a formula *F* and a letter *p*, change the valuation of *p* by making *p* true only at those non-*F* worlds where it was true before;
-- given a formula *F* and a letter *p*, change the valuation of *p* by making *p* true both where it was before and at all *F*-worlds;
-- for an agent *a* and formulas *G* and $G'$, remove all *a*-arrows in the model whose source is a *G*-world and whose target is a $G'$-world; and
-- for an agent *a* and formulas *G* and $G'$, add an *a*-arrow from every *G*-world to every $G'$-world.
+* add a new world that is disconnected from all others and at which all propositional letters are false;
+* add a new world as above but then consider this new world to be the “actual” one (i.e., consider it the new point of evaluation);
+* given a formula *F* and a letter *p*, change the valuation of *p* by making *p* true only at those non-*F* worlds where it was true before;
+* given a formula *F* and a letter *p*, change the valuation of *p* by making *p* true both where it was before and at all *F*-worlds;
+* for an agent *a* and formulas *G* and $G'$, remove all *a*-arrows in the model whose source is a *G*-world and whose target is a $G'$-world; and
+* for an agent *a* and formulas *G* and $G'$, add an *a*-arrow from every *G*-world to every $G'$-world.
 
 Based on a language that extends (ML) with a universal modality, a modal operator for each of the operations listed above, and Propositional Dynamic Logic-style sequential combinations of these modalities (with test), Aucher et al. (2009) define a sound and complete logic $\GML$ of global graph modifiers. This logic extends public announcement logic. Aucher et al. (2009) also study a variant of $\GML$ that restricts the valuation-change operations so that only the valuation of the “actual world” (i.e., the point of evaluation) changes; this has natural connections with hybrid logic and is related to the work on local state assignment by Renardel de Lavalette (2004). Nevertheless, the exact connection between the Aucher et al. (2009) graph modification operations and action model-induced transformations is unknown.
 
@@ -25,8 +25,8 @@ Graph modifier logics may be considered part of the family of works that have gr
 
 Generalized Arrow Update Logic (Kooi and Renne 2011b) is a variant of Arrow Update Logic (see Appendix E) that drops the assumption that arrow updates are common knowledge. This is achieved using a product update-like operation based on the basic arrow update language (AUL) (see Appendix E). In addition to providing a complete axiomatization (based on reduction axioms to (ML)), Kooi and Renne (2011b) study the *update expressivity* of generalized arrow updates with respect to action models. Note that this notion of *update expressivity* is very different from the notion of *language expressivity*. In particular, update expressivity is concerned with identifying the Kripke model-transforming functions can be described using the model-changing modalities of the language (e.g., the generalized arrow updates or the action models). Contrast this with language expressivity, which is concerned with identifying the propositions (here meaning “sets of worlds”) that are definable using a formula of the language. Kooi and Renne (2011b) show that both the language (EAL) of Epistemic Action Logic (i.e., the logic of action models) and the language (GAUL) of Generalized Arrow Update Logic are equally language expressive and equally update expressive. However, (GAUL) may have some advantages:
 
-- there exist generalized arrow updates whose smallest update-equivalent action models are exponentially larger; and
-- generalized arrow updates are at worst poly-exponentially less succinct than action models, though this improves to being at worst polynomially less succinct if the action models have preconditions in (ML) or if generalized arrow updates are allowed to have target conditions in (EAL).
+* there exist generalized arrow updates whose smallest update-equivalent action models are exponentially larger; and
+* generalized arrow updates are at worst poly-exponentially less succinct than action models, though this improves to being at worst polynomially less succinct if the action models have preconditions in (ML) or if generalized arrow updates are allowed to have target conditions in (EAL).
 
 Therefore, if we restrict preconditions to (ML) or extend (GAUL) so as to allow (EAL)-formulas in target conditions—neither of which affects update expressivity because (ML), (EAL), and (GAUL) are all equally language expressive—then generalized arrow updates are exponentially more succinct than action models.
 
@@ -40,16 +40,16 @@ $$\begin{align*}\taglabel{LCC} F & \ccoloneqq p \mid F\land F \mid \lnot F \mid 
 
 Expressions made using the start symbol *F* are called *formulas*, and expressions made using the start symbol *π* are called *programs*. The sublanguage (EPDL) of “Epistemic Propositional Dynamic Logic” is defined by disallowing formation of action model formulas $[A,e]F$ in the grammar for \\eqref{LCC}. The semantics of this language is given as follows.
 
-- $M,w\models p$ holds if and only if $w\in V(p)$.
-- $M,w\models F\land G$ holds if and only if $M,w\models F$ and $M,w\models G$.
-- $M,w\models \lnot F$ holds if and only if $M,w\not\models F$.
-- $M,w\models[\pi]F$ holds if and only if $M,v\models F$ for each *v* such that $w\sem{\pi}v$.
-- $M,w\models[A,e]F$ holds if and only if $M,w\not\models\pre^A(e)$ or $M[A],(w,e)\models F$, where $M[A]$ is defined by the BMS product update (Baltag, Moss, and Solecki 1998).
-- $x\sem{a}y$ holds if and only if $x R_a y$.
-- $x\sem{{?}F}y$ holds if and only if $x=y$ and $M,w\models F$.
-- $x\sem{\pi_1;\pi_2}y$ holds if and only if there exists *z* such that $x\sem{\pi_1}z$ and $z\sem{\pi_2}y$.
-- $x\sem{\pi_1\cup\pi_2}y$ holds if and only if $x\sem{\pi_1}y$ or $x\sem{\pi_2}y$.
-- $x\sem{\pi*}y$ holds if and only if $x(\sem{\pi}^*)y$ holds, where $\sem{\pi}^*$ is the reflexive-transitive closure of $\sem{\pi}$.
+* $M,w\models p$ holds if and only if $w\in V(p)$.
+* $M,w\models F\land G$ holds if and only if $M,w\models F$ and $M,w\models G$.
+* $M,w\models \lnot F$ holds if and only if $M,w\not\models F$.
+* $M,w\models[\pi]F$ holds if and only if $M,v\models F$ for each *v* such that $w\sem{\pi}v$.
+* $M,w\models[A,e]F$ holds if and only if $M,w\not\models\pre^A(e)$ or $M[A],(w,e)\models F$, where $M[A]$ is defined by the BMS product update (Baltag, Moss, and Solecki 1998).
+* $x\sem{a}y$ holds if and only if $x R_a y$.
+* $x\sem{{?}F}y$ holds if and only if $x=y$ and $M,w\models F$.
+* $x\sem{\pi_1;\pi_2}y$ holds if and only if there exists *z* such that $x\sem{\pi_1}z$ and $z\sem{\pi_2}y$.
+* $x\sem{\pi_1\cup\pi_2}y$ holds if and only if $x\sem{\pi_1}y$ or $x\sem{\pi_2}y$.
+* $x\sem{\pi*}y$ holds if and only if $x(\sem{\pi}^*)y$ holds, where $\sem{\pi}^*$ is the reflexive-transitive closure of $\sem{\pi}$.
 
 Van Benthem, van Eijck, and Kooi (2006) provide a sound and complete axiomatization for the logic $\LCC$ consisting of the validities of \\eqref{LCC}. Completeness is via reduction to (EPDL). The authors also show that the language is highly expressive, including in particular relativized common knowledge among a group $\{a_1,\dots,a_n\}$ via the program
 

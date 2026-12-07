@@ -1,4 +1,5 @@
 # Luitzen Egbertus Jan Brouwer
+
 **First published Wed Mar 26, 2003; substantive revision Wed Feb 26, 2020**
 
 *van Atten, Mark*
@@ -129,7 +130,7 @@ Brouwer was prepared to follow his philosophy of mind to its ultimate conclusion
 
 ## 4. Brouwer’s Development of Intuitionism
 
-The following is a brief history of Brouwer’s ideas in philosophy, mathematics, and logic. There is also a more detailed separate article on The Development of Intuitionistic Logic.
+The following is a brief history of Brouwer’s ideas in philosophy, mathematics, and logic. There is also a more detailed separate article on [The Development of Intuitionistic Logic](../i/intuitionistic-logic-development.md).
 
 Brouwer’s little book *Life, Art and Mysticism* of 1905, while not developing his foundations of mathematics as such, is a key to those foundations as developed in his dissertation on which he was working at the same time and which was finished two years later. Among a variety of other things, such as his views on society and women in particular, the book contains his basic ideas on mind, language, ontology and epistemology.
 
@@ -187,23 +188,19 @@ A selection of Brouwer’s correspondence has been published as
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=brouwer). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/brouwer/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=brouwer&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/brouwer/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=brouwer" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/brouwer/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=brouwer&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/brouwer/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Review of Hesseling’s *Gnomes in the Fog* in the *Bulletin of Symbolic Logic*](http://www.math.ucla.edu/%7Easl/bsl/1003/1003-005.ps) (Postscript).
-- [Dirk van Dalen’s Brouwer bibliography](https://dspace.library.uu.nl/bitstream/handle/1874/26868/preprint175.pdf) (PDF).
-- [A photo of Brouwer’s grave](https://beeldbankblaricum.nl/overige/item/4555-begraafplaats-woensberg) at the [Woensberg Cemetery](https://www.google.com/maps/place/Begraafplaats/@52.2805098,5.2460156,17z/data=!3m1!4b1!4m5!3m4!1s0x47c6150cf67fc5e9:0x43e120389c6751a4!8m2!3d52.2805098!4d5.2482043) in Blaricum, The Netherlands.
+* [Review of Hesseling’s *Gnomes in the Fog* in the *Bulletin of Symbolic Logic*](http://www.math.ucla.edu/%7Easl/bsl/1003/1003-005.ps) (Postscript).
+* [Dirk van Dalen’s Brouwer bibliography](https://dspace.library.uu.nl/bitstream/handle/1874/26868/preprint175.pdf) (PDF).
+* [A photo of Brouwer’s grave](https://beeldbankblaricum.nl/overige/item/4555-begraafplaats-woensberg) at the [Woensberg Cemetery](https://www.google.com/maps/place/Begraafplaats/@52.2805098,5.2460156,17z/data=!3m1!4b1!4m5!3m4!1s0x47c6150cf67fc5e9:0x43e120389c6751a4!8m2!3d52.2805098!4d5.2482043) in Blaricum, The Netherlands.
 
 [Please contact the author with further suggestions.]
 
 ## Related Entries
 
-Cantor, Georg | Frege, Gottlob: controversy with Hilbert | Hilbert, David | Hilbert, David: program in the foundations of mathematics | Kant, Immanuel: philosophy of mathematics | logic, history of: intuitionistic logic | logic: classical | logic: intuitionistic | mathematics, philosophy of | mathematics, philosophy of: formalism | mathematics, philosophy of: intuitionism | mathematics, philosophy of: Platonism | mathematics: constructive | Platonism: in metaphysics | set theory: early development | Weyl, Hermann | Wittgenstein, Ludwig: philosophy of mathematics
+Cantor, Georg | [Frege, Gottlob: controversy with Hilbert](../f/frege-hilbert.md) | Hilbert, David | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [Kant, Immanuel: philosophy of mathematics](../k/kant-mathematics.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: classical](../l/logic-classical.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [Platonism: in metaphysics](../p/platonism.md) | [set theory: early development](../s/settheory-early.md) | [Weyl, Hermann](../w/weyl.md) | [Wittgenstein, Ludwig: philosophy of mathematics](../w/wittgenstein-mathematics.md)
 
 ### Acknowledgments
 

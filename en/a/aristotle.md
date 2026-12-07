@@ -1,4 +1,5 @@
 # Aristotle
+
 **First published Thu Sep 25, 2008; substantive revision Tue Aug 25, 2020**
 
 *Shields, Christopher*
@@ -43,34 +44,34 @@ Aristotle’s investigations into logic and the forms of argumentation make up p
 
 When we slot Aristotle’s most important surviving authentic works into this scheme, we end up with the following basic divisions of his major writings:
 
-- Organon
-- *Categories* (*Cat*.)
-- *De Interpretatione* (*DI*) [*On Interpretation*]
-- *Prior Analytics* (*APr*)
-- *Posterior Analytics* (*APo*)
-- *Topics* (*Top*.)
-- *Sophistical Refutations* (*SE*)
-- Theoretical Sciences
-- *Physics* (*Phys*.)
-- *Generation and Corruption* (*Gen. et Corr*.)
-- *De Caelo* (*DC*) [*On the Heavens*]
-- *Metaphysics* (*Met*.)
-- *De* *Anima* (*DA*) [*On the Soul*]
-- *Parva Naturalia* (*PN*) [*Brief Natural Treatises*]
-- *History of Animals* (*HA*)
-- *Parts of Animals* (*PA*)
-- *Movement of Animals* (*MA*)
-- *Meteorology* (*Meteor*.)
-- *Progression of Animals* (*IA*)
-- *Generation of Animals* (*GA*)
-- Practical Sciences
-- *Nicomachean Ethics* (*EN*)
-- *Eudemian Ethics* (*EE*)
-- *Magna Moralia* (*MM*) [*Great Ethics*]
-- *Politics* (*Pol*.)
-- Productive Science
-- *Rhetoric* (*Rhet*.)
-- *Poetics* (*Poet*.)
+* Organon
+* *Categories* (*Cat*.)
+* *De Interpretatione* (*DI*) [*On Interpretation*]
+* *Prior Analytics* (*APr*)
+* *Posterior Analytics* (*APo*)
+* *Topics* (*Top*.)
+* *Sophistical Refutations* (*SE*)
+* Theoretical Sciences
+* *Physics* (*Phys*.)
+* *Generation and Corruption* (*Gen. et Corr*.)
+* *De Caelo* (*DC*) [*On the Heavens*]
+* *Metaphysics* (*Met*.)
+* *De* *Anima* (*DA*) [*On the Soul*]
+* *Parva Naturalia* (*PN*) [*Brief Natural Treatises*]
+* *History of Animals* (*HA*)
+* *Parts of Animals* (*PA*)
+* *Movement of Animals* (*MA*)
+* *Meteorology* (*Meteor*.)
+* *Progression of Animals* (*IA*)
+* *Generation of Animals* (*GA*)
+* Practical Sciences
+* *Nicomachean Ethics* (*EN*)
+* *Eudemian Ethics* (*EE*)
+* *Magna Moralia* (*MM*) [*Great Ethics*]
+* *Politics* (*Pol*.)
+* Productive Science
+* *Rhetoric* (*Rhet*.)
+* *Poetics* (*Poet*.)
 
 The titles in this list are those in most common use today in English-language scholarship, followed by standard abbreviations in parentheses. For no discernible reason, Latin titles are customarily employed in some cases, English in others. Where Latin titles are in general use, English equivalents are given in square brackets.
 
@@ -128,7 +129,7 @@ To effect this sort of reduction, Aristotle relies upon a series of meta-theorem
 
 In developing and proving these meta-theorems of logic, Aristotle charts territory left unexplored before him and unimproved for many centuries after his death.
 
-For a fuller account of Aristotle’s achievements in logic, see the entry on Aristotle’s Logic.
+For a fuller account of Aristotle’s achievements in logic, see the entry on [Aristotle’s Logic](../a/aristotle-logic.md).
 
 ### 4.2 Science
 
@@ -178,11 +179,11 @@ Aristotle’s commitment to essentialism runs deep. He relies upon a host of loo
 
 Importantly, this second feature of Aristotelian essentialism differentiates his approach from the now more common modal approach, according to which:[^note-8]
 
-> *F* is an essential property of *x* =_{*df*} if *x* loses *F*, then *x* ceases to exist.
+> *F* is an essential property of *x* =<sub>*df*</sub> if *x* loses *F*, then *x* ceases to exist.
 
 Aristotle rejects this approach for several reasons, including most notably that he thinks that certain non-essential features satisfy the definition. Thus, beyond the categorical and logical features (everyone is such as to be either identical or not identical with the number nine), Aristotle recognizes a category of properties which he calls *idia* (*Cat*. 3a21, 4a10; *Top*. 102a18–30, 134a5–135b6), now usually known by their Medieval Latin rendering *propria. Propria* are non-essential properties which flow from the essence of a kind, such that they are necessary to that kind even without being essential. For instance, if we suppose that *being rational* is essential to human beings, then it will follow that every human being is *capable of grammar*. Being capable of grammar is not the same property as being rational, though it follows from it. Aristotle assumes his readers will appreciate that *being rational* asymmetrically explains *being capable of grammar*, even though, necessarily, something is rational if and only if it is also capable of grammar. Thus, because it is explanatorily prior, *being rational* has a better claim to being the essence of human beings than does *being capable of grammar*. Consequently, Aristotle’s essentialism is more fine-grained than mere modal essentialism. Aristotelian essentialism holds:
 
-> *F* is an essential property of *x* =_{*d*f} (i) if *x* loses *F*, then *x* ceases to exist; and (ii) *F* is in an objective sense an explanatorily basic feature of *x*.
+> *F* is an essential property of *x* =<sub>*d*f</sub> (i) if *x* loses *F*, then *x* ceases to exist; and (ii) *F* is in an objective sense an explanatorily basic feature of *x*.
 
 In sum, in Aristotle’s approach, what it is to be, for instance, a human being is just what it always has been and always will be, namely *being rational*. Accordingly, this is the feature to be captured in an essence-specifying account of human beings (*APo* 75a42–b2; *Met.* 103b1–2, 1041a25–32).
 
@@ -208,19 +209,19 @@ Aristotle counters that Plato is wrong to assume that goodness is ‘something u
 
 To establish non-univocity, Aristotle’s appeals to a variety of tests in his *Topics* where, again, his idiom is linguistic but his quarry is metaphysical. Consider the following sentences:
 
-- Socrates is good.
-- Communism is good.
-- After a light meal, crème brûlée is good.
-- Redoubling one’s effort after failure is always good.
-- Maria’s singing is good, but Renata’s is sublime.
+* Socrates is good.
+* Communism is good.
+* After a light meal, crème brûlée is good.
+* Redoubling one’s effort after failure is always good.
+* Maria’s singing is good, but Renata’s is sublime.
 
 Among the tests for non-univocity recommended in the *Topics* is a simple paraphrase test: if paraphrases yield distinct, non-interchangeable accounts, then the predicate is multivocal. So, for example, suitable paraphrases might be:
 
-- Socrates is *a virtuous person*.
-- Communism is a *just social system*.
-- After a light meal, crème brûlée is *tasty and satisfying*.
-- Trying harder after one has failed is always *edifying*.
-- Maria’s singing *reaches a high artistic standard*, but Renata’s *surpasses that standard by any measure*.
+* Socrates is *a virtuous person*.
+* Communism is a *just social system*.
+* After a light meal, crème brûlée is *tasty and satisfying*.
+* Trying harder after one has failed is always *edifying*.
+* Maria’s singing *reaches a high artistic standard*, but Renata’s *surpasses that standard by any measure*.
 
 Since we cannot interchange these paraphrases—we cannot say, for instance, that crème brûlée is a just social system—*good* must be non-univocal across this range of applications. If that is correct, then Platonists are wrong to assume univocity in this case, since goodness exhibits complexity ignored by their assumption.
 
@@ -228,9 +229,9 @@ So far, then, Aristotle’s appeals to homonymy or multivocity are primarily des
 
 Aristotle insists that there is a *tertium quid* between family resemblance and pure univocity: he identifies, and trumpets, a kind of *core-dependent homonymy* (also referred to in the literature, with varying degrees of accuracy, as *focal meaning* and *focal connexion*).[^note-10] Core-dependent homonyms exhibit a kind of order in multiplicity: although shy of univocity, because homonymous, such concepts do not devolve into patchwork family resemblances either. To rely upon one of Aristotle’s own favorite illustrations, consider:
 
-- Socrates is healthy.
-- Socrates’ exercise regimen is healthy.
-- Socrates’ complexion is healthy.
+* Socrates is healthy.
+* Socrates’ exercise regimen is healthy.
+* Socrates’ complexion is healthy.
 
 Aristotle assumes that his readers will immediately appreciate two features of these three predications of *healthy*. First, they are non-univocal, since the second is paraphraseable roughly as *promotes health* and the third as *is indicative of health*, whereas the first means, rather, something more fundamental, like *is sound of body* or *is functioning well*. Hence, *healthy* is non-univocal. Second, even so, the last two predications rely upon the first for their elucidations: each appeals to health in its core sense in an asymmetrical way. That is, any account of each of the latter two predications *must* allude to the first, whereas an account of the first makes no reference to the second or third in its account. So, suggests Aristotle, *health* is not only a homonym, but a *core-dependent homonym*: while not univocal neither is it a case of rank multivocity.
 
@@ -238,10 +239,10 @@ Aristotle’s illustration does succeed in showing that there is conceptual spac
 
 Subsequently, without expressly reversing his judgment about the existence of a science of being, Aristotle announces that there is nonetheless a science of being *qua* being (*Met.* iv 4), first philosophy, which takes as its subject matter beings insofar as they are beings and thus considers all and only those features pertaining to beings as such—to beings, that is, not insofar as they are mathematical or physical or human beings, but insofar as they are beings, full stop. Although the matter is disputed, his recognition of this science evidently turns crucially on his commitment to the core-dependent homonymy of being itself.[^note-13] Although the case is not as clear and uncontroversial as Aristotle’s relatively easy appeal to *health* (which is why, after all, he selected it as an illustration), we are supposed to be able upon reflection to detect an analogous core-dependence in the following instances of *exists*:
 
-- Socrates exists.
-- Socrates’ location exists.
-- Socrates’ weighing 73 kilos exists.
-- Socrates’ being morose today exists.
+* Socrates exists.
+* Socrates’ location exists.
+* Socrates’ weighing 73 kilos exists.
+* Socrates’ being morose today exists.
 
 Of course, the last three items on this list are rather awkward locutions, but this is because they strive to make explicit that we can speak of dependent beings as existing if we wish to do so—but only because of their dependence upon the core instance of being, namely substance. (Here it is noteworthy that ‘primary substance’ is the conventional and not very happy rendering of Aristotle’s *protê* *ousia* in Greek, which means, more literally, ‘primary being’).[^note-14] According to this approach, we would not have Socrates’ weighing anything at all or feeling any way today were it not for the prior fact of his existence. So, *exists* in the first instance serves as the core instance of being, in terms of which the others are to be explicated. If this is correct, then, implies Aristotle, *being* is a core-dependent homonym; further, a science of being—or, rather, a science of being *qua* being—becomes possible, even though there is no genus of being, since it is finally possible to study all beings insofar as they are related to the core instance of being, and then also to study that core instance, namely substance, insofar as it serves as the prime occasion of being.
 
@@ -255,12 +256,12 @@ Aristotle does little to frame his theory of categories, offering no explicit de
 
 Aristotle does not say explicitly, but his examples make reasonably clear that he means to categorize the basic kinds of beings there may be. If we again take some clues from linguistic data, without inferring that the ultimate objects of categorization are themselves linguistic, we can contrast things said “with combination”:
 
-- Man runs.
+* Man runs.
 
 with things said ‘without combination’:
 
-- Man
-- Runs
+* Man
+* Runs
 
 ‘Man runs’ is truth-evaluable, whereas neither ‘man’ nor ‘runs’ is. Aristotle says that things of this sort *signify* entities, evidently extra-linguistic entities, which are thus, correlatively, in the first case sufficiently complex to be what makes the sentence ‘Man runs’ true, that is a *man running*, and in the second, items below the level of truth-making, so, e.g., an entity *a man*, taken by itself, and an action *running*, taken by itself. If that is correct, the entities categorized by the categories are the sorts of basic beings that fall below the level of truth-makers, or facts. Such beings evidently contribute, so to speak, to the facticity of facts, just as, in their linguistic analogues, nouns and verbs, things said ‘without combination’, contribute to the truth-evaluability of simple assertions. The constituents of facts contribute to facts as the semantically relevant parts of a proposition contribute to its having the truth conditions it has. Thus, the items categorized in Aristotle’s categories are the constituents of facts. If it is a fact *that Socrates is pale*, then the basic beings in view are *Socrates* and *being pale*. In Aristotle’s terms, the first is a *substance* and the second is a *quality*.
 
@@ -269,7 +270,7 @@ Importantly, these beings may be *basic* without being absolutely *simple*. Afte
 The theory of categories in total recognizes ten sorts of extra-linguistic basic beings:
 
 | *Category* | *Illustration* |
-| --- | --- |
+| ---------- | -------------- |
 | Substance | man, horse |
 | Quality | white, grammatical |
 | Quantity | two-feet long |
@@ -301,7 +302,7 @@ In this way, Aristotle’s philosophy of being and substance, like much else in 
 
 For this reason, questions regarding the ultimate tenability of Aristotle’s doctrine of categories take on a special urgency for evaluating much of his philosophy.
 
-For more detail on the theory of categories and its grounding, see the entry on Aristotle’s Categories.
+For more detail on the theory of categories and its grounding, see the entry on [Aristotle’s Categories](../a/aristotle-categories.md).
 
 ## 7. The Four Causal Account of Explanatory Adequacy
 
@@ -326,7 +327,7 @@ More fully, the four-causal account of explanatory adequacy requires an investig
 *The Four Causes*
 
 | ***material*** | that from which something is generated and out of which it is made, e.g. the bronze of a statue. |
-| --- | --- |
+| -------------- | ------------------------------------------------------------------------------------------------ |
 | ***formal*** | the structure which the matter realizes and in terms of which it comes to be something determinate, e.g., the shape of the president, in virtue of which this quantity of bronze is said to be a statue of a president. |
 | ***efficient*** | the agent responsible for a quantity of matter’s coming to be informed, e.g. the sculptor who shaped the quantity of bronze into its current shape, the shape of the president. |
 | ***final*** | the purpose or goal of the compound of form and matter, e.g. the statue was created for the purpose of honoring the president. |
@@ -343,24 +344,24 @@ It should be noted that Aristotle’s arguments for the four causes taken indivi
 
 Generally, Aristotle does not respect these sorts of commitments. Thus, to the extent that they are defensible, his approach to *aitia* may be regarded as blurring the canons of causation and explanation. It should certainly not, however, be ceded up front that Aristotle is guilty of any such conflation, or even that scholars who render his account of the four *aitia* in causal terms have failed to come to grips with developments in causal theory in the wake of Hume. Rather, because of the lack of uniformity in contemporary accounts of causation and explanation, and a persistent and justifiable tendency to regard causal explanations as foundational relative to other sorts of explanations, we may legitimately wonder whether Aristotle’s conception of the four *aitia* is in any significant way discontinuous with later, Humean-inspired approaches, and then again, to the degree that it is, whether Aristotle’s approach suffers for the comparison. Be that as it may, we will do well when considering Aristotle’s defense of his four *aitia* to bear in mind that controversy surrounds how best to construe his knowledge-driven approach to causation and explanation relative to some later approaches.
 
-For more on the four causes in general, see the entry on Aristotle on Causality.
+For more on the four causes in general, see the entry on [Aristotle on Causality](../a/aristotle-causality.md).
 
 ## 8. Hylomorphism
 
 Central to Aristotle’s four-causal account of explanatory adequacy are the notions of *matter* (*hulê*) and form (*eidos* or *morphê*). Together, they constitute one of his most fundamental philosophical commitments, to *hylomorphism*:
 
-- Hylomorphism =_{*df*} ordinary objects are composites of matter and form.
+* Hylomorphism =<sub>*df*</sub> ordinary objects are composites of matter and form.
 
 The appeal in this definition to ‘ordinary objects’ requires reflection, but as a first approximation, it serves to rely on the sorts of examples Aristotle himself employs when motivating hylomorphism: statues and houses, horses and humans. In general, we may focus on artefacts and familiar living beings. Hylomorphism holds that no such object is metaphysically simple, but rather comprises two distinct metaphysical elements, one formal and one material.
 
-Aristotle’s hylomorphism was formulated originally to handle various puzzles about change. Among the *endoxa* confronting Aristotle in his *Physics* are some striking challenges to the coherence of the very notion of change, owing to Parmenides and Zeno. Aristotle’s initial impulse in the face of such challenges, as we have seen, is to preserve the appearances (*phainomena*), to explain how change is possible. Key to Aristotle’s response to the challenges bequeathed him is his insistence that all change involves at least two factors: something persisting and something gained or lost. Thus, when Socrates goes to the beach and comes away sun-tanned, something continues to exist, namely Socrates, even while something is lost, his pallor, and something else gained, his tan. This is a change in the category of quality, whence the common locution ‘qualitative change’. If he gains weight, then again something remains, Socrates, and something is gained, in this case a quantity of matter. Accordingly, in this instance we have not a qualitative but a quantitative change.
+Aristotle’s hylomorphism was formulated originally to handle various puzzles about change. Among the *endoxa* confronting Aristotle in his *Physics* are some striking challenges to the coherence of the very notion of change, owing to [Parmenides](../p/parmenides.md) and [Zeno](../z/zeno-elea.md). Aristotle’s initial impulse in the face of such challenges, as we have seen, is to preserve the appearances (*phainomena*), to explain how change is possible. Key to Aristotle’s response to the challenges bequeathed him is his insistence that all change involves at least two factors: something persisting and something gained or lost. Thus, when Socrates goes to the beach and comes away sun-tanned, something continues to exist, namely Socrates, even while something is lost, his pallor, and something else gained, his tan. This is a change in the category of quality, whence the common locution ‘qualitative change’. If he gains weight, then again something remains, Socrates, and something is gained, in this case a quantity of matter. Accordingly, in this instance we have not a qualitative but a quantitative change.
 
 In general, argues Aristotle, in whatever category a change occurs, something is lost and something gained *within* that category, even while something else, a substance, remains in existence, as the subject of that change. Of course, substances can come into or go out of existence, in cases of generation or destruction; and these are changes in the category of substance. Evidently even in cases of change in this category, however, something persists. To take an example favourable to Aristotle, in the case of the generation of a statue, the bronze persists, but it comes to acquire a new form, a substantial rather than accidental form. In all cases, whether substantial or accidental, the two-factor analysis obtains: something remains the same and something is gained or lost.
 
 In its most rudimentary formulation, hylomorphism simply labels each of the two factors: what persists is *matter* and what is gained is *form*. Aristotle’s hylomorphism quickly becomes much more complex, however, as the notions of matter and form are pressed into philosophical service. Importantly, matter and form come to be paired with another fundamental distinction, that between *potentiality* and *actuality*. Again in the case of the generation of a statue, we may say that the bronze is *potentially* a statue, but that it is an *actual* statue when and only when it is informed with the form of a statue. Of course, before being made into a statue, the bronze was also in potentiality a fair number of other artefacts—a cannon, a steam-engine, or a goal on a football pitch. Still, it was not in potentiality butter or a beach ball. This shows that potentiality is not the same as possibility: to say that *x* is potentially F is to say that *x* already has actual features in virtue of which it might be made to be F by the imposition of a F form upon it. So, given these various connections, it becomes possible to define form and matter generically as
 
-- form =_{*df*} that which makes some matter which is potentially *F* actually *F*
-- matter =_{*df*} that which persists and which is, for some range of *F*s, potentially *F*
+* form =<sub>*df*</sub> that which makes some matter which is potentially *F* actually *F*
+* matter =<sub>*df*</sub> that which persists and which is, for some range of *F*s, potentially *F*
 
 Of course, these definitions are circular, but that is not in itself a problem: actuality and potentiality are, for Aristotle, fundamental concepts which admit of explication and description but do not admit of reductive analyses.
 
@@ -408,7 +409,7 @@ Further, in *Metaphysics* vii 17 Aristotle offers a suggestive argument to the e
 
 Even if this much is granted—and to repeat, much of what has just been said is unavoidably controversial—many questions remain. For example, is form best understood as universal or particular? However that issue is to be resolved, what is the relation of form to the compound and to matter? If form is substance, then what is the fate of these other two candidates? Are they also substances, if to a lesser degree? It seems odd to conclude that they are nothing at all, or that the compound in particular is nothing in actuality; yet it is difficult to contend that they might belong to some category other than substance.
 
-For an approach to some of these questions, see the entry on Aristotle’s Metaphysics.
+For an approach to some of these questions, see the entry on [Aristotle’s Metaphysics](../a/aristotle-metaphysics.md).
 
 ## 11. Living Beings
 
@@ -426,7 +427,7 @@ Aristotle contends that his hylomorphism provides an attractive middle way betwe
 
 Aristotle deploys hylomorphic analyses not only to the whole organism, but to the individual faculties of the soul as well. Perception involves the reception of sensible forms without matter, and thinking, by analogy, consists in the mind’s being enformed by intelligible forms. With each of these extensions, Aristotle both expands and taxes his basic hylomorphism, sometimes straining its basic framework almost beyond recognition.
 
-For more detail on Aristotle’s hylomorphism in psychological explanation, see the entry on Aristotle’s Psychology.
+For more detail on Aristotle’s hylomorphism in psychological explanation, see the entry on [Aristotle’s Psychology](../a/aristotle-psychology.md).
 
 ## 12. Happiness and Political Association
 
@@ -446,7 +447,7 @@ He thinks that he can identify the human function in terms of reason, which then
 
 The suggestion that only *excellently* executed or *virtuously* performed rational activity constitutes human happiness provides the impetus for Aristotle’s virtue ethics. Strikingly, first, he insists that the good life is a life of activity; no *state* suffices, since we are commended and praised for living good lives, and we are rightly commended or praised only for things we (*do*) (*EN* 1105b20–1106a13). Further, given that we must not only act, but act excellently or virtuously, it falls to the ethical theorist to determine what virtue or excellence consists in with respect to the individual human virtues, including, for instance, courage and practical intelligence. This is why so much of Aristotle’s ethical writing is given over to an investigation of virtue, both in general and in particular, and extending to both practical and theoretical forms.
 
-For more on Aristotle’s virtue-based ethics, see the entry on Aristotle’s Ethics.
+For more on Aristotle’s virtue-based ethics, see the entry on [Aristotle’s Ethics](../a/aristotle-ethics.md).
 
 Aristotle concludes his discussion of human happiness in his *Nicomachean Ethics* by introducing political theory as a continuation and completion of ethical theory. Ethical theory characterizes the best form of human life; political theory characterizes the forms of social organization best suited to its realization (*EN* 1181b12–23).
 
@@ -456,11 +457,7 @@ The *polis* is thus to be judged against the goal of promoting human happiness. 
 
 In thinking about the possible kinds of political organization, Aristotle relies on the structural observations that rulers may be one, few, or many, and that their forms of rule may be legitimate or illegitimate, as measured against the goal of promoting human flourishing (*Pol*. 1279a26–31). Taken together, these factors yield six possible forms of government, three correct and three deviant:
 
-|   | *Correct* | *Deviant* |
-| --- | --- | --- |
-| *One Ruler* | Kingship | Tyranny |
-| *Few Rulers* | Aristocracy | Oligarchy |
-| *Many Rulers* | Polity | Democracy |
+<table> <tr> <td></td> <td><em>Correct</em></td> <td><em>Deviant</em></td> </tr> <tr> <td><em>One Ruler</em></td> <td>Kingship</td> <td>Tyranny</td> </tr> <tr> <td><em>Few Rulers</em></td> <td>Aristocracy</td> <td>Oligarchy</td> </tr> <tr> <td><em>Many Rulers</em></td> <td>Polity</td> <td>Democracy</td> </tr> </table>
 
 The correct are differentiated from the deviant by their relative abilities to realize the basic function of the *polis*: living well. Given that we prize human happiness, we should, insists Aristotle, prefer forms of political association best suited to this goal.
 
@@ -470,7 +467,7 @@ When sorting through these claims, Aristotle relies upon his own account of dist
 
 Still, we should also proceed with a sober eye on what is in fact possible for human beings, given our deep and abiding acquisitional propensities. Given these tendencies, it turns out that although deviant, democracy may yet play a central role in the sort of mixed constitution which emerges as the best form of political organization available to us. Inferior though it is to polity (that is, rule by the many serving the goal of human flourishing), and especially to aristocracy (government by the best humans, the *aristoi*, also dedicated to the goal of human flourishing), democracy, as the best amongst the deviant forms of government, may also be the most we can realistically hope to achieve.
 
-For an in-depth discussion of Aristotle’s political theory, including his political naturalism, see the entry on Aristotle’s Politics.
+For an in-depth discussion of Aristotle’s political theory, including his political naturalism, see the entry on [Aristotle’s Politics](../a/aristotle-politics.md).
 
 ## 13. Rhetoric and the Arts
 
@@ -482,7 +479,7 @@ The general goal of rhetoric is clear. Rhetoric, says Aristotle, ‘is the power
 
 When discussing these techniques, Aristotle draws heavily upon topics treated in his logical, ethical, and psychological writings. In this way, the *Rhetoric* illuminates Aristotle’s writings in these comparatively theoretical areas by developing in concrete ways topics treated more abstractly elsewhere. For example, because a successful persuasive speech proceeds alert to the emotional state of the audience on the occasion of its delivery, Aristotle’s *Rhetoric* contains some of his most nuanced and specific treatments of the emotions. Heading in another direction, a close reading of the *Rhetoric* reveals that Aristotle treats the art of persuasion as closely akin to dialectic (see §4.3 above). Like dialectic, rhetoric trades in techniques that are not scientific in the strict sense (see §4.2 above), and though its goal is persuasion, it reaches its end best if it recognizes that people naturally find proofs and well-turned arguments persuasive (*Rhet*. 1354a1, 1356a25, 1356a30). Accordingly, rhetoric, again like dialectic, begins with credible opinions (*endoxa*), though mainly of the popular variety rather than those endorsed most readily by the wise (*Top*. 100a29–35; 104a8–20; *Rhet*. 1356b34). Finally, rhetoric proceeds from such opinions to conclusions which the audience will understand to follow by cogent patterns of inference (*Rhet*. 1354a12–18, 1355a5–21). For this reason, too, the rhetorician will do well understand the patterns of human reasoning.
 
-For more on Aristotle’s rhetoric, see the entry on Aristotle’s Rhetoric.
+For more on Aristotle’s rhetoric, see the entry on [Aristotle’s Rhetoric](../a/aristotle-rhetoric.md).
 
 By highlighting and refining techniques for successful speech, the *Rhetoric* is plainly prescriptive—but only relative to the goal of persuasion. It does not, however, select its own goal or in any way dictate the end of persuasive speech: rather, the end of rhetoric is given by the nature of the craft itself. In this sense, the *Rhetoric* is like both the *Nicomachean Ethics* and the *Politics* in bearing the stamp of Aristotle’s broad and encompassing teleology.
 
@@ -504,13 +501,13 @@ Aristotle says comparatively more about the second main concept of the *Poetics*
 
 ## 14. Aristotle’s Legacy
 
-Aristotle’s influence is difficult to overestimate. After his death, his school, the Lyceum, carried on for some period of time, though precisely how long is unclear. In the century immediately after his death, Aristotle’s works seem to have fallen out of circulation; they reappear in the first century B.C.E., after which time they began to be disseminated, at first narrowly, but then much more broadly. They eventually came to form the backbone of some seven centuries of philosophy, in the form of the commentary tradition, much of it original philosophy carried on in a broadly Aristotelian framework. They also played a very significant, if subordinate role, in the Neoplatonic philosophy of Plotinus and Porphyry. Thereafter, from the sixth through the twelfth centuries, although the bulk of Aristotle’s writings were lost to the West, they received extensive consideration in Byzantine Philosophy, and in Arabic Philosophy, where Aristotle was so prominent that be became known simply as The First Teacher (see the entry on the influence of Arabic and Islamic philosophy on the Latin West). In this tradition, the notably rigorous and illuminating commentaries of Avicenna and Averroes interpreted and developed Aristotle’s views in striking ways. These commentaries in turn proved exceedingly influential in the earliest reception of the Aristotelian corpus into the Latin West in the twelfth century.
+Aristotle’s influence is difficult to overestimate. After his death, his school, the Lyceum, carried on for some period of time, though precisely how long is unclear. In the century immediately after his death, Aristotle’s works seem to have fallen out of circulation; they reappear in the first century B.C.E., after which time they began to be disseminated, at first narrowly, but then much more broadly. They eventually came to form the backbone of some seven centuries of philosophy, in the form of the [commentary tradition](../a/aristotle-commentators.md), much of it original philosophy carried on in a broadly Aristotelian framework. They also played a very significant, if subordinate role, in the Neoplatonic philosophy of [Plotinus](../p/plotinus.md) and [Porphyry](../p/porphyry.md). Thereafter, from the sixth through the twelfth centuries, although the bulk of Aristotle’s writings were lost to the West, they received extensive consideration in [Byzantine Philosophy](../b/byzantine-philosophy.md), and in Arabic Philosophy, where Aristotle was so prominent that be became known simply as The First Teacher (see the entry on the [influence of Arabic and Islamic philosophy on the Latin West](../a/arabic-islamic-influence.md)). In this tradition, the notably rigorous and illuminating commentaries of Avicenna and Averroes interpreted and developed Aristotle’s views in striking ways. These commentaries in turn proved exceedingly influential in the earliest reception of the Aristotelian corpus into the Latin West in the twelfth century.
 
-Among Aristotle’s greatest exponents during the early period of his reintroduction to the West, Albertus Magnus, and above all his student Thomas Aquinas, sought to reconcile Aristotle’s philosophy with Christian thought. Some Aristotelians disdain Aquinas as bastardizing Aristotle, while some Christians disown Aquinas as pandering to pagan philosophy. Many others in both camps take a much more positive view, seeing Thomism as a brilliant synthesis of two towering traditions; arguably, the incisive commentaries written by Aquinas towards the end of his life aim not so much at synthesis as straightforward exegesis and exposition, and in these respects they have few equals in any period of philosophy. Partly due to the attention of Aquinas, but for many other reasons as well, Aristotelian philosophy set the framework for the Christian philosophy of the twelfth through the sixteenth centuries, though, of course, that rich period contains a broad range of philosophical activity, some more and some less in sympathy with Aristotelian themes. To see the extent of Aristotle’s influence, however, it is necessary only to recall that the two concepts forming the so-called *binarium famosissimum* (“the most famous pair”) of that period, namely universal hylomorphism and the doctrine of the plurality of forms, found their first formulations in Aristotle’s texts.
+Among Aristotle’s greatest exponents during the early period of his reintroduction to the West, [Albertus Magnus](../a/albert-great.md), and above all his student [Thomas Aquinas](../a/aquinas.md), sought to reconcile Aristotle’s philosophy with Christian thought. Some Aristotelians disdain Aquinas as bastardizing Aristotle, while some Christians disown Aquinas as pandering to pagan philosophy. Many others in both camps take a much more positive view, seeing Thomism as a brilliant synthesis of two towering traditions; arguably, the incisive commentaries written by Aquinas towards the end of his life aim not so much at synthesis as straightforward exegesis and exposition, and in these respects they have few equals in any period of philosophy. Partly due to the attention of Aquinas, but for many other reasons as well, Aristotelian philosophy set the framework for the Christian philosophy of the twelfth through the sixteenth centuries, though, of course, that rich period contains a broad range of philosophical activity, some more and some less in sympathy with Aristotelian themes. To see the extent of Aristotle’s influence, however, it is necessary only to recall that the two concepts forming the so-called [*binarium famosissimum*](../b/binarium.md) (“the most famous pair”) of that period, namely universal hylomorphism and the doctrine of the plurality of forms, found their first formulations in Aristotle’s texts.
 
-Interest in Aristotle continued unabated throughout the renaissance in the form of Renaissance Aristotelianism. The dominant figures of this period overlap with the last flowerings of Medieval Aristotelian Scholasticism, which reached a rich and highly influential close in the figure of Suárez, whose life in turn overlaps with Descartes. From the end of late Scholasticism, the study of Aristotle has undergone various periods of relative neglect and intense interest, but has been carried forward unabated down to the present day.
+Interest in Aristotle continued unabated throughout the renaissance in the form of [Renaissance Aristotelianism](../a/aristotelianism-renaissance.md). The dominant figures of this period overlap with the last flowerings of Medieval Aristotelian Scholasticism, which reached a rich and highly influential close in the figure of Suárez, whose life in turn overlaps with Descartes. From the end of late Scholasticism, the study of Aristotle has undergone various periods of relative neglect and intense interest, but has been carried forward unabated down to the present day.
 
-Today, philosophers of various stripes continue to look to Aristotle for guidance and inspiration in many different areas, ranging from the philosophy of mind to theories of the infinite, though perhaps Aristotle’s influence is seen most overtly and avowedly in the resurgence of virtue ethics which began in the last half of the twentieth century. It seems safe at this stage to predict that Aristotle’s stature is unlikely to diminish anytime in the foreseeable future. If it is any indication of the direction of things to come, a quick search of the present Encyclopedia turns up more citations to ‘Aristotle’ and ‘Aristotelianism’ than to any other philosopher or philosophical movement. Only Plato comes close.
+Today, philosophers of various stripes continue to look to Aristotle for guidance and inspiration in many different areas, ranging from the philosophy of mind to theories of the infinite, though perhaps Aristotle’s influence is seen most overtly and avowedly in the resurgence of [virtue ethics](../e/ethics-virtue.md) which began in the last half of the twentieth century. It seems safe at this stage to predict that Aristotle’s stature is unlikely to diminish anytime in the foreseeable future. If it is any indication of the direction of things to come, a quick search of the present Encyclopedia turns up more citations to ‘Aristotle’ and ‘Aristotelianism’ than to any other philosopher or philosophical movement. Only Plato comes close.
 
 ## References（引用注释）
 
@@ -540,20 +537,16 @@ The best set of English translations with commentaries is the Clarendon Aristotl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Aristotle](http://faculty.washington.edu/smcohen/433/433bibl.htm), maintained by Marc Cohen (Philosophy/University of Washington).
-- [Aristotle](http://www.historyofphilosophy.net/aristotle), a podcast in the [History of Philosophy without Gaps](http://www.historyofphilosophy.net) project, overseen by Peter Adamson.
+* [Aristotle](http://faculty.washington.edu/smcohen/433/433bibl.htm), maintained by Marc Cohen (Philosophy/University of Washington).
+* [Aristotle](http://www.historyofphilosophy.net/aristotle), a podcast in the [History of Philosophy without Gaps](http://www.historyofphilosophy.net) project, overseen by Peter Adamson.
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotle, commentators on | Aristotle, General Topics: aesthetics | Aristotle, General Topics: biology | Aristotle, General Topics: categories | Aristotle, General Topics: ethics | Aristotle, General Topics: logic | Aristotle, General Topics: metaphysics | Aristotle, General Topics: political theory | Aristotle, General Topics: psychology | Aristotle, General Topics: rhetoric | Aristotle, Special Topics: causality | Aristotle, Special Topics: mathematics | Aristotle, Special Topics: natural philosophy | Aristotle, Special Topics: on non-contradiction | Aristotle, Special Topics: textual transmission of Aristotelian corpus | essential vs. accidental properties | form vs. matter | happiness | Hegel, Georg Wilhelm Friedrich: dialectics | human nature | substance
+[Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [Aristotle, General Topics: biology](../a/aristotle-biology.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, General Topics: political theory](../a/aristotle-politics.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [Aristotle, Special Topics: causality](../a/aristotle-causality.md) | [Aristotle, Special Topics: mathematics](../a/aristotle-mathematics.md) | [Aristotle, Special Topics: natural philosophy](../a/aristotle-natphil.md) | [Aristotle, Special Topics: on non-contradiction](../a/aristotle-noncontradiction.md) | [Aristotle, Special Topics: textual transmission of Aristotelian corpus](../a/aristotle-text.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [form vs. matter](../f/form-matter.md) | [happiness](../h/happiness.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [human nature](../h/human-nature.md) | [substance](../s/substance.md)
 
 ### Acknowledgments
 
@@ -567,7 +560,7 @@ I thank Thomas Ainsworth, John Cooper, Fred Miller, Nathanael Stein, Edward Zalt
 
 [^note-3]: The best general account of Aristotle’s life is Natali (2013)[^natali-2013]. Any biography must come to terms with the fact that reports of many of the details of Aristotle’s life are speculative. Unfortunately, biographers need to rely on insecure, mainly late sources, with the result that sometimes thinly attested conclusions gain credence only by dint of repetition. For a brief overview of the historiography of Aristotle, see Grote (1880)[^grote-1880], who also provides an interesting glimpse into Aristotle’s life as viewed from the vantage point of the late nineteenth century. For a brief and judicious late twentieth century perspective, see Pellegrin (1996)[^pellegrin-1996]. As regards Aristotle’s character, two radically opposing traditions extend all the way back to antiquity. The first paints him as snide and arrogant, an ingrate who never appreciated the education gifted him by Plato; the second portrays him as an exuberant researcher, passionately devoted to his friends and fellow seekers, tirelessly interested in expanding the frontiers of human knowledge. Neither portrait is likely to be wholly correct, and in fact we have little basis for adjudicating between them. It is, however, noteworthy that these traditions intersect at one point: each in its own way regards Aristotle as formidable. For a brief recapitulation and assessment of this situation, see Shields (2014, 15‐17).
 
-[^note-4]: To cite just four examples, which might easily be multiplied: (i) The *Categories*, as it is called now, but was not so-called in antiquity, contains three distinct components, not at all continuous and only dubiously connected with one another (for more detail, see the entry on Aristotle’s Categories); (ii) the *Metaphysics*—again, not Aristotle’s own title—comprises fourteen books, the last three of which many scholars believe to have been written at a stage earlier in Aristotle’s development than those which precede them in our modern editions (for a succinct review of this issue, see Ross (1924, vol. i, xiii–xxxii); (iii) the *Politics* presents problems of internal continuity and consistency, as well as questions concerning the relative composition dates of its books (succinctly recounted in this Supplement to the entry on Aristotle’s Political Theory); and (iv) the *Nicomachean Ethics* appears to many—though the matter is disputed—internally inconsistent on doctrinal grounds. This circumstance has induced Barnes (1997, 58–59), for instance, to conclude that the *Nicomachean Ethics* (*EN*) definitely is not a unified treatise: ‘*EN* is an absurdity, surely put together by a desperate scribe or an unscrupulous bookseller and not united by an author or an editor.’ He further contends that ‘our *EN* is not a unity is beyond controversy–the existence of two treatments of pleasure is enough to prove the fact. The only questions concern who invented our text, and when, and from what materials, and for what motives.’ For a brief overview of the status of Aristotle’s ethical writings, see the entry on Aristotle’s Ethics. In general, however, these scholarly controversies do not impair our ability to engage the lively philosophy in Aristotle’s works; moreover, many of them are overblown.
+[^note-4]: To cite just four examples, which might easily be multiplied: (i) The *Categories*, as it is called now, but was not so-called in antiquity, contains three distinct components, not at all continuous and only dubiously connected with one another (for more detail, see the entry on [Aristotle’s Categories](../a/aristotle-categories.md)); (ii) the *Metaphysics*—again, not Aristotle’s own title—comprises fourteen books, the last three of which many scholars believe to have been written at a stage earlier in Aristotle’s development than those which precede them in our modern editions (for a succinct review of this issue, see Ross (1924, vol. i, xiii–xxxii); (iii) the *Politics* presents problems of internal continuity and consistency, as well as questions concerning the relative composition dates of its books (succinctly recounted in this Supplement to the entry on [Aristotle’s Political Theory](../a/aristotle-politics.md)); and (iv) the *Nicomachean Ethics* appears to many—though the matter is disputed—internally inconsistent on doctrinal grounds. This circumstance has induced Barnes (1997, 58–59), for instance, to conclude that the *Nicomachean Ethics* (*EN*) definitely is not a unified treatise: ‘*EN* is an absurdity, surely put together by a desperate scribe or an unscrupulous bookseller and not united by an author or an editor.’ He further contends that ‘our *EN* is not a unity is beyond controversy–the existence of two treatments of pleasure is enough to prove the fact. The only questions concern who invented our text, and when, and from what materials, and for what motives.’ For a brief overview of the status of Aristotle’s ethical writings, see the entry on [Aristotle’s Ethics](../a/aristotle-ethics.md). In general, however, these scholarly controversies do not impair our ability to engage the lively philosophy in Aristotle’s works; moreover, many of them are overblown.
 
 [^note-5]: Bakker (2007)[^bakker-2007] provides a lively recapitulation of this controversy.
 
@@ -575,25 +568,25 @@ I thank Thomas Ainsworth, John Cooper, Fred Miller, Nathanael Stein, Edward Zalt
 
 [^note-7]: A lively introduction to the controversies surrounding the doctrine of *nous* in *APo.* ii 19 can be found in Barnes (1994*) ad loc*. For a more in-depth discussion, favouring a traditional interpretation given in terms of intellectual intuition, see Biondi (2004)[^biondi-2004].
 
-[^note-8]: On the dominant modal approach to essentialism see the first section of the entry on essential vs. accidental properties.
+[^note-8]: On the dominant modal approach to essentialism see the first section of the entry on [essential vs. accidental properties](../e/essential-accidental.md).
 
-[^note-9]: Recent decades have seen renewed study of Aristotle’s biology, in both its more empirical and more philosophical dimensions. For a comprehensive introduction to the results and controversies of this study, see the entry on Aristotle’s Biology.
+[^note-9]: Recent decades have seen renewed study of Aristotle’s biology, in both its more empirical and more philosophical dimensions. For a comprehensive introduction to the results and controversies of this study, see the entry on [Aristotle’s Biology](../a/aristotle-biology.md).
 
 [^note-10]: The term ‘focal meaning’ owes to Owen (1960)[^owen-1960], who was criticized by Irwin (1981)[^irwin-1981], on the on the grounds that Aristotle’s theory is not, or is not primarily, concerned with meanings. Irwin regarded ‘focal connexion’ as a more neutral term. Shields (1999)[^shields-1999] prefers ‘core-dependent homonymy’ in part because it reflects the asymmetry crucial to Aristotle’s most striking uses of homonymy. See also Ward (2008)[^ward-2008].
 
-[^note-11]: For a brief introduction to the core-dependent homonymy of being, see the entry on Aristotle’s Metaphysics. Shields (1999)[^shields-1999] surveys the scholarship on this topic in greater depth. For a critical alternative, see Lewis (2004)[^lewis-2004]; and for further developments, see Ward (2008)[^ward-2008], who rightly places a special emphasis on the relation between the core-dependent homonymy of being and Aristotle’s conception of *epistêmê*.
+[^note-11]: For a brief introduction to the core-dependent homonymy of being, see the entry on [Aristotle’s Metaphysics](../a/aristotle-metaphysics.md). Shields (1999)[^shields-1999] surveys the scholarship on this topic in greater depth. For a critical alternative, see Lewis (2004)[^lewis-2004]; and for further developments, see Ward (2008)[^ward-2008], who rightly places a special emphasis on the relation between the core-dependent homonymy of being and Aristotle’s conception of *epistêmê*.
 
 [^note-12]: For a philosophically rich exploration of this possibility, see Loux (1973)[^loux-1973].
 
-[^note-13]: For a brief introduction to this topic, see Aristotle: Metaphysics. For a review of the literature pertaining to the role of substance in the science of being *qua* being, see Shields (1999, 225–229)[^shields-1999] and Ward (2008)[^ward-2008]. For a sustained defense of one kind of traditional interpretation, see Duarte (2007) and Shields (2102). Two seminal treatments include Patzig (1979)[^patzig-1979] and Owens (1978)[^owens-1978], both reviewed in Shields (2012)[^shields-2012].
+[^note-13]: For a brief introduction to this topic, see [Aristotle: Metaphysics](../a/aristotle-metaphysics.md). For a review of the literature pertaining to the role of substance in the science of being *qua* being, see Shields (1999, 225–229)[^shields-1999] and Ward (2008)[^ward-2008]. For a sustained defense of one kind of traditional interpretation, see Duarte (2007) and Shields (2102). Two seminal treatments include Patzig (1979)[^patzig-1979] and Owens (1978)[^owens-1978], both reviewed in Shields (2012)[^shields-2012].
 
 [^note-14]: Owens (1978, 137–154)[^owens-1978] devotes almost an entire chapter to the question of the correct rendering of *ousia* into English, concluding that ‘entity’ is to be preferred to ‘substance’. Although he adduces perfectly good and learned reasons for this conclusion, his recommendation has not gained traction in the scholarly community, which continues to prefer ‘substance’. There is no harm in this, provided that we bear in mind that ‘substance’ is a technical term for Aristotle, the meaning of which must be gleaned from its theoretical characterizations.
 
-[^note-15]: For a clear overview of the basic kinds of criticisms to which Aristotle’s tenfold division of being has been subjected, see Section 2 of the entry on Aristotle’s Categories.
+[^note-15]: For a clear overview of the basic kinds of criticisms to which Aristotle’s tenfold division of being has been subjected, see Section 2 of the entry on [Aristotle’s Categories](../a/aristotle-categories.md).
 
 [^note-16]: For issues pertaining to Aristotle’s treatment of time, see Bostock (2006) and Coope (2005)[^coope-2005].
 
-[^note-17]: The ontological status of mathematical objects in Aristotle introduces complexities now being ignored. For an introduction to some of these complexities, see Section 6 of the entry on Aristotle’s Mathematics.
+[^note-17]: The ontological status of mathematical objects in Aristotle introduces complexities now being ignored. For an introduction to some of these complexities, see Section 6 of the entry on [Aristotle’s Mathematics](../a/aristotle-mathematics.md).
 
 [^note-18]: See, e.g., Hocutt (1975) and especially Annas (1982)[^annas-1982]. Moravcsik (1974) prefers the more neutral term ‘generative factor’.
 
@@ -603,11 +596,11 @@ I thank Thomas Ainsworth, John Cooper, Fred Miller, Nathanael Stein, Edward Zalt
 
 [^note-21]: Irwin (1988, 522 n. 18) crisply summarizes some of the main interpretations of Aristotle’s argument for teleology in *Phys*. ii 8 198b36–199a5.
 
-[^note-22]: There has been a lively discussion of Aristotelian teleology in recent decades. For a first entrance into the relevant issues, see Section 4 of the entry on Aristotle on Causality. For more advanced study, see Sauvé Meyer (1992)[^sauvé-1992], Gotthelf (1997), Furley (1999)[^furley-1999], Charles (2001)[^charles-2001] and (2012), and Johnson (2005)[^johnson-2005].
+[^note-22]: There has been a lively discussion of Aristotelian teleology in recent decades. For a first entrance into the relevant issues, see Section 4 of the entry on [Aristotle on Causality](../a/aristotle-causality.md). For more advanced study, see Sauvé Meyer (1992)[^sauvé-1992], Gotthelf (1997), Furley (1999)[^furley-1999], Charles (2001)[^charles-2001] and (2012), and Johnson (2005)[^johnson-2005].
 
-[^note-23]: For a brief introduction to some of the relevant issues, together with a bibliography for further reading, see Section 10 of the entry on Aristotle’ Metaphysics. For an opposing view, see the following Supplement (“A Question about the Metaphysics of Soul”) to the entry on Aristotle’s Psychology. For more detailed discussion, Gill (2005)[^gill-2005] provides an excellent overview of recent developments in Aristotle’s metaphysics generally, with a special emphasis on questions pertaining to substance.
+[^note-23]: For a brief introduction to some of the relevant issues, together with a bibliography for further reading, see Section 10 of the entry on [Aristotle’ Metaphysics](../a/aristotle-metaphysics.md). For an opposing view, see the following Supplement (“A Question about the Metaphysics of Soul”) to the entry on [Aristotle’s Psychology](../a/aristotle-psychology.md). For more detailed discussion, Gill (2005)[^gill-2005] provides an excellent overview of recent developments in Aristotle’s metaphysics generally, with a special emphasis on questions pertaining to substance.
 
-[^note-24]: For the meaning of Aristotle’s term *eudaimonia*, see Section 2 of the entry on Aristotle’s Ethics. Kraut (1979)[^kraut-1979] offers an illuminating discussion of subjective and objective approaches to happiness.
+[^note-24]: For the meaning of Aristotle’s term *eudaimonia*, see Section 2 of the entry on [Aristotle’s Ethics](../a/aristotle-ethics.md). Kraut (1979)[^kraut-1979] offers an illuminating discussion of subjective and objective approaches to happiness.
 
 [^note-25]: For a judicious overview of this question, see Halliwell (1986)[^halliwell-1986].
 

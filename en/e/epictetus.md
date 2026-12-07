@@ -1,4 +1,5 @@
 # Epictetus
+
 **First published Tue Dec 23, 2008; substantive revision Wed Jul 16, 2025**
 
 *Graver, Margaret*
@@ -139,20 +140,16 @@ The *Encheiridion* was translated into Latin by Poliziano in 1497 and during the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epictetus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epictetus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epictetus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epictetus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epictetus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epictetus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epictetus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epictetus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Epictetus](http://www.iep.utm.edu/e/epictetu.htm), entry at the Internet Encyclopedia of Philosophy
-- [Epictetus’s works in translation](http://classics.mit.edu/Browse/browse-Epictetus.html) at the Internet Classics Archive
+* [Epictetus](http://www.iep.utm.edu/e/epictetu.htm), entry at the Internet Encyclopedia of Philosophy
+* [Epictetus’s works in translation](http://classics.mit.edu/Browse/browse-Epictetus.html) at the Internet Classics Archive
 
 ## Related Entries
 
-character, moral | ethics: ancient | ethics: natural law tradition | freedom: ancient theories of | logic: ancient | Marcus Aurelius | modesty and humility | Stoicism
+[character, moral](../m/moral-character.md) | [ethics: ancient](../e/ethics-ancient.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [freedom: ancient theories of](../f/freedom-ancient.md) | [logic: ancient](../l/logic-ancient.md) | [Marcus Aurelius](../m/marcus-aurelius.md) | [modesty and humility](../m/modesty-humility.md) | [Stoicism](../s/stoicism.md)
 
 [^epicteti-1916]: *Epicteti Dissertationes ab Arriano Digestae* (Greek text), H. Schenkl (ed.), Leipzig: Teubner, 2ⁿᵈ ed., 1916.
 

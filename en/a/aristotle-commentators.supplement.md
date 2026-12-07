@@ -2,7 +2,7 @@
 
 > （《aristotle-commentators》词条补充材料，源：plato.stanford.edu/entries/aristotle-commentators/supplement.html）
 
-#### Supplement to Commentators on Aristotle
+## Supplement to Commentators on Aristotle
 
 ## Andronicus of Rhodes
 

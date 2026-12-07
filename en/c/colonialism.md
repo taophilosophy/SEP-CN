@@ -1,4 +1,5 @@
 # Colonialism
+
 **First published Tue May 9, 2006; substantive revision Tue Jan 17, 2023**
 
 *Kohn, Margaret, Reddy, Kavita*
@@ -107,19 +108,15 @@ Indigenous political theory has developed into a robust scholarship that calls f
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=colonialism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/colonialism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=colonialism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/colonialism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=colonialism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/colonialism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=colonialism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/colonialism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Lenin. V.I. 1999 [1917]. [Imperialism: The Highest Stage of Capitalism.](http://www.marxists.org/archive/lenin/works/1916/imp-hsc/), Marxist Internet Archive.
+* Lenin. V.I. 1999 [1917]. [Imperialism: The Highest Stage of Capitalism.](http://www.marxists.org/archive/lenin/works/1916/imp-hsc/), Marxist Internet Archive.
 
 ## Related Entries
 
-authority | coercion | domination | exploitation | legitimacy, political | liberalism | Marxism, analytical | representation, political | secession | sovereignty
+[authority](../a/authority.md) | [coercion](../c/coercion.md) | [domination](../d/domination.md) | [exploitation](../e/exploitation.md) | [legitimacy, political](../l/legitimacy.md) | [liberalism](../l/liberalism.md) | [Marxism, analytical](../m/marxism-analytical.md) | [representation, political](../p/political-representation.md) | [secession](../s/secession.md) | [sovereignty](../s/sovereignty.md)
 
 ### Acknowledgments
 

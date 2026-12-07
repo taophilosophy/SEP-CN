@@ -1,4 +1,5 @@
 # Philosophy for Children
+
 **First published Thu May 2, 2002; substantive revision Fri May 27, 2022**
 
 *Pritchard, Michael*
@@ -11,9 +12,9 @@ Jean Piaget’s (1933)[^piaget-1933] well-known theory of cognitive development 
 
 Philosopher Gareth Matthews went further and argued at length that Piaget failed to see the philosophical thinking manifest in the very children he studied. In *Philosophy and the Young Child*, Matthews (1980)[^matthews-1980] provides a number of delightful illustrations of very young children’s philosophical puzzlement. For example:
 
-- TIM (about six years), while busily engaged in licking a pot, asked, “Papa, how can we be sure that everything is not a dream?” (p. 1)
-- JORDAN (five years), going to bed at eight one evening, asked, “If I go to bed at eight and get up at seven in the morning, how do I really know that the little hand of the clock has gone around only once? Do I have to stay up all night to watch it? If I look away even for a short time, maybe the small hand will go around twice.” (p. 3)
-- One day JOHN EDGAR (four years), who had seen airplanes take off, rise, and gradually disappear into the distance, took his first plane ride. When the plane stopped ascending and the seat-belt sign went out, John Edgar turned to his father and said in a rather relieved, but still puzzled, tone of voice, “Things don’t really get smaller up here.” (p. 4)
+* TIM (about six years), while busily engaged in licking a pot, asked, “Papa, how can we be sure that everything is not a dream?” (p. 1)
+* JORDAN (five years), going to bed at eight one evening, asked, “If I go to bed at eight and get up at seven in the morning, how do I really know that the little hand of the clock has gone around only once? Do I have to stay up all night to watch it? If I look away even for a short time, maybe the small hand will go around twice.” (p. 3)
+* One day JOHN EDGAR (four years), who had seen airplanes take off, rise, and gradually disappear into the distance, took his first plane ride. When the plane stopped ascending and the seat-belt sign went out, John Edgar turned to his father and said in a rather relieved, but still puzzled, tone of voice, “Things don’t really get smaller up here.” (p. 4)
 
 However, it might be objected, commonly observable as they might be, more than such anecdotes are needed to show that children are capable of serious philosophical thinking. What is needed is evidence that children are capable of *sustained* philosophical discussion. Matthews (1984)[^matthews-1984] provides illustrations of this, too. For example, meeting with a group of 8–11 year olds, he used the following example to develop a story for discussion:
 
@@ -37,13 +38,13 @@ Stories about children roughly one’s own age can provide opportunities to disc
 
 This passage is an invitation to explore the moral nuances of reciprocity, or “returning in kind.” What might a group of 10–11 year-olds have to say about this? Here is a sampling from a lengthy discussion of the *Lisa* passage by a group of fifth graders (Pritchard 1996)[^pritchard-1996]. With very little prompting from the teacher, the students raised and vigorously pursued questions such as the following:
 
-- What is likely to happen when we retaliate? Will this simply start a long chain of trying to “get things even” that no one (other than perhaps the initiator) wants?
-- Can retaliating really “get things even”? Can we even make sense of “getting things even”?
-- Is it really right to respond to a wrong by returning in kind? Is this trying to make a right out of two wrongs?
-- What alternatives to trying to “get things even” might there be? What would happen if you just ignore someone who is trying to get a rise out of you?
-- When is self-defense the best strategy?
-- Is there a difference between trying to “get things even” and trying to “teach someone a lesson”?
-- Can something like the Golden Rule help us here? What does the Golden Rule *mean*? Is it a *good* rule?
+* What is likely to happen when we retaliate? Will this simply start a long chain of trying to “get things even” that no one (other than perhaps the initiator) wants?
+* Can retaliating really “get things even”? Can we even make sense of “getting things even”?
+* Is it really right to respond to a wrong by returning in kind? Is this trying to make a right out of two wrongs?
+* What alternatives to trying to “get things even” might there be? What would happen if you just ignore someone who is trying to get a rise out of you?
+* When is self-defense the best strategy?
+* Is there a difference between trying to “get things even” and trying to “teach someone a lesson”?
+* Can something like the Golden Rule help us here? What does the Golden Rule *mean*? Is it a *good* rule?
 
 Thoughtful and insightful questions like this are not unusual for children when they are given the opportunity to express them. This discussion was prompted by a children’s novel. However, students’ regular classroom materials, works of art, thought experiments, the daily news, or their own experiences can trigger philosophical discussions of moral concepts and concerns.
 
@@ -55,21 +56,21 @@ Although the study of logic is traditionally regarded as a part of philosophy, c
 
 The teacher continued, “How about the other sentence? Do you think that all questions have answers?” What followed was a flood of responses:
 
-- Student #1: “Is there life in the center of the sun?”
-- Student #2: “Even though we can’t go there to find out, the question still has an answer.”
-- Student #3: “How many grains of sand are there on earth?”
-- Student #4: “There’s a definite number even though we don’t know what it is.”
-- Student #3: “The wind will blow them all around, and we’ll count some more than once.”
-- Student #5: “There are too many to count.”
-- Student #6: “How many grains of sand are there on all the planets?”
-- Student #7: “How many trees are there on earth?”
-- Student #4: “That’s easier than grains of sand. We could count the trees.”
-- Student #7: “By the time you finish counting them, some would have fallen down and others would have started to grow.”
-- Student #8: “Did God make time begin?”
-- Student #9: “You mean, *if* there is a God, did he make time begin?”
-- Student #7: “Does space have limits?”
-- Student #5: “Yeah, what would happen if you got to the end of space and tried to put your hand out? If you couldn’t, what would be holding it back on the outside?”
-- Student #6: “Maybe what would hold your hand back is on the inside. There wouldn’t be any outside.”
+* Student #1: “Is there life in the center of the sun?”
+* Student #2: “Even though we can’t go there to find out, the question still has an answer.”
+* Student #3: “How many grains of sand are there on earth?”
+* Student #4: “There’s a definite number even though we don’t know what it is.”
+* Student #3: “The wind will blow them all around, and we’ll count some more than once.”
+* Student #5: “There are too many to count.”
+* Student #6: “How many grains of sand are there on all the planets?”
+* Student #7: “How many trees are there on earth?”
+* Student #4: “That’s easier than grains of sand. We could count the trees.”
+* Student #7: “By the time you finish counting them, some would have fallen down and others would have started to grow.”
+* Student #8: “Did God make time begin?”
+* Student #9: “You mean, *if* there is a God, did he make time begin?”
+* Student #7: “Does space have limits?”
+* Student #5: “Yeah, what would happen if you got to the end of space and tried to put your hand out? If you couldn’t, what would be holding it back on the outside?”
+* Student #6: “Maybe what would hold your hand back is on the inside. There wouldn’t be any outside.”
 
 Many of the students seemed to be struggling to move from questions that are difficult, if not impossible, to answer because of our *practical* limitations (e.g., not being certain that a particular grain of sand has not already been counted) to questions that *in principle* are unanswerable. Finally, with a mischievous grin on his face, one of the students asked, “Will time end?” The problem, he explained, is that if time did end, no one would be able later to confirm that this was so.
 
@@ -201,27 +202,23 @@ Fortunately, the internet makes it possible to keep up reasonably well with the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=children). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/children/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=children&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/children/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=children" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/children/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=children&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/children/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Sutcliffe, Roger, 2019, “[No Philosophy–No Humanity](https://www.youtube.com/watch?v=I6_Nqf8eo-Q),” TEDx Warwick, March 2019, video available at youtube.com.
-- [ICPIC: International Council for Philosophical Inquiry with Children](http://www.icpic.org/).
-- [IAPC: Institute for the Advancement of Philosophy for Children](https://www.montclair.edu/cehs/academics/centers-and-institutes/iapc/).
-- [SAPERE: Society for the Advancement of Philosophical Enquiry and Reflection in Education](http://www.sapere.org.uk/).
-- [Uehiro Academy for Philosophy and Ethics in Education](http://www.p4chawaii.org/), University of Hawai‘i.
-- [PLATO: Philosophy, Learning and Teaching Organization](http://plato-philosophy.org/).
-- [The P4C Cooperative](http://p4c.com/).
-- [The Philosophy Foundation](https://www.philosophy-foundation.org)
-- [University of Washington Center for Philosophy for Children](https://depts.washington.edu/nwcenter/)
+* Sutcliffe, Roger, 2019, “[No Philosophy–No Humanity](https://www.youtube.com/watch?v=I6_Nqf8eo-Q),” TEDx Warwick, March 2019, video available at youtube.com.
+* [ICPIC: International Council for Philosophical Inquiry with Children](http://www.icpic.org/).
+* [IAPC: Institute for the Advancement of Philosophy for Children](https://www.montclair.edu/cehs/academics/centers-and-institutes/iapc/).
+* [SAPERE: Society for the Advancement of Philosophical Enquiry and Reflection in Education](http://www.sapere.org.uk/).
+* [Uehiro Academy for Philosophy and Ethics in Education](http://www.p4chawaii.org/), University of Hawai‘i.
+* [PLATO: Philosophy, Learning and Teaching Organization](http://plato-philosophy.org/).
+* [The P4C Cooperative](http://p4c.com/).
+* [The Philosophy Foundation](https://www.philosophy-foundation.org)
+* [University of Washington Center for Philosophy for Children](https://depts.washington.edu/nwcenter/)
 
 ## Related Entries
 
-childhood, the philosophy of | critical thinking | rights: of children
+[childhood, the philosophy of](../c/childhood.md) | [critical thinking](../c/critical-thinking.md) | [rights: of children](../r/rights-children.md)
 
 [^astington-1993]: Astington, Janet Wilde, 1993, *The Child’s Discovery of the Mind* Cambridge, MA: Harvard University Press.
 

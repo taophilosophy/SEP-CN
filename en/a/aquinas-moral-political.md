@@ -1,4 +1,5 @@
 # Aquinas’ Moral, Political, and Legal Philosophy
+
 **First published Fri Dec 2, 2005; substantive revision Tue Mar 16, 2021**
 
 *Finnis, John*
@@ -343,20 +344,16 @@ All who govern in the interests of themselves rather than of the common good are
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aquinas-moral-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aquinas-moral-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aquinas-moral-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aquinas-moral-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aquinas-moral-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aquinas-moral-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aquinas-moral-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aquinas-moral-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Corpus Thomisticum](http://www.corpusthomisticum.org/iopera.html), provides a sound working Latin text of the works of Thomas Aquinas (without annotations or other apparatus, but fully searchable). It is based, so far as they have been completed, on the critically edited *Omnia Opera* begun by the Leonine Commission in 1879/1882; 13 of the projected 50 volumes remain to be published, and the works thus not yet critically edited are given online in what are thought to be the best existing editions.
-- [Thomas Aquinas in English: A Bibliography](https://aquinas-in-english.neocities.org/), maintained by Thérèse Bonin, Duquense
+* [Corpus Thomisticum](http://www.corpusthomisticum.org/iopera.html), provides a sound working Latin text of the works of Thomas Aquinas (without annotations or other apparatus, but fully searchable). It is based, so far as they have been completed, on the critically edited *Omnia Opera* begun by the Leonine Commission in 1879/1882; 13 of the projected 50 volumes remain to be published, and the works thus not yet critically edited are given online in what are thought to be the best existing editions.
+* [Thomas Aquinas in English: A Bibliography](https://aquinas-in-english.neocities.org/), maintained by Thérèse Bonin, Duquense
 
 ## Related Entries
 
-Aquinas, Thomas | ethics: natural law tradition | practical reason: medieval theories of
+[Aquinas, Thomas](../a/aquinas.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [practical reason: medieval theories of](../p/practical-reason-med.md)
 
 [^sententia-nd]: [Eth] *Sententia Libri Ethicorum* (*Commentary on Aristotle’s Nicomachean Ethics*) [1271–2].
 
@@ -380,7 +377,7 @@ Aquinas, Thomas | ethics: natural law tradition | practical reason: medieval the
 
 [^bradley-1997]: Bradley, Denis, 1997, *Aquinas on the Twofold Human Good: Reason and Human Happiness in Aquinas’s Moral Science*, Washington DC: Catholic University of America Press.
 
-[^celano-2003]: Celano, Anthony, 2003, “Medieval Theories of Practical Reason”, *Stanford Encyclopedia of Philosophy (Winter 2003 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2003/entries/practical-reason-med/](https://plato.stanford.edu/archives/win2003/entries/practical-reason-med/)>.
+[^celano-2003]: Celano, Anthony, 2003, “Medieval Theories of Practical Reason”, *Stanford Encyclopedia of Philosophy (Winter 2003 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2003/entries/practical-reason-med/](../p/practical-reason-med.md)>.
 
 [^dyson-2003]: Dyson, R. W., 2003, *Normative Theories of Society in Five Medieval Thinkers*, Lewiston, NY: Edwin Mellen Press, 187–225
 
@@ -420,7 +417,7 @@ Aquinas, Thomas | ethics: natural law tradition | practical reason: medieval the
 
 [^mcinerny-1997]: –––, 1997, *Ethica Thomistica: The Moral Philosophy of Thomas Aquinas*, Washington, DC: Catholic University of America Press, 1997.
 
-[^mcinerny-2005]: McInerny, Ralph, and O’Callaghan, John, 2005, “Saint Thomas Aquinas”, *Stanford Encyclopedia of Philosophy (Spring 2005 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2005/entries/aquinas/](https://plato.stanford.edu/archives/spr2005/entries/aquinas/)>.
+[^mcinerny-2005]: McInerny, Ralph, and O’Callaghan, John, 2005, “Saint Thomas Aquinas”, *Stanford Encyclopedia of Philosophy (Spring 2005 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2005/entries/aquinas/](../a/aquinas.md)>.
 
 [^macintyre-1990]: Macintyre, Alasdair, 1990, *First Principles, Final Ends, and Contemporary Philosophical Issues*, Milwaukee: Marquette University Press.
 

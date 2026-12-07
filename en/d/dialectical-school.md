@@ -1,4 +1,5 @@
 # Dialectical School
+
 **First published Fri Aug 27, 2004; substantive revision Wed Aug 9, 2023**
 
 *Bobzien, Susanne, Duncombe, Matthew*
@@ -26,7 +27,7 @@ Those later reports give Clinomachus of Thurii, a pupil of Eubulides of Miletus,
 
 The most important philosopher of the sect is Dionysius’ contemporary, Diodorus Cronus, who taught in Athens and Alexandria around 315–284 BC. He left no writings but is the most influential member of the Dialectical School. Diodorus’ most famous pupil is Zeno of Citium, founder Stoicism. The dialectician Aristides belongs to the same generation as Diodorus Cronus. Alexinus (c. 339–265) may have belonged to the sect. The second important philosopher of the Dialectical School is the logician Philo (sometimes referred to as Philo of Megara, although we do not know his city of origin); he studied with Diodorus. He wrote a dialogue *Menexenos* and possibly a work *On Signs* and a work *On Schemata*. All of these are lost. Diodorus Cronus’ five daughters Menexene, Argeia, Theognis, Artemisia and Pantacleia are all said to have been logicians, and thus may have belonged to the school. Finally, the dialectician Panthoides flourished c.280–275 BC, and the dialecticians Aristoteles and Artemidorus can be dated around 250 BC.
 
-Original philosophical contributions are testified only for Diodorus Cronus and Philo, in the areas of logic, language and theory of motion (for more on Diodorus’ contributions see entries Ancient Atomism and Diodorus Cronus); their views on logic were influential on Stoic logic, which in turn anticipated many of the developments in 20th century logic. Philosophers of the Dialectic sect had an impact also on Epicurean, Peripatetic, and Sceptic philosophy, and seem to have interacted in discussion with members of most Hellenistic philosophical schools. Diodorus Cronus’ modal theory and his Master Argument served as a major philosophical inspiration for Arthur Prior.
+Original philosophical contributions are testified only for Diodorus Cronus and Philo, in the areas of logic, language and theory of motion (for more on Diodorus’ contributions see entries [Ancient Atomism](../a/atomism-ancient.md) and [Diodorus Cronus](../d/diodorus-cronus.md)); their views on logic were influential on Stoic logic, which in turn anticipated many of the developments in 20th century logic. Philosophers of the Dialectic sect had an impact also on Epicurean, Peripatetic, and Sceptic philosophy, and seem to have interacted in discussion with members of most Hellenistic philosophical schools. Diodorus Cronus’ modal theory and his Master Argument served as a major philosophical inspiration for [Arthur Prior](../p/prior.md).
 
 ## 2. The beginnings of propositional logic
 
@@ -252,19 +253,15 @@ The Reaper Argument certainly originated from within the Dialectical School and 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dialectical-school). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dialectical-school/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dialectical-school&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dialectical-school/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dialectical-school" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dialectical-school/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dialectical-school&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dialectical-school/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Uckelman, Sara L., 2023, [*What Is Logic?*](https://sluckelman.webspace.durham.ac.uk/wp-content/uploads/sites/218/2025/05/logicbook20250519.pdf), unpublished manuscript, draft of May 5, 2023.
+* Uckelman, Sara L., 2023, [*What Is Logic?*](https://sluckelman.webspace.durham.ac.uk/wp-content/uploads/sites/218/2025/05/logicbook20250519.pdf), unpublished manuscript, draft of May 5, 2023.
 
 ## Related Entries
 
-conditionals | Diodorus Cronus | doxography of ancient philosophy | fatalism | future contingents | logic: ancient | logic: modal | logic: temporal | Megaric School | Prior, Arthur | Stoicism
+[conditionals](../c/conditionals.md) | [Diodorus Cronus](../d/diodorus-cronus.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [fatalism](../f/fatalism.md) | [future contingents](../f/future-contingents.md) | [logic: ancient](../l/logic-ancient.md) | [logic: modal](../l/logic-modal.md) | [logic: temporal](../l/logic-temporal.md) | Megaric School | [Prior, Arthur](../p/prior.md) | [Stoicism](../s/stoicism.md)
 
 ## Notes（原文脚注）
 

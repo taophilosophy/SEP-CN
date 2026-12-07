@@ -2,7 +2,7 @@
 
 > （《dynamic-epistemic》词条补充材料，源：plato.stanford.edu/entries/dynamic-epistemic/appendix-H-recursion.html）
 
-#### Supplement to Dynamic Epistemic Logic
+## Supplement to Dynamic Epistemic Logic
 
 ## Appendix H: Recursive definition of languages with action models
 
@@ -45,7 +45,7 @@ The ordering lemmas make precise the idea that the right side of a given reducti
 
 Finally, we note that showing the correctness of our definition of the binary satisfaction relation $\models$ between the class $\sC_*$ of pointed Kripke models and the set of (EAL)-formulas can be done by way of an induction as well. In particular, we may use the ordering lemmas or the value *n* for the languages $(\text{EAL}^n)$—the latter is probably most natural—to provide an inductive construction of a binary satisfaction relation ${\models}\;\subseteq\; \sC_*\times\text{(EAL)}$ between pointed Kripke models and (EAL)-formulas that minimally extends the binary satisfaction relation ${\models}\;\subseteq\;\sC_*\times\text{(ML)}$ for the basic modal language (see [Appendix A](dynamic-epistemic.appendix-A-kripke.md)) such that for each $[A,e]G\in\text{(EAL)}$, we have the following:
 
-- $M,w\models[A,e]G$ holds if and only if $M,w\not\models\pre^A(e)$ or $M[A],(w,e)\models G$, where the Kripke model $M[A]$ is defined via the BMS product update (Baltag, Moss, and Solecki 1998).
+* $M,w\models[A,e]G$ holds if and only if $M,w\not\models\pre^A(e)$ or $M[A],(w,e)\models G$, where the Kripke model $M[A]$ is defined via the BMS product update (Baltag, Moss, and Solecki 1998).
 
 Correctness of the definition of satisfaction relations for other action model-style languages can be shown using similar methods.
 

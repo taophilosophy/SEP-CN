@@ -1,4 +1,5 @@
 # Tiantai Buddhism
+
 **First published Wed Nov 19, 2014; substantive revision Sun Nov 13, 2022**
 
 *Ziporyn, Brook*
@@ -41,22 +42,11 @@ What is that “same” figure in the diagram below?
 
 What is it now?
 
-|   |   | M |   |   |
-| --- | --- | --- | --- | --- |
-|   |   | N |   |   |
-| −2 | −1 | Ο | 1 | 2 |
-|   |   | P |   |   |
-|   |   | Q |   |   |
+<table> <tbody> <tr> <td></td> <td></td> <td>M</td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td>N</td> <td></td> <td></td> </tr> <tr> <td>&minus;2</td> <td>&minus;1</td> <td>&Omicron;</td> <td>&nbsp;1</td> <td>&nbsp;2</td> </tr> <tr> <td></td> <td></td> <td>P</td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td>Q</td> <td></td> <td></td> </tr> </tbody> </table>
 
 How about now:
 
-|   |   |   |   | Ο |   |
-| --- | --- | --- | --- | --- | --- |
-|   |   | M |   |   |   |
-|   |   | N |   |   |   |
-| −2 | −1 | Ο | 1 | 2 | Ο |
-|   |   | P |   |   |   |
-|   |   | Q |   |   |   |
+<table> <tbody> <tr style="padding-bottom:4ex"> <td></td> <td></td> <td></td> <td></td> <td>&Omicron;</td> </tr> <tr> <td></td> <td></td> <td>M</td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td>N</td> <td></td> <td></td> </tr> <tr> <td>&minus;2</td> <td>&minus;1</td> <td>&Omicron;</td> <td>&nbsp;1</td> <td>&nbsp;2</td> <td style="padding-left:4em">&Omicron;</td> </tr> <tr> <td></td> <td></td> <td>P</td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td>Q</td> <td></td> <td></td> </tr> </tbody> </table>
 
 When we looked at that round figure in isolation, it may have presented itself immediately and unreflectively in accordance with our habits or proximate mental acts; if we had been thinking about numbers a moment ago, it might appear simply and unambiguously as “zero”, if about letters as the letter “o”, if about shapes as a “circle”. When a single explicit context was added in the second diagram, it had a clear and definite identity: it was the number zero. But when we added another context at the same time, in the third diagram, the figure became ambiguous: it could now be read as either a zero or the letter O. As we keep adding more contexts, its identity becomes more and more ambiguous; in the final diagram above, we can point to the initial circular figure and say, validly, “*This* is a triangle”—for it is the vertex of a triangle formed with the two other, non-contiguous and non-proximate, circles. Who knows what other circles there are out in the world, and what other figures *this thing right here* is actually forming? When we consider all things in the universe at the same time, the initial identities we assigned to them are supplemented by more and more ambiguity. Looking at just the single series of letters, is was a zero: this is local coherence. When we see this cup simply as a cup, we are doing the same thing: ignoring a lot of other factors, contexts, points of view, ways of viewing, and narrowing down the relevant factors to allow it to appear as a single unambiguous something: a cup. If we consider the molecules of which it is made, or the energy it expresses, or the uses to which it might be put in the context of various narratives, or its deep past and deep future, its “cupness” becomes ambiguous: it is simultaneously lots of other things, part of many different stories. It is a blip on the screen of energy transformations, or a murder weapon, or an art object, or a doorstop. The same is true of yourself, and your actions right now. They are unambiguous only to the extent that we narrow our vision around them (one way we can narrow our vision, of course, is to do philosophy; one of the narratives in which we are contextualizing our experience might be a conceptual system presupposing the sorting out of essences, attributes, accidents, substantial forms or what have you, and distinguishing appearances from reality accordingly, so that it appears to be “essentially” a cup and only “accidentally” a murder weapon and only “appearing to be” a revelation from Baal). This is the meaning of Emptiness in Tiantai: ontological ambiguity. The term “ambiguity” usually refers only to how we see things. We assume that, in themselves, everything simply is what it is; but we may have an unclear view of it; we can’t *yet* tell if it’s this or that. We assume that, at least in principle, it must be one or the other. The idea of Emptiness is the idea that this is true “ontologically”: that is, it pertains to the very being of things. To say they are empty does not mean they are a blank—for that would be a definite something, a specific exclusion of all determinate content, which is, *ipso facto*, itself a determinate content. Emptiness here means rather that they are, in themselves, *ambiguous*. Again, this is also to say that everything is *more* than it seems to be, or rather constitutively more than it *can* seem to be, no matter what angles it is seen from, no matter how thoroughly it is known, no matter how comprehensive a sum of information is gathered about it. It has the character of being a “something” (a cup, a chair, an elephant), with a number of specifiable characteristics, but every “something”, just to be there as something, has the additional characteristic of “moretoitivity”—of always overflowing whatever is determined about it, of being *more* than what can be seen from any angle.
 
@@ -252,18 +242,18 @@ Tiantai takes the non-dualistic ideas suggested by the *Lotus Sutra* in fables a
 
 The way in which each and any of these alternate methods or doctrines is recontextualized to promote the desired Tiantai implication is through the supplementation of the Three Truths view of any and every possible content. Tiantai meditation most centrally applies a method called “the contemplation of mind”, (觀心 *guanxin*) given its most famous formulation in Zhiyi’s unfolding of 一念三千 *yiniansanqian (Japanese: ichinensanzen)*, which means something like: “One Moment of Experience as Three Thousand Worlds”. The “three thousand” is of course a way of saying “everything”, but it is really something a bit more than that. For of course, as Zhiyi himself points out, any number would be an equally accurate possible way to talk about the totality of all things, from none to infinity. This number, “three thousand”, is concocted specifically with meditational practice in mind. Here’s how it’s derived:
 
-| **Ten Realms** × | **Ten Realms** × | **Ten Suchnesses** × | **Three Worlds=3000** |   |
-| --- | --- | --- | --- | --- |
-| Buddhahood | Buddhahood | Appearance | Five Aggregates |   |
-| Bodhisattva | Bodhisattva | Nature |   |   |
-| Pratyekabuddha[^note-1] | Pratyekabuddha | Components |   |   |
-| Sravaka[^note-2] | Sravaka | Capability |   |   |
-| Gods | Gods | Action | Sentient Beings |   |
-| Humans | Humans | Causes |   |   |
-| Asuras[^note-3] | Asuras | Conditions |   |   |
-| Animals | Animals | Effects |   |   |
-| Hungry Ghosts | Hungry Ghosts | Consequences | Environment |   |
-| Purgatories | Purgatories | Ultimate Equality and Equal Ultimacy |   |   |
+| **Ten Realms** × | **Ten Realms** × | **Ten Suchnesses** × | **Three Worlds=3000** | |
+| ---------------- | ---------------- | -------------------- | --------------------- | - |
+| Buddhahood | Buddhahood | Appearance | Five Aggregates | |
+| Bodhisattva | Bodhisattva | Nature | | |
+| Pratyekabuddha[^note-1] | Pratyekabuddha | Components | | |
+| Sravaka[^note-2] | Sravaka | Capability | | |
+| Gods | Gods | Action | Sentient Beings | |
+| Humans | Humans | Causes | | |
+| Asuras[^note-3] | Asuras | Conditions | | |
+| Animals | Animals | Effects | | |
+| Hungry Ghosts | Hungry Ghosts | Consequences | Environment | |
+| Purgatories | Purgatories | Ultimate Equality and Equal Ultimacy | | |
 
 Please note a few peculiarities of this way of listing “what exists”. First, special care is taken here to include both “purgatories” (i.e., the demonic thoughts, practices and consequences of extreme subjective delusion and suffering) on the one hand, and “Buddhas”, (the enlightened thoughts, practices and consequences of the greatest wisdom and liberation) on the other hand. This is important, because it cautions us against viewing these subjective states, good or evil, as mere epiphenenomena that are somehow outside the ultimate reality. They are themselves included in the ultimate reality. By including these terms, Tiantai guards against a vague notion of “everything” which might lend itself to thinking that only a pure or neutral substance—mind, matter, energy—is what is real, or that the values and perspectives, good and bad, painful and pleasant, that living beings experience are not part of the “everything”. The “everything” that is included in each moment of experience, and which is eternally ineradicable, includes all those good and bad subjective states as well.
 
@@ -311,11 +301,7 @@ When this consciousness next turns toward the external world, moving on from rec
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddhism-tiantai). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/buddhism-tiantai/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=buddhism-tiantai&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/buddhism-tiantai/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddhism-tiantai" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buddhism-tiantai/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buddhism-tiantai&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buddhism-tiantai/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -323,7 +309,7 @@ When this consciousness next turns toward the external world, moving on from rec
 
 ## Related Entries
 
-Chinese Philosophy: epistemology | Chinese Philosophy: metaphysics | Madhyamaka | two truths in India, theory of | two truths in Tibet, theory of
+[Chinese Philosophy: epistemology](../c/chinese-epistemology.md) | [Chinese Philosophy: metaphysics](../c/chinese-metaphysics.md) | [Madhyamaka](../m/madhyamaka.md) | [two truths in India, theory of](../t/twotruths-india.md) | [two truths in Tibet, theory of](../t/twotruths-tibet.md)
 
 ## Notes（原文脚注）
 

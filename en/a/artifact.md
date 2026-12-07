@@ -1,4 +1,5 @@
 # Artifact
+
 **First published Wed Jul 18, 2018; substantive revision Mon Oct 3, 2022**
 
 *Preston, Beth*
@@ -35,9 +36,9 @@ Sperber concludes that “artifact” as a theoretical term cannot be usefully d
 
 Randall Dipert (1993)[^dipert-1993] proposes a slightly different, triadic classification.
 
-- Instruments—naturally occurring objects that have been intentionally used for a purpose, but not modified, such as stones used as hammers.
-- Tools—intentionally modified instruments, such as stones shaped and polished for use as hammers.
-- Artifacts—tools intended to be recognized as tools, such as claw hammers made from standard materials and with a standardized, easily recognizable shape.
+* Instruments—naturally occurring objects that have been intentionally used for a purpose, but not modified, such as stones used as hammers.
+* Tools—intentionally modified instruments, such as stones shaped and polished for use as hammers.
+* Artifacts—tools intended to be recognized as tools, such as claw hammers made from standard materials and with a standardized, easily recognizable shape.
 
 This continuum problem for artifacts is really just a version of a well-known problem besetting classification schemes in the natural and social sciences. The traditional assumption was that classification is an exclusively ontological operation. What we are doing, it is often said, is carving the world at its joints. On this assumption, a continuum is a problem because it suggests that there are no joints to guide our carving efforts. A continuum is thus incompatible with classification schemes understood as grounded solely in objective features of the world, and with essentialist understandings of natural kinds. We can, of course, carve the continuum up any way we like, but this must be understood as in part a pragmatic operation, not a strictly ontological one reflecting only the fixed essences of things. This problem has loomed large in discussions of natural kinds in philosophy of science, as bothersome continua are increasingly identified in both natural and social sciences. Muhammad Khalidi (2013, Chapter 5) details cases in the chemical, biological, physiological and social sciences where widely accepted kinds are “fuzzy”, or have graded membership, for instance. In response, he advocates an account of natural kinds that incorporates the influence of human interests and epistemic concerns, while still insisting that these interests and concerns are constrained by objective features of the world identifiable by science. Khalidi’s account joins a growing list of non-essentialist accounts of natural kinds, according to which kinds are real, but their reality does not require that they be defined in total isolation from human beings, their activities, interests, epistemic projects, pragmatic concerns, and so on (Dupré 1993; Boyd 1999; Reydon 2014; Kendig 2016)[^boyd-1999][^dupré-1993][^kendig-2016][^reydon-2014].
 
@@ -183,20 +184,16 @@ Cognition is intimately bound up with action on any construal, but the situated 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=artifact). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/artifact/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=artifact&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/artifact/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=artifact" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/artifact/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=artifact&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/artifact/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hilpinen, Risto, “Artifact,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/artifact/](https://plato.stanford.edu/archives/sum2018/entries/artifact/)>. [This was the previous entry on Artifact in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=artifact).]
-- [Philosophy of Technology](http://www.iep.utm.edu/technolo/), entry by Thomas A.C. Reydon, in *Internet Encyclopedia of Philosophy*.
+* Hilpinen, Risto, “Artifact,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/artifact/](../a/artifact.md)>. [This was the previous entry on Artifact in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=artifact).]
+* [Philosophy of Technology](http://www.iep.utm.edu/technolo/), entry by Thomas A.C. Reydon, in *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-abstract objects | aesthetics: environmental | aesthetics of the everyday | ethics: environmental | human enhancement | information technology: phenomenological approaches to ethics and | ordinary objects | social networking and ethics | technology, philosophy of
+[abstract objects](../a/abstract-objects.md) | [aesthetics: environmental](../e/environmental-aesthetics.md) | [aesthetics of the everyday](../a/aesthetics-of-everyday.md) | [ethics: environmental](../e/ethics-environmental.md) | [human enhancement](../e/enhancement.md) | [information technology: phenomenological approaches to ethics and](../e/ethics-it-phenomenology.md) | [ordinary objects](../o/ordinary-objects.md) | [social networking and ethics](../e/ethics-social-networking.md) | [technology, philosophy of](../t/technology.md)
 
 [^aristotle-1984]: Aristotle, *Nichomachean Ethics, Metaphysics, Physics*, in Jonathan Barnes (ed.), *The Complete Works of Aristotle*, Volumes I and II, Princeton: Princeton University Press, 1984.
 
@@ -264,7 +261,7 @@ abstract objects | aesthetics: environmental | aesthetics of the everyday | ethi
 
 [^hilpinen-1995]: –––, 1995, “Belief Systems as Artifacts”, *The Monist*, 78(2): 136–155. doi:10.5840/monist19957828
 
-[^hilpinen-2011]: –––, 2011, “Artifact”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[ target=“other”>https://plato.stanford.edu/archives/win2011/entries/artifact/](https://plato.stanford.edu/archives/win2011/entries/artifact/)>.
+[^hilpinen-2011]: –––, 2011, “Artifact”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[ target=“other”>https://plato.stanford.edu/archives/win2011/entries/artifact/](../a/artifact.md)>.
 
 [^holm-2017]: Holm, Sune, 2017, “The Problem of Phantom Functions”, *Erkenntnis*, 82(1): 233–241. doi:10.1007/s10670-016-9814-x
 

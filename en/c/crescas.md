@@ -1,4 +1,5 @@
 # Hasdai Crescas
+
 **First published Wed Jan 4, 2012; substantive revision Wed Feb 7, 2024**
 
 *Sadik, Shalom*
@@ -194,19 +195,15 @@ Crescas is not a part of the very limited group of medieval Jewish philosophers 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=crescas). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/crescas/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=crescas&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/crescas/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=crescas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/crescas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=crescas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/crescas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Or Hashem*](http://www.daat.ac.il/daat/vl/tohen.asp?id=153) (in PDF), edited by Rabbi S. Fisher, Jerusalem 1990 (in Hebrew).
+* [*Or Hashem*](http://www.daat.ac.il/daat/vl/tohen.asp?id=153) (in PDF), edited by Rabbi S. Fisher, Jerusalem 1990 (in Hebrew).
 
 ## Related Entries
 
-Abner of Burgos | Albo, Joseph | determinism: causal | Duns Scotus, John | free will | Gersonides | Maimonides | Ockham [Occam], William | Pico della Mirandola, Giovanni | Spinoza, Baruch
+[Abner of Burgos](../a/abner-burgos.md) | [Albo, Joseph](../a/albo-joseph.md) | [determinism: causal](../d/determinism-causal.md) | [Duns Scotus, John](../d/duns-scotus.md) | [free will](../f/freewill.md) | [Gersonides](../g/gersonides.md) | [Maimonides](../m/maimonides.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 ### Acknowledgments
 

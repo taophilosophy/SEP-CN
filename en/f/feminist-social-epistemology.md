@@ -1,4 +1,5 @@
 # Feminist Social Epistemology
+
 **First published Thu Nov 9, 2006; substantive revision Fri Oct 16, 2026**
 
 *Grasswick, Heidi*
@@ -163,24 +164,20 @@ In various ways then, feminist social epistemologists have argued for deep conne
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-social-epistemology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminist-social-epistemology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminist-social-epistemology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminist-social-epistemology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-social-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminist-social-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminist-social-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminist-social-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Feminist Epistemology](http://www.iep.utm.edu/fem-epis/), entry in the *Internet Encyclopedia of Philosophy*
-- Anderson, Elizabeth, [How Not to Criticize Feminist Epistemology: A Review of *Scrutinizing Feminist Epistemology*](http://www-personal.umich.edu/~eandersn/hownotreview.html), online manuscript
-- [*Hypatia: A Journal of Feminist Philosophy*](http://hypatiaphilosophy.org/)
-- [Feminist Philosophy Quarterly](https://ojs.lib.uwo.ca/index.php/fpq), an online, open access, peer-reviewed journal dedicated to promoting feminist philosophical scholarship.
+* [Feminist Epistemology](http://www.iep.utm.edu/fem-epis/), entry in the *Internet Encyclopedia of Philosophy*
+* Anderson, Elizabeth, [How Not to Criticize Feminist Epistemology: A Review of *Scrutinizing Feminist Epistemology*](http://www-personal.umich.edu/~eandersn/hownotreview.html), online manuscript
+* [*Hypatia: A Journal of Feminist Philosophy*](http://hypatiaphilosophy.org/)
+* [Feminist Philosophy Quarterly](https://ojs.lib.uwo.ca/index.php/fpq), an online, open access, peer-reviewed journal dedicated to promoting feminist philosophical scholarship.
 
 [Please contact the author with additional suggestions.]
 
 ## Related Entries
 
-epistemology: social | epistemology: virtue | feminist philosophy, approaches: analytic philosophy | feminist philosophy, interventions: epistemology and philosophy of science | scientific knowledge: social dimensions of | testimony: epistemological problems of
+[epistemology: social](../e/epistemology-social.md) | [epistemology: virtue](../e/epistemology-virtue.md) | [feminist philosophy, approaches: analytic philosophy](../f/femapproach-analytic.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)
 
 ## Notes（原文脚注）
 
@@ -224,7 +221,7 @@ epistemology: social | epistemology: virtue | feminist philosophy, approaches: a
 
 [^anderson-2004]: –––, 2004. “Uses of Value Judgments in Science: A General Argument, with Lessons from a Case Study of Feminist Research on Divorce,” *Hypatia: A Journal of Feminist Philosophy*, 19(1): 1–24.
 
-[^anderson-2011]: –––, 2011. “Feminist Epistemology and Philosophy of Science,” *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/feminism-epistemology/](https://plato.stanford.edu/archives/fall2012/entries/feminism-epistemology/)>.
+[^anderson-2011]: –––, 2011. “Feminist Epistemology and Philosophy of Science,” *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/feminism-epistemology/](../f/feminism-epistemology.md)>.
 
 [^anderson-2012]: –––, 2012. “Epistemic Justice as a Virtue of Social Institutions,” *Social Epistemology: A Journal of Knowledge, Culture and Policy*, 26(2): 163–173.
 
@@ -302,9 +299,9 @@ epistemology: social | epistemology: virtue | feminist philosophy, approaches: a
 
 [^fuller-1988]: Fuller, Steve, 1988. *Social Epistemology*, Bloomington: Indiana University Press.
 
-[^garry-2021]: Garry, Ann, 2021. “Analytic Feminism,” *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/femapproach-analytic/](https://plato.stanford.edu/archives/sum2012/entries/femapproach-analytic/)>.
+[^garry-2021]: Garry, Ann, 2021. “Analytic Feminism,” *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/femapproach-analytic/](../f/femapproach-analytic.md)>.
 
-[^goldman-2001]: Goldman, Alvin, 2001. “Social Epistemology,” *The Stanford Encyclopedia of Philosophy* (Spring 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2001/entries/epistemology-social/](https://plato.stanford.edu/archives/spr2001/entries/epistemology-social/)>.
+[^goldman-2001]: Goldman, Alvin, 2001. “Social Epistemology,” *The Stanford Encyclopedia of Philosophy* (Spring 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2001/entries/epistemology-social/](../e/epistemology-social.md)>.
 
 [^grasswick-2004]: Grasswick, Heidi E., 2004. “Individuals-in-Communities: The Search for a Feminist Model of Epistemic Subjects,” *Hypatia: A Journal of Feminist Philosophy*, 19(3): 85–120.
 

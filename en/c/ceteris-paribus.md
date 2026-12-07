@@ -1,4 +1,5 @@
 # *Ceteris Paribus* Laws
+
 **First published Mon Mar 14, 2011; substantive revision Thu Feb 8, 2024**
 
 *Reutlinger, Alexander, Schurz, Gerhard, Hüttemann, Andreas, Jaag, Siegfried*
@@ -13,13 +14,13 @@ In philosophy of science and metaphysics, laws of nature take center stage: Many
 
 Until the second half of the 20th century, certain characteristics of laws of nature were taken for granted by philosophers of science: Laws of nature were taken to be true, logically contingent, universal statements that support counterfactual claims. Laws were taken to play a major role in explanation, induction, confirmation, causation, and in counterfactual reasoning. The paradigm cases for such laws were taken from (fundamental) physics. Newton’s second law $(F=ma)$ or the Schrödinger-equation fit the bill of the traditional concept of a law of nature. Philosophers of science were aware of the fact that there are hardly any universal laws of this kind in biology, psychology, economics or other special sciences. This posed no problem as long as there was a consensus that this might be conceived as a shortcoming of the special sciences. However, with the success especially of the biological sciences it became clear that there is genuine scientific knowledge that does not conform to the paradigm of physics. As a consequence, scientific practice in the special sciences was no longer taken to be deficient but was analyzed as a legitimate practice different from physics. The generalizations of the special sciences including biology, psychology, and economics seem to differ in an important way from the generalizations of fundamental physics. In order to illustrate this difference, here are some examples of generalizations that play an explanatory role in various special sciences:
 
-- *Snell’s Law*: “At the interface between dielectric media, there is (also) *a refracted ray* in the second medium lying in the plane of incidence, making an angle $\theta_t$, with the normal and obeying Snell’s law: $$ \frac{\sin \theta}{\sin \theta_t} = \frac{n_2}{n_1} $$ where $v_1$ and $v_2$ are the velocities of propagation in the two media, and $n_1 =(c/v_1), n_2 =(c/v_2)$ are the indices of refraction.” (Miles V. Klein’s *Optics*, cited from Cartwright 1983, 46)[^cartwright-1983]
-- The lack of vitamin C causes scurvy.
-- *Mendel’s Law of Segregation*: “In a parent, the alleles for each character separate in the production of gametes, so that only one is transmitted to each individual in the next generation.” (Rosenberg & McShea 2008, 36)
-- *The Area Law in Island-Biogeography*: “the equilibrium number $S$ of a species of a given taxonomic group on an island (as far as creatures are concerned) increases [polynomially] with the islands area [A]: $S = c\times A^z$. The (positive-valued) constants $c$ and $z$ are specific to the taxonomic group and island group.” (Lange 2000, 235f.; Lange 2002, 416f.)[^lange-2000][^lange-2002]
-- People’s actions are goal-oriented, in the sense that if person $x$ wants $A$ and believes $B$ to be an optimal means for achieving $A$, then $x$ will attempt to do $B$ (Fodor 1987; Dray 1957, 132ff)[^dray-1957][^fodor-1987].
-- *The Law of Demand*: Under the condition of perfect competition, an increase of demand of a commodity leads to an increase of price, given that the quantity of the supply of the commodity remains constant (Roberts 2004, 159; Kincaid 2004, 177)[^kincaid-2004][^roberts-2004].
-- The lack of social integration results in a higher probability of attempted suicides.
+* *Snell’s Law*: “At the interface between dielectric media, there is (also) *a refracted ray* in the second medium lying in the plane of incidence, making an angle $\theta_t$, with the normal and obeying Snell’s law: $$ \frac{\sin \theta}{\sin \theta_t} = \frac{n_2}{n_1} $$ where $v_1$ and $v_2$ are the velocities of propagation in the two media, and $n_1 =(c/v_1), n_2 =(c/v_2)$ are the indices of refraction.” (Miles V. Klein’s *Optics*, cited from Cartwright 1983, 46)[^cartwright-1983]
+* The lack of vitamin C causes scurvy.
+* *Mendel’s Law of Segregation*: “In a parent, the alleles for each character separate in the production of gametes, so that only one is transmitted to each individual in the next generation.” (Rosenberg & McShea 2008, 36)
+* *The Area Law in Island-Biogeography*: “the equilibrium number $S$ of a species of a given taxonomic group on an island (as far as creatures are concerned) increases [polynomially] with the islands area [A]: $S = c\times A^z$. The (positive-valued) constants $c$ and $z$ are specific to the taxonomic group and island group.” (Lange 2000, 235f.; Lange 2002, 416f.)[^lange-2000][^lange-2002]
+* People’s actions are goal-oriented, in the sense that if person $x$ wants $A$ and believes $B$ to be an optimal means for achieving $A$, then $x$ will attempt to do $B$ (Fodor 1987; Dray 1957, 132ff)[^dray-1957][^fodor-1987].
+* *The Law of Demand*: Under the condition of perfect competition, an increase of demand of a commodity leads to an increase of price, given that the quantity of the supply of the commodity remains constant (Roberts 2004, 159; Kincaid 2004, 177)[^kincaid-2004][^roberts-2004].
+* The lack of social integration results in a higher probability of attempted suicides.
 
 These generalizations may be explained in terms of lower level sciences, but this is not our focus here. What is important for our purposes is that all of these generalizations are non-universal. That is, there are (actual and merely possible) situations in which the above generalizations do *not* hold, although all the conditions obtain that are explicitly stated in the antecedents of these generalizations. For instance, there are situations in which the following is the case: at the interface between dielectric media, there is a refracted ray in the second medium lying in the plane of incidence, making an angle $\theta_t$, with the normal and this ray does not obey the equation $\sin \theta/\sin \theta_t = n_2 /n_1$, the lack of vitamin C does not cause scurvy, the alleles separate differently than Mendel’s law of Segregation describes, the equilibrium number of a species does not increase in accord with the Area Law, people fail to act in a goal-oriented fashion, and an increase of demand of a commodity does not lead to an increase of price (even if the condition of perfect competition were realized).
 
@@ -120,9 +121,9 @@ The fact that test procedures for scientific theories or hypotheses are reliable
 > Letting ‘$Tx$’ mean ‘$x$ is a thread’; ‘$Wx$’ mean the complex statement ‘$x$ is loaded with a weight exceeding that which characterizes its tensile strength’; and ‘$Bx$’ mean ‘$x$ breaks’ we write the inference schema:
 >
 > > | (I) | a) | $L(Tx \amp Wx, Bx)$ |
-> > | --- | --- | --- |
-> > |   | b) | $Tx \amp Wx$ |
-> > |   | c) | $Bx$ |
+> > | --- | -- | ------------------- |
+> > | | b) | $Tx \amp Wx$ |
+> > | | c) | $Bx$ |
 >
 > where the function $L(Tx \amp Wx, Bx)$ indicates that there is a lawlike connection between the conjunction ‘$Tx \amp Wx$’ and ‘$Bx$’ but leaves the nature of the connection unspecified. (Canfield & Lehrer 1961, 205)[^canfield-1961]
 
@@ -179,7 +180,7 @@ The reason why cp-laws of this type are called “comparative” in Schurz (2002
 Here are two examples of comparative cp-laws:
 
 > (1) *Ceteris paribus*, an increase of gas temperature leads to a (proportional) increase of gas volume (Gay-Lussac’s gas law).
-
+>
 > (2) *Ceteris paribus*, an increase of the blood alcohol level of a driver leads to an increased probability of a car accident.
 
 While (1) states a *quantitative* relation between the increases, only an *ordinal* relation between the increases is predicted in (2).
@@ -195,7 +196,7 @@ Thus, an exclusive cp-clause does not merely require holding all other $X$-indep
 Here are two examples of exclusive cp-laws—(3) comes from physics and (4) from psychology:
 
 > (3) *Ceteris paribus*, planets have elliptical orbits (see Lakatos 1970)[^lakatos-1970].
-
+>
 > (4) *Ceteris paribus*, people’s actions are goal-oriented, in the sense that if person $x$ wants $A$ and believes $B$ to be an optimal means for achieving $A$, then $x$ will attempt to do $B$ (see Fodor 1987; Dray 1957, 132ff)[^dray-1957][^fodor-1987].
 
 In (3), the cp-clause requires that other (non-negligible) forces on the planet except that of the sun are—not merely constant but—*absent*. Likewise, the cp-clause of (4) requires that any factors causing irrational behavior be absent.
@@ -404,11 +405,11 @@ Largely independently of Schurz’s and Spohn’s specific approaches but in agr
 Schurz (2001b; 2002, §5) analyses cp-laws in non-physical sciences as *normic* laws of the form “$A$s are normally $B$s”. Here are some examples (4\* and 6\* are the normic reconstructions of 4 and 6 above):
 
 > (4\*) Birds normally can fly.
-
+>
 > (6\*) People’s actions are normally goal-oriented
-
+>
 > (15) Governments normally try to keep the economy of their country intact.
-
+>
 > (16) Turning the ignition key normally turns on the engine of my car.
 
 According to the *statistical consequence thesis*, normic laws imply numerically unspecified statistical generalizations of the form “Most $A$s are $B$s”, by which they can be empirically tested. The statistical consequence thesis has been challenged by cognitive scientists (e.g., McCarthy 1986)[^mccarthy-1986] and by philosophers of biology (e.g., Millikan 1984)[^millikan-1984]. Schurz (2001b)[^schurz-2001b] defends the statistical consequence thesis by the following argument which is based on the generalized theory of evolution that does not only apply to biological evolution but also to cultural evolution (cf. Mesoudi *et al.* 2006 for an excellent overview on generalized evolution theory; see Strößner 2015 for a recent discussion)[^mesoudi-2006][^strößner-2015].
@@ -511,11 +512,7 @@ There are also various approaches in the current debate that cannot easily be cl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ceteris-paribus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ceteris-paribus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ceteris-paribus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ceteris-paribus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ceteris-paribus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ceteris-paribus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ceteris-paribus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ceteris-paribus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -523,7 +520,7 @@ There are also various approaches in the current debate that cannot easily be cl
 
 ## Related Entries
 
-*a priori* justification and knowledge | belief, formal representations of | causation: and manipulability | causation: counterfactual theories of | causation: probabilistic | dispositions | economics: philosophy of | laws of nature | logic: non-monotonic | reasoning: moral | scientific explanation: 20th century theories | structural realism
+[*a priori* justification and knowledge](../a/apriori.md) | [belief, formal representations of](../f/formal-belief.md) | [causation: and manipulability](../c/causation-mani.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [dispositions](../d/dispositions.md) | [economics: philosophy of](../e/economics.md) | [laws of nature](../l/laws-of-nature.md) | [logic: non-monotonic](../l/logic-nonmonotonic.md) | [reasoning: moral](../r/reasoning-moral.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [structural realism](../s/structural-realism.md)
 
 ### Acknowledgments
 

@@ -2,13 +2,13 @@
 
 > （《curry-paradox》词条补充材料，源：plato.stanford.edu/entries/curry-paradox/supplement.html）
 
-#### Supplement to Curry’s Paradox
+## Supplement to Curry’s Paradox
 
 ## Curry on Curry’s Paradox
 
 ### Curry’s Target Systems
 
-When Curry (1942b) introduced the paradox to demonstrate the inconsistency of “certain systems of formal logic”, the systems he had in mind were theories of functional application, specifically Church’s untyped lambda calculus and Curry’s own combinatory logic (Church 1932; Curry 1930; Seldin 2006). Besides variables, the syntax of both systems consists only of terms that denote entities (e.g. numbers, properties and propositions). A binary operation on terms forms a term standing for the result of applying one entity to another. For example, applying the property *evenness* to the number *two* yields a true proposition.
+When Curry (1942b) introduced the paradox to demonstrate the inconsistency of “certain systems of formal logic”, the systems he had in mind were theories of functional application, specifically Church’s untyped [lambda calculus](../l/lambda-calculus.md) and Curry’s own [combinatory logic](../l/logic-combinatory.md) (Church 1932; Curry 1930; Seldin 2006). Besides variables, the syntax of both systems consists only of terms that denote entities (e.g. numbers, properties and propositions). A binary operation on terms forms a term standing for the result of applying one entity to another. For example, applying the property *evenness* to the number *two* yields a true proposition.
 
 Curry’s key assumption is that the target systems are “combinatorially complete”. This means that “any function we can define intuitively by means of a variable can be represented formally as an entity of the system” using a denoting term (Curry & Feys 1958: 5). For example, there is a function that, applied to some entity $x$, yields the result of applying $x$ to $x$ itself. In the lambda calculus, this function is formally represented by the expression $\lambda x\mathord{.}xx$. The principle of combinatory completeness is Curry’s counterpart of the property abstraction principle (Property) stated in main entry section 2.
 
@@ -32,4 +32,4 @@ However, Curry also directs the reader to Hilbert & Bernays 1939 for a “summar
 
 > it is possible to construct, for any and every … property formulable in $S$, a sentence of $S$, $\mathfrak{S_1}$, such that $\mathfrak{S_1}$ attributes this property … to itself.
 
-If this is the claim Curry had in mind, the “central idea” would be the general applicability of Gödel’s fixed-point result to any definable property, rather than just the property of *not being provable*. This may have suggested to Curry the possibility of a paradox that involves implication rather than negation. (See entries on paradoxes and contemporary logic and Gödel’s incompleteness theorems.)
+If this is the claim Curry had in mind, the “central idea” would be the general applicability of Gödel’s fixed-point result to any definable property, rather than just the property of *not being provable*. This may have suggested to Curry the possibility of a paradox that involves implication rather than negation. (See entries on [paradoxes and contemporary logic](../p/paradoxes-contemporary-logic.md) and [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md).)

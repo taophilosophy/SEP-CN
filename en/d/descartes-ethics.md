@@ -1,4 +1,5 @@
 # Descartes’ Ethics
+
 **First published Wed May 20, 2026**
 
 *Kambouchner, Denis, Rouquayrol, Louis*
@@ -187,19 +188,15 @@ Note: Although the entry cites the pagination of Descartes’ works in the CSM(K
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Rutherford, Donald, “Descartes’ Ethics”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/descartes-ethics/](https://plato.stanford.edu/archives/spr2026/entries/descartes-ethics/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ethics).]
+* Rutherford, Donald, “Descartes’ Ethics”, *Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/descartes-ethics/](../d/descartes-ethics.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ethics).]
 
 ## Related Entries
 
-Descartes, René | Descartes, René: life and works | Descartes, René: method | Elisabeth, Princess of Bohemia | Epicurus | ethics: virtue | Stoicism
+[Descartes, René](../d/descartes.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Descartes, René: method](../d/descartes-method.md) | [Elisabeth, Princess of Bohemia](../e/elisabeth-bohemia.md) | [Epicurus](../e/epicurus.md) | [ethics: virtue](../e/ethics-virtue.md) | [Stoicism](../s/stoicism.md)
 
 [^descartes-1964]: *Œuvres de Descartes*, 11 vols., edited by Charles Adam and Paul Tannery, new presentation by Bernard Rochot and Pierre Costabel, Paris: Vrin, 1964–1974. [Cited as AT followed by volume and page number.]
 

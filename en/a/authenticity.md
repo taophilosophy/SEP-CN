@@ -1,4 +1,5 @@
 # Authenticity
+
 **First published Thu Sep 11, 2014; substantive revision Thu Feb 20, 2020**
 
 *Varga, Somogy, Guignon, Charles*
@@ -167,11 +168,7 @@ Along similar lines, Bauer (2017)[^bauer-2017] defends authenticity as an ethica
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=authenticity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/authenticity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=authenticity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/authenticity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=authenticity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/authenticity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=authenticity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/authenticity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -179,7 +176,7 @@ Along similar lines, Bauer (2017)[^bauer-2017] defends authenticity as an ethica
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | autonomy: personal | Beauvoir, Simone de | existentialism | Heidegger, Martin | integrity | Kierkegaard, Søren | Sartre, Jean-Paul | self-knowledge
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [Beauvoir, Simone de](../b/beauvoir.md) | [existentialism](../e/existentialism.md) | [Heidegger, Martin](../h/heidegger.md) | [integrity](../i/integrity.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Sartre, Jean-Paul](../s/sartre.md) | [self-knowledge](../s/self-knowledge.md)
 
 ## Notes（原文脚注）
 

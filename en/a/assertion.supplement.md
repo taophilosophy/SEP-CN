@@ -2,7 +2,7 @@
 
 > （《assertion》词条补充材料，源：plato.stanford.edu/entries/assertion/supplement.html）
 
-#### Supplement to Assertion
+## Supplement to Assertion
 
 ## Which Kind of Norm?
 

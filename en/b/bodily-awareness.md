@@ -1,4 +1,5 @@
 # Bodily Awareness
+
 **First published Tue Aug 9, 2011; substantive revision Fri Sep 20, 2024**
 
 *de Vignemont, Frédérique*
@@ -135,14 +136,14 @@ Now one may ask whether we have only one model that depicts the whole body or wh
 
 One may further ask whether one can functionally defined different types of body representations. One single body representation does not seem to suffice to account for the variety of bodily disorders and for the variety of aspects of bodily awareness. There needs to be more, but how many? In 1911, Head and Holmes present the first taxonomy of the representations of the body. In addition to what they call a body image, which constitutes the conscious percept of the body, they distinguish two types of unconscious representations, called body schemata: one records every new posture or movement whereas the other maps the surface of the body on which sensations are localized. However, for a long time, the terms of body schema and body image had been used interchangeably (see Schilder 1935, for instance)[^schilder-1935], whereas the fine-grained distinction between the two types of body schema had almost completely disappeared. Nonetheless, since the eighties there has been a renewal of interest for distinguishing various types of body representation (O’Shaughnessy 1980; Paillard 1999; Gallagher 1986; Medina 2023)[^gallagher-1986][^medina-2023][^o’shaughnessy-1980][^paillard-1999], although there is little agreement, neither on the way to individuate the distinct types of body representations, nor on their precise number. Here is a sample of the characteristics that have been used so far to distinguish them:
 
-- Availability to consciousness (unconscious/conscious)
-- Dynamics (short-term/long-term)
-- Functional role (action/perception)
-- Format (sensorimotor/visuo-spatial/linguistic/affective)
-- Modality of input (proprioception/vision/interoception)
-- Bodily information (enduring properties such as body metrics/body posture/internal balance)
-- Perspective (first-person/third-person)
-- Direction of fit (mind-to-world/world-to-mind)
+* Availability to consciousness (unconscious/conscious)
+* Dynamics (short-term/long-term)
+* Functional role (action/perception)
+* Format (sensorimotor/visuo-spatial/linguistic/affective)
+* Modality of input (proprioception/vision/interoception)
+* Bodily information (enduring properties such as body metrics/body posture/internal balance)
+* Perspective (first-person/third-person)
+* Direction of fit (mind-to-world/world-to-mind)
 
 These distinctions give rise to different taxonomies (e.g., Schwoebel & Coslett 2005; Sirigu et al. 1991; Paillard 1999; Dijkerman & de Haan 2007; O’Shaughnessy 1980; Gallagher 1995)[^dijkerman-2007][^gallagher-1995][^o’shaughnessy-1980][^paillard-1999][^schwoebel-2005][^sirigu-1991], which sometimes lead to opposite interpretations of the very same bodily disorders. For instance, personal neglect (i.e., lack of exploration of half of the body) has been interpreted as resulting from a deficit of body schema (Coslett 1998)[^coslett-1998], or from a deficit of body image (Gallagher 1995)[^gallagher-1995]. Furthermore, although most taxonomies rely on neuropsychological dissociations, it does not seem likely that they can account for all bodily disorders. Even three types of body representation might not suffice to explain all the possible dissociations. On the other hand, one may wish to avoid a quasi-infinite list of body representations.
 
@@ -152,9 +153,9 @@ Even the definition of the body schema, which appears the less controversial not
 
 According to Peacocke (2014)[^peacocke-2014], we must distinguish among three degrees of self-representations:
 
-- Degree 0: Mental states that do not represent anything as standing in certain relations to the subject. For example, a proprioceptive experience with nonconceptual content of the type [this leg is bent].
-- Degree 1: Mental states whose nonconceptual content represents the subject as standing in relations to other objects and events. For example, a proprioceptive experience with nonconceptual content of the type [my leg is bent].
-- Degree 2: Mental states that can use the conceptual first person. For example, a proprioceptive judgment with conceptual content of the type [my leg is bent].
+* Degree 0: Mental states that do not represent anything as standing in certain relations to the subject. For example, a proprioceptive experience with nonconceptual content of the type [this leg is bent].
+* Degree 1: Mental states whose nonconceptual content represents the subject as standing in relations to other objects and events. For example, a proprioceptive experience with nonconceptual content of the type [my leg is bent].
+* Degree 2: Mental states that can use the conceptual first person. For example, a proprioceptive judgment with conceptual content of the type [my leg is bent].
 
 Theories of the sense of bodily ownership try to answer the following question: how to go from degree 0 to degree 2? They pursue two objectives. First, to avoid positing new phenomenal properties unless necessary (Wu 2023). Secondly, to account for empirical data. On the one hand, the rubber hand illusion provides an experimental window in what is required for one to experience a hand as one’s own. On the other hand, one needs to understand how it is possible for an individual *not* to experience one’s limb as one’s own in disownership syndromes, as in somatoparaphrenia (Romano & Maravita 2019)[^romano-2019], depersonalization disorder (Billon 2023; Gerrans 2023)[^billon-2023][^gerrans-2023], Cotard syndrome (Billon 2015, 2016)[^billon-2015][^billon-2016], and xenomelia (Brugger et al. 2013)[^brugger-2013], as well as in chronic pain (Moseley et al. 2012)[^moseley-2012] and complex post-traumatic disorder (Ataria 2018)[^ataria-2018]. The interpretation of these various results, however, is controversial (Alsmith 2015; Wu 2023; Bradley 2021; Chadha 2018)[^alsmith-2015][^bradley-2021][^chadha-2018], and at most one can only offer an inference to the best explanation.
 
@@ -229,20 +230,16 @@ Bodily awareness reveals a new rich territory for philosophical exploration in i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bodily-awareness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bodily-awareness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bodily-awareness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bodily-awareness/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bodily-awareness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bodily-awareness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bodily-awareness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bodily-awareness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [NeuroBiography](http://www.neurobiography.info/), by Nicholas Paul Holmes.
-- [Body Integrity Identity Disorder](http://www.biid.org/)
+* [NeuroBiography](http://www.neurobiography.info/), by Nicholas Paul Holmes.
+* [Body Integrity Identity Disorder](http://www.biid.org/)
 
 ## Related Entries
 
-action | cognition: embodied | consciousness: representational theories of | emotion | Merleau-Ponty, Maurice | pain | perception: the problem of | self-consciousness: phenomenological approaches to | self-knowledge
+[action](../a/action.md) | [cognition: embodied](../e/embodied-cognition.md) | [consciousness: representational theories of](../c/consciousness-representational.md) | [emotion](../e/emotion.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [pain](../p/pain.md) | [perception: the problem of](../p/perception-problem.md) | [self-consciousness: phenomenological approaches to](../s/self-consciousness-phenomenological.md) | [self-knowledge](../s/self-knowledge.md)
 
 [^alsmith-2015]: Alsmith, Adrian J. T., 2015, “Mental Activity & the Sense ofOwnership”, *Review of Philosophy and Psychology*, 6(4): 881–896. doi:10.1007/s13164-014-0208-1
 

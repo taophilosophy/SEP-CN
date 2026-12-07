@@ -1,4 +1,5 @@
 # Probabilistic Causation
+
 **First published Fri Jul 11, 1997; substantive revision Fri Mar 9, 2018**
 
 *Hitchcock, Christopher*
@@ -41,26 +42,26 @@ Probability is a function, P, that assigns values between zero and one, inclusiv
 
 Some standard properties of probability are the following:
 
-- If *A* is a contradiction, then $\PP(A) = 0$.
-- If *A* is a tautology, then $\PP(A) = 1$.
-- If $\PP(A \amp B) = 0$, then $\PP(A \vee B) = \PP(A) + \PP(B)$
-- $\PP({\nsim}A) = 1 - \PP(A)$.
+* If *A* is a contradiction, then $\PP(A) = 0$.
+* If *A* is a tautology, then $\PP(A) = 1$.
+* If $\PP(A \amp B) = 0$, then $\PP(A \vee B) = \PP(A) + \PP(B)$
+* $\PP({\nsim}A) = 1 - \PP(A)$.
 
 In addition to probability theory, the entry will use basic notation from set theory and logic. Sets will appear in boldface.
 
-- $\varnothing$ is the empty set (the set that has no members or elements)
-- $x \in \bX$ means that *x* is a member or element of the set $\bX$.
-- $\bX \subseteq \bY$ means that $\bX$ is a subset of $\bY$; i.e., every member of $\bX$ is also a member of $\bY$. Note that both $\varnothing$ and $\bY$ are subsets of $\bY$.
-- $\bX \setminus \bY$ is the set that results from removing the members of $\bY$ from $\bX$.
-- $\forall$ and $\exists$ are the universal and existential quantifiers, respectively.
+* $\varnothing$ is the empty set (the set that has no members or elements)
+* $x \in \bX$ means that *x* is a member or element of the set $\bX$.
+* $\bX \subseteq \bY$ means that $\bX$ is a subset of $\bY$; i.e., every member of $\bX$ is also a member of $\bY$. Note that both $\varnothing$ and $\bY$ are subsets of $\bY$.
+* $\bX \setminus \bY$ is the set that results from removing the members of $\bY$ from $\bX$.
+* $\forall$ and $\exists$ are the universal and existential quantifiers, respectively.
 
 Some further definitions:
 
-- The *conditional probability of A given B,* written $\PP(A \mid B)$, is standardly defined as follows: $$ \PP(A \mid B) = \frac{\PP(A \amp B)}{\PP(B)}. $$ If $\PP(B) = 0$, then the ratio in the definition of conditional probability is undefined. There are, however, a variety of technical developments that will allow us to define $\PP(A \mid B)$ when $\PP(B)$ is 0. We will ignore this problem here.
-- A *random variable* for probability P is a function *X* that takes values in the real numbers, such that for any number $x, X = x$ is an event in the domain of P. For example, we might have a random variable $T_1$ that takes values in $\{1, 2, 3, 4, 5, 6\}$, representing the outcome of the first toss of a die. The event $T_1 = 3$ would represent the first toss as having outcome 3. We will write $T_1 \in \{1, 2, 3\}$ as shorthand for $T_1 = 1 \vee T_1 = 2 \vee T_1 = 3$.
-- If *A* and *B* are in the domain of P, then *A* and *B* are *probabilistically independent* (with respect to P) just in case $\PP(A \amp B) = \PP(A) \times \PP(B). A$ and *B* are *probabilistically dependent* or *correlated* otherwise.
-- *A* and *B* are *probabilistically independent conditional on* *C* if and only if $\PP(A \amp B \mid C) = \PP(A \mid C) \times \PP(B \mid C)$.
-- Random variables *X* and *Y* are *probabilistically independent* if and only if all events of the form $X \in \bH$ are probabilistically independent of all events of the form $Y \in \bJ$, where $\bH$ and $\bJ$ are subsets of the range of *X* and *Y*, respectively.
+* The *conditional probability of A given B,* written $\PP(A \mid B)$, is standardly defined as follows: $$ \PP(A \mid B) = \frac{\PP(A \amp B)}{\PP(B)}. $$ If $\PP(B) = 0$, then the ratio in the definition of conditional probability is undefined. There are, however, a variety of technical developments that will allow us to define $\PP(A \mid B)$ when $\PP(B)$ is 0. We will ignore this problem here.
+* A *random variable* for probability P is a function *X* that takes values in the real numbers, such that for any number $x, X = x$ is an event in the domain of P. For example, we might have a random variable $T_1$ that takes values in $\{1, 2, 3, 4, 5, 6\}$, representing the outcome of the first toss of a die. The event $T_1 = 3$ would represent the first toss as having outcome 3. We will write $T_1 \in \{1, 2, 3\}$ as shorthand for $T_1 = 1 \vee T_1 = 2 \vee T_1 = 3$.
+* If *A* and *B* are in the domain of P, then *A* and *B* are *probabilistically independent* (with respect to P) just in case $\PP(A \amp B) = \PP(A) \times \PP(B). A$ and *B* are *probabilistically dependent* or *correlated* otherwise.
+* *A* and *B* are *probabilistically independent conditional on* *C* if and only if $\PP(A \amp B \mid C) = \PP(A \mid C) \times \PP(B \mid C)$.
+* Random variables *X* and *Y* are *probabilistically independent* if and only if all events of the form $X \in \bH$ are probabilistically independent of all events of the form $Y \in \bJ$, where $\bH$ and $\bJ$ are subsets of the range of *X* and *Y*, respectively.
 
 As a convenient shorthand, a probabilistic statement that contains only a variable or set of variables, but no values, will be understood as a universal quantification over all possible values of the variable(s). Thus if $\bX = \{X_1 , \ldots ,X_m\}$ and $\bY = \{Y_1 , \ldots ,Y_n\}$, we may write
 
@@ -96,13 +97,13 @@ It is standard to assume that causes and effects must be *distinct* from one ano
 
 ### 1.6 Further Reading
 
-Psillos 2009 provides an overview of regularity theories of causation. Lewis 1973 contains a brief but clear and forceful overview of problems with regularity theories. The entry for 20th century theories of scientific explanation contains discussions of some of these problems.
+Psillos 2009 provides an overview of regularity theories of causation. Lewis 1973 contains a brief but clear and forceful overview of problems with regularity theories. The entry for [20th century theories of scientific explanation](../s/scientific-explanation-20th.md) contains discussions of some of these problems.
 
-Hájek and Hitchcock 2016b is a short introduction to probability theory geared toward philosophical applications. Billingsley 1995 and Feller 1968 are two standard texts on probability theory. The entry for interpretations of probability includes a brief introduction to the formalism of probability theory, and discusses the various interpretations of probability. Galavotti 2005 and Gillies 2000 are good surveys of philosophical theories of probability. Hájek and Hitchcock 2016a includes essays covering the major interpretations of probability.
+Hájek and Hitchcock 2016b is a short introduction to probability theory geared toward philosophical applications. Billingsley 1995 and Feller 1968 are two standard texts on probability theory. The entry for [interpretations of probability](../p/probability-interpret.md) includes a brief introduction to the formalism of probability theory, and discusses the various interpretations of probability. Galavotti 2005 and Gillies 2000 are good surveys of philosophical theories of probability. Hájek and Hitchcock 2016a includes essays covering the major interpretations of probability.
 
 The Introduction of Eells 1991 provides a good overview of the distinction between general and actual causation.
 
-Bennett 1988 is an excellent discussion of facts and events in the context of causation. Ehring 2009 is a survey of views about causal relata. See also the entries for the metaphysics of causation, events, facts, and properties.
+Bennett 1988 is an excellent discussion of facts and events in the context of causation. Ehring 2009 is a survey of views about causal relata. See also the entries for [the metaphysics of causation](../c/causation-metaphysics.md), [events](../e/events.md), [facts](../f/facts.md), and [properties](../p/properties.md).
 
 ## 2. Probability-raising Theories of Causation
 
@@ -252,7 +253,7 @@ In any event, this debate does not really seem to be about the metaphysics of ca
 
 The program described in this section did much to illuminate the relationship between causation and probability. In particular, it helped us to better understand the way in which causal structure can give rise to probabilistic relations of screening off. However, despite the mathematical framework of the program, and points of contact with statistics and experimental methodology, this program did not give rise to any new computational tools, or suggest any new methods for detecting causal relationships. For this reason, the program has largely been supplanted by the causal modeling tools described in the next section.
 
-The main works surveyed in this section are Reichenbach 1956, Suppes 1970, Cartwright 1979, Skyrms 1980, and Eells 1991. Williamson 2009 and Hitchcock 2016 are two further surveys that cover a number of the topics discussed in this section. The entries for Hans Reichenbach and Reichenbach’s Common Cause Principle include discussions of Reichenbach’s program and the status of his Common Cause Principle. Salmon (1984)[^salmon-1984] contains an extensive discussion of conjunctive forks. The entry for Simpson’s paradox contains further discussion of some of the issues raised in Section 2.4.
+The main works surveyed in this section are Reichenbach 1956, Suppes 1970, Cartwright 1979, Skyrms 1980, and Eells 1991. Williamson 2009 and Hitchcock 2016 are two further surveys that cover a number of the topics discussed in this section. The entries for [Hans Reichenbach](../r/reichenbach.md) and [Reichenbach’s Common Cause Principle](../p/physics-Rpcc.md) include discussions of Reichenbach’s program and the status of his Common Cause Principle. Salmon (1984)[^salmon-1984] contains an extensive discussion of conjunctive forks. The entry for [Simpson’s paradox](../p/paradox-simpson.md) contains further discussion of some of the issues raised in Section 2.4.
 
 ## 3. Causal Modeling
 
@@ -278,9 +279,7 @@ An arrow from *Y* to *Z* in a DAG represents that *Y* is a *direct cause* of *Z*
 
 A second type of graph that we will consider is an *acyclic directed mixed graph* (ADMG). An ADMG, will contain double-headed arrows, as well as single-headed arrows. A double-headed arrow represents a *latent* common cause. A latent common cause of variables *X* and *Y* is a common cause that is not included in the variable set $\bV$. For example, suppose that *X* and *Y* share a common cause *L* (Figure 4(a)). An ADMG on the variable set $\bV = \{X, Y\}$ will look like Figure 4(b).
 
-| ![a diagram of three letters. L has arrows pointint to X and Y](../assets/causation-probabilistic/figure4a.svg) |   | ![a diagram of two letters. X and Y have a double-headed arrow connecting them.](../assets/causation-probabilistic/figure4b.svg) |
-| --- | --- | --- |
-| (a) |   | (b) |
+<table> <tr> <td> <img src="../assets/causation-probabilistic/figure4a.svg" alt="a diagram of three letters. L has arrows pointint to X and Y" /> </td> <td>&nbsp;</td> <td> <img src="../assets/causation-probabilistic/figure4b.svg" id="fig4b" alt="a diagram of two letters. X and Y have a double-headed arrow connecting them." /> </td> </tr> <tr> <td>(a)</td> <td>&nbsp;</td> <td>(b)</td> </tr> </table>
 
 *Figure 4*
 
@@ -294,14 +293,14 @@ We will adopt the convention that both DAGs and ADMGs represent the presence *an
 
 We will be interested in a variety of problems that have a general structure. There will be a *query* concerning some causal feature of the system being investigated. A query may concern:
 
-- The qualitative causal structure on a set of variables. For instance, we may ask which DAG, or which ADMG, correctly describes the causal structure among the variables in $\bV = \{S, T, W, X, Y, Z\}$. Or we may be interested in some specific feature of the causal structure, such as whether *X* is a direct cause of *Y*. Problems with this type of query are sometimes called *causal discovery* problems.
-- The effects of *interventions*. If we were to intervene in the causal structure and set the value of *X* to *x*, what is the probability that *Y* would take the value *y*? For instance, if we were to intervene by giving drugs to a patient, what is the probability that he would recover?
+* The qualitative causal structure on a set of variables. For instance, we may ask which DAG, or which ADMG, correctly describes the causal structure among the variables in $\bV = \{S, T, W, X, Y, Z\}$. Or we may be interested in some specific feature of the causal structure, such as whether *X* is a direct cause of *Y*. Problems with this type of query are sometimes called *causal discovery* problems.
+* The effects of *interventions*. If we were to intervene in the causal structure and set the value of *X* to *x*, what is the probability that *Y* would take the value *y*? For instance, if we were to intervene by giving drugs to a patient, what is the probability that he would recover?
 
 A given problem will also have a set of inputs. These fall into a variety of categories:
 
-- Metaphysical and methodological assumptions: These are general assumptions about the relationship between causal structure and probability. These assumptions function like a probabilistic theory of causation. They tell us, in particular, how causal relationships constrain probabilistic relationships. The main assumptions that we will consider are the *Markov Condition* (MC), the *Minimality Condition*, and the *Faithfulness Condition.*
-- Background assumptions about the causal structure: We may assume that a particular DAG or ADMG describes the causal structure on some set of variables, or assume that the correct graph does or does not include an arrow from *X* to *Y*. In particular, we may have time order information that constrains the possible causal structures. For instance, if we know that *X* concerns a time earlier than *Y*, then we can rule out causal structures in which *Y* causally influences *X*.
-- Observations: Information about the probability distribution P over the variables in $\bV$.
+* Metaphysical and methodological assumptions: These are general assumptions about the relationship between causal structure and probability. These assumptions function like a probabilistic theory of causation. They tell us, in particular, how causal relationships constrain probabilistic relationships. The main assumptions that we will consider are the *Markov Condition* (MC), the *Minimality Condition*, and the *Faithfulness Condition.*
+* Background assumptions about the causal structure: We may assume that a particular DAG or ADMG describes the causal structure on some set of variables, or assume that the correct graph does or does not include an arrow from *X* to *Y*. In particular, we may have time order information that constrains the possible causal structures. For instance, if we know that *X* concerns a time earlier than *Y*, then we can rule out causal structures in which *Y* causally influences *X*.
+* Observations: Information about the probability distribution P over the variables in $\bV$.
 
 In realistic scientific cases, we never directly observe the true probability distribution P over a set of variables. Rather, we observe finite data that approximate the true probability when sample sizes are large enough and observation protocols are well-designed. Since our primary concern is with the philosophical issue of how probabilities determine or constrain causal structure, we will not address these important practical concerns. An answer to a query that can be determined from the true probabilities is said to be *identifiable*. For instance, if we can determine the correct DAG on a variable set $\bV$ from the probability distribution on $\bV$, the DAG is identifiable.
 
@@ -309,20 +308,20 @@ In realistic scientific cases, we never directly observe the true probability di
 
 The most important principle connecting the causal structure on $\bV$, as represented in a graph $\bG$, and the probability distribution P on $\bV$ is the *Markov Condition* (MC). Let us first consider the case where $\bG$ is a DAG. Then P satisfies the *Markov Condition* (MC) relative to $\bG$ if and only it satisfies these three conditions:
 
-| (MC_{Screening_off}) | For every variable *X* in $\bV$, and every set of variables $\bY \subseteq \bV \setminus \DE(X)$, $\PP(X \mid \PA(X) \amp \bY) = \PP(X \mid \PA(X))$. |
-| --- | --- |
-| (MC_{Factorization}) | Let $\bV = \{X_1, X_2 , \ldots ,X_n\}$. Then $\PP(X_1, X_2 , \ldots ,X_n) = \prod_i \PP(X_i \mid \PA(X_i))$. |
-| (MC_{*d*-separation}) | Let $X, Y \in \bV, \bZ \subseteq \bV \setminus \{X, Y\}$. Then $\PP(X, Y \mid \bZ) = \PP(X \mid \bZ) \times \PP(Y \mid \bZ)$ if $\bZ$ *d*-separates *X* and *Y* in $\bG$ (explained below). |
+| (MC<sub>Screening_off</sub>) | For every variable *X* in $\bV$, and every set of variables $\bY \subseteq \bV \setminus \DE(X)$, $\PP(X \mid \PA(X) \amp \bY) = \PP(X \mid \PA(X))$. |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (MC<sub>Factorization</sub>) | Let $\bV = \{X_1, X_2 , \ldots ,X_n\}$. Then $\PP(X_1, X_2 , \ldots ,X_n) = \prod_i \PP(X_i \mid \PA(X_i))$. |
+| (MC<sub>*d*-separation</sub>) | Let $X, Y \in \bV, \bZ \subseteq \bV \setminus \{X, Y\}$. Then $\PP(X, Y \mid \bZ) = \PP(X \mid \bZ) \times \PP(Y \mid \bZ)$ if $\bZ$ *d*-separates *X* and *Y* in $\bG$ (explained below). |
 
 These three conditions are equivalent when $\bG$ is a DAG.
 
 Let us take some time to explain each of these formulations.
 
-MC_{Screening_off} says that the parents of variable *X* screen *X* off from all other variables, except for the descendants of *X*. Given the values of the variables that are parents of *X*, the values of the variables in $\bY$ (which includes no descendants of $X)$, make no further difference to the probability that *X* will take on any given value.
+MC<sub>Screening_off</sub> says that the parents of variable *X* screen *X* off from all other variables, except for the descendants of *X*. Given the values of the variables that are parents of *X*, the values of the variables in $\bY$ (which includes no descendants of $X)$, make no further difference to the probability that *X* will take on any given value.
 
-MC_{Factorization} tells us that once we know the conditional probability distribution of each variable given its parents, $\PP(X_i \mid \PA(X_i))$, we can compute the complete joint distribution over all of the variables. This captures Reichenbach’s idea that probability relations between variables that are not related as cause and effect are nonetheless derived from probability relations between causes and effects.
+MC<sub>Factorization</sub> tells us that once we know the conditional probability distribution of each variable given its parents, $\PP(X_i \mid \PA(X_i))$, we can compute the complete joint distribution over all of the variables. This captures Reichenbach’s idea that probability relations between variables that are not related as cause and effect are nonetheless derived from probability relations between causes and effects.
 
-MC_{*d*-separation} uses the graphical notion of *d*-separation, introduced by Pearl (1988)[^pearl-1988]. Let $X, Y \in \bV, \bZ \subseteq \bV \setminus \{X, Y\}$. As noted above, a path from *X* to *Y* is a sequence of variables $\langle X = X_1 , \ldots ,X_k = Y\rangle$ such that for each $X_i$, $X_{i+1}$, there is either an arrow from $X_i$ to $X_{i+1}$ or an arrow from $X_{i+1}$ to $X_i$ in $\bG$. A variable $X_i , 1 \lt i \lt k$ is a *collider* on the path just in case there is an arrow from $X_{i-1}$ to $X_i$ and from $X_{i+1}$ to $X_i$. That is, $X_i$ is a collider on a path just in case two arrows converge on $X_i$ in the path. $\bZ$ *d*-separates *X* and *Y* just in case every path $\langle X = X_1 , \ldots ,X_k = Y\rangle$ from *X* to *Y* contains at least one variable $X_i$ such that either: (i) $X_i$ is a collider, and no descendant of $X_i$ (including $X_i$ itself) is in $\bZ$; or (ii) $X_i$ is not a collider, and $X_i$ is in $\bZ$. MC_{*d*-separation} states that *d*-separation is sufficient for conditional independence.
+MC<sub>*d*-separation</sub> uses the graphical notion of *d*-separation, introduced by Pearl (1988)[^pearl-1988]. Let $X, Y \in \bV, \bZ \subseteq \bV \setminus \{X, Y\}$. As noted above, a path from *X* to *Y* is a sequence of variables $\langle X = X_1 , \ldots ,X_k = Y\rangle$ such that for each $X_i$, $X_{i+1}$, there is either an arrow from $X_i$ to $X_{i+1}$ or an arrow from $X_{i+1}$ to $X_i$ in $\bG$. A variable $X_i , 1 \lt i \lt k$ is a *collider* on the path just in case there is an arrow from $X_{i-1}$ to $X_i$ and from $X_{i+1}$ to $X_i$. That is, $X_i$ is a collider on a path just in case two arrows converge on $X_i$ in the path. $\bZ$ *d*-separates *X* and *Y* just in case every path $\langle X = X_1 , \ldots ,X_k = Y\rangle$ from *X* to *Y* contains at least one variable $X_i$ such that either: (i) $X_i$ is a collider, and no descendant of $X_i$ (including $X_i$ itself) is in $\bZ$; or (ii) $X_i$ is not a collider, and $X_i$ is in $\bZ$. MC<sub>*d*-separation</sub> states that *d*-separation is sufficient for conditional independence.
 
 Note that MC provides sufficient conditions for variables to be probabilistically independent, conditional on others, but no necessary condition. The Markov Condition entails many of the same screening off relations as Reichenbach’s Common Cause Principle, discussed in Section 2.3 above. Here are some examples:
 
@@ -330,13 +329,13 @@ Note that MC provides sufficient conditions for variables to be probabilisticall
 
 *Figure 5*
 
-In Figure 5, MC implies that *X* screens *Y* off from all of the other variables, and that *W* screens *Z* off from all of the other variables. This is most easily seen from MC_{Screening off}. *W* also screens *T* off from all of the other variables, which is most easily seen from MC_{*d*-separation}. MC does not imply that *T* screens *Y* off from *Z* (or indeed anything from anything). While *Y* and *Z* do have a common cause that screens them off (*W*), not all common causes screen them off (*T* does not have to), and not everything that screens them off is a common cause (*X* screens them off but is not a common cause).
+In Figure 5, MC implies that *X* screens *Y* off from all of the other variables, and that *W* screens *Z* off from all of the other variables. This is most easily seen from MC<sub>Screening off</sub>. *W* also screens *T* off from all of the other variables, which is most easily seen from MC<sub>*d*-separation</sub>. MC does not imply that *T* screens *Y* off from *Z* (or indeed anything from anything). While *Y* and *Z* do have a common cause that screens them off (*W*), not all common causes screen them off (*T* does not have to), and not everything that screens them off is a common cause (*X* screens them off but is not a common cause).
 
 ![a diagram of 3 letters. X and Y both have arrows pointing to Z.](../assets/causation-probabilistic/figure6.svg)
 
 *Figure 6*
 
-In Figure 6, MC entails that *X* and *Y* will be unconditionally independent, but not that they will be independent conditional on *Z*. This is most easily seen from MC_{*d*-separation}.
+In Figure 6, MC entails that *X* and *Y* will be unconditionally independent, but not that they will be independent conditional on *Z*. This is most easily seen from MC<sub>*d*-separation</sub>.
 
 MC is not expected to hold for arbitrary sets of variables $\bV$, even when the graph $\bG$ accurately represents the causal relations among those variables. For example, MC will typically fail in the following kinds of case:
 
@@ -344,24 +343,24 @@ MC is not expected to hold for arbitrary sets of variables $\bV$, even when the 
 2. The variables in $\bV$ are not appropriately distinct. For example, suppose that *X*, *Y*, and *Z* are variables that are probabilistically independent and causally unrelated. Now define $U = X + Y$ and $W = Y + Z$, and let $\bV = \{U, W\}$. Then *U* and *W* will be probabilistically dependent, even though there is no causal relation between them.
 3. MC may fail if the variables are too coarsely grained. Suppose *X*, *Y*, and *Z* are quantitative variables, *Z* is a common cause of *X* and *Y*, and neither *X* nor *Y* causes the other. Suppose we replace *Z* with a coarser variable, $Z'$ indicating only whether *Z* is high or low. Then we would not expect $Z'$ to screen *X* off from *Y*. The value of *X* may well contain information about the value of *Z* beyond what is given by $Z'$, and this may affect the probability of *Y*.
 
-If there are latent common causes, we expect MC_{Screening off} and MC_{Factorization} to fail if we apply them in a naïve way. For example, suppose that the true causal structure on $\bV = \{X, Y, Z\}$ is shown by the ADMG in Figure 7.
+If there are latent common causes, we expect MC<sub>Screening off</sub> and MC<sub>Factorization</sub> to fail if we apply them in a naïve way. For example, suppose that the true causal structure on $\bV = \{X, Y, Z\}$ is shown by the ADMG in Figure 7.
 
 ![a diagram of three letters. X has an arrow to its right pointing to Y which in turn has an arrow to its right to Z; a double headed curved arrow connects X and Z. ](../assets/causation-probabilistic/figure7.svg)
 
 *Figure 7*
 
-*Y* is the only parent of *Z* shown in the graph, and if we try to apply MC_{Screening_off}, it tells us that *Y* should screen *X* off from *Z*. However, we would expect *X* and *Z* to be correlated, even when we condition on *Y*, due to the latent common cause. The problem is that the graph is missing a relevant parent of *Z*, namely the omitted common cause. However, suppose that the probability distribution is such that *if* the latent cause *L* were added, the probability distribution over the expanded set of variables would satisfy MC with respect to the resulting DAG. Then it turns out that the probability distribution will *still* satisfy MC_{*d*-separation} with respect to the ADMG of Figure 8. This requires us to expand the definition of *d*-separation to include paths with double-headed arrows. For instance, *Z* is a collider on the path $Y \rightarrow Z \leftrightarrow X$ (since *Z* has two arrows pointing into it), but *X* is not a collider on the path $Y \leftarrow X \leftrightarrow Z$. Thus we will say that a probability distribution P satisfies the Markov Condition relative to an ADMG just in case it satisfies MC_{*d*-separation}.
+*Y* is the only parent of *Z* shown in the graph, and if we try to apply MC<sub>Screening_off</sub>, it tells us that *Y* should screen *X* off from *Z*. However, we would expect *X* and *Z* to be correlated, even when we condition on *Y*, due to the latent common cause. The problem is that the graph is missing a relevant parent of *Z*, namely the omitted common cause. However, suppose that the probability distribution is such that *if* the latent cause *L* were added, the probability distribution over the expanded set of variables would satisfy MC with respect to the resulting DAG. Then it turns out that the probability distribution will *still* satisfy MC<sub>*d*-separation</sub> with respect to the ADMG of Figure 8. This requires us to expand the definition of *d*-separation to include paths with double-headed arrows. For instance, *Z* is a collider on the path $Y \rightarrow Z \leftrightarrow X$ (since *Z* has two arrows pointing into it), but *X* is not a collider on the path $Y \leftarrow X \leftrightarrow Z$. Thus we will say that a probability distribution P satisfies the Markov Condition relative to an ADMG just in case it satisfies MC<sub>*d*-separation</sub>.
 
 Both SGS 2000 and Pearl 2009 contain statements of a principle called the *Causal Markov Condition* (CMC), but they mean different things. In Pearl’s formulation, CMC is just a statement of a mathematical theorem: Pearl and Verma (1991) prove if each variable in $\bV$ is a deterministic product of its parents in $\bV$, together with an error term; and the errors are probabilistically independent of each other; then the probability distribution on $\bV$ will satisfy MC with respect to the DAG $\bG$. Pearl interprets this result in the following way: Macroscopic systems, he believes, are deterministic. In practice, however, we never have access to all of the causally relevant variables affecting a macroscopic system. But if we include enough variables in our model so that the excluded variables are probabilistically independent of one another, then our model will satisfy the MC, and we will have a powerful set of analytic tools for studying the system. Thus MC characterizes a point at which we have constructed a useful approximation of the complete system.
 
-In SGS 2000, the CMC has more the status of an empirical posit. If $\bV$ is set of macroscopic variables that are well-chosen, meaning that they are free from the sorts of defects described in points (ii) and (iii) above; $\bG$ is a graph representing the causal structure on $\bV$; and P is the objective probability distribution resulting from this causal structure; then P can be expected to satisfy MC relative to $\bG$. More precisely, P will satisfy all three versions of MC if $\bG$ is a directed acyclic graph, and P will satisfy MC_{*d*-separation} if $\bG$ is an ADMG with double-headed arrows. SGS defend this empirical posit in two different ways:
+In SGS 2000, the CMC has more the status of an empirical posit. If $\bV$ is set of macroscopic variables that are well-chosen, meaning that they are free from the sorts of defects described in points (ii) and (iii) above; $\bG$ is a graph representing the causal structure on $\bV$; and P is the objective probability distribution resulting from this causal structure; then P can be expected to satisfy MC relative to $\bG$. More precisely, P will satisfy all three versions of MC if $\bG$ is a directed acyclic graph, and P will satisfy MC<sub>*d*-separation</sub> if $\bG$ is an ADMG with double-headed arrows. SGS defend this empirical posit in two different ways:
 
 1. Empirically, it seems that a great many systems do in fact satisfy MC.
 2. Many of the methods that are in fact used to detect causal relationships tacitly presuppose the MC. In particular, the use of randomized trials presupposes a special case of the MC. Suppose that an experimenter determines randomly which subjects will receive treatment with a drug $(D = 1)$ and which will receive a placebo $(D = 0)$, and that under this regimen, treatment is probabilistically correlated with recovery (*R*). The effect of randomization is to eliminate all of the parents of *D*, so MC tells us that if *R* is not a descendant of *D*, then *R* and *D* should be probabilistically independent. If we do not make this assumption, how can we infer from the experiment that *D* is a cause of *R*?
 
 Cartwright (1993, 2007: chapter 8) has argued that MC need not hold for genuinely indeterministic systems. Hausman and Woodward (1999, 2004) attempt to defend MC for indeterministic systems.
 
-A causal model that comprises a DAG and a probability distribution that satisfies MC is called a *causal Bayes net* (CBN). A causal model incorporating an ADMG and probability distribution satisfying MC_{*d*-separation} is called a *semi-Markov causal model* (SMCM).
+A causal model that comprises a DAG and a probability distribution that satisfies MC is called a *causal Bayes net* (CBN). A causal model incorporating an ADMG and probability distribution satisfying MC<sub>*d*-separation</sub> is called a *semi-Markov causal model* (SMCM).
 
 ### 3.4 The Minimality and Faithfulness Conditions
 
@@ -404,9 +403,9 @@ If we don’t have information about time ordering, or other substantive assumpt
 
 Consider two simple examples involving three variables $\{X, Y, Z\}$. Suppose our probability distribution has the following properties:
 
-- *X* and *Y* are dependent unconditionally, and conditional on *Z*
-- *Y* and *Z* are dependent unconditionally, and conditional on *X*
-- *X* and *Z* are dependent unconditionally, but independent conditional on *Y*
+* *X* and *Y* are dependent unconditionally, and conditional on *Z*
+* *Y* and *Z* are dependent unconditionally, and conditional on *X*
+* *X* and *Z* are dependent unconditionally, but independent conditional on *Y*
 
 Then the Markov equivalence class is:
 
@@ -416,17 +415,17 @@ We cannot determine from the probability distribution, together with MC and Fait
 
 On the other hand, suppose the probability distribution is as follows:
 
-- *X* and *Y* are dependent unconditionally, and conditional on *Z*
-- *Y* and *Z* are dependent unconditionally, and conditional on *X*
-- *X* and *Z* are independent unconditionally, but dependent conditional on *Y*
+* *X* and *Y* are dependent unconditionally, and conditional on *Z*
+* *Y* and *Z* are dependent unconditionally, and conditional on *X*
+* *X* and *Z* are independent unconditionally, but dependent conditional on *Y*
 
 Then the Markov equivalence class is:
 
 $$X \rightarrow Y \leftarrow Z$$
 
-Note that the first probability distribution on $\{X, Y, Z\}$ is that characterized by Reichenbach’s Common Cause Principle. The second distribution reverses the relations between *X* and *Z*: they are unconditionally *independent* and conditionally *dependent*. Contrary to Reichenbach, it is actually the latter pattern of dependence relations that is most useful for orienting the causal arrows in the graph. In the last causal structure shown, *Y* is a collider on the path from *X* to *Z*. MC_{*d*-separation} implies that colliders give rise to distinctive conditional independence relations, while all three types of non-collider give rise to the same conditional independence relations. Many of the algorithms that have been developed for inferring causal structure from probabilities work by searching for colliders (see, e.g., SGS 2000: Chapter 5).
+Note that the first probability distribution on $\{X, Y, Z\}$ is that characterized by Reichenbach’s Common Cause Principle. The second distribution reverses the relations between *X* and *Z*: they are unconditionally *independent* and conditionally *dependent*. Contrary to Reichenbach, it is actually the latter pattern of dependence relations that is most useful for orienting the causal arrows in the graph. In the last causal structure shown, *Y* is a collider on the path from *X* to *Z*. MC<sub>*d*-separation</sub> implies that colliders give rise to distinctive conditional independence relations, while all three types of non-collider give rise to the same conditional independence relations. Many of the algorithms that have been developed for inferring causal structure from probabilities work by searching for colliders (see, e.g., SGS 2000: Chapter 5).
 
-The identifiability results discussed so far all assume that the correct causal graph is a DAG. However, it is common that latent variables will be present, and even more common that we might wish to allow for the possibility of latent variables (whether they are actually there or not). If we allow that the correct causal graph may contain double-headed arrows, we can still apply MC_{*d*-separation}, and ask which graphs imply the same sets of conditional independence relations. The Markov equivalence class will be larger than it was when we did not allow for latent variables. For instance, given the last set of probability relations described above, the graph
+The identifiability results discussed so far all assume that the correct causal graph is a DAG. However, it is common that latent variables will be present, and even more common that we might wish to allow for the possibility of latent variables (whether they are actually there or not). If we allow that the correct causal graph may contain double-headed arrows, we can still apply MC<sub>*d*-separation</sub>, and ask which graphs imply the same sets of conditional independence relations. The Markov equivalence class will be larger than it was when we did not allow for latent variables. For instance, given the last set of probability relations described above, the graph
 
 $$X \rightarrow Y \leftarrow Z$$
 
@@ -440,7 +439,7 @@ is also possible, as are several others.
 
 A conditional probability such as $\PP(Y = y \mid X = x)$ gives us the probability that *Y* will take the value *y*, given that *X* has been *observed* to take the value *x*. Often, however, we are interested in predicting the value of *Y* that will result if we *intervene* to set the value of *X* equal to some particular value *x*. Pearl writes $\PP(Y = y \mid \do(X = x))$ to characterize this probability. What is the difference between observation and intervention? When we merely observe the value that a variable takes, we are learning about the value of the variable when it is caused in the normal way, as represented in our causal model. Information about the value of the variable will also provide us with information about its causes, and about other effects of those causes. However, when we intervene, we override the normal causal structure, forcing a variable to take a value it might not have taken if the system were left alone. The value of the variable is determined completely by our intervention, the causal influence of the other variables being completely overridden. Graphically, we can represent the effect of this intervention by eliminating the arrows directed into the variables intervened upon. Such an intervention is sometimes described as ‘breaking’ those arrows.
 
-A causal model can be used to predict the effects of such an intervention. Suppose we have a causal model in which the probability distribution P satisfies MC on the causal DAG $\bG$ over the variable set $\bV = \{X_1, X_2 ,\ldots ,X_n\}$. The most useful version of MC for thinking about interventions is MC_{Factorization} (see Section 3.3), which tells us:
+A causal model can be used to predict the effects of such an intervention. Suppose we have a causal model in which the probability distribution P satisfies MC on the causal DAG $\bG$ over the variable set $\bV = \{X_1, X_2 ,\ldots ,X_n\}$. The most useful version of MC for thinking about interventions is MC<sub>Factorization</sub> (see Section 3.3), which tells us:
 
 $$\PP(X_1, X_2 , \ldots ,X_n) = \prod_i \PP(X_i \mid \PA(X_i))$$
 
@@ -456,7 +455,7 @@ This treatment of interventions has been expanded in a number of directions. The
 
 Causal modeling is a burgeoning area of research. This entry has largely ignored work on computational methods, as well as applications of the tools discussed here. Rather, the focus has been on the conceptual underpinnings of recent programs in causal modeling, with special attention to the connection between causation and probability. It has also focused on what it possible to learn about causation “in principle” on the basis of probabilities, while ignoring the practical problems of making causal inferences on the basis of finite data samples (which inevitably deviate from the true probabilities).
 
-The entry on Causal Models covers all of the material in this section in greater detail. The most important works surveyed in this section are Pearl 2009 and Spirtes, Glymour, & Scheines 2000. Pearl 2010 is a short overview of Pearl’s program, and Pearl et al. 2016 is a longer overview. The latter, in particular, assumes relatively little technical background. Scheines 1997 and the Introduction of Glymour & Cooper 1999 are accessible introductions to the SGS program. Neapolitan 2004 is a text book that treats Bayes nets in causal and noncausal contexts. Neapolitan & Jiang 2016 is a short overview of this topic. Hausman 1999, Glymour 2009, Hitchcock 2009, and Eberhardt 2017 are short overviews that cover some of the topics raised in this section. The entry on causation and manipulability contains extensive discussion of interventions, and some discussion of causal models.
+The entry on Causal Models covers all of the material in this section in greater detail. The most important works surveyed in this section are Pearl 2009 and Spirtes, Glymour, & Scheines 2000. Pearl 2010 is a short overview of Pearl’s program, and Pearl et al. 2016 is a longer overview. The latter, in particular, assumes relatively little technical background. Scheines 1997 and the Introduction of Glymour & Cooper 1999 are accessible introductions to the SGS program. Neapolitan 2004 is a text book that treats Bayes nets in causal and noncausal contexts. Neapolitan & Jiang 2016 is a short overview of this topic. Hausman 1999, Glymour 2009, Hitchcock 2009, and Eberhardt 2017 are short overviews that cover some of the topics raised in this section. The entry on [causation and manipulability](../c/causation-mani.md) contains extensive discussion of interventions, and some discussion of causal models.
 
 ## 4. Actual Causation
 
@@ -530,9 +529,9 @@ Intuitively, this is what is going on: If $X = x^*$ is an actual cause of $Y = y
 
 Let’s see how this account handles the problem cases from section 4.2. For the example of preemption, we will use the following variables:
 
-- $\ST_0= 1$ if Suzy throws, 0 if not
-- $\BT_1= 1$ if Billy throws, 0 if not
-- $\BS_2 = 1$ if the bottle shatters, 0 if not
+* $\ST_0= 1$ if Suzy throws, 0 if not
+* $\BT_1= 1$ if Billy throws, 0 if not
+* $\BS_2 = 1$ if the bottle shatters, 0 if not
 
 The subscripts indicate the relative times of the events, with larger numbers corresponding to later times. The actual values of the variables are $\ST_0= 1$, $\BT_1= 0$, and $\BS_2= 1$. The probabilities are:
 
@@ -552,11 +551,11 @@ Holding fixed that Billy doesn’t throw, Suzy’s throw raises the probability 
 
 To treat the case of fizzling from Section 4.2, let
 
-- $\ST_0= 1$ if Suzy throws, 0 if not
-- $\BT_0= 1$ if Billy throws, 0 if not
-- $\SH_1= 1$ if Suzy’s rock hits the bottle, 0 if not
-- $\BH_1= 1$ if Billy’s rock hits the bottle, 0 if not
-- $\BS_2= 1$ if the bottle shatters, 0 if not
+* $\ST_0= 1$ if Suzy throws, 0 if not
+* $\BT_0= 1$ if Billy throws, 0 if not
+* $\SH_1= 1$ if Suzy’s rock hits the bottle, 0 if not
+* $\BH_1= 1$ if Billy’s rock hits the bottle, 0 if not
+* $\BS_2= 1$ if the bottle shatters, 0 if not
 
 The actual values are $\ST_0= 1$, $\BT_0= 1$, $\SH_1= 1$, $\BH_1= 0$, and $\BS_2= 1$. The probabilities are:
 
@@ -598,7 +597,7 @@ Note that this treatment of fizzling requires that we include variables for whet
 
 While this section describes some success stories, it is safe to say that no analysis of actual causation is widely believed to perfectly capture all of our pre-theoretic intuitions about hypothetical cases. Indeed, it is not clear that these intuitions form a coherent set, or that they are perfectly tracking objective features of the world. Glymour et al. (2010) raise a number of challenges to the general project of trying to provide an analysis of actual causation.
 
-The anthologies Collins et al. 2004 and Dowe & Noordhof 2004 contain a number of essays on topics related to the discussion of this section. Hitchcock 2004b has an extended discussion of the problem posed by fizzlers. Hitchcock 2015 is an overview of Lewis’s work on causation. The entry for counterfactual theories of causation discusses Lewis’s work, and counterfactual theories of causation more generally.
+The anthologies Collins et al. 2004 and Dowe & Noordhof 2004 contain a number of essays on topics related to the discussion of this section. Hitchcock 2004b has an extended discussion of the problem posed by fizzlers. Hitchcock 2015 is an overview of Lewis’s work on causation. The entry for [counterfactual theories of causation](../c/causation-counterfactual.md) discusses Lewis’s work, and counterfactual theories of causation more generally.
 
 ## References（引用注释）
 
@@ -606,22 +605,18 @@ The anthologies Collins et al. 2004 and Dowe & Noordhof 2004 contain a number of
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-probabilistic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/causation-probabilistic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=causation-probabilistic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/causation-probabilistic/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-probabilistic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-probabilistic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-probabilistic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/causation-probabilistic/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Causal Analysis and Theory in Practice](http://causality.cs.ucla.edu/blog/)
-- [Causality](http://bayes.cs.ucla.edu/BOOK-2K/), web page on Judea Pearl’s book.
-- [The Tetrad Project](http://www.phil.cmu.edu/projects/tetrad/)
-- [The Carnegie Mellon Curriculum on Causal and Statistical Reasoning](http://www.phil.cmu.edu/projects/csr/)
+* [Causal Analysis and Theory in Practice](http://causality.cs.ucla.edu/blog/)
+* [Causality](http://bayes.cs.ucla.edu/BOOK-2K/), web page on Judea Pearl’s book.
+* [The Tetrad Project](http://www.phil.cmu.edu/projects/tetrad/)
+* [The Carnegie Mellon Curriculum on Causal and Statistical Reasoning](http://www.phil.cmu.edu/projects/csr/)
 
 ## Related Entries
 
-causal models | causation: and manipulability | causation: backward | causation: counterfactual theories of | causation: the metaphysics of | determinism: causal | events | facts | Hume, David | Kant, Immanuel: and Hume on causality | probability, interpretations of | properties | quantum theory: the Einstein-Podolsky-Rosen argument in | Reichenbach, Hans | Reichenbach, Hans: common cause principle | Salmon, Wesley | scientific explanation: 20th century theories | Simpson’s paradox
+[causal models](../c/causal-models.md) | [causation: and manipulability](../c/causation-mani.md) | [causation: backward](../c/causation-backwards.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [determinism: causal](../d/determinism-causal.md) | [events](../e/events.md) | [facts](../f/facts.md) | [Hume, David](../h/hume.md) | [Kant, Immanuel: and Hume on causality](../k/kant-hume-causality.md) | [probability, interpretations of](../p/probability-interpret.md) | [properties](../p/properties.md) | [quantum theory: the Einstein-Podolsky-Rosen argument in](../q/qt-epr.md) | [Reichenbach, Hans](../r/reichenbach.md) | [Reichenbach, Hans: common cause principle](../p/physics-Rpcc.md) | [Salmon, Wesley](../w/wesley-salmon.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [Simpson’s paradox](../p/paradox-simpson.md)
 
 ### Acknowledgments
 

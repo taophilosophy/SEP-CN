@@ -1,4 +1,5 @@
 # Feminist Philosophy of Religion
+
 **First published Mon Mar 14, 2005; substantive revision Mon Jun 16, 2025**
 
 *Frankenberry, Nancy, Rubenstein, Mary-Jane*
@@ -237,21 +238,17 @@ Finally, theorization of the meaning of “religion” in feminist philosophy of
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-religion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminist-religion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminist-religion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminist-religion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminist-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminist-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminist-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Journal of Feminist Studies in Religion](http://www.fsrinc.org/about-jfsr/), Harvard University.
-- [Hypatia: Journal of Feminist Philosophy](http://hypatiaphilosophy.org).
-- [Feminist Theory Website](http://www.cddc.vt.edu/feminism/enin.html), maintained by Kristin Switala (University of Tennessee at Chattanooga).
+* [Journal of Feminist Studies in Religion](http://www.fsrinc.org/about-jfsr/), Harvard University.
+* [Hypatia: Journal of Feminist Philosophy](http://hypatiaphilosophy.org).
+* [Feminist Theory Website](http://www.cddc.vt.edu/feminism/enin.html), maintained by Kristin Switala (University of Tennessee at Chattanooga).
 
 ## Related Entries
 
-feminist philosophy, approaches: psychoanalytic philosophy | feminist philosophy, interventions: epistemology and philosophy of science | God: and other ultimates | panentheism | process theism | religion: concept of | religion: epistemology of
+[feminist philosophy, approaches: psychoanalytic philosophy](../f/feminism-psychoanalysis.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [God: and other ultimates](../g/god-ultimates.md) | [panentheism](../p/panentheism.md) | [process theism](../p/process-theism.md) | [religion: concept of](../c/concept-religion.md) | [religion: epistemology of](../r/religion-epistemology.md)
 
 [^adams-2022]: Adams, Carol J. and Lori Gruen (eds.), 2022, *Ecofeminism: Feminist Intersections with Other Animals and the Earth*, 2nd edition, New York: Bloomsbury.
 

@@ -1,4 +1,5 @@
 # Arabic and Islamic Philosophy of Language and Logic
+
 **First published Wed Jul 23, 2008; substantive revision Mon Nov 11, 2013**
 
 *Street, Tony, Germann, Nadja*
@@ -330,7 +331,7 @@ Early in his presentation, Avicenna considered whether the absolute e-propositio
 He offered an ecthetic proof for the conversion (Avicenna *Ishârât* [1971] 330; Avicenna *Najât* [1985] 44). And he proved the conversion of the necessity e-proposition:
 
 > (2) “No *J* is possibly *B*” converts to “no *B* is possibly *J*.”
-
+>
 > **Text 18**. The universal negative necessity proposition converts as itself, that is, as a universal negative necessity. If necessarily no *B* is *A*, then necessarily no *A* is *B*; were that not the case, then possibly a given *A* is *B*—let that be *J*, such that at a given moment what has become A will have become *B*, so that it will be *B* and *A*, so that that *B* is an *A*; this is impossible. (Avicenna *Najât* [1985] 44–45)
 
 Avicenna shifted on whether the necessity a- and i-propositions convert to absolute i-propositions (Avicenna *Najât* [1985] 45), or to possibility i-propositions; his later position is that they convert as possibility i-propositions (Avicenna *Ishârât* [1971] 335–336).
@@ -340,7 +341,7 @@ Avicenna shifted on whether the necessity a- and i-propositions convert to absol
 Avicenna rejected the conversion of the possibility e-proposition (“no *J* is necessarily *B*”) with the same counter-example used to reject absolute e-conversion (“no man is necessarily laughing”). And he argued for the conversion of the possibility a- and i-propositions as i-propositions:
 
 > (4) “Every *J* is possibly *B*” and “some *J* is possibly *B*” convert to “some *B* is possibly *J*.”
-
+>
 > **Text 19**. If “every *J* is possibly *B*” or “some *J* is possibly *B*”, then “some *B* is possibly *J*” (as a one-sided possibility proposition); were that not the case, then no *B* is possibly J, which as you know amounts to “necessarily no *B* is *J*”, which converts to “necessarily no *J* is *B*”; this is absurd. (Avicenna *Ishârât* [1971] 339ff.)
 
 Notice that the proof for necessity e-conversion depends on possibility i-conversion, and the proof for possibility i-conversion on necessity e-conversion. Alternative proofs could be proposed; for e-conversion, for example, one could argue that “no *J* is possibly *B*” converts to “no *B* is possibly *J*”, if not, then “some *B* is possibly *J*”, but this with the first proposition produces by Ferio “some *J* is not possibly *J*”, which is absurd. This proof is open to Avicenna, given that he took first-figure syllogisms with a possibility proposition as its minor premise to be perfect, or nearly so; this syllogistic mix was rejected by most later logicians, along with the other proofs.
@@ -400,7 +401,7 @@ The Maragha logicians—whose work included the compositions on logic most frequ
 Kâtibî further modified Khûnajî's reading to limit propositions with essentialist subjects to those with self-consistent subjects. In the *Shamsiyya*, in consequence, the externalist and essentialist readings are taken to be of the same status, which is to say, all and only the inferences provable in one reading are provable in the other. On the conversions in question, Kâtibî held:
 
 > | (1) | “Every *J* is at least once *B*” converts as “some *B* is at least once *J*”; |
-> | --- | --- |
+> | --- | ----------------------------------------------------------------------------- |
 > | (2\*) | “No *J* is possibly *B*” converts as “no *B* is ever *J*”; |
 > | (3\*\*) | “Every *J* is necessarily *B*” converts as “some *B* is at least once *J* while *B*”; |
 > | (4\*) | “Every *J* is possibly *B*” has no provable converse. |
@@ -415,28 +416,24 @@ Tahtânî, writing in the early fourteenth century, looked back over the efforts
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-language). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-language/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-language&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/arabic-islamic-language/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-language" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-language/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-language&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/arabic-islamic-language/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Islamic Philosophy Online](http://www.muslimphilosophy.com/).
-- [Medieval Logic and Philosophy](http://www.pvspade.com/Logic/), maintained by Paul Vincent Spade (Indiana University)
-- [Max van Berchem Foundation](http://www.maxvanberchem.org/en/scientific-activities/projects/?a=101).
-- Wilfrid Hodges' papers and talk slides on Avicenna:
-- 2009, “[Ibn Sînâ on analysis: 1. Proof search. Or: Abstract state machines as a tool for the history of logic](http://wilfridhodges.co.uk/arabic05.pdf)”.
-- 2011a, “[A note: Ibn Sînâ on the subject of logic](http://wilfridhodges.co.uk/arabic14.pdf)”.
-- 2011b, “[Ibn Sînâ: analysis with modal syllogisms](http://wilfridhodges.co.uk/arabic16.pdf)”.
-- 2011c, “[Ibn Sînâ's explanation of reductio ad absurdum](http://wilfridhodges.co.uk/arabic15.pdf)”.
-- 2012a, “[What would count as Ibn Sînâ having a first order logic?](http://wilfridhodges.co.uk/arabic17.pdf)”.
-- 2012b, “[Ibn Sînâ's modal logic](http://wilfridhodges.co.uk/arabic20a.pdf)”. See [Hodges' home page](http://wilfridhodges.co.uk/) for translations of Avicenna and other papers on Arabic Logic.
+* [Islamic Philosophy Online](http://www.muslimphilosophy.com/).
+* [Medieval Logic and Philosophy](http://www.pvspade.com/Logic/), maintained by Paul Vincent Spade (Indiana University)
+* [Max van Berchem Foundation](http://www.maxvanberchem.org/en/scientific-activities/projects/?a=101).
+* Wilfrid Hodges' papers and talk slides on Avicenna:
+* 2009, “[Ibn Sînâ on analysis: 1. Proof search. Or: Abstract state machines as a tool for the history of logic](http://wilfridhodges.co.uk/arabic05.pdf)”.
+* 2011a, “[A note: Ibn Sînâ on the subject of logic](http://wilfridhodges.co.uk/arabic14.pdf)”.
+* 2011b, “[Ibn Sînâ: analysis with modal syllogisms](http://wilfridhodges.co.uk/arabic16.pdf)”.
+* 2011c, “[Ibn Sînâ's explanation of reductio ad absurdum](http://wilfridhodges.co.uk/arabic15.pdf)”.
+* 2012a, “[What would count as Ibn Sînâ having a first order logic?](http://wilfridhodges.co.uk/arabic17.pdf)”.
+* 2012b, “[Ibn Sînâ's modal logic](http://wilfridhodges.co.uk/arabic20a.pdf)”. See [Hodges' home page](http://wilfridhodges.co.uk/) for translations of Avicenna and other papers on Arabic Logic.
 
 ## Related Entries
 
-al-Farabi | al-Ghazali | al-Kindi | al-razi | arabic-islamic-kalam | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotle, General Topics: categories | Aristotle, General Topics: logic | categories: ancient | categories: medieval theories of | demonstration: medieval theories of | essential vs. accidental properties | Hegel, Georg Wilhelm Friedrich: dialectics | ibn-matta | Ibn Bâjja [Avempace] | Ibn Gabirol, Solomon [Avicebron] | Ibn Khaldun | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Ibn Taymiyya | logic: modal | syllogism: medieval theories of
+[al-Farabi](../a/al-farabi.md) | [al-Ghazali](../a/al-ghazali.md) | [al-Kindi](../a/al-kindi.md) | al-razi | arabic-islamic-kalam | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | categories: ancient | [categories: medieval theories of](../m/medieval-categories.md) | [demonstration: medieval theories of](../d/demonstration-medieval.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | ibn-matta | [Ibn Bâjja \[Avempace\]](../i/ibn-bajja.md) | [Ibn Gabirol, Solomon \[Avicebron\]](../i/ibn-gabirol.md) | Ibn Khaldun | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Ibn Taymiyya](../i/ibn-taymiyya.md) | [logic: modal](../l/logic-modal.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md)
 
 ## Notes（原文脚注）
 

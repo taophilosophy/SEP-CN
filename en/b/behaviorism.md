@@ -1,4 +1,5 @@
 # Behaviorism
+
 **First published Fri May 26, 2000; substantive revision Fri Jan 13, 2023**
 
 *Graham, George*
@@ -169,20 +170,16 @@ Skinner’s vantage point on or special contribution to behaviorism mates the sc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=behaviorism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/behaviorism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=behaviorism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/behaviorism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=behaviorism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/behaviorism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=behaviorism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/behaviorism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Association for Behavior Analysis International](http://www.abainternational.org/)
-- [Twin Oaks Community, Virginia](http://www.twinoaks.org/)
+* [Association for Behavior Analysis International](http://www.abainternational.org/)
+* [Twin Oaks Community, Virginia](http://www.twinoaks.org/)
 
 ## Related Entries
 
-cognitive science | connectionism | functionalism | innateness: and contemporary theories of cognition | qualia | zombies
+[cognitive science](../c/cognitive-science.md) | [connectionism](../c/connectionism.md) | [functionalism](../f/functionalism.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [qualia](../q/qualia.md) | [zombies](../z/zombies.md)
 
 [^ainslie-2001]: Ainslie, G., 2001. *Breakdown of Will*, Cambridge: Cambridge University Press.
 

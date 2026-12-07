@@ -2,7 +2,7 @@
 
 > （《causal-models》词条补充材料，源：plato.stanford.edu/entries/causal-models/axiomatization.html）
 
-#### Supplement to Causal Models
+## Supplement to Causal Models
 
 ## Supplement 1. Briggs’ Axiomatization
 
@@ -10,11 +10,11 @@ Briggs’ (2012) axiomatization of structural counterfactuals includes two infer
 
 Notation:
 
-- Greek letters *φ* , *ψ*, and *θ* stand for arbitrary propositions
-- Italicized Roman letters *A*, *B* and *C* stand for Boolean propositions
-- Boldface Roman letters $\bA$, $\bB$, and $\bC$ stand for conjunctions of atomic propositions in which no two conjuncts mention the same variable
-- Italicized letter *V*, with or without a subscript, stands for a variable; and italicized lowercase *v*, with or without a subscript, stands for the value of a variable
-- $\bot$ is a propositional constant representing a proposition that is always false
+* Greek letters *φ* , *ψ*, and *θ* stand for arbitrary propositions
+* Italicized Roman letters *A*, *B* and *C* stand for Boolean propositions
+* Boldface Roman letters $\bA$, $\bB$, and $\bC$ stand for conjunctions of atomic propositions in which no two conjuncts mention the same variable
+* Italicized letter *V*, with or without a subscript, stands for a variable; and italicized lowercase *v*, with or without a subscript, stands for the value of a variable
+* $\bot$ is a propositional constant representing a proposition that is always false
 
 Inference Rules:
 

@@ -1,4 +1,5 @@
 # Faith
+
 **First published Wed Jun 23, 2010; substantive revision Sat Dec 9, 2023**
 
 *Bishop, John, McKaughan, Daniel J.*
@@ -11,10 +12,10 @@ This entry will focus on religious faith as paradigmatic—or, rather, it will f
 
 Philosophical reflection on theistic religious faith has produced markedly different accounts or models of its nature. This entry organizes discussion of accounts or models of faith around key components that feature in such accounts—with varying emphases, and with varying views about how these components relate to one another. These components are the *cognitive*, the *affective*, the *evaluative*, and the *practical* (volitional, actional and behavioural). Models of faith may also be usefully categorized according to further principles, including
 
-- how the model relates faith as a state to the actional components associated with faith;
-- whether the model takes the object of faith to be exclusively propositional (e.g., faith that such and such) or not (e.g., faith in persons or ideals);
-- the type of epistemology with which the model is associated—whether it is broadly ‘internalist’ or ‘externalist’, ‘evidentialist’ or ‘fideist’;
-- whether the model is necessarily restricted to theistic religious faith, or may extend beyond it.
+* how the model relates faith as a state to the actional components associated with faith;
+* whether the model takes the object of faith to be exclusively propositional (e.g., faith that such and such) or not (e.g., faith in persons or ideals);
+* the type of epistemology with which the model is associated—whether it is broadly ‘internalist’ or ‘externalist’, ‘evidentialist’ or ‘fideist’;
+* whether the model is necessarily restricted to theistic religious faith, or may extend beyond it.
 
 The entry proceeds dialectically, with later sections presupposing the earlier discussion. The section headings are as follows:
 
@@ -212,20 +213,16 @@ Some may nevertheless argue that an existentially vital faith that grounds hope 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=faith). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/faith/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=faith&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/faith/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=faith" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/faith/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=faith&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/faith/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Jackson, E., “[Faith: Contemporary Perspectives](https://iep.utm.edu/faith-contemporary-perspectives/)” and Swindal, J., “[Faith: Historical Perspectives](https://iep.utm.edu/faith-re/)”, *The Internet Encyclopedia of Philosophy*.
-- Pope, H., 1909, “[Faith](http://www.newadvent.org/cathen/05752c.htm)”, in *The Catholic Encyclopedia*, New York: Robert Appleton Company.
+* Jackson, E., “[Faith: Contemporary Perspectives](https://iep.utm.edu/faith-contemporary-perspectives/)” and Swindal, J., “[Faith: Historical Perspectives](https://iep.utm.edu/faith-re/)”, *The Internet Encyclopedia of Philosophy*.
+* Pope, H., 1909, “[Faith](http://www.newadvent.org/cathen/05752c.htm)”, in *The Catholic Encyclopedia*, New York: Robert Appleton Company.
 
 ## Related Entries
 
-Aquinas, Thomas | belief | Christian theology, philosophy and | fideism | James, William | Kierkegaard, Søren | pragmatic arguments and belief in God | religion: and science | religion: epistemology of | religion: philosophy of | trust
+[Aquinas, Thomas](../a/aquinas.md) | [belief](../b/belief.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [fideism](../f/fideism.md) | [James, William](../j/james.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [pragmatic arguments and belief in God](../p/pragmatic-belief-god.md) | [religion: and science](../r/religion-science.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religion: philosophy of](../p/philosophy-religion.md) | [trust](../t/trust.md)
 
 ### Acknowledgments
 

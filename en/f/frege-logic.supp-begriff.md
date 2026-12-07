@@ -2,7 +2,7 @@
 
 > （《frege-logic》词条补充材料，源：plato.stanford.edu/entries/frege-logic/supp-begriff.html）
 
-#### Supplement to Frege’s Logic
+## Supplement to Frege’s Logic
 
 ## The Supposed Contradiction in *Begriffsschrift*
 

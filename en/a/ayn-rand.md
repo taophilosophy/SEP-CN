@@ -1,4 +1,5 @@
 # Ayn Rand
+
 **First published Tue Jun 8, 2010; substantive revision Wed Nov 4, 2026**
 
 *Badhwar, Neera K., Long, Roderick T.*
@@ -17,7 +18,7 @@ In her own words, her philosophy,
 
 Capitalism, “the unknown ideal”, is the only political-economic system compatible with this philosophy because it is the only system based on respect for human beings as ends in themselves. The free-market libertarian political movement, though largely disowned by Rand, drew—and draws—great inspiration from her moral defense of the minimal state, that is, the state whose only *raison d’être* is protection of individual rights.
 
-Whereas Rand’s ideas and mode of presentation make Rand popular with many non-academics, they lead to the opposite outcome with many academics. She developed some of her views in response to questions from her readers, but seldom took the time to defend them against possible objections or to reconcile them with the views expressed in her novels or even in other essays or interviews (see, for example, her evolving views of charity below). Her philosophical essays lack the self-critical, detailed style of analytic philosophy. Her polemical style, often contemptuous tone, and the dogmatism and cult-like behavior of many of her fans also suggest that her work is not worth taking seriously.[^note-2] Further, understanding her views requires reading her fiction, but her fiction is not to everyone’s taste. It does not help that she often dismisses other philosophers’ views on the basis of cursory readings and conversations with a few philosophers and with her young philosophy student acolytes. Some contemporary philosophers return the compliment by dismissing her work contemptuously on the basis of hearsay. Another problem is that, as Gregory Salmieri points out, “the context and values she assumes are unfamiliar, as are her methods of argument and analysis” (ch. 3, 2016). But even many who find her conclusions and her criticisms of contemporary culture, morality, and politics original and insightful acknowledge that her arguments too often give short shrift to possible objections, and that she makes conflicting statements on the same issue without acknowleding the conflict. It is not surprising, then, that she is either mentioned only in passing, or not mentioned at all, in the entries that discuss current philosophical thought about virtue ethics, egoism, rights, libertarianism, or markets. (See Nozick’s political philosophy.) Nevertheless, Rand’s work is increasingly the subject of discussion in academic books and high school and college courses. In the last fifteen years or so, the scholarship on Rand’s philosophy has also become deeper and more comprehensive, incorporating not only her esssays but also her fiction and her correspondence and diary notes. We present her views, and the main defenses and criticisms of them, in the relevant sections of this entry.
+Whereas Rand’s ideas and mode of presentation make Rand popular with many non-academics, they lead to the opposite outcome with many academics. She developed some of her views in response to questions from her readers, but seldom took the time to defend them against possible objections or to reconcile them with the views expressed in her novels or even in other essays or interviews (see, for example, her evolving views of charity below). Her philosophical essays lack the self-critical, detailed style of analytic philosophy. Her polemical style, often contemptuous tone, and the dogmatism and cult-like behavior of many of her fans also suggest that her work is not worth taking seriously.[^note-2] Further, understanding her views requires reading her fiction, but her fiction is not to everyone’s taste. It does not help that she often dismisses other philosophers’ views on the basis of cursory readings and conversations with a few philosophers and with her young philosophy student acolytes. Some contemporary philosophers return the compliment by dismissing her work contemptuously on the basis of hearsay. Another problem is that, as Gregory Salmieri points out, “the context and values she assumes are unfamiliar, as are her methods of argument and analysis” (ch. 3, 2016). But even many who find her conclusions and her criticisms of contemporary culture, morality, and politics original and insightful acknowledge that her arguments too often give short shrift to possible objections, and that she makes conflicting statements on the same issue without acknowleding the conflict. It is not surprising, then, that she is either mentioned only in passing, or not mentioned at all, in the entries that discuss current philosophical thought about [virtue ethics](../e/ethics-virtue.md), [egoism](../e/egoism.md), [rights](../r/rights.md), [libertarianism](../l/libertarianism.md), or [markets](../m/markets.md). (See [Nozick’s political philosophy](../n/nozick-political.md).) Nevertheless, Rand’s work is increasingly the subject of discussion in academic books and high school and college courses. In the last fifteen years or so, the scholarship on Rand’s philosophy has also become deeper and more comprehensive, incorporating not only her esssays but also her fiction and her correspondence and diary notes. We present her views, and the main defenses and criticisms of them, in the relevant sections of this entry.
 
 ### 1.2 Life and Work
 
@@ -332,30 +333,26 @@ Rand holds that we need a vision of the fundamental nature of the universe and o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ayn-rand). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ayn-rand/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ayn-rand&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ayn-rand/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ayn-rand" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ayn-rand/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ayn-rand&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ayn-rand/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Cited Resources
 
-- Bidinotto, R., 1994, “[Survive or Flourish?—A Reconciliation](http://bidinotto.blogspot.com/p/archives.html)”, *Full Context*, Parts I & II, February & April 1994.
-- Kelley, D. and W. Thomas, 1999, [*The Logical Structure of Objectivism*](http://www.atlassociety.org/sites/default/files/LSO%20Binder.pdf).
-- [law merchant](https://www.libertarianism.org/encyclopedia/law-merchant), libertarianism.org.
+* Bidinotto, R., 1994, “[Survive or Flourish?—A Reconciliation](http://bidinotto.blogspot.com/p/archives.html)”, *Full Context*, Parts I & II, February & April 1994.
+* Kelley, D. and W. Thomas, 1999, [*The Logical Structure of Objectivism*](http://www.atlassociety.org/sites/default/files/LSO%20Binder.pdf).
+* [law merchant](https://www.libertarianism.org/encyclopedia/law-merchant), libertarianism.org.
 
 ### General Resources
 
-- [The Ayn Rand Society](http://www.aynrandsociety.org/)
-- [The Atlas Society](http://atlassociety.org/)
-- [The Ayn Rand Institute](http://www.aynrand.org/site/PageServer?pagename=index)
-- [*The Journal of Ayn Rand Studies*](http://www.aynrandstudies.com/)
+* [The Ayn Rand Society](http://www.aynrandsociety.org/)
+* [The Atlas Society](http://atlassociety.org/)
+* [The Ayn Rand Institute](http://www.aynrand.org/site/PageServer?pagename=index)
+* [*The Journal of Ayn Rand Studies*](http://www.aynrandstudies.com/)
 
 ## Related Entries
 
-Aristotle | concepts | egoism | ethics: virtue | incommensurability: of scientific theories | justification, epistemic: foundationalist theories of | libertarianism | moral realism | reference | rights | substance
+[Aristotle](../a/aristotle.md) | [concepts](../c/concepts.md) | [egoism](../e/egoism.md) | [ethics: virtue](../e/ethics-virtue.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [libertarianism](../l/libertarianism.md) | [moral realism](../m/moral-realism.md) | [reference](../r/reference.md) | [rights](../r/rights.md) | [substance](../s/substance.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Alexander of Aphrodisias
+
 **First published Mon Oct 13, 2003; substantive revision Thu Aug 13, 2026**
 
 *Frede, Dorothea, Martijn, Marije*
@@ -115,19 +116,15 @@ Richard Sorabji (gen. ed.), London: Duckworth, Ithaca: Cornell University Press.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander-aphrodisias). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alexander-aphrodisias/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alexander-aphrodisias&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alexander-aphrodisias/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander-aphrodisias" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alexander-aphrodisias/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alexander-aphrodisias&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alexander-aphrodisias/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Alexander of Aphrodisias](https://www.historyofphilosophy.net/alexander-aphrodisias/), a short podcast by Peter Adamson (King’s College London, LMU Munich).
+* [Alexander of Aphrodisias](https://www.historyofphilosophy.net/alexander-aphrodisias/), a short podcast by Peter Adamson (King’s College London, LMU Munich).
 
 ## Related Entries
 
-Aristotelianism: in the Renaissance | Aristotle | Aristotle, commentators on | Elias | Plato | Platonism: in metaphysics | Plotinus | Porphyry | Stoicism
+[Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Elias](../e/elias.md) | [Plato](../p/plato.md) | [Platonism: in metaphysics](../p/platonism.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Stoicism](../s/stoicism.md)
 
 [^chaniotis-2004a]: Chaniotis, A., 2004a, ‘Epigraphic Evidence for the Philosopher Alexander of Aphrodisias,’ *Bulletin of the Institute of Classical Studies*, 47: 79–81.
 

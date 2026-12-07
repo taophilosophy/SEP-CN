@@ -2,7 +2,7 @@
 
 > （《frege-theorem》词条补充材料，源：plato.stanford.edu/entries/frege-theorem/subproof1.html）
 
-#### Supplement to Frege’s Theorem and Foundations for Arithmetic
+## Supplement to Frege’s Theorem and Foundations for Arithmetic
 
 ## Proof of the Lemma for Hume's Principle
 

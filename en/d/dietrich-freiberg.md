@@ -1,4 +1,5 @@
 # Dietrich of Freiberg
+
 **First published Wed Feb 23, 2005; substantive revision Tue Oct 7, 2025**
 
 *Roudaut, Sylvain, Decaix, Véronique, Führer, Markus*
@@ -168,11 +169,7 @@ The exact influence of Dietrich of Freiberg in the history of philosophy and sci
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dietrich-freiberg). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dietrich-freiberg/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dietrich-freiberg&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dietrich-freiberg/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dietrich-freiberg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dietrich-freiberg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dietrich-freiberg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dietrich-freiberg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -180,7 +177,7 @@ The exact influence of Dietrich of Freiberg in the history of philosophy and sci
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Aquinas, Thomas | Augustine of Hippo | *binarium famosissimum* [= most famous pair] | divine: illumination | Ibn Rushd [Averroes] | medieval philosophy | Meister Eckhart | Neoplatonism | Proclus | Pseudo-Dionysius the Areopagite
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [*binarium famosissimum* \[= most famous pair\]](../b/binarium.md) | [divine: illumination](../i/illumination.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Meister Eckhart](../m/meister-eckhart.md) | [Neoplatonism](../n/neoplatonism.md) | [Proclus](../p/proclus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md)
 
 [^opera-1977]: *Opera omnia*, ed. K. Flasch et al., *Opera omnia*, *Corpus Philosophorum Teutonicorum Medii Aevi*, t. 1–4, Hamburg: Felix Meiner, 1977–1985.
 

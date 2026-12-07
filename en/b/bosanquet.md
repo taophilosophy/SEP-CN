@@ -1,4 +1,5 @@
 # Bernard Bosanquet
+
 **First published Sun Jun 15, 1997; substantive revision Sat Sep 19, 2026**
 
 *Sweet, William*
@@ -285,19 +286,15 @@ Several of Bosanquet’s undergraduate essays appear in:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bosanquet). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bosanquet/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bosanquet&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bosanquet/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bosanquet" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bosanquet/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bosanquet&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bosanquet/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bernard Bosanquet](https://people.stfx.ca/wsweet/Bernard_Bosanquet.html), information page, maintained by William Sweet.
+* [Bernard Bosanquet](https://people.stfx.ca/wsweet/Bernard_Bosanquet.html), information page, maintained by William Sweet.
 
 ## Related Entries
 
-Bradley, Francis Herbert | Croce, Benedetto | Green, Thomas Hill | idealism | idealism: British | liberalism
+[Bradley, Francis Herbert](../b/bradley.md) | [Croce, Benedetto](../c/croce.md) | [Green, Thomas Hill](../g/green.md) | [idealism](../i/idealism.md) | idealism: British | [liberalism](../l/liberalism.md)
 
 [^bosanquet’s-1883]: The most comprehensive list to date of Bosanquet’s work is found in Vol. 1 of *Essays in Philosophy and Social Policy, 1883–1922*, (ed. William Sweet), Bristol, UK: Thoemmes Press, 2003, pp. xxxix–lxv.
 

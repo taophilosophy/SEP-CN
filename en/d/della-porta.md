@@ -1,4 +1,5 @@
 # Giambattista della Porta
+
 **First published Tue May 19, 2015; substantive revision Fri Jul 25, 2025**
 
 *Kodera, Sergius*
@@ -163,11 +164,7 @@ To this date, there are still very few **English translations** of Porta’s wor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=della-porta). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/della-porta/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=della-porta&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/della-porta/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=della-porta" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/della-porta/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=della-porta&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/della-porta/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -175,7 +172,7 @@ To this date, there are still very few **English translations** of Porta’s wor
 
 ## Related Entries
 
-Bacon, Francis | Bodin, Jean | Bruno, Giordano | Campanella, Tommaso | Cardano, Girolamo [Geronimo] | Galileo Galilei | Telesio, Bernardino
+[Bacon, Francis](../f/francis-bacon.md) | [Bodin, Jean](../b/bodin.md) | [Bruno, Giordano](../b/bruno.md) | [Campanella, Tommaso](../c/campanella.md) | [Cardano, Girolamo \[Geronimo\]](../c/cardano.md) | [Galileo Galilei](../g/galileo.md) | [Telesio, Bernardino](../t/telesio.md)
 
 ### Acknowledgments
 

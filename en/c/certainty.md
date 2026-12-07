@@ -1,4 +1,5 @@
 # Certainty
+
 **First published Sat Feb 2, 2008; substantive revision Mon Feb 21, 2022**
 
 *Reed, Baron*
@@ -51,13 +52,13 @@ According to a third conception of certainty, a subject’s belief that *p* is c
 
 Roderick Chisholm offers a variation on the above approach. According to his first definition of certainty (where *h*, *S*, and *t* are variables for propositions, subjects, and times, respectively):
 
-> *h* is certain for *S* at *t* =_{df} (i) Accepting *h* is more reasonable for *S* at *t* than withholding *h* (i.e., not accepting *h* and not accepting not-*h*) and (ii) there is no *i* such that accepting *i* is more reasonable for *S* at *t* than accepting *h*. (1976, p. 27)
+> *h* is certain for *S* at *t* =<sub>df</sub> (i) Accepting *h* is more reasonable for *S* at *t* than withholding *h* (i.e., not accepting *h* and not accepting not-*h*) and (ii) there is no *i* such that accepting *i* is more reasonable for *S* at *t* than accepting *h*. (1976, p. 27)
 
 Clause (i) ensures that the subject has some measure of positive justification for *h*—if she had no justification for it, it would be more reasonable for her to withhold with respect to *h*. Clause (ii) then says that those beliefs of the subject are certain which are at the highest levels of justification for her. However, this still leaves open the following possibility: *h* is the most highly justified belief the subject has, but it is still not very highly justified (e.g., it may not even be sufficiently justified to count as knowledge).
 
 Perhaps for this reason, Chisholm later offered a different definition of certainty:
 
-> *p* is certain for *S* =_{df} For every *q*, believing *p* is more justified for *S* than withholding *q*, and believing *p* is at least as justified for *S* as is believing *q*. (1989, p. 12)
+> *p* is certain for *S* =<sub>df</sub> For every *q*, believing *p* is more justified for *S* than withholding *q*, and believing *p* is at least as justified for *S* as is believing *q*. (1989, p. 12)
 
 This definition still has the equivalent of clause (ii) above, and therefore requires the belief that is certain for the subject be the one that is most highly justified for her. But the second definition appears to be more successful in requiring that *p* be justified to a significant degree. Now, believing that *p* must not only be more justified for the subject than withholding *p*, it must also be more justified than withholding with respect to any other proposition. There are many propositions that we are capable of entertaining—e.g., the proposition that the number of people alive at this precise moment is even—where there is not the slightest reason for thinking them to be either true or false (though, of course, they must be one or the other). In fact, given the perfect lack of evidence with respect to propositions of this sort, Chisholm’s definition may set the standard for certainty *too* high, for it is hard to see how there could be any proposition one is *more* justified in believing than one is in withholding belief regarding, say, the parity of the number of people alive at this very moment.
 
@@ -119,11 +120,7 @@ Philosophers who defend fallibilism about knowledge will be untroubled by this o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=certainty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/certainty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=certainty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/certainty/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=certainty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/certainty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=certainty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/certainty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -131,7 +128,7 @@ Philosophers who defend fallibilism about knowledge will be untroubled by this o
 
 ## Related Entries
 
-Descartes, René: epistemology | epistemology | knowledge: analysis of | knowledge: by acquaintance vs. description
+[Descartes, René: epistemology](../d/descartes-epistemology.md) | [epistemology](../e/epistemology.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [knowledge: by acquaintance vs. description](../k/knowledge-acquaindescrip.md)
 
 [^albertini-2005]: Albertini, Tamara, 2005. “Crisis and Certainty of Knowledge in Al-Ghazālī (1058–1111) and Descartes (1596–1650),” *Philosophy East and West*, 55: 1–14.
 

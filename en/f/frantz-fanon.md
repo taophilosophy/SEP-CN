@@ -1,4 +1,5 @@
 # Frantz Fanon
+
 **First published Thu Mar 14, 2019**
 
 *Drabinski, John*
@@ -109,19 +110,15 @@ The recent publication and translation into English of Fanon’s unpublished wor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frantz-fanon). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/frantz-fanon/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=frantz-fanon&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/frantz-fanon/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frantz-fanon" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/frantz-fanon/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=frantz-fanon&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/frantz-fanon/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Fondation Frantz Fanon](http://fondation-frantzfanon.com/) (in French, but with English language option).
+* [Fondation Frantz Fanon](http://fondation-frantzfanon.com/) (in French, but with English language option).
 
 ## Related Entries
 
-Africana Philosophy | Afro-Caribbean Philosophy | colonialism | existentialism | Négritude | race | race-black-identity
+[Africana Philosophy](../a/africana.md) | Afro-Caribbean Philosophy | [colonialism](../c/colonialism.md) | [existentialism](../e/existentialism.md) | [Négritude](../n/negritude.md) | [race](../r/race.md) | race-black-identity
 
 [^capécia-1948]: Capécia, Mayotte, 1948, *Je suis Martiniquaise*, Paris: Corrêa. Translated as *I Am a Martinican Woman* in *I Am a Martinican Woman*/*The White Negress: Two Novelettes*, Beatrice Stith Clark (trans.), Pueblo, CO: Passeggiata Press, 1997.
 

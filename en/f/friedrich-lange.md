@@ -1,4 +1,5 @@
 # Friedrich Albert Lange
+
 **First published Tue May 31, 2005; substantive revision Sun May 3, 2026**
 
 *Hussain, Nadeem J. Z., Patton, Lydia, Widmer, Elisabeth*
@@ -278,11 +279,7 @@ Friedrich Albert Lange is a figure whose influence and thought remains to be jud
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-lange). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/friedrich-lange/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=friedrich-lange&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/friedrich-lange/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-lange" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/friedrich-lange/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=friedrich-lange&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/friedrich-lange/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -290,7 +287,7 @@ Friedrich Albert Lange is a figure whose influence and thought remains to be jud
 
 ## Related Entries
 
-| Cassirer, Ernst | Cohen, Hermann | Helmholtz, Hermann von | Kant, Immanuel | Marx, Karl | Natorp, Paul | neo-Kantianism | Nietzsche, Friedrich | socialism
+| [Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Kant, Immanuel](../k/kant.md) | [Marx, Karl](../m/marx.md) | [Natorp, Paul](../n/natorp.md) | [neo-Kantianism](../n/neo-kantianism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [socialism](../s/socialism.md)
 
 ### Acknowledgments
 

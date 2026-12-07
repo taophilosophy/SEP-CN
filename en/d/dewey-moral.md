@@ -1,4 +1,5 @@
 # Dewey’s Moral Philosophy
+
 **First published Thu Jan 20, 2005; substantive revision Sat Jan 28, 2023**
 
 *Anderson, Elizabeth*
@@ -186,7 +187,7 @@ Dewey’s moral epistemology thus leads naturally to his political philosophy. T
 #### Abbreviations of Principal Works Bearing on Dewey’s Ethics
 
 | [AE] | *Art as Experience*, in *Later Works*, vol. 10 (1934) |
-| --- | --- |
+| ---- | ----------------------------------------------------- |
 | [CD] | “Creative Democracy: The Task before Us,” in *Later Works*, vol. 14 (1939). |
 | [DE] | *Democracy and Education*, in *Middle Works*, vol. 9 (1916) |
 | [EN] | *Experience and Nature*, in *Later Works*, vol. 1 (1925) |
@@ -209,22 +210,18 @@ Dewey’s moral epistemology thus leads naturally to his political philosophy. T
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dewey-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dewey-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dewey-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dewey-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dewey-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dewey-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dewey-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dewey-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Center for Dewey Studies](http://deweycenter.siu.edu/), Southern Illinois University Carbondale
-- [John Dewey](http://www.iep.utm.edu/d/dewey.htm), *Internet Encyclopedia of Philosophy*.
-- [John Dewey, American Pragmatist](http://dewey.pragmatism.org/), (pragmatism.org)
-- [John Dewey Society](http://www.johndeweysociety.org/)
+* [Center for Dewey Studies](http://deweycenter.siu.edu/), Southern Illinois University Carbondale
+* [John Dewey](http://www.iep.utm.edu/d/dewey.htm), *Internet Encyclopedia of Philosophy*.
+* [John Dewey, American Pragmatist](http://dewey.pragmatism.org/), (pragmatism.org)
+* [John Dewey Society](http://www.johndeweysociety.org/)
 
 ## Related Entries
 
-Dewey, John | Dewey, John: aesthetics | Dewey, John: political philosophy | education, philosophy of | pragmatism
+[Dewey, John](../d/dewey.md) | [Dewey, John: aesthetics](../d/dewey-aesthetics.md) | [Dewey, John: political philosophy](../d/dewey-political.md) | [education, philosophy of](../e/education-philosophy.md) | [pragmatism](../p/pragmatism.md)
 
 [^dewey-1967]: Dewey, J., 1967, *The Early Works*, 1882–1898, J. A. Boydston (ed.), Carbondale: Southern Illinois University Press.
 

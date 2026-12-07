@@ -1,4 +1,5 @@
 # Feminist Perspectives on Disability
+
 **First published Mon May 4, 2009; substantive revision Thu Aug 29, 2013**
 
 *Silvers, Anita*
@@ -187,20 +188,16 @@ For more than two decades, feminist philosophy has had a productive but sometime
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-disability). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-disability/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-disability&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/feminism-disability/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-disability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-disability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-disability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/feminism-disability/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Sen, A., 2004. “[Disability and Justice](http://siteresources.worldbank.org/DISABILITY/Resources/280658-1172606907476/DisabilityDevelopmentWB.doc)” (see Attachment 2 to the Word document “Disability and Development and The World Bank”). This is Sen's address to World Bank Disability & Inclusive Development Conference, Washington, D.C., November 30–December 1, 2004.
-- Tresniowski, A. and R. Arias, 2006, “[The Boy Who Sees with Sound](https://people.com/archive/the-boy-who-sees-with-sound-vol-66-no-4/),” *People*, July 14 (updated July 24).
+* Sen, A., 2004. “[Disability and Justice](http://siteresources.worldbank.org/DISABILITY/Resources/280658-1172606907476/DisabilityDevelopmentWB.doc)” (see Attachment 2 to the Word document “Disability and Development and The World Bank”). This is Sen's address to World Bank Disability & Inclusive Development Conference, Washington, D.C., November 30–December 1, 2004.
+* Tresniowski, A. and R. Arias, 2006, “[The Boy Who Sees with Sound](https://people.com/archive/the-boy-who-sees-with-sound-vol-66-no-4/),” *People*, July 14 (updated July 24).
 
 ## Related Entries
 
-affirmative action | autonomy: in moral and political philosophy | civil rights | cloning | contractarianism | equality | feminist philosophy | feminist philosophy, interventions: bioethics | feminist philosophy, interventions: ethics | feminist philosophy, interventions: social epistemology | identity politics | information technology: phenomenological approaches to ethics and | mental disorder | parenthood and procreation | repugnant conclusion, the | rights | social minimum [basic income]
+[affirmative action](../a/affirmative-action.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [civil rights](../c/civil-rights.md) | [cloning](../c/cloning.md) | [contractarianism](../c/contractarianism.md) | [equality](../e/equality.md) | [feminist philosophy](../f/feminist-philosophy.md) | [feminist philosophy, interventions: bioethics](../f/feminist-bioethics.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [identity politics](../i/identity-politics.md) | [information technology: phenomenological approaches to ethics and](../e/ethics-it-phenomenology.md) | [mental disorder](../m/mental-disorder.md) | [parenthood and procreation](../p/parenthood.md) | [repugnant conclusion, the](../r/repugnant-conclusion.md) | [rights](../r/rights.md) | [social minimum \[basic income\]](../s/social-minimum.md)
 
 [^abrams-2011]: Abrams, K., 2011. “Performing Interdependence: Judith Butler and Sunaura Taylor in the Examined Life”, *Columbia Journal of Gender & Law*, 21(2): 72–89 [[available online](https://doi.org/10.7916/cjgl.v21i2.2635)].
 

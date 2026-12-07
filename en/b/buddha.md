@@ -1,4 +1,5 @@
 # Buddha
+
 **First published Thu Feb 17, 2011; substantive revision Mon Mar 6, 2023**
 
 *Siderits, Mark*
@@ -121,7 +122,7 @@ The Buddhist philosophical tradition grew out of earlier efforts to systematize 
 ### Primary Sources
 
 | [**A**] | **Anguttara Nikāya**: *The Book of the Gradual Sayings*, trans. F. L. Woodward & E. M. Hare, 5 volumes, Bristol: Pali Text Society, 1932–6. |
-| --- | --- |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | [**D**] | **Dīgha Nikāya**: *The Long Discourses of the Buddha: A Translation of the Dīgha Nikāya*, trans. Maurice Walshe, Boston: Wisdom Publications, 1987. |
 | [**M**] | **Majjhima Nikāya**: *The Middle Length Discourses of the Buddha: A Translation of the Majjhima Nikaya*, trans. Bhikkhu Nanamoli and Bhikkhu Bodhi, Boston: Wisdom Publications, 1995. |
 | [**S**] | **Saṃyutta Nikāya**: *The Connected Discourses of the Buddha*, trans. Bhikkhu Bodhi, Boston: Wisdom Publications, 2000. |
@@ -130,22 +131,18 @@ The Buddhist philosophical tradition grew out of earlier efforts to systematize 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddha). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/buddha/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=buddha&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/buddha/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddha" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buddha/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buddha&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buddha/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Pali Tipitaka](https://www.tipitaka.org/), Pali texts
-- [Ten Philosophical Questions to Ask About Buddhism](https://www.unm.edu/~rhayes/numata.html), a series of talks by Richard P. Hayes
-- [Access to Insight](https://www.accesstoinsight.org/), Readings in Theravada Buddhism
-- [Buddhanet](https://www.buddhanet.net/), Buddha Dharma Education Association
+* [The Pali Tipitaka](https://www.tipitaka.org/), Pali texts
+* [Ten Philosophical Questions to Ask About Buddhism](https://www.unm.edu/~rhayes/numata.html), a series of talks by Richard P. Hayes
+* [Access to Insight](https://www.accesstoinsight.org/), Readings in Theravada Buddhism
+* [Buddhanet](https://www.buddhanet.net/), Buddha Dharma Education Association
 
 ## Related Entries
 
-Abhidharma | Chinese Philosophy: Chan Buddhism | Chinese Philosophy: Huayan Buddhism | Chinese Philosophy: Tiantai Buddhism | ethics: in Indian Buddhism | Japanese Philosophy: Pure Land | Japanese Philosophy: Zen Buddhism | Korean Philosophy: Buddhism | Madhyamaka | Nāgārjuna | two truths in India, theory of | two truths in Tibet, theory of | Yogācāra
+[Abhidharma](../a/abhidharma.md) | [Chinese Philosophy: Chan Buddhism](../b/buddhism-chan.md) | [Chinese Philosophy: Huayan Buddhism](../b/buddhism-huayan.md) | [Chinese Philosophy: Tiantai Buddhism](../b/buddhism-tiantai.md) | [ethics: in Indian Buddhism](../e/ethics-indian-buddhism.md) | [Japanese Philosophy: Pure Land](../j/japanese-pure-land.md) | [Japanese Philosophy: Zen Buddhism](../j/japanese-zen.md) | [Korean Philosophy: Buddhism](../k/korean-buddhism.md) | [Madhyamaka](../m/madhyamaka.md) | [Nāgārjuna](../n/nagarjuna.md) | [two truths in India, theory of](../t/twotruths-india.md) | [two truths in Tibet, theory of](../t/twotruths-tibet.md) | [Yogācāra](../y/yogacara.md)
 
 [^albahari-2006]: Albahari, Miri, 2006, *Analytical Buddhism*, Basingstoke: Palgrave Macmillan.
 

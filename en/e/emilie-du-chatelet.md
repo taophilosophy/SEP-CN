@@ -1,4 +1,5 @@
 # Émilie du Châtelet
+
 **First published Wed May 29, 2013; substantive revision Fri Jun 13, 2014**
 
 *Detlefsen, Karen*
@@ -164,19 +165,15 @@ Three crucial points for a consideration of Du Châtelet's scientific method and
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emilie-du-chatelet). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emilie-du-chatelet/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emilie-du-chatelet&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/emilie-du-chatelet/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emilie-du-chatelet" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emilie-du-chatelet/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emilie-du-chatelet&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/emilie-du-chatelet/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Émilie du Châtelet](https://eee.uci.edu/clients/bjbecker/RevoltingIdeas/emilie.html), by Barbara Becker
+* [Émilie du Châtelet](https://eee.uci.edu/clients/bjbecker/RevoltingIdeas/emilie.html), by Barbara Becker
 
 ## Related Entries
 
-Condillac, Étienne Bonnot de | Descartes, René | feminist philosophy, interventions: history of philosophy | feminist philosophy, topics: perspectives on science | Leibniz, Gottfried Wilhelm | Newton, Isaac | possible worlds | principle of sufficient reason | scientific method | Voltaire | voluntarism, theological
+[Condillac, Étienne Bonnot de](../c/condillac.md) | [Descartes, René](../d/descartes.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [feminist philosophy, topics: perspectives on science](../f/feminist-science.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Newton, Isaac](../n/newton.md) | [possible worlds](../p/possible-worlds.md) | [principle of sufficient reason](../s/sufficient-reason.md) | [scientific method](../s/scientific-method.md) | [Voltaire](../v/voltaire.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 ## Notes（原文脚注）
 
@@ -320,11 +317,11 @@ Condillac, Étienne Bonnot de | Descartes, René | feminist philosophy, interven
 
 [^hatfield-1990]: Hatfield, Gary, 1990, “Metaphysics and the New Science”, in *Reappraisals of the Scientific Revolution*, David C. Lindberg and Robert S. Westman (ed.), Cambridge: Cambridge University Press, 93–166.
 
-[^hettche-2008]: Hettche, Matt, 2008, “Christian Wolff”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/wolff-christian/](https://plato.stanford.edu/archives/fall2008/entries/wolff-christian/)>.
+[^hettche-2008]: Hettche, Matt, 2008, “Christian Wolff”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/wolff-christian/](../w/wolff-christian.md)>.
 
 [^hine-1979]: Hine, Ellen McNiven, 1979, *A Critical Study of Condillac's* Traité des systèmes, The Hague: Martinus Nijhoff Publishers.
 
-[^horn-2012]: Horn, Laurence R., 2012, “Contradiction,” *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/contradiction/](https://plato.stanford.edu/archives/spr2012/entries/contradiction/)>
+[^horn-2012]: Horn, Laurence R., 2012, “Contradiction,” *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/contradiction/](../c/contradiction.md)>
 
 [^hutton-2004a]: Hutton, Sarah, 2004a, “Emilie Du Châtelet's *Institutions de physique* as a document in the history of French Newtonianism”, *Studies in the History and Philosophy of Science*, 35: 515–531.
 
@@ -340,7 +337,7 @@ Condillac, Étienne Bonnot de | Descartes, René | feminist philosophy, interven
 
 [^janik-1982]: Janik, Linda Gardiner, 1982, “Searching for the metaphysics of science: the structure and composition of madame Du Châtelet's *Institutions de physique*, 1737–1740”, *Studies on Voltaire and the Eighteenth Century*, 201: 85–113.
 
-[^kawashima-1993]: Kawashima, Keiko, 1993, “Les idées scientifiques de Madame du Châtelet dans ses *Institutions de physique*: un rêve de femme de la haute société dans la culture scientifique au Siècle des Lumières” (1^{ère} partie), *Historia Scientiarum*, 3(1): 63–82.
+[^kawashima-1993]: Kawashima, Keiko, 1993, “Les idées scientifiques de Madame du Châtelet dans ses *Institutions de physique*: un rêve de femme de la haute société dans la culture scientifique au Siècle des Lumières” (1<sup>ère</sup> partie), *Historia Scientiarum*, 3(1): 63–82.
 
 [^lascano-2011]: Lascano, Marcy P., 2011, “Émilie du Châtelet on the Existence and Nature of God: An Examination of Her Arguments in Light of Their Sources”, *British Journal for the History of Philosophy*, 19(4): 741–58.
 
@@ -350,7 +347,7 @@ Condillac, Étienne Bonnot de | Descartes, René | feminist philosophy, interven
 
 [^locqueneux-2001]: –––, 2001, “La physique expérimentale ver 1740: expériences, systèmes et hypotheses”, in *Cirey dans la vie intellectualle: La réception de Newton en France*, François de Gandt (ed.), *Studies on Voltaire and the Eighteenth Century*, 11: 90–111.
 
-[^look-2013]: Look, Brandon C., 2013, “Gottfried Wilhelm Leibniz”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/leibniz/](https://plato.stanford.edu/archives/spr2013/entries/leibniz/)>.
+[^look-2013]: Look, Brandon C., 2013, “Gottfried Wilhelm Leibniz”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/leibniz/](../l/leibniz.md)>.
 
 [^loveland-2001]: Loveland, Jeff, 2001, *Rhetoric and natural history: Buffon in polemical and literary context* (Studies on Voltaire and the Eighteenth Century, Volume 3), Oxford: Voltaire Foundation.
 
@@ -366,7 +363,7 @@ Condillac, Étienne Bonnot de | Descartes, René | feminist philosophy, interven
 
 [^mcrae-1961]: McRae, Robert, 1961, *The Problem of the Unity of the Sciences: Bacon to Kant* (Chapter V: Condillac: the Abridgement of All Knowledge in ‘The Same is the Same’), Toronto: University of Toronto Press.
 
-[^melamed-2010]: Melamed, Yitzhak and Martin Lin, 2010, “Principle of Sufficient Reason,” *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/sufficient-reason/](https://plato.stanford.edu/archives/fall2011/entries/sufficient-reason/)>.
+[^melamed-2010]: Melamed, Yitzhak and Martin Lin, 2010, “Principle of Sufficient Reason,” *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/sufficient-reason/](../s/sufficient-reason.md)>.
 
 [^moriarty-2006]: Moriarty, Paul Veatch, 2006, “The principle of sufficient reason in Du Châtelet's *Institutions*”, in *Émilie Du Châtelet: rewriting Enlightenment philosophy and science*, Judith P. Zinsser and Julie Candler Hayes (eds.), *Studies on Voltaire and the Eighteenth Century*, 1: 203–225.
 

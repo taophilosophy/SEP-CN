@@ -2,7 +2,7 @@
 
 > （《frege》词条补充材料，源：plato.stanford.edu/entries/frege/catalog.html）
 
-#### Supplement to Gottlob Frege
+## Supplement to Gottlob Frege
 
 ## Chronological Catalog of Frege’s Work
 
@@ -10,9 +10,9 @@ This Bibliography was compiled and cross-checked with the help of Bynum [1972], 
 
 I’m indebted to Wolfgang Kienzler for suggesting several important improvements to this catalog.
 
-- Complete Chronological Catalog of Frege’s Work
-- Locations of English Translations of Frege’s Writings
-- Principal German Collections and Reprints
+* Complete Chronological Catalog of Frege’s Work
+* Locations of English Translations of Frege’s Writings
+* Principal German Collections and Reprints
 
 ### Complete Chronological Catalog of Frege’s Work
 
@@ -341,64 +341,64 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 
 ### Locations of English Translations of Frege’s Writings
 
-- Angelelli, I. (ed.), 1967, *Kleine Schriften*, Hildesheim: Olms (contains the English version of Frege [1910])
-- Austin, J. L. (ed. and trans.), 1953, *The Foundations of Arithmetic. A logic-mathematical enquiry into the concept of number*, Oxford: Blackwell, second revised edition (first edition, 1950)
-- Bartlett, J. M. (trans.), 1964, ‘On the Scientific Justification of a Concept-script’, *Mind*, 73: 155–60
-- Beaney, M. (ed.), 1997, *The Frege Reader*, Oxford: Blackwell
-- Benacerraf, P., and Putnam, H. (eds.), 1983/1964, *Philosophy of Mathematics: Selected Readings*, Cambridge: Cambridge University Press, second edition (first edition, Prentice Hall, 1964)
-- Black, M. (trans.), 1948, ‘Sense and Reference’, *The Philosophical Review*, 57: 207–230
-- Black, M. (trans.), 1950, ‘Frege Against the Formalists’, *The Philosophical Review*, 59: 77–93, 202–220, 332–345 (translations of §§86–137 of Frege [1903a])
-- Bynum, T. W. (ed. and trans.), 1972, *Conceptual Notation and Related Articles*, Oxford: Clarendon
-- Copi, I., and Gould, J. (eds.), 1964, *Readings on Logic*, New York: Macmillan; 2nd edition, 1972.
-- Dudman, V. H. (trans.), 1970, ‘The Whole Number’, *Mind*, 79: 481–486
-- Dudman, V. H. (trans.), 1969, ‘On Herr Peano’s *Begriffsschrift* and My Own’, *Australasian Journal of Philosophy*, 47 (1969): 1–14
-- Dudman, V. H. (trans.), 1968, ‘On the Purpose of the Begriffsschrift’, *The Australasian Journal of Philosophy*, 46 (1968): 89–97
-- Ebert, P. and M. Rossberg (with C. Wright), 2013 [2016], *Basic Laws of Arithmetic*: *Derived using concept-script*, Oxford: Oxford University Press, 2013; reprinted with corrections, 2016.
-- Feigl, H. and Sellars, W., (eds.), 1949, *Readings in Philosophical Analysis*, New York: Appleton-Century-Crofts
-- Furth, M. (trans.), 1964 [1982], *The Basic Laws of Arithmetic*, Berkeley: U. of California Press, 1964; reprinted with corrections, 1982.
-- Gabriel, G., and Kienzler, W. (eds.), 1996, ‘Diary: Written by Professor Gottlob Frege in the Time from 10 March to 9 April 1924’ (translated by R. Mendelsohn), *Inquiry*, 39: 303–342
-- Gabriel, G., Hermes, H., Kambartel, F., Thiel, C., and Veraart, A. (eds.), 1980, *Philosophical and Mathematical Correspondence*, abridged from the German collection Gabriel *et al.* [1976] by B. McGuinness and trans. by H. Kaal, Chicago: U. of Chicago Press
-- Geach, P., and Black, M. (eds. and trans.), 1960, *Translations from the Philosophical Writings of Gottlob Frege*, Oxford: Blackwell, second edition.
-- Geach, P., and Black, M. (eds. and trans.), 1980, *Translations from the Philosophical Writings of Gottlob Frege*, Oxford: Blackwell, third edition
-- Geach, P. (ed.), 1977, *Logical Investigations*, trans. by P. Geach and R. Stoothoff, Oxford: Blackwell
-- Geach, P. (trans.), 1951, ‘On Concept and Object’, *Mind*, 60: 168–180
-- Heijenoort, J. van (ed.), 1967, *From Frege to Gödel, a source book in mathematical logic, 1879–1931*, Cambridge, MA: Harvard University Press
-- Hermes, H., Kambartel, F., and Kaulbach, F. (eds.), 1979, *Posthumous Writings*, P. Long and R. White (trans.), Chicago: U. of Chicago Press, 1979; this is a translation by P. Long and R. White of Frege’s work in the German collection Hermes *et al.* [1969]
-- Jacquette, D. (trans.), 2007, *The Foundations of Arithmetic*, Longman. [But see the [Review](http://ndpr.nd.edu/review.cfm?id=12065) of Jacquette’s translation by Michael Kremer.]
-- Keller, A., and T. Foresee, 2019, *Borderless Philosophy*, 2: 76–94, <[available online](https://docs.wixstatic.com/ugd/e2a905_ab9239dc83884164b9bc8d26087d8f39.pdf)>
-- Kennick, W. E., and Lazerowitz, M. (eds.), 1966, *Metaphysics: Readings and Reappraisals*, Englewood Cliffs, NJ: Prentice-Hall
-- Klemke, E. D. (ed.), 1968, *Essays on Frege*, Urbana, IL: University of Illinois Press
-- Kluge, E.-H. W. (trans.), 1971, *On the Foundatons of Geometry and Formal Theories of Arthmetic*, New Haven: Yale University Press
-- Martinich, A. P. (ed.), 1985, *The Philosophy of Language*, Oxford: Oxford University Press, first edition
-- Martinich, A. P. (ed.), 1996, *The Philosophy of Language*, Oxford: Oxford University Press, third edition (second edition, 1990; the first edition of 1985 is listed separately as Martinich [1985])
-- McGuinness, B. (ed.), 1984, *Collected Papers on Mathematics, Logic, and Philosophy*, translated from the German collection Angelelli [1967] by M. Black, V. H. Dudman, P. Geach, H. Kaal, E.-H. W. Kluge, B. McGuinness, and R. H. Stoothoff, Oxford: Basil Blackwell
-- Nagel, E., and Brandt, R. (eds.), 1965, *Meaning and Knowledge*, New York: Harcourt, Brace and World
-- Quinton, A., and Quinton, M. (trans.), 1956, ‘The Thought: A Logical Enquiry’, *Mind*, 65: 289–311
-- Rand, R. (trans.), 1961, ‘About the Law of Inertia’, *Synthese*, 13/4 (December): 350–363
-- Reck, E., and Awodey, S. (trans./eds.), 2004, *Frege’s Lectures on Logic: Carnap’s Student Notes, 1910–1914*, Chicago and La Salle, IL: Open Court.
-- Runes, D. (ed.), 1962 [2011], *Classics in Logic: Readings in Epistemology, Theory of Knowledge, and Dialectics*, New York: Philosophical Library, 1962; reprinted, Literary Licensing LLC, 2011.
-- Salmon, N., and Soames, S., (eds.), 1988, *Propositional Attitudes*, Oxford: Oxford University Press
-- Stachelroth, J., and Jourdain, P. E. B. (trans.), 1915 – 1917, ‘*The Fundamental Laws of Arithmetic*’, *The Monist*, 25/4 (October 1915): 481–494;, 26/2 (April 1916): 182–199 (‘The Fundamental Laws of Arithmetic: Psychological Logic’); 27/1 (January 1917): 114–127 (‘Class, Function, Concept, Relation’)
-- Stoothoff, R. (trans.), 1963, ‘Compound Thoughts’, *Mind*, 72: 1–17
-- Strawson, P. (ed.), 1967, *Philosophical Logic*, London: Oxford University Press
-- Szabo, M. E. (trans.), 1960, ‘The Foundations of Geometry’, *The Philosophical Review*, 69: 3–17
-- Woodward, B. (trans.), 1967, ‘A Letter to Bertrand Russell on Russell’s Paradox’ (dated Jena, 22 June 1902), in van Heijenoort [1967] (pp. 126–128)
+* Angelelli, I. (ed.), 1967, *Kleine Schriften*, Hildesheim: Olms (contains the English version of Frege [1910])
+* Austin, J. L. (ed. and trans.), 1953, *The Foundations of Arithmetic. A logic-mathematical enquiry into the concept of number*, Oxford: Blackwell, second revised edition (first edition, 1950)
+* Bartlett, J. M. (trans.), 1964, ‘On the Scientific Justification of a Concept-script’, *Mind*, 73: 155–60
+* Beaney, M. (ed.), 1997, *The Frege Reader*, Oxford: Blackwell
+* Benacerraf, P., and Putnam, H. (eds.), 1983/1964, *Philosophy of Mathematics: Selected Readings*, Cambridge: Cambridge University Press, second edition (first edition, Prentice Hall, 1964)
+* Black, M. (trans.), 1948, ‘Sense and Reference’, *The Philosophical Review*, 57: 207–230
+* Black, M. (trans.), 1950, ‘Frege Against the Formalists’, *The Philosophical Review*, 59: 77–93, 202–220, 332–345 (translations of §§86–137 of Frege [1903a])
+* Bynum, T. W. (ed. and trans.), 1972, *Conceptual Notation and Related Articles*, Oxford: Clarendon
+* Copi, I., and Gould, J. (eds.), 1964, *Readings on Logic*, New York: Macmillan; 2nd edition, 1972.
+* Dudman, V. H. (trans.), 1970, ‘The Whole Number’, *Mind*, 79: 481–486
+* Dudman, V. H. (trans.), 1969, ‘On Herr Peano’s *Begriffsschrift* and My Own’, *Australasian Journal of Philosophy*, 47 (1969): 1–14
+* Dudman, V. H. (trans.), 1968, ‘On the Purpose of the Begriffsschrift’, *The Australasian Journal of Philosophy*, 46 (1968): 89–97
+* Ebert, P. and M. Rossberg (with C. Wright), 2013 [2016], *Basic Laws of Arithmetic*: *Derived using concept-script*, Oxford: Oxford University Press, 2013; reprinted with corrections, 2016.
+* Feigl, H. and Sellars, W., (eds.), 1949, *Readings in Philosophical Analysis*, New York: Appleton-Century-Crofts
+* Furth, M. (trans.), 1964 [1982], *The Basic Laws of Arithmetic*, Berkeley: U. of California Press, 1964; reprinted with corrections, 1982.
+* Gabriel, G., and Kienzler, W. (eds.), 1996, ‘Diary: Written by Professor Gottlob Frege in the Time from 10 March to 9 April 1924’ (translated by R. Mendelsohn), *Inquiry*, 39: 303–342
+* Gabriel, G., Hermes, H., Kambartel, F., Thiel, C., and Veraart, A. (eds.), 1980, *Philosophical and Mathematical Correspondence*, abridged from the German collection Gabriel *et al.* [1976] by B. McGuinness and trans. by H. Kaal, Chicago: U. of Chicago Press
+* Geach, P., and Black, M. (eds. and trans.), 1960, *Translations from the Philosophical Writings of Gottlob Frege*, Oxford: Blackwell, second edition.
+* Geach, P., and Black, M. (eds. and trans.), 1980, *Translations from the Philosophical Writings of Gottlob Frege*, Oxford: Blackwell, third edition
+* Geach, P. (ed.), 1977, *Logical Investigations*, trans. by P. Geach and R. Stoothoff, Oxford: Blackwell
+* Geach, P. (trans.), 1951, ‘On Concept and Object’, *Mind*, 60: 168–180
+* Heijenoort, J. van (ed.), 1967, *From Frege to Gödel, a source book in mathematical logic, 1879–1931*, Cambridge, MA: Harvard University Press
+* Hermes, H., Kambartel, F., and Kaulbach, F. (eds.), 1979, *Posthumous Writings*, P. Long and R. White (trans.), Chicago: U. of Chicago Press, 1979; this is a translation by P. Long and R. White of Frege’s work in the German collection Hermes *et al.* [1969]
+* Jacquette, D. (trans.), 2007, *The Foundations of Arithmetic*, Longman. [But see the [Review](http://ndpr.nd.edu/review.cfm?id=12065) of Jacquette’s translation by Michael Kremer.]
+* Keller, A., and T. Foresee, 2019, *Borderless Philosophy*, 2: 76–94, <[available online](https://docs.wixstatic.com/ugd/e2a905_ab9239dc83884164b9bc8d26087d8f39.pdf)>
+* Kennick, W. E., and Lazerowitz, M. (eds.), 1966, *Metaphysics: Readings and Reappraisals*, Englewood Cliffs, NJ: Prentice-Hall
+* Klemke, E. D. (ed.), 1968, *Essays on Frege*, Urbana, IL: University of Illinois Press
+* Kluge, E.-H. W. (trans.), 1971, *On the Foundatons of Geometry and Formal Theories of Arthmetic*, New Haven: Yale University Press
+* Martinich, A. P. (ed.), 1985, *The Philosophy of Language*, Oxford: Oxford University Press, first edition
+* Martinich, A. P. (ed.), 1996, *The Philosophy of Language*, Oxford: Oxford University Press, third edition (second edition, 1990; the first edition of 1985 is listed separately as Martinich [1985])
+* McGuinness, B. (ed.), 1984, *Collected Papers on Mathematics, Logic, and Philosophy*, translated from the German collection Angelelli [1967] by M. Black, V. H. Dudman, P. Geach, H. Kaal, E.-H. W. Kluge, B. McGuinness, and R. H. Stoothoff, Oxford: Basil Blackwell
+* Nagel, E., and Brandt, R. (eds.), 1965, *Meaning and Knowledge*, New York: Harcourt, Brace and World
+* Quinton, A., and Quinton, M. (trans.), 1956, ‘The Thought: A Logical Enquiry’, *Mind*, 65: 289–311
+* Rand, R. (trans.), 1961, ‘About the Law of Inertia’, *Synthese*, 13/4 (December): 350–363
+* Reck, E., and Awodey, S. (trans./eds.), 2004, *Frege’s Lectures on Logic: Carnap’s Student Notes, 1910–1914*, Chicago and La Salle, IL: Open Court.
+* Runes, D. (ed.), 1962 [2011], *Classics in Logic: Readings in Epistemology, Theory of Knowledge, and Dialectics*, New York: Philosophical Library, 1962; reprinted, Literary Licensing LLC, 2011.
+* Salmon, N., and Soames, S., (eds.), 1988, *Propositional Attitudes*, Oxford: Oxford University Press
+* Stachelroth, J., and Jourdain, P. E. B. (trans.), 1915 – 1917, ‘*The Fundamental Laws of Arithmetic*’, *The Monist*, 25/4 (October 1915): 481–494;, 26/2 (April 1916): 182–199 (‘The Fundamental Laws of Arithmetic: Psychological Logic’); 27/1 (January 1917): 114–127 (‘Class, Function, Concept, Relation’)
+* Stoothoff, R. (trans.), 1963, ‘Compound Thoughts’, *Mind*, 72: 1–17
+* Strawson, P. (ed.), 1967, *Philosophical Logic*, London: Oxford University Press
+* Szabo, M. E. (trans.), 1960, ‘The Foundations of Geometry’, *The Philosophical Review*, 69: 3–17
+* Woodward, B. (trans.), 1967, ‘A Letter to Bertrand Russell on Russell’s Paradox’ (dated Jena, 22 June 1902), in van Heijenoort [1967] (pp. 126–128)
 
 ### Principal German Collections and Reprints of Frege’s Work
 
-- Angelelli, I. (ed.), 1967, *Kleine Schriften*, Darmstadt: Wissenschaftliche Buchgesellschaft and Hildesheim: Olms
-- Angelelli, I. (ed.), 1964, *Begriffsschrift und andere Aufsätze* (reprint of Frege [1879]), Hildesheim: Olms
-- Gabriel, G. (ed.), 1996, ‘Vorlesungen über Begriffsschrift, nach der Mitschrift von Rudolf Carnap’, *History and Philosophy of Logic*, 17 (1996): iii–xvi, 1–48
-- Gabriel, G. (ed.), 2010, ‘Logik in der Mathematik. Nach der Mitschrift von Rudolf Carnap. Unter Mitwirkung von Christopher von Bülow und Brigitte Parakenings herausgegeben’, in Stefan Tolksdorf and Holm Tetens (eds.), *In Sprachspiele verstrickt – oder: Wie man der Fliege den Ausweg zeigt. Verflechtungen von Wissen und Können*, Berlin, New York: De Gruyter 2010, pp. 467–491.
-- Gabriel, G., and Dathe, U. (eds.), 2000, *Gottlob Frege. Werk und Wirkung*, Paderborn: Verlag Mentis
-- Gabriel, G., and Kienzler, W. (eds.), 1994, ‘Gottlob Freges politisches Tagebuch’, *Deutsche Zeitschrift für Philosophie*, 42/6: 1057–98
-- Gabriel, G., Hermes, H., Kambartel, F., Thiel, C., and Veraart, A. (eds.), 1976, *Wissenschaftlicher Briefwechsel*, Hamburg: Felix Meiner
-- Hermes, H., Kambartel, F., and Kaulbach, F. (eds.), 1969, *Nachgelassene Schriften*, Hamburg: Felix Meiner; second, expanded edition, 1983. [The second edition additionally includes ‘Nachschrift einer Vorlesung, Analytische Geometrie nach neueren Methoden’, Wintersemester 1874–75 (pp. 347–364), as well as summaries of some individual lectures Frege gave at the Mathematische Gesellschaft Jena between 1875 and 1881 (pp. 365–388).]
-- Janik, A. (ed.), 1989, ‘Briefe an Ludwig Wittgenstein’ (aus den Jahren 1914–1920), in B. McGuinness and R. Haller (eds.) *Wittgenstein in Focus — Im Brennpunkt: Wittgenstein*, (special issue of) *Grazer Philosophische Studien*, 33/34 (1989), pp. 5–33
-- Kienzler, W. (ed.), 1999, *Zwei Schriften zur Arithmetik*, Hildesheim: Olms. [Contains reprints of two separately published pamphlets [1891a] and [1899]. This edition completes the Olms reprint editions of the works Frege published separately.]
-- Künne, W., 2010, *Die Philosophische Logik Gottlob Freges*, Frankfurt am Main: Vittorio Klostermann GmbH.
-- Müller, T., Schröder, B. and Stuhlmann-Laeisz, R. (eds.), 2009, *Gottlob Frege: Grundgesetze der Arithmetik* (*Begriffsschriftlich Abgeleitet. Band I und II*, Paderborn: Mentis.
-- Patzig, G. (ed.), 1962, *Funktion, Begriff, Bedeutung: Fünf logische Studien*, Göttingen: Vandenhoeck & Ruprecht
-- Patzig, G. (ed.), 1966, *Logische Untersuchungen*, Göttingen: Vandenhoeck & Ruprecht
-- Thiel, C. (ed.), 1988, *Die Grundlagen der Arithmetik* (critical edition of Frege [1884]), Hamburg: Felix Meiner
-- Thiel, C. (ed.), 1998, *Grundgesetze der Arithmetik*, Hildesheim: Olms; a new edition of Frege [1893] and [1903a], with Corrigenda citing the 1962 [1966] reprints.)
+* Angelelli, I. (ed.), 1967, *Kleine Schriften*, Darmstadt: Wissenschaftliche Buchgesellschaft and Hildesheim: Olms
+* Angelelli, I. (ed.), 1964, *Begriffsschrift und andere Aufsätze* (reprint of Frege [1879]), Hildesheim: Olms
+* Gabriel, G. (ed.), 1996, ‘Vorlesungen über Begriffsschrift, nach der Mitschrift von Rudolf Carnap’, *History and Philosophy of Logic*, 17 (1996): iii–xvi, 1–48
+* Gabriel, G. (ed.), 2010, ‘Logik in der Mathematik. Nach der Mitschrift von Rudolf Carnap. Unter Mitwirkung von Christopher von Bülow und Brigitte Parakenings herausgegeben’, in Stefan Tolksdorf and Holm Tetens (eds.), *In Sprachspiele verstrickt – oder: Wie man der Fliege den Ausweg zeigt. Verflechtungen von Wissen und Können*, Berlin, New York: De Gruyter 2010, pp. 467–491.
+* Gabriel, G., and Dathe, U. (eds.), 2000, *Gottlob Frege. Werk und Wirkung*, Paderborn: Verlag Mentis
+* Gabriel, G., and Kienzler, W. (eds.), 1994, ‘Gottlob Freges politisches Tagebuch’, *Deutsche Zeitschrift für Philosophie*, 42/6: 1057–98
+* Gabriel, G., Hermes, H., Kambartel, F., Thiel, C., and Veraart, A. (eds.), 1976, *Wissenschaftlicher Briefwechsel*, Hamburg: Felix Meiner
+* Hermes, H., Kambartel, F., and Kaulbach, F. (eds.), 1969, *Nachgelassene Schriften*, Hamburg: Felix Meiner; second, expanded edition, 1983. [The second edition additionally includes ‘Nachschrift einer Vorlesung, Analytische Geometrie nach neueren Methoden’, Wintersemester 1874–75 (pp. 347–364), as well as summaries of some individual lectures Frege gave at the Mathematische Gesellschaft Jena between 1875 and 1881 (pp. 365–388).]
+* Janik, A. (ed.), 1989, ‘Briefe an Ludwig Wittgenstein’ (aus den Jahren 1914–1920), in B. McGuinness and R. Haller (eds.) *Wittgenstein in Focus — Im Brennpunkt: Wittgenstein*, (special issue of) *Grazer Philosophische Studien*, 33/34 (1989), pp. 5–33
+* Kienzler, W. (ed.), 1999, *Zwei Schriften zur Arithmetik*, Hildesheim: Olms. [Contains reprints of two separately published pamphlets [1891a] and [1899]. This edition completes the Olms reprint editions of the works Frege published separately.]
+* Künne, W., 2010, *Die Philosophische Logik Gottlob Freges*, Frankfurt am Main: Vittorio Klostermann GmbH.
+* Müller, T., Schröder, B. and Stuhlmann-Laeisz, R. (eds.), 2009, *Gottlob Frege: Grundgesetze der Arithmetik* (*Begriffsschriftlich Abgeleitet. Band I und II*, Paderborn: Mentis.
+* Patzig, G. (ed.), 1962, *Funktion, Begriff, Bedeutung: Fünf logische Studien*, Göttingen: Vandenhoeck & Ruprecht
+* Patzig, G. (ed.), 1966, *Logische Untersuchungen*, Göttingen: Vandenhoeck & Ruprecht
+* Thiel, C. (ed.), 1988, *Die Grundlagen der Arithmetik* (critical edition of Frege [1884]), Hamburg: Felix Meiner
+* Thiel, C. (ed.), 1998, *Grundgesetze der Arithmetik*, Hildesheim: Olms; a new edition of Frege [1893] and [1903a], with Corrigenda citing the 1962 [1966] reprints.)

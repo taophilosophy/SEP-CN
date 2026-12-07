@@ -1,4 +1,5 @@
 # Defaults in Semantics and Pragmatics
+
 **First published Fri Jun 30, 2006; substantive revision Tue Jun 30, 2026**
 
 *Jaszczolt, Katarzyna M.*
@@ -122,7 +123,7 @@ As was discussed earlier in this section, cancellability is still a matter of di
 
 ### 1.3 Computational Semantics Landscape
 
-Defaults and nonmonotonic reasoning are also well entrenched in computational linguistics. Defaults are distinguished there with respect to various units of meaning, from morphemes and words to multisentential units (Asher & Lascarides 1995; Lascarides & Copestake 1998)[^asher-1995][^lascarides-1998]. First, I focus on intersentential default links, and next, I place ‘glue logic’ in the context of some other understandings of defaults in computational semantics.
+Defaults and nonmonotonic reasoning are also well entrenched in [computational linguistics](../c/computational-linguistics.md). Defaults are distinguished there with respect to various units of meaning, from morphemes and words to multisentential units (Asher & Lascarides 1995; Lascarides & Copestake 1998)[^asher-1995][^lascarides-1998]. First, I focus on intersentential default links, and next, I place ‘glue logic’ in the context of some other understandings of defaults in computational semantics.
 
 The tradition of defaults in nonmonotonic reasoning can be traced back to Humboldt, Jespersen and Cassirer, and more recently to Reiter’s (1980)[^reiter-1980] default logic and his default rules of the form:
 
@@ -134,7 +135,7 @@ where *C* can be concluded if *A* has been concluded and *B* can be assumed (and
 
 But the resulting logic will become nonmonotonic because there are default rules and default operators in the language. The literature on the topic is vast and is best considered as a separate topic from our current concern (see e.g., Thomason (1997)[^thomason-1997] for an overview).
 
-A good example of how default interpretations can be accounted for in formal semantic theory is Segmented Discourse Representation Theory (SDRT, e.g., Asher & Lascarides 2003)[^asher-2003]. SDRT is an offshoot of Discourse Representation Theory, a dynamic semantic approach to meaning according to which meaning arises incrementally through context change (see the entry on discourse representation theory). In SDRT, defaults are regarded as highly probable routes that an interpretation of a sentence may take in a particular situation of discourse. There are rules of discourse, so-called *rhetorical structure rules*, that produce such default interpretations. These rules spell out the overall assumption that discourse is coherent and that this coherence can be further elaborated on by proposing a set of regularities. For example, two events represented as two consecutive utterances are presumed to stand in the relation of *Narration*, where the event described in the first utterance precedes the one from the second utterance. If the second utterance describes a state, then it stands in the relation of *Background* to the first one. There are many other types of such relations, among them *Explanation* and *Elaboration*. Axioms prevent a relation from being of two incompatible types at the same time. The relations between states and events are computed as strong probabilities, in the process called defeasible reasoning. The laws of reasoning are ‘defeasible’ in the sense that if the antecedent of a default rule is satisfied, then its consequent is normally, but not always, satisfied. The inference *normally*, but not *always*, obtains: ceteris paribus, the relation predicted by the law obtains, but in certain circumstances it may not. It is also nonmonotonic in that the relation may disappear with the growth of information.
+A good example of how default interpretations can be accounted for in formal semantic theory is Segmented Discourse Representation Theory (SDRT, e.g., Asher & Lascarides 2003)[^asher-2003]. SDRT is an offshoot of Discourse Representation Theory, a dynamic semantic approach to meaning according to which meaning arises incrementally through context change (see the entry on [discourse representation theory](../d/discourse-representation-theory.md)). In SDRT, defaults are regarded as highly probable routes that an interpretation of a sentence may take in a particular situation of discourse. There are rules of discourse, so-called *rhetorical structure rules*, that produce such default interpretations. These rules spell out the overall assumption that discourse is coherent and that this coherence can be further elaborated on by proposing a set of regularities. For example, two events represented as two consecutive utterances are presumed to stand in the relation of *Narration*, where the event described in the first utterance precedes the one from the second utterance. If the second utterance describes a state, then it stands in the relation of *Background* to the first one. There are many other types of such relations, among them *Explanation* and *Elaboration*. Axioms prevent a relation from being of two incompatible types at the same time. The relations between states and events are computed as strong probabilities, in the process called defeasible reasoning. The laws of reasoning are ‘defeasible’ in the sense that if the antecedent of a default rule is satisfied, then its consequent is normally, but not always, satisfied. The inference *normally*, but not *always*, obtains: ceteris paribus, the relation predicted by the law obtains, but in certain circumstances it may not. It is also nonmonotonic in that the relation may disappear with the growth of information.
 
 SDRT includes the following components: (i) the semantics of sentences alone, that is the underspecified output of the syntactic processing of the sentences; (ii) the semantics of information content, that is, further addition to these underdetermined meanings, including default additions summarised by rhetorical structure rules; and (iii) the semantics of information packaging that ‘glues’ such enriched representations by means of the rules of the rhetorical structure of discourse. This ‘gluing together’ is defeasible, in that the rules result in the dependency *A*>*B*, that is ‘if *A*, then normally *B*’, where *A* and *B* stand for the enriched propositional representations of two sentences. In other words, they stand for the meanings of two consecutive utterances.
 
@@ -292,7 +293,7 @@ You pushed me and I fell.
 
 You pushed me and as a result I fell.
 
-As regards feature 7, it is at least conceivable that presumed meanings arise as soon as the triggering word or construction has been processed by the hearer. For Levinson (1995, 2000)[^levinson-1995][^levinson-2000], salient meanings have this property of arising even before the processing of the sentence is completed but can subsequently be cancelled if further context witnesses against them. In other words, they arise *pre-propositionally* or *locally*. Discourse interpretation proceeds incrementally and similarly the assignment of default meanings to the processed segments is incremental. For example, the scalar term *many* in (16a) triggers the presumed meaning *not all* as soon as it has been processed. The subscript _{d} in (16b) stands for the default meaning and is placed immediately after the triggering construction.
+As regards feature 7, it is at least conceivable that presumed meanings arise as soon as the triggering word or construction has been processed by the hearer. For Levinson (1995, 2000)[^levinson-1995][^levinson-2000], salient meanings have this property of arising even before the processing of the sentence is completed but can subsequently be cancelled if further context witnesses against them. In other words, they arise *pre-propositionally* or *locally*. Discourse interpretation proceeds incrementally and similarly the assignment of default meanings to the processed segments is incremental. For example, the scalar term *many* in (16a) triggers the presumed meaning *not all* as soon as it has been processed. The subscript <sub>d</sub> in (16b) stands for the default meaning and is placed immediately after the triggering construction.
 
 **(16a)**
 
@@ -300,7 +301,7 @@ Many people liked Peter Carey’s new novel.
 
 **(16b)**
 
-Many (_{d} many but not all) people liked Peter Carey’s new novel.
+Many (<sub>d</sub> many but not all) people liked Peter Carey’s new novel.
 
 Similarly, ‘paper cup’ and ‘tea cup’ give rise to presumed meanings locally, as in (17b) and (18b) respectively.
 
@@ -310,7 +311,7 @@ Those paper cups are not suitable for hot drinks.
 
 **(17b)**
 
-Those paper cups (_{d} cups made of paper) are not suitable for hot drinks.
+Those paper cups (<sub>d</sub> cups made of paper) are not suitable for hot drinks.
 
 **(18a)**
 
@@ -318,7 +319,7 @@ I want three tea cups, three saucers and three spoons please.
 
 **(18b)**
 
-I want three tea cups (_{d} cups used for drinking tea), three saucers and three spoons please.
+I want three tea cups (<sub>d</sub> cups used for drinking tea), three saucers and three spoons please.
 
 Inferences such as those in (17b) and (18b) are very common. They are, however, substantially different from the inference in (16b), in that the resulting meaning is the lexical meaning of the collocation, similar to that of a compound. Other examples include ‘pocket knife’ vs. e.g., ‘bread knife’, and ‘coffee spoon’ vs. e.g., ‘silver spoon’. It is worth remembering that on Levinson’s account, presumed, salient interpretations can be explained through the principles of rational communicative behaviour summed up as his Q, I and M heuristics (see Section 1.2 and Levinson 1995, 2000)[^levinson-1995][^levinson-2000]. (16b) arises through the Q-heuristic, ‘What isn’t said isn’t’, while (17b) and (18b) arise through the I-heuristic, ‘What is expressed simply is stereotypically exemplified’. Most generally, the defaults that arise through the Q-heuristic exploit a comparison with what was not, but might have been, said. For example, ‘most’ triggers an inference to a denial of a stronger item ‘all’; ‘believe’ triggers an inference to ‘not know’. At the same time, they are easily cancellable, as (16c) illustrates.
 
@@ -470,19 +471,15 @@ In this context, can we safely assume that the concept of default meaning will s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=defaults-semantics-pragmatics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/defaults-semantics-pragmatics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=defaults-semantics-pragmatics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/defaults-semantics-pragmatics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=defaults-semantics-pragmatics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/defaults-semantics-pragmatics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=defaults-semantics-pragmatics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/defaults-semantics-pragmatics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Jurafsky, D. & J. H. Martin, 2026, *Speech and Language Processing*, 3rd edition draft, Jan 6, 2026 release https://web.stanford.edu/~jurafsky/slp3/ (2nd edition 2009, London: Pearson Education).
+* Jurafsky, D. & J. H. Martin, 2026, *Speech and Language Processing*, 3rd edition draft, Jan 6, 2026 release https://web.stanford.edu/~jurafsky/slp3/ (2nd edition 2009, London: Pearson Education).
 
 ## Related Entries
 
-discourse representation theory | Grice, Paul | implicature | linguistics: computational | logic: non-monotonic | logical form | meaning, theories of | pragmatics | reasoning: defeasible | speech acts
+[discourse representation theory](../d/discourse-representation-theory.md) | [Grice, Paul](../g/grice.md) | [implicature](../i/implicature.md) | [linguistics: computational](../c/computational-linguistics.md) | [logic: non-monotonic](../l/logic-nonmonotonic.md) | [logical form](../l/logical-form.md) | [meaning, theories of](../m/meaning.md) | [pragmatics](../p/pragmatics.md) | [reasoning: defeasible](../r/reasoning-defeasible.md) | [speech acts](../s/speech-acts.md)
 
 ### Acknowledgments
 

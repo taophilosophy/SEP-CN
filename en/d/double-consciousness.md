@@ -1,4 +1,5 @@
 # Double Consciousness
+
 **First published Mon Mar 21, 2016; substantive revision Thu Feb 16, 2023**
 
 *Pittman, John P.*
@@ -363,14 +364,14 @@ All previous critical attention has been fixed steadily on the spiritual aspect 
 
 The *spiritual* correlate of these environing conditions would include some combination of at least some of these sorts of emergent aspects:
 
-- harboring a view of oneself premised on false, demeaning, or derogatory estimations of one’s capabilities, preferences, aptitudes and desires – estimations made primarily or exclusively due to one’s racial identity – and a consequent determination of a life course and practical orientation to one’s goals and to others based upon those estimations;
-- a tendency to confuse two distinct sets of attitudes, feelings, and beliefs about oneself and one’s disfavored racial group, to being “all mixed up” and/or in a state of double-mindedness, ambivalence, inner turmoil or indecision in relation to conflicting or opposed views and feelings about oneself and/or one’s social situation;
-- an awareness of oneself as characterized by others in an unfavorable or demeaning way in keeping with disparaging descriptors associated with one’s racial identity;
-- a reflective confrontation with a stable social situation characterized by consistent disparities in the life-prospects, achievements, social station, power, wealth, and cultural recognition typically available to members of one’s race relative to a dominant race;
-- a consciousness of and feelings related to a tension associated with being taken for, or acting as, a member or representative of a devalued race to members of the dominant race, in either a cultural, social, or a political capacity;
-- a practical attitude or orientation, for strategic purposes related to the pursuit of socially recognized goods or personal goals, involving the ascription to others of beliefs, intentions, expectations or reactions to one’s acts or words predicated on a falsely degrading, fearful, or dismissive judgment of who or what one is, on the basis of one’s race, and revision or adjustment of one’s plans on the basis of such ascriptions;
-- a pervasive sense of uncertainty regarding the reception of oneself, one’s activities and projects by others, under the weight of inappropriate, prejudicial, false and/or demeaning generalizations based on one’s race;
-- the experience of a feeling or feelings of despair, rage, anger, frustration, distress, or some combination of these, arising from and in keeping with recognition or awareness of any of the sorts of experiences listed above.
+* harboring a view of oneself premised on false, demeaning, or derogatory estimations of one’s capabilities, preferences, aptitudes and desires – estimations made primarily or exclusively due to one’s racial identity – and a consequent determination of a life course and practical orientation to one’s goals and to others based upon those estimations;
+* a tendency to confuse two distinct sets of attitudes, feelings, and beliefs about oneself and one’s disfavored racial group, to being “all mixed up” and/or in a state of double-mindedness, ambivalence, inner turmoil or indecision in relation to conflicting or opposed views and feelings about oneself and/or one’s social situation;
+* an awareness of oneself as characterized by others in an unfavorable or demeaning way in keeping with disparaging descriptors associated with one’s racial identity;
+* a reflective confrontation with a stable social situation characterized by consistent disparities in the life-prospects, achievements, social station, power, wealth, and cultural recognition typically available to members of one’s race relative to a dominant race;
+* a consciousness of and feelings related to a tension associated with being taken for, or acting as, a member or representative of a devalued race to members of the dominant race, in either a cultural, social, or a political capacity;
+* a practical attitude or orientation, for strategic purposes related to the pursuit of socially recognized goods or personal goals, involving the ascription to others of beliefs, intentions, expectations or reactions to one’s acts or words predicated on a falsely degrading, fearful, or dismissive judgment of who or what one is, on the basis of one’s race, and revision or adjustment of one’s plans on the basis of such ascriptions;
+* a pervasive sense of uncertainty regarding the reception of oneself, one’s activities and projects by others, under the weight of inappropriate, prejudicial, false and/or demeaning generalizations based on one’s race;
+* the experience of a feeling or feelings of despair, rage, anger, frustration, distress, or some combination of these, arising from and in keeping with recognition or awareness of any of the sorts of experiences listed above.
 
 This list, while including the sense of “double-consciousness” as Du Bois develops the idea in *Souls* (particularly the first three items), also expands the sense of “double consciousness” to include more active, practical, and critical appropriations of the situation established by the color line. Finally, and in this practical spirit, Medina has put ‘kaleidoscopic consciousness’ forward as an activist, resistant form of epistemic sensitivity to the socially corrosive effects of the multiplicitous oppressive structures in modern societies.
 
@@ -386,20 +387,16 @@ These works cited in this article (listed chronologically by original publicatio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=double-consciousness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/double-consciousness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=double-consciousness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/double-consciousness/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=double-consciousness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/double-consciousness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=double-consciousness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/double-consciousness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [W.E.B. Du Bois](http://www.webdubois.org/), webpages on Du Bois, created and curated by Robert W. Williams, Political Science Department, Bennett College.
-- [W.E.B. Du Bois: Online Resources](https://www.loc.gov/rr/program/bib/dubois/), a Library of Congress site of resources on Du Bois.
+* [W.E.B. Du Bois](http://www.webdubois.org/), webpages on Du Bois, created and curated by Robert W. Williams, Political Science Department, Bennett College.
+* [W.E.B. Du Bois: Online Resources](https://www.loc.gov/rr/program/bib/dubois/), a Library of Congress site of resources on Du Bois.
 
 ## Related Entries
 
-Africana Philosophy | consciousness | Du Bois, W.E.B. | Fanon, Frantz | race race: and Black identity
+[Africana Philosophy](../a/africana.md) | [consciousness](../c/consciousness.md) | [Du Bois, W.E.B.](../d/dubois.md) | [Fanon, Frantz](../f/frantz-fanon.md) | [race](../r/race.md) race: and Black identity
 
 ### Acknowledgments
 

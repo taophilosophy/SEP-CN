@@ -1,4 +1,5 @@
 # Descriptive Decision Theory
+
 **First published Tue Sep 26, 2017**
 
 *Chandler, Jake*
@@ -209,13 +210,7 @@ The constraint can more helpfully be put as follows: In comparing two acts, one 
 
 In another classic challenge to SEU, Ellsberg (1961)[^ellsberg-1961] asked subjects to consider a setup in which an urn contains 30 red balls and 60 black or yellow balls in unknown relative proportions and report their preferences between various bets on the colour of a ball drawn at random from the urn. The preferences elicited were the ones holding between $f_1$ and $g_1$ below, on the one hand, and $f_2$ and $g_2$, on the other:
 
-|   | $\overbrace{\phantom{30 balls}}^{\textrm{30 balls}}$ | $\overbrace{\phantom{45630 balls}}^{\textrm{60 balls}}$ |   |
-| --- | --- | --- | --- |
-|   | r | b | y |
-| $f_1$ | \$100 | \$0 | \$0 |
-| $g_1$ | \$0 | \$100 | \$0 |
-| $f_2$ | \$100 | \$0 | \$100 |
-| $g_2$ | \$0 | \$100 | \$100 |
+<table> <tr> <td>&nbsp;</td> <td> $\overbrace{\phantom{30 balls}}^{\textrm{30 balls}}$ </td> <td colspan="2" style="text-align:center"> $\overbrace{\phantom{45630 balls}}^{\textrm{60 balls}}$</td></tr> <tr> <td style="border-bottom: solid thin">&nbsp; </td> <td style="border-bottom: solid thin"> r </td> <td style="border-bottom: solid thin"> b </td> <td style="border-bottom: solid thin"> y </td></tr> <tr> <td> $f_1$ </td> <td> $100 </td> <td> $0 </td> <td> $0 </td></tr> <tr> <td> $g_1$ </td> <td> $0 </td> <td> $100 </td> <td> $0 </td></tr> <tr> <td> $f_2$ </td> <td> $100 </td> <td> $0 </td> <td> $100 </td></tr> <tr> <td> $g_2$ </td> <td> $0 </td> <td> $100 </td> <td> $100</td></tr> </table>
 
 Ellsberg reported that a majority of subjects exhibited the preferences $f_1\succ g_1$, but $g_2\succ f_2$, an instance of a phenomenon that has come to be known as *ambiguity aversion*: a relative preference for betting on events of known rather than unknown (“ambiguous”) probability.
 
@@ -263,7 +258,7 @@ Still, MEU remains rather restrictive, as it enforces a fairly radical form of a
 
 $$\tag{6}U(f)=\alpha\inf\limits_{P\in\Gamma} \Big(\sum\limits_{i=1}^n P(E_i^f)u(x_i)\Big) + (1-\alpha)\sup\limits_{P\in\Gamma} \Big(\sum\limits_{i=1}^n P(E_i^f)u(x_i)\Big)$$
 
-where $\alpha\in[0,1]$. With $\alpha=1$, one recovers the highly ambiguity-averse MEU. With $\alpha=0$, we have strongly ambiguity-loving preferences. The parameter *α* is thus in a sense interpretable as a measure of ambiguity aversion.[^note-14]^{,}[^note-15]
+where $\alpha\in[0,1]$. With $\alpha=1$, one recovers the highly ambiguity-averse MEU. With $\alpha=0$, we have strongly ambiguity-loving preferences. The parameter *α* is thus in a sense interpretable as a measure of ambiguity aversion.[^note-14]<sup>,</sup>[^note-15]
 
 Just as with MEU, however, *α*-MEU restricts its attention to extremal expected utilities (in this instance best- as well as worst-case). A popular class of proposals allows for the full range of expected utilities across *Γ* to be factored in, by supplementing the multiple prior model with a *higher order probability distribution* $\mu$. One well-known functional form, that notably features in the “*Smooth Model*” of Klibanoff *et al.* (2005), involves taking the expectation, relative to $\mu$, of the *weighted* expected utilities, relative to the members of *Γ*:
 
@@ -277,13 +272,7 @@ A concave *Φ* will overweigh low expected utilities, resulting in relatively am
 
 While all models mentioned above impose transitivity on preferences, there is a long history of investigating possible violations of the principle, both with respect to choice under certainty and choice under risk. Regarding the latter, in a classic early study, Tversky (1969)[^tversky-1969], suggested significant systematic violations of the transitivity of strict preference, which is entailed by that of weak preference, in relation to a series of lotteries $P_1$–$P_5$, each offering a chance $p_i$ of receiving a prize $x_i$ and a complementary chance of receiving nothing:
 
-|   | $p_i$ | $x_i$ |
-| --- | --- | --- |
-| $P_1$ | $\nicefrac{7}{24}$ | \$$5$ |
-| $P_2$ | $\nicefrac{8}{24}$ | \$$4.75$ |
-| $P_3$ | $\nicefrac{9}{24}$ | \$$4.5$ |
-| $P_4$ | $\nicefrac{10}{24}$ | \$$4.25$ |
-| $P_5$ | $\nicefrac{11}{24}$ | \$$4$ |
+<table> <thead> <tr class="header"> <th scope="col" style="border-bottom: solid thin"></th> <th scope="col" style="border-bottom: solid thin">$p_i$</th> <th scope="col" style="border-bottom: solid thin">$x_i$</th> </tr> </thead> <tbody> <tr class="odd"> <th scope="row">$P_1$</th> <td>$\nicefrac{7}{24}$</td> <td>$$5$</td> </tr> <tr class="even"> <th scope="row">$P_2$</th> <td>$\nicefrac{8}{24}$</td> <td>$$4.75$</td> </tr> <tr class="odd"> <th scope="row">$P_3$</th> <td>$\nicefrac{9}{24}$</td> <td>$$4.5$</td> </tr> <tr class="even"> <th scope="row">$P_4$</th> <td>$\nicefrac{10}{24}$</td> <td>$$4.25$</td> </tr> <tr class="odd"> <th scope="row">$P_5$</th> <td>$\nicefrac{11}{24}$</td> <td>$$4$</td> </tr> </tbody> </table>
 
 Tversky took his data to suggest that a significant number of subjects were prone to expressing strict preferences for each lottery over its immediate successor, but a strict preference for the last lottery over the first. He proposed that these subjects ranked adjacent lotteries by mere payoff as the differences in the probabilities of winning were barely perceptible, but took probability of winning into consideration in the comparison between $P_1$ and $P_5$, since the difference in values there was large. Although Tversky’s results were later replicated, it should be noted that there is ongoing controversy surrounding the level of empirical support for intransitive preference (see Regenwetter *et al.* 2011 for a recent literature review)[^regenwetter-2011].
 
@@ -307,11 +296,7 @@ Loomes & Sugden (1982) have shown that, at least under the assumption of probabi
 
 To obtain a sense of the violations of transitivity predicted by Regret Theory, here is an example due to Loomes & Sugden 1987. Assume convexity of *Ψ* and consider the following decision problem, where $x_1\prec x_2\prec x_3$ and $P(A_i)=\nicefrac{1}{3}$:
 
-|   | $A_1$ | $A_2$ | $A_3$ |
-| --- | --- | --- | --- |
-| $f$ | $x_1$ | $x_2$ | $x_3$ |
-| $g$ | $x_3$ | $x_1$ | $x_2$ |
-| $h$ | $x_2$ | $x_3$ | $x_1$ |
+<table> <thead> <tr class="header"> <th scope="col" style="border-bottom: solid thin"></th> <th scope="col" style="border-bottom: solid thin">$A_1$</th> <th scope="col" style="border-bottom: solid thin">$A_2$</th> <th scope="col" style="border-bottom: solid thin">$A_3$</th> </tr> </thead> <tbody> <tr> <th scope="row">$f$</th> <td>$x_1$</td> <td>$x_2$</td> <td>$x_3$</td> </tr> <tr> <th scope="row">$g$</th> <td>$x_3$</td> <td>$x_1$</td> <td>$x_2$</td> </tr> <tr> <th scope="row">$h$</th> <td>$x_2$</td> <td>$x_3$</td> <td>$x_1$</td> </tr> </tbody> </table>
 
 According to Regret Theory, $f\succ g$ iff
 
@@ -373,20 +358,16 @@ While the philosophical literature on the topic remains rather sparse, there is 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-theory-descriptive). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/decision-theory-descriptive/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=decision-theory-descriptive&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/decision-theory-descriptive/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-theory-descriptive" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/decision-theory-descriptive/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=decision-theory-descriptive&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/decision-theory-descriptive/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography](https://personal.eur.nl/wakker/refs/webrfrncs.docx), Annotated, in Word, by Peter Wakker; a useful resources that starts with a list of keywords and abbreviations, but consists mostly of an annotated list of references with links to the paper when available.
-- [Decision Theory Forum](https://groups.google.com/forum/#!forum/decision_theory_forum), on Google Groups; includes regular posts from leading decision theorists, including conference annoucements and the like.
+* [Bibliography](https://personal.eur.nl/wakker/refs/webrfrncs.docx), Annotated, in Word, by Peter Wakker; a useful resources that starts with a list of keywords and abbreviations, but consists mostly of an annotated list of references with links to the paper when available.
+* [Decision Theory Forum](https://groups.google.com/forum/#!forum/decision_theory_forum), on Google Groups; includes regular posts from leading decision theorists, including conference annoucements and the like.
 
 ## Related Entries
 
-belief, formal representations of | decision theory | economics: philosophy of | preferences | probabilities, imprecise | rational choice, normative: expected utility
+[belief, formal representations of](../f/formal-belief.md) | [decision theory](../d/decision-theory.md) | [economics: philosophy of](../e/economics.md) | [preferences](../p/preferences.md) | [probabilities, imprecise](../i/imprecise-probabilities.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md)
 
 ### Acknowledgments
 
@@ -438,11 +419,11 @@ the slope of the line being independent of $P(x_1)$ and $P(x_2)$.
 
 [^note-18]: Regret Theory proposes to replace SEU with a more general model that accommodates certain behaviours that can be plausibly interpreted as violating Transitivity or Independence. It is suggestive, however, of an alternative position which interprets these behaviours in a manner that renders them *consistent* with the standard model. This position involves “*fine-graining*” the description of the outcomes involved, so as to distinguish
 
-- (a)two menu-*dependent* outcomes (e.g., its being the case that $x_1$ rather than $x_3$ versus its being the case that $x_1$ rather than $x_2$; denote these respectively by $\langle x_1, x_3\rangle$ and $\langle x_1, x_2\rangle$) with corresponding menu-*independent* utilities (e.g., $u(\langle x_1, x_3\rangle)$ versus $u(\langle x_1, x_2\rangle)$),
+* (a)two menu-*dependent* outcomes (e.g., its being the case that $x_1$ rather than $x_3$ versus its being the case that $x_1$ rather than $x_2$; denote these respectively by $\langle x_1, x_3\rangle$ and $\langle x_1, x_2\rangle$) with corresponding menu-*independent* utilities (e.g., $u(\langle x_1, x_3\rangle)$ versus $u(\langle x_1, x_2\rangle)$),
 
 where Regret Theory only recognises
 
-- (b)one menu-*independent* outcome (e.g., its being the case that $x_1$) with two menu-*dependent* utilities (e.g., $M(x_1, x_3)$ versus $M(x_1, x_2)$).
+* (b)one menu-*independent* outcome (e.g., its being the case that $x_1$) with two menu-*dependent* utilities (e.g., $M(x_1, x_3)$ versus $M(x_1, x_2)$).
 
 Note that the general strategy of fine-graining outcome descriptions to defuse apparent counterexamples to expected utility maximisation has been carried out with respect to a variety cases and in a variety of manners. For more on this, see Buchak (2013: Ch. 4) and works referenced therein, including Broome (1991)[^broome-1991], Weber (1998)[^weber-1998], and Weirich (1986)[^weirich-1986].
 
@@ -452,13 +433,13 @@ Note that the general strategy of fine-graining outcome descriptions to defuse a
 
 > [SEU] is normative in the sense that the theory is “absolutely convincing” which implies that men will act accordingly. If they deviate from the theory, an explanation of the theory and of their deviation will cause them to readjust their behavior
 
-[^note-21]: For illustrations, see Section 4 of the entry titled normative theories of rational choice: expected utility.
+[^note-21]: For illustrations, see Section 4 of the entry titled [normative theories of rational choice: expected utility](../r/rationality-normative-utility.md).
 
-[^note-22]: This is not to say, of course, that SEU is uncontroversial in philosophy. The completeness requirement has been a long-time suspect, in terms of normative, in addition to empirical, adequacy. Anand (2009)[^anand-2009][^anand-2009-2] offers a rather critical review of the case for transitivity of rational preferences, as does Maher (1993: Ch. 2), who remains more optimistic. The normative adequacy of the assumption of probabilistic belief has also been under scrutiny for many years. It has been claimed for instance that probabilistic beliefs have insufficient structure (i) to be able to model a doxastic state that rationality requires to reflect not only the balance, but also what Keynes (1921)[^keynes-1921] called the “weight”, of evidence (see, e.g., Joyce 2005)[^joyce-2005] or again (ii) to be able to model certain types of rationally permissible agnosticism, as suggested by van Fraassen’s “Water/Wine” problem (van Fraassen 1989)[^fraassen-1989]. See the entry titled imprecise probabilities for further various endorsements of multiple prior models in the philosophical literature, as well as the entry titled formal representations of belief. For cases in which probabilistic belief holds, in cases of decision making under risk, philosophical thinking has tended to take a more orthodox line. One notable recent exception here is Buchak (2013)[^buchak-2013], who has defended the normative adequacy of RDU. See Chs. 5–7 of her book. Doubts regarding Independence are also voiced in an accessible handbook entry by McClennen (2009)[^mcclennen-2009]. See Maher (1993: Ch. 3) for a less pessimistic survey of the considerations.
+[^note-22]: This is not to say, of course, that SEU is uncontroversial in philosophy. The completeness requirement has been a long-time suspect, in terms of normative, in addition to empirical, adequacy. Anand (2009)[^anand-2009][^anand-2009-2] offers a rather critical review of the case for transitivity of rational preferences, as does Maher (1993: Ch. 2), who remains more optimistic. The normative adequacy of the assumption of probabilistic belief has also been under scrutiny for many years. It has been claimed for instance that probabilistic beliefs have insufficient structure (i) to be able to model a doxastic state that rationality requires to reflect not only the balance, but also what Keynes (1921)[^keynes-1921] called the “weight”, of evidence (see, e.g., Joyce 2005)[^joyce-2005] or again (ii) to be able to model certain types of rationally permissible agnosticism, as suggested by van Fraassen’s “Water/Wine” problem (van Fraassen 1989)[^fraassen-1989]. See the entry titled [imprecise probabilities](../i/imprecise-probabilities.md) for further various endorsements of multiple prior models in the philosophical literature, as well as the entry titled [formal representations of belief](../f/formal-belief.md). For cases in which probabilistic belief holds, in cases of decision making under risk, philosophical thinking has tended to take a more orthodox line. One notable recent exception here is Buchak (2013)[^buchak-2013], who has defended the normative adequacy of RDU. See Chs. 5–7 of her book. Doubts regarding Independence are also voiced in an accessible handbook entry by McClennen (2009)[^mcclennen-2009]. See Maher (1993: Ch. 3) for a less pessimistic survey of the considerations.
 
 [^note-23]: Unsurprisingly, analogous questions crop up in the recent experimental philosophy literature, in which it is suggested that empirical frequencies of intuitions regarding the applicability of a term may serve as defeasible evidence in favour of, or against, a particular theory of how the term ought to be applied. There, for instance, one also finds the recommendation that attention be focused on the judgments of the subset of the population that one would independently identify as “experts” (see, e.g., Hales 2006)[^hales-2006].
 
-[^note-24]: The connection has however been noted in the experimental philosophy literature, by Sytsma & Livengood 2014 and Talbot 2014. See List & Pettit (2011: Ch. 4) for accessible presentation of the theorem, which is also discussed in the entry titled social choice theory.
+[^note-24]: The connection has however been noted in the experimental philosophy literature, by Sytsma & Livengood 2014 and Talbot 2014. See List & Pettit (2011: Ch. 4) for accessible presentation of the theorem, which is also discussed in the entry titled [social choice theory](../s/social-choice.md).
 
 [^note-25]: Though see Mongin (2009)[^mongin-2009] for an alternative perspective on the development of alternatives to SEU.
 

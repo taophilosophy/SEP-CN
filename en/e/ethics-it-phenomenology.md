@@ -1,4 +1,5 @@
 # Phenomenological Approaches to Ethics and Information Technology
+
 **First published Sat Feb 19, 2005; substantive revision Thu Jun 29, 2017**
 
 *Introna, Lucas*
@@ -31,10 +32,10 @@ We started this discussion by suggesting that phenomenology investigates the con
 
 What is it that enables us to encounter music in its fullness even though we are always given, at any particular point in time, only some limited aspect of such a phenomenon (the current note I am hearing)? The answer of phenomenology is that it is the *transcendental horizon or conditions* that make our encounter with the world possible. One could say that the transcendental is the background, or horizon, that makes the meaningful experience of the foreground possible. Yet insofar as such a formulation suggests a background that is somehow separate and ‘behind’ that which appears in the foreground, it would be incorrect. The transcendental horizon is always and immediately already present in the very appearing as such—this is exactly what makes a horizon ‘disappear’ or withdraw from our focal awareness. It is so evident that it simply does not come up as an issue. It is this seemingly ‘forgotten’ constitutive horizon that is the focus of phenomenology. All phenomenological approaches have as their focus a ‘return’ to this vital co-constitutive interplay between the ‘foreground’ and the ‘background’. Thus, all phenomenological studies share at least the underlying view that technology and society co-constitute each other by being each other’s reciprocal and ongoing condition or possibility for being what they are. As such they continually draw on each other for their ongoing sense or meaning. For the purposes of this entry it might be best to indicate some of the existing phenomenological studies of technology in four different but intimately connected strands (this is not a comprehensive list, it is rather indicative of common themes or approaches):
 
-- Phenomenology as a fundamental critique of the technological attitude as such (Martin Heidegger 1977)[^heidegger-1977]
-- Original technicity and the human being (Stiegler 1998, 2009)[^stiegler-1998][^stiegler-2009];
-- The technological attitude as manifested in our contemporary relationship with particular technologies (Hubert Dreyfus 1992 and Albert Borgmann 1984)[^borgmann-1984][^dreyfus-1992];
-- A phenomenology of the human/technology relationship (Don Ihde 1990)[^ihde-1990].
+* Phenomenology as a fundamental critique of the technological attitude as such (Martin Heidegger 1977)[^heidegger-1977]
+* Original technicity and the human being (Stiegler 1998, 2009)[^stiegler-1998][^stiegler-2009];
+* The technological attitude as manifested in our contemporary relationship with particular technologies (Hubert Dreyfus 1992 and Albert Borgmann 1984)[^borgmann-1984][^dreyfus-1992];
+* A phenomenology of the human/technology relationship (Don Ihde 1990)[^ihde-1990].
 
 ### 2.1 A Fundamental Critique of the Technological Attitude
 
@@ -122,20 +123,11 @@ The phenomenological analysis and critique of virtuality is important because it
 
 The purpose of this entry is to provide the reader with a sense of the phenomenological approach to information technology and its social and ethical implications by contrasting it with two other approaches. It might be useful to summarize our discussion in the Table below. Obviously such a summary must be seen within the context of the whole entry and will be subject to the normal problems of such summative statements, namely that they do not always do justice to the ideas so summarized. Nevertheless, as a general guide it might help to further clarify some of the contrasts that the entry tried to suggest as useful in understanding the distinctiveness of the phenomenological approach.
 
-|   | **Artifact / tool Approach** |
-| --- | --- |
-| *View of technology / society relationship* | Technologies are tools that society draws upon to do certain things it would not otherwise be able to do. When tools become incorporated in practices it tends to have a more or less determinable impact on those practices. |
-| *Approach to ethical implications of technology* | The task of ethics is to analyze the impact of technology on practices by applying existing or new moral theories to construct guidelines or policies that will ‘correct’ the injustices or infringements of rights caused by the implementation and use of the particular technology. |
+<table> <tr> <td class="wid20"></td><td><b>Artifact / tool Approach</b> </td> </tr> <tr> <td><em>View of technology / society relationship</em></td> <td valign="top" width="80%">Technologies are tools that society draws upon to do certain things it would not otherwise be able to do. When tools become incorporated in practices it tends to have a more or less determinable impact on those practices.</td> </tr> <tr> <td><em>Approach to ethical implications of technology</em></td> <td>The task of ethics is to analyze the impact of technology on practices by applying existing or new moral theories to construct guidelines or policies that will &lsquo;correct&rsquo; the injustices or infringements of rights caused by the implementation and use of the particular technology.</td> </tr> </table>
 
-|   | **Social Constructivist Approach** |
-| --- | --- |
-| *View of technology / society relationship* | Technology and society co-construct each other from the start. There is an ongoing interplay between the social practices and the technological artifacts (both in its design and in its use). This ongoing interplay means that technological artifacts and human practices become embedded in a multiplicity of ways that are mostly not determinable in any significant way. |
-| *Approach to ethical implications of technology* | The task of ethics if to be actively involved in disclosing the assumptions, values and interests being ‘built into’ the design, implementation and use of the technology. The task of ethics is not to prescribe policies or corrective action as such but to continue to open the ‘black box’ for scrutiny and ethical consideration and deliberation. |
+<table> <tr> <td class="wid20"></td><td><b>Social Constructivist Approach</b></td> </tr> <tr> <td><em>View of technology / society relationship</em></td> <td>Technology and society co-construct each other from the start. There is an ongoing interplay between the social practices and the technological artifacts (both in its design and in its use). This ongoing interplay means that technological artifacts and human practices become embedded in a multiplicity of ways that are mostly not determinable in any significant way.</td> </tr> <tr> <td><em>Approach to ethical implications of technology</em></td> <td>The task of ethics if to be actively involved in disclosing the assumptions, values and interests being &lsquo;built into&rsquo; the design, implementation and use of the technology. The task of ethics is not to prescribe policies or corrective action as such but to continue to open the &lsquo;black box&rsquo; for scrutiny and ethical consideration and deliberation.</td> </tr> </table>
 
-|   | **Phenomenological Approach** |
-| --- | --- |
-| *View of technology / society relationship* | Technology and society co-constitute each other from the start. They are each other’s condition of possibility to be. Technology is not the artifact alone it is also the technological attitude or disposition that made the artifact appear as meaningful and necessary in the first instance. However, once in existence artifacts and the disposition that made them meaningful also discloses the world beyond the mere presence of the artifacts. |
-| *Approach to ethical implications of technology* | The task of ethics is ontological disclosure. To open up and reveal the conditions of possibility that make particular technologies show up as meaningful and necessary (and others not). It seeks to interrogate these constitutive conditions (beliefs, assumptions, attitudes, moods, practices, discourses, etc.) so as to problematize and question the fundamental constitutive sources of our ongoing being-with technology. |
+<table> <tr> <td class="wid20"></td><td><b>Phenomenological Approach</b></td> </tr> <tr> <td><em>View of technology / society relationship</em></td> <td>Technology and society co-constitute each other from the start. They are each other&rsquo;s condition of possibility to be. Technology is not the artifact alone it is also the technological attitude or disposition that made the artifact appear as meaningful and necessary in the first instance. However, once in existence artifacts and the disposition that made them meaningful also discloses the world beyond the mere presence of the artifacts.</td> </tr> <tr> <td><em>Approach to ethical implications of technology</em></td> <td>The task of ethics is ontological disclosure. To open up and reveal the conditions of possibility that make particular technologies show up as meaningful and necessary (and others not). It seeks to interrogate these constitutive conditions (beliefs, assumptions, attitudes, moods, practices, discourses, etc.) so as to problematize and question the fundamental constitutive sources of our ongoing being-with technology.</td> </tr> </table>
 
 ## References（引用注释）
 
@@ -143,21 +135,17 @@ The purpose of this entry is to provide the reader with a sense of the phenomeno
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-it-phenomenology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ethics-it-phenomenology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ethics-it-phenomenology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/ethics-it-phenomenology/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-it-phenomenology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-it-phenomenology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-it-phenomenology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/ethics-it-phenomenology/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Active and Passive Bodies: Comments on Don Ihde’s *Bodies in Technology*](https://scholar.lib.vt.edu/ejournals/SPT/v7n2/feenberg.html),” online manuscript, 2004, Andrew Feenberg (Canada Research Chair in Philosophy of Technology), Simon Fraser University.
-- “[From Essentialism to Constructivism: Philosophy of Technology at the Crossroads](https://www.sfu.ca/~andrewf/books/Essentialism_Constructivism_Philosophy_Technology_Crossroads.pdf),” a critique of Heidegger’s view of technology, online manuscript by Andrew Feenberg.
-- [Heidegger and Technology Links](http://www.beyng.com/hlinks/techlinks.html), links to papers on Heidegger’s view of technology.
+* “[Active and Passive Bodies: Comments on Don Ihde’s *Bodies in Technology*](https://scholar.lib.vt.edu/ejournals/SPT/v7n2/feenberg.html),” online manuscript, 2004, Andrew Feenberg (Canada Research Chair in Philosophy of Technology), Simon Fraser University.
+* “[From Essentialism to Constructivism: Philosophy of Technology at the Crossroads](https://www.sfu.ca/~andrewf/books/Essentialism_Constructivism_Philosophy_Technology_Crossroads.pdf),” a critique of Heidegger’s view of technology, online manuscript by Andrew Feenberg.
+* [Heidegger and Technology Links](http://www.beyng.com/hlinks/techlinks.html), links to papers on Heidegger’s view of technology.
 
 ## Related Entries
 
-computing: and moral responsibility | information technology: and moral values | phenomenology | technology, philosophy of
+[computing: and moral responsibility](../c/computing-responsibility.md) | [information technology: and moral values](../i/it-moral-values.md) | [phenomenology](../p/phenomenology.md) | [technology, philosophy of](../t/technology.md)
 
 [^achterhuis-2001]: Achterhuis, H. (ed.), 2001, *American Philosophy of Technology: The Empirical Turn* , Bloomington: Indiana University Press.
 

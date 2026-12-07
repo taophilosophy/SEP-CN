@@ -1,4 +1,5 @@
 # 18th Century French Aesthetics
+
 **First published Sun Feb 29, 2004; substantive revision Mon Nov 13, 2023**
 
 *Tsien, Jennifer, Morizot, Jacques*
@@ -167,19 +168,15 @@ Other useful anthologies include:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-18th-french). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetics-18th-french/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetics-18th-french&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetics-18th-french/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-18th-french" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetics-18th-french/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetics-18th-french&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetics-18th-french/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Encyclopédie online](http://encyclopedie.uchicago.edu/) (ARTFL)
+* [Encyclopédie online](http://encyclopedie.uchicago.edu/) (ARTFL)
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | aesthetics: German, in the 18th century | Aristotle, General Topics: aesthetics | Diderot, Denis | Enlightenment | Hume, David: aesthetics | Voltaire
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [Diderot, Denis](../d/diderot.md) | [Enlightenment](../e/enlightenment.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Voltaire](../v/voltaire.md)
 
 [^harrison-2000]: Harrison, Charles, Paul Wood, and Jason Gaiger (eds.), 2000, *Art in Theory, 1648–1815: An Anthology of Changing Ideas*, Oxford: Blackwell Publishers
 

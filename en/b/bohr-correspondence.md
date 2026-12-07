@@ -1,4 +1,5 @@
 # Bohr’s Correspondence Principle
+
 **First published Thu Oct 14, 2010; substantive revision Thu Aug 13, 2020**
 
 *Bokulich, Alisa, Bokulich, Peter*
@@ -297,23 +298,19 @@ In contrast to Post, Radder (1991)[^radder-1991] has claimed that the generalize
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bohr-correspondence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bohr-correspondence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bohr-correspondence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bohr-correspondence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bohr-correspondence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bohr-correspondence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bohr-correspondence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bohr-correspondence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bokulich, A., 2009, “[Three Puzzles about Bohr’s Correspondence Principle](http://philsci-archive.pitt.edu/4826/),” manuscript at PhilSci Archive.
-- [Niels Bohr’s Nobel Prize Lecture and a brief biography](http://nobelprize.org/nobel_prizes/physics/laureates/1922/bohr-lecture.html)
-- [Niels Bohr Archive](http://www.nba.nbi.dk/)
-- [Niels Bohr Library and Archives](http://www.aip.org/history/nbl/index.html)
-- [Sources for the History of Quantum Physics (guide to the Archives for History of Quantum Physics)](http://www.amphilsoc.org/guides/ahqp/)
+* Bokulich, A., 2009, “[Three Puzzles about Bohr’s Correspondence Principle](http://philsci-archive.pitt.edu/4826/),” manuscript at PhilSci Archive.
+* [Niels Bohr’s Nobel Prize Lecture and a brief biography](http://nobelprize.org/nobel_prizes/physics/laureates/1922/bohr-lecture.html)
+* [Niels Bohr Archive](http://www.nba.nbi.dk/)
+* [Niels Bohr Library and Archives](http://www.aip.org/history/nbl/index.html)
+* [Sources for the History of Quantum Physics (guide to the Archives for History of Quantum Physics)](http://www.amphilsoc.org/guides/ahqp/)
 
 ## Related Entries
 
-physics: intertheory relations in | quantum mechanics: Copenhagen interpretation of | quantum mechanics: the role of decoherence in | quantum theory: the Einstein-Podolsky-Rosen argument in | Uncertainty Principle
+[physics: intertheory relations in](../p/physics-interrelate.md) | [quantum mechanics: Copenhagen interpretation of](../q/qm-copenhagen.md) | [quantum mechanics: the role of decoherence in](../q/qm-decoherence.md) | [quantum theory: the Einstein-Podolsky-Rosen argument in](../q/qt-epr.md) | [Uncertainty Principle](../q/qt-uncertainty.md)
 
 ## Notes（原文脚注）
 

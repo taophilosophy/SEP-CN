@@ -1,4 +1,5 @@
 # Divine Simplicity
+
 **First published Mon Mar 20, 2006; substantive revision Fri Oct 20, 2023**
 
 *Vallicella, William F.*
@@ -294,19 +295,15 @@ What holds for MCA holds also for all the problems surrounding DDS detailed abov
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=divine-simplicity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/divine-simplicity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=divine-simplicity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/divine-simplicity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=divine-simplicity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/divine-simplicity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=divine-simplicity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/divine-simplicity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Pruss, Alexander, ‘[On Three Problems of Divine Simplicity](http://www.georgetown.edu/faculty/ap85/papers/On3ProblemsOfDivineSimplicity.html),’ manuscript available online.
+* Pruss, Alexander, ‘[On Three Problems of Divine Simplicity](http://www.georgetown.edu/faculty/ap85/papers/On3ProblemsOfDivineSimplicity.html),’ manuscript available online.
 
 ## Related Entries
 
-eternity, in Christian thought | God: and other necessary beings | immutability | simplicity
+[eternity, in Christian thought](../e/eternity.md) | [God: and other necessary beings](../g/god-necessary-being.md) | [immutability](../i/immutability.md) | [simplicity](../s/simplicity.md)
 
 [^andani-2022]: Andani, K., 2022, “Divine Simplicity and the Myth of Modal Collapse: An Islamic Neoplatonic Response,” *European Journal of Analytic Philosophy*, 18(2): 5–34.
 

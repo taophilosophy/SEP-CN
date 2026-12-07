@@ -1,4 +1,5 @@
 # Chinese Philosophy of Change (Yijing)
+
 **First published Fri Mar 29, 2019; substantive revision Mon Sep 18, 2023**
 
 *Hon, Tze-Ki*
@@ -151,29 +152,29 @@ For instance, Jing Fang (77–37 BCE) created the Hexagrams of Eight Palaces (*b
 
 Another new sequence of hexagrams was the “waning and waxing hexagrams” (*xiaoxi gua* 消息卦) perfected by Yu Fan (164–233). Representing the ebb and flow of the *yin* and *yang* cosmic forces, the “waning and waxing hexagrams” go as follows:
 
-*Fu* ䷗_{[24]} →
+*Fu* ䷗<sub>[24]</sub> →
 
-*Lin* ䷒_{[19]} →
+*Lin* ䷒<sub>[19]</sub> →
 
-*Tai* ䷊_{[11]} →
+*Tai* ䷊<sub>[11]</sub> →
 
-*Dazhuang* ䷡_{[34]} →
+*Dazhuang* ䷡<sub>[34]</sub> →
 
-*Guai* ䷪_{[43]} →
+*Guai* ䷪<sub>[43]</sub> →
 
-*Qian* ䷀_{[1]} →
+*Qian* ䷀<sub>[1]</sub> →
 
-*Gou* ䷫_{[44]} →
+*Gou* ䷫<sub>[44]</sub> →
 
-*Dun* ䷠_{[33]} →
+*Dun* ䷠<sub>[33]</sub> →
 
-*Pi* ䷋_{[12]} →
+*Pi* ䷋<sub>[12]</sub> →
 
-*Guan* ䷓_{[20]} →
+*Guan* ䷓<sub>[20]</sub> →
 
-*Bo* ䷖_{[23]} →
+*Bo* ䷖<sub>[23]</sub> →
 
-*Kun* ䷁_{[2]} →
+*Kun* ䷁<sub>[2]</sub> →
 
 (back to *Fu*)
 
@@ -182,7 +183,7 @@ When reading from *Fu* to *Qian*, the *yang* force gradually increases while the
 By developing these new hexagram sequences, the Han *Changes* commentators wanted to achieve two goals. First, they freed themselves from the original sequence of the 64 hexagrams that was, to them, incoherent and inconsistent. To the Han commentators, the problem of the original sequence was its failure in lining up hexagrams in accordance with their graphic images. By creating new sequences, the Han scholars were able to match perfectly the hexagram images with the ebb and flow of cosmic forces (Redmond & Hon 2014: 159–163)[^redmond-2014]. Second, with the new sequences, the Han commentators were better equipped to synchronize the hexagrams with the lunar calendar, showing a direct correspondence between the ebb and flow of the cosmic forces and the cycles of life in human society (R. Smith 2008: 62–77)[^smith-2008]. For instance, the “waning and waxing hexagrams” were assigned to represent months in the lunar calendar (Nielson 2003: 275–76):
 
 | *Fu* | ䷗ | the eleventh month |
-| --- | --- | --- |
+| ---- | -- | ------------------ |
 | *Lin* | ䷒ | the twelfth month |
 | *Tai* | ䷊ | the first month of the following year |
 | *Dazhuang* | ䷡ | the second month |
@@ -281,9 +282,9 @@ On the surface, these three approaches—the cosmological approach, the rational
 
 Yet, in their own ways, these three approaches offer answers to the human anxiety over uncertainty. They give hope to readers by transforming the trigrams and hexagrams into symbols to discuss the human roles in the unfolding of the universe (Cheng 2003; Cheng & Ng 2009; Redmond & Hon 2014: 140–57; R. Smith 2008: 31–48)[^cheng-2003][^cheng-2009][^redmond-2014][^smith-2008]. Together, they make three arguments:
 
-- Because the universe is an open system that is self-generative and self-transformative, we must live with ceaseless change;
-- Because changes take place all the time, we must find ways to understand their patterns and to navigate their complexity;
-- In every moment, we must be ready to make difficult decisions in order to find peace and comfort in life.
+* Because the universe is an open system that is self-generative and self-transformative, we must live with ceaseless change;
+* Because changes take place all the time, we must find ways to understand their patterns and to navigate their complexity;
+* In every moment, we must be ready to make difficult decisions in order to find peace and comfort in life.
 
 By emphasizing our need to make difficult decisions in the world of constant changes, the authors of *Changes* are not suggesting us to be over-worried. Rather, they remind us of our limited ability in understanding the complexity and fluidity of our world. After honestly accepting our finitude, the authors of *Changes* suggest us to be active and aggressive in reshaping our situation. Here, the turnaround rests on our wisdom of knowing what we can and cannot do. We must remain humble and circumspective in our every step. But based on what we know, we make plans to gradually improve our environment. Like a droplet, we rise and fall with the wave of the ocean. Since both the objective reality and the subjective condition are perpetually shifting, the moment of finding a harmonious integration between attainable and unattainable is always transient. When either the objective reality and the subjective condition changes, or worse still, both of them change, the whole equilibrium is upset, and the process of searching for a new equilibrium has to begin anew. On this note, that is no better ending to the *Changes* than hexagram *Weiji* 未濟 (䷿ Ferrying Incomplete, #64) because the act of balancing the competing claims and finding certainty in an uncertain world are going to be continuous without end.
 
@@ -299,21 +300,17 @@ For us today, this philosophy of change is refreshing and energizing because it 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-change). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/chinese-change/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=chinese-change&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/chinese-change/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-change" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chinese-change/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chinese-change&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chinese-change/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Changes Dao](https://www.biroco.com/yijing/), contains useful links to Changes studies.
-- [Bibliography of Changes studies](https://www.ruf.rice.edu/~asia/YijingBibliography.html), compiled by Professor Richard Smith.
-- [Studies of Zhouyi journal [Zhouyi yanjiu]](https://zhouyi.sdu.edu.cn/en/Journals.htm); some of the articles are translated into English.
+* [Changes Dao](https://www.biroco.com/yijing/), contains useful links to Changes studies.
+* [Bibliography of Changes studies](https://www.ruf.rice.edu/~asia/YijingBibliography.html), compiled by Professor Richard Smith.
+* [Studies of Zhouyi journal [Zhouyi yanjiu]](https://zhouyi.sdu.edu.cn/en/Journals.htm); some of the articles are translated into English.
 
 ## Related Entries
 
-Confucius | Daoism | Neo-Daoism | Zhu Xi
+[Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Neo-Daoism](../n/neo-daoism.md) | [Zhu Xi](../z/zhu-xi.md)
 
 [^li-1984]: Li Dingzuo 李鼎祚, 1984, *Zhouyi jijie* 周易集解 (A Collection of Explanations on the *Zhou* Changes), Beijing: Zhongguo shudian.
 

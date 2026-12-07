@@ -1,4 +1,5 @@
 # Decision Theory
+
 **First published Wed Dec 16, 2015; substantive revision Wed Aug 20, 2025**
 
 *Steele, Katie, Stefánsson, H. Orri*
@@ -69,7 +70,7 @@ The above analysis presumes that lotteries are evaluated in terms of their *expe
 
 We thus see that an interval-valued utility measure over options can be constructed by introducing lottery options. As the name suggests, the interval-valued utility measure conveys information about the relative sizes of the intervals between the options according to some desirability scale. That is, the utilities are unique after we have fixed the starting point of our measurement and the unit scale of desirability. In the above example, we could have, for instance, assigned a utility value of 1 to $A$ and 5 to $C$, in which case we would have had to assign a utility value of 4 to $B$, since 4 is 3/4 of the way between 1 and 5. In other words, once we have assigned utility values to $A$ and $C$, the utility of $L'$ and thus $B$ has been determined. Let us call this second utility function $u'$. It is related to our original function as follows: $u'=4\cdot u +1$. This type of relationship always holds between two such functions: If $u$ is an interval-valued utility function that represents a preference ordering, $\preceq$, and $u'$ is another utility function that also represents this same preference ordering, then there are constants $a$ and $b$, where $a$ must be positive, such that $u'=a\cdot u + b$. This is to say that interval-valued utility functions are *unique only up to positive linear transformation*.
 
-Before concluding this discussion of measuring utility, two related limitations regarding the information such measures convey should be mentioned. First, since the utilities of options, whether ordinal or interval-valued, can only be determined *relative* to the utilities of other options, there is no such thing as the *absolute* utility of an option, at least not without further assumptions.[^note-2] Second, by the same reasoning, neither interval-valued nor ordinal utility measures, as discussed here, are *interpersonally commensurable* with respect to levels and units of utility. By way of a quick illustration, suppose that both you and I have the preference ordering described above over the holiday options: $A\prec B \prec C$. Suppose too that, as per the above, we are both indifferent between $B$ and the lottery $L'$ that has a $3/4$ chance of yielding $C$ and a $1/4$ chance of yielding $A$. Can we then say that granting me Cardiff and you Bangkok would amount to the same amount of “total desirability” as granting you Cardiff and me Bangkok? We are not entitled to say this. Our shared preference ordering is, for instance, consistent with me finding a vacation in Cardiff a dream come true while you just find it the best of a bad lot. Moreover, we are not even entitled to say that the difference in desirability between Bangkok and Amsterdam is the same for you as it is for me. According to me, the desirability of the three options might range from living hell to a dream come true, while according to you, from bad to quite bad; both evaluations are consistent with the above preference ordering. In fact, the same might hold for our preferences over *all* possible options, including lotteries: even if we shared the same total preference ordering, it might be the case that you are just of a negative disposition—finding no option that great—while I am very extreme—finding some options excellent but others a sheer torture. Hence, absent further assumptions, utility functions, whether interval-valued or ordinal, do not allow for meaningful interpersonal comparisons. (Elster and Roemer 1993 contains a number of papers discussing these issues; see also the entry on social choice theory.)[^elster-1993]
+Before concluding this discussion of measuring utility, two related limitations regarding the information such measures convey should be mentioned. First, since the utilities of options, whether ordinal or interval-valued, can only be determined *relative* to the utilities of other options, there is no such thing as the *absolute* utility of an option, at least not without further assumptions.[^note-2] Second, by the same reasoning, neither interval-valued nor ordinal utility measures, as discussed here, are *interpersonally commensurable* with respect to levels and units of utility. By way of a quick illustration, suppose that both you and I have the preference ordering described above over the holiday options: $A\prec B \prec C$. Suppose too that, as per the above, we are both indifferent between $B$ and the lottery $L'$ that has a $3/4$ chance of yielding $C$ and a $1/4$ chance of yielding $A$. Can we then say that granting me Cardiff and you Bangkok would amount to the same amount of “total desirability” as granting you Cardiff and me Bangkok? We are not entitled to say this. Our shared preference ordering is, for instance, consistent with me finding a vacation in Cardiff a dream come true while you just find it the best of a bad lot. Moreover, we are not even entitled to say that the difference in desirability between Bangkok and Amsterdam is the same for you as it is for me. According to me, the desirability of the three options might range from living hell to a dream come true, while according to you, from bad to quite bad; both evaluations are consistent with the above preference ordering. In fact, the same might hold for our preferences over *all* possible options, including lotteries: even if we shared the same total preference ordering, it might be the case that you are just of a negative disposition—finding no option that great—while I am very extreme—finding some options excellent but others a sheer torture. Hence, absent further assumptions, utility functions, whether interval-valued or ordinal, do not allow for meaningful interpersonal comparisons. (Elster and Roemer 1993 contains a number of papers discussing these issues; see also the entry on [social choice theory](../s/social-choice.md).)
 
 ### 2.3 The von Neumann and Morgenstern (vNM) representation theorem
 
@@ -107,15 +108,9 @@ Some people find the Continuity axiom an unreasonable constraint on rational pre
 
 Independence seems a compelling requirement of rationality, when considered in the abstract. Nevertheless, there are famous examples where people typically violate Independence without seeming irrational. These examples involve *complementarities* between the possible lottery outcomes. A particularly well-known such example is the so-called *Allais Paradox*, which the French economist Maurice Allais (1953)[^allais-1953] first introduced in the early 1950s. The paradox turns on comparing people’s preferences over two pairs of lotteries similar to those given in Table 1. The lotteries are described in terms of the prizes that are associated with particular numbered tickets, where one ticket will be drawn randomly (for instance, $L_1$ results in a prize of \$2500 if one of the tickets numbered 2–34 is drawn).
 
-|   | 1 | 2–34 | 35–100 |
-| --- | --- | --- | --- |
-| $L_1$ | \$0 | \$2500 | \$2400 |
-| $L_2$ | \$2400 | \$2400 | \$2400 |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>1</td> <td>2&ndash;34</td> <td>35&ndash;100</td> </tr> <tr> <td>$L_1$</td> <td>$0</td> <td>$2500</td> <td>$2400</td> </tr> <tr> <td>$L_2$</td> <td>$2400</td> <td>$2400</td> <td>$2400</td> </tr> </tbody> </table>
 
-|   | 1 | 2–34 | 35–100 |
-| --- | --- | --- | --- |
-| $L_3$ | \$0 | \$2500 | \$0 |
-| $L_4$ | \$2400 | \$2400 | \$0 |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>1</td> <td>2&ndash;34</td> <td>35&ndash;100</td> </tr> <tr> <td>$L_3$</td> <td>$0</td> <td>$2500</td> <td>$0</td> </tr> <tr> <td>$L_4$</td> <td>$2400</td> <td>$2400</td> <td>$0</td> </tr> </tbody> </table>
 
 *Table 1.* Allais’ paradox
 
@@ -149,11 +144,7 @@ The lottery-like options over which the agent has preferences are a rich set of 
 
 Savage’s act/state(event)/outcome distinction can be naturally represented in tabular form, with rows serving as acts that yield a given outcome for each state/event column. Table 2 depicts the acts mentioned above: i) “go for stroll without umbrella”, ii) “go for stroll with umbrella”, and iii) the bizarre constant act. Of course, the set of acts required for Savage’s theorem involve even more acts that account for all the possible combinations of states and outcomes.
 
-|   | no rain | rain |
-| --- | --- | --- |
-| stroll without umbrella | very comfortable stroll | miserable wet stroll |
-| stroll with umbrella | comfortable stroll | comfortable stroll |
-| constant act | miserable wet stroll | miserable wet stroll |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>no rain</td> <td>rain</td> </tr> <tr> <td>stroll without umbrella</td> <td>very comfortable stroll</td> <td>miserable wet stroll</td> </tr> <tr> <td>stroll with umbrella</td> <td>comfortable stroll</td> <td>comfortable stroll</td> </tr> <tr> <td>constant act</td> <td>miserable wet stroll</td> <td>miserable wet stroll</td> </tr> </tbody> </table>
 
 *Table 2.* Savage-style decision table
 
@@ -165,9 +156,9 @@ The result Savage proved can be stated as follows:[^note-6]
 
 **Theorem 3** (Savage). Let $\preceq$ be a weak preference relation on $\bF$. If $\preceq$ satisfies Savage’s axioms, then the following holds:
 
-- The agent’s confidence in the actuality of the states in $\bS$ can be represented by a *unique* (and finitely additive) probability function, $P$;
-- the strength of her desires for the ultimate outcomes in $\bO$ can be represented by a utility function, $u$, that is unique up to positive linear transformation;
-- and the pair $(P, u)$ gives rise to an expected utility function, $U$, that represents her preferences for the alternatives in $\bF$; i.e., for any $f, g\in\bF$: $$f\preceq g\Leftrightarrow U(f)\leq U(g)$$
+* The agent’s confidence in the actuality of the states in $\bS$ can be represented by a *unique* (and finitely additive) probability function, $P$;
+* the strength of her desires for the ultimate outcomes in $\bO$ can be represented by a utility function, $u$, that is unique up to positive linear transformation;
+* and the pair $(P, u)$ gives rise to an expected utility function, $U$, that represents her preferences for the alternatives in $\bF$; i.e., for any $f, g\in\bF$: $$f\preceq g\Leftrightarrow U(f)\leq U(g)$$
 
 The above result may seem remarkable; in particular, the fact that a person’s preferences can determine a unique probability function that represents her beliefs. On a closer look, however, it is evident that some of our beliefs can be determined by examining our preferences. Suppose you are offered a choice between two lotteries, one that results in you winning a nice prize if a coin comes up heads but getting nothing if the coin comes up tails, another that results in you winning the same prize if the coin comes up tails but getting nothing if the coin comes up heads. Then assuming that the desirability of the prize (and similarly the desirability of no prize) is independent of how the coin lands, your preference between the two lotteries should be entirely determined by your comparative beliefs for the two ways in which the coin can land. For instance, if you strictly prefer the first lottery to the second, then that suggests you consider heads more likely than tails.
 
@@ -175,9 +166,9 @@ The above observation suggests that one can gauge an agent’s comparative belie
 
 **Definition 1** (Comparative Belief). Suppose $E$ and $F$ are two events (i.e., subsets of $\bS$). Suppose $X$ and $Y$ are two outcomes and $f$ and $g$ two acts, with the following properties:
 
-- $f(s_i)=X$ for all $s_i\in E$, but $f(s_i)=Y$ for all $s_i\not\in E$,
-- $g(s_i)=X$ for all $s_i\in F$, but $g(s_i)=Y$ for all $s_i\not\in F$,
-- $Y\preceq X$.
+* $f(s_i)=X$ for all $s_i\in E$, but $f(s_i)=Y$ for all $s_i\not\in E$,
+* $g(s_i)=X$ for all $s_i\in F$, but $g(s_i)=Y$ for all $s_i\not\in F$,
+* $Y\preceq X$.
 
 Then $E \wcbrel F\Leftrightarrow f\preceq g$.
 
@@ -191,20 +182,15 @@ The next axiom is reminiscent of vNM’s Independence axiom. We say that alterna
 
 **P2**. (Sure Thing Principle) If $f$, $g$, and $f'$, $g'$ are such that:
 
-- $f$ agrees with $g$ and $f'$ agrees with $g'$ in event $\neg E$,
-- $f$ agrees with $f'$ and $g$ agrees with $g'$ in event $E$,
-- and $f\preceq g$,
+* $f$ agrees with $g$ and $f'$ agrees with $g'$ in event $\neg E$,
+* $f$ agrees with $f'$ and $g$ agrees with $g'$ in event $E$,
+* and $f\preceq g$,
 
 then $f'\preceq g'$.
 
 The idea behind the Sure Thing Principle (STP) is essentially the same as that behind Independence: since we should be able to evaluate each outcome independently of other possible outcomes, we can safely ignore states of the world where two acts that we are comparing result in the same outcome. Putting the principle in tabular form may make this more apparent. The setup involves four acts with the following form:
 
-|   | $E$ | $\neg E$ |
-| --- | --- | --- |
-| $f$ | *X* | *Z* |
-| $g$ | *Y* | *Z* |
-| $f'$ | *X* | *W* |
-| $g'$ | *Y* | *W* |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$E$</td> <td>$\neg E$</td> </tr> <tr> <td>$f$</td> <td><em>X</em></td> <td><em>Z</em></td> </tr> <tr> <td>$g$</td> <td><em>Y</em></td> <td><em>Z</em></td> </tr> <tr> <td>$f'$</td> <td><em>X</em></td> <td><em>W</em></td> </tr> <tr> <td>$g'$</td> <td><em>Y</em></td> <td><em>W</em></td> </tr> </tbody> </table>
 
 The intuition behind the STP is that if $g$ is weakly preferred to $f$, then that must be because the consequence $Y$ is considered at least as desirable as $X$, which by the same reasoning implies that $g'$ is weakly preferred to $f'$.
 
@@ -220,15 +206,9 @@ The next axiom is also necessary for it to be possible to determine a comparativ
 
 **P4**. Consider the following acts:
 
-|   | $E$ | $\neg E$ |
-| --- | --- | --- |
-| $f$ | $X$ | $X'$ |
-| $g$ | $Y$ | $Y'$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$E$</td> <td>$\neg E$</td> </tr> <tr> <td>$f$ &nbsp;</td> <td>$X$</td> <td>$X'$</td> </tr> <tr> <td>$g$ &nbsp;</td> <td>$Y$</td> <td>$Y'$</td> </tr> </tbody> </table>
 
-|   | $F$ | $\neg F$ |
-| --- | --- | --- |
-| $f'$ | $X$ | $X'$ |
-| $g'$ | $Y$ | $Y'$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$F$</td> <td>$\neg F$</td> </tr> <tr> <td>$f'$</td> <td>$X$</td> <td>$X'$</td> </tr> <tr> <td>$g'$</td> <td>$Y$</td> <td>$Y'$</td> </tr> </tbody> </table>
 
 Now suppose:
 
@@ -254,9 +234,9 @@ Being a qualitative probability relation is, however, not sufficient to ensure t
 
 **P6**. (Non-atomicity) Suppose $f\prec g$. Then for *any* $X\in\bO$, there is a finite partition, $\{E_1, E_2, … E_m\}$, of $\bS$ such that:
 
-- $f'(s_i)=X$ for any $s_i\in E_j$, but $f'(s_i)=f(s_i)$ for any $s_i\not\in E_j$,
-- $g'(s_i)=X$ for any $s_i\in E_j$, but $g'(s_i)=g(s_i)$ for any $s_i\not\in E_j$,
-- $f'\prec g$ and $f\prec g'$.
+* $f'(s_i)=X$ for any $s_i\in E_j$, but $f'(s_i)=f(s_i)$ for any $s_i\not\in E_j$,
+* $g'(s_i)=X$ for any $s_i\in E_j$, but $g'(s_i)=g(s_i)$ for any $s_i\not\in E_j$,
+* $f'\prec g$ and $f\prec g'$.
 
 Like the Continuity axiom of vNM, Non-Atomicity implies that no matter how bad an outcome $X$ is, if $g$ is already preferred to $f$, then if we add $X$ as one of the possible outcomes of $g$—thereby constructing a modified alternative $g'$—the modified alternative will still be preferred to *f* as long as the probability of $X$ is sufficiently small. (Similarly, no matter how *good* X is, we can add it as one of the possible outcomes of *f*, thus creating $f'$ which is still dispreferred to *g.*) In effect, Non-Atomicity implies that $\bS$ contains events of arbitrarily small probability. It is not too difficult to imagine how that could be satisfied. For instance, any event $F$ can be partitioned into two equiprobable sub-events according to whether some coin would come up heads or tails if it were tossed. Each sub-event could be similarly partitioned according to the outcome of the second toss of the same coin, and so on.
 
@@ -272,12 +252,7 @@ The axiom in Savage’s theory that has received most attention is the Sure Thin
 
 There is a further internal problem with Savage’s theory associated with the Sure Thing Principle: the principle is only reasonable when the decision model is constructed such that there is probabilistic independence between the acts an agent is considering and the states of the world that determine the outcomes of these acts. Recall that the principle states that if we have four options with the following form:
 
-|   | $E$ | $\neg E$ |
-| --- | --- | --- |
-| $f$ | *X* | *Z* |
-| $g$ | *Y* | *Z* |
-| $f'$ | *X* | *W* |
-| $g'$ | *Y* | *W* |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$E$</td> <td>$\neg E$</td> </tr> <tr> <td>$f$</td> <td><em>X</em></td> <td><em>Z</em></td> </tr> <tr> <td>$g$</td> <td><em>Y</em></td> <td><em>Z</em></td> </tr> <tr> <td>$f'$</td> <td><em>X</em></td> <td><em>W</em></td> </tr> <tr> <td>$g'$</td> <td><em>Y</em></td> <td><em>W</em></td> </tr> </tbody> </table>
 
 then if $g$ is weakly preferred to $f$, $g'$ must be weakly preferred to $f'$. Suppose, however, that there is probabilistic dependency between the states of the world and the alternatives we are considering, and that we find $Z$ to be better than both $X$ and $Y$, and we also find $W$ to be better than both $X$ and $Y$. Moreover, suppose that $g$ makes $\neg E$ more likely than $f$ does, and $f'$ makes $\neg E$ more likely than $g'$ does. Then it seems perfectly reasonable to prefer $g$ over $f$ but $f'$ over $g'$.
 
@@ -293,7 +268,7 @@ Richard Jeffrey’s expected utility theory differs from Savage’s in terms of 
 
 Unlike Savage, Jeffrey does not make a distinction between the objects of instrumental and non-instrumental desire (acts and outcomes respectively) and the objects of belief (states of the world). Rather, Jeffrey assumes that *propositions* describing states of affairs are the objects of both desire and belief. On first sight, this seems unobjectionable: just as we can have views about whether it will in fact rain, we can also have views about how desirable that would be. The uncomfortable part of this setup is that acts, too, are just propositions—they are ordinary states of affairs about which an agent has both beliefs and desires. Just as the agent has a preference ordering over, say, possible weather scenarios for the weekend, she has a preference ordering over the possible acts that she may perform, and in neither case is the most preferred state of affairs necessarily the most likely to be true. In other words, the only thing that picks out acts as special is their substantive content—these are the propositions that the agent has the power to choose/make true in the given situation. It is as if the agent assesses her own options for acting from, rather, a third-person perspective. If one holds that a decision model should convincingly represent the subjective perspective of the agent in question, this is arguably a weakness of Jeffrey’s theory, although it may be one without consequence.[^note-10]
 
-Before proceeding, a word about propositions may be helpful: they are abstract objects that can be either true or false, and are commonly identified with sets of possible worlds. A possible world can be thought of as an abstract representation of how things are or could be (Stalnaker 1987; see also entry on possible worlds)[^stalnaker-1987]. The proposition that it rains at time $t$, for example, is just the set of all worlds where it rains at time $t$. And this particular proposition is true just in case the actual world happens to be a member of the set of all worlds where it rains at time $t$.
+Before proceeding, a word about propositions may be helpful: they are abstract objects that can be either true or false, and are commonly identified with sets of possible worlds. A possible world can be thought of as an abstract representation of how things are or could be (Stalnaker 1987; see also entry on [possible worlds](../p/possible-worlds.md)). The proposition that it rains at time $t$, for example, is just the set of all worlds where it rains at time $t$. And this particular proposition is true just in case the actual world happens to be a member of the set of all worlds where it rains at time $t$.
 
 The basic upshot of Jeffrey’s theory is that the desirability of a proposition, including one representing acts, depends both on the desirabilities of the different ways in which the proposition can be true, and the relative probability that it is true in these respective ways. To state this more precisely, $p$, $q$, etc., will denote propositional variables. Let $\{p_1, p_2, …, p_n\}$ be one amongst many finite partitions of the proposition $p$; that is, sets of mutually incompatible but jointly exhaustive ways in which the proposition $p$ can be realised. For instance, if $p$ is the proposition that it is raining, then we could partition this proposition very coarsely according to whether we go to the beach or not, but we could also partition $p$ much more finely, for instance according to the precise millimetres-per-hour amount of rain. The desirability of $p$ according to Jeffrey, denoted $Des(p)$, is given by:
 
@@ -347,11 +322,11 @@ It was noted from the outset that EU theory is as much a theory of rational choi
 
 Some refer to subjective expected utility theory as *Bayesian decision theory*. This label brings to the forefront the commitment to *probabilism*, i.e., that beliefs may come in degrees which, on pain of irrationality, can be represented numerically as probabilities. So there is a strong connection between subjective EU theory and probabilism, or more generally between rational preference and rational belief. (The finer details of rational preference and associated rational belief are not the focus here; challenges to EU theory on this front are addressed in Section 5 below.)
 
-Some take the connection between rational preference and rational belief to run very deep indeed. At the far end of the spectrum is the position that the very meaning of belief involves preference. Indeed, recall this manoeuvre in Savage’s theory, discussed earlier in Section 3.1. Many question the plausibility, however, of equating comparative belief with preferences over specially contrived prospects. A more moderate position is to regard these preferences as entailed by, but not identical with, the relevant comparative beliefs. Whether or not beliefs merely ground or are defined in terms of preference, there is a further question as to whether the only justification for rational belief having a certain structure (say, conforming to the probability calculus) is a pragmatic one, i.e., an argument resting on the agent’s preferences being otherwise inconsistent or self-defeating. A recent defender of this kind of pragmatism (albeit cast in more general terms) is Rinard (e.g., 2017). Others contend that accounts of rational belief can and should be ultimately justified on epistemic grounds; Joyce (1998)[^joyce-1998], for instance, offers a non-pragmatic justification of probabilism that rests on the notion of overall *accuracy* of one’s beliefs. (For further developments of this position, see the entry on epistemic utility arguments for probabilism.)
+Some take the connection between rational preference and rational belief to run very deep indeed. At the far end of the spectrum is the position that the very meaning of belief involves preference. Indeed, recall this manoeuvre in Savage’s theory, discussed earlier in Section 3.1. Many question the plausibility, however, of equating comparative belief with preferences over specially contrived prospects. A more moderate position is to regard these preferences as entailed by, but not identical with, the relevant comparative beliefs. Whether or not beliefs merely ground or are defined in terms of preference, there is a further question as to whether the only justification for rational belief having a certain structure (say, conforming to the probability calculus) is a pragmatic one, i.e., an argument resting on the agent’s preferences being otherwise inconsistent or self-defeating. A recent defender of this kind of pragmatism (albeit cast in more general terms) is Rinard (e.g., 2017). Others contend that accounts of rational belief can and should be ultimately justified on epistemic grounds; Joyce (1998)[^joyce-1998], for instance, offers a non-pragmatic justification of probabilism that rests on the notion of overall *accuracy* of one’s beliefs. (For further developments of this position, see the entry on [epistemic utility arguments for probabilism](../e/epistemic-utility.md).)
 
 Notwithstanding these finer disputes, Bayesians agree that pragmatic considerations play a significant role in managing beliefs. One important way in which an agent can interrogate her degrees of belief is to reflect on their pragmatic implications. Furthermore, whether or not to seek more evidence is a pragmatic issue; it depends on the “value of information” one expects to gain with respect to the decision problem at hand. The idea is that seeking more evidence is an action that is choice-worthy just in case the expected utility of seeking further evidence before making one’s decision is greater than the expected utility of making the decision on the basis of existing evidence. This reasoning was made prominent in a paper by Good (1967)[^good-1967], where he proves that an expected utility maximiser will always seek “free evidence” that may have a bearing on the decision at hand. (Precursors of this theorem can be found in Ramsey 1990, published posthumously, and Savage 1954.)[^ramsey-1990][^savage-1954] Note that the theorem assumes the standard Bayesian learning rule known as “conditionalisation”, which requires that when one’s learning experience can be characterised as coming to be certain that some proposition (to which one had assigned positive probability) is true, one’s new degrees of belief should be equal to one’s old degrees of belief conditional on the proposition that now has probability one. Indeed, the fact that conditionalisation plays a crucial role in Good’s result about the non-negative value of free evidence is taken by some as providing some justification for this learning rule.
 
-So EU theory or Bayesian decision theory underpins a powerful set of epistemic norms. It has given rise to a whole school of statistical inference and experimental design, including formal interpretations of key concepts like “evidence”, “evidential support”, “induction” versus “abduction”, and the bearing of “coherence” and “explanatory power” on truth (see the relevant related entries). The major competitor to Bayesianism, as regards scientific inference, is arguably the collection of approaches known as Classical or Error statistics, which deny the cogency of “degrees of support” (probabilistic or otherwise) conferred on a hypothesis by evidence. These approaches focus instead on whether a hypothesis has survived various “severe tests”, and inferences are made with an eye to the long-run properties of tests as opposed to how they perform in any single case, which would require decision-theoretic reasoning (see the entry on philosophy of statistics).
+So EU theory or Bayesian decision theory underpins a powerful set of epistemic norms. It has given rise to a whole school of statistical inference and experimental design, including formal interpretations of key concepts like “evidence”, “evidential support”, “induction” versus “abduction”, and the bearing of “coherence” and “explanatory power” on truth (see the relevant related entries). The major competitor to Bayesianism, as regards scientific inference, is arguably the collection of approaches known as Classical or Error statistics, which deny the cogency of “degrees of support” (probabilistic or otherwise) conferred on a hypothesis by evidence. These approaches focus instead on whether a hypothesis has survived various “severe tests”, and inferences are made with an eye to the long-run properties of tests as opposed to how they perform in any single case, which would require decision-theoretic reasoning (see the entry on [philosophy of statistics](../s/statistics.md)).
 
 ### 4.2 On rational desire
 
@@ -361,8 +336,8 @@ The worry that EU theory is too permissive with respect to desire is related to 
 
 There are two ways one can react to the idea that an agent’s preferences are necessarily consistent with EU theory:
 
-- One can resist the claim, asserting that there are additional constraints on the *content* of an agent’s preferences. On the one hand there may be empirical constraints whereby the content of preferences is determined by some tradeoff between fit and simplicity in representing the agent’s greater “web” of preference attitudes. On the other hand there may be normative constraints with respect to what sorts of outcomes an agent may reasonably discriminate (for relevant discussion, see Tversky 1975; Broome 1991a & 1993; Pettit 1993; Dreier 1996; Guala 2006; Vredenburgh 2020)[^broome-1991a][^broome-1993][^dreier-1996][^guala-2006][^pettit-1993][^tversky-1975][^vredenburgh-2020].
-- One can alternatively embrace the claim, interpreting EU theory not as a standard against which an agent may pass or fail, but rather as an organising principle that enables the characterisation of an agent’s desires as well as her beliefs (see esp. Guala 2008).
+* One can resist the claim, asserting that there are additional constraints on the *content* of an agent’s preferences. On the one hand there may be empirical constraints whereby the content of preferences is determined by some tradeoff between fit and simplicity in representing the agent’s greater “web” of preference attitudes. On the other hand there may be normative constraints with respect to what sorts of outcomes an agent may reasonably discriminate (for relevant discussion, see Tversky 1975; Broome 1991a & 1993; Pettit 1993; Dreier 1996; Guala 2006; Vredenburgh 2020)[^broome-1991a][^broome-1993][^dreier-1996][^guala-2006][^pettit-1993][^tversky-1975][^vredenburgh-2020].
+* One can alternatively embrace the claim, interpreting EU theory not as a standard against which an agent may pass or fail, but rather as an organising principle that enables the characterisation of an agent’s desires as well as her beliefs (see esp. Guala 2008).
 
 Either way, EU theory does not have the conceptual resources to describe the *reasons* for an agent’s preference attitudes. Dietrich and List (2013 & 2016a) have proposed a more general framework that fills this lacuna. In their framework, preferences satisfying some minimal constraints are representable as dependent on the bundle of properties in terms of which each option is perceived by the agent in a given context. Properties can, in turn, be categorised as either *option properties* (which are intrinsic to the option), *relational properties* (which concern the option in a particular context), or *context properties* (which concern the context of choice itself). Such a representation permits more detailed analysis of the reasons for an agent’s preferences and captures different kinds of context-dependence in an agent’s choices. Furthermore, it permits explicit restrictions on what counts as a legitimate reason for preference, or in other words, what properties legitimately feature in an outcome description; such restrictions may help to clarify the normative commitments of EU theory.
 
@@ -384,7 +359,7 @@ Finally, we turn to the potential meta-ethical commitments of EU theory. David L
 
 ## 5. Challenges to EU theory
 
-Thus far the focus has been on prominent versions of the standard theory of rational choice: EU theory. This section picks up on some key criticisms of EU theory that have been developed into alternative accounts of rational choice. The proposed innovations to the standard theory are distinct and so are discussed separately, but they are not necessarily mutually exclusive. Note that we do not address all criticisms of EU theory that have inspired alternative accounts of rational choice. Two major omissions of this sort (for want of space and also because they have been thoroughly addressed in alternative entries of this encyclopedia) are i) the problem of causal anomalies and the development of causal decision theory (see the entry on causal decision theory), and ii) the problem of infinite state spaces and the development of alternatives like “relative expectation theory” (see the entries on normative theories of rational choice: expected utility theory and the St. Petersburg paradox).
+Thus far the focus has been on prominent versions of the standard theory of rational choice: EU theory. This section picks up on some key criticisms of EU theory that have been developed into alternative accounts of rational choice. The proposed innovations to the standard theory are distinct and so are discussed separately, but they are not necessarily mutually exclusive. Note that we do not address all criticisms of EU theory that have inspired alternative accounts of rational choice. Two major omissions of this sort (for want of space and also because they have been thoroughly addressed in alternative entries of this encyclopedia) are i) the problem of causal anomalies and the development of causal decision theory (see the entry on [causal decision theory](../d/decision-causal.md)), and ii) the problem of infinite state spaces and the development of alternatives like “relative expectation theory” (see the entries on [normative theories of rational choice: expected utility theory](../r/rationality-normative-utility.md) and [the St. Petersburg paradox](../p/paradox-stpetersburg.md)).
 
 ### 5.1 On risk and regret attitudes
 
@@ -392,29 +367,17 @@ Expected utility theory has been criticised for not allowing for value interacti
 
 The Allais paradox, discussed in Section 2.3 above, is a classic example where the aforementioned separability seems to fail. For ease of reference, the options that generate the paradox are reproduced as Table 3. Recall from Section 2.3 that people tend to prefer $L_2$ over $L_1$ and $L_3$ over $L_4$—referred to as the *Allais’ preferences*—in violation of expected utility theory. The violation occurs precisely because the contribution that some of these outcomes make towards the overall value of an option is not independent of the other outcomes that the option can have. Compare the extra chance of outcome \$0 that $L_1$ has over $L_2$ with the same extra chance of \$0 that $L_3$ has over $L_4$. Many people think that this extra chance counts more heavily in the first comparison than the latter, i.e., that an extra 0.01 chance of \$0 contributes a greater negative value to $L_1$ than to $L_3$. Some explain this by pointing out that the *regret* one would experience by winning nothing when one could have had \$2400 for sure—i.e., when choosing $L_1$ over $L_2$ and the first ticket is drawn—is much greater than the regret one would experience by winning nothing when the option one turned down also had a high chance of resulting in \$0—such as when choosing $L_3$ over $L_4$ (see, e.g., Loomes and Sugden 1982)[^loomes-1982]. But whether or not the preference in question should be explained by the potential for regret, it would seem that the desirability of the \$0-outcome depends on what could (or would) otherwise have been; in violation of the aforementioned assumption of separability. (See Thoma 2020 for a recent extensive discussion of this assumption.)[^thoma-2020]
 
-|   | 1 | 2–34 | 35–100 |
-| --- | --- | --- | --- |
-| $L_1$ | \$0 | \$2500 | \$2400 |
-| $L_2$ | \$2400 | \$2400 | \$2400 |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>1</td> <td>2&ndash;34</td> <td>35&ndash;100</td> </tr> <tr> <td>$L_1$</td> <td>$0</td> <td>$2500</td> <td>$2400</td> </tr> <tr> <td>$L_2$</td> <td>$2400</td> <td>$2400</td> <td>$2400</td> </tr> </tbody> </table>
 
-|   | 1 | 2–34 | 35–100 |
-| --- | --- | --- | --- |
-| $L_3$ | \$0 | \$2500 | \$0 |
-| $L_4$ | \$2400 | \$2400 | \$0 |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>1</td> <td>2&ndash;34</td> <td>35&ndash;100</td> </tr> <tr> <td>$L_3$</td> <td>$0</td> <td>$2500</td> <td>$0</td> </tr> <tr> <td>$L_4$</td> <td>$2400</td> <td>$2400</td> <td>$0</td> </tr> </tbody> </table>
 
 *Table 3.* Allais’ paradox
 
 Various attempts have been made to make Allais’ preferences compatible with some version of expected utility theory. A common response is to suggest that the choice problem has been incorrectly described. If it really is rational to evaluate \$0 differently depending on which lottery it is part of, then perhaps this should be accounted for in the description of the outcomes (Broome 1991a)[^broome-1991a]. For instance, we could add a variable to the \$0 outcome that $L_1$ might result in to represent the extra regret or risk associate with that outcome compared to the \$0 outcomes from the other lotteries (as done in Table 4). If we do that, Allais’ preferences are no longer inconsistent with EU theory. The simplest way to see this is to note that when we ignore the state of the world where the options that are being compared have the same outcome (i.e., when we ignore the last column in Table 4), $L_1$ is no longer identical to $L_3$, which means that the Independence axiom of von Neumann and Morgenstern (and Savage’s Sure Thing Principle) no longer requires that one prefer $L_2$ over $L_1$ only if one prefers $L_4$ over $L_3$.
 
-|   | 1 | 2–34 | 35–100 |
-| --- | --- | --- | --- |
-| $L_1$ | \$0 + *δ* | \$2500 | \$2400 |
-| $L_2$ | \$2400 | \$2400 | \$2400 |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>1</td> <td>2&ndash;34</td> <td>35&ndash;100</td> </tr> <tr> <td>$L_1$</td> <td>$0 + $\delta$</td> <td>$2500</td> <td>$2400</td> </tr> <tr> <td>$L_2$</td> <td>$2400</td> <td>$2400</td> <td>$2400</td> </tr> </tbody> </table>
 
-|   | 1 | 2–34 | 35–100 |
-| --- | --- | --- | --- |
-| $L_3$ | \$0 | \$2500 | \$0 |
-| $L_4$ | \$2400 | \$2400 | \$0 |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>1</td> <td>2&ndash;34</td> <td>35&ndash;100</td> </tr> <tr> <td>$L_3$</td> <td>$0</td> <td>$2500</td> <td>$0</td> </tr> <tr> <td>$L_4$</td> <td>$2400</td> <td>$2400</td> <td>$0</td> </tr> </tbody> </table>
 
 *Table 4.* Allais’ paradox re-described
 
@@ -430,7 +393,7 @@ Stefánsson and Bradley (2019) suggest yet another way of accounting for Allais�
 
 As noted in Section 4, criticisms of the EU requirement of a complete preference ordering are motivated by both epistemic and desire/value considerations. On the value side, many contend that a rational agent may simply find two options *incomparable* or at least not have a determinate preference between them. As in, the agent’s evaluations of the desirability of sure options may not be representable by any precise utility function. Likewise, on the belief side, some contend (notably, Joyce 2010 and Bradley 2017)[^bradley-2017][^bradley-2017-2][^joyce-2010] that the evidence may be such that it does not commit a rational agent to precise degrees of belief measurable by a unique probability function.
 
-There are various alternative, “fuzzier” representations of desire and belief that might be deemed more suitable. Halpern (2003)[^halpern-2003], for instance, investigates different ways of conceptualising and representing epistemic uncertainty, once we depart from probabilities. Presumably there are also various ways to represent uncertain desire. Here the focus will be on just one proposal that is popular amongst philosophers: the use of *sets* of probability and utility functions to represent uncertainty in belief and desire respectively. This is a minimal generalisation of the standard EU model, in the sense that probability and utility measures still feature. Roughly, the more severe the epistemic uncertainty, the more probability measures over the space of possibilities needed to conjointly represent the agent’s beliefs. This notion of rational belief is referred to as *imprecise probabilism* (see the entry on imprecise probabilities). Likewise, the more severe the evaluative uncertainty, the more utility measures over the space of sure options needed to conjointly represent the agent’s desires. Strictly speaking, we should not treat belief and desire separately, but rather talk of the agent’s incomplete preferences being represented by a set of probability and utility pairs. Recall the requirement that incomplete preferences be *coherently extendible* (refer back to Section 1); on this representation, all the probability-utility pairs amount to candidate extensions of the incomplete preferences.
+There are various alternative, “fuzzier” representations of desire and belief that might be deemed more suitable. Halpern (2003)[^halpern-2003], for instance, investigates different ways of conceptualising and representing epistemic uncertainty, once we depart from probabilities. Presumably there are also various ways to represent uncertain desire. Here the focus will be on just one proposal that is popular amongst philosophers: the use of *sets* of probability and utility functions to represent uncertainty in belief and desire respectively. This is a minimal generalisation of the standard EU model, in the sense that probability and utility measures still feature. Roughly, the more severe the epistemic uncertainty, the more probability measures over the space of possibilities needed to conjointly represent the agent’s beliefs. This notion of rational belief is referred to as *imprecise probabilism* (see the entry on [imprecise probabilities](../i/imprecise-probabilities.md)). Likewise, the more severe the evaluative uncertainty, the more utility measures over the space of sure options needed to conjointly represent the agent’s desires. Strictly speaking, we should not treat belief and desire separately, but rather talk of the agent’s incomplete preferences being represented by a set of probability and utility pairs. Recall the requirement that incomplete preferences be *coherently extendible* (refer back to Section 1); on this representation, all the probability-utility pairs amount to candidate extensions of the incomplete preferences.
 
 The question then arises: Is there a conservative generalisation of the EU decision rule that can handle sets of probability and utility pairs? Contender decision rules are standardly framed in terms of choice functions that take as input some set of available options and return as output a non-empty set of admissible options that is a subset of the available options. There is controversy even about basic constraints on such a choice function. Many endorse an “EU non-dominance” constraint, whereby an option is admissible only if it is not “EU-dominated” by some other available option, that is, there is not some other available option that has at least as high EU according to all pairs of probability and utility functions, and higher EU according to at least one pair of probability and utility functions. Levi (1986)[^levi-1986] proposes a slightly different basic constraint: an option is admissible only if it has maximum EU for at least one pair of probability and utility functions. In ordinary circumstances where sets of probability and utility functions are closed convex sets, Levi’s constraint is equivalent to the EU non-dominance constraint (Schervish et al. 2003)[^schervish-2003]. More recently, some authors have considered alternative basic constraints that may conflict with EU non-dominance even in ordinary circumstances. For instance, Hare (2010)[^hare-2010] considers a state-wise non-dominance constraint and Lederman (forthcoming) considers a dimension-wise negative dominance constraint (the aim in each case being to reveal the paradoxical nature of violations of the completeness axiom of preference).
 
@@ -476,8 +439,8 @@ On paper, at least, static and sequential decision models look very different. T
 
 These basic differences between static and sequential decision models raise questions about how, in fact, they relate to each other:
 
-- Do static and sequential decision models depict the same kind of decision problem? If so, what is the static counterpart of a sequential decision model?
-- Does the sequential decision setting reveal any further (dis)advantages of EU theory? More generally does this setting shed light on normative theories of choice?
+* Do static and sequential decision models depict the same kind of decision problem? If so, what is the static counterpart of a sequential decision model?
+* Does the sequential decision setting reveal any further (dis)advantages of EU theory? More generally does this setting shed light on normative theories of choice?
 
 These questions turn out to be rather controversial. They will be addressed in turn, after the scene has been set with an old story about Ulysses.
 
@@ -498,7 +461,7 @@ While rationality-over-time may have import in assessing an agent’s preference
 The so-called naïve approach to negotiating sequential decisions serves as a useful contrast to the other two approaches. The naïve agent assumes that any path through the decision tree is possible, and so sets off on whichever path is optimal, given their present attitudes. For instance, a naïve Ulysses would simply presume that he has three overall strategies to choose from: either ordering the crew to tie him to the mast, or issuing no such order and later stopping at the sirens’ island, or issuing no such order and later sticking to his course. Ulysses prefers the outcome associated with the latter combination, and so he initiates this strategy by not ordering the crew to restrain him. Table 5 presents the static counterpart of naïve Ulysses’ decision problem. In effect, this decision model does not take into account Ulysses’ present knowledge of his future preferences, and hence advises that he pursue an option that is predicted to be impossible.
 
 | Act | Outcome |
-| --- | --- |
+| --- | ------- |
 | order tying to mast | reach home, some humiliation |
 | sail unconstrained then stay with sirens | life with sirens |
 | sail unconstrained then home to Ithaca | reach home, no humiliation |
@@ -508,7 +471,7 @@ The so-called naïve approach to negotiating sequential decisions serves as a us
 There is no need to labour the point that the naïve approach to sequential choice is aptly named. The hallmark of the sophisticated approach, by contrast, is its emphasis on backwards planning: the sophisticated chooser does not assume that all paths through the decision tree, or in other words, all possible combinations of choices at the various choice nodes, will be possible. The agent considers, rather, what they will be inclined to choose at later choice nodes when they get to the temporal position in question. Sophisticated Ulysses would take note of the fact that, if he reaches the island of the sirens unrestrained, he will want to stop there indefinitely, due to the transformative effect of the sirens’ song on his preferences. This is then reflected in the static representation of the decision problem, as per Table 6. The states here concern Ulysses’ future preferences, once he reaches the island. Since the second state has (by assumption) probability zero, the acts are decided on the basis of the first state, so Ulysses wisely chooses to be tied to the mast.
 
 | Act | later choose sirens $ (p = 1)$ | later choose Ithaca $ (p = 0)$ |
-| --- | --- | --- |
+| --- | ------------------------------ | ------------------------------ |
 | order tying to mast | home, some humiliation | home, some humiliation |
 | sail unconstrained | life with sirens | home, no humiliation |
 
@@ -542,21 +505,17 @@ Finally, decision theory should be of great interest to philosophers of mind and
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/decision-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=decision-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/decision-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/decision-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=decision-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/decision-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bradley, Richard, 2014, *[Decision Theory: A Formal Philosophical Introduction](http://personal.lse.ac.uk/bradleyr/pdf/Handbook%20-%20Decision%20theory%20(revised).pdf)*.
-- Hansson, Sven Ove, 1994, *[Decision Theory: A Brief Introduction](http://people.kth.se/~soh/decisiontheory.pdf)*.
-- [The Unawareness Bibliography](https://faculty.econ.ucdavis.edu/faculty/schipper/unaw.htm), maintained by Burkhard C. Schipper.
+* Bradley, Richard, 2014, *[Decision Theory: A Formal Philosophical Introduction](http://personal.lse.ac.uk/bradleyr/pdf/Handbook%20-%20Decision%20theory%20(revised).pdf)*.
+* Hansson, Sven Ove, 1994, *[Decision Theory: A Brief Introduction](http://people.kth.se/~soh/decisiontheory.pdf)*.
+* [The Unawareness Bibliography](https://faculty.econ.ucdavis.edu/faculty/schipper/unaw.htm), maintained by Burkhard C. Schipper.
 
 ## Related Entries
 
-decision theory: causal | epistemic utility arguments for epistemic norms | possible worlds | probabilities, imprecise | probability, interpretations of | rational choice, normative: expected utility | social choice theory | statistics, philosophy of
+[decision theory: causal](../d/decision-causal.md) | [epistemic utility arguments for epistemic norms](../e/epistemic-utility.md) | [possible worlds](../p/possible-worlds.md) | [probabilities, imprecise](../i/imprecise-probabilities.md) | [probability, interpretations of](../p/probability-interpret.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [social choice theory](../s/social-choice.md) | [statistics, philosophy of](../s/statistics.md)
 
 ## Notes（原文脚注）
 

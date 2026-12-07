@@ -1,4 +1,5 @@
 # Aesthetic Testimony
+
 **First published Wed Mar 13, 2024**
 
 *Robson, Jon, Wallbank, Rebecca*
@@ -263,11 +264,7 @@ One final point of consideration worth acknowledging is the possibility that def
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-testimony). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetic-testimony/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetic-testimony&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetic-testimony/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetic-testimony" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetic-testimony/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetic-testimony&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetic-testimony/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -275,7 +272,7 @@ One final point of consideration worth acknowledging is the possibility that def
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics: aesthetic judgment | testimony: epistemological problems of
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)
 
 [^andow-2015]: Andow, James, 2015, “A Semantic Solution to the Problem with Aesthetic Testimony”, *Acta Analytica*, 30(2): 211–218. doi:10.1007/s12136-014-0238-4
 

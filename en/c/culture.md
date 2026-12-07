@@ -1,4 +1,5 @@
 # Culture
+
 **First published Wed Dec 2, 2020**
 
 *Lenard, Patti Tamara*
@@ -215,19 +216,15 @@ This entry has attempted to offer the resources that are essential to adjudicati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=culture). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/culture/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=culture&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/culture/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=culture" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/culture/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=culture&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/culture/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Sikh Faith FAQs](https://www.worldsikh.org/sikh_faith), World Sikh Organization of Canada.
+* [Sikh Faith FAQs](https://www.worldsikh.org/sikh_faith), World Sikh Organization of Canada.
 
 ## Related Entries
 
-citizenship | cultural heritage, ethics of | culture: and cognitive science | identity | multiculturalism | rights: group
+[citizenship](../c/citizenship.md) | [cultural heritage, ethics of](../e/ethics-cultural-heritage.md) | [culture: and cognitive science](../c/culture-cogsci.md) | [identity](../i/identity.md) | [multiculturalism](../m/multiculturalism.md) | [rights: group](../r/rights-group.md)
 
 ### Acknowledgments
 

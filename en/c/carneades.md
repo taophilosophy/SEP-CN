@@ -1,4 +1,5 @@
 # Carneades
+
 **First published Wed Aug 11, 2004; substantive revision Wed Jul 8, 2020**
 
 *Allen, James*
@@ -75,7 +76,7 @@ We are well informed about Carneades’ contributions to two other important phi
 
 Our principal source for the Hellenistic phase of the first debate and Carneades’ contributions to it is Cicero’s *De fato*, which has survived only in an incomplete form. (A Latin text with an English translation and helpful notes is found in Sharples, 1991; older but still useful is Bayer, 1963 with a German translation and notes. On the debate as a whole, see Bobzien, 1998)[^bobzien-1998]. It is clear from the *De fato* that Carneades took on both the Stoics and the Epicureans. Cicero’s presentation suggests that he may have defended a consistent position distinct from theirs. If he did, here as elsewhere we do not need to decide whether he endorsed it *in propria persona* or put it forward as an alternative to challenge to the positions on offer. It was at least the latter, serving to show the Epicureans and the Stoics that there was another, arguably better, way to tackle the issues, one that avoided the most troubling and implausible choices to which they had been led in the construction of their own theories.
 
-The Stoics held that all things come about by fate. Fate they define as ‘the ordered series of causes, when cause joined to cause brings about each thing, ceaselessly flowing for eternity’ (Cicero *De divinatione* I 125; Gellius *Noctes Atticae* 7.2.1-3 = L&S 55 K). To maintain that all things are fated in this context is to hold that every event is the effect of antecedent causes sufficient to bring it about. In other words, the Stoics were determinists. And they accepted some of the familiar implications of determinism, e.g, that a sufficiently powerful intellect with a complete grasp of the state of the world would be able to predict every future event (*De divinatione* I 127 = LS 55 O). They also confronted the familiar problems that determinism seems to present. If human beings are parts of a deterministic universe and their every action is the pre-determined effect of causes antecedent to their existence, there is a plausible argument that all our actions are involuntary, that as it was often put in the ancient debate, nothing is up to us or in our power. In no case could we have done other than what we did. And from this it would seem to follow that we are not responsible for our actions and, with this, that there is no scope for blame or punishment, which presuppose that we can be held morally responsible for at least some of what we do. They solved this problem to their own satisfaction by defending the first properly articulated compatibilist theory, according to which voluntary action is compatible with determinism.
+The Stoics held that all things come about by fate. Fate they define as ‘the ordered series of causes, when cause joined to cause brings about each thing, ceaselessly flowing for eternity’ (Cicero *De divinatione* I 125; Gellius *Noctes Atticae* 7.2.1-3 = L&S 55 K). To maintain that all things are fated in this context is to hold that every event is the effect of antecedent causes sufficient to bring it about. In other words, the Stoics were determinists. And they accepted some of the familiar implications of determinism, e.g, that a sufficiently powerful intellect with a complete grasp of the state of the world would be able to predict every future event (*De divinatione* I 127 = LS 55 O). They also confronted the familiar problems that determinism seems to present. If human beings are parts of a deterministic universe and their every action is the pre-determined effect of causes antecedent to their existence, there is a plausible argument that all our actions are involuntary, that as it was often put in the ancient debate, nothing is up to us or in our power. In no case could we have done other than what we did. And from this it would seem to follow that we are not responsible for our actions and, with this, that there is no scope for blame or punishment, which presuppose that we can be held morally responsible for at least some of what we do. They solved this problem to their own satisfaction by defending the first properly articulated [compatibilist theory](../c/compatibilism.md), according to which voluntary action is compatible with determinism.
 
 Epicurus and his followers, by contrast, accepted that if all things are fated, then all our actions are involuntary, from which it follows that we are responsible for none of them. They preserved the voluntary and moral responsibility by rejecting fate, notoriously postulating the swerve, occasional random uncaused atomic motions (*De fato* 21-2; cf. Lucretius DRN 2.251-93 = LS 20 F).
 
@@ -107,17 +108,13 @@ Carneades also had a hand in the arguments raising problems in logic described i
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
 
-#### Texts
+### Texts
 
 #### Secondary literature
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=carneades). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/carneades/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=carneades&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/carneades/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=carneades" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/carneades/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=carneades&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/carneades/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -125,7 +122,7 @@ Carneades also had a hand in the arguments raising problems in logic described i
 
 ## Related Entries
 
-Academy, Plato’s | Arcesilaus | Philo of Larissa | skepticism: ancient | Stoicism
+Academy, Plato’s | [Arcesilaus](../a/arcesilaus.md) | [Philo of Larissa](../p/philo-larissa.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Stoicism](../s/stoicism.md)
 
 [^cicero-1933]: Cicero, *De natura deorum, Academica*, H. Rackham (trans.), Cambridge, MA: Harvard University Press, 1933.
 

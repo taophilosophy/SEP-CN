@@ -1,4 +1,5 @@
 # Erotic Art
+
 **First published Wed Aug 20, 2014; substantive revision Tue Feb 7, 2023**
 
 *Maes, Hans*
@@ -283,26 +284,22 @@ In sum, it will be clear that any serious thinking about erotic art leads to fun
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erotic-art). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/erotic-art/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=erotic-art&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/erotic-art/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erotic-art" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/erotic-art/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=erotic-art&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/erotic-art/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Web Gallery of Art](http://www.wga.hu/)
-- [Google Art Project](http://www.google.com/culturalinstitute/project/art-project)
-- [the Metropolitan Museum of Art](http://www.metmuseum.org/en)
-- [Tate Online](http://www.tate.org.uk/art/)
-- [American Civil Liberties Union](https://www.aclu.org/)
-- [Feminists Against Censorship](https://www.infotextmanuscripts.org/ncropa/ncropa_fac.html), maintained by Avedon Carol.
+* [Web Gallery of Art](http://www.wga.hu/)
+* [Google Art Project](http://www.google.com/culturalinstitute/project/art-project)
+* [the Metropolitan Museum of Art](http://www.metmuseum.org/en)
+* [Tate Online](http://www.tate.org.uk/art/)
+* [American Civil Liberties Union](https://www.aclu.org/)
+* [Feminists Against Censorship](https://www.infotextmanuscripts.org/ncropa/ncropa_fac.html), maintained by Avedon Carol.
 
 [Please contact the author with further suggestions.]
 
 ## Related Entries
 
-aesthetic, concept of the | beauty | feminist philosophy, interventions: aesthetics | feminist philosophy, topics: perspectives on objectification | Kant, Immanuel: aesthetics and teleology | Nietzsche, Friedrich | pornography: and censorship | Schopenhauer, Arthur: aesthetics | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of]
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [beauty](../b/beauty.md) | [feminist philosophy, interventions: aesthetics](../f/feminism-aesthetics.md) | [feminist philosophy, topics: perspectives on objectification](../f/feminism-objectification.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [pornography: and censorship](../p/pornography-censorship.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md)
 
 ### Acknowledgments
 

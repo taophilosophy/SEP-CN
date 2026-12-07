@@ -1,4 +1,5 @@
 # Epistemology of Artificial Intelligence
+
 **First published Fri Oct 16, 2026**
 
 *Beisbart, Claus*
@@ -311,34 +312,30 @@ The recent epistemic achievements due to AI are likely to impact other debates i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-ai). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-ai/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-ai&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemology-ai/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-ai" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-ai/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-ai&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-ai/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bereska, Leonard, and Efstratios Gavves, 2024, “[Mechanistic Interpretability for AI Safety — A Review](https://arxiv.org/abs/2404.14082)”, *arXiv* preprint, arXiv:2404.14082.
-- Chalmers, David J., 2025, “[Propositional Interpretability in Artificial Intelligence](https://arxiv.org/abs/2501.15740)”, *arXiv* preprint, arXiv:2501.15740.
-- Doshi-Velez, Finale, and Been Kim, 2017, “[Towards a Rigorous Science of Interpretable Machine Learning](https://arxiv.org/abs/1702.08608)”, *arXiv* preprint, arXiv:1702.08608.
-- Goodfellow, Ian J., Jonathon Shlens, and Christian Szegedy, 2014, “[Explaining and Harnessing Adversarial Examples](https://arxiv.org/abs/1412.6572)”, *arXiv* preprint, arXiv:1412.6572.
-- Guo, Daya, et al., 2025, “[Deepseek-r1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948)”, *arXiv* preprint, arXiv:2501.12948.
-- Mahapatra, Joy, and Utpal Garain, 2024, “[Impact of Model Size on Fine-Tuned LLM Performance](https://arxiv.org/abs/2407.14088)”, *arXiv* preprint, arXiv:2407.14088.
-- Millière, Raphaël, and Cameron Buckner, 2024a, “[A Philosophical Introduction to Language Models — Part I](https://arxiv.org/abs/2401.03910)”, *arXiv* preprint, arXiv:2401.03910.
-- –––, 2024b, “[A Philosophical Introduction to Language Models — Part II](https://arxiv.org/abs/2405.03207)”, *arXiv* preprint, arXiv:2405.03207.
-- Preece, Alun, Dan Harborne, Dave Braines, Richard Tomsett, and Supriyo Chakraborty, 2018, “[Stakeholders in Explainable AI](https://arxiv.org/abs/1810.00184)”, *arXiv* preprint, arXiv:1810.00184.
-- Samek, Wojciech, Thomas Wiegand, and Klaus-Robert Müller, 2017, “[Explainable Artificial Intelligence: Understanding, Visualizing and Interpreting Deep Learning Models](https://arxiv.org/abs/1708.08296)”, *arXiv* preprint, arXiv:1708.08296.
-- Schut, Lisa, et al., 2023, “[Bridging the Human-AI Knowledge Gap: Concept Discovery and Transfer in AlphaZero](https://arxiv.org/abs/2310.16410)”, *arXiv* preprint, arXiv:2310.16410.
-- Simonyan, Karen, Andrea Vedaldi, and Andrew Zisserman, 2014, “[Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps](https://arxiv.org/abs/1312.6034)”, *arXiv* preprint, arXiv:1312.6034.
-- Szegedy, Christian, 2013, “[Intriguing Properties of Neural Networks](https://arxiv.org/abs/1312.6199)”, *arXiv* preprint, arXiv:1312.6199.
-- Urban, Caterina, and Antoine Miné, 2021, “[A Review of Formal Methods Applied to Machine Learning](https://arxiv.org/abs/2104.02466)”, *arXiv* preprint, arXiv:2104.02466.
-- Villaescusa-Navarro, Francisco, et al., 2025, “[The Denario Project: Deep Knowledge AI Agents for Scientific Discovery](https://arxiv.org/abs/2510.26887)”, *arXiv* preprint, arXiv:2510.26887.
-- Zhao, Wayne Xin, et al., 2023, “[A Survey of Large Language Models](https://arxiv.org/abs/2303.18223)”, *arXiv* preprint, arXiv:2303.18223.
+* Bereska, Leonard, and Efstratios Gavves, 2024, “[Mechanistic Interpretability for AI Safety — A Review](https://arxiv.org/abs/2404.14082)”, *arXiv* preprint, arXiv:2404.14082.
+* Chalmers, David J., 2025, “[Propositional Interpretability in Artificial Intelligence](https://arxiv.org/abs/2501.15740)”, *arXiv* preprint, arXiv:2501.15740.
+* Doshi-Velez, Finale, and Been Kim, 2017, “[Towards a Rigorous Science of Interpretable Machine Learning](https://arxiv.org/abs/1702.08608)”, *arXiv* preprint, arXiv:1702.08608.
+* Goodfellow, Ian J., Jonathon Shlens, and Christian Szegedy, 2014, “[Explaining and Harnessing Adversarial Examples](https://arxiv.org/abs/1412.6572)”, *arXiv* preprint, arXiv:1412.6572.
+* Guo, Daya, et al., 2025, “[Deepseek-r1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948)”, *arXiv* preprint, arXiv:2501.12948.
+* Mahapatra, Joy, and Utpal Garain, 2024, “[Impact of Model Size on Fine-Tuned LLM Performance](https://arxiv.org/abs/2407.14088)”, *arXiv* preprint, arXiv:2407.14088.
+* Millière, Raphaël, and Cameron Buckner, 2024a, “[A Philosophical Introduction to Language Models — Part I](https://arxiv.org/abs/2401.03910)”, *arXiv* preprint, arXiv:2401.03910.
+* –––, 2024b, “[A Philosophical Introduction to Language Models — Part II](https://arxiv.org/abs/2405.03207)”, *arXiv* preprint, arXiv:2405.03207.
+* Preece, Alun, Dan Harborne, Dave Braines, Richard Tomsett, and Supriyo Chakraborty, 2018, “[Stakeholders in Explainable AI](https://arxiv.org/abs/1810.00184)”, *arXiv* preprint, arXiv:1810.00184.
+* Samek, Wojciech, Thomas Wiegand, and Klaus-Robert Müller, 2017, “[Explainable Artificial Intelligence: Understanding, Visualizing and Interpreting Deep Learning Models](https://arxiv.org/abs/1708.08296)”, *arXiv* preprint, arXiv:1708.08296.
+* Schut, Lisa, et al., 2023, “[Bridging the Human-AI Knowledge Gap: Concept Discovery and Transfer in AlphaZero](https://arxiv.org/abs/2310.16410)”, *arXiv* preprint, arXiv:2310.16410.
+* Simonyan, Karen, Andrea Vedaldi, and Andrew Zisserman, 2014, “[Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps](https://arxiv.org/abs/1312.6034)”, *arXiv* preprint, arXiv:1312.6034.
+* Szegedy, Christian, 2013, “[Intriguing Properties of Neural Networks](https://arxiv.org/abs/1312.6199)”, *arXiv* preprint, arXiv:1312.6199.
+* Urban, Caterina, and Antoine Miné, 2021, “[A Review of Formal Methods Applied to Machine Learning](https://arxiv.org/abs/2104.02466)”, *arXiv* preprint, arXiv:2104.02466.
+* Villaescusa-Navarro, Francisco, et al., 2025, “[The Denario Project: Deep Knowledge AI Agents for Scientific Discovery](https://arxiv.org/abs/2510.26887)”, *arXiv* preprint, arXiv:2510.26887.
+* Zhao, Wayne Xin, et al., 2023, “[A Survey of Large Language Models](https://arxiv.org/abs/2303.18223)”, *arXiv* preprint, arXiv:2303.18223.
 
 ## Related Entries
 
-artificial intelligence | artificial intelligence: ethics of | computer science, philosophy of | connectionism | induction: problem of | reasoning: automated | scientific explanation | simulations in science | understanding
+[artificial intelligence](../a/artificial-intelligence.md) | [artificial intelligence: ethics of](../e/ethics-ai.md) | [computer science, philosophy of](../c/computer-science.md) | [connectionism](../c/connectionism.md) | [induction: problem of](../i/induction-problem.md) | [reasoning: automated](../r/reasoning-automated.md) | scientific explanation | [simulations in science](../s/simulations-science.md) | [understanding](../u/understanding.md)
 
 [^abolhasani-2023]: Abolhasani, Milad, and Eugenia Kumacheva, 2023, “The Rise of Self-Driving Labs in Chemical and Materials Sciences”, *Nature Synthesis*, 2: 483–492.
 
@@ -398,7 +395,7 @@ artificial intelligence | artificial intelligence: ethics of | computer science,
 
 [^boge-nd]: Boge, Florian J., and Paul Grünke, forthcoming, “Computer Simulations, Machine Learning and the Laplacean Demon: Opacity in the Case of High Energy Physics”, in Andreas Resch, Michael Kaminski, and Petra Gehring (eds.), *The Science and Art of Simulation II*, Cham: Springer.
 
-[^bringsjord-2026]: Bringsjord, Selmer, and Naveen Sundar Govindarajulu, 2026, “Artificial Intelligence”, *The Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/artificial-intelligence/](https://plato.stanford.edu/archives/spr2026/entries/artificial-intelligence/)>.
+[^bringsjord-2026]: Bringsjord, Selmer, and Naveen Sundar Govindarajulu, 2026, “Artificial Intelligence”, *The Stanford Encyclopedia of Philosophy* (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/artificial-intelligence/](../a/artificial-intelligence.md)>.
 
 [^buckner-2018]: Buckner, Cameron, 2018, “Empiricism without Magic: Transformational Abstraction in Deep Convolutional Neural Networks”, *Synthese*, 195, 5339–5372.
 
@@ -430,7 +427,7 @@ artificial intelligence | artificial intelligence: ethics of | computer science,
 
 [^castillo-2024]: Castillo Brache, Leticia, and Alisa Bokulich, 2024, “Models, Data Models, and Big Data”, in Tarja Knuuttila, Natalia Carrillo, and Rami Koskinen (eds.), *The Routledge Handbook of Philosophy of Scientific Modeling*, Abingdon & New York: Routledge, pp. 245–255.
 
-[^chakravartty-2025]: Chakravartty, Anjan, 2025, “Scientific Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/scientific-realism/](https://plato.stanford.edu/archives/win2025/entries/scientific-realism/)>.
+[^chakravartty-2025]: Chakravartty, Anjan, 2025, “Scientific Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/scientific-realism/](../s/scientific-realism.md)>.
 
 [^clark-1998]: Clark, Andy, and David Chalmers, 1998, “The Extended Mind”, *Analysis*, 58(1): 7–19.
 
@@ -498,7 +495,7 @@ artificial intelligence | artificial intelligence: ethics of | computer science,
 
 [^friedman-1974]: Friedman, Michael, 1974, “Explanation and Scientific Understanding”, *Journal of Philosophy*, 71: 5–19.
 
-[^frigg-2026]: Frigg, Roman, and Stephan Hartmann, 2026, “Models in Science”, *The Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/models-science/](https://plato.stanford.edu/archives/fall2026/entries/models-science/)>.
+[^frigg-2026]: Frigg, Roman, and Stephan Hartmann, 2026, “Models in Science”, *The Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/models-science/](../m/models-science.md)>.
 
 [^gardiner-2022]: Gardiner, Georgi, and Brian Zaharatos, 2022, “The Safe, the Sensitive, and the Severely Tested: A Unified Account”, *Synthese*, 200(5): 369.
 
@@ -526,7 +523,7 @@ artificial intelligence | artificial intelligence: ethics of | computer science,
 
 [^grimm-2012]: Grimm, Stephen, 2012, “The Value of Understanding”, *Philosophy Compass*, 7(2): 103–117.
 
-[^grimm-2021]: –––, 2021, “Understanding”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/understanding/](https://plato.stanford.edu/archives/sum2021/entries/understanding/)>.
+[^grimm-2021]: –––, 2021, “Understanding”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/understanding/](../u/understanding.md)>.
 
 [^grindrod-2025]: Grindrod, Jumbly, 2025, “Computational Beliefs”, *Inquiry*, 68(10): 3169–3190.
 
@@ -570,7 +567,7 @@ artificial intelligence | artificial intelligence: ethics of | computer science,
 
 [^hempel-1948]: Hempel, Carl G., and Paul Oppenheim, 1948, “Studies in the Logic of Explanation”, *Philosophy of Science*, 15(2): 135–175.
 
-[^henderson-2024]: Henderson, Leah, “The Problem of Induction”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/induction-problem/](https://plato.stanford.edu/archives/win2024/entries/induction-problem/)>.
+[^henderson-2024]: Henderson, Leah, “The Problem of Induction”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/induction-problem/](../i/induction-problem.md)>.
 
 [^herrmann-2024]: Herrmann, Daniel A., and Benjamin A. Levinstein, 2024, “Standards for Belief Representations in LLMs”, *Minds and Machines*, 35(1): 1–25.
 
@@ -688,7 +685,7 @@ artificial intelligence | artificial intelligence: ethics of | computer science,
 
 [^muldoon-2007]: Muldoon, Ryan, 2007, “Robust Simulations”, *Philosophy of Science*, 74(5): 873–883.
 
-[^müller-2025]: Müller, Vincent C., 2025, “Ethics of Artificial Intelligence and Robotics”, *The Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/ethics-ai/](https://plato.stanford.edu/archives/fall2025/entries/ethics-ai/)>.
+[^müller-2025]: Müller, Vincent C., 2025, “Ethics of Artificial Intelligence and Robotics”, *The Stanford Encyclopedia of Philosophy* (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2025/entries/ethics-ai/](../e/ethics-ai.md)>.
 
 [^nakkiran-2021]: Nakkiran, Preetum, et al., 2021, “Deep Double Descent: Where Bigger Models and More Data Hurt”, *Journal of Statistical Mechanics: Theory and Experiment*, 2021.12: 124003.
 
@@ -836,7 +833,7 @@ artificial intelligence | artificial intelligence: ethics of | computer science,
 
 [^winsberg-2018]: –––, 2018, *Philosophy of Climate Science*, Cambridge: Cambridge University Press.
 
-[^winsberg-2026]: Winsberg, Eric, and Ramon Alvarado, 2026, “Computer Simulations in Science”, *The Stanford Encyclopedia of Philosophy*, (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/simulations-science/](https://plato.stanford.edu/archives/spr2026/entries/simulations-science/)>. .
+[^winsberg-2026]: Winsberg, Eric, and Ramon Alvarado, 2026, “Computer Simulations in Science”, *The Stanford Encyclopedia of Philosophy*, (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2026/entries/simulations-science/](../s/simulations-science.md)>. .
 
 [^wolfram-2023]: Wolfram, Stephen, 2023, *What Is ChatGPT Doing … and Why Does It Work?*, Champaign, IL: Wolfram Media, Inc.
 

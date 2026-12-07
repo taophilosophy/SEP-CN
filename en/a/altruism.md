@@ -1,4 +1,5 @@
 # Altruism
+
 **First published Thu Aug 25, 2016; substantive revision Wed Feb 26, 2025**
 
 *Kraut, Richard*
@@ -7,7 +8,7 @@ Behavior is normally described as altruistic when it is motivated by a desire to
 
 Sometimes, however, the word is used more broadly to refer to behavior that benefits others, regardless of its motive. Altruism in this broad sense might be attributed to certain kinds of non-human animals—mother bears, for example, who protect their cubs from attack, and in doing so put their own lives in danger. So used, there is no implication that such adult bears act “for the sake” of their young (Sober and Wilson 1998: 6)[^sober-1998].
 
-This essay will discuss altruism in the former sense, as behavior undertaken deliberately to help someone other than the agent for that other individual’s sake. There is a large and growing empirical literature on altruism, which asks whether there is an evolutionary or biological basis for *human* altruism, and whether *non*-human species exhibit it or something similar to it. These issues are addressed by the entries on empirical approaches to altruism and biological altruism. There is also a growing literature on effective altruism which is discussed in a section of the entry on philanthropy.
+This essay will discuss altruism in the former sense, as behavior undertaken deliberately to help someone other than the agent for that other individual’s sake. There is a large and growing empirical literature on altruism, which asks whether there is an evolutionary or biological basis for *human* altruism, and whether *non*-human species exhibit it or something similar to it. These issues are addressed by the entries on [empirical approaches to altruism](../a/altruism-empirical.md) and [biological altruism](../a/altruism-biological.md). There is also a growing literature on effective altruism which is discussed in a section of the entry on [philanthropy](../p/philanthropy.md).
 
 It is commonly assumed that we ought to be altruistic at least to some extent. But to what extent? And is altruism necessarily admirable? Why *should* one act for the sake of others and not only for one’s own sake? For that matter, do people *in fact* act out of altruism, or is all behavior ultimately self-interested?
 
@@ -293,11 +294,7 @@ What is wrong with those who do not care about others for their sake? It could b
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/altruism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=altruism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/altruism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/altruism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=altruism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/altruism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -305,7 +302,7 @@ What is wrong with those who do not care about others for their sake? It could b
 
 ## Related Entries
 
-altruism: biological | altruism: empirical approaches | egoism | empathy | impartiality | morality: and evolutionary biology | moral particularism | philanthropy | reasons for action: agent-neutral vs. agent-relative | well-being
+[altruism: biological](../a/altruism-biological.md) | [altruism: empirical approaches](../a/altruism-empirical.md) | [egoism](../e/egoism.md) | [empathy](../e/empathy.md) | [impartiality](../i/impartiality.md) | [morality: and evolutionary biology](../m/morality-biology.md) | [moral particularism](../m/moral-particularism.md) | [philanthropy](../p/philanthropy.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [well-being](../w/well-being.md)
 
 [^annas-1993]: Annas, J., 1993, *The Morality of Happiness*, Oxford: Oxford University Press.
 

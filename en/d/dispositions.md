@@ -1,4 +1,5 @@
 # Dispositions
+
 **First published Wed Jul 26, 2006; substantive revision Fri Jun 22, 2018**
 
 *Choi, Sungho, Fara, Michael*
@@ -239,11 +240,7 @@ We have surveyed two salient arguments for the causal inefficacy of dispositions
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dispositions). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dispositions/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dispositions&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/dispositions/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dispositions" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dispositions/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dispositions&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/dispositions/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -251,7 +248,7 @@ We have surveyed two salient arguments for the causal inefficacy of dispositions
 
 ## Related Entries
 
-belief | causation: the metaphysics of | color | conditionals | decision-making capacity | desire | ethics: virtue | intrinsic vs. extrinsic properties | laws of nature | Lewis, David | Lewis, David: metaphysics | mental causation | properties | Ryle, Gilbert
+[belief](../b/belief.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [color](../c/color.md) | [conditionals](../c/conditionals.md) | [decision-making capacity](../d/decision-capacity.md) | [desire](../d/desire.md) | [ethics: virtue](../e/ethics-virtue.md) | [intrinsic vs. extrinsic properties](../i/intrinsic-extrinsic.md) | [laws of nature](../l/laws-of-nature.md) | [Lewis, David](../d/david-lewis.md) | [Lewis, David: metaphysics](../l/lewis-metaphysics.md) | [mental causation](../m/mental-causation.md) | [properties](../p/properties.md) | [Ryle, Gilbert](../r/ryle.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Basil [Cardinal] Bessarion
+
 **First published Mon Aug 27, 2018; substantive revision Fri Sep 18, 2026**
 
 *Del Soldato, Eva*
@@ -91,19 +92,15 @@ Other works by Bessarion, including many of his letters, have been edited by Moh
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bessarion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bessarion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bessarion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bessarion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bessarion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bessarion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bessarion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bessarion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bessarion’s Book in Defence of Plato: Among the Papers of the Last Byzantine Philosopher (Il libro di Bessarione in difesa di Platone: nell’officina dell’ultimo filosofo bizantino)](https://edizionicafoscari.unive.it/it/edizioni4/libri/978-88-6969-620-6/) (PDF), Catalogue of an Exhibition of the Manuscripts of Bessarion’s *In Calumniatorem Platonis* in the Biblioteca Marciana, Venice: Venice University Press.
+* [Bessarion’s Book in Defence of Plato: Among the Papers of the Last Byzantine Philosopher (Il libro di Bessarione in difesa di Platone: nell’officina dell’ultimo filosofo bizantino)](https://edizionicafoscari.unive.it/it/edizioni4/libri/978-88-6969-620-6/) (PDF), Catalogue of an Exhibition of the Manuscripts of Bessarion’s *In Calumniatorem Platonis* in the Biblioteca Marciana, Venice: Venice University Press.
 
 ## Related Entries
 
-Aristotelianism: in the Renaissance | Byzantine Philosophy | Ficino, Marsilio | future contingents: medieval theories of | Lefèvre d’Étaples, Jacques | natural philosophy: in the Renaissance | Neoplatonism | Plato | Pomponazzi, Pietro | Proclus | Theophrastus
+[Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Byzantine Philosophy](../b/byzantine-philosophy.md) | [Ficino, Marsilio](../f/ficino.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [Lefèvre d’Étaples, Jacques](../l/lefevre-etaples.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | [Neoplatonism](../n/neoplatonism.md) | [Plato](../p/plato.md) | [Pomponazzi, Pietro](../p/pomponazzi.md) | [Proclus](../p/proclus.md) | [Theophrastus](../t/theophrastus.md)
 
 [^bessarionis-1927]: *Bessarionis In Calumniatorem Platonis Libri IV*, Paderborn: Schöningh, 1927;
 

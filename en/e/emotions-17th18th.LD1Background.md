@@ -2,22 +2,22 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD1Background.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Ancient, Medieval and Renaissance Theories of the Emotions
 
-- 1. Aristotle
-- 2. Stoicism, Cicero and Seneca
-- 3. Hippocratic and Galenist Medicine
-- 4. Epicureanism
-- 5. Augustine
-- 6. Aquinas
-- 7. Renaissance and Sixteenth Century Discussions
-- 7.1 Florentine Humanism and Machiavelli
-- 7.2 Juan Luis Vives
-- 7.3 Montaigne
-- 7.4 Justus Lipsius
-- 7.5 Suarez and Late Scholasticism
+* 1\. Aristotle
+* 2\. Stoicism, Cicero and Seneca
+* 3\. Hippocratic and Galenist Medicine
+* 4\. Epicureanism
+* 5\. Augustine
+* 6\. Aquinas
+* 7\. Renaissance and Sixteenth Century Discussions
+* 7.1 Florentine Humanism and Machiavelli
+* 7.2 Juan Luis Vives
+* 7.3 Montaigne
+* 7.4 Justus Lipsius
+* 7.5 Suarez and Late Scholasticism
 
 ### 1. Aristotle
 

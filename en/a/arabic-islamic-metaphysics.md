@@ -1,4 +1,5 @@
 # Arabic and Islamic Metaphysics
+
 **First published Thu Jul 5, 2012; substantive revision Mon Jun 30, 2025**
 
 *Bertolacci, Amos*
@@ -131,29 +132,25 @@ The study of Arabic metaphysics can be approached from a variety of interconnect
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Islamic Philosophy Online](https://muslimphilosophy.org)
-- [Brief Bibliographic Guides in Medieval Islamic Philosophy and Theology](https://philosophy.catholic.edu/faculty-and-research/publications/dr.-druarts-bibliographic-guide.html), Thérèse Anne Druart.
-- [Philosophy in Context: Arabic and Syriac manuscripts in the Mediterranean (PhiC)](http://phic-project.org/), Maroun Aouad.
-- [Greek into Arabic. Philosophical Concepts and Linguistic Bridges](http://www.greekintoarabic.eu/)
-- [Philosophy on the Border of Civilizations and Intellectual Endeavours: Towards a Critical Edition of the Metaphysics (Ilâhiyyât of Kitâb al-Šifâʾ) of Avicenna (Ibn Sînâ)](https://www.avicennaproject.eu/), Amos Bertolacci.
-- [SPACE: The System of Philosophy in Arabic: Charting the Encyclopaedias](https://space-project.imtlucca.it/), Amos Bertolacci, Marco Signori.
-- [Avicenna Live (ALIVE) The Immediate Context of Avicenna’s Intellectual Formation](https://www.ru.nl/en/research/research-projects/avicenna-live-alive), Andreas Lammer.
-- [The Heirs of Avicenna: Philosophy in the Islamic East from the 12th to the 13th Century](http://www.philosophie.uni-muenchen.de/lehreinheiten/philosophie_6/dfg-funded-project_-2016-19/), Peter Adamson.
-- [Digital Averroes Research Environment](http://dare.uni-koeln.de/), Thomas-Institute of the University of Cologne.
-- [Online Arabic and Latin Glossary](http://www.arabic-latin-glossary.philosophie.uni-wuerzburg.de/), Dag Nikolaus Hasse.
-- [Medieval Digital Resources](http://mdr-maa.org/), The Medieval Academy of America.
+* [Islamic Philosophy Online](https://muslimphilosophy.org)
+* [Brief Bibliographic Guides in Medieval Islamic Philosophy and Theology](https://philosophy.catholic.edu/faculty-and-research/publications/dr.-druarts-bibliographic-guide.html), Thérèse Anne Druart.
+* [Philosophy in Context: Arabic and Syriac manuscripts in the Mediterranean (PhiC)](http://phic-project.org/), Maroun Aouad.
+* [Greek into Arabic. Philosophical Concepts and Linguistic Bridges](http://www.greekintoarabic.eu/)
+* [Philosophy on the Border of Civilizations and Intellectual Endeavours: Towards a Critical Edition of the Metaphysics (Ilâhiyyât of Kitâb al-Šifâʾ) of Avicenna (Ibn Sînâ)](https://www.avicennaproject.eu/), Amos Bertolacci.
+* [SPACE: The System of Philosophy in Arabic: Charting the Encyclopaedias](https://space-project.imtlucca.it/), Amos Bertolacci, Marco Signori.
+* [Avicenna Live (ALIVE) The Immediate Context of Avicenna’s Intellectual Formation](https://www.ru.nl/en/research/research-projects/avicenna-live-alive), Andreas Lammer.
+* [The Heirs of Avicenna: Philosophy in the Islamic East from the 12th to the 13th Century](http://www.philosophie.uni-muenchen.de/lehreinheiten/philosophie_6/dfg-funded-project_-2016-19/), Peter Adamson.
+* [Digital Averroes Research Environment](http://dare.uni-koeln.de/), Thomas-Institute of the University of Cologne.
+* [Online Arabic and Latin Glossary](http://www.arabic-latin-glossary.philosophie.uni-wuerzburg.de/), Dag Nikolaus Hasse.
+* [Medieval Digital Resources](http://mdr-maa.org/), The Medieval Academy of America.
 
 ## Related Entries
 
-al-Farabi | al-Kindi | Alexander of Aphrodisias | Ammonius | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic | Arabic and Islamic Philosophy, disciplines in: psychology and philosophy of mind | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotle | Aristotle, commentators on | demonstration: medieval theories of | Ibn Sina [Avicenna] | Ikhwān al-Safā’ | medieval philosophy | Plato | Plotinus | Proclus | Theology of Aristotle
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Ammonius](../a/ammonius.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic](../a/arabic-islamic-language.md) | [Arabic and Islamic Philosophy, disciplines in: psychology and philosophy of mind](../a/arabic-islamic-mind.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [demonstration: medieval theories of](../d/demonstration-medieval.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Ikhwān al-Safā’](../i/ikhwan-al-safa.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Proclus](../p/proclus.md) | [Theology of Aristotle](../t/theology-aristotle.md)
 
 [^averroès-1938]: Averroès, *Tafsīr mā baʿd aṭ-ṭabīʾat*, Texte arabe inédit établi par M. Bouyges, Imprimerie Catholique, Beirut 1938–1948.
 

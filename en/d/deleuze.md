@@ -1,4 +1,5 @@
 # Gilles Deleuze
+
 **First published Fri May 23, 2008; substantive revision Fri Jun 3, 2022**
 
 *Smith, Daniel, Protevi, John, Voss, Daniela*
@@ -229,7 +230,7 @@ The two philosophical effects are that of reviving interest in those whom Deleuz
 
 The most prominent example of the revivifying effect is Bergson, relatively forgotten at the time of Deleuze’s *Bergsonism* (1966), but now the subject of a growing philosophical literature. Of course, we cannot attribute all this interest to Deleuze’s book and to the subsequent secondary literature on Deleuze that stresses the contribution of Bergson to Deleuze’s system (as we ourselves do above on the concept of the virtual and the critique of the possible), but it is not implausible to consider the counterfactual whereby without Deleuze’s work the interest in Bergson would not be as strong as it currently is. Among the Bergson commentaries Mullarkey 1999, Guerlac 2006, Moulard-Leonard 2009, Grosz 2017, and Lundy 2018 all link the two thinkers in their works.
 
-The post-Kantian Salomon Maimon has been for some time now a subject of specialist interest by historians of philosophy; see the entry on Maimon; see also the recent English translation of his major work [Maimon 1790 [2010]). Maimon’s relation to Deleuze is explored in Jones & Roffe (eds.) 2009, Smith 2010, and Voss 2011.
+The post-Kantian Salomon Maimon has been for some time now a subject of specialist interest by historians of philosophy; see the entry on [Maimon](../m/maimon.md); see also the recent English translation of his major work [Maimon 1790 [2010]). Maimon’s relation to Deleuze is explored in Jones & Roffe (eds.) 2009, Smith 2010, and Voss 2011.
 
 Another example of thinker whose current level of interest was arguably catalyzed by being noticed as an influence on Deleuze is the mid-20th century French philosopher Gilbert Simondon, whose notions of the “pre-individual” and of “crystallization” were influential in the development of Deleuze’s notions of the virtual and actualization, respectively. An English translation of his works is Simondon 2020. Among others, see Toscano 2006 and 2009, Scott 2014, Sauvagnargues 2016, Swan 2016, Alloa and Michalet 2017, and Voss 2018 and 2020 for treatments of the Deleuze-Simondon relation.
 
@@ -253,24 +254,20 @@ Finally, while it’s certainly the case that Whitehead has garnered continuous 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=deleuze). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/deleuze/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=deleuze&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/deleuze/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=deleuze" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/deleuze/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=deleuze&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/deleuze/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Deleuze and Guattari Studies](http://www.euppublishing.com/loi/dls)
-- [Deleuze Web](https://www.webdeleuze.com/sommaire) (includes Deleuze’s lectures at Vincennes in French, English, and other languages)
-- [The Deleuze Seminars](http://deleuze.cla.purdue.edu) (includes transcripts and English translations of the seminars Deleuze gave at the University of Paris, Saint-Denis between 1971 and 1987)
-- [Course page on Deleuze and Guattari](http://www.protevi.com/john/DG/index.html), including lectures and outlines of texts by Deleuze and Deleuze and Guattari (John Protevi)
-- [Entry on Deleuze](http://www.iep.utm.edu/d/deleuze.htm), Internet Encyclopedia of Philosophy
-- [La voix de Gilles Deleuze](http://www2.univ-paris8.fr/deleuze), Transcripts and sound files (MP3) of Deleuze lectures
+* [Deleuze and Guattari Studies](http://www.euppublishing.com/loi/dls)
+* [Deleuze Web](https://www.webdeleuze.com/sommaire) (includes Deleuze’s lectures at Vincennes in French, English, and other languages)
+* [The Deleuze Seminars](http://deleuze.cla.purdue.edu) (includes transcripts and English translations of the seminars Deleuze gave at the University of Paris, Saint-Denis between 1971 and 1987)
+* [Course page on Deleuze and Guattari](http://www.protevi.com/john/DG/index.html), including lectures and outlines of texts by Deleuze and Deleuze and Guattari (John Protevi)
+* [Entry on Deleuze](http://www.iep.utm.edu/d/deleuze.htm), Internet Encyclopedia of Philosophy
+* [La voix de Gilles Deleuze](http://www2.univ-paris8.fr/deleuze), Transcripts and sound files (MP3) of Deleuze lectures
 
 ## Related Entries
 
-Bergson, Henri | Maimon, Salomon | Nietzsche, Friedrich | Spinoza, Baruch
+[Bergson, Henri](../b/bergson.md) | [Maimon, Salomon](../m/maimon.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^deleuze-1953]: (1953) *Empirisme et subjectivité* (Paris: PUF); tr. as *Empiricism and Subjectivity*, by Constantin Boundas, New York: Columbia University Press, 1991.
 

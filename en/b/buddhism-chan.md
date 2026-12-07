@@ -1,4 +1,5 @@
 # Chan Buddhism
+
 **First published Wed Apr 1, 2015; substantive revision Sat Mar 2, 2019**
 
 *Hershock, Peter*
@@ -175,11 +176,7 @@ The nature of the relationship between the enigmas that Chan presents philosophi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddhism-chan). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/buddhism-chan/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=buddhism-chan&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/buddhism-chan/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddhism-chan" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buddhism-chan/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buddhism-chan&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buddhism-chan/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -187,7 +184,7 @@ The nature of the relationship between the enigmas that Chan presents philosophi
 
 ## Related Entries
 
-Buddha | Chinese Philosophy: Huayan Buddhism | Chinese Philosophy: Tiantai Buddhism | Japanese Philosophy: Zen Buddhism
+[Buddha](../b/buddha.md) | [Chinese Philosophy: Huayan Buddhism](../b/buddhism-huayan.md) | [Chinese Philosophy: Tiantai Buddhism](../b/buddhism-tiantai.md) | [Japanese Philosophy: Zen Buddhism](../j/japanese-zen.md)
 
 [^majjhima-1995]: *Majjhima Nikāya* (The Middle Length Discourses of the Buddha), Bhikkhu Nanamoli and Bhikkhu Bodhi (trans), 1995, Boston: Wisdom Publications.
 

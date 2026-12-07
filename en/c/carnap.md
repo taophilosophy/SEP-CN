@@ -1,4 +1,5 @@
 # Rudolf Carnap
+
 **First published Mon Feb 24, 2020; substantive revision Thu Jul 2, 2026**
 
 *Leitgeb, Hannes, Carus, André*
@@ -337,14 +338,14 @@ Unfortunately, publication of the book was delayed by a series of mishaps, and b
 
 ## 10. List of Supplements
 
-- [Supplement A: *Aufbau*](carnap.aufbau.md)
-- [Supplement B: Carnap versus Quine on the Analytic-Synthetic Distinction](carnap.carnap-quine.md)
-- [Supplement C: Inductive Logic](carnap.inductive-logic.md)
-- [Supplement D: Methodology](carnap.methodology.md)
-- [Supplement E: Reconstruction of Scientific Theories](carnap.reconstruct-sci-theories.md)
-- [Supplement F: Semantics](carnap.semantics.md)
-- [Supplement G: *Logical Syntax of Language* (LSS)](carnap.syntax.md)
-- [Supplement H: Tolerance, Metaphysics, and Meta-Ontology](carnap.tolerance-metaphysics.md)
+* [Supplement A: *Aufbau*](carnap.aufbau.md)
+* [Supplement B: Carnap versus Quine on the Analytic-Synthetic Distinction](carnap.carnap-quine.md)
+* [Supplement C: Inductive Logic](carnap.inductive-logic.md)
+* [Supplement D: Methodology](carnap.methodology.md)
+* [Supplement E: Reconstruction of Scientific Theories](carnap.reconstruct-sci-theories.md)
+* [Supplement F: Semantics](carnap.semantics.md)
+* [Supplement G: *Logical Syntax of Language* (LSS)](carnap.syntax.md)
+* [Supplement H: Tolerance, Metaphysics, and Meta-Ontology](carnap.tolerance-metaphysics.md)
 
 ## References（引用注释）
 
@@ -358,22 +359,18 @@ The two major collections of Carnap papers are at the Archive of Scientific Phil
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=carnap). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/carnap/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=carnap&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/carnap/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=carnap" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/carnap/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=carnap&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/carnap/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Collection Guide for the Carnap papers at UCLA Special Collections Library](https://oac.cdlib.org/findaid/ark:/13030/tf7q2nb520/), Online Archive of California.
-- [Finding Aid for the Rudolf Carnap papers, 1920–1968](https://oac.cdlib.org/findaid/ark:/13030/tf7q2nb520/entire_text/?query=Carnap), Online Archive of California.
-- [Rudolf Carnap Papers](https://digital.library.pitt.edu/islandora/object/pitt:US-PPiU-asp197401/viewer), ULS Archives, University of Pittsburgh.
-- [Collected Works of Rudolf Carnap](http://www.phil.cmu.edu/projects/carnap/), projected site.
+* [Collection Guide for the Carnap papers at UCLA Special Collections Library](https://oac.cdlib.org/findaid/ark:/13030/tf7q2nb520/), Online Archive of California.
+* [Finding Aid for the Rudolf Carnap papers, 1920–1968](https://oac.cdlib.org/findaid/ark:/13030/tf7q2nb520/entire_text/?query=Carnap), Online Archive of California.
+* [Rudolf Carnap Papers](https://digital.library.pitt.edu/islandora/object/pitt:US-PPiU-asp197401/viewer), ULS Archives, University of Pittsburgh.
+* [Collected Works of Rudolf Carnap](http://www.phil.cmu.edu/projects/carnap/), projected site.
 
 ## Related Entries
 
-analytic/synthetic distinction | constructive empiricism | epsilon calculus | learning theory, formal | mathematics, philosophy of | physics: structuralism in | probability, interpretations of | semantics: proof-theoretic | structural realism | theoretical terms in science
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [constructive empiricism](../c/constructive-empiricism.md) | [epsilon calculus](../e/epsilon-calculus.md) | [learning theory, formal](../l/learning-formal.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [physics: structuralism in](../p/physics-structuralism.md) | [probability, interpretations of](../p/probability-interpret.md) | [semantics: proof-theoretic](../p/proof-theoretic-semantics.md) | [structural realism](../s/structural-realism.md) | [theoretical terms in science](../t/theoretical-terms-science.md)
 
 [^carnap-1918a]: 1918a [2019], “Völkerbund—Staatenbund”, *Politische Rundbriefe*, 1: 4 and 4: 15–16. Translated into English in Carnap 2019: 3–10. [[Carnap 1918 available online](https://digital.library.pitt.edu/islandora/object/pitt%3A31735061812578)]
 
@@ -1313,7 +1310,7 @@ analytic/synthetic distinction | constructive empiricism | epsilon calculus | le
 
 [^schoch-2001]: Schoch, Daniel, 2001, “Dimensional Characterization in Finite Quasi-Analysis”, *Erkenntnis*, 54(1): 121–131. doi:10.1023/A:1005603819576
 
-[^schroeder-heister-2012]: Schroeder-Heister, Peter, 2012 [2018] “Proof-Theoretic Semantics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/proof-theoretic-semantics/](https://plato.stanford.edu/archives/spr2018/entries/proof-theoretic-semantics/)>.
+[^schroeder-heister-2012]: Schroeder-Heister, Peter, 2012 [2018] “Proof-Theoretic Semantics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/proof-theoretic-semantics/](../p/proof-theoretic-semantics.md)>.
 
 [^schupbach-2017]: Schupbach, Jonah N., 2017, “Experimental Explication”, *Philosophy and Phenomenological Research*, 94(3): 672–710. doi:10.1111/phpr.12207
 

@@ -2,7 +2,7 @@
 
 > （《chance-randomness》词条补充材料，源：plato.stanford.edu/entries/chance-randomness/proofs.html）
 
-#### Supplement to Chance versus Randomness
+## Supplement to Chance versus Randomness
 
 ## C. Proofs of Selected Theorems
 
@@ -10,8 +10,8 @@
 
 *Proof of Corollary 1.* (This proof is due to Chris Porter.) To begin, suppose that the place selection $f_{\sigma}(x_1\ldots x_{i-1}) = 1$ iff there exists a $j \lt i$ such that $\sigma = x_j \ldots x_i$. That is, on input some initial segment of sequence $x$ of length $i-1$, this place selection relative to *σ* selects the $i$-th digit of $x$ iff *σ* is a suffix of the input. It is easy to see that, for each finite binary sequence $\sigma , f_{\sigma}$ will be effectively computable, so it is a plausible assumption that $\{f_{\sigma}: \sigma \in X^{\lt \omega}\}$ is a subset of the set of admissible place selections. It can then be shown (by induction over the length of $\sigma)$ that any sequence which satisfies the property of large numbers, and all of its admissible subsequences do too, will be Borel normal.
 
-- The base case, for the empty string $\varnothing$, is guaranteed by the requirement that the sequence $x$ satisfies the property of large numbers, as every outcome place is preceded by an initial subsequence which has $\varnothing$ as a suffix.
-- Next suppose that every string of length $n$ appears in $x$ with limit frequency $2^{-n}$. Then for each *σ* of length $n$, $f_{\sigma}$ will select from $x$ a subsequence that satisfies the property of large numbers, as roughly half the time, when *σ* appears in $x$, it will be followed by a 0, and the other half of the time it will be followed by a 1. Since this holds for any *σ* of length $n$, it follows that $\sigma 0$ and $\sigma 1$, the possible strings of length $n+1$, all occur with limit frequency $\frac{1}{2} \cdot 2^{-n} = 2^{-(n+1)}$, as required.
+* The base case, for the empty string $\varnothing$, is guaranteed by the requirement that the sequence $x$ satisfies the property of large numbers, as every outcome place is preceded by an initial subsequence which has $\varnothing$ as a suffix.
+* Next suppose that every string of length $n$ appears in $x$ with limit frequency $2^{-n}$. Then for each *σ* of length $n$, $f_{\sigma}$ will select from $x$ a subsequence that satisfies the property of large numbers, as roughly half the time, when *σ* appears in $x$, it will be followed by a 0, and the other half of the time it will be followed by a 1. Since this holds for any *σ* of length $n$, it follows that $\sigma 0$ and $\sigma 1$, the possible strings of length $n+1$, all occur with limit frequency $\frac{1}{2} \cdot 2^{-n} = 2^{-(n+1)}$, as required.
 
 This result shows that all vM-random sequences are normal. If, instead of using effectively computable functions, we had used *finite automata* (finite state machines) to characterise admissible place selections, a result of Agafonov (1968) shows that the class of resulting sequences is exactly the class of normal sequences. (Of course, since not every normal sequence is random—as the result of Ville, Theorem 2, shows—that class of sequences isn’t a good candidate for the class of random sequences.)
 

@@ -2,21 +2,21 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD8Hume.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Hume on the Emotions
 
-- 1. Introduction
-- 2. Terminology
-- 3. Conclusion to Book I of the *Treatise*
-- 4. The Classification of the Passions in Book II of the *Treatise*
-- 5. The Double Relation of Impressions and Ideas in the Case of Pride
-- 6. Sympathy and Comparison
-- 7. “Reason Is and Ought Only to Be the Slave of the Passions”
-- 8. The Sentiments and Artificial Virtues
-- 9. The General Point of View and Standards of Appropriateness for the Sentiments
-- 10. The Judgment of Taste
-- 11. Influences on Later Authors
+* 1\. Introduction
+* 2\. Terminology
+* 3\. Conclusion to Book I of the *Treatise*
+* 4\. The Classification of the Passions in Book II of the *Treatise*
+* 5\. The Double Relation of Impressions and Ideas in the Case of Pride
+* 6\. Sympathy and Comparison
+* 7\. “Reason Is and Ought Only to Be the Slave of the Passions”
+* 8\. The Sentiments and Artificial Virtues
+* 9\. The General Point of View and Standards of Appropriateness for the Sentiments
+* 10\. The Judgment of Taste
+* 11\. Influences on Later Authors
 
 ### 1. Introduction
 
@@ -44,21 +44,11 @@ The passions, then, are impressions of reflection. The *Treatise* separates this
 
 Indirect passions differ from the direct not only in their connection to the will, but also because of their complicated intentionality. Indirect passions have objects that are distinct from their causes, although their respective ideas are associated. The causes can be further subdivided into the quality that excites the passion and the subject in which the quality inheres. In the case of pride, the object is self. The cause is the pleasing quality in a subject that is (somehow) related to self. This forms the framework on which Hume builds the “double relation of ideas and impressions” (T II.1.5 286), in which impressions of sense are related to resembling passions, and ideas of the cause are related through various principles of association to the object of the passion. Although Hume identifies the second impression as the passion proper, understanding its nature and effects requires the whole structure, as we may see in the case of pride. The cause of pride has a quality that gives a pleasurable perception, which is found in a subject, the idea of which is related to the idea of self. Consider, for example, the pleasurable passion of pride Mr. Darcy may take in his beautiful estate:
 
-| *Cause* | *(quality)* |   | *Passion* |
-| --- | --- | --- | --- |
-| *Impressions:* | Pleasure | —(resemblance)→ | Pride |
-|   | ↑ |   | ↓ |
-| *Ideas:* | My Estate | —(causation)→ | Self (Mr. Darcy) |
-| *Cause* | *(subject)* |   | *Object* |
+<table> <tr> <td><em>Cause</em></td> <td><em>(quality)</em></td> <td>&nbsp;</td> <td><em>Passion</em></td> </tr> <tr> <td><em>Impressions:</em></td> <td>Pleasure</td> <td>&mdash;(resemblance)&rarr;</td> <td>Pride</td> </tr> <tr> <td>&nbsp;</td> <td>&uarr;</td> <td>&nbsp;</td> <td>&darr;</td> </tr> <tr> <td><em>Ideas:</em></td> <td>My <br /> Estate</td> <td>&mdash;(causation)&rarr;</td> <td>Self <br /> (Mr. Darcy)</td> </tr> <tr> <td><em>Cause</em></td> <td><em>(subject)</em></td> <td>&nbsp;</td> <td><em>Object</em></td> </tr> </table>
 
 The same structure can be found in the other indirect passions of humility, love and hate, as Hume shows in “experiments to confirm this system” (T II.2.2 332), in which he varies either the quality of the cause, or the object related to the idea of the subject to produce each different passion in turn. For instance, that which produces pride when connected to self can produce love in another, as when the beautiful estate excites love in Elizabeth for Mr. Darcy:
 
-| *Cause* | *(quality)* |   | *Passion* |
-| --- | --- | --- | --- |
-| *Impressions:* | Pleasure | —(resemblance)→ | Love |
-|   | ↑ |   | ↓ |
-| *Ideas:* | Mr. Darcy’s Estate | —(causation)→ | Mr. Darcy (another) |
-| *Cause* | *(subject)* |   | *Object* |
+<table> <tr> <td><em>Cause</em></td> <td><em>(quality)</em></td> <td>&nbsp;</td> <td><em>Passion</em></td> </tr> <tr> <td><em>Impressions:</em></td> <td>Pleasure</td> <td>&mdash;(resemblance)&rarr;</td> <td>Love</td> </tr> <tr> <td>&nbsp;</td> <td>&uarr;</td> <td>&nbsp;</td> <td>&darr;</td> </tr> <tr> <td><em>Ideas:</em></td> <td>Mr. Darcy&rsquo;s <br /> Estate</td> <td>&mdash;(causation)&rarr;</td> <td>Mr. Darcy <br /> (another)</td> </tr> <tr> <td><em>Cause</em></td> <td><em>(subject)</em></td> <td>&nbsp;</td> <td><em>Object</em></td> </tr> </table>
 
 Similarly, Elizabeth’s dreadful relations may excite humility in Elizabeth and “hate” in Mr. Darcy.
 

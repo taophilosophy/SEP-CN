@@ -184,7 +184,7 @@ If we look at Dedekind’s contributions from such a perspective, the sum total 
 Works listed in this section are by Richard Dedekind, unless otherwise specified.
 
 | 1854 | “Über die Einführung neuer Funktionen in der Mathematik; Habilitationsvortrag”; in Dedekind (1930–32), Vol. 3, pp. 428–438. |
-| --- | --- |
+| ---- | --------------------------------------------------------------------------------------------------------------------------- |
 | 1857 | “Abriß einer Theorie der höheren Kongruenzen in bezug auf einen reellen Primzahl-Modulus”; reprinted in Dedekind (1930–32), Vol. 1, pp. 40–67. |
 | 1863 | Dirichlet, P.G.L., *Vorlesungen über Zahlentheorie*, first edition, edited by R. Dedekind; Braunschweig: Vieweg. |
 | 1871 | Dirichlet, P.G.L., *Vorlesungen über Zahlentheorie*, second edition, edited and with supplements by R. Dedekind; Braunschweig: Vieweg. |
@@ -228,29 +228,25 @@ Works listed in this section are by Richard Dedekind, unless otherwise specified
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dedekind-foundations). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dedekind-foundations/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dedekind-foundations&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dedekind-foundations/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dedekind-foundations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dedekind-foundations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dedekind-foundations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dedekind-foundations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Texts by Dedekind
 
-- Digitized version of [*Essays on the Theory of Numbers*](http://www.gutenberg.org/etext/21016) (= Dedekind 1901a).
+* Digitized version of [*Essays on the Theory of Numbers*](http://www.gutenberg.org/etext/21016) (= Dedekind 1901a).
 
 ### Cited Resources
 
-- Ferreirós, José, 2011, “[On Dedekind’s Logicism”](https://philsci-archive.pitt.edu/13075/).
+* Ferreirós, José, 2011, “[On Dedekind’s Logicism”](https://philsci-archive.pitt.edu/13075/).
 
 ### General Information
 
-- [Richard Dedekind](https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/), at MacTutor site
+* [Richard Dedekind](https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/), at MacTutor site
 
 ## Related Entries
 
-algebra | Frege, Gottlob | Hilbert, David: program in the foundations of mathematics | mathematical: explanation | mathematics, philosophy of | mathematics, philosophy of: structuralism | Russell, Bertrand | Russell’s paradox | set theory: early development | set theory: Zermelo’s axiomatization of | style: in mathematics
+[algebra](../a/algebra.md) | [Frege, Gottlob](../f/frege.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [mathematical: explanation](../m/mathematics-explanation.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: structuralism](../s/structuralism-mathematics.md) | [Russell, Bertrand](../r/russell.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory: early development](../s/settheory-early.md) | [set theory: Zermelo’s axiomatization of](../z/zermelo-set-theory.md) | [style: in mathematics](../m/mathematical-style.md)
 
 ### Acknowledgments
 
@@ -340,7 +336,7 @@ This entry has benefited from comments, criticisms, and other feedback by Jeremy
 
 [^ferreirós-2009]: –––, 2009, “Hilbert, Logicism, and Mathematical Existence”, *Synthese*, 170: 33–70.
 
-[^ferreirós-2016]: –––, 2016, “The Early Development of Set Theory”, *Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/settheory-early/](https://plato.stanford.edu/archives/fall2016/entries/settheory-early/)>.
+[^ferreirós-2016]: –––, 2016, “The Early Development of Set Theory”, *Stanford Encyclopedia of Philosophy* (Fall 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2016/entries/settheory-early/](../s/settheory-early.md)>.
 
 [^ferreirós-2017a]: –––, 2017a, “Dedekind’s Map-Theoretic Period”, *Philosophia Mathematica*, 25: 318–340.
 
@@ -460,7 +456,7 @@ This entry has benefited from comments, criticisms, and other feedback by Jeremy
 
 [^reck-2020-2]: Reck, E. & Schiemer, G. (eds.), 2020, *The Prehistory of Mathematical Structuralism*, Oxford: Oxford University Press.
 
-[^reck-2025]: –––, 2025, “Structuralism in the Philosophy of Mathematics”, *Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/structuralism-mathematics/](https://plato.stanford.edu/archives/spr2025/entries/structuralism-mathematics/)>.
+[^reck-2025]: –––, 2025, “Structuralism in the Philosophy of Mathematics”, *Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/structuralism-mathematics/](../s/structuralism-mathematics.md)>.
 
 [^reed-1995]: Reed, David, 1995, *Figures of Thought*, Routledge: London; especially Chapter 4, “Number Theory in the Nineteenth Century”, pp. 76–116.
 

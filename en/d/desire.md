@@ -1,4 +1,5 @@
 # Desire
+
 **First published Wed Dec 9, 2009; substantive revision Thu Apr 9, 2015**
 
 *Schroeder, Tim*
@@ -238,11 +239,7 @@ Between the contrasting views of Kant and Arpaly are the views of a number of vi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desire). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/desire/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=desire&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/desire/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desire" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/desire/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=desire&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/desire/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -250,7 +247,7 @@ Between the contrasting views of Kant and Arpaly are the views of a number of vi
 
 ## Related Entries
 
-action | belief | emotion | moral motivation | pleasure | preferences | reasons for action: agent-neutral vs. agent-relative | reasons for action: internal vs. external | reasons for action: justification, motivation, explanation | well-being
+[action](../a/action.md) | [belief](../b/belief.md) | [emotion](../e/emotion.md) | [moral motivation](../m/moral-motivation.md) | [pleasure](../p/pleasure.md) | [preferences](../p/preferences.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [reasons for action: internal vs. external](../r/reasons-internal-external.md) | [reasons for action: justification, motivation, explanation](../r/reasons-just-vs-expl.md) | [well-being](../w/well-being.md)
 
 [^ainslie-1992]: Ainslie, G., 1992. *Picoeconomics: The Strategic Interaction of Successive Motivational States Within the Person*, New York: Cambridge University Press.
 

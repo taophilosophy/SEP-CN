@@ -1,4 +1,5 @@
 # Johannes Clauberg
+
 **First published Wed Oct 9, 2024**
 
 *Hamid, Nabeel*
@@ -240,11 +241,7 @@ Below is a non-exhaustive list of Clauberg’s works published in his lifetime:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=clauberg). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/clauberg/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=clauberg&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/clauberg/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=clauberg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/clauberg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=clauberg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/clauberg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -252,7 +249,7 @@ Below is a non-exhaustive list of Clauberg’s works published in his lifetime:
 
 ## Related Entries
 
-Descartes, René | Leibniz, Gottfried Wilhelm | occasionalism | Port Royal Logic | Spinoza, Baruch: theory of attributes | Sturm, Johann
+[Descartes, René](../d/descartes.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [occasionalism](../o/occasionalism.md) | [Port Royal Logic](../p/port-royal-logic.md) | [Spinoza, Baruch: theory of attributes](../s/spinoza-attributes.md) | [Sturm, Johann](../j/johann-sturm.md)
 
 ### Acknowledgments
 

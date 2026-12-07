@@ -1,9 +1,10 @@
 # Frege’s Logic
+
 **First published Tue Feb 7, 2023**
 
 *Cook, Roy*
 
-Friedrich Ludwig Gottlob Frege (b. 1848, d. 1925) is often credited with inventing modern quantificational logic in his *Begriffsschrift*. While there has been some controversy over exactly what was novel with Frege, and what can be found in the work of contemporaries such as George Boole, Augustus DeMorgan, Ernst Schröder, Charles Sanders Peirce, and John Venn (see, e.g., Putnam 1982 or Boolos 1994 for accounts that resist the tendency to attribute *all* of modern logic to Frege, and also the entry on the algebra of logic tradition)[^boolos-1994][^putnam-1982], there is no doubt that Frege’s work—especially as championed by Bertrand Russell and Ludwig Wittgenstein—had a huge influence on how philosophical and mathematical logic progressed.
+Friedrich Ludwig Gottlob Frege (b. 1848, d. 1925) is often credited with inventing modern quantificational logic in his *Begriffsschrift*. While there has been some controversy over exactly what was novel with Frege, and what can be found in the work of contemporaries such as George Boole, Augustus DeMorgan, Ernst Schröder, Charles Sanders Peirce, and John Venn (see, e.g., Putnam 1982 or Boolos 1994 for accounts that resist the tendency to attribute *all* of modern logic to Frege, and also the entry on [the algebra of logic tradition](../a/algebra-logic-tradition.md)), there is no doubt that Frege’s work—especially as championed by Bertrand Russell and Ludwig Wittgenstein—had a huge influence on how philosophical and mathematical logic progressed.
 
 While this entry is intended to provide the reader with an overview of Frege’s logical systems as presented in *Begriffsschrift* and *Grundgesetze*, it is not intended to be a guide to translating Frege’s logical systems into modern notation, hence there is very little modern notation in what follows. Despite the common approach of “investigating” various aspects of Frege’s logic and his logicist program via a translation of his axioms and theorems into modern notation, such an approach can often lead to misunderstandings of Frege’s actual views, since his own notation (in both logical systems) differs in significant ways from modern first- and higher-order quantificational logic. As a result, anyone who is interested in understanding Frege’s logical and philosophical views on their own terms needs to examine those views in their native habitat—the logics and formal languages of *Begriffsschrift* and *Grundgesetze*—and as a result, needs to become fluent in working with Frege’s notation, deductive systems, etc., directly. This entry is, amongst other things, intended as a means to begin that journey.
 
@@ -454,7 +455,7 @@ This rule does not really involve “introducing” a concavity within the logic
 
 Frege’s final rule of inference in *Begriffsschrift* is a rule of substitution: Once one has proven a particular formula, one may, in later derivations, make use, not only of the proven formula itself, but also of the result of carrying out any uniform substitution of expressions for Roman letters occurring in the original—again, subject to the requirement that the formula and all relevant sub-formulas are judgeable contents. Jean van Heijenoort argues, in his introductory essay on *Begriffsschrift*, that Frege applies his rule of substitution in illicit ways—ways that will lead to contradictions. See the supplementary essay [The Supposed Contradiction in *Begriffsschrift*](frege-logic.supp-begriff.md) for discussion.
 
-The third section of *Begriffsschrift* introduces definitions of what have become known as the weak and strong *ancestrals* of a relation, and proves a powerful induction theorem based on these notions. A careful examination of this construction is beyond the scope of this essay—the reader is encouraged to consult the entry on Frege’s theorem for more details.
+The third section of *Begriffsschrift* introduces definitions of what have become known as the weak and strong *ancestrals* of a relation, and proves a powerful induction theorem based on these notions. A careful examination of this construction is beyond the scope of this essay—the reader is encouraged to consult the entry on [Frege’s theorem](../f/frege-theorem.md) for more details.
 
 The most important aspect of the third section of *Begriffsschrift*, for our purposes at least, is the new bit of notation that Frege introduces: the definition stroke “ ![definition stroke: like the judgement symbol except two vertical lines on the left](../assets/frege-logic/inline-definition.svg) ”. The definition stroke occurs initially in a formula of the form:
 
@@ -1236,11 +1237,7 @@ This concludes our survey of the logical systems found in Frege’s *Begriffssch
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-logic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/frege-logic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up this entry topic](https://www.inphoproject.org/entity?sep=frege-logic&redirect=True) at the [Internet Philosophy Ontology Project](https://www.inphoproject.org/) (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/frege-logic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/frege-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=frege-logic&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/frege-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -1248,7 +1245,7 @@ This concludes our survey of the logical systems found in Frege’s *Begriffssch
 
 ## Related Entries
 
-algebra of logic tradition | Carnap, Rudolf | Frege, Gottlob | Frege, Gottlob: controversy with Hilbert | Frege, Gottlob: theorem and foundations for arithmetic | logic: classical | logic: second-order and higher-order | logicism and neologicism | quantifiers and quantification | Russell’s paradox | truth values
+[algebra of logic tradition](../a/algebra-logic-tradition.md) | [Carnap, Rudolf](../c/carnap.md) | [Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: controversy with Hilbert](../f/frege-hilbert.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [logic: classical](../l/logic-classical.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [logicism and neologicism](../l/logicism.md) | [quantifiers and quantification](../q/quantification.md) | [Russell’s paradox](../r/russell-paradox.md) | [truth values](../t/truth-values.md)
 
 [^frege-logic-1879a]: 1879a, *Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens*, Halle a. S.: Louis Nebert; all quotes from this work are from the translation in T.W. Bynum (ed. and trans.), *Frege: Conceptual Notation and Related Articles*, Oxford: Clarendon, 1972.
 

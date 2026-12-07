@@ -1,4 +1,5 @@
 # Religious Daoism
+
 **First published Fri Aug 19, 2016; substantive revision Mon Aug 31, 2020**
 
 *Pregadio, Fabrizio*
@@ -402,22 +403,18 @@ The practice outlined above is often described as the generation of “a person 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=daoism-religion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/daoism-religion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=daoism-religion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/daoism-religion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=daoism-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/daoism-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=daoism-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/daoism-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Daoist Studies](http://www.daoiststudies.org/)
-- [The Golden Elixir](http://www.goldenelixir.com/)
-- [Taoism and the Arts of China](http://www.artic.edu/taoism/)
-- [Dao De Jing](http://ctext.org/dao-de-jing), at the Chinese Text Project.
+* [Daoist Studies](http://www.daoiststudies.org/)
+* [The Golden Elixir](http://www.goldenelixir.com/)
+* [Taoism and the Arts of China](http://www.artic.edu/taoism/)
+* [Dao De Jing](http://ctext.org/dao-de-jing), at the Chinese Text Project.
 
 ## Related Entries
 
-Daoism | Laozi | Neo-Daoism | Zhuangzi
+[Daoism](../d/daoism.md) | [Laozi](../l/laozi.md) | [Neo-Daoism](../n/neo-daoism.md) | [Zhuangzi](../z/zhuangzi.md)
 
 ### Acknowledgments
 
@@ -469,7 +466,7 @@ The author is grateful to Philipp Hünnebeck, Kelsey Seymour, Song Xiaokun, and 
 
 [^cedzich-2001]: Cedzich, Ursula-Angelika, 2001, “Corpse Deliverance, Substitute Bodies, Name Change, and Feigned Death: Aspects of Metamorphosis and Immortality in Early Medieval China”, *Journal of Chinese Religions*, 29: 1–68.
 
-[^chan-2000]: Chan, Alan K.L., 2000, “The *Daode jing* and Its Tradition”, in Kohn 2000: 1–29; revised and updated version in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), URL= <[https://plato.stanford.edu/archives/spr2014/entries/laozi/](https://plato.stanford.edu/archives/spr2014/entries/laozi/)>.
+[^chan-2000]: Chan, Alan K.L., 2000, “The *Daode jing* and Its Tradition”, in Kohn 2000: 1–29; revised and updated version in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), URL= <[https://plato.stanford.edu/archives/spr2014/entries/laozi/](../l/laozi.md)>.
 
 [^che-1999]: Che, Philippe, 1999, *La Voie des Divins Immortels: Les chapitres discursifs du Baopu zi neipian*, Paris: Gallimard.
 
@@ -659,7 +656,7 @@ The author is grateful to Philipp Hünnebeck, Kelsey Seymour, Song Xiaokun, and 
 
 [^roth-1999]: –––, 1999, *Original Tao: Inward Training (*Nei-Yeh*) and the Foundations of Taoist Mysticism*, Columbia University Press.
 
-[^roth-2014]: –––, 2014, “Zhuangzi”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), URL = <[https://plato.stanford.edu/archives/win2014/entries/zhuangzi/](https://plato.stanford.edu/archives/win2014/entries/zhuangzi/)>.
+[^roth-2014]: –––, 2014, “Zhuangzi”, in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), URL = <[https://plato.stanford.edu/archives/win2014/entries/zhuangzi/](../z/zhuangzi.md)>.
 
 [^roth-2000]: Roth, Harold and Sarah Queen, 2000, “A Syncretist Perspective on the Six Schools”, in William T. DeBary (ed.), *Sources of Chinese Tradition*, second edition, New York: Columbia University Press, 1: 278–82.
 

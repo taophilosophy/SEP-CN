@@ -1,4 +1,5 @@
 # Martin Buber
+
 **First published Tue Apr 20, 2004; substantive revision Tue May 12, 2026**
 
 *Zank, Michael, Braiterman, Zachary*
@@ -131,22 +132,18 @@ Largely ignored by academic philosophers, Buber was already widely recognized an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buber). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/buber/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=buber&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/buber/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buber" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buber/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buber&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buber/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Information on the Martin Buber Werkausgabe](https://www.martin-buber.com/kategorie/werkausgabe/) Published on behalf of Philosophische Fakultät der Heinrich Heine Universität Düsseldorf and Israel Academy of Sciences and Humanities, edited by Paul Mendes-Flohr and Bernd Witte.
-- [Im Geiste Martin Bubers und Franz Rosenzweigs …](https://www.deutscher-koordinierungsrat.de/node/1039), Deutscher Koordinierungsrat.
-- [Buber Timeline](http://www.dhm.de/lemo/html/biografien/BuberMartin/), A brief biographic sketch maintained by the online project of the Museum for German History in Berlin.
-- [About the Jewish Community of Vienna](https://www.ikg-wien.at/en/about-the-jewish-community-of-vienna), Israelitische Kultusgemeinde Wien.
+* [Information on the Martin Buber Werkausgabe](https://www.martin-buber.com/kategorie/werkausgabe/) Published on behalf of Philosophische Fakultät der Heinrich Heine Universität Düsseldorf and Israel Academy of Sciences and Humanities, edited by Paul Mendes-Flohr and Bernd Witte.
+* [Im Geiste Martin Bubers und Franz Rosenzweigs …](https://www.deutscher-koordinierungsrat.de/node/1039), Deutscher Koordinierungsrat.
+* [Buber Timeline](http://www.dhm.de/lemo/html/biografien/BuberMartin/), A brief biographic sketch maintained by the online project of the Museum for German History in Berlin.
+* [About the Jewish Community of Vienna](https://www.ikg-wien.at/en/about-the-jewish-community-of-vienna), Israelitische Kultusgemeinde Wien.
 
 ## Related Entries
 
-Dilthey, Wilhelm | education, philosophy of | Nietzsche, Friedrich | Rosenzweig, Franz | Wundt, Wilhelm Maximilian
+[Dilthey, Wilhelm](../d/dilthey.md) | [education, philosophy of](../e/education-philosophy.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Rosenzweig, Franz](../r/rosenzweig.md) | [Wundt, Wilhelm Maximilian](../w/wilhelm-wundt.md)
 
 ### Acknowledgments
 

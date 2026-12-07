@@ -1,4 +1,5 @@
 # Causal Models
+
 **First published Tue Aug 7, 2018**
 
 *Hitchcock, Christopher*
@@ -19,13 +20,13 @@ This section introduces some of the basic formal tools used in causal modeling, 
 
 *Variables* are the basic building blocks of causal models. They will be represented by italicized upper case letters. A variable is a function that can take a variety of values. The values of a variable can represent the occurrence or non-occurrence of an event, a range of incompatible events, a property of an individual or of a population of individuals, or a quantitative value. For instance, we might want to model a situation in which Suzy throws a stone and a window breaks, and have variables *S* and *W* such that:
 
-- $S = 1$ represents Suzy throwing a rock; $S = 0$ represents her not throwing
-- $W = 1$ represents the window breaking; $W = 0$ represents the window remaining intact.
+* $S = 1$ represents Suzy throwing a rock; $S = 0$ represents her not throwing
+* $W = 1$ represents the window breaking; $W = 0$ represents the window remaining intact.
 
 If we are modeling the influence of education on income in the United States, we might use variables *E* and *I* such that:
 
-- $E(i) = 0$ if individual *i* has no high school education; 1 if an individual has completed high school; 2 if an individual has had some college education; 3 if an individual has a bachelor’s degree; 4 if an individual has a master’s degree; and 5 if an individual as a doctorate (including the highest degrees in law and medicine).
-- $I(i) = x$ if individual *i* has a pre-tax income of \$*x* per year.
+* $E(i) = 0$ if individual *i* has no high school education; 1 if an individual has completed high school; 2 if an individual has had some college education; 3 if an individual has a bachelor’s degree; 4 if an individual has a master’s degree; and 5 if an individual as a doctorate (including the highest degrees in law and medicine).
+* $I(i) = x$ if individual *i* has a pre-tax income of \$*x* per year.
 
 The set of possible values of a variable is the *range* of that variable. We will usually assume that variables have finitely many possible values, as this will keep the mathematics and the exposition simpler. However, causal models can also feature continuous variables, and in some cases this makes an important difference.
 
@@ -35,11 +36,11 @@ If *X* is a variable in a causal model, and *x* is a particular value in the ran
 
 We will use basic notation from set theory. Sets will appear in boldface.
 
-- $\mathbf{\varnothing}$ is the empty set (the set that has no members or elements).
-- $x \in \bX$ means that *x* is a member or element of the set $\bX$.
-- $\bX \subseteq \bY$ means that $\bX$ is a subset of $\bY$; i.e., every member of $\bX$ is also a member of $\bY$. Note that both $\mathbf{\varnothing}$ and $\bY$ are subsets of $\bY$.
-- $\bX \setminus \bY$ is the set that results from removing the members of $\bY$ from $\bX$.
-- $\forall$ and $\exists$ are the universal and existential quantifiers, respectively.
+* $\mathbf{\varnothing}$ is the empty set (the set that has no members or elements).
+* $x \in \bX$ means that *x* is a member or element of the set $\bX$.
+* $\bX \subseteq \bY$ means that $\bX$ is a subset of $\bY$; i.e., every member of $\bX$ is also a member of $\bY$. Note that both $\mathbf{\varnothing}$ and $\bY$ are subsets of $\bY$.
+* $\bX \setminus \bY$ is the set that results from removing the members of $\bY$ from $\bX$.
+* $\forall$ and $\exists$ are the universal and existential quantifiers, respectively.
 
 If $\bS = \{x_1 , \ldots ,x_n\}$ is a set of values in the range of *X*, then $X \in \bS$ is used as shorthand for the disjunction of propositions of the form $X = x_i$, for $i = 1,\ldots$, n. Boldface represents *ordered sets* or *vectors*. If $\bX = \{X_1 , \ldots ,X_n\}$ is a vector of variables, and $\bx = \{x_1 , \ldots ,x_n\}$ is a vector of values, with each value $x_i$ in the range of the corresponding variable $X_i$, then $\bX = \bx$ is the conjunction of propositions of the form $X_i = x_i$.
 
@@ -49,17 +50,17 @@ In section 4, we will consider causal models that include probability. Probabili
 
 Some standard properties of probability are the following:
 
-- If *A* is a contradiction, then $\Pr(A) = 0$.
-- If *A* is a tautology, then $\Pr(A) = 1$.
-- If $\Pr(A \amp B) = 0$, then $\Pr(A \lor B) = \Pr(A) + \Pr(B)$.
-- $\Pr({\sim}A) = 1 - \Pr(A)$.
+* If *A* is a contradiction, then $\Pr(A) = 0$.
+* If *A* is a tautology, then $\Pr(A) = 1$.
+* If $\Pr(A \amp B) = 0$, then $\Pr(A \lor B) = \Pr(A) + \Pr(B)$.
+* $\Pr({\sim}A) = 1 - \Pr(A)$.
 
 Some further definitions:
 
-- The *conditional probability of A given B,* written $\Pr(A \mid B)$ is standardly defined as follows: $$ \Pr(A \mid B) = \frac{\Pr(A \amp B)}{\Pr(B)}. $$ We will ignore problems that might arise when $\Pr(B) = 0$.
-- *A* and *B* are *probabilistically independent* (with respect to $\Pr$) just in case $\Pr(A \amp B) = \Pr(A) \times \Pr(B). A$ and *B* are *probabilistically dependent* or *correlated* otherwise. If $\Pr(B) \gt 0$, then *A* and *B* will be independent just in case $\Pr(A \mid B) = \Pr(A)$.
-- Variables *X* and *Y* are probabilistically independent just in case all propositions of the form $X = x$ and $Y = y$ are probabilistically independent.
-- *A* and *B* are *probabilistically independent conditional on* *C* just in case $\Pr(A \amp B \mid C) = \Pr(A \mid C) \times \Pr(B \mid C)$. If $\Pr(B \amp C) \gt 0$, this is equivalent to $\Pr(A \mid B \amp C) = \Pr(A \mid C)$. Following the terminology of Reichenbach (1956)[^reichenbach-1956], we will also say that *C screens off B from A* when these equalities hold. Conditional independence among variables is defined analogously.
+* The *conditional probability of A given B,* written $\Pr(A \mid B)$ is standardly defined as follows: $$ \Pr(A \mid B) = \frac{\Pr(A \amp B)}{\Pr(B)}. $$ We will ignore problems that might arise when $\Pr(B) = 0$.
+* *A* and *B* are *probabilistically independent* (with respect to $\Pr$) just in case $\Pr(A \amp B) = \Pr(A) \times \Pr(B). A$ and *B* are *probabilistically dependent* or *correlated* otherwise. If $\Pr(B) \gt 0$, then *A* and *B* will be independent just in case $\Pr(A \mid B) = \Pr(A)$.
+* Variables *X* and *Y* are probabilistically independent just in case all propositions of the form $X = x$ and $Y = y$ are probabilistically independent.
+* *A* and *B* are *probabilistically independent conditional on* *C* just in case $\Pr(A \amp B \mid C) = \Pr(A \mid C) \times \Pr(B \mid C)$. If $\Pr(B \amp C) \gt 0$, this is equivalent to $\Pr(A \mid B \amp C) = \Pr(A \mid C)$. Following the terminology of Reichenbach (1956)[^reichenbach-1956], we will also say that *C screens off B from A* when these equalities hold. Conditional independence among variables is defined analogously.
 
 As a convenient shorthand, a probabilistic statement that contains only a variable or set of variables, but no values, will be understood as having a universal quantification over all possible values of the variable(s). Thus if $\bX = \{X_1 ,\ldots ,X_m\}$ and $\bY = \{Y_1 ,\ldots ,Y_n\}$, we may write
 
@@ -71,7 +72,7 @@ $$\begin{aligned} \forall x_1 \ldots \forall x_m\forall y_1 \ldots \forall y_n [
 
 where the domain of quantification for each variable will be the range of the relevant variable.
 
-We will not presuppose any particular interpretation of probability (see the entry on interpretations of probability), but we will assume that frequencies in appropriately chosen samples provide evidence about the underlying probabilities. For instance, suppose there is a causal model including the variables *E* and *I* described above, with $\Pr(E = 3) = .25$. Then we expect that if we survey a large, randomly chosen sample of American adults, we will find that approximately a quarter of them have a Bachelor’s degree, but no higher degree. If the survey produces a sample frequency that substantially differs from this, we have evidence that the model is inaccurate.
+We will not presuppose any particular interpretation of probability (see the entry on [interpretations of probability](../p/probability-interpret.md)), but we will assume that frequencies in appropriately chosen samples provide evidence about the underlying probabilities. For instance, suppose there is a causal model including the variables *E* and *I* described above, with $\Pr(E = 3) = .25$. Then we expect that if we survey a large, randomly chosen sample of American adults, we will find that approximately a quarter of them have a Bachelor’s degree, but no higher degree. If the survey produces a sample frequency that substantially differs from this, we have evidence that the model is inaccurate.
 
 ### 2.3 Graphs
 
@@ -113,19 +114,19 @@ In this section, we introduce deterministic *structural equation models* (SEMs),
 
 A SEM characterizes a causal system with a set of variables, and a set of equations describing how each variable depends upon its immediate causal predecessors. Consider a gas grill, used to cook meat. We can describe the operations of the grill using the following variables:
 
-- *Gas connected* (1 if yes, 0 if no)
-- *Gas knob* (0 for off, 1 for low, 2 for medium, 3 for high)
-- *Gas level* (0 for off, 1 for low, 2 for medium, 3 for high)
-- *Igniter* (1 if pressed, 0 if not)
-- *Flame* (0 for off, 1 for low, 2 for medium, 3 for high)
-- *Meat on* (0 for no, 1 for yes)
-- *Meat cooked* (0 for raw, 1 for rare, 2 for medium, 3 for well done)
+* *Gas connected* (1 if yes, 0 if no)
+* *Gas knob* (0 for off, 1 for low, 2 for medium, 3 for high)
+* *Gas level* (0 for off, 1 for low, 2 for medium, 3 for high)
+* *Igniter* (1 if pressed, 0 if not)
+* *Flame* (0 for off, 1 for low, 2 for medium, 3 for high)
+* *Meat on* (0 for no, 1 for yes)
+* *Meat cooked* (0 for raw, 1 for rare, 2 for medium, 3 for well done)
 
 Thus, for example, *Gas knob* = 1 means that the gas knob is set to low; *Igniter* = 1 means that the igniter is pressed, and so on. Then the equations might be:
 
-- *Gas level* = *Gas connected* $\times$ *Gas knob*
-- *Flame* = *Gas level* $\times$ *Igniter*
-- *Meat cooked* = *Flame* $\times$ *Meat on*
+* *Gas level* = *Gas connected* $\times$ *Gas knob*
+* *Flame* = *Gas level* $\times$ *Igniter*
+* *Meat cooked* = *Flame* $\times$ *Meat on*
 
 The last equation, for example, tells us that if the meat is not put on the grill, it will remain raw (*Meat cooked* = 0). If the meat is put on the grill, then it will get cooked according to the level of the flame: if the flame is low (*Flame* = 1), the meat will be rare (*Meat cooked* = 1), and so on.
 
@@ -145,10 +146,10 @@ In our example, the variables *Gas level*, *Flame,* and *Meat cooked* are *endog
 
 Following Halpern (2016)[^halpern-2016], we will call an assignment of values to the exogenous variables a *context*. In an acyclic SEM, a context uniquely determines the values of all the variables in the model. An acyclic SEM together with a context is a *world* (what Halpern 2016 calls a “causal setting”)[^halpern-2016]. For instance, if we add the setting
 
-- *Gas connected* = 1
-- *Gas knob* = 3
-- *Igniter* = 1
-- *Meat on* = 1
+* *Gas connected* = 1
+* *Gas knob* = 3
+* *Igniter* = 1
+* *Meat on* = 1
 
 to our three equations above, we get a world in which *Gas level* = 3, *Flame* = 3, and *Meat cooked* = 3.
 
@@ -156,14 +157,14 @@ The distinctively causal or “structural” content of a SEM derives from the w
 
 To represent an intervention on a variable, we *replace* the equation for that variable with a new equation stating the value to which the variable is set. For example, if we intervene to set the level of flame at *low*, we would represent this by replacing the equation *Flame* = *Gas level* $\times$ *Igniter* with *Flame* = 1. This creates a new causal structure in which *Flame* is an exogenous variable; graphically, we can think of the intervention as “breaking the arrows” pointing into *Flame*. The new system of equations can then be solved to discover what values the other variables would take as a result of the intervention. In the world described above, our intervention would produce the following set of equations:
 
-- *Gas connected* = 1
-- *Gas knob* = 3
-- *Igniter* = 1
-- *Meat on* = 1
-- *Gas level* = *Gas connected* × *Gas knob*
-- *Flame* = *Gas level* × *Igniter*
-- *Flame* = 1
-- *Meat cooked* = *Flame* × *Meat on*
+* *Gas connected* = 1
+* *Gas knob* = 3
+* *Igniter* = 1
+* *Meat on* = 1
+* *Gas level* = *Gas connected* × *Gas knob*
+* *Flame* = *Gas level* × *Igniter*
+* *Flame* = 1
+* *Meat cooked* = *Flame* × *Meat on*
 
 We have struck through the original equation for *Flame* to show that it is no longer operative. The result is a new world with a modified causal structure, with *Gas level* = 3, *Flame* = 1, and *Meat cooked* = 1. Since the equation connecting *Flame* to its causes is removed, any changes introduced by setting *Flame* to 1 will only propagate forward through the model to the descendants of *Flame*. The intervention changes the values of *Flame* and *Meat cooked*, but it does not affect the values of the other variables. We can represent interventions on multiple variables in the same way, replacing the equations for all of the variables intervened on.
 
@@ -179,20 +180,20 @@ The logic of structural counterfactuals has been developed by Galles and Pearl (
 
 We interpret the counterfactual conditional $A \boxright B$ as saying that *B* would be true, if *A* were made true by an intervention. The language of structural counterfactuals does not allow the connective ‘$A \boxright B$’ to appear in the antecedents of counterfactuals. More precisely, we define well-formed formulas (*wff*s) for the language inductively:
 
-- Boolean propositions are *wff*s
-- If *A* is a Boolean proposition, and *B* is a *wff*, then $A \boxright B$ is a *wff*
+* Boolean propositions are *wff*s
+* If *A* is a Boolean proposition, and *B* is a *wff*, then $A \boxright B$ is a *wff*
 
 This means, for example, that $A \boxright (B\boxright (C\boxright D))$ is a *wff*, but $A\boxright ((B\boxright C)\boxright D)$ is not, since the embedded counterfactual in the consequent does not have a Boolean proposition as an antecedent.
 
 Consider the world of the gas grill, described in the previous section:
 
-- *Gas connected* = 1
-- *Gas knob* = 3
-- *Igniter* = 1
-- *Meat on* = 1
-- *Gas level* = *Gas connected* $\times$ *Gas knob*
-- *Flame* = *Gas level* $\times$ *Igniter*
-- *Meat cooked* = *Flame* $\times$ *Meat on*
+* *Gas connected* = 1
+* *Gas knob* = 3
+* *Igniter* = 1
+* *Meat on* = 1
+* *Gas level* = *Gas connected* $\times$ *Gas knob*
+* *Flame* = *Gas level* $\times$ *Igniter*
+* *Meat cooked* = *Flame* $\times$ *Meat on*
 
 To evaluate the counterfactual ${\textit{Flame} = 1} \boxright {\textit{Meat cooked} = 1}$ (if the flame had been set to *low*, the meat would have been cooked rare), we replace the equation for *Flame* with the assignment *Flame* = 1. We can then compute that *Meat cooked* = 1; the counterfactual is true. If the antecedent is a conjunction of atomic propositions, such as *Flame* = 1 and *Igniter* = 0, we replace all of the relevant equations. A special case occurs when the antecedent conjoins atomic propositions that assign different values to the same variable, such as *Flame* = 1 and *Flame* = 2. In this case, the antecedent is a contradiction, and the counterfactual is considered trivially true.
 
@@ -234,15 +235,15 @@ Many philosophers and legal theorists have been interested in the relation of *a
 
 We can represent this story easily enough with a structural equation model. For variables, we choose:
 
-- $B = 1$ if Billy throws, 0 if he doesn’t
-- $S = 1$ if Suzy throws, 0 if she doesn’t
-- $W = 1$ if the window shatters, 0 if it doesn’t
+* $B = 1$ if Billy throws, 0 if he doesn’t
+* $S = 1$ if Suzy throws, 0 if she doesn’t
+* $W = 1$ if the window shatters, 0 if it doesn’t
 
 Our context and equation will then be:
 
-- $B = 0$
-- $S = 1$
-- $W = \max(B, S)$
+* $B = 0$
+* $S = 1$
+* $W = \max(B, S)$
 
 The equation for *W* tells us that the window would shatter if either Billy or Suzy throws their rock. The corresponding DAG is shown in Figure 4
 
@@ -254,17 +255,17 @@ But we cannot simply read off the relation of actual causation from the graph or
 
 Following Lewis (1973a)[^lewis-1973a], it is natural to try to analyze the relation of actual causation in terms of *counterfactual dependence.* In our model, the following propositions are all true:
 
-- $S = 1$
-- $W = 1$
-- ${S = 0}\boxright {W = 0}$
+* $S = 1$
+* $W = 1$
+* ${S = 0}\boxright {W = 0}$
 
 In words: Suzy threw her rock, the window shattered, and if Suzy hadn’t thrown her rock, the window wouldn’t have shattered. In general, we might attempt to analyze actual causation as follows:
 
 $X = x$ is an actual cause of $Y = y$ in world *w* just in case:
 
-- *X* and *Y* are different variables
-- $X = x$ and $Y = y$ in *w*
-- There exist $x' \ne x$ and $y' \ne y$ such that ${X = x'} \boxright {Y = y'}$ is true in *w*
+* *X* and *Y* are different variables
+* $X = x$ and $Y = y$ in *w*
+* There exist $x' \ne x$ and $y' \ne y$ such that ${X = x'} \boxright {Y = y'}$ is true in *w*
 
 Unfortunately, this simple analysis will not work, for familiar reasons involving *preemption* and *overdetermination*. Here is an illustration of each:
 
@@ -288,9 +289,9 @@ That is, *X* belongs to a minimal set of variables $\bX$, such that when we inte
 
 In *Preemption*, let the variables *B*, *S*, and *W* be defined as above. Our context and equations are:
 
-- $S = 1$
-- $B = 1 - S$
-- $W = \max(B, S)$
+* $S = 1$
+* $B = 1 - S$
+* $W = \max(B, S)$
 
 That is: Suzy throws her rock; Billy will throw his rock if Suzy doesn’t; and the window will shatter if either throws their rock. The DAG is shown in Figure 5.
 
@@ -304,9 +305,9 @@ Here is how AC works in this example. *S* influences *W* along two different pat
 
 To treat *Overdetermination*, let *B*, *S*, and *W* keep the same meanings. Our setting and equation will be:
 
-- $B = 1$
-- $S = 1$
-- $W = \max(B, S)$
+* $B = 1$
+* $S = 1$
+* $W = \max(B, S)$
 
 The graph is the same as that shown in Figure 4 above. Again, we want to show that $S = 1$ is an actual cause of $W = 1$. Conditions AC(1) and AC(2) are obviously satisfied. For AC(3), we choose $\bX = \{B, S\}$ and $\bZ = \varnothing$. For condition AC(3a), we choose for our alternate setting $\bX = \bx'$ $B = 0$ and $S = 0$. Once again, the counterfactual ${S = 0} \amp {B = 0} \boxright {W = 0}$ is true. Now, for AC(3b) we must show that $\bX = \{B, S\}$ is minimal. It is easy to check that $\{B\}$ alone won’t satisfy AC(3a). Whether we take $\bZ = \varnothing$ or $\bZ = \{S\}$, changing *B* to 0 (perhaps while also setting *S* to 1) will not change the value of *W*. A parallel argument shows that $\{S\}$ alone won’t satisfy AC(3a) either. The key idea here is that *S* is a member of a minimal set of variables that need to be changed in order to change the value of *W*.
 
@@ -332,18 +333,18 @@ Assuming that the system of equations is acyclic, an assignment of values to the
 
 Suppose we have a SEM with endogenous variables $\bV$, exogenous variables $\bU$, probability distribution P on $\bU$ and $\bV$ as described in the previous section, and DAG $\bG$ representing the causal structure on $\bV$. Pearl and Verma (1991) prove that if the error variables $U_i$ are probabilistically independent in P, then the probability distribution on $\bV$ will satisfy the *Markov Condition* (MC) with respect to $\bG$. The Markov Condition has several formulations, which are equivalent when $\bG$ is a a DAG (Pearl 1988)[^pearl-1988]:
 
-| (MC_{Screening_off}) | For every variable *X* in $\bV$, and every set of variables $\bY \subseteq \bV \setminus \bDE(X)$, $\Pr(X \mid \bPA(X) \amp \bY) = \Pr(X \mid \bPA(X))$. |
-| --- | --- |
-| (MC_{Factorization}) | Let $\bV = \{X_1, X_2 , \ldots ,X_n\}$. Then $\Pr(X_1, X_2 , \ldots ,X_n) = \prod_i \Pr(X_i \mid \bPA(X_i))$. |
-| (MC_{*d*-separation}) | Let $X, Y \in \bV, \bZ \subseteq \bV \setminus \{X, Y\}$. Then $\Pr(X, Y \mid \bZ) = \Pr(X \mid \bZ) \times \Pr(Y \mid \bZ)$ if $\bZ$ *d*-separates *X* and *Y* in $\bG$ (explained below). |
+| (MC<sub>Screening_off</sub>) | For every variable *X* in $\bV$, and every set of variables $\bY \subseteq \bV \setminus \bDE(X)$, $\Pr(X \mid \bPA(X) \amp \bY) = \Pr(X \mid \bPA(X))$. |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (MC<sub>Factorization</sub>) | Let $\bV = \{X_1, X_2 , \ldots ,X_n\}$. Then $\Pr(X_1, X_2 , \ldots ,X_n) = \prod_i \Pr(X_i \mid \bPA(X_i))$. |
+| (MC<sub>*d*-separation</sub>) | Let $X, Y \in \bV, \bZ \subseteq \bV \setminus \{X, Y\}$. Then $\Pr(X, Y \mid \bZ) = \Pr(X \mid \bZ) \times \Pr(Y \mid \bZ)$ if $\bZ$ *d*-separates *X* and *Y* in $\bG$ (explained below). |
 
 Let us take some time to explain each of these formulations.
 
-MC_{Screening_off} says that the parents of variable *X* screen *X* off from all other variables, except for the descendants of *X*. Given the values of the variables that are parents of *X*, the values of the variables in $\bY$ (which includes no descendants of $X)$, make no further difference to the probability that *X* will take on any given value.
+MC<sub>Screening_off</sub> says that the parents of variable *X* screen *X* off from all other variables, except for the descendants of *X*. Given the values of the variables that are parents of *X*, the values of the variables in $\bY$ (which includes no descendants of $X)$, make no further difference to the probability that *X* will take on any given value.
 
-MC_{Factorization} tells us that once we know the conditional probability distribution of each variable given its parents, $\Pr(X_i \mid \bPA(X_i))$, we can compute the complete joint distribution over all of the variables. It is relatively easy to see that MC_{Factorization} follows from MC_{Screening_off}. Since $\bG$ is acyclic, we may re-label the subscripts on the variables so that they are ordered from ‘earlier’ to ‘later’, with only earlier variables being ancestors of later ones. It follows from the probability calculus that $$\begin{align} \Pr(X_1, X_2 , &\ldots ,X_n)\ = \\ &\Pr(X_1) \times \Pr(X_2 \mid X_1) \times \ldots \times \Pr(X_n \mid X_1, X_2 , \ldots ,X_{n-1}) \end{align}$$ (this is a version of the theorem of total probability). For each term $\Pr(X_i \mid X_1, X_2 , \ldots ,X_{i-1})$, our ordering ensures that all of the parents of $X_i$ will be included on the right hand side, and none of its descendants will. MC_{Screening_off} then tells us that we can eliminate all of the terms from the right hand side except for the parents of $X_i$.
+MC<sub>Factorization</sub> tells us that once we know the conditional probability distribution of each variable given its parents, $\Pr(X_i \mid \bPA(X_i))$, we can compute the complete joint distribution over all of the variables. It is relatively easy to see that MC<sub>Factorization</sub> follows from MC<sub>Screening_off</sub>. Since $\bG$ is acyclic, we may re-label the subscripts on the variables so that they are ordered from ‘earlier’ to ‘later’, with only earlier variables being ancestors of later ones. It follows from the probability calculus that $$\begin{align} \Pr(X_1, X_2 , &\ldots ,X_n)\ = \\ &\Pr(X_1) \times \Pr(X_2 \mid X_1) \times \ldots \times \Pr(X_n \mid X_1, X_2 , \ldots ,X_{n-1}) \end{align}$$ (this is a version of the theorem of total probability). For each term $\Pr(X_i \mid X_1, X_2 , \ldots ,X_{i-1})$, our ordering ensures that all of the parents of $X_i$ will be included on the right hand side, and none of its descendants will. MC<sub>Screening_off</sub> then tells us that we can eliminate all of the terms from the right hand side except for the parents of $X_i$.
 
-MC_{*d*-separation} introduces the graphical notion of *d*-separation. As noted above, a path from *X* to *Y* is a sequence of variables $\langle X = X_1 , \ldots ,X_k = Y\rangle$ such that for each $X_i$, $X_{i+1}$, there is either an arrow from $X_i$ to $X_{i+1}$or an arrow from $X_{i+1}$ to $X_i$ in $\bG$. A variable $X_i , 1 \lt i \lt k$ is a *collider* on the path just in case there is an arrow from $X_{i-1}$ to $X_i$ and from $X_{i+1}$ to $X_i$. In other words, $X_i$ is a collider just in case the arrows converge on $X_i$ in the path. Let $\bX, \bY$, and $\bZ$ be disjoint subsets of $\bV$. $\bZ$ *d*-separates $\bX$ and $\bY$ just in case every path $\langle X_1 , \ldots ,X_k\rangle$ from a variable in $\bX$ to a variable in $\bY$ contains at least one variable $X_i$ such that either: (i) $X_i$ is a collider, and no descendant of $X_i$ (including $X_i$ itself) is in $\bZ$; or (ii) $X_i$ is not a collider, and $X_i$ is in $\bZ$. Any path that meets this condition is said to be *blocked* by $\bZ$. If $\bZ$ does not *d*-separate $\bX$ and $\bY$, then $\bX$ and $\bY$ are *d-connected* by $\bZ$.
+MC<sub>*d*-separation</sub> introduces the graphical notion of *d*-separation. As noted above, a path from *X* to *Y* is a sequence of variables $\langle X = X_1 , \ldots ,X_k = Y\rangle$ such that for each $X_i$, $X_{i+1}$, there is either an arrow from $X_i$ to $X_{i+1}$or an arrow from $X_{i+1}$ to $X_i$ in $\bG$. A variable $X_i , 1 \lt i \lt k$ is a *collider* on the path just in case there is an arrow from $X_{i-1}$ to $X_i$ and from $X_{i+1}$ to $X_i$. In other words, $X_i$ is a collider just in case the arrows converge on $X_i$ in the path. Let $\bX, \bY$, and $\bZ$ be disjoint subsets of $\bV$. $\bZ$ *d*-separates $\bX$ and $\bY$ just in case every path $\langle X_1 , \ldots ,X_k\rangle$ from a variable in $\bX$ to a variable in $\bY$ contains at least one variable $X_i$ such that either: (i) $X_i$ is a collider, and no descendant of $X_i$ (including $X_i$ itself) is in $\bZ$; or (ii) $X_i$ is not a collider, and $X_i$ is in $\bZ$. Any path that meets this condition is said to be *blocked* by $\bZ$. If $\bZ$ does not *d*-separate $\bX$ and $\bY$, then $\bX$ and $\bY$ are *d-connected* by $\bZ$.
 
 Note that MC provides sufficient conditions for variables to be probabilistically independent, conditional on others, but no necessary condition.
 
@@ -353,13 +354,13 @@ Here are some illustrations:
 
 *Figure 6*
 
-In Figure 6, MC implies that *X* screens *Y* off from all of the other variables, and *W* screens *Z* off from all of the other variables. This is most easily seen from MC_{Screening_off}. *W* also screens *T* off from all of the other variables, which is most easily seen from MC_{*d*-separation}. *T* does not necessarily screen *Y* off from *Z* (or indeed anything from anything).
+In Figure 6, MC implies that *X* screens *Y* off from all of the other variables, and *W* screens *Z* off from all of the other variables. This is most easily seen from MC<sub>Screening_off</sub>. *W* also screens *T* off from all of the other variables, which is most easily seen from MC<sub>*d*-separation</sub>. *T* does not necessarily screen *Y* off from *Z* (or indeed anything from anything).
 
 ![diagram: X has an arrow pointing northeast to Y and Z has an arrow pointing northwest to the same Y.](../assets/causal-models/fig7.svg)
 
 *Figure 7*
 
-In Figure 7, MC entails that *X* and *Z* will be unconditionally independent, but not that they will be independent conditional on *Y*. This is most easily seen from MC_{*d*-separation}.
+In Figure 7, MC entails that *X* and *Z* will be unconditionally independent, but not that they will be independent conditional on *Y*. This is most easily seen from MC<sub>*d*-separation</sub>.
 
 Let $V_i$ and $V_j$ be two distinct variables in $\bV$, with corresponding exogenous error variables $U_i$ and $U_j$, representing causes of $V_i$ and $V_j$ that are excluded from the $\bV$. Suppose $V_i$ and $V_j$ share at least one common cause that is excluded from $\bV$. In this case, we would not expect $U_i$ and $U_j$ to be probabilistically independent, and the theorem of Pearl and Verma (1991) would not apply. In this case, the causal relationship among the variables in $\bV$ would not be appropriately represented by a DAG, but would require an acyclic directed mixed graph (ADMG) with a double-headed arrow connecting $V_i$ and $V_j$. We will discuss this kind of case in more detail in Section 4.6 below.
 
@@ -415,15 +416,15 @@ Pearl (1988: Chapter 3) proves the following theorem:
 
 then it will be possible to uniquely identify $\bG$ on the basis of P.
 
-It is relatively easy to see why this holds. For each variable $X_i$, its parents must come from among the variables with lower time indices, call them $X_1 ,\ldots ,X_{i-1}$. Any variables in this group that are not parents of $X_i$ will be nondescendants of $X_i$; hence they will be screened off from $X_i$ by its parents (from MC_{Screening_off}). Thus we can start with the distributions $\Pr(X_i\mid X_1 ,\ldots ,X_{i-1})$, and then weed out any variables from the right hand side that make no difference to the probability distribution over $X_i$. By the Minimality Condition, we know that the variables so weeded are not parents of $X_i$. Those variables that remain are the parents of $X_i$ in $\bG$.
+It is relatively easy to see why this holds. For each variable $X_i$, its parents must come from among the variables with lower time indices, call them $X_1 ,\ldots ,X_{i-1}$. Any variables in this group that are not parents of $X_i$ will be nondescendants of $X_i$; hence they will be screened off from $X_i$ by its parents (from MC<sub>Screening_off</sub>). Thus we can start with the distributions $\Pr(X_i\mid X_1 ,\ldots ,X_{i-1})$, and then weed out any variables from the right hand side that make no difference to the probability distribution over $X_i$. By the Minimality Condition, we know that the variables so weeded are not parents of $X_i$. Those variables that remain are the parents of $X_i$ in $\bG$.
 
 If we don’t have information about time ordering, or other substantive assumptions restricting the possible causal structures among the variables in $\bV$, then it will not always be possible to identify the causal structure from probability alone. In general, given a probability distribution P on $\bV$, it is only possible to identify a *Markov equivalence class* of causal structures. This will be the set of all DAGs on $\bV$ that (together with MC) imply all and only the conditional independence relations contained in P. In other words, it will be the set of all DAGs $\bG$ such that P satisfies MC and FC with respect to $\bG$. The PC algorithm described by SGS (2000: 84–85) is one algorithm that generates the Markov equivalence class for any probability distribution with a non-empty Markov equivalence class.
 
 Consider two simple examples involving three variables $\{X, Y, Z\}$. Suppose our probability distribution has the following properties:
 
-- *X* and *Y* are dependent unconditionally, and conditional on *Z*
-- *Y* and *Z* are dependent unconditionally, and conditional on *X*
-- *X* and *Z* are dependent unconditionally, but independent conditional on *Y*
+* *X* and *Y* are dependent unconditionally, and conditional on *Z*
+* *Y* and *Z* are dependent unconditionally, and conditional on *X*
+* *X* and *Z* are dependent unconditionally, but independent conditional on *Y*
 
 Then the Markov equivalence class is:
 
@@ -433,9 +434,9 @@ We cannot determine from the probability distribution, together with MC and FC, 
 
 On the other hand, suppose the probability distribution is as follows:
 
-- *X* and *Y* are dependent unconditionally, and conditional on *Z*
-- *Y* and *Z* are dependent unconditionally, and conditional on *X*
-- *X* and *Z* are independent unconditionally, but dependent conditional on *Y*
+* *X* and *Y* are dependent unconditionally, and conditional on *Z*
+* *Y* and *Z* are dependent unconditionally, and conditional on *X*
+* *X* and *Z* are independent unconditionally, but dependent conditional on *Y*
 
 Then the Markov equivalence class is:
 
@@ -455,8 +456,8 @@ There is good news and there is bad news. First the bad news. If the variables i
 
 More bad news: If the variables in $\bV$ are continuous, the simplest assumption, and the one that has been studied in most detail, is that the equations are *linear* with *Gaussian* (normal, or bell-shaped) errors. That is:
 
-- $X_i = \sum_j c_j X_j + U_i$, where *j* ranges over the indices of $\bPA(X_i)$ and the $c_j$s are constants
-- $Pr'$ assigns a Gaussian distribution to each $U_i$
+* $X_i = \sum_j c_j X_j + U_i$, where *j* ranges over the indices of $\bPA(X_i)$ and the $c_j$s are constants
+* $Pr'$ assigns a Gaussian distribution to each $U_i$
 
 It turns out that with these assumptions, we can do no better than inferring the Markov equivalence class of the causal graph on $\bV$ from probabilistic dependence and independence (Geiger & Pearl 1988)[^geiger-1988][^pearl-1988].
 
@@ -495,13 +496,13 @@ The discussion so far has focused on the case where there are no latent common c
 
 *Figure 9*
 
-If there are latent common causes, we expect MC_{Screening_off} and MC_{Factorization} to fail if we apply them in a naïve way. In Figure 9, *Y* is the only parent of *Z* shown in the graph, and if we try to apply MC_{Screening_off}, it tells us that *Y* should screen *X* off from *Z*. However, we would expect *X* and *Z* to be correlated, even when we condition on *Y*, due to the latent common cause. The problem is that the graph is missing a relevant parent of *Z*, namely the omitted common cause. However, suppose that the probability distribution on $\{L, X, Y, Z\}$ satisfies MC with respect to the DAG that includes *L* as a common cause of *X* and *Z*. Then it turns out that the probability distribution will *still* satisfy MC_{*d*-separation} with respect to the ADMG of Figure 9. A causal model incorporating an ADMG and probability distribution satisfying MC_{*d*-separation} is called a *semi-Markov causal model* (SMCM).
+If there are latent common causes, we expect MC<sub>Screening_off</sub> and MC<sub>Factorization</sub> to fail if we apply them in a naïve way. In Figure 9, *Y* is the only parent of *Z* shown in the graph, and if we try to apply MC<sub>Screening_off</sub>, it tells us that *Y* should screen *X* off from *Z*. However, we would expect *X* and *Z* to be correlated, even when we condition on *Y*, due to the latent common cause. The problem is that the graph is missing a relevant parent of *Z*, namely the omitted common cause. However, suppose that the probability distribution on $\{L, X, Y, Z\}$ satisfies MC with respect to the DAG that includes *L* as a common cause of *X* and *Z*. Then it turns out that the probability distribution will *still* satisfy MC<sub>*d*-separation</sub> with respect to the ADMG of Figure 9. A causal model incorporating an ADMG and probability distribution satisfying MC<sub>*d*-separation</sub> is called a *semi-Markov causal model* (SMCM).
 
-If we allow that the correct causal graph may be an ADMG, we can still apply MC_{*d*-separation}, and ask which graphs imply the same sets of conditional independence relations. The Markov equivalence class will be larger than it was when we did not allow for latent variables. For instance, suppose that the probability distribution on $\{X, Y, Z\}$ has the following features:
+If we allow that the correct causal graph may be an ADMG, we can still apply MC<sub>*d*-separation</sub>, and ask which graphs imply the same sets of conditional independence relations. The Markov equivalence class will be larger than it was when we did not allow for latent variables. For instance, suppose that the probability distribution on $\{X, Y, Z\}$ has the following features:
 
-- *X* and *Y* are dependent unconditionally, and conditional on *Z*
-- *Y* and *Z* are dependent unconditionally, and conditional on *X*
-- *X* and *Z* are independent unconditionally, but dependent conditional on *Y*
+* *X* and *Y* are dependent unconditionally, and conditional on *Z*
+* *Y* and *Z* are dependent unconditionally, and conditional on *X*
+* *X* and *Z* are independent unconditionally, but dependent conditional on *Y*
 
 We saw in Section 4.4 that the only DAG that implies just these (in)dependencies is:
 
@@ -527,15 +528,15 @@ We assume that the intervention $\ido(\bZ = \bz)$ is being performed in the actu
 
 Intervention:
 
-- An intervention was performed to treat a particular patient with the drug, and it was observed that she did not recover.
-- Question: What is the probability that she recovered, given the intervention and the observed evidence?
-- Answer: Zero, trivially.
+* An intervention was performed to treat a particular patient with the drug, and it was observed that she did not recover.
+* Question: What is the probability that she recovered, given the intervention and the observed evidence?
+* Answer: Zero, trivially.
 
 Counterfactual:
 
-- It was observed that a patient did not recover from the disease.
-- Question: What is the probability that she would have recovered, had she been treated with the drug?
-- Answer: Nontrivial. The answer is not necessarily zero, nor is it necessarily P(*recovery* | *treatment*). If we know that she was in fact treated, then we could infer that she would not have recovered if treated. But we do not know whether she was treated. The fact that she did not recover gives us partial information: it makes it less likely that she was in fact treated; it also makes it more likely that she has a weak immune system, and so on. We must make use of all of this information in trying to determine the probability that she would have recovered if treated.
+* It was observed that a patient did not recover from the disease.
+* Question: What is the probability that she would have recovered, had she been treated with the drug?
+* Answer: Nontrivial. The answer is not necessarily zero, nor is it necessarily P(*recovery* | *treatment*). If we know that she was in fact treated, then we could infer that she would not have recovered if treated. But we do not know whether she was treated. The fact that she did not recover gives us partial information: it makes it less likely that she was in fact treated; it also makes it more likely that she has a weak immune system, and so on. We must make use of all of this information in trying to determine the probability that she would have recovered if treated.
 
 We will discuss interventions in the present section, and counterfactuals in Section 4.10 below.
 
@@ -545,7 +546,7 @@ $$X_i = f_i (\bPA(X_i), U_i),$$
 
 and a probability distribution $\Pr'$ on the exogenous variables $\bU$. $\Pr'$ then induces a probability distribution P on $\bV$. To represent an intervention that sets $X_k$ to $x_k$, we replace the equation for $X_k$ with $X_k = x_k$. Now $\Pr'$ induces a new probability distribution P\* on $\bV$ (since settings of the exogenous variables $\bU$ give rise to different values of the variables in $\bV$ after the intervention). P\* is the new probability distribution that Pearl writes as $\Pr(• \mid \ido(X_k = x_k))$.
 
-But even if we do not have a complete SEM, we can often compute the effect of interventions. Suppose we have a causal model in which the probability distribution P satisfies MC on the causal DAG $\bG$ over the variable set $\bV = \{X_1, X_2 ,\ldots ,X_n\}$. The most useful version of MC for thinking about interventions is MC_{Factorization} (see Section 4.2), which tells us:
+But even if we do not have a complete SEM, we can often compute the effect of interventions. Suppose we have a causal model in which the probability distribution P satisfies MC on the causal DAG $\bG$ over the variable set $\bV = \{X_1, X_2 ,\ldots ,X_n\}$. The most useful version of MC for thinking about interventions is MC<sub>Factorization</sub> (see Section 4.2), which tells us:
 
 $$\Pr(X_1, X_2 , \ldots ,X_n) = \prod_i \Pr(X_i \mid \bPA(X_i)).$$
 
@@ -656,10 +657,10 @@ $$\begin{aligned} \Pr(L = 1 \mid A = 1) & = .11,\\ \Pr(L = 1 \mid A = 0) & = .06
 
 We may divide the members of the population into four categories, depending upon which counterfactuals are true of them:
 
-- *doomed* individuals will develop lung cancer no matter what
-- *immune* individuals will avoid lung cancer no matter what
-- *sensitive* individuals will develop lung cancer just in case they are exposed to asbestos
-- *reverse sensitive* individuals will develop lung cancer just in case they are not exposed to asbestos
+* *doomed* individuals will develop lung cancer no matter what
+* *immune* individuals will avoid lung cancer no matter what
+* *sensitive* individuals will develop lung cancer just in case they are exposed to asbestos
+* *reverse sensitive* individuals will develop lung cancer just in case they are not exposed to asbestos
 
 It is easiest to think of the population as being divided into four categories, with each person being one of these four types. However, we do not need to assume that the process is deterministic; it may be the case that each person only has a certain probability of falling into one of these categories.
 
@@ -683,15 +684,15 @@ Determining the probabilities of counterfactuals, even just upper and lower boun
 
 The most important works surveyed in this entry are Pearl 2009 and Spirtes, Glymour, & Scheines 2000. Pearl 2010, Pearl et al. 2016, and Pearl & Mackenzie 2018 are three overviews of Pearl’s program. Pearl 2010 is the shortest, but the most technical. Pearl & Mackenzie 2018 is the least technical. Scheines 1997 and the “Introduction” of Glymour & Cooper 1999 are accessible introductions to the SGS program. Eberhardt 2009, Hausman 1999, Glymour 2009, and Hitchcock 2009 are short overviews that cover some of the topics raised in this entry.
 
-The entry on causation and manipulability contains extensive discussion of interventions, and some discussion of causal models.
+The entry on [causation and manipulability](../c/causation-mani.md) contains extensive discussion of interventions, and some discussion of causal models.
 
-Halpern (2016)[^halpern-2016] engages with many of the topics in Section 3. See also the entry for counterfactual theories of causation.
+Halpern (2016)[^halpern-2016] engages with many of the topics in Section 3. See also the entry for [counterfactual theories of causation](../c/causation-counterfactual.md).
 
-The entry on probabilistic causation contains some overlap with the present entry. Some of the material from Section 4 of this entry is also presented in Section 3 of that entry. That entry contains in addition some discussion of the connection between probabilistic causal models and earlier probabilistic theories of causation.
+The entry on [probabilistic causation](../c/causation-probabilistic.md) contains some overlap with the present entry. Some of the material from Section 4 of this entry is also presented in Section 3 of that entry. That entry contains in addition some discussion of the connection between probabilistic causal models and earlier probabilistic theories of causation.
 
 Eberhardt 2017 is a short survey that provides a clear introduction to many of the topics covered in Sections 4.2 through 4.6, as well as Section 4.9. Spirtes and Zhang 2016 is a longer and more technical overview that covers much of the same ground. It has particularly good coverage on the issues raised in Section 4.5.
 
-The entries on decision theory and causal decision theory present more detailed background information about some of the issues raised in Section 4.8.
+The entries on [decision theory](../d/decision-theory.md) and [causal decision theory](../d/decision-causal.md) present more detailed background information about some of the issues raised in Section 4.8.
 
 This entry has focused on topics that are likely to be of most interest to philosophers. There are a number of important technical issues that have been largely ignored. Many of these address problems that arise when various simplifying assumptions made here (such as acyclicity, and knowledge of the true probabilities) are rejected. Some of these issues are briefly surveyed along with references in [Supplement on Further Topics in Causal Inference](causal-models.topics.md).
 
@@ -701,28 +702,24 @@ This entry has focused on topics that are likely to be of most interest to philo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causal-models). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/causal-models/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=causal-models&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/causal-models/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causal-models" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causal-models/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causal-models&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/causal-models/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Causal Analysis and Theory in Practice](http://causality.cs.ucla.edu/blog/)
-- [*Causality*, 2nd Edition, 2009](http://bayes.cs.ucla.edu/BOOK-2K/), Judea Pearl's web page on his book.
-- [The Tetrad Project](http://www.phil.cmu.edu/tetrad/).
-- [Causal and Statistical Reasoning](http://www.phil.cmu.edu/projects/csr/), The Carnegie Mellon Curriculum, Core Site Materials.
+* [Causal Analysis and Theory in Practice](http://causality.cs.ucla.edu/blog/)
+* [*Causality*, 2nd Edition, 2009](http://bayes.cs.ucla.edu/BOOK-2K/), Judea Pearl's web page on his book.
+* [The Tetrad Project](http://www.phil.cmu.edu/tetrad/).
+* [Causal and Statistical Reasoning](http://www.phil.cmu.edu/projects/csr/), The Carnegie Mellon Curriculum, Core Site Materials.
 
 ## Related Entries
 
-causation: and manipulability | causation: counterfactual theories of | causation: probabilistic | causation: the metaphysics of | conditionals: counterfactual | decision theory | decision theory: causal | logic: conditionals | probability, interpretations of | quantum theory: the Einstein-Podolsky-Rosen argument in | rational choice, normative: expected utility | Reichenbach, Hans: common cause principle
+[causation: and manipulability](../c/causation-mani.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [conditionals: counterfactual](../c/counterfactuals.md) | [decision theory](../d/decision-theory.md) | [decision theory: causal](../d/decision-causal.md) | [logic: conditionals](../l/logic-conditionals.md) | [probability, interpretations of](../p/probability-interpret.md) | [quantum theory: the Einstein-Podolsky-Rosen argument in](../q/qt-epr.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [Reichenbach, Hans: common cause principle](../p/physics-Rpcc.md)
 
 ### Acknowledgments
 
 Thanks to Frederick Eberhardt, Clark Glymour, Joseph Halpern, Judea Pearl, Peter Spirtes, Reuben Stern, Jiji Zhang, and Kun Zhang for detailed comments, corrections, and discussion.
 
-Portions of this entry are taken, with minimal adaptation, from the author’s separate entry on probabilistic causation so that readers do not need to consult that entry for background material before reading this entry.
+Portions of this entry are taken, with minimal adaptation, from the author’s separate entry on [probabilistic causation](../c/causation-probabilistic.md) so that readers do not need to consult that entry for background material before reading this entry.
 
 [^balke-1994a]: Balke, Alexander and Judea Pearl, 1994a, “Probabilistic Evaluation of Counterfactual Queries”, in Barbara Hayes-Roth and Richard E Korf (eds.), *Proceedings of the Twelfth National Conference on Artificial Intelligence*, Volume I, Menlo Park CA: AAAI Press, pp. 230–237. [[Balke & Pearl 1994a available online](https://www.aaai.org/Papers/AAAI/1994/AAAI94-035.pdf)]
 

@@ -1,4 +1,5 @@
 # W.E.B. Du Bois
+
 **First published Wed Sep 13, 2017; substantive revision Wed Dec 20, 2023**
 
 *Gooding-Williams, Robert*
@@ -10,7 +11,7 @@ Du Bois contributes to our specifically philosophical understanding of race and 
 ## 1. Du Bois’s Life and Major Publications
 
 | 1868 | Born, William Edward Burghardt Du Bois, Great Barrington, Massachusetts, February 23. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------- |
 | 1884 | Graduates from Great Barrington High School. |
 | 1885 | Enters Fisk University, Nashville Tennessee, with sophomore standing. |
 | 1888 | Receives BA from Fisk. Delivers commencement oration on Otto von Bismarck. Enters Harvard College as a junior. |
@@ -70,7 +71,7 @@ Du Bois’s social ontology and causal explanation of Negro problems lay the bas
 
 In Du Bois’s view, the Negro Problem is a subjectively lived and felt social condition, not only an object of social scientific inquiry. In “Strivings of the Negro People” (1897b) and *The Souls of Black Folk* (1903a), Du Bois adduces the concept of double-consciousness to characterize the subjectively lived and felt experience of the Negro problem. Ascribing double consciousness specifically to the Negro, Du Bois characterizes it as a “sense of always looking at oneself through the eyes of others, of measuring one’s soul by the tape of a world that looks on in amused contempt and pity” (1903a, 3). In Du Bois’s view, double-consciousness obtains when blacks see themselves through the pitying and contemptuous eyes of the racially prejudiced whites whose racial prejudice is one of the causes of the Negro problem.
 
-The concept of double-consciousness is the most extensively discussed concept in the humanities and social sciences secondary literature on Du Bois, and it has received substantial attention from philosophers. The present, brief discussion of the concept is intended simply to situate it within the larger context of Du Bois’s social philosophy. For a more detailed account of Du Bois’s understanding of double consciousness and a survey of contemporary philosophical disputes about the content and significance of the concept, see the entry on double consciousness.
+The concept of double-consciousness is the most extensively discussed concept in the humanities and social sciences secondary literature on Du Bois, and it has received substantial attention from philosophers. The present, brief discussion of the concept is intended simply to situate it within the larger context of Du Bois’s social philosophy. For a more detailed account of Du Bois’s understanding of double consciousness and a survey of contemporary philosophical disputes about the content and significance of the concept, see the entry on [double consciousness](../d/double-consciousness.md).
 
 ### 2.2 What is a Negro? What is a Race? What is Whiteness?
 
@@ -331,7 +332,7 @@ To be sure, it would be false to claim that all of the above-mentioned interpret
 ### Books by Du Bois
 
 | 1896 | *The Suppression of the African Slave Trade to the United States of America: 1638–1870*, Oxford: Oxford University Press, 2007. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------- |
 | 1899 | *The Philadelphia Negro,* Oxford: Oxford University Press, 2007. |
 | 1903a | *The Souls of Black Folk*, Oxford: Oxford University Press, 2007. |
 | 1909 | *John Brown*, Oxford: Oxford University Press, 2007. |
@@ -354,7 +355,7 @@ To be sure, it would be false to claim that all of the above-mentioned interpret
 ### Other works by Du Bois referred to in the text
 
 | 1897a | “The Conservation of Races” in Nahum Dimitri Chandler (ed.), *The Problem of the Color Line At the Turn of the Twentieth Century: The Essential Early Essays*, New York: Fordham University Press, 2015, pp. 51–65. Reprint of “The Conservation of Races,” Washington, D.C.: American Negro Academy, 1897. |
-| --- | --- |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1897b | “Strivings of the Negro People,” in Nahum Dimitri Chandler (ed.), *The Problem of the Color Line At the Turn of the Twentieth Century: The Essential Early Essays*, New York: Fordham University Press, 2015, pp. 67–75. Reprint of “Strivings of the Negro People,” *The Atlantic Monthly* 80, no. 478 (August 1897): 194–198 |
 | Ca. 1897 | “A Program for a Sociological Society”, a speech given at Atlanta University to the First Sociological Club. [[Du Bois ca. 1897 available online](http://credo.library.umass.edu/view/full/mums312-b196-i035)] |
 | 1898 | “The Study of the Negro Problems” in Nahum Dimitri Chandler (ed.), *The Problem of the Color Line At the Turn of the Twentieth Century: The Essential Early Essays*, New York: Fordham University Press, 2015, pp. 77–98. Reprint of “The Study of the Negro Problems,” *Annals of the American Academy of Political and Social Science* 11, no.1 (January 1898): 1–23. |
@@ -369,22 +370,18 @@ To be sure, it would be false to claim that all of the above-mentioned interpret
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dubois). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dubois/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dubois&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dubois/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dubois" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dubois/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dubois&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dubois/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Jeffers, et. al, 2013, [Discussion of Chike Jeffers’s “The Cultural Theory of Race”](http://peasoup.typepad.com/peasoup/2013/06/ethics-discussion-at-pea-soup-chike-jefferss-the-cultural-theory-of-race-yet-another-look-at-du-bois.html)
-- [W.E.B. Du Bois Papers, 1803–1999](http://credo.library.umass.edu/view/collection/mums312), at the University of Massachusetts Amherst Libraries [Special Collections & University Archives](http://credo.library.umass.edu/)
-- [W.E.B. Du Bois: Online Resources](https://www.loc.gov/rr/program/bib/dubois/), guide at the Library of Congress
-- [W.E.B. Du Bois](http://www.webdubois.org/), resource page maintained by Robert W. Williams
+* Jeffers, et. al, 2013, [Discussion of Chike Jeffers’s “The Cultural Theory of Race”](http://peasoup.typepad.com/peasoup/2013/06/ethics-discussion-at-pea-soup-chike-jefferss-the-cultural-theory-of-race-yet-another-look-at-du-bois.html)
+* [W.E.B. Du Bois Papers, 1803–1999](http://credo.library.umass.edu/view/collection/mums312), at the University of Massachusetts Amherst Libraries [Special Collections & University Archives](http://credo.library.umass.edu/)
+* [W.E.B. Du Bois: Online Resources](https://www.loc.gov/rr/program/bib/dubois/), guide at the Library of Congress
+* [W.E.B. Du Bois](http://www.webdubois.org/), resource page maintained by Robert W. Williams
 
 ## Related Entries
 
-Africana Philosophy | Crummell, Alexander | democracy | Dilthey, Wilhelm | double consciousness | Douglass, Frederick | Hegel, Georg Wilhelm Friedrich | history and historiography, philosophy of | James, William | Locke, Alain LeRoy | race | race-black-identity | Royce, Josiah | social construction: naturalistic approaches to | Weber, Max
+[Africana Philosophy](../a/africana.md) | [Crummell, Alexander](../a/alexander-crummell.md) | [democracy](../d/democracy.md) | [Dilthey, Wilhelm](../d/dilthey.md) | [double consciousness](../d/double-consciousness.md) | [Douglass, Frederick](../f/frederick-douglass.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [history and historiography, philosophy of](../h/history.md) | [James, William](../j/james.md) | [Locke, Alain LeRoy](../a/alain-locke.md) | [race](../r/race.md) | race-black-identity | [Royce, Josiah](../r/royce.md) | [social construction: naturalistic approaches to](../s/social-construction-naturalistic.md) | [Weber, Max](../w/weber.md)
 
 ## Notes（原文脚注）
 

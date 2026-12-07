@@ -1,4 +1,5 @@
 # Ralph Cudworth
+
 **First published Fri May 7, 2021; substantive revision Fri Aug 15, 2025**
 
 *Hutton, Sarah*
@@ -111,19 +112,15 @@ Although never a best-seller, *TISU* was re-published periodically across the ce
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cudworth). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cudworth/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cudworth&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cudworth/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cudworth" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cudworth/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cudworth&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cudworth/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Cudworth’s Library Sale Catalogue.](http://picus.unica.it/index.php?page=Filosofo&id=115&lang=it)
+* [Cudworth’s Library Sale Catalogue.](http://picus.unica.it/index.php?page=Filosofo&id=115&lang=it)
 
 ## Related Entries
 
-Cambridge Platonists | consciousness: seventeenth-century theories of | Descartes, René | Hobbes, Thomas | Masham, Lady Damaris | monotheism | More, Henry
+[Cambridge Platonists](../c/cambridge-platonists.md) | [consciousness: seventeenth-century theories of](../c/consciousness-17th.md) | [Descartes, René](../d/descartes.md) | [Hobbes, Thomas](../h/hobbes.md) | [Masham, Lady Damaris](../l/lady-masham.md) | [monotheism](../m/monotheism.md) | [More, Henry](../h/henry-more.md)
 
 [^cudworth-nd]: Cudworth, Ralph, *Three Treatises on “Liberty and Necessity”*, London, British Library, Additional MSS 4978–4982.
 

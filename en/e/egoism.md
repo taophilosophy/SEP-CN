@@ -1,4 +1,5 @@
 # Egoism
+
 **First published Mon Nov 4, 2002; substantive revision Mon Jan 9, 2023**
 
 *Shaver, Robert*
@@ -149,7 +150,7 @@ There is a much simpler argument. Prichard argued that self-interest does not gi
 
 One might object to Prichard-style arguments that (a) they are question-begging, since egoists will hardly agree that my reason for helping is something other than the benefit to me, and (b) given disagreement over this claim about my reason, the appropriate response is to suspend judgment about it. Alison Hills, in 2010 parts II and III, replies to (a) that moralists can assure themselves by giving arguments that start from premises like [H] “I have a reason to help regardless of whether doing so contributes to my self-interest,” provided [H] is not inferred from the falsity of rational egoism — perhaps it is self-evident (see also Rachels 1974)[^rachels-1974]. In reply to (b), she argues that disagreement over [H] does not require moralists to suspend judgment about it, although disagreement over an egoistic premiss like “I have reason to help only because doing so benefits me” does require egoists to suspend judgment. The difference, she argues, is that rational egoists (like others making non-moral claims) aim at knowledge, and for putative knowledge, in cases of disagreement between epistemic peers, suspension of belief is required. If we disagree, and both of us know that one of us is no more likely to be right than the other, we should each suspend belief. Moralists, Hills argues, have a different aim: they aim primarily not at knowledge but at the ability to draw, on their own, true moral conclusions from the evidence. She takes this to be supported by the thought that moral worth requires this ability. Since aiming at this ability requires *not* giving weight to the conclusions of others, suspension of belief in cases of disagreement is not required of moralists.
 
-Obviously, much here depends on the claim about the aim of moralists. One might object that moralists care much more about getting true moral conclusions than about arriving at them on their own. If I could guarantee that I do the right act by relying on a Moral Answers Machine (and not otherwise), I ought to do so. In addition, since moralists do want true moral conclusions, and peer disagreement is relevant to pursuing truth (see the entry on disagreement), Hills’ moralists both need and cannot (by one means) pursue truth.
+Obviously, much here depends on the claim about the aim of moralists. One might object that moralists care much more about getting true moral conclusions than about arriving at them on their own. If I could guarantee that I do the right act by relying on a Moral Answers Machine (and not otherwise), I ought to do so. In addition, since moralists do want true moral conclusions, and peer disagreement is relevant to pursuing truth (see the entry on [disagreement](../d/disagreement.md)), Hills’ moralists both need and cannot (by one means) pursue truth.
 
 There is another recent argument against rational egoism (Rachels and Alter 2005, Tersman 2008, and especially de Lazari-Radek and Singer 2014)[^lazari-radek-2014][^rachels-2005][^tersman-2008]. (1) Believing that rational egoism is true increases my reproductive fitness, whether or not rational egoism is true. (2) Therefore my belief that rational egoism is true (or, better, that rational egoism appears to me true upon reflection) does not help to justify rational egoism, since I would have that belief whether or not rational egoism is true. (3) For some other normative beliefs (such as belief in utilitarianism), having the belief does not increase reproductive fitness. (4) Therefore my belief that (say) utilitarianism is true can help justify utilitarianism. (Without (3) and (4), there is no argument against rational egoism in particular.)
 
@@ -181,20 +182,16 @@ Rational egoism faces objections from arbitrariness, Nagel and Rachels, Parfit, 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=egoism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/egoism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=egoism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/egoism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=egoism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/egoism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=egoism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/egoism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Crisp, R., 2012, [Summary of a Discussion at PEA Soup: Katarzyna de Lazari-Radek and Peter Singer, ‘The Objectivity of Ethics and the Unity of Practical Reason’](http://peasoup.typepad.com/peasoup/2012/12/ethics-discussions-at-pea-soup-katarzyna-de-lazari-radek-and-peter-singer-the-objectivity-of-ethics-1.html).
-- [Papers on altruism and psychological egoism](http://www.philpapers.org/browse/altruism-and-psychological-egoism/), at PhilPapers.org.
+* Crisp, R., 2012, [Summary of a Discussion at PEA Soup: Katarzyna de Lazari-Radek and Peter Singer, ‘The Objectivity of Ethics and the Unity of Practical Reason’](http://peasoup.typepad.com/peasoup/2012/12/ethics-discussions-at-pea-soup-katarzyna-de-lazari-radek-and-peter-singer-the-objectivity-of-ethics-1.html).
+* [Papers on altruism and psychological egoism](http://www.philpapers.org/browse/altruism-and-psychological-egoism/), at PhilPapers.org.
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | Hobbes, Thomas | Hume, David | Moore, George Edward: moral philosophy | moral psychology: empirical approaches | personal identity: and ethics | Plato: shorter ethical works | Prichard, Harold Arthur | prisoner’s dilemma | Rand, Ayn | Sidgwick, Henry | Stoicism | well-being
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [personal identity: and ethics](../i/identity-ethics.md) | [Plato: shorter ethical works](../p/plato-ethics-shorter.md) | [Prichard, Harold Arthur](../p/prichard.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md) | [Rand, Ayn](../a/ayn-rand.md) | [Sidgwick, Henry](../s/sidgwick.md) | [Stoicism](../s/stoicism.md) | [well-being](../w/well-being.md)
 
 [^batson-1991]: Batson, C. D., 1991, *The Altruism Question*, Hillsdale, N. J.: Lawrence Erlbaum Associates, part III.
 

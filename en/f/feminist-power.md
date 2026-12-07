@@ -1,4 +1,5 @@
 # Feminist Perspectives on Power
+
 **First published Wed Oct 19, 2005; substantive revision Thu Oct 28, 2021**
 
 *Allen, Amy*
@@ -161,11 +162,7 @@ The concept of power is central to a wide variety of debates in feminist philoso
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-power). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminist-power/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminist-power&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminist-power/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminist-power" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminist-power/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminist-power&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminist-power/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -173,7 +170,7 @@ The concept of power is central to a wide variety of debates in feminist philoso
 
 ## Related Entries
 
-Arendt, Hannah | Beauvoir, Simone de | critical theory | existentialism | feminist philosophy, approaches: analytic philosophy | feminist philosophy, approaches: continental philosophy | feminist philosophy, approaches: intersections between analytic and continental philosophy | feminist philosophy, interventions: liberal feminism | feminist philosophy, topics: perspectives on class and work | feminist philosophy, topics: perspectives on sex and gender | feminist philosophy, topics: perspectives on the body | feminist philosophy, topics: perspectives on the self | Foucault, Michel | identity politics | Marx, Karl | phenomenology | race
+[Arendt, Hannah](../a/arendt.md) | [Beauvoir, Simone de](../b/beauvoir.md) | critical theory | [existentialism](../e/existentialism.md) | [feminist philosophy, approaches: analytic philosophy](../f/femapproach-analytic.md) | [feminist philosophy, approaches: continental philosophy](../f/femapproach-continental.md) | [feminist philosophy, approaches: intersections between analytic and continental philosophy](../f/femapproach-analy-cont.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [feminist philosophy, topics: perspectives on the body](../f/feminist-body.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [Foucault, Michel](../f/foucault.md) | [identity politics](../i/identity-politics.md) | [Marx, Karl](../m/marx.md) | [phenomenology](../p/phenomenology.md) | [race](../r/race.md)
 
 [^ahmed-2006]: Ahmed, Sara, 2006. *Queer Phenomenology: Orientations, Objects, Others*, Durham, NC: Duke University Press.
 

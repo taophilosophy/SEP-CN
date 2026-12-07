@@ -1,4 +1,5 @@
 # Descartes’ Ontological Argument
+
 **First published Mon Jun 18, 2001; substantive revision Mon May 5, 2025**
 
 *Nolan, Lawrence*
@@ -159,23 +160,19 @@ The purpose of this defense of Descartes is not to render a verdict as whether h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ontological). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/descartes-ontological/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=descartes-ontological&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/descartes-ontological/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ontological" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-ontological/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-ontological&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-ontological/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Ontological Argument](http://www.utm.edu/research/iep/o/ont-arg.htm), entry in the Internet Encyclopedia of Philosophy, by Kenneth Einar Himma (Seattle Pacific University)
-- [Medieval Sourcebook: Philosophers’ Criticisms of Anselm’s Ontological Argument for the Being of God](http://www.fordham.edu/halsall/basis/anselm-critics.html), by Paul Halsell (Fordham University)
-- [Medieval Sourcebook: Thomas Aquinas: On Being and Essence](http://www.fordham.edu/halsall/basis/aquinas-esse.html#n1), by Paul Halsell (Fordham University)
-- “[On the Logic of the Ontological Argument](https://mally.stanford.edu/Papers/ontological.pdf)”, paper by Paul E. Oppenheimer and Edward N. Zalta.
-- [Philosophy of Religion.Info](http://www.philosophyofreligion.info/theistic-proofs/the-ontological-argument/) by Tim Holt.
+* [The Ontological Argument](http://www.utm.edu/research/iep/o/ont-arg.htm), entry in the Internet Encyclopedia of Philosophy, by Kenneth Einar Himma (Seattle Pacific University)
+* [Medieval Sourcebook: Philosophers’ Criticisms of Anselm’s Ontological Argument for the Being of God](http://www.fordham.edu/halsall/basis/anselm-critics.html), by Paul Halsell (Fordham University)
+* [Medieval Sourcebook: Thomas Aquinas: On Being and Essence](http://www.fordham.edu/halsall/basis/aquinas-esse.html#n1), by Paul Halsell (Fordham University)
+* “[On the Logic of the Ontological Argument](https://mally.stanford.edu/Papers/ontological.pdf)”, paper by Paul E. Oppenheimer and Edward N. Zalta.
+* [Philosophy of Religion.Info](http://www.philosophyofreligion.info/theistic-proofs/the-ontological-argument/) by Tim Holt.
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | Descartes, René | Descartes, René: epistemology | Descartes, René: life and works | Descartes, René: modal metaphysics | Elisabeth, Princess of Bohemia | existence | Kant, Immanuel | ontological arguments | Russell, Bertrand
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Elisabeth, Princess of Bohemia](../e/elisabeth-bohemia.md) | [existence](../e/existence.md) | [Kant, Immanuel](../k/kant.md) | [ontological arguments](../o/ontological-arguments.md) | [Russell, Bertrand](../r/russell.md)
 
 [^adam-1964]: Adam, Charles, and Paul Tannery, 1964–1976. *Oeuvres de Descartes*, vols. I-XII, revised edition. Paris: J. Vrin/C.N.R.S. [references to this work (abbreviated as **AT**) are by volume and page, separated by a colon.]
 

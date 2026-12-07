@@ -1,4 +1,5 @@
 # Pierre Duhem
+
 **First published Fri Jul 13, 2007; substantive revision Fri Feb 13, 2026**
 
 *Ariew, Roger*
@@ -154,7 +155,7 @@ Duhem often first published his main works, such as *Les théories électriques 
 #### Compilations (with Abbreviations)
 
 | [LPD] | *Lettres de Pierre Duhem à sa fille Hélène*, Stanley L. Jaki (ed.), Paris: Beauchesne, 1994. |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------------------------- |
 | [EHPS] | *Essays in History and Philosophy of Science*, ed. and translation with Introduction by Roger Ariew and Peter Barker, Indianapolis: Hackett, 1996. |
 | [LAS] | *L’Aube du savoir: épitomé du système du monde (histoire des doctrines cosmologiques de Platon à Copernic)*, Anastasios Brenner (ed.), Paris: Hermann, 1997; selections from Duhem 1913–59. |
 | [CPT] | *Commentary on the Principles of Thermodynamics*, ed. and trans. by Paul Needham, Cham: Springer, 2011. |
@@ -162,7 +163,7 @@ Duhem often first published his main works, such as *Les théories électriques 
 #### Works Listed Chronologically
 
 | 1886 | *Le Potentiel thermodynamique et ses applications à la mécanique chimique et à la étude des phénomènes électriques*, Paris: Hermann. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------ |
 | 1892 | “Quelques réflexions au sujet des théories physiques,” *Revue des Questions Scientifiques*, 31: 139–177. English translation in Duhem [EHPS]. |
 | 1892 | “Notation atomique et hypothèses atomistiques,” *Revue des Questions Scientifiques*, 31: 391–454. |
 | 1893 | “Physique et métaphysique,” *Revue des Questions Scientifiques*, 34: 55–83. English translation in Duhem [EHPS]. |
@@ -195,20 +196,16 @@ Duhem often first published his main works, such as *Les théories électriques 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=duhem). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/duhem/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=duhem&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/duhem/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=duhem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/duhem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=duhem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/duhem/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Electronic text](http://abu.cnam.fr/BIB/auteurs/duhemp.html) of Duhem’s La théorie physique, son objet, sa structure (1906)]
-- [Electronic links](http://branemrys.blogspot.com/2006/11/pierre-duhem-online.html) to several of the articles in the 1911 Catholic Encyclopedia by Duhem: “History of Physics,” “Pierre de Maricourt,” “Jordanus de Nemore,” “Nicole Oresme,” “Albert of Saxony,” “Thierry of Freburg,” and “Jean de Sax.” Also included are links to Duhem’s “Physics of a Believer,” and a few other excerpts.
+* [Electronic text](http://abu.cnam.fr/BIB/auteurs/duhemp.html) of Duhem’s La théorie physique, son objet, sa structure (1906)]
+* [Electronic links](http://branemrys.blogspot.com/2006/11/pierre-duhem-online.html) to several of the articles in the 1911 Catholic Encyclopedia by Duhem: “History of Physics,” “Pierre de Maricourt,” “Jordanus de Nemore,” “Nicole Oresme,” “Albert of Saxony,” “Thierry of Freburg,” and “Jean de Sax.” Also included are links to Duhem’s “Physics of a Believer,” and a few other excerpts.
 
 ## Related Entries
 
-Albert of Saxony | analytic/synthetic distinction | atomism: 17th to 20th century | Bacon, Roger | Buridan, John [Jean] | condemnation of 1277 | Einstein, Albert: philosophy of science | fictionalism | Galileo Galilei | James, William | Kuhn, Thomas | logic: inductive | Mach, Ernst | Pascal, Blaise | physics: experiment in | Poincaré, Henri | Quine, Willard Van Orman | scientific progress | statistical physics: philosophy of statistical mechanics | thought experiments | underdetermination, of scientific theories | Vienna Circle | Whewell, William
+[Albert of Saxony](../a/albert-saxony.md) | [analytic/synthetic distinction](../a/analytic-synthetic.md) | [atomism: 17th to 20th century](../a/atomism-modern.md) | [Bacon, Roger](../r/roger-bacon.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [condemnation of 1277](../c/condemnation.md) | [Einstein, Albert: philosophy of science](../e/einstein-philscience.md) | [fictionalism](../f/fictionalism.md) | [Galileo Galilei](../g/galileo.md) | [James, William](../j/james.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [logic: inductive](../l/logic-inductive.md) | [Mach, Ernst](../e/ernst-mach.md) | [Pascal, Blaise](../p/pascal.md) | [physics: experiment in](../p/physics-experiment.md) | [Poincaré, Henri](../p/poincare.md) | [Quine, Willard Van Orman](../q/quine.md) | [scientific progress](../s/scientific-progress.md) | [statistical physics: philosophy of statistical mechanics](../s/statphys-statmech.md) | [thought experiments](../t/thought-experiment.md) | [underdetermination, of scientific theories](../s/scientific-underdetermination.md) | [Vienna Circle](../v/vienna-circle.md) | [Whewell, William](../w/whewell.md)
 
 [^ariew-1984]: Ariew, Roger, 1984, “The Duhem Thesis,” *British Journal for the Philosophy of Science*, 35: 313–25.
 

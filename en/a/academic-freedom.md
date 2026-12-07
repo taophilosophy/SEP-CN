@@ -1,4 +1,5 @@
 # Academic Freedom
+
 **First published Sat Oct 17, 2026**
 
 *Levy, Jacob T.*
@@ -241,31 +242,27 @@ The idea that words could threaten safety has come in for sustained criticism, o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=academic-freedom). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/academic-freedom/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=academic-freedom&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/academic-freedom/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=academic-freedom" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/academic-freedom/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=academic-freedom&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/academic-freedom/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- American Association of University Professors (AAUP):
-- 1940, [Statement of Principles on Academic Freedom and Tenure](https://www.aaup.org/sites/default/files/1940-Statement.pdf), with 1970 Interpretive Comments.
-- 1957, [Recommended Institutional Regulations on Academic Freedom and Tenure](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/recommended-institutional-regulations).
-- 1964, [Committee A Statement on Extramural Utterances](https://www.aaup.org/sites/default/files/2025-07/Committee_A_Statement_on_Extramural_Utterances.pdf).
-- 2006, [Preserving an Independent Faculty Voice: Academic Freedom After *Garcetti v Ceballos*](https://www.aaup.org/NR/rdonlyres/B3991F98-98D5-4CC0-9102-ED26A7AA2892/0/Garcetti.pdf). [[*Garcetti v Ceballos*](https://supreme.justia.com/cases/federal/us/547/410/), 547 U.S. 410 (2006)]
-- 2015, [Declaration of Principles on Academic Freedom and Academic Tenure](https://www.aaup.org/NR/rdonlyres/A6520A9D-0A9A-47B3-B550-C006B5B224E7/0/1915Declaration.pdf).
-- 2025, [On Institutional Neutrality](https://www.aaup.org/reports-publications/aaup-policies-reports/policy-statements/institutional-neutrality).
-- Canadian Association of University Teachers (CAUT), 1977, [Statement on academic freedom](https://www.caut.ca/policy-statements/academic-freedom/).
-- Kalven, Harry Jr., *et. al.*, 1967, [Kalven Committee: Report on the University’s Role in Political and Social Action](https://provost.uchicago.edu/sites/default/files/documents/reports/KalvenRprt_0.pdf).
-- [*Magna Charta Universitatum*](https://www.magna-charta.org/magna-charta/en/magna-charta-universitatum/mcu-1988), 1988.
-- PEN America, 2016, [And Campus For All: Diversity, Inclusion, and Freedom of Speech at U.S. Universities](https://pen.org/wp-content/uploads/2024/06/PEN_campus_report_06.15.2017.pdf).
-- Stone, Geoffrey R. et al., 2014, [[Report of the Committee on Freedom of Expression](https://provost.uchicago.edu/sites/default/files/documents/reports/FOECommitteeReport.pdf), Chicago: University of Chicago.
-- UNESCO, 1997, [Recommendation concerning the Status of Higher Education Teaching Personnel](https://www.unesco.org/en/legal-affairs/recommendation-concerning-status-higher-education-teaching-personnel).
+* American Association of University Professors (AAUP):
+* 1940, [Statement of Principles on Academic Freedom and Tenure](https://www.aaup.org/sites/default/files/1940-Statement.pdf), with 1970 Interpretive Comments.
+* 1957, [Recommended Institutional Regulations on Academic Freedom and Tenure](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/recommended-institutional-regulations).
+* 1964, [Committee A Statement on Extramural Utterances](https://www.aaup.org/sites/default/files/2025-07/Committee_A_Statement_on_Extramural_Utterances.pdf).
+* 2006, [Preserving an Independent Faculty Voice: Academic Freedom After *Garcetti v Ceballos*](https://www.aaup.org/NR/rdonlyres/B3991F98-98D5-4CC0-9102-ED26A7AA2892/0/Garcetti.pdf). [[*Garcetti v Ceballos*](https://supreme.justia.com/cases/federal/us/547/410/), 547 U.S. 410 (2006)]
+* 2015, [Declaration of Principles on Academic Freedom and Academic Tenure](https://www.aaup.org/NR/rdonlyres/A6520A9D-0A9A-47B3-B550-C006B5B224E7/0/1915Declaration.pdf).
+* 2025, [On Institutional Neutrality](https://www.aaup.org/reports-publications/aaup-policies-reports/policy-statements/institutional-neutrality).
+* Canadian Association of University Teachers (CAUT), 1977, [Statement on academic freedom](https://www.caut.ca/policy-statements/academic-freedom/).
+* Kalven, Harry Jr., *et. al.*, 1967, [Kalven Committee: Report on the University’s Role in Political and Social Action](https://provost.uchicago.edu/sites/default/files/documents/reports/KalvenRprt_0.pdf).
+* [*Magna Charta Universitatum*](https://www.magna-charta.org/magna-charta/en/magna-charta-universitatum/mcu-1988), 1988.
+* PEN America, 2016, [And Campus For All: Diversity, Inclusion, and Freedom of Speech at U.S. Universities](https://pen.org/wp-content/uploads/2024/06/PEN_campus_report_06.15.2017.pdf).
+* Stone, Geoffrey R. et al., 2014, [[Report of the Committee on Freedom of Expression](https://provost.uchicago.edu/sites/default/files/documents/reports/FOECommitteeReport.pdf), Chicago: University of Chicago.
+* UNESCO, 1997, [Recommendation concerning the Status of Higher Education Teaching Personnel](https://www.unesco.org/en/legal-affairs/recommendation-concerning-status-higher-education-teaching-personnel).
 
 ## Related Entries
 
-civic education | Dewey, John | education, philosophy of | freedom: of association | freedom: of speech | Humboldt, Wilhelm von | Mill, John Stuart | Oakeshott, Michael | Weber, Max
+[civic education](../c/civic-education.md) | [Dewey, John](../d/dewey.md) | [education, philosophy of](../e/education-philosophy.md) | [freedom: of association](../f/freedom-association.md) | [freedom: of speech](../f/freedom-speech.md) | [Humboldt, Wilhelm von](../w/wilhelm-humboldt.md) | [Mill, John Stuart](../m/mill.md) | [Oakeshott, Michael](../o/oakeshott.md) | [Weber, Max](../w/weber.md)
 
 ### Acknowledgments
 

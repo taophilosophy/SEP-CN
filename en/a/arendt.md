@@ -1,4 +1,5 @@
 # Hannah Arendt
+
 **First published Thu Jul 27, 2006; substantive revision Mon Feb 12, 2024**
 
 *Tömmel, Tatjana, d’Entreves, Maurizio Passerin*
@@ -59,9 +60,9 @@ Arendt’s interpretation of modernity can be criticized on a number of grounds.
 
 From this brief account it is clear that Arendt’s concept of the social plays a crucial role in her assessment of modernity. However some have argued that this may have led her to a series of questionable judgments:
 
-- In the first place, Arendt’s characterization of the social is overly restricted. She claims that the social is the realm of labor, of biological and material necessity, of the reproduction of our condition of existence. She also claims that the rise of the social coincides with the expansion of the economy from the end of the eighteenth century. However, having identified the social with the growth of the economy in the past two centuries, Arendt cannot characterize it in terms of a subsistence model of simple reproduction. (See Benhabib 2003, Ch. 6; Bernstein 1986, Ch. 9; Hansen 1993, Ch. 3; Parekh 1981, Ch. 8.)[^benhabib-2003][^bernstein-1986][^hansen-1993][^parekh-1981]
-- Secondly, Arendt’s identification of the social with the activities of the household is responsible for a major shortcoming in her analysis of the economy. She is, in fact, unable to acknowledge that a modern capitalist economy constitutes a structure of power with a highly asymmetric distribution of costs and rewards. By relying on the misleading analogy of the household, she maintains that all questions pertaining to the economy are pre-political, and thus ignores the crucial question of economic power and exploitation. (See Bernstein 1986, Ch. 9; Hansen 1993, Ch. 3; Parekh 1981, Ch. 8; Pitkin 1998; Pitkin 1994, Ch. 10, Hinchman and Hinchman; Wolin 1994, Ch. 11, Hinchman and Hinchman.)[^bernstein-1986][^hansen-1993][^parekh-1981][^pitkin-1998]
-- Finally, by insisting on a strict separation between the private and the public, and between the social and the political, she is unable to account for the essential connection between these spheres and the struggles to redraw their boundaries. Today many so-called private issues have become public concerns, and the struggle for justice and equal rights has extended into many spheres. By insulating the political sphere from the concerns of the social, and by maintaining a strict distinction between the public and the private, Arendt is unable to account for some of the most important achievements of modernity — the extension of justice and equal rights, and the redrawing of the boundaries between the public and the private. (See Benhabib 2003, Ch. 6; Bernstein 1986, Ch. 9; Dietz 2002, Ch. 5; Pitkin 1998; Pitkin 1995, Ch. 3, Honig; Zaretsky 1997, Ch. 8, Calhoun and McGowan.)[^benhabib-2003][^bernstein-1986][^dietz-2002][^pitkin-1998]
+* In the first place, Arendt’s characterization of the social is overly restricted. She claims that the social is the realm of labor, of biological and material necessity, of the reproduction of our condition of existence. She also claims that the rise of the social coincides with the expansion of the economy from the end of the eighteenth century. However, having identified the social with the growth of the economy in the past two centuries, Arendt cannot characterize it in terms of a subsistence model of simple reproduction. (See Benhabib 2003, Ch. 6; Bernstein 1986, Ch. 9; Hansen 1993, Ch. 3; Parekh 1981, Ch. 8.)[^benhabib-2003][^bernstein-1986][^hansen-1993][^parekh-1981]
+* Secondly, Arendt’s identification of the social with the activities of the household is responsible for a major shortcoming in her analysis of the economy. She is, in fact, unable to acknowledge that a modern capitalist economy constitutes a structure of power with a highly asymmetric distribution of costs and rewards. By relying on the misleading analogy of the household, she maintains that all questions pertaining to the economy are pre-political, and thus ignores the crucial question of economic power and exploitation. (See Bernstein 1986, Ch. 9; Hansen 1993, Ch. 3; Parekh 1981, Ch. 8; Pitkin 1998; Pitkin 1994, Ch. 10, Hinchman and Hinchman; Wolin 1994, Ch. 11, Hinchman and Hinchman.)[^bernstein-1986][^hansen-1993][^parekh-1981][^pitkin-1998]
+* Finally, by insisting on a strict separation between the private and the public, and between the social and the political, she is unable to account for the essential connection between these spheres and the struggles to redraw their boundaries. Today many so-called private issues have become public concerns, and the struggle for justice and equal rights has extended into many spheres. By insulating the political sphere from the concerns of the social, and by maintaining a strict distinction between the public and the private, Arendt is unable to account for some of the most important achievements of modernity — the extension of justice and equal rights, and the redrawing of the boundaries between the public and the private. (See Benhabib 2003, Ch. 6; Bernstein 1986, Ch. 9; Dietz 2002, Ch. 5; Pitkin 1998; Pitkin 1995, Ch. 3, Honig; Zaretsky 1997, Ch. 8, Calhoun and McGowan.)[^benhabib-2003][^bernstein-1986][^dietz-2002][^pitkin-1998]
 
 ### 4.2 The *Vita Activa*: Labor, Work and Action
 
@@ -234,7 +235,7 @@ The relationship between facts and opinions is thus one of mutual entailment: if
 ### Works by Arendt
 
 | [LA] | *Der Liebesbegriff bei Augustin*. Berlin: Julius Springer Verlag, 1929. Translation as *Love and Saint Augustine*, with an interpretive essay by Joanna V. Scott and Judith C. Stark. Chicago: University of Chicago Press, 1996. |
-| --- | --- |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [RV] | *Rahel Varnhagen: The Life of a Jewish Woman*. Revised edition translated into English by Richard and Clara Winston. New York: Harcourt Brace Jovanovich, 1974. Critical edition edited by Liliane Weissberg. Baltimore: Johns Hopkins University Press, 1997. |
 | [OT] | *The Origins of Totalitarianism*. New York: Harcourt Brace Jovanovich, 1951. Third edition with new prefaces, 1973. |
 | [HC] | *The Human Condition*. Chicago: University of Chicago Press, 1958. |
@@ -262,20 +263,16 @@ The relationship between facts and opinions is thus one of mutual entailment: if
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arendt). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arendt/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arendt&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arendt/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arendt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arendt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arendt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arendt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Hannah Arendt](http://www.iep.utm.edu/a/arendt.htm)”, entry by Majid Yar, in *The Internet Encyclopedia of Philosophy*
-- “[Hannah Arendt](http://www.wikipedia.org/wiki/Hannah_Arendt)”, entry in the Wikipedia.
+* “[Hannah Arendt](http://www.iep.utm.edu/a/arendt.htm)”, entry by Majid Yar, in *The Internet Encyclopedia of Philosophy*
+* “[Hannah Arendt](http://www.wikipedia.org/wiki/Hannah_Arendt)”, entry in the Wikipedia.
 
 ## Related Entries
 
-Aristotle | Benjamin, Walter | existentialism | Heidegger, Martin | Hobbes, Thomas | Husserl, Edmund | Jaspers, Karl | Kant, Immanuel | Machiavelli, Niccolò | phenomenology | Plato
+[Aristotle](../a/aristotle.md) | [Benjamin, Walter](../b/benjamin.md) | [existentialism](../e/existentialism.md) | [Heidegger, Martin](../h/heidegger.md) | [Hobbes, Thomas](../h/hobbes.md) | [Husserl, Edmund](../h/husserl.md) | [Jaspers, Karl](../j/jaspers.md) | [Kant, Immanuel](../k/kant.md) | [Machiavelli, Niccolò](../m/machiavelli.md) | [phenomenology](../p/phenomenology.md) | [Plato](../p/plato.md)
 
 [^aschheim-2001]: Aschheim, S. (ed.), 2001, *Hannah Arendt in Jerusalem*, Berkeley: University of California Press.
 

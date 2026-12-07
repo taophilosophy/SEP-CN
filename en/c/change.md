@@ -1,4 +1,5 @@
 # Change and Inconsistency
+
 **First published Wed Dec 18, 2002; substantive revision Thu Feb 13, 2020**
 
 *Mortensen, Chris*
@@ -49,7 +50,7 @@ A related problem is the fracture problem, described by Medlin. Imagine fracturi
 
 If a changing thing has different and incompatible properties then a contradiction is threatened. The obvious move to make when confronted with the fact that things change, is to say with Kant (1781)[^kant-1781] that they change in relation to time, which avoids the inconsistency. But then another problem emerges. In what sense can one thing persist through change? Identity across time and space is the mark of universals, but we also account particulars such as billiard balls and persons as having self-identity across time.
 
-Aristotle’s views on the persistence of things are worth noting here. At the risk of gross oversimplification of what is treated thoroughly elsewhere (see the entry on Aristotle’s metaphysics, it can be said that early on he took the view that what persists over time and through change, the *substrate*, can be identified with *matter*, and that it is the *form* of matter which is acquired or lost (*Physics* I, 5–7). When he wrote the *Categories*, it is *substance* which is said to be susceptible of contrary attributions; and as such substance itself has no opposites. (Categories 4a10). In the Metaphysics $Z$, a more complex doctrine of substance, that which $is$, is worked out. Substance is not the substrate, matter, since that lacks particularity. *Its* substance, what it is to be *that thing*, that without which it does not exist, is its *essence*. Aristotle then links essence with his theory of causes, being identified variously with its final cause and with its formal cause.
+Aristotle’s views on the persistence of things are worth noting here. At the risk of gross oversimplification of what is treated thoroughly elsewhere (see the entry on [Aristotle’s metaphysics](../a/aristotle-metaphysics.md), it can be said that early on he took the view that what persists over time and through change, the *substrate*, can be identified with *matter*, and that it is the *form* of matter which is acquired or lost (*Physics* I, 5–7). When he wrote the *Categories*, it is *substance* which is said to be susceptible of contrary attributions; and as such substance itself has no opposites. (Categories 4a10). In the Metaphysics $Z$, a more complex doctrine of substance, that which $is$, is worked out. Substance is not the substrate, matter, since that lacks particularity. *Its* substance, what it is to be *that thing*, that without which it does not exist, is its *essence*. Aristotle then links essence with his theory of causes, being identified variously with its final cause and with its formal cause.
 
 Although Aristotle’s views about change — in particular, his distinction between essence and accident — have sometimes been thought to contain a solution to the problem of persistent identity through change, it seems to this author that they do not really get a grip on the problem in its most fundamental form. This is perhaps clearest in the Categories, where the ability of substance to admit incompatible accidental features is more-or-less definitional.
 
@@ -163,11 +164,7 @@ There remain many loose ends from our discussion. Still, it emerges that the con
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=change). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/change/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=change&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/change/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=change" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/change/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=change&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/change/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -175,9 +172,9 @@ There remain many loose ends from our discussion. Still, it emerges that the con
 
 ## Related Entries
 
-Aristotle, General Topics: metaphysics | Hegel, Georg Wilhelm Friedrich | Heraclitus | intrinsic vs. extrinsic properties | logic: paraconsistent | Mach, Ernst | mathematics: inconsistent | McTaggart, John M. E. | Newton, Isaac: philosophy | Newton, Isaac: views on space, time, and motion | Parmenides | space and time: being and becoming in modern physics | time | Zeno of Elea: Zeno’s paradoxes
+[Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heraclitus](../h/heraclitus.md) | [intrinsic vs. extrinsic properties](../i/intrinsic-extrinsic.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [Mach, Ernst](../e/ernst-mach.md) | [mathematics: inconsistent](../m/mathematics-inconsistent.md) | [McTaggart, John M. E.](../m/mctaggart.md) | [Newton, Isaac: philosophy](../n/newton-philosophy.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md) | [Parmenides](../p/parmenides.md) | [space and time: being and becoming in modern physics](../s/spacetime-bebecome.md) | [time](../t/time.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
-[^cohen-2001]: Cohen, S. Marc, 2001, “Aristotle’s Metaphysics,” *Stanford Encyclopedia of Philosophy* (Winter 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2001/entries/aristotle-metaphysics/](https://plato.stanford.edu/archives/win2001/entries/aristotle-metaphysics/)>.
+[^cohen-2001]: Cohen, S. Marc, 2001, “Aristotle’s Metaphysics,” *Stanford Encyclopedia of Philosophy* (Winter 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2001/entries/aristotle-metaphysics/](../a/aristotle-metaphysics.md)>.
 
 [^dainton-2001]: Dainton, Barry, 2001, *Time and Space*, Chesham: Acumen.
 
@@ -233,10 +230,10 @@ Aristotle, General Topics: metaphysics | Hegel, Georg Wilhelm Friedrich | Heracl
 
 [^priest-1989]: Priest, G., R. Routley and J. Norman (eds.), 1989, *Paraconsistent Logic*, Munich: Philosophia Verlag.
 
-[^savitt-2006]: Savitt, Steven, 2006, “Being and Becoming in Modern Physics,” *Stanford Encyclopedia of Philosophy* (Fall 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2006/entries/spacetime-bebecome/](https://plato.stanford.edu/archives/fall2006/entries/spacetime-bebecome/)>.
+[^savitt-2006]: Savitt, Steven, 2006, “Being and Becoming in Modern Physics,” *Stanford Encyclopedia of Philosophy* (Fall 2006 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2006/entries/spacetime-bebecome/](../s/spacetime-bebecome.md)>.
 
 [^wright-1968]: von Wright, Georg H., 1968, *Time, Change and Contradiction*, Cambridge: Cambridge University Press.
 
-[^weatherson-2002]: Weatherson, Brian, 2002, “Intrinsic vs. Extrinsic Properties”, *Stanford Encyclopedia of Philosophy* (Spring 2002 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2002/entries/intrinsic-extrinsic/](https://plato.stanford.edu/archives/spr2002/entries/intrinsic-extrinsic/)>.
+[^weatherson-2002]: Weatherson, Brian, 2002, “Intrinsic vs. Extrinsic Properties”, *Stanford Encyclopedia of Philosophy* (Spring 2002 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2002/entries/intrinsic-extrinsic/](../i/intrinsic-extrinsic.md)>.
 
 [^weyl-1960]: Weyl, H., 1960, *Das Kontinuum und Andere Monographien*, New York: Chelsea.

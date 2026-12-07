@@ -1,4 +1,5 @@
 # Roderick Chisholm
+
 **First published Mon Dec 8, 2008; substantive revision Fri Oct 27, 2023**
 
 *Feldman, Richard, Feldman, Fred*
@@ -43,11 +44,11 @@ When he stated these principles, Chisholm made use of several terms of epistemic
 
 In [TK1] (22), Chisholm proposed these definitions of some central terms of epistemic appraisal:
 
-> *p* is *reasonable* for *S* at *t* =_{*df*} believing *p* is more reasonable for *S* at *t* than withholding *p*.
+> *p* is *reasonable* for *S* at *t* =<sub>*df*</sub> believing *p* is more reasonable for *S* at *t* than withholding *p*.
 >
-> *p* is *acceptable* for *S* at *t* =_{*df*} withholding *p* is not more reasonable for *S* at *t* than believing *p*.
+> *p* is *acceptable* for *S* at *t* =<sub>*df*</sub> withholding *p* is not more reasonable for *S* at *t* than believing *p*.
 >
-> *p* is *evident* for *S* at *t* =_{*df*} (i) *p* is reasonable for *S* at *t*, and (ii) there is no proposition *q* such that it is more reasonable for *S* to believe *q* at *t* than it is for *S* to believe *p*.
+> *p* is *evident* for *S* at *t* =<sub>*df*</sub> (i) *p* is reasonable for *S* at *t*, and (ii) there is no proposition *q* such that it is more reasonable for *S* to believe *q* at *t* than it is for *S* to believe *p*.
 
 Chisholm maintained that there are logical relations among these concepts. Thus, for example, he said that if something is evident, then it is (at least) reasonable. A key necessary condition for knowing a proposition, according to Chisholm, was that the proposition be evident. In some of his early works, Chisholm analyzed knowledge as evident true belief. In subsequent works he modified this in response to the Gettier problem.
 
@@ -272,11 +273,11 @@ On one typical construal, it is assumed that an individual who exists here at th
 
 Chisholm imagines that Adam and Noah exist here in the actual world, *w*₁, and that each of them has his own collection of properties. He assumes (following *Genesis 5*) that Adam actually lives to the age of 930 years, whereas Noah lives to the age of 950 years. Chisholm asks us to imagine a nearby possible world in which Adam lives one more year, dying at age 931 instead of 930, and in which Noah lives one year less, dying at age 949 instead of 950. By imagining further similar one year alterations in life-span, we finally reach a possible world in which Adam lives to the age of 950 and Noah lives to the age of 930. Thus, in that world Adam and Noah have “swapped ages”. In that world Adam has the age that Noah has in *w*₁, and Noah has the age that Adam has in *w*₁.
 
-Chisholm then continues by imagining a series of worlds in which Adam and Noah gradually swap letters in their names. This series ends with a world in which they have “swapped names” altogether. In that world, Adam is called ‘Noah’, and Noah is called ‘Adam’.[^note-5] Going still further, Chisholm imagines a world, *w*_{*n*}, in which Adam and Noah have swapped all their qualitative properties, so that in *w*_{*n*} Adam has all the properties that Noah has in *w*₁, and Noah has all the properties that Adam has in *w*₁. Then Chisholm asks a series of tough questions:
+Chisholm then continues by imagining a series of worlds in which Adam and Noah gradually swap letters in their names. This series ends with a world in which they have “swapped names” altogether. In that world, Adam is called ‘Noah’, and Noah is called ‘Adam’.[^note-5] Going still further, Chisholm imagines a world, *w*<sub>*n*</sub>, in which Adam and Noah have swapped all their qualitative properties, so that in *w*<sub>*n*</sub> Adam has all the properties that Noah has in *w*₁, and Noah has all the properties that Adam has in *w*₁. Then Chisholm asks a series of tough questions:
 
-Should we say of the Adam of *w*_{*n*} that he is identical with the Noah of *w*₁ and should we say of the Noah of *w*_{*n*} that he is identical with the Adam of *w*₁? In other words, is there an *x* such that *x* is Adam in *w*₁ and *x* is Noah in *w*_{*n*}, and is there a *y* such that *y* is Noah in *w*₁ and *y* is Adam in *w*_{*n*}? And how are we to decide? … aren’t the two Adams, the two Noahs, and the two worlds indiscernible? Could God possibly have had a sufficient reason for creating *w*₁ instead of *w*_{*n*}? (3–4)
+Should we say of the Adam of *w*<sub>*n*</sub> that he is identical with the Noah of *w*₁ and should we say of the Noah of *w*<sub>*n*</sub> that he is identical with the Adam of *w*₁? In other words, is there an *x* such that *x* is Adam in *w*₁ and *x* is Noah in *w*<sub>*n*</sub>, and is there a *y* such that *y* is Noah in *w*₁ and *y* is Adam in *w*<sub>*n*</sub>? And how are we to decide? … aren’t the two Adams, the two Noahs, and the two worlds indiscernible? Could God possibly have had a sufficient reason for creating *w*₁ instead of *w*<sub>*n*</sub>? (3–4)
 
-Chisholm extends the example. He points out that what has happened to Adam and Noah could happen to anyone. Let us say that a person’s “role” in a world is defined by the set of qualitative properties he has there. We can say that a possible world, *w*_{*s*}, is a “role swapping world” of the actual world, *w*₁, just in case the roles being played in *w*_{*s*} are precisely the same as the roles being played in *w*₁, but at least some of those roles are being played in *w*_{*s*} by someone other than the person who plays the role in *w*₁. Role swapping worlds will therefore be indiscernible from each other and from the actual world except for the bare identities of the individuals playing the roles. Chisholm says:
+Chisholm extends the example. He points out that what has happened to Adam and Noah could happen to anyone. Let us say that a person’s “role” in a world is defined by the set of qualitative properties he has there. We can say that a possible world, *w*<sub>*s*</sub>, is a “role swapping world” of the actual world, *w*₁, just in case the roles being played in *w*<sub>*s*</sub> are precisely the same as the roles being played in *w*₁, but at least some of those roles are being played in *w*<sub>*s*</sub> by someone other than the person who plays the role in *w*₁. Role swapping worlds will therefore be indiscernible from each other and from the actual world except for the bare identities of the individuals playing the roles. Chisholm says:
 
 > … there may be good ground for the existentialist’s *angst*; since, it would seem, God could have had no sufficient reason for choosing the world in which you play your present role instead of one in which you play mine. (4)
 
@@ -364,7 +365,7 @@ In a couple of papers, Chisholm tried to show how the central concepts of axiolo
 
 In “The Ethics of Requirement”, Chisholm uses ‘*pRq*’ to abbreviate ‘*p* would require *q*’. The relevant concept of requirement is operative in the statement ‘If I were to promise to meet you for lunch that would require my meeting you for lunch.’ An actual requirement for *q* comes into being when *q* is required by something, *p*, *and p actually occurs*. Thus, if I actually did promise to meet you for lunch, then there is a requirement that I show up. But even if actual, the requirement is defeasible. It may be overridden. When an action is actually required in this way, it counts at least as a prima facie obligation. If I meet an injured stranger on the way to lunch, and I alone am qualified to tend to his injuries, then this further state of affairs overrides my prima facie obligation to meet you for lunch. In light of this, Chisholm defines all-in, or all things considered, obligation as non-overridden requirement. In other words:
 
-> *q* is all things considered obligatory =_{*df*}
+> *q* is all things considered obligatory =<sub>*df*</sub>
 >     ∃*p*(*pRq* & *p* occurs & ~∃*s*(*s* occurs & ~((*p*&*s*)*Rq*)))
 
 This concept of obligation is not restricted to actions. It is a concept of the “ought to be”. In order to explain the “ought to do”, Chisholm introduces another operator, ‘*A*’. ‘*Ap*’ expresses the idea that a person *S* *succeeds in bringing about* the state of affairs *p*. Making use this further expression, Chisholm defines the ought to do by saying that the statement that *S* ought to bring about some state of affairs *p* just means *OAp*.
@@ -377,7 +378,7 @@ In addition, Chisholm attempts to apply his conceptual scheme to some other long
 
 Chisholm proposes to explain this by saying that a certain action is supererogatory when its “object” absolutely ought to be, but its agent is neither obligated to bring it about nor to refrain from bringing it about. He uses ‘*PAq*’ to abbreviate ‘*S* is permitted to bring about *q*’, where permission is understood to be the absence of obligation to refrain:
 
-> *S*’s doing *q* is supererogatory =_{*df*} *Oq* & *P*~*Aq* & *PAq*
+> *S*’s doing *q* is supererogatory =<sub>*df*</sub> *Oq* & *P*~*Aq* & *PAq*
 
 In subsequent papers, Chisholm made further claims about the usefulness of his concept of requirement.
 
@@ -434,7 +435,7 @@ No list of Chisholm’s contributions to ethics could be complete without mentio
 #### Cited Books by Chisholm
 
 | [PPS] | *Perceiving: A Philosophical Study*, Ithaca: Cornell University Press, 1957 |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------- |
 | [TK1] | *Theory of knowledge*, Englewood Cliffs, N.J.: Prentice Hall, 1ˢᵗ edition, 1966; 2ⁿᵈ edition, 1977 [TK2]; 3rd edition 1989 [TK3]. |
 | [P&O] | *Person and Object: A Metaphysical Study*, La Salle, IL: Open Court, 1976. |
 | [FP] | *The First Person: An Essay on Reference and Intentionality*, Minneapolis: University of Minnesota Press, 1981. |
@@ -450,7 +451,7 @@ No list of Chisholm’s contributions to ethics could be complete without mentio
 #### Collections
 
 | [A&M] | *Analysis and Metaphysics: Essays in Honor of Roderick Chisholm*, (Philosophical Studies Series in Philosophy: Volume 4), Keith Lehrer (ed.), Dordrecht: D. Reidel Publishing Company, 1975. |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [RMCp] | *Roderick M. Chisholm* (Profiles: Volume 7), Radu J. Bogdan (ed.), Dordrecht: D. Reidel Publishing Company, 1986. |
 | [EPRMC] | *Essays on the Philosophy of Roderick M. Chisholm*, Ernest Sosa (ed.), Amsterdam: Grazer Philosophische Studien, (Volumes 7–8) 1979. |
 | [LLP] | *The Philosophy of Roderick M. Chisholm* (The Library of Living Philosophers: Volume 25), Lewis Edwin Hahn (ed.), Chicago, La Salle: Open Court, 1997. |
@@ -460,22 +461,18 @@ No list of Chisholm’s contributions to ethics could be complete without mentio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chisholm). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/chisholm/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=chisholm&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/chisholm/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chisholm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chisholm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chisholm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chisholm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Legum, R. 2021, “[>Roderick M. Chisholm: Epistemology](https://iep.utm.edu/roderick-chisholm-epistemology/),” entry in the *Internet Encyclopedia of Philosophy*.
-- McCain, K., 2014, “[Problem of the Criterion](https://iep.utm.edu/problem-of-the-criterion/),” entry in the *Internet Encyclopedia of Philosophy*.
-- [Banquet Address for the Chisholm Memorial Conference](http://www-unix.oit.umass.edu/~ffeldman/ChisholmMemorial.htm), by Fred Feldman.
-- [The Philosophical Lexicon](http://luigigobbi.com/philosophicallexicon.htm)
+* Legum, R. 2021, “[>Roderick M. Chisholm: Epistemology](https://iep.utm.edu/roderick-chisholm-epistemology/),” entry in the *Internet Encyclopedia of Philosophy*.
+* McCain, K., 2014, “[Problem of the Criterion](https://iep.utm.edu/problem-of-the-criterion/),” entry in the *Internet Encyclopedia of Philosophy*.
+* [Banquet Address for the Chisholm Memorial Conference](http://www-unix.oit.umass.edu/~ffeldman/ChisholmMemorial.htm), by Fred Feldman.
+* [The Philosophical Lexicon](http://luigigobbi.com/philosophicallexicon.htm)
 
 ## Related Entries
 
-Brentano, Franz | categories | epistemology | epistemology: naturalism in | events | free will | identity: over time | identity: transworld | intentionality | logic: deontic | perception: the problem of | self-knowledge | sense data | value: intrinsic vs. extrinsic
+[Brentano, Franz](../b/brentano.md) | [categories](../c/categories.md) | [epistemology](../e/epistemology.md) | [epistemology: naturalism in](../e/epistemology-naturalized.md) | [events](../e/events.md) | [free will](../f/freewill.md) | [identity: over time](../i/identity-time.md) | [identity: transworld](../i/identity-transworld.md) | [intentionality](../i/intentionality.md) | [logic: deontic](../l/logic-deontic.md) | [perception: the problem of](../p/perception-problem.md) | [self-knowledge](../s/self-knowledge.md) | [sense data](../s/sense-data.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md)
 
 ## Notes（原文脚注）
 
@@ -559,7 +556,7 @@ Brentano, Franz | categories | epistemology | epistemology: naturalism in | even
 
 [^lewis-1986]: Lewis, D., 1986, *On the Plurality of Worlds*, Oxford: Blackwell.
 
-[^mackie-2008]: Mackie, P., 2008, “Transworld Identity,” *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/identity-transworld/](https://plato.stanford.edu/archives/fall2008/entries/identity-transworld/)>.
+[^mackie-2008]: Mackie, P., 2008, “Transworld Identity,” *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/identity-transworld/](../i/identity-transworld.md)>.
 
 [^parfit-1971]: Parfit, D., 1971, “Personal Identity,” *The Philosophical Review*, 80(1): 3–27.
 

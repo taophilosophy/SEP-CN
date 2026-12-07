@@ -2,13 +2,13 @@
 
 > （《church》词条补充材料，源：plato.stanford.edu/entries/church/supplementD.html）
 
-#### Supplement to Alonzo Church
+## Supplement to Alonzo Church
 
 ## D. The λ-Calculus and Type Theory
 
-- D.1 Church’s Lambda Calculus
-- D.2 Church’s Simple Theory of Types
-- D.3 The Ramified Theory of Types
+* D.1 Church’s Lambda Calculus
+* D.2 Church’s Simple Theory of Types
+* D.3 The Ramified Theory of Types
 
 ### D.1 Church’s Lambda Calculus
 
@@ -74,9 +74,9 @@ The elegance of the notation as a means for representing functions is obvious. T
 
 λ-abstracts are governed by three rules of inference:
 
-- *α*-conversion: alphabetic changes of bound variables
-- λ-contraction: an occurrence of $\ulcorner \lambda \alpha \hdot \Psi\alpha \beta\urcorner$ within a formula is replaced with one of $\Psi\beta$
-- λ-expansion: an occurrence of $\Psi\beta$ within a formula is replaced with one of $\ulcorner \lambda \alpha \hdot \Psi\alpha \beta\urcorner$.
+* *α*-conversion: alphabetic changes of bound variables
+* λ-contraction: an occurrence of $\ulcorner \lambda \alpha \hdot \Psi\alpha \beta\urcorner$ within a formula is replaced with one of $\Psi\beta$
+* λ-expansion: an occurrence of $\Psi\beta$ within a formula is replaced with one of $\ulcorner \lambda \alpha \hdot \Psi\alpha \beta\urcorner$.
 
 Regarding the last two rules, it is required that Ψβ be the result of uniformly substituting free occurrences of *β* for free occurrences of α throughout Ψα. These two rules are together known as “λ-conversion” (although “λ-contraction” is sometimes known as “*β*-reduction” or “λ-concretion” and “*α*-conversion” is sometimes known as “*α*-reduction”.) For example, from
 
@@ -100,8 +100,8 @@ The above rule of alpha-conversion already allows that two distinct expressions�
 
 However, the following are special cases of λ-contraction and expansion respectively, if Ψ is a monadic predicate or function symbol not containing any free occurrence of α:
 
-- eta-contraction: an occurrence of $\ulcorner \lambda \alpha \hdot \Psi\alpha \urcorner$ within a formula can be replaced by one of $\Psi\alpha$
-- eta-expansion: an occurrence of $\Psi\alpha$ within a formula can be replaced by one of $\ulcorner \lambda \alpha \hdot \Psi\alpha \urcorner$.
+* eta-contraction: an occurrence of $\ulcorner \lambda \alpha \hdot \Psi\alpha \urcorner$ within a formula can be replaced by one of $\Psi\alpha$
+* eta-expansion: an occurrence of $\Psi\alpha$ within a formula can be replaced by one of $\ulcorner \lambda \alpha \hdot \Psi\alpha \urcorner$.
 
 If we allow eta-contraction as a special case of λ-contraction, then we *can* infer “$\lambda x \hdot x$” from “$\hhdot \lambda y \hdot \lambda x \hdot x y$”. More generally, the theory becomes extensional because two closed expressions in normal form are distinct iff they designate functions that give different values for some argument and so have distinct graphs. Computable functions with the same graph are no longer distinct. For more information, see Hindley and Seldin (2008: ch. 7).
 
@@ -143,7 +143,7 @@ $$\begin{align} S(0) & = S(\lambda f \hdot \lambda x \hdot x)\\ & = (\lambda y\h
 
 As Church remarks, this identification of the natural numbers with certain functions is allowable because the functions form a progression. Moreover, the arithmetical operations can also be represented in the λ-calculus (Church 1941 [BE: 220]).
 
-For further discussion of Church’s untyped λ-calculus see section 5. (See also Kleene [1981] as well as the entry on the lambda calculus and the section on λ-definability in the entry on Turing Machines.)
+For further discussion of Church’s untyped λ-calculus see section 5. (See also Kleene [1981] as well as the entry on the [lambda calculus](../l/lambda-calculus.md) and the [section on λ-definability in the entry on Turing Machines](../t/turing-machine.md).)
 
 ### D.2 Church’s Simple Theory of Types
 
@@ -159,9 +159,9 @@ According to STT, well-formed expressions are limited to:
 
 As a result of these restrictions, in STT there is no type of expressions δ formed only from expressions of type δ. It follows that $R$—“$\lambda F \hhdot \neg F \hdot F$”, i.e., “$\lambda F(\neg F[F])$”—is not well formed, and so that Russell’s paradox cannot arise.
 
-Church himself did not pursue the investigation of his STT in great depth, but two remarkable students of his did: Leon Henkin and Peter Andrews. Henkin developed what is now understood to be the model theory for higher order logic. He introduced the distinction between standard and non-standard models of STT and proved a completeness theorem for validity defined in terms of non-standard models; although, as a consequence of the incompleteness theorems, no such theorem is possible for validity defined in terms of standard models (see the entry on Church’s type theory for some details). Andrews first turned his attention to extending STT to transfinite types, which allows for a more uniform development of number and cardinality than in STT with only finite types; he then developed the proof theory of STT with an emphasis on automated reasoning. STT has inspired a lot of work on automation as well as on the application of STT to natural language semantics, mathematics and computer science, which is described in the entry on Church’s type theory. (By the way, Church [1960, 1962a] also made important contributions to the theory of finite automata.)
+Church himself did not pursue the investigation of his STT in great depth, but two remarkable students of his did: Leon Henkin and Peter Andrews. Henkin developed what is now understood to be the model theory for higher order logic. He introduced the distinction between standard and non-standard models of STT and proved a completeness theorem for validity defined in terms of non-standard models; although, as a consequence of the incompleteness theorems, no such theorem is possible for validity defined in terms of standard models (see the entry on [Church’s type theory](../t/type-theory-church.md) for some details). Andrews first turned his attention to extending STT to transfinite types, which allows for a more uniform development of number and cardinality than in STT with only finite types; he then developed the proof theory of STT with an emphasis on automated reasoning. STT has inspired a lot of work on automation as well as on the application of STT to natural language semantics, mathematics and computer science, which is described in the entry on [Church’s type theory](../t/type-theory-church.md). (By the way, Church [1960, 1962a] also made important contributions to the theory of finite automata.)
 
-Regarding the denotational semantics for STT, this is considerably more straightforward than that of un-typed λ-calculi. See Andrews (1986), which contains a lot of information about STT, much of which is also contained in the entry on Church’s type theory.
+Regarding the denotational semantics for STT, this is considerably more straightforward than that of un-typed λ-calculi. See Andrews (1986), which contains a lot of information about STT, much of which is also contained in the entry on [Church’s type theory](../t/type-theory-church.md).
 
 The expressive power of STT raises an important issue that pertains to Church’s objection to logicism as an economical foundation for elementary arithmetic (an objection noted in section 5):
 
@@ -223,4 +223,4 @@ $$ \textrm{Hereditary}(F, R) \equiv_{\textit{df}} Fx \supset_x Rxy \supset_y Fy 
 
 Finally, there is the restriction that for a function expression to be well formed, the highest order of any expression in the *definiens* must be of an order directly lower than the level of the *definiendum*. While this does not prohibit our definition of “$\textrm{Hereditary}^{2/2}(F^{1/1}, R^{2/1})$”, it does prohibit using it in the aforementioned “impredicative” definition of “$x$ is a descendant$^{1/1}$”, since this function expression is of level 1. As will become clear in section 4.3 and section 4.4, the solutions to GA and RM emerge from the apparatus of ramified types.
 
-Crucially, if we drop the level indicators entirely, then the orders of a given function expression become simply the highest of the orders of its arguments. In that case, the orders become simple types, i.e., the “orders” of contemporary “first order” and “higher order” logic. The reason is that in first order logic, the highest of the orders of the variables (i.e., of “$x$” “$F$”, “$R$” etc.) is 1. Further, in second order logic, the highest of the orders of the variables (ranging over attributes of attributes such as *being hereditary*) is 2. Note that the resulting simple type theory in Church’s (1974b) is not formulated in a λ-calculus. (For more on Church’s formulation of RTT, see the entries on the notation for *Principia Mathematica* 5.2 and on *Principia Mathematica* 4.1.2.)
+Crucially, if we drop the level indicators entirely, then the orders of a given function expression become simply the highest of the orders of its arguments. In that case, the orders become simple types, i.e., the “orders” of contemporary “first order” and “higher order” logic. The reason is that in first order logic, the highest of the orders of the variables (i.e., of “$x$” “$F$”, “$R$” etc.) is 1. Further, in second order logic, the highest of the orders of the variables (ranging over attributes of attributes such as *being hereditary*) is 2. Note that the resulting simple type theory in Church’s (1974b) is not formulated in a λ-calculus. (For more on Church’s formulation of RTT, see the entries on [the notation for *Principia Mathematica* 5.2](../p/pm-notation.md) and on [*Principia Mathematica* 4.1.2](../p/principia-mathematica.md).)

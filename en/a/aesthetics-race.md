@@ -1,4 +1,5 @@
 # Aesthetics and Race
+
 **First published Tue Sep 22, 2026**
 
 *Roelofs, Monique*
@@ -195,26 +196,22 @@ While completeness is of course beyond the purview of this study, part of the en
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-race). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetics-race/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetics-race&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetics-race/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-race" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetics-race/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetics-race&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetics-race/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Black Archives](https://www.theblackarchives.nl/), organizes events, talks, and shows.
-- [Caliban’s Readings](https://caribbeanphilosophy.org/blog), blog of the Caribbean Philosophy Association, regularly engaging questions about art/culture and race.
-- [The 1619 Project](https://www.nytimes.com/interactive/2019/08/14/magazine/1619-america-slavery.html), New York Times series, conceived and led by Nikole Hannah-Jones. This initiative weaves Black art and aesthetics into an historically incisive account of US history aimed at forging conditions for social justice.
-- [The Latinx Research Center](https://lrc.berkeley.edu/), an interdisciplinary and transAmericas research hub, which showcases public programs, talks, and events.
-- [liquid blackness: journal of aesthetics and black studies](https://read.dukeupress.edu/liquid-blackness), open-access journal that engages the politics of aesthetic form across disciplines and other cultural practices.
-- [Race and Architecture: Studying the historical intersections of form and culture](https://raceandarchitecture.com/), lists events and publications.
-- [Transdisciplinary Aesthetics Foundation](https://transaestheticsfoundation.org/symposia/), organizes symposia.
-- [Vision & Justice](https://www.visionandjustice.org/), realizes conferences and showcases publications.
+* [The Black Archives](https://www.theblackarchives.nl/), organizes events, talks, and shows.
+* [Caliban’s Readings](https://caribbeanphilosophy.org/blog), blog of the Caribbean Philosophy Association, regularly engaging questions about art/culture and race.
+* [The 1619 Project](https://www.nytimes.com/interactive/2019/08/14/magazine/1619-america-slavery.html), New York Times series, conceived and led by Nikole Hannah-Jones. This initiative weaves Black art and aesthetics into an historically incisive account of US history aimed at forging conditions for social justice.
+* [The Latinx Research Center](https://lrc.berkeley.edu/), an interdisciplinary and transAmericas research hub, which showcases public programs, talks, and events.
+* [liquid blackness: journal of aesthetics and black studies](https://read.dukeupress.edu/liquid-blackness), open-access journal that engages the politics of aesthetic form across disciplines and other cultural practices.
+* [Race and Architecture: Studying the historical intersections of form and culture](https://raceandarchitecture.com/), lists events and publications.
+* [Transdisciplinary Aesthetics Foundation](https://transaestheticsfoundation.org/symposia/), organizes symposia.
+* [Vision & Justice](https://www.visionandjustice.org/), realizes conferences and showcases publications.
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetics, 19th Century Romantic | aesthetics, aesthetic judgment | aesthetics: in critical theory | aesthetics of the everyday | Africana philosophy, contemporary | beauty | colonialism | Cooper, Anna Julia | criticalphilosophy of race | critical theory | Dewey, John, aesthetics | Douglass, Frederick | Du Bois, W.E.B. | existentialism | Fanon, Frantz | feministphilosophy, approaches: continental philosophy | feminist philosophy,approaches: Latin American Feminism | feminist philosophy,interventions: aesthetics | feminist philosophy, interventions:political philosophy | feminist philosophy, topics: perspectives onthe body | feminist philosophy, topics: perspectives on the self | Hegel, Georg Wilhelm Friedrich: aesthetics | Hume, David: aesthetics | Kant, Immanuel: aesthetics and teleology | Latinx Philosophy | Locke, Alain LeRoy | négritude | race | Schiller, Friedrich |
+[aesthetic, concept of the](../a/aesthetic-concept.md) | aesthetics, 19th Century Romantic | aesthetics, aesthetic judgment | [aesthetics: in critical theory](../a/aesthetics-critical-theory.md) | [aesthetics of the everyday](../a/aesthetics-of-everyday.md) | Africana philosophy, contemporary | [beauty](../b/beauty.md) | [colonialism](../c/colonialism.md) | [Cooper, Anna Julia](../a/anna-julia-cooper.md) | criticalphilosophy of race | [critical theory](../c/critical-theory.md) | Dewey, John, aesthetics | [Douglass, Frederick](../f/frederick-douglass.md) | [Du Bois, W.E.B.](../d/dubois.md) | [existentialism](../e/existentialism.md) | [Fanon, Frantz](../f/frantz-fanon.md) | feministphilosophy, approaches: continental philosophy | feminist philosophy,approaches: Latin American Feminism | feminist philosophy,interventions: aesthetics | feminist philosophy, interventions:political philosophy | feminist philosophy, topics: perspectives onthe body | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [Hegel, Georg Wilhelm Friedrich: aesthetics](../h/hegel-aesthetics.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Latinx Philosophy](../l/latinx.md) | Locke, Alain LeRoy | négritude | race | Schiller, Friedrich |
 
 ### Acknowledgments
 

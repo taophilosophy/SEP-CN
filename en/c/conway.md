@@ -1,4 +1,5 @@
 # Lady Anne Conway
+
 **First published Thu Feb 13, 2003; substantive revision Mon Aug 4, 2025**
 
 *Hutton, Sarah*
@@ -7,7 +8,7 @@ Lady Anne Conway (nee Anne Finch) was one of a tiny minority of seventeenth-cent
 
 ## 1. Life
 
-Lady Anne Conway (née Finch) (1631–1679) was the posthumous daughter of Sir Heneage Finch and his second wife Elizabeth Cradock, widow of Sir John Bennet. She was born in London in 1631, and raised in the house now known as Kensington Palace, which then belonged to the Finch family. The youngest child in a large family, she was especially close to her half-brother, John Finch. Nothing is known of her education, though she was clearly well-read by the time she made the acquaintance of one of the Cambridge Platonists (see entry), Henry More (1614–1687). Of Anne Conway’s remarkable philosophical education, much more is known. Thanks to her brother, who was his pupil at Christ’s College, University of Cambridge, More agreed to give her instruction in philosophy. Since, as a woman, she was debarred from attending the university, he instructed her by letter. The few letters that survive from this early correspondence indicate that Cartesianism formed the basis of the course of instruction she followed. Thereafter, Anne Conway and More remained friends for the rest of her life. By this means she had a permanent link to intellectual life beyond the confines of her domestic situation.
+Lady Anne Conway (née Finch) (1631–1679) was the posthumous daughter of Sir Heneage Finch and his second wife Elizabeth Cradock, widow of Sir John Bennet. She was born in London in 1631, and raised in the house now known as Kensington Palace, which then belonged to the Finch family. The youngest child in a large family, she was especially close to her half-brother, John Finch. Nothing is known of her education, though she was clearly well-read by the time she made the acquaintance of one of the [Cambridge Platonists (see entry)](../c/cambridge-platonists.md), Henry More (1614–1687). Of Anne Conway’s remarkable philosophical education, much more is known. Thanks to her brother, who was his pupil at Christ’s College, University of Cambridge, More agreed to give her instruction in philosophy. Since, as a woman, she was debarred from attending the university, he instructed her by letter. The few letters that survive from this early correspondence indicate that Cartesianism formed the basis of the course of instruction she followed. Thereafter, Anne Conway and More remained friends for the rest of her life. By this means she had a permanent link to intellectual life beyond the confines of her domestic situation.
 
 In 1651 Anne Conway married Edward, third Viscount Conway, who was heir to estates in Warwickshire and County Antrim in Ireland. Their one child, Heneage, died in infancy. The Conway family possessed one of the finest private libraries of the period, and her husband appears to have encouraged his wife’s intellectual interests. However, from her teens she suffered from periodic bouts of illness, which became more acute and more frequent as she got older. It was as a result of a search for relief from this that she came into contact with the Flemish physician and philosopher, Francis Mercury van Helmont, son of the iatrochemist, Jan Baptiste van Helmont. During the last decade of her life, the younger Van Helmont lived in her household. It was through Van Helmont that Anne Conway was introduced to kabbalistic thought and to Quakerism. These encounters resulted in radical new departures for her: on the one hand, her study of the Jewish kabbalah contributed to her decisive break with the Cartesianism of her philosophical upbringing; on the other hand, her encounter with Van Helmont’s Quaker friends led to her conversion to Quakerism, shortly before she died in 1679.
 
@@ -61,19 +62,15 @@ As a female philosopher of the seventeenth century, Anne Conway is unusual by vi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conway). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/conway/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=conway&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/conway/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conway" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conway/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conway&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conway/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Project Vox: Conway (1631–1679)](http://projectvox.org/conway-1631-1679/) (web site with profiles of modern women philosophers, plus teaching materials)
+* [Project Vox: Conway (1631–1679)](http://projectvox.org/conway-1631-1679/) (web site with profiles of modern women philosophers, plus teaching materials)
 
 ## Related Entries
 
-Cambridge Platonists | Descartes, René | Hobbes, Thomas | Leibniz, Gottfried Wilhelm | More, Henry | Spinoza, Baruch
+[Cambridge Platonists](../c/cambridge-platonists.md) | [Descartes, René](../d/descartes.md) | [Hobbes, Thomas](../h/hobbes.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [More, Henry](../h/henry-more.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^conway-1690]: Conway, Anne, *Principia philosophiae antiquissimae et recentissimae de Deo, Christo et Creatura id est de materia et spiritu in genere*. Amsterdam, 1690.
 

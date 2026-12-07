@@ -2,7 +2,7 @@
 
 > （《causal-models》词条补充材料，源：plato.stanford.edu/entries/causal-models/topics.html）
 
-#### Supplement to Causal Models
+## Supplement to Causal Models
 
 ## Supplement 3. Further Topics in Causal Inference
 

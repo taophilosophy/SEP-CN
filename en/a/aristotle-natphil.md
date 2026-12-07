@@ -1,4 +1,5 @@
 # Aristotle’s Natural Philosophy
+
 **First published Fri May 26, 2006; substantive revision Mon Apr 24, 2023**
 
 *Bodnar, Istvan*
@@ -55,7 +56,7 @@ Second, the principle of causational synonymy is couched in terms which do not i
 
 Third, the principle of causational synonymy is restricted to substances at the end of *Metaphysics* 7.9,[^note-29] and in the first half of the same chapter the non-standard presence of some causally relevant forms may also be envisaged. Aristotle’s example there is the heat in motion, which produces heat in the body when the doctor rubs the patient in the appropriate manner. This heat in the motion can be the presence of an active potentiality in the motion which is able to elicit heat in the body, without heat being predicable of motion itself. But even if such non-inherential subsistence of properties is only hinted at, and not expressly envisaged in this passage (on a more detailed description the heat in motion is the active capacity of motion to produce heat in the skin of the patient—and in the skin of the doctor—which as far as the treatment is concerned enters into the inner recesses of the patient’s body, becoming heat in the body), some similar sort of presence is required in two large classes of cases: natural generations and artificial productions.
 
-Aristotle claims that in a chain of efficient causes, where the first element of the series acts through the intermediary of the other items, it is the first member in the causal chain, rather than the intermediaries, which is the moving cause (*Physics* 8.5, 257a10–12). Then, both in cases of natural generation and artificial production, it is only this first efficient cause which has to satisfy the requirement of synonymous causation. Aristotle’s prime example, that human generates human, is also such a case. Here, the causal efficacy of the paternal human form is transmitted through the generative potentialities of the semen of the father. The semen, however, although it acts as an efficient cause in the process of the formation of the embryo, is not a human; it does not possess the form it transmits in the same way as the male parent does. Aristotle’s discussion makes it clear that this is not an isolated instance of an exception from the general principle. He compares the case to the activity of a craftsman, where the form of the product of the artistic production is in the soul of the craftsman, and then through the motions of the instruments this form can get imposed on the material manufactured into an artefact. The instruments and their motions are efficient causes of the process, but they do not contain the form in the same way as the soul of the craftsman (*On the generation of animals* 730b14–23 and 740b25–29, for further discussion see the entry on Aristotle’s biology).[^note-30]
+Aristotle claims that in a chain of efficient causes, where the first element of the series acts through the intermediary of the other items, it is the first member in the causal chain, rather than the intermediaries, which is the moving cause (*Physics* 8.5, 257a10–12). Then, both in cases of natural generation and artificial production, it is only this first efficient cause which has to satisfy the requirement of synonymous causation. Aristotle’s prime example, that human generates human, is also such a case. Here, the causal efficacy of the paternal human form is transmitted through the generative potentialities of the semen of the father. The semen, however, although it acts as an efficient cause in the process of the formation of the embryo, is not a human; it does not possess the form it transmits in the same way as the male parent does. Aristotle’s discussion makes it clear that this is not an isolated instance of an exception from the general principle. He compares the case to the activity of a craftsman, where the form of the product of the artistic production is in the soul of the craftsman, and then through the motions of the instruments this form can get imposed on the material manufactured into an artefact. The instruments and their motions are efficient causes of the process, but they do not contain the form in the same way as the soul of the craftsman (*On the generation of animals* 730b14–23 and 740b25–29, for further discussion see the entry on [Aristotle’s biology](../a/aristotle-biology.md)).[^note-30]
 
 All these restrictions notwithstanding, Aristotle can claim that the principle of causational synonymy remains universally valid. This is so, because all the three restrictions above specify cases where Aristotle can claim that a preceding, more prominent cause has already satisfied the requirement: in the case of second actualities the first actuality was called into existence by a synonymous cause in the first place; locomotions, qualitative and quantitative changes, even if not caused by a synonymous entity, can be part of a larger pattern of causation, in which a substance is caused by a substance of the same kind; and causal chains producing substances can be claimed to start out invariably from synonymous substances.
 
@@ -99,36 +100,36 @@ All this testifies to the exceptional status of the first movement, and behind i
 
 ## Glossary of Aristotelian terms
 
-- action: *poiein*
-- activity: *praxis*
-- actuality: *energeia* or *entelecheia*
-- art, craft: *technê*
-- capacity: *dunamis*
-- cause: *aitia* or *aition*
-- change: *kinêsis* or *metabolê* to effect change or motion: *kinein* to undergo change or motion: *kineisthai* qualitative change: *alloiôsis* quantitative changes—growth: *auxêsis;* decay: *phthisis* locomotion: *phora*
-- to come to be: *gignesthai*
-- coming to be: *genesis*
-- force: *bia* forced: *biâi*
-- form: *eidos* or *morphê*
-- in so far as: *hêi*
-- genus, kind: *genos*
-- goal: *telos*
-- kind, species: *eidos*
-- known, knowable: *gnôrimon* more known, more knowable: *gnôrimôteron*
-- matter: *hulê*
-- magnitude: *megethos*
-- motion: *kinêsis*
-- nature: *phusis* natural: *phusikos, phusei* according to nature: *kata phusin* contrary to nature: *para phusin*
-- passion: *paschein*
-- to perish: *phtheirein*
-- perishing: *phthora*
-- place: *pou* (as one of the categories, literally: where) or *topos*
-- potentiality: *dunamis*
-- power: *dunamis*
-- quality: *poion*
-- quantity: *poson*
-- substance: *ousia*
-- time: *pote* (as one of the categories, literally: when) or *chronos*
+* action: *poiein*
+* activity: *praxis*
+* actuality: *energeia* or *entelecheia*
+* art, craft: *technê*
+* capacity: *dunamis*
+* cause: *aitia* or *aition*
+* change: *kinêsis* or *metabolê* to effect change or motion: *kinein* to undergo change or motion: *kineisthai* qualitative change: *alloiôsis* quantitative changes—growth: *auxêsis;* decay: *phthisis* locomotion: *phora*
+* to come to be: *gignesthai*
+* coming to be: *genesis*
+* force: *bia* forced: *biâi*
+* form: *eidos* or *morphê*
+* in so far as: *hêi*
+* genus, kind: *genos*
+* goal: *telos*
+* kind, species: *eidos*
+* known, knowable: *gnôrimon* more known, more knowable: *gnôrimôteron*
+* matter: *hulê*
+* magnitude: *megethos*
+* motion: *kinêsis*
+* nature: *phusis* natural: *phusikos, phusei* according to nature: *kata phusin* contrary to nature: *para phusin*
+* passion: *paschein*
+* to perish: *phtheirein*
+* perishing: *phthora*
+* place: *pou* (as one of the categories, literally: where) or *topos*
+* potentiality: *dunamis*
+* power: *dunamis*
+* quality: *poion*
+* quantity: *poson*
+* substance: *ousia*
+* time: *pote* (as one of the categories, literally: when) or *chronos*
 
 ## References（引用注释）
 
@@ -140,20 +141,16 @@ All this testifies to the exceptional status of the first movement, and behind i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-natphil). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-natphil/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-natphil&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-natphil/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-natphil" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-natphil/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-natphil&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-natphil/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Let’s Get Physical: Aristotle’s Natural Philosophy](http://www.historyofphilosophy.net/aristotle-physics/), a podcast by Peter Adamson (Philosophy, Kings College London).
-- [Richard Sorabji on Time and Eternity in Aristotle](http://www.historyofphilosophy.net/aristotle-sorabji/), a podcast, Peter Adamson talks with Richard Sorabji.
+* [Let’s Get Physical: Aristotle’s Natural Philosophy](http://www.historyofphilosophy.net/aristotle-physics/), a podcast by Peter Adamson (Philosophy, Kings College London).
+* [Richard Sorabji on Time and Eternity in Aristotle](http://www.historyofphilosophy.net/aristotle-sorabji/), a podcast, Peter Adamson talks with Richard Sorabji.
 
 ## Related Entries
 
-Aristotle, General Topics: biology | Aristotle, General Topics: logic | Aristotle, General Topics: metaphysics | Aristotle, General Topics: psychology | Aristotle, Special Topics: causality | Aristotle, Special Topics: on non-contradiction
+[Aristotle, General Topics: biology](../a/aristotle-biology.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Aristotle, Special Topics: causality](../a/aristotle-causality.md) | [Aristotle, Special Topics: on non-contradiction](../a/aristotle-noncontradiction.md)
 
 ## Notes（原文脚注）
 
@@ -165,9 +162,9 @@ We should note nevertheless that even if only later editors joined the two discu
 
 [^note-2]: *De caelo* contains two inquiries: the first two books discuss the problems of nature in the celestial domain, bks. 3 and 4 contain a discussion about the four sublunary elements.
 
-[^note-3]: Biology, and psychology (with the exception of the account of the intellect) are parts of physics. See the entries on Aristotle’s biology and Aristotle’s psychology
+[^note-3]: Biology, and psychology (with the exception of the account of the intellect) are parts of physics. See the entries on [Aristotle’s biology](../a/aristotle-biology.md) and [Aristotle’s psychology](../a/aristotle-psychology.md)
 
-[^note-4]: *Aitia* and *aition* are distinguished by e.g. Chrysippus: the *aition* is a concrete object bearing causal responsibility, whereas the *aitia* is the account about the causal role of this cause. This distinction of concrete efficacy, and the account about this efficacy is not present in Aristotle. See the entry Aristotle on causality.
+[^note-4]: *Aitia* and *aition* are distinguished by e.g. Chrysippus: the *aition* is a concrete object bearing causal responsibility, whereas the *aitia* is the account about the causal role of this cause. This distinction of concrete efficacy, and the account about this efficacy is not present in Aristotle. See the entry [Aristotle on causality](../a/aristotle-causality.md).
 
 [^note-5]: However, this matter-form complexity can reappear within the form itself, for further discussion see the section on Matter-involving forms in the entry on form vs. matter.
 
@@ -221,7 +218,7 @@ Two considerations need to be stressed at this juncture. First, the designation 
 
 [^note-29]: Cf. *Metaphysics* 12.3, 1070a4–5, announcing the principle of synonymy about substantial items only, and *De generatione et corruptione* 1.5, 320b17–21, where the principle of causal synonymy is relaxed to the almost non-committal requirement that in some cases it is an entity in actuality of the same sort or of the same kind as the effect which is causally efficacious, whereas in other cases the cause is an actuality, but not an entity of the same kind as the effect. Aristotle’s example for the latter is the process effecting rigidity: this does not require a cause which would be rigid in actuality. (This is basically how Philoponus understands this remark in his commentary on *On Generation and Corruption*, 83,27–84,8, see Philoponus 1997, p. 115 and p. 175 n. 302 with Sorabji’s Preface on pp. vii f.)[^philoponus-1997] Note, furthermore, that the example is removed from the text by Joachim. The text without the example, then, can also be understood as introducing a distinction of causal types—one, entities of the same kind as their effects, the other the causally salient factors or characteristics of such causes, e.g., their forms. These are not the same kind of entities as their effects, but they are actualities nevertheless, so Code 2004, p. 17, n. 22.)
 
-[^note-30]: Moreover, another cluster of cases where form is transmitted—the transmission of sensible form through the medium in the process of perception—may also conform to this pattern. Colour effects a change in (“moves”) the transparent medium, and in turn the medium effects a change in the sense-organ. As a result of this process the form of the object of sensation (without its matter) is transmitted to the sense. Note that this account does not necessarily require that the perceptible form needs to be present in the medium in the same way as it is present in the object of sense or in the sense-organ (the relationship between these latter two modes of the existence of the perceptible form is a further issue of contention, see Section 6 (Perception) of the entry on Aristotle: Psychology).
+[^note-30]: Moreover, another cluster of cases where form is transmitted—the transmission of sensible form through the medium in the process of perception—may also conform to this pattern. Colour effects a change in (“moves”) the transparent medium, and in turn the medium effects a change in the sense-organ. As a result of this process the form of the object of sensation (without its matter) is transmitted to the sense. Note that this account does not necessarily require that the perceptible form needs to be present in the medium in the same way as it is present in the object of sense or in the sense-organ (the relationship between these latter two modes of the existence of the perceptible form is a further issue of contention, see Section 6 (Perception) of the entry on [Aristotle: Psychology](../a/aristotle-psychology.md)).
 
 [^note-31]: Aristotle can refer to the causally operative form in the mind of the craftsman as identical to the form of the emerging artificial object, but this is clearly a partial description only (*Metaphysics* 7.7, 1032b11–14, *Metaphysics* 12.4, 1070b33 and *Metaphysics* 12.10, 1075b10): the form of the object in the craftsman’s mind is not just a blueprint. This is the craft itself, which in its different applications can be operative in the construction of different buildings, or in the treatment of different ailments of different patients. Hence it needs to include all the relevant information of the rules of the trade how to effect this particular form in the matter. (See further *Physics* 2.1, 193b12–17 for a contrast between natural generation, where a human begets a human, and artificial production, where although cause and effect are of the same form, what is produced by, e.g., medical art in such processes is health, and not another instance of medical art.)
 
@@ -229,9 +226,9 @@ Two considerations need to be stressed at this juncture. First, the designation 
 
 [^note-33]: Generation involves the other kinds of change according to *Metaphysics* 9.1, 1042b3–5. Aristotle stresses (*Physics* 8.7, 260b30–261a7) that these considerations are not refuted by the fact that in the individual history of each entity generation necessarily precedes any locomotion performed by the entity, or furthermore by the fact that living beings undergo qualitative and quantitative changes before they could possess their specific form of locomotion. What comes in the individual history last can be the most fundamental form of change, similarly to the claim that the fully developed living being in actuality is causally prior to all the imperfect stages in the actual generation of the member of a species (see Peramatzis 2011)[^peramatzis-2011].
 
-[^note-34]: For this Aristotle relies on a principle of modal plenitude: whatever is always possible, needs to be actualised at one point of the history of the world. (See also the entry Aristotle: Logic.) This principle is discussed in detail in *De caelo* 1.12, at the end of a book arguing for the thesis that the eternal heavens need to be composed of a special celestial stuff, which is exempt from coming to be, perishing or change, and performs the celestial revolutions as its natural motion. See further *Metaphysics* 9.4.
+[^note-34]: For this Aristotle relies on a principle of modal plenitude: whatever is always possible, needs to be actualised at one point of the history of the world. (See also the entry [Aristotle: Logic](../a/aristotle-logic.md).) This principle is discussed in detail in *De caelo* 1.12, at the end of a book arguing for the thesis that the eternal heavens need to be composed of a special celestial stuff, which is exempt from coming to be, perishing or change, and performs the celestial revolutions as its natural motion. See further *Metaphysics* 9.4.
 
-[^note-35]: For the discussion of the introduction of unmoved movers see the next Section. In *Metaphysics* 12.8, Aristotle opts for both the uniqueness and the plurality of the unmoved celestial movers. Each celestial sphere possesses the unmoved mover of its own—presumably as the object of its striving, see *Metaphysics* 12.7—whereas the mover of the outermost celestial sphere—the one which carries with its diurnal rotation the fixed stars—being the first of the series of unmoved movers also guarantees the unity and uniqueness of the universe. (On rhe issue of the unification of the world see the section on Theology in the entry Aristotle’s metaphysics.)
+[^note-35]: For the discussion of the introduction of unmoved movers see the next Section. In *Metaphysics* 12.8, Aristotle opts for both the uniqueness and the plurality of the unmoved celestial movers. Each celestial sphere possesses the unmoved mover of its own—presumably as the object of its striving, see *Metaphysics* 12.7—whereas the mover of the outermost celestial sphere—the one which carries with its diurnal rotation the fixed stars—being the first of the series of unmoved movers also guarantees the unity and uniqueness of the universe. (On rhe issue of the unification of the world see the section on Theology in the entry [Aristotle’s metaphysics](../a/aristotle-metaphysics.md).)
 
 [^note-36]: The serial infinity in the case of humans is asserted at *Physics* 3.6, 206a25–27, alongside with the serial infinity of time or of successive divisions of magnitudes.
 

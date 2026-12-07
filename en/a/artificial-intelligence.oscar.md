@@ -2,7 +2,7 @@
 
 > （《artificial-intelligence》词条补充材料，源：plato.stanford.edu/entries/artificial-intelligence/oscar.html）
 
-#### Supplement to Artificial Intelligence
+## Supplement to Artificial Intelligence
 
 ## The OSCAR Project
 
@@ -24,7 +24,7 @@ In this case we have equally strong support for each $p_i$ and each $\lnot p_i$,
 
 Recall Pollock’s insistence upon the *implementability* of theories of rationality. The neat thing is that OSCAR allows us to implement collective defeat – indeed, though we will not go that far here, we can even implement in OSCAR the solution to LP (and the paradox of the preface as well, as Pollock (1995) shows). These particular implementations are too detailed and technical to present in the present venue. But we can show here the use of OSCAR to solve, in natural-deductive form, some simple problems in deductive logic that philosophers give students in introductory philosophy and logic. Let’s start by giving OSCAR this problem: $ \{ (p\rightarrow q), (q \lor s) \rightarrow r \} \vdash p \rightarrow r $ The reader will be spared the details concerning how this query is encoded and supplied to OSCAR, and so on. We move directly to what OSCAR instantly returns in response to the query:
 
-```
+```text
 ===========================================================================
 ARGUMENT #1
 This is an undefeated argument of strength 1.0 for:
@@ -48,7 +48,7 @@ Notice how nice this output is: it conforms to the kind of natural deduction rou
 
 Using quantifier shift, OSCAR produces the following as a solution, in less than a tenth of a second.
 
-```
+```text
 ===========================================================================
 ARGUMENT #1
 This is a deductive argument for:
@@ -76,7 +76,6 @@ First, certainly expressivity is a problem for OSCAR. Can OSCAR handle reasoning
 A second, and not unrelated, concern, is that while Pollock’s method of finding rigorous innovation by striving to build a system capable of handling paradoxes is fruitful (and doubtless especially congenial to philosophers), the fact is that he has so far based his work on *simple* paradoxes and puzzles. Can OSCAR handle more difficult paradoxes? It would be nice, for example, if OSCAR could automatically find a solution to Newcomb’s Paradox (NP) (Nozick 1970). As some readers will know, this paradox involves constructions (e.g., backtracking conditionals) quite beyond first-order logic. In addition, there are now *infinitary* paradoxes in the literature (e.g., see Bringsjord & van Heuveln 2003), and it’s hard to see how OSCAR could be used to even represent the key parts of these paradoxes. Since some humans dissect and discuss NP and infinitary paradoxes (etc.) in connection with various more expressive logics, humans would appear to be functioning as artilects beyond the reach of at least the current version of OSCAR.
 
 On the other hand, part of the reason for including coverage herein of OSCAR-based AI work is that such a direction, with roots in argument-based epistemology that runs back to the 1950s, the same time modern AI started up (recall that the 1956 Dartmouth conference was held in 1956), promises to continue to provide a fruitful approach into the future. Evidence for this can be found in the form of Pollock’s (2006) *Thinking about Acting: Logical Foundations for Rational Decision Making*, a philosophically sophisticated AI-relevant investigation of planning and rational decision-making for resource-bounded agents. Unfortunately, AI and philosophy lost Pollock prematurely, and after his passing, OSCAR went into a period of quiet stasis. Fortunately, the system has been resurrected by Kevin O’Neill, and can be obtained at [OSCAR, Rensselaer Artificial Intelligence and Reasoning Laboratory (RAIR)](https://rair.cogsci.rpi.edu/projects/automated-reasoners/oscar). Moreover, initial experiments with OSCAR in the area of AI planning indicate a bright future (initial results can be found at [Initial Explorations [RAIR]](https://rair.cogsci.rpi.edu/sep_oscar/)).
-
 
 ## Notes（原文脚注，引自主文）
 

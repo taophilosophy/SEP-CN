@@ -1,4 +1,5 @@
 # Anarchism
+
 **First published Tue Oct 3, 2017; substantive revision Thu Dec 4, 2025**
 
 *Fiala, Andrew*
@@ -315,21 +316,17 @@ Let’s conclude by considering some standard objections to anarchism and typica
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anarchism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anarchism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anarchism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/anarchism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anarchism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anarchism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anarchism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anarchism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Anarchist Library](https://theanarchistlibrary.org/)
-- [Oxford Bibliographies: Philosophical Anarchism](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0194.xml)
-- [Marxist Internet Archive](https://www.marxists.org/)
+* [The Anarchist Library](https://theanarchistlibrary.org/)
+* [Oxford Bibliographies: Philosophical Anarchism](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0194.xml)
+* [Marxist Internet Archive](https://www.marxists.org/)
 
 ## Related Entries
 
-authority | autonomy: in moral and political philosophy | Feyerabend, Paul | Godwin, William | libertarianism | Nozick, Robert: political philosophy | pacifism | political obligation | sovereignty | Stirner, Max
+[authority](../a/authority.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [Feyerabend, Paul](../f/feyerabend.md) | [Godwin, William](../g/godwin.md) | [libertarianism](../l/libertarianism.md) | [Nozick, Robert: political philosophy](../n/nozick-political.md) | [pacifism](../p/pacifism.md) | [political obligation](../p/political-obligation.md) | [sovereignty](../s/sovereignty.md) | [Stirner, Max](../m/max-stirner.md)
 
 [^agustoni-2023]: Agustoni, Mathieu, 2023, “The Laozi and Anarchism,” *Dao*, 22: 89–116.
 

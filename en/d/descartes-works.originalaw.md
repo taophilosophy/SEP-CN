@@ -2,7 +2,7 @@
 
 > （《descartes-works》词条补充材料，源：plato.stanford.edu/entries/descartes-works/originalaw.html）
 
-#### Supplement to Descartes’ Life and Works
+## Supplement to Descartes’ Life and Works
 
 ## Descartes’ 1616 Law Thesis – Copy of the Original Document
 

@@ -1,4 +1,5 @@
 # Aesthetics and Cognitive Science
+
 **First published Sun Apr 3, 2022; substantive revision Fri Jul 17, 2026**
 
 *Robson, Jon, Currie, Gregory*
@@ -61,8 +62,8 @@ Attempting to illuminate aesthetic phenomena by appeal to mirror neurons and oth
 
 To assess the aesthetic significance of facts about such mechanisms we need to distinguish between two claims:
 
-- Evidential claim: facts about mechanisms may provide evidence to support or undermine a claim about what is involved in aesthetic experience or judgement.
-- Constitutive claim: facts about mechanisms may be constitutive parts of the story we tell about what is involved in aesthetic experience or judgement.
+* Evidential claim: facts about mechanisms may provide evidence to support or undermine a claim about what is involved in aesthetic experience or judgement.
+* Constitutive claim: facts about mechanisms may be constitutive parts of the story we tell about what is involved in aesthetic experience or judgement.
 
 The evidential claim is more plausible than the constitutive claim. Consider first the evidential relevance of cognitive and neurological mechanisms for aesthetics. We have just now referred to a dispute about how much of our experience of visual art depends on a work’s tendency to encourage bodily empathy with what is depicted. While people sometimes report experiences of these kinds it may be that they vary in accessibility, with some unnoticed without high levels of attention, though still making a contribution to our overall liking for/valuing of the work. Studies of brain activity across a range of artistic stimuli might suggest that these empathic responses are very common indeed—or that they are relatively unusual—because (let us suppose) empathy has an identifiable neurological signature. Such studies would be useful as evidence for the claim that something needs to be factored into an account of aesthetic experience. But the relevant something would be the empathic response, not the brain process (See Carroll, Moore, & Seeley 2012: 54 where studies of this kind are described as “data” for aesthetic theories)[^carroll-2012].
 
@@ -104,9 +105,9 @@ A similar problem arises when we consider our responses to music. We sometimes t
 
 Another aesthetically important question about the emotions is this: why are we attracted to representations and other devices that generate negative emotions such as sorrow and fear? It is not a satisfactory answer to this question to make the suggestion referred to above that we do not really fear Dracula and other creatures of fiction but merely quasi-fear them, because fear and quasi-fear are supposed to be qualitatively the same, so if fear is unpleasant quasi-fear is unpleasant as well. The question can be asked about both narrative works and about music; recall that even Kivy grants that (non-canonical) musical listening may generate sadness. However, fiction has been the greater part of this discussion, and will be here also. On this issue philosophers have tended to take one of three positions (but see Smuts 2009 for a wider range of options)[^smuts-2009]:
 
-- Compensation: audiences tolerate the negative emotions of tragedy, horror and other genres because they recognise compensatory benefits (Carroll 1990; Feagin 1983)[^carroll-1990][^feagin-1983]
-- Conversion: emotions which would otherwise be experienced as unpleasant are experienced as positive in artistic contexts (Hume 1757 [1987])[^hume-1757].
-- Neutrality: it is wrong to think that the so called “negative emotions” provoked by tragedy or horror are intrinsically unpleasant and hence in need of compensation or conversion. They are not intrinsically valenced and may be experienced negatively in some situations and positively in others (Gaut 1993; Walton 1990: 255–8)[^gaut-1993][^walton-1990]
+* Compensation: audiences tolerate the negative emotions of tragedy, horror and other genres because they recognise compensatory benefits (Carroll 1990; Feagin 1983)[^carroll-1990][^feagin-1983]
+* Conversion: emotions which would otherwise be experienced as unpleasant are experienced as positive in artistic contexts (Hume 1757 [1987])[^hume-1757].
+* Neutrality: it is wrong to think that the so called “negative emotions” provoked by tragedy or horror are intrinsically unpleasant and hence in need of compensation or conversion. They are not intrinsically valenced and may be experienced negatively in some situations and positively in others (Gaut 1993; Walton 1990: 255–8)[^gaut-1993][^walton-1990]
 
 Neutrality is a general claim about the emotions and relevant here as one way to argue in favour of conversion. But a conversion theorists need not be committed to Neutrality. We focus here on the contrast between Compensation and Conversion. Compensation, unlike Conversion, appeals to a type of psychological process that is hardly controversial; we accept many kinds of unpleasant experiences because avoiding them will have even less desirable consequences. Conversion sounds more problematic: how can an emotion “flip” its hedonic value and still be the same emotion? Psychologists interested in negative emotions in art have cited research which purports to reveal hedonic flip for pain: subjects who expected an intense pain but experienced only a moderately painful stimulus described the experience as “pleasant”, while subjects expecting nonpainful warmth described the same stimulus as unpleasant (Leknes et al. 2013)[^leknes-2013]. This doesn’t by itself show that the same thing can happen in the case of tragedy or horror, but it suggests that the conversion claim is less outlandish than it might initially seem.
 
@@ -167,19 +168,15 @@ A different and perhaps more accommodating approach to identifying what is disti
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-cogsci). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetics-cogsci/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetics-cogsci&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetics-cogsci/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-cogsci" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetics-cogsci/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetics-cogsci&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetics-cogsci/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Phelan, Mark, 2017, “[XPhi Replicability Project: Replication of Liao, Strohminger, and Sripada 2014](https://osf.io/7e8hz/)”, *Open Science Framework*, 28 July 2017.
+* Phelan, Mark, 2017, “[XPhi Replicability Project: Replication of Liao, Strohminger, and Sripada 2014](https://osf.io/7e8hz/)”, *Open Science Framework*, 28 July 2017.
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | authenticity | cognitive science | emotion | empathy | imagination | linguistics: philosophy of | neuroscience, philosophy of | perception: the contents of
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [authenticity](../a/authenticity.md) | [cognitive science](../c/cognitive-science.md) | [emotion](../e/emotion.md) | [empathy](../e/empathy.md) | [imagination](../i/imagination.md) | [linguistics: philosophy of](../l/linguistics.md) | [neuroscience, philosophy of](../n/neuroscience.md) | [perception: the contents of](../p/perception-contents.md)
 
 [^alexander-2021]: Alexander, R. G., Venkatakrishnan, A., Chanovas J., Macknik S. L., & Martinez-Conde S., 2021, “Microsaccades Mediate Perceptual Alternations in Monet’s ‘Impression, Sunrise’”. *Scientific Reports*. 11(1): 3612. doi: 10.1038/s41598-021-82222-3.
 
@@ -495,7 +492,7 @@ aesthetics: British, in the 18th century | authenticity | cognitive science | em
 
 [^lewis-1978]: Lewis, David K., 1978, “Truth in Fiction”, *American Philosophical Quarterly*, 15(1): 37–46.
 
-[^liao-2018]: Liao, Shen-yi and Tamar Gendler, 2018 [2020], “Imagination”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/imagination/](https://plato.stanford.edu/archives/sum2020/entries/imagination/)>
+[^liao-2018]: Liao, Shen-yi and Tamar Gendler, 2018 [2020], “Imagination”, in *The Stanford Encyclopedia of Philosophy* (Summer 2020), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/imagination/](../i/imagination.md)>
 
 [^linsen-2011]: Linsen, Sarah, Mieke H. R. Leyssen, Jonathan Sammartino, and Stephen E. Palmer, 2011, “Aesthetic Preferences in the Size of Images of Real-World Objects”, *Perception*, 40(3): 291–298. doi:10.1068/p6835
 
@@ -625,7 +622,7 @@ aesthetics: British, in the 18th century | authenticity | cognitive science | em
 
 [^shapsay-2021]: Shapsay, Sandra, 2021, “A Two-Tiered Theory of the Sublime”, *The British Journal of Aesthetics*, 61(2): 123–143. doi:10.1093/aesthj/ayaa047
 
-[^shelley-2006]: Shelley, James, 2006 [2020], “18th Century British Aesthetics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/aesthetics-18th-british/](https://plato.stanford.edu/archives/win2020/entries/aesthetics-18th-british/)>
+[^shelley-2006]: Shelley, James, 2006 [2020], “18th Century British Aesthetics”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/aesthetics-18th-british/](../a/aesthetics-18th-british.md)>
 
 [^shimamura-2012]: Shimamura, Arthur P. and Stephen E. Palmer, 2012, *Aesthetic Science: Connecting Minds, Brains, and Experience*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199732142.001.0001
 

@@ -1,4 +1,5 @@
 # Aristotle’s Categories
+
 **First published Fri Sep 7, 2007; substantive revision Wed Oct 7, 2026**
 
 *Studtmann, Paul*
@@ -39,7 +40,7 @@ Finally, a being is both said-of and present-in a primary substance if it is an 
 
 The way in which the concepts of said-of and present-in have been characterized is natural and relatively straightforward. Moreover, it was by far the orthodox interpretation amongst Aristotle’s Medieval interpreters. But the recent debate started by G.E.L. Owen about the said-of/present-in distinction (Owen 1965a)[^owen-1965a] must be noted. According to Owen, Aristotle did not accept the existence of non-substantial particulars. Instead, Owen argues, a being that is not said-of but present-in primary substances is an accidental universal of the lowest possible generality. Hence, Owen denies that the said-of/not-said-of distinction is one between universals and particulars. Owen’s interpretation is not discussed further, but note that it has spawned a huge deal of scholarly attention. The interested reader can find a discussion of these issues here:
 
-Supplement on Nonsubstantial Particulars for Aristotle Metaphysics
+Supplement on Nonsubstantial Particulars for [Aristotle Metaphysics](../a/aristotle-metaphysics.md)
 
 ## 2. The Ten-Fold Division
 
@@ -60,7 +61,7 @@ In addition to positing ten highest kinds, Aristotle also has views about the st
 Now, if we accept the characterization of said-of and present-in given above, we can see that Aristotle’s two classificatory systems can, so to speak, be laid on top of each other. The resulting structure would look something like the following.
 
 | Substance | Quantity Relatives Quality … |
-| --- | --- |
+| --------- | ---------------------------- |
 | Said-of Not Present-In | Said-of Present-In |
 | Not Said-of Not Present-In | Not Said-of Present-In |
 
@@ -76,17 +77,17 @@ It must be admitted that, when stated in the abstract, there is a certain beauty
 
 The most fundamental category is substance. We have already seen that according to Aristotle substances divide into primary and secondary substances. Although Aristotle does not discuss the different kinds of secondary substances in the *Categories*, various remarks he makes throughout his corpus suggest that he would divide secondary substances into at least the following kinds (*DA* 412a17, 413a21, 414a35, *Meta.* 1069a30, *NE* 1098a4):
 
-- Substance
-- Immobile Substances—Unmoved Mover(s)
-- Mobile Substances—Body
-- Eternal Mobile Substances—Heavens
-- Destructible Mobile Substances—Sublunary bodies
-- Unensouled Destructible Mobile Substances—Elements
-- Ensouled Destructible Mobile Substances—Living things
-- Incapable of Perception—Plants
-- Capable of Perception—Animals
-- Irrational—Non-Human Animals
-- Rational—Humans
+* Substance
+* Immobile Substances—Unmoved Mover(s)
+* Mobile Substances—Body
+* Eternal Mobile Substances—Heavens
+* Destructible Mobile Substances—Sublunary bodies
+* Unensouled Destructible Mobile Substances—Elements
+* Ensouled Destructible Mobile Substances—Living things
+* Incapable of Perception—Plants
+* Capable of Perception—Animals
+* Irrational—Non-Human Animals
+* Rational—Humans
 
 This genus/species hierarchy is far from complete—Aristotle’s biological treatises contain a remarkably rich taxonomy of animals that is neither captured nor indeed obviously commensurate with the division into irrational and rational animals— but it does nicely illustrate the general structure of Aristotle’s categories. The lowest species in this taxonomy give way to kinds of increasing generality until the highest kind, substance is reached. Moreover, there is something rather intuitive about the idea that members of natural kinds are a fundamental type of entity in the world and hence that there is a system of kinds of increasing generality to which each such entity belongs. Of course, someone might think that some kind stands above substance. But it is not clear what such a kind would be except being, or perhaps the even more general kind *thing;* and as already mentioned, not only does Aristotle reject the idea that being is a genus, but it is difficult to see what the relevant sense of *thing* is, if this is not simply another word for *substance*.
 
@@ -94,16 +95,16 @@ This genus/species hierarchy is far from complete—Aristotle’s biological tre
 
 The second category Aristotle discusses in the *Categories* is quantity, and in the chapter devoted to quantity Aristotle actually divides quantity into distinct species. In fact, he gives two divisions; but for the sake of illustrating the general nature of the category, discussing the first division he gives should suffice. According to Aristotle, quantity divides into continuous and discrete quantities; continuous quantity divides into line, surface, body, time, and place; and discrete quantity divides into number and speech (4b20–23). Hence, we have the following genus/species structure:
 
-- Quantity
-- Continuous Quantities
-- line
-- surface
-- body
-- time
-- place
-- Discrete Quantities
-- number
-- speech
+* Quantity
+* Continuous Quantities
+* line
+* surface
+* body
+* time
+* place
+* Discrete Quantities
+* number
+* speech
 
 Like substance, quantity seems like a reasonable candidate for a highest kind—quantities exist; quantities are not substances; substances are not quantities, and it is not clear what kind would stand above quantity. So, Aristotle’s decision to make quantity a highest kind appears well motivated. Aristotle’s treatment of quantity, however, does raise some difficult questions.
 
@@ -127,11 +128,11 @@ This latter fact, namely that in his discussion of relatives Aristotle seems foc
 
 After relatives, Aristotle discusses the category of quality. Unlike quantity and relatives, quality does not present any obvious difficulties for the interpretation according to which the *Categories* classify basic types of entity. Aristotle divides quality as follows (8b26–10a11):
 
-- Quality
-- Habits and Dispositions
-- Natural Capabilities and Incapabilities
-- Affective Qualities and Affections
-- Shape
+* Quality
+* Habits and Dispositions
+* Natural Capabilities and Incapabilities
+* Affective Qualities and Affections
+* Shape
 
 Each of these species looks like an extra-linguistic type of entity, and none of the species appears to be a species in another category. Hence, any difficulties with Aristotle’s treatment of quality concern the appropriateness of the divisions he makes rather than the extent to which the category fits into a larger interpretation of the categorial scheme. But, as with just about everything in Aristotle’s scheme, the divisions he makes among qualities have been severely criticized. J.L. Ackrill, for instance, criticizes Aristotle as follows:
 
@@ -151,7 +152,7 @@ To be fair, Aristotle’s category of quality has had its defenders. In fact, so
 
 Aquinas seems to see the species in the category of quality as unfolding systematically from some basic metaphysical principles. Whether Aquinas’s derivation of the species in the category of quality is plausible or whether some other derivation that stems from Aristotelian principles can be given has become the subject of recent scholarship (Kahm 2016, Studtmann 2003a)[^kahm-2016][^studtmann-2003a]. Although the issue may seem a local one pertaining only to Aristotle’s category of quality, it is in fact relevant to the larger issue, which will be discussed shortly, of Aristotle’s method of deriving the categories generally. A systematic derivation of Aristotle’s category of quality would give credence to the claim that Aristotle’s categorial scheme as a whole admits of some kind of systematic derivation.
 
-It may seem odd to quote Aquinas at such length in an essay devoted to Aristotle’s categories, but there are two reasons. First, as Ackrill’s and Furth’s comments illustrate, Aristotle’s scheme has been severely criticized by scholars and philosophers alike. Aquinas’s comments about quality, however, show that in the hands of a truly talented interpreter—and there certainly has been no interpreter of Aristotle greater than Aquinas—many of the criticisms can be met. Second, and more importantly, the attention that Aquinas gives to the category of quality is indicative of one of the most important facts about Aristotle’s categories, namely its profound historical importance in the development of metaphysical speculation. Whether philosophers have agreed or disagreed with Aristotle’s categorial scheme, his categorialism has played a significant instrumental role—it has provided in the millennia since its appearance the starting point for a great deal of metaphysical inquiry. In this respect, it can be compared to the quantifier in Twentieth-century metaphysics. Whether or not the quantifier is of philosophical interest, it is hard to imagine twentieth-century analytical metaphysics without it. So, to the extent that interest in the history of philosophy lies in the way in which ideas have had an influence from generation to generation, Aristotle’s categorial scheme is worth studying not only for the doctrines it contains but also for the interest that other philosophers have taken in it and the philosophy that they produced by using it as a springboard. (See the entry on Commentators on Aristotle.)
+It may seem odd to quote Aquinas at such length in an essay devoted to Aristotle’s categories, but there are two reasons. First, as Ackrill’s and Furth’s comments illustrate, Aristotle’s scheme has been severely criticized by scholars and philosophers alike. Aquinas’s comments about quality, however, show that in the hands of a truly talented interpreter—and there certainly has been no interpreter of Aristotle greater than Aquinas—many of the criticisms can be met. Second, and more importantly, the attention that Aquinas gives to the category of quality is indicative of one of the most important facts about Aristotle’s categories, namely its profound historical importance in the development of metaphysical speculation. Whether philosophers have agreed or disagreed with Aristotle’s categorial scheme, his categorialism has played a significant instrumental role—it has provided in the millennia since its appearance the starting point for a great deal of metaphysical inquiry. In this respect, it can be compared to the quantifier in Twentieth-century metaphysics. Whether or not the quantifier is of philosophical interest, it is hard to imagine twentieth-century analytical metaphysics without it. So, to the extent that interest in the history of philosophy lies in the way in which ideas have had an influence from generation to generation, Aristotle’s categorial scheme is worth studying not only for the doctrines it contains but also for the interest that other philosophers have taken in it and the philosophy that they produced by using it as a springboard. (See the entry on [Commentators on Aristotle](../a/aristotle-commentators.md).)
 
 It is a tradition that scholars are increasingly attending to. Much of the recent scholarship concerning Aristotle’s *Categories* has either been translations of commentaries or discussions that stem from them.
 
@@ -277,21 +278,17 @@ Finally, Jansen and Smith’s 2025 article shows how reception has expanded beyo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-categories). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-categories/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-categories&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-categories/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-categories" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-categories/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-categories&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-categories/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Aquinas, Thomas, [*Summa Theologica*](http://www.newadvent.org/summa/), earlier edition of the translation cited in the Bibliography.
+* Aquinas, Thomas, [*Summa Theologica*](http://www.newadvent.org/summa/), earlier edition of the translation cited in the Bibliography.
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Aristotle, commentators on | Aristotle, General Topics: metaphysics | categories | categories: medieval theories of | Plato | substance
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [categories](../c/categories.md) | [categories: medieval theories of](../m/medieval-categories.md) | [Plato](../p/plato.md) | [substance](../s/substance.md)
 
 [^ackrill-1963]: Ackrill, J. L., 1963, *Aristotle: Categories and De Interpretatione*, Oxford: Clarendon Press.
 

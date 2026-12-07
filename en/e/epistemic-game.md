@@ -1,4 +1,5 @@
 # Epistemic Foundations of Game Theory
+
 **First published Fri Mar 13, 2015; substantive revision Fri Jun 27, 2025**
 
 *Pacuit, Eric, Roy, Olivier*
@@ -25,11 +26,7 @@ A game in strategic form represents a situation in which all the players make a 
 
 Figure 1 is an example of a game in strategic form. There are two players, Ann and Bob, and each has two available actions: $N = \{\Ann, \Bob\}$, $S_{\Ann} = \{u, d\}$ and $S_{\Bob} = \{l, r\}$. The players’ utilities $u_{\Ann}$ and $u_{\Bob}$ are displayed in the cells of the matrix (the first number in the tuple is Ann’s utility and the second number is Bob’s utility). If Bob chooses $l$, for instance, Ann prefers the outcome she would get by choosing $u$ to the one she would get by choosing $d$ since $u_{\Ann}(u,l) > u_{\Ann}(d,l)$, but this preference is reversed if Bob chooses $r$. In the game in Figure 1, there are 4 outcomes of the game corresponding to the 4 different strategy profiles $\{(u,l), (u, r), (d, l), (d,r)\}$ (represented by each of the 4 cells in the matrix displayed in Figure 1).
 
-|   |   | Bob |   |
-| --- | --- | --- | --- |
-|   |   | *l* | *r* |
-| Ann | *u* | 1,1 | 0,0 |
-| *d* | 0,0 | 1,1 |   |
+<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>u</em></th> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 1:* A coordination game
 
@@ -55,13 +52,13 @@ One of the objectives of epistemic game theory is to characterize the behavior o
 
 A central component of an epistemic analysis of a game is a description of what the players know and believe about each other. In epistemic game theory, there are two main sources of uncertainty for the players:
 
-- Strategic uncertainty: What will the other players do?
-- Higher-order information: What are the other players thinking?
+* Strategic uncertainty: What will the other players do?
+* Higher-order information: What are the other players thinking?
 
 Of course, game theorists have studied uncertainty in games long before the emergence of epistemic game theory. This work has largely focused on two other sources of uncertainty in game:
 
-- Information about the structure of the game (called *complete/incomplete information*): Who else is involved in the game? What actions are available? What are the payoffs for each player? This type of uncertainty in games is briefly discussed in Section 1.4
-- Information about the play of the game (called *perfect/imperfect information*): Which moves have been played? This type of uncertainty in games is briefly discussed in Section 1.5.
+* Information about the structure of the game (called *complete/incomplete information*): Who else is involved in the game? What actions are available? What are the payoffs for each player? This type of uncertainty in games is briefly discussed in Section 1.4
+* Information about the play of the game (called *perfect/imperfect information*): Which moves have been played? This type of uncertainty in games is briefly discussed in Section 1.5.
 
 These four sources of uncertainty in games are conceptually important, but not necessarily exhaustive nor mutually exclusive. John Harsanyi, for instance, argued that all uncertainty about the structure of the game—i.e., all possible incompleteness in information—can be reduced to uncertainty about the payoffs (Harsanyi 1967–68, cf. also Hu & Stuart 2002 and Lorini & Schwarzentruber 2010)[^harsanyi-1967][^lorini-2010]. In a similar vein, Kadane & Larkey argue that for a player
 
@@ -152,21 +149,17 @@ $$K_i(E)=\{w \mid \Pi_i(w)\subseteq E\}$$
 
 Partitions (or equivalence relations) are intended to represent the players’ *hard information*. It is well-known that the knowledge function based on an epistemic model satisfies the following properties (see Rendsvig & Symons 2019 [2021] for a discussion)[^rendsvig-2019]. For all players $i$ and events $E$ and $F$:
 
-- (*Monotonicity*) If $E\subseteq F$, then $K_i(E)\subseteq K_i(F)$
-- (*Conjunction*) $K_i(E)\cap K_i(F) = K_i(E\cap F)$
-- (*Truth*) $K_i(E)\subseteq E$
-- (*Positive Introspection*) $K_i(E) \subseteq K_i(K_i(E))$
-- (*Negative Introspection*) $-K_i(E) \subseteq K_i(-K_i(E))$
+* (*Monotonicity*) If $E\subseteq F$, then $K_i(E)\subseteq K_i(F)$
+* (*Conjunction*) $K_i(E)\cap K_i(F) = K_i(E\cap F)$
+* (*Truth*) $K_i(E)\subseteq E$
+* (*Positive Introspection*) $K_i(E) \subseteq K_i(K_i(E))$
+* (*Negative Introspection*) $-K_i(E) \subseteq K_i(-K_i(E))$
 
 **Remark 2.4** The players’ beliefs can be represented by changing the properties of the relations associated with the players in an epistemic model of a game. For instance, a **doxastic model** of a game $G$ is a tuple $\langle W,(R_i)_{i\in N },\sigma\rangle$ where $W$ and *σ* are defined as in Definition 2.1, and for each $i\in N$, $R_i\subseteq W\times W$ is serial (for all $w\in W$ there is a $v\in W$ such that $w\mathrel{R_i} v$), transitive (for all $w,v,x\in W$, if $w\mathrel{R_i} v$ and $v\mathrel{R_i}x$, then $w\mathrel{R_i} x$) and Euclidean (for all $w,v,x\in W$, if $w\mathrel{R_i} v$ and $w\mathrel{R_i}x$, then $v\mathrel{R_i} x$). For states $w,v\in W$ and a player $i$, $w\mathrel{R_i} v$ means that $v$ is a doxastic possibility for player $i$ at state $w$. Then, a player $i$ **believes** an event $E\subseteq W$ at state $w$ when $\{v\mid w\mathrel{R}_i v\}\subseteq E$. This notion of belief shares all of the properties of $K_i$ listed above except *Truth* (this is replaced with a weaker assumption of “consistency” stating that players do not believe contradictions).
 
 To illustrate an epistemic model of a game, consider the following coordination game between Ann (*a*) and Bob (*b*).
 
-|   |   | *b* |   |
-| --- | --- | --- | --- |
-|   |   | *l* | *r* |
-| *a* | *u* | 3,3 | 0,0 |
-| *d* | 0,0 | 1,1 |   |
+<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>b</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>a</em></th> <th><em>u</em></th> <td>3,3</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 4:* A strategic coordination game between two players *a* and *b*.
 
@@ -178,8 +171,8 @@ An epistemic model of a game $\langle W, (\Pi_i)_{i\in N },\sigma \rangle$ is an
 
 where $\sigma_i(w)$ is player $i$’s component of the strategy profile $s\in S$ assigned to $w$ by *σ*. An example of an *ex interim* epistemic model with states $W$ is:
 
-- $\Pi_a=\{\{(u,l),(u,r)\},\{(d,l),(d,r)\}\}$ and
-- $\Pi_b=\{\{(u,l),(d,l)\},\{(u,r),(d,r)\}\}$.
+* $\Pi_a=\{\{(u,l),(u,r)\},\{(d,l),(d,r)\}\}$ and
+* $\Pi_b=\{\{(u,l),(d,l)\},\{(u,r),(d,r)\}\}$.
 
 Note that this simply reinterprets the game matrix in Figure 4 as an epistemic model where the rows are *a*’s information sets and the columns are *b*’s information sets.
 
@@ -220,10 +213,10 @@ $$\Max_{\succeq_i}(E)=\{v\in W\ |\ v\succeq_i w \text{ for all \(w\in E\) }\}$$
 
 denote the set of maximal elements of $E$ according to $\succeq_i$. Second, the plausibility relation $\succeq_i$ can be lifted to subsets of $W$ as follows: $X\succeq_i Y\text{ if, and only if, \(x\succeq_i y$ for all $x\in X$ and $y\in Y$.}\\)
 
-- *Belief:* For any event $E\subseteq W$, let $B_i(E)=\{w \mid \Max_{\succeq_i}(\Pi_i(w))\subseteq E\}$ This is the usual notion of belief which satisfies the standard properties discussed above (e.g., consistency and positive and negative introspection).
-- *Robust Belief:* For any event $E\subseteq W$, let $\textit{RB}_i(E)=\{w \mid v\in E, \mbox{ for all } v \mbox{ with } v \succeq_i w\}$ So, $E$ is robustly believed if it is true in all worlds at least as plausible then the current world. This stronger notion of belief has also been called *certainty* by some authors (cf. Leyton-Brown & Shoham 2008: sec. 13.7)[^leyton-brown-2008].
-- *Strong Belief:* For any event $E\subseteq W$, let $$ \begin{multline} \SB_i(E)=\{w \mid E \cap \Pi_i(w) \neq \emptyset \text{ and } \\ (E \cap \Pi_i(w)) \succeq_{i} (- E \cap \Pi_i(w))\} \end{multline} $$ So, $E$ is strongly believed provided it is epistemically possible and player $i$ considers *any* state in $E$ more plausible than *any* state in the complement of $E$.
-- *Conditional Belief:* For events $E, F\subseteq W$, let $$B_i^F(E)=\{w \mid \Max_{\succeq_i}(F\cap \Pi_i(w))\subseteq E\} $$ So, ‘$B_i^F$’ encodes what agent $i$ will believe upon receiving (possibly misleading) evidence that $F$ is true.
+* *Belief:* For any event $E\subseteq W$, let $B_i(E)=\{w \mid \Max_{\succeq_i}(\Pi_i(w))\subseteq E\}$ This is the usual notion of belief which satisfies the standard properties discussed above (e.g., consistency and positive and negative introspection).
+* *Robust Belief:* For any event $E\subseteq W$, let $\textit{RB}_i(E)=\{w \mid v\in E, \mbox{ for all } v \mbox{ with } v \succeq_i w\}$ So, $E$ is robustly believed if it is true in all worlds at least as plausible then the current world. This stronger notion of belief has also been called *certainty* by some authors (cf. Leyton-Brown & Shoham 2008: sec. 13.7)[^leyton-brown-2008].
+* *Strong Belief:* For any event $E\subseteq W$, let $$ \begin{multline} \SB_i(E)=\{w \mid E \cap \Pi_i(w) \neq \emptyset \text{ and } \\ (E \cap \Pi_i(w)) \succeq_{i} (- E \cap \Pi_i(w))\} \end{multline} $$ So, $E$ is strongly believed provided it is epistemically possible and player $i$ considers *any* state in $E$ more plausible than *any* state in the complement of $E$.
+* *Conditional Belief:* For events $E, F\subseteq W$, let $$B_i^F(E)=\{w \mid \Max_{\succeq_i}(F\cap \Pi_i(w))\subseteq E\} $$ So, ‘$B_i^F$’ encodes what agent $i$ will believe upon receiving (possibly misleading) evidence that $F$ is true.
 
 The standard approach in epistemic game theory is to represent the players’ beliefs using probabilities rather than using plausibility orderings to represent the players’ *qualitative* beliefs:
 
@@ -254,8 +247,8 @@ A key observation (assuming that $W$ is finite) is that for any epistemic-probab
 
 As above we can define belief operators, this time specifying the precise degree to which an agent believes an event:
 
-- *Probabilistic belief:* For each $r\in [0,1]$, let $$(B_i^r(E)=\{w \mid p_i^w(E)\ge r\}$$
-- *Full belief:* $B_i(E)=B_i^1(E)=\{w \mid p_i^w(E)=1\}$ So, full belief is defined as belief with probability 1. This is a standard assumption in this literature despite a number of well-known conceptual difficulties (see Genin & Huber 2020 [2022] for an extensive discussion of this and related issues)[^genin-2020]. It is sometimes useful to work with the following alternative characterization of full-belief (giving it a more “modal” flavor): Player $i$ believes $E$ at state $w$ provided that the *support* of $i$’s probability at $w$ is a subset of $E$. That is, $$ B_i(E)=\{w \mid \text{for all \(v\), if \(p_i^w(v)>0\) then \(v\in E\)}\} $$
+* *Probabilistic belief:* For each $r\in [0,1]$, let $$(B_i^r(E)=\{w \mid p_i^w(E)\ge r\}$$
+* *Full belief:* $B_i(E)=B_i^1(E)=\{w \mid p_i^w(E)=1\}$ So, full belief is defined as belief with probability 1. This is a standard assumption in this literature despite a number of well-known conceptual difficulties (see Genin & Huber 2020 [2022] for an extensive discussion of this and related issues)[^genin-2020]. It is sometimes useful to work with the following alternative characterization of full-belief (giving it a more “modal” flavor): Player $i$ believes $E$ at state $w$ provided that the *support* of $i$’s probability at $w$ is a subset of $E$. That is, $$ B_i(E)=\{w \mid \text{for all \(v\), if \(p_i^w(v)>0\) then \(v\in E\)}\} $$
 
 See Fagin, Halpern, & Megiddo (1990); Heifetz & Mongin (2001); and Zhou (2010)[^zhou-2010] for a logical analyses of these belief operators.
 
@@ -267,20 +260,20 @@ We conclude this section with an example of an epistemic-probability model. Reca
 
 The solid lines represent Ann’s partition and the dashed lines represent Bob’s partition. We further assume there is a common prior $p: W\rightarrow [0, 1]$ with the probabilities assigned to each state written to the right of the state (e.g., $p(w_2)=\frac{1}{8}$). Let $E=\{w_2,w_5,w_6\}$ be an event. Then, we have
 
-- $B_a^{\frac{1}{2}}(E)=\{w \mid p(E \mid \Pi_a(w))=\frac{p(E\cap\Pi_a(w))}{p(\Pi_a(w))}\geq\frac{1}{2}\}\,=$ $\{w_1,w_2,w_3, w_4, w_5, w_6\}$: “Ann assigns probability at least 1/2 to the event $E$ given her information at all states”.
-- $B_b(E)=B_b^1(E)=\{w_2,w_5,w_3,w_6\}$. In particular, note that at $w_6$, the agent believes (with probability 1) that $E$ is true, but does not *know* that $E$ is true as $\Pi_b(w_6)\not\subseteq E$. So, there is a distinction between states the agent considers possible (given their “hard information”) and states to which players assign a non-zero probability.
-- Let $U=\{w_1,w_2,w_3\}$ be the event that Ann plays $u$ and $L=\{w_1,w_4\}$ the event that Bob plays $l$. Then, we have
-- $K_a(U)=U$ and $K_b(L)=L$: Both Ann and Bob know that strategy they have chosen;
-- $B_a^{\frac{1}{2}}(L)=U$: At all states where Ann plays $u$, Ann believes that Bob plays $L$ with probability 1/2; and
-- $B_a(B_b^{\frac{1}{2}}(U))=\{w_1,w_2,w_3\}=U$: At all states where Ann plays $u$, she believes that Bob believes with probability 1/2 that she is playing $u$.
+* $B_a^{\frac{1}{2}}(E)=\{w \mid p(E \mid \Pi_a(w))=\frac{p(E\cap\Pi_a(w))}{p(\Pi_a(w))}\geq\frac{1}{2}\}\,=$ $\{w_1,w_2,w_3, w_4, w_5, w_6\}$: “Ann assigns probability at least 1/2 to the event $E$ given her information at all states”.
+* $B_b(E)=B_b^1(E)=\{w_2,w_5,w_3,w_6\}$. In particular, note that at $w_6$, the agent believes (with probability 1) that $E$ is true, but does not *know* that $E$ is true as $\Pi_b(w_6)\not\subseteq E$. So, there is a distinction between states the agent considers possible (given their “hard information”) and states to which players assign a non-zero probability.
+* Let $U=\{w_1,w_2,w_3\}$ be the event that Ann plays $u$ and $L=\{w_1,w_4\}$ the event that Bob plays $l$. Then, we have
+* $K_a(U)=U$ and $K_b(L)=L$: Both Ann and Bob know that strategy they have chosen;
+* $B_a^{\frac{1}{2}}(L)=U$: At all states where Ann plays $u$, Ann believes that Bob plays $L$ with probability 1/2; and
+* $B_a(B_b^{\frac{1}{2}}(U))=\{w_1,w_2,w_3\}=U$: At all states where Ann plays $u$, she believes that Bob believes with probability 1/2 that she is playing $u$.
 
 #### 2.1.3 Rational Choice in Epistemic-Probability Models
 
 Each state in an epistemic-probability model of a game describes the players’ choices and each player’s belief about the other players’ choices. Suppose that $\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$ is a game in strategic form and $\langle W, (\Pi_i)_{i\in N}, (P_i)_{i\in N}, \sigma\rangle$ is an epistemic-probability model for $G$. For each strategy profile $s\in S$, let $s_i$ be the action chosen by $i$ in $s$ (i.e., $s_i$ is the *i*th component of $s$), and $s_{-i}$ is the tuple of the choices in $s$ of all players except $i$. Each strategy profile $s$ is associated with the following events:
 
-- $[s_i]=\{w\mid \sigma(w)_i = s_i\}$ is the event that player $i$ chooses $s_i$.
-- $[s_{-i}]=\{w\mid \sigma(w)_{-i} = s_{-i}\}=\bigcap_{j\ne i} [s_j]$ is the event that all the players except $i$ choose their action in $s_{-i}$.
-- $[s] = \{w\mid \sigma(w)=s\} = \bigcap_i [s_i]$ is the event that the outcome of the game is $s$.
+* $[s_i]=\{w\mid \sigma(w)_i = s_i\}$ is the event that player $i$ chooses $s_i$.
+* $[s_{-i}]=\{w\mid \sigma(w)_{-i} = s_{-i}\}=\bigcap_{j\ne i} [s_j]$ is the event that all the players except $i$ choose their action in $s_{-i}$.
+* $[s] = \{w\mid \sigma(w)=s\} = \bigcap_i [s_i]$ is the event that the outcome of the game is $s$.
 
 For each player $i$, let $S_{-i} = \times_{j\ne i} S_j$ be all the possible combinations of choices of all players except $i$. For each $i\in N$ and each $s_{-i}\in S_{-i}$, $p_i^w([s_{-i}])$ is the probability that player $i$ assigns to the other players choosing their strategies in $s_{-i}$. Then, the **expected utility** of player $i$’s choice in state $w$, denoted $\EU(i,w)$, is:
 
@@ -294,9 +287,9 @@ Then, for each $i\in N$, the event $\Rat_i = \{w \mid \mbox{ \(i$ is rational in
 
 To illustrate the above definitions, consider the epistemic-probability model depicted in Figure 7 for the game depicted in Figure 4. The profile $(u, r)$ corresponds to the following events:
 
-- $[(u,r)] = \{w_2, w_3\}$
-- $[(u,r)_a] = [u] = \{w_1, w_2, w_3\}$
-- $[(u,r)_{-a}] = [(u,r)_b]= [r] = \{w_2, w_3, w_5, w_6\}$
+* $[(u,r)] = \{w_2, w_3\}$
+* $[(u,r)_a] = [u] = \{w_1, w_2, w_3\}$
+* $[(u,r)_{-a}] = [(u,r)_b]= [r] = \{w_2, w_3, w_5, w_6\}$
 
 For $w\in \{w_1, w_2, w_3\}$, we have the following:
 
@@ -332,8 +325,8 @@ Consult Siniscalchi (2008)[^siniscalchi-2008] for an overview of Type Spaces and
 
 A key component of an epistemic analysis of a game is the players’ hierarchies of beliefs. For a game with a set $S$ of strategy profiles, a hierarchy of beliefs for player $i$ is an infinite sequence of probability measures $(p_i^1, p_i^2, p_i^3, \ldots)$ where, for each $k\ge 1$, $p_i^k$ represents **player *i*’s *k*th-order belief**. The formal definition of a hierarchy of belief is easiest to explain for two players. Consider a game for two players *a* and *b* with $S_a$ the strategy set for *a* and $S_b$ the strategy set for *b*. Recall that $S_{-b}=S_a$ and $S_{-a}=S_b$. Then, for $i\in\{a,b\}$, player $i$’s first- and second-order beliefs are defined as follows:
 
-- $i$’s first-order beliefs are about what the other player is going to do in the game. Thus, $p_i^1$ is a probability measure over the strategies of the other player: $p_i^1\in \Delta(S_{-i})$.
-- $i$’s second-order beliefs are about what the other player is going to do in the game and what the other player believes that $i$ is going to do in the game. Since the set $S_{-i}\times \Delta(S_{i})$ contains all pairs consisting of a choice for the other player and a first-order belief for the other player, we have that $p_i^2\in \Delta(S_{-i}\times \Delta(S_i))$.
+* $i$’s first-order beliefs are about what the other player is going to do in the game. Thus, $p_i^1$ is a probability measure over the strategies of the other player: $p_i^1\in \Delta(S_{-i})$.
+* $i$’s second-order beliefs are about what the other player is going to do in the game and what the other player believes that $i$ is going to do in the game. Since the set $S_{-i}\times \Delta(S_{i})$ contains all pairs consisting of a choice for the other player and a first-order belief for the other player, we have that $p_i^2\in \Delta(S_{-i}\times \Delta(S_i))$.
 
 Continuing in this manner, player $i$’s *k*th-order belief $p_i^k$ is defined as follows. For each $i\in\{a,b\}$, for all $k\ge 1$, recursively define sets $X_{-i}^{k}$ as follows: let $X_{-a}^0 = S_{b}$ and $X_{-b}^0 = S_{a}$ and for $k\ge 1$, set
 
@@ -368,30 +361,18 @@ So, for each player $i\in N$, the $\lambda_i$ function assigns each type $t\in T
 
 Consider the initial example of the coordination game between Ann (*a*) and Bob (*b*) pictured in Figure 1. In this case, the set of strategy profiles is $S=\{(u,l),(d,l),(u,r),(d,r)\}$. Then, $S_{-b} = S_a=\{u,d\}$ and $S_{-a}=S_b = \{l,r\}$. Suppose that there are two types for each player: $T_a=\{t_1,t_2\}$ and $T_b=\{t'_1,t'_2\}$. Suppose that the functions $\lambda_a$ and $\lambda_b$ are defined as follows:
 
-- $\lambda_a:T_a\rightarrow \wp(T_b\times S_b)$ is the function where $\lambda_a(t_1) = \{(t'_1, l), (t'_2, l)\}$ and $\lambda_a(t_2) = \{(t'_2, l)\}$
-- $\lambda_b:T_b\rightarrow \wp(T_a\times S_a)$ is the function where $\lambda_b(t'_1) = \{(t_1, u)\}$ and $\lambda_b(t'_2) = \{(t_2, d)\}$
+* $\lambda_a:T_a\rightarrow \wp(T_b\times S_b)$ is the function where $\lambda_a(t_1) = \{(t'_1, l), (t'_2, l)\}$ and $\lambda_a(t_2) = \{(t'_2, l)\}$
+* $\lambda_b:T_b\rightarrow \wp(T_a\times S_a)$ is the function where $\lambda_b(t'_1) = \{(t_1, u)\}$ and $\lambda_b(t'_2) = \{(t_2, d)\}$
 
 A convenient way to represent these functions is as follows:
 
-|   |   | *l* | *r* |
-| --- | --- | --- | --- |
-| $\lambda_a(t_{1})$ | $t'_1$ | 1 | 0 |
-| $t'_2$ | 1 | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_{1})$</th> <th>$t'_1$</th> <td>1</td> <td>0</td> </tr> <tr> <th>$t'_2$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *l* | *r* |
-| --- | --- | --- | --- |
-| $\lambda_a(t_{2})$ | $t'_1$ | 0 | 0 |
-| $t'_2$ | 1 | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_{2})$</th> <th>$t'_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$t'_2$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *u* | *d* |
-| --- | --- | --- | --- |
-| $\lambda_b(t'_{1})$ | $t_1$ | 1 | 0 |
-| $t_2$ | 0 | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(t'_{1})$</th> <th>$t_1$</th> <td>1</td> <td>0</td> </tr> <tr> <th>$t_2$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *u* | *d* |
-| --- | --- | --- | --- |
-| $\lambda_b(t'_{2})$ | $t_1$ | 0 | 0 |
-| $t_2$ | 0 | 1 |   |
+<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(t'_{2})$</th> <th>$t_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$t_2$</th> <td>0</td> <td>1</td> </tr> </tbody> </table>
 
 *Figure 8*
 
@@ -403,9 +384,9 @@ where for each $i\in \{a, b\}$ and for each $t\in T_i$, a 1 in the $(t',s)$ entr
 
 These informal observations can be made more precise using the following notions: Fix a qualitative type space $\langle (T_i)_{i\in N}, (\lambda_i)_{i\in N}, S\rangle$ for a game $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$.
 
-- A **(global) state**, or **possible world**, is a tuple $(t_1,t_2,\ldots,t_n,s)$ where $t_i\in T_i$ for each $i\in N$ and $s\in S$. It is convenient to write a possible world as: $(t_1,s_1,t_2,s_2,\ldots,t_n,s_n)$ where $s_i\in S_i$ for each $i\in N$.
-- Type spaces describe the players beliefs about the other players’ choices (and beliefs), so an *event* needs to be relativized to a player. An **event for player $i$** is a subset of $\times_{j\ne i}T_j\times S_{-i}$.
-- Suppose that $E$ is an event for player $i$, then we say that **$i$ believes $E$ at $(t_1,t_2,\ldots,t_n,s)$** provided that $\lambda(t_i)\subseteq E$.
+* A **(global) state**, or **possible world**, is a tuple $(t_1,t_2,\ldots,t_n,s)$ where $t_i\in T_i$ for each $i\in N$ and $s\in S$. It is convenient to write a possible world as: $(t_1,s_1,t_2,s_2,\ldots,t_n,s_n)$ where $s_i\in S_i$ for each $i\in N$.
+* Type spaces describe the players beliefs about the other players’ choices (and beliefs), so an *event* needs to be relativized to a player. An **event for player $i$** is a subset of $\times_{j\ne i}T_j\times S_{-i}$.
+* Suppose that $E$ is an event for player $i$, then we say that **$i$ believes $E$ at $(t_1,t_2,\ldots,t_n,s)$** provided that $\lambda(t_i)\subseteq E$.
 
 In the example above, an event for Ann is a subset of $T_b\times S_b$ and an event for Bob is a subset of $T_a\times S_a$. Then, we have the following formal versions of the above informal observations about the qualitative type space in Figure 8.
 
@@ -429,38 +410,31 @@ Types and their associated image under $\lambda_i$ encode the players’ hierarc
 
 Returning again to our running example games where Ann (*a*) has two available actions $\{u,d\}$ and Bob (*b*) has two available actions $\{l,r\}$. Suppose that there is one type for Ann $T_a=\{t_1\}$ and two types for Bob $T_b=\{t_1', t'_2\}$ with the definition of $\lambda_a$ and $\lambda_b$ given in the following matrices:
 
-|   |   | *l* | *r* |
-| --- | --- | --- | --- |
-| $\lambda_a(t_1)$ | $t^\prime_1$ | 0.5 | 0 |
-| $t^\prime_2$ | 0.4 | 0.1 |   |
+<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_1)$</th> <th>$t^\prime_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$t^\prime_2$</th> <td>0.4</td> <td>0.1</td> </tr> </tbody> </table>
 
 *Figure 9:* Ann’s beliefs about Bob
 
-|   |   | *u* | *d* |
-| --- | --- | --- | --- |
-| $\lambda_b(t^\prime_1)$ | $t_1$ | 1 | 0 |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$\lambda_b(t^\prime_1)$</th> <th>$t_1$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *u* | *d* |
-| --- | --- | --- | --- |
-| $\lambda_b(t^\prime_2)$ | $t_1$ | 0.2 | 0.8 |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$\lambda_b(t^\prime_2)$</th> <th>$t_1$</th> <td>0.2</td> <td>0.8</td> </tr> </tbody> </table>
 
 *Figure 10:* Bob’s belief about Ann
 
 The first- and second-order beliefs for the players encoded in the above type space are:
 
-- For Ann, we have that $p^1_{t_1}$ is the probability with $$p^1_{t_1}(l) = \lambda_a(t_1)(l,t^\prime_1) + \lambda_a(t_1)(l,t^\prime_2) = 0.5 + 0.4 = 0.9$$ and $$p^1_{t_1}(r) = \lambda_a(t_1)(r,t^\prime_1) + \lambda_a(t_1)(r,t^\prime_2) = 0 + 0.1 = 0.1.$$ For Bob, we have that $p^1_{t^\prime_1}$ is the probability with $p^1_{t^\prime_1}(u) = 1.0$ and $p^1_{t^\prime_1}(d) = 0.0$ and $p^1_{t^\prime_2}$ is the probability with $p^1_{t^\prime_2}(u) = 0.2$ and $p^1_{t^\prime_2}(d) = 0.8$
-- Ann considers both of Bob’s types equally probable (0.5): Ann’s probability that Bob is of type $t^\prime_1$ is $$\lambda_a(t_1)(l, t^\prime_1) + \lambda_a(t_1)(r, t^\prime_1) = 0.5 + 0 = 0.5$$ and Ann’s probability that Bob is of type $t^\prime_2$ is $$\lambda_a(t_1)(l, t^\prime_2) + \lambda_a(t_1)(r, t^\prime_2) = 0.4 + 0.1 = 0.5.$$ This means that she believes that it is equally likely that Bob is certain she plays $u$ as Bob believing with probability 0.2 that she plays $u$. More precisely, the second-order probability for $t_1$, denoted $p^2_{t_1}$, is defined as follows:
-- $p^2_{t_1}(l, p^1_{t^\prime_1}) = 0.5$,
-- $p^2_{t_1}(r, p^1_{t^\prime_1}) = 0.0$,
-- $p^2_{t_1}(l, p^1_{t^\prime_2}) = 0.4$, and
-- $p^2_{t_1}(u, p^1_{t^\prime_2}) = 0.1$.
-- Since there is a unique type for Ann, Bob is certain that Ann is of type $t_1$, and so Bob’s second-order (and higher-order) probabilities are based only on his first-order beliefs.
+* For Ann, we have that $p^1_{t_1}$ is the probability with $$p^1_{t_1}(l) = \lambda_a(t_1)(l,t^\prime_1) + \lambda_a(t_1)(l,t^\prime_2) = 0.5 + 0.4 = 0.9$$ and $$p^1_{t_1}(r) = \lambda_a(t_1)(r,t^\prime_1) + \lambda_a(t_1)(r,t^\prime_2) = 0 + 0.1 = 0.1.$$ For Bob, we have that $p^1_{t^\prime_1}$ is the probability with $p^1_{t^\prime_1}(u) = 1.0$ and $p^1_{t^\prime_1}(d) = 0.0$ and $p^1_{t^\prime_2}$ is the probability with $p^1_{t^\prime_2}(u) = 0.2$ and $p^1_{t^\prime_2}(d) = 0.8$
+* Ann considers both of Bob’s types equally probable (0.5): Ann’s probability that Bob is of type $t^\prime_1$ is $$\lambda_a(t_1)(l, t^\prime_1) + \lambda_a(t_1)(r, t^\prime_1) = 0.5 + 0 = 0.5$$ and Ann’s probability that Bob is of type $t^\prime_2$ is $$\lambda_a(t_1)(l, t^\prime_2) + \lambda_a(t_1)(r, t^\prime_2) = 0.4 + 0.1 = 0.5.$$ This means that she believes that it is equally likely that Bob is certain she plays $u$ as Bob believing with probability 0.2 that she plays $u$. More precisely, the second-order probability for $t_1$, denoted $p^2_{t_1}$, is defined as follows:
+* $p^2_{t_1}(l, p^1_{t^\prime_1}) = 0.5$,
+* $p^2_{t_1}(r, p^1_{t^\prime_1}) = 0.0$,
+* $p^2_{t_1}(l, p^1_{t^\prime_2}) = 0.4$, and
+* $p^2_{t_1}(u, p^1_{t^\prime_2}) = 0.1$.
+* Since there is a unique type for Ann, Bob is certain that Ann is of type $t_1$, and so Bob’s second-order (and higher-order) probabilities are based only on his first-order beliefs.
 
 The above type space is a very compact description of the players’ beliefs. It is not hard to see that every type space can be transformed into an epistemic-probability model. Suppose that $\cT= \langle S, (T_i)_{i\in N}, (\lambda_i)_{i\in N}\rangle$ is a type space for a game $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$. We can transform $\cT$ into the epistemic-probability model $\cM^\cT = \langle W^\cT, (\sim^\cT_i)_{i\in N}, (P^\cT_i)_{i\in N}\rangle$, where
 
-- $W^\cT = T\times S$, where $T=\times_{i\in N}T_i$ and $S=\times_{i\in N} S_i$
-- For $(t,s), (t', s')\in W^\cT$, we have $(t,s)\sim^\cT_i (t',s')$ if and only if $t_i=t'_i$ and $s_i = s'_i$
-- $P^\cT_i$ is the function where for $(t,s)\in W^\cT$, $P^\cT_i(t,s)$ is the following probability: $$P^\cT_i(t,s)(t',s') = \begin{cases} \lambda_i(t)(t'_{-i}, s'_{-i}) & \mbox{ if \((t',s')\in [(t,s)]_i\)}\\ 0 & \mbox{ otherwise} \end{cases}$$
+* $W^\cT = T\times S$, where $T=\times_{i\in N}T_i$ and $S=\times_{i\in N} S_i$
+* For $(t,s), (t', s')\in W^\cT$, we have $(t,s)\sim^\cT_i (t',s')$ if and only if $t_i=t'_i$ and $s_i = s'_i$
+* $P^\cT_i$ is the function where for $(t,s)\in W^\cT$, $P^\cT_i(t,s)$ is the following probability: $$P^\cT_i(t,s)(t',s') = \begin{cases} \lambda_i(t)(t'_{-i}, s'_{-i}) & \mbox{ if \((t',s')\in [(t,s)]_i\)}\\ 0 & \mbox{ otherwise} \end{cases}$$
 
 It is immediate that $\cT$ and $\cM^\cT$ are equivalent game models in the sense that they generate the same hierarchies of beliefs. To illustrate the above construct, the following epistemic-probability model is $\cM^\cT$, where $\cT$ is the type space from the above Example 2.8. (In the the figure below, rather than representing the function $P_i$ for each player $i\in \{a,b\}$, prior probabilities $p_a$ and $p_b$ are given and the functions $P_a$ and $P_b$ are derived by conditioning as explained in Section 2.1.2.)
 
@@ -496,8 +470,8 @@ $$\Rat = \{(t,s) \mid (t,s)\in T\times S\mbox{ and \(i\) is rational in \((t,s)\
 
 Given the set $\Rat$ of states in which all players are rational, we define the following sets:
 
-- $\Rat_i = \{(t_i, s_i)\mid (t,s)\in \Rat\}$
-- $\Rat_{-i} = \{(t_{-i}, s_{-i})\mid (t,s)\in \Rat\}$
+* $\Rat_i = \{(t_i, s_i)\mid (t,s)\in \Rat\}$
+* $\Rat_{-i} = \{(t_{-i}, s_{-i})\mid (t,s)\in \Rat\}$
 
 To illustrate the above definitions, consider the game in Figure 4 and the type space from the above Example 2.8. The following calculations show that $u$ maximizes expected utility for player *a* given her beliefs defined by $t_1$:
 
@@ -511,9 +485,9 @@ A standard assumption in game theory is that the players in a game are rational 
 
 Suppose that $G$ is a game with players $N$ and that $(K_i)_{i\in N}$ are knowledge operators from some epistemic(-probability) model for $G$. We define the following notions of group knowledge:
 
-- An event $E$ is **mutual knowledge** if all of the players know that $E$: For each event $E$ let $$ K(E)\ \ :=\ \ \bigcap_{i\in N}K_i(E). $$
-- For $k\ge 0$, the ***k*th-level knowledge** of an event $E$ is defined recursively as follows: $$ K^0(E)=E \qquad{\text{and for \(k\ge 1\),}}\quad K^k(E)=K(K^{k-1}(E)) $$
-- If $E$ is **common knowledge** for a group of players, then not only does every player know that $E$ is true, but this fact is completely transparent to all the players. Then, following Aumann (1976)[^aumann-1976], **common knowledge** of $E$ is defined as the following infinite conjunction: $$ \CK(E)=\bigcap_{k\ge 0}K^k(E) $$ Unpacking the definitions, we have $$ \CK(E)=E\cap K(E) \cap K(K(E)) \cap K(K(K(E)))\cap \cdots $$ Consult Barwise 1988, Heifetz 1999a, Cubitt & Sugden 2014, and Lederman 2018b for a discussion of alternative definitions of common knowledge.
+* An event $E$ is **mutual knowledge** if all of the players know that $E$: For each event $E$ let $$ K(E)\ \ :=\ \ \bigcap_{i\in N}K_i(E). $$
+* For $k\ge 0$, the ***k*th-level knowledge** of an event $E$ is defined recursively as follows: $$ K^0(E)=E \qquad{\text{and for \(k\ge 1\),}}\quad K^k(E)=K(K^{k-1}(E)) $$
+* If $E$ is **common knowledge** for a group of players, then not only does every player know that $E$ is true, but this fact is completely transparent to all the players. Then, following Aumann (1976)[^aumann-1976], **common knowledge** of $E$ is defined as the following infinite conjunction: $$ \CK(E)=\bigcap_{k\ge 0}K^k(E) $$ Unpacking the definitions, we have $$ \CK(E)=E\cap K(E) \cap K(K(E)) \cap K(K(K(E)))\cap \cdots $$ Consult Barwise 1988, Heifetz 1999a, Cubitt & Sugden 2014, and Lederman 2018b for a discussion of alternative definitions of common knowledge.
 
 The approach to defining common knowledge outlined above can be viewed as a recipe for defining common (robust/strong) belief (simply replace the knowledge operators $K_i$ with the appropriate belief operator). For instance, the definition of common belief in a type space follows a similar pattern.
 
@@ -643,37 +617,21 @@ Common belief of rationality has long been used as an informal explanation of th
 
 For example, consider the following strategic game:
 
-|   |   | Bob |   |   |
-| --- | --- | --- | --- | --- |
-|   |   | *l* | *c* | *r* |
-| Ann | *x* | 3,3 | 1,1 | 0,0 |
-| *y* | 1,1 | 3,3 | 1,0 |   |
-| *z* | 0,4 | 0,0 | 4,0 |   |
+<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="3">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <td><em>l</em></td> <td><em>c</em></td> <td><em>r</em></td> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="3">Ann</th> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> <td>1,0</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> <td>4,0</td> </tr> </tbody> </table>
 
 *Figure 12*
 
 Strategy $r$ is strictly dominated by $l$ for Bob. Once $r$ is removed from the game, $z$ becomes strictly dominated for Ann. Thus, $\{(x,l), (x,c), (y,l), (y,c)\}$ are iteratively undominated. That is, iteratively removing strictly dominated strategies generates the following sequence of games:
 
-|   | *l* | *c* | *r* |
-| --- | --- | --- | --- |
-| *x* | 3,3 | 1,1 | 0,0 |
-| *y* | 1,1 | 3,3 | 1,0 |
-| *z* | 0,4 | 0,0 | 4,0 |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> <td>1,0</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> <td>4,0</td> </tr> </tbody> </table>
 
 $\ \rightarrowtail\ $
 
-|   | *l* | *c* |
-| --- | --- | --- |
-| *x* | 3,3 | 1,1 |
-| *y* | 1,1 | 3,3 |
-| *z* | 0,4 | 0,0 |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> </tr> </tbody> </table>
 
 $\ \rightarrowtail\ $
 
-|   | *l* | *c* |
-| --- | --- | --- |
-| *x* | 3,3 | 1,1 |
-| *y* | 1,1 | 3,3 |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> </tr> </tbody> </table>
 
 *Figure 13*
 
@@ -683,39 +641,22 @@ $$\cT=\langle (T_a, T_b), (\lambda_a,\lambda_b), S\rangle,$$
 
 where $N=\{a, b\}$ is the set of players (*a* for Ann and *b* for Bob) and $S$ is the set of strategy profiles in the game depicted in Figure 12. Suppose that there are two types for Ann $(T_a=\{a_1, a_2\})$ and three types for Bob $(T_b=\{b_1, b_2, b_3\})$. The type functions $\lambda_a$ and $\lambda_b$ are defined as follows:
 
-|   |   | *l* | *c* | *r* |
-| --- | --- | --- | --- | --- |
-| $\lambda_a(a_1)$ | $b_1$ | 0.5 | 0.5 | 0 |
-| $b_2$ | 0 | 0 | 0 |   |
-| $b_3$ | 0 | 0 | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">$\lambda_a(a_1)$</th> <th>$b_1$</th> <td>0.5</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *l* | *c* | *r* |
-| --- | --- | --- | --- | --- |
-| $\lambda_a(a_2)$ | $b_1$ | 0 | 0.5 | 0 |
-| $b_2$ | 0 | 0 | 0.5 |   |
-| $b_3$ | 0 | 0 | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">$\lambda_a(a_2)$</th> <th>$b_1$</th> <td>0</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> <td>0.5</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *x* | *y* | *z* |
-| --- | --- | --- | --- | --- |
-| $\lambda_b(b_1)$ | $a_1$ | 0.5 | 0.5 | 0 |
-| $a_2$ | 0 | 0 | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_1)$</th> <th>$a_1$</th> <td>0.5</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *x* | *y* | *z* |
-| --- | --- | --- | --- | --- |
-| $\lambda_b(b_2)$ | $a_1$ | 0.25 | 0.25 | 0 |
-| $a_2$ | 0.25 | 0.25 | 0 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_2)$</th> <th>$a_1$</th> <td>0.25</td> <td>0.25</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0.25</td> <td>0.25</td> <td>0</td> </tr> </tbody> </table>
 
-|   |   | *x* | *y* | *z* |
-| --- | --- | --- | --- | --- |
-| $\lambda_b(b_3)$ | $a_1$ | 0.5 | 0 | 0 |
-| $a_2$ | 0 | 0 | 0.5 |   |
+<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_3)$</th> <th>$a_1$</th> <td>0.5</td> <td>0</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
 *Figure 14*
 
 We then consider the pairs $(s,t)$ where $s\in S_i$ and $t\in T_i$ and identify all the rational pairs as in Section 2.2.4 (i.e., where $s$ is a best response to $\lambda_i(t)$).
 
-- $\Rat_a=\{(x, a_1), (y, a_1), (z, a_2)\}$
-- $\Rat_b=\{(l, b_1), (c, b_1), (l, b_2), (c, b_2), (l, b_3) \}$
+* $\Rat_a=\{(x, a_1), (y, a_1), (z, a_2)\}$
+* $\Rat_b=\{(l, b_1), (c, b_1), (l, b_2), (c, b_2), (l, b_3) \}$
 
 The next step is to identify the types that *believe* that the other players are rational. For the type $a_1$, we have $\lambda_a(a_1)(\Rat_b)=1$; however, $\lambda_a(a_2)(b_2,r)=0.5$ but $(r,b_2)\not\in \Rat_b$. Thus, type $b_2$ does not believe that player *b* is rational. This can be turned into an iterative process based on the definition of common belief for Type Spaces from Section 2.3: For each $i\in N$, let $R_i^1=\Rat_i$. Suppose that for each $i\in N$, $R_i^n$ has been defined. Then, define $R_{-i}^n$ as follows:
 
@@ -751,11 +692,7 @@ See Friedenberg & Keisler (2021) for the strongest version of the above result. 
 
 There are two crucial assumptions needed for the proof of Lemma 3.2. The first assumption is that the players believe that their choices are *independent*. It is well-known that it may be rational to choose a strictly-dominated act when there is *act-state dependence* (cf. Schervish, Seidenfeld, & Kadane 1990)[^schervish-1990]. To illustrate, consider the so-called Prisoner’s Dilemma depicted in Figure 15 (see S. Kuhn 1997 [2019] for a complete discussion of the Prisoner’s Dilemma)[^kuhn-1997].
 
-|   |   | Bob |   |
-| --- | --- | --- | --- |
-|   |   | *c* | *d* |
-| Ann | *c* | 3,3 | 0,4 |
-| *d* | 4,0 | 1,1 |   |
+<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>c</em></th> <th><em>d</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>c</em></th> <td>3,3</td> <td>0,4</td> </tr> <tr> <th><em>d</em></th> <td>4,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 15:* A Prisoner’s Dilemma
 
@@ -763,26 +700,11 @@ In the Prisoner’s Dilemma, $c$ is strictly dominated by $d$ for both players. 
 
 The second assumption needed for the proof of Lemma 3.2 involves games with more than two players. With three or more players, Lemma 3.2 only holds if it is possible for the players to believe that the choices of the *other* players *are* correlated (Brandenburger & Dekel 1987; Brandenburger & Friedenberg 2008)[^brandenburger-1987][^brandenburger-2008][^brandenburger-2008-2]. The following example from Brandenburger & Friedenberg (2008) illustrates this point. Consider the following three person game where Ann’s strategies are $S_a=\{u,d\}$, Bob’s strategies are $S_b=\{l,r\}$ and Charles’ strategies are $S_c=\{x,y,z\}$ and their respective preferences for each outcome are given in the corresponding cell (where Ann’s utility is the number in the first component, Bob’s utility is the number in the second component, and Charles’ utility is the number in the third component):
 
-*$x$*
+<table> <caption>$x$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,3</td> <td>1,0,3</td> </tr> <tr> <th><em>d</em></th> <td>0,1,0</td> <td>0,0,0</td> </tr> </tbody> </table>
 
-|   | *l* | *r* |
-| --- | --- | --- |
-| *u* | 1,1,3 | 1,0,3 |
-| *d* | 0,1,0 | 0,0,0 |
+<table> <caption>$y$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,2</td> <td>1,0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,1,0</td> <td>1,1,2</td> </tr> </tbody> </table>
 
-*$y$*
-
-|   | *l* | *r* |
-| --- | --- | --- |
-| *u* | 1,1,2 | 1,0,0 |
-| *d* | 0,1,0 | 1,1,2 |
-
-*$z$*
-
-|   | *l* | *r* |
-| --- | --- | --- |
-| *u* | 1,1,0 | 1,0,0 |
-| *d* | 0,1,3 | 0,0,3 |
+<table> <caption>$z$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,0</td> <td>1,0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,1,3</td> <td>0,0,3</td> </tr> </tbody> </table>
 
 *Figure 16*
 
@@ -792,9 +714,9 @@ $$\begin{align*} \EU(x,p) & =3 * 0.5 + 0 * 0.5 \\ & =1.5\\ & = 0*0.5 + 3* 0.5 \\
 
 while $\EU(y,p)=2$. However, there is no probability measure $p\in \Delta(S_a\times S_b)$ such that $y$ is a best response to $p$ and $p(u,l)=p(u)\cdot p(l)$ (i.e., Charles believes that Ann and Bob’s choices are independent). To see this, suppose that $p$ is any probability representing Charles’ beliefs about Ann and Bob’s choices such that *α* is the probability assigned to $u$ and *β* is the probability assigned to $l$ and $p(u,l) = p(u)p(l)=\alpha\beta$. Note that this means that: $p(u, r) = \alpha(1-\beta),$ $p(d, l) = (1-\alpha)\beta$, and $p(d, r)=(1-\alpha)(1-\beta)$. Then, we have:
 
-- The expected utility of $x$ is $$\begin{align*} \EU(x, p) & = 3\alpha\beta +3\alpha(1-\beta)\\ & =3\alpha(\beta+(1-\beta))\\ & =3\alpha;\\ \end{align*} $$
-- The expected utility of $y$ is $$\EU(y, p) = 2\alpha\beta + 2(1-\alpha)(1-\beta);$$ and
-- The expected utility of $z$ is $$ \begin{align*} \EU(z, p) & = 3(1-\alpha)\beta+3(1-\alpha)(1-\beta) \\ &= 3(1-\alpha)(\beta+(1-\beta))\\ & =3(1-\alpha). \end{align*}$$
+* The expected utility of $x$ is $$\begin{align*} \EU(x, p) & = 3\alpha\beta +3\alpha(1-\beta)\\ & =3\alpha(\beta+(1-\beta))\\ & =3\alpha;\\ \end{align*} $$
+* The expected utility of $y$ is $$\EU(y, p) = 2\alpha\beta + 2(1-\alpha)(1-\beta);$$ and
+* The expected utility of $z$ is $$ \begin{align*} \EU(z, p) & = 3(1-\alpha)\beta+3(1-\alpha)(1-\beta) \\ &= 3(1-\alpha)(\beta+(1-\beta))\\ & =3(1-\alpha). \end{align*}$$
 
 There are two cases:
 
@@ -819,10 +741,10 @@ $$\langle N, T, \Act, \tau, (u_i)_{i\in N}\rangle,$$
 
 where
 
-- $N$ is a finite set of players;
-- $T$ is a tree describing the order of choices for each player: Formally, $T$ consists of a set of nodes and an immediate successor relation $\rightarrowtail$ (i.e., if $v$ and $v'$ are nodes, then $v\rightarrowtail v'$ means that $v'$ is the node immediately following $v$, called the successor of $v$). Suppose that $Z$ is the set of terminal nodes (i.e., nodes without any successors) and $V$ is the remaining nodes (called decision nodes). Let $v_0$ denote the initial node (i.e., the **root** of the tree). Each transition from a node $v$ to a successor node $v'$ is labeled by an **action** from the set $\Act$. We write $\Act(v)$ denote the set of actions available at $v$.
-- *τ* is a turn function assigning a player to each decision node $v\in V$. For each player $i\in N$, let $V_i=\{v\in V \mid \tau(v)=i\}$ be the set of nodes where $i$ is moving.
-- $u_i: Z\rightarrow \mathbb{R}$ is the utility function for player $i$ assigning real numbers to each terminal node.
+* $N$ is a finite set of players;
+* $T$ is a tree describing the order of choices for each player: Formally, $T$ consists of a set of nodes and an immediate successor relation $\rightarrowtail$ (i.e., if $v$ and $v'$ are nodes, then $v\rightarrowtail v'$ means that $v'$ is the node immediately following $v$, called the successor of $v$). Suppose that $Z$ is the set of terminal nodes (i.e., nodes without any successors) and $V$ is the remaining nodes (called decision nodes). Let $v_0$ denote the initial node (i.e., the **root** of the tree). Each transition from a node $v$ to a successor node $v'$ is labeled by an **action** from the set $\Act$. We write $\Act(v)$ denote the set of actions available at $v$.
+* *τ* is a turn function assigning a player to each decision node $v\in V$. For each player $i\in N$, let $V_i=\{v\in V \mid \tau(v)=i\}$ be the set of nodes where $i$ is moving.
+* $u_i: Z\rightarrow \mathbb{R}$ is the utility function for player $i$ assigning real numbers to each terminal node.
 
 A strategy is a plan that tells a player what to do at all of her decision nodes, even those which are excluded by the strategy itself.
 
@@ -838,10 +760,10 @@ Figure 17 shows an example of a game in extensive form (this game from Rosenthal
 
 The decision nodes for *a* and *b* are $V_A=\{v_1, v_3\}$ and $V_B=\{v_2\}$; and the terminal nodes are $O=\{o_1, o_2, o_3, o_4\}$. The labels of the edges are the actions of each player. For instance, $\Act(v_1)=\{O_1, I_1\}$. There are four strategies for *a* and two strategies for *b*. To simplify notation, we denote the players’ strategies by the sequence of choices at each of their decision nodes. For example, *a*’s strategy $s_A^1$ defined as $s_A^1(v_1)=O_1$ and $s_A^1(v_3)=O_3$ is denoted by the sequence $O_1O_3$. Thus, *a*’s strategies are:
 
-- $s_A^1=O_1O_3$,
-- $s_A^2=O_1I_3$,
-- $s_A^3=I_1O_3$ and
-- $s_A^4=I_1I_3$.
+* $s_A^1=O_1O_3$,
+* $s_A^2=O_1I_3$,
+* $s_A^3=I_1O_3$ and
+* $s_A^4=I_1I_3$.
 
 Note that *a*’s strategy $s_A^2$ specifies a move at $v_3$, even though the earlier move at $v_1$, $O_1$, means that *a* will not be given a chance to move at $v_3$. Similarly, Bob’s strategies will be denoted by $s_B^1=O_2$ and $s_B^2=I_2$, giving the actions chosen by *b* at his decision node. Then, for example, $\out(v_2,(s_A^2, s_B^2))=o_4$. Finally, if $X=\{s_A^1, s_A^4\}$, then
 
@@ -904,7 +826,7 @@ Arguments from the first group have been pioneered by Bicchieri (1988b)[^bicchie
 
 In particular, *a* will choose $O_1$ at her first decision node ($v_1$). No matter what she believes or knows, if *a* is rational then *a* would never play $I_3$ at her final decision node ($v_3$). Since *b* knows that *a* is rational and her only rational choice at $v_3$ is $I_3$, *b* knows that *a* will choose $I_3$ at $v_3$. Thus, if he is rational, then he will play $O_2$ at his decision node ($v_2$). Therefore, by assumptions (iii) and (iv), *a* knows that *b* will choose his only rational choice $O_2$ at $v_2$, and so, since *a* is rational, *a* will choose $O_1$ at her first decision node ($v_1$).
 
-Bicchieri (1988b)[^bicchieri-1988b] and Reny (1988, 1993)[^reny-1988][^reny-1993], have argued that this reasoning breaks down if we add just one level of knowledge of rationality, and so *a fortiori* if we assume that rationality is common knowledge (cf. Section 3.4 of the entry on common knowledge). Suppose that, alongside the assumptions (i)–(iv) that we saw lead to *a* and *b* to play their subgame perfect equilibrium strategies, *b* knows what *a* knows. That is, he knows that *a* knows that he is rational, and he knows that *a* knows that he knows that she is rational. Then *b* also knows that the only rational choice for *a* at the first node is $O_1$. Since he knows that *a* is rational, he also knows that the decision node $v_2$, where he was planning to play $O_2$, will not be reached. Taking the contrapositive of the previous statement, if *b* knows that $v_2$ has been reached—i.e., that *a* chose $I_1$ at $v_1$—then given what he otherwise knows about what *a* knows, he must conclude that her choice at the previous node was irrational, and so that common knowledge of rationality cannot hold. So *b* cannot simultaneously know that rationality is common knowledge and that $v_2$ has been reached.
+Bicchieri (1988b)[^bicchieri-1988b] and Reny (1988, 1993)[^reny-1988][^reny-1993], have argued that this reasoning breaks down if we add just one level of knowledge of rationality, and so *a fortiori* if we assume that rationality is common knowledge (cf. Section 3.4 of the entry on [common knowledge](../c/common-knowledge.md)). Suppose that, alongside the assumptions (i)–(iv) that we saw lead to *a* and *b* to play their subgame perfect equilibrium strategies, *b* knows what *a* knows. That is, he knows that *a* knows that he is rational, and he knows that *a* knows that he knows that she is rational. Then *b* also knows that the only rational choice for *a* at the first node is $O_1$. Since he knows that *a* is rational, he also knows that the decision node $v_2$, where he was planning to play $O_2$, will not be reached. Taking the contrapositive of the previous statement, if *b* knows that $v_2$ has been reached—i.e., that *a* chose $I_1$ at $v_1$—then given what he otherwise knows about what *a* knows, he must conclude that her choice at the previous node was irrational, and so that common knowledge of rationality cannot hold. So *b* cannot simultaneously know that rationality is common knowledge and that $v_2$ has been reached.
 
 The key idea is that the additional assumption that *b* knows what *a* knows gives him too much knowledge: it appears to undermine the very reasoning that leads to the subgame perfect equilibrium solution. Reny (1992)[^reny-1992] strengthened this observation by arguing that common knowledge of rationality is consistent only in trivial games where *every* node is reached by the subgame perfect equilibrium. Basu (1990)[^basu-1990] and later de Bruin (2008)[^bruin-2008] provide similar results, all of which can be interpreted as showing the impossibility of common knowledge of rationality to hold at states in which players make choices off the subgame perfect equilibrium path.
 
@@ -916,11 +838,11 @@ These impossibility results can, however, be re-interpreted in a way that has al
 
 **Example 3.11 (Epistemic model for the game in Figure 18)** Suppose that the set of states is $\{w_1, w_2, w_3, w_4, w_5\}$ with *σ* defined as follows:
 
-- $\sigma(w_1) = (O_1I_3, O_2)$
-- $\sigma(w_2) = (I_1I_3, O_2)$
-- $\sigma(w_3) = (I_1O_3, O_2)$
-- $\sigma(w_4) = (I_1I_3, I_2)$
-- $\sigma(w_5) = (I_1O_3, I_2)$
+* $\sigma(w_1) = (O_1I_3, O_2)$
+* $\sigma(w_2) = (I_1I_3, O_2)$
+* $\sigma(w_3) = (I_1O_3, O_2)$
+* $\sigma(w_4) = (I_1I_3, I_2)$
+* $\sigma(w_5) = (I_1O_3, I_2)$
 
 Let us assume that *a* always knows what state she is in: $\Pi_A(w_i) = \{w_i\}$ for all $i \in \{1,2,3, 4,5\}$. In states $w_1, w_4,$ and $w_5$, *b* knows what state he is in ($\Pi_B(w_i) = \{w_i\}$ for all $i \in \{1,4,5\}$), but *b* cannot distinguish states $w_2$ and $w_3$ $(\Pi_B(w_2) = \Pi_B(w_3) = \{w_2,w_3\}).$
 
@@ -966,63 +888,23 @@ A **Nash equilibrium** is a strategy profile in which no player has an incentive
 
 Many authors have observed that equilibrium play involve the players having *correct* beliefs about, or even knowledge of the *choices* of the others, and not necessarily about their rationality. Early statements of this observation can be found in Armbruster & Böge (1979), Spohn (1982)[^spohn-1982], and Tan & Werlang (1988). A well-known statement of this result is from Aumann & Brandenburger (1995). Before stating their result, we discuss an example that illustrates the key ideas. Consider the following coordination game, often called “HiLo” game.
 
-|   |   | *B* |   |
-| --- | --- | --- | --- |
-|   |   | *l* | *r* |
-| *A* | *u* | 2,2 | 0,0 |
-| *d* | 0,0 | 1,1 |   |
+<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>B</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>A</em></th> <th><em>u</em></th> <td>2,2</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 19*
 
 The game has two pure-strategy Nash equilibria: $(u,l)$ and $(d,r)$, where $(u, l)$ Parteo-dominates $(d, r)$ (both players strictly prefer the outcome $(u,l)$ to the outcome $(d, r)$). There is also a mixed-strategy equilibrium where *a* and *b* play, respectively, $u$ and $l$ with probability 1/3 (we denote this mixed-strategy for *a* by $(1/3u, 2/3d)$ and for *b* by $(1/3l, 2/3r)$). Suppose that $\cT$ is a type space for the game with three types for each player $T_A=\{a_1,a_2, a_3\}$ and $T_B=\{b_1,b_2,b_3\}$ with the following type functions:
 
-*$\lambda_A(a_1)$*
+<table> <caption>$\lambda_A(a_1)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0.5</td> <td>0.5</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-|   | *l* | *r* |
-| --- | --- | --- |
-| $b_1$ | 0.5 | 0.5 |
-| $b_2$ | 0 | 0 |
-| $b_3$ | 0 | 0 |
+<table> <caption>$\lambda_A(a_2)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
-*$\lambda_A(a_2)$*
+<table> <caption>$\lambda_A(a_3)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
-|   | *l* | *r* |
-| --- | --- | --- |
-| $b_1$ | 0.5 | 0 |
-| $b_2$ | 0 | 0 |
-| $b_3$ | 0 | 0.5 |
+<table> <caption>$\lambda_B(b_1)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-*$\lambda_A(a_3)$*
+<table> <caption>$\lambda_B(b_2)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
-|   | *l* | *r* |
-| --- | --- | --- |
-| $b_1$ | 0 | 0 |
-| $b_2$ | 0 | 0.5 |
-| $b_3$ | 0 | 0.5 |
-
-*$\lambda_B(b_1)$*
-
-|   | *u* | *d* |
-| --- | --- | --- |
-| $a_1$ | 0.5 | 0 |
-| $a_2$ | 0 | 0.5 |
-| $a_3$ | 0 | 0 |
-
-*$\lambda_B(b_2)$*
-
-|   | *u* | *d* |
-| --- | --- | --- |
-| $a_1$ | 0.5 | 0 |
-| $a_2$ | 0 | 0 |
-| $a_3$ | 0 | 0.5 |
-
-*$\lambda_B(b_3)$*
-
-|   | *u* | *d* |
-| --- | --- | --- |
-| $a_1$ | 0 | 0 |
-| $a_2$ | 0 | 0.5 |
-| $a_3$ | 0 | 0.5 |
+<table> <caption>$\lambda_B(b_3)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
 *Figure 20*
 
@@ -1046,11 +928,7 @@ There is another important lesson to draw from the epistemic characterization of
 
 A seminal result in game theory is that every finite game in strategic form has a Nash equilibrium (Nash 1951)[^nash-1951]. It is crucial for this result to allow players to adopt *mixed* strategies. Indeed, it is not hard to find games in which there are no pure-strategy Nash equilibria. Figure 21 is a well-known example of a *zero-sum* game in which there are no pure-strategy Nash equilibria (this game is called *matching pennies*).
 
-|   |   | *B* |   |
-| --- | --- | --- | --- |
-|   |   | *l* | *r* |
-| *A* | *u* | 1,−1 | −1,1 |
-| *d* | −1,1 | 1,−1 |   |
+<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>B</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>A</em></th> <th><em>u</em></th> <td>1,&minus;1</td> <td>&minus;1,1</td> </tr> <tr> <th><em>d</em></th> <td>&minus;1,1</td> <td>1,&minus;1</td> </tr> </tbody> </table>
 
 *Figure 21:* The matching pennies game
 
@@ -1122,11 +1000,7 @@ The third difference is that there is no analogue of Observation 3.3 for weak do
 
 Many authors have pointed out that these differences between weak and strict dominance creates a puzzle for the epistemic characterization of iterated removal of weakly dominated strategies (Samuelson 1992; Asheim & Dufwenberg 2003; Brandenburger, Friedenberg & Keisler 2008; Cubitt & Sugden 1994)[^asheim-2003][^brandenburger-2008][^brandenburger-2008-2][^cubitt-1994][^samuelson-1992]. To illustrate the puzzle, consider the following game (Samuelson, 1992)[^samuelson-1992]:
 
-|   |   | Bob |   |
-| --- | --- | --- | --- |
-|   |   | *l* | *r* |
-| Ann | *u* | 1,1 | 1,0 |
-| *d* | 1,0 | 0,1 |   |
+<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>u</em></th> <td>1,1</td> <td>1,0</td> </tr> <tr> <th><em>d</em></th> <td>1,0</td> <td>0,1</td> </tr> </tbody> </table>
 
 *Figure 22*: Game from Samuelson (1992)[^samuelson-1992].
 
@@ -1196,13 +1070,13 @@ Much of the work in epistemic game theory can be viewed as an attempt to use pre
 
 The reader interested in more extensive coverage of all or some of the topics discussed in this entry should consult the following articles and books.
 
-- *Logic in Games*, by Johan van Benthem: This book uses the tools of modal logic broadly conceived to discuss many of the issues raised in this entry (2014, MIT Press).
-- *The Language of Game Theory*, by Adam Brandenburger: A collection of Brandenburger’s key papers on epistemic game theory (2014, World Scientific Series in Economic Theory).
-- “Epistemic Foundations of Game Theory”, by Giacomo Bonanno: A survey paper aimed at logicians and computer scientists covering the main technical results in epistemic game theory (Chapter 9 in the *Handbook of Logics for Knowledge and Belief*, 2015, [Bonanno 2015 available online](https://faculty.econ.ucdavis.edu/faculty/bonanno/PDF/handbook.pdf)).
-- “Rationality and Knowledge in Game Theory”, by Eddie Dekel and Faruk Gul: An early survey paper discussing important foundational questions about rational choice and representing knowledge in game-theoretic situations (Chapter 5 in *Advances in Economics and Econometrics: Theory and Applications*, 1997, Cambridge University Press, [Dekel and Gul 1997 available online](https://cet.econ.northwestern.edu/dekel/pdf/rationality-and-knowledge-in-game-theory.pdf)).
-- “Epistemic Game Theory”, by Eddie Dekel and Marciano Siniscalchi: A survey paper aimed at economists covering the main technical results of epistemic game theory (Chapter 12 in the *Handbook of Game Theory with Economic Applications*, 2015, [Dekel and Siniscalchi 2015 available online](http://faculty.wcas.northwestern.edu/~msi661/EpistemicGameTheory-131120.pdf)).
-- *Epistemic Game Theory: Reasoning and Choice*, by Andrés Perea: An introduction to epistemic game theory covering many of the topics presented in this entry (2012, Cambridge University Press).
-- *The Bounds of Reason: Game Theory and the Unification of the Behavioral Sciences*, by Herbert Gintis: This book offers a broad overview of the social and behavioral science using the ideas of epistemic game theory (2009, Princeton University Press).
+* *Logic in Games*, by Johan van Benthem: This book uses the tools of modal logic broadly conceived to discuss many of the issues raised in this entry (2014, MIT Press).
+* *The Language of Game Theory*, by Adam Brandenburger: A collection of Brandenburger’s key papers on epistemic game theory (2014, World Scientific Series in Economic Theory).
+* “Epistemic Foundations of Game Theory”, by Giacomo Bonanno: A survey paper aimed at logicians and computer scientists covering the main technical results in epistemic game theory (Chapter 9 in the *Handbook of Logics for Knowledge and Belief*, 2015, [Bonanno 2015 available online](https://faculty.econ.ucdavis.edu/faculty/bonanno/PDF/handbook.pdf)).
+* “Rationality and Knowledge in Game Theory”, by Eddie Dekel and Faruk Gul: An early survey paper discussing important foundational questions about rational choice and representing knowledge in game-theoretic situations (Chapter 5 in *Advances in Economics and Econometrics: Theory and Applications*, 1997, Cambridge University Press, [Dekel and Gul 1997 available online](https://cet.econ.northwestern.edu/dekel/pdf/rationality-and-knowledge-in-game-theory.pdf)).
+* “Epistemic Game Theory”, by Eddie Dekel and Marciano Siniscalchi: A survey paper aimed at economists covering the main technical results of epistemic game theory (Chapter 12 in the *Handbook of Game Theory with Economic Applications*, 2015, [Dekel and Siniscalchi 2015 available online](http://faculty.wcas.northwestern.edu/~msi661/EpistemicGameTheory-131120.pdf)).
+* *Epistemic Game Theory: Reasoning and Choice*, by Andrés Perea: An introduction to epistemic game theory covering many of the topics presented in this entry (2012, Cambridge University Press).
+* *The Bounds of Reason: Game Theory and the Unification of the Behavioral Sciences*, by Herbert Gintis: This book offers a broad overview of the social and behavioral science using the ideas of epistemic game theory (2009, Princeton University Press).
 
 ## References（引用注释）
 
@@ -1210,20 +1084,16 @@ The reader interested in more extensive coverage of all or some of the topics di
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-game). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemic-game/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemic-game&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemic-game/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-game" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemic-game/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemic-game&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemic-game/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Catonini, Emiliano and Nicodemo De Vito, 2023, “[Cautious belief and iterated admissibility](https://arxiv.org/abs/2305.15330)”, manuscript, arxiv.org.
-- Catonini, Emiliano and Antonio Penta, 2022, “Backward induction reasoning beyond backward induction”, Economics Working Paper Series, Working Paper No. 1815. [[Catonini & Penta 2022 available online](https://bse.eu/research/working-papers/backward-induction-reasoning-beyond-backward-induction)]
+* Catonini, Emiliano and Nicodemo De Vito, 2023, “[Cautious belief and iterated admissibility](https://arxiv.org/abs/2305.15330)”, manuscript, arxiv.org.
+* Catonini, Emiliano and Antonio Penta, 2022, “Backward induction reasoning beyond backward induction”, Economics Working Paper Series, Working Paper No. 1815. [[Catonini & Penta 2022 available online](https://bse.eu/research/working-papers/backward-induction-reasoning-beyond-backward-induction)]
 
 ## Related Entries
 
-belief | belief, formal representations of | common knowledge | decision theory: causal | epistemology, formal | game theory | logic: dynamic epistemic | logic: epistemic | logic: for analyzing games | prisoner’s dilemma | rational choice, normative: expected utility
+[belief](../b/belief.md) | [belief, formal representations of](../f/formal-belief.md) | [common knowledge](../c/common-knowledge.md) | [decision theory: causal](../d/decision-causal.md) | [epistemology, formal](../f/formal-epistemology.md) | [game theory](../g/game-theory.md) | [logic: dynamic epistemic](../d/dynamic-epistemic.md) | [logic: epistemic](../l/logic-epistemic.md) | [logic: for analyzing games](../l/logics-for-games.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md)
 
 ### Acknowledgments
 
@@ -1341,7 +1211,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^baltag-2009]: Baltag, Alexandru, Sonja Smets, and Jonathan Alexander Zvesper, 2009, “Keep ‘Hoping’ for Rationality: A Solution to the Backward Induction Paradox”, *Synthese*, 169(2): 301–333. doi:10.1007/s11229-009-9559-z
 
-[^baltag-2016]: Baltag, Alexandru and Bryan Renne, 2016, “Dynamic Epistemic Logic”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic](https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic)>.
+[^baltag-2016]: Baltag, Alexandru and Bryan Renne, 2016, “Dynamic Epistemic Logic”, in *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic](../d/dynamic-epistemic.md)>.
 
 [^barelli-2009]: Barelli, Paulo, 2009, “Consistency of Beliefs and Epistemic Conditions for Nash and Correlated Equilibria”, *Games and Economic Behavior*, 67(2): 363–375. doi:10.1016/j.geb.2009.02.003
 
@@ -1373,7 +1243,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^benthem-2011]: –––, 2011, *Logical Dynamics of Information and Interaction*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511974533
 
-[^benthem-2019]: van Benthem, Johan and Dominik Klein, 2019 [2022], “Logics for Analyzing Games”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2022/entries/logics-for-games/](https://plato.stanford.edu/archives/win2022/entries/logics-for-games/)>.
+[^benthem-2019]: van Benthem, Johan and Dominik Klein, 2019 [2022], “Logics for Analyzing Games”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2022/entries/logics-for-games/](../l/logics-for-games.md)>.
 
 [^benthem-2011-2]: van Benthem, Johan, Eric Pacuit, and Olivier Roy, 2011 “Toward a theory of play: A logical perspective on games and interaction”, *Games* 2.1: 52–86.
 
@@ -1431,7 +1301,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^brandenburger-2023]: –––, 2023, “The Relationship between Strong Belief and Assumption”, *Synthese*, 201(5): 175. doi:10.1007/s11229-023-04167-6
 
-[^briggs-2014]: Briggs, R. A., 2014 [2019], “Normative Theories of Rational Choice: Expected Utility”, *The Stanford Encyclopedia of Philosophy*, (Fall 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/rationality-normative-utility/](https://plato.stanford.edu/archives/fall2019/entries/rationality-normative-utility/)>.
+[^briggs-2014]: Briggs, R. A., 2014 [2019], “Normative Theories of Rational Choice: Expected Utility”, *The Stanford Encyclopedia of Philosophy*, (Fall 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/rationality-normative-utility/](../r/rationality-normative-utility.md)>.
 
 [^bruin-2008]: de Bruin, Boudewijn, 2008, “Common Knowledge of Rationality in Extensive Games”, *Notre Dame Journal of Formal Logic*, 49(3): 261–280. doi:10.1215/00294527-2008-011
 
@@ -1479,7 +1349,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^galeazzi-2023]: Galeazzi, Paolo and Johannes Marti, 2023, “Choice Structures in Games”, *Games and Economic Behavior*, 140: 431–455. doi:10.1016/j.geb.2023.05.002
 
-[^genin-2020]: Genin, Konstantin and Franz Huber, 2020 [2022], “Formal Representations of Belief”, *The Stanford Encyclopedia of Philosophy* (Spring 2022 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2022/entries/formal-belief/](https://plato.stanford.edu/archives/spr2022/entries/formal-belief/)>.
+[^genin-2020]: Genin, Konstantin and Franz Huber, 2020 [2022], “Formal Representations of Belief”, *The Stanford Encyclopedia of Philosophy* (Spring 2022 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2022/entries/formal-belief/](../f/formal-belief.md)>.
 
 [^gintis-2009]: Gintis, Herbert, 2009, “The Local Best Response Criterion: An Epistemic Approach to Equilibrium Refinement”, *Journal of Economic Behavior & Organization*, 71(2): 89–97. doi:10.1016/j.jebo.2009.03.008
 
@@ -1541,7 +1411,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^kuhn-1953]: Kuhn, Harold William, 1953, “Extensive Games and the Problem of Information”, in *Contributions to the Theory of Games (AM-28), Volume II*, Harold William Kuhn and Albert William Tucker (eds.), Princeton, NJ: Princeton University Press, 193–216. doi:10.1515/9781400881970-012
 
-[^kuhn-1997]: Kuhn, Steven, 1997 [2019], “Prisoner’s Dilemma”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/prisoner-dilemma/](https://plato.stanford.edu/archives/win2019/entries/prisoner-dilemma/)>.
+[^kuhn-1997]: Kuhn, Steven, 1997 [2019], “Prisoner’s Dilemma”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/prisoner-dilemma/](../p/prisoner-dilemma.md)>.
 
 [^la-2009]: La Mura, Pierfrancesco, 2009, “Game Theory without Decision-Theoretic Paradoxes”, in *Algorithmic Decision Theory: First International Conference, ADT 2009, Venice, Italy, October 2009*, Francesca Rossi and Alexis Tsoukias (eds.), (Lecture Notes in Computer Science 5783), Berlin/Heidelberg: Springer, 316–327. doi:10.1007/978-3-642-04428-1_28
 
@@ -1621,7 +1491,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^rêgo-2012]: Rêgo, Leandro C. and Joseph Y. Halpern, 2012, “Generalized Solution Concepts in Games with Possibly Unaware Players”, *International Journal of Game Theory*, 41(1): 131–155. doi:10.1007/s00182-011-0276-8
 
-[^rendsvig-2019]: Rendsvig, Rasmus and John Symons, 2019 [2021], “Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-epistemic/](https://plato.stanford.edu/archives/sum2021/entries/logic-epistemic/)>.
+[^rendsvig-2019]: Rendsvig, Rasmus and John Symons, 2019 [2021], “Epistemic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-epistemic/](../l/logic-epistemic.md)>.
 
 [^reny-1988]: Reny, Philip J., 1988, “Common Knowledge and Games with Perfect Information”, in *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association, 1988*, volume 2, 363–369.
 
@@ -1633,7 +1503,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^rosenthal-1981]: Rosenthal, R.W., 1981, “Games of perfect information, predatory pricing and the chain-store paradox”, *Journal of Economic theory*, 25(1), pp.92–100.
 
-[^ross-1997]: Ross, Don, 1997 [2024], “Game Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 edition), Edward N. Zalta (ed.), URL = <[ https://plato.stanford.edu/archives/win2024/entries/game-theory/ ](https://plato.stanford.edu/archives/win2024/entries/game-theory/)>.
+[^ross-1997]: Ross, Don, 1997 [2024], “Game Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 edition), Edward N. Zalta (ed.), URL = <[ https://plato.stanford.edu/archives/win2024/entries/game-theory/ ](../g/game-theory.md)>.
 
 [^roy-2013]: Roy, Olivier and Eric Pacuit, 2013, “Substantive Assumptions in Interaction: A Logical Perspective”, *Synthese*, 190(5): 891–908. doi:10.1007/s11229-012-0191-y
 
@@ -1655,7 +1525,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^schwarz-2015]: Schwarz, Wolfgang, 2015, “Lost Memories and Useless Coins: Revisiting the Absentminded Driver”, *Synthese*, 192(9): 3011–3036. doi:10.1007/s11229-015-0699-z
 
-[^schwitzgebel-2006]: Schwitzgebel, Eric, 2006 [2021], “Belief”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2021/entries/belief/](https://plato.stanford.edu/archives/win2021/entries/belief/)>.
+[^schwitzgebel-2006]: Schwitzgebel, Eric, 2006 [2021], “Belief”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2021/entries/belief/](../b/belief.md)>.
 
 [^schipper-2015]: Schipper, Burkhard C., 2015, “Awareness”, in *Handbook of Epistemic Logic*, Hans van Ditmarsch, Joseph Y. Halpern, W. van der Hoek, and Barteld Pieter Kooi (eds.), UK: College Publications, 77–146.
 
@@ -1683,7 +1553,7 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^vanderschraaf-2001]: Vanderschraaf, Peter, 2001, *Learning and Coordination: Inductive Deliberation, Equilibrium, and Convention*, (Studies in Ethics), New York: Routledge. doi:10.4324/9781315054797
 
-[^vanderschraaf-2005]: Vanderschraaf, Peter and Giacomo Sillari, 2005 [2022], “Common Knowledge”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2022/entries/common-knowledge/](https://plato.stanford.edu/archives/fall2022/entries/common-knowledge/)>.
+[^vanderschraaf-2005]: Vanderschraaf, Peter and Giacomo Sillari, 2005 [2022], “Common Knowledge”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2022/entries/common-knowledge/](../c/common-knowledge.md)>.
 
 [^waugh-2009]: Waugh, Kevin, Martin Zinkevich, Michael Johanson, Morgan Kan, David Schnizlein, and Michael Bowling, 2009, “A Practical Use of Imperfect Recall”, in *Proceedings of the Eighth Symposium on Abstraction, Reformulation and Approximation (SARA)*.
 
@@ -1691,9 +1561,9 @@ $$U_i(m) = \sum_{\mathbf{s}\in S} \mathbf{m}_1(\mathbf{s}_1)*\cdots \mathbf{m}_n
 
 [^weibull-1995]: Weibull, Jörgen W., 1995, *Evolutionary Game Theory*, Cambridge, MA: MIT Press.
 
-[^weirich-2008]: Weirich, Paul, 2008 [2020], “Causal Decision Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/decision-causal/](https://plato.stanford.edu/archives/win2020/entries/decision-causal/)>.
+[^weirich-2008]: Weirich, Paul, 2008 [2020], “Causal Decision Theory”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/decision-causal/](../d/decision-causal.md)>.
 
-[^weisberg-2015]: Weisberg, Jonathan, 2015 [2021], “Formal Epistemology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/formal-epistemology/](https://plato.stanford.edu/archives/spr2021/entries/formal-epistemology/)>.
+[^weisberg-2015]: Weisberg, Jonathan, 2015 [2021], “Formal Epistemology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/formal-epistemology/](../f/formal-epistemology.md)>.
 
 [^zhou-2010]: Zhou, Chunlai, 2010, “Probability Logic of Finitely Additive Beliefs”, *Journal of Logic, Language and Information*, 19(3): 247–282. doi:10.1007/s10849-009-9100-2
 

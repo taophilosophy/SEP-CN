@@ -1,4 +1,5 @@
 # Folk Psychology as a Theory
+
 **First published Mon Sep 22, 1997; substantive revision Thu Nov 6, 2025**
 
 *Hutto, Daniel, Ravenscroft, Ian*
@@ -355,21 +356,17 @@ As to the question of how these results are achieved, LLMs clearly do not have a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=folkpsych-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/folkpsych-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=folkpsych-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/folkpsych-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=folkpsych-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/folkpsych-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=folkpsych-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/folkpsych-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Schuwerk, Tobias, et al., 2025, “Action Anticipation Based on an Agent’s Epistemic State in Toddlers and Adults”, preprint at *PsyArXiv*. doi:10.31234/osf.io/x4jbm_v2
+* Schuwerk, Tobias, et al., 2025, “Action Anticipation Based on an Agent’s Epistemic State in Toddlers and Adults”, preprint at *PsyArXiv*. doi:10.31234/osf.io/x4jbm_v2
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-animal: cognition | belief | folk psychology: as mental simulation | functionalism | Lewis, David | materialism: eliminative | mental representation | neuroscience, philosophy of | Sellars, Wilfrid
+[animal: cognition](../c/cognition-animal.md) | [belief](../b/belief.md) | [folk psychology: as mental simulation](../f/folkpsych-simulation.md) | [functionalism](../f/functionalism.md) | [Lewis, David](../d/david-lewis.md) | [materialism: eliminative](../m/materialism-eliminative.md) | [mental representation](../m/mental-representation.md) | [neuroscience, philosophy of](../n/neuroscience.md) | [Sellars, Wilfrid](../s/sellars.md)
 
 [^anderson-2014]: Anderson, Michael L., 2014, *After Phrenology: Neural Reuse and the Interactive Brain*, Cambridge, MA: MIT Press.
 

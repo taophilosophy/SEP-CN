@@ -1,4 +1,5 @@
 # Aristotle’s Metaphysics
+
 **First published Sun Oct 8, 2000; substantive revision Fri Jan 24, 2025**
 
 *Cohen, S. Marc, Reeve, C. D. C.*
@@ -125,7 +126,7 @@ But the implication of this idea for the definitions of hylomorphic compounds is
 
 Aristotle flirts with the idea of distinguishing between different senses in which one thing can be a part of another (1034ᵇ33), but instead proposes a different solution: to specify carefully the whole of which the matter is allegedly a part. “And of the compound statue the bronze is a part, but of what is said to be a statue as form it is not a part” (1035ᵃ6). Similarly, “even if the line, when divided, passes away into the halves, or the human into the bones, sinews, and flesh, it is not the case that because of this they are composed of these as being parts of the substance” (1035ᵃ17–20). Rather, “what is divided into these as into matter is not the substance but the compound” (1035ᵇ20–1).
 
-In restating his point “yet more perspicuously” (1035ᵇ4), Aristotle notes parenthetically another important aspect of his theory of substance. He reiterates the priority of form, and its parts, to the matter into which a compound is divided, and notes that “the soul of animals (for this is substance of the animate) is the substance that is in accord with the account and is the form and the essence” (1035ᵇ14–5). The idea recurs in Ζ.11, where he announces that “it is clear too that the soul is primary substance, whereas the body is matter” (1037ᵃ5). It is further developed, in the *Metaphysics*, in Ζ.17, as we will see below, and especially in *De Anima*. For more detail on this topic, see Section 3 of the entry on Aristotle’s psychology.
+In restating his point “yet more perspicuously” (1035ᵇ4), Aristotle notes parenthetically another important aspect of his theory of substance. He reiterates the priority of form, and its parts, to the matter into which a compound is divided, and notes that “the soul of animals (for this is substance of the animate) is the substance that is in accord with the account and is the form and the essence” (1035ᵇ14–5). The idea recurs in Ζ.11, where he announces that “it is clear too that the soul is primary substance, whereas the body is matter” (1037ᵃ5). It is further developed, in the *Metaphysics*, in Ζ.17, as we will see below, and especially in *De Anima*. For more detail on this topic, see Section 3 of the entry on [Aristotle’s psychology](../a/aristotle-psychology.md).
 
 Returning now to the problem raised by the apparent need to refer to matter in the definition of a substance, we may note that the solution Aristotle offered in Ζ.10 is only partially successful. His point seems to be that whereas bronze may be a part of a particular statue, neither that particular batch of bronze nor even bronze in general enters into the essence of statue, since being made of bronze is no part of what it is to be a statue. But that is only because statues, although they must be made of some kind of matter, do not require any particular kind of matter. But what about kinds of substances that do require particular kinds of matter? Aristotle’s distinction between form and compound cannot be used in such cases to isolate essence from matter. Thus there may after all be reasons for thinking that reference to matter will have to intrude into at least some definitions.
 
@@ -146,7 +147,7 @@ But Ζ.13 throws our entire understanding into disarray. Aristotle begins by ret
 Ζ.13 therefore produces a fundamental tension in Aristotle’s metaphysics that has fragmented his interpreters. Some maintain that Aristotle’s theory is ultimately inconsistent, on the grounds that it is committed to all three of the following propositions:
 
 > | (i) | Substance is form. |
-> | --- | --- |
+> | --- | ------------------ |
 > | (ii) | Form is universal. |
 > | (iii) | No universal is a substance. |
 
@@ -160,7 +161,7 @@ In our opinion, the indefinability of particulars makes it impossible for substa
 
 ## 11. Substance as Cause of Being
 
-In Ζ.17 Aristotle proposes a new point of departure in his effort to say what sort of a thing substance is. The new idea is that a substance is a “starting-point and cause” (*archê kai aitia*, 1041ᵃ9) of being. Before looking at the details of his account, we will need to make a brief detour into Aristotle’s theory of causes. The relevant texts are *Physics* II.3, *Posterior* *Analytics* II.11, and *Metaphysics* Α.3 and Δ.2. See also the entry on Aristotle’s natural philosophy and Section 2 of the entry on Aristotle’s psychology.
+In Ζ.17 Aristotle proposes a new point of departure in his effort to say what sort of a thing substance is. The new idea is that a substance is a “starting-point and cause” (*archê kai aitia*, 1041ᵃ9) of being. Before looking at the details of his account, we will need to make a brief detour into Aristotle’s theory of causes. The relevant texts are *Physics* II.3, *Posterior* *Analytics* II.11, and *Metaphysics* Α.3 and Δ.2. See also the entry on [Aristotle’s natural philosophy](../a/aristotle-natphil.md) and Section 2 of the entry on [Aristotle’s psychology](../a/aristotle-psychology.md).
 
 The word *aitia* (“cause” or, perhaps better, “explanation”), Aristotle tells us, is “said in many ways.” In one sense, a cause is “that out of which a thing comes to be, and which persists; e.g., bronze, silver, and the genus of these are causes of a statue or a bowl” (*Physics* 194ᵇ24). A cause in this sense has been traditionally called a *material* cause, although Aristotle himself did not use this label. In a second sense, a cause is “the form … the account of the essence” (194ᵇ27), traditionally called the *formal* cause. A third sense, traditionally called the *efficient* cause, is “the primary source of change or rest” (194ᵇ30). In this sense, Aristotle says, an adviser is the cause of an action, a father is the cause of his child, and in general the producer is the cause of the product. Fourth is what is traditionally called the *final* cause, which Aristotle characterizes as “the end (*telos*), that for which a thing is done” (194ᵇ33). In this sense, he says, health is the cause of walking, since we might explain a person’s walking by saying that he walks in order to be healthy—health is what the walking is *for*. Note that, as in this case, “things may be causes of one another—hard work of fitness, and fitness of hard work—although not in the same sense: fitness is what hard work is for, whereas hard work is principle of motion” (195ᵃ10). So hard work is the efficient cause of fitness, since one becomes fit by means of hard work, while fitness is the final cause of hard work, since one works hard in order to become fit.
 
@@ -274,84 +275,84 @@ The idea is this. Since forms or essences are universals, you and I may both kno
 
 ## 15. Glossary of Aristotelian Terminology
 
-- accident: *sumbebêkos*
-- accidental: *kata sumbebêkos*
-- account: *logos*
-- activity: *energeia*
-- actuality: *entelecheia*
-- alteration: *alloiôsis*
-- affirmative: *kataphatikos*
-- assertion: *apophansis* (sentence with a truth value, declarative sentence)
-- assumption: *hupothesis*
-- attribute: *pathos*
-- axiom: *axioma*
-- be: *einai*
-- being(s): *on*, *onta*
-- belong: *huparchein*
-- category: *katêgoria*
-- cause: *aition*, *aitia*
-- change: *kinêsis*, *metabolê*
-- come to be: *gignesthai*
-- coming to be: *genesis*
-- contradict: *antiphanai*
-- contradiction: *antiphasis* (in the sense “contradictory pair of propositions” and also in the sense “denial of a proposition”)
-- contrary: *enantion*
-- definition: *horos*, *horismos*
-- demonstration: *apodeixis*
-- denial (of a proposition): *apophasis*
-- dialectic: *dialektikê*
-- differentia: *diaphora*; specific difference, *eidopoios diaphora*
-- distinctive: *idios*, *idion*
-- end: *telos*
-- essence: *to ti ên einai*, *to ti esti*
-- essential: *en tôi ti esti*, *en tôi ti ên einai* (of predications); *kath’ hauto* (of attributes)
-- exist: *einai*
-- explanation: *aition*, *aitia*
-- final cause: *hou heneka* (literally, “what something is for”)
-- form: *eidos*, *morphê*
-- formula: *logos*
-- function: *ergon*
-- genus: *genos*
-- homonymous: *homônumon*
-- immediate: *amesos*
-- impossible: *adunaton*
-- in respect of itself: *kath’ hauto*
-- individual: *atomon*, *tode ti*
-- induction: *epagôgê*
-- infinite: *apeiron*
-- kind: *genos*, *eidos*
-- knowledge: *epistêmê*
-- matter: *hulê*
-- movement: *kinêsis*
-- nature: *phusis*
-- negation (of a term): *apophasis*
-- particular: *en merei*, *epi meros* (of a proposition); *kath’hekaston* (of individuals)
-- peculiar: *idios*, *idion*
-- per se: *kath’ hauto*
-- perception: *aisthêsis*
-- perplexity: *aporia*
-- possible: *dunaton*, *endechomenon*; *endechesthai* (verb: “be possible”)
-- potentially: *dunamei*
-- potentiality: *dunamis*
-- predicate: *katêgorein* (verb); *katêegoroumenon*(“what is predicated”)
-- predication: *katêgoria* (act or instance of predicating, type of predication)
-- principle: *archê* (starting point of a demonstration)
-- qua: *hêi*
-- quality: *poion*
-- quantity: *poson*
-- refute: *elenchein*; refutation, *elenchos*
-- separate: *chôriston*
-- said in many ways: *pollachôs legetai*
-- science: *epistêmê*
-- soul: *psuchê*
-- species: *eidos*
-- specific: *eidopoios* (of a differentia that “makes a species”, *eidopoios diaphora*)
-- subject: *hupokeimenon*
-- substance: *ousia*
-- term: *horos*
-- this: *tode ti*
-- universal: *katholou* (both of propositions and of individuals)
-- wisdom: *sophia*
+* accident: *sumbebêkos*
+* accidental: *kata sumbebêkos*
+* account: *logos*
+* activity: *energeia*
+* actuality: *entelecheia*
+* alteration: *alloiôsis*
+* affirmative: *kataphatikos*
+* assertion: *apophansis* (sentence with a truth value, declarative sentence)
+* assumption: *hupothesis*
+* attribute: *pathos*
+* axiom: *axioma*
+* be: *einai*
+* being(s): *on*, *onta*
+* belong: *huparchein*
+* category: *katêgoria*
+* cause: *aition*, *aitia*
+* change: *kinêsis*, *metabolê*
+* come to be: *gignesthai*
+* coming to be: *genesis*
+* contradict: *antiphanai*
+* contradiction: *antiphasis* (in the sense “contradictory pair of propositions” and also in the sense “denial of a proposition”)
+* contrary: *enantion*
+* definition: *horos*, *horismos*
+* demonstration: *apodeixis*
+* denial (of a proposition): *apophasis*
+* dialectic: *dialektikê*
+* differentia: *diaphora*; specific difference, *eidopoios diaphora*
+* distinctive: *idios*, *idion*
+* end: *telos*
+* essence: *to ti ên einai*, *to ti esti*
+* essential: *en tôi ti esti*, *en tôi ti ên einai* (of predications); *kath’ hauto* (of attributes)
+* exist: *einai*
+* explanation: *aition*, *aitia*
+* final cause: *hou heneka* (literally, “what something is for”)
+* form: *eidos*, *morphê*
+* formula: *logos*
+* function: *ergon*
+* genus: *genos*
+* homonymous: *homônumon*
+* immediate: *amesos*
+* impossible: *adunaton*
+* in respect of itself: *kath’ hauto*
+* individual: *atomon*, *tode ti*
+* induction: *epagôgê*
+* infinite: *apeiron*
+* kind: *genos*, *eidos*
+* knowledge: *epistêmê*
+* matter: *hulê*
+* movement: *kinêsis*
+* nature: *phusis*
+* negation (of a term): *apophasis*
+* particular: *en merei*, *epi meros* (of a proposition); *kath’hekaston* (of individuals)
+* peculiar: *idios*, *idion*
+* per se: *kath’ hauto*
+* perception: *aisthêsis*
+* perplexity: *aporia*
+* possible: *dunaton*, *endechomenon*; *endechesthai* (verb: “be possible”)
+* potentially: *dunamei*
+* potentiality: *dunamis*
+* predicate: *katêgorein* (verb); *katêegoroumenon*(“what is predicated”)
+* predication: *katêgoria* (act or instance of predicating, type of predication)
+* principle: *archê* (starting point of a demonstration)
+* qua: *hêi*
+* quality: *poion*
+* quantity: *poson*
+* refute: *elenchein*; refutation, *elenchos*
+* separate: *chôriston*
+* said in many ways: *pollachôs legetai*
+* science: *epistêmê*
+* soul: *psuchê*
+* species: *eidos*
+* specific: *eidopoios* (of a differentia that “makes a species”, *eidopoios diaphora*)
+* subject: *hupokeimenon*
+* substance: *ousia*
+* term: *horos*
+* this: *tode ti*
+* universal: *katholou* (both of propositions and of individuals)
+* wisdom: *sophia*
 
 ## References（引用注释）
 
@@ -359,19 +360,15 @@ The idea is this. Since forms or essences are universals, you and I may both kno
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [An Outline of Metaphysics Ζ](http://faculty.washington.edu/smcohen/zetaoutl.htm), by S. Marc Cohen.
+* [An Outline of Metaphysics Ζ](http://faculty.washington.edu/smcohen/zetaoutl.htm), by S. Marc Cohen.
 
 ## Related Entries
 
-Aristotle, General Topics: categories | Aristotle, General Topics: logic | Aristotle, General Topics: psychology | Aristotle, Special Topics: causality | Aristotle, Special Topics: natural philosophy
+[Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Aristotle, Special Topics: causality](../a/aristotle-causality.md) | [Aristotle, Special Topics: natural philosophy](../a/aristotle-natphil.md)
 
 ### Acknowledgments
 

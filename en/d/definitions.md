@@ -1,4 +1,5 @@
 # Definitions
+
 **First published Thu Apr 10, 2008; substantive revision Wed Sep 13, 2023**
 
 *Gupta, Anil, Mackereth, Stephen*
@@ -49,7 +50,7 @@ Descriptive definitions, like stipulative ones, spell out meaning, but they also
 
 It is useful to distinguish three grades of descriptive adequacy of a definition: extensional, intensional, and sense. A definition is *extensionally adequate* iff there are no actual counterexamples to it; it is *intensionally adequate* iff there are no possible counterexamples to it; and it is *sense adequate* (or *analytic*) iff it endows the defined term with the right sense. (The last grade of adequacy itself subdivides into different notions, for “sense” can be spelled out in several different ways.) The definition “Water is H₂O,” for example, is intensionally adequate because the identity of water and H₂O is necessary (assuming the Kripke-Putnam view about the rigidity of natural-kind terms); the definition is therefore extensionally adequate also. But it is not sense-adequate, for the sense of ‘water’ is not at all the same as that of ‘H₂O’. The definition ‘George Washington is the first President of the United States’ is adequate only extensionally but not in the other two grades, while ‘man is a laughing animal’ fails to be adequate in all three grades. When definitions are put to an epistemological use, intensional adequacy is generally insufficient. For such definitions cannot underwrite the rationality or the apriority of a problematic subject matter.
 
-See Quine 1951 & 1960 for skepticism about analytic definitions; see also the entry on the analytic/synthetic distinction. Horty 2007 offers some ways of thinking about senses of defined expressions, especially within a Fregean semantic theory.
+See Quine 1951 & 1960 for skepticism about analytic definitions; see also the entry on the [analytic/synthetic distinction](../a/analytic-synthetic.md). Horty 2007 offers some ways of thinking about senses of defined expressions, especially within a Fregean semantic theory.
 
 ### 1.5 Explicative definitions
 
@@ -331,7 +332,7 @@ In application to ordinary, informal definitions, the Vicious-Circle Principle d
 
 The Vicious-Circle Principle serves, nevertheless, as an effective motivation for a particular account of legitimate concepts and definitions, namely that embodied in Russell’s Ramified Type Theory. The idea here is that one begins with some unproblematic resources that involve no quantification over propositions, concepts, and such. These resources enable one to define, for example, various unary concepts, which are thereby assured of satisfying the Vicious-Circle Principle. Quantification over these concepts is thus bound to be legitimate, and can be added to the language. The same holds for propositions and for concepts falling under other types: for each type, a quantifier can be added that ranges over items (of that type) that are definable using the initial unproblematic resources. The new quantificational resources enable the definition of further items of each type; these, too, respect the Principle, and again, quantifiers ranging over the expanded totalities can legitimately be added to the language. The new resources permit the definition of yet further items. And the process repeats. The result is that we have a hierarchy of propositions and of concepts of various orders. Each type in the type hierarchy ramifies into a multiplicity of orders. This ramification ensures that definitions formulated in the resulting language are bound to respect the Vicious-Circle Principle. Concepts and classes that can be defined within the confines of this scheme are said to be *predicative* (in one sense of this word); the others, *impredicative*.
 
-For further discussion of the Vicious-Circle Principle, see Russell 1908, Whitehead and Russell 1925, Gödel 1944, and Chihara 1973. For a formal presentation of Ramified Type Theory, see Church 1976; for a more informal presentation, see Hazen 1983. See also the entries on type theory and *Principia Mathematica*, which contain further references.
+For further discussion of the Vicious-Circle Principle, see Russell 1908, Whitehead and Russell 1925, Gödel 1944, and Chihara 1973. For a formal presentation of Ramified Type Theory, see Church 1976; for a more informal presentation, see Hazen 1983. See also the entries on [type theory](../t/type-theory.md) and [*Principia Mathematica*](../p/principia-mathematica.md), which contain further references.
 
 ### 2.8 Circular definitions
 
@@ -365,7 +366,7 @@ It may be objected that every concept must have an extension, that there must be
 
 The principal motivation for revision theory is descriptive. It has been argued that the theory helps us to understand better our ordinary concepts such as truth, necessity, and rational choice. The ordinary as well as the perplexing behavior of these concepts, it is argued, has its roots in the circularity of the concepts. If this is correct, then there is no logical requirement on descriptive and explicative definitions that they be non-circular.
 
-For more detailed treatments of these topics, see Gupta 1988/89, Gupta and Belnap 1993, and Chapuis and Gupta 1999. See also the entry on the revision theory of truth. For critical discussions of the revision theory, see the papers by Vann McGee and Donald A. Martin, and the reply by Gupta, in Villanueva 1997. See also Shapiro 2006.
+For more detailed treatments of these topics, see Gupta 1988/89, Gupta and Belnap 1993, and Chapuis and Gupta 1999. See also the entry on the [revision theory of truth](../t/truth-revision.md). For critical discussions of the revision theory, see the papers by Vann McGee and Donald A. Martin, and the reply by Gupta, in Villanueva 1997. See also Shapiro 2006.
 
 ## References（引用注释）
 
@@ -373,19 +374,15 @@ For more detailed treatments of these topics, see Gupta 1988/89, Gupta and Belna
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=definitions). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/definitions/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=definitions&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/definitions/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=definitions" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/definitions/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=definitions&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/definitions/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Definitions, Dictionaries, and Meanings](https://www.sfu.ca/~swartz/definitions.htm), notes by Norman Swartz, Simon Fraser University
+* [Definitions, Dictionaries, and Meanings](https://www.sfu.ca/~swartz/definitions.htm), notes by Norman Swartz, Simon Fraser University
 
 ## Related Entries
 
-analytic/synthetic distinction | Aristotle, General Topics: logic | descriptions | Frege, Gottlob: theorem and foundations for arithmetic | logical constants | Tarski, Alfred: truth definitions | truth: revision theory of | type theory
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [descriptions](../d/descriptions.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [logical constants](../l/logical-constants.md) | [Tarski, Alfred: truth definitions](../t/tarski-truth.md) | [truth: revision theory of](../t/truth-revision.md) | [type theory](../t/type-theory.md)
 
 ### Acknowledgments
 
@@ -411,7 +408,7 @@ The authors would like to thank Edward Zalta and any anonymous editor for helpfu
 
 [^note-9]: The traditional account allows *contextual* definitions—that is, definitions that provide a method of reducing sentences containing the defined terms to sentences of the ground language. (Such a definition can be viewed as consisting of an infinity of instances of form (2), each sentence containing the defined term serving as the definiendum of one instance.) However, the traditional account implies that a contextual definition adds no new power, for its effect can be gained by a definition in normal form.
 
-It is instructive to reflect here on Russell’s theory of definite descriptions. (For an account of this theory, see the entry on descriptions.) Suppose a definite description ‘the $F$’ is introduced into a classical first-order language in the manner prescribed by Russell’s theory. The Conservativeness and Eliminability criteria are, it appears, satisfied. Yet an equivalent definition in normal form may well not exist. Why this incongruity?
+It is instructive to reflect here on Russell’s theory of definite descriptions. (For an account of this theory, see the entry on [descriptions](../d/descriptions.md).) Suppose a definite description ‘the $F$’ is introduced into a classical first-order language in the manner prescribed by Russell’s theory. The Conservativeness and Eliminability criteria are, it appears, satisfied. Yet an equivalent definition in normal form may well not exist. Why this incongruity?
 
 The answer is that a definite description, under Russell’s theory, is not a genuine singular term; it is not even a meaningful unit. When ‘the $F$’ is added to the ground language in the manner of Russell, the resulting language merely *looks* like a familiar first-order language. In actuality its logic is quite different. For instance, one cannot existentially generalize on the occurrences of ‘the $F$’. The logical form and character of the formulas of the expanded language is revealed by their Russellian analyses, and these contain no constituent corresponding to ‘the $F$’. (There is also the further fact that, under the Russellian analysis, formulas containing ‘the $F$’ are potentially ambiguous. The earlier observation holds, however, even if the ambiguity is somehow legislated away—for instance, by prescribing rules for the scope of the definite description.)
 
@@ -427,7 +424,7 @@ Russell’s theory is best thought of as providing a contextual *elimination* of
 
 **‘And’-Elimination**: From ‘*φ* and *ψ*’, one may infer *φ* and one may also infer *ψ*.
 
-These ideas invoke a notion of implicit definition that is quite different from the one under consideration here. Under the latter notion, *non-logical* constants are implicitly defined by a theory, and the interpretation of logical constants is held fixed. The interpretation of the logical constants provides the scaffolding, so to speak, for making sense of implicit definitions. Under the former notion, the scaffolding is plainly different. For further discussion, see the entry on logical constants and the works cited there.
+These ideas invoke a notion of implicit definition that is quite different from the one under consideration here. Under the latter notion, *non-logical* constants are implicitly defined by a theory, and the interpretation of logical constants is held fixed. The interpretation of the logical constants provides the scaffolding, so to speak, for making sense of implicit definitions. Under the former notion, the scaffolding is plainly different. For further discussion, see the entry on [logical constants](../l/logical-constants.md) and the works cited there.
 
 [^note-13]: If the aim is to explain the rationality of accepting a theory on the basis of *actual* observations, then almost the entire theory would need to be taken as implicitly defining theoretical terms. Now both criteria would be a violated.
 
@@ -441,7 +438,7 @@ For further discussion, see Ramsey 1931, Carnap 1963, Lewis 1970, and Demopoulos
 
 [^note-16]: The key features of $\mathbf{C}_{0}$ are that (i) integer indices are assigned to each step in a derivation to distinguish revision stages, and (ii) the rules for definitions, namely, Definiendum Introduction and Definiendum Elimination, are weakened. If an instance of the definiens is available as a premiss and its index is $j$ then the corresponding instance of the definiendum may be inferred but must be assigned the index $j + 1$. And, conversely, if an instance of the definiendum with an index $j + 1$ is available, then the corresponding instance of the definiens may be inferred but must be assigned the index $j$. For a full account of $\mathbf{C}_{0}$, see Gupta and Belnap 1993. For more information about finite definitions, see Martinez 2001 and Gupta 2006.
 
-[^note-17]: Since revision sequences are typically non-monotonic, the extension is not straightforward. The limit stages in a transfinite revision sequence can be treated in a variety of ways. This topic has been studied by Anil Gupta, Hans Herzberger, Nuel Belnap, Aladdin Yaqūb, André Chapuis, Philip Welch, and others. See the entry on the revision theory of truth for references.
+[^note-17]: Since revision sequences are typically non-monotonic, the extension is not straightforward. The limit stages in a transfinite revision sequence can be treated in a variety of ways. This topic has been studied by Anil Gupta, Hans Herzberger, Nuel Belnap, Aladdin Yaqūb, André Chapuis, Philip Welch, and others. See the entry on the [revision theory of truth](../t/truth-revision.md) for references.
 
 [^belnap-1993]: Belnap, N., 1993, “On Rigorous Definitions,” *Philosophical Studies*, 72: 115–146.
 

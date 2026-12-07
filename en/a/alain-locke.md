@@ -1,4 +1,5 @@
 # Alain LeRoy Locke
+
 **First published Fri Mar 23, 2012; substantive revision Mon Jun 27, 2022**
 
 *Carter, Jacoby Adeshei, Barnes, Corey*
@@ -12,7 +13,7 @@ Locke, like Du Bois, is often affiliated with the pragmatist philosophical tradi
 ## 1. Chronology
 
 | 1885 | Born Arthur Locke September 13 to Pliny Ishmael Locke and Mary Hawkins Locke in Philadelphia, PA. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------- |
 | 1902 | Graduated from Central High School in Philadelphia during that same year Locke was afflicted by rheumatic fever, which did permanent damage to his heart. |
 | 1904 | Graduates with Bachelor of Arts degree from Philadelphia School of Pedagogy first in his class. Publishes “Moral Training in Elementary Schools,” his first known publication. |
 | 1904–07 | Locke attends Harvard University, earning his second Bachelor of Arts degree and graduating *magna cum laude*. During his time at Harvard Locke was elected to the Phi Beta Kappa Honor Society and studied under Josiah Royce, George Herbert Palmer, Hugo Münsterberg, and Ralph Barton Perry. Though he was a member of the faculty at the time Locke never actually studied with William James. While at Harvard Locke received the Bowdoin Prize in English for an essay composed on Tennyson entitled “The Prometheus Myth: A Study in Literary Tradition.” It was while at Harvard that Locke first met Horace Kallen, who worked as an instructor. |
@@ -88,21 +89,7 @@ Locke offers a schematization of four traditional values—religious, moral, log
 
 Locke contends that his position has certain advantages over more logical theories of value. In particular, it is better able to explain certain value phenomena that are troubling for the latter type of theories. Phenomena such as transvaluation, value merging, and value conflict are able to be explained in terms of the basic doctrine that the mode of valuation is determined by the character of a subject's affective response in a value context. Locke claims that logical theories of value have historically had difficulty accounting for phenomena such as the aesthetic appraisal of a logical or mathematical proof; moral commitment to aesthetic production; or aesthetic appreciation of religious practice. In particular, logical theories have struggled to make sense of assigning predicates from one value-type to objects that are traditionally the content of a different value-type as when a proof in logic is deemed beautiful or ugly. Traditional theories treat such value predication as merely metaphorical or analogical.
 
-| **Modal Quality** | **Value Type** | **Value Predicates** | **Value Polarity** |   |   |
-| --- | --- | --- | --- | --- | --- |
-|   |   |   |   | Positive | Negative |
-| Exaltation: (Awe Worship) |   |   |   |   |   |
-| a. | Introverted: Inner Ecstasy | *Religious* | Holy—Unholy | Holiness | Sin |
-| b. | Extroverted: Religious Zeal |   | Good—Evil | Salvation | Damnation |
-| Tension: (Conflict Choice) |   |   |   |   |   |
-| a. | Inner Tension of “Conscience” | *Ethical* | Good—Bad | Conscience | Temptation |
-| b. | Outer Tension of Duty | *Moral* | Right—Wrong | Right | Crime |
-| Acceptance or Agreement: (Curiosity—Intellectual Satisfaction) |   |   |   |   |   |
-| a. | Inner Agreement in Thought | *Logical Truth* | Correct—Incorrect | Consistency | Contradiction |
-| b. | Outer Agreement in Experience | *Scientific Truth* | True—False | Certainty | Error |
-| Repose and Equilibrium |   |   |   |   |   |
-| a. | Consummation in Contemplation | *Aesthetic* | Beautiful—Ugly | Satisfaction | Disgust |
-| b. | Consummation in Creativity | *Artistic* | Fine—Unsatisfactory | Joy | Distress |
+<table> <tr> <td colspan="2"><strong>Modal&nbsp;Quality</strong></td> <td><strong>Value&nbsp;Type</strong></td> <td><strong>Value&nbsp;Predicates</strong></td> <td colspan="2"><strong>Value&nbsp;Polarity</strong></td> </tr> <tr class="rule-below"> <td></td> <td></td> <td></td> <td></td> <td>Positive</td> <td>Negative</td></tr> <tr> <td colspan="6"><span class="sc">Exaltation:</span> (Awe Worship)</td></tr> <tr> <td>a.</td> <td>Introverted: Inner Ecstasy</td> <td><em>Religious</em></td> <td>Holy&mdash;Unholy</td> <td>Holiness</td> <td>Sin</td></tr> <tr> <td>b.</td> <td>Extroverted: Religious Zeal</td> <td></td> <td>Good&mdash;Evil</td> <td>Salvation</td> <td>Damnation</td></tr> <tr> <td colspan="6"><span class="sc">Tension:</span> (Conflict Choice)</td></tr> <tr> <td>a.</td> <td>Inner Tension of &ldquo;Conscience&rdquo;</td> <td><em>Ethical</em></td> <td>Good&mdash;Bad</td> <td>Conscience</td> <td>Temptation</td></tr> <tr> <td>b.</td> <td>Outer Tension of Duty</td> <td><em>Moral</em></td> <td>Right&mdash;Wrong</td> <td>Right</td> <td>Crime</td></tr> <tr> <td colspan="6"><span class="sc">Acceptance</span> or <span class="sc">Agreement:</span> (Curiosity&mdash;Intellectual Satisfaction)</td></tr> <tr> <td>a.</td> <td>Inner Agreement in Thought</td> <td><em>Logical Truth</em></td> <td>Correct&mdash;Incorrect</td> <td>Consistency</td> <td>Contradiction</td></tr> <tr> <td>b.</td> <td>Outer Agreement in Experience</td> <td><em>Scientific Truth</em></td> <td>True&mdash;False</td> <td>Certainty</td> <td>Error</td></tr> <tr> <td colspan="6"><span class="sc">Repose</span> and <span class="sc">Equilibrium</span></td></tr> <tr> <td>a.</td> <td>Consummation in Contemplation</td> <td><em>Aesthetic</em></td> <td>Beautiful&mdash;Ugly</td> <td>Satisfaction</td> <td>Disgust</td></tr> <tr> <td>b.</td> <td>Consummation in Creativity</td> <td><em>Artistic</em></td> <td>Fine&mdash;Unsatisfactory</td> <td>Joy</td> <td>Distress</td> </tr> </table>
 
 Locke explains value conflict in terms of a more fundamental psychological incompatibility. Not only does the value-feeling determine the qualitative character of a given value, it also establishes broader categories of value by grouping values according to their common affective quality. As he puts it “[c]hange the attitude, and, irrespective of content, you change the value-type; the appropriate new predicates automatically follow” (VI 44).
 
@@ -378,21 +365,17 @@ Race prejudices, Locke claims, result from aberrant psychological predisposition
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alain-locke). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alain-locke/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alain-locke&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alain-locke/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alain-locke" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alain-locke/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alain-locke&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alain-locke/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Alain Locke Society: Philosopher of the Harlem Renaissance](https://alain-locke.com/)
-- [Philosophy Born of Struggle: Black Philosophy on the Internet](http://pbos.com/)
-- [Society for the Study of Africana Philosophy](https://africanaphilosophy.weebly.com/)
+* [Alain Locke Society: Philosopher of the Harlem Renaissance](https://alain-locke.com/)
+* [Philosophy Born of Struggle: Black Philosophy on the Internet](http://pbos.com/)
+* [Society for the Study of Africana Philosophy](https://africanaphilosophy.weebly.com/)
 
 ## Related Entries
 
-Africana Philosophy | Dewey, John | Du Bois, W.E.B. | James, William | pragmatism | race | relativism | value theory
+[Africana Philosophy](../a/africana.md) | [Dewey, John](../d/dewey.md) | [Du Bois, W.E.B.](../d/dubois.md) | [James, William](../j/james.md) | [pragmatism](../p/pragmatism.md) | [race](../r/race.md) | [relativism](../r/relativism.md) | [value theory](../v/value-theory.md)
 
 [^art-1928]: “Art or Propaganda?”(1928)
 

@@ -1,4 +1,5 @@
 # The Free Rider Problem
+
 **First published Fri Jul 4, 2025**
 
 *Cullity, Garrett*
@@ -36,7 +37,7 @@ In a chicken game, conflicting interests jeopardize the attainment of a mutually
 One common way in which free rider problems commonly arise is through strategic situations whose underlying structure is that of a multi-party Prisoner’s Dilemma. An *n*-party Prisoner’s Dilemma can be defined as a situation in which the possible outcomes of interaction between several agents are ranked by each agent as follows:
 
 | agent | all others cooperate | $m$ others cooperate $(0< m< n-1)$ | no others cooperate |
-| --- | --- | --- | --- |
+| ----- | -------------------- | ---------------------------------- | ------------------- |
 | cooperates | rank $r$ $(r > 1)$ | $> s_m$ (but not worst) | worst |
 | does not cooperate | 1 | rank $s_m$ $(s_m > 1)$ | $> r$ (but not worst) |
 
@@ -275,19 +276,15 @@ Finally, there is this question: what measures is it justifiable for us to take 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-rider). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/free-rider/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=free-rider&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/free-rider/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-rider" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/free-rider/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=free-rider&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/free-rider/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hardin, Russell, “The Free Rider Problem”, *Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/free-rider/](https://plato.stanford.edu/archives/sum2025/entries/free-rider/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-rider).]
+* Hardin, Russell, “The Free Rider Problem”, *Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/free-rider/](../f/free-rider.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-rider).]
 
 ## Related Entries
 
-game theory: and ethics | game theory: evolutionary | Hobbes, Thomas: moral and political philosophy | Plato: Callicles and Thrasymachus | political obligation | prisoner’s dilemma | public goods
+[game theory: and ethics](../g/game-ethics.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Plato: Callicles and Thrasymachus](../c/callicles-thrasymachus.md) | [political obligation](../p/political-obligation.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md) | [public goods](../p/public-goods.md)
 
 ## Notes（原文脚注）
 

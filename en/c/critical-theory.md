@@ -1,11 +1,12 @@
 # Critical Theory (Frankfurt School)
+
 **First published Tue Dec 12, 2023**
 
 *Celikates, Robin, Flynn, Jeffrey*
 
-“Critical theory” refers to a family of theories that aim at a critique and transformation of society by integrating normative perspectives with empirically informed analysis of society’s conflicts, contradictions, and tendencies. In a narrow sense, “Critical Theory” (often denoted with capital letters) refers to the work of several generations of philosophers and social theorists in the Western European Marxist tradition known as the Frankfurt School. Beginning in the 1930s at the Institute for Social Research in Frankfurt, it is best known for interdisciplinary research that combines philosophy and social science with the practical aim of furthering emancipation. There are separate entries on influential figures of the first generation of the Frankfurt School – Max Horkheimer (1895–1973), Theodor W. Adorno (1903–1969), Herbert Marcuse (1898–1979), and Walter Benjamin (1892–1940) – and the leading figure of the second generation, Jürgen Habermas (b. 1929).
+“Critical theory” refers to a family of theories that aim at a critique and transformation of society by integrating normative perspectives with empirically informed analysis of society’s conflicts, contradictions, and tendencies. In a narrow sense, “Critical Theory” (often denoted with capital letters) refers to the work of several generations of philosophers and social theorists in the Western European Marxist tradition known as the Frankfurt School. Beginning in the 1930s at the Institute for Social Research in Frankfurt, it is best known for interdisciplinary research that combines philosophy and social science with the practical aim of furthering emancipation. There are separate entries on influential figures of the first generation of the Frankfurt School – [Max Horkheimer](../h/horkheimer.md) (1895–1973), [Theodor W. Adorno](../a/adorno.md) (1903–1969), [Herbert Marcuse](../m/marcuse.md) (1898–1979), and [Walter Benjamin](../b/benjamin.md) (1892–1940) – and the leading figure of the second generation, [Jürgen Habermas](../h/habermas.md) (b. 1929).
 
-In a broader sense, there are many different strands of critical theory that have emerged as forms of reflective engagement with the emancipatory goals of various social and political movements, such as feminist theory, critical race theory, queer theory, and postcolonial/decolonial theory. In another, third sense, “critical theory” or sometimes just “Theory” is used to refer to work by theorists associated with psychoanalysis and post-structuralism, such as Michel Foucault and Jacques Derrida (see these separate entries as well as the entry on postmodernism).
+In a broader sense, there are many different strands of critical theory that have emerged as forms of reflective engagement with the emancipatory goals of various social and political movements, such as feminist theory, critical race theory, queer theory, and postcolonial/decolonial theory. In another, third sense, “critical theory” or sometimes just “Theory” is used to refer to work by theorists associated with psychoanalysis and post-structuralism, such as [Michel Foucault](../f/foucault.md) and [Jacques Derrida](../d/derrida.md) (see these separate entries as well as the entry on [postmodernism](../p/postmodernism.md)).
 
 This entry is primarily focused on the critical theory of the Frankfurt School, but broadens outward at various points to discuss engagements by that tradition with a range of critical theories and social developments. The need for a broad approach to critical theory is prompted today by a range of contemporary social, political, economic, and ecological crises and struggles as well as the critique of Eurocentric forms of knowledge production.
 
@@ -360,24 +361,20 @@ Whether the new revolutionary subjects and struggles that emerge in these critic
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=critical-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/critical-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=critical-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/critical-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=critical-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/critical-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=critical-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/critical-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Critical Theory in Berlin](https://criticaltheoryinberlin.de/en/)
-- [The Institute for Social Research, Frankfurt](https://www.ifs.uni-frankfurt.de/institute.html)
-- [International Consortium of Critical Theory Programs](https://criticaltheoryconsortium.org/)
-- [Critical Theory in the Global South](https://criticaltheory.northwestern.edu/mellon-project/critical-theory-in-the-global-south/)
-- [The Syllabus Exchange Platform](https://ktpluralisieren.net/eng/)
-- Bohman, James, “Critical Theory”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/critical-theory/](https://plato.stanford.edu/archives/fall2023/entries/critical-theory/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=critical-theory).]
+* [Critical Theory in Berlin](https://criticaltheoryinberlin.de/en/)
+* [The Institute for Social Research, Frankfurt](https://www.ifs.uni-frankfurt.de/institute.html)
+* [International Consortium of Critical Theory Programs](https://criticaltheoryconsortium.org/)
+* [Critical Theory in the Global South](https://criticaltheory.northwestern.edu/mellon-project/critical-theory-in-the-global-south/)
+* [The Syllabus Exchange Platform](https://ktpluralisieren.net/eng/)
+* Bohman, James, “Critical Theory”, *Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/critical-theory/](../c/critical-theory.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=critical-theory).]
 
 ## Related Entries
 
-Adorno, Theodor W. | alienation | Benjamin, Walter | colonialism | critical philosophy of race | disability: critical disability theory | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, topics: perspectives on power | Foucault, Michel | Habermas, Jürgen | Horkheimer, Max | Lukács, Georg [György] | Marcuse, Herbert | postmodernism | recognition
+[Adorno, Theodor W.](../a/adorno.md) | [alienation](../a/alienation.md) | [Benjamin, Walter](../b/benjamin.md) | [colonialism](../c/colonialism.md) | [critical philosophy of race](../c/critical-phil-race.md) | [disability: critical disability theory](../d/disability-critical.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, topics: perspectives on power](../f/feminist-power.md) | [Foucault, Michel](../f/foucault.md) | [Habermas, Jürgen](../h/habermas.md) | [Horkheimer, Max](../h/horkheimer.md) | [Lukács, Georg \[György\]](../l/lukacs.md) | [Marcuse, Herbert](../m/marcuse.md) | [postmodernism](../p/postmodernism.md) | [recognition](../r/recognition.md)
 
 ### Acknowledgments
 

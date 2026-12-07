@@ -1,4 +1,5 @@
 # Causation in Arabic and Islamic Thought
+
 **First published Mon Oct 26, 2015; substantive revision Fri Aug 15, 2025**
 
 *Richardson, Kara*
@@ -25,13 +26,13 @@ In the ninth century, many *mutakallimūn* were persuaded by al-Ashʿarī (874�
 
 In sum, whereas Muʿtazilite theologians appealed to divine justice to show that the circle of agents includes God and humanity, al-Ashʿarī and his followers appealed to divine omnipotence to limit agency to God alone. Broadly speaking, Ashʿarite theologians seem to endorse occasionalism, the view that God is the only true cause. Some interpreters, however, consider al-Ashʿarī’s claim that human beings are the subjects of temporary powers for specific actions to indicate that his position falls short of full-blown occasionalism (Frank 1966)[^frank-1966].
 
-Ashʿarite theologians also attacked Aristotelian views of causation. Some of their arguments were addressed by Arabic *falāsifa.* Relayed by al-Ghazālī, Ashʿarite accounts of causation contributed to the development of occasionalist doctrines in Medieval and Early Modern Europe (Nadler 1996; Perler and Rudolph 2000)[^nadler-1996][^perler-2000]. (See the entry on occasionalism.)
+Ashʿarite theologians also attacked Aristotelian views of causation. Some of their arguments were addressed by Arabic *falāsifa.* Relayed by al-Ghazālī, Ashʿarite accounts of causation contributed to the development of occasionalist doctrines in Medieval and Early Modern Europe (Nadler 1996; Perler and Rudolph 2000)[^nadler-1996][^perler-2000]. (See the entry on [occasionalism](../o/occasionalism.md).)
 
 ## 2. Aristotelian causality
 
 ### 2.1 Aristotle’s four causes in Arabic *falsafa*
 
-The Arabic word *falsafa* is taken from the Greek *philosophia*. *Falsafa* is understood by our authors as an intellectual practice developed in Ancient Greece, which emphasizes the use of rational understanding and demonstration in the pursuit of knowledge (*ʿilm*). For them, the most important and influential of the Ancient Greek philosophers is Aristotle, whom they deem “the First Teacher”. Other influences include Neoplatonic thinkers, especially Proclus and Plotinus, as well as Ancient Greek commentators on Aristotle, such as Alexander of Aphrodisias. (See the entry on Greek sources in Arabic and Islamic philosophy.)
+The Arabic word *falsafa* is taken from the Greek *philosophia*. *Falsafa* is understood by our authors as an intellectual practice developed in Ancient Greece, which emphasizes the use of rational understanding and demonstration in the pursuit of knowledge (*ʿilm*). For them, the most important and influential of the Ancient Greek philosophers is Aristotle, whom they deem “the First Teacher”. Other influences include Neoplatonic thinkers, especially Proclus and Plotinus, as well as Ancient Greek commentators on Aristotle, such as Alexander of Aphrodisias. (See the entry on [Greek sources in Arabic and Islamic philosophy](../a/arabic-islamic-greek.md).)
 
 Just as Aristotle is “the First Teacher” for the philosophers, so his doctrine of the four causes is the starting point for their accounts of causation. In *Physics*, Aristotle introduces this doctrine as ancillary to the study of natural change: We must proceed to consider the character and number of causes, he says, because to know a thing is to grasp the “why” of it, and this is to grasp its primary cause. He then posits four types of causes to explain natural change (whether substantial, i.e., coming to be and passing away, or accidental, i.e., change of quantity, quality or place). In works of natural philosophy and metaphysics, Arabic authors defend Aristotle’s view that we must posit four (and only four) types of causes: material, formal, efficient and final. Generally speaking, they maintain that each type of cause contributes to the goal of explanation and that the four causes together are sufficient for explanation.
 
@@ -133,7 +134,7 @@ Though Avicenna endorses Aristotle’s fourfold division of the types of causes 
 
 ### 3.1 Avicenna and the PSR
 
-According to the PSR, everything has a sufficient cause or explanation for its existence or nonexistence. (See the entry on the Principle of Sufficient Reason.) Avicenna invokes the PSR throughout his writings (Richardson 2014)[^richardson-2014]. One prominent example is found in the *Metaphysics* of the *Healing* I.6, where he appeals to the PSR to establish a modal ontology, which divides existents into two camps: (i) the necessary of existence by itself (*wāǧib al-wuǧūd bi-ḏātihi*) and (ii) the possible of existence by itself (*mumkin al-wuǧūd bi-ḏātihi)*, which is necessary of existence by another (*wāǧib al-wuǧūd bi-ġairi-hi*). (Hereafter, the “NE by itself”, “PE by itself”, and “NE by another”.)
+According to the PSR, everything has a sufficient cause or explanation for its existence or nonexistence. (See the entry on the [Principle of Sufficient Reason](../s/sufficient-reason.md).) Avicenna invokes the PSR throughout his writings (Richardson 2014)[^richardson-2014]. One prominent example is found in the *Metaphysics* of the *Healing* I.6, where he appeals to the PSR to establish a modal ontology, which divides existents into two camps: (i) the necessary of existence by itself (*wāǧib al-wuǧūd bi-ḏātihi*) and (ii) the possible of existence by itself (*mumkin al-wuǧūd bi-ḏātihi)*, which is necessary of existence by another (*wāǧib al-wuǧūd bi-ġairi-hi*). (Hereafter, the “NE by itself”, “PE by itself”, and “NE by another”.)
 
 Avicenna’s account of this modal ontology comprises three claims:
 
@@ -145,7 +146,7 @@ Avicenna’s modal ontology indicates that he endorses a version of necessitaria
 
 Avicenna routinely invokes the PSR through the metaphor of the balance. For example, in the above passage from the *Metaphysics* of the *Healing* I.6, he describes the PE by itself as hanging in the balance between existence and nonexistence. The metaphor of the balance cues a demand for a cause, which destroys the equilibrium. Avicenna describes a cause as needed in order to specify (*ḫaṣṣa*), distinguish (*tamayyaza*), or preponderate (*raǧǧaḥa*) existence (rather than nonexistence) or nonexistence (rather than existence) for the effect. Post-Avicennian philosophers and theologians also invoke the PSR and describe a cause in this way.
 
-After Avicenna, Fakhr al-Dīn al-Rāzī (d. 1210) is the most prominent expositor of the PSR. Al-Rāzī’s intellectual allegiance is not wholly clear, but he is associated with the Ashʿarite school of theology. (See the entry on Fakhr al-Dīn al-Rāzī.) He frequently discusses what he calls the “principle of preponderation”, which he articulates as follows: “the contingent is that to which existence and non-existence relate equally. Such a thing cannot enter into existence unless its existence is preponderated over its non-existence” (Adamson and Benevich 2023: 360)[^adamson-2023]. His investigation of this principle is wide-ranging. It includes a comprehensive study of its epistemic status, which considers arguments related to its self-evidence, as well as arguments for and against its truth (Zamboni 2025: 257–278).
+After Avicenna, Fakhr al-Dīn al-Rāzī (d. 1210) is the most prominent expositor of the PSR. Al-Rāzī’s intellectual allegiance is not wholly clear, but he is associated with the Ashʿarite school of theology. (See the entry on [Fakhr al-Dīn al-Rāzī](../a/al-din-al-razi.md).) He frequently discusses what he calls the “principle of preponderation”, which he articulates as follows: “the contingent is that to which existence and non-existence relate equally. Such a thing cannot enter into existence unless its existence is preponderated over its non-existence” (Adamson and Benevich 2023: 360)[^adamson-2023]. His investigation of this principle is wide-ranging. It includes a comprehensive study of its epistemic status, which considers arguments related to its self-evidence, as well as arguments for and against its truth (Zamboni 2025: 257–278).
 
 ### 3.2 Avicenna on the PSR and causality
 
@@ -319,21 +320,17 @@ Whether this argument shows al-Ghazālī to hold that it is possible that bodies
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-causation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-causation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-causation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-causation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-causation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-causation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-causation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-causation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [History of Philosophy without any gaps: Islamic World](http://historyofphilosophy.net/islamic-world), Peter Adamson, Ludwig-Maximilians-Universität München and King’s College London.
-- [Online Dictionary of Arabic Philosophical Terms](http://www.arabic-philosophy.com/dict/), Andreas Lammer and Raphael Kretz, Ludwig-Maximilians-Universität München.
-- [“Strong Necessitarianism vs. Weak Necessitarianism: An Avicennan Defense of the Principle of Sufficient Reason”](https://philarchive.org/rec/MORSNV), Hashem Morvarid, Unpublished manuscript.
+* [History of Philosophy without any gaps: Islamic World](http://historyofphilosophy.net/islamic-world), Peter Adamson, Ludwig-Maximilians-Universität München and King’s College London.
+* [Online Dictionary of Arabic Philosophical Terms](http://www.arabic-philosophy.com/dict/), Andreas Lammer and Raphael Kretz, Ludwig-Maximilians-Universität München.
+* [“Strong Necessitarianism vs. Weak Necessitarianism: An Avicennan Defense of the Principle of Sufficient Reason”](https://philarchive.org/rec/MORSNV), Hashem Morvarid, Unpublished manuscript.
 
 ## Related Entries
 
-al-Farabi | al-Kindi | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Aristotle | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Plato | Plotinus | Proclus
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Aristotle](../a/aristotle.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Proclus](../p/proclus.md)
 
 [^adamson-2023]: Adamson, Peter and Benevich, Fedor, *The Heirs of Avicenna: Philosophy in the Islamic East*, 12–13th Centuries (Leiden: Brill, 2023)
 

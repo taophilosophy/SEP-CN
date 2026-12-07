@@ -1,4 +1,5 @@
 # Donald Davidson
+
 **First published Wed May 29, 1996; substantive revision Fri Apr 28, 2023**
 
 *Malpas, Jeff*
@@ -139,21 +140,17 @@ Part of the reason for this juxtaposition, as Davidson himself surmised, was to 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=davidson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/davidson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=davidson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/davidson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=davidson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/davidson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=davidson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/davidson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Marc A. Joseph, ‘[Donald Davidson: Philosophy of Language](https://iep.utm.edu/donald-davidson-language/)’, *Internet Encyclopedia of Philosophy*, U. Tennessee/Martin.
-- Vladimir Kalugin, ‘[Donald Davidson: Mind and Action](https://iep.utm.edu/donald-davidson-mind-action/)’, *Internet Encyclopedia of Philosophy*, U. Tennessee/Martin.
-- Mark Silcox, ‘[Donald Davidson: Anomalous Monism](https://iep.utm.edu/donald-davidson-anomalous-monism/)’, *Internet Encyclopedia of Philosophy*, U. Tennessee/Martin.
+* Marc A. Joseph, ‘[Donald Davidson: Philosophy of Language](https://iep.utm.edu/donald-davidson-language/)’, *Internet Encyclopedia of Philosophy*, U. Tennessee/Martin.
+* Vladimir Kalugin, ‘[Donald Davidson: Mind and Action](https://iep.utm.edu/donald-davidson-mind-action/)’, *Internet Encyclopedia of Philosophy*, U. Tennessee/Martin.
+* Mark Silcox, ‘[Donald Davidson: Anomalous Monism](https://iep.utm.edu/donald-davidson-anomalous-monism/)’, *Internet Encyclopedia of Philosophy*, U. Tennessee/Martin.
 
 ## Related Entries
 
-action | anomalous monism | bounded rationality | causation: the metaphysics of | events | externalism about the mind | knowledge: analysis of | meaning, theories of | meaning holism | mental causation | Quine, Willard Van Orman | supervenience | Tarski, Alfred | truth | weakness of will
+[action](../a/action.md) | [anomalous monism](../a/anomalous-monism.md) | [bounded rationality](../b/bounded-rationality.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [events](../e/events.md) | [externalism about the mind](../c/content-externalism.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [meaning, theories of](../m/meaning.md) | [meaning holism](../m/meaning-holism.md) | [mental causation](../m/mental-causation.md) | [Quine, Willard Van Orman](../q/quine.md) | [supervenience](../s/supervenience.md) | [Tarski, Alfred](../t/tarski.md) | [truth](../t/truth.md) | [weakness of will](../w/weakness-will.md)
 
 [^an-1999]: An extensive bibliography of primary and secondary material was compiled by Davidson himself as part of Hahn (ed.) 1999, and although now over 20 years old, it remains useful.
 

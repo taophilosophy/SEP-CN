@@ -1,4 +1,5 @@
 # Intersections Between Pragmatist and Continental Feminism
+
 **First published Fri Dec 6, 2002; substantive revision Tue Feb 6, 2024**
 
 *Sullivan, Shannon, Tarver, Erin*
@@ -41,7 +42,7 @@ Grosz does not provide explicit details about how such a “philosophical pragma
 
 Technology and science have an enormous impact on the contemporary world. The weapons, medicines, automobiles, electronics, and other goods they produce have been both beneficial to and harmful for human and non-human animal life. To understand the particular impact of technology and science, we must consider not only their products, but also on the processes by which those products come into existence. The products of contemporary technoscience are hybrid compilations of material goods, human labor, and social relations that are often oppressive.
 
-Donna Haraway’s work stresses the importance of investigating these hybrids, which she does in her books, *Simians, Cyborgs, and Women: The Reinvention of Nature* (1991), and *Modest_Witness@Second_Millennium.FemaleMan^{©}­_Meets_OncoMouse™: Feminism and Technoscience* (1997, 186). Haraway speaks as a cyborgian “modest witness” (1997, 186) to contemporary technoscience, at once implicated in and suspicious of its processes and products. Haraway criticizes science’s view of nature as a static given, which congeals and obscures social relations such that they can be taken as decontextualized things-in-themselves. (It should be noted, however, that other feminists have taken issue with Haraway’s characterization of science. Mary Magada-Ward (2014)[^magada-ward-2014] in particular has argued from a pragmatic feminist perspective that Haraway’s willingness to criticize science as one narrative among others is irresponsible, and endangers the very liberatory projects with which feminists are aligned.)
+Donna Haraway’s work stresses the importance of investigating these hybrids, which she does in her books, *Simians, Cyborgs, and Women: The Reinvention of Nature* (1991), and *Modest_Witness@Second_Millennium.FemaleMan<sup>©</sup>­_Meets_OncoMouse™: Feminism and Technoscience* (1997, 186). Haraway speaks as a cyborgian “modest witness” (1997, 186) to contemporary technoscience, at once implicated in and suspicious of its processes and products. Haraway criticizes science’s view of nature as a static given, which congeals and obscures social relations such that they can be taken as decontextualized things-in-themselves. (It should be noted, however, that other feminists have taken issue with Haraway’s characterization of science. Mary Magada-Ward (2014)[^magada-ward-2014] in particular has argued from a pragmatic feminist perspective that Haraway’s willingness to criticize science as one narrative among others is irresponsible, and endangers the very liberatory projects with which feminists are aligned.)
 
 For Haraway, Western technoscience is fetishistic, mistaking “a fixed thing for the doings of power-differentiated lively beings” (1997, 135). To analyze the web of economic, psychological, and philosophical threads that compose this fetishism, Haraway appeals to the work of Marx, Freud, and Whitehead. Economically, socio-technological relations are conceived as commodities whose value is intrinsic rather than the product of the labor and practices of organic life. Consider, for example, the computer chip, an invaluable and necessary object to late capitalist, technological society. Locating its value in pieces of metal, plastic, and code, we lose sight of the historical and labor processes that produce and sustain the computer’s existence. A product of World War II, the computer was developed to help calculate artillery trajectories so that bombs would be more effective (i.e., destructive). Today, computer chips and mother boards often are produced by Asian women in various third-world countries, who are seen as especially appropriate for such jobs because of their “Oriental” nimble finger work and attentiveness to small details (1991, 154, 177). When we fetishize the chip, we obscure this “final appropriation of women’s bodies in a masculinist orgy of war” (1991, 154). That is, we render ourselves incapable of understanding how the materials, processes, and concerns of a highly militarized, technoscientific culture shape the world and our very selves.
 
@@ -139,11 +140,7 @@ This list of possible topics in the area of feminist intersections of pragmatist
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=femapproach-prag-cont). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/femapproach-prag-cont/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=femapproach-prag-cont&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/femapproach-prag-cont/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=femapproach-prag-cont" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/femapproach-prag-cont/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=femapproach-prag-cont&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/femapproach-prag-cont/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -151,7 +148,7 @@ This list of possible topics in the area of feminist intersections of pragmatist
 
 ## Related Entries
 
-Bergson, Henri | Darwinism | Descartes, René | Dewey, John | feminist philosophy, approaches: continental philosophy | feminist philosophy, approaches: intersections between analytic and continental philosophy | Foucault, Michel | Hegel, Georg Wilhelm Friedrich | identity politics | James, William | Nietzsche, Friedrich | Peirce, Charles Sanders | process philosophy | Rorty, Richard | Whitehead, Alfred North
+[Bergson, Henri](../b/bergson.md) | [Darwinism](../d/darwinism.md) | [Descartes, René](../d/descartes.md) | [Dewey, John](../d/dewey.md) | [feminist philosophy, approaches: continental philosophy](../f/femapproach-continental.md) | [feminist philosophy, approaches: intersections between analytic and continental philosophy](../f/femapproach-analy-cont.md) | [Foucault, Michel](../f/foucault.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [identity politics](../i/identity-politics.md) | [James, William](../j/james.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Peirce, Charles Sanders](../p/peirce.md) | [process philosophy](../p/process-philosophy.md) | [Rorty, Richard](../r/rorty.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 ## Notes（原文脚注）
 
@@ -223,7 +220,7 @@ Bergson, Henri | Darwinism | Descartes, René | Dewey, John | feminist philosoph
 
 [^haraway-1991]: Haraway, Donna J., 1991. *Simians, Cyborgs and Women: The Reinvention of Nature*, New York: Routledge.
 
-[^haraway-1997]: –––, 1997. *Modest_Witness*@*Second_Millennium.FemaleMan*^{©}­*_Meets_OncoMouse*™: *Feminism and Technoscience*, New York: Routledge.
+[^haraway-1997]: –––, 1997. *Modest_Witness*@*Second_Millennium.FemaleMan*<sup>©</sup>­*_Meets_OncoMouse*™: *Feminism and Technoscience*, New York: Routledge.
 
 [^heyes-2007]: Heyes, Cressida J., 2007. *Self Transformations: Foucault, Ethics, and Normalized Bodies*, New York: Oxford University Press.
 

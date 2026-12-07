@@ -1,4 +1,5 @@
 # Fideism
+
 **First published Fri May 6, 2005; substantive revision Thu Sep 24, 2026**
 
 *Amesbury, Richard*
@@ -89,10 +90,7 @@ Granting that reason is indeed neutral with respect to the question of whether o
 
 The solution, Pascal argues, is to weigh the potential rewards of believing in God against the potential rewards of failing to believe in God—i.e., to conduct a cost-benefit analysis of the relative merits of “wagering” for or against God’s existence. The options, as Pascal construes them, can be outlined in the form of a table:
 
-|   | *God exists* | *God does not exist* |
-| --- | --- | --- |
-| *Believe* | Infinite Gain | No (or Finite) Loss/Finite Gain |
-| *Disbelieve* | Infinite Loss | Finite Gain |
+<table> <thead> <tr> <td> </td> <th scope="col"><em>God exists</em></th> <th scope="col"><em>God does not exist</em></th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: black solid 1px"><em>Believe</em></th> <td>Infinite Gain</td> <td>No (or Finite) Loss/Finite Gain</td> </tr> <tr> <th scope="row"><em>Disbelieve</em></th> <td>Infinite Loss</td> <td>Finite Gain</td> </tr> </tbody> </table>
 
 These options can be assessed in terms of what is known within contemporary decision theory as the Expected Value Principle (EVP). The EVP states that when one is faced with a choice among competing courses of action, one should choose whichever has the highest “expected value”. Expected value can be calculated by (a) multiplying the probability of a successful outcome by the value of that outcome; (b) multiplying the probability of an unsuccessful outcome by the cost of that outcome; and (c) taking the sum of the results of (a) and (b). In light of the EVP it can be rational to gamble on an improbable outcome given a sufficiently high potential payoff.
 
@@ -318,22 +316,18 @@ Given its contrarian approach to nearly the whole of modern philosophy, Meillass
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fideism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fideism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fideism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fideism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fideism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fideism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fideism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fideism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Benedict XVI, [“Caritas in Veritate”](http://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), Encyclical Letter, 29 June 2009.
-- John Paul II, [“Fides et Ratio”](http://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), Encyclical Letter, 14 September 1998.
-- Pius X, [“Pascendi Dominici Gregis”](http://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html), Encyclical Letter, 8 September 1907.
-- [*Dei Filius*] Pius IX, [*Dogmatic Constitution on the Catholic Faith: Dei Filius*](https://www.catholicplanet.org/councils/20-Dei-Filius.htm), First Vatican Council, 1870.
+* Benedict XVI, [“Caritas in Veritate”](http://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), Encyclical Letter, 29 June 2009.
+* John Paul II, [“Fides et Ratio”](http://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), Encyclical Letter, 14 September 1998.
+* Pius X, [“Pascendi Dominici Gregis”](http://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html), Encyclical Letter, 8 September 1907.
+* [*Dei Filius*] Pius IX, [*Dogmatic Constitution on the Catholic Faith: Dei Filius*](https://www.catholicplanet.org/councils/20-Dei-Filius.htm), First Vatican Council, 1870.
 
 ## Related Entries
 
-James, William | Kierkegaard, Søren | Pascal’s wager | pragmatic arguments and belief in God | religion: epistemology of | Wittgenstein, Ludwig
+[James, William](../j/james.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Pascal’s wager](../p/pascal-wager.md) | [pragmatic arguments and belief in God](../p/pragmatic-belief-god.md) | [religion: epistemology of](../r/religion-epistemology.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ## Notes（原文脚注）
 

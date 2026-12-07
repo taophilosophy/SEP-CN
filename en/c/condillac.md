@@ -1,4 +1,5 @@
 # Étienne Bonnot de Condillac
+
 **First published Thu Oct 17, 2002; substantive revision Thu Sep 21, 2017**
 
 *Falkenstein, Lorne, Grandi, Giovanni*
@@ -198,19 +199,15 @@ These views of memory and will are not necessarily inconsistent with Condillac�
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=condillac). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/condillac/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=condillac&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/condillac/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=condillac" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/condillac/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=condillac&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/condillac/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [c18: International Society for Eighteenth Century Studies.](http://www.c18.org/)
+* [c18: International Society for Eighteenth Century Studies.](http://www.c18.org/)
 
 ## Related Entries
 
-Berkeley, George | color | Helmholtz, Hermann von | Hume, David | Locke, John | perception: the problem of | Reid, Thomas
+[Berkeley, George](../b/berkeley.md) | [color](../c/color.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Hume, David](../h/hume.md) | [Locke, John](../l/locke.md) | [perception: the problem of](../p/perception-problem.md) | [Reid, Thomas](../r/reid.md)
 
 ## Notes（原文脚注）
 

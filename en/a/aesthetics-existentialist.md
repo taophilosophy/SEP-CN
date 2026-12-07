@@ -1,4 +1,5 @@
 # Existentialist Aesthetics
+
 **First published Fri Jun 26, 2009; substantive revision Thu Feb 27, 2025**
 
 *Deranty, Jean-Philippe*
@@ -230,11 +231,7 @@ Rather than Sartre, it is Merleau-Ponty who gave the most lucid exposition of th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-existentialist). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetics-existentialist/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetics-existentialist&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetics-existentialist/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-existentialist" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetics-existentialist/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetics-existentialist&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetics-existentialist/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -242,7 +239,7 @@ Rather than Sartre, it is Merleau-Ponty who gave the most lucid exposition of th
 
 ## Related Entries
 
-Beauvoir, Simone de | Camus, Albert | existentialism | Heidegger, Martin | Husserl, Edmund | Marcel, Gabriel (-Honoré) | Merleau-Ponty, Maurice | phenomenology | Sartre, Jean-Paul
+[Beauvoir, Simone de](../b/beauvoir.md) | [Camus, Albert](../c/camus.md) | [existentialism](../e/existentialism.md) | [Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [Marcel, Gabriel (-Honoré)](../m/marcel.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 [^alain-1920]: Alain, 1920, *Système des Beaux-Arts*, Paris: Gallimard, 1983.
 

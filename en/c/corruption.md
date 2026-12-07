@@ -1,4 +1,5 @@
 # Corruption
+
 **First published Wed Sep 14, 2005; substantive revision Fri Oct 13, 2023**
 
 *Miller, Seumas*
@@ -31,7 +32,7 @@ We can conclude that many of the historically influential definitions of corrupt
 
 However, in recent times progress has been made. Philosophers, at least, have identified corruption as fundamentally a moral, as opposed to legal, phenomenon. Acts can be corrupt even though they are, and even ought to be, legal. Moreover, it is evident that not all acts of immorality are acts of corruption; corruption is only one species of immorality.
 
-An important distinction in this regard is the distinction between human rights violations and corruption (see the entry on human rights). Genocide is a profound moral wrong; but it is not corruption. This is not to say that there is not an important relationship between human rights violations and corruption; on the contrary, there is often a close and mutually reinforcing nexus between them (Pearson 2001; Pogge 2002 [2008]; Wenar 2016; Sharman 2017)[^pearson-2001][^pogge-2002][^sharman-2017][^wenar-2016]. Consider the endemic corruption and large-scale human rights abuse that have taken place in authoritarian regimes, such as that of Mobutu in Zaire, Suharto in Indonesia and Marcos in the Philippines (Sharman 2017)[^sharman-2017]. And there is increasing empirical evidence of an admittedly sometimes complex, but sometimes not so complex, causal connection between corruption and the infringement of both negative rights (such as the right not to be tortured, suffer arbitrary loss of one’s freedom, or have one’s property stolen) and positive rights, e.g., subsistence rights (such as the right to a sufficient supply of clean water to enable life and health); there is evidence, that is, of a causal relation between corruption and poverty. Consider corrupt authoritarian leaders in developing countries who sell the country’s natural resources cheaply and retain the profits for themselves and their families and supporters (Pogge 2002 [2008]: Chapter 6; Wenar 2016)[^pogge-2002][^wenar-2016]. As Wenar has forcefully argued (Wenar 2016)[^wenar-2016], in the first place this is theft of the property (natural resources) of the people of the countries in question (e.g., Equatorial Guinea) by their own rulers (e.g., Obiang) and, therefore, western countries and others who import these resources are buying stolen goods; and, in the second place, this theft maintains these human rights-violating rulers in power and ensures that their populations continue to suffer in conditions of abject poverty, disease etc.
+An important distinction in this regard is the distinction between human rights violations and corruption (see the entry on [human rights](../r/rights-human.md)). Genocide is a profound moral wrong; but it is not corruption. This is not to say that there is not an important relationship between human rights violations and corruption; on the contrary, there is often a close and mutually reinforcing nexus between them (Pearson 2001; Pogge 2002 [2008]; Wenar 2016; Sharman 2017)[^pearson-2001][^pogge-2002][^sharman-2017][^wenar-2016]. Consider the endemic corruption and large-scale human rights abuse that have taken place in authoritarian regimes, such as that of Mobutu in Zaire, Suharto in Indonesia and Marcos in the Philippines (Sharman 2017)[^sharman-2017]. And there is increasing empirical evidence of an admittedly sometimes complex, but sometimes not so complex, causal connection between corruption and the infringement of both negative rights (such as the right not to be tortured, suffer arbitrary loss of one’s freedom, or have one’s property stolen) and positive rights, e.g., subsistence rights (such as the right to a sufficient supply of clean water to enable life and health); there is evidence, that is, of a causal relation between corruption and poverty. Consider corrupt authoritarian leaders in developing countries who sell the country’s natural resources cheaply and retain the profits for themselves and their families and supporters (Pogge 2002 [2008]: Chapter 6; Wenar 2016)[^pogge-2002][^wenar-2016]. As Wenar has forcefully argued (Wenar 2016)[^wenar-2016], in the first place this is theft of the property (natural resources) of the people of the countries in question (e.g., Equatorial Guinea) by their own rulers (e.g., Obiang) and, therefore, western countries and others who import these resources are buying stolen goods; and, in the second place, this theft maintains these human rights-violating rulers in power and ensures that their populations continue to suffer in conditions of abject poverty, disease etc.
 
 Thus far, examples of different types of corrupt action have been presented, and corrupt actions have been distinguished from some other types of immoral action. However, the class of corrupt actions has not been adequately demarcated within the more general class of immoral actions. To do so, a definition of corrupt actions is needed.
 
@@ -240,23 +241,19 @@ Corruption is a highly diverse phenomenon, including bribery, nepotism, false te
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=corruption). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/corruption/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=corruption&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/corruption/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=corruption" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/corruption/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=corruption&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/corruption/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Convention Against the Bribery of Foreign Public Officials in International Business Transactions](http://www.oecd.org/corruption/oecdantibriberyconvention.htm), Organization for Economic Co-operation and Development, 15 February 1999.
+* [Convention Against the Bribery of Foreign Public Officials in International Business Transactions](http://www.oecd.org/corruption/oecdantibriberyconvention.htm), Organization for Economic Co-operation and Development, 15 February 1999.
 
 ## Related Entries
 
-ethics: virtue | integrity | moral dilemmas
+[ethics: virtue](../e/ethics-virtue.md) | [integrity](../i/integrity.md) | [moral dilemmas](../m/moral-dilemmas.md)
 
 ## Notes（原文脚注）
 
-[^note-1]: Machiavelli has received considerable attention among philosophers in relation to his arguments, notably in *The Prince*, regarding so-called “Dirty Hands”, i.e., rulers, in particular, doing wrong to achieve good. See the entry on the problem of dirty hands.
+[^note-1]: Machiavelli has received considerable attention among philosophers in relation to his arguments, notably in *The Prince*, regarding so-called “Dirty Hands”, i.e., rulers, in particular, doing wrong to achieve good. See the entry on [the problem of dirty hands](../d/dirty-hands.md).
 
 [^note-2]: For one of the most influential statements of the abuse of public office for private gain definitions see Nye 1967: 417–27.
 

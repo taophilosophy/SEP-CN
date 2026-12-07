@@ -1,4 +1,5 @@
 # Economics in Early Modern Philosophy
+
 **First published Mon Jan 10, 2022; substantive revision Sun Mar 1, 2026**
 
 *Schabas, Margaret*
@@ -94,7 +95,7 @@ Insofar as the new commercial world grew in tandem with urbanization, this induc
 > flock into cities, … both sexes meet in an easy and sociable manner; and the tempers of men, as well as their behaviour, refine apace… it is impossible but they must feel an increase of humanity, from the very habit of conversing together. (“Of Refinement in the Arts” [1987: 271])
 >
 > In contrast to warrior nations which depend critically on purging a fear of death, Smith observed in his *Theory of Moral Sentiments*, that the more femine virtues of gentility and humanity were paramount in his own sphere:
-
+>
 > among civilized nations, the virtues which are founded upon humanity, are more cultivated than those which are founded upon self-denial and the command of the passions. (1759 [1976: 190, 204–5])
 
 Smith, however, also worried that the European upper crust suffered from excessive “flattery and falsehood”, and that the “man of fashion” lacked the more esteemed “masculine virtues” (1759 [1976: 63]). Modern commercial life, for Smith, was not unequivocally for the good. He praised the courage and self-command of the African slaves and Indigenous warriors, noting in particularly their ability to achieve equanimity in the face of adversity at the hands of European colonizers (see Nussbaum, 2019)[^nussbaum-2019].
@@ -225,28 +226,24 @@ Smith’s portrayal of human nature is tinged with these dark thoughts, similar 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=economics-early-modern). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/economics-early-modern/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=economics-early-modern&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/economics-early-modern/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=economics-early-modern" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/economics-early-modern/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=economics-early-modern&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/economics-early-modern/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Works on Economics](https://oll.libertyfund.org/group/economics/), at the Online Library of Liberty.
-- [Early Modern Texts](https://www.earlymoderntexts.com/)
-- [The History Of Economic Thought](http://www.hetwebsite.net/het/home.htm)
-- [80 Economic Bestsellers before 1850](https://developingeconomics.org/2017/06/01/80-economic-bestsellers-before-1850-a-fresh-look-at-the-history-of-economic-thought/), at the academic blog *Developing Economics: A Critical Perspective On Development Economics*.
-- [History of Economics Society](https://historyofeconomics.org/)
-- [European Society for the History of Economic Thought](https://www.eshet.net/)
-- [International Adam Smith Society](https://smithsociety.org/)
-- [The Hume Society](https://www.humesociety.org/)
-- [Eighteenth-Century Scottish Studies Society](https://www.ecsss.org/)
-- [Centre International d’étude du XVIIIᵉ siècle](http://www.c18.net/)
+* [Works on Economics](https://oll.libertyfund.org/group/economics/), at the Online Library of Liberty.
+* [Early Modern Texts](https://www.earlymoderntexts.com/)
+* [The History Of Economic Thought](http://www.hetwebsite.net/het/home.htm)
+* [80 Economic Bestsellers before 1850](https://developingeconomics.org/2017/06/01/80-economic-bestsellers-before-1850-a-fresh-look-at-the-history-of-economic-thought/), at the academic blog *Developing Economics: A Critical Perspective On Development Economics*.
+* [History of Economics Society](https://historyofeconomics.org/)
+* [European Society for the History of Economic Thought](https://www.eshet.net/)
+* [International Adam Smith Society](https://smithsociety.org/)
+* [The Hume Society](https://www.humesociety.org/)
+* [Eighteenth-Century Scottish Studies Society](https://www.ecsss.org/)
+* [Centre International d’étude du XVIIIᵉ siècle](http://www.c18.net/)
 
 ## Related Entries
 
-Condillac, Étienne Bonnot de | consequentialism | economics: philosophy of | economics [normative] and economic justice | Enlightenment | Hobbes, Thomas | Hume, David | Locke, John | markets | money and finance, philosophy of | Montesquieu, Charles-Louis de Secondat, Baron de | moral psychology: empirical approaches | property and ownership | School of Salamanca | Scottish Philosophy: in the 18th Century | Smith, Adam: moral and political philosophy | utilitarianism: history of
+[Condillac, Étienne Bonnot de](../c/condillac.md) | [consequentialism](../c/consequentialism.md) | [economics: philosophy of](../e/economics.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [Enlightenment](../e/enlightenment.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Locke, John](../l/locke.md) | [markets](../m/markets.md) | [money and finance, philosophy of](../m/money-finance.md) | [Montesquieu, Charles-Louis de Secondat, Baron de](../m/montesquieu.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [property and ownership](../p/property.md) | [School of Salamanca](../s/school-salamanca.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md) | [utilitarianism: history of](../u/utilitarianism-history.md)
 
 ### Acknowledgments
 
@@ -488,7 +485,7 @@ I wish to thank Carlos Eduardo Suprinyak for his feedback, and Zoe Zhiyu Luo and
 
 [^diaye-2019]: Diaye, Marc-Arthur and André Lapidus, 2019, “Decision and Time from a Humean Point of View”, *The European Journal of the History of Economic Thought*, 26(3): 622–652. doi:10.1080/09672567.2019.1623280
 
-[^driver-2009]: Driver, Julia, 2009 [2014], “The History of Utilitarianism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/](https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/)>
+[^driver-2009]: Driver, Julia, 2009 [2014], “The History of Utilitarianism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/](../u/utilitarianism-history.md)>
 
 [^eich-2022]: Eich, Stefan, 2022, *The Currency of Politics: The Political Theory of Money from Aristotle to Keynes*, Princeton: Princeton University Press.
 
@@ -502,7 +499,7 @@ I wish to thank Carlos Eduardo Suprinyak for his feedback, and Zoe Zhiyu Luo and
 
 [^fleischacker-2004]: Fleischacker, Samuel, 2004, *On Adam Smith’s Wealth of Nations: A Philosophical Companion*, Princeton: Princeton University Press.
 
-[^fleischacker-2013]: –––, 2013 [2020], “Adam Smith’s Moral and Political Philosophy”, *The Stanford* *Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/smith-moral-political/](https://plato.stanford.edu/archives/win2020/entries/smith-moral-political/)>.
+[^fleischacker-2013]: –––, 2013 [2020], “Adam Smith’s Moral and Political Philosophy”, *The Stanford* *Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/smith-moral-political/](../s/smith-moral-political.md)>.
 
 [^force-2003]: Force, Pierre, 2003, *Self-Interest before Adam Smith: A Genealogy of Economic Science*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511490538
 
@@ -526,7 +523,7 @@ I wish to thank Carlos Eduardo Suprinyak for his feedback, and Zoe Zhiyu Luo and
 
 [^harris-2015]: Harris, James A., 2015, *Hume: An Intellectual Biography*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139033220
 
-[^hausman-2003]: Hausman, Daniel M., 2003 [2021], “Philosophy of Economics”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/economics/](https://plato.stanford.edu/archives/spr2021/entries/economics/)>
+[^hausman-2003]: Hausman, Daniel M., 2003 [2021], “Philosophy of Economics”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/economics/](../e/economics.md)>
 
 [^hirschfeld-2018]: Hirschfeld, Mary, 2018, *Aquinas and the Market: Toward a Humane Economy*, Cambridge, MA: Harvard University Press.
 

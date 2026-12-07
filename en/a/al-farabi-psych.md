@@ -1,4 +1,5 @@
 # al-Farabi’s Psychology and Epistemology
+
 **First published Thu Feb 11, 2016; substantive revision Wed Jun 5, 2024**
 
 *López-Farjeat, Luis Xavier*
@@ -103,12 +104,12 @@ The notion of “certainty” (*yaqīn*) has a relevant place in al-Fārābī’
 
 There are two works where al-Fārābī treats the notion of absolute certainty in detail. The first is his *Book of Demonstration* (*Kitāb al-burhān*) and the second is the *Book on the Conditions of Certitude* (*Kitāb Šara’iṭ al-yaqīn*). In both treatises al-Fārābī provides some conditions for absolute certainty. The second treatise contains an exhaustive account of these conditions, six in number: (1) to believe that something is in some way and not another, (2) to agree that this belief corresponds and is not opposed to the external existence of the thing, (3) to know the correspondence between the belief of the existence and the existence of the thing in reality, (4) to know that it is not possible for this correspondence to happen and there to be opposition, (5) to know that opposition between belief and reality cannot happen at any time, and (6) to know that all this is not accidental, but essential (al-Fārābī KY: 98). According to D. Black (2006: 16)[^black-2006], these conditions can be understood as follows:
 
-- *S* believes that *p* (the belief condition);
-- *p* is true (the truth condition);
-- *S* knows that *p* is true (the knowledge condition);
-- it is impossible that *p* not be true (the necessity condition);
-- there is no time at which *p* can be false (the eternity condition); and,
-- conditions 1–5 hold essentially, not accidentally (the non-accidentality condition).
+* *S* believes that *p* (the belief condition);
+* *p* is true (the truth condition);
+* *S* knows that *p* is true (the knowledge condition);
+* it is impossible that *p* not be true (the necessity condition);
+* there is no time at which *p* can be false (the eternity condition); and,
+* conditions 1–5 hold essentially, not accidentally (the non-accidentality condition).
 
 D. Black realizes that al-Fārābī’s first three conditions for certainty seem to evoke the traditional tripartite definition of knowledge as “justified true belief”, an essential and debated notion in contemporary epistemology. However, as D. Black herself notices, in al-Fārābī the justification condition, that is, ‘having good reasons or sufficient evidence to believe something,’ is replaced by the knowledge condition and, in this sense, knowledge itself becomes a necessary ingredient within certainty, and therefore is insufficient for raising a belief to the status of absolute certainty. For this reason, certainty for al-Fārābī requires two conditions from the knower: (1) to know that a proposition *x* is true, and (2) to know that she knows. This is very close, as D. Black notices, to what contemporary epistemology calls “second order-knowledge” (Black 2006: 19–21)[^black-2006].
 
@@ -132,21 +133,17 @@ It seems, therefore, that al-Fārābī has a strict conception of demonstrative 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-psych). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-farabi-psych/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-farabi-psych&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-farabi-psych/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-psych" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi-psych/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi-psych&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi-psych/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Encyclopaedia of Islam Online](http://www.brill.com/cn/publications/online-resources/encyclopaedia-islam-online) (Brill)
-- [Encyclopædia Iranica](http://www.iranicaonline.org/) (Columbia University)
-- [Deborah Black on al-Fārābī’s Epistemology (audio file)](http://www.historyofphilosophy.net/al-farabi-black), History of Philosophy, King’s College London
+* [Encyclopaedia of Islam Online](http://www.brill.com/cn/publications/online-resources/encyclopaedia-islam-online) (Brill)
+* [Encyclopædia Iranica](http://www.iranicaonline.org/) (Columbia University)
+* [Deborah Black on al-Fārābī’s Epistemology (audio file)](http://www.historyofphilosophy.net/al-farabi-black), History of Philosophy, King’s College London
 
 ## Related Entries
 
-al-Farabi | al-Farabi: metaphysics | al-Farabi: philosophy of logic and language | al-Farabi: philosophy of society and religion | Alexander of Aphrodisias | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Arabic and Islamic Philosophy, disciplines in: psychology and philosophy of mind | Aristotle | Aristotle, General Topics: psychology | Ibn Sina [Avicenna]
+[al-Farabi](../a/al-farabi.md) | [al-Farabi: metaphysics](../a/al-farabi-metaphysics.md) | [al-Farabi: philosophy of logic and language](../a/al-farabi-logic.md) | [al-Farabi: philosophy of society and religion](../a/al-farabi-soc-rel.md) | [Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Arabic and Islamic Philosophy, disciplines in: psychology and philosophy of mind](../a/arabic-islamic-mind.md) | [Aristotle](../a/aristotle.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md)
 
 ## Notes（原文脚注）
 

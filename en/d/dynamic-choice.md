@@ -1,4 +1,5 @@
 # Dynamic Choice
+
 **First published Mon Oct 15, 2007; substantive revision Mon May 12, 2025**
 
 *Andreou, Chrisoula*
@@ -195,20 +196,16 @@ Although an agent with a dynamic choice problem can often be described as insuff
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dynamic-choice). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dynamic-choice/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dynamic-choice&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dynamic-choice/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dynamic-choice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dynamic-choice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dynamic-choice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dynamic-choice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [PEA Soup](https://peasoupblog.com/)
-- [PEA Soup: Practical Rationality](https://peasoupblog.com/category/discussions/metaethics/practical-rationality/)
+* [PEA Soup](https://peasoupblog.com/)
+* [PEA Soup: Practical Rationality](https://peasoupblog.com/category/discussions/metaethics/practical-rationality/)
 
 ## Related Entries
 
-decision theory | Dutch book arguments | economics: philosophy of | free rider problem | practical reason | preferences | prisoner’s dilemma | rational choice, normative: expected utility | value: incommensurable | value: pluralism | voting: methods | weakness of will
+[decision theory](../d/decision-theory.md) | [Dutch book arguments](../d/dutch-book.md) | [economics: philosophy of](../e/economics.md) | [free rider problem](../f/free-rider.md) | [practical reason](../p/practical-reason.md) | [preferences](../p/preferences.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [value: incommensurable](../v/value-incommensurable.md) | [value: pluralism](../v/value-pluralism.md) | [voting: methods](../v/voting-methods.md) | [weakness of will](../w/weakness-will.md)
 
 ### Acknowledgments
 

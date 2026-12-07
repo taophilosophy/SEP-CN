@@ -1,4 +1,5 @@
 # Economic Democracy
+
 **First published Thu May 14, 2026**
 
 *Herzog, Lisa*
@@ -196,26 +197,22 @@ Last but not least, an important question is to what extent more democratic form
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=economic-democracy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/economic-democracy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=economic-democracy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/economic-democracy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=economic-democracy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/economic-democracy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=economic-democracy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/economic-democracy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Mondragon, 2023, “[Humanity at Work: Annual Report 2023](https://www.mondragon-corporation.com/people/site/assets/files/103207/annual-report-2023-ext.pdf)”.
-- Pérotin, Virginie, 2016, “[What Do We Really Know About Worker Co-operatives?](https://www.uk.coop/sites/default/files/2020-10/worker_co-op_report.pdf)”.
+* Mondragon, 2023, “[Humanity at Work: Annual Report 2023](https://www.mondragon-corporation.com/people/site/assets/files/103207/annual-report-2023-ext.pdf)”.
+* Pérotin, Virginie, 2016, “[What Do We Really Know About Worker Co-operatives?](https://www.uk.coop/sites/default/files/2020-10/worker_co-op_report.pdf)”.
 
 ## Related Entries
 
-democracy | money and finance, philosophy of | socialism | work and labor
+[democracy](../d/democracy.md) | [money and finance, philosophy of](../m/money-finance.md) | [socialism](../s/socialism.md) | [work and labor](../w/work-labor.md)
 
 ## Notes（原文脚注）
 
 [^note-1]: Most of this discussion, like many discussions in political philosophy, takes the situation in industrialized countries of the Global North as given. This entry presents this discussion, but without claiming universality for it. More dialogue with researchers from the Global South, about their understanding of economic institutions and practices and the potentials for democratization, is a desideratum for future research (see also §5.3).
 
-[^note-2]: Here one also comes to the underlying question of whether *monetary* policy could be democratized, instead of being delegated to experts in central banks, as is currently mostly the case. See §5.1 of the entry on the philosophy of money and finance
+[^note-2]: Here one also comes to the underlying question of whether *monetary* policy could be democratized, instead of being delegated to experts in central banks, as is currently mostly the case. See §5.1 of the entry on the [philosophy of money and finance](../m/money-finance.md)
 
 [^note-3]: Wurm et al. (2024) provide a case study of a holocratic organization, showing that despite claims to equal participation, power remains distributed unequally. Of course, this is just one case, but it does raise questions about how far democratic structures can go in reducing power imbalances. More research is needed in this area.
 

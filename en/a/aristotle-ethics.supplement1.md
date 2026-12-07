@@ -2,7 +2,7 @@
 
 > （《aristotle-ethics》词条补充材料，源：plato.stanford.edu/entries/aristotle-ethics/supplement1.html）
 
-#### Supplement to Aristotle’s Ethics
+## Supplement to Aristotle’s Ethics
 
 ## Alternate Readings of Aristotle on *Akrasia*
 

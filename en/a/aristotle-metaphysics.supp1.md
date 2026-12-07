@@ -2,15 +2,15 @@
 
 > （《aristotle-metaphysics》词条补充材料，源：plato.stanford.edu/entries/aristotle-metaphysics/supp1.html）
 
-#### Supplement to Aristotle’s Metaphysics
+## Supplement to Aristotle’s Metaphysics
 
 ## Nonsubstantial Particulars
 
-The precise nature of particulars in nonsubstance categories has been, and remains, a matter of considerable controversy. According to the traditional account (cf. Ackrill 1963), by “the particular white” (or “a certain white”, *to ti leukon*) Aristotle means a *trope*, something that is unique to the individual substance in which it inheres and is not repeatable elsewhere. If a particular white is in Socrates, then it is not in anything else. Indeed, even if Callias is of exactly the same shade of color as Socrates, the particular white in Callias is an entity distinct from the particular white in Socrates — they are two numerically distinct but qualitatively identical tropes. An alternative account (initially championed by Owen 1965a) takes “the particular white” to denote a repeatable entity: a fully determinate universal that is capable of being shared by distinct substances. It is only a particular in the sense that it is not essentially predicated (‘said of’) anything else in its own category. That is, a particular white is a fully determinate shade of color, rather than a determinable such as *white*, which is a generic classification of various determinate shades of white.
+The precise nature of particulars in nonsubstance categories has been, and remains, a matter of considerable controversy. According to the traditional account (cf. Ackrill 1963), by “the particular white” (or “a certain white”, *to ti leukon*) Aristotle means a [*trope*](../t/tropes.md), something that is unique to the individual substance in which it inheres and is not repeatable elsewhere. If a particular white is in Socrates, then it is not in anything else. Indeed, even if Callias is of exactly the same shade of color as Socrates, the particular white in Callias is an entity distinct from the particular white in Socrates — they are two numerically distinct but qualitatively identical tropes. An alternative account (initially championed by Owen 1965a) takes “the particular white” to denote a repeatable entity: a fully determinate universal that is capable of being shared by distinct substances. It is only a particular in the sense that it is not essentially predicated (‘said of’) anything else in its own category. That is, a particular white is a fully determinate shade of color, rather than a determinable such as *white*, which is a generic classification of various determinate shades of white.
 
 At the center of the controversy is the interpretation of Aristotle’s definition of ‘in’. At *Cat*. 1a25 he says “by ‘in a subject’ I mean what is in something, not as a part, and cannot exist separately from what it is in.” The definition is clearly ambiguous. On the one hand, it might mean that what is ‘in’ a particular subject is incapable of existing separately from that subject. This is Ackrill’s understanding:
 
-> *x* is in *y* =_{df}
+> *x* is in *y* =<sub>df</sub>
 >
 > > (a) *x* belongs to *y*, and
 > > (b) *x* is not a part of *y*, and
@@ -22,10 +22,10 @@ The problem for this reading of Aristotle’s definition is that specific or gen
 
 A second reading of Aristotle’s definition is Owen’s:
 
-> *x* is in *y* =_{df}
+> *x* is in *y* =<sub>df</sub>
 >
 > > | (a) | *x* belongs to *y*, and |
-> > | --- | --- |
+> > | --- | ----------------------- |
 > > | (b) | *x* is not a part of *y*, and |
 > > | (c) | *x* cannot exist on its own (i.e., *x* cannot exist unless there is something *z* such that *x* belongs to *z*) |
 
@@ -33,7 +33,7 @@ On this understanding, it is possible for a generic quality, such as *white* or 
 
 A third reading of Aristotle’s definition is that of Frede 1987:
 
-> *x* is in something as its subject =_{df}
+> *x* is in something as its subject =<sub>df</sub>
 >
 > > There is a subject, *y*, such that
 > >     (a) *x* is not a part of *y*, and

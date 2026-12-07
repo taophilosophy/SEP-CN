@@ -2,7 +2,7 @@
 
 > （《architecture》词条补充材料，源：plato.stanford.edu/entries/architecture/perspective.html）
 
-#### Supplement to Philosophy of Architecture
+## Supplement to Philosophy of Architecture
 
 ## 1. Architecture In Ancient and Early Modern Thought
 

@@ -259,19 +259,15 @@ Cavell’s engagement with perfectionism springs from a response to his colleagu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emerson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emerson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emerson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/emerson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emerson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emerson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emerson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emerson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Emerson Texts](http://www.emersoncentral.com/).
+* [Emerson Texts](http://www.emersoncentral.com/).
 
 ## Related Entries
 
-Anaxagoras | Augustine of Hippo | Bacon, Francis | Cambridge Platonists | Cicero | Dewey, John | Heraclitus | Iamblichus | James, William | Lucretius | Mencius | Nietzsche, Friedrich | Plotinus | Pythagoras | Schiller, Friedrich | Schlegel, Friedrich | Socrates | transcendentalism
+[Anaxagoras](../a/anaxagoras.md) | [Augustine of Hippo](../a/augustine.md) | [Bacon, Francis](../f/francis-bacon.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Cicero](../c/cicero.md) | [Dewey, John](../d/dewey.md) | [Heraclitus](../h/heraclitus.md) | [Iamblichus](../i/iamblichus.md) | [James, William](../j/james.md) | [Lucretius](../l/lucretius.md) | [Mencius](../m/mencius.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Plotinus](../p/plotinus.md) | [Pythagoras](../p/pythagoras.md) | [Schiller, Friedrich](../s/schiller.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Socrates](../s/socrates.md) | [transcendentalism](../t/transcendentalism.md)
 
 [^collected-1971]: [**CW**] *The Collected Works of Ralph Waldo Emerson*, ed. Robert Spiller et al, Cambridge, MA: Harvard University Press, 1971–
 

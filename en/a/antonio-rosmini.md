@@ -1,4 +1,5 @@
 # Antonio Rosmini
+
 **First published Fri Dec 28, 2001; substantive revision Fri May 15, 2015**
 
 *Cleary, Denis*
@@ -199,19 +200,15 @@ Other abbreviations:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=antonio-rosmini). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/antonio-rosmini/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=antonio-rosmini&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/antonio-rosmini/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=antonio-rosmini" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/antonio-rosmini/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=antonio-rosmini&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/antonio-rosmini/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Rosmini in English](https://web.archive.org/web/20140603183005/http://www.rosmini-in-english.org:80/) (Rosmini House, Durham, UK)
+* [Rosmini in English](https://web.archive.org/web/20140603183005/http://www.rosmini-in-english.org:80/) (Rosmini House, Durham, UK)
 
 ## Related Entries
 
-Aquinas, Thomas | Augustine of Hippo | Hegel, Georg Wilhelm Friedrich | Kant, Immanuel | Locke, John | Plato | Schelling, Friedrich Wilhelm Joseph von
+[Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Kant, Immanuel](../k/kant.md) | [Locke, John](../l/locke.md) | [Plato](../p/plato.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md)
 
 ### Acknowledgments
 

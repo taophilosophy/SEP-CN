@@ -1,4 +1,5 @@
 # Culture and Cognitive Science
+
 **First published Thu Jun 2, 2022; substantive revision Sat Nov 21, 2026**
 
 *Kelly, Daniel, De Block, Andreas*
@@ -213,19 +214,15 @@ These debates continue. No one, however, has argued against the idea that reflec
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=culture-cogsci). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/culture-cogsci/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=culture-cogsci&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/culture-cogsci/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=culture-cogsci" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/culture-cogsci/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=culture-cogsci&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/culture-cogsci/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Prinz, Jesse, “Culture and Cognitive Science”, *Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/culture-cogsci/](https://plato.stanford.edu/archives/spr2022/entries/culture-cogsci/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=culture-cogsci).]
+* Prinz, Jesse, “Culture and Cognitive Science”, *Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/culture-cogsci/](../c/culture-cogsci.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=culture-cogsci).]
 
 ## Related Entries
 
-Africana Philosophy | altruism: empirical approaches | cognition: embodied | cognitive science | comparative philosophy: Chinese and Western | connectionism | culture | epistemology: social | evolution: cultural | experimental moral philosophy | experimental philosophy | externalism about the mind | feminist philosophy, interventions: social epistemology | human nature | innateness: historical controversies | intuition | Japanese Philosophy | Latin American Philosophy | mental disorder | mental representation | mind: computational theory of | mind: in Indian Buddhist Philosophy | mind: modularity of | moral psychology: empirical approaches | natural selection: units and levels of | normative cognition, psychology of | psychiatry, philosophy of | psychology: evolutionary | rationalism vs. empiricism | replication and reproduction | reproducibility, scientific
+[Africana Philosophy](../a/africana.md) | [altruism: empirical approaches](../a/altruism-empirical.md) | [cognition: embodied](../e/embodied-cognition.md) | [cognitive science](../c/cognitive-science.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [connectionism](../c/connectionism.md) | [culture](../c/culture.md) | [epistemology: social](../e/epistemology-social.md) | [evolution: cultural](../e/evolution-cultural.md) | [experimental moral philosophy](../e/experimental-moral.md) | [experimental philosophy](../e/experimental-philosophy.md) | [externalism about the mind](../c/content-externalism.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [human nature](../h/human-nature.md) | [innateness: historical controversies](../i/innateness-history.md) | [intuition](../i/intuition.md) | [Japanese Philosophy](../j/japanese-philosophy.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [mental disorder](../m/mental-disorder.md) | [mental representation](../m/mental-representation.md) | [mind: computational theory of](../c/computational-mind.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [mind: modularity of](../m/modularity-mind.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [natural selection: units and levels of](../s/selection-units.md) | [normative cognition, psychology of](../p/psychology-normative-cognition.md) | [psychiatry, philosophy of](../p/psychiatry.md) | [psychology: evolutionary](../e/evolutionary-psychology.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [replication and reproduction](../r/replication.md) | [reproducibility, scientific](../s/scientific-reproducibility.md)
 
 [^aaby-2022]: Aaby, Bendik Hellem and Grant Ramsey, 2022, “Three Kinds of Niche Construction”, *The British Journal for the Philosophy of Science*, 73(2): 351–372. doi:10.1093/bjps/axz054
 
@@ -247,7 +244,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^alfano-2021]: Alfano, Mark, 2021, “Virtues for Agents in Directed Social Networks”, *Synthese*, 199(3–4): 8423–8442. doi:10.1007/s11229-021-03169-6
 
-[^alfano-2018]: Alfano, Mark, Don Loeb, and Alexandra Plakias, 2018, “Experimental Moral Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/experimental-moral/](https://plato.stanford.edu/archives/win2018/entries/experimental-moral/)>.
+[^alfano-2018]: Alfano, Mark, Don Loeb, and Alexandra Plakias, 2018, “Experimental Moral Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/experimental-moral/](../e/experimental-moral.md)>.
 
 [^alfano-2024]: Alfano, Mark, Marc Cheong, and Oliver Scott Curry, 2024, “Moral Universals: A Machine-Reading Analysis of 256 Societies”, *Heliyon*, 10(6): e25940. doi:10.1016/j.heliyon.2024.e25940
 
@@ -347,7 +344,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^buchanan-2018]: –––, 2018, *The Evolution of Moral Progress: A Biocultural Theory*, Oxford: Oxford University Press. doi:10.1093/oso/9780190868413.001.0001
 
-[^buckner-2019]: Buckner, Cameron and James Garson, 2019, “Connectionism”, *The Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/connectionism/](https://plato.stanford.edu/archives/fall2019/entries/connectionism/)>.
+[^buckner-2019]: Buckner, Cameron and James Garson, 2019, “Connectionism”, *The Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/connectionism/](../c/connectionism.md)>.
 
 [^bulbulia-2004]: Bulbulia, Joseph, 2004, “The Cognitive and Evolutionary Psychology of Religion”, *Biology & Philosophy*, 19(5): 655–686. doi:10.1007/s10539-005-5568-6
 
@@ -449,7 +446,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^cooper-2007]: –––, 2007, *Psychiatry and Philosophy of Science*, (Philosophy and Science), Stocksfield, UK: Acumen.
 
-[^coseru-2009]: Coseru, Christian, 2009 [2017], “Mind in Indian Buddhist Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), first version 2009, URL = <[https://plato.stanford.edu/archives/spr2017/entries/mind-indian-buddhism/](https://plato.stanford.edu/archives/spr2017/entries/mind-indian-buddhism/)>.
+[^coseru-2009]: Coseru, Christian, 2009 [2017], “Mind in Indian Buddhist Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), first version 2009, URL = <[https://plato.stanford.edu/archives/spr2017/entries/mind-indian-buddhism/](../m/mind-indian-buddhism.md)>.
 
 [^cova-2015]: Cova, Florian, Amanda Garcia, and Shen-yi Liao, 2015, “Experimental Philosophy of Aesthetics”, *Philosophy Compass*, 10(12): 927–939. doi:10.1111/phc3.12271
 
@@ -525,15 +522,15 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^doris-2008]: Doris, John M. and Alexandra Plakias, 2008, “How to Argue About Disagreement: Evaluative Diversity and Moral Realism”, in Sinnott-Armstrong 2008b: 303–332.
 
-[^doris-2020]: Doris, John, Stephen Stich, Jonathan Phillips, and Lachlan Walmsley, 2020, “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/moral-psych-emp/](https://plato.stanford.edu/archives/spr2020/entries/moral-psych-emp/)>.
+[^doris-2020]: Doris, John, Stephen Stich, Jonathan Phillips, and Lachlan Walmsley, 2020, “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/moral-psych-emp/](../m/moral-psych-emp.md)>.
 
-[^doris-2020-2]: Doris, John, Stephen Stich, and Lachlan Walmsley, 2020, “Empirical Approaches to Altruism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/altruism-empirical/](https://plato.stanford.edu/archives/spr2020/entries/altruism-empirical/)>.
+[^doris-2020-2]: Doris, John, Stephen Stich, and Lachlan Walmsley, 2020, “Empirical Approaches to Altruism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/altruism-empirical/](../a/altruism-empirical.md)>.
 
 [^doris-2010]: Doris, John M. and The Moral Psychology Research Group, 2010, *The Moral Psychology Handbook*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199582143.001.0001
 
 [^dotson-2014]: Dotson, Kristie, 2014, “Conceptualizing Epistemic Oppression”, *Social Epistemology*, 28(2): 115–138. doi:10.1080/02691728.2013.782585
 
-[^downes-2008]: Downes, Stephen M., 2008 [2021], “Evolutionary Psychology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), first version Spring 2008, URL = <[https://plato.stanford.edu/archives/spr2021/entries/evolutionary-psychology/](https://plato.stanford.edu/archives/spr2021/entries/evolutionary-psychology/)>.
+[^downes-2008]: Downes, Stephen M., 2008 [2021], “Evolutionary Psychology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), first version Spring 2008, URL = <[https://plato.stanford.edu/archives/spr2021/entries/evolutionary-psychology/](../e/evolutionary-psychology.md)>.
 
 [^downes-2015]: –––, 2015, “Evolutionary Psychology, Adaptation and Design”, in *Handbook of Evolutionary Thinking in the Sciences*, Thomas Heams, Philippe Huneman, Guillaume Lecointre, and Marc Silberstein (eds.), Dordrecht: Springer Netherlands, 659–673. doi:10.1007/978-94-017-9014-7_31
 
@@ -565,7 +562,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^fessler-2012]: Fessler, Daniel M. T. and Edouard Machery, 2012, “Culture and Cognition”, In Margolis, Samuels, and Stich 2012: 503–527.
 
-[^fidler-2018]: Fidler, Fiona and John Wilcox, 2018, “Reproducibility of Scientific Results”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/scientific-reproducibility/](https://plato.stanford.edu/archives/win2018/entries/scientific-reproducibility/)>.
+[^fidler-2018]: Fidler, Fiona and John Wilcox, 2018, “Reproducibility of Scientific Results”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/scientific-reproducibility/](../s/scientific-reproducibility.md)>.
 
 [^figueroa-2003]: Figueroa, Robert and Sandra Harding (eds.), 2003, *Science and Other Cultures: Issues in Philosophies of Science and Technology*, New York: Routledge. doi:10.4324/9781315881010
 
@@ -621,7 +618,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^goldberg-2010]: Goldberg, Sanford, 2010, *Relying on Others: An Essay in Epistemology*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199593248.001.0001
 
-[^goldman-2019]: Goldman, Alvin and Cailin O’Connor, 2019 [2021], “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/epistemology-social/](https://plato.stanford.edu/archives/spr2021/entries/epistemology-social/)>.
+[^goldman-2019]: Goldman, Alvin and Cailin O’Connor, 2019 [2021], “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/epistemology-social/](../e/epistemology-social.md)>.
 
 [^good-1993]: Good, Byron J., 1993, *Medicine, Rationality and Experience: An Anthropological Perspective*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511811029
 
@@ -631,7 +628,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^graham-2018]: Graham, Jesse, Jonathan Haidt, Matt Motyl, Peter Meindl, Carol Iskiwitch, and Marlon Mooljman, 2018, “Moral Foundations Theory: On the Advantages of Moral Pluralism over Moral Monism”, in Gray and Graham 2018: 211–222.
 
-[^grasswick-2006]: Grasswick, Heidi, 2006 [2018], “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/feminist-social-epistemology/](https://plato.stanford.edu/archives/fall2018/entries/feminist-social-epistemology/)>.
+[^grasswick-2006]: Grasswick, Heidi, 2006 [2018], “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/feminist-social-epistemology/](../f/feminist-social-epistemology.md)>.
 
 [^grafen-1984]: Grafen, Allen, 1984, “Natural Selection, Kin Selection and Group Selection [Polistes Fuscatus, Wasps]”, in *Behavioural Ecology: An Evolutionary Approach*, John R. Krebs and Nicholas B. Davies (eds.), Oxford: Blackwell Scientific Publications, 62–84.
 
@@ -809,7 +806,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^kamens-2020]: Kamens, Sarah R., 2020, “Postcolonialism and (Anti)Psychiatry: On Hearing Voices and Ghostwriting”, *Philosophy, Psychiatry, & Psychology*, 27(3): 253–265. doi:10.1353/ppp.2020.0032
 
-[^kasulis-2019]: Kasulis, Thomas, 2019, “Japanese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/japanese-philosophy/](https://plato.stanford.edu/archives/sum2019/entries/japanese-philosophy/)>.
+[^kasulis-2019]: Kasulis, Thomas, 2019, “Japanese Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/japanese-philosophy/](../j/japanese-philosophy.md)>.
 
 [^kelly-2017]: Kelly, Daniel R., 2017, “Moral Cheesecake, Evolved Psychology, and the Debunking Impulse”, in *The Routledge Handbook of Evolution and Philosophy*, Richard Joyce (ed.), New York: Routledge Press, 342–358.
 
@@ -817,7 +814,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^kelly-2017-2]: Kelly, Daniel and Patrick Hoburg, 2017, “A Tale of Two Processes: On Joseph Henrich’s the Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter”, *Philosophical Psychology*, 30(6): 832–848. doi:10.1080/09515089.2017.1299857
 
-[^kelly-2025]: Kelly, Daniel, Evan Westra, and Stephen Setman, 2025, “The Psychology of Normative Cognition”, *The Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/psychology-normative-cognition/](https://plato.stanford.edu/archives/sum2025/entries/psychology-normative-cognition/)>.
+[^kelly-2025]: Kelly, Daniel, Evan Westra, and Stephen Setman, 2025, “The Psychology of Normative Cognition”, *The Stanford Encyclopedia of Philosophy* (Summer 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2025/entries/psychology-normative-cognition/](../p/psychology-normative-cognition.md)>.
 
 [^kendal-2011]: Kendal, Jeremy, Jamshid J. Tehrani, and John Odling-Smee, 2011, “Human Niche Construction in Interdisciplinary Focus”, *Philosophical Transactions of the Royal Society B: Biological Sciences*, 366(1566): 785–792. doi:10.1098/rstb.2010.0306
 
@@ -845,7 +842,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^knobe-2008]: Knobe, Joshua and Shaun Nichols (eds.), 2008, *Experimental Philosophy*, Oxford/New York: Oxford University Press.
 
-[^knobe-2017]: –––, 2017, “Experimental Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/](https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/)>.
+[^knobe-2017]: –––, 2017, “Experimental Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/](../e/experimental-philosophy.md)>.
 
 [^koenig-2013]: Koenig, Melissa A. and Mark A. Sabbagh, 2013, “Selective Social Learning: New Perspectives on Learning from Others.”, *Developmental Psychology*, 49(3): 399–403. doi:10.1037/a0031619
 
@@ -871,7 +868,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^leibo-2019]: Leibo, Joel Z., Edward Hughes, Marc Lanctot, and Thore Graepel, 2019, “Autocurricula and the Emergence of Innovation from Social Interaction: A Manifesto for Multi-Agent Intelligence Research”, unpublished manuscript, arXiv: 1903.00742. doi:10.48550/ARXIV.1903.00742
 
-[^lenard-2020]: Lenard, Patti Tamara, 2020, “Culture”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/culture/](https://plato.stanford.edu/archives/win2020/entries/culture/)>.
+[^lenard-2020]: Lenard, Patti Tamara, 2020, “Culture”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/culture/](../c/culture.md)>.
 
 [^lévi-strauss-1958]: Lévi-Strauss, Claude, 1958, *Anthropologie structurale*, Paris: Plon.
 
@@ -879,7 +876,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^levy-2020-2]: Levy, Neil and Mark Alfano, 2020, “Knowledge From Vice: Deeply Social Epistemology”, *Mind*, 129(515): 887–915. doi:10.1093/mind/fzz017
 
-[^lewens-2008]: Lewens, Tim, 2008 [2020], “Cultural Evolution”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/evolution-cultural/](https://plato.stanford.edu/archives/sum2020/entries/evolution-cultural/)>.
+[^lewens-2008]: Lewens, Tim, 2008 [2020], “Cultural Evolution”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/evolution-cultural/](../e/evolution-cultural.md)>.
 
 [^lewens-2015]: –––, 2015, *Cultural Evolution: Conceptual Challenges*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199674183.001.0001
 
@@ -891,7 +888,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^littlejohn-2014]: Littlejohn, Clayton and John Turri (eds.), 2014, *Epistemic Norms: New Essays on Action, Belief, and Assertion*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199660025.001.0001
 
-[^lloyd-2005]: Lloyd, Elisabeth, 2005 [2020], “Units and Levels of Selection”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/selection-units/](https://plato.stanford.edu/archives/spr2020/entries/selection-units/)>.
+[^lloyd-2005]: Lloyd, Elisabeth, 2005 [2020], “Units and Levels of Selection”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/selection-units/](../s/selection-units.md)>.
 
 [^longino-1990]: Longino, Helen E., 1990, *Science as Social Knowledge: Values and Objectivity in Scientific Inquiry*, Princeton, N.J: Princeton University Press.
 
@@ -927,7 +924,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^margolis-2012]: Margolis, Eric, Richard Samuels, and Stephen P. Stich (eds.), 2012, *The Oxford Handbook of Philosophy of Cognitive Science*, Oxford: Oxford University Press. doi:10.1093/oxfordhb/9780195309799.001.0001
 
-[^markie-2021]: Markie, Peter and M. Folescu, 2021, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/rationalism-empiricism/](https://plato.stanford.edu/archives/fall2021/entries/rationalism-empiricism/)>.
+[^markie-2021]: Markie, Peter and M. Folescu, 2021, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/rationalism-empiricism/](../r/rationalism-empiricism.md)>.
 
 [^markus-1991]: Markus, Hazel R. and Shinobu Kitayama, 1991, “Culture and the Self: Implications for Cognition, Emotion, and Motivation.”, *Psychological Review*, 98(2): 224–253. doi:10.1037/0033-295X.98.2.224
 
@@ -979,7 +976,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^morin-2011]: Morin, Olivier, 2011 [2016], *Comment les traditions naissent et meurent: La transmission culturelle*, Paris: Jacob. Translated and revised by the author as *How Traditions Live and Die*, (Foundations of Human Interaction), Oxford/New York: Oxford University Press, 2016.
 
-[^murphy-2010]: Murphy, Dominic, 2010 [2020], “Philosophy of Psychiatry”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/psychiatry/](https://plato.stanford.edu/archives/fall2020/entries/psychiatry/)>.
+[^murphy-2010]: Murphy, Dominic, 2010 [2020], “Philosophy of Psychiatry”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/psychiatry/](../p/psychiatry.md)>.
 
 [^murphy-2015]: –––, 2015, “‘Deviant Deviance’: Cultural Diversity in DSM-5”, in *The DSM-5 in Perspective*, Steeves Demazeux and Patrick Singy (eds.), (History, Philosophy and Theory of the Life Sciences 10), Dordrecht: Springer Netherlands, 97–110. doi:10.1007/978-94-017-9765-8_6
 
@@ -1027,7 +1024,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^o’connor-2019]: O’Connor, Caitlin and James Owen Weatherall, 2019, *The Misinformation Age: How False Beliefs Spread*, New Haven, CT: Yale University Press.
 
-[^o’connor-2024]: O’Connor, Cailin, Sanford Goldberg, and Alvin Goldman, 2024, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = [https://plato.stanford.edu/archives/sum2024/entries/epistemology-social/](https://plato.stanford.edu/archives/sum2024/entries/epistemology-social/).
+[^o’connor-2024]: O’Connor, Cailin, Sanford Goldberg, and Alvin Goldman, 2024, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = [https://plato.stanford.edu/archives/sum2024/entries/epistemology-social/](../e/epistemology-social.md).
 
 [^odling-smee-2011]: Odling-Smee, John and Kevin N. Laland, 2011, “Ecological Inheritance and Cultural Inheritance: What Are They and How Do They Differ?”, *Biological Theory*, 6(3): 220–230. doi:10.1007/s13752-012-0030-x
 
@@ -1035,7 +1032,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^osiurak-2020]: Osiurak, François and Emanuelle Reynaud, 2020, “The Elephant in the Room: What Matters Cognitively in Cumulative Technological Culture”, *Behavioral and Brain Sciences*, 43: e156. doi:10.1017/S0140525X19003236
 
-[^outlaw-2010]: Outlaw, Lucius T., Jr., 2010 [2017], “Africana Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/africana/](https://plato.stanford.edu/archives/sum2017/entries/africana/)>.
+[^outlaw-2010]: Outlaw, Lucius T., Jr., 2010 [2017], “Africana Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/africana/](../a/africana.md)>.
 
 [^padalia-2014]: Padalia, Divya, 2014, “Conformity Bias: A Fact or an Experimental Artifact?”, *Psychological Studies*, 59(3): 223–230. doi:10.1007/s12646-014-0272-8
 
@@ -1059,7 +1056,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^pinker-2018]: –––, 2018, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, New York: Viking.
 
-[^pitt-2000]: Pitt, David, 2000 [2020], “Mental Representation”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/mental-representation/](https://plato.stanford.edu/archives/spr2020/entries/mental-representation/)>.
+[^pitt-2000]: Pitt, David, 2000 [2020], “Mental Representation”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/mental-representation/](../m/mental-representation.md)>.
 
 [^plato-1961]: Plato, *Meno*, translated in *The Collected Dialogues*, Edith Hamilton and Huntington Cairns (eds.), Princeton, NJ: Princeton University Press, 1961.
 
@@ -1075,13 +1072,13 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^querbes-2014]: Querbes, Adrien, Krist Vaesen, and Wybo Houkes, 2014, “Complexity and Demographic Explanations of Cumulative Culture”, *PLoS ONE*, 9(7): e102543. doi:10.1371/journal.pone.0102543
 
-[^pust-2012]: Pust, Joel, 2012 [2019], “Intuition”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/intuition/](https://plato.stanford.edu/archives/sum2019/entries/intuition/)>.
+[^pust-2012]: Pust, Joel, 2012 [2019], “Intuition”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/intuition/](../i/intuition.md)>.
 
 [^pylyshyn-1984]: Pylyshyn, Zenon W., 1984, *Computation and Cognition: Toward a Foundation for Cognitive Science*, Cambridge, Mass: MIT Press.
 
 [^rad-2018]: Rad, Mostafa Salari, Alison Jane Martingano, and Jeremy Ginges, 2018, “Toward a Psychology of Homo Sapiens : Making Psychological Science More Representative of the Human Population”, *Proceedings of the National Academy of Sciences*, 115(45): 11401–11405. doi:10.1073/pnas.1721165115
 
-[^radden-2019]: Radden, Jennifer, 2019, “Mental Disorder (Illness)”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/mental-disorder/](https://plato.stanford.edu/archives/win2019/entries/mental-disorder/)>.
+[^radden-2019]: Radden, Jennifer, 2019, “Mental Disorder (Illness)”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/mental-disorder/](../m/mental-disorder.md)>.
 
 [^ramsey-2013]: Ramsey, Grant, 2013, “Culture in Humans and Other Animals”, *Biology & Philosophy*, 28(3): 457–479. doi:10.1007/s10539-012-9347-x
 
@@ -1089,7 +1086,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^raymond-2023]: Raymond, Leigh, Daniel Kelly, and Erin P. Hennes, 2023, “Norm-Based Governance for Severe Collective Action Problems: Lessons from Climate Change and COVID-19”, *Perspectives on Politics*, 21(2): 519–532. doi:10.1017/S1537592721003054
 
-[^rescorla-2015]: Rescorla, Michael, 2015 [2020], “The Computational Theory of Mind”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/computational-mind/](https://plato.stanford.edu/archives/fall2020/entries/computational-mind/)>.
+[^rescorla-2015]: Rescorla, Michael, 2015 [2020], “The Computational Theory of Mind”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/computational-mind/](../c/computational-mind.md)>.
 
 [^richardson-2007]: Richardson, Robert C., 2007, *Evolutionary Psychology as Maladapted Psychology*, (Life and Mind : Philosophical Issues in Biology and Psychology), Cambridge, MA: MIT Press.
 
@@ -1107,7 +1104,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^risjord-2012]: Risjord, Mark, 2012, “Models of Culture”, in Kincaid 2012: 387–408.
 
-[^robbins-2009]: Robbins, Philip, 2009 [2017], “Modularity of Mind”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/modularity-mind/](https://plato.stanford.edu/archives/win2017/entries/modularity-mind/)>.
+[^robbins-2009]: Robbins, Philip, 2009 [2017], “Modularity of Mind”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/modularity-mind/](../m/modularity-mind.md)>.
 
 [^rogers-1988]: Rogers, Alan R., 1988, “Does Biology Constrain Culture”, *American Anthropologist*, 90(4): 819–831. doi:10.1525/aa.1988.90.4.02a00030
 
@@ -1115,9 +1112,9 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^ross-2019]: –––, 2019, “Consciousness, Language, and the Possibility of Non-Human Personhood: Reflections on Elephants”, *Journal of Consciousness Studies*, 26(3–4): 227–251.
 
-[^rowlands-2020]: Rowlands, Mark, Joe Lau, and Max Deutsch, 2020, “Externalism About the Mind”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/content-externalism/](https://plato.stanford.edu/archives/win2020/entries/content-externalism/)>.
+[^rowlands-2020]: Rowlands, Mark, Joe Lau, and Max Deutsch, 2020, “Externalism About the Mind”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/content-externalism/](../c/content-externalism.md)>.
 
-[^roughley-2021]: Roughley, Neil, 2021, “Human Nature”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/human-nature/](https://plato.stanford.edu/archives/spr2021/entries/human-nature/)>.
+[^roughley-2021]: Roughley, Neil, 2021, “Human Nature”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/human-nature/](../h/human-nature.md)>.
 
 [^rozin-2001]: Rozin, Paul, 2001, “Social Psychology and Science: Some Lessons From Solomon Asch”, *Personality and Social Psychology Review*, 5(1): 2–14. doi:10.1207/S15327957PSPR0501_1
 
@@ -1131,7 +1128,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^sarkissian-2010]: Sarkissian, Hagop, Amita Chatterjee, Felipe De Brigard, Joshua Knobe, Shaun Nichols, and Smita Sirker, 2010, “Is Belief in Free Will a Cultural Universal?”, *Mind & Language*, 25(3): 346–358. doi:10.1111/j.1468-0017.2010.01393.x
 
-[^samet-2008]: Samet, Jerry, 2008 [2019], “The Historical Controversies Surrounding Innateness”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/innateness-history/](https://plato.stanford.edu/archives/sum2019/entries/innateness-history/)>.
+[^samet-2008]: Samet, Jerry, 2008 [2019], “The Historical Controversies Surrounding Innateness”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/innateness-history/](../i/innateness-history.md)>.
 
 [^samuels-1998]: Samuels, Richard, 1998, “Evolutionary Psychology and the Massive Modularity Hypothesis”, *The British Journal for the Philosophy of Science*, 49(4): 575–602. doi:10.1093/bjps/49.4.575
 
@@ -1293,7 +1290,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^tennie-2009]: Tennie, Claudio, Josep Call, and Michael Tomasello, 2009, “Ratcheting up the Ratchet: On the Evolution of Cumulative Culture”, *Philosophical Transactions of the Royal Society B: Biological Sciences*, 364(1528): 2405–2415. doi:10.1098/rstb.2009.0052
 
-[^thagard-1997]: Thagard, Paul, 1997 [2019], “Cognitive Science”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/cognitive-science/](https://plato.stanford.edu/archives/spr2019/entries/cognitive-science/)>.
+[^thagard-1997]: Thagard, Paul, 1997 [2019], “Cognitive Science”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/cognitive-science/](../c/cognitive-science.md)>.
 
 [^tollefsen-2006]: Tollefsen, Deborah Perron, 2006, “From Extended Mind to Collective Mind”, *Cognitive Systems Research*, 7(2–3): 140–150. doi:10.1016/j.cogsys.2006.01.001
 
@@ -1369,7 +1366,7 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^wiegmann-2020]: Wiegmann, Alex, Joachim Horvath, and Karina Meyer, 2020, “Intuitive Expertise and Irrelevant Options”, in *Oxford Studies in Experimental Philosophy Volume 3*, Joachim Horvath, Karina Meyer, and Alex Wiegmann (eds), Oxford: Oxford University Press, 275–310. doi:10.1093/oso/9780198852407.003.0012
 
-[^wilkins-2018]: Wilkins, John S. and Pierrick Bourrat, 2018 [2020], “Replication and Reproduction”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/replication/](https://plato.stanford.edu/archives/spr2020/entries/replication/)>.
+[^wilkins-2018]: Wilkins, John S. and Pierrick Bourrat, 2018 [2020], “Replication and Reproduction”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/replication/](../r/replication.md)>.
 
 [^willard-2019]: Willard, Aiyana K. and Rita A. McNamara, 2019, “The Minds of God(s) and Humans: Differences in Mind Perception in Fiji and North America”, *Cognitive Science*, 43(1): e12703. doi:10.1111/cogs.12703
 
@@ -1379,11 +1376,11 @@ Africana Philosophy | altruism: empirical approaches | cognition: embodied | cog
 
 [^wilson-2004]: Wilson, Robert A., 2004, *Boundaries of the Mind: The Individual in the Fragile Sciences—Cognition*, Cambridge, UK/New York: Cambridge University Press. doi:10.1017/CBO9780511606847
 
-[^wilson-2011]: Wilson, Robert and Lucia Foglia, 2011 [2021], “Embodied Cognition,” *Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/embodied-cognition/](https://plato.stanford.edu/archives/sum2021/entries/embodied-cognition/)>.
+[^wilson-2011]: Wilson, Robert and Lucia Foglia, 2011 [2021], “Embodied Cognition,” *Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/embodied-cognition/](../e/embodied-cognition.md)>.
 
 [^witherington-2016]: Witherington, David C. and Robert Lickliter, 2016, “Integrating Development and Evolution in Psychological Science: Evolutionary Developmental Psychology, Developmental Systems, and Explanatory Pluralism”, *Human Development*, 59(4): 200–234. doi:10.1159/000450715
 
-[^wong-2001]: Wong, David, 2001 [2020], “Comparative Philosophy: Chinese and Western”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/comparphil-chiwes/](https://plato.stanford.edu/archives/fall2020/entries/comparphil-chiwes/)>.
+[^wong-2001]: Wong, David, 2001 [2020], “Comparative Philosophy: Chinese and Western”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/comparphil-chiwes/](../c/comparphil-chiwes.md)>.
 
 [^wrangham-2019]: Wrangham, Richard W., 2019, “Hypotheses for the Evolution of Reduced Reactive Aggression in the Context of Human Self-Domestication”, *Frontiers in Psychology*, 10: article 1914. doi:10.3389/fpsyg.2019.01914
 

@@ -1,4 +1,5 @@
 # Fallacies
+
 **First published Fri May 29, 2015; substantive revision Fri Aug 30, 2024**
 
 *Hansen, Hans*
@@ -391,24 +392,20 @@ In response to these findings, one can admit their relevance to the pedagogy of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fallacies). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fallacies/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fallacies&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fallacies/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fallacies" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fallacies/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fallacies&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fallacies/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Curtis, Gary N., [Fallacy Files](http://www.fallacyfiles.org/)
-- Dowden, Bradley, [Fallacies](http://www.iep.utm.edu/fallacy/), entry in the *Internet Encyclopedia of Philosophy*.
-- Hansen, H.V., and C. Fioret, 2016. [A searchable bibliography of fallacies—2016](https://doi.org/10.22329/il.v36i4.4796), *Informal Logic*, 36: 432–72.
-- [Informal Logic](http://www.informallogic.ca/), an open-access journal.
-- Labossiere, Michael C., [Fallacies](http://www.nizkor.org/features/fallacies/), hosted by The Nizkor Project.
-- [RAIL](http://railct.com/), a blog about Reasoning, Argumentation, and Informal Logic.
+* Curtis, Gary N., [Fallacy Files](http://www.fallacyfiles.org/)
+* Dowden, Bradley, [Fallacies](http://www.iep.utm.edu/fallacy/), entry in the *Internet Encyclopedia of Philosophy*.
+* Hansen, H.V., and C. Fioret, 2016. [A searchable bibliography of fallacies—2016](https://doi.org/10.22329/il.v36i4.4796), *Informal Logic*, 36: 432–72.
+* [Informal Logic](http://www.informallogic.ca/), an open-access journal.
+* Labossiere, Michael C., [Fallacies](http://www.nizkor.org/features/fallacies/), hosted by The Nizkor Project.
+* [RAIL](http://railct.com/), a blog about Reasoning, Argumentation, and Informal Logic.
 
 ## Related Entries
 
-logic: informal | relativism
+[logic: informal](../l/logic-informal.md) | [relativism](../r/relativism.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Arcesilaus
+
 **First published Fri Jan 14, 2005; substantive revision Fri Feb 13, 2026**
 
 *Brittain, Charles, Osorio, Peter*
@@ -35,9 +36,9 @@ The first question about Arcesilaus’ skepticism is thus whether it involved an
 
 If we accept that these considerations constrain us to look for a positive answer to the first question, at least as regards the recommendation of suspending assent about everything, the second question is which of the three candidate doctrines—viz., [i] *inapprehensibility*, [ii] *universal suspension*, and [iii] a theory of action without assent—was Arcesilaus committed to. Since, as numerous sources suggest, *universal suspension* is the prescriptive claim that one ought not to form any beliefs, then Arcesilaus cannot follow it and at the same time believe it, or anything else, to be true. If we do not wish to saddle Arcesilaus with a self-defeating skepticism, we are then faced with a third question: what was the nature of Arcesilaus’ commitment to his doctrines? The answers to these two questions remain open. But the dominant solutions on offer fall roughly into three groups, each identifying a different kind of commitment compatible with *universal suspension*, and so a different answer to the third question. If the sort of commitment prohibited by *universal suspension* is *rational belief*, then three weaker kinds of commitment seem to have been open to Arcesilaus:
 
-- *Non-Rational Non-Belief* (‘*NRNB*’): a commitment to *p*, which neither is a belief that *p* nor is based on reasons.
-- *Rational Non-Belief* (‘*RNB*’): a commitment to *p*, which is not a belief that *p* but is based on reasons.
-- *Non-Rational Belief* (‘*NRB*’): a commitment to *p*, which is a belief that *p* but is not based on reasons.
+* *Non-Rational Non-Belief* (‘*NRNB*’): a commitment to *p*, which neither is a belief that *p* nor is based on reasons.
+* *Rational Non-Belief* (‘*RNB*’): a commitment to *p*, which is not a belief that *p* but is based on reasons.
+* *Non-Rational Belief* (‘*NRB*’): a commitment to *p*, which is a belief that *p* but is not based on reasons.
 
 *NRNB* supposes that the skeptic universally suspends assent as a natural, psychological reaction to equally convincing (or equipollent) and opposing arguments. *Universal suspension*, on this view, is *not* a prescription justified through the argument that one ought to suspend assent about everything because knowledge is impossible. Rather, since the skeptic’s belief-forming faculties are paralyzed in the face of opposing reasons, she acts by impulse, pursuing what appears appropriate (see sect. 5.1). On an *NRNB* interpretation Arcesilaus’ commitments to [ii] *universal suspension* and [iii] a practical criterion were founded neither on belief nor on a prior consideration of reasons (see e.g., Ioppolo 1986; 2009; 2018)[^ioppolo-1986].
 
@@ -191,11 +192,7 @@ It is clear that any interpretation of Arcesilaus must take into account both hi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arcesilaus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arcesilaus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arcesilaus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arcesilaus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arcesilaus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arcesilaus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arcesilaus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arcesilaus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -203,7 +200,7 @@ It is clear that any interpretation of Arcesilaus must take into account both hi
 
 ## Related Entries
 
-Academy, Plato’s | belief | Carneades | Cicero | Dialectical School | Philo of Larissa | Pyrrho | Sextus Empiricus | skepticism: ancient | Socrates | Socratic Dialogues | Stoicism Zeno of Citium
+Academy, Plato’s | [belief](../b/belief.md) | [Carneades](../c/carneades.md) | [Cicero](../c/cicero.md) | [Dialectical School](../d/dialectical-school.md) | [Philo of Larissa](../p/philo-larissa.md) | [Pyrrho](../p/pyrrho.md) | [Sextus Empiricus](../s/sextus-empiricus.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Socrates](../s/socrates.md) | Socratic Dialogues | [Stoicism](../s/stoicism.md) Zeno of Citium
 
 [^inwood-1997]: Inwood, Brad and Lloyd Gerson (eds.), 1997, *Hellenistic Philosophy: Introductory Readings*, second edition, Indianapolis, IN: Hackett. [English translation of several of the sources for Arcesilaus.]
 
@@ -287,7 +284,7 @@ Academy, Plato’s | belief | Carneades | Cicero | Dialectical School | Philo of
 
 [^bett-1989]: Bett, Richard, 1989, “Carneades’ Pithanon: A Reappraisal of its Role and Status,” *Oxford Studies in Ancient Philosophy*, 7: 59–94.
 
-[^brittain-2005]: Brittain, Charles, 2005 [2008], “Arcesilaus,” *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/arcesilaus/](https://plato.stanford.edu/archives/fall2008/entries/arcesilaus/)>.
+[^brittain-2005]: Brittain, Charles, 2005 [2008], “Arcesilaus,” *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/arcesilaus/](../a/arcesilaus.md)>.
 
 [^cooper-2004]: Cooper, John, 2004, “Arcesilaus: Socratic and Sceptic,” in *Knowledge, Nature, and the Good*, John Cooper, Princeton: Princeton University Press, pp. 81–103.
 

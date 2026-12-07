@@ -2,14 +2,14 @@
 
 > （《ayn-rand》词条补充材料，源：plato.stanford.edu/entries/ayn-rand/supplement.html）
 
-#### Supplement to Ayn Rand
+## Supplement to Ayn Rand
 
 ## Epistemology and Metaphysics
 
-- A.1 Perception
-- A.2 Theory of Concepts
-- A.3 Existence, Identity, and Consciousness
-- A.4 Metaphysics of Human Nature
+* A.1 Perception
+* A.2 Theory of Concepts
+* A.3 Existence, Identity, and Consciousness
+* A.4 Metaphysics of Human Nature
 
 ### A.1 Perception
 
@@ -23,7 +23,7 @@ Rand distinguishes two senses of “entity” (ITOE: 268–74). In the narrow se
 
 While Rand sometimes refers to the evidence of the senses as “data”, she does not regard the deliverances of the senses as “sense-data” understood as features of our subjective experience; the data of the senses, for her, are genuine extramental entities and their attributes. Our perceptual faculties place us in direct contact with reality. In this sense Rand’s theory of perception is a version of direct realism, holding that the objects of perception are extramental entities (rather than, say, subjective experiences on the basis of which we infer entities as their causes).
 
-The validity of sense-perception is not susceptible of proof, because it is presupposed by all proof, since proof just is a matter of adducing sensory evidence. Nor can its validity be denied or questioned, since the very conceptual tools one would have to use to do this are derived from sensory data and so presuppose their validity. Hence perceptual error is not strictly possible, though it is possible to misinterpret perceptual evidence—and phenomena that many would regard as perceptual illusions are instead identified by Rand either as correct perceptions misinterpreted (e.g., optical illusions) or as non-perceptions mistaken for perceptions (e.g., dreams and hallucinations). Rand’s view here bears interesting similarities to the contemporary view known as perceptual disjunctivism.
+The validity of sense-perception is not susceptible of proof, because it is presupposed by all proof, since proof just is a matter of adducing sensory evidence. Nor can its validity be denied or questioned, since the very conceptual tools one would have to use to do this are derived from sensory data and so presuppose their validity. Hence perceptual error is not strictly possible, though it is possible to misinterpret perceptual evidence—and phenomena that many would regard as perceptual illusions are instead identified by Rand either as correct perceptions misinterpreted (e.g., optical illusions) or as non-perceptions mistaken for perceptions (e.g., dreams and hallucinations). Rand’s view here bears interesting similarities to the contemporary view known as [perceptual disjunctivism](../p/perception-disjunctive.md).
 
 The formation of concepts and beliefs upon this sensory basis, by contrast, is a volitional process that is quite definitely capable of being subject to error. Rand accepts sensory data as a basic, unquestionable, pre-conceptual starting-point of all knowledge, and so in that sense embraces a version of the epistemologically “Given”. Rand’s “Given”, however, are extramental entities and their attributes, not propositional judgments about them; all propositional judgments are products of the volitional, conceptual level of consciousness and so are potentially fallible.
 
@@ -84,7 +84,6 @@ Consciousness is not epiphenomenal, but rather is causally efficacious—or, per
 Free choices are not uncaused, since for Rand actions (in general, not just human actions) are caused not by prior events but by the natures of the entities involved. There is even a sense in which free choices are necessitated—namely, it is necessary that human beings, given their nature as conscious rational beings, make free choices, though it is not necessary that they choose this rather than that.
 
 Beyond the realm of human choice, however, Rand regards all facts and events as necessary and “metaphysically given”. Rand seems to consider this position a corollary of the primacy of existence, though it is unclear, given Rand’s exception for human choice, why there could not also be entities whose nature was such as to behave probabilistically, as postulated by many interpretations of quantum physics. (By contrast, the distinct view that a quantum particle’s *present state* is merely probabilistic clashes much more obviously with the primacy of existence.)
-
 
 ## Notes（原文脚注，引自主文）
 

@@ -1,4 +1,5 @@
 # Categories
+
 **First published Thu Jun 3, 2004; substantive revision Tue Nov 22, 2022**
 
 *Thomasson, Amie*
@@ -15,16 +16,16 @@ Over the past hundred years, skepticism about the possibility of offering a uniq
 
 Philosophical interest in categories may be traced back to Aristotle who, in his treatise *Categories,* attempts to enumerate the most general kinds into which entities in the world divide. He does not begin from a single highest kind, but rather lists the following as the ten highest categories of things “said without any combination” (*Categories* 1b25):
 
-- Substance (e.g., man, horse)
-- Quantity (e.g., four-foot, five-foot)
-- Quality (e.g., white, grammatical)
-- Relation (e.g., double, half)
-- Place (e.g., in the Lyceum, in the market-place)
-- Date (e.g., yesterday, last year)
-- Posture (e.g., is lying, is sitting)
-- State (e.g., has shoes on, has armor on)
-- Action (e.g., cutting, burning)
-- Passion (e.g., being cut, being burned)
+* Substance (e.g., man, horse)
+* Quantity (e.g., four-foot, five-foot)
+* Quality (e.g., white, grammatical)
+* Relation (e.g., double, half)
+* Place (e.g., in the Lyceum, in the market-place)
+* Date (e.g., yesterday, last year)
+* Posture (e.g., is lying, is sitting)
+* State (e.g., has shoes on, has armor on)
+* Action (e.g., cutting, burning)
+* Passion (e.g., being cut, being burned)
 
 There are two sorts of substance: a primary substance is, e.g., an *individual* man or horse; the species (and genera) of these individuals (e.g., *man*, *animal*) are secondary substances. While the ten categories are all equally highest kinds, primary substances nonetheless have a certain sort of priority, since “all the other things are either said of the primary substances as subjects or in them as subjects. So if the primary substances did not exist it would be impossible for any of the other things to exist” (*Categories* 2b4).
 
@@ -46,22 +47,22 @@ In his *Critique of Pure Reason*, Kant arrives at his list of categories by firs
 
 Thus in distinguishing his categories, Kant begins from Aristotelian logic in outlining four respects in which one can classify any judgment: according to its quantity, quality, relation, or modality. In each of these respects or ‘moments’ of judgment, there are three alternative classifications; thus, e.g., in respect of quantity, a judgment may be universal, particular, or singular; in respect of its relation, a judgment may be categorical, hypothetical, or disjunctive, and so on. These Aristotelian ways of classifying judgments are the clue to discerning the twelve correlated concepts of the understanding. So, e.g., from noting that all judgments are either universal (e.g., All swans are white), particular (e.g., Some swans are white) or singular (e.g., Cygmund is white), we can arrive at the three corresponding categories of quantity: unity, plurality, and totality. Via this route, Kant ultimately distinguishes twelve pure concepts of the understanding (A80/B106), divided into four classes of three:
 
-- Quantity
-- Unity
-- Plurality
-- Totality
-- Quality
-- Reality
-- Negation
-- Limitation
-- Relation
-- Inherence and Subsistence (substance and accident)
-- Causality and Dependence (cause and effect)
-- Community (reciprocity)
-- Modality
-- Possibility
-- Existence
-- Necessity
+* Quantity
+* Unity
+* Plurality
+* Totality
+* Quality
+* Reality
+* Negation
+* Limitation
+* Relation
+* Inherence and Subsistence (substance and accident)
+* Causality and Dependence (cause and effect)
+* Community (reciprocity)
+* Modality
+* Possibility
+* Existence
+* Necessity
 
 The categories are presented as forming a single exhaustive list, with the four classes of categories imposing four different forms of unity on the object known (Paton 1936, 295–9)[^paton-1936]. Thus, one may separately inquire after an object’s quantity, quality, relation, and modality, receiving one of the three sub-answers in each case on the way to a more complete characterization of the object.
 
@@ -95,101 +96,101 @@ In the twentieth century, systems of ontological categories fell somewhat out of
 
 One important exception to this comes in the work of Samuel Alexander, who, in his 1920 work *Space, Time and Deity* develops a theory of categories in the realist spirit. Alexander defends a monist ontology in which he posits Space-Time as “the one monistic entity that encompasses every entity and every feature in reality” (Fisher 2015, 246)[^fisher-2015]. He sees the categories as grounded on the intrinsic nature of Space-Time, and posits as categorial features only those which are ‘pervasive’, that is, instantiated by every entity. The categories he identifies come in three ‘grades’ (or ranks of increasing complexity, in which the latter grades presuppose the former), giving us the following system:
 
-- Grade 1
-- Existence
-- Universality
-- Relation
-- Order
-- Grade 2
-- Substance
-- Causality
-- Quantity
-- Number
-- Grade 3
-- Motion
+* Grade 1
+* Existence
+* Universality
+* Relation
+* Order
+* Grade 2
+* Substance
+* Causality
+* Quantity
+* Number
+* Grade 3
+* Motion
 
 In recent years there have also been several notable attempts to offer new systems of categories in either the realist or descriptivist spirit, although little agreement exists about what the categories are or how one could decide among competing systems.
 
 Ingvar Johansson (1989)[^johansson-1989] and Roderick Chisholm (1996)[^chisholm-1996] both take a neo-Aristotelian realist approach to categories, attempting to lay out a complete system of the categories, where this is understood as providing a list of categories of real entities in the world. Ingvar Johansson explicitly insists that his interest is in the world: “This book is a book about the world. I am concerned with ontology, not merely with language” (1989, 1), and attempts to offer “a realist theory of categories regarded as real aspects of being” (1989, 2). His list (1989, 20) includes nine main categories (some of which subdivide further):
 
-- Space-time
-- State of affairs
-- Quality
-- Substance
-- Property
-- External Relation
-- Grounded Relation
-- Inertia
-- Spontaneity
-- Tendency
-- Intentionality
-- Real
-- Presentational
-- Representational
-- Fictional
+* Space-time
+* State of affairs
+* Quality
+* Substance
+* Property
+* External Relation
+* Grounded Relation
+* Inertia
+* Spontaneity
+* Tendency
+* Intentionality
+* Real
+* Presentational
+* Representational
+* Fictional
 
 Unlike Aristotle, Johansson makes no explicit use of language in discerning ontological categories, instead appealing to the method of successive abstraction (Johansson 1989, 1–2)[^johansson-1989]. Thus, e.g., we arrive at the category ‘quality’ by moving up in abstraction from a particular shade of dark red, to red, color, and finally quality. Similarly (to use an example of Sellars’) one might try to arrive at the category of ‘substance’ by considering an individual entity, say, Fido, and moving by successive abstraction from “Fido is a dachshund” through “Fido is a dog” and “Fido is an animal”, ultimately reaching “Fido is a substance” (1970 [1974], 321). Like Aristotle’s categories, Johansson’s categories top out with a number of distinctions without a highest single category subsuming them all.
 
 Like Aristotle and Johansson, Roderick Chisholm presents his work on categories as being “about the ultimate categories of reality” (1996, 3). Unlike them, however, Chisholm (1996, 3)[^chisholm-1996] lays out categories in the form of a Porphyrian tree starting from a single most general category comprising everything, but divided into successively narrower genera at lower levels of branching. (For an interesting discussion of whether such general terms as ‘entity’ or ‘thing’ could be seen as naming a highest category, see Thompson 1957, cf. §2.3 below)[^thompson-1957]. Chisholm’s system of categories thus reads:
 
-- Entia
-- Contingent
-- States
-- Events
-- Individuals
-- Boundaries
-- Substances
-- Necessary
-- States
-- Nonstates
-- Attributes
-- Substance
+* Entia
+* Contingent
+* States
+* Events
+* Individuals
+* Boundaries
+* Substances
+* Necessary
+* States
+* Nonstates
+* Attributes
+* Substance
 
 Other contemporary authors have approached the issue of categories in a purely descriptive spirit. Reinhardt Grossmann, for example, distinguishes eight highest categories (1983, xvi):
 
-- Individuals
-- Properties
-- Relations
-- Classes
-- Structures
-- Quantifiers
-- Facts
-- Negation
+* Individuals
+* Properties
+* Relations
+* Classes
+* Structures
+* Quantifiers
+* Facts
+* Negation
 
 But although Grossmann characterizes his book as an attempt to “bring Aristotle’s *Categories* up-to-date” (1983, xv), he is explicit in denying that he is making any claims about whether or not there are things belonging to any of the eight categories he distinguishes, taking this as beyond the scope of ontology (1983, 10–12).
 
 Joshua Hoffman and Gary Rosenkrantz (1994) lay out a tree-form system of categories, with *entity* the *summum genus*, subdivided into *abstract* and *concrete* (rather than Chisholm’s *contingent* and *necessary*), each of which is further subdivided:
 
-- Entity
-- Abstract
-- Property
-- Relation
-- Proposition
-- Concrete
-- Event
-- Time
-- Place
-- Substance
-- Material Object
-- Spirit
-- Limit
-- Collection
-- Privation
-- Trope
+* Entity
+* Abstract
+* Property
+* Relation
+* Proposition
+* Concrete
+* Event
+* Time
+* Place
+* Substance
+* Material Object
+* Spirit
+* Limit
+* Collection
+* Privation
+* Trope
 
 They, too, explicitly offer their system of categories in the spirit of categorial description, as offering an analysis of the various possible categories of being, rather than making any claims about which of these categories is non-empty (1994, 7–8).
 
 E. J. Lowe takes categories to be categories of “what kinds of things can exist and coexist” (2006, 5). Such categories, he argues, are to be individuated according to the existence and/or identity conditions of their members; fundamental categories are those regarding which the existence and identity conditions for their members cannot be exhaustively specified in terms of ontological dependence relations they bear to entities of other categories (2006, 8). Accordingly, he argues that there are four fundamental ontological categories: objects (individual substances such as Fido), modes (property or relation instances such as Fido’s four-leggedness), kinds (substantial universals such as the kind *dog*), and attributes (property or relation universals, such as *being four-legged*). But although he argues that there are exactly four *fundamental* categories, Lowe nonetheless takes a hierarchical approach to arranging categories. The four fundamental categories appear at the third level of his hierarchical chart; the categories that appear at the higher levels (particulars and universals at the second level; entity at the top) are “mere abstractions and do no serious ontological work on their own account” (2006, 39). His fuller chart of categories appears as follows:
 
-- Entities
-- Particulars
-- Objects
-- Substances
-- Non-substances
-- Modes (monadic and relational)
-- Universals
-- Kinds
-- Attributes (properties and relations)
+* Entities
+* Particulars
+* Objects
+* Substances
+* Non-substances
+* Modes (monadic and relational)
+* Universals
+* Kinds
+* Attributes (properties and relations)
 
 Others, taking the project of developing categories in an explicitly realist spirit and driven by the goal of offering a parsimonious ontology, have aimed to offer a more minimal system of fundamental ontological categories. For example, Laurie Paul (2016)[^paul-2016] has recently defended a ‘one-category’ ontology that accepts (at the fundamental level) only the existence of intrinsic characters or qualities. Against those who accept more categories, she argues that we have no need (for example) for a fundamental division between individuals and their properties, and that a one-category ontology is both more parsimonious and has a better claim to carve the world at its ‘ontological joints’.
 
@@ -291,23 +292,19 @@ Dummett’s way of understanding categories of objects also opens the way for a 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=categories). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/categories/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=categories&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/categories/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=categories" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/categories/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=categories&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/categories/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [“Recent Advances in Metaphysics”](http://www.cs.vassar.edu/~weltyc/fois/fois-2001/keynote) by E. J. Lowe, Durham University.
-- [“Ontological Categories and How to Use Them”](http://ejap.louisiana.edu/EJAP/1997.spring/thomasson976.html) by Amie L. Thomasson
-- [Descriptive and Formal Ontology: A Resource Guide to Contemporary Research](http://www.formalontology.it) by Raul Corazzon.
-- [The Buffalo Ontology Site](http://ontology.buffalo.edu), State University of New York, Buffalo.
-- [John Bateman’s Ontology Portal](http://www.fb10.uni-bremen.de/anglistik/langpro/webspace/jb/info-pages/ontology/ontology-root.htm).
+* [“Recent Advances in Metaphysics”](http://www.cs.vassar.edu/~weltyc/fois/fois-2001/keynote) by E. J. Lowe, Durham University.
+* [“Ontological Categories and How to Use Them”](http://ejap.louisiana.edu/EJAP/1997.spring/thomasson976.html) by Amie L. Thomasson
+* [Descriptive and Formal Ontology: A Resource Guide to Contemporary Research](http://www.formalontology.it) by Raul Corazzon.
+* [The Buffalo Ontology Site](http://ontology.buffalo.edu), State University of New York, Buffalo.
+* [John Bateman’s Ontology Portal](http://www.fb10.uni-bremen.de/anglistik/langpro/webspace/jb/info-pages/ontology/ontology-root.htm).
 
 ## Related Entries
 
-Aristotle, General Topics: categories | category mistakes | Husserl, Edmund | Ingarden, Roman | Kant, Immanuel | metaphysics | ontology, natural language | Russell, Bertrand | sortals
+[Aristotle, General Topics: categories](../a/aristotle-categories.md) | [category mistakes](../c/category-mistakes.md) | [Husserl, Edmund](../h/husserl.md) | [Ingarden, Roman](../i/ingarden.md) | [Kant, Immanuel](../k/kant.md) | [metaphysics](../m/metaphysics.md) | [ontology, natural language](../n/natural-language-ontology.md) | [Russell, Bertrand](../r/russell.md) | [sortals](../s/sortals.md)
 
 ### Acknowledgments
 
@@ -439,7 +436,7 @@ Many thanks go to Willem de Vries, Simon Evnine, Jonathan Lowe, Friederike Moltm
 
 [^strawson-1959]: Strawson, P. F., 1959 [1963], *Individuals: An Essay in Descriptive Metaphysics*, New York: Anchor Books.
 
-[^studtmann-2007]: Studtmann, Paul, 2007, “Aristotle’s Categories”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 edition). Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/aristotle-categories/](https://plato.stanford.edu/archives/fall2008/entries/aristotle-categories/)>.
+[^studtmann-2007]: Studtmann, Paul, 2007, “Aristotle’s Categories”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 edition). Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/aristotle-categories/](../a/aristotle-categories.md)>.
 
 [^thomasson-1999]: Thomasson, Amie L., 1999, *Fiction and Metaphysics*, Cambridge: Cambridge University Press.
 

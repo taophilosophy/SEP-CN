@@ -1,4 +1,5 @@
 # Feminist Perspectives on Autonomy
+
 **First published Thu May 2, 2013; substantive revision Mon May 20, 2024**
 
 *Stoljar, Natalie*
@@ -210,11 +211,7 @@ Feminist theories of autonomy analyze the effects of internalized oppression and
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-autonomy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-autonomy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-autonomy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-autonomy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-autonomy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-autonomy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-autonomy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-autonomy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -222,7 +219,7 @@ Feminist theories of autonomy analyze the effects of internalized oppression and
 
 ## Related Entries
 
-agency | autonomy: in moral and political philosophy | autonomy: personal | feminist philosophy, interventions: moral psychology | feminist philosophy, topics: perspectives on the self | Kant, Immanuel: account of reason | original position | Rawls, John
+[agency](../a/agency.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [feminist philosophy, interventions: moral psychology](../f/feminism-moralpsych.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [Kant, Immanuel: account of reason](../k/kant-reason.md) | [original position](../o/original-position.md) | [Rawls, John](../r/rawls.md)
 
 ### Acknowledgments
 

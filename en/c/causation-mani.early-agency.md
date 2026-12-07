@@ -2,7 +2,7 @@
 
 > （《causation-mani》词条补充材料，源：plato.stanford.edu/entries/causation-mani/early-agency.html）
 
-#### Supplement to Causation and Manipulability
+## Supplement to Causation and Manipulability
 
 ## An Early Version of an Agency Theory
 

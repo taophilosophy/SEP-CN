@@ -2,7 +2,7 @@
 
 > （《forgiveness》词条补充材料，源：plato.stanford.edu/entries/forgiveness/science.html）
 
-#### Supplement to Forgiveness
+## Supplement to Forgiveness
 
 ## B. The Science of Forgiveness
 

@@ -1,4 +1,5 @@
 # Peter Auriol
+
 **First published Wed Nov 6, 2002; substantive revision Thu Feb 12, 2026**
 
 *Friedman, Russell L., Fornasieri, Giacomo*
@@ -99,19 +100,15 @@ Auriol’s theory of human intellectual cognition of singulars also shows the in
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=auriol). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/auriol/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=auriol&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/auriol/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=auriol" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/auriol/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=auriol&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/auriol/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Peter Auriol Homepage](http://www.peterauriol.net) (maintained by the author), which includes a description of the Auriol editing project, a bibliography-in-progress of Auriol studies, and Auriol texts and translations.
+* [The Peter Auriol Homepage](http://www.peterauriol.net) (maintained by the author), which includes a description of the Auriol editing project, a bibliography-in-progress of Auriol studies, and Auriol texts and translations.
 
 ## Related Entries
 
-Duns Scotus, John | Gregory of Rimini | Ockham [Occam], William | relations: medieval theories of
+[Duns Scotus, John](../d/duns-scotus.md) | [Gregory of Rimini](../g/gregory-rimini.md) | [Ockham \[Occam\], William](../o/ockham.md) | [relations: medieval theories of](../r/relations-medieval.md)
 
 [^peter-nd]: Peter Auriol, *Commentariorum in primum librum Sententiarum Pars Prima*, Rome: Ex typographia Vaticana, 1596.
 
@@ -139,9 +136,9 @@ Duns Scotus, John | Gregory of Rimini | Ockham [Occam], William | relations: med
 
 [^bolyard-2000]: Bolyard, C., 2000, ‘Knowing *naturaliter*: Auriol’s propositional foundations’, *Vivarium*, 38(1): 162–76.
 
-[^bolyard-2021]: –––, 2021, ‘Medieval Skepticism’, in *The Stanford Encyclopedia Philosophy*, Spring 2021 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/skepticism-medieval/](https://plato.stanford.edu/archives/fall2008/entries/relations-medieval/)>
+[^bolyard-2021]: –––, 2021, ‘Medieval Skepticism’, in *The Stanford Encyclopedia Philosophy*, Spring 2021 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/skepticism-medieval/](../r/relations-medieval.md)>
 
-[^brower-2018]: Brower, J. E., 2018, ‘Medieval Theories of Relations’, in *The Stanford Encyclopedia Philosophy*, Winter 2018 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/relations-medieval/](https://plato.stanford.edu/archives/fall2008/entries/relations-medieval/)>
+[^brower-2018]: Brower, J. E., 2018, ‘Medieval Theories of Relations’, in *The Stanford Encyclopedia Philosophy*, Winter 2018 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/relations-medieval/](../r/relations-medieval.md)>
 
 [^brown-1964]: Brown, S. F., 1964, ‘The Unity of the Concept of Being in Peter Aureoli’s Scriptum and Commentarium’, Ph.D. dissertation, Université Catholique de Louvain.
 

@@ -1,4 +1,5 @@
 # Medieval Theories of Consequence
+
 **First published Mon Jun 11, 2012; substantive revision Mon Oct 21, 2024**
 
 *Dutilh Novaes, Catarina, Crimi, Milo*
@@ -109,7 +110,7 @@ It has also been suggested that Boethius was the first to formulate a version of
 
 The period from Boethius in the 6ᵗʰ century to Abelard in the 12ᵗʰ century remains for now quite understudied, in particular as a consequence of the scarcity of extant manuscript evidence. As far as we can tell, the approach to logic in the 8ᵗʰ and 9ᵗʰ centuries appears to have been largely Platonist and metaphysical in character (Wilks 2016)[^wilks-2016]. Subsequently, a more linguistic orientation began to emerge, including investigations into inferential relations between categorical and hypothetical statements (Wilks 2016)[^wilks-2016]. It seems fair to say, however, that none of these investigations count as fully-fledged theories of consequence.
 
-Indeed, it was only in the 12ᵗʰ century, with Abelard, that a novel and highly sophisticated theory of consequence/entailment was to be formulated. Abelard’s starting point is the same material inherited from Boethius which had been available for centuries, and yet what he does with it is quite extraordinary; in particular, he understood better than anyone before him the nature of what we now refer to as propositional operations. His treatment of the conditional and of the disjunction echoes what is now known as connexive logic (Martin 2018)[^martin-2018] (see the entry on connexive logic). And yet, his account is ultimately untenable, as the resulting system is in fact inconsistent (Martin 2004, 2018)[^martin-2004][^martin-2018].
+Indeed, it was only in the 12ᵗʰ century, with Abelard, that a novel and highly sophisticated theory of consequence/entailment was to be formulated. Abelard’s starting point is the same material inherited from Boethius which had been available for centuries, and yet what he does with it is quite extraordinary; in particular, he understood better than anyone before him the nature of what we now refer to as propositional operations. His treatment of the conditional and of the disjunction echoes what is now known as connexive logic (Martin 2018)[^martin-2018] (see the entry on [connexive logic](../l/logic-connexive.md)). And yet, his account is ultimately untenable, as the resulting system is in fact inconsistent (Martin 2004, 2018)[^martin-2004][^martin-2018].
 
 Tellingly, his theory of consequence is presented in the part of the *Dialectica* dedicated to the topical framework (the book *De Locis*), which again illustrates the close historical connections between theories of consequence and the *Topics*. Abelard speaks mostly of ‘*inferentia*’ rather than ‘*consequentia*’, as the latter is for him a subspecies of the former. He defines the concept of *inferentia* as follows:
 
@@ -260,21 +261,17 @@ We started by surveying the ancient background for the emergence of Latin mediev
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequence-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consequence-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consequence-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consequence-medieval/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequence-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequence-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequence-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequence-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Some papers by Stephen Read on medieval theories of consequence:
-- [John Buridan’s Theory of Consequence and his Octagons of Opposition](http://www.st-andrews.ac.uk/~slr/Buridan_Octagon.pdf)
-- [The Medieval Theory of Consequence](https://link.springer.com/content/pdf/10.1007%2Fs11229-011-9908-6.pdf)
+* Some papers by Stephen Read on medieval theories of consequence:
+* [John Buridan’s Theory of Consequence and his Octagons of Opposition](http://www.st-andrews.ac.uk/~slr/Buridan_Octagon.pdf)
+* [The Medieval Theory of Consequence](https://link.springer.com/content/pdf/10.1007%2Fs11229-011-9908-6.pdf)
 
 ## Related Entries
 
-Abelard [Abailard], Peter | Albert of Saxony | Aristotle, commentators on | Aristotle, General Topics: logic | Boethius, Anicius Manlius Severinus | Buridan, John [Jean] | Burley [Burleigh], Walter | insolubles [= *insolubilia*] | logic: ancient | logic: relevance | logical consequence | logical constants | medieval philosophy | modality: medieval theories of | *obligationes*, medieval theories of | Ockham [Occam], William | Paul of Venice | schema | syllogism: medieval theories of | Tarski, Alfred | terms, properties of: medieval theories of
+[Abelard \[Abailard\], Peter](../a/abelard.md) | [Albert of Saxony](../a/albert-saxony.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [logic: ancient](../l/logic-ancient.md) | [logic: relevance](../l/logic-relevance.md) | [logical consequence](../l/logical-consequence.md) | [logical constants](../l/logical-constants.md) | [medieval philosophy](../m/medieval-philosophy.md) | [modality: medieval theories of](../m/modality-medieval.md) | [*obligationes*, medieval theories of](../o/obligationes.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Paul of Venice](../p/paul-venice.md) | [schema](../s/schema.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md) | [Tarski, Alfred](../t/tarski.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md)
 
 ### Acknowledgments
 

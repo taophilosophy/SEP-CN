@@ -1,4 +1,5 @@
 # Future Contingents
+
 **First published Thu Jun 9, 2011; substantive revision Thu Jul 11, 2024**
 
 *Øhrstrøm, Peter, Hasle, Per*
@@ -128,7 +129,7 @@ $F(x)p \vee F(x){\sim}p$
 Let $q$ stand for some atomic statement such that $F(y)q$ is a statement about the contingent future. Formally, then, the argument goes as follows:
 
 | (1) | $F(y)q \supset P(x)F(x)F(y)q$ | (P1) |
-| --- | --- | --- |
+| --- | ----------------------------- | ---- |
 | (2) | $P(x)F(x)F(y)q \supset \Box P(x)F(x)F(y)q$ | (from (P3)) |
 | (3) | $F(y)q \supset \Box P(x)F(x)F(y)q$ | (from (1) & (2)) |
 | (4) | $\Box(P(x)F(x)F(y)q \supset F(y)q)$ | (from (P2)) |
@@ -136,13 +137,12 @@ Let $q$ stand for some atomic statement such that $F(y)q$ is a statement about t
 
 Similarly, it is possible to prove
 
-| (6) | $F(y){\sim}q \supset \Box F(y){\sim}q$ |   |
-| --- | --- | --- |
+<table> <tbody> <tr> <td class="wid10">(6)</td> <td class="wid85">$F(y){\sim}q \supset \Box F(y){\sim}q$</td> <td>&nbsp;</td> </tr> </tbody> </table>
 
 The second part of the main proof is carried out in the following way:
 
 | (7) | $F(y)q \vee F(y){\sim}q$ | (from (P5)) |
-| --- | --- | --- |
+| --- | ------------------------ | ----------- |
 | (8) | $\Box F(y)q \vee \Box F(y){\sim}q$ | (from (5), (6), (7)) |
 
 Remember now that $q$ may stand for any atomic proposition, including statements about human actions. Therefore, (8) is equivalent to a claim of determinism, i.e., that there are no future contingents. So if one wants to preserve indeterminism, at least one of the above principles (P1–5) has to be rejected.
@@ -211,7 +211,7 @@ The solution Prior himself favored is based on so-called Peircean models. Prior 
 In order to define the Peircean models according to Prior’s first attempt, it is assumed that there is a valuation function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of a Peircean model, $\Peirce(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$ and any chronicle $c$ with $t \in c$:
 
 | (a) | $\Peirce(t,c, p)=1$ | iff | $\TRUE(p,t)=1$, where $p$ is any propositional constant. |
-| --- | --- | --- | --- |
+| --- | ------------------- | --- | -------------------------------------------------------- |
 | (b) | $\Peirce(t,c, p\wedge q)=1$ | iff | both $\Peirce(t,c,p)=1$ and $\Peirce(t,c,q) =1$ |
 | (c) | $\Peirce(t,c,{\sim}p)=1$ | iff | not $\Peirce(t,c,p)=1$ |
 | (d) | $\Peirce(t,c,Fp) =1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $t \lt t'$ such that $\Peirce(t',c',p) = 1$ |
@@ -223,7 +223,7 @@ Strictly speaking, (a)–(f) do not define the function $Peirce$. These conditio
 In the Peircean system another future operator corresponding to the notion of “possible future” may also be defined, i.e.,
 
 | (g) | $\Peirce(t,c,fp) = 1$ | iff | $\Peirce(t',c',p) = 1$ for some $c'$ with $t \in c'$ and some $t' \in c'$ with $t \lt t'$ |
-| --- | --- | --- | --- |
+| --- | --------------------- | --- | ----------------------------------------------------------------------------------------- |
 
 In addition, $G$ may be defined as ${\sim}f{\sim}$ and $g$ as ${\sim}F{\sim}$. In this way the Peircean system comprises four different future-oriented operators $(f, g, F, G)$.
 
@@ -234,7 +234,7 @@ $\Peirce(t,c,q) = 1$ can be read ‘$q$ is true at $t$ in the chronicle $c$’. 
 To obtain a metric version of the Peircean system, a duration function has to be added. Let $\dur(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’, where $t_1$ and $t_2$ belong to the same chronicle, and where $x$ is a positive number[^note-3]. Using this function (d) and (e) above are replaced by:
 
 | $(\text{d}')$ | $\Peirce(t,c,F(x)p) = 1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $\dur(t,t',x)$ such that $\Peirce(t',c',p) = 1$ |
-| --- | --- | --- | --- |
+| ------------- | ------------------------ | --- | ----------------------------------------------------------------------------------------------------------- |
 | $(\text{e}')$ | $\Peirce(t,c,P(x)p) = 1$ | iff | $\Peirce(t',c,p) = 1$ for some $t' \in c$ with $\dur(t',t,x)$ |
 
 Given the truth clauses (a)–(e), the modality introduced in (f) is rather trivial. For instance it follows that
@@ -292,7 +292,7 @@ In *Past, Present and Future* Prior presented his so-called Ockhamist system, wh
 As with the Peircean semantics, it is assumed that there is a truth-function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of an Ockhamist model, $\Ock(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$, and any chronicle $c$ with $t \in c$:
 
 | (a) | $\Ock(t,c,p)=1$ | iff | $\TRUE(p,t)=1$, where $p$ is any propositional constant. |
-| --- | --- | --- | --- |
+| --- | --------------- | --- | -------------------------------------------------------- |
 | (b) | $\Ock(t,c,p\wedge q)=1$ | iff | both $\Ock(t,c,p)=1$ and $\Ock(t,c,q)=1$ |
 | (c) | $\Ock(t,c,{\sim}p)=1$ | iff | not $\Ock(t,c,p)=1$ |
 | (d) | $\Ock(t,c,Fp)=1$ | iff | $\Ock(t',c,p)=1$ for some $t' \in c$ with $t \lt t'$ |
@@ -310,7 +310,7 @@ Prior himself did not accept the view represented in the Ockhamist system, but a
 To obtain a metric version of the Ockhamist system, a duration function has to be added. Let $\dur(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’. Using this formalism, (d) and (e) are replaced by:
 
 | $(\text{d}')$ | $\Ock(t,c,F(x)p) = 1$ | iff | $\Ock(t',c,p) = 1$ for some $t' \in c$ with $\dur(t,t',x)$ |
-| --- | --- | --- | --- |
+| ------------- | --------------------- | --- | ---------------------------------------------------------- |
 | $(\text{e}')$ | $\Ock(t,c,P(x)p) = 1$ | iff | $\Ock(t',c,p) = 1$ for some $t' \in c$ with $\dur(t',t,x)$ |
 
 It can be verified that neither $P(x)q \supset \Box P(x)q$ nor $Pq \supset \Box Pq$ are Ockham-valid for all $q$. Let for instance $q$ stand for $F(y)p$. It is easy to verify that $P(x)F(y)p \supset \Box P(x)F(y)p$ will not in general hold in an Ockhamistic branching time model. This may be illustrated using the following diagram, in which it is easily seen that $\Ock(t, c_1, P(x)F(y)p) = 1$, whereas $\Ock(t, c_1, \Box P(x)F(y)p) = 0$ since $\Ock(t, c_2, P(x)F(y)p) = 0$.
@@ -323,7 +323,7 @@ If (P3) does not hold in general, one may reject (2) in the argument in section 
 
 In this way, one can make a distinction between “soft facts” and “hard facts” regarding the past (see Plantinga 1986; de Florio and Frigerio 2016)[^plantinga-1986]. Following the Ockhamist position, a statement like $P(x)q$ would correspond to a hard fact, if $q$ does not depend on the future, whereas statements like $P(x)F(x)F(y)q$ would represent soft facts. Critics of the Ockhamist position, however, may still say that if $F(x)F(y)q$ was true $x$ time units ago, then there must have been something making it true at that time, and that something must have been a hard fact. On the other hand, supporters of the position hold that it is fully conceivable and acceptable that what makes a statement true could also be a soft fact, i.e., something which depends on the future.
 
-The rationality of Ockham’s suggestion according to which future happenings can (in a very limited sense) influence the past, has been defended by Alvin Plantinga (1986)[^plantinga-1986]. It should also be mentioned that Ockham’s theory is relevant for the conceptual analysis of the idea of prophecy (see the entry on prophecy).
+The rationality of Ockham’s suggestion according to which future happenings can (in a very limited sense) influence the past, has been defended by Alvin Plantinga (1986)[^plantinga-1986]. It should also be mentioned that Ockham’s theory is relevant for the conceptual analysis of the idea of prophecy (see the entry on [prophecy](../p/prophecy.md)).
 
 However, it may be disputed that Prior’s Ockhamist system fits the ideas formulated by William of Ockham completely. Although many of Ockham’s original ideas are satisfactorily modelled in Prior’s Ockhamist system, Prior’s system (1967) lacks a proper representation of the notion of ‘the true future’.[^note-4] This was in fact one of the most basic ideas in Ockham’s world view. Ockham believed that there is truth (or falsity) also of statements about the contingent future, which human beings cannot know, but which God knows. Prior’s Ockhamist system cannot be said to include more than the idea of a proposition being true relative to a moment of time and a chronicle. A proper theory in accordance with William of Ockham’s ideas would have to include the idea of a proposition being true relative to a moment of time (without any specification of a chronicle). Let us therefore investigate a truth-theory which includes the idea of a true future in this sense.
 
@@ -341,8 +341,7 @@ A semantics introduced in this manner also fits with models defined in terms of 
 
 On the Leibnizian view $p \supset P(x)F(x)p$ holds, whereas $p \supset P(x)\Box F(x)p$ does not hold. This may be illustrated in the following way:
 
-| ![Figure 4](../assets/future-contingents/fc_figure_4.png) | <table> <tbody> <tr> <td>t$_1 ' =$ temp(m$_1$,c$')$</td> </tr> <tr> <td>t$_1 =$ temp(m$_1$,c)</td> </tr> <tr> <td>t$_2 ' =$ temp(m$_2 '$,c$')$</td> </tr> <tr> <td>t$_2 =$ temp(m$_2$,c)</td> </tr> </tbody> </table> |
-| --- | --- |
+<table> <tbody> <tr> <td> <img alt="Figure 4" border="0" src="../assets/future-contingents/fc_figure_4.png" style="height:160px; width:219px" /> </td> <td> <table> <tbody> <tr> <td>t$_1 ' =$ temp(m$_1$,c$')$</td> </tr> <tr> <td>t$_1 =$ temp(m$_1$,c)</td> </tr> <tr> <td>t$_2 ' =$ temp(m$_2 '$,c$')$</td> </tr> <tr> <td>t$_2 =$ temp(m$_2$,c)</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
 
 This diagram illustrates that chronicles may be represented as parallel lines up to a certain temporal instant (containing both $t_1 = \temp(m_1,c)$ and $t_1 ' =\temp(m_1,c'))$, from where they diverge. Until the “branching point” the chronicles are indistinguishable.
 
@@ -353,7 +352,7 @@ From a formal point of view the semantics of the Leibnizian theory may be seen a
 Some philosophers have argued that the Leibnizian theory at least in some cases seem to be more plausible from an intuitive point of view than the Ockhamistic theory. The reason is that there exist some rather intricate propositions which some hold to be intuitively invalid, which they are according to the Leibnizian theory, although they are valid according to the Ockhamist theory. One such example can be given in terms of these two statements:
 
 | $p_1{:}$ | “Inevitably, if today there is life on earth, then either this is the last day (of life on earth), or the last day will come.” |
-| --- | --- |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | $p_2{:}$ | “At any possible day on which there is life on earth, it is possible that there will be life on earth the following day.” |
 
 Hirokazu Nishimura (1979)[^nishimura-1979] has argued that if time is assumed to be discrete, then an Ockhamist cannot consistently accept the conjunction of $p_1$ and $p_2$, whereas a Leibnizian can maintain such a view without contradicting himself. The purpose of the following figure is to clarify the difference between these two views.
@@ -421,7 +420,7 @@ This seems to be much more natural in relation to the notion of a true futurist 
 In general, we can inductively define a chronicle-independent valuation function, using *TRUE*, which as mentioned in section 4.2 gives a truth-value (0 or 1) for any propositional constant at any moment in TIME, and using the TRL-function. On this basis, the valuation function, $T(t,p)$ can be defined recursively for any wff $p$, and any moment of time $t$:
 
 | (a) | $T(t, p) = 1$ | iff | $\TRUE(p,t) = 1$, where $p$ is any propositional constant. |
-| --- | --- | --- | --- |
+| --- | ------------- | --- | ---------------------------------------------------------- |
 | (b) | $T(t, p\wedge q) = 1$ | iff | both $T(t,p) = 1$ and $T(t,q) = 1$ |
 | (c) | $T(t,{\sim}p) = 1$ | iff | not $T(t,p) = 1$ |
 | (d) | $T(t,Pq) = 1$ | iff | there is some $t'$ with $t'\lt t$ and $T(t',q) = 1$ |
@@ -434,7 +433,7 @@ This means that sentences only involving tenses are what Belnap (in honor of Car
 As in sections 4.2 and 5.1, it is possible to extend the language in order to take metrical notions into consideration:
 
 | $T(t,P(x)q) = 1$ | iff | $\exists t'{:} \dur(t',t,x) \amp T(t',q) = 1$ |
-| --- | --- | --- |
+| ---------------- | --- | --------------------------------------------- |
 | $T(t,F(x)q) = 1$ | iff | $\exists t'{:} \dur(t,t',x) \amp t' \in \TRL(t) \amp T(t',q) = 1$ |
 
 Belnap and Green have argued that the constraints on the TRL-function should give rise to a logic in which the following theorems hold:
@@ -526,7 +525,7 @@ It should be noted that it follows from (TRL1–2) that $\TRL_s(t) = \TRL_s(\nex
 Assuming that there is a basic assignment function giving a truth-value for each propositional letter at each instant, we may then introduce the following recursive definition of the truth-value of a tense-logical proposition at the moment $t$ seen from the perspective of the moment, $s$:
 
 | $T(t,s,p)=1$ | iff | $p$ is a propositional letter assigned with the truth-value 1 at the moment $t$. |
-| --- | --- | --- |
+| ------------ | --- | -------------------------------------------------------------------------------- |
 | $T(t,s,P(n)p)=1$ | iff | $T(\back^n(t),s,p)=1$ |
 | $T(t,s,F(n)p)=1$ | iff | $T(\next_{s}^n(t),s,p)=1$ |
 | $T(t,s,\Diamond p)=1$ | iff | $\exists t': t\lt t' \amp T(t,t',p)=1$ |
@@ -569,10 +568,7 @@ It turns out that MacFarlane’s theory implies an acceptance of the principle o
 
 As we have seen, Lavenham’s medieval attempt at systematising the various possible responses to the problem of future contingents gives rise to a classification. This classification is based on the observation that in order to reject the logical argument for determinism we have to reject at least one of the principles, (P3) (necessity of the past) and (P5) (the principle of future excluded middle). It is also clear from Lavenham’s analysis that he wanted to focus on the question whether future contingents have determinate truth-values. When formulated in terms of the modern debate, the question is whether future contingents have branch-independent truth-values. Or using Belnap’s vocabulary: Is there settled truth about future contingents? Using the reactions on the classical argument mentioned in section 2 and the views on truth-values of future contingents as two classification principles, we may group the solutions considered in the following diagram:
 
-|   | *Some future contingents are neither true nor false* | *All future contingents are either true or false* |
-| --- | --- | --- |
-| *Rejection of the principle of the necessity of the past (P3)* | Priorean Ockhamism (Nuel Belnap) Supervaluationism (Richmond Thomason) Relativism (John MacFarlane) | Leibnizianism (Davis Lewis, Alberto Zanardo) True Futurism (classical Ockhamism, Molinism) |
-| *Rejection of the principle of future excluded middle (P5)* | Three valued logic (Jan Łukasiewicz) | Priorean Peirceanism (A.N. Prior) |
+<table> <tbody> <tr> <td>&nbsp;</td> <td><em>Some future contingents are neither true nor false</em></td> <td><em>All future contingents are either true or false</em></td> </tr> <tr> <td><em>Rejection of the principle of the necessity of the past (P3)</em></td> <td>Priorean Ockhamism <br /> (Nuel Belnap) <br /> <br /> Supervaluationism <br /> (Richmond Thomason) <br /> <br /> Relativism <br /> (John MacFarlane)</td> <td>Leibnizianism <br /> (Davis Lewis, Alberto Zanardo) <br /> <br /> True Futurism <br /> (classical Ockhamism, Molinism)</td> </tr> <tr> <td><em>Rejection of the principle of future excluded middle (P5)</em></td> <td>Three valued logic <br /> (Jan &#321;ukasiewicz)</td> <td>Priorean Peirceanism <br /> (A.N. Prior)</td> </tr> </tbody> </table>
 
 The classification of Belnap’s view in the above diagram is based on the assumption that his “settled true” refers to “true” as it is used in the present context.
 
@@ -588,21 +584,17 @@ As we have seen, there are ongoing philosophical debates regarding future contin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=future-contingents). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/future-contingents/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=future-contingents&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/future-contingents/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=future-contingents" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/future-contingents/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=future-contingents&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/future-contingents/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Foundations of Temporal Logic – The WWW-site for Prior-studies](http://www.priorstudies.org)
-- [Omniscience and Divine Foreknowledge](http://www.iep.utm.edu/o/omnisci.htm)
-- [Middle Knowledge](http://www.iep.utm.edu/m/middlekn.htm)
+* [Foundations of Temporal Logic – The WWW-site for Prior-studies](http://www.priorstudies.org)
+* [Omniscience and Divine Foreknowledge](http://www.iep.utm.edu/o/omnisci.htm)
+* [Middle Knowledge](http://www.iep.utm.edu/m/middlekn.htm)
 
 ## Related Entries
 
-compatibilism | free will | free will: divine foreknowledge and | future contingents: medieval theories of | incompatibilism: (nondeterministic) theories of free will | incompatibilism: arguments for | logic: temporal | Prior, Arthur | prophecy
+[compatibilism](../c/compatibilism.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [logic: temporal](../l/logic-temporal.md) | [Prior, Arthur](../p/prior.md) | [prophecy](../p/prophecy.md)
 
 ### Acknowledgments
 

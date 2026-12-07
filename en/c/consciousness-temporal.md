@@ -1,4 +1,5 @@
 # Temporal Consciousness
+
 **First published Fri Aug 6, 2010; substantive revision Fri Mar 17, 2023**
 
 *Dainton, Barry*
@@ -19,9 +20,9 @@ While this may seem obvious, it can also seem problematic. We can remember the p
 
 In grappling with this “paradox of temporal awareness” as it is sometimes called, different philosophers have proposed quite different accounts (or models) of the structure of this form of temporal consciousness. Simplifying somewhat, the most discussed options fall into three main categories:
 
-- **Cinematic Model:** our experiences lacks any (or any significant) temporal extension—they are akin to static, motion-free “snapshots” or “stills”. Our streams of consciousness are composed of continuous successions of these static conscious states. In this respect they are analogous to movies, which (as displayed) consist of rapid sequences of still images.
-- **Retentional Model:** our experiencing of change and succession occurs within episodes of consciousness which do not themselves possess any (or any significant) temporal extension, but whose contents present (or represent) temporally extended intervals and phenomena. These episodes thus have a complex structure, comprising momentary phases of immediate experience, along with representations (or *retentions*) of the recent past. Our streams of consciousness are composed of successions of states of this kind.
-- **Extensional Model:** our episodes of experiencing are themselves temporally extended, and are thus able to incorporate change and persistence in a quite straightforward way. Our streams of consciousness are composed of successions of these extended phases of experience.
+* **Cinematic Model:** our experiences lacks any (or any significant) temporal extension—they are akin to static, motion-free “snapshots” or “stills”. Our streams of consciousness are composed of continuous successions of these static conscious states. In this respect they are analogous to movies, which (as displayed) consist of rapid sequences of still images.
+* **Retentional Model:** our experiencing of change and succession occurs within episodes of consciousness which do not themselves possess any (or any significant) temporal extension, but whose contents present (or represent) temporally extended intervals and phenomena. These episodes thus have a complex structure, comprising momentary phases of immediate experience, along with representations (or *retentions*) of the recent past. Our streams of consciousness are composed of successions of states of this kind.
+* **Extensional Model:** our episodes of experiencing are themselves temporally extended, and are thus able to incorporate change and persistence in a quite straightforward way. Our streams of consciousness are composed of successions of these extended phases of experience.
 
 ![link to extended description below](../assets/consciousness-temporal/model-cinematic.svg)
 
@@ -395,9 +396,9 @@ John Foster has defended an overlap-version of the extensional view on a number 
 
 Foster begins his discussion by assuming an awareness-content model of consciousness. Let’s suppose a musical scale is being sung, and the duration of the notes is such that a listening subject is aware of three notes in succession. As the scale unfolds the subject will have a succession of auditory experiences
 
-- E1 = [*do-re-mi*],
-- E2 = [*re-mi-so*],
-- E3 = [*mi-so-fa*]
+* E1 = [*do-re-mi*],
+* E2 = [*re-mi-so*],
+* E3 = [*mi-so-fa*]
 
 and so on. This sequence of experiences has a puzzling feature: it looks as though the notes are being experienced more than once, with *re* featuring in E1and E2, *mi* in E1, E2 and E3, and *so* in E2 and E3. Experiences like this are not logically impossible, Foster suggests, but our ordinary experience of listening to a series of notes obviously doesn’t include repetitions of this sort.
 
@@ -646,11 +647,11 @@ How do these different metaphysical conceptions of time accord with our competin
 Does the character of temporal experience have any implications for the nature of time *per se*? Could the dynamism we encounter in our temporal experience be sign of temporal passage or even a product of it? Does it bolster the A-theorist by providing evidence that time really does pass? Claims that the passage of time features in our experience are not difficult to find.
 
 > The best reason to believe that time passes is simply that we *find* passage, that we are immediately and poignantly involved in the jerk and whoosh of process, the felt flow of one moment into the next. (Williams 1951: 466)[^williams-1951]
-
+>
 > I cannot survey all the motivations philosophers have had for the moving spotlight theory. But the motivation that I like best appeals to the nature of our conscious experience. Of all the experiences I will ever have, some of them are special. Those are the ones that I am having NOW. All those others are ghostly and insubstantial. But which experiences have this special feature keeps changing. (Skow 2009: §5)[^skow-2009]
-
+>
 > I find it impossible to relinquish the sensation of a flowing time and a moving present moment. It is something so basic to my experience of the world that I am repelled by the claim that it only an illusion or misperception. (Davies 1995: 275)[^davies-1995]
-
+>
 > There is hardly any experience that seems more persistently, or immediately given to us than the relentless flow of time. (Schlesinger 1991: 427)[^schlesinger-1991]
 
 Given that there is more than one conception of what temporal passage itself amounts to the relationship between this sort of passage and temporal experience will not be straightforward. However, Le Poidevin has suggested that there is a general argument which connects the two, he calls it “the argument from experience” (Le Poidevin 2007: §5.1) and it can be formulated along these lines:
@@ -699,23 +700,19 @@ This point also has a more general metaphysical significance. If panpsychism is 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-temporal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consciousness-temporal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consciousness-temporal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consciousness-temporal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-temporal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-temporal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-temporal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-temporal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Grush, Rick, 2016, “[On the Temporal Character of Temporal Experience, Its Scale Non-Invariance, and Its Small Scale Structure](https://philpapers.org/archive/GRUOTT-2.pdf)”. Unpublished manuscript.
-- [Bio Motion Lab demos](https://www.biomotionlab.ca/demos/), York University
-- [Links relating to Temporal Consciousness](http://philpapers.org/browse/temporal-consciousness/), at *Philpapers*:
-- [The Stream of Consciousness](http://philpapers.org/browse//the-stream-of-consciousness)
-- [Phi Phenomenon](https://michaelbach.de/ot/col-colorPhi/)
+* Grush, Rick, 2016, “[On the Temporal Character of Temporal Experience, Its Scale Non-Invariance, and Its Small Scale Structure](https://philpapers.org/archive/GRUOTT-2.pdf)”. Unpublished manuscript.
+* [Bio Motion Lab demos](https://www.biomotionlab.ca/demos/), York University
+* [Links relating to Temporal Consciousness](http://philpapers.org/browse/temporal-consciousness/), at *Philpapers*:
+* [The Stream of Consciousness](http://philpapers.org/browse//the-stream-of-consciousness)
+* [Phi Phenomenon](https://michaelbach.de/ot/col-colorPhi/)
 
 ## Related Entries
 
-Bergson, Henri | Brentano, Franz | consciousness | consciousness: neuroscience of | consciousness: unity of | continuity and infinitesimals | Husserl, Edmund | time
+[Bergson, Henri](../b/bergson.md) | [Brentano, Franz](../b/brentano.md) | [consciousness](../c/consciousness.md) | [consciousness: neuroscience of](../c/consciousness-neuroscience.md) | [consciousness: unity of](../c/consciousness-unity.md) | [continuity and infinitesimals](../c/continuity.md) | [Husserl, Edmund](../h/husserl.md) | [time](../t/time.md)
 
 ### Acknowledgements
 
@@ -757,7 +754,7 @@ For an insightful exploration of Bergson’s conception of temporal experience s
 
 [^note-11]: Bardon’s claim that Hume should be construed as an early extensionalist is worthy of further investigation. It is worth noting in this connection that there are other Humean doctrines that look to be in tension with extensionalism. Falkenstein (2017: 48)[^falkenstein-2017] observes that “Hume thought that only one part of time ever exists, and this part is unextended”, which Falkenstein suggests rules out any form of trans-temporal unity of consciousness for Hume. Also see Bardon’s own (2007) for further discussion of difficulties in Hume’s position. For an ingenious attempt to derive a consistent doctrine from Hume’s various and occasionally puzzling remarks on time and temporal concepts in the *Treatise* in a different way see Baxter (2007)[^baxter-2007].
 
-[^note-12]: Falkenstein (2017)[^falkenstein-2017] has suggested that since Reid defended a direct realist theory of memory it would be a mistake to categorize him as holding an antirealist view of temporal experience. Perhaps, but it should be borne in mind that for Reid memory is constituted by a combination of conception and belief—for more see the SEP entry on Thomas Reid.
+[^note-12]: Falkenstein (2017)[^falkenstein-2017] has suggested that since Reid defended a direct realist theory of memory it would be a mistake to categorize him as holding an antirealist view of temporal experience. Perhaps, but it should be borne in mind that for Reid memory is constituted by a combination of conception and belief—for more see the SEP entry on [Thomas Reid](../r/reid.md).
 
 [^note-13]: Chuard’s position is similar to the “quasi-realist” in ethics, i.e., someone
 
@@ -893,7 +890,7 @@ Mabbott (1951: 165)[^mabbott-1951] usefully summarizes Boring’s changes of vie
 
 [^brook-2005]: Brook, Andrew and Kathleen Akins (eds.), 2005, *Cognition and the Brain: The Philosophy and Neuroscience Movement*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511610608
 
-[^brook-2017]: Brook, Andrew and Paul Raymont, 2017 [2021], “The Unity of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/consciousness-unity/](https://plato.stanford.edu/archives/sum2021/entries/consciousness-unity/)>.
+[^brook-2017]: Brook, Andrew and Paul Raymont, 2017 [2021], “The Unity of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/consciousness-unity/](../c/consciousness-unity.md)>.
 
 [^brüntrup-2016]: Brüntrup, Godehard and Ludwig Jaskolla (eds.), 2016, *Panpsychism: Contemporary Perspectives*, (Philosophy of Mind), New York: Oxford University Press. doi:10.1093/acprof:oso/9780199359943.001.0001
 
@@ -921,7 +918,7 @@ Mabbott (1951: 165)[^mabbott-1951] usefully summarizes Boring’s changes of vie
 
 [^coren-2004]: Coren, Stanley, Lawrence M. Ward, and James T. Enns, 2004, *Sensation and Perception*, sixth edition, Hoboken: John Wiley & Sons.
 
-[^crane-2015]: Crane, Tim and Craig French, 2015 [2021], “The Problem of Perception”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2021/entries/perception-problem/](https://plato.stanford.edu/archives/fall2021/entries/perception-problem/)>.
+[^crane-2015]: Crane, Tim and Craig French, 2015 [2021], “The Problem of Perception”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2021/entries/perception-problem/](../p/perception-problem.md)>.
 
 [^dainton-2000]: Dainton, Barry F., 2000 [2006], *Stream of Consciousness: Unity and Continuity in Conscious Experience*, (International Library of Philosophy), London/New York: Routledge. Revised edition 2006. doi:10.4324/9780203464571
 
@@ -1091,7 +1088,7 @@ Mabbott (1951: 165)[^mabbott-1951] usefully summarizes Boring’s changes of vie
 
 [^johansson-1973]: Johansson, Gunnar, 1973, “Visual Perception of Biological Motion and a Model for Its Analysis”, *Perception & Psychophysics*, 14(2): 201–211. doi:10.3758/BF03212378
 
-[^joyce-2021]: Joyce, Richard, 2021 [2022], “Moral Anti-Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2022/entries/moral-anti-realism/](https://plato.stanford.edu/archives/win2022/entries/moral-anti-realism/)>.
+[^joyce-2021]: Joyce, Richard, 2021 [2022], “Moral Anti-Realism”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2022/entries/moral-anti-realism/](../m/moral-anti-realism.md)>.
 
 [^kant-1781]: Kant, Immanuel, 1781/1787 [1980], *Kritik der reinen Vernunft*, Riga. Translated as *Critique of Pure Reason*, Norman Kemp Smith (trans.), London: Palgrave Macmillan, 1929. Reprinted, London: Macmillan, 1980.
 
@@ -1119,7 +1116,7 @@ Mabbott (1951: 165)[^mabbott-1951] usefully summarizes Boring’s changes of vie
 
 [^lee-2014b]: –––, 2014b, “Extensionalism, Atomism, and Continuity”, in Oaklander 2014: 149—173 (ch. 8).
 
-[^le-2000]: Le Poidevin, Robin, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.). URL= <[https://plato.stanford.edu/archives/sum2019/entries/time-experience/](https://plato.stanford.edu/archives/sum2019/entries/time-experience/)>.
+[^le-2000]: Le Poidevin, Robin, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.). URL= <[https://plato.stanford.edu/archives/sum2019/entries/time-experience/](../t/time-experience.md)>.
 
 [^le-2004]: –––, 2004, “A Puzzle Concerning Time Perception”, *Synthese*, 142(1): 109–142. doi:10.1023/B:SYNT.0000047710.71824.b1
 
@@ -1301,7 +1298,7 @@ Mabbott (1951: 165)[^mabbott-1951] usefully summarizes Boring’s changes of vie
 
 [^shores-2016]: Shores, Corry, 2016, “Dialetheism in the Structure of Phenomenal Time”, in *Logical Studies of Paraconsistent Reasoning in Science and Mathematics*, Holger Andreas and Peter Verdée (eds.), (Trends in Logic), Cham: Springer International Publishing, 45:145–157. doi:10.1007/978-3-319-40220-8_10
 
-[^siegel-2005]: Siegel, Susanna, 2005 [2021], “The Contents of Perception”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/fall2021/entries/perception-contents/](https://plato.stanford.edu/archives/fall2021/entries/perception-contents/)>.
+[^siegel-2005]: Siegel, Susanna, 2005 [2021], “The Contents of Perception”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/fall2021/entries/perception-contents/](../p/perception-contents.md)>.
 
 [^sinclair-2019]: Sinclair, Mark, 2019, *Bergson*, London: Routledge. doi:10.4324/9781315414935
 
@@ -1385,7 +1382,7 @@ Mabbott (1951: 165)[^mabbott-1951] usefully summarizes Boring’s changes of vie
 
 [^wolf-2022]: –––, 2022, “Bergson on the Immediate Experience of Time”, in Sinclair and Wolf 2022: ch. 5.
 
-[^wu-2018]: Wu, Wayne, 2018, “The Neuroscience of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2018/entries/consciousness-neuroscience/](https://plato.stanford.edu/archives/win2018/entries/consciousness-neuroscience/)>.
+[^wu-2018]: Wu, Wayne, 2018, “The Neuroscience of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2018/entries/consciousness-neuroscience/](../c/consciousness-neuroscience.md)>.
 
 [^zahavi-2004]: Zahavi, Dan, 2004, “Time and Consciousness in the Bernau Manuscripts”, *Husserl Studies*, 20(2): 99–118. doi:10.1023/B:HSTU.0000033062.95517.cf
 

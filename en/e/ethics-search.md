@@ -1,4 +1,5 @@
 # Search Engines and Ethics
+
 **First published Mon Aug 27, 2012; substantive revision Wed Mar 12, 2025**
 
 *Tavani, Herman, Zimmer, Michael*
@@ -379,39 +380,35 @@ Even though the primary focus has been on identifying and analyzing *ethical* is
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-search). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ethics-search/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ethics-search&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ethics-search/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-search" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-search/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-search&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-search/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Baer, William, 2019, “Microsoft Search, Bringing Intelligence to Your World of Information in Microsoft 365 and Beyond”, *Microsoft Search Blog*, 4 November 2019. [[Baer 2019 available online](https://techcommunity.microsoft.com/blog/intelligentsearch_discoveryblog/microsoft-search-bringing-intelligence-to-your-world-of-information-in-microsoft/960144)]
-- Barysevich, Aleh, 2016, “How Voice Search Will Forever Change SEO”, *Search Engine Journal*, 14 June 2016. [[Barysevich 2016 available online](https://web.archive.org/web/20160617193718/https://www.searchenginejournal.com/voice-search-will-forever-change-seo/164189/)]
-- Chui, Michael, Lareina Yee, Bryce Hall, Alex Singla, and Alexander Sukharevsky, 2023, “The State of AI in 2023: Generative AI’s Breakout Year”, McKinsey & Company, 1 August 2023. [[Chui et al. 2023 available online](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-2023-generative-ais-breakout-year)].
-- Dougherty, Conor, 2015, “Google Photos Mistakenly Labels Black People ‘Gorillas’”, *Bits Blog*, New York Times, 1 July 2015. [[Dougherty 2015 available online](https://archive.nytimes.com/bits.blogs.nytimes.com/2015/07/01/google-photos-mistakenly-labels-black-people-gorillas/)].
-- Drummund, David, 2010, “A new approach to China: an update”, *Official Google Blog*, 22 March 2010. [[Drummond 2010 available online](https://googleblog.blogspot.com/2010/03/new-approach-to-china-update.html)].
-- Goldman, David, 2013, “Shodan: The Scariest Search Engine on the Internet”, *CNN Money* (The Cybercrime Economy), 8 April 2013. [[D. Goldman 2013 available online](https://web.archive.org/web/20241016151820/https://money.cnn.com/2013/04/08/technology/security/shodan/index.html)]
-- Hawkins, Jason, 2017, “5 Things to Know About Voice Search and Bing”, *SEMrush Blog*, 4 August 2017. [[Hawkins 2017 available online](https://web.archive.org/web/20170926060422/https://www.semrush.com/blog/voice-search-bing/)].
-- Hogge, Betty, 2014, “Travel Guide to the Digital World: Internet Policy and Governance for Human Rights Defenders”, *Global Partners Digital*, 3 June 2014. [[Hogge 2014 available online](https://www.gp-digital.org/publication/travel-guide-to-the-digital-world/)]
-- Mehdi, Yusuf, 2023, “Reinventing search with a new AI-powered Microsoft Bing and Edge, your copilot for the web”, Official Microsoft Blog, 7 February 2023. [[Mehdi 2023 available online](https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/)]
-- Nayak, Pandu, 2019, “Understanding searches better than ever before”, *Google Keyword Blog*, 25 October 2019. [[Nayak 2019 available online](https://blog.google/products/search/search-language-understanding-bert/)]
-- –––, 2021, “MUM: A new AI milestone for understanding information”, *Google Keyword Blog*, 18 May 2021. [[Nayak 2021 available online](https://blog.google/products/search/introducing-mum/)]
-- O’Reilly, Tim, 2005, “What Is Web 2.0? Design Patterns and Business Models for the Next Generation of Software”, O’Reilly Media, 30 September 2005. [[O’Reilly 2005 available online](https://www.oreilly.com/pub/a//web2/archive/what-is-web-20.html)]
-- Reid, Liz, 2024, “Generative AI in Search: Let Google do the searching for you”, *Google Keyword Blog*, 14 May 2024 [[Reid 2024 available online](https://blog.google/products/search/generative-ai-google-search-may-2024/)]
-- Scott, Mark, 2014, “Google Details Problems With Handling Right to Be Forgotten Requests”, *Bits Blog*, New York Times, 21 July 2014. [[Scott 2014 available online](https://archive.nytimes.com/bits.blogs.nytimes.com/2014/07/31/google-details-problems-with-handling-right-to-be-forgotten-requests/)]
-- Wall, Aaron, 2017, “History of Search Engines: From 1945 to Google Today” *Search Engine History*. [[Wall 2017 available online](http://www.searchenginehistory.com)]
-- [Fake News](https://dictionary.cambridge.org/us/dictionary/english/fake-news), entry in the *Cambridge English Dictionary*.
-- [Google Code of Conduct](https://abc.xyz/investor/other/google-code-of-conduct/), Alphabet Investor Relations. [[archived from December 2, 2018](https://web.archive.org/web/20181202062954/abc.xyz/investor/other/google-code-of-conduct/)]
-- [The Ethics and Politics of Search Engines](https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/the-ethics-and-politics-of-search-engines/), panel discussion, co-sponsored by Santa Clara University Markkula Center for Applied Ethics and the Santa Clara University Center for Science, Technology, and Society, on 27 February 2006.
-- [Unavoidable Ethical Questions about Search Engines](https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/unavoidable-ethical-questions-about-search-engines/), Markkula Center for Applied Ethics
-- [Code of Ethics and Professional Conduct](https://www.acm.org/code-of-ethics/), adopted 22 June 2018, Association for Computing Machinery.
-- [SEO Code of Ethics](https://www.bruceclay.com/web_ethics/), Bruce Clay, Inc.
+* Baer, William, 2019, “Microsoft Search, Bringing Intelligence to Your World of Information in Microsoft 365 and Beyond”, *Microsoft Search Blog*, 4 November 2019. [[Baer 2019 available online](https://techcommunity.microsoft.com/blog/intelligentsearch_discoveryblog/microsoft-search-bringing-intelligence-to-your-world-of-information-in-microsoft/960144)]
+* Barysevich, Aleh, 2016, “How Voice Search Will Forever Change SEO”, *Search Engine Journal*, 14 June 2016. [[Barysevich 2016 available online](https://web.archive.org/web/20160617193718/https://www.searchenginejournal.com/voice-search-will-forever-change-seo/164189/)]
+* Chui, Michael, Lareina Yee, Bryce Hall, Alex Singla, and Alexander Sukharevsky, 2023, “The State of AI in 2023: Generative AI’s Breakout Year”, McKinsey & Company, 1 August 2023. [[Chui et al. 2023 available online](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-2023-generative-ais-breakout-year)].
+* Dougherty, Conor, 2015, “Google Photos Mistakenly Labels Black People ‘Gorillas’”, *Bits Blog*, New York Times, 1 July 2015. [[Dougherty 2015 available online](https://archive.nytimes.com/bits.blogs.nytimes.com/2015/07/01/google-photos-mistakenly-labels-black-people-gorillas/)].
+* Drummund, David, 2010, “A new approach to China: an update”, *Official Google Blog*, 22 March 2010. [[Drummond 2010 available online](https://googleblog.blogspot.com/2010/03/new-approach-to-china-update.html)].
+* Goldman, David, 2013, “Shodan: The Scariest Search Engine on the Internet”, *CNN Money* (The Cybercrime Economy), 8 April 2013. [[D. Goldman 2013 available online](https://web.archive.org/web/20241016151820/https://money.cnn.com/2013/04/08/technology/security/shodan/index.html)]
+* Hawkins, Jason, 2017, “5 Things to Know About Voice Search and Bing”, *SEMrush Blog*, 4 August 2017. [[Hawkins 2017 available online](https://web.archive.org/web/20170926060422/https://www.semrush.com/blog/voice-search-bing/)].
+* Hogge, Betty, 2014, “Travel Guide to the Digital World: Internet Policy and Governance for Human Rights Defenders”, *Global Partners Digital*, 3 June 2014. [[Hogge 2014 available online](https://www.gp-digital.org/publication/travel-guide-to-the-digital-world/)]
+* Mehdi, Yusuf, 2023, “Reinventing search with a new AI-powered Microsoft Bing and Edge, your copilot for the web”, Official Microsoft Blog, 7 February 2023. [[Mehdi 2023 available online](https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/)]
+* Nayak, Pandu, 2019, “Understanding searches better than ever before”, *Google Keyword Blog*, 25 October 2019. [[Nayak 2019 available online](https://blog.google/products/search/search-language-understanding-bert/)]
+* –––, 2021, “MUM: A new AI milestone for understanding information”, *Google Keyword Blog*, 18 May 2021. [[Nayak 2021 available online](https://blog.google/products/search/introducing-mum/)]
+* O’Reilly, Tim, 2005, “What Is Web 2.0? Design Patterns and Business Models for the Next Generation of Software”, O’Reilly Media, 30 September 2005. [[O’Reilly 2005 available online](https://www.oreilly.com/pub/a//web2/archive/what-is-web-20.html)]
+* Reid, Liz, 2024, “Generative AI in Search: Let Google do the searching for you”, *Google Keyword Blog*, 14 May 2024 [[Reid 2024 available online](https://blog.google/products/search/generative-ai-google-search-may-2024/)]
+* Scott, Mark, 2014, “Google Details Problems With Handling Right to Be Forgotten Requests”, *Bits Blog*, New York Times, 21 July 2014. [[Scott 2014 available online](https://archive.nytimes.com/bits.blogs.nytimes.com/2014/07/31/google-details-problems-with-handling-right-to-be-forgotten-requests/)]
+* Wall, Aaron, 2017, “History of Search Engines: From 1945 to Google Today” *Search Engine History*. [[Wall 2017 available online](http://www.searchenginehistory.com)]
+* [Fake News](https://dictionary.cambridge.org/us/dictionary/english/fake-news), entry in the *Cambridge English Dictionary*.
+* [Google Code of Conduct](https://abc.xyz/investor/other/google-code-of-conduct/), Alphabet Investor Relations. [[archived from December 2, 2018](https://web.archive.org/web/20181202062954/abc.xyz/investor/other/google-code-of-conduct/)]
+* [The Ethics and Politics of Search Engines](https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/the-ethics-and-politics-of-search-engines/), panel discussion, co-sponsored by Santa Clara University Markkula Center for Applied Ethics and the Santa Clara University Center for Science, Technology, and Society, on 27 February 2006.
+* [Unavoidable Ethical Questions about Search Engines](https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/unavoidable-ethical-questions-about-search-engines/), Markkula Center for Applied Ethics
+* [Code of Ethics and Professional Conduct](https://www.acm.org/code-of-ethics/), adopted 22 June 2018, Association for Computing Machinery.
+* [SEO Code of Ethics](https://www.bruceclay.com/web_ethics/), Bruce Clay, Inc.
 
 ## Related Entries
 
-computing: and moral responsibility | ethics: internet research | information technology: and moral values | information technology: and privacy | information technology: phenomenological approaches to ethics and | privacy | social networking and ethics | technology, philosophy of
+[computing: and moral responsibility](../c/computing-responsibility.md) | [ethics: internet research](../e/ethics-internet-research.md) | [information technology: and moral values](../i/it-moral-values.md) | [information technology: and privacy](../i/it-privacy.md) | [information technology: phenomenological approaches to ethics and](../e/ethics-it-phenomenology.md) | [privacy](../p/privacy.md) | [social networking and ethics](../e/ethics-social-networking.md) | [technology, philosophy of](../t/technology.md)
 
 ### Acknowledgments
 
@@ -525,7 +522,7 @@ I am grateful to the following colleagues for their helpful suggestions on earli
 
 [^lipinski-2018]: Lipinski, Tomas A., 2018, “The Law and Economics of Recognizing the Right to Be Forgotten in an Era of Fake News”, *Journal of Information Ethics*, 27(2): 66–80.
 
-[^mcleod-2023]: McLeod, Carolyn, 2023, “Trust”, *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta (ed.) [[McLeod 2023 available online](https://plato.stanford.edu/archives/fall2023/entries/trust/)]
+[^mcleod-2023]: McLeod, Carolyn, 2023, “Trust”, *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta (ed.) [[McLeod 2023 available online](../t/trust.md)]
 
 [^moor-1997]: Moor, James H., 1997, “Towards a Theory of Privacy in the Information Age”, *Computers and Society*, 27(3): 27–32. doi:10.1145/270858.270866
 
@@ -589,7 +586,7 @@ I am grateful to the following colleagues for their helpful suggestions on earli
 
 [^tavani-2001]: Tavani, Herman T. and James H. Moor, 2001, “Privacy Protection, Control of Information, and Privacy-Enhancing Technologies”, *Computers and Society*, 31(1): 6–11. doi:10.1145/572277.572278
 
-[^vallor-2022]: Vallor, Shannon, 2022, “Social Networking and Ethics”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta (ed.) [[Vallor 2022 available online](https://plato.stanford.edu/archives/fall2022/entries/ethics-social-networking/)]
+[^vallor-2022]: Vallor, Shannon, 2022, “Social Networking and Ethics”, *The Stanford Encyclopedia of Philosophy* (Fall 2022 Edition), Edward N. Zalta (ed.) [[Vallor 2022 available online](../e/ethics-social-networking.md)]
 
 [^van-2008]: Van Couvering, Elizabeth, 2008, “The History of the Internet Search Engine: Navigational Media and the Traffic Commodity”, in Spink and Zimmer 2008: 177–206. doi:10.1007/978-3-540-75829-7_11
 

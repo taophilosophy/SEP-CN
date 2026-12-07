@@ -2,7 +2,7 @@
 
 > （《architecture》词条补充材料，源：plato.stanford.edu/entries/architecture/tradition.html）
 
-#### Supplement to Philosophy of Architecture
+## Supplement to Philosophy of Architecture
 
 ## Philosophy and the Tradition of Architectural Theory
 

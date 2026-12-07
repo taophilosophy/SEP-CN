@@ -2,7 +2,7 @@
 
 > （《epistemology-social》词条补充材料，源：plato.stanford.edu/entries/epistemology-social/figdesc.html）
 
-#### Supplement to Social Epistemology
+## Supplement to Social Epistemology
 
 ## Long descriptions for some figures in Counterfactuals
 
@@ -14,24 +14,24 @@ Three groups of six nodes though which nodes are black or white depends on the g
 
 Almost identical to Figure 1 except that all the nodes are labeled with the degree of belief and which nodes are black in each group differs from Figure 1. The groups and nodes are described below.
 
-- Group 1
-- Node 1 is black and has a degree of belief of .6
-- Node 2 is white and has a degree of belief of .01
-- Node 4 is white and has a degree of belief of .02
-- Node 3 is white and has a degree of belief of .001
-- Node 5 is white and has a degree of belief of .007
-- Node 6 is white and has a degree of belief of .01
-- Group 2
-- Node 1 is black and has a degree of belief of .81 (changed from the first group)
-- Node 2 is black and has a degree of belief of .57 (changed from the first group)
-- Node 4 is white and has a degree of belief of .02
-- Node 3 is white and has a degree of belief of .34 (changed from the first group)
-- Node 5 is white and has a degree of belief of .007
-- Node 6 is white and has a degree of belief of .01
-- Group 3
-- Node 1 is black and has a degree of belief of .97 (changed from the second group)
-- Node 2 is black and has a degree of belief of .81 (changed from the second group)
-- Node 4 is black and has a degree of belief of .61 (changed from the second group)
-- Node 3 is black and has a degree of belief of .59 (changed from the second group)
-- Node 5 is white and has a degree of belief of .007
-- Node 6 is white and has a degree of belief of .01
+* Group 1
+* Node 1 is black and has a degree of belief of .6
+* Node 2 is white and has a degree of belief of .01
+* Node 4 is white and has a degree of belief of .02
+* Node 3 is white and has a degree of belief of .001
+* Node 5 is white and has a degree of belief of .007
+* Node 6 is white and has a degree of belief of .01
+* Group 2
+* Node 1 is black and has a degree of belief of .81 (changed from the first group)
+* Node 2 is black and has a degree of belief of .57 (changed from the first group)
+* Node 4 is white and has a degree of belief of .02
+* Node 3 is white and has a degree of belief of .34 (changed from the first group)
+* Node 5 is white and has a degree of belief of .007
+* Node 6 is white and has a degree of belief of .01
+* Group 3
+* Node 1 is black and has a degree of belief of .97 (changed from the second group)
+* Node 2 is black and has a degree of belief of .81 (changed from the second group)
+* Node 4 is black and has a degree of belief of .61 (changed from the second group)
+* Node 3 is black and has a degree of belief of .59 (changed from the second group)
+* Node 5 is white and has a degree of belief of .007
+* Node 6 is white and has a degree of belief of .01

@@ -1,4 +1,5 @@
 # Henri Bergson
+
 **First published Tue May 18, 2004; substantive revision Wed Oct 22, 2025**
 
 *Lawlor, Leonard, Moulard-Leonard, Valentine*
@@ -127,19 +128,15 @@ Apart from Deleuze, and more recently, Frederic Worms has led the way toward Ber
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bergson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bergson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bergson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bergson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bergson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bergson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bergson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bergson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Societe des Amis de Bergson](https://bergson.hypotheses.org)
+* [Societe des Amis de Bergson](https://bergson.hypotheses.org)
 
 ## Related Entries
 
-Deleuze, Gilles | Heidegger, Martin | Husserl, Edmund | James, William | liberty: positive and negative | life | memory | Merleau-Ponty, Maurice | mysticism | nothingness | phenomenology | Plotinus
+[Deleuze, Gilles](../d/deleuze.md) | [Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [James, William](../j/james.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [life](../l/life.md) | [memory](../m/memory.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [mysticism](../m/mysticism.md) | [nothingness](../n/nothingness.md) | [phenomenology](../p/phenomenology.md) | [Plotinus](../p/plotinus.md)
 
 [^edition-1959]: *Œuvres*, Edition du Centenaire, Paris: Presses Universitaires de France, 1959.
 

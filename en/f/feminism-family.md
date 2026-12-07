@@ -1,4 +1,5 @@
 # Feminist Perspectives on Reproduction and the Family
+
 **First published Sat Nov 6, 2004; substantive revision Mon Oct 21, 2013**
 
 *Satz, Debra*
@@ -173,11 +174,7 @@ Feminist writing on the family and reproduction is rich and multifaceted. By for
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-family). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-family/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-family&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/feminism-family/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-family" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-family/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-family&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/feminism-family/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -185,7 +182,7 @@ Feminist writing on the family and reproduction is rich and multifaceted. By for
 
 ## Related Entries
 
-childhood, the philosophy of | feminist philosophy, interventions: ethics | feminist philosophy, topics: perspectives on class and work | feminist philosophy, topics: perspectives on sex and gender
+[childhood, the philosophy of](../c/childhood.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md)
 
 [^anderson-1990]: Anderson, Elizabeth, 1990, “Is Women's Labor a Commodity”, *Philosophy and Public Affairs*, 19(1): 71–92.
 

@@ -1,4 +1,5 @@
 # Anomalous Monism
+
 **First published Tue Nov 8, 2005; substantive revision Fri May 16, 2025**
 
 *Yalowitz, Steven*
@@ -151,7 +152,7 @@ Davidson’s picture of mental ascription as responsive to an ideal of rationali
 
 Davidson sometimes seemed to think that the thesis of the indeterminacy of translation (Quine 1960)[^quine-1960] and interpretation (Davidson 1970, 222; 1979)[^davidson-1970] might provide the connection between holism and mental anomalism. The indeterminacy thesis holds that even assuming the principle of charity, which rules out the possibility of predominant irrationality and non-rationality (see supplement D.8), there are still empirically adequate but non-equivalent complete frameworks for assigning linguistic meanings and mental states to a person on the basis of his behavior, and that there is *no fact of the matter* that determines that one but not other such frameworks is correct. This thesis might be thought to entail mental anomalism: if all the physical facts are consistent with different psychological/semantic ascriptions to a person, then no one assignment could be exceptionlessly predicted or explained – just as mental anomalism maintains.
 
-There are two problems with this argument. First, the existence of multiple acceptable interpretation schemes can be accommodated by multiple psychophysical laws ‘*M*_{2 }→ *P*₁’, ‘*M*₃ → *P*₁’ etc., each capturing one scheme. More importantly, Davidson himself argues that the least controversial examples of indeterminacy, involving divergent schemes of reference, amounts to mere notational invariance – as he puts it, meaning is what is *invariant* between empirically adequate translation schemes (Davidson 1977, 225; 1999a, 81)[^davidson-1977]. It therefore does not appear that indeterminacy in and of itself is capable of supporting an across-the-board rejection of strict psychophysical laws. And Davidson ultimately acknowledges this, in stating that mental anomalism would hold even if indeterminacy didn’t (Davidson 1970, 222)[^davidson-1970].
+There are two problems with this argument. First, the existence of multiple acceptable interpretation schemes can be accommodated by multiple psychophysical laws ‘*M*<sub>2 </sub>→ *P*₁’, ‘*M*₃ → *P*₁’ etc., each capturing one scheme. More importantly, Davidson himself argues that the least controversial examples of indeterminacy, involving divergent schemes of reference, amounts to mere notational invariance – as he puts it, meaning is what is *invariant* between empirically adequate translation schemes (Davidson 1977, 225; 1999a, 81)[^davidson-1977]. It therefore does not appear that indeterminacy in and of itself is capable of supporting an across-the-board rejection of strict psychophysical laws. And Davidson ultimately acknowledges this, in stating that mental anomalism would hold even if indeterminacy didn’t (Davidson 1970, 222)[^davidson-1970].
 
 For a more in-depth discussion of holism, indeterminacy, and mental anomalism, see supplement D.3.
 
@@ -305,36 +306,36 @@ Despite the initial appearance of simplicity in its assumptions, structure and a
 
 ## 8. List of Supplements
 
-- [A. Related Views](anomalous-monism.a-related-views.md)
-- A.1 Spinoza’s Parallelism
-- A.2 Functionalism
-- A.2.1 A Comparison of Davidson’s and Lewis’s Arguments for Monism
-- A.3 Bare Materialism
-- A.3.1 Token-Identity and Minimal Materialism
-- A.4 Other Positions
-- [B. Related Issues](anomalous-monism.b-related-issues.md)
-- B.1 Anomalous Monism and Scheme-Content Dualism
-- B.2 Mental Anomalism and Semantic Externalism
-- B.3 Anomalous Monism and Freedom
-- B.3.1 Anomalous Monism and Kant’s Theory of Freedom
-- B.3.2 Anomalous Monism and Contemporary Compatibilism
-- [C. Physical Causal Closure, Nomic Generalizations, and the Cause-Law Principle](anomalous-monism.c-laws-of-nature.md)
-- C.1 Causal Closure of the Physical in the Argument for Monism
-- C.2 Homonomic and Heteronomic Generalizations
-- C.3 Causes, Changes, and Laws
-- [D. Mental Anomalism](anomalous-monism.d-mental-anomalism.md)
-- D.1 Deviant Causal Chains and Mental Anomalism
-- D.2 Rationality and Mental Anomalism
-- D.3 Holism, Indeterminacy of Translation, and Mental Anomalism
-- D.4 Kim’s *Reductio* Strategy for Establishing Mental Anomalism
-- D.5 Uncodifiability and Mental Anomalism
-- D.6 Context, Complexity, and Mental Anomalism
-- D.7 Causation and Mental Anomalism
-- D.8 Rationality as Constitutive of the Mental, Irrationality, and Mental Anomalism
-- [E. Mental Causation and Supervenience](anomalous-monism.e-mental-causation-supervenience.md)
-- E.1 Mental Properties and Causal Relevance
-- E.2 Explanatory Epiphenomenalism
-- E.3 Supervenience and the Explanatory Primacy of the Physical
+* [A. Related Views](anomalous-monism.a-related-views.md)
+* A.1 Spinoza’s Parallelism
+* A.2 Functionalism
+* A.2.1 A Comparison of Davidson’s and Lewis’s Arguments for Monism
+* A.3 Bare Materialism
+* A.3.1 Token-Identity and Minimal Materialism
+* A.4 Other Positions
+* [B. Related Issues](anomalous-monism.b-related-issues.md)
+* B.1 Anomalous Monism and Scheme-Content Dualism
+* B.2 Mental Anomalism and Semantic Externalism
+* B.3 Anomalous Monism and Freedom
+* B.3.1 Anomalous Monism and Kant’s Theory of Freedom
+* B.3.2 Anomalous Monism and Contemporary Compatibilism
+* [C. Physical Causal Closure, Nomic Generalizations, and the Cause-Law Principle](anomalous-monism.c-laws-of-nature.md)
+* C.1 Causal Closure of the Physical in the Argument for Monism
+* C.2 Homonomic and Heteronomic Generalizations
+* C.3 Causes, Changes, and Laws
+* [D. Mental Anomalism](anomalous-monism.d-mental-anomalism.md)
+* D.1 Deviant Causal Chains and Mental Anomalism
+* D.2 Rationality and Mental Anomalism
+* D.3 Holism, Indeterminacy of Translation, and Mental Anomalism
+* D.4 Kim’s *Reductio* Strategy for Establishing Mental Anomalism
+* D.5 Uncodifiability and Mental Anomalism
+* D.6 Context, Complexity, and Mental Anomalism
+* D.7 Causation and Mental Anomalism
+* D.8 Rationality as Constitutive of the Mental, Irrationality, and Mental Anomalism
+* [E. Mental Causation and Supervenience](anomalous-monism.e-mental-causation-supervenience.md)
+* E.1 Mental Properties and Causal Relevance
+* E.2 Explanatory Epiphenomenalism
+* E.3 Supervenience and the Explanatory Primacy of the Physical
 
 ## References（引用注释）
 
@@ -342,20 +343,16 @@ Despite the initial appearance of simplicity in its assumptions, structure and a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anomalous-monism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/anomalous-monism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=anomalous-monism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/anomalous-monism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anomalous-monism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anomalous-monism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anomalous-monism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anomalous-monism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mind and Anomalous Monism](http://www.iep.utm.edu/m/anom-mon.htm), in the *Internet Encyclopedia of Philosophy*.
-- [Anomalous Monism](https://web.archive.org/web/20191223173113/http://host.uniroma3.it/progetti/kant/field/am.htm), in the *Field Guide to the Philosophy of Mind*.
+* [Mind and Anomalous Monism](http://www.iep.utm.edu/m/anom-mon.htm), in the *Internet Encyclopedia of Philosophy*.
+* [Anomalous Monism](https://web.archive.org/web/20191223173113/http://host.uniroma3.it/progetti/kant/field/am.htm), in the *Field Guide to the Philosophy of Mind*.
 
 ## Related Entries
 
-action | Davidson, Donald | dualism | epiphenomenalism | events | externalism about the mind | functionalism | laws of nature | mental causation | mental content: causal theories of | mind/brain identity theory | monism | multiple realizability | physicalism | psychologism | Quine, Willard Van Orman | relativism | scientific explanation: 20th century theories | Spinoza, Baruch | supervenience
+[action](../a/action.md) | [Davidson, Donald](../d/davidson.md) | [dualism](../d/dualism.md) | [epiphenomenalism](../e/epiphenomenalism.md) | [events](../e/events.md) | [externalism about the mind](../c/content-externalism.md) | [functionalism](../f/functionalism.md) | [laws of nature](../l/laws-of-nature.md) | [mental causation](../m/mental-causation.md) | [mental content: causal theories of](../c/content-causal.md) | [mind/brain identity theory](../m/mind-identity.md) | [monism](../m/monism.md) | [multiple realizability](../m/multiple-realizability.md) | [physicalism](../p/physicalism.md) | [psychologism](../p/psychologism.md) | [Quine, Willard Van Orman](../q/quine.md) | [relativism](../r/relativism.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [Spinoza, Baruch](../s/spinoza.md) | [supervenience](../s/supervenience.md)
 
 [^allison-1983]: Allison, H., 1983, *Kant’s Transcendental Idealism*, New Haven: Yale University Press.
 

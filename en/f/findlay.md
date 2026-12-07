@@ -1,4 +1,5 @@
 # John Niemeyer Findlay
+
 **First published Thu Aug 22, 2019; substantive revision Mon Jul 29, 2024**
 
 *Lackey, Douglas*
@@ -67,15 +68,15 @@ Russell dismissed Meinong with a few deft sentences in 1905. If you say that the
 
 To begin, there is a question as to whether Russell got Meinong’s position right. Meinong never maintained that the round square existed (or subsisted). On the contrary, it neither exists nor subsists, so for Meinong nothing exists that is both round and square. But it can be a subject of predication, and if the predication is correct, it is a part of a fact, and facts about contradictions are not contradictions. In other words, in terms of propositions, Meinong maintained that:
 
-- (1) the round square is round
+* (1) the round square is round
 
 and
 
-- (2) the round square is non-round
+* (2) the round square is non-round
 
 are both true but denied that from (2) one could infer
 
-- (3) not (the round square is round.)
+* (3) not (the round square is round.)
 
 Now (3) contradicts (1) but (2) does not. So we have Meinong maintaining, as a general law, “The *F* and *G* is *F*”, and Russell maintaining, as a general law, “Nothing can be a subject of predication unless it exists”. This seems to pit a logical proposition against a metaphysical one, a win for Meinong.
 
@@ -292,7 +293,7 @@ One final surd remained: the dependence of thought on the brain, explored first 
 Note: In this article, the following book abbreviations are employed (all by Findlay unless otherwise indicated):
 
 | AA | *Ascent to the Absolute*, 1970 |
-| --- | --- |
+| -- | ------------------------------ |
 | AE | *Axiological Ethics*, 1970 |
 | DC | *The Discipline of the Cave*, 1966 |
 | EQ | “My Encounters With Wittgenstein”, 1973c |
@@ -322,11 +323,7 @@ Note: archival materials including lecture notes, letters, and manuscripts are s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=findlay). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/findlay/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=findlay&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/findlay/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=findlay" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/findlay/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=findlay&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/findlay/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -334,7 +331,7 @@ Note: archival materials including lecture notes, letters, and manuscripts are s
 
 ## Related Entries
 
-Brentano, Franz | Frege, Gottlob | Hegel, Georg Wilhelm Friedrich: dialectics | Husserl, Edmund | logic: temporal | Mally, Ernst | Meinong, Alexius | Plotinus | Prior, Arthur | Russell, Bertrand | Wittgenstein, Ludwig
+[Brentano, Franz](../b/brentano.md) | [Frege, Gottlob](../f/frege.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [Husserl, Edmund](../h/husserl.md) | [logic: temporal](../l/logic-temporal.md) | [Mally, Ernst](../m/mally.md) | [Meinong, Alexius](../m/meinong.md) | [Plotinus](../p/plotinus.md) | [Prior, Arthur](../p/prior.md) | [Russell, Bertrand](../r/russell.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ## Notes（原文脚注）
 

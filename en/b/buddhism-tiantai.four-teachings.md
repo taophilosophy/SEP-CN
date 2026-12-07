@@ -2,7 +2,7 @@
 
 > （《buddhism-tiantai》词条补充材料，源：plato.stanford.edu/entries/buddhism-tiantai/four-teachings.html）
 
-#### Supplement to Tiantai Buddhism
+## Supplement to Tiantai Buddhism
 
 ## Four Teachings
 

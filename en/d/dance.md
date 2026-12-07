@@ -1,4 +1,5 @@
 # The Philosophy of Dance
+
 **First published Mon Jan 12, 2015; substantive revision Wed Sep 3, 2025**
 
 *Conroy, Renee, Bresnahan, Aili*
@@ -167,26 +168,22 @@ In addition to considering the following resources, the reader is encouraged to 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dance). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dance/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dance&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dance/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dance" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dance/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dance&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dance/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Foultier, Anna Petronella and Cecilia Roos (eds.), 2013, *Material of Movement and Thought: Reflections on the Dancer’s Practice and Materiality*, Stockholm: Firework. [[Foultier and Roos 2013 available online](http://www.diva-portal.org/smash/get/diva2:921648/FULLTEXT01.pdf)]
-- [Dance Studies Association](https://dancestudiesassociation.org/).
+* Foultier, Anna Petronella and Cecilia Roos (eds.), 2013, *Material of Movement and Thought: Reflections on the Dancer’s Practice and Materiality*, Stockholm: Firework. [[Foultier and Roos 2013 available online](http://www.diva-portal.org/smash/get/diva2:921648/FULLTEXT01.pdf)]
+* [Dance Studies Association](https://dancestudiesassociation.org/).
 
 ## Related Entries
 
-Beardsley, Monroe C.: aesthetics | Dewey, John: aesthetics | film, philosophy of | Goodman, Nelson: aesthetics | Merleau-Ponty, Maurice | music: philosophy of | theater, philosophy of
+[Beardsley, Monroe C.: aesthetics](../b/beardsley-aesthetics.md) | [Dewey, John: aesthetics](../d/dewey-aesthetics.md) | [film, philosophy of](../f/film.md) | [Goodman, Nelson: aesthetics](../g/goodman-aesthetics.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [music: philosophy of](../m/music.md) | [theater, philosophy of](../t/theater.md)
 
 ### Acknowledgments
 
-As of the 2025 update, Renee Conroy has taken responsibility for updating and maintaining this entry. In the [earlier version of this entry](https://plato.stanford.edu/archives/sum2024/entries/dance/), an attempt was made to canvass some of the history of the philosophy of dance as it existed and had developed in western philosophical aesthetics. In that domain dance is treated as a meaning-making and often communicative, expressive or representational theater or concert art that is practiced and performed for audience appreciation. The present version of the entry attempts to map out a broader terrain for a larger and more inclusive philosophy of dance. But it is still incomplete. This reflects, in part, limitations of space as well as the fact that the much of dance philosophy exists in locations disparate enough that often they are not (yet) in communication with one another. (See Pakes 2019b for an excellent overview of the field of philosophy of dance—it is our recommendation that this work be treated as a companion piece to this entry.)[^pakes-2019b]
+As of the 2025 update, Renee Conroy has taken responsibility for updating and maintaining this entry. In the [earlier version of this entry](../d/dance.md), an attempt was made to canvass some of the history of the philosophy of dance as it existed and had developed in western philosophical aesthetics. In that domain dance is treated as a meaning-making and often communicative, expressive or representational theater or concert art that is practiced and performed for audience appreciation. The present version of the entry attempts to map out a broader terrain for a larger and more inclusive philosophy of dance. But it is still incomplete. This reflects, in part, limitations of space as well as the fact that the much of dance philosophy exists in locations disparate enough that often they are not (yet) in communication with one another. (See Pakes 2019b for an excellent overview of the field of philosophy of dance—it is our recommendation that this work be treated as a companion piece to this entry.)[^pakes-2019b]
 
-To make room for this expanded account of the philosophy of dance, earlier sections of this entry on the history of dance in Western analytic aesthetics, comparisons with music and theater, on the concepts of representation and expression, and on dance criticism have been supplanted by new sections. Those readers who wish to review the philosophical aesthetics history will find it in the [earlier version of this entry](https://plato.stanford.edu/archives/sum2024/entries/dance/). See also the references to Plato, Nietzsche, Scott 2018, and Sparshott 1998 for additional historical sources.
+To make room for this expanded account of the philosophy of dance, earlier sections of this entry on the history of dance in Western analytic aesthetics, comparisons with music and theater, on the concepts of representation and expression, and on dance criticism have been supplanted by new sections. Those readers who wish to review the philosophical aesthetics history will find it in the [earlier version of this entry](../d/dance.md). See also the references to Plato, Nietzsche, Scott 2018, and Sparshott 1998 for additional historical sources.
 
 [^aasen-2021]: Aasen, Solveig, 2021, “Crossmodal Aesthetics: How Music and Dance Can Match”, *The Philosophical Quarterly*, 71(2): 223–240.
 

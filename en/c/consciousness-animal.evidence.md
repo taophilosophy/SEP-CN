@@ -2,21 +2,21 @@
 
 > （《consciousness-animal》词条补充材料，源：plato.stanford.edu/entries/consciousness-animal/evidence.html）
 
-#### Supplement to Animal Consciousness
+## Supplement to Animal Consciousness
 
 ## Evidence Concerning Animal Consciousness
 
-- A. Vertebrates
-- A.1 Mammals
-- A.2 Birds
-- A.3 Non-avian reptiles
-- A.4 Amphibians
-- A.5 Fishes
-- B. Invertebrates
-- B.1 Cephalopod Mollusks (Including Octopuses, Squid and Cuttlefish)
-- B.2 Decapod Crustaceans
-- B.3 Insects
-- B.4 Arachnids
+* A. Vertebrates
+* A.1 Mammals
+* A.2 Birds
+* A.3 Non-avian reptiles
+* A.4 Amphibians
+* A.5 Fishes
+* B. Invertebrates
+* B.1 Cephalopod Mollusks (Including Octopuses, Squid and Cuttlefish)
+* B.2 Decapod Crustaceans
+* B.3 Insects
+* B.4 Arachnids
 
 ### A. Vertebrates
 
@@ -44,13 +44,13 @@ The view that the neocortex is *not* necessary is implied by midbrain-centric th
 
 In one remarkable study, crows were trained to report a stimulus (either a blue or red square) by moving their heads in or out of a beam of light (Nieder et al. 2020). This was not just a simple conditioned response: in order to distinguish the neural basis of perception from the basis of action preparation, the researchers trained the birds to wait for a second cue, which told them how to report what they had seen previously. The birds had to hold the stimulus in short-term memory between the two cues. The researchers identified a specific brain region, the nidopallium caudolaterale, that seemed to be supporting functionality akin to a global workspace: holding the memory of the stimulus for future use and making it available to guide action.
 
-Granting that birds do have conscious experiences of some kind, what, if anything, can be tentatively inferred about avian phenomenology? Birds are well-known for their communication, song, and vocal mimicry abilities. Other than apes, parrots are the animals most able to communicate using parts of human language (Pepperberg 1999). The complexity and nuance of bird communication systems offer clues to their experience of the world, including of each other. Suzuki (2018, 2020) showed that alarm calls evoke mental “search images” of snakes. After hearing snake-specific alarm calls, the birds search along the ground, actively investigating ambiguously snake-looking models, whereas non-snake alarm calls evoke different search behavior (oriented toward aerial predators) and do not attract attention to the model snakes. The flexible, adaptive social usage of apparently referential communication seen in birds hints at the possibility of intersubjectivity (the capacity of one individual to infer or perceive the subjectivity of another) and perhaps even collective intentionality (the ability of multiple subjects to knowingly coordinate their attention on a common object; see the entry on collective intentionality).
+Granting that birds do have conscious experiences of some kind, what, if anything, can be tentatively inferred about avian phenomenology? Birds are well-known for their communication, song, and vocal mimicry abilities. Other than apes, parrots are the animals most able to communicate using parts of human language (Pepperberg 1999). The complexity and nuance of bird communication systems offer clues to their experience of the world, including of each other. Suzuki (2018, 2020) showed that alarm calls evoke mental “search images” of snakes. After hearing snake-specific alarm calls, the birds search along the ground, actively investigating ambiguously snake-looking models, whereas non-snake alarm calls evoke different search behavior (oriented toward aerial predators) and do not attract attention to the model snakes. The flexible, adaptive social usage of apparently referential communication seen in birds hints at the possibility of intersubjectivity (the capacity of one individual to infer or perceive the subjectivity of another) and perhaps even collective intentionality (the ability of multiple subjects to knowingly coordinate their attention on a common object; see the entry on [collective intentionality](../c/collective-intentionality.md)).
 
 Moreover, many bird species have demonstrated impressive feats of “episodic-like memory”, seeming to remember distant experiences (Clayton et al. 2001; Crystal 2009; Roberts 2012). For example, if scrub jays are prevented from recovering their caches for long enough, they will recover only nonperishable items (peanuts, in the study), ignoring their caches of otherwise preferred but perishable food (Clayton et al. 2003). Eurasian jays have been shown to remember information unrelated to a previous task: the color as well as the spatial location of a cup where food is cached, suggesting they have a sensory memory of the event, not just a memory of what happened, where and when (Davies et al. 2024).
 
 #### A.3 Non-avian reptiles
 
-The animals ordinarily called “reptiles” are, from a cladistic point of view, the “non-avian reptiles” (see the entry on phylogenetic inference). The work Nieder and colleagues have pioneered in the case of birds, translating methods as directly as possible from mammalian consciousness science, has not yet been done for these other reptiles. Yet we need to be careful here: the fact that the evidence is mainly behavioral, rather than neural, does not make it irrelevant to questions of consciousness. When there is some reason to think the behavior in question is facilitated by consciousness in our own case, observing this behavior can still be probability-raising.
+The animals ordinarily called “reptiles” are, from a cladistic point of view, the “non-avian reptiles” (see the entry on [phylogenetic inference](../p/phylogenetic-inference.md)). The work Nieder and colleagues have pioneered in the case of birds, translating methods as directly as possible from mammalian consciousness science, has not yet been done for these other reptiles. Yet we need to be careful here: the fact that the evidence is mainly behavioral, rather than neural, does not make it irrelevant to questions of consciousness. When there is some reason to think the behavior in question is facilitated by consciousness in our own case, observing this behavior can still be probability-raising.
 
 The idea that non-avian reptiles are primitive creatures compared to the “higher vertebrates”, mammals and birds, became entrenched in neuroscience, psychology, and society more generally with the theory of the “triune brain” (MacLean, 1985). In this picture, the “reptilian brain” is related to unthinking, reflexive survival functions, whereas the neocortex supports emotion and more flexible thought, and the prefrontal cortex supports language, symbolism and “higher thought”. However, this theory is now generally rejected.
 
@@ -74,7 +74,7 @@ This evidence is far from conclusive, but it should shake any confidence we migh
 
 Most vertebrates are fishes. Humans are tetrapods, descendents of a single lineage of fishes that left the sea. The fishes, then, might just as well be called the “non-tetrapod vertebrates”. Among fishes our closest relatives are the lobe-finned fishes, such as coelacanths. A large majority of living fishes are teleosts (ray-finned fishes), a spectacularly diverse group including salmon, tuna, bass, minnows, catfish, cichlids, seahorses, goldfish, zebra fish and more. The ray-finned and lobe-finned fishes together form the superclass Osteichthyes, sibling to the ‘cartilaginous fishes’ (Chondrichthyes), including sharks and rays.
 
-A self-styled group of “organized skeptics” about fish pain have persistently argued that “fish lack a cerebral cortex or its homologue and hence cannot experience pain or fear” (Key 2015, paraphrasing Rose 2002; see also Diggles et al. 2024, though there are also skeptical voices outside this group, such as Michel 2019 and Mason and Lavery 2022). In support of this, they can point to the crucial role given to the cortex by some theories of consciousness, especially higher-order theories (see the entry on higher-order theories of consciousness). Yet there are other theories that link consciousness to midbrain areas possessed by all vertebrates (e.g. Damasio and Carvalho 2013; Merker 2005, 2007; Panksepp 1998, 2005, 2011; Fabbro et al. 2015). And while the global workspace theory might initially seem to support the special role of the cortex, one key architect of the theory, Stanislas Dehaene, has written that “I would not be surprised if we discovered that all mammals, and probably many species of birds and fish, show evidence of a convergent evolution to the same sort of conscious workspace” (Dehaene 2014, p. 246). Feinberg and Mallatt (2016), and Woodruff (2017) have advanced particularly detailed arguments that fish possess their favored neuroanatomical hallmarks of consciousness.
+A self-styled group of “organized skeptics” about fish pain have persistently argued that “fish lack a cerebral cortex or its homologue and hence cannot experience pain or fear” (Key 2015, paraphrasing Rose 2002; see also Diggles et al. 2024, though there are also skeptical voices outside this group, such as Michel 2019 and Mason and Lavery 2022). In support of this, they can point to the crucial role given to the cortex by some theories of consciousness, especially higher-order theories (see the entry on [higher-order theories of consciousness](../c/consciousness-higher.md)). Yet there are other theories that link consciousness to midbrain areas possessed by all vertebrates (e.g. Damasio and Carvalho 2013; Merker 2005, 2007; Panksepp 1998, 2005, 2011; Fabbro et al. 2015). And while the global workspace theory might initially seem to support the special role of the cortex, one key architect of the theory, Stanislas Dehaene, has written that “I would not be surprised if we discovered that all mammals, and probably many species of birds and fish, show evidence of a convergent evolution to the same sort of conscious workspace” (Dehaene 2014, p. 246). Feinberg and Mallatt (2016), and Woodruff (2017) have advanced particularly detailed arguments that fish possess their favored neuroanatomical hallmarks of consciousness.
 
 Many experimental studies have investigated pain markers: potential signatures of felt pain as opposed to mere nociceptive reflexes. No single study by itself can be considered decisive, but defenders of the idea of fish pain argue that the pattern of markers as a whole is well-explained by conscious experiences of pain. For example, fishes become stressed and actively seek to escape painful stimuli, and subsequently remember and avoid them (Sneddon et. al 2003, Sneddon 2015; Brown 2015, 2016; Braithwaite 2010). Trout, goldfish, and zebrafish have been shown to move in distinctively protective ways, and to rub or groom affected areas after injury, and for anesthesia to reduce these effects (Sneddon 2015). Pike can learn to avoid artificial lures for up to a year after a single instance of being hooked (Beukema 1970). Fishes display optimistic or pessimistic judgment bias in exploring a maze after a surprising reward or aversive event (being briefly caught in a net) (Espigares et al. 2022), which is interpreted to indicate a mood-like affective state.
 
@@ -110,7 +110,7 @@ Most relevantly for questions of pain, when experimentally given a small shock i
 
 Many decapods are social. Spiny lobsters, for example, engage in unique single-file mass migrations (Herrnkind et al 1973) and exhibit tightly coordinated antipredator behavior (Lavalli and Herrnkind 2009). The eusocial shrimps of genus Synalpheus show coordinated colony defense and behavioral differentiation similar to that of social insects (Duffy, Morrison, and McDonald 2002). Crayfish, stomatopods (mantis-shrimp) and hermit crabs seem capable of recognizing other individuals and recalling previous interactions such as fights and mating events (Aquiloni and Tricarico 2015). Some crayfish are known to exhibit parenting behavior and kin recognition (Aquiloni and Gherardi 2008). Although these lines of evidence say little about consciousness by themselves, they challenge any hasty assumption that decapods, if conscious, must have very simple inner lives.
 
-Wallace complained in 2004 that seafood vendors often distribute pseudoscientific misinformation about decapods. Twenty years after his article, one can still find industry websites falsely claiming, for example, that “neither insects nor lobsters have brains”. Live boiling is still widely practiced in the United States and elsewhere, but has been banned in New Zealand, Switzerland, Norway, and the UK. This is a paradigm case of how research into animal consciousness can and should prompt reflection about the ethics of how we treat animals (see the entry on the moral status of animals).
+Wallace complained in 2004 that seafood vendors often distribute pseudoscientific misinformation about decapods. Twenty years after his article, one can still find industry websites falsely claiming, for example, that “neither insects nor lobsters have brains”. Live boiling is still widely practiced in the United States and elsewhere, but has been banned in New Zealand, Switzerland, Norway, and the UK. This is a paradigm case of how research into animal consciousness can and should prompt reflection about the ethics of how we treat animals (see the entry on [the moral status of animals](../m/moral-animal.md)).
 
 #### B.3 Insects
 

@@ -1,4 +1,5 @@
 # Charlie Dunbar Broad
+
 **First published Fri Sep 3, 2010; substantive revision Mon Aug 9, 2021**
 
 *Gustavsson, Kent*
@@ -13,19 +14,19 @@ Broad led a relatively uneventful life—“not unlike,” he says in his “Aut
 
 ## 1. Brief Chronology of Life and Works
 
-- 1887, born in Harlesden, now a suburb of London, on December 30.
-- 1905, wins a science scholarship to Trinity College, Cambridge.
-- 1911, elected to a fellowship at Trinity; assistant to G. F. Stout, at the University of St. Andrew’s.
-- 1914, lecturer at Dundee (at the time a part of St. Andrew’s); during World War I combines lecturing duties with work in a chemical laboratory for the Ministry of Munitions; publication of *Perception, Physics, and Reality*.
-- 1920, elected Professor of Philosophy at the University of Bristol.
-- 1923, Fellow and Lecturer in Moral Science at Cambridge; publication of *Scientific Thought*.
-- 1925, publication of *The Mind and Its Place in Nature*.
-- 1930, publication of *Five Types of Ethical Theory*.
-- 1933, Knightbridge Professor of Moral Philosophy at Cambridge; publication of *Examination of McTaggart’s Philosophy*, Vol. I.
-- 1938, publication of *Examination of McTaggart’s Philosophy*, Vol. II.
-- 1953, retires from Knightbridge Professorship; publication of *Religion, Philosophy and Psychical Research.*
-- 1962, publication of *Lectures on Psychical Research.*
-- 1971, dies age 83 on March 11 in his rooms in Trinity College, Cambridge.
+* 1887, born in Harlesden, now a suburb of London, on December 30.
+* 1905, wins a science scholarship to Trinity College, Cambridge.
+* 1911, elected to a fellowship at Trinity; assistant to G. F. Stout, at the University of St. Andrew’s.
+* 1914, lecturer at Dundee (at the time a part of St. Andrew’s); during World War I combines lecturing duties with work in a chemical laboratory for the Ministry of Munitions; publication of *Perception, Physics, and Reality*.
+* 1920, elected Professor of Philosophy at the University of Bristol.
+* 1923, Fellow and Lecturer in Moral Science at Cambridge; publication of *Scientific Thought*.
+* 1925, publication of *The Mind and Its Place in Nature*.
+* 1930, publication of *Five Types of Ethical Theory*.
+* 1933, Knightbridge Professor of Moral Philosophy at Cambridge; publication of *Examination of McTaggart’s Philosophy*, Vol. I.
+* 1938, publication of *Examination of McTaggart’s Philosophy*, Vol. II.
+* 1953, retires from Knightbridge Professorship; publication of *Religion, Philosophy and Psychical Research.*
+* 1962, publication of *Lectures on Psychical Research.*
+* 1971, dies age 83 on March 11 in his rooms in Trinity College, Cambridge.
 
 ## 2. Perception
 
@@ -254,7 +255,7 @@ Broad made many specific contributions to the subject of moral philosophy that c
 ### Primary Literature: Broad’s Works
 
 | [1914] | *Perception, Physics, and Reality*, Russell and Russell, New York, 1973; this edition is a reissue of the work, originally published by Cambridge University Press in 1914. |
-| --- | --- |
+| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [1915] | “Phenomenalism,” *Proceedings of the Aristotelian Society*, 15: 227–51. |
 | [1916] | “On the Function of False Hypotheses in Ethics,” *International Journal of Ethics*, 26: 377–97; reprinted in Broad 1971, 43–62 and [[available online](https://www.journals.uchicago.edu/doi/abs/10.1086/intejethi.26.3.2377052)]. |
 | [1918] | “The Relation between Induction and Probability (I)” *Mind*, 27: 389–404. Reprinted in Broad (1968); page references to the original publication. |
@@ -295,20 +296,16 @@ Broad made many specific contributions to the subject of moral philosophy that c
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=broad). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/broad/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=broad&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/broad/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=broad" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/broad/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=broad&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/broad/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Philosophical Alternatives from C. D. Broad](http://www.ditext.com/broad/cdbroad.html), an extremely valuable resource, with a full bibliography of C. D. Broad’s writings, as well as many online texts.
-- [C. D. Broad: a bibliography](http://www.stafforini.com/blog/c-d-broad-a-bibliography/), a valuable resource by Pablo Stafforini, featuring an even more extensive set of online texts and links to PDFs of Broad’s writings.
+* [Philosophical Alternatives from C. D. Broad](http://www.ditext.com/broad/cdbroad.html), an extremely valuable resource, with a full bibliography of C. D. Broad’s writings, as well as many online texts.
+* [C. D. Broad: a bibliography](http://www.stafforini.com/blog/c-d-broad-a-bibliography/), a valuable resource by Pablo Stafforini, featuring an even more extensive set of online texts and links to PDFs of Broad’s writings.
 
 ## Related Entries
 
-consciousness: temporal | emergent properties | incompatibilism: arguments for | induction: problem of | perception: the problem of | qualia: knowledge argument | religion: philosophy of | sense data | space and time: being and becoming in modern physics | time | value theory
+[consciousness: temporal](../c/consciousness-temporal.md) | [emergent properties](../p/properties-emergent.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [induction: problem of](../i/induction-problem.md) | [perception: the problem of](../p/perception-problem.md) | [qualia: knowledge argument](../q/qualia-knowledge.md) | [religion: philosophy of](../p/philosophy-religion.md) | [sense data](../s/sense-data.md) | [space and time: being and becoming in modern physics](../s/spacetime-bebecome.md) | [time](../t/time.md) | [value theory](../v/value-theory.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Einstein’s Philosophy of Science
+
 **First published Wed Feb 11, 2004; substantive revision Sun Feb 2, 2025**
 
 *Howard, Don A., Giovanelli, Marco*
@@ -37,11 +38,11 @@ But what strikes the “systematic epistemologist” as mere opportunism might a
 
 Indeed, from early to late a few key ideas played the central, leading role in Einstein’s philosophy of science, ideas about which Einstein evinced surprisingly little doubt even while achieving an ever deeper understanding of their implications. For the purposes of the following comparatively brief overview, we can confine our attention to just five topics:
 
-- Theoretical holism.
-- Simplicity and theory choice.
-- Univocalness in the theoretical representation of nature.
-- Realism and separability.
-- The principle theories-constructive theories distinction.
+* Theoretical holism.
+* Simplicity and theory choice.
+* Univocalness in the theoretical representation of nature.
+* Realism and separability.
+* The principle theories-constructive theories distinction.
 
 The emphasis on the continuity and coherence in the development of Einstein’s philosophy of science contrasts with an account such as Gerald Holton’s (1968)[^holton-1968], which claims to find a major philosophical break in the mid-1910s, in the form of a turn away from a sympathy for an anti-metaphysical positivism and toward a robust scientific realism. Holton sees this turn being driven by Einstein’s alleged realization that general relativity, by contrast with special relativity, requires a realistic ontology. However, Einstein was probably never an ardent “Machian” positivist,[^note-1] and he was never a scientific realist, at least not in the sense acquired by the term “scientific realist” in later twentieth century philosophical discourse (see Howard 1993)[^howard-1993][^howard-1993-2]. Einstein expected scientific theories to have the proper empirical credentials, but he was no positivist; and he expected scientific theories to give an account of physical reality, but he was no scientific realist. Moreover, in both respects his views remained more or less the same from the beginning to the end of his career.
 
@@ -239,12 +240,12 @@ Another explanation looks to the education of young physicists in Einstein’s d
 Einstein’s letters and manuscripts, if unpublished, are cited by their numbers in the Einstein Archive (EA) control index and, if published, by volume, document number, and, if necessary, page number in:
 
 | [CPAE] | *The Collected Papers of Albert Einstein*, John Stachel, et al. (eds.), Princeton, NJ: Princeton University Press, 1987–present. |
-| --- | --- |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------- |
 
 Works by year
 
 | 1905a | “Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt”, *Annalen der Physik*, 17: 132–148; reprinted in CPAE, Vol. 2, Doc. 14. |
-| --- | --- |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1905b | “Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen”, *Annalen der Physik*, 17: 549–560; reprinted in CPAE, Vol. 2, Doc. 16. |
 | 1905c | “Zur Elektrodynamik bewegter Körper”, *Annalen der Physik*, 17: 891–921; reprinted in CPAE, Vol. 2, Doc. 23. |
 | 1907 | “Bemerkungen zu der Notiz von Hrn Paul Ehrenfest: ‘Die Translation deformierbarer Elektronen und der Flächensatz’”, *Annalen der Physik*, 22: 206–208; reprinted in CPAE, Vol. 2, Doc. 44. |
@@ -273,19 +274,15 @@ Works by year
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=einstein-philscience). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/einstein-philscience/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=einstein-philscience&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/einstein-philscience/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=einstein-philscience" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/einstein-philscience/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=einstein-philscience&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/einstein-philscience/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Einstein Papers Project](http://www.einstein.caltech.edu/), maintained by the California Institute of Technology.
+* [Einstein Papers Project](http://www.einstein.caltech.edu/), maintained by the California Institute of Technology.
 
 ## Related Entries
 
-Cassirer, Ernst | equivalence of mass and energy | general relativity: early philosophical interpretations of | geometry: in the 19th century | Natorp, Paul | physics: holism and nonseparability | quantum mechanics: Copenhagen interpretation of | quantum theory: philosophical issues in | quantum theory: the Einstein-Podolsky-Rosen argument in | space and time: absolute and relational space and motion, post-Newtonian theories | space and time: conventionality of simultaneity | space and time: inertial frames | space and time: the hole argument | Uncertainty Principle
+[Cassirer, Ernst](../c/cassirer.md) | [equivalence of mass and energy](../e/equivME.md) | [general relativity: early philosophical interpretations of](../g/genrel-early.md) | [geometry: in the 19th century](../g/geometry-19th.md) | [Natorp, Paul](../n/natorp.md) | [physics: holism and nonseparability](../p/physics-holism.md) | [quantum mechanics: Copenhagen interpretation of](../q/qm-copenhagen.md) | [quantum theory: philosophical issues in](../q/qt-issues.md) | [quantum theory: the Einstein-Podolsky-Rosen argument in](../q/qt-epr.md) | [space and time: absolute and relational space and motion, post-Newtonian theories](../s/spacetime-theories.md) | [space and time: conventionality of simultaneity](../s/spacetime-convensimul.md) | [space and time: inertial frames](../s/spacetime-iframes.md) | [space and time: the hole argument](../s/spacetime-holearg.md) | [Uncertainty Principle](../q/qt-uncertainty.md)
 
 ## Notes（原文脚注）
 

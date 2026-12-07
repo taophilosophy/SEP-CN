@@ -2,7 +2,7 @@
 
 > （《empathy》词条补充材料，源：plato.stanford.edu/entries/empathy/cognitive.html）
 
-#### Supplement to Empathy
+## Supplement to Empathy
 
 ## The Study of Cognitive Empathy and Empathic Accuracy
 

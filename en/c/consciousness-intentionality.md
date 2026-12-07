@@ -1,4 +1,5 @@
 # Consciousness and Intentionality
+
 **First published Sat Jun 22, 2002; substantive revision Mon Apr 4, 2022**
 
 *Siewert, Charles*
@@ -267,10 +268,10 @@ Finally, Adam Pautz (2013, 2021)[^pautz-2013][^pautz-2021] argues that intention
 
 Consciousness and intentionality are inherently fascinating. But no doubt part of their interest lies in the sense that understanding them is crucial to understanding much else. And an adequate grasp of what is at stake in views about them may be lost in the abstract matrix of positions generated in this survey (“reductive restrictive reflexivist” etc.). Perhaps these views will themselves also become a little clearer if we summarize and make explicit a few of their connections with the following four broad areas of philosophical concern.
 
-- The nature and boundaries of mind and self
-- The place of consciousness and intentionality in explanation
-- Forms of knowledge and justification
-- Kinds and instances of value
+* The nature and boundaries of mind and self
+* The place of consciousness and intentionality in explanation
+* Forms of knowledge and justification
+* Kinds and instances of value
 
 Let’s take each of these briefly in turn. First: “the nature and boundaries of mind and self”. Here we may be interested in questions about: (a) what distinguishes minded from mindless beings; (b) what unifies the domain of the mental; (c) how far beyond the brain of a minded organism *its* mind (its mental content, or its mental states or processes) properly speaking *extend*, and what are their *constituents*; (d) what sorts of non-mental constraints (in constitution or organization) limit the range of minded beings; and finally (e) what constitutes a self (e.g., what is required for its existence and continuity, how this relates to the organism, and to its social and natural environment).
 
@@ -320,11 +321,7 @@ There is surely much more to say about how views of the consciousness-intentiona
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-intentionality). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/consciousness-intentionality/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=consciousness-intentionality&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/consciousness-intentionality/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-intentionality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-intentionality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-intentionality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-intentionality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -332,7 +329,7 @@ There is surely much more to say about how views of the consciousness-intentiona
 
 ## Related Entries
 
-consciousness | consciousness: higher-order theories | consciousness: representational theories of | consciousness: unity of | intentionality: phenomenal
+[consciousness](../c/consciousness.md) | [consciousness: higher-order theories](../c/consciousness-higher.md) | [consciousness: representational theories of](../c/consciousness-representational.md) | [consciousness: unity of](../c/consciousness-unity.md) | [intentionality: phenomenal](../p/phenomenal-intentionality.md)
 
 [^anscombe-1965]: Anscombe, G.E.M., 1965, “The Intentionality of Sensation: a Grammatical Feature”, in *Analytical Philosophy*, R.J. Butler (ed.), Oxford: Oxford University Press.
 

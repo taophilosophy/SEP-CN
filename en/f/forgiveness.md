@@ -1,4 +1,5 @@
 # Forgiveness
+
 **First published Thu May 6, 2010; substantive revision Fri Jan 16, 2026**
 
 *Russell, Luke, Warmke, Brandon*
@@ -246,26 +247,22 @@ Others claim that the virtue of forgiveness consists in a character trait that d
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=forgiveness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/forgiveness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=forgiveness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/forgiveness/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=forgiveness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/forgiveness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=forgiveness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/forgiveness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Forgiveness Project](http://theforgivenessproject.com).
-- [Philosophy Bites Program on Forgiveness](http://philosophybites.libsyn.com/lucy-allais-on-forgiveness), interview with Lucy Allais (UC-San Diego).
-- [Philosophy Bites Program on Derrida and Forgiveness](http://philosophybites.libsyn.com/robert_rowland_smith_on_derrida_on_forgiveness), interview with Robert Rowland Smith.
-- [Interview with Luke Russell on punishment and forgiveness](https://www.youtube.com/watch?v=fP9btDKpkXU), Youtube channel of *The Philosopher* (journal of the Philosophical Society of England).
-- [Anger, Forgiveness, and Moving on, a discussion between Glen Pettigrove and Luke Russell](https://the-philosophy-of-living-well.transistor.fm/episodes/anger-forgiveness-and-moving-on), *The Philosophy of Living Well*.
-- [Forgiveness: Do We Need It?, lecture by Lucy Allais](https://www.youtube.com/watch?v=b8PsHXCjIbo), Youtube channel of The Royal Institute of Philosophy.
-- [When Should You Forgive, interview with Brandon Warmke](https://www.youtube.com/watch?v=MtiV49-4Wlw), Youtube channel of Brain in a Vat.
-- [Interview with Pamela Heironymi](https://www.youtube.com/watch?v=pnSnMueq3lI), Youtube channel of Dr. Sahar Joakim.
+* [The Forgiveness Project](http://theforgivenessproject.com).
+* [Philosophy Bites Program on Forgiveness](http://philosophybites.libsyn.com/lucy-allais-on-forgiveness), interview with Lucy Allais (UC-San Diego).
+* [Philosophy Bites Program on Derrida and Forgiveness](http://philosophybites.libsyn.com/robert_rowland_smith_on_derrida_on_forgiveness), interview with Robert Rowland Smith.
+* [Interview with Luke Russell on punishment and forgiveness](https://www.youtube.com/watch?v=fP9btDKpkXU), Youtube channel of *The Philosopher* (journal of the Philosophical Society of England).
+* [Anger, Forgiveness, and Moving on, a discussion between Glen Pettigrove and Luke Russell](https://the-philosophy-of-living-well.transistor.fm/episodes/anger-forgiveness-and-moving-on), *The Philosophy of Living Well*.
+* [Forgiveness: Do We Need It?, lecture by Lucy Allais](https://www.youtube.com/watch?v=b8PsHXCjIbo), Youtube channel of The Royal Institute of Philosophy.
+* [When Should You Forgive, interview with Brandon Warmke](https://www.youtube.com/watch?v=MtiV49-4Wlw), Youtube channel of Brain in a Vat.
+* [Interview with Pamela Heironymi](https://www.youtube.com/watch?v=pnSnMueq3lI), Youtube channel of Dr. Sahar Joakim.
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | atonement | Butler, Joseph: moral philosophy | Christian theology, philosophy and | emotion | justice: retributive | justice: transitional | moral responsibility | supererogation
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [atonement](../a/atonement.md) | [Butler, Joseph: moral philosophy](../b/butler-moral.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [emotion](../e/emotion.md) | [justice: retributive](../j/justice-retributive.md) | [justice: transitional](../j/justice-transitional.md) | [moral responsibility](../m/moral-responsibility.md) | [supererogation](../s/supererogation.md)
 
 [^adams-1991]: Adams, Marilyn McCord, 1991, “Forgiveness: A Christian Model”, *Faith and Philosophy*, 8(3): 277–304. doi:10.5840/faithphil19918319
 

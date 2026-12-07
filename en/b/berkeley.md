@@ -1,4 +1,5 @@
 # George Berkeley
+
 **First published Fri Sep 10, 2004; substantive revision Wed Aug 12, 2026**
 
 *Downing, Lisa, Hilbert, David*
@@ -467,20 +468,16 @@ Other useful editions include:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=berkeley). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/berkeley/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=berkeley&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/berkeley/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=berkeley" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/berkeley/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=berkeley&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/berkeley/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Berkeley Society](https://internationalberkeleysociety.org)
-- [George Berkeley](http://www.maths.tcd.ie/~dwilkins/Berkeley/), maintained by David R. Wilkins, School of Mathematics, Trinity College, Dublin (especially useful on the Analyst controversy, but good general information also).
+* [International Berkeley Society](https://internationalberkeleysociety.org)
+* [George Berkeley](http://www.maths.tcd.ie/~dwilkins/Berkeley/), maintained by David R. Wilkins, School of Mathematics, Trinity College, Dublin (especially useful on the Analyst controversy, but good general information also).
 
 ## Related Entries
 
-Descartes, René | Hume, David | idealism | Locke, John | Malebranche, Nicolas | Molyneux’s problem | occasionalism | primary and secondary qualities in early modern philosophy
+[Descartes, René](../d/descartes.md) | [Hume, David](../h/hume.md) | [idealism](../i/idealism.md) | [Locke, John](../l/locke.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Molyneux’s problem](../m/molyneux-problem.md) | [occasionalism](../o/occasionalism.md) | [primary and secondary qualities in early modern philosophy](../q/qualities-prim-sec.md)
 
 ## Notes（原文脚注）
 

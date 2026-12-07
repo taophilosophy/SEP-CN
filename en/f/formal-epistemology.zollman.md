@@ -2,7 +2,7 @@
 
 > （《formal-epistemology》词条补充材料，源：plato.stanford.edu/entries/formal-epistemology/zollman.html）
 
-#### Supplement to Formal Epistemology
+## Supplement to Formal Epistemology
 
 ## Two networks with identical priors encounter identical evidence, but only one discovers the truth
 

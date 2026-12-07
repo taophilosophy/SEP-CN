@@ -2,21 +2,21 @@
 
 > （《analysis》词条补充材料，源：plato.stanford.edu/entries/analysis/s5.html）
 
-#### Supplement to Analysis
+## Supplement to Analysis
 
 ## Modern Conceptions of Analysis, outside Analytic Philosophy
 
-- 1. Introduction
-- 2. German Idealism and Romanticism
-- 3. Bernard Bolzano
-- 4. Neo-Kantianism
-- 5. Scientific Philosophy
-- 6. British Empiricism and Idealism
-- 7. American Pragmatism
-- 8. Phenomenology
-- 9. Indian Philosophy
-- 10. Chinese Philosophy
-- 11. Conclusion
+* 1\. Introduction
+* 2\. German Idealism and Romanticism
+* 3\. Bernard Bolzano
+* 4\. Neo-Kantianism
+* 5\. Scientific Philosophy
+* 6\. British Empiricism and Idealism
+* 7\. American Pragmatism
+* 8\. Phenomenology
+* 9\. Indian Philosophy
+* 10\. Chinese Philosophy
+* 11\. Conclusion
 
 ### 1. Introduction
 
@@ -32,7 +32,7 @@ It is difficult to overstate the influence of Kant’s Critical system on German
 
 As mentioned in the main article, the method of Part II of Fichte’s *Foundation to the Entire Wissenschaftslehre* is analytic in the decompositional and connective senses because it is the reflective decomposition, into individual intellectual acts, of a synthetically unified whole, to which the individual acts are always related. Fichte also describes all judgements as involving the decomposition of a synthetically unified whole comprised of the self and the world outside the self, both of which are posited in accordance with certain laws of reason. He writes: “Through positing myself, I necessarily posit a world outside myself, and exactly as it appears to me; this lies in the necessary laws of reason. Now what is the ever-ongoing experience? It is the continued analysis of that which already lies, certain as I am, in what was first posited” (*FGA*, IV, 1, 358). Given that all judgements involve this decomposition, Fichte claims that they are, to this extent, analytic. Yet they are analytic not only in the decompositional sense but also in the connective sense, as the relation to the larger whole is always present.
 
-(For discussion of Fichte’s philosophy, see the entry on Fichte.)
+(For discussion of Fichte’s philosophy, see the entry on [Fichte](../j/johann-fichte.md).)
 
 ***Karoline von Günderrode***
 
@@ -50,7 +50,7 @@ An example will help here. Goethe claims that Isaac Newton’s account of colour
 
 The cornerstone of Hegel’s system of philosophy is his *Science of Logic*, which, as he explains, explicates “the necessary forms of thinking, and its specific determinations” (*SL*, 21.34). The method of this logic, according to Hegel, is both analytic and synthetic. Yet these terms are not to be understood in their regressive and progressive senses, as articulated by, e.g., Kant (see the supplementary section on Kant). Indeed, Hegel calls into question the distinction between these two senses of the terms (see *SL*, 12.202). To grasp what Hegel means when he says that the method of his logic is both analytic and synthetic, it must first be noted that, according to Hegel, this method is constituted “by the determinations of the Concept [*Begriff*] and their connections” (ibid., 12.239). The Concept, which is the grand logical structure elaborated in Hegel’s logic, is comprised of the determinations of universality, particularity, and singularity. According to the story Hegel tells, through a process of self-differentiation (becoming the other of itself), the determination of universality gives rise to the determinations of particularity and singularity, which in turn determine universality as the determination it is. An analogy will help here. A genus (universal) is a determination that differentiates itself into species (particulars), which differentiate into individual instantiations (singulars). Species and their individual instantiations can thus be thought of as arising from the differentiation of the genus. Yet, were there no species or individual instantiations of these species, there would be no genus (the latter, after all, is just what differentiates into the former). Species and their individual instantiations can thus be thought of as determining the genus as the determination it is. The analytic method, for Hegel, is that according to which all determinations are found to be already contained in a universal (ibid., 12.202–203, 242). Adhering to the analytic method alone, one might, for instance, presume to find all individual humans, in all their details, already contained in the genus (universal) Homo. This would be to presume that no detail of any human is determined by, say, a relation to something in the environment that does not fall under the genus Homo. Because the method of Hegel’s logic is constituted by the determinations of the Concept, and because the determinations of particularity and singularity are found in universality (i.e., in its self-differentiation), its method is analytic. The synthetic method, for Hegel, is that according to which a determination is found to be determined through its difference to another (ibid., 12.209, 242). Because the determinations of particularity and singularity arise by means of the self-differentiation of the universal (its becoming the other of itself), the method of Hegel’s logic is thus also synthetic.
 
-(For discussion of Hegel’s philosophy, see the entry on Hegel.)
+(For discussion of Hegel’s philosophy, see the entry on [Hegel](../h/hegel.md).)
 
 Annotated Bibliography, §5.2
 
@@ -64,7 +64,7 @@ As to Bolzano’s own conceptions of analysis, these are not themselves easily d
 
 Bolzano also makes use of a method of variation, which considers how the truth-value of a proposition varies when a constituent is substituted by another (of the same category). It is employed in uncovering the *form* of a proposition by generating a class of propositions invariant under a certain set of substitutions, and is also used in analysing validity, analyticity, derivability, and other semantic notions. Lapointe (2002) has described this as substitutional analysis and proposed that it be seen as a mode of analysis alongside decompositional, regressive, and interpretive (or transformative) analysis. But ‘substitutional analysis’ is better seen as a more concrete form of analysis that exhibits all three of the modes of analysis distinguished here (taken from an earlier version of this entry on analysis). In helping determine the ‘form’ of a proposition, it contributes to the task of ‘decomposing’—or better, ‘resolving’—a proposition into its constituents *in their relevant structure* (and hence as also exhibiting connective analysis). If we see this form as more fundamental, then we also have regressive analysis (see the discussion of this in §4 of the main document). And in generating one proposition from another, we also have ‘transformative’ analysis. (There is an analogy here with chemical analysis, where the elements and structure of a substance are determined by exploring its transformations in chemical reactions.) As mentioned in §1 of the main document, the three modes here—as well as connective analysis, made explicit in this revised entry—should be seen as *aspects* of analytic projects; and all of these are certainly aspects of the method of variation and of Bolzano’s analytic project, more generally. (See Beaney 2002 for a fuller response to Lapointe’s criticisms.)
 
-(For discussion of Bolzano’s philosophy, see the entry on Bernard Bolzano.)
+(For discussion of Bolzano’s philosophy, see the entry on [Bernard Bolzano](../b/bolzano.md).)
 
 Annotated Bibliography, §5.3
 
@@ -80,7 +80,7 @@ Natorp describes the transcendental method as involving two essential parts. The
 
 Natorp’s transcendental method exemplifies (1) the regressive conception of analysis in the tracing of facts back to their conditions of possibility, and (2) the connective conception of analysis in the showing of the foundation of the facts of a sphere of culture to be a common law.
 
-(For discussion of Natorp’s philosophy, see the entry on Paul Natorp.)
+(For discussion of Natorp’s philosophy, see the entry on [Paul Natorp](../n/natorp.md).)
 
 ***Wilhelm Windelband and the Southwest School***
 
@@ -90,7 +90,7 @@ Windelband begins his essay by stating that all human knowledge consists in “i
 
 Windelband’s critical method exemplifies the regressive conception of analysis as part of a progressive–regressive movement from axioms to values back to axioms. It requires that one confirm that the acceptance of axioms leads to the achievement of a value, by moving from axioms to value, and then that the acceptance of only those axioms leads to the achievement of the value, by moving from value back to axioms. It also exemplifies the connective conception in showing different axioms to be teleologically necessary for the achievement of a value.
 
-(For discussion of Windelband’s philosophy, see the entry on Wilhelm Windelband.)
+(For discussion of Windelband’s philosophy, see the entry on [Wilhelm Windelband](../w/wilhelm-windelband.md).)
 
 ***Ernst Cassirer and* The Philosophy of Symbolic Forms**
 
@@ -102,7 +102,7 @@ Cassirer identifies three functions of thought, with distinct principles, that g
 
 The method of Cassirer’s critical philosophy of symbolic forms exemplifies the regressive conception of analysis in the displaying of (1) the different ways of regarding the sensory as constituted by systems of symbolic forms, and (2) the different ways of representing the world as produced by the expressive, representative, and significative functions of thought. It also exemplifies the connective conception in showing (1) the views of different sensory experiences as constituted by the same system of symbolic forms, and (2) the ways in which the expressive, representative, and significative functions of thought and their principles relate in the ‘totality of mind’.
 
-(For discussion of Cassirer’s philosophy, see the entry on Ernst Cassirer. For further discussion of Neo-Kantianism, more generally, see the entry on Neo-Kantianism.)
+(For discussion of Cassirer’s philosophy, see the entry on [Ernst Cassirer](../c/cassirer.md). For further discussion of Neo-Kantianism, more generally, see the entry on [Neo-Kantianism](../n/neo-kantianism.md).)
 
 Annotated Bibliography, §5.4
 
@@ -112,7 +112,7 @@ Ernst Mach (1838–1916) was an important intellectual figure of the nineteenth 
 
 One of Mach’s most significant contributions to philosophy and psychology is his account of the physiology of the senses. He challenges the claim that the senses afford us knowledge of an independent world. In particular, he rejects the picture of a correspondence between our sensations and the states of affairs assumed, through interaction, to effect them. For Mach, all we know, and all that constitutes the world, are sensations. “Bodies do not produce sensations”, writes Mach, “but complexes of sensations … form bodies” (1890, 65). To be more exact, we arrive at the notions of bodies and their properties by analysing or ‘disintegrating’ complexes of sensations into their constituent parts (cf. ibid., 51). The complexes of sensations are neither stable nor permanent, but certain of their parts stand out as “relatively more permanent” than others (ibid., 49). For instance, I am currently presented with a complex of sensations that I analyse into the relatively permanent parts of form, colour, and density, and the relatively changeable parts of weight and temperature. The former parts form for me that which I designate the body that is my coffee cup. It is important to understand that on Mach’s model, when we analyse complexes of sensations into their constituent parts, we do not do so by recognising already delineated sensations of a discontinuous manifold. Instead, we do so by noting differential relations within a largely continuous manifold. This further supports the claim that we do not have knowledge of a world independent of our senses. For it means that all we know are relations between sensations.
 
-(For discussion of Mach’s philosophy, see the entry on Ernst Mach.)
+(For discussion of Mach’s philosophy, see the entry on [Ernst Mach](../e/ernst-mach.md).)
 
 Annotated Bibliography, §5.5
 
@@ -140,7 +140,7 @@ Bradley then seeks to show how this single process of analysis and synthesis can
 
 Bradley clearly understands analysis decompositionally but emphasizes the complementarity of analysis and synthesis, here expressed in the stronger claim that they are one and the same, which implies that he also regards analysis as a connective process. Decomposing something into its elements (properly pursued) is at the same time to recognize their connections—and ultimately, how they are all connected into the one whole that is Absolute Reality.
 
-(For discussion of Bradley’s philosophy, see the entry on Francis Herbert Bradley.)
+(For discussion of Bradley’s philosophy, see the entry on [Francis Herbert Bradley](../b/bradley.md).)
 
 Annotated Bibliography, §5.6
 
@@ -152,7 +152,7 @@ The 1870s saw the birth of American pragmatism, which was first developed by Cha
 
 In his 1878 essay, ‘How to Make Our Ideas Clear’, Peirce distinguishes three grades of clearness of ideas and the respective methods for attaining these three grades of clearness. The first grade of clearness is acquaintance, which is attained by becoming familiar with an idea, such that, in normal circumstances, one does not mistake it for another (*EP,* 1, 124–5). An example here might be a child’s apprehension of the idea of a bus. The child may not know how a bus works or what the definition of a bus is, but nonetheless be able to distinguish buses from cars, bicycles, and other vehicles. The second grade of clearness is clearness of content or distinctness, which is attained by giving a precise definition, in abstract terms, of the idea (*EP*, 1, 125). In a letter to William James from 26 February 1909, Peirce equates the method for attaining this grade of clearness with logical analysis, i.e., the decomposition of an idea into the terms that compose its meaning (*EP*, 2, 497). The third grade of clearness is the apprehension of the sensible effects of the object of the idea, which is attained by considering what effects, with experiential significance, the object of the idea has (*EP*, 1, 132). In the same letter to James mentioned in the previous sentence, Peirce equates the method for attaining this grade of clearness with ‘Pragmatistic Analysis’ (*EP*, 2, 497). He gives an example of a pragmatistic analysis of the idea of hardness, the object of which is a quality. This analysis, he explains, leads us to a conception of a quality the perceivable effect of which is that any object of which it is a quality will not be scratched by many others. “The whole conception of this quality”, writes Peirce, “as of every other, lies in its conceived effects. There is absolutely no difference between a hard and a soft thing so long as they are not brought to the test” (*EP*, 1, 132). The third grade of clearness of an idea is thus the apprehension of a set of experienceable effects that can be expected when the object of the idea is subjected to certain conditions or tests. The analysis that results in this grade of clearness is perhaps best thought of as a type of connective analysis, as it connects the idea and its object not only with a range of sensible effects but with an experiential realm of other objects.
 
-(For discussion of Peirce’s philosophy, see the entry on Charles Sanders Peirce.)
+(For discussion of Peirce’s philosophy, see the entry on [Charles Sanders Peirce](../p/peirce.md).)
 
 ***William James***
 
@@ -162,13 +162,13 @@ James gives the following example of the pragmatic method. A man tries to catch 
 
 James notes that to follow the pragmatic method is “to interpret each notion by tracing its respective practical consequences” (2014, 45), and because of this, the method can be described as one of interpretive analysis. Yet, because it involves tracing an interpretation of a claim to a set of practical consequences, like Peirce’s pragmatistic analysis, from which it is developed, it may also be described as a method of connective analysis.
 
-(For discussion of James’ philosophy, see the entry on William James.)
+(For discussion of James’ philosophy, see the entry on [William James](../j/james.md).)
 
 ***Susanne Katherina Langer***
 
 In her book *Philosophy in a New Key*, first published in 1941, Langer, influenced by the work on symbolism done by philosophers such as Peirce and Cassirer, develops a new philosophy of meaning, which she describes as “an analysis of relational patterns in which ‘meaning’ may be sought” (1957, 66). Meaning, claims Langer, is not a property of terms —e.g., something that terms carry with them—but a function of terms. What she means by this is that meaning is a relational pattern of terms or an arrangement of multiple terms. The primary terms of Langer’s new philosophy of meaning are signs and symbols. A sign is understood as something that announces or indicates the existence, whether it be in the past, present, or future, of something else, its object. Langer gives the example of lightning and thunder (ibid., 58). Taking lightning to be the sign, it indicates the (future) existence of its object, thunder. Alternatively, taking thunder to be the sign, it indicates the (past) existence of its object, lightning. Whether thunder or lightning is taken to be the sign is decided by a subject or interpretant. In the case of signs, then, meaning can be found through the analysis of the relational patterns of the three terms: subject, sign, and object (ibid., 64). Symbols, unlike signs, do not indicate the existence of an object but, rather, serve, as Langer puts it, “as vehicles for the conception of objects” (ibid., 60–1). The symbol ‘Susanne Langer’, for instance, does not indicate the existence of the person who went by that name—I do not look around my room for her if I hear the name—but instead invokes in me, the subject, a conception of a philosopher who, among other things, received her PhD from Radcliffe College in 1926 and went on to do ground-breaking work in philosophy of meaning and aesthetics. Of course, as Langer explains, the symbol ‘Susanne Langer’ also names or ‘denotes’ something, its object, that the conception is of, namely, Susanne Langer the person (ibid., 63–4). Thus, in the case of symbols and denotation, meaning is to be found through the analysis of the relational patterns of the four terms: subject, symbol, conception, and object (ibid., 64). Langer’s analysis of relational patterns exhibits both interpretive analysis, in that different terms need to be interpreted as sign, symbol, conception, and object, as well as connective analysis, in that the different terms must be understood relationally.
 
-(For further discussion of Langer’s symbolism, see The History of Western Philosophy of Music: since 1800, § 2.3.
+(For further discussion of Langer’s symbolism, see [The History of Western Philosophy of Music: since 1800, § 2.3](../h/hist-westphilmusic-since-1800.md).
 
 Annotated Bibliography, §5.7
 
@@ -182,13 +182,13 @@ As stated in the main article, the eidetic reduction method of Husserl’s pheno
 
 While it may seem that Walther regards ontology as more important than phenomenology, the opposite is in fact true. Walther regards phenomenology as superior to ontology because, as she writes, it treats of “any apprehension and givenness of being, therefore also of the essences of conscious lived experience [*Bewusstseinserlebnisse*]” (1922, 4). The investigation of the essence of the I thus falls within the purview of phenomenology.
 
-(For further discussion, see the entry on The Phenomenology of the Munich and Göttingen Circles.)
+(For further discussion, see the entry on [The Phenomenology of the Munich and Göttingen Circles](../p/phenomenology-mg.md).)
 
 ***Maurice Merleau-Ponty***
 
 In the preface to his *Phenomenology of Perception*, Merleau-Ponty articulates his understanding of phenomenology and its method. Phenomenology, on his view, discloses our pre-reflective situation as subjects in the world. Husserl’s method of eidetic reduction does not, therefore, have the goal of isolating essences. Essences, Merleau-Ponty states, “must bring with them all of the living relations of experience, like the net draws up both quivering fish and seaweed from the seabed” (1945, lxxix). Essences are thus the means by which the world, and our pre-reflective engagement in the world, may be disclosed. The true goal of eidetic reduction is, accordingly, this disclosure. “The most important lesson of the reduction”, Merleau-Ponty asserts, is that, because all our reflections on the world and our situation in it must take place in the ‘temporal flow’ of the world, a complete reduction is impossible (ibid., lxxvii–lxxviii).
 
-(For discussion of Merleau-Ponty’s philosophy, see the entry on Maurice Merleau-Ponty.)
+(For discussion of Merleau-Ponty’s philosophy, see the entry on [Maurice Merleau-Ponty](../m/merleau-ponty.md).)
 
 Annotated Bibliography, §5.8
 

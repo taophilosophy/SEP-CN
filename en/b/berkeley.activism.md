@@ -2,19 +2,19 @@
 
 > （《berkeley》词条补充材料，源：plato.stanford.edu/entries/berkeley/activism.html）
 
-#### Supplement to George Berkeley
+## Supplement to George Berkeley
 
 ## B. Berkeley’s social activism and social thought
 
-- B.1 Passive Obedience
-- B.1.1 The foundations of Berkeley’s moral system
-- B.1.2 Berkeley, utilitarianism, natural law
-- B.2 Berkeley on economics
-- B.2.1 Berkeley on money and the central bank
-- B.2.2 The analogy between the visual language and money
-- B.3 Berkeley on the well-ordered society
-- B.3.1 The well-being of a nation
-- B.3.2 Proper education and the penalty for sloth
+* B.1 Passive Obedience
+* B.1.1 The foundations of Berkeley’s moral system
+* B.1.2 Berkeley, utilitarianism, natural law
+* B.2 Berkeley on economics
+* B.2.1 Berkeley on money and the central bank
+* B.2.2 The analogy between the visual language and money
+* B.3 Berkeley on the well-ordered society
+* B.3.1 The well-being of a nation
+* B.3.2 Proper education and the penalty for sloth
 
 Although Berkeley is best known for his work in metaphysics and epistemology, he published several works that addressed specific social and political problems. All of these combine theoretical analysis with manifestos or policy proposals and the balance between the two varies from case to case. For example, *A proposal for the Better Supplying our Churches in our Foreign Plantations* and *An Essay toward Preventing the Ruin of Great Britain* are light on theory and focused on the practical. On the other hand, *Passive Obedience* is mainly theoretical although concerned with a specific political question and *The Querist* contains a complicated mix of theory, social commentary and detailed policy proposals. We won’t discuss all of his practical philosophy but will focus on those works which contain significant philosophical content, primarily *Passive Obedience* and *The Querist*.
 
@@ -153,7 +153,6 @@ Although Berkeley scorns the idle of all classes, it is only the poor for whom e
 Almost every discussion by Berkeley of the Irish poor emphasizes their dirtiness, a topic that he returns to repeatedly in both *The Querist* and *A Word to the Wise*. He even proposes a tax on dirt in *The Querist* (Query 558) although he almost certainly isn’t serious. Along with a real concern for the well-being of the poor, Berkeley shows an equally real disgust for their lifestyle, a disdain for any cultural differences, and an inability to comprehend the obstacles in the way of their obtaining better lives as a result of their own labor.[^note-54]
 
 We can now see Berkeley’s troubling and confusing set of attitudes towards enslaved Africans and Native Americans as rooted in and consonant with his attitudes toward the impoverished Catholic majority in Ireland.[^note-55] He is firmly committed to a conception of the proper form of civilized life as found in England (and the Netherlands) as the best form of life for human beings. This form of civilized life contains within it, he thought, roles in which everyone, no matter their station, can find a happy life. And he is clearly concerned with making it possible for everyone, especially those lower on the social hierarchy, to have happy lives in accordance with his vision of civilized life. What he lacks is any tolerance for ways of life different from his ideal and any understanding of (or real interest in) the obstacles that the impoverished and oppressed face in achieving their goals. Berkeley’s proposal to educate Native American children was genuinely inspired by humanitarian concern and his willingness to kidnap them, if necessary, displays an equally real lack of empathy for and interest in the actual lives of the children and their families. Berkeley was not alone in recommending forms of involuntary servitude in the interest of humanitarian aims. Most notably, Francis Hutcheson, an influential 18th century moral philosopher made a proposal similar to Berkeley’s, which is especially interesting because Hutcheson’s work is often considered an important early source for the ideas that led to the abolitionist movement.[^note-56] That Berkeley had distinguished company does not excuse his advocacy of and participation in reprehensible practices but does show that he was not unique in what seems to us now to be a paradoxical combination of attitudes.
-
 
 ## Notes（原文脚注，引自主文）
 

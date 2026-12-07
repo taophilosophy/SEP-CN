@@ -1,4 +1,5 @@
 # Empathy
+
 **First published Mon Mar 31, 2008; substantive revision Mon Oct 6, 2025**
 
 *Stueber, Karsten*
@@ -137,19 +138,15 @@ There is one additional element to consider when debating empathy’s contributi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empathy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/empathy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=empathy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/empathy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=empathy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/empathy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=empathy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/empathy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Dictionary of the History of Ideas](http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaGenText/tei/DicHist2.xml;chunk.id=dv2-09;toc.depth=1;toc.id=dv2-09;brand=default), maintained by The Electronic Text Center at the University of Virginia Library.
+* [Dictionary of the History of Ideas](http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaGenText/tei/DicHist2.xml;chunk.id=dv2-09;toc.depth=1;toc.id=dv2-09;brand=default), maintained by The Electronic Text Center at the University of Virginia Library.
 
 ## Related Entries
 
-Collingwood, Robin George | folk psychology: as mental simulation | hermeneutics | Husserl, Edmund | moral psychology: empirical approaches | moral sentimentalism | other minds | phenomenology
+[Collingwood, Robin George](../c/collingwood.md) | [folk psychology: as mental simulation](../f/folkpsych-simulation.md) | [hermeneutics](../h/hermeneutics.md) | [Husserl, Edmund](../h/husserl.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [other minds](../o/other-minds.md) | [phenomenology](../p/phenomenology.md)
 
 ## Notes（原文脚注）
 

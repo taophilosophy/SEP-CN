@@ -1,4 +1,5 @@
 # Fictional Entities
+
 **First published Tue Nov 6, 2018; substantive revision Wed Jul 26, 2023**
 
 *Kroon, Fred, Voltolini, Alberto*
@@ -33,19 +34,19 @@ Priest and Berto call their version of possibilism *Modal Meinongianism* because
 
 Such a possibilism also faces another problem. For Priest, as for other possibilists, fictional entities do not *actually* possess the properties in terms of which they are characterized in the relevant stories; they only have these properties in (some of) the worlds in which they exist. Sherlock Holmes, for instance, is not actually a detective since he does not exist. Rather, Holmes is only *possibly* a detective; he is only a detective in possible worlds in which he exists. (Note that he is not a detective in *all* the worlds in which he exists, since it is presumably a truth about Holmes that he might not have had the career that he ended up with; in some possible worlds, therefore, Holmes exists without being a detective.) Now, it is admittedly strange to say that a fictional object like Holmes is a detective in the very same sense in which, say, a certain actual member of the New York police force is a detective. But retreating to the possibilist view that Holmes has such properties only in merely possible worlds carries its own costs; for one thing, it seems to underestimate the role of the actual world in various familiar relational claims we can make about fictional objects. Consider cases in which we compare such objects with actual concrete individuals. Suppose we say:
 
-- (1) Holmes is cleverer than any actual detective.
+* (1) Holmes is cleverer than any actual detective.
 
 We seem to be saying that Holmes *actually* has such comparative features, that is, has them in the actual world, not merely in some possible world or other. Suppose that we read (1) instead as saying, *à la* Priest:
 
-- (1P) Holmes is *possibly* cleverer than any actual detective.
+* (1P) Holmes is *possibly* cleverer than any actual detective.
 
 (More precisely, relative to worlds in which Holmes is as he is described to be in the Holmes stories, Holmes has a greater degree of cleverness than that possessed by any detective in the actual world; cf. Priest 2005: 123.)[^priest-2005] But no such cross-world way of reading (1) matches the way we would read any other sentence involving a comparison between individuals. Take:
 
-- (2) Stalin was crueler than any other actual dictator.
+* (2) Stalin was crueler than any other actual dictator.
 
 It would clearly be incorrect to read (2) as:
 
-- (2P) Stalin was *possibly* crueler than any other actual dictator
+* (2P) Stalin was *possibly* crueler than any other actual dictator
 
 (say, in the sense that, relative to worlds in which Stalin fits the orthodox account of his activities, Stalin is crueler than any other dictator in the actual world). (2) is intended to be a substantive claim about how Stalin actually was, not a claim about how he might have been. In addition, a possibilist reading like (1P) makes it hard to make sense of the attitudes we hold towards fictional characters (Kroon 2008: 201, 2012)[^kroon-2008][^kroon-2012]. Our belief in Holmes’s great cleverness explains our admiration for Holmes, just as our belief in Anna Karenina’s suffering explains our pity for Anna Karenina. It is hard to see how our belief in Holmes’s *possible* cleverness could do this. In reply, Priest has insisted that this is precisely how we should understand such claims: Holmes is admired for the things he does in the Holmes worlds, while a real individual such as Mandela is admired for what he actually did (2016: 217). But this seems to beg the question. Surely the mere fact that there are possible worlds in which Stalin dedicates his life to rescuing migrants from death in the Mediterranean sea, say, does not make him worthy of admiration in the actual world, although it may make him an object of admiration to people in these other worlds. Why should it be any different with Holmes?
 
@@ -71,7 +72,7 @@ Concrete neo-Meinongians claim that fictional objects can similarly be regarded 
 
 While agreeing that fictional objects form a subset of Meinongian objects, *abstract* neo-Meinongians (the label is again from Reicher 2023)[^reicher-2023] maintain that Meinongian objects in general should be conceived of as objects that have a non-spatiotemporal mode of existence, and hence as abstract rather than concrete (see especially Zalta 1983)[^zalta-1983]). And while they agree with the idea that for any collection of properties there is an individual that has all these properties, they do not take Meinongian objects to be correlates of sets of properties in anything like the way described by concrete neo-Meinongians. Instead, they take them to be something like generic objects or roles, along the model of Platonic attributes. (Indeed, Zalta and others have used his theory to model a range of philosophical notions, including Platonic forms; see Zalta 1983: 41–7, and Pelletier & Zalta 2000.)[^pelletier-2000][^zalta-1983][^zalta-2000] Consider the golden mountain again. For abstract neo-Meinongians, this object is not a mountain in the same sense that Mt Taranaki, for example, is a mountain. The golden mountain is an abstract object, and mountains are not abstract objects. It is more akin to the object referred to as the U.S. President in the following statement:
 
-- (3) The US President faces an election every four years,
+* (3) The US President faces an election every four years,
 
 where the subject is not a particular US President like George W. Bush or Barack Obama, but rather the role or office of US President. (While Zalta is the clearest example of an abstract neo-Meinongian in our sense, others come close. For example, Rapaport (1978)[^rapaport-1978] considers *M*-objects (his version of Meinongian objects) to be akin to plans rather than concrete individuals, and plans are presumably abstract objects.) Note finally that while abstract neo-Meinongians take Meinongian objects like the golden mountain and Sherlock Holmes to exist in the broad sense, they agree on the importance of the *nonexistence datum*: Zalta, for example, emphasizes that while Holmes has being, i.e., existence in the broad sense, ‘he’ lacks existence in the narrow, more salient, sense of having spatiotemporal location (Zalta 1988: 21).
 
@@ -83,8 +84,8 @@ Before turning to another important point of disagreement among neo-Meinongians,
 
 The distinction between concrete and abstract neo-Meinongians is drawn at the metaphysical level. It is closely linked to another distinction relevant to Meinongian objects, and so to fictional objects conceived of as Meinongian objects: that between kinds of properties and modes of predication. Recall that on the one hand it seems natural to say that fictional objects have the properties in terms of which stories characterize them (for instance, Anna Karenina was a woman driven to suicide by her failed affair, and Sherlock Holmes a cocaine-addicted detective living in London), and on the other hand not in the least natural (Anna Karenina may have committed suicide, but it is no use looking for news of her suicide in the newspapers of the day). Now, all neo-Meinongians accept Meinong’s view that a Meinongian object possesses the properties in terms of which it is characterized. Following what Meinong (1972 [1915]) himself came to say on the basis of a suggestion by his student Ernst Mally, some neo-Meinongians (for example, Parsons 1980, Jacquette 1996)[^jacquette-1996][^parsons-1980] take these properties to be the object’s nuclear properties, where, in general, if *M* is the Meinongian object correlated with a set of properties *S*, the members of *S* are the object’s nuclear properties. On this view, *being a detective*, for example, is a nuclear property of Holmes, while *being a king* is a nuclear property of King Arthur. (Routley similarly talks of an object’s *characterizing* properties; cf. Routley 1980: 507–10.)[^routley-1980] But a Meinongian object also has other properties on this view: its *extranuclear properties* are those of its properties that are not among its nuclear or characterizing properties. In the case of fictional objects, these are the properties that a fictional object has outside the scope of the story in which it appears—properties, we might say, that it has in virtue of the way the world *really* is, not properties that it has from the point of view of that story. Consider, for example, the following two sentences:
 
-- (4) Mickey Mouse is a pop culture icon
-- (5) Anna Karenina is a fictional character.
+* (4) Mickey Mouse is a pop culture icon
+* (5) Anna Karenina is a fictional character.
 
 These sentences involve properties—*being a pop culture icon*, *being a fictional character*—that are being ascribed to Mickey Mouse and Anna Karenina even though the properties do not characterize these characters in the stories in which they appear. Mickey Mouse has the first property because of the effects of his enormous popularity on pop culture, not because he is depicted as a pop culture icon in the Mickey Mouse stories. Anna Karenina has the second property because of her status as the product of creative fiction, not because of what Tolstoy’s story says about her (according to Tolstoy’s story she is a woman, not a fictional character). These two properties are typical instances of extranuclear properties.
 
@@ -146,17 +147,17 @@ Frege (1892)[^frege-1892] is often taken to be the first champion of fictional a
 
 The modern form of the realism-antirealism debate, however, did not originate with anything Frege said on the matter, but with a dispute between Meinong (1904)[^meinong-1904] and Russell (1905a)[^russell-1905a]. Consider a sentence like:
 
-- (6) Apollo is young.
+* (6) Apollo is young.
 
 According to Meinong, considered here as the paradigmatic realist, the very meaningfulness of this statement commits one to a (broadly) fictional entity—the deity of the Greek myths—on the grounds, roughly, that the thought expressed by the statement is directed at this entity, and so requires there to be such an entity. The statement itself expresses a truth rather than a falsehood about this entity. For Russell, however, appearances in this case were deceptive. First of all, he thought that “Apollo”, like any other ordinary proper name, is short-hand for a definite description—say, “the sun-god”. Secondly, following his discovery of the theory of definite descriptions Russell held that a sentence containing a definite description has to be analyzed in terms of another sentence in which the description is eliminated in favor of quantifiers, predicates, logical connectives, and genuine proper names. What (6) says on this account is given by a paraphrase in which the definite description for which “Apollo” is short-hand, namely “the sun-god”, has disappeared on analysis:
 
-- (6R) There is at least one sun-god and at most one sun-god and every sun-god is young.
+* (6R) There is at least one sun-god and at most one sun-god and every sun-god is young.
 
 (Put more simply: There is a unique sun-god, and he is young.)
 
 Thirdly, there is no longer even the appearance of a singular term (“Apollo”) that must designate something for the paraphrase to be meaningful. In fact, Russell saw that this result showed the original statement to be both meaningful (because able to be analyzed in this way) and false (given obvious facts). Say that a definite description has a *Russellian denotation* when the Russellian conditions for the description to have a denotation are fulfilled; that is, when there is at least one individual satisfying the relevant predicate, but no more than one. Then we can say that the definite description for which “Apollo” is short-hand does not have a Russellian denotation since (6R)’s first conjunct, namely:
 
-- (7) There is at least one sun-god
+* (7) There is at least one sun-god
 
 is false. Far from making (6) meaningless, the absence of a denotation in this Russellian sense when taken in conjunction with Russell’s eliminative strategy shows (6) to be false. Russell thought that his theory of definite descriptions allowed him to show that all fictional names lacked denotation in this way, and that sentences containing fictional names were therefore true or false rather than meaningless.
 
@@ -164,15 +165,15 @@ is false. Far from making (6) meaningless, the absence of a denotation in this R
 
 Let us accept, for argument’s sake, that the adoption of Russell’s theory of descriptions allows us to avoid ontological commitment to such ‘bizarre’ entities as nonexistent fictional and mythological entities. (Although this is a widely accepted view, there is in fact reason to doubt it: David Kaplan argues that it is “one of [the] virtues” of Russell’s theory that the theory is “essentially neutral with respect to ontological commitment”, that it permits descriptions to denote nonexistent entities if there are such entities (Kaplan 2005: 975–6; cf. also Voltolini 2006: 139ff.)[^kaplan-2005][^voltolini-2006]. Even if Russell’s theory is ontologically potent in this way, however, the theory as formulated faces a simple and seemingly devastating objection: many intuitively true sentences come out as *false* on their Russellian paraphrases. Consider sentence (6) again. If we use Russell’s theory to dispense with an entity like Apollo, it follows that (6) is false, insofar as its Russellian paraphrase is false. This is widely acknowledged to be counterintuitive. Presented with (6), most would say that it is intuitively true, unlike, say:
 
-- (8) Apollo is a rock-star.
+* (8) Apollo is a rock-star.
 
 As it turns out, the antirealist who follows Russell has an easy way of circumventing this problem. She will point out that the reason why (6), but not (8), seems to be true is that *in the Greek myth* things are exactly as (6) says. The impression that (6) is true can then easily be accommodated by taking (6) to be elliptical for a longer sentence, namely:
 
-- (6I) According to the Greek myth, Apollo is young.
+* (6I) According to the Greek myth, Apollo is young.
 
 Here the locution “according to the Greek myth” works as an intensional operator, whereas the sentence following that operator, which is nothing but (6) itself, has to be analyzed in Russellian fashion:
 
-- (6IR) According to the Greek myth, there is a unique sun-god and he is young.
+* (6IR) According to the Greek myth, there is a unique sun-god and he is young.
 
 (A caveat. It would be more proper to say that it is a *use* of (6) that is taken to be elliptical for (6IR), rather than (6) itself. For (6) is a case of a *fictional* sentence, namely a sentence that could easily occur in the body of a narrative (a myth, in this case). Such sentences have a use on which they have merely fictional truth-conditions, that is, truth-conditions from the stand-point of the narrative or work of fiction, and on this kind of use even their truth-values are merely fictional. Following Evans (1982)[^evans-1982], who here borrows a Quinean terminology, we may call this the *conniving* use of such sentences: the use on which the utterer is engaged in pretense or make-believe. But there is another use of the same sentences—what Evans calls the *non-conniving* use—on which we take them to have real truth-conditions, hence real truth-values: the kind of use on which we take (8), unlike (6), to express a real falsehood. A case in point would be an utterance of (8) in response to a request for information about Apollo in an exam on Greek mythology. We shall call sentences of the form (6I), even reshaped as (6IR), *internal metafictional* sentences, for they purport to say how things stand in, or according to, a certain fiction. They are meant as sentences that capture the non-conniving use of fictional sentences like (6).)
 
@@ -182,15 +183,15 @@ Or rather, no such commitment arises from Russell’s theory on its own. If we a
 
 Suppose that the Russellian amendment works for fictional sentences on their non-conniving use. Intuitively, however, there are many sentences that talk of fictional characters even though they do not even *implicitly* mention stories. Let us call these *external metafictional* sentences (some other commentators talk of “transfictive” or “critical” sentences). (4) and (5) above are typical examples. Clearly, (4) and (5) cannot be taken as elliptical for internal metafictional sentences such as:
 
-- (4I) According to the Disney stories, Mickey Mouse is a pop culture icon
-- (5I) According to *Anna Karenina*, Anna Karenina is a fictional character.
+* (4I) According to the Disney stories, Mickey Mouse is a pop culture icon
+* (5I) According to *Anna Karenina*, Anna Karenina is a fictional character.
 
 For unlike (4) and (5), the latter sentences are simply false even on their *de dicto* reading (a point already stressed by Lewis (1978: 38)[^lewis-1978]): Mickey Mouse has the status of a pop culture icon in the actual world, not in the Disney stories; and according to *Anna Karenina*, Anna is a woman, not a fictional character. Many realists, especially creationists, have concluded that sentences of this kind really do establish that we are committed to fictional characters. They argue that even though fictional sentences on their non-conniving use can be paraphrased as internal metafictional sentences on their *de dicto* reading and thus do not commit us to fictional characters, external metafictional sentences cannot be paraphrased in this way, and their truth really does commit us to fictional characters (see, for example, Schiffer 1996 and Thomasson 2003b)[^schiffer-1996][^thomasson-2003b].
 
 One possible antirealist solution to this problem—although not one that Russellians themselves have promoted—is to invoke a kind of fictionalism about fictional characters. On this strategy, sentences like (4) and (5) should be thought of as implicitly prefixed by *another* intensional “in the fiction” operator, so that even in this case the impression of reference to a fictional entity would turn out to be baseless. In cases of this type, the operator would appeal not to a story but rather to the realist presumption that such an impression seems to support. The suggestion, then, is that external metafictional sentences are to be read as implicitly prefixed by an operator like “according to the fiction of realism” or “according to the realist’s hypothesis”:
 
-- (4F) According to the realist’s hypothesis, Mickey Mouse is a pop culture icon.
-- (5F) According to the realist’s hypothesis, Anna Karenina is a fictional character.
+* (4F) According to the realist’s hypothesis, Mickey Mouse is a pop culture icon.
+* (5F) According to the realist’s hypothesis, Anna Karenina is a fictional character.
 
 Once external metafictional sentences are read this way, any apparent commitment to fictional entities seems to disappear, provided once again that the resulting complex sentences are read *de dicto* (for such a move, see Brock 2002, Phillips 2000)[^brock-2002][^phillips-2000].
 
@@ -204,7 +205,7 @@ A particularly stark form of this dilemma is faced by what is perhaps the most w
 
 Millians are not the only ones to have grappled with the implications that the Kripke-Donnellan attack on descriptivism has for the semantics of fictional names. Michael Devitt, for example, another early critic of descriptivism, has used the problem of fictional and other empty names to argue against Millianism and in favor of his version of a causal-historical theory of reference (cf. Devitt 1989)[^devitt-1989]. And Mark Sainsbury argues in Sainsbury 2005 that names, including fictional names, have singular but non-descriptive meanings that can be specified in a Davidson-style truth theory whose background logic is a Negative Free Logic (that is, a logic that counts simple or atomic sentences containing empty names as false). Given the role assigned to Negative Free Logic, it is scarcely surprising that the greatest challenge for such a framework is again the problem of external metafictional sentences such as (4):
 
-- (4) Mickey Mouse is a pop culture icon.
+* (4) Mickey Mouse is a pop culture icon.
 
 The latter has the appearance of an atomic sentence and so should, implausibly, count as false on such a logic. In (2009) and (2011), Sainsbury uses the idea of presupposition- / acceptance-relative truth to deal with such problems, an idea that is related to ideas found in the popular pretense-theoretic approach to fictional names. That is the approach we turn to next.
 
@@ -220,11 +221,11 @@ The antirealist merits of this account are clear. It allows a proper name like �
 
 Despite these virtues, the suggestion faces a well-known criticism. Kaplan calls such context-shifting operators ‘monsters’, and claims that “none can be expressed in English (without sneaking in a quotation device)” (1989a: 511). In the case of indexicals, for example, “no operator can control … the indexicals within its scope, because they will simply leap out of its scope to the front of the operator” (1989a: 510). To see how this worry applies to a fictional sentence containing an indexical, consider the famous first line of Proust’s *In Search of Lost Time*:
 
-- (9) For a long time I used to go to bed early.
+* (9) For a long time I used to go to bed early.
 
 Within the fictional context mobilized by Proust’s telling his story, the first person pronoun “I” refers to the person narrating the events that constitute the imaginary world of Proust’s *Recherche*—an individual who exists only in that world, not the actual world. Now, suppose we want to capture the sense in which (9) is really true by reporting that the claim expressed by (9) is true according to *In Search of Lost Time*. On the above pretense-intensionalist approach, we might formulate this suggestion as:
 
-- (9PI) According to *In Search of Lost Time*, for a long time I used to go to bed early.
+* (9PI) According to *In Search of Lost Time*, for a long time I used to go to bed early.
 
 However, this equivalence clearly does not work. Assuming that you are the person who utters (9PI), the sentence says that you used to go to bed early for a long time in the imaginary world of Proust’s *Recherche*. But this is false, since you are not an inhabitant of this world.
 
@@ -238,11 +239,11 @@ Take (6) again. In order for (6) to be fictionally true, and hence for it to be 
 
 On this account, then, external metafictional sentences enjoy no special status; in particular, they don’t provide us with a reason for assuming the existence of fictional entities. Our final example returns us to Pirandello’s *Six Characters in Search of an Author*. Consider an utterance of:
 
-- (10) The Father is a fictional character.
+* (10) The Father is a fictional character.
 
 On the one hand, this is an external metafictional sentence of the very same kind as (5), a sentence that the speaker uses to describe the metaphysical status of one of the protagonists of Pirandello’s work. On the other hand, (10) may also be taken as a fictional sentence, since Pirandello’s play is characterized by the fact that its protagonists are not ordinary concrete individuals but fictional characters. In such a case, the sentence has two distinct non-conniving uses. On its use as a fictional sentence it is allegedly equivalent to:
 
-- (10′) According to *Six Characters in Search of an Author*, the Father is a fictional character.
+* (10′) According to *Six Characters in Search of an Author*, the Father is a fictional character.
 
 In this case, (10) is really true in so far as it is fictionally true relative to a game authorized by the work *Six Characters in Search of an Author*. In the other case, it is really true in so far as it is fictionally true relative to an unofficial game in which some entities count as ‘real people’ and some as ‘fictional characters’, with the Father correctly singled out as one of the latter because ‘he’ originated in a work of fiction.
 
@@ -252,15 +253,15 @@ Walton’s pretense-based version of antirealism has been very influential (for 
 
 Of course, to show that *some* antirealist paraphrases of fictional sentences do not work does not mean that *no* such paraphrases will work. Perhaps it is always possible to find new paraphrases that do not raise any of the problems hitherto pointed out, whether such paraphrases are based on a new version of the pretense-theoretic approach or on some other approach. To take this point into account, some realists have pursued a different linguistically-based strategy. To be, as Quine said, is to be the value of a variable (Quine 1948)[^quine-1948]. Hence if we can locate existentially quantified discourse involving quantification over fictional entities—either directly, as external metafictional sentences that can themselves be used as premises to derive other metafictional sentences, or indirectly, as a result of a valid inference from external metafictional sentences—then it seems that such ontological commitment is unavoidable. In this connection, consider the sentence:
 
-- (11) There is a fictional character who, for every novel, either appears in that novel or is a model for a character who does.
+* (11) There is a fictional character who, for every novel, either appears in that novel or is a model for a character who does.
 
 Not only can such a sentence be inferred from, say:
 
-- (12) Sancho Panza is a model for at least one character in every novel, apart from the novel *Don Quixote*, in which he himself appears,
+* (12) Sancho Panza is a model for at least one character in every novel, apart from the novel *Don Quixote*, in which he himself appears,
 
 but it also legitimizes an inference to:
 
-- (13) If no character appears in every novel, then some character is modelled on another character
+* (13) If no character appears in every novel, then some character is modelled on another character
 
 (cf. van Inwagen 2000: 243–4).
 
@@ -268,17 +269,17 @@ Now, it is certainly true that insisting on the need to preserve the validity of
 
 Still, this may not be enough to show that antirealism should be rejected. For while existential sentences like (11) that quantify over fictional characters are common enough, there are other existential claims with the same logical features as (11) that philosophers are far less likely to take as evidence of realism. Thus consider:
 
-- (14) While there is an imaginary emperor who Nathan Salmon imagined took over France, there certainly is no imaginary emperor who Nathan Salmon imagined took over Canada.
+* (14) While there is an imaginary emperor who Nathan Salmon imagined took over France, there certainly is no imaginary emperor who Nathan Salmon imagined took over Canada.
 
 This sentence is suggested by Nathan Salmon’s account of allegedly empty names in Salmon 1998. Salmon suggests that while fictional names in general stand for abstract created fictional entities, certain other terms are thoroughly non-referring or empty. In this connection, he contemplates the possibility of there being an armed fanatic who has just taken over the government of France by declaring himself emperor, and then stipulates that the name “Nappy” is to refer to whoever is the present emperor of France if there is such a person (as there would be if this imaginative scenario were actual), and to nothing if there isn’t. Such a name, he thinks, is clearly empty. Note, however, that in Salmon’s imaginative scenario,
 
-- (15) Nappy is a French emperor
+* (15) Nappy is a French emperor
 
 is true, but that there is no similar scenario involving a present emperor of Canada. A sentence like (14) is a natural way of recording this fact. But now we face a problem. As Caplan (2004)[^caplan-2004] points out, taking (11) as an evidence for the genuine existence of what van Inwagen calls *creatures of fiction* suggests that we should, by parity of reasoning, take (14) as evidence for the genuine existence of *sui generis* creatures of the imagination. Or, to put the point the other way round, if we don’t think that linguistically-based reasons such as the availability of an (apparently) true quantified sentence like (14) commit us to bizarre entities like Nappy, we should not think that such reasons commit us to fictional entities either. For variants of the problem and complications, see Kroon (2011, 2013, 2015)[^kroon-2011][^kroon-2013][^kroon-2015].
 
 Note that we do not even need quantificational locutions to see the problem. If one thinks that the truth of the external metafictional sentence (5) commits us to the existence of a fictional character, Anna Karenina, then it is hard to resist the thought that the truth of the non-quantified sentence:
 
-- (16) That little green man is just a trick of the light
+* (16) That little green man is just a trick of the light
 
 uttered by someone who wants to describe the mistake made by those around him who think that they see a little green man, similarly commits us to the existence of a certain creature of the imagination, one who has the property of *being a trick of the light* (cf. Kroon 1996: 186)[^kroon-1996]. Many would resist such an easy road to realism about creatures of the imagination.
 
@@ -320,20 +321,16 @@ Philosophers of fiction have not been slow to respond to this argument. Few have
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fictional-entities). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fictional-entities/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fictional-entities&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fictional-entities/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fictional-entities" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fictional-entities/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fictional-entities&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fictional-entities/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Alexius Meinong’s Theory of Objects](http://www.formalontology.it/meinonga.htm), in *Ontology. A Resource Guide for Philosophers*, by Raul Corazzon.
-- [The Theory of Abstract Objects](https://mally.stanford.edu/theory.html), by Edward N. Zalta, Metaphysics Research Lab, Stanford University.
+* [Alexius Meinong’s Theory of Objects](http://www.formalontology.it/meinonga.htm), in *Ontology. A Resource Guide for Philosophers*, by Raul Corazzon.
+* [The Theory of Abstract Objects](https://mally.stanford.edu/theory.html), by Edward N. Zalta, Metaphysics Research Lab, Stanford University.
 
 ## Related Entries
 
-abstract objects | existence | fiction | fictionalism | Meinong, Alexius | nonexistent objects | possible objects
+[abstract objects](../a/abstract-objects.md) | [existence](../e/existence.md) | [fiction](../f/fiction.md) | [fictionalism](../f/fictionalism.md) | [Meinong, Alexius](../m/meinong.md) | [nonexistent objects](../n/nonexistent-objects.md) | [possible objects](../p/possible-objects.md)
 
 ### Acknowledgments
 
@@ -461,7 +458,7 @@ Many thanks to Gideon Rosen for useful comments on an earlier draft of this entr
 
 [^mally-1912]: Mally, Ernst, 1912, *Gegenstandtheoretische Grundlagen der Logik und Logistik*, Leipzig: Barth.
 
-[^marek-2008]: Marek, Johann, 2008 [2013], “Alexius Meinong”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/meinong/](https://plato.stanford.edu/archives/fall2013/entries/meinong/)>.
+[^marek-2008]: Marek, Johann, 2008 [2013], “Alexius Meinong”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/meinong/](../m/meinong.md)>.
 
 [^meinong-1904]: Meinong, Alexius, 1904 [1960], “Über Gegenstandtheorie”, in A. Meinong (ed.), *Untersuchungen zur Gegenstandtheorie und Psychologie*, Leipzig: Barth, 1–50. Reprinted in *Gesammelte Abhandlungen* (Gesamtausgabe bd. II), Graz: Akademische Druck- und Verlagsanstalt, 1971, 481–535. Translated as “The Theory of Objects” by Isaac Levi, D.B. Terrell, & Roderick M. Chisholm, in Roderick M. Chisholm (ed.), *Realism and the Background of Phenomenology*, Glencoe: Free Press, 1960, 76–117. [[Meinong 1904 available online (de)](http://archive.org/details/untersuchungenzu00mein)]
 

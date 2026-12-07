@@ -1,4 +1,5 @@
 # Algebra
+
 **First published Tue May 29, 2007; substantive revision Thu Nov 3, 2022**
 
 *Pratt, Vaughan*
@@ -105,9 +106,9 @@ The product $xx$ of an element with itself is denoted $x^2$. Likewise $xxx$ is d
 
 *Examples*
 
-- The set of all nonempty words over a given alphabet under the operation of concatenation.
-- The set of all functions $f: X \rightarrow X$ on a set $X$ under the operation of function composition.
-- The set of integer $n\times n$ matrices under matrix multiplication, for a fixed positive integer $n$.
+* The set of all nonempty words over a given alphabet under the operation of concatenation.
+* The set of all functions $f: X \rightarrow X$ on a set $X$ under the operation of function composition.
+* The set of integer $n\times n$ matrices under matrix multiplication, for a fixed positive integer $n$.
 
 Concatenation $uv$ of words $u, v$ is associative because when a word is cut into two, the concatenation of the two parts is the original word regardless of where the cut is made. The concatenation of **al** and **gebra** is the same as that of **algeb** and **ra**, illustrating associativity of concatenation for the case $x = $ **al**, $y =$ **geb**, $z =$ **ra**.
 
@@ -121,23 +122,23 @@ A semigroup $H$ is a *subsemigroup* of a semigroup $G$ when $H$ is a subset of $
 
 *Examples*
 
-- The semigroup of all nonempty words over a given alphabet has as a subsemigroup the words of even length; however the words of odd length do not form a subsemigroup because the concatenation of two odd-length words is not of odd length.
-- The semigroup of all functions $f: X \rightarrow X$ on a set $X$ under function composition has as subsemigroups the injective or one-to-one functions, the surjective or onto functions, and the bijections or permutations.
+* The semigroup of all nonempty words over a given alphabet has as a subsemigroup the words of even length; however the words of odd length do not form a subsemigroup because the concatenation of two odd-length words is not of odd length.
+* The semigroup of all functions $f: X \rightarrow X$ on a set $X$ under function composition has as subsemigroups the injective or one-to-one functions, the surjective or onto functions, and the bijections or permutations.
 
 A binary operation is called *commutative* when it satisfies $f(x, y) = f(y, x)$ for all $x, y$ in $X$. A *commutative semigroup* is a semigroup whose operation is commutative. All the examples so far have been of noncommutative semigroups. The following illustrate the commutative case.
 
 *Examples*
 
-- The set of positive integers under addition.
-- The set of all integers under addition.
-- The set of words on a one-letter alphabet under concatenation.
-- The set $\{0, 1\}$ of bits (binary digits) under any of the operations AND, OR, XOR.
-- The set $2^X$ of subsets of a fixed set $X$ under any of the set theoretic operations intersection, union, symmetric difference.
-- The set of vectors in the upper right quadrant of the plane under vector addition.
-- The same but omitting the origin.
-- The set of all three-dimensional vectors under vector addition.
-- The set of polynomials in one variable $x$ with integer coefficients under polynomial addition.
-- The set of integer $m\times n$ matrices under matrix addition, for fixed positive integers $m,n$.
+* The set of positive integers under addition.
+* The set of all integers under addition.
+* The set of words on a one-letter alphabet under concatenation.
+* The set $\{0, 1\}$ of bits (binary digits) under any of the operations AND, OR, XOR.
+* The set $2^X$ of subsets of a fixed set $X$ under any of the set theoretic operations intersection, union, symmetric difference.
+* The set of vectors in the upper right quadrant of the plane under vector addition.
+* The same but omitting the origin.
+* The set of all three-dimensional vectors under vector addition.
+* The set of polynomials in one variable $x$ with integer coefficients under polynomial addition.
+* The set of integer $m\times n$ matrices under matrix addition, for fixed positive integers $m,n$.
 
 An element $x$ of $X$ is a *left identity* for $f$ when $f(x, y) = y$ for all $y$ in $X$, and a *right identity* when $f(y, x) = y$ for all $y$ in $X$. An *identity* for $f$ is an element that is both a left identity and a right identity for $f$. An operation $f$ can have only one identity, because when $x$ and $y$ are identities they are both equal to $f(x,y)$.
 
@@ -145,9 +146,9 @@ A *monoid* is a semigroup containing an identity for the multiplication of the s
 
 *Examples*
 
-- The identity for concatenation is the empty word. Hence words under concatenation form a monoid when the empty word is allowed.
-- The identity for addition is zero, or the origin in the case of vector addition. Hence any of the above examples of semigroups for which the operation is addition forms a monoid if and only if it contains zero.
-- The identity for composition is the identity function $1_X : X \rightarrow X$ defined as $1_X (x) = x$ for all $x$ in $X$, whence the semigroup of all functions on a set $X$ forms a monoid.
+* The identity for concatenation is the empty word. Hence words under concatenation form a monoid when the empty word is allowed.
+* The identity for addition is zero, or the origin in the case of vector addition. Hence any of the above examples of semigroups for which the operation is addition forms a monoid if and only if it contains zero.
+* The identity for composition is the identity function $1_X : X \rightarrow X$ defined as $1_X (x) = x$ for all $x$ in $X$, whence the semigroup of all functions on a set $X$ forms a monoid.
 
 A monoid $H$ is a *submonoid* of a monoid $G$ when it is a subsemigroup of $G$ that includes the identity of $G$.
 
@@ -161,12 +162,12 @@ The cardinality of a group is traditionally referred to as its *order*. A group 
 
 *Examples*
 
-- The monoid of integers under addition, because every integer $x$ has inverse $-x$.
-- The set $\{0, 1\}$ of bits (binary digits) under the operation $\XOR$, because each bit is its own inverse: $0 \XOR 0 = 1 \XOR 1 = 0$. This is just the case $n = 2$ of the monoid $\{0,1,2,\ldots,n-1\}$ of integers mod(ulo) $n$ under addition mod $n$ (e.g. $3 + 4 = 2$ (mod 5)). Here 0 is its own inverse and the inverse of $m$ when nonzero is $n - m$.
-- The monoid $S_X$ of bijections or permutations $f: X \rightarrow X$ under composition, because every permutation has an inverse $f^{-1}$. When $X$ has $n$ elements $S_n$ is of order $n!$. $S_n$ is abelian if and only if $n \le 2$.
-- The monoid of rotations of the plane about a point under composition, because every rotation can be reversed. This group is called the circle group, denoted SO(2).
-- The monoid of rotations of three-dimensional space about a point under composition, again because every rotation can be reversed. This group is denoted SO(3).
-- The monoid of symmetries (rotations and reflections) of the regular $n$-gon about its center that carry the $n$-gon into itself, again by reversibility. This group is called the *dihedral group* $D_n$, and is of order $2n$. Like $S_n, D_n$ is abelian if and only if $n \le 2$; in particular $D_3 = S_3$.
+* The monoid of integers under addition, because every integer $x$ has inverse $-x$.
+* The set $\{0, 1\}$ of bits (binary digits) under the operation $\XOR$, because each bit is its own inverse: $0 \XOR 0 = 1 \XOR 1 = 0$. This is just the case $n = 2$ of the monoid $\{0,1,2,\ldots,n-1\}$ of integers mod(ulo) $n$ under addition mod $n$ (e.g. $3 + 4 = 2$ (mod 5)). Here 0 is its own inverse and the inverse of $m$ when nonzero is $n - m$.
+* The monoid $S_X$ of bijections or permutations $f: X \rightarrow X$ under composition, because every permutation has an inverse $f^{-1}$. When $X$ has $n$ elements $S_n$ is of order $n!$. $S_n$ is abelian if and only if $n \le 2$.
+* The monoid of rotations of the plane about a point under composition, because every rotation can be reversed. This group is called the circle group, denoted SO(2).
+* The monoid of rotations of three-dimensional space about a point under composition, again because every rotation can be reversed. This group is denoted SO(3).
+* The monoid of symmetries (rotations and reflections) of the regular $n$-gon about its center that carry the $n$-gon into itself, again by reversibility. This group is called the *dihedral group* $D_n$, and is of order $2n$. Like $S_n, D_n$ is abelian if and only if $n \le 2$; in particular $D_3 = S_3$.
 
 A *subgroup* of a group $G$ is a submonoid of $G$ closed under inverses. The monoids of natural numbers and of even integers are both submonoids of the monoid of integers under addition, but only the latter submonoid is a subgroup, being closed under negation, unlike the natural numbers.
 
@@ -180,11 +181,11 @@ A *ring* is an abelian group that is also a monoid by virtue of having a second 
 
 *Examples*
 
-- The additive group of integers expanded with the operation of integer multiplication.
-- The additive group of polynomials in one variable $x$ with integer coefficients expanded with  polynomial multiplication.
-- The additive group of integer $n\times n$ matrices, for a fixed positive integer *n,* expanded with matrix multiplication.
-- The group of numbers of the form $a+b\sqrt{2}$ where $a$ and $b$ are integer, because $(a+b\sqrt{2})(c+d\sqrt{2}) = ac+2bd+(bc+ad)\sqrt{2}$.
-- The group of integers mod $n$ for $n \ge 2$, because $(x+an)(y+bn) = xy + (xb + ya + abn)n$.
+* The additive group of integers expanded with the operation of integer multiplication.
+* The additive group of polynomials in one variable $x$ with integer coefficients expanded with  polynomial multiplication.
+* The additive group of integer $n\times n$ matrices, for a fixed positive integer *n,* expanded with matrix multiplication.
+* The group of numbers of the form $a+b\sqrt{2}$ where $a$ and $b$ are integer, because $(a+b\sqrt{2})(c+d\sqrt{2}) = ac+2bd+(bc+ad)\sqrt{2}$.
+* The group of integers mod $n$ for $n \ge 2$, because $(x+an)(y+bn) = xy + (xb + ya + abn)n$.
 
 In all but the last example, the integers (other than the integer $n$ giving the size of the matrices) may be replaced by any of the rationals, the reals, or the complex numbers. When replacing the integers with the reals the fourth example becomes simply the ring of reals because even if $b$ is zero $a$ can be any real. However when replacing with the rational numbers the ring includes the rationals, but is more than that because $\sqrt{2}$ is irrational, yet it does not contain for example $\sqrt{3}$.
 
@@ -194,10 +195,10 @@ A *field* is a ring for which the multiplicative monoid of nonzero ring elements
 
 *Examples*
 
-- The ring of rationals, because rational multiplication is commutative and every nonzero rational $m/n$ has reciprocal $n/m$.
-- The ring of reals, and the ring of complex numbers, for the analogous reasons.
-- The ring of numbers of the form $a+b\sqrt{2}$ where $a$ and $b$ are rational, because $a+b\sqrt{2}$ is zero only when $a=b=0$, and otherwise has reciprocal $(a-b\sqrt{2})/(a^2 -2b^2 )$; called the field of *quadratic irrationals*.
-- The ring $Z_p$ of integers modulo a prime $p$, because the multiplicative monoid of nonzero numbers includes a number $g$ such that $g^{p-1} = 1$ and every nonzero number has the form $g^i$ for some integer $i$, and hence has an inverse, namely $g^{p-1-i}$.
+* The ring of rationals, because rational multiplication is commutative and every nonzero rational $m/n$ has reciprocal $n/m$.
+* The ring of reals, and the ring of complex numbers, for the analogous reasons.
+* The ring of numbers of the form $a+b\sqrt{2}$ where $a$ and $b$ are rational, because $a+b\sqrt{2}$ is zero only when $a=b=0$, and otherwise has reciprocal $(a-b\sqrt{2})/(a^2 -2b^2 )$; called the field of *quadratic irrationals*.
+* The ring $Z_p$ of integers modulo a prime $p$, because the multiplicative monoid of nonzero numbers includes a number $g$ such that $g^{p-1} = 1$ and every nonzero number has the form $g^i$ for some integer $i$, and hence has an inverse, namely $g^{p-1-i}$.
 
 The last example does not generalize directly to other moduli. However for any modulus that is a power $p^n$ of a prime, it can be shown that there exists a unique multiplication making the group $Z_{p^n}$ a ring in a way that makes the nonzero elements of the ring a cyclic (and therefore abelian) group under the multiplication, and hence making the ring a field. The fields constructed in this way are the only finite fields.
 
@@ -239,7 +240,7 @@ The structure of varieties as classes of all models of some equational theory is
 
 A locally finite variety is one whose finitely generated free algebras are finite, such as pointed sets, graphs (whether of the directed or undirected variety), and distributive lattices. A congruence permutable variety is a variety all of whose algebras are congruence permutable. Maltsev characterized these in terms of a necessary and sufficient condition on their theories, namely that $F$(3) contain an operation $t(x, y, z)$ for which $t(x, x, y) = t(y, x, x) = y$ are in the theory. Analogous notions are congruence distributivity and congruence modularity, for which there exist analogous syntactic characterizations of varieties of algebras with these properties. A more recently developed power tool for this area is McKenzie’s notion of tame congruences, facilitating the study of the structure of finite algebras.
 
-Within the algebraic school, varieties have been defined with the understanding that the operations of a signature form a set. Insights from category theory, in particular the expression of a variety as a monad, defined as a monoid object in the category $C^C$ of endofunctors of a category $C$ (Set in the case of ordinary universal algebra) indicate that a cleaner and more general notion of variety is obtained when the operations can form a proper class. For example the important classes of complete semilattices, CSLat, and complete atomic Boolean algebras, CABA, form varieties only with this broader notion of signature. In the narrow algebraic sense of variety, the dual of a variety can never be a variety, whereas in the broader monadic notion of variety, the variety Set of sets is dual to CABA while CSLat is self-dual.
+Within the algebraic school, varieties have been defined with the understanding that the operations of a signature form a set. Insights from category theory, in particular the expression of a variety as a monad, defined as a monoid object in the category $C^C$ of endofunctors of a category $C$ (Set in the case of ordinary universal algebra) indicate that a cleaner and more general notion of variety is obtained when the operations can form a proper class. For example the important classes of complete semilattices, CSLat, and complete atomic [Boolean algebras](../b/boolalg-math.md), CABA, form varieties only with this broader notion of signature. In the narrow algebraic sense of variety, the dual of a variety can never be a variety, whereas in the broader monadic notion of variety, the variety Set of sets is dual to CABA while CSLat is self-dual.
 
 ### 3.2 Equational Logic
 
@@ -497,20 +498,16 @@ Categories themselves admit a further generalization to 2-categories as algebras
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=algebra). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/algebra/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=algebra&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/algebra/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=algebra" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/algebra/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=algebra&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/algebra/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Many algebraic topics](http://mathworld.wolfram.com/topics/Algebra.html), at Mathworld, Wolfram Research.
-- [Linear algebra](http://www.answers.com/topic/linear-algebra), at Answers.com
+* [Many algebraic topics](http://mathworld.wolfram.com/topics/Algebra.html), at Mathworld, Wolfram Research.
+* [Linear algebra](http://www.answers.com/topic/linear-algebra), at Answers.com
 
 ## Related Entries
 
-Boolean algebra: the mathematics of | category theory
+[Boolean algebra: the mathematics of](../b/boolalg-math.md) | [category theory](../c/category-theory.md)
 
 [^harold-1979]: Harold R. Jacobs, *Elementary Algebra*, 876pp, W.H. Freeman, 1979.
 

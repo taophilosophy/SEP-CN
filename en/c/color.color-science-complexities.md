@@ -2,7 +2,7 @@
 
 > （《color》词条补充材料，源：plato.stanford.edu/entries/color/color-science-complexities.html）
 
-#### Supplement to Color
+## Supplement to Color
 
 ## Color Science—Some Complexities
 

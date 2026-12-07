@@ -1,4 +1,5 @@
 # The Ethics of Abortion
+
 **First published Wed May 14, 2025**
 
 *Harman, Elizabeth*
@@ -347,21 +348,17 @@ One might object that pregnancy cannot force anyone into motherhood as long as o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abortion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/abortion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=abortion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/abortion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abortion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/abortion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=abortion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/abortion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[Is Abortion Immoral?](https://youtu.be/jaCVtxDxxF4?si=9Fw_YB-3mgbKmAkT)” a video episode of the podcast *Brain in a Vat*, featuring Nathan Nobis, January 24, 2021.
-- “[Judith Jarvis Thomson](https://www.philosophytalk.org/shows/judith-jarvis-thomson),” a podcast episode of *Philosophy Talk*, March 16, 2025.
-- “[Love and Abortion](https://www.uehiro.ox.ac.uk/2024-lectures-elizabeth-harman),” videos of The Uehiro Lectures in Practical Ethics at Oxford University, given by Elizabeth Harman, April 25–May 9, 2024.
+* “[Is Abortion Immoral?](https://youtu.be/jaCVtxDxxF4?si=9Fw_YB-3mgbKmAkT)” a video episode of the podcast *Brain in a Vat*, featuring Nathan Nobis, January 24, 2021.
+* “[Judith Jarvis Thomson](https://www.philosophytalk.org/shows/judith-jarvis-thomson),” a podcast episode of *Philosophy Talk*, March 16, 2025.
+* “[Love and Abortion](https://www.uehiro.ox.ac.uk/2024-lectures-elizabeth-harman),” videos of The Uehiro Lectures in Practical Ethics at Oxford University, given by Elizabeth Harman, April 25–May 9, 2024.
 
 ## Related Entries
 
-cognitive disability and moral status | conscience | double effect, doctrine of | ethics, biomedical: privacy in health care and research | ethics, biomedical: stem cell research | ethics: in Indian Buddhism | eugenics | feminist philosophy, approaches: Latin American feminism | feminist philosophy, interventions: philosophy of law | feminist philosophy, topics: perspectives on reproduction and the family | Foot, Philippa | moral status, grounds of | parenthood and procreation | personal identity: and ethics | pregnancy, birth, and medicine | self-defense | thought experiments
+[cognitive disability and moral status](../c/cognitive-disability.md) | [conscience](../c/conscience.md) | [double effect, doctrine of](../d/double-effect.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [ethics, biomedical: stem cell research](../s/stem-cells.md) | [ethics: in Indian Buddhism](../e/ethics-indian-buddhism.md) | [eugenics](../e/eugenics.md) | [feminist philosophy, approaches: Latin American feminism](../f/feminism-latin-america.md) | [feminist philosophy, interventions: philosophy of law](../f/feminism-law.md) | [feminist philosophy, topics: perspectives on reproduction and the family](../f/feminism-family.md) | [Foot, Philippa](../p/philippa-foot.md) | [moral status, grounds of](../g/grounds-moral-status.md) | [parenthood and procreation](../p/parenthood.md) | [personal identity: and ethics](../i/identity-ethics.md) | [pregnancy, birth, and medicine](../e/ethics-pregnancy.md) | [self-defense](../s/self-defense.md) | [thought experiments](../t/thought-experiment.md)
 
 [^asch-1989]: Asch, Adrienne, 1989, “Reproductive Technology and Disability”, in Sherrill Cohen and Nadine Taub (eds.), *Reproductive Laws for the 1990s, Clifton*, NJ: Humana Press, pp. 69–124.
 

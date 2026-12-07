@@ -1,4 +1,5 @@
 # Aristotle on Non-contradiction
+
 **First published Fri Feb 2, 2007; substantive revision Thu Oct 19, 2023**
 
 *Gottlieb, Paula*
@@ -163,24 +164,20 @@ There are difficulties with both interpretations. Aristotle starts by saying tha
 
 ### Selected Secondary Literature
 
-See also the bibliographies of the related entries on Aristotle’s Metaphysics Logic, and Plato on Knowledge in the *Theaetetus*.
+See also the bibliographies of the related entries on [Aristotle’s Metaphysics](../a/aristotle-metaphysics.md) [Logic](../a/aristotle-logic.md), and [Plato on Knowledge in the *Theaetetus*](../p/plato-theaetetus.md).
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-noncontradiction). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-noncontradiction/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-noncontradiction&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-noncontradiction/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-noncontradiction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-noncontradiction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-noncontradiction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-noncontradiction/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- For Greek texts, translations and more, see the [Perseus Project](http://www.perseus.tufts.edu/)
-- For detailed analyses and commentaries on selected Greek texts, see [Project Archelogos](http://www.archelogos.co/)
+* For Greek texts, translations and more, see the [Perseus Project](http://www.perseus.tufts.edu/)
+* For detailed analyses and commentaries on selected Greek texts, see [Project Archelogos](http://www.archelogos.co/)
 
 ## Related Entries
 
-Aristotle, General Topics: logic | Aristotle, General Topics: metaphysics | contradiction | dialetheism | essential vs. accidental properties | liar paradox | logic: ancient | logic: paraconsistent | metaphysics | Plato: on knowledge in the *Theaetetus* | reference | relativism | skepticism | skepticism: ancient | transcendental arguments
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [contradiction](../c/contradiction.md) | [dialetheism](../d/dialetheism.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [liar paradox](../l/liar-paradox.md) | [logic: ancient](../l/logic-ancient.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [metaphysics](../m/metaphysics.md) | [Plato: on knowledge in the *Theaetetus*](../p/plato-theaetetus.md) | [reference](../r/reference.md) | [relativism](../r/relativism.md) | [skepticism](../s/skepticism.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [transcendental arguments](../t/transcendental-arguments.md)
 
 Acknowledgments
 

@@ -1,4 +1,5 @@
 # Animal Cognition
+
 **First published Mon Mar 8, 2021**
 
 *Andrews, Kristin, Monsó, Susana*
@@ -260,21 +261,17 @@ The philosophy of animal minds is a rich and growing area of philosophy. Philoso
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cognition-animal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cognition-animal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cognition-animal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cognition-animal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cognition-animal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cognition-animal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cognition-animal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cognition-animal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [an orangutan washing clothes and sawing wood (Youtube, BBC Earth)](https://www.youtube.com/watch?v=IFACrIx5SZ0)
-- [a dog using buttons to “speak” (Youtube, CNN)](https://www.youtube.com/watch?v=bJCxrc7Ns_g)
-- [Heider and Simmel (1944) animation (Youtube)](https://www.youtube.com/watch?v=VTNmLt7QX8E)
+* [an orangutan washing clothes and sawing wood (Youtube, BBC Earth)](https://www.youtube.com/watch?v=IFACrIx5SZ0)
+* [a dog using buttons to “speak” (Youtube, CNN)](https://www.youtube.com/watch?v=bJCxrc7Ns_g)
+* [Heider and Simmel (1944) animation (Youtube)](https://www.youtube.com/watch?v=VTNmLt7QX8E)
 
 ## Related Entries
 
-action | animal: consciousness | animals: moral status of | Aquinas, Thomas | Aristotle | belief | Bentham, Jeremy | bias, implicit | Cavendish, Margaret Lucas | compositionality | concepts | Conway, Lady Anne | culture: and cognitive science | Descartes, René | Dharmakīrti | feminist philosophy, interventions: epistemology and philosophy of science | functionalism | Ibn Bâjja [Avempace] | Ibn Sina [Avicenna] | Indian Philosophy (Classical): concept of emotion | Kant, Immanuel | knowledge how | language of thought hypothesis | logic: ancient | mental content: nonconceptual | mental representation | multiple realizability | other minds | pain | perception: the contents of | Porphyry | pragmatics | scientific objectivity | simplicity | skepticism | social norms | Telesio, Bernardino | Voltaire | Xunzi | Zhuangzi
+[action](../a/action.md) | [animal: consciousness](../c/consciousness-animal.md) | [animals: moral status of](../m/moral-animal.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [belief](../b/belief.md) | [Bentham, Jeremy](../b/bentham.md) | [bias, implicit](../i/implicit-bias.md) | [Cavendish, Margaret Lucas](../m/margaret-cavendish.md) | [compositionality](../c/compositionality.md) | [concepts](../c/concepts.md) | [Conway, Lady Anne](../c/conway.md) | [culture: and cognitive science](../c/culture-cogsci.md) | [Descartes, René](../d/descartes.md) | [Dharmakīrti](../d/dharmakiirti.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [functionalism](../f/functionalism.md) | [Ibn Bâjja \[Avempace\]](../i/ibn-bajja.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Indian Philosophy (Classical): concept of emotion](../c/concept-emotion-india.md) | [Kant, Immanuel](../k/kant.md) | [knowledge how](../k/knowledge-how.md) | [language of thought hypothesis](../l/language-thought.md) | [logic: ancient](../l/logic-ancient.md) | [mental content: nonconceptual](../c/content-nonconceptual.md) | [mental representation](../m/mental-representation.md) | [multiple realizability](../m/multiple-realizability.md) | [other minds](../o/other-minds.md) | [pain](../p/pain.md) | [perception: the contents of](../p/perception-contents.md) | [Porphyry](../p/porphyry.md) | [pragmatics](../p/pragmatics.md) | [scientific objectivity](../s/scientific-objectivity.md) | [simplicity](../s/simplicity.md) | [skepticism](../s/skepticism.md) | [social norms](../s/social-norms.md) | [Telesio, Bernardino](../t/telesio.md) | [Voltaire](../v/voltaire.md) | [Xunzi](../x/xunzi.md) | [Zhuangzi](../z/zhuangzi.md)
 
 [^allen-2013]: Allen, Colin, 2013, “The Geometry of Partial Understanding”, *American Philosophical Quarterly*, 50(3): 249–262.
 

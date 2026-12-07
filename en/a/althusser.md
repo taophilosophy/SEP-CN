@@ -1,4 +1,5 @@
 # Louis Althusser
+
 **First published Fri Oct 16, 2009; substantive revision Mon Aug 22, 2022**
 
 *Lewis, William*
@@ -165,19 +166,15 @@ To Althusser, the propositions which have explanatory value at the level of onto
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=althusser). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/althusser/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=althusser&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/althusser/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=althusser" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/althusser/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=althusser&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/althusser/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Louis Althusser Archive](http://www.marxists.org/reference/archive/althusser/), at marxists.org.
+* [Louis Althusser Archive](http://www.marxists.org/reference/archive/althusser/), at marxists.org.
 
 ## Related Entries
 
-epistemology: social | Foucault, Michel | Hegel, Georg Wilhelm Friedrich: dialectics | hermeneutics | ideology | Lacan, Jacques | law: and ideology | Marx, Karl | postmodernism | scientific revolutions | social institutions | Spinoza, Baruch: political philosophy
+[epistemology: social](../e/epistemology-social.md) | [Foucault, Michel](../f/foucault.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [hermeneutics](../h/hermeneutics.md) | [ideology](../i/ideology.md) | [Lacan, Jacques](../l/lacan.md) | [law: and ideology](../l/law-ideology.md) | [Marx, Karl](../m/marx.md) | [postmodernism](../p/postmodernism.md) | [scientific revolutions](../s/scientific-revolutions.md) | [social institutions](../s/social-institutions.md) | [Spinoza, Baruch: political philosophy](../s/spinoza-political.md)
 
 [^althusser’s-2006]: The following list owes much to the comprehensive bibliography of Althusser’s work compiled by Gregory Elliott in *Althusser: The Detour of Theory*, New York: Verso, 2006 [1987].
 

@@ -1,4 +1,5 @@
 # The Problem of Evil
+
 **First published Mon Sep 16, 2002; substantive revision Tue Mar 3, 2015**
 
 *Tooley, Michael*
@@ -206,11 +207,11 @@ Rowe then goes on to say that:
 
 Rowe uses the letter ‘J’ “to stand for the property a good has just in case obtaining that good would justify an omnipotent, omniscient being in permitting E1 or E2” (1991, 73). When this is done, the above inference can be compactly represented as follows:
 
-- (P) No good that we know of has J.
+* (P) No good that we know of has J.
 
 Therefore, probably:
 
-- (Q) No good has J.
+* (Q) No good has J.
 
 Rowe next refers to Plantinga’s criticism of this inference, and he argues that Plantinga’s criticism now amounts to the claim that
 
@@ -263,7 +264,7 @@ Hume advanced, then, an evidential argument from evil that has a distinctly diff
 
 More than two centuries later, Paul Draper, inspired by Hume, set out and defended this type of indirect inductive argument in a very detailed way. In doing so, Draper focused upon two alternative hypotheses, the first of which he referred to as “the Hypothesis of Indifference,” and which was as follows (1989, 13)[^note-4]:
 
-- (HI) neither the nature nor the condition of sentient beings on earth is the result of benevolent or malevolent actions performed by nonhuman persons.
+* (HI) neither the nature nor the condition of sentient beings on earth is the result of benevolent or malevolent actions performed by nonhuman persons.
 
 Draper then focused upon three sets of propositions about occurrences of pleasure and pain, dealing, respectively, with (a) the experience of pleasure and pain, by moral agents, which is known to be biologically useful, (b) the experience of pleasure and pain, by sentient beings that are not moral agents, which is known to be biologically useful, and (c) the experience of pleasure and pain, by sentient beings, which is not known to be biologically useful, and Draper then argued that, where ‘O’ expresses the conjunction of all those propositions, and ‘T’ expresses the proposition that God exists, the probability that O is the case given HI is greater than the probability of O given T. It then follows, provided that the initial probability of T is no greater than that of HI, that T is more likely to be false than to be true.
 
@@ -353,8 +354,8 @@ In his 1996 paper, “The Evidential Argument from Evil: A Second Look”, Rowe 
 
 Rowe’s new argument can be summarized as follows. First, its formulation involves only three propositions, one of which is proposition $k$, which expresses, roughly, the totality of our background knowledge, while the other two propositions are as follows:
 
-- $(P)$ No good that we know of justifies an omnipotent, omniscient, perfectly good being in permitting $E_1$ and $E_2$;
-- $(G)$ There is an omnipotent, omniscient, perfectly good being.
+* $(P)$ No good that we know of justifies an omnipotent, omniscient, perfectly good being in permitting $E_1$ and $E_2$;
+* $(G)$ There is an omnipotent, omniscient, perfectly good being.
 
 Secondly, the object of the argument as a whole is to start out from some probabilistic assumptions, and then to move deductively, using only axioms of probability theory, to the following two conclusions:
 
@@ -805,25 +806,21 @@ The situation as regards an appeal to global properties is, in short, as follows
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/evil/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=evil&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/evil/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/evil/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=evil&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/evil/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Essays, and Reviews of Books, on the Problem of Evil](http://www.infidels.org/library/modern/nontheism/atheism/evil.html), selected by Jeffrey Lowder (Past President, Internet Infidels, Inc.).
-- “[The Evidential Argument from Evil](http://www.infidels.org/library/modern/nicholas_tattersall/evil.html)”, a paper by Nicholas Tattersall, 1998.
-- “[Evil and Omnipotence](http://www.ditext.com/mackie/evil.html)”, John L. Mackie, in *Mind*, n.s. 64 (254) (April 1955): 200–212.
-- “[Natural Selection and the Problem of Evil](http://www.infidels.org/library/modern/paul_draper/evil.html)”, by Paul Draper (Florida International University).
-- “[Review of Andrea Weisberger’s *Suffering Belief: Evil and the Anglo-American Defence of Theism* (1999)](http://www.infidels.org/library/modern/graham_oppy/weisberger.html)”, by Graham Oppy (Monash University).
+* [Essays, and Reviews of Books, on the Problem of Evil](http://www.infidels.org/library/modern/nontheism/atheism/evil.html), selected by Jeffrey Lowder (Past President, Internet Infidels, Inc.).
+* “[The Evidential Argument from Evil](http://www.infidels.org/library/modern/nicholas_tattersall/evil.html)”, a paper by Nicholas Tattersall, 1998.
+* “[Evil and Omnipotence](http://www.ditext.com/mackie/evil.html)”, John L. Mackie, in *Mind*, n.s. 64 (254) (April 1955): 200–212.
+* “[Natural Selection and the Problem of Evil](http://www.infidels.org/library/modern/paul_draper/evil.html)”, by Paul Draper (Florida International University).
+* “[Review of Andrea Weisberger’s *Suffering Belief: Evil and the Anglo-American Defence of Theism* (1999)](http://www.infidels.org/library/modern/graham_oppy/weisberger.html)”, by Graham Oppy (Monash University).
 
 [Please contact the author with further suggestions.]
 
 ## Related Entries
 
-abduction | Bayes’ Theorem | ethics: deontological | God: and other ultimates | Hume, David: on religion | incompatibilism: (nondeterministic) theories of free will | incompatibilism: arguments for | Leibniz, Gottfried Wilhelm: on the problem of evil | ontological arguments | probability, interpretations of | providence, divine
+[abduction](../a/abduction.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [ethics: deontological](../e/ethics-deontological.md) | [God: and other ultimates](../g/god-ultimates.md) | [Hume, David: on religion](../h/hume-religion.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [Leibniz, Gottfried Wilhelm: on the problem of evil](../l/leibniz-evil.md) | [ontological arguments](../o/ontological-arguments.md) | [probability, interpretations of](../p/probability-interpret.md) | [providence, divine](../p/providence-divine.md)
 
 ### Acknowledgments
 

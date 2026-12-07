@@ -1,4 +1,5 @@
 # Feminist Environmental Philosophy
+
 **First published Fri Aug 29, 2014; substantive revision Mon Apr 27, 2015**
 
 *Warren, Karen J.*
@@ -31,7 +32,7 @@ The historical beginnings of Western environmental philosophy are in environment
 
 ### 2.2 Revised Environmental Philosophy: Feminist Perspectives on Animal Ethics
 
-A “revised” environmental philosophy is one that uses key concepts and theories of canonical philosophy, but *extends* them to include nonhuman animals in the moral community. It does so by granting moral status (or, moral standing) to nonhuman animals. “Animal Ethics” is one such revised position (see the entry on the moral status of animals).
+A “revised” environmental philosophy is one that uses key concepts and theories of canonical philosophy, but *extends* them to include nonhuman animals in the moral community. It does so by granting moral status (or, moral standing) to nonhuman animals. “Animal Ethics” is one such revised position (see the entry on the [moral status of animals](../m/moral-animal.md)).
 
 Feminist animal ethicists oppose the same practices (e.g., factory farming, vivisection, and hunting) that are opposed by the two original non-feminist versions of animal ethics, Peter Singer's utilitarian version (1975) and Tom Regan's right-based version (1982). Singer opposes these practices because they cause unnecessary pain and suffering to sentient beings. Regan opposes them because they violate the rights to life of what he calls “subjects of a life”. But feminist animal ethics goes further by providing a gendered perspective on such practices and on animal protection generally (see feminist animal ethics of care discussed in Section 3.8).
 
@@ -121,7 +122,7 @@ Socioeconomic conditions are also central to Vandana Shiva's account of Western 
 
 ### 3.6 Epistemological Perspectives
 
-Ecofeminist epistemology extends feminist epistemology's concerns with ways that gender influences conceptions of knowledge, the knower, and methods of inquiry and justification (see the entry on feminist epistemology and philosophy of science). It does so by showing how these concerns involve women-nature connections.
+Ecofeminist epistemology extends feminist epistemology's concerns with ways that gender influences conceptions of knowledge, the knower, and methods of inquiry and justification (see the entry on [feminist epistemology and philosophy of science](../f/feminism-epistemology.md)). It does so by showing how these concerns involve women-nature connections.
 
 Consider an example often discussed by ecofeminist philosophers. In 1974, twenty-seven women of Reni in northern India took simple but effective action to stop tree felling of indigenous forests. They threatened to hug the trees if the lumberjacks attempted to cut them down. The women's protest, known as “the Chipko Movement” (“chipko” in Hindi means “to embrace” or “hug”), saved 12,000 square kilometers of sensitive watershed. The Chipko movement also gave visibility to two main complaints of local people: commercial felling by contractors damages a wide variety of species of trees, and it replaces valuable, multispecies indigenous forests with monoculture plantations of teak and eucalyptus. This commercial felling also disproportionately harmed women by: increasing the amount of time women spent collecting firewood; reducing women's abilities to maintain household economies that are dependent upon trees for food, fuel, fodder, and products for the home; and, decreasing opportunities for women to make income-generating wood products for sale at local markets (Louise Fortmann and Diane Rocheleau 1985; Fortmann and John Bruce 1991)[^fortmann-1991][^fortmann-1985].
 
@@ -139,7 +140,7 @@ These examples and data challenge canonical conceptions of knowledge as objectiv
 
 ### 3.7 Political Perspectives
 
-Feminist political philosophy critiques ways in which traditional understandings of the political world, including the nature of the public sphere, freedom, democracy, political speech, solidarity, and participation, fail to adequately address feminist concerns (see entry on feminist political philosophy). Ecofeminist political philosophy tends to expand these critiques to include ecologically informed visions for conceptualizing politics, political analyses, and the nature of democracy.
+Feminist political philosophy critiques ways in which traditional understandings of the political world, including the nature of the public sphere, freedom, democracy, political speech, solidarity, and participation, fail to adequately address feminist concerns (see entry on [feminist political philosophy](../f/feminism-political.md)). Ecofeminist political philosophy tends to expand these critiques to include ecologically informed visions for conceptualizing politics, political analyses, and the nature of democracy.
 
 During the 1980s, women's activism in a variety of social movements—the environmental, peace, animal liberation, and environmental justice movements—came together and a new form of activism emerged, *ecofeminist* political activism. By the 1990s, this political activism had given rise to a diversity of ecofeminisms: liberal, Marxist, socialist, radical, cultural/spiritual, and social ecofeminisms. These different ecofeminisms are mentioned here because each is grounded in a different ecofeminist political perspective—liberalism, Marxism, socialism, radical feminism, indigenous and spiritual politics, anarchism, and social ecology. And each political perspective provides a different answer to questions about the nature of ecofeminist activism, green politics, and ecofeminism political philosophy.
 
@@ -177,7 +178,7 @@ A fourth theme is that ecofeminist ethics makes no attempt to provide an “obje
 
 These themes provide a general characterization of ecofeminist ethics. Consider now three kinds of positions in ecofeminist ethics that have not yet been addressed: care-focused ethics, environmental virtue ethics, and environmental justice ethics. Of these, the most widely defended positions in ecofeminist ethics are care-focused ethics (see, for example, Adams and Donovan 2008; Gruen 2011; Kheel 2007; Warren 2000)[^adams-2008][^gruen-2011][^kheel-2007][^warren-2000].
 
-Ecofeminist care-focused ethics hails back to the work of Carol Gilligan (1982)[^gilligan-1982]; it often revolves around “the justice versus care debate” (see the section on care-focused approaches in the entry on feminist ethics). That debate was about two different perspectives: the “justice perspective” of canonical ethics, which emphasized individual rights and duties and appealed to universalizable rules (or principles), ascertainable through reason, for a morally assessment of human conduct; and the “care perspective”, which emphasizes such values as care and empathy that are neither reducible to individual rights or duties nor ascertained through appeal to ahistorical rules or principles.
+Ecofeminist care-focused ethics hails back to the work of Carol Gilligan (1982)[^gilligan-1982]; it often revolves around “the justice versus care debate” (see the section on care-focused approaches in the entry on [feminist ethics](../f/feminism-ethics.md)). That debate was about two different perspectives: the “justice perspective” of canonical ethics, which emphasized individual rights and duties and appealed to universalizable rules (or principles), ascertainable through reason, for a morally assessment of human conduct; and the “care perspective”, which emphasizes such values as care and empathy that are neither reducible to individual rights or duties nor ascertained through appeal to ahistorical rules or principles.
 
 As ecofeminist care-focused ethics matured, it included a defense of care and empathy as “moral emotions” that are necessary to ethics, ethical-decision making, and ethical conduct. It drew on the emerging body of research on “emotional intelligence”—a form of intelligence that is different from but connected to reason or “rational intelligence”—by cognitive psychologists, neuroscientists, and neurosurgeons (e.g., Daniel Goleman 1995)[^goleman-1995]. According to this research, “The intellect (rational mind) simply cannot work effectively without emotional intelligence” (Goleman 1995: 28)[^goleman-1995]. What we do and ought to do in life is determined by both. This research provides scientific evidence that those who are unable to empathize or care (e.g., because of damage to the part of the brain—the amygdala—where care and empathy reside) do not simply engage in bad ethical reasoning; they do not engage in ethical reasoning at all.
 
@@ -193,41 +194,41 @@ The scholarship in feminist environmental philosophy is expanding in a variety o
 
 Some theoretical perspectives within feminist environmental philosophy (not mentioned before in this essay) that are emerging are:
 
-- ecofeminism as embodied materialism (Mellor 2005)[^mellor-2005]
-- ecofeminist phenomenology (Glazebrook 2008)[^glazebrook-2008]
-- ecofeminist pragmatism (Mary Jo Deegan and Christopher Podeschi 2001)[^deegan-2001]
-- ecofeminist process philosophy (Christ 2006)[^christ-2006]
-- queer ecofeminism (Gaard 1998; Wendy Lynn Lee and Laura Dow 2001; Sandilands 1997; Catriona Mortimer-Sandilands and Bruce Erickson 2010)[^gaard-1998][^lee-2001][^mortimer-sandilands-2010][^sandilands-1997]
+* ecofeminism as embodied materialism (Mellor 2005)[^mellor-2005]
+* ecofeminist phenomenology (Glazebrook 2008)[^glazebrook-2008]
+* ecofeminist pragmatism (Mary Jo Deegan and Christopher Podeschi 2001)[^deegan-2001]
+* ecofeminist process philosophy (Christ 2006)[^christ-2006]
+* queer ecofeminism (Gaard 1998; Wendy Lynn Lee and Laura Dow 2001; Sandilands 1997; Catriona Mortimer-Sandilands and Bruce Erickson 2010)[^gaard-1998][^lee-2001][^mortimer-sandilands-2010][^sandilands-1997]
 
 The diversity of topics or areas of research for which an ecofeminist (or, feminist environmental) philosophical perspective is provided include the following:
 
-- business (Chris Crittenden 2000)[^crittenden-2000]
-- children and educational systems (Ruthanne Kurth-Schai 1997)[^kurth-schai-1997]
-- cities and the urban environment (Catherine Gardner 1999)[^gardner-1999]
-- cloning and homophobia (Victoria Davion 2006)[^davion-2006]
-- death (Ophelia Selam 2006)[^selam-2006]
-- the digital environment (Julia Romberger 2004)[^romberger-2004]
-- ecology (Warren 1987, 2000; Warren and Jim Cheney 1991)[^warren-1987][^warren-2000][^warren-1991]
-- environmental jurisprudence (Mallory 1999)[^mallory-1999]
-- environmentally related consumption (Susan Dobscha 1993)[^dobscha-1993]
-- globalization (Heather Eaton 2000)[^eaton-2000]
-- marketing (Pierre McDonagh and Andrea Prothero 1997)[^mcdonagh-1997]
-- rhetoric (Daniel Vakoch 2011)[^vakoch-2011]
-- sustainability and eco-sufficiency (Salleh 2009)[^salleh-2009]
-- teaching literacy (Donald McAndrew 1996)
-- wheelchairs and disability (Alison Kafer 2005)[^kafer-2005]
-- work and leisure (Karen Fox 1997, Sessions 1997)[^fox-1997][^sessions-1997]
+* business (Chris Crittenden 2000)[^crittenden-2000]
+* children and educational systems (Ruthanne Kurth-Schai 1997)[^kurth-schai-1997]
+* cities and the urban environment (Catherine Gardner 1999)[^gardner-1999]
+* cloning and homophobia (Victoria Davion 2006)[^davion-2006]
+* death (Ophelia Selam 2006)[^selam-2006]
+* the digital environment (Julia Romberger 2004)[^romberger-2004]
+* ecology (Warren 1987, 2000; Warren and Jim Cheney 1991)[^warren-1987][^warren-2000][^warren-1991]
+* environmental jurisprudence (Mallory 1999)[^mallory-1999]
+* environmentally related consumption (Susan Dobscha 1993)[^dobscha-1993]
+* globalization (Heather Eaton 2000)[^eaton-2000]
+* marketing (Pierre McDonagh and Andrea Prothero 1997)[^mcdonagh-1997]
+* rhetoric (Daniel Vakoch 2011)[^vakoch-2011]
+* sustainability and eco-sufficiency (Salleh 2009)[^salleh-2009]
+* teaching literacy (Donald McAndrew 1996)
+* wheelchairs and disability (Alison Kafer 2005)[^kafer-2005]
+* work and leisure (Karen Fox 1997, Sessions 1997)[^fox-1997][^sessions-1997]
 
 The evolving scholarship also provides unique feminist environmental philosophical perspectives on many historical figures:
 
-- Theodor Adorno (D. Bruce Martin 2006 )[^martin-2006]
-- Alfred North Whitehead (Carol Christ 2006)[^christ-2006]
-- Charlotte Perkins Gilman (Deegan and Podeschi 2001)[^deegan-2001]
-- Immanuel Kant (Wendy Wilson 1997)[^wilson-1997]
-- Ludwig Wittgenstein (Wendy Lee-Lampshire 1996, 1997)[^lee-lampshire-1996][^lee-lampshire-1997]
-- Martin Heidegger (Glazebrook 2001)[^glazebrook-2001]
-- Mary Wollstonecraft (Sylvia Bowerbank 2003; Karen Green 1994)[^bowerbank-2003][^green-1994]
-- Sigmund Freud (Green 1994)[^green-1994]
+* Theodor Adorno (D. Bruce Martin 2006 )[^martin-2006]
+* Alfred North Whitehead (Carol Christ 2006)[^christ-2006]
+* Charlotte Perkins Gilman (Deegan and Podeschi 2001)[^deegan-2001]
+* Immanuel Kant (Wendy Wilson 1997)[^wilson-1997]
+* Ludwig Wittgenstein (Wendy Lee-Lampshire 1996, 1997)[^lee-lampshire-1996][^lee-lampshire-1997]
+* Martin Heidegger (Glazebrook 2001)[^glazebrook-2001]
+* Mary Wollstonecraft (Sylvia Bowerbank 2003; Karen Green 1994)[^bowerbank-2003][^green-1994]
+* Sigmund Freud (Green 1994)[^green-1994]
 
 This sampling of new or evolving perspectives in feminist environmental philosophy illustrates that feminist environmental philosophy is an expanding field of scholarship—one rich with possibilities of new ways of thinking about women, animals, and nature.
 
@@ -237,21 +238,17 @@ This sampling of new or evolving perspectives in feminist environmental philosop
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-environmental). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-environmental/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-environmental&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/feminism-environmental/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-environmental" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-environmental/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-environmental&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/feminism-environmental/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ecofeminism Bibliography](http://richardtwine.com/ecofem/ecofembiblio.html), by Richard Twine.
-- [Ecofeminist Resources](http://www.ecofeminism.net/)
-- [Environmental Feminism](http://www.cddc.vt.edu/feminism/env.html), Virginia Tech
+* [Ecofeminism Bibliography](http://richardtwine.com/ecofem/ecofembiblio.html), by Richard Twine.
+* [Ecofeminist Resources](http://www.ecofeminism.net/)
+* [Environmental Feminism](http://www.cddc.vt.edu/feminism/env.html), Virginia Tech
 
 ## Related Entries
 
-animals: moral status of | ethics: environmental | ethics: virtue | feminist philosophy, approaches: continental philosophy | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, interventions: ethics | feminist philosophy, interventions: political philosophy | feminist philosophy, topics: perspectives on class and work | feminist philosophy, topics: perspectives on the self | justice: as a virtue
+[animals: moral status of](../m/moral-animal.md) | [ethics: environmental](../e/ethics-environmental.md) | [ethics: virtue](../e/ethics-virtue.md) | [feminist philosophy, approaches: continental philosophy](../f/femapproach-continental.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: political philosophy](../f/feminism-political.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [justice: as a virtue](../j/justice-virtue.md)
 
 [^adams-1990]: Adams, C., 1990, *The Sexual Politics of Meat: A Feminist-Vegetarian Critical Theory*, New York: Continuum.
 

@@ -1,4 +1,5 @@
 # The Epistemic Basing Relation
+
 **First published Thu Oct 31, 2002; substantive revision Mon Mar 16, 2026**
 
 *Korcz, Keith Allen*
@@ -17,7 +18,7 @@ Causal theories of the basing relation hold that for a belief to be based on a r
 
 Paul Moser offers the following example of a causal theory of the basing relation for propositional reasons (Moser, 1989, p. 157)[^moser-1989]:
 
-> *S*’s believing or assenting to *P* is based on his justifying propositional reason *Q* =_{df} *S*’s believing or assenting to *P* is causally sustained in a nondeviant manner by his believing or assenting to *Q*, and by his associating *P* and *Q*.
+> *S*’s believing or assenting to *P* is based on his justifying propositional reason *Q* =<sub>df</sub> *S*’s believing or assenting to *P* is causally sustained in a nondeviant manner by his believing or assenting to *Q*, and by his associating *P* and *Q*.
 
 Moser limits this account of the basing relation to instances of inferential knowledge, unlike the more general characterization of the basing relation given above.
 
@@ -25,7 +26,7 @@ A belief is causally sustained by a reason when the reason maintains the belief,
 
 Moser defines the appropriate occurrent association relation as follows (Moser 1989, pp. 141–142)[^moser-1989]:
 
-> *S* occurrently satisfies an association relation between *E* and *P* =_{df} (i) *S* has a *de re* awareness of *E*’s supporting *P*, and (ii) as a nondeviant result of this awareness, *S* is in a dispositional state whereby if he were to focus his attention only on his evidence for *P* (while all else remained the same), he would focus his attention on *E*.
+> *S* occurrently satisfies an association relation between *E* and *P* =<sub>df</sub> (i) *S* has a *de re* awareness of *E*’s supporting *P*, and (ii) as a nondeviant result of this awareness, *S* is in a dispositional state whereby if he were to focus his attention only on his evidence for *P* (while all else remained the same), he would focus his attention on *E*.
 
 The association relation may also be non-occurrent and the belief still justified by the reason in question. In this case, condition (i) will have been satisfied in the past and the dispositional state described in condition (ii) will still be present. The “*de re* awareness” is a non-propositional, direct awareness of *E*’s supporting *P*. This is the sort of awareness one might have of being thirsty or cold before thinking “I’m thirsty” or “I’m cold”. This awareness is non-propositional in that you need not put it into words in order to have it, and it is direct in the sense that no sensation state (mental image, sense datum) need come between being thirsty and being aware of one’s thirst. By contrast, some have held that, for example, our awareness that there is a table in the room is indirect in that it is mediated by a sensation state (mental image, sense-datum) which represents the table.
 
@@ -94,7 +95,7 @@ It’s important to note that a potential reason will not pseudo-overdetermine a
 
 Swain’s theory of the basing relation counts pseudo-overdeterminants of a belief as reasons upon which a belief is based, as we can see from the definition of the basing relation Swain offers (Swain 1981, p. 74 and pp. 86–87)[^swain-1981][^note-7]:
 
-> (DB) *S*’s belief that *h* is based upon the set of causal reasons *R* at a time *t* =*_{df}*
+> (DB) *S*’s belief that *h* is based upon the set of causal reasons *R* at a time *t* =*<sub>df</sub>*
 >
 > 1. *S* believes that *h* at *t*; and
 > 2. For every member *rⱼ* of *R*, there is some time *tₙ* (which may be identical with or earlier than *t*) such that
@@ -190,20 +191,16 @@ Finally, novel arguments for various forms of skepticism about justification can
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=basing-epistemic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/basing-epistemic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=basing-epistemic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/basing-epistemic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=basing-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/basing-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=basing-epistemic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/basing-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*The Epistemology Research Guide*](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), Subject Index, contains a section on the basing relation.
-- [*PhilPapers* ](https://philpapers.org/browse/the-basing-relation) contains a section on the basing relation.
+* [*The Epistemology Research Guide*](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), Subject Index, contains a section on the basing relation.
+* [*PhilPapers* ](https://philpapers.org/browse/the-basing-relation) contains a section on the basing relation.
 
 ## Related Entries
 
-epistemology | justification, epistemic: foundationalist theories of | justification, epistemic: internalist vs. externalist conceptions of | knowledge: analysis of
+[epistemology](../e/epistemology.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md)
 
 ## Notes（原文脚注）
 

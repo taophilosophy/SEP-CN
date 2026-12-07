@@ -2,14 +2,14 @@
 
 > （《consciousness-temporal》词条补充材料，源：plato.stanford.edu/entries/consciousness-temporal/specious-present.html）
 
-#### Supplement to Temporal Consciousness
+## Supplement to Temporal Consciousness
 
 ## The Specious Present: Further Issues
 
-- 1. Durations and Distinctions
-- 2. Estimating the Duration of the Specious Present
-- 3. Motion Perception
-- 4. James on the Specious Present
+* 1\. Durations and Distinctions
+* 2\. Estimating the Duration of the Specious Present
+* 3\. Motion Perception
+* 4\. James on the Specious Present
 
 ### 1. Durations and Distinctions
 
@@ -167,7 +167,6 @@ In any event, in the chapter of *A Pluralistic Universe* devoted to Bergson’s 
 > Take its continuity as an example. Terms like A and C appear to be connected by intermediaries, by B for example.… Imagine a heavy log which takes two men to carry it. First A and B take it. Then C takes hold and A drops off; then D takes hold and B drops off, so that C and D now bear it; and so on. The log meanwhile never drops, and keeps its sameness throughout the journey. Even so it is with all our experiences. Their changes are not complete annihilations followed by complete creations of something absolutely novel. There is partial decay and partial growth, and all the while a nucleus of relative constancy from which what decays drops off, and which takes into itself whatever is grafted on …. (1909: 257–8)
 
 In his discussion of time perception in the *Principles* twenty years earlier James gave a prominent place to the retentional-style models of Wundt and Ward. Since in *A Pluralistic Universe* there is no trace of these at all, it is by no means impossible that, thanks in part to Bergson’s influence, James had moved in an extensional direction.
-
 
 ## Notes（原文脚注，引自主文）
 

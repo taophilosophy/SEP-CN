@@ -1,4 +1,5 @@
 # Jean Baudrillard
+
 **First published Fri Apr 22, 2005; substantive revision Wed Dec 18, 2019**
 
 *Kellner, Douglas*
@@ -116,7 +117,7 @@ In *Fatal Strategies* and succeeding writings, the object dominates or “defeat
 In these works, Baudrillard seems to be taking his theory into the realm of metaphysics, but it is a specific type of metaphysics deeply inspired by the pataphysics developed by Alfred Jarry. For Jarry:
 
 > pataphysics is the science of the realm beyond metaphysics… It will study the laws which govern exceptions and will explain the universe supplementary to this one; or, less ambitiously, it will describe a universe which one can see — must see perhaps — instead of the traditional one…
-
+>
 > Definition: pataphysics is the science of imaginary solutions, which symbolically attributes the properties of objects, described by their virtuality, to their lineaments (Jarry 1963: 131)[^jarry-1963].
 
 Like the universe in Jarry’s *Ubu Roi*, *The Gestures and Opinions of Doctor Faustroll* (1969), and other literary texts — as well as in Jarry’s more theoretical explications of pataphysics — Baudrillard’s is a totally absurd universe where objects rule in mysterious ways, and people and events are governed by absurd and ultimately unknowable interconnections and predestination (The French playwright Eugene Ionesco is another good source of entry to this universe). Like Jarry’s pataphysics, Baudrillard’s universe is ruled by surprise, reversal, hallucination, blasphemy, obscenity, and a desire to shock and outrage.
@@ -217,22 +218,18 @@ Major Theoretical Works by Baudrillard:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=baudrillard). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/baudrillard/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=baudrillard&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/baudrillard/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=baudrillard" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/baudrillard/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=baudrillard&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/baudrillard/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Goldblatt, M., 2001, [America *wanted* Sept. 11.](http://www.nationalreview.com/article/220366/french-toast-mark-goldblatt), French Toast column, *National Review Online*, (December 13, 2001).
-- [Jean Baudrillard Bibliography](https://egs.edu/faculty/jean-baudrillard/bibliography), maintained at the European Graduate School.
-- [Postmodern Theory](https://pages.gseis.ucla.edu/faculty/kellner/pomo/index.html), maintained by Douglas Kellner (UCLA).
-- [Situationist International](http://library.nothingness.org/articles/SI/), maintained by A.H.S. Boy.
+* Goldblatt, M., 2001, [America *wanted* Sept. 11.](http://www.nationalreview.com/article/220366/french-toast-mark-goldblatt), French Toast column, *National Review Online*, (December 13, 2001).
+* [Jean Baudrillard Bibliography](https://egs.edu/faculty/jean-baudrillard/bibliography), maintained at the European Graduate School.
+* [Postmodern Theory](https://pages.gseis.ucla.edu/faculty/kellner/pomo/index.html), maintained by Douglas Kellner (UCLA).
+* [Situationist International](http://library.nothingness.org/articles/SI/), maintained by A.H.S. Boy.
 
 ## Related Entries
 
-critical theory | Marcuse, Herbert | Marx, Karl | postmodernism
+[critical theory](../c/critical-theory.md) | [Marcuse, Herbert](../m/marcuse.md) | [Marx, Karl](../m/marx.md) | [postmodernism](../p/postmodernism.md)
 
 ### Acknowledgments
 

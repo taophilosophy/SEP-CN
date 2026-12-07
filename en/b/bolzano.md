@@ -1,4 +1,5 @@
 # Bernard Bolzano
+
 **First published Thu Nov 8, 2007; substantive revision Tue Dec 11, 2018**
 
 *Morscher, Edgar*
@@ -285,7 +286,7 @@ What is primarily judged as obligatory or forbidden is not the act, but a willin
 Bolzano developed a particular logic for ought propositions which — without today’s formalism — comes already close to modern deontic logic in certain respects. The primitive form of an ought proposition is $[A$ — has — an ought of $X]$ or, more accurately, $[A$ — has — an ought to will to do $X]$ (WL II, 70; slightly different in RW I, 228). The concept [ought] is simple (WL II, 69, WL IV, 489), but its usage underlies certain principles stated explicitly by Bolzano:
 
 | (P1) | It is not the case that $(A$ ought to will to do $X$ and $A$ ought not to will to do $X)$. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------ |
 | (P2) | If $A$ ought to will to do $X$, then $A$ is permitted to will to do $X$. |
 | (P3) | If $A$ ought to will to do $X$ and $A$ ought to will to do $Y$, then $A$ ought to will to do $X$ and $Y$. |
 | (P4) | If $A$ ought to will to do $X$, then $A$ can will to do $X$. |
@@ -403,7 +404,7 @@ Bolzano had also effect upon some great figures of Bohemian cultural life such a
 In this bibliography the following abbreviations will be used:
 
 | [BGA] | *Bernard-Bolzano-Gesamtausgabe*, with a Roman numeral for the series and Arabic numerals for the volumes; if a volume consists of two or more parts, the reference to them will appear after a dash in Arabic numerals. The BGA is published by Friedrich Frommann Verlag–Günther Holzboog in Stuttgart-Bad Cannstatt. |
-| --- | --- |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [RW] | Bolzano 1834, with Roman numerals for the volumes and Arabic numerals for the pages of the original edition. |
 | [WL] | Bolzano 1837, with Roman numerals for the volumes and Arabic numerals for the pages of the original edition. |
 | [BBF] | *Beiträge zur Bolzano-Forschung*, 28 volumes so far. The BBF are published by Academia Verlag in Sankt Augustin and edited by Edgar Morscher and Otto Neumaier; from vol.23 on: edited by Winfried Löffler and Otto Neumaier. |
@@ -414,7 +415,7 @@ This bibliography is divided into two parts: Bolzano’s writings and Secondary 
 ### Bolzano’s Writings
 
 | (1804) | *Betrachtungen über einige Gegenstände der Elementargeometrie*, Prague:  Karl Barth; E: “Considerations on Some Objects of Elementary Geometry”, in Russ 2004, 25–81. |
-| --- | --- |
+| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | (1810) | *Beyträge zu einer begründeteren Darstellung der Mathematik. Erste Lieferung*, Prague: Caspar Widtmann; reprint: Darmstadt: Wissenschaftliche Buchgesellschaft, 1974; E: “Contributions to a Better-Grounded Presentation of Mathematics”, in Russ 2004, 83–137. |
 | (1813) | *Erbauungsreden für Akademiker*, Prague: Caspar Widtmann; BGA I, 2; 2nd improved and enlarged edition: Sulzbach: J. E. v. Seidel, 1839. |
 | (1817) | *Rein analytischer Beweis des Lehrsatzes, dass zwischen je zwey Werthen, die ein entgegengesetztes Resultat gewähren, wenigstens eine reelle Wurzel der Gleichung liege*, Prague: Gottlieb Haase; reprints: 1894 and 1905; E: “Purely Analytic Proof of the Theorem that between any two Values, which give Results of Opposite Sign, there lies at least one real Root of the Equation”, in Russ 2004, 251–277. |
@@ -454,22 +455,18 @@ This bibliography is divided into two parts: Bolzano’s writings and Secondary 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bolzano). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bolzano/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bolzano&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/bolzano/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bolzano" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bolzano/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bolzano&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/bolzano/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bernard-Bolzano-Gesamtausgabe](http://www.frommann-holzboog.de/editionen/20), frommann-holzboog.
-- [Beiträge zur Bolzano-Forschung](http://www.academia-verlag.de/titel/serie/serie_Beitraege_zur_Bolzano-Forschung.htm), Academia Verlag.
-- [Bolzano in Prague](https://bernardbolzano.org), edited by Steve Russ and Elías Fuentes Guillén.
-- [Bernard Bolzano Page](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/), Mac Tutor History of Mathematics archive, University of St. Andrews.
+* [Bernard-Bolzano-Gesamtausgabe](http://www.frommann-holzboog.de/editionen/20), frommann-holzboog.
+* [Beiträge zur Bolzano-Forschung](http://www.academia-verlag.de/titel/serie/serie_Beitraege_zur_Bolzano-Forschung.htm), Academia Verlag.
+* [Bolzano in Prague](https://bernardbolzano.org), edited by Steve Russ and Elías Fuentes Guillén.
+* [Bernard Bolzano Page](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/), Mac Tutor History of Mathematics archive, University of St. Andrews.
 
 ## Related Entries
 
-analysis | Bolzano, Bernard: logic | Frege, Gottlob | Husserl, Edmund | logical consequence | logical truth | model theory | phenomenology | propositions | set theory | set theory: early development
+[analysis](../a/analysis.md) | [Bolzano, Bernard: logic](../b/bolzano-logic.md) | [Frege, Gottlob](../f/frege.md) | [Husserl, Edmund](../h/husserl.md) | [logical consequence](../l/logical-consequence.md) | [logical truth](../l/logical-truth.md) | [model theory](../m/model-theory.md) | [phenomenology](../p/phenomenology.md) | [propositions](../p/propositions.md) | [set theory](../s/set-theory.md) | [set theory: early development](../s/settheory-early.md)
 
 ### Acknowledgments
 

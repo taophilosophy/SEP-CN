@@ -1,4 +1,5 @@
 # Fitch’s Paradox of Knowability
+
 **First published Mon Oct 7, 2002; substantive revision Wed May 7, 2025**
 
 *Brogaard, Berit, Salerno, Joe*
@@ -195,7 +196,7 @@ For these reasons an appeal to intuitionist logic, by itself, is generally taken
 
 Another challenge to the logic of Fitch’s paradox is mentioned in Routley (1981)[^routley-1981] and defended by Beall (2000)[^beall-2000]. The thought is that the correct logic of knowability is paraconsistent. In a paraconsistent logic contradictions do not trivialize a theory, because they do not ‘explode’. That is, in a paraconsistent logic the inference from $p \wedge \neg p$ to an arbitrary conclusion $r$ is not valid. Owing to this consideration some contradictions are permitted and thought to be possible.
 
-Beall contends that (1) Fitch’s proof turns on the assumption that, for all statements $p$, the contradiction $Kp \wedge \neg Kp$ is impossible and (2) we have independent evidence for thinking $Kp \wedge \neg Kp$, for some $p$. The independent evidence lies in the [paradox of the knower](https://plato.stanford.edu/entries/epistemic-paradoxes/#KnoPar) (not to be mistaken with the paradox of knowability). The relevant version of the knower paradox may be demonstrated by considering the following self-referential sentence:
+Beall contends that (1) Fitch’s proof turns on the assumption that, for all statements $p$, the contradiction $Kp \wedge \neg Kp$ is impossible and (2) we have independent evidence for thinking $Kp \wedge \neg Kp$, for some $p$. The independent evidence lies in the [paradox of the knower](../e/epistemic-paradoxes.md) (not to be mistaken with the paradox of knowability). The relevant version of the knower paradox may be demonstrated by considering the following self-referential sentence:
 
 $$\tag{\(k\)} k \text{ is unknown.} $$
 
@@ -387,22 +388,18 @@ Historical discussions, besides Salerno’s 2009b discussion of the original ref
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fitch-paradox). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fitch-paradox/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fitch-paradox&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fitch-paradox/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fitch-paradox" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fitch-paradox/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fitch-paradox&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fitch-paradox/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Archival Documentation Page](https://sites.google.com/site/knowability/archival) (Lists unpublished material between 1945 and 1963 on Fitch’s paradox)
-- [New Essays on the Knowability Paradox](https://sites.google.com/site/knowability/) (Contents Page)
+* [Archival Documentation Page](https://sites.google.com/site/knowability/archival) (Lists unpublished material between 1945 and 1963 on Fitch’s paradox)
+* [New Essays on the Knowability Paradox](https://sites.google.com/site/knowability/) (Contents Page)
 
 [Please contact the authors with other suggestions.]
 
 ## Related Entries
 
-logic: intuitionistic | logic: paraconsistent | realism | realism: challenges to metaphysical
+[logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [realism](../r/realism.md) | [realism: challenges to metaphysical](../r/realism-sem-challenge.md)
 
 [^alexander-2013]: Alexander, S., 2013. “An Axiomatic Version of Fitch’s Paradox,” *Synthese*, 190: 2015–2020.
 

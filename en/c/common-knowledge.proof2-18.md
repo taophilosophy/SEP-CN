@@ -2,7 +2,7 @@
 
 > （《common-knowledge》词条补充材料，源：plato.stanford.edu/entries/common-knowledge/proof2-18.html）
 
-#### Supplement to Common Knowledge
+## Supplement to Common Knowledge
 
 ## Proof of Proposition 2.18
 

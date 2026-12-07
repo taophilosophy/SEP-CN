@@ -1,4 +1,5 @@
 # Causation in the Law
+
 **First published Thu Oct 3, 2019; substantive revision Sun Feb 4, 2024**
 
 *Moore, Michael*
@@ -317,20 +318,16 @@ To decide which version of this relation is the correct one, one has to adjudica
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-law). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/causation-law/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=causation-law&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/causation-law/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-law" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-law/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-law&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-law/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Honoré, Tony, and John Gardner, “Causation in the Law,” *Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/causation-law/](https://plato.stanford.edu/archives/fall2019/entries/causation-law/)>. [This was the previous entry on Causation in the Law in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-law).]
-- [Rethinking Actual Causation in Tort Law](https://harvardlawreview.org/2017/06/rethinking-actual-causation-in-tort-law/), 130 Harvard Law Review 2163, June 10, 2017.
+* Honoré, Tony, and John Gardner, “Causation in the Law,” *Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/causation-law/](../c/causation-law.md)>. [This was the previous entry on Causation in the Law in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-law).]
+* [Rethinking Actual Causation in Tort Law](https://harvardlawreview.org/2017/06/rethinking-actual-causation-in-tort-law/), 130 Harvard Law Review 2163, June 10, 2017.
 
 ## Related Entries
 
-causation: counterfactual theories of | causation: probabilistic | causation: the metaphysics of | jurisprudence, experimental | moral responsibility | risk
+[causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [jurisprudence, experimental](../e/experimental-jurisprudence.md) | [moral responsibility](../m/moral-responsibility.md) | [risk](../r/risk.md)
 
 ### Acknowledgments
 

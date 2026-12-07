@@ -2,18 +2,18 @@
 
 > （《analysis》词条补充材料，源：plato.stanford.edu/entries/analysis/s4.html）
 
-#### Supplement to Analysis
+## Supplement to Analysis
 
 ## Early Modern Conceptions of Analysis
 
-- 1. Introduction
-- 2. Descartes and Analytic Geometry
-- 3. British Empiricism
-- 4. Leibniz
-- 5. Kant
-- 6. Indian Analytic Philosophy
-- 7. Dai Zhen and Chinese Philological Analysis
-- 8. Conclusion
+* 1\. Introduction
+* 2\. Descartes and Analytic Geometry
+* 3\. British Empiricism
+* 4\. Leibniz
+* 5\. Kant
+* 6\. Indian Analytic Philosophy
+* 7\. Dai Zhen and Chinese Philological Analysis
+* 8\. Conclusion
 
 ### 1. Introduction
 
@@ -45,12 +45,7 @@ Annotated Bibliography, §4.3
 
 Leibniz occupies a pivotal point in the history of conceptions of analysis. Well versed in both classical and modern thought, at the forefront of both mathematics and philosophy, he provided a grand synthesis of existing conceptions of analysis and at the same time paved the way for the dominance of the decompositional conception in European philosophy. The key to all of this is what can be called his *containment principle*. In a letter to Arnauld, he writes: “in every affirmative true proposition, necessary or contingent, universal or singular, the notion of the predicate is contained in some way in that of the subject, *praedicatum inest subjecto*. Or else I do not know what truth is.” (*PW*, 62; cf. *PT*, 87–8 {Quotation}.) If this containment of the predicate in the subject could then be made explicit, according to Leibniz, a proof of the proposition could thereby be achieved. Proof thus proceeds by *analysing* the subject, the aim being to reduce the proposition to what Leibniz calls an ‘identity’—by successive applications of the rule of ‘substitution of equivalents’, utilizing an appropriate definition. A proposition expresses an identity, in Leibniz’s terminology, if the predicate is explicitly either identical with or included in the subject (cf. *PT*, 87–8 {Quotation}). The following proof of ‘4 = 2 + 2’ illustrates the procedure (cf. Leibniz *NE*, IV, vii, 10):
 
-> | (a) | 4 = 2 + 2 |   |
-> | --- | --- | --- |
-> | (b) | 3 + 1 = 2 + 2 | (by the definition ‘4 = 3 + 1’) |
-> | (c) | (2 + 1) + 1 = 2 + 2 | (by the definition ‘3 = 2 + 1’) |
-> | (d) | 2 + (1 + 1) = 2 + 2 | (by associativity) |
-> | (e) | 2 + 2 = 2 + 2 | (by the definition ‘2 = 1 + 1’) |
+> <table> <tbody> <tr> <td>(a)</td> <td>4 = 2 + 2</td> <td>&nbsp;</td> </tr> <tr> <td>(b)</td> <td>3 + 1 = 2 + 2</td> <td>(by the definition &lsquo;4 = 3 + 1&rsquo;)</td> </tr> <tr> <td>(c)</td> <td>(2 + 1) + 1 = 2 + 2</td> <td>(by the definition &lsquo;3 = 2 + 1&rsquo;)</td> </tr> <tr> <td>(d)</td> <td>2 + (1 + 1) = 2 + 2</td> <td>(by associativity)</td> </tr> <tr> <td>(e)</td> <td>2 + 2 = 2 + 2</td> <td>(by the definition &lsquo;2 = 1 + 1&rsquo;)</td> </tr> </tbody> </table>
 
 The final line of the proof is an ‘identity’ in Leibniz’s sense, and the important point about an identity is that it is ‘self-evident’ or ‘known through itself’, i.e., can be simply ‘seen’ to be true (cf. Leibniz *PW*, 15; *LP*, 62). It would be tempting to talk here of identities being ‘intuited’ as true, but Leibniz tends to use the word ‘intuition’ for the immediate grasp of the *content* of a concept (cf. *MKTI*, 23–7), whereas the point about knowing the truth of identities is that we can do so without grasping the content of any of the terms. To the extent that we can still judge that such a proposition is true, our knowledge is what Leibniz calls ‘blind’ or ‘symbolic’ rather than ‘intuitive’ (ibid., 25).
 
@@ -66,13 +61,13 @@ The decompositional conception of analysis, as applied to concepts, reached its 
 
 As the ‘Introduction’ to the *Critique* shows (A6–7/B10–11), the decompositional conception of analysis lies at the base of Kant’s distinction between analytic and synthetic judgements. We can formulate Kant’s ‘official’ criterion for analyticity as follows:
 
-> (AN_{O}) A true judgement of the form ‘*A* is *B*’ is *analytic* if and only if the predicate *B* is contained in the subject *A*.
+> (AN<sub>O</sub>) A true judgement of the form ‘*A* is *B*’ is *analytic* if and only if the predicate *B* is contained in the subject *A*.
 
 The problem with this criterion, though, or at least, with the way that Kant glosses it, is obvious. For who is the judge of whether a predicate is or is not ‘contained’—however ‘covertly’—in the subject? According to Leibniz, for example, all truths, even contingent ones, are ‘analytic’: it is just that, in the case of a contingent truth, only God can know what is ‘covertly contained’ in the subject, i.e., know its analysis. Kant’s talk of the connection between subject and predicate in analytic judgements being ‘thought through identity’, however, suggests a more objective criterion—a logical rather than phenomenological one. This is made more explicit later on in the *Critique*, when Kant specifies the principle of contradiction as ‘the highest principle of all analytic judgements’ (A150–1/B189–91). The alternative criterion can be formulated thus:
 
-> (AN_{L}) A true judgement of the form ‘*A* is *B*’ is *analytic* if and only if its negation ‘*A* is not *B*’ is self-contradictory.
+> (AN<sub>L</sub>) A true judgement of the form ‘*A* is *B*’ is *analytic* if and only if its negation ‘*A* is not *B*’ is self-contradictory.
 
-However, in anything other than trivial cases (such as Leibnizian ‘identities’), it will still require ‘analysis’ to show that ‘*A* is not *B*’ is self-contradictory, and for any given step of ‘analysis’, it seems that we would still have to rely on what is ‘thought’ in the relevant concept. So it is not clear that (AN_{L}) is an improvement within Kant’s system.
+However, in anything other than trivial cases (such as Leibnizian ‘identities’), it will still require ‘analysis’ to show that ‘*A* is not *B*’ is self-contradictory, and for any given step of ‘analysis’, it seems that we would still have to rely on what is ‘thought’ in the relevant concept. So it is not clear that (AN<sub>L</sub>) is an improvement within Kant’s system.
 
 Whatever criterion we might offer to capture Kant’s notion of analyticity of judgements, the fundamental point of contrast between ‘analytic’ and ‘synthetic’ judgements, rooted in the decompositional conception of analysis, lies in the former merely ‘clarifying’ and the latter ‘extending’ our knowledge. It was for this reason that Kant regarded mathematical propositions as synthetic, since he was convinced—rightly—that mathematics advances our knowledge. This is made clear in chapter 1 of the ‘Transcendental Doctrine of Method’ (*CPR*, A716–7/B744–5), where Kant argues that no amount of ‘analysis’ of the concept of a triangle will enable a philosopher to show that the sum of the angles of a triangle equals two right angles {Quotation}. It takes a geometer to demonstrate this, by actually constructing the triangle and drawing appropriate auxiliary lines (as Euclid does in I, 32 of the *Elements*). Kant writes that “To *construct* a concept means to exhibit *a priori* the intuition corresponding to it” (A713/B741); and such ‘intuition’ is also needed in constructing the auxiliary lines. According to Kant, then, the whole process is one of *synthesis*. ‘Analysis’, with respect to concepts, is left with such a small role to play that it is not surprising that it is condemned as useless.
 
@@ -82,9 +77,9 @@ Annotated Bibliography, §4.5
 
 ### 6. Indian Analytic Philosophy
 
-A strong case can be made that ‘analytic’ philosophy, in a sense that would be recognized today, developed in India several centuries before it did in Europe. The case for this was built up by the pioneering work of Bimal Krishna Matilal (1986, 1990, 1998a, 2001, 2005), in work dating back to the 1960s, and stated explicitly and powerfully by Jonardon Ganeri in his entry on Analytic Philosophy in Early Modern India (see also Ganeri 1999, 2001b, 2011). {Quotation}} The focus here is on the forms of analysis involved that justify calling this Indian tradition ‘analytic’ in the modern sense.
+A strong case can be made that ‘analytic’ philosophy, in a sense that would be recognized today, developed in India several centuries before it did in Europe. The case for this was built up by the pioneering work of Bimal Krishna Matilal (1986, 1990, 1998a, 2001, 2005), in work dating back to the 1960s, and stated explicitly and powerfully by Jonardon Ganeri in his entry on [Analytic Philosophy in Early Modern India](../e/early-modern-india.md) (see also Ganeri 1999, 2001b, 2011). {Quotation}} The focus here is on the forms of analysis involved that justify calling this Indian tradition ‘analytic’ in the modern sense.
 
-The founding text of (early modern) Indian analytic philosophy was Gaṅgeśa’s *Jewel of Reflection on the Truth* (*Tattvacintāmaṇi*), dating from the early fourteenth century, which defended the ideas of the early Nyāya school from the sceptical attacks of the Buddhist epistemologists, and hence became known as the Navya-Nyāya or new Nyāya school. The ideas were elaborated by successive thinkers over the next four centuries, most notably, by Raghunātha, Jagadīśa, and Gadādhara. An exposition of Gadādhara’s views was given in Annambhaṭṭa’s *The Manual of Reason* (*Tarkasaṃgraha*), on which Ganeri primarily bases his account in Analytic Philosophy in Early Modern India. The eleven topics that Ganeri discusses would all be recognized by any analytic philosopher today as central to their own concerns: the theory of categories and definition; physical substance; space, time and motion; selves; philosophical psychology; causation; perception; logical inference; meaning and understanding; universals; ontology. Concepts are explicitly defined, tested, and refined; positions are carefully formulated, with increasingly technical language, and objections raised and answered, as appropriate; and there is a strong sense of aiming for ‘truth’, as reflected in the very title of Gaṅgeśa’s founding text.
+The founding text of (early modern) Indian analytic philosophy was Gaṅgeśa’s *Jewel of Reflection on the Truth* (*Tattvacintāmaṇi*), dating from the early fourteenth century, which defended the ideas of the early Nyāya school from the sceptical attacks of the Buddhist epistemologists, and hence became known as the Navya-Nyāya or new Nyāya school. The ideas were elaborated by successive thinkers over the next four centuries, most notably, by Raghunātha, Jagadīśa, and Gadādhara. An exposition of Gadādhara’s views was given in Annambhaṭṭa’s *The Manual of Reason* (*Tarkasaṃgraha*), on which Ganeri primarily bases his account in [Analytic Philosophy in Early Modern India](../e/early-modern-india.md). The eleven topics that Ganeri discusses would all be recognized by any analytic philosopher today as central to their own concerns: the theory of categories and definition; physical substance; space, time and motion; selves; philosophical psychology; causation; perception; logical inference; meaning and understanding; universals; ontology. Concepts are explicitly defined, tested, and refined; positions are carefully formulated, with increasingly technical language, and objections raised and answered, as appropriate; and there is a strong sense of aiming for ‘truth’, as reflected in the very title of Gaṅgeśa’s founding text.
 
 Gaṅgeśa’s aim was to defend the fundamental claim of the Nyāya school that the ‘highest good’ is reached when we understand the nature of good reasoning and the sources of knowledge, as famously stated in the opening of the *Nyāya-sūtra*. {Quotation} A natural way to proceed would be to identify the things we know and then investigate how we came to know them. But this presupposes that we can identify the things we know, which is precisely what is at issue, as the (Buddhist) sceptics had pressed against the Nyāya school. And if we retreat to a more modest position, that we merely need to identify true beliefs, then the sceptical question still arises as to how we can distinguish between true and false beliefs. A range of views were developed in response to these fundamental questions, views that became increasingly sophisticated as the debate proceeded (for discussion, see Ganeri 2011, Part III). The comparison between this debate and the ongoing debate about defining knowledge in modern (Western) analytic philosophy is striking. Analysis as seeking to define a concept by formulating necessary and sufficient conditions, testing any candidate definition by examples and counterexamples, and revising accordingly, is as basic to Indian epistemology as it is to analytic epistemology today.
 
@@ -120,7 +115,7 @@ Annotated Bibliography, §4.6
 
 The early modern period in China—or in Chinese terms, the (late) Ming dynasty (1368–1644) and first half of the Qing dynasty (1644–1911)—was a period in which Song-Ming Neo-Confucianism gave way to a more philological Confucianism grounded in textual scholarship or ‘evidential research’ (*kǎozhèng* 考證). The moral metaphysics, as Mou Zong-san had called it, of Song-Ming Confucianism was criticized for adopting too metaphysical a conception of *lǐ* (理), separating moral principles from natural human feelings and desires, and relying too much on subjective introspection. Key critics were Huang Zongxi (黃宗羲 1610–1695), Gu Yanwu (顧炎武 1613–82), Wang Fuzhi (王夫之 1619–92), and Dai Zhen (戴震 1723–77). The focus here is on Dai, who best exemplified the philological turn in Confucianism in his main work, *An Evidential Commentary on the Meanings of Terms in the Mengzi*, finished a year before he died.
 
-In his entry on Qing Philosophy, Ng distinguishes four ‘dominant modes, or ideal-types’ of Qing philosophy: vitalism, historicism, utilitarianism, and intellectualism. The first and third, especially, characterize *kǎozhèng* philosophy, historicism in its concern with uncovering the meaning of past human ideas and actions in all their context-dependent contingency and particularity, and intellectualism in its emphasis on close textual reading of the ancient classics, informed by centuries of commentaries. These two modes certainly characterize Dai Zhen’s philosophy.
+In his entry on [Qing Philosophy](../q/qing-philosophy.md), Ng distinguishes four ‘dominant modes, or ideal-types’ of Qing philosophy: vitalism, historicism, utilitarianism, and intellectualism. The first and third, especially, characterize *kǎozhèng* philosophy, historicism in its concern with uncovering the meaning of past human ideas and actions in all their context-dependent contingency and particularity, and intellectualism in its emphasis on close textual reading of the ancient classics, informed by centuries of commentaries. These two modes certainly characterize Dai Zhen’s philosophy.
 
 Dai’s main objection to Song-Ming Confucianism concerns their divergence, as he sees it, from the original Confucianism of Kongzi and Mengzi, a result of the pernicious influence of subsequent Daoist and Buddhist ideas. The understanding of *lǐ* (理), which means ‘pattern’ or ‘principle’, is central to the dispute. Dai opens his *Evidential Commentary* by explaining his own conception:
 
@@ -136,7 +131,7 @@ The decompositional sense of ‘analysis’ is clearly dominant here. But in tal
 
 These two passages from the first section of Dai’s *Evidential Commentary* illustrate his philological method. In arguing against Song-Ming Confucianism, and developing his own views, he clarifies the meanings of the key terms by defining them and illustrating their use, especially their use in the Confucian classics. Sifting out the useful and insightful from the misleading and confusing accounts in the voluminous commentaries over the centuries was an essential part of this. Dai writes that “only when the Classics are understood can the reason and meaning [of things] as intended by the sages and worthies be grasped.” {Full quotation} Philology was thus the means of doing philosophy, on Dai’s conception of philosophy (cf. Cheng 2009, 461). In its concern with going back to the ancient classics, philological analysis thus also exhibits the regressive conception of analysis: the original meanings, in their gradual unfolding through the commentaries (correctly interpreted), explain how the terms should be used and understood today.
 
-For further discussion, see Cheng 2009, §4; Tiwald’s translator’s notes to the excerpts from Dai’s *Evidential Commentary* in Tiwald and Van Norden 2014, §51; and the entry on Qing Philosophy.
+For further discussion, see Cheng 2009, §4; Tiwald’s translator’s notes to the excerpts from Dai’s *Evidential Commentary* in Tiwald and Van Norden 2014, §51; and the entry on [Qing Philosophy](../q/qing-philosophy.md).
 
 Annotated Bibliography, §4.7
 

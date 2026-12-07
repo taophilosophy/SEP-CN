@@ -2,7 +2,7 @@
 
 > （《critical-thinking》词条补充材料，源：plato.stanford.edu/entries/critical-thinking/methods.html）
 
-#### Supplement to Critical Thinking
+## Supplement to Critical Thinking
 
 ## Educational Methods
 

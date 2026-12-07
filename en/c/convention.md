@@ -1,4 +1,5 @@
 # Convention
+
 **First published Thu Sep 6, 2007; substantive revision Thu Feb 22, 2024**
 
 *Rescorla, Michael*
@@ -61,7 +62,7 @@ A final division among conventionalist theories concerns whether the putative co
 
 ## 2. Truth by convention
 
-Carnap’s conventionalism was the culmination of the logical positivists’ efforts to accommodate logic and mathematics within an empiricist setting. Rejecting the Kantian synthetic *a priori*, the positivists held that logic and mathematics were analytic. Kant had explained the analytic-synthetic distinction in terms of concept-containment, which struck the positivists as psychologistic and hence “unscientific.” The positivists instead treated analyticity as “truth by virtue of meaning.” Specifically, they treated it as the product of linguistic convention. For instance, we can adopt the stipulative convention that “bachelor” means “unmarried man.” “All bachelors are unmarried men” is true by virtue of this convention. The positivists sought to extend this analysis to far less trivial examples, most notably mathematical and logical truth. In this regard, they were heavily influenced by Gottlob Frege’s logicism and also by Ludwig Wittgenstein’s conception, developed in the *Tractatus Logico-Philosophicus*, of logical truths as tautologous and contentless (*sinnloss*). Alberto Coffa (1993)[^coffa-1993], Michael Friedman (1999)[^friedman-1999], and Warren Goldfarb (1997)[^goldfarb-1997] offer detailed discussion of the role played by conventionalism in logical positivism.
+Carnap’s conventionalism was the culmination of the logical positivists’ efforts to accommodate logic and mathematics within an empiricist setting. Rejecting the Kantian synthetic *a priori*, the positivists held that logic and mathematics were analytic. Kant had explained the [analytic-synthetic distinction](../a/analytic-synthetic.md) in terms of concept-containment, which struck the positivists as psychologistic and hence “unscientific.” The positivists instead treated analyticity as “truth by virtue of meaning.” Specifically, they treated it as the product of linguistic convention. For instance, we can adopt the stipulative convention that “bachelor” means “unmarried man.” “All bachelors are unmarried men” is true by virtue of this convention. The positivists sought to extend this analysis to far less trivial examples, most notably mathematical and logical truth. In this regard, they were heavily influenced by Gottlob Frege’s logicism and also by Ludwig Wittgenstein’s conception, developed in the *Tractatus Logico-Philosophicus*, of logical truths as tautologous and contentless (*sinnloss*). Alberto Coffa (1993)[^coffa-1993], Michael Friedman (1999)[^friedman-1999], and Warren Goldfarb (1997)[^goldfarb-1997] offer detailed discussion of the role played by conventionalism in logical positivism.
 
 Although initially attracted to Carnap’s conventionalism, W.V. Quine eventually launched a sustained attack on it in “Truth by Convention” (1935) and “Carnap and Logical Truth” (1963). Quine’s anti-conventionalist arguments, in conjunction with his attack upon the analytic-synthetic distinction, profoundly impacted metaphysics and epistemology, casting conventionalist theories of logic, mathematics, and ontology into general disrepute.
 
@@ -105,10 +106,7 @@ Lewis (1969)[^lewis-1969] develops a broadly Humean perspective by employing gam
 
 Suppose $A$ and $B$ want to meet for dinner. They can choose between two restaurants, Luigi’s and Fabio’s. Each agent is indifferent between the two restaurants, and each agent prefers meeting the other one to not meeting. We represent this situation through a *payoff matrix*:
 
-|   | Luigi’s | Fabio’s |
-| --- | --- | --- |
-| Luigi’s | 1, 1 | 0, 0 |
-| Fabio’s | 0, 0 | 1, 1 |
+<table> <tbody> <tr> <td> </td> <td>Luigi&rsquo;s</td> <td>Fabio&rsquo;s</td> </tr> <tr> <td>Luigi&rsquo;s</td> <td>1, 1</td> <td>0, 0</td> </tr> <tr> <td>Fabio&rsquo;s</td> <td>0, 0</td> <td>1, 1</td> </tr> </tbody> </table>
 
 *Restaurant Rendezvous Payoff Matrix*
 
@@ -116,10 +114,7 @@ The rows (respectively, columns) represent $A$’s (respectively, $B$’s) possi
 
 In several respects, Restaurant Rendezvous is an unrepresentative coordination problem. First, $A$ and $B$ must perform the *same* action in order to achieve the desired result. Second, $A$ and $B$ achieve identical payoffs in each circumstance. The following payoff matrix represents a coordination problem lacking these two properties:
 
-|   | Call back | Wait |
-| --- | --- | --- |
-| Call back | 0, 0 | 1, 2 |
-| Wait | 2, 1 | 0, 0 |
+<table> <tbody> <tr> <td> </td> <td>Call back</td> <td>Wait</td> </tr> <tr> <td>Call back</td> <td>0, 0</td> <td>1, 2</td> </tr> <tr> <td>Wait</td> <td>2, 1</td> <td>0, 0</td> </tr> </tbody> </table>
 
 *Telephone Tag Payoff Matrix*
 
@@ -149,7 +144,7 @@ Lewisian convention is a special case of *Nash equilibrium*, the central idea be
 
 By classifying $R$ as a convention only if there is some alternative regularity $R'$ that could serve as a convention, Lewis codifies the intuitive idea that conventions are *arbitrary*. This was one of the most widely heralded features of Lewis’s definition, emphasized by both Quine (1969)[^quine-1969] and Putnam (1981)[^putnam-1981].
 
-Notably, Lewis introduces the concept of *common knowledge*. Roughly, $p$ is common knowledge iff everyone knows $p$, everyone knows that everyone knows $p$, everyone knows that everyone knows that everyone knows that $p$, etc. The subsequent game-theoretic and philosophical literature offers several different ways of formalizing this intuitive idea, due to researchers such as Robert Aumann (1976)[^aumann-1976] and Stephen Schiffer (1972)[^schiffer-1972]. The precise relation between these later formalizations and Lewis’s own informal remarks is controversial. Robin Cubitt and Robert Sugden (2003) argue that Lewis’s conception of common knowledge is radically different from the later formalizations, while Peter Vanderschraaf (1998) and Giacomo Sillari (2005)[^sillari-2005] downplay the differences. See the entry on common knowledge for discussion of this controversy and of how common knowledge informs both game theory and the philosophical study of convention.
+Notably, Lewis introduces the concept of *common knowledge*. Roughly, $p$ is common knowledge iff everyone knows $p$, everyone knows that everyone knows $p$, everyone knows that everyone knows that everyone knows that $p$, etc. The subsequent game-theoretic and philosophical literature offers several different ways of formalizing this intuitive idea, due to researchers such as Robert Aumann (1976)[^aumann-1976] and Stephen Schiffer (1972)[^schiffer-1972]. The precise relation between these later formalizations and Lewis’s own informal remarks is controversial. Robin Cubitt and Robert Sugden (2003) argue that Lewis’s conception of common knowledge is radically different from the later formalizations, while Peter Vanderschraaf (1998) and Giacomo Sillari (2005)[^sillari-2005] downplay the differences. See the entry on [common knowledge](../c/common-knowledge.md) for discussion of this controversy and of how common knowledge informs both game theory and the philosophical study of convention.
 
 In the later paper “Languages and Language” (1975/1983), Lewis significantly altered his analysis of convention. See section 7, Conventions of language, for details.
 
@@ -175,10 +170,7 @@ Even if one sympathizes with this objection, how to elucidate more systematicall
 
 Seumas Miller (2001)[^miller-2001] deploys an example of Jean-Jacques Rousseau to question whether a convention must have a conventional alternative. In Rousseau’s example, agents stationed throughout a forest must decide whether to hunt stag or hunt hares. Hunting stag yields a higher pay-off for everyone, but only if all other players hunt stag as well. We can represent a two-person stag hunt through the following pay-off matrix:
 
-|   | Hunt Stag | Hunt Hare |
-| --- | --- | --- |
-| Hunt Stag | 2, 2 | 0, 1 |
-| Hunt Hare | 1, 0 | 1, 1 |
+<table> <tbody> <tr> <td> </td> <td>Hunt Stag</td> <td>Hunt Hare</td> </tr> <tr> <td>Hunt Stag</td> <td>2, 2</td> <td>0, 1</td> </tr> <tr> <td>Hunt Hare</td> <td>1, 0</td> <td>1, 1</td> </tr> </tbody> </table>
 
 *The Stag Hunt Payoff Matrix*
 
@@ -196,10 +188,7 @@ The game-theoretic literature contains numerous solution concepts that either ge
 
 Another widely discussed solution concept is *correlated equilibrium*, introduced by Robert Aumann (1974, 1987)[^aumann-1974][^aumann-1987]. To illustrate this generalized concept, consider a modified version of Restaurant Rendezvous. In the new version (sometimes called “Battle of the Sexes”), each agent prefers a different restaurant, although both agents prefer meeting to not meeting. We represent this situation with the following payoff matrix:
 
-|   | Luigi’s | Fabio’s |
-| --- | --- | --- |
-| Luigi’s | 2, 1 | 0, 0 |
-| Fabio’s | 0, 0 | 1, 2 |
+<table> <tbody> <tr> <td> </td> <td>Luigi&rsquo;s</td> <td>Fabio&rsquo;s</td> </tr> <tr> <td>Luigi&rsquo;s</td> <td>2, 1</td> <td>0, 0</td> </tr> <tr> <td>Fabio&rsquo;s</td> <td>0, 0</td> <td>1, 2</td> </tr> </tbody> </table>
 
 *Battle of the Sexes Payoff Matrix*
 
@@ -221,10 +210,7 @@ Wayne Davis (2003)[^davis-2003], Andrei Marmor (1996, 2009)[^marmor-1996][^marmo
 
 To develop this objection, Sugden introduces *conventions of property* and *conventions of reciprocity*, neither of which solves coordination problems. He illustrates the former with the Hawk-Dove game (also sometimes called “Chicken”):
 
-|   | Dove | Hawk |
-| --- | --- | --- |
-| Dove | 1, 1 | 0, 2 |
-| Hawk | 2, 0 | $\bfrac{1}{2},$ $\bfrac{1}{2}$ |
+<table> <tbody> <tr> <td> </td> <td>Dove</td> <td>Hawk</td> </tr> <tr> <td>Dove</td> <td>1, 1</td> <td>0, 2</td> </tr> <tr> <td>Hawk</td> <td>2, 0</td> <td>$\bfrac{1}{2},$ $\bfrac{1}{2}$</td> </tr> </tbody> </table>
 
 *Hawk-Dove Payoff Matrix*
 
@@ -232,10 +218,7 @@ The intuitive interpretation here is that two people faced with an item of value
 
 Sugden illustrates conventions of reciprocity with the Prisoner’s Dilemma, which has the following payoff matrix:
 
-|   | Cooperate | Defect |
-| --- | --- | --- |
-| Cooperate | 2, 2 | 0, 3 |
-| Defect | 3, 0 | 0, 0 |
+<table> <tbody> <tr> <td> </td> <td>Cooperate</td> <td>Defect</td> </tr> <tr> <td>Cooperate</td> <td>2, 2</td> <td>0, 3</td> </tr> <tr> <td>Defect</td> <td>3, 0</td> <td>0, 0</td> </tr> </tbody> </table>
 
 *Prisoner’s Dilemma Payoff Matrix*
 
@@ -423,21 +406,17 @@ Two main difficulties face this approach. First, although philosophers have offe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=convention). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/convention/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=convention&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/convention/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=convention" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/convention/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=convention&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/convention/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Resources on convention and related areas](http://web.archive.org/web/20060902114417/http://www.hss.cmu.edu/philosophy/vanderschraaf/resources.htm), September 2006, by Peter Vanderschraaf.
+* [Resources on convention and related areas](http://web.archive.org/web/20060902114417/http://www.hss.cmu.edu/philosophy/vanderschraaf/resources.htm), September 2006, by Peter Vanderschraaf.
 
 [Please contact the author with additional suggestions.]
 
 ## Related Entries
 
-analytic/synthetic distinction | Aristotle, General Topics: logic | Bayes’ Theorem | common knowledge | Frege, Gottlob | game theory | game theory: evolutionary | Goodman, Nelson | Hobbes, Thomas: moral and political philosophy | Hume, David: moral philosophy | implicature | Lewis, David | Locke, John | logicism and neologicism | moral relativism | nature of law: natural law theories | relativism | social contract: contemporary approaches to | social institutions | social norms | Wittgenstein, Ludwig
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [common knowledge](../c/common-knowledge.md) | [Frege, Gottlob](../f/frege.md) | [game theory](../g/game-theory.md) | [game theory: evolutionary](../g/game-evolutionary.md) | [Goodman, Nelson](../g/goodman.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [implicature](../i/implicature.md) | [Lewis, David](../d/david-lewis.md) | [Locke, John](../l/locke.md) | [logicism and neologicism](../l/logicism.md) | [moral relativism](../m/moral-relativism.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [relativism](../r/relativism.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md) | [social institutions](../s/social-institutions.md) | [social norms](../s/social-norms.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ## Notes（原文脚注）
 

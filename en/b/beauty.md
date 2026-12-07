@@ -1,4 +1,5 @@
 # Beauty
+
 **First published Tue Sep 4, 2012; substantive revision Wed Jun 17, 2026**
 
 *Sartwell, Crispin*
@@ -251,11 +252,7 @@ Elaine Scarry (1999)[^scarry-1999] argues that the relation of justice to aesthe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beauty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/beauty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=beauty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/beauty/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beauty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/beauty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=beauty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/beauty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -263,7 +260,7 @@ Elaine Scarry (1999)[^scarry-1999] argues that the relation of justice to aesthe
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | aesthetics: French, in the 18th century | Aquinas, Thomas | Aristotle | Ayer, Alfred Jules | Burke, Edmund | Croce, Benedetto: aesthetics | feminist philosophy, interventions: aesthetics | hedonism | Hegel, Georg Wilhelm Friedrich: aesthetics | Hume, David: aesthetics | Kant, Immanuel: aesthetics and teleology | Kant, Immanuel: theory of judgment | medieval philosophy | Neoplatonism | Plato: aesthetics | Plotinus | Santayana, George | Schiller, Friedrich | Schopenhauer, Arthur | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of]
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Ayer, Alfred Jules](../a/ayer.md) | [Burke, Edmund](../b/burke.md) | Croce, Benedetto: aesthetics | [feminist philosophy, interventions: aesthetics](../f/feminism-aesthetics.md) | [hedonism](../h/hedonism.md) | [Hegel, Georg Wilhelm Friedrich: aesthetics](../h/hegel-aesthetics.md) | [Hume, David: aesthetics](../h/hume-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Kant, Immanuel: theory of judgment](../k/kant-judgment.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Neoplatonism](../n/neoplatonism.md) | [Plato: aesthetics](../p/plato-aesthetics.md) | [Plotinus](../p/plotinus.md) | [Santayana, George](../s/santayana.md) | [Schiller, Friedrich](../s/schiller.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md)
 
 [^adorno-1970]: Adorno, Theodor, 1970 [1997], *Aesthetic Theory*, Robert Hullot-Kentor (trans.), Minneapolis: University of Minnesota Press.
 

@@ -1,4 +1,5 @@
 # Metaphysics in Chinese Philosophy
+
 **First published Thu Apr 2, 2015; substantive revision Mon Oct 16, 2023**
 
 *Perkins, Franklin*
@@ -222,25 +223,21 @@ If one turns to metaphysics in the twentieth century and beyond, it becomes nece
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/chinese-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=chinese-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/chinese-metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chinese-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chinese-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chinese-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Chinese Text Project](http://ctext.org/) (Donald Sturgeon) [Includes a wide range of classical texts, particularly from pre-Qin and Han dynasty sources. Texts are searchable, linked to dictionary entries, and include English translations when available.]
-- [Wesleyan Chinese Philosophical Etext Archive](http://sangle.web.wesleyan.edu/etext/) [Another excellent source for electronic versions of the Chinese texts.]
-- [Translations and Course Materials](http://www.indiana.edu/~p374/Resources.html) (Robert Eno) [Reliable recent translations of many key early Chinese philosophical texts, with notes and explanations designed for classroom use.]
-- [Chinese philosophy links](http://cjfraser.net/links/) (Chris Fraser)
-- [China-related links](http://sangle.web.wesleyan.edu/china.html) (Stephen C. Angle)
-- [Chad Hansen’s Chinese philosophy pages](https://philosophy.hku.hk/ch/)
-- [Ancient Chinese Civilization: Bibliography of Materials in Western Languages](https://www.academia.edu/37490636/Ancient_Chinese_Civilization_Bibliography_of_Materials_in_Western_Languages) (Paul R. Goldin) [A regularly updated and nearly complete bibliography of materials on Early China written in Western languages.]
+* [Chinese Text Project](http://ctext.org/) (Donald Sturgeon) [Includes a wide range of classical texts, particularly from pre-Qin and Han dynasty sources. Texts are searchable, linked to dictionary entries, and include English translations when available.]
+* [Wesleyan Chinese Philosophical Etext Archive](http://sangle.web.wesleyan.edu/etext/) [Another excellent source for electronic versions of the Chinese texts.]
+* [Translations and Course Materials](http://www.indiana.edu/~p374/Resources.html) (Robert Eno) [Reliable recent translations of many key early Chinese philosophical texts, with notes and explanations designed for classroom use.]
+* [Chinese philosophy links](http://cjfraser.net/links/) (Chris Fraser)
+* [China-related links](http://sangle.web.wesleyan.edu/china.html) (Stephen C. Angle)
+* [Chad Hansen’s Chinese philosophy pages](https://philosophy.hku.hk/ch/)
+* [Ancient Chinese Civilization: Bibliography of Materials in Western Languages](https://www.academia.edu/37490636/Ancient_Chinese_Civilization_Bibliography_of_Materials_in_Western_Languages) (Paul R. Goldin) [A regularly updated and nearly complete bibliography of materials on Early China written in Western languages.]
 
 ## Related Entries
 
-Chinese Philosophy: Chan Buddhism | Chinese Philosophy: Han Dynasty | Chinese Philosophy: Huayan Buddhism | Chinese Philosophy: philosophy of change | Chinese Philosophy: science | Chinese Philosophy: Song-Ming Confucianism | Chinese Philosophy: Tiantai Buddhism | Chinese Philosophy: translating and interpreting | comparative philosophy: Chinese and Western | Confucianism: gender in Confucian philosophy | Daoism | Laozi | Madhyamaka | Mencius | metaphysics | Neo-Daoism | Wang Yangming | Zhuangzi | Zhu Xi
+[Chinese Philosophy: Chan Buddhism](../b/buddhism-chan.md) | [Chinese Philosophy: Han Dynasty](../h/han-dynasty.md) | [Chinese Philosophy: Huayan Buddhism](../b/buddhism-huayan.md) | [Chinese Philosophy: philosophy of change](../c/chinese-change.md) | [Chinese Philosophy: science](../c/chinese-phil-science.md) | [Chinese Philosophy: Song-Ming Confucianism](../s/song-ming-confucianism.md) | [Chinese Philosophy: Tiantai Buddhism](../b/buddhism-tiantai.md) | [Chinese Philosophy: translating and interpreting](../c/chinese-translate-interpret.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [Confucianism: gender in Confucian philosophy](../c/confucian-gender.md) | [Daoism](../d/daoism.md) | [Laozi](../l/laozi.md) | [Madhyamaka](../m/madhyamaka.md) | [Mencius](../m/mencius.md) | [metaphysics](../m/metaphysics.md) | [Neo-Daoism](../n/neo-daoism.md) | [Wang Yangming](../w/wang-yangming.md) | [Zhuangzi](../z/zhuangzi.md) | [Zhu Xi](../z/zhu-xi.md)
 
 ### Acknowledgments
 

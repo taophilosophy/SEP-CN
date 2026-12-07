@@ -1,4 +1,5 @@
 # John Dewey
+
 **First published Thu Nov 1, 2018; substantive revision Sun Mar 31, 2024**
 
 *Hildebrand, David*
@@ -41,46 +42,46 @@ In 1946, almost two decades after Alice Chipman Dewey died (1927), Dewey married
 
 Source: *H&A* 1998, xiv
 
-- 1859 Oct. 20. Born in Burlington, Vermont
-- 1879 Receives A.B. from the University of Vermont
-- 1879–81 Teaches at high school in Oil City, Pennsylvania
-- 1881–82 Teaches at Lake View Seminary, Charlotte, Vermont
-- 1882–84 Attends graduate school at Johns Hopkins University
-- 1884 Receives Ph.D. from Johns Hopkins University
-- 1884 Instructor in the Department of Philosophy at the University of Michigan
-- 1886 Married to Alice Chipman
-- 1888–89 Professor of Philosophy at the University of Minnesota
-- 1889 Chair of Department of Philosophy at the University of Michigan
-- 1894 Professor and Chair of Department of Philosophy (including psychology and pedagogy) at the University of Chicago
-- 1897 Elected to Board of Trustees, Hull-House Association
-- 1899 *The School and Society*
-- 1889–1900 President of the American Psychological Association; *Studies in Logical Theory*
-- 1904 Professor of Philosophy at Columbia University
-- 1905–06 President of the American Philosophical Society
-- 1908 *Ethics*
-- 1910 *How We Think*
-- 1916 *The Influence of Darwin on Philosophy, Democracy and Education, Essays in Experimental Logic*
-- 1919 Lectures in Japan
-- 1919–21 Lectures in China
-- 1920 *Reconstruction in Philosophy*
-- 1922 *Human Nature and Conduct*
-- 1924 Visits schools in Turkey
-- 1925 *Experience and Nature*
-- 1926 Visits schools in Mexico
-- 1927 *The Public and its Problems*
-- 1927 Death of Alice Chipman Dewey
-- 1928 Visits schools in Soviet Russia
-- 1929 *The Quest for Certainty*
-- 1930 *Individualism, Old and New*
-- 1930 Retires from position at Columbia University, appointed Professor Emeritus
-- 1932 *Ethics*
-- 1934 *A Common Faith, Art as Experience*
-- 1935 *Liberalism and Social Action*
-- 1937 Chair of the Trotsky Commission, Mexico City
-- 1938 *Logic: The Theory of Inquiry, Experience and Education*
-- 1939 *Freedom and Culture, Theory of Valuation*
-- 1946 Married to Roberta (Lowitz) Grant; *Knowing and the Known*
-- 1952 June 1. Dies in New York City
+* 1859 Oct. 20. Born in Burlington, Vermont
+* 1879 Receives A.B. from the University of Vermont
+* 1879–81 Teaches at high school in Oil City, Pennsylvania
+* 1881–82 Teaches at Lake View Seminary, Charlotte, Vermont
+* 1882–84 Attends graduate school at Johns Hopkins University
+* 1884 Receives Ph.D. from Johns Hopkins University
+* 1884 Instructor in the Department of Philosophy at the University of Michigan
+* 1886 Married to Alice Chipman
+* 1888–89 Professor of Philosophy at the University of Minnesota
+* 1889 Chair of Department of Philosophy at the University of Michigan
+* 1894 Professor and Chair of Department of Philosophy (including psychology and pedagogy) at the University of Chicago
+* 1897 Elected to Board of Trustees, Hull-House Association
+* 1899 *The School and Society*
+* 1889–1900 President of the American Psychological Association; *Studies in Logical Theory*
+* 1904 Professor of Philosophy at Columbia University
+* 1905–06 President of the American Philosophical Society
+* 1908 *Ethics*
+* 1910 *How We Think*
+* 1916 *The Influence of Darwin on Philosophy, Democracy and Education, Essays in Experimental Logic*
+* 1919 Lectures in Japan
+* 1919–21 Lectures in China
+* 1920 *Reconstruction in Philosophy*
+* 1922 *Human Nature and Conduct*
+* 1924 Visits schools in Turkey
+* 1925 *Experience and Nature*
+* 1926 Visits schools in Mexico
+* 1927 *The Public and its Problems*
+* 1927 Death of Alice Chipman Dewey
+* 1928 Visits schools in Soviet Russia
+* 1929 *The Quest for Certainty*
+* 1930 *Individualism, Old and New*
+* 1930 Retires from position at Columbia University, appointed Professor Emeritus
+* 1932 *Ethics*
+* 1934 *A Common Faith, Art as Experience*
+* 1935 *Liberalism and Social Action*
+* 1937 Chair of the Trotsky Commission, Mexico City
+* 1938 *Logic: The Theory of Inquiry, Experience and Education*
+* 1939 *Freedom and Culture, Theory of Valuation*
+* 1946 Married to Roberta (Lowitz) Grant; *Knowing and the Known*
+* 1952 June 1. Dies in New York City
 
 ## 2. Psychology
 
@@ -124,7 +125,7 @@ Thus, as discriminated, perceptions and qualities are made in inquiry and langua
 
 Regarding (2), perceptions pervading mental states, Dewey echoes James in “The Stream of Thought” (James 1890: chapter 9)[^james-1890]. While a perception may occupy mental focus, there is also an attendant “fringe” which contributes contrast and creates, in the wider situation, an “underlying qualitative character” (“Qualitative Thought”, LW5: 238 fn. 1). The aforementioned “tartness” of the lemon relies for its character upon a slew of “fringe” conditions (e.g., immediate past flavors, gustatory anticipations, etc.).
 
-Finally, regarding passive reception (3), perception is already a “taking up” by organisms *already* functioning in situations; there is no instantaneous and passive apprehension of stimuli. Taking up always means selectivity, a process of adjustment that take *some* time. Perception is never naïve, never a confrontation with some “given” content already imbued with inherent meaning. Long before Wilfred Sellars (see entry on Sellars) dismissed the passive-perception-encounter as modern empiricism’s “Myth of the Given”, Dewey had rebuked such claims. All seeing is seeing *as* —adjustments within larger acts. These habits of adjustment can change (subsequent selections and interpretations are modified), so what is perceived can shift (*DE*, MW9: 346).
+Finally, regarding passive reception (3), perception is already a “taking up” by organisms *already* functioning in situations; there is no instantaneous and passive apprehension of stimuli. Taking up always means selectivity, a process of adjustment that take *some* time. Perception is never naïve, never a confrontation with some “given” content already imbued with inherent meaning. Long before Wilfred Sellars (see [entry on Sellars](../s/sellars.md)) dismissed the passive-perception-encounter as modern empiricism’s “Myth of the Given”, Dewey had rebuked such claims. All seeing is seeing *as* —adjustments within larger acts. These habits of adjustment can change (subsequent selections and interpretations are modified), so what is perceived can shift (*DE*, MW9: 346).
 
 ### 2.5 Acts and Habits
 
@@ -166,7 +167,7 @@ Dewey rejected traditional accounts of mind-as-substance (or container) and more
 
 > primarily a verb…[that] denotes every mode and variety of interest in, and concern for, things: practical, intellectual, and emotional. It never denotes anything self-contained, isolated from the world of persons and things, but is always used with respect to situations, events, objects, persons and groups. (*AE*, LW10: 267–68)
 
-As Wittgenstein (entry on Wittgenstein, section on rule-following and private language) pointed out 30 years later, no private language (see entry on private language) is possible given this account of meaning. While meanings might be privately entertained, they are not privately invented; meanings are social and emerge from symbol systems arising through collective communication and action (*EN*, LW1: 147).
+As Wittgenstein ([entry on Wittgenstein, section on rule-following and private language](../w/wittgenstein.md)) pointed out 30 years later, no private language (see [entry on private language](../p/private-language.md)) is possible given this account of meaning. While meanings might be privately entertained, they are not privately invented; meanings are social and emerge from symbol systems arising through collective communication and action (*EN*, LW1: 147).
 
 Active, complex animals are sentient due to the variety of distinctive connections they have with their environment. But “mentality” (mindfulness) arises due to the eventual ability to recognize and use meaningful signs. With language, creatures can identify and differentiate feelings *as* feelings, objects *as* objects, etc.
 
@@ -181,7 +182,7 @@ Dewey thus de-divinized mind while accentuating new aspects of mind’s signific
 Like mind, consciousness is also activity—the brisk transitioning of felt, qualitative events. Profoundly influenced by James’s metaphor of consciousness as a constantly moving “stream of thought” (*FAE*, LW5: 157), Dewey did not conclude that an account of consciousness could be adequately captured in words. Talk about consciousness is always elliptical—it is “vivid” or “conspicuous” or “dull”—always falling shy of the phenomenon. Because the experience of consciousness is ever-evanescent, we cannot fix it as with objects of our attention— for example, “powers”, “things”, or “causes”. Dewey, then, evokes but does not define consciousness. Consider these contrasts in *Experience and Nature*, (*EN*, LW1: 230)
 
 | **Mind is** | **Consciousness is** |
-| --- | --- |
+| ----------- | -------------------- |
 | A whole system of meanings as embodied in organic life | Awareness or perception of meanings (of actual events *in* their meaning) |
 | Contextual and persistent: a constant background | Focal and transitive |
 | Structural and substantial: a constant foreground | A punctuated series of heres and nows |
@@ -282,7 +283,7 @@ The interactional, organic model Dewey developed in his psychology informed his 
 
 As with his earlier functional approach to psychology, Dewey’s instrumentalism leveraged Darwin to dissolve entrenched divisions between, for example, realism/idealism, science/religion, and empiricism/rationalism. Change and transformation become natural features of the actual world, and knowledge and logic are recast as ways to adapt, survive, and thrive. The better way to understand reasoning is by looking to the dynamic and biological world which harbors it, rather than the traditional paradigms of static precision, physics or mathematics.[^note-23]
 
-Early statements of instrumentalism (and definitive breaks by Dewey with Hegelian logic) may be seen in “Some Stages of Logical Thought” (Dewey 1900 [1916], MW1); that essay follows Peirce (entry on Peirce section on pragmatism, pragmaticism, and the scientific method],[^note-24] especially the well known 1877–78 articles championing the larger framework of scientific thinking, namely the “doubt-inquiry process” (MW1: 173; see also Peirce 1877, 1878)[^peirce-1877][^peirce-1878]. This account is developed in *Studies in Logical Theory* (Dewey 1903b, MW2), by Dewey and his collaborators at Chicago. In the work, Dewey acknowledges a “preeminent obligation” to James (Perry 1935: 308–309)[^perry-1935].[^note-25]
+Early statements of instrumentalism (and definitive breaks by Dewey with Hegelian logic) may be seen in “Some Stages of Logical Thought” (Dewey 1900 [1916], MW1); that essay follows Peirce ([entry on Peirce section on pragmatism, pragmaticism, and the scientific method](../p/peirce.md)],[^note-24] especially the well known 1877–78 articles championing the larger framework of scientific thinking, namely the “doubt-inquiry process” (MW1: 173; see also Peirce 1877, 1878)[^peirce-1877][^peirce-1878]. This account is developed in *Studies in Logical Theory* (Dewey 1903b, MW2), by Dewey and his collaborators at Chicago. In the work, Dewey acknowledges a “preeminent obligation” to James (Perry 1935: 308–309)[^perry-1935].[^note-25]
 
 *Studies* criticizes transcendentalist logic extensively, concluding that logic should not assume either thought or reality’s existence *in general* but should rest content with the function or use of ideas *in experience*:
 
@@ -294,7 +295,7 @@ Thus, instrumentalism abandons all psycho-physical dualisms and all corresponden
 
 ### 4.2 Beyond Empiricism, Rationalism, and Kant
 
-While instrumentalism was of a piece with Dewey’s other views, it was also responding to dialectic within philosophy’s epistemological positions, particularly between British empiricism, rationalism (see entry on rationalism vs. empiricism), and the Kantian synthesis.
+While instrumentalism was of a piece with Dewey’s other views, it was also responding to dialectic within philosophy’s epistemological positions, particularly between British empiricism, rationalism (see entry on [rationalism vs. empiricism](../r/rationalism-empiricism.md)), and the Kantian synthesis.
 
 Classical empiricists insisted that sensory experience provided the origins of knowledge. They were motivated, in part, by the concern that rationalistic accounts effort to link knowledge with thought alone (away from particular sense stimuli), were too unchecked. Without the constraints of sense experience, philosophy was doomed to keep producing wildly divergent systems. Classical empiricists, like Dewey, shared a genuine interest in scientific progress; such progress required, first, escape from unfettered speculation. The account developed by figures such as Locke, Berkeley, and Hume claimed that (in Locke’s version) the world writes on a receptive blank slate, the mind, in the language of ideas. Using faculties of memory, association, and imagination, knowledge is generated; extension of knowledge must, on this account, be traceable to origination in sense experience.
 
@@ -338,7 +339,7 @@ In Dewey’s instrumentalism, then, knowledge and truth are adjectival not nomin
 
 ## 5. Philosophy of Education
 
-Around the world, Dewey remains as well known for his educational theories (see the entry on philosophy of education, section 2.3) as for his philosophical ones. A closer look shows how often these theories align. Recognizing this, Dewey reflected that his 1916 magnum opus in education, *Democracy and Education* (*DE*, MW9) “was for many years that [work] in which my philosophy, such as it is, was most fully expounded” (*FAE*, LW5: 156). *DE* argued that philosophy itself could be understood as “the general theory of education”, avoiding further hyper-specialization and investing more earnestly in everyday problems.
+Around the world, Dewey remains as well known for his educational theories (see the entry on [philosophy of education, section 2.3](../e/education-philosophy.md)) as for his philosophical ones. A closer look shows how often these theories align. Recognizing this, Dewey reflected that his 1916 magnum opus in education, *Democracy and Education* (*DE*, MW9) “was for many years that [work] in which my philosophy, such as it is, was most fully expounded” (*FAE*, LW5: 156). *DE* argued that philosophy itself could be understood as “the general theory of education”, avoiding further hyper-specialization and investing more earnestly in everyday problems.
 
 This was a call to see philosophy from an educational standpoint:
 
@@ -390,7 +391,7 @@ Dewey’s ethical theory, like those in education and politics, utilizes his tra
 
 Progress in ethical theory, then, means inquiry that is more discriminating and revelatory of consequences and alternatives.[^note-41] Improving inquiry requires better methods of deliberation; this means being open to contributions from many sources: sciences, social customs, jurisprudence, biographies, moral systems of the past.[^note-42] Deliberation especially benefits from what Dewey called “dramatic rehearsal”, where imaginative enactment of possible scenarios can illuminate the emotional weight and color of potential ethical choices.[^note-43]
 
-For further details on Dewey’s ethics, see the entry Dewey’s moral philosophy by E. Anderson (2023) and Hildebrand (2018).
+For further details on Dewey’s ethics, see the entry [Dewey’s moral philosophy](../d/dewey-moral.md) by E. Anderson (2023) and Hildebrand (2018).
 
 ## 7. Political Philosophy
 
@@ -402,7 +403,7 @@ Dewey’s analysis of individualism arose from earlier academic interests and hi
 
 Dewey’s counter-proposal was “renascent liberalism”.[^note-49] Reconstructing its core concept (“atomic” individuals become “social”), made other key political notions revisable—e.g., “liberty”, “freedom”, and “rights” —as all were resituated in an instrumentalist framework (*LSA*, LW11: 35; *E*, MW5: 394).[^note-50] Also revised are notions of “community” and “public”. A democratic “public” forms around problems, and aims to conduct experimental inquiry that leads to redress (*PP*, LW2: 314). Dewey also expressed a grave concern, still with us today, regarding “inchoate” publics. Such publics include members lacking the education, time, and attention necessary for inquiry. They present democracy with perhaps its most significantly undermining condition (*PP*, LW2: 321, 317).
 
-For further details on Dewey’s political theory, see the entry on Dewey’s political philosophy by M. Festenstein (2023) and Hildebrand (2018).
+For further details on Dewey’s political theory, see the entry on [Dewey’s political philosophy](../d/dewey-political.md) by M. Festenstein (2023) and Hildebrand (2018).
 
 ## 8. Art and Aesthetic Experience
 
@@ -412,7 +413,7 @@ Dewey’s aesthetics has four main objectives and an overarching purpose. First,
 
 The main problem posed by *AE* is: How did a chasm arise between the arts, artists and ordinary people? How have cultural conditions and aesthetic theories (reinforced by institutions) isolated “art and its appreciation by placing them in a realm of their own, disconnected from other modes of experiencing”? (*AE*, LW10: 16) *AE* makes art’s natural continuities with everyday life explicit, while seeking to prevent its reduction to mere entertainment or “transient pleasurable excitations”. (*AE*, LW10: 16)[^note-54] Dewey criticizes traditional aesthetics’ spectatorial (or theoretical) starting point and offers radically empirical accounts of art making, appreciation, expression, form, and criticism. Because aesthetic experience has organic roots, it can be recognized even in everyday objects and events.[^note-55] Again, the goal is dissolution of dualisms between “fine” and “useful” objects to foment a greater “continuity of esthetic experience with normal processes of living” (*AE*, LW10: 16).
 
-For further details on Dewey’s aesthetics, see entry on Dewey’s aesthetics by T. Leddy (2021) and Hildebrand (2018).
+For further details on Dewey’s aesthetics, see entry on [Dewey’s aesthetics](../d/dewey-aesthetics.md) by T. Leddy (2021) and Hildebrand (2018).
 
 ## 9. Religion, Religious Experience and *A Common Faith*
 
@@ -484,26 +485,22 @@ In-text citations give the original publication date, series abbreviation, follo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dewey). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dewey/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dewey&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dewey/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dewey" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dewey/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dewey&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dewey/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A Brief Account: John Dewey’s Ethics, Political Theory, and Philosophy of Art and Aesthetics](http://www.davidhildebrand.org/uploads/3/2/1/2/32124749/2018_hildebrand_john_deweys_ethics_politics_aesthetics.pdf), by David L. Hildebrand (2018)
-- [John Dewey, American Pragmatist, at pragmatism.org](http://dewey.pragmatism.org/)
-- Gouinlock, James S., “John Dewey”, *Encyclopedia Britannica*, revision: 27 September 2018. URL = <[https://www.britannica.com/biography/John-Dewey](https://www.britannica.com/biography/John-Dewey)>
-- [John Dewey, entry by Jim Garrison in Encyclopedia of the Philosophy of Education (internet Archive)](https://web.archive.org/web/20111005034641/http:/www.ffst.hr/ENCYCLOPAEDIA/doku.php?id=dewey_john)
-- Field, Richard, “John Dewey (1859–1952)”, *Internet Encyclopedia of Philosophy*. URL = <[http://www.iep.utm.edu/dewey/](http://www.iep.utm.edu/dewey/)>
-- [Society for the Advancement of American Philosophy, resources (research and teaching) on John Dewey and other American Philosophers](https://american-philosophy.org/resources/)
-- [The Center for Dewey Studies](https://deweycenter.siu.edu/)
-- [The John Dewey Society](http://www.johndeweysociety.org/)
+* [A Brief Account: John Dewey’s Ethics, Political Theory, and Philosophy of Art and Aesthetics](http://www.davidhildebrand.org/uploads/3/2/1/2/32124749/2018_hildebrand_john_deweys_ethics_politics_aesthetics.pdf), by David L. Hildebrand (2018)
+* [John Dewey, American Pragmatist, at pragmatism.org](http://dewey.pragmatism.org/)
+* Gouinlock, James S., “John Dewey”, *Encyclopedia Britannica*, revision: 27 September 2018. URL = <[https://www.britannica.com/biography/John-Dewey](https://www.britannica.com/biography/John-Dewey)>
+* [John Dewey, entry by Jim Garrison in Encyclopedia of the Philosophy of Education (internet Archive)](https://web.archive.org/web/20111005034641/http:/www.ffst.hr/ENCYCLOPAEDIA/doku.php?id=dewey_john)
+* Field, Richard, “John Dewey (1859–1952)”, *Internet Encyclopedia of Philosophy*. URL = <[http://www.iep.utm.edu/dewey/](http://www.iep.utm.edu/dewey/)>
+* [Society for the Advancement of American Philosophy, resources (research and teaching) on John Dewey and other American Philosophers](https://american-philosophy.org/resources/)
+* [The Center for Dewey Studies](https://deweycenter.siu.edu/)
+* [The John Dewey Society](http://www.johndeweysociety.org/)
 
 ## Related Entries
 
-Addams, Jane | aesthetics of the everyday | associationist theories of thought | Berkeley, George | civic education | critical theory | critical thinking | Dewey, John: aesthetics | Dewey, John: moral philosophy | Dewey, John: political philosophy | education, philosophy of | faith | feminist philosophy, approaches: pragmatism | globalization | God: and other ultimates | Green, Thomas Hill | Hook, Sidney | hope | Hume, David | information technology: and moral values | introspection | James, William | Kant, Immanuel | liberalism | Locke, John | Mead, George Herbert | metaphysics | ontology of art, history of | Peirce, Charles Sanders | pragmatism | process philosophy | rationality: historicist theories of | religion: and morality in western philosophy | religious experience | Rorty, Richard | Sellars, Wilfrid | Wundt, Wilhelm Maximilian
+[Addams, Jane](../a/addams-jane.md) | [aesthetics of the everyday](../a/aesthetics-of-everyday.md) | [associationist theories of thought](../a/associationist-thought.md) | [Berkeley, George](../b/berkeley.md) | [civic education](../c/civic-education.md) | [critical theory](../c/critical-theory.md) | [critical thinking](../c/critical-thinking.md) | [Dewey, John: aesthetics](../d/dewey-aesthetics.md) | [Dewey, John: moral philosophy](../d/dewey-moral.md) | [Dewey, John: political philosophy](../d/dewey-political.md) | [education, philosophy of](../e/education-philosophy.md) | [faith](../f/faith.md) | [feminist philosophy, approaches: pragmatism](../f/femapproach-pragmatism.md) | [globalization](../g/globalization.md) | [God: and other ultimates](../g/god-ultimates.md) | [Green, Thomas Hill](../g/green.md) | [Hook, Sidney](../s/sidney-hook.md) | [hope](../h/hope.md) | [Hume, David](../h/hume.md) | [information technology: and moral values](../i/it-moral-values.md) | [introspection](../i/introspection.md) | [James, William](../j/james.md) | [Kant, Immanuel](../k/kant.md) | [liberalism](../l/liberalism.md) | [Locke, John](../l/locke.md) | [Mead, George Herbert](../m/mead.md) | [metaphysics](../m/metaphysics.md) | [ontology of art, history of](../a/art-ontology-history.md) | [Peirce, Charles Sanders](../p/peirce.md) | [pragmatism](../p/pragmatism.md) | [process philosophy](../p/process-philosophy.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [religion: and morality in western philosophy](../r/religion-morality.md) | [religious experience](../r/religious-experience.md) | [Rorty, Richard](../r/rorty.md) | [Sellars, Wilfrid](../s/sellars.md) | [Wundt, Wilhelm Maximilian](../w/wilhelm-wundt.md)
 
 ## Notes（原文脚注）
 
@@ -519,7 +516,7 @@ Addams, Jane | aesthetics of the everyday | associationist theories of thought |
 
 [^note-4]: Thus, Dewey proposed to leave behind the reflex arc’s patchwork of stimuli-responses for the more flexible notion of *circuits*, the continual reconstitution and adjustment of organisms-in-environments. Begin, he argued, not with the specious “stimulus” (e.g., “seeing”), but with acts or “sensori-motor coordinations”, e.g., *seeing-for-reaching* (“The Reflex Arc”, 1896, EW5: 100). The “response” which follows is also thickened; rather than just “reaching” it is *reaching-guided-by-seeing*. Acts occurs in and through an *environment*, one which presents both surprises and problems productive of growth.
 
-[^note-5]: Whitehead labeled this error the “Fallacy of Misplaced Concreteness”. [see entry on Alfred North Whitehead].
+[^note-5]: Whitehead labeled this error the “Fallacy of Misplaced Concreteness”. [[see entry on Alfred North Whitehead](../w/whitehead.md)].
 
 [^note-6]: “Any impulse may become organized into almost any disposition according to the way it interacts with surroundings. Fear may become abject cowardice, prudent caution, reverence for superiors or respect for equals” (*HNC*, MW14: 69).
 
@@ -911,7 +908,7 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^dewey-1998-2]: [*H&A*] 1998, *The Essential Dewey*, L. Hickman and T. M. Alexander (eds.), Bloomington: Indiana University Press.
 
-[^adajian-2012]: Adajian, Thomas, 2012, “The Definition of Art”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/art-definition/](https://plato.stanford.edu/archives/fall2018/entries/art-definition/)>.
+[^adajian-2012]: Adajian, Thomas, 2012, “The Definition of Art”, *The Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/art-definition/](../a/art-definition.md)>.
 
 [^alexander-1987]: Alexander, Thomas M., 1987, *John Dewey’s Theory of Art, Experience, and Nature: The Horizons of Feeling*, Albany, NY: State University of New York Press.
 
@@ -919,7 +916,7 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^alexander-2020]: –––, 2020, “Dewey’s Naturalistic Metaphysics”, in Steven Fesmire (ed.), *The Oxford Handbook of Dewey*, Oxford: Oxford University Press, 25–52.
 
-[^anderson-2018]: Anderson, Elizabeth, 2018, “Dewey’s Moral Philosophy”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/dewey-moral/](https://plato.stanford.edu/archives/fall2018/entries/dewey-moral/)>
+[^anderson-2018]: Anderson, Elizabeth, 2018, “Dewey’s Moral Philosophy”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/dewey-moral/](../d/dewey-moral.md)>
 
 [^bernstein-1961]: Bernstein, Richard J., 1961, “John Dewey’s Metaphysics of Experience”, *The Journal of Philosophy*, 58(1): 5–14. doi:10.2307/2023564
 
@@ -927,7 +924,7 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^bernstein-2010]: –––, 2010, *The Pragmatic Turn*, Cambridge: Polity Press.
 
-[^biletzki-2018]: Biletzki, Anat and Anat Matar, 2018, “Ludwig Wittgenstein”, *The Stanford Encyclopedia of Philosophy* (Summer 2018), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/wittgenstein/](https://plato.stanford.edu/archives/sum2018/entries/wittgenstein/)>
+[^biletzki-2018]: Biletzki, Anat and Anat Matar, 2018, “Ludwig Wittgenstein”, *The Stanford Encyclopedia of Philosophy* (Summer 2018), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/wittgenstein/](../w/wittgenstein.md)>
 
 [^boisvert-1988]: Boisvert, Raymond D., 1988, *Dewey’s Metaphysics*, New York: Fordham University Press.
 
@@ -937,7 +934,7 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^browning-1998]: Browning, Douglas, 1998, “Dewey and Ortega on the Starting Point”, *The Transactions of the Charles S. Peirce Society*, 34(1): 69–92.
 
-[^burch-2014]: Burch, Robert, 2014, “Charles Sanders Peirce”, *The Stanford Encyclopedia of Philosophy* (Winter 2014), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/peirce/](https://plato.stanford.edu/archives/win2014/entries/peirce/)>
+[^burch-2014]: Burch, Robert, 2014, “Charles Sanders Peirce”, *The Stanford Encyclopedia of Philosophy* (Winter 2014), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/peirce/](../p/peirce.md)>
 
 [^burke-2002]: Burke, F. Thomas, D. Micah Hester, and Robert B. Talisse (eds.), 2002, *Dewey’s Logical Theory: New Studies and Interpretations*, Nashville, TN: Vanderbilt University Press.
 
@@ -945,11 +942,11 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^campbell-1995]: Campbell, James, 1995, *Understanding John Dewey: Nature and Cooperative Intelligence*, Chicago and La Salle, Ill.: Open Court.
 
-[^candlish-2014]: Candlish, Stewart and George Wrisley, 2014, “Private Language”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/private-language/](https://plato.stanford.edu/archives/fall2014/entries/private-language/)>
+[^candlish-2014]: Candlish, Stewart and George Wrisley, 2014, “Private Language”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/private-language/](../p/private-language.md)>
 
 [^caspary-2000]: Caspary, William R., 2000, *Dewey on Democracy*, Ithaca: Cornell University Press.
 
-[^vries-2016]: deVries, Willem, 2016, “Wilfred Sellars”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/sellars/](https://plato.stanford.edu/archives/win2016/entries/sellars/)>
+[^vries-2016]: deVries, Willem, 2016, “Wilfred Sellars”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/sellars/](../s/sellars.md)>
 
 [^dykhuizen-1973]: Dykhuizen, George, 1973, *The Life and Mind of John Dewey*, Carbondale and Edwardsville, IL: Southern Illinois University Press.
 
@@ -961,7 +958,7 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^fesmire-2020]: ––– (ed.), 2020, *The Oxford Handbook of Dewey*, Oxford: Oxford University Press.
 
-[^festenstein-2014]: Festenstein, Matthew, 2014, “Dewey’s Political Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/dewey-political/](https://plato.stanford.edu/archives/spr2014/entries/dewey-political/)>
+[^festenstein-2014]: Festenstein, Matthew, 2014, “Dewey’s Political Philosophy”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/dewey-political/](../d/dewey-political.md)>
 
 [^fischer-2013]: Fischer, Marilyn, 2013, “Reading Dewey’s Political Philosophy through Addams’s Political Compromises”, *American Catholic Philosophical Quarterly*, 87(2): 227–243. doi:10.5840/acpq201387219
 
@@ -981,7 +978,7 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^hook-1927]: Hook, Sidney, 1927, *The Metaphysics of Pragmatism*, Chicago: Open Court Publishing Co.
 
-[^irvine-2015]: Irvine, Andrew David Irvine, 2015, “Alfred North Whitehead”, *The Stanford Encyclopedia of Philosophy* (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/whitehead/](https://plato.stanford.edu/archives/win2015/entries/whitehead/)>
+[^irvine-2015]: Irvine, Andrew David Irvine, 2015, “Alfred North Whitehead”, *The Stanford Encyclopedia of Philosophy* (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/whitehead/](../w/whitehead.md)>
 
 [^jackson-2000]: Jackson, Philip W., 2000, *John Dewey and the Lessons of Art*, New Haven, CT: Yale University Press.
 
@@ -991,13 +988,13 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^lamont-1961]: Lamont, Corliss, 1961, “New Light on Dewey’s *Common Faith*”, *The Journal of Philosophy*, 58(1): 21–28. doi:10.2307/2023566
 
-[^leddy-2016]: Leddy, Tom, 2016, “Dewey’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dewey-aesthetics/](https://plato.stanford.edu/archives/win2016/entries/dewey-aesthetics/)>
+[^leddy-2016]: Leddy, Tom, 2016, “Dewey’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/dewey-aesthetics/](../d/dewey-aesthetics.md)>
 
 [^lippmann-1922]: Lippmann, Walter, 1922, *Public Opinion*, New York: Harcourt, Brace and Company.
 
 [^lippmann-1925]: –––, 1925, *The Phantom Public*, New York: Harcourt, Brace.
 
-[^markie-2017]: Markie, Peter, 2017, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/rationalism-empiricism/](https://plato.stanford.edu/archives/fall2017/entries/rationalism-empiricism/)>
+[^markie-2017]: Markie, Peter, 2017, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/rationalism-empiricism/](../r/rationalism-empiricism.md)>
 
 [^martin-2003]: Martin, Jay, 2003, *The Education of John Dewey: A Biography*, New York: Columbia University Press.
 
@@ -1025,7 +1022,7 @@ Aesthetic concepts and fine-grained meanings are rooted, then, in the organism�
 
 [^perry-1935]: Perry, Ralph Barton, 1935 [1996], *The Thought and Character of William James*, Nashville, TN: The Vanderbilt Library of American Philosophy.
 
-[^phillips-2013]: Phillips, D.C. and Harvey Siegel, 2013, “Philosophy of Education”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/education-philosophy/](https://plato.stanford.edu/archives/fall2013/entries/education-philosophy/)>
+[^phillips-2013]: Phillips, D.C. and Harvey Siegel, 2013, “Philosophy of Education”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/education-philosophy/](../e/education-philosophy.md)>
 
 [^rogers-2012]: Rogers, Melvin L., 2012, *The Undiscovered Dewey: Religion, Morality, and the Ethos of Democracy*, New York: Columbia University Press.
 

@@ -2,7 +2,7 @@
 
 > （《common-knowledge》词条补充材料，源：plato.stanford.edu/entries/common-knowledge/proof2-15.html）
 
-#### Supplement to Common Knowledge
+## Supplement to Common Knowledge
 
 ## Proof of Lemma 2.15
 

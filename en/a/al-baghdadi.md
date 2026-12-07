@@ -1,4 +1,5 @@
 # ‘Abd al-Latif al-Baghdadi
+
 **First published Wed Sep 9, 2015; substantive revision Thu Sep 28, 2023**
 
 *Martini Bonadeo, Cecilia*
@@ -37,46 +38,46 @@ Ibn Shakir al-Kutubi’s list is shorter. It numbers fifteen discourses by ‘Ab
 
 The works which have come down to us, or at least those contained in manuscripts so far identified (Martini Bonadeo 2013, Fedouache - Ajoun - Ben Ahmed 2018)[^fedouache-2018][^martini-2018][^martini-2013][^martini-2018-2], concerning *hadith*, lexicography, and grammar are
 
-- the *Compendium for the Language of Hadith* (al-Radi 1977, 1979)[^radi-1977][^radi-1979];
-- the *Extract from the Book of the Essay on the Diadem in the Swords of the Prophet*;
-- ‘Abd al-Latif’s commentary on the caliph al-Nasir’s collection of traditions entitled *Rawh al-‘arifin*;
-- the *Extract from the Expressions of the Prophet and the Companions of the Prophet and his Followers*.
+* the *Compendium for the Language of Hadith* (al-Radi 1977, 1979)[^radi-1977][^radi-1979];
+* the *Extract from the Book of the Essay on the Diadem in the Swords of the Prophet*;
+* ‘Abd al-Latif’s commentary on the caliph al-Nasir’s collection of traditions entitled *Rawh al-‘arifin*;
+* the *Extract from the Expressions of the Prophet and the Companions of the Prophet and his Followers*.
 
 About *fiqh* (law) there are
 
-- the *Brief Study of the Laws in the Codes of Egypt*;
-- the *Commentary on the Collection by Abu Yahya ‘Abd al-Rahim ibn Nubata al-Fariqi*.
+* the *Brief Study of the Laws in the Codes of Egypt*;
+* the *Commentary on the Collection by Abu Yahya ‘Abd al-Rahim ibn Nubata al-Fariqi*.
 
 About mathematics there is
 
-- the *Book of That Which is Evident in Indian Mathematics*.
+* the *Book of That Which is Evident in Indian Mathematics*.
 
 On medicine some works survived:
 
-- the *Commentary on the Prognostics according to Hippocrates* (Joosse & Pormann 2012)[^joosse-2012];
-- the *Commentary on the Aphorisms of Hippocrates* (Joosse & Pormann 2012)[^joosse-2012];
-- the *Commentary on Hunayn’s Medical Questions*;
-- the *Commentary on the Anatomy of Lutfallah al-Misri*;
-- the *Note on the Anatomy of the Commentary on the Revision*;
-- the treatise *On the Principles of Simple Medical Substances and their Natural Qualities*.
+* the *Commentary on the Prognostics according to Hippocrates* (Joosse & Pormann 2012)[^joosse-2012];
+* the *Commentary on the Aphorisms of Hippocrates* (Joosse & Pormann 2012)[^joosse-2012];
+* the *Commentary on Hunayn’s Medical Questions*;
+* the *Commentary on the Anatomy of Lutfallah al-Misri*;
+* the *Note on the Anatomy of the Commentary on the Revision*;
+* the treatise *On the Principles of Simple Medical Substances and their Natural Qualities*.
 
 Concerning philosophy, there are:
 
-- the *Essay on the Senses and Two Questions on their Function* (Ghalioungui & Abdou 1972; reprint Ghalioungui 1985)[^ghalioungui-1972][^ghalioungui-1985];
-- the *Questions on Natural Science* (Ghalioungui & Abdou 1972; reprint Ghalioungui 1985)[^ghalioungui-1972][^ghalioungui-1985];
-- the *Book on the Science of Metaphysics* (Badawi 1955a,b; Neuwirth 1976, 1977–78, 1978; Ajoun 2017; Martini Bonadeo 2017)[^ajoun-2017][^badawi-1955a][^neuwirth-1976][^neuwirth-1977][^martini-2017].
+* the *Essay on the Senses and Two Questions on their Function* (Ghalioungui & Abdou 1972; reprint Ghalioungui 1985)[^ghalioungui-1972][^ghalioungui-1985];
+* the *Questions on Natural Science* (Ghalioungui & Abdou 1972; reprint Ghalioungui 1985)[^ghalioungui-1972][^ghalioungui-1985];
+* the *Book on the Science of Metaphysics* (Badawi 1955a,b; Neuwirth 1976, 1977–78, 1978; Ajoun 2017; Martini Bonadeo 2017)[^ajoun-2017][^badawi-1955a][^neuwirth-1976][^neuwirth-1977][^martini-2017].
 
 Besides these works further eleven treatises have been preserved—among which is the already mentioned *Book of the Two Pieces of Advice*—in the miscellaneous manuscript Bursa, *Hüseyin Çelebi* 823 (Stern 1962; Jad 2017; Fedouache - Ajoun - Ben Ahmed 2018, 3–236)[^fedouache-2018][^jad-2017][^stern-1962]:
 
-- ‘Abd al-Latif’s criticism of the notes written by Fakhr al-Din al-Razi on several passages from the *Kulliyyat* section of Avicenna’s *Canon* (fols 1v–19v and 28r–34r);
-- ‘Abd al-Latif’s criticism of the treatise on the *Sura of Pure Intention* by Fakhr al-Din al-Razi (fols 34r–38v and 20r–23r);
-- the treatise *On the Quiddity of Space According to Ibn al-Haytham* (fols 23v–27v and 39r–52r; see Rashed 2002, 4, 908–53)[^rashed-2002] in which ‘Abd al-Latif’s attempt to refute Ibn al-Haytham’s geometrization of place and to restore Aristotle’s definition is a sort of defense of the primacy of philosophy compared to mathematics (El-Bizri 2007)[^el-bizri-2007];
-- the treatise *On Mixing* (fols 52v–62r) concerning the combination of various elements in compound substances;
-- the *Dispute Between an Alchemist and a Theoretical Philosopher* (fols 100v–123v; Josse 2008, 2014; Jad 2019)[^jad-2019];
-- the treatise *On Minerals and the Confutation of Alchemy* (fols 124r–132r);
-- the *Excerpta from the works of the philosophers* chosen by ‘Abd al-Latif (fols 132v–135v; Rashed 2004)[^rashed-2004] which are related to Alexander of Aphrodisias’ *Quaestiones* (I 11a, II 28, III 9) and an Arabic *Quaestio*, work number 39 ascribed to Alexander of Aphrodisias in Ibn Abi Usaybi‘a’s list of Alexander’s works;
-- the *Excerpta from medical works* chosen by ‘Abd al-Latif (fols 138r–140v) in the form of a little handbook of pharmacology, which presents the therapeutic effects of thirty-one different plants;
-- the treatise *On Diabetes* (fols 140v–149r; Thies 1971; Degen 1977)[^thies-1971][^degen-1977].
+* ‘Abd al-Latif’s criticism of the notes written by Fakhr al-Din al-Razi on several passages from the *Kulliyyat* section of Avicenna’s *Canon* (fols 1v–19v and 28r–34r);
+* ‘Abd al-Latif’s criticism of the treatise on the *Sura of Pure Intention* by Fakhr al-Din al-Razi (fols 34r–38v and 20r–23r);
+* the treatise *On the Quiddity of Space According to Ibn al-Haytham* (fols 23v–27v and 39r–52r; see Rashed 2002, 4, 908–53)[^rashed-2002] in which ‘Abd al-Latif’s attempt to refute Ibn al-Haytham’s geometrization of place and to restore Aristotle’s definition is a sort of defense of the primacy of philosophy compared to mathematics (El-Bizri 2007)[^el-bizri-2007];
+* the treatise *On Mixing* (fols 52v–62r) concerning the combination of various elements in compound substances;
+* the *Dispute Between an Alchemist and a Theoretical Philosopher* (fols 100v–123v; Josse 2008, 2014; Jad 2019)[^jad-2019];
+* the treatise *On Minerals and the Confutation of Alchemy* (fols 124r–132r);
+* the *Excerpta from the works of the philosophers* chosen by ‘Abd al-Latif (fols 132v–135v; Rashed 2004)[^rashed-2004] which are related to Alexander of Aphrodisias’ *Quaestiones* (I 11a, II 28, III 9) and an Arabic *Quaestio*, work number 39 ascribed to Alexander of Aphrodisias in Ibn Abi Usaybi‘a’s list of Alexander’s works;
+* the *Excerpta from medical works* chosen by ‘Abd al-Latif (fols 138r–140v) in the form of a little handbook of pharmacology, which presents the therapeutic effects of thirty-one different plants;
+* the treatise *On Diabetes* (fols 140v–149r; Thies 1971; Degen 1977)[^thies-1971][^degen-1977].
 
 ## 2. What Philosophical Research is
 
@@ -198,21 +199,17 @@ Alchemy and its false presumptions must be distinguished from scientific knowled
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-baghdadi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-baghdadi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-baghdadi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-baghdadi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-baghdadi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-baghdadi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-baghdadi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-baghdadi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Brief Bibliographical Guides in Medieval Islamic Philosophy and Theology](http://philosophy.cua.edu/faculty/druart/bibliographical-guide.cfm), by Thérèse-Anne Druart
-- [IDEO: Dominican Institute for Oriental Studies](http://www.ideo-cairo.org/), Cairo.
-- [Greek into Arabic: Philosophical Concepts and Linguistic Bridges](http://www.greekintoarabic.eu/)
+* [Brief Bibliographical Guides in Medieval Islamic Philosophy and Theology](http://philosophy.cua.edu/faculty/druart/bibliographical-guide.cfm), by Thérèse-Anne Druart
+* [IDEO: Dominican Institute for Oriental Studies](http://www.ideo-cairo.org/), Cairo.
+* [Greek into Arabic: Philosophical Concepts and Linguistic Bridges](http://www.greekintoarabic.eu/)
 
 ## Related Entries
 
-al-Farabi | al-Kindi | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Aristotle | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Plato | Plotinus | Proclus | Theology of Aristotle
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Aristotle](../a/aristotle.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Proclus](../p/proclus.md) | [Theology of Aristotle](../t/theology-aristotle.md)
 
 [^ajoun-2017]: Ajoun, Y., 2017, *Ma ba‘d al-tabi‘a*, *ta’alif Muwaffaq al-Din ‘Abd al-Latif ibn Yunus al-Bagdadi* (Metaphysics by Muwaffaq al-Din ‘Abd al-Latif ibn Yunus al-Bagdadi), Beirut: Dar al-Kutub al-‘ilmiyya.
 

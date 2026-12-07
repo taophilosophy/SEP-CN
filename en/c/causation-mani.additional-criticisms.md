@@ -2,7 +2,7 @@
 
 > （《causation-mani》词条补充材料，源：plato.stanford.edu/entries/causation-mani/additional-criticisms.html）
 
-#### Supplement to Causation and Manipulability
+## Supplement to Causation and Manipulability
 
 ## Additional Recent Criticisms of the Interventionist Account
 

@@ -2,7 +2,7 @@
 
 > （《biodiversity》词条补充材料，源：plato.stanford.edu/entries/biodiversity/figdesc.html）
 
-#### Supplement to Biodiversity
+## Supplement to Biodiversity
 
 ## Long descriptions for some figures in Biodiversity
 

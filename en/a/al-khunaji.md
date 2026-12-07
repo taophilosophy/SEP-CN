@@ -1,4 +1,5 @@
 # Afḍal al-Dīn al-Khūnajī
+
 **First published Thu Sep 10, 2026**
 
 *Zolghadr, Behnam*
@@ -272,11 +273,11 @@ Khūnajī’s account of the contraposition of an absolute proposition in the ex
 
 Accordingly, the contrapositives of “every external $J$ is an external $B$” are as follows (for simplicity, I only present the negative contrapositives, *Kashf al-Asrār*, 158–161):
 
-- Nothing that is always non-$B$ in the external world is ever $J$ in the external world.
-- Nothing that never implies $B$ is perpetually $J$ in the external world.
-- Nothing that is perpetually non-$B$ in the external world is perpetually $J$ in the external world.
-- Nothing that perpetually implies non-$B$ is perpetually $J$ in the external world.
-- Nothing that is perpetually non-$B$ in the external world implies $J$ perpetually.
+* Nothing that is always non-$B$ in the external world is ever $J$ in the external world.
+* Nothing that never implies $B$ is perpetually $J$ in the external world.
+* Nothing that is perpetually non-$B$ in the external world is perpetually $J$ in the external world.
+* Nothing that perpetually implies non-$B$ is perpetually $J$ in the external world.
+* Nothing that is perpetually non-$B$ in the external world implies $J$ perpetually.
 
 These examples show the complexities that Khūnajī navigates in this discussion. He also examines the implication relations between all these complex propositions and attempts to formulate general rules based on them (for the details of the whole discussion, see Zolghadr forthcoming-a, ch. 5).
 
@@ -386,20 +387,16 @@ Khūnajī’s multi-domain semantics and his account of the objecthood of the im
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-khunaji). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-khunaji/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-khunaji&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-khunaji/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-khunaji" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-khunaji/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-khunaji&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-khunaji/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Proof Positive: The Logical Tradition](https://historyofphilosophy.net/podcast/islamic-world/eastern-traditions/later-logic), episode 180 of the podcast *History of Philosophy Without Any Gaps*.
-- [Avicenna (Ibn Sina): Logic](https://iep.utm.edu/ibn-sina-avicenna-logic/), entry in the Internet Encyclopedia of Philosophy
+* [Proof Positive: The Logical Tradition](https://historyofphilosophy.net/podcast/islamic-world/eastern-traditions/later-logic), episode 180 of the podcast *History of Philosophy Without Any Gaps*.
+* [Avicenna (Ibn Sina): Logic](https://iep.utm.edu/ibn-sina-avicenna-logic/), entry in the Internet Encyclopedia of Philosophy
 
 ## Related Entries
 
-al-Razi, Fakhr al-Din | Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic | Ibn Sina [Avicenna] | Ibn Sina [Avicenna]: logic | logic: connexive
+[al-Razi, Fakhr al-Din](../a/al-din-al-razi.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic](../a/arabic-islamic-language.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Ibn Sina \[Avicenna\]: logic](../i/ibn-sina-logic.md) | [logic: connexive](../l/logic-connexive.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Confirmation
+
 **First published Thu May 30, 2013; substantive revision Mon Aug 4, 2025**
 
 *Crupi, Vincenzo*
@@ -43,10 +44,10 @@ The second possibility considered by Nicod (“the *absence* of $G$ in a case of
 
 So, to sum up, we have four illustrations of how Hempel’s theory articulates Nicod’s basic ideas, to wit:
 
-- (the observation report of) a white swan (directly) Hempel-confirms that all swans are white;
-- (the observation report of) a white swan also Hempel-confirms that a further swan will be white;
-- (the observation report of) a non-white swan (directly) Hempel-disconfirms that all swans are white;
-- (the observation report of) a non-white swan also Hempel-disconfirms that a further swan will be white.
+* (the observation report of) a white swan (directly) Hempel-confirms that all swans are white;
+* (the observation report of) a white swan also Hempel-confirms that a further swan will be white;
+* (the observation report of) a non-white swan (directly) Hempel-disconfirms that all swans are white;
+* (the observation report of) a non-white swan also Hempel-disconfirms that a further swan will be white.
 
 ### 1.2 Two paradoxes and other difficulties
 
@@ -246,17 +247,17 @@ As we will see, the ordinal level of analysis is a solid and convenient middle g
 
 **Qualitative confirmation from ordinal relations** (QC) For any $h, e, k \in \bL$ and any $P \in \bP$:
 
-- $e$ $C_{P}$-*confirms* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) \gt C_{P}(\neg h, e\mid k);$
-- $e$ $C_{P}$-*disconfirms* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) \lt C_{P}(\neg h, e\mid k);$
-- $e$ is $C_{P}$-*neutral for* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) = C_{P}(\neg h, e\mid k).$
+* $e$ $C_{P}$-*confirms* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) \gt C_{P}(\neg h, e\mid k);$
+* $e$ $C_{P}$-*disconfirms* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) \lt C_{P}(\neg h, e\mid k);$
+* $e$ is $C_{P}$-*neutral for* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) = C_{P}(\neg h, e\mid k).$
 
 Given Theorem 1, (P0), (P1) and (P2) can be combined with the definitions in (QC) to derive the following qualitative notion of probabilistic confirmation as firmness:
 
 **Confirmation as firmness ($F$-confirmation, qualitative)** For any $h, e, k \in \bL$ and any $P \in \bP$:
 
-- $e$ $F$-*confirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \gt \bfrac{1}{2};$
-- $e$ $F$-*disconfirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \lt \bfrac{1}{2};$
-- $e$ *is* $F$-*neutral for* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) = \bfrac{1}{2}.$
+* $e$ $F$-*confirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \gt \bfrac{1}{2};$
+* $e$ $F$-*disconfirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \lt \bfrac{1}{2};$
+* $e$ *is* $F$-*neutral for* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) = \bfrac{1}{2}.$
 
 The point of qualitative $F$-confirmation is thus straightforward: $h$ is said to be (dis)confirmed by $e$ (given $k$) if it is more likely than not to be true (false). (Sometimes a threshold higher than a probability $\bfrac{1}{2}$ is identified, but this complication would add little for our present purposes.)
 
@@ -322,9 +323,9 @@ We’ve seen that the firmness notion of probabilistic confirmation can be singl
 
 **Probabilistic relevance confirmation (qualitative)** For any $h, e, k \in \bL$ and any $P\in \bP:$
 
-- $e$ *relevance-confirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k)\gt P(h\mid k);$
-- $e$ *relevance-disconfirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k)\lt P(h\mid k);$
-- $e$ *is relevance-neutral for* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) = P(h\mid k).$
+* $e$ *relevance-confirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k)\gt P(h\mid k);$
+* $e$ *relevance-disconfirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k)\lt P(h\mid k);$
+* $e$ *is relevance-neutral for* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) = P(h\mid k).$
 
 The point of relevance confirmation is that the credibility of a hypothesis can be *changed* in either a positive (confirmation in a strict sense) or negative way (disconfirmation) by the evidence concerned (given $k$). Confirmation (in the strict sense) thus reflects an increase from initial to final probability, whereas disconfirmation reflects a decrease (see Achinstein 2005 for some diverging views on this very idea)[^achinstein-2005].
 
@@ -461,20 +462,16 @@ Without a doubt, (i) and (ii) fall far short of a full and satisfactory solution
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confirmation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/confirmation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=confirmation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/confirmation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confirmation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/confirmation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=confirmation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/confirmation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hawthorne, J. and B. Fitelson, 2010, [An Even Better Solution to the Paradox of the Ravens](http://fitelson.org/wason_addendum.pdf), manuscript available online (PDF).
-- Milne, P., 2010, [Measuring Confirmation](http://fitelson.org/few/few_10/milne.pdf) (PDF), slides for a talk at the 7th Annual Formal Epistemology Workshop, Konstanz, 2–4 September 2010.
+* Hawthorne, J. and B. Fitelson, 2010, [An Even Better Solution to the Paradox of the Ravens](http://fitelson.org/wason_addendum.pdf), manuscript available online (PDF).
+* Milne, P., 2010, [Measuring Confirmation](http://fitelson.org/few/few_10/milne.pdf) (PDF), slides for a talk at the 7th Annual Formal Epistemology Workshop, Konstanz, 2–4 September 2010.
 
 ## Related Entries
 
-Carnap, Rudolf | epistemology: Bayesian | evidence | Hempel, Carl | induction: problem of | logic: inductive | probability, interpretations of | statistics, philosophy of
+[Carnap, Rudolf](../c/carnap.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [evidence](../e/evidence.md) | [Hempel, Carl](../h/hempel.md) | [induction: problem of](../i/induction-problem.md) | [logic: inductive](../l/logic-inductive.md) | [probability, interpretations of](../p/probability-interpret.md) | [statistics, philosophy of](../s/statistics.md)
 
 ### Acknowledgments
 
@@ -484,7 +481,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^baker-2003]: Baker, A., 2003, “Quantitative Parsimony and Explanatory Power”, *British Journal for the Philosophy of Science*, 54: 245–259.
 
-[^barnes-2018]: Barnes, E.C., 2018, “Prediction versus Accommodation”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/prediction-accommodation/](https://plato.stanford.edu/archives/fall2018/entries/prediction-accommodation/)>.
+[^barnes-2018]: Barnes, E.C., 2018, “Prediction versus Accommodation”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/prediction-accommodation/](../p/prediction-accommodation.md)>.
 
 [^betz-2013]: Betz, G., 2013, “Revamping Hypothetico-Deductivism: A Dialectic Account of Confirmation”, *Erkenntnis*, 78: 991–1009.
 
@@ -538,7 +535,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^douglas-2013]: Douglas, H. and P.D. Magnus, 2013, “Why Novel Prediction Matters”, *Studies in History and Philosophy of Science*, 44: 580–589.
 
-[^douven-2017]: Douven, I., 2017, “Abduction”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), URL = <[https://plato.stanford.edu/archives/sum2017/entries/abduction/](https://plato.stanford.edu/archives/sum2017/entries/abduction/)>.
+[^douven-2017]: Douven, I., 2017, “Abduction”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), URL = <[https://plato.stanford.edu/archives/sum2017/entries/abduction/](../a/abduction.md)>.
 
 [^douven-2021]: –––, 2021, “Tracking Confirmation”, *Philosophy of Science*, 88: 398–414.
 
@@ -630,7 +627,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^hájek-2008]: Hájek, A., 2008. “Arguments For—Or Against—Probabilism?”, *British Journal for the Philosophy of Science*, 59: 793–819.
 
-[^hájek-2019]: –––, 2019, “Interpretations of Probability”, E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), URL = <[https://plato.stanford.edu/archives/fall2019/entries/probability-interpret/](https://plato.stanford.edu/archives/fall2019/entries/probability-interpret/)>.
+[^hájek-2019]: –––, 2019, “Interpretations of Probability”, E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), URL = <[https://plato.stanford.edu/archives/fall2019/entries/probability-interpret/](../p/probability-interpret.md)>.
 
 [^hájek-2008-2]: Hájek, A. and J. Joyce, 2008, “Confirmation”, in S. Psillos and M. Curd (eds.), *Routledge Companion to the Philosophy of Science*, New York: Routledge, pp. 115–29.
 
@@ -638,7 +635,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^hawthorne-2011]: –––, 2011, “Confirmation Theory”, in D. Gabbay, P. Thagard, J. Woods, P.S. Bandyopadhyay, and M. Forster (eds.), *Handbook of the Philosophy of Science: Philosophy of Statistics*, Dordrecht: Elsevier, pp. 333–389.
 
-[^hawthorne-2018]: –––, 2018, “Inductive Logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), URL = <[https://plato.stanford.edu/archives/spr2018/entries/logic-inductive/](https://plato.stanford.edu/archives/spr2018/entries/logic-inductive/)>.
+[^hawthorne-2018]: –––, 2018, “Inductive Logic”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), URL = <[https://plato.stanford.edu/archives/spr2018/entries/logic-inductive/](../l/logic-inductive.md)>.
 
 [^heckerman-1988]: Heckerman, D., 1988, “An Axiomatic Framework for Belief Updates”, in J.F. Lemmer and L.N. Kanal (eds.), *Uncertainty in Artificial Intelligence* 2, Amsterdam: North-Holland, pp. 11–22.
 
@@ -676,7 +673,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^jeffrey-1995]: Jeffrey, R., 1995, “Probability Reparation: The Problem of New Explanation”, *Philosophical Studies*, 77: 97–101.
 
-[^joyce-2019]: Joyce, J., 2019, “Bayes’ Theorem”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), URL = <[https://plato.stanford.edu/archives/spr2019/entries/bayes-theorem/](https://plato.stanford.edu/archives/spr2019/entries/bayes-theorem/)>.
+[^joyce-2019]: Joyce, J., 2019, “Bayes’ Theorem”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), URL = <[https://plato.stanford.edu/archives/spr2019/entries/bayes-theorem/](../b/bayes-theorem.md)>.
 
 [^joyce-2011]: –––, 2011, “The Development of Subjective Bayesianism”, in Gabbay, Hartmann, and Woods, 2011, pp. 415–476.
 
@@ -872,7 +869,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^steele-2013]: Steele, K. and C. Werndl, 2013, “Climate Models, Calibration, and Confirmation”, *British Journal for the Philosophy of Science*, 64: 609–635.
 
-[^strasser-2019]: Strasser, C. and G.A. Antonelli, 2019, “Non-monotonic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/logic-nonmonotonic/](https://plato.stanford.edu/archives/sum2019/entries/logic-nonmonotonic/)>.
+[^strasser-2019]: Strasser, C. and G.A. Antonelli, 2019, “Non-monotonic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/logic-nonmonotonic/](../l/logic-nonmonotonic.md)>.
 
 [^strevens-2001]: Strevens, M., 2001, “The Bayesian Treatment of Auxiliary Hypotheses”, *British Journal for the Philosophy of Science*, 52: 515–537.
 
@@ -896,7 +893,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^viale-2000]: Viale, R. and D. Osherson, 2000, “The Diversity Principle and the Little Scientist Hypothesis”, *Foundations of Science*, 5: 239–253.
 
-[^vineberg-2016]: Vineberg, S., 2016, “Dutch Book Arguments”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), URL = <[https://plato.stanford.edu/archives/spr2016/entries/dutch-book/](https://plato.stanford.edu/archives/spr2016/entries/dutch-book/)>.
+[^vineberg-2016]: Vineberg, S., 2016, “Dutch Book Arguments”, in E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), URL = <[https://plato.stanford.edu/archives/spr2016/entries/dutch-book/](../d/dutch-book.md)>.
 
 [^votsis-2014]: Votsis, I., 2014, “Objectivity in Confirmation: Post Hoc Monsters and Novel Predictions”, *Studies in the History and Philosophy of Science*, 45: 70–78.
 
@@ -912,7 +909,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^woodward-1983]: Woodward, J., 1983, “Glymour on Theory Confirmation”, *Philosophical Studies*, 43: 147–152.
 
-[^woodward-2019]: –––, 2019, “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), E.N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/](https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/)>.
+[^woodward-2019]: –––, 2019, “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), E.N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/](../s/scientific-explanation.md)>.
 
 [^worrall-1978]: Worrall, J., 1978, “The Ways in Which the Methodology of Scientific Research Programmes Improves on Popper’s Methodology”, in G. Radnitzky and G. Andersson (eds.), *Progress and Rationality in Science*, Dordrecht: Reidel, 1978, pp. 45–70.
 

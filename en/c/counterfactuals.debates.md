@@ -2,33 +2,33 @@
 
 > （《counterfactuals》词条补充材料，源：plato.stanford.edu/entries/counterfactuals/debates.html）
 
-#### Supplement to Counterfactuals
+## Supplement to Counterfactuals
 
 ## Debates over Counterfactual Principles
 
 This supplemental entry provides an overview of some of the debates over various counterfactual principles, such as:
 
-- A.1 Centering Principles
-- A.2 Uniqueness Principles and the Duality of *might* and *would*
-- A.3 The Limit Assumption
-- A.4 SDA and REA
-- A.5 Uniformity Principles
-- A.6 Import-Export
+* A.1 Centering Principles
+* A.2 Uniqueness Principles and the Duality of *might* and *would*
+* A.3 The Limit Assumption
+* A.4 SDA and REA
+* A.5 Uniformity Principles
+* A.6 Import-Export
 
-As we’ll see, many of these principles “correspond” to non-trivial constraints on world-orderings in the ordering semantics. Very roughly, a counterfactual principle P corresponds to a constraint C on world-orderings iff the class of world-orderings that satisfy C is the largest class of world-orderings over which P is valid. (For more about correspondence theory, see the entry on modal logic.)
+As we’ll see, many of these principles “correspond” to non-trivial constraints on world-orderings in the ordering semantics. Very roughly, a counterfactual principle P corresponds to a constraint C on world-orderings iff the class of world-orderings that satisfy C is the largest class of world-orderings over which P is valid. (For more about correspondence theory, see the entry on [modal logic](../l/logic-modal.md).)
 
 Throughout, we minimally assume $\leq_w$ is a total preorder (see section 5.1) and that $R$ is reflexive (i.e., $w \in R(w)$). This ensures the following minimal principles hold, which we appeal to throughout:
 
-- **Identity:** $\vDash {{A}} \mathbin{>} {{A}}$
-- **Right Weakening:** if ${{B}} \vDash {{C}}$, then ${{A}} \mathbin{>} {{B}} \vDash {{A}} \mathbin{>} {{C}}$
-- **Agglomeration:** ${{A}} \mathbin{>} {{B}}, {{A}} \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} ({{B}} \wedge {{C}})$
-- **Replacement of Equivalent Antecedents (REA):** if $\vDash {{A}} \equiv {{B}}$, then $\vDash ({{A}} \mathbin{>} {{C}}) \equiv ({{B}} \mathbin{>} {{C}})$
-- **T Axiom:** $A \vDash \neg({{A}} \mathbin{>} \bot)$
+* **Identity:** $\vDash {{A}} \mathbin{>} {{A}}$
+* **Right Weakening:** if ${{B}} \vDash {{C}}$, then ${{A}} \mathbin{>} {{B}} \vDash {{A}} \mathbin{>} {{C}}$
+* **Agglomeration:** ${{A}} \mathbin{>} {{B}}, {{A}} \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} ({{B}} \wedge {{C}})$
+* **Replacement of Equivalent Antecedents (REA):** if $\vDash {{A}} \equiv {{B}}$, then $\vDash ({{A}} \mathbin{>} {{C}}) \equiv ({{B}} \mathbin{>} {{C}})$
+* **T Axiom:** $A \vDash \neg({{A}} \mathbin{>} \bot)$
 
 Regarding the T Axiom, note that $\neg({{A}} \mathbin{>} \bot)$ is true iff there is an accessible ${{A}}$-world, i.e., ${{A}}$ is possible. Similarly, $\neg{{A}} \mathbin{>} \bot$ is true iff $\neg{{A}}$ is true at no accessible world, i.e., ${{A}}$ is necessary. This gives us a way to define $\Box$ and $\Diamond$ in terms of $\mathbin{>}$, which we implicitly use below:
 
-- $\Box{{A}} \mathrel{\colon=} (\neg{{A}} \mathbin{>} \bot)$
-- $\Diamond{{A}} \mathrel{\colon=} \neg({{A}} \mathbin{>} \bot)$
+* $\Box{{A}} \mathrel{\colon=} (\neg{{A}} \mathbin{>} \bot)$
+* $\Diamond{{A}} \mathrel{\colon=} \neg({{A}} \mathbin{>} \bot)$
 
 With these definitions, the statement of the T Axiom above reduces to the typical statement from modal logic (viz., ${{A}} \vDash \Diamond{{A}}$, or, equivalently, $\Box{{A}} \vDash {{A}}$).
 
@@ -36,12 +36,12 @@ With these definitions, the statement of the T Axiom above reduces to the typica
 
 Centering principles are motivated by the intuitive idea that nothing is closer or more similar to a world than it is to itself. Two constraints on world-orderings capture this idea:
 
-- **weak centering:** every world is at least as close to itself as any other world if $x \in R(w)$, then $w \leq_w x$
-- **(strong) centering:** every world is the unique closest world to itself if $x \in R(w)$ and $x \neq w$, then $w <_w x$
+* **weak centering:** every world is at least as close to itself as any other world if $x \in R(w)$, then $w \leq_w x$
+* **(strong) centering:** every world is the unique closest world to itself if $x \in R(w)$ and $x \neq w$, then $w <_w x$
 
 Weak centering corresponds to the following natural principle:
 
-- **Modus Ponens**: ${{A}} \mathbin{>} {{C}}, A \vDash {{C}}$
+* **Modus Ponens**: ${{A}} \mathbin{>} {{C}}, A \vDash {{C}}$
 
 In support of Modus Ponens, the following inference seems valid:
 
@@ -75,7 +75,7 @@ Since the soldier is accurate, (A2a) seems true. And (A2b) is true by stipulatio
 
 Strong centering corresponds to a stronger principle, which entails Modus Ponens (via the T Axiom):
 
-- **And-to-If** (i.e., **True-True**): ${{A}}, {{C}} \vDash {{A}} \mathbin{>} {{C}}$
+* **And-to-If** (i.e., **True-True**): ${{A}}, {{C}} \vDash {{A}} \mathbin{>} {{C}}$
 
 In support of this principle, the following dialogue seems felicitous:
 
@@ -107,13 +107,13 @@ David Lewis and Robert Stalnaker were both prominent defenders of the variably s
 
 The first point of disagreement was over uniqueness:
 
-- **uniqueness (linearity):** there are no ties, i.e., distinct worlds cannot be equally close if $x \equiv_w y$, then $x = y$
+* **uniqueness (linearity):** there are no ties, i.e., distinct worlds cannot be equally close if $x \equiv_w y$, then $x = y$
 
 Assuming the limit assumption (section B.3), uniqueness corresponds to the following principles (which are provably equivalent using the minimal principles above):
 
-- **Conditional Excluded Middle (CEM)**: $\vDash ({{A}} \mathbin{>} {{C}}) \vee ({{A}} \mathbin{>} \neg{{C}})$
-- **Negation Commutativity**: $\Diamond{{A}} \vDash \neg({{A}} \mathbin{>} {{C}}) \equiv ({{A}} \mathbin{>} \neg{{C}})$
-- **Disjunction Distributivity**: ${{A}} \mathbin{>} ({{B}} \vee {{C}}) \vDash ({{A}} \mathbin{>} {{B}}) \vee ({{A}} \mathbin{>} {{C}})$
+* **Conditional Excluded Middle (CEM)**: $\vDash ({{A}} \mathbin{>} {{C}}) \vee ({{A}} \mathbin{>} \neg{{C}})$
+* **Negation Commutativity**: $\Diamond{{A}} \vDash \neg({{A}} \mathbin{>} {{C}}) \equiv ({{A}} \mathbin{>} \neg{{C}})$
+* **Disjunction Distributivity**: ${{A}} \mathbin{>} ({{B}} \vee {{C}}) \vDash ({{A}} \mathbin{>} {{B}}) \vee ({{A}} \mathbin{>} {{C}})$
 
 Stalnaker (1968: 46, 1981) famously defended these principles. Lewis (1973b: §3.4) famously rejected them.
 
@@ -141,7 +141,7 @@ If Bizet and Verdi were compatriots, Verdi might be French.
 
 Yet (A6a) is equivalent to the negation of (A5b), and (A6b) is equivalent to the negation of (A5a), given the following principle:
 
-- **Duality**: $\vDash ({{A}} \mathbin{>}_m {{C}}) \equiv \neg({{A}} \mathbin{>} \neg{{C}})$, where $\mathbin{>}_m$ symbolizes *might*-counterfactuals
+* **Duality**: $\vDash ({{A}} \mathbin{>}_m {{C}}) \equiv \neg({{A}} \mathbin{>} \neg{{C}})$, where $\mathbin{>}_m$ symbolizes *might*-counterfactuals
 
 More generally, CEM and Duality together entail the collapse of *might*- and *would*-counterfactuals, i.e., that ${{A}} \mathbin{>}_m {{C}}$ is equivalent to $\Diamond{{A}} \wedge ({{A}} \mathbin{>} {{C}})$!
 
@@ -177,7 +177,7 @@ If the coin were flipped, it would land tails. ${{F}} \mathbin{>} \neg{{H}}$
 
 Now, (A9a) and (A9b) are mutually exclusive: they can’t both be true. By the law of total probability, it follows that the probability of their disjunction is the sum of the probabilities of each disjunct, which comes to 100%. This suggests every instance of CEM has probability 1, which is hard to explain unless CEM holds. (For further arguments, see Stalnaker 1981; Williams 2010; Santorio 2017; Mandelkern 2018c; Khoo 2022.)
 
-In reply to the counterexample in (A5), Stalnaker (1980, 1984: Ch. 7) analyzes such cases as vagueness in the similarity of worlds along supervaluationist lines (cf. van Fraassen 1966; Swanson 2012; see the entries on vagueness and the sorites paradox). The basic idea is that there is indeterminacy in the notion of similarity being used. Under one resolution (A5a) is true while under another (A5b) is true. But every resolution makes one or the other true.
+In reply to the counterexample in (A5), Stalnaker (1980, 1984: Ch. 7) analyzes such cases as vagueness in the similarity of worlds along supervaluationist lines (cf. van Fraassen 1966; Swanson 2012; see the entries on [vagueness](../v/vagueness.md) and the [sorites paradox](../s/sorites-paradox.md)). The basic idea is that there is indeterminacy in the notion of similarity being used. Under one resolution (A5a) is true while under another (A5b) is true. But every resolution makes one or the other true.
 
 In reply to the Duality problem, Stalnaker (1980, 1984: Ch.7) suggests the *might* in *might*-counterfactuals takes wide scope over the entire counterfactual and generally expresses a kind of epistemic possibility (DeRose (1999) strengthens “generally” to “always”). Stalnaker (1984: 43–44) motivates this by observing that (A10a) seems equivalent to (A10b). J. Bennett (2003) alternatively suggests (A10a) is equivalent to (A10c), where *might* only scopes over the consequent (cf. Lewis 1986b).
 
@@ -205,7 +205,7 @@ The debates over CEM and Duality continue to attract arguments on each side (van
 
 The second point of disagreement between Lewis and Stalnaker was over the limit assumption:
 
-- **limit assumption (well-foundedness):** there are no “infinite descending chains” of ever closer and closer worlds there are no $x_1,x_2,x_3,\dots$ where $x_1 >_w x_2 >_w x_3 > \cdots$ ad infinitum
+* **limit assumption (well-foundedness):** there are no “infinite descending chains” of ever closer and closer worlds there are no $x_1,x_2,x_3,\dots$ where $x_1 >_w x_2 >_w x_3 > \cdots$ ad infinitum
 
 Equivalently, this says there is always at least one closest $P$-world whenever $P$ is possible (i.e., if $\varnothing \neq P \subseteq W$, there is an $x \in P$ where $x \leq_w y$ for all $y \in P$). Stalnaker (1968, 1981) accepts this assumption. Lewis (1973b: 20) rejects it.
 
@@ -219,7 +219,7 @@ Stalnaker (1981, 1984: 141–142) replies that, in most contexts, not every minu
 
 Pollock (1976: 20) and Herzberger (1979) provide a more powerful defense of the limit assumption. They observe it corresponds to the following “infinitary” principle:
 
-- **Infinite Agglomeration**: ${{A}} \mathbin{>} {{C}}_1, {{A}} \mathbin{>} {{C}}_2, {{A}} \mathbin{>} {{C}}_3,\dots \vDash {{A}} \mathbin{>} ({{C}}_1 \wedge {{C}}_2 \wedge {{C}}_3 \wedge \cdots)$
+* **Infinite Agglomeration**: ${{A}} \mathbin{>} {{C}}_1, {{A}} \mathbin{>} {{C}}_2, {{A}} \mathbin{>} {{C}}_3,\dots \vDash {{A}} \mathbin{>} ({{C}}_1 \wedge {{C}}_2 \wedge {{C}}_3 \wedge \cdots)$
 
 Many theorists find this principle as plausible as its finite counterpart, Agglomeration (see Fine 2012b for a thorough defense). Indeed, Infinite Agglomeration can be used to undermine Lewis’s own counterexample. Consider the following series of counterfactuals:
 
@@ -261,7 +261,7 @@ So, if the left switch were flipped up, the light would be on.
 
 Generally, inferences of this form seem valid. This suggests the following principle holds:
 
-- **Simplification of Disjunctive Antecedents (SDA)**: $({{A}} \vee {{B}}) \mathbin{>} {{C}} \vDash ({{A}} \mathbin{>} {{C}}) \wedge ({{B}} \mathbin{>} {{C}})$
+* **Simplification of Disjunctive Antecedents (SDA)**: $({{A}} \vee {{B}}) \mathbin{>} {{C}} \vDash ({{A}} \mathbin{>} {{C}}) \wedge ({{B}} \mathbin{>} {{C}})$
 
 However, SDA is not valid on the ordering semantics (see Figure 4). The closest ${{A}} \vee {{B}}$-worlds may all be ${{A}}$-worlds, while the closest ${{B}}$-worlds are strictly further. In that case, $({{A}} \vee {{B}}) \mathbin{>} {{C}}$ may fail to ensure ${{B}} \mathbin{>} {{C}}$ is true. Many theorists view this as a serious problem for variably strict analyses (Fine 1975; Nute 1975b; Loewer 1976; Ellis, Jackson, and Pargetter 1977; Warmbrōd 1981a).
 
@@ -299,7 +299,7 @@ SDA implies that both of these sentences are false. For example, (A16a) is false
 
 That said, the ordering semantics validates a restricted version of SDA:
 
-- **Limited SDA**: $\neg(({{A}} \vee {{B}}) \mathbin{>} \neg{{A}}), ({{A}} \vee {{B}}) \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} {{C}}$
+* **Limited SDA**: $\neg(({{A}} \vee {{B}}) \mathbin{>} \neg{{A}}), ({{A}} \vee {{B}}) \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} {{C}}$
 
 Ordering theorists may thus argue that in examples like (A14), where SDA seems valid, speakers are (perhaps naturally) implicitly assuming a missing premise needed to make the argument strictly valid, viz., (A17):
 
@@ -333,12 +333,12 @@ By De Morgan’s laws, the antecedents of these conditionals are equivalent: $\n
 
 Another controversy is over principles concerning when two counterfactual antecedents may be treated in a “uniform” manner. The most widely discussed uniformity principle is what Nute (1980b: 52) (for reasons unknown to us) calls “CSO” (also called “Counterfactual Equivalence” (Bacon 2023), “Reciprocity” (McHugh and Klochowicz 2024), or “Substitution of Subjunctive Equivalents” (Starr 2019)):
 
-- **CSO**: ${{A}} \mathbin{>} {{B}}, {{B}} \mathbin{>} {{A}} \vDash ({{A}} \mathbin{>} {{C}}) \equiv ({{B}} \mathbin{>} {{C}})$
+* **CSO**: ${{A}} \mathbin{>} {{B}}, {{B}} \mathbin{>} {{A}} \vDash ({{A}} \mathbin{>} {{C}}) \equiv ({{B}} \mathbin{>} {{C}})$
 
 Given the minimal counterfactual principles above, CSO is equivalent to the conjunction of two other principles:
 
-- **Limited Antecedent Strengthening**: ${{A}} \mathbin{>} {{B}}, {{A}} \mathbin{>} {{C}} \vDash ({{A}} \wedge {{B}}) \mathbin{>} {{C}}$
-- **Limited Transitivity**: ${{A}} \mathbin{>} {{B}}, ({{A}} \wedge {{B}}) \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} {{C}}$
+* **Limited Antecedent Strengthening**: ${{A}} \mathbin{>} {{B}}, {{A}} \mathbin{>} {{C}} \vDash ({{A}} \wedge {{B}}) \mathbin{>} {{C}}$
+* **Limited Transitivity**: ${{A}} \mathbin{>} {{B}}, ({{A}} \wedge {{B}}) \mathbin{>} {{C}} \vDash {{A}} \mathbin{>} {{C}}$
 
 The ordering semantics validates all of these principles. In support of them, many of their instances seem reasonable. Here is an example of CSO:
 
@@ -404,7 +404,7 @@ If the soldier had shot the prisoner and the captain hadn’t given the order to
 
 This supports a more general principle, which states right-nested conditionals are equivalent to unnested conditionals with conjunctive antecedents:
 
-- **Import-Export**: $\vDash ({{A}} \mathbin{>} ({{B}} \mathbin{>} {{C}})) \equiv (({{A}} \wedge {{B}}) \mathbin{>} {{C}})$
+* **Import-Export**: $\vDash ({{A}} \mathbin{>} ({{B}} \mathbin{>} {{C}})) \equiv (({{A}} \wedge {{B}}) \mathbin{>} {{C}})$
 
 Intuitively, this says one can “import” a right-nested antecedent into the main antecedent, and one can “export” a conjunct in the main antecedent into its own nested antecedent.
 
@@ -432,8 +432,8 @@ While (A25b) is clearly defective, Santorio suggests (A25a) has a coherent readi
 
 Moreover, Gibbard (1981) famously proved a triviality result that suggests Export is problematic:
 
-- **Gibbard’s Triviality Result** If Modus Ponens, Import-Export, and Conditional Proof (if ${{A}} \vDash {{B}}$, then $\vDash {{A}} \rightarrow {{B}}$) all hold, and if $\vDash$ obeys classical logic, then $\mathbin{>}$ is equivalent to the material conditional $\supset$.
-- *Proof:* By Modus Ponens, ${{A}} \mathbin{>} {{B}} \vDash {{A}} \supset {{B}}$. Conversely:
+* **Gibbard’s Triviality Result** If Modus Ponens, Import-Export, and Conditional Proof (if ${{A}} \vDash {{B}}$, then $\vDash {{A}} \rightarrow {{B}}$) all hold, and if $\vDash$ obeys classical logic, then $\mathbin{>}$ is equivalent to the material conditional $\supset$.
+* *Proof:* By Modus Ponens, ${{A}} \mathbin{>} {{B}} \vDash {{A}} \supset {{B}}$. Conversely:
 
 $$\begin{align} \tag*{1.} &A \supset B &\text{(premise)} \\ \tag*{2.} &((A \supset B) \wedge A) \gt B &\text{(Conditional Proof)} \\ \tag*{3.} &(A \supset B) \gt (A \gt B) &\text{(Import-Export,2)} \\ \tag*{4.} &A \gt B &\text{(Modus Ponens,1,3)} \end{align}$$
 

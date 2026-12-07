@@ -1,4 +1,5 @@
 # Civil Rights
+
 **First published Wed Nov 6, 2024**
 
 *West, Robin L.*
@@ -127,20 +128,16 @@ These new civil rights are therefore based, philosophically, not on whatever vis
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=civil-rights). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/civil-rights/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=civil-rights&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/civil-rights/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=civil-rights" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/civil-rights/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=civil-rights&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/civil-rights/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Altman, Andrew “Civil Rights”, *Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/civil-rights/](https://plato.stanford.edu/archives/fall2024/entries/civil-rights/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=civil-rights).]
-- [CAIN Web Service, The Civil Rights Campaign: A Chronology of Main Events in Ireland](https://cain.ulster.ac.uk/events/crights/chron.htm)
+* Altman, Andrew “Civil Rights”, *Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/civil-rights/](../c/civil-rights.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=civil-rights).]
+* [CAIN Web Service, The Civil Rights Campaign: A Chronology of Main Events in Ireland](https://cain.ulster.ac.uk/events/crights/chron.htm)
 
 ## Related Entries
 
-affirmative action | critical philosophy of race | democracy | disability: and justice | discrimination | equality: of opportunity | feminist philosophy, interventions: philosophy of law | homosexuality | identity politics | liberalism | representation, political | rights: group | rights: human | social minimum [basic income]
+[affirmative action](../a/affirmative-action.md) | [critical philosophy of race](../c/critical-phil-race.md) | [democracy](../d/democracy.md) | [disability: and justice](../d/disability-justice.md) | [discrimination](../d/discrimination.md) | [equality: of opportunity](../e/equal-opportunity.md) | [feminist philosophy, interventions: philosophy of law](../f/feminism-law.md) | [homosexuality](../h/homosexuality.md) | [identity politics](../i/identity-politics.md) | [liberalism](../l/liberalism.md) | [representation, political](../p/political-representation.md) | [rights: group](../r/rights-group.md) | [rights: human](../r/rights-human.md) | [social minimum \[basic income\]](../s/social-minimum.md)
 
 ## Notes（原文脚注）
 
@@ -148,8 +145,8 @@ affirmative action | critical philosophy of race | democracy | disability: and j
 
 [^note-2]: Key passages from [U.S. Constitution Amendment XIV](https://en.wikisource.org/wiki/Additional_amendments_to_the_United_States_Constitution#Amendment_XIV), ratified 9 July 1868
 
-- § 1 “All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws”.
-- § 5 “The Congress shall have power to enforce, by appropriate legislation, the provisions of this article”.
+* § 1 “All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws”.
+* § 5 “The Congress shall have power to enforce, by appropriate legislation, the provisions of this article”.
 
 [^note-3]: [US Constitution, Article IV](https://constitution.congress.gov/constitution/article-4/), Section 2, first part, “The Citizens of each State shall be entitled to all Privileges and Immunities of Citizens in the several States.”
 

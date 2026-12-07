@@ -1,4 +1,5 @@
 # Divine Revelation
+
 **First published Fri Jul 17, 2020; substantive revision Wed Jun 26, 2024**
 
 *Wahlberg, Mats*
@@ -318,19 +319,15 @@ However, perhaps a better way of defending Barth is suggested by Hans Urs von Ba
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=divine-revelation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/divine-revelation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=divine-revelation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/divine-revelation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=divine-revelation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/divine-revelation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=divine-revelation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/divine-revelation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- DeRose, Keith, 1999, “[Voodoo Epistemology](https://campuspress.yale.edu/keithderose/voodoo-epistemology/)”, text of comments on Alvin Plantinga’s book, *Warranted Christian Belief*, delivered to a meeting of the Society of Christian Philosophers on 27 December 1999.
+* DeRose, Keith, 1999, “[Voodoo Epistemology](https://campuspress.yale.edu/keithderose/voodoo-epistemology/)”, text of comments on Alvin Plantinga’s book, *Warranted Christian Belief*, delivered to a meeting of the Society of Christian Philosophers on 27 December 1999.
 
 ## Related Entries
 
-Aquinas, Thomas | Christian theology, philosophy and | faith | hiddenness of God | miracles | propositions | religion: epistemology of | religion: philosophy of | religious diversity | religious experience | testimony: epistemological problems of | theology, natural and natural religion
+[Aquinas, Thomas](../a/aquinas.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [faith](../f/faith.md) | [hiddenness of God](../d/divine-hiddenness.md) | [miracles](../m/miracles.md) | [propositions](../p/propositions.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religion: philosophy of](../p/philosophy-religion.md) | [religious diversity](../r/religious-pluralism.md) | [religious experience](../r/religious-experience.md) | [testimony: epistemological problems of](../t/testimony-episprob.md) | [theology, natural and natural religion](../n/natural-theology.md)
 
 ## Notes（原文脚注）
 

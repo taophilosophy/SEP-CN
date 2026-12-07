@@ -1,4 +1,5 @@
 # The Cambridge Platonists
+
 **First published Wed Oct 3, 2001; substantive revision Thu Oct 8, 2026**
 
 *Hutton, Sarah*
@@ -35,7 +36,7 @@ More also published a short treatise on ethics entitled *Enchiridion Ethicum* (t
 
 More used a number of different genres for conveying his philosophical ideas to non-specialist readers. The most popular among these were his *Philosophical Poems* (1647) and his *Divine Dialogues* (1668). In *Conjectura cabbalistica* (1653), he presented core themes of his philosophy in the form of an exposition of occulted truths contained in the first book of Genesis. Subsequently he undertook a detailed study of the Jewish Kabbalist texts translated and published by Knorr von Rosenroth in *Kabbala denudata* (1679). These studies were based on the belief, then current, that kabbalistic writings contained, in symbolic form, original truths of philosophy, as well as of religion. Kabbalism therefore exemplified the compatibility of philosophy and faith. In addition to philosophy More published several studies of biblical prophecy (e.g. *Apocalypsis apocalypseos*, 1680, *Paralipomena prophetica*, 1685). In 1675, More prepared a Latin translation of his works, *Opera omnia* which ensured his philosophy reached a European audience as well as an English one.
 
-For further details, see the separate entry on Henry More.
+For further details, see the separate entry on [Henry More](../h/henry-more.md).
 
 ## Ralph Cudworth
 
@@ -61,7 +62,7 @@ The intellectual legacy of the Cambridge Platonists extends not just to philosop
 
 As the first philosophers to write primarily and consistently in the English language (preceded only by Sir Kenelm Digby), the impact of the Cambridge Platonists is still felt in English philosophical terminology, through their coinage of such familiar terms as ‘materialism‘, ‘consciousness‘, and ‘Cartesianism‘. Although their critique of Descartes, Hobbes, Spinoza has ensured that they are never completely ignored in philosophical history, their contribution to philosophy has been under-appreciated especially in the 20th century, when their philosophical interests and style of argument were out of kilter with modern analytic philosophy. Like other non-canonical philosophers they have been poorly served by narrowly canonical approaches to the history of philosophy. They were dismissed as out of touch with mainstream philosophy (most notoriously by Ernst Cassirer and Alexandre Koyré). Their religious interests has led to them being regarded as primarily theologians, or even clergymen or mystics (a tendency which persists even today). Latterly, however, a revival of interest is underway, thanks to better-informed and more historically nuanced approaches to the history of philosophy (see Darwall 1995, Beiser 1996, Gill 2006, Irwin 2008, Pasnau 2011, Hutton 2015, Kaldas 2024)[^beiser-1996][^hutton-2015][^hutton-2015-2][^irwin-2008][^pasnau-2011].
 
-For further details, see the separate entry on Ralph Cudworth.
+For further details, see the separate entry on [Ralph Cudworth](../c/cudworth.md).
 
 ## References（引用注释）
 
@@ -73,20 +74,16 @@ For further details, see the separate entry on Ralph Cudworth.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cambridge-platonists). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cambridge-platonists/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cambridge-platonists&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cambridge-platonists/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cambridge-platonists" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cambridge-platonists/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cambridge-platonists&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cambridge-platonists/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Cambridge Platonist Research Group](https://cprg.hypotheses.org/) blog.
-- [The Cambridge Platonist Sourcebook](https://www.cambridge-platonism.divinity.cam.ac.uk), Cambridge Platonists Project.
+* [Cambridge Platonist Research Group](https://cprg.hypotheses.org/) blog.
+* [The Cambridge Platonist Sourcebook](https://www.cambridge-platonism.divinity.cam.ac.uk), Cambridge Platonists Project.
 
 ## Related Entries
 
-consciousness: seventeenth-century theories of | Conway, Lady Anne | Cudworth, Ralph | Masham, Lady Damaris | More, Henry | Norris, John | Price, Richard | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of]
+[consciousness: seventeenth-century theories of](../c/consciousness-17th.md) | [Conway, Lady Anne](../c/conway.md) | [Cudworth, Ralph](../c/cudworth.md) | [Masham, Lady Damaris](../l/lady-masham.md) | [More, Henry](../h/henry-more.md) | [Norris, John](../j/john-norris.md) | [Price, Richard](../r/richard-price.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md)
 
 [^anfray-1648]: Anfray, Jean-Pascal (ed.), *Descartes-More. Correspondance 1648–1655*. Paris: Elliot, 2023.
 

@@ -1,4 +1,5 @@
 # Disability and Health Care Rationing
+
 **First published Fri Jan 29, 2016**
 
 *Bickenbach, Jerome*
@@ -186,11 +187,7 @@ Currently, the dilemma posed by whether, and how, disability should be taken int
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disability-care-rationing). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/disability-care-rationing/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=disability-care-rationing&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/disability-care-rationing/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disability-care-rationing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/disability-care-rationing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=disability-care-rationing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/disability-care-rationing/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -198,7 +195,7 @@ Currently, the dilemma posed by whether, and how, disability should be taken int
 
 ## Related Entries
 
-disability: and justice | disability: and well-being | disability: definitions and models | equality | ethics, biomedical: justice, inequality, and health | feminist philosophy, topics: perspectives on disability | justice: distributive
+[disability: and justice](../d/disability-justice.md) | [disability: and well-being](../d/disability-well-being.md) | [disability: definitions and models](../d/disability.md) | [equality](../e/equality.md) | [ethics, biomedical: justice, inequality, and health](../j/justice-inequality-health.md) | [feminist philosophy, topics: perspectives on disability](../f/feminism-disability.md) | [justice: distributive](../j/justice-distributive.md)
 
 [^albrecht-1999]: Albrecht, G.A. and P.J. Devlieger, 1999, “The disability paradox: High quality of life against all odds”, *Social Science and Medicine*, 48: 977–988.
 

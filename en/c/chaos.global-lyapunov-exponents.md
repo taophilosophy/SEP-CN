@@ -2,7 +2,7 @@
 
 > （《chaos》词条补充材料，源：plato.stanford.edu/entries/chaos/global-lyapunov-exponents.html）
 
-#### Supplement to Chaos
+## Supplement to Chaos
 
 ## Global Lyapunov Exponent
 
@@ -66,4 +66,4 @@ As a practical matter, all finite uncertainties saturate at the diameter of the 
 
 Nonzero Lyapunov exponents do indicate that the dynamics of a system involves trajectory stretching and folding. This is the kind of process that can lead two initially nearby trajectories diverging away from one another. It’s the specific kind of stretching and folding dynamics that picks out a system as chaotic, but such dynamics is much harder to mathematically characterize in a general way compared to computing global Lyapunov exponents. Stretching of trajectories is associated with the explosive growth in uncertainties, while folding confines all trajectories to a region of state space.
 
-I also want to briefly draw attention to the observer-dependent nature of global Lyapunov exponents in special relativity. Global Lyapunov exponents change in magnitude under Lorentz transformations (Zheng, Misra, and Atmanspacher 2003), though not in sign (e.g., positive exponents are always positive under Lorentz transformations). However, under Rindler transformations, global Lyapunov exponents aren’t invariant. A system characterized as chaotic under SD or Chaos$_{\lambda}$ for an accelerated Rindler observer turns out to lack positive global exponents for an inertial Minkowski observer, and vice versa. Along with simultaneity subtleties raised for observers by special relativity (see conventionality of simultaneity), Lyapunov exponents turn out to also have observer-dependent features for pairs of observers in different reference frames. Implication for understanding chaos remain largely unexplored.
+I also want to briefly draw attention to the observer-dependent nature of global Lyapunov exponents in special relativity. Global Lyapunov exponents change in magnitude under Lorentz transformations (Zheng, Misra, and Atmanspacher 2003), though not in sign (e.g., positive exponents are always positive under Lorentz transformations). However, under Rindler transformations, global Lyapunov exponents aren’t invariant. A system characterized as chaotic under SD or Chaos$_{\lambda}$ for an accelerated Rindler observer turns out to lack positive global exponents for an inertial Minkowski observer, and vice versa. Along with simultaneity subtleties raised for observers by special relativity (see [conventionality of simultaneity)](../s/spacetime-convensimul.md), Lyapunov exponents turn out to also have observer-dependent features for pairs of observers in different reference frames. Implication for understanding chaos remain largely unexplored.

@@ -1,4 +1,5 @@
 # Confucius
+
 **First published Tue Mar 31, 2020; substantive revision Thu May 2, 2024**
 
 *Csikszentmihalyi, Mark*
@@ -157,20 +158,16 @@ Earlier, the usage of “Confucius” as a metonym for Chinese traditional cultu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confucius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/confucius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=confucius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/confucius/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confucius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/confucius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=confucius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/confucius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Chinese Text Project: The Analects](https://ctext.org/analects)
-- [Culture Chinoise (French)](http://wengu.tartarie.com/)
+* [Chinese Text Project: The Analects](https://ctext.org/analects)
+* [Culture Chinoise (French)](http://wengu.tartarie.com/)
 
 ## Related Entries
 
-Chinese Philosophy: ethics | Chinese Philosophy: Song-Ming Confucianism | Japanese Philosophy: Confucian | Mencius | Xunzi | Zhu Xi
+[Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: Song-Ming Confucianism](../s/song-ming-confucianism.md) | [Japanese Philosophy: Confucian](../j/japanese-confucian.md) | [Mencius](../m/mencius.md) | [Xunzi](../x/xunzi.md) | [Zhu Xi](../z/zhu-xi.md)
 
 ## Notes（原文脚注）
 

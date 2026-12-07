@@ -2,7 +2,7 @@
 
 > （《fictionalism-modal》词条补充材料，源：plato.stanford.edu/entries/fictionalism-modal/supplement1.html）
 
-#### Supplement to Modal Fictionalism
+## Supplement to Modal Fictionalism
 
 ## A Persisting Problem For Fictionalism About Possible Worlds
 
@@ -35,7 +35,6 @@ Firstly, it seems *ad hoc*. Possibility seems to be the same thing in both the s
 It is too early to say that a Rosen-style modal fictionalism must be abandoned — after all, merely showing that it has not yet succeeded in analysing the full range of modal claims (e.g. modal danglers) does not imply that it cannot do so, but only that it has not. However, even given the Menzies/Pettit modifications to Rosen’s original proposal, modal danglers remain a difficulty for modal fictionalism. Those eager to promote fictionalist analyses of possible worlds talk owe us an answer to this problem.[^note-15]
 
 Return to Modal Fictionalism
-
 
 ## Notes（原文脚注，引自主文）
 

@@ -1,4 +1,5 @@
 # Feminist Perspectives on Rape
+
 **First published Wed May 13, 2009; substantive revision Thu Oct 15, 2026**
 
 *Whisnant, Rebecca*
@@ -241,26 +242,22 @@ Feminist theorizing about rape draws on a rich tradition of feminist scholarship
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-rape). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-rape/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-rape&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-rape/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-rape" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-rape/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-rape&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-rape/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Davis, Angela, 2000, ‘[The Color of Violence Against Women](https://casac.ca/the-color-of-violence-against-women/)”, originally published in *ColorLines* magazine, now hosted at the Canadian Association of Sexual Assault Centres.
-- Mann, B., 2018, “[Trump’s New Taunt, Kavanaugh’s Defense and How Misogyny Rules](https://www.nytimes.com/2018/10/03/opinion/kavanaugh-misogyny-epistemic-worlds.html)”, *New York Times*, Opinion section (The Stone), 3 October 2018.
-- Millar, T.M., 2013. “[Steubenville: Humiliation Was the Point of the Exercise](https://yesmeansyesblog.wordpress.com/2013/03/18/steubenville-humiliation-was-the-point-of-the-exercise/)”, blog post at *Yes Means Yes!*.
-- [End Violence Against Women](http://www.endvaw.org/).
-- [Incite!: Women of Color Against Violence](http://www.incite-national.org/).
-- [National Online Resource Center on Violence Against Women](http://www.vawnet.org/).
-- [National Sexual Violence Resource Center](http://www.nsvrc.org/).
-- ‘[Rape Is …](http://www.rapeis.org/).’ (Website for a documentary produced by Cambridge Documentary Films)
+* Davis, Angela, 2000, ‘[The Color of Violence Against Women](https://casac.ca/the-color-of-violence-against-women/)”, originally published in *ColorLines* magazine, now hosted at the Canadian Association of Sexual Assault Centres.
+* Mann, B., 2018, “[Trump’s New Taunt, Kavanaugh’s Defense and How Misogyny Rules](https://www.nytimes.com/2018/10/03/opinion/kavanaugh-misogyny-epistemic-worlds.html)”, *New York Times*, Opinion section (The Stone), 3 October 2018.
+* Millar, T.M., 2013. “[Steubenville: Humiliation Was the Point of the Exercise](https://yesmeansyesblog.wordpress.com/2013/03/18/steubenville-humiliation-was-the-point-of-the-exercise/)”, blog post at *Yes Means Yes!*.
+* [End Violence Against Women](http://www.endvaw.org/).
+* [Incite!: Women of Color Against Violence](http://www.incite-national.org/).
+* [National Online Resource Center on Violence Against Women](http://www.vawnet.org/).
+* [National Sexual Violence Resource Center](http://www.nsvrc.org/).
+* ‘[Rape Is …](http://www.rapeis.org/).’ (Website for a documentary produced by Cambridge Documentary Films)
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | autonomy: personal | colonialism | feminist philosophy, interventions: ethics | feminist philosophy, interventions: liberal feminism | feminist philosophy, interventions: philosophy of law | feminist philosophy, topics: perspectives on autonomy | feminist philosophy, topics: perspectives on objectification | feminist philosophy, topics: perspectives on power | feminist philosophy, topics: perspectives on sex and gender | feminist philosophy, topics: perspectives on the body | legal philosophy | property and ownership | race | respect | terrorism | war
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [colonialism](../c/colonialism.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, interventions: philosophy of law](../f/feminism-law.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [feminist philosophy, topics: perspectives on objectification](../f/feminism-objectification.md) | [feminist philosophy, topics: perspectives on power](../f/feminist-power.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [feminist philosophy, topics: perspectives on the body](../f/feminist-body.md) | legal philosophy | [property and ownership](../p/property.md) | [race](../r/race.md) | [respect](../r/respect.md) | [terrorism](../t/terrorism.md) | [war](../w/war.md)
 
 ## Notes（原文脚注）
 

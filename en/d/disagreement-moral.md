@@ -1,4 +1,5 @@
 # Moral Disagreement
+
 **First published Wed Dec 8, 2021; substantive revision Fri Mar 13, 2026**
 
 *Tersman, Folke*
@@ -214,20 +215,16 @@ The availability of these ways to respond to overgeneralization objections adds 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disagreement-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/disagreement-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=disagreement-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/disagreement-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disagreement-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/disagreement-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=disagreement-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/disagreement-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [World Values Survey](https://www.worldvaluessurvey.org/wvs.jsp).
-- [Cambridge Encyclopedia of Anthropology](https://www.anthroencyclopedia.com/entry/ethics-morality/).
+* [World Values Survey](https://www.worldvaluessurvey.org/wvs.jsp).
+* [Cambridge Encyclopedia of Anthropology](https://www.anthroencyclopedia.com/entry/ethics-morality/).
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | disagreement | moral anti-realism | moral epistemology | morality: and evolutionary biology | moral non-naturalism | moral psychology: empirical approaches | moral realism | moral relativism | moral skepticism | naturalism: moral | relativism
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [disagreement](../d/disagreement.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral epistemology](../m/moral-epistemology.md) | [morality: and evolutionary biology](../m/morality-biology.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [moral realism](../m/moral-realism.md) | [moral relativism](../m/moral-relativism.md) | [moral skepticism](../s/skepticism-moral.md) | [naturalism: moral](../n/naturalism-moral.md) | [relativism](../r/relativism.md)
 
 ## Notes（原文脚注）
 
@@ -307,7 +304,7 @@ cognitivism vs. non-cognitivism, moral | disagreement | moral anti-realism | mor
 
 [^doris-2007]: Doris, John, and Stich, Stephen, 2007, “As a Matter of Fact: Empirical Perspectives on Ethics”, in F. Jackson and M. Smith (eds.), *The Oxford Handbook of Contemporary Philosophy*, Oxford: Oxford University Press, 114–152.
 
-[^doris-2020]: Doris, John, Stich, Stephen, Phillips, Jonathan, and Walmsley, Lachlan, 2020, “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/moral-realism/](https://plato.stanford.edu/archives/spr2020/entries/moral-realism/)>.
+[^doris-2020]: Doris, John, Stich, Stephen, Phillips, Jonathan, and Walmsley, Lachlan, 2020, “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/moral-realism/](../m/moral-realism.md)>.
 
 [^dreier-1999]: Dreier, James, 1999, “Transforming Expressivism”, *Noûs*, 33 (4): 558–572.
 
@@ -329,11 +326,11 @@ cognitivism vs. non-cognitivism, moral | disagreement | moral anti-realism | mor
 
 [^fitzpatrick-2014]: Fitzpatrick, Simon, 2014, “Moral Realism, Moral Disagreement, and Moral Psychology”, *Philosophical Papers*, 43 (2): 161–190.
 
-[^fitzpatrick-2021]: FitzPatrick, William, 2021, “Morality and Evolutionary Biology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/morality-biology/](https://plato.stanford.edu/archives/spr2021/entries/morality-biology/)>.
+[^fitzpatrick-2021]: FitzPatrick, William, 2021, “Morality and Evolutionary Biology”, *The Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/morality-biology/](../m/morality-biology.md)>.
 
 [^francén-2010]: Francén, Ragnar, 2010, “No Deep Disagreement for New Relativists”, *Philosophical Studies*, 151 (1): 19–37.
 
-[^frances-2019]: Frances, Bryan, 2019, “Disagreement”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/disagreement/](https://plato.stanford.edu/archives/win2019/entries/disagreement/)>.
+[^frances-2019]: Frances, Bryan, 2019, “Disagreement”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/disagreement/](../d/disagreement.md)>.
 
 [^fraser-2010]: Fraser, Ben and Hauser, Marc, 2010, “The Argument from Disagreement and the Role of Cross-Cultural Empirical Data”, *Mind and Language*, 25 (5): 541–560.
 
@@ -429,19 +426,19 @@ cognitivism vs. non-cognitivism, moral | disagreement | moral anti-realism | mor
 
 [^pöltzler-2020]: Pöltzler, Thomas, 2020, “Against Overgeneralization Objections to the Argument from Moral Disagreement”, *South African Journal of Philosophy*, 39 (3): 261–273.
 
-[^quong-2018]: Quong, Jonathan, 2018, “Public Reason”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/public-reason/](https://plato.stanford.edu/archives/spr2018/entries/public-reason/)>.
+[^quong-2018]: Quong, Jonathan, 2018, “Public Reason”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/public-reason/](../p/public-reason.md)>.
 
 [^risberg-2019]: Risberg, Olle, and Tersman, Folke, 2019, “A New Route from Moral Disagreement to Moral Skepticism”, *Journal of the American Philosophical Association*, 5: 189–207.
 
 [^roojen-2006]: van Roojen, Mark, 2006, “Knowing Enough to Disagree: A New Response to the Moral Twin Earth Argument”, in R. Shafer-Landau (ed.), *Oxford Studies in Metaethics* 1, Oxford: Oxford University Press: 161–194.
 
-[^roojen-2018]: –––, 2018, “Moral Cognitivism vs Non-Cognitivism”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/moral-cognitivism/](https://plato.stanford.edu/archives/fall2018/entries/moral-cognitivism/)>.
+[^roojen-2018]: –––, 2018, “Moral Cognitivism vs Non-Cognitivism”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/moral-cognitivism/](../m/moral-cognitivism.md)>.
 
 [^rowland-2020]: Rowland, Richard, 2020, *Moral Disagreement*, London: Routledge.
 
 [^sampson-2019]: Sampson, Eric, 2019, “The Self-Undermining Argument from Disagreement”, in R. Shafer-Landau (ed.), *Oxford Studies in Metaethics* 14, Oxford: Oxford University Press: 23–46.
 
-[^sayre-mccord-2015]: Sayre-McCord, Geoffrey, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](https://plato.stanford.edu/archives/spr2015/entries/moral-realism/)>.
+[^sayre-mccord-2015]: Sayre-McCord, Geoffrey, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](../m/moral-realism.md)>.
 
 [^schafer-2012]: Schafer, Karl, 2012, “Assessor Relativism and the Problem of Moral Disagreement”, *The Southern Journal of Philosophy* 50 (4): 602–620.
 

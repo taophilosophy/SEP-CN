@@ -1,4 +1,5 @@
 # Category Mistakes
+
 **First published Fri Jul 5, 2019; substantive revision Tue Jan 7, 2025**
 
 *Magidor, Ofra*
@@ -519,11 +520,7 @@ In summary, how one accounts for category mistakes can interact in intericate wa
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=category-mistakes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/category-mistakes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=category-mistakes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/category-mistakes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=category-mistakes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/category-mistakes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=category-mistakes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/category-mistakes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -531,7 +528,7 @@ In summary, how one accounts for category mistakes can interact in intericate wa
 
 ## Related Entries
 
-categories | compositionality | meaning, theories of | pragmatics | presupposition | Ryle, Gilbert
+[categories](../c/categories.md) | [compositionality](../c/compositionality.md) | [meaning, theories of](../m/meaning.md) | [pragmatics](../p/pragmatics.md) | [presupposition](../p/presupposition.md) | [Ryle, Gilbert](../r/ryle.md)
 
 ## Notes（原文脚注）
 

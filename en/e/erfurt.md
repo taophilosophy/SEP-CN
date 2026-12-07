@@ -1,4 +1,5 @@
 # Thomas of Erfurt
+
 **First published Mon May 6, 2002; substantive revision Mon Sep 11, 2023**
 
 *Zupko, Jack*
@@ -75,11 +76,7 @@ For more recent influence, we need look no further than Jacques Derrida, who men
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erfurt). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/erfurt/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=erfurt&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/erfurt/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erfurt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/erfurt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=erfurt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/erfurt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -87,7 +84,7 @@ For more recent influence, we need look no further than Jacques Derrida, who men
 
 ## Related Entries
 
-Buridan, John [Jean] | categories: medieval theories of | Duns Scotus, John | Heidegger, Martin | Meister Eckhart | Peirce, Charles Sanders | Radulphus Brito | semiotics: medieval | Simon of Faversham | singular terms: medieval theories of
+[Buridan, John \[Jean\]](../b/buridan.md) | [categories: medieval theories of](../m/medieval-categories.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Heidegger, Martin](../h/heidegger.md) | [Meister Eckhart](../m/meister-eckhart.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Radulphus Brito](../r/radulphus-brito.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [Simon of Faversham](../s/simon-faversham.md) | [singular terms: medieval theories of](../s/singular-terms-medieval.md)
 
 ## Notes（原文脚注）
 

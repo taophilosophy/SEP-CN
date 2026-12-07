@@ -1,4 +1,5 @@
 # Alexander Crummell
+
 **First published Mon Jun 6, 2011; substantive revision Thu Dec 19, 2024**
 
 *Thompson, Stephen*
@@ -177,11 +178,7 @@ This awkward paternalism is difficult for the contemporary reader to accept. It 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander-crummell). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alexander-crummell/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alexander-crummell&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alexander-crummell/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander-crummell" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alexander-crummell/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alexander-crummell&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alexander-crummell/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -189,7 +186,7 @@ This awkward paternalism is difficult for the contemporary reader to accept. It 
 
 ## Related Entries
 
-africana-philosophy | Cooper, Anna Julia | Douglass, Frederick | moral epistemology | race | weakness of will | Whewell, William
+africana-philosophy | [Cooper, Anna Julia](../a/anna-julia-cooper.md) | [Douglass, Frederick](../f/frederick-douglass.md) | [moral epistemology](../m/moral-epistemology.md) | [race](../r/race.md) | [weakness of will](../w/weakness-will.md) | [Whewell, William](../w/whewell.md)
 
 [^crummell-nd]: Crummell, Alexander, [*AC*], Papers, Schomburg Center for Research in Black Culture, The New York Public Library.
 

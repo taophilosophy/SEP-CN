@@ -1,11 +1,12 @@
 # Evidence
+
 **First published Fri Aug 11, 2006; substantive revision Mon Jul 28, 2014**
 
 *Kelly, Thomas*
 
 > For my own part, I think that if one were looking for a single phrase to capture the stage to which philosophy has progressed, ‘the study of evidence’ would be a better choice than ‘the study of language’.
 >    —A.J. Ayer, *Philosophy in the Twentieth Century*
-
+>
 > And when we try to define ‘evidence’ … we find it very difficult.
 >    —R.G. Collingwood, *The Idea of History*
 
@@ -46,7 +47,7 @@ Consider an historical example that is often thought to illustrate this phenomen
 
 Assume for the sake of illustration that what one is justified in believing does in fact depend upon the space of alternative hypotheses of which one is aware: as new hypotheses are introduced, one's justification for believing already proposed hypotheses changes. Given the Evidentialist thesis that differences in justification are always underwritten by differences in evidence, it follows that a complete specification of one's evidence at any given time will make reference to the set of hypotheses which one is aware of at that time. This is an example of the way in which intuitive judgments about what individuals are justified in believing in certain circumstances, when coupled with a commitment to Evidentialism, can drive one's theory of evidence (i.e., make a difference to which items one classifies as ‘evidence’ in one's theorizing).
 
-The justifying or rationalizing role of evidence is also central to other prominent epistemological views, including views which are strictly speaking incompatible with Evidentialism as formulated above. Consider, for example, Bayesianism. (See the entry on Bayesian epistemology.) The Bayesian holds that what it is reasonable for one to believe depends both on the evidence to which one is exposed as well as on one's prior probability distribution. According to the Bayesian then, two individuals who share exactly the same total evidence might differ in what it is reasonable for them to believe about some question in virtue of having started with different prior probability distributions. Still, inasmuch as Bayesians often focus upon rational belief *change*, or on what is involved in rationally revising one's beliefs over time, the justificatory role of evidence retains a certain pride of place within the Bayesian scheme. For Bayesians typically maintain that that which distinguishes those changes in one's beliefs that are reasonable from those that are not is that the former, unlike the latter, involve responding to newly-acquired evidence in an appropriate way.[^note-8] Thus, for the Bayesian no less than for the Evidentialist, it is evidence which justifies that which stands in need of justification.
+The justifying or rationalizing role of evidence is also central to other prominent epistemological views, including views which are strictly speaking incompatible with Evidentialism as formulated above. Consider, for example, Bayesianism. (See the entry on [Bayesian epistemology](../e/epistemology-bayesian.md).) The Bayesian holds that what it is reasonable for one to believe depends both on the evidence to which one is exposed as well as on one's prior probability distribution. According to the Bayesian then, two individuals who share exactly the same total evidence might differ in what it is reasonable for them to believe about some question in virtue of having started with different prior probability distributions. Still, inasmuch as Bayesians often focus upon rational belief *change*, or on what is involved in rationally revising one's beliefs over time, the justificatory role of evidence retains a certain pride of place within the Bayesian scheme. For Bayesians typically maintain that that which distinguishes those changes in one's beliefs that are reasonable from those that are not is that the former, unlike the latter, involve responding to newly-acquired evidence in an appropriate way.[^note-8] Thus, for the Bayesian no less than for the Evidentialist, it is evidence which justifies that which stands in need of justification.
 
 Notably, even views which tend to marginalize the role of a subject's evidence in determining facts about what he or she is justified in believing typically do not take facts about the subject's evidence to be wholly irrelevant. Consider, for example, *reliabilist* theories of epistemic justification (Goldman 1979, 1986)[^goldman-1979][^goldman-1986]. In its purest and most straightforward form, reliabilism holds that the status of a token belief as justified or unjustified depends upon whether or not the psychological process which gives rise to the belief is a reliable one, i.e., one that is truth-conducive. When formulated in this way, the concept of evidence plays no role in the reliabilist account of justification: in particular, the status of a given belief as justified or unjustified depends upon whether the relevant belief-forming process is *in fact* reliable, and not on any evidence which the believer might possess which bears on the question of its reliability (or even, for that matter, on any evidence which the believer might possess which bears more directly on the truth of the belief itself). Thus, someone who was in fact a reliable clairvoyant would be justified in holding beliefs that she forms on the basis of clairvoyance, even if her total evidence strongly suggested both that (i) she does not possess the faculty of clairvoyance, and that (ii) the relevant beliefs are false (BonJour 1985, Chapter 3)[^bonjour-1985]. However, in response to such examples, reliabilists typically seek to accommodate the intuition that such a subject is not justified in maintaining her reliably-arrived-at beliefs in the face of her evidence, and they seek to modify the simple reliabilist account to allow for this (See, e.g., Goldman 1986: 109–112)[^goldman-1986]. The felt need to modify the original, more straightforward account is, perhaps, a testament to the resilience of the idea that one's evidence can make a difference to what one is justified in believing—even if other factors are *also* taken to be relevant.
 
@@ -54,10 +55,10 @@ Notably, even views which tend to marginalize the role of a subject's evidence i
 
 > A rational man is one who makes a proper use of reason: and this implies, among other things, that he correctly estimates the strength of evidence.
 >    —Ayer, *Probability and Evidence*
-
+>
 > Insofar as we are rational in our beliefs, the intensity of belief will tend to correspond to the firmness of the available evidence. Insofar as we are rational, we will drop a belief when we have tried in vain to find evidence for it.
 >    —Quine and Ullian, *The Web of Belief*
-
+>
 > A wise man proportions his belief to the evidence.
 >    —David Hume, *An Enquiry Concerning Human Understanding*
 
@@ -95,7 +96,7 @@ Other cases, however, are less clear-cut. For example, suppose that a second tra
 
 > The situation in which I would properly be said to have *evidence* for the statement that some animal is a pig is that, for example, in which the beast itself is not actually on view, but I can see plenty of pig-like marks on the ground outside its retreat. If I find a few buckets of pig-food, that's a bit more evidence, and the noises and the smell may provide better evidence still. But if the animal then emerges and stands there plainly in view, there is no longer any question of collecting evidence; its coming into view doesn't provide me with more *evidence* that it's a pig, I can now just *see* that it is.
 >    —J.L. Austin, *Sense and Sensibilia*
-
+>
 > ‘Not enough evidence God! Not enough evidence!’
 >    —Bertrand Russell, upon being asked what he would reply if, after dying, he were brought into the presence of God and asked why he had not been a believer
 
@@ -236,11 +237,7 @@ Here then we see another context in which theoretical demands are placed on the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evidence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/evidence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=evidence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/evidence/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evidence" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/evidence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=evidence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/evidence/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -248,7 +245,7 @@ Here then we see another context in which theoretical demands are placed on the 
 
 ## Related Entries
 
-confirmation | epistemology: Bayesian
+[confirmation](../c/confirmation.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md)
 
 ### Acknowledgments
 
@@ -528,7 +525,7 @@ For help in the preparation of this entry, I am grateful to Richard Feldman, Gil
 
 [^swinburne-2011]: Swinburne, Richard, 2011. “Evidence”. In Trent Dougherty (ed.) *Evidentialism and Its Discontents*, Oxford University Press: 195–206.
 
-[^talbott-2001]: Talbott, William, 2001. ‘Bayesian epistemology,’ *The Stanford Encylopedia of Philosophy* (Fall 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/](https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/)>.
+[^talbott-2001]: Talbott, William, 2001. ‘Bayesian epistemology,’ *The Stanford Encylopedia of Philosophy* (Fall 2001 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/](../e/epistemology-bayesian.md)>.
 
 [^white-2005]: White, Roger, 2005. ‘Epistemic Permissiveness,’ *Philosophical Perspectives*, 19(1): 445–459.
 

@@ -1,4 +1,5 @@
 # Aesthetics in Critical Theory
+
 **First published Tue Mar 25, 2025**
 
 *Hulatt, Owen*
@@ -13,7 +14,7 @@ However, critical theory also recommends art and aesthetic experience as part of
 
 ## 1. History
 
-As noted in the separate entry, critical theory can be thought of narrowly or broadly. Thought of broadly, ‘critical theory’ picks out philosophical work which combines a moral-political conviction that human flourishing is presently blocked, and a methodological conviction that interrogation of prevailing norms, practices, and concepts is necessary (but perhaps insufficient) to remove this blockage. Thought of narrowly, ‘critical theory’ picks out a specific area of philosophy animated by these twin convictions – the work of philosophers associated with the Frankfurt *Institut für Sozialforschung* (Institute for Social Research). This group is often referred to as the ‘Frankfurt School’.
+As noted in the separate entry, [critical theory](../c/critical-theory.md) can be thought of narrowly or broadly. Thought of broadly, ‘critical theory’ picks out philosophical work which combines a moral-political conviction that human flourishing is presently blocked, and a methodological conviction that interrogation of prevailing norms, practices, and concepts is necessary (but perhaps insufficient) to remove this blockage. Thought of narrowly, ‘critical theory’ picks out a specific area of philosophy animated by these twin convictions – the work of philosophers associated with the Frankfurt *Institut für Sozialforschung* (Institute for Social Research). This group is often referred to as the ‘Frankfurt School’.
 
 This entry will use ‘critical theory’ in the narrow sense. This entry will be further narrowed by focusing almost exclusively on the first generation of the Frankfurt School. For economy, I will use ‘critical theory’ as shorthand for the more unwieldy ‘first-generation critical theory’. Closely related figures – like Walter Benjamin (1892–1940) and Ernst Bloch (1885–1977) – will not be collected under this phrase, but explicitly picked out as and when they are relevant.
 
@@ -169,7 +170,7 @@ For Marcuse, then, the aesthetic experience is both critical and rationally orde
 
 ## 5. Natural beauty
 
-In the 20ᵗʰ century philosophers – anglophone and non-anglophone – largely shifted away from discussing the aesthetics of nature. The Frankfurt School were a marked exception to this tendency. In their emphasis on the moral and aesthetic significance of nature’s beauty, critical theorists anticipate many features of contemporary work in environmental aesthetics. Like environmental aestheticians, critical theorists understand our appreciation of nature’s beauty to be morally significant. They also likewise see aesthetic appreciation of nature to be bound up with the recognition of and resistance to humanity’s destruction and exploitation of nature.
+In the 20ᵗʰ century philosophers – anglophone and non-anglophone – largely shifted away from discussing the aesthetics of nature. The Frankfurt School were a marked exception to this tendency. In their emphasis on the moral and aesthetic significance of nature’s beauty, critical theorists anticipate many features of contemporary work in [environmental aesthetics](../e/environmental-aesthetics.md). Like environmental aestheticians, critical theorists understand our appreciation of nature’s beauty to be morally significant. They also likewise see aesthetic appreciation of nature to be bound up with the recognition of and resistance to humanity’s destruction and exploitation of nature.
 
 Critical theorists differ sharply from contemporary environmental aestheticians, however, in their account of what carries this moral significance. It is not nature ‘in itself’, without human interference, that is of prime importance. Any idea of nature being ahistorically beautiful ‘in itself’ is rejected. It is nature in relation to our current human capacities, needs, and projects which carries both beauty and a moral impetus to relate to nature in a less damaging fashion.
 
@@ -239,11 +240,7 @@ For critical theorists, there is a balance to be struck between analysing art �
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-critical-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aesthetics-critical-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aesthetics-critical-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aesthetics-critical-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aesthetics-critical-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aesthetics-critical-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aesthetics-critical-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aesthetics-critical-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -251,7 +248,7 @@ For critical theorists, there is a balance to be struck between analysing art �
 
 ## Related Entries
 
-Adorno, Theodor W. | aesthetics: environmental | Benjamin, Walter | Bloch, Ernst | critical theory | Habermas, Jürgen | Horkheimer, Max | Lukács, Georg [György] | Marcuse, Herbert | Marx, Karl
+[Adorno, Theodor W.](../a/adorno.md) | [aesthetics: environmental](../e/environmental-aesthetics.md) | [Benjamin, Walter](../b/benjamin.md) | [Bloch, Ernst](../b/bloch.md) | [critical theory](../c/critical-theory.md) | [Habermas, Jürgen](../h/habermas.md) | [Horkheimer, Max](../h/horkheimer.md) | [Lukács, Georg \[György\]](../l/lukacs.md) | [Marcuse, Herbert](../m/marcuse.md) | [Marx, Karl](../m/marx.md)
 
 [^adorno-1945]: Adorno, Theodor W., 1945, “A Social Critique of Radio Music”, *The Kenyon Review*, 7(2): 208–217.
 

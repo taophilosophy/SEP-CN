@@ -1,4 +1,5 @@
 # Analytic Philosophy in Early Modern India
+
 **First published Tue Mar 10, 2009; substantive revision Sun Nov 5, 2023**
 
 *Ganeri, Jonardon*
@@ -89,13 +90,7 @@ Vaiśeṣika distinguishes, among nine acknowledged types of substance, a sub-cl
 
 It was, perhaps, originally thought that the five physical substances and the five sensible qualities are directly correlated, each quality residing in one and only one substance, odour just in earth, taste just in water etc. (such a view is reported by Vātsyāyana under NS 3.1.65–6). This may give some insight into the origins of the ‘five physical substances’ theory, but it was realised very early on that it is extremely implausible to maintain that earth, for example, is invisible, or else that its colour is always due to intermixture with fire (Bhaduri 1947: 133)[^bhaduri-1947]. The set of correlations between physical substances and sensible qualities is more complex in the *Vaiśeṣika-sūtras* and later texts, and is indicated in the following chart:
 
-|   | odour | taste | colour | touch | sound |
-| --- | --- | --- | --- | --- | --- |
-| earth | x | x | x | x |   |
-| water |   | x | x | x |   |
-| fire |   |   | x | x |   |
-| air |   |   |   | x |   |
-| *ākāśa* |   |   |   |   | x |
+<table> <tbody> <tr> <td> </td> <td>odour</td> <td>taste</td> <td>colour</td> <td>touch</td> <td>sound</td> </tr> <tr> <td>earth</td> <td>x</td> <td>x</td> <td>x</td> <td>x</td> <td> </td> </tr> <tr> <td>water</td> <td> </td> <td>x</td> <td>x</td> <td>x</td> <td> </td> </tr> <tr> <td>fire</td> <td> </td> <td> </td> <td>x</td> <td>x</td> <td> </td> </tr> <tr> <td>air</td> <td> </td> <td> </td> <td> </td> <td>x</td> <td> </td> </tr> <tr> <td><em>&#257;k&#257;&#347;a</em></td> <td> </td> <td> </td> <td> </td> <td> </td> <td>x</td> </tr> </tbody> </table>
 
 The orthodox Vaiśeṣika view is that each physical substance is characterised by the possession of a particular type of sensible quality and the absence of certain others. Thus, earth is the substance endowed with odour, water with taste but not odour, fire with colour but not taste or odour, etc. A drawback of such definitions is that we cannot infer, from the detection of a sensible quality, which type of substance is present. Later Vaiśeṣika therefore looks for a diagnostic set of definitions, one which seeks to find, for each substance, a particular sensible quality whose presence is indicative of that substance. The *Manual of Reason* (TS 10–14):
 
@@ -245,12 +240,7 @@ The term ‘cognition’ is used by the Naiyāyikas to refer to any intentional 
 
 From the point of view of epistemology, the most important division, within the class of cognitions, is between those which are true and the rest. However, the standard Nyāya classification of the species of cognition, repeated by *The Manual of Reason*, begins with another division, between memory cognitions (*smṛti*) and the remainder (*anubhava*; nonrecollective cognition). The full classification is as follows:
 
-| cognition |   |   |   |   |
-| --- | --- | --- | --- | --- |
-|   |   |   |   |   |
-| nonrecollective (*anubhava*) |   | memory (*smṛti)* |   |   |
-|   |   |   |   |   |
-| true (*pramā*) perceptual inferential comparison-based testimony-based | not true (*apramā*) false (*viparyaya*; 4 types) doubt (*saṃśaya*) *tarka* |   | ‘true’ (*yathārtha*) | ‘not true’ (*ayathārtha*) |
+<table> <tr> <td colspan="9">cognition</td> </tr> <tr> <td colspan="2">&nbsp;</td> <td colspan="5" style="border-left:1px solid black; border-right:1px solid black; border-top:1px solid black">&nbsp;</td> <td colspan="2">&nbsp;</td> </tr> <tr> <td colspan="4">nonrecollective <br />(<em>anubhava</em>)</td> <td></td> <td colspan="4">memory <br />(<em>sm&#7771;ti)</em></td> </tr> <tr> <td></td> <td colspan="2" style="border-left:1px solid black; border-right:1px solid black; border-top:1px solid black">&nbsp;</td> <td colspan="3"></td> <td colspan="2" style="border-left:1px solid black; border-right:1px solid black; border-top:1px solid black">&nbsp;</td> <td></td> </tr> <tr> <td colspan="2">true<br /> (<em>pram&#257;</em>) <br />perceptual <br />inferential <br />comparison-based <br />testimony-based</td> <td colspan="2">not true<br /> (<em>apram&#257;</em>) <br />false (<em>viparyaya</em>; 4 types) <br />doubt (<em>sa&#7747;&#347;aya</em>) <br /><em>tarka</em></td> <td></td> <td colspan="2">&lsquo;true&rsquo;<br /> (<em>yath&#257;rtha</em>)</td> <td colspan="2">&lsquo;not true&rsquo;<br /> (<em>ayath&#257;rtha</em>)</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> </table>
 
 Nyāya epistemology is in effect a theory of the true nonrecollective cognitions, and their division into four types on the basis of the different accredited epistemic means (*pramāṇa-s*) by which they are produced. (What about accidentally true cognitions, e.g. the result of a lucky guess? There are well-discussed problems with incorporating them into the above schema). It is clear that, no matter how generally reliable are our epistemic methods, it will always be possible for misfires to issue occasionally in false cognitions (e.g. perceptual illusions, beliefs resulting from a reporting error, etc.). *The Manual of Reason*’s example (TS 72) is of the false pseudo-perceptual judgement “This is a piece of silver” on seeing an oyster-shell. I will discuss the epistemology of perception, inference and testimony in §§ 7, 8 and 9 respectively. Here, I will examine in more detail three types of cognition which, though very important within the Nyāya framework, are subsidiary to its epistemology. They are: memory, ‘doubt’ and *tarka*. (Where do dreams fit in the schema? TS 70 states that they belong in the category of ‘false’ cognitions. This, however, is odd, since they are not the product of any of the four *pramāṇa*s misfiring. Neither are they memories or states of doubt. According to Praśastapāda, dreams are the result of the free movement of the ‘mind’ when it is not connected with the external sense-faculties, influenced by *adṛṣṭa*, ‘unseen’ forces.)
 
@@ -600,9 +590,7 @@ The principle entails that one cannot use the truth-functional connectives to co
 
 *The Manual of Reason* (TS 85–88) reports the usual Nyāya view that there are four types of absence: prior nonexistence (*prāgabhāva*); posterior nonexistence or ‘destruction’ (*dhvaṃsa*); ‘constant’ or ‘absolute’ absence (*atyantābhāva*); and difference (*anyonyābhāva*). Of these, the first two refer to possible temporal states of a transient object. Suppose we represent the temporal duration of a person *A* by the following line (assuming that he lived between 1650 and 1750):
 
-| *t*₁ | 1650 | *t*₂ | 1750 | *t*₃ |   |
-| --- | --- | --- | --- | --- | --- |
-|   |   |   |   |   |   |
+<table> <tbody> <tr class="right"> <td><em>t</em><sub>1</sub></td> <td>1650</td> <td><em>t</em><sub>2</sub></td> <td>1750</td> <td><em>t</em><sub>3</sub></td> <td>&nbsp;</td> </tr> <tr> <td style="border-bottom:1px solid black; border-right:1px solid black; padding:0px; width:2.5em">&nbsp;</td> <td style="border-bottom:1px solid black; border-right:1px solid black; padding:0px; width:4em">&nbsp;</td> <td style="border-bottom:3px solid black; border-right:1px solid black; padding:0px; width:4em">&nbsp;</td> <td style="border-bottom:3px solid black; border-right:1px solid black; padding:0px; width:4em">&nbsp;</td> <td style="border-bottom:1px solid black; border-right:1px solid black; padding:0px; width:4em">&nbsp;</td> <td style="border-bottom:1px solid black; padding:0px; width:2.5em">&nbsp;</td> </tr> </tbody> </table>
 
 At any time *t*₁ prior to 1650, *A* does not yet exist, and at any time *t*₃ later than 1750, *A* no longer exists. In accordance with the above principles, Nyāya reformulates these negative existential claims as positive existential statements about negative entities, namely, the ‘prior absence of *A*’, ‘<*A*’ say, and the ‘posterior absence of *A*’, ‘*A*>’ say. Thus, the first reads:
 
@@ -664,19 +652,15 @@ These are recognisably versions of De Morgan’s Laws, that ¬(*A* & *B*) ≡ ¬
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=early-modern-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/early-modern-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=early-modern-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/early-modern-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=early-modern-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/early-modern-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=early-modern-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/early-modern-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Göttingen Register of Electronic Texts in Indian Languages](https://gretil.sub.uni-goettingen.de/gretil.html), including several in Nyāya and Vaiśeṣika.
+* [Göttingen Register of Electronic Texts in Indian Languages](https://gretil.sub.uni-goettingen.de/gretil.html), including several in Nyāya and Vaiśeṣika.
 
 ## Related Entries
 
-atomism: 17th to 20th century | causation: the metaphysics of | cognition: embodied | Dharmakīrti | Frege, Gottlob | Indian Philosophy (Classical): perceptual experience and concepts | Indian Philosophy (Classical): self-knowledge | memory | Nāgārjuna | properties | soul, ancient theories of | time
+[atomism: 17th to 20th century](../a/atomism-modern.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [cognition: embodied](../e/embodied-cognition.md) | [Dharmakīrti](../d/dharmakiirti.md) | [Frege, Gottlob](../f/frege.md) | [Indian Philosophy (Classical): perceptual experience and concepts](../p/perception-india.md) | Indian Philosophy (Classical): self-knowledge | [memory](../m/memory.md) | [Nāgārjuna](../n/nagarjuna.md) | [properties](../p/properties.md) | [soul, ancient theories of](../a/ancient-soul.md) | [time](../t/time.md)
 
 [^manual-1983]: *The Manual of Reason* (Annambhaṭṭa). *Tarkasaṃgrahadīpikā on Tarkasaṃgraha*, edited and translated by G. Bhattacharya. Calcutta: Progressive Publishers (1983).
 

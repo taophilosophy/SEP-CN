@@ -1,4 +1,5 @@
 # Modal Fictionalism
+
 **First published Tue May 14, 2002; substantive revision Sat Mar 23, 2024**
 
 *Nolan, Daniel*
@@ -263,11 +264,7 @@ This is a problem, according to Armour-Garb, because the point of modal claims i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fictionalism-modal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/fictionalism-modal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=fictionalism-modal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/fictionalism-modal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fictionalism-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fictionalism-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fictionalism-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fictionalism-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -275,7 +272,7 @@ This is a problem, according to Armour-Garb, because the point of modal claims i
 
 ## Related Entries
 
-abstract objects | fictionalism | possibilism-actualism debate | possible objects | possible worlds
+[abstract objects](../a/abstract-objects.md) | [fictionalism](../f/fictionalism.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible objects](../p/possible-objects.md) | [possible worlds](../p/possible-worlds.md)
 
 ## Notes（原文脚注）
 
@@ -295,7 +292,7 @@ abstract objects | fictionalism | possibilism-actualism debate | possible object
 
 The sort of treatment offered by Lewis 1979 notoriously faces difficulties in dealing with impossible fictions more generally, especially ones in which it is not straightforward to divide the fictions into consistent subfictions. But there are world-based treatments of fiction that are arguably more successful at dealing with these problems: Routley 1990 (Ch. 7) is one example. Another way of developing a more adequate account of impossible fictions is to stay classical but supplement the theory of Lewis 1979 with impossible worlds (classical accounts of impossible worlds include Nolan 1997b and Zalta 1997, among others)[^nolan-1997b][^zalta-1997]. So Rosen’s *tu quoque* is shaky, at best. In any case, an analysis of fiction which relied in part on some modal resource or other need not look very much like the traditional approaches employing possible worlds, and it does not seem that Rosen has given us reason to suppose that such analyses of fiction could not be made to work.
 
-[^note-8]: This section replaces longer discussions of these concerns: those looking for longer discussions, perhaps because of references in the wider literature, can find them in [the 2016 version of this encyclopedia entry](https://plato.stanford.edu/archives/spr2016/entries/fictionalism-modal/).
+[^note-8]: This section replaces longer discussions of these concerns: those looking for longer discussions, perhaps because of references in the wider literature, can find them in [the 2016 version of this encyclopedia entry](../f/fictionalism-modal.md).
 
 ### Notes to the Supplement A Persisting Problem For Fictionalism About Possible Worlds
 

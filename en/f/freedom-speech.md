@@ -1,4 +1,5 @@
 # Freedom of Speech
+
 **First published Fri Jan 19, 2024**
 
 *Howard, Jeffrey W.*
@@ -279,23 +280,19 @@ Liberals who champion the orthodox interpretation of the First Amendment, yet in
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=freedom-speech). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/freedom-speech/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=freedom-speech&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/freedom-speech/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=freedom-speech" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/freedom-speech/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=freedom-speech&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/freedom-speech/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Covenant on Civil and Political Rights (ICCPR)](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights), adopted: 16 December 1966; Entry into force: 23 March 1976.
-- [Free Speech Debate](https://freespeechdebate.com/)
-- [Article 19](https://www.article19.org/)
-- [Knight First Amendment Institute at Columbia University](https://knightcolumbia.org/)
-- van Mill, David, “Freedom of Speech”, *Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/freedom-speech/](https://plato.stanford.edu/archives/win2023/entries/freedom-speech/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=freedom-speech).]
+* [International Covenant on Civil and Political Rights (ICCPR)](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights), adopted: 16 December 1966; Entry into force: 23 March 1976.
+* [Free Speech Debate](https://freespeechdebate.com/)
+* [Article 19](https://www.article19.org/)
+* [Knight First Amendment Institute at Columbia University](https://knightcolumbia.org/)
+* van Mill, David, “Freedom of Speech”, *Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/freedom-speech/](../f/freedom-speech.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=freedom-speech).]
 
 ## Related Entries
 
-ethics: search engines and | hate speech | legal rights | liberalism | Mill, John Stuart | Mill, John Stuart: moral and political philosophy | pornography: and censorship | rights | social networking and ethics | toleration
+[ethics: search engines and](../e/ethics-search.md) | [hate speech](../h/hate-speech.md) | [legal rights](../l/legal-rights.md) | [liberalism](../l/liberalism.md) | [Mill, John Stuart](../m/mill.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [pornography: and censorship](../p/pornography-censorship.md) | [rights](../r/rights.md) | [social networking and ethics](../e/ethics-social-networking.md) | [toleration](../t/toleration.md)
 
 ### Acknowledgments
 
@@ -599,4 +596,4 @@ I am grateful to the editors and anonymous referees of this Encyclopedia for hel
 
 [^whitney-2019]: Whitney, Heather M. and Robert Mark Simpson, 2019, “Search Engines and Free Speech Coverage”, in *Free Speech in the Digital Age*, Susan J. Brison and Katharine Gelber (eds), Oxford: Oxford University Press, 33–51 (ch. 2). doi:10.1093/oso/9780190883591.003.0003
 
-[^west-2004]: West, Caroline, 2004 [2022], “Pornography and Censorship”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/](https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/)>.
+[^west-2004]: West, Caroline, 2004 [2022], “Pornography and Censorship”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/](../p/pornography-censorship.md)>.

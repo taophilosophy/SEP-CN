@@ -1,4 +1,5 @@
 # al-Farabi
+
 **First published Fri Jul 15, 2016; substantive revision Tue May 14, 2024**
 
 *Druart, Therese-Anne*
@@ -100,20 +101,16 @@ The following are listed by editors/translators:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-farabi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-farabi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-farabi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Al-Farabi at muslimphilosophy.com](https://www.muslimphilosophy.com/farabi/). (This page has links to a few complete texts of al-Fārābī, some in Arabic and some in English translation.)
-- [Al-Farabi at thegreatthinkers.org](https://thegreatthinkers.org/al-farabi/).
+* [Al-Farabi at muslimphilosophy.com](https://www.muslimphilosophy.com/farabi/). (This page has links to a few complete texts of al-Fārābī, some in Arabic and some in English translation.)
+* [Al-Farabi at thegreatthinkers.org](https://thegreatthinkers.org/al-farabi/).
 
 ## Related Entries
 
-al-Farabi: metaphysics | al-Farabi: philosophy of logic and language | al-Farabi: philosophy of society and religion | al-Farabi: psychology and epistemology | Arabic and Islamic Philosophy, disciplines in: metaphysics | music: philosophy of
+[al-Farabi: metaphysics](../a/al-farabi-metaphysics.md) | [al-Farabi: philosophy of logic and language](../a/al-farabi-logic.md) | [al-Farabi: philosophy of society and religion](../a/al-farabi-soc-rel.md) | [al-Farabi: psychology and epistemology](../a/al-farabi-psych.md) | [Arabic and Islamic Philosophy, disciplines in: metaphysics](../a/arabic-islamic-metaphysics.md) | [music: philosophy of](../m/music.md)
 
 [^al-mawrid-1975]: *Al-Mawrid* (Special Issue on Al-Farabi), 4(3), 1975.
 

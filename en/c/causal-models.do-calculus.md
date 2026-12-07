@@ -2,7 +2,7 @@
 
 > （《causal-models》词条补充材料，源：plato.stanford.edu/entries/causal-models/do-calculus.html）
 
-#### Supplement to Causal Models
+## Supplement to Causal Models
 
 ## Supplement 2. The *do-*calculus
 

@@ -1,4 +1,5 @@
 # The Textual Transmission of the Aristotelian Corpus
+
 **First published Fri Mar 7, 2025**
 
 *Winzenrieth, Justin*
@@ -331,20 +332,16 @@ Standard abbreviations for Aristotle’s works used throughout this entry are li
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-text). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/aristotle-text/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=aristotle-text&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/aristotle-text/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-text" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-text/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-text&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-text/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Menn, Stephen, m.s., [*The Aim and Argument of Aristotle’s Metaphysics*](https://www.philosophie.hu-berlin.de/de/lehrbereiche/antike/mitarbeiter/menn/contents), manuscript in progress.
-- [Oliver Primavesi on Greek Manuscripts](https://www.historyofphilosophy.net/manuscripts-primavesi), a podcast in the [History of Philosophy without Gaps](http://www.historyofphilosophy.net/) project, overseen by Peter Adamson
+* Menn, Stephen, m.s., [*The Aim and Argument of Aristotle’s Metaphysics*](https://www.philosophie.hu-berlin.de/de/lehrbereiche/antike/mitarbeiter/menn/contents), manuscript in progress.
+* [Oliver Primavesi on Greek Manuscripts](https://www.historyofphilosophy.net/manuscripts-primavesi), a podcast in the [History of Philosophy without Gaps](http://www.historyofphilosophy.net/) project, overseen by Peter Adamson
 
 ## Related Entries
 
-Alexander of Aphrodisias | Ammonius | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotelianism: in the Renaissance | Aristotle | Aristotle, commentators on | Aristotle, General Topics: biology | Aristotle, General Topics: categories | Aristotle, General Topics: ethics | Aristotle, General Topics: logic | Aristotle, General Topics: metaphysics | Aristotle, General Topics: political theory | Aristotle, General Topics: psychology | Aristotle, General Topics: rhetoric | Aristotle, Special Topics: natural philosophy | Byzantine Philosophy | medieval philosophy | Neoplatonism | Olympiodorus | Philoponus | Porphyry | Simplicius
+[Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Ammonius](../a/ammonius.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: biology](../a/aristotle-biology.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Aristotle, General Topics: political theory](../a/aristotle-politics.md) | [Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [Aristotle, Special Topics: natural philosophy](../a/aristotle-natphil.md) | [Byzantine Philosophy](../b/byzantine-philosophy.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Neoplatonism](../n/neoplatonism.md) | [Olympiodorus](../o/olympiodorus.md) | [Philoponus](../p/philoponus.md) | [Porphyry](../p/porphyry.md) | [Simplicius](../s/simplicius.md)
 
 [^aristotelian-1831]: The starting point of modern Aristotelian philology is Bekker’s edition: Bekker, I. *Aristotelis Opera*, 2 volumes, Berlin: Royal Academy of Prussia, 1831.
 

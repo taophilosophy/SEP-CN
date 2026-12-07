@@ -2,7 +2,7 @@
 
 > （《epistemology-bayesian》词条补充材料，源：plato.stanford.edu/entries/epistemology-bayesian/figdesc.html）
 
-#### Supplement to Bayesian Epistemology
+## Supplement to Bayesian Epistemology
 
 ## Long descriptions for some figures in Bayesian Epistemology
 

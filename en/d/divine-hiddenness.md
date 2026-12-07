@@ -1,4 +1,5 @@
 # Hiddenness of God
+
 **First published Sat Apr 23, 2016; substantive revision Fri Jul 8, 2022**
 
 *Howard-Snyder, Daniel, Green, Adam*
@@ -29,26 +30,26 @@ Several relationships between nonbelief and evil appear when we view them as pro
 
 More than anyone else, Schellenberg has shaped the contemporary debate over arguments from nonbelief. The main argument from his 1993 book can be stated as follows:
 
-- (1) There are people who are capable of relating personally to God but who, through no fault of their own, fail to believe.
-- (2) If there is a personal God who is unsurpassably great, then there are no such people.
-- (3) So, there is no such God (from 1 and 2).
+* (1) There are people who are capable of relating personally to God but who, through no fault of their own, fail to believe.
+* (2) If there is a personal God who is unsurpassably great, then there are no such people.
+* (3) So, there is no such God (from 1 and 2).
 
 For the defense of premise (2), Schellenberg’s reasoning provides the following subargument:
 
-- (2a) If there is a personal God who is unsurpassably great, then there is a personal God who is unsurpassably loving.
-- (2b) If there is a personal God who is unsurpassably loving, then for any human person *H* and any time *t*, if *H* is at *t* capable of relating personally to God, *H* has it within *H*’s power at *t* to do so (i.e., will do so, just by choosing), unless *H* is culpably in a contrary position at *t*.
-- (2c) For any human person *H* and any time *t*, *H* has it within *H*’s power at *t* to relate personally to God only if *H* at *t* believes that God exists.
-- (2d) So, if there is a personal God who is unsurpassably great, then for any human person *H* and any time *t*, if *H* is at *t* capable of relating personally to God, *H* at *t* believes that God exists, unless *H* is culpably in a contrary position at *t* (from 2a through 2c).
+* (2a) If there is a personal God who is unsurpassably great, then there is a personal God who is unsurpassably loving.
+* (2b) If there is a personal God who is unsurpassably loving, then for any human person *H* and any time *t*, if *H* is at *t* capable of relating personally to God, *H* has it within *H*’s power at *t* to do so (i.e., will do so, just by choosing), unless *H* is culpably in a contrary position at *t*.
+* (2c) For any human person *H* and any time *t*, *H* has it within *H*’s power at *t* to relate personally to God only if *H* at *t* believes that God exists.
+* (2d) So, if there is a personal God who is unsurpassably great, then for any human person *H* and any time *t*, if *H* is at *t* capable of relating personally to God, *H* at *t* believes that God exists, unless *H* is culpably in a contrary position at *t* (from 2a through 2c).
 
 (2d) is tantamount to premise (2) of the main argument.
 
 In his post-1993 writings, Schellenberg clarifies that he means his claims about God, love, and relationship to be necessary truths. Moreover, the main argument of his 2007a replaces talk of “culpability” with talk of “resistance”. (“I now see this focus on culpability and inculpability as a mistake”; 2015a: 54.) And he emphasizes “meaningful conscious relationship”. Finally, his 2015a and 2015b focus on the “openness” of “a perfectly loving God” to “positively meaningful” and “reciprocal conscious relationship”. Thus, the latest version of the argument (slightly condensed):
 
-- (4) Necessarily, if God exists, then God perfectly loves such finite persons as there may be.
-- (5) Necessarily, if God perfectly loves such finite persons as there may be, then, for any capable finite person *S* and time *t*, God is at *t* open to being in a positively meaningful and reciprocal conscious relationship with *S* at *t*.
-- (6) Necessarily, if for any capable finite person *S* and time t, God is at *t* open to being in a positively meaningful and reciprocal conscious relationship with *S* at *t*, then, for any capable finite person *S* and time *t*, it is not the case that *S* is at *t* nonresistantly in a state of nonbelief in relation to the proposition that God exists.
-- (7) There is at least one capable finite person *S* and time *t* such that *S* is or was at *t* nonresistantly in a state of nonbelief in relation to the proposition that God exists.
-- (8) So, it is not the case that God exists. (from 4 through 7)
+* (4) Necessarily, if God exists, then God perfectly loves such finite persons as there may be.
+* (5) Necessarily, if God perfectly loves such finite persons as there may be, then, for any capable finite person *S* and time *t*, God is at *t* open to being in a positively meaningful and reciprocal conscious relationship with *S* at *t*.
+* (6) Necessarily, if for any capable finite person *S* and time t, God is at *t* open to being in a positively meaningful and reciprocal conscious relationship with *S* at *t*, then, for any capable finite person *S* and time *t*, it is not the case that *S* is at *t* nonresistantly in a state of nonbelief in relation to the proposition that God exists.
+* (7) There is at least one capable finite person *S* and time *t* such that *S* is or was at *t* nonresistantly in a state of nonbelief in relation to the proposition that God exists.
+* (8) So, it is not the case that God exists. (from 4 through 7)
 
 We turn now to Schellenberg’s defense of his premises.
 
@@ -216,23 +217,19 @@ Few philosophers, however, have been willing to take a firm stance on the capaci
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=divine-hiddenness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/divine-hiddenness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=divine-hiddenness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/divine-hiddenness/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=divine-hiddenness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/divine-hiddenness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=divine-hiddenness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/divine-hiddenness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Daniel Howard-Snyder and Adam Green, Dynamic Bibliography on Divine Hiddenness](https://1drv.ms/w/s!AlnU0QKzPiwMe1hTFVLBFtrqgis); last updated 06/30/2022
-- Jonathan Reibsamen and Ian M. Church, [PhilPapers divine hiddenness bibliography](http://philpapers.org/browse/divine-hiddenness)
-- [J.L. Schellenberg and Jeff Jordan exchange on divine hiddenness at Internet Infidels](http://infidels.org/library/modern/paul_draper/intro4.html)
-- [J.L. Schellenberg on the hiddenness argument (Coursera Edinburgh University)](https://www.youtube.com/watch?v=7hBpZ-ystOg&list=PLKuMaHOvHA4qePAEaCyr77IieZRtuqEYm)
-- [Michael Rea on the hiddenness argument](https://www.facebook.com/watch/?v=316295019794351) (Closer to Truth)
+* [Daniel Howard-Snyder and Adam Green, Dynamic Bibliography on Divine Hiddenness](https://1drv.ms/w/s!AlnU0QKzPiwMe1hTFVLBFtrqgis); last updated 06/30/2022
+* Jonathan Reibsamen and Ian M. Church, [PhilPapers divine hiddenness bibliography](http://philpapers.org/browse/divine-hiddenness)
+* [J.L. Schellenberg and Jeff Jordan exchange on divine hiddenness at Internet Infidels](http://infidels.org/library/modern/paul_draper/intro4.html)
+* [J.L. Schellenberg on the hiddenness argument (Coursera Edinburgh University)](https://www.youtube.com/watch?v=7hBpZ-ystOg&list=PLKuMaHOvHA4qePAEaCyr77IieZRtuqEYm)
+* [Michael Rea on the hiddenness argument](https://www.facebook.com/watch/?v=316295019794351) (Closer to Truth)
 
 ## Related Entries
 
-atheism and agnosticism | evil: problem of | God: and other necessary beings | God: and other ultimates | skeptical theism
+[atheism and agnosticism](../a/atheism-agnosticism.md) | [evil: problem of](../e/evil.md) | [God: and other necessary beings](../g/god-necessary-being.md) | [God: and other ultimates](../g/god-ultimates.md) | [skeptical theism](../s/skeptical-theism.md)
 
 ### Acknowledgments
 

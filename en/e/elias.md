@@ -1,4 +1,5 @@
 # Elias
+
 **First published Tue Feb 11, 2003; substantive revision Mon Jun 27, 2022**
 
 *Wildberg, Christian*
@@ -31,11 +32,7 @@ The title of a recently published manuscript, dated to the 13th or 14th century 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=elias). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/elias/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=elias&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/elias/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=elias" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/elias/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=elias&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/elias/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -43,7 +40,7 @@ The title of a recently published manuscript, dated to the 13th or 14th century 
 
 ## Related Entries
 
-Ammonius | Aristotle | David | Olympiodorus | Philoponus | Porphyry
+[Ammonius](../a/ammonius.md) | [Aristotle](../a/aristotle.md) | [David](../d/david.md) | [Olympiodorus](../o/olympiodorus.md) | [Philoponus](../p/philoponus.md) | [Porphyry](../p/porphyry.md)
 
 [^blumenthal-1981]: Blumenthal, H.J., 1981. “Pseudo-Elias and the Isagoge commentaries again,” *Rheinisches Museum*, 124: 188–92.
 

@@ -1,4 +1,5 @@
 # Frege’s Theorem and Foundations for Arithmetic
+
 **First published Wed Jun 10, 1998; substantive revision Sat Aug 5, 2023**
 
 *Zalta, Edward N.*
@@ -7,7 +8,7 @@ Over the course of his life, Gottlob Frege formulated two logical systems in his
 
 Until late in the 20th century, the inconsistency in Frege’s *Grundgesetze* overshadowed a deep theoretical accomplishment that can be extracted from his work. The *Grundgesetze* contains all the essential steps of a valid proof (in second-order logic) of the fundamental propositions of arithmetic from a single consistent principle. This consistent principle, known in the literature as “Hume’s Principle”, asserts that for any concepts $F$ and $G$, the number of $F$-things is equal to the number $G$-things if and only if there is a one-to-one correspondence between the $F$-things and the $G$-things. Though Frege derived Hume’s Principle from Basic Law V in the *Grundgesetze*, the subsequent derivations of the fundamental propositions of arithmetic from Hume’s Principle do not essentially require Basic Law V. So by setting aside the problematic Basic Law V and the derivation of Hume’s Principle, one can focus on Frege’s derivations of the basic propositions of arithmetic using Hume’s Principle as an axiom. His theoretical accomplishment then becomes clear: his work shows us how to prove, as theorems, the Dedekind (1888)[^dedekind-1888]/Peano (1889a)[^peano-1889a] axioms for number theory from Hume’s Principle in second-order logic. This achievement, which involves some remarkably subtle chains of definitions and logical reasoning, has become known as *Frege’s Theorem*.
 
-The principal goal of this entry is to present Frege’s Theorem in the most logically perspicuous manner, *without* using Frege’s own notation. Of course, Frege’s own notation is fascinating and interesting in its own right, and one must come to grips with that notation when studying Frege’s original work. (See the entry on Frege’s logic for a precise and systematic study of the notation in Frege's formal system.) But one need not understand Frege’s notation to understand Frege’s Theorem, and so we will, for the most part, put aside Frege’s own notation and the many interpretative issues that arise in connection with it. We strive to present Frege’s Theorem by representing the ideas and claims involved in the proof in clear and well-established modern logical notation. With a clear understanding of what Frege accomplished, one will be better prepared to understand Frege’s own notation and derivations, as one reads Frege’s original work (whether in German or in translation). Moreover, our efforts below should prepare the reader to understand a number of scholarly books and articles in the secondary literature on Frege’s work, e.g., Wright 1983, Boolos 1990, and Heck 1993, 2011, and 2012.
+The principal goal of this entry is to present Frege’s Theorem in the most logically perspicuous manner, *without* using Frege’s own notation. Of course, Frege’s own notation is fascinating and interesting in its own right, and one must come to grips with that notation when studying Frege’s original work. (See the entry on [Frege’s logic](../f/frege-logic.md) for a precise and systematic study of the notation in Frege's formal system.) But one need not understand Frege’s notation to understand Frege’s Theorem, and so we will, for the most part, put aside Frege’s own notation and the many interpretative issues that arise in connection with it. We strive to present Frege’s Theorem by representing the ideas and claims involved in the proof in clear and well-established modern logical notation. With a clear understanding of what Frege accomplished, one will be better prepared to understand Frege’s own notation and derivations, as one reads Frege’s original work (whether in German or in translation). Moreover, our efforts below should prepare the reader to understand a number of scholarly books and articles in the secondary literature on Frege’s work, e.g., Wright 1983, Boolos 1990, and Heck 1993, 2011, and 2012.
 
 To accomplish these goals, we presuppose only a familiarity with the first-order predicate calculus. We show how to extend this language and logic to the second-order predicate calculus, and show how to represent the ideas and claims involved in Frege’s Theorem in this calculus. These ideas and claims all appear in Frege 1893/1903, which we refer to as **Gg I**/**II**. But we sometimes also cite his book of 1879 and his book of 1884 (*Die Grundlagen der Arithmetik*), referring to these works as **Begr** and **Gl**, respectively.
 
@@ -19,23 +20,23 @@ In this section, we describe the language and logic of the second-order predicat
 
 The language of the second-order predicate calculus starts with the following lists of *simple terms*:
 
-- object names: $a$, $b$, $\ldots$
-- object variables: $x, y,\ldots$
-- $n$-place relation names: $P^{n}, Q^{n}, \ldots \ \ \ (n\geq 1)$
-- $n$-place relation variables: $F^{n}, G^{n}, \ldots \ \ \ (n\geq 1)$
+* object names: $a$, $b$, $\ldots$
+* object variables: $x, y,\ldots$
+* $n$-place relation names: $P^{n}, Q^{n}, \ldots \ \ \ (n\geq 1)$
+* $n$-place relation variables: $F^{n}, G^{n}, \ldots \ \ \ (n\geq 1)$
 
 The object names and variables denote, or take values in, a domain of *objects* and the $n$-place relation names and variables denote, or take values in, a domain of $n$-*place relations*. Objects and relations are to be regarded as mutually exclusive domains: no object is a relation and no relation is an object. When giving examples of $n$-place relation names or variables for $n\geq 2$, we often write $R, S,\ldots$ instead of writing $P^2,Q^2,\ldots$.
 
 From these simple terms, one can define the *formulas* of the language as follows:
 
-- If *Π* is any $n$-place relation term and $v_1,\ldots ,v_n$ are any object terms $( n\geq 1)$, then $\Pi v_1\ldots v_n$ is an (atomic) formula.
-- If $\phi, \psi$ are any formulas, then $\neg\phi$ and $ (\phi\to\psi)$ are (molecular) formulas. (We drop the parenthesis around $(\phi\to\psi)$ when there is no potential for ambiguity.)
-- Where *φ* is any formula and *α* any variable, then $\forall\alpha\phi$ is a (quantified) formula.
+* If *Π* is any $n$-place relation term and $v_1,\ldots ,v_n$ are any object terms $( n\geq 1)$, then $\Pi v_1\ldots v_n$ is an (atomic) formula.
+* If $\phi, \psi$ are any formulas, then $\neg\phi$ and $ (\phi\to\psi)$ are (molecular) formulas. (We drop the parenthesis around $(\phi\to\psi)$ when there is no potential for ambiguity.)
+* Where *φ* is any formula and *α* any variable, then $\forall\alpha\phi$ is a (quantified) formula.
 
 So, for example, $Pa$, $Rxy$, etc., are atomic formulas and these assert, respectively, that object $a$ exemplifies the 1-place relation $P$ and that $x$ and $y$ stand in the relation $R$. The formulas $\neg Pa$ and $Pa \to Rxy$ are molecular formulas, and these assert, respectively, that it is *not* the case that $a$ exemplifies $P$, and that *if* $a$ exemplifies $P$ *then* $x$ and $y$ stand in the relation $R$. Finally, here are some examples of quantified formulas:
 
 | $\forall xRxa$ | Every $x$ stands in the relation $R$ to $a$. |
-| --- | --- |
+| -------------- | -------------------------------------------- |
 | $\forall x\forall y(Px \to Qy)$ | For all $x$, for all $y$, if $Px$ then $ Qy$ |
 | $\forall F \, Fa$ | Every $F$ is such that $a$ falls under $F$ |
 | $\forall F(Fx \to Fy)$ | For all $F$, if $Fx$ then $Fy$ |
@@ -56,7 +57,7 @@ Frege also supposed that when a *binary* function $f$ (i.e., a function of two a
 
 Finally, it is important to mention that one can add the following clause to the definition of the *formulas* of our second-order language so as to include formulas that express identity claims:
 
-- If $v_{1}$ and $v_{2}$ are any object terms, $v_{1} = v_{2}$ is a formula.
+* If $v_{1}$ and $v_{2}$ are any object terms, $v_{1} = v_{2}$ is a formula.
 
 Thus, formulas such as ‘$x = y$’ are part of the second-order predicate calculus with identity. Frege, too, had primitive identity statements; for him, identity is a binary function that maps a pair of objects to The True whenever those objects are the same object. So whereas we shall suppose that statements like ‘$2^{2} = 4$’ are simply true assertions and statements like ‘$2^{2} = 3$’ are simply false ones, Frege took ‘$2^{2} = 4$’ to be a name of The True and took ‘$2^{2} = 3$’ to be a name of The False. The statement form ‘$f(x) = y$’ plays an important role in Frege’s axioms and definitions, but we shall not need to assert claims of this form in order to derive Frege’s Theorem. Instead, we shall assume (a) that identity is simply a 2-place relation and (b) that a unary function $f$ is really a relation $R$ that has the following property: $Rxy \amp Rxz \to y = z$ (i.e., that functions are relations that always relate their first argument to at most one second argument). We may call such relations *functional relations*. In other words, when Frege asserts $ f(x) = y$, we may represent this as asserting that $f$ is a functional relation $R$ such that $Rxy$. This generalizes to $ n$-place relations for $n\geq2$. For example, where $+$ is the binary addition function of arithmetic, we may represent the arithmetic statement $2+3 = 5$ in our language as a claim of the form $+(2,3,5)$, where $+$ is taken to be a 3-place functional relation that obeys the condition: $+(x,y,z) \amp +(x,y,w) \to z = w$.
 
@@ -64,19 +65,19 @@ Thus, formulas such as ‘$x = y$’ are part of the second-order predicate calc
 
 The basic axioms and rules of inference governing statements in our second-order language are similar to those of the first-order predicate calculus with identity, though they’ve been extended to apply to claims involving universal quantifiers binding relation variables. Where *φ*, *ψ*, and *χ* are any formulas, *α* any variable and *τ* any term of the same type as *α* (i.e., both are object terms or both are $n$-place relation terms), then the following are the basic axioms and rules of second-order logic:
 
-- The axioms for propositional logic. E.g., $\phi \to (\psi \to \phi)$ $(\phi \to (\psi \to \chi)) \to ((\phi \to \psi) \to (\phi \to \chi))$ $(\neg\phi \to \neg\psi) \to ((\neg\phi \to \psi) \to \phi)$
-- Universal Instantiation: $\forall\alpha\phi \to \phi^{\tau}_{\alpha}$, where both $\phi^{\tau}_{\alpha}$ is the result of uniformly substituting *τ* for the free occurrences of *α* in *φ*, and *τ* is substitutable for *α* (i.e., no variable free in *τ* becomes bound by any quantifier in $\phi^{\tau}_{\alpha}$). E.g., where ‘a’ is an object term and ‘P’ is a 1-place relation term, $\forall xPx \to Pa$ $\forall FFa \to Pa$ (The corresponding principle, Existential Introduction, for the existential quantifier, i.e., $\phi^{\tau}_{\alpha}\to \exists \alpha \phi$, is derivable.)
-- Quantifier Distribution: $\forall\alpha(\phi \to \psi) \to (\phi \to \forall\alpha\psi),$ where *α* is any variable that isn’t free in *φ*
-- Laws of Identity: $x\eqclose x$ $x\eqclose y \to (\phi \to \phi'),$ where $\phi'$ is the result of substituting one or more occurrences of $y$ for $x$ in *φ*.
-- Modus Ponens (MP): from *φ* and $\phi\to\psi$, we may infer *ψ*.
-- Rule of Generalization (GEN): from *φ*, we may infer $\forall\alpha\phi$.
+* The axioms for propositional logic. E.g., $\phi \to (\psi \to \phi)$ $(\phi \to (\psi \to \chi)) \to ((\phi \to \psi) \to (\phi \to \chi))$ $(\neg\phi \to \neg\psi) \to ((\neg\phi \to \psi) \to \phi)$
+* Universal Instantiation: $\forall\alpha\phi \to \phi^{\tau}_{\alpha}$, where both $\phi^{\tau}_{\alpha}$ is the result of uniformly substituting *τ* for the free occurrences of *α* in *φ*, and *τ* is substitutable for *α* (i.e., no variable free in *τ* becomes bound by any quantifier in $\phi^{\tau}_{\alpha}$). E.g., where ‘a’ is an object term and ‘P’ is a 1-place relation term, $\forall xPx \to Pa$ $\forall FFa \to Pa$ (The corresponding principle, Existential Introduction, for the existential quantifier, i.e., $\phi^{\tau}_{\alpha}\to \exists \alpha \phi$, is derivable.)
+* Quantifier Distribution: $\forall\alpha(\phi \to \psi) \to (\phi \to \forall\alpha\psi),$ where *α* is any variable that isn’t free in *φ*
+* Laws of Identity: $x\eqclose x$ $x\eqclose y \to (\phi \to \phi'),$ where $\phi'$ is the result of substituting one or more occurrences of $y$ for $x$ in *φ*.
+* Modus Ponens (MP): from *φ* and $\phi\to\psi$, we may infer *ψ*.
+* Rule of Generalization (GEN): from *φ*, we may infer $\forall\alpha\phi$.
 
 In what follows, we shall assume familiarity with the above axioms and rules as we derive Frege’s Theorem. As noted, these are essentially the same as the axioms for the first-order predicate calculus, except for the addition of laws for the second-order quantifiers $\forall F$ and $\exists F$ that correspond to the laws governing the first-order quantifiers $\forall x$ and $\exists x$.
 
 Some of the above laws are found explicitly in **Gg I**, though expressed in Frege’s notation. For example, in **Gg I**, §47, we find Frege’s versions of the following:
 
 | I. | $\phi \to (\psi\to \phi)$ |
-| --- | --- |
+| -- | ------------------------- |
 | IIa. | $\forall xPx \to Pa$ |
 | IIb. | $\forall FFx \to Px$ |
 | III. | $x = y \to \forall F (Fx \to Fy)$ |
@@ -234,7 +235,7 @@ $x\in y \eqdef \exists G (y\eqclose \epsilon G \amp Gx)$
 In other words, $x$ is an element of $y$ just in case $x$ falls under a concept of which $y$ is the extension. For example, given this definition, one can prove that John is a member of the extension of the concept *being happy* (formally: $j \in \epsilon H)$ from the premise that John falls under the concept *being happy* (‘$Hj$’). Here is a simple proof:
 
 | 1. $~ Hj$ | Premise |
-| --- | --- |
+| --------- | ------- |
 | 2. $~ \epsilon H = \epsilon H$ | Instance of axiom $x=x$ |
 | 3. $~ \epsilon H\eqclose \epsilon H \amp Hj$ | from 1,2, by &-Introduction |
 | 4. $\exists G (\epsilon H\eqclose \epsilon G \amp Gj)$ | from 3, by Existential Introduction |
@@ -342,7 +343,7 @@ $\exists x( x \inclose x \equiv x \notinclose x )$
 
 The proof of this last conclusion (which asserts the existence of an extension that is a member of itself if and only if it is not) from the assumption $\forall x(x\inclose b \equiv [\lambda z \, z\notinclose z]x)$ establishes that the conclusion is derivable from (A), by Existential Elimination (EE).
 
-(See the entry on Russell’s Paradox.)
+(See the entry on [Russell’s Paradox](../r/russell-paradox.md).)
 
 ### 2.7 How the Paradox is Engendered
 
@@ -474,11 +475,11 @@ This insight, however, led to another. Frege realized that though we may identif
 
 **Dedekind/Peano Axioms for Number Theory**:
 
-- 0 is a natural number.
-- 0 is not the successor of any natural number.
-- No two natural numbers have the same successor.
-- If both (a) 0 falls under $F$, and (b) for any two natural numbers $n$ and $m$ such that $m$ is the successor of $n$, the fact that $n$ falls under $F$ implies that $m$ falls under $F$, then every natural number falls under $F$. (**Principle of Mathematical Induction**)
-- Every natural number has a successor.
+* 0 is a natural number.
+* 0 is not the successor of any natural number.
+* No two natural numbers have the same successor.
+* If both (a) 0 falls under $F$, and (b) for any two natural numbers $n$ and $m$ such that $m$ is the successor of $n$, the fact that $n$ falls under $F$ implies that $m$ falls under $F$, then every natural number falls under $F$. (**Principle of Mathematical Induction**)
+* Every natural number has a successor.
 
 Moreover, Frege recognized the need to employ the Principle of Mathematical Induction in the proof that every number has a successor. One cannot prove the claim that *every number has a successor* simply by producing the sequence of expressions for cardinal numbers (e.g., the second of the two sequences described above). All such a sequence demonstrates is that for every expression listed in the sequence, one can define an expression of the appropriate form to follow it in the sequence. This is not the same as proving that *every natural number* has a successor.
 
@@ -494,9 +495,9 @@ $$\begin{align*} &\mathit{Precedes}(x,y) \eqdef \\ &\quad \exists F\exists w(Fw\
 
 To illustrate this definition, let us temporarily assume that we know some facts about the natural numbers 1 and 2 to show that the definition properly predicts that $\mathit{Precedes}(1,2)$, even though we haven’t yet defined these natural numbers. Let the expression ‘$[\lambda z \, Azp]$’ denote the concept *author of Principia Mathematica*. Only Bertrand Russell (‘$r$’) and Alfred Whitehead fall under this concept. Let the expression ‘$[\lambda z \, Azp \amp z\neqclose r]$’ denote the concept *author of Principia Mathematica other than Russell*.[^note-10] Then the following may, for the purposes of this example, be taken as facts:
 
-- Russell falls under the concept *author of Principia Mathematica*, i.e.,     $[\lambda z \, Azp]r$
-- 2 is the number of the concept *author of Principia Mathematica*, i.e.,     $2 = \#[\lambda z \, Azp]$
-- 1 is the number of the concept *author of Principia Mathematica other than Russell*, i.e.,     $1 = \#[\lambda z \, Azp \amp z\neqclose r] $
+* Russell falls under the concept *author of Principia Mathematica*, i.e.,     $[\lambda z \, Azp]r$
+* 2 is the number of the concept *author of Principia Mathematica*, i.e.,     $2 = \#[\lambda z \, Azp]$
+* 1 is the number of the concept *author of Principia Mathematica other than Russell*, i.e.,     $1 = \#[\lambda z \, Azp \amp z\neqclose r] $
 
 If we assemble these truths into a conjunction and apply existential generalization in the appropriate places, the result is the definiens of the definition of predecessor instantiated to the numbers 1 and 2. Thus, if given certain facts about the number of objects falling under the certain concepts, the definition of predecessor correctly predicts that $\mathit{Precedes}(1,2)$.
 
@@ -790,10 +791,10 @@ Frege’s strategy then was to show that no appeal to intuition is required for 
 
 The basic problem for Frege’s strategy, however, is that for his logicist project to succeed, his system must at some point include (either as an axiom or theorem) statements that explicitly assert the existence of certain kinds of abstract entities and it is not obvious how to justify the claim that we know such explicit existential statements. Given the above discussion, it should be clear that Frege at some point in **Gg** endorsed existence claims, either directly in his formalism or in his metalanguage, for the following entities:
 
-- concepts (more generally, functions)
-- extensions (more generally, courses-of-value or value-ranges)
-- truth-values
-- numbers
+* concepts (more generally, functions)
+* extensions (more generally, courses-of-value or value-ranges)
+* truth-values
+* numbers
 
 Although Frege attempted to reduce the latter two kinds of entities (truth-values and numbers) to extensions, the fact is that the existence of concepts and extensions are derivable from his Rule of Substitution and Basic Law V, respectively.
 
@@ -950,20 +951,16 @@ By replacing Fregean biconditionals such as Hume’s Principle with separate exi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-theorem). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/frege-theorem/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=frege-theorem&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/frege-theorem/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-theorem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/frege-theorem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=frege-theorem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/frege-theorem/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Die Grundlagen der Arithmetik](https://books.google.com/books?id=Ajs6l1o2vdkC&printsec=frontcover), original German text, at Google Books.
-- [Grundgesetze der Arithmetik](https://books.google.com/books?id=LZ5tAAAAMAAJ&printsec=frontcover), original German text, at Google Books.
+* [Die Grundlagen der Arithmetik](https://books.google.com/books?id=Ajs6l1o2vdkC&printsec=frontcover), original German text, at Google Books.
+* [Grundgesetze der Arithmetik](https://books.google.com/books?id=LZ5tAAAAMAAJ&printsec=frontcover), original German text, at Google Books.
 
 ## Related Entries
 
-Frege, Gottlob | Frege, Gottlob: controversy with Hilbert | Frege, Gottlob: logic | *Principia Mathematica* | Russell, Bertrand | Russell’s paradox
+[Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: controversy with Hilbert](../f/frege-hilbert.md) | [Frege, Gottlob: logic](../f/frege-logic.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [Russell, Bertrand](../r/russell.md) | [Russell’s paradox](../r/russell-paradox.md)
 
 ### Acknowledgments
 
@@ -974,7 +971,7 @@ I was motivated to write the present entry after reading an early draft of an es
 [^note-1]: For those who are curious, the following brief table will give one just a *hint* as to some of the differences between the modern notation and Frege’s:
 
 | **Logical Notion** | **Modern Notation** | **Frege-style Notation** |
-| --- | --- | --- |
+| ------------------ | ------------------- | ------------------------ |
 | It is not the case that $Fx$ | $\neg Fx$ | ![Frege-notation for: not-Fx](../assets/frege-theorem/notFx.png) |
 | If $Fx$ then $Gy$ | $Fx\rightarrow Gy$ | ![Frege-notation for: if-Fx-then-Gy](../assets/frege-theorem/ifFxthenGy.png) |
 | Every $x$ is such that $Fx$ | $\forall x Fx$ | ![Frege-notation for: every x Fx](../assets/frege-theorem/forallxFx.png) |
@@ -1008,8 +1005,8 @@ In other words, $x$ is an element of $y$ if and only if $y$ is the extension of 
 
 [^note-5]: The reason this is weaker than Frege’s definition is that his definition of equinumerosity requires any witness $R$ to the equinumerosity of *F* and *G* to be (globally) functional and one-to-one, where:
 
-- $R$ is *functional* $\eqdef$ $\forall x\forall y\forall z (Rxy \amp Rxz \to y=z)$
-- $R$ is *one-to-one* $\eqdef$ $\forall x\forall y\forall z (Rxz \amp Ryz \to x=y)$
+* $R$ is *functional* $\eqdef$ $\forall x\forall y\forall z (Rxy \amp Rxz \to y=z)$
+* $R$ is *one-to-one* $\eqdef$ $\forall x\forall y\forall z (Rxz \amp Ryz \to x=y)$
 
 That is, in **Gl** (§§71, 72), Frege says that *F* and *G* are equinumerous just in case:
 

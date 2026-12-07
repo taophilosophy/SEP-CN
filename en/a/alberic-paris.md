@@ -1,4 +1,5 @@
 # Alberic of Paris
+
 **First published Tue Oct 28, 2025**
 
 *Hansen, Heine, Schuman, Boaz Faraday*
@@ -105,10 +106,10 @@ Alberic’s claim, against Abelard, that no thoughts are composite, is briefly d
 
 In the *Peri Hermeneias*, Aristotle explicitly sets aside the grammatical moods other than the declarative. Questions, commands, optatives and so forth are not of interest in logic, he says, because they are neither true nor false (1.17a3–6). Even so, twelfth-century commentators were left to deal with two complications to this picture. First, though spoken phrases like commands and requests are not signs of something true or false, Aristotle does say they are significative (1.17a1). The question then is, significative of what? Second, even though Aristotle is content to set these non-assertive phrases aside, Boethius goes ahead and provides a taxonomy of them anyway, in his longer commentary on the *Peri Hermeneias*. In addition to assertions (“Socrates is running”), Boethius recognizes four: requests, questions, commands, and vocatives. Respectively:
 
-- If only Socrates would run
-- Is Socrates running?
-- Run, Socrates!
-- Hey there, Socrates, O runner thou!
+* If only Socrates would run
+* Is Socrates running?
+* Run, Socrates!
+* Hey there, Socrates, O runner thou!
 
 Twelfth-century commentators are thus left to figure out how all these are related.
 
@@ -152,21 +153,15 @@ But it was not to be so. Alberic’s next move against Abelard was decisive, and
 
 The argument in question appears in various forms in the primary literature: it is in the *Introductiones Montane Minores* (65–66), and an anonymous commentary on Boethius’s *On the Hypothetical Syllogism* (SH1, fol. 79vb; cited in De Rijk 1966: 52–56; for the alpha-numerical label, see Iwakuma 2024: 20 n. 2)[^de-1966][^iwakuma-2024]. Among the primary sources, the most elegant presentation is in the latter. Here it is (call it EA2), along with its formal reconstruction of Martin (1987b: 394–395; see also Martin 1987a: 433)[^martin-1987a]:
 
-|   | EA2 | Formal |
-| --- | --- | --- |
-| 1. | If Socrates is a man, he is an animal. | $p \to q$ [true conditional] |
-| 2. | If Socrates is a man and is not an animal, Socrates is not an animal. | $(p \land \neg q) \to \neg q$ [simplification] |
-| 3. | If Socrates is not an animal, Socrates is not a man. | $\neg q \to \neg p$ [1 contraposition] $[(p \land \neg q) \to \neg p]$ [2, 3 transitivity] |
-| 4. | If Socrates is not a man, it is not the case that Socrates is a man and an animal. | $p \to \neg (p \land \neg q)$ [simplification, 3a contraposition] |
-| 5. | ∴ If Socrates is a man and not an animal, it is not the case that Socrates is a man and not an animal. | $\therefore (p \land \neg q) \to \neg (p \land \neg q)$ [3a, 4 transitivity] |
+<table> <thead> <tr> <td>&nbsp;</td> <th class="bold left" scope="col">EA2</th> <th class="bold left" scope="col">Formal</th> </tr> </thead> <tbody> <tr> <th scope="row">1.</th> <td>If Socrates is a man, he is an animal.</td> <td>$p \to q$ <br /> [true conditional]</td> </tr> <tr> <th scope="row">2.</th> <td>If Socrates is a man and is not an animal, Socrates is not an animal.</td> <td>$(p \land \neg q) \to \neg q$ <br /> [simplification]</td> </tr> <tr> <th scope="row">3.</th> <td>If Socrates is not an animal, Socrates is not a man.</td> <td>$\neg q \to \neg p$ <br /> [1 contraposition] <ol style="list-style-type: lower-alpha"> <li>$[(p \land \neg q) \to \neg p]$ <br /> [2, 3 transitivity]</li> </ol> </td> </tr> <tr> <th scope="row">4.</th> <td>If Socrates is not a man, it is not the case that Socrates is a man and an animal.</td> <td>$p \to \neg (p \land \neg q)$ <br /> [simplification, 3a contraposition]</td> </tr> <tr> <th scope="row">5.</th> <td>&there4; If Socrates is a man and not an animal, it is not the case that Socrates is a man and not an animal.</td> <td>$\therefore (p \land \neg q) \to \neg (p \land \neg q)$ <br /> [3a, 4 transitivity]</td> </tr> </tbody> </table>
 
 Having presented this argument, the anonymous author of the *Introductiones Montanae Minores* reports—not without apparent glee—that Abelard was compelled to grant its necessity. It was a decisive win for Alberic and his school.
 
-Now to a modern reader, the putative absurdity of EA1 and EA2 may not be so clear: after all, the antecedent of line 5 is false, and so the conditional should be true—at least as a material conditional. But for Abelard, it is not a material conditional, as we have seen, but rather has the stronger relevantist conditions just discussed. What’s more, Abelard inherited from Boethius—and endorsed—what is now sometimes called Boethius’s Theorem (for more on this, see the entry on connexive logic). By this theorem, no proposition can entail its opposite. For Abelard, this means that no conditional of the form $p \to \neg p$ can be true (Martin 1987b)[^martin-1987b]. And, if we return to the concluding lines of EA1 and EA2, we can see that they do take this form. (Supposing, that is, that the negation in the apodosis of EA1 ranges over the conjunctive sign). Thus it is Abelard’s specific logical commitments that render him vulnerable to Alberic’s argument. And it seems that Abelard threw his hands up at this problem, as one that cut to the heart of his own system.
+Now to a modern reader, the putative absurdity of EA1 and EA2 may not be so clear: after all, the antecedent of line 5 is false, and so the conditional should be true—at least as a material conditional. But for Abelard, it is not a material conditional, as we have seen, but rather has the stronger relevantist conditions just discussed. What’s more, Abelard inherited from Boethius—and endorsed—what is now sometimes called Boethius’s Theorem (for more on this, see the entry on [connexive logic](../l/logic-connexive.md)). By this theorem, no proposition can entail its opposite. For Abelard, this means that no conditional of the form $p \to \neg p$ can be true (Martin 1987b)[^martin-1987b]. And, if we return to the concluding lines of EA1 and EA2, we can see that they do take this form. (Supposing, that is, that the negation in the apodosis of EA1 ranges over the conjunctive sign). Thus it is Abelard’s specific logical commitments that render him vulnerable to Alberic’s argument. And it seems that Abelard threw his hands up at this problem, as one that cut to the heart of his own system.
 
 More broadly, EA2 marked—to use the phrase of Calvin Normore—“a watershed in the history of logic” (1987: 205). The general crisis it provoked led to a highly fruitful pursuit of various solutions in the schools. For the Albricani, EA2 is not a problem because of their realism about predication. Thus, for them, the second conjunct in the antecedent of 2 (“Socrates is not an animal”) is destructive of the whole conditional, since Socrates is indeed a human, and necessarily so; thus the conditional is false (more on this below). At least one other school besides the Albricani—the Porretani—seems to have adopted a similar approach. In contrast, the Parvipontani responded by embracing what are now sometimes called the paradoxes of strict implication: anything follows from what’s impossible, and what’s necessary follows from anything. Of course, the Nominalists could not provide a solution like that of the Albricani, given their anti-realist ontological commitments. And the commitment of the Nominalists to containment meant they could not adopt the solution of the Parvipontani.
 
-Indeed, whereas Alberic’s Embarrassing Arguments were a coup for him in his day, it was the Parvipontani—or anyway, their approach—that was ultimately to prevail in the following centuries, culminating in the treatment of logical consequence in Buridan’s *Tractatus de Consequentiis* (1.3–4). In Buridan’s account, consequence is purely truth-functional, not a matter of relevance or containment. And it was perhaps owing to Alberic’s influence that, leading up to Buridan, the so-called Parisian tradition of thinking about logical consequence emphasized truth preservation in this way. In contrast, what is sometimes called the British tradition, removed from the crisis, stressed relevantist versions of containment. (See the entry, medieval theories of consequence).
+Indeed, whereas Alberic’s Embarrassing Arguments were a coup for him in his day, it was the Parvipontani—or anyway, their approach—that was ultimately to prevail in the following centuries, culminating in the treatment of logical consequence in Buridan’s *Tractatus de Consequentiis* (1.3–4). In Buridan’s account, consequence is purely truth-functional, not a matter of relevance or containment. And it was perhaps owing to Alberic’s influence that, leading up to Buridan, the so-called Parisian tradition of thinking about logical consequence emphasized truth preservation in this way. In contrast, what is sometimes called the British tradition, removed from the crisis, stressed relevantist versions of containment. (See the entry, [medieval theories of consequence](../c/consequence-medieval.md)).
 
 Many of these historical developments have received considerable attention in the secondary literature, in addition to the works cited above. Wilks (2008)[^wilks-2008] shows how Alberic treats the problem of EA2 as a problem of predication and not—as Abelard had done—conditional inference (more on this in §4.1, below); Wilks also analyzes in detail how other schools responded to this argument (2008: 142ff.). Lenzen (2021: 119–26)[^lenzen-2021] analyzes a more complex version of EA1, and Abelard’s response to it. And in addition to historical studies, logic with a more contemporary focus has taken an interest in Alberic’s EA2 as well; in particular, Estrada-González and Ramírez-Cámara (2020) suggest a “Nelsonian escape” from Alberic’s argument by rejecting Simplification as a straightforward deductive rule, which would rule out premise 2 of EA2. The authors grant, however, that this move apparently comes at a “higher theoretical cost” than simply rejecting Abelard’s logic for conditionals (2020: 111).
 
@@ -219,11 +214,7 @@ Given that contemporary study of Alberic’s philosophy is still in its infancy,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alberic-paris). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alberic-paris/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alberic-paris&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alberic-paris/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alberic-paris" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alberic-paris/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alberic-paris&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alberic-paris/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -231,7 +222,7 @@ Given that contemporary study of Alberic’s philosophy is still in its infancy,
 
 ## Related Entries
 
-Abelard [Abailard], Peter | consequence, medieval theories of | John of Salisbury | logic: connexive | logic: paraconsistent | medieval philosophy | mereology: medieval | universals: the medieval problem of | William of Champeaux
+[Abelard \[Abailard\], Peter](../a/abelard.md) | [consequence, medieval theories of](../c/consequence-medieval.md) | [John of Salisbury](../j/john-salisbury.md) | [logic: connexive](../l/logic-connexive.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [medieval philosophy](../m/medieval-philosophy.md) | [mereology: medieval](../m/mereology-medieval.md) | [universals: the medieval problem of](../u/universals-medieval.md) | [William of Champeaux](../w/william-champeaux.md)
 
 ### Acknowledgments
 
@@ -345,7 +336,7 @@ We would like to thank Enrico Donato for sharing his forthcoming papers with us.
 
 [^king-2007]: –––, 2007, “Abelard on Mental Language”, *American Catholic Philosophical Quarterly*, 81(2): 169–187. doi:10.5840/acpq200781236
 
-[^king-2018]: King, Peter and Andrew Arlig, 2018 [2023], “Peter Abelard”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2023/entries/abelard/](https://plato.stanford.edu/archives/fall2023/entries/abelard/)>
+[^king-2018]: King, Peter and Andrew Arlig, 2018 [2023], “Peter Abelard”, in *The Stanford Encyclopedia of Philosophy* (Fall 2023 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2023/entries/abelard/](../a/abelard.md)>
 
 [^lenz-2007]: Lenz, Martin, 2007, “Are Thoughts and Sentences Compositional? A Controversy between Abelard and a Pupil of Alberic on the Reconciliation of Ancient Theses on Mind and Language”, *Vivarium*, 45(2): 169–188. doi:10.1163/156853407X217704
 
@@ -393,7 +384,7 @@ We would like to thank Enrico Donato for sharing his forthcoming papers with us.
 
 [^tweedale-1976]: Tweedale, Martin M., 1976, *Abailard on Universals*, Amsterdam: North Holland.
 
-[^uckelman-2016]: Uckelman, Sara L., 2016 [2024], “William of Sherwood”, in *The Stanford Encyclopedia of Philosophy* (Winter 2024 edition), Edward N. Zalta and Uri Nodelman (eds). URL = <[https://plato.stanford.edu/archives/win2024/entries/william-sherwood/](https://plato.stanford.edu/archives/win2024/entries/william-sherwood/)>
+[^uckelman-2016]: Uckelman, Sara L., 2016 [2024], “William of Sherwood”, in *The Stanford Encyclopedia of Philosophy* (Winter 2024 edition), Edward N. Zalta and Uri Nodelman (eds). URL = <[https://plato.stanford.edu/archives/win2024/entries/william-sherwood/](../w/william-sherwood.md)>
 
 [^wciórka-2026]: Wciórka, Wojciech, 2026, “Successive Wholes in Twelfth-Century Logic: Conceptual Evolution”, in Hansen, Donato, and Schumann 2026b, 203–223 (ch. 7). [doi.org/10.1163/9789004747944_008](https://doi.org/10.1163/9789004747944_008).
 

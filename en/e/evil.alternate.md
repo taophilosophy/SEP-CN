@@ -2,7 +2,7 @@
 
 > （《evil》词条补充材料，源：plato.stanford.edu/entries/evil/alternate.html）
 
-#### Supplement to The Problem of Evil
+## Supplement to The Problem of Evil
 
 ## An Alternate Formulation of the Argument
 

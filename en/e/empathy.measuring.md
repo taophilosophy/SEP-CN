@@ -2,7 +2,7 @@
 
 > （《empathy》词条补充材料，源：plato.stanford.edu/entries/empathy/measuring.html）
 
-#### Supplement to Empathy
+## Supplement to Empathy
 
 ## Measuring Empathy
 

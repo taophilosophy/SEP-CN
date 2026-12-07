@@ -1,4 +1,5 @@
 # Abraham Ibn Daud
+
 **First published Sat Aug 26, 2006; substantive revision Tue Sep 10, 2024**
 
 *Fontaine, Resianne, Eran, Amira*
@@ -153,11 +154,7 @@ Nonetheless, it should be noted that Ibn Daud’s thought contains a number of �
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abraham-daud). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/abraham-daud/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=abraham-daud&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/abraham-daud/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=abraham-daud" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/abraham-daud/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=abraham-daud&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/abraham-daud/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -165,7 +162,7 @@ Nonetheless, it should be noted that Ibn Daud’s thought contains a number of �
 
 ## Related Entries
 
-Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought | faith | Halevi, Judah | Ibn Ezra, Abraham | Ibn Gabirol, Solomon [Avicebron] | Maimonides | Saadya [Saadiah]
+[Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on Judaic thought](../a/arabic-islamic-judaic.md) | [faith](../f/faith.md) | [Halevi, Judah](../h/halevi.md) | [Ibn Ezra, Abraham](../i/ibn-ezra.md) | [Ibn Gabirol, Solomon \[Avicebron\]](../i/ibn-gabirol.md) | [Maimonides](../m/maimonides.md) | [Saadya \[Saadiah\]](../s/saadya.md)
 
 ## Notes（原文脚注）
 

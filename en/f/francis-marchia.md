@@ -1,4 +1,5 @@
 # Francis of Marchia
+
 **First published Fri Mar 23, 2001; substantive revision Thu Sep 24, 2015**
 
 *Schabel, Christopher*
@@ -103,19 +104,15 @@ Note: unless they are cited in the text, the individual studies in the six volum
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francis-marchia). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/francis-marchia/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=francis-marchia&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/francis-marchia/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francis-marchia" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/francis-marchia/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=francis-marchia&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/francis-marchia/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Centro Studi Francesco D'Appignano](http://www.francescodappignano.com/) (Italian)
+* [Centro Studi Francesco D'Appignano](http://www.francescodappignano.com/) (Italian)
 
 ## Related Entries
 
-Auriol [Aureol, Aureoli], Peter | Buridan, John [Jean] | Duns Scotus, John | Gregory of Rimini | Oresme, Nicole
+[Auriol \[Aureol, Aureoli\], Peter](../a/auriol.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Gregory of Rimini](../g/gregory-rimini.md) | [Oresme, Nicole](../n/nicole-oresme.md)
 
 [^marchia-2006]: A complete Marchia bibliography can be found in Friedman-Schabel (2006, 15–20).
 

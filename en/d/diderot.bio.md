@@ -2,7 +2,7 @@
 
 > （《diderot》词条补充材料，源：plato.stanford.edu/entries/diderot/bio.html）
 
-#### Supplement to Denis Diderot
+## Supplement to Denis Diderot
 
 ## Biography of Diderot
 
@@ -15,26 +15,26 @@ The arc of Diderot’s long, varied, and eventful life can be summarized by redu
 
 Each of these four phases is discussed below, in its own section.
 
-- 1. Years of Formation and Struggle (1713–1749)
-- 1.1 Earliest Career as a Writer
-- 1.2 Intellectual Breakthrough and Public Debut in the 1740s
-- 1.3 *Lettre sur les aveugles à l’usage de ceux qui voient*
-- 1.4 Success, Scandal, and Imprisonment in 1749
-- 2. Ascendance as Writer and *Philosophe* through the *Encyclopédie*(1750–1765)
-- 2.1 The *Encyclopédie* Project
-- 2.2 The Scandal of the *Encyclopédie*
-- 2.3 The Prades Affair
-- 2.4 The Suspension of the *Encyclopédie*and its Completion in Exile
-- 3. The Years of Celebrity (1765–1773)
-- 3.1 Philosophical Investigations in the Manner of the 1740s
-- 3.2 *Le Rêve de D’Alembert*
-- 3.3 Diderot’s Plays, Novels, and Literary Essays from the 1760s and 1770s
-- 3.4 Diderot’s Invention of Public Art Criticism
-- 3.5 *Le Neveu de Rameau*
-- 4. Twilight Years (1774–1784)
-- 4.1 Diderot and Empress Catherine the Great of Russia
-- 4.2 The Late Writings
-- 4.3 The Posthumous Legacy
+* 1\. Years of Formation and Struggle (1713–1749)
+* 1.1 Earliest Career as a Writer
+* 1.2 Intellectual Breakthrough and Public Debut in the 1740s
+* 1.3 *Lettre sur les aveugles à l’usage de ceux qui voient*
+* 1.4 Success, Scandal, and Imprisonment in 1749
+* 2\. Ascendance as Writer and *Philosophe* through the *Encyclopédie*(1750–1765)
+* 2.1 The *Encyclopédie* Project
+* 2.2 The Scandal of the *Encyclopédie*
+* 2.3 The Prades Affair
+* 2.4 The Suspension of the *Encyclopédie*and its Completion in Exile
+* 3\. The Years of Celebrity (1765–1773)
+* 3.1 Philosophical Investigations in the Manner of the 1740s
+* 3.2 *Le Rêve de D’Alembert*
+* 3.3 Diderot’s Plays, Novels, and Literary Essays from the 1760s and 1770s
+* 3.4 Diderot’s Invention of Public Art Criticism
+* 3.5 *Le Neveu de Rameau*
+* 4\. Twilight Years (1774–1784)
+* 4.1 Diderot and Empress Catherine the Great of Russia
+* 4.2 The Late Writings
+* 4.3 The Posthumous Legacy
 
 ### 1. Years of Formation and Struggle (1713–1749)
 

@@ -1,4 +1,5 @@
 # Boethius of Dacia
+
 **First published Mon Sep 7, 2020**
 
 *Ebbesen, Sten*
@@ -240,11 +241,7 @@ See section 2, above.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boethius-dacia). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/boethius-dacia/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=boethius-dacia&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/boethius-dacia/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boethius-dacia" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/boethius-dacia/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=boethius-dacia&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/boethius-dacia/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -252,7 +249,7 @@ See section 2, above.
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Aquinas, Thomas | condemnation of 1277 | existence | faith | free will | Godfrey of Fontaines | happiness | Ibn Rushd [Averroes] | Siger of Brabant | truthmakers
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Aquinas, Thomas](../a/aquinas.md) | [condemnation of 1277](../c/condemnation.md) | [existence](../e/existence.md) | [faith](../f/faith.md) | [free will](../f/freewill.md) | [Godfrey of Fontaines](../g/godfrey.md) | [happiness](../h/happiness.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | Siger of Brabant | [truthmakers](../t/truthmakers.md)
 
 [^bianchi-2003]: Bianchi, Luca, 2003, *Boezio di Dacia: Sull’ eternità del mondo*, Milano: Unicopli.
 

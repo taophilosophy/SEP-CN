@@ -1,4 +1,5 @@
 # Jacques Derrida
+
 **First published Wed Nov 22, 2006; substantive revision Fri Aug 27, 2021**
 
 *Lawlor, Leonard*
@@ -103,20 +104,16 @@ Finally, with the publication of the death penalty lectures, we have another def
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=derrida). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/derrida/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=derrida&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/derrida/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=derrida" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/derrida/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=derrida&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/derrida/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Derrida Online](http://hydra.humanities.uci.edu/derrida/)
-- [Derrida Seminars Translation Project](http://derridaseminars.org/)
+* [Derrida Online](http://hydra.humanities.uci.edu/derrida/)
+* [Derrida Seminars Translation Project](http://derridaseminars.org/)
 
 ## Related Entries
 
-Deleuze, Gilles | Foucault, Michel | Heidegger, Martin | Husserl, Edmund | Levinas, Emmanuel | phenomenology | postmodernism | Ricoeur, Paul
+[Deleuze, Gilles](../d/deleuze.md) | [Foucault, Michel](../f/foucault.md) | [Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [Levinas, Emmanuel](../l/levinas.md) | [phenomenology](../p/phenomenology.md) | [postmodernism](../p/postmodernism.md) | [Ricoeur, Paul](../r/ricoeur.md)
 
 [^adieu-1997]: *Adieu* à *Emmanuel Levinas*. Paris: Galilée, 1997. English translation by Michael Naas and Pascalle-Anne Brault as *Adieu to Emmanuel Levinas*, Stanford: Stanford University Press, 1999.
 

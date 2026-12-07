@@ -1,4 +1,5 @@
 # Emily Elizabeth Constance Jones
+
 **First published Fri Mar 25, 2011; substantive revision Sun Nov 15, 2026**
 
 *Ostertag, Gary*
@@ -27,7 +28,7 @@ To predicate *P* of *S* is either to say of *S* what it is not, or it is to say 
 
 For Lotze, the upshot of the paradox is that, grammatical appearances notwithstanding, the basic form an assertion takes is that of an identity statement or its negation. This renders him incapable of making sense of what Jones called “significant assertion.” The content of an assertion, if it is not to be an absurdity (*A* is not *A*), must be a triviality (*A* is *A*). (Lotze vaguely hints at a pragmatic account of the apparent significance of what he counts as trivialities, remarking that, perhaps, “what we mean by them will eventually justify itself.”) As we shall see, Jones does not depart from Lotze’s austere conception of logical form: an affirmative proposition *S is P* states an identity, and is true just in case the extension of *S* = the extension of *P*. However, she is able to graft a notion of intensional content onto Lotze’s logical skeleton, thus avoiding the paradoxical consequences of his claim that all positive assertion is to be analyzed in terms of *A* is *A*.
 
-The debate surrounding this paradox was not marginal, but at the center of contemporary discussion. The notorious “regress” argument developed in the second chapter of Bradley (1893)—well known to Russell and Moore—is a more sophisticated variant of the argument presented by Lotze. (See the entry on Bradley’s Regress.)
+The debate surrounding this paradox was not marginal, but at the center of contemporary discussion. The notorious “regress” argument developed in the second chapter of Bradley (1893)—well known to Russell and Moore—is a more sophisticated variant of the argument presented by Lotze. (See the entry on [Bradley’s Regress](../b/bradley-regress.md).)
 
 The paradox highlights what Donald Davidson called “the problem of predication.” He states it in bracingly simple terms:
 
@@ -39,7 +40,7 @@ While Lotze’s solution to the problem of predication will strike contemporary 
 
 ### 2.2 Identity Propositions and Significant Assertion
 
-The distinction between the intension (or connotation) and extension (or denotation) of names, which traces back to the [Port Royal Logic](https://plato.stanford.edu/entries/port-royal-logic/), was widely acknowledged by nineteenth century logicians. The distinction was applied, as a rule, to general names, not proper names. With regard to proper names, logicians generally sided with John Stuart Mill in holding that they lack connotation. Keynes, for example, maintained that proper names are “non-connotative”—that is, “their application is not determined by a conventionally assigned set of attributes” (Keynes 1906, 42; see also Bosanquet 1888, 48–9)[^keynes-1906][^bosanquet-1888]. As I will argue, Jones seems to have sided with these logicians.
+The distinction between the intension (or connotation) and extension (or denotation) of names, which traces back to the [Port Royal Logic](../p/port-royal-logic.md), was widely acknowledged by nineteenth century logicians. The distinction was applied, as a rule, to general names, not proper names. With regard to proper names, logicians generally sided with John Stuart Mill in holding that they lack connotation. Keynes, for example, maintained that proper names are “non-connotative”—that is, “their application is not determined by a conventionally assigned set of attributes” (Keynes 1906, 42; see also Bosanquet 1888, 48–9)[^keynes-1906][^bosanquet-1888]. As I will argue, Jones seems to have sided with these logicians.
 
 Jones’s “New Law of Thought”—the law of significant assertion—incorporates the distinction as follows:
 
@@ -54,7 +55,7 @@ There are thus only two propositional forms that can properly be referred to as 
 
 Jones thus solves a problem that must be faced by anyone espousing the view that predication is, at root, identity. If assertively uttering a sentence exemplifying *S is P* is construed as asserting a *proposition* of the form *A is A*, then we fail to capture the point of the assertion. The assertion appears significant and informative; yet the content is trifling—something about which we can hardly be “informed.” If we take the general form of assertion to be an informative identity—to be “an identity of denotation in diversity of intension”—then the problem disappears.
 
-The solution applies to cases of the kind that interested Frege—sentences that are explicitly of the form *A = A*. For Frege, ‘George Eliot is Mary Ann Evans’ is the model of an identity statement: the sentence is true just in case the individual referred to by ‘George Eliot’ bears the identity relation to the individual referred to by ‘Mary Ann Evans.’ Moreover, it is *informative* because ‘George Eliot’ presents its referent in a manner that differs from the way in which ‘Mary Ann Evans’ presents the same referent. (See the entry on Frege—in particular, the section Frege’s Philosophy of Language.)
+The solution applies to cases of the kind that interested Frege—sentences that are explicitly of the form *A = A*. For Frege, ‘George Eliot is Mary Ann Evans’ is the model of an identity statement: the sentence is true just in case the individual referred to by ‘George Eliot’ bears the identity relation to the individual referred to by ‘Mary Ann Evans.’ Moreover, it is *informative* because ‘George Eliot’ presents its referent in a manner that differs from the way in which ‘Mary Ann Evans’ presents the same referent. (See the entry on [Frege](../f/frege.md)—in particular, the section Frege’s Philosophy of Language.)
 
 While it might seem that Jones and Frege are pointing to the same phenomenon, there are two important differences. First, Jones, like Mill, denies that proper names have connotations in the way that common nouns do. As she writes, “the proper name of a person… must be allowed… to have only a minimum of connotation, while a class-name… may convey a maximum of connotation” (Jones 1890, 35–36; see also Jones 1905/1912, 13). While she acknowledges that there is conventional information associated with a proper name, it is, as she also notes, too minimal to determine an extension. The information she has in mind is metalinguistic in nature: ‘bearer of the name *N*.’
 
@@ -302,7 +303,7 @@ One might challenge Jones’s response in two ways. One might question her assum
 
 The other concern is that she has, at best, shown that one who embraces benevolence cannot consistently reject self-love. But this does not give us a positive argument for the rational egoist to accept benevolence. Jones does argue, in “Practical Dualism,” that as humans we are by nature empathetic, often, through an innate impulse, identifying our happiness with the happiness of others. While it may be possible to argue, on such a basis, that the mere possession of the concept of happiness makes us value it in others as much as we value it in ourselves, it remains the case that this is a psychological fact. It is one thing to claim that we are *by nature* drawn to value happiness in others because we value it in our own case, quite another to claim that we rationally ought to value happiness in others simply because we value it in our own case.
 
-Ostertag and Favia (2020) and Ostertag (2025)[^ostertag-2025] provide more comprehensive accounts of Jones’s responses. See Soames (2014, 263–69)[^soames-2014] and the entries on Henry Sidgwick and Bertrand Russell’s Moral Philosophy for more on the Sidgwickian background.
+Ostertag and Favia (2020) and Ostertag (2025)[^ostertag-2025] provide more comprehensive accounts of Jones’s responses. See Soames (2014, 263–69)[^soames-2014] and the entries on [Henry Sidgwick](../s/sidgwick.md) and [Bertrand Russell’s Moral Philosophy](../r/russell-moral.md) for more on the Sidgwickian background.
 
 ## 6. Conclusion
 
@@ -322,23 +323,19 @@ On historiographical matters, Connell and Janssen-Lauret (2022) discuss the excl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emily-elizabeth-constance-jones). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emily-elizabeth-constance-jones/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emily-elizabeth-constance-jones&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/emily-elizabeth-constance-jones/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emily-elizabeth-constance-jones" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emily-elizabeth-constance-jones/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emily-elizabeth-constance-jones&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emily-elizabeth-constance-jones/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Philosophy Tree: An Academic Genealogy of Philosophy](https://academictree.org/philosophy/index.php).
-- E. E. Constance Jones, [A New Law of Thought and Its Logical Bearings](http://www.archive.org/details/newlawofthought00joneuoft)
-- E. E. Constance Jones, [Elements of Logic as a Science of Propositions](https://archive.org/details/elementsoflogica00joneiala)
-- E. E. Constance Jones, [An Introduction to General Logic](https://archive.org/details/anintroductiont02jonegoog)
-- J. Peijnenburg and S. Verhaegh. 2023. [Analytic Women](https://aeon.co/essays/the-lost-women-of-early-analytic-philosophy)
+* [The Philosophy Tree: An Academic Genealogy of Philosophy](https://academictree.org/philosophy/index.php).
+* E. E. Constance Jones, [A New Law of Thought and Its Logical Bearings](http://www.archive.org/details/newlawofthought00joneuoft)
+* E. E. Constance Jones, [Elements of Logic as a Science of Propositions](https://archive.org/details/elementsoflogica00joneiala)
+* E. E. Constance Jones, [An Introduction to General Logic](https://archive.org/details/anintroductiont02jonegoog)
+* J. Peijnenburg and S. Verhaegh. 2023. [Analytic Women](https://aeon.co/essays/the-lost-women-of-early-analytic-philosophy)
 
 ## Related Entries
 
-[Feminist History of Philosophy](https://plato.stanford.edu/entries/feminist-history-of-philosophy) | algebra of logic tradition | Frege, Gottlob | Jevons, William Stanley | Langer | Moore | Port Royal Logic | Psychologism | Russell, Bertrand | Russell, Bertrand: moral philosophy | Sidgwick, Henry | Stebbing, Susan
+[Feminist History of Philosophy](../f/feminist-history-of-philosophy.md) | [algebra of logic tradition](../a/algebra-logic-tradition.md) | [Frege, Gottlob](../f/frege.md) | [Jevons, William Stanley](../w/william-jevons.md) | [Langer](../l/Langer.md) | [Moore](../m/Moore.md) | [Port Royal Logic](../p/port-royal-logic.md) | [Psychologism](../p/Psychologism.md) | [Russell, Bertrand](../r/russell.md) | [Russell, Bertrand: moral philosophy](../r/russell-moral.md) | [Sidgwick, Henry](../s/sidgwick.md) | [Stebbing, Susan](../s/stebbing.md)
 
 ### Acknowledgements
 

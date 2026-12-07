@@ -1,4 +1,5 @@
 # Ethics in Indian Buddhism
+
 **First published Tue Jun 22, 2010; substantive revision Thu Feb 1, 2024**
 
 *Goodman, Charles, Schultz, Aaron*
@@ -259,21 +260,17 @@ The moral concerns that AI, social media, and other forms of information technol
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-indian-buddhism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ethics-indian-buddhism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ethics-indian-buddhism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ethics-indian-buddhism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-indian-buddhism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-indian-buddhism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-indian-buddhism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-indian-buddhism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Journal of Buddhist Ethics](http://blogs.dickinson.edu/buddhistethics/), online journal, an important venue for research in this field.
-- [Access to Insight](http://www.accesstoinsight.org/index.html), a website providing translations of numerous scriptures from the Pāli Canon of the Theravāda tradition.
-- [The 37 Practices of a Bodhisattva](http://www.unfetteredmind.org/37-practices-of-a-bodhisattva), an excellent translation by Ken McLeod of a short Tibetan Buddhist text explaining the practices and ethics of Mahayana Buddhism.
+* [Journal of Buddhist Ethics](http://blogs.dickinson.edu/buddhistethics/), online journal, an important venue for research in this field.
+* [Access to Insight](http://www.accesstoinsight.org/index.html), a website providing translations of numerous scriptures from the Pāli Canon of the Theravāda tradition.
+* [The 37 Practices of a Bodhisattva](http://www.unfetteredmind.org/37-practices-of-a-bodhisattva), an excellent translation by Ken McLeod of a short Tibetan Buddhist text explaining the practices and ethics of Mahayana Buddhism.
 
 ## Related Entries
 
-abortion, ethics of | Buddha | consequentialism | ethics: virtue | euthanasia: voluntary | punishment, legal | war
+[abortion, ethics of](../a/abortion.md) | [Buddha](../b/buddha.md) | [consequentialism](../c/consequentialism.md) | [ethics: virtue](../e/ethics-virtue.md) | [euthanasia: voluntary](../e/euthanasia-voluntary.md) | [punishment, legal](../l/legal-punishment.md) | [war](../w/war.md)
 
 [^barnhart-2012]: Barnhart, Michael, 2012, “Theory and Comparison in the Discussion of Buddhist Ethics,” *Philosophy East and West*, 62(1): 16–43.
 

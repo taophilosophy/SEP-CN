@@ -2,7 +2,7 @@
 
 > （《ethics-environmental》词条补充材料，源：plato.stanford.edu/entries/ethics-environmental/theories-research.html）
 
-#### Supplement to Environmental Ethics
+## Supplement to Environmental Ethics
 
 ## Pathologies of Environmental Crisis – Theories and Empirical Research
 

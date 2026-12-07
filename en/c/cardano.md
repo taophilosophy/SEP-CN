@@ -1,4 +1,5 @@
 # Girolamo [Geronimo] Cardano
+
 **First published Tue Apr 23, 2013; substantive revision Sat Oct 7, 2023**
 
 *Giglioni, Guido, Regier, Jonathan*
@@ -119,19 +120,15 @@ Except in very rare cases (e.g., the dreams of perfect clarity that Cardano call
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cardano). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cardano/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cardano&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cardano/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cardano" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cardano/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cardano&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cardano/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Girolamo Cardano. Strumenti per la storia del Rinascimento lombardo](https://cardano.unimi.it/) (in Italian). This site contains archival materials, bibliographical information, and searchable PDFs of Cardano’s *Opera omnia*.
+* [Girolamo Cardano. Strumenti per la storia del Rinascimento lombardo](https://cardano.unimi.it/) (in Italian). This site contains archival materials, bibliographical information, and searchable PDFs of Cardano’s *Opera omnia*.
 
 ## Related Entries
 
-causation: the metaphysics of | existence | form vs. matter | God: and other ultimates | happiness | imagination | life | soul, ancient theories of
+[causation: the metaphysics of](../c/causation-metaphysics.md) | [existence](../e/existence.md) | [form vs. matter](../f/form-matter.md) | [God: and other ultimates](../g/god-ultimates.md) | [happiness](../h/happiness.md) | [imagination](../i/imagination.md) | [life](../l/life.md) | [soul, ancient theories of](../a/ancient-soul.md)
 
 [^cardano-1663]: Cardano, Girolamo, *Opera omnia*, ed. Charles Spon, 10 volumes, Lyon: Jean-Antoine Huguetan and Marc-Antoine Ravaud, 1663; repr. Stuttgart-Bad Cannstatt: Frommann, 1966, abbreviated in this article as ‘OO’).
 

@@ -1,4 +1,5 @@
 # Robert Desgabets
+
 **First published Fri Mar 23, 2001; substantive revision Mon May 22, 2023**
 
 *Easton, Patricia*
@@ -91,11 +92,7 @@ To conclude, when we view Desgabets’s work as a whole, there is no doubt that 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desgabets). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/desgabets/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=desgabets&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/desgabets/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=desgabets" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/desgabets/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=desgabets&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/desgabets/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -103,7 +100,7 @@ To conclude, when we view Desgabets’s work as a whole, there is no doubt that 
 
 ## Related Entries
 
-Cordemoy, Géraud de | Descartes, René | Gassendi, Pierre | Malebranche, Nicolas
+[Cordemoy, Géraud de](../c/cordemoy.md) | [Descartes, René](../d/descartes.md) | [Gassendi, Pierre](../g/gassendi.md) | [Malebranche, Nicolas](../m/malebranche.md)
 
 ## Notes（原文脚注）
 

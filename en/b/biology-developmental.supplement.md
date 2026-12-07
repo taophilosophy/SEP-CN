@@ -2,7 +2,7 @@
 
 > （《biology-developmental》词条补充材料，源：plato.stanford.edu/entries/biology-developmental/supplement.html）
 
-#### Supplement to Developmental Biology
+## Supplement to Developmental Biology
 
 ## Model Organisms and Manipulation
 

@@ -1,4 +1,5 @@
 # Paul Feyerabend
+
 **First published Tue Aug 26, 1997; substantive revision Sun Feb 23, 2025**
 
 *Oberheim, Eric, Preston, John*
@@ -12,7 +13,7 @@ Feyerabend developed the consequences of his views on meaning and method, argui
 Feyerabend led an extraordinarily eventful life, interacting directly with several prominent philosophers and scientists, most notably Karl Popper, Ludwig Wittgenstein, Niels Bohr, and David Bohm, who became significant influences on the development of his views. Feyerabend’s formative development is best seen against the backdrop of his tumultuous relationship with his mentor Karl Popper, Initially, Feyerabend was an ardent supporter of Popper’s philosophy of science (‘falsificationism’) and his broader philosophy (‘critical rationalism’). In 1962, Feyerabend began to criticize falsificationism while continuing to support critical rationalism. After an epiphany, in private letters sent on the 17th of December 1967, Feyerabend broke with Popper’s school, generalizing from the limited validity of falsificationism to “anything goes” (the limited validity of all methodological rules). He reversed himself on realism from recommending correcting common knowledge and everyday language with science to protecting common knowledge and everyday language from scientism, abandoning his earlier project, and beginning his later work. He repeatedly redeveloped his views on meaning and method, making them relevant to a broad range of controversial issues, from his relativism in political philosophy in the late 1970s and 1980s, to his post-modernism in the 1990s.
 
 | 1924 | Born in Vienna. Son of a civil servant and a seamstress. |
-| --- | --- |
+| ---- | -------------------------------------------------------- |
 | 1940 | After indoctrination in the Hitler youth, inducted into the *Arbeitsdienst* (the work service introduced by the Nazis). |
 | 1942 | Drafted into the Pioneer Corps of the German army. After basic training, volunteered for Officers’ School. |
 | 1943 | Learns of his mother’s suicide. |
@@ -88,7 +89,7 @@ Feyerabend does not tell us how he became acquainted with another one of his mai
 Feyerabend tells how, without falling for Adolf Hitler’s charisma, he appreciated Hitler’s oratorial style. Austria was reunified with Germany in 1938. Jewish schoolmates were treated differently, and Jewish neighbors and acquaintances started disappearing. He actively participated in the Hitler Youth program (p. 38), and yet, Feyerabend maintained that he had no clear view of the situation:
 
 > Much of what happened I learned only after the war, from articles, books, and television, and the events I did notice either made no impression at all or affected me in a random way. I remember them and I can describe them, but there was no context to give them meaning and no aim to judge them by (pp. 37–8).
-
+>
 > For me the German occupation and the war that followed were an inconvenience, not a moral problem, and my reactions came from accidental moods and circumstances, not from a well-defined outlook (p. 38).
 
 The general impression given by his autobiography is of an imaginative but fairly solitary person with no stable or well-defined personality, with a tendency to adopt strange views and push them to the extreme – a tendency that stayed with him throughout his life (p. 39). Given his lack of definite principles, his decisions seem to have been the result of a struggle between his tendency to conform and his contrariness (p. 40). He was easily persuaded by views before becoming critical of them in defense of alternatives. Just as when he was a child, events happening around him continued to seem strange, distant, and somehow out of context without a definite framework with which to make sense of them.
@@ -413,21 +414,17 @@ Different components and phases of Feyerabend’s work have influenced very diff
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feyerabend). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feyerabend/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feyerabend&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feyerabend/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feyerabend" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feyerabend/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feyerabend&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feyerabend/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Works of Paul Feyerabend](http://www.collodel.org/feyerabend/) is a complete and regularly updated bibliography of Feyerabend’s works.
-- [PKF Centennial 2024](https://www.pkfcentennial.org/) provides links to a wide range of related material (recent publications, audio and videos, centennial conferences).
-- [Paul K. Feyerabend Foundation](https://www.pkfeyerabend.org/en/paul-k-feyerabend/) promotes the empowerment and well-being of disadvantaged human communities.
+* [The Works of Paul Feyerabend](http://www.collodel.org/feyerabend/) is a complete and regularly updated bibliography of Feyerabend’s works.
+* [PKF Centennial 2024](https://www.pkfcentennial.org/) provides links to a wide range of related material (recent publications, audio and videos, centennial conferences).
+* [Paul K. Feyerabend Foundation](https://www.pkfeyerabend.org/en/paul-k-feyerabend/) promotes the empowerment and well-being of disadvantaged human communities.
 
 ## Related Entries
 
-anarchism | Anscombe, Gertrude Elizabeth Margaret | Carnap, Rudolf | empiricism: logical | essential vs. accidental properties | Feigl, Herbert | Frege, Gottlob | Galileo Galilei | incommensurability: of scientific theories | Kuhn, Thomas | Lakatos, Imre | liberalism | logic: inductive | Mach, Ernst | Marxism, analytical | materialism: eliminative | meaning, theories of | Mill, John Stuart | Nietzsche, Friedrich | physics: intertheory relations in | Popper, Karl | postmodernism | *Principia Mathematica* | quantum mechanics | quantum mechanics: Copenhagen interpretation of | rationalism vs. empiricism | rationality: historicist theories of | realism | reduction, scientific | relativism | science: theory and observation in | science: unity of | scientific method | scientific objectivity | scientific pluralism | scientific realism | scientific revolutions | Vienna Circle | Wittgenstein, Ludwig
+[anarchism](../a/anarchism.md) | [Anscombe, Gertrude Elizabeth Margaret](../a/anscombe.md) | [Carnap, Rudolf](../c/carnap.md) | [empiricism: logical](../l/logical-empiricism.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [Feigl, Herbert](../f/feigl.md) | [Frege, Gottlob](../f/frege.md) | [Galileo Galilei](../g/galileo.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [Lakatos, Imre](../l/lakatos.md) | [liberalism](../l/liberalism.md) | [logic: inductive](../l/logic-inductive.md) | [Mach, Ernst](../e/ernst-mach.md) | [Marxism, analytical](../m/marxism-analytical.md) | [materialism: eliminative](../m/materialism-eliminative.md) | [meaning, theories of](../m/meaning.md) | [Mill, John Stuart](../m/mill.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [physics: intertheory relations in](../p/physics-interrelate.md) | [Popper, Karl](../p/popper.md) | [postmodernism](../p/postmodernism.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [quantum mechanics](../q/qm.md) | [quantum mechanics: Copenhagen interpretation of](../q/qm-copenhagen.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [realism](../r/realism.md) | [reduction, scientific](../s/scientific-reduction.md) | [relativism](../r/relativism.md) | [science: theory and observation in](../s/science-theory-observation.md) | [science: unity of](../s/scientific-unity.md) | [scientific method](../s/scientific-method.md) | [scientific objectivity](../s/scientific-objectivity.md) | [scientific pluralism](../s/scientific-pluralism.md) | [scientific realism](../s/scientific-realism.md) | [scientific revolutions](../s/scientific-revolutions.md) | [Vienna Circle](../v/vienna-circle.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^feyerabend-1975]: 1975, *Against Method: Outline of an Anarchistic Theory of Knowledge*, London: New Left Books. Second revised and enlarged edition 1988. Third revised and enlarged edition 1993.
 
@@ -841,7 +838,7 @@ anarchism | Anscombe, Gertrude Elizabeth Margaret | Carnap, Rudolf | empiricism:
 
 [^oberheim-2000]: Oberheim, E. and Hoyningen-Huene, P., 2000, “Feyerabend’s Early Philosophy” (Essay Review of J. Preston, 1997), *Studies in History and Philosophy of Science*, 31: 363–375.
 
-[^oberheim-2024]: –––, 2024, “The Incommensurability of Scientific Theories”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), E. Zalta & U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/incommensurability/](https://plato.stanford.edu/archives/sum2024/entries/incommensurability/)>.
+[^oberheim-2024]: –––, 2024, “The Incommensurability of Scientific Theories”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), E. Zalta & U. Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/incommensurability/](../i/incommensurability.md)>.
 
 [^o’gorman-1989]: O’Gorman, F., 1989, *Rationality and Relativity: The Quest for Objective Knowledge*, Aldershot: Avebury Press, Ch. 3.
 

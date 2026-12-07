@@ -1,4 +1,5 @@
 # Death
+
 **First published Wed May 22, 2002; substantive revision Tue Jul 28, 2026**
 
 *Luper, Steven*
@@ -143,15 +144,15 @@ These current criteria are subject to criticism, even if we put aside reservatio
 
 What will die bears the property of mortality throughout its life. But what is mortality? When people conceive of mortality, they probably have one of the following ideas in mind:
 
-- Something is mortal if and only if its life will end; it is immortal if and only if its life will not end.
-- Something is mortal if and only if its life can end; it is immortal if and only if its life cannot end.
-- Something is mortal if and only if its life must end; it is immortal if and only if its life might not end.
+* Something is mortal if and only if its life will end; it is immortal if and only if its life will not end.
+* Something is mortal if and only if its life can end; it is immortal if and only if its life cannot end.
+* Something is mortal if and only if its life must end; it is immortal if and only if its life might not end.
 
 They probably also assume that things that are never alive are neither mortal nor immortal (so being mortal is not the same thing as not being immortal), and that if something is mortal then it is not immortal, and vice versa.
 
 However, the distinction between mortality and immortality is poorly captured by the second and third of these ideas. The second implies that being mortal, and not immortal, is consistent with never dying. (Imagine a being that never stops living, although it could, but only if it eats a certain cactus that grows only in central Texas.) The third implies that being immortal, and not mortal, is consistent with ceasing to be alive. (Imagine a being that eventually stops living but never would have if it had not eaten a certain cactus that grows only in central Texas). Of course, we could avoid these implications by combining parts of the second and third idea, and say that:
 
-- Something is mortal if and only if its life must end; it is immortal if and only if its life cannot end.
+* Something is mortal if and only if its life must end; it is immortal if and only if its life cannot end.
 
 But on this combination, something that could but need not cease to live is neither mortal nor immortal, regardless of whether it stops living or not. An organism might be immortal even though, at each moment it remains alive, it is true of it that it *might* instead have stopped living (and might not have been immortal). Hence, we will want to use ‘mortal’ and ‘immortal’ in accordance with the first idea: something is mortal if and only if its life will end.
 
@@ -223,7 +224,7 @@ Apparently, then, the argument does not demonstrate that *neither* being dead *n
 
 But there are further reservations to consider. Intrinsic hedonism is questionable. So is extrinsic instrumentalism.
 
-Consider the first of these. Which things are intrinsically good or bad for us is a controversial matter , but many theorists deny that the list is limited to pleasure and pain. (For further discussion, see the entry on intrinsic vs. extrinsic value, the entry on preferences, and Parfit 1984 (493–502). Adding more things to the list can undermine the Epicurean argument.
+Consider the first of these. Which things are intrinsically good or bad for us is a controversial matter , but many theorists deny that the list is limited to pleasure and pain. (For further discussion, see the entry on [intrinsic vs. extrinsic value](../i/intrinsic-extrinsic.md), the entry on [preferences](../p/preferences.md), and Parfit 1984 (493–502). Adding more things to the list can undermine the Epicurean argument.
 
 For example, we might adopt some version of preferentialism, or the desire fulfillment account, which is the view that it is intrinsically good for us to fulfill one of our desires (assuming that the desire meets various conditions; exactly what these are is controversial—let us put the matter aside), and it is intrinsically bad for us to have a desire that comes to be thwarted. Now, many of my desires may be fulfilled, and many may be thwarted, without my noticing—desire fulfillment need have not experiential upshot. If I want my child to be happy, and she is, my desire is fulfilled, even if she has travelled away so far from me that I cannot interact with her, now or ever again. So preferentialism blocks the Epicurean’s move from premise 1 to 2.
 
@@ -417,19 +418,15 @@ However, the core idea of adapting our desires is useful, if not taken to an ext
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=death). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/death/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=death&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/death/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=death" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/death/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=death&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/death/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Partridge, E., 1981. “[Posthumous Interest and Posthumous Respect](http://gadfly.igc.org/papers/pipr.htm),” *Ethics* 91, no. 2. Reprint made available by the author.
+* Partridge, E., 1981. “[Posthumous Interest and Posthumous Respect](http://gadfly.igc.org/papers/pipr.htm),” *Ethics* 91, no. 2. Reprint made available by the author.
 
 ## Related Entries
 
-death: definition of | Epicurus | euthanasia: voluntary | identity | life | personal identity | suicide | well-being
+[death: definition of ](../d/death-definition.md) | [Epicurus](../e/epicurus.md) | [euthanasia: voluntary](../e/euthanasia-voluntary.md) | [identity](../i/identity.md) | [life](../l/life.md) | [personal identity](../i/identity-personal.md) | [suicide](../s/suicide.md) | [well-being](../w/well-being.md)
 
 [^aguilaniu-2003]: Aguilaniu, H., L. Gustafsson, M. Rigoulet, and T. Nyström, 2003. “Asymmetric Inheritance of Oxidatively Damaged Proteins During Cytokinesis,” *Science*, 299: 1751–1753.
 

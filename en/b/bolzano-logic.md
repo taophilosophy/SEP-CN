@@ -1,9 +1,10 @@
 # Bolzano’s Logic
+
 **First published Sun Sep 23, 2007; substantive revision Wed Jul 15, 2026**
 
 *Rusnock, Paul, Šebestik, Jan*
 
-One of the great philosophers of the nineteenth century, Bernard Bolzano (1781–1848) made outstanding contributions in a number of fields (for a more comprehensive survey of his thought and biographical details, see the general entry on Bolzano). As a logician, he focussed on foundations, developing a theoretical framework that is still very much worth studying today, so much so that a highly respected contemporary logician could (only half facetiously) write a quite positive review of Bolzano’s *Theory of Science* (1837) as if it had just appeared (van Benthem 2013)[^benthem-2013]. This is not to say that all aspects of Bolzano’s logical work could be mistaken for contemporary productions: if he seems at times to be at home in the twenty-first century, it is equally clear at others that we have to do with a thinker who was born in the eighteenth.
+One of the great philosophers of the nineteenth century, Bernard Bolzano (1781–1848) made outstanding contributions in a number of fields (for a more comprehensive survey of his thought and biographical details, see the general entry on [Bolzano](../b/bolzano.md)). As a logician, he focussed on foundations, developing a theoretical framework that is still very much worth studying today, so much so that a highly respected contemporary logician could (only half facetiously) write a quite positive review of Bolzano’s *Theory of Science* (1837) as if it had just appeared (van Benthem 2013)[^benthem-2013]. This is not to say that all aspects of Bolzano’s logical work could be mistaken for contemporary productions: if he seems at times to be at home in the twenty-first century, it is equally clear at others that we have to do with a thinker who was born in the eighteenth.
 
 Bolzano’s presentation of logic in the modern sense is embedded in the vast *Theory of Science* (henceforth *TS*; a shorter introduction to Bolzano’s logic may be found in Bolzano 2004a). The best known innovations of this work belong to his variation logic: definitions of universal validity and analyticity, along with the creation of a complete system of extensional relations between propositions, the most important being compatibility, deducibility (consequence), and equivalence. Bolzano discovered the link between deducibility and conditional probability, according to which deducibility and incompatibility appear as two limit cases of conditional probability. He is also recognized for adopting an anti-psychologistic approach to logic, and for his contributions to semantics. Bolzano’s theory of the grounding relation (*Abfolge*) leading to a hierarchical order among the propositions of a deductive science is the first modern study of axiomatic systems. Moreover, the thorough discussions of concepts of logic and many other insights contribute to make the *TS* one of the classical works in logic and epistemology, on a par with those of Aristotle, Leibniz, and Frege. The extensive historical notes contained in it are a unique source for the history of logic. Although written in natural language, Bolzano’s logic represents a decisive breakthrough in the development of modern logic.
 
@@ -37,11 +38,11 @@ This definition presupposes a whole sequence of disciplines involved in the cons
 
 In order to divide truths into different disciplines and present them in particular treatises, we first have to discover them. Such is the goal of *The Art of Discovery* or *Heuristic*, which contains rules for finding new truths. Heuristic presupposes the possibility of recognizing truths, which is the object of *The Theory of Knowledge*. Now, the decisive step in the exploration of the layers of science leads to the most important part of the *TS*, *The Theory of Elements*, which analyses the objective conditions of the subjective activity of knowing, namely the theory of ideas, propositions and deduction, considered in and of themselves, in short: formal logic. The *Theory of Fundamentals* attempts to show that these elements are propositions in themselves and ideas in themselves, that there are infinitely many truths in themselves and that we can know at least some of them. Taking all the disciplines of the *TS* in the due order, we obtain the following structure:
 
-- Theory of Fundamentals (Vol. I, §§17–45),
-- Theory of Elements, i.e., formal logic (Vol. I and Vol. II, §§46–268),
-- Theory of Knowledge (Vol. III, §§269–321),
-- Heuristic (Vol. III, §§322–391),
-- Theory of Science Proper, i.e., the theory of the division of the truths into particular sciences and the principles of composition for scientific treatises (Vol. IV, §§392–718).
+* Theory of Fundamentals (Vol. I, §§17–45),
+* Theory of Elements, i.e., formal logic (Vol. I and Vol. II, §§46–268),
+* Theory of Knowledge (Vol. III, §§269–321),
+* Heuristic (Vol. III, §§322–391),
+* Theory of Science Proper, i.e., the theory of the division of the truths into particular sciences and the principles of composition for scientific treatises (Vol. IV, §§392–718).
 
 ## 3. Propositions in themselves
 
@@ -114,7 +115,7 @@ Three kinds of incompatibility are distinguished: mutual exclusion, contradictio
 As all these relations are derived from compatibility and its negation, it is possible to represent them in the form of a genealogical tree (see Šebestík 1992: 174). Simplifying somewhat, we can define Bolzano’s relations for pairs of ideas in the language of set theory as shown below. (Here, we depart from Bolzano by also admitting universal ideas such as “something in general” [*Etwas überhaupt*], along with objectless ideas and the empty set as their extension (for Bolzano, an objectless idea has no extension, and there are no empty collections)).
 
 | $A \textrm{ is } \textit{compatible} \textrm{ with } B $ | $ =_{\textrm{df}} $ | $Ext(A) \cap Ext(B) \not= \emptyset$ |
-| --- | --- | --- |
+| -------------------------------------------------------- | ------------------- | ------------------------------------ |
 | $A \textrm{ is }\textit{incompatible}\textrm{ with } B$ | $=_{\textrm{df}}$ | $Ext(A) \cap Ext(B) = \emptyset$ |
 | $A\textrm{ is }\textit{included}\textrm{ in } B$ | $=_{\textrm{df}}$ | $A$ is compatible with $B$ and $Ext(A) \subseteq Ext(B)$ |
 | $A\textrm{ is }\textit{equivalent}\textrm{ to }B$ | $=_{\textrm{df}}$ | $A$ is included in $B$ and $B$ is included in $A$ |
@@ -202,15 +203,15 @@ The truly noteworthy feature of the propositions Kant had called analytic, that 
 
 Given the breadth of Bolzano’s definition, it is clear that analytic propositions are quite common, notably in mathematics. Here are some of Bolzano’s examples of analytic propositions, true as well as false, where the underlining or the letters indicate the variable parts:
 
-- If all men are mortal and Caius is a man, then Caius is mortal. (*TS*,§315)
-- If $A$ is larger than $B$, then $B$ is smaller than $A$. (*TS*,§148)
-- If $P=Mm$, then $M = P/m$. (*TS*, §148)
-- The soul of Socrates has been annihilated. (*TS*, § 369)
-- The soul of Socrates is a simple substance. (*TS*, §447)
-- $A$ is $A$. (*TS*, §148)
-- An $A$, which is $B$, is $A$. (*TS*, §148)
-- An $A$, which is $B$, is $B$. (*TS*, §148)
-- Every object is either $B$ or non-$B$. (*TS*, §148)
+* If all men are mortal and Caius is a man, then Caius is mortal. (*TS*,§315)
+* If $A$ is larger than $B$, then $B$ is smaller than $A$. (*TS*,§148)
+* If $P=Mm$, then $M = P/m$. (*TS*, §148)
+* The soul of Socrates has been annihilated. (*TS*, § 369)
+* The soul of Socrates is a simple substance. (*TS*, §447)
+* $A$ is $A$. (*TS*, §148)
+* An $A$, which is $B$, is $A$. (*TS*, §148)
+* An $A$, which is $B$, is $B$. (*TS*, §148)
+* Every object is either $B$ or non-$B$. (*TS*, §148)
 
 The last four examples in the above list are noteworthy, Bolzano claims, because the only invariable parts in them are logical concepts. He speaks of *logical analyticity* in such cases. Like Tarski after him, he comments that his definition of logical analyticity is not completely determinate, because the “domain of concepts belonging to logic is not circumscribed so sharply that controversies could not arise at times” (*TS*, § 148, no. 3; Tarski 1983, 418–419).
 
@@ -260,14 +261,14 @@ To obtain a clearer overview of these relations, let us introduce some notation 
 
 Bolzano states and proves a substantial collection of theorems about his relations, including the following:
 
-- If $A, B, C, \ldots$ are incompatible with respect to **i** then any collection of propositions that contains $A, B, C, \ldots$ is also incompatible with respect to **i** (*TS*,§154, no. 10).
-- If **A** is compatible with respect to $i, j, \ldots$, then it is also compatible w.r.t. any collection of variands that contains $i, j, \ldots $ (§154, no. 11).
-- If $M$ is deducible from $A, B, C, \ldots$ with respect to $i, j, k, \ldots$ then $M$ is also deducible from $A, B, C, \ldots$ relative to any sub-collection of $i, j, k, \ldots$, provided that $A, B, C, \ldots$ are compatible relative to the sub-collection (§155, no. 19).
-- $\neg M$ is deducible from **A**, a class of compatible premises, iff **A** is incompatible with *M* (§155, nos. 14, 15).
-- If **M** is deducible from **A**, $X$ as well as from **A**, $\neg X$, then **M** is deducible from **A** alone (§155, no. 17).
-- If all propositions deducible from the premises **A** are true, **A** is true (§155, no. 6).
-- If **M** is deducible from **A**, and **X** from **M**, **R** (both with respect to $i, j, k, \ldots$), then **X** is deducible from **A**, **R** with respect to $i, j, k, \ldots$ (§155, no. 24).
-- (§224, no. 2) If the inference: $ \begin{array}{l} A, B, C, D, E, F, G, \ldots \\ \hline M, N, O\\ \end{array} $ is valid, then so is: $ \begin{array}{l} A, B, C, D, \ldots\\ \hline \text{If } E, F, G, \text{ are true, then so are } M, N, O \ldots\\ \end{array} $
+* If $A, B, C, \ldots$ are incompatible with respect to **i** then any collection of propositions that contains $A, B, C, \ldots$ is also incompatible with respect to **i** (*TS*,§154, no. 10).
+* If **A** is compatible with respect to $i, j, \ldots$, then it is also compatible w.r.t. any collection of variands that contains $i, j, \ldots $ (§154, no. 11).
+* If $M$ is deducible from $A, B, C, \ldots$ with respect to $i, j, k, \ldots$ then $M$ is also deducible from $A, B, C, \ldots$ relative to any sub-collection of $i, j, k, \ldots$, provided that $A, B, C, \ldots$ are compatible relative to the sub-collection (§155, no. 19).
+* $\neg M$ is deducible from **A**, a class of compatible premises, iff **A** is incompatible with *M* (§155, nos. 14, 15).
+* If **M** is deducible from **A**, $X$ as well as from **A**, $\neg X$, then **M** is deducible from **A** alone (§155, no. 17).
+* If all propositions deducible from the premises **A** are true, **A** is true (§155, no. 6).
+* If **M** is deducible from **A**, and **X** from **M**, **R** (both with respect to $i, j, k, \ldots$), then **X** is deducible from **A**, **R** with respect to $i, j, k, \ldots$ (§155, no. 24).
+* (§224, no. 2) If the inference: $ \begin{array}{l} A, B, C, D, E, F, G, \ldots \\ \hline M, N, O\\ \end{array} $ is valid, then so is: $ \begin{array}{l} A, B, C, D, \ldots\\ \hline \text{If } E, F, G, \text{ are true, then so are } M, N, O \ldots\\ \end{array} $
 
 ### 6.4 Conditional probability
 
@@ -379,20 +380,16 @@ Nevertheless, he always insisted on the originality of his own phenomenological 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bolzano-logic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bolzano-logic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bolzano-logic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bolzano-logic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bolzano-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bolzano-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bolzano-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bolzano-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- O’Connor, J.J. and E.F. Robertson, “[Bernard Bolzano](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/)”, MacTutor History of Mathematics archive.
-- [Bernard Bolzano and the Theory of Science](http://www.formalontology.it/bolzanob.htm)
+* O’Connor, J.J. and E.F. Robertson, “[Bernard Bolzano](https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/)”, MacTutor History of Mathematics archive.
+* [Bernard Bolzano and the Theory of Science](http://www.formalontology.it/bolzanob.htm)
 
 ## Related Entries
 
-Bolzano, Bernard | Husserl, Edmund | Tarski, Alfred
+[Bolzano, Bernard](../b/bolzano.md) | [Husserl, Edmund](../h/husserl.md) | [Tarski, Alfred](../t/tarski.md)
 
 [^bolzano-logic-1810]: 1810, *Beyträge zu einer begründeteren Darstellung der Mathematik* (*Contributions to a better grounded presentation of mathematics*), Prague (English transl. Bolzano 2004b; French transl. Bolzano 2010).
 

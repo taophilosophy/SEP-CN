@@ -1,4 +1,5 @@
 # The Cyrenaics
+
 **First published Tue Mar 31, 2026**
 
 *Tsouna, Voula*
@@ -203,11 +204,7 @@ Eventually, the Cyrenaics seem to disappear from the philosophical stage, though
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cyrenaics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cyrenaics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cyrenaics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cyrenaics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cyrenaics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cyrenaics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cyrenaics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cyrenaics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -215,7 +212,7 @@ Eventually, the Cyrenaics seem to disappear from the philosophical stage, though
 
 ## Related Entries
 
-Cicero | doxography of ancient philosophy | Epicurus | ethics: ancient | hedonism | Plato | Plato: on knowledge in the *Theaetetus* | pleasure | Plutarch | Sextus Empiricus | skepticism: ancient | Socrates
+[Cicero](../c/cicero.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Epicurus](../e/epicurus.md) | [ethics: ancient](../e/ethics-ancient.md) | [hedonism](../h/hedonism.md) | [Plato](../p/plato.md) | [Plato: on knowledge in the *Theaetetus*](../p/plato-theaetetus.md) | [pleasure](../p/pleasure.md) | [Plutarch](../p/plutarch.md) | [Sextus Empiricus](../s/sextus-empiricus.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Socrates](../s/socrates.md)
 
 [^herculaneum-nd]: [PHerc.] Herculaneum Papyri. A collection of more than 1,800 papyri that were found in Herculaneum carbonized after the eruption of Mt. Vesuvius.
 

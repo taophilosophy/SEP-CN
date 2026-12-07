@@ -1,4 +1,5 @@
 # Virtue Epistemology
+
 **First published Fri Jul 9, 1999; substantive revision Tue Oct 26, 2021**
 
 *Turri, John, Alfano, Mark, Greco, John*
@@ -227,22 +228,18 @@ He goes on to say, “This is flat-out scary”, and, “I’m in a dark place. 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-virtue). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-virtue/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-virtue&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemology-virtue/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-virtue" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-virtue/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-virtue&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-virtue/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Inzlicht, Michael, 2016, “Reckoning with the past”, February 29, [Inzlicht 2016 available online](http://michaelinzlicht.com/getting-better/2016/2/29/reckoning-with-the-past) (accessed April 22, 2016).
-- Engber, Daniel, 2016, “Everything is crumbling”, *Slate*, March 6, [Engber 2016 available online](http://www.slate.com/articles/health_and_science/cover_story/2016/03/ego_depletion_an_influential_theory_in_psychology_may_have_just_been_debunked.html) (accessed April 22, 2016).
-- [Virtue Epistemology](http://www.iep.utm.edu/virtueep/), entry in the Internet Encyclopedia of Philosophy, by Jason Baehr.
-- [Intellectual Virtues Academy (IVA)](http://www.ivalongbeach.org/about/about-iva), a school in Long Beach, California
+* Inzlicht, Michael, 2016, “Reckoning with the past”, February 29, [Inzlicht 2016 available online](http://michaelinzlicht.com/getting-better/2016/2/29/reckoning-with-the-past) (accessed April 22, 2016).
+* Engber, Daniel, 2016, “Everything is crumbling”, *Slate*, March 6, [Engber 2016 available online](http://www.slate.com/articles/health_and_science/cover_story/2016/03/ego_depletion_an_influential_theory_in_psychology_may_have_just_been_debunked.html) (accessed April 22, 2016).
+* [Virtue Epistemology](http://www.iep.utm.edu/virtueep/), entry in the Internet Encyclopedia of Philosophy, by Jason Baehr.
+* [Intellectual Virtues Academy (IVA)](http://www.ivalongbeach.org/about/about-iva), a school in Long Beach, California
 
 ## Related Entries
 
-contextualism, epistemic | ethics: virtue | justification, epistemic: coherentist theories of | justification, epistemic: foundationalist theories of | justification, epistemic: internalist vs. externalist conceptions of | knowledge, value of | reliabilist epistemology | skepticism
+[contextualism, epistemic](../c/contextualism-epistemology.md) | [ethics: virtue](../e/ethics-virtue.md) | [justification, epistemic: coherentist theories of](../j/justep-coherence.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge, value of](../k/knowledge-value.md) | [reliabilist epistemology](../r/reliabilism.md) | [skepticism](../s/skepticism.md)
 
 ### Acknowledgements
 
@@ -500,7 +497,7 @@ We are grateful to Adam Carter, Dennis Whitcomb, Miranda Fricker, and Jose Medin
 
 [^pritchard-2016b]: –––, 2016b, “Seeing it for oneself: Perceptual knowledge, understanding, and intellectual autonomy”, *Episteme*, 13(1): 29–42. doi:10.1017/epi.2015.59
 
-[^pritchard-2014-2]: Pritchard, Duncan, & Turri, John, 2014, “The Value of Knowledge,” *Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/knowledge-value/](https://plato.stanford.edu/archives/spr2014/entries/knowledge-value/)>
+[^pritchard-2014-2]: Pritchard, Duncan, & Turri, John, 2014, “The Value of Knowledge,” *Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/knowledge-value/](../k/knowledge-value.md)>
 
 [^reid-1764]: Reid, Thomas, 1764, *Inquiry into the Human Mind on the Principles of Common Sense*, Derek R. Brookes (ed.), University Park, PA: Pennsylvania State University Press, 1997.
 
@@ -522,9 +519,9 @@ We are grateful to Adam Carter, Dennis Whitcomb, Miranda Fricker, and Jose Medin
 
 [^russell-1948]: Russell, Bertrand, 1948, *Human Knowledge: Its Scope and Limits*, London: Routledge.
 
-[^ryan-2014]: Ryan, Sharon, 2014, “Wisdom”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/wisdom/](https://plato.stanford.edu/archives/win2014/entries/wisdom/)>
+[^ryan-2014]: Ryan, Sharon, 2014, “Wisdom”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/wisdom/](../w/wisdom.md)>
 
-[^rysiew-2016]: Rysiew, Patrick, 2016, “Epistemic contextualism”, *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/contextualism-epistemology/](https://plato.stanford.edu/archives/win2016/entries/contextualism-epistemology/)>
+[^rysiew-2016]: Rysiew, Patrick, 2016, “Epistemic contextualism”, *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/contextualism-epistemology/](../c/contextualism-epistemology.md)>
 
 [^salmon-1984]: Salmon, Wesley C., 1984, *Scientific Explanation and the Causal Structure of the World*, Princeton, NJ: Princeton University Press.
 

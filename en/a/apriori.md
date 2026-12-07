@@ -1,4 +1,5 @@
 # *A Priori* Justification and Knowledge
+
 **First published Sun Dec 9, 2007; substantive revision Wed May 6, 2020**
 
 *Russell, Bruce*
@@ -401,21 +402,17 @@ Williamson’s criticism of any justified true belief account of knowledge would
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=apriori). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/apriori/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=apriori&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/apriori/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=apriori" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/apriori/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=apriori&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/apriori/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Epistemology Page](https://campuspress.yale.edu/keithderose/the-epistemology-page/), maintained by Keith De Rose (Yale University).
-- [The Epistemology Research Guide](https://userweb.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), maintained by Keith Korcz (University of Louisiana/Lafayette).
-- [Epistemic Value](https://epistemicvaluestirling.blogspot.com/), a blog administered by Duncan Pritchard (University of Edinburgh)
+* [The Epistemology Page](https://campuspress.yale.edu/keithderose/the-epistemology-page/), maintained by Keith De Rose (Yale University).
+* [The Epistemology Research Guide](https://userweb.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), maintained by Keith Korcz (University of Louisiana/Lafayette).
+* [Epistemic Value](https://epistemicvaluestirling.blogspot.com/), a blog administered by Duncan Pritchard (University of Edinburgh)
 
 ## Related Entries
 
-analytic/synthetic distinction | epistemology: naturalism in | experimental philosophy | natural kinds | rationalism vs. empiricism | reasoning: defeasible | reliabilist epistemology
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [epistemology: naturalism in](../e/epistemology-naturalized.md) | [experimental philosophy](../e/experimental-philosophy.md) | [natural kinds](../n/natural-kinds.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [reasoning: defeasible](../r/reasoning-defeasible.md) | [reliabilist epistemology](../r/reliabilism.md)
 
 ### Acknowledgments
 

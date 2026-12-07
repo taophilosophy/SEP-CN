@@ -2,7 +2,7 @@
 
 > （《compatibilism》词条补充材料，源：plato.stanford.edu/entries/compatibilism/supplement.html）
 
-#### Supplement to Compatibilism
+## Supplement to Compatibilism
 
 ## Compatibilism: State of the Art
 

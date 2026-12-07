@@ -1,4 +1,5 @@
 # Determinables and Determinates
+
 **First published Tue Feb 7, 2017; substantive revision Wed Jan 18, 2023**
 
 *Wilson, Jessica*
@@ -137,11 +138,11 @@ $P$ determines $Q$ iff: for a thing to be $P$ is for it to be $Q$, not *simplici
 
 The parallel is useful in suggesting that determination is, like identity, a particularly intimate relation, in that determinable and determinate types and/or tokens may not be wholly distinct, and also in suggesting a modal treatment of determination. Hence just as the characterization of identity is illuminated by the following modal condition (stemming from the principle of the indiscernibility of identicals):
 
-- (I) $P$ is identical to $Q$ only if: necessarily, for all $x$, $x$ has $P$ iff $x$ has $Q$.
+* (I) $P$ is identical to $Q$ only if: necessarily, for all $x$, $x$ has $P$ iff $x$ has $Q$.
 
 so too is the characterization of determination illuminated by the following modal condition:
 
-- (D)$P$ determines $Q$ ($P > Q$) only if: (i) necessarily, for all $x$, if $x$ has $P$ then $x$ has $Q$; and (ii) possibly, for some $x$, $x$ has $Q$ but lacks $P$.
+* (D)$P$ determines $Q$ ($P > Q$) only if: (i) necessarily, for all $x$, if $x$ has $P$ then $x$ has $Q$; and (ii) possibly, for some $x$, $x$ has $Q$ but lacks $P$.
 
 The parallel also suggests that an account of determination needn’t impose conditions on conceptual entailment relations (as Searle’s did): just as Kripke’s (1980)[^kripke-1980] results undermine the need for a conceptual entailment requirement on identity (e.g., water might be identical with H$_2$O even if ‘water’ and ‘H$_2$O’ don’t conceptually entail each other), “we should discount the traditional doctrine’s conceptual component and reconceive determination in wholly metaphysical terms” (Yablo 1992: 253)[^yablo-1992]. That said, as Yablo admits, asymmetric necessitation alone is insufficient to characterize determination (since, e.g., allowing conjunctions to determine their conjuncts). We will later consider various ways of filling in the modal condition, including Yablo’s own essence-based approach (§3.5.1).
 
@@ -566,19 +567,15 @@ That said, whether the value indeterminacy on (available readings of) available 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=determinate-determinables). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/determinate-determinables/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=determinate-determinables&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/determinate-determinables/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=determinate-determinables" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/determinate-determinables/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=determinate-determinables&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/determinate-determinables/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Sanford, David H., “Determinates vs. Determinables,” *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/determinate-determinables/](https://plato.stanford.edu/archives/win2016/entries/determinate-determinables/)>. [This was the previous entry on determinates and determinables in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=determinate-determinables).]
+* Sanford, David H., “Determinates vs. Determinables,” *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/determinate-determinables/](../d/determinate-determinables.md)>. [This was the previous entry on determinates and determinables in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=determinate-determinables).]
 
 ## Related Entries
 
-Aristotle | Aristotle, General Topics: categories | Aristotle, General Topics: metaphysics | color | grounding, metaphysical | mental causation | Prior, Arthur | properties | Sorites paradox | species | vagueness | Wilson, John Cook
+[Aristotle](../a/aristotle.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [color](../c/color.md) | [grounding, metaphysical](../g/grounding.md) | [mental causation](../m/mental-causation.md) | [Prior, Arthur](../p/prior.md) | [properties](../p/properties.md) | [Sorites paradox](../s/sorites-paradox.md) | [species](../s/species.md) | [vagueness](../v/vagueness.md) | [Wilson, John Cook](../w/wilson.md)
 
 ### Acknowledgments
 
@@ -864,7 +861,7 @@ Two further concerns reflect certain limits of Fine’s account. First, his char
 
 [^mclaughlin-2007]: McLaughlin, Brian P., 2007, “Mental Causation and Shoemaker-Realization”, *Erkenntnis*, 67(2): 149–172. doi:10.1007/s10670-007-9069-7
 
-[^mclaughlin-2005]: McLaughlin, Brian and Karen Bennett, 2005, “Supervenience”, *The Stanford Encyclopedia of Philosophy* (Fall 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2005/entries/supervenience/](https://plato.stanford.edu/archives/fall2005/entries/supervenience/)>.
+[^mclaughlin-2005]: McLaughlin, Brian and Karen Bennett, 2005, “Supervenience”, *The Stanford Encyclopedia of Philosophy* (Fall 2005 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2005/entries/supervenience/](../s/supervenience.md)>.
 
 [^meinertsen-2021]: Meinertsen, Bo R., 2021, “Mellors Question: Are Determinables Properties of Properties or of Particulars?”, *American Philosophical Quarterly*, 58(3): 291–305.
 
@@ -892,7 +889,7 @@ Two further concerns reflect certain limits of Fine’s account. First, his char
 
 [^prior-1949]: Prior, Arthur N., 1949, “Determinables, Determinates, and Determinants (I,II)”, *Mind*, 58(229): 1–20, 58(230): 178–94. doi:10.1093/mind/LVIII.229.1 and doi:10.1093/mind/LVIII.230.178
 
-[^robertson-2020]: Robertson Ishii, Teresa and Philip Atkins, “Essential vs. Accidental Properties”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/essential-accidental/](https://plato.stanford.edu/archives/win2020/entries/essential-accidental/)>.
+[^robertson-2020]: Robertson Ishii, Teresa and Philip Atkins, “Essential vs. Accidental Properties”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/essential-accidental/](../e/essential-accidental.md)>.
 
 [^rodriguez-pereyra-2002]: Rodriguez-Pereyra, Gonzalo, 2002, *Resemblance Nominalism: A Solution to the Problem of Universals*, Oxford: Oxford University Press.
 
@@ -904,7 +901,7 @@ Two further concerns reflect certain limits of Fine’s account. First, his char
 
 [^salmieri-2008]: Salmieri, Gregory, 2008, “Aristotle and the Problem of Concepts”, Ph.D. Dissertation, Pittsburgh, PA: University of Pittsburgh. [[ Salmieri 2008 available online](http://d-scholarship.pitt.edu/8125/)]
 
-[^sanford-2014]: Sanford, David H., 2014, “Determinates vs. Determinables”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/determinate-determinables/](https://plato.stanford.edu/archives/win2014/entries/determinate-determinables/)>.
+[^sanford-2014]: Sanford, David H., 2014, “Determinates vs. Determinables”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/determinate-determinables/](../d/determinate-determinables.md)>.
 
 [^schaffer-2004]: Schaffer, Jonathan, 2004, “Quiddistic Knowledge”, in *Lewisian Themes*, in F. Jackson and G. Priest (eds), Oxford: Oxford University Press, 210–230.
 

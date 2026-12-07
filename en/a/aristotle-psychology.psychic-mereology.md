@@ -2,7 +2,7 @@
 
 > （《aristotle-psychology》词条补充材料，源：plato.stanford.edu/entries/aristotle-psychology/psychic-mereology.html）
 
-#### Supplement to Aristotle’s Psychology
+## Supplement to Aristotle’s Psychology
 
 ## D. Psychic Mereology
 
@@ -21,7 +21,6 @@ While a soul, as substance, might somehow be the source or principle of its own 
 Partly for these reasons, other scholars have paid special attention to Aristotle’s coupled contentions that in a soul lower faculties are teleologically subordinated to higher faculties and the lower capacities are present only in potentiality in souls with higher capacities (*DA* ii 3, 414b30–31, iii 12); on which see Shields (2016, 195, 369–373) and Ward (1996). Although this way of thinking affords some ground of unity, namely teleological unity, Aristotle’s appeals to the modalities of potentiality and actuality in this connection do not lend themselves to any easy explication. After all, Socrates, who has a rational soul, seems to have a perfectly actual faculty of perception, not a merely potential one.[^note-4]
 
 Questions of these sorts remain open and pressing: we lack a clear picture of the unity of the soul if we do not first have a clear conception of the nature of its parts; and we lack a clear conception of its parts if we do not have an account of the criteria by virtue of which certain parts and not others are elevated to the status of capacities (*dunameis*). An understanding of Aristotle’s psychic metrology adequate to this task in turn requires an understanding of the question of whether, and if so, how, the soul is to be regarded as more than a mere collection of its parts, and so further how the soul is to be understood, as Aristotle says it is to be understood, as the source or principle of its capacities. Presumably if the soul (*archê*) is a source of its capacities (*dunameis*), then the soul in some sense grounds and explains the activities of this faculties. The glass in a window is fragile, we say, by which we mean that it has the (passive) capacity of being easily shattered. The ground of source of this capacity in a pane of glass is its having a crystalline molecular structure. What, in Aristotle’s conception of the soul, plays the role of the crystalline molecular structure in a pane of glass? One might reasonably expect Aristotle to treat the capacities and faculties of the soul in an analogous way, as grounded in some manner of categorial feature of the soul itself; but we do not find a direct discussion of this topic in *De Anima*.[^note-5] If that is right, then an investigation of Aristotle’s psychic mereology must look past the faculties of the soul when characterizing its parts and towards their relation to the soul as a unified whole as their seat, which in the end returns us to the question of the soul’s metaphysics of unity, posed first in terms of the soul’s own internal unity as a form and then also in terms of its being the source of unity for the body whose soul it is (on which see [Supplement to §4, A Question about the Metaphysics of Souls](aristotle-psychology.metaphysics-souls.md)).
-
 
 ## Notes（原文脚注，引自主文）
 

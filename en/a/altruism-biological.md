@@ -1,4 +1,5 @@
 # Biological Altruism
+
 **First published Tue Jun 3, 2003; substantive revision Sun Jul 21, 2013**
 
 *Okasha, Samir*
@@ -41,11 +42,7 @@ The importance of kinship for the evolution of altruism is very widely accepted 
 
 The fact that correlation between donor and recipient is the key to the evolution of altruism can be illustrated via a simple ‘one shot’ Prisoner's dilemma game. Consider a large population of organisms who engage in a social interaction in pairs; the interaction affects their biological fitness. Organisms are of two types: selfish (S) and altruistic (A). The latter engage in pro-social behaviour, thus benefiting their partner but at a cost to themselves; the former do not. So in a mixed (S,A) pair, the selfish organism does better—he benefits from his partner's altruism without incurring any cost. However, (A,A) pairs do better than (S,S) pairs—for the former work as a co-operative unit, while the latter do not. The interaction thus has the form of a one-shot Prisoner's dilemma, familiar from game theory. Illustrative payoff values to each ‘player’, i.e., each partner in the interaction, measured in units of biological fitness, are shown in the matrix below.
 
-> |   |   | **Player 2** |   |
-> | --- | --- | --- | --- |
-> |   |   | Altruist | Selfish |
-> | **Player 1** | Altruist | 11,11 | 0,20 |
-> | Selfish | 20,0 | 5,5 |   |
+> <table> <tr> <td></td> <td></td> <td colspan="2" align="center"><strong>Player 2</strong></td> </tr> <tr> <td></td> <td></td> <td>Altruist</td> <td>Selfish</td> </tr> <tr> <td rowspan="2"><strong>Player 1</strong></td> <td>Altruist</td> <td align="center">11,11</td> <td align="center">0,20</td> </tr> <tr> <td>Selfish</td> <td align="center">20,0</td> <td align="center">5,5</td> </tr> </table>
 >
 > **Payoffs for (Player 1, Player 2) in units of reproductive fitness**
 
@@ -83,11 +80,7 @@ A quite different ambiguity concerns the distinction between weak and strong alt
 
 Should weakly altruistic behaviours be classified as altruistic or selfish? This question is not merely semantic; for the real issue is whether the conditions under which weak altruism can evolve are relevantly similar to the conditions under which strong altruism can evolve, or not. Many authors argue that the answer is ‘no’, on the grounds that weakly altruistic behaviours are individually advantageous, so can evolve with no component of kin selection or donor-recipient correlation, unlike strongly altruistic behaviours (Grafen 1984, Nunney 1985, West *et al*. 2007)[^grafen-1984][^grafen-1985][^nunney-1985][^west-2007]. To appreciate this argument, consider a game-theoretic scenario similar to the one-shot Prisoner's dilemma of section 4, in which organisms engage in a pair-wise interaction that affects their fitness. Organisms are of two types, weakly altruistic (*W*) and non-altruistic (*N*). *W*-types perform an action that boosts their own fitness by 10 units and the fitness of their partner by 20 units; *N*-types do not perform the action. The payoff matrix is thus:
 
-> |   |   | **Player 2** |   |
-> | --- | --- | --- | --- |
-> |   |   | Weak Altruist | Non |
-> | **Player 1** | Weak Altruist | 30,30 | 10,20 |
-> | Non | 20,10 | 0,0 |   |
+> <table> <tr> <td></td> <td></td> <td colspan="2" align="center"><strong>Player 2</strong></td> </tr> <tr> <td></td> <td></td> <td>Weak Altruist</td> <td>Non</td> </tr> <tr> <td rowspan="2"><strong>Player 1</strong></td> <td>Weak Altruist</td> <td align="center">30,30</td> <td align="center">10,20</td> </tr> <tr> <td>Non</td> <td align="center">20,10</td> <td align="center">0,0</td> </tr> </table>
 >
 > **Payoffs for (Player 1, Player 2) in units of reproductive fitness**
 
@@ -147,11 +140,7 @@ Sober argues that, even if we accept an evolutionary approach to human behaviour
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism-biological). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/altruism-biological/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=altruism-biological&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/altruism-biological/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism-biological" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/altruism-biological/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=altruism-biological&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/altruism-biological/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -159,7 +148,7 @@ Sober argues that, even if we accept an evolutionary approach to human behaviour
 
 ## Related Entries
 
-game theory: evolutionary | natural selection | natural selection: units and levels of | sociobiology
+[game theory: evolutionary](../g/game-evolutionary.md) | [natural selection](../n/natural-selection.md) | [natural selection: units and levels of](../s/selection-units.md) | [sociobiology](../s/sociobiology.md)
 
 ## Notes（原文脚注）
 

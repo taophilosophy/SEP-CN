@@ -1,4 +1,5 @@
 # al-Kindi
+
 **First published Fri Dec 1, 2006; substantive revision Thu Apr 25, 2024**
 
 *Adamson, Peter*
@@ -153,19 +154,15 @@ To this we might add that philosophy in the Islamic world was itself a broader l
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-kindi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/al-kindi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=al-kindi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/al-kindi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-kindi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-kindi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-kindi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-kindi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Al-Kindi](http://www.historyofphilosophy.net/al-kindi/), a short podcast by Peter Adamson (Philosophy, LMU Munich).
+* [Al-Kindi](http://www.historyofphilosophy.net/al-kindi/), a short podcast by Peter Adamson (Philosophy, LMU Munich).
 
 ## Related Entries
 
-Aristotle | eternity, in Christian thought | Philoponus | Plotinus | Proclus
+[Aristotle](../a/aristotle.md) | [eternity, in Christian thought](../e/eternity.md) | [Philoponus](../p/philoponus.md) | [Plotinus](../p/plotinus.md) | [Proclus](../p/proclus.md)
 
 [^abu-1950]: Abu Rida, M.‘A.H. (ed.), 1950/1953, Al-Kindi, *Rasa’il al-Kindi al-Falsafiyya*, 2 volumes, Cairo: Dar al-Fikr al-‘Arabi.
 

@@ -2,18 +2,18 @@
 
 > （《church-turing》词条补充材料，源：plato.stanford.edu/entries/church-turing/decision-problem.html）
 
-#### Supplement to The Church-Turing Thesis
+## Supplement to The Church-Turing Thesis
 
 ## The Rise and Fall of the *Entscheidungsproblem*
 
-- A. Stating the *Entscheidungsproblem*
-- B. Why the problem mattered
-- B.1 A “philosophers’ stone”
-- B.2 The consistency of mathematics
-- C. Partial solutions
-- D. Negative vibes
-- E. The Church-Turing result
-- F. Aftermath
+* A. Stating the *Entscheidungsproblem*
+* B. Why the problem mattered
+* B.1 A “philosophers’ stone”
+* B.2 The consistency of mathematics
+* C. Partial solutions
+* D. Negative vibes
+* E. The Church-Turing result
+* F. Aftermath
 
 ### A. Stating the *Entscheidungsproblem*
 

@@ -1,4 +1,5 @@
 # The Liar Paradox in Arabic and Islamic Philosophy
+
 **First published Thu May 21, 2026**
 
 *Alwishah, Ahmed, Sanson, David*
@@ -435,11 +436,7 @@ The conceptual similarity between Ibn ʿAdī and al-Samarqandī and the Latin *d
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-liar). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-liar/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-liar&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-liar/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-liar" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-liar/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-liar&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-liar/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -447,7 +444,7 @@ The conceptual similarity between Ibn ʿAdī and al-Samarqandī and the Latin *d
 
 ## Related Entries
 
-al-Farabi | al-Farabi: philosophy of logic and language | al-Razi, Fakhr al-Din | Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic | Arabic and Islamic Philosophy, disciplines in: philosophy of mathematics | assertion | Ibn Kammūna | insolubles [= *insolubilia*] | liar paradox | logic: ancient | medieval philosophy | self-reference | speech acts | truth | voluntarism, theological
+[al-Farabi](../a/al-farabi.md) | [al-Farabi: philosophy of logic and language](../a/al-farabi-logic.md) | [al-Razi, Fakhr al-Din](../a/al-din-al-razi.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of language and logic](../a/arabic-islamic-language.md) | [Arabic and Islamic Philosophy, disciplines in: philosophy of mathematics](../a/arabic-islamic-phil-math.md) | [assertion](../a/assertion.md) | [Ibn Kammūna](../i/ibn-kammuna.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [liar paradox](../l/liar-paradox.md) | [logic: ancient](../l/logic-ancient.md) | [medieval philosophy](../m/medieval-philosophy.md) | [self-reference](../s/self-reference.md) | [speech acts](../s/speech-acts.md) | [truth](../t/truth.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 ## Notes（原文脚注）
 
@@ -575,7 +572,7 @@ al-Farabi | al-Farabi: philosophy of logic and language | al-Razi, Fakhr al-Din 
 
 [^motavalli-2021]: Motavalli, Morteza and Ahad Qaramaleki, 2021, “Nasīr Ad-Dīn al-Tūsī’s Theory of Truth; the Analysis”, *Journal of Religious Thought: A Quarterly Journal of Shiraz University*, 21(1): 99–114.
 
-[^parsons-2025]: Parsons, Terence and Graziana Ciola, 2025, “The Traditional Square of Opposition”, in *The Stanford Encyclopedia of Philosophy* (Summer 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2025/entries/square/](https://plato.stanford.edu/archives/sum2025/entries/square/)>.
+[^parsons-2025]: Parsons, Terence and Graziana Ciola, 2025, “The Traditional Square of Opposition”, in *The Stanford Encyclopedia of Philosophy* (Summer 2025), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/sum2025/entries/square/](../s/square.md)>.
 
 [^pourjavady-2011]: Pourjavady, Reza, 2011, *Philosophy in Early Safavid Iran: Najm al-Dīn Maḥmūd al-Nayrīzī and His Writings* (Islamic Philosophy, Theology, and Science: Texts and Studies 82), Leiden: Brill. doi:10.1163/ej.9789004191730.i-224
 
@@ -597,13 +594,13 @@ al-Farabi | al-Farabi: philosophy of logic and language | al-Razi, Fakhr al-Din 
 
 [^spade-1973]: Spade, Paul Vincent, 1973, “The Origins of the Mediaeval *Insolubilia* Literature”, *Franciscan Studies*, 33: 292–309.
 
-[^spade-2009]: Spade, Paul Vincent and Stephen Read, 2009 [2021], “Insolubles”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2021/entries/insolubles/](https://plato.stanford.edu/archives/win2021/entries/insolubles/)>.
+[^spade-2009]: Spade, Paul Vincent and Stephen Read, 2009 [2021], “Insolubles”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/win2021/entries/insolubles/](../i/insolubles.md)>.
 
 [^spiker-2021]: Spiker, Hasan, 2021, *Things as They Are: Nafs al-Amr and the Metaphysical Foundations of Objective Truth*, Abu Dhabi, UAE: Tabah Research.
 
 [^zarepour-2021]: Zarepour, Mohammad Saleh, 2021, “Abharī’s Solution to the Liar Paradox: A Logical Analysis”, *History and Philosophy of Logic*, 42(1): 1–16. doi:10.1080/01445340.2020.1793291
 
-[^zarepour-2022]: –––, 2022, “Arabic and Islamic Philosophy of Mathematics”, in *The Stanford Encyclopedia of Philosophy* (Summer 2022), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/arabic-islamic-phil-math/](https://plato.stanford.edu/archives/sum2022/entries/arabic-islamic-phil-math/)>.
+[^zarepour-2022]: –––, 2022, “Arabic and Islamic Philosophy of Mathematics”, in *The Stanford Encyclopedia of Philosophy* (Summer 2022), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/arabic-islamic-phil-math/](../a/arabic-islamic-phil-math.md)>.
 
 [^zarepour-2024]: –––, 2024, “Dashtakī’s Solution to the Liar Paradox: A Synthesis of the Earlier Solutions Proposed by Ṭūsī and Samarqandī”, *History and Philosophy of Logic*, 45(3): 219–245. doi:10.1080/01445340.2023.2210918
 

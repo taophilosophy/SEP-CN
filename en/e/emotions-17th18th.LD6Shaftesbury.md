@@ -2,17 +2,17 @@
 
 > （《emotions-17th18th》词条补充材料，源：plato.stanford.edu/entries/emotions-17th18th/LD6Shaftesbury.html）
 
-#### Supplement to 17th and 18th Century Theories of Emotions
+## Supplement to 17th and 18th Century Theories of Emotions
 
 ## Anthony Ashley Cooper, Third Earl of Shaftesbury, on the Emotions
 
-- 1. Introduction
-- 2. Terminology
-- 3. The Natural Teleology of the Affections
-- 4. Affections and Moral Philosophy
-- 5. Virtue, Happiness and Control
-- 6. Affections and Aesthetic Evaluation
-- 7. Influences on Later Authors
+* 1\. Introduction
+* 2\. Terminology
+* 3\. The Natural Teleology of the Affections
+* 4\. Affections and Moral Philosophy
+* 5\. Virtue, Happiness and Control
+* 6\. Affections and Aesthetic Evaluation
+* 7\. Influences on Later Authors
 
 ### 1. Introduction
 

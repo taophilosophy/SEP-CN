@@ -1,4 +1,5 @@
 # Cognitive Science
+
 **First published Mon Sep 23, 1996; substantive revision Tue Jan 31, 2023**
 
 *Thagard, Paul*
@@ -7,13 +8,13 @@ Cognitive science is the interdisciplinary study of mind and intelligence, embra
 
 ## 1. History
 
-Attempts to understand the mind and its operation go back at least to the Ancient Greeks, when philosophers such as Plato and Aristotle tried to explain the nature of human knowledge. The study of mind remained the province of philosophy until the nineteenth century, when experimental psychology developed. Wilhelm Wundt and his students initiated laboratory methods for studying mental operations more systematically. Within a few decades, however, experimental psychology became dominated by behaviorism, a view that virtually denied the existence of mind. According to behaviorists such as J. B. Watson, psychology should restrict itself to examining the relation between observable stimuli and observable behavioral responses. Talk of consciousness and mental representations was banished from respectable scientific discussion. Especially in North America, behaviorism dominated the psychological scene through the 1950s.
+Attempts to understand the mind and its operation go back at least to the Ancient Greeks, when philosophers such as Plato and Aristotle tried to explain the nature of human knowledge. The study of mind remained the province of philosophy until the nineteenth century, when experimental psychology developed. Wilhelm Wundt and his students initiated laboratory methods for studying mental operations more systematically. Within a few decades, however, experimental psychology became dominated by [behaviorism](../b/behaviorism.md), a view that virtually denied the existence of mind. According to behaviorists such as J. B. Watson, psychology should restrict itself to examining the relation between observable stimuli and observable behavioral responses. Talk of consciousness and mental representations was banished from respectable scientific discussion. Especially in North America, behaviorism dominated the psychological scene through the 1950s.
 
-Around 1956, the intellectual landscape began to change dramatically. George Miller summarized numerous studies which showed that the capacity of human thinking is limited, with short-term memory, for example, limited to around seven items. He proposed that memory limitations can be overcome by recoding information into chunks, mental representations that require mental procedures for encoding and decoding the information. At this time, primitive computers had been around for only a few years, but pioneers such as John McCarthy, Marvin Minsky, Allen Newell, and Herbert Simon were founding the field of artificial intelligence. In addition, Noam Chomsky rejected behaviorist assumptions about language as a learned habit and proposed instead to explain language comprehension in terms of mental grammars consisting of rules. The six thinkers mentioned in this paragraph can be viewed as the founders of cognitive science.
+Around 1956, the intellectual landscape began to change dramatically. George Miller summarized numerous studies which showed that the capacity of human thinking is limited, with short-term memory, for example, limited to around seven items. He proposed that memory limitations can be overcome by recoding information into chunks, mental representations that require mental procedures for encoding and decoding the information. At this time, primitive computers had been around for only a few years, but pioneers such as John McCarthy, Marvin Minsky, Allen Newell, and Herbert Simon were founding the field of [artificial intelligence](../a/artificial-intelligence.md). In addition, Noam Chomsky rejected behaviorist assumptions about language as a learned habit and proposed instead to explain language comprehension in terms of mental grammars consisting of rules. The six thinkers mentioned in this paragraph can be viewed as the founders of cognitive science.
 
 ## 2. Methods
 
-Cognitive science has unifying theoretical ideas, but we have to appreciate the diversity of outlooks and methods that researchers in different fields bring to the study of mind and intelligence. Although cognitive psychologists today often engage in theorizing and computational modeling, their primary method is experimentation with human participants. People, often undergraduates satisfying course requirements, are brought into the laboratory so that different kinds of thinking can be studied under controlled conditions. For example, psychologists have experimentally examined the kinds of mistakes people make in deductive reasoning, the ways that people form and apply concepts, the speed of people thinking with mental images, and the performance of people solving problems using analogies. Our conclusions about how the mind works must be based on more than “common sense” and introspection, since these can give a misleading picture of mental operations, many of which are not consciously accessible. Increasingly, psychologists draw their experimental participants from Amazon’s Mechanical Turk and from culturally diverse sources. Psychological experiments that carefully approach mental operations from diverse directions are therefore crucial for cognitive science to be scientific. Experimentation is also a methodology employed by experimental philosophy.
+Cognitive science has unifying theoretical ideas, but we have to appreciate the diversity of outlooks and methods that researchers in different fields bring to the study of mind and intelligence. Although cognitive psychologists today often engage in theorizing and computational modeling, their primary method is experimentation with human participants. People, often undergraduates satisfying course requirements, are brought into the laboratory so that different kinds of thinking can be studied under controlled conditions. For example, psychologists have experimentally examined the kinds of mistakes people make in deductive reasoning, the ways that people form and apply concepts, the speed of people thinking with mental images, and the performance of people solving problems using analogies. Our conclusions about how the mind works must be based on more than “common sense” and introspection, since these can give a misleading picture of mental operations, many of which are not consciously accessible. Increasingly, psychologists draw their experimental participants from Amazon’s Mechanical Turk and from culturally diverse sources. Psychological experiments that carefully approach mental operations from diverse directions are therefore crucial for cognitive science to be scientific. Experimentation is also a methodology employed by [experimental philosophy.](../e/experimental-philosophy.md)
 
 Although theory without experiment is empty, experiment without theory is blind. To address the crucial questions about the nature of mind, the psychological experiments need to be interpretable within a theoretical framework that postulates mental representations and procedures. One of the best ways of developing theoretical frameworks is by forming and testing computational models intended to be analogous to mental operations. To complement psychological experiments on deductive reasoning, concept formation, mental imagery, and analogical problem solving, researchers have developed computational models that simulate aspects of human performance. Designing, building, and experimenting with computational models is the central method of artificial intelligence (AI), the branch of computer science concerned with intelligent systems. Ideally in cognitive science, computational models and psychological experimentation go hand in hand, but much important work in AI has examined the power of different approaches to knowledge representation in relative isolation from experimental psychology.
 
@@ -29,9 +30,9 @@ In its weakest form, cognitive science is just the sum of the fields mentioned: 
 
 ## 3. Representation and Computation
 
-The central hypothesis of cognitive science is that thinking can best be understood in terms of representational structures in the mind and computational procedures that operate on those structures. While there is much disagreement about the nature of the representations and computations that constitute thinking, the central hypothesis is general enough to encompass the current range of thinking in cognitive science, including connectionist theories which model thinking using artificial neural networks.
+The central hypothesis of cognitive science is that thinking can best be understood in terms of representational structures in the mind and computational procedures that operate on those structures. While there is much disagreement about the nature of the representations and computations that constitute thinking, the central hypothesis is general enough to encompass the current range of thinking in cognitive science, including [connectionist](../c/connectionism.md) theories which model thinking using artificial neural networks.
 
-Most work in cognitive science assumes that the mind has mental representations analogous to computer data structures, and computational procedures similar to computational algorithms. Cognitive theorists have proposed that the mind contains such mental representations as logical propositions, rules, concepts, images, and analogies, and that it uses mental procedures such as deduction, search, matching, rotating, and retrieval. The dominant mind-computer analogy in cognitive science has taken on a novel twist from the use of another analog, the brain.
+Most work in cognitive science assumes that the mind has [mental representations](../m/mental-representation.md) analogous to computer data structures, and computational procedures similar to computational algorithms. Cognitive theorists have proposed that the mind contains such mental representations as logical propositions, rules, concepts, images, and analogies, and that it uses mental procedures such as deduction, search, matching, rotating, and retrieval. The dominant mind-computer analogy in cognitive science has taken on a novel twist from the use of another analog, the brain.
 
 Connectionists have proposed novel ideas about representation and computation that use neurons and their connections as inspirations for data structures, and neuron firing and spreading activation as inspirations for algorithms. Cognitive science then works with a complex 3-way analogy among the mind, the brain, and computers. Mind, brain, and computation can each be used to suggest new ideas about the others. There is no single computational model of mind, since different kinds of computers and programming approaches suggest different ways in which the mind might work. The computers that most of us work with today are serial processors, performing one instruction at a time, but the brain and some recently developed computers are parallel processors, capable of doing many operations at once.
 
@@ -43,7 +44,7 @@ Here is a schematic summary of current theories about the nature of the represen
 
 ### 4.1 Formal logic
 
-Formal logic provides some powerful tools for looking at the nature of representation and computation. Propositional and predicate calculus serve to express many complex kinds of knowledge, and many inferences can be understood in terms of logical deduction with inferences rules such as modus ponens. The explanation schema for the logical approach is:
+[Formal logic](../l/logic-classical.md) provides some powerful tools for looking at the nature of representation and computation. Propositional and predicate calculus serve to express many complex kinds of knowledge, and many inferences can be understood in terms of logical deduction with inferences rules such as modus ponens. The explanation schema for the logical approach is:
 
 > *Explanation target:*
 >
@@ -55,7 +56,7 @@ Formal logic provides some powerful tools for looking at the nature of represent
 > - People have deductive and inductive procedures that operate on those sentences.
 > - The deductive and inductive procedures, applied to the sentences, produce the inferences.
 
-It is not certain, however, that logic provides the core ideas about representation and computation needed for cognitive science, since more efficient and psychologically natural methods of computation may be needed to explain human thinking. (See the entry on logic and artificial intelligence.)
+It is not certain, however, that logic provides the core ideas about representation and computation needed for cognitive science, since more efficient and psychologically natural methods of computation may be needed to explain human thinking. (See the entry on [logic and artificial intelligence](../l/logic-ai.md).)
 
 ### 4.2 Rules
 
@@ -88,7 +89,7 @@ Concepts, which partly correspond to the words in spoken and written language, a
 > - The procedures applied to the concepts produce the behavior.
 > - Concepts can be translated into rules, but they bundle information differently than sets of rules, making possible different computational procedures.
 
-(See the entry on concepts.)
+(See the entry on [concepts](../c/concepts.md).)
 
 ### 4.4 Analogies
 
@@ -136,7 +137,7 @@ Connectionist networks consisting of simple nodes and links are very useful for 
 > - People have processes that spread activation between the units via their connections, as well as processes for modifying the connections.
 > - Applying spreading activation and learning to the units produces the behavior.
 
-Simulations of various psychological experiments have shown the psychological relevance of the connectionist models, which are, however, only very rough approximations to actual neural networks. (For more information, see the entry on connectionism.)
+Simulations of various psychological experiments have shown the psychological relevance of the connectionist models, which are, however, only very rough approximations to actual neural networks. (For more information, see the entry on [connectionism](../c/connectionism.md).)
 
 ### 4.7 Theoretical neuroscience
 
@@ -152,7 +153,7 @@ Theoretical neuroscience is the attempt to develop mathematical and computationa
 > - The neural populations have spiking patterns that are transformed via sensory inputs and the spiking patterns of other neural populations.
 > - Interactions of neural populations carry out functions including cognitive tasks.
 
-From the perspective of theoretical neuroscience, mental representations are patterns of neural activity, and inference is transformation of such patterns. (See the entries on neuroscience and the neuroscience of consciousness.)
+From the perspective of theoretical neuroscience, mental representations are patterns of neural activity, and inference is transformation of such patterns. (See the entries on [neuroscience](../n/neuroscience.md) and the [neuroscience of consciousness](../c/consciousness-neuroscience.md).)
 
 ### 4.8 Bayesian
 
@@ -212,48 +213,48 @@ Some philosophy, in particular naturalistic philosophy of mind, is part of cogni
 
 Much philosophical research today is naturalistic, treating philosophical investigations as continuous with empirical work in fields such as psychology. From a naturalistic perspective, philosophy of mind is closely allied with theoretical and experimental work in cognitive science. Metaphysical conclusions about the nature of mind are to be reached, not by a priori speculation, but by informed reflection on scientific developments in fields such as psychology, neuroscience, and computer science. Similarly, epistemology is not a stand-alone conceptual exercise, but depends on and benefits from scientific findings concerning mental structures and learning procedures. Ethics can benefit by using greater understanding of the psychology of moral thinking to bear on ethical questions such as the nature of deliberations concerning right and wrong. Here are some philosophical problems to which ongoing developments in cognitive science are highly relevant. Links are provided to other relevant articles in this *Encyclopedia.*
 
-- *Innateness*. To what extent is knowledge innate or acquired by experience? Is human behavior shaped primarily by nature or nurture?
-- *Language of thought*. Does the human brain operate with a language-like code or with a more general connectionist architecture? What is the relation between symbolic cognitive models using rules and concepts and sub-symbolic models using neural networks?
-- *Mental imagery*. Do human minds think with visual and other kinds of imagery, or only with language-like representations?
-- *Folk psychology*. Does a person’s everyday understanding of other people consist of having a theory of mind, or of merely being able to simulate them?
-- *Meaning*. How do mental representations acquire meaning or mental content? To what extent does the meaning of a representation depend on its relation to other representations, its relation to the world, and its relation to a community of thinkers?
-- *Mind-brain identity*. Are mental states brain states? Or can they be multiply realized by other material states? What is the relation between psychology and neuroscience? Is materialism true?
-- *Free will*. Is human action free or merely caused by brain events?
-- *Moral psychology*. How do minds/brains make ethical judgments?
-- *The meaning of life*. How can minds construed naturalistically as brains find value and meaning?
-- *Emotions*. What are emotions, and what role do they play in thinking?
-- *Consciousness*. Can conscious experience be scientifically explained, for example by the neuroscience of consciousness?
-- *Mental disorder*. What are mental disorders, and how are psychological and neural processes relevant to their explanation and treatment?
-- *Perception and reality*. How do minds/brains form and evaluate representations of the external world?
-- Perception and cognition. How does perception differ from other kinds of cognition with respect to representational format and justification?
-- *Realism*. Is cognitive science consistent with views that minds grasp the real world? Could minds be computer simulations? Is virtual reality a kind of reality?
-- *Information*. How does cognitive science illuminate the operations of information and misinformation in minds and societies?
-- *Social science*. How do explanations of the operations of minds interact with explanations of the operations of groups and societies?
+* [*Innateness*](../i/innateness-cognition.md). To what extent is knowledge innate or acquired by experience? Is human behavior shaped primarily by nature or nurture?
+* [*Language of thought*](../l/language-thought.md). Does the human brain operate with a language-like code or with a more general [connectionist](../c/connectionism.md) architecture? What is the relation between symbolic cognitive models using rules and concepts and sub-symbolic models using neural networks?
+* [*Mental imagery*](../m/mental-imagery.md). Do human minds think with visual and other kinds of imagery, or only with language-like representations?
+* [*Folk psychology*](../f/folkpsych-theory.md). Does a person’s everyday understanding of other people consist of having a theory of mind, or of merely being able to simulate them?
+* [*Meaning*](../m/meaning.md). How do [mental representations](../m/mental-representation.md) acquire meaning or [mental content](../c/content-externalism.md)? To what extent does the meaning of a representation depend on its relation to other representations, its relation to the world, and its relation to a community of thinkers?
+* [*Mind-brain identity*](../m/mind-identity.md). Are mental states brain states? Or can they be [multiply realized](../m/multiple-realizability.md) by other material states? What is the relation between psychology and neuroscience? Is [materialism](../m/materialism-eliminative.md) true?
+* [*Free will*](../f/freewill.md). Is human action free or merely caused by brain events?
+* [*Moral psychology*](../m/moral-psych-emp.md). How do minds/brains make ethical judgments?
+* [*The meaning of life*](../l/life-meaning.md). How can minds construed naturalistically as brains find value and meaning?
+* [*Emotions*](../e/emotion.md). What are emotions, and what role do they play in thinking?
+* [*Consciousness*](../c/consciousness.md). Can conscious experience be scientifically explained, for example by the [neuroscience of consciousness](../c/consciousness-neuroscience.md)?
+* [*Mental disorder*](../m/mental-disorder.md). What are mental disorders, and how are psychological and neural processes relevant to their explanation and treatment?
+* [*Perception and reality*](../p/perception-episprob.md). How do minds/brains form and evaluate representations of the external world?
+* [Perception and cognition](../p/perception-contents.md). How does perception differ from other kinds of cognition with respect to representational format and justification?
+* [*Realism*](../r/realism.md). Is cognitive science consistent with views that minds grasp the real world? Could minds be computer simulations? Is virtual reality a kind of reality?
+* [*Information*](../i/information.md). How does cognitive science illuminate the operations of information and misinformation in minds and societies?
+* [*Social science*](../m/methodological-individualism.md). How do explanations of the operations of minds interact with explanations of the operations of groups and societies?
 
 Additional philosophical problems arise from examining the presuppositions of current approaches to cognitive science.
 
 ### 5.2 Critique of Cognitive Science
 
-The claim that human minds work by representation and computation is an empirical conjecture and might be wrong. Although the computational-representational approach to cognitive science has been successful in explaining many aspects of human problem solving, learning, and language use, some philosophical critics have claimed that this approach is fundamentally mistaken. Critics of cognitive science have offered such challenges as:
+The claim that human minds work by representation and computation is an empirical conjecture and might be wrong. Although the [computational-representational](../c/computational-mind.md) approach to cognitive science has been successful in explaining many aspects of human problem solving, learning, and language use, some philosophical critics have claimed that this approach is fundamentally mistaken. Critics of cognitive science have offered such challenges as:
 
-1. The emotion challenge: Cognitive science neglects the important role of emotions in human thinking.
-2. The consciousness challenge: Cognitive science ignores the importance of consciousness in human thinking.
+1. The [emotion](../e/emotion.md) challenge: Cognitive science neglects the important role of emotions in human thinking.
+2. The [consciousness](../c/consciousness-representational.md) challenge: Cognitive science ignores the importance of consciousness in human thinking.
 3. The world challenge: Cognitive science disregards the significant role of physical environments in human thinking, which is embedded in and extended into the world.
-4. The body challenge: Cognitive science neglects the contribution of embodiment to human thought and action.
+4. The body challenge: Cognitive science neglects the contribution of [embodiment](../e/embodied-cognition.md) to human thought and action.
 5. The dynamical systems challenge: The mind is a dynamical system, not a computational system.
 6. The social challenge: Human thought is inherently social in ways that cognitive science ignores.
 7. The mathematics challenge: Mathematical results show that human thinking cannot be computational in the standard sense, so the brain must operate differently, perhaps as a quantum computer.
 8. The interdisciplinarity challenge: Cognitive science has failed to go beyond multidisciplinary interactions by developing a core theory that unifies work in its many disciplines.
 
-The first five challenges are increasingly addressed by advances that explain emotions, consciousness, action, and embodiment in terms of neural mechanisms. The social challenge is being met by the development of computational models of interacting agents. The mathematics challenge is based on misunderstanding of Gödel’s theorem and on exaggeration of the relevance of quantum theory to neural processes. Response to the interdisciplinary challenge must recognize that cognitive science still has many contending theoretical approaches, without the unification that theories of evolution and genetics provide for biology. Nevertheless, interactions among psychology, neuroscience, linguistics, philosophy, anthropology, and computer modeling have contributed to theoretical and empirical progress concerning many aspects of cognition. For example, [computational philosophy](https://plato.stanford.edu/entries/computational-philosophy/#Intr) uses programmed models to address questions in epistemology, ethics, and other areas of philosophy.
+The first five challenges are increasingly addressed by advances that explain emotions, consciousness, action, and embodiment in terms of neural mechanisms. The social challenge is being met by the development of computational models of interacting agents. The mathematics challenge is based on misunderstanding of [Gödel’s theorem](../g/goedel-incompleteness.md) and on exaggeration of the relevance of quantum theory to neural processes. Response to the interdisciplinary challenge must recognize that cognitive science still has many contending theoretical approaches, without the unification that theories of evolution and genetics provide for biology. Nevertheless, interactions among psychology, neuroscience, linguistics, philosophy, anthropology, and computer modeling have contributed to theoretical and empirical progress concerning many aspects of cognition. For example, [computational philosophy](../c/computational-philosophy.md) uses programmed models to address questions in epistemology, ethics, and other areas of philosophy.
 
 ### 5.3 Philosophy of Cognitive Science
 
 Cognitive science raises many interesting methodological questions that are worthy of investigation by philosophers of science. What is the nature of representation? What role do computational models play in the development of cognitive theories? What is the relation among apparently competing accounts of mind involving symbolic processing, neural networks, and dynamical systems? What is the relation among the various fields of cognitive science such as psychology, linguistics, and neuroscience? Are psychological phenomena subject to reductionist explanations via neuroscience? Are levels of explanation best characterized in terms of ontological levels (molecular, neural, psychological, social) or methodological ones (computational, algorithmic, physical)?
 
-The increasing prominence of neural explanations in cognitive, social, developmental, and clinical psychology raises important philosophical questions about explanation and reduction. Anti-reductionism, according to which psychological explanations are completely independent of neurological ones, is becoming increasingly implausible, but it remains controversial to what extent psychology can be reduced to neuroscience and molecular biology. Crucial to answering questions about the nature of reduction are answers to questions about the nature of explanation. Explanations in psychology, neuroscience, and biology in general are plausibly viewed as descriptions of mechanisms, which are combinations of connected parts that interact to produce regular changes. In psychological explanations, the parts are mental representations that interact by computational procedures to produce new representations. In neuroscientific explanations, the parts are neural populations that interact by electrochemical processes to produce new neural activity that leads to actions. If progress in theoretical neuroscience continues, it should become possible to tie psychological to neurological explanations by showing how mental representations such as concepts are constituted by activities in neural populations, and how computational procedures such as spreading activation among concepts are carried out by neural processes.
+The increasing prominence of neural explanations in cognitive, social, developmental, and clinical psychology raises important philosophical questions about [explanation](../s/scientific-explanation-20th.md) and [reduction](../s/scientific-reduction.md). Anti-reductionism, according to which psychological explanations are completely independent of neurological ones, is becoming increasingly implausible, but it remains controversial to what extent psychology can be reduced to neuroscience and molecular biology. Crucial to answering questions about the nature of reduction are answers to questions about the nature of explanation. Explanations in psychology, neuroscience, and biology in general are plausibly viewed as descriptions of [mechanisms](../s/science-mechanisms.md), which are combinations of connected parts that interact to produce regular changes. In psychological explanations, the parts are mental representations that interact by computational procedures to produce new representations. In neuroscientific explanations, the parts are neural populations that interact by electrochemical processes to produce new neural activity that leads to actions. If progress in theoretical neuroscience continues, it should become possible to tie psychological to neurological explanations by showing how mental representations such as concepts are constituted by activities in neural populations, and how computational procedures such as spreading activation among concepts are carried out by neural processes.
 
-The increasing integration of cognitive psychology with neuroscience provides evidence for the mind-brain identity theory according to which mental processes are neural, representational, and computational. Other philosophers dispute such identification on the grounds that minds are embodied in biological systems and extended into the world. However, moderate claims about embodiment are consistent with the identity theory because brain representations operate in several modalities (e.g. visual and motor) that enable minds to deal with the world. Another materialist alternative to mind-brain identity comes from recognizing that explanations of mind employ molecular and social mechanisms as well as neural and representational ones.
+The increasing integration of cognitive psychology with neuroscience provides evidence for the [mind-brain identity theory](../m/mind-identity.md) according to which mental processes are neural, representational, and computational. Other philosophers dispute such identification on the grounds that minds are embodied in biological systems and extended into the world. However, moderate claims about embodiment are consistent with the identity theory because brain representations operate in several modalities (e.g. visual and motor) that enable minds to deal with the world. Another materialist alternative to mind-brain identity comes from recognizing that explanations of mind employ molecular and social mechanisms as well as neural and representational ones.
 
 ## References（引用注释）
 
@@ -261,25 +262,21 @@ The increasing integration of cognitive psychology with neuroscience provides ev
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cognitive-science). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cognitive-science/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cognitive-science&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cognitive-science/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cognitive-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cognitive-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cognitive-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cognitive-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Artificial Intelligence on the Web](http://aima.cs.berkeley.edu/books.html)
-- [Biographies of Major Contributors to Cognitive Science](http://mechanism.ucsd.edu/%7Ebill/research/ANAUT.html)
-- [Cognitive Science Dictionary, University of Alberta](http://www.bcp.psych.ualberta.ca/%7emike/Pearl_Street/Dictionary/dictionary.html)
-- [Cognitive Science Society](http://www.cognitivesciencesociety.org/)
-- [Dictionary of Philosophy of Mind](https://sites.google.com/site/minddict/)
-- [Glossary of Cognitive Science](http://cogsci.uwaterloo.ca/courses/Phil256/glossary.htm)
-- [Mind and Brain News from Science Daily](http://www.sciencedaily.com/news/mind_brain/)
+* [Artificial Intelligence on the Web](http://aima.cs.berkeley.edu/books.html)
+* [Biographies of Major Contributors to Cognitive Science](http://mechanism.ucsd.edu/%7Ebill/research/ANAUT.html)
+* [Cognitive Science Dictionary, University of Alberta](http://www.bcp.psych.ualberta.ca/%7emike/Pearl_Street/Dictionary/dictionary.html)
+* [Cognitive Science Society](http://www.cognitivesciencesociety.org/)
+* [Dictionary of Philosophy of Mind](https://sites.google.com/site/minddict/)
+* [Glossary of Cognitive Science](http://cogsci.uwaterloo.ca/courses/Phil256/glossary.htm)
+* [Mind and Brain News from Science Daily](http://www.sciencedaily.com/news/mind_brain/)
 
 ## Related Entries
 
-artificial intelligence | artificial intelligence: logic-based | behaviorism | cognition: embodied | computational philosophy | concepts | connectionism | consciousness | consciousness: neuroscience of | emotion | experimental philosophy | folk psychology: as a theory | folk psychology: as mental simulation | free will | innate/acquired distinction | innateness: and contemporary theories of cognition | intentionality | language of thought hypothesis | learning, perceptual | meaning, theories of | memory | mental content: causal theories of | mental disorder | mental imagery | mental representation | mind/brain identity theory | mind: computational theory of | mind: modularity of | moral psychology: empirical approaches | neuroscience, philosophy of | perception: the contents of
+[artificial intelligence](../a/artificial-intelligence.md) | [artificial intelligence: logic-based](../l/logic-ai.md) | [behaviorism](../b/behaviorism.md) | [cognition: embodied](../e/embodied-cognition.md) | [computational philosophy](../c/computational-philosophy.md) | [concepts](../c/concepts.md) | [connectionism](../c/connectionism.md) | [consciousness](../c/consciousness.md) | [consciousness: neuroscience of](../c/consciousness-neuroscience.md) | [emotion](../e/emotion.md) | [experimental philosophy](../e/experimental-philosophy.md) | [folk psychology: as a theory](../f/folkpsych-theory.md) | [folk psychology: as mental simulation](../f/folkpsych-simulation.md) | [free will](../f/freewill.md) | [innate/acquired distinction](../i/innate-acquired.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [intentionality](../i/intentionality.md) | [language of thought hypothesis](../l/language-thought.md) | [learning, perceptual](../p/perceptual-learning.md) | [meaning, theories of](../m/meaning.md) | [memory](../m/memory.md) | [mental content: causal theories of](../c/content-causal.md) | [mental disorder](../m/mental-disorder.md) | [mental imagery](../m/mental-imagery.md) | [mental representation](../m/mental-representation.md) | [mind/brain identity theory](../m/mind-identity.md) | [mind: computational theory of](../c/computational-mind.md) | [mind: modularity of](../m/modularity-mind.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [neuroscience, philosophy of](../n/neuroscience.md) | [perception: the contents of](../p/perception-contents.md)
 
 [^anderson-2007]: Anderson, J. R., 2007. *How Can the Mind Occur in the Physical Universe?*, Oxford: Oxford University Press.
 

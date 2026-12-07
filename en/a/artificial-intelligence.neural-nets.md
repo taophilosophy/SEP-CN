@@ -2,7 +2,7 @@
 
 > （《artificial-intelligence》词条补充材料，源：plato.stanford.edu/entries/artificial-intelligence/neural-nets.html）
 
-#### Supplement to Artificial Intelligence
+## Supplement to Artificial Intelligence
 
 ## Neural Nets
 

@@ -1,4 +1,5 @@
 # Contemporary Africana Philosophy
+
 **First published Mon Aug 9, 2021**
 
 *Taylor, Paul C.*
@@ -253,19 +254,15 @@ Silences and oversights are inevitable in a short study of a sprawling constella
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=africana-contemporary). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/africana-contemporary/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=africana-contemporary&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/africana-contemporary/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=africana-contemporary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/africana-contemporary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=africana-contemporary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/africana-contemporary/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [History of Philosophy Without Any Gaps—Africana Philosophy (podcast)](https://historyofphilosophy.net/series/africana-philosophy)
+* [History of Philosophy Without Any Gaps—Africana Philosophy (podcast)](https://historyofphilosophy.net/series/africana-philosophy)
 
 ## Related Entries
 
-Africana Philosophy | Afro-Caribbean Philosophy | Cooper, Anna Julia | critical philosophy of race | Du Bois, W.E.B. | Fanon, Frantz | feminist philosophy, approaches: Black feminist philosophy | Négritude | race
+[Africana Philosophy](../a/africana.md) | Afro-Caribbean Philosophy | [Cooper, Anna Julia](../a/anna-julia-cooper.md) | [critical philosophy of race](../c/critical-phil-race.md) | [Du Bois, W.E.B.](../d/dubois.md) | [Fanon, Frantz](../f/frantz-fanon.md) | feminist philosophy, approaches: Black feminist philosophy | [Négritude](../n/negritude.md) | [race](../r/race.md)
 
 ## Notes（原文脚注）
 
@@ -455,7 +452,7 @@ Africana Philosophy | Afro-Caribbean Philosophy | Cooper, Anna Julia | critical 
 
 [^outlaw-2004]: –––, 2004, “Africana Philosophy: Origins and Prospects,” in K. Wiredu (ed.), *A Companion to African Philosophy*, Malden, MA: Blackwell, pp. 90–98.
 
-[^outlaw-2017]: –––, 2017, “Africana Philosophy,” *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/africana/](https://plato.stanford.edu/archives/sum2017/entries/africana/)>.
+[^outlaw-2017]: –––, 2017, “Africana Philosophy,” *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/africana/](../a/africana.md)>.
 
 [^oyeleye-2017]: Oyeleye, O., 2017, “Feminism(s) and Oppression: Rethinking Gender from a Yoruba Perspective,” in A. Afolayan and T. Falola (eds.), *The Palgrave Handbook of African Philosophy*, New York: Palgrave Macmillan, pp. 349–369.
 

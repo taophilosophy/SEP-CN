@@ -2,7 +2,7 @@
 
 > （《facts》词条补充材料，源：plato.stanford.edu/entries/facts/history-facts.html）
 
-#### Supplement to Facts
+## Supplement to Facts
 
 ## On the History of Philosophies of Facts
 

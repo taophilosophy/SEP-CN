@@ -1,4 +1,5 @@
 # Alexander von Humboldt
+
 **First published Mon Jan 16, 2023**
 
 *Nassar, Dalia*
@@ -313,19 +314,15 @@ I have provided references to English translations of Humboldt’s works followi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander-humboldt). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/alexander-humboldt/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=alexander-humboldt&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/alexander-humboldt/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=alexander-humboldt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/alexander-humboldt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=alexander-humboldt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/alexander-humboldt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [HiN: Humboldt im Netz](https://www.hin-online.de/index.php/hin), an online, open-access journal focusing on Humboldt.
+* [HiN: Humboldt im Netz](https://www.hin-online.de/index.php/hin), an online, open-access journal focusing on Humboldt.
 
 ## Related Entries
 
-colonialism | ecology | Hegel, Georg Wilhelm Friedrich | Humboldt, Wilhelm von | idealism | Schelling, Friedrich Wilhelm Joseph von | Schiller, Friedrich | Thoreau, Henry David | transcendentalism
+[colonialism](../c/colonialism.md) | [ecology](../e/ecology.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Humboldt, Wilhelm von](../w/wilhelm-humboldt.md) | [idealism](../i/idealism.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schiller, Friedrich](../s/schiller.md) | [Thoreau, Henry David](../t/thoreau.md) | [transcendentalism](../t/transcendentalism.md)
 
 ## Notes（原文脚注）
 

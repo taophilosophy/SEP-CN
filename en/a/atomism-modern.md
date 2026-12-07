@@ -1,4 +1,5 @@
 # Atomism from the 17th to the 20th Century
+
 **First published Thu Jun 30, 2005; substantive revision Fri Feb 20, 2026**
 
 *Chalmers, Alan, Coko, Klodian*
@@ -227,7 +228,7 @@ Perrin stressed the extent to which the value for Avogadro’s number yielded by
 
 ### 6.2 Further Dimensions of Perrin’s Argument
 
-There were yet further dimensions to Perrin’s experiments. In his 1905 paper, Einstein had derived expressions for the mean displacement and rotation of Brownian particles as a function of time on the basis of the kinetic theory. Perrin was able to show how these predictions were borne out by his observations of the particles. He, in effect, showed that propositions basic to the kinetic theory, such as the independence of orthogonal components of the velocity of particles and the equipartition of energy amongst their degrees of freedom, were satisfied by the Brownian particles. What is more, it was again possible to calculate values for *N* from the experimentally determined mean displacements and rotations, and in both cases the measured values were within a few percent of 68×10^{22 }(Perrin 1916, 132)[^perrin-1916].
+There were yet further dimensions to Perrin’s experiments. In his 1905 paper, Einstein had derived expressions for the mean displacement and rotation of Brownian particles as a function of time on the basis of the kinetic theory. Perrin was able to show how these predictions were borne out by his observations of the particles. He, in effect, showed that propositions basic to the kinetic theory, such as the independence of orthogonal components of the velocity of particles and the equipartition of energy amongst their degrees of freedom, were satisfied by the Brownian particles. What is more, it was again possible to calculate values for *N* from the experimentally determined mean displacements and rotations, and in both cases the measured values were within a few percent of 68×10<sup>22 </sup>(Perrin 1916, 132)[^perrin-1916].
 
 It was not long before Avogadro’s number could be calculated by methods not closely tied to the kinetic theory of gases. Rayleigh speculated that the brightness of the sky is due to the scattering of light from the sun by molecules in the atmosphere. The theory predicted that light of shorter wavelength is scattered more effectively than that of longer wavelength, a prediction borne out by the blueness of the sky and the redness of sunsets. It also predicted that the scattered light be polarised, also in conformity with observation. It was possible to calculate Avogadro’s number from the ratio of the intensity of skylight to that of light coming direct from the sun. Once the charge on the electron had been measured it was also possible to calculate Avogadro’s number from the relation between current passed and weight of substance deposited in electrolysis. Radioactivity was to provide further access to the number.
 
@@ -251,20 +252,16 @@ Acceptance of the kinetic theory implied acceptance of the existence of atoms an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atomism-modern). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/atomism-modern/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=atomism-modern&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/atomism-modern/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atomism-modern" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/atomism-modern/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=atomism-modern&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/atomism-modern/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Robert Boyle](http://www.bbk.ac.uk/boyle/), maintained by Michael Hunter (Birkbeck College: University of London).
-- [Einstein and Brownian Motion](http://www.aps.org/publications/apsnews/200502/history.cfm), hosted and maintained by the American Institute of Physics
+* [Robert Boyle](http://www.bbk.ac.uk/boyle/), maintained by Michael Hunter (Birkbeck College: University of London).
+* [Einstein and Brownian Motion](http://www.aps.org/publications/apsnews/200502/history.cfm), hosted and maintained by the American Institute of Physics
 
 ## Related Entries
 
-atomism: ancient | Boyle, Robert | change: and inconsistency | chemistry, philosophy of | Democritus | Descartes, René: physics | emergent properties | essential vs. accidental properties | evidence-scientific | Gassendi, Pierre | Mach, Ernst | scientific explanation: causal approaches to | scientific realism
+[atomism: ancient](../a/atomism-ancient.md) | [Boyle, Robert](../b/boyle.md) | [change: and inconsistency](../c/change.md) | [chemistry, philosophy of](../c/chemistry.md) | [Democritus](../d/democritus.md) | [Descartes, René: physics](../d/descartes-physics.md) | [emergent properties](../p/properties-emergent.md) | [essential vs. accidental properties](../e/essential-accidental.md) | evidence-scientific | [Gassendi, Pierre](../g/gassendi.md) | [Mach, Ernst](../e/ernst-mach.md) | [scientific explanation: causal approaches to](../c/causal-explanation-science.md) | [scientific realism](../s/scientific-realism.md)
 
 [^achinstein-2001]: Achinstein, Peter, 2001, *The Book of Evidence*, Oxford: Oxford University Press.
 

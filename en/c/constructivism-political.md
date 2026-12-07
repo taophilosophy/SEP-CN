@@ -1,4 +1,5 @@
 # Constructivism in Political Philosophy
+
 **First published Tue Feb 6, 2024**
 
 *Williams, Andrew*
@@ -405,19 +406,15 @@ We need to ask similar questions about political constructivism. Given the centr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructivism-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/constructivism-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=constructivism-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/constructivism-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructivism-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/constructivism-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=constructivism-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/constructivism-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- “[John Rawls](http://www.iep.utm.edu/rawls/)”, entry by Henry Richardson in the *Internet Encyclopedia of Philosophy*.
+* “[John Rawls](http://www.iep.utm.edu/rawls/)”, entry by Henry Richardson in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-constructivism: in metaethics | contractualism | justification, political: public | original position | Rawls, John | reflective equilibrium | social contract: contemporary approaches to
+[constructivism: in metaethics](../c/constructivism-metaethics.md) | [contractualism](../c/contractualism.md) | [justification, political: public](../j/justification-public.md) | [original position](../o/original-position.md) | [Rawls, John](../r/rawls.md) | [reflective equilibrium](../r/reflective-equilibrium.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md)
 
 ### Acknowledgments
 
@@ -441,7 +438,7 @@ For helpful comments or discussions, I am grateful to Paula Casal, Tom Christian
 
 [^barry-1995]: –––, 1995, *Justice as Impartiality*, Oxford: Oxford University Press.
 
-[^bridges-2013]: Bridges, Douglas and Erik Palmgren, 2013, “Constructive Mathematics”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/mathematics-constructive/](https://plato.stanford.edu/archives/win2013/entries/mathematics-constructive/)>.
+[^bridges-2013]: Bridges, Douglas and Erik Palmgren, 2013, “Constructive Mathematics”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/mathematics-constructive/](../m/mathematics-constructive.md)>.
 
 [^brink-1987]: Brink, David O., 1987, “Rawlsian Constructivism in Moral Theory”, *Canadian Journal of Philosophy*, 17(1): 71–90. doi:10.1080/00455091.1987.10715901
 
@@ -467,7 +464,7 @@ For helpful comments or discussions, I am grateful to Paula Casal, Tom Christian
 
 [^cohen-2010]: –––, 2010, *Rousseau: A Free Community of Equals*, (Founders of Modern Political and Social Thought), Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199581498.001.0001
 
-[^daniels-2003]: Daniels, Norman, 2003 [2013], “Reflective Equilibrium”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/reflective-equilibrium/](https://plato.stanford.edu/archives/win2013/entries/reflective-equilibrium/)>.
+[^daniels-2003]: Daniels, Norman, 2003 [2013], “Reflective Equilibrium”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/reflective-equilibrium/](../r/reflective-equilibrium.md)>.
 
 [^maagt-2014]: de Maagt, Sem, 2014, “In Defence of Fact-Dependency”, *Canadian Journal of Philosophy*, 44(3–4): 443–462. doi:10.1080/00455091.2014.955268
 
@@ -495,7 +492,7 @@ For helpful comments or discussions, I am grateful to Paula Casal, Tom Christian
 
 [^gustafsson-2013]: Gustafsson, Johan E., 2013, “The Irrelevance of the Diachronic Money-Pump Argument for Acyclicity”, *Journal of Philosophy*, 110(8): 460–464. doi:10.5840/jphil2013110819
 
-[^hansson-2006]: Hansson, Sven Ove and Till Grüne-Yanoff, 2006 [2012], “Preferences”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/preferences/](https://plato.stanford.edu/archives/win2012/entries/preferences/)>.
+[^hansson-2006]: Hansson, Sven Ove and Till Grüne-Yanoff, 2006 [2012], “Preferences”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/preferences/](../p/preferences.md)>.
 
 [^harman-1977]: Harman, Gilbert, 1977, *The Nature of Morality: An Introduction to Ethics*, New York: Oxford University Press.
 
@@ -645,7 +642,7 @@ For helpful comments or discussions, I am grateful to Paula Casal, Tom Christian
 
 [^wedgwood-2002]: Wedgwood, Ralph, 2002, “Practical Reasoning as Figuring Out What Is Best: Against Constructivism”, *Topoi*, 21(1/2): 139–152. doi:10.1023/A:1014809205396
 
-[^weirich-2008]: Weirich, Paul, 2008 [2020], “Causal Decision Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/decision-causal/](https://plato.stanford.edu/archives/win2020/entries/decision-causal/)>.
+[^weirich-2008]: Weirich, Paul, 2008 [2020], “Causal Decision Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2020/entries/decision-causal/](../d/decision-causal.md)>.
 
 [^weithman-2010]: Weithman, Paul, 2010, *Why Political Liberalism: on John Rawls’s Political Turn*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780195393033.001.0001
 

@@ -1,4 +1,5 @@
 # Feminist Perspectives on Class and Work
+
 **First published Fri Oct 1, 2004; substantive revision Wed Apr 13, 2022**
 
 *Ferguson, Ann, Hennessy, Rosemary, Nagel, Mechthild*
@@ -129,28 +130,24 @@ Theoretical and empirical debates about the relation of women to class and work,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-class). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/feminism-class/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=feminism-class&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/feminism-class/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-class" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-class/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-class&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-class/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Ferguson, Ann, 2004, [Can Development Create Empowerment and Women’s Liberation](https://www.globaljusticecenter.org/sites/default/files/pdfs/dev1.pdf), presented at *Another World is Possible: Workshop on AlterGlobalizations*, San Miguel de Allende, Guanajuato, Mexico, August 5–12, 2004.
-- [Basic Income Earth network](http://basicincome.org) (BIEN).
-- [Center for Women and Work](https://www.uml.edu/research/cww/)
-- [Coalition of Labor Union Women](http://www.cluw.org/).
-- [Combahee River Collective](https://combaheerivercollective.weebly.com/the-combahee-river-collective-statement.html), The Combahee River Collective Statement.
-- [Committee on the Elimination of Discrimination against Women](http://www.ohchr.org/EN/HRBodies/CEDAW/Pages/CEDAWIndex.aspx).
-- Federici, Sylvia, 2008, [Precarious Labor: A Feminist Viewpoint](http://inthemiddleofthewhirlwind.wordpress.com/precarious-labor-a-feminist-viewpoint/), lecture, October 28th 2006, at Bluestockings Radical Bookstore, New York City.
-- [Institute for Women’s Policy Research](http://www.iwpr.org).
-- [Global Network of Sex Worker Projects](https://www.nswp.org/).
-- [What is Marxist Feminism?](https://www.perlego.com/knowledge/study-guides/what-is-marxist-feminism/), study guide.
+* Ferguson, Ann, 2004, [Can Development Create Empowerment and Women’s Liberation](https://www.globaljusticecenter.org/sites/default/files/pdfs/dev1.pdf), presented at *Another World is Possible: Workshop on AlterGlobalizations*, San Miguel de Allende, Guanajuato, Mexico, August 5–12, 2004.
+* [Basic Income Earth network](http://basicincome.org) (BIEN).
+* [Center for Women and Work](https://www.uml.edu/research/cww/)
+* [Coalition of Labor Union Women](http://www.cluw.org/).
+* [Combahee River Collective](https://combaheerivercollective.weebly.com/the-combahee-river-collective-statement.html), The Combahee River Collective Statement.
+* [Committee on the Elimination of Discrimination against Women](http://www.ohchr.org/EN/HRBodies/CEDAW/Pages/CEDAWIndex.aspx).
+* Federici, Sylvia, 2008, [Precarious Labor: A Feminist Viewpoint](http://inthemiddleofthewhirlwind.wordpress.com/precarious-labor-a-feminist-viewpoint/), lecture, October 28th 2006, at Bluestockings Radical Bookstore, New York City.
+* [Institute for Women’s Policy Research](http://www.iwpr.org).
+* [Global Network of Sex Worker Projects](https://www.nswp.org/).
+* [What is Marxist Feminism?](https://www.perlego.com/knowledge/study-guides/what-is-marxist-feminism/), study guide.
 
 ## Related Entries
 
-anarchism | Beauvoir, Simone de | Engels, Friedrich | feminist philosophy, interventions: ethics | feminist philosophy, interventions: political philosophy | feminist philosophy, topics: perspectives on reproduction and the family | feminist philosophy, topics: perspectives on sex and gender | feminist philosophy, topics: perspectives on sex markets | feminist philosophy, topics: perspectives on the self | Marx, Karl
+[anarchism](../a/anarchism.md) | [Beauvoir, Simone de](../b/beauvoir.md) | [Engels, Friedrich](../e/engels.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: political philosophy](../f/feminism-political.md) | [feminist philosophy, topics: perspectives on reproduction and the family](../f/feminism-family.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [feminist philosophy, topics: perspectives on sex markets](../f/feminist-sex-markets.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [Marx, Karl](../m/marx.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # The Concept of Emotion in Classical Indian Philosophy
+
 **First published Tue Mar 1, 2011; substantive revision Thu Oct 30, 2025**
 
 *Tuske, Joerg*
@@ -136,7 +137,7 @@ A number of themes emerge from this overview: 1) The Western categories of “co
 ### Primary sources
 
 | [BSBh] | Śaṃkara, *Brahma-sūtra-bhāṣya*; (1) *Brahmasūtra with Śaṃkarabhāṣya, works of Saṃkarācarya in original Sanskrit, vol. 3*, Delhi: Motial Banarsidass, 2007; (2) V. H. Date (transl.), *Vedānta Explained, Śaṃkara’s Commentary on the Brahma-sūtras*, Delhi: Munshiram Manoharlal Publishers, 1973. |
-| --- | --- |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [NB] | Vātsyāyana, *Nyāya-bhāṣya*; see NS. |
 | [NM] | Jayanta Bhaṭṭa, *Nyāya-mañjarī*; (1) Gaurīnātha Śāstrī (ed.), *Nyāya-mañjarī of Jayanta Bhaṭṭa with the commentary of Granthibhaṅga by Cakradhar, parts 1–3*, Varanasi: Sampūrnānanda Sanskrita Viśvavidyālaya, 1982; (2) GRETIL; (3) Janaki Vallabha Bhattacharyya (transl.), *Jayanta Bhaṭṭa’s Nyāya-Mañjarī, vol. 1*, Delhi: Motilal Banarsidass, 1978. |
 | [NS] | *Nyāya-sūtras*; (1) Taranatha Nyaya-Tarkatirtha and Amarendramohan Tarkatirtha (eds.), *Nyāyadarśanam with Vātsyāyana’s Bhāṣya, Uddyotakara’s Vārttika, Vācaspati Miśra’s Tātparyatīkā and Viśvanātha’s Vṛtti*, Delhi: Munshiram Manoharlal, 1985; (2) GRETIL; (3) Ganganatha Jha (transl.), *The Nyāya-sūtras of Gautama with the Bhāṣya of Vātsyāyana and the Vārttika of Uddyotakara*, Delhi: Motilal Banarsidass, 1984. |
@@ -154,19 +155,15 @@ A number of themes emerge from this overview: 1) The Western categories of “co
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-emotion-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/concept-emotion-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=concept-emotion-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/concept-emotion-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-emotion-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/concept-emotion-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=concept-emotion-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/concept-emotion-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Göttingen Register of Electronic Texts in Indian Languages (GRETIL)](http://gretil.sub.uni-goettingen.de/gretil.html)
+* [Göttingen Register of Electronic Texts in Indian Languages (GRETIL)](http://gretil.sub.uni-goettingen.de/gretil.html)
 
 ## Related Entries
 
-Chinese Philosophy: emotions in early Chinese Philosophy | Dharmakīrti | Early Modern India, analytic philosophy in | emotion | emotion: 17th and 18th century theories of | emotion: medieval theories of | love | mind: in Indian Buddhist Philosophy | pleasure | Śāntarakṣita
+[Chinese Philosophy: emotions in early Chinese Philosophy](../e/emotions-chinese.md) | [Dharmakīrti](../d/dharmakiirti.md) | [Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [emotion](../e/emotion.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [emotion: medieval theories of](../m/medieval-emotions.md) | [love](../l/love.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [pleasure](../p/pleasure.md) | [Śāntarakṣita](../s/saantarak-sita.md)
 
 [^ahn-2003]: Ahn, S., 2003, *Die Lehre von den Kleśas in der Yogācārabhūmi*, Alt- und Neu-Indische Studien, herausgegeben von der Abteilung für Kultur und Geschichte Indiens und Tibets des Asien-Afrika-Institutes an der Universität Hamburg, Band 55, Stuttgart: Franz Steiner Verlag.
 

@@ -1,4 +1,5 @@
 # Jean-Baptiste Du Bos
+
 **First published Tue Nov 19, 2019; substantive revision Tue Dec 5, 2023**
 
 *Young, James O., Cameron, Margaret*
@@ -139,11 +140,7 @@ Du Bos held that scientific investigation always involves some uncertainty. He w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=du-bos). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/du-bos/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=du-bos&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/du-bos/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=du-bos" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/du-bos/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=du-bos&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/du-bos/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -151,7 +148,7 @@ Du Bos held that scientific investigation always involves some uncertainty. He w
 
 ## Related Entries
 
-aesthetics: British, in the 18th century | aesthetics: French, in the 18th century | aesthetics: German, in the 18th century | Hume, David | Locke, John | music: philosophy of
+[aesthetics: British, in the 18th century](../a/aesthetics-18th-british.md) | [aesthetics: French, in the 18th century](../a/aesthetics-18th-french.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [Hume, David](../h/hume.md) | [Locke, John](../l/locke.md) | [music: philosophy of](../m/music.md)
 
 [^alembert-1757]: d’Alembert, J., D. Diderot, C. de Secondat, baron de La Brède et de Montesquieu, and de Voltaire, 1757 [2003], ‘Taste,’ in *The Encyclopedia of Diderot & d’Alembert Collaborative Translation Project*, N. Hoyt and T. Cassirer (trans.), Ann Arbor: Michigan Publishing, University of Michigan Library [[available Online](http://hdl.handle.net/2027/spo.did2222.0000.168)].
 

@@ -1,4 +1,5 @@
 # Ambiguity
+
 **First published Mon May 16, 2011; substantive revision Sat May 22, 2021**
 
 *Sennet, Adam*
@@ -546,7 +547,7 @@ Ryle here makes use of the conjunction reduction test mentioned above and has be
 
 One long-standing issue about ambiguity is that it assumes a difference between something like sense and reference. While some words can clearly be used to refer to things that are wildly different in ontic category, that has not been taken to be sufficient for a claim to ambiguity. In theory, a phrase could be ambiguous and yet differ not at all in reference: imagine a term *t* that was ambiguous between two meanings, but it turned out as highly surprising essential condition that things that were *t* in the first sense were also *t* in the second sense – while this seems unlikely to happen, it is by no means conceptually impossible.
 
-However, the 20th century saw a vicious and sometimes relentless attack on the distinction between facts about meaning and facts about reference (see the entry on the analytic/synthetic distinction). If the line between these two is blurry, there will very likely be cases in which the line between ambiguity and sense-generality is blurry as well (and not just epistemologically). Let’s indulge in some possible-world anthropology on a group that uses a term, ‘gavagai’ (Quine 1960)[^quine-1960]. Furthermore, I stipulate (perhaps counter-possibly) that the world is a four-dimensional world with respect to the referent of ‘gavagai’ so if they refer at all with ‘gavagai’, they refer to something made up of stages. Now we sit down to write the lexicon of the world’s inhabitants and we come to ‘gavagai’. We write:
+However, the 20th century saw a vicious and sometimes relentless attack on the distinction between facts about meaning and facts about reference (see the entry on the [analytic/synthetic distinction](../a/analytic-synthetic.md)). If the line between these two is blurry, there will very likely be cases in which the line between ambiguity and sense-generality is blurry as well (and not just epistemologically). Let’s indulge in some possible-world anthropology on a group that uses a term, ‘gavagai’ (Quine 1960)[^quine-1960]. Furthermore, I stipulate (perhaps counter-possibly) that the world is a four-dimensional world with respect to the referent of ‘gavagai’ so if they refer at all with ‘gavagai’, they refer to something made up of stages. Now we sit down to write the lexicon of the world’s inhabitants and we come to ‘gavagai’. We write:
 
 > ‘Gavagai’ (ga-vuh-guy): (N, sing.):
 
@@ -628,19 +629,15 @@ The non-bracketed sentence, absent an utterance of the bracketed content, will t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ambiguity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ambiguity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ambiguity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ambiguity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ambiguity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ambiguity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ambiguity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ambiguity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Drubig, H. B., 2001, [*On the Syntactic Form of Epistemic Modality*](http://www.lingexp.uni-tuebingen.de/sfb441/b2/papers/DrubigModality.pdf), unpublished manuscript, University of Tübingen.
+* Drubig, H. B., 2001, [*On the Syntactic Form of Epistemic Modality*](http://www.lingexp.uni-tuebingen.de/sfb441/b2/papers/DrubigModality.pdf), unpublished manuscript, University of Tübingen.
 
 ## Related Entries
 
-analytic/synthetic distinction | anaphora | pragmatics | reference | Sorites paradox | vagueness
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [anaphora](../a/anaphora.md) | [pragmatics](../p/pragmatics.md) | [reference](../r/reference.md) | [Sorites paradox](../s/sorites-paradox.md) | [vagueness](../v/vagueness.md)
 
 ### Acknowledgments
 

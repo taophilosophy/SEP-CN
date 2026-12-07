@@ -1,4 +1,5 @@
 # Conceptual Art
+
 **First published Thu Jun 7, 2007; substantive revision Wed Mar 23, 2022**
 
 *Schellekens, Elisabeth*
@@ -163,22 +164,18 @@ Central to the philosophy of conceptual art is thus the provocative spirit of th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conceptual-art). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/conceptual-art/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=conceptual-art&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/conceptual-art/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conceptual-art" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conceptual-art/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conceptual-art&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conceptual-art/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [artnet: Fine Art, Decorative Art, and Design – The Art World Online](https://www.artnet.com/)
-- [The Guggenheim Collection Online](https://www.guggenheim.org/new-york/collections/collection-online/)
-- [The Museum of Modern Art](https://www.moma.org/) (MoMA)
-- [Tate Online](https://www.tate.org.uk/)
+* [artnet: Fine Art, Decorative Art, and Design – The Art World Online](https://www.artnet.com/)
+* [The Guggenheim Collection Online](https://www.guggenheim.org/new-york/collections/collection-online/)
+* [The Museum of Modern Art](https://www.moma.org/) (MoMA)
+* [Tate Online](https://www.tate.org.uk/)
 
 ## Related Entries
 
-aesthetic, concept of the | aesthetic experience | aesthetics: aesthetic judgment | art, definition of | Beardsley, Monroe C.: aesthetics | Kant, Immanuel: aesthetics and teleology | Wittgenstein, Ludwig: aesthetics
+[aesthetic, concept of the](../a/aesthetic-concept.md) | [aesthetic experience](../a/aesthetic-experience.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [art, definition of](../a/art-definition.md) | [Beardsley, Monroe C.: aesthetics](../b/beardsley-aesthetics.md) | [Kant, Immanuel: aesthetics and teleology](../k/kant-aesthetics.md) | [Wittgenstein, Ludwig: aesthetics](../w/wittgenstein-aesthetics.md)
 
 ## Notes（原文脚注）
 

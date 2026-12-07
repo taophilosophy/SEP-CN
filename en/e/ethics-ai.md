@@ -1,4 +1,5 @@
 # Ethics of Artificial Intelligence and Robotics
+
 **First published Thu Apr 30, 2020; substantive revision Fri Mar 27, 2026**
 
 *Müller, Vincent C.*
@@ -309,59 +310,55 @@ The problems of the very concept of AI through computation have played a promine
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-ai). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ethics-ai/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ethics-ai&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ethics-ai/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-ai" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-ai/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-ai&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-ai/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Barandiaran, Xabier E and Lola S Almendros, 2024, “[Transforming Agency: On the Mode of Existence of Large Language Models](https://arxiv.org/abs/2407.10735)” [arXiv Preprint]
-- Bengio, Yoshua, et al. 2025, “[International AI Safety Report](https://arxiv.org/abs/2501.17805)” [arXiv Preprint].
-- Butlin, Patrick, Robert Long, Eric Elmoznino, Yoshua Bengio, Jonathan Birch, Axel Constant, George Deane, Stephen M. Fleming, Chris Frith, and Xu Ji, 2023, “[Consciousness in Artificial Intelligence: Insights from the Science of Consciousness](https://arxiv.org/abs/2501.17805)” [arXiv Preprint]
-- Goldstein, Josh A., Girish Sastry, Micah Musser, Renee DiResta, Matthew Gentzel, and Katerina Sedova, 2023, “[Generative Language Models and Automated Influence Operations: Emerging Threats and Potential Mitigations](https://arxiv.org/abs/2301.04246)” [arXiv Preprint]
-- Grace, Katja, Harlan Stewart, Julia Fabienne Sandkühler, Stephen Thomas, Ben Weinstein-Raun, and Jan Brauner, 2024, “[Thousands of AI Authors on the Future of AI](https://arxiv.org/html/2401.02843v1)” [arXiv Preprint]
-- Marcus, Gary, 2018, “[Deep Learning: A Critical Appraisal](https://arxiv.org/abs/1801.00631)” [arXiv Preprint]
+* Barandiaran, Xabier E and Lola S Almendros, 2024, “[Transforming Agency: On the Mode of Existence of Large Language Models](https://arxiv.org/abs/2407.10735)” [arXiv Preprint]
+* Bengio, Yoshua, et al. 2025, “[International AI Safety Report](https://arxiv.org/abs/2501.17805)” [arXiv Preprint].
+* Butlin, Patrick, Robert Long, Eric Elmoznino, Yoshua Bengio, Jonathan Birch, Axel Constant, George Deane, Stephen M. Fleming, Chris Frith, and Xu Ji, 2023, “[Consciousness in Artificial Intelligence: Insights from the Science of Consciousness](https://arxiv.org/abs/2501.17805)” [arXiv Preprint]
+* Goldstein, Josh A., Girish Sastry, Micah Musser, Renee DiResta, Matthew Gentzel, and Katerina Sedova, 2023, “[Generative Language Models and Automated Influence Operations: Emerging Threats and Potential Mitigations](https://arxiv.org/abs/2301.04246)” [arXiv Preprint]
+* Grace, Katja, Harlan Stewart, Julia Fabienne Sandkühler, Stephen Thomas, Ben Weinstein-Raun, and Jan Brauner, 2024, “[Thousands of AI Authors on the Future of AI](https://arxiv.org/html/2401.02843v1)” [arXiv Preprint]
+* Marcus, Gary, 2018, “[Deep Learning: A Critical Appraisal](https://arxiv.org/abs/1801.00631)” [arXiv Preprint]
 
 ### Research Organizations
 
-- [AI Now Institute (NYU)](https://ainowinstitute.org/)
-- [Berkman Klein Center (Harvard)](https://cyber.harvard.edu)
-- [Centre for Philosophy and AI Research {PAIR} (Erlangen-Nürnberg)](https://www.pair.fau.eu)
-- [Digital Ethics Center (Yale)](https://dec.yale.edu)
-- [Future of Life Institute](https://futureoflife.org/)
-- [Institute for Ethics in AI (Oxford)](https://www.oxford-aiethics.ox.ac.uk)
-- [Leverhulme Centre for the Future of Intelligence (Cambridge)](http://lcfi.ac.uk/)
-- [Oxford Internet Institute](https://www.oii.ox.ac.uk)
-- [Stanford Center for Internet and Society](http://cyberlaw.stanford.edu/)
-- [The Alan Turing Institute (UK)](https://www.turing.ac.uk)
+* [AI Now Institute (NYU)](https://ainowinstitute.org/)
+* [Berkman Klein Center (Harvard)](https://cyber.harvard.edu)
+* [Centre for Philosophy and AI Research {PAIR} (Erlangen-Nürnberg)](https://www.pair.fau.eu)
+* [Digital Ethics Center (Yale)](https://dec.yale.edu)
+* [Future of Life Institute](https://futureoflife.org/)
+* [Institute for Ethics in AI (Oxford)](https://www.oxford-aiethics.ox.ac.uk)
+* [Leverhulme Centre for the Future of Intelligence (Cambridge)](http://lcfi.ac.uk/)
+* [Oxford Internet Institute](https://www.oii.ox.ac.uk)
+* [Stanford Center for Internet and Society](http://cyberlaw.stanford.edu/)
+* [The Alan Turing Institute (UK)](https://www.turing.ac.uk)
 
 ### Conferences
 
-- [AAAI/AIES](http://www.aies-conference.com/)
-- [ACM FAT/FAccT](https://www.fatconference.org)
-- ETHICOMP (different venues, annually)
-- [International Association for Computing and Philosophy (IACAP) ](https://www.iacap.org)
-- [Philosophy of AI](https://www.pt-ai.org/)
-- WE ROBOT (different venues, annually)
+* [AAAI/AIES](http://www.aies-conference.com/)
+* [ACM FAT/FAccT](https://www.fatconference.org)
+* ETHICOMP (different venues, annually)
+* [International Association for Computing and Philosophy (IACAP) ](https://www.iacap.org)
+* [Philosophy of AI](https://www.pt-ai.org/)
+* WE ROBOT (different venues, annually)
 
 ### Policy Documents
 
-- [OECD & GPAI ](https://oecd.ai/en/)
-- [Artificial Intelligence Governance Online](https://www.ai-governance.online)
-- [Singapore Consensus 2025](https://aisafetypriorities.org)
-- [Turing Institute, London, AI Ethics and Governance in Practice](https://www.turing.ac.uk/research/research-projects/ai-ethics-and-governance-practice)
-- [Turing Institute, London, AI Standards Hub](https://www.turing.ac.uk/research/research-projects/ai-standards-hub)
+* [OECD & GPAI ](https://oecd.ai/en/)
+* [Artificial Intelligence Governance Online](https://www.ai-governance.online)
+* [Singapore Consensus 2025](https://aisafetypriorities.org)
+* [Turing Institute, London, AI Ethics and Governance in Practice](https://www.turing.ac.uk/research/research-projects/ai-ethics-and-governance-practice)
+* [Turing Institute, London, AI Standards Hub](https://www.turing.ac.uk/research/research-projects/ai-standards-hub)
 
 ### Other Relevant pages
 
-- [PhilPapers section on Ethics of Artificial Intelligence](https://philpapers.org/browse/ethics-of-artificial-intelligence)
-- [PhilPapers section on Robot Ethics](https://philpapers.org/browse/robot-ethics)
+* [PhilPapers section on Ethics of Artificial Intelligence](https://philpapers.org/browse/ethics-of-artificial-intelligence)
+* [PhilPapers section on Robot Ethics](https://philpapers.org/browse/robot-ethics)
 
 ## Related Entries
 
-computing: and moral responsibility | ethics: internet research | ethics: search engines and | information technology: and moral values | information technology: and privacy | manipulation, ethics of | social networking and ethics
+[computing: and moral responsibility](../c/computing-responsibility.md) | [ethics: internet research](../e/ethics-internet-research.md) | [ethics: search engines and](../e/ethics-search.md) | [information technology: and moral values](../i/it-moral-values.md) | [information technology: and privacy](../i/it-privacy.md) | [manipulation, ethics of](../e/ethics-manipulation.md) | [social networking and ethics](../e/ethics-social-networking.md)
 
 ### Acknowledgments
 
@@ -503,7 +500,7 @@ The SEP editors thank Jason Brady for spotting, and taking the time to notify us
 
 [^chang-2020]: –––, 2020, “Do We Have Normative Powers?”, *Proceedings of the Aristotelian Society* (Supplementary Volume), 94(1): 275–300.
 
-[^christman-2018]: Christman, John, 2018, “Autonomy in Moral and Political Philosophy”, in *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/autonomy-moral/](https://plato.stanford.edu/archives/spr2018/entries/autonomy-moral/)>
+[^christman-2018]: Christman, John, 2018, “Autonomy in Moral and Political Philosophy”, in *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/autonomy-moral/](../a/autonomy-moral.md)>
 
 [^clarke-2021]: Clarke, Steve and Julian Savulescu, 2021, “Rethinking Our Assumptions about Moral Status”, in *Rethinking Moral Status*, Steve Clarke, Hazem Zohny, and Julian Savulescu (eds.), Oxford University Press, 1–20. doi:10.1093/oso/9780192894076.003.0001
 
@@ -629,7 +626,7 @@ The SEP editors thank Jason Brady for spotting, and taking the time to notify us
 
 [^frankfurt-2005]: –––, 2005, *On Bullshit*, Princeton, NJ: Princeton University Press.
 
-[^franssen-2024]: Franssen, Maarten, Gert-Jan Lokhorst, and Ibo van de Poel, 2024, “Philosophy of Technology”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N Zalta and Uri Nodelman (eds.) Edition, URL = <[https://plato.stanford.edu/archives/fall2024/entries/technology/](https://plato.stanford.edu/archives/fall2024/entries/technology/)>.
+[^franssen-2024]: Franssen, Maarten, Gert-Jan Lokhorst, and Ibo van de Poel, 2024, “Philosophy of Technology”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N Zalta and Uri Nodelman (eds.) Edition, URL = <[https://plato.stanford.edu/archives/fall2024/entries/technology/](../t/technology.md)>.
 
 [^frey-2019]: Frey, Carl Benedict, 2019, *The Technology Trap: Capital, Labour, and Power in the Age of Automation*, Princeton: Princeton University Press.
 
@@ -841,7 +838,7 @@ The SEP editors thank Jason Brady for spotting, and taking the time to notify us
 
 [^müller-2018]: –––, 2018, “In 30 Schritten Zum Mond? Zukünftiger Fortschritt in Der KI”, *Medienkorrespondenz*, 20(May 10, 2018): 5–15.
 
-[^müller-2020]: –––, 2020, “Ethics of Artificial Intelligence and Robotics”, in *Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/ethics-ai/](https://plato.stanford.edu/archives/sum2020/entries/ethics-ai/)>
+[^müller-2020]: –––, 2020, “Ethics of Artificial Intelligence and Robotics”, in *Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/ethics-ai/](../e/ethics-ai.md)>
 
 [^müller-2021]: –––, 2021, “Is It Time for Robot Rights? Moral Status in Artificial Entities”, *Ethics & Information Technology*, 23(3): 579–587.
 
@@ -871,7 +868,7 @@ The SEP editors thank Jason Brady for spotting, and taking the time to notify us
 
 [^nissenbaum-2004]: Nissenbaum, Helen, 2004, “Privacy as Contextual Integrity”, *Washington Law Review*, 79(1): 119–157.
 
-[^noggle-2022]: Noggle, Robert, 2022, “The Ethics of Manipulation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/ethics-manipulation/](https://plato.stanford.edu/archives/sum2022/entries/ethics-manipulation/)>
+[^noggle-2022]: Noggle, Robert, 2022, “The Ethics of Manipulation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/ethics-manipulation/](../e/ethics-manipulation.md)>
 
 [^nørskov-2017]: Nørskov, Marco, 2017, *Social Robots*, London: Routledge.
 
@@ -1027,7 +1024,7 @@ The SEP editors thank Jason Brady for spotting, and taking the time to notify us
 
 [^taddeo-2018]: Taddeo, Mariarosaria and Luciano Floridi, 2018, “How AI Can Be a Force for Good”, *Science*, 361(6404): 751–752. doi:10.1126/science.aat5991
 
-[^tavani-2025]: Tavani, Herman T. and Michael Zimmer, 2025, “Search Engines and Ethics”, in *The Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/ethics-search/](https://plato.stanford.edu/archives/spr2025/entries/ethics-search/)>
+[^tavani-2025]: Tavani, Herman T. and Michael Zimmer, 2025, “Search Engines and Ethics”, in *The Stanford Encyclopedia of Philosophy* (Spring 2025 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2025/entries/ethics-search/](../e/ethics-search.md)>
 
 [^taylor-2018]: Taylor, Steve, Brian Pickering, Michael Boniface, Michael Anderson, David Danks, Asbjørn Følstad, Matthias Leese, Vincent C. Müller, Tom Sorrell, Alan Winfield, and Fiona Wollard, 2018, “Responsible AI – Key Themes, Concerns & Recommendations for European Research and Innovation: Summary of Consultation with Multidisciplinary Experts”, June. [[Taylor et al. 2018 available online](https://www.hub4ngi.eu)]
 
@@ -1077,7 +1074,7 @@ The SEP editors thank Jason Brady for spotting, and taking the time to notify us
 
 [^williams-2018]: Williams, James, 2018, *Stand out of Our Light: Freedom and Resistance in the Attention Economy*, Cambridge: Cambridge University Press.
 
-[^woollard-2021]: Woollard, Fiona and Frances Howard-Snyder, 2021, “Doing vs. Allowing Harm”, in *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/doing-allowing/](https://plato.stanford.edu/archives/fall2021/entries/doing-allowing/)>
+[^woollard-2021]: Woollard, Fiona and Frances Howard-Snyder, 2021, “Doing vs. Allowing Harm”, in *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/doing-allowing/](../d/doing-allowing.md)>
 
 [^woolley-2017]: Woolley, Sam and Phil Howard, 2017, *Computational Propaganda: Political Parties, Politicians, and Political Manipulation on Social Media*, Oxford: Oxford University Press.
 

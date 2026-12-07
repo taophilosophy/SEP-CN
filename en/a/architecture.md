@@ -1,4 +1,5 @@
 # Philosophy of Architecture
+
 **First published Wed Sep 9, 2015**
 
 *Fisher, Saul*
@@ -310,21 +311,17 @@ Preservation and conservation possibilities prompt additional considerations, su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=architecture). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/architecture/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=architecture&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/architecture/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=architecture" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/architecture/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=architecture&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/architecture/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Society for the Philosophy of Architecture](http://isparchitecture.com/)
-- [International Society for Architecture and Philosophy](http://www.archiphil.org/index.php/en/the-society)
-- [*Architecture Philosophy*](http://ojs.library.okstate.edu/osu/index.php/jispa/issue/archive)
+* [International Society for the Philosophy of Architecture](http://isparchitecture.com/)
+* [International Society for Architecture and Philosophy](http://www.archiphil.org/index.php/en/the-society)
+* [*Architecture Philosophy*](http://ojs.library.okstate.edu/osu/index.php/jispa/issue/archive)
 
 ## Related Entries
 
-aesthetics: aesthetic judgment | aesthetics: environmental | aesthetics: German, in the 18th century | art, definition of | artifact | beauty | Goodman, Nelson: aesthetics | Ingarden, Roman | ontology of art, history of | Schopenhauer, Arthur: aesthetics | Wolff, Christian
+[aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [aesthetics: environmental](../e/environmental-aesthetics.md) | [aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [art, definition of](../a/art-definition.md) | [artifact](../a/artifact.md) | [beauty](../b/beauty.md) | [Goodman, Nelson: aesthetics](../g/goodman-aesthetics.md) | [Ingarden, Roman](../i/ingarden.md) | [ontology of art, history of](../a/art-ontology-history.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 ### Acknowledgments
 
@@ -464,7 +461,7 @@ I thank reviewers of the *Stanford Encyclopedia of Philosophy* for critical comm
 
 [^gutman-1988]: Gutman, Robert, 1988, *Architectural Practice: A Critical View*, Princeton: Princeton Architectural Press.
 
-[^guyer-2014]: Guyer, Paul, 2014, “18th Century German Aesthetics” (Spring 2014 Edition), Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy*, URL = <[https://plato.stanford.edu/archives/spr2014/entries/aesthetics-18th-german/](https://plato.stanford.edu/archives/spr2014/entries/aesthetics-18th-german/)>
+[^guyer-2014]: Guyer, Paul, 2014, “18th Century German Aesthetics” (Spring 2014 Edition), Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy*, URL = <[https://plato.stanford.edu/archives/spr2014/entries/aesthetics-18th-german/](../a/aesthetics-18th-german.md)>
 
 [^guyer-2011]: –––, 2011, “Kant and the Philosophy of Architecture”, *Journal of Aesthetics and Art Criticism*, 69: 7–19.
 
@@ -548,7 +545,7 @@ I thank reviewers of the *Stanford Encyclopedia of Philosophy* for critical comm
 
 [^levinson-2007]: Levinson, Jerrold, 2007, “Artworks as Artifacts”, in Eric Margolis and Stephen Laurence (eds.), *Creations of the Mind: Theories of Artifacts and Their Representation*, Oxford: Oxford University Press, pp. 74–84.
 
-[^livingston-2011]: Livingston, Paisley, 2011, revised 2013, “History of the Ontology of Art” (Summer 2013 Edition), Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy*, URL= <[https://plato.stanford.edu/archives/sum2013/entries/art-ontology-history/](https://plato.stanford.edu/archives/sum2013/entries/art-ontology-history/)>
+[^livingston-2011]: Livingston, Paisley, 2011, revised 2013, “History of the Ontology of Art” (Summer 2013 Edition), Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy*, URL= <[https://plato.stanford.edu/archives/sum2013/entries/art-ontology-history/](../a/art-ontology-history.md)>
 
 [^loos-1913]: Loos, Adolf, 1913, “Ornament and Crime” (“Ornement et crime”, *Cahiers d'aujourd'hui* (5): 247–256), in Ulrich Conrads (ed.), *Programs and Manifestoes on 20ᵗʰ Century Architecture*, Cambridge, MA: The MIT Press, 1970, pp. 19–24.
 

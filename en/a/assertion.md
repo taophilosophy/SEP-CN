@@ -1,4 +1,5 @@
 # Assertion
+
 **First published Mon Jan 22, 2007; substantive revision Thu Jun 26, 2025**
 
 *Pagin, Peter, Marsili, Neri*
@@ -589,7 +590,7 @@ A few authors who sympathize with (KNA) have emphasized the role of the hearer. 
 
 One must: assert *p* only if one’s audience comes thereby to be in a position to know that *p*.
 
-Similar norms have also been proposed by Pelling (2013a)[^pelling-2013a] and by Hinchman (2013)[^hinchman-2013]. García-Carpintero suggests that his version is preferable to Williamson’s because it brings out the social, communicative function of language (but see Willard-Kyle 2021 for objections to KNA-T)[^willard-kyle-2021].^{ [^note-25]}
+Similar norms have also been proposed by Pelling (2013a)[^pelling-2013a] and by Hinchman (2013)[^hinchman-2013]. García-Carpintero suggests that his version is preferable to Williamson’s because it brings out the social, communicative function of language (but see Willard-Kyle 2021 for objections to KNA-T)[^willard-kyle-2021].<sup> [^note-25]</sup>
 
 ##### The truth norm
 
@@ -835,28 +836,24 @@ Some authors have questioned whether this test really undermines commitment acco
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=assertion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/assertion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=assertion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/assertion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=assertion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/assertion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=assertion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/assertion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- MacFarlane, John, 2003, “[Epistemic Modalities and Relative Truth](https://johnmacfarlane.net/epistmod-2003.pdf)”, unpublished manuscript.
-- [Philpapers Bibliography on assertion](https://philpapers.org/browse/assertion), edited by Ofra Magidor, Oxford University.
-- [Philpapers bibliography on the Norms of Assertion](https://philpapers.org/browse/norms-of-assertion), edited by Matthew A. Benton, Seattle Pacific University.
-- [NDPR review of Jary’s book *Assertion*](https://ndpr.nd.edu/reviews/assertion/), by Peter Pagin.
-- [NDPR review of Goldberg’s book *Assertion*](https://ndpr.nd.edu/reviews/assertion-on-the-philosophical-significance-of-assertoric-speech/), by Brian Montgomery.
-- [NDPR review of Brown and Cappelen’s edited volume *Assertion*](https://ndpr.nd.edu/reviews/assertion-new-philosophical-essays/), by Mikhail Kissine.
+* MacFarlane, John, 2003, “[Epistemic Modalities and Relative Truth](https://johnmacfarlane.net/epistmod-2003.pdf)”, unpublished manuscript.
+* [Philpapers Bibliography on assertion](https://philpapers.org/browse/assertion), edited by Ofra Magidor, Oxford University.
+* [Philpapers bibliography on the Norms of Assertion](https://philpapers.org/browse/norms-of-assertion), edited by Matthew A. Benton, Seattle Pacific University.
+* [NDPR review of Jary’s book *Assertion*](https://ndpr.nd.edu/reviews/assertion/), by Peter Pagin.
+* [NDPR review of Goldberg’s book *Assertion*](https://ndpr.nd.edu/reviews/assertion-on-the-philosophical-significance-of-assertoric-speech/), by Brian Montgomery.
+* [NDPR review of Brown and Cappelen’s edited volume *Assertion*](https://ndpr.nd.edu/reviews/assertion-new-philosophical-essays/), by Mikhail Kissine.
 
 ## Related Entries
 
-Austin, John Langshaw | belief | convention | definitions | evidence | Frege, Gottlob | Grice, Paul | implicature | information | meaning: normativity of | Peirce, Charles Sanders | presupposition | speech acts | testimony: epistemological problems of | truth
+[Austin, John Langshaw](../a/austin-jl.md) | [belief](../b/belief.md) | [convention](../c/convention.md) | [definitions](../d/definitions.md) | [evidence](../e/evidence.md) | [Frege, Gottlob](../f/frege.md) | [Grice, Paul](../g/grice.md) | [implicature](../i/implicature.md) | [information](../i/information.md) | [meaning: normativity of](../m/meaning-normativity.md) | [Peirce, Charles Sanders](../p/peirce.md) | [presupposition](../p/presupposition.md) | [speech acts](../s/speech-acts.md) | [testimony: epistemological problems of](../t/testimony-episprob.md) | [truth](../t/truth.md)
 
 ## Notes（原文脚注）
 
-[^note-1]: The article only concerns assertion with respect to its speech act properties. The topic of the *content* of assertions is too large to be covered here. A few other more general topics have also been left out. However, an earlier version of this entry was organized around the relations of assertion to other topics, including truth and logic, and contained, e.g., discussions of conditional and hypothetical assertions. The earlier version is available at [https://plato.stanford.edu/archives/sum2007/entries/assertion/](https://plato.stanford.edu/archives/sum2007/entries/assertion/).
+[^note-1]: The article only concerns assertion with respect to its speech act properties. The topic of the *content* of assertions is too large to be covered here. A few other more general topics have also been left out. However, an earlier version of this entry was organized around the relations of assertion to other topics, including truth and logic, and contained, e.g., discussions of conditional and hypothetical assertions. The earlier version is available at [https://plato.stanford.edu/archives/sum2007/entries/assertion/](../a/assertion.md).
 
 [^note-2]: For a discussion of Peirce’s account of force, see Brock (1981)[^brock-1981] and Bellucci (2019)[^bellucci-2019]. Anticipations of a theory of force can also be found in the phenomenological tradition. For a historical overview, see B. Smith (1990)[^smith-1990]. The development of systematic speech act theory, in the 1950s, connected mainly back to Frege.
 
@@ -1086,7 +1083,7 @@ The reader interested in how the notion of commitment relates to other pragmatic
 
 [^bach-1979]: Bach, Kent and R. M. Harnish, 1979, *Linguistic Communication and Speech Acts*, Cambridge, MA: MIT Press.
 
-[^baghramian-2020]: Baghramian, Maria and J. Adam Carter, 2020, “Relativism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/relativism/](https://plato.stanford.edu/archives/fall2020/entries/relativism/)>
+[^baghramian-2020]: Baghramian, Maria and J. Adam Carter, 2020, “Relativism”, in *The Stanford Encyclopedia of Philosophy* (Fall 2020), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/relativism/](../r/relativism.md)>
 
 [^begby-2020]: Begby, Endre, 2020, “The Knowledge Norm of Assertion in Dialectical Context”, *Ratio*, 33(4): 295–306. doi:10.1111/rati.12261
 
@@ -1252,7 +1249,7 @@ The reader interested in how the notion of commitment relates to other pragmatic
 
 [^green-2020a]: –––, 2020a, “Assertion and Convention”, in Goldberg 2020: 345–369. doi:10.1093/oxfordhb/9780190675233.013.8
 
-[^green-2020b]: –––, 2020b, “Speech Acts”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2020/entries/speech-acts/](https://plato.stanford.edu/archives/win2020/entries/speech-acts/)>
+[^green-2020b]: –––, 2020b, “Speech Acts”, in *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2020/entries/speech-acts/](../s/speech-acts.md)>
 
 [^greenough-2011]: Greenough, Patrick, 2011, “Truth-Relativism, Norm-Relativism, and Assertion”, in Brown and Cappelen 2011: 187–231.
 

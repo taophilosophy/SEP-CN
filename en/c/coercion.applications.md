@@ -2,7 +2,7 @@
 
 > （《coercion》词条补充材料，源：plato.stanford.edu/entries/coercion/applications.html）
 
-#### Supplement to Coercion
+## Supplement to Coercion
 
 ## Applications for theories of coercion
 

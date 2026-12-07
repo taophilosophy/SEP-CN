@@ -1,4 +1,5 @@
 # Cloning
+
 **First published Wed Sep 17, 2008; substantive revision Fri Dec 10, 2021**
 
 *Devolder, Katrien*
@@ -165,20 +166,16 @@ No unified religious perspective on human cloning exists; indeed, there are a di
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cloning). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/cloning/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=cloning&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/cloning/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cloning" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cloning/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cloning&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cloning/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Savulescu, J., 2005, “[Equality cloning and clonism, why we must clone](https://www.progress.org.uk/equality-cloning-and-clonism-why-we-must-clone/),” bionews.org, accessed 17 Sept 2012.
-- UNESCO, “[Universal Declaration on the Human Genome and Human Rights](https://www.unesco.org/en/legal-affairs/universal-declaration-human-genome-and-human-rights?hub=387)”, adopted 11 November 1997.
+* Savulescu, J., 2005, “[Equality cloning and clonism, why we must clone](https://www.progress.org.uk/equality-cloning-and-clonism-why-we-must-clone/),” bionews.org, accessed 17 Sept 2012.
+* UNESCO, “[Universal Declaration on the Human Genome and Human Rights](https://www.unesco.org/en/legal-affairs/universal-declaration-human-genome-and-human-rights?hub=387)”, adopted 11 November 1997.
 
 ## Related Entries
 
-donation of human organs | ethics, biomedical: stem cell research | eugenics | feminist philosophy, topics: perspectives on reproduction and the family | informed consent | moral status, grounds of | personal identity | respect
+[donation of human organs](../o/organ-donation.md) | [ethics, biomedical: stem cell research](../s/stem-cells.md) | [eugenics](../e/eugenics.md) | [feminist philosophy, topics: perspectives on reproduction and the family](../f/feminism-family.md) | [informed consent](../i/informed-consent.md) | [moral status, grounds of](../g/grounds-moral-status.md) | [personal identity](../i/identity-personal.md) | [respect](../r/respect.md)
 
 [^agar-2004]: Agar, N., 2004, *Liberal Eugenics: In Defense of Human Enhancement*, Oxford: Blackwell Publishing.
 
@@ -342,7 +339,7 @@ donation of human organs | ethics, biomedical: stem cell research | eugenics | f
 
 [^walters-2004]: Walters, L., 2004, “Human embryonic stem cell research: an intercultural perspective,” *Kennedy Institute of Ethics Journal*, 14(1): 3–38.
 
-[^wilmut-1997]: Wilmut, I., Schnieke, A.E., McWhir J., et al., 1997, ^{“}Viable offspring derived from fetal and adult mammalian cells,” *Nature*, 385:810–3.
+[^wilmut-1997]: Wilmut, I., Schnieke, A.E., McWhir J., et al., 1997, <sup>“</sup>Viable offspring derived from fetal and adult mammalian cells,” *Nature*, 385:810–3.
 
 [^wilmut-2001]: Wilmut, I., Campbell, K.H., Tudge, C., 2001, *The Second Creation: The Age of Biological Control*, London: Headline Book Publishing.
 

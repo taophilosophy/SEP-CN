@@ -1,4 +1,5 @@
 # Democracy
+
 **First published Thu Jul 27, 2006; substantive revision Tue Jun 18, 2024**
 
 *Christiano, Tom, Bajaj, Sameer*
@@ -401,16 +402,16 @@ Another solution to the boundary problem is a conservative one. The basic idea i
 
 For further reading about relevant historical figures, see the following entries:
 
-- Plato’s ethics and politics in *The Republic*
-- Aristotle’s political theory
-- Thomas Hobbes’s moral and political philosophy
-- John Locke’s political philosophy
-- Jean Jacques Rousseau
-- Immanuel Kant’s social and political philosophy
-- John Stuart Mill’s moral and political philosophy
-- Hannah Arendt
-- John Rawls
-- Jürgen Habermas
+* [Plato’s ethics and politics in *The Republic*](../p/plato-ethics-politics.md)
+* [Aristotle’s political theory](../a/aristotle-politics.md)
+* [Thomas Hobbes’s moral and political philosophy](../h/hobbes-moral.md)
+* [John Locke’s political philosophy](../l/locke-political.md)
+* [Jean Jacques Rousseau](../r/rousseau.md)
+* [Immanuel Kant’s social and political philosophy](../k/kant-social-political.md)
+* [John Stuart Mill’s moral and political philosophy](../m/mill-moral-political.md)
+* [Hannah Arendt](../a/arendt.md)
+* [John Rawls](../r/rawls.md)
+* [Jürgen Habermas](../h/habermas.md)
 
 ## References（引用注释）
 
@@ -418,19 +419,15 @@ For further reading about relevant historical figures, see the following entries
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=democracy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/democracy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=democracy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/democracy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=democracy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/democracy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=democracy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/democracy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Please contact the author with suggestions]
+* [Please contact the author with suggestions]
 
 ## Related Entries
 
-authority | citizenship | civil disobedience | constitutionalism | egalitarianism | equality | justice | justification, political: public | legitimacy, political | liberty: positive and negative | pluralism | political obligation | publicity | public reason | representation, political | rights | rule of law and procedural fairness | voting
+[authority](../a/authority.md) | [citizenship](../c/citizenship.md) | [civil disobedience](../c/civil-disobedience.md) | [constitutionalism](../c/constitutionalism.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [justice](../j/justice.md) | [justification, political: public](../j/justification-public.md) | [legitimacy, political](../l/legitimacy.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | pluralism | [political obligation](../p/political-obligation.md) | [publicity](../p/publicity.md) | [public reason](../p/public-reason.md) | [representation, political](../p/political-representation.md) | [rights](../r/rights.md) | [rule of law and procedural fairness](../r/rule-of-law.md) | [voting](../v/voting.md)
 
 ### Acknowledgments
 
@@ -624,7 +621,7 @@ The SEP editors would like to thank Walter Horn for identifying some gaps in the
 
 [^levy-2010]: Levy, Jack S. and William R. Thompson, 2010, *Causes of War*, Malden, MA: Wiley- Blackwell.
 
-[^list-2013]: List, Christian, 2013, “Social Choice Theory”, in *Stanford Encyclopedia of Philosophy*, (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](https://plato.stanford.edu/archives/win2013/entries/social-choice/)>
+[^list-2013]: List, Christian, 2013, “Social Choice Theory”, in *Stanford Encyclopedia of Philosophy*, (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](../s/social-choice.md)>
 
 [^list-2001]: List, Christian and Robert E. Goodin, 2001, “Epistemic Democracy: Generalizing the Condorcet Jury Theorem”, *Journal of Political Philosophy*, 9(3): 277–306. doi:10.1111/1467-9760.00128
 

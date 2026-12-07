@@ -1,4 +1,5 @@
 # John Austin
+
 **First published Sat Feb 24, 2001; substantive revision Mon Jan 12, 2026**
 
 *Bix, Brian*
@@ -55,11 +56,11 @@ Austin’s basic approach was to ascertain what can be said generally, but still
 
 As to what is the core nature of law, Austin’s answer is that laws (“properly so called”) are commands of a sovereign. He clarifies the concept of positive law (that is, man-made law) by analyzing the constituent concepts of his definition, and by distinguishing law from other concepts that are similar:
 
-- “Commands” involve an expressed wish that something be done, combined with a willingness and ability to impose “an evil” if that wish is not complied with.
-- Rules are general commands (applying generally to a class), as contrasted with specific or individual commands (“drink wine today” or “John Major must drink wine”).
-- Positive law consists of those commands laid down by a sovereign (or its agents), to be contrasted to other law-givers, like God’s general commands, and the general commands of an employer to an employee.
-- The “sovereign” is defined as a person (or determinate body of persons) who receives habitual obedience from the bulk of the population, but who does not habitually obey any other (earthly) person or institution. Austin thought that all independent political societies, by their nature, have a sovereign.
-- Positive law should also be contrasted with “laws by a close analogy” (which includes positive morality, laws of honor, international law, customary law, and constitutional law) and “laws by remote analogy” (e.g., the laws of physics). (Austin 1832: Lecture I)[^austin-1832].
+* “Commands” involve an expressed wish that something be done, combined with a willingness and ability to impose “an evil” if that wish is not complied with.
+* Rules are general commands (applying generally to a class), as contrasted with specific or individual commands (“drink wine today” or “John Major must drink wine”).
+* Positive law consists of those commands laid down by a sovereign (or its agents), to be contrasted to other law-givers, like God’s general commands, and the general commands of an employer to an employee.
+* The “sovereign” is defined as a person (or determinate body of persons) who receives habitual obedience from the bulk of the population, but who does not habitually obey any other (earthly) person or institution. Austin thought that all independent political societies, by their nature, have a sovereign.
+* Positive law should also be contrasted with “laws by a close analogy” (which includes positive morality, laws of honor, international law, customary law, and constitutional law) and “laws by remote analogy” (e.g., the laws of physics). (Austin 1832: Lecture I)[^austin-1832].
 
 Austin also included within “the province of jurisprudence” certain “exceptions,” items which did not fit his criteria but which should nonetheless be studied with other “laws properly so called”: repealing laws, declarative laws, and “imperfect laws”—laws prescribing action but without sanctions (a concept Austin ascribes to “Roman [law] jurists”) (Austin 1832: Lecture I, p. 36)[^austin-1832].
 
@@ -111,11 +112,7 @@ When circumstances seem to warrant a more critical, skeptical or cynical approac
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=austin-john). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/austin-john/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=austin-john&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/austin-john/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=austin-john" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/austin-john/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=austin-john&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/austin-john/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -123,7 +120,7 @@ When circumstances seem to warrant a more critical, skeptical or cynical approac
 
 ## Related Entries
 
-Bentham, Jeremy | law: and language | legal obligation and authority | naturalism: in legal philosophy | nature of law | nature of law: legal positivism
+[Bentham, Jeremy](../b/bentham.md) | [law: and language](../l/law-language.md) | [legal obligation and authority](../l/legal-obligation.md) | [naturalism: in legal philosophy](../l/lawphil-naturalism.md) | [nature of law](../l/lawphil-nature.md) | [nature of law: legal positivism](../l/legal-positivism.md)
 
 [^austin-1832]: Austin, John, 1832, *The Province of Jurisprudence Determined*, W. Rumble (ed.), Cambridge: Cambridge University Press, 1995.
 
@@ -183,7 +180,7 @@ Bentham, Jeremy | law: and language | legal obligation and authority | naturalis
 
 [^leiter-2007]: Leiter, Brian, 2007, *Naturalizing Jurisprudence*, Oxford: Oxford University Press.
 
-[^leiter-2021]: Leiter, Brian and Etchemendy, Matthew X., “Naturalism in Legal Philosophy,” *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/lawphil-naturalism/](https://plato.stanford.edu/archives/fall2021/entries/lawphil-naturalism/)>.
+[^leiter-2021]: Leiter, Brian and Etchemendy, Matthew X., “Naturalism in Legal Philosophy,” *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/lawphil-naturalism/](../l/lawphil-naturalism.md)>.
 
 [^lobban-1991]: Lobban, Michael, 1991, *The Common Law and English Jurisprudence 1760–1850*, Oxford: Clarendon Press.
 

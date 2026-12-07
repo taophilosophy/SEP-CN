@@ -1,4 +1,5 @@
 # Desiderius Erasmus
+
 **First published Wed Sep 27, 2017; substantive revision Fri Sep 19, 2025**
 
 *Rummel, Erika, MacPhail, Eric*
@@ -199,22 +200,18 @@ Texts not (or not yet) included in these editions:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erasmus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/erasmus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=erasmus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/erasmus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erasmus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/erasmus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=erasmus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/erasmus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nauert, Charles, “Desiderius Erasmus”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/erasmus/](https://plato.stanford.edu/archives/fall2017/entries/erasmus/)>. [This was the previous entry on Erasmus in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erasmus).]
-- “[Erasmus, Desiderius](https://iep.utm.edu/erasmus/)”, entry by Eric MacPhail in the *Internet Encyclopedia of Philosophy*.
-- [Erasmus Center for Early Modern Studies](https://www.erasmus.org/), a joint initiative of Erasmus University Rotterdam and Rotterdam City Library.
-- [Erasmus of Rotterdam Society](https://erasmussociety.org), with links to the Huygens Institute and its digitized edition of the Adages.
+* Nauert, Charles, “Desiderius Erasmus”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/erasmus/](../e/erasmus.md)>. [This was the previous entry on Erasmus in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erasmus).]
+* “[Erasmus, Desiderius](https://iep.utm.edu/erasmus/)”, entry by Eric MacPhail in the *Internet Encyclopedia of Philosophy*.
+* [Erasmus Center for Early Modern Studies](https://www.erasmus.org/), a joint initiative of Erasmus University Rotterdam and Rotterdam City Library.
+* [Erasmus of Rotterdam Society](https://erasmussociety.org), with links to the Huygens Institute and its digitized edition of the Adages.
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Aristotle, General Topics: rhetoric | Augustine of Hippo | Cicero | ethics: ancient | Ficino, Marsilio | free will | humanism: in the Renaissance | pacifism | Pico della Mirandola, Giovanni | Plato | Plotinus | Plutarch | Seneca | skepticism | skepticism: ancient | Socrates | Valla, Lorenzo
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [Augustine of Hippo](../a/augustine.md) | [Cicero](../c/cicero.md) | [ethics: ancient](../e/ethics-ancient.md) | [Ficino, Marsilio](../f/ficino.md) | [free will](../f/freewill.md) | humanism: in the Renaissance | [pacifism](../p/pacifism.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Plutarch](../p/plutarch.md) | [Seneca](../s/seneca.md) | [skepticism](../s/skepticism.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Socrates](../s/socrates.md) | [Valla, Lorenzo](../l/lorenzo-valla.md)
 
 [^for-1897]: For a repertory of individual works and their early editions, see Ferdinand Van der Haeghen, *Bibliotheca Erasmiana: Répertoire des oeuvres d’Erasme* (first published 1897, most recent reprinted Würzburg: Osthoff, 2005).
 

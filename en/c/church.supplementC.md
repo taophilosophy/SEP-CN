@@ -2,14 +2,14 @@
 
 > （《church》词条补充材料，源：plato.stanford.edu/entries/church/supplementC.html）
 
-#### Supplement to Alonzo Church
+## Supplement to Alonzo Church
 
 ## C. Applications of the Logistic Method
 
-- C.1 The Slingshot Argument
-- C.2 The Translation Argument (CTA) and Mates’ Puzzle
-- C.3 Burge’s Reply to Church on Mates’ Puzzle
-- C.4 Church on Quine’s Paradox About Modality
+* C.1 The Slingshot Argument
+* C.2 The Translation Argument (CTA) and Mates’ Puzzle
+* C.3 Burge’s Reply to Church on Mates’ Puzzle
+* C.4 Church on Quine’s Paradox About Modality
 
 ### C.1 The Slingshot Argument
 
@@ -19,7 +19,7 @@ In fact, in his 1943 review of Carnap’s (1942), Church gives a version of the 
 
 > However, if a language, in addition to certain other common properties, contains an abstraction operator “$(\lambda x)$” such that “$(\lambda x)(\ldots)$” means “the class of all $x$ such that …”, then—independently of the question whether the language is intensional or extensional—it is possible to prove that the designata of sentences of the language must be truth values rather than propositions. (1943a [BE: 260])
 
-The following is a somewhat pared down version of Church’s argument (cf. the entry on truth values):
+The following is a somewhat pared down version of Church’s argument (cf. the entry on [truth values](../t/truth-values.md)):
 
 $$ \tag{1} S $$ $$ \tag{2} \{x: x = x \amp \{ \textrm{not-}S\} = \Lambda $$ $$ \tag{3} \Lambda = \Lambda $$
 

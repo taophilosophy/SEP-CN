@@ -2,7 +2,7 @@
 
 > （《frege-logic》词条补充材料，源：plato.stanford.edu/entries/frege-logic/figdesc.html）
 
-#### Supplement to Frege’s Logic
+## Supplement to Frege’s Logic
 
 ## Descriptions for some figures in Frege’s Logic
 

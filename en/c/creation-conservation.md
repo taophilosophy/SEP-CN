@@ -1,4 +1,5 @@
 # Creation and Conservation
+
 **First published Thu Nov 9, 2017; substantive revision Tue Mar 8, 2022**
 
 *Vander Laan, David*
@@ -15,10 +16,10 @@ A large part of what is at stake in the debate is the relationship between divin
 
 It will be useful to distinguish between several theses.
 
-- The conservation thesis: The continued existence of created things depends on God’s activity.
-- The same-action thesis: God’s action of creating things is the same action as God’s conserving things.
-- The sole-source thesis: God alone brings about the continued existence of created things.
-- Occasionalism: God is the only genuine cause of any effect.
+* The conservation thesis: The continued existence of created things depends on God’s activity.
+* The same-action thesis: God’s action of creating things is the same action as God’s conserving things.
+* The sole-source thesis: God alone brings about the continued existence of created things.
+* Occasionalism: God is the only genuine cause of any effect.
 
 The conservation thesis is inconsistent with the Deistic understanding of God’s relationship to the world, on which the world’s existence and operation require no divine involvement after the world is brought into being. In a different way, the conservation thesis is inconsistent with any view that denies that created things truly persist through time. If no created thing exists for more than an instant, God may well be continuously creating, but God is not conserving what has been created. Within traditional Jewish, Christian, and Muslim theology the conservation thesis is relatively uncontroversial, in part because the thesis is apparently implied by the sacred texts. (One biblical example is Hebrews 1:3: “[The Son] is the reflection of God’s glory and the exact imprint of God’s very being, and he sustains all things by his powerful word.” One quranic example is Al-Baqarah 2:255: “His eternal power overspreads the heavens and the earth, and their upholding wearies Him not.” For a challenge to the conservation thesis, see Beaudoin 2007.)
 
@@ -82,7 +83,7 @@ Is the idea of an innate self-sustaining quality tenable? Kvanvig and McCann con
 
 ### 3.1 From secondary causation
 
-(See also Occasionalism.)
+(See also [Occasionalism](../o/occasionalism.md).)
 
 One persistent worry about the sole-source thesis has its roots in the medieval debate over whether there is secondary causation (i.e., genuine causation by created things). Suppose that created things are causes: fire really does cause water to boil, and ice really does cause it to cool. If creatures can affect future events in this way, why should they not at least help to bring about their own future existence? Why should their causal powers be limited to affecting the qualities of things without contributing to their own presence in the world? Contrapositively, if created things cannot bring about their own future existence, are they also unable to have any effect on the future?
 
@@ -150,19 +151,15 @@ The arguments surveyed above illustrate how both the historical discussion and t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=creation-conservation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/creation-conservation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=creation-conservation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/creation-conservation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=creation-conservation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/creation-conservation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=creation-conservation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/creation-conservation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Kvanvig, Jonathan and David Vander Laan, “Creation and Conservation,” *Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/creation-conservation/](https://plato.stanford.edu/archives/fall2017/entries/creation-conservation/)>. [This was the previous entry on Creation and Conservation in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=creation-conservation).]
+* Kvanvig, Jonathan and David Vander Laan, “Creation and Conservation,” *Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/creation-conservation/](../c/creation-conservation.md)>. [This was the previous entry on Creation and Conservation in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=creation-conservation).]
 
 ## Related Entries
 
-occasionalism | Suárez, Francisco
+[occasionalism](../o/occasionalism.md) | [Suárez, Francisco](../s/suarez.md)
 
 ## Notes（原文脚注）
 

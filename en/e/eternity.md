@@ -1,4 +1,5 @@
 # Eternity in Christian Thought
+
 **First published Thu Mar 22, 2018; substantive revision Thu Aug 24, 2023**
 
 *Deng, Natalja*
@@ -65,7 +66,7 @@ Anselm (c. 1033–1109) presents a view similar to that of Boethius and Augustin
 
 For Anselm, the timeless eternity of God follows from God’s being that than which nothing greater can be conceived (cf. section 6.1). In the *Proslogion*, Anselm articulates a “grammar” of the divine powers, which determines what it makes sense to say of the most perfect being, including that being’s timelessness.
 
-In the medieval period, the discussion embraces not only Christian but also Jewish and Islamic thinkers. In keeping with the sharp line drawn between the Creator and creation, Aquinas and the Jewish thinker Moses Maimonides (1131–1204) (who greatly influenced Aquinas) argue that God’s timeless eternity ought to be understood primarily in negative terms. For Aquinas, God’s timeless eternity is unending, lacking both beginning and end, and an instantaneous whole lacking succession. It is a correlate of divine simplicity (see the SEP entry on divine simplicity), and it is incapable of being defined or fully grasped by a creature. For Aquinas too, timeless eternity constitutes part of the “grammar” of talking about God. Since God is timelessly eternal it does not make any sense to ask how many years God has existed, or whether he is growing old, or what will he be doing later on in the year.
+In the medieval period, the discussion embraces not only Christian but also Jewish and Islamic thinkers. In keeping with the sharp line drawn between the Creator and creation, Aquinas and the Jewish thinker Moses Maimonides (1131–1204) (who greatly influenced Aquinas) argue that God’s timeless eternity ought to be understood primarily in negative terms. For Aquinas, God’s timeless eternity is unending, lacking both beginning and end, and an instantaneous whole lacking succession. It is a correlate of divine simplicity (see the SEP entry on [divine simplicity](../d/divine-simplicity.md)), and it is incapable of being defined or fully grasped by a creature. For Aquinas too, timeless eternity constitutes part of the “grammar” of talking about God. Since God is timelessly eternal it does not make any sense to ask how many years God has existed, or whether he is growing old, or what will he be doing later on in the year.
 
 Despite differences with Thomas Aquinas regarding the nature of God’s relation to time, Duns Scotus (c.1266–1308) seems to have upheld divine timelessness (though see Leftow 1991: 228)[^leftow-1991]. In general, it would seem that commitment to divine simplicity, widespread if not universal in the medieval period, entails a commitment to divine timelessness (Mullins 2016: Ch. 3)[^mullins-2016].
 
@@ -166,7 +167,7 @@ Unfortunately, the Zero Thesis and Leftow’s case for it are problematic. From 
 
 As before, it’s hard to see how talk of reference frames and appeals to the relativity of simultaneity can be helpful or even relevant. A reference frame is a system of physical devices such as measuring rods and clocks that allow an observer to fix the positions of events. It’s not clear how timeless eternity can be such a system. Nor is it clear how timeless eternity can, in addition, be (like) a time, simultaneity with which can be the outcome of measurements.
 
-Before turning to further elements of Leftow’s view, it is useful to pause to describe some background on the metaphysics of time (see also the SEP entries on time, John M.E. McTaggart, and being and becoming in modern physics). McTaggart distinguished between the A-series and the B-series of events. The A-series runs from the future through the present and into the past, while the B-series runs from earlier to later (McTaggart 1908)[^mctaggart-1908]. This distinction survives in the form of the contemporary opposition between the B-theory and (various versions of) the A-theory of time.
+Before turning to further elements of Leftow’s view, it is useful to pause to describe some background on the metaphysics of time (see also the SEP entries on [time](../t/time.md), [John M.E. McTaggart](../m/mctaggart.md), and [being and becoming in modern physics](../s/spacetime-bebecome.md)). McTaggart distinguished between the A-series and the B-series of events. The A-series runs from the future through the present and into the past, while the B-series runs from earlier to later (McTaggart 1908)[^mctaggart-1908]. This distinction survives in the form of the contemporary opposition between the B-theory and (various versions of) the A-theory of time.
 
 According to the B-theory (tenseless theory, block universe view), (a) all times and/or events exist and are equally real (this is known as eternalism—not to be confused with divine timelessness which has also sometimes gone by the same name); and (b) there is a complete tenseless description of temporal reality. A tenseless description is one that stays accurate, because it mentions only such things as which events happen when, and how they are temporally related to one another. So it mentions only facts about B-relations like simultaneity and succession. Call these tenseless facts. The B-theory combines eternalism with the claim that there is a complete description of temporal reality, a description of temporal reality at its most fundamental, that doesn’t mention any tensed facts, like that it’s 12:00 now.
 
@@ -186,7 +187,7 @@ According to Leftow, there can be no change in (timeless) eternity, and in etern
 
 This is relevant to the notion of Quasi-Temporal Eternality (QTE, Leftow 1991: 120–2)[^leftow-1991]. Unlike Stump & Kretzmann, Leftow holds that atemporal duration, understood as QTE, involves distinct points but not parts. These points are (at least in some sense) earlier and later than one another, but they do not stand in the relation of succession. This seemingly paradoxical claim is partly defended via appeals to the B-theory. The idea is that Boethian eternity is like an extension in B-time, and that a QTE being’s life contains earlier and later points with no succession between them. In this respect, we are told, it is like life in B-time, only without an illusion of temporal passage.
 
-There is a danger here of misinterpreting the B-theory. While the B-theory doesn’t posit temporal passage, it does posit succession. Relatedly, the traditional project of squaring our temporal experience with the B-theory is about explaining away an illusion of temporal passage, not about explaining away an illusion of temporal succession (see the entry on the temporal consciousness). Since the B-theory posits succession (a B-relation), an experience of succession is non-illusory, on the B-theory. This makes trouble for Leftow’s appeals to the B-theory. After all, Leftow holds that a QTE being’s life, in which all times are experienced at once, is what a non-illusory experience of B-time would be like (Leftow 1991: 122)[^leftow-1991]. In other words, the thought is that an experience of temporal succession is illusory, on the B-theory.
+There is a danger here of misinterpreting the B-theory. While the B-theory doesn’t posit temporal passage, it does posit succession. Relatedly, the traditional project of squaring our temporal experience with the B-theory is about explaining away an illusion of temporal passage, not about explaining away an illusion of temporal succession (see the entry on the [temporal consciousness](../c/consciousness-temporal.md)). Since the B-theory posits succession (a B-relation), an experience of succession is non-illusory, on the B-theory. This makes trouble for Leftow’s appeals to the B-theory. After all, Leftow holds that a QTE being’s life, in which all times are experienced at once, is what a non-illusory experience of B-time would be like (Leftow 1991: 122)[^leftow-1991]. In other words, the thought is that an experience of temporal succession is illusory, on the B-theory.
 
 Leftow also suggests that the sense in which QTE involves earlier and later points is not a temporal one, but a logical one. However, logical priority is not temporal priority, nor is it relevantly like temporal priority (Rogers 1994: 11)[^rogers-1994].
 
@@ -196,7 +197,7 @@ A more recent idea is that of a typically temporal property (TTP). A property is
 
 In recent times, there has been a notable shift away from divine timelessness. There are many different kinds of views that fall under the heading of divine temporality; many of these could also be classified as “intermediate” views. As in 4.1, the list is of course far from exhaustive.
 
-Note that while Open Theism has been part of the shift away from divine timelessness, the position arises specifically in relation to the topic of divine foreknowledge. Open Theism says that God does not know which choices we will freely make in the future, because there is nothing yet to be known; here, free choice is understood along libertarian lines and the future is taken to be genuinely open in some metaphysically significant sense. For more on Open Theism, see Pinnock et al. 1994, Zimmerman 2010, Rice 2020, Rissler (Other Internet Resources), and the SEP entry on divine foreknowledge.
+Note that while Open Theism has been part of the shift away from divine timelessness, the position arises specifically in relation to the topic of divine foreknowledge. Open Theism says that God does not know which choices we will freely make in the future, because there is nothing yet to be known; here, free choice is understood along libertarian lines and the future is taken to be genuinely open in some metaphysically significant sense. For more on Open Theism, see Pinnock et al. 1994, Zimmerman 2010, Rice 2020, Rissler (Other Internet Resources), and the SEP entry on [divine foreknowledge](../f/free-will-foreknowledge.md).
 
 #### 4.2.1 Pure Temporalism
 
@@ -240,8 +241,8 @@ Richard Swinburne originally defends timelessness (Swinburne 1965)[^swinburne-19
 
 Further Reading:
 
-- Defenses of Divine Timelessness: Helm 1988, 2001; Yates 1990; Rogers 2000, 2007; Dolezal 2017; Duby 2022.
-- Defenses of Divine Temporality: Lucas 1973, 1989; Wolterstorff 1975, 2000a,b, 2001; Hasker 1989, 2002; Zimmerman 2002; DeWeese 2002, 2004; Mullins 2016.
+* Defenses of Divine Timelessness: Helm 1988, 2001; Yates 1990; Rogers 2000, 2007; Dolezal 2017; Duby 2022.
+* Defenses of Divine Temporality: Lucas 1973, 1989; Wolterstorff 1975, 2000a,b, 2001; Hasker 1989, 2002; Zimmerman 2002; DeWeese 2002, 2004; Mullins 2016.
 
 ## 5. Arguments against Divine Timelessness
 
@@ -385,7 +386,7 @@ Why think that temporal existence is less perfect than timeless existence? Note 
 
 But then again, God is no ordinary temporal being. The defender of temporality can reply that while God’s life has temporal features, in that God experiences succession, God’s temporal experience is otherwise very much unlike ours (Mullins 2014)[^mullins-2014]. For example, God is omniscient, so God forgets no part of the past and already knows all about the future. It’s true that experiencing succession means experiencing things one at a time. But, the defender of temporality might add, this very feature is necessary for, e.g., the ability to enjoy music, which is good and therefore something the most perfect being would have.
 
-There are more indirect ways of arguing from perfection to timelessness. For example, suppose that the most perfect mode of existence involves immutability, and that immutability requires timelessness. Or suppose that perfection requires divine simplicity, and that simplicity requires timelessness (for more, see the SEP entries on divine simplicity and immutability).
+There are more indirect ways of arguing from perfection to timelessness. For example, suppose that the most perfect mode of existence involves immutability, and that immutability requires timelessness. Or suppose that perfection requires divine simplicity, and that simplicity requires timelessness (for more, see the SEP entries on [divine simplicity](../d/divine-simplicity.md) and [immutability](../i/immutability.md)).
 
 ### 6.2 Arguments from Divine Foreknowledge
 
@@ -395,7 +396,7 @@ Another line of thought is that while God is omniscient, and therefore knows all
 
 Here is this line of thought in more detail. First consider an argument for theological fatalism, the view that divine foreknowledge and freedom are incompatible (Pike 1965; Murray & Rea 2008: Ch. 2)[^murray-2008][^pike-1965]. God is omniscient. So God knows all that is true and believes nothing false. Now consider the proposition *p* that you will read this section 1,000 years hence. Suppose *p* was true 1,000 years ago. Then God believed *p* then. And you never had a choice about whether God believed *p* 1,000 years ago. Nor have you ever had a choice about anything that follows from God’s believing *p* 1,000 years ago, including that you read this section today. So you never had a choice about whether you read this section today, which means you’re not doing it freely.
 
-One proposed solution is to deny that *p* was true 1,000 years ago. (Aristotle responds in this way to a similar, non-theological argument for logical fatalism.) For more on this solution, see the SEP entries on foreknowledge and free will and fatalism.
+One proposed solution is to deny that *p* was true 1,000 years ago. (Aristotle responds in this way to a similar, non-theological argument for logical fatalism.) For more on this solution, see the SEP entries on [foreknowledge and free will](../f/free-will-foreknowledge.md) and [fatalism](../f/fatalism.md).
 
 A defender of divine timelessness may attempt another solution (inspired by Boethius). God is not located in time, so God does not know or believe things at times. So it is not the case that God believed *p* 1,000 years ago. Rather, all temporal events are before God’s mind “at once”, or in an atemporal present. However, some argue that a similar problem still arises (Zagzebski 1991: Ch. 2)[^zagzebski-1991].
 
@@ -417,7 +418,7 @@ As another example, consider the view that time does not exist, for example as a
 
 The view that time is unreal was also argued for by Kurt Gödel on the basis of general relativistic considerations (Gödel 1949)[^gödel-1949]. Gödel’s starting point is his discovery of solutions to Einstein’s Field Equations that permit the existence of closed timelike curves. Such spacetimes, he argues, do not contain a temporal dimension, since time only exists if there is genuine passage of time, and there cannot be genuine passage of time in such worlds. This in turn suggests that time does not pass, and thus does not exist, in the actual world either (for more on the argument see Savitt 1994; Dorato 2002; Yourgrau 2005)[^dorato-2002][^savitt-1994][^yourgrau-2005].
 
-More recently, some physicists and philosophers of physics working on approaches to quantum gravity have entertained the view that spacetime may not be fundamental (see the SEP entry on quantum gravity). Of course, whether the concept of atemporality applies in this context depends on how the claim that spacetime is not fundamental is best understood.
+More recently, some physicists and philosophers of physics working on approaches to quantum gravity have entertained the view that spacetime may not be fundamental (see the SEP entry on [quantum gravity](../q/quantum-gravity.md)). Of course, whether the concept of atemporality applies in this context depends on how the claim that spacetime is not fundamental is best understood.
 
 ## References（引用注释）
 
@@ -425,22 +426,18 @@ More recently, some physicists and philosophers of physics working on approaches
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=eternity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/eternity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=eternity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/eternity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=eternity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/eternity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=eternity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/eternity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Ganssle, Gregory, “[God and Time](https://www.iep.utm.edu/god-time/)”, entry in the *Internet Encyclopedia of Philosophy*.
-- Helm, Paul, “Eternity,” *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/eternity/](https://plato.stanford.edu/archives/spr2018/entries/eternity/)>. [This was the previous entry, under a less specific title, in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=eternity).]
-- Oppy, Graham, 1998, “[Some Emendations to Leftow’s Arguments about Time and Eternity](https://infidels.org/library/modern/graham_oppy/leftow.html)”, paper available on The Secular Web. (A revised version is incorporated into Oppy 2014.)[^oppy-2014]
-- Rissler, James, “[Open Theism](https://iep.utm.edu/o-theism/)”, entry in the *Internet Encyclopedia of Philosophy*.
+* Ganssle, Gregory, “[God and Time](https://www.iep.utm.edu/god-time/)”, entry in the *Internet Encyclopedia of Philosophy*.
+* Helm, Paul, “Eternity,” *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/eternity/](../e/eternity.md)>. [This was the previous entry, under a less specific title, in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=eternity).]
+* Oppy, Graham, 1998, “[Some Emendations to Leftow’s Arguments about Time and Eternity](https://infidels.org/library/modern/graham_oppy/leftow.html)”, paper available on The Secular Web. (A revised version is incorporated into Oppy 2014.)[^oppy-2014]
+* Rissler, James, “[Open Theism](https://iep.utm.edu/o-theism/)”, entry in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Aquinas, Thomas | Augustine of Hippo | Boethius, Anicius Manlius Severinus | consciousness: temporal | Duns Scotus, John | fatalism | free will: divine foreknowledge and | immutability | McTaggart, John M. E. | quantum theory: quantum gravity | simplicity: divine | space and time: being and becoming in modern physics | time
+[Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [consciousness: temporal](../c/consciousness-temporal.md) | [Duns Scotus, John](../d/duns-scotus.md) | [fatalism](../f/fatalism.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [immutability](../i/immutability.md) | [McTaggart, John M. E.](../m/mctaggart.md) | [quantum theory: quantum gravity](../q/quantum-gravity.md) | [simplicity: divine](../d/divine-simplicity.md) | [space and time: being and becoming in modern physics](../s/spacetime-bebecome.md) | [time](../t/time.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # The Epistemology of Visual Thinking in Mathematics
+
 **First published Fri Oct 2, 2015; substantive revision Wed Feb 19, 2020**
 
 *Giaquinto, Marcus*
@@ -9,7 +10,7 @@ Visual thinking is widespread in mathematical practice, and has diverse cognitiv
 
 Visual thinking is a feature of mathematical practice across many subject areas and at many levels. It is so pervasive that the question naturally arises: does visual thinking in mathematics have any epistemically significant roles? A positive answer begets further questions. Can we rationally arrive at a belief with the generality and necessity characteristic of mathematical theorems by attending to specific diagrams or images? If visual thinking contributes to warrant for believing a mathematical conclusion, must the outcome be an empirical belief? How, if at all can visual thinking contribute to understanding abstract mathematical subject matter?
 
-Visual thinking includes thinking with external visual representations (e.g., diagrams, symbol arrays, kinematic computer images) *and* thinking with internal visual imagery; often the two are used in combination, as when we are required to visually imagine a certain spatial transformation of an object represented by a diagram on paper or on screen. Almost always (and perhaps always) visual thinking in mathematics is used in conjunction with non-visual thinking. Possible epistemic roles include contributions to evidence, proof, discovery, understanding and grasp of concepts. The kinds and the uses of visual thinking in mathematics are numerous and diverse. This entry will deal with some of the topics in this area that have received attention and omit others. Among the omissions is the possible explanatory role of visual representations in mathematics. The topic of explanation within pure mathematics is tricky and best dealt with separately; for this an excellent starting place is the entry on explanation in mathematics (Mancosu 2011)[^mancosu-2011]. Two other omissions are the development of logic diagrams (Euler, Venn, Pierce and Shin) and the nature and use of geometric diagrams in Euclid’s *Elements*, both of which are well treated in the entry diagrams (Shin et al. 2013)[^shin-2013]. The focus here is on visual thinking generally, which includes thinking with symbol arrays as well as with diagrams; there will be no attempt here to formulate a criterion for distinguishing between symbolic and diagrammatic thinking. However, the use of visual thinking in proving and in various kinds of discovery will be covered in what follows. Discussions of some related questions and some studies of historical cases not considered here are to be found in the collection *Diagrams in Mathematics: History and Philosophy* (Mumma and Panza 2012)[^mumma-2012].
+Visual thinking includes thinking with external visual representations (e.g., diagrams, symbol arrays, kinematic computer images) *and* thinking with internal visual imagery; often the two are used in combination, as when we are required to visually imagine a certain spatial transformation of an object represented by a diagram on paper or on screen. Almost always (and perhaps always) visual thinking in mathematics is used in conjunction with non-visual thinking. Possible epistemic roles include contributions to evidence, proof, discovery, understanding and grasp of concepts. The kinds and the uses of visual thinking in mathematics are numerous and diverse. This entry will deal with some of the topics in this area that have received attention and omit others. Among the omissions is the possible explanatory role of visual representations in mathematics. The topic of explanation within pure mathematics is tricky and best dealt with separately; for this an excellent starting place is the entry on [explanation in mathematics](../m/mathematics-explanation.md) (Mancosu 2011)[^mancosu-2011]. Two other omissions are the development of logic diagrams (Euler, Venn, Pierce and Shin) and the nature and use of geometric diagrams in Euclid’s *Elements*, both of which are well treated in the entry [diagrams](../d/diagrams.md) (Shin et al. 2013)[^shin-2013]. The focus here is on visual thinking generally, which includes thinking with symbol arrays as well as with diagrams; there will be no attempt here to formulate a criterion for distinguishing between symbolic and diagrammatic thinking. However, the use of visual thinking in proving and in various kinds of discovery will be covered in what follows. Discussions of some related questions and some studies of historical cases not considered here are to be found in the collection *Diagrams in Mathematics: History and Philosophy* (Mumma and Panza 2012)[^mumma-2012].
 
 ## 2. Historical Background
 
@@ -39,9 +40,9 @@ Once individuation of proofs has been settled, we can distinguish between replac
 
 It is uncontentious that the visual thinking involved in symbol manipulations, for example in following the “algebraic” steps of proofs of basic lemmas about groups, can be essential, that is neither superfluous nor replaceable. The worry is about thinking visually with diagrams, where “diagram” is used widely to include all non-symbolic visual representations. Let us agree that there can be superfluous diagrammatic thinking in thinking through a proof. This leaves several possibilities.
 
-- (a) All diagrammatic thinking in a process of thinking through a proof is superfluous.
-- (b)Not all diagrammatic thinking in a process of thinking through a proof is superfluous; but if not superfluous it will be replaceable by non-diagrammatic thinking.
-- (c)Some diagrammatic thinking in a process of thinking through a proof is neither superfluous nor replaceable by non-diagrammatic thinking.
+* (a) All diagrammatic thinking in a process of thinking through a proof is superfluous.
+* (b)Not all diagrammatic thinking in a process of thinking through a proof is superfluous; but if not superfluous it will be replaceable by non-diagrammatic thinking.
+* (c)Some diagrammatic thinking in a process of thinking through a proof is neither superfluous nor replaceable by non-diagrammatic thinking.
 
 ### 3.1 The reliability question
 
@@ -163,10 +164,10 @@ Bolzano’s diagram-free proof of the IVT is an argument from what later became 
 
 That assumption is challenged by Giaquinto (2011)[^giaquinto-2011]. Once we distinguish graphical concepts from associated analytic concepts, the underlying argument from the diagram is essentially this.
 
-- 1. Any function $f$ which is $\varepsilon\textrm{-}\delta$ continuous on $[a, b]$ with $f (a) < 0 < f (b)$ has a visually continuous graphical curve from below the horizontal line representing the $x$-axis to above.
-- 2. Any visually continuous graphical curve from below a horizontal line to above it meets the line at a crossing point.
-- 3. Any function whose graphical curve meets the line representing the $x$-axis at a crossing point has a zero value.
-- 4. So, any $\varepsilon\textrm{-}\delta$ continuous function $f$ on $[a, b]$ with $f (a) < 0< f (b)$ has a zero value.
+* 1\. Any function $f$ which is $\varepsilon\textrm{-}\delta$ continuous on $[a, b]$ with $f (a) < 0 < f (b)$ has a visually continuous graphical curve from below the horizontal line representing the $x$-axis to above.
+* 2\. Any visually continuous graphical curve from below a horizontal line to above it meets the line at a crossing point.
+* 3\. Any function whose graphical curve meets the line representing the $x$-axis at a crossing point has a zero value.
+* 4\. So, any $\varepsilon\textrm{-}\delta$ continuous function $f$ on $[a, b]$ with $f (a) < 0< f (b)$ has a zero value.
 
 What is inferred from the diagram is premiss 2. Premisses 1 and 3 are assumptions linking analytical with graphical conditions. These linking assumptions are disputed. With regard to premiss 1 Giaquinto (2011)[^giaquinto-2011] argues that there are functions on the reals which meet the antecedent condition but do not have graphical curves, such as continuous but nowhere differentiable functions and functions which oscillate with unbounded frequency e.g., $f(x) = x \cdot\sin(1/x)$ for non-zero $x$ in $[-1, 1]$ and $f(0) = 0$.
 
@@ -180,9 +181,9 @@ If there are theorems of analysis provable with diagrams we do not yet have a ma
 
 Though philosophical discussion of visual thinking in mathematics has concentrated on its role in proof, visual thinking may be more valuable for discovery than proof. Three kinds of discovery important in mathematical practice are these:
 
-- (1)propositional discovery (discovering, of a proposition, that it is true),
-- (2)discovering a proof strategy (or more loosely, getting the idea for a proof of a proposition), and
-- (3)discovering a property or kind of mathematical entity.
+* (1)propositional discovery (discovering, of a proposition, that it is true),
+* (2)discovering a proof strategy (or more loosely, getting the idea for a proof of a proposition), and
+* (3)discovering a property or kind of mathematical entity.
 
 In the following subsections visual discovery of these kinds will be discussed and illustrated.
 
@@ -302,8 +303,8 @@ This condition is equivalent to the condition that each side of $T$ lies within 
 
 The definition of thin triangles is sufficiently general to apply to any geodesic space and allows a generalisation of the concept of hyperbolicity beyond its original context:
 
-- A geodesic space is *hyperbolic* iff for some δ all its triangles are δ-thin.
-- A group is *hyperbolic* iff it has a Cayley graph quasi-isometric to a hyperbolic geodesic space.
+* A geodesic space is *hyperbolic* iff for some δ all its triangles are δ-thin.
+* A group is *hyperbolic* iff it has a Cayley graph quasi-isometric to a hyperbolic geodesic space.
 
 The class of hyperbolic groups is large and includes important subkinds, such as finite groups, free groups and the fundamental groups of surfaces of genus $\ge 2$. Some striking theorems have been proved for them. For example, for every hyperbolic group the word problem is solvable, and every hyperbolic group has a finite presentation. So we can reasonably conclude that the discovery of this mathematical kind, the hyperbolic groups, has been fruitful.
 
@@ -483,21 +484,17 @@ Visual thinking may contribute to understanding in more than one way. Visual ill
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-visual-thinking). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-visual-thinking/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-visual-thinking&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/epistemology-visual-thinking/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-visual-thinking" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-visual-thinking/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-visual-thinking&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/epistemology-visual-thinking/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bernazzani, D., 2005, [Soroban Abacus Handbook](https://www.sliderulemuseum.com/Abaci/THE_ABACUS_HANDBOOK.pdf).
-- Fernandes, L. 2015 [The Abacus: A brief history.](https://www.ee.ryerson.ca/~elf/abacus/history.html).
-- Lauda, A., 2005, [Frobenius algebras and planar open string topological field theories](https://arxiv.org/abs/math/0508349), at arXiv.org.
+* Bernazzani, D., 2005, [Soroban Abacus Handbook](https://www.sliderulemuseum.com/Abaci/THE_ABACUS_HANDBOOK.pdf).
+* Fernandes, L. 2015 [The Abacus: A brief history.](https://www.ee.ryerson.ca/~elf/abacus/history.html).
+* Lauda, A., 2005, [Frobenius algebras and planar open string topological field theories](https://arxiv.org/abs/math/0508349), at arXiv.org.
 
 ## Related Entries
 
-*a priori* justification and knowledge | Bolzano, Bernard | Dedekind, Richard: contributions to the foundations of mathematics | diagrams: and diagrammatical reasoning | mathematical: explanation | proof theory | quantifiers and quantification | Weyl, Hermann
+[*a priori* justification and knowledge](../a/apriori.md) | [Bolzano, Bernard](../b/bolzano.md) | [Dedekind, Richard: contributions to the foundations of mathematics](../d/dedekind-foundations.md) | [diagrams: and diagrammatical reasoning](../d/diagrams.md) | [mathematical: explanation](../m/mathematics-explanation.md) | [proof theory](../p/proof-theory.md) | [quantifiers and quantification](../q/quantification.md) | [Weyl, Hermann](../w/weyl.md)
 
 ## Notes（原文脚注）
 
@@ -583,7 +580,7 @@ Visual thinking may contribute to understanding in more than one way. Visual ill
 
 [^mancosu-2005]: Mancosu, P., 2005, “Visualization in Logic and Mathematics”, in P. Mancosu, K. Jørgensen and S. Pedersen (eds), *Visualization, Explanation and Reasoning Styles in Mathematics*, Dordrecht: Springer.
 
-[^mancosu-2011]: –––, 2011, “Explanation in Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2011/entries/mathematics-explanation/](https://plato.stanford.edu/archives/sum2011/entries/mathematics-explanation/)>.
+[^mancosu-2011]: –––, 2011, “Explanation in Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2011/entries/mathematics-explanation/](../m/mathematics-explanation.md)>.
 
 [^maxwell-1959]: Maxwell, E., 1959, *Fallacies in Mathematics*, Cambridge University Press.
 
@@ -605,7 +602,7 @@ Visual thinking may contribute to understanding in more than one way. Visual ill
 
 [^russell-1901]: Russell, B., 1901, “Recent Work on the Principles of Mathematics”, *International Monthly*, 4: 83–101. Reprinted as “Mathematics and the Metaphysicians” in *Mysticism and Logic*, London: George Allen and Unwin 1918.
 
-[^shin-2013]: Shin, Sun-Joo, Oliver Lemon, and John Mumma, 2013, “Diagrams”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/diagrams/](https://plato.stanford.edu/archives/fall2013/entries/diagrams/)>.
+[^shin-2013]: Shin, Sun-Joo, Oliver Lemon, and John Mumma, 2013, “Diagrams”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/diagrams/](../d/diagrams.md)>.
 
 [^starikova-2012]: Starikova, I., 2012, “From Practice to New Concepts: Geometric Properties of Groups”, *Philosophia Scientiae*, 16(1): 129–151.
 

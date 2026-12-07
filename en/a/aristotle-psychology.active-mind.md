@@ -2,7 +2,7 @@
 
 > （《aristotle-psychology》词条补充材料，源：plato.stanford.edu/entries/aristotle-psychology/active-mind.html）
 
-#### Supplement to Aristotle’s Psychology
+## Supplement to Aristotle’s Psychology
 
 ## G. The Active Mind of *De Anima* iii 5
 
@@ -32,20 +32,19 @@ To give some sense of the complexities involved in interpreting these few lines:
 
 That allowed, most scholars will accept at least the following characterizations of *De Anima* iii 5, even as they differ about their proper interpretations:
 
-- Aristotle introduces a division into mind (*nous*) which he maintains is present generally in nature, between the active and the passive (*DA* 430a10–14).
-- The active mind is compared to a craft, while the passive mind is likened to matter (*DA* 430a12–13).
-- The active mind is compared to light, which in a certain way makes colours that exist in potentiality exist in actuality (*DA* 430a16–17).
-- Having been separated, the active mind alone is deathless and everlasting (*DA* 430a23–24).
-- Passive mind, by contrast, is perishable (*DA* 430a24–25).
-- Because the active mind is unaffected, we are not in a position to remember—something or other at some time or other. Unfortunately Aristotle does not specify what exactly we cannot remember or when (*DA* 430a23–24).
-- Without this (*this* = either the passive mind or the active mind), nothing thinks—or one thinks nothing (*DA* 430a25).
+* Aristotle introduces a division into mind (*nous*) which he maintains is present generally in nature, between the active and the passive (*DA* 430a10–14).
+* The active mind is compared to a craft, while the passive mind is likened to matter (*DA* 430a12–13).
+* The active mind is compared to light, which in a certain way makes colours that exist in potentiality exist in actuality (*DA* 430a16–17).
+* Having been separated, the active mind alone is deathless and everlasting (*DA* 430a23–24).
+* Passive mind, by contrast, is perishable (*DA* 430a24–25).
+* Because the active mind is unaffected, we are not in a position to remember—something or other at some time or other. Unfortunately Aristotle does not specify what exactly we cannot remember or when (*DA* 430a23–24).
+* Without this (*this* = either the passive mind or the active mind), nothing thinks—or one thinks nothing (*DA* 430a25).
 
 To the degree that there is agreement about these general claims, there is commensurate disagreement about how each is to be understood and developed.
 
 The ambiguity of the last claim provides a useful illustration of the sorts of difficulties we encounter when we approach *De Anima* iii 5 for careful study: in the phrase (‘without this nothing thinks,’ or ‘without this *x* thinks nothing’; *aneu toutou outhen noei*; 430a25), one cannot even be sure about the intended referent of the demonstrative ‘*this’* (*touto*) or about whether ‘nothing’ (*outhen*) is the subject or object of ‘thinks’ (*noei*). Thus, depending upon how it is construed, Aristotle’s Greek can be understood in at least four different ways: (i) without the active mind, nothing thinks; (ii) without the active mind, the passive mind thinks nothing; (iii) without the passive mind, nothing thinks; and (iv) without the passive mind, the active mind thinks nothing. These possibilities are not idle: we find different commentators understanding Aristotle’s text in these markedly different ways.[^note-10] Each interpretation seems justifiable in its own terms, and so none is indisputably to be preferred over its competitors, at least not on narrowly linguistic grounds. Interpretive questions thus begin without firm textual data. What holds for this single phrase iterates through the entire chapter.
 
 Consequently, although some progress is to be made by minute philological analysis of *De Anima* iii 5, the text as it stands leaves unanswered many of the questions with which we began. Evidently, if genuine progress is to be made regarding the final purport of Aristotle’s doctrine of the active mind, it will be achieved by investigating *De Anima* iii 5 holistically, by ascertaining, that is, how various hypotheses concerning its possible claims and their likely significance integrate with other, comparatively settled doctrines in Aristotelian psychology and metaphysics.
-
 
 ## Notes（原文脚注，引自主文）
 

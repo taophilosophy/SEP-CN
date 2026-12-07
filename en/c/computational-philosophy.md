@@ -1,4 +1,5 @@
 # Computational Philosophy
+
 **First published Mon Mar 16, 2020; substantive revision Mon May 13, 2024**
 
 *Grim, Patrick, Singer, Daniel*
@@ -74,7 +75,7 @@ The topic of polarization is anticipated in an earlier tradition of cellular aut
 100 agents are arranged on a $10 \times 10$ lattice such as that illustrated in Figure 3. Each agent is connected to four others: top, bottom, left, and right. The exceptions are those at the edges or corners of the array, connected to only three and two neighbors, respectively. Agents in the model have multiple cultural “features”, each of which carries one of multiple possible “traits”. One can think of the features as categorical variables and the traits as options or values within each category. For example, the first feature might represent culinary tradition, the second one the style of dress, the third music, and so on. In the base configuration an agent’s “culture” is defined by five features $(F = 5)$ each having one of 10 traits $(q =10),$ numbered 0 through 9. Agent *x* might have $\langle 8, 7, 2, 5, 4\rangle$ as a cultural signature while agent *y* is characterized $\langle 1, 4, 4, 8, 4\rangle$. Agents are fixed in their lattice location and hence their interaction partners. Agent interaction and imitation rates are determined by neighbor similarity, where similarity is measured as the percentage of feature positions that carry identical traits. With five features, if a pair of agents share exactly one such element they are 20% similar; if two elements match then they are 40% similar, and so forth. In the example just given, agents *x* and *y* and have a similarity of 20% because they share only one feature.
 
 | 41846 | 09617 | 06227 | 73975 | 78196 | 98865 | 67856 | 39579 | 46292 | 39070 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
 | 95667 | 34557 | 85463 | 49129 | 83446 | 31042 | 78640 | 70518 | 61745 | 96211 |
 | 47298 | 86948 | 54261 | 75923 | 02665 | 97330 | 67790 | 69719 | 45520 | 37354 |
 | 09575 | 72785 | 94991 | 70805 | 04952 | 52299 | 99741 | 12929 | 18932 | 81593 |
@@ -273,11 +274,7 @@ Hobbes’ *Leviathan* can be read as asking, with Sidgwick, how cooperation can 
 
 Game theory has been a major tool in many of the philosophical considerations of cooperation, extended with computational methodologies. Here the primary example is the Prisoner’s Dilemma, a strategic interaction between two agents with a payoff matrix in which joint cooperation gets a higher payoff than joint defection, but the highest payoff goes to a player who defects when the other player cooperates (see esp. Kuhn 1997 [2019])[^kuhn-1997]. Formally, the Prisoner’s Dilemma requires the value DC for defection against cooperation to be higher than CC for joint cooperation, with CC higher than the payoff CD for cooperation against defection. In order to avoid an advantage to alternating trade-offs, CC should also be higher than $(\textrm{CD} + \textrm{DC}) / 2.$ A simple set of values that fits those requirements is shown in the matrix in Figure 14.
 
-|   | **Player A** |   |   |
-| --- | --- | --- | --- |
-| *Cooperate* | *Defect* |   |   |
-| **Player B** | *Cooperate* | 3,3 | 0,5 |
-| *Defect* | 5,0 | 1,1 |   |
+<table> <tbody> <tr> <td colspan="2" rowspan="2" style="border-left:0px; border-top:0px">&nbsp;</td> <td colspan="2"><strong>Player A</strong></td> </tr> <tr> <td><em>Cooperate</em></td> <td><em>Defect</em></td> </tr> <tr> <td rowspan="2"><strong>Player B</strong></td> <td><em>Cooperate</em></td> <td>3,3</td> <td>0,5</td> </tr> <tr> <td><em>Defect</em></td> <td>5,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 14:* A Prisoner’s Dilemma payoff matrix
 
@@ -290,13 +287,13 @@ In the iterated Prisoner’s Dilemma, players repeat their interactions, either 
 A simple set of eight “reactive” strategies, in which a player acts solely on the basis of the opponent’s previous move, is shown in Figure 15. Coded with “1” for cooperate and “0” for defect and three places representing first move *i*, response to cooperation on the other side *c*, and response to defection on the other side *d*, these give us 8 strategies that include all defect, all cooperate, tit for tat as well as several other variations.
 
 | *i* | *c* | *d* | *reactive strategy* |
-| --- | --- | --- | --- |
+| --- | --- | --- | ------------------- |
 | 0 | 0 | 0 | All Defect |
-| 0 | 0 | 1 |   |
+| 0 | 0 | 1 | |
 | 0 | 1 | 0 | Suspicious Tit for Tat |
 | 0 | 1 | 1 | Suspicious All Cooperate |
 | 1 | 0 | 0 | Deceptive All Defect |
-| 1 | 0 | 1 |   |
+| 1 | 0 | 1 | |
 | 1 | 1 | 0 | Tit for Tat |
 | 1 | 1 | 1 | All Cooperate |
 
@@ -438,11 +435,11 @@ Work in metaphysics employing theorem-provers continues. Here of particular note
 
 ### 3.6 Artificial Intelligence and Philosophy of Mind
 
-The Dartmouth conference of 1956 is standardly taken as marking the inception of both the field and the term “[artificial intelligence](https://plato.stanford.edu/entries/artificial-intelligence/)” (AI). There were, however, two distinct trajectories apparent in that conference. Some of the participants took as their goal to be the development of intelligent or thinking machines, with perhaps an understanding of human processing as a begrudging means to that end. Others took their goal to be a philosophical and psychological understanding of human processing, with the development of machines a means to that end. Those in the first group were quick to exploit linear programming: what came to be known as “GOFAI”, or “good old-fashioned artificial intelligence”. Those in the second group rejoiced when connectionist and neural net architectures came to maturity several decades later, promising models directly built on and perhaps reflective of mechanisms in the human brain (Churchland 1995)[^churchland-1995].
+The Dartmouth conference of 1956 is standardly taken as marking the inception of both the field and the term “[artificial intelligence](../a/artificial-intelligence.md)” (AI). There were, however, two distinct trajectories apparent in that conference. Some of the participants took as their goal to be the development of intelligent or thinking machines, with perhaps an understanding of human processing as a begrudging means to that end. Others took their goal to be a philosophical and psychological understanding of human processing, with the development of machines a means to that end. Those in the first group were quick to exploit linear programming: what came to be known as “GOFAI”, or “good old-fashioned artificial intelligence”. Those in the second group rejoiced when connectionist and neural net architectures came to maturity several decades later, promising models directly built on and perhaps reflective of mechanisms in the human brain (Churchland 1995)[^churchland-1995].
 
 Attempts to understand perception, conceptualization, belief change, and intelligence are all part of philosophy of mind. The use of computational models toward that end—the second strand above—thus comes close to computational philosophy of mind. Daniel Dennett has come close to saying that AI *is* philosophy of mind: “a most abstract inquiry into the possibility of intelligence or knowledge” (Dennett 1979: 60; Bringsjord & Govindarajulu 2018 [2019])[^bringsjord-2018][^dennett-1979].
 
-The bulk of AI research remains strongly oriented toward producing effective and profitable information processing, whether or not the result offers philosophical understanding. So it is perhaps better not to identify AI with philosophy of mind, though AI has often been guided by philosophical conceptions and aspects of AI have proven fruitful for philosophical exploration. Philosophy *of* AI (including the ethics of AI) and philosophy of mind *inspired by* and *in response* to AI, which are not the topic here, have both been far more common than philosophy of mind developed with the techniques of AI.
+The bulk of AI research remains strongly oriented toward producing effective and profitable information processing, whether or not the result offers philosophical understanding. So it is perhaps better not to identify AI with philosophy of mind, though AI has often been guided by philosophical conceptions and aspects of AI have proven fruitful for philosophical exploration. Philosophy *of* AI (including the [ethics of AI](../e/ethics-ai.md)) and philosophy of mind *inspired by* and *in response* to AI, which are not the topic here, have both been far more common than philosophy of mind developed with the techniques of AI.
 
 One example of a program in artificial intelligence that was explicitly conceived in philosophical terms and designed for philosophical ends was the OSCAR project, developed by John Pollock but cut short by his death (Pollock 1989, 1995, 2006)[^pollock-1989][^pollock-1995][^pollock-2006]. The goal of OSCAR was construction of a computational agent: an “artificial intellect”. At the core of OSCAR was implementation of a theory of rationality. Pollock was explicit regarding the intersection of AI and philosophy of mind in that project:
 
@@ -500,11 +497,7 @@ Dissolving these disciplinary boundaries may itself be a good in some respects. 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computational-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/computational-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=computational-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/computational-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computational-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/computational-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=computational-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/computational-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -522,31 +515,31 @@ Just as philosophical methodology is diverse, so too are the computational tools
 
 Below is a list of the example computational models mentioned above. Each model can be run on Netlogoweb in your browser. Alternatively, any of the models can be downloaded and run on Netlogo desktop by clicking on “Export: Netlogo” in the top right of the model screen.
 
-- [Interactive simulation of the Hegselmann and Krause bounded confidence model](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Bounded%20Confidence%20from%20Netlogo%20Community.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. Near the top right corner, you can change the display to show the history of the histogram of opinions over time or show the trajectories through time of individual agents. For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of Axelrod’s Polarization Model](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Dissemination%20of%20Culture.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. Each “patch” in the display represents one person. Where there are dark black lines between people, the people share no traits. The line gets lighter as they share more traits. This model runs quite slowly in web browsers, so try speeding it up by manually pulling the “model speed” slider to the right. For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of Zollman’s Networked-Researchers Model](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Zollman%20Bandit%20Model.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. In this model (a simplified version of the model discussed in Zollman 2007)[^zollman-2007], agents play a bandit problem (like a slot machine with two arms that have different probabilities of paying off). They usually play the arm they think it most profitable, except that they deviate with a small chance to make sure they aren’t missing something better on the other arm. The model allows agents to share information either in a ring or in a complete network. For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of Grim and Singer’s networked agents on an epistemic landscape](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Grim%20and%20Singer%20Epistemic%20Networks%20Simplified.nlogo). To start the model, click “setup” and then “go”. To restart the model, unclick “go” if the model is still running and then click “setup” again. Initially, agents are assigned random beliefs (locations on the x-axis of the epistemic landscape). On each round the imitate their highest-performing network-neighbor by moving toward their belief with a certain speed and uncertainty about their neighbor’s view. The model allows simulation of many different kinds of networks and landscapes. For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of Weisberg and Muldoon’s model of agents on an epistemic landscape](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Weisberg%20Muldoon%20Landscape.nlogo). To start the model, click “setup” and then “go”. To restart the model, unclick “go” if the model is still running and then click “setup” again. Initially, mavericks and followers are dropped on parts of the landscape that aren’t on the “hills”. Both kinds of agents then use their own method for hill climbing. As mentioned above, Alexander et al. (2015) argue that there’s a technical problem with the original model. This simulation includes a toggle between the original model and a critic’s preferred version of it. For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of the Hong and Page model of group deliberation](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Hong%20Page%20Diversity%20Model.nlogo). To setup the model, which includes setting up the landscape and the two groups (random group and group of highest-performers), click “setup”. Note: Setup may be slow, since it tests all possible heuristics (unless quick-setup-experts is activated). Clicking “go” then calculates the scores of the two groups. This simulation extends Hong and Page’s original model to allow for landscape smoothing (instead of the original random landscape). It also includes a “tournament” group dynamics that is different from the group dynamics of the original model. For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of a Repeated Prisoner’s Dilemma Model](https://www.netlogoweb.org/web?https://www.danieljsinger.com/models/Prisoner%27s%20Dilemma.nlogo). To start the model, click “setup” and then “go-once” (to have agents play and imitate once) or “go” (to have agents repeatedly play and imitate their neighbors). To restart the model, click “setup” again. Each “patch” in the display represents one agent. Agents start with a randomly-assigned strategy, play each of their 8 neighbors rounds_to_play times and then imitate their best-performing neighbors. This model runs slowly in web browsers, but it runs a lot more quickly in Netlogo Desktop (you can download the model code by clicking on “Export: Netlogo” near the top right). For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of residential segregation](https://www.netlogoweb.org/web?https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Social%20Science/Segregation.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. Change the threshold below which agents move by changing “%-similar-wanted”, and change how full the grid is at the beginning by changing “density”. For more information about the model, scroll down and click on “Model Info”.
-- [Interactive simulation of an emergence of signaling model from Grim et al. (2004)](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Grim%20et%20al%20Making%20Meaning%20Happen.nlogo). In this model, each agent (each patch in the display) starts with a random communication strategy (a way of responding to and producing signals). As the model runs, the agents are potentially helped (fed by the fish) or hurt (by wolves) depending on how they act (in part, in response to the signals they hear). Each 100 rounds, agents copy the signaling strategy of their healthiest neighbor. Doing so results in so-called “perfect communication” strategies eventually dominating, though that can take tens of thousands of rounds. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of the Hegselmann and Krause bounded confidence model](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Bounded%20Confidence%20from%20Netlogo%20Community.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. Near the top right corner, you can change the display to show the history of the histogram of opinions over time or show the trajectories through time of individual agents. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of Axelrod’s Polarization Model](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Dissemination%20of%20Culture.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. Each “patch” in the display represents one person. Where there are dark black lines between people, the people share no traits. The line gets lighter as they share more traits. This model runs quite slowly in web browsers, so try speeding it up by manually pulling the “model speed” slider to the right. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of Zollman’s Networked-Researchers Model](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Zollman%20Bandit%20Model.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. In this model (a simplified version of the model discussed in Zollman 2007)[^zollman-2007], agents play a bandit problem (like a slot machine with two arms that have different probabilities of paying off). They usually play the arm they think it most profitable, except that they deviate with a small chance to make sure they aren’t missing something better on the other arm. The model allows agents to share information either in a ring or in a complete network. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of Grim and Singer’s networked agents on an epistemic landscape](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Grim%20and%20Singer%20Epistemic%20Networks%20Simplified.nlogo). To start the model, click “setup” and then “go”. To restart the model, unclick “go” if the model is still running and then click “setup” again. Initially, agents are assigned random beliefs (locations on the x-axis of the epistemic landscape). On each round the imitate their highest-performing network-neighbor by moving toward their belief with a certain speed and uncertainty about their neighbor’s view. The model allows simulation of many different kinds of networks and landscapes. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of Weisberg and Muldoon’s model of agents on an epistemic landscape](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Weisberg%20Muldoon%20Landscape.nlogo). To start the model, click “setup” and then “go”. To restart the model, unclick “go” if the model is still running and then click “setup” again. Initially, mavericks and followers are dropped on parts of the landscape that aren’t on the “hills”. Both kinds of agents then use their own method for hill climbing. As mentioned above, Alexander et al. (2015) argue that there’s a technical problem with the original model. This simulation includes a toggle between the original model and a critic’s preferred version of it. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of the Hong and Page model of group deliberation](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Hong%20Page%20Diversity%20Model.nlogo). To setup the model, which includes setting up the landscape and the two groups (random group and group of highest-performers), click “setup”. Note: Setup may be slow, since it tests all possible heuristics (unless quick-setup-experts is activated). Clicking “go” then calculates the scores of the two groups. This simulation extends Hong and Page’s original model to allow for landscape smoothing (instead of the original random landscape). It also includes a “tournament” group dynamics that is different from the group dynamics of the original model. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of a Repeated Prisoner’s Dilemma Model](https://www.netlogoweb.org/web?https://www.danieljsinger.com/models/Prisoner%27s%20Dilemma.nlogo). To start the model, click “setup” and then “go-once” (to have agents play and imitate once) or “go” (to have agents repeatedly play and imitate their neighbors). To restart the model, click “setup” again. Each “patch” in the display represents one agent. Agents start with a randomly-assigned strategy, play each of their 8 neighbors rounds_to_play times and then imitate their best-performing neighbors. This model runs slowly in web browsers, but it runs a lot more quickly in Netlogo Desktop (you can download the model code by clicking on “Export: Netlogo” near the top right). For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of residential segregation](https://www.netlogoweb.org/web?https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Social%20Science/Segregation.nlogo). To start the model, click “setup” and then “go” (near the top left corner). To restart the model, click “setup” again. Change the threshold below which agents move by changing “%-similar-wanted”, and change how full the grid is at the beginning by changing “density”. For more information about the model, scroll down and click on “Model Info”.
+* [Interactive simulation of an emergence of signaling model from Grim et al. (2004)](https://netlogoweb.org/web?https://www.danieljsinger.com/models/Grim%20et%20al%20Making%20Meaning%20Happen.nlogo). In this model, each agent (each patch in the display) starts with a random communication strategy (a way of responding to and producing signals). As the model runs, the agents are potentially helped (fed by the fish) or hurt (by wolves) depending on how they act (in part, in response to the signals they hear). Each 100 rounds, agents copy the signaling strategy of their healthiest neighbor. Doing so results in so-called “perfect communication” strategies eventually dominating, though that can take tens of thousands of rounds. For more information about the model, scroll down and click on “Model Info”.
 
 ### Additional Internet Resources
 
-- [NETMET (The Logic of Metaphor)](http://ericsteinhart.com/ANALOGY/lom-netmet.html)
-- [Prover9 and Mace4](https://www.cs.unm.edu/~mccune/prover9/)
-- [Prover9 (and some Mace4) examples](https://www.cs.unm.edu/~mccune/mace4/examples/2009-11A/)
-- [Topical issue on Computational Modeling in Philosophy in *Open Philosophy* vol. 2, issue 1 (January 2019)](https://www.degruyter.com/view/j/opphil.2019.2.issue-1/issue-files/opphil.2019.2.issue-1.xml)
-- [Fuenmayor and Benzmüller’s 2018 Formalisation and Evaluation of Alan Gewirth’s Proof for the Principle of Generic Consistency in Isabelle/HOL at the *Archive of Formal Proofs*](https://isa-afp.org/entries/GewirthPGCProof.html)
-- [“Computational Metaphysics” pages](https://mally.stanford.edu/cm/) at the Metaphysics Research Lab
-- Fischer, Eric, 2010, [map of Race and Ethnicity, Los Angeles](https://flickr.com/photos/24431382@N03/4981441877), based on the 2000 census data. Licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
-- Mohseni, Aydin, Cailin O’Connor, and Hannah Rubin, 2019, “On the Emergence of Minority Disadvantage: Testing the Cultural Red King Hypothesis”, unpublished manuscript, URL = <[http://philsci-archive.pitt.edu/16352/](http://philsci-archive.pitt.edu/16352/)>
-- Zalta, Edward, 2020, *Principia Logico-Metaphysica*, unpublished manuscript. URL = <[https://mally.stanford.edu/principia.pdf](https://mally.stanford.edu/principia.pdf)>
+* [NETMET (The Logic of Metaphor)](http://ericsteinhart.com/ANALOGY/lom-netmet.html)
+* [Prover9 and Mace4](https://www.cs.unm.edu/~mccune/prover9/)
+* [Prover9 (and some Mace4) examples](https://www.cs.unm.edu/~mccune/mace4/examples/2009-11A/)
+* [Topical issue on Computational Modeling in Philosophy in *Open Philosophy* vol. 2, issue 1 (January 2019)](https://www.degruyter.com/view/j/opphil.2019.2.issue-1/issue-files/opphil.2019.2.issue-1.xml)
+* [Fuenmayor and Benzmüller’s 2018 Formalisation and Evaluation of Alan Gewirth’s Proof for the Principle of Generic Consistency in Isabelle/HOL at the *Archive of Formal Proofs*](https://isa-afp.org/entries/GewirthPGCProof.html)
+* [“Computational Metaphysics” pages](https://mally.stanford.edu/cm/) at the Metaphysics Research Lab
+* Fischer, Eric, 2010, [map of Race and Ethnicity, Los Angeles](https://flickr.com/photos/24431382@N03/4981441877), based on the 2000 census data. Licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+* Mohseni, Aydin, Cailin O’Connor, and Hannah Rubin, 2019, “On the Emergence of Minority Disadvantage: Testing the Cultural Red King Hypothesis”, unpublished manuscript, URL = <[http://philsci-archive.pitt.edu/16352/](http://philsci-archive.pitt.edu/16352/)>
+* Zalta, Edward, 2020, *Principia Logico-Metaphysica*, unpublished manuscript. URL = <[https://mally.stanford.edu/principia.pdf](https://mally.stanford.edu/principia.pdf)>
 
 ## Related Entries
 
-artificial intelligence | epistemology: social | logic: ancient | logic: epistemic | prisoner’s dilemma | reasoning: automated | scientific knowledge: social dimensions of | social norms
+[artificial intelligence](../a/artificial-intelligence.md) | [epistemology: social](../e/epistemology-social.md) | [logic: ancient](../l/logic-ancient.md) | [logic: epistemic](../l/logic-epistemic.md) | [prisoner’s dilemma](../p/prisoner-dilemma.md) | [reasoning: automated](../r/reasoning-automated.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md) | [social norms](../s/social-norms.md)
 
 ### Acknowledgments
 
@@ -608,7 +601,7 @@ The authors are grateful to Anthony Beavers, Christoph Benzmüller, Gregor Betz,
 
 [^balbiani-2009]: Balbiani, Philippe, Jan Broersen, and Julien Brunel, 2009, “Decision Procedures for a Deontic Logic Modeling Temporal Inheritance of Obligations”, *Electronic Notes in Theoretical Computer Science*, 231: 69–89. doi:10.1016/j.entcs.2009.02.030
 
-[^baltag-2016]: Baltag, Alexandru and Bryan Renne, 2016 [2019], “Dynamic Epistemic Logic”, *Stanford Encyclopedia of Philosophy*, (Winter 2019), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic](https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic)>
+[^baltag-2016]: Baltag, Alexandru and Bryan Renne, 2016 [2019], “Dynamic Epistemic Logic”, *Stanford Encyclopedia of Philosophy*, (Winter 2019), Edward N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic](../d/dynamic-epistemic.md)>
 
 [^baltag-2018]: Baltag, A., R. Boddy, and S. Smets, 2018, “Group Knowledge in Interrogative Epistemology”, in *Jaakko Hintikka on Knowledge and Game-Theoretical Semantics*, Hans van Ditmarsch and Gabriel Sandu (eds.), (Outstanding Contributions to Logic 12), Cham: Springer International Publishing, 131–164. doi:10.1007/978-3-319-62864-6_5
 
@@ -638,7 +631,7 @@ The authors are grateful to Anthony Beavers, Christoph Benzmüller, Gregor Betz,
 
 [^black-1962]: Black, Max, 1962, *Models and Metaphors: Studies in Language and Philosophy*, Ithaca, NY: Cornell University Press.
 
-[^bobzien-2006]: Bobzien, Susanne, 2006 [2016], “Ancient Logic”, *The Stanford Encyclopedia of Philosophy*, (Winter 2016), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-ancient/](https://plato.stanford.edu/archives/win2016/entries/logic-ancient/)>
+[^bobzien-2006]: Bobzien, Susanne, 2006 [2016], “Ancient Logic”, *The Stanford Encyclopedia of Philosophy*, (Winter 2016), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-ancient/](../l/logic-ancient.md)>
 
 [^boland-1989]: Boland, Philip J., 1989, “Majority Systems and the Condorcet Jury Theorem”, *Journal of the Royal Statistical Society: Series D (The Statistician)*, 38(3): 181–189. doi:10.2307/2348873
 
@@ -652,7 +645,7 @@ The authors are grateful to Anthony Beavers, Christoph Benzmüller, Gregor Betz,
 
 [^bramson-2017]: Bramson, Aaron, Patrick Grim, Daniel J. Singer, William J. Berger, Graham Sack, Steven Fisher, Carissa Flocken, and Bennett Holman, 2017, “Understanding Polarization: Meanings, Measures, and Model Evaluation”, *Philosophy of Science*, 84(1): 115–159. doi:10.1086/688938
 
-[^bringsjord-2018]: Bringsjord, Selmer and Naveen Sundar Govindarajulu, 2018 [2019], “Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy*, Winter 2019, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/artificial-intelligence/](https://plato.stanford.edu/archives/win2019/entries/artificial-intelligence/)>
+[^bringsjord-2018]: Bringsjord, Selmer and Naveen Sundar Govindarajulu, 2018 [2019], “Artificial Intelligence”, in *The Stanford Encyclopedia of Philosophy*, Winter 2019, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/artificial-intelligence/](../a/artificial-intelligence.md)>
 
 [^brooks-1993]: Brooks, Rodney A. and Maja J. Mataric, 1993, “Real Robots, Real Learning Problems”, in *Robot Learning*, Jonathan H. Connell and Sridhar Mahadevan (eds.), Dordrecht: Kluwer, 193–213. doi:10.1007/978-1-4615-3184-5_8
 
@@ -726,7 +719,7 @@ The authors are grateful to Anthony Beavers, Christoph Benzmüller, Gregor Betz,
 
 [^goldman-1999]: –––, 1999, *Knowledge in a Social World*, Oxford: Oxford University Press. doi:10.1093/0198238207.001.0001
 
-[^goldman-2001]: Goldman, Alvin and Cailin O’Connor, 2001 [2019], “Social Epistemology”, in *The Stanford Encyclopedia of Philosophy*, (Fall 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/epistemology-social/](https://plato.stanford.edu/archives/fall2019/entries/epistemology-social/)>
+[^goldman-2001]: Goldman, Alvin and Cailin O’Connor, 2001 [2019], “Social Epistemology”, in *The Stanford Encyclopedia of Philosophy*, (Fall 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/epistemology-social/](../e/epistemology-social.md)>
 
 [^goldman-2011]: Goldman, Alvin and Dennis Whitcomb (eds.), 2011, *Social Epistemology: Essential Readings*, New York: Oxford University Press.
 
@@ -830,7 +823,7 @@ The authors are grateful to Anthony Beavers, Christoph Benzmüller, Gregor Betz,
 
 [^kuehn-2017]: Kuehn, Daniel, 2017, “Diversity, Ability, and Democracy: A Note on Thompson’s Challenge to Hong and Page”, *Critical Review*, 29(1): 72–87. doi:10.1080/08913811.2017.1288455
 
-[^kuhn-1997]: Kuhn, Steven, 1997 [2019], “Prisoner’s Dilemma”, in *The Stanford Encyclopedia of Philosophy*, (Winter 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/prisoner-dilemma/](https://plato.stanford.edu/archives/win2019/entries/prisoner-dilemma/)>
+[^kuhn-1997]: Kuhn, Steven, 1997 [2019], “Prisoner’s Dilemma”, in *The Stanford Encyclopedia of Philosophy*, (Winter 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/prisoner-dilemma/](../p/prisoner-dilemma.md)>
 
 [^lakoff-1980]: Lakoff, George and Mark Johnson, 1980, *Metaphors We Live By*, Chicago: University of Chicago Press.
 
@@ -850,7 +843,7 @@ The authors are grateful to Anthony Beavers, Christoph Benzmüller, Gregor Betz,
 
 [^longino-1990]: Longino, Helen E., 1990, *Science as Social Knowledge:Values and Objectivity in Scientific Inquiry*, Princeton, NJ: Princeton University Press.
 
-[^longino-2002]: Longino, Helen, 2002 [2019], “The Social Dimensions of Scientific Knowledge”, in *The Stanford Encyclopedia of Philosophy*, (Summer 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/scientific-knowledge-social/](https://plato.stanford.edu/archives/sum2019/entries/scientific-knowledge-social/)>
+[^longino-2002]: Longino, Helen, 2002 [2019], “The Social Dimensions of Scientific Knowledge”, in *The Stanford Encyclopedia of Philosophy*, (Summer 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/scientific-knowledge-social/](../s/scientific-knowledge-social.md)>
 
 [^lord-1979]: Lord, Charles G., Lee Ross, and Mark R. Lepper, 1979, “Biased Assimilation and Attitude Polarization: The Effects of Prior Theories on Subsequently Considered Evidence.”, *Journal of Personality and Social Psychology*, 37(11): 2098–2109. doi:10.1037/0022-3514.37.11.2098
 
@@ -922,11 +915,11 @@ The authors are grateful to Anthony Beavers, Christoph Benzmüller, Gregor Betz,
 
 [^pollock-2006]: –––, 2006, *Thinking about Acting: Logical Foundations for Rational Decision Making*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780195304817.001.0001
 
-[^portoraro-2001]: Portoraro, Frederic, 2001 [2019], “Automated Reasoning”, in *The Stanford Encyclopedia of Philosophy*, (Spring 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/reasoning-automated/](https://plato.stanford.edu/archives/spr2019/entries/reasoning-automated/)>
+[^portoraro-2001]: Portoraro, Frederic, 2001 [2019], “Automated Reasoning”, in *The Stanford Encyclopedia of Philosophy*, (Spring 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/reasoning-automated/](../r/reasoning-automated.md)>
 
 [^reijula-2019]: Reijula, Samuli and Jaakko Kuorikoski, 2019, “Modeling Epistemic Communities”, in Miranda Fricker, Peter J. Graham, David Henderson and Nikolaj J.L.L. Pedersen (eds), *The Routledge Handbook of Social Epistemology*, Abingdon-on-Thames: Routledge, chapter 24.
 
-[^rendsvig-2006]: Rendsvig, Rasmus and John Symons, 2006 [2019], “Epistemic Logic”, in *The Stanford Encyclopedia of Philosophy*, (Summer 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/logic-epistemic/](https://plato.stanford.edu/archives/sum2019/entries/logic-epistemic/)>
+[^rendsvig-2006]: Rendsvig, Rasmus and John Symons, 2006 [2019], “Epistemic Logic”, in *The Stanford Encyclopedia of Philosophy*, (Summer 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/logic-epistemic/](../l/logic-epistemic.md)>
 
 [^rescher-2012]: Rescher, Nicholas, 2012, *Leibniz and Cryptography*, University Library System, University of Pittsburgh.
 

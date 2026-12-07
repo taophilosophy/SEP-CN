@@ -1,4 +1,5 @@
 # Atonement
+
 **First published Wed Apr 5, 2023**
 
 *Thurow, Joshua C.*
@@ -11,10 +12,10 @@ Atonement is what we do to fix relationships fractured by wrongdoing. To atone i
 
 The words “atone” and “atonement” are derived from the expressions “make at one”, and “at onement”. Usage of the latter phrase can be traced to as early as the 1300s in the writings of John Wycliffe (Hayes 1998)[^hayes-1998]. The word thus carries at its heart the notion of putting parties at one—unifying, or reconciling. The Oxford English Dictionary offers several definitions of atonement:
 
-- “the condition of being *at one* with others” (def. 1),
-- “the action of setting at one, or condition of being set at one, after discord or strife” (def. 2),
-- “reconciliation or restoration of friendly relations between God and sinners” (def. 3), and
-- “propitiation of an offended or injured person, by reparation of wrong or injury; amends, satisfaction, expiation” (def. 4).
+* “the condition of being *at one* with others” (def. 1),
+* “the action of setting at one, or condition of being set at one, after discord or strife” (def. 2),
+* “reconciliation or restoration of friendly relations between God and sinners” (def. 3), and
+* “propitiation of an offended or injured person, by reparation of wrong or injury; amends, satisfaction, expiation” (def. 4).
 
 The word applies both to relationships between non-divine people, and to relationships between God and non-divine people. Both kinds of relationships can be damaged and require atonement for repair.
 
@@ -34,25 +35,25 @@ There are non-paradigm cases of atonement as well—for example, cases wherein (
 
 We can now set out some plausible definitions.
 
-> *S* atones for wrong *R* by doing *A* =_{defn} *S* does *A* in order to reconcile the author and victim of *R* by removing or reducing the rift between them due to *R*, and *A* is successful in doing so.
+> *S* atones for wrong *R* by doing *A* =<sub>defn</sub> *S* does *A* in order to reconcile the author and victim of *R* by removing or reducing the rift between them due to *R*, and *A* is successful in doing so.
 
 (See similar definitions in Eddy & Beilby 2006: 9; Daly 2009: 35; Forsyth 1910 [1938: 54–8]; Hodges 1955: 9–10; O’Collins 2007: 11; Paul 1960: 17–27; Rivière 1905 [1909: 2–4].)[^beilby-2006][^daly-2009][^eddy-2006][^forsyth-1910][^hodges-1955][^o’collins-2007][^paul-1960][^rivière-1905]
 
 “Atones” is defined so that the atoning act *A* is successful in achieving the goal of bringing about reconciliation regarding the wrong. This seems consistent with common usage. However, we also need a term for atoning that is neutral about whether success is achieved.
 
-> *S* makes/offers atonement for wrong *R* by doing *A* =_{defn} *S* does *A* in order to reconcile the author and victim of *R* by removing or reducing the rift between them due to *R*.
+> *S* makes/offers atonement for wrong *R* by doing *A* =<sub>defn</sub> *S* does *A* in order to reconcile the author and victim of *R* by removing or reducing the rift between them due to *R*.
 
 One could offer atonement and yet fail to atone for one’s wrongdoing. These definitions also allow that there are levels of atonement: you fully atone if you erase the rift, and you partially atone if you reduce the rift to various degrees. And one could atone for one wrong, while not atoning for another wrong against the same victim. Here the offender and victim would have reconciled regarding the first wrong, but not the second. Finally, these definitions leave open the possibility that a third party could atone on behalf of the offender.
 
 There are two other closely related notions used by scholars that draw from the semantic range of the term. Linda Radzik, in perhaps the most extensive work on atonement in analytic philosophy, defines a notion of making amends:
 
-> *S* makes amends for wrong *R* by doing *A* =_{defn} by doing *A* *S* does whatever is morally required to respond to having done *R*. (Radzik 2009: 7)[^radzik-2009]
+> *S* makes amends for wrong *R* by doing *A* =<sub>defn</sub> by doing *A* *S* does whatever is morally required to respond to having done *R*. (Radzik 2009: 7)[^radzik-2009]
 
 Making amends is fundamentally a moral notion, whereas the above notions of atonement are fundamentally relational. Radzik argues, however, that they are connected: making amends, if done properly, should aim at a certain sort of reconciliation. Thus, one properly makes amends, on her view, if and only if one offers atonement. Further evidence for this view comes from the idea that atonement aims at undoing a wrong (Blocher 2004: 645; Swinburne 1989: 81–83)[^blocher-2004][^swinburne-1989]. Making amends arguably has the same end.[^note-3] But even if this view of Radzik’s is incorrect, making amends may be well suited to, and often result in, making atonement.
 
 A third connected notion is atonement as expiation, or purification or cleansing (Craig 2020)[^craig-2020]. We’ll use the term “expiation” to designate this notion:
 
-> *S* expiates wrong *R* by doing *A* =_{defn} *A* purifies or cleanses *S* of guilt for having done *R*.
+> *S* expiates wrong *R* by doing *A* =<sub>defn</sub> *A* purifies or cleanses *S* of guilt for having done *R*.
 
 Expiation is a prominent term in the ancient Jewish sacrificial system in which human sins (offenses against God) pollute the Temple, and the blood from ritually sacrificed animals is used to purify the Temple of the pollution, thus also cleansing the sinner of guilt for their sin. “Guilt” here does not refer to the mental state of feeling guilty. It also does not mean “having performed a wrong action”. It is supposed to be an objective status of some sort—a kind of mark or blot (thus the language of cleansing is particularly apt) one has in virtue of having committed a wrong, which remains until removed (Swinburne 1989: 74)[^swinburne-1989]. Craig (2020: 232)[^craig-2020] analyzes it in retributive terms as a liability to punishment. It could also be analyzed as a certain sort of moral debt—perhaps a debt to the victim to make up for the wrong act (Radzik 2009: 29ff)[^radzik-2009].
 
@@ -66,10 +67,10 @@ Reconciliation has a tight conceptual connection to atonement: as defined above,
 
 First, does this connection really hold and, if so, how should reconciliation be understood? After all, there seem to be clear cases in which a person makes atonement and does not aim to reconcile the relationship that was shattered by the offense.
 
-- One or both parties may not desire or find possible reconciliation. Suppose Jack and Jill are married and Jill has an affair. She decides to leave the marriage, but feels guilt and remorse, apologizes to Jack, and aims to be generous and fair to him in their divorce proceedings. Jill makes atonement, but she does not aim at reconciling as a married couple. And Jack may be fine with that. He may find that he is unable to love her again and relate to her in that way, but he may welcome and accept her atonement.
-- There was no relationship to begin with that can be reconciled. Richards (1988)[^richards-1988] describes a case in which a stranger drives by and drenches you in mud. The stranger pulls over, gets out, apologizes, and offers to cover your dry cleaning expenses. It seems like the stranger is atoning for what he did, but you and the stranger have no relationship to reconcile.
-- Reconciliation is impossible. Suppose you wronged a person who subsequently died. You may make atonement by apologizing to the deceased’s loved ones, by aiming to be a better person, and by making reparation. Reconciliation appears to be a personal relationship of some sort, but one cannot have such a relationship with a dead person (Strabbing 2020)[^strabbing-2020].
-- There is no rift in the relationship to reconcile because the wrong never had an effect on the relationship. Radzik presents the following case: I maliciously intend to break your favorite vase and indeed attempt to do so when you are not around, so as not to be caught in the act. I throw it to the ground, but it unexpectedly bounces—it turns out to be made of rubber (Radzik 2009: 86)[^radzik-2009]. I may atone for this action by being remorseful, replacing the vase carefully, and firmly intending to deal with my anger issues. And yet, since you never found out about my offense, our relationship was unaffected.
+* One or both parties may not desire or find possible reconciliation. Suppose Jack and Jill are married and Jill has an affair. She decides to leave the marriage, but feels guilt and remorse, apologizes to Jack, and aims to be generous and fair to him in their divorce proceedings. Jill makes atonement, but she does not aim at reconciling as a married couple. And Jack may be fine with that. He may find that he is unable to love her again and relate to her in that way, but he may welcome and accept her atonement.
+* There was no relationship to begin with that can be reconciled. Richards (1988)[^richards-1988] describes a case in which a stranger drives by and drenches you in mud. The stranger pulls over, gets out, apologizes, and offers to cover your dry cleaning expenses. It seems like the stranger is atoning for what he did, but you and the stranger have no relationship to reconcile.
+* Reconciliation is impossible. Suppose you wronged a person who subsequently died. You may make atonement by apologizing to the deceased’s loved ones, by aiming to be a better person, and by making reparation. Reconciliation appears to be a personal relationship of some sort, but one cannot have such a relationship with a dead person (Strabbing 2020)[^strabbing-2020].
+* There is no rift in the relationship to reconcile because the wrong never had an effect on the relationship. Radzik presents the following case: I maliciously intend to break your favorite vase and indeed attempt to do so when you are not around, so as not to be caught in the act. I throw it to the ground, but it unexpectedly bounces—it turns out to be made of rubber (Radzik 2009: 86)[^radzik-2009]. I may atone for this action by being remorseful, replacing the vase carefully, and firmly intending to deal with my anger issues. And yet, since you never found out about my offense, our relationship was unaffected.
 
 Second, supposing this connection holds fast, what sort of reconciliation must one aim toward in atoning? There appear to be at least as many sorts of reconciliation as there are sorts of relationships.
 
@@ -91,7 +92,7 @@ A wrongdoer may need to morally reconcile not only with the primary victim of he
 
 Forgiveness is intimately tied into atonement. It would appear that forgiveness is necessary for full atonement. Reconciliation of two parties seems to require that the one who is wronged forgive the wrongdoer. If the wronged does not forgive the wrongdoer, the wronged is still holding something against the wrongdoer for the wrong that was done, and thus the two are not reconciled with regard to the wrong. To fully atone would be to fully remove the rift, and thus achieve reconciliation.[^note-5]
 
-This is about the only clear point about how forgiveness relates to atonement. There is a common view that forgiveness is (and only should be) granted after the wrongdoer has done something to make amends. But this common view has been contested by others who think that we may (and sometimes have good reasons to) forgive even if the offender hasn’t atoned. Which view is correct depends upon which theory of forgiveness is correct. (For an excellent survey of theories of forgiveness, see the entry on forgiveness.)
+This is about the only clear point about how forgiveness relates to atonement. There is a common view that forgiveness is (and only should be) granted after the wrongdoer has done something to make amends. But this common view has been contested by others who think that we may (and sometimes have good reasons to) forgive even if the offender hasn’t atoned. Which view is correct depends upon which theory of forgiveness is correct. (For an excellent survey of theories of forgiveness, see the entry on [forgiveness](../f/forgiveness.md).)
 
 Many defend the common view, arguing that forgiveness should (or maybe even conceptually must only) be done in response to the wrongdoer’s performance of various acts that constitute at least partial atonement. Charles Griswold, developing an approach that has been inspired by Bishop Butler’s seminal discussion of forgiveness and resentment, argues that *x* forgives *y* for *R* iff
 
@@ -250,7 +251,7 @@ According to contemporary western views of punishment, for an act to count as pu
 2. be done intentionally by the punisher,
 3. be imposed in response to what is believed to be a wrong act,
 4. be imposed as a way of expressing condemnation or censure of the act, and
-5. be performed by a recognized authority (see the entry on punishment).
+5. be performed by a recognized authority (see the entry on [punishment](../l/legal-punishment.md)).
 
 In this sense, most acts of penance and reparation—unless imposed by a recognized authority—will not amount to punishment. Typical punishments, on this notion, include: fines, prison sentences, the death penalty, court ordered community service, and time-outs declared by parents.
 
@@ -478,10 +479,10 @@ Stump justifies her view in part by repudiating Anselmian views and insisting th
 
 Participation theories take as their starting point various statements of the apostle Paul:
 
-- “I have been crucified with Christ and I no longer live, but Christ lives in me” (Galatians 2:19–20),
-- “we were therefore buried with him through baptism into death in order that, just as Christ was raised from the dead through the glory of the Father, we too may live a new life” (Romans 6:4),
-- “we were baptized by one Spirit into one body” (1Cor. 12:13) and
-- Christ is the head of the body (Colossians 1:18).
+* “I have been crucified with Christ and I no longer live, but Christ lives in me” (Galatians 2:19–20),
+* “we were therefore buried with him through baptism into death in order that, just as Christ was raised from the dead through the glory of the Father, we too may live a new life” (Romans 6:4),
+* “we were baptized by one Spirit into one body” (1Cor. 12:13) and
+* Christ is the head of the body (Colossians 1:18).
 
 Participation theories take these statements to indicate that atonement works by humans being in some way united with Christ, so that what he does is done also for them, which also effects healing in human hearts and minds. These theories thus emphasize the divinization/healing motif, where this healing is brought about through participation in a union with Christ.
 
@@ -493,7 +494,7 @@ Many people want to combine elements of different theories into one larger theor
 
 ## 6. Collective Atonement
 
-In everyday speech we sometimes talk of collectives (or groups) offering atonement or being the recipients of atonement. For example, people discuss whether Germany has sufficiently atoned for its Nazi past (M. Smith 2019 [Other Internet Resources]) and how the Canadian government has atoned for its mistreatment of indigenous populations (Skylstad 2021 [Other Internet Resources]), and Roman Catholic popes have apologized for the role of the Church in the sexual abuse scandal and in harm to native people during the conquest of the Americas (Cunningham 2022)[^cunningham-2022].[^note-46] There is considerable dispute about how to understand these attributions of responsibility to collectives and the moral action of the collectives (see the entry on collective responsibility for details). Some take them at face value and accept a realm of collective responsibility that is distinct from the individual responsibility born by members of the collective (e.g., Isaacs 2011)[^isaacs-2011][^isaacs-2011-2]. Others object that only individuals can be responsible for actions and that groups can be regarded as responsible in only a metaphorical sense (e.g., H. D. Lewis 1948; Narveson 2002)[^lewis-1948][^narveson-2002].
+In everyday speech we sometimes talk of collectives (or groups) offering atonement or being the recipients of atonement. For example, people discuss whether Germany has sufficiently atoned for its Nazi past (M. Smith 2019 [Other Internet Resources]) and how the Canadian government has atoned for its mistreatment of indigenous populations (Skylstad 2021 [Other Internet Resources]), and Roman Catholic popes have apologized for the role of the Church in the sexual abuse scandal and in harm to native people during the conquest of the Americas (Cunningham 2022)[^cunningham-2022].[^note-46] There is considerable dispute about how to understand these attributions of responsibility to collectives and the moral action of the collectives (see the entry on [collective responsibility](../c/collective-responsibility.md) for details). Some take them at face value and accept a realm of collective responsibility that is distinct from the individual responsibility born by members of the collective (e.g., Isaacs 2011)[^isaacs-2011][^isaacs-2011-2]. Others object that only individuals can be responsible for actions and that groups can be regarded as responsible in only a metaphorical sense (e.g., H. D. Lewis 1948; Narveson 2002)[^lewis-1948][^narveson-2002].
 
 Both approaches have a range of important moral phenomena to explain. These include: apology for a collective and how in some cases victims feel that an apology from a group is more needed than an apology from individual members of the group; collective responsibility for historical injustices when no currently existing member of the group committed or aided anyone in committing any of the injustices; the sense of guilt or shame at being a member of a collective that has wronged people; morally acceptable collective punishment; that individuals in a guilty group can have varying degrees of responsibility connected to the action for which the group is guilty. (See French & Wettstein 2006, 2014; Isaacs & Vernon 2011; and May & Hoffman 1991 for important collections of essays on these and other related issues.)[^french-2006][^french-2014][^isaacs-2011][^isaacs-2011-2][^may-1991]
 
@@ -539,27 +540,23 @@ One thing the feminist and womanist critiques show is that there is need for fur
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atonement). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/atonement/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=atonement&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/atonement/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atonement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/atonement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=atonement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/atonement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Finlan, Stephen, 2020, “[Atonement](https://oxfordbibliographies.com/view/document/obo-9780195393361/obo-9780195393361-0128.xml)”, *Oxford Bibliographies*. doi:10.1093/OBO/9780195393361-0128
-- Skylstad, Rose, 2021, “[Reckoning and Reparation: Canada Navigates Past Mistreatment of Indigenous Populations](https://www.wilsoncenter.org/article/reckoning-and-reparation-canada-navigates-past-mistreatment-indigenous-populations)”, Canada Institute at the Wilson Center, Washington, DC, 18 November 2021.
-- Smith, Matthew, 2019, “[70% of Germans say country has atoned for Nazi past](https://yougov.co.uk/topics/international/articles-reports/2019/11/09/70-germans-say-country-has-atoned-nazi-past)”, YouGov, London, 9 November 2019.
-- Christian ecclesiastical bodies statements about Jesus’s atonement:
-- [Wesleyan Church: Articles of Religion](https://www.wesleyan.org/about/articles-of-religion)
-- [Resolution on the Necessity of Penal Substitutionary Atonement](https://www.sbc.net/resource-library/resolutions/on-the-necessity-of-penal-substitutionary-atonement/), Southern Baptisti Convention, 1 June 2017, 2017 Annual Meeting, Phoenix, Arizona.
-- [Catechism of the Catholic Church](https://www.vatican.va/archive/ENG0015/_INDEX.HTM), Vatican City: Libreria Editrice Vaticana, 1993
+* Finlan, Stephen, 2020, “[Atonement](https://oxfordbibliographies.com/view/document/obo-9780195393361/obo-9780195393361-0128.xml)”, *Oxford Bibliographies*. doi:10.1093/OBO/9780195393361-0128
+* Skylstad, Rose, 2021, “[Reckoning and Reparation: Canada Navigates Past Mistreatment of Indigenous Populations](https://www.wilsoncenter.org/article/reckoning-and-reparation-canada-navigates-past-mistreatment-indigenous-populations)”, Canada Institute at the Wilson Center, Washington, DC, 18 November 2021.
+* Smith, Matthew, 2019, “[70% of Germans say country has atoned for Nazi past](https://yougov.co.uk/topics/international/articles-reports/2019/11/09/70-germans-say-country-has-atoned-nazi-past)”, YouGov, London, 9 November 2019.
+* Christian ecclesiastical bodies statements about Jesus’s atonement:
+* [Wesleyan Church: Articles of Religion](https://www.wesleyan.org/about/articles-of-religion)
+* [Resolution on the Necessity of Penal Substitutionary Atonement](https://www.sbc.net/resource-library/resolutions/on-the-necessity-of-penal-substitutionary-atonement/), Southern Baptisti Convention, 1 June 2017, 2017 Annual Meeting, Phoenix, Arizona.
+* [Catechism of the Catholic Church](https://www.vatican.va/archive/ENG0015/_INDEX.HTM), Vatican City: Libreria Editrice Vaticana, 1993
 
 [Please contact the author with suggestions.]
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Christian theology, philosophy and | feminist philosophy, interventions: philosophy of religion | forgiveness | moral responsibility | punishment, legal | reconciliation | reparations, Black | responsibility: collective | sin, in Christian thought
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [feminist philosophy, interventions: philosophy of religion](../f/feminist-religion.md) | [forgiveness](../f/forgiveness.md) | [moral responsibility](../m/moral-responsibility.md) | [punishment, legal](../l/legal-punishment.md) | [reconciliation](../r/reconciliation.md) | [reparations, Black](../b/black-reparations.md) | [responsibility: collective](../c/collective-responsibility.md) | [sin, in Christian thought](../s/sin-christian.md)
 
 ## Notes（原文脚注）
 
@@ -633,7 +630,7 @@ On this view, forgiveness should come after atonement.
 
 [^note-23]: Both Garvey and Radzik (2009: 101f) argue that the same goes for self-punishment, which they describe as a sort of penance.
 
-[^note-24]: God is a person or God is personal, according to these traditions (although how to understand these claims, and which is to be preferred, is disputed; see, e.g., Swinburne 1977 [2016]; Thatcher 1985; Davies 2020)[^davies-2020][^swinburne-1977][^thatcher-1985]. God can be wronged. According to Anselm, “to sin is nothing other than not to give God what is owed to him” (*CDH* I.11, Davies & Evans 1998)[^cdh-1998][^davies-1998] and many monotheists in the Judeo-Christian tradition would say that humans owe God obedience and love (see the SEP entry on sin in christian thought). To sin, then, is to wrong God. Wronging God results in a ruptured relationship with God and a need for humans to atone for, make amends for, and expiate their sin.
+[^note-24]: God is a person or God is personal, according to these traditions (although how to understand these claims, and which is to be preferred, is disputed; see, e.g., Swinburne 1977 [2016]; Thatcher 1985; Davies 2020)[^davies-2020][^swinburne-1977][^thatcher-1985]. God can be wronged. According to Anselm, “to sin is nothing other than not to give God what is owed to him” (*CDH* I.11, Davies & Evans 1998)[^cdh-1998][^davies-1998] and many monotheists in the Judeo-Christian tradition would say that humans owe God obedience and love (see the SEP entry on [sin in christian thought](../s/sin-christian.md)). To sin, then, is to wrong God. Wronging God results in a ruptured relationship with God and a need for humans to atone for, make amends for, and expiate their sin.
 
 [^note-25]: According to the Christian doctrine of incarnation, God the Son can be physically and emotionally harmed and threatened in his human nature.
 
@@ -715,7 +712,7 @@ The theory faces several objections. First, repentance appears to be something t
 
 [^anselm-1998]: [*CDH*] Anselm, c. 1098 [1998], *Cur Deus Homo*. Translated as “Why God Became Man”, in Davies and Evans 1998: 260–356.
 
-[^aquinas-nd]: [*ST*] Aquinas, Thomas, 1267–73, *Summa theologica*. See the entry on Aquinas especially the bibliography.
+[^aquinas-nd]: [*ST*] Aquinas, Thomas, 1267–73, *Summa theologica*. See the entry on [Aquinas](../a/aquinas.md) especially the bibliography.
 
 [^aspenson-1990]: Aspenson, Steven S., 1990, “In Defense of Anselm”, *History of Philosophy Quarterly*, 7(1): 33–45.
 
@@ -1023,7 +1020,7 @@ The theory faces several objections. First, repentance appears to be something t
 
 [^radzik-2009]: Radzik, Linda, 2009, *Making Amends: Atonement in Morality, Law, and Politics*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780195373660.001.0001
 
-[^radzik-2015]: Radzik, Linda and Colleen Murphy, 2015 [2021], “Reconciliation”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/reconciliation/](https://plato.stanford.edu/archives/fall2021/entries/reconciliation/)>.
+[^radzik-2015]: Radzik, Linda and Colleen Murphy, 2015 [2021], “Reconciliation”, *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/reconciliation/](../r/reconciliation.md)>.
 
 [^rashdall-1907]: Rashdall, Hastings, 1907, *The Theory of Good and Evil: A Treatise on Moral Philosophy*, Oxford: The Clarendon Press.
 

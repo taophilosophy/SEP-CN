@@ -1,4 +1,5 @@
 # George Boole
+
 **First published Wed Apr 21, 2010; substantive revision Sun Mar 1, 2026**
 
 *Burris, Stanley, Jackson, Marcel*
@@ -43,43 +44,43 @@ Boole’s 1847 book, *Mathematical Analysis of Logic*, will be referred to as *M
 
 During the last 10 years of his career, from 1855 to 1864, Boole published 17 papers on mathematics and two mathematics books, one on differential equations and one on difference equations. Both books were highly regarded, and used for instruction at Cambridge. Also during this time significant honors came in:
 
-- 1857 — Fellowship of the Royal Society
-- 1858 — Honorary Member of the Cambridge Philosophical Society
-- 1859 — Degree of DCL, honoris causa from Oxford
+* 1857 — Fellowship of the Royal Society
+* 1858 — Honorary Member of the Cambridge Philosophical Society
+* 1859 — Degree of DCL, honoris causa from Oxford
 
 Unfortunately his keen sense of duty led to his walking through a rainstorm in late 1864, and then lecturing in wet clothes. Not long afterwards, on December 8, 1864 in Ballintemple, County Cork, Ireland, he died of pneumonia, at the age of 49. Another paper on mathematics and a revised book on differential equations, giving considerable attention to singular solutions, were published post mortem.
 
 The reader interested in excellent accounts of Boole’s personal life is referred to Desmond MacHale’s *George Boole, His Life and Work*, 1985/2014, and the more recent book *New Light on George Boole*, 2018, by Desmond MacHale and Yvonne Cohen, sources to which this article is greatly indebted.
 
-- 1815 — Birth in Lincoln, England
-- 1830 — His translation of a Greek poem printed in a local paper
-- 1831 — Reads Lacroix’s *Calcul Différentiel*
-- Schoolmaster
-- 1834 — Opens his own school
-- 1835 — Gives public address on Newton’s achievements
-- 1838 — Writes first mathematics paper
-- 1839 — Visits Cambridge to meet Duncan Gregory, editor of the *Cambridge Mathematical Journal* (*CMJ*)
-- 1841 — First four mathematical publications (all in the *CMJ*)
-- 1842 — Initiates correspondence with Augustus De Morgan — they become lifelong friends
-- 1844 — Correspondence with Cayley starts (initiated by Cayley) — they become lifelong friends
-- 1844 — Gold Medal from the Royal Society for a paper on differential equations
-- 1845 — Gives talk at the Annual Meeting of the British Association for the Advancement of Science, and meets William Thomson (later Lord Kelvin) — they become lifelong friends
-- 1847 — Publishes *Mathematical Analysis of Logic*
-- 1848 — Publishes his only paper on the algebra of logic
-- Professor of Mathematics
-- 1849 — Accepts position as (the first) Professor of Mathematics at the new Queen’s University in Cork, Ireland
-- 1851 — Honorary Degree, LL.D., from Trinity College, Dublin
-- 1854 — Publishes *Laws of Thought*
-- 1855 — Marriage to Mary Everest, niece of George Everest, Surveyor-General of India after whom Mt. Everest is named
-- 1856 — Birth of Mary Ellen Boole
-- 1857 — Elected to the Royal Society
-- 1858 — Birth of Margaret Boole
-- 1859 — Publishes *Differential Equations*; used as a textbook at Cambridge
-- 1860 — Birth of Alicia Boole, who will coin the word “polytope”
-- 1860 — Publishes *Difference Equations* ; used as a textbook at Cambridge
-- 1862 — Birth of Lucy Everest Boole
-- 1864 — Birth of daughter Ethel Lilian Boole, who would write *The Gadfly*, an extraordinarily popular book in Russia after the 1917 revolution
-- 1864 — Death from pneumonia, Cork, Ireland
+* 1815 — Birth in Lincoln, England
+* 1830 — His translation of a Greek poem printed in a local paper
+* 1831 — Reads Lacroix’s *Calcul Différentiel*
+* Schoolmaster
+* 1834 — Opens his own school
+* 1835 — Gives public address on Newton’s achievements
+* 1838 — Writes first mathematics paper
+* 1839 — Visits Cambridge to meet Duncan Gregory, editor of the *Cambridge Mathematical Journal* (*CMJ*)
+* 1841 — First four mathematical publications (all in the *CMJ*)
+* 1842 — Initiates correspondence with Augustus De Morgan — they become lifelong friends
+* 1844 — Correspondence with Cayley starts (initiated by Cayley) — they become lifelong friends
+* 1844 — Gold Medal from the Royal Society for a paper on differential equations
+* 1845 — Gives talk at the Annual Meeting of the British Association for the Advancement of Science, and meets William Thomson (later Lord Kelvin) — they become lifelong friends
+* 1847 — Publishes *Mathematical Analysis of Logic*
+* 1848 — Publishes his only paper on the algebra of logic
+* Professor of Mathematics
+* 1849 — Accepts position as (the first) Professor of Mathematics at the new Queen’s University in Cork, Ireland
+* 1851 — Honorary Degree, LL.D., from Trinity College, Dublin
+* 1854 — Publishes *Laws of Thought*
+* 1855 — Marriage to Mary Everest, niece of George Everest, Surveyor-General of India after whom Mt. Everest is named
+* 1856 — Birth of Mary Ellen Boole
+* 1857 — Elected to the Royal Society
+* 1858 — Birth of Margaret Boole
+* 1859 — Publishes *Differential Equations*; used as a textbook at Cambridge
+* 1860 — Birth of Alicia Boole, who will coin the word “polytope”
+* 1860 — Publishes *Difference Equations* ; used as a textbook at Cambridge
+* 1862 — Birth of Lucy Everest Boole
+* 1864 — Birth of daughter Ethel Lilian Boole, who would write *The Gadfly*, an extraordinarily popular book in Russia after the 1917 revolution
+* 1864 — Death from pneumonia, Cork, Ireland
 
 ## 2. The Context and Background of Boole’s Work In Logic
 
@@ -165,7 +166,7 @@ that holds in Common Algebra.
 Boole’s algebra was mainly concerned with polynomials with integer coefficients, and with their values when the variables were restricted to taking on only the values 0 and 1. Some of the key polynomials in Boole’s work, along with their values on $\{0,1\}$, are presented in the following table:
 
 | $x$ | $y$ | $1 - x$ | $x - x^2$ | $xy$ | $x + y$ | $x - y$ | $x+y - xy$ | $x+y - 2xy$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | ------- | --------- | ---- | ------- | ------- | ---------- | ----------- |
 | 1 | 1 | 0 | 0 | 1 | 2 | 0 | 1 | 0 |
 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
 | 0 | 1 | 1 | 0 | 0 | 1 | $-1$ | 1 | 1 |
@@ -210,7 +211,7 @@ Similar results hold for polynomials in any number of variables (*MAL*, pp. 62�
 In the chapter *Of Expression and Interpretation*, Boole said “the class not-$X$ will be determined by the symbol $1-x$”. This is the first appearance of *subtraction* in *MAL*. Boole’s initial equational expressions of the Aristotelian categorical propositions (*MAL*, pp. 21,22) will be called his *primary* expressions. Then in the next several pages he adds supplementary expressions; of these the main ones will be called the *secondary* expressions.
 
 | Proposition | Primary Expression | Secondary Expression |
-| --- | --- | --- |
+| ----------- | ------------------ | -------------------- |
 | All $X$ is $Y$ | $x = xy$ | $x = vy$ |
 | No $X$ is $Y$ | $xy = 0$ | $x = v(1-y)$ |
 | Some $X$ is $Y$ | $v = xy$ | $vx = vy$ |
@@ -251,7 +252,7 @@ Most important in this chapter was Boole’s claim that his algebra of logic for
 Boole said the *universe of a categorical proposition* has two cases, *true* and *false*. To find an equational expression for a hypothetical proposition Boole resorted to a near relative of truth tables (*MAL*, p. 50). To each case, that is, assignment of truth values to $X$ and $Y$, he associated an elective expression as follows:
 
 | Cases | Elective Expressions |
-| --- | --- |
+| ----- | -------------------- |
 | X true, Y true | $xy$ |
 | X true, Y false | $x(1- y)$ |
 | X false, Y true | $(1 - x)y$ |
@@ -269,13 +270,13 @@ By not viewing propositional formulas as functions on $\{$T, F$\}$ Boole missed 
 
 Boole only considered rather simple hypothetical propositions on the grounds these were the only ones encountered in common usage (see *LT*, p. 172). His algebraic approach to propositional logic is easily extended to all propositional formulas as follows. For *Φ* a propositional formula the associated elective function $\Phi^*$ is defined recursively as follows:
 
-- $0^* = 0$; $1^* = 1$; $X^* = x$;
-- $(\text{not-}\Phi)^* = 1 - \Phi^*$;
-- $(\Phi \text{ and } \Psi)^* = \Phi^* \cdot \Psi^*$;
-- $(\Phi \text{ or } \Psi)^* = \Phi^* + \Psi^* - \Phi^* \cdot \Psi^*$,  where “or” is inclusive;
-- $(\Phi \text{ or } \Psi)^* = \Phi^* + \Psi^* - 2\Phi^* \cdot \Psi^*$,  where “or” is exclusive;
-- $(\Phi \text{ implies } \Psi)^* = 1 - \Phi^* + \Phi^* \cdot \Psi^*$;
-- $(\Phi \text{ iff } \Psi)^* = \Phi^* \cdot \Psi^* + (1 - \Phi^*) \cdot(1 - \Psi^*)$.
+* $0^* = 0$; $1^* = 1$; $X^* = x$;
+* $(\text{not-}\Phi)^* = 1 - \Phi^*$;
+* $(\Phi \text{ and } \Psi)^* = \Phi^* \cdot \Psi^*$;
+* $(\Phi \text{ or } \Psi)^* = \Phi^* + \Psi^* - \Phi^* \cdot \Psi^*$,  where “or” is inclusive;
+* $(\Phi \text{ or } \Psi)^* = \Phi^* + \Psi^* - 2\Phi^* \cdot \Psi^*$,  where “or” is exclusive;
+* $(\Phi \text{ implies } \Psi)^* = 1 - \Phi^* + \Phi^* \cdot \Psi^*$;
+* $(\Phi \text{ iff } \Psi)^* = \Phi^* \cdot \Psi^* + (1 - \Phi^*) \cdot(1 - \Psi^*)$.
 
 Then one has:
 
@@ -299,7 +300,7 @@ Using the Expansion Theorem Boole showed (*MAL*, p. 64) that every elective equa
 As examples, consider the equations $x + y = 0$ and $x - y = 0$. The following table gives the constituents and moduli of the expansions:
 
 | $x$ | $y$ | constituents | $x + y$ | $x - y$ |
-| --- | --- | --- | --- | --- |
+| --- | --- | ------------ | ------- | ------- |
 | 1 | 1 | $xy$ | 2 | 0 |
 | 1 | 0 | $x(1 - y)$ | 1 | 1 |
 | 0 | 1 | $(1 - x)y$ | 1 | $-1$ |
@@ -419,10 +420,10 @@ Boole noted (*LT* p. 237) that:
 
 Many objections to Boole’s system have been published over the years; four among the most important concern:
 
-- the dependency on Common Algebra,
-- the use of uninterpretable expressions in derivations,
-- the treatment of particular propositions by equations, and
-- the method of dealing with division.
+* the dependency on Common Algebra,
+* the use of uninterpretable expressions in derivations,
+* the treatment of particular propositions by equations, and
+* the method of dealing with division.
 
 For example, Boole’s use of $v$ in the equational expression of propositions has been a long-standing bone of contention. Ernst Schröder (1841–1902) argued in Volume II of his *Algebra der Logik* (1891, p. 91) that the particular propositions about classes simply could not be expressed by equations in the algebra of logic.
 
@@ -519,32 +520,19 @@ In *LT* Boole divided propositions into two kinds, primary and secondary. These 
 
 Boole recognized three “great leading types” of primary propositions (*LT*, p. 64):
 
-- All $X$ is $Y$
-- All $X$ is all $Y$
-- Some $X$ is $Y$
+* All $X$ is $Y$
+* All $X$ is all $Y$
+* Some $X$ is $Y$
 
 These were his version of the Aristotelian categorical propositions, where $X$ is the subject term and $Y$ the predicate term. The terms $X$ and $Y$ could be complex, for example, $X$ could be “Either $u$ and not-$v$, or else $w$”. For Boole such terms were not very complicated, at most a disjunction of conjunctions of simple terms and their contraries, no doubt a reflection of the fact that natural language terms are not very complex.
 
 **STEP 1**: Propositional terms were expressed by algebraic terms as in the following; one can substitute more complex terms for $x$, $y$. Boole did not give a recursive definition, only some simple examples:
 
-| Terms | *MAL* | *LT* |   |   |
-| --- | --- | --- | --- | --- |
-| universe | 1 | p.15 | 1 | p.48 |
-| empty class | ––– |   | 0 | p.47 |
-| not $x$ | $1 - x$ | p.20 | $1 - x$ | p.48 |
-| $x$ and $y$ | $xy$ | p.16 | $xy$ | p.28 |
-| $x$ or $y$ (inclusive) | ––– |   | $x + y(1 - x)$ $xy + x(1 - y) + y(1- x)$ | p.56 |
-| $x$ or $y$ (exclusive) | ––– |   | $x(1 - y) + y(1 - x)$ | p.56 |
+<table> <thead> <tr class="vert-bot"> <th>Terms</th> <th colspan="2"><em>MAL</em></th> <th colspan="2"><em>LT</em></th> </tr> </thead> <tbody> <tr> <td>universe</td> <td>1</td> <td>p.15</td> <td>1</td> <td>p.48</td> </tr> <tr> <td>empty class</td> <td>&ndash;&ndash;&ndash;</td> <td>&nbsp;</td> <td>0</td> <td>p.47</td> </tr> <tr> <td>not $x$</td> <td>$1 - x$</td> <td>p.20</td> <td>$1 - x$</td> <td>p.48</td> </tr> <tr> <td>$x$ and $y$</td> <td>$xy$</td> <td>p.16</td> <td>$xy$</td> <td>p.28</td> </tr> <tr> <td>$x$ or $y$ (inclusive)</td> <td>&ndash;&ndash;&ndash;</td> <td>&nbsp;</td> <td>$x + y(1 - x)$ <br /> $xy + x(1 - y) + y(1- x)$</td> <td>p.56</td> </tr> <tr> <td>$x$ or $y$ (exclusive)</td> <td>&ndash;&ndash;&ndash;</td> <td>&nbsp;</td> <td>$x(1 - y) + y(1 - x)$</td> <td>p.56</td> </tr> </tbody> </table>
 
 **STEP 2**: Having expressed the propositional terms as algebraic terms, one then expressed the propositions as equations using the following; again one can substitute more complex terms for $x$, $y$, but not for $v$:
 
-| Primary Propositions | *MAL* (1847) | *LT* (1854) |   |   |
-| --- | --- | --- | --- | --- |
-| All $x$ is $y$ | $x(1-y) = 0$ | p.26 | $x = vy$ | pp.64,152 |
-| No $x$ is $y$ | $xy = 0$ |   | (not primary) | ––– |
-| All $x$ is all $y$ | (not primary) | ––– | $x = y$ |   |
-| Some $x$ is $y$ | $v = xy$ |   | $vx = vy$ |   |
-| Some $x$ is not $y$ | $v = x(1-y)$ |   | (not primary) | ––– |
+<table> <thead> <tr class="vert-bot"> <th>Primary <br /> Propositions</th> <th colspan="2"><em>MAL</em> (1847)</th> <th colspan="2"><em>LT</em> (1854)</th> </tr> </thead> <tbody> <tr> <td>All $x$ is $y$</td> <td>$x(1-y) = 0$</td> <td>p.26</td> <td>$x = vy$</td> <td>pp.64,152</td> </tr> <tr> <td>No $x$ is $y$</td> <td>$xy = 0$</td> <td>&nbsp;</td> <td>(not primary)</td> <td>&ndash;&ndash;&ndash;</td> </tr> <tr> <td>All $x$ is all $y$</td> <td>(not primary)</td> <td>&ndash;&ndash;&ndash;</td> <td>$x = y$</td> <td>&nbsp;</td> </tr> <tr> <td>Some $x$ is $y$</td> <td>$v = xy$</td> <td>&nbsp;</td> <td>$vx = vy$</td> <td>&nbsp;</td> </tr> <tr> <td>Some $x$ is not $y$</td> <td>$v = x(1-y)$</td> <td>&nbsp;</td> <td>(not primary)</td> <td>&ndash;&ndash;&ndash;</td> </tr> </tbody> </table>
 
 In *LT*, prior to chapter XV, the one on Aristotelian logic, Boole’s examples only used universal propositions. (One can speculate that he had encountered difficulties with particular propositions and avoided them.) Those of the form *All x is y* were first expressed as $x = vy$, and then $v$ was promptly eliminated, giving $x = xy$. (Similarly if $x$ was replaced by not-$x$, etc.) Boole said the elimination of $v$ was a convenient but unnecessary step. For the examples of *All x is y* in the first fourteen chapters he could simply have used the expression $x = xy$, skipping the use of the parameter $v$.
 
@@ -711,14 +699,7 @@ With this translation scheme it is clear that Boole’s treatment of secondary p
 
 Boole worked mainly with Aristotelian propositions in *MAL*, using the traditional division into categoricals and hypotheticals. In *LT* this division was replaced by the similar but more general primary versus secondary classification, where the subject and predicate were allowed to become complex names, and the number of propositions in an argument became unrestricted. With this the parallels between the logic of primary propositions and that of secondary propositions became clear, with one notable difference, namely it seems that the secondary propositions that Boole considered always translated into universal primary propositions.
 
-| Secondary Propositions | *MAL* (1847) | *LT* (1854) |   |   |
-| --- | --- | --- | --- | --- |
-| $X$ is true | $x = 1$ | p.51 | $x = 1$ | p.172 |
-| $X$ is false | $x = 0$ | p.51 | $x = 0$ | p.172 |
-| $X$ is true and $Y$ is true | $xy = 1$ | p.51 | $xy = 1$ | p.172 |
-| $X$ is true or $Y$ is true (inclusive) | $x + y -xy = 1$ | p.52 | ––– |   |
-| $X$ is true or $Y$ is true (exclusive) | $x -2xy+ y = 1$ | p.53 | $x(1 - y) + y(1 - x) = 1$ | p.173 |
-| If $X$ is true then $Y$ is true | $x(1-y) = 0$ | p.54 | $x = vy$ | p.173 |
+<table> <thead> <tr class="vert-bot"> <th>Secondary <br /> Propositions</th> <th colspan="2"><em>MAL</em> (1847)</th> <th colspan="2"><em>LT</em> (1854)</th> </tr> </thead> <tbody> <tr> <td>$X$ is true</td> <td>$x = 1$</td> <td>p.51</td> <td>$x = 1$</td> <td>p.172</td> </tr> <tr> <td>$X$ is false</td> <td>$x = 0$</td> <td>p.51</td> <td>$x = 0$</td> <td>p.172</td> </tr> <tr> <td>$X$ is true and $Y$ is true</td> <td>$xy = 1$</td> <td>p.51</td> <td>$xy = 1$</td> <td>p.172</td> </tr> <tr> <td>$X$ is true or $Y$ is true (inclusive)</td> <td>$x + y -xy = 1$</td> <td>p.52</td> <td>&ndash;&ndash;&ndash;</td> <td>&nbsp;</td> </tr> <tr> <td>$X$ is true or $Y$ is true (exclusive)</td> <td>$x -2xy+ y = 1$</td> <td>p.53</td> <td>$x(1 - y) + y(1 - x) = 1$</td> <td>p.173</td> </tr> <tr> <td>If $X$ is true then $Y$ is true</td> <td>$x(1-y) = 0$</td> <td>p.54</td> <td>$x = vy$</td> <td>p.173</td> </tr> </tbody> </table>
 
 ## References（引用注释）
 
@@ -734,31 +715,27 @@ Boole worked mainly with Aristotelian propositions in *MAL*, using the tradition
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boole). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/boole/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=boole&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/boole/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boole" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/boole/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=boole&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/boole/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Versions of Boole’s work annotated by Stanley Burris:
-- [*Algebra of Logic*](https://math.uwaterloo.ca/~snburris/htdocs/MAL_Nov_20_2022.pdf) (1847)
-- “[The Calculus of Logic](https://math.uwaterloo.ca/~snburris/htdocs/CL.pdf)” (1848)
-- [*An Investigation of The Laws of Thought*](https://math.uwaterloo.ca/~snburris/htdocs/LT_15_CHAPS.pdf) (1854), first 15 chapters.
-- [George Boole](https://mathshistory.st-andrews.ac.uk/Biographies/Boole/), MacTutor History of Mathematics Archive
-- Other entries at the MacTutor History of Mathematics Archive:
-- [Augustus De Morgan](https://mathshistory.st-andrews.ac.uk/Biographies/De_Morgan.html)
-- [Duncan Farquharson Gregory](https://mathshistory.st-andrews.ac.uk/Biographies/Gregory_Duncan.html)
-- [William Jevons](https://mathshistory.st-andrews.ac.uk/Biographies/Jevons.html)
-- [George Peacock](https://mathshistory.st-andrews.ac.uk/Biographies/Peacock.html)
-- [Ernst Schröder](https://mathshistory.st-andrews.ac.uk/Biographies/Schroder.html)
-- [Algebraic Logic Group](http://www.renyi.hu/staff/alglog.html), Alfred Reyni Institute of Mathematics, Hungarian Academy of Sciences
-- [George Boole 200](http://georgeboole200.ucc.ie/), maintained at University College Cork.
+* Versions of Boole’s work annotated by Stanley Burris:
+* [*Algebra of Logic*](https://math.uwaterloo.ca/~snburris/htdocs/MAL_Nov_20_2022.pdf) (1847)
+* “[The Calculus of Logic](https://math.uwaterloo.ca/~snburris/htdocs/CL.pdf)” (1848)
+* [*An Investigation of The Laws of Thought*](https://math.uwaterloo.ca/~snburris/htdocs/LT_15_CHAPS.pdf) (1854), first 15 chapters.
+* [George Boole](https://mathshistory.st-andrews.ac.uk/Biographies/Boole/), MacTutor History of Mathematics Archive
+* Other entries at the MacTutor History of Mathematics Archive:
+* [Augustus De Morgan](https://mathshistory.st-andrews.ac.uk/Biographies/De_Morgan.html)
+* [Duncan Farquharson Gregory](https://mathshistory.st-andrews.ac.uk/Biographies/Gregory_Duncan.html)
+* [William Jevons](https://mathshistory.st-andrews.ac.uk/Biographies/Jevons.html)
+* [George Peacock](https://mathshistory.st-andrews.ac.uk/Biographies/Peacock.html)
+* [Ernst Schröder](https://mathshistory.st-andrews.ac.uk/Biographies/Schroder.html)
+* [Algebraic Logic Group](http://www.renyi.hu/staff/alglog.html), Alfred Reyni Institute of Mathematics, Hungarian Academy of Sciences
+* [George Boole 200](http://georgeboole200.ucc.ie/), maintained at University College Cork.
 
 ## Related Entries
 
-algebra | algebra of logic tradition | Boolean algebra: the mathematics of
+[algebra](../a/algebra.md) | [algebra of logic tradition](../a/algebra-logic-tradition.md) | [Boolean algebra: the mathematics of](../b/boolalg-math.md)
 
 ### Acknowledgments
 

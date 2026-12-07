@@ -1,4 +1,5 @@
 # Byzantine Philosophy
+
 **First published Mon Sep 8, 2008; substantive revision Sun Sep 16, 2018**
 
 *Ierodiakonou, Katerina, Bydén, Börje*
@@ -246,11 +247,7 @@ Hence, Italos’ position on the three types of genera could be summarized as fo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=byzantine-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/byzantine-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=byzantine-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/byzantine-philosophy/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=byzantine-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/byzantine-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=byzantine-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/byzantine-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -258,7 +255,7 @@ Hence, Italos’ position on the three types of genera could be summarized as fo
 
 ## Related Entries
 
-afterlife | Alexander of Aphrodisias | Aristotle | Aristotle, commentators on | Aristotle, General Topics: logic | Aristotle, Special Topics: natural philosophy | conceptualism | metaphysics | Neoplatonism | nominalism: medieval versions of | Plato | Plato: middle period metaphysics and epistemology | Plotinus | Porphyry | Proclus | realism | theology, natural and natural religion | universals: the medieval problem of
+[afterlife](../a/afterlife.md) | [Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Aristotle, Special Topics: natural philosophy](../a/aristotle-natphil.md) | conceptualism | [metaphysics](../m/metaphysics.md) | [Neoplatonism](../n/neoplatonism.md) | nominalism: medieval versions of | [Plato](../p/plato.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [realism](../r/realism.md) | [theology, natural and natural religion](../n/natural-theology.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 [^kroll-1895]: Kroll, G. and P. Viereck (eds.), 1895, *Hermippus de astrologia dialogus*, Leipzig: Teubner.
 

@@ -1,4 +1,5 @@
 # Dante Alighieri
+
 **First published Mon Jan 29, 2001; substantive revision Fri Oct 2, 2026**
 
 *Aleksander, Jason, Wetherbee, Winthrop*
@@ -299,24 +300,20 @@ However, even if these two complications both hinder any straightforward assessm
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dante). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/dante/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=dante&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/dante/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dante" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dante/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dante&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dante/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 Excellent resources for further study of Dante include the following:
 
-- [The Dante Dartmouth Project](https://dante.dartmouth.edu/) offers a searchable full-text database containing more than seventy commentaries on the *Divine Comedy*.
-- The Dante Society of America’s [Dante Resources](https://www.dantesociety.org/what-we-do/dante-resources) page.
-- [Digital Dante](https://digitaldante.columbia.edu/) hosted by Columbia University’s Department of Italian includes an online commentary by Teodolinda Barolini, a tool for visualizing intertextual references in the *Divine Comedy*, image and sound galleries, and a variety of primary sources, translations, and secondary sources.
-- [The Princeton Dante Project](https://dante.princeton.edu/index.html) offers searchable primary texts and translations of most of the texts of Dante’s corpus of writings as well as a multimedia gallery and a variety of secondary sources.
+* [The Dante Dartmouth Project](https://dante.dartmouth.edu/) offers a searchable full-text database containing more than seventy commentaries on the *Divine Comedy*.
+* The Dante Society of America’s [Dante Resources](https://www.dantesociety.org/what-we-do/dante-resources) page.
+* [Digital Dante](https://digitaldante.columbia.edu/) hosted by Columbia University’s Department of Italian includes an online commentary by Teodolinda Barolini, a tool for visualizing intertextual references in the *Divine Comedy*, image and sound galleries, and a variety of primary sources, translations, and secondary sources.
+* [The Princeton Dante Project](https://dante.princeton.edu/index.html) offers searchable primary texts and translations of most of the texts of Dante’s corpus of writings as well as a multimedia gallery and a variety of secondary sources.
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | Arabic and Islamic Philosophy, disciplines in: psychology and philosophy of mind | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Boethius, Anicius Manlius Severinus | heaven and hell in Christian thought | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | medieval philosophy | medieval philosophy: literary forms of | Olivi, Peter John | political philosophy: medieval | Pseudo-Dionysius the Areopagite | Theology of Aristotle | world government
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [Arabic and Islamic Philosophy, disciplines in: psychology and philosophy of mind](../a/arabic-islamic-mind.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [heaven and hell in Christian thought](../h/heaven-hell.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [medieval philosophy](../m/medieval-philosophy.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [Olivi, Peter John](../o/olivi.md) | [political philosophy: medieval](../m/medieval-political.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [Theology of Aristotle](../t/theology-aristotle.md) | [world government](../w/world-government.md)
 
 [^alighieri-1994]: Alighieri, Dante, *La Commedia secondo l’antica vulgata*, ed. Giorgio Petrocchi, Florence: Le Lettere, 1994.
 

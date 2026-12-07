@@ -1,4 +1,5 @@
 # Belief Merging and Judgment Aggregation
+
 **First published Wed Jul 8, 2015; substantive revision Mon Jun 9, 2025**
 
 *Pigozzi, Gabriella*
@@ -17,12 +18,7 @@ The formal work on judgment aggregation stemmed from the “doctrinal paradox”
 
 In Kornhauser and Sager’s court example (1993), a three-member court has to reach a verdict in a breach of contract case between a plaintiff and a defendant. According to the contract law, the defendant is liable for breach of contract (proposition *r*) if and only if the contract forbid the defendant to do a certain action *X* (proposition *p*) and the defendant did action *X* (proposition *q*). Suppose that the three judges express the judgments as in Table 1.
 
-|   | Obligation (*p*) | Action (*q*) | Defendant liable (*r*) |
-| --- | --- | --- | --- |
-| Judge 1 | True | True | True |
-| Judge 2 | True | False | False |
-| Judge 3 | False | True | False |
-| Majority | True | True | False |
+<table> <tr> <td></td> <td>Obligation (<i>p</i>) </td> <td>Action (<i>q</i>) </td> <td>Defendant liable (<i>r</i>) </td> </tr> <tr> <td>Judge 1 </td> <td>True </td> <td>True </td> <td>True </td> </tr> <tr> <td>Judge 2 </td> <td>True </td> <td>False </td> <td>False </td> </tr> <tr> <td>Judge 3 </td> <td>False </td> <td>True </td> <td>False </td> </tr> <tr> <td>Majority </td> <td>True </td> <td> True </td> <td>False </td> </tr> </table>
 
 *Table 1:* The doctrinal paradox
 
@@ -185,16 +181,7 @@ $$\begin{align} K_1 &= \{p, q, r\} \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mymod(K_1)
 
 Table 2 shows the result for the majority operator that minimizes the sum of the Hamming distances. In the first column are all the interpretations for the propositional variables *p*, *q*, and *r*. The interpretations that are not models of the *IC* have a shaded background. So, for example, $(1,0,1)$ cannot be selected as the collective outcome because it violates the legal doctrine. The numbers in the $d_H (\cdot,K_1)$, $d_H(\cdot,K_{2})$, and $d_H(\cdot,K_{3})$ columns are the Hamming distances of each $K_i$ from the corresponding interpretation. In the last column are the sums of the Hamming distances.
 
-|   | $d_{H}(\cdot,K_{1})$ | $d_{H}(\cdot,K_{2})$ | $d_{H}(\cdot,K_{3})$ | $\Sigma(d_{H} (\cdot,E))$ |
-| --- | --- | --- | --- | --- |
-| $(1,1,1)$ | 0 | 2 | 2 | 4 |
-| $(1,1,0)$ | 1 | 1 | 1 | 3 |
-| $(1,0,1)$ | 1 | 3 | 1 | 5 |
-| $(1,0,0)$ | 2 | 2 | 0 | 4 |
-| $(0,1,1)$ | 1 | 1 | 3 | 5 |
-| $(0,1,0)$ | 2 | 0 | 2 | 4 |
-| $(0,0,1)$ | 2 | 2 | 2 | 6 |
-| $(0,0,0)$ | 3 | 1 | 1 | 5 |
+<table> <tr> <td></td> <td> $d_{H}(\cdot,K_{1})$ </td> <td> $d_{H}(\cdot,K_{2})$ </td> <td> $d_{H}(\cdot,K_{3})$ </td> <td> $\Sigma(d_{H} (\cdot,E))$ </td> </tr> <tr> <td> $(1,1,1)$ </td> <td> 0 </td> <td> 2 </td> <td> 2 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(1,1,0)$ </td> <td> 1 </td> <td> 1 </td> <td> 1 </td> <td> 3 </td> </tr> <tr style="background:lightgray"> <td> $(1,0,1)$ </td> <td> 1 </td> <td> 3 </td> <td> 1 </td> <td> 5 </td> </tr> <tr> <td> $(1,0,0)$ </td> <td> 2 </td> <td> 2 </td> <td> 0 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(0,1,1)$ </td> <td> 1 </td> <td> 1 </td> <td> 3 </td> <td> 5 </td> </tr> <tr> <td> $(0,1,0)$ </td> <td> 2 </td> <td> 0 </td> <td> 2 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(0,0,1)$ </td> <td> 2 </td> <td> 2 </td> <td> 2 </td> <td> 6 </td> </tr> <tr> <td> $(0,0,0)$ </td> <td> 3 </td> <td> 1 </td> <td> 1 </td> <td> 5 </td> </tr> </table>
 
 *Table 2*
 
@@ -234,11 +221,7 @@ In those situations in which we can assume that there is a fact of the matter (f
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=belief-merging). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/belief-merging/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=belief-merging&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/belief-merging/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=belief-merging" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/belief-merging/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=belief-merging&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/belief-merging/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -246,7 +229,7 @@ In those situations in which we can assume that there is a fact of the matter (f
 
 ## Related Entries
 
-Arrow’s theorem | epistemology: social | jury theorems | logic: of belief revision | social choice theory | social procedures, formal approaches
+[Arrow’s theorem](../a/arrows-theorem.md) | [epistemology: social](../e/epistemology-social.md) | [jury theorems](../j/jury-theorems.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [social choice theory](../s/social-choice.md) | [social procedures, formal approaches](../s/social-procedures.md)
 
 ### Acknowledgments
 
@@ -360,7 +343,7 @@ If $\varphi \vdash \IC$ then $\exists n \Delta_{\IC}^{n} (E,\varphi) \vdash\varp
 
 [^goldman-2004]: –––, 2004, “Group Knowledge versus Group Rationality: Two Approaches to Social Epistemology”, *Episteme: A Journal of Social Epistemology*, 1(1): 11–22.
 
-[^goldman-2010]: –––, 2010, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/epistemology-social/](https://plato.stanford.edu/archives/sum2010/entries/epistemology-social/)>.
+[^goldman-2010]: –––, 2010, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2010/entries/epistemology-social/](../e/epistemology-social.md)>.
 
 [^grégoire-2004]: Grégoire, E., 2004, “Extension of a Distance-based Fusion Framework”, in *Proceedings of the 8th International Conference on Sensor Fusion: Architectures, Algorithms and Applications*, pp. 282–286.
 
@@ -372,7 +355,7 @@ If $\varphi \vdash \IC$ then $\exists n \Delta_{\IC}^{n} (E,\varphi) \vdash\varp
 
 [^grossi-2014]: Grossi, D. and G. Pigozzi, 2014, *Judgment Aggregation: A Primer*, San Rafael, CA: Morgan & Claypool.
 
-[^hansson-2011]: Hansson, S.O., 2011, “Logic of Belief Revision”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/logic-belief-revision/](https://plato.stanford.edu/archives/fall2011/entries/logic-belief-revision/)>.
+[^hansson-2011]: Hansson, S.O., 2011, “Logic of Belief Revision”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/logic-belief-revision/](../l/logic-belief-revision.md)>.
 
 [^hartmann-2010]: Hartmann, S., G. Pigozzi, and J. Sprenger, 2010, “Reliable Methods of Judgment Aggregation”, *Journal of Logic and Computation*, 20(2): 603–617.
 
@@ -422,7 +405,7 @@ If $\varphi \vdash \IC$ then $\exists n \Delta_{\IC}^{n} (E,\varphi) \vdash\varp
 
 [^list-2002]: List, C., 2002, “A Possibility Theorem on Aggregation over Multiple Interconnected Propositions”, *Mathematical Social Sciences*, 45(1): 1–13.
 
-[^list-2013]: –––, 2013, “Social Choice Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](https://plato.stanford.edu/archives/win2013/entries/social-choice/)>.
+[^list-2013]: –––, 2013, “Social Choice Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/social-choice/](../s/social-choice.md)>.
 
 [^list-2002-2]: List, C. and P. Pettit, 2002, “Aggregating sets of judgments: an impossibility result”, *Economics and Philosophy*, 18: 89–110.
 
@@ -436,7 +419,7 @@ If $\varphi \vdash \IC$ then $\exists n \Delta_{\IC}^{n} (E,\varphi) \vdash\varp
 
 [^mongin-2008]: Mongin, P., 2008, “Factoring Out the Impossibility of Logical Aggregation”, *Journal of Economic Theory*, 141: 100–113.
 
-[^morreau-2014]: Morreau, M., 2014, “Arrow’s Theorem”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/arrows-theorem/](https://plato.stanford.edu/archives/win2014/entries/arrows-theorem/)>.
+[^morreau-2014]: Morreau, M., 2014, “Arrow’s Theorem”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/arrows-theorem/](../a/arrows-theorem.md)>.
 
 [^pauly-2006]: Pauly, M. and M. van Hees, 2006, “Logical Constraints on Judgment Aggregation”, *Journal of Philosophical Logic*, 35: 569–585.
 
@@ -454,7 +437,7 @@ If $\varphi \vdash \IC$ then $\exists n \Delta_{\IC}^{n} (E,\varphi) \vdash\varp
 
 [^revesz-1997]: –––, 1997, “On the Semantics of Arbitration”, *International Journal of Algebra and Computation*, 7(2): 133–160.
 
-[^roth-2011]: Roth, A.S., 2011, “Shared Agency”, *The Stanford Encyclopedia of Philosophy* (Spring 2011 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/shared-agency](https://plato.stanford.edu/archives/spr2011/entries/shared-agency)>.
+[^roth-2011]: Roth, A.S., 2011, “Shared Agency”, *The Stanford Encyclopedia of Philosophy* (Spring 2011 Edition), E.N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/shared-agency](../s/shared-agency.md)>.
 
 [^sen-1970]: Sen, A.K., 1970, *Collective Choice and Social Welfare*, San Francisco: Holden-Day.
 

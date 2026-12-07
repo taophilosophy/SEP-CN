@@ -2,7 +2,7 @@
 
 > （《carnap》词条补充材料，源：plato.stanford.edu/entries/carnap/semantics.html）
 
-#### Supplement to Rudolf Carnap
+## Supplement to Rudolf Carnap
 
 ## F. Semantics
 
@@ -24,8 +24,8 @@ On the more linguistic side, Richard Montague’s intensional semantics for natu
 
 The literature on Carnap’s semantics is so extensive that it would be impossible to give an adequate overview in a manageable space. We focus here (in section 1) on the intensional semantics of *Meaning and Necessity* as well as of Carnap’s technical article “Modalities and Quantification” (1946). (In his reply to Myhill in the Schilpp volume, Carnap suggested some improvements of his original semantics, which we will not cover here; see Myhill 1963, Carnap 1963b.) We conclude (in section 2) with a discussion of the question whether, or to what extent, his interest in intensional languages led Carnap to change his mind about the so-called “thesis of extensionality” he had maintained in the *Aufbau,* the *Logical Syntax*, and in other pre-semantic works.
 
-- 1. Intensional Semantics
-- 2. Carnap’s Extensionalism
+* 1\. Intensional Semantics
+* 2\. Carnap’s Extensionalism
 
 ### 1. Intensional Semantics
 

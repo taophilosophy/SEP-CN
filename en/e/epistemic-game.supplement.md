@@ -2,7 +2,7 @@
 
 > （《epistemic-game》词条补充材料，源：plato.stanford.edu/entries/epistemic-game/supplement.html）
 
-#### Supplement to Epistemic Foundations of Game Theory
+## Supplement to Epistemic Foundations of Game Theory
 
 ## Supplement to Epistemic Foundations of Game Theory
 

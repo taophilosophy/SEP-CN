@@ -1,4 +1,5 @@
 # The Philosophy of Childhood
+
 **First published Fri Sep 13, 2002; substantive revision Tue Jan 31, 2023**
 
 *Matthews, Gareth, Mullin, Amy*
@@ -33,10 +34,10 @@ It is, however, the work of Jean Piaget that has been most influential on the wa
 
 Take the concept of life. According to Piaget this concept is acquired in four stages (Piaget, 1929, Chapter 6)[^piaget-1929]
 
-- First Stage: Life is assimilated to activity in general
-- Second Stage: Life is assimilated to movement
-- Third Stage: Life is assimilated to spontaneous movement
-- Fourth Stage: Life is restricted to animals and plants
+* First Stage: Life is assimilated to activity in general
+* Second Stage: Life is assimilated to movement
+* Third Stage: Life is assimilated to spontaneous movement
+* Fourth Stage: Life is restricted to animals and plants
 
 These distinctions are suggestive, but they invite much more discussion than Piaget elicits from his child subjects. What is required for movement to be spontaneous? Is a bear alive during hibernation? We may suppose the Venus flytrap moves spontaneously. But does it really? What about other plants? And then there is the question of what Piaget can mean by calling the thinking of young children “animistic,” if, at their stage of cognitive development, their idea of life is simply “assimilated to activity in general.”
 
@@ -56,7 +57,7 @@ However, the cognitive theory of moral development formulated by Piaget in *The 
 
 Kohlberg presents a theory according to which morality develops in approximately six stages, though according to his research, few adults actually reach the fifth or sixth stages. In this respect Kohlberg’s theory departs from classic stage theory, as in Piaget, since the sequence of stages does not culminate in the capacity shared by normal adults. However, Kohlberg maintained that no one skips a stage or regresses to an earlier stage. Although Kohlberg sometimes considered the possibility of a seventh or eighth stage, these are his basic six: the premoral (the 1st involving punishment and obedience, and the 2nd naive hedonism), the morality of conventional role conformity (the 3rd involving seeking good relations, the 4th maintaining authority) and the morality of accepted principles (the 5th involving the morality of contract, individual rights and accepted law, the 6th individual principles of conscience). Kohlberg developed a test, which has been widely used, to determine the stage of any individual at any given time. The test requires responses to ethical dilemmas and is to be scored by consulting an elaborate manual.
 
-One of the most influential critiques of the Kohlberg theory is to be found in Carol Gilligan’s *In a Different Voice* (1982). Gilligan argues that Kohlberg’s rule-oriented conception of morality has an orientation toward justice, which she associates with stereotypically male thinking, whereas women and girls are perhaps more likely to approach moral dilemmas with a “care” orientation. One important issue in moral theory that the Kohlberg-Gilligan debate raises is that of the role and importance of moral feelings in the moral life (see the entry on feminist ethics).
+One of the most influential critiques of the Kohlberg theory is to be found in Carol Gilligan’s *In a Different Voice* (1982). Gilligan argues that Kohlberg’s rule-oriented conception of morality has an orientation toward justice, which she associates with stereotypically male thinking, whereas women and girls are perhaps more likely to approach moral dilemmas with a “care” orientation. One important issue in moral theory that the Kohlberg-Gilligan debate raises is that of the role and importance of moral feelings in the moral life (see the entry on [feminist ethics](../f/feminism-ethics.md)).
 
 Another line of approach to moral development is to be found in the work of Martin Hoffman (1982)[^hoffman-1982]. Hoffman describes the development of empathetic feelings and responses in four stages. Hoffman’s approach allows one to appreciate the possibility of genuine moral feelings, and so of genuine moral agency, in a very small child. By contrast, Kohlberg’s moral-dilemma tests will assign pre-schoolers and even early elementary-school children to a pre-moral level.
 
@@ -66,7 +67,7 @@ While much of the discussion of children’s moral development has occurred with
 
 ## 4. Children’s Rights
 
-For a full discussion of children’s interests and children’s rights see the entry on the rights of children.
+For a full discussion of children’s interests and children’s rights see the entry on the [rights of children](../r/rights-children.md).
 
 ## 5. Childhood Agency and Autonomy
 
@@ -80,7 +81,7 @@ Perhaps the most wrenching cases in which adults have come to let children play 
 
 While family law and medical ethics are domains in which children capable of expressing preferences are increasingly encouraged to do so, there remains considerable controversy within philosophy as to the kind of authority that should be given to children’s preferences. There is widespread agreement that most children’s capacity to eventually become autonomous is morally important and that adults who interact with them have significant responsibility to ensure that this capacity is nurtured (Feinberg 1980)[^feinberg-1980]. At the same time it is typical for philosophers to be skeptical about the capacity for children under the age of ten to have any capacity for autonomy, either because they are judged not to care stably about anything (Oshana 2005, Schapiro 1999)[^oshana-2005][^schapiro-1999], lack information, experience and cognitive maturity (Levinson 1999, Ross 1998)[^levinson-1999][^ross-1998], or are too poor at critical reflection (Levinson 1999)[^levinson-1999].
 
-Mullin (2007, 2014)[^mullin-2007][^mullin-2014] argues that consideration of children’s capacity for autonomy should operate with a relatively minimal understanding of autonomy as self-governance in the service of what the person cares about (with the objects of care conceived broadly to include principles, relationships, activities and things). Children’s attachment to those they love (including their parents) can therefore be a source of autonomy. When a person, adult or child, acts autonomously, he or she finds the activity meaningful and embraces the goal of the action. This contrasts both with a lack of motivation and with feeling pressured by others to achieve outcomes desired by them. Autonomy in this sense requires capacities for impulse control, caring stably about some things, connecting one’s goals to one’s actions, and confidence that one can achieve at least some of one’s goals by directing one’s actions. It does not require extensive ability to engage in critical self-reflection, or substantive independence. The ability to act autonomously in a particular domain will depend, however, on whether one’s relationships with others are autonomy supporting. This is in keeping with feminist work on relational autonomy. See the entry on Feminist Perspectives on Autonomy.
+Mullin (2007, 2014)[^mullin-2007][^mullin-2014] argues that consideration of children’s capacity for autonomy should operate with a relatively minimal understanding of autonomy as self-governance in the service of what the person cares about (with the objects of care conceived broadly to include principles, relationships, activities and things). Children’s attachment to those they love (including their parents) can therefore be a source of autonomy. When a person, adult or child, acts autonomously, he or she finds the activity meaningful and embraces the goal of the action. This contrasts both with a lack of motivation and with feeling pressured by others to achieve outcomes desired by them. Autonomy in this sense requires capacities for impulse control, caring stably about some things, connecting one’s goals to one’s actions, and confidence that one can achieve at least some of one’s goals by directing one’s actions. It does not require extensive ability to engage in critical self-reflection, or substantive independence. The ability to act autonomously in a particular domain will depend, however, on whether one’s relationships with others are autonomy supporting. This is in keeping with feminist work on relational autonomy. See the entry on [Feminist Perspectives on Autonomy](../f/feminism-autonomy.md).
 
 The orthodox position that children are paradigmatic examples of a lack of autonomy has begun to change as more philosophers argue that even children far from the cusp of adulthood may be capable of acting autonomously in some areas of their lives (Bou-Habib and Olsaretti 2015, Hannan 2018a, Mullin 2007, 2014)[^bou-habib-2015][^hannan-2018a][^mullin-2007][^mullin-2014]. However, others argue that even when children have capacities like those possessed by adults, societies shold protect children rather than deferring to their autonomy when children’s decisions might lead to very negative consequences for them (Betzler 2022, Claassen and Anderson 2012, Franklin-Hall 2013)[^anderson-2012][^betzler-2022][^franklin-2013].
 
@@ -98,7 +99,7 @@ Even more recently, some philosophers (Hannan 2018b, Hannan and Leland 2018)[^ha
 
 ## 7. Philosophical Thinking in Children
 
-For a full discussion of this topic see the entry on Philosophy for Children.
+For a full discussion of this topic see the entry on [Philosophy for Children](../c/children.md).
 
 ## 8. Moral Status of Children
 
@@ -108,7 +109,7 @@ When children are judged to have moral status because of their potential to deve
 
 Sometimes the approaches may be combined. For instance, Warren writes that young children and other non-paradigmatic humans have moral status for two sorts of reasons: “their rights are based not only on the value which they themselves place upon their lives and well-being, but also on the value which other human beings place on them.” (1992. 197) In addition to these three most common approaches, Mullin (2011)[^mullin-2011] develops a fourth: some non-paradigmatic children (and adults) have moral status not simply because others value them but because they are themselves capable of being active participants in morally valuable relationships with others. These relationships express care for others beyond their serving as means for one’s own satisfaction. Approaches to moral status that emphasize children’s capacity to care for others in morally valuable relationships also raise interesting questions about children’s moral responsibilities within those relationships (see Mullin 2010)[^mullin-2010].
 
-For more on this topic see the entry on the grounds of moral status.
+For more on this topic see the entry on the [grounds of moral status](../g/grounds-moral-status.md).
 
 ## 9. Other Issues
 
@@ -120,19 +121,15 @@ The topics discussed above hardly exhaust the philosophy of childhood. Thus, we 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=childhood). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/childhood/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=childhood&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/childhood/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=childhood" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/childhood/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=childhood&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/childhood/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Gregory Kingsley](http://en.wikipedia.org/wiki/Gregory_Kingsley) entry at Wikipedia
+* [Gregory Kingsley](http://en.wikipedia.org/wiki/Gregory_Kingsley) entry at Wikipedia
 
 ## Related Entries
 
-children, philosophy for | innateness: historical controversies | moral status, grounds of | parenthood and procreation | rights: of children
+[children, philosophy for](../c/children.md) | [innateness: historical controversies](../i/innateness-history.md) | [moral status, grounds of](../g/grounds-moral-status.md) | [parenthood and procreation](../p/parenthood.md) | [rights: of children](../r/rights-children.md)
 
 [^anderson-2012]: Anderson, J. and Claassen, R., 2012, “Sailing alone: Teenage autonomy and regimes of childhood,” *Law and Philosophy*, 31(5): 495–522.
 

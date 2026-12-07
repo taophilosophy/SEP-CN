@@ -1,4 +1,5 @@
 # Causal Theories of Mental Content
+
 **First published Thu Feb 4, 2010; substantive revision Thu Aug 12, 2021**
 
 *Adams, Fred, Aizawa, Ken*
@@ -19,7 +20,7 @@ Fred Dretske’s 1981 *Knowledge and the Flow of Information* offered a much exp
 
 Jerry Fodor’s 1984 “Semantics, Wisconsin Style” gave the problem of distinguishing content-determining causes from non-content determining causes its best-known guise as “the disjunction problem”. How can a causal theory of content say that “X” has the non-disjunctive content dog, rather than the disjunctive content dog-or-blow-to-the-head, when both dogs and blows to the head cause instances of “X”? By 1987, in *Psychosemantics*, Fodor published his first attempt at an alternative method of solving the disjunction problem, the Asymmetric (Causal) Dependency Theory. This theory was further refined for the title essay in Fodor’s 1990 book *A Theory of Content and Other Essays*.
 
-Although these causal theories have subsequently spawned a significant critical literature, other related causal theories have also been advanced. Two of these are teleosemantic theories that are sometimes contrasted with causal theories. (Cf., e.g., Papineau (1984)[^papineau-1984], Millikan (1989)[^millikan-1989], and the entry on teleological theories of mental content.) Other more purely causal theories are Dan Lloyd’s (1987, 1989)[^lloyd-1987][^lloyd-1989] Dialectical Theory of Representation, Robert Rupert’s (1999)[^rupert-1999] Best Test Theory (see section 3.5 below), Marius Usher’s (2001)[^usher-2001] Statistical Referential Theory, and Dan Ryder’s (2004)[^ryder-2004] SINBAD neurosemantics.
+Although these causal theories have subsequently spawned a significant critical literature, other related causal theories have also been advanced. Two of these are teleosemantic theories that are sometimes contrasted with causal theories. (Cf., e.g., Papineau (1984)[^papineau-1984], Millikan (1989)[^millikan-1989], and the entry on [teleological theories of mental content](../c/content-teleological.md).) Other more purely causal theories are Dan Lloyd’s (1987, 1989)[^lloyd-1987][^lloyd-1989] Dialectical Theory of Representation, Robert Rupert’s (1999)[^rupert-1999] Best Test Theory (see section 3.5 below), Marius Usher’s (2001)[^usher-2001] Statistical Referential Theory, and Dan Ryder’s (2004)[^ryder-2004] SINBAD neurosemantics.
 
 Causal theories of mental content are typically developed in the context of four principal assumptions. First, they typically presuppose that there is a difference between derived and underived meaning.[^note-2] Normal humans can use one thing, such as “%”, to mean percent. They can use certain large red octagons to mean that one is to stop at an intersection. In such cases, there are collective arrangements that confer relatively specific meanings on relatively specific objects. In the case of human minds, however, it is proposed that thoughts can have the meanings or contents they do without recourse to collective arrangements. It is possible to think about percentage or ways of negotiating intersections prior to collective social arrangements. It, therefore, appears that the contents of our thoughts do not acquire the content they do in the way that “%” and certain large red octagons do. Causal theories of mental content presuppose that mental contents are underived, hence attempt to explain how underived meaning arises.
 
@@ -120,21 +121,7 @@ A relatively more recent causal theory is Robert Rupert’s (1999)[^rupert-1999]
 
 To put the idea succinctly, “X” means, or refers to, those things that are the most powerful stimulants of “X”. That said, we need an account of what it is for a member of a natural kind to be more efficient in causing “X”s than are other natural kinds. We need an account of how to measure the power of a stimulus. This might be explained in terms of a kind of biography.
 
-|   | “X₁” | “X₂” | “X₃” | “X₄” | “X₅” |
-| --- | --- | --- | --- | --- | --- |
-| K₁ |   | 1 | 1 | 1 |   |
-| K₁ | 1 | 1 | 1 |   |   |
-| K₁ | 1 | 1 |   |   |   |
-| K₁ |   | 1 | 1 | 1 |   |
-| K₁ | 1 | 1 | 1 |   |   |
-| K₁ | 1 | 1 |   |   |   |
-| K₂ | 1 |   |   |   |   |
-| K₂ | 1 |   |   |   |   |
-| K₂ | 1 | 1 |   |   |   |
-| K₃ |   | 1 |   |   |   |
-| K₃ |   | 1 |   |   |   |
-| K₃ |   | 1 |   |   |   |
-| K₃ | 1 |   |   |   |   |
+<table> <tbody> <tr> <td> </td> <td>&ldquo;X<sub>1</sub>&rdquo;</td> <td>&ldquo;X<sub>2</sub>&rdquo;</td> <td>&ldquo;X<sub>3</sub>&rdquo;</td> <td>&ldquo;X<sub>4</sub>&rdquo;</td> <td>&ldquo;X<sub>5</sub>&rdquo;</td> </tr> <tr> <td>K<sub>1</sub></td> <td></td> <td>1</td> <td>1</td> <td>1</td> <td></td> </tr> <tr> <td>K<sub>1</sub></td> <td>1</td> <td>1</td> <td>1</td> <td></td> <td></td> </tr> <tr> <td>K<sub>1</sub></td> <td>1</td> <td>1</td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>1</sub></td> <td></td> <td>1</td> <td>1</td> <td>1</td> <td></td> </tr> <tr> <td>K<sub>1</sub></td> <td>1</td> <td>1</td> <td>1</td> <td></td> <td></td> </tr> <tr> <td>K<sub>1</sub></td> <td>1</td> <td>1</td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>2</sub></td> <td>1</td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>2</sub></td> <td>1</td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>2</sub></td> <td>1</td> <td>1</td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>3</sub></td> <td></td> <td>1</td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>3</sub></td> <td></td> <td>1</td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>3</sub></td> <td></td> <td>1</td> <td></td> <td></td> <td></td> </tr> <tr> <td>K<sub>3</sub></td> <td>1</td> <td></td> <td></td> <td></td> <td></td> </tr> </tbody> </table>
 
 *Figure 1.* A spreadsheet biography
 
@@ -255,11 +242,7 @@ Although philosophers and cognitive scientists frequently propose to dispense wi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=content-causal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/content-causal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=content-causal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/content-causal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=content-causal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/content-causal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=content-causal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/content-causal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -267,7 +250,7 @@ Although philosophers and cognitive scientists frequently propose to dispense wi
 
 ## Related Entries
 
-consciousness: representational theories of | externalism about the mind | intentionality | language of thought hypothesis | meaning, theories of | mental content: narrow | mental content: nonconceptual | mental content: teleological theories of
+[consciousness: representational theories of](../c/consciousness-representational.md) | [externalism about the mind](../c/content-externalism.md) | [intentionality](../i/intentionality.md) | [language of thought hypothesis](../l/language-thought.md) | [meaning, theories of](../m/meaning.md) | [mental content: narrow](../c/content-narrow.md) | [mental content: nonconceptual](../c/content-nonconceptual.md) | [mental content: teleological theories of](../c/content-teleological.md)
 
 ## Notes（原文脚注）
 

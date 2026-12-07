@@ -2,15 +2,15 @@
 
 > （《formal-epistemology》词条补充材料，源：plato.stanford.edu/entries/formal-epistemology/supplement.html）
 
-#### Supplement to Formal Epistemology
+## Supplement to Formal Epistemology
 
 ## Technical Supplement
 
-- 1. Elementary Theorems of Probability Theory
-- 2. The Raven Paradox
-- 3. Foundationalism
-- 4. Epistemic Logic
-- 5. The Meaning of ‘If …then …’
+* 1\. Elementary Theorems of Probability Theory
+* 2\. The Raven Paradox
+* 3\. Foundationalism
+* 4\. Epistemic Logic
+* 5\. The Meaning of ‘If …then …’
 
 ### 1. Elementary Theorems of Probability Theory
 

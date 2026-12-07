@@ -1,4 +1,5 @@
 # Simone de Beauvoir
+
 **First published Tue Aug 17, 2004; substantive revision Wed Jan 11, 2023**
 
 *Bergoffen, Debra, Burke, Megan*
@@ -219,20 +220,16 @@ Additionally, Beauvoir’s work inspires feminist philosophical analyses of vari
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beauvoir). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/beauvoir/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=beauvoir&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/beauvoir/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beauvoir" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/beauvoir/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=beauvoir&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/beauvoir/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Simone de Beauvoir](http://www.tameri.com/csw/exist/beauvoir.shtml), maintained by C.S. Wyatt
-- [Simone de Beauvoir](http://www.philosophypages.com/ph/beav.htm), at the Philosophy pages, maintained by Garth Kemmerling.
+* [Simone de Beauvoir](http://www.tameri.com/csw/exist/beauvoir.shtml), maintained by C.S. Wyatt
+* [Simone de Beauvoir](http://www.philosophypages.com/ph/beav.htm), at the Philosophy pages, maintained by Garth Kemmerling.
 
 ## Related Entries
 
-ambiguity | existentialism | feminist philosophy | feminist philosophy, approaches: intersections between analytic and continental philosophy | feminist philosophy, approaches: intersections between pragmatist and continental philosophy | feminist philosophy, interventions: aesthetics | feminist philosophy, interventions: ethics | feminist philosophy, interventions: history of philosophy | feminist philosophy, interventions: metaphysics | feminist philosophy, topics: perspectives on class and work | feminist philosophy, topics: perspectives on power | feminist philosophy, topics: perspectives on sex and gender | Hegel, Georg Wilhelm Friedrich | Heidegger, Martin | liberty: positive and negative | marriage and domestic partnership | Marx, Karl | Merleau-Ponty, Maurice | phenomenology | Sartre, Jean-Paul
+[ambiguity](../a/ambiguity.md) | [existentialism](../e/existentialism.md) | [feminist philosophy](../f/feminist-philosophy.md) | [feminist philosophy, approaches: intersections between analytic and continental philosophy](../f/femapproach-analy-cont.md) | [feminist philosophy, approaches: intersections between pragmatist and continental philosophy](../f/femapproach-prag-cont.md) | [feminist philosophy, interventions: aesthetics](../f/feminism-aesthetics.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: history of philosophy](../f/feminism-femhist.md) | [feminist philosophy, interventions: metaphysics](../f/feminism-metaphysics.md) | [feminist philosophy, topics: perspectives on class and work](../f/feminism-class.md) | [feminist philosophy, topics: perspectives on power](../f/feminist-power.md) | [feminist philosophy, topics: perspectives on sex and gender](../f/feminism-gender.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Heidegger, Martin](../h/heidegger.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [marriage and domestic partnership](../m/marriage.md) | [Marx, Karl](../m/marx.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 [^beauvoir-1927]: 1927, *4e cahier*, holograph manuscript, Paris: Bibliothèque Nationale.
 

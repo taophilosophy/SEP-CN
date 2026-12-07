@@ -1,4 +1,5 @@
 # Anthony Collins
+
 **First published Mon Aug 25, 2003; substantive revision Thu Sep 4, 2025**
 
 *Uzgalis, William*
@@ -31,21 +32,21 @@ In December 1723 Collins’ only son suddenly became ill and died. His father wa
 
 ### 1.2 Chief Works
 
-- *An Essay Concerning the Use of Reason*, 1707
-- Collins contributions to the Clarke–Collins controversy:
-- *A Letter to Mr. Dodwell*, 1706
-- *A Reply to Mr. Clarke’s Defence of His Letter to Mr. Dodwell*
-- *Reflections on Mr. Clarke’s Second Defence of His Letter to Mr. Dodwell*
-- *An Answer to Mr. Clarke’s Third Defence of His Letter to Mr. Dodwell*, 1708
-- *Priestcraft In Perfection*, 1710
-- *A Vindication of the Divine Attributes, in some Remarks on His Grace the Archbishop of Dublin’s sermon entitled “Divine Predestination Consistent with the Freedom of Man’s Will”*, 1710
-- *A Discourse of Free-Thinking*, 1713
-- *Philosophical Inquiry Concerning Human Liberty*, 1717
-- *A Discourse on the Grounds and Reasons of the Christian Religion*, 1724
-- *An Historical and Critical Essay on the Thirty Nine Articles of the Church of England*, 1724
-- *The Scheme of Literal Prophecy Considered*, 1726
-- *A Letter to the Reverend Dr. Rogers*, 1727
-- *A Discourse concerning Ridicule and Irony in Writing*, 1729
+* *An Essay Concerning the Use of Reason*, 1707
+* Collins contributions to the Clarke–Collins controversy:
+* *A Letter to Mr. Dodwell*, 1706
+* *A Reply to Mr. Clarke’s Defence of His Letter to Mr. Dodwell*
+* *Reflections on Mr. Clarke’s Second Defence of His Letter to Mr. Dodwell*
+* *An Answer to Mr. Clarke’s Third Defence of His Letter to Mr. Dodwell*, 1708
+* *Priestcraft In Perfection*, 1710
+* *A Vindication of the Divine Attributes, in some Remarks on His Grace the Archbishop of Dublin’s sermon entitled “Divine Predestination Consistent with the Freedom of Man’s Will”*, 1710
+* *A Discourse of Free-Thinking*, 1713
+* *Philosophical Inquiry Concerning Human Liberty*, 1717
+* *A Discourse on the Grounds and Reasons of the Christian Religion*, 1724
+* *An Historical and Critical Essay on the Thirty Nine Articles of the Church of England*, 1724
+* *The Scheme of Literal Prophecy Considered*, 1726
+* *A Letter to the Reverend Dr. Rogers*, 1727
+* *A Discourse concerning Ridicule and Irony in Writing*, 1729
 
 ## 2. The Clarke–Collins Correspondence (1707–08)
 
@@ -463,20 +464,16 @@ Pierre Desmaizeaux knew Collins for some 26 years and was his friend and collabo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collins). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/collins/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=collins&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/collins/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collins" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/collins/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=collins&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/collins/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Anthony Collins](https://en.wikipedia.org/wiki/Anthony_Collins), entry in *Wikipedia*.
-- [Anthony Collins Collection](https://openlibrary.org/subjects/person:anthony_collins_(1676-1729)), the Open Library’s collection of books by or related to Anthony Collins.
+* [Anthony Collins](https://en.wikipedia.org/wiki/Anthony_Collins), entry in *Wikipedia*.
+* [Anthony Collins Collection](https://openlibrary.org/subjects/person:anthony_collins_(1676-1729)), the Open Library’s collection of books by or related to Anthony Collins.
 
 ## Related Entries
 
-analogy: medieval theories of | Bayle, Pierre | Berkeley, George | Cambridge Platonists | Clarke, Samuel | consciousness | determinism: causal | emergent properties | free will | free will: divine foreknowledge and | Hobbes, Thomas | Locke, John | personal identity
+[analogy: medieval theories of](../a/analogy-medieval.md) | [Bayle, Pierre](../b/bayle.md) | [Berkeley, George](../b/berkeley.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Clarke, Samuel](../c/clarke.md) | [consciousness](../c/consciousness.md) | [determinism: causal](../d/determinism-causal.md) | [emergent properties](../p/properties-emergent.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [Hobbes, Thomas](../h/hobbes.md) | [Locke, John](../l/locke.md) | [personal identity](../i/identity-personal.md)
 
 ### Acknowledgments
 
@@ -486,7 +483,7 @@ The editors would like to thank Sally Ferguson for noticing and reporting a numb
 
 [^note-1]: For an excellent brief account of these men and others, see the article “Deism” by Ernest Campbell Mossner (1967b).
 
-[^note-2]: Collins does not use the term ‘emergent property’ but it seems strikingly appropriate. Scholars generally trace the origin of the school of British emergentism of the late nineteenth and twentieth centuries to John Stuart Mill’s System of Logic (1843) (see McLaughlin 1992 [2008])[^mclaughlin-1992]. Mill also does not use the terms ‘emergence’ or ‘emergent property’ (1992 [2008: 25]). The term was first used by George Henry Lewes in a philosophical sense in his 1875 *Problems of Life and Mind* (see the entry on emergent properties). So, it may be of some historical interest that Collins’ argument that there are wholes (such as the brain) that have properties (such as consciousness) that are not had by any of its parts in addition to wholes all of whose properties are derived from their parts (with similar causal language) antedates Mill’s distinction between heteropathic causes and effects and the Composition of causes by some 137 years. I doubt that there is any evidence of the British emergentist philosophers reading or being influenced by Collins. Nonetheless, this may affect our judgment of Collins’ originality as a philosopher.
+[^note-2]: Collins does not use the term ‘emergent property’ but it seems strikingly appropriate. Scholars generally trace the origin of the school of British emergentism of the late nineteenth and twentieth centuries to John Stuart Mill’s System of Logic (1843) (see McLaughlin 1992 [2008])[^mclaughlin-1992]. Mill also does not use the terms ‘emergence’ or ‘emergent property’ (1992 [2008: 25]). The term was first used by George Henry Lewes in a philosophical sense in his 1875 *Problems of Life and Mind* (see the entry on [emergent properties](../p/properties-emergent.md)). So, it may be of some historical interest that Collins’ argument that there are wholes (such as the brain) that have properties (such as consciousness) that are not had by any of its parts in addition to wholes all of whose properties are derived from their parts (with similar causal language) antedates Mill’s distinction between heteropathic causes and effects and the Composition of causes by some 137 years. I doubt that there is any evidence of the British emergentist philosophers reading or being influenced by Collins. Nonetheless, this may affect our judgment of Collins’ originality as a philosopher.
 
 [^note-3]: Clarke holds a version of what John Cottingham has called an “heirloom theory of causality” since the theory requires that the effect ‘inherit’ some property from its cause. There are a variety of different versions of this kind of theory, some more reductionist than others. Clarke holds a strongly reductionist version. Collins, by contrast, holds that causes and effects need have nothing in common. In this respect he is a precursor of Hume.
 

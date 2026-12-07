@@ -1,4 +1,5 @@
 # Atheism and Agnosticism
+
 **First published Wed Aug 2, 2017; substantive revision Tue Mar 22, 2022**
 
 *Draper, Paul*
@@ -103,17 +104,17 @@ One possible flaw in the proposed account of global atheism is that it seems to 
 
 According to one relatively modest form of agnosticism, neither versatile theism nor its denial, global atheism, is known to be true. Robin Le Poidevin (2010: 76) argues for this position as follows:
 
-- (1)There is no firm basis upon which to judge that theism or atheism is intrinsically more probable than the other.
+* (1)There is no firm basis upon which to judge that theism or atheism is intrinsically more probable than the other.
 
-- (2)There is no firm basis upon which to judge that the total evidence favors theism or atheism over the other.
+* (2)There is no firm basis upon which to judge that the total evidence favors theism or atheism over the other.
 
 It follows from (1) and (2) that
 
-- (3)There is no firm basis upon which to judge that theism or atheism is more probable than the other.
+* (3)There is no firm basis upon which to judge that theism or atheism is more probable than the other.
 
 It follows from (3) that
 
-- (4)Agnosticism is true: neither theism nor atheism is known to be true.
+* (4)Agnosticism is true: neither theism nor atheism is known to be true.
 
 Le Poidevin takes “theism” in its broadest sense to refer to the proposition that there exists a being that is the ultimate and intentional cause of the universe’s existence and the ultimate source of love and moral knowledge (2010: 52). (He doesn’t use the term “versatile theism”, but this would be his account of its meaning.) By the “intrinsic probability” of a proposition, he means, roughly, the probability that a proposition has “before the evidence starts to come in” (2010: 49). This probability depends solely on *a priori* considerations like the intrinsic features of the content of the proposition in question (e.g., the size of that content).
 
@@ -129,13 +130,13 @@ Of course, even if the two premises of Le Poidevin’s argument are true, it doe
 
 Almost all well-known arguments for atheism are arguments for a particular version of local atheism. One possible exception to this rule is an argument recently made popular by some New Atheists, although it was not invented by them. Gary Gutting (2013)[^gutting-2013] calls this argument the “no arguments argument” for atheism:
 
-- (1)The absence of good reasons to believe that God exists is itself a good reason to believe that God does not exist.
+* (1)The absence of good reasons to believe that God exists is itself a good reason to believe that God does not exist.
 
-- (2)There is no good reason to believe that God exists.
+* (2)There is no good reason to believe that God exists.
 
 It follows from (1) and (2) that
 
-- (3)There is good reason to believe that God does not exist.
+* (3)There is good reason to believe that God does not exist.
 
 Notice the obvious relevance of this argument to agnosticism. According to one prominent member of the agnosticism family, we have no good reason to believe that God exists and no good reason to believe that God does not exist. Clearly, if the first premise of this argument is true, then this version of agnosticism must be false.
 
@@ -169,21 +170,21 @@ This sort of argument is very relevant to the issue of which of atheism and thei
 
 In the version of the low priors argument formulated below, the basic approach described above is improved by comparing omni-theism, not simply to its denial, but instead to a more specific atheistic hypothesis called “source physicalism”. Unlike ontological physicalism, source physicalism is a claim about the source of mental entities, not about their nature. Source physicalists, whether they are ontological physicalists or ontological dualists, believe that the physical world existed before the mental world and caused the mental world to come into existence, which implies that all mental entities are causally dependent on physical entities. Further, even if they are ontological dualists, source physicalists need not claim that mental entities never cause physical entities or other mental entities, but they must claim that there would be no mental entities were it not for the prior existence (and causal powers) of one or more physical entities. The argument proceeds as follows:
 
-- (1)The total evidence does not favor omni-theism over source physicalism.
+* (1)The total evidence does not favor omni-theism over source physicalism.
 
-- (2)Source physicalism is many times more probable intrinsically than omni-theism.
+* (2)Source physicalism is many times more probable intrinsically than omni-theism.
 
 It follows from (1) and (2) that
 
-- (3)Source physicalism is many times more probable than omni-theism.
+* (3)Source physicalism is many times more probable than omni-theism.
 
 It follows from (3) that
 
-- (4)Omni-theism is very probably false.
+* (4)Omni-theism is very probably false.
 
 It follows from (4) that
 
-- (5)Atheism (understood here as the denial of omni-theism) is very probably true.
+* (5)Atheism (understood here as the denial of omni-theism) is very probably true.
 
 Only the argument’s two premises—steps (1) and (2)—are controversial. The other steps in the argument all clearly follow from previous steps.
 
@@ -213,23 +214,23 @@ As everyone knows, good stories never begin with the line “and they lived happ
 
 Here is one possible formulation of this argument:
 
-- (1)Aesthetic deism is at least as probable intrinsically as omni-theism.
+* (1)Aesthetic deism is at least as probable intrinsically as omni-theism.
 
-- (2)The total evidence excluding “the data of good and evil” does not favor omni-theism over aesthetic deism.
+* (2)The total evidence excluding “the data of good and evil” does not favor omni-theism over aesthetic deism.
 
-- (3)Given the total evidence excluding the data of good and evil, the data of good and evil strongly favor aesthetic deism over omni-theism.
+* (3)Given the total evidence excluding the data of good and evil, the data of good and evil strongly favor aesthetic deism over omni-theism.
 
 It follows from (1), (2), and (3) that
 
-- (4)Aesthetic deism is many times more probable than omni-theism.
+* (4)Aesthetic deism is many times more probable than omni-theism.
 
 It follows from (4) that
 
-- (5)Omni-theism is very probably false.
+* (5)Omni-theism is very probably false.
 
 It follows from (5) that
 
-- (6)Atheism (understood here as the denial of omni-theism) is very probably true.
+* (6)Atheism (understood here as the denial of omni-theism) is very probably true.
 
 Steps (4)–(6) of this argument are the same as steps (3)–(5) of the low priors argument except that “source physicalism” in step (3) of the low priors argument is replaced by “aesthetic deism” in step (4) of the decisive evidence argument. This makes no difference as far as the inference from step (4) to step (5) is concerned. That inference, like the inferences from steps (1)–(3) to step (4) and from step (5) to step (6), is clearly correct. The key question, then, is whether premises (1), (2), and (3) are all true.
 
@@ -259,19 +260,19 @@ Another difference concerns the object of the two forms of agnosticism. The agno
 
 Such an argument can be formulated as follows:
 
-- (1)Atheism (understood here as the denial of omni-theism) is very probably true.
+* (1)Atheism (understood here as the denial of omni-theism) is very probably true.
 
-- (2)If atheism is very probably true, then atheistic belief is rationally permissible.
+* (2)If atheism is very probably true, then atheistic belief is rationally permissible.
 
 It follows from (1) and (2) that
 
-- (3)Atheistic belief is rationally permissible.
+* (3)Atheistic belief is rationally permissible.
 
-- (4)If strong agnosticism (about omni-theism) is true (that is, if withholding judgment about the truth or falsity of omni-theism is rationally required), then atheistic belief is not rationally permissible.
+* (4)If strong agnosticism (about omni-theism) is true (that is, if withholding judgment about the truth or falsity of omni-theism is rationally required), then atheistic belief is not rationally permissible.
 
 It follows from (3) and (4) that
 
-- (5)Strong agnosticism (about omni-theism) is false.
+* (5)Strong agnosticism (about omni-theism) is false.
 
 Premise (1) was defended in section 6, premise (4) is true by the definition of “strong agnosticism”, and steps (3) and (5) follow from earlier steps by *modus ponens* and *modus tollens*, respectively. This leaves premise (2), the premise that, if atheism is very probably true, then atheistic belief is rationally permissible.
 
@@ -281,7 +282,7 @@ One might attempt to defend this premise by claiming that the probabilities in p
 
 The Lockean thesis, however, is itself in need of justification. Fortunately, though, nothing so strong as the Lockean thesis is needed to defend premise (2). For one thing, all the defender of (2) needs is an “if”, not an “if and only if”. Also, the defender of (2) need not equate, as the Lockean thesis does, the attitude of belief with having a high credence. Thus, all that is required is the following more modest thesis (call it “*T*”):
 
-- (T) If it is rationally permissible for *S*’s credence in a proposition *P* to be (very) high, then it is rationally permissible for *S* to believe *P*.
+* (T) If it is rationally permissible for *S*’s credence in a proposition *P* to be (very) high, then it is rationally permissible for *S* to believe *P*.
 
 Even this more modest thesis, however, is controversial, because adopting it commits one to the position that rational (i.e., rationally permissible) belief is not closed under conjunction. In other words, it commits one to the position that it is possible for each of a number of beliefs to be rational even though the additional belief that those beliefs are all true is not rational.
 
@@ -295,20 +296,16 @@ Defenders of premise (2) will claim, very plausibly, that the implication of *T*
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atheism-agnosticism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/atheism-agnosticism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=atheism-agnosticism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/atheism-agnosticism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atheism-agnosticism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/atheism-agnosticism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=atheism-agnosticism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/atheism-agnosticism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Atheism](http://www.iep.utm.edu/atheism/), Matt McCormick, *Internet Encyclopedia of Philosophy*.
-- [*God or Blind Nature: Philosophers Debate the Evidence*](https://infidels.org/library/modern/debates/great-debate.html), Paul Draper (ed.), The Secular Web.
+* [Atheism](http://www.iep.utm.edu/atheism/), Matt McCormick, *Internet Encyclopedia of Philosophy*.
+* [*God or Blind Nature: Philosophers Debate the Evidence*](https://infidels.org/library/modern/debates/great-debate.html), Paul Draper (ed.), The Secular Web.
 
 ## Related Entries
 
-belief, ethics of | belief, formal representations of | evil: problem of | fideism | God, arguments for the existence of: moral arguments | God: and other ultimates | hiddenness of God | monotheism | omnipotence | panentheism | pantheism | physicalism | pragmatic arguments and belief in God | process theism | religion: and science | religion: epistemology of
+[belief, ethics of](../e/ethics-belief.md) | [belief, formal representations of](../f/formal-belief.md) | [evil: problem of](../e/evil.md) | [fideism](../f/fideism.md) | [God, arguments for the existence of: moral arguments](../m/moral-arguments-god.md) | [God: and other ultimates](../g/god-ultimates.md) | [hiddenness of God](../d/divine-hiddenness.md) | [monotheism](../m/monotheism.md) | [omnipotence](../o/omnipotence.md) | [panentheism](../p/panentheism.md) | [pantheism](../p/pantheism.md) | [physicalism](../p/physicalism.md) | [pragmatic arguments and belief in God](../p/pragmatic-belief-god.md) | [process theism](../p/process-theism.md) | [religion: and science](../r/religion-science.md) | [religion: epistemology of](../r/religion-epistemology.md)
 
 ### Acknowledgments
 

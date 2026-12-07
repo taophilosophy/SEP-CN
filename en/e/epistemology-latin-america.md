@@ -1,4 +1,5 @@
 # Epistemology in Latin America
+
 **First published Thu Jul 12, 2018; substantive revision Tue Dec 6, 2022**
 
 *Machuca, Diego*
@@ -135,11 +136,7 @@ The second project is the edition of a special issue of the journal *Religious S
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-latin-america). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/epistemology-latin-america/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=epistemology-latin-america&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/epistemology-latin-america/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-latin-america" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-latin-america/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-latin-america&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-latin-america/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -147,7 +144,7 @@ The second project is the edition of a special issue of the journal *Religious S
 
 ## Related Entries
 
-epistemology, formal | Latin American Philosophy | Latin American Philosophy: metaphilosophical foundations | logic: of belief revision | skepticism: in Latin America
+[epistemology, formal](../f/formal-epistemology.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [Latin American Philosophy: metaphilosophical foundations](../l/latin-american-metaphilosophy.md) | [logic: of belief revision](../l/logic-belief-revision.md) | [skepticism: in Latin America](../s/skepticism-latin-america.md)
 
 ### Acknowledgments
 
@@ -331,7 +328,7 @@ For their comments, I am grateful to an anonymous reviewer, Otávio Bueno, and E
 
 [^gabbay-2008]: Gabbay, Dov, Odinaldo Rodrigues, & Alessandra Russo, 2008, “Belief Revision in Non-Classical Logics”, *The Review of Symbolic Logic*, 1(3): 267–304. doi:10.1017/S1755020308080246
 
-[^hansson-2011]: Hansson, Sven Ove, 2011, “Logic of Belief Revision”, in *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-belief-revision/](https://plato.stanford.edu/archives/win2016/entries/logic-belief-revision/)>.
+[^hansson-2011]: Hansson, Sven Ove, 2011, “Logic of Belief Revision”, in *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-belief-revision/](../l/logic-belief-revision.md)>.
 
 [^hansson-2002]: Hansson, Sven Ove, & Renata Wassermann, 2002, “Local Change”, *Studia Logica*, 70(1): 49–76. doi:10.1023/A:1014654208944
 
@@ -407,7 +404,7 @@ For their comments, I am grateful to an anonymous reviewer, Otávio Bueno, and E
 
 [^smith-2018]: –––, 2018, *Uma visão cética do mundo: Porchat e a filosofia*, São Paulo: Editora da UNESP.
 
-[^smith-2016-2]: Smith, Plínio Junqueira, & Otávio Bueno, 2016, “Skepticism in Latin America”, in *Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/skepticism-latin-america/](https://plato.stanford.edu/archives/spr2016/entries/skepticism-latin-america/)>.
+[^smith-2016-2]: Smith, Plínio Junqueira, & Otávio Bueno, 2016, “Skepticism in Latin America”, in *Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/skepticism-latin-america/](../s/skepticism-latin-america.md)>.
 
 [^stepanenko-2011]: Stepanenko, Pedro, 2011, “Los reportes pirrónicos. Escepticismo, inferencialismo y disyuntivismo”, *Signos Filosóficos*, 13(25): 73–100.
 

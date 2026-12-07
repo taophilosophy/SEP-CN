@@ -1,4 +1,5 @@
 # Animalism
+
 **First published Mon Apr 7, 2014; substantive revision Mon Feb 23, 2026**
 
 *Blatti, Stephan*
@@ -33,13 +34,13 @@ It should be acknowledged that some recent engagements with animalism’s centra
 
 Whether or not (1′) or (1″) is entirely unproblematic, it is clear enough what they do *not* assert. According to the animalist account of our nature, we are not
 
-- immaterial souls or egos (Descartes; Foster 1991; cf. Thornton 2019)[^foster-1991][^thornton-2019];
-- material bodies (Thomson 1997; Williams 1957)[^thomson-1997][^williams-1957];
-- bundles of mental states (Hume; Rovane 1998; S. Campbell 2006)[^campbell-2006][^rovane-1998];
-- material simples (Chisholm 1978 [1989]; Lowe 1996, 2001)[^chisholm-1978][^lowe-1996][^lowe-2001];
-- minds, brains, or parts of brains (Parfit 2012; Puccetti 1973; McMahan 2002)[^mcmahan-2002][^parfit-2012][^puccetti-1973];
-- persons materially constituted by, but nonidentical with, animals (S. Shoemaker 1999; Baker 2000; Johnston 2007)[^baker-2000][^johnston-2007][^shoemaker-1999]; or
-- nothing at all (Unger 1979a,b; cf. Unger 1990)[^unger-1979a][^unger-1990].
+* immaterial souls or egos (Descartes; Foster 1991; cf. Thornton 2019)[^foster-1991][^thornton-2019];
+* material bodies (Thomson 1997; Williams 1957)[^thomson-1997][^williams-1957];
+* bundles of mental states (Hume; Rovane 1998; S. Campbell 2006)[^campbell-2006][^rovane-1998];
+* material simples (Chisholm 1978 [1989]; Lowe 1996, 2001)[^chisholm-1978][^lowe-1996][^lowe-2001];
+* minds, brains, or parts of brains (Parfit 2012; Puccetti 1973; McMahan 2002)[^mcmahan-2002][^parfit-2012][^puccetti-1973];
+* persons materially constituted by, but nonidentical with, animals (S. Shoemaker 1999; Baker 2000; Johnston 2007)[^baker-2000][^johnston-2007][^shoemaker-1999]; or
+* nothing at all (Unger 1979a,b; cf. Unger 1990)[^unger-1979a][^unger-1990].
 
 This entry will focus primarily on animalism’s positive assertions, rather than on animalist criticisms of its many rivals. The interested reader is directed to Olson 2007 and Snowdon 2014, which not only include qualified defenses of (1′) and (1″), but also raise a host of criticisms of the foregoing alternatives—criticisms that, if not strictly motivated by an acceptance of (1′) and (1″), are at least consistent with them.
 
@@ -298,20 +299,16 @@ Finally, beyond its contribution to the ancient debate over personal identity, a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=animalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/animalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=animalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/animalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=animalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/animalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=animalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/animalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Symposium on Lynne Rudder Baker’s *Persons and Bodies: A Constitution View*](https://web.archive.org/web/20161201095454/http://host.uniroma3.it/progetti/kant/field/bakersymp.htm) (*A Field Guide to the Philosophy of Mind*, Spring 2001)
-- [Symposium on Eric Olson’s *The Human Animal: Personal Identity Without Psychology*](https://abstracta.journals.hhu.de/issue/view/33) (*Abstracta*, Special Issue I, 2008) [pdf]
+* [Symposium on Lynne Rudder Baker’s *Persons and Bodies: A Constitution View*](https://web.archive.org/web/20161201095454/http://host.uniroma3.it/progetti/kant/field/bakersymp.htm) (*A Field Guide to the Philosophy of Mind*, Spring 2001)
+* [Symposium on Eric Olson’s *The Human Animal: Personal Identity Without Psychology*](https://abstracta.journals.hhu.de/issue/view/33) (*Abstracta*, Special Issue I, 2008) [pdf]
 
 ## Related Entries
 
-animal: cognition | animal: consciousness | animals: moral status of | functionalism | identity | identity: over time | life | Locke, John | personal identity | personal identity: and ethics
+[animal: cognition](../c/cognition-animal.md) | [animal: consciousness](../c/consciousness-animal.md) | [animals: moral status of](../m/moral-animal.md) | [functionalism](../f/functionalism.md) | [identity](../i/identity.md) | [identity: over time](../i/identity-time.md) | [life](../l/life.md) | [Locke, John](../l/locke.md) | [personal identity](../i/identity-personal.md) | [personal identity: and ethics](../i/identity-ethics.md)
 
 ### Acknowledgments
 
@@ -571,7 +568,7 @@ The author is grateful to Remy Debes, Eric Olson, Gideon Rosen, and Paul Snowdon
 
 [^shoemaker-2009]: Shoemaker, David, 2009, *Personal Identity and Ethics*, London: Broadview Press.
 
-[^shoemaker-2013]: –––, 2013, “Personal Identity and Ethics”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/identity-ethics/](https://plato.stanford.edu/archives/fall2013/entries/identity-ethics/)>.
+[^shoemaker-2013]: –––, 2013, “Personal Identity and Ethics”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/identity-ethics/](../i/identity-ethics.md)>.
 
 [^shoemaker-2016]: –––, 2016, “The Stony Metaphysical Heart of Animalism”, in Blatti and Snowdon (eds.) 2016: 303–328. doi:10.1093/acprof:oso/9780199608751.003.0015
 

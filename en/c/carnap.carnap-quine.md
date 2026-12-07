@@ -2,7 +2,7 @@
 
 > （《carnap》词条补充材料，源：plato.stanford.edu/entries/carnap/carnap-quine.html）
 
-#### Supplement to Rudolf Carnap
+## Supplement to Rudolf Carnap
 
 ## B. Carnap vs. Quine on the Analytic-Synthetic Distinction
 
@@ -78,4 +78,4 @@ A remaining option for Quinean naturalists would be to criticize Carnapian natur
 
 > Quine and I really differ, not concerning any matter of fact, nor any question with cognitive content, but rather in our respective estimates of the most fruitful course for science to follow. Quine is impressed by the continuity between scientific thought and that of daily life—between scientific language and the language of ordinary discourse—and sees no philosophical gain, no gain either in clarity or fruitfulness, in the construction of distinct formalized languages for science. I concede the continuity, but, on the contrary, believe that very important gains in clarity and fruitfulness are to be had from the introduction of such formally constructed languages. This is a difference of opinion which, despite the fact that it does not concern (in my own terms) a matter with cognitive content, is nonetheless in principle susceptible to a kind of rational resolution. In my view, both programs—mine of formalized languages, Quine’s of a more free-flowing and casual use of language—ought to be pursued; and I think that if Quine and I could live, say, for two hundred years, it would be possible by the end of that time for us to agree on which of the two programs had proved more successful. (Stein 1992: 279)
 
-(For surveys and discussion of Quine’s attacks against Carnap’s views on logic and analyticity, see Bird 1995; George 2000; Isaacson 1992, 2004; Creath 1991, 2003, 2007; Chapters 2 and 3 of Hylton 2007, and Carus 2024a. For a general survey on the analytic-synthetic distinction, see the entry on analytic/synthetic distinction.)
+(For surveys and discussion of Quine’s attacks against Carnap’s views on logic and analyticity, see Bird 1995; George 2000; Isaacson 1992, 2004; Creath 1991, 2003, 2007; Chapters 2 and 3 of Hylton 2007, and Carus 2024a. For a general survey on the analytic-synthetic distinction, see the entry on [analytic/synthetic distinction](../a/analytic-synthetic.md).)

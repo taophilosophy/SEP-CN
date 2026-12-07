@@ -31,13 +31,13 @@ In the years 1891–1892, Frege gave more thought to the philosophy of language 
 
 In 1893, he published the first volume of the technical work previously mentioned, *Grundgesetze der Arithmetik*. In 1896, he was promoted to *ordentlicher Honorarprofessor* (regular honorary professor). Six years later (on June 16, 1902), as he was preparing the proofs of the second volume of the *Grundgesetze*, he received a letter from Bertrand Russell, informing him that one could derive a contradiction in the system he had developed in the first volume. Russell’s letter frames the paradox first in terms of the predicate *P* = ‘being a predicate which cannot be predicated of itself’, and then in terms of the class of all those classes that are not members of themselves. Frege, in the Appendix to the second volume, rephrased the paradox in terms of his own system.
 
-Frege never fully recovered from the fatal flaw discovered in the foundations of his *Grundgesetze*. His attempts at salvaging the work by restricting Basic Law V were not successful. However, he continued teaching at Jena, and from 1903–1917, he published six papers, including ‘What is a Function?’ (1904) and ‘On the Foundations of Geometry’ (Frege 1903b and 1906). In the latter, Frege criticized Hilbert’s understanding and use of the axiomatic method (see the entry on the Frege-Hilbert controversy). From this time period, we have the lecture notes that Rudolf Carnap took as a student in two of his courses (see Reck and Awodey 2004)[^reck-2004]. In 1917, he retired from the University of Jena.
+Frege never fully recovered from the fatal flaw discovered in the foundations of his *Grundgesetze*. His attempts at salvaging the work by restricting Basic Law V were not successful. However, he continued teaching at Jena, and from 1903–1917, he published six papers, including ‘What is a Function?’ (1904) and ‘On the Foundations of Geometry’ (Frege 1903b and 1906). In the latter, Frege criticized Hilbert’s understanding and use of the axiomatic method (see the entry on the [Frege-Hilbert controversy](../f/frege-hilbert.md)). From this time period, we have the lecture notes that Rudolf Carnap took as a student in two of his courses (see Reck and Awodey 2004)[^reck-2004]. In 1917, he retired from the University of Jena.
 
 In the last phase of his life, from 1917–1925, Frege published only the papers mentioned earlier (1918a, 1918b, 1923) and developed some unpublished fragments of philosophical works. Unfortunately, his last years saw him become more than just politically conservative – his diary for a brief period in 1924 show sympathies for fascism and anti-Semitism (see Frege 1924 [1996]). He died on July 26, 1925, in Bad Kleinen (now in Mecklenburg-Vorpommern).
 
 ## 2. Frege’s Logic and Philosophy of Mathematics
 
-Frege provided a foundation for the modern discipline of logic by developing a more perspicuous method of formally representing the logic of thoughts and inferences. He did this by developing: (a) a system allowing one to study inferences formally, (b) an analysis of complex sentences and quantifier phrases that showed an underlying unity to certain classes of inferences, (c) an analysis of *proof* and *definition*, (d) a theory of extensions which, though seriously flawed, offered an intriguing picture of the foundations of mathematics, (e) an analysis of statements about number (i.e., of answers to the question ‘How many?’), (f) definitions and proofs of some of the basic axioms of number theory from a limited set of logically primitive concepts and axioms, and (g) a conception of logic as a discipline which has some compelling features. We discuss these developments in the following subsections. However, it should be noted that, for those who are encountering it for the first time, we have simplified the presentation of Frege’s logic in a significant number of ways. For those already familiar with the notation and who want to see a more precise presentation, see the entry on Frege’s logic.
+Frege provided a foundation for the modern discipline of logic by developing a more perspicuous method of formally representing the logic of thoughts and inferences. He did this by developing: (a) a system allowing one to study inferences formally, (b) an analysis of complex sentences and quantifier phrases that showed an underlying unity to certain classes of inferences, (c) an analysis of *proof* and *definition*, (d) a theory of extensions which, though seriously flawed, offered an intriguing picture of the foundations of mathematics, (e) an analysis of statements about number (i.e., of answers to the question ‘How many?’), (f) definitions and proofs of some of the basic axioms of number theory from a limited set of logically primitive concepts and axioms, and (g) a conception of logic as a discipline which has some compelling features. We discuss these developments in the following subsections. However, it should be noted that, for those who are encountering it for the first time, we have simplified the presentation of Frege’s logic in a significant number of ways. For those already familiar with the notation and who want to see a more precise presentation, see the entry on [Frege’s logic](../f/frege-logic.md).
 
 ### 2.1 The Basis of Frege’s Term Logic and Predicate Calculus
 
@@ -70,7 +70,7 @@ So far, we have been discussing Frege’s analysis of ‘atomic’ statements. T
 There are four special functional expressions which are used in Frege’s system to express complex and general statements:
 
 | **Intuitive Significance** | **Functional Expression** | **The Function It Signifies** |
-| --- | --- | --- |
+| -------------------------- | ------------------------- | ----------------------------- |
 | Statement | ![Frege-notation](../assets/frege/judge.svg) | The function which maps The True to The True and maps all other objects to The False; used to express the thought that the argument of the function is a true statement. |
 | Negation | ![Frege-notation](../assets/frege/not.svg) | The function which maps The True to The False and maps all other objects to The True |
 | Conditional | ![Frege-notation](../assets/frege/if-then.svg) | The function which maps a pair of objects to The False if the first (i.e., named in the bottom branch) is The True and the second isn’t The True, and maps all other pairs of objects to The True |
@@ -83,7 +83,7 @@ The best way to understand this notation is by way of some tables, which show so
 The first table shows how Frege’s logic can express the truth-functional connectives such as not, if-then, and, or, and if-and-only-if.
 
 | **Example** | **Frege’s Notation** | **Modern Notation** |
-| --- | --- | --- |
+| ----------- | -------------------- | ------------------- |
 | John is happy | ![Frege-notation](../assets/frege/that-Hj.svg) | $Hj$ |
 | It is not the case that John is happy | ![Frege-notation](../assets/frege/not-Hj.svg) | $\neg Hj$ |
 | If the sun is shining, then John is happy | ![Frege-notation](../assets/frege/ifSs-thenHj.svg) | $Ss \to Hj$ |
@@ -98,7 +98,7 @@ As one can see, Frege didn’t use the primitive connectives ‘and’, ‘or’
 The table below compares statements of generality in Frege’s notation and in the modern predicate calculus. Frege used a special typeface (Gothic) for variables in general statements.
 
 > | **Example** | **Frege Notation** | **Modern Notation** |
-> | --- | --- | --- |
+> | ----------- | ------------------ | ------------------- |
 > | Everything is mortal | ![Frege-notation](../assets/frege/AllMx.svg) | $\forall xMx$ |
 > | Something is mortal | ![Frege-notation](../assets/frege/SomeMx.svg) | $\neg \forall x\neg Mx$ i.e., $\exists xMx$ |
 > | Nothing is mortal | ![Frege-notation](../assets/frege/NoMx.svg) | $\forall x \neg Mx$ i.e., $\neg \exists xMx$ |
@@ -126,7 +126,7 @@ Readers interested in learning more about Frege’s notation can consult Beaney 
 3. When one replaces one of the complete names in a sentence by a variable, the resulting expression will be called an *open sentence* or an *open formula*. Thus, whereas ‘$3 < 2$’ is a sentence, ‘$3 < x$’ is an open sentence; and whereas ‘$Hj$’ is a formal sentence that might be used to represent ‘John is happy’, the expression ‘$Hx$’ is an open formula which might be rendered ‘$x$ is happy’ in natural language.
 4. Finally, we shall on occasion employ the Greek symbol *φ* as a metavariable ranging over formal sentences, which may or may not be open. Thus, ‘$\phi (a)$’ will be used to indicate any sentence (simple or complex) in which the name ‘$a$’ appears; ‘$\phi(a)$’ is *not* to be understood as Frege-notation for a function *φ* applied to argument $a$. Similarly, ‘$\phi(x)$’ will be used to indicate an open sentence in which the variable $x$ may or may not be free, not a function of $x$.
 
-Again, it should be noted that the foregoing has been a simplified presentation of Frege’s logic, for those who are encountering it for the first time. With these basics in hand, see the entry on Frege’s logic for a more precise presentation.
+Again, it should be noted that the foregoing has been a simplified presentation of Frege’s logic, for those who are encountering it for the first time. With these basics in hand, see the entry on [Frege’s logic](../f/frege-logic.md) for a more precise presentation.
 
 #### 2.2.3 Frege’s Logic of Quantification
 
@@ -134,13 +134,13 @@ Frege’s functional analysis of predication coupled with his understanding of g
 
 In Frege’s logic, however, a single rule governs both the inference from ‘John loves Mary’ to ‘Something loves Mary’ and the inference from ‘John loves Mary’ to ‘John loves something’. That’s because the subject John and the direct object Mary are both considered on a logical par, as arguments of the function *loves*. In effect, Frege saw no logical difference between the subject ‘John’ and the direct object ‘Mary’. What is logically important is that ‘loves’ denotes a function of two arguments. No matter whether the quantified expression ‘something’ appears as subject (‘Something loves Mary’) or within a predicate (‘John loves something’), it is to be resolved in the same way. In effect, Frege treated these quantified expressions as variable-binding operators. The variable-binding operator ‘some $x$ is such that’ can bind the variable ‘$x$’ in the open sentence ‘$x$ loves Mary’ as well as the variable ‘$x$’ in the open sentence ‘John loves $x$’. Thus, Frege analyzed the above inferences in the following general way:
 
-- John loves Mary. Therefore, some $x$ is such that $x$ loves Mary.
-- John loves Mary. Therefore, some $x$ is such that John loves $x$.
+* John loves Mary. Therefore, some $x$ is such that $x$ loves Mary.
+* John loves Mary. Therefore, some $x$ is such that John loves $x$.
 
 Both inferences are instances of a single valid inference rule. To see this more clearly, here are the formal representations of the above informal arguments:
 
-- $Ljm$ ∴ $\exists x (Lxm)$
-- $Ljm$ ∴ $\exists x (Ljx)$
+* $Ljm$ ∴ $\exists x (Lxm)$
+* $Ljm$ ∴ $\exists x (Ljx)$
 
 The logical axiom which licenses both inferences has the form:
 
@@ -203,11 +203,11 @@ where the second epsilon replaces $x$ in $\phi (x)$, to denote the extension of 
 
 Unfortunately, Basic Law V implies a contradiction, and this was pointed out to Frege by Bertrand Russell just as the second volume of the *Grundgesetze* was going to press. Russell recognized that some extensions are elements of themselves and some are not; the extension of the concept *extension* is an element of itself, since that concept would map its own extension to The True. The extension of the concept *spoon* is not an element of itself, because that concept would map its own extension to The False (since extensions aren’t spoons). But now what about the concept *extension which is not an element of itself*? Let $E$ represent this concept and let $e$ name the extension of $E$. Is $e$ an element of itself? Well, $e$ is an element of itself if and only if $E$ maps $e$ to The True (by the definition of ‘element of’ given at the end of the previous paragraph, where $e$ is the extension of the concept $E$). But $E$ maps $e$ to The True if and only if $e$ is an extension which is not an element of itself, i.e., if and only if $e$ is not an element of itself. We have thus reasoned that $e$ is an element of itself if and only if it is not, showing the incoherency in Frege’s conception of an extension.
 
-Further discussion of this problem can be found in the entry on Russell’s Paradox, and a more complete explanation of how the paradox arises in Frege’s system is presented in the entry on Frege’s theorem and foundations for arithmetic.
+Further discussion of this problem can be found in the entry on [Russell’s Paradox](../r/russell-paradox.md), and a more complete explanation of how the paradox arises in Frege’s system is presented in the entry on [Frege’s theorem and foundations for arithmetic](../f/frege-theorem.md).
 
 #### 2.4.2 Proposed Foundation for Mathematics
 
-Before he became aware of Russell’s paradox, Frege attempted to construct a logical foundation for mathematics. Using the logical system containing Basic Law V (1893/1903), he attempted to demonstrate the truth of the philosophical thesis known as *logicism*, i.e., the idea not only that mathematical concepts can be defined in terms of purely logical concepts but also that mathematical principles can be derived from the laws of logic alone. But given that the crucial definitions of mathematical concepts were stated in terms of extensions, the inconsistency in Basic Law V undermined Frege’s attempt to establish the thesis of logicism. Few philosophers today believe that mathematics can be reduced to logic in the way Frege had in mind. Mathematical theories such as set theory seem to require some non-logical concepts (such as set membership) which cannot be defined in terms of logical concepts, at least when axiomatized by certain powerful non-logical axioms (such as the proper axioms of Zermelo-Fraenkel set theory). Despite the fact that a contradiction invalidated a part of his system, the intricate theoretical web of definitions and proofs developed in the *Grundgesetze* nevertheless offered philosophical logicians an intriguing conceptual framework. The ideas of Bertrand Russell and Alfred North Whitehead in *Principia Mathematica* owe a huge debt to the work found in Frege’s *Grundgesetze*.
+Before he became aware of Russell’s paradox, Frege attempted to construct a logical foundation for mathematics. Using the logical system containing Basic Law V (1893/1903), he attempted to demonstrate the truth of the philosophical thesis known as *logicism*, i.e., the idea not only that mathematical concepts can be defined in terms of purely logical concepts but also that mathematical principles can be derived from the laws of logic alone. But given that the crucial definitions of mathematical concepts were stated in terms of extensions, the inconsistency in Basic Law V undermined Frege’s attempt to establish the thesis of logicism. Few philosophers today believe that mathematics can be reduced to logic in the way Frege had in mind. Mathematical theories such as set theory seem to require some non-logical concepts (such as set membership) which cannot be defined in terms of logical concepts, at least when axiomatized by certain powerful non-logical axioms (such as the proper axioms of Zermelo-Fraenkel set theory). Despite the fact that a contradiction invalidated a part of his system, the intricate theoretical web of definitions and proofs developed in the *Grundgesetze* nevertheless offered philosophical logicians an intriguing conceptual framework. The ideas of [Bertrand Russell](../r/russell.md) and [Alfred North Whitehead](../w/whitehead.md) in [*Principia Mathematica*](../p/principia-mathematica.md) owe a huge debt to the work found in Frege’s *Grundgesetze*.
 
 Despite Frege’s failure to provide a coherent systematization of the notion of an extension, we shall make use of the notion in what follows to explain Frege’s theory of numbers and analysis of number statements, without assuming Basic Law V. It suffices to use our informal understanding of the notion, though extensions can be rehabilitated in various ways, either axiomatically as in modern set theory or as in the various ways logicians have found to weaken Frege’s system. (See T. Parsons 1987, Burgess 1998, Heck 1996, Wehmeier 1999, Ferreira & Wehmeier 2002, Fine 2002, Anderson & Zalta 2004, Ferreira 2005, and Antonelli & May 2005.)[^anderson-2004][^antonelli-2005][^burgess-1998][^ferreira-2005][^ferreira-2002][^fine-2002][^heck-1996][^parsons-1987][^wehmeier-1999]
 
@@ -236,11 +236,11 @@ Note that the concept *being an author of Principia Mathematica* satisfies this 
 Frege then took his analysis one step further. He noticed that each of the conditions in the following sequence of conditions defined a class of ‘equinumerous’ concepts, where ‘*F*’ in each case is a variable ranging over concepts:
 
 | Condition (0): | Nothing falls under $F$ $\neg \exists xFx$ |
-| --- | --- |
+| -------------- | ------------------------------------------ |
 | Condition (1): | Exactly one thing falls under $F$ $\exists x(Fx \amp \forall y(Fy \to y\! =\! x))$ |
 | Condition (2): | Exactly two things fall under *F*. $\exists x \exists y (x\! \neq\! y \amp Fx \amp Fy \amp \forall z(Fz \to z\! =\! x \lor z\! =\! y))$ |
 | Condition (3): | Exactly three things fall under *F*. $\exists x \exists y \exists z (x\! \neq\! y \amp x\! \neq\! z \amp y\! \neq\! z \amp Fx \amp Fy \amp Fz \amp\ $ $\forall w(Fw \to w\! =\! x \lor w\! =\! y \lor w\! =\! z))$ |
-| etc. |   |
+| etc. | |
 
 Notice that if concepts $P$ and $Q$ are both concepts which satisfy one of these conditions, then there is a one-to-one correspondence between the objects which fall under $P$ and the objects which fall under $Q$. That is, if any of the above conditions accurately describes both $P$ and $Q$, then every object falling under $P$ can be paired with a unique and distinct object falling under $Q$ and, under this pairing, every object falling under $Q$ gets paired with some unique and distinct object falling under $P$. (By the logician’s understanding of the phrase ‘every’, this last claim even applies to those concepts $P$ and $Q$ which satisfy Condition (0).) Frege would call such $P$ and $Q$ *equinumerous* concepts (1884, §72). Indeed, for each condition defined above, the concepts that satisfy the condition are all pairwise equinumerous to one another.
 
@@ -268,9 +268,9 @@ If we again use the notation $\#F$ to denote the number of $F$s and the *λ*-not
 
 To see the intuitive idea behind this definition, consider how the definition is satisfied in the case of the number 1 preceding the number $2$: there is a concept $F$ (e.g., let $F$ = *being an author of Principia Mathematica*) and an object $z$ (e.g., let $z$ = Alfred North Whitehead) such that:
 
-- Whitehead falls under the concept *author of Principia Mathematica*,
-- $2$ is the (cardinal) number of the concept *author of Principia Mathematica*, and
-- $1$ is the (cardinal) number of the concept *author of Principia Mathematica other than Whitehead*.
+* Whitehead falls under the concept *author of Principia Mathematica*,
+* $2$ is the (cardinal) number of the concept *author of Principia Mathematica*, and
+* $1$ is the (cardinal) number of the concept *author of Principia Mathematica other than Whitehead*.
 
 Note that the last conjunct is true because there is exactly 1 object (namely, Bertrand Russell) that falls under the concept *author of Principia Mathematica other than Whitehead*.
 
@@ -278,7 +278,7 @@ Thus, Frege has a definition of *precedes* which applies to the ordered pairs $\
 
 Recall that Frege defined the number $0$ as the number of the concept *being non-self-identical*, and that $0$ thereby becomes identified with the extension of all concepts which fail to be exemplified. Using this definition, Frege then defined (1884, §83) *natural number* as follows:
 
-> $x$ is a *number*  =_{*df*}  either $x\! =\! 0$ or $0$ is an ancestor of $x$ in the predecessor-series
+> $x$ is a *number*  =<sub>*df*</sub>  either $x\! =\! 0$ or $0$ is an ancestor of $x$ in the predecessor-series
 
 which we might represent formally as:
 
@@ -286,7 +286,7 @@ which we might represent formally as:
 
 In other words, a natural number is any member of the predecessor-series beginning with 0.
 
-Using this definition as a basis, Frege later derived many important theorems of number theory. Philosophers appreciated the importance of this work only relatively recently (C. Parsons 1965, Smiley 1981, Wright 1983, and Boolos 1987, 1990, 1995)[^boolos-1987][^boolos-1990][^boolos-1995][^parsons-1965][^parsons-1987][^smiley-1981][^wright-1983][^parsons-1981]. Wright 1983 in particular showed how the Dedekind/Peano axioms for number might be derived from one of the consistent principles that Frege discussed in 1884, now known as Hume’s Principle (“The number of $F$s is equal to the number of $G$s if and only if there is a one-to-one correspondence between the $F$s and the $G$s”). It was recently shown by R. Heck [1993] that, despite the logical inconsistency in the system of Frege 1893/1903, Frege himself validly derived the Dedekind/Peano axioms from Hume’s Principle. Although Frege used Basic Law V (which yields an inconsistency when added to his second-order logic) to establish Hume’s Principle, once Hume’s Principle was established, the subsequent derivations of the Dedekind/Peano axioms make no further essential appeals to Basic Law V. Following the lead of George Boolos, philosophers today call the derivation of the Dedekind/Peano Axioms from Hume’s Principle ‘Frege’s Theorem’. For a comprehensive introduction to the subtle and complex logical reasoning involved in this theorem, see the entry Frege’s theorem and foundations for arithmetic.
+Using this definition as a basis, Frege later derived many important theorems of number theory. Philosophers appreciated the importance of this work only relatively recently (C. Parsons 1965, Smiley 1981, Wright 1983, and Boolos 1987, 1990, 1995)[^boolos-1987][^boolos-1990][^boolos-1995][^parsons-1965][^parsons-1987][^smiley-1981][^wright-1983][^parsons-1981]. Wright 1983 in particular showed how the Dedekind/Peano axioms for number might be derived from one of the consistent principles that Frege discussed in 1884, now known as Hume’s Principle (“The number of $F$s is equal to the number of $G$s if and only if there is a one-to-one correspondence between the $F$s and the $G$s”). It was recently shown by R. Heck [1993] that, despite the logical inconsistency in the system of Frege 1893/1903, Frege himself validly derived the Dedekind/Peano axioms from Hume’s Principle. Although Frege used Basic Law V (which yields an inconsistency when added to his second-order logic) to establish Hume’s Principle, once Hume’s Principle was established, the subsequent derivations of the Dedekind/Peano axioms make no further essential appeals to Basic Law V. Following the lead of George Boolos, philosophers today call the derivation of the Dedekind/Peano Axioms from Hume’s Principle ‘Frege’s Theorem’. For a comprehensive introduction to the subtle and complex logical reasoning involved in this theorem, see the entry [Frege’s theorem and foundations for arithmetic](../f/frege-theorem.md).
 
 ### 2.7 Frege’s Conception of Logic
 
@@ -349,7 +349,7 @@ But closer inspection of §20, where this principle is first discussed, and of �
 
 This latter is a sentence; it is not a schema, nor an open formula with a free variable, nor an uninterpreted sentence. Rather it asserts something that Frege takes to be fundamental law, namely: for any property $F$ and for any object $y$, if everything falls under $F$, then $y$ falls under $F$.
 
-Frege’s understanding of, and attitude towards, the formulas of his formal language goes a long way towards explaining why his position, in the now famous debate with Hilbert about the status of the axioms in a formal system, is not an unreasonable one. At first glance, it looks as if Frege has mistakenly challenged Hilbert’s method of relative interpretability, whereby one can prove the consistency and independence of axiom systems by re-intepreting, and thereby reducing, them to systems assumed to be consistent. Frege’s objections about what exactly has been established by these relative consistency proofs may seem misguided to a modern ear. But since Frege and Hilbert understood the notions of *consistency* and *independence* differently, they didn’t always directly engage with the other’s ideas. Blanchette nicely shows, both in the entry on the Frege-Hilbert controversy and in her book (2012, Ch. 5), that if the notions of consistency and independence are understood Hilbert’s way, then Hilbert’s methods do establish what he says they do, but that if these notions are understood Frege’s way, they don’t. The reader should pursue these works for a more detailed explanation and nuanced discussion of the disagreement.
+Frege’s understanding of, and attitude towards, the formulas of his formal language goes a long way towards explaining why his position, in the now famous debate with Hilbert about the status of the axioms in a formal system, is not an unreasonable one. At first glance, it looks as if Frege has mistakenly challenged Hilbert’s method of relative interpretability, whereby one can prove the consistency and independence of axiom systems by re-intepreting, and thereby reducing, them to systems assumed to be consistent. Frege’s objections about what exactly has been established by these relative consistency proofs may seem misguided to a modern ear. But since Frege and Hilbert understood the notions of *consistency* and *independence* differently, they didn’t always directly engage with the other’s ideas. Blanchette nicely shows, both in the entry on the [Frege-Hilbert controversy](../f/frege-hilbert.md) and in her book (2012, Ch. 5), that if the notions of consistency and independence are understood Hilbert’s way, then Hilbert’s methods do establish what he says they do, but that if these notions are understood Frege’s way, they don’t. The reader should pursue these works for a more detailed explanation and nuanced discussion of the disagreement.
 
 One can appreciate how Frege and Hilbert might have failed to engage with one another by considering a simple analogy. Consider the inference from “$x$ had a nightmare” to “$x$ had a dream” and ask the question, is the latter a logical consequence of the former? If one examines the inference *purely formally*, as Hilbert might, then the sentences have the form ‘$Fx$’ and ‘$Gx$’ and the question becomes, does $Fx$ logically imply $Gx$? The answer for Hilbert would be ‘No’, because one can *interpret* ‘$F$’ and ‘$G$’ in such a way that the inference fails, e.g., just assign the standard meaning of ‘dream’ to ‘$F$’ and assign the standard meaning of ‘nightmare’ to ‘$G$’, i.e., interpret ‘$F$’ as the property *having a dream* and interpret ‘$G$’ as the property *having a nightmare*. This shows that, from this purely formal point of view, “$x$ had a nightmare” doesn’t logically imply “$x$ had a dream”. (From this purely formal viewpoint, one additionally needs the premise $\forall y(Fy \to Gy)$ to infer $Gx$ from $Fx$.)
 
@@ -499,7 +499,7 @@ Two useful source books for translations of Frege’s Writings are:
 Many of the works listed below are translated and collected in the above.
 
 | 1873 | *Über eine geometrische Darstellung der imaginären Gebilde in der Ebene*, Inaugural-Dissertation der Philosophischen Fakultät zu Göttingen zur Erlangung der Doktorwürde, Jena: A. Neuenhann, 1873; translated by H. Kaal, *On a Geometrical Representation of the Imaginary Forms in the Plane*, in McGuinness (ed.) 1984, pp. 1–55. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1874 | *Rechnungsmethoden, die sich auf eine Erweiterung des Grössenbegriffes gründen*, Dissertation zur Erlangung der Venia Docendi bei der Philosophischen Fakultät in Jena, Jena: Friedrich Frommann, 1874; translation by H. Kaal, *Methods of Calculation based on an Extension of the Concept of Quantity*, in McGuinness (ed.) 1984, pp. 56–92. |
 | 1879 | *Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens*, Halle a. S.: Louis Nebert; translated as *Concept Script, a formal language of pure thought modelled upon that of arithmetic*, by S. Bauer-Mengelberg in J. van Heijenoort (ed.), *From Frege to Gödel: A Source Book in Mathematical Logic, 1879–1931*, Cambridge, MA: Harvard University Press, 1967. |
 | 1882 | ‘Über den Zweck der Begriffsschrift’, *Jenaische Zeitschrift für Naturwissenschaft* (Supplement), 16: 1–10; translated by V. Dudman as ‘On the Purpose of the Begriffsschrift’, *The Australasian Journal of Philosophy*, 46/2 (1968): 89–97. (Also translated in T. Bynum (ed., trans.), *Conceptual Notation and Related Articles*, Oxford: Clarendon, 1972.) |
@@ -522,23 +522,19 @@ Many of the works listed below are translated and collected in the above.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/frege/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=frege&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/frege/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/frege/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=frege&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/frege/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Bibliography of Works on Frege*](https://philpapers.org/browse/gottlob-frege), at PhilPapers.org, curated by Thorsten Sander (University of Duisburg-Essen).
-- [Die Grundlagen der Arithmetik](http://www.marilia.unesp.br/Home/Instituicao/Docentes/RicardoTassinari/DGA.pdf), original German text.
-- Side-by-side translation (English)/transcription (German) of Frege’s paper *Über die wissenschaftliche Berechtigung einer Begriffsschrift*, translated as “[On the Scientific Justification of a Concept Script](https://docs.wixstatic.com/ugd/e2a905_ab9239dc83884164b9bc8d26087d8f39.pdf),” in *Borderless Philosophy*, 2 (2019): 76–94.
-- Special Issue, *Grazer Philosophische Studien*, 2025, [Gottlob Frege: the Historical Context of His Philosophy](https://brill.com/view/journals/gps/102/3-4/gps.102.issue-3-4.xml), Dolf Rami (ed.), 102 (3-4).
-- [Frege, Gottlob](https://www.iep.utm.edu/f/frege.htm), by Kevin Klement (U. Massachusetts/Amherst), in the *Internet Encyclopedia of Philosophy*.
+* [*Bibliography of Works on Frege*](https://philpapers.org/browse/gottlob-frege), at PhilPapers.org, curated by Thorsten Sander (University of Duisburg-Essen).
+* [Die Grundlagen der Arithmetik](http://www.marilia.unesp.br/Home/Instituicao/Docentes/RicardoTassinari/DGA.pdf), original German text.
+* Side-by-side translation (English)/transcription (German) of Frege’s paper *Über die wissenschaftliche Berechtigung einer Begriffsschrift*, translated as “[On the Scientific Justification of a Concept Script](https://docs.wixstatic.com/ugd/e2a905_ab9239dc83884164b9bc8d26087d8f39.pdf),” in *Borderless Philosophy*, 2 (2019): 76–94.
+* Special Issue, *Grazer Philosophische Studien*, 2025, [Gottlob Frege: the Historical Context of His Philosophy](https://brill.com/view/journals/gps/102/3-4/gps.102.issue-3-4.xml), Dolf Rami (ed.), 102 (3-4).
+* [Frege, Gottlob](https://www.iep.utm.edu/f/frege.htm), by Kevin Klement (U. Massachusetts/Amherst), in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-Frege, Gottlob: controversy with Hilbert | Frege, Gottlob: logic | Frege, Gottlob: theorem and foundations for arithmetic | logic: classical | logic: intensional | logicism and neologicism | mathematics, philosophy of | *Principia Mathematica* | quantifiers and quantification | reference | Russell, Bertrand | Russell’s paradox
+[Frege, Gottlob: controversy with Hilbert](../f/frege-hilbert.md) | [Frege, Gottlob: logic](../f/frege-logic.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [logic: classical](../l/logic-classical.md) | [logic: intensional](../l/logic-intensional.md) | [logicism and neologicism](../l/logicism.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [quantifiers and quantification](../q/quantification.md) | [reference](../r/reference.md) | [Russell, Bertrand](../r/russell.md) | [Russell’s paradox](../r/russell-paradox.md)
 
 ### Acknowledgments
 

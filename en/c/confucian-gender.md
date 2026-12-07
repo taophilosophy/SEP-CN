@@ -1,4 +1,5 @@
 # Gender in Confucian Philosophy
+
 **First published Mon Feb 27, 2023**
 
 *Rosenlee, Li-Hsiang*
@@ -257,11 +258,7 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confucian-gender). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/confucian-gender/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=confucian-gender&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/confucian-gender/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confucian-gender" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/confucian-gender/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=confucian-gender&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/confucian-gender/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -271,7 +268,7 @@ All the Chinese texts cited can be found in the [*Chinese Text Project*](https:/
 
 ## Related Entries
 
-Chinese Philosophy: Mohism | Confucius | Mencius
+[Chinese Philosophy: Mohism](../m/mohism.md) | [Confucius](../c/confucius.md) | [Mencius](../m/mencius.md)
 
 ## Notes（原文脚注）
 
@@ -288,7 +285,7 @@ Chinese Philosophy: Mohism | Confucius | Mencius
 [^note-6]: For the synonymy of *you* 友 and *you\** 游, see *Mozi*, Ch. 2: “*Xiushen*”:
 
 > One who has wealth but is unable to share it with others is not worth befriending (友). One whose adherence to the *dao* is not thoroughgoing, whose view of things is partial and not broad…is not worth having as a companion (游); for other trans, see Johnston (2010)[^johnston-2010]. Also see *Liji*, “*Qulisan*” chapter,
-
+>
 > Those friends who are his fellow-officers will proclaim him respectful (僚友稱其弟也); those friends who are his subordinate will proclaim him benevolent (執友稱其仁也); and his peer friends will proclaim him trustworthy (交游稱其信也).
 
 [^note-7]: For more on the ritual demarcation of *nei-wai* as the proper gender spheres for women and men respectively, see *Liji*, “*Qulishan*” chapter: “男女不雜坐…外言不入於梱, 內言不出於捆”, and “*Neize*” chapter: “男不言內, 女不言外”, “禮, 始於謹夫婦, 為宮室, 辨外內. 男子居外, 女子居內, 深宮固門, 閽寺守之. 男不入, 女不出”; *Xunzi* 17.10: “內外無別, 男女淫亂”; *Kongzi jiayu*, “*Wenyu*” chapter: “正男女內外, 序親踈遠近, 莫敢相踰越者”.
@@ -407,7 +404,7 @@ Chinese Philosophy: Mohism | Confucius | Mencius
 
 [^csikszentmihalyi-2003]: Csikszentmihalyi, Mark (intro./trans.), 2003, “*Luxuriant Gems of the Spring and Autumn* (*Chunqiu fanlu*), Dong Zhongshu”, in *Images of Women in Chinese Thought and Culture: Writings from the Pre-Qin Period through the Song Dynasty*, Robin R. Wang (ed.), Indianapolis, IN: Hackett, pp. 162–69.
 
-[^csikszentmihalyi-2020]: –––, 2020, “Confucius”, *The Stanford Encyclopedia of Philosophy*, (Summer 2020 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/sum2020/entries/confucius/](https://plato.stanford.edu/archives/sum2020/entries/confucius/)>.
+[^csikszentmihalyi-2020]: –––, 2020, “Confucius”, *The Stanford Encyclopedia of Philosophy*, (Summer 2020 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/sum2020/entries/confucius/](../c/confucius.md)>.
 
 [^dai-2019]: Dai, Yuanfang, 2019, *Transcultural Feminist Philosophy: Rethinking Difference and Solidarity through Chinese–American Encounters*, Lanham, MD: Lexington Books.
 

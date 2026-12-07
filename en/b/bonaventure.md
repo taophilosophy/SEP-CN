@@ -1,4 +1,5 @@
 # Bonaventure
+
 **First published Tue Nov 1, 2005; substantive revision Wed Aug 16, 2023**
 
 *Noone, Tim, Houser, R. E., Benson, Joshua*
@@ -306,22 +307,18 @@ The following works by Bonaventure are mentioned in this entry.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bonaventure). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/bonaventure/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=bonaventure&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/bonaventure/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bonaventure" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bonaventure/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bonaventure&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bonaventure/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [St. Bonaventure](https://www.cin.org/saints/bonaventure.html), Catholic Information Network
-- [St. Bonaventure](https://www.franciscan-archive.org/bonaventura/), The Franciscan Archive
-- [Bonaventura, Saint](https://www.gutenberg.org/cache/epub/33614/pg33614-images.html#ar80), entry in *1911 Encyclopedia Britannica* (11th edition).
-- [St. Bonaventure](https://www.newadvent.org/cathen/02648c.htm) *New Advent Catholic Encyclopedia*
+* [St. Bonaventure](https://www.cin.org/saints/bonaventure.html), Catholic Information Network
+* [St. Bonaventure](https://www.franciscan-archive.org/bonaventura/), The Franciscan Archive
+* [Bonaventura, Saint](https://www.gutenberg.org/cache/epub/33614/pg33614-images.html#ar80), entry in *1911 Encyclopedia Britannica* (11th edition).
+* [St. Bonaventure](https://www.newadvent.org/cathen/02648c.htm) *New Advent Catholic Encyclopedia*
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Aristotle | Augustine of Hippo | divine: illumination | epistemology | existence | faith | form vs. matter | metaphysics | Peter of Spain [= Petrus Hispanus] | Philip the Chancellor | truth
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aristotle](../a/aristotle.md) | [Augustine of Hippo](../a/augustine.md) | [divine: illumination](../i/illumination.md) | [epistemology](../e/epistemology.md) | [existence](../e/existence.md) | [faith](../f/faith.md) | [form vs. matter](../f/form-matter.md) | [metaphysics](../m/metaphysics.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [Philip the Chancellor](../p/philip-chancellor.md) | [truth](../t/truth.md)
 
 ## Notes（原文脚注）
 

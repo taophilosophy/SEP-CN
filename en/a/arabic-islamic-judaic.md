@@ -1,4 +1,5 @@
 # Influence of Arabic and Islamic Philosophy on Judaic Thought
+
 **First published Mon Dec 10, 2007; substantive revision Wed Feb 21, 2024**
 
 *Zonta, Mauro, Manekin, Charles*
@@ -99,16 +100,16 @@ Maimonides set the tone of this Jewish approach to Averroes by affirming in his 
 
 A key role in transmitting to Jewish philosophers a direct knowledge of Averroes’ philosophy was obviously played by the Arabic-into-Hebrew translations of his works, including Averroes’ various commentaries on Aristotle’s texts. This translation process involved a number of scholars: in approximate chronological order, they were:
 
-- Jacob Anatoli, who finished in Naples in 1232 his translation of Averroes’ “middle commentaries” [*talkhisat*] on Porphyry’s *Isagoge*, as well as on Aristotle’s *Categories* (Averrois Cordubensis [CIC]), *De interpretatione, Prior* and *Posterior Analytics*,
-- Moses Ibn Tibbon, who wrote in Provence in the period 1244–1261 his translations of Averroes’ summaries of Aristotle’s *Physics*, *De caelo, De generatione* (Averrois Cordubensis [DGC]), *Meteorology, De anima, De sensu et sensato* (Averrois Cordubensis [CPN]), *Metaphysics*, as well as that of the “middle commentary” on the *De anima* [critical edition: Ivry 2003][^ivry-2003],
-- Solomon Ibn Ayyub, who wrote in Béziers in 1259 his translation of the “middle commentary” on the *De caelo*,
-- Shem Tov ben Isaac of Tortosa, who wrote around 1255–1260 his translation of the “middle commentary” on the *De anima*,
-- Zerahyah Hen, who finished in Rome in 1284 his translation of the “middle commentaries” on the *Physics* and the *Metaphysics* [critical edition: Zonta 2011],
-- Jacob ben Makhir (who finished in Provence in 1289 his translation of the summaries of Porphyry’s *Isagoge* and Aristotle’s *Organon*, including *Rhetoric* and *Poetics*, and translated in 1302 Averroes’ “middle commentary” on Aristotle’s *De partibus* and *De generatione animalium*,
-- Qalonymos ben Qalonymos, (who translated in Arles in the period 1313–1317 the “middle commentaries” on Aristotle’s *Topics, Sophistical Confutations, Physics, De generatione* (Averrois [DGC]), *Meteorology*, and *Metaphysics* [see Zonta 2010 and 2011][^zonta-2010], as well as the “long commentaries” on the *Posterior Analytics*, the *Physics*, and possibly on the *Metaphysics* too [about the last work, however, see Halper 2010 and 2013][^halper-2010][^halper-2013],
-- Samuel of Marseilles, who translated in Beaucaire in 1320–1322 the “middle commentary” on the *Nicomachean Ethics* [critical edition: Berman 1999][^berman-1999], as well as that on Plato’s *Republic* [critical edition: Rosenthal 1956, 1966][^rosenthal-1956], and revised the previous Arabic-to-Hebrew versions of Averroes’ *Epitome of the Organon* and *Middle Commentary on Porphyry’s Isagoge*,
-- Moses of Salon, who translated around 1320 the “long commentary” on the *Metaphysics*, possibly employing Qalonymos’ previous translation, but see Halper 2010 (160–161), and
-- Todros Todrosi, who translated in Trinquetaille in 1337 the “middle commentaries” on *Rhetoric* and *Poetics* [critical editions: Goldenthal 1842, Lasinio 1872][^goldenthal-1842][^lasinio-1872].
+* Jacob Anatoli, who finished in Naples in 1232 his translation of Averroes’ “middle commentaries” [*talkhisat*] on Porphyry’s *Isagoge*, as well as on Aristotle’s *Categories* (Averrois Cordubensis [CIC]), *De interpretatione, Prior* and *Posterior Analytics*,
+* Moses Ibn Tibbon, who wrote in Provence in the period 1244–1261 his translations of Averroes’ summaries of Aristotle’s *Physics*, *De caelo, De generatione* (Averrois Cordubensis [DGC]), *Meteorology, De anima, De sensu et sensato* (Averrois Cordubensis [CPN]), *Metaphysics*, as well as that of the “middle commentary” on the *De anima* [critical edition: Ivry 2003][^ivry-2003],
+* Solomon Ibn Ayyub, who wrote in Béziers in 1259 his translation of the “middle commentary” on the *De caelo*,
+* Shem Tov ben Isaac of Tortosa, who wrote around 1255–1260 his translation of the “middle commentary” on the *De anima*,
+* Zerahyah Hen, who finished in Rome in 1284 his translation of the “middle commentaries” on the *Physics* and the *Metaphysics* [critical edition: Zonta 2011],
+* Jacob ben Makhir (who finished in Provence in 1289 his translation of the summaries of Porphyry’s *Isagoge* and Aristotle’s *Organon*, including *Rhetoric* and *Poetics*, and translated in 1302 Averroes’ “middle commentary” on Aristotle’s *De partibus* and *De generatione animalium*,
+* Qalonymos ben Qalonymos, (who translated in Arles in the period 1313–1317 the “middle commentaries” on Aristotle’s *Topics, Sophistical Confutations, Physics, De generatione* (Averrois [DGC]), *Meteorology*, and *Metaphysics* [see Zonta 2010 and 2011][^zonta-2010], as well as the “long commentaries” on the *Posterior Analytics*, the *Physics*, and possibly on the *Metaphysics* too [about the last work, however, see Halper 2010 and 2013][^halper-2010][^halper-2013],
+* Samuel of Marseilles, who translated in Beaucaire in 1320–1322 the “middle commentary” on the *Nicomachean Ethics* [critical edition: Berman 1999][^berman-1999], as well as that on Plato’s *Republic* [critical edition: Rosenthal 1956, 1966][^rosenthal-1956], and revised the previous Arabic-to-Hebrew versions of Averroes’ *Epitome of the Organon* and *Middle Commentary on Porphyry’s Isagoge*,
+* Moses of Salon, who translated around 1320 the “long commentary” on the *Metaphysics*, possibly employing Qalonymos’ previous translation, but see Halper 2010 (160–161), and
+* Todros Todrosi, who translated in Trinquetaille in 1337 the “middle commentaries” on *Rhetoric* and *Poetics* [critical editions: Goldenthal 1842, Lasinio 1872][^goldenthal-1842][^lasinio-1872].
 
 Also the first part of Averroes’ commentary on the *De intellectu* ascribed to Alexander of Aphrodisias was translated into Hebrew (critical edition: Davidson 1988)[^davidson-1988]. Other philosophical works by Averroes are known through the Arabic-into-Hebrew versions made in the 14ᵗʰ century: they include Averroes’ *Questions on Logic* (includes questions by some of his Spanish Arabo-Islamic followers, namely, Abu l-Qasim ibn Idris, Abu l-Ḥajjaj ibn Tulmus, and Abu ʿAbd ar-Rahman Ibn Tahir) and *Questions on Physics* (English translation: Goldstein 1990; also including questions by Abū l-Qasim Ibn Idris and Abu Ja‘far Aḥmad ibn Sabiq)[^goldstein-1990], the *De substantia orbis* (*Fi l-jirm al-samawi*) — which is lost in Arabic, but is preserved in an anonymous Medieval Hebrew translation published in a critical edition by Arthur Hyman (Averroes [DSO]); about another aspect of the Medieval Hebrew tradition of this work, see Rigo 1992) — the *Epistle on the Possibility of the Conjunction of the Intellect* — which is lost in Arabic, but is preserved in an anonymous Hebrew translation commented on by Moses Narboni (critical edition by Kalman P. Bland in Ibn Rushd [EPC]) — and the treatise *On the First Mover* (*Fi l-muharrik al-awwal*) – which is lost in Arabic, and is preserved in some Medieval Hebrew quotations by Moses ha-Levi (see Wolfson 1950)[^wolfson-1950] and Shem Tov Ibn Falaquera. Moreover, Averroes’ defence of Aristotelian (and his own) philosophy against al-Ghazali’s attacks, *The Incoherence of the Incoherence* (*Tahafut al-tahafut*), was first employed as a major source for Falaquera’s *Guide to the Guide*, and then translated twice into Hebrew in Provence before 1340, by an anonymous author (Moses Narboni?) and by Qalonymos ben David Todrosi (maybe, a Jewish Averroist) – by the former for defending Aristotelianism, and by the latter for showing its internal contradictions (Steinschneider 1893, 332–337)[^steinschneider-1893]. Finally, even a quite short work on the intellect by Averroes’ son, Abu Muhammad ‘Abdallah Ibn Rushd, was translated into Hebrew and might have had some influence on Late Medieval Judaic thought (Burnett and Zonta 2000)[^burnett-2000].
 
@@ -142,19 +143,15 @@ Also a minor philosophical work by a 9ᵗʰ-century Christian Arabic author, the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-judaic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/arabic-islamic-judaic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=arabic-islamic-judaic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/arabic-islamic-judaic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-judaic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-judaic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-judaic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-judaic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
+* [Islamic Philosophy Online](http://www.muslimphilosophy.com/)
 
 ## Related Entries
 
-Abner of Burgos | al-Farabi | al-Ghazali | al-Kindi | al-Razi, Abu Bakr | Crescas, Hasdai | Delmedigo, Elijah | Falaquera, Shem Tov Ibn | Gersonides | Halevi, Judah | Ibn Bâjja [Avempace] | Ibn Daud, Abraham | Ibn Ezra, Abraham | Ibn Gabirol, Solomon [Avicebron] | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Ikhwān al-Safā’ | Israeli, Isaac | Maimonides | Maimonides: the influence of Islamic thought on | Theology of Aristotle | Tibbon, Samuel Ibn
+[Abner of Burgos](../a/abner-burgos.md) | [al-Farabi](../a/al-farabi.md) | [al-Ghazali](../a/al-ghazali.md) | [al-Kindi](../a/al-kindi.md) | [al-Razi, Abu Bakr](../a/abu-bakr-al-razi.md) | [Crescas, Hasdai](../c/crescas.md) | [Delmedigo, Elijah](../d/delmedigo.md) | [Falaquera, Shem Tov Ibn](../f/falaquera.md) | [Gersonides](../g/gersonides.md) | [Halevi, Judah](../h/halevi.md) | [Ibn Bâjja \[Avempace\]](../i/ibn-bajja.md) | [Ibn Daud, Abraham](../a/abraham-daud.md) | [Ibn Ezra, Abraham](../i/ibn-ezra.md) | [Ibn Gabirol, Solomon \[Avicebron\]](../i/ibn-gabirol.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Ikhwān al-Safā’](../i/ikhwan-al-safa.md) | [Israeli, Isaac](../i/israeli.md) | [Maimonides](../m/maimonides.md) | [Maimonides: the influence of Islamic thought on](../m/maimonides-islamic.md) | [Theology of Aristotle](../t/theology-aristotle.md) | [Tibbon, Samuel Ibn](../t/tibbon.md)
 
 ### Acknowledgments
 
@@ -190,7 +187,7 @@ This entry was originally written by Mauro Zonta. After his untimely passing, th
 
 [^altmann-1958]: Altmann, A. and S.M. Stern, 1958, *Isaac Israeli. A Neoplatonic Philosopher of the Early Tenth Century*, Oxford: Oxford University Press.
 
-[^baffioni-2021]: Baffioni, Carmela, 2021, “Ikhwân al-Safâ,” *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/ikhwan-al-safa/](https://plato.stanford.edu/archives/sum2021/entries/ikhwan-al-safa/)>.
+[^baffioni-2021]: Baffioni, Carmela, 2021, “Ikhwân al-Safâ,” *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/ikhwan-al-safa/](../i/ikhwan-al-safa.md)>.
 
 [^berman-1974]: Berman, L.V., 1974, “Maimonides, The Disciple of Alfarabi,” *Israel Oriental Studies*, 4: 54–78.
 
@@ -232,7 +229,7 @@ This entry was originally written by Mauro Zonta. After his untimely passing, th
 
 [^eisenmann-2000]: Eisenmann, E., 2000, “Ahavah ba-Ta‘anugim: A Fourteenth-Century Encyclopedia of Science and Theology,” in *The Medieval Hebrew Encyclopedias of Science and Philosophy*, S. Harvey (ed.), Dordrecht, Boston and London: Kluwer, 429–440.
 
-[^engel-2023]: Engel, M., 2023, “Elijah Delmedigo,” *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/delmedigo/](https://plato.stanford.edu/archives/sum2023/entries/delmedigo/)>.
+[^engel-2023]: Engel, M., 2023, “Elijah Delmedigo,” *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/delmedigo/](../d/delmedigo.md)>.
 
 [^eran-1998]: Eran, A., 1998, *From Simple Faith to Sublime Faith. Ibn Daud’s Pre-Maimonidean Thought* (in Hebrew), Hakibbutz Hameuhad.
 
@@ -348,7 +345,7 @@ This entry was originally written by Mauro Zonta. After his untimely passing, th
 
 [^marx-1934]: Marx, A., 1934–1935, “Texts By and About Maimonides,” *The Jewish Quarterly Review* (n.s.), 25: 371–428.
 
-[^pessin-2007]: Pessin, S., 2007, “The Influence of Islamic Thought on Maimonides,” in *Stanford Encyclopedia of Philosophy*, Summer 2007 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2007/entries/maimonides-islamic/](https://plato.stanford.edu/archives/sum2007/entries/maimonides-islamic/)>.
+[^pessin-2007]: Pessin, S., 2007, “The Influence of Islamic Thought on Maimonides,” in *Stanford Encyclopedia of Philosophy*, Summer 2007 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2007/entries/maimonides-islamic/](../m/maimonides-islamic.md)>.
 
 [^pessin-2013]: –––, 2013, *Ibn Gabirol’s Theology of Desire. Matter and Method in Jewish Medieval Neoplatonism*, Cambridge: Cambridge University Press.
 

@@ -1,9 +1,10 @@
 # Epistemic Closure
+
 **First published Wed Nov 4, 2026**
 
 *Alspector-Kelly, Marc*
 
-[*Editor’s Note: The following new entry by Marc Alspector-Kelly replaces the [former entry](https://plato.stanford.edu/archives/fall2026/entries/closure-epistemic/) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Marc Alspector-Kelly replaces the [former entry](../c/closure-epistemic.md) on this topic by the previous author.*]
 
 A set is *closed* under a relation when members of that set only stand in that relation to other members of that set.[^note-1] The epistemic closure debates concern whether sets of certain beliefs—primarily those that are known, justified, or warranted—are closed under relations that, in one way or another, involve valid deductive implication.
 
@@ -219,7 +220,7 @@ It remains true that, since $Z$ implies $\neg DM, p(\neg DM\mid LZ) \ge p(Z\mid 
 
 However, since $p(Q) \ge p(P)$ whenever $P$ implies $Q$, your inferring $Q$ from $P$ is, on this approach, not only irrelevant in Dretske cases, but in *all* cases. Even if, unlike Dretske cases, your evidence $E$ for $P$ raises $Q$’s antecedent probability provided by $BE$ above the threshold required for knowledge, the warrant you have for $Q$ is still provided by the combined evidence $(E \amp BE)$. And you have that warrant as soon as you acquire $E$, and so before you infer $Q$ from $P$. That inference delivers no more evidence than you already have.
 
-But transmission requires that you acquire a new warrant *because you infer* $Q$ *from* $P$. So transmission fails in every case. But transmission was only supposed to fail in Dretske cases (Alspector-Kelly 2019, §5.5)[^alspector-kelly-2019]. More generally, if your warrant for $P$ inevitably suffices as a warrant for $Q$ whenever $P$ implies $Q$, then this counts against, rather than in favor of, transmission: it implies that transmission always fails or, at least, that it is aways superfluous (see Moretti and Piazza 2023’s “indirectness template” for transmission failure)[^moretti-2023][^moretti-2023-2].[^note-43]^{,} [^note-44]
+But transmission requires that you acquire a new warrant *because you infer* $Q$ *from* $P$. So transmission fails in every case. But transmission was only supposed to fail in Dretske cases (Alspector-Kelly 2019, §5.5)[^alspector-kelly-2019]. More generally, if your warrant for $P$ inevitably suffices as a warrant for $Q$ whenever $P$ implies $Q$, then this counts against, rather than in favor of, transmission: it implies that transmission always fails or, at least, that it is aways superfluous (see Moretti and Piazza 2023’s “indirectness template” for transmission failure)[^moretti-2023][^moretti-2023-2].[^note-43]<sup>,</sup> [^note-44]
 
 ### 3.2 Preservationism: Frontloading
 
@@ -263,7 +264,7 @@ That intuition is particularly strong with respect to lottery propositions. Perh
 
 So the frontloader needs to explain these intuitions. One popular approach is that of the contextualist.
 
-The standards for knowledge, according to the contextualist, can vary from one context of attribution to another. In ordinary contexts, wherein the standards are relatively low, you count as knowing both the ordinary claim $P$ and the denial of the skeptical hypothesis $Q$. But when the person who attributes knowledge (who may or may not be you) contemplates $Q$, doing so typically raises the standards applicable in their context to the point where you count as knowing neither $P$ nor $Q$. So, when the attributor intuits that you don’t know $Q$, they’re right; but that’s only because they’re contemplating it. In ordinary contexts, when they’re not contemplating $Q$, you do know it. In neither context is closure false. The contextualist applies this explanation of our intuitions, not just to lottery propositions, but to all piecemeal and wholesale skeptical hypotheses (Cohen 1988, DeRose 2009, Lewis 1996; see also the entry on epistemic contextualism)[^cohen-1988][^derose-2009][^lewis-1996].
+The standards for knowledge, according to the contextualist, can vary from one context of attribution to another. In ordinary contexts, wherein the standards are relatively low, you count as knowing both the ordinary claim $P$ and the denial of the skeptical hypothesis $Q$. But when the person who attributes knowledge (who may or may not be you) contemplates $Q$, doing so typically raises the standards applicable in their context to the point where you count as knowing neither $P$ nor $Q$. So, when the attributor intuits that you don’t know $Q$, they’re right; but that’s only because they’re contemplating it. In ordinary contexts, when they’re not contemplating $Q$, you do know it. In neither context is closure false. The contextualist applies this explanation of our intuitions, not just to lottery propositions, but to all piecemeal and wholesale skeptical hypotheses (Cohen 1988, DeRose 2009, Lewis 1996; see also the entry on [epistemic contextualism](../c/contextualism-epistemology.md)).
 
 Contextualism does not, however, require that closure is true. Heller 1999 claims that, although you know neither $P$ nor $Q$ in high-standards contexts, you know $P$ but *not* $Q$ in ordinary, low-standards contexts, so that closure fails in the latter contexts. The closure-affirming contextualist needs to explain both why we need to attribute knowledge of the denials of skeptical hypotheses in ordinary cases and where that knowledge comes from.
 
@@ -367,20 +368,16 @@ In general, there’s much yet to explore concerning the relationship between cl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=closure-epistemic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/closure-epistemic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=closure-epistemic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/closure-epistemic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=closure-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/closure-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=closure-epistemic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/closure-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Epistemic Closure Principles](https://iep.utm.edu/epis-clo/), entry by John M. Collins at *Internet Encyclopedia of Philosophy*
-- Luper, Steven, “Epistemic Closure”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/closure-epistemic/](https://plato.stanford.edu/archives/fall2026/entries/closure-epistemic/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=closure-epistemic).]
+* [Epistemic Closure Principles](https://iep.utm.edu/epis-clo/), entry by John M. Collins at *Internet Encyclopedia of Philosophy*
+* Luper, Steven, “Epistemic Closure”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/closure-epistemic/](../c/closure-epistemic.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=closure-epistemic).]
 
 ## Related Entries
 
-confirmation | contextualism, epistemic | evidence | knowledge: analysis of | skepticism | skepticism: and content externalism | transmission of justification and warrant
+[confirmation](../c/confirmation.md) | [contextualism, epistemic](../c/contextualism-epistemology.md) | [evidence](../e/evidence.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [skepticism](../s/skepticism.md) | [skepticism: and content externalism](../s/skepticism-content-externalism.md) | [transmission of justification and warrant](../t/transmission-justification-warrant.md)
 
 ## Notes（原文脚注）
 
@@ -406,7 +403,7 @@ confirmation | contextualism, epistemic | evidence | knowledge: analysis of | sk
 
 [^note-11]: In general, “were $P$ true then $Q$ would be true” is standardly understood to require that $Q$ is true in the $P$-worlds nearest to the actual world (although there can be $P$-worlds further out in which $Q$ is false.) This widely endorsed interpretation of subjunctive conditionals is due to Stalnaker 1968 and Lewis 1973. Nozick’s interpretation was a bit more elaborate; see Nozick 1981, 681, fn. 8. Nozick was also somewhat noncommittal about the correct possible-worlds interpretation of sensitivity and adherence; his primary commitment was to the subjunctive conditionals themselves (Nozick 1981, 173–174)[^nozick-1981]. Williamson 2023 argues that a viable interpretation of both the sensitivity and safety conditionals (see §2.6) actually preserves closure.
 
-[^note-12]: See section §4 of the entry on skepticism for an overview of this argument.
+[^note-12]: See section §4 of the entry on [skepticism](../s/skepticism.md) for an overview of this argument.
 
 [^note-13]: Roush 2010 argues that it’s not as easy to extend the skeptical hypothesis to other ordinary claims as it might seem.
 
@@ -454,7 +451,7 @@ confirmation | contextualism, epistemic | evidence | knowledge: analysis of | sk
 
 [^note-35]: A variation of basis-safety is also designed to deal with necessarily true propositions. Such propositions are true in all possible worlds, and so in all nearby worlds wherein you believe them, no matter why you do so; necessarily true propositions are vacuously basis-safe. So your belief in necessarily true proposition $T$ is basis-safe even if you believe it because your horoscope says so. But there’s presumably a nearby world in which your horoscope says instead that necessary falsehood $F$, relevantly similar to $T$, is true. So revise basis-safety to require that there be no nearby world in which you believe a relevantly similar proposition to $T$ (including $T$ itself) on the same basis as you do in the actual world and in which that proposition is false. Your belief in $T$, on the revision, is unsafe (Pritchard 2009b)[^pritchard-2009b].
 
-[^note-36]: See Wright 1985, 2000, 2002, 2003, 2004, 2008, 2011, 2012, 2014 and 2023, and Davies 1998, 2000 and 2003. There is now a burgeoning literature on warrant transmission, including Alspector-Kelly 2015, Brown 2004, Chandler 2010, Ebert 2005, McKinsey 2003, McLaughlin 2000 and 2003, Moretti 2012, Okasha 2004, Pryor 2004 and 2012, Silins 2005, Smith 2009, Zalabardo 2014, and many others. See also the entry on transmission of justification and warrant.
+[^note-36]: See Wright 1985, 2000, 2002, 2003, 2004, 2008, 2011, 2012, 2014 and 2023, and Davies 1998, 2000 and 2003. There is now a burgeoning literature on warrant transmission, including Alspector-Kelly 2015, Brown 2004, Chandler 2010, Ebert 2005, McKinsey 2003, McLaughlin 2000 and 2003, Moretti 2012, Okasha 2004, Pryor 2004 and 2012, Silins 2005, Smith 2009, Zalabardo 2014, and many others. See also the entry on [transmission of justification and warrant](../t/transmission-justification-warrant.md).
 
 [^note-37]: Knowledge overdetermination presupposes belief overdetermination (see §1.1): since knowing $P$ requires that you believe $P$ on a suitable basis, knowing $P$ in multiple ways requires that you believe $P$ on multiple bases.
 
@@ -712,7 +709,7 @@ confirmation | contextualism, epistemic | evidence | knowledge: analysis of | sk
 
 [^moretti-2012]: Moretti, Luca, 2012, “Wright, Okasha and Chandler on Transmission Failure”, *Synthese*, 184: 217–234.
 
-[^moretti-2023]: Moretti, Luca and Tommaso Piazza, “Transmission of Justification and Warrant”, *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/transmission-justification-warrant/](https://plato.stanford.edu/archives/sum2023/entries/transmission-justification-warrant/)>.
+[^moretti-2023]: Moretti, Luca and Tommaso Piazza, “Transmission of Justification and Warrant”, *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/transmission-justification-warrant/](../t/transmission-justification-warrant.md)>.
 
 [^moretti-2023-2]: Moretti, Luca and Crispin Wright, 2023, “Epistemic Entitlement, Epistemic Risk, and Leaching”, *Philosophy and Phenomenological Research*, 106(3): 566–580. doi:10.1111/phpr.12874
 
