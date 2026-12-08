@@ -319,7 +319,7 @@ def load_person_terminal_keys():
         if not os.path.exists(p):
             continue
         if kind == "per-line":
-            with open(p, encoding="utf-8") as f:
+            with readable_path(p).open(encoding="utf-8") as f:
                 for line in f:
                     line = line.strip()
                     if not line:
@@ -331,14 +331,14 @@ def load_person_terminal_keys():
                     if row.get("v") == "NOSOURCE":
                         out.setdefault((row.get("key") or "").strip().casefold(), "per-line")
         elif kind == "triage":
-            with open(p, encoding="utf-8") as f:
+            with readable_path(p).open(encoding="utf-8") as f:
                 next(f, None)
                 for line in f:
                     c = line.rstrip("\n").split("\t")
                     if len(c) >= 2 and c[1].strip() == "none":
                         out.setdefault(c[0].strip().casefold(), "triage")
         elif kind == "decisions":
-            with open(p, encoding="utf-8") as f:
+            with readable_path(p).open(encoding="utf-8") as f:
                 next(f, None)
                 for line in f:
                     c = line.rstrip("\n").split("\t")
@@ -920,7 +920,7 @@ def main(argv=None):
             hit_docs = [d for d in docs if any(d.endswith("%s.md" % s) or ("/%s/" % s) in d for s in slugs)]
             for d in hit_docs:
                 if d not in body_cache:
-                    body_cache[d] = open(os.path.join(ROOT, d), encoding="utf-8").read()
+                    body_cache[d] = readable_path(os.path.join(ROOT, d)).read_text(encoding="utf-8")
                 # 落地核销两层语义（2026-10-30）：任一变体出现=已落地；
                 # 有变体但主形未出现=涟漪信号（登记变更后正文待看齐）。
                 vs = translations(trans)

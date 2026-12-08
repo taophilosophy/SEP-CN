@@ -28,20 +28,19 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from tools.common import writable_path  # noqa: E402
+from tools.common import readable_path, writable_path  # noqa: E402
 os.chdir(ROOT)
 
 
 def load_json(p):
-    with open(p, encoding="utf-8") as f:
-        return json.load(f)
+    return json.loads(readable_path(p).read_text(encoding="utf-8"))
 
 
 def ledger_segments(slug):
     p = f"tasks/h/{slug}.ledger.yaml"
     if not os.path.exists(p):
         return None
-    txt = open(p, encoding="utf-8").read()
+    txt = readable_path(p).read_text(encoding="utf-8")
     m = re.search(r"segments:\n(.*)$", txt, re.S)
     if not m:
         return None
@@ -72,7 +71,7 @@ def dedent_block(txt):
 
 
 def h1_from_summary(slug):
-    txt = open("SUMMARY.md", encoding="utf-8").read()
+    txt = readable_path("SUMMARY.md").read_text(encoding="utf-8")
     for line in txt.splitlines():
         if f"](h/{slug}.md)" in line:
             s = line.strip()
@@ -154,7 +153,7 @@ def version_line(slug):
 
 
 def source_blocks(slug):
-    txt = open(f"en/h/{slug}.md", encoding="utf-8").read()
+    txt = readable_path(f"en/h/{slug}.md").read_text(encoding="utf-8")
     return [b for b in re.split(r"\n\s*\n", txt) if b.strip()]
 
 

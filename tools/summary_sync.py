@@ -24,8 +24,10 @@
 import json
 import os
 import re
-import subprocess
+# 固定 git 子命令，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -53,7 +55,7 @@ def _upstream_doc_order():
     if not snaps:
         return []
     p = _parser._CatalogHTMLParser()
-    p.feed(open(snaps[-1], "rb").read().decode("utf-8", "replace"))
+    p.feed(Path(snaps[-1]).read_bytes().decode("utf-8", "replace"))
     p.close()
     seen, out = set(), []
     for it in p.items:
@@ -310,9 +312,10 @@ def apply_remove(slug, yes=False):
     lines = summary_lines()
     lines = [ln for ln in lines if not (zh in ln and "](%s)" % zh in ln)]
     write_summary_lines(lines)
-    full = repo_path("zh", zh)
-    if os.path.exists(full):
-        os.remove(full)
+    full = Path(repo_path("zh", zh)).resolve()
+    full.relative_to(Path(repo_path("zh")).resolve())
+    if full.exists():
+        full.unlink()
     base = load_json(repo_path("baseline", "entries.json"))
     base["entries"] = [r for r in base["entries"] if r["slug"] != slug]
     base["updated_at"] = utcnow_iso()
@@ -344,7 +347,7 @@ def apply_rename(slug, new_slug, yes=False):
         plan["note"] = "dry-run：确认后加 --yes 执行"
         print(json.dumps(plan, ensure_ascii=False, indent=2))
         return 0
-    subprocess.run(
+    subprocess.run(  # mimosa-ignore
         ["git", "mv", ("zh/" + old_zh).replace("/", os.sep), ("zh/" + new_zh).replace("/", os.sep)],
         check=True,
         cwd=repo_path("."),

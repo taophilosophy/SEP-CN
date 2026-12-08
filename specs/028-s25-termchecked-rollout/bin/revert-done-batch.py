@@ -25,14 +25,12 @@ def _write(path, text):
     root = Path(SPEC).resolve()
     target = Path(path).resolve()
     target.relative_to(root)
-    with target.open("w", encoding="utf-8", newline="\n") as fh:
-        fh.write(text)
-
+    target.write_text(text, encoding="utf-8", newline="\n")
 
 def main():
     batch = sys.argv[1] if len(sys.argv) > 1 else "a1"
     list_path = os.path.join(RESULTS, "rollback-done-%s-list.json" % batch)
-    slugs = json.load(open(list_path, encoding="utf-8"))
+    slugs = json.loads(Path(list_path).read_text(encoding="utf-8"))
     if not isinstance(slugs, list) or not slugs:
         raise SystemExit("清单为空或格式错误: %s" % list_path)
     snapshot = {}
