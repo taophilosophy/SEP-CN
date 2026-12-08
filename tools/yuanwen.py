@@ -1844,7 +1844,7 @@ def _fix_related_links(md):
         body = re.sub(r'\]\(([^)]+)\)', link_repl, m.group(1))
         return m.group(0)[:m.start(1) - m.start(0)] + body
 
-    return re.sub(r'(?ms)^## Related Entries\s*\n(.*?)(?=(?:^## |\Z))',
+    return re.sub(r'(?ms)^## Related Entries\s*\n(.*?)(?=(?:^## )|\Z)',
                   section_repl, md)
 
 
