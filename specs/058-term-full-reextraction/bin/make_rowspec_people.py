@@ -3,6 +3,7 @@
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -53,6 +54,5 @@ json.dump({'batch': '058-batch5-people', 'date': '2026-11-22',
            'scope': '人名专批：真缺项 13 人（合写键别名去重后）',
            'evidence': 'specs/058-term-full-reextraction/results/' + EV,
            'rows': rows},
-          open(os.path.join(RES, 'rowspec-batch5-people.json'), 'w',
-               encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+          Path(os.path.join(RES, 'rowspec-batch5-people.json')).open('w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 print('rows', len(rows))

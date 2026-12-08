@@ -15,6 +15,7 @@
 import json
 import os
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 RES = os.path.join(ROOT, 'specs', '062-phase12-recheck', 'results')
@@ -22,7 +23,7 @@ FIELDS = ('title', 'authors', 'pubinfo', 'archive_edition')
 
 
 def load(path):
-    d = json.load(open(path, encoding='utf-8'))
+    d = json.load(Path(path).open(encoding='utf-8'))
     return {e['slug']: e for e in d['entries']}
 
 
@@ -65,7 +66,7 @@ def main():
         L += ['', '新增：' + '、'.join('`%s`' % s for s in added)]
     if removed:
         L += ['', '移除：' + '、'.join('`%s`' % s for s in removed)]
-    with open(os.path.join(RES, 'entry-meta-delta.md'), 'w', encoding='utf-8', newline='\n') as f:
+    with Path(os.path.join(RES, 'entry-meta-delta.md')).open('w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(L) + '\n')
     print(json.dumps({'meta_changed': len(rows), 'substantive_revision': len(revs),
                       'added': len(added), 'removed': len(removed)}, ensure_ascii=False))

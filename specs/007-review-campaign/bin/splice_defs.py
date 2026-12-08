@@ -15,6 +15,7 @@
 import io
 import re
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -23,8 +24,8 @@ def main(slug):
     yw_path = 'yuanwen/%s/%s.md' % (slug[0], slug)
     zh_path = '%s/%s.md' % (slug[0], slug)
     try:
-        yw = open(yw_path, encoding='utf-8').read()
-        zh = open(zh_path, encoding='utf-8').read()
+        yw = Path(yw_path).open(encoding='utf-8').read()
+        zh = Path(zh_path).open(encoding='utf-8').read()
     except FileNotFoundError as e:
         print('文件缺失:', e)
         return 2
@@ -64,7 +65,7 @@ def main(slug):
     zh = re.sub(r'(?<=[A-Za-z])\u2019(?=[A-Za-z])', "'", zh)
 
     # 写回
-    open(zh_path, 'w', encoding='utf-8', newline='\n').write(zh)
+    Path(zh_path).open('w', encoding='utf-8', newline='\n').write(zh)
 
     # 核验 defs 键集与键序
     yk = [m.group(1) for l in defs_block if (m := re.match(r'\[\^([^\]]+)\]:', l))]

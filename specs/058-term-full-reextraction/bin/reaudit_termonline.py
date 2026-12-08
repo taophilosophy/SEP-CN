@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -39,15 +40,14 @@ def variants(en):
 
 
 rows = []
-for line in open(os.path.join(RES, 'curated-translations.tsv'),
-                 encoding='utf-8'):
+for line in Path(os.path.join(RES, 'curated-translations.tsv')).open(encoding='utf-8'):
     if not line.strip():
         continue
     en, zh = line.rstrip('\n').split('\t')
     path = os.path.join(QD, safe_key(norm_key_quote(en)) + '.json')
     if not os.path.exists(path):
         continue
-    doc = json.load(open(path, encoding='utf-8'))
+    doc = json.load(Path(path).open(encoding='utf-8'))
     vs = variants(en)
     cand = []
     for h in doc.get('hits') or []:
@@ -63,8 +63,7 @@ for line in open(os.path.join(RES, 'curated-translations.tsv'),
 out = ['en\tours\tcn\thit_en\tsource\tsubject\tyear\tdefinition']
 for r in rows:
     out.append('\t'.join(str(x).replace('\t', ' ') for x in r))
-open(os.path.join(RES, 'termonline-reaudit.tsv'), 'w', encoding='utf-8',
-     newline='\n').write('\n'.join(out) + '\n')
+Path(os.path.join(RES, 'termonline-reaudit.tsv')).open('w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n')
 print('对口候选行 %d，覆盖词条 %d' % (len(rows), len({r[0] for r in rows})))
 for r in rows[:40]:
     print('%s | 我方 %s | 审定 %s | %s | %s' % (r[0], r[1], r[2], r[4], r[5]))

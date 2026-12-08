@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -85,14 +86,14 @@ def main(argv):
     table = {}
     tpath = os.path.join(RESULTS, 'macro-table.json')
     if os.path.exists(tpath):
-        table = json.load(open(tpath, encoding='utf-8'))
-    out = open(os.path.join(RESULTS, 'zh-defects.jsonl'), 'w', encoding='utf-8')
+        table = json.load(Path(tpath).open(encoding='utf-8'))
+    out = Path(os.path.join(RESULTS, 'zh-defects.jsonl')).open('w', encoding='utf-8')
     summary = collections.Counter()
 
     for f, seq in sorted(zhseq.items()):
         # D1/D6 基于原始 markdown
         md = os.path.join(REPO, f)
-        text = open(md, encoding='utf-8').read()
+        text = Path(md).open(encoding='utf-8').read()
         for m in re.finditer(r'\\\((.*?)\\\)', text, re.S):
             summary['D1_paren_residual'] += 1
             out.write(json.dumps({'f': f, 'code': 'D1',

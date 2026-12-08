@@ -7,7 +7,8 @@ r"""specs/032 铺开批次 C 类嫌疑 27 处人工判读修复。
 """
 import json
 import re
-import subprocess
+# 固定 git 子命令，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 from pathlib import Path
 

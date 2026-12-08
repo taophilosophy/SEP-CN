@@ -19,6 +19,7 @@ import io
 import json
 import os
 import sys
+from pathlib import Path
 
 if getattr(sys.stdout, "encoding", None) and sys.stdout.encoding.lower() not in ("utf-8", "utf8"):
     try:
@@ -54,7 +55,7 @@ def main():
 
     for path in glob.glob(os.path.join(ROOT, "tasks", "**", "*.json"), recursive=True):
         try:
-            with open(path, encoding="utf-8") as fh:
+            with Path(path).open(encoding="utf-8") as fh:
                 d = json.load(fh)
         except Exception:
             continue
@@ -117,7 +118,7 @@ def main():
     if args.json:
         dst = args.json if os.path.isabs(args.json) else os.path.join(ROOT, args.json)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
-        with open(dst, "w", encoding="utf-8", newline="\n") as fh:
+        with Path(dst).open("w", encoding="utf-8", newline="\n") as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1)
             fh.write("\n")
 

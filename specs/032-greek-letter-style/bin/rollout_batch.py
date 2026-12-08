@@ -15,7 +15,8 @@ r"""ADR-0049 铺开批次：全库孤立希腊字母公式→文字（试金石�
 import json
 import os
 import re
-import subprocess
+# 固定 git 子命令，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 from pathlib import Path
 

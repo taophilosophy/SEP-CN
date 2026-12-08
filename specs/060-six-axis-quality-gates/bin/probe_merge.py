@@ -13,18 +13,20 @@
 """
 import json
 import os
-import subprocess
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.dirname(os.path.abspath(__file__)))))
+sys.path.insert(0, ROOT)
+from tools.check_stages import check  # noqa: E402
 PIPE = os.path.join(ROOT, "rules", "pipeline.json")
 TMP = os.path.join(ROOT, "state", "merged-test.json")
 QS = ["q1", "q2", "q3", "q4", "q5", "q6"]
 
 
 def main():
-    with open(PIPE, "rb") as f:
+    with Path(PIPE).open("rb") as f:
         d = json.loads(f.read().decode("utf-8"))
     crit = []
     for n in d["nodes"]:
@@ -45,17 +47,17 @@ def main():
     d["mandatory_minimum"]["nodes"] = [x for x in d["mandatory_minimum"]["nodes"]
                                        if x not in QS]
     os.makedirs(os.path.dirname(TMP), exist_ok=True)
-    with open(TMP, "w", encoding="utf-8", newline="\n") as f:
+    with Path(TMP).open("w", encoding="utf-8", newline="\n") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
 
-    r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "check_stages.py"),
-                        "--pipe", TMP], capture_output=True, text=True,
-                       encoding="utf-8", errors="replace")
-    last = (r.stdout or "").strip().splitlines()[-1] if r.stdout else ""
+    hits = check(d)
+    fails = [h for h in hits if not h["ok"]]
     print("合并后节点数：%d；S3 判据数：%d" % (len(d["nodes"]), len(crit) + 3))
-    print(last)
+    print("check_stages：%d 项判据，失败 %d 项" % (len(hits), len(fails)))
+    for h in fails[:5]:
+        print("  %s %s %s" % (h["code"], h["name"], h["detail"]))
     print("结论：%s" % ("现有谓词拦不住归并（需补“每节点判据数 ≤1 或同对象类”)"
-                        if r.returncode == 0 else "现有谓词可拦归并"))
+                        if not fails else "现有谓词可拦归并"))
     return 0
 
 

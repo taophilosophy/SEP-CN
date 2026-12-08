@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, '..', 'results')
@@ -116,8 +117,7 @@ ddots
 
 def main():
     detail = '--detail' in sys.argv
-    table = json.load(open(os.path.join(RESULTS, 'macro-table.json'),
-                           encoding='utf-8'))
+    table = json.load(Path(os.path.join(RESULTS, 'macro-table.json')).open(encoding='utf-8'))
     seqs = load(os.path.join(RESULTS, 'render-zh.jsonl'))
     stats = collections.Counter()
     unknown = collections.Counter()
@@ -156,8 +156,7 @@ def main():
                        for k, v in unknown.most_common()},
            'per_file': per_file,
            'param_macros': [f'{s}:{k}' for s, k in param_macros][:20]}
-    json.dump(out, open(os.path.join(RESULTS, 'zh-macro-survey.json'), 'w',
-                        encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(out, Path(os.path.join(RESULTS, 'zh-macro-survey.json')).open('w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(json.dumps(stats, ensure_ascii=False, indent=1))
     print('files needing expansion:', stats['files_with_expandable'])
     print('\n展开宏 top20:', dict(expand_use.most_common(20)))

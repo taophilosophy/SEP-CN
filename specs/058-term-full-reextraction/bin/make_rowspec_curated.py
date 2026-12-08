@@ -9,6 +9,7 @@
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -35,8 +36,7 @@ def main():
     for r in parse_registry_full(term_path())[0]:
         for part in r[0].split('/'):
             alias.add(norm_key_quote(part.strip()))
-    for line in open(os.path.join(RES, 'curated-translations.tsv'),
-                     encoding='utf-8'):
+    for line in Path(os.path.join(RES, 'curated-translations.tsv')).open(encoding='utf-8'):
         if not line.strip():
             continue
         en, zh = line.rstrip('\n').split('\t')
@@ -44,7 +44,7 @@ def main():
             stats['skip_alias'] += 1
             continue
         path = os.path.join(QD, safe_key(norm_key_quote(en)) + '.json')
-        doc = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+        doc = json.load(Path(path).open(encoding='utf-8')) if os.path.exists(path) else {}
         hits = doc.get('hits') or []
         exact = [h for h in hits if (h.get('en') or '').strip().casefold()
                  == en.casefold()]
@@ -77,7 +77,7 @@ def main():
            'evidence': 'specs/008-terminology-campaign/results/queries/termonline-all/',
            'rows': rows}
     path = os.path.join(RES, 'rowspec-batch1.json')
-    json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(out, Path(path).open('w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('rows=%d %s' % (len(rows), stats))
 
 

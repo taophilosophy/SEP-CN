@@ -13,6 +13,7 @@ import io
 import os
 import re
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 SRC = os.path.join(ROOT, 'mu-lu-s.md')
@@ -594,7 +595,7 @@ HISTORY_FALLBACK = {
 
 
 def main():
-    lines = open(SRC, encoding='utf-8').read().splitlines()
+    lines = Path(SRC).open(encoding='utf-8').read().splitlines()
     cur1 = cur2 = cur3 = None
     stack = []  # (indent, slug)
     rows = []
@@ -629,7 +630,7 @@ def main():
         else:
             new = f'{cur1} > {cur2}' + (f' > {cur3}' if cur3 else '')
         rows.append((slug, title, cur, new, parent))
-    with open(OUT, 'w', encoding='utf-8', newline='') as f:
+    with Path(OUT).open('w', encoding='utf-8', newline='') as f:
         f.write('slug\ttitle\tcurrent_section\tnew_section\tparent\tnote\n')
         for slug, title, cur, new, parent in rows:
             f.write(f'{slug}\t{title}\t{cur}\t{new}\t{parent}\t\n')

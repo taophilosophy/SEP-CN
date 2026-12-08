@@ -2,15 +2,18 @@
 """specs/055 en_key 回归测试：从 build_mapping.py 抽取 en_key 函数体单独验证，
 不执行模块主体（一次性转换器，不可对新文件重跑）。"""
 import re
+import runpy
+import tempfile
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent / "build_mapping.py"
 src = SRC.read_text(encoding="utf-8")
 m = re.search(r"def en_key\(text\):.*?(?=\nfor e in entries|\n\S)", src, re.S)
 assert m, "未找到 en_key 函数体"
-ns = {"re": re}
-exec(m.group(0), ns)
-en_key = ns["en_key"]
+with tempfile.TemporaryDirectory() as td:
+    mod = Path(td) / "en_key_mod.py"
+    mod.write_text(m.group(0) + "\n", encoding="utf-8")
+    en_key = runpy.run_path(str(mod), init_globals={"re": re})["en_key"]
 
 CASES = [
     # (题名, 期望 en_key)

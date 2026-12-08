@@ -23,6 +23,7 @@ import sys
 from collections import Counter
 from datetime import datetime, timezone
 from urllib.parse import urlparse
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -43,7 +44,7 @@ report = {"schema": "sep-cn-coherence-audit/2",
 
 
 def read(p):
-    with open(os.path.join(ROOT, p), encoding="utf-8") as f:
+    with Path(os.path.join(ROOT, p)).open(encoding="utf-8") as f:
         return f.read()
 
 
@@ -218,7 +219,7 @@ m = re.search(r"当前最大\s*(rules/\d+[^，。\s]*)\s*(\d+)\s*行", r01)
 real = {}
 for f in sorted(os.listdir(os.path.join(ROOT, "rules"))):
     if re.match(r"^0\d.*\.md$", f):
-        with open(os.path.join(ROOT, "rules", f), encoding="utf-8") as fh:
+        with Path(os.path.join(ROOT, "rules", f)).open(encoding="utf-8") as fh:
             real["rules/" + f] = sum(1 for _ in fh)
 mx = max(real, key=real.get)
 if m:
@@ -240,7 +241,7 @@ flag("check_math_zh --strict＋check_style" not in rules04 and
 
 
 def jload(p):
-    with open(os.path.join(ROOT, p), encoding="utf-8") as f:
+    with Path(os.path.join(ROOT, p)).open(encoding="utf-8") as f:
         return json.load(f)
 
 
@@ -276,7 +277,7 @@ claims["errata_sec8plus_rows"] = len([
 done_n, pin_ok_n = 0, 0
 for fp in glob.glob(os.path.join(ROOT, "tasks", "*", "*.json")):
     try:
-        with open(fp, encoding="utf-8") as fh:
+        with Path(fp).open(encoding="utf-8") as fh:
             rec = json.load(fh)
     except (OSError, ValueError):
         continue
@@ -352,7 +353,7 @@ report["G_norm_conflicts"] = conf
 
 # 报告落盘（LF）＋stdout 摘要 JSON
 out_path = os.path.join(HERE, "..", "results", "audit-report.json")
-with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+with Path(out_path).open("w", encoding="utf-8", newline="\n") as f:
     json.dump(report, f, ensure_ascii=False, indent=1)
     f.write("\n")
 report["fails"] = fails

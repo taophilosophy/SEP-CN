@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 
@@ -43,7 +44,7 @@ def strip_tags(s):
 
 
 def en_blocks(html_path):
-    h = open(repo_path(*html_path.split('/')), encoding='utf-8', errors='replace').read()
+    h = Path(repo_path(*html_path.split('/'))).open(encoding='utf-8', errors='replace').read()
     m, e = HEAD_RE.search(h), TAIL_RE.search(h)
     art = h[m.end():e.start()] if (m and e) else h
     art = re.sub(r'<!--.*?-->', '', art, flags=re.S)
@@ -100,7 +101,7 @@ def _post(blocks):
 
 
 def zh_blocks(md_path):
-    lines = open(repo_path(*md_path.split('/')), encoding='utf-8').read().split('\n')
+    lines = Path(repo_path(*md_path.split('/'))).open(encoding='utf-8').read().split('\n')
     blocks, buf, kind = [], [], None
 
     def flush():
@@ -231,10 +232,10 @@ def main():
             en = _post(zh_blocks(ym)) if ym else []
             zb = zh_blocks(zh_path)
             if notes_rel:
-                nh = open(repo_path(*notes_rel.split('/')), encoding='utf-8', errors='replace').read()
+                nh = Path(repo_path(*notes_rel.split('/'))).open(encoding='utf-8', errors='replace').read()
                 anchors = re.findall(r'id="(note-\d+)"[^>]*>(.*?)</(?:p|li|div)>', nh, re.S | re.I)
                 note_map = {a: re.sub(r'\s+', ' ', strip_tags(b)).strip() for a, b in anchors}
-                zl_all = open(repo_path(*zh_path.split('/')), encoding='utf-8').read().split('\n')
+                zl_all = Path(repo_path(*zh_path.split('/'))).open(encoding='utf-8').read().split('\n')
                 for zl in zl_all:
                     dm = re.match(r'\[\^(note-\d+)\]:\s*(.*)$', zl)
                     if dm and dm.group(1) in note_map:

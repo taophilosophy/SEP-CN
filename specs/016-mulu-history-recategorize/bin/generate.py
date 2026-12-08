@@ -8,6 +8,7 @@ import os
 import re
 from collections import OrderedDict
 from importlib.util import spec_from_file_location, module_from_spec
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 SRC = os.path.join(ROOT, 'mu-lu-s.md')
@@ -39,7 +40,7 @@ ORDER = [
 
 
 def load_mapping():
-    rows = list(csv.DictReader(open(TSV, encoding='utf-8'), delimiter='\t'))
+    rows = list(csv.DictReader(Path(TSV).open(encoding='utf-8'), delimiter='\t'))
     by_section = OrderedDict()
     for r in rows:
         by_section.setdefault(r['new_section'], []).append(r)
@@ -185,7 +186,7 @@ def emit_entry(out, r, children, level, path_map):
 
 
 def parse_original():
-    lines = open(SRC, encoding='utf-8').read().splitlines()
+    lines = Path(SRC).open(encoding='utf-8').read().splitlines()
     start = next(i for i, l in enumerate(lines) if l.startswith('# 前言'))
     about = next(i for i, l in enumerate(lines) if l.startswith('# 关于'))
     west = next(i for i, l in enumerate(lines) if l.startswith('# 西方哲学史'))
@@ -265,7 +266,7 @@ def main():
             continue
         last = emit_section(out, path, sec_rows, path_map, last)
     out += filter_theory(lines, theory, moved)
-    open(OUT, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    Path(OUT).open('w', encoding='utf-8').write('\n'.join(out) + '\n')
     print('out', OUT, 'lines', len(out))
 
 

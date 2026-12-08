@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
@@ -47,7 +48,7 @@ def dump_json(doc, path):
         with gzip.open(path, 'wb') as f:
             f.write(data)
     else:
-        open(path, 'wb').write(data)
+        Path(path).open('wb').write(data)
 
 
 def load_json(path):
@@ -55,7 +56,7 @@ def load_json(path):
     if path.endswith('.gz'):
         with gzip.open(path, 'rb') as f:
             return json.loads(f.read().decode('utf-8'))
-    return json.load(open(path, encoding='utf-8'))
+    return json.load(Path(path).open(encoding='utf-8'))
 
 # ---------------------------------------------------------------------------
 # 人名：2–4 个首字母大写词元，允许 J. / van / de / ibn / al- 等颗粒。
@@ -268,7 +269,7 @@ def load_registered():
 
 
 def load_pool_status():
-    d = json.load(open(POOL, encoding='utf-8'))
+    d = json.load(Path(POOL).open(encoding='utf-8'))
     out = {}
     for c in d['candidates']:
         k = norm_key(c.get('en', ''))
@@ -296,7 +297,7 @@ def corpus_files(limit=None):
 
 def scan_file(path):
     """返回 Counter(key -> freq), forms, types, hits[(key, raw, typ)] 与句级长词条。"""
-    text = io.open(path, encoding='utf-8').read()
+    text = Path(path).open(encoding='utf-8').read()
     text = re.sub(r'```.*?```', ' ', text, flags=re.S)
     text = re.sub(r'\$\$.*?\$\$', ' ', text, flags=re.S)
     text = re.sub(r'\$[^$\n]*\$', ' ', text)
@@ -518,8 +519,7 @@ def write_az(kept, dropped):
             lines.append('%s\t%s\t%d\t%d\t%s\t%s\t%s'
                          % (c['en'], c['type'], c['freq'], c['spread'],
                             c['tier'], c['status'], src))
-        with io.open(os.path.join(AZ, '%s.tsv' % letter), 'w',
-                     encoding='utf-8', newline='\n') as f:
+        with Path(os.path.join(AZ, '%s.tsv' % letter)).open('w', encoding='utf-8', newline='\n') as f:
             f.write('\n'.join(lines) + '\n')
         index.append((letter, len(rows)))
 
@@ -530,8 +530,7 @@ def write_az(kept, dropped):
     for letter, n in index:
         index_md.append('| [%s](%s.tsv) | %d |' % (letter, letter, n))
     index_md += ['', '总计 %d 行。口径与状态说明见 `../summary.md`。' % total]
-    with io.open(os.path.join(AZ, 'README.md'), 'w', encoding='utf-8',
-                 newline='\n') as f:
+    with Path(os.path.join(AZ, 'README.md')).open('w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(index_md) + '\n')
 
     by_type = collections.Counter(c['type'] for c in kept)
@@ -557,8 +556,7 @@ def write_az(kept, dropped):
                '## 未列出部分', '',
                '低频短语片段（freq<5 且尾词无术语后缀）留在 candidates.json.gz 之外的统计中，不进入总表；'
                '这是刻意的精度取舍，不是丢弃证据：candidates.json.gz 记录了 kept 全量，未列出部分仅计数。']
-    with io.open(os.path.join(OUT, 'summary.md'), 'w', encoding='utf-8',
-                 newline='\n') as f:
+    with Path(os.path.join(OUT, 'summary.md')).open('w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(summary) + '\n')
     print('kept=%d dropped=%d az_total=%d' % (len(kept), n_drop, total))
 

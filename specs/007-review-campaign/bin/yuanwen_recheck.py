@@ -18,6 +18,7 @@ import io
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 
@@ -42,7 +43,7 @@ def spy_write_text_verified(path, text):
         drift.append({"slug": _slug_of(path), "kind": "new",
                       "path": _rel(path), "reason": "产物在盘缺失"})
         return
-    old = open(path, "rb").read()
+    old = Path(path).open("rb").read()
     if old != norm(text):
         drift.append({"slug": _slug_of(path), "kind": "changed",
                       "path": _rel(path),
@@ -111,8 +112,8 @@ def main():
                 image_drift.append({"slug": slug, "kind": "missing",
                                     "path": "yuanwen/assets/%s/%s" % (slug, f)})
                 continue
-            a = open(os.path.join(src_dir, f), "rb").read()
-            b = open(os.path.join(adir, f), "rb").read()
+            a = Path(os.path.join(src_dir, f)).open("rb").read()
+            b = Path(os.path.join(adir, f)).open("rb").read()
             if a != b:
                 image_drift.append({"slug": slug, "kind": "changed",
                                     "path": "yuanwen/assets/%s/%s" % (slug, f)})
@@ -125,7 +126,7 @@ def main():
            "failures": failures, "at": utcnow_iso()}
     out_path = repo_path("specs", "007-review-campaign", "results",
                          "yuanwen-recheck.json")
-    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+    with Path(out_path).open("w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(json.dumps({k: out[k] for k in
                       ("converted", "total", "at")}, ensure_ascii=False)

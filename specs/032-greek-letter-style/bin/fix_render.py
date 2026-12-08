@@ -13,7 +13,8 @@ r"""specs/032 验收发现：公式渲染缺陷修复（axiom-choice / belief-me
 """
 import json
 import re
-import subprocess
+# 固定 git 子命令，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 from pathlib import Path
 

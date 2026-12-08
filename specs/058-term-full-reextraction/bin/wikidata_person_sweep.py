@@ -21,9 +21,8 @@ import json
 import re
 import sys
 import time
-import urllib.error
-import urllib.parse
-import urllib.request
+import requests
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -56,25 +55,22 @@ OCC_OK = {
 }
 
 
-def api(base, **params):
-    url = base + '?' + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={'User-Agent': UA,
-                                               'Accept': 'application/json'})
+def api(**params):
+    headers = {'User-Agent': UA, 'Accept': 'application/json'}
     for attempt in range(2):
-        try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return json.loads(r.read().decode('utf-8'))
-        except urllib.error.HTTPError as exc:
-            if exc.code == 429 and attempt == 0:
-                # Wikidata 限流：429 后等 60 秒再试一次（实测 0.6 次/秒即触发）
-                time.sleep(60)
-                continue
-            raise
+        r = requests.get('https://www.wikidata.org/w/api.php', params=params,
+                         headers=headers, timeout=30)
+        if r.status_code == 429 and attempt == 0:
+            # Wikidata 限流：429 后等 60 秒再试一次（实测 0.6 次/秒即触发）
+            time.sleep(60)
+            continue
+        r.raise_for_status()
+        return r.json()
 
 
 def search(name):
     try:
-        j = api('https://www.wikidata.org/w/api.php', action='wbsearchentities',
+        j = api(action='wbsearchentities',
                 search=name, language='en', uselang='en', limit=3, format='json')
     except Exception:
         return []
@@ -84,7 +80,7 @@ def search(name):
 def entities(qids):
     if not qids:
         return {}
-    j = api('https://www.wikidata.org/w/api.php', action='wbgetentities',
+    j = api(action='wbgetentities',
             ids='|'.join(qids), props='descriptions|claims|labels',
             languages='en', format='json')
     return j.get('entities', {})
@@ -131,7 +127,7 @@ def main():
     a = ap.parse_args()
 
     todo = []
-    for l in io.open(a.registry, encoding='utf-8'):
+    for l in Path(a.registry).open(encoding='utf-8'):
         if not l.startswith('| '):
             continue
         c = [x.strip() for x in l.strip().strip('|').split('|')]
@@ -170,7 +166,7 @@ def main():
             print('  已查', i + 1)
         time.sleep(1.2)
 
-    with io.open(a.out, 'w', encoding='utf-8', newline='\n') as f:
+    with Path(a.out).open('w', encoding='utf-8', newline='\n') as f:
         f.write('key\tguo_now\tdates_now\tqid\tdesc\tcountry_qid\tdates_wd\n')
         for r in rows:
             f.write('\t'.join(r) + '\n')

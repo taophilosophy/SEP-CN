@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.pdf')
 
@@ -110,9 +111,9 @@ def scan_tree(old_root, new_root):
         if rel not in files_new:
             removed.append(rel)
             continue
-        with open(files_old[rel], encoding='utf-8') as fh:
+        with Path(files_old[rel]).open(encoding='utf-8') as fh:
             old = fh.read().splitlines()
-        with open(files_new[rel], encoding='utf-8') as fh:
+        with Path(files_new[rel]).open(encoding='utf-8') as fh:
             new = fh.read().splitlines()
         if old == new:
             unchanged += 1
@@ -137,7 +138,7 @@ def main(argv):
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     out = os.path.join(here, 'results', 'regression-scan-20261113.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    with open(out, 'w', encoding='utf-8') as fh:
+    with Path(out).open('w', encoding='utf-8') as fh:
         json.dump(rep, fh, ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in rep.items() if k != 'other_details'},
                      ensure_ascii=False))

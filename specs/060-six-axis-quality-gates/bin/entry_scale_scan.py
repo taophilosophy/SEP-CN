@@ -20,6 +20,7 @@ import math
 import os
 import re
 import sys
+from pathlib import Path
 
 if (getattr(sys.stdout, "encoding", "") or "").lower().replace("-", "") != "utf8":
     try:
@@ -73,7 +74,7 @@ SHORTLIST = [
 
 
 def scan_file(path, rel):
-    with open(path, encoding="utf-8", newline="") as fh:
+    with Path(path).open(encoding="utf-8", newline="") as fh:
         text = fh.read()
     lines = text.splitlines()
     bib_at = next((i for i, l in enumerate(lines) if BIB_RE.match(l)), None)
@@ -159,7 +160,7 @@ def main():
         "shortlist": [r for r in rows if r["path"][:-3] in SHORTLIST],
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
+    with Path(OUT).open("w", encoding="utf-8", newline="\n") as fh:
         json.dump(result, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
 

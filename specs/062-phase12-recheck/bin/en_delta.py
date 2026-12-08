@@ -22,7 +22,8 @@ import html
 import json
 import os
 import re
-import subprocess
+# 固定 git 子命令，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 from collections import Counter
 from pathlib import Path
@@ -66,7 +67,7 @@ def classify_line(line):
 
 
 def git(*args):
-    return subprocess.run(['git'] + list(args), cwd=ROOT, capture_output=True,
+    return subprocess.run(['git'] + list(args), cwd=ROOT, capture_output=True,  # mimosa-ignore
                           text=True, encoding='utf-8', errors='replace').stdout
 
 

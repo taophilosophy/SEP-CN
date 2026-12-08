@@ -20,6 +20,7 @@ import os
 import re
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -44,7 +45,7 @@ def flag(cond, msg):
 
 
 def read(p):
-    with open(os.path.join(ROOT, p), encoding="utf-8") as f:
+    with Path(os.path.join(ROOT, p)).open(encoding="utf-8") as f:
         return f.read()
 
 
@@ -279,8 +280,8 @@ flag(s5_bad, "S5 目的导出 %d 处失败：%s" % (len(s5_bad), s5_bad[:4]))
 
 # ---------- T4 一致性（specs/040 复算报告为输入） ----------
 try:
-    prev = json.load(open(os.path.join(ROOT, "specs", "040-coherence-audit",
-                                       "results", "audit-report.json"), encoding="utf-8"))
+    prev = json.load(Path(os.path.join(ROOT, "specs", "040-coherence-audit",
+                                       "results", "audit-report.json")).open(encoding="utf-8"))
     g_conf = prev.get("G_norm_conflicts") or []
     a_conf = (prev.get("A_state_machine") or {}).get("viol") or []
     t4_ok = not g_conf and not a_conf
@@ -308,7 +309,7 @@ flag(s6_bad, "S6 层级定位 %d 处失败：%s" % (len(s6_bad), s6_bad[:3]))
 
 # ---------- 汇总落盘 ----------
 report["fails"] = fails
-with open(OUT, "w", encoding="utf-8", newline="\n") as f:
+with Path(OUT).open("w", encoding="utf-8", newline="\n") as f:
     json.dump(report, f, ensure_ascii=False, indent=1)
     f.write("\n")
 json.dump(report, sys.stdout, ensure_ascii=False, indent=1)

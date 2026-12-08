@@ -8,6 +8,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -26,7 +27,7 @@ PATTERNS = {
 
 
 def main():
-    out = open(os.path.join(RESULTS, 'bs-eaten.jsonl'), 'w', encoding='utf-8')
+    out = Path(os.path.join(RESULTS, 'bs-eaten.jsonl')).open('w', encoding='utf-8')
     total = collections.Counter()
     files = collections.Counter()
     for letter in sorted(os.listdir(REPO)):
@@ -38,7 +39,7 @@ def main():
                 continue
             path = os.path.join(d, name)
             rel = f'{letter}/{name}'
-            text = open(path, encoding='utf-8').read()
+            text = Path(path).open(encoding='utf-8').read()
             ranges = fence_ranges(text)
             for start, end, disp in iter_math_spans(text, ranges):
                 span = text[start:end]

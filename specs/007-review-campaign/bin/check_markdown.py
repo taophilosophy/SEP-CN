@@ -33,6 +33,7 @@ import re
 import subprocess
 import sys
 import urllib.parse
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 
@@ -98,7 +99,7 @@ def check_file(rel):
     """单文件全要素检查 → (hard[], info[], counters, info_counts)。"""
     hard, info, cnt = [], [], {"external_links": 0, "images": 0, "internal_links": 0}
     info_counts = {}
-    raw = open(repo_path(*rel.split("/")), "rb").read()
+    raw = Path(repo_path(*rel.split("/"))).open("rb").read()
     abspath = repo_path(*rel.split("/"))
     base_dir = os.path.dirname(abspath)
 
@@ -264,7 +265,7 @@ def check_file(rel):
 def _file_foot_defs(rel):
     """文件内脚注定义键集合（快速扫描，供跨文件判定）。"""
     try:
-        text = open(repo_path(*rel.split("/")), encoding="utf-8", errors="replace").read()
+        text = Path(repo_path(*rel.split("/"))).open(encoding="utf-8", errors="replace").read()
     except OSError:
         return set()
     return set(FOOT_DEF_RE.findall(text))
@@ -347,8 +348,7 @@ def main(argv=None):
                "hard_kinds": dict(hard_kinds), "info_kinds": info_kind_totals,
                "counters": counters, "scope": scope, "at": utcnow_iso()}
     if out_path:
-        with open(repo_path(*out_path.split("/")) if not os.path.isabs(out_path) else out_path,
-                  "w", encoding="utf-8", newline="\n") as f:
+        with Path(repo_path(*out_path.split("/")) if not os.path.isabs(out_path) else out_path).open("w", encoding="utf-8", newline="\n") as f:
             json.dump({"summary": summary, "hard": hard_all, "info": info_all,
                        "per_file": per_file}, f, ensure_ascii=False, indent=1)
     print(json.dumps(summary, ensure_ascii=False))

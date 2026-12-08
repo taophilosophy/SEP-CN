@@ -7,6 +7,7 @@
 import io
 import json
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -90,7 +91,7 @@ PLAN = [
 
 def zh_line(slug, path):
     """从 SUMMARY.md 取新词条的显示行文本（与 intake 行一致）。"""
-    for l in open("SUMMARY.md", encoding="utf-8"):
+    for l in Path("SUMMARY.md").open(encoding="utf-8"):
         if "](%s)" % path in l:
             return l.strip()
     raise SystemExit("SUMMARY 无该词条行: %s" % path)
@@ -102,7 +103,7 @@ def main():
         letter = slug[0]
         wanted[slug] = "%s/%s.md" % (letter, slug)
 
-    lines = open(MU, encoding="utf-8").read().split("\n")
+    lines = Path(MU).open(encoding="utf-8").read().split("\n")
     existing = set()
     for i, l in enumerate(lines):
         for slug, path in wanted.items():
@@ -132,7 +133,7 @@ def main():
         else:
             lines.insert(ai, new_row)
         done += 1
-    with open(MU, "w", encoding="utf-8", newline="\n") as f:
+    with Path(MU).open("w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines))
     print(json.dumps({"inserted": done, "skipped_existing": skipped,
                       "failed": failed}, ensure_ascii=False, indent=1))

@@ -15,7 +15,8 @@ s2.4/s2.5 三轴机检（术语＋体例/勘误＋正文体例），产出：
 import argparse
 import json
 import os
-import subprocess
+# 固定解释器与仓库工具，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 from collections import Counter
 from pathlib import Path
@@ -61,7 +62,7 @@ def face():
 
 
 def term_ok(zh_doc):
-    r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "check_terms.py"),
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "check_terms.py"),  # mimosa-ignore
                         "--docs", zh_doc], capture_output=True, text=True,
                        encoding="utf-8", cwd=ROOT)
     return r.returncode == 0, (r.stdout or r.stderr).strip()[-400:]

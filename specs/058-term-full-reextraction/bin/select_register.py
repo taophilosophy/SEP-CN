@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -86,7 +87,7 @@ def main():
     with gzip.open(CAND, 'rb') as f:
         d = json.loads(f.read().decode('utf-8'))
     pool = {}
-    for c in json.load(open(POOL, encoding='utf-8'))['candidates']:
+    for c in json.load(Path(POOL).open(encoding='utf-8'))['candidates']:
         st = c.get('status', 'new')
         pool[norm_key(c['en'])] = st
         pool.setdefault(norm_key_quote(c['en']), st)
@@ -180,16 +181,14 @@ def main():
 
     queue = [{'en': c['en']} for _, c in picked]
     suffix = '' if args.group == 'all' else '-' + args.group
-    json.dump(queue, open(os.path.join(RES, 'register-queue%s.json' % suffix), 'w',
-                          encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+    json.dump(queue, Path(os.path.join(RES, 'register-queue%s.json' % suffix)).open('w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     lines = ['score\ttype\tfreq\tspread\ttier\tpool_status\ten\tsources']
     for s, c in picked:
         lines.append('%d\t%s\t%d\t%d\t%s\t%s\t%s\t%s' % (
             s, c['type'], c['freq'], c['spread'], c['tier'],
             pool.get(norm_key(c['en']), '-'), c['en'],
             '；'.join(c['sources'][:3])))
-    io.open(os.path.join(RES, 'register-review%s.tsv' % suffix), 'w',
-            encoding='utf-8', newline='\n').write('\n'.join(lines) + '\n')
+    Path(os.path.join(RES, 'register-review%s.tsv' % suffix)).open('w', encoding='utf-8', newline='\n').write('\n'.join(lines) + '\n')
     print('候选 %d → 队列 %d；已裁定跳过 %d；类型分布 %s'
           % (len(d['candidates']), len(picked), skipped_decided,
              collections.Counter(c['type'] for _, c in picked).most_common()))

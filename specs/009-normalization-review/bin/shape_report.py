@@ -7,6 +7,7 @@
 import json
 import os
 from collections import Counter
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, '..', 'results', 'para-review')
@@ -32,7 +33,7 @@ def main():
     for f in sorted(os.listdir(OUT_DIR)):
         if not f.endswith('.json'):
             continue
-        d = json.load(open(os.path.join(OUT_DIR, f), encoding='utf-8'))
+        d = json.load(Path(os.path.join(OUT_DIR, f)).open(encoding='utf-8'))
         n_entries += 1
         n_flagged += 1 if d.get('state') == 'flagged' else 0
         for k, v in d.get('shape_pairs', {}).items():
@@ -56,7 +57,7 @@ def main():
     rows.append('| ---- | ---- |')
     for k, v in shapes.most_common():
         rows.append('| %s | %d |' % (k, v))
-    with open(RULES_MD, 'w', encoding='utf-8') as fh:
+    with Path(RULES_MD).open('w', encoding='utf-8') as fh:
         fh.write('\n'.join(rows) + '\n')
     print('written', os.path.normpath(RULES_MD), 'entries=', n_entries)
 

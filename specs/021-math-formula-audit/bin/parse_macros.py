@@ -14,6 +14,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -118,13 +119,11 @@ def main():
             if not name.endswith('.js'):
                 continue
             slug = name[:-3]
-            text = open(os.path.join(MACRO_DIR, name), encoding='utf-8',
-                        errors='replace').read()
+            text = Path(os.path.join(MACRO_DIR, name)).open(encoding='utf-8', errors='replace').read()
             macros = parse_macros(text)
             if macros:
                 table[slug] = macros
-    json.dump(table, open(os.path.join(RESULTS, 'macro-table.json'), 'w',
-                          encoding='utf-8'), ensure_ascii=False, indent=1,
+    json.dump(table, Path(os.path.join(RESULTS, 'macro-table.json')).open('w', encoding='utf-8'), ensure_ascii=False, indent=1,
               sort_keys=True)
     names = collections.Counter()
     param = 0

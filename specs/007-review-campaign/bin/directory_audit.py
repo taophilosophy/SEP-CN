@@ -25,6 +25,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 
@@ -64,8 +65,8 @@ def main():
     base = load_json(repo_path('baseline', 'entries.json'))
     base_slugs = {r['slug'] for r in base['entries']}
 
-    summary_lines = open(repo_path('SUMMARY.md'), encoding='utf-8').read().split('\n')
-    mulu_lines = open(repo_path('mu-lu-s.md'), encoding='utf-8').read().split('\n')
+    summary_lines = Path(repo_path('SUMMARY.md')).open(encoding='utf-8').read().split('\n')
+    mulu_lines = Path(repo_path('mu-lu-s.md')).open(encoding='utf-8').read().split('\n')
     summary_paths = set()
     for l in summary_lines:
         m = re.search(r'\]\(([^)]+)\)', l)
@@ -156,7 +157,7 @@ def main():
                'finding_kinds': dict(fc), 'at': utcnow_iso()}
     out_path = repo_path('specs', '007-review-campaign', 'results',
                          'directory-audit.jsonl')
-    with open(out_path, 'w', encoding='utf-8', newline='\n') as f:
+    with Path(out_path).open('w', encoding='utf-8', newline='\n') as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + '\n')
     print(json.dumps(summary, ensure_ascii=False))

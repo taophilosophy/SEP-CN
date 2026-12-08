@@ -11,6 +11,7 @@ import glob
 import json
 import os
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__)))))
@@ -24,7 +25,7 @@ def main(argv=None):
     rows = []
     for fp in glob.glob(os.path.join(ROOT, "tasks/*/*.json")):
         try:
-            with open(fp, encoding="utf-8") as fh:
+            with Path(fp).open(encoding="utf-8") as fh:
                 task = json.load(fh)
         except (OSError, ValueError):
             continue
@@ -43,7 +44,7 @@ def main(argv=None):
         })
     rows.sort(key=lambda r: (r["done_at"], r["slug"] or ""))
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    with open(out, "w", encoding="utf-8", newline="\n") as fh:
+    with Path(out).open("w", encoding="utf-8", newline="\n") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     print("wrote %d rows -> %s" % (len(rows), os.path.relpath(out, ROOT)))

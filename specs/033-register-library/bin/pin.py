@@ -17,6 +17,7 @@ import hashlib
 import json
 import os
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(os.path.dirname(HERE), 'results')
@@ -48,7 +49,7 @@ def _sha(text):
 
 
 def pin_register(path, person):
-    text = open(path, encoding='utf-8').read()
+    text = Path(path).open(encoding='utf-8').read()
     lines = text.splitlines(True)
     out = {'sha256': _sha(text), 'buckets': {}, 'folds': {}, 'parse': {}}
     keys = []
@@ -80,7 +81,7 @@ def main(argv):
                           for name, path, person in REGISTERS}}
     os.makedirs(RESULTS, exist_ok=True)
     out = os.path.join(RESULTS, 'pin-%s.json' % label)
-    with open(out, 'w', encoding='utf-8', newline='\n') as f:
+    with Path(out).open('w', encoding='utf-8', newline='\n') as f:
         json.dump(data, f, ensure_ascii=False, indent=2, sort_keys=True)
     print('已采集：%s' % out)
     return 0

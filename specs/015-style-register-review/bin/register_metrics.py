@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__)))))
@@ -101,7 +102,7 @@ def main():
         if not os.path.isdir(d):
             continue
         for f in sorted(glob.glob(os.path.join(d, "*.md"))):
-            t = open(f, encoding="utf-8").read()
+            t = Path(f).open(encoding="utf-8").read()
             if len([l for l in t.split("\n") if l.strip()]) <= 1:
                 continue
             m = metrics(t)
@@ -111,8 +112,7 @@ def main():
     rows.sort(key=lambda r: -(r["zhi_ratio"] * 100 + r["score_per_k"]))
     if "--json" in sys.argv:
         os.makedirs(os.path.join(REPO, "script", "tmp"), exist_ok=True)
-        json.dump(rows, open(os.path.join(REPO, "script", "tmp", "register_metrics.json"),
-                             "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        json.dump(rows, Path(os.path.join(REPO, "script", "tmp", "register_metrics.json")).open("w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("files=%d" % len(rows))
     print("%-34s %6s %6s %7s %6s  %s" % ("slug", "zhi/的", "zhi", "文言成分", "句末/千", "hits"))
     for r in rows[:45]:

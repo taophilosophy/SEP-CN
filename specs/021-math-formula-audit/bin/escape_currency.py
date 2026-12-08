@@ -9,6 +9,7 @@ import json
 import re
 import os
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -47,14 +48,13 @@ def escape(file_text):
 
 def main():
     dry = '--dry' in sys.argv
-    log = open(os.path.join(RESULTS, 'currency-escape-log.jsonl'), 'a',
-               encoding='utf-8')
+    log = Path(os.path.join(RESULTS, 'currency-escape-log.jsonl')).open('a', encoding='utf-8')
     log.write(json.dumps({'session': '2026-11-14',
                           'note': '昨日转义未随提交落盘（git log -S 零命中），本日重跑'}
                          , ensure_ascii=False) + '\n')
     for rel in [a for a in sys.argv[1:] if not a.startswith('-')]:
         path = os.path.join(REPO, rel)
-        text = open(path, encoding='utf-8').read()
+        text = Path(path).open(encoding='utf-8').read()
         new_text, n, spans_before = escape(text)
         if n == 0:
             print(rel, 'no currency $')
@@ -66,7 +66,7 @@ def main():
                               'spans_after': spans_after},
                              ensure_ascii=False) + '\n')
         if not dry:
-            open(path, 'w', encoding='utf-8', newline='').write(new_text)
+            Path(path).open('w', encoding='utf-8', newline='').write(new_text)
     log.close()
 
 

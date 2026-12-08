@@ -18,6 +18,7 @@ import argparse
 import json
 import os
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, ROOT)
@@ -76,8 +77,7 @@ def main(argv=None):
                       for k in {r['status'] for r in rows}},
            'rows': rows}
     os.makedirs(RES, exist_ok=True)
-    with open(os.path.join(RES, 'missing-task-backfill.json'), 'w',
-              encoding='utf-8', newline='\n') as f:
+    with Path(os.path.join(RES, 'missing-task-backfill.json')).open('w', encoding='utf-8', newline='\n') as f:
         f.write(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps({'apply': args.apply, 'count': len(rows),
                       'status': out['status']}, ensure_ascii=False))

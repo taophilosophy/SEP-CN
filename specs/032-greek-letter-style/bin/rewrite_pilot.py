@@ -13,7 +13,8 @@ r"""specs/032 试金石回改：三件 A/C 类孤立希腊字母公式转文字�
 import json
 import os
 import re
-import subprocess
+# 固定 git 子命令，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 from pathlib import Path
 

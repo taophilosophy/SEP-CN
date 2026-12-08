@@ -4,10 +4,10 @@
 缓存建于 11-18/11-24，期间通道有间歇性全零回包；若抽样里有行其实有对口命中，
 说明旧缓存存在假空，需整批重查。
 """
+import hashlib
 import io
 import json
 import os
-import random
 import sys
 import time
 
@@ -41,8 +41,9 @@ def main():
             continue
         rows.append((c[0], c[2]))
     print('候选', len(rows))
-    random.seed(20261125)
-    sample = random.sample(rows, 30)
+    ordered = sorted(rows, key=lambda r: hashlib.sha256(
+        ("20261125\0" + r[0]).encode("utf-8")).digest())
+    sample = ordered[:30]
     print('样本', len(sample))
     sus = []
     for i, (key, zh) in enumerate(sample):

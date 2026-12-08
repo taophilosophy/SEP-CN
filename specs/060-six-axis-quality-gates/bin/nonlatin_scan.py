@@ -25,6 +25,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 if (getattr(sys.stdout, "encoding", "") or "").lower().replace("-", "") != "utf8":
     try:
@@ -141,7 +142,7 @@ def has_gloss(buf, end):
 
 
 def scan_entry(path):
-    txt = open(path, encoding="utf-8", errors="replace").read()
+    txt = Path(path).open(encoding="utf-8", errors="replace").read()
     slug = os.path.splitext(os.path.basename(path))[0]
     txt = FENCE_RE.sub(" ", txt)
     txt = MATH_RE.sub(" ", txt)
@@ -245,7 +246,7 @@ def main():
                     for k in sorted({r["lang"] for r in all_q})},
     }
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
-    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
+    with Path(args.out).open("w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
     print("扫描文件 %d；非英文引文候选 %d 条；斜体外语片段 %d 条"

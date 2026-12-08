@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__)))))
@@ -33,10 +34,10 @@ ZH_KINDS = ('inline', 'display', 'ddollar', 'sdollar')
 
 def scan_file(path, kinds):
     try:
-        with open(path, encoding='utf-8') as fh:
+        with Path(path).open(encoding='utf-8') as fh:
             txt = fh.read()
     except UnicodeDecodeError:
-        with open(path, encoding='utf-8', errors='replace') as fh:
+        with Path(path).open(encoding='utf-8', errors='replace') as fh:
             txt = fh.read()
     pats = {'inline': INLINE_RE, 'display': DISPLAY_RE, 'ddollar': DDOLLAR_RE,
             'sdollar': SDOLLAR_RE, 'script_tex': SCRIPT_TEX_RE, 'mathml': MATHML_RE}
@@ -96,7 +97,7 @@ def main():
     dest = os.path.join(REPO, 'specs', '021-math-formula-audit', 'results',
                         f'{mode}-census.json')
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    with open(dest, 'w', encoding='utf-8') as fh:
+    with Path(dest).open('w', encoding='utf-8') as fh:
         json.dump({'per_file': per_file, 'report': report}, fh,
                   ensure_ascii=False, indent=1)
     print(json.dumps(report, ensure_ascii=False, indent=1)[:2600])

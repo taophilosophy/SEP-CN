@@ -22,6 +22,7 @@ import os
 import re
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _ROOT = os.path.abspath(os.path.join(_HERE, '..', '..', '..'))
@@ -380,7 +381,7 @@ def review_entry(rec, summary_titles):
 def load_done():
     done = {}
     if os.path.exists(LOG_PATH):
-        with open(LOG_PATH, encoding='utf-8') as fh:
+        with Path(LOG_PATH).open(encoding='utf-8') as fh:
             for ln in fh:
                 try:
                     r = json.loads(ln)
@@ -403,7 +404,7 @@ def main():
         from collections import Counter
         st, letters = Counter(), Counter()
         if os.path.exists(LOG_PATH):
-            with open(LOG_PATH, encoding='utf-8') as fh:
+            with Path(LOG_PATH).open(encoding='utf-8') as fh:
                 for ln in fh:
                     r = json.loads(ln)
                     st[r['state']] += 1
@@ -412,7 +413,7 @@ def main():
         print('letters:', dict(sorted(letters.items())))
         return
 
-    entries = json.load(open(repo_path('baseline', 'entries.json'), encoding='utf-8'))['entries']
+    entries = json.load(Path(repo_path('baseline', 'entries.json')).open(encoding='utf-8'))['entries']
     slugs = sorted(e['slug'] for e in entries)
     if args.slugs:
         slugs = [s for s in args.slugs.split(',') if s]
@@ -434,7 +435,7 @@ def main():
             r = review_entry(rec, summary_titles)
         except Exception as exc:                       # 逐条隔离，不中断批次
             r = {'slug': slug, 'letter': slug[0], 'state': 'error', 'error': repr(exc)}
-        with open(LOG_PATH, 'a', encoding='utf-8', newline='\n') as fh:
+        with Path(LOG_PATH).open('a', encoding='utf-8', newline='\n') as fh:
             tc = r.get('title_chain', {})
             fh.write(json.dumps({
                 'slug': slug, 'letter': slug[0], 'state': r.get('state'),
@@ -445,8 +446,7 @@ def main():
                 'at': datetime.now(timezone.utc).isoformat(timespec='seconds'),
             }, ensure_ascii=False) + '\n')
         if r.get('state') != 'error':
-            with open(os.path.join(OUT_DIR, slug.replace('/', '_') + '.json'),
-                      'w', encoding='utf-8', newline='\n') as fh:   # ok 词条也落盘（抽检凭证）
+            with Path(os.path.join(OUT_DIR, slug.replace('/', '_') + '.json')).open('w', encoding='utf-8', newline='\n') as fh:   # ok 词条也落盘（抽检凭证）
                 json.dump(r, fh, ensure_ascii=False, indent=1)
         tc = r.get('title_chain', {})
         print('%-40s %-8s pairs=%-5s flags=%-4s title[s=zh:%s yw=html:%s zh含en:%s]' % (

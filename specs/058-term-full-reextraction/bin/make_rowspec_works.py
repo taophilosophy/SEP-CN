@@ -3,6 +3,7 @@
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -33,7 +34,7 @@ for r in parse_registry_full(term_path())[0]:
     for part in r[0].split('/'):
         alias.add(norm_key_quote(part.strip()))
 rows = []
-for line in open(os.path.join(RES, 'curated-works.tsv'), encoding='utf-8'):
+for line in Path(os.path.join(RES, 'curated-works.tsv')).open(encoding='utf-8'):
     if not line.strip():
         continue
     en, zh = line.rstrip('\n').split('\t')
@@ -47,6 +48,5 @@ for line in open(os.path.join(RES, 'curated-works.tsv'), encoding='utf-8'):
 json.dump({'batch': '058-batch3-works', 'date': '2026-11-22',
            'scope': '著作名批次（术语在线无对口命中，依据权威译本）',
            'rows': rows},
-          open(os.path.join(RES, 'rowspec-batch3-works.json'), 'w',
-               encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+          Path(os.path.join(RES, 'rowspec-batch3-works.json')).open('w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 print('works rows', len(rows))

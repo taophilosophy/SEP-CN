@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 r"""021 维护脚本：把战役目录内残留的旧编号路径替换为新编号。"""
 import os
+from pathlib import Path
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)))
 OLD = '021-math-formula-audit'
@@ -12,11 +13,11 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
             continue
         path = os.path.join(dirpath, name)
         try:
-            text = open(path, encoding='utf-8').read()
+            text = Path(path).open(encoding='utf-8').read()
         except UnicodeDecodeError:
             continue
         if OLD in text:
-            open(path, 'w', encoding='utf-8').write(text.replace(OLD, NEW))
+            Path(path).open('w', encoding='utf-8').write(text.replace(OLD, NEW))
             changed.append(os.path.relpath(path, ROOT))
 print('updated:', len(changed))
 for c in changed:

@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, '..', 'results')
@@ -70,8 +71,7 @@ def main(mode='render-zh'):
                 rec['files'].add(f)
     out = {k: {'n': v['n'], 'kind': v['kind'], 'files': sorted(v['files'])[:8]}
            for k, v in sorted(inv.items(), key=lambda kv: -kv[1]['n'])}
-    json.dump(out, open(os.path.join(RESULTS, 'text-in-math-inventory.json'), 'w',
-                        encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(out, Path(os.path.join(RESULTS, 'text-in-math-inventory.json')).open('w', encoding='utf-8'), ensure_ascii=False, indent=1)
     by_kind = collections.Counter(v['kind'] for v in out.values())
     print(json.dumps(by_kind, ensure_ascii=False, indent=1))
     for k, v in out.items():

@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.dirname(os.path.abspath(__file__)))))
@@ -73,7 +74,7 @@ EXPECTED_PAIRS = {("q5", "q6"): "M-6 判该用哪种连接号，P-13 判写法",
 
 
 def load_json(p):
-    with open(p, "rb") as f:
+    with Path(p).open("rb") as f:
         return json.loads(f.read().decode("utf-8"))
 
 
@@ -184,7 +185,7 @@ def coverage():
                                                      "q5": "measure", "q6": "punct"}[q]))
         if not os.path.exists(f):
             continue
-        ids = sorted(set(re.findall(rx, open(f, encoding="utf-8").read())))
+        ids = sorted(set(re.findall(rx, Path(f).open(encoding="utf-8").read())))
         out["judgments"][q] = {"count": len(ids), "ids": ids}
     return out
 
@@ -282,7 +283,7 @@ def main():
                "前提 A5：语义类判据（语域、逻辑、句法深检）不可机判，其通过以人审签字为凭",
            ]}
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
-    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
+    with Path(args.out).open("w", encoding="utf-8", newline="\n") as f:
         json.dump(rep, f, ensure_ascii=False, indent=1)
 
     a, b, c = rep["A_structure"], rep["B_coverage"], rep["C_consistency"]

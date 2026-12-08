@@ -8,6 +8,7 @@ bold-spacing：`**` 前后紧邻 CJK 正文字符时自动加半角空格。
 import io
 import re
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 CJK = r'[\u4e00-\u9fff]'
@@ -16,7 +17,7 @@ FILES = sys.argv[1:] if len(sys.argv) > 1 else [
     'a/african-sage.md', 'a/abner-burgos.md']
 
 for path in FILES:
-    lines = open(path, encoding='utf-8').read().split('\n')
+    lines = Path(path).open(encoding='utf-8').read().split('\n')
     # 定位 defs 起始行（首个 [^key]: 行）—— defs 区豁免
     def_start = None
     for i, l in enumerate(lines):
@@ -56,5 +57,5 @@ for path in FILES:
             out.append(masked)
         else:
             out.append(l)
-    open(path, 'w', encoding='utf-8', newline='\n').write('\n'.join(out))
+    Path(path).open('w', encoding='utf-8', newline='\n').write('\n'.join(out))
     print(path, 'converted lines:', converted)

@@ -13,9 +13,11 @@ check_mulu_s → sync_official_snapshot --check。
 """
 import json
 import os
-import subprocess
+# 固定解释器与仓库工具清单，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 RES = os.path.join(ROOT, 'specs', '062-phase12-recheck', 'results')
@@ -98,7 +100,7 @@ def main(argv=None):
     report = {'schema': 'sep-cn-phase11/1',
               'generated_at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
               'offline': offline, 'ok': ok, 'steps': steps}
-    with open(os.path.join(RES, 'phase11-run.json'), 'w', encoding='utf-8', newline='\n') as f:
+    with Path(os.path.join(RES, 'phase11-run.json')).open('w', encoding='utf-8', newline='\n') as f:
         f.write(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps({'phase': '1.1', 'ok': ok, 'steps': len(steps),
                       'failed': [s['step'] for s in steps if not s['ok']],

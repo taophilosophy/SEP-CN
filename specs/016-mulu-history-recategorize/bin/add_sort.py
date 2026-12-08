@@ -7,6 +7,7 @@ confidence：A 确证（生年可考）／B 约估（活动年代）／C 节默�
 import csv
 import os
 import re
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 TSV = os.path.join(ROOT, 'specs', '016-mulu-history-recategorize', 'results', 'mapping.tsv')
@@ -331,7 +332,7 @@ HEAD = {
 
 
 def main():
-    rows = list(csv.DictReader(open(TSV, encoding='utf-8'), delimiter='\t'))
+    rows = list(csv.DictReader(Path(TSV).open(encoding='utf-8'), delimiter='\t'))
     for r in rows:
         slug = r['slug']
         parts = r['new_section'].split(' > ')
@@ -348,7 +349,7 @@ def main():
             r['sort_key'] = '0'
             r['confidence'] = ''
         r['note'] = NOTE.get(slug, '')
-    with open(TSV, 'w', encoding='utf-8', newline='') as f:
+    with Path(TSV).open('w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=['slug', 'title', 'current_section', 'new_section', 'parent', 'sort_key', 'confidence', 'note'], delimiter='\t')
         w.writeheader()
         w.writerows(rows)

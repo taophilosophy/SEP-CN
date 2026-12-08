@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, '..', 'results')
@@ -30,8 +31,7 @@ def try_concat(pieces, target):
 def main():
     en = load(os.path.join(RESULTS, 'en-formulas.jsonl'))
     zh = load(os.path.join(RESULTS, 'render-zh.jsonl'))
-    rows = [json.loads(l) for l in open(os.path.join(RESULTS, 'zh-defects.jsonl'),
-                                        encoding='utf-8')]
+    rows = [json.loads(l) for l in Path(os.path.join(RESULTS, 'zh-defects.jsonl')).open(encoding='utf-8')]
     per = collections.defaultdict(lambda: {'missing': collections.Counter(),
                                            'extra': collections.Counter()})
     for r in rows:
@@ -40,7 +40,7 @@ def main():
         elif r['code'] == 'D7-extra':
             per[r['f']]['extra'][norm(r['x'])] += r.get('n', 1)
     summary = collections.Counter()
-    out = open(os.path.join(RESULTS, 'd7-residual.jsonl'), 'w', encoding='utf-8')
+    out = Path(os.path.join(RESULTS, 'd7-residual.jsonl')).open('w', encoding='utf-8')
     for f, d in sorted(per.items()):
         miss = d['missing']
         extra = d['extra']

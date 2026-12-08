@@ -34,6 +34,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 if getattr(sys.stdout, "encoding", None) and sys.stdout.encoding.lower() not in ("utf-8", "utf8"):
     try:
@@ -93,7 +94,7 @@ def load(path):
             seen[k] = v
         return seen
 
-    with open(path, encoding="utf-8") as fh:
+    with Path(path).open(encoding="utf-8") as fh:
         data = json.load(fh, object_pairs_hook=hook)
     return data, dup
 
@@ -373,7 +374,7 @@ def main():
 
     # ---------- L 总执行书自述一致 ----------
     if os.path.exists(plan_path):
-        with open(plan_path, encoding="utf-8") as fh:
+        with Path(plan_path).open(encoding="utf-8") as fh:
             txt = fh.read()
         m = re.search(r"<!--\s*verify:(.*?)-->", txt, re.S)
         claims = {}
@@ -427,7 +428,7 @@ def main():
     if args.json:
         dst = args.json if os.path.isabs(args.json) else os.path.join(ROOT, args.json)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
-        with open(dst, "w", encoding="utf-8", newline="\n") as fh:
+        with Path(dst).open("w", encoding="utf-8", newline="\n") as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1)
             fh.write("\n")
 

@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """一次性补丁：为 generate.py 增加人物子条目哲学体例排序。"""
 import os
+from pathlib import Path
 
 P = os.path.join(os.path.dirname(__file__), 'generate.py')
-s = open(P, encoding='utf-8').read()
+s = Path(P).open(encoding='utf-8').read()
 
 INSERT = '''
 # 人物子条目的哲学体例排序：生平/总论 → 逻辑/方法 → 形而上学 → 认识论
@@ -71,5 +72,5 @@ s = s.replace('def esc_title(t):', INSERT + '\n\ndef esc_title(t):')
 s = s.replace(
     "    for c in children.get(r['slug'], []):\n        emit_entry(out, c, children, level + 1, path_map)",
     "    kids = children.get(r['slug'], [])\n    kids.sort(key=lambda c: (child_rank(c), sort_key(c)))\n    for c in kids:\n        emit_entry(out, c, children, level + 1, path_map)")
-open(P, 'w', encoding='utf-8').write(s)
+Path(P).open('w', encoding='utf-8').write(s)
 print('patched')

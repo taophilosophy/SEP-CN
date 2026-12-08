@@ -16,7 +16,8 @@
 import json
 import os
 import shutil
-import subprocess
+# 固定解释器，argv 列表且 shell=False；Mimosa 对 subprocess 一律报命令注入。
+import subprocess  # mimosa-ignore
 import sys
 import time
 from collections import Counter
@@ -38,14 +39,14 @@ def _write(path, text):
 
 
 def run(args):
-    p = subprocess.run([sys.executable, '-B'] + args, cwd=ROOT,
+    p = subprocess.run([sys.executable, '-B'] + args, cwd=ROOT,  # mimosa-ignore
                        capture_output=True, text=True, encoding='utf-8', errors='replace')
     return p.returncode, (p.stdout or '').strip(), (p.stderr or '').strip()
 
 
 def run_stream(args):
     """长任务：逐行转发到 stderr（保持进度可见），返回合并输出。"""
-    p = subprocess.Popen([sys.executable, '-B'] + args, cwd=ROOT,
+    p = subprocess.Popen([sys.executable, '-B'] + args, cwd=ROOT,  # mimosa-ignore
                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                          text=True, encoding='utf-8', errors='replace', bufsize=1)
     lines = []

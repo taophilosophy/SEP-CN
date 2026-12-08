@@ -7,6 +7,7 @@ MathJax 3 无此表，残留即红字）。只存名字，不存展开体——�
 """
 import json
 import os
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -15,10 +16,10 @@ DEST = os.path.join(REPO, 'tools', 'data', 'sep-macro-names.json')
 
 
 def main():
-    table = json.load(open(SRC, encoding='utf-8'))
+    table = json.load(Path(SRC).open(encoding='utf-8'))
     names = {slug: sorted(spec) for slug, spec in table.items() if spec}
     os.makedirs(os.path.dirname(DEST), exist_ok=True)
-    json.dump(names, open(DEST, 'w', encoding='utf-8'), ensure_ascii=False,
+    json.dump(names, Path(DEST).open('w', encoding='utf-8'), ensure_ascii=False,
               indent=1, sort_keys=True)
     print('slugs:', len(names), 'total names:',
           sum(len(v) for v in names.values()), '→', DEST)

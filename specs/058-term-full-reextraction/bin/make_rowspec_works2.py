@@ -5,6 +5,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -50,7 +51,7 @@ def main():
     ap.add_argument('--date', default='2026-11-22')
     args = ap.parse_args()
     rows, skipped = [], []
-    for line in open(os.path.join(RES, args.tsv), encoding='utf-8'):
+    for line in Path(os.path.join(RES, args.tsv)).open(encoding='utf-8'):
         if not line.strip():
             continue
         en, rest = line.rstrip('\n').split('\t')
@@ -66,8 +67,7 @@ def main():
                      'date': args.date})
     json.dump({'batch': args.batch, 'date': args.date, 'scope': args.scope,
                'rows': rows},
-              open(os.path.join(RES, args.out), 'w',
-                   encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+              Path(os.path.join(RES, args.out)).open('w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     print('rows=%d skipped=%d' % (len(rows), len(skipped)))
     for s in skipped:
         print('  skip', s)

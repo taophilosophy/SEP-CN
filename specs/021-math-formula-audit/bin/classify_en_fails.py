@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -41,7 +42,7 @@ def ext_names(slug):
     path = os.path.join(MACRO_DIR, slug + '.js')
     if not os.path.exists(path):
         return set()
-    text = open(path, encoding='utf-8', errors='replace').read()
+    text = Path(path).open(encoding='utf-8', errors='replace').read()
     names = set()
     for m in re.finditer(r'extensions\s*:\s*\[([^\]]*)\]', text):
         for part in re.findall(r'"([^"]+)"', m.group(1)):
@@ -58,12 +59,10 @@ def ext_names(slug):
 
 
 def main():
-    rows = [json.loads(l) for l in open(os.path.join(RESULTS, 'en-render-fail.jsonl'),
-                                        encoding='utf-8')]
+    rows = [json.loads(l) for l in Path(os.path.join(RESULTS, 'en-render-fail.jsonl')).open(encoding='utf-8')]
     ext_cache = {}
     summary = collections.Counter()
-    out = open(os.path.join(RESULTS, 'en-fail-classified.jsonl'), 'w',
-               encoding='utf-8')
+    out = Path(os.path.join(RESULTS, 'en-fail-classified.jsonl')).open('w', encoding='utf-8')
     for r in rows:
         slug = r['f'].split('/')[0]
         if slug not in ext_cache:
@@ -91,7 +90,7 @@ def main():
     print(json.dumps(summary, ensure_ascii=False, indent=1))
     # 逐词条
     per = collections.Counter()
-    for line in open(os.path.join(RESULTS, 'en-fail-classified.jsonl'), encoding='utf-8'):
+    for line in Path(os.path.join(RESULTS, 'en-fail-classified.jsonl')).open(encoding='utf-8'):
         r = json.loads(line)
         per[(r['f'], r['cls'])] += 1
     for (f, c), n in per.most_common(12):
