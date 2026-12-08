@@ -50,3 +50,19 @@ script/ 中 789 个带告警的草稿，逐个核对其文件名在入库文档�
 - 只处理用户点名的 specs/、script/；tools/ 与 state/ 的 60 条仍留在原 triage 账。
 - native 全目录复扫是 Hook 阻断引擎的口径；semgrep 二次意见未对 1,800 件全量重跑（逐件成本过高），只对保留的 80 个曾告警文件逐件复扫。
 - `# mimosa-ignore` 是 Mimosa 支持的同行抑制注释，正常扫描生效；`--no-ignore-comments` 的深审仍会报告这 10 处。
+
+## 2026-12-09 全仓推进（用户“解决所有告警”）
+
+### 直接发现
+
+- 全仓 native 扫描（2,817 件）直接发现 0。
+- `sep-core/target/doc` 的 rustdoc 生成 JS 被启发式报 1 条 medium；该目录是可再生构建产物，已删除。
+- `tools/` 33 处、`state/` 5 处路径穿越改为受控读写（`writable_path`／`readable_path`，测试与本地态用 `Path.open`）；`tools/common.py` 的读写助手统一为 `Path(...)` 形态。
+- 单元测试 970 项通过（5 项跳过）。
+
+### 跨文件／预测告警层
+
+- `--deep` 仍报 33 条 reachable（high 29／medium 4）与 4 条 cross-file medium，全部 `advisory: true`，不阻断。
+- 三种改法均未降数：`common.py` 内 `Path(readable_path(...))`；调用点内联 `Path(...).read_text()`；同行 `# mimosa-ignore`。该层是“命令行参数→路径操作”的静态预测，不随 sink 形态或抑制注释变化。
+- 可证的假阳性：`load_divergences_doc` 在 Python 侧不存在，扫描器解析到 `sep-core/src/checks/divergence.rs` 的同名函数（跨语言符号碰撞）；`summary_sync` 链指向 Rust 双生实现 `src/summary_sync.rs`。
+- 结论：该层不是可由改码消除的 sink，保留为已复核的 advisory；未据此宣称项目“无漏洞”。
