@@ -51,9 +51,51 @@
 
 壳仓 `deploy.yml` 与主题仓 `pages.yml` 最终均 `success`。截图（1600×1000）已入主题仓 `screenshot.png`。
 
+## 用户裁定后的修正（2026-12-09 第二轮）
+
+用户指出两点，均成立：
+
+1. **别名行不该另造方法，1.1 阶段已有口径。** 复核确认：1.1
+   （`tools/check_summary.py`）只校验别名行左段是否为完整标题，**不解析
+   see→slug**；目标映射的权威数据是 `baseline/catalog.json` 的
+   `alias_rows[].href_text`，标题反查口径为“小写＋去撇号＋只留字母数字后唯一命中，
+   同题多命中必须人工裁定”。已按此重写 `AliasIndex`：
+   - 删掉此前的倒装/所有格/冠词/后缀包含等**自造模糊规则**；
+   - 解析结果分三态 `Found` / `Ambiguous` / `Unresolved`，分别计数；
+   - 报告输出 `aliases_found` / `aliases_ambiguous` / `aliases_unresolved`。
+2. **测试允许 Bun。** 已恢复 `package.json`、`bun.lock`、`tests/quality/`、
+   `quality.yml`（Bun + Playwright + axe）；构建与部署链仍不含 Bun。
+   `no-node.md` 改名语义为“构建部署禁、测试允许”，防回潮 grep 排除
+   `tests/**` 与 `quality.yml`。
+
+### 别名行归属的两次试错（留痕）
+
+- 先按“SUMMARY 中的分组字母”归属 → 得到 112 found；
+- 实测发现 **329 条**别名行挂在 `## A` 下而目标在其他卷
+  （如「偶然属性——见 essential vs. accidental properties」，目标 slug
+  `essential-accidental` 在 E 卷），该方案错误；
+- 改为**按目标卷归属**，解析失败时退回分组字母 → 441 found + 200 unresolved
+  = 641（等于别名行总数），不再跨卷重复累计。
+
+### 最终别名口径
+
+| 项 | 数量 |
+| ---- | ---- |
+| 别名行总数 | 641 |
+| `href_text` 精确命中 | 403 |
+| 标题归一化唯一命中 | 38 |
+| 合计 Found | **441** |
+| 同题歧义（须人工） | 0 |
+| 真未解析（catalog 无对应条目） | **200** |
+
+200 条真未解析的共同特征：SUMMARY 的 see 用的是**自然语序标题**
+（`The Definition of Art`、`Croce's Aesthetics`），而 catalog 只有倒装索引名
+（`art, definition of`）或干脆未收录该别名。这类无法用可逆规则还原，
+按 1.1 原则交人工，不猜。
+
 ## 残余与后续
 
-- 别名解析率 425/641（66%）；剩余为上游索引缺失或标题形态差异过大，按契约**不猜**，保留纯文本并在 `report` 计数。若要提高，需引入 SEP 索引的权威标题表（新数据源，另立任务）。
-- 浏览器级 QA（axe/CSP/视觉）原为 Bun+Playwright，已按 `contracts/no-node.md` 暂停（`quality.yml` 改为手动触发并说明），待 Rust WebDriver 迁移。
+- 别名解析率 441/641（69%）；剩余 200 条 catalog 无对应条目，按 1.1 原则**不猜**，保留纯文本并在报告计数。若要提高，须回上游 contents.html 补别名或由人工逐条裁定（新任务）。
+- 浏览器级 QA 已按用户裁定恢复 Bun+Playwright（`quality.yml`），构建与部署链保持零 Bun。
 - `static/fonts`（5.7 MB）与 `static/mathjax`（6.3 MB）未移出核心，属 3.0 资产包阶段；当前 `math=false`、`pagefind=false` 默认已让通用站点不加载。
 - Shell `zola-sep-audit` 与 `zola-sep-qa` 两个 crate 尚未落地；现用 `tools/audit`（Rust）与 Python 维护脚本过渡。
