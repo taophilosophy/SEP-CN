@@ -793,3 +793,13 @@
 | action E1（en L18） | Libet 实验指标应为准备电位 readiness potential（Bereitschaftspotential）；“action potentials”（动作电位）系另一概念（Schurger et al. 2021, *Trends in Cognitive Sciences*；Triggiani et al. 2023） | 译文照录“动作电位”；**译者注释①**（§1 该句句末锚点） |
 | japanese-aesthetics E1（en L88） | “building the golden Tai-an (待庵) tearoom” 史实疑误：待庵为利休所建草庵，非黄金茶室 | **译者注释②**已承载（`fixes-2026-11-28.md` §3） |
 | kokugaku-school E1（en L245） | *Jingishiki* 并入《日本书纪》书名标签，结构不当（神祇式属《延喜式》系统） | zh 已按三书并列呈现（`fixes-2026-11-28.md`）；结构性疑点，不判文字缺陷 |
+
+## 二十五、2026-12-08 壳站 CI 链接检查新发现（上游死锚）
+
+> 来源：壳仓 `quality`／`deploy` 工作流连续红灯，`tools/linkcheck.py` 报 17 处“锚点不存在”（`public/en/*`）。逐条回源核验：16 处为**转换层缺陷**（上游 HTML 标题自带短 id，`en/` 镜像丢失该 id，站点按标题文字重算 slug，旧锚点即断）——已在壳仓 builder 继承上游标题 id 修复（`docs` 与 `html/` 均零改动）；1 处为上游自身死锚，登记如下。
+
+| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| computational-complexity | note-8（`notes.html`；en `c/computational-complexity.md` L754） | `<a href="../recursive-functions/#1.6">Ackermann function</a>` | ③结构错位（锚点目标缺失：`recursive-functions` 全页无 `1.6` 锚点；§1.6 实际 id 为 `ChurThes`（“Church's Thesis”），而链接文字所指 Ackermann 函数在 §1.4 `AckePeteFunc`） | 目标二义：按链接文字应指 §1.4（`AckePeteFunc`），按节号应指 §1.6（`ChurThes`）。**不猜改** | 该译注随 `computational-complexity` 重译时按定夺结果承载（原句为脚注 8 括注） | 上游 `html/computational-complexity/notes.html` 与 `html/recursive-functions/index.html` 逐锚点对照（2026-12-08）；SEP 线上 notes 页 href 同为 `#1.6` |
+
+**处置**：`html/` 冻结（ADR-0062）、`en/` 忠实照录，故该锚点不改；站点层在壳仓 `tools/linkcheck-ignore.txt` 显式豁免并留证（一条一因）。另 16 处同类断锚已修，修法与验证见 `specs/073-residual-consolidation/results/shell-ci-anchor-fix.md`。
