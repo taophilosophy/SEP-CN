@@ -261,6 +261,16 @@
 3. **门禁**：TBX check／render／check-md 6 项、term-concepts --strict、doc-size、terms 全绿；`relations` 14,177／25／510／50；`d7_check` 与 `d_review` 全绿；relations 单测 8 passed。`check_all` 25/27，红项 `quotes`（qian-yan 直角引号，上游同步 `c9783ea4c` 带入）与 `unittest`（3 例 fidelity／quotes／yuanwen，非 D）；clippy 因他会话未提交 `yuanwen/inline.rs` 编译错误未能完成，D 侧无新增 lint。
 4. **留项**：Z4 用修复后解析器复跑；同类 `| ` 解析路径（checks/terms、termbase/flow、tbx_export）待统一审计；F6／F7 迁 TBX 等仍留。
 
+## 2026-12-08 — 未跟踪件审计与 en 纯度复核
+
+用户指令：除了数据库，对未跟踪的脚本/文件逐项审计其现实意义，无意义的删除，加强复核。
+
+1. **008 审阅对**：`audit-2026-12-05.{json,md}` 共 14,221 行，与现行两登记册数据行逐表相等（术语 9,243＋人名 4,978）；四态 一致 2,184／不一致 1,069／查无 9,685／未查证 1,283。系列第 12 期，入库。
+2. **052 局部账本**：`backfill-20261205-partial.json` 为 A2.9 生产试算凭证（`a2-9-report.md` §2 引用）；action／axiom-choice 的 `ex-04`／`rv-01`／`rv-02` 均 already-pass，与 `tasks/a/*.json` steps 一致。入库。
+3. **E1 第十九批**：`pool-l1-batch19{,-manual}.tsv` 165 行（freq 40–49，全 `term_shape`／`B_check`），累计 3,006 与 `e-group-report.md`／`w5-summary.md` 计数一致，`pool-l1-final.tsv` 逐键一致、无重复。入库。
+4. **en 纯度审计**：`bin/md_purity_audit.py` 重跑 2,423 件（幂等，两次 SHA-256 相同）；表格外裸尖括号 **216 处／52 件**（如 `<life>`、`<the Academy>`、`<this>`、`<p>`），上游 `&lt;...&gt;` 被转换器还原为裸尖括号，CommonMark 按 raw HTML 吞字，违反 ADR-0121 §5；清单 `results/en-md-purity-violations.tsv`。全量盘点改写 `state/en-md-purity-audit.tsv`（运行态，不入库）。控制未接线，归 A2.3b。
+5. **未处置**：`specs/078-independent-security-audit/` 为并行会话在途（11:49 起），不触碰；zola-sep 未跟踪件（Vercel 部署脚本、`SECURITY-AUDIT-2026-12-08.md`）属另一仓，另案。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
