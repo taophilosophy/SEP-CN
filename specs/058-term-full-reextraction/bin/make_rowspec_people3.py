@@ -3,10 +3,19 @@
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 RES = os.path.join(ROOT, 'specs', '058-term-full-reextraction', 'results')
 EV = 'people-wikidata-2026-11-22-b3.tsv'
 DATA = [
@@ -42,12 +51,10 @@ for en, alias, zh, aff, dates, qid, note in DATA:
                  'first_seen': '语料回收（specs/058 全库提取）',
                  'basis': basis, 'date': '2026-11-22'})
     ev.append('%s\t%s\t%s\t%s\t%s' % (alias, qid, alias, dates, aff))
-json.dump({'batch': '058-batch7-people', 'date': '2026-11-22',
-           'scope': '人名第三批：真缺项 10 人（含公孙龙）',
-           'evidence': 'specs/058-term-full-reextraction/results/' + EV,
-           'rows': rows},
-          open(os.path.join(RES, 'rowspec-batch7-people.json'), 'w',
-               encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
-open(os.path.join(RES, EV), 'w', encoding='utf-8', newline='\n').write(
-    '\n'.join(ev) + '\n')
+_write(os.path.join(RES, 'rowspec-batch7-people.json'),
+       json.dumps({'batch': '058-batch7-people', 'date': '2026-11-22',
+                   'scope': '人名第三批：真缺项 10 人（含公孙龙）',
+                   'evidence': 'specs/058-term-full-reextraction/results/' + EV,
+                   'rows': rows}, ensure_ascii=False, indent=1))
+_write(os.path.join(RES, EV), '\n'.join(ev) + '\n')
 print('rows', len(rows))

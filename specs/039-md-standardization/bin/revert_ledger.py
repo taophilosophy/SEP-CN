@@ -18,10 +18,19 @@ import os
 import subprocess
 import sys
 from collections import Counter
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__)))))
 sys.path.insert(0, ROOT)
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import check_pairs  # noqa: E402
@@ -108,11 +117,10 @@ def main(argv=None):
     outdir = os.path.join(ROOT, "specs", "039-md-standardization", "results")
     os.makedirs(outdir, exist_ok=True)
     jpath = os.path.join(outdir, "revert-ledger-20261117.json")
-    with open(jpath, "w", encoding="utf-8", newline="\n") as f:
-        json.dump({"at": "2026-11-17", "total": len(rows), "green": green,
-                   "red": len(red), "by_state": dict(by_state),
-                   "rule_hist": dict(rule_hist.most_common()),
-                   "rows": rows}, f, ensure_ascii=False, indent=1)
+    _write(jpath, json.dumps({"at": "2026-11-17", "total": len(rows), "green": green,
+                              "red": len(red), "by_state": dict(by_state),
+                              "rule_hist": dict(rule_hist.most_common()),
+                              "rows": rows}, ensure_ascii=False, indent=1))
 
     lines = ["# P8 回退面前置台账（2026-11-17）", "",
              "- 回退面：**%d 件**（%s）" % (len(rows), "、".join(
@@ -130,8 +138,7 @@ def main(argv=None):
     if len(red) > 60:
         lines.append("| … | | 余 %d 件见 JSON |" % (len(red) - 60))
     mpath = os.path.join(outdir, "revert-ledger-20261117.md")
-    with open(mpath, "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(lines) + "\n")
+    _write(mpath, "\n".join(lines) + "\n")
     print(json.dumps({"total": len(rows), "green": green, "red": len(red),
                       "by_state": dict(by_state),
                       "rule_hist": dict(rule_hist.most_common())},

@@ -25,9 +25,18 @@ import re
 import subprocess
 import sys
 from collections import Counter
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 RES = os.path.join(ROOT, 'specs', '062-phase12-recheck', 'results')
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 
 STRIP = re.compile(r'(?s)<(script|style)[^>]*>.*?</\1>|<!--.*?-->|<[^>]+>')
 CHROME = ('site-logo', 'listheader', 'menu-block', 'id="footer"', 'id="navbar"',
@@ -135,8 +144,7 @@ def main():
     report = {'schema': 'sep-cn-en-delta/2', 'files': len(rows),
               'slugs': len({r['slug'] for r in rows}),
               'kinds': dict(kinds), 'rows': rows}
-    with open(os.path.join(RES, 'en-delta.json'), 'w', encoding='utf-8', newline='\n') as f:
-        f.write(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
+    _write(os.path.join(RES, 'en-delta.json'), json.dumps(report, ensure_ascii=False, indent=1) + '\n')
     L = ['# en/ 本轮变化性质分类', '',
          '变化文件 %d，涉及词条 %d；%s' % (len(rows), report['slugs'],
                                     json.dumps(dict(kinds), ensure_ascii=False)), '',
@@ -146,8 +154,7 @@ def main():
         L.append('| %s | %s | %s | %d | %d | %d | %d |'
                  % (r['slug'], r['path'].split('/')[-1], r['kind'], r['ops'], r['wave'],
                     r['chrome'], r['body']))
-    with open(os.path.join(RES, 'en-delta.md'), 'w', encoding='utf-8', newline='\n') as f:
-        f.write('\n'.join(L) + '\n')
+    _write(os.path.join(RES, 'en-delta.md'), '\n'.join(L) + '\n')
     print(json.dumps({'files': len(rows), 'slugs': report['slugs'],
                       'kinds': dict(kinds)}, ensure_ascii=False))
     return 0

@@ -9,6 +9,15 @@
 import json
 import os
 import sys
+from pathlib import Path
+
+
+def _write(path, text):
+    root = Path(__file__).resolve().parents[3]
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -117,10 +126,8 @@ def main():
            'scope': '全库提取批次（术语在线优先：审定命中即采，无命中 A 档直裁）',
            'evidence': 'specs/008-terminology-campaign/results/queries/termonline-all/',
            'rows': rows}
-    json.dump(out, open(os.path.join(RES, args.out), 'w',
-                        encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
-    open(os.path.join(RES, args.out + '.review.tsv'), 'w', encoding='utf-8',
-         newline='\n').write('\n'.join(review) + '\n')
+    _write(os.path.join(RES, args.out), json.dumps(out, ensure_ascii=False, indent=1))
+    _write(os.path.join(RES, args.out + '.review.tsv'), '\n'.join(review) + '\n')
     import collections
     print('rows=%d modes=%s diff=%d'
           % (len(rows), collections.Counter(
