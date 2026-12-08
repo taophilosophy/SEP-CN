@@ -1,6 +1,7 @@
 {
  "root": "C:\\Users\\ykla\\Documents\\SEP-CN",
- "code_file_count": 830,
+ "rev": "HEAD",
+ "code_file_count": 833,
  "text_file_count": 0,
  "by_ext": {
   ".toml": 14,
@@ -8,7 +9,7 @@
   ".yml": 19,
   ".ps1": 7,
   ".rs": 134,
-  ".py": 633,
+  ".py": 636,
   ".sh": 1
  },
  "files": [
@@ -3068,6 +3069,11 @@
    "lines": 88
   },
   {
+   "path": "specs/073-residual-consolidation/bin/md_purity_audit.py",
+   "sha256": "5ef428fae851fcb7ca18ed911593c216d115148d4a56812ec875649786feec32",
+   "lines": 162
+  },
+  {
    "path": "specs/073-residual-consolidation/bin/p11_h23_evidence.py",
    "sha256": "fcafe839bb040b35850bef29c135bed285a8c3e3148f07df645c00983c74d67f",
    "lines": 67
@@ -3081,6 +3087,16 @@
    "path": "specs/073-residual-consolidation/bin/p11_triage.py",
    "sha256": "b73975455c70b930ce069db7f4ac7f1726e97553fff8ac6f0c067a26b574016d",
    "lines": 133
+  },
+  {
+   "path": "specs/078-independent-security-audit/bin/audit.py",
+   "sha256": "49a8343b61235e16c561e6e6d7b4c13c67dcc546378f14802fdc43845111c449",
+   "lines": 807
+  },
+  {
+   "path": "specs/078-independent-security-audit/bin/validate.py",
+   "sha256": "99348717250463ac48a3a204ca206d16968c08a3c0eda6e5f1062b377958ca13",
+   "lines": 131
   },
   {
    "path": "tasks/a/action.ledger.yaml",

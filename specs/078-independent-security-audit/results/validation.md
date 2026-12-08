@@ -1,6 +1,8 @@
 # 变异测试验证（specs/078）
 
-变异体 27，杀死 27，变异分数 100.00%。
+变异体 39，杀死 39，变异分数 100.00%。
+
+**规则覆盖率**：审计器实际产出 16 条可检验规则（另有 6 条人工发现不适用变异样本），其中 16 条有样本覆盖，覆盖率 100.00%。
 
 | 用例 | 层 | 期望规则 | active 命中 | inactive 命中 | 判定 |
 | ---- | -- | ---- | ---- | ---- | ---- |
@@ -29,5 +31,17 @@
 | L6-sh-eval | L6 | SH-EVAL | SH-EVAL | — | KILLED |
 | L4-time | L4 | SUP-RS-KNOWN | SUP-RS-KNOWN | — | KILLED |
 | L1-task-slug-join | L1 | PY-TASK-SLUG-JOIN | PY-TASK-SLUG-JOIN | — | KILLED |
-| L2-task-slug-join | L2 | RS-TASK-SLUG-JOIN | RS-TASK-SLUG-JOIN | — | KILLED |
+| L2-task-slug-join | L2 | RS-TASK-SLUG-JOIN | RS-TASK-SLUG-JOIN | RS-TASK-SLUG-JOIN-GUARDED | KILLED |
 | L2-zh-abs-write | L2 | RS-ZH-ABS-WRITE | RS-ZH-ABS-WRITE | — | KILLED |
+| L3-ci-expr-trusted | L3 | CI-EXPR-TRUSTED | CI-EXPR-TRUSTED | — | KILLED |
+| L1-path-write-guarded | L1 | PY-PATH-WRITE-GUARDED | PY-PATH-WRITE-GUARDED | — | KILLED |
+| L1-subprocess-popen | L1 | PY-SINK-SUBPROCESS-POPEN | PY-SINK-SUBPROCESS-POPEN | — | KILLED |
+| L1-dunder-import | L1 | PY-SINK-__IMPORT__ | PY-SINK-__IMPORT__ | — | KILLED |
+| L2-expect | L2 | RS-EXPECT | RS-EXPECT | — | KILLED |
+| L2-fs-write | L2 | RS-FS-WRITE | RS-FS-WRITE | — | KILLED |
+| L6-ps-remove-var | L6 | PS-REMOVE-VAR | PS-REMOVE-VAR | — | KILLED |
+| L5-high-entropy | L5 | SEC-HIGH-ENTROPY | SEC-HIGH-ENTROPY | — | KILLED |
+| L2-unwrap | L2 | RS-UNWRAP | RS-UNWRAP | — | KILLED |
+| L2-slug-guard-comment | L2 | RS-TASK-SLUG-JOIN | RS-TASK-SLUG-JOIN | RS-TASK-SLUG-JOIN-GUARDED | KILLED |
+| L2-path-guard-comment | L2 | RS-ZH-ABS-WRITE | RS-ZH-ABS-WRITE | — | KILLED |
+| L1-slug-guard-comment | L1 | PY-TASK-SLUG-JOIN | PY-TASK-SLUG-JOIN | PY-TASK-SLUG-JOIN-GUARDED | KILLED |

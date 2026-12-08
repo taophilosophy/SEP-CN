@@ -260,7 +260,7 @@
       "layer": "L1",
       "ext": ".py",
       "active": "import os\ndef path(slug):\n    return os.path.join(_dir(), slug[0], slug + \".json\")\n",
-      "inactive": "import os\ndef path(letter, slug):\n    return os.path.join(_dir(), letter, slug + \".json\")\n",
+      "inactive": "import os\nimport re\nSLUG_OK = re.compile(r\"^[a-z0-9][a-z0-9-]*$\")\ndef path(letter, slug):\n    if not SLUG_OK.fullmatch(slug):\n        raise ValueError(slug)\n    return os.path.join(_dir(), letter, slug + \".json\")\n",
       "expect": [
         "PY-TASK-SLUG-JOIN"
       ]
@@ -270,7 +270,7 @@
       "layer": "L2",
       "ext": ".rs",
       "active": "fn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{slug}.json\")\n}\n",
-      "inactive": "fn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{name}.json\")\n}\n",
+      "inactive": "fn task_path(slug: &str, letter: &str) -> Option<String> {\n    if !slug.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-') {\n        return None;\n    }\n    Some(format!(\"tasks/{letter}/{slug}.json\"))\n}\n",
       "expect": [
         "RS-TASK-SLUG-JOIN"
       ]
@@ -283,6 +283,165 @@
       "inactive": "fn full(zh: &str) -> std::path::PathBuf {\n    PathBuf::from(zh)\n}\n",
       "expect": [
         "RS-ZH-ABS-WRITE"
+      ]
+    },
+    {
+      "id": "L3-ci-expr-trusted",
+      "layer": "L3",
+      "ext": ".yml",
+      "path_hint": ".github/workflows/y.yml",
+      "active": "name: t\non: push\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - id: s\n        run: echo \"v=1\" >> \"$GITHUB_OUTPUT\"\n      - run: |\n          echo \"${{ steps.s.outputs.v }}\"\n",
+      "inactive": "name: t\non: push\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo hello\n",
+      "expect": [
+        "CI-EXPR-TRUSTED"
+      ],
+      "inactive_forbid": [
+        "CI-EXPR-TRUSTED",
+        "CI-EXPR-UNTRUSTED"
+      ]
+    },
+    {
+      "id": "L1-path-write-guarded",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "from pathlib import Path\ndef save(dest, data):\n    target = Path(dest).resolve()\n    target.relative_to(Path.cwd().resolve())\n    target.write_text(data)\n",
+      "inactive": "def save(dest, data):\n    pass\n",
+      "expect": [
+        "PY-PATH-WRITE-GUARDED"
+      ],
+      "inactive_forbid": [
+        "PY-PATH-WRITE",
+        "PY-PATH-WRITE-GUARDED"
+      ]
+    },
+    {
+      "id": "L1-subprocess-popen",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import subprocess\ndef run(argv):\n    return subprocess.Popen(argv)\n",
+      "inactive": "import subprocess\ndef run(argv):\n    return subprocess.Popen(['ls'])\n",
+      "expect": [
+        "PY-SINK-SUBPROCESS-POPEN"
+      ],
+      "inactive_forbid": [
+        "PY-SINK-SUBPROCESS-POPEN"
+      ]
+    },
+    {
+      "id": "L1-dunder-import",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "def load():\n    return __import__('os').listdir('.')\n",
+      "inactive": "import os\ndef load():\n    return os.listdir('.')\n",
+      "expect": [
+        "PY-SINK-__IMPORT__"
+      ],
+      "inactive_forbid": [
+        "PY-SINK-__IMPORT__"
+      ]
+    },
+    {
+      "id": "L2-expect",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn main() {\n    let v: Option<u8> = None;\n    let _x = v.expect(\"need value\");\n}\n",
+      "inactive": "fn main() {\n    let v: Option<u8> = None;\n    let _x = v.unwrap_or(0);\n}\n",
+      "expect": [
+        "RS-EXPECT"
+      ],
+      "inactive_forbid": [
+        "RS-EXPECT"
+      ]
+    },
+    {
+      "id": "L2-fs-write",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn main() {\n    std::fs::write(\"/tmp/a\", b\"x\").ok();\n}\n",
+      "inactive": "fn main() {\n    let _ = 1;\n}\n",
+      "expect": [
+        "RS-FS-WRITE"
+      ],
+      "inactive_forbid": [
+        "RS-FS-WRITE"
+      ]
+    },
+    {
+      "id": "L6-ps-remove-var",
+      "layer": "L6",
+      "ext": ".ps1",
+      "active": "$p = Read-Host\nRemove-Item $p -Force\n",
+      "inactive": "Remove-Item -LiteralPath 'C:\\temp\\fixed.txt' -Force\n",
+      "expect": [
+        "PS-REMOVE-VAR"
+      ],
+      "inactive_forbid": [
+        "PS-REMOVE-VAR"
+      ]
+    },
+    {
+      "id": "L5-high-entropy",
+      "layer": "L5",
+      "ext": ".py",
+      "active": "KEY = 'Zx9Qm2Lp7Rt4Vb8Nw3Kc6Yh1Jf5Gd0Sa'\n",
+      "inactive": "KEY = 'abcdefghijklmnopqrstuvwxyz'\n",
+      "expect": [
+        "SEC-HIGH-ENTROPY"
+      ],
+      "inactive_forbid": [
+        "SEC-HIGH-ENTROPY"
+      ]
+    },
+    {
+      "id": "L2-unwrap",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn main() {\n    let v: Option<u8> = None;\n    let _x = v.unwrap();\n}\n",
+      "inactive": "fn main() {\n    let v: Option<u8> = None;\n    let _x = v.unwrap_or(0);\n}\n",
+      "expect": [
+        "RS-UNWRAP"
+      ],
+      "inactive_forbid": [
+        "RS-UNWRAP"
+      ]
+    },
+    {
+      "id": "L2-slug-guard-comment",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "// SLUG_OK 校验在别处（其实没有）\nfn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{slug}.json\")\n}\n",
+      "inactive": "fn task_path(slug: &str, letter: &str) -> Option<String> {\n    if !slug.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-') {\n        return None;\n    }\n    Some(format!(\"tasks/{letter}/{slug}.json\"))\n}\n",
+      "expect": [
+        "RS-TASK-SLUG-JOIN"
+      ],
+      "inactive_forbid": [
+        "RS-TASK-SLUG-JOIN"
+      ]
+    },
+    {
+      "id": "L2-path-guard-comment",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "// TODO: canonicalize / relative_to 校验\nfn full(zh: &str) -> std::path::PathBuf {\n    if Path::new(&zh).is_absolute() { PathBuf::from(&zh) } else { PathBuf::from(zh) }\n}\n",
+      "inactive": "fn full(root: &Path, zh: &str) -> std::path::PathBuf {\n    let p = PathBuf::from(zh);\n    let _ = p.strip_prefix(root);\n    p\n}\n",
+      "expect": [
+        "RS-ZH-ABS-WRITE"
+      ],
+      "inactive_forbid": [
+        "RS-ZH-ABS-WRITE"
+      ]
+    },
+    {
+      "id": "L1-slug-guard-comment",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "# SLUG_OK 校验在别处\nimport os\ndef path(slug):\n    return os.path.join(_dir(), slug[0], slug + \".json\")\n",
+      "inactive": "import os, re\nSLUG_OK = re.compile(r'^[a-z0-9][a-z0-9-]*$')\ndef path(slug):\n    if not SLUG_OK.fullmatch(slug):\n        raise ValueError(slug)\n    return os.path.join(_dir(), slug[0], slug + \".json\")\n",
+      "expect": [
+        "PY-TASK-SLUG-JOIN"
+      ],
+      "inactive_forbid": [
+        "PY-TASK-SLUG-JOIN"
       ]
     }
   ]

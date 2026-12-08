@@ -87,7 +87,10 @@ def _git_files(root: Path) -> list[str]:
 
 
 def collect_files(root: Path, with_text: bool, include_content: bool = False) -> tuple[list[Path], list[Path]]:
-    """返回 (代码/配置文件, 仅密钥扫描的文本数据文件)。"""
+    """返回 (代码/配置文件, 仅密钥扫描的文本数据文件)。
+
+    注意：这里只取路径清单；内容由 read_text 决定读工作区还是某个提交。
+    """
     code, text = [], []
     for n in _git_files(root):
         p = Path(n)
@@ -103,7 +106,69 @@ def collect_files(root: Path, with_text: bool, include_content: bool = False) ->
     return sorted(code), sorted(text)
 
 
-def read_text(p: Path) -> str:
+_REV_CACHE: dict[tuple[str, str], str] = {}
+
+
+def prefetch_rev(root: Path, rev: str, rels: list[str]) -> None:
+    """用一次 `git cat-file --batch` 预取整个提交的文件内容进缓存。
+
+    逐文件 `git show` 在 830 文件上要 70+ 秒；批量协议一次搞定（2026-12-08 复核）。
+    """
+    pending = [(rev, r) for r in rels if (rev, r) not in _REV_CACHE]
+    if not pending:
+        return
+    req = "".join(f"{rev}:{r}\n" for _, r in pending).encode("utf-8")
+    try:
+        proc = subprocess.run(["git", "-C", str(root), "cat-file", "--batch"],
+                              input=req, check=True, capture_output=True)
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return
+    buf = proc.stdout
+    pos = 0
+    for key in pending:
+        nl = buf.find(b"\n", pos)
+        if nl < 0:
+            break
+        header = buf[pos:nl].decode("utf-8", "replace")
+        pos = nl + 1
+        parts = header.rsplit(" ", 2)
+        if len(parts) < 3 or parts[1] in ("missing", "ambiguous"):
+            _REV_CACHE[key] = ""
+            continue
+        try:
+            size = int(parts[2])
+        except ValueError:
+            _REV_CACHE[key] = ""
+            continue
+        _REV_CACHE[key] = buf[pos:pos + size].decode("utf-8", errors="replace")
+        pos += size + 1  # 跳过内容后的换行
+
+
+def _rev_show(root: Path, rev: str, rel: str) -> str:
+    """从指定提交取单个 blob 内容，带缓存（未预取时逐文件回退）。"""
+    key = (rev, rel)
+    if key in _REV_CACHE:
+        return _REV_CACHE[key]
+    try:
+        out = subprocess.run(
+            ["git", "-C", str(root), "show", f"{rev}:{rel}"],
+            check=True, capture_output=True)
+        text = out.stdout.decode("utf-8", errors="replace")
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        text = ""
+    _REV_CACHE[key] = text
+    return text
+
+
+def read_text(p: Path, rev: str | None = None, root: Path | None = None) -> str:
+    """读文件内容。rev 给定则从该 git 提交的对象树读（审计基线钉提交，不随工作区漂移）。"""
+    if rev:
+        base = root or Path(".")
+        try:
+            rel = p.resolve().relative_to(base.resolve()).as_posix()
+        except (ValueError, OSError):
+            rel = p.as_posix()
+        return _rev_show(base, rev, rel)
     try:
         return p.read_text(encoding="utf-8", errors="replace")
     except OSError:
@@ -376,12 +441,17 @@ def check_python_ast(path: Path, text: str) -> list[Finding]:
     # 路径拼接类：slug 未白名单直接拼入任务路径（AST 不便表达，按行匹配）
     for rule in SIGNATURES.get("python_path_rules", []):
         pat = re.compile(rule["pattern"])
+        # 同 Rust 侧：护栏只在代码面（去注释/字符串）判定，防注释洗白
+        code_only = _strip_comments_and_strings(text, rust=False)
+        guarded = bool(re.search(r"SLUG_OK|slug_ok|fullmatch|is_valid_slug", code_only))
         for i, line in enumerate(text.splitlines(), 1):
             if pat.search(line):
                 findings.append(Finding(
-                    rule_id=rule["id"], cwe=rule["cwe"], severity=rule["severity"],
+                    rule_id=rule["id"] + ("-GUARDED" if guarded else ""),
+                    cwe=rule["cwe"], severity="info" if guarded else rule["severity"],
                     file=str(path), line=i, snippet=line.strip()[:200],
-                    rationale=rule["why"], layer="L1"))
+                    rationale=rule["why"] + (" 本文件存在 slug 白名单校验，故仅作信息性记录。" if guarded else ""),
+                    layer="L1"))
     return findings
 
 
@@ -389,16 +459,116 @@ def check_python_ast(path: Path, text: str) -> list[Finding]:
 # L2 Rust
 # ---------------------------------------------------------------------------
 
+def _strip_comments_and_strings(text: str, rust: bool) -> str:
+    """去掉注释与字符串字面量，只留可执行代码，用于「护栏是否真的存在」的判定。
+
+    简化状态机（足够覆盖本仓代码形态，非通用词法器）：
+      * // 行注释（Rust）；# 行注释（Python，且不在字符串内）
+      * "..." 与 '...' 字符串（保留换行，行号不漂移）
+      * Rust 的 /* */ 块注释
+    被剥离的内容替换为空格，长度不变，保证行号与列位置可比。
+    """
+    out = []
+    i, n = 0, len(text)
+    in_line_comment = False
+    in_block_comment = False
+    quote = ""
+    while i < n:
+        c = text[i]
+        nxt = text[i + 1] if i + 1 < n else ""
+        if c == "\n":
+            out.append(c)
+            in_line_comment = False
+            quote = ""
+            i += 1
+            continue
+        if in_line_comment:
+            out.append(" ")
+            i += 1
+            continue
+        if in_block_comment:
+            if c == "*" and nxt == "/":
+                out.append("  ")
+                i += 2
+                in_block_comment = False
+                continue
+            out.append(" ")
+            i += 1
+            continue
+        if quote:
+            if c == "\\" and nxt:
+                out.append("  ")
+                i += 2
+                continue
+            if c == quote:
+                out.append(" ")
+                quote = ""
+                i += 1
+                continue
+            out.append(" ")
+            i += 1
+            continue
+        # 非注释非字符串
+        if c == "/" and nxt == "/":
+            out.append("  ")
+            i += 2
+            in_line_comment = True
+            continue
+        if rust and c == "/" and nxt == "*":
+            out.append("  ")
+            i += 2
+            in_block_comment = True
+            continue
+        if (not rust) and c == "#":
+            out.append(" ")
+            i += 1
+            in_line_comment = True
+            continue
+        if c in ("'", '"'):
+            # Rust 的 char 字面量与生命周期写法较碎；此处把 ' 也当字符串起点，
+            # 只会多剥离少量代码字符，不会制造假护栏（保守方向正确）。
+            out.append(" ")
+            quote = c
+            i += 1
+            continue
+        out.append(c)
+        i += 1
+    return "".join(out)
+
+
 def check_rust(path: Path, text: str) -> list[Finding]:
     findings = []
     rules = [(re.compile(r["pattern"]), r) for r in SIGNATURES["rust_rules"]]
     lines = text.splitlines()
     allow = re.compile(r"//\s*(allow|ignore|security|safe|n/a)", re.I)
+    # 上下文护栏：本文件是否已有 slug 白名单校验 / 路径包含性校验。
+    # 命中这两类规则但文件里已有对应护栏时，降为 info 并注明「已护栏」，
+    # 避免把「加了校验的安全写法」误判为缺陷（2026-12-08 复核判例）。
+    # 注意：只在**去掉注释与字符串字面量后的代码**里找护栏，
+    # 否则注释里提一句 canonicalize 就能把真缺陷洗成 info（假阴性判例）。
+    code_only = _strip_comments_and_strings(text, rust=True)
+    has_slug_guard = bool(re.search(
+        r"SLUG_OK|slug_ok|is_ascii_lowercase|chars\(\)\.all|fullmatch|is_valid_slug", code_only))
+    has_path_guard = bool(re.search(
+        r"starts_with\(root|strip_prefix|canonicalize|contained|relative_to|\.contains\(\"\.\.\"\)",
+        code_only))
+    GUARDED = {
+        "RS-TASK-SLUG-JOIN": has_slug_guard,
+        "RS-ZH-ABS-WRITE": has_path_guard,
+    }
     for i, line in enumerate(lines, 1):
         for pat, r in rules:
             if not pat.search(line):
                 continue
             if allow.search(line) or (i > 1 and allow.search(lines[i - 2])):
+                continue
+            guarded = GUARDED.get(r["id"], False)
+            if guarded:
+                findings.append(Finding(
+                    rule_id=r["id"] + "-GUARDED", cwe=r["cwe"], severity="info",
+                    file=str(path), line=i, snippet=line.strip()[:200],
+                    rationale=r["why"] + " 本文件存在对应护栏（slug 白名单／路径包含性校验），"
+                                         "故仅作信息性记录。", layer="L2"))
                 continue
             findings.append(Finding(
                 rule_id=r["id"], cwe=r["cwe"], severity=r["severity"],
@@ -696,14 +866,17 @@ def check_shell(path: Path, text: str, rules) -> list[Finding]:
 # 调度
 # ---------------------------------------------------------------------------
 
-def audit(root: Path, secrets_all: bool, include_content: bool) -> tuple[list[Finding], dict]:
+def audit(root: Path, secrets_all: bool, include_content: bool, rev: str | None = None) -> tuple[list[Finding], dict]:
     code_files, text_files = collect_files(root, secrets_all, include_content)
-    inventory = {"root": str(root), "code_file_count": len(code_files),
+    if rev:
+        rels = [p.relative_to(root).as_posix() for p in code_files + text_files]
+        prefetch_rev(root, rev, rels)
+    inventory = {"root": str(root), "rev": rev or "WORKTREE", "code_file_count": len(code_files),
                  "text_file_count": len(text_files), "by_ext": {}, "files": []}
     findings: list[Finding] = []
     for p in code_files:
         rel = p.relative_to(root).as_posix()
-        text = read_text(p)
+        text = read_text(p, rev, root)
         inventory["by_ext"][p.suffix.lower()] = inventory["by_ext"].get(p.suffix.lower(), 0) + 1
         inventory["files"].append({
             "path": rel, "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
@@ -726,7 +899,7 @@ def audit(root: Path, secrets_all: bool, include_content: bool) -> tuple[list[Fi
         rel = p.relative_to(root).as_posix()
         inventory["files"].append({"path": rel, "secret_scan_only": True})
         is_content = any(part in CONTENT_DIRS for part in p.parts)
-        findings += check_secrets(p, read_text(p), entropy=not is_content)
+        findings += check_secrets(p, read_text(p, rev, root), entropy=not is_content)
 
     # 人工深审发现（语义判断，静态规则表达不了）：随规则集一起复算
     manual_path = HERE / "manual_findings.json"
@@ -758,11 +931,13 @@ def main() -> int:
     ap.add_argument("--out", default=None)
     ap.add_argument("--secrets-all", action="store_true",
                     help="对全部被跟踪文本数据文件做密钥扫描（默认只扫代码/配置）")
-    ap.add_argument("--include-content", action="store_true",
-                    help="密钥扫描再纳入 en/zh/html 内容面（只做精确模式，熵检测仍限代码/数据）")
+    ap.add_argument("--include-content", action="store_true", help="密钥扫描再纳入 en/zh/html 内容面（只做精确模式，熵检测仍限代码/数据）")
+    ap.add_argument("--rev", default=None,
+                    help="把审计基线钉到某个 git 提交（如 HEAD / 9abcb502b）；缺省读工作区。"
+                         "并行会话会改动工作区，报告数字须用 --rev 才可复现。")
     args = ap.parse_args()
     root = Path(args.root).resolve()
-    findings, inventory = audit(root, args.secrets_all, args.include_content)
+    findings, inventory = audit(root, args.secrets_all, args.include_content, args.rev)
 
     out = Path(args.out) if args.out else root / "specs" / "078-independent-security-audit" / "results"
     out.mkdir(parents=True, exist_ok=True)

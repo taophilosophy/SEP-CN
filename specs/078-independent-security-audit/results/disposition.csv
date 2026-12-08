@@ -246,6 +246,12 @@ PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\073-re
 PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\073-residual-consolidation\bin\a5_1_triage.py,81,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
 PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\073-residual-consolidation\bin\e5_pool.py,176,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
 PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\073-residual-consolidation\bin\e5_pool.py,210,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
+PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\078-independent-security-audit\bin\audit.py,769,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
+PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\078-independent-security-audit\bin\audit.py,770,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
+PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\078-independent-security-audit\bin\audit.py,788,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
+PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\078-independent-security-audit\bin\validate.py,59,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
+PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\078-independent-security-audit\bin\validate.py,106,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
+PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\specs\078-independent-security-audit\bin\validate.py,122,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
 PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\tools\bench_check_all.py,267,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
 PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\tools\check_images.py,365,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。
 PY-PATH-WRITE-GUARDED,CWE-22,info,L1,C:\Users\ykla\Documents\SEP-CN\tools\check_images.py,370,ACCEPTED_RISK,写入路径含变量，但本文件存在包含性校验辅助（contained_path/relative_to等）；须确认本调用点确被覆盖。

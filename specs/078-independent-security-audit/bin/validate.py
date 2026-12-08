@@ -12,6 +12,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import importlib.util
 import json
 import sys
@@ -21,6 +22,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SPEC = HERE.parent
 AUDIT = HERE / "audit.py"
+
+
+def _sha256_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 SAMPLES = HERE / "mutation_samples" / "samples.json"
 
 
@@ -94,10 +99,58 @@ def main() -> int:
     total = len(rows)
     killed = sum(1 for r in rows if r["killed"])
     score = killed / total if total else 0.0
+
+    # 覆盖率复算（2026-12-08 复核补）：样本通过率 ≠ 规则覆盖率。
+    # 用「审计器在真实仓库上实际产出的规则集」对比「样本覆盖的规则集」，
+    # 未覆盖者逐条列出，避免「36/36」被误读成「全部规则已验证」。
+    live_rules: set[str] = set()
+    manifest = SPEC / "results" / "run-manifest.json"
+    if manifest.is_file():
+        live_rules = set(json.loads(manifest.read_text(encoding="utf-8")).get("by_rule", {}))
+    covered = {r for case in cases for r in case["expect"]}
+    manual_prefix = "MANUAL-"
+    checkable = {r for r in live_rules if not r.startswith(manual_prefix)}
+    uncovered = sorted(checkable - covered)
+
+    # 产物/引擎一致性自检（2026-12-08 复核补）：
+    # 「二次运行幂等」只证明引擎确定性，不能证明**已提交产物**是由**当前引擎**生成的。
+    # 首版就栽在这里：HEAD 的 findings.json 是 1709，而用 HEAD 的 audit.py 重算得 1695。
+    # 此处把「manifest 的引擎哈希 + findings 条数」与实际产物做一致性核对。
+    consistency = []
+    findings_path = SPEC / "results" / "findings.json"
+    if findings_path.is_file():
+        disk = json.loads(findings_path.read_text(encoding="utf-8"))
+        engine_now = _sha256_file(AUDIT)
+        man_engine = None
+        man_count = None
+        if manifest.is_file():
+            mdata = json.loads(manifest.read_text(encoding="utf-8"))
+            man_engine = mdata.get("engine_hash")
+            man_count = mdata.get("finding_count")
+        consistency.append({
+            "check": "engine_hash_matches_disk",
+            "ok": man_engine == engine_now,
+            "manifest": (man_engine or "")[:8],
+            "disk": engine_now[:8],
+        })
+        consistency.append({
+            "check": "finding_count_matches_disk",
+            "ok": man_count == len(disk),
+            "manifest": man_count,
+            "disk": len(disk),
+        })
+
     out = {
         "total": total,
         "killed": killed,
         "mutation_score": round(score, 4),
+        "live_rules": len(live_rules),
+        "checkable_rules": len(checkable),
+        "covered_rules": len(checkable & covered),
+        "rule_coverage": round(len(checkable & covered) / len(checkable), 4) if checkable else 0.0,
+        "uncovered_rules": uncovered,
+        "manual_findings_excluded": sorted(r for r in live_rules if r.startswith(manual_prefix)),
+        "artifact_consistency": consistency,
         "failures": failures,
         "cases": rows,
     }
@@ -107,6 +160,9 @@ def main() -> int:
 
     lines = ["# 变异测试验证（specs/078）", "",
              f"变异体 {total}，杀死 {killed}，变异分数 {score:.2%}。", "",
+             f"**规则覆盖率**：审计器实际产出 {len(checkable)} 条可检验规则（另有 "
+             f"{len(out['manual_findings_excluded'])} 条人工发现不适用变异样本），"
+             f"其中 {out['covered_rules']} 条有样本覆盖，覆盖率 {out['rule_coverage']:.2%}。", "",
              "| 用例 | 层 | 期望规则 | active 命中 | inactive 命中 | 判定 |",
              "| ---- | -- | ---- | ---- | ---- | ---- |"]
     for r in rows:
@@ -119,12 +175,25 @@ def main() -> int:
         lines += ["", "## 存活变异体", ""]
         for r in failures:
             lines.append(f"- `{r['id']}`：缺失 {r['missing'] or '—'}；误报 {r['unexpected'] or '—'}")
+    if uncovered:
+        lines += ["", "## 未覆盖规则", "",
+                  "以下规则在真实仓库产出 finding，但尚无变异样本证明其检出能力：", ""]
+        for r in uncovered:
+            lines.append(f"- `{r}`")
     (res_dir / "validation.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     print(f"mutation score {score:.2%} ({killed}/{total})")
+    print(f"rule coverage {out['rule_coverage']:.2%} "
+          f"({out['covered_rules']}/{len(checkable)} checkable rules)")
+    if uncovered:
+        print("  UNCOVERED:", ", ".join(uncovered))
     for r in failures:
         print("  SURVIVED", r["id"], "missing", r["missing"], "unexpected", r["unexpected"])
-    return 0 if not failures else 1
+    bad_consistency = [c for c in consistency if not c["ok"]]
+    for c in consistency:
+        print(("  PASS " if c["ok"] else "  FAIL ") + c["check"]
+              + f"  manifest={c['manifest']} disk={c['disk']}")
+    return 0 if not failures and not bad_consistency else 1
 
 
 if __name__ == "__main__":

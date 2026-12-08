@@ -1,7 +1,34 @@
 {
- "total": 27,
- "killed": 27,
+ "total": 39,
+ "killed": 39,
  "mutation_score": 1.0,
+ "live_rules": 22,
+ "checkable_rules": 16,
+ "covered_rules": 16,
+ "rule_coverage": 1.0,
+ "uncovered_rules": [],
+ "manual_findings_excluded": [
+  "MANUAL-CI-UNPINNED-BUNX",
+  "MANUAL-CI-UNTRUSTED-ARGS",
+  "MANUAL-FETCH-HTTP-SCHEME",
+  "MANUAL-GOLDEN-CMD-FROM-JSON",
+  "MANUAL-HISTORY-JWT",
+  "MANUAL-LOCAL-PROXY-HARDCODED"
+ ],
+ "artifact_consistency": [
+  {
+   "check": "engine_hash_matches_disk",
+   "ok": true,
+   "manifest": "5b5ab58f",
+   "disk": "5b5ab58f"
+  },
+  {
+   "check": "finding_count_matches_disk",
+   "ok": true,
+   "manifest": 1715,
+   "disk": 1715
+  }
+ ],
  "failures": [],
  "cases": [
   {
@@ -368,7 +395,9 @@
     "RS-TASK-SLUG-JOIN"
    ],
    "missing": [],
-   "inactive_hits": [],
+   "inactive_hits": [
+    "RS-TASK-SLUG-JOIN-GUARDED"
+   ],
    "unexpected": [],
    "killed": true
   },
@@ -383,6 +412,178 @@
    ],
    "missing": [],
    "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L3-ci-expr-trusted",
+   "layer": "L3",
+   "expect": [
+    "CI-EXPR-TRUSTED"
+   ],
+   "active_hits": [
+    "CI-EXPR-TRUSTED"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-path-write-guarded",
+   "layer": "L1",
+   "expect": [
+    "PY-PATH-WRITE-GUARDED"
+   ],
+   "active_hits": [
+    "PY-PATH-WRITE-GUARDED"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-subprocess-popen",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-SUBPROCESS-POPEN"
+   ],
+   "active_hits": [
+    "PY-SINK-SUBPROCESS-POPEN"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-dunder-import",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-__IMPORT__"
+   ],
+   "active_hits": [
+    "PY-SINK-__IMPORT__"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-expect",
+   "layer": "L2",
+   "expect": [
+    "RS-EXPECT"
+   ],
+   "active_hits": [
+    "RS-EXPECT"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-fs-write",
+   "layer": "L2",
+   "expect": [
+    "RS-FS-WRITE"
+   ],
+   "active_hits": [
+    "RS-FS-WRITE"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L6-ps-remove-var",
+   "layer": "L6",
+   "expect": [
+    "PS-REMOVE-VAR"
+   ],
+   "active_hits": [
+    "PS-REMOVE-VAR"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L5-high-entropy",
+   "layer": "L5",
+   "expect": [
+    "SEC-HIGH-ENTROPY"
+   ],
+   "active_hits": [
+    "SEC-HIGH-ENTROPY"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-unwrap",
+   "layer": "L2",
+   "expect": [
+    "RS-UNWRAP"
+   ],
+   "active_hits": [
+    "RS-UNWRAP"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-slug-guard-comment",
+   "layer": "L2",
+   "expect": [
+    "RS-TASK-SLUG-JOIN"
+   ],
+   "active_hits": [
+    "RS-TASK-SLUG-JOIN"
+   ],
+   "missing": [],
+   "inactive_hits": [
+    "RS-TASK-SLUG-JOIN-GUARDED"
+   ],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-path-guard-comment",
+   "layer": "L2",
+   "expect": [
+    "RS-ZH-ABS-WRITE"
+   ],
+   "active_hits": [
+    "RS-ZH-ABS-WRITE"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-slug-guard-comment",
+   "layer": "L1",
+   "expect": [
+    "PY-TASK-SLUG-JOIN"
+   ],
+   "active_hits": [
+    "PY-TASK-SLUG-JOIN"
+   ],
+   "missing": [],
+   "inactive_hits": [
+    "PY-TASK-SLUG-JOIN-GUARDED"
+   ],
    "unexpected": [],
    "killed": true
   }

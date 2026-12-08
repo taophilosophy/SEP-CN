@@ -3,15 +3,15 @@
  "version": "1.1.0",
  "secrets_all": false,
  "rules_hash": "d5f1cf60f958d4728763d4b11c98264429232f780606e8376b7980759d0f002f",
- "engine_hash": "49a8343b61235e16c561e6e6d7b4c13c67dcc546378f14802fdc43845111c449",
- "code_file_count": 830,
+ "engine_hash": "5b5ab58fe04cf931477f7918801197df3024cb1e4ec0b25e68be003e5c03bdc2",
+ "code_file_count": 833,
  "text_file_count": 0,
- "finding_count": 1709,
+ "finding_count": 1715,
  "by_severity": {
   "high": 0,
   "medium": 4,
   "low": 180,
-  "info": 1525
+  "info": 1531
  },
  "by_rule": {
   "MANUAL-HISTORY-JWT": 1,
@@ -31,7 +31,7 @@
   "SEC-HIGH-ENTROPY": 2,
   "CI-EXPR-TRUSTED": 6,
   "MANUAL-LOCAL-PROXY-HARDCODED": 1,
-  "PY-PATH-WRITE-GUARDED": 92,
+  "PY-PATH-WRITE-GUARDED": 98,
   "PY-SINK-__IMPORT__": 16,
   "RS-EXPECT": 206,
   "RS-FS-WRITE": 184,
