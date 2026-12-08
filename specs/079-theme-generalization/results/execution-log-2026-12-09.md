@@ -39,6 +39,18 @@
 7. `sidebar_data` 组件不接受 `book` 参数 → Tera 严格校验直接构建失败；补参数。
 8. `docs` 子模块一度被清空（`zh/` 假阴性来自 cwd 重置）——已确认内容完整、无数据损失。
 
+## 线上验收（2026-12-09）
+
+| 站点 | 结果 |
+| ---- | ---- |
+| `https://taophilosophy.github.io/`（SEP-CN 壳） | 200；首页 `has-sidebar` 为 false |
+| `https://taophilosophy.github.io/a/abduction/` | 200；`has-sidebar` true；`data-catalog-panel=catalog` 存在；`data-catalog-switch` 2 按钮；侧栏 220 条、128 条可点击别名 |
+| `https://taophilosophy.github.io/en/a/abduction/` | 200 |
+| `https://taophilosophy.github.io/zola-sep/`（主题演示） | 200 |
+| `…/zola-sep/generic/intro/`、`…/manual/chapter-one/`、`…/demo/entry/` | 均 200 |
+
+壳仓 `deploy.yml` 与主题仓 `pages.yml` 最终均 `success`。截图（1600×1000）已入主题仓 `screenshot.png`。
+
 ## 残余与后续
 
 - 别名解析率 425/641（66%）；剩余为上游索引缺失或标题形态差异过大，按契约**不猜**，保留纯文本并在 `report` 计数。若要提高，需引入 SEP 索引的权威标题表（新数据源，另立任务）。
