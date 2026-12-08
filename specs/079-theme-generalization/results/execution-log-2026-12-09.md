@@ -1,0 +1,47 @@
+# 079 执行记录（2026-12-09）
+
+## 范围
+
+用户 2026-12-08 批准后，同日两次收窄：
+
+1. `gitbook 兼容语法不做，仅兼容 markdown（github 语法）`；
+2. `放弃兼容 gitbook 结构为目标，含 handbook 部署也放弃，其他有益的仍继续`。
+
+最终执行范围：主题通用化（TOC 契约 v1、按卷/按文档侧栏、SEP 预设隔离）、首页无侧栏、
+两套目录切换、壳仓去 Bun/Node、主题仓 Pages 三演示。
+
+## 已完成并验证
+
+| 项 | 证据 |
+| ---- | ---- |
+| TOC 契约 v1（`toc.doc.*` / `toc.catalog.*` / `toc.*` / `sidebar.*` / 片段 / section 树七级回退） | `contracts/toc.md`；主题 `templates/partials/sidebar.html` |
+| SEP 预设隔离 | `templates/presets/sep-cn/`；未启用时产物零 `ScholarlyArticle`／`sep-entry-authors`；启用时 JSON-LD 出现（`grep -c` 0 → 1） |
+| 首页无侧栏 | 主题仓 `sep-body is-home`（无 `has-sidebar`）；壳仓 `public/index.html` 同 |
+| 两套目录同时渲染 + 切换按钮 | 壳仓 `public/a/abduction/index.html` 含 `data-catalog-panel="summary"` 与 `="catalog"`；`data-catalog-switch` ×2 |
+| 按卷 TOC 生成（SUMMARY 顺序） | A 卷 `toc.doc.a.zh.json`：27 组、494 节点、159 叶子、67 条可点击别名 |
+| 分类目录 TOC（mu-lu-s） | A 卷 `toc.catalog.a.zh.json`：8 个顶层分类、224 叶子、64 可点击项 |
+| 未列入目录的页面兜底 | 每卷末「未列入目录的页面」分组（zh 1,111 / en 1,100 页） |
+| 别名 see 解析 | `alias_rows.href_text` → slug；单卷 425/641 命中；未解析保留纯文本、不产生死链 |
+| 壳仓去 Bun | `git grep -nE '(bun\|npm\|npx) (run\|install\|exec\|x\|ci)' -- ':!*.md' ':!docs/**'` 输出 0；`package.json`/`bun.lock`/`setup-bun` 删除 |
+| 构建全量 | `pages=4858 sections=58`；`zola build` 40.7 s；Pagefind 2,458 页 / 784,653 词 / 106 s |
+| 预算门 | `tools/metrics.py`（Python 标准库，替代 `metrics.mjs`）：public 625.3 MB、html 486.3 MB、en p95 330 KB、JS 24.1 KB gzip、MathJax 602.8 KB gzip —— 全绿 |
+| 主题仓 Pages | `pages.yml` 通过；`https://taophilosophy.github.io/zola-sep/`（三演示） |
+| 主题仓门禁 | `zola check` 0；`check-site.py` 通过；`check-i18n.sh` 63 键；`fixture-build.sh` 12 用例；`snapshot.py` 4 用例；`jsonld-fixture.sh` 通过；Rust 审计 31 HTML / 0 错误 |
+
+## 修复的真实缺陷（自测发现）
+
+1. 首页 `has_sidebar` 未排除 `is_home` → 首页仍渲染侧栏。
+2. 两套面板共享 `sep-sidebar-nav` 与 `dom_id` → 产物 id 重复（审计 13 错），加 `uid` 命名空间后归零。
+3. `toc.rs` 按卷裁剪缺失 → 每卷重放全站 SUMMARY（`aliases_unresolved` 22,435）；改为解析期过滤后降到单卷量级。
+4. `split_last_see` 切片偏移少 1 字节 → `see` 变 `e essential...`，别名全不命中；改用 `marker.len()`。
+5. `drop_empty_groups` 把「只有标题、无链接」的节点误判为空 → 丢失 SUMMARY 已列但本卷无页的条目与未解析别名；改为按标题判定。
+6. fixture 断言依赖首页侧栏与 `search` 键 → 与「首页无侧栏／`pagefind=false` 默认」冲突；改为断言正文页 `toc` 差量。
+7. `sidebar_data` 组件不接受 `book` 参数 → Tera 严格校验直接构建失败；补参数。
+8. `docs` 子模块一度被清空（`zh/` 假阴性来自 cwd 重置）——已确认内容完整、无数据损失。
+
+## 残余与后续
+
+- 别名解析率 425/641（66%）；剩余为上游索引缺失或标题形态差异过大，按契约**不猜**，保留纯文本并在 `report` 计数。若要提高，需引入 SEP 索引的权威标题表（新数据源，另立任务）。
+- 浏览器级 QA（axe/CSP/视觉）原为 Bun+Playwright，已按 `contracts/no-node.md` 暂停（`quality.yml` 改为手动触发并说明），待 Rust WebDriver 迁移。
+- `static/fonts`（5.7 MB）与 `static/mathjax`（6.3 MB）未移出核心，属 3.0 资产包阶段；当前 `math=false`、`pagefind=false` 默认已让通用站点不加载。
+- Shell `zola-sep-audit` 与 `zola-sep-qa` 两个 crate 尚未落地；现用 `tools/audit`（Rust）与 Python 维护脚本过渡。
