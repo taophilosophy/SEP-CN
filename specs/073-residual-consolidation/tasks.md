@@ -29,7 +29,7 @@
 - [x] A2.4 T033 辅助链 parity 汇总（9 ported＋2 retire；三门绿；删 Python 归 A3.2；`results/a2-4-report.md`）
 - [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
 - [ ] A2.2b 1.1 lint 门：`apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响 `en/` 件后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121/0122）
-- [ ] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接；golden 覆盖 MD004／MD022／MD049／MD060 与相对／绝对／归档链接（ADR-0121/0122）；**前置盘点（2026-12-08）**：`bin/md_purity_audit.py` 检出表格外裸尖括号 216 处／52 件，清单 `results/en-md-purity-violations.tsv`
+- [ ] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接；golden 覆盖 MD004／MD022／MD049／MD060 与相对／绝对／归档链接（ADR-0121/0122）；**前置盘点（2026-12-08）**：`bin/md_purity_audit.py` 检出表格外裸尖括号 216 处／52 件，清单 `results/en-md-purity-violations.tsv`；**锚点判据补充（A0b 实测）**：en 侧跨页标题锚点 13 处全部依赖上游短 id（与标题文字 slug 无一相同），判据须与壳仓 builder `anchor_key` 同口径（剥标签/实体、只留 ASCII 字母数字小写、顺序游标），否则全数误报；另有 60 处 `notes.html#note-N`（34 件）指向注释页，同属“锚点目标须存在”的检查对象
 - [ ] A2.5b 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint＋本地链接检查，缺失目标入报告（ADR-0121/0122）
 - [x] A2.6 T035 check_all 26 门编排（`--all` 与 `--list-gates` 逐键相等；26/26 绿；`results/a2-6-report.md`）
 - [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
