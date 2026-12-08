@@ -80,5 +80,6 @@
 | [073-residual-consolidation](073-residual-consolidation/spec.md) | 073 — 070 剩余与 071 合并收口（含 074／075 补遗） | rev 2（2026-12-04）；**原 074（AZ 遍历）并入 073-I，原 075（P11 别名行）并入 073-H，两号销号**；本卡只出任务书、合并映射、进度基线与补遗分析，不执行迁移、写库、删除、CI 变更；执行须按批次另行批准 | ✓ | ✓ | 单文件 |
 | [076-073-supplement](076-073-supplement/spec.md) | 076 — 073 补遗：并入 074／075、并行性与完备性复核 | 补遗完成（2026-12-04）；本卡是 073 的补遗记录，不另设执行任务；074／075 已销号 | — | ✓ | 单文件 |
 | [077-image-two-copy](077-image-two-copy/spec.md) | 077 — 图片两套制：html 原始钉＋en/assets 唯一派生库 | 实施中（2026-12-05 开工） | — | ✓ | 单文件 |
+| [078-independent-security-audit](078-independent-security-audit/spec.md) | 078 — 独立全量安全审计（2026-12-08） | 执行完成（2026-12-08；结论见 `results/report.md`） | ✓ | ✓ | — |
 
-共 74 个规格目录。
+共 75 个规格目录。

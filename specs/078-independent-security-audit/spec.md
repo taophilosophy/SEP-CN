@@ -1,6 +1,6 @@
 # 078 — 独立全量安全审计（2026-12-08）
 
-* 编号：`specs/078-independent-security-audit`；立项日期：2026-12-08；**状态**：执行中
+* 编号：`specs/078-independent-security-audit`；立项日期：2026-12-08；**状态**：执行完成（2026-12-08；结论见 `results/report.md`）
 * 承办：主会话（ADR-0034 主代理单干）
 * 上位：项目宪法（`.specify/memory/constitution.md`）、`rules/` 与其 ADR
 * 本卡只记录本次审计的**范围、方法学、凭证、处置与残余风险**，不改写任何既有规则
