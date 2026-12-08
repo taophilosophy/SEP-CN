@@ -1,0 +1,40 @@
+{
+ "tool": "specs/078-independent-security-audit/bin/audit.py",
+ "version": "1.1.0",
+ "secrets_all": false,
+ "rules_hash": "d5f1cf60f958d4728763d4b11c98264429232f780606e8376b7980759d0f002f",
+ "engine_hash": "49a8343b61235e16c561e6e6d7b4c13c67dcc546378f14802fdc43845111c449",
+ "code_file_count": 830,
+ "text_file_count": 0,
+ "finding_count": 1709,
+ "by_severity": {
+  "high": 0,
+  "medium": 4,
+  "low": 180,
+  "info": 1525
+ },
+ "by_rule": {
+  "MANUAL-HISTORY-JWT": 1,
+  "PY-SINK-EXEC": 1,
+  "PY-TASK-SLUG-JOIN": 1,
+  "RS-TASK-SLUG-JOIN": 1,
+  "MANUAL-CI-UNPINNED-BUNX": 1,
+  "MANUAL-CI-UNTRUSTED-ARGS": 1,
+  "MANUAL-FETCH-HTTP-SCHEME": 1,
+  "MANUAL-GOLDEN-CMD-FROM-JSON": 1,
+  "PS-REMOVE-VAR": 2,
+  "PY-PATH-WRITE": 149,
+  "PY-SINK-SUBPROCESS-POPEN": 1,
+  "PY-SINK-SUBPROCESS-RUN": 18,
+  "RS-ENV": 3,
+  "RS-ZH-ABS-WRITE": 1,
+  "SEC-HIGH-ENTROPY": 2,
+  "CI-EXPR-TRUSTED": 6,
+  "MANUAL-LOCAL-PROXY-HARDCODED": 1,
+  "PY-PATH-WRITE-GUARDED": 92,
+  "PY-SINK-__IMPORT__": 16,
+  "RS-EXPECT": 206,
+  "RS-FS-WRITE": 184,
+  "RS-UNWRAP": 1020
+ }
+}

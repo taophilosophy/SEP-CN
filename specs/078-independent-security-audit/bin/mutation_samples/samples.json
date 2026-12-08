@@ -1,0 +1,289 @@
+{
+  "_note": "变异测试样本（specs/078）。active 样本含真实缺陷模式，仅供 validate.py 在系统临时目录实例化后喂给审计器；不会被导入、执行或提交为可运行代码。inactive 为等价安全写法（负样本）。文件名后缀决定走哪个层。",
+  "cases": [
+    {
+      "id": "L1-eval",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import os\ndef run(user_input):\n    return eval(user_input)\n",
+      "inactive": "import ast\ndef run(user_input):\n    return ast.literal_eval(user_input)\n",
+      "expect": [
+        "PY-SINK-EVAL"
+      ]
+    },
+    {
+      "id": "L1-exec",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "def run(src):\n    exec(src, {})\n",
+      "inactive": "def run(src):\n    return None\n",
+      "expect": [
+        "PY-SINK-EXEC"
+      ]
+    },
+    {
+      "id": "L1-os-system",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import os\ndef run(cmd):\n    os.system(cmd)\n",
+      "inactive": "import subprocess\ndef run(cmd):\n    subprocess.run([cmd], check=True)\n",
+      "expect": [
+        "PY-SINK-OS-SYSTEM"
+      ]
+    },
+    {
+      "id": "L1-subprocess-shell",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import subprocess\ndef run(name):\n    subprocess.run(f'echo {name}', shell=True)\n",
+      "inactive": "import subprocess\ndef run(name):\n    subprocess.run(['echo', name], check=True)\n",
+      "expect": [
+        "PY-SINK-SUBPROCESS-RUN"
+      ],
+      "inactive_forbid": [
+        "PY-SINK-SUBPROCESS-RUN"
+      ]
+    },
+    {
+      "id": "L1-pickle",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import pickle\ndef load(blob):\n    return pickle.loads(blob)\n",
+      "inactive": "import json\ndef load(blob):\n    return json.loads(blob)\n",
+      "expect": [
+        "PY-SINK-PICKLE-LOADS"
+      ]
+    },
+    {
+      "id": "L1-yaml",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import yaml\ndef load(raw):\n    return yaml.load(raw)\n",
+      "inactive": "import yaml\ndef load(raw):\n    return yaml.safe_load(raw)\n",
+      "expect": [
+        "PY-SINK-YAML-LOAD"
+      ]
+    },
+    {
+      "id": "L1-tls-unverified",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import ssl\ndef ctx():\n    return ssl._create_unverified_context()\n",
+      "inactive": "import ssl\ndef ctx():\n    return ssl.create_default_context()\n",
+      "expect": [
+        "PY-TLS-UNVERIFIED"
+      ]
+    },
+    {
+      "id": "L1-tls-verify-off",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import requests\ndef get(url):\n    return requests.get(url, verify=False)\n",
+      "inactive": "import requests\ndef get(url):\n    return requests.get(url, timeout=10)\n",
+      "expect": [
+        "PY-TLS-VERIFY-OFF"
+      ]
+    },
+    {
+      "id": "L1-path-write",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "from pathlib import Path\ndef save(dest, data):\n    Path(dest).write_text(data)\n",
+      "inactive": "from pathlib import Path\ndef save(dest, data):\n    target = Path(dest).resolve()\n    target.relative_to(Path.cwd().resolve())\n    target.write_text(data)\n",
+      "expect": [
+        "PY-PATH-WRITE"
+      ],
+      "inactive_forbid": [
+        "PY-PATH-WRITE"
+      ]
+    },
+    {
+      "id": "L1-mktemp",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import tempfile\ndef make():\n    return tempfile.mktemp()\n",
+      "inactive": "import tempfile\ndef make():\n    return tempfile.mkstemp()\n",
+      "expect": [
+        "PY-TEMPFILE-MKTEMP"
+      ]
+    },
+    {
+      "id": "L1-hardcoded-secret",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "# 合成样本：非真实凭证\nAPI_SECRET = 'sk-test-0000000000000000'\n",
+      "inactive": "import os\nAPI_SECRET = os.environ.get('API_SECRET', '')\n",
+      "expect": [
+        "PY-HARDCODED-SECRET"
+      ]
+    },
+    {
+      "id": "L2-unsafe",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn main() {\n    unsafe { std::ptr::null::<u8>(); }\n}\n",
+      "inactive": "fn main() {\n    let x: u8 = 0;\n    println!(\"{x}\");\n}\n",
+      "expect": [
+        "RS-UNSAFE"
+      ]
+    },
+    {
+      "id": "L2-shell-command",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn main() {\n    let _ = std::process::Command::new(\"sh\").arg(\"-c\").arg(\"ls\").output();\n}\n",
+      "inactive": "fn main() {\n    let _ = std::process::Command::new(\"git\").arg(\"status\").output();\n}\n",
+      "expect": [
+        "RS-SHELL-COMMAND"
+      ]
+    },
+    {
+      "id": "L2-env",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn main() {\n    let _v = std::env::var(\"HOME\");\n}\n",
+      "inactive": "fn main() {\n    let _v = 1;\n}\n",
+      "expect": [
+        "RS-ENV"
+      ]
+    },
+    {
+      "id": "L3-ci-expr",
+      "layer": "L3",
+      "ext": ".yml",
+      "path_hint": ".github/workflows/x.yml",
+      "active": "name: t\non: pull_request\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - run: |\n          echo \"${{ github.event.pull_request.title }}\"\n",
+      "inactive": "name: t\non: pull_request\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - env:\n          TITLE: ${{ github.event.pull_request.title }}\n        run: |\n          echo \"$TITLE\"\n",
+      "expect": [
+        "CI-EXPR-UNTRUSTED"
+      ],
+      "inactive_forbid": [
+        "CI-EXPR-UNTRUSTED"
+      ]
+    },
+    {
+      "id": "L3-ci-action-tag",
+      "layer": "L3",
+      "ext": ".yml",
+      "path_hint": ".github/workflows/x.yml",
+      "active": "name: t\non: push\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n",
+      "inactive": "name: t\non: push\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1\n",
+      "expect": [
+        "CI-ACTION-TAG"
+      ]
+    },
+    {
+      "id": "L3-ci-perm",
+      "layer": "L3",
+      "ext": ".yml",
+      "path_hint": ".github/workflows/x.yml",
+      "active": "name: t\non: push\npermissions: write-all\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo ok\n",
+      "inactive": "name: t\non: push\npermissions:\n  contents: read\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo ok\n",
+      "expect": [
+        "CI-PERM-WRITE-ALL"
+      ]
+    },
+    {
+      "id": "L3-ci-self-hosted",
+      "layer": "L3",
+      "ext": ".yml",
+      "path_hint": ".github/workflows/x.yml",
+      "active": "name: t\non: push\njobs:\n  a:\n    runs-on: [self-hosted, linux]\n    steps:\n      - run: echo ok\n",
+      "inactive": "name: t\non: push\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo ok\n",
+      "expect": [
+        "CI-SELF-HOSTED"
+      ]
+    },
+    {
+      "id": "L5-jwt",
+      "layer": "L5",
+      "ext": ".py",
+      "active": "# 自行构造的示例 JWT（签名段为占位，不对应任何真实会话）\nTOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJmaXh0dXJlIn0.c2VwMDc4LXNhbXBsZS1zaWduYXR1cmU'\n",
+      "inactive": "TOKEN = ''\n",
+      "expect": [
+        "SEC-JWT"
+      ]
+    },
+    {
+      "id": "L5-private-key",
+      "layer": "L5",
+      "ext": ".py",
+      "active": "KEY = '''-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEA\n-----END RSA PRIVATE KEY-----'''\n",
+      "inactive": "KEY = '''-----BEGIN PUBLIC KEY-----'''\n",
+      "expect": [
+        "SEC-PRIVATE-KEY"
+      ]
+    },
+    {
+      "id": "L5-aws",
+      "layer": "L5",
+      "ext": ".py",
+      "active": "AWS_ACCESS_KEY_ID = 'AKIAIOSFODNN7EXAMPLE'\n",
+      "inactive": "AWS_ACCESS_KEY_ID = ''\n",
+      "expect": [
+        "SEC-AWS-KEY"
+      ]
+    },
+    {
+      "id": "L6-ps-invoke",
+      "layer": "L6",
+      "ext": ".ps1",
+      "active": "$cmd = Read-Host\nInvoke-Expression $cmd\n",
+      "inactive": "Write-Output 'ok'\n",
+      "expect": [
+        "PS-INVOKE-EXPR"
+      ]
+    },
+    {
+      "id": "L6-sh-eval",
+      "layer": "L6",
+      "ext": ".sh",
+      "active": "eval \"$1\"\n",
+      "inactive": "printf '%s\\n' \"$1\"\n",
+      "expect": [
+        "SH-EVAL"
+      ]
+    },
+    {
+      "id": "L4-time",
+      "layer": "L4",
+      "ext": ".lock",
+      "path_hint": "Cargo.lock",
+      "active": "version = 3\n\n[[package]]\nname = \"time\"\nversion = \"0.3.20\"\n",
+      "inactive": "version = 3\n\n[[package]]\nname = \"time\"\nversion = \"0.3.44\"\n",
+      "expect": [
+        "SUP-RS-KNOWN"
+      ]
+    },
+    {
+      "id": "L1-task-slug-join",
+      "layer": "L1",
+      "ext": ".py",
+      "active": "import os\ndef path(slug):\n    return os.path.join(_dir(), slug[0], slug + \".json\")\n",
+      "inactive": "import os\ndef path(letter, slug):\n    return os.path.join(_dir(), letter, slug + \".json\")\n",
+      "expect": [
+        "PY-TASK-SLUG-JOIN"
+      ]
+    },
+    {
+      "id": "L2-task-slug-join",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{slug}.json\")\n}\n",
+      "inactive": "fn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{name}.json\")\n}\n",
+      "expect": [
+        "RS-TASK-SLUG-JOIN"
+      ]
+    },
+    {
+      "id": "L2-zh-abs-write",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn full(zh: &str) -> std::path::PathBuf {\n    if Path::new(&zh).is_absolute() { PathBuf::from(&zh) } else { PathBuf::from(zh) }\n}\n",
+      "inactive": "fn full(zh: &str) -> std::path::PathBuf {\n    PathBuf::from(zh)\n}\n",
+      "expect": [
+        "RS-ZH-ABS-WRITE"
+      ]
+    }
+  ]
+}

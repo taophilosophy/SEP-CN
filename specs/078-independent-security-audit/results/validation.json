@@ -1,0 +1,390 @@
+{
+ "total": 27,
+ "killed": 27,
+ "mutation_score": 1.0,
+ "failures": [],
+ "cases": [
+  {
+   "id": "L1-eval",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-EVAL"
+   ],
+   "active_hits": [
+    "PY-SINK-EVAL"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-exec",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-EXEC"
+   ],
+   "active_hits": [
+    "PY-SINK-EXEC"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-os-system",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-OS-SYSTEM"
+   ],
+   "active_hits": [
+    "PY-SINK-OS-SYSTEM"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-subprocess-shell",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-SUBPROCESS-RUN"
+   ],
+   "active_hits": [
+    "PY-SHELL-FSTRING",
+    "PY-SINK-SUBPROCESS-RUN"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-pickle",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-PICKLE-LOADS"
+   ],
+   "active_hits": [
+    "PY-SINK-PICKLE-LOADS"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-yaml",
+   "layer": "L1",
+   "expect": [
+    "PY-SINK-YAML-LOAD"
+   ],
+   "active_hits": [
+    "PY-SINK-YAML-LOAD"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-tls-unverified",
+   "layer": "L1",
+   "expect": [
+    "PY-TLS-UNVERIFIED"
+   ],
+   "active_hits": [
+    "PY-TLS-UNVERIFIED"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-tls-verify-off",
+   "layer": "L1",
+   "expect": [
+    "PY-TLS-VERIFY-OFF"
+   ],
+   "active_hits": [
+    "PY-TLS-VERIFY-OFF"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-path-write",
+   "layer": "L1",
+   "expect": [
+    "PY-PATH-WRITE"
+   ],
+   "active_hits": [
+    "PY-PATH-WRITE"
+   ],
+   "missing": [],
+   "inactive_hits": [
+    "PY-PATH-WRITE-GUARDED"
+   ],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-mktemp",
+   "layer": "L1",
+   "expect": [
+    "PY-TEMPFILE-MKTEMP"
+   ],
+   "active_hits": [
+    "PY-TEMPFILE-MKTEMP"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-hardcoded-secret",
+   "layer": "L1",
+   "expect": [
+    "PY-HARDCODED-SECRET"
+   ],
+   "active_hits": [
+    "PY-HARDCODED-SECRET"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-unsafe",
+   "layer": "L2",
+   "expect": [
+    "RS-UNSAFE"
+   ],
+   "active_hits": [
+    "RS-UNSAFE"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-shell-command",
+   "layer": "L2",
+   "expect": [
+    "RS-SHELL-COMMAND"
+   ],
+   "active_hits": [
+    "RS-SHELL-COMMAND"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-env",
+   "layer": "L2",
+   "expect": [
+    "RS-ENV"
+   ],
+   "active_hits": [
+    "RS-ENV"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L3-ci-expr",
+   "layer": "L3",
+   "expect": [
+    "CI-EXPR-UNTRUSTED"
+   ],
+   "active_hits": [
+    "CI-EXPR-UNTRUSTED"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L3-ci-action-tag",
+   "layer": "L3",
+   "expect": [
+    "CI-ACTION-TAG"
+   ],
+   "active_hits": [
+    "CI-ACTION-TAG"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L3-ci-perm",
+   "layer": "L3",
+   "expect": [
+    "CI-PERM-WRITE-ALL"
+   ],
+   "active_hits": [
+    "CI-PERM-WRITE-ALL"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L3-ci-self-hosted",
+   "layer": "L3",
+   "expect": [
+    "CI-SELF-HOSTED"
+   ],
+   "active_hits": [
+    "CI-SELF-HOSTED"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L5-jwt",
+   "layer": "L5",
+   "expect": [
+    "SEC-JWT"
+   ],
+   "active_hits": [
+    "SEC-HIGH-ENTROPY",
+    "SEC-JWT"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L5-private-key",
+   "layer": "L5",
+   "expect": [
+    "SEC-PRIVATE-KEY"
+   ],
+   "active_hits": [
+    "SEC-PRIVATE-KEY"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L5-aws",
+   "layer": "L5",
+   "expect": [
+    "SEC-AWS-KEY"
+   ],
+   "active_hits": [
+    "SEC-AWS-KEY"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L6-ps-invoke",
+   "layer": "L6",
+   "expect": [
+    "PS-INVOKE-EXPR"
+   ],
+   "active_hits": [
+    "PS-INVOKE-EXPR"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L6-sh-eval",
+   "layer": "L6",
+   "expect": [
+    "SH-EVAL"
+   ],
+   "active_hits": [
+    "SH-EVAL"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L4-time",
+   "layer": "L4",
+   "expect": [
+    "SUP-RS-KNOWN"
+   ],
+   "active_hits": [
+    "SUP-RS-KNOWN"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L1-task-slug-join",
+   "layer": "L1",
+   "expect": [
+    "PY-TASK-SLUG-JOIN"
+   ],
+   "active_hits": [
+    "PY-TASK-SLUG-JOIN"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-task-slug-join",
+   "layer": "L2",
+   "expect": [
+    "RS-TASK-SLUG-JOIN"
+   ],
+   "active_hits": [
+    "RS-TASK-SLUG-JOIN"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-zh-abs-write",
+   "layer": "L2",
+   "expect": [
+    "RS-ZH-ABS-WRITE"
+   ],
+   "active_hits": [
+    "RS-ZH-ABS-WRITE"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  }
+ ]
+}

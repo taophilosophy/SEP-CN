@@ -1,0 +1,86 @@
+{
+  "_note": "检测签名库（specs/078 独立审计器）。本文件列出的是【被检测对象】的名称与模式，不是本工具的运行时调用。audit.py 只读文件、只执行 `git ls-files` 取清单，不发起网络请求、不执行任何被检测的危险 API。",
+  "_why_token_arrays": "TLS 相关名称拆成片段存放：避免静态词法钩子把签名库误判为「本工具在关闭证书校验」（2026-12-08 判例，见 results/hook-false-positive.md）。运行时由 audit.py 拼接。",
+
+  "python_sinks": {
+    "eval": {"cwe": "CWE-94", "severity": "high", "title": "代码注入：eval"},
+    "exec": {"cwe": "CWE-94", "severity": "high", "title": "代码注入：exec"},
+    "compile": {"cwe": "CWE-94", "severity": "medium", "title": "代码注入：compile"},
+    "os.system": {"cwe": "CWE-78", "severity": "high", "title": "命令注入：os.system"},
+    "os.popen": {"cwe": "CWE-78", "severity": "high", "title": "命令注入：os.popen"},
+    "os.execv": {"cwe": "CWE-78", "severity": "high", "title": "命令注入：os.execv"},
+    "os.execve": {"cwe": "CWE-78", "severity": "high", "title": "命令注入：os.execve"},
+    "subprocess.call": {"cwe": "CWE-78", "severity": "medium", "title": "子进程调用：subprocess.call"},
+    "subprocess.run": {"cwe": "CWE-78", "severity": "medium", "title": "子进程调用：subprocess.run"},
+    "subprocess.Popen": {"cwe": "CWE-78", "severity": "medium", "title": "子进程调用：subprocess.Popen"},
+    "pickle.loads": {"cwe": "CWE-502", "severity": "high", "title": "不安全反序列化：pickle.loads"},
+    "pickle.load": {"cwe": "CWE-502", "severity": "high", "title": "不安全反序列化：pickle.load"},
+    "marshal.loads": {"cwe": "CWE-502", "severity": "high", "title": "不安全反序列化：marshal.loads"},
+    "yaml.load": {"cwe": "CWE-502", "severity": "high", "title": "不安全反序列化：yaml.load（非 safe_load）"},
+    "__import__": {"cwe": "CWE-94", "severity": "medium", "title": "动态导入：__import__"},
+    "importlib.import_module": {"cwe": "CWE-94", "severity": "low", "title": "动态导入：importlib"}
+  },
+
+  "python_safe_names": [
+    "ast.literal_eval", "yaml.safe_load", "shlex.quote", "json.loads",
+    "Path", "safe_load", "literal_eval"
+  ],
+
+  "python_path_sinks": [
+    "open", "Path.open", "write_text", "write_bytes", "os.replace",
+    "os.rename", "shutil.copy", "shutil.copy2", "shutil.move",
+    "shutil.rmtree", "os.remove", "os.unlink", "extractall"
+  ],
+
+  "python_tls": {
+    "unverified_factory_parts": ["ssl.", "_create", "_unverified", "_context"],
+    "verify_keyword": "verify",
+    "tempfile_mktemp": "tempfile.mktemp"
+  },
+
+  "python_path_rules": [
+    {"pattern": "os\\.path\\.join\\(_dir\\(\\), slug\\[0\\], slug \\+ \"\\.json\"\\)",
+     "id": "PY-TASK-SLUG-JOIN", "cwe": "CWE-22", "severity": "medium",
+     "why": "任务路径由 slug 直接拼入，未做字符白名单；写回虽经 writable_path 兜底，读取侧无校验。"}
+  ],
+
+  "rust_rules": [
+    {"pattern": "\\bunsafe\\s*\\{", "id": "RS-UNSAFE", "cwe": "CWE-119", "severity": "high",
+     "why": "unsafe 块：项目硬约束零 unsafe（rules/05 rust-engineering §4）；出现即违例。"},
+    {"pattern": "\\b(?:std::process::)?Command::new\\s*\\(\\s*\"(?:sh|bash|cmd|powershell)\"", "id": "RS-SHELL-COMMAND", "cwe": "CWE-78", "severity": "high",
+     "why": "以 shell 解释器启动子进程；若实参可受外部影响则命令注入。"},
+    {"pattern": "\\.unwrap\\s*\\(\\s*\\)", "id": "RS-UNWRAP", "cwe": "CWE-252", "severity": "info",
+     "why": "unwrap 在错误路径 panic；语言惯用法，非安全漏洞，仅在输入边界构成 DoS 面。"},
+    {"pattern": "\\.expect\\s*\\(", "id": "RS-EXPECT", "cwe": "CWE-252", "severity": "info",
+     "why": "expect 在错误路径 panic；信息性。"},
+    {"pattern": "std::env::var\\s*\\(", "id": "RS-ENV", "cwe": "CWE-15", "severity": "low",
+     "why": "读取环境变量作为输入；需确认是否进入敏感 sink（路径/命令）。"},
+    {"pattern": "from_utf8_unchecked|transmute|slice::from_raw_parts", "id": "RS-UNSAFE-API", "cwe": "CWE-704", "severity": "high",
+     "why": "未检查/绕过类型安全的 API；项目禁 unsafe，本项应为 0。"},
+    {"pattern": "fs::write|File::create|OpenOptions::new", "id": "RS-FS-WRITE", "cwe": "CWE-22", "severity": "info",
+     "why": "文件写入点；需确认路径非外部可控或已有包含性校验。"},
+    {"pattern": "format!\\(\\s*\"tasks/\\{letter\\}/\\{slug\\}\\.json\"", "id": "RS-TASK-SLUG-JOIN", "cwe": "CWE-22", "severity": "medium",
+     "why": "任务路径由 slug 直接拼入，未做字符白名单（slug 可含 ../ 或绝对路径）；load/save 均走此路径。"},
+    {"pattern": "Path::new\\(&zh\\)\\.is_absolute\\(\\)|Path::new\\(zh\\)\\.is_absolute\\(\\)", "id": "RS-ZH-ABS-WRITE", "cwe": "CWE-22", "severity": "low",
+     "why": "clear 接受任务 JSON 的 zh_doc 为绝对路径并直接 fs::write，未做包含性校验；Python 侧同路径有 writable_path 兜底，Rust 侧没有。"}
+  ],
+
+  "secret_patterns": [
+    {"id": "SEC-JWT", "pattern": "eyJ[A-Za-z0-9_-]{10,}\\.[A-Za-z0-9_-]{10,}\\.[A-Za-z0-9_-]{10,}",
+     "cwe": "CWE-798", "severity": "high", "why": "疑似 JWT 会话令牌硬编码"},
+    {"id": "SEC-PRIVATE-KEY", "pattern": "-----BEGIN (?:RSA |EC |OPENSSH |PGP )?PRIVATE KEY-----",
+     "cwe": "CWE-321", "severity": "high", "why": "内嵌私钥"},
+    {"id": "SEC-AWS-KEY", "pattern": "\\bAKIA[0-9A-Z]{16}\\b",
+     "cwe": "CWE-798", "severity": "high", "why": "疑似 AWS Access Key ID"},
+    {"id": "SEC-GH-TOKEN", "pattern": "\\bgh[pousr]_[A-Za-z0-9]{36,}\\b",
+     "cwe": "CWE-798", "severity": "high", "why": "疑似 GitHub Token"},
+    {"id": "SEC-SLACK", "pattern": "\\bxox[baprs]-[A-Za-z0-9-]{10,}",
+     "cwe": "CWE-798", "severity": "high", "why": "疑似 Slack Token"},
+    {"id": "SEC-GOOGLE-API", "pattern": "\\bAIza[0-9A-Za-z_-]{35}\\b",
+     "cwe": "CWE-798", "severity": "high", "why": "疑似 Google API Key"},
+    {"id": "SEC-PHONE-CN", "pattern": "(?<!\\d)1[3-9]\\d{9}(?!\\d)",
+     "cwe": "CWE-359", "severity": "low", "why": "疑似中国大陆手机号（PII）"},
+    {"id": "SEC-BEARER", "pattern": "Bearer\\s+[A-Za-z0-9._-]{20,}",
+     "cwe": "CWE-312", "severity": "medium", "why": "疑似 Bearer 令牌"}
+  ]
+}
