@@ -16993,16 +16993,16 @@
       "missing": [],
       "yuanwen": {
         "md": "en/b/buddhism-tiantai.md",
-        "sha256": "751bb52cf43d415547b4e412f2306e33f97b08d2baece039483ad274d7b3899b",
+        "sha256": "dfe6a7fc0df11505dd5a38aa82c9e76135e366f9de2a31045357404dc439a088",
         "source_sha256": "546a1a23ebfcda2990e2b75a06fcf416c4c9b4256adba5482bca11a6fcc9fcce",
+        "converted_at": "2026-12-08T05:45:32Z",
         "cite_markers": 3,
         "cite_defs": 53,
         "supplements": [
           "buddhism-tiantai.four-teachings.md"
         ],
         "images": [],
-        "notes": 3,
-        "converted_at": "2026-12-08T02:22:12Z"
+        "notes": 3
       }
     },
     {
@@ -25470,10 +25470,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/computational-complexity.md",
-        "sha256": "5e41afc1584682273c629041876acaf657c16cd7067374818015765fc6add774",
+        "sha256": "99bf4807214064d5c4a53e6eb8f96432bfbc6e779e0f55ac8903dcdbba0bd608",
         "source_sha256": "5214e462c9887ac6453ce510f73b468850bc9f584b0caa6e508f382d6a0d64d0",
-        "converted_at": "2026-12-08T03:17:45Z",
-        "cite_markers": 286,
+        "converted_at": "2026-12-08T04:52:41Z",
+        "cite_markers": 279,
         "cite_defs": 209,
         "supplements": [],
         "images": [
@@ -41600,9 +41600,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/e/emily-elizabeth-constance-jones.md",
-        "sha256": "0968a94b03f8e04323010ff98339e396dc1870173c53bbdb8b0c8440bc6a7de3",
+        "sha256": "e0c8c520f03f99f821ad99e0dda2d0f81a1b5bb44f0ef30f5688f32c788d6803",
         "source_sha256": "4040dc093b4c72f42a474a736ee257d22590bdeafeb7f8765a3eb9ae0e6a0566",
-        "converted_at": "2026-12-08T03:10:59Z",
+        "converted_at": "2026-12-08T04:04:01Z",
         "cite_markers": 59,
         "cite_defs": 115,
         "supplements": [],
@@ -155516,5 +155516,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T03:17:45Z"
+  "updated_at": "2026-12-08T05:45:33Z"
 }

@@ -1,4 +1,5 @@
 # Emily Elizabeth Constance Jones
+
 **First published Fri Mar 25, 2011; substantive revision Sun Nov 15, 2026**
 
 *Ostertag, Gary*
@@ -91,12 +92,12 @@ As Johnson notes, in thus specifying the set of mortals (‘the set of things *x
 Jones’s analysis delivers puzzling results when applied to attributions of non-existence and impossibility. Consider (5) and (6).
 
 1. Dragons are non-existent.
-2. Round squares are impossible.
+1. Round squares are impossible.
 
 These are analyzed as (7) and (8), respectively:
 
 1. The set of dragons = *X*, for some subset *X* of the set of non-existent things.
-2. The set of round squares = *Y*, for some subset *Y* of the set of impossible things.
+1. The set of round squares = *Y*, for some subset *Y* of the set of impossible things.
 
 As (7) indicates, for (5) to be true, the extension of ‘dragons’ must belong to a given set—the set of non-existent things. But then this extension must exist—*in some sense*. In response, Jones invokes a “region of supposition” a subset of what exists in the broadest sense of that term. Accordingly, (5) states that the set of dragons, which exists in a region of supposition, is a subset of those things not existing in “the region of physical nature.” Similarly, (6), as shown by (8), states that the set of round squares, which exists in this special region, is a subset of those things not existing in “the region of space (or space-imagination)” (1893b, 454).
 
@@ -322,19 +323,15 @@ On historiographical matters, Connell and Janssen-Lauret (2022) discuss the excl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emily-elizabeth-constance-jones). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emily-elizabeth-constance-jones/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emily-elizabeth-constance-jones&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/emily-elizabeth-constance-jones/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emily-elizabeth-constance-jones" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emily-elizabeth-constance-jones/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emily-elizabeth-constance-jones&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emily-elizabeth-constance-jones/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Philosophy Tree: An Academic Genealogy of Philosophy](https://academictree.org/philosophy/index.php).
-- E. E. Constance Jones, [A New Law of Thought and Its Logical Bearings](http://www.archive.org/details/newlawofthought00joneuoft)
-- E. E. Constance Jones, [Elements of Logic as a Science of Propositions](https://archive.org/details/elementsoflogica00joneiala)
-- E. E. Constance Jones, [An Introduction to General Logic](https://archive.org/details/anintroductiont02jonegoog)
-- J. Peijnenburg and S. Verhaegh. 2023. [Analytic Women](https://aeon.co/essays/the-lost-women-of-early-analytic-philosophy)
+* [The Philosophy Tree: An Academic Genealogy of Philosophy](https://academictree.org/philosophy/index.php).
+* E. E. Constance Jones, [A New Law of Thought and Its Logical Bearings](http://www.archive.org/details/newlawofthought00joneuoft)
+* E. E. Constance Jones, [Elements of Logic as a Science of Propositions](https://archive.org/details/elementsoflogica00joneiala)
+* E. E. Constance Jones, [An Introduction to General Logic](https://archive.org/details/anintroductiont02jonegoog)
+* J. Peijnenburg and S. Verhaegh. 2023. [Analytic Women](https://aeon.co/essays/the-lost-women-of-early-analytic-philosophy)
 
 ## Related Entries
 

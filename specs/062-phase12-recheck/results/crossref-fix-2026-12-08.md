@@ -24,7 +24,10 @@
     `18thGerman-preKant` 保留原大小写；
   - `entry_slug_from_href` / `entry_slug_from_absolute` 归一 slug，并排除 `assets`；
   - SEP 条目链接本地化时保留 `#anchor`（修复 `#KolmCompRand`／`#HaltProbEnts`／
-    `#ShorAlgo` 被丢弃）；notes.html 分支原已存在，表格转 Markdown 后 `[^note-N]` 生效。
+    `#ShorAlgo` 被丢弃）；notes.html 分支原已存在，表格转 Markdown 后 `[^note-N]` 生效；
+  - normalize 模式：含 `notes.html#` 的表格不保留 HTML（HTML 透传会让引用变成手写锚点，
+    Zola 认为脚注定义未被引用而丢弃）；空表头列补 `&nbsp;` 以满足 MD060
+    `aligned_delimiter`；`inline::fix_crossrefs` 在 normalize 后兜底透传 HTML 的 href。
 - 同步 `tools/yuanwen.py`（旧入口／parity）：`_link` 增相对/绝对 SEP 条目本地化与
   大小写归一；`fix_crossrefs()` 兜底表格 notes 锚点、缺字母目录、Related 段本地化、
   本地链接大小写校正（幂等）。
@@ -33,13 +36,15 @@
 ## 重转与验证
 
 ```sh
-# 正式流程（Rust）
-sep-core/target/debug/sep.exe convert entry <slug> --write --root .
+# 正式流程（Rust，normalize 归一并过 en lint）
+sep-core/target/debug/sep.exe convert entry <slug> --write --normalize --root .
 # 旧入口／parity（Python）
 python tools/yuanwen.py <slug>...
 python tools/tests/test_yuanwen.py            # 88 tests OK
-cargo test --lib yuanwen::inline              # 9 passed
+cargo test --lib yuanwen::                    # 68 passed
 python tools/check_yuanwen_fidelity.py --slug <each>   # issue_total 0 ×3
+bun x markdownlint-cli2@0.24.2 --config .markdownlint-cli2.jsonc \
+  --no-globs "en/**/*.md"                     # 2421 files, 0 issues
 ```
 
 站点重建（builder → zola）后 `tools/linkcheck.py public`：

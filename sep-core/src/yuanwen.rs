@@ -755,6 +755,8 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
     if normalize_md {
         md = normalize::normalize_markdown(&md);
     }
+    // normalize 保留的 HTML 表格不经过行内链接分支；统一兜底修正。
+    md = inline::fix_crossrefs(&md);
     missing_links.extend(missing_entry_links(&md, root));
     missing_links.sort();
     missing_links.dedup();

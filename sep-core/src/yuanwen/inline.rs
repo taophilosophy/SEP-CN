@@ -595,11 +595,11 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         let safe = text.replace('[', "\x17A").replace(']', "\x17B");
         // 锚点随链接保留（上游 #KolmCompRand／#HaltProbEnts 等）；只替换路径。
         let mut url = local_entry_link(&target);
-        if let Some((_, anchor)) = href.split_once('#') {
-            if !anchor.is_empty() {
-                url.push('#');
-                url.push_str(anchor);
-            }
+        if let Some((_, anchor)) = href.split_once('#')
+            && !anchor.is_empty()
+        {
+            url.push('#');
+            url.push_str(anchor);
         }
         return format!("[{safe}]({url})");
     }
@@ -622,6 +622,79 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         return format!("[{text}]({h})");
     }
     text
+}
+
+/// 透传 HTML 表格与残留链接的兜底修正（normalize 模式用；幂等）。
+///
+/// normalize 会把特殊表格保留为原始 HTML，表格里的 `<a href>` 不经过
+/// `link_replace`；这里对最终 md 统一处理：
+/// - `href="notes.html#note-N"` → `href="#fn-note-N"`（同名脚注定义存在时）；
+/// - `href="../<slug>/"` / `]( ../<slug>/ )` → `../<letter>/<slug>.md`；
+/// - `href="../<letter>/<Name>.md"` 首字母大写按 `normalize_entry_slug` 归一。
+pub fn fix_crossrefs(md: &str) -> String {
+    static HREF_NOTES: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"href="notes\.html#(note-[A-Za-z0-9_-]+)""#).unwrap()
+    });
+    static MD_NOTES: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap()
+    });
+    static HREF_REL: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"href="\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^"]*)?""#).unwrap()
+    });
+    static MD_REL: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"\]\(\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^)]*)?\)").unwrap()
+    });
+    static HREF_CASE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r#"href="\.\./([A-Za-z0-9])/([A-Za-z0-9._-]+\.md)""#).unwrap()
+    });
+
+    let has_note = |ref_: &str| md.contains(&format!("[^{ref_}]:"));
+    let out = HREF_NOTES.replace_all(md, |caps: &regex::Captures<'_>| {
+        let r = &caps[1];
+        if has_note(r) {
+            format!("href=\"#fn-{r}\"")
+        } else {
+            caps[0].to_string()
+        }
+    });
+    let out = MD_NOTES.replace_all(&out, |caps: &regex::Captures<'_>| {
+        let r = &caps[1];
+        if has_note(r) {
+            format!("](#fn-{r})")
+        } else {
+            caps[0].to_string()
+        }
+    });
+    let out = HREF_REL.replace_all(&out, |caps: &regex::Captures<'_>| {
+        let raw = &caps[1];
+        if raw == "assets" {
+            return caps[0].to_string();
+        }
+        let slug = normalize_entry_slug(raw);
+        let anchor = caps.get(2).map_or("", |m| m.as_str());
+        format!("href=\"../{}/{slug}.md{anchor}\"", entry_letter(&slug))
+    });
+    let out = MD_REL.replace_all(&out, |caps: &regex::Captures<'_>| {
+        let raw = &caps[1];
+        if raw == "assets" {
+            return caps[0].to_string();
+        }
+        let slug = normalize_entry_slug(raw);
+        let anchor = caps.get(2).map_or("", |m| m.as_str());
+        format!("](../{}/{slug}.md{anchor})", entry_letter(&slug))
+    });
+    HREF_CASE.replace_all(&out, |caps: &regex::Captures<'_>| {
+        let letter = &caps[1];
+        let name = &caps[2];
+        let stem = name.trim_end_matches(".md");
+        let fixed = normalize_entry_slug(stem);
+        if fixed == stem {
+            caps[0].to_string()
+        } else {
+            format!("href=\"../{letter}/{fixed}.md\"")
+        }
+    })
+    .to_string()
 }
 
 fn img_replace(tag: &str, slug: Option<&str>) -> String {

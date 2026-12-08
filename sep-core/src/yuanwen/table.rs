@@ -176,6 +176,13 @@ fn ragged_header(inner: &str) -> bool {
 }
 
 fn special_table_html(inner: &str, slug: Option<&str>) -> Option<String> {
+    // 含 notes.html# 脚注引用的表格必须走 Markdown 管道表：HTML 透传会把
+    // 引用变成手写锚点，Zola 认为脚注定义未被引用而丢弃（#fn-note-N 悬空，
+    // buddhism-tiantai 判例）。Markdown 表格里的 [^note-N] 才能让 Zola
+    // 生成定义 id；normalize 负责管道对齐。
+    if inner.to_ascii_lowercase().contains("notes.html#") {
+        return None;
+    }
     let low = inner.to_ascii_lowercase();
     let nested = low.matches("<table").count() > 1;
     // 空表头（Academic Tools 图标列、矩阵交叉表）无法满足 aligned_delimiter
@@ -246,6 +253,17 @@ pub fn table_to_md(inner: &str, slug: Option<&str>) -> String {
     for r in &mut rows {
         while r.len() < width {
             r.push(" ".to_string());
+        }
+    }
+    if special_tables_html()
+        && let Some(head) = rows.first_mut()
+    {
+        // 空表头列无法满足 aligned_delimiter（表头宽 0、分隔行至少 1 dash）；
+        // normalize 模式补 &nbsp;，让列宽可计算、MD060 可对齐。
+        for cell in head.iter_mut() {
+            if cell.trim().is_empty() {
+                *cell = "&nbsp;".to_string();
+            }
         }
     }
     let mut lines: Vec<String> = rows.iter().map(|r| format!("| {} |", r.join(" | "))).collect();
