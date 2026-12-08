@@ -90,7 +90,7 @@ class TestInline(unittest.TestCase):
         out = inline_to_md('<a href="basic.html">Supp</a>', slug="q")
         self.assertEqual(out, "[Supp](q.basic.md)")
         out = inline_to_md('<a href="../other/">o</a>')
-        self.assertEqual(out, "o")
+        self.assertEqual(out, "[o](../o/other.md)")
 
     def test_em_with_trailing_star_escaped(self):
         # *W** / *L***，斜体不闭合、末星被吃（40 词条 183 处）

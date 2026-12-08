@@ -530,14 +530,24 @@ fn valid_entry_slug(slug: &str) -> bool {
     !slug.is_empty() && slug.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
 }
 
+fn normalize_entry_slug(slug: &str) -> String {
+    // SEP 旧 URL 大小写不敏感；本地 en/ 主条目名实测全小写开头（0 个大写开头）。
+    // 首字母大写时整体转小写（Langer/Moore/Psychologism 判例）；数字开头的
+    // 18thGerman-preKant 保留原大小写。
+    match slug.chars().next() {
+        Some(c) if c.is_ascii_uppercase() => slug.to_ascii_lowercase(),
+        _ => slug.to_string(),
+    }
+}
+
 fn entry_slug_from_href(href: &str) -> Option<String> {
     let no_frag = href.split('#').next().unwrap_or(href);
     let path = no_frag.trim_end_matches('/');
     let rel = path.strip_prefix("../")?;
-    if rel.contains('/') || !valid_entry_slug(rel) {
+    if rel.contains('/') || rel == "assets" || !valid_entry_slug(rel) {
         return None;
     }
-    Some(rel.to_string())
+    Some(normalize_entry_slug(rel))
 }
 
 fn entry_slug_from_absolute(href: &str) -> Option<String> {
@@ -547,10 +557,10 @@ fn entry_slug_from_absolute(href: &str) -> Option<String> {
     }
     let pos = no_frag.find("/entries/")?;
     let slug = no_frag[pos + "/entries/".len()..].trim_end_matches('/');
-    if !valid_entry_slug(slug) {
+    if slug == "assets" || !valid_entry_slug(slug) {
         return None;
     }
-    Some(slug.to_string())
+    Some(normalize_entry_slug(slug))
 }
 
 fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
@@ -583,7 +593,15 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         // 否则 Markdown 在第一个 ] 处断链。用占位符避开后续 esc_lit 的反斜杠加倍，
         // 在 inline_to_md 末尾还原为 \[ / \]。
         let safe = text.replace('[', "\x17A").replace(']', "\x17B");
-        return format!("[{safe}]({})", local_entry_link(&target));
+        // 锚点随链接保留（上游 #KolmCompRand／#HaltProbEnts 等）；只替换路径。
+        let mut url = local_entry_link(&target);
+        if let Some((_, anchor)) = href.split_once('#') {
+            if !anchor.is_empty() {
+                url.push('#');
+                url.push_str(anchor);
+            }
+        }
+        return format!("[{safe}]({url})");
     }
     if let Some(slug) = slug
         && IMG_HTML_HREF_RE.is_match(&href)

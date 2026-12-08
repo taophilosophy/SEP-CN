@@ -39,7 +39,7 @@ While Lotze’s solution to the problem of predication will strike contemporary 
 
 ### 2.2 Identity Propositions and Significant Assertion
 
-The distinction between the intension (or connotation) and extension (or denotation) of names, which traces back to the [Port Royal Logic](https://plato.stanford.edu/entries/port-royal-logic/), was widely acknowledged by nineteenth century logicians. The distinction was applied, as a rule, to general names, not proper names. With regard to proper names, logicians generally sided with John Stuart Mill in holding that they lack connotation. Keynes, for example, maintained that proper names are “non-connotative”—that is, “their application is not determined by a conventionally assigned set of attributes” (Keynes 1906, 42; see also Bosanquet 1888, 48–9)[^keynes-1906][^bosanquet-1888]. As I will argue, Jones seems to have sided with these logicians.
+The distinction between the intension (or connotation) and extension (or denotation) of names, which traces back to the [Port Royal Logic](../p/port-royal-logic.md), was widely acknowledged by nineteenth century logicians. The distinction was applied, as a rule, to general names, not proper names. With regard to proper names, logicians generally sided with John Stuart Mill in holding that they lack connotation. Keynes, for example, maintained that proper names are “non-connotative”—that is, “their application is not determined by a conventionally assigned set of attributes” (Keynes 1906, 42; see also Bosanquet 1888, 48–9)[^keynes-1906][^bosanquet-1888]. As I will argue, Jones seems to have sided with these logicians.
 
 Jones’s “New Law of Thought”—the law of significant assertion—incorporates the distinction as follows:
 

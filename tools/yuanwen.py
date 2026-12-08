@@ -644,6 +644,18 @@ def inline_to_md(html, slug=None):
         if re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9._-]*\.html', href) and slug:
             base = href[:-5]
             return '[%s](%s.%s.md)' % (text, slug, base)
+        if href.startswith(('https://plato.stanford.edu/', 'http://plato.stanford.edu/')):
+            m = re.search(r'/entries/([A-Za-z0-9][A-Za-z0-9_-]*)/?(?:#(.*))?$', href)
+            if m:
+                slug_link = m.group(1)
+                if slug_link != 'assets':
+                    slug_link = (slug_link.lower() if slug_link[:1].isupper()
+                                 else slug_link)
+                    letter = (slug_link[0].lower()
+                              if slug_link[:1].isalpha() else '1')
+                    anchor = '#' + m.group(2) if m.group(2) else ''
+                    return '[%s](../%s/%s.md%s)' % (
+                        text, letter, slug_link, anchor)
         if href.startswith(('http:', 'https:')):
             # URL 内**不平衡**圆括号（pufendorf 判例：`…dateiformat=1%27)`，
             # 全库 1 处）在 md 链接语法里会被提前闭合，余下的 `)` 变正文
@@ -660,11 +672,15 @@ def inline_to_md(html, slug=None):
         # 按 ADR-0122 写本地路径，只统计不回退外链）。
         rel = re.match(r'^\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#.*)?$', href)
         if rel:
-            slug_link = rel.group(1).lower()
-            anchor = rel.group(2) or ''
-            hit = _en_index().get(slug_link)
-            if hit:
-                return '[%s](../%s/%s.md%s)' % (text, hit[0], hit[1], anchor)
+            slug_link = rel.group(1)
+            if slug_link == 'assets':
+                return text
+            slug_link = (slug_link.lower() if slug_link[:1].isupper()
+                         else slug_link)
+            letter = (slug_link[0].lower()
+                      if slug_link[:1].isalpha() else '1')
+            return '[%s](../%s/%s.md%s)' % (
+                text, letter, slug_link, rel.group(2) or '')
         return text
 
     s = re.sub(r'<a\b[^>]*href="(?P<href>[^"]*)"[^>]*>(?P<t>.*?)</a>',

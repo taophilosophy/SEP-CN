@@ -17,21 +17,28 @@
 ## 落点（转换器；补丁池不适用）
 
 - 补丁池 C2 准入只允许空白差或标记差；`../logic/`→`../l/logic.md`、
-  `notes.html#note-1`→`#fn-note-1`、`Langer.md`→`langer.md` 都是链接目标变更，不能入池。
-- `tools/yuanwen.py`：
-  - `_link` 增 SEP 相对条目分支：`../<slug>/` → `../<letter>/<slug>.md`，
-    仅当本地有该主条目（未收录保留旧行为，不制造死链）；锚点保留。
-  - `fix_crossrefs()` 在 `restore_cross_block_math` 后统一执行（幂等）：
-    表格 `notes.html#note-N` → `#fn-note-N`（仅同名脚注定义存在）、
-    正文缺字母目录、Related Entries 段本地化（含缺失项按 ADR-0122 写本地路径）、
-    本地链接大小写按实际文件名校正。
+  `notes.html#note-1`→`#fn-note-1`、`Langer.md`→`langer.md` 都是链接目标/大小写变更，不能入池。
+- 正式流程 `sep convert entry`（Rust，`sep-core/src/yuanwen/inline.rs`）：
+  - `normalize_entry_slug`：SEP 旧 URL 大小写不敏感；本地主条目实测 0 个大写开头，
+    首字母大写整体小写（Langer/Moore/Psychologism 判例），数字开头
+    `18thGerman-preKant` 保留原大小写；
+  - `entry_slug_from_href` / `entry_slug_from_absolute` 归一 slug，并排除 `assets`；
+  - SEP 条目链接本地化时保留 `#anchor`（修复 `#KolmCompRand`／`#HaltProbEnts`／
+    `#ShorAlgo` 被丢弃）；notes.html 分支原已存在，表格转 Markdown 后 `[^note-N]` 生效。
+- 同步 `tools/yuanwen.py`（旧入口／parity）：`_link` 增相对/绝对 SEP 条目本地化与
+  大小写归一；`fix_crossrefs()` 兜底表格 notes 锚点、缺字母目录、Related 段本地化、
+  本地链接大小写校正（幂等）。
 - `html/` 零改动；`en/` 由重转生成，未手改。
 
 ## 重转与验证
 
 ```sh
-python tools/yuanwen.py computational-complexity emily-elizabeth-constance-jones buddhism-tiantai
+# 正式流程（Rust）
+sep-core/target/debug/sep.exe convert entry <slug> --write --root .
+# 旧入口／parity（Python）
+python tools/yuanwen.py <slug>...
 python tools/tests/test_yuanwen.py            # 88 tests OK
+cargo test --lib yuanwen::inline              # 9 passed
 python tools/check_yuanwen_fidelity.py --slug <each>   # issue_total 0 ×3
 ```
 
@@ -40,5 +47,5 @@ python tools/check_yuanwen_fidelity.py --slug <each>   # issue_total 0 ×3
 - 修复前：`broken=75`（目标不存在 71 + 锚点不存在 4）；
 - 修复后：`broken=17`（目标不存在 0 + 锚点不存在 17）。
 
-残留：`computational-complexity` 的 `#PosWorSem`/`#ModAxiConFra` 等 17 条锚点不存在，
-属锚点映射/标题 id 范畴，按用户裁定交其他会话处理。
+残留：`#KolmCompRand`、`#PosWorSem`、`#ModAxiConFra` 等 17 条锚点不存在，
+属上游锚点与本地标题 id 映射范畴，按用户裁定交其他会话处理。

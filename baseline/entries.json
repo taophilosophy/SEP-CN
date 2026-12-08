@@ -25470,8 +25470,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/computational-complexity.md",
-        "sha256": "c77ffd7476ca6934ce76e0d65562f522982c8aabe6b436952c43a3ef9685f0a6",
+        "sha256": "5e41afc1584682273c629041876acaf657c16cd7067374818015765fc6add774",
         "source_sha256": "5214e462c9887ac6453ce510f73b468850bc9f584b0caa6e508f382d6a0d64d0",
+        "converted_at": "2026-12-08T03:17:45Z",
         "cite_markers": 286,
         "cite_defs": 209,
         "supplements": [],
@@ -25481,8 +25482,7 @@
           "en/assets/computational-complexity/fig3.png",
           "en/assets/computational-complexity/fig4.png"
         ],
-        "notes": 56,
-        "converted_at": "2026-12-08T02:22:11Z"
+        "notes": 66
       }
     },
     {
@@ -41600,14 +41600,14 @@
       "missing": [],
       "yuanwen": {
         "md": "en/e/emily-elizabeth-constance-jones.md",
-        "sha256": "ef6d91680755fabfc411e5bdc422ea3424817060ad2e3d5662d35e4423335358",
+        "sha256": "0968a94b03f8e04323010ff98339e396dc1870173c53bbdb8b0c8440bc6a7de3",
         "source_sha256": "4040dc093b4c72f42a474a736ee257d22590bdeafeb7f8765a3eb9ae0e6a0566",
+        "converted_at": "2026-12-08T03:10:59Z",
         "cite_markers": 59,
         "cite_defs": 115,
         "supplements": [],
         "images": [],
-        "notes": 3,
-        "converted_at": "2026-12-08T02:22:11Z"
+        "notes": 3
       }
     },
     {
@@ -155516,5 +155516,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T02:22:12Z"
+  "updated_at": "2026-12-08T03:17:45Z"
 }
