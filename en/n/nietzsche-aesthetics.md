@@ -298,7 +298,7 @@ Where helpful for locating a particular passage, references have also been given
 
 ## Related Entries
 
-[aesthetics: 19th Century Romantic](../a/aesthetics-19th-romantic.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | art and ethical value | [Kant, Immanuel](../k/kant.md) | [music: history of western philosophy of, since 1800](../h/hist-westphilmusic-since-1800.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [paradox of tragedy](../p/paradox-of-tragedy.md) | [Plato](../p/plato.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schiller, Friedrich](../s/schiller.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md)
+[aesthetics: 19th Century Romantic](../a/aesthetics-19th-romantic.md) | [aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [Aristotle, General Topics: aesthetics](../a/aristotle-aesthetics.md) | [art and ethical value](../a/art-ethical-value.md) | [Kant, Immanuel](../k/kant.md) | [music: history of western philosophy of, since 1800](../h/hist-westphilmusic-since-1800.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [paradox of tragedy](../p/paradox-of-tragedy.md) | [Plato](../p/plato.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schiller, Friedrich](../s/schiller.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Schopenhauer, Arthur: aesthetics](../s/schopenhauer-aesthetics.md)
 
 [^sämtliche-1975]: *Sämtliche Briefe: kritische Studienausgabe*, edited by Giorgio Colli and Mazzino Montinari. Berlin: Walter de Gruyter, 1975–84.
 

@@ -53,9 +53,9 @@ In cases where such statements are provable in the system Skolem describes, the 
 Statements like (\\ref{funassert}) would later be referred to by Hilbert & Bernays (1934) (who provided the first textbook treatment of recursion) as *verifiable* in the sense that their individual instances can be verified computationally by replacing variables with concrete numerals. This is accomplished by what Skolem referred to as the “recursive mode of thought”. The sense of this phrase is clarified by the following properties of the system he describes:
 
 1. the natural numbers are taken as basic objects together with the successor function $x + 1$;
-2. it is assumed that descriptive functions proven to be equal may be substituted for one another in other expressions;
-3. all definitions of functions and relations on natural numbers are given by recursion;
-4. functional assertions such as (\\ref{funassert}) must be proven by induction.
+1. it is assumed that descriptive functions proven to be equal may be substituted for one another in other expressions;
+1. all definitions of functions and relations on natural numbers are given by recursion;
+1. functional assertions such as (\\ref{funassert}) must be proven by induction.
 
 Taking these principles as a foundation, Skolem showed how to obtain recursive definitions of the *predecessor* and *subtraction* functions, the *less than*, *divisibility*, and *primality* relations, *greatest common divisors*, *least common multiples*, and *bounded sums and products* which are similar to those given in Section 2.1.2 below.
 
@@ -103,7 +103,7 @@ The foregoing definition appears in Gödel’s well-known (1931) paper “On for
 
 System $\mathsf{P}$ is obtained from that of Whitehead and Russell’s *Principia Mathematica* (1910–1913) by omitting the ramification of types, taking the natural numbers as the lowest type, and adding for them the second-order Peano axioms. It is hence a fixed formal system with finitely many non-logical axioms sufficient for the development of elementary number theory.[^note-7] Recall also that an arithmetical system is said to be *ω*-*consistent* if it does not prove both $\exists x \varphi(x)$ and $\neg \varphi(\overline{n})$ for each natural number $n \in \mathbb{N}$ (where $\overline{n} =_{\mathrm{df}} s(s(\ldots s(0)))$ *n*-times) and that *ω*-consistency implies *simple consistency* (i.e., the non-derivability of a formula and its negation).
 
-The incompleteness theorem which Gödel proved states that if $\mathsf{P}$ is ω-consistent, then there exists a formula $G_{\mathsf{P}}$ which is *undecidable in* $\mathsf{P}$—i.e., neither provable nor refutable from its axioms. In order to obtain such a formula, Gödel first demonstrated how it is possible to express various syntactic and metatheoretic properties of $\mathsf{P}$-formulas and proofs as primitive recursive relations via a technique which has come to be known as the *arithmetization of syntax* (see the entry on [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md)). Second, he showed that for every primitive recursive relation $R(x_1,\ldots,x_k)$ there exists a “class sign” (i.e., formula) $\varphi_R(x_1,\ldots,x_n)$ of $\mathsf{P}$ such that the fact that $R(x_1,\ldots,x_n)$ holds of (or does not hold of) a given tuple of numbers $n_1,\ldots,n_k$ is mirrored by the provability (or refutability) in $\mathsf{P}$ of the corresponding instance of $\varphi_R(x_1,\ldots,x_n)$ when the formal numeral $\overline{n} = s(s(\ldots s(0)))$ (*n*-times) is substituted for $x_i$—i.e.,
+The incompleteness theorem which Gödel proved states that if $\mathsf{P}$ is ω-consistent, then there exists a formula $G_{\mathsf{P}}$ which is *undecidable in* $\mathsf{P}$—i.e., neither provable nor refutable from its axioms. In order to obtain such a formula, Gödel first demonstrated how it is possible to express various syntactic and metatheoretic properties of $\mathsf{P}$-formulas and proofs as primitive recursive relations via a technique which has come to be known as the *arithmetization of syntax* (see the entry on [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md#AriForLan)). Second, he showed that for every primitive recursive relation $R(x_1,\ldots,x_k)$ there exists a “class sign” (i.e., formula) $\varphi_R(x_1,\ldots,x_n)$ of $\mathsf{P}$ such that the fact that $R(x_1,\ldots,x_n)$ holds of (or does not hold of) a given tuple of numbers $n_1,\ldots,n_k$ is mirrored by the provability (or refutability) in $\mathsf{P}$ of the corresponding instance of $\varphi_R(x_1,\ldots,x_n)$ when the formal numeral $\overline{n} = s(s(\ldots s(0)))$ (*n*-times) is substituted for $x_i$—i.e.,
 
 $$\begin{align} \label{rep} \text{i.}\quad & \text{if } R(n_1,\ldots,n_k), \text{ then } \mathsf{P} \vdash \varphi_R(\overline{n}_1,\ldots,\overline{n}_k) \\ \nonumber \text{ii.}\quad & \text{if } \neg R(n_1,\ldots,n_k), \text{ then } \mathsf{P} \vdash \neg \varphi_R(\overline{n}_1,\ldots,\overline{n}_k) \end{align}$$
 
@@ -123,14 +123,14 @@ $$\textrm{Prov}_{\mathsf{P}}(y) =_{\textrm{df}} \exists x \textrm{Prf}_{\mathsf{
 
 Gödel famously named the latter formula $\sc{bew}(x)$ (for *beweisbar*) as it can be understood to express that there exists a proof from the axioms of $\mathsf{P}$ of the formula with Gödel number $y$. But unlike the other formulas representing primitive recursive relations which figure in its definition, $\textrm{Prov}_{\mathsf{P}}(x)$ contains an unbounded existential quantifier. And thus as Gödel is careful to observe, there is no reason to expect that it defines a primitive recursive relation.
 
-It is, nonetheless, this formula which Gödel uses to construct a sentence which is undecidable in $\mathsf{P}$. This can be accomplished by the application of the so-called *Diagonal Lemma* (see [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md)) which states that for every formula $\varphi(x)$ of $\mathsf{P}$, there exists a sentence $\psi_{\varphi}$ such that
+It is, nonetheless, this formula which Gödel uses to construct a sentence which is undecidable in $\mathsf{P}$. This can be accomplished by the application of the so-called *Diagonal Lemma* (see [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md#DiaSelRef)) which states that for every formula $\varphi(x)$ of $\mathsf{P}$, there exists a sentence $\psi_{\varphi}$ such that
 
 $$\mathsf{P} \vdash \psi_{\varphi} \leftrightarrow \varphi(\overline{\ulcorner \psi_{\varphi} \urcorner})$$
 
 When applied to the formula $\neg \textrm{Prov}_{\mathsf{P}}(x)$, the Diagonal Lemma yields a sentence $G_{\mathsf{P}}$—i.e., the so-called *Gödel sentence for $\mathsf{P}$*—such that $\mathsf{P} \vdash G_P \leftrightarrow \neg \textrm{Prov}_{\mathsf{P}}(\ulcorner G_{\mathsf{P}} \urcorner)$. $G_{\mathsf{P}}$ is thus interpretable as “saying of itself” that it is unprovable in $\mathsf{P}$. Gödel showed that this formula has the following properties:
 
 1. if $\mathsf{P}$ is consistent, then $\mathsf{P} \not\vdash G_{\mathsf{P}}$;
-2. if $\mathsf{P}$ is ω-consistent, then $\mathsf{P} \not\vdash \neg G_{\mathsf{P}}$.
+1. if $\mathsf{P}$ is ω-consistent, then $\mathsf{P} \not\vdash \neg G_{\mathsf{P}}$.
 
 This constitutes what is now known as Gödel’s First Incompleteness Theorem.
 
@@ -231,9 +231,9 @@ Gödel introduced the term *general recursive* to describe a function defined in
 **Definition 1.1**
 
 1. The class of *numerals* is the smallest set containing 0 and closed under the successor function $x \mapsto s(x)$. We write $\overline{n}$ for the numeral $s(s(\ldots s(0)))$ *n*-times.
-2. The class of *terms* is the smallest set containing the numerals, *variables* $x_0,x_1, \ldots$ and closed under the operations $t \mapsto s(t)$ and $t_1,\ldots,t_n \mapsto \psi^n_i(t_1,\ldots,t_n)$ where $t,t_1,\ldots,t_n$ are terms and $\psi^n_i$ is a primitive *n*-ary functional symbol.
-3. If $t$ and $u$ are terms and $t$ is of the form $\psi^n_i(t_1,\ldots,t_n)$ where $t_1,\ldots,t_n$ do not contain any functional symbols other than $s$, then $t = u$ is an *equation*.
-4. A *system of equations* is a finite set of equations. $\mathcal{E}(\psi_1,\ldots,\psi_n,\vec{x})$ will be used to denote a system of equations containing basic functional symbols $\psi_1,\ldots,\psi_n$ and variables among $\vec{x} = x_1,\ldots, x_k$.
+1. The class of *terms* is the smallest set containing the numerals, *variables* $x_0,x_1, \ldots$ and closed under the operations $t \mapsto s(t)$ and $t_1,\ldots,t_n \mapsto \psi^n_i(t_1,\ldots,t_n)$ where $t,t_1,\ldots,t_n$ are terms and $\psi^n_i$ is a primitive *n*-ary functional symbol.
+1. If $t$ and $u$ are terms and $t$ is of the form $\psi^n_i(t_1,\ldots,t_n)$ where $t_1,\ldots,t_n$ do not contain any functional symbols other than $s$, then $t = u$ is an *equation*.
+1. A *system of equations* is a finite set of equations. $\mathcal{E}(\psi_1,\ldots,\psi_n,\vec{x})$ will be used to denote a system of equations containing basic functional symbols $\psi_1,\ldots,\psi_n$ and variables among $\vec{x} = x_1,\ldots, x_k$.
 
 Herbrand (1932)[^herbrand-1932] gave a semantic characterization of what it means for a number theoretic function $f$ to be defined by a system of equations $\mathcal{E}(\psi_1,\ldots,\psi_n,\vec{x})$ by requiring both that there is a solution to the system and that $f$ coincides with the function determined as $\psi_1$ for every solution. He also suggested that this fact should be proved intuitionistically, which might in turn be thought to yield an effective procedure for computing the values of $f$.[^note-13] He did not, however, specify a formal system in which such a proof should be carried out. And thus Gödel suggested (essentially) the following syntactic replacement for Herbrand’s definition:
 
@@ -271,7 +271,7 @@ Church’s Thesis corresponds to the claim that the class of functions which are
 
 $f:\mathbb{N}^k \rightarrow \mathbb{N}$ is effectively computable if and only if $f \in \textbf{GR}$.
 
-There is some historical variation in how authors have glossed the notion of an effectively computable function which CT purports to analyze. (For more on this point, see the entries on [Church’s Thesis](../c/church-turing.md) and [Computational Complexity Theory](../c/computational-complexity.md).) Nonetheless there is general agreement that this notion approximates that of a function computed by an algorithm and also that a proper understanding of the thesis requires that this latter notion must be understood informally. [^note-14]
+There is some historical variation in how authors have glossed the notion of an effectively computable function which CT purports to analyze. (For more on this point, see the entries on [Church’s Thesis](../c/church-turing.md) and [Computational Complexity Theory](../c/computational-complexity.md#OriComThe).) Nonetheless there is general agreement that this notion approximates that of a function computed by an algorithm and also that a proper understanding of the thesis requires that this latter notion must be understood informally. [^note-14]
 
 On this understanding it may appear that Gödel already proposed a version of Church’s Thesis in 1934. However, he did not immediately endorse it upon its first explicit articulation by Church.[^note-15] And since the surrounding history is complex it will be useful to record the following observations as a prelude to Sections 2 and 3.[^note-16]
 
@@ -281,11 +281,11 @@ A natural conjecture was thus that lambda-definability coincided extensionally w
 
 Church’s Thesis underlies contemporary computability theory in the sense that it justifies the assumption that by studying computability relative to a *single* formalism (such as **GR** or $\mathbf{L}$) we are thereby providing a *general* account of which functions in extension can and cannot be effectively computed in principle by an algorithm. In light of this, it will be useful to catalog some additional evidence for Church’s Thesis in the form of the equivalence of **GR** with several other computational formalisms presented in the Stanford Encyclopedia:
 
-1. Let $\mathsf{T}$ be a consistent, computably axiomatizable theory extending $\mathsf{Q}$ (i.e., Robinson arithmetic). Then the class of functions $\mathbf{F}_{\mathsf{T}}$ which is representable in $\mathsf{T}$ in the sense of (\\ref{repfun}) above (with $\mathsf{T}$ replacing $\mathsf{P}$) is such that $\mathbf{F}_{\mathsf{T}} = \textbf{GR}$. (See [representability in the entry on Gödel’s incompleteness theorems](../g/goedel-incompleteness.md) and Odifreddi (1989: ch. I.3).)
-2. The class **REC** consisting of the total functions which are members of the class of *partial recursive functions* (formed by closing the class **PR** under the unbounded minimization operation) is such that $\textbf{REC} = \textbf{GR}$. (See Section 2.2.1 and Odifreddi [1989: ch. I.2].)
-3. The class **CL** of functions representable in [*Combinatory Logic*](../l/logic-combinatory.md) (a formal system related to the lambda calculus) is such that $\textbf{CL} = \textbf{GR}.$ (See [computable functions and arithmetic in the entry on combinatory logic](../l/logic-combinatory.md) and Bimbó [2012: ch. 5.3].)
-4. The class $\mathbf{T}$ of functions computable by a [*Turing machine*](../t/turing-machine.md) (under several variants of its definition) is such that $\mathbf{T} = \textbf{GR}$. (See [alternative historical models of computability in the entry on Turing machines](../t/turing-machine.md) and Odifreddi [1989: ch. I.4].)
-5. The class $\mathbf{U}$ of functions computable by *Unlimited Register Machines* introduced by Shepherdson & Sturgis (1963) is such that $\mathbf{U} = \textbf{GR}$. (See Cutland [1980: ch. 1–3] and Cooper [2004: ch. 2].)
+1. Let $\mathsf{T}$ be a consistent, computably axiomatizable theory extending $\mathsf{Q}$ (i.e., Robinson arithmetic). Then the class of functions $\mathbf{F}_{\mathsf{T}}$ which is representable in $\mathsf{T}$ in the sense of (\\ref{repfun}) above (with $\mathsf{T}$ replacing $\mathsf{P}$) is such that $\mathbf{F}_{\mathsf{T}} = \textbf{GR}$. (See [representability in the entry on Gödel’s incompleteness theorems](../g/goedel-incompleteness.md#Rep) and Odifreddi (1989: ch. I.3).)
+1. The class **REC** consisting of the total functions which are members of the class of *partial recursive functions* (formed by closing the class **PR** under the unbounded minimization operation) is such that $\textbf{REC} = \textbf{GR}$. (See Section 2.2.1 and Odifreddi [1989: ch. I.2].)
+1. The class **CL** of functions representable in [*Combinatory Logic*](../l/logic-combinatory.md) (a formal system related to the lambda calculus) is such that $\textbf{CL} = \textbf{GR}.$ (See [computable functions and arithmetic in the entry on combinatory logic](../l/logic-combinatory.md#CompFuncArit) and Bimbó [2012: ch. 5.3].)
+1. The class $\mathbf{T}$ of functions computable by a [*Turing machine*](../t/turing-machine.md) (under several variants of its definition) is such that $\mathbf{T} = \textbf{GR}$. (See [alternative historical models of computability in the entry on Turing machines](../t/turing-machine.md#AlteHistModeComp) and Odifreddi [1989: ch. I.4].)
+1. The class $\mathbf{U}$ of functions computable by *Unlimited Register Machines* introduced by Shepherdson & Sturgis (1963) is such that $\mathbf{U} = \textbf{GR}$. (See Cutland [1980: ch. 1–3] and Cooper [2004: ch. 2].)
 
 Equivalence results of these forms testify to the mathematical robustness of the class **GR** and thereby also to that of the informal notion of effective computability itself. As we have seen, Gödel was originally led to the formulation of general recursiveness by attempting to analyze the background notion of recursive definition as a model of effective computation as inspired by the foundational developments of the late nineteenth and early twentieth centuries.[^note-18] Further discussion of how the work of Church, Turing, and Post can be seen as providing independently motivated analyses of computability which also support Church’s Thesis can be found in Gandy (1980)[^gandy-1980] and Sieg (1994, 1997, 2009)[^sieg-1994][^sieg-1997][^sieg-2009].
 
@@ -295,13 +295,13 @@ In addition to the goal of widening the scope of Gödel’s Incompleteness Theor
 
 > The *Entscheidungsproblem* is solved if one knows a procedure, which permits the decision of the universality [i.e., validity] or satisfiability of a given logical expression by finitely many operations. The solution of the problem of decision is of fundamental importance to the theory of all domains whose propositions can be logically described using finitely many axioms. (Hilbert & Ackermann 1928: 73)[^hilbert-1928][^hilbert-1928-2][^note-20]
 
-This passage illustrates another sense in which the question of the decidability of logical derivability is connected to the concerns which had initiated Hilbert’s study of metamathematics. For note that if *Γ* is a *finite* set of axioms $\{\gamma_1,\ldots,\gamma_k\}$, then the question of whether *ψ* is a logical consequence of *Γ* is equivalent to whether the sentence $\varphi=_{\textrm{df}} (\gamma_1 \wedge \ldots \wedge \gamma_k) \rightarrow \psi$ is logically valid. By [Gödel’s Completeness Theorem (see the entry on Gödel)](../g/goedel.md) for first-order logic, this is equivalent to the derivability of *φ* from Hilbert & Ackermann’s axiomatization of first-order logic. A positive answer to the *Entscheidungsproblem* could thus be interpreted as showing that it is possible to mechanize the search for proofs in mathematics in the sense of allowing us to algorithmically determine if a formula expressing an open question (e.g., the Riemann Hypothesis) is a logical consequence of a suitably powerful finitely axiomatized theory (e.g., Gödel-Bernays set theory).
+This passage illustrates another sense in which the question of the decidability of logical derivability is connected to the concerns which had initiated Hilbert’s study of metamathematics. For note that if *Γ* is a *finite* set of axioms $\{\gamma_1,\ldots,\gamma_k\}$, then the question of whether *ψ* is a logical consequence of *Γ* is equivalent to whether the sentence $\varphi=_{\textrm{df}} (\gamma_1 \wedge \ldots \wedge \gamma_k) \rightarrow \psi$ is logically valid. By [Gödel’s Completeness Theorem (see the entry on Gödel)](../g/goedel.md#ComThe) for first-order logic, this is equivalent to the derivability of *φ* from Hilbert & Ackermann’s axiomatization of first-order logic. A positive answer to the *Entscheidungsproblem* could thus be interpreted as showing that it is possible to mechanize the search for proofs in mathematics in the sense of allowing us to algorithmically determine if a formula expressing an open question (e.g., the Riemann Hypothesis) is a logical consequence of a suitably powerful finitely axiomatized theory (e.g., Gödel-Bernays set theory).
 
 In addition to analyzing the notion of effective computability itself, the mathematical goal of both Turing (1937)[^turing-1937] and Church (1936a,b) was to provide a mathematically precise *negative* answer to the *Entscheidungsproblem*. The answers which they provided can be understood as proceeding in three phases:
 
 1. Via the method of the *arithmetization of syntax* described in Section 1.3 Turing and Church showed how the *Entscheidungsproblem* could be associated with a set of natural numbers $V$.
-2. They then showed mathematically that $V$ is not *decidable*—i.e., its characteristic function is not computable in the formal sense, respectively relative to the models $\mathbf{T}$ or $\mathbf{L}$.
-3. They finally offered further arguments to the effect that these models subsume all effective computable functions thus suggesting the function is not computable in the informal sense either.
+1. They then showed mathematically that $V$ is not *decidable*—i.e., its characteristic function is not computable in the formal sense, respectively relative to the models $\mathbf{T}$ or $\mathbf{L}$.
+1. They finally offered further arguments to the effect that these models subsume all effective computable functions thus suggesting the function is not computable in the informal sense either.
 
 The first of these steps can be undertaken by defining
 
@@ -312,10 +312,10 @@ where $\ulcorner \cdot \urcorner$ is a Gödel numbering of the language of *φ* 
 **Proposition 1.1:** The characteristic functions of the following sets are not computable with respect to the relevant model:
 
 1. $\HP_T = \{\langle i,n \rangle : \text{the Turing machine \$T_i\$ halts on input \$n\$}\}$
-2. $\HP_L = \{\ulcorner M \urcorner : \text{the untyped \$\lambda\$-term \$M\$ has a normal form}\}$
-3. $\HP_{\textit{GR}} = \{\ulcorner \mathcal{E} \urcorner :$ the system of equations $\mathcal{E}$-term determines a general recursive function$\}$
+1. $\HP_L = \{\ulcorner M \urcorner : \text{the untyped \$\lambda\$-term \$M\$ has a normal form}\}$
+1. $\HP_{\textit{GR}} = \{\ulcorner \mathcal{E} \urcorner :$ the system of equations $\mathcal{E}$-term determines a general recursive function$\}$
 
-For instance, Part i of Proposition 1.1 shows that there is no Turing machine which outputs 1 if $T_i$ halts on $n$ and 0 otherwise. This is thus a formulation of Turing’s well-known [*unsolvability of the Halting Problem* (see the entry on Turing machines)](../t/turing-machine.md). Part ii and iii would also now be described as expressing that the sets $\HP_T,$ $\HP_L,$ and $\HP_{\textit{GR}}$ are all *undecidable*. By taking into account the equivalence results summarized in Section 1.6, Proposition 1.1 thus shows that membership in these sets cannot be decided relative to *any* of the models in question.
+For instance, Part i of Proposition 1.1 shows that there is no Turing machine which outputs 1 if $T_i$ halts on $n$ and 0 otherwise. This is thus a formulation of Turing’s well-known [*unsolvability of the Halting Problem* (see the entry on Turing machines)](../t/turing-machine.md#HaltProbEnts). Part ii and iii would also now be described as expressing that the sets $\HP_T,$ $\HP_L,$ and $\HP_{\textit{GR}}$ are all *undecidable*. By taking into account the equivalence results summarized in Section 1.6, Proposition 1.1 thus shows that membership in these sets cannot be decided relative to *any* of the models in question.
 
 On this basis, Turing (for $\mathbf{T}$) and Church (for $\mathbf{L}$ and **GR**) then proved the following:
 
@@ -690,8 +690,8 @@ it is easy to see that this function also cannot be primitive recursive. For if 
 On the other hand, there are intuitively effective procedures for computing each of these functions. For instance, in the case of $\delta(x)$ we can proceed as follows:
 
 1. use $x$ to construct the definition of $g_x(y)$;
-2. compute the value of $g_x(x)$ by performing the corresponding primitive recursive calculation;
-3. add 1 and halt.
+1. compute the value of $g_x(x)$ by performing the corresponding primitive recursive calculation;
+1. add 1 and halt.
 
 As with the definitions of *α* and $u_1$, the foregoing procedure is effective in the sense discussed in Section 1.6. But the corresponding function cannot be computed by a single primitive recursive definition in virtue of the uniformity in the variable $x$ at step ii. There is thus a natural motivation for seeking to expand the definition of the class **PR** so as to encompass such functions.
 
@@ -739,15 +739,15 @@ Since $\mu y R(\vec{x},y) \simeq \mu y \chi_{\neg R}(\vec{x},y)$, it is easy to 
 The complete details of the proof of Theorem 2.3 are involved. But the basic idea may be summarized as follows:
 
 1. Every partial recursive function $f(\vec{x})$ is defined by a term *τ* over the language $$\mathbf{0},s,\pi^i_j,\mathcal{Comp}^j_k,\mathcal{PrimRec}_k,\mathcal{Min}_k$$ in the manner which extends the notation scheme for partial recursive function introduced at the end of Section 2.1.1. By associating the atomic expressions of this language with natural numbers in the manner of Gödel numbering $\ulcorner \cdot \urcorner$ described in Section 1.3 and then employing the coding machinery described at the end of Section 2.1.2, it is then possible to associate *τ* with a natural number $\ulcorner \tau \urcorner = e$ which can serve as an index for $f(\vec{x})$.
-2. The definition of $T_k(e,\vec{n},s)$ can now be constructed by formalizing the following decision algorithm:
-3. on input $e,\vec{n},s$ construct a term *τ* defining $f(\vec{x})$ from $e$;
-4. understanding $s$ as a potential code for a sequence of intermediate computational steps similar to that exemplified by the calculation (\\ref{prcalc2}), check whether $s$ encodes one of the ways of carrying out the computation described by *τ* on input $\vec{n}$ for $\textit{len}(s)$;
-5. if so, accept—i.e., $T_k(e,\vec{n},s)$ holds—and if not reject—i.e., $\neg T_k(e,\vec{n},s)$ holds.
-6. By performing an unbounded search over codes of computation sequences in this manner, we achieve the dual purposes of both determining if the computation described by *τ* on input $\vec{n}$ halts after a finite number of steps and, if so, also finding a code $s$ of a computation sequence which witnesses this fact. [^note-22] The function $u(s)$ can then be defined by formalizing the operation which extracts the output of the computation from the last step $(s)_{\textit{len}(s)-1}$ of the sequence encoded by $s$. In the case that $T_k(e,\vec{n},s)$ holds, $u(s)$ will thus correspond to the value $f(\vec{n})$. Since the foregoing steps require only performing bounded search and checking the local combinatorial properties of finite sequences, it can additionally be shown that $T_k(e,\vec{n},s)$ and $u(x)$ are primitive recursive.
+1. The definition of $T_k(e,\vec{n},s)$ can now be constructed by formalizing the following decision algorithm:
+1. on input $e,\vec{n},s$ construct a term *τ* defining $f(\vec{x})$ from $e$;
+1. understanding $s$ as a potential code for a sequence of intermediate computational steps similar to that exemplified by the calculation (\\ref{prcalc2}), check whether $s$ encodes one of the ways of carrying out the computation described by *τ* on input $\vec{n}$ for $\textit{len}(s)$;
+1. if so, accept—i.e., $T_k(e,\vec{n},s)$ holds—and if not reject—i.e., $\neg T_k(e,\vec{n},s)$ holds.
+1. By performing an unbounded search over codes of computation sequences in this manner, we achieve the dual purposes of both determining if the computation described by *τ* on input $\vec{n}$ halts after a finite number of steps and, if so, also finding a code $s$ of a computation sequence which witnesses this fact. [^note-22] The function $u(s)$ can then be defined by formalizing the operation which extracts the output of the computation from the last step $(s)_{\textit{len}(s)-1}$ of the sequence encoded by $s$. In the case that $T_k(e,\vec{n},s)$ holds, $u(s)$ will thus correspond to the value $f(\vec{n})$. Since the foregoing steps require only performing bounded search and checking the local combinatorial properties of finite sequences, it can additionally be shown that $T_k(e,\vec{n},s)$ and $u(x)$ are primitive recursive.
 
 The techniques used in this proof can also be used to show that $\alpha(x,y)$, the universal *k*-ary primitive recursive evaluation function $u_k(i,\vec{x})$, and the modified diagonal function $\delta(x)$ are all recursive (despite the fact that we have seen above that they are *not* primitive recursive). For instance note that the coding of definitions of *k*-ary partial recursive functions described above also allows us to uniformly enumerate all primitive recursive functions $g_0(\vec{x}),g_1(\vec{x}),\ldots$ by considering the codes of terms not containing $\mathcal{Min}_k$. We can define in this manner a primitive recursive function $r(i)$ enumerating the indices for these functions such that we can obtain the universal function for *k*-ary primitive recursive function as $u_k(i,\vec{x}) = u(\mu s T_1(r(i),\vec{x},s)) = g_i(\vec{x})$. But note that since $g_i(\vec{x})$ is always defined, $u_1(i,\vec{x})$ is not only partial recursive but also total, and hence recursive.
 
-Taking into account the equivalences between models of computation summarized in Section 1.6, it is also possible to formulate a version of Theorem 2.3 for each of the models of computation mentioned there. For instance, in the case of the Turing Machine model $\mathbf{T}$, the analogous version of the Normal Form Theorem can be used to show that there is a single [*universal Turing machine* (see entry on Turing machines)](../t/turing-machine.md) $U$ such that every partial recursive function $f(\vec{x})$ corresponds to that computed by $U(e,\vec{x})$ for some $e \in \mathbb{N}$. Complete proofs of this sort were given by Turing (1937: sec. 6) for $\mathbf{T}$, by Kleene (1936a: sec. 2) for the general recursive functions **GR** (see also Kleene 1952: sec. 58)[^kleene-1952], by Shoenfield (1967: ch. 7.4) for the class $\mathbf{F}_{\mathsf{PA}}$ of functions representable in Peano Arithmetic, and by Cutland (1980: ch. 5) for the Unlimited Register Machine model $\mathbf{U}$.
+Taking into account the equivalences between models of computation summarized in Section 1.6, it is also possible to formulate a version of Theorem 2.3 for each of the models of computation mentioned there. For instance, in the case of the Turing Machine model $\mathbf{T}$, the analogous version of the Normal Form Theorem can be used to show that there is a single [*universal Turing machine* (see entry on Turing machines)](../t/turing-machine.md#TuriUnivMach) $U$ such that every partial recursive function $f(\vec{x})$ corresponds to that computed by $U(e,\vec{x})$ for some $e \in \mathbb{N}$. Complete proofs of this sort were given by Turing (1937: sec. 6) for $\mathbf{T}$, by Kleene (1936a: sec. 2) for the general recursive functions **GR** (see also Kleene 1952: sec. 58)[^kleene-1952], by Shoenfield (1967: ch. 7.4) for the class $\mathbf{F}_{\mathsf{PA}}$ of functions representable in Peano Arithmetic, and by Cutland (1980: ch. 5) for the Unlimited Register Machine model $\mathbf{U}$.
 
 ## 3. Computability Theory
 
@@ -800,7 +800,7 @@ $$\begin{align*} d(j) & = \phi_j(j) \\ & = \upsilon(j,j) + 1 \\ & = \phi_j(j) + 
 
 a contradiction. Comparing this situation with that described at the beginning of Section 2.2 we can see that the partial computable functions differ from the primitive recursive functions in admitting a universal function within the same class but at the same time giving up the requirement that the functions in the class must be total. In other words, while $\upsilon(i,x) \in \textbf{PartREC}$, the discussion in Section 2.2.2 shows that $u_1(i,\vec{x}) \in \textbf{REC} - \textbf{PR}$.
 
-Since it is easy to see how the minimization operation can be used to define partial functions, the foregoing observations are expected. What is more surprising is that there are mathematically well-defined *total* functions which are not computable. Building on the discussion of the *Entscheidungsproblem* in Section 1.7, the most famous example of such a function derives from the so-called [*Halting Problem* (see entry on Turing machines)](../t/turing-machine.md) for the Turing Machine model. This was originally formulated by Turing (1937)[^turing-1937] as follows:
+Since it is easy to see how the minimization operation can be used to define partial functions, the foregoing observations are expected. What is more surprising is that there are mathematically well-defined *total* functions which are not computable. Building on the discussion of the *Entscheidungsproblem* in Section 1.7, the most famous example of such a function derives from the so-called [*Halting Problem* (see entry on Turing machines)](../t/turing-machine.md#HaltProb) for the Turing Machine model. This was originally formulated by Turing (1937)[^turing-1937] as follows:
 
 Given an indexation of $T_0, T_1, \ldots$ of Turing machines, does machine $T_i$ halt on the input $n$?
 
@@ -823,7 +823,7 @@ $$\begin{aligned} g(x) = \begin{cases} 0 & \text{if } h(x,x) \darrow = 0 \\ \uar
 On the assumption that $h(x,y)$ is computable, $g(x)$ is partial computable since, e.g., it may be computed by a program which on input $x$ computes $h(x,x)$ and returns 0 just in case $h(x,x) = 0$ and otherwise goes into an infinite loop. It hence follows that $g(x) \simeq \phi_j(x)$ for some $j \in \mathbb{N}$. But now observe that one of the following two alternatives must hold: i) $g(j) \darrow$; or ii) $g(j)\uarrow$. We may thus reason by cases as follows:
 
 1. Suppose that $g(j) \darrow$. Then $h(j,j) = 0$ by definition of $g(x)$. Since $h(i,x)$ is the characteristic function of $\HP$, this means $\phi_j(j) \uarrow$. But then since $g(x) \simeq \phi_j(x)$, $g(j) \uarrow$, a contradiction.
-2. Suppose that $g(j) \uarrow$. Then $h(j,j) \neq 0$ by definition of $g(x)$. Since $h(x,y)$ is the characteristic function of $\HP$ (and hence total), the only other possibility is that $h(j,j) = 1$ which in turn implies that $\phi_j(j) \darrow$. But then since $g(x) \simeq \phi_j(x)$, $g(j) \darrow$, a contradiction. □
+1. Suppose that $g(j) \uarrow$. Then $h(j,j) \neq 0$ by definition of $g(x)$. Since $h(x,y)$ is the characteristic function of $\HP$ (and hence total), the only other possibility is that $h(j,j) = 1$ which in turn implies that $\phi_j(j) \darrow$. But then since $g(x) \simeq \phi_j(x)$, $g(j) \darrow$, a contradiction. □
 
 $h(x,y)$ thus provides an initial example of a mathematically well-defined total function which is not computable. Other non-computable functions can be defined by considering decision problems similar to $\HP$. Some well-known examples are as follows:
 
@@ -836,8 +836,8 @@ Suppose we let $k(x), z(x), \textit{tot}(x)$, and $\textit{fin}(x)$ be the chara
 For instance in the case of $k(x)$, we may argue as follows:
 
 1. define a function $g(x)$ which returns 0 if $k(x) = 0$ and which is undefined otherwise;
-2. as before, if $k(x)$ is assumed to be computable, then $g(x)$ is partial computable and there is hence an index $j$ such that $g(x) \simeq \phi_j(x)$;
-3. but now observe that $k(j) = 1$ iff $g(j) \uarrow$ iff $\phi_j(j) \uarrow$ iff $k(j) = 0$.
+1. as before, if $k(x)$ is assumed to be computable, then $g(x)$ is partial computable and there is hence an index $j$ such that $g(x) \simeq \phi_j(x)$;
+1. but now observe that $k(j) = 1$ iff $g(j) \uarrow$ iff $\phi_j(j) \uarrow$ iff $k(j) = 0$.
 
 As this is again a contradictory situation, we may conclude that $k(x)$ is not computable.
 
@@ -862,7 +862,7 @@ $$\begin{align*} k(x) = 0 & \Leftrightarrow f(x,y) \simeq \phi_b(y) \\ & \Leftri
 It hence follows that the value of $k(x)$ may be computed by applying the following algorithm:
 
 1. on input $x$, calculate the value of $s^2_1(c,x)$ (whose computability follows from the *s-m-n* Theorem);
-2. calculate the value of $\chi_I(s^2_1(c,x))$ (which may be accomplished since we have assumed that $\chi_I(x)$ is computable).
+1. calculate the value of $\chi_I(s^2_1(c,x))$ (which may be accomplished since we have assumed that $\chi_I(x)$ is computable).
 
 Either by invoking Church’s Thesis or by formalizing the prior algorithm as a partial recursive definition, it follows that $k(x)$ is computable. But this contradicts Proposition 3.1 which shows that $k(x)$ is not computable. □
 
@@ -901,9 +901,9 @@ In proving facts about computably enumerable sets, it is often convenient to emp
 **Proposition 3.2:** Suppose $A \subseteq \mathbb{N}$. Then the following are equivalent:
 
 1. $A$ is computably enumerable.
-2. $A = \emptyset$ or $A$ is the range of a primitive recursive function.
-3. $A = \{n \in \mathbb{N}: \exists y R(n,y)\}$ for a computable relation $R$.
-4. $A$ is the domain of a partial computable function.
+1. $A = \emptyset$ or $A$ is the range of a primitive recursive function.
+1. $A = \{n \in \mathbb{N}: \exists y R(n,y)\}$ for a computable relation $R$.
+1. $A$ is the domain of a partial computable function.
 
 The proof of Proposition 3.2 is largely a matter of unpacking definitions. For instance, to see that iv implies i, suppose that $A = \textrm{dom}(\phi_e)$—i.e., $A = \{n \in \mathbb{N} : \phi_e(n) \darrow\}$. If $A = \emptyset$ it is automatically c.e. Otherwise, there is an element $a \in A$. We may now define
 
@@ -916,7 +916,7 @@ Part iv of Proposition 3.2 also provides a convenient uniform notation for compu
 **Proposition 3.3:**
 
 1. The computably enumerable sets are effectively closed under union, intersection, and cross product—i.e., there are computable functions $\textit{un}(x,y),$ $\textit{int}(x,y)$ and $\textit{cr}(x,y)$ such that if $A = W_i$ and $B = W_j$ then $$A \cup B = W_{\textit{un}(i,j)}, A \cap B = W_{\textit{int}(i,j)}$$ and $$\{\langle x,y \rangle : x \in A \ \& \ y \in B\} = W_{\textit{cr}(i,j)}.$$
-2. The computable sets are additionally closed under complementation and relative complementation—i.e., if $A$ and $B$ are recursive, then so are $\overline{A}$ and $A - B$.
+1. The computable sets are additionally closed under complementation and relative complementation—i.e., if $A$ and $B$ are recursive, then so are $\overline{A}$ and $A - B$.
 
 The proofs of these facts are also straightforward upon appeal to Church’s Thesis. For instance, if $\textrm{dom}(\phi_i) = A$ and $\textrm{dom}(\phi_j) = B$ then $\textit{un}(i,j)$ can be taken to be an index for a program which simulates the computation of $\phi_i(n)$ and $\phi_j(n)$ in alternate stages and halts just in case one of these subcomputations halt. Note also that if $A = W_i$ is computable, then $\chi_{\overline{A}}(x) = 1 \dotminus \chi_A(x)$ is also computable, from which it follows that $\overline{A}$ is computable.[^note-23]
 
@@ -929,7 +929,7 @@ The left-to-right direction is subsumed under Proposition 3.3. For the right-to-
 We have seen that the computable sets are contained in the computably enumerable sets. Two questions which arise at this stage are as follows:
 
 1. are there examples of sets which are computably enumerable but not computable?
-2. are there are examples of sets which are not computably enumerable?
+1. are there are examples of sets which are not computably enumerable?
 
 A positive answer to both is provided by the following:
 
@@ -992,8 +992,8 @@ It is useful to record the following alternative form of the Recursion Theorem:
 Here are some easy consequences in the spirit described above which make use of this formulation:
 
 1. There is a number $n$ such that $\phi_n(x) = x + n$. (This follows by taking $f(x,y) = y + x$ in Corollary 3.2. Analogous observations yield the existence of $n$ such that $\phi_n(x) = x \times n, \phi_n(x) = x^n$, etc.)
-2. There is a number $n$ such that $W_n = \{n\}$. (Take $$f(x,y) = \begin{cases} 0 & \text{if } x = y \\ \uarrow & \text{otherwise} \end{cases}$$ in Corollary 3.2.)
-3. Consider a term *τ* corresponding to a “program” which determines the partial computable program with index $\ulcorner \tau \urcorner$ (as described in Section 2.2.2). We say that such a program is *self-reproducing* if for all inputs $x$, the computation of *τ* on $x$ outputs $\ulcorner \tau \urcorner$. Since in order to construct *τ* it would seem that we need to know $\ulcorner \tau \urcorner$ in advance, it might appear that self-reproducing programs need not exist. Note, however, that transposed back into our official terminology, the existence of such a program is equivalent to the existence of a number $n$ such that $\phi_n(x) = n$. And this is guaranteed by applying Corollary 3.2 to the function $f(x,y) = x$.
+1. There is a number $n$ such that $W_n = \{n\}$. (Take $$f(x,y) = \begin{cases} 0 & \text{if } x = y \\ \uarrow & \text{otherwise} \end{cases}$$ in Corollary 3.2.)
+1. Consider a term *τ* corresponding to a “program” which determines the partial computable program with index $\ulcorner \tau \urcorner$ (as described in Section 2.2.2). We say that such a program is *self-reproducing* if for all inputs $x$, the computation of *τ* on $x$ outputs $\ulcorner \tau \urcorner$. Since in order to construct *τ* it would seem that we need to know $\ulcorner \tau \urcorner$ in advance, it might appear that self-reproducing programs need not exist. Note, however, that transposed back into our official terminology, the existence of such a program is equivalent to the existence of a number $n$ such that $\phi_n(x) = n$. And this is guaranteed by applying Corollary 3.2 to the function $f(x,y) = x$.
 
 For further discussions of the Recursion Theorem in regard to self-reference and more advanced applications in computability theory see, e.g., Cutland (1980: ch. 11), Rogers (1987: ch. 11), Odifreddi (1989: ch. II.2), and Y. Moschovakis (2010)[^moschovakis-2010].
 
@@ -1024,7 +1024,7 @@ Therein Post explains the basic idea of a reduction and its significance as foll
 In order to appreciate this passage, it is again useful to think of a set $A \subseteq \mathbb{N}$ as being associated with the *problem* of deciding membership in $A$—e.g., given a natural number $n$, is $n$ prime? (i.e., $n \in \textit{PRIMES}$?) or is the $n$th partial computable function with input $n$ defined? (i.e., $n \in K$?). But even given this correspondence, the assertion that a solution to a problem $B$ “immediately yields” a solution to $A$ may still be analyzed in a number of different ways. Two of the most important possibilities are as follows:
 
 1. Assuming that there is an algorithm for deciding questions of the form $n \in B$, then it is possible to specify an algorithm for deciding questions of the form $n \in A$.
-2. Assuming that we had access to an “*oracle*” capable of answering arbitrary questions of the form $n \in B$ in a single step, then it is possible to specify an algorithm employing the oracle for deciding $n \in A$.
+1. Assuming that we had access to an “*oracle*” capable of answering arbitrary questions of the form $n \in B$ in a single step, then it is possible to specify an algorithm employing the oracle for deciding $n \in A$.
 
 The formalization of these relations between problems leads to the notions of *many-one reducibility* and *Turing reducibility* which provide distinct but complementary analyses of the notions $A$ *is no harder to solve than* $B$ and also *the degree of unsolvability* (or *difficulty*) *of $A$ is equal to that of $B$*.[^note-26] The latter notion came first historically and was introduced by Turing (1939)[^turing-1939] and in an equivalent form by Kleene (1943)[^kleene-1943]. However it was Post (1944)[^post-1944] who both introduced the former notion and also initiated the general study of Turing reducibility. In fact the final sentence of the passage quoted above describes an important technical question about the Turing degrees which would shape the early development of computability theory (i.e., “Post’s problem” given as Question 3.1 below).
 
@@ -1045,7 +1045,7 @@ Using this notation, the foregoing example thus shows that $K \leq_m I$. These o
 **Proposition 3.5:** Suppose that $A \leq_m B$.
 
 1. If $B$ is computable, then so is $A$.
-2. If $B$ is computably enumerable, then so is $A$.
+1. If $B$ is computably enumerable, then so is $A$.
 
 By contraposing Proposition 3.5 it thus follows that in order to show that a set $B$ is non-computable (or non-c.e.) it suffices to show that there is a known non-computable (or non-c.e.) $A$ such that $A$ is many-one reducible to $B$. For instance suppose that we had first proven that the Diagonal Halting Problem $K = \{i : \phi_i(i) \darrow\} = A$ is non-computable. Then in order to show that the Halting Problem $\HP = \{\langle i,n \rangle : \phi_i(n) \darrow\} = B$ is also non-computable, it suffices to note that $f(x) = \langle x,x \rangle$—i.e., the computable pairing function of $x$ with itself—is a many-one reduction showing $K \leq_m \HP$.
 
@@ -1054,7 +1054,7 @@ Reducibility notions also typically come with an associated notion of what it me
 **Definition 3.4:** A set $B$ is said to be *many-one* (or *m*-) *complete* for the computably enumerable sets just in case the following conditions hold:
 
 1. $B$ is computable enumerable;
-2. For all computably enumerable sets $A$, $A \leq_m B$.
+1. For all computably enumerable sets $A$, $A \leq_m B$.
 
 An obvious example of a complete c.e. set is $\HP$. For since $\HP = \{\langle i,n \rangle : \exists s T_1(i,n,s)\}$ and $T_1(x,y,z)$ is a computable relation, it follows from Proposition 3.2 that $\HP$ is c.e. And on the other hand, if $A = W_i$, then $n \in A$ if and only if $\langle i,n \rangle \in \HP$ thus showing that $W_i \leq_m \HP$.
 
@@ -1085,7 +1085,7 @@ It is traditional to use boldface lower case Roman letters $\mathbf{a},\mathbf{b
 **Definition 3.7:** Let $\mathbf{a}$ and $\mathbf{b}$ be *m*-degrees. We then define
 
 1. $\mathbf{a} \leq_m \mathbf{b}$ just in case there is a set $A \in \mathbf{a}$ and a set $B \in \mathbf{b}$ such that $A \leq_m B$.
-2. $\mathbf{a} <_m \mathbf{b}$ just in case $\mathbf{a} \leq_m \mathbf{b}$ and $\mathbf{a} \neq \mathbf{b}$.
+1. $\mathbf{a} <_m \mathbf{b}$ just in case $\mathbf{a} \leq_m \mathbf{b}$ and $\mathbf{a} \neq \mathbf{b}$.
 
 It is easy to see that $<_m$ is a partial order on *m*-degrees—i.e., irreflexive, antisymmetric, and transitive. We accordingly introduce the structure $\mathcal{D}_m = \langle \{\textrm{deg}_m(A) : A \subseteq \mathbb{N}\}, <_m\rangle$ which is traditionally known as the *many-one* (or *m*-) *degrees*.
 
@@ -1094,12 +1094,12 @@ Together with the similar study of the Turing degrees (which will be defined in 
 **Proposition 3.6:**
 
 1. The *m*-degrees are not closed under complementation—i.e., there exist sets $A$ such that $A \not\equiv_m \overline{A}$ and thus $\overline{A} \not\in \textrm{deg}(A)$.
-2. $\mathbf{0} =_{\textrm{df}} \textrm{deg}_m(\emptyset) = \{\emptyset\}$ and $\mathbf{n} =_{\textrm{df}} \textrm{deg}_m(\mathbb{N}) = \{\mathbb{N}\}$ are distinct *m*-degrees both of which are (trivially) computable.
-3. There is exactly one computable *m*-degree $\mathbf{0}_m$ other than $\mathbf{0}$ and $\mathbf{n}$—i.e., $\mathbf{0}_m = \textrm{deg}(A)$ for any computable set $A \neq \emptyset, A\neq \mathbb{N}$. Additionally, $\mathbf{0}_m$ is minimal in $\mathcal{D}_m$ in the sense that $\mathbf{0}_m \leq_m \mathbf{a}$ for all degrees $\mathbf{a}$ other than $\mathbf{0}$ and $\mathbf{n}$.
-4. If $\mathbf{b}$ is a c.e. degree and $\mathbf{a} \leq_m \mathbf{b}$, then $\mathbf{a}$ is also a c.e. degree.
-5. There is a *maximum* c.e. *m*-degree—i.e., $\textrm{deg}_m(K) =_{\textrm{df}} \mathbf{0}'_m$—in the sense that $\mathbf{a} \leq \mathbf{0}'_m$ for all c.e. degrees $\mathbf{a}$.
-6. Any pair of *m*-degrees $\mathbf{a},\mathbf{b}$ have a *least upper bound* $\mathbf{c}$—i.e., $\mathbf{a} \leq_m \mathbf{c}$ and $\mathbf{b} \leq_m \mathbf{c}$ and $\mathbf{c}$ is $\leq_m$-less than any other upper bound of $\mathbf{a}$ and $\mathbf{b}$. Since we have seen that $\leq_m$ is also a partial order, this implies that $\mathcal{D}_m$ is additionally an *upper semi-lattice*.
-7. There exists a c.e. degree $\mathbf{a}$ properly between $\mathbf{0}_m$ and $\mathbf{a} < \mathbf{0}'_m$—i.e., $\mathbf{0}_m < \mathbf{a} < \mathbf{0}'_m$.
+1. $\mathbf{0} =_{\textrm{df}} \textrm{deg}_m(\emptyset) = \{\emptyset\}$ and $\mathbf{n} =_{\textrm{df}} \textrm{deg}_m(\mathbb{N}) = \{\mathbb{N}\}$ are distinct *m*-degrees both of which are (trivially) computable.
+1. There is exactly one computable *m*-degree $\mathbf{0}_m$ other than $\mathbf{0}$ and $\mathbf{n}$—i.e., $\mathbf{0}_m = \textrm{deg}(A)$ for any computable set $A \neq \emptyset, A\neq \mathbb{N}$. Additionally, $\mathbf{0}_m$ is minimal in $\mathcal{D}_m$ in the sense that $\mathbf{0}_m \leq_m \mathbf{a}$ for all degrees $\mathbf{a}$ other than $\mathbf{0}$ and $\mathbf{n}$.
+1. If $\mathbf{b}$ is a c.e. degree and $\mathbf{a} \leq_m \mathbf{b}$, then $\mathbf{a}$ is also a c.e. degree.
+1. There is a *maximum* c.e. *m*-degree—i.e., $\textrm{deg}_m(K) =_{\textrm{df}} \mathbf{0}'_m$—in the sense that $\mathbf{a} \leq \mathbf{0}'_m$ for all c.e. degrees $\mathbf{a}$.
+1. Any pair of *m*-degrees $\mathbf{a},\mathbf{b}$ have a *least upper bound* $\mathbf{c}$—i.e., $\mathbf{a} \leq_m \mathbf{c}$ and $\mathbf{b} \leq_m \mathbf{c}$ and $\mathbf{c}$ is $\leq_m$-less than any other upper bound of $\mathbf{a}$ and $\mathbf{b}$. Since we have seen that $\leq_m$ is also a partial order, this implies that $\mathcal{D}_m$ is additionally an *upper semi-lattice*.
+1. There exists a c.e. degree $\mathbf{a}$ properly between $\mathbf{0}_m$ and $\mathbf{a} < \mathbf{0}'_m$—i.e., $\mathbf{0}_m < \mathbf{a} < \mathbf{0}'_m$.
 
 Post (1944)[^post-1944] demonstrated part vii by showing that there exist so-called *simple sets*—i.e., sets $A$ which are c.e. and such that $\overline{A}$ is infinite but does not contain an infinite c.e. subset. It is easy to see that a simple set cannot be computable. But on the other hand, Post also showed that a simple set cannot be *m*-complete. And it thus follows that if $A$ is simple $\mathbf{a} =_{\textrm{df}} \textrm{deg}_m(A) \neq \mathbf{0}_m$ but $A \not\equiv_m K$ and thus $\mathbf{a} < \mathbf{0}'_m$. Suppose we now understand “degrees of unsolvability” in the passage quoted at the beginning of this section as corresponding to the c.e. *m*-degrees. It thus follows from part v of Proposition 3.6 that $\mathbf{0}'_m$ is indeed a “highest” such degree and also from part vii that there is a lower but still “unsolvable” (i.e., non-computable) degree.
 
@@ -1158,7 +1158,7 @@ We can now define an ordering on Turing degrees as follows:
 **Definition 3.13:** Let $\mathbf{a}$ and $\mathbf{b}$ be Turing degrees. We then define
 
 1. $\mathbf{a} \leq_T \mathbf{b}$ just in case there is a set $A \in \mathbf{a}$ and a set $B \in \mathbf{b}$ such that $A \leq_T B$.
-2. $\mathbf{a} <_T \mathbf{b}$ just in case $\mathbf{a} \leq_T \mathbf{b}$ and $\mathbf{a} \neq \mathbf{b}$.
+1. $\mathbf{a} <_T \mathbf{b}$ just in case $\mathbf{a} \leq_T \mathbf{b}$ and $\mathbf{a} \neq \mathbf{b}$.
 
 As with the *m*-degrees, we say that $\mathbf{a}$ is a *computable Turing degree* if it contains a computable set and a *computably enumerable* (c.e.) *degree* if it contains a c.e. set. If we consider the structure
 
@@ -1169,9 +1169,9 @@ $$\mathcal{D}_T = \langle \{\textrm{deg}_T(A) : A \subseteq \mathbb{N}\},\leq_T\
 **Theorem 3.7:**
 
 1. There is exactly one computable Turing degree denoted by $\mathbf{0}_T = \textrm{deg}_T(\emptyset)$ (which is often written $\mathbf{0}$ when there is no possibility of ambiguity with the *m*-degrees). $\mathbf{0}_T$ consists of all of the computable sets and is the unique minimum Turing degree.
-2. For all sets $A$, and $A \equiv_T \overline{A}$ and thus also $\textrm{deg}_T(A) = \textrm{deg}_T(\overline{A})$.
-3. $\textrm{deg}_T(K)$ is the maximum amongst all c.e. Turing degrees.
-4. For any sets $A,B$, $\textrm{deg}_m(A) \subseteq \textrm{deg}_T(A)$ and if $$\textrm{deg}_m(A) \leq_m \textrm{deg}_m(B),$$ then $$\textrm{deg}_T(A) \leq_T \textrm{deg}_T(B).$$
+1. For all sets $A$, and $A \equiv_T \overline{A}$ and thus also $\textrm{deg}_T(A) = \textrm{deg}_T(\overline{A})$.
+1. $\textrm{deg}_T(K)$ is the maximum amongst all c.e. Turing degrees.
+1. For any sets $A,B$, $\textrm{deg}_m(A) \subseteq \textrm{deg}_T(A)$ and if $$\textrm{deg}_m(A) \leq_m \textrm{deg}_m(B),$$ then $$\textrm{deg}_T(A) \leq_T \textrm{deg}_T(B).$$
 
 Since $\emptyset$ and $\mathbb{N}$ are both (trivially) computable sets, by part i) we have $\textrm{deg}_T(\emptyset) = \textrm{deg}_T(\mathbb{N}) = \mathbf{0}_T$, unlike the *m*-degrees. And also unlike the *m*-degrees we have by part ii that $\textrm{deg}_T(A) = \textrm{deg}_T(\overline{A})$. (For if we can decide $B$ via an algorithm which uses $A$ an as oracle, then we can also decide it using $\overline{A}$ as an oracle by simply swapping the responses obtained in our former algorithm.)
 
@@ -1194,12 +1194,12 @@ Given $A \subseteq \mathbb{N}$, we may also consider $K^A =\{n : \phi^{A}_n(n) \
 **Proposition 3.7:** For any set $A, B \subseteq \mathbb{N}$ with $\textrm{deg}_T(A) = \mathbf{a}$ and $\textrm{deg}_T(B) = \mathbf{b}$:
 
 1. If $A$ is computable, then $K^A \equiv_T K$.
-2. $A'$ is c.e. in $A$ but not computable in $A$.
-3. If $A \leq_T B$, then $A' \leq_T B'$ and if $A \equiv_T B$, then $A' \equiv_T B'$.
-4. $\mathbf{a} <_T \mathbf{a}'$
-5. If $\mathbf{a} \leq_T \mathbf{b}$, then $\mathbf{a}' \leq_T \mathbf{b}'$.
-6. $\mathbf{0}' \leq_T \mathbf{a}'$
-7. If $B$ is c.e. in $A$, then $\mathbf{b} \leq_T \mathbf{a}'$.
+1. $A'$ is c.e. in $A$ but not computable in $A$.
+1. If $A \leq_T B$, then $A' \leq_T B'$ and if $A \equiv_T B$, then $A' \equiv_T B'$.
+1. $\mathbf{a} <_T \mathbf{a}'$
+1. If $\mathbf{a} \leq_T \mathbf{b}$, then $\mathbf{a}' \leq_T \mathbf{b}'$.
+1. $\mathbf{0}' \leq_T \mathbf{a}'$
+1. If $B$ is c.e. in $A$, then $\mathbf{b} \leq_T \mathbf{a}'$.
 
 Part ii of Proposition 3.7 records the fact that the basic result that $K$ is c.e. but not computable holds for computability relativized to any set $A$. From this it follows that $A <_T A'$ and thus also that the result of iterating the jump operation on any set $A$ yields a sequence
 
@@ -1220,8 +1220,8 @@ $$ \mathbf{0} <_T \mathbf{0}' < _T\mathbf{0}'' <_T \ldots <_T \mathbf{0}^{(n)} <
 As depicted in Figure 2, it is possible to use this sequence to classify many of the problems defined in Section 3.2:
 
 1. $\mathbf{0} = \textrm{deg}_T(\emptyset) = \{A : A \text{ is computable}\}$
-2. $\mathbf{0}' = \textrm{deg}_T(K) = \textrm{deg}_T(\HP)$
-3. $\mathbf{0}'' = \textrm{deg}_T(\TOT) = \textrm{deg}_T(\textit{FIN})$
+1. $\mathbf{0}' = \textrm{deg}_T(K) = \textrm{deg}_T(\HP)$
+1. $\mathbf{0}'' = \textrm{deg}_T(\TOT) = \textrm{deg}_T(\textit{FIN})$
 
 Such classifications illustrate how the position of a set within $\mathcal{D}_T$ can be understood as a measure of how far away it is from being computable—i.e., of its *degree of unsolvability* or *difficulty*. However unlike other conventional measurement scales, the structure of $\mathcal{D}_T$ is neither simple nor is it always straightforward to discern. Some evidence to this effect was provided by the fact that the answer to the following question was posed but left unanswered by Post (1944)[^post-1944]:[^note-29]
 
@@ -1234,25 +1234,25 @@ Post’s problem was eventually answered in the positive independently by Friedb
 The proof of Friedberg-Muchnik Theorem (3.8) required the development of a new technique known as the *priority method* (or also as the *injury method*) which has become a central tool in the subsequent development of computability theory. The method provides a means of constructing a c.e. set $A$ with a certain property $P$ which may be described as follows:
 
 1. the desired properties of $A$ are divided into an infinite list of *requirements* $R_0, R_1, R_2, \ldots$ such that if all of the $R_i$ are satisfied, then $A$ will satisfy $P$;
-2. the requirements are then associated with *priorities* corresponding to an ordering in which their satisfaction is to be preserved by the construction—e.g., $R_0$ might have the highest (or “most important”) priority, $R_1$ the second highest priority, $\ldots$;
-3. $A$ is then constructed in stages $A_0,A_1,A_2, \ldots, A_s, \ldots$ with each stage $s$ attempting to satisfy the highest priority requirement $R_j$ which is currently unsatisfied, either by adding numbers to the current approximation $A_s$ of $A$ or by prohibiting other numbers from entering $A_t$ at a later stage $t > s$;
-4. it may happen that by satisfying some requirement $R_i$ at stage $s$ the process causes another requirement $R_j$ to become unsatisfied (i.e., stage $s$ *injures* $R_j$);
-5. in this case, the priority ordering is consulted in order to determine what action to take.
+1. the requirements are then associated with *priorities* corresponding to an ordering in which their satisfaction is to be preserved by the construction—e.g., $R_0$ might have the highest (or “most important”) priority, $R_1$ the second highest priority, $\ldots$;
+1. $A$ is then constructed in stages $A_0,A_1,A_2, \ldots, A_s, \ldots$ with each stage $s$ attempting to satisfy the highest priority requirement $R_j$ which is currently unsatisfied, either by adding numbers to the current approximation $A_s$ of $A$ or by prohibiting other numbers from entering $A_t$ at a later stage $t > s$;
+1. it may happen that by satisfying some requirement $R_i$ at stage $s$ the process causes another requirement $R_j$ to become unsatisfied (i.e., stage $s$ *injures* $R_j$);
+1. in this case, the priority ordering is consulted in order to determine what action to take.
 
 In the case of Theorem 3.8, this technique is used to simultaneously construct the two c.e. sets $A$ and $B$ of degree intermediate between $\mathbf{0}$ and $\mathbf{0}'$ by alternating between the requirements $R_{2i}$ which entail that $A \neq \{n : \phi^{B}_i(n) \darrow = 1\}$ at even stages to ensure $A \nleq_T B$ and requirements $R_{2i+1}$ which entail that $B \neq \{n : \phi^{A}_i(n) \darrow = 1\}$ at odd stages so as to ensure $B \nleq_T A$.
 
 Sophisticated application of the priority method have been employed in computability theory from the 1960s onward to investigate the structure of $\mathcal{D}_T$ and $\mathcal{E}_T$.[^note-30] Some illustrative results which can be obtained either in this manner or more elementary techniques are as follows:
 
 1. There are continuum (i.e., $2^{\aleph_0}$) many distinct Turing degrees. In particular, although for a given degree $\mathbf{a}$ the set of $\mathbf{b}$ such that $\mathbf{b} \leq_T \mathbf{a}$ is countable, the set of $\mathbf{b}$ such that $\mathbf{a} <_T \mathbf{b}$ is uncountable (Kleene & Post 1954)[^kleene-1954].
-2. For every degree $\mathbf{a} \not\equiv_T \mathbf{0}$, there exists a degree $\mathbf{b}$ which is *incomparable* to $\mathbf{a}$—i.e., $\mathbf{b} \nleq_T \mathbf{a}$ and $\mathbf{a} \nleq_T \mathbf{b}$. Moreover, there is a set of $2^{\aleph_0}$ pairwise incompatible degrees (Kleene & Post 1954)[^kleene-1954].
-3. There are *minimal degrees* $\mathbf{m}$—i.e., degrees for which there is no $\mathbf{a}$ such that $\mathbf{0} <_T \mathbf{a} <_T \mathbf{m}$ (Sacks 1963b)[^sacks-1963b]. Thus in general $<_T$ is *not* a dense order. (But by fact vii below, there are not minimal c.e. degrees.)
-4. There are pairs of degrees $\mathbf{a}$ and $\mathbf{b}$ which do not possess a greatest lower bound. Thus although $\mathcal{D}_T$ is an upper semi-lattice, it is not a lattice (Kleene & Post 1954)[^kleene-1954]. The same is true of $\mathcal{E}_T$ (Lachlan 1966)[^lachlan-1966].
-5. Every countable partially ordered set can be embedded into $\mathcal{D}_T$ (Thomason 1971)[^thomason-1971]. However this is *not* true of $\mathcal{E}_T$ into which there are finite non-distributive lattices which cannot be embedded (Lachlan & Soare 1980)[^lachlan-1980].
-6. There is a non-c.e. degree $\mathbf{a} <_T \mathbf{0}'$ (Shoenfield 1960)[^shoenfield-1960].
-7. For any c.e. degrees $\mathbf{a} <_T \mathbf{b}$, there is a c.e. degree $\mathbf{c}$ such that $\mathbf{a} <_T \mathbf{c} <_T \mathbf{b}$ (Sacks 1964)[^sacks-1964]. Thus unlike the Turing degrees in general, the c.e. degrees *are* densely ordered.
-8. For any c.e. degree $\mathbf{a} >_T \mathbf{0}$, there are incomparable c.e. degrees $\mathbf{b},\mathbf{c} <_T \mathbf{a}$ such that $\mathbf{a} = \mathbf{b} \cup \mathbf{c}$ (Sacks 1963b)[^sacks-1963b].
-9. Let $\textrm{Th}({\mathcal{D}_T})$ be the first-order theory of the structure $\mathcal{D}_T$ in the language with the with $\equiv_T$ and $\leq_T$. Not only is $\textrm{Th}({\mathcal{D}_T})$ undecidable (Lachlan 1968)[^lachlan-1968], it is fact many-one equivalent to *true second-order arithmetic* (Simpson 1977)[^simpson-1977].
-10. As is easily shown to be true of the join operation $\mathbf{a} \vee \mathbf{b}$, the jump operation $\mathbf{a}' = \mathbf{b}$ is definable in $\mathcal{D}_T$ in the language with $\equiv_T$ and $\leq_T$ (Shore & Slaman 1999)[^shore-1999].
+1. For every degree $\mathbf{a} \not\equiv_T \mathbf{0}$, there exists a degree $\mathbf{b}$ which is *incomparable* to $\mathbf{a}$—i.e., $\mathbf{b} \nleq_T \mathbf{a}$ and $\mathbf{a} \nleq_T \mathbf{b}$. Moreover, there is a set of $2^{\aleph_0}$ pairwise incompatible degrees (Kleene & Post 1954)[^kleene-1954].
+1. There are *minimal degrees* $\mathbf{m}$—i.e., degrees for which there is no $\mathbf{a}$ such that $\mathbf{0} <_T \mathbf{a} <_T \mathbf{m}$ (Sacks 1963b)[^sacks-1963b]. Thus in general $<_T$ is *not* a dense order. (But by fact vii below, there are not minimal c.e. degrees.)
+1. There are pairs of degrees $\mathbf{a}$ and $\mathbf{b}$ which do not possess a greatest lower bound. Thus although $\mathcal{D}_T$ is an upper semi-lattice, it is not a lattice (Kleene & Post 1954)[^kleene-1954]. The same is true of $\mathcal{E}_T$ (Lachlan 1966)[^lachlan-1966].
+1. Every countable partially ordered set can be embedded into $\mathcal{D}_T$ (Thomason 1971)[^thomason-1971]. However this is *not* true of $\mathcal{E}_T$ into which there are finite non-distributive lattices which cannot be embedded (Lachlan & Soare 1980)[^lachlan-1980].
+1. There is a non-c.e. degree $\mathbf{a} <_T \mathbf{0}'$ (Shoenfield 1960)[^shoenfield-1960].
+1. For any c.e. degrees $\mathbf{a} <_T \mathbf{b}$, there is a c.e. degree $\mathbf{c}$ such that $\mathbf{a} <_T \mathbf{c} <_T \mathbf{b}$ (Sacks 1964)[^sacks-1964]. Thus unlike the Turing degrees in general, the c.e. degrees *are* densely ordered.
+1. For any c.e. degree $\mathbf{a} >_T \mathbf{0}$, there are incomparable c.e. degrees $\mathbf{b},\mathbf{c} <_T \mathbf{a}$ such that $\mathbf{a} = \mathbf{b} \cup \mathbf{c}$ (Sacks 1963b)[^sacks-1963b].
+1. Let $\textrm{Th}({\mathcal{D}_T})$ be the first-order theory of the structure $\mathcal{D}_T$ in the language with the with $\equiv_T$ and $\leq_T$. Not only is $\textrm{Th}({\mathcal{D}_T})$ undecidable (Lachlan 1968)[^lachlan-1968], it is fact many-one equivalent to *true second-order arithmetic* (Simpson 1977)[^simpson-1977].
+1. As is easily shown to be true of the join operation $\mathbf{a} \vee \mathbf{b}$, the jump operation $\mathbf{a}' = \mathbf{b}$ is definable in $\mathcal{D}_T$ in the language with $\equiv_T$ and $\leq_T$ (Shore & Slaman 1999)[^shore-1999].
 
 These properties attest to the complexity of $\mathcal{D}_T$ as a mathematical structure. A related question is whether $\mathcal{D}_T$ is *rigid* in the following sense:
 
@@ -1262,7 +1262,7 @@ A negative answer to this question would show that the relation of $\textrm{deg}
 
 ### 3.6 The Arithmetical and Analytical Hierarchies
 
-The many-one degrees $\mathcal{D}_m$ and the Turing degrees $\mathcal{D}_T$ are sometimes referred to as *hierarchies* in the sense that they determine an ordering on $\mathcal{P}(\mathbb{N})$—i.e., the set of subsets of the natural numbers—in terms of relative computability. In a series of papers from the 1940s and 1950s, Kleene (initiating in 1943) and Mostowski (initiating in 1947) realized that it was also possible to impose another sort of ordering on $\mathcal{P}(\mathbb{N})$ in terms of the logical complexity of the simplest predicate which defines a set $A \subseteq \mathbb{N}$ in the languages of first- or second-order arithmetic. This idea leads to what are known as the *arithmetical* and *analytical hierarchies*, both of which can be understood as classifying sets in terms of their *definitional* (or *descriptive*) complexity. As we will see, the resulting classifications are related to those determined relative to $\mathcal{D}_T$ in terms of relative computability. They are also similar in form to other definability hierarchies studied in [computational complexity theory](../c/computational-complexity.md) (e.g., the *polynomial hierarchy*) and [descriptive set theory](../s/set-theory.md) (e.g., the *Borel* and *projective hierarchies*).
+The many-one degrees $\mathcal{D}_m$ and the Turing degrees $\mathcal{D}_T$ are sometimes referred to as *hierarchies* in the sense that they determine an ordering on $\mathcal{P}(\mathbb{N})$—i.e., the set of subsets of the natural numbers—in terms of relative computability. In a series of papers from the 1940s and 1950s, Kleene (initiating in 1943) and Mostowski (initiating in 1947) realized that it was also possible to impose another sort of ordering on $\mathcal{P}(\mathbb{N})$ in terms of the logical complexity of the simplest predicate which defines a set $A \subseteq \mathbb{N}$ in the languages of first- or second-order arithmetic. This idea leads to what are known as the *arithmetical* and *analytical hierarchies*, both of which can be understood as classifying sets in terms of their *definitional* (or *descriptive*) complexity. As we will see, the resulting classifications are related to those determined relative to $\mathcal{D}_T$ in terms of relative computability. They are also similar in form to other definability hierarchies studied in [computational complexity theory](../c/computational-complexity.md#PolHiePolSpaExpTim) (e.g., the *polynomial hierarchy*) and [descriptive set theory](../s/set-theory.md#DesSetThe) (e.g., the *Borel* and *projective hierarchies*).
 
 #### 3.6.1 The arithmetical hierarchy
 
@@ -1283,7 +1283,7 @@ The first step in relating such classifications to computability-theoretic notio
 **Proposition 3.8:**
 
 1. A relation $R \subseteq \mathbb{N}^k$ is computably enumerable if and only if there is a $\Sigma^0_1$-formula which defines $R(\vec{x})$.
-2. A relation $R \subseteq \mathbb{N}^k$ is computable if and only if there is a $\Delta^0_1$-formula which defines $R(\vec{x})$.
+1. A relation $R \subseteq \mathbb{N}^k$ is computable if and only if there is a $\Delta^0_1$-formula which defines $R(\vec{x})$.
 
 Proposition 3.8 may be proved by directly showing that for each partial recursive function $\phi_e(\vec{x})$ it is possible to construct a corresponding $\mathcal{L}_a$-formula $\varphi(\vec{x})$ whose logical structure mimics the steps in the definition of the former. This can be achieved by formalizing primitive recursion using an arithmetically definable coding of finite sequences and expressing minimization using an unbounded existential quantifier (see, e.g., Kaye 1991: ch. 3)[^kaye-1991]. But it is also possible to obtain Proposition 3.8 in a uniform manner by showing that there is a so-called *universal formula* for $\Sigma^0_1$. In order to specify such a formula, first note that it is possible to effectively enumerate all $\Delta^0_0$-formulas with $k+1$ free variables as $\psi^{k+1}_0(x,\vec{y}), \psi^{k+1}_1(x,\vec{y}), \ldots$ and then define a corresponding enumeration of $\Sigma^0_1$-formulas as $\varphi^k_0(\vec{y}) = \exists x \psi_0(x,\vec{y}),$ $\varphi^k_1(\vec{y}) = \exists x \psi_1(x,\vec{y}),$…. We then have the following:
 
@@ -1333,16 +1333,16 @@ It is again possible to prove Theorem 3.10 by a direct syntactic construction. F
 
 $$\begin{aligned} \mathfrak{N} \models \sigma_{k,n}(\ulcorner \varphi(y) \urcorner,\vec{m}) \leftrightarrow \varphi(\vec{m}) \end{aligned}$$
 
-for all $\varphi(\vec{x}) \in \Sigma^0_n$ and $\vec{m} \in \mathbb{N}^k$ (and where we have also defined our Gödel numbering to agree with the indexation of $\Sigma^0_n$-formulas introduced above). Now consider the $\Pi^0_n$-formula $\lambda(x) = \neg \sigma_{2,n}(x,x) \in \Pi^0_n$ and let $A$ be the set defined by $\lambda(x)$. A standard diagonal argument shows that $A$ cannot be $\Sigma^0_n$-definable and also that if $\ulcorner \sigma_{2,n}(x,x) \urcorner = l$ in the enumeration of $\Sigma^0_n$-formulas then $\neg \sigma_{2,n}(l,l)$ is a $\Pi^0_n$-formula which cannot be provably equivalent to a $\Sigma^0_k$-formula (see, e.g., Kaye 1991: ch. 9.3)[^kaye-1991]. Thus as Kleene (1943: 64)[^kleene-1943] observed, part of the significance of the Hierarchy Theorem is that it illustrates how the [Liar Paradox](../l/liar-paradox.md) may be formalized to yield a stratified form of Tarski’s Theorem on the undefinability of truth (see the entry on [self-reference](../s/self-reference.md)).
+for all $\varphi(\vec{x}) \in \Sigma^0_n$ and $\vec{m} \in \mathbb{N}^k$ (and where we have also defined our Gödel numbering to agree with the indexation of $\Sigma^0_n$-formulas introduced above). Now consider the $\Pi^0_n$-formula $\lambda(x) = \neg \sigma_{2,n}(x,x) \in \Pi^0_n$ and let $A$ be the set defined by $\lambda(x)$. A standard diagonal argument shows that $A$ cannot be $\Sigma^0_n$-definable and also that if $\ulcorner \sigma_{2,n}(x,x) \urcorner = l$ in the enumeration of $\Sigma^0_n$-formulas then $\neg \sigma_{2,n}(l,l)$ is a $\Pi^0_n$-formula which cannot be provably equivalent to a $\Sigma^0_k$-formula (see, e.g., Kaye 1991: ch. 9.3)[^kaye-1991]. Thus as Kleene (1943: 64)[^kleene-1943] observed, part of the significance of the Hierarchy Theorem is that it illustrates how the [Liar Paradox](../l/liar-paradox.md) may be formalized to yield a stratified form of Tarski’s Theorem on the undefinability of truth (see the entry on [self-reference](../s/self-reference.md#ConSemPar)).
 
 We may also define a notion of completeness with respect to the levels of the arithmetical hierarchy as follows: $A$ is $\Sigma^0_n$-*complete* if $A$ is $\Sigma^0_n$-definable and for all $\Sigma^0_n$-definable $B$, we have $B \leq_m A$ (and similarly for $\Pi^0_n$-*complete*). It is not hard to show that in addition to being many-one complete, $K$ is also $\Sigma^0_1$-complete. Similarly $\overline{K}$ is $\Pi^0_1$-complete, $INF$ is $\Sigma^0_2$-complete, and $TOT$ is $\Pi^0_2$-complete. These observations can be subsumed under a more general result which relates the arithmetical hierarchy to the Turing degrees and from which Theorem 3.10 can also be obtained as a corollary.
 
 **Theorem 3.11** (Post 1944)[^post-1944]:
 
 1. $A$ is $\Sigma^0_{n+1}$-definable iff $A$ is computably enumerable in some $\Pi^0_n$-definable set iff $A$ is computably enumerable in some $\Sigma_n$-definable set.
-2. $\emptyset^{(n)}$ is $\Sigma^0_n$-complete for all $n > 0$.
-3. $B$ is $\Sigma^0_{n+1}$-definable if and only if $B$ is computably enumerable in $\emptyset^{(n)}$.
-4. $B$ is $\Delta^0_{n+1}$-definable if and only if $B \leq_T \emptyset^{(n)}$.
+1. $\emptyset^{(n)}$ is $\Sigma^0_n$-complete for all $n > 0$.
+1. $B$ is $\Sigma^0_{n+1}$-definable if and only if $B$ is computably enumerable in $\emptyset^{(n)}$.
+1. $B$ is $\Delta^0_{n+1}$-definable if and only if $B \leq_T \emptyset^{(n)}$.
 
 The various parts of Theorem 3.11 follow from prior definitions together with Propositions 3.2 and 3.7. Note in particular that it follows from parts ii and iv of Theorem 3.11 together with part vii of Proposition 3.7 that $\emptyset^{(n)}$ is an example of a set in the class $\Sigma^0_n - \Pi^0_n$ from which it also follows that $\overline{\emptyset^{(n)}} \in \Pi^0_n - \Sigma^0_n$. This observation in turn strengthens the Hierarchy Theorem (3.10) by showing that $\Delta^0_n \subsetneq \Sigma^0_n$ and $\Delta^0_n \subsetneq \Pi^0_n$ as depicted in Figure 3.
 
@@ -1365,7 +1365,7 @@ The following is traditionally referred to as *The Limit Lemma*:
 **Theorem 3.12** (Shoenfield 1959)[^shoenfield-1959]: The following are equivalent:
 
 1. $A$ is limit computable.
-2. $A \leq_T \emptyset'$
+1. $A \leq_T \emptyset'$
 
 We have seen that part iv of Proposition 3.11 characterizes the sets Turing reducible to $\emptyset'$ as the $\Delta^0_2$-definable sets. Theorem 3.12 thus extends the characterizations of the computable (i.e., $\Delta^0_1$-definable) and computably enumerable (i.e., $\Sigma^0_1$-definable) sets given in Proposition 3.8 by demonstrating the coincidence of the $\Delta^0_2$-definable sets and those which are limit computable.
 
@@ -1525,7 +1525,7 @@ This work has been partially supported by the ANR project *The Geometry of Algor
 
 [^note-24]: The statement and proof of Theorem 3.5 are given with little explanation at the end of §2 of Kleene (1938: 153)[^kleene-1938]. This was the paper in which Kleene introduced the class of ordinal notations now known as *Kleene’s $\mathcal{O}$* (see Section 3.6.2). In this context the result can be used to show that functions defined by recursion on arbitrary notation systems for constructive ordinals are computable, a fact which Kleene used to show that $\mathcal{O}$ is *maximal* with respect to the ordinals to which it assigns a notation (see, e.g., Rogers 1987: ch. 11.7)[^rogers-1987]. It was realized later that Theorem 3.5 can be used to unify various other self-referential constructions which arise in more advanced applications in computability theory. (Two classic example are Myhill’s [1955] theorem that every creative set is many-one complete—see Soare [2016 ch. 2.4.2]—and Kleene’s [1955a] theorem that the hyperarithmatical sets correspond to the $\Delta^1_1$-definable sets—see Y. Moschovakis [2009: ch. 7B].) Theorem 3.5 is sometimes also referred to as the *Second Recursion Theorem*. This is to distinguish it from the effective form of the so-called *Knaster-Tarski Theorem* (i.e., “every monotonic and continuous operator on a complete lattice has a fixed point”) which can be used to relate Theorem 3.5 to the existence of extensional fixed points for computable functionals (see, e.g., Rogers 1987: ch. 11.5)[^rogers-1987].
 
-[^note-25]: Kolmogorov provided this formulation in the context of his so-called *problem interpretation* of intuitionistic logic. In this setting the logical connectives are interpreted in terms of the *proof conditions* of the complex formulas in which they figure. This leads to the interpretation of a conditional $A \rightarrow B$ as an operation $f$ which transforms proofs $x$ of $A$ into proofs $f(x)$ of $B$. If propositions are understood as sets of their proofs in the manner of the [*Curry-Howard correspondence*](../p/proof-theory-development.md), then Kolmogorov’s definition is very close to the notion of a many-one reduction later proposed by Post (1944)[^post-1944]. Although Kolmogorov’s interpretation had only an indirect influence on the initial development of computability theory in the West, it was later formalized in terms of the notion of a *mass problem* (see, e.g., Rogers 1987: ch. 13.7)[^rogers-1987]. In this way it is possible to provide computability-theoretic interpretations of intuitionistic propositional (Médvédév 1955)[^médvédév-1955], first-order, and higher-order logic (Basu & Simpson 2016)[^basu-2016].
+[^note-25]: Kolmogorov provided this formulation in the context of his so-called *problem interpretation* of intuitionistic logic. In this setting the logical connectives are interpreted in terms of the *proof conditions* of the complex formulas in which they figure. This leads to the interpretation of a conditional $A \rightarrow B$ as an operation $f$ which transforms proofs $x$ of $A$ into proofs $f(x)$ of $B$. If propositions are understood as sets of their proofs in the manner of the [*Curry-Howard correspondence*](../p/proof-theory-development.md#LatDevNatDed), then Kolmogorov’s definition is very close to the notion of a many-one reduction later proposed by Post (1944)[^post-1944]. Although Kolmogorov’s interpretation had only an indirect influence on the initial development of computability theory in the West, it was later formalized in terms of the notion of a *mass problem* (see, e.g., Rogers 1987: ch. 13.7)[^rogers-1987]. In this way it is possible to provide computability-theoretic interpretations of intuitionistic propositional (Médvédév 1955)[^médvédév-1955], first-order, and higher-order logic (Basu & Simpson 2016)[^basu-2016].
 
 [^note-26]: Several other notions of reducibility and degree notions are also studied in computability theory based on similar ideas—e.g., one-one, truth table, Muchnik, and Medvedev reducibility (see, e.g., Rogers 1987 or Odifreddi 1999b)[^odifreddi-1999b][^rogers-1987]. A parallel set of notions of *feasible reducibility* are studied in [computational complexity theory](../c/computational-complexity.md) under the names of *Karp reductions* (which correspond to polynomial-time many-one reductions) and *Cook reductions* (which correspond to polynomial-time Turing reductions).
 

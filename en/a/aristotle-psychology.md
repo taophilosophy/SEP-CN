@@ -171,7 +171,7 @@ All of the translations of quotations from Aristotle’s work, in this main part
 
 ## Notes（原文脚注）
 
-[^note-1]: Readers wishing for a fuller introduction may wish to review the relevant section of the entry on [Aristotle](../a/aristotle.md).
+[^note-1]: Readers wishing for a fuller introduction may wish to review the relevant section of the entry on [Aristotle](../a/aristotle.md#Hyl).
 
 ### Notes to [Supplement D. Psychic Mereology](aristotle-psychology.psychic-mereology.md)
 

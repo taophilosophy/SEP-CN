@@ -165,7 +165,7 @@ algorithmic problems. Despite functioning in a different way from
 traditional, Turing machine-like devices, CA with suitable rules can
 emulate a universal
  <a href="../turing-machine/">Turing machine (see entry)</a>,
- and therefore compute, given Turing&rsquo;s thesis (see entry on
+ and therefore compute, given Turing&rsquo;s thesis (see the entry on
  <a href="../church-turing/">Church-Turing thesis</a>),
  anything computable.</p>
 
@@ -197,7 +197,7 @@ Chaos hypothesis, a key CA-related conjecture in complexity theory.
 Sections 2.5&ndash;2.7 generalize to automata occupying more than one
 spatial dimension, and/or relaxing some parameters in the definition
 of 2.1. We focus on the Game of Life&mdash;possibly the most popular
-CA&mdash;and its computational capabilities. </p>
+CA&mdash;and its computational capabilities.</p>
 
 <p>
 Section 3 describes four main uses of CA in philosophical
@@ -213,71 +213,47 @@ Finally, Section 3.4 addresses ontological issues ranging from the
 sense in which CA count as modelling portions of reality, to the bold
 philosophical conjecture of some scientists, who claim that the
 physical world itself may be, at its bottom, a discrete, digital
-automaton. </p>
+automaton.</p>
 </div> 
 
-<div id="toc">
+<div id="toc"><!--Entry Contents-->
+<ul>
+	<li><a href="#Intr">1. Introduction</a>
+
+	<ul>
+		<li><a href="#GettStarVerySimpCA">1.1 Getting Started: A Very Simple CA</a></li>
+		<li><a href="#OverCAsCapa">1.2 An Overview of CA&rsquo;s Capabilities</a></li>
+		<li><a href="#BrieHist">1.3 A Brief History</a></li>
+	</ul>
+	</li>
+	<li><a href="#SomeBasiNotiResu">2. Some Basic Notions and Results</a>
+	<ul>
+		<li><a href="#BasiDefi">2.1 Basic Definitions</a></li>
+		<li><a href="#WolfClasSche">2.2 The Wolfram Classification Scheme</a></li>
+		<li><a href="#Clas256Rule">2.3 The Classes of the 256 Rules</a></li>
+		<li><a href="#EdgeChao">2.4 The Edge of Chaos</a></li>
+		<li><a href="#CADimeGameLife">2.5 CA in More Dimensions: the <em>Game of Life</em></a></li>
+		<li><a href="#LifeUnivTuriMach">2.6 <em>Life</em> as a Universal Turing Machine </a></li>
+		<li><a href="#FurtCA">2.7 Further CA </a></li>
+	</ul>
+	</li>
+	<li><a href="#CAPhil">3. CA and Philosophy</a>
+	<ul>
+		<li><a href="#CAEmer">3.1 CA and Emergence </a></li>
+		<li><a href="#CAFreeWill">3.2 CA and Free Will </a></li>
+		<li><a href="#CAPhilComp">3.3 CA and the Philosophy of Computation </a></li>
+		<li><a href="#CAModeReal">3.4 CA as Models of Reality </a></li>
+	</ul>
+	</li>
+	<li><a href="#ConcRema">4. Concluding Remarks</a></li>
+	<li><a href="#Bib">Bibliography</a></li>
+	<li><a href="#Aca">Academic Tools</a></li>
+	<li><a href="#Oth">Other Internet Resources</a></li>
+	<li><a href="#Rel">Related Entries</a></li>
+</ul>
 <!--Entry Contents-->
 
-<ul>
-
- <li><a href="#Intr">1. Introduction</a>
- 
-<ul>
-
- <li><a href="#GettStarVerySimpCA">1.1 Getting Started: A Very Simple CA</a></li>
- 
- <li><a href="#OverCAsCapa">1.2 An Overview of CA&rsquo;s Capabilities</a></li>
- 
- <li><a href="#BrieHist">1.3 A Brief History</a></li>
- </ul></li>
-
- <li><a href="#SomeBasiNotiResu">2. Some Basic Notions and Results</a>
- 
-<ul>
-
- <li><a href="#BasiDefi">2.1 Basic Definitions</a></li>
- 
- <li><a href="#WolfClasSche">2.2 The Wolfram Classification Scheme</a></li>
- 
- <li><a href="#Clas256Rule">2.3 The Classes of the 256 Rules</a></li>
- 
- <li><a href="#EdgeChao">2.4 The Edge of Chaos</a></li>
- 
- <li><a href="#CADimeGameLife">2.5 CA in More Dimensions: the <em>Game of Life</em></a></li>
- 
- <li><a href="#LifeUnivTuriMach">2.6 <em>Life</em> as a Universal Turing Machine </a></li>
- 
- <li><a href="#FurtCA">2.7 Further CA </a></li>
- </ul></li>
-
- <li><a href="#CAPhil">3. CA and Philosophy</a>
- 
-<ul>
-
- <li><a href="#CAEmer">3.1 CA and Emergence </a></li>
- 
- <li><a href="#CAFreeWill">3.2 CA and Free Will </a></li>
- 
- <li><a href="#CAPhilComp">3.3 CA and the Philosophy of Computation </a></li>
- 
- <li><a href="#CAModeReal">3.4 CA as Models of Reality </a></li>
- </ul></li>
-
- <li><a href="#ConcRema">4. Concluding Remarks</a></li>
- 
- <li><a href="#Bib">Bibliography</a></li>
- 
- <li><a href="#Aca">Academic Tools</a></li>
- 
- <li><a href="#Oth">Other Internet Resources</a></li>
- 
- <li><a href="#Rel">Related Entries</a></li>
- </ul>
-<!--Entry Contents-->
-
-<hr />
-</div>
+<hr /></div>
 
 <div id="main-text">
 
@@ -295,7 +271,7 @@ each cell. At each time step, each cell updates its status in response
 to what happens to its neighboring cells, following the rule.</p>
 
 <div class="figure avoid-break" id="fig1">
-<img src="fig1.jpg" alt="Fig. 1" width="500" />
+<img alt="Fig. 1" src="fig1.jpg" style="width:500px" />
 
 <p class="center">
 <span class="figlabel">Fig. 1</span></p>
@@ -307,7 +283,7 @@ in the beginning. So think of
  <a href="#fig1">Fig. 1</a>
  as representing the front row of a high school classroom. Each box
 stands for a student wearing (black) or not wearing (white) a hat. Let
-us make the two following assumptions: </p>
+us make the two following assumptions:</p>
 
 <blockquote>
 
@@ -316,7 +292,7 @@ us make the two following assumptions: </p>
 if one or the other&mdash;but not both&mdash;of the two classmates
 sitting immediately on her left and on her right has the hat in the
 current class (if nobody wears a hat, a hat is out of fashion; but if
-both neighbors wear it, a hat is now too popular to be trendy). </p>
+both neighbors wear it, a hat is now too popular to be trendy).</p>
 
 <p>
 <em>Initial class</em>: during the first class in the morning, only
@@ -325,22 +301,21 @@ one student in the middle shows up with a hat (see
  </blockquote>
 
 <div class="figure avoid-break" id="fig2">
-<img src="fig2.jpg" alt="Fig. 2" width="500" />
+<img alt="Fig. 2" src="fig2.jpg" style="width:500px" />
 
 <p class="center">
 <span class="figlabel">Fig. 2</span></p>
 </div>
 
 <p>
-
  <a href="#fig3">Fig. 3</a>
  shows what happens as time goes by. Consecutive rows represent the
-evolution in time through subsequent classes. </p>
+evolution in time through subsequent classes.</p>
 
 <!--pdf exclude begin-->
 
 <div class="figure avoid-break" id="fig3">
-<img src="fig3.jpg" alt="Fig. 3" width="500" />
+<img alt="Fig. 3" src="fig3.jpg" style="width:500px" />
 
 <p class="center">
 <span class="figlabel">Fig. 3</span></p>
@@ -349,7 +324,6 @@ evolution in time through subsequent classes. </p>
 <!--pdf exclude end-->
 
 <p>
-
  <a href="#fig3">Fig. 3</a>
  may be surprising. The evolutionary pattern displayed contrasts with
 the simplicity of the underlying law (the &ldquo;Hat rule&rdquo;) and
@@ -358,7 +332,7 @@ into account simple cells and two states). The global, emergent
 behavior of the system supervenes upon its local, simple features, at
 least in the following sense: the scale at which the decision to wear
 the hat is made (immediate neighbors) is not the scale at which the
-interesting patterns become manifest. </p>
+interesting patterns become manifest.</p>
 
 <!--pdf include  <div class="figure avoid-break" id="fig3">
 <img src="fig3.jpg" alt="Fig. 3" width="500" />
@@ -369,20 +343,20 @@ interesting patterns become manifest. </p>
 
 <p>
 This example is a paradigmatic illustration of what makes CA appealing
-to a vast range of researchers: </p>
+to a vast range of researchers:</p>
 
 <blockquote>
 
 <p>
 even perfect knowledge of individual decision rules does not always
 allow us to predict macroscopic structure. We get macro-surprises
-despite complete micro-knowledge. (Epstein 1999: 48) </p>
+despite complete micro-knowledge. (Epstein 1999: 48)</p>
 </blockquote>
 
 <p>
-Since the notion of <em>emergence</em> and the micro&ndash;macro interplay
-have such an important role in science and philosophy (see the entries
-on
+Since the notion of <em>emergence</em> and the micro&ndash;macro
+interplay have such an important role in science and philosophy (see
+the entries on
  <a href="../supervenience/">supervenience</a>
  and
  <a href="../properties-emergent/">emergent properties</a>;
@@ -390,7 +364,7 @@ on
 2&ndash;13; Gell-Mann 1994: Ch. 9), it has been suggested that many
 scientific as well as conceptual puzzles can be addressed by adopting
 the CA perspective. Stephen Wolfram has gone as far as claiming that
-CA may help us to solve longstanding issues in philosophy: </p>
+CA may help us to solve longstanding issues in philosophy:</p>
 
 <blockquote>
 Among them [the fundamental issues philosophers address] are questions
@@ -405,7 +379,7 @@ about how things are supposed to work. But my discoveries in this book
 
 <p>
 These are very bold claims. In order to assess them, let us take a
-closer look at the field. </p>
+closer look at the field.</p>
 
 <h3 id="OverCAsCapa">1.2 An Overview of CA&rsquo;s Capabilities</h3>
 
@@ -416,7 +390,7 @@ One may wonder how many variations are possible on such a basic
 framework. To address this issue, let us begin by considering how
 Andrew Ilachinski, in his review of the literature, narrows down CA
 applications to four main areas, which will be referred to in the rest
-of this entry (Ilachinski 2001: 7): </p>
+of this entry (Ilachinski 2001: 7):</p>
 
 <dl class="sentag tag3em">
 <dt id="CA1">(CA<sub>1</sub>)</dt>
@@ -431,7 +405,6 @@ complexity.</dd>
 </dl>
 
 <p>
-
  <a href="#CA1">(CA<sub>1</sub>)</a>
  emphasizes that CA perform computations. Just like Turing machines,
 they can be specified in mathematical terms, and implemented in
@@ -448,32 +421,30 @@ Ilachinski 2001: 8), but apart from engineering issues,
  <a href="#CA1">(CA<sub>1</sub>)</a>
  also points to major conceptual questions, such as how exactly a
 universal Turing machine and an automaton can be rigorously compared
-(see Beraldo-de-Ara&uacute;jo &amp; Baravalle 2017) and what
-are, if any, the philosophical implications of this comparison (see
-Wolfram 2002: Ch. 12). </p>
+(see Beraldo-de-Ara&uacute;jo &amp; Baravalle 2017) and what are, if
+any, the philosophical implications of this comparison (see Wolfram
+2002: Ch. 12).</p>
 
 <p>
-
  <a href="#CA2">(CA<sub>2</sub>)</a>
  comprises scientific applications of CA to the modelling of specific
 problems&mdash;to mention just a few: urban evolution (Batty 2005),
 Ising models (Creutz 1986), neural networks (Franceschetti et al.
 1992: 124&ndash;128), lattice fluids (Barberousse &amp; Imbert 2013),
 security (Ray et al. 2023 [Other Internet Resources]), bioinformatics
-(Xiao et al. 2011), and
-even turbulence phenomena (Chen et al. 1983). As Ilachinski remarks,
-for instance, discrete models of turbulence show that </p>
+(Xiao et al. 2011), and even turbulence phenomena (Chen et al. 1983).
+As Ilachinski remarks, for instance, discrete models of turbulence
+show that</p>
 
 <blockquote>
 
 <p>
 very simple finite dynamical implementations of local conservation
 laws are capable of exactly reproducing continuum system behavior on
-the macroscale. (Ilachinski 2001: 8) </p>
+the macroscale. (Ilachinski 2001: 8)</p>
 </blockquote>
 
 <p>
-
  <a href="#CA3">(CA<sub>3</sub>)</a>
  and
  <a href="#CA4">(CA<sub>4</sub>)</a>
@@ -485,8 +456,8 @@ and the attribution of high-level concepts to emergent patterns
 (Dennett 1991, 2003). As for
  <a href="#CA4">(CA<sub>4</sub>)</a>,
  CA can provide an account of microphysical dynamics by representing
-discrete counterparts of quantum field theories (see entry on
- <a href="../quantum-field-theory/">Quantum Field Theory</a>)
+discrete counterparts of quantum field theories (see the entry on
+ <a href="../quantum-field-theory/">quantum field theory</a>)
  alternative to the standard continuous frames. But the more
 philosophical, and quite bolder, claim in this area is that nature
 itself may be a CA: Edward Fredkin, for instance, has advanced his
@@ -517,9 +488,8 @@ complicated dynamics, and was capable of self-reproduction. Von
 Neumann&rsquo;s CA was also the first discrete parallel computational
 model in history formally shown to be a universal computer, i.e.,
 capable of emulating a universal Turing machine and computing all
- <a href="../recursive-functions/">recursive functions (see entry)</a>.
- </p>
-
+ <a href="../recursive-functions/">recursive functions (see entry)</a>.</p>
+ 
 <p>
 In the early Sixties, E.F. Moore (1962) and Myhill (1963) proved the
 Garden-of-Eden theorems stating conditions for the existence of
@@ -543,7 +513,7 @@ groundwork for further research. A particular transition rule for
 one-dimensional CA, known as <em>Rule 110</em>, was conjectured to be
 universal by Wolfram. Some twenty years after the conjecture, Matthew
 Cook proved that <em>Rule 110</em> is capable of universal computation
-(Cook 2004; Wolfram 2002 also contains a sketch of the proof). </p>
+(Cook 2004; Wolfram 2002 also contains a sketch of the proof).</p>
 
 <h2 id="SomeBasiNotiResu">2. Some Basic Notions and Results</h2>
 
@@ -553,7 +523,7 @@ Cook proved that <em>Rule 110</em> is capable of universal computation
 We are now taking a closer look at CA, focusing on models and results
 of philosophical interest. Although the variety of systems to be found
 in the CA literature is vast, one can generate virtually all CA by
-tuning the four parameters that define their structure: </p>
+tuning the four parameters that define their structure:</p>
 
 <ol type="a">
 
@@ -578,16 +548,16 @@ a distance&rdquo; are not allowed.</li>
 <li><em>Discrete dynamics</em>: At each time step, each cell updates
 its current state according to a deterministic transition function
 \(\phi: \Sigma^n \rightarrow \Sigma\) mapping neighborhood
-configurations (<i>n</i>-tuples of states of \(\Sigma\)) to
+configurations (<em>n</em>-tuples of states of \(\Sigma\)) to
 \(\Sigma\). It is also usually, though not necessarily, assumed that
 (i) the update is <em>synchronous</em>, and (ii) \(\phi\) takes as
-input at time step <i>t</i> the neighborhood states at the immediately
-<em>previous</em> time step \(t - 1\).</li>
+input at time step <em>t</em> the neighborhood states at the
+immediately <em>previous</em> time step \(t - 1\).</li>
 </ol>
 
 <p>
 One can exhaustively describe, for instance, the automaton of our
-classroom example: </p>
+classroom example:</p>
 
 <ol type="a">
 
@@ -598,26 +568,24 @@ so \(|\Sigma| = 2\).</li>
 
 <li>Each cell&rsquo;s neighborhood is composed by the two nearest
 cells. If we index the cells by the integers, so that \(c_i\) is cell
-number <i>i</i>, then the neighborhood of \(c_i\) is \(N(c_i) =
+number <em>i</em>, then the neighborhood of \(c_i\) is \(N(c_i) =
 \langle c_{i - 1}, c_{i + 1}\rangle\).</li>
 
 <li>The transition rule \(\phi\) is simple: At each time step
-<i>t</i>, a cell state is 1 if exactly one of the neighboring cells
+<em>t</em>, a cell state is 1 if exactly one of the neighboring cells
 was 1 at \(t - 1, 0\) otherwise.</li>
 </ol>
 
 <p>
 A rule for a CA can be expressed as a conditional instruction:
 &ldquo;If the neighborhood is this-and-this, then turn to state
-<i>s</i>&rdquo;. One can write the general form of the rule for
-one-dimensional CA: </p> 
-\[\tag{Rule1D}
-\sigma_i (t + 1) = \phi(\sigma_{i - r} (t), \sigma_{i - r + 1} (t), \ldots, \sigma_{i + r - 1} (t), \sigma_{i + r} (t))
-\]
+<em>s</em>&rdquo;. One can write the general form of the rule for
+one-dimensional CA:</p> 
+\[\tag{Rule1D} \sigma_i (t + 1) = \phi(\sigma_{i - r} (t), \sigma_{i - r + 1} (t), \ldots, \sigma_{i + r - 1} (t), \sigma_{i + r} (t)) \]
 
 <p>
 where \(\sigma_{i}(t) \in \Sigma = \{0, 1, \ldots, k - 1\}\) is the
-state of cell number <i>i</i> at time step <i>t</i>; <i>r</i>
+state of cell number <em>i</em> at time step <em>t</em>; <em>r</em>
 specifies the <em>range</em>, that is, how many cells on any side
 count as neighbors for a given cell; and \(\phi\) is defined
 explicitly by assigning values in \(\Sigma\) to each of the \(k^{2r+1}
@@ -625,11 +593,11 @@ explicitly by assigning values in \(\Sigma\) to each of the \(k^{2r+1}
 configurations. For example, with \(r = 1, \Sigma = \{1, 0\}\), a
 possible transition rule \(\phi\) can be expressed as in
  <a href="#fig4">Fig. 4</a>
- (with 1 being represented as <em>black</em>, 0 as <em>white</em>):
-</p>
+ (with 1 being represented as <em>black</em>, 0 as
+<em>white</em>):</p>
 
 <div class="figure avoid-break" id="fig4">
-<img src="fig4.jpg" alt="Fig. 4" width="400" />
+<img alt="Fig. 4" src="fig4.jpg" style="width:400px" />
 
 <p class="center">
 <span class="figlabel">Fig. 4</span></p>
@@ -637,11 +605,11 @@ possible transition rule \(\phi\) can be expressed as in
 
 <p>
 For a given cell, each triple at the top represents a possible
-neighborhood configuration at <i>t</i>, the cell at issue being the
+neighborhood configuration at <em>t</em>, the cell at issue being the
 one in the middle: for each configuration, the square at the bottom
 specifies the cell&rsquo;s state at \(t + 1\). This is our classroom
 example: you will have a black cell just in case precisely one of the
-neighbors was black. </p>
+neighbors was black.</p>
 
 <h3 id="WolfClasSche">2.2 The Wolfram Classification Scheme</h3>
 
@@ -675,21 +643,21 @@ scheme.</p>
 
 <p class="center" style="margin:10px 0 0; line-height:3ex">
 <span class="figlabel">Class<sub>1</sub></span> rules leading to
-homogeneous states, all cells stably ending up with the same value:
-</p>
+homogeneous states, all cells stably ending up with the same
+value:</p>
 
 <div style="width:45%;display:inline-block;">
 
 <p class="center" style="margin:0;background-color:#CCCCCC">
 <em>Rule 250</em></p>
-<img src="rule250.jpg" alt="Rule 250" />
+<img alt="Rule 250" src="rule250.jpg" />
 </div>
 
 <div style="width:45%;display:inline-block;">
 
 <p class="center" style="margin:0;background-color:#CCCCCC">
 <em>Rule 254</em></p>
-<img src="rule254.jpg" alt="Rule 254" />
+<img alt="Rule 254" src="rule254.jpg" />
 </div>
 </div>
 
@@ -697,20 +665,20 @@ homogeneous states, all cells stably ending up with the same value:
 
 <p class="center" style="margin:10px 0 0; line-height:3ex">
 <span class="figlabel">Class<sub>2</sub></span> rules leading to
-stable structures or simple periodic patterns: </p>
+stable structures or simple periodic patterns:</p>
 
 <div style="width:45%;display:inline-block;">
 
 <p class="center" style="margin:0;background-color:#CCCCCC">
 <em>Rule 4</em></p>
-<img src="rule4.jpg" alt="Rule 4" />
+<img alt="Rule 4" src="rule4.jpg" />
 </div>
 
 <div style="width:45%;display:inline-block;">
 
 <p class="center" style="margin:0;background-color:#CCCCCC">
 <em>Rule 108</em></p>
-<img src="rule108.jpg" alt="Rule 108" />
+<img alt="Rule 108" src="rule108.jpg" />
 </div>
 </div>
 
@@ -718,20 +686,20 @@ stable structures or simple periodic patterns: </p>
 
 <p class="center" style="margin:0; line-height:3ex">
 <span class="figlabel">Class<sub>3</sub></span> rules leading to
-seemingly chaotic, non-periodic behavior: </p>
+seemingly chaotic, non-periodic behavior:</p>
 
 <div style="width:45%;display:inline-block;">
 
 <p style="margin:0;background-color:#CCCCCC">
 <em>Rule 30</em></p>
-<img src="rule30.jpg" alt="Rule 30" />
+<img alt="Rule 30" src="rule30.jpg" />
 </div>
 
 <div style="width:45%;display:inline-block;">
 
 <p class="center" style="margin:0;background-color:#CCCCCC">
 <em>Rule 90</em></p>
-<img src="rule90.jpg" alt="Rule 90" />
+<img alt="Rule 90" src="rule90.jpg" />
 </div>
 </div>
 
@@ -739,21 +707,21 @@ seemingly chaotic, non-periodic behavior: </p>
 
 <p class="center" style="margin:0; line-height:3ex">
 <span class="figlabel">Class<sub>4</sub></span> rules leading to
-complex patterns and structures propagating locally in the lattice:
-</p>
+complex patterns and structures propagating locally in the
+lattice:</p>
 
 <div style="width:45%;display:inline-block;">
 
 <p class="center" style="margin:0;background-color:#CCCCCC">
 <em>Rule 54</em></p>
-<img src="rule54.jpg" alt="Rule 54" />
+<img alt="Rule 54" src="rule54.jpg" />
 </div>
 
-<div style="width:45%;display:inline-block;" id="Rule110">
+<div id="Rule110" style="width:45%;display:inline-block;">
 
 <p class="center" style="margin:0;background-color:#CCCCCC">
 <em>Rule 110</em></p>
-<img src="rule110.jpg" alt="Rule 110" />
+<img alt="Rule 110" src="rule110.jpg" />
 </div>
 </div>
 </div>
@@ -764,7 +732,7 @@ configurations. Rules in Class<sub>2</sub> produce a uniform final
 pattern, or a cycling between final patterns, depending on the initial
 configurations. The configurations produced by members of
 Class<sub>3</sub> are pretty much random-looking, although some
-regular patterns and structures may be present. </p>
+regular patterns and structures may be present.</p>
 
 <p>
 Class<sub>4</sub> deserves special attention. If we observe the
@@ -783,7 +751,7 @@ propagate in time and space without undergoing important decay. The
 amount of unpredictability in the behavior of Class<sub>4</sub> rules
 also hints at computationally interesting features: by the Halting
 Theorem (see section in entry on
- <a href="../turing-machine/#HaltProbEnts">Turing machines</a>),
+ <a href="https://plato.stanford.edu/entries/turing-machine/#HaltProbEnts">Turing machines</a>),
  it is a key feature of universal computation that one cannot in
 principle predict whether a given computation will halt given a
 certain input. These insights led Wolfram to conjecture that
@@ -805,7 +773,7 @@ universal.</p>
 The intermediate nature of Class<sub>4</sub> rules is connected to the
 idea that <em>interesting</em> complexity, such as the one displayed
 by biological entities and their dynamics, lies in a middle area
-between the two extremes of boring regularities and noisy chaos: </p>
+between the two extremes of boring regularities and noisy chaos:</p>
 
 <blockquote>
 
@@ -841,8 +809,9 @@ italics):</p>
 <div class="center avoid-break">
 
 <table class="all-rules cellpad-med-dense centered">
+<tbody>
 <tr>
-  <td>&nbsp;</td>
+  <td> </td>
   <td style="background-color:lavender"><strong>110</strong></td>
   <td><strong>111</strong></td>
   <td><strong>108</strong></td>
@@ -855,7 +824,7 @@ italics):</p>
 <tr>
   <td><em>000</em></td>
   <td style="background-color:lavender">0</td>
-  <td style="background-color:lightyellow"><i>1</i></td>
+  <td style="background-color:lightyellow"><em>1</em></td>
   <td>0</td>
   <td>0</td>
   <td>0</td>
@@ -867,7 +836,7 @@ italics):</p>
   <td><em>001</em></td>
   <td style="background-color:lavender">1</td>
   <td>1</td>
-  <td style="background-color:lightyellow"><i>0</i></td>
+  <td style="background-color:lightyellow"><em>0</em></td>
   <td>1</td>
   <td>1</td>
   <td>1</td>
@@ -879,7 +848,7 @@ italics):</p>
   <td style="background-color:lavender">1</td>
   <td>1</td>
   <td>1</td>
-  <td style="background-color:lightyellow"><i>0</i></td>
+  <td style="background-color:lightyellow"><em>0</em></td>
   <td>1</td>
   <td>1</td>
   <td>1</td>
@@ -891,7 +860,7 @@ italics):</p>
   <td>1</td>
   <td>1</td>
   <td>1</td>
-  <td style="background-color:lightyellow"><i>0</i></td>
+  <td style="background-color:lightyellow"><em>0</em></td>
   <td>1</td>
   <td>1</td>
   <td>1</td>
@@ -903,7 +872,7 @@ italics):</p>
   <td>0</td>
   <td>0</td>
   <td>0</td>
-  <td style="background-color:lightyellow"><i>1</i></td>
+  <td style="background-color:lightyellow"><em>1</em></td>
   <td>0</td>
   <td>0</td>
   <td>0</td> </tr>
@@ -915,7 +884,7 @@ italics):</p>
   <td>1</td>
   <td>1</td>
   <td>1</td>
-  <td style="background-color:lightyellow"><i>0</i></td>
+  <td style="background-color:lightyellow"><em>0</em></td>
   <td>1</td>
   <td>1</td> </tr>
 <tr>
@@ -927,7 +896,7 @@ italics):</p>
   <td>1</td>
   <td>1</td>
   <td>1</td>
-  <td style="background-color:lightyellow"><i>0</i></td>
+  <td style="background-color:lightyellow"><em>0</em></td>
   <td>1</td> </tr>
 <tr>
   <td><em>111</em></td>
@@ -939,8 +908,8 @@ italics):</p>
   <td>0</td>
   <td>0</td>
   <td>0</td>
-  <td style="background-color:lightyellow"><i>1</i></td> </tr>
-<tr style="background-color:#CCCCCC;">
+  <td style="background-color:lightyellow"><em>1</em></td> </tr>
+<tr style="background-color:#cccccc">
   <td>Class</td>
   <td>4</td>
   <td>2</td>
@@ -950,7 +919,7 @@ italics):</p>
   <td>3</td>
   <td>1</td>
   <td>2</td>
-  <td>1</td> </tr>
+  <td>1</td> </tr> </tbody>
 </table>
 </div>
 
@@ -978,14 +947,15 @@ Miller &amp; Page 2001: 133).</p>
 
 <div class="centered avoid-break">
 
-<table class="all-rules cellpad-med-dense centered cell-center">
+<table class="all-rules cell-center cellpad-med-dense centered">
+<tbody>
 <tr>
   <td><strong>\(\lambda\)</strong></td>
   <td><strong>All Rules</strong></td>
   <td><strong>Chaotic Rules</strong></td>
   <td><strong>Complex Rules</strong></td> </tr>
 <tr>
-  <td><i>0</i></td>
+  <td><em>0</em></td>
   <td>1</td>
   <td>0</td>
   <td>0</td> </tr>
@@ -1004,7 +974,7 @@ Miller &amp; Page 2001: 133).</p>
   <td>56</td>
   <td>4</td>
   <td>1</td> </tr>
-<tr style="background-color:#CCCCCC;">
+<tr style="background-color:#cccccc">
   <td><em>1/2</em></td>
   <td>70</td>
   <td>20</td>
@@ -1025,10 +995,10 @@ Miller &amp; Page 2001: 133).</p>
   <td>0</td>
   <td>0</td> </tr>
 <tr>
-  <td><i>1</i></td>
+  <td><em>1</em></td>
   <td>1</td>
   <td>0</td>
-  <td>0</td> </tr>
+  <td>0</td> </tr> </tbody>
 </table>
 </div>
 
@@ -1045,9 +1015,10 @@ even paradigmatic ones:</p>
 
 <div class="centered">
 
-<table class="all-rules cellpad-med-dense centered cell-center">
+<table class="all-rules cell-center cellpad-med-dense centered">
+<tbody>
 <tr>
-  <td>&nbsp;</td>
+  <td> </td>
   <td><strong>110</strong></td>
   <td><strong>111</strong></td>
   <td><strong>108</strong></td>
@@ -1058,7 +1029,7 @@ even paradigmatic ones:</p>
   <td><strong>46</strong></td>
   <td><strong>228</strong></td> </tr>
 <tr>
-  <td>\(\lambda\) </td>
+  <td>\(\lambda\)</td>
   <td>5/8</td>
   <td>3/4</td>
   <td>1/2</td>
@@ -1067,21 +1038,21 @@ even paradigmatic ones:</p>
   <td>3/4</td>
   <td>1/2</td>
   <td>1/2</td>
-  <td>3/4</td> </tr>
+  <td>3/4</td> </tr> </tbody>
 </table>
 </div>
 
 <p>
 As the table shows, among the <em>Rule 110</em> neighbors, some
 chaotic rules \(\phi\) have \(\lambda(\phi) = 3/4\), some cyclic ones
-have \(\lambda(\phi) = 1/2\) and, indeed, </p>
+have \(\lambda(\phi) = 1/2\) and, indeed,</p>
 
 <blockquote>
 
 <p>
 every one of the rules classified as complex in this space has at
 least one chaotic neighbor with a lower \(\lambda\) value and one with
-higher value. (Miller &amp; Page 2007: 135) </p>
+higher value. (Miller &amp; Page 2007: 135)</p>
 </blockquote>
 
 <p>
@@ -1092,7 +1063,7 @@ they report that serious computational phenomena take place much
 closer to a chaotic \(\lambda(\phi) = 1/2\) than it was previously
 thought. Apart from technical points, a conceptual flaw in the
 original findings is the use of aggregate statistics, which are
-difficult to interpret in a high variance context: </p>
+difficult to interpret in a high variance context:</p>
 
 <blockquote>
 
@@ -1101,7 +1072,7 @@ if, instead, the hypotheses are concerned with generic, statistical
 properties of CA rule space&mdash;the &ldquo;average&rdquo; behavior
 of an &ldquo;average CA&rdquo; at a given \(\lambda\)&mdash;then the
 notion of &ldquo;average behavior&rdquo; must be better defined.
-(Mitchell, Hraber, &amp; Crutchfield 1994: 14) </p>
+(Mitchell, Hraber, &amp; Crutchfield 1994: 14)</p>
 </blockquote>
 
 <p>
@@ -1111,7 +1082,7 @@ straightforwardly correlated with the simple \(\lambda\)), the
 interest in the connection between computational capabilities and
 phase transitions in the CA rule space has been growing since then. We
 will consider such developments below, specifically in the context of
-CA and the philosophy of computation. </p>
+CA and the philosophy of computation.</p>
 
 <h3 id="CADimeGameLife">2.5 CA in More Dimensions: the <em>Game of Life</em></h3>
 
@@ -1135,7 +1106,7 @@ comprising all the eight immediately adjacent cells.</p>
 <p>
 By way of example, we introduce the famous <em>Game of Life</em> (or,
 more briefly, <em>Life</em>) by John Conway (see Berkelamp, Conway,
-&amp; Guy 1982). <em>Life</em> fits well with our usual schema: </p>
+&amp; Guy 1982). <em>Life</em> fits well with our usual schema:</p>
 
 <ol type="a">
 
@@ -1149,7 +1120,7 @@ cell, 0 as the state of being dead).</li>
 neighboring cells (the Moore neighborhood).</li>
 
 <li><em>Life</em>&rsquo;s transition rule goes as follows. At each
-time step <i>t</i> exactly one of three things can happen to a cell:
+time step <em>t</em> exactly one of three things can happen to a cell:
 
 <ol type="i">
 
@@ -1161,19 +1132,19 @@ at \(t - 1\);</li>
 the cell state is still 1 if either two or three neighbors were 1
 (alive) at \(t - 1\);</li>
 
-<li> <em>Death</em>: If the cell state at \(t - 1\) was 1 (alive), the
+<li><em>Death</em>: If the cell state at \(t - 1\) was 1 (alive), the
 cell state becomes 0 (dead) if either fewer than two or more than
 three neighbors were 1 (alive) at \(t - 1\) (cells can die of
 &ldquo;loneliness&rdquo; or &ldquo;overpopulation&rdquo;).</li>
-</ol> </li>
+</ol></li>
 </ol>
 
 <p>
 <em>Life</em> would definitely be considered a Class<sub>4</sub> CA by
 Wolfram&rsquo;s taxonomy. In this simple setting, periodic structures,
 stable blocks and complex moving patterns come into existence, even
-starting from a very simple initial configuration. Conway remarked:
-</p>
+starting from a very simple initial configuration. Conway
+remarked:</p>
 
 <blockquote>
 
@@ -1181,7 +1152,7 @@ starting from a very simple initial configuration. Conway remarked:
 It&rsquo;s probable, given a large enough <em>Life</em> space,
 initially in a random state, that after a long time, intelligent,
 self-reproducing animals will emerge and populate some parts of the
-space. (cited in Ilachinski 2001: 131) </p>
+space. (cited in Ilachinski 2001: 131)</p>
 </blockquote>
 
 <p>
@@ -1201,21 +1172,21 @@ travel the <em>Life</em> grid in a 4-time step cycle:</p>
 <em>Glider</em></p>
 
 <div style="width:32%;display:inline-block;">
-<img src="glider1.jpg" alt="Glider 1" />
+<img alt="Glider 1" src="glider1.jpg" />
 
 <p class="center">
 \(t_{0}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="glider2.jpg" alt="Glider 2" />
+<img alt="Glider 2" src="glider2.jpg" />
 
 <p class="center">
 \(t_{1}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="glider3.jpg" alt="Glider 3" />
+<img alt="Glider 3" src="glider3.jpg" />
 
 <p class="center">
 \(t_{12}\)</p>
@@ -1225,7 +1196,7 @@ travel the <em>Life</em> grid in a 4-time step cycle:</p>
 <p>
 <em>Toads</em> are period 2 blinking configurations: together with
 <em>Blinkers</em> and <em>Beacons</em> they are the simplest
-oscillators of the universe. </p>
+oscillators of the universe.</p>
 
 <div class="figure avoid-break center">
 
@@ -1233,21 +1204,21 @@ oscillators of the universe. </p>
 <em>Toad</em></p>
 
 <div style="width:32%;display:inline-block;">
-<img src="toad1.jpg" alt="Toad 1" />
+<img alt="Toad 1" src="toad1.jpg" />
 
 <p class="center">
 \(t_{0}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="toad2.jpg" alt="Toad 2" />
+<img alt="Toad 2" src="toad2.jpg" />
 
 <p class="center">
 \(t_{1}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="toad3.jpg" alt="Toad 3" />
+<img alt="Toad 3" src="toad3.jpg" />
 
 <p class="center">
 \(t_{3}\)</p>
@@ -1266,21 +1237,21 @@ abilities).</p>
 <em>An Eater devouring a Glider</em></p>
 
 <div style="width:32%;display:inline-block;">
-<img src="eater1.jpg" alt="Eater 1" />
+<img alt="Eater 1" src="eater1.jpg" />
 
 <p class="center">
 \(t_{0}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="eater2.jpg" alt="Eater 2" />
+<img alt="Eater 2" src="eater2.jpg" />
 
 <p class="center">
 \(t_{2}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="eater3.jpg" alt="Eater 3" />
+<img alt="Eater 3" src="eater3.jpg" />
 
 <p class="center">
 \(t_{4}\)</p>
@@ -1290,12 +1261,12 @@ abilities).</p>
 <p>
 A typical evolution of <em>Life</em> starting from random initial
 conditions may contain all of the above notable figures and much more.
-Some initial configurations may end up, even after few time steps, into
-static or simple periodic structures. Other configurations, though,
-can produce non-periodic, increasingly complex environments whose
-development can be unpredictable (even in the computational sense we
-are about to explore). As Ilachinski has suggestively conjectured from
-this: </p>
+Some initial configurations may end up, even after few time steps,
+into static or simple periodic structures. Other configurations,
+though, can produce non-periodic, increasingly complex environments
+whose development can be unpredictable (even in the computational
+sense we are about to explore). As Ilachinski has suggestively
+conjectured from this:</p>
 
 <blockquote>
 
@@ -1312,42 +1283,42 @@ more complex, possibly sentient, &ldquo;organisms&rdquo;. (Ilachinski
 <div class="figure center">
 
 <div style="width:32%;display:inline-block;">
-<img src="life1.jpg" alt="Life 1" />
+<img alt="Life 1" src="life1.jpg" />
 
 <p class="center">
 \(t_{0}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="life2.jpg" alt="Life 2" />
+<img alt="Life 2" src="life2.jpg" />
 
 <p class="center">
 \(t_{10}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="life3.jpg" alt="Life 3" />
+<img alt="Life 3" src="life3.jpg" />
 
 <p class="center">
 \(t_{20}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="life4.jpg" alt="Life 4" />
+<img alt="Life 4" src="life4.jpg" />
 
 <p class="center">
 \(t_{30}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="life5.jpg" alt="Life 5" />
+<img alt="Life 5" src="life5.jpg" />
 
-<p>
+<p class="center">
 \(t_{40}\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="life6.jpg" alt="Life 6" />
+<img alt="Life 6" src="life6.jpg" />
 
 <p class="center">
 \(t_{175}\)</p>
@@ -1372,7 +1343,7 @@ persistence, and continuity: as a toy universe we ourselves built, we
 feel we should know in advance what dynamics are allowed. This has
 been shown to be impossible, in a mathematically precise sense.</p>
 
-<h3 id="LifeUnivTuriMach">2.6 <em>Life</em> as a Universal Turing Machine </h3>
+<h3 id="LifeUnivTuriMach">2.6 <em>Life</em> as a Universal Turing Machine</h3>
 
 <p>
 Like any other CA, <em>Life</em> can be considered a computational
@@ -1384,7 +1355,7 @@ far, decoding it into an output string. But exactly what can
 everything a universal Turing machine can and therefore, taking on
 board Turing&rsquo;s Thesis, function as a general purpose computer: a
 suitable selection of initial conditions can ensure that the system
-carry out arbitrary algorithmic procedures. </p>
+carry out arbitrary algorithmic procedures.</p>
 
 <p>
 The proof of the universal computational capacities of <em>Life</em>
@@ -1424,9 +1395,9 @@ universal systems&mdash;defines the most efficient simulation of its
 own behavior&rdquo; (Ilachinski 2001: 15). This raises the important
 philosophical question of the limits of the predictability of any
 universe capable, just as <em>Life</em> is, of producing and hosting
-universal computers. </p>
+universal computers.</p>
 
-<h3 id="FurtCA">2.7 Further CA </h3>
+<h3 id="FurtCA">2.7 Further CA</h3>
 
 <p>
 Notwithstanding the historical and conceptual centrality of the CA
@@ -1472,8 +1443,8 @@ language of loss functions&rdquo; (Mordvintsev et al. 2020) for
 differentiable rules, and take advantage of the extensive tooling
 built for gradient-based numerical optimization: CA built on top of
 neural networks showcase (learned) asynchronous rules (Mordvintsev et
-al.  2020) for morphogenesis, as well as (learned) variable
-neighborhood composition (Grattarola et al. 2021). </p>
+al. 2020) for morphogenesis, as well as (learned) variable
+neighborhood composition (Grattarola et al. 2021).</p>
 
 <p>
 Finally, it is worth mentioning that <em>genetic algorithms</em> have
@@ -1492,9 +1463,9 @@ produced, both by philosophers and by scientists interested in the
 conceptual implications of their work. Among the interesting issues
 addressed through the CA approach in the philosophical market are the
 structure of emergence, free will, the nature of computation, and the
-physical plausibility of a digital world. </p>
+physical plausibility of a digital world.</p>
 
-<h3 id="CAEmer">3.1 CA and Emergence </h3>
+<h3 id="CAEmer">3.1 CA and Emergence</h3>
 
 <p>
 CA can be considered a paradigmatic locus for the study of phenomena
@@ -1520,8 +1491,8 @@ being a low-level simple and controllable environment, CA present
 themselves as a natural framework for tackling the problem in its
 purest form. On the other hand, CA researchers have recognized how the
 systemic and global features of a complex CA system can be hard to
-predict even with perfect knowledge of low-level entities and laws:
-</p>
+predict even with perfect knowledge of low-level entities and
+laws:</p>
 
 <blockquote>
 
@@ -1535,10 +1506,9 @@ that the system shows can nevertheless be highly complex. (Wolfram
 <p>
 Due to the local nature of a CA&rsquo;s operations, it is typically
 very hard, if not impossible, to understand the CA&rsquo;s global
-behavior &hellip; by directly examining either the bits in the
-lookup table or the temporal sequence of raw 1&ndash;0 spatial
-configurations of the lattice. (Hordijk, Crutchfield, &amp; Mitchell
-1996: 2)</p>
+behavior &hellip; by directly examining either the bits in the lookup
+table or the temporal sequence of raw 1&ndash;0 spatial configurations
+of the lattice. (Hordijk, Crutchfield, &amp; Mitchell 1996: 2)</p>
 </blockquote>
 
 <p>
@@ -1546,8 +1516,8 @@ Now the issue of detecting emergence is connected to the conceptual
 problems of defining what an emerging feature is: we need
 <em>some</em> idea of what we are looking for in order to scan the
 space-time evolution of a system and recognize its patterns. We may
-start with the four characterizations of emergence provided in
-Clark 2013. Emergence may be taken: </p>
+start with the four characterizations of emergence provided in Clark
+2013. Emergence may be taken:</p>
 
 <dl class="sentag tag3em">
 <dt id="E1">(E1)</dt>
@@ -1585,7 +1555,7 @@ sounds). According to the concept embodied in
 cyclic interactions give rise to stable and salient patterns of
 systemic behavior&rdquo; (Clark 2013: 134); in particular, the
 interactions are supposed to be nonlinear (a typical example are
-convection rolls in a fluid heated in a pan; see Kelso 1995: 5). </p>
+convection rolls in a fluid heated in a pan; see Kelso 1995: 5).</p>
 
 <p>
 Now the emergent properties attracting CA scholars&rsquo; attention,
@@ -1602,7 +1572,7 @@ global dynamics emerging from the local interactions of the CA cells
  In order to introduce the formal work on emergent CA computation, and
 to compare these findings with the available philosophical accounts,
 we can start again with a concrete example. This is the
-&ldquo;classification problem&rdquo;. </p>
+&ldquo;classification problem&rdquo;.</p>
 
 <p>
 We want to design a one-dimensional automaton that answers a simple
@@ -1612,12 +1582,12 @@ the ideal automaton will halt having all its cells turned white
 (black) after a given number of time steps (designing an automaton
 that always gives the right answer is not feasible in practice; so the
 performance is judged by the fraction of random initial conditions
-that are correctly classified). </p>
+that are correctly classified).</p>
 
 <div class="figure avoid-break center">
 
 <div style="width:32%;display:inline-block;vertical-align:top">
-<img src="classification1.jpg" alt="8 horizontal boxes with, from the left, the second, fourth, and sixth boxes black and the others white" />
+<img alt="8 horizontal boxes with, from the left, the second, fourth, and sixth boxes black and the others white" src="classification1.jpg" />
 
 <p class="center">
 \(t_0\)</p>
@@ -1628,7 +1598,7 @@ that are correctly classified). </p>
 </div>
 
 <div style="width:32%;display:inline-block;vertical-align:top;">
-<img src="classification3.jpg" alt="8 horizontal boxes, all white" />
+<img alt="8 horizontal boxes, all white" src="classification3.jpg" />
 
 <p class="center">
 \(t_n\)</p>
@@ -1660,10 +1630,10 @@ see Mitchell 2009: 22; for a general introduction see Mitchell 1998).
 The following is a diagram of the &ldquo;Rule \(\phi_{17083}\)&rdquo;,
 discovered by James Crutchfield and Melanie Mitchell (1995). The CA
 implementing the rule starts from an initial state with more white
-cells: </p>
+cells:</p>
 
 <div class="figure avoid-break" id="fig5">
-<img src="fig5.jpg" alt="Fig. 5" width="350" />
+<img alt="Fig. 5" src="fig5.jpg" style="width:350px" />
 
 <p class="center">
 <span class="figlabel">Fig. 5</span></p>
@@ -1684,11 +1654,11 @@ via such nonlinear dynamics? Building on previous works on computation
 theory applied to CA (Hanson &amp; Crutchfield 1992; Crutchfield &amp;
 Hanson 1993), Mitchell and Crutchfield filtered out from the original
 diagram what they call &ldquo;domains&rdquo;, i.e., dynamically
-homogeneous spatial regions (Crutchfield &amp; Mitchell 1995: 10745):
-</p>
+homogeneous spatial regions (Crutchfield &amp; Mitchell 1995:
+10745):</p>
 
 <div class="figure avoid-break" id="fig6">
-<img src="fig6.jpg" alt="Fig. 6" width="500" />
+<img alt="Fig. 6" src="fig6.jpg" style="width:500px" />
 
 <p class="center">
 <span class="figlabel">Fig. 6</span></p>
@@ -1700,14 +1670,14 @@ crucial to point out that their definition is rigorously mathematical.
 The whole process of domain-detection can be carried out
 algorithmically (see Hanson &amp; Crutchfield 1992 for details). When
 the boundary of a domain remains spatially localized over time, then
-the domain becomes a &ldquo;particle&rdquo;: </p>
+the domain becomes a &ldquo;particle&rdquo;:</p>
 
 <blockquote>
 
 <p>
 Embedded particles are a primary mechanism for carrying information
 &hellip; over long space-time distances. (&hellip;) Logical operations
-on the signals are performed when the particles interact.  The
+on the signals are performed when the particles interact. The
 collection of domains, domain walls, particles and particle
 interactions for a CA represents the basic information processing
 elements embedded in the CA&rsquo;s behavior&mdash;the CA&rsquo;s
@@ -1729,19 +1699,19 @@ then low density is mapped to an ambiguous-density signal &alpha;
 (Crutchfield &amp; Mitchell 1995: 10745). The whole computational
 mechanics is worth being explored in more detail, but we can already
 safely generalize to the basic philosophical point of this and related
-works. </p>
+works.</p>
 
 <p>
 According to O&rsquo;Connor and Wong 2015, in the context of dynamic
 systems and the study of complexity, emergence is characterized by
-most authors </p>
+most authors</p>
 
 <blockquote>
 
 <p>
 strictly in terms of limits on human knowledge of complex systems.
 Emergence for such theorists is fundamentally an epistemological, not
-metaphysical, category. (O&rsquo;Connor &amp; Wong 2015: Sec. 2) </p>
+metaphysical, category. (O&rsquo;Connor &amp; Wong 2015: Sec. 2)</p>
 </blockquote>
 
 <p>
@@ -1749,7 +1719,8 @@ But the Crutchfield&ndash;Mitchell approach suggests a different
 perspective. Firstly, the emergent (both in the
  <a href="#E2">E2</a>-
  and in the
- <a href="#E3">E3</a>-sense) computational properties in CA can in an important sense be
+ <a href="#E3">E3</a>-sense)
+ computational properties in CA can in an important sense be
 objectively defined (see Crutchfield 1994a and the more accessible
 Crutchfield 1994b): although it is customary in this setting to talk
 of emergent computation being &ldquo;in the eye of the
@@ -1763,9 +1734,9 @@ they are mathematically grounded on the basic features of the system,
 despite not being explicitly mentioned in the standard abstract
 characterization of the program, that is, the transition rule
 implemented in the CA cells (Crutchfield mentions as non-intrinsic
-emergent phenomena the patterns in the Belousov&ndash;Zhabotinsky reaction
-and the energy recurrence in harmonic oscillator chains reported by
-Fermi, Pasta, and Ulam&mdash;see Crutchfield 1994b). </p>
+emergent phenomena the patterns in the Belousov&ndash;Zhabotinsky
+reaction and the energy recurrence in harmonic oscillator chains
+reported by Fermi, Pasta, and Ulam&mdash;see Crutchfield 1994b).</p>
 
 <p>
 Crutchfield infers from this that many cases of emergence are indeed
@@ -1773,7 +1744,7 @@ not reducible to some interaction with an observer. They are genuine
 instances of an intrinsic phenomenon, not the results of some
 human-biased discovery (Crutchfield 1994b: 2). If emergence were not
 intrinsic, scientific activity would indeed be a subjective enterprise
-of &ldquo;pattern discovery&rdquo;: </p>
+of &ldquo;pattern discovery&rdquo;:</p>
 
 <blockquote>
 
@@ -1785,7 +1756,7 @@ detecting patterns &hellip; (Crutchfield 1994b: 10)</p>
 
 <p>
 Summarizing Crutchfield&rsquo;s work, Miller and Page say that the
-concept of emergence </p>
+concept of emergence</p>
 
 <blockquote>
 
@@ -1793,7 +1764,7 @@ concept of emergence </p>
 has thus made the transition from metaphor to a measure, from
 something that could only be identified by ocular magic to something
 that can be captured using standard statistics. (Miller &amp; Page
-2007: 234) </p>
+2007: 234)</p>
 </blockquote>
 
 <p>
@@ -1812,9 +1783,8 @@ activity&mdash;with instances of intrinsic emergence&mdash;a
 phenomenon that, as we have just seen, can be characterized in the
 context of CA as objective and statistically significant (see the
 relevant section of the entry on
- <a href="../properties-emergent/#ExplInco">emergent properties</a>).
- </p>
-
+ <a href="https://plato.stanford.edu/entries/properties-emergent/#ExplInco">emergent properties</a>).</p>
+ 
 <p>
 Finally, on to
  <a href="#E4">E4</a>:
@@ -1832,14 +1802,14 @@ compress the information at micro-level. The first thing to notice,
 according to Clark, is that this notion of emergence is at odds with
 at least some of the previous ones:
  <a href="#E3">E3</a>-emergence
- has it that </p>
+ has it that</p>
 
 <blockquote>
 
 <p>
 emergent phenomena are often <em>precisely</em> those phenomena in
 which complex interactions yield robust, salient patterns capable of
-supporting prediction (ibid.), </p>
+supporting prediction (ibid.),</p>
 </blockquote>
 
 <p>
@@ -1856,7 +1826,7 @@ emergent phenomenon just in case the only way to go from \(t_0\) to
 <div class="figure avoid-break center">
 
 <div style="width:32%;display:inline-block;vertical-align:top">
-<img src="classification1.jpg" alt="8 horizontal boxes with, from the left, the second, fourth, and sixth boxes black and the others white" />
+<img alt="8 horizontal boxes with, from the left, the second, fourth, and sixth boxes black and the others white" src="classification1.jpg" />
 
 <p class="center">
 \(t_0\)</p>
@@ -1867,7 +1837,7 @@ emergent phenomenon just in case the only way to go from \(t_0\) to
 </div>
 
 <div style="width:32%;display:inline-block;vertical-align:top;">
-<img src="classification3.jpg" alt="8 horizontal boxes, all white" />
+<img alt="8 horizontal boxes, all white" src="classification3.jpg" />
 
 <p class="center">
 \(t_n\)</p>
@@ -1880,7 +1850,7 @@ Crutchfield&rsquo;s particle model it is possible to predict the
 result of the classification by simply making particle-calculations,
 without bothering about the underlying dynamics (Hordijk, Crutchfield,
 &amp; Mitchell 1996). Here then, the emerging computation in the CA
-would not be a case of emergence for Bedau. </p>
+would not be a case of emergence for Bedau.</p>
 
 <p>
 What about the ontological side of emergence? The issue of the reality
@@ -1895,9 +1865,9 @@ primitives to be included in an ontology. It may well be that features
 of a CA that are objective, in the sense of not depending on the
 interaction with an observer, are nevertheless ontologically reducible
 to more basic entities via suitable definitions (see Kim 1999; Dennett
-1991). </p>
+1991).</p>
 
-<h3 id="CAFreeWill">3.2 CA and Free Will </h3>
+<h3 id="CAFreeWill">3.2 CA and Free Will</h3>
 
 <p>
 Philosophers have debated the relationship between determinism and
@@ -1923,8 +1893,7 @@ vivid illustration of how, in a deterministic but complex enough
 world, we can abstract away from the bottom level and the micro-laws
 deterministically governing it, and describe what is happening by
 taking the emergent level seriously. Recall the eater&ndash;glider
-dynamics:
-</p>
+dynamics:</p>
 
 <div class="figure avoid-break center">
 
@@ -1932,21 +1901,21 @@ dynamics:
 <em>An Eater devouring a Glider</em></p>
 
 <div style="width:32%;display:inline-block;">
-<img src="eater1.jpg" alt="Eater 1" />
+<img alt="Eater 1" src="eater1.jpg" />
 
 <p class="center">
 \(t_0\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="eater2.jpg" alt="Eater 2" />
+<img alt="Eater 2" src="eater2.jpg" />
 
 <p class="center">
 \(t_2\)</p>
 </div>
 
 <div style="width:32%;display:inline-block;">
-<img src="eater3.jpg" alt="Eater 3" />
+<img alt="Eater 3" src="eater3.jpg" />
 
 <p class="center">
 \(t_4\)</p>
@@ -1967,14 +1936,14 @@ has already evolved (this is especially true of a <em>universal</em>
 CA&mdash;as we have already hinted at above, and shall expand on
 soon). The second option is much faster: you know without much
 calculation what is going to happen to a glider meeting an eater. The
-predictions, though, cannot be 100% reliable: </p>
+predictions, though, cannot be 100% reliable:</p>
 
 <blockquote>
 
 <p>
 Whereas at the physical level, there are absolutely no exceptions to
 the general law, at the design level our generalizations have to be
-hedged: they require &ldquo;usually&rdquo; clauses &hellip;&nbsp;. Stray
+hedged: they require &ldquo;usually&rdquo; clauses &hellip;. Stray
 bits of debris from earlier events can &ldquo;break&rdquo; or
 &ldquo;kill&rdquo; one of the objects in the ontology at this level.
 Their salience as real things is considerable, but not guaranteed.
@@ -1990,21 +1959,28 @@ description</em> and the <em>design description</em> of <em>Life</em>
 are different interpretations of the same basic ontology, namely, the
 sparse ontology of CA. While in theory we could avoid the introduction
 of emergent concepts, in practice it is only by speaking of gliders,
-movements, and avoidance that we can make sense of the evolution of the
-system (Dennett 2003: 43&ndash;44). Even without knowing
+movements, and avoidance that we can make sense of the evolution of
+the system (Dennett 2003: 43&ndash;44). Even without knowing
 <em>Life</em>&rsquo;s physics, we could do a good job if we predicted
-the future by mentioning only high-level patterns. <em>Life</em> is
-just a toy universe but, Dennett claims, these new intuitions are
-sufficient to see that, in some deterministic worlds, someth things are
-avoidable. For instance, it is true at the design level that gliders
-actually avoid eaters. Thus, the inference from determinism to
-inevitability can be blocked. </p>
+the future by mentioning only high-level patterns. In fact,
+<em>Life</em> &ldquo;hackers&rdquo; (i.e., people who design patterns
+in the game) routinely reason at the design level: to describe
+&ldquo;avoidance&rdquo;, we could leverage a construction from the
+Life Lexicon website
+ [<a href="#Oth">OIR</a>],
+ viz., Stephen Silver&rsquo;s construction in which one part absorbs a
+glider that would otherwise strike debris from an earlier reaction. At
+the design level, we can thus easily explain how this configuration
+&ldquo;avoids damage&rdquo;. If harm can be avoided even in a
+deterministic world, Dennett argues, then determinism alone does not
+entail inevitability; to infer otherwise would be to conflate notions
+that belong to two different levels.</p>
 
 <p>
 A reply to Dennett&rsquo;s argument consists in denying that
 <em>Life</em>-avoidance is real avoidance. Dennett himself puts a
 version of this argument in the mouth of Conrad, a fictional skeptic
-philosopher discussing Dennett&rsquo;s idea throughout his book: </p>
+philosopher discussing Dennett&rsquo;s idea throughout his book:</p>
 
 <blockquote>
 
@@ -2031,15 +2007,14 @@ us to draw a stronger conclusion: since we know that <em>Life</em> is
 equivalent to a universal Turing machine, as explained above, some
 patterns in that universe may display avoidance systems at least as
 complex as ours. Dennett claims that compatibilism has thus won the
-first round: </p>
+first round:</p>
 
 <blockquote>
 
 <p>
-you agree that &hellip; I&rsquo;ve shifted the burden of proof:
-there shall be no inferring inevitability in any sense from
-determinism without mounting a supporting argument. (Dennett 2003: 61)
-</p>
+you agree that &hellip; I&rsquo;ve shifted the burden of proof: there
+shall be no inferring inevitability in any sense from determinism
+without mounting a supporting argument. (Dennett 2003: 61)</p>
 </blockquote>
 
 <p>
@@ -2075,7 +2050,7 @@ randomness have recently been proposed (see the entry on
  &ldquo;nothing like this is actually needed&rdquo; (Wolfram 2002:
 752). By observing CA, we can understand how something with simple and
 definite micro-rules, like those governing our neurons, can produce a
-behavior free of obvious rules: </p>
+behavior free of obvious rules:</p>
 
 <blockquote>
 
@@ -2083,7 +2058,7 @@ behavior free of obvious rules: </p>
 the crucial point is that this happens just through the intrinsic
 evolution of the system&mdash;without the need for any additional
 input from outside or from any sort of explicit source of randomness.
-(Wolfram 2002: 752) </p>
+(Wolfram 2002: 752)</p>
 </blockquote>
 
 <p>
@@ -2104,7 +2079,7 @@ different. For while the former sees CA as a &ldquo;useful
 toolkit&rdquo; to develop intuitions and vividly illustrate his
 arguments (Dennett 2003: 40), the latter claims that CA provides a
 &ldquo;new kind of intuition&rdquo;, one that &ldquo;no branch of
-everyday experience&rdquo; could provide (Wolfram 2002: 41). </p>
+everyday experience&rdquo; could provide (Wolfram 2002: 41).</p>
 
 <p>
 The importance Wolfram attaches to CA seems to rely on a single,
@@ -2115,15 +2090,15 @@ follows:</p>
 
 <dl class="sentag tag4em">
 <dt id="NKS1">(NKS<sub>1</sub>)</dt>
-<dd> The observation of CA evolution leads to a scientific discovery:
+<dd>The observation of CA evolution leads to a scientific discovery:
 &ldquo;very simple rules produce highly complex behavior&rdquo;
 (Wolfram 2002: 39).</dd>
 <dt id="NKS2">(NKS<sub>2</sub>)</dt>
-<dd> This discovery&mdash;the &ldquo;new
+<dd>This discovery&mdash;the &ldquo;new
 intuition&rdquo;&mdash;promises to explain old and new phenomena and
 uncover important regularities.</dd>
 <dt id="NKS3">(NKS<sub>3</sub>)</dt>
-<dd> Therefore, the core of our current scientific practices (based on
+<dd>Therefore, the core of our current scientific practices (based on
 the &ldquo;old intuition&rdquo;) should be radically changed to
 accommodate this discovery.</dd>
 </dl>
@@ -2150,7 +2125,7 @@ Wolfram&rsquo;s own diagnosis is twofold: on the one hand, we have the
 we should build something complex&mdash;that is because this is how
 ordinary machines work. On the other, CA were not obviously connected
 to any established discipline, and therefore they were not studied in
-academic circles. </p>
+academic circles.</p>
 
 <p>
 As for
@@ -2175,15 +2150,14 @@ many successful applications are needed to fully vindicate
  our first assessment concludes that, at the very least, it is not
 obviously false. As for the &ldquo;new regularities&rdquo; promised by
  (<a href="#NKS2">NKS<sub>2</sub></a>),
- we will address them in the next section. </p>
+ we will address them in the next section.</p>
 
-<h3 id="CAPhilComp">3.3 CA and the Philosophy of Computation </h3>
+<h3 id="CAPhilComp">3.3 CA and the Philosophy of Computation</h3>
 
 <p>
 CA are computational systems that perform complex tasks on the basis
 of the collective behavior of simple items. What, if anything, does it
-tell us about the importance of computation for systems in nature?
-</p>
+tell us about the importance of computation for systems in nature?</p>
 
 <p>
 Different conclusions have been drawn by practitioners in the field.
@@ -2249,9 +2223,9 @@ point, its main problem is that the interpretation of
 even assuming that universal computation is widespread, it does not
 seem to follow that all computation is equivalent in sophistication.
 Complexity scientists, even after having agreed with Wolfram on the
-importance of computation for social, biological, and physical systems,
-and even on the extent to which universal computation is supported in
-nature, are puzzled by his claim:</p>
+importance of computation for social, biological, and physical
+systems, and even on the extent to which universal computation is
+supported in nature, are puzzled by his claim:</p>
 
 <blockquote>
 
@@ -2280,7 +2254,7 @@ one system is often difficult (but still possible) to compute in
 another&rdquo;. Even if Wolfram is right when he claims that a simple
 automaton can calculate the first few prime numbers (Wolfram 2002:
 640), the calculation we have to do to encode the input and decode the
-output is very complex: </p>
+output is very complex:</p>
 
 <blockquote>
 
@@ -2294,10 +2268,10 @@ compiler can far exceed the complexity of the programs it produces.
 <p>
 Taking these objections ever further, the crucial consideration is
 that any system with a large enough state space could be shown to be
-(in Wolfram&rsquo; sense) equivalent to &ldquo;intelligent systems&rdquo;.
-Far from supporting some form of universality, Aaronson argues that
-this type of &ldquo;equivalence&rdquo; stems from a misunderstanding
-of the role of computational reductions: </p>
+(in Wolfram&rsquo; sense) equivalent to &ldquo;intelligent
+systems&rdquo;. Far from supporting some form of universality,
+Aaronson argues that this type of &ldquo;equivalence&rdquo; stems from
+a misunderstanding of the role of computational reductions:</p>
 
 <blockquote>
 
@@ -2321,23 +2295,23 @@ trading an infeasible search among programs for an infeasible search
 among input encoding schemes&rdquo; (Aaronson 2002: 413). Moreover, a
 rationale for studying CA (Ilachinski 2001: 8) is that their
 implementation can be massively optimized for specific problems with
-significant performance gain on standard computers (see, e.g.,
-Zaheer et al. 2016). Unless Wolfram&rsquo;s notion of
-&ldquo;equivalent sophistication&rdquo; simply means &ldquo;they
-compute the same functions&rdquo;&mdash;in which case the claim is a
-truism&mdash;the Principle cannot explain this empirical difference.
-The Principle may have a more substantive reading if understood as a
-metaphysical thesis about the universe in general, not as a scientific
-generalization having merely heuristic value. Under this stronger
-reading, the Principle is no more concerned with particular systems
-that can be fruitfully analyzed via computation theory, but with the
-fact that (different epistemological properties notwithstanding) the
-world itself is a computer. In a sense, any system would just be the
+significant performance gain on standard computers (see, e.g., Zaheer
+et al. 2016). Unless Wolfram&rsquo;s notion of &ldquo;equivalent
+sophistication&rdquo; simply means &ldquo;they compute the same
+functions&rdquo;&mdash;in which case the claim is a truism&mdash;the
+Principle cannot explain this empirical difference. The Principle may
+have a more substantive reading if understood as a metaphysical thesis
+about the universe in general, not as a scientific generalization
+having merely heuristic value. Under this stronger reading, the
+Principle is no more concerned with particular systems that can be
+fruitfully analyzed via computation theory, but with the fact that
+(different epistemological properties notwithstanding) the world
+itself is a computer. In a sense, any system would just be the
 emergent manifestation of a unique, underlying computational reality.
 Which naturally leads us to finally address the boldest question: What
-if the universe itself was a CA? </p>
+if the universe itself was a CA?</p>
 
-<h3 id="CAModeReal">3.4 CA as Models of Reality </h3>
+<h3 id="CAModeReal">3.4 CA as Models of Reality</h3>
 
 <p>
 When discussing CA as models of reality we need to carefully
@@ -2350,10 +2324,9 @@ parallel computations in the rather trivial sense that they
 <em>perform</em> them; for that is what their cells do: they associate
 inputs to outputs by implementing algorithmic functions, together with
 their mates. In other words, they model computation as Turing machines
-do (but, of course, with different underlying ideas). </p>
+do (but, of course, with different underlying ideas).</p>
 
 <p>
-
  <a href="#CA2">(CA<sub>2</sub>)</a>
  introduced a different sense of <em>modelling</em> for CA, viz., the
 idea that CA are fruitfully used in current scientific practices to
@@ -2362,13 +2335,13 @@ Kier, Seybold, &amp; Cheng 2005), urban growth (e.g., Aburas et al.
 2016), traffic flow (e.g., L&aacute;rragaa et al. 2005), even warfare
 (e.g., Ilachinski 2004). According to the characterization of
 Barberousse, Franceschelli, and Imbert 2007
- (<a href="#Oth">Other Internet Resources</a>),
+ (<a href="#Oth">OIR</a>),
  a common technique is &ldquo;phenomenological&rdquo; modelling.
 Phenomenological modelling happens when one models in a direct way,
 that is, without making use of a previous explanatory theory: one
 looks at how traffic flows and tries to build a CA that reproduces a
 sufficiently similar behavior and allows to make useful predictions.
-The key question for modellers here is, </p>
+The key question for modellers here is,</p>
 
 <blockquote>
 
@@ -2376,7 +2349,7 @@ The key question for modellers here is, </p>
 Are there well established correspondence rules that I can use to
 translate features of the system I want to model into specifications
 for an adequate cellular automaton model of it? (Toffoli &amp;
-Margolus 1990: 244) </p>
+Margolus 1990: 244)</p>
 </blockquote>
 
 <p>
@@ -2384,7 +2357,7 @@ In this sense, CA modelling is a special case of &ldquo;agent-based
 modelling&rdquo; (Miller &amp; Page 2007): the modeller starts with
 micro-rules to explore macro-behavior: e.g., in social sciences, see
 the classic Schelling 1978, in decision theory see Grim et al. 1997,
-in political theory Grim et al. 2005. </p>
+in political theory Grim et al. 2005.</p>
 
 <p>
 Starting from
@@ -2419,7 +2392,7 @@ reality, to the claim that CA modelling may, in a sense, be closer to
 the underlying physics than any non-discrete alternative, as
 anticipated in
  <a href="#CA4">(CA<sub>4</sub>)</a>
- above. </p>
+ above.</p>
 
 <p>
 We are now ready to move to the final step, taking us into speculative
@@ -2428,7 +2401,7 @@ metaphysics of physics. In the last fifty years various scientists
 conjecture: that the physical universe <em>is</em>, fundamentally, a
 discrete computational structure. Everything in our
 world&mdash;quarks, trees, human beings, remote galaxies&mdash;is just
-a pattern in a CA, much like a glider in <em>Life</em>. </p>
+a pattern in a CA, much like a glider in <em>Life</em>.</p>
 
 <p>
 One may dispute the very meaningfulness of claims of this kind,
@@ -2442,7 +2415,7 @@ reality, or &ldquo;modes of presentation of being&rdquo;. If one, on
 the contrary, thinks that there must be a fact of the matter about the
 discrete vs. continuous nature of the world (as argued in Berto &amp;
 Tagliabue 2014, on the basis of considerations from cardinality and
-general mereology; see entry on
+general mereology; see the entry on
  <a href="../mereology/">mereology</a>),
  then the next issue is: what does (the philosophy of) fundamental
 physics have to say about this? It is fair to claim that the issue is
@@ -2464,7 +2437,7 @@ out two main reasons to investigate the provocative claim that the
 world is a discrete CA. First, the arguments put forward to support
 the view may be philosophically interesting in themselves. Second, the
 ontological structure of a CA-world can be fruitfully compared to
-existing metaphysical accounts. Let us take each point in turn. </p>
+existing metaphysical accounts. Let us take each point in turn.</p>
 
 <p>
 The picture of nature as a CA is supported by an epistemological
@@ -2475,15 +2448,15 @@ pancomputationalism</em> in the entry on
  While this is certainly one of the arguments involved, it is not the
 only one and probably not the strongest. As Piccinini points out, even
 someone who shares that desire &ldquo;may well question why we should
-expect nature to fulfill it&rdquo; (Piccinini 2010: Section 3.4). </p>
+expect nature to fulfill it&rdquo; (Piccinini 2010: Section 3.4).</p>
 
 <p>
 Ilachinski proposes a different &ldquo;argument from
 epistemology&rdquo; (Ilachinski 2001: 661&ndash;2). Let us consider
-again the space-time diagram of <em>Rule 110</em>: </p>
+again the space-time diagram of <em>Rule 110</em>:</p>
 
 <div class="figure avoid-break" id="fig7">
-<img src="fig7.jpg" alt="Fig. 7" width="350" />
+<img alt="Fig. 7" src="fig7.jpg" style="width:350px" />
 
 <p class="center">
 <span class="figlabel">Fig. 7</span></p>
@@ -2492,7 +2465,7 @@ again the space-time diagram of <em>Rule 110</em>: </p>
 <p>
 Let us imagine we ignore its being generated by the iteration of a
 simple local rule, or even that it is an automaton. Then, says
-Ilachinski: </p>
+Ilachinski:</p>
 
 <blockquote>
 
@@ -2503,7 +2476,7 @@ natural?) thing for you to do &hellip; is to begin cataloging the
 various &ldquo;particles&rdquo; and their &ldquo;interactions.&rdquo;
 &hellip; What you almost assuredly will not have, is any idea that the
 underlying physics really consists of a single&mdash;very
-simple&mdash;local deterministic rule &hellip;&nbsp;. <em>How different is
+simple&mdash;local deterministic rule &hellip;. <em>How different is
 this alien two-dimensional world from our own</em>? (Ilachinski 2001:
 662)</p>
 </blockquote>
@@ -2513,7 +2486,7 @@ This highlights how CA may generate situations that we view as
 physically realistic. But one may consider this as a mere suggestion:
 that we cannot rule out <em>a priori</em> our universe&rsquo;s being,
 at its bottom level, a CA does not entail that it actually <em>is</em>
-a CA. </p>
+a CA.</p>
 
 <p>
 A firmer ground to explore the hypothesis comes from some independent
@@ -2524,7 +2497,7 @@ practice, such as the failure of reductions of quantum mechanics and
 relativity to a <em>Theory of Everything</em>. We will examine the
 following three: (<em>i</em>) the problem of infinity, (<em>ii</em>)
 the need for a transparent ontology, (<em>iii</em>) the physical role
-of information. </p> <!-- cites checked so far -->
+of information.</p> <!-- cites checked so far -->
 
 <p>
 As for complaint (<em>i</em>): While infinite and infinitesimal
@@ -2535,7 +2508,7 @@ discovery of
  <a href="../paradox-zeno/">Zeno&rsquo;s Paradox (see entry)</a>,
  the continuity of space-time, as well as other fundamental physical
 variables, have puzzled philosophers and scientists alike. In the
-words of the physicist Richard Feynman: </p>
+words of the physicist Richard Feynman:</p>
 
 <blockquote>
 
@@ -2555,7 +2528,7 @@ all its apparent complexities. (Feynman 1965)</p>
 <p>
 One way theoretical physicists have approached the problem is to
 conjecture a fundamental layer of reality along the lines of Edward
-Fredkin&rsquo;s &ldquo;Finite Nature Hypothesis&rdquo;: </p>
+Fredkin&rsquo;s &ldquo;Finite Nature Hypothesis&rdquo;:</p>
 
 <blockquote>
 
@@ -2574,16 +2547,15 @@ cellular automata. (Fredkin 1993: 116)</p>
 If a cellular automaton is a model satisfying this hypothesis, then
 &ldquo;underneath the laws of physics as we know them today it could
 be that there lies a simple program from which all the known laws
-&hellip; emerge&rdquo; (Wolfram 2002: 434). If, as we have seen
-above, currently there is no agreement on the issue whether physical
-reality is fundamentally continuous or discrete, at least the Finite
-Nature Hypothesis seems to be a no less falsifiable prediction (see
-Fredkin 1990) than many speculative metaphysical pictures.
-Unfortunately, although we have attempts to recapture field theory
-within CA theory (see, e.g., Svozil 1987, Lee 1986), there is no
-agreed-upon derivation of today&rsquo;s continuous physics within a CA
-framework; it is therefore safe to say that no party has a clear
-advantage here.</p>
+&hellip; emerge&rdquo; (Wolfram 2002: 434). If, as we have seen above,
+currently there is no agreement on the issue whether physical reality
+is fundamentally continuous or discrete, at least the Finite Nature
+Hypothesis seems to be a no less falsifiable prediction (see Fredkin
+1990) than many speculative metaphysical pictures. Unfortunately,
+although we have attempts to recapture field theory within CA theory
+(see, e.g., Svozil 1987, Lee 1986), there is no agreed-upon derivation
+of today&rsquo;s continuous physics within a CA framework; it is
+therefore safe to say that no party has a clear advantage here.</p>
 
 <p>
 As for complaint (<em>ii</em>): One reason to adopt the view of CA as
@@ -2591,30 +2563,30 @@ models of a fundamentally discrete world is the desire for a
 transparent ontology. Take a materialist philosopher for whom the task
 of physics is to provide an ultimate description of reality on the
 basis of a handful of basic physical properties and relations. As
-argued in Beraldo-de-Ara&uacute;jo &amp; Baravalle 2017, a
-digital ontology may take different models of computation as its
-foundation: by analyzing the ontological commitments of CA (vs.
-traditional Turing machines), they conclude that CA are very close to
-supporting a traditional form of physicalism. In this perspective, a
-CA-based physics may provide a neat and elegant ontological picture:
-one that would be describable in a first-order formal theory including
-the axioms of standard
+argued in Beraldo-de-Ara&uacute;jo &amp; Baravalle 2017, a digital
+ontology may take different models of computation as its foundation:
+by analyzing the ontological commitments of CA (vs. traditional Turing
+machines), they conclude that CA are very close to supporting a
+traditional form of physicalism. In this perspective, a CA-based
+physics may provide a neat and elegant ontological picture: one that
+would be describable in a first-order formal theory including the
+axioms of standard
  <a href="../mereology/">mereology (see entry)</a>
- (even of mereotopology, as presented, e.g., in Casati &amp; Varzi 1999),
-and whose theorems would be computable in finite time (see Berto,
-Rossi &amp; Tagliabue 2010: 73&ndash;87). Besides, CA make easier to
-reconcile prima facie contradictory properties of different physical
-laws, such as the <em>reversibility</em> of micro-laws and the
-<em>irreversibility</em> of the Second Law of Thermodynamics (see, e.g.,
-Wolfram 2002: 441&ndash;457; Berto, Rossi &amp; Tagliabue 2010:
+ (even of mereotopology, as presented, e.g., in Casati &amp; Varzi
+1999), and whose theorems would be computable in finite time (see
+Berto, Rossi &amp; Tagliabue 2010: 73&ndash;87). Besides, CA make
+easier to reconcile prima facie contradictory properties of different
+physical laws, such as the <em>reversibility</em> of micro-laws and
+the <em>irreversibility</em> of the Second Law of Thermodynamics (see,
+e.g., Wolfram 2002: 441&ndash;457; Berto, Rossi &amp; Tagliabue 2010:
 43&ndash;46). There is no agreement on whether the Second Law gives us
 a fundamental feature of physical reality or is a spin-off of
 underlying principles which are time-reversal invariant and act on an
 initial state of the universe at low entropy (see Albert 2000). If the
 world is discrete and temporal reversibility is fundamental,
-reversible CA like, e.g., that of Berto, Rossi &amp; Tagliabue (2016) may
-be more than mere computational tools achieving some degree of
-computational efficiency via their reversibility. </p>
+reversible CA like, e.g., that of Berto, Rossi &amp; Tagliabue (2016)
+may be more than mere computational tools achieving some degree of
+computational efficiency via their reversibility.</p>
 
 <p>
 As for point (<em>iii</em>), concerning the physical role of
@@ -2625,7 +2597,7 @@ aspect of the physical world, but, in a sense, the most fundamental.
 For instance, Fredkin&rsquo;s Finite Nature Hypothesis not only
 stresses the importance of the informational aspects of physics, but
 &ldquo;it insists that the informational aspects are all there is to
-physics at the most microscopic level&rdquo; (see Fredkin 1993). </p>
+physics at the most microscopic level&rdquo; (see Fredkin 1993).</p>
 
 <p>
 One way in which this idea has been developed is the so-called
@@ -2654,7 +2626,7 @@ the intrinsic structure of some sort of computational neutral monism
 <p>
 Albeit individually controversial, taken together the three points
 support a simple and elegant metaphysical picture which is not
-evidently false or incoherent. </p>
+evidently false or incoherent.</p>
 
 <p>
 Supposing that the actual physical world is a giant, discrete
@@ -2669,14 +2641,14 @@ opportunity of devising approximate forecast tools, we are left with a
 universe whose evolution is unpredictable for a reason quite different
 from the ones commonly adduced by resorting to standard physics, such
 as quantum effects or random fluctuations: it is unpredictable just
-because of its computational complexity. </p>
+because of its computational complexity.</p>
 
 <p>
 A second philosophical topic is the connection between a CA-world and
 one of the most famous and controversial contemporary metaphysical
 theses, namely David Lewis&rsquo; <em>Humean Supervenience</em> (HS).
 Using Ned Hall&rsquo;s characterization (see the section on
- <a href="../lewis-metaphysics/#HumSup">Humean supervenience in the entry on David Lewis&rsquo; metaphysics</a>),
+ <a href="https://plato.stanford.edu/entries/lewis-metaphysics/#HumSup">Humean supervenience in the entry on David Lewis&rsquo; metaphysics</a>),
  we can state HS as the collection of these four claims about the
 structure of our world:</p>
 
@@ -2687,8 +2659,8 @@ structure of our world:</p>
 <dd>They are, or are wholly composed of, simples&mdash;particulars
 that have no other particulars as parts.</dd>
 <dt>(HS<sub>3</sub>)</dt>
-<dd> These simples have various perfectly natural monadic properties.
-</dd>
+<dd>These simples have various perfectly natural monadic
+properties.</dd>
 <dt>(HS<sub>4</sub>)</dt>
 <dd>They stand in various spatiotemporal relations to one
 another.</dd>
@@ -2703,7 +2675,7 @@ properties (states) which can be considered <em>perfectly
 natural</em>, i.e., the basic properties out of which any other can be
 construed. A CA universe is thus a <em>prima facie</em> abstract model
 of Lewis&rsquo; HS and can be fruitfully used to illustrate
-Lewis&rsquo; original point, which was a reductionist one: </p>
+Lewis&rsquo; original point, which was a reductionist one:</p>
 
 <blockquote>
 
@@ -2720,14 +2692,15 @@ suggested by CA theories and Lewis&rsquo; view. First, for Lewis
 space-time is an essentially continuous, four-dimensional manifold,
 eternalistically conceived (see the section on eternalism in the entry
 on
- <a href="../time/#PresEterGrowBlocTheo">time</a>
+ <a href="https://plato.stanford.edu/entries/time/#PresEterGrowBlocTheo">time</a>
  and the discussion on four-dimensionalism in the entry on
  <a href="../temporal-parts/">temporal parts</a>
  for an introduction), while in a standard CA-driven ontology, it is
 not. Second, Lewis reduces laws of nature to particulars while, as we
-have seen in <a href="#SomeBasiNotiResu">Section 2</a> above, 
-CA rules are always included as a
-<em>further</em> specification of the model.</p>
+have seen in
+ <a href="#SomeBasiNotiResu">Section 2</a>
+ above, CA rules are always included as a <em>further</em>
+specification of the model.</p>
 
 <p>
 The first disagreement may not be very substantial. A CA-world is
@@ -2737,7 +2710,7 @@ as a merely heuristic device, a &ldquo;shortcut&rdquo; for a more
 proper eternalist description in which the cell&rsquo;s states are
 once and for all &ldquo;stuck&rdquo; in their space-time position (we
 did this ourselves when describing the first picture in this section
-as the complete space-time evolution of a micro-universe). </p>
+as the complete space-time evolution of a micro-universe).</p>
 
 <p>
 The second disagreement concerning the laws of nature may instead be a
@@ -2760,10 +2733,10 @@ advance, but it grows as long as the laws are applied to particulars
 On the other hand, one may tentatively interpret, in Lewisian fashion,
 the laws of a CA as the generalizations contained within the deductive
 system that best describes the CA behavior. Let us consider one last
-time our micro-universe from <em>Rule 110</em>: </p>
+time our micro-universe from <em>Rule 110</em>:</p>
 
 <div class="figure avoid-break">
-<img src="fig7.jpg" alt="Fig. 7" width="350" />
+<img alt="Fig. 7" src="fig7.jpg" style="width:350px" />
 
 <p class="center">
 <span class="figlabel">Fig. 7</span></p>
@@ -2784,9 +2757,9 @@ universe, as expected.</p>
 Although some CA topics are still relatively untouched by philosophers
 (e.g., the nature of space and time [see Wolfram 2002: 481&ndash;496],
 the representation of knowledge in Artificial Intelligence (see Berto,
-Rossi, &amp; Tagliabue: 15&ndash;26), the relationship between information
-and energy (see Fredkin &amp; Toffoli 1982)), there are many
-conceptual challenges raised in connection with CA. While in some
+Rossi, &amp; Tagliabue: 15&ndash;26), the relationship between
+information and energy (see Fredkin &amp; Toffoli 1982)), there are
+many conceptual challenges raised in connection with CA. While in some
 cases the CA contribution was indeed overrated by practitioners, in
 others CA proved to be useful models of important phenomena.</p>
 
@@ -2797,15 +2770,15 @@ again:</p>
 
 <dl class="sentag tag4em">
 <dt>(NKS<sub>1</sub>)</dt>
-<dd> The observation of CA evolution leads to a scientific discovery:
+<dd>The observation of CA evolution leads to a scientific discovery:
 &ldquo;very simple rules produce highly complex behavior&rdquo;
 (Wolfram 2002: 39).</dd>
 <dt>(NKS<sub>2</sub>)</dt>
-<dd> This discovery&mdash;the &ldquo;new
+<dd>This discovery&mdash;the &ldquo;new
 intuition&rdquo;&mdash;promises to explain old and new phenomena and
 uncover important regularities.</dd>
 <dt>(NKS<sub>3</sub>)</dt>
-<dd> Therefore, the core of our current scientific practices (based on
+<dd>Therefore, the core of our current scientific practices (based on
 the &ldquo;old intuition&rdquo;) should be radically changed to
 accommodate this discovery.</dd>
 </dl>
@@ -2888,10 +2861,9 @@ Cambridge, MA: MIT Press.</li>
 J. Tomberlin (ed.), Oxford: Blackwell Publishers, pp. 375&ndash;399.
 doi:10.1111/0029-4624.31.s11.17</li>
 
-<li>Beraldo-de-Ara&uacute;jo, Anderson and Lorenzo Baravalle,
-2017, &ldquo;The Ontology of Digital Physics&rdquo;,
-<em>Erkenntnis</em>, 82: 1211&ndash;1231.
-doi:10.1007/s10670-016-9866-y</li>
+<li>Beraldo-de-Ara&uacute;jo, Anderson and Lorenzo Baravalle, 2017,
+&ldquo;The Ontology of Digital Physics&rdquo;, <em>Erkenntnis</em>,
+82: 1211&ndash;1231. doi:10.1007/s10670-016-9866-y</li>
 
 <li>Berto, Francesco, Gabriele Rossi, and Jacopo Tagliabue, 2010,
 <em>The Mathematics of the Models of Reference</em>, London: College
@@ -3047,7 +3019,7 @@ Building Blocks</em>, Cambridge: Cambridge University Press.</li>
 &ldquo;Embedded Particle Computation in Evolved Cellular
 Automata&rdquo;, in <em>Proceedings of the Conference on Physics and
 Computation</em>, T. Toffoli, M. Biafore and J. Leao (eds.), Boston:
-New England Complex Systems Institute, pp. 153&ndash;158. </li>
+New England Complex Systems Institute, pp. 153&ndash;158.</li>
 
 <li>Ilachinski, Andrew, 2001, <em>Cellular Automata</em>, Singapore:
 World Scientific Publishing.</li>
@@ -3151,7 +3123,7 @@ Michael Levin, 2020, &ldquo;Growing Neural Cellular Automata&rdquo;,
 <li>Myhill, John, 1963, &ldquo;The Converse of Moore&rsquo;s
 Garden-of-Eden Theorem&rdquo;, <em>Proceedings of the American
 Mathematical Society</em>, 14(4): 685&ndash;686.
-doi:10.1090/S0002-9939-1963-0155764-9 </li>
+doi:10.1090/S0002-9939-1963-0155764-9</li>
 
 <li>O&rsquo;Connor, Timothy and Wong, Hong Yu, 2015, &ldquo;Emergent
 Properties&rdquo;, <em>The Stanford Encyclopedia of Philosophy</em>,
@@ -3300,35 +3272,30 @@ at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links t
 Science Archive.</li>
 
 <li>Ray, Annie, Raymond Laflamme, and Aleksander Kubica, 2023,
-&ldquo;<a href="https://arxiv.org/abs/2304.03240" target="other">Protecting information via probabilistic cellular automata</a>&rdquo;, manuscript at arXiv.org (2304.03240).</li>
-
+ &ldquo;<a href="https://arxiv.org/abs/2304.03240" target="other">Protecting information via probabilistic cellular automata</a>&rdquo;,
+ manuscript at arXiv.org (2304.03240).</li>
  <li><a href="http://mathworld.wolfram.com/CellularAutomaton.html" target="other">Cellular Automata</a>,
  MathWorld.</li>
-
  <li><a href="http://mathworld.wolfram.com/GameofLife.html" target="other">Game of Life</a>,
  MathWorld.</li>
-
  <li><a href="http://en.wikipedia.org/wiki/Cellular_automaton" target="other">Cellular Automata</a>,
  Wikipedia.</li>
-
  <li><a href="http://www.wolframalpha.com/input/?i=rule+110" target="other"><em>Rule 110</em></a>,
  WolframAlpha.</li>
-
  <li><a href="http://en.wikipedia.org/wiki/Conway%27s_Game_of_Life" target="other">Game of Life</a>,
  Wikipedia.</li>
-
  <li><a href="http://ccl.northwestern.edu/netlogo/" target="other">NetLogo</a>,
  an easy-to-use Java-based platform, already containing examples of CA
 (the pictures in this entry were generated using <em>NetLogo</em>;
 code available under request)</li>
-
  <li><a href="https://www.santafe.edu/" target="other">Santa Fe Institute</a>,
  founded in 1984, the first research center on <em>complex
 systems</em>; it has been playing since then a prominent role in
 shaping the field.</li>
-
  <li><a href="http://rendell-attic.org/gol/tm.htm" target="other">Turing machine in <em>Life</em></a>,
  Paul Rendell&rsquo;s web page.</li>
+ <li><a href="https://conwaylife.com/ref/lexicon/lex_home.htm" target="other">Life Lexicon</a>,
+ Stephen Silver&rsquo;s web page.</li>
 </ul>
 </div>
 
@@ -3351,7 +3318,7 @@ shaping the field.</li>
  <a href="../supervenience/">supervenience</a> |
  <a href="../turing-machine/">Turing machines</a>
 
-</p>
+ </p>
 </div>
 
 <div id="acknowledgments">
@@ -3367,7 +3334,6 @@ helpful comments, discussions, suggestions, and references, and Dr.
 Robert Plant for checking our English. The editors would like to thank
 Christopher von B&uuml;low for pointing out a number of infelicities,
 including typographical errors, formatting issues, etc..</p>
-
 </div>
 <script type="text/javascript" src="local.js"></script>
 <script type="text/javascript" src="../../MathJax/MathJax.js?config=TeX-MML-AM_CHTML"></script>

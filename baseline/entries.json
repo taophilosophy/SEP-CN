@@ -3931,7 +3931,7 @@
     },
     {
       "slug": "albo-joseph",
-      "fetched_at": "2026-10-26T20:34:04Z",
+      "fetched_at": "2026-12-08T21:45:38Z",
       "source_url": "https://plato.stanford.edu/entries/albo-joseph/",
       "title": "Joseph Albo",
       "authors": [
@@ -3947,6 +3947,7 @@
       "archinfo": {
         "latest_edition": "Summer 2024",
         "latest_change_type": "substantive content change",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Spring 2020",
@@ -8647,7 +8648,7 @@
     },
     {
       "slug": "aristotle-de-motu",
-      "fetched_at": "2026-10-27T17:59:27Z",
+      "fetched_at": "2026-12-08T21:45:47Z",
       "source_url": "https://plato.stanford.edu/entries/aristotle-de-motu/",
       "title": "Aristotle’s De Motu Animalium",
       "authors": [
@@ -8662,6 +8663,7 @@
       "archinfo": {
         "latest_edition": "Winter 2025",
         "latest_change_type": "first archived",
+        "pending_change_type": null,
         "history": []
       },
       "archive_edition": "Winter 2025",
@@ -9495,7 +9497,7 @@
     },
     {
       "slug": "aristotle-psychology",
-      "fetched_at": "2026-11-25T03:13:44Z",
+      "fetched_at": "2026-12-08T21:45:48Z",
       "source_url": "https://plato.stanford.edu/entries/aristotle-psychology/",
       "title": "Aristotle’s Psychology",
       "authors": [
@@ -9576,8 +9578,8 @@
         },
         {
           "path": "html/aristotle-psychology/notes.html",
-          "sha256": "cedb633b115445b253e2838a388cef383c5c2e271e93884520061c89b3127483",
-          "bytes": 14735,
+          "sha256": "723be6031916bf7560b5341726935ecc7ae2f12764d42513ceb74e055cf7c43c",
+          "bytes": 14734,
           "kind": "notes"
         },
         {
@@ -9653,9 +9655,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/a/aristotle-psychology.md",
-        "sha256": "001a73f98986809c0fa4e3dfeddad4d93fb77ee9794f20157c120efeff1b6bb3",
+        "sha256": "1deb6b47ee843a5b60fbf40325d57c95a4a29ffb8e25a10ee3d22215260daf0e",
         "source_sha256": "d00d9c9a178cd6ff98188c8fdef1036a48c83b0b84c0523e49adae65bfb5feeb",
-        "converted_at": "2026-12-07T08:16:18Z",
+        "converted_at": "2026-12-08T22:45:06Z",
         "cite_markers": 5,
         "cite_defs": 199,
         "supplements": [
@@ -10047,7 +10049,7 @@
     },
     {
       "slug": "art-ethical-value",
-      "fetched_at": "2026-12-05T23:18:20Z",
+      "fetched_at": "2026-12-08T21:45:48Z",
       "source_url": "https://plato.stanford.edu/entries/art-ethical-value/",
       "title": "Art and Ethical Value",
       "authors": [
@@ -10070,17 +10072,17 @@
       "files": [
         {
           "path": "html/art-ethical-value/index.html",
-          "sha256": "08675d2c0f7f84df41da7dae790bdad976f7b5566bdc1b9fa1c1e7b4ca058f76",
-          "bytes": 202207,
+          "sha256": "c4ff7f95b0adc28ae3c48cf0bb3fdb56d2d40485ec61b36879860d4cba576bd7",
+          "bytes": 202208,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/a/art-ethical-value.md",
-        "sha256": "e63f742f5b82ee24ef26918ac83e98c046b349dfb28175a49bdd21b13924fee6",
-        "source_sha256": "08675d2c0f7f84df41da7dae790bdad976f7b5566bdc1b9fa1c1e7b4ca058f76",
-        "converted_at": "2026-12-07T08:16:31Z",
+        "sha256": "d2e1784ce56b1b465ee0b1bf85ef09d31b41bb46a8ec6c7496fafe5a4c816a64",
+        "source_sha256": "c4ff7f95b0adc28ae3c48cf0bb3fdb56d2d40485ec61b36879860d4cba576bd7",
+        "converted_at": "2026-12-08T22:45:07Z",
         "cite_markers": 422,
         "cite_defs": 241,
         "supplements": [],
@@ -19812,7 +19814,7 @@
     },
     {
       "slug": "cellular-automata",
-      "fetched_at": "2026-11-25T03:15:05Z",
+      "fetched_at": "2026-12-08T21:45:57Z",
       "source_url": "https://plato.stanford.edu/entries/cellular-automata/",
       "title": "Cellular Automata",
       "authors": [
@@ -19864,8 +19866,8 @@
       "files": [
         {
           "path": "html/cellular-automata/index.html",
-          "sha256": "981295e00b53e65fe1f7b271d53f6ab757ed3f3fd06cb39f535bc67ebf3f0d5c",
-          "bytes": 148855,
+          "sha256": "ddbf30a2d897a62598f700a6d01b81f5742a862bab206981274c4d6524845f66",
+          "bytes": 149492,
           "kind": "main"
         },
         {
@@ -20118,10 +20120,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/cellular-automata.md",
-        "sha256": "e1d3dcabd74fee3793ddacaa9ef98535a8682dbe571529b85aab3a05b6819bff",
-        "source_sha256": "981295e00b53e65fe1f7b271d53f6ab757ed3f3fd06cb39f535bc67ebf3f0d5c",
-        "converted_at": "2026-12-07T08:19:31Z",
-        "cite_markers": 161,
+        "sha256": "e949b531697d7156faf8c611624cf58923d5cb43a54cc17a7ba9ba9b3a6f8e34",
+        "source_sha256": "ddbf30a2d897a62598f700a6d01b81f5742a862bab206981274c4d6524845f66",
+        "converted_at": "2026-12-08T22:45:07Z",
+        "cite_markers": 167,
         "cite_defs": 96,
         "supplements": [
           "cellular-automata.supplement.md"
@@ -21429,7 +21431,7 @@
     },
     {
       "slug": "chinese-logic-language",
-      "fetched_at": "2026-11-25T03:15:22Z",
+      "fetched_at": "2026-12-08T21:45:58Z",
       "source_url": "https://plato.stanford.edu/entries/chinese-logic-language/",
       "title": "Logic and Language in Early Chinese Philosophy",
       "authors": [
@@ -21437,15 +21439,19 @@
       ],
       "pubinfo": {
         "first_published": "Sep 13, 2016",
-        "substantive_revision": "Nov 14, 2022"
+        "substantive_revision": "Dec 7, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/c/chinese-logic-language.md",
       "archinfo": {
-        "latest_edition": "Fall 2023",
-        "latest_change_type": "minor correction",
-        "pending_change_type": null,
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Fall 2023",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Winter 2022",
             "change_type": "substantive content change"
@@ -21468,12 +21474,12 @@
           }
         ]
       },
-      "archive_edition": "Fall 2023",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/chinese-logic-language/index.html",
-          "sha256": "a5d530a3a5bb4143f33e7339d63f5732f29b1b44d373861d31250bdf6145c7de",
-          "bytes": 143733,
+          "sha256": "07cafde57d90c693b45b64d1a26f9a2ff084ff108cde864ced186b9b51435732",
+          "bytes": 151605,
           "kind": "main"
         },
         {
@@ -21486,11 +21492,11 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/chinese-logic-language.md",
-        "sha256": "3e1fbe710a3f130c1f667cef067b3b1a0b494eb97a7f8dbe5e8732051def377e",
-        "source_sha256": "a5d530a3a5bb4143f33e7339d63f5732f29b1b44d373861d31250bdf6145c7de",
-        "converted_at": "2026-12-07T08:19:51Z",
-        "cite_markers": 37,
-        "cite_defs": 46,
+        "sha256": "e8be408c52651343ab775c3092675b0500f9fdfee0e545b7a0315c05d7dc9cc1",
+        "source_sha256": "07cafde57d90c693b45b64d1a26f9a2ff084ff108cde864ced186b9b51435732",
+        "converted_at": "2026-12-08T22:45:08Z",
+        "cite_markers": 46,
+        "cite_defs": 51,
         "supplements": [],
         "images": [],
         "notes": 0
@@ -21818,7 +21824,7 @@
     },
     {
       "slug": "chinese-room",
-      "fetched_at": "2026-10-26T20:35:31Z",
+      "fetched_at": "2026-12-08T21:45:59Z",
       "source_url": "https://plato.stanford.edu/entries/chinese-room/",
       "title": "The Chinese Room Argument",
       "authors": [
@@ -21831,9 +21837,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/c/chinese-room.md",
       "archinfo": {
-        "latest_edition": "Summer 2026",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Summer 2026",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Spring 2026",
             "change_type": "minor correction"
@@ -21908,21 +21919,21 @@
           }
         ]
       },
-      "archive_edition": "Summer 2026",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/chinese-room/index.html",
-          "sha256": "2c94191909007171d702ebd8c1aa272a07e8883714496eae062cc9aea1dfe594",
-          "bytes": 177013,
+          "sha256": "80f33258e50d2d46591bdfb73020e0f4c31089308e6624226355f8a4cfa95894",
+          "bytes": 177010,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/c/chinese-room.md",
-        "sha256": "1f4b183f6d1866880910fed669231506251daa56d8da555c2980b72935977d40",
-        "source_sha256": "2c94191909007171d702ebd8c1aa272a07e8883714496eae062cc9aea1dfe594",
-        "converted_at": "2026-12-07T14:39:57Z",
+        "sha256": "7fbb30ffcdedfe9ac4d011748c4361ac84a23bd82deae23781447c2d192da76a",
+        "source_sha256": "80f33258e50d2d46591bdfb73020e0f4c31089308e6624226355f8a4cfa95894",
+        "converted_at": "2026-12-08T22:45:08Z",
         "cite_markers": 81,
         "cite_defs": 106,
         "supplements": [],
@@ -26289,7 +26300,7 @@
     },
     {
       "slug": "comte",
-      "fetched_at": "2026-11-25T03:16:08Z",
+      "fetched_at": "2026-12-08T21:46:03Z",
       "source_url": "https://plato.stanford.edu/entries/comte/",
       "title": "Auguste Comte",
       "authors": [
@@ -26302,10 +26313,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/c/comte.md",
       "archinfo": {
-        "latest_edition": "Spring 2026",
-        "latest_change_type": "substantive content change",
-        "pending_change_type": null,
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Spring 2026",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Spring 2023",
             "change_type": "minor correction"
@@ -26368,27 +26383,27 @@
           }
         ]
       },
-      "archive_edition": "Spring 2026",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/comte/index.html",
-          "sha256": "454a6463936dba864d21b1c85176ef2b90b6a2a27da8c7b4f16ae5746837358a",
-          "bytes": 103980,
+          "sha256": "90dfe314fc57f65c11f3a9c0cbd54fe44fe44caec09a0949fdaf97098632a909",
+          "bytes": 104028,
           "kind": "main"
         },
         {
           "path": "html/comte/notes.html",
-          "sha256": "10a287011baf187aab7beec6bd79e5c0e4dd94f280cfb7e42e6f1bc291fc1ff1",
-          "bytes": 14658,
+          "sha256": "4c52530905c1ec512cee0737a4b61b3de6250f2404eda4e5ef0a92225084e466",
+          "bytes": 14706,
           "kind": "notes"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/c/comte.md",
-        "sha256": "4e22a1bb2e29e40aae4a869b2d8011246eaee9098df38a0e8d653204df93b5a2",
-        "source_sha256": "454a6463936dba864d21b1c85176ef2b90b6a2a27da8c7b4f16ae5746837358a",
-        "converted_at": "2026-12-07T08:21:58Z",
+        "sha256": "28f8b00678107ead5f800f01718918905f2e8f38735adae9b103a092c27b9ab6",
+        "source_sha256": "90dfe314fc57f65c11f3a9c0cbd54fe44fe44caec09a0949fdaf97098632a909",
+        "converted_at": "2026-12-08T22:44:44Z",
         "cite_markers": 32,
         "cite_defs": 95,
         "supplements": [],
@@ -29556,7 +29571,7 @@
     },
     {
       "slug": "content-nonconceptual",
-      "fetched_at": "2026-10-26T20:36:20Z",
+      "fetched_at": "2026-12-08T21:46:05Z",
       "source_url": "https://plato.stanford.edu/entries/content-nonconceptual/",
       "title": "Nonconceptual Mental Content",
       "authors": [
@@ -29572,6 +29587,7 @@
       "archinfo": {
         "latest_edition": "Fall 2024",
         "latest_change_type": "substantive content change",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Summer 2020",
@@ -29631,8 +29647,8 @@
       "files": [
         {
           "path": "html/content-nonconceptual/index.html",
-          "sha256": "5d31329372c21a80002d9c679f46a009447dfa69caf48542f6ac5c920cc99d31",
-          "bytes": 133526,
+          "sha256": "fb63d5e0c428ba3577136c63f2a70a37501e1ea5d1cda8db03776565dca5bf67",
+          "bytes": 133534,
           "kind": "main"
         },
         {
@@ -29645,10 +29661,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/content-nonconceptual.md",
-        "sha256": "482744803659e633f0d9de9692f3881cf2815667080d440f961ff8438d22bf6b",
-        "source_sha256": "5d31329372c21a80002d9c679f46a009447dfa69caf48542f6ac5c920cc99d31",
-        "converted_at": "2026-12-07T14:40:35Z",
-        "cite_markers": 229,
+        "sha256": "124140da405f1037b56feeb8abb03b34049a34def9b4932476fe5d6bdf242b5a",
+        "source_sha256": "fb63d5e0c428ba3577136c63f2a70a37501e1ea5d1cda8db03776565dca5bf67",
+        "converted_at": "2026-12-08T22:45:08Z",
+        "cite_markers": 234,
         "cite_defs": 158,
         "supplements": [],
         "images": [],
@@ -31905,7 +31921,7 @@
     },
     {
       "slug": "croce",
-      "fetched_at": "2026-11-24T18:29:57Z",
+      "fetched_at": "2026-12-08T21:46:07Z",
       "source_url": "https://plato.stanford.edu/entries/croce/",
       "title": "Benedetto Croce",
       "authors": [
@@ -31928,17 +31944,17 @@
       "files": [
         {
           "path": "html/croce/index.html",
-          "sha256": "9d2686498858ed78a2ec866e9e2d52a779fd16ac06a7d9a2e24210b6966e5563",
-          "bytes": 124663,
+          "sha256": "1df4f3ad39e277ee5f2af7d4e3edb321a288289408754f69a3ca97f2d28039ac",
+          "bytes": 124629,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/c/croce.md",
-        "sha256": "d4a0280e94804c0181a894c32c4fe5bf992c3ecb8c13bbdf01ab2f2743506c73",
-        "source_sha256": "9d2686498858ed78a2ec866e9e2d52a779fd16ac06a7d9a2e24210b6966e5563",
-        "converted_at": "2026-12-07T08:25:16Z",
+        "sha256": "e14a9b6c9a8760172d0543b6dba36432f4078d775d08f6fd8748d26a75eb76d0",
+        "source_sha256": "1df4f3ad39e277ee5f2af7d4e3edb321a288289408754f69a3ca97f2d28039ac",
+        "converted_at": "2026-12-08T22:45:09Z",
         "cite_markers": 40,
         "cite_defs": 100,
         "supplements": [],
@@ -31998,7 +32014,7 @@
     },
     {
       "slug": "cugoano",
-      "fetched_at": "2026-10-26T20:36:30Z",
+      "fetched_at": "2026-12-08T21:46:08Z",
       "source_url": "https://plato.stanford.edu/entries/cugoano/",
       "title": "Ottobah Cugoano",
       "authors": [
@@ -32013,6 +32029,7 @@
       "archinfo": {
         "latest_edition": "Spring 2026",
         "latest_change_type": "first archived",
+        "pending_change_type": null,
         "history": []
       },
       "archive_edition": "Spring 2026",
@@ -32025,8 +32042,8 @@
         },
         {
           "path": "html/cugoano/notes.html",
-          "sha256": "ee1d2a1381dee6bb1abe536eab57ff8caa961dfc664bcad3bbe793f9115b9899",
-          "bytes": 16957,
+          "sha256": "c01521b8e0e4a212eda41ce9e95a2ca3abd600fe5e05d5b071512ea3fe05abb9",
+          "bytes": 16967,
           "kind": "notes"
         }
       ],
@@ -32035,7 +32052,7 @@
         "md": "en/c/cugoano.md",
         "sha256": "309ba0646c46e49fe74e525a7561e05cff5c4db91041188c292767d7dfcdba34",
         "source_sha256": "3ea8d459f9b4ec50396ad5662c102afe57c6d02d0786d9ac3b9b3b5535f92f36",
-        "converted_at": "2026-12-07T08:25:19Z",
+        "converted_at": "2026-12-08T22:45:09Z",
         "cite_markers": 63,
         "cite_defs": 46,
         "supplements": [],
@@ -35661,7 +35678,7 @@
     },
     {
       "slug": "descartes-works",
-      "fetched_at": "2026-10-26T20:36:58Z",
+      "fetched_at": "2026-12-08T21:46:11Z",
       "source_url": "https://plato.stanford.edu/entries/descartes-works/",
       "title": "Descartes’ Life and Works",
       "authors": [
@@ -35676,6 +35693,7 @@
       "archinfo": {
         "latest_edition": "Spring 2023",
         "latest_change_type": "substantive content change",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Winter 2018",
@@ -38717,7 +38735,7 @@
     },
     {
       "slug": "divine-simplicity",
-      "fetched_at": "2026-10-27T18:23:16Z",
+      "fetched_at": "2026-12-08T21:46:15Z",
       "source_url": "https://plato.stanford.edu/entries/divine-simplicity/",
       "title": "Divine Simplicity",
       "authors": [
@@ -38730,9 +38748,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/d/divine-simplicity.md",
       "archinfo": {
-        "latest_edition": "Winter 2023",
-        "latest_change_type": "substantive content change",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Winter 2023",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Spring 2019",
             "change_type": "substantive content change"
@@ -38763,21 +38786,21 @@
           }
         ]
       },
-      "archive_edition": "Winter 2023",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/divine-simplicity/index.html",
-          "sha256": "1214cf229658d974f4671d27fe13b4004dea7a2c6b2b7093fc17abc1a57f9c0b",
-          "bytes": 129969,
+          "sha256": "7d851ab51cbcde9c6e947e382644ca802350e2feb3d75e4b36b4ab5d9ed2a3af",
+          "bytes": 129990,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/d/divine-simplicity.md",
-        "sha256": "443943bf620e93bbc021e52d0b9714aca9b706635e5b3f8fc013cb1364b07899",
-        "source_sha256": "1214cf229658d974f4671d27fe13b4004dea7a2c6b2b7093fc17abc1a57f9c0b",
-        "converted_at": "2026-12-07T08:30:20Z",
+        "sha256": "790837b795f881ac4f819acc3e88cb3211d10a23c034946fcd55eb3dcf85d710",
+        "source_sha256": "7d851ab51cbcde9c6e947e382644ca802350e2feb3d75e4b36b4ab5d9ed2a3af",
+        "converted_at": "2026-12-08T22:45:09Z",
         "cite_markers": 67,
         "cite_defs": 80,
         "supplements": [],
@@ -43113,7 +43136,7 @@
     },
     {
       "slug": "epistemic-utility",
-      "fetched_at": "2026-11-25T03:18:46Z",
+      "fetched_at": "2026-12-08T21:46:20Z",
       "source_url": "https://plato.stanford.edu/entries/epistemic-utility/",
       "title": "Epistemic Utility Arguments for Epistemic Norms",
       "authors": [
@@ -43156,14 +43179,14 @@
       "files": [
         {
           "path": "html/epistemic-utility/index.html",
-          "sha256": "36661960b08c0e076f7d7efd5d8e152d367bb6c492046a3bb1535ee1774c82a6",
-          "bytes": 164529,
+          "sha256": "f0cf8a9a5b59fbcf8d472eba5065fedc1b8f49fdea359cfd4688d387f45d9544",
+          "bytes": 164584,
           "kind": "main"
         },
         {
           "path": "html/epistemic-utility/char-ep-ut-cred.html",
-          "sha256": "a775e652d0bb901607b55f4985f43350d83987bb53ebaaa6c17fb1f86693566c",
-          "bytes": 40423,
+          "sha256": "d85af84e7219182ad84e5ae6aa9a97fbaacbe2de75080ff96c70f37be4338673",
+          "bytes": 40478,
           "kind": "supplement"
         },
         {
@@ -43174,18 +43197,18 @@
         },
         {
           "path": "html/epistemic-utility/maths-inacc.html",
-          "sha256": "06754b949e98ccea6c6f5f57889f34b70f68f498c5b1f70fd6f122de809dab0a",
-          "bytes": 26803,
+          "sha256": "fc8a652f40a0dfd675b1e7a28acdb634791defe343f571800651c3ba9000bd4f",
+          "bytes": 26911,
           "kind": "supplement"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/e/epistemic-utility.md",
-        "sha256": "ac2a85e009937fccb6a1a9ba1b126c4ecc7d32d877ec4bc9442653ab583ee965",
-        "source_sha256": "36661960b08c0e076f7d7efd5d8e152d367bb6c492046a3bb1535ee1774c82a6",
-        "converted_at": "2026-12-07T14:41:38Z",
-        "cite_markers": 112,
+        "sha256": "9716a1b9d81e6c42f298d78c16cff4f80f050db114542f98e36d29c834e40fde",
+        "source_sha256": "f0cf8a9a5b59fbcf8d472eba5065fedc1b8f49fdea359cfd4688d387f45d9544",
+        "converted_at": "2026-12-08T22:45:10Z",
+        "cite_markers": 115,
         "cite_defs": 140,
         "supplements": [
           "epistemic-utility.char-ep-ut-cred.md",
@@ -43900,7 +43923,7 @@
     },
     {
       "slug": "epistemology-naturalized",
-      "fetched_at": "2026-10-26T20:37:49Z",
+      "fetched_at": "2026-12-08T21:46:21Z",
       "source_url": "https://plato.stanford.edu/entries/epistemology-naturalized/",
       "title": "Naturalism in Epistemology",
       "authors": [
@@ -43908,14 +43931,19 @@
       ],
       "pubinfo": {
         "first_published": "Jan 8, 2016",
-        "substantive_revision": "Mar 16, 2020"
+        "substantive_revision": "Dec 4, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/e/epistemology-naturalized.md",
       "archinfo": {
-        "latest_edition": "Fall 2021",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Fall 2021",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Fall 2020",
             "change_type": "minor correction"
@@ -43958,29 +43986,29 @@
           }
         ]
       },
-      "archive_edition": "Fall 2021",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/epistemology-naturalized/index.html",
-          "sha256": "bd35f1134e2057e97b14a5720567134d06b8e81055b968b17143011e0c35232e",
-          "bytes": 161077,
+          "sha256": "69efdb625bcafd3e87ab08d193c54159416ea35345e0787121c3b4182ff29441",
+          "bytes": 176689,
           "kind": "main"
         },
         {
           "path": "html/epistemology-naturalized/notes.html",
-          "sha256": "dd2e40bf9e5553a9fbc8be44a907938fb388de7890710558dcf34316c7ede372",
-          "bytes": 25514,
+          "sha256": "95c394a2897ab0172f02fae33d1f0c820eac5e751cf6e799cbcab39621577c02",
+          "bytes": 25791,
           "kind": "notes"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/e/epistemology-naturalized.md",
-        "sha256": "337a88b87c5cb977a5a3b3e68b6c951ebecc449338b9de3d0ed219b58687d2d4",
-        "source_sha256": "bd35f1134e2057e97b14a5720567134d06b8e81055b968b17143011e0c35232e",
-        "converted_at": "2026-12-07T08:33:57Z",
-        "cite_markers": 250,
-        "cite_defs": 191,
+        "sha256": "aa4ddbfa18d0ada3a6ae16358db48f5ff02d2dd2255450b55ccd78337a9a9590",
+        "source_sha256": "69efdb625bcafd3e87ab08d193c54159416ea35345e0787121c3b4182ff29441",
+        "converted_at": "2026-12-08T22:45:10Z",
+        "cite_markers": 269,
+        "cite_defs": 230,
         "supplements": [],
         "images": [],
         "notes": 28
@@ -47074,7 +47102,7 @@
     },
     {
       "slug": "evil",
-      "fetched_at": "2026-11-25T03:19:18Z",
+      "fetched_at": "2026-12-08T21:46:24Z",
       "source_url": "https://plato.stanford.edu/entries/evil/",
       "title": "The Problem of Evil",
       "authors": [
@@ -52941,23 +52969,29 @@
     },
     {
       "slug": "folkpsych-simulation",
-      "fetched_at": "2026-10-26T20:38:36Z",
+      "fetched_at": "2026-12-08T21:46:31Z",
       "source_url": "https://plato.stanford.edu/entries/folkpsych-simulation/",
       "title": "Folk Psychology as Mental Simulation",
       "authors": [
         "Barlassina, Luca",
+        "Spaulding, Shannon",
         "Gordon, Robert M."
       ],
       "pubinfo": {
         "first_published": "Dec 8, 1997",
-        "substantive_revision": "Mar 28, 2017"
+        "substantive_revision": "Nov 27, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/f/folkpsych-simulation.md",
       "archinfo": {
-        "latest_edition": "Summer 2017",
-        "latest_change_type": "substantive content change",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Summer 2017",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Fall 2009",
             "change_type": "substantive content change"
@@ -52992,18 +53026,18 @@
           }
         ]
       },
-      "archive_edition": "Summer 2017",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/folkpsych-simulation/index.html",
-          "sha256": "3b5bdde4cbaeaf8601b3d099c8db89f63a92306359c21f85a60080917e923c96",
-          "bytes": 168314,
+          "sha256": "61a4f69bc98eb7cc57c49a0ed89373f312b6b479a98b821b3389c5491822f007",
+          "bytes": 100501,
           "kind": "main"
         },
         {
           "path": "html/folkpsych-simulation/notes.html",
-          "sha256": "2be94510eaa5044fb0520a711870b9a2716cba27c849b648bfa1ae1eb5d0980f",
-          "bytes": 15186,
+          "sha256": "61365f805145ff8d30b564542fe65d892c3a0f29849c7c1e0ae66d6a1eff8a07",
+          "bytes": 13164,
           "kind": "notes"
         },
         {
@@ -53011,21 +53045,28 @@
           "sha256": "b261bcf800f9788896b097f536955e218c3fa1a67dd6e2791d2666c82e37969a",
           "bytes": 30234,
           "kind": "image"
+        },
+        {
+          "path": "html/folkpsych-simulation/image.png",
+          "sha256": "305b4ff5b36574126b31bd62f008ddee9bccedd4a239d8f6402c36daefe105c7",
+          "bytes": 352168,
+          "kind": "image"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/f/folkpsych-simulation.md",
-        "sha256": "e831a165606da4cf043e4a6eea9b5e47b092f6ee3565ffbfd64035ff2b1817a2",
-        "source_sha256": "3b5bdde4cbaeaf8601b3d099c8db89f63a92306359c21f85a60080917e923c96",
-        "converted_at": "2026-12-07T08:37:10Z",
-        "cite_markers": 244,
-        "cite_defs": 136,
+        "sha256": "f11c1825f7bb059186d88d327ea53eedb8673ef2eb03f6480930a264f523bbfe",
+        "source_sha256": "61a4f69bc98eb7cc57c49a0ed89373f312b6b479a98b821b3389c5491822f007",
+        "converted_at": "2026-12-08T22:45:10Z",
+        "cite_markers": 204,
+        "cite_defs": 133,
         "supplements": [],
         "images": [
-          "en/assets/folkpsych-simulation/figure1.svg"
+          "en/assets/folkpsych-simulation/figure1.svg",
+          "en/assets/folkpsych-simulation/image.png"
         ],
-        "notes": 4
+        "notes": 1
       }
     },
     {
@@ -54256,7 +54297,7 @@
     },
     {
       "slug": "free-will-foreknowledge",
-      "fetched_at": "2026-10-26T20:38:47Z",
+      "fetched_at": "2026-12-08T21:46:32Z",
       "source_url": "https://plato.stanford.edu/entries/free-will-foreknowledge/",
       "title": "Foreknowledge and Free Will",
       "authors": [
@@ -54270,9 +54311,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/f/free-will-foreknowledge.md",
       "archinfo": {
-        "latest_edition": "Spring 2026",
-        "latest_change_type": "substantive content change",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Spring 2026",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Summer 2022",
             "change_type": "minor correction"
@@ -54319,23 +54365,23 @@
           }
         ]
       },
-      "archive_edition": "Spring 2026",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/free-will-foreknowledge/index.html",
-          "sha256": "80e2b2efaa561fdb6cb5bb4efce0d6781d58dba05c06beafa247db56be2e60c1",
-          "bytes": 147079,
+          "sha256": "f3476a9ac6ff9fcaed7a5612d5344fad3342fb398e3671ac22a432d696d66da8",
+          "bytes": 147703,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/f/free-will-foreknowledge.md",
-        "sha256": "8c27a862642f85a0900dbfa364020e34ac20c42a0f29fafe06cc4f19815b50ef",
-        "source_sha256": "80e2b2efaa561fdb6cb5bb4efce0d6781d58dba05c06beafa247db56be2e60c1",
-        "converted_at": "2026-12-07T08:37:53Z",
-        "cite_markers": 177,
-        "cite_defs": 269,
+        "sha256": "1a88382c972382da5d477d5ebbfcfa6dbee77e6287ec80044a18b5efb0d22bff",
+        "source_sha256": "f3476a9ac6ff9fcaed7a5612d5344fad3342fb398e3671ac22a432d696d66da8",
+        "converted_at": "2026-12-08T22:45:11Z",
+        "cite_markers": 182,
+        "cite_defs": 271,
         "supplements": [],
         "images": [],
         "notes": 0
@@ -56588,7 +56634,7 @@
     },
     {
       "slug": "frege-theorem",
-      "fetched_at": "2026-11-25T03:20:21Z",
+      "fetched_at": "2026-12-08T21:46:33Z",
       "source_url": "https://plato.stanford.edu/entries/frege-theorem/",
       "title": "Frege’s Theorem and Foundations for Arithmetic",
       "authors": [
@@ -59763,7 +59809,7 @@
     },
     {
       "slug": "geometry-19th",
-      "fetched_at": "2026-10-26T20:39:03Z",
+      "fetched_at": "2026-12-08T21:46:35Z",
       "source_url": "https://plato.stanford.edu/entries/geometry-19th/",
       "title": "Nineteenth Century Geometry",
       "authors": [
@@ -59778,6 +59824,7 @@
       "archinfo": {
         "latest_edition": "Fall 2021",
         "latest_change_type": "minor correction",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Fall 2019",
@@ -68207,7 +68254,7 @@
     },
     {
       "slug": "idiolects",
-      "fetched_at": "2026-10-26T20:39:54Z",
+      "fetched_at": "2026-12-08T21:46:44Z",
       "source_url": "https://plato.stanford.edu/entries/idiolects/",
       "title": "Idiolects",
       "authors": [
@@ -68223,6 +68270,7 @@
       "archinfo": {
         "latest_edition": "Fall 2025",
         "latest_change_type": "substantive content change",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Summer 2021",
@@ -70757,7 +70805,7 @@
     },
     {
       "slug": "innateness-cognition",
-      "fetched_at": "2026-10-26T20:40:10Z",
+      "fetched_at": "2026-12-08T21:46:46Z",
       "source_url": "https://plato.stanford.edu/entries/innateness-cognition/",
       "title": "Innateness and Contemporary Theories of Cognition",
       "authors": [
@@ -70770,9 +70818,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/i/innateness-cognition.md",
       "archinfo": {
-        "latest_edition": "Fall 2026",
-        "latest_change_type": "new, rewritten entry",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Fall 2026",
+            "change_type": "new, rewritten entry"
+          },
           {
             "edition": "Fall 2017",
             "change_type": "substantive content change"
@@ -70795,21 +70848,21 @@
           }
         ]
       },
-      "archive_edition": "Fall 2026",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/innateness-cognition/index.html",
-          "sha256": "694b83fc98da3716afb10a27facdb4fa1d4fbf47581821e1ed313bbb7fa9a601",
-          "bytes": 100446,
+          "sha256": "c7ed49c4a99f60cf8f716f952b8a5f96511b301cfc21e249a9b3d17a7ba4731c",
+          "bytes": 100449,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/i/innateness-cognition.md",
-        "sha256": "73f32d9651d1901920c291621b83e2e29988f92e62f221bbeada3d72ecf4739e",
-        "source_sha256": "694b83fc98da3716afb10a27facdb4fa1d4fbf47581821e1ed313bbb7fa9a601",
-        "converted_at": "2026-12-07T08:47:05Z",
+        "sha256": "8ccd20b093c33f34b1f88d3615c453cc2b2d2bcec9f4368be3a0db2721a0316d",
+        "source_sha256": "c7ed49c4a99f60cf8f716f952b8a5f96511b301cfc21e249a9b3d17a7ba4731c",
+        "converted_at": "2026-12-08T22:45:11Z",
         "cite_markers": 123,
         "cite_defs": 102,
         "supplements": [],
@@ -73239,7 +73292,7 @@
     },
     {
       "slug": "japanese-confucian",
-      "fetched_at": "2026-10-26T20:40:19Z",
+      "fetched_at": "2026-12-08T21:46:48Z",
       "source_url": "https://plato.stanford.edu/entries/japanese-confucian/",
       "title": "Japanese Confucian Philosophy",
       "authors": [
@@ -73247,14 +73300,19 @@
       ],
       "pubinfo": {
         "first_published": "May 20, 2008",
-        "substantive_revision": "Oct 3, 2022"
+        "substantive_revision": "Nov 26, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/j/japanese-confucian.md",
       "archinfo": {
-        "latest_edition": "Winter 2022",
-        "latest_change_type": "substantive content change",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Winter 2022",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Spring 2018",
             "change_type": "substantive content change"
@@ -73285,23 +73343,23 @@
           }
         ]
       },
-      "archive_edition": "Winter 2022",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/japanese-confucian/index.html",
-          "sha256": "dfb30a350ce0917a0139b399b0dfa12c01e39c9dda84c034f77017a5f7f6b0cf",
-          "bytes": 151577,
+          "sha256": "6b57e23ea23036dcefde4de80498f8be4015759734a1680111ba0580e0a5dbd1",
+          "bytes": 197181,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/j/japanese-confucian.md",
-        "sha256": "3b3720b43fc629e40628cb1754e6bb7cd9cb75e8b6a662fbff816c91c960791b",
-        "source_sha256": "dfb30a350ce0917a0139b399b0dfa12c01e39c9dda84c034f77017a5f7f6b0cf",
-        "converted_at": "2026-12-07T08:48:06Z",
+        "sha256": "76ba20ece22079536fdbfe6efeede98bcaa1993acebe0a02b0cef5861f54c058",
+        "source_sha256": "6b57e23ea23036dcefde4de80498f8be4015759734a1680111ba0580e0a5dbd1",
+        "converted_at": "2026-12-08T22:45:11Z",
         "cite_markers": 0,
-        "cite_defs": 75,
+        "cite_defs": 169,
         "supplements": [],
         "images": [],
         "notes": 0
@@ -75269,7 +75327,7 @@
     },
     {
       "slug": "justice-retributive",
-      "fetched_at": "2026-11-25T03:23:22Z",
+      "fetched_at": "2026-12-08T21:46:51Z",
       "source_url": "https://plato.stanford.edu/entries/justice-retributive/",
       "title": "Retributive Justice",
       "authors": [
@@ -75325,8 +75383,8 @@
       "files": [
         {
           "path": "html/justice-retributive/index.html",
-          "sha256": "237b6b5e2f03f7bc66eeb8b473320c0814939203f40b958d9bfb5a49587b4eb6",
-          "bytes": 129200,
+          "sha256": "a86aa9a2169c6f6178a1d8a0ecbed48467661ee8b91f1396986e7d2d57e6f1f2",
+          "bytes": 129113,
           "kind": "main"
         },
         {
@@ -75339,9 +75397,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/j/justice-retributive.md",
-        "sha256": "289f5ab24e90a0b19880a3c13e2c84863c846a5fd259d869eaf9df2279d09f7c",
-        "source_sha256": "237b6b5e2f03f7bc66eeb8b473320c0814939203f40b958d9bfb5a49587b4eb6",
-        "converted_at": "2026-12-07T08:49:03Z",
+        "sha256": "675b6cfbdc9311cee98107578c3ac3a08a547ac573ffa828931857e834fb979b",
+        "source_sha256": "a86aa9a2169c6f6178a1d8a0ecbed48467661ee8b91f1396986e7d2d57e6f1f2",
+        "converted_at": "2026-12-08T22:45:11Z",
         "cite_markers": 225,
         "cite_defs": 185,
         "supplements": [
@@ -78121,7 +78179,7 @@
     },
     {
       "slug": "kokugaku-school",
-      "fetched_at": "2026-10-26T20:40:56Z",
+      "fetched_at": "2026-12-08T21:46:53Z",
       "source_url": "https://plato.stanford.edu/entries/kokugaku-school/",
       "title": "The Kokugaku (Native Japan Studies) School",
       "authors": [
@@ -78130,14 +78188,19 @@
       ],
       "pubinfo": {
         "first_published": "Nov 16, 2018",
-        "substantive_revision": "Jun 21, 2021"
+        "substantive_revision": "Nov 25, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/k/kokugaku-school.md",
       "archinfo": {
-        "latest_edition": "Fall 2021",
-        "latest_change_type": "substantive content change",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": null,
         "history": [
+          {
+            "edition": "Fall 2021",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Winter 2018",
             "change_type": "new, rewritten entry"
@@ -78152,23 +78215,23 @@
           }
         ]
       },
-      "archive_edition": "Fall 2021",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/kokugaku-school/index.html",
-          "sha256": "640fe38ece65b9bc1f8108f0799d28bc5ecb4271c836416d5258fddd1bdc71d3",
-          "bytes": 90049,
+          "sha256": "e635778f45126475f9f3313fccce3b68ea460f01d9961b2997d7594726935d36",
+          "bytes": 92113,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/k/kokugaku-school.md",
-        "sha256": "fb559110bd8ce732be2ac2ae9cf8f24d2397d32e3a2dc812d7711af648e78dd4",
-        "source_sha256": "640fe38ece65b9bc1f8108f0799d28bc5ecb4271c836416d5258fddd1bdc71d3",
-        "converted_at": "2026-12-07T05:48:23Z",
+        "sha256": "14320809a7ef19a074a2be2725768269ca254fcf43faf465ebcd3c8a259f3c65",
+        "source_sha256": "e635778f45126475f9f3313fccce3b68ea460f01d9961b2997d7594726935d36",
+        "converted_at": "2026-12-08T22:45:12Z",
         "cite_markers": 5,
-        "cite_defs": 51,
+        "cite_defs": 60,
         "supplements": [],
         "images": [],
         "notes": 0
@@ -85185,7 +85248,7 @@
     },
     {
       "slug": "logic-conditionals",
-      "fetched_at": "2026-11-25T03:24:51Z",
+      "fetched_at": "2026-12-08T21:47:02Z",
       "source_url": "https://plato.stanford.edu/entries/logic-conditionals/",
       "title": "The Logic of Conditionals",
       "authors": [
@@ -85446,7 +85509,7 @@
     },
     {
       "slug": "logic-deontic",
-      "fetched_at": "2026-11-25T03:24:56Z",
+      "fetched_at": "2026-12-08T21:47:02Z",
       "source_url": "https://plato.stanford.edu/entries/logic-deontic/",
       "title": "Deontic Logic",
       "authors": [
@@ -85634,24 +85697,24 @@
         },
         {
           "path": "html/logic-deontic/figdesc.html",
-          "sha256": "e01a089766eb921917ca7c0363fa5fe6ea90a71dba3ec511788564dcf6b1b86b",
-          "bytes": 21033,
+          "sha256": "06999621f20930f86393c8687abdb8b08026692f7fd06afae2fda6adeb3656ce",
+          "bytes": 20086,
           "kind": "supplement"
         },
         {
           "path": "html/logic-deontic/supplement.html",
-          "sha256": "9a86783eb44f0055989a8c2a91b62f99c054f42db86e3669895fe37d5a4e31f1",
-          "bytes": 30675,
+          "sha256": "84f970f6a78facebaafa49276dbcba6a04511c3bf387e5ca223e5f4578e41caf",
+          "bytes": 36053,
           "kind": "supplement"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-deontic.md",
-        "sha256": "982240fb4063dfe582176af12e25bb62d45cc496cfa617cd00f70d5ef94919a5",
+        "sha256": "92f412be4c13b0d03afd74c334da5a51d419a0bb2b44cfad0dc654c890871085",
         "source_sha256": "a1a9f94a45bf91abdc4e8dd59d058789f9a127f8e109b04df22134e9a31b3059",
-        "converted_at": "2026-12-07T14:45:40Z",
-        "cite_markers": 78,
+        "converted_at": "2026-12-08T22:45:12Z",
+        "cite_markers": 80,
         "cite_defs": 256,
         "supplements": [
           "logic-deontic.figdesc.md",
@@ -86811,7 +86874,7 @@
     },
     {
       "slug": "logic-inductive",
-      "fetched_at": "2026-11-25T03:25:07Z",
+      "fetched_at": "2026-12-08T21:47:03Z",
       "source_url": "https://plato.stanford.edu/entries/logic-inductive/",
       "title": "Inductive Logic",
       "authors": [
@@ -94293,7 +94356,7 @@
     },
     {
       "slug": "mead",
-      "fetched_at": "2026-10-26T20:42:36Z",
+      "fetched_at": "2026-12-08T21:47:12Z",
       "source_url": "https://plato.stanford.edu/entries/mead/",
       "title": "George Herbert Mead",
       "authors": [
@@ -94309,6 +94372,7 @@
       "archinfo": {
         "latest_edition": "Summer 2024",
         "latest_change_type": "minor correction",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Spring 2023",
@@ -94352,14 +94416,14 @@
       "files": [
         {
           "path": "html/mead/index.html",
-          "sha256": "9ace775a01d81c8721d380646f484c58efbd23d7c456e79c7b3854717147adaf",
-          "bytes": 96749,
+          "sha256": "e9b69696b24089ac6405b30b7562007ef8aef721c48ca1a38bb51f471aad2153",
+          "bytes": 96947,
           "kind": "main"
         },
         {
           "path": "html/mead/notes.html",
-          "sha256": "83fb0b88a2d3ec311b62782fff6890aebbbc823f9465eab1cdec91918352aa16",
-          "bytes": 14936,
+          "sha256": "442c991ecc0284ca86cde3152f46935febb9708a724ddfd06eee73e2ea2404b4",
+          "bytes": 15134,
           "kind": "notes"
         }
       ],
@@ -94367,8 +94431,8 @@
       "yuanwen": {
         "md": "en/m/mead.md",
         "sha256": "7b9fc93b1a6dadf964e7de11221645fcb5f9f21d67bb87dbfc22e96ccfedebb7",
-        "source_sha256": "9ace775a01d81c8721d380646f484c58efbd23d7c456e79c7b3854717147adaf",
-        "converted_at": "2026-12-07T08:58:46Z",
+        "source_sha256": "e9b69696b24089ac6405b30b7562007ef8aef721c48ca1a38bb51f471aad2153",
+        "converted_at": "2026-12-08T22:45:13Z",
         "cite_markers": 97,
         "cite_defs": 96,
         "supplements": [],
@@ -98714,7 +98778,7 @@
     },
     {
       "slug": "mohism",
-      "fetched_at": "2026-10-26T20:43:01Z",
+      "fetched_at": "2026-12-08T21:47:16Z",
       "source_url": "https://plato.stanford.edu/entries/mohism/",
       "title": "Mohism",
       "authors": [
@@ -98729,6 +98793,7 @@
       "archinfo": {
         "latest_edition": "Fall 2024",
         "latest_change_type": "substantive content change",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Fall 2023",
@@ -100621,55 +100686,59 @@
     },
     {
       "slug": "moral-epistemology-a-priori",
-      "fetched_at": "2026-10-27T18:34:09Z",
+      "fetched_at": "2026-12-08T21:47:19Z",
       "source_url": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
       "title": "A Priorism in Moral Epistemology",
       "authors": [
-        "DePaul, Michael",
-        "Hicks, Amelia"
+        "Chudnoff, Elijah"
       ],
       "pubinfo": {
-        "first_published": "Jun 28, 2016",
-        "substantive_revision": "May 12, 2021"
+        "first_published": "Nov 26, 2026",
+        "substantive_revision": null
       },
       "in_article_markers": true,
       "zh_doc": "zh/m/moral-epistemology-a-priori.md",
       "archinfo": {
-        "latest_edition": "Summer 2021",
-        "latest_change_type": "substantive content change",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "new, rewritten entry",
         "history": [
+          {
+            "edition": "Summer 2021",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Fall 2016",
             "change_type": "first archived"
           }
         ]
       },
-      "archive_edition": "Summer 2021",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/moral-epistemology-a-priori/index.html",
-          "sha256": "2dce16028fb64e3ab281a8f3960d606cd3c4134ac5db89ddd29d77aa9b97a4f0",
-          "bytes": 133156,
+          "sha256": "d9e3aceb876bddcf6e766ead7a293e25f7a5d4afcaf1e82a4d2ae18ee9228d28",
+          "bytes": 138469,
           "kind": "main"
         },
         {
           "path": "html/moral-epistemology-a-priori/notes.html",
-          "sha256": "e3e8e9b91279573f64d22a87ca739e13594971f721763558bc21ef666e983090",
-          "bytes": 15476,
+          "sha256": "dedf3b3d54acce0cb3a4c177d572567ba824f07a873e66684df673ac673729d6",
+          "bytes": 24936,
           "kind": "notes"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/m/moral-epistemology-a-priori.md",
-        "sha256": "d593060fe9147e9903a0971234150d2afb0ab67019ab4e89a6820aee6cf52f35",
-        "source_sha256": "2dce16028fb64e3ab281a8f3960d606cd3c4134ac5db89ddd29d77aa9b97a4f0",
-        "converted_at": "2026-12-07T09:02:47Z",
-        "cite_markers": 38,
-        "cite_defs": 43,
+        "sha256": "28e4c4eecf6f0894c03568b6985b44706dae84b07cc5d021f4219b3745a4b3d3",
+        "source_sha256": "d9e3aceb876bddcf6e766ead7a293e25f7a5d4afcaf1e82a4d2ae18ee9228d28",
+        "converted_at": "2026-12-08T22:45:13Z",
+        "cite_markers": 199,
+        "cite_defs": 151,
         "supplements": [],
         "images": [],
-        "notes": 8
+        "notes": 21
       }
     },
     {
@@ -105250,7 +105319,7 @@
     },
     {
       "slug": "nietzsche-aesthetics",
-      "fetched_at": "2026-10-27T17:57:45Z",
+      "fetched_at": "2026-12-08T21:47:23Z",
       "source_url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/",
       "title": "Nietzsche’s Aesthetics",
       "authors": [
@@ -105265,23 +105334,24 @@
       "archinfo": {
         "latest_edition": "Spring 2025",
         "latest_change_type": "first archived",
+        "pending_change_type": null,
         "history": []
       },
       "archive_edition": "Spring 2025",
       "files": [
         {
           "path": "html/nietzsche-aesthetics/index.html",
-          "sha256": "4355ab7292d0a96a4914ee53cc3992d606303160a0d980ef79daab8531ae908c",
-          "bytes": 139185,
+          "sha256": "7c61f8ea53e4fd4ee6f9ca5d2a33b6068fccd46c832e6227a470d81d6a9a81b4",
+          "bytes": 139171,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/n/nietzsche-aesthetics.md",
-        "sha256": "a4f5d839f1ce6b3bc20812ac2cb2a51e29b314a6ac2bc68b312369326c2c1c27",
-        "source_sha256": "4355ab7292d0a96a4914ee53cc3992d606303160a0d980ef79daab8531ae908c",
-        "converted_at": "2026-12-07T09:05:43Z",
+        "sha256": "3235085efda42dd2a9d96782cbc1aa2d7d04754f177a2b34127480af98fe7b1f",
+        "source_sha256": "7c61f8ea53e4fd4ee6f9ca5d2a33b6068fccd46c832e6227a470d81d6a9a81b4",
+        "converted_at": "2026-12-08T22:45:13Z",
         "cite_markers": 116,
         "cite_defs": 95,
         "supplements": [],
@@ -105917,7 +105987,7 @@
     },
     {
       "slug": "nonwellfounded-set-theory",
-      "fetched_at": "2026-10-26T20:43:43Z",
+      "fetched_at": "2026-12-08T21:47:24Z",
       "source_url": "https://plato.stanford.edu/entries/nonwellfounded-set-theory/",
       "title": "Non-wellfounded Set Theory",
       "authors": [
@@ -105932,6 +106002,7 @@
       "archinfo": {
         "latest_edition": "Summer 2018",
         "latest_change_type": "substantive content change",
+        "pending_change_type": null,
         "history": [
           {
             "edition": "Spring 2017",
@@ -110618,7 +110689,7 @@
     },
     {
       "slug": "perception-contents",
-      "fetched_at": "2026-10-26T20:44:18Z",
+      "fetched_at": "2026-12-08T21:47:29Z",
       "source_url": "https://plato.stanford.edu/entries/perception-contents/",
       "title": "The Contents of Perception",
       "authors": [
@@ -110626,14 +110697,19 @@
       ],
       "pubinfo": {
         "first_published": "Mar 18, 2005",
-        "substantive_revision": "Aug 30, 2021"
+        "substantive_revision": "Nov 26, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/p/perception-contents.md",
       "archinfo": {
-        "latest_edition": "Fall 2024",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Fall 2024",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Fall 2021",
             "change_type": "substantive content change"
@@ -110704,18 +110780,18 @@
           }
         ]
       },
-      "archive_edition": "Fall 2024",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/perception-contents/index.html",
-          "sha256": "bad0f9004b7af7facff439292fde1155f4524a68363a526389e4f2768bc3ada7",
-          "bytes": 198538,
+          "sha256": "30cae6c1e31dc7f05a57acad2091a47018d3a021eb84e63de4169942467b22e4",
+          "bytes": 186732,
           "kind": "main"
         },
         {
           "path": "html/perception-contents/notes.html",
-          "sha256": "64787718a718ae62238f817428923422f084ca805e3d9e91b475b669ebd5fc51",
-          "bytes": 12598,
+          "sha256": "2c41a7147c8373ef85e3e5b4a2ac6de19d2f2cf57d5ffd3935f20c089a737748",
+          "bytes": 12646,
           "kind": "notes"
         },
         {
@@ -110729,17 +110805,25 @@
           "sha256": "e9eaafd66c68613c33df98da761688b7ad8ac04fbe30a62e3c9509e077037e16",
           "bytes": 5197,
           "kind": "image"
+        },
+        {
+          "path": "html/perception-contents/supplement.html",
+          "sha256": "74379bd8f54924e92a8808dfc87231893f28cf37ddcbf47718e350918f4307b1",
+          "bytes": 28280,
+          "kind": "supplement"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/p/perception-contents.md",
-        "sha256": "f8d092ccea424d3107a95079447e2575022b7f33d90f7d4919984ace0f018ed2",
-        "source_sha256": "bad0f9004b7af7facff439292fde1155f4524a68363a526389e4f2768bc3ada7",
-        "converted_at": "2026-12-07T09:10:29Z",
-        "cite_markers": 190,
-        "cite_defs": 213,
-        "supplements": [],
+        "sha256": "9e130ed8dac8ad4f53a6aa298d90caaebe786472f4baeb84f2492d014bd4f9a3",
+        "source_sha256": "30cae6c1e31dc7f05a57acad2091a47018d3a021eb84e63de4169942467b22e4",
+        "converted_at": "2026-12-08T22:45:14Z",
+        "cite_markers": 195,
+        "cite_defs": 248,
+        "supplements": [
+          "perception-contents.supplement.md"
+        ],
         "images": [
           "en/assets/perception-contents/image1.jpg",
           "en/assets/perception-contents/image2.jpg"
@@ -111560,7 +111644,7 @@
     },
     {
       "slug": "personhood-india",
-      "fetched_at": "2026-10-26T20:44:23Z",
+      "fetched_at": "2026-12-08T21:47:30Z",
       "source_url": "https://plato.stanford.edu/entries/personhood-india/",
       "title": "Personhood in Classical Indian Philosophy",
       "authors": [
@@ -111573,9 +111657,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/p/personhood-india.md",
       "archinfo": {
-        "latest_edition": "Winter 2024",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Winter 2024",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Summer 2022",
             "change_type": "minor correction"
@@ -111586,22 +111675,22 @@
           }
         ]
       },
-      "archive_edition": "Winter 2024",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/personhood-india/index.html",
-          "sha256": "3dcc8f6e8bc50bd5f12869d35aa6bc9a382fb19caf9f3922266687b627dc5e82",
-          "bytes": 92080,
+          "sha256": "c119a2db94ff048614a3f7fe1674e14f02adcc96ecb2dc96e1254d2101758d4b",
+          "bytes": 92185,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/p/personhood-india.md",
-        "sha256": "21309fa7066a689c6e0aa0e6099c2f3ab4252c313d738d391ef49faf1ec65d4e",
-        "source_sha256": "3dcc8f6e8bc50bd5f12869d35aa6bc9a382fb19caf9f3922266687b627dc5e82",
-        "converted_at": "2026-12-07T09:35:31Z",
-        "cite_markers": 30,
+        "sha256": "be909e7894262d8073a6de630bf62afd738e02c1b951c269483f3ca4686a358c",
+        "source_sha256": "c119a2db94ff048614a3f7fe1674e14f02adcc96ecb2dc96e1254d2101758d4b",
+        "converted_at": "2026-12-08T22:45:14Z",
+        "cite_markers": 31,
         "cite_defs": 39,
         "supplements": [],
         "images": [],
@@ -113179,7 +113268,7 @@
     },
     {
       "slug": "phylogenetic-inference",
-      "fetched_at": "2026-11-25T03:29:07Z",
+      "fetched_at": "2026-12-08T21:47:32Z",
       "source_url": "https://plato.stanford.edu/entries/phylogenetic-inference/",
       "title": "Phylogenetic Inference",
       "authors": [
@@ -113239,8 +113328,8 @@
         },
         {
           "path": "html/phylogenetic-inference/figdesc.html",
-          "sha256": "e0d8108b3ece65df5058b54961764350b67acc9339155b31400b5a37c79d0506",
-          "bytes": 16311,
+          "sha256": "460119a433821920cc7fd934fa9a573a0b2bc04b4609c6b9090865c5fffbd8d0",
+          "bytes": 16434,
           "kind": "supplement"
         }
       ],
@@ -113249,7 +113338,7 @@
         "md": "en/p/phylogenetic-inference.md",
         "sha256": "d3439fea74aba83161886d64486075aa1d30855911a81bd4de9e94969c79dcf3",
         "source_sha256": "c910f54b9fe3b04fd19ed990a13bc0428efe6329a60c61783390fba3b81ca344",
-        "converted_at": "2026-12-07T14:48:45Z",
+        "converted_at": "2026-12-08T22:45:14Z",
         "cite_markers": 378,
         "cite_defs": 277,
         "supplements": [
@@ -125409,7 +125498,7 @@
     },
     {
       "slug": "rationalism-empiricism",
-      "fetched_at": "2026-10-26T20:45:54Z",
+      "fetched_at": "2026-12-08T21:47:42Z",
       "source_url": "https://plato.stanford.edu/entries/rationalism-empiricism/",
       "title": "Rationalism vs. Empiricism",
       "authors": [
@@ -125418,14 +125507,19 @@
       ],
       "pubinfo": {
         "first_published": "Aug 19, 2004",
-        "substantive_revision": "Sep 2, 2021"
+        "substantive_revision": "Nov 25, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/r/rationalism-empiricism.md",
       "archinfo": {
-        "latest_edition": "Spring 2023",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Spring 2023",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Fall 2021",
             "change_type": "substantive content change"
@@ -125464,23 +125558,23 @@
           }
         ]
       },
-      "archive_edition": "Spring 2023",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/rationalism-empiricism/index.html",
-          "sha256": "3bef59d02c84dea7771b96bd579e29f7b696cb1f7d7bfd25ae97fd18dc2543da",
-          "bytes": 93990,
+          "sha256": "1393fe677c375df193a6efe3392fec27e9d68459704f28270c243b7c0ba928ff",
+          "bytes": 95496,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/r/rationalism-empiricism.md",
-        "sha256": "3006111506103f116a688cf90d71b8530732e01469587aa8eb1c693642f42efb",
-        "source_sha256": "3bef59d02c84dea7771b96bd579e29f7b696cb1f7d7bfd25ae97fd18dc2543da",
-        "converted_at": "2026-12-07T09:41:53Z",
-        "cite_markers": 16,
-        "cite_defs": 46,
+        "sha256": "bd578ae231a1df94555d89a68b51e4f70a6693412fec1383a2ad670349464dfd",
+        "source_sha256": "1393fe677c375df193a6efe3392fec27e9d68459704f28270c243b7c0ba928ff",
+        "converted_at": "2026-12-08T22:45:14Z",
+        "cite_markers": 32,
+        "cite_defs": 48,
         "supplements": [],
         "images": [],
         "notes": 0
@@ -127140,7 +127234,7 @@
     },
     {
       "slug": "recursive-functions",
-      "fetched_at": "2026-11-25T03:31:23Z",
+      "fetched_at": "2026-12-08T21:47:44Z",
       "source_url": "https://plato.stanford.edu/entries/recursive-functions/",
       "title": "Recursive Functions",
       "authors": [
@@ -127268,17 +127362,17 @@
         },
         {
           "path": "html/recursive-functions/figdesc.html",
-          "sha256": "8d57dae998772e362fb1a812cbfeed00600ad568b9de84c4d406098be013fae9",
-          "bytes": 15357,
+          "sha256": "7cf5503724c273d2c2a83e9dadbbd18af54c5a8749b202431d3de06d29010893",
+          "bytes": 15413,
           "kind": "supplement"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/r/recursive-functions.md",
-        "sha256": "8343d3a3c748422aaf29809a3b2e8ae0b7a285a78ad2566b5e4fc33249aa6ef4",
+        "sha256": "836c2cd0fb55f6739c03f12f09d82f25b7a93dfd1a882a2fe68c09638b09b602",
         "source_sha256": "e2bd0e7712b3aa9cadc0deee5789ed61fdb361f84de9d38ec74e1a0c264bd6db",
-        "converted_at": "2026-12-07T09:43:12Z",
+        "converted_at": "2026-12-08T22:45:15Z",
         "cite_markers": 180,
         "cite_defs": 149,
         "supplements": [
@@ -131763,7 +131857,7 @@
     },
     {
       "slug": "saadya",
-      "fetched_at": "2026-11-14T21:41:19Z",
+      "fetched_at": "2026-12-08T21:47:48Z",
       "source_url": "https://plato.stanford.edu/entries/saadya/",
       "title": "Saadya [Saadiah]",
       "authors": [
@@ -131778,6 +131872,7 @@
       "archinfo": {
         "latest_edition": null,
         "latest_change_type": null,
+        "pending_change_type": "new, rewritten entry",
         "history": [
           {
             "edition": "Fall 2008",
@@ -133175,7 +133270,7 @@
     },
     {
       "slug": "schutz",
-      "fetched_at": "2026-10-26T20:46:44Z",
+      "fetched_at": "2026-12-08T21:47:51Z",
       "source_url": "https://plato.stanford.edu/entries/schutz/",
       "title": "Alfred Schutz",
       "authors": [
@@ -133183,14 +133278,19 @@
       ],
       "pubinfo": {
         "first_published": "Oct 29, 2002",
-        "substantive_revision": "Dec 21, 2021"
+        "substantive_revision": "Nov 28, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/s/schutz.md",
       "archinfo": {
-        "latest_edition": "Fall 2023",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Fall 2023",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Summer 2022",
             "change_type": "minor correction"
@@ -133253,23 +133353,23 @@
           }
         ]
       },
-      "archive_edition": "Fall 2023",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/schutz/index.html",
-          "sha256": "e8f17907295bd3fbd70fd028ee1a9a0c3c5463e552f2d7e46273a0924ade55dc",
-          "bytes": 102118,
+          "sha256": "0dbbc7ba86e85852db7bcb5708cbcc80de13842264a0227de3791882980b8daf",
+          "bytes": 137734,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/s/schutz.md",
-        "sha256": "f9ca7f339260735c6d79d5943c485b9dab26e3467500b4f363eb1e29727f5eb2",
-        "source_sha256": "e8f17907295bd3fbd70fd028ee1a9a0c3c5463e552f2d7e46273a0924ade55dc",
-        "converted_at": "2026-12-07T09:46:45Z",
-        "cite_markers": 19,
-        "cite_defs": 126,
+        "sha256": "76e64903c1f48170ab54a8af979c05198c941934ca129c1093c5d287c042d24f",
+        "source_sha256": "0dbbc7ba86e85852db7bcb5708cbcc80de13842264a0227de3791882980b8daf",
+        "converted_at": "2026-12-08T22:45:15Z",
+        "cite_markers": 75,
+        "cite_defs": 196,
         "supplements": [],
         "images": [],
         "notes": 0
@@ -134334,7 +134434,7 @@
     },
     {
       "slug": "scientific-revolutions",
-      "fetched_at": "2026-10-26T20:46:52Z",
+      "fetched_at": "2026-12-08T21:47:52Z",
       "source_url": "https://plato.stanford.edu/entries/scientific-revolutions/",
       "title": "Scientific Revolutions",
       "authors": [
@@ -134347,9 +134447,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/s/scientific-revolutions.md",
       "archinfo": {
-        "latest_edition": "Spring 2024",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Spring 2024",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Winter 2017",
             "change_type": "substantive content change"
@@ -134384,22 +134489,22 @@
           }
         ]
       },
-      "archive_edition": "Spring 2024",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/scientific-revolutions/index.html",
-          "sha256": "09e17d75d2360e725082ecf456514180c812a9c7e696a670351b8598037c076c",
-          "bytes": 177832,
+          "sha256": "c683944169c2e0f49f6339c07de0287781d867804ee74cfe43c021dd36919032",
+          "bytes": 177825,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/s/scientific-revolutions.md",
-        "sha256": "9fe05a681a550398f85a1cb7904722fbfd40a47443fa598396d4024d128aecf8",
-        "source_sha256": "09e17d75d2360e725082ecf456514180c812a9c7e696a670351b8598037c076c",
-        "converted_at": "2026-12-07T09:47:18Z",
-        "cite_markers": 195,
+        "sha256": "515f2ad5f0dbd1e587daf79ef9c8a6f8124ed920461176482fa85e6ce301e4fc",
+        "source_sha256": "c683944169c2e0f49f6339c07de0287781d867804ee74cfe43c021dd36919032",
+        "converted_at": "2026-12-08T22:45:16Z",
+        "cite_markers": 196,
         "cite_defs": 192,
         "supplements": [],
         "images": [],
@@ -142172,7 +142277,7 @@
     },
     {
       "slug": "sport",
-      "fetched_at": "2026-10-26T21:18:09Z",
+      "fetched_at": "2026-12-08T21:48:02Z",
       "source_url": "https://plato.stanford.edu/entries/sport/",
       "title": "Philosophy of Sport",
       "authors": [
@@ -142181,14 +142286,19 @@
       ],
       "pubinfo": {
         "first_published": "Feb 4, 2020",
-        "substantive_revision": null
+        "substantive_revision": "Dec 4, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/s/sport.md",
       "archinfo": {
-        "latest_edition": "Fall 2023",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Fall 2023",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Fall 2020",
             "change_type": "minor correction"
@@ -142203,32 +142313,32 @@
           }
         ]
       },
-      "archive_edition": "Fall 2023",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/sport/index.html",
-          "sha256": "674dfa44fadc5367db46adbf08d83e082398f19be5fbc75bdf635150c20b3b83",
-          "bytes": 141469,
+          "sha256": "03544f280da7a31bb164e73398ff5e0782764450a19fecd5b680fce7467ffb6c",
+          "bytes": 185300,
           "kind": "main"
         },
         {
           "path": "html/sport/notes.html",
-          "sha256": "b4ffe4388068c5ca99e1072bc470d8595c9743e1ec22ea1b3bb4205466d58ee0",
-          "bytes": 13146,
+          "sha256": "44b2cd55d0d99581466dfce34925340cdba918995afd22b7d46e9f40060a7cb3",
+          "bytes": 15139,
           "kind": "notes"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/s/sport.md",
-        "sha256": "e02cc9529cec90d92a44cef6b116634a29d7ccbc6a5c2493c2b74f1b3cef3e5b",
-        "source_sha256": "674dfa44fadc5367db46adbf08d83e082398f19be5fbc75bdf635150c20b3b83",
-        "converted_at": "2026-12-07T09:50:50Z",
-        "cite_markers": 242,
-        "cite_defs": 238,
+        "sha256": "c1ec1cf7ce82031ea8fd71bb9b7e2d0fc80ea8a6978d9e747c4a26a83c0a1a4e",
+        "source_sha256": "03544f280da7a31bb164e73398ff5e0782764450a19fecd5b680fce7467ffb6c",
+        "converted_at": "2026-12-08T22:45:16Z",
+        "cite_markers": 274,
+        "cite_defs": 255,
         "supplements": [],
         "images": [],
-        "notes": 1
+        "notes": 2
       }
     },
     {
@@ -143584,7 +143694,7 @@
     },
     {
       "slug": "stumpf",
-      "fetched_at": "2026-10-26T20:47:40Z",
+      "fetched_at": "2026-12-08T21:48:03Z",
       "source_url": "https://plato.stanford.edu/entries/stumpf/",
       "title": "Carl Stumpf",
       "authors": [
@@ -143592,14 +143702,19 @@
       ],
       "pubinfo": {
         "first_published": "Jan 28, 2009",
-        "substantive_revision": "Jan 29, 2019"
+        "substantive_revision": "Nov 27, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/s/stumpf.md",
       "archinfo": {
-        "latest_edition": "Spring 2019",
-        "latest_change_type": "substantive content change",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Spring 2019",
+            "change_type": "substantive content change"
+          },
           {
             "edition": "Spring 2015",
             "change_type": "substantive content change"
@@ -143610,23 +143725,23 @@
           }
         ]
       },
-      "archive_edition": "Spring 2019",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/stumpf/index.html",
-          "sha256": "b714b4c8c44203ccb3cec6ae42e1f68aa15673fbc1abc2ce2d5d4c285290ab70",
-          "bytes": 142140,
+          "sha256": "3cbb1950f190927e2ea8748549450e1aaa20f57d5a5da170b0f2678d19309069",
+          "bytes": 145854,
           "kind": "main"
         }
       ],
       "missing": [],
       "yuanwen": {
         "md": "en/s/stumpf.md",
-        "sha256": "161300c60dda974bab371e8a6a09425f56b920920f22b5ac1490156394760f71",
-        "source_sha256": "b714b4c8c44203ccb3cec6ae42e1f68aa15673fbc1abc2ce2d5d4c285290ab70",
-        "converted_at": "2026-12-07T09:51:29Z",
-        "cite_markers": 135,
-        "cite_defs": 198,
+        "sha256": "0e005dccee71193c47655be121494fe0f86dd650fe091903f815399797a8b676",
+        "source_sha256": "3cbb1950f190927e2ea8748549450e1aaa20f57d5a5da170b0f2678d19309069",
+        "converted_at": "2026-12-08T22:45:16Z",
+        "cite_markers": 102,
+        "cite_defs": 208,
         "supplements": [],
         "images": [],
         "notes": 0
@@ -150009,7 +150124,7 @@
     },
     {
       "slug": "twotruths-india",
-      "fetched_at": "2026-10-26T20:48:11Z",
+      "fetched_at": "2026-12-08T21:48:11Z",
       "source_url": "https://plato.stanford.edu/entries/twotruths-india/",
       "title": "The Theory of Two Truths in India",
       "authors": [
@@ -150022,9 +150137,14 @@
       "in_article_markers": true,
       "zh_doc": "zh/t/twotruths-india.md",
       "archinfo": {
-        "latest_edition": "Summer 2026",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "minor correction",
         "history": [
+          {
+            "edition": "Summer 2026",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Spring 2025",
             "change_type": "minor correction"
@@ -150055,12 +150175,12 @@
           }
         ]
       },
-      "archive_edition": "Summer 2026",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/twotruths-india/index.html",
-          "sha256": "d02edf0ec0d66f452c0aeb7d285fac159078396e6fd4ef9f59c9dab04c882a87",
-          "bytes": 179466,
+          "sha256": "4f2f503a72bde98806a863353fb3fa35fb4b860b9cfed97f50ee8c39663f8998",
+          "bytes": 178991,
           "kind": "main"
         },
         {
@@ -150073,10 +150193,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/t/twotruths-india.md",
-        "sha256": "cb439bc9cdad473f5ec9d3ed415748206e5499487703b948733261cf27b60209",
-        "source_sha256": "d02edf0ec0d66f452c0aeb7d285fac159078396e6fd4ef9f59c9dab04c882a87",
-        "converted_at": "2026-12-07T09:54:24Z",
-        "cite_markers": 5,
+        "sha256": "a8bccdad2303b98b02047558756b2d3e09429d9fe427121f21253d7fed9ef2ed",
+        "source_sha256": "4f2f503a72bde98806a863353fb3fa35fb4b860b9cfed97f50ee8c39663f8998",
+        "converted_at": "2026-12-08T22:45:16Z",
+        "cite_markers": 8,
         "cite_defs": 102,
         "supplements": [],
         "images": [],
@@ -155516,5 +155636,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T05:45:33Z"
+  "updated_at": "2026-12-08T22:45:17Z"
 }

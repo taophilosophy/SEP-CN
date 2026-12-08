@@ -16,3 +16,4 @@
 {"type": "pass", "node": "sg-03", "gate": [], "at": "2026-11-28T06:09:33Z", "actor": "user", "attempt": "main", "seq": 16}
 {"type": "pass", "node": "sg-01", "gate": [], "at": "2026-11-28T12:29:44Z", "actor": "glm-main", "attempt": "main", "seq": 17}
 {"type": "pass", "node": "sg-02", "gate": [], "at": "2026-11-28T17:36:28Z", "actor": "deepseek-sg02", "attempt": "main", "seq": 18}
+{"type":"lock","at":"2026-12-08T21:46:53Z","actor":"fetch_entry","sha256":"e635778f45126475f9f3313fccce3b68ea460f01d9961b2997d7594726935d36","pubinfo_date":"Nov 25, 2026","source_url":"https://plato.stanford.edu/entries/kokugaku-school/","seq":19}

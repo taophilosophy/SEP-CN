@@ -1,6 +1,6 @@
 # Naturalism in Epistemology
 
-**First published Fri Jan 8, 2016; substantive revision Mon Mar 16, 2020**
+**First published Fri Jan 8, 2016; substantive revision Fri Dec 4, 2026**
 
 *Rysiew, Patrick*
 
@@ -10,7 +10,7 @@ NE can also be understood as an attempt to redress the perceived shortcomings of
 
 Given that the differences amongst naturalistic theories make it difficult to give a precise characterization of NE, it is not surprising that the division between NE and TE is itself something of an idealization. Of course, just as there are clear instances where a theory belongs on one or the other side of this divide, there *are* some real differences between NE and TE broadly understood. Nonetheless, many specific epistemological theories incorporate elements of each, and so any neat bifurcation of extant epistemologies into NE and TE is bound to sacrifice accuracy for precision.
 
-The discussion to follow describes some of the dominant claims, commitments, and forms that naturalistic epistemology, so understood, has taken, and specific examples of such naturalistic views. As well, both the principal motivations for and the major objections to NE will be discussed. Finally (and, in some cases, along the way), we will briefly consider the relation between NE and some other recent and important subjects, positions, and developments—some of them just as controversial as NE itself. These include externalism, experimental philosophy, social epistemology, feminist epistemology, evolutionary epistemology, and debates about the nature of (epistemic) rationality.
+The discussion to follow describes some of the dominant claims, commitments, and forms that naturalistic epistemology, so understood, has taken, and specific examples of such naturalistic views. As well, both the principal motivations for and the major objections to NE will be discussed. Finally (and, in some cases, along the way), we will briefly consider the relation between NE and some other recent and important subjects, positions, and developments—some of them just as controversial as NE itself. These include externalism, experimental philosophy, social epistemology, feminist epistemology, evolutionary epistemology, and debates about (epistemic) rationality and mathematical knowledge.
 
 ## 1. General Orientation
 
@@ -44,7 +44,7 @@ While there is hardly agreement about how best to do so, among the central tasks
 
 ### 1.2 NE: Some key forms and themes
 
-And so too for those who favor NE: Naturalists join in rejecting one or more of the above features of traditional (non-naturalistic) epistemology. But different theories and theorists within NE reject—to varying extents, in different ways, and for different reasons—different combinations of these features, and so differ in how much distance is put between their specific view and traditional epistemologies.[^note-2] The resulting variety among naturalistic theories is reflected in the various taxonomies that other commentators have offered. Thus, for example, Alvin Goldman (1994: 301–304)[^goldman-1994] has distinguished between *meta-epistemic*, *substantive* and *methodological* versions of NE:[^note-3]
+And so too for those who favor NE: Naturalists join in rejecting one or more of the above features of traditional (non-naturalistic) epistemology. But different theories and theorists within NE reject—to varying extents, in different ways, and for different reasons—different combinations of these features, and so differ in how much distance is put between their specific view and traditional epistemologies.[^note-2] The resulting variety among naturalistic theories is reflected in the various taxonomies that other commentators have offered. Thus, for example, Alvin Goldman (1994: 301–304)[^goldman-1994] distinguishes between *meta-epistemic*, *substantive* and *methodological* versions of NE:[^note-3]
 
 **Meta-epistemic NE**: The meta-epistemological position that epistemic properties—in particular, those usually counted as “normative” or evaluative (see above)—are, or must be, appropriately related to “natural” properties. The major forms of such appropriate relations are commonly thought to be reduction and supervenience. (As Goldman notes (1994: 301–302), and we’ll see below, meta-epistemic NE may not as it stands be sufficient to distinguish between certain naturalistic and non-naturalistic views; and arguably, the motivation for it is as much methodological as it is metaphysical—see Section 3.2.)
 
@@ -68,7 +68,7 @@ Last within Goldman’s typology is **methodological NE**, according to which ep
 
 If the former, we have what Feldman (2012)[^feldman-2012] and others, following Kornblith (1994a: 3–4)[^kornblith-1994a], refer to as **replacement naturalism**. On the latter, weaker reading, on which epistemology retains some of its essential (traditional) features and merely “needs help” from other disciplines (Goldman 1986: 9)[^goldman-1986], we have what Feldman (2012)[^feldman-2012] calls **cooperative naturalism** and what Goldman elsewhere (1999a) dubs **moderate naturalism** (see Section 5.1 below).
 
-In his own work, Goldman (1999a; 1986; 2005: 403)[^goldman-1986][^goldman-1999a][^goldman-2005] has emphasized the methodological form or dimension of NE; and it is foremost in the work of others as well, including Quine (1969b)[^quine-1969b] and Kornblith (e.g., 2002, 2007). In terms of the features of TE described above, a commitment to methodological NE would see us rejecting or qualifying both the *a priori* character of epistemology (a), understood as a prescriptive claim, and its methodological autonomy (b): on this view, empirical methods and the results obtained thereby have a crucial role to play in epistemological theorizing.
+In his own work, Goldman (1999a; 1986; 2005: 403)[^goldman-1986][^goldman-1999a][^goldman-2005] emphasizes the methodological form or dimension of NE; and it is foremost in the work of others as well, including Quine (1969b)[^quine-1969b] and Kornblith (e.g., 2002, 2007). In terms of the features of TE described above, a commitment to methodological NE would see us rejecting or qualifying both the *a priori* character of epistemology (a), understood as a prescriptive claim, and its methodological autonomy (b): on this view, empirical methods and the results obtained thereby have a crucial role to play in epistemological theorizing.
 
 Having reviewed some general features of TE, and some of the major forms and themes of NE, we will next consider some important and influential recent versions of NE, using the above features and categories to clarify and facilitate discussion. This survey will center on recent epistemological developments. However, it bears emphasizing once again that NE *per se* is not itself a recent phenomenon: as briefly explained in the next (sub)section, various themes within NE are as much a part of our epistemological inheritance as are the usual features of TE.
 
@@ -90,7 +90,7 @@ Similar themes, both methodological and epistemic, are at the forefront in Thoma
 
 As to his epistemology, Norman Daniels claims that Reid’s views can be seen as “a precursor to recent work in cognitive psychology and ‘naturalized epistemology’” (1989: 133). And Rysiew (2002)[^rysiew-2002] argues that Reid does not entirely separate psychological facts from epistemic norms.
 
-In general, then, if by “psychologism” we mean simply the view that psychology is of direct relevance to certain areas of philosophy—as opposed to its (usually pejorative) usage in denoting the *identification* of psychological and normative or logical matters—there is ample backing for Goldman’s claim that “[p]sychologistic epistemology…is in the mainstream of historical epistemology” (1986: 6).[^note-6] It was Frege (in *The Foundations of Arithmetic*, 1884), and Husserl (in his “Prolegomena to Pure Logic”, in the *Logical Investigations*, 1900), with their trenchant critiques of psychologism in logic and mathematics, who were largely responsible for initiating the sharp turn away from this broadly naturalistic *status quo* (see Kusch 2014; see too Kitcher 1992, Goldman 1986, Kelly 2014, Anderson 2005, and Engel 1998)[^anderson-2005][^engel-1998][^goldman-1986][^goldman-2005][^goldman-1998][^kelly-2014][^kitcher-1992][^kusch-2014]. A key part of Frege’s and Husserl’s thinking here was that tying logic to psychology was incompatible with preserving its necessary character, and with its being knowable *a priori*. Following their lead, the logical positivists approached epistemology, as other areas, as a matter of *a priori* “rational reconstruction”, in Carnap’s (1928 [1967]) famous phrase. Such reconstruction “replace[d] rationally opaque processes with transparently rational definitions and inferences” (Richardson 2006: 682)[^richardson-2006]. Claims about ordinary objects were given “logical definitions” in a language that made reference only to experience (sense data); more complex such statements were defined in terms of simpler ones, and logical relations between them were made explicit. In none of this was the goal to be faithful to actual psychology.
+In general, then, if by “psychologism” we mean simply the view that psychology is of direct relevance to certain areas of philosophy—as opposed to its (usually pejorative) usage in denoting the *identification* of psychological and normative or logical matters—there is ample backing for Goldman’s claim that “[p]sychologistic epistemology…is in the mainstream of historical epistemology” (1986: 6).[^note-6] It was Frege (in *The Foundations of Arithmetic*, 1884), and Husserl (in his “Prolegomena to Pure Logic”, in the *Logical Investigations*, 1900), with their trenchant critiques of psychologism in logic and mathematics, who were largely responsible for initiating the sharp turn away from this broadly naturalistic *status quo* (see Kusch 2024; see too Kitcher 1992, Goldman 1986, Kelly 2014, Anderson 2005, and Engel 1998)[^anderson-2005][^engel-1998][^goldman-1986][^goldman-2005][^goldman-1998][^kelly-2014][^kitcher-1992][^kusch-2024]. A key part of Frege’s and Husserl’s thinking here was that tying logic to psychology was incompatible with preserving its necessary character, and with its being knowable *a priori*. Following their lead, the logical positivists approached epistemology, as other areas, as a matter of *a priori* “rational reconstruction”, in Carnap’s (1928 [1967]) famous phrase. Such reconstruction “replace[d] rationally opaque processes with transparently rational definitions and inferences” (Richardson 2006: 682)[^richardson-2006]. Claims about ordinary objects were given “logical definitions” in a language that made reference only to experience (sense data); more complex such statements were defined in terms of simpler ones, and logical relations between them were made explicit. In none of this was the goal to be faithful to actual psychology.
 
 The clean separation of psychology from epistemology was enshrined as well in Reichenbach’s famous distinction between the context of discovery and the context of justification, which he described as “a more convenient determination” of rational reconstruction (Reichenbach 1938: 6; cf. Richardson 2006: 683)[^reichenbach-1938][^richardson-2006]. Reichenbach writes:
 
@@ -128,7 +128,7 @@ But if skepticism itself is born of science, we can appeal to science in answeri
 
 > creatures inveterately wrong in their inductions have a pathetic but praiseworthy tendency to die out before reproducing more of their kind. (1969c: 126)
 
-(For similar ideas, see Kornblith 1994a and Dretske 1989. For a discussion of “evolutionary epistemology”, a specific avenue of study that treats both aspects of human cognition and theory change in science in terms of selectional processes, see Bradie and Harms 2015.)[^bradie-2015][^dretske-1989][^kornblith-1994a]
+(For similar ideas, see Kornblith 1994a and Dretske 1989. For a discussion of “evolutionary epistemology”, a specific avenue of study that treats both aspects of human cognition and theory change in science in terms of selectional processes, see Bradie and Harms 2023.)[^bradie-2023][^dretske-1989][^kornblith-1994a]
 
 In thus deflating the skeptical problem, Quine turns his back on (d), the final characteristic feature of TE. In terms of the forms of NE discussed above (Section 1.2), Quine appears to be recommending replacement naturalism and, consequently, the elimination of terms of epistemic appraisal in favor of descriptions of psychological goings-on (eliminative NE).
 
@@ -224,7 +224,7 @@ For Quine, then, epistemic normativity is simply a matter of instrumental effica
 
 > The most notable norm of naturalized epistemology actually coincides with that of traditional epistemology. It is simply the watchword of empiricism: *nihil in mente quod non prius in sensu*. This is a prime specimen of naturalized epistemology, for it is a finding of natural science itself, however fallible, that our information about the world comes only through the impact of our sensory receptors. And still the point is normative, warning us against telepaths and soothsayers. (Quine 1992: 19)[^quine-1992]
 
-(5) So Quine does have an account of epistemic normativity after all, and thus a response to the normativity objection to (his version of) NE. And yet, one might see that response as inviting once again the charge of **self-defeat**. For example, one might wonder why it is *truth*, or *prediction*—rather than pleasure, say, or monetary gain—that is the epistemic end. Is *that* a result of science, discovered *a posteriori* (compare Foley 1994: 249)[^foley-1994]? A friend of TE is likely to see it, rather, as a conceptual truth that is knowable, intuitively, *a priori*. Similarly, one can wonder whether natural science *per se* really does underwrite the putative empiricist “watchword”. Much recent developmental psychology, for instance, seems to suggest that at least some empirical “knowledge” (or empirical “theories” or “assumptions”) is native, rather than sensorily acquired (see Samet and Zaitchik 2014 for an overview)[^samet-2014].—Not that such a contrary finding, or theoretical disagreement on the matter within the relevant sciences, would itself pose a problem for Quine’s general approach to NE. The relevant point, rather, is that the matter and disagreement in question are *theoretical*, and that it is not immediately clear whether it is something that can be settled without the help of “old-fashioned” methods such as armchair reflection, some of it perhaps *a priori*, on the relevant data and issues. (The present worry could be developed along other lines—e.g., that natural science *presupposes* that truth or prediction is the end, that the senses are what give us information about the world, etc. This would take us back to worries about circularity. As we’ve already seen, there is inter-play between the concerns to which NE gives rise.)
+(5) So Quine does have an account of epistemic normativity after all, and thus a response to the normativity objection to (his version of) NE. And yet, one might see that response as inviting once again the charge of **self-defeat**. For example, one might wonder why it is *truth*, or *prediction*—rather than pleasure, say, or monetary gain—that is the epistemic end. Is *that* a result of science, discovered *a posteriori* (compare Foley 1994: 249)[^foley-1994]? A friend of TE is likely to see it, rather, as a conceptual truth that is knowable, intuitively, *a priori*. Similarly, one can wonder whether natural science *per se* really does underwrite the putative empiricist “watchword”. Much recent developmental psychology, for instance, seems to suggest that at least some empirical “knowledge” (or empirical “theories” or “assumptions”) is native, rather than sensorily acquired (see Samet and Zaitchik 2017 for an overview)[^samet-2017] – not that such a contrary finding, or theoretical disagreement on the matter within the relevant sciences, would itself pose a problem for Quine’s general approach to NE. The relevant point, rather, is that the matter and disagreement in question are *theoretical*, and that it is not immediately clear whether it is something that can be settled without the help of “old-fashioned” methods such as armchair reflection, some of it perhaps *a priori*, on the relevant data and issues. (The present worry could be developed along other lines—e.g., that natural science *presupposes* that truth or prediction is the end, that the senses are what give us information about the world, etc. This would take us back to worries about circularity. As we’ve already seen, there is inter-play between the concerns to which NE gives rise.)
 
 Nonetheless, while he is best-known for taking psychology—and, what’s more, behavioristic psychology (“neural receptors and their stimulation rather than sense of sensibilia”[^note-14] (Quine 1992: 19)[^quine-1992])—to be the successor to TE, Quine has a *very* broad conception of science. Science for Quine includes humble, everyday common sense thinking, after all. Further, while he sometimes speaks of one discipline replacing another, Quine also expresses his idea in terms of the “rubbing out” (1969b: 90) or “blurring” (1995: 257) of disciplinary boundaries such as that between epistemology and science. Finally, given his rejection of analyticity, his consequent rejection of the *a priori*,[^note-15] and his holism about both meaning and confirmation, it is quite unclear how Quine *could* maintain any hard and fast distinction between philosophy and science (Gregory 2006: 660)[^gregory-2006]. For these reasons, it is unclear whether the entirety of traditional philosophical methods *per se* would—or could—be excluded from a respectable Quinean epistemology.[^note-16] Unfortunately, Quine himself does not provide a clear and direct account of what, notwithstanding the rejection of the *a priori*, might indeed remain of TE and its method within “epistemology naturalized”.
 
@@ -266,7 +266,7 @@ Whether one finds the preceding account of the grounding of epistemic normativit
 
 > epistemology is normative only within the framework of instrumental reason and…its normativity is parasitic upon that of the latter. (1990b: 333)
 
-There is debate, however, about the nature and status of instrumental reason, as well as about whether a reliance upon it should be acceptable to a naturalist. (See, e.g., Hampton 1992, Dreier 2001, Siegel 1990;[^note-17] for general discussion, see Wallace 2014.)[^dreier-2001][^hampton-1992][^siegel-1990][^wallace-2014] So too, some philosophers regard epistemic norms as categorical—as binding on any rational agent, regardless of the goals or desires which s/he happens to have (Kelly 2003: 616, 621)[^kelly-2003]. Now, there are no *specific* goals or desires that one must have in order to be so bound, according to Kornblith: his argument requires only that one have *some* goals. Since this condition is fulfilled in all normal humans the hypothetical norm—“If you have some desire or goal you wish to satisfy or attain, seek the truth”—is *in effect* a categorical one (it is “universal”, as Kornblith puts it; 2002: 161). However, some may find even this still too contingent a ground upon which to base epistemic norms. (Compare Husserl’s and Frege’s concerns about the intrusion of psychology into logic and mathematics; Section 1.3.) Others, on the other hand, may doubt whether TE itself has ever been able to provide any entirely unconditional recommendations (e.g., Grandy 1994: 345)[^grandy-1994]. And Kornblith, like other naturalists, is bound to question whether attempting to understand epistemic normativity while setting aside such obvious and inescapable facts as that we do have goals and desires is likely to yield any useful insight into our actual epistemic situation (see, e.g., Kornblith 1995: 251, and Wrenn 2006: 73, commenting on Goldman 1986)[^goldman-1986][^kornblith-1995][^kornblith-2006][^wrenn-2006].[^note-18]
+There is debate, however, about the nature and status of instrumental reason, as well as about whether a reliance upon it should be acceptable to a naturalist. (See, e.g., Hampton 1992, Dreier 2001, Siegel 1990;[^note-17] for general discussion, see Wallace and Kiesewetter 2025.)[^dreier-2001][^hampton-1992][^siegel-1990][^wallace-2025] So too, some philosophers regard epistemic norms as categorical—as binding on any rational agent, regardless of the goals or desires which s/he happens to have (Kelly 2003: 616, 621)[^kelly-2003]. Now, there are no *specific* goals or desires that one must have in order to be so bound, according to Kornblith: his argument requires only that one have *some* goals. Since this condition is fulfilled in all normal humans the hypothetical norm—“If you have some desire or goal you wish to satisfy or attain, seek the truth”—is *in effect* a categorical one (it is “universal”, as Kornblith puts it; 2002: 161). However, some may find even this still too contingent a ground upon which to base epistemic norms. (Compare Husserl’s and Frege’s concerns about the intrusion of psychology into logic and mathematics; Section 1.3.) Others, on the other hand, may doubt whether TE itself has ever been able to provide any entirely unconditional recommendations (e.g., Grandy 1994: 345)[^grandy-1994]. And Kornblith, like other naturalists, is bound to question whether attempting to understand epistemic normativity while setting aside such obvious and inescapable facts as that we do have goals and desires is likely to yield any useful insight into our actual epistemic situation (see, e.g., Kornblith 1995: 251, and Wrenn 2006: 73, commenting on Goldman 1986)[^goldman-1986][^kornblith-1995][^kornblith-2006][^wrenn-2006].[^note-18]
 
 ### 4.3 Intuitions and the *A Priori*
 
@@ -278,7 +278,7 @@ What of the charge that, in presenting various philosophical arguments, the natu
 
 As with his response to the normativity problem, there are questions as to whether Kornblith’s attempt to diffuse the self-defeat objection is successful. For example, both BonJour (2006)[^bonjour-2006] and Siegel (2006)[^siegel-2006] have replied to Kornblith’s arguments, claiming that the threat of self-defeat is as strong as ever. For instance, Siegel claims that “it is unclear how [Kornblith’s] appeal to reliabilism can be justified without either contravening naturalism or presupposing it” (2006: 246–248; cf. Kappel 2010: 845). Or, to take another example, Kornblith at one point says in passing that “knowledge is, surely, more than just true belief” (2002: 54), and a proponent of TE might wonder what justifies *that* claim. Of course, it is not difficult to imagine how Kornblith is apt to respond to such worries—that knowledge involves reliably produced true belief is an empirical discovery, arrived at by studying apparently clear cases of the phenomenon. There may be some circularity here, but no more than is involved in Siegel’s or BonJour’s pointing to some cases and saying, with the presumed backing of rational insight, that *they* reveal what knowledge (justification, rationality, etc.) really is.
 
-Obviously, there is to be no fast and easy resolution of this debate—not least because the nature of status of the *a priori*, as well as what is required for knowledge, for example, are themselves hotly contested. (For general discussion of the *a priori*, see Russell 2014; for a representative sampling of current work on the topic, see Casullo and Thurow 2013. Ichikawa and Steup 2014 provide an overview of issues surrounding knowledge.)[^casullo-2013][^ichikawa-2014][^russell-2014] For our purposes, however, what is especially noteworthy is that some of the very same worries as Siegel and BonJour register about Kornblith’s attempt to cast epistemology as “empirical all the way down” have been voiced by Alvin Goldman, himself an extremely prominent advocate of NE:
+Obviously, there is to be no fast and easy resolution of this debate—not least because the nature of status of the *a priori*, as well as what is required for knowledge, for example, are themselves hotly contested. (For general discussion of the *a priori*, see Russell 2024; for a representative sampling of current work on the topic, see Casullo & Thurow 2013. Ichikawa & Steup 2026 provide an overview of issues surrounding knowledge.)[^casullo-2013][^ichikawa-2026][^russell-2024] For our purposes, however, what is especially noteworthy is that some of the very same worries as Siegel and BonJour register about Kornblith’s attempt to cast epistemology as “empirical all the way down” have been voiced by Alvin Goldman, himself an extremely prominent advocate of NE:
 
 > Where does the assertion that knowledge is “more than just true belief” come from? What licenses it? Surely it doesn’t come from cognitive ethology. It would have to come, one supposes, from a semantico-conceptual account of the term “knowledge”. But many would say that this is precisely what philosophy, in its analytic phase, aims to provide. So that job is not taken over by biological science, as Kornblith often suggests that it is. (2005: 407)
 
@@ -290,7 +290,7 @@ As the passage just quoted suggests, Goldman sees conceptual analysis and appeal
 
 > …for a given analysandum, there will often be multiple candidates for being the relevant extra-mental phenomenon. If we set out to study knowledge empirically, as Kornblith instructs us, we will have an excess of candidate extra-mental phenomena. Starting with Kornblith’s preferred candidate, there is the set of states that consist in a creature believing a true proposition as a result of using a reliable process. Second, there is the set of states that consist in a creature believing something true (period). Third, there is the set of states consisting in a creature believing a proposition justifiedly (without its being true). Finally, there is a host of additional candidates, each corresponding to a different theory that was floated in response to the Gettier problem. Which of these many candidate extra-mental phenomena should philosophers of knowledge seek to investigate empirically? And how should they choose the one that is really knowledge?
 >
-> What emerges here is that the epistemologist would need some prior method for choosing the right extra-mental phenomenon. And it seems inevitable that the method for making this choice will have to be something like the traditional one of consulting speakers’ judgments about which states qualify—“intuitively”—as states of knowing. In short, a prior method is needed to pick out which set of extra-mental events in the world should be the target of a Kornblithian empirical investigation. Without such a prior method, the epistemologist would be like a blind man sent on a mission without a guide, or guide dog, to help him. Without a guide, how can one select the relevant extra-mental phenomenon? But Kornblith seems intent on denying the epistemologist any such guide. (Goldman 2015)[^goldman-2015][^goldman-2015-2][^note-21]
+> What emerges here is that the epistemologist would need some prior method for choosing the right extra-mental phenomenon. And it seems inevitable that the method for making this choice will have to be something like the traditional one of consulting speakers’ judgments about which states qualify—“intuitively”—as states of knowing. In short, a prior method is needed to pick out which set of extra-mental events in the world should be the target of a Kornblithian empirical investigation. Without such a prior method, the epistemologist would be like a blind man sent on a mission without a guide, or guide dog, to help him. Without a guide, how can one select the relevant extra-mental phenomenon? But Kornblith seems intent on denying the epistemologist any such guide. (Goldman 2015)[^goldman-2015][^note-21]
 
 Given that it is anchored in precisely the sort of intuitional methodology and conceptual investigation that is characteristic of TE, Goldman’s approach does not of course face any immediate threat of (apparent) self-defeat. In what respect, though, is the view *naturalistic*? In one place, Goldman characterizes his preferred form of naturalism—he calls it “moderate naturalism”—as the combination of two theses.[^note-22] The first thesis states his commitment, which we encountered above (Section 3.2), to a psycho-etiological approach to understanding justification (warrant, etc.). The second embodies his own view as to how, or how far, the methodology of TE needs to be altered and its autonomy modulated (see the discussion of methodological NE in Section 1.2 above):
 
@@ -308,7 +308,7 @@ What sort of help from science might philosophy need? In *Epistemology and Cogni
 
 Note: (A) here states that justification is a function of the psychological processes that produce or preserve belief. It represents a commitment to a certain form or degree of psychologism (Section 1.3). It does *not* state that all such justification is *a posteriori*: Goldman rejects the sort of strongly empiricist brand of NE that Kornblith and Quine embrace, [^note-23] and he takes pains to argue that his own reliabilist way of underwriting (A) is perfectly compatible with the existence of *a priori* justification (see his 1999a). (Kitcher too has suggested “that the concept of a priori knowledge can be embedded in a naturalistic epistemology”; 1980: 4.) And in his *Epistemology and Cognition* (1986), for example, Goldman appears to regard the conceptual analysis and consulting of intuitions that he sees as essential to epistemology as itself *a priori* (see 1989: 143).
 
-In more recent work (Goldman 1999a, 2005, 2007; Goldman & Pust 1998)[^goldman-1999a][^goldman-2005][^goldman-2007][^goldman-1998], however, Goldman has suggested that the conceptual work characteristic of epistemological theorizing is a form of *a posteriori*, empirical investigation. For example, conceptual analysis typically involves the eliciting (or “testing”) of intuitions—a sample case is presented, and the epistemologist asks himself (or others) whether s/he thinks that the subject therein possesses knowledge. Rather than seeing this as individuals’ employing some special faculty geared towards answering non-empirical questions, it can be seen as the employment of an essentially experimental, “proto-scientific method” (2005: 408), geared towards the discovery of facts about the “experimenter’s”, or others’, epistemic concepts. On this view, even the consultation of one’s own intuitions is thoroughly empirical:
+In more recent work (Goldman 1999a, 2005, 2007; Goldman & Pust 1998)[^goldman-1999a][^goldman-2005][^goldman-2007][^goldman-1998], however, Goldman suggests that the conceptual work characteristic of epistemological theorizing is a form of *a posteriori*, empirical investigation. For example, conceptual analysis typically involves the eliciting (or “testing”) of intuitions—a sample case is presented, and the epistemologist asks himself (or others) whether s/he thinks that the subject therein possesses knowledge. Rather than seeing this as individuals’ employing some special faculty geared towards answering non-empirical questions, it can be seen as the employment of an essentially experimental, “proto-scientific method” (2005: 408), geared towards the discovery of facts about the “experimenter’s”, or others’, epistemic concepts. On this view, even the consultation of one’s own intuitions is thoroughly empirical:
 
 > Classificational intuitions should not be assimilated to mathematical or logical intuitions. They are somewhat more like introspections or readouts of one’s own internal states, in this instance, the classificational implications of one’s own concepts. Although they are not perceptual, they share some features with observations….even intuition-based evidence of the first-person kind is not a priori evidence. Moreover, optimal use of one’s intuitions to arrive at theories of the contents of concepts, or the meanings of predicates, should take account of semantical and psychological theory, both empirical rather than a priori disciplines. (Goldman 2005: 409)[^goldman-2005]
 
@@ -326,29 +326,31 @@ As Kornblith acknowledges, he is not the first to raise such concerns about the 
 
 —there is at the very least an important *consilience* between the results yielded by our conceptual investigation and the account of epistemic normativity that Kornblith favors.
 
-Hence the significance of certain results claimed to have been obtained within “experimental philosophy” (x-phi), itself a recent movement within naturalistic philosophy.[^note-25] For, according to some theorists, there is in fact widespread diversity in epistemic intuitions—both within individuals (Swain, Alexander, and Weinberg 2008)[^swain-2008] and between groups, even (as Jennifer Nagel puts it) “along such epistemically scary fault lines” (Nagel 2012: 495)[^nagel-2012] as ethnicity (Weinberg, Nichols, and Stich 2001)[^weinberg-2001] and gender (Buckwalter and Stich 2011)[^buckwalter-2011]. According to those working within x-phi’s “negative” program,[^note-26] (putative) results such as this reveal that there is something deeply flawed about the method of using intuitions to inform one’s philosophical theory. This is the lesson that Bishop and Trout take away from such reported results as well. As they see it, while practitioners of “Standard Analytic Epistemology” (SAE) typically regard NE as unable to accommodate epistemic normativity, it is in fact they who are engaged in a purely descriptive project—namely, the project of giving information
+Hence the significance of certain results claimed to have been obtained within “experimental philosophy” (x-phi), itself a recent movement within naturalistic philosophy.[^note-25] For, according to some theorists, there is in fact widespread diversity in epistemic intuitions—both within individuals (Swain, Alexander, and Weinberg 2008)[^swain-2008] and between groups, even (as Jennifer Nagel puts it) “along such epistemically scary fault lines” (Nagel 2012: 495)[^nagel-2012] as ethnicity (Weinberg, Nichols, and Stich 2001)[^weinberg-2001] and gender (Buckwalter & Stich 2011)[^buckwalter-2011]. According to those working within x-phi’s “negative” program,[^note-26] (putative) results such as this reveal that there is something deeply flawed about the method of using intuitions to inform one’s philosophical theory. This is the lesson that Bishop and Trout take away from such reported results as well. As they see it, while practitioners of “Standard Analytic Epistemology” (SAE) typically regard NE as unable to accommodate epistemic normativity, it is in fact they who are engaged in a purely descriptive project—namely, the project of giving information
 
-> about the reflective epistemic judgments of a group of idiosyncratic, non-representative people who have been trained to use highly specialized epistemic concepts and patterns of thought. (Bishop and Trout 2005a: 704)[^bishop-2005a]
+> about the reflective epistemic judgments of a group of idiosyncratic, non-representative people who have been trained to use highly specialized epistemic concepts and patterns of thought. (Bishop & Trout 2005a: 704)[^bishop-2005a]
 
 If we want a genuinely normative epistemology, Bishop and Trout suggest (2005a,b), we should abandon SAE altogether and look directly to the empirical findings of “ameliorative psychology”, which promises to give us insight into how we can reason better.[^note-27] The feasibility of this project has been challenged, and on much the same grounds as Goldman (e.g.) objects to Kornblith’s view—namely, because of the apparent indispensability to even an empirically-minded epistemology of a reliance upon intuitions, for instance concerning what the relevant standard of epistemic goodness *is* (e.g., Stich 2006)[^stich-2006]. And yet, if the studies mentioned above are correct, it’s not clear what kind of authority we should grant such intuitions – or, more generally, the results of armchair philosophical methods such as are found within both TE and Goldman’s brand of “moderate naturalism”.
 
-However, those studies have been challenged. For instance, Sosa 2005, Goldman 2010, and Williamson 2013 raise concerns about the interpretation and significance of the reported data (and, to some extent, about the merits of x-phi itself). Just as importantly, others working within an experimental framework have raised questions about those data themselves. Thus, while Weinberg, Nichols, and Stich (2001), for example, claimed to find significant cross-cultural variation in people’s epistemic intuitions, several recent studies (Nagel *et al.* 2013, Seyedsayamdost 2015, Kim and Yuan 2015)[^kim-2015][^nagel-2013][^nagel-2013-2][^seyedsayamdost-2015] have failed to replicate those results. (See too Nagel 2012, 2013; Nagel and Boyd 2014.)[^nagel-2012][^nagel-2013][^nagel-2014][^nagel-2013-2] In fact, in his most recent work on the subject, Stich – along with his coauthors (see Machery *et al.* 2015)[^machery-2015] – has argued for the cross-cultural *robustness* of certain epistemic intuitions, suggesting that these “may be a reflection of an underlying innate and universal *core folk epistemology*.” Like NE itself, x-phi raises pressing issues about philosophical methodology and remains the focus of lively debate. The most recent findings just mentioned, however, illustrate how x-phi *per se* is not at odds with the more traditional concerns and methods that Goldman’s moderate naturalism, for example, incorporates: an epistemological theory’s being informed by conceptual investigation, or by intuitive judgments, does not automatically fate it to being parochial and therefore of only limited interest.
+However, those studies have been challenged. For instance, Sosa 2005, Goldman 2010, and Williamson 2013 raise concerns about the interpretation and significance of the reported data (and, to some extent, about the merits of x-phi itself). Just as importantly, others working within an experimental framework have raised questions about those data themselves. Thus, while Weinberg, Nichols, and Stich (2001), for example, claimed to find significant cross-cultural variation in people’s epistemic intuitions, several recent studies (Nagel *et al.* 2013, Seyedsayamdost 2015, Kim & Yuan 2015)[^kim-2015][^nagel-2013][^nagel-2013-2][^seyedsayamdost-2015] have failed to replicate those results. (See too Nagel 2012, 2013; Nagel & Boyd 2014.)[^nagel-2012][^nagel-2013][^nagel-2014][^nagel-2013-2] In fact, in his most recent work on the subject, Stich – along with his coauthors (see Machery *et al.* 2017)[^machery-2017] – has argued for the cross-cultural *robustness* of certain epistemic intuitions, suggesting that these “may be a reflection of an underlying innate and universal *core folk epistemology*.” Like NE itself, x-phi raises pressing issues about philosophical methodology and remains the focus of lively debate. The most recent findings just mentioned, however, illustrate how x-phi *per se* is not at odds with the more traditional concerns and methods that Goldman’s moderate naturalism, for example, incorporates: an epistemological theory’s being informed by conceptual investigation, or by intuitive judgments, does not automatically fate it to being parochial and therefore of only limited interest.
 
 ## 6. Other Topics and Approaches
 
 The discussion of the past few sections has focused on the views and arguments of select figures within NE. The rationale for this focus has been twofold: first, because the positions and figures in question have been at the forefront of recent discussions of NE; and second, because the general epistemological affinity between Kornblith and Goldman in particular (i.e., their common adherence to reliabilism) has allowed us to isolate and appreciate both the central challenges to NE and some of the major points of difference among its advocates. Once again, however, the selective focus above should not obscure the fact that many other naturalistic epistemological theories have been offered (Section 1.2). Thus, for example, in addition to reliabilist (Goldman, Kornblith), pragmatic (Stich), and information-theoretic (Dretske) views, teleo-functional thinking has been used in proffered accounts of both knowledge (Millikan 1984)[^millikan-1984] and epistemic entitlement (Graham 2012)[^graham-2012]. Pollock (1986, 1987)[^pollock-1986][^pollock-1987], and Pollock and Cruz (1999), seek to understand epistemic justification in terms of conformity to procedural norms of belief-formation, the correctness of which is ensured by the contents of the relevant concepts. And others—“nonfactualists” such as Field (1998)[^field-1998], and “expressivists” such as Chrisman (2007)[^chrisman-2007]—regard the use of epistemic terms, and the explicit endorsement of specific epistemic norms and evaluations, as essentially a matter of expressing one’s attitudes, pro and con. These and other specific views represent other ongoing attempts to understand various epistemic concepts and/or phenomena in a naturalistic manner. While each faces distinct challenges, *qua* naturalistic views, the most pressing issues facing them are those discussed above.
 
-In addition to such positions with regard to specific epistemic matters, there are other regions of epistemology in which NE figures prominently. This final section briefly describes three further such areas—social epistemology, feminist epistemology, and the debate over (epistemic) rationality.
+In addition to such positions with regard to specific epistemic matters, there are other regions of epistemology in which NE figures prominently. This final section briefly describes four further such areas—social epistemology, feminist epistemology, and debates over (epistemic) rationality and mathematical knowledge.
 
 ### 6.1 Social epistemology
 
-As we have seen, NE is motivated by a variety of concerns about the methods and ideals of TE—for instance, a reliance upon the *a priori*, an apsychological, “current time slice” (Goldman 2011)[^goldman-2011][^goldman-2011-2] approach to understanding knowledge or justification, a tendency to overlook or idealize the resources and abilities that actual epistemic subjects possess, and so on. Another aspect of TE that has recently come under much scrutiny is its tendency to treat subjects in rather *individualistic* terms—i.e., as divorced from their social environment. This too is seen as a serious distortion, given that people’s lives, epistemic and otherwise, are importantly shaped by social forces. (Indeed, according to some, even this way of putting it is misleading, since it paints individuals as explanatorily prior to the social in epistemic matters.) Worth noting here is that even paradigm instances of NE might be charged with being unduly focused on the individual—e.g., with looking to individual psychology as being especially relevant to epistemology, at the expense of areas of empirical study with a more social orientation (cf. Grandy 1994: 346–348)[^grandy-1994].
+As we have seen, NE is motivated by a variety of concerns about the methods and ideals of TE—for instance, a reliance upon the *a priori*, an apsychological, “‘current-time slice’” (Goldman & Beddor 2021)[^goldman-2021] approach to understanding knowledge or justification, a tendency to overlook or idealize the resources and abilities that actual epistemic subjects possess, and so on. Another aspect of TE that has recently come under much scrutiny is its tendency to treat subjects in rather *individualistic* terms—i.e., as divorced from their social environment. This too is seen as a serious distortion, given that people’s lives, epistemic and otherwise, are importantly shaped by social forces. (Indeed, according to some, even this way of putting it is misleading, since it paints individuals as explanatorily prior to the social in epistemic matters.) Worth noting here is that even paradigm instances of NE might be charged with being unduly focused on the individual—e.g., with looking to individual psychology as being especially relevant to epistemology, at the expense of areas of empirical study with a more social orientation (see Grandy 1994: 346–348)[^grandy-1994].
 
-*Social epistemology* (SE) is a large and diverse area of research aimed at countering the individualism of TE by studying epistemic phenomena from a properly social perspective. (Sample overviews of SE are Schmitt 1994 and Goldman and Blanchard 2015. Goldman and Whitcomb 2011 is an up-to-date collection of papers on SE; and Lackey 2014 is a volume of new papers on collective epistemology specifically.)[^goldman-2011][^goldman-2015][^goldman-2015-2][^goldman-2011-2][^lackey-2014][^schmitt-1994] Just as with NE, different specific theories and theorists within SE maintain closer or more distant relations to TE. Some social epistemologists maintain a view of the individual as the primary locus of epistemic achievement, for example, while others treat entities other than individuals, such as groups or corporations, as having epistemic properties. Some theorists evaluate various social processes and institutions in terms of some more general, non-social feature (e.g., reliability), while others think that the relevant good-making features are not so reducible. Some retain truth as the primary epistemic goal; others propose some non-traditional goal. And so on. Across these various approaches, however, many practitioners within SE are motivated by concerns similar to those that animate NE, and many of the forms and themes within NE (Section 1.2) appear here as well. (In terms of the theoretical choice points mentioned just above, Goldman 1999b, for example—as he does with respect to NE *per se*—tends to occupy the more “conservative” positions; the SE of Martin Kusch 2002, for instance, rejects many of the core assumptions of TE; and Helen Longino’s 2002 views are, arguably, intermediate between the two.)
+*Social epistemology* (SE) is a large and diverse area of research which counters the individualism of TE by studying epistemic phenomena from a properly social perspective and examining certain social-epistemological topics that TE simply neglects. (Sample overviews of SE are Schmitt 1994, Goldman 2011, and O’Connor, Goldberg & Goldman 2024. Two excellent recent collections are Lackey & McGlynn 2025 and Fricker *et al.* 2020, with contributions providing both historical context and focused coverage of specific areas, including those mentioned here.) Central topics within SE include testimony (e.g., Leonard 2026, Lackey & Sosa 2006)[^lackey-2006][^leonard-2026], disagreement (e.g., Francis & Matheson 2026, Baghramian *et al*. 2026, Feldman & Warfield 2010)[^baghramian-2026][^feldman-2010], collective epistemology (e.g., Lackey 2020, Brady & Fisher 2016)[^brady-2016][^lackey-2020], epistemic injustice (e.g., Fricker 2007, Medina 2013, and Kidd *et al.* 2019)[^fricker-2007][^kidd-2019][^medina-2013], trust (e.g., Simpson 2023, McLeod 2023)[^mcleod-2023][^simpson-2023], and the epistemology of democracy (e.g., Samaržija & Cassam 2023, Talisse 2020)[^samaržija-2023][^talisse-2020].
+
+Just as with NE, different specific theories and theorists within SE maintain closer or more distant relations to TE. Some social epistemologists maintain a view of the individual as the primary locus of epistemic achievement, for example, while others treat entities other than individuals, such as groups or corporations, as having epistemic properties. Some theorists evaluate various social processes and institutions in terms of some more general, non-social feature (e.g., reliability), while others think that the relevant good-making features are not so reducible. Some retain truth as the primary epistemic goal; others propose some non-traditional goal. And so on. Across these various approaches, however, many practitioners within SE are motivated by concerns similar to those that animate NE, and many of the forms and themes within NE (Section 1.2) appear here as well. (In terms of the theoretical choice points mentioned just above, Goldman 1999b, for example—as he does with respect to NE *per se*—tends to occupy the more “conservative” positions; the SE of Martin Kusch 2002, for instance, rejects many of the core assumptions of TE; and Helen Longino’s 2002 views are, arguably, intermediate between the two.)
 
 ### 6.2 Feminist epistemology
 
-As the reference to Longino in the previous (sub)section suggests, there is a continuity between the issues and concerns addressed within SE and those addressed within *feminist epistemology* (FE). (For overviews of the latter, see Anderson 2012; Grasswick 2013, esp. Section 1; and Janack n.d. in Other Internet Resources)[^anderson-2012][^grasswick-2013]. Like SE (and NE), of course, FE is a broad category, within which many diverse projects and positions are assayed. As Longino puts it,
+As the reference to Longino in the previous (sub)section suggests, there is a continuity between the issues and concerns addressed within SE and those addressed within *feminist epistemology* (FE). (For overviews of the latter, see Anderson 2024; Grasswick 2018, esp. Section 1; and Janack n.d. in Other Internet Resources)[^anderson-2024][^grasswick-2018]. Like SE (and NE), of course, FE is a broad category, within which many diverse projects and positions are assayed. As Longino puts it,
 
 > There is no single feminist epistemology. Instead there are a plethora of ideas, approaches, and arguments that have in common only their authors’ commitment to exposing and reversing the derogation of women and the gender bias of traditional formulations. (1999: 331)
 
@@ -366,6 +368,18 @@ For example, well-known experimental findings—e.g., those of Tversky and Kahne
 
 According to some, rather than suggesting that humans are irrational, the relevant findings (among many other considerations) give us good occasion to ask whether it is reasonable to see “the Standard Picture” as providing the relevant normative standard. Discussion of the ensuing debate would take us too far afield here (but see note 27). For present purposes, it suffices to note that it shares many features with the debate within and about NE. Empirical results and considerations of psychological feasibility play a large role within the rationality debate, and many of the facts and factors appealed to by friends of NE in their critique of TE (see Sections 1.2 and 3.2 above, e.g.) reappear here either as criticisms of SP, or as proffered constraints upon an adequate conception of rationality. Finally, as with debates within and about NE generally, discussions of rationality involve appeals to both normative and psychological considerations, with many of the most contested issues having to do with how best to balance their sometimes-competing claims.
 
+### 6.4 Mathematical knowledge
+
+NE has also figured prominently in debates within the philosophy of mathematics. Inspired by the same type of naturalistic spirit evident in much epistemology of the time (see Section 1.3 above), various attempts were made in the early 20ᵗʰ Century to develop a conception of mathematics that eschewed platonism – that is, a conception of mathematical objects as abstract, mind-independent existents (see Horstein 2026, Section 2). (There is some variation among theorists in how exactly Platonism is defined: see Linnebo 2024 for a sampling.)[^linnebo-2024] The difficulties facing by such views, however, led theorists to consider again whether a plausible platonism couldn’t be developed (Horstein 2026, Section 3). Gödel, for example, combined a version of mathematical platonism with the claim that there are nonetheless important parallels between mathematical and physical objects. The latter include the fact that both types of object have a mind-independent, objective existence, and also that “we have something like a perception [of mathematical objects], as is seen from the fact that the axioms [of set theory] force themselves upon us as being true” (1947: 483–484). While Gödel thus recommended a quasi-perceptual model of mathematical knowledge, Quine articulated his own brand of platonism and his own account its acceptability within a naturalistic framework. According to Quine (1948)[^quine-1948], abstract mathematical entities – sets, and things reducible thereto – are naturalistically acceptable because our best scientific theories quantify over them, no less than they quantify over various physical objects and properties, and because our theories as a whole are subject to empirical confirmation via the “tribunal of sense experience” (1951, 41; 1970). Building on such arguments, Putnam (1971)[^putnam-1971] contends that mathematics is in fact *indispensable* to our best scientific theories. Insofar, then, as those theories are our best guide as to what exists, we have an ‘indispensability argument’ for the reality of objectively existing mathematical *abstracta* (see Colyvan 2001, and Marcus n.d. [Other Internet Resources])[^colyvan-2001].
+
+As against such views, Benacerraf (1973)[^benacerraf-1973] has argued that it is far from clear how mathematical platonism can be reconciled with “a reasonable epistemology” (1973: 661). Benacerraf cites the causal theory of knowledge as his own preferred example of the latter, and that theory has few advocates today. But the challenge to platonism posed by Benaceraff can be stated in more general terms: namely, to provide us with a plausible, naturalistically acceptable explanation of how we might access mathematical objects if, as Gödel says, they “clearly do not belong to the physical world” (1947: 483). While Gödel, Quine, and Putnam say things meant to legitimize claims to the reality of mathematical objects, they do not provide “an account of the link between our cognitive faculties and the objects known” (Benacerraf 1973: 674)[^benacerraf-1973].
+
+A number of responses to ‘the Benacerraf problem’ have been suggested. Maddy (1992)[^maddy-1992] raises concerns about the effectiveness of indispensability arguments. However, both she (1980: 178–84; 1990: 58–63) and Kim (1981) argue against the view that abstract mathematical objects are causally inert – arguments which, if successful, might open up space for Gödel’s quasi-perceptual model of mathematical knowledge. Maddy has also argued (1984) that shifting from a causal theory of knowledge to the more recent (and just as naturalistically acceptable) reliability theory improves the prospects for a reasonable platonist epistemology. The efficacy of both of these lines of response, however, has been questioned. (See, e.g., Casullo 1992; Balaguer 1994, 1995; and Linsky and Zalta 1995.)[^balaguer-1995][^casullo-1992][^linsky-1995]
+
+Meanwhile, several authors have suggested that, epistemologically, the best defense for a Platonist mathematics involves a plenitude principle – a principle, that is, to the effect that all possible mathematical objects exist. According to Balaguer (1995, 1998)[^balaguer-1995][^balaguer-1998], for example, his “*full blooded* platonism….eliminates the mystery of how human beings could attain knowledge of mathematical objects” (1995: 304); for it has the consequence that “*as a general rule*, if mathematicians accept a purely mathematical sentence *p*, then *p* truly describes part of the mathematical realm” (1995: 306). According to Field (1994: 420)[^field-1994], such a view “undercuts much of the force of the epistemological challenge to platonism in Benacerraf’s [1973 paper]”. (For some criticism of ‘full-blooded platonism’, see Colyvan and Zalta 1999 and Restall 2003.)[^colyvan-1999][^restall-2003] An alternative version of plenitudinous platonism is provided by Linsky & Zalta (1995). On their version, the key to dispelling the apparent conflict between Platonism and naturalism is to stop conceiving of mathematical objects on the model of physical objects and to stop theorizing about abstract objects in a piecemeal fashion (1995: 533) Linsky & Zalta propose a plenitude principle that applies to abstract objects generally and that is consistent with naturalism, understood as “the realist ontology that recognizes only those objects required by the explanation of the natural sciences” (1995: 525). Since, on their view, certain principles of their theory are required to make sense of any possible scientific theory, their ‘principled Platonism’ “is consistent with naturalism because it is required by naturalism” (1995: 549). And because the faculty we use to acquire knowledge of *abstracta* is simply the one we use to understand the theory’s comprehension principle, we have “an answer to Benacerraf’s worry that no link between our cognitive faculties and abstract objects accounts for our knowledge of the latter” (1995: 547).
+
+Other conceptions of mathematical knowledge and its objects, and other responses to the challenge posed by Benacerraf, have been proposed. These vary in how friendly they are to platonism and to NE. For further discussion and sources, see Horsten 2026, Linnebo 2024, Linsky & Zalta 1995, and Nutting n.d. [Other Internet Resources]
+
 ## References（引用注释）
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
@@ -374,22 +388,24 @@ Pagination of in-text citations follows that of the reprint, where page numbers 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-naturalized" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-naturalized/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-naturalized&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/epistemology-naturalized/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-naturalized" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-naturalized/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-naturalized&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-naturalized/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 * Feldman, Richard, “Epistemology Naturalized,” *Stanford Encyclopedia of Philosophy* (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/](../e/epistemology-naturalized.md)>. [This was the previous entry on naturalized epistemology in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-naturalized).]
 * Janack, Heidi, n.d., “[Feminist Epistemology](http://www.iep.utm.edu/fem-epis/),” *Internet Encyclopedia of Philosophy*.
 * Lammenranta, Markus, n.d., “[Epistemic Circularity](http://www.iep.utm.edu/ep-circ/),” *Internet Encyclopedia of Philosophy*.
+* Marcus, Russell, n.d., “[The Indispensability Argument in the Philosophy of Mathematics](https://iep.utm.edu/indimath/)”, entry in the *Internet Encyclopedia of Philosophy*.
+* Nutting, Eileen S., n.d., “[The Benacerraf Problem of Mathematical Truth and Knowledge,”](https://iep.utm.edu/benacerraf-problem-of-mathematical-truth-and-knowledge/) entry in the *Internet Encyclopedia of Philosophy*.
 * Wrenn, Chase B., n.d., “[Naturalistic Epistemology](http://www.iep.utm.edu/nat-epis/),” *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-[analytic/synthetic distinction](../a/analytic-synthetic.md) | [*a priori* justification and knowledge](../a/apriori.md) | [epistemology: evolutionary](../e/epistemology-evolutionary.md) | [epistemology: social](../e/epistemology-social.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [intuition](../i/intuition.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [naturalism](../n/naturalism.md) | [practical reason](../p/practical-reason.md) | [pragmatism](../p/pragmatism.md) | [psychologism](../p/psychologism.md) | [Quine, Willard Van Orman](../q/quine.md) | [reduction, scientific](../s/scientific-reduction.md) | [reliabilist epistemology](../r/reliabilism.md) | [supervenience](../s/supervenience.md)
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [*a priori* justification and knowledge](../a/apriori.md) | [epistemology: evolutionary](../e/epistemology-evolutionary.md) | [epistemology: social](../e/epistemology-social.md) | [experimental philosophy](../e/experimental-philosophy.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: social epistemology](../f/feminist-social-epistemology.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [intuition](../i/intuition.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [naturalism](../n/naturalism.md) | [practical reason](../p/practical-reason.md) | [pragmatism](../p/pragmatism.md) | [psychologism](../p/psychologism.md) | [Quine, Willard Van Orman](../q/quine.md) | [reduction, scientific](../s/scientific-reduction.md) | [reliabilist epistemology](../r/reliabilism.md) | [supervenience](../s/supervenience.md)
 
 ### Acknowledgments
 
-The author thanks an anonymous referee, Alvin Goldman, Hilary Kornblith, Joshua Knobe, and Elena Holmgren for helpful comments, suggestions, and general discussion.
+The author thanks anonymous referees on various versions, Hilary Kornblith, Joshua Knobe, and Elena Holmgren for helpful comments, suggestions, and general discussion. Special thanks to Alvin Goldman, to whose memory this entry is dedicated.
 
 ## Notes（原文脚注）
 
@@ -399,7 +415,7 @@ The author thanks an anonymous referee, Alvin Goldman, Hilary Kornblith, Joshua 
 
 [^note-3]: What follows incorporates the typologies suggested by Goldman (1994)[^goldman-1994] and Feldman (2012)[^feldman-2012]. Other helpful typologies, largely convergent with or complementary to the present one, are offered in Maffie (1990a)[^maffie-1990a] and Kappel (2011)[^kappel-2011], both of which contain very helpful general discussion of NE.
 
-[^note-4]: An apparent exception is Pollock (1987, 1986; Pollock & Cruz 1999)[^pollock-1999]. Pollock, and Pollock and Cruz, characterize their view as a “naturalistic internalism”. However, they are using an unorthodox notion of “the internal”. Pollock at one point says:
+[^note-4]: An apparent exception is Pollock (1987, 1986; Pollock & Cruz 1999)[^pollock-1999]. Pollock, and Pollock & Cruz, characterize their view as a “naturalistic internalism”. However, they are using an unorthodox notion of “the internal”. Pollock at one point says:
 
 > I propose to define internal states to be those states that are directly accessible *to the mechanisms in our central nervous system that direct our reasoning*. (1987: 70; italics added)
 
@@ -407,9 +423,9 @@ This is a significant departure from the sort of first-personal accessibility th
 
 > nothing in descriptive naturalism per se [in present terms, substantive NE] forces one to be an externalist about knowledge or justification. (2011: 838)
 
-[^note-5]: For discussion of the internalism/externalism divide, including alternative formulations, see, e.g., Pappas (2014)[^pappas-2014] and Ichikawa & Steup (2014).
+[^note-5]: For discussion of the internalism/externalism divide, including alternative formulations, see, e.g., Littlejohn (2024) and Ichikawa & Steup (2026).
 
-[^note-6]: In North America too, naturalism was evident in the work of the pragmatists (Hookway 2015)[^hookway-2015], though not always in psychologistic form. The emphasis on the primacy of practice in philosophy, a suspicion of the distinction between facts and values (Putnam 1994a: 152)[^putnam-1994a], and “the insistence that what has weight in our lives should also have weight in philosophy” (Putnam 1994b: 517)[^putnam-1994b], are all themes within NE. For discussion of some of the early 20ᵗʰ Century American sources of naturalism, see Kim (2003)[^kim-2003].
+[^note-6]: In North America too, naturalism was evident in the work of the pragmatists (Legg & Hookway 2024)[^legg-2024], though not always in psychologistic form. The emphasis on the primacy of practice in philosophy, a suspicion of the distinction between facts and values (Putnam 1994a: 152)[^putnam-1994a], and “the insistence that what has weight in our lives should also have weight in philosophy” (Putnam 1994b: 517)[^putnam-1994b], are all themes within NE. For discussion of some of the early 20ᵗʰ Century American sources of naturalism, see Kim (2003)[^kim-2003].
 
 [^note-7]: One recent discussion that in places strongly echoes Quine (1969) is Patricia Churchland’s (1987)[^churchland-1987]. She writes, for example, that “the fundamental epistemological question can be reformulated thus: *How does the brain work?*” (1987: 546). However, Churchland immediately adds that there remains “the normative dimension of epistemology”—which, in her terms, compares, evaluates, and suggests improvements in computational and representational styles (1987: 546). Hers is a more moderate form of NE, then, “which *draws upon* what is available in psychology and neuroscience to *inform* our research” (1987: 546, italics added).
 
@@ -421,11 +437,11 @@ This is a significant departure from the sort of first-personal accessibility th
 
 > I have always said that a belief was knowledge if it was (i) true, (ii) certain, (iii) obtained by a reliable process. But the word “process” is very unsatisfactory; we can call inference a process, but even then unreliable seems to refer only to a fallacious method not to a false premiss as it is supposed to do. Can we say that a memory is obtained by a reliable process? I think perhaps we can if we mean the causal process connecting what happens with my remembering it. We might then say, a belief obtained by a reliable process must be caused by what are not beliefs in a way or with accompaniments that can be more or less relied on to give true beliefs, and if in this train of causation occur other intermediary beliefs these must all be true ones. (Ramsey 1931: 258)[^ramsey-1931]
 
-[^note-11]: There are of course different types of reduction, something that we are here neglecting. See Maffie (1990a)[^maffie-1990a] for the epistemological case(s); for general discussion, see van Riel and van Gulick (2014). For comprehensive discussion of supervenience, see McLaughlin and Bennett (2014).
+[^note-11]: There are of course different types of reduction, something that we are here neglecting. See Maffie (1990a)[^maffie-1990a] for the epistemological case(s); for general discussion, see van Riel and van Gulick (2025). For comprehensive discussion of supervenience, see McLaughlin & Bennett (2023).
 
 [^note-12]: Perhaps, as Sosa suggests (2003: 28–29), Descartes notion of (sufficient) clarity and distinctness is similarly inexplicable in non-epistemic terms. Fumerton suggests that
 
-> the notion of a fact being before consciousness is… an epistemic concept, and…that one of the fundamental sui generis concepts that defy further analysis or reduction is the concept of direct acquaintance with a fact that in part^{[...]} defines the concept of noninferential knowledge. (1988: 455; compare Pust 2014: Section 1.3)[^pust-2014]
+> the notion of a fact being before consciousness is… an epistemic concept, and…that one of the fundamental sui generis concepts that defy further analysis or reduction is the concept of direct acquaintance with a fact that in part<sup>[...]</sup> defines the concept of noninferential knowledge. (1988: 455; compare Pust 2024: Section 1.3)[^pust-2024]
 
 [^note-13]: As both Sosa (2003)[^sosa-2003] and Van Cleve (1999) point out in responding to Lehrer (1997)[^lehrer-1997], treating reasonableness (e.g.) as primitive does not by itself commit him to rejecting supervenience (contrary, perhaps, to what Goldman’s discussion suggests—1994: 303, including note 7)[^goldman-1994]. Both Sosa (2003: 23)[^sosa-2003] and Van Cleve (1999: 1053) cite the example of Moore, who held that goodness was primitive while insisting that it supervened on natural properties. For general discussion of epistemic supervenience, including the matters addressed in this note, see Turri (2010)[^turri-2010].
 
@@ -439,7 +455,7 @@ This is a significant departure from the sort of first-personal accessibility th
 
 [^note-17]: Siegel (1990)[^siegel-1990] is reacting in particular to Laudan’s (1987, e.g.) “normative naturalism”, which portrays normative rules of epistemology and science as hypothetical imperatives. While it is the instrumentalist view of norms on which Siegel focuses, it is worth noting that while both Quine and Kornblith take truth (/truth or prediction) to be the epistemic goal, Laudan holds that “the aims of science in particular and of inquiry in general have exhibited certain significant shifts through time” (1990: 48).
 
-[^note-18]: For discussion and qualified defense of Kornblith’s account of epistemic normativity, see Rysiew (2017)[^rysiew-2017].
+[^note-18]: For discussion and qualified defense of Kornblith’s account of epistemic normativity, see Rysiew (2017)[^rysiew-2017]. DiPaulo & Oliveira (2025) includes a number of papers on this and other facets of Kornblith’s brand of NE.
 
 [^note-19]: Compare Foley (1994: 250)[^foley-1994], commenting on a particular passage from Quine:
 
@@ -459,7 +475,7 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^note-24]: In more recent work, Goldman is less emphatic in choosing personal concepts as the target of philosophical investigation. He offers several alternatives and doesn’t decisively choose personal concepts as the “correct” target. See Goldman (2010)[^goldman-2010].
 
-[^note-25]: For an overview of x-phi and intuitions, see Pust (2014: Section 4) and Russell (2014: Sections 8.1–8.2). On epistemic intuitions in particular, see Nagel (2007)[^nagel-2007]. For a representative sampling of current issues and positions concerning x-phi, see, e.g., Haug (2013)[^haug-2013] and Machery and O’Neill (2014).
+[^note-25]: For an overview of x-phi and intuitions, see Pust (2024: Section 4) and Russell (2024: Sections 6.1–6.2). On epistemic intuitions in particular, see Nagel (2007)[^nagel-2007]. For a representative sampling of recent issues and positions concerning x-phi, see, e.g., Sytsma, Reuter and Willemsen (2026), Haug (2013)[^haug-2013] and Machery & O’Neill (2014).
 
 [^note-26]: On the distinction between the positive and negative programs within x-phi, see Alexander *et al.* (2010), for example.
 
@@ -471,9 +487,9 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^almeder-1990]: Almeder, Robert, 1990, “On Naturalizing Epistemology”, *American Philosophical Quarterly*, 27(4): 263–279.
 
-[^anderson-2012]: Anderson, Elizabeth, 2012, “Feminist Epistemology and Philosophy of Science”, *The Stanford Encyclopedia of Philosophy*, (Fall 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2012/entries/feminism-epistemology/](../f/feminism-epistemology.md)>.
+[^anderson-2024]: Anderson, Elizabeth, 2024, “Feminist Epistemology and Philosophy of Science”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/feminism-epistemology/](../f/feminism-epistemology.md)>.
 
-[^anderson-2005]: Anderson. R. Lanier, 2005, “Neo-Kantianism and the Roots of Anti-Psychologism”, *British Journal for the History of Philosophy*, 13(2): 287–323.
+[^anderson-2005]: Anderson, R. Lanier, 2005, “Neo-Kantianism and the Roots of Anti-Psychologism”, *British Journal for the History of Philosophy*, 13(2): 287–323.
 
 [^antony-1993]: Antony, Louise, 1993, “Quine As Feminist: The Radical Import of Naturalized Epistemology”, in Louise Antony and Charlotte Witt (eds.), *A Mind of One’s Own: Feminist Essays on Reason and Objectivity*, Boulder: Westview Press, pp. 185–226.
 
@@ -485,7 +501,15 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^bach-1985]: –––, 1985, “A Rationale for Reliabilism”, *The Monist*, 68 (2): 246–263.
 
+[^baghramian-2026]: Baghramian, Maria, J. Adam Carter, and Rach Cosker-Rowland (eds.), 2026, *The Routledge Handbook of Philosophy of Disagreement*, New York: Routledge.
+
+[^balaguer-1995]: Balaguer, Mark, 1995, “A Platonist Epistemology”, *Synthese*, 103: 303–325.
+
+[^balaguer-1998]: –––, 1998, *Platonism and Anti-Platonism in Mathematics*, New York: Oxford University Press.
+
 [^bealer-1992]: Bealer, George, 1992, “The Incoherence of Empiricism”, *Proceedings of the Aristotelian Society, Supplementary Volumes*, 66: 99–138.
+
+[^benacerraf-1973]: Benacerraf, Paul, 1973, “Mathematical Truth,” *Journal of Philosophy*, 70: 661–679.
 
 [^bishop-2005a]: Bishop, Michael A. and J.D. Trout, 2005a, “The Pathologies of Standard Analytic Epistemology”, *Nous*, 39(4): 696–714.
 
@@ -499,7 +523,9 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^bonjour-2006]: –––, 2006, “Kornblith on Knowledge and Epistemology”, *Philosophical Studies*, 127(2): 317–335.
 
-[^bradie-2015]: Bradie, Michael and William Harms, 2015, “Evolutionary Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/epistemology-evolutionary/](../e/epistemology-evolutionary.md)>.
+[^bradie-2023]: Bradie, Michael and William Harms, 2023, “Evolutionary Epistemology”, *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/epistemology-evolutionary/](../e/epistemology-evolutionary.md)>.
+
+[^brady-2016]: Brady, Michael S. and Miranda Fricker, 2016, *The Epistemic Life of Groups: Essays in the Epistemology of Collectives*, New York: Oxford University Press.
 
 [^brandom-1998]: Brandom, Robert 1998, “Insights and Blindspots of Reliabilism”, *The Monist*, 81(3): 371–392.
 
@@ -508,6 +534,8 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 [^campbell-1998]: Campbell, Richmond, 1998, *Illusions of Paradox*, Boulder: Rowman and Littlefield Publishers.
 
 [^carnap-1967]: Carnap, Rudolph, 1967, *The Logical Structure of the World and Pseudoproblems in Philosophy*, translated by Rolf George, Berkeley and Los Angeles: University of California Press.
+
+[^casullo-1992]: Casullo, Albert, 1992, “Causality, Reliabilism, and Mathematical Knowledge”, *Philosophy and Phenomenological Research*, 52(3): 557–584.
 
 [^casullo-2013]: Casullo, Albert and Joshua C. Thurow (eds.), 2013, *The A Priori in Philosophy*, Oxford: Oxford University Press.
 
@@ -531,11 +559,17 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^code-1996]: Code, Lorraine, 1996, “What is Natural about Epistemology Naturalized?”, *American Philosophical Quarterly*, 33(1): 1–22.
 
+[^colyvan-2001]: Colyvan, Mark, 2001, *The Indispensability of Mathematics*, Oxford: Oxford University Press.
+
+[^colyvan-1999]: Colyvan, Mark and Edward N. Zalta, 1999, “Mathematics: Truth and Fiction?”, *Philosophia Mathematica*, 7(3): 336–349.
+
 [^crumley-2009]: Crumley II, Jack S., 2009, *An Introduction to Epistemology*, 2ⁿᵈ edition, Broadview Press
 
 [^daniels-1989]: Daniels, Norman, 1989, *Thomas Reid’s “Inquiry”: The Geometry of Visibles and the Case for Realism*, 2ⁿᵈ ed., with a new Afterword, Stanford University Press.
 
 [^descartes-1988]: Descartes, René, 1988, *Descartes: Selected Philosophical Writings*, translated by J. Cottingham, R. Stoothoff, and D. Murdoch, with an Introduction by John Cottingham, Cambridge: Cambridge University Press.
+
+[^dipaulo-2025]: DiPaulo, Joshua and Luis R.G. Oliveira, 2025, *Kornblith and His Critics*, Malden, MA: Blackwell.
 
 [^dretske-1970]: Dretske, Fred, 1970, “Epistemic Operators”, *The Journal of Philosophy*, 67(24): 1007–1023.
 
@@ -553,17 +587,29 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^feldman-1999]: Feldman, Richard, 1999, “Methodological Naturalism in Epistemology”, in John Greco and Ernest Sosa (eds.), *The Blackwell Guide to Epistemology*, Malden, MA: Blackwell, pp. 170–186.
 
-[^feldman-2012]: –––, 2012, “Naturalized Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/](../e/epistemology-naturalized.md)>.
+[^feldman-2012]: –––, 2012, “Naturalized Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/epistemology-naturalized/](../e/epistemology-naturalized.md)>.
 
-[^field-1998]: Field, Hartry, 1998, “Epistemological Nonfactualism and the A Prioricity of Logic”, *Philosophical Studies*, 92(1–2): 1–24.
+[^feldman-2010]: Feldman, Richard and Ted A. Warfield (eds.), 2010, *Disagreement*, New York: Oxford University Press.
+
+[^field-1994]: Field, Hartry, 1994, “Are Our Logical and Mathematical Concepts Highly Indeterminate?”, in P. French, T. Uehling, & H. Wettstein (eds.), *Midwest Studies in Philosophy*, 19: 391–429.
+
+[^field-1998]: –––, 1998, “Epistemological Nonfactualism and the A Prioricity of Logic”, *Philosophical Studies*, 92(1–2): 1–24.
 
 [^foley-1994]: Foley, Richard, 1994, “Quine and Naturalized Epistemology”, *Midwest Studies in Philosophy*, XIX: 243–260.
 
+[^frances-2026]: Frances, Bryan and Jonathan Matheson, 2026, “Disagreement”, *The Stanford Encyclopedia of Philosophy (Fall 2026 Edition)*, Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/disagreement/](../d/disagreement.md)>.
+
 [^frege-1884]: Frege, Gottlob, 1884, *The Foundations of Arithmetic*, translated by J.L. Austin, New York: Harper & Brothers, 1950.
+
+[^fricker-2007]: Fricker, Miranda, 2007, *Epistemic Injustice, Power and the Ethics of Knowing*, New York: Oxford University Press.
+
+[^fricker-2020]: Fricker, Miranda, P.J. Graham, D. Henderson, and J.L.L. Pedersen (eds.), 2020, *The Routledge Handbook of Social Epistemology*, New York: Routledge.
 
 [^fumerton-1988]: Fumerton, Richard, 1988, “The Internalism/Externalism Controversy”, in James E. Tomberlin (ed.), *Philosophical Perspectives*, 2, Atascadero, CA: Ridgeview Publishing Co., pp. 443–459.
 
 [^fumerton-1994]: –––, 1994, “Skepticism and Naturalistic Epistemology”, *Midwest Studies in Philosophy*, XIX: 321–340.
+
+[^gödel-1947]: Gödel, Kurt, 1947, “What Is Cantor’s Continuum Problem”, *The American Mathematical Monthly*, 54(9): 515–525; reprinted in P. Benacerraf and H. Putnam (eds.), *Philosophy of Mathematics*, New York: Cambridge, 1983, 2nd edition, pp. 470–485.
 
 [^goldman-1967]: Goldman, Alvin, 1967, “A Causal Theory of Knowing”, *The Journal of Philosophy*, 64: 357–372. Reprinted in Goldman 1992: 69–83.
 
@@ -591,23 +637,21 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^goldman-2010]: –––, 2010, “Philosophical Naturalism and Intuitional Methodology”, *The Proceedings and Addresses of the American Philosophical Association*, 84(2): 115–150. Reprinted in Goldman 2012 and Casullo and Thurow (eds.) 2013.
 
-[^goldman-2011]: –––, 2011, “Reliabilism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2011/entries/reliabilism/](../r/reliabilism.md)>.
+[^goldman-2011]: –––, 2011, “A Guide to Social Epistemology”, in Alvin Goldman and Dennis Whitcomb (eds.), *Social Epistemology: Essential Readings*, New York: Oxford University Press, pp. 11–37.
 
 [^goldman-2012]: –––, 2012, *Reliabilism and Contemporary Epistemology: Essays*, Oxford University Press.
 
 [^goldman-2015]: –––, 2015, “Review of Hilary Kornblith, *A Naturalistic Epistemology: Selected Papers*”, *Notre Dame Philosophical Reviews*, [available online](http://ndpr.nd.edu/news/58423-a-naturalistic-epistemology-selected-papers/).
 
-[^goldman-2015-2]: Goldman, Alvin and Thomas Blanchard, 2015, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/epistemology-social/](../e/epistemology-social.md)>.
+[^goldman-2021]: Goldman, Alvin and Bob Beddor, 2021, “Reliabilist Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/reliabilism/](../r/reliabilism.md)>.
 
 [^goldman-1998]: Goldman, Alvin and J. Pust, 1998, “Philosophical Theory and Intuitional Evidence”, in M. DePaul and W. Ramsey (eds.), *Rethinking Intuition: The Psychology of Intuition and Its Role in Philosophical Inquiry*, Lanham, MD: Rowman and Littlefield.
 
-[^goldman-2011-2]: Goldman, Alvin and Dennis Whitcomb (eds.), 2011, *Social Epistemology: Essential Readings*, New York: Oxford University Press.
-
-[^graham-2012]: Graham, Peter J., 2012, “Epistemic Entitlement”, *Nous*, 46(3): 449–482.
+[^graham-2012]: Graham, Peter J., 2012, “Epistemic Entitlement”, *Noûs*, 46(3): 449–482.
 
 [^grandy-1994]: Grandy, Richard, 1994, “Epistemology Naturalized and ‘Epistemology Naturalized’”, *Midwest Studies in Philosophy*, XIX: 341–349.
 
-[^grasswick-2013]: Grasswick, Heidi, 2013, “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy*, (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/feminist-social-epistemology/](../f/feminist-social-epistemology.md)>.
+[^grasswick-2018]: Grasswick, Heidi, 2018, “Feminist Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/feminist-social-epistemology/](../f/feminist-social-epistemology.md)>.
 
 [^gregory-2006]: Gregory, Paul A., 2006, “Willard Van Quine”, in *The Philosophy of Science: An Encyclopedia*, Sahotra Sarkar and Jessica Pfeifer (eds.), New York and London: Routledge, pp. 659–669.
 
@@ -619,13 +663,13 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^haug-2013]: Haug, Matthew (ed.), 2013, *Philosophical Methodology: The Armchair or the Laboratory?*, London and New York: Routledge.
 
-[^hookway-2015]: Hookway, Christopher, 2015, “Pragmatism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/pragmatism/](../p/pragmatism.md)>.
+[^horsten-2026]: Horsten, Leon, 2026, “Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/philosophy-mathematics/](../p/philosophy-mathematics.md)>.
 
 [^hume-1739]: Hume, David, 1739, *A Treatise of Human Nature*, edited by David Fate Norton and Mary J. Norton, Oxford: Oxford University Press, 2000.
 
 [^husserl-1900]: Husserl, Edmund, 1900, *Logische Untersuchungen. Erster Teil: Prolegomena zur reinen Logik* (*Logical Investigations, Vol. 1*), translated by J.N. Findlay from the 2ⁿᵈ German edition of *Logische Untersuchungen*, with a new Preface by Michael Dummett, London & New York: Routledge, 2001.
 
-[^ichikawa-2014]: Ichikawa, Jonathan Jenkins and Matthias Steup, 2014, “The Analysis of Knowledge”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/knowledge-analysis/](../k/knowledge-analysis.md)>.
+[^ichikawa-2026]: Ichikawa, Jonathan Jenkins and Matthias Steup, 2026, “The Analysis of Knowledge”, *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/knowledge-analysis/](../k/knowledge-analysis.md)>.
 
 [^jenkins-2007]: Jenkins, C.S., 2007, “Epistemic Norms and Natural Facts”, *American Philosophical Quarterly*, 44(3): 259–272.
 
@@ -639,17 +683,21 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^kelly-2014]: –––, 2014, “Quine and Epistemology”, in G. Harman and E. Lepore (eds.), *A Companion to W.V.O. Quine*, Wiley-Blackwell, pp. 17–37.
 
+[^kidd-2019]: Kidd, Ian James, José Medina, and Gaile Pohlhaus Jr. (eds.), 2019, *The Routledge Handbook of Epistemic Injustice*, New York: Routledge.
+
 [^kim-1988]: Kim, Jaegwon, 1988, “What is Naturalized Epistemology?”, in James E. Tomberlin (ed.), *Philosophical Perspectives*, 2, Atascadero, CA: Ridgeview Publishing Co., pp. 381–406.
 
 [^kim-2003]: –––, 2003, “The American Origins of Philosophical Naturalism”, *Journal of Philosophical Research* (Supplement: Philosophy in America at the Turn of the Century), 28: 83–98.
 
-[^kim-2015]: Kim, Minsun, and Yuan Yuan, 2015, “No Cross-Cultural Differences in the Gettier Car Case Intuition: A Replication Study of Weinberg *et al.* 2001”, *Episteme*, 12(3): 355–361.
+[^kim-2015]: Kim, Minsun and Yuan Yuan, 2015, “No Cross-Cultural Differences in the Gettier Car Case Intuition: A Replication Study of Weinberg *et al.* 2001”, *Episteme*, 12(3): 355–361.
 
 [^kitcher-1980]: Kitcher, Philip, 1980, “*A Priori* Knowledge”, *The Philosophical Review*, 86(1): 3–23.
 
 [^kitcher-1992]: –––, 1992, “The Naturalists Return”, *Philosophical Review*, 101(1): 53–114.
 
 [^kitcher-1993]: –––, 1993, *The Advancement of Science*, New York: Oxford University Press.
+
+[^knowles-2003]: Knowles, Jonathan, 2003, *Norms, Naturalism and Epistemology*, New York: Palgrave Macmillan.
 
 [^kornblith-1993a]: Kornblith, Hilary, 1993a, *Inductive Inference and its Natural Ground*, Cambridge, MA: MIT Press.
 
@@ -677,19 +725,33 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^kusch-2002]: Kusch, Martin, 2002, *Knowledge by Agreement: the Programme of Communitarian Epistemology*, Oxford University Press.
 
-[^kusch-2014]: –––, 2014, “Psychologism”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/psychologism/](../p/psychologism.md)>.
+[^kusch-2024]: –––, 2024, “Psychologism”, *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2024/entries/psychologism/](../p/psychologism.md)>.
 
-[^lackey-2014]: Lackey, Jennifer (ed.), 2014, *Essays in Collective Epistemology*, New York: Oxford University Press.
+[^lackey-2020]: Lackey, Jennifer, 2020, *The Epistemology of Groups*, New York: Oxford University Press
+
+[^lackey-2025]: Lackey, Jennifer and Aidan McGlynn (eds.), 2025, *The Oxford Handbook of Social Epistemology*, New York: Oxford University Press.
+
+[^lackey-2006]: Lackey, Jennifer and Ernest Sosa (eds.), 2006, *The Epistemology of Testimony*. New York: Oxford University Press.
 
 [^laudan-1987]: Laudan, Larry, 1987, “Progress or Rationality? The Prospects for Normative Naturalism”, *American Philosophical Quarterly*, 24(1): 19–31.
 
 [^laudan-1990]: –––, 1990, “Normative Naturalism”, *Philosophy of Science*, 57(1): 44–59.
 
+[^legg-2024]: Legg, Catherine and Christopher Hookway, 2024, “Pragmatism”, *The Stanford Encyclopedia of Philosophy* (Winter 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2024/entries/pragmatism/](../p/pragmatism.md)>.
+
 [^lehrer-1990]: Lehrer, Keith, 1990, *Theory of Knowledge*, Boulder: Westview Press.
 
 [^lehrer-1997]: –––, 1997, *Self-Trust: A Study of Reason, Knowledge and Autonomy*, Oxford: Clarendon Press.
 
+[^leonard-2026]: Leonard, Nick, 2026, “Epistemological Problems of Testimony”, *The Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/testimony-episprob/](../t/testimony-episprob.md)>.
+
 [^levin-2013]: Levin, Janet, 2013, “Armchair Methodology and Epistemological Naturalism”, *Synthese*, 190(18): 4117–4136.
+
+[^linnebo-2024]: Linnebo, Øystein, 2024, “Platonism in the Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/platonism-mathematics](../p/platonism-mathematics.md)/>.
+
+[^linsky-1995]: Linsky, Bernard and Edward N. Zalta, 1995, “Naturalized Platonism vs. Platonized Naturalism”, *The Journal of Philosophy*, 92: 525–555.
+
+[^littlejohn-2025]: Littlejohn, Clayton, 2025, “Internalist vs. Externalist Conceptions of Epistemic Justification”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/justep-intext/](../j/justep-intext.md)>
 
 [^locke-1690]: Locke, John, 1690, *An Essay Concerning Human Understanding*, edited with an Introduction by Peter H. Nidditch, Oxford: Clarendon Press, 1975.
 
@@ -699,15 +761,29 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^lycan-1988]: Lycan, William, 1988, *Judgement and Justification*, Cambridge: Cambridge University Press.
 
-[^machery-2014]: Machery, Edouard and O’Neill, Elizabeth (eds.), 2014, *Current Controversies in Experimental Philosophy*, New York: Routledge.
+[^machery-2014]: Machery, Edouard and Elizabeth O’Neill (eds.), 2014, *Current Controversies in Experimental Philosophy*, New York: Routledge.
 
-[^machery-2015]: Machery, Edouard, Stephen Stich, David Rose, Amita Chatterjee, Kaori Karasawa, Noel Struchiner, Smita Sirker, Naoki Usui, and Takaaki Hashimoto, 2015, “Gettier Across Cultures”, *Noûs*, online. doi:10.1111/nous.12110
+[^machery-2017]: Machery, Edouard, Stephen Stich, David Rose, Amita Chatterjee, Kaori Karasawa, Noel Struchiner, Smita Sirker, Naoki Usui, and Takaaki Hashimoto, 2017, “Gettier Across Cultures”, *Noûs*, 51(3): 645–664.
+
+[^maddy-1980]: Maddy, Penelope, 1980, “Perception and Mathematical Intuition,” *Philosophical Review*, 89: 163–196.
+
+[^maddy-1984]: –––, 1984, “Mathematical Epistemology: What is the Question?”, *Monist*, 67: 46–55.
+
+[^maddy-1990]: –––, 1990, *Realism in Mathematics*, Oxford: Oxford University Press.
+
+[^maddy-1992]: –––, 1992, “Indispensability and Practice”, *The Journal of Philosophy*, 89: 275–289.
+
+[^maddy-1998]: –––, 1998, *Naturalism in Mathematics*, Oxford: Oxford University Press.
 
 [^maffie-1990a]: Maffie, James, 1990a, “Recent Work on Naturalizing Epistemology”, *American Philosophical Quarterly*, 27: 281–293.
 
 [^maffie-1990b]: –––, 1990b, “Naturalism and the Normativity of Epistemology”, *Philosophical Studies*, 59: 333–349.
 
-[^mclaughlin-2014]: McLaughlin, Brian and Karen Bennett, 2014, “Supervenience”, *The Stanford Encyclopedia of Philosophy*, (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/supervenience/](../s/supervenience.md)>.
+[^mclaughlin-2023]: McLaughlin, Brian and Karen Bennett, 2023, “Supervenience”, *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/supervenience/](../s/supervenience.md)>.
+
+[^mcleod-2023]: McLeod, Carolyn, 2023, “Trust”, *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2023/entries/trust/](../t/trust.md)>.
+
+[^medina-2013]: Medina, José, 2013, *The Epistemology of Resistance: Gender and Racial Oppression, Epistemic Injustice, and Resistant Imaginations*. New York: Oxford University Press.
 
 [^millikan-1984]: Millikan, Ruth, 1984, “Naturalist Reflections on Knowledge”, *Pacific Philosophical Quarterly*, 65(4): 315–334. Reprinted in *White Queen Psychology and Other Essays for Alice*, Cambridge, MA: MIT Press, 1993.
 
@@ -725,11 +801,11 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^nozick-1983]: Nozick, Robert, 1983, *Philosophical Explanations*, Cambridge MA: The Belnap Press of Harvard University Press.
 
+[^o’connor-2024]: O’Connor, Cailin, Sanford Goldberg, and Alvin Goldman, 2024, “Social Epistemology”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/epistemology-social/](../e/epistemology-social.md)>.
+
 [^pacherie-2002]: Pacherie, Elisabeth, 2002, “Naturalistic Epistemologies and Normativity”, *Croatian Journal of Philosophy*, 2(6): 299–317.
 
 [^papineau-1993]: Papineau, David, 1993, *Philosophical Naturalism*, Oxford: Blackwell.
-
-[^pappas-2014]: Pappas, George, 2014, “Internalist vs. Externalist Conceptions of Epistemic Justification”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/justep-intext/](../j/justep-intext.md)>.
 
 [^pollock-1986]: Pollock, John, 1986, *Contemporary Theories of Knowledge*, Totawa, NJ: Rowman and Littlefield.
 
@@ -737,23 +813,31 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^pollock-1999]: Pollock, John and J. Cruz, 1999, *Contemporary Theories of Knowledge*, 2ⁿᵈ ed., Oxford: Rowman and Littlefield.
 
-[^pust-2014]: Pust, Joel, 2014, “Intuition”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/intuition/](../i/intuition.md)>.
+[^pust-2024]: Pust, Joel, 2024, “Intuition”, *The Stanford Encyclopedia of Philosophy* (Fall 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2024/entries/intuition/](../i/intuition.md)>.
 
-[^putnam-1982]: Putnam, Hilary, 1982, “Why Reason Can’t Be Naturalized”, *Synthese*, 52(1): 3–23.
+[^putnam-1971]: Putnam, Hilary, 1971, *Philosophy of Logic*, New York: Harper and Row. Reprinted in *Mathematics, Matter and Method, Philosophical Papers, Volume I*, Cambridge: Cambridge University Press, 1979, 2ⁿᵈ ed., pp. 323–57.
+
+[^putnam-1982]: –––, 1982, “Why Reason Can’t Be Naturalized”, *Synthese*, 52(1): 3–23.
 
 [^putnam-1994a]: –––, 1994a, *Words and Life*, Cambridge: Harvard University Press.
 
 [^putnam-1994b]: –––, 1994b, “Sense, Nonsense, and the Senses: An Inquiry into the Powers of the Human Mind”, *The Journal of Philosophy*, 91(9): 445–517.
 
-[^quine-1969a]: Quine, W.V.O., 1969a, *Ontological Relativity and Other Essays*, New York: Columbia University Press.
+[^quine-1948]: Quine, W.V.O., 1948, “On What There Is”, *The Review of Metaphysics*, 2(5): 21–38. Reprinted in Quine 1980: 1–19.
+
+[^quine-1951]: –––, 1951, “Two Dogmas of Empiricism”, *The Philosophical Review*, 60(1): 20–43. Reprinted in Quine 1980: 20–46.
+
+[^quine-1969a]: –––, 1969a, *Ontological Relativity and Other Essays*, New York: Columbia University Press.
 
 [^quine-1969b]: –––, 1969b, “Epistemology Naturalized”, in Quine 1969a: 69–90.
 
 [^quine-1969c]: –––, 1969c, “Natural Kinds”, in Quine 1969a: 114–138.
 
+[^quine-1970]: –––, 1970, *Philosophy of Logic*, Englewood Cliffs, NJ: Prentice Hall.
+
 [^quine-1975]: –––, 1975, “The Nature of Natural Knowledge”, in Samuel Guttenplan (ed.), *Mind and Language*, Oxford, pp. 67–81.
 
-[^quine-1980]: –––, 1980, *From a Logical Point of View*, 2ⁿᵈ ed., Cambridge, MA: Harvard U P.
+[^quine-1980]: –––, 1980, *From a Logical Point of View*, 2ⁿᵈ ed., revised, Cambridge, MA: Harvard University Press.
 
 [^quine-1986]: –––, 1986, “Reply to White”, in L. Hahn and P. Schilpp (eds.), *The Philosophy of W.V. Quine*, La Salle, Ill.: Open Court, pp. 663–665.
 
@@ -771,11 +855,13 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^reid-1764]: Reid, Thomas, 1764, *An Inquiry into the Human Mind on the Principles of Common Sense*, Derek R. Brookes (ed.), Edinburgh: Edinburgh University Press, 1997.
 
+[^restall-2003]: Restall, Greg, 2003, “Just What *Is* Full-Blooded Platonism?”, *Philosophia Mathematica*, 11(1): 82–91.
+
 [^richardson-2006]: Richardson, Alan, 2006, “Rational Reconstruction”, in Sahotra Sarkar and Jessica Pfeifer (eds.), *The Philosophy of Science: An Encyclopedia*, New York and London: Routledge, pp. 681–685.
 
 [^roth-1970]: Roth, Michael D. and Leon Galis (eds.), 1970, *Knowing: Essays on the Analysis of Knowledge*, Lanham, New York, London: University Press of America.
 
-[^russell-2014]: Russell, Bruce, 2014, “*A Priori* Justification and Knowledge”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/apriori/](../a/apriori.md)>.
+[^russell-2024]: Russell, Bruce, 2024, “*A Priori* Justification and Knowledge”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/apriori/](../a/apriori.md)>.
 
 [^rysiew-2002]: Rysiew, Patrick, 2002, “Reid and Epistemic Naturalism”, *The Philosophical Quarterly*, 52(209): 437–56. Reprinted in John Haldane and Stephen Read (eds.), *The Philosophy of Thomas Reid: A Collection of Essays*, Oxford: Blackwell, 2003, pp. 24–43.
 
@@ -785,7 +871,9 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^rysiew-2017]: –––, 2017, “Veritism, Values, Epistemic Norms”, *Philosophical Topics*, 45(1): 181–203.
 
-[^samet-2014]: Samet, Jerry and Deborah Zaitchik, 2014, “Innateness and Contemporary Theories of Cognition”, *The Stanford Encyclopedia of Philosophy*, (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/innateness-cognition/](../i/innateness-cognition.md)>.
+[^samaržija-2023]: Samaržija, Hana and Quassim Cassam, 2023, *The Epistemology of Democracy*, New York: Routledge.
+
+[^samet-2017]: Samet, Jerry and Deborah Zaitchik, 2017, “Innateness and Contemporary Theories of Cognition”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/innateness-cognition/](../i/innateness-cognition.md)>.
 
 [^schmitt-1994]: Schmitt, Frederick F., 1994, “Socializing Epistemology: An Introduction Through Two Sample Issues”, in Frederick Schmitt (ed.), *Socializing Epistemology*, Rowman & Littlefield Publishers, pp. 1–27.
 
@@ -800,6 +888,8 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 [^siegel-1990]: –––, 1990, “Laudan’s Normative Naturalism”, *Studies in History and Philosophy of Science Part A*, 21(2): 295–313.
 
 [^siegel-2006]: –––, 2006, “Review of *Knowledge and Its Place in Nature*”, *The Philosophical Review*, 115(2): 246–251.
+
+[^simpson-2023]: Simpson, Thomas W., 2023, *Trust: A Philosophical Study*, New York: Oxford University Press.
 
 [^sosa-2003]: Sosa, Ernest, 2003, “Epistemology: Does it Depend on Independence?”, in Erik J. Olsson (ed.), *The Epistemology of Keith Lehrer*, Dordrecht, Boston, London: Kluwer Academic Publishers, pp. 23–30.
 
@@ -825,7 +915,11 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^swain-2008]: Swain, S., J. Alexander, and J.M. Weinberg, 2008, “The Instability of Philosophical Intuitions: Running Hot and Cold on Truetemp”, *Philosophy and Phenomenological Research*, 76(1): 138–155.
 
+[^sytsma-2026]: Sytsma, Justin, Kevin Reuter, and Pascale Willemsen, 2026, “Experimental Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2026/entries/experimental-philosophy/](../e/experimental-philosophy.md)>.
+
 [^talbott-2005]: Talbott, William J., 2005, “Universal Knowledge”, *Philosophy and Phenomenological Research*, 71(2): 420–426.
+
+[^talisse-2020]: Talisse, Robert B., 2020, “The Epistemology of Democracy: An Overview”, in Fricker *et al*. (eds.), pp. 357–366.
 
 [^turri-2010]: Turri, John, 2010, “Epistemic Supervenience”, in Jonathan Dancy, Ernest Sosa and Matthias Steup (eds.), *The Blackwell Companion to Epistemology*, 2ⁿᵈ ed., Malden: Wiley-Blackwell, pp. 340–343.
 
@@ -835,9 +929,9 @@ Cf. too Sosa, who is not usually thought of as a leading standard-bearer for NE:
 
 [^van-1995]: Van Fraassen, Bas, 1995, “Against Naturalized Epistemology”, in Paolo Leonardi and Marco Santambrogio (eds), *On Quine: New Essays*, Cambridge and New York: Cambridge University Press, pp. 68–88.
 
-[^van-2014]: Van Riel, Raphael and Robert Van Gulick, 2014, “Scientific Reduction”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/scientific-reduction/](../s/scientific-reduction.md)>.
+[^van-2025]: Van Riel, Raphael and Robert Van Gulick, 2025, “Scientific Reduction”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/scientific-reduction/](../s/scientific-reduction.md)>.
 
-[^wallace-2014]: Wallace, R. Jay, 2014, “Practical Reason”, *The Stanford Encyclopedia of Philosophy*, (Summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/practical-reason/](../p/practical-reason.md)>.
+[^wallace-2025]: Wallace, R. Jay and Benjamin Kiesewetter, 2025, “Practical Reason”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/practical-reason/](../p/practical-reason.md)>.
 
 [^wason-1968]: Wason, P.C., 1968, “Reasoning about a Rule”, *Quarterly Journal of Experimental Psychology*, 20: 273–81.
 

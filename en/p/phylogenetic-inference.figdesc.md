@@ -26,7 +26,7 @@ This phylogenetic tree has its root (earliest time) on the left hand side with e
 * tip: “Coelacanth”
 * unnamed node e
 * “Lobe-finned fish” end with a tip: “Lungfish”
-* “Tetrapods” (this and its descendant branches are colored purple and pink in the original figure; we use fuchsia in this description)
+* “Tetrapods” (this and its descendant branches are colored purple and pink in the original figure; we use slate blue in this description)
 * unnamed node f (amphibians)
 * tip: “Chinese brown frog”
 * tip: “Western clawed frog”

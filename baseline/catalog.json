@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-05T23:01:05Z",
-  "source": "html/_catalog/20261205T230102Z-contents.html",
+  "fetched_at": "2026-12-08T21:44:41Z",
+  "source": "html/_catalog/20261208T214439Z-contents.html",
   "items": [
     {
       "slug": "18thGerman-preKant",
@@ -2553,7 +2553,7 @@
         },
         {
           "file": "notes.html",
-          "sha256": "cedb633b115445b253e2838a388cef383c5c2e271e93884520061c89b3127483"
+          "sha256": "723be6031916bf7560b5341726935ecc7ae2f12764d42513ceb74e055cf7c43c"
         },
         {
           "file": "perception.html",
@@ -2711,7 +2711,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "08675d2c0f7f84df41da7dae790bdad976f7b5566bdc1b9fa1c1e7b4ca058f76"
+          "sha256": "c4ff7f95b0adc28ae3c48cf0bb3fdb56d2d40485ec61b36879860d4cba576bd7"
         }
       ]
     },
@@ -5397,7 +5397,7 @@
         },
         {
           "file": "index.html",
-          "sha256": "981295e00b53e65fe1f7b271d53f6ab757ed3f3fd06cb39f535bc67ebf3f0d5c"
+          "sha256": "ddbf30a2d897a62598f700a6d01b81f5742a862bab206981274c4d6524845f66"
         },
         {
           "file": "life1.jpg",
@@ -6800,7 +6800,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "a5d530a3a5bb4143f33e7339d63f5732f29b1b44d373861d31250bdf6145c7de"
+          "sha256": "07cafde57d90c693b45b64d1a26f9a2ff084ff108cde864ced186b9b51435732"
         },
         {
           "file": "local.js",
@@ -6930,7 +6930,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "2c94191909007171d702ebd8c1aa272a07e8883714496eae062cc9aea1dfe594"
+          "sha256": "80f33258e50d2d46591bdfb73020e0f4c31089308e6624226355f8a4cfa95894"
         }
       ]
     },
@@ -8178,11 +8178,11 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "454a6463936dba864d21b1c85176ef2b90b6a2a27da8c7b4f16ae5746837358a"
+          "sha256": "90dfe314fc57f65c11f3a9c0cbd54fe44fe44caec09a0949fdaf97098632a909"
         },
         {
           "file": "notes.html",
-          "sha256": "10a287011baf187aab7beec6bd79e5c0e4dd94f280cfb7e42e6f1bc291fc1ff1"
+          "sha256": "4c52530905c1ec512cee0737a4b61b3de6250f2404eda4e5ef0a92225084e466"
         }
       ]
     },
@@ -9003,7 +9003,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "5d31329372c21a80002d9c679f46a009447dfa69caf48542f6ac5c920cc99d31"
+          "sha256": "fb63d5e0c428ba3577136c63f2a70a37501e1ea5d1cda8db03776565dca5bf67"
         },
         {
           "file": "notes.html",
@@ -9597,7 +9597,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "9d2686498858ed78a2ec866e9e2d52a779fd16ac06a7d9a2e24210b6966e5563"
+          "sha256": "1df4f3ad39e277ee5f2af7d4e3edb321a288289408754f69a3ca97f2d28039ac"
         }
       ]
     },
@@ -9631,7 +9631,7 @@
         },
         {
           "file": "notes.html",
-          "sha256": "ee1d2a1381dee6bb1abe536eab57ff8caa961dfc664bcad3bbe793f9115b9899"
+          "sha256": "c01521b8e0e4a212eda41ce9e95a2ca3abd600fe5e05d5b071512ea3fe05abb9"
         }
       ]
     },
@@ -11434,7 +11434,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "1214cf229658d974f4671d27fe13b4004dea7a2c6b2b7093fc17abc1a57f9c0b"
+          "sha256": "7d851ab51cbcde9c6e947e382644ca802350e2feb3d75e4b36b4ab5d9ed2a3af"
         }
       ]
     },
@@ -12739,11 +12739,11 @@
       "bundle": [
         {
           "file": "char-ep-ut-cred.html",
-          "sha256": "a775e652d0bb901607b55f4985f43350d83987bb53ebaaa6c17fb1f86693566c"
+          "sha256": "d85af84e7219182ad84e5ae6aa9a97fbaacbe2de75080ff96c70f37be4338673"
         },
         {
           "file": "index.html",
-          "sha256": "36661960b08c0e076f7d7efd5d8e152d367bb6c492046a3bb1535ee1774c82a6"
+          "sha256": "f0cf8a9a5b59fbcf8d472eba5065fedc1b8f49fdea359cfd4688d387f45d9544"
         },
         {
           "file": "local.js",
@@ -12751,7 +12751,7 @@
         },
         {
           "file": "maths-inacc.html",
-          "sha256": "06754b949e98ccea6c6f5f57889f34b70f68f498c5b1f70fd6f122de809dab0a"
+          "sha256": "fc8a652f40a0dfd675b1e7a28acdb634791defe343f571800651c3ba9000bd4f"
         }
       ]
     },
@@ -12938,11 +12938,11 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "bd35f1134e2057e97b14a5720567134d06b8e81055b968b17143011e0c35232e"
+          "sha256": "69efdb625bcafd3e87ab08d193c54159416ea35345e0787121c3b4182ff29441"
         },
         {
           "file": "notes.html",
-          "sha256": "dd2e40bf9e5553a9fbc8be44a907938fb388de7890710558dcf34316c7ede372"
+          "sha256": "95c394a2897ab0172f02fae33d1f0c820eac5e751cf6e799cbcab39621577c02"
         }
       ]
     },
@@ -15138,12 +15138,16 @@
           "sha256": "b261bcf800f9788896b097f536955e218c3fa1a67dd6e2791d2666c82e37969a"
         },
         {
+          "file": "image.png",
+          "sha256": "305b4ff5b36574126b31bd62f008ddee9bccedd4a239d8f6402c36daefe105c7"
+        },
+        {
           "file": "index.html",
-          "sha256": "3b5bdde4cbaeaf8601b3d099c8db89f63a92306359c21f85a60080917e923c96"
+          "sha256": "61a4f69bc98eb7cc57c49a0ed89373f312b6b479a98b821b3389c5491822f007"
         },
         {
           "file": "notes.html",
-          "sha256": "2be94510eaa5044fb0520a711870b9a2716cba27c849b648bfa1ae1eb5d0980f"
+          "sha256": "61365f805145ff8d30b564542fe65d892c3a0f29849c7c1e0ae66d6a1eff8a07"
         }
       ]
     },
@@ -15511,7 +15515,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "80e2b2efaa561fdb6cb5bb4efce0d6781d58dba05c06beafa247db56be2e60c1"
+          "sha256": "f3476a9ac6ff9fcaed7a5612d5344fad3342fb398e3671ac22a432d696d66da8"
         }
       ]
     },
@@ -20167,7 +20171,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "694b83fc98da3716afb10a27facdb4fa1d4fbf47581821e1ed313bbb7fa9a601"
+          "sha256": "c7ed49c4a99f60cf8f716f952b8a5f96511b301cfc21e249a9b3d17a7ba4731c"
         }
       ]
     },
@@ -20978,7 +20982,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "dfb30a350ce0917a0139b399b0dfa12c01e39c9dda84c034f77017a5f7f6b0cf"
+          "sha256": "6b57e23ea23036dcefde4de80498f8be4015759734a1680111ba0580e0a5dbd1"
         }
       ]
     },
@@ -21527,7 +21531,7 @@
         },
         {
           "file": "index.html",
-          "sha256": "237b6b5e2f03f7bc66eeb8b473320c0814939203f40b958d9bfb5a49587b4eb6"
+          "sha256": "a86aa9a2169c6f6178a1d8a0ecbed48467661ee8b91f1396986e7d2d57e6f1f2"
         }
       ]
     },
@@ -22185,7 +22189,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "640fe38ece65b9bc1f8108f0799d28bc5ecb4271c836416d5258fddd1bdc71d3"
+          "sha256": "e635778f45126475f9f3313fccce3b68ea460f01d9961b2997d7594726935d36"
         }
       ]
     },
@@ -24204,7 +24208,7 @@
         },
         {
           "file": "figdesc.html",
-          "sha256": "e01a089766eb921917ca7c0363fa5fe6ea90a71dba3ec511788564dcf6b1b86b"
+          "sha256": "06999621f20930f86393c8687abdb8b08026692f7fd06afae2fda6adeb3656ce"
         },
         {
           "file": "index.html",
@@ -24220,7 +24224,7 @@
         },
         {
           "file": "supplement.html",
-          "sha256": "9a86783eb44f0055989a8c2a91b62f99c054f42db86e3669895fe37d5a4e31f1"
+          "sha256": "84f970f6a78facebaafa49276dbcba6a04511c3bf387e5ca223e5f4578e41caf"
         }
       ]
     },
@@ -26533,11 +26537,11 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "9ace775a01d81c8721d380646f484c58efbd23d7c456e79c7b3854717147adaf"
+          "sha256": "e9b69696b24089ac6405b30b7562007ef8aef721c48ca1a38bb51f471aad2153"
         },
         {
           "file": "notes.html",
-          "sha256": "83fb0b88a2d3ec311b62782fff6890aebbbc823f9465eab1cdec91918352aa16"
+          "sha256": "442c991ecc0284ca86cde3152f46935febb9708a724ddfd06eee73e2ea2404b4"
         }
       ]
     },
@@ -28047,11 +28051,11 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "2dce16028fb64e3ab281a8f3960d606cd3c4134ac5db89ddd29d77aa9b97a4f0"
+          "sha256": "d9e3aceb876bddcf6e766ead7a293e25f7a5d4afcaf1e82a4d2ae18ee9228d28"
         },
         {
           "file": "notes.html",
-          "sha256": "e3e8e9b91279573f64d22a87ca739e13594971f721763558bc21ef666e983090"
+          "sha256": "dedf3b3d54acce0cb3a4c177d572567ba824f07a873e66684df673ac673729d6"
         }
       ]
     },
@@ -29339,7 +29343,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "4355ab7292d0a96a4914ee53cc3992d606303160a0d980ef79daab8531ae908c"
+          "sha256": "7c61f8ea53e4fd4ee6f9ca5d2a33b6068fccd46c832e6227a470d81d6a9a81b4"
         }
       ]
     },
@@ -30573,11 +30577,15 @@
         },
         {
           "file": "index.html",
-          "sha256": "bad0f9004b7af7facff439292fde1155f4524a68363a526389e4f2768bc3ada7"
+          "sha256": "30cae6c1e31dc7f05a57acad2091a47018d3a021eb84e63de4169942467b22e4"
         },
         {
           "file": "notes.html",
-          "sha256": "64787718a718ae62238f817428923422f084ca805e3d9e91b475b669ebd5fc51"
+          "sha256": "2c41a7147c8373ef85e3e5b4a2ac6de19d2f2cf57d5ffd3935f20c089a737748"
+        },
+        {
+          "file": "supplement.html",
+          "sha256": "74379bd8f54924e92a8808dfc87231893f28cf37ddcbf47718e350918f4307b1"
         }
       ]
     },
@@ -30801,7 +30809,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "3dcc8f6e8bc50bd5f12869d35aa6bc9a382fb19caf9f3922266687b627dc5e82"
+          "sha256": "c119a2db94ff048614a3f7fe1674e14f02adcc96ecb2dc96e1254d2101758d4b"
         }
       ]
     },
@@ -31233,7 +31241,7 @@
         },
         {
           "file": "figdesc.html",
-          "sha256": "e0d8108b3ece65df5058b54961764350b67acc9339155b31400b5a37c79d0506"
+          "sha256": "460119a433821920cc7fd934fa9a573a0b2bc04b4609c6b9090865c5fffbd8d0"
         },
         {
           "file": "index.html",
@@ -34333,7 +34341,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "3bef59d02c84dea7771b96bd579e29f7b696cb1f7d7bfd25ae97fd18dc2543da"
+          "sha256": "1393fe677c375df193a6efe3392fec27e9d68459704f28270c243b7c0ba928ff"
         }
       ]
     },
@@ -34810,7 +34818,7 @@
         },
         {
           "file": "figdesc.html",
-          "sha256": "8d57dae998772e362fb1a812cbfeed00600ad568b9de84c4d406098be013fae9"
+          "sha256": "7cf5503724c273d2c2a83e9dadbbd18af54c5a8749b202431d3de06d29010893"
         },
         {
           "file": "index.html",
@@ -36274,7 +36282,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "e8f17907295bd3fbd70fd028ee1a9a0c3c5463e552f2d7e46273a0924ade55dc"
+          "sha256": "0dbbc7ba86e85852db7bcb5708cbcc80de13842264a0227de3791882980b8daf"
         }
       ]
     },
@@ -36575,7 +36583,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "09e17d75d2360e725082ecf456514180c812a9c7e696a670351b8598037c076c"
+          "sha256": "c683944169c2e0f49f6339c07de0287781d867804ee74cfe43c021dd36919032"
         }
       ]
     },
@@ -38742,11 +38750,11 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "674dfa44fadc5367db46adbf08d83e082398f19be5fbc75bdf635150c20b3b83"
+          "sha256": "03544f280da7a31bb164e73398ff5e0782764450a19fecd5b680fce7467ffb6c"
         },
         {
           "file": "notes.html",
-          "sha256": "b4ffe4388068c5ca99e1072bc470d8595c9743e1ec22ea1b3bb4205466d58ee0"
+          "sha256": "44b2cd55d0d99581466dfce34925340cdba918995afd22b7d46e9f40060a7cb3"
         }
       ]
     },
@@ -39140,7 +39148,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "b714b4c8c44203ccb3cec6ae42e1f68aa15673fbc1abc2ce2d5d4c285290ab70"
+          "sha256": "3cbb1950f190927e2ea8748549450e1aaa20f57d5a5da170b0f2678d19309069"
         }
       ]
     },
@@ -40867,7 +40875,7 @@
       "bundle": [
         {
           "file": "index.html",
-          "sha256": "d02edf0ec0d66f452c0aeb7d285fac159078396e6fd4ef9f59c9dab04c882a87"
+          "sha256": "4f2f503a72bde98806a863353fb3fa35fb4b860b9cfed97f50ee8c39663f8998"
         },
         {
           "file": "notes.html",

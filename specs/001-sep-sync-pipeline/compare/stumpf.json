@@ -1,0 +1,155 @@
+{
+  "slug": "stumpf",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:19Z",
+  "new_snapshot": "script/tmp/compare-stumpf.html",
+  "sections_changed": 15,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "BioSke",
+      "title": "1. Biographical Sketch",
+      "excerpt": "Stumpf&rsquo;s intellectual biography is rich and complex due to his long university career that lasted for more than 50",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "HisBac",
+      "title": "2. Historical Background",
+      "excerpt": "The two most important names associated with the young Stumpf&rsquo;s philosophical formation are those of Franz Brentan",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Min",
+      "title": "3. Philosophy of Mind",
+      "excerpt": "Philosophy of mind or what is called descriptive psychology represents one of the main axes of Stumpf&rsquo;s program in",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "ClaSci",
+      "title": "4. The Classification of Sciences",
+      "excerpt": "The starting point of Stumpf&rsquo;s classification is the cardinal distinction made in Brentano&rsquo;s Psychology from",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Met",
+      "title": "5. Philosophy and Metaphysics",
+      "excerpt": "Within this classification of sciences, philosophy is meant to be the ultimate science responsible for the issues common",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Mat",
+      "title": "6. Philosophy of Mathematics",
+      "excerpt": "The recent publication of Stumpf&rsquo;s habilitation thesis &Uuml;ber die Grunds&auml;tze der Mathematik raises many qu",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "TheKno",
+      "title": "7. Theory of Knowledge",
+      "excerpt": "The theory of knowledge occupies a central place in Stumpf&rsquo;s philosophy in his later works, especially in Erkenntn",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "LogLanStaAff",
+      "title": "8. Logic, Language, and States of Affairs",
+      "excerpt": "Stumpf did not publish any specific work on the topic of logic and wrote only a few pieces on language. These are howeve",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "FurCon",
+      "title": "9. Further Contributions",
+      "excerpt": "In his second address as rector of the University of Berlin in 1908, Stumpf (1910c) expressed his opposition to formalis",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "StuLeg",
+      "title": "10. Stumpf&rsquo;s Legacy",
+      "excerpt": "The work of Carl Stumpf has aroused much interest since the turn of the twenty-first century. Over the past fifteen year",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Bib",
+      "title": "Bibliography",
+      "excerpt": "A complete bibliography of Stumpf&rsquo;s publications and manuscripts has been published in D. Fisette and R. Martinell",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Aca",
+      "title": "Academic Tools",
+      "excerpt": "How to cite this entry . Preview the PDF version of this entry at the Friends of the SEP Society . Look up topics and th",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Oth",
+      "title": "Other Internet Resources",
+      "excerpt": "Virtual Laboratory of Max Planck Institute for the History of Science, Berlin , books, articles and manuscripts of Stump",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Rel",
+      "title": "Related Entries",
+      "excerpt": "Brentano, Franz | Brentano, Franz: theory of judgement | Husserl, Edmund | Lotze, Hermann | Mally, Ernst | Marty, Anton ",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Carl Stumpf First published Wed Jan 28, 2009; substantive revision Tue Jan 29, 2019 The name Carl Friedrich Stumpf (1848&ndash;1936) is historically associated ",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Carl Stumpf First published Wed Jan 28, 2009; substantive revision Fri Nov 27, 2026 The name Carl Friedrich Stumpf (1848&ndash;1936) is historically associated ",
+      "zh_doc": "zh/s/stumpf.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

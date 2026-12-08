@@ -380,7 +380,7 @@ Though separated by three centuries, Leibniz and Searle had similar intuitions a
 * The Open University, 2012, ‘[The Chinese Room – 60 second adventures in Thought](https://www.youtube.com/watch?v=TryOC83PH1g)’, available on YouTube.
 * Harnad, S., 2012, ‘[Alan Turing and the “Hard” and “Easy” Problem of Cognition: Doing and Feeling](http://eprints.soton.ac.uk/340293/1/harnad-huma-turingessay.pdf)’, *Turing100: Essays in Honour of Centenary Turing Year 2012*, available online.
 * Huang, Jensen, 2024, ‘[Nvidia Proxy Statement](https://materials.proxyvote.com/Approved/67066G/20240429/COMBO_574558/INDEX.HTML?page=23)’, available online.
-* Mickevich, A., 1961, ‘[The Game](http://www.hardproblem.ru/en/posts/Events/a-russian-chinese-room-story-antedating-searle-s-1980-discussion/)’, translation of Dneprov 1961, at Center for Consciousness Studies (Philosophy Department, Moscow State University).
+* Mickevich, A., 1961, ‘[The Game](https://hardproblem.ru/en/posts/Events/a-russian-chinese-room-story-antedating-searle-s-1980-discussion/)’, translation of Dneprov 1961, at Center for Consciousness Studies (Philosophy Department, Moscow State University).
 * Searle, J., ‘[Failures of Computationalism](http://www.ecs.soton.ac.uk/~harnad/Papers/Harnad/harnad93.symb.anal.net.searle.html)’ (Searle’s reply to Harnad, and Harnad’s response).
 * [Papers on the Chinese Room Argument](http://philpapers.org/browse/the-chinese-room), at PhilPapers.org.
 * [Annotated Chinese Room Bibliography,](https://web.archive.org/web/20200426064652/http://host.uniroma3.it/progetti/kant/field/chinesebiblio.html) by L. Hauser.

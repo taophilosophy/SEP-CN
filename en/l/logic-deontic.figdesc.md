@@ -19,10 +19,6 @@ Implication lines connect Necessary to Possible and Impossible to Non-Necessary.
 
 ### Figure 4 description
 
-A square with the four corners labeled in clockwise order as Obligatory, Impermissible, Omissible, and Permissible. Assuming the legend from figure 2 Implication lines connect Obligatory to Permissible and Impermissible to Omissible. A Contraries line connects Obligatory and Impermissible. A Subcontraries line connects Permissible and Omissible. Contradictories lines connect Obligatory and Omissible and also Impermissible and Permissible.
-
-### Figure 5 description
-
 A hexagon with the corners labeled clockwise as
 
 1. $\OB p$
@@ -54,28 +50,28 @@ Using the same legend as figure 2, the following lines connect each corner to al
 * $\IM p$ and $\PE p$ (corners 2 and 5)
 * $\NO p$ and $\OP p$ (corners 3 and 6)
 
-### Figure 6 description
+### Figure 5 description
 
 A square with the four corners labeled in clockwise order as
 
-1. All $x:p$
-1. No $x:p$
-1. Some $x:p$
-1. Some $x: \neg p$
+1. All $x:Px$
+1. No $x:Px$
+1. Some $x:Px$
+1. Some $x: \neg Px$
 
 Assuming the legend from figure 2 Implication lines connect corner 1 to corner 4 and corner 2 to corner 3. A Contraries line connects corners 1 and 2. A Subcontraries line connects corners 3 and 4. Contradictories lines connect corners 1 and 3 and also corners 2 and 4.
 
-### Figure 7 description
+### Figure 6 description
 
-Three boxes containg respectively the phrases:
+Three boxes containing respectively the phrases:
 
-1. All $x:p$
-1. Some $x: p$ & Some $x: \neg p$
-1. No $x: p$
+1. All $x:Px$
+1. Some $x: Px$ & Some $x: \neg Px$
+1. No $x: Px$
 
 The first and second are braced as “Some $x: p$”. The second and third are braced as “Some $x: \neg p$”.
 
-### Figure 8 description
+### Figure 7 description
 
 A diagram of six boxes in a row. All boxes have a blue dot at the bottom and $A^i$ below.
 
@@ -86,26 +82,15 @@ A diagram of six boxes in a row. All boxes have a blue dot at the bottom and $A^
 1. fifth box is labeled “$\OP p$:” and contains “Some $p$ and Some $\neg p$”
 1. sixth box is labeled “$\NO p$:” and contains “All $p$ or No $p$”
 
-### Figure 10 description
+### Figure 9 description
 
 A vertical bar with three vertical dots below it. The top of the bar is labelled $\OB p:$ and an arrow pointing to the top of the bar is labelled “all $p$-worlds here”. A brace encloses both the bar and the dots and is labelled “the $i$-ranked worlds (the higher the level, the better the worlds within it, relative to $i$)”.
 
-### Figure 11 description
-
-A diagram of two boxes in a row. All boxes have $R^i$ below.
-
-1. The first box has “NEC$p$;” above and “All $p$” inside.
-1. The second box has “POS$p$;” above and “Some $p$” inside.
-
-### Figure 12 description
-
-A diagram of one box which has “$d$: DEM” above and a blue dot labelled $j$ inside.
-
-### Figure 13 description
+### Figure 10 description
 
 Two overlapping blue boxes. In the intersection of the two boxes is a blue dot. Above both is “POS$d$: DEM”; below both is “$R^i$”.
 
-### Figure 14 description
+### Figure 11 description
 
 Six pairs of two overlapping blue boxes. Below each pair is “$R^i$”. Each pair also has a blue dot in the intersection of the two boxes.
 

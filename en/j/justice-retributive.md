@@ -7,8 +7,8 @@
 Retributive justice is best understood as the form of justice committed to the following three principles:
 
 1. that those who culpably commit certain kinds of wrongful acts, paradigmatically serious crimes, morally deserve to suffer proportionate punishment;
-2. that it is morally right or intrinsically good—without reference to any further goods that might arise—for some (legitimate) punisher to impose the punishment they deserve; and
-3. that punishment must not be imposed in the absence of desert or exceed what would be proportional to the wrongful action.
+1. that it is morally right or intrinsically good—without reference to any further goods that might arise—for some (legitimate) punisher to impose the punishment they deserve; and
+1. that punishment must not be imposed in the absence of desert or exceed what would be proportional to the wrongful action.
 
 While retributivism was for a long period of time disregarded as “a barbaric remnant of superstitious thought that more rational forms of society would sweep away” (Bennett 2014: 4446)[^bennett-2014], recent work on retributivism has gained much support in the philosophy of punishment, making retributivist views among the dominant candidates for a positive justification of punishment. Still, critics continue to voice the charges of barbarism (Tadros 2011)[^tadros-2011] and moral repugnancy (Scanlon 2008)[^scanlon-2008], and many features of retributivism—especially the notions of desert, proportionality, the normative status of suffering, and the ultimate justification for retribution—remain contested. Though theories of retributive justice have ancient and medieval roots, this entry focuses on contemporary conceptions of retributive justice.
 
@@ -338,7 +338,7 @@ Retributive justice remains a central, though contested, component of contempora
 
 ## Related Entries
 
-[blame](../b/blame.md) | [compatibilism](../c/compatibilism.md) | [desert](../d/desert.md) | [forgiveness](../f/forgiveness.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [justice](../j/justice.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [punishment, legal](../l/legal-punishment.md) [skepticism about moral responsibility](../s/skepticism-moral-responsibility.md)
+[blame](../b/blame.md) | [compatibilism](../c/compatibilism.md) | [desert](../d/desert.md) | [forgiveness](../f/forgiveness.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [justice](../j/justice.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [punishment, legal](../l/legal-punishment.md)
 
 [^aeschylus-2011]: Aeschylus, *The Oresteia*, in *The Complete Aeschylus*, Volume I, P. Burian and A. Shapiro (eds.), Oxford: Oxford University Press, 2011.
 

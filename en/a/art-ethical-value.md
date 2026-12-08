@@ -743,7 +743,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^ofili-1996]: Ofili, C., 1996, *The Holy Virgin Mary*, New York: The Museum of Modern Art.
 
-[^pappas-2020]: Pappas, N., 2020, “Plato’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), URL = [https://plato.stanford.edu/archives/spr2024/entries/plato-aesthetics/](../p/plato-aesthetics.md)>.
+[^pappas-2020]: Pappas, N., 2020, “Plato’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), URL = [<https://plato.stanford.edu/archives/spr2024/entries/plato-aesthetics/](../p/plato-aesthetics.md)>>.
 
 [^paris-2018]: Paris, P., 2018, “The ‘Moralism’ in Immoralism: A Critique of Immoralism in Aesthetics,” *The British Journal of Aesthetics*, 59(1): 13–33.
 

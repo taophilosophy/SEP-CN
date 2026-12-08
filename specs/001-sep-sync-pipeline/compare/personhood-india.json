@@ -1,0 +1,29 @@
+{
+  "slug": "personhood-india",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:18Z",
+  "new_snapshot": "script/tmp/compare-personhood-india.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Personhood in Classical Indian Philosophy First published Mon Jan 3, 2022 Selves and persons are often used as synonyms in contemporary philosophy, and sometime",
+      "zh_doc": "zh/p/personhood-india.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Personhood in Classical Indian Philosophy First published Mon Jan 3, 2022 Selves and persons are often used as synonyms in contemporary philosophy, and sometime",
+      "zh_doc": "zh/p/personhood-india.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

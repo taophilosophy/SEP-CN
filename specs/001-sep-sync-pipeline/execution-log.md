@@ -239,3 +239,13 @@ python tools/rebuild_dir.py check     # 断链/镜像覆盖核验
 * **实现**：task_ops reopen 增 `--upstream-sync`（四闸：显式声明＋reason 凭证＋blocked 拒＋pending/cleared/done 不适用；step 记 bypass 标记；无 flag 维持仅 done）；单测 16→18 锁行为。
 * **应用**：4 件 s2.5_checked（behaviorism/emotion-Christian-tradition/kant-leibniz/logic-provability）`reopen --upstream-sync --clear` → cleared 置空重译；派工单 A2 路径作废（ADR-0050 边界一已加修订注记）。done 5 件他会已按 0050 抢先 clear → cleared。
 * **验收**：test_task_ops 18/18；check_quotes 归零（我两份 ADR 直角引号改弯）；check_all 11 项全绿。
+
+## 2026-12-09（上游同步：目录＋全量 html；32 件真变更）
+
+* **目录**：快照 `20261208T214439Z-contents.html`，1,875 条／652 别名，added／removed／renamed／alias_changed 全空。
+* **抓取**：`sep fetch --all --no-convert --config B`，1,875 件，unchanged 1,831，真变更 32，良性重建 12，失败 0（172.8 s）。
+* **账本**：31 件 `cleared` 不迁移；`kokugaku-school`（done，仅 pubinfo 日期 2021-06-21→2026-11-25）机械对齐 zh 版本行与 `version_pin`，未清空译文。
+* **补丁**：P-004（aristotle-psychology 双点错链）因上游已修退役，INDEX 4 条，`check en-patches --strict` 绿。
+* **en**：32 件 `convert entry --write --normalize` 再生，33 个 md lint 0；12 件良性重建 en 从 HEAD 恢复并补回 `yuanwen` 账；`check fidelity --gate` 2,421／0。
+* **缺陷**：`fetch --all` 默认仍走 Python yuanwen（回退 ADR-0121 归一化，且转换 unchanged 件）；`fetch catalog` 丢 `items[].bundle`；`compare` supplement-only 不落变更文件；`normalize` 方括号内裸 URL 包裹（已修＋单测 `bare_url_in_brackets_untouched`）。
+* **证据**：`results/sync-2026-12-09.md`。

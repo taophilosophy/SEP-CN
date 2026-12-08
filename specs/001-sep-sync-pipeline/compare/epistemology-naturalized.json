@@ -1,0 +1,452 @@
+{
+  "slug": "epistemology-naturalized",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:16Z",
+  "new_snapshot": "script/tmp/compare-epistemology-naturalized.html",
+  "sections_changed": 11,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "Aca",
+      "title": "Academic Tools",
+      "excerpt": "How to cite this entry . Preview the PDF version of this entry at the Friends of the SEP Society . Look up topics and th",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Naturalism in Epistemology First published Fri Jan 8, 2016; substantive revision Mon Mar 16, 2020 Naturalism in epistemology, as elsewhere, has a long history. ",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Naturalism in Epistemology First published Fri Jan 8, 2016; substantive revision Fri Dec 4, 2026 Naturalism in epistemology, as elsewhere, has a long history. B",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "GenOri",
+      "title": "1. General Orientation",
+      "excerpt": "And so too for those who favor NE: Naturalists join in rejecting one or more of the above features of traditional (non-naturalistic) epistemology. But different",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "GenOri",
+      "title": "1. General Orientation",
+      "excerpt": "And so too for those who favor NE: Naturalists join in rejecting one or more of the above features of traditional (non-naturalistic) epistemology. But different",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "GenOri",
+      "title": "1. General Orientation",
+      "excerpt": "In his own work, Goldman (1999a; 1986; 2005: 403) has emphasized the methodological form or dimension of NE; and it is foremost in the work of others as well, i",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "GenOri",
+      "title": "1. General Orientation",
+      "excerpt": "In his own work, Goldman (1999a; 1986; 2005: 403) emphasizes the methodological form or dimension of NE; and it is foremost in the work of others as well, inclu",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "GenOri",
+      "title": "1. General Orientation",
+      "excerpt": "In general, then, if by &ldquo;psychologism&rdquo; we mean simply the view that psychology is of direct relevance to certain areas of philosophy&mdash;as oppose",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "GenOri",
+      "title": "1. General Orientation",
+      "excerpt": "In general, then, if by &ldquo;psychologism&rdquo; we mean simply the view that psychology is of direct relevance to certain areas of philosophy&mdash;as oppose",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "QuiEpiNat",
+      "title": "2. &ldquo;Epistemology Naturalized&rdquo;",
+      "excerpt": "(For similar ideas, see Kornblith 1994a and Dretske 1989. For a discussion of &ldquo;evolutionary epistemology&rdquo;, a specific avenue of study that treats bo",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "QuiEpiNat",
+      "title": "2. &ldquo;Epistemology Naturalized&rdquo;",
+      "excerpt": "(For similar ideas, see Kornblith 1994a and Dretske 1989. For a discussion of &ldquo;evolutionary epistemology&rdquo;, a specific avenue of study that treats bo",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "CriReaQui",
+      "title": "3. Critical Reactions to Quine",
+      "excerpt": "(5) So Quine does have an account of epistemic normativity after all, and thus a response to the normativity objection to (his version of) NE. And yet, one migh",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "CriReaQui",
+      "title": "3. Critical Reactions to Quine",
+      "excerpt": "(5) So Quine does have an account of epistemic normativity after all, and thus a response to the normativity objection to (his version of) NE. And yet, one migh",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "KorEpiThoEmp",
+      "title": "4. Epistemology as &ldquo;Thoroughly Empirical&rdquo;",
+      "excerpt": "There is debate, however, about the nature and status of instrumental reason, as well as about whether a reliance upon it should be acceptable to a naturalist. ",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "KorEpiThoEmp",
+      "title": "4. Epistemology as &ldquo;Thoroughly Empirical&rdquo;",
+      "excerpt": "There is debate, however, about the nature and status of instrumental reason, as well as about whether a reliance upon it should be acceptable to a naturalist. ",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "KorEpiThoEmp",
+      "title": "4. Epistemology as &ldquo;Thoroughly Empirical&rdquo;",
+      "excerpt": "Obviously, there is to be no fast and easy resolution of this debate&mdash;not least because the nature of status of the a priori , as well as what is required ",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "KorEpiThoEmp",
+      "title": "4. Epistemology as &ldquo;Thoroughly Empirical&rdquo;",
+      "excerpt": "Obviously, there is to be no fast and easy resolution of this debate&mdash;not least because the nature of status of the a priori , as well as what is required ",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "In more recent work (Goldman 1999a, 2005, 2007; Goldman &amp; Pust 1998), however, Goldman has suggested that the conceptual work characteristic of epistemologi",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "In more recent work (Goldman 1999a, 2005, 2007; Goldman &amp; Pust 1998), however, Goldman suggests that the conceptual work characteristic of epistemological t",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "Hence the significance of certain results claimed to have been obtained within &ldquo;experimental philosophy&rdquo; (x-phi), itself a recent movement within na",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "about the reflective epistemic judgments of a group of idiosyncratic, non-representative people who have been trained to use highly specialized epistemic concep",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "Hence the significance of certain results claimed to have been obtained within &ldquo;experimental philosophy&rdquo; (x-phi), itself a recent movement within na",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "about the reflective epistemic judgments of a group of idiosyncratic, non-representative people who have been trained to use highly specialized epistemic concep",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "However, those studies have been challenged. For instance, Sosa 2005, Goldman 2010, and Williamson 2013 raise concerns about the interpretation and significance",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "GolModNat",
+      "title": "5. A Moderate Naturalism",
+      "excerpt": "However, those studies have been challenged. For instance, Sosa 2005, Goldman 2010, and Williamson 2013 raise concerns about the interpretation and significance",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "In addition to such positions with regard to specific epistemic matters, there are other regions of epistemology in which NE figures prominently. This final sec",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "As we have seen, NE is motivated by a variety of concerns about the methods and ideals of TE&mdash;for instance, a reliance upon the a priori , an apsychologica",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "Social epistemology (SE) is a large and diverse area of research aimed at countering the individualism of TE by studying epistemic phenomena from a properly soc",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "As the reference to Longino in the previous (sub)section suggests, there is a continuity between the issues and concerns addressed within SE and those addressed",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "In addition to such positions with regard to specific epistemic matters, there are other regions of epistemology in which NE figures prominently. This final sec",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "As we have seen, NE is motivated by a variety of concerns about the methods and ideals of TE&mdash;for instance, a reliance upon the a priori , an apsychologica",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "Social epistemology (SE) is a large and diverse area of research which counters the individualism of TE by studying epistemic phenomena from a properly social p",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "Just as with NE, different specific theories and theorists within SE maintain closer or more distant relations to TE. Some social epistemologists maintain a vie",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "As the reference to Longino in the previous (sub)section suggests, there is a continuity between the issues and concerns addressed within SE and those addressed",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "6.1 Social epistemology 6.2 Feminist epistemology 6.3 Rationality debates",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "NE has also figured prominently in debates within the philosophy of mathematics. Inspired by the same type of naturalistic spirit evident in much epistemology o",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "As against such views, Benacerraf (1973) has argued that it is far from clear how mathematical platonism can be reconciled with &ldquo;a reasonable epistemology",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "A number of responses to &lsquo;the Benacerraf problem&rsquo; have been suggested. Maddy (1992) raises concerns about the effectiveness of indispensability argu",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "Meanwhile, several authors have suggested that, epistemologically, the best defense for a Platonist mathematics involves a plenitude principle &ndash; a princip",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "Other conceptions of mathematical knowledge and its objects, and other responses to the challenge posed by Benacerraf, have been proposed. These vary in how fri",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "OthTopApp",
+      "title": "6. Other Topics and Approaches",
+      "excerpt": "6.1 Social epistemology 6.2 Feminist epistemology 6.3 Rationality debates 6.4 Mathematical knowledge",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Bib",
+      "title": "Bibliography",
+      "excerpt": "Alexander, Joshua, Ronald Mallon, and Jonathan M. Weinberg, 2010, &ldquo;Accentuate the Negative&rdquo;, Review of Philosophy and Psychology , 1(2): 297&ndash;3",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "Bib",
+      "title": "Bibliography",
+      "excerpt": "Alexander, Joshua, Ronald Mallon, and Jonathan M. Weinberg, 2010, &ldquo;Accentuate the Negative&rdquo;, Review of Philosophy and Psychology , 1(2): 297&ndash;3",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Oth",
+      "title": "Other Internet Resources",
+      "excerpt": "Feldman, Richard, &ldquo;Epistemology Naturalized,&rdquo; Stanford Encyclopedia of Philosophy (Fall 2012 Edition), Edward N. Zalta (ed.), URL = &lt; https://pla",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "Oth",
+      "title": "Other Internet Resources",
+      "excerpt": "Feldman, Richard, &ldquo;Epistemology Naturalized,&rdquo; Stanford Encyclopedia of Philosophy (Fall 2012 Edition), Edward N. Zalta (ed.), URL = &lt; https://pla",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Rel",
+      "title": "Related Entries",
+      "excerpt": "analytic/synthetic distinction | a priori justification and knowledge | epistemology: evolutionary | epistemology: social | feminist philosophy, interventions: ",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "Rel",
+      "title": "Related Entries",
+      "excerpt": "The author thanks an anonymous referee, Alvin Goldman, Hilary Kornblith, Joshua Knobe, and Elena Holmgren for helpful comments, suggestions, and general discuss",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "Rel",
+      "title": "Related Entries",
+      "excerpt": "analytic/synthetic distinction | a priori justification and knowledge | epistemology: evolutionary | epistemology: social | experimental philosophy | feminist p",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "Rel",
+      "title": "Related Entries",
+      "excerpt": "The author thanks anonymous referees on various versions, Hilary Kornblith, Joshua Knobe, and Elena Holmgren for helpful comments, suggestions, and general disc",
+      "zh_doc": "zh/e/epistemology-naturalized.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

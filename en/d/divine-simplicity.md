@@ -130,7 +130,7 @@ The above argument against DDS requires the assumption that if *x* is perfectly 
 
 At first glance, this may appear to be a senseless suggestion. Power is an attribute that admits of degrees. Perfect power is therefore quite naturally viewed as the maximal degree of power. So viewed, perfect power is generically identical with any submaximal degree of power. According to Miller, however, there is an important distinction between a limit simpliciter and a limit case. A limit simpliciter differs merely in degree from that of which it is the limit simpliciter, whereas a limit case differs absolutely from that of which it is the limit case. Thus the limit simpliciter of an *F* is an *F*, while the limit case of an *F* is not an *F*. What Miller argues is that the divine perfections are limit cases, not limits simpliciter, of such properties as power and knowledge. As such, they have nothing generically in common with the corresponding attributes in creatures.
 
-To appreciate the limit simpliciter/limit case distinction, consider the speed of moving bodies. It has an upper limit, the speed of light. This is a limit simpliciter. But the lower limit, namely the speed 0 km/sec, is a limit case and not a limit simpliciter. Whereas the upper limit simpliciter is a speed, the lower limit case is not a speed. A particle moving at 0 km/sec is not moving. For a second example, consider the series: 3-place predicable, 2-place predicable, 1-place predicable. Since a predicable (e.g., “___ is wise”) must have at least one place to be a predicable, a 1-place predicable is a limit *simpliciter* of the ordered series of predicables. Although talk of zero-place predicables comes naturally, as when we speak of a proposition as a zero-place predicable, a zero-place predicable is no more a predicable than negative growth is growth. “Zero-place” is an alienans adjective like “negative” in “negative growth.” So a zero-place predicable is not a limit simpliciter of the series in question, but a limit *case* of this series: it is not a member of the series of which it is the limit case. It nevertheless stands in some relation to the members of the series inasmuch as they and the way they are ordered *point* to the limit case (Miller 1996, p. 8)[^miller-1996].
+To appreciate the limit simpliciter/limit case distinction, consider the speed of moving bodies. It has an upper limit, the speed of light. This is a limit simpliciter. But the lower limit, namely the speed 0 km/sec, is a limit case and not a limit simpliciter. Whereas the upper limit simpliciter is a speed, the lower limit case is not a speed. A particle moving at 0 km/sec is not moving. For a second example, consider the series: 3-place predicable, 2-place predicable, 1-place predicable. Since a predicable (e.g., “\_\_\_ is wise”) must have at least one place to be a predicable, a 1-place predicable is a limit *simpliciter* of the ordered series of predicables. Although talk of zero-place predicables comes naturally, as when we speak of a proposition as a zero-place predicable, a zero-place predicable is no more a predicable than negative growth is growth. “Zero-place” is an alienans adjective like “negative” in “negative growth.” So a zero-place predicable is not a limit simpliciter of the series in question, but a limit *case* of this series: it is not a member of the series of which it is the limit case. It nevertheless stands in some relation to the members of the series inasmuch as they and the way they are ordered *point* to the limit case (Miller 1996, p. 8)[^miller-1996].
 
 The idea, then, is that God’s power is not the maximum, or limit simpliciter, of an ordered series of instances of power, but the limit *case* of power. This implies that God’s power is not an instance of power any more than a zero-place predicable is a predicable. No doubt this will surprise the perfect-being theologians, but, in mitigation, it can be said that God’s power, though not an instance of power, is that to which the ordered series of power-instances *points*, and is therefore something to which the members of that series stand in a definite relation.
 
@@ -203,10 +203,10 @@ Consider the mental state God is in when he knows that Tom freely files his tax 
 The problem is expressible as an aporetic pentad:
 
 1. Every free agent is a libertarianly-free (*L*-free) agent.
-2. God is ontologically simple (where simplicity is an entailment of aseity and vice versa): there is nothing intrinsic to God that is distinct from God.
-3. There are contingent items of divine all-knowledge that do not (wholly) depend on divine creation, but do (partially) depend on creaturely freedom.
-4. Necessarily, if God knows some truth *t*, then (i) there an item intrinsic to God such as a mental act or a belief state (ii) whereby God knows t.
-5. God exists necessarily.
+1. God is ontologically simple (where simplicity is an entailment of aseity and vice versa): there is nothing intrinsic to God that is distinct from God.
+1. There are contingent items of divine all-knowledge that do not (wholly) depend on divine creation, but do (partially) depend on creaturely freedom.
+1. Necessarily, if God knows some truth *t*, then (i) there an item intrinsic to God such as a mental act or a belief state (ii) whereby God knows t.
+1. God exists necessarily.
 
 Each limb of the above pentad has a strong, though not irresistible, claim on a classical theist’s acceptance. As for (1), if God is *L*-free, as he must be on classical theism, then it is reasonable to maintain that every free agent is *L*-free. For if ‘could have done otherwise’ is an essential ingredient in the analysis of ‘Agent A freely performs action *X*,’ then it is highly plausible to maintain that this is so whether the agent is God or Socrates. Otherwise, ‘free’ will means something different in the two cases. Furthermore, if man is made in the image and likeness of God, then it is surely arguable if not obvious that part of what this means is that man is a spiritual being who is libertarianly free just as God is. If a man is a deterministic system, then one wonders in what sense man is in the image of God.
 
@@ -251,9 +251,9 @@ The assumption thus far is that the MCA is a (genuine) problem for classical the
 (0) Reject theism. One might argue as follows.
 
 1. Nothing could count as God that is not simple.
-2. Divine simplicity is logically contradictory.
-3. Whatever is logically contradictory cannot exist.
-4. Therefore, God does not exist.
+1. Divine simplicity is logically contradictory.
+1. Whatever is logically contradictory cannot exist.
+1. Therefore, God does not exist.
 
 Solution by dissolution.
 
@@ -285,7 +285,7 @@ And so the Islamic Neoplatonist *accepts* the modal collapse that most Christian
 
 ### 7.4 Concluding Aporetic Postscript
 
-None of the above responses to the modal collapse objection to divine simplicity is without problems. And so it is fitting that we end on an aporetic note. If there is a way beyond the impasse it will have to involve a deeper dive into the metaphysics of divine action in its relation to the metaphysics of modality. How are to to understand divine creation? Does God create out of nothing? Out of himself? Out of pre-given possibilities? The MCA’s main value is as a concrete point of entry into this constellation of difficult questions.
+None of the above responses to the modal collapse objection to divine simplicity is without problems. And so it is fitting that we end on an aporetic note. If there is a way beyond the impasse it will have to involve a deeper dive into the metaphysics of divine action in its relation to the metaphysics of modality. How are we to understand divine creation? Does God create out of nothing? Out of himself? Out of pre-given possibilities? The MCA’s main value is as a concrete point of entry into this constellation of difficult questions.
 
 What holds for MCA holds also for all the problems surrounding DDS detailed above. This final subsection therefore serves as a fitting conclusion to the entire entry.
 

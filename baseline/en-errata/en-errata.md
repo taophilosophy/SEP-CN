@@ -608,7 +608,9 @@
 
 | slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| aristotle-psychology | notes.html `note-1` 回链 | `<a href="index..html#ref-1">1.</a>` | ③（链接目标多一个点号） | `<a href="index.html#ref-1">1.</a>`（同页脚注回链） | 转换层补丁 P-004 修正；译文无影响（页内链接不落 md） | `git apply --check` 通过、`en_integrity --all` 缺件消失（2026-11-25） |
+| aristotle-psychology | notes.html `note-1` 回链 | `<a href="index..html#ref-1">1.</a>` | ③（链接目标多一个点号） | `<a href="index.html#ref-1">1.</a>`（同页脚注回链） | 转换层补丁 P-004 修正；译文无影响（页内链接不落 md） | `git apply --check` 通过、`en_integrity --all` 缺件消失（2026-11-25）；上游 2026-11-25 修订已修正该错链，P-004 于 2026-12-09 退役 |
+
+2026-12-09 上游同步：新 `html/aristotle-psychology/notes.html` 已是 `index.html`，P-004 命中 0；按补丁池程序删正本并重生成 INDEX，本条转为“上游已修”记录。
 | augustine | 书目 Translations 节内 `<li>\n\n<h4>Spanish</h4> </li>`（2792 行） | ③（节标题误嵌在空列表项里，破坏 English/French/German/Italian 四节同构） | 节标题应在 `</ul>` 之后与兄弟节同级（`<h4>Spanish</h4>` 顶格） | 转换层补丁 P-005 修正（格式层；en/ 冻结照录）；无需译注 | 2026-11-25 B3.2 缺口探针文字流定位＋同节四节同构比对（`gap-probe-postbatch.json`）；2026-11-26 P-005 命中 1、账与转换同视图后 B3.2 gap→pool |
 
 ## 十三、2026-11-27 组 A T130 新发现（habermas；用户批准入表）

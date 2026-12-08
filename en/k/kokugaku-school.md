@@ -1,6 +1,6 @@
 # The Kokugaku (Native Japan Studies) School
 
-**First published Fri Nov 16, 2018; substantive revision Mon Jun 21, 2021**
+**First published Fri Nov 16, 2018; substantive revision Wed Nov 25, 2026**
 
 *Fujiwara, Gideon, Nosco, Peter*
 
@@ -96,13 +96,13 @@ All one can know with certainty, according to Norinaga, is what is recorded in t
 
 For Norinaga, the native Japanese Heart (*mikunigokoro*) is damaged in every generation by contaminating exposure to Chinese moralism as represented especially by Confucianism; in its place an inferior Chinese Heart takes shape with the same deleterious effects in Japan as what Norinaga claimed one could observe in Chinese history. As he expressed this in verse:
 
-<table> <tr> <td>Though he may think himself</td> <td> Karagokoro</td></tr> <tr> <td>Rid of the Chinese heart</td> <td> nashi to omoedo</td></tr> <tr> <td>The heart of a man</td> <td> fumira yomu</td></tr> <tr> <td>Who reads Chinese</td> <td> hito no kokoro wa</td></tr> <tr> <td>Is still Chinese</td> <td> nao zo Kara naru. </td></tr> <tr> <td style="text-align:right" colspan="2">(adapted from Muraoka 1964: 148)</td></tr> </table>
+<table> <tbody> <tr> <td>Though he may think himself</td> <td>Karagokoro</td> </tr> <tr> <td>Rid of the Chinese heart</td> <td>nashi to omoedo</td> </tr> <tr> <td>The heart of a man</td> <td>fumira yomu</td> </tr> <tr> <td>Who reads Chinese</td> <td>hito no kokoro wa</td> </tr> <tr> <td>Is still Chinese</td> <td>nao zo Kara naru.</td> </tr> <tr> <td colspan="2" style="text-align:right">(adapted from Muraoka 1964: 148)</td> </tr> </tbody> </table>
 
 The way to purify and reanimate one’s Japanese Heart was not through the medium of an ancient text like *Man’yōshū*, but rather through exorcising Chinese contamination through the mediation of the *kami*.
 
 Toward the end of his life Norinaga composed a liturgy for personal morning worship, which was his way of elevating his thoughts on Japan’s native ancient Way into something approaching a contemporary religion. If Norinaga was constrained in this regard, however, it was by *Kojiki* itself, which depicted life after death as an uninviting eternity in the depraved and polluted nether world called Yomi. As he expressed this in verse:
 
-<table> <tr> <td>Polluted Yomi</td> <td> Kitanakuni</td></tr> <tr> <td>Bourne of darkness&mdash;</td> <td> yomi no kunibe</td></tr> <tr> <td>How dirty and disgusting!</td> <td> inashikome</td></tr> <tr> <td>I want to stay in this world</td> <td> chi yo toko to wa ni</td></tr> <tr> <td>A thousand ages evermore!</td> <td> kono yonomogamo. </td></tr> <tr> <td style="text-align:right" colspan="2">(adapted from Muraoka 1964: 151)</td></tr> </table>
+<table> <tbody> <tr> <td>Polluted Yomi</td> <td>Kitanakuni</td> </tr> <tr> <td>Bourne of darkness&mdash;</td> <td>yomi no kunibe</td> </tr> <tr> <td>How dirty and disgusting!</td> <td>inashikome</td> </tr> <tr> <td>I want to stay in this world</td> <td>chi yo toko to wa ni</td> </tr> <tr> <td>A thousand ages evermore!</td> <td>kono yonomogamo.</td> </tr> <tr> <td colspan="2" style="text-align:right">(adapted from Muraoka 1964: 151)</td> </tr> </tbody> </table>
 
 It is perhaps unsurprising that after Norinaga’s death the orientation of his school inclined toward the literary. There were no major texts from Japan’s ancient past that required deciphering, and the linguistic challenges to such enquiries were prohibitively difficult for Kokugaku to reach a broader audience. The mantle to the more religious side of his Kokugaku was, in turn, claimed by a student whom Norinaga never met.
 
@@ -115,6 +115,8 @@ Hirata Atsutane hailed from Japan’s northeast and moved to Edo in 1795 at age 
 Atsutane championed the pleasures of the here-and-now—good food and wine, love and sexual passion—even querying why some long for the afterlife when the present is so blissful. Like Kamo no Mabuchi and Motoori Norinaga, Atsutane’s Kokugaku included the belief that persons in Japan are endowed as a birthright with True Hearts (*magokoro*) that make possible spontaneous conformity to the Way of the *kami* and restoration of an ancient social perfection in the present. Through prayer to specific deities, one could “learn from the kami” (*kaminarai*) in a manner that did not even require literacy.
 
 Regarding the ancient past, Atsutane made a number of claims that went well beyond the near-paradisiac constructions of Kamo no Mabuchi and Motoori Norinaga, including perfect health (and ironic invention of the presumably unneeded Way of Medicine); an ancient native script prior to the incorporation of Chinese characters; population in ancient times by a race of Japanese giants; and the argument that the rest of the world was fashioned from inferior materials leftover after the pristine creation of Japan. At their worst these expressions of superiority became unsavory racialized critiques of Others who now included Europeans.
+
+Atsutane’s worldview was also informed by his awareness of foreign threats encroaching upon state security combined with his desire to protect Japan. He explains that his *White Waves of the Kuriles* (*Chishima no shiranami*) of 1813 “resulted from the commotion caused last year, when the Russians unexpectedly arrived in Ezo” (from *Chishima no shiranami*, SHAZ: supp. 5:1). This compilation of official documents records the 1806 and 1807 Russian incursion to the northern island that caused panic, as well as other incidents including the English vessel Phaeton entering Nagasaki harbor by force in 1808. Atsutane’s study of the West included his study of Russian language, geography, and history.
 
 Atsutane endeavored to recast Motoori Norinaga’s gloomy assessment of what befalls humans when their earthly bodies perish. Where Norinaga followed *Kojiki* in presuming Yomi as the soul’s final resting spot, Atsutane taught that humans all become *kami* who proceed to a concealed world that in its essential aspects resembles the revealed world of the living. Atsutane took this eschatology a step further by extrapolating implications for the polity.
 
@@ -134,9 +136,7 @@ This, in turn, had implications for the polity, since in the revealed world one 
 
 In his concern with eschatology, fertility, the affective realm, the supernatural and cosmology, Atsutane moved Kokugaku in distinctively religious directions, and by jettisoning the arduous philological exegesis of forebears like Kamo no Mabuchi and Motoori Norinaga, Atsutane made the nativist spirituality of Kokugaku immeasurably more accessible, with a special appeal directed toward the farmers who comprised some 80% of the population during his lifetime.
 
-### 4.2 *Kokugaku* in the *Kuni* (Provinces)
-
-#### Miyahiro Sadao (1797–1858)
+### 4.2 *Kokugaku* in the *Kuni* (Provinces): Miyahiro Sadao (1797–1858)
 
 The Hirata academy had attracted over 500 disciples during Atsutane’s lifetime and over 4,200 total disciples by the early years of the Meiji period including posthumous disciples who had joined after the master’s death in 1843. One of the major centers of Hirata disciples was in Shimōsa province of today’s northern Chiba and Ibaraki prefectures, whose registrants numbered over 200 by the time of the Meiji Restoration. Members of the Hirata family visited Shimōsa—Atsutane gave lectures, while adopted son and administrator of the academy, Hirata Kanetane (1799–1880), raised funds for publishing.
 
@@ -162,27 +162,23 @@ Sadao asserts his thesis,
 
 He advocates appointing people attuned to the Way and virtue as teachers to instruct local lords (*myōshu*) and terakoya school teachers on proper education, so they can then instruct the people—men and women, young and old. Thus, he hoped that many would return to the “simplicity” of the ancient peoples as described by Atsutane, live by the Way, and respond to the heavenly and earthly *kishin* spirits. This would then result in stability of the state, no calamity, population growth, increase in riches, development of lands, and robust security. This would result in Japan being a prosperous imperial country. Sadao asserts that Imperial Japan would be invincible in the world and subjugate barbarian nations, as it added to its own riches.
 
-### 4.3 Female *Kokugakusha*
-
-#### Matsuo Taseko (1811–1894)
+### 4.3 Female *Kokugakusha*: Matsuo Taseko (1811–1894)
 
 Shinano province of present-day Nagano prefecture was home to another major agricultural community of Hirata disciples which totaled over 630 members. This group featured one of only twenty-nine female disciples who registered with the national academy. Matsuo Taseko (1811–1894) was a peasant woman of the Ina Valley who worked in farming and sericulture. She was remarkably well educated in the Japanese classics and poetic tradition and composed *waka* poetry. Through her travels and interactions with important political men, Taseko participated in significant events of the late Tokugawa period and Meiji Restoration. Following the arrival of U.S. Commodore Matthew C. Perry’s “Black Ships” and the “opening” of Japan’s ports to Western vessels, Taseko travelled to Edo in 1855 where she interacted with the Daimyo of the Takasu domain, Matsudaira Yoshitatsu (1824–83), with whom she probably discussed poetry and politics. While in Kyoto for six months from 1862 to 1863, Taseko conversed with prolific Tsuwano domain nativist Fukuba Bisei (1831–1907) and Hirata Kanetane, and even played a part in delivering a copy of Atsutane’s *Lectures on Ancient History* (*Koshiden*) to Lord Sanjō. In her second visit to Kyoto in 1868, Taseko used her connections and influence to help *samurai* establish credentials as imperial loyal subjects, and she eventually gained a position in the household of court noble and Meiji leader, Lord Iwakura Tomomi (1825–83).
 
 It was through her *waka* poetry that Taseko voiced her loyalty to the imperial court and the cause of the Imperial Restoration. She expressed her ardent patriotism in verses like the following:
 
-<table> <tr> <td>Even though I am not worthy to be counted</td> <td> Sono michi ni </td></tr> <tr> <td>among the mighty warriors</td> <td> idete tsukauru </td></tr> <tr> <td>who go out to serve</td> <td> mononofu no </td></tr> <tr> <td>on that way</td> <td> kasunarazu tomo </td></tr> <tr> <td>graced with</td> <td> o-nakata no </td></tr> <tr> <td>the departed souls</td> <td> kami no mitama wo </td></tr> <tr> <td>of the imperial ancestors</td> <td> tamawarite </td></tr> <tr> <td>I shout bravely </td> <td>Yamato kokoro wo </td></tr> <tr> <td>to enflame</td> <td> furi okoshi </td></tr> <tr> <td>true Japanese hearts.</td> <td> isami takebite </td></tr> <tr> <td style="text-align:right" colspan="2"> (quoted in Walthall 1998: 229)[^walthall-1998]</td></tr> </table>
+<table> <tbody> <tr> <td>Even though I am not worthy to be counted</td> <td>Sono michi ni</td> </tr> <tr> <td>among the mighty warriors</td> <td>idete tsukauru</td> </tr> <tr> <td>who go out to serve</td> <td>mononofu no</td> </tr> <tr> <td>on that way</td> <td>kasunarazu tomo</td> </tr> <tr> <td>graced with</td> <td>o-nakata no</td> </tr> <tr> <td>the departed souls</td> <td>kami no mitama wo</td> </tr> <tr> <td>of the imperial ancestors</td> <td>tamawarite</td> </tr> <tr> <td>I shout bravely</td> <td>Yamato kokoro wo</td> </tr> <tr> <td>to enflame</td> <td>furi okoshi</td> </tr> <tr> <td>true Japanese hearts.</td> <td>isami takebite</td> </tr> <tr> <td colspan="2" style="text-align:right">(quoted in Walthall 1998: 229)[^walthall-1998]</td> </tr> </tbody> </table>
 
 Like many of Taseko’s verses, this poem expresses her reverence for soldiers who served the imperial court, even to the point of death. She evokes the memory of such figures like the samurai general Kusunoki Masashige (1294–1336) who in loyal support of Emperor Go-Daigo led his outnumbered army against the forces of Ashikaga Takauji at the Battle of Minatogawa in 1336. There Masashige faced defeat and committed ritual suicide. Taseko joined a growing number of imperial loyalists in the late-Tokugawa years including fellow Hirata disciples. In other verses, she lamented the sale of silk to foreign countries, complaining that she would rather reject quick profits from foreign trade than sell silk to “barbarians”.
 
 As a poet who was well travelled and interacted with important daimyo leaders and courtiers, Taseko expressed her admiration for men who devoted themselves to the cause of imperial loyalism, while lamenting that she was held back because she was a woman:
 
-<table> <tr> <td>How awful </td> <td> Masurao no </td></tr> <tr> <td>to have the ardent heart </td> <td> kokorobayare to </td></tr> <tr> <td>of a manly man </td> <td> taoyame no </td></tr> <tr> <td>and the useless body </td> <td> kai naki mi koso </td></tr> <tr> <td>of a weak woman. </td> <td> kanashi kari keri</td></tr> <tr> <td style="text-align:right" colspan="2"> (quoted in Walthall 1998: 231)[^walthall-1998]</td></tr> </table>
+<table> <tbody> <tr> <td>How awful</td> <td>Masurao no</td> </tr> <tr> <td>to have the ardent heart</td> <td>kokorobayare to</td> </tr> <tr> <td>of a manly man</td> <td>taoyame no</td> </tr> <tr> <td>and the useless body</td> <td>kai naki mi koso</td> </tr> <tr> <td>of a weak woman.</td> <td>kanashi kari keri</td> </tr> <tr> <td colspan="2" style="text-align:right">(quoted in Walthall 1998: 231)[^walthall-1998]</td> </tr> </tbody> </table>
 
 The Hirata academy was not known for recruiting women or actively welcoming them into the school, and their percentage of female followers was significantly less than in the schools of Kamo no Mabuchi and Motoori Norinaga. Regardless, Taseko’s actions demonstrate her role in the events of the Restoration, as well as highlight the opportunities which the Hirata academy provided her to interact with notable political figures and to have her voice heard by them and her fellow Kokugaku students.
 
-### 4.4 Hirata Disciples in the Northeast
-
-#### Hirao Rosen (1808–1880) and Tsuruya Ariyo (1808–1871)
+### 4.4 Hirata Disciples in the Northeast: Hirao Rosen (1808–1880) and Tsuruya Ariyo (1808–1871)
 
 Situated at the northern edge of Honshū were the Tsugaru group of Hirata disciples living in Hirosaki castle town of Hirosaki (or Tsugaru) domain. They were among the enthusiastic followers of Atsutane’s teachings on spirits and the spirit world of *kakuriyo* or *yūmeikai*. Of the eighteen students who registered with the academy from Hirosaki, group leader and merchant-class poet Tsuruya Ariyo (1808–71), along with classmate and friend Hirao Rosen (1808–80), a merchant-class painter and scholar, were especially interested in the realm of spirits that affect the visible world of human beings.
 
@@ -194,15 +190,13 @@ In *New Treatise on the Spirit Realm*, Rosen attributes sightings of the decease
 
 Likewise, Ariyo relies on Atsutane’s theories of the invisible other world to explain how human lives and the local land are governed by spirits. Ariyo’s *waka* poems express reverence for the deities of the Japanese tradition who protect and rule over Mount Iwaki and the surrounding terrain. He asserts the reality of their spirit realm in the following verses:
 
-<table> <tr> <td>Though invisible </td> <td> Tadabito no </td></tr> <tr> <td>to the eye of common people, </td> <td> me ni wa mienedo </td></tr> <tr> <td>how can one doubt </td> <td> Iwaki ne no </td></tr> <tr> <td>the spirit realm of gods </td> <td> kami no y&#363;fu wo </td></tr> <tr> <td>of the Iwaki peaks? </td> <td> utagau beshi ya</td></tr> <tr> <td style="text-align:right" colspan="2"> (from <em>Iwaki san sanbyaku shu</em>, quoted in Fujiwara 2021: 159)[^fujiwara-2021]</td></tr> </table>
+<table> <tbody> <tr> <td>Though invisible</td> <td>Tadabito no</td> </tr> <tr> <td>to the eye of common people,</td> <td>me ni wa mienedo</td> </tr> <tr> <td>how can one doubt</td> <td>Iwaki ne no</td> </tr> <tr> <td>the spirit realm of gods</td> <td>kami no y&#363;fu wo</td> </tr> <tr> <td>of the Iwaki peaks?</td> <td>utagau beshi ya</td> </tr> <tr> <td colspan="2" style="text-align:right">(from <em>Iwaki san sanbyaku shu</em>, quoted in Fujiwara 2021: 159)[^fujiwara-2021]</td> </tr> </tbody> </table>
 
 In his seminal treatise, *Enjoyment Visible and Invisible* or *Ken’yū rakuron*, completed in 1867, Ariyo argues that these deities should be revered, worshiped, and served not only during one’s lifetime, but even after death when people become spirits dwelling in the otherworld. Ariyo encourages people to live life with a positive outlook and to embrace enjoyment both while on earth and also in the afterlife.
 
 As Rosen and Ariyo continued their inquiry into spirits and the spirit realm, the Meiji Restoration was proclaimed. As a result, their domain of Hirosaki faced political turmoil and was forced to take a stance in the Boshin War of 1868 to 1869. A fellow Hirata disciple and domainal samurai fought and died for the emperor’s army. Shinto priests of their circle conducted a funerary ritual to “call back” and venerate the spirits of these fallen soldiers. In the early years of the Meiji period, members of the Tsugaru Group variously celebrated the Restoration of Imperial rule, carried out religious reforms of the state, continued *kokugaku* studies, and struggled with the rapid changes of a modern society.
 
-### 4.5 Kokugaku and the Meiji Restoration
-
-#### Yano Gendō or Harumichi (1823–1887)
+### 4.5 Kokugaku and the Meiji Restoration: Yano Gendō or Harumichi (1823–1887)
 
 The Meiji Restoration’s reinstatement of imperial rule inspired many of Atsutane’s disciples who dreamed of a new “dawn” in the early years of the Meiji period. One such individual was Yano Harumichi or Gendō (1823–1887) who worked with like-minded Kokugaku scholars, Shinto priests, and educators in reviving ancient institutions and rites as an essential part of modern society. Harumichi was a retainer of Ōzu domain. After moving to Edo, he studied at Shōheikō academy and enrolled as a posthumous disciple of Hirata Atsutane. He served as an instructor to the Shirakawa family from 1863 and became the academic head of the Yoshida Shinto school in 1867. During the Restoration and the revival of imperial rule, Harumichi worked with Iwakura Tomomi, Tamamatsu Misao, and others in government planning and issuing memoranda. During the Meiji years he served in the Council of Divinity (*Jingikan*) to research genealogies at the Imperial Household Ministry.
 
@@ -212,15 +206,15 @@ Harumichi presents various proposals for the new Meiji government including the 
 
 Although Harumichi asserted lofty ideals for the Restoration at the outset, by the early years of Meiji, the state leaders increasingly adopted Western ideas and institutions. Furthermore, the efforts of radical members of the Hirata faction were suppressed and after a few years the National University was closed. In disappointment, Harumichi composed the following poem:
 
-<table> <tr> <td>My assumption</td> <td> Kashiwara no </td></tr> <tr> <td>that we were returning</td> <td> miyo ni kaeru to </td></tr> <tr> <td>to the divine age of Kashiwara</td> <td> omoishi wa </td></tr> <tr> <td>has become nothing more than</td> <td> aranu yume nite </td></tr> <tr> <td>the impossible dream. </td> <td>arikeru mono wo</td></tr> <tr> <td style="text-align:right" colspan="2"> (quoted in Walthall 1998: 301)[^walthall-1998]</td></tr> </table>
+<table> <tbody> <tr> <td>My assumption</td> <td>Kashiwara no</td> </tr> <tr> <td>that we were returning</td> <td>miyo ni kaeru to</td> </tr> <tr> <td>to the divine age of Kashiwara</td> <td>omoishi wa</td> </tr> <tr> <td>has become nothing more than</td> <td>aranu yume nite</td> </tr> <tr> <td>the impossible dream.</td> <td>arikeru mono wo</td> </tr> <tr> <td colspan="2" style="text-align:right">(quoted in Walthall 1998: 301)[^walthall-1998]</td> </tr> </tbody> </table>
 
 Harumichi lamented that the dream of resurrecting the ideal ancient society of the seventh century shaped exclusively by Shinto and Kokugaku doctrine would not be realized. Harumichi’s sentiment was shared by many others in the Hirata school.
 
 ## 5. Meiji Period (1868–1912) Kokugaku
 
-### Ōkuni Takamasa (1792–1871) and Fukuba Bisei (1831–1907)
+### 5.1 Ōkuni Takamasa (1792–1871)
 
-Ōkuni Takamasa (1792–1871) and Fukuba Bisei (1831–1907) were samurai of Tsuwano domain, and both studied at the domanial school Yōrōkan. Takamasa learned Kokugaku from Hirata Atsutane and Murata Harukado, and studied for a time at Shōheikō Academy in Edo. In 1853, U.S. Commodore Perry led a fleet of four “Black Ships” to the bay of Edo, which led to the Tokugawa bakufu signing treaties which opened Japanese ports to Western powers. Facing the challenges of domestic politics and encroaching Western powers, Takamasa noted that the Kokugaku of the Motoori school which focused on “ancient matters” and literary texts, and that of Atsutane which concerned itself with the spirit realm of “*yumei*” or “*kakuriyo*” were insufficient to respond to foreigners. Takamasa renamed his version of Kokugaku “*hongaku*” or “*mototsu manabi*”, the “essential learning”, based on “*honkyō*” or the “essential teachings” which he quoted from the *Kojiki*. In his *Hongaku kyoyō*, completed in 1855, Takamasa outlines the goal of his “*hongaku*” scholarship:
+Ōkuni Takamasa (1792–1871) was a samurai of Tsuwano domain and studied at the domanial school Yōrōkan. Takamasa learned Kokugaku from Hirata Atsutane and Murata Harukado, and studied for a time at Shōheikō Academy in Edo. In 1853, U.S. Commodore Perry led a fleet of four “Black Ships” to the bay of Edo, which led to the Tokugawa bakufu signing treaties which opened Japanese ports to Western powers. Facing the challenges of domestic politics and encroaching Western powers, Takamasa noted that the Kokugaku of the Motoori school which focused on “ancient matters” and literary texts, and that of Atsutane which concerned itself with the spirit realm of “*yumei*” or “*kakuriyo*” were insufficient to respond to foreigners. Takamasa renamed his version of Kokugaku “*hongaku*” or “*mototsu manabi*”, the “essential learning”, based on “*honkyō*” or the “essential teachings” which he quoted from the *Kojiki*. In his *Hongaku kyoyō*, completed in 1855, Takamasa outlines the goal of his “*hongaku*” scholarship:
 
 > Honkyō refers to the genealogy of our emperor and the ancient matters (*furukoto*) of the divine age which convey the truth of when heaven and earth were formed. When viewing the ancient matters, on the surface it appears shallow, but underneath lies a deep will. People of the world perceive shallowness of their surface and dismiss, or insult and ridicule it, and believe it is inferior to Confucian and Buddhist writings. Something I, Takamasa, remember from my youth, is that I lamented this. Wondering how I could draw out this deep will, I sincerely prayed to the Great Goddess Amaterasu and the God Omoikane, that I may discern that divine providence, to draw out that hidden will. Thus I became one who teaches people broadly about this. (1855 [1971: 404])
 
@@ -230,7 +224,9 @@ While asserting the “revere emperor, expel barbarians” ideology of late-Toku
 
 > Now foreign countries frequently send warships to seek commercial relations. Although commercial relations are a good thing which are mutually beneficial, warships are weapons for conquering a nation. Utilizing these to start a war is to be a bandit. For the sake of the nation, it is necessary to expel and remove them. (1855 [1971: 428])
 
-After studying at the domanial school, Fukuba Bisei later became a disciple of Takamasa and Hirata Kanetane. From 1863 Bisei became active politically in support of the imperial court against the Tokugawa shogunate. In the late-Tokugawa years, Bisei took his orders from the daimyo Kamei Koremi, working in support of political reforms. In 1867, Bisei directed the Separation of *Kami* and Buddhas movement in Tsuwano, then worked with Takamasa to draft the Separation edicts issued across Japan in 1868. Those edicts forcibly removed Buddhist elements from shrines to re-establish them as exclusively Shinto institutions. That same year, the Council of Divinity (*Jingikan*) was established as the highest office of government, even above the Council of State (*Dajōkan*), to carry out religious rituals of the imperial court and state. Bisei served as a magistrate in this Council as well as a tutor to the imperial court. Working with Takamasa, Bisei formulated a Shinto theology which asserted that all shrines would be used to perform rites of the state.
+### Fukuba Bisei (1831–1907)
+
+Fukuba Bisei was another samurai of Tsuwano domain who studied at the domanial school Yōrōkan. After studying at there, Fukuba Bisei later became a disciple of Takamasa and Hirata Kanetane. From 1863 Bisei became active politically in support of the imperial court against the Tokugawa shogunate. In the late-Tokugawa years, Bisei took his orders from the daimyo Kamei Koremi, working in support of political reforms. In 1867, Bisei directed the Separation of *Kami* and Buddhas movement in Tsuwano, then worked with Takamasa to draft the Separation edicts issued across Japan in 1868. Those edicts forcibly removed Buddhist elements from shrines to re-establish them as exclusively Shinto institutions. That same year, the Council of Divinity (*Jingikan*) was established as the highest office of government, even above the Council of State (*Dajōkan*), to carry out religious rituals of the imperial court and state. Bisei served as a magistrate in this Council as well as a tutor to the imperial court. Working with Takamasa, Bisei formulated a Shinto theology which asserted that all shrines would be used to perform rites of the state.
 
 The Hirata school had placed primacy on the *kami* Ōkuninushi, lord of the underworld, and Ame-no-Minakanushi, one of the three creator deities. By contrast, that view was eclipsed by the Shinto promoted by Takamasa and Bisei, who placed Amaterasu at the center of the pantheon, following the teachings of Motoori Norinaga and Aizawa Seishisai (1782–1863). Bisei worked as a high administrator of Shinto affairs for the Meiji state and served as the main administrator of the Great Promulgation Campaign (*Taikyō senpu undō*). From 1870 through 1884, this campaign aimed to develop a popular awareness and understanding of “Shinto”, and Bisei trained priests as national evangelists to proselytize a national doctrine. As a part of these efforts to develop Shinto as a state religion, Bisei contributed to the Unity of Religion and Politics (*saisei itchi*, lit. Unity of Rites and Political Rule) policy which presented the emperor as a sacred ruler who performed rituals as part of governance. Rather than articulate his ideas through writings, Bisei applied Kokugaku knowledge through renewed rites and policies of the court and state.
 
@@ -254,7 +250,7 @@ All the above-mentioned works are cited in the following bibliography, along wit
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kokugaku-school/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kokugaku-school&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/kokugaku-school/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kokugaku-school/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kokugaku-school&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kokugaku-school/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -278,6 +274,8 @@ All the above-mentioned works are cited in the following bibliography, along wit
 [^heisig-2011]: [JPS] Heisig, James W., Thomas P. Kasulis, and John C. Maraldo (eds.), 2011, *Japanese Philosophy: A Sourcebook*, Honolulu: University of Hawai‘i Press.
 
 [^hirata-1911]: [HAZ] Hirata Atsutane, 1911–1918, *Hirata Atsutane zenshū*, Muromatsu Iwao (comp.), Tokyo: Itchidō Shoten.
+
+[^hirata-2001]: [SHAZ] Hirata Atsutane, 2001, *Shinshū Hirata Atsutane zenshū*, Hirata Atstuane zenshū kankōkai (ed.), Tokyo: Meicho shuppan.
 
 [^kamo-1942]: [KKMZ:SH] Kamo no Mabuchi, 1942, *Kōhon Kamo no Mabuchi zenshū: shisō hen*, Yamamoto Yutaka (comp.), Tokyo: Kōbundō.
 
@@ -303,6 +301,8 @@ All the above-mentioned works are cited in the following bibliography, along wit
 
 [^takamasa-1855]: Ōkuni Takamasa, 1855 [1971], *Hongaku kyoyō*, Vol. 1, in *Hirata Atsutane, Ban Nobutomo, Ōkuni Takamasa*, (Nihon Shisō Taikei, vol. 50), Tahara Tsuguo, Seki Akira, Saeki Arikiyo, and Haga Noboru (eds), Tokyo: Iwanami shoten.
 
+[^shimazaki-1929]: Shimazaki Tōson, 1929 [1932/1935], *Before the Dawn*, translated by William E. Naff, Honolulu: University of Hawai’i Press, 1987.
+
 [^yano-1867]: Yano Gendō, 1867, *Kenkin Sengo* in H&M: 547–585.
 
 [^bentley-2017]: Bentley, John R. (ed.), 2017, *An Anthology of Kokugaku Scholars 1690–1868*, Ithaca, NY: Cornell University East Asia Program.
@@ -313,15 +313,21 @@ All the above-mentioned works are cited in the following bibliography, along wit
 
 [^burns-2003]: Burns, Susan L., 2003, *Before the Nation: Kokugaku and the Imagining of Community in Modern Japan*, Durham, NC: Duke University Press.
 
+[^bushelle-2019]: Bushelle, Emi Foulk, 2019, “The Poetics of Nativism: Motoori Norinaga and the Sacralization of Japanese Literature”, *Monumenta Nipponica*, 74(1): 59–84.
+
+[^bushelle-2025]: –––, 2025, “Speech, Text, and Reality: *Kokugaku* and the Buddhist Roots of Japanese Philology”, *Japanese Journal of Religious Studies*, 51(2): 171–195.
+
 [^flueckiger-2008]: Flueckiger, Peter, 2008, “Reflections on the Meaning of Our Country: Kamo No Mabuchi’s ‘Kokuikō’”, *Monumenta Nipponica*, 63(2): 211–263.
 
 [^flueckiger-2011]: –––, 2011, *Imagining Harmony: Poetry, Empathy, and Community in Mid-Tokugawa Confucianism and Nativism*, Stanford: Stanford University Press.
 
 [^flueckiger-2014]: –––, 2014, “National Learning”, *The Oxford Handbook of Japanese Philosophy*, Oxford: Oxford University Press.
 
-[^fujiwara-2021]: Fujiwara, Gideon, 2021, *From Country to Nation*: *Ethnographic Studies*, Kokugaku, *and Spirits in Nineteenth-Century Japan*, Ithaca, NY: Cornell East Asia Series of Cornell University Press.
+[^fujiwara-2015]: Fujiwara, Gideon, 2015, “Rebirth of a Hirata School Nativist: Tsuruya Ariyo and His *Kaganabe* Journal”, Nosco, Ketelaar, and Kojima 2015: 134–158.
 
-[^fujiwara-2015]: –––, 2015, “Rebirth of a Hirata School Nativist: Tsuruya Ariyo and His *Kaganabe* Journal”, Nosco, Ketelaar, and Kojima 2015: 134–158.
+[^fujiwara-2017]: –––, 2017, “Channeling the Undercurrents: *Fūsetsudome*, Information Access, and National Political Awareness in Nineteenth-Century Japan”, *The* *Journal of Japanese Studies*, 43(2): 319–354.
+
+[^fujiwara-2021]: –––, 2021, *From Country to Nation*: *Ethnographic Studies*, Kokugaku, *and Spirits in Nineteenth-Century Japan*, Ithaca, NY: Cornell East Asia Series of Cornell University Press.
 
 [^hansen-2008]: Hansen, Wilburn, 2008, *When Tengu Talk: Hirata Atsutane’s Ethnography of the Other World*, Honolulu: University of Hawai‘i Press.
 
@@ -337,9 +343,13 @@ All the above-mentioned works are cited in the following bibliography, along wit
 
 [^katsurajima-2005]: Katsurajima, Nobuhiro, 2005, *Bakumatsu minshū shisō no kenkyū: bakumatsu Kokugaku to minshū shūkyō*, Kyōto-shi : Bunrikaku.
 
+[^kokugakuin-2022]: Kokugakuin Daigaku Nihon bunka kenkyūjo (ed.), 2022, *Rekishi de yomu Kokugaku*, Tokyo: Perikansha, 2022.
+
 [^marra-1998]: Marra, Michael, 1998, “Nativist Hermeneutics: The Interpretive Strategies of Motoori Norinaga and Fujitani Mitsue”, *Japan Review*, 10: 17–52.
 
 [^marra-2007]: –––, 2007, *The Poetics of Motoori Norinaga*, Honolulu: University of Hawai‘i Press.
+
+[^maruyama-1974]: Maruyama Masao, 1974, *Studies in the Intellectual History of Tokugawa Japan*, translated by Mikiso Hane, Princeton, NJ: Princeton University Press.
 
 [^matsumoto-1970]: Matsumoto, Shigeru, 1970, *Motoori Norinaga, 1730–1801*, Cambridge, MA: Harvard University Press.
 
@@ -357,6 +367,8 @@ All the above-mentioned works are cited in the following bibliography, along wit
 
 [^nosco-2015]: Nosco, Peter, James Edward Ketelaar, and Yasunori Kojima (eds.), 2015, *Values, Identity, and Equality in Eighteenth- and Nineteenth-Century Japan*, (Brill’s Japanese Studies Library, volume 52), Leiden: Brill.
 
+[^robertson-1984]: Robertson, Jennifer, 1984, “Sexy Rice: Plant Gender, Farm Manuals, and Grass-Roots Nativism,” *Monumenta Nipponica*, 39(3): 233–60.
+
 [^sakai-1991]: Sakai, Naoki, 1991, *Voices of the Past: The Status of Language in Eighteenth-Century Japanese Discourse*, Ithaca, NY: Cornell University Press.
 
 [^teeuwen-2006]: Teeuwen, Mark, 2006, “Kokugaku vs. Nativism”, *Monumenta Nipponica*, 61(2): 227–242.
@@ -364,6 +376,8 @@ All the above-mentioned works are cited in the following bibliography, along wit
 [^wachutka-2013]: Wachutka, Michael, 2013, *Kokugaku in Meiji-Period Japan: The Modern Transformation of “National Learning” and the Formation of Scholarly Societies*, Boston & Leiden: Brill.
 
 [^walthall-1998]: Walthall, Anne, 1998, *The Weak Body of a Useless Woman: Matsuo Taseko and the Meiji Restoration*, Chicago: University of Chicago Press.
+
+[^walthall-2025]: –––, 2025, *In the Presence of Gods and Spirits: Hirata Atsutane and his Collaborators*, Ann Arbor: University of Michigan Press.
 
 [^wehmeyer-1997]: Wehmeyer, Ann, 1997, *Motoori: Kojiki-den, Book 1*, Ithaca, NY: Cornell East Asia Series.
 

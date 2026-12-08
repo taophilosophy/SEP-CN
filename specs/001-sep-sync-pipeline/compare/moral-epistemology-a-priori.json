@@ -1,0 +1,29 @@
+{
+  "slug": "moral-epistemology-a-priori",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:17Z",
+  "new_snapshot": "script/tmp/compare-moral-epistemology-a-priori.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "A Priorism in Moral Epistemology First published Tue Jun 28, 2016; substantive revision Wed May 12, 2021 A priori knowledge is, in an important sense, independe",
+      "zh_doc": "zh/m/moral-epistemology-a-priori.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "A Priorism in Moral Epistemology First published Thu Nov 26, 2026 [ Editor&rsquo;s Note: The following new entry by Elijah Chudnoff replaces the former entry on",
+      "zh_doc": "zh/m/moral-epistemology-a-priori.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

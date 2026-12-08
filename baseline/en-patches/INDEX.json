@@ -1,8 +1,8 @@
 {
   "schema": "sep-cn-en-patches-dir/1",
-  "generated_at": "2026-11-27T08:52:46Z",
+  "generated_at": "2026-12-08T22:13:40Z",
   "note": "生成物，禁手改；正本为同目录 *.patch（ADR-0063 补丁池目录化）。",
-  "count": 5,
+  "count": 4,
   "patches": [
     {
       "id": "P-001",
@@ -36,17 +36,6 @@
       "origin": "upstream-typo",
       "patch": "baseline/en-patches/P-003.patch",
       "sha256": "264fc067d5dbda3358c6f0fb65c26477986d730a17681c8d9b0bddb3a8906d9b"
-    },
-    {
-      "id": "P-004",
-      "slug": "aristotle-psychology",
-      "file": "html/aristotle-psychology/notes.html",
-      "expect": 1,
-      "category": "格式层（链接目标）",
-      "source": "en-errata.md §十二 格式层",
-      "origin": "upstream-typo",
-      "patch": "baseline/en-patches/P-004.patch",
-      "sha256": "49fba16dac7ee2f786cc70ab5b5f03e868ae6cbc2be99a4dcb08c06307cd1b7a"
     },
     {
       "id": "P-005",
