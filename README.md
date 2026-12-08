@@ -1,12 +1,8 @@
-# 斯坦福哲学百科全书中文版
+# 斯坦福哲学百科全书
 
-[原版英文目录](https://plato.stanford.edu/contents.html)
+[斯坦福哲学百科全书原版目录](zh/SUMMARY.md)
 
-[SEP 原版中文目录](zh/SUMMARY.md)
-
-[SEP 分类目录](zh/mu-lu-s.md)
-
-[开源地址](https://github.com/taophilosophy/SEP-CN)
+[斯坦福哲学百科全书分类目录](zh/mu-lu-s.md)
 
 ## 词条说明
 
@@ -18,22 +14,17 @@
 
 ## 项目进度
 
-全库处于**全量重译战役**期（FR-013）：既有机器翻译正文已清空，各词条正按"抓取基线 → 三审三校"状态机逐条重译。实时进度由 `python tools/progress.py` 生成，见 [zh/PROGRESS.md](zh/PROGRESS.md)（自动生成，不手改）。
+全库处于 **全量重译战役** 期（FR-013）：既有机器翻译正文已清空，各词条正按"抓取基线 → 三审三校"状态机逐条重译。实时进度由 `python tools/progress.py` 生成，见 [zh/PROGRESS.md](zh/PROGRESS.md)（自动生成，不手改）。
 
-## 关于 SEP
+## 关于斯坦福哲学百科全书
 
 >斯坦福哲学百科全书由世界各地的哲学及相关学科的学者共同创建并维护，是一部不断更新的工具书。
 >
 >—— 联合主编：Edward N. Zalta 和 Uri Nodelman
 
-## 项目治理
-
-* [规则目录](https://github.com/taophilosophy/SEP-CN/blob/main/rules/README.md) —— 仓库结构、编写体例、术语、翻译流程、CI 与软件工程治理
-* [任务目录](https://github.com/taophilosophy/SEP-CN/blob/main/tasks/README.md) —— 文档任务协议与三审三校状态机
-* [工具目录](https://github.com/taophilosophy/SEP-CN/blob/main/tools/README.md) —— 同步管线与目录校验脚本
-* [工程规格](https://github.com/taophilosophy/SEP-CN/blob/main/specs/001-sep-sync-pipeline/spec.md) —— 抓取、更新、比较、翻译管线
-* [项目宪法](https://github.com/taophilosophy/SEP-CN/blob/main/.specify/memory/constitution.md) —— 七项核心原则
 
 ## 许可证
+
+[开源地址](https://github.com/taophilosophy/SEP-CN)
 
 本项目使用 BSD-2-Clause 许可证授权。
