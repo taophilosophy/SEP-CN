@@ -15,10 +15,17 @@ r"""021 台账生成：按字母分册，en/ 侧与译文侧逐词条一行。
 import collections
 import json
 import os
-import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, '..', 'results')
+
+
+def _wopen(path, newline=None):
+    root = Path(__file__).resolve().parents[3]
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target.open("w", encoding="utf-8", newline=newline)
 LOGDIR = os.path.join(HERE, '..', 'execution-log')
 
 
@@ -104,8 +111,7 @@ def main():
             fv = en_fail_by.get(slug, collections.Counter())
             fv_s = '；'.join(f'{k} {v}' for k, v in fv.items()) or '0'
             lines.append(f'| {slug} | {len(en_files[slug])} | {en_count[slug]} | {uv_s} | {fv_s} | ledger |')
-        open(os.path.join(LOGDIR, f'ledger-en-{letter}.md'), 'w',
-             encoding='utf-8').write('\n'.join(lines) + '\n')
+        _wopen(os.path.join(LOGDIR, f'ledger-en-{letter}.md')).write('\n'.join(lines) + '\n')
 
     # 译文侧台账（按字母）
     zh_by_letter = collections.defaultdict(list)
@@ -127,8 +133,7 @@ def main():
             dd = zh_def_by.get(f, collections.Counter())
             dd_s = '；'.join(f'{k} {v}' for k, v in sorted(dd.items())) or '0'
             lines.append(f'| {f} | {zh_count[f]} | {exp_s} | {dd_s} | 0（全量编译通过） |')
-        open(os.path.join(LOGDIR, f'ledger-zh-{letter}.md'), 'w',
-             encoding='utf-8').write('\n'.join(lines) + '\n')
+        _wopen(os.path.join(LOGDIR, f'ledger-zh-{letter}.md')).write('\n'.join(lines) + '\n')
 
     print('en letters:', len(by_letter), 'zh letters:', len(zh_by_letter),
           'zh files:', len(zh_count))

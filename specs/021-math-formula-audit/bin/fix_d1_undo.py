@@ -11,10 +11,18 @@ import collections
 import json
 import os
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 RESULTS = os.path.join(HERE, '..', 'results')
+
+
+def _wopen(path, newline=None):
+    root = Path(REPO).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target.open("w", encoding="utf-8", newline=newline)
 sys.path.insert(0, HERE)
 from expand_macros import fence_ranges, iter_math_spans  # noqa: E402
 from fix_d1 import _text_command_ranges  # noqa: E402
@@ -51,7 +59,7 @@ def undo_span(span, stats):
 
 
 def main():
-    log = open(os.path.join(RESULTS, 'd1-undo-log.jsonl'), 'w', encoding='utf-8')
+    log = _wopen(os.path.join(RESULTS, 'd1-undo-log.jsonl'))
     n_files = 0
     total = collections.Counter()
     for letter in sorted(os.listdir(REPO)):
@@ -79,7 +87,7 @@ def main():
             n_files += 1
             total.update(stats)
             log.write(json.dumps({'f': rel, **stats}, ensure_ascii=False) + '\n')
-            open(path, 'w', encoding='utf-8', newline='').write(''.join(pieces))
+            _wopen(path, newline='').write(''.join(pieces))
     log.close()
     print(f'files: {n_files}, undone: {dict(total)}')
 

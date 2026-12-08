@@ -12,11 +12,19 @@ import html
 import json
 import os
 import re
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__)))))
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, '..', 'results')
+
+
+def _wopen(path, newline=None):
+    root = Path(REPO).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target.open("w", encoding="utf-8", newline=newline)
 
 MATH_RE = re.compile(r'(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))', re.S)
 KINDS = {'$$': 'display', '\\[': 'display', '\\(': 'inline'}
@@ -49,7 +57,7 @@ def main():
     up_path = os.path.join(RESULTS, 'upstream-formulas.jsonl')
     os.makedirs(RESULTS, exist_ok=True)
     total = files = up_total = 0
-    with open(en_path, 'w', encoding='utf-8') as out:
+    with _wopen(en_path) as out:
         en_dir = os.path.join(REPO, 'en')
         for slug in sorted(os.listdir(en_dir)):
             d = os.path.join(en_dir, slug)
@@ -60,7 +68,7 @@ def main():
                     n = scan(os.path.join(d, name), 'snapshot', slug, out)
                     total += n
                     files += 1 if n else 0
-    with open(up_path, 'w', encoding='utf-8') as out:
+    with _wopen(up_path) as out:
         up_dir = os.path.join(REPO, 'state', 'mathval', 'upstream')
         if os.path.isdir(up_dir):
             for name in sorted(os.listdir(up_dir)):

@@ -15,10 +15,18 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 RESULTS = os.path.join(HERE, '..', 'results')
+
+
+def _wopen(path, newline=None):
+    root = Path(REPO).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target.open("w", encoding="utf-8", newline=newline)
 sys.path.insert(0, HERE)
 from expand_macros import fence_ranges, iter_math_spans  # noqa: E402
 
@@ -122,8 +130,7 @@ def iter_zh_files():
 
 def main():
     dry = '--dry' in sys.argv
-    log = open(os.path.join(RESULTS, 'text-translate-log.jsonl'), 'w',
-               encoding='utf-8')
+    log = _wopen(os.path.join(RESULTS, 'text-translate-log.jsonl'))
     n_files = n = 0
     for path in iter_zh_files():
         rel = os.path.relpath(path, REPO).replace('\\', '/')
@@ -136,7 +143,7 @@ def main():
             log.write(json.dumps({'f': rel, 'from': src, 'to': dst,
                                   'count': cnt}, ensure_ascii=False) + '\n')
         if not dry:
-            open(path, 'w', encoding='utf-8', newline='').write(new_text)
+            _wopen(path, newline='').write(new_text)
     log.close()
     print(f'files: {n_files}, translated text in math: {n}'
           + (' (dry run)' if dry else ''))
