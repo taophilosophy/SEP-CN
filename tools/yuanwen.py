@@ -653,6 +653,18 @@ def inline_to_md(html, slug=None):
             if href.count(')') != href.count('('):
                 href = href.replace('(', '%28').replace(')', '%29')
             return '[%s](%s)' % (text, href)
+        # SEP 相对条目链接（Related Entries 与正文表格常见）：上游以 /entries/
+        # 平铺为基准，本地镜像为 <letter>/<slug>.md；缺字母目录（../logic-modal/）
+        # 与大小写（../Langer/）在此一并归一。本地未收录的保留原链接，不制造
+        # 指向不存在文件的路径（Related 段的缺失项由 _fix_related_links 统一
+        # 按 ADR-0122 写本地路径，只统计不回退外链）。
+        rel = re.match(r'^\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#.*)?$', href)
+        if rel:
+            slug_link = rel.group(1).lower()
+            anchor = rel.group(2) or ''
+            hit = _en_index().get(slug_link)
+            if hit:
+                return '[%s](../%s/%s.md%s)' % (text, hit[0], hit[1], anchor)
         return text
 
     s = re.sub(r'<a\b[^>]*href="(?P<href>[^"]*)"[^>]*>(?P<t>.*?)</a>',
@@ -1703,6 +1715,149 @@ def apply_en_patches(slug, html, filename='index.html'):
     return html
 
 
+_EN_INDEX_CACHE = None
+
+
+def _en_index():
+    """主条目 slug（小写）→ (letter, 实际文件名 stem)。
+
+    只收 en/<单字符目录>/<stem>.md 的主条目；补充件（stem 含点）与 assets 跳过。
+    首次修正时构建一次，供跨引用修正使用。
+    """
+    global _EN_INDEX_CACHE
+    if _EN_INDEX_CACHE is None:
+        index = {}
+        en_dir = repo_path('en')
+        for letter in os.listdir(en_dir):
+            if len(letter) != 1:
+                continue
+            d = os.path.join(en_dir, letter)
+            if not os.path.isdir(d):
+                continue
+            for name in os.listdir(d):
+                if not name.endswith('.md'):
+                    continue
+                stem = name[:-3]
+                if '.' in stem:
+                    continue
+                index[stem.lower()] = (letter, stem)
+        _EN_INDEX_CACHE = index
+    return _EN_INDEX_CACHE
+
+
+def _fix_notes_links(md):
+    """表格/原生 HTML 里的 notes.html#note-N → Zola 脚注定义锚点 #fn-note-N。
+
+    正文 <sup> 引用已由 inline_to_md 转成 [^note-N]；原样透传的 HTML 表格不经过
+    该分支（buddhism-tiantai 判例），这里按“同名脚注定义存在”才改，避免悬空。
+    """
+    def repl(ref):
+        if re.search(r'^\[\^%s\]:' % re.escape(ref), md, re.M):
+            return ref
+        return None
+
+    def html_repl(m):
+        ref = repl(m.group(1))
+        return 'href="#fn-%s"' % ref if ref else m.group(0)
+
+    def md_repl(m):
+        ref = repl(m.group(1))
+        return '](#fn-%s)' % ref if ref else m.group(0)
+
+    md = re.sub(r'href="notes\.html#(note-[A-Za-z0-9_-]+)"', html_repl, md)
+    return re.sub(r'\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)', md_repl, md)
+
+
+def _fix_entry_links(md):
+    """正文相对条目链接 ../<slug>/ → ../<letter>/<slug>.md（补字母目录）。
+
+    上游 SEP 的相对 URL 以 /entries/ 平铺为基准；本地镜像按 <letter>/<slug>.md，
+    表格里的 ../logic-classical/ 从 en/c/ 会解析成 en/c/logic-classical（不存在）。
+    只改本地确有主条目的 slug；未收录的保留原样，交其他流程处理。
+    """
+    index = _en_index()
+
+    def html_repl(m):
+        slug = m.group(1).lower()
+        if slug not in index:
+            return m.group(0)
+        letter, stem = index[slug]
+        return 'href="../%s/%s.md%s"' % (letter, stem, m.group(2) or '')
+
+    def md_repl(m):
+        slug = m.group(1).lower()
+        if slug not in index:
+            return m.group(0)
+        letter, stem = index[slug]
+        return '](../%s/%s.md%s)' % (letter, stem, m.group(2) or '')
+
+    md = re.sub(r'href="\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/(#[^"]*)?"', html_repl, md)
+    return re.sub(r'\]\(\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/(#[^)]*)?\)', md_repl, md)
+
+
+def _fix_related_links(md):
+    """Related Entries 段：SEP 条目链接 → ../<letter>/<slug>.md（ADR-0122）。
+
+    该段一律本地化；目标缺失时也写本地路径（slug 首字母 + 小写 slug），只统计
+    不改外链。上游 href 可能是 https://plato.stanford.edu/entries/<slug>、
+    ../<Slug>/ 或已本地化的 ../<letter>/<Name>.md（大小写按实际文件名校正）。
+    """
+    index = _en_index()
+
+    def target_new(target):
+        m = re.match(
+            r'^(?:https://plato\.stanford\.edu/entries/|\.\./)([A-Za-z0-9][A-Za-z0-9_-]*)/?$',
+            target)
+        if m:
+            slug = m.group(1).lower()
+            letter, stem = index.get(slug, (slug[0], slug))
+            return '../%s/%s.md' % (letter, stem)
+        m = re.match(r'^\.\./([A-Za-z0-9])/([A-Za-z0-9._-]+\.md)$', target)
+        if m:
+            name = m.group(2)
+            hit = index.get(name[:-3].lower())
+            if hit and name != hit[1] + '.md':
+                return '../%s/%s.md' % (hit[0], hit[1])
+        return None
+
+    def link_repl(m):
+        new = target_new(m.group(1))
+        return '](%s)' % new if new else m.group(0)
+
+    def section_repl(m):
+        body = re.sub(r'\]\(([^)]+)\)', link_repl, m.group(1))
+        return m.group(0)[:m.start(1) - m.start(0)] + body
+
+    return re.sub(r'(?ms)^## Related Entries\s*\n(.*?)(?=^## |\Z)',
+                  section_repl, md)
+
+
+def _fix_local_link_case(md):
+    """本地主条目链接大小写按实际文件名校正（上游 ../Langer/ 判例）。
+
+    只改 en/<letter>/<name>.md 存在但大小写不同的；缺失条目保持 ADR-0122
+    的本地路径不动。
+    """
+    index = _en_index()
+
+    def repl(m):
+        name = m.group(2)
+        hit = index.get(name[:-3].lower())
+        if hit and name != hit[1] + '.md':
+            return '../%s/%s.md' % (hit[0], hit[1])
+        return m.group(0)
+
+    return re.sub(r'\.\./([A-Za-z0-9])/([A-Za-z0-9._-]+\.md)', repl, md)
+
+
+def fix_crossrefs(md):
+    """转换层交叉引用修正（幂等；只改可解析到本地主条目的链接）。"""
+    md = _fix_notes_links(md)
+    md = _fix_entry_links(md)
+    md = _fix_related_links(md)
+    return _fix_local_link_case(md)
+
+
 def convert_entry(slug):
     src_dir = repo_path('html', slug)
     idx_path = os.path.join(src_dir, 'index.html')
@@ -1811,6 +1966,7 @@ def convert_entry(slug):
         cite_defs = len(keys)
 
     md = restore_cross_block_math(md, stash)
+    md = fix_crossrefs(md)
 
     # 连续空行折叠为 1（specs/053 第五十五批）：markdown 段间只需一个空行，
     # 3+ 连续空行是 C 的 emit 过产（多块拼接时 `''` 与段间隔叠加），HTML 侧

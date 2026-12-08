@@ -16993,16 +16993,16 @@
       "missing": [],
       "yuanwen": {
         "md": "en/b/buddhism-tiantai.md",
-        "sha256": "9b61fb2a1374c3f6149b1cb0d10d7aeff5e5b4132cab3fff3142262b02db58a2",
+        "sha256": "751bb52cf43d415547b4e412f2306e33f97b08d2baece039483ad274d7b3899b",
         "source_sha256": "546a1a23ebfcda2990e2b75a06fcf416c4c9b4256adba5482bca11a6fcc9fcce",
-        "converted_at": "2026-12-07T15:24:31Z",
         "cite_markers": 3,
         "cite_defs": 53,
         "supplements": [
           "buddhism-tiantai.four-teachings.md"
         ],
         "images": [],
-        "notes": 3
+        "notes": 3,
+        "converted_at": "2026-12-08T02:22:12Z"
       }
     },
     {
@@ -25470,10 +25470,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/computational-complexity.md",
-        "sha256": "e0de02be88b9b26afa719d7b403b804fe3250c6f81979c9525f3051d61544e91",
+        "sha256": "c77ffd7476ca6934ce76e0d65562f522982c8aabe6b436952c43a3ef9685f0a6",
         "source_sha256": "5214e462c9887ac6453ce510f73b468850bc9f584b0caa6e508f382d6a0d64d0",
-        "converted_at": "2026-12-07T14:40:24Z",
-        "cite_markers": 279,
+        "cite_markers": 286,
         "cite_defs": 209,
         "supplements": [],
         "images": [
@@ -25482,7 +25481,8 @@
           "en/assets/computational-complexity/fig3.png",
           "en/assets/computational-complexity/fig4.png"
         ],
-        "notes": 66
+        "notes": 56,
+        "converted_at": "2026-12-08T02:22:11Z"
       }
     },
     {
@@ -41600,14 +41600,14 @@
       "missing": [],
       "yuanwen": {
         "md": "en/e/emily-elizabeth-constance-jones.md",
-        "sha256": "9dab510e9c5116fab691e6ad33ed5ae7034ab2c5ddd29ce4668f8ac5e2e90d96",
+        "sha256": "ef6d91680755fabfc411e5bdc422ea3424817060ad2e3d5662d35e4423335358",
         "source_sha256": "4040dc093b4c72f42a474a736ee257d22590bdeafeb7f8765a3eb9ae0e6a0566",
-        "converted_at": "2026-12-07T08:32:39Z",
         "cite_markers": 59,
         "cite_defs": 115,
         "supplements": [],
         "images": [],
-        "notes": 3
+        "notes": 3,
+        "converted_at": "2026-12-08T02:22:11Z"
       }
     },
     {
@@ -155516,5 +155516,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-07T19:10:37Z"
+  "updated_at": "2026-12-08T02:22:12Z"
 }

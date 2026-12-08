@@ -1,5 +1,4 @@
 # Emily Elizabeth Constance Jones
-
 **First published Fri Mar 25, 2011; substantive revision Sun Nov 15, 2026**
 
 *Ostertag, Gary*
@@ -40,7 +39,7 @@ While Lotze’s solution to the problem of predication will strike contemporary 
 
 ### 2.2 Identity Propositions and Significant Assertion
 
-The distinction between the intension (or connotation) and extension (or denotation) of names, which traces back to the [Port Royal Logic](../p/port-royal-logic.md), was widely acknowledged by nineteenth century logicians. The distinction was applied, as a rule, to general names, not proper names. With regard to proper names, logicians generally sided with John Stuart Mill in holding that they lack connotation. Keynes, for example, maintained that proper names are “non-connotative”—that is, “their application is not determined by a conventionally assigned set of attributes” (Keynes 1906, 42; see also Bosanquet 1888, 48–9)[^keynes-1906][^bosanquet-1888]. As I will argue, Jones seems to have sided with these logicians.
+The distinction between the intension (or connotation) and extension (or denotation) of names, which traces back to the [Port Royal Logic](https://plato.stanford.edu/entries/port-royal-logic/), was widely acknowledged by nineteenth century logicians. The distinction was applied, as a rule, to general names, not proper names. With regard to proper names, logicians generally sided with John Stuart Mill in holding that they lack connotation. Keynes, for example, maintained that proper names are “non-connotative”—that is, “their application is not determined by a conventionally assigned set of attributes” (Keynes 1906, 42; see also Bosanquet 1888, 48–9)[^keynes-1906][^bosanquet-1888]. As I will argue, Jones seems to have sided with these logicians.
 
 Jones’s “New Law of Thought”—the law of significant assertion—incorporates the distinction as follows:
 
@@ -323,19 +322,23 @@ On historiographical matters, Connell and Janssen-Lauret (2022) discuss the excl
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emily-elizabeth-constance-jones" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emily-elizabeth-constance-jones/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emily-elizabeth-constance-jones&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emily-elizabeth-constance-jones/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emily-elizabeth-constance-jones). |
+> | --- | --- |
+> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/emily-elizabeth-constance-jones/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
+> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=emily-elizabeth-constance-jones&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
+> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/emily-elizabeth-constance-jones/) at [PhilPapers](https://philpapers.org/), with links to its database. |
 
 ## Other Internet Resources
 
-* [The Philosophy Tree: An Academic Genealogy of Philosophy](https://academictree.org/philosophy/index.php).
-* E. E. Constance Jones, [A New Law of Thought and Its Logical Bearings](http://www.archive.org/details/newlawofthought00joneuoft)
-* E. E. Constance Jones, [Elements of Logic as a Science of Propositions](https://archive.org/details/elementsoflogica00joneiala)
-* E. E. Constance Jones, [An Introduction to General Logic](https://archive.org/details/anintroductiont02jonegoog)
-* J. Peijnenburg and S. Verhaegh. 2023. [Analytic Women](https://aeon.co/essays/the-lost-women-of-early-analytic-philosophy)
+- [The Philosophy Tree: An Academic Genealogy of Philosophy](https://academictree.org/philosophy/index.php).
+- E. E. Constance Jones, [A New Law of Thought and Its Logical Bearings](http://www.archive.org/details/newlawofthought00joneuoft)
+- E. E. Constance Jones, [Elements of Logic as a Science of Propositions](https://archive.org/details/elementsoflogica00joneiala)
+- E. E. Constance Jones, [An Introduction to General Logic](https://archive.org/details/anintroductiont02jonegoog)
+- J. Peijnenburg and S. Verhaegh. 2023. [Analytic Women](https://aeon.co/essays/the-lost-women-of-early-analytic-philosophy)
 
 ## Related Entries
 
-[Feminist History of Philosophy](../f/feminist-history-of-philosophy.md) | [algebra of logic tradition](../a/algebra-logic-tradition.md) | [Frege, Gottlob](../f/frege.md) | [Jevons, William Stanley](../w/william-jevons.md) | [Langer](../l/Langer.md) | [Moore](../m/Moore.md) | [Port Royal Logic](../p/port-royal-logic.md) | [Psychologism](../p/Psychologism.md) | [Russell, Bertrand](../r/russell.md) | [Russell, Bertrand: moral philosophy](../r/russell-moral.md) | [Sidgwick, Henry](../s/sidgwick.md) | [Stebbing, Susan](../s/stebbing.md)
+[Feminist History of Philosophy](../f/feminist-history-of-philosophy.md) | [algebra of logic tradition](../a/algebra-logic-tradition.md) | [Frege, Gottlob](../f/frege.md) | [Jevons, William Stanley](../w/william-jevons.md) | [Langer](../l/langer.md) | [Moore](../m/moore.md) | [Port Royal Logic](../p/port-royal-logic.md) | [Psychologism](../p/psychologism.md) | [Russell, Bertrand](../r/russell.md) | [Russell, Bertrand: moral philosophy](../r/russell-moral.md) | [Sidgwick, Henry](../s/sidgwick.md) | [Stebbing, Susan](../s/stebbing.md)
 
 ### Acknowledgements
 
