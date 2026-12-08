@@ -18,7 +18,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 
-from tools.common import repo_path, utcnow_iso  # noqa: E402
+from tools.common import repo_path, utcnow_iso, writable_path  # noqa: E402
 
 HEAD_RE = re.compile(r'<!--\s*BEGIN ARTICLE HTML\s*-->', re.I)
 TAIL_RE = re.compile(r'<!--\s*END ARTICLE HTML\s*-->', re.I)
@@ -221,7 +221,7 @@ def main():
     out_path = repo_path('specs', '007-review-campaign', 'results', stem + '.jsonl')
     sp = repo_path('specs', '007-review-campaign', 'results', stem + '-summary.json')
     summary = []
-    with open(out_path, 'w', encoding='utf-8', newline=chr(10)) as f:
+    with writable_path(out_path).open('w', encoding='utf-8', newline=chr(10)) as f:
         for slug, zh_path, html_rel, notes_rel in entries:
             real_slug = slug.split('/')[0]
             # EN 侧用 yuanwen 块（转换器与 HTML 块切同构，保真已由
@@ -250,7 +250,7 @@ def main():
                             'pairs': len(pairs),
                             'en_leftover': [b['text'][:50] for b in en_left],
                             'zh_leftover': [b['text'][:50] for b in zh_left]})
-    with open(sp, 'w', encoding='utf-8', newline=chr(10)) as f:
+    with writable_path(sp).open('w', encoding='utf-8', newline=chr(10)) as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
     print('凭证:', os.path.relpath(out_path, repo_path('.')), '+', os.path.relpath(sp, repo_path('.')))
     return 0
