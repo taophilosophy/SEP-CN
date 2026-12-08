@@ -22,10 +22,19 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 SPEC = os.path.join(ROOT, "specs", "071-az-term-person-sweep", "spec.md")
 OUT = os.path.join(ROOT, "specs", "071-az-term-person-sweep", "results")
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 
 
 def num(s):
@@ -189,11 +198,8 @@ def main():
         return 2
     rep = audit()
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, "audit-2026-12-04.json"), "w", encoding="utf-8", newline="\n") as f:
-        json.dump(rep, f, ensure_ascii=False, indent=1)
-        f.write("\n")
-    with open(os.path.join(OUT, "audit-2026-12-04.md"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(to_md(rep))
+    _write(os.path.join(OUT, "audit-2026-12-04.json"), json.dumps(rep, ensure_ascii=False, indent=1) + "\n")
+    _write(os.path.join(OUT, "audit-2026-12-04.md"), to_md(rep))
     print("检查 %d 项，失败 %d" % (rep["checked"], rep["failed"]))
     for r in rep["rows"]:
         if not r["ok"]:

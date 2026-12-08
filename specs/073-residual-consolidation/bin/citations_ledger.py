@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.dirname(os.path.abspath(__file__)))))
@@ -31,6 +32,14 @@ LEDGER = os.path.join(ROOT, "baseline", "citations", "citations.json")
 MIRROR = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results",
                       "q1-cite-ledger.md")
 SCHEMA = os.path.join(ROOT, "baseline", "citations", "schema.json")
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 
 QUOTE_RE = re.compile(r"[“]([^”\n]{3,500})[”]")
 FENCE_RE = re.compile(r"^\s*```.*?^\s*```", re.S | re.M)
@@ -340,9 +349,7 @@ def cmd_build(args):
         "citations": entries,
     }
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
-    with open(LEDGER, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(doc, f, ensure_ascii=False, indent=1)
-        f.write("\n")
+    _write(LEDGER, json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
     print("ledger: %d entries; drifted hash: %d; vanished: %d"
           % (len(entries), len(drifted), len(gone)))
     if drifted:
@@ -396,8 +403,7 @@ def cmd_mirror(args):
             e["english_source"], e["verdict"], e["anchor"], q))
     out = "\n".join(lines) + "\n"
     os.makedirs(os.path.dirname(MIRROR), exist_ok=True)
-    with open(MIRROR, "w", encoding="utf-8", newline="\n") as f:
-        f.write(out)
+    _write(MIRROR, out)
     print("mirror: %s" % os.path.relpath(MIRROR, ROOT))
     return 0
 

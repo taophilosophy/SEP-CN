@@ -35,6 +35,13 @@ def _p(*parts):
     return str(p)
 
 
+def _write(path, text):
+    target = Path(path).resolve()
+    target.relative_to(ROOT)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+
 sys.path.insert(0, _p("tools"))
 from register_lib import norm_key  # noqa: E402
 
@@ -161,23 +168,23 @@ def main():
         print("  %-14s %d" % (k, stat[k]))
     if not check:
         Path(OUT_DIR).mkdir(parents=True, exist_ok=True)
-        with open(OUT_TSV, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("key\ttype\tfreq\tdocs\tnorm_key\ttbx_id\ttbx_key\ttbx_src_lang\tdecision\tnote\towner\tdate\n")
-            for r in out:
-                owner = "术语员（交 I 组同批）" if r[8] == "new_candidate" else ""
-                fh.write("\t".join(r + (owner, "2026-12-05" if owner else "")) + "\n")
+        lines = ["key\ttype\tfreq\tdocs\tnorm_key\ttbx_id\ttbx_key\ttbx_src_lang\tdecision\tnote\towner\tdate\n"]
+        for r in out:
+            owner = "术语员（交 I 组同批）" if r[8] == "new_candidate" else ""
+            lines.append("\t".join(r + (owner, "2026-12-05" if owner else "")) + "\n")
+        _write(OUT_TSV, "".join(lines))
         print("写 %s（%d 行）" % (OUT_TSV, len(out)))
         und = [rec for rec in by_key.values() if rec["lang"] == "und"]
         und.sort(key=lambda r: r["key"])
-        with open(OUT_UND, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("tbx_id\tkey\tcurrent_lang\tkey_paren\tdecision\tnote\n")
-            for rec in und:
-                pm = re.search(r"\(([^)]+)\)\s*$", rec["key"])
-                fh.write("\t".join((
-                    rec["id"], rec["key"], rec["lang"],
-                    pm.group(1) if pm else "",
-                    "review", "und 源语待核：有显式配对补 langSec，查无留 —（ADR-0087）",
-                )) + "\n")
+        lines = ["tbx_id\tkey\tcurrent_lang\tkey_paren\tdecision\tnote\n"]
+        for rec in und:
+            pm = re.search(r"\(([^)]+)\)\s*$", rec["key"])
+            lines.append("\t".join((
+                rec["id"], rec["key"], rec["lang"],
+                pm.group(1) if pm else "",
+                "review", "und 源语待核：有显式配对补 langSec，查无留 —（ADR-0087）",
+            )) + "\n")
+        _write(OUT_UND, "".join(lines))
         print("写 %s（%d 行）" % (OUT_UND, len(und)))
     return 0
 

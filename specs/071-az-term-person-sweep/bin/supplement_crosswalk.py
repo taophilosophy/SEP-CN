@@ -33,12 +33,21 @@ import os
 import re
 import sys
 from collections import Counter, defaultdict
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 HTML = os.path.join(ROOT, "html")
 ENTRIES = os.path.join(ROOT, "baseline", "entries.json")
 CATALOG = os.path.join(ROOT, "baseline", "catalog.json")
 OUT_DIR = os.path.join(ROOT, "specs", "071-az-term-person-sweep", "results")
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 
 HREF_RE = re.compile(r'href="([^"]+)"', re.I)
 SKIP_PREFIX = ("http:", "https:", "mailto:", "javascript:", "#", "data:")
@@ -340,11 +349,8 @@ def main():
     rows = classify(sups, cat_slugs)
     rep = build_report(rows, zh_state(sups))
     os.makedirs(OUT_DIR, exist_ok=True)
-    with open(args.json, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(rep, f, ensure_ascii=False, indent=1)
-        f.write("\n")
-    with open(args.md, "w", encoding="utf-8", newline="\n") as f:
-        f.write(to_md(rep))
+    _write(args.json, json.dumps(rep, ensure_ascii=False, indent=1) + "\n")
+    _write(args.md, to_md(rep))
     print(json.dumps(rep["totals"], ensure_ascii=False))
     return 0
 

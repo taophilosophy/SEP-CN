@@ -22,12 +22,21 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.dont_write_bytecode = True
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 POOL = os.path.join(ROOT, "tasks", "term-pool.json")
 OUT_DIR = os.path.join(ROOT, "specs", "073-residual-consolidation", "results")
 OUT_TSV = os.path.join(OUT_DIR, "pool-l4.tsv")
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 MANUAL = os.path.join(OUT_DIR, "pool-l4-manual.tsv")
 
 AUX = {
@@ -227,15 +236,13 @@ def main():
     print("转 Q 清单 %d 条（整句；交 F 组对账，不裁为术语）" % len(q))
     if not check:
         os.makedirs(OUT_DIR, exist_ok=True)
-        with open(OUT_TSV, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("key\tfreq\tdocs\tword_count\tcriterion\tdestination\tevidence\tmanual_note\n")
-            for r in out:
-                fh.write("\t".join(r) + "\n")
+        lines = ["key\tfreq\tdocs\tword_count\tcriterion\tdestination\tevidence\tmanual_note\n"]
+        lines.extend("\t".join(r) + "\n" for r in out)
+        _write(OUT_TSV, "".join(lines))
         q_tsv = os.path.join(OUT_DIR, "pool-l4-q.tsv")
-        with open(q_tsv, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("key\tfreq\tdocs\tword_count\tcriterion\tevidence\n")
-            for r in q:
-                fh.write("\t".join(r[:5] + (r[6],)) + "\n")
+        lines = ["key\tfreq\tdocs\tword_count\tcriterion\tevidence\n"]
+        lines.extend("\t".join(r[:5] + (r[6],)) + "\n" for r in q)
+        _write(q_tsv, "".join(lines))
         print("写 %s（%d 行）" % (OUT_TSV, len(out)))
         print("写 %s（%d 行）" % (q_tsv, len(q)))
     return 0
