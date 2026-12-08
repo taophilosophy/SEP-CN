@@ -5,13 +5,21 @@ r"""specs/032 铺开批次 C 类嫌疑 27 处人工判读修复。
   斜体（变量/具名集）：字母表与签名 Σ、可能世界集/状态集 Ω、二阶测度 μ、LU 语境 Δ
   正体（算子）：可计算性无界极小化算子 μ、ramsey 增量 Δ
 """
-import io
 import json
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+
+
+def _write(path, text, newline=None):
+    base = Path.cwd().resolve()
+    target = (base / path).resolve()
+    target.relative_to(base)
+    with target.open("w", encoding="utf-8", newline=newline) as fh:
+        fh.write(text)
 
 DRY = "--dry-run" in sys.argv
 LEDGER = "specs/032-greek-letter-style/results/c-deferred-ledger.json"
@@ -96,13 +104,12 @@ def main():
         sys.exit(0)
 
     for path, text in planned.items():
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            f.write(text)
+        _write(path, text, newline="")
         print(f"[写回] {path}")
 
-    json.dump({"schema": "sep-cn-greek-cdeferred-ledger/1", "date": "2026-11-15",
-               "basis": "ADR-0049 决策1，GB 3102.11 变量斜体/算符正体", "rows": ledger},
-              open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    _write(LEDGER, json.dumps({"schema": "sep-cn-greek-cdeferred-ledger/1", "date": "2026-11-15",
+                               "basis": "ADR-0049 决策1，GB 3102.11 变量斜体/算符正体", "rows": ledger},
+                              ensure_ascii=False, indent=1))
     print(f"[台账] {LEDGER}: {len(ledger)} 行")
 
     numstat = git(["diff", "--numstat", *FILES]).strip()

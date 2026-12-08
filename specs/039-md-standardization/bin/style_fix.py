@@ -21,6 +21,7 @@ sys.path.insert(0, ROOT)
 
 from tools import check_style  # noqa: E402  判官：行号与规则由它给
 from tools.check_style import AFTER_PUNCT, EMPH_RE  # noqa: E402  同一标点集
+from tools.common import writable_path  # noqa: E402
 
 FIX_RULES = ("quote-spacing", "bold-spacing", "italic-cjk", "no-html")
 CJK = "\u4e00-\u9fff"
@@ -67,7 +68,8 @@ def _issues_by_text(text):
     fd, tmp = tempfile.mkstemp(suffix=".md")
     os.close(fd)
     try:
-        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        target = writable_path(tmp)
+        with target.open("w", encoding="utf-8", newline="\n") as f:
             f.write(text)
         iss, _warn = check_style.check_file(tmp)
     finally:
@@ -106,7 +108,8 @@ def process(path, execute):
     final = _issues_by_text("\n".join(lines))
     residual = sum(len(set(r) & set(FIX_RULES)) for r in final.values())
     if execute and kept:
-        with open(path, "w", encoding="utf-8", newline="\n") as f:
+        target = writable_path(path)
+        with target.open("w", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(lines))
     return {"path": path, "lines": len(targets), "kept": kept,
             "rolled_back": rolled, "residual": residual}

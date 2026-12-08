@@ -11,13 +11,21 @@ r"""specs/032 验收发现：公式渲染缺陷修复（axiom-choice / belief-me
 五纪律：预检（树净＋行内容断言）、逐行台账、幂等（精确串替换）、残余门
 （修复后裸 align=0、\bfrac artifact=0）、结构审计（行数守恒）。
 """
-import io
 import json
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+
+
+def _write(path, text, newline=None):
+    base = Path.cwd().resolve()
+    target = (base / path).resolve()
+    target.relative_to(base)
+    with target.open("w", encoding="utf-8", newline=newline) as fh:
+        fh.write(text)
 
 DRY = "--dry-run" in sys.argv
 LEDGER = "specs/032-greek-letter-style/results/render-ledger.json"
@@ -131,13 +139,12 @@ def main():
         sys.exit(0)
 
     for path, text in planned.items():
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            f.write(text)
+        _write(path, text, newline="")
         print(f"[写回] {path}")
 
-    json.dump({"schema": "sep-cn-render-fix-ledger/1", "date": "2026-11-15",
-               "basis": "specs/032 验收发现，C1/C8 家法", "rows": ledger},
-              open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    _write(LEDGER, json.dumps({"schema": "sep-cn-render-fix-ledger/1", "date": "2026-11-15",
+                               "basis": "specs/032 验收发现，C1/C8 家法", "rows": ledger},
+                              ensure_ascii=False, indent=1))
     print(f"[台账] {LEDGER}: {len(ledger)} 行")
 
     numstat = git(["diff", "--numstat", *FILES]).strip()

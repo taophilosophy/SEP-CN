@@ -10,14 +10,22 @@ r"""specs/032 试金石回改：三件 A/C 类孤立希腊字母公式转文字�
 
 用法: python specs/032-greek-letter-style/bin/rewrite_pilot.py [--dry-run]
 """
-import io
 import json
 import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+
+
+def _write(path, text, newline=None):
+    base = Path.cwd().resolve()
+    target = (base / path).resolve()
+    target.relative_to(base)
+    with target.open("w", encoding="utf-8", newline=newline) as fh:
+        fh.write(text)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 os.chdir(ROOT)
@@ -128,14 +136,13 @@ def main():
         sys.exit(0)
 
     for path, (old, new, changed) in planned.items():
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            f.write(new)
+        _write(path, new, newline="")
         print(f"[写回] {path}: {changed} 处")
 
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
-    json.dump({"schema": "sep-cn-greek-ledger/1", "date": "2026-11-15",
-               "basis": "ADR-0049 proposed", "rows": ledger},
-              open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    _write(LEDGER, json.dumps({"schema": "sep-cn-greek-ledger/1", "date": "2026-11-15",
+                               "basis": "ADR-0049 proposed", "rows": ledger},
+                              ensure_ascii=False, indent=1))
     print(f"[台账] {LEDGER}: {len(ledger)} 行")
 
     # 结构审计

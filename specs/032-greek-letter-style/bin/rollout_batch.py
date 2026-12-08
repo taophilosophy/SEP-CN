@@ -12,14 +12,22 @@ r"""ADR-0049 铺开批次：全库孤立希腊字母公式→文字（试金石�
 
 用法: python specs/032-greek-letter-style/bin/rollout_batch.py [--dry-run]
 """
-import io
 import json
 import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+
+
+def _write(path, text, newline=None):
+    base = Path.cwd().resolve()
+    target = (base / path).resolve()
+    target.relative_to(base)
+    with target.open("w", encoding="utf-8", newline=newline) as fh:
+        fh.write(text)
 
 DRY = "--dry-run" in sys.argv
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
@@ -134,16 +142,15 @@ def main():
         sys.exit(0)
 
     for p, t in planned.items():
-        with open(p, "w", encoding="utf-8", newline="") as f:
-            f.write(t)
+        _write(p, t, newline="")
         print(f"[写回] {p} ({sum(1 for r in ledger if r['file'] == p)} 处)")
 
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
-    json.dump({"schema": "sep-cn-greek-rollout-ledger/1", "date": "2026-11-15",
-               "basis": "ADR-0049 accepted 铺开批次", "rows": ledger,
-               "c_deferred": {p: [{"line": ln, "span": s, "cmd": c} for ln, s, c in hits]
-                              for p, hits in sorted(c_hits.items())}},
-              open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    _write(LEDGER, json.dumps({"schema": "sep-cn-greek-rollout-ledger/1", "date": "2026-11-15",
+                               "basis": "ADR-0049 accepted 铺开批次", "rows": ledger,
+                               "c_deferred": {p: [{"line": ln, "span": s, "cmd": c} for ln, s, c in hits]
+                                              for p, hits in sorted(c_hits.items())}},
+                              ensure_ascii=False, indent=1))
     print(f"[台账] {LEDGER}: {len(ledger)} 行（C 嫌疑 {n_c} 处另列 c_deferred）")
 
     numstat = git(["diff", "--numstat", *sorted(planned)]).strip()

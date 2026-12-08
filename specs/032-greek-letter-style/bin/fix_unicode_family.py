@@ -16,13 +16,21 @@ Unicode 字符。宏语义由码点保真（en 原形 \lpar/\prurel/\bfrac 均�
 五纪律：预检（树净＋出现计数断言）、逐行台账、幂等、残余门（\\unicode=0）、
 结构审计（行数守恒）。
 """
-import io
 import json
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+
+
+def _write(path, text, newline=None):
+    base = Path.cwd().resolve()
+    target = (base / path).resolve()
+    target.relative_to(base)
+    with target.open("w", encoding="utf-8", newline=newline) as fh:
+        fh.write(text)
 
 DRY = "--dry-run" in sys.argv
 LEDGER = "specs/032-greek-letter-style/results/unicode-ledger.json"
@@ -99,13 +107,12 @@ def main():
         sys.exit(0)
 
     for path, (old_t, new_t) in planned.items():
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            f.write(new_t)
+        _write(path, new_t, newline="")
         print(f"[写回] {path}")
 
-    json.dump({"schema": "sep-cn-unicode-fix-ledger/1", "date": "2026-11-15",
-               "basis": "specs/032 验收发现，C1 家法展开优质形", "rows": ledger},
-              open(LEDGER, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    _write(LEDGER, json.dumps({"schema": "sep-cn-unicode-fix-ledger/1", "date": "2026-11-15",
+                               "basis": "specs/032 验收发现，C1 家法展开优质形", "rows": ledger},
+                              ensure_ascii=False, indent=1))
     print(f"[台账] {LEDGER}: {len(ledger)} 行")
 
     numstat = git(["diff", "--numstat", *FILES]).strip()
