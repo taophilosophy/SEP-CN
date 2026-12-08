@@ -11,16 +11,24 @@ import collections
 import json
 import os
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 RESULTS = os.path.join(HERE, '..', 'results')
+
+
+def _wopen(path, newline=None):
+    root = Path(__file__).resolve().parents[3]
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target.open("w", encoding="utf-8", newline=newline)
 CTRL = {'\x01': 'SOH', '\x02': 'STX', '\x03': 'ETX'}
 
 
 def main():
     dry = '--dry' in sys.argv
-    log = open(os.path.join(RESULTS, 'ctrl-clean-log.jsonl'), 'w', encoding='utf-8')
+    log = _wopen(os.path.join(RESULTS, 'ctrl-clean-log.jsonl'))
     files = 0
     total = 0
     for letter in sorted(os.listdir(REPO)):
@@ -43,7 +51,7 @@ def main():
             if not dry:
                 for c in CTRL:
                     text = text.replace(c, '')
-                open(path, 'w', encoding='utf-8', newline='').write(text)
+                _wopen(path, newline='').write(text)
     log.close()
     print(f'files: {files}, control chars removed: {total}'
           + (' (dry run)' if dry else ''))

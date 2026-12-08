@@ -21,10 +21,18 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 RESULTS = os.path.join(HERE, '..', 'results')
+
+
+def _wopen(path, newline=None):
+    root = Path(__file__).resolve().parents[3]
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target.open("w", encoding="utf-8", newline=newline)
 
 FENCE_RE = re.compile(r'(```|~~~)[^\n]*\n(?:[\s\S]*?\n\1[^\n]*|[\s\S]*$)')
 
@@ -200,8 +208,7 @@ def main():
     dry = '--dry' in sys.argv
     table = json.load(open(os.path.join(RESULTS, 'macro-table.json'),
                            encoding='utf-8'))
-    log = open(os.path.join(RESULTS, 'macro-expand-log.jsonl'), 'w',
-               encoding='utf-8')
+    log = _wopen(os.path.join(RESULTS, 'macro-expand-log.jsonl'))
     n_files = n_changes = 0
     for path in iter_zh_files():
         rel = os.path.relpath(path, REPO).replace('\\', '/')
@@ -223,7 +230,7 @@ def main():
                                   if isinstance(spec, dict) else 0,
                                   'count': cnt}, ensure_ascii=False) + '\n')
         if not dry:
-            open(path, 'w', encoding='utf-8', newline='').write(new_text)
+            _wopen(path, newline='').write(new_text)
     log.close()
     print(f'files touched: {n_files}, macro replacements: {n_changes}'
           + (' (dry run)' if dry else ''))

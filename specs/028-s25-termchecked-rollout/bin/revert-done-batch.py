@@ -8,6 +8,7 @@
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.dirname(os.path.abspath(__file__))))))
@@ -20,6 +21,14 @@ ACTOR = "pc6-m2.5-revert"
 REASON = "ADR-0053 全量 done 回炉（specs/028 §0-bis；先行批字头 a＋1）"
 
 
+def _write(path, text):
+    root = Path(SPEC).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+
 def main():
     batch = sys.argv[1] if len(sys.argv) > 1 else "a1"
     list_path = os.path.join(RESULTS, "rollback-done-%s-list.json" % batch)
@@ -30,9 +39,8 @@ def main():
     for slug in slugs:
         t = task_ops.load_task(slug)
         snapshot[slug] = t["state"] if t else "ERR:not-found"
-    json.dump(snapshot, open(os.path.join(
-        RESULTS, "rollback-done-%s-baseline.json" % batch), "w",
-        encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    _write(os.path.join(RESULTS, "rollback-done-%s-baseline.json" % batch),
+           json.dumps(snapshot, ensure_ascii=False, indent=1))
     manifest, ok, fail = [], 0, 0
     for slug in slugs:
         try:
@@ -44,10 +52,8 @@ def main():
             manifest.append({"slug": slug, "from": snapshot.get(slug),
                              "ok": False, "error": str(e)[:200]})
             fail += 1
-    with open(os.path.join(RESULTS, "rollback-done-%s-manifest.jsonl" % batch),
-              "w", encoding="utf-8", newline="\n") as f:
-        for m in manifest:
-            f.write(json.dumps(m, ensure_ascii=False) + "\n")
+    _write(os.path.join(RESULTS, "rollback-done-%s-manifest.jsonl" % batch),
+           "".join(json.dumps(m, ensure_ascii=False) + "\n" for m in manifest))
     print(json.dumps({"batch": batch, "listed": len(slugs), "ok": ok,
                       "fail": fail}, ensure_ascii=False))
     return 1 if fail else 0

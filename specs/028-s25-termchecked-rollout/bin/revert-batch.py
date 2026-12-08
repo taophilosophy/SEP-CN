@@ -9,6 +9,7 @@
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(
     os.path.dirname(os.path.abspath(__file__))))))
@@ -21,6 +22,14 @@ A1 = os.path.join(os.path.dirname(SPEC), "026-standards-tier3-rollout",
                   "results", "a1-task-states.json")
 ACTOR = "pc6-m2.5-revert"
 REASON = "ADR-0043 全量回退（specs/028 §5；185 全口径＋非 A1 在途件）"
+
+
+def _write(path, text):
+    root = Path(SPEC).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8") as fh:
+        fh.write(text)
 
 
 def main():
@@ -48,8 +57,7 @@ def main():
             rollback.append(slug)          # 在途超阶段件（含清单内 12+3）
         elif st == "done" and slug in listed:
             rollback.append(slug)          # A1 波及 done（清单 170）
-    json.dump(snapshot, open(os.path.join(RESULTS, "rollback-baseline.json"),
-                             "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    _write(os.path.join(RESULTS, "rollback-baseline.json"), json.dumps(snapshot, ensure_ascii=False, indent=1))
     manifest, ok, fail = [], 0, 0
     for slug in sorted(set(rollback)):
         try:
@@ -61,10 +69,8 @@ def main():
             manifest.append({"slug": slug, "from": snapshot.get(slug),
                              "ok": False, "error": str(e)[:200]})
             fail += 1
-    with open(os.path.join(RESULTS, "rollback-manifest.jsonl"), "w",
-              encoding="utf-8") as f:
-        for m in manifest:
-            f.write(json.dumps(m, ensure_ascii=False) + "\n")
+    _write(os.path.join(RESULTS, "rollback-manifest.jsonl"),
+           "".join(json.dumps(m, ensure_ascii=False) + "\n" for m in manifest))
     print(json.dumps({"rollback_target": len(set(rollback)), "ok": ok,
                       "fail": fail, "snapshot": len(snapshot)},
                      ensure_ascii=False))

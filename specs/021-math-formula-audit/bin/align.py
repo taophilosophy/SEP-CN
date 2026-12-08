@@ -20,9 +20,17 @@ import os
 import re
 import sys
 from collections import Counter
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, '..', 'results')
+
+
+def _wopen(path, newline=None):
+    root = Path(__file__).resolve().parents[3]
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target.open("w", encoding="utf-8", newline=newline)
 
 WS_RE = re.compile(r'\s+')
 TEXTISH_RE = re.compile(
@@ -147,7 +155,7 @@ def run_zh():
     en = load(os.path.join(RESULTS, 'en-formulas.jsonl'))
     zh = load(os.path.join(RESULTS, 'render-zh.jsonl'))
     mapping = pair_files(en, zh)
-    out = open(os.path.join(RESULTS, 'align-zh.jsonl'), 'w', encoding='utf-8')
+    out = _wopen(os.path.join(RESULTS, 'align-zh.jsonl'))
     summary = Counter()
     no_en = []
     for f, zseq in sorted(zh.items()):
@@ -175,8 +183,7 @@ def run_upstream():
         else:
             rel = f
         up_by_rel[rel] = seq
-    out = open(os.path.join(RESULTS, 'align-upstream.jsonl'), 'w',
-               encoding='utf-8')
+    out = _wopen(os.path.join(RESULTS, 'align-upstream.jsonl'))
     summary = Counter()
     for f, eseq in sorted(en.items()):
         useq = up_by_rel.get(f)

@@ -6,10 +6,18 @@
 import glob
 import json
 import os
-import re
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT_DIR = os.path.join(ROOT, 'specs', '023-triple-regression-audit', 'results')
+
+
+def _write(path, text):
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open("w", encoding="utf-8") as fh:
+        fh.write(text)
 
 IN_SCOPE = {'drafted', 's1_checked', 's2_checked', 's3_checked',
             'r1_reviewed', 'r2_reviewed', 'r3_reviewed', 'done'}
@@ -54,17 +62,16 @@ def main():
         })
     rows.sort(key=lambda r: r['slug'].lower())
     os.makedirs(OUT_DIR, exist_ok=True)
-    with open(os.path.join(OUT_DIR, 'queue.json'), 'w', encoding='utf-8') as f:
-        json.dump(rows, f, ensure_ascii=False, indent=1)
-    with open(os.path.join(OUT_DIR, 'queue.md'), 'w', encoding='utf-8') as f:
-        f.write('# 023 Phase 2 审校队列（%d 条，A2 口径）\n\n' % len(rows))
-        f.write('| # | slug | 状态 | zh 行数 | 018 镜像轴已核 |\n')
-        f.write('| ---- | ---- | ---- | ---- | ---- |\n')
-        for i, r in enumerate(rows, 1):
-            f.write('| %d | %s | %s | %d | %s |\n' % (
-                i, r['slug'], r['state'], r['zh_lines'],
-                '是' if r['prior_018'] else ''))
-        f.write('\n> 接力规则：按序号推进；已审者打勾移入 ledger-<letter>.md 台账行。\n')
+    _write(os.path.join(OUT_DIR, 'queue.json'), json.dumps(rows, ensure_ascii=False, indent=1))
+    lines = ['# 023 Phase 2 审校队列（%d 条，A2 口径）\n\n' % len(rows),
+             '| # | slug | 状态 | zh 行数 | 018 镜像轴已核 |\n',
+             '| ---- | ---- | ---- | ---- | ---- |\n']
+    for i, r in enumerate(rows, 1):
+        lines.append('| %d | %s | %s | %d | %s |\n' % (
+            i, r['slug'], r['state'], r['zh_lines'],
+            '是' if r['prior_018'] else ''))
+    lines.append('\n> 接力规则：按序号推进；已审者打勾移入 ledger-<letter>.md 台账行。\n')
+    _write(os.path.join(OUT_DIR, 'queue.md'), ''.join(lines))
     print('共 %d 条；018 已核 %d 条' % (len(rows), sum(r['prior_018'] for r in rows)))
     from collections import Counter
     print('状态分布:', dict(Counter(r['state'] for r in rows)))
