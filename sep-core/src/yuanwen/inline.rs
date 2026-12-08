@@ -632,21 +632,16 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
 /// - `href="../<slug>/"` / `]( ../<slug>/ )` → `../<letter>/<slug>.md`；
 /// - `href="../<letter>/<Name>.md"` 首字母大写按 `normalize_entry_slug` 归一。
 pub fn fix_crossrefs(md: &str) -> String {
-    static HREF_NOTES: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r#"href="notes\.html#(note-[A-Za-z0-9_-]+)""#).unwrap()
-    });
-    static MD_NOTES: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap()
-    });
-    static HREF_REL: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r#"href="\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^"]*)?""#).unwrap()
-    });
-    static MD_REL: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"\]\(\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^)]*)?\)").unwrap()
-    });
-    static HREF_CASE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r#"href="\.\./([A-Za-z0-9])/([A-Za-z0-9._-]+\.md)""#).unwrap()
-    });
+    static HREF_NOTES: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r#"href="notes\.html#(note-[A-Za-z0-9_-]+)""#).unwrap());
+    static MD_NOTES: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap());
+    static HREF_REL: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r#"href="\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^"]*)?""#).unwrap());
+    static MD_REL: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\]\(\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^)]*)?\)").unwrap());
+    static HREF_CASE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r#"href="\.\./([A-Za-z0-9])/([A-Za-z0-9._-]+\.md)""#).unwrap());
 
     let has_note = |ref_: &str| md.contains(&format!("[^{ref_}]:"));
     let out = HREF_NOTES.replace_all(md, |caps: &regex::Captures<'_>| {
@@ -683,18 +678,19 @@ pub fn fix_crossrefs(md: &str) -> String {
         let anchor = caps.get(2).map_or("", |m| m.as_str());
         format!("](../{}/{slug}.md{anchor})", entry_letter(&slug))
     });
-    HREF_CASE.replace_all(&out, |caps: &regex::Captures<'_>| {
-        let letter = &caps[1];
-        let name = &caps[2];
-        let stem = name.trim_end_matches(".md");
-        let fixed = normalize_entry_slug(stem);
-        if fixed == stem {
-            caps[0].to_string()
-        } else {
-            format!("href=\"../{letter}/{fixed}.md\"")
-        }
-    })
-    .to_string()
+    HREF_CASE
+        .replace_all(&out, |caps: &regex::Captures<'_>| {
+            let letter = &caps[1];
+            let name = &caps[2];
+            let stem = name.trim_end_matches(".md");
+            let fixed = normalize_entry_slug(stem);
+            if fixed == stem {
+                caps[0].to_string()
+            } else {
+                format!("href=\"../{letter}/{fixed}.md\"")
+            }
+        })
+        .to_string()
 }
 
 fn img_replace(tag: &str, slug: Option<&str>) -> String {
