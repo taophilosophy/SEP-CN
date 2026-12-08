@@ -36,6 +36,8 @@ except (AttributeError, ValueError, OSError):
     pass
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 SUMMARY = os.path.join(ROOT, "zh", "SUMMARY.md")
 TARGET = os.path.join(ROOT, "en", "SUMMARY-en.md")
 
@@ -170,7 +172,7 @@ def main(argv=None):
     if old == text:
         print("无变化，未写回")
         return 0
-    with open(args.out, "w", encoding="utf-8", newline="\n") as fh:
+    with writable_path(args.out).open("w", encoding="utf-8", newline="\n") as fh:
         fh.write(text)
     print("已写入 %s" % os.path.relpath(args.out, ROOT))
     return 0

@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from tools.common import read_text  # noqa: E402
+from tools.common import writable_path  # noqa: E402
 
 HAN = r"\u4e00-\u9fff\u3400-\u4dbf"
 _FENCE = re.compile(r"^[ \t]*```.*?^[ \t]*```", re.S | re.M)
@@ -303,7 +304,7 @@ def emit(payload, out=None, as_json=False):
     """统一输出：写文件（可选）＋stdout 摘要或 JSON。"""
     if out:
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
-        with open(out, "w", encoding="utf-8", newline="\n") as f:
+        with writable_path(out).open("w", encoding="utf-8", newline="\n") as f:
             json.dump(payload, f, ensure_ascii=False, indent=1)
     if as_json:
         print(json.dumps(payload, ensure_ascii=False, indent=1))

@@ -32,6 +32,8 @@ except (AttributeError, ValueError, OSError):
     pass
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 TASKS = os.path.join(ROOT, "tasks")
 JOURNAL = os.path.join(ROOT, "journal")
 
@@ -206,7 +208,7 @@ def main():
     if args.json:
         dst = args.json if os.path.isabs(args.json) else os.path.join(ROOT, args.json)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
-        with open(dst, "w", encoding="utf-8", newline="\n") as f:
+        with writable_path(dst).open("w", encoding="utf-8", newline="\n") as f:
             json.dump(report, f, ensure_ascii=False, indent=1)
             f.write("\n")
 

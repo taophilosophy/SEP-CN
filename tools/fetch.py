@@ -19,6 +19,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 from tools.common import http_log_path, sha256_bytes
+from tools.common import writable_path
 
 
 def _now_ms():
@@ -79,7 +80,7 @@ def get(url, dest=None, retries=3, timeout=60):
                 data = resp.read()
                 status = resp.status
             if dest:
-                with open(dest, "wb") as f:
+                with writable_path(dest).open("wb") as f:
                     f.write(data)
                     f.flush()
             _log(

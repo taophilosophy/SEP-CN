@@ -39,6 +39,7 @@ sys.path.insert(0, ROOT)
 
 from tools import task_ops  # noqa: E402
 from tools.common import read_text, write_text  # noqa: E402
+from tools.common import writable_path  # noqa: E402
 
 ACTOR = "wipe-2026-11-25"
 REASON = (
@@ -172,7 +173,7 @@ def main(argv=None):
 
     if args.apply:
         os.makedirs(os.path.dirname(REPORT), exist_ok=True)
-        with open(REPORT, "w", encoding="utf-8", newline="\n") as f:
+        with writable_path(REPORT).open("w", encoding="utf-8", newline="\n") as f:
             json.dump(
                 {
                     "schema": "wipe/v1",

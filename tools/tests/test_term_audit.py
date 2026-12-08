@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from contextlib import redirect_stdout
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -39,7 +40,7 @@ class TermAuditTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="audit_test_")
         self.reg = os.path.join(self.tmp, "reg.md")
-        open(self.reg, "w", encoding="utf-8").write(REG)
+        Path(self.reg).open("w", encoding="utf-8").write(REG)
         self.queries = os.path.join(self.tmp, "queries")
         write_cred(self.queries, "quuxological_realism", "ok", [{"cn": "虚构实在论", "en": "quuxological realism"}])
         write_cred(self.queries, "florbian_transfer", "ok", [{"cn": "花袍迁移", "en": "florbian transfer"}])

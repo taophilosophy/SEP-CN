@@ -7,6 +7,7 @@ import os
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
@@ -139,7 +140,7 @@ class CheckStagesTest(unittest.TestCase):
     def test_st8_stage_token_in_tasks_is_red(self):
         """反例 c：tasks 结构字段植入阶段号 1.2.3，ST8 写入禁令必红。"""
         with tempfile.TemporaryDirectory() as td:
-            with open(os.path.join(td, "t.json"), "w", encoding="utf-8") as f:
+            with Path(os.path.join(td, "t.json")).open("w", encoding="utf-8") as f:
                 json.dump({"kind": "retranslate", "state": "1.2.3"}, f)
             bad = _scan_stage_write_ban(td, td)
             self.assertTrue(bad, "阶段号写入应被拦截")

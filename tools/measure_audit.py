@@ -24,6 +24,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from tools.common import writable_path  # noqa: E402
 
 from tools import axis_lib as ax  # noqa: E402
 
@@ -271,7 +272,7 @@ def main():
         if args.init:
             data = merge(slug, data)
             os.makedirs(STATE_DIR, exist_ok=True)
-            with open(report_path(slug), "w", encoding="utf-8", newline="\n") as f:
+            with writable_path(report_path(slug)).open("w", encoding="utf-8", newline="\n") as f:
                 json.dump(data, f, ensure_ascii=False, indent=1)
         probs = gate(slug) if args.gate else []
         for x in probs:

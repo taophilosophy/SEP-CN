@@ -26,6 +26,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools.common import load_json, repo_path
+from tools.common import writable_path  # noqa: E402
 
 if (sys.stdout.encoding or "").lower().replace("-", "") != "utf8":
     sys.stdout.reconfigure(encoding="utf-8")
@@ -49,7 +50,7 @@ def load_ledger():
 def save_ledger(d):
     d["updated_at"] = now_iso()
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
-    with open(LEDGER, "w", encoding="utf-8", newline="\n") as f:
+    with writable_path(LEDGER).open("w", encoding="utf-8", newline="\n") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
         f.write("\n")
 

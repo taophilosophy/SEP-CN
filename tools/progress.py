@@ -22,6 +22,8 @@ try:
 except (AttributeError, ValueError, OSError):
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 JOURNAL = os.path.join(ROOT, "journal")
 PIPE = os.path.join(ROOT, "rules", "pipeline.json")
 # 核心翻译段（task_ops 状态机覆盖的 15 个节点中，存量真实走通的 7 个）：
@@ -399,7 +401,7 @@ def main():
         if "--out" in sys.argv
         else os.path.join(ROOT, "zh", "PROGRESS.md")
     )
-    with open(out, "w", encoding="utf-8", newline="\n") as f:
+    with writable_path(out).open("w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines))
     print(
         "生成 %s（正式词条 %d，核心段完成 %d，在途 %d，强制集完成 %d，完整饱和 %d，阻塞 %d）"

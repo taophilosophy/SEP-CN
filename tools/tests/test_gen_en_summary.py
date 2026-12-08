@@ -14,6 +14,7 @@ import os
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
@@ -60,7 +61,7 @@ class GroupRowTest(unittest.TestCase):
     def setUp(self):
         self.base = tempfile.mkdtemp()
         os.makedirs(os.path.join(self.base, "a"), exist_ok=True)
-        with open(os.path.join(self.base, "a", "aesthetic-experience.md"), "w", encoding="utf-8") as fh:
+        with Path(os.path.join(self.base, "a", "aesthetic-experience.md")).open("w", encoding="utf-8") as fh:
             fh.write("# stub\n")
 
     def tearDown(self):

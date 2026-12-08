@@ -28,6 +28,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import axis_lib as ax  # noqa: E402
 from tools.common import readable_path  # noqa: E402
+from tools.common import writable_path  # noqa: E402
 
 STATE_DIR = os.path.join(ax.ROOT, "state", "axis")
 TOOLS = os.path.join(ax.ROOT, "tools")
@@ -153,7 +154,7 @@ def report_path(slug):
 
 def save(slug, issues):
     os.makedirs(STATE_DIR, exist_ok=True)
-    with open(report_path(slug), "w", encoding="utf-8", newline="\n") as f:
+    with writable_path(report_path(slug)).open("w", encoding="utf-8", newline="\n") as f:
         json.dump({"schema": "grammar-report/v1", "slug": slug, "issues": issues}, f, ensure_ascii=False, indent=1)
 
 

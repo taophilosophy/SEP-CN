@@ -6,6 +6,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
@@ -21,7 +22,7 @@ class TestReferencedAssets(unittest.TestCase):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def scan(self, html):
-        with open(os.path.join(self.tmp, "index.html"), "w", encoding="utf-8") as f:
+        with Path(os.path.join(self.tmp, "index.html")).open("w", encoding="utf-8") as f:
             f.write("<html><body>%s</body></html>" % html)
         return fetch_audit.referenced_assets(os.path.basename(self.tmp))
 

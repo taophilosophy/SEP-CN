@@ -2,6 +2,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -182,7 +183,9 @@ def rewrite_h1(path, want):
     parts = text.split(nl)
     parts[0] = "# " + want
     out = (b"\xef\xbb\xbf" if bom else b"") + nl.join(parts).encode("utf-8")
-    with open(full, "wb") as f:
+    target = Path(full).resolve()
+    target.relative_to(Path(root).resolve())
+    with target.open("wb") as f:
         f.write(out)
 
 

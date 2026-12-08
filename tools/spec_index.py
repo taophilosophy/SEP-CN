@@ -17,6 +17,8 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 SPECS = os.path.join(ROOT, "specs")
 INDEX = os.path.join(SPECS, "README.md")
 
@@ -102,7 +104,7 @@ def main(argv=None):
             return 1
         print("specs/README.md 与目录一致")
         return 0
-    with open(INDEX, "w", encoding="utf-8", newline="\n") as f:
+    with writable_path(INDEX).open("w", encoding="utf-8", newline="\n") as f:
         f.write(text)
         f.flush()
         os.fsync(f.fileno())

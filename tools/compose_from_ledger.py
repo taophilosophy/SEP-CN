@@ -27,6 +27,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 os.chdir(ROOT)
 
 
@@ -184,7 +186,7 @@ def main():
     parts.append(body)
     doc = "\n\n".join(p for p in parts if p)
     if write:
-        with open(f"h/{slug}.md", "w", encoding="utf-8") as f:
+        with writable_path(f"h/{slug}.md").open("w", encoding="utf-8") as f:
             f.write(doc + "\n")
         print(f"WROTE h/{slug}.md ({len(doc)} bytes, {len(segs)} segs)")
     else:

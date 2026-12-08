@@ -35,6 +35,7 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 from tools.register_lib import norm_key, person_path, term_path  # noqa: E402
 
 REG = term_path()
@@ -193,7 +194,7 @@ def apply(spec_path, dry):
         for path, lines in ((REG, reg), (REN, ren)):
             with io.open(path, "w", encoding="utf-8", newline="") as f:
                 f.write("\n".join(lines))
-        _json.dump(pool_d, open(POOL, "w", encoding="utf-8"), ensure_ascii=False)
+        _json.dump(pool_d, writable_path(POOL).open("w", encoding="utf-8"), ensure_ascii=False)
         print("已写盘（含池）")
     return 0 if not miss else 1
 

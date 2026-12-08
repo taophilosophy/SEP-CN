@@ -29,6 +29,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from tools.common import writable_path  # noqa: E402
 
 from tools import axis_lib as ax  # noqa: E402
 
@@ -294,7 +295,7 @@ def main():
         cand = candidates(slug, text)
         if args.init:
             os.makedirs(STATE_DIR, exist_ok=True)
-            with open(os.path.join(STATE_DIR, slug + ".logic.jsonl"), "w", encoding="utf-8", newline="\n") as f:
+            with writable_path(os.path.join(STATE_DIR, slug + ".logic.jsonl")).open("w", encoding="utf-8", newline="\n") as f:
                 for r in rows:
                     f.write(json.dumps(r, ensure_ascii=False) + "\n")
         probs = gate(slug, rows) if args.gate else []

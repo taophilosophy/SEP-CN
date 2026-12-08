@@ -35,6 +35,8 @@ try:
 except (AttributeError, ValueError, OSError):
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 
 SKIP_DIRS = {
     ".git",
@@ -362,7 +364,7 @@ def main(argv=None):
     )
     if total:
         os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
-        with open(args.out, "w", encoding="utf-8", newline="") as f:
+        with writable_path(args.out).open("w", encoding="utf-8", newline="") as f:
             f.write(render(res))
         print("报告：%s" % args.out)
     else:

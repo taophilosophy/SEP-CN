@@ -15,6 +15,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SCRIPT = os.path.join(REPO, "tools", "check_summary.py")
@@ -40,7 +41,7 @@ class NavRowTest(unittest.TestCase):
     def write(self, rel, text):
         full = os.path.join(self.root, rel)
         os.makedirs(os.path.dirname(full) or self.root, exist_ok=True)
-        with open(full, "w", encoding="utf-8", newline="") as f:
+        with Path(full).open("w", encoding="utf-8", newline="") as f:
             f.write(text)
 
     def summary(self, *rows):

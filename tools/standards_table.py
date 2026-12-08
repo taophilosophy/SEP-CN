@@ -13,6 +13,8 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from tools.common import writable_path  # noqa: E402
 REG = os.path.join(ROOT, "rules", "standards.json")
 README = os.path.join(ROOT, "rules", "README.md")
 BEGIN = "<!-- standards:begin -->"
@@ -51,7 +53,7 @@ def main(argv=None):
             return 1
         print("README 标准表与 cited 同步")
         return 0
-    with open(README, "w", encoding="utf-8", newline="\n") as f:
+    with writable_path(README).open("w", encoding="utf-8", newline="\n") as f:
         f.write(new)
     print("已生成标准表（%d 行）" % (len(render().splitlines()) - 2))
     return 0

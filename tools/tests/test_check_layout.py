@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
@@ -75,7 +76,7 @@ class L4Test(unittest.TestCase):
                 os.makedirs(p, exist_ok=True)
             else:
                 os.makedirs(os.path.dirname(p) or d, exist_ok=True)
-                with open(p, "w", encoding="utf-8") as f:
+                with Path(p).open("w", encoding="utf-8") as f:
                     f.write("")
         return d
 

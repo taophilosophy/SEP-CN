@@ -40,6 +40,7 @@ from tools.common import (  # noqa: E402
     write_json_verified,
     write_text_verified,
 )
+from tools.common import writable_path  # noqa: E402
 
 BLOCK_OPEN_RE = re.compile(
     r'<(?P<tag>h1|h2|h3|h4|h5|h6|p|blockquote|table|ul|ol|dl|pre|div)\b(?P<attrs>[^>]*)>', re.I)
@@ -1940,7 +1941,7 @@ def convert_entry(slug):
                 os.remove(dst_f)
             continue
         data = open(src_f, 'rb').read()
-        with open(dst_f, 'wb') as fh:
+        with writable_path(dst_f).open('wb') as fh:
             fh.write(data)
         image_files.append('en/assets/%s/%s' % (slug, f))
 

@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
@@ -15,7 +16,7 @@ from tools import check_math_zh as cm  # noqa: E402
 def codes(text, name="sample.md"):
     d = tempfile.mkdtemp()
     p = os.path.join(d, name)
-    with open(p, "w", encoding="utf-8", newline="\n") as f:
+    with Path(p).open("w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     return {c for c, _s, _m in cm.check_file(p, "")}
 

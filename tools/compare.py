@@ -36,6 +36,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import fetch
 from tools.common import load_json, repo_path, sha256_file, utcnow_iso
+from tools.common import writable_path  # noqa: E402
 from tools.divergence import load_divergences
 
 # stdout 重包守卫：CI/unittest 下可能已是被别的模块重包过的流，重复包会关闭底层 buffer
@@ -243,7 +244,7 @@ def compare_slug(slug, new_html_path=None):
         outdir = repo_path("specs", "001-sep-sync-pipeline", "compare")
         os.makedirs(outdir, exist_ok=True)
         out_path = os.path.join(outdir, slug + ".json")
-        with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+        with writable_path(out_path).open("w", encoding="utf-8", newline="\n") as f:
             json.dump(result, f, ensure_ascii=False, indent=1)
         result["changes_file"] = os.path.relpath(out_path, repo_path(".")).replace(os.sep, "/")
     return result, (1 if changes else 0)

@@ -44,6 +44,7 @@ from urllib.request import Request
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools.common import load_json, repo_path, utcnow_iso  # noqa: E402
+from tools.common import writable_path  # noqa: E402
 from tools.net_guard import open_public, validate_public_url  # noqa: E402
 
 SITE = "https://plato.stanford.edu"
@@ -286,7 +287,7 @@ def _net_check(external, out, refresh=False):
                     time.sleep(2 * (attempt + 1))
             cache[url] = {"status": status, "checked_at": utcnow_iso()}
             checked += 1
-            with open(CACHE_PATH, "w", encoding="utf-8") as f:
+            with writable_path(CACHE_PATH).open("w", encoding="utf-8") as f:
                 json.dump(cache, f, ensure_ascii=False, indent=1)
         if status not in (200, 301, 302, 303, 307, 308, 999):
             dead.append({"url": url, "status": status})
