@@ -262,6 +262,25 @@ fn fix_spaced_autolinks(lines: &mut [String], fences: &[bool]) {
     }
 }
 
+/// 方括号跨度（字节偏移），用于避免把 `[说明: www.example.org]` 里的
+/// 裸地址包成 `<www.example.org>]`——那不是自动链接，且会改变正文文字。
+fn bracket_spans(s: &str) -> Vec<(usize, usize)> {
+    let mut spans = Vec::new();
+    let mut stack = Vec::new();
+    for (i, b) in s.bytes().enumerate() {
+        match b {
+            b'[' => stack.push(i),
+            b']' => {
+                if let Some(start) = stack.pop() {
+                    spans.push((start, i + 1));
+                }
+            }
+            _ => {}
+        }
+    }
+    spans
+}
+
 fn normalize_bare_urls(lines: &mut [String], fences: &[bool]) {
     for (i, line) in lines.iter_mut().enumerate() {
         if fences[i] {
@@ -273,9 +292,14 @@ fn normalize_bare_urls(lines: &mut [String], fences: &[bool]) {
                 format!("<{}>", caps.get(0).unwrap().as_str())
             })
             .to_string();
+        let spans = bracket_spans(&s);
         let s = BARE_URL_RE
             .replace_all(&s, |caps: &regex::Captures| {
-                let url = caps.get(0).unwrap().as_str().trim_end_matches([',', ';', ':']);
+                let m = caps.get(0).unwrap();
+                if spans.iter().any(|(a, b)| m.start() >= *a && m.end() <= *b) {
+                    return m.as_str().to_string();
+                }
+                let url = m.as_str().trim_end_matches([',', ';', ':']);
                 format!("<{url}>")
             })
             .to_string();
@@ -1170,5 +1194,14 @@ mod tests {
         let input = "# T\ntext\n\n- a\n\n| A | B |\n| --- | --- |\n| x | y |\n";
         let once = normalize_markdown(input);
         assert_eq!(once, normalize_markdown(&once));
+    }
+
+    #[test]
+    fn bare_url_in_brackets_untouched() {
+        assert_eq!(
+            normalize_markdown("note [available on line: www.example.org]"),
+            "note [available on line: www.example.org]"
+        );
+        assert_eq!(normalize_markdown("see www.example.org"), "see <www.example.org>");
     }
 }
