@@ -1,0 +1,60 @@
+{
+ "schema": "sep-backfill/v1",
+ "summary": {
+  "date": "2026-12-05",
+  "apply": false,
+  "scope": "partial",
+  "gate_version": "sep-pipeline/v2@2026-11-25",
+  "targets": 2,
+  "nodes": {
+   "ex-04": 0,
+   "rv-01": 0,
+   "rv-02": 0
+  },
+  "fails": {
+   "ex-04": 0,
+   "rv-01": 0,
+   "rv-02": 0
+  }
+ },
+ "entries": [
+  {
+   "slug": "action",
+   "state": "done",
+   "zh_doc": "zh/a/action.md",
+   "nodes": {
+    "ex-04": {
+     "status": "already-pass",
+     "detail": "journal 已有该节点 pass（含本批次先行记账）"
+    },
+    "rv-01": {
+     "status": "already-pass",
+     "detail": "journal 已有该节点 pass（含本批次先行记账）"
+    },
+    "rv-02": {
+     "status": "already-pass",
+     "detail": "journal 已有该节点 pass（含本批次先行记账）"
+    }
+   }
+  },
+  {
+   "slug": "axiom-choice",
+   "state": "done",
+   "zh_doc": "zh/a/axiom-choice.md",
+   "nodes": {
+    "ex-04": {
+     "status": "already-pass",
+     "detail": "journal 已有该节点 pass（含本批次先行记账）"
+    },
+    "rv-01": {
+     "status": "already-pass",
+     "detail": "journal 已有该节点 pass（含本批次先行记账）"
+    },
+    "rv-02": {
+     "status": "already-pass",
+     "detail": "journal 已有该节点 pass（含本批次先行记账）"
+    }
+   }
+  }
+ ]
+}
