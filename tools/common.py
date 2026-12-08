@@ -107,9 +107,8 @@ def sha256_bytes(data):
 
 
 def sha256_file(path):
-    path = str(readable_path(path))
     h = hashlib.sha256()
-    with open(path, "rb") as f:
+    with Path(readable_path(path)).open("rb") as f:
         for chunk in iter(lambda: f.read(1 << 16), b""):
             h.update(chunk)
     return h.hexdigest()
@@ -117,8 +116,7 @@ def sha256_file(path):
 
 def read_text(path):
     """UTF-8 无 BOM 读入；容忍带 BOM 的历史文件但返回已剥离内容。"""
-    path = str(readable_path(path))
-    with open(path, "rb") as f:
+    with Path(readable_path(path)).open("rb") as f:
         data = f.read()
     if data.startswith(b"\xef\xbb\xbf"):
         data = data[3:]
@@ -128,7 +126,7 @@ def read_text(path):
 def write_text(path, text):
     """UTF-8 无 BOM、LF 行尾写入。"""
     data = text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
-    target = writable_path(path)
+    target = Path(writable_path(path))
     with target.open("wb") as f:
         f.write(data)
 
@@ -136,7 +134,7 @@ def write_text(path, text):
 def write_text_verified(path, text):
     """写文本并读回比对（零信任：SMB 写入可能静默不一致），重试 3 次。"""
     data = text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
-    target = writable_path(path)
+    target = Path(writable_path(path))
     last = None
     for attempt in range(3):
         try:
@@ -163,8 +161,8 @@ def write_json_verified(path, obj):
     最终读回再比对一次。任一环节不符抛 OSError，绝不留半截文件。
     """
     data = json.dumps(obj, ensure_ascii=False, indent=2).encode("utf-8")
-    path = str(writable_path(path))
-    directory = os.path.dirname(path)
+    target = Path(writable_path(path))
+    directory = target.parent
     os.makedirs(directory, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=directory, suffix=".tmp")
     try:
@@ -172,13 +170,13 @@ def write_json_verified(path, obj):
             f.write(data)
             f.flush()
             os.fsync(f.fileno())
-        with open(tmp, "rb") as f:
+        with Path(tmp).open("rb") as f:
             if f.read() != data:
                 raise OSError("write_json_verified: temp file content mismatch: %s" % tmp)
         # os.replace 在 Windows 上会因他进程持有句柄瞬时失败（并发抓取窗口），重试放行
         for attempt in range(5):
             try:
-                os.replace(tmp, path)
+                os.replace(tmp, target)
                 break
             except PermissionError:
                 if attempt == 4:
