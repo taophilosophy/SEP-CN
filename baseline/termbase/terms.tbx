@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9263; keys_unique=9263; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9275; keys_unique=9275; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -22493,6 +22493,51 @@
         <langSec xml:lang="en"><termSec><term>cantor space</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>康托尔空间</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-3438931f3c991058">
+        <descrip type="key">chaotic dynamics</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">对初始条件高度敏感、轨道长期不可预测的动力系统行为</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9266</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>chaotic dynamics</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>混沌动力学</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-074c042ab4717441">
+        <descrip type="key">classical chaos</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">经典力学框架内出现的对初始条件敏感的运动</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9268</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>classical chaos</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>经典混沌</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ccc37a3bbf1c2cee">
+        <descrip type="key">chaotic behavior</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">初始条件微小差异随时间指数放大的运动模式</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9274</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>chaotic behavior</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>混沌行为</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -28618,6 +28663,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="en"><termSec><term>disease classification</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>疾病分类</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-fed36c478fa9461a">
+        <descrip type="key">dynamical system</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">由状态空间与演化规则构成的数学对象</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">9267</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>dynamical system</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>动力系统</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e6670a7a41e60d76">
         <descrip type="key">E-language</descrip>
@@ -35072,6 +35132,21 @@
         <langSec xml:lang="el"><termSec><term>ε-notation</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>ε 记号</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-6b77fcdc64dbcb8c">
+        <descrip type="key">ergodic hierarchy</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">按混合强度递增排列的遍历性层级</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9270</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>ergodic hierarchy</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>遍历层级</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
         <descrip type="source">审定名词库（termonline-all·马克思主义·其他部分·主要思想流派·马克思恩格斯时期，2026-11-18 JWT 直连凭证）</descrip>
@@ -38544,6 +38619,21 @@
         <langSec xml:lang="en"><termSec><term>fair coin</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>公平硬币</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-5ce55f0ababd030d">
+        <descrip type="key">faithful model</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">在相关方面与目标系统保持结构对应的模型</descrip>
+        <descrip type="source">学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">9272</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>faithful model</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>忠实模型</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-771d127a419f95e7">
         <descrip type="key">Gale-Shapley algorithm</descrip>
         <descrip type="source">学界通行译法（匹配理论通行）；凭证 2026-11-07</descrip>
@@ -41374,6 +41464,21 @@
         <descrip type="order">3392</descrip>
         <descrip type="firstOccurrence">gianfrancesco-pico</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>裸形智者</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-dcf7223d136bd385">
+        <descrip type="key">global lyapunov exponent</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">沿整个吸引子平均的轨道分离速率</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">G</descrip>
+        <descrip type="order">9276</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>global lyapunov exponent</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>全局李雅普诺夫指数</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-825000433378aefc">
         <descrip type="key">ha-Emunah ha-Ramah</descrip>
@@ -57003,6 +57108,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>lebesgue measure</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>勒贝格测度</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-943c6034c73d3b3e">
+        <descrip type="key">lyapunov exponent</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">刻画动力系统中相邻轨道指数分离速率的量</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">9265</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>lyapunov exponent</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>李雅普诺夫指数</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d8a2743a13184ddb">
         <descrip type="key">M-belief</descrip>
@@ -82702,6 +82822,36 @@
         <langSec xml:lang="en"><termSec><term>Quodlibeta Septem</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《自由论题》（Seven Quodlibets 作《七个自由论题》）</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-8c074866b43db732">
+        <descrip type="key">quantum chaology</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">研究量子系统在经典对应混沌极限下行为的领域</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">Q</descrip>
+        <descrip type="order">9269</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>quantum chaology</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>量子混沌学</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-8f7bc934e49ba039">
+        <descrip type="key">quantum system</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">用量子态与算符描述其状态的物理系统</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">Q</descrip>
+        <descrip type="order">9273</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>quantum system</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>量子系统</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-445a84b2b72b09b1">
         <descrip type="key">Rabbanites</descrip>
         <descrip type="source">学界惯例；犹太教史通行（与 Karaites 卡拉派对举）；凭证 2026-11-10</descrip>
@@ -99833,6 +99983,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>系统论</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-06f760a9543d0ddb">
+        <descrip type="key">strong mixing</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">任意两个可测集在长时间演化后趋于独立的性质</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9271</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>strong mixing</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>强混合</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
         <descrip type="source">triangular norm 通行译法；凭证 2026-11-09</descrip>
@@ -106260,6 +106425,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="en"><termSec><term>tissue organization</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>组织结构</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-d12344a0709c81fe">
+        <descrip type="key">target system</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">被建模或被解释的现实对象或过程</descrip>
+        <descrip type="source">学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">9275</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>target system</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>目标系统</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-59feaa880a8f8f40">
         <descrip type="key">U.S. Coast Survey</descrip>

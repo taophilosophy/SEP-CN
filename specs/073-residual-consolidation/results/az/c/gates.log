@@ -1,4 +1,4 @@
-# 073-I-c gates — 2026-12-09（只读三源＋21 条术语写入：pilot 15＋B2 6）
+# 073-I-c gates — 2026-12-09（只读三源＋33 条术语写入：pilot 15＋B2 6＋B3 12）
 
 ## sep check terms
 exit 0 hard [] dangling 0
@@ -47,5 +47,13 @@ term-concepts --strict exit 0 missing_count 0
 check terms exit 0 hard [] dangling 0
 render --check exit 0 up_to_date True entries 9263
 check --idempotent exit 0 entries 9263 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B3（chaos 12 条；TBX 9,275）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9275
+check --idempotent exit 0 entries 9275 idempotent True
 check-md exit 0
 check junk exit 0 hits 0

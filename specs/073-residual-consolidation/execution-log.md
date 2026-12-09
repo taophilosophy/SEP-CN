@@ -310,6 +310,13 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b2.tsv`、`tasks/manifests/2026-12-09-azc-b2.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-09 — I-c B3 批（chaos 12 条）
+
+1. **写入**：lyapunov exponent→李雅普诺夫指数、chaotic dynamics→混沌动力学、dynamical system→动力系统、classical chaos→经典混沌、quantum chaology→量子混沌学、ergodic hierarchy→遍历层级、strong mixing→强混合、faithful model→忠实模型、quantum system→量子系统、chaotic behavior→混沌行为、target system→目标系统、global lyapunov exponent→全局李雅普诺夫指数；TBX 9,263→9,275，概念行累计 33 条。
+2. **核证**：Tavily 检索混沌动力学／李雅普诺夫指数／动力系统／量子混沌等中文用例（2026-12-09）。
+3. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date、`check --idempotent` true、`check-md` 0、`check junk` 0。
+4. **证据**：`results/az/c/adjudication-b3.tsv`、`tasks/manifests/2026-12-09-azc-b3.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

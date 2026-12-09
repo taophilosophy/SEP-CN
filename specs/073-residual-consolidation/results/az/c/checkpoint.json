@@ -5,7 +5,7 @@
   "baseline": {
     "head": "1ca9f66c9",
     "head_note": "I0 重钉 de9616392；后续并行 CI action ed63e0ff5 与 I-c 试点提交；内容树仅 TBX 因本轮 3 条写入前进",
-    "terms_sha256": "4f7aa9c0ae46f5708dcc20ceeb32534bebfc943fbdaff07ecb18fd3d98345504",
+    "terms_sha256": "a3ded6ff2b692e5ca4bc628021144587eae94016b83b3637dd8265e5ed9d762d",
     "persons_sha256": "fa8821714e7d4b2e833f725c1c106de0b935e5127908182a49f31e3990fd70c1",
     "pool_sha256": "0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007"
   },
@@ -65,9 +65,21 @@
     "cantor space",
     "fair coin",
     "binary sequence",
-    "infinite sequence"
+    "infinite sequence",
+    "lyapunov exponent",
+    "chaotic dynamics",
+    "dynamical system",
+    "classical chaos",
+    "quantum chaology",
+    "ergodic hierarchy",
+    "strong mixing",
+    "faithful model",
+    "quantum system",
+    "chaotic behavior",
+    "target system",
+    "global lyapunov exponent"
   ],
-  "concept_rows": 21,
+  "concept_rows": 33,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -78,7 +90,7 @@
     "第二批写入 conventional justice→习俗正义、immoralism→非道德主义；TBX 9,245→9,247，概念行 5 条",
     "第三批写入 10 条医学／生物学术语；TBX 9,247→9,257，概念行 15 条；仅剩 B_check 3（superior man／real ruler／absurd reasoning）"
   ],
-  "next": "B2 继续 chance-randomness 余项（principal principle／place selections／schnorr randomness 等）与 chaos／common-knowledge；I-c 余 166 件",
+  "next": "B3 后继续 chance-randomness 余项（principal principle／place selections／schnorr randomness 等）与 common-knowledge；I-c 余 165 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
@@ -106,5 +118,17 @@
     "concept_rows": 6,
     "manifest": "tasks/manifests/2026-12-09-azc-b2.json",
     "adjudication": "results/az/c/adjudication-b2.tsv"
+  },
+  "b3": {
+    "slugs": [
+      "chaos"
+    ],
+    "terms": 12,
+    "grades": {
+      "A_direct": 12
+    },
+    "concept_rows": 12,
+    "manifest": "tasks/manifests/2026-12-09-azc-b3.json",
+    "adjudication": "results/az/c/adjudication-b3.tsv"
   }
 }
