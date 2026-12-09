@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9356; keys_unique=9356; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9366; keys_unique=9366; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -22883,6 +22883,21 @@
         <langSec xml:lang="en"><termSec><term>classical compatibilist</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>古典相容论者</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-9b859196b8e36945">
+        <descrip type="key">carnap sentence</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">以理论公设的存在量化刻画理论内容的语句</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9359</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>carnap sentence</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>卡尔纳普语句</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -35642,6 +35657,21 @@
         <langSec xml:lang="en"><termSec><term>elementary experiences</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>基本经验</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-d893d7bd64766f14">
+        <descrip type="key">external questions</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">关于语言框架本身是否采纳的问题</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9361</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>external questions</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>外部问题</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
         <descrip type="source">审定名词库（termonline-all·马克思主义·其他部分·主要思想流派·马克思恩格斯时期，2026-11-18 JWT 直连凭证）</descrip>
@@ -39143,6 +39173,21 @@
         <descrip type="firstOccurrence">compatibilism</descrip>
         <langSec xml:lang="en"><termSec><term>first-order desires</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>一阶欲望</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-65d939c5748fbc35">
+        <descrip type="key">formal mode</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">以句法方式谈论语言表达式的说话方式</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“形式说话方式”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">9360</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>formal mode</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>形式方式</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-771d127a419f95e7">
         <descrip type="key">Gale-Shapley algorithm</descrip>
@@ -51282,6 +51327,21 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>intensional semantics</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>内涵语义学</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-0a618edf573f80aa">
+        <descrip type="key">internal questions</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">在既定语言框架内部提出并可回答的问题</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9365</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>internal questions</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>内部问题</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
@@ -65715,6 +65775,21 @@
         <langSec xml:lang="en"><termSec><term>manipulation cases</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>操纵案例</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-c549278b51b9d7af">
+        <descrip type="key">material mode</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">以对象语言方式谈论语言表达式的说话方式</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“实质说话方式”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9364</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>material mode</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>实质方式</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
         <descrip type="source">学界惯例（教法案例术语）</descrip>
@@ -72070,6 +72145,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>outcome sequence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>结果序列</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-05b6ae035f3ed9ac">
+        <descrip type="key">observation language</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">由观察词项构成、直接描述可观察事实的语言</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">O</descrip>
+        <descrip type="order">9362</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>observation language</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>观察语言</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-72505d7a0bdb381c">
         <descrip type="key">p-hacking</descrip>
@@ -82752,6 +82842,36 @@
         <langSec xml:lang="en"><termSec><term>phenomenalist constitution</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>现象主义构造</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-3819b563bd7ae32e">
+        <descrip type="key">protocol sentences</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">记录直接观察经验、作为科学确证基础的语句</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；学界未见固定中译，通行直译</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9363</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>protocol sentences</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>记录语句</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a96af84e23c550f0">
+        <descrip type="key">principle of tolerance</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">允许自由选择语言框架、不以唯一逻辑为限的原则</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；亦译“容忍原则”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9366</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>principle of tolerance</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>宽容原则</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -88572,6 +88692,21 @@
         <descrip type="firstOccurrence">compatibilism</descrip>
         <langSec xml:lang="en"><termSec><term>responsible agency</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>责任能动性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-0986036a48691e76">
+        <descrip type="key">reduction sentence</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">以条件句把理论词项还原为观察词项的语句</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">9367</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>reduction sentence</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>还原语句</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
@@ -101167,6 +101302,21 @@
         <descrip type="firstOccurrence">compatibilism</descrip>
         <langSec xml:lang="en"><termSec><term>second-order desires</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>二阶欲望</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-f58602c7801e8786">
+        <descrip type="key">semantic rules</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">规定语言表达式意义与真值条件的规则</descrip>
+        <descrip type="source">学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9358</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>semantic rules</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>语义规则</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>

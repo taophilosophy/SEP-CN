@@ -1901,6 +1901,7 @@
 | constitution system | constitution system | 构造系统 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | consequence argument | consequence argument | 后果论证 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | classical compatibilist | classical compatibilist | 古典相容论者 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| carnap sentence | carnap sentence | 卡尔纳普语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2961,6 +2962,7 @@
 | electron density | electron density | 电子密度 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 | exclusive cp-laws | exclusive cp-laws | 排他性 CP 定律 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
 | elementary experiences | elementary experiences | 基本经验 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| external questions | external questions | 外部问题 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例 | 2026-12-10 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3255,6 +3257,7 @@
 | fair coin | fair coin | 公平硬币 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | faithful model | faithful model | 忠实模型 | chaos | 学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | first-order desires | first-order desires | 一阶欲望 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| formal mode | formal mode | 形式方式 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“形式说话方式” | 2026-12-10 |
 ## G
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4268,6 +4271,7 @@
 | infinite sequence | infinite sequence | 无限序列 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | information partition | information partition | 信息划分 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | intensional semantics | intensional semantics | 内涵语义学 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| internal questions | internal questions | 内部问题 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例 | 2026-12-10 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5466,6 +5470,7 @@
 | molecular shape | molecular shape | 分子形状 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 | manipulation argument | manipulation argument | 操纵论证 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement） | 2026-12-10 |
 | manipulation cases | manipulation cases | 操纵案例 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement） | 2026-12-10 |
+| material mode | material mode | 实质方式 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“实质说话方式” | 2026-12-10 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5999,6 +6004,7 @@
 | ω-provability | ω-provability | ω-可证性 | logic-provability | 本词条定案（Japaridze GLB） | 2026-11-05 |
 
 | outcome sequence | outcome sequence | 结果序列 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| observation language | observation language | 观察语言 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## P
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6882,6 +6888,8 @@
 | periodic orbit | periodic orbit | 周期轨道 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | periodic table | periodic table | 元素周期表 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 | phenomenalist constitution | phenomenalist constitution | 现象主义构造 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| protocol sentences | protocol sentences | 记录语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；学界未见固定中译，通行直译 | 2026-12-10 |
+| principle of tolerance | principle of tolerance | 宽容原则 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；亦译“容忍原则” | 2026-12-10 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7372,6 +7380,7 @@
 | reaction mechanism | reaction mechanism | 反应机理 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 | ramsey sentence | ramsey sentence | 拉姆齐语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | responsible agency | responsible agency | 责任能动性 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| reduction sentence | reduction sentence | 还原语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## S
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8408,6 +8417,7 @@
 | stability theory | stability theory | 稳定性理论 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
 | source incompatibilist argument | source incompatibilist argument | 来源不相容论论证 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | second-order desires | second-order desires | 二阶欲望 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| semantic rules | semantic rules | 语义规则 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

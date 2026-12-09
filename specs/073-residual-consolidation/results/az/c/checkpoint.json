@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b12-complete",
+  "status": "b13-complete",
   "at": "2026-12-10",
   "baseline": {
     "head": "1ca9f66c9",
@@ -158,9 +158,19 @@
     "responsible agency",
     "ultimate source",
     "first-order desires",
-    "second-order desires"
+    "second-order desires",
+    "semantic rules",
+    "carnap sentence",
+    "formal mode",
+    "external questions",
+    "observation language",
+    "protocol sentences",
+    "material mode",
+    "internal questions",
+    "principle of tolerance",
+    "reduction sentence"
   ],
-  "concept_rows": 114,
+  "concept_rows": 124,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -178,9 +188,10 @@
     "B9 写入化学哲学 10 条（chemistry）；TBX 9,316→9,326，概念行 84 条；跨日批次日期改记 2026-12-10；化学哲学在 mu-lu-s 为物理科学哲学下 ### 分区，学科域按二级分区记“科学、逻辑与数学.物理科学哲学”",
     "B10 写入其他条件不变律 10 条（ceteris-paribus）；TBX 9,326→9,336，概念行 94 条；cp-laws 的 CP 保留缩写并在依据注明；normal conditions／counterfactual suppositions／normic laws 池标 person 按短语登记",
     "B11 写入卡尔纳普 10 条（carnap）；TBX 9,336→9,346，概念行 104 条；constitution system 从 zh 既译“逻辑构造系统”取“构造系统”；分析—综合区分用一字线",
-    "B12 写入相容论与自由意志 10 条（compatibilism）；TBX 9,346→9,356，概念行 114 条；source incompatibilist 取“来源不相容论”，ultimate source 取“终极来源”；二阶欲望 freq 5 因与一阶成对而登记"
+    "B12 写入相容论与自由意志 10 条（compatibilism）；TBX 9,346→9,356，概念行 114 条；source incompatibilist 取“来源不相容论”，ultimate source 取“终极来源”；二阶欲望 freq 5 因与一阶成对而登记",
+    "B13 写入卡尔纳普余项 10 条（carnap）；TBX 9,356→9,366，概念行 124 条；内部／外部问题、观察语言有中国社会科学网与中文教材用例；记录语句／宽容原则／还原语句为通行直译"
   ],
-  "next": "carnap 余项（protocol sentences／tolerance／internal-external questions 等）与 compatibilism 余项（mesh problem／manipulation 细节）可续；critical-theory（critical theorists 等）为新料；chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus 余项可续；B_check 3 待回源；I-c 余 168 件",
+  "next": "carnap 余项（explication／pseudo-object sentences／protocol language 等）与 compatibilism 余项（mesh problem 等）可续；critical-theory（discourse theory／human interests 等）为新料；chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus 余项可续；B_check 3 待回源；I-c 余 168 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
@@ -329,5 +340,17 @@
     "concept_rows": 10,
     "manifest": "tasks/manifests/2026-12-10-azc-b12.json",
     "adjudication": "results/az/c/adjudication-b12.tsv"
+  },
+  "b13": {
+    "slugs": [
+      "carnap"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b13.json",
+    "adjudication": "results/az/c/adjudication-b13.tsv"
   }
 }

@@ -389,6 +389,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,356、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b12.tsv`、`tasks/manifests/2026-12-10-azc-b12.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B13 批（卡尔纳普余项 10 条）
+
+1. **写入**：semantic rules→语义规则、carnap sentence→卡尔纳普语句、formal mode→形式方式、external questions→外部问题、observation language→观察语言、protocol sentences→记录语句、material mode→实质方式、internal questions→内部问题、principle of tolerance→宽容原则、reduction sentence→还原语句；首见 carnap；TBX 9,356→9,366，概念行累计 124 条。
+2. **译名凭证**：内部／外部问题、观察语言有中国社会科学网与中文教材用例；记录语句／宽容原则／还原语句为通行直译，凭证注明；formal／material mode 亦译“形式／实质说话方式”。
+3. **低freq补录**：principle of tolerance 与 reduction sentence 池频各 1，因是卡尔纳普关键术语随批登记。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,366、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b13.tsv`、`tasks/manifests/2026-12-10-azc-b13.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
