@@ -373,6 +373,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,336、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b10.tsv`、`tasks/manifests/2026-12-10-azc-b10.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B11 批（卡尔纳普 10 条）
+
+1. **写入**：constitution system→构造系统、logical foundations→逻辑基础、analytic-synthetic distinction→分析—综合区分、logical syntax of language→语言的逻辑句法、theoretical concepts→理论概念、phenomenalist constitution→现象主义构造、ramsey sentence→拉姆齐语句、intensional semantics→内涵语义学、linguistic framework→语言框架、elementary experiences→基本经验；首见 carnap；TBX 9,336→9,346，概念行累计 104 条。
+2. **译名凭证**：构造系统从 zh 既译“逻辑构造系统”（stebbing）取词；基本经验／phenomenalist constitution 参 Tavily 卡尔纳普《世界的逻辑构造》中文资料；分析—综合区分用一字线。
+3. **类型纠偏**：`logical foundations`／`theoretical concepts`／`intensional semantics` 候选池标 person，按短语登记。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,346、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b11.tsv`、`tasks/manifests/2026-12-10-azc-b11.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

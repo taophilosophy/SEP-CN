@@ -778,6 +778,7 @@
 | aumann correlated equilibrium | aumann correlated equilibrium | 奥曼相关均衡 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | admissible place selection | admissible place selection | 容许位置选择 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | atomic number | atomic number | 原子序数 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| analytic-synthetic distinction | analytic-synthetic distinction | 分析—综合区分 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1896,6 +1897,7 @@
 | chemical properties | chemical properties | 化学性质 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 | comparative cp-laws | comparative cp-laws | 比较性 CP 定律 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
 | counterfactual suppositions | counterfactual suppositions | 反事实假设 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| constitution system | constitution system | 构造系统 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2955,6 +2957,7 @@
 | effectively computable | effectively computable | 有效可计算 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | electron density | electron density | 电子密度 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 | exclusive cp-laws | exclusive cp-laws | 排他性 CP 定律 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| elementary experiences | elementary experiences | 基本经验 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4260,6 +4263,7 @@
 | immoralism | immoralism | 非道德主义 | callicles-thrasymachus | 学界通行（尼采研究常用“非道德主义”）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus | 2026-12-09 |
 | infinite sequence | infinite sequence | 无限序列 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | information partition | information partition | 信息划分 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| intensional semantics | intensional semantics | 内涵语义学 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4797,6 +4801,9 @@
 | lyapunov exponent | lyapunov exponent | 李雅普诺夫指数 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | limit frequency | limit frequency | 极限频率 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | logistic map | logistic map | 逻辑斯谛映射 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| logical syntax of language | logical syntax of language | 语言的逻辑句法 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| linguistic framework | linguistic framework | 语言框架 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| logical foundations | logical foundations | 逻辑基础 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## M
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6868,6 +6875,7 @@
 | prefix-free kolmogorov complexity | prefix-free kolmogorov complexity | 无前缀柯尔莫哥洛夫复杂度 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | periodic orbit | periodic orbit | 周期轨道 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | periodic table | periodic table | 元素周期表 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| phenomenalist constitution | phenomenalist constitution | 现象主义构造 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7356,6 +7364,7 @@
 | ryōshu | 領主 | 领主 | kokugaku-school | 日本近世社会；学界通行 | 2026-11-28 |
 
 | reaction mechanism | reaction mechanism | 反应机理 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| ramsey sentence | ramsey sentence | 拉姆齐语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## S
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8924,6 +8933,7 @@
 
 | tissue organization | tissue organization | 组织结构 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | target system | target system | 目标系统 | chaos | 学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| theoretical concepts | theoretical concepts | 理论概念 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 ## U
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

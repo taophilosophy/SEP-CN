@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b10-complete",
+  "status": "b11-complete",
   "at": "2026-12-10",
   "baseline": {
     "head": "1ca9f66c9",
@@ -138,9 +138,19 @@
     "best system",
     "normic laws",
     "special science laws",
-    "stability theory"
+    "stability theory",
+    "constitution system",
+    "logical foundations",
+    "analytic-synthetic distinction",
+    "logical syntax of language",
+    "theoretical concepts",
+    "phenomenalist constitution",
+    "ramsey sentence",
+    "intensional semantics",
+    "linguistic framework",
+    "elementary experiences"
   ],
-  "concept_rows": 94,
+  "concept_rows": 104,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -156,9 +166,10 @@
     "B7 写入概率论基础与算法随机性 10 条（chance-randomness）；TBX 9,296→9,306，概念行 64 条；principal principle／commonplace thesis／single-case chance 学界未见固定中译，凭证记“通行直译”；place selection 参考中文维基“适当选取子数列”",
     "B8 写入算法随机性余项与混沌基础 10 条（chance-randomness 5＋chaos 5）；TBX 9,306→9,316，概念行 74 条；bohmian mechanics 池标 person 按理论名登记",
     "B9 写入化学哲学 10 条（chemistry）；TBX 9,316→9,326，概念行 84 条；跨日批次日期改记 2026-12-10；化学哲学在 mu-lu-s 为物理科学哲学下 ### 分区，学科域按二级分区记“科学、逻辑与数学.物理科学哲学”",
-    "B10 写入其他条件不变律 10 条（ceteris-paribus）；TBX 9,326→9,336，概念行 94 条；cp-laws 的 CP 保留缩写并在依据注明；normal conditions／counterfactual suppositions／normic laws 池标 person 按短语登记"
+    "B10 写入其他条件不变律 10 条（ceteris-paribus）；TBX 9,326→9,336，概念行 94 条；cp-laws 的 CP 保留缩写并在依据注明；normal conditions／counterfactual suppositions／normic laws 池标 person 按短语登记",
+    "B11 写入卡尔纳普 10 条（carnap）；TBX 9,336→9,346，概念行 104 条；constitution system 从 zh 既译“逻辑构造系统”取“构造系统”；分析—综合区分用一字线"
   ],
-  "next": "ceteris-paribus 余项（definite/indefinite exclusive cp-laws、invariance、homonomic/heteronomic 等）与 certainty／change 等小条目可续；chance-randomness／chaos／common-knowledge／chemistry 余项可续；B_check 3（superior man／real ruler／absurd reasoning）待回源；I-c 余 169 件",
+  "next": "carnap 余项（protocol sentences／tolerance／internal-external questions／verification 等）为下批主料；compatibilism（consequence argument／manipulation argument／alternative possibilities）可续；chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus 余项可续；B_check 3 待回源；I-c 余 169 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
@@ -283,5 +294,17 @@
     "concept_rows": 10,
     "manifest": "tasks/manifests/2026-12-10-azc-b10.json",
     "adjudication": "results/az/c/adjudication-b10.tsv"
+  },
+  "b11": {
+    "slugs": [
+      "carnap"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b11.json",
+    "adjudication": "results/az/c/adjudication-b11.tsv"
   }
 }
