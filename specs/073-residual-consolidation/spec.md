@@ -131,10 +131,10 @@
 | T024 069 WP-05 | 未开始 | 073-B3 | 10 项，切换与回退演练 |
 | T025 069 WP-07 | 未开始 | 073-B4 | 25 项，标准／追溯／并发／零 unsafe 等 |
 | T026 069 收口 | 未开始 | 073-B5 | 3 项，执行前后复核与归档 |
-| T031 1.1 目录链 | 部分 | 073-A2.2 | fetch／fetch_all partial；apply-add、drift `--assembly`、删 Python |
-| T032 1.2 转换器链 | 部分 | 073-A2.3 | entries.json 更新与删 Python |
+| T031 1.1 目录链 | 部分 | 073-A2.2 | fetch／fetch_all partial；apply-add、drift `--assembly`、删 Python；notes 按 en 折叠：只登记 `files[].kind = "notes"` 资产，不建独立任务／`SUMMARY`／`mu-lu-s` 行，补充材料仍入 `scope_files` |
+| T032 1.2 转换器链 | 部分 | 073-A2.3 | entries.json 更新与删 Python；notes 并入主词条 `en/<letter>/<slug>.md` 的 `## Notes（原文脚注）`（中文 `## 脚注`），不产独立 notes 文件；补充材料仍为点号页 |
 | T033 1.2 辅助链 | 部分 | 073-A2.4 | 删 Python |
-| T034 1.3 交割链 | 部分 | 073-A2.5 | task_ops 残项 |
+| T034 1.3 交割链 | 部分 | 073-A2.5 | task_ops 残项；notes 变更视为主词条变更（重译主词条），不新建 notes 任务；补充材料随主任务 `scope_files` 交割，不写 `SUMMARY`／`mu-lu-s` |
 | T035 其余检查/审计 | 部分 | 073-A2.6 | check_all 9→25 编排 |
 | T036 术语/登记工具 | 部分 | 073-A2.7 | term_harvest 五路引擎；mandatory_backfill |
 | T037 抓取/浏览器 | 留项 | 073-A2.8 | 术语在线四件按 ADR-0113；不计完成 |
@@ -269,6 +269,12 @@
 | EP-05／EP-06 | QE 分流与 PE 工时 | **注销**：用户 2026-12-04 决定不再执行；保留历史阻塞记录与 schema，不作为 070／073 欠账；不再设 30 天决策点 | 073-Z3 记录注销；`rules/metrics-baseline.json` 同步 |
 
 > 裁定依据与“为何这些是不计成本最佳选项”见 `specs/076-073-supplement/results/rulings-2026-12-04.md`。
+
+### 6.1 2026-12-09 追加裁定：notes 页归属
+
+| 事项 | 裁定 | 落点／影响 |
+| ---- | ---- | ---- |
+| `html/<slug>/notes.html` 是否作为独立中文翻译页 | **A 按 en 折叠**：`en/` 现有形态是把 notes 并入主词条 `en/<letter>/<slug>.md` 的 `## Notes（原文脚注）`；中文同形并入 `zh/<letter>/<slug>.md` 的 `## 脚注`。不建 `zh/<letter>/<slug>/notes.md` 或其他独立 notes 文件，不写 `SUMMARY`／`mu-lu-s`。补充材料仍按现制为独立点号页（`en|zh/<letter>/<slug>.<x>.md`），同样不写 `SUMMARY`／`mu-lu-s`。 | 073-A2.2（1.1）只登记 notes 资产，不建独立任务／目录行；073-A2.3（1.2）并入主词条、不产独立文件；073-A2.5（1.3）notes 变更随主词条重译，补充材料随主任务 `scope_files` 交割。判据：`en/`／`zh/` 无独立 notes 文件，notes 只出现在主词条。 |
 
 ## 7 风险与回退
 

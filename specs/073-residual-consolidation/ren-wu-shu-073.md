@@ -91,10 +91,10 @@
 | ID | 源 | 任务 | 验收 |
 | ---- | ---- | ---- | ---- |
 | A2.1 | T039 | 共享库四 partial：`axis_lib`／`common`／`naming_lib`／`register_lib`；调用方全切 Rust；仅测试消费的 API 列清单 | 无 Python import；两库 partial 关闭或转“仅测试 API 待删”；`cargo test` 绿 |
-| A2.2 | T031 | `fetch`／`fetch_all` partial 收口；apply-add 实跑验收；drift `--assembly`；删对应 Python | 最新快照四方重建与钉存全等；G1–G5；`git ls-files` 对应文件删除 |
-| A2.3 | T032 | 转换链残项：`baseline/entries.json` 更新；删 Python | 全库 1,873＋545 全等（第四次全库已有基线）；entries 更新可复算；无 Python 调用 |
+| A2.2 | T031 | `fetch`／`fetch_all` partial 收口；apply-add 实跑验收；drift `--assembly`；删对应 Python；notes 按 en 折叠：只登记 `files[].kind = "notes"`，不建独立任务／`SUMMARY`／`mu-lu-s` 行 | 最新快照四方重建与钉存全等；G1–G5；`git ls-files` 对应文件删除；无独立 notes 条目 |
+| A2.3 | T032 | 转换链残项：`baseline/entries.json` 更新；删 Python；notes 并入主词条 `## Notes（原文脚注）`（中文 `## 脚注`），不产独立 notes 文件 | 全库 1,873＋545 全等（第四次全库已有基线）；entries 更新可复算；无 Python 调用；`en/`／`zh/` 无独立 notes 文件 |
 | A2.4 | T033 | 辅助链残项：确认 divergence／patch pool／roundtrip 全迁；删 Python | 逐项 parity 报告；`git ls-files` 对应文件删除 |
-| A2.5 | T034 | `task_ops` 残项：create 覆盖 flags、find_zh_doc 三级、term `--docs` 定点、错误码映射 | `task_plan` 决策逐条一致；二次序列化字节一致；错误码与 Python 对齐 |
+| A2.5 | T034 | `task_ops` 残项：create 覆盖 flags、find_zh_doc 三级、term `--docs` 定点、错误码映射；notes 变更随主词条重译，补充材料随主任务 `scope_files` 交割 | `task_plan` 决策逐条一致；二次序列化字节一致；错误码与 Python 对齐；notes 不新建任务 |
 | A2.6 | T035 | `check_all` 9→25 编排：每门带必要参数；`sep check --all` 覆盖 25 门 | `total:25`；与 `--list-gates` 键集合一致；红项可归因 |
 | A2.7 | T036 | `term_harvest` 五路提取引擎＋缓存；`termhood_ok` 守卫保持；`mandatory_backfill` 依赖的 `check terms --docs` 定点先迁 | ≥3 件试金石；全库抽取 parity；I 组可调用；`mandatory_backfill` 解除阻塞或标留项 |
 | A2.8 | T037 | 术语在线四件：`termonline_token`／`tl_crawler`／`tl_browser_batch`／`tl_jwt_crawl`；ADR-0113 留项 | 不新增 DPAPI 依赖；恢复有效会话后三条查询试金石；未恢复则保持留项，不计完成 |
