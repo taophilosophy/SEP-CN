@@ -1867,6 +1867,12 @@
 
 | cancer cells | cancer cells | 癌细胞 | cancer | 学界通行（肿瘤生物学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | conventional justice | conventional justice | 习俗正义 | callicles-thrasymachus | 学界通行（柏拉图研究，与自然正义相对）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus | 2026-12-09 |
+| cancer risk | cancer risk | 癌症风险 | cancer | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer genome | cancer genome | 癌症基因组 | cancer | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer progression | cancer progression | 癌症进展 | cancer | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer types | cancer types | 癌症类型 | cancer | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer classification | cancer classification | 癌症分类 | cancer | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cell death | cell death | 细胞死亡 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2376,6 +2382,7 @@
 | dynamically sublime | — | 力学崇高 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | dysfunction | — | 功能障碍 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·手外科学·手外科康复，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 
+| disease classification | disease classification | 疾病分类 | cancer | 学界通行（医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4744,6 +4751,7 @@
 | Ł-modal system | — | Ł-模态系统 | lvov-warsaw | Łukasiewicz 术语照录；凭证 2026-11-09 | 2026-11-09 |
 | Łukasiewicz logic | Łukasiewicz logic | 卢卡西维茨逻辑 | 语料回收 | 学界惯例（数理逻辑通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 
+| life history | life history | 生活史 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## M
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5395,6 +5403,7 @@
 | Myth of Sisyphus | — | 《西西弗神话》 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Myths | — | 神话 | 语料回收（词汇表并网） | 多指柏拉图对话中的神话（Plato’s myths）；旧表“秘所思”系讹译，废弃；词汇表并网（ADR-0036） | 2026-11-13 |
 
+| mutation theory | mutation theory | 突变理论 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8836,6 +8845,7 @@
 | typology | — | 预表论（type 预表；antitype 所预表者） | edwards 首译 | 学界通行汉译（圣经研究；和合本传统）；凭证 2026-11-10 | 2026-11-10 |
 | T’ong Pulgyo | 통불교 | 统一佛教 | korean-buddhism | 韩国佛教史学界通行（통불교；Shim Jaeryong 批判对象） | 2026-11-05 |
 
+| tissue organization | tissue organization | 组织结构 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## U
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

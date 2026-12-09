@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9247; keys_unique=9247; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9257; keys_unique=9257; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -22373,6 +22373,96 @@
         <langSec xml:lang="en"><termSec><term>conventional justice</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>习俗正义</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-34764fcf9ce8d2f0">
+        <descrip type="key">cancer risk</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">个体或群体发生恶性病变的概率</descrip>
+        <descrip type="source">学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9249</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>cancer risk</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>癌症风险</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ca16816f76710c8c">
+        <descrip type="key">cancer genome</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">恶性细胞中全部遗传物质的总和</descrip>
+        <descrip type="source">学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9250</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>cancer genome</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>癌症基因组</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-b08fbd5f8533f8c1">
+        <descrip type="key">cancer progression</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">恶性病变由局部发生向侵袭与转移演进的过程</descrip>
+        <descrip type="source">学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9251</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>cancer progression</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>癌症进展</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-6dceff9e46255347">
+        <descrip type="key">cancer types</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">按组织来源、分子特征等对恶性病变所作的分型</descrip>
+        <descrip type="source">学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9252</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>cancer types</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>癌症类型</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-8aa4ccdac4cfdaf1">
+        <descrip type="key">cancer classification</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">依据组织来源、分期或分子特征对恶性病变所作的系统分组</descrip>
+        <descrip type="source">学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9253</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>cancer classification</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>癌症分类</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-bc2a590ae5558a39">
+        <descrip type="key">cell death</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.生物哲学</descrip>
+        <descrip type="definition">细胞停止生命活动并最终被清除的过程</descrip>
+        <descrip type="source">学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9255</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>cell death</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>细胞死亡</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -28483,6 +28573,21 @@
         <descrip type="order">2341</descrip>
         <descrip type="firstOccurrence">语料回收（specs/050 候选池）</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>功能障碍</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-2075a7b9d7bb0c74">
+        <descrip type="key">disease classification</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">依据病因、病理或表现对疾病所作的系统分组</descrip>
+        <descrip type="source">学界通行（医学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">9254</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>disease classification</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>疾病分类</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e6670a7a41e60d76">
         <descrip type="key">E-language</descrip>
@@ -56809,6 +56914,21 @@
         <langSec xml:lang="und"><termSec><term>Łukasiewicz logic</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>卢卡西维茨逻辑</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-1a155e6080ce899c">
+        <descrip type="key">life history</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.生物哲学</descrip>
+        <descrip type="definition">生物从出生到繁殖与死亡的生命事件序列</descrip>
+        <descrip type="source">学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">9256</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>life history</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>生活史</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-d8a2743a13184ddb">
         <descrip type="key">M-belief</descrip>
         <descrip type="source">学界通行（普兰丁格术语）</descrip>
@@ -64649,6 +64769,21 @@
         <descrip type="order">5314</descrip>
         <descrip type="firstOccurrence">语料回收（词汇表并网）</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>神话</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-044054feb392eb24">
+        <descrip type="key">mutation theory</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.生物哲学</descrip>
+        <descrip type="definition">以遗传物质突变解释生物变异与演化的理论</descrip>
+        <descrip type="source">学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9257</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>mutation theory</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>突变理论</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
@@ -106020,6 +106155,21 @@
         <descrip type="firstOccurrence">korean-buddhism</descrip>
         <langSec xml:lang="und"><termSec><term>통불교</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>统一佛教</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e9d99087177d5bc8">
+        <descrip type="key">tissue organization</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.生物哲学</descrip>
+        <descrip type="definition">细胞与细胞外基质按特定空间关系构成组织的方式</descrip>
+        <descrip type="source">学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">9258</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>tissue organization</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>组织结构</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-59feaa880a8f8f40">
         <descrip type="key">U.S. Coast Survey</descrip>

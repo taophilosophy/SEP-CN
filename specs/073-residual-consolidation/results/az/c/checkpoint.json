@@ -1,11 +1,11 @@
 {
   "section": "c",
-  "status": "pilot-write-5",
+  "status": "pilot-write-15",
   "at": "2026-12-09",
   "baseline": {
     "head": "1ca9f66c9",
     "head_note": "I0 重钉 de9616392；后续并行 CI action ed63e0ff5 与 I-c 试点提交；内容树仅 TBX 因本轮 3 条写入前进",
-    "terms_sha256": "537f99601cdb487debe6c49366399981ab40c8d6b35cdf350a18d6197d20d92c",
+    "terms_sha256": "8a170ae83902d31541018b2fcc93ce341cd8116a78b27b23ba108046d56f34b1",
     "persons_sha256": "fa8821714e7d4b2e833f725c1c106de0b935e5127908182a49f31e3990fd70c1",
     "pool_sha256": "0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007"
   },
@@ -28,15 +28,15 @@
   "adjudication": {
     "file": "results/az/c/adjudication.tsv",
     "grades": {
-      "A_direct": 5,
-      "B_check": 13,
+      "A_direct": 15,
+      "B_check": 3,
       "C_deferred": 13,
       "I_person": 7,
       "W_work": 6
     },
     "exits": {
-      "registered": 5,
-      "verify": 13,
+      "registered": 15,
+      "verify": 3,
       "deferred": 8,
       "reject_fragment": 4,
       "person_line": 7,
@@ -49,9 +49,19 @@
     "breast cancer",
     "immune system",
     "conventional justice",
-    "immoralism"
+    "immoralism",
+    "cancer risk",
+    "cancer genome",
+    "cancer progression",
+    "cancer types",
+    "cancer classification",
+    "disease classification",
+    "cell death",
+    "life history",
+    "mutation theory",
+    "tissue organization"
   ],
-  "concept_rows": 5,
+  "concept_rows": 15,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -59,7 +69,8 @@
     "person 类型有误判：conventional justice、cancer genome、tissue organization 是术语，enchiridion ethicum 是著作；按语义分流",
     "termbase add 只写 TBX，不写 baseline/term-concepts.md；概念层须另写行，term-concepts 校验读渲染后的 zh/shu-yu-biao.md",
     "首批 3 条标准医学术语已写入：TBX 9,242→9,245，概念行 3 条，四跑绿",
-    "第二批写入 conventional justice→习俗正义、immoralism→非道德主义；TBX 9,245→9,247，概念行 5 条"
+    "第二批写入 conventional justice→习俗正义、immoralism→非道德主义；TBX 9,245→9,247，概念行 5 条",
+    "第三批写入 10 条医学／生物学术语；TBX 9,247→9,257，概念行 15 条；仅剩 B_check 3（superior man／real ruler／absurd reasoning）"
   ],
-  "next": "B_check 13 条逐条核证译法与依据，分批写 TBX（写前重钉 terms SHA 537f9960）；C_deferred 13 条留池；I-c 余 166 件待续"
+  "next": "B_check 3 条（superior man／real ruler／absurd reasoning）核证；C_deferred 13 条留池；I-c 余 166 件；写前重钉 terms SHA 8a170ae8"
 }

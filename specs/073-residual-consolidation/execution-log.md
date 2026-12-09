@@ -295,6 +295,13 @@
 4. **裁定**：44 条中 A_direct 5／B_check 13／C_deferred 13／I_person 7／W_work 6。
 5. **证据**：`results/az/c/{adjudication.tsv,checkpoint.json,gates.log}`、`tasks/manifests/2026-12-09-azc-pilot.json`。
 
+## 2026-12-09 — I-c 试点第三批（10 条）
+
+1. **写入**：cancer risk→癌症风险、cancer genome→癌症基因组、cancer progression→癌症进展、cancer types→癌症类型、cancer classification→癌症分类、disease classification→疾病分类、cell death→细胞死亡、life history→生活史、mutation theory→突变理论、tissue organization→组织结构；TBX 9,247→9,257，概念行累计 15 条。
+2. **核证**：Tavily 检索癌症风险／基因组／进展／分类、细胞死亡等中文用例（2026-12-09）；`superior man`／`real ruler`／`absurd reasoning` 译法未定，仍留 B_check。
+3. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date、`check --idempotent` true、`check-md` 0、`check junk` 0。
+4. **裁定**：A_direct 15／B_check 3／C_deferred 13／I_person 7／W_work 6。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

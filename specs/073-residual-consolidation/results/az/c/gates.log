@@ -1,4 +1,4 @@
-# 073-I-c pilot gates — 2026-12-09（只读三源＋5 条术语写入，两批）
+# 073-I-c pilot gates — 2026-12-09（只读三源＋15 条术语写入，三批）
 
 ## sep check terms
 exit 0 hard [] dangling 0
@@ -33,3 +33,11 @@ term-concepts --strict exit 0 missing_count 0
 check terms exit 0 hard [] dangling 0
 check-md exit 0
 relations --all exit 0 {'docs': 2420, 'collisions': 25, 'aliases': 510, 'polysemy': 50}
+
+## post-write 第三批（10 条医学/生物学术语；TBX 9,257）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9257
+check --idempotent exit 0 entries 9257 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
