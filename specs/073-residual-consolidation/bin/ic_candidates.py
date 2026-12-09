@@ -41,10 +41,32 @@ SINGULAR_S = {
 
 
 def variants(k: str) -> set[str]:
-    """保守复数→单数变体；只用于候选侧，避免把单数形容词误并到复数名词。"""
+    """保守变体：复数→单数、连字符↔空格、backwards 类、-ise/-ize。
+
+    只用于候选侧；不做词干化，避免把不同概念误并。
+    """
     if k in SINGULAR_S:
         return set()
     out: set[str] = set()
+    if "-" in k:
+        out.add(k.replace("-", " "))
+    if " " in k:
+        out.add(k.replace(" ", "-"))
+    for a, b in [
+        ("backwards", "backward"),
+        ("forwards", "forward"),
+        ("towards", "toward"),
+        ("afterwards", "afterward"),
+        ("upwards", "upward"),
+        ("downwards", "downward"),
+    ]:
+        if k.startswith(a + " "):
+            out.add(b + k[len(a):])
+        if k.startswith(b + " "):
+            out.add(a + k[len(b):])
+    for a, b in [("isation", "ization"), ("ization", "isation"), ("ise", "ize"), ("ize", "ise")]:
+        if k.endswith(a) and len(k) > len(a):
+            out.add(k[: -len(a)] + b)
     if k.endswith("ies") and len(k) > 3:
         out.add(k[:-3] + "y")
     if k.endswith("es") and len(k) > 2:

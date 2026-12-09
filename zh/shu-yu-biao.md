@@ -1029,6 +1029,7 @@
 | byzantine philosophy | — | 拜占庭哲学 | 语料回收（f20 审计 2026-11-25） | 学界惯例；哲学史分区通名；凭证 2026-11-25 | 2026-11-25 |
 
 | breast cancer | breast cancer | 乳腺癌 | cancer | 学界通行（临床医学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| binary sequence | binary sequence | 二进制序列 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## C
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1873,6 +1874,7 @@
 | cancer types | cancer types | 癌症类型 | cancer | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | cancer classification | cancer classification | 癌症分类 | cancer | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | cell death | cell death | 细胞死亡 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cantor space | cantor space | 康托尔空间 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3212,6 +3214,7 @@
 | fuzzy logic | — | 模糊逻辑 | logic-fuzzy | 学界通行译法；凭证 2026-11-09；审定名词库（termonline-all·化工名词（十）化工系统工程和化工信息化名词 09.080，2024）作“模糊逻辑”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-09 |
 | fuzzy set | — | 模糊集合 | logic-fuzzy | 学界惯例；Zadeh 1965 通行译法；凭证 2026-11-09 | 2026-11-09 |
 
+| fair coin | fair coin | 公平硬币 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## G
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4221,6 +4224,7 @@
 
 | immune system | immune system | 免疫系统 | cancer | 学界通行（免疫学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | immoralism | immoralism | 非道德主义 | callicles-thrasymachus | 学界通行（尼采研究常用“非道德主义”）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus | 2026-12-09 |
+| infinite sequence | infinite sequence | 无限序列 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4752,6 +4756,7 @@
 | Łukasiewicz logic | Łukasiewicz logic | 卢卡西维茨逻辑 | 语料回收 | 学界惯例（数理逻辑通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 
 | life history | life history | 生活史 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| lebesgue measure | lebesgue measure | 勒贝格测度 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## M
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5404,6 +5409,7 @@
 | Myths | — | 神话 | 语料回收（词汇表并网） | 多指柏拉图对话中的神话（Plato’s myths）；旧表“秘所思”系讹译，废弃；词汇表并网（ADR-0036） | 2026-11-13 |
 
 | mutation theory | mutation theory | 突变理论 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| measure zero | measure zero | 零测度 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

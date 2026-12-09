@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9257; keys_unique=9257; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9263; keys_unique=9263; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -12307,6 +12307,21 @@
         <langSec xml:lang="en"><termSec><term>breast cancer</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>乳腺癌</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-71a127798db29077">
+        <descrip type="key">binary sequence</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">由 0 与 1 组成的序列</descrip>
+        <descrip type="source">学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">9263</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>binary sequence</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>二进制序列</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-320857f02ab5fdb0">
         <descrip type="key">cake cutting</descrip>
         <descrip type="source">学界通行译法（公平分配文献比喻性术语）；凭证 2026-11-07</descrip>
@@ -22462,6 +22477,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="en"><termSec><term>cell death</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>细胞死亡</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-bbccc4ce8e6b4d46">
+        <descrip type="key">cantor space</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">由无限二进制序列构成的紧致度量空间</descrip>
+        <descrip type="source">学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9261</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>cantor space</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>康托尔空间</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -38499,6 +38529,21 @@
         <descrip type="firstOccurrence">logic-fuzzy</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>模糊集合</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-56a37c2f45cfc180">
+        <descrip type="key">fair coin</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">正反两面出现概率相等的理想硬币</descrip>
+        <descrip type="source">学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">9262</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>fair coin</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>公平硬币</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-771d127a419f95e7">
         <descrip type="key">Gale-Shapley algorithm</descrip>
         <descrip type="source">学界通行译法（匹配理论通行）；凭证 2026-11-07</descrip>
@@ -50578,6 +50623,21 @@
         <langSec xml:lang="en"><termSec><term>immoralism</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>非道德主义</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-7882ed6faefaef0c">
+        <descrip type="key">infinite sequence</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">没有末项的序列</descrip>
+        <descrip type="source">学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9264</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>infinite sequence</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>无限序列</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
         <descrip type="source">译名裁定（本条作者英译 predeterminism；伊斯兰教义学语境与“决定论”相区分）；2026-11-14 联网复核保留（教义学通行做法为音译“贾卜里耶”加注意译，前定/宿命论派义见《中国伊斯兰百科全书》、吴云贵《伊斯兰教义学》概念对举）</descrip>
@@ -56928,6 +56988,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="en"><termSec><term>life history</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>生活史</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-fc48444f5280e0bc">
+        <descrip type="key">lebesgue measure</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">欧氏空间上由区间长度推广而来的完备测度</descrip>
+        <descrip type="source">学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">9260</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>lebesgue measure</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>勒贝格测度</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d8a2743a13184ddb">
         <descrip type="key">M-belief</descrip>
@@ -64784,6 +64859,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="en"><termSec><term>mutation theory</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>突变理论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-d7a481352d0b676e">
+        <descrip type="key">measure zero</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">在给定测度下测度为零的集合</descrip>
+        <descrip type="source">学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9259</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>measure zero</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>零测度</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>

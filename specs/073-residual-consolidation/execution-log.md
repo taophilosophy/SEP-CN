@@ -302,6 +302,14 @@
 3. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date、`check --idempotent` true、`check-md` 0、`check junk` 0。
 4. **裁定**：A_direct 15／B_check 3／C_deferred 13／I_person 7／W_work 6。
 
+## 2026-12-09 — I-c B2 批（chance-randomness 6 条）
+
+1. **写入**：measure zero→零测度、lebesgue measure→勒贝格测度、cantor space→康托尔空间、fair coin→公平硬币、binary sequence→二进制序列、infinite sequence→无限序列；TBX 9,257→9,263，概念行累计 21 条。
+2. **变体规则扩展**：`ic_candidates.py` 增连字符↔空格、backwards 类、-ise/-ize；全节 `registered_variant` 1,772→1,872，freq≥10 1,425→1,423；`backwards induction`／`fixed point` 等不再误列 new。
+3. **核证**：Tavily 检索零测度／勒贝格测度／康托尔空间等（2026-12-09）。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b2.tsv`、`tasks/manifests/2026-12-09-azc-b2.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

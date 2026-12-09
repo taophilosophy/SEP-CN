@@ -1,0 +1,86 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-09",
+  "kind": "batch-b2",
+  "scope": {
+    "slugs": ["chance-randomness"],
+    "note": "I-c B2 批：chance-randomness 6 条标准数学／概率术语；carnap／chaos 等留后续批"
+  },
+  "terms": [
+    {
+      "key": "measure zero",
+      "target": "零测度",
+      "source_ref": "学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "在给定测度下测度为零的集合"
+    },
+    {
+      "key": "lebesgue measure",
+      "target": "勒贝格测度",
+      "source_ref": "学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "欧氏空间上由区间长度推广而来的完备测度"
+    },
+    {
+      "key": "cantor space",
+      "target": "康托尔空间",
+      "source_ref": "学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "由无限二进制序列构成的紧致度量空间"
+    },
+    {
+      "key": "fair coin",
+      "target": "公平硬币",
+      "source_ref": "学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "正反两面出现概率相等的理想硬币"
+    },
+    {
+      "key": "binary sequence",
+      "target": "二进制序列",
+      "source_ref": "学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体 binary sequences",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "由 0 与 1 组成的序列"
+    },
+    {
+      "key": "infinite sequence",
+      "target": "无限序列",
+      "source_ref": "学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "没有末项的序列"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（6 行，2026-12-09）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9263）",
+    "render_check": "up_to_date（entries=9263）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0",
+    "check_junk": "0 hits"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b2.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

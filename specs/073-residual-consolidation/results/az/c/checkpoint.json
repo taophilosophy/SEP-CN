@@ -5,7 +5,7 @@
   "baseline": {
     "head": "1ca9f66c9",
     "head_note": "I0 重钉 de9616392；后续并行 CI action ed63e0ff5 与 I-c 试点提交；内容树仅 TBX 因本轮 3 条写入前进",
-    "terms_sha256": "8a170ae83902d31541018b2fcc93ce341cd8116a78b27b23ba108046d56f34b1",
+    "terms_sha256": "4f7aa9c0ae46f5708dcc20ceeb32534bebfc943fbdaff07ecb18fd3d98345504",
     "persons_sha256": "fa8821714e7d4b2e833f725c1c106de0b935e5127908182a49f31e3990fd70c1",
     "pool_sha256": "0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007"
   },
@@ -59,9 +59,15 @@
     "cell death",
     "life history",
     "mutation theory",
-    "tissue organization"
+    "tissue organization",
+    "measure zero",
+    "lebesgue measure",
+    "cantor space",
+    "fair coin",
+    "binary sequence",
+    "infinite sequence"
   ],
-  "concept_rows": 15,
+  "concept_rows": 21,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -72,21 +78,33 @@
     "第二批写入 conventional justice→习俗正义、immoralism→非道德主义；TBX 9,245→9,247，概念行 5 条",
     "第三批写入 10 条医学／生物学术语；TBX 9,247→9,257，概念行 15 条；仅剩 B_check 3（superior man／real ruler／absurd reasoning）"
   ],
-  "next": "I-c 余 166 件按 freq≥10 优先分批（1,425 条）；每批 20–30 件，先分流 person/work，再 B_check/A；freq 5–9 的 3,759 条留池复评；pilot 5 件已写 15 条",
+  "next": "B2 继续 chance-randomness 余项（principal principle／place selections／schnorr randomness 等）与 chaos／common-knowledge；I-c 余 166 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
     "states": {
-      "new": 384392,
-      "pool_unjudged": 46136,
       "registered": 9320,
-      "registered_variant": 1772,
-      "pool_rejected": 2015
+      "new": 384355,
+      "pool_unjudged": 46102,
+      "pool_rejected": 1986,
+      "registered_variant": 1872
     },
-    "freq_ge_5_new_unjudged": 5184,
-    "freq_ge_10_new_unjudged": 1425,
-    "freq_ge_20_new_unjudged": 314,
+    "freq_ge_5_new_unjudged": 5180,
+    "freq_ge_10_new_unjudged": 1423,
+    "freq_ge_20_new_unjudged": 312,
     "summary": "results/az/c/candidates-summary.tsv",
-    "raw": "state/az-c-all-candidates.tsv（本地，不入库）"
+    "raw": "state/az-c-all-candidates-v2.tsv（本地，不入库；含连字符/空格与 backwards 变体规则）"
+  },
+  "b2": {
+    "slugs": [
+      "chance-randomness"
+    ],
+    "terms": 6,
+    "grades": {
+      "A_direct": 6
+    },
+    "concept_rows": 6,
+    "manifest": "tasks/manifests/2026-12-09-azc-b2.json",
+    "adjudication": "results/az/c/adjudication-b2.tsv"
   }
 }
