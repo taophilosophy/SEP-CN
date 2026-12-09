@@ -73,3 +73,13 @@
 | effective measure zero | 在可计算意义下测度为零的集合类 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | borel normality | 每个等长有限数字串以相等频率出现的性质 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；Borel 从 TBX 既译“博莱尔”（Heine-Borel property） | 2026-12-09 |
 | prefix-free kolmogorov complexity | 以无前缀程序刻画的最短描述长度 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；Kolmogorov 从 TBX 既译“柯尔莫哥洛夫” | 2026-12-09 |
+| symbol shift | 在符号序列空间上把每位符号左移一位的映射 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| basic set | 符号序列空间中由有限前缀确定的柱集 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| admissible place selection | 冯·米泽斯意义上容许用于抽取子序列的选取方式 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| universal test | 能捕获所有可计算检验所捕获的零测度集合的单一检验 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| effectively computable | 可由有限步骤的算法机械计算的性质 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| logistic map | 描述种群增长的非线性二次迭代映射 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| sensitive dependence | 初始条件的微小差异导致轨道显著分离的性质 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| periodic orbit | 经过若干步演化后回到原状态的轨道 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| bohmian mechanics | 以确定粒子轨迹补充量子力学的理论 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| chaotic system | 对初始条件敏感且行为非周期的确定性非线性系统 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |

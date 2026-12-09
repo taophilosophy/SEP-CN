@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9306; keys_unique=9306; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9316; keys_unique=9316; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -9287,6 +9287,21 @@
         <langSec xml:lang="en"><termSec><term>aumann correlated equilibrium</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>奥曼相关均衡</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-42cf5c25970e19d3">
+        <descrip type="key">admissible place selection</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">冯·米泽斯意义上容许用于抽取子序列的选取方式</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">9310</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>admissible place selection</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>容许位置选择</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
         <descrip type="source">学界惯例；犹太教经典通行（与既有 Talmud 塔木德行相承）；凭证 2026-11-09</descrip>
@@ -12381,6 +12396,36 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>borel normality</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>博莱尔正规性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-6965736dc8c0ed17">
+        <descrip type="key">basic set</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">符号序列空间中由有限前缀确定的柱集</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">9309</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>basic set</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>基本集</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-89382aa0ec892ead">
+        <descrip type="key">bohmian mechanics</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">以确定粒子轨迹补充量子力学的理论</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">9316</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>bohmian mechanics</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>玻姆力学</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-320857f02ab5fdb0">
         <descrip type="key">cake cutting</descrip>
@@ -22642,6 +22687,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>commonplace thesis</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>常识论题</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-fad625164c4769e7">
+        <descrip type="key">chaotic system</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">对初始条件敏感且行为非周期的确定性非线性系统</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9317</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>chaotic system</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>混沌系统</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -35326,6 +35386,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>effective measure zero</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>有效零测度</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ec367230f0add581">
+        <descrip type="key">effectively computable</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">可由有限步骤的算法机械计算的性质</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9312</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>effectively computable</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>有效可计算</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
@@ -57363,6 +57438,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>limit frequency</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>极限频率</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ab87d040c1c2c02f">
+        <descrip type="key">logistic map</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">描述种群增长的非线性二次迭代映射</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">9313</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>logistic map</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>逻辑斯谛映射</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d8a2743a13184ddb">
         <descrip type="key">M-belief</descrip>
@@ -82212,6 +82302,21 @@
         <langSec xml:lang="en"><termSec><term>prefix-free kolmogorov complexity</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>无前缀柯尔莫哥洛夫复杂度</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-22109b8f065c32a5">
+        <descrip type="key">periodic orbit</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">经过若干步演化后回到原状态的轨道</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9315</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>periodic orbit</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>周期轨道</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -100463,6 +100568,36 @@
         <langSec xml:lang="en"><termSec><term>stable trial principle</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>稳定试验原则</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-0a7b20fc36bfa85f">
+        <descrip type="key">symbol shift</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">在符号序列空间上把每位符号左移一位的映射</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9308</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>symbol shift</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>符号移位</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-010a205724f2eb87">
+        <descrip type="key">sensitive dependence</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">初始条件的微小差异导致轨道显著分离的性质</descrip>
+        <descrip type="source">学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9314</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>sensitive dependence</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>敏感依赖</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
         <descrip type="source">triangular norm 通行译法；凭证 2026-11-09</descrip>
@@ -108713,6 +108848,21 @@
         <descrip type="order">8870</descrip>
         <descrip type="firstOccurrence">yogacara 首译</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>《究竟一乘宝性论》（简称《宝性论》）</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-048300948e2e7027">
+        <descrip type="key">universal test</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">能捕获所有可计算检验所捕获的零测度集合的单一检验</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">U</descrip>
+        <descrip type="order">9311</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>universal test</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>通用检验</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-153f85f898b48ef3">
         <descrip type="key">Vādanyāya</descrip>

@@ -1,0 +1,128 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-09",
+  "kind": "batch-b8",
+  "scope": {
+    "slugs": [
+      "chance-randomness",
+      "chaos"
+    ],
+    "note": "I-c B8 批：算法随机性余项与混沌基础 10 条"
+  },
+  "terms": [
+    {
+      "key": "symbol shift",
+      "target": "符号移位",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "在符号序列空间上把每位符号左移一位的映射"
+    },
+    {
+      "key": "basic set",
+      "target": "基本集",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体 basic sets",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "符号序列空间中由有限前缀确定的柱集"
+    },
+    {
+      "key": "admissible place selection",
+      "target": "容许位置选择",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选见 admissible place selections",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "冯·米泽斯意义上容许用于抽取子序列的选取方式"
+    },
+    {
+      "key": "universal test",
+      "target": "通用检验",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "能捕获所有可计算检验所捕获的零测度集合的单一检验"
+    },
+    {
+      "key": "effectively computable",
+      "target": "有效可计算",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "可由有限步骤的算法机械计算的性质"
+    },
+    {
+      "key": "logistic map",
+      "target": "逻辑斯谛映射",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "描述种群增长的非线性二次迭代映射"
+    },
+    {
+      "key": "sensitive dependence",
+      "target": "敏感依赖",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "初始条件的微小差异导致轨道显著分离的性质"
+    },
+    {
+      "key": "periodic orbit",
+      "target": "周期轨道",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "经过若干步演化后回到原状态的轨道"
+    },
+    {
+      "key": "bohmian mechanics",
+      "target": "玻姆力学",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos；候选池误标 person，按理论名登记",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "以确定粒子轨迹补充量子力学的理论"
+    },
+    {
+      "key": "chaotic system",
+      "target": "混沌系统",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos；候选为复数变体 chaotic systems",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "对初始条件敏感且行为非周期的确定性非线性系统"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-09）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9316）",
+    "render_check": "up_to_date（entries=9316）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b8.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

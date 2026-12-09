@@ -349,6 +349,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,306、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b7.tsv`、`tasks/manifests/2026-12-09-azc-b7.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-09 — I-c B8 批（算法随机性余项与混沌基础 10 条）
+
+1. **写入**：symbol shift→符号移位、basic set→基本集、admissible place selection→容许位置选择、universal test→通用检验、effectively computable→有效可计算（chance-randomness）；logistic map→逻辑斯谛映射、sensitive dependence→敏感依赖、periodic orbit→周期轨道、bohmian mechanics→玻姆力学、chaotic system→混沌系统（chaos）；TBX 9,306→9,316，概念行累计 74 条。
+2. **核证**：Tavily 检索逻辑斯谛映射（维基／百科）、初始条件敏感依赖、玻姆力学中文用例（2026-12-09）；算法随机性各条为学界通行直译。
+3. **类型纠偏**：`bohmian mechanics` 候选池标 person，按理论名 phrase 登记；`chaotic systems`／`basic sets` 复数变体归并单数。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,316、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b8.tsv`、`tasks/manifests/2026-12-09-azc-b8.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
