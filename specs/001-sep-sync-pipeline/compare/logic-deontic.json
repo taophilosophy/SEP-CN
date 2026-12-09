@@ -1,0 +1,23 @@
+{
+  "slug": "logic-deontic",
+  "changed": true,
+  "changed_kind": "supplement",
+  "main_unchanged": true,
+  "compared_at": "2026-12-09T03:08:37Z",
+  "supplement_changes": [
+    {
+      "path": "html/logic-deontic/figdesc.html",
+      "kind": "supplement",
+      "status": "changed",
+      "old_sha256": "e01a089766eb921917ca7c0363fa5fe6ea90a71dba3ec511788564dcf6b1b86b",
+      "new_sha256": "06999621f20930f86393c8687abdb8b08026692f7fd06afae2fda6adeb3656ce"
+    },
+    {
+      "path": "html/logic-deontic/supplement.html",
+      "kind": "supplement",
+      "status": "changed",
+      "old_sha256": "9a86783eb44f0055989a8c2a91b62f99c054f42db86e3669895fe37d5a4e31f1",
+      "new_sha256": "84f970f6a78facebaafa49276dbcba6a04511c3bf387e5ca223e5f4578e41caf"
+    }
+  ]
+}

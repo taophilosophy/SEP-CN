@@ -1,0 +1,16 @@
+{
+  "slug": "recursive-functions",
+  "changed": true,
+  "changed_kind": "supplement",
+  "main_unchanged": true,
+  "compared_at": "2026-12-09T03:08:37Z",
+  "supplement_changes": [
+    {
+      "path": "html/recursive-functions/figdesc.html",
+      "kind": "supplement",
+      "status": "changed",
+      "old_sha256": "8d57dae998772e362fb1a812cbfeed00600ad568b9de84c4d406098be013fae9",
+      "new_sha256": "7cf5503724c273d2c2a83e9dadbbd18af54c5a8749b202431d3de06d29010893"
+    }
+  ]
+}
