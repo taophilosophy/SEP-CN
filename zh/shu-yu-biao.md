@@ -1866,6 +1866,7 @@
 | cystic fibrosis | — | 囊性纤维化 | genetics | 医学通行译名；凭证 2026-11-11（主会话直译 g/genetics） | 2026-11-11 |
 
 | cancer cells | cancer cells | 癌细胞 | cancer | 学界通行（肿瘤生物学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| conventional justice | conventional justice | 习俗正义 | callicles-thrasymachus | 学界通行（柏拉图研究，与自然正义相对）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus | 2026-12-09 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4212,6 +4213,7 @@
 | ʿirfān | عرفان | 灵知论 | arabic-islamic-mysticism | 伊朗语境 gnosticism 通行音译义 | 2026-11-07 |
 
 | immune system | immune system | 免疫系统 | cancer | 学界通行（免疫学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| immoralism | immoralism | 非道德主义 | callicles-thrasymachus | 学界通行（尼采研究常用“非道德主义”）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus | 2026-12-09 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

@@ -1,4 +1,4 @@
-# 073-I-c pilot gates — 2026-12-09（只读三源＋3 条术语写入）
+# 073-I-c pilot gates — 2026-12-09（只读三源＋5 条术语写入，两批）
 
 ## sep check terms
 exit 0 hard [] dangling 0
@@ -25,3 +25,11 @@ exit 0 hard [] dangling 0
 exit 0
 ### termbase relations --all
 exit 0 {'docs': 2420, 'collisions': 25, 'aliases': 510, 'polysemy': 50}
+
+## post-write 第二批（conventional justice／immoralism；TBX 9,247）
+check --idempotent exit 0 entries 9247 idempotent True
+render --check exit 0 up_to_date True entries 9247
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+check-md exit 0
+relations --all exit 0 {'docs': 2420, 'collisions': 25, 'aliases': 510, 'polysemy': 50}

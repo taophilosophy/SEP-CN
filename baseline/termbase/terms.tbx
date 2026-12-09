@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9245; keys_unique=9245; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9247; keys_unique=9247; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -22357,6 +22357,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="en"><termSec><term>cancer cells</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>癌细胞</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-f4637161ef9b9e43">
+        <descrip type="key">conventional justice</descrip>
+        <descrip type="subjectField">西方哲学史.古代哲学</descrip>
+        <descrip type="definition">认为正义仅由习俗、法律或约定确立、而非出于自然的主张</descrip>
+        <descrip type="source">学界通行（柏拉图研究，与自然正义相对）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9247</descrip>
+        <descrip type="firstOccurrence">callicles-thrasymachus</descrip>
+        <langSec xml:lang="en"><termSec><term>conventional justice</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>习俗正义</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -50442,6 +50457,21 @@
         <descrip type="firstOccurrence">cancer</descrip>
         <langSec xml:lang="en"><termSec><term>immune system</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>免疫系统</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-becd8bed5e640a35">
+        <descrip type="key">immoralism</descrip>
+        <descrip type="subjectField">价值理论.元伦理学</descrip>
+        <descrip type="definition">否认道德具有普遍约束力、主张人可不受既有道德规范约束而生活的立场</descrip>
+        <descrip type="source">学界通行（尼采研究常用“非道德主义”）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9248</descrip>
+        <descrip type="firstOccurrence">callicles-thrasymachus</descrip>
+        <langSec xml:lang="en"><termSec><term>immoralism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>非道德主义</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>

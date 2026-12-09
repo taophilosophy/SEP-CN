@@ -287,6 +287,14 @@
 4. **裁定**：44 条 freq≥5 new/unjudged：A_direct 3／B_check 15／C_deferred 13／I_person 7／W_work 6；B_check 15 条待核证后写第二批。
 5. **证据**：`results/az/c/adjudication.tsv`、`checkpoint.json`、`gates.log`、`tasks/manifests/2026-12-09-azc-pilot.json`。
 
+## 2026-12-09 — I-c 试点第二批（2 条）
+
+1. **写入**：`conventional justice`→习俗正义、`immoralism`→非道德主义；TBX 9,245→9,247，概念行累计 5 条。
+2. **核证**：Tavily 检索到柏拉图研究“习俗正义与自然正义”用例、尼采研究“非道德主义”用例（2026-12-09）；`superior man`／`real ruler` 译法未定，留 B_check。
+3. **门禁**：`check --idempotent`、`render --check`、`term-concepts --strict`、`check terms`、`check-md`、`relations --all` 全绿。
+4. **裁定**：44 条中 A_direct 5／B_check 13／C_deferred 13／I_person 7／W_work 6。
+5. **证据**：`results/az/c/{adjudication.tsv,checkpoint.json,gates.log}`、`tasks/manifests/2026-12-09-azc-pilot.json`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

@@ -16,8 +16,8 @@ from collections import Counter
 from pathlib import Path
 
 DECISIONS = {
-    ("callicles-thrasymachus", "immoralism"): ("B_check", "不道德主义", "待核：伦理学通行译法", "verify"),
-    ("callicles-thrasymachus", "conventional justice"): ("B_check", "习俗正义", "待核：古代哲学，与自然正义相对", "verify"),
+    ("callicles-thrasymachus", "immoralism"): ("A_direct", "非道德主义", "学界通行（尼采研究常用“非道德主义”）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus", "registered"),
+    ("callicles-thrasymachus", "conventional justice"): ("A_direct", "习俗正义", "学界通行（柏拉图研究，与自然正义相对）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus", "registered"),
     ("callicles-thrasymachus", "superior man"): ("B_check", "优越者", "待核：柏拉图《高尔吉亚篇》语境", "verify"),
     ("callicles-thrasymachus", "immoralist challenge"): ("C_deferred", "", "泛短语，待与 immoralism 合并", "deferred"),
     ("callicles-thrasymachus", "real ruler"): ("B_check", "真正的统治者", "待核：色拉叙马霍斯语境", "verify"),

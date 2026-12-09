@@ -4,8 +4,14 @@
   "date": "2026-12-09",
   "kind": "pilot",
   "scope": {
-    "slugs": ["callicles-thrasymachus", "cambridge-platonists", "campanella", "camus", "cancer"],
-    "note": "I-c 试点 5 件；本轮只登记 cancer 的 3 条标准医学术语，其余候选见 adjudication.tsv"
+    "slugs": [
+      "callicles-thrasymachus",
+      "cambridge-platonists",
+      "campanella",
+      "camus",
+      "cancer"
+    ],
+    "note": "I-c 试点 5 件；本轮登记 5 条（cancer 3＋callicles-thrasymachus 2），其余候选见 adjudication.tsv"
   },
   "terms": [
     {
@@ -37,12 +43,32 @@
       "first": "cancer",
       "subject_field": "科学、逻辑与数学.生物哲学",
       "definition": "由免疫器官、免疫细胞与免疫活性物质构成、识别并清除异己的防御体系"
+    },
+    {
+      "key": "conventional justice",
+      "target": "习俗正义",
+      "source_ref": "学界通行（柏拉图研究，与自然正义相对）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "callicles-thrasymachus",
+      "subject_field": "西方哲学史.古代哲学",
+      "definition": "认为正义仅由习俗、法律或约定确立、而非出于自然的主张"
+    },
+    {
+      "key": "immoralism",
+      "target": "非道德主义",
+      "source_ref": "学界通行（尼采研究常用“非道德主义”）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "callicles-thrasymachus",
+      "subject_field": "价值理论.元伦理学",
+      "definition": "否认道德具有普遍约束力、主张人可不受既有道德规范约束而生活的立场"
     }
   ],
-  "concept_rows": "baseline/term-concepts.md（3 行，2026-12-09）",
+  "concept_rows": "baseline/term-concepts.md（5 行，2026-12-09）",
   "checks": {
-    "termbase_check_idempotent": "true",
-    "render_check": "up_to_date",
+    "termbase_check_idempotent": "true（entries=9247）",
+    "render_check": "up_to_date（entries=9247）",
     "check_term_concepts_strict": "missing_count=0",
     "check_terms": "hard=0 dangling=0",
     "check_md": "exit 0",
