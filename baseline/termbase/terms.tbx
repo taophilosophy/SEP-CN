@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9286; keys_unique=9286; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9296; keys_unique=9296; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -9271,6 +9271,21 @@
         <descrip type="firstOccurrence">arabic-islamic-phil-math</descrip>
         <langSec xml:lang="ar"><termSec><term>عقل</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>智识（intellect；勿泛译“理性”）</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-2328054ae6b766e5">
+        <descrip type="key">aumann correlated equilibrium</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">奥曼提出的以共同先验与共同知识刻画的相关均衡</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">9297</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>aumann correlated equilibrium</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>奥曼相关均衡</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
@@ -22583,6 +22598,21 @@
         <langSec xml:lang="en"><termSec><term>correlated equilibrium</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>相关均衡</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-12cd9fdc3dbc5131">
+        <descrip type="key">coordination equilibrium</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">在协调博弈中无人愿意单方面偏离的行动组合</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9294</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>coordination equilibrium</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>协调均衡</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -35221,6 +35251,36 @@
         <descrip type="firstOccurrence">common-knowledge</descrip>
         <langSec xml:lang="en"><termSec><term>equilibrium concept</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>均衡概念</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-86cc5b381bb542a0">
+        <descrip type="key">extensive form</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">以博弈树按行动先后描述博弈的形式</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9291</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>extensive form</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>扩展式</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-06a167f3dbe0f487">
+        <descrip type="key">endogenous correlated equilibrium</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">由博弈内部状态决定信号的相关均衡</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9296</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>endogenous correlated equilibrium</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>内生相关均衡</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
@@ -50818,6 +50878,21 @@
         <langSec xml:lang="en"><termSec><term>infinite sequence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>无限序列</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-6447f05fe2a03101">
+        <descrip type="key">information partition</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">主体在不同状态间区分信息所用的可能性集合划分</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9289</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>information partition</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>信息划分</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
         <descrip type="source">译名裁定（本条作者英译 predeterminism；伊斯兰教义学语境与“决定论”相区分）；2026-11-14 联网复核保留（教义学通行做法为音译“贾卜里耶”加注意译，前定/宿命论派义见《中国伊斯兰百科全书》、吴云贵《伊斯兰教义学》概念对举）</descrip>
@@ -53518,6 +53593,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>kolmogorov randomness</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>柯尔莫哥洛夫随机性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-38fb9301476e2836">
+        <descrip type="key">knowledge hierarchy</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">由“i 知道 j 知道……知道 A”构成的无穷层级</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">K</descrip>
+        <descrip type="order">9295</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>knowledge hierarchy</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>知识层级</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-feecde2b06f27ace">
         <descrip type="key">La Dioptrique</descrip>
@@ -81972,6 +82062,36 @@
         <langSec xml:lang="en"><termSec><term>pure strategy</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>纯策略</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-8b182a48f2b38cd4">
+        <descrip type="key">possibility set</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">给定状态下主体认为可能的所有世界构成的最小集合</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9288</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>possibility set</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>可能性集合</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-90db72f6895f12b8">
+        <descrip type="key">public event</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">被所有主体知道且被知道为被知道的事件</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9293</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>public event</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>公共事件</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -100162,6 +100282,36 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>schnorr randomness</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Schnorr 随机性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-08eca6e0994f8adb">
+        <descrip type="key">strategy combination</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">博弈中各参与者各选一个策略所组成的组合</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9290</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>strategy combination</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>策略组合</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-0ddd5913b6daa200">
+        <descrip type="key">strategic form</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.社会科学哲学</descrip>
+        <descrip type="definition">以策略与收益矩阵描述博弈的形式</descrip>
+        <descrip type="source">学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9292</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>strategic form</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>战略式</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>

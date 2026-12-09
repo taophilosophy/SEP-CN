@@ -53,3 +53,13 @@
 | bayesian rationality | 在不确定下按先验与贝叶斯更新选择最优行动的性质 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | pure strategy | 在每种信息状态下确定选择一个行动的方案 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | equilibrium concept | 用于判定策略组合是否稳定的形式化标准 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| possibility set | 给定状态下主体认为可能的所有世界构成的最小集合 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| information partition | 主体在不同状态间区分信息所用的可能性集合划分 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| strategy combination | 博弈中各参与者各选一个策略所组成的组合 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| extensive form | 以博弈树按行动先后描述博弈的形式 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| strategic form | 以策略与收益矩阵描述博弈的形式 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| public event | 被所有主体知道且被知道为被知道的事件 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| coordination equilibrium | 在协调博弈中无人愿意单方面偏离的行动组合 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| knowledge hierarchy | 由“i 知道 j 知道……知道 A”构成的无穷层级 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| endogenous correlated equilibrium | 由博弈内部状态决定信号的相关均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| aumann correlated equilibrium | 奥曼提出的以共同先验与共同知识刻画的相关均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |

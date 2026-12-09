@@ -333,6 +333,14 @@
 4. **补账**：`termbase add` 不写渲染表，追加概念行后执行 `termbase render`，`zh/shu-yu-biao.md` 由 9,281 补至 9,286。
 5. **证据**：`results/az/c/adjudication-b5.tsv`、`tasks/manifests/2026-12-09-azc-b5.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-09 — I-c B6 批（共同知识认识论与博弈论 10 条）
+
+1. **写入**：knowledge hierarchy→知识层级、endogenous correlated equilibrium→内生相关均衡、aumann correlated equilibrium→奥曼相关均衡、coordination equilibrium→协调均衡、possibility set→可能性集合、strategy combination→策略组合、information partition→信息划分、extensive form→扩展式、strategic form→战略式、public event→公共事件；首见 common-knowledge；TBX 9,286→9,296，概念行累计 54 条。
+2. **核证**：Tavily 检索中文博弈论用例（2026-12-09），扩展式／战略式表述有教材与讲义用例；其余为学界通行直译。
+3. **类型纠偏**：候选池把 `strategic form` 标为 person，按语义改为 phrase；`principal principle`／`commonplace thesis` 同类误标留待下批处置。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,296、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b6.tsv`、`tasks/manifests/2026-12-09-azc-b6.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
