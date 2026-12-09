@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b17",
+  "scope": {
+    "slugs": [
+      "consciousness-intentionality"
+    ],
+    "note": "I-c B17 批：意识与意向性 10 条"
+  },
+  "terms": [
+    {
+      "key": "conscious state",
+      "target": "意识状态",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "主体处于某种现象意识中的心理状态"
+    },
+    {
+      "key": "reductive intentionalism",
+      "target": "还原论意向主义",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "以意向性解释意识现象特征的还原论立场"
+    },
+    {
+      "key": "sensory states",
+      "target": "感觉状态",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "由感官通道产生的感觉状态"
+    },
+    {
+      "key": "inner sense",
+      "target": "内感觉",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality；亦译“内在感觉”",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "内省地知觉自身心理状态的能力"
+    },
+    {
+      "key": "mental representation",
+      "target": "心理表征",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "心灵中表征对象或事态的内容载体"
+    },
+    {
+      "key": "subjective character",
+      "target": "主观特征",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "经验对主体而言“像是什么”的特征"
+    },
+    {
+      "key": "intentional object",
+      "target": "意向对象",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "意向状态所指向的对象"
+    },
+    {
+      "key": "sensory experience",
+      "target": "感觉经验",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "经由感官获得的感觉经验"
+    },
+    {
+      "key": "subjective experience",
+      "target": "主观经验",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "主体第一人称地经历的经验"
+    },
+    {
+      "key": "cognitive phenomenology",
+      "target": "认知现象学",
+      "source_ref": "学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality；学界未见固定中译，通行直译",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-intentionality",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "思维等认知活动所具有的现象特征"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9404）",
+    "render_check": "up_to_date（entries=9404）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b17.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

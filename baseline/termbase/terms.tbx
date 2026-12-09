@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9394; keys_unique=9394; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9404; keys_unique=9404; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -23157,6 +23157,36 @@
         <descrip type="firstOccurrence">color</descrip>
         <langSec xml:lang="en"><termSec><term>color perception</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>颜色知觉</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-fe80556dc2fcd632">
+        <descrip type="key">conscious state</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">主体处于某种现象意识中的心理状态</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9398</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>conscious state</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>意识状态</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-5121572b66645bee">
+        <descrip type="key">cognitive phenomenology</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">思维等认知活动所具有的现象特征</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9407</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>cognitive phenomenology</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>认知现象学</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -51668,6 +51698,36 @@
         <langSec xml:lang="en"><termSec><term>internal questions</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>内部问题</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-12f6784e34c581f1">
+        <descrip type="key">inner sense</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">内省地知觉自身心理状态的能力</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9401</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>inner sense</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>内感觉</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a3dc590da320e7d1">
+        <descrip type="key">intentional object</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">意向状态所指向的对象</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9404</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>intentional object</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>意向对象</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
         <descrip type="source">译名裁定（本条作者英译 predeterminism；伊斯兰教义学语境与“决定论”相区分）；2026-11-14 联网复核保留（教义学通行做法为音译“贾卜里耶”加注意译，前定/宿命论派义见《中国伊斯兰百科全书》、吴云贵《伊斯兰教义学》概念对举）</descrip>
@@ -66114,6 +66174,21 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>material mode</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>实质方式</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-9d03827ed55f5555">
+        <descrip type="key">mental representation</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">心灵中表征对象或事态的内容载体</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9402</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>mental representation</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>心理表征</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
@@ -89078,6 +89153,21 @@
         <langSec xml:lang="en"><termSec><term>reduction sentence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>还原语句</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-5548324ef4dabc69">
+        <descrip type="key">reductive intentionalism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">以意向性解释意识现象特征的还原论立场</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">9399</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>reductive intentionalism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>还原论意向主义</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
         <descrip type="source">正理认知论（intentional；指向对象）；凭证 2026-11-11</descrip>
@@ -101717,6 +101807,66 @@
         <descrip type="firstOccurrence">color</descrip>
         <langSec xml:lang="en"><termSec><term>subjective qualities</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>主观性质</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-19e0805ce0c371f5">
+        <descrip type="key">sensory states</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">由感官通道产生的感觉状态</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9400</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>sensory states</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>感觉状态</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-1b8e89525423b3e6">
+        <descrip type="key">subjective character</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">经验对主体而言“像是什么”的特征</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9403</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>subjective character</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>主观特征</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-364d5440a62a55e4">
+        <descrip type="key">sensory experience</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">经由感官获得的感觉经验</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9405</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>sensory experience</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>感觉经验</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-9af7e388cde16656">
+        <descrip type="key">subjective experience</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">主体第一人称地经历的经验</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9406</descrip>
+        <descrip type="firstOccurrence">consciousness-intentionality</descrip>
+        <langSec xml:lang="en"><termSec><term>subjective experience</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>主观经验</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>

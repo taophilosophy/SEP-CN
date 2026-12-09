@@ -163,3 +163,13 @@
 | unique hues | 不能由其他色相混合而成的四种基本色相 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 | subjective qualities | 经验中呈现的、不可进一步分析的性质 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 | color perception | 对物体表面颜色的知觉 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| conscious state | 主体处于某种现象意识中的心理状态 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| reductive intentionalism | 以意向性解释意识现象特征的还原论立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| sensory states | 由感官通道产生的感觉状态 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| inner sense | 内省地知觉自身心理状态的能力 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality；亦译“内在感觉” | 2026-12-10 |
+| mental representation | 心灵中表征对象或事态的内容载体 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| subjective character | 经验对主体而言“像是什么”的特征 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| intentional object | 意向状态所指向的对象 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| sensory experience | 经由感官获得的感觉经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| subjective experience | 主体第一人称地经历的经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| cognitive phenomenology | 思维等认知活动所具有的现象特征 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality；学界未见固定中译，通行直译 | 2026-12-10 |

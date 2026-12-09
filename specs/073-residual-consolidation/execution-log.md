@@ -421,6 +421,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,394、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b16.tsv`、`tasks/manifests/2026-12-10-azc-b16.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B17 批（意识与意向性 10 条）
+
+1. **写入**：conscious state→意识状态、reductive intentionalism→还原论意向主义、sensory states→感觉状态、inner sense→内感觉、mental representation→心理表征、subjective character→主观特征、intentional object→意向对象、sensory experience→感觉经验、subjective experience→主观经验、cognitive phenomenology→认知现象学；首见 consciousness-intentionality；TBX 9,394→9,404，概念行累计 164 条。
+2. **核证**：Tavily 检索内感觉／内在感官、意向性、意识哲学中文用例（2026-12-10）；认知现象学未见固定中译，按通行直译并注明。
+3. **体例**：inner sense 记“亦译内在感觉”；主观特征取“经验像是什么”的定义式表述。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,404、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b17.tsv`、`tasks/manifests/2026-12-10-azc-b17.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
