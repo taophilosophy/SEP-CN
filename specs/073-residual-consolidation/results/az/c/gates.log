@@ -1,4 +1,4 @@
-# 073-I-c gates — 2026-12-09（只读三源＋33 条术语写入：pilot 15＋B2 6＋B3 12）
+# 073-I-c gates — 2026-12-09（只读三源＋44 条术语写入：pilot 15＋B2 6＋B3 12＋B4 6＋B5 5）
 
 ## sep check terms
 exit 0 hard [] dangling 0
@@ -55,5 +55,21 @@ term-concepts --strict exit 0 missing_count 0
 check terms exit 0 hard [] dangling 0
 render --check exit 0 up_to_date True entries 9275
 check --idempotent exit 0 entries 9275 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B4（算法随机性 6 条；TBX 9,281）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9281
+check --idempotent exit 0 entries 9281 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B5（博弈论 5 条；TBX 9,286）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9286
+check --idempotent exit 0 entries 9286 idempotent True
 check-md exit 0
 check junk exit 0 hits 0

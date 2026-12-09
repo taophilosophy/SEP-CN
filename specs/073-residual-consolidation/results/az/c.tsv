@@ -29,7 +29,7 @@ cell-biology	细胞生物学哲学 Philosophy of Cell Biology (William Bechtel�
 cellular-automata	元胞自动机 Cellular Automata (Francesco Berto、Jacopo Tagliabue)	17067	2771	0	0	0	待执行	results/az/c/candidates-summary.tsv
 certainty	确定性 Certainty (Baron Reed)	8777	856	0	0	0	待执行	results/az/c/candidates-summary.tsv
 ceteris-paribus	其他条件不变律 Ceteris Paribus Laws (Alexander Reutlinger、Gerhard Schurz、Andreas Hüttemann、Siegfried Jaag)	24370	2862	0	0	0	待执行	results/az/c/candidates-summary.tsv
-chance-randomness	机会与随机性 Chance versus Randomness (Antony Eagle)	33591	5382	6	0	0	部分	results/az/c/adjudication-b2.tsv; tasks/manifests/2026-12-09-azc-b2.json
+chance-randomness	机会与随机性 Chance versus Randomness (Antony Eagle)	33591	5382	12	0	0	部分	results/az/c/adjudication-b4.tsv; tasks/manifests/2026-12-09-azc-b4.json
 change	变化与不一致 Change and Inconsistency (Chris Mortensen)	9906	1240	0	0	0	待执行	results/az/c/candidates-summary.tsv
 chaos	混沌 Chaos (Robert Bishop)	20307	7007	12	0	0	部分	results/az/c/adjudication-b3.tsv; tasks/manifests/2026-12-09-azc-b3.json
 chemistry	化学哲学 Philosophy of Chemistry (Michael Weisberg、Paul Needham、Robin Hendry)	22989	3878	0	0	0	待执行	results/az/c/candidates-summary.tsv
@@ -78,7 +78,7 @@ colonialism	殖民主义 Colonialism (Margaret Kohn、Kavita Reddy)	8618	2097	0	
 color	颜色 Color (Barry Maund)	19308	2742	0	0	0	待执行	results/az/c/candidates-summary.tsv
 common-good	共同善 The Common Good (Waheed Hussain、Margaret Kohn)	16284	2241	0	0	0	待执行	results/az/c/candidates-summary.tsv
 common-ground-pragmatics	语用学中的共同基础 Common Ground in Pragmatics (Bart Geurts)	15014	1870	0	0	0	待执行	results/az/c/candidates-summary.tsv
-common-knowledge	共同知识 Common Knowledge (Peter Vanderschraaf、Giacomo Sillari)	27474	3213	0	0	0	待执行	results/az/c/candidates-summary.tsv
+common-knowledge	共同知识 Common Knowledge (Peter Vanderschraaf、Giacomo Sillari)	27474	3213	5	0	0	部分	results/az/c/adjudication-b5.tsv; tasks/manifests/2026-12-09-azc-b5.json
 communitarianism	社群主义 Communitarianism (Daniel Bell)	13248	2600	0	0	0	待执行	results/az/c/candidates-summary.tsv
 comparative-cognition	比较认知学方法 Methods in Comparative Cognition (Marta Halina)	14300	2595	0	0	0	待执行	results/az/c/candidates-summary.tsv
 comparphil-chiwes	比较哲学：中西哲学 Comparative Philosophy: Chinese and Western (David Wong)	20842	3214	0	0	0	待执行	results/az/c/candidates-summary.tsv

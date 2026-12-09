@@ -1,0 +1,77 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-09",
+  "kind": "batch-b5",
+  "scope": {
+    "slugs": [
+      "common-knowledge"
+    ],
+    "note": "I-c B5 批：博弈论 5 条"
+  },
+  "terms": [
+    {
+      "key": "correlated equilibrium",
+      "target": "相关均衡",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "由相关装置给出的信号协调参与者策略、使无人偏离的均衡"
+    },
+    {
+      "key": "perfect information",
+      "target": "完全信息",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "每个决策节点上参与者都知晓此前全部行动的信息结构"
+    },
+    {
+      "key": "bayesian rationality",
+      "target": "贝叶斯理性",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "在不确定下按先验与贝叶斯更新选择最优行动的性质"
+    },
+    {
+      "key": "pure strategy",
+      "target": "纯策略",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "在每种信息状态下确定选择一个行动的方案"
+    },
+    {
+      "key": "equilibrium concept",
+      "target": "均衡概念",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "用于判定策略组合是否稳定的形式化标准"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（5 行，2026-12-09）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9286）",
+    "render_check": "up_to_date（entries=9286）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b5.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

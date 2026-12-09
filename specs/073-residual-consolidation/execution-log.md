@@ -317,6 +317,22 @@
 3. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date、`check --idempotent` true、`check-md` 0、`check junk` 0。
 4. **证据**：`results/az/c/adjudication-b3.tsv`、`tasks/manifests/2026-12-09-azc-b3.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-09 — I-c B4 批（算法随机性 6 条）
+
+1. **写入**：schnorr randomness→Schnorr 随机性、kolmogorov randomness→柯尔莫哥洛夫随机性、ml-random sequence→Martin-Löf 随机序列、effective measure→有效测度、outcome sequence→结果序列、biased sequence→有偏序列；TBX 9,275→9,281，概念行累计 39 条。
+2. **译名惯例**：Kolmogorov 按 TBX 既译“柯尔莫哥洛夫”（见 `Kolmogorov complexity`）；Schnorr／Martin-Löf 保留拉丁名。
+3. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date、`check --idempotent` true、`check-md` 0、`check junk` 0。
+4. **过程注记**：并行会话清理删除了 `sep-core/target`，release 二进制重建后完成 render／门禁；共享工作区作业须预料 target 被清。
+5. **证据**：`results/az/c/adjudication-b4.tsv`、`tasks/manifests/2026-12-09-azc-b4.json`、`checkpoint.json`、`gates.log`。
+
+## 2026-12-09 — I-c B5 批（博弈论 5 条）
+
+1. **写入**：correlated equilibrium→相关均衡、perfect information→完全信息、bayesian rationality→贝叶斯理性、pure strategy→纯策略、equilibrium concept→均衡概念；首见 common-knowledge（freq 44／17／16／13／13）；TBX 9,281→9,286，概念行累计 44 条。
+2. **体例**：五条同归 `科学、逻辑与数学.社会科学哲学`；Bayesian 按 TBX 既译“贝叶斯”。
+3. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,286、`check --idempotent` true、`check-md` 0、`check junk` 0。
+4. **补账**：`termbase add` 不写渲染表，追加概念行后执行 `termbase render`，`zh/shu-yu-biao.md` 由 9,281 补至 9,286。
+5. **证据**：`results/az/c/adjudication-b5.tsv`、`tasks/manifests/2026-12-09-azc-b5.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

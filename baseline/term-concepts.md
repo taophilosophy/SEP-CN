@@ -42,3 +42,14 @@
 | chaotic behavior | 初始条件微小差异随时间指数放大的运动模式 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | target system | 被建模或被解释的现实对象或过程 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | global lyapunov exponent | 沿整个吸引子平均的轨道分离速率 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| schnorr randomness | 由 Schnorr 检验刻画的可计算随机性 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| kolmogorov randomness | 以柯尔莫哥洛夫复杂度刻画的无规律序列性质 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| ml-random sequence | 通过所有 Martin-Löf 检验的无限序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| effective measure | 可由可计算过程逼近的测度 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| outcome sequence | 一次随机试验所得结果按次序排成的序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| biased sequence | 各位取值概率不相等的随机序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| correlated equilibrium | 由相关装置给出的信号协调参与者策略、使无人偏离的均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| perfect information | 每个决策节点上参与者都知晓此前全部行动的信息结构 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| bayesian rationality | 在不确定下按先验与贝叶斯更新选择最优行动的性质 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| pure strategy | 在每种信息状态下确定选择一个行动的方案 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| equilibrium concept | 用于判定策略组合是否稳定的形式化标准 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
