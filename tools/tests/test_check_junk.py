@@ -11,7 +11,7 @@ from pathlib import Path
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
-from tools.check_junk import root_allow, root_hits  # noqa: E402
+from tools.check_junk import is_az_gates_log, root_allow, root_hits  # noqa: E402
 
 
 def hits_of(tracked, root_dir):
@@ -73,6 +73,13 @@ class RootAllowlistTest(unittest.TestCase):
         declared = {e["path"] for e in layout["entries"]}
         declared |= set((layout.get("letter_dirs") or {}).get("match", ""))
         self.assertEqual(declared, set(root_allow()))
+
+
+class AzGatesLogTest(unittest.TestCase):
+    def test_only_az_gates_log_exempt(self):
+        self.assertTrue(is_az_gates_log("specs/073-residual-consolidation/results/az/c/gates.log"))
+        self.assertFalse(is_az_gates_log("specs/073-residual-consolidation/results/az/c/debug.log"))
+        self.assertFalse(is_az_gates_log("tools/gates.log"))
 
 
 if __name__ == "__main__":

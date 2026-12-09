@@ -147,6 +147,12 @@ fn root_hits(root: &Path, tracked: &[String], allow: &HashSet<String>) -> Vec<Ro
     root_hits
 }
 
+/// I 组波次契约：`specs/**/results/az/**/gates.log` 是可跟踪证据日志；
+/// 仅此路径豁免“日志”规则，其余 *.log 仍禁。
+fn is_az_gates_log(path: &str) -> bool {
+    path.starts_with("specs/") && path.contains("/results/az/") && path.ends_with("/gates.log")
+}
+
 pub fn run(root: &Path) -> Envelope {
     let allow = match root_allow(root) {
         Ok(a) => a,
@@ -168,6 +174,9 @@ pub fn run(root: &Path) -> Envelope {
     let per_path: Vec<Vec<Hit>> = tracked
         .par_iter()
         .map(|path| {
+            if is_az_gates_log(path) {
+                return Vec::new();
+            }
             patterns
                 .iter()
                 .filter(|(re, _)| re.is_match(path))
@@ -321,5 +330,16 @@ mod tests {
             declared.extend(m.chars().map(|c| c.to_string()));
         }
         assert_eq!(declared, root_allow(&root).expect("读 layout.json 失败"));
+    }
+
+    #[test]
+    fn az_gates_log_exempt_only() {
+        assert!(is_az_gates_log(
+            "specs/073-residual-consolidation/results/az/c/gates.log"
+        ));
+        assert!(!is_az_gates_log(
+            "specs/073-residual-consolidation/results/az/c/debug.log"
+        ));
+        assert!(!is_az_gates_log("tools/gates.log"));
     }
 }

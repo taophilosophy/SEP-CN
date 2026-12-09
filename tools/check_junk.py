@@ -29,8 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATTERNS = [
     (r"(^|/)__pycache__/", "Python 字节码缓存"),
     (r"\.(pyc|pyo)$", "Python 字节码"),
-    (r"\.log$", "日志"),
-    (r"\.tmp$", "临时文件"),
+    (r"\.log$", "日志"),    (r"\.tmp$", "临时文件"),
     (r"\.bak$", "备份文件"),
     (r"\.swp$", "编辑器交换文件"),
     (r"~$", "编辑器备份"),
@@ -51,6 +50,12 @@ PATTERNS = [
     (r"^_[^/]", "根级 `_` 前缀散件（会话脚手架不入库，批次工件归 specs/005/bin；2026-11-05 D24，add -A 扫入教训）"),
     (r"^tasks/[a-z]/_", "任务目录内 `_` 前缀散件（非 <slug>.json 命名约定；2026-11-05 D24）"),
 ]
+
+
+def is_az_gates_log(path):
+    """I 组波次契约：specs/**/results/az/**/gates.log 是可跟踪证据日志。"""
+    return path.startswith("specs/") and "/results/az/" in path and path.endswith("/gates.log")
+
 
 # 根目录白名单（ADR-0023）：唯一事实源是 rules/layout.json（ADR-0067）。
 # 本文件不再维护条目副本；新增根级条目须先登记 layout.json 并走 ADR。
@@ -104,7 +109,13 @@ def root_hits(tracked, root_dir=None):
 def main():
     json_out = "--json" in sys.argv[1:]
     tracked = tracked_files()
-    hits = [(path, why) for path in tracked for pat, why in PATTERNS if re.search(pat, path)]
+    hits = [
+        (path, why)
+        for path in tracked
+        if not is_az_gates_log(path)
+        for pat, why in PATTERNS
+        if re.search(pat, path)
+    ]
     root = root_hits(tracked)
     ok = not (hits or root)
     if json_out:
