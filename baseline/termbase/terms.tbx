@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9296; keys_unique=9296; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9306; keys_unique=9306; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -12367,6 +12367,21 @@
         <langSec xml:lang="en"><termSec><term>bayesian rationality</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>贝叶斯理性</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-8241273945ca2976">
+        <descrip type="key">borel normality</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">每个等长有限数字串以相等频率出现的性质</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">9306</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>borel normality</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>博莱尔正规性</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-320857f02ab5fdb0">
         <descrip type="key">cake cutting</descrip>
         <descrip type="source">学界通行译法（公平分配文献比喻性术语）；凭证 2026-11-07</descrip>
@@ -22612,6 +22627,21 @@
         <descrip type="firstOccurrence">common-knowledge</descrip>
         <langSec xml:lang="en"><termSec><term>coordination equilibrium</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>协调均衡</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a4cd54bee83e0344">
+        <descrip type="key">commonplace thesis</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">随机性即机会性、随机序列即由机会产生的序列这一日常论题</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9299</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>commonplace thesis</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>常识论题</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -35281,6 +35311,21 @@
         <descrip type="firstOccurrence">common-knowledge</descrip>
         <langSec xml:lang="en"><termSec><term>endogenous correlated equilibrium</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>内生相关均衡</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-cf00d6d679d6639b">
+        <descrip type="key">effective measure zero</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">在可计算意义下测度为零的集合类</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9305</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>effective measure zero</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>有效零测度</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
@@ -57303,6 +57348,21 @@
         <descrip type="firstOccurrence">chaos</descrip>
         <langSec xml:lang="en"><termSec><term>lyapunov exponent</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>李雅普诺夫指数</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-96e9f7d96788ff2f">
+        <descrip type="key">limit frequency</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">序列中某数字出现频率所趋向的极限</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">9303</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>limit frequency</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>极限频率</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d8a2743a13184ddb">
         <descrip type="key">M-belief</descrip>
@@ -82092,6 +82152,66 @@
         <langSec xml:lang="en"><termSec><term>public event</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>公共事件</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-85fd9f28ded90fc0">
+        <descrip type="key">principal principle</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">联结可信度与客观机会、要求按已知机会调整信念的规范原则（刘易斯）</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9298</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>principal principle</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>主要原则</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-9daf971b2543198f">
+        <descrip type="key">place selection</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">从序列中按规则挑出子序列的选取方式（冯·米泽斯随机性定义）</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9300</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>place selection</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>位置选择</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ce3b9ec8af6955f6">
+        <descrip type="key">property of large numbers</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">序列中数字出现频率趋于其期望值的性质</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9304</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>property of large numbers</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>大数性质</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a932f8481c261144">
+        <descrip type="key">prefix-free kolmogorov complexity</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">以无前缀程序刻画的最短描述长度</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9307</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>prefix-free kolmogorov complexity</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>无前缀柯尔莫哥洛夫复杂度</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -100312,6 +100432,36 @@
         <descrip type="firstOccurrence">common-knowledge</descrip>
         <langSec xml:lang="en"><termSec><term>strategic form</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>战略式</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-55d8aa4fa163595c">
+        <descrip type="key">single-case chance</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">单个事件或单一试验所具有的客观机会</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9301</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>single-case chance</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>单例机会</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e982372a4432e094">
+        <descrip type="key">stable trial principle</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">重复同类试验应赋予相同机会的原则</descrip>
+        <descrip type="source">学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9302</descrip>
+        <descrip type="firstOccurrence">chance-randomness</descrip>
+        <langSec xml:lang="en"><termSec><term>stable trial principle</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>稳定试验原则</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>

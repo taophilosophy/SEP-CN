@@ -1,0 +1,11 @@
+slug	key	type	freq	grade	translation	basis	exit
+chance-randomness	principal principle	phrase	44	A_direct	主要原则	学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译	registered
+chance-randomness	commonplace thesis	phrase	28	A_direct	常识论题	学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译	registered
+chance-randomness	place selection	phrase	19	A_direct	位置选择	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体 place selections	registered
+chance-randomness	single-case chance	phrase	10	A_direct	单例机会	学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译	registered
+chance-randomness	stable trial principle	phrase	10	A_direct	稳定试验原则	学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 stable trial	registered
+chance-randomness	limit frequency	phrase	10	A_direct	极限频率	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	property of large numbers	phrase	21	A_direct	大数性质	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 large numbers	registered
+chance-randomness	effective measure zero	phrase	12	A_direct	有效零测度	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	borel normality	phrase	11	A_direct	博莱尔正规性	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 borel normal；Borel 从 TBX 既译“博莱尔”	registered
+chance-randomness	prefix-free kolmogorov complexity	phrase	12	A_direct	无前缀柯尔莫哥洛夫复杂度	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 prefix-free kolmogorov	registered

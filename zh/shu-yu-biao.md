@@ -1033,6 +1033,7 @@
 | binary sequence | binary sequence | 二进制序列 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | biased sequence | biased sequence | 有偏序列 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | bayesian rationality | bayesian rationality | 贝叶斯理性 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| borel normality | borel normality | 博莱尔正规性 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## C
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1883,6 +1884,7 @@
 | chaotic behavior | chaotic behavior | 混沌行为 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | correlated equilibrium | correlated equilibrium | 相关均衡 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | coordination equilibrium | coordination equilibrium | 协调均衡 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| commonplace thesis | commonplace thesis | 常识论题 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2937,6 +2939,7 @@
 | equilibrium concept | equilibrium concept | 均衡概念 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | extensive form | extensive form | 扩展式 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | endogenous correlated equilibrium | endogenous correlated equilibrium | 内生相关均衡 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| effective measure zero | effective measure zero | 有效零测度 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4777,6 +4780,7 @@
 | life history | life history | 生活史 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | lebesgue measure | lebesgue measure | 勒贝格测度 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | lyapunov exponent | lyapunov exponent | 李雅普诺夫指数 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| limit frequency | limit frequency | 极限频率 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## M
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6838,6 +6842,10 @@
 | pure strategy | pure strategy | 纯策略 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | possibility set | possibility set | 可能性集合 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | public event | public event | 公共事件 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| principal principle | principal principle | 主要原则 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| place selection | place selection | 位置选择 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| property of large numbers | property of large numbers | 大数性质 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| prefix-free kolmogorov complexity | prefix-free kolmogorov complexity | 无前缀柯尔莫哥洛夫复杂度 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8351,6 +8359,8 @@
 | schnorr randomness | schnorr randomness | Schnorr 随机性 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | strategy combination | strategy combination | 策略组合 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | strategic form | strategic form | 战略式 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| single-case chance | single-case chance | 单例机会 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| stable trial principle | stable trial principle | 稳定试验原则 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

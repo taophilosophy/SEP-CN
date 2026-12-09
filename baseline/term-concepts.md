@@ -63,3 +63,13 @@
 | knowledge hierarchy | 由“i 知道 j 知道……知道 A”构成的无穷层级 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | endogenous correlated equilibrium | 由博弈内部状态决定信号的相关均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | aumann correlated equilibrium | 奥曼提出的以共同先验与共同知识刻画的相关均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| principal principle | 联结可信度与客观机会、要求按已知机会调整信念的规范原则（刘易斯） | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译 | 2026-12-09 |
+| commonplace thesis | 随机性即机会性、随机序列即由机会产生的序列这一日常论题 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译 | 2026-12-09 |
+| place selection | 从序列中按规则挑出子序列的选取方式（冯·米泽斯随机性定义） | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；参见中文维基“随机数列”适当选取子数列 | 2026-12-09 |
+| single-case chance | 单个事件或单一试验所具有的客观机会 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译 | 2026-12-09 |
+| stable trial principle | 重复同类试验应赋予相同机会的原则 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| limit frequency | 序列中某数字出现频率所趋向的极限 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| property of large numbers | 序列中数字出现频率趋于其期望值的性质 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| effective measure zero | 在可计算意义下测度为零的集合类 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| borel normality | 每个等长有限数字串以相等频率出现的性质 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；Borel 从 TBX 既译“博莱尔”（Heine-Borel property） | 2026-12-09 |
+| prefix-free kolmogorov complexity | 以无前缀程序刻画的最短描述长度 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；Kolmogorov 从 TBX 既译“柯尔莫哥洛夫” | 2026-12-09 |

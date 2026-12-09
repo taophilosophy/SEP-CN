@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b6-complete",
+  "status": "b7-complete",
   "at": "2026-12-09",
   "baseline": {
     "head": "1ca9f66c9",
@@ -98,9 +98,19 @@
     "information partition",
     "extensive form",
     "strategic form",
-    "public event"
+    "public event",
+    "principal principle",
+    "commonplace thesis",
+    "place selection",
+    "single-case chance",
+    "stable trial principle",
+    "limit frequency",
+    "property of large numbers",
+    "effective measure zero",
+    "borel normality",
+    "prefix-free kolmogorov complexity"
   ],
-  "concept_rows": 54,
+  "concept_rows": 64,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -112,9 +122,10 @@
     "第三批写入 10 条医学／生物学术语；TBX 9,247→9,257，概念行 15 条；仅剩 B_check 3（superior man／real ruler／absurd reasoning）",
     "B4 写入算法随机性 6 条；TBX 9,275→9,281，概念行 39 条；Kolmogorov 沿用 TBX 既译“柯尔莫哥洛夫”",
     "B5 写入博弈论 5 条（common-knowledge）；TBX 9,281→9,286，概念行 44 条；TBX sha256 8ee588bf…；render 后 zh/shu-yu-biao.md 同步 9,286",
-    "B6 写入共同知识认识论与博弈论 10 条（common-knowledge）；TBX 9,286→9,296，概念行 54 条；TBX sha256 7c140afb…；extensive form→扩展式、strategic form→战略式经 Tavily 中文用例核证"
+    "B6 写入共同知识认识论与博弈论 10 条（common-knowledge）；TBX 9,286→9,296，概念行 54 条；TBX sha256 7c140afb…；extensive form→扩展式、strategic form→战略式经 Tavily 中文用例核证",
+    "B7 写入概率论基础与算法随机性 10 条（chance-randomness）；TBX 9,296→9,306，概念行 64 条；principal principle／commonplace thesis／single-case chance 学界未见固定中译，凭证记“通行直译”；place selection 参考中文维基“适当选取子数列”"
   ],
-  "next": "chance-randomness 余项（principal principle／commonplace thesis／place selection(s)／single-case chance／stable trial principle／limit frequency／property of large numbers／effective measure zero／Borel normality／prefix-free Kolmogorov complexity）为下批主料；chaos 余项（logistic map／sensitive dependence／periodic orbit）；common-knowledge 余项（common truism 等）；B_check 3（superior man／real ruler／absurd reasoning）待回源；I-c 余 170 件",
+  "next": "chance-randomness 余项（symbol shift／basic set／admissible place selection／universal test／effective open／open set 等）与 chaos 余项（logistic map／sensitive dependence／periodic orbit／bohmian mechanics／time series）为 B8 主料；common-knowledge 余项（common truism 等）；B_check 3（superior man／real ruler／absurd reasoning）待回源；I-c 余 170 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
@@ -190,5 +201,17 @@
     "concept_rows": 10,
     "manifest": "tasks/manifests/2026-12-09-azc-b6.json",
     "adjudication": "results/az/c/adjudication-b6.tsv"
+  },
+  "b7": {
+    "slugs": [
+      "chance-randomness"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-09-azc-b7.json",
+    "adjudication": "results/az/c/adjudication-b7.tsv"
   }
 }

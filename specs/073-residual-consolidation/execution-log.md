@@ -341,6 +341,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,296、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b6.tsv`、`tasks/manifests/2026-12-09-azc-b6.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-09 — I-c B7 批（概率论基础与算法随机性 10 条）
+
+1. **写入**：principal principle→主要原则、commonplace thesis→常识论题、place selection→位置选择、single-case chance→单例机会、stable trial principle→稳定试验原则、limit frequency→极限频率、property of large numbers→大数性质、effective measure zero→有效零测度、borel normality→博莱尔正规性、prefix-free kolmogorov complexity→无前缀柯尔莫哥洛夫复杂度；首见 chance-randomness；TBX 9,296→9,306，概念行累计 64 条。
+2. **译名凭证**：principal principle／commonplace thesis／single-case chance 学界未见固定中译，凭证如实记“通行直译”；place selection 参考中文维基“随机数列”的“适当选取子数列”；Borel／Kolmogorov 从 TBX 既译“博莱尔”“柯尔莫哥洛夫”。
+3. **形式归并**：候选池中的截断形式（large numbers／borel normal／prefix-free kolmogorov）按正文规范全称登记；adjudication 的 freq 记候选池口径。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,306、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b7.tsv`、`tasks/manifests/2026-12-09-azc-b7.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
