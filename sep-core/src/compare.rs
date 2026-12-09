@@ -441,6 +441,17 @@ fn relpath(root: &Path, p: &Path) -> String {
     p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
 
+/// 变更文件落 `specs/001-sep-sync-pipeline/compare/<slug>.json`。
+/// 主文变更与 supplement-only 变更共用，避免后者只留在 envelope 里。
+fn write_change_file(root: &Path, slug: &str, result: &mut Value) {
+    let outdir = root.join("specs").join("001-sep-sync-pipeline").join("compare");
+    let _ = std::fs::create_dir_all(&outdir);
+    let out_path = outdir.join(format!("{slug}.json"));
+    let text = serde_json::to_string_pretty(result).unwrap_or_default() + "\n";
+    let _ = std::fs::write(&out_path, text);
+    result["changes_file"] = json!(relpath(root, &out_path));
+}
+
 /// 多包共享次级页的归属包（ADR-0112 裁定 A）：只由归属包建账，引用包不报。
 /// 按包内文件名判定——引用包目录里出现的是同一文件名，但 `entries.files` 不登记它。
 fn shared_file_owner(name: &str) -> Option<&'static str> {
@@ -580,17 +591,16 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
     {
         let supplement_changes = bundle_dir.map(|dir| compare_bundle(slug, rec, dir)).unwrap_or_default();
         if !supplement_changes.is_empty() {
-            return (
-                json!({
-                    "slug": slug,
-                    "changed": true,
-                    "changed_kind": "supplement",
-                    "main_unchanged": true,
-                    "compared_at": crate::summary_sync::utcnow_iso(),
-                    "supplement_changes": supplement_changes,
-                }),
-                1,
-            );
+            let mut result = json!({
+                "slug": slug,
+                "changed": true,
+                "changed_kind": "supplement",
+                "main_unchanged": true,
+                "compared_at": crate::summary_sync::utcnow_iso(),
+                "supplement_changes": supplement_changes,
+            });
+            write_change_file(root, slug, &mut result);
+            return (result, 1);
         }
         return (
             json!({"slug": slug, "changed": false, "note": "英文源与原始网页钉一致（files[].sha256），无变更"}),
@@ -622,12 +632,7 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
         "supplement_changes": supplement_changes,
     });
     if changed {
-        let outdir = root.join("specs").join("001-sep-sync-pipeline").join("compare");
-        let _ = std::fs::create_dir_all(&outdir);
-        let out_path = outdir.join(format!("{slug}.json"));
-        let text = serde_json::to_string_pretty(&result).unwrap_or_default() + "\n";
-        let _ = std::fs::write(&out_path, text);
-        result["changes_file"] = json!(relpath(root, &out_path));
+        write_change_file(root, slug, &mut result);
     }
     (result, if changed { 1 } else { 0 })
 }

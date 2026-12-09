@@ -437,6 +437,29 @@ fn assembly_check(root: &Path, snap_name: &str) -> Value {
     result
 }
 
+/// 目录重抓时保留上一版 `items[].bundle`：`parse_catalog_full` 只解析官方目录，
+/// 不含包内文件清单；`bundle` 是 ADR-0112 的唯一正本，不能因一次目录抓取丢失。
+fn preserve_bundles(old: Option<&Value>, items: &mut [Value]) {
+    let Some(old_items) = old.and_then(|c| c.get("items")).and_then(|x| x.as_array()) else {
+        return;
+    };
+    let map: std::collections::HashMap<&str, &Value> = old_items
+        .iter()
+        .filter_map(|i| i.get("slug").and_then(|s| s.as_str()).map(|s| (s, i)))
+        .collect();
+    for it in items.iter_mut() {
+        if it.get("bundle").is_some_and(|b| !b.is_null()) {
+            continue;
+        }
+        let Some(slug) = it.get("slug").and_then(|s| s.as_str()) else {
+            continue;
+        };
+        if let Some(bundle) = map.get(slug).and_then(|o| o.get("bundle")) {
+            it["bundle"] = bundle.clone();
+        }
+    }
+}
+
 pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
     let ts = crate::checks::en_source::utc_now_iso().replace([':', '-'], "");
     let rel = format!("html/_catalog/{ts}-contents.html");
@@ -470,6 +493,11 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
         .cloned()
         .unwrap_or_default();
     items.sort_by_key(|it| it.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
+    let bpath = root.join("baseline").join("catalog.json");
+    if !snapshot_only {
+        let old = read_file(&bpath).and_then(|t| serde_json::from_str::<Value>(&t).ok());
+        preserve_bundles(old.as_ref(), &mut items);
+    }
     let mut alias_rows: Vec<Value> = full
         .get("alias_rows")
         .and_then(|x| x.as_array())
@@ -499,7 +527,6 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
         "alias_rows": alias_rows,
         "cluster_mothers": mothers,
     });
-    let bpath = root.join("baseline").join("catalog.json");
     if let Ok(t) = serde_json::to_string_pretty(&catalog) {
         let _ = fs::write(&bpath, t);
     }
@@ -829,4 +856,24 @@ pub fn fetch_all(
         "resume_skip": skipped,
         "would_fetch": slugs.len(),
     }))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    #[test]
+    fn preserve_bundles_keeps_old_and_skips_new() {
+        let old = json!({"items":[{"slug":"a","bundle":["x.html"]},{"slug":"b"}]});
+        let mut items = vec![
+            json!({"slug":"a"}),
+            json!({"slug":"b"}),
+            json!({"slug":"c","bundle":["y.html"]}),
+        ];
+        preserve_bundles(Some(&old), &mut items);
+        assert_eq!(items[0]["bundle"][0], "x.html");
+        assert!(items[1].get("bundle").is_none());
+        assert_eq!(items[2]["bundle"][0], "y.html");
+    }
 }

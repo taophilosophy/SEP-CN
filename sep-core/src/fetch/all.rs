@@ -130,7 +130,6 @@ pub fn run(
             entry["ok"] = json!(true);
             entry["unchanged"] = json!(true);
             entry["stage"] = json!("fetch");
-            to_convert.push(slug.clone());
         } else {
             let mut s = state.lock().unwrap_or_else(|e| e.into_inner());
             match s.upsert(root, rec.clone()) {
@@ -167,26 +166,19 @@ pub fn run(
     let mut converted = 0usize;
     let mut convert_failures: Vec<Value> = Vec::new();
     if !no_convert {
-        for chunk in to_convert.chunks(80) {
-            let mut cmd = std::process::Command::new("python");
-            cmd.arg("tools/yuanwen.py").args(chunk).current_dir(root);
-            match cmd.output() {
-                Ok(out) if out.status.success() => {
-                    if let Ok(v) = serde_json::from_slice::<Value>(&out.stdout) {
-                        converted += v
-                            .get("converted")
-                            .and_then(|x| x.as_array())
-                            .map(|a| a.len())
-                            .unwrap_or(0);
-                    }
-                }
-                Ok(out) => {
-                    let text = String::from_utf8_lossy(&out.stdout).to_string();
-                    convert_failures.push(json!({"chunk": chunk, "error": text.chars().take(300).collect::<String>()}));
-                }
-                Err(err) => {
-                    convert_failures.push(json!({"chunk": chunk, "error": err.to_string()}));
-                }
+        // 只转真变更件，且走 Rust 正式转换链（ADR-0121 normalize）。
+        // 不再调 Python yuanwen.py：旧转换器会回退 en/ 的格式归一，且把所有
+        // unchanged 件也重转，触发 ADR-0120 的千文件线。
+        for slug in &to_convert {
+            let env = crate::yuanwen::entry_slug(root, slug, true, true);
+            if env.exit_code == 0 {
+                converted += 1;
+            } else {
+                convert_failures.push(json!({
+                    "slug": slug,
+                    "exit_code": env.exit_code,
+                    "errors": env.errors,
+                }));
             }
         }
     }
