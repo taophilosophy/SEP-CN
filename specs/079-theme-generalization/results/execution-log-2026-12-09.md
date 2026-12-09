@@ -131,6 +131,60 @@ builder 的 `AliasIndex::load_rulings()` 将其作为**最高优先级**（在
 剩 3 条未解析：1 条为归档条目 `croce-aesthetics`（本地无页面，按契约留纯文本），
 2 条因目标在其他卷、按卷裁剪时不进入本卷侧栏（属正常行为，非缺陷）。
 
+## 第三轮：浏览器全量测试与两处目录缺失修复（2026-12-09）
+
+用户指令：`在zcode内置浏览器进行不计成本的全量测试`。测试在 ZCode 内置浏览器（iab）
+上执行，同时暴露并修复了两处真实缺陷。
+
+### 缺陷与修复
+
+1. **分区首页侧栏不展开**：`sidebar.html` 用 URL 路径（`/a/`）推导 `current`，
+   而 TOC 契约的键是内容相对路径（`a/_index`），活跃判定永不命中。
+   改为 `page.relative_path` / `section.relative_path` 推导（去 `.md` / `.en.md`），
+   并引入作用域：`a/_index` → `a`，该卷分组在卷首页展开。
+   主题提交 `f5b34cf`；实测 `/a/` 侧栏 90 → 1,116 个 `li`、63 → 420 条链接。
+2. **SUMMARY 开头无卷属条目整体丢失**：根页（术语表/人名表）被当成"伪卷"生成
+   只含空分组的 `toc.doc.<slug>.json`；`public/zh` 与全站 `toc.zh.json` 同样为空。
+   构建器改为按结构识别"第一个 `##` 之前"的前言组：
+   - 全站 `toc.<lang>.json` 收前言条目（含 `qian-yan/`、`guan-yu/` 子目录页）；
+   - 每卷目录首位注入同一前言组；前言条目计入 `listed`，不再落入"未列入"；
+   - 卷分组标题链接卷首页（`/a/`、`/en/a/`）；
+   - 英文侧按语言页面集合过滤前言节点，避免中文页以无链接标题混入。
+   主题侧：`title` 为空且无 `key` 的顶层分组不渲染分组头，直接平铺条目
+   （`templates/components/sidebar-data.html`）。实测 `/shu-yu-biao/` 12 条链接、
+   `/qian-yan/ban-quan-shuo-ming/` 16 条链接，`/a/` 432 条。
+
+### 门禁与清理
+
+- **G29 zh 硬门此前空转**：`deploy.yml` 扫 `public/zh`，而该目录 2,469 个 HTML
+  全是 420 字节跳转存根（真中文页在 `public/` 根）。改为逐个中文目录扫描、
+  跳过 `en`/`zh`。改后立刻抓出 1 条真实残留：项目日志卷一的
+  `行内 [^key]→真脚注`（G29 视为字面脚注标记）；已改为行内代码
+  `` `[^key]` ``（语义也更准确），重新扫描全绿。
+- **去 Bun 回潮**：`package.json` 仍保留 `build` 脚本调用 `bun run ...`；
+  已删除构建链脚本，仅留 `serve`/`check*`/`test:*`。防回潮 grep 现为 0。
+- **clippy 清账**：删除死结构 `CatalogOutline`；文档列表缩进、`strip_prefix`、
+  `RangeInclusive::contains`、复杂类型别名 `Volumes`/`PageScan`/`CatalogGroups`。
+- **Vercel Node 链移除**（主题仓 `250a5e6`）：`vercel.json` 与
+  `scripts/vercel-*.mjs` 为 Node 构建链，违反 `no-node.md` §4。
+
+### 验证
+
+- builder：`cargo test` 42 项（含新增前言组用例）、`clippy -D warnings`、
+  `cargo fmt --check` 全绿。
+- 全量构建：`pages=4859 sections=58`；`zola check` 0 orphan；
+  `linkcheck.py` 7,388 页 / 872,128 链接 / 0 broken；`metrics.py` budget=ok。
+- 主题仓：`zola build`、`zola check`、check-site、check-i18n、fixture、snapshot、
+  jsonld-fixture、第三方锁、Rust 审计（31 HTML / 0 告警）全绿；
+  `pages.yml` 增加前言组断言。
+
+### 发现但未改（留待裁定）
+
+- `public/zh` 的跳转存根由 Zola 语言配置生成，仍保留（兼容旧 URL）；
+  G29 已不再依赖它。
+- 构建器报告 `missing=10`（SUMMARY 有、当前语言无页）为既有口径；
+  zh 与 en 各 10，属上游/语言差异，未新增。
+
 ## 残余与后续
 
 - 别名解析率 441/641（69%）；剩余 200 条 catalog 无对应条目，按 1.1 原则**不猜**，保留纯文本并在报告计数。若要提高，须回上游 contents.html 补别名或由人工逐条裁定（新任务）。
