@@ -397,6 +397,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,366、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b13.tsv`、`tasks/manifests/2026-12-10-azc-b13.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B14 批（批判理论 10 条）
+
+1. **写入**：frankfurt school→法兰克福学派、critical theory→批判理论、human interests→人类旨趣、social struggles→社会斗争、discourse theory→话语理论、antisemitism→反犹主义、national socialism→国家社会主义、normative foundations→规范基础、genealogical critique→谱系学批判、disclosive critique→揭示性批判；首见 critical-theory；TBX 9,366→9,374（并键减 2），概念行累计 134 条。
+2. **重复行事故**：`check terms` 硬红报 `Critical Theory`／`Frankfurt School` 大写键与新增小写键重复（specs/058 语料回收行）；处置为 `termbase set` 把旧审定名词库凭证补入存续行 source_ref，再 `termbase merge` 两个大写键（formerId 留存），重渲染后硬 0。
+3. **译名凭证**：人类旨趣（《知识与人类旨趣》）、话语理论（亦译商谈理论）、谱系学批判有中文用例；揭示性批判通行直译。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,374、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b14.tsv`、`tasks/manifests/2026-12-10-azc-b14.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b13-complete",
+  "status": "b14-complete",
   "at": "2026-12-10",
   "baseline": {
     "head": "1ca9f66c9",
@@ -168,9 +168,19 @@
     "material mode",
     "internal questions",
     "principle of tolerance",
-    "reduction sentence"
+    "reduction sentence",
+    "critical theory",
+    "frankfurt school",
+    "discourse theory",
+    "human interests",
+    "social struggles",
+    "normative foundations",
+    "disclosive critique",
+    "genealogical critique",
+    "antisemitism",
+    "national socialism"
   ],
-  "concept_rows": 124,
+  "concept_rows": 134,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -189,9 +199,10 @@
     "B10 写入其他条件不变律 10 条（ceteris-paribus）；TBX 9,326→9,336，概念行 94 条；cp-laws 的 CP 保留缩写并在依据注明；normal conditions／counterfactual suppositions／normic laws 池标 person 按短语登记",
     "B11 写入卡尔纳普 10 条（carnap）；TBX 9,336→9,346，概念行 104 条；constitution system 从 zh 既译“逻辑构造系统”取“构造系统”；分析—综合区分用一字线",
     "B12 写入相容论与自由意志 10 条（compatibilism）；TBX 9,346→9,356，概念行 114 条；source incompatibilist 取“来源不相容论”，ultimate source 取“终极来源”；二阶欲望 freq 5 因与一阶成对而登记",
-    "B13 写入卡尔纳普余项 10 条（carnap）；TBX 9,356→9,366，概念行 124 条；内部／外部问题、观察语言有中国社会科学网与中文教材用例；记录语句／宽容原则／还原语句为通行直译"
+    "B13 写入卡尔纳普余项 10 条（carnap）；TBX 9,356→9,366，概念行 124 条；内部／外部问题、观察语言有中国社会科学网与中文教材用例；记录语句／宽容原则／还原语句为通行直译",
+    "B14 写入批判理论 10 条（critical-theory）；TBX 9,366→9,374（并键减 2），概念行 134 条；critical theory／frankfurt school 与 specs/058 大写键重复，merge 后旧凭证移入存续行；check terms 重复行硬红暴露并修复"
   ],
-  "next": "carnap 余项（explication／pseudo-object sentences／protocol language 等）与 compatibilism 余项（mesh problem 等）可续；critical-theory（discourse theory／human interests 等）为新料；chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus 余项可续；B_check 3 待回源；I-c 余 168 件",
+  "next": "critical-theory 余项（immanent critique／recognition／public sphere／lifeworld 等）为下批主料；carnap／compatibilism 余项可续；chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus 余项可续；B_check 3 待回源；I-c 余 167 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
@@ -352,5 +363,21 @@
     "concept_rows": 10,
     "manifest": "tasks/manifests/2026-12-10-azc-b13.json",
     "adjudication": "results/az/c/adjudication-b13.tsv"
+  },
+  "b14": {
+    "slugs": [
+      "critical-theory"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "merges": [
+      "Critical Theory→critical theory",
+      "Frankfurt School→frankfurt school"
+    ],
+    "manifest": "tasks/manifests/2026-12-10-azc-b14.json",
+    "adjudication": "results/az/c/adjudication-b14.tsv"
   }
 }

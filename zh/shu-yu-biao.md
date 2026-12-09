@@ -780,6 +780,7 @@
 | atomic number | atomic number | 原子序数 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 | analytic-synthetic distinction | analytic-synthetic distinction | 分析—综合区分 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | alternative possibilities | alternative possibilities | 可供取舍的可能性 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| antisemitism | antisemitism | 反犹主义 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1827,7 +1828,6 @@
 | critical level | — | 临界水平 | repugnant-conclusion | 学界惯例（Kavka 1982 / Blackorby et al.）；凭证 2026-11-11 | 2026-11-11 |
 | critical period | — | 批判时期 | kant-development | 学界惯例；康德研究通行分期（与前后批判期并称）；凭证 2026-11-11 | 2026-11-11 |
 | critical rationalism | — | 批判理性主义 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all·自然辩证法，凭证 2026-11-23） | 2026-11-23 |
-| Critical Theory | — | 批判理论 | 语料回收（标题词） | 审定名词库（termonline-all·自然辩证法·科学哲学，2026-10-31 浏览器通道凭证） | 2026-10-31 |
 | critical thinking | — | 批判性思维 | 首译（stebbing） | 教育学与哲学通行汉译；凭证 2026-11-09；审定名词库（termonline-all·全科医学与社区卫生名词 04.048，2014）作“批判性思维”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv） | 2026-11-09 |
 | Critique of Historical Reason | — | 《历史理性批判》 | dilthey 首译 | 学界通行（狄尔泰拟以之扩展《纯粹理性批判》）；凭证 2026-11-09 | 2026-11-09 |
 | Critique of Judgment | — | 《判断力批判》（康德） | gadamer-aesthetics | 权威译本通行译法（康德《判断力批判》） | 2026-11-01 |
@@ -1902,6 +1902,7 @@
 | consequence argument | consequence argument | 后果论证 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | classical compatibilist | classical compatibilist | 古典相容论者 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | carnap sentence | carnap sentence | 卡尔纳普语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| critical theory | critical theory | 批判理论 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Critical Theory 的审定名词库凭证（termonline-all·自然辩证法·科学哲学，2026-10-31 浏览器通道） | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2414,6 +2415,8 @@
 | disease classification | disease classification | 疾病分类 | cancer | 学界通行（医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | dynamical system | dynamical system | 动力系统 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | disturbing factors | disturbing factors | 干扰因素 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| discourse theory | discourse theory | 话语理论 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；亦译“商谈理论” | 2026-12-10 |
+| disclosive critique | disclosive critique | 揭示性批判 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；学界未见固定中译，通行直译 | 2026-12-10 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3182,7 +3185,6 @@
 | frame axiom | — | 框架公理 | f/frame-problem 首译 | 学界惯例；AI 逻辑通行译法（McCarthy–Hayes 术语）；凭证 2026-11-10 | 2026-11-10 |
 | frame of reference | — | 参照系 | spacetime-convensimul | 学界惯例（物理学通行）；审定名词库作“参照框架”（心理学）、“参考坐标”（化工），物理学通行“参照系”，保留（凭证 termonline-b5-2026-11-24.tsv） | 2026-11-06 |
 | frame problem | — | 框架问题 | 语料回收（标题词） | 学界惯例（语料回收（标题词，specs/011 主题词汇解析 f/frame-problem））；凭证 2026-11-04 | 2026-11-04 |
-| Frankfurt School | — | 法兰克福学派 | 语料回收（标题词） | 审定名词库（termonline-all·新闻学与传播学，2026-10-31 浏览器通道凭证） | 2026-10-31 |
 | free algebra | — | 自由代数 | 首现（boolalg-math） | 学界惯例（抽象代数通行译名）；审定名词库（termonline-all·数学名词 04.1446，1993）作“自由代数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-01 |
 | free choice | — | 自由选择 | buridan 首译 | 学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08 | 2026-11-08 |
 | free first actions | — | 自由的第一行动（克鲁修斯；first 亦通“首要的”） | 18thGerman-preKant | 据作者英译直译；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
@@ -3258,6 +3260,7 @@
 | faithful model | faithful model | 忠实模型 | chaos | 学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | first-order desires | first-order desires | 一阶欲望 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | formal mode | formal mode | 形式方式 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“形式说话方式” | 2026-12-10 |
+| frankfurt school | frankfurt school | 法兰克福学派 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Frankfurt School 的审定名词库凭证（termonline-all·新闻学与传播学，2026-10-31 浏览器通道） | 2026-12-10 |
 ## G
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3496,6 +3499,7 @@
 | Gymnosophists | — | 裸形智者 | gianfrancesco-pico | 学界惯例；希腊文术语通行汉译（印度苦行者） | 2026-11-09 |
 
 | global lyapunov exponent | global lyapunov exponent | 全局李雅普诺夫指数 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| genealogical critique | genealogical critique | 谱系学批判 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 ## H
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3773,6 +3777,7 @@
 | hypothetico-deductivism | — | 假设演绎主义 | cosmology-30s 首译 | 科学哲学通行（H-D method 假说—演绎方法之立场形态）；凭证 2026-11-08；FLAG 裁定 2026-11-21：与 hypothetico-deductive 假设演绎（审定“假设─演绎”）同族统一 | 2026-11-21 |
 | hysteria | — | 癔症 | george-eliot 首译 | 医学通行；审定名词库（termonline-all·心理学名词 10.104，2014）作“癔症”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-12 |
 
+| human interests | human interests | 人类旨趣 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；《知识与人类旨趣》 | 2026-12-10 |
 ## I
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5784,6 +5789,8 @@
 
 | normal conditions | normal conditions | 正常条件 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
 | normic laws | normic laws | 常态定律 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| normative foundations | normative foundations | 规范基础 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| national socialism | national socialism | 国家社会主义 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 ## O
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8418,6 +8425,7 @@
 | source incompatibilist argument | source incompatibilist argument | 来源不相容论论证 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | second-order desires | second-order desires | 二阶欲望 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | semantic rules | semantic rules | 语义规则 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| social struggles | social struggles | 社会斗争 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

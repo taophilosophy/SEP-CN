@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9366; keys_unique=9366; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9374; keys_unique=9374; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -9346,6 +9346,21 @@
         <descrip type="firstOccurrence">compatibilism</descrip>
         <langSec xml:lang="en"><termSec><term>alternative possibilities</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>可供取舍的可能性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-aa63cc18846656af">
+        <descrip type="key">antisemitism</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">针对犹太人的敌意、歧视与迫害</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">9376</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>antisemitism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>反犹主义</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
@@ -21932,18 +21947,6 @@
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>批判理性主义</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-3a34aaaded15c4af">
-        <descrip type="key">Critical Theory</descrip>
-        <descrip type="source">审定名词库（termonline-all·自然辩证法·科学哲学，2026-10-31 浏览器通道凭证）</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-10-31</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">C</descrip>
-        <descrip type="order">1789</descrip>
-        <descrip type="firstOccurrence">语料回收（标题词）</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>批判理论</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-39fdf844a55f2a02">
         <descrip type="key">critical thinking</descrip>
         <descrip type="source">教育学与哲学通行汉译；凭证 2026-11-09；审定名词库（termonline-all·全科医学与社区卫生名词 04.048，2014）作“批判性思维”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）</descrip>
@@ -22897,6 +22900,23 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>carnap sentence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>卡尔纳普语句</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-9fd619e2a489a442">
+        <descrip type="key">critical theory</descrip>
+        <descrip type="formerId">t-3a34aaaded15c4af</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">以揭示社会压迫并推动解放为旨趣的社会哲学传统</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Critical Theory 的审定名词库凭证（termonline-all·自然辩证法·科学哲学，2026-10-31 浏览器通道）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9368</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <descrip type="alias">Critical Theory</descrip>
+        <langSec xml:lang="en"><termSec><term>critical theory</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>批判理论</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -29053,6 +29073,36 @@
         <descrip type="firstOccurrence">ceteris-paribus</descrip>
         <langSec xml:lang="en"><termSec><term>disturbing factors</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>干扰因素</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-56e3301fc7ae9e15">
+        <descrip type="key">discourse theory</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">以商谈的理想化预设刻画规范有效性的理论</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；亦译“商谈理论”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">9370</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>discourse theory</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>话语理论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-5eeed72267672e28">
+        <descrip type="key">disclosive critique</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">通过揭示熟悉世界之病理来展开的批判</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；学界未见固定中译，通行直译</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">9374</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>disclosive critique</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>揭示性批判</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e6670a7a41e60d76">
         <descrip type="key">E-language</descrip>
@@ -38273,18 +38323,6 @@
         <descrip type="firstOccurrence">语料回收（标题词）</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>框架问题</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-199c14c968fd8734">
-        <descrip type="key">Frankfurt School</descrip>
-        <descrip type="source">审定名词库（termonline-all·新闻学与传播学，2026-10-31 浏览器通道凭证）</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-10-31</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">F</descrip>
-        <descrip type="order">3090</descrip>
-        <descrip type="firstOccurrence">语料回收（标题词）</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>法兰克福学派</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-dd19bdff4058b82d">
         <descrip type="key">free algebra</descrip>
         <descrip type="source">学界惯例（抽象代数通行译名）；审定名词库（termonline-all·数学名词 04.1446，1993）作“自由代数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）</descrip>
@@ -39188,6 +39226,23 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>formal mode</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>形式方式</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-1c3bf50c2cc688bd">
+        <descrip type="key">frankfurt school</descrip>
+        <descrip type="formerId">t-199c14c968fd8734</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">以社会研究所为核心、发展批判理论的学术传统</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Frankfurt School 的审定名词库凭证（termonline-all·新闻学与传播学，2026-10-31 浏览器通道）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">9369</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <descrip type="alias">Frankfurt School</descrip>
+        <langSec xml:lang="en"><termSec><term>frankfurt school</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>法兰克福学派</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-771d127a419f95e7">
         <descrip type="key">Gale-Shapley algorithm</descrip>
@@ -42034,6 +42089,21 @@
         <descrip type="firstOccurrence">chaos</descrip>
         <langSec xml:lang="en"><termSec><term>global lyapunov exponent</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>全局李雅普诺夫指数</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-42e0067c5c345c39">
+        <descrip type="key">genealogical critique</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">追溯概念与制度谱系以瓦解其自明性的批判方式</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">G</descrip>
+        <descrip type="order">9375</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>genealogical critique</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>谱系学批判</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-825000433378aefc">
         <descrip type="key">ha-Emunah ha-Ramah</descrip>
@@ -45350,6 +45420,21 @@
         <descrip type="order">3664</descrip>
         <descrip type="firstOccurrence">george-eliot 首译</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>癔症</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-6b1c6734bea5b733">
+        <descrip type="key">human interests</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">哈贝马斯所说构成知识类型的深层人类关切</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；《知识与人类旨趣》</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">H</descrip>
+        <descrip type="order">9371</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>human interests</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>人类旨趣</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-8c1ec4936228067e">
         <descrip type="key">I and Thou</descrip>
@@ -69542,6 +69627,36 @@
         <descrip type="firstOccurrence">ceteris-paribus</descrip>
         <langSec xml:lang="en"><termSec><term>normic laws</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>常态定律</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-f4c2f847f0138b6a">
+        <descrip type="key">normative foundations</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">批判理论赖以评价社会的规范性根据</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">N</descrip>
+        <descrip type="order">9373</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>normative foundations</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>规范基础</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e1d762e2c6e52921">
+        <descrip type="key">national socialism</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">纳粹德国的极权主义意识形态与政体</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">N</descrip>
+        <descrip type="order">9377</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>national socialism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>国家社会主义</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f9a42efce38899ca">
         <descrip type="key">obex gratiae</descrip>
@@ -101317,6 +101432,21 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>semantic rules</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>语义规则</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-6606d280841a8015">
+        <descrip type="key">social struggles</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">围绕承认与权力展开的集体冲突</descrip>
+        <descrip type="source">学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9372</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <langSec xml:lang="en"><termSec><term>social struggles</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>社会斗争</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
