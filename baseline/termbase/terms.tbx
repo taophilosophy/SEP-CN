@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9404; keys_unique=9404; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9414; keys_unique=9414; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -23188,6 +23188,21 @@
         <langSec xml:lang="en"><termSec><term>cognitive phenomenology</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>认知现象学</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-7a3276a9da7d7843">
+        <descrip type="key">cinematic model</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">以逐帧影像类比时间经验的模型</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9409</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>cinematic model</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>电影模型</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -35991,6 +36006,21 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>external questions</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>外部问题</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a80ea5060d3e45df">
+        <descrip type="key">extensional model</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">认为时间经验本身在时间上延展的模型</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9410</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>extensional model</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>延展模型</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
@@ -51727,6 +51757,21 @@
         <descrip type="firstOccurrence">consciousness-intentionality</descrip>
         <langSec xml:lang="en"><termSec><term>intentional object</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>意向对象</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ac0aa859c6457af1">
+        <descrip type="key">immediate experience</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">未经中介、直接呈现的经验</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9412</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>immediate experience</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>直接经验</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
@@ -83317,6 +83362,36 @@
         <langSec xml:lang="en"><termSec><term>principle of tolerance</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>宽容原则</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-bb5d8b46a298a7b1">
+        <descrip type="key">phenomenal duration</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">经验中呈现的持续时间</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9414</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>phenomenal duration</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>现象持续时间</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-85248fef98c1b066">
+        <descrip type="key">phenomenal unity</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">意识经验在现象上的统一性</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9417</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>phenomenal unity</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>现象统一性</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -89167,6 +89242,21 @@
         <descrip type="firstOccurrence">consciousness-intentionality</descrip>
         <langSec xml:lang="en"><termSec><term>reductive intentionalism</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>还原论意向主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-8e4994291416437d">
+        <descrip type="key">retentional model</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">以滞留与期待说明时间经验的模型</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">9415</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>retentional model</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>滞留模型</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
@@ -108325,6 +108415,66 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>theoretical concepts</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>理论概念</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a56d45a97ffbea89">
+        <descrip type="key">temporal experience</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">对时间性特征（延续、变化、先后）的经验</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">9408</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>temporal experience</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>时间经验</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a89a04cf58f66a3d">
+        <descrip type="key">temporal passage</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">时间由过去向未来流动的现象</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">9411</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>temporal passage</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>时间流逝</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a07c93d526391570">
+        <descrip type="key">temporal properties</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">事物所具有的延续、先后等时间特征</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">9413</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>temporal properties</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>时间性质</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-305d2c36bd4b0fb8">
+        <descrip type="key">temporal extension</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">经验或对象在时间上的延展</descrip>
+        <descrip type="source">学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">9416</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal</descrip>
+        <langSec xml:lang="en"><termSec><term>temporal extension</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>时间延展</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-59feaa880a8f8f40">
         <descrip type="key">U.S. Coast Survey</descrip>

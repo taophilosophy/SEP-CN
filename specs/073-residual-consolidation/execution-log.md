@@ -429,6 +429,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,404、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b17.tsv`、`tasks/manifests/2026-12-10-azc-b17.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B18 批（时间意识 10 条）
+
+1. **写入**：temporal experience→时间经验、cinematic model→电影模型、extensional model→延展模型、temporal passage→时间流逝、immediate experience→直接经验、temporal properties→时间性质、phenomenal duration→现象持续时间、retentional model→滞留模型、temporal extension→时间延展、phenomenal unity→现象统一性；首见 consciousness-temporal；TBX 9,404→9,414，概念行累计 174 条。
+2. **核证**：Tavily 检索时间流逝、滞留（胡塞尔）、丹顿时间哲学中文资料（2026-12-10）；retention 依胡塞尔中译“滞留”。
+3. **类型纠偏**：`cinematic model`／`extensional model`／`retentional model` 候选池标 person，按模型名登记。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,414、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b18.tsv`、`tasks/manifests/2026-12-10-azc-b18.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

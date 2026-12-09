@@ -173,3 +173,13 @@
 | sensory experience | 经由感官获得的感觉经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | subjective experience | 主体第一人称地经历的经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | cognitive phenomenology | 思维等认知活动所具有的现象特征 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality；学界未见固定中译，通行直译 | 2026-12-10 |
+| temporal experience | 对时间性特征（延续、变化、先后）的经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| cinematic model | 以逐帧影像类比时间经验的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| extensional model | 认为时间经验本身在时间上延展的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| temporal passage | 时间由过去向未来流动的现象 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| immediate experience | 未经中介、直接呈现的经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| temporal properties | 事物所具有的延续、先后等时间特征 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| phenomenal duration | 经验中呈现的持续时间 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| retentional model | 以滞留与期待说明时间经验的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal；retention 从胡塞尔中译“滞留” | 2026-12-10 |
+| temporal extension | 经验或对象在时间上的延展 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| phenomenal unity | 意识经验在现象上的统一性 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
