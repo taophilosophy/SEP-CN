@@ -381,6 +381,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,346、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b11.tsv`、`tasks/manifests/2026-12-10-azc-b11.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B12 批（相容论与自由意志 10 条）
+
+1. **写入**：consequence argument→后果论证、manipulation cases→操纵案例、alternative possibilities→可供取舍的可能性、manipulation argument→操纵论证、source incompatibilist argument→来源不相容论论证、classical compatibilist→古典相容论者、responsible agency→责任能动性、ultimate source→终极来源、first-order desires→一阶欲望、second-order desires→二阶欲望；首见 compatibilism；TBX 9,346→9,356，概念行累计 114 条。
+2. **核证**：Tavily 检索中文自由意志／法兰克福学派用例（2026-12-10）；来源不相容论、操纵论证、一阶／二阶欲望有中文用例。
+3. **类型纠偏**：`consequence argument`／`manipulation argument` 候选池标 person，按短语登记；二阶欲望 freq 5 低于批阈，因与一阶欲望成对登记，凭证注明。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,356、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b12.tsv`、`tasks/manifests/2026-12-10-azc-b12.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

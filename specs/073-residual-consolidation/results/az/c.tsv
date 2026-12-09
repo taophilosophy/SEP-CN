@@ -82,7 +82,7 @@ common-knowledge	共同知识 Common Knowledge (Peter Vanderschraaf、Giacomo Si
 communitarianism	社群主义 Communitarianism (Daniel Bell)	13248	2600	0	0	0	待执行	results/az/c/candidates-summary.tsv
 comparative-cognition	比较认知学方法 Methods in Comparative Cognition (Marta Halina)	14300	2595	0	0	0	待执行	results/az/c/candidates-summary.tsv
 comparphil-chiwes	比较哲学：中西哲学 Comparative Philosophy: Chinese and Western (David Wong)	20842	3214	0	0	0	待执行	results/az/c/candidates-summary.tsv
-compatibilism	相容论 Compatibilism (Michael McKenna、D. Justin Coates)	15777	4382	0	0	0	待执行	results/az/c/candidates-summary.tsv
+compatibilism	相容论 Compatibilism (Michael McKenna、D. Justin Coates)	15777	4382	10	0	0	部分	results/az/c/adjudication-b12.tsv; tasks/manifests/2026-12-10-azc-b12.json
 compositionality	组合性 Compositionality (Bryan Pickel、Zoltán Gendler Szabó)	19646	1922	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computability	可计算性与复杂度 Computability and Complexity (Neil Immerman)	8031	1049	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computation-physicalsystems	物理系统中的计算 Computation in Physical Systems (Gualtiero Piccinini)	18817	2936	0	0	0	待执行	results/az/c/candidates-summary.tsv

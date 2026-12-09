@@ -113,3 +113,13 @@
 | linguistic framework | 规定对象域与话语规则的记号系统 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | elementary experiences | 构造系统中作为原初要素的个体瞬间经验 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | logical foundations | 以逻辑构造为科学知识提供基础的主张 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| consequence argument | 由过去与自然律的固定性推出人无其他可能行动的论证 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| alternative possibilities | 行动者本可做出其他选择的可能性 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| source incompatibilist argument | 以行动不出自行动者自身为终极来源论证自由与决定论不相容 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| classical compatibilist | 主张自由即按意愿行动不受阻碍的古典相容论者 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| responsible agency | 能够承担道德责任的行为主体性 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| ultimate source | 行动的决定根据最终起源于行动者自身 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| first-order desires | 以行动或对象为对象的欲望 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| second-order desires | 以拥有某种一阶欲望为对象的欲望 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| manipulation argument | 以操纵情境中行动者缺乏自由论证相容论失败的论证 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement） | 2026-12-10 |
+| manipulation cases | 操纵论证所用的思想实验情境 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement） | 2026-12-10 |

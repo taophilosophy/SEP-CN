@@ -1,0 +1,11 @@
+slug	key	type	freq	grade	translation	basis	exit
+compatibilism	consequence argument	phrase	43	A_direct	后果论证	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism；候选池误标 person，按短语登记	registered
+compatibilism	manipulation cases	phrase	20	A_direct	操纵案例	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement）	registered
+compatibilism	alternative possibilities	phrase	19	A_direct	可供取舍的可能性	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism	registered
+compatibilism	manipulation argument	phrase	19	A_direct	操纵论证	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement）；候选池误标 person，按短语登记	registered
+compatibilism	source incompatibilist argument	phrase	18	A_direct	来源不相容论论证	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism；候选为 source incompatibilist	registered
+compatibilism	classical compatibilist	phrase	17	A_direct	古典相容论者	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism	registered
+compatibilism	responsible agency	phrase	17	A_direct	责任能动性	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism	registered
+compatibilism	ultimate source	phrase	16	A_direct	终极来源	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism	registered
+compatibilism	first-order desires	phrase	12	A_direct	一阶欲望	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism	registered
+compatibilism	second-order desires	phrase	5	A_direct	二阶欲望	学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism；freq 5 低于批阈，因与一阶欲望成对登记	registered

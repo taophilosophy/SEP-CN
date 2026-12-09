@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9346; keys_unique=9346; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9356; keys_unique=9356; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -9331,6 +9331,21 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>analytic-synthetic distinction</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>分析—综合区分</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-4617df9c5089ada4">
+        <descrip type="key">alternative possibilities</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">行动者本可做出其他选择的可能性</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">9349</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>alternative possibilities</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>可供取舍的可能性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
@@ -22837,6 +22852,36 @@
         <descrip type="firstOccurrence">carnap</descrip>
         <langSec xml:lang="en"><termSec><term>constitution system</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>构造系统</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-2d24dce09486b314">
+        <descrip type="key">consequence argument</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">由过去与自然律的固定性推出人无其他可能行动的论证</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9348</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>consequence argument</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>后果论证</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-403a80807828e6f3">
+        <descrip type="key">classical compatibilist</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">主张自由即按意愿行动不受阻碍的古典相容论者</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9351</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>classical compatibilist</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>古典相容论者</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -39083,6 +39128,21 @@
         <descrip type="firstOccurrence">chaos</descrip>
         <langSec xml:lang="en"><termSec><term>faithful model</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>忠实模型</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-fd8079cd2cd0fee2">
+        <descrip type="key">first-order desires</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">以行动或对象为对象的欲望</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">9354</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>first-order desires</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>一阶欲望</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-771d127a419f95e7">
         <descrip type="key">Gale-Shapley algorithm</descrip>
@@ -65625,6 +65685,36 @@
         <langSec xml:lang="en"><termSec><term>molecular shape</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>分子形状</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-00df5153f0ba9264">
+        <descrip type="key">manipulation argument</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">以操纵情境中行动者缺乏自由论证相容论失败的论证</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9356</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>manipulation argument</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>操纵论证</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-bd4ec2d57c2816f0">
+        <descrip type="key">manipulation cases</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">操纵论证所用的思想实验情境</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9357</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>manipulation cases</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>操纵案例</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
         <descrip type="source">学界惯例（教法案例术语）</descrip>
@@ -88468,6 +88558,21 @@
         <langSec xml:lang="en"><termSec><term>ramsey sentence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>拉姆齐语句</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-02150c324dff3ac8">
+        <descrip type="key">responsible agency</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">能够承担道德责任的行为主体性</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">9352</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>responsible agency</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>责任能动性</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
         <descrip type="source">正理认知论（intentional；指向对象）；凭证 2026-11-11</descrip>
@@ -101033,6 +101138,36 @@
         <langSec xml:lang="en"><termSec><term>stability theory</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>稳定性理论</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-87d3f48dec851586">
+        <descrip type="key">source incompatibilist argument</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">以行动不出自行动者自身为终极来源论证自由与决定论不相容</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9350</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>source incompatibilist argument</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>来源不相容论论证</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-eed777e7af2ebfd8">
+        <descrip type="key">second-order desires</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">以拥有某种一阶欲望为对象的欲望</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9355</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>second-order desires</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>二阶欲望</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
         <descrip type="source">triangular norm 通行译法；凭证 2026-11-09</descrip>
@@ -109313,6 +109448,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>universal test</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>通用检验</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e9247632cad34d4a">
+        <descrip type="key">ultimate source</descrip>
+        <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
+        <descrip type="definition">行动的决定根据最终起源于行动者自身</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">U</descrip>
+        <descrip type="order">9353</descrip>
+        <descrip type="firstOccurrence">compatibilism</descrip>
+        <langSec xml:lang="en"><termSec><term>ultimate source</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>终极来源</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-153f85f898b48ef3">
         <descrip type="key">Vādanyāya</descrip>
