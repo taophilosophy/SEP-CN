@@ -1,0 +1,1207 @@
+{
+ "schema": "sep-cn-alias-rulings/1",
+ "note": "SUMMARY 别名行 see→slug 逐条裁定；page-title 由 html/<slug>/index.html 的 <title> 机检复算，manual 为联网核查后的归档/标题裁定。",
+ "count": 200,
+ "rows": [
+  {
+   "see": "Shared Agency",
+   "slug": "shared-agency",
+   "method": "page-title",
+   "label": "共同——见能动性：共享能动性 joint"
+  },
+  {
+   "see": "The Possibilism-Actualism Debate",
+   "slug": "possibilism-actualism",
+   "method": "page-title",
+   "label": "现实主义——见可能性主义与实在主义辩论 actualism"
+  },
+  {
+   "see": "Ancient Skepticism",
+   "slug": "skepticism-ancient",
+   "method": "page-title",
+   "label": "埃奈西德谟——见怀疑论：古代怀疑论 Aenesidemus"
+  },
+  {
+   "see": "Beardsley’s Aesthetics",
+   "slug": "beardsley-aesthetics",
+   "method": "page-title",
+   "label": "门罗·C.比厄斯利的美学——见门罗·C.比厄斯利：比厄斯利的美学 Beardsley"
+  },
+  {
+   "see": "Aesthetics in Chinese Philosophy: Painting and Calligraphy",
+   "slug": "chinese-painting-calligraphy",
+   "method": "page-title",
+   "label": "中国哲学中的美学：绘画与书法——见中国哲学中的美学：绘画与书法 Chinese Philosophy, painting and calligraphy"
+  },
+  {
+   "see": "Collingwood’s Aesthetics",
+   "slug": "collingwood-aesthetics",
+   "method": "page-title",
+   "label": "柯林武德——见罗宾·乔治·柯林武德：柯林武德的美学 Collingwood"
+  },
+  {
+   "see": "Croce’s Aesthetics",
+   "slug": "croce-aesthetics",
+   "method": "manual/archived: SEP 归档条目 croce-aesthetics（Winter 2023），本地 html/ 未收",
+   "label": "克罗齐——见贝内德托·克罗齐：克罗齐的美学 Croce"
+  },
+  {
+   "see": "The Ethics of Cultural Heritage",
+   "slug": "ethics-cultural-heritage",
+   "method": "page-title",
+   "label": "文化挪用——见文化遗产伦理 cultural appropriation"
+  },
+  {
+   "see": "The Definition of Art",
+   "slug": "art-definition",
+   "method": "page-title",
+   "label": "艺术的定义——见艺术的定义 definition of art"
+  },
+  {
+   "see": "Dewey’s Aesthetics",
+   "slug": "dewey-aesthetics",
+   "method": "page-title",
+   "label": "杜威——见约翰·杜威：杜威的美学 Dewey"
+  },
+  {
+   "see": "Feminist Aesthetics",
+   "slug": "feminism-aesthetics",
+   "method": "page-title",
+   "label": "女性主义——见女性主义哲学介入：女性主义美学 feminist"
+  },
+  {
+   "see": "Gadamer’s Aesthetics",
+   "slug": "gadamer-aesthetics",
+   "method": "page-title",
+   "label": "伽达默尔——见汉斯-格奥尔格·伽达默尔：伽达默尔的美学 Gadamer"
+  },
+  {
+   "see": "Goodman’s Aesthetics",
+   "slug": "goodman-aesthetics",
+   "method": "page-title",
+   "label": "古德曼——见纳尔逊·古德曼：古德曼的美学 Goodman"
+  },
+  {
+   "see": "Hegel’s Aesthetics",
+   "slug": "hegel-aesthetics",
+   "method": "page-title",
+   "label": "黑格尔——见格奥尔格·威廉·弗里德里希·黑格尔：黑格尔的美学 Hegel"
+  },
+  {
+   "see": "Heidegger’s Aesthetics",
+   "slug": "heidegger-aesthetics",
+   "method": "page-title",
+   "label": "海德格尔——见马丁·海德格尔：海德格尔的美学 Heidegger"
+  },
+  {
+   "see": "Hume’s Aesthetics",
+   "slug": "hume-aesthetics",
+   "method": "page-title",
+   "label": "休谟——见大卫·休谟：休谟的美学 Hume"
+  },
+  {
+   "see": "Japanese Aesthetics",
+   "slug": "japanese-aesthetics",
+   "method": "page-title",
+   "label": "日本——见日本哲学：日本美学 Japanese"
+  },
+  {
+   "see": "Nietzsche’s Aesthetics",
+   "slug": "nietzsche-aesthetics",
+   "method": "page-title",
+   "label": "尼采——见尼采的美学 Nietzsche"
+  },
+  {
+   "see": "Plato’s Aesthetics",
+   "slug": "plato-aesthetics",
+   "method": "page-title",
+   "label": "柏拉图——见柏拉图：柏拉图的美学 Plato"
+  },
+  {
+   "see": "Schopenhauer’s Aesthetics",
+   "slug": "schopenhauer-aesthetics",
+   "method": "page-title",
+   "label": "叔本华——见阿图尔·叔本华：叔本华的美学 Schopenhauer"
+  },
+  {
+   "see": "Wittgenstein’s Aesthetics",
+   "slug": "wittgenstein-aesthetics",
+   "method": "page-title",
+   "label": "维特根斯坦——见路德维希·维特根斯坦：维特根斯坦的美学 Wittgenstein"
+  },
+  {
+   "see": "The Concept of the Aesthetic",
+   "slug": "aesthetic-concept",
+   "method": "page-title",
+   "label": "美学价值——见美学的概念 aesthetic value"
+  },
+  {
+   "see": "Agent-Based Modeling in the Philosophy of Science",
+   "slug": "agent-modeling-philscience",
+   "method": "page-title",
+   "label": "科学哲学中的基于主体的模型——见科学哲学中基于主体的模型 agent-based modeling in philosophy of science"
+  },
+  {
+   "see": "Ancient Skepticism",
+   "slug": "skepticism-ancient",
+   "method": "page-title",
+   "label": "阿格里帕——见怀疑论：古代怀疑论 Agrippa"
+  },
+  {
+   "see": "Commentators on Aristotle",
+   "slug": "aristotle-commentators",
+   "method": "page-title",
+   "label": "罗得岛的安德罗尼柯——见亚里士多德的评注者 Andronicus of Rhodes"
+  },
+  {
+   "see": "Ancient Ethical Theory",
+   "slug": "ethics-ancient",
+   "method": "page-title",
+   "label": "德性——见伦理学：古代伦理学 arete"
+  },
+  {
+   "see": "The Cyrenaics",
+   "slug": "cyrenaics",
+   "method": "page-title",
+   "label": "阿里斯提普斯——见昔勒尼学派 Aristippus"
+  },
+  {
+   "see": "John Philoponus",
+   "slug": "philoponus",
+   "method": "page-title",
+   "label": "菲洛波诺斯——见菲洛波诺斯 Philoponus"
+  },
+  {
+   "see": "Formal Representations of Belief",
+   "slug": "formal-belief",
+   "method": "page-title",
+   "label": "信念的形式化表述——见信念的形式化表述 belief representation"
+  },
+  {
+   "see": "The Chinese Room Argument",
+   "slug": "chinese-room",
+   "method": "page-title",
+   "label": "中文房间论证——见中文房间论证 Chinese room argument"
+  },
+  {
+   "see": "The Frame Problem",
+   "slug": "frame-problem",
+   "method": "page-title",
+   "label": "框架问题——见框架问题 frame problem"
+  },
+  {
+   "see": "The Turing Test",
+   "slug": "turing-test",
+   "method": "page-title",
+   "label": "图灵测试——见图灵测试 Turing test"
+  },
+  {
+   "see": "Ibn Rushd \\[Averroes\\]",
+   "slug": "ibn-rushd",
+   "method": "page-title",
+   "label": "阿威罗伊——见伊本·鲁世德（阿威罗伊） Averroes"
+  },
+  {
+   "see": "Ibn Rushd’s Natural Philosophy",
+   "slug": "ibn-rushd-natural",
+   "method": "page-title",
+   "label": "自然哲学——见伊本·鲁世德的自然哲学 natural philosophy"
+  },
+  {
+   "see": "Solomon Ibn Gabirol \\[Avicebron\\]",
+   "slug": "ibn-gabirol",
+   "method": "page-title",
+   "label": "所罗门·伊本·盖比鲁勒——见所罗门·伊本·盖比鲁勒（阿维斯布隆） Avicebron"
+  },
+  {
+   "see": "Ibn Sina \\[Avicenna\\]",
+   "slug": "ibn-sina",
+   "method": "page-title",
+   "label": "阿维森纳——见伊本·西那（阿维森纳） Avicenna"
+  },
+  {
+   "see": "Ibn Sina’s Logic",
+   "slug": "ibn-sina-logic",
+   "method": "page-title",
+   "label": "逻辑学——见伊本·西那（阿维森纳）的逻辑学 logic"
+  },
+  {
+   "see": "Ibn Sina’s Metaphysics",
+   "slug": "ibn-sina-metaphysics",
+   "method": "page-title",
+   "label": "形而上学——见伊本·西那（阿维森纳）的形而上学 metaphysics"
+  },
+  {
+   "see": "Ibn Sina’s Natural Philosophy",
+   "slug": "ibn-sina-natural",
+   "method": "page-title",
+   "label": "自然哲学——见伊本·西那（阿维森纳）的自然哲学 natural philosophy"
+  },
+  {
+   "see": "Feminist Philosophy of Biology",
+   "slug": "feminist-philosophy-biology",
+   "method": "page-title",
+   "label": "女性主义——见女性主义介入：女性主义生物学哲学 feminist"
+  },
+  {
+   "see": "The Definition of Death",
+   "slug": "death-definition",
+   "method": "page-title",
+   "label": "脑死亡——见死亡：死亡的定义 brain death"
+  },
+  {
+   "see": "Content Externalism and Skepticism",
+   "slug": "skepticism-content-externalism",
+   "method": "page-title",
+   "label": "缸中之脑——见怀疑论：怀疑论和内容外在主义 brains in a vat"
+  },
+  {
+   "see": "Chan Buddhism",
+   "slug": "buddhism-chan",
+   "method": "page-title",
+   "label": "禅宗（Chan）——见中国哲学：禅宗 Chan"
+  },
+  {
+   "see": "Korean Buddhism",
+   "slug": "korean-buddhism",
+   "method": "page-title",
+   "label": "韩国——见韩国佛教 Korean"
+  },
+  {
+   "see": "Tiantai Buddhism",
+   "slug": "buddhism-tiantai",
+   "method": "page-title",
+   "label": "天台宗——见中国哲学：天台宗 Tiantai"
+  },
+  {
+   "see": "Japanese Zen Buddhist Philosophy",
+   "slug": "japanese-zen",
+   "method": "page-title",
+   "label": "禅宗（Zen）——见日本哲学：日本禅宗哲学 Zen"
+  },
+  {
+   "see": "Huayan Buddhism",
+   "slug": "buddhism-huayan",
+   "method": "page-title",
+   "label": "华严宗——见中国哲学：华严宗 Buddhism: Huayan"
+  },
+  {
+   "see": "Callicles and Thrasymachus",
+   "slug": "callicles-thrasymachus",
+   "method": "page-title",
+   "label": "卡利克勒斯——见柏拉图：卡利克勒斯和塞拉西马柯 Callicles"
+  },
+  {
+   "see": "Moral Reasoning",
+   "slug": "reasoning-moral",
+   "method": "page-title",
+   "label": "决疑论——见推理：道德推理 casuistry"
+  },
+  {
+   "see": "Human/Non-Human Chimeras",
+   "slug": "chimeras",
+   "method": "page-title",
+   "label": "嵌合体、人类与非人类——见生物医学伦理学：人类与非人类嵌合体 chimeras, human/non-human"
+  },
+  {
+   "see": "The Church-Turing Thesis",
+   "slug": "church-turing",
+   "method": "page-title",
+   "label": "邱奇论题——见邱奇-图灵论题 Church’s Thesis"
+  },
+  {
+   "see": "Reichenbach’s Common Cause Principle",
+   "slug": "physics-Rpcc",
+   "method": "page-title",
+   "label": "共同原因原理——见汉斯·赖兴巴赫的共同原因原理 common cause principle"
+  },
+  {
+   "see": "The Computational Theory of Mind",
+   "slug": "computational-mind",
+   "method": "page-title",
+   "label": "心灵计算理论——见心灵：心灵计算理论 computational theory of mind"
+  },
+  {
+   "see": "Japanese Confucian Philosophy",
+   "slug": "japanese-confucian",
+   "method": "page-title",
+   "label": "日本——见日本哲学：日本儒学 Japanese"
+  },
+  {
+   "see": "Korean Confucianism",
+   "slug": "korean-confucianism",
+   "method": "page-title",
+   "label": "韩国——见韩国哲学：韩国儒学 Korean"
+  },
+  {
+   "see": "Song-Ming Confucianism",
+   "slug": "song-ming-confucianism",
+   "method": "page-title",
+   "label": "宋明——见中国哲学：宋明理学 Song-Ming"
+  },
+  {
+   "see": "The Continuum Hypothesis",
+   "slug": "continuum-hypothesis",
+   "method": "page-title",
+   "label": "连续统假设——见集合论：连续统假设 continuum hypothesis"
+  },
+  {
+   "see": "Darwin: From the Origin of Species to the Descent of Man",
+   "slug": "origin-descent",
+   "method": "page-title",
+   "label": "从《物种起源》到《人类的由来》——见进化：达尔文：从《物种起源》到《人类的由来》 from the Origin of Species to the Descent of Man"
+  },
+  {
+   "see": "Martin Heidegger",
+   "slug": "heidegger",
+   "method": "page-title",
+   "label": "此在——见马丁·海德格尔 Dasein"
+  },
+  {
+   "see": "Abraham Ibn Daud",
+   "slug": "abraham-daud",
+   "method": "page-title",
+   "label": "亚伯拉罕·伊本·达乌德——见亚伯拉罕·伊本·达乌德 Daud, Abraham Ibn"
+  },
+  {
+   "see": "Simone de Beauvoir",
+   "slug": "beauvoir",
+   "method": "page-title",
+   "label": "西蒙·德·波伏娃——见西蒙娜·德·波伏娃 de Beauvoir, Simone"
+  },
+  {
+   "see": "Normative Theories of Rational Choice: Expected Utility",
+   "slug": "rationality-normative-utility",
+   "method": "page-title",
+   "label": "期望效用的理性选择理论——见理性选择的规范理论：理性选择的规范理论：预期效用 expected utility theories of rational choice"
+  },
+  {
+   "see": "Normative Theories of Rational Choice: Rivals to Expected Utility",
+   "slug": "rationality-normative-nonutility",
+   "method": "page-title",
+   "label": "非期望效用的理性选择理论——见理性选择的规范理论：理性选择的规范理论：预期效用的替代理论 non-expected-utility theories of rational choice"
+  },
+  {
+   "see": "17th and 18th Century Theories of Emotions",
+   "slug": "emotions-17th18th",
+   "method": "page-title",
+   "label": "情感理论——见情感：17 世纪和 18 世纪的情感理论 theory of emotion"
+  },
+  {
+   "see": "Hegel’s Dialectics",
+   "slug": "hegel-dialectics",
+   "method": "page-title",
+   "label": "黑格尔的辩证法——见格奥尔格·威廉·弗里德里希·黑格尔的辩证法 dialectics, Hegel’s"
+  },
+  {
+   "see": "Concepts of Disease and Health",
+   "slug": "health-disease",
+   "method": "page-title",
+   "label": "疾病——见健康 disease"
+  },
+  {
+   "see": "The Sophists",
+   "slug": "sophists",
+   "method": "page-title",
+   "label": "双重论证——见智者 Dissoi Logoi"
+  },
+  {
+   "see": "International Distributive Justice",
+   "slug": "international-justice",
+   "method": "page-title",
+   "label": "国际——见正义：全球分配正义 international"
+  },
+  {
+   "see": "Religious Diversity (Pluralism)",
+   "slug": "religious-pluralism",
+   "method": "page-title",
+   "label": "宗教——见宗教多样性 religious"
+  },
+  {
+   "see": "Theological Voluntarism",
+   "slug": "voluntarism-theological",
+   "method": "page-title",
+   "label": "命令论——见神学意志主义 command theory"
+  },
+  {
+   "see": "Divine Freedom",
+   "slug": "divine-freedom",
+   "method": "page-title",
+   "label": "自由——见自由：神的自由 freedom"
+  },
+  {
+   "see": "Divine Providence",
+   "slug": "providence-divine",
+   "method": "page-title",
+   "label": "天意——见神意 providence"
+  },
+  {
+   "see": "Divine Revelation",
+   "slug": "divine-revelation",
+   "method": "page-title",
+   "label": "启示——见神启 revelation"
+  },
+  {
+   "see": "Divine Simplicity",
+   "slug": "divine-simplicity",
+   "method": "page-title",
+   "label": "单纯——见简单性：神圣单纯性 simplicity"
+  },
+  {
+   "see": "Emotional Responses to Fiction",
+   "slug": "fiction-emotion-response",
+   "method": "page-title",
+   "label": "虚构作品的回应——见虚构：虚构作品引起的情感反应 responses to fiction"
+  },
+  {
+   "see": "Empirical Approaches to Altruism",
+   "slug": "altruism-empirical",
+   "method": "page-title",
+   "label": "利他主义——见利他主义：利他主义的经验主义研究 altruism"
+  },
+  {
+   "see": "Empirical Approaches to Moral Character",
+   "slug": "moral-character-empirical",
+   "method": "page-title",
+   "label": "道德——见道德品质：道德品质的经验主义研究 character, moral"
+  },
+  {
+   "see": "Empirical Approaches to Moral Responsibility",
+   "slug": "moral-responsibility-empirical",
+   "method": "page-title",
+   "label": "道德责任——见道德责任的实证进路 moral responsibility"
+  },
+  {
+   "see": "The Psychology of Normative Cognition",
+   "slug": "psychology-normative-cognition",
+   "method": "page-title",
+   "label": "规范认知心理学——见规范认知的心理学 psychology of normative cognition"
+  },
+  {
+   "see": "The Epistemic Basing Relation",
+   "slug": "basing-epistemic",
+   "method": "page-title",
+   "label": "认知基础关系——见认知基础关系 epistemic basing relation"
+  },
+  {
+   "see": "Feminist Epistemology and Philosophy of Science",
+   "slug": "feminism-epistemology",
+   "method": "page-title",
+   "label": "女性主义——见女性主义哲学介入：女性主义认识论与科学哲学 feminist"
+  },
+  {
+   "see": "Feminist Social Epistemology",
+   "slug": "feminist-social-epistemology",
+   "method": "page-title",
+   "label": "社会女性主义——见女性主义哲学介入：女性主义社会认识论 social feminist"
+  },
+  {
+   "see": "Locke on Real Essence",
+   "slug": "real-essence",
+   "method": "page-title",
+   "label": "实在本质——见约翰·洛克：约翰·洛克的实在本质 essence, real"
+  },
+  {
+   "see": "Chinese Ethics",
+   "slug": "ethics-chinese",
+   "method": "page-title",
+   "label": "中国——见中国哲学：中国哲学中的伦理学 Chinese"
+  },
+  {
+   "see": "Feminist Ethics",
+   "slug": "feminism-ethics",
+   "method": "page-title",
+   "label": "女性主义——见女性主义哲学介入：女性主义伦理学 feminist"
+  },
+  {
+   "see": "African Ethics",
+   "slug": "african-ethics",
+   "method": "page-title",
+   "label": "非洲伦理学——见非洲哲学：非洲伦理学 ethics, African"
+  },
+  {
+   "see": "The Ethics of Abortion",
+   "slug": "abortion",
+   "method": "page-title",
+   "label": "堕胎的伦理学——见堕胎的伦理学 abortion ethics"
+  },
+  {
+   "see": "Ancient Ethical Theory",
+   "slug": "ethics-ancient",
+   "method": "page-title",
+   "label": "幸福——见伦理学：古代伦理学 eudaimonia"
+  },
+  {
+   "see": "confirmation",
+   "slug": "confirmation",
+   "method": "page-title",
+   "label": "科学——见确证 scientific"
+  },
+  {
+   "see": "Existentialist Aesthetics",
+   "slug": "aesthetics-existentialist",
+   "method": "page-title",
+   "label": "美学——见美学：存在主义美学 aesthetics"
+  },
+  {
+   "see": "20th Century Theories of Scientific Explanation",
+   "slug": "scientific-explanation-20th",
+   "method": "page-title",
+   "label": "20 世纪的科学解释理论——见20 世纪的科学解释理论 scientific, 20th century theories"
+  },
+  {
+   "see": "Causal Approaches to Scientific Explanation",
+   "slug": "causal-explanation-science",
+   "method": "page-title",
+   "label": "科学解释的因果方法——见科学解释的因果方法 scientific, causal"
+  },
+  {
+   "see": "Abraham Ibn Ezra",
+   "slug": "ibn-ezra",
+   "method": "page-title",
+   "label": "亚伯拉罕·伊本·以斯拉——见亚伯拉罕·伊本·以斯拉 Ezra, Abraham Ibn"
+  },
+  {
+   "see": "Plato’s Middle Period Metaphysics and Epistemology",
+   "slug": "plato-metaphysics",
+   "method": "page-title",
+   "label": "形式（柏拉图）——见柏拉图：柏拉图的中期形而上学和认识论 Forms [Platonic]"
+  },
+  {
+   "see": "Critical Theory (Frankfurt School)",
+   "slug": "critical-theory",
+   "method": "page-title",
+   "label": "法兰克福学派——见批判理论 Frankfurt School"
+  },
+  {
+   "see": "Positive and Negative Liberty",
+   "slug": "liberty-positive-negative",
+   "method": "page-title",
+   "label": "积极和消极——见自由：积极自由和消极自由 positive and negative"
+  },
+  {
+   "see": "Logics for Analyzing Games",
+   "slug": "logics-for-games",
+   "method": "page-title",
+   "label": "逻辑分析——见逻辑学：分析游戏的逻辑 logics for analyzing"
+  },
+  {
+   "see": "Foundationalist Theories of Epistemic Justification",
+   "slug": "justep-foundational",
+   "method": "page-title",
+   "label": "证成——见知识证成：知识证成的基础主义理论 given, the"
+  },
+  {
+   "see": "Descartes’ Ontological Argument",
+   "slug": "descartes-ontological",
+   "method": "page-title",
+   "label": "笛卡尔的本体论——见勒内·笛卡尔：笛卡尔的本体论论证 Descartes’ ontological"
+  },
+  {
+   "see": "Teleological Arguments for God’s Existence",
+   "slug": "teleological-arguments",
+   "method": "page-title",
+   "label": "目的论——见目的论：关于上帝存在的目的论论证 teleological"
+  },
+  {
+   "see": "Typelogical Grammar",
+   "slug": "typelogical-grammar",
+   "method": "page-title",
+   "label": "范畴——见语法：类型语法 categorial"
+  },
+  {
+   "see": "Mind (Heart-Mind) in Chinese Philosophy",
+   "slug": "chinese-mind",
+   "method": "page-title",
+   "label": "中国哲学的心——见中国哲学：中国哲学中的心 heart-mind, in Chinese Philosophy"
+  },
+  {
+   "see": "The Frege-Hilbert Controversy",
+   "slug": "frege-hilbert",
+   "method": "page-title",
+   "label": "与弗雷格的争议——见戈特洛布·弗雷格：弗雷格-希尔伯特争论 controversy with Frege"
+  },
+  {
+   "see": "The Sophists",
+   "slug": "sophists",
+   "method": "page-title",
+   "label": "希庇亚斯——见智者 Hippias"
+  },
+  {
+   "see": "17th and 18th Century Theories of Emotions",
+   "slug": "emotions-17th18th",
+   "method": "page-title",
+   "label": "情感学说——见情感：17 世纪和 18 世纪的情感理论 theory of emotion"
+  },
+  {
+   "see": "The Ethics of Clinical Research",
+   "slug": "clinical-research",
+   "method": "page-title",
+   "label": "人体试验——见生物医学伦理学：临床研究伦理 human test subjects"
+  },
+  {
+   "see": "17th and 18th Century Theories of Emotions",
+   "slug": "emotions-17th18th",
+   "method": "page-title",
+   "label": "情感理论——见情感：17 世纪和 18 世纪的情感理论 theory of emotion"
+  },
+  {
+   "see": "17th and 18th Century Theories of Emotions",
+   "slug": "emotions-17th18th",
+   "method": "page-title",
+   "label": "情感理论——见情绪：17 世纪和 18 世纪的情绪理论 theory of emotion"
+  },
+  {
+   "see": "Shem Tov Ibn Falaquera",
+   "slug": "falaquera",
+   "method": "page-title",
+   "label": "闪-托夫·伊本·法拉奎拉——见闪-托夫·伊本·法拉奎拉 Ibn Falaquera, Shem Tov"
+  },
+  {
+   "see": "Samuel Ibn Tibbon",
+   "slug": "tibbon",
+   "method": "page-title",
+   "label": "撒母耳·伊本·提波安——见撒母耳·伊本·提本 Ibn Tibbon, Samuel"
+  },
+  {
+   "see": "The Mind/Brain Identity Theory",
+   "slug": "mind-identity",
+   "method": "page-title",
+   "label": "心灵同一理论——见心脑同一论 identity theory of mind"
+  },
+  {
+   "see": "The Turing Test",
+   "slug": "turing-test",
+   "method": "page-title",
+   "label": "模仿游戏——见图灵测试 imitation game"
+  },
+  {
+   "see": "Incommensurable Values",
+   "slug": "value-incommensurable",
+   "method": "page-title",
+   "label": "价值不可共量——见价值：不可通约性价值 incomparable values"
+  },
+  {
+   "see": "Intuitionism in Ethics",
+   "slug": "intuitionism-ethics",
+   "method": "page-title",
+   "label": "伦理学——见道德直觉主义 ethics"
+  },
+  {
+   "see": "Aesthetic Judgment",
+   "slug": "aesthetic-judgment",
+   "method": "page-title",
+   "label": "美学——见美学：审美判断 aesthetic"
+  },
+  {
+   "see": "Normative Economics and Economic Justice",
+   "slug": "economic-justice",
+   "method": "page-title",
+   "label": "经济学——见规范经济学与经济正义 economic"
+  },
+  {
+   "see": "Justice, Inequality, and Health",
+   "slug": "justice-inequality-health",
+   "method": "page-title",
+   "label": "健康和不平等——见生物医学伦理学：正义、不平等和健康 inequality and health"
+  },
+  {
+   "see": "Territorial Rights and Territorial Justice",
+   "slug": "territorial-rights",
+   "method": "page-title",
+   "label": "领土——见领土权利与领土正义 territorial"
+  },
+  {
+   "see": "The Kochen-Specker Theorem",
+   "slug": "kochen-specker",
+   "method": "page-title",
+   "label": "科亨-施佩克尔定理（KS 定理）——见量子力学：科亨-施佩克尔定理（KS 定理） Kochen-Specker theorem"
+  },
+  {
+   "see": "The Kokugaku (Native Japan Studies) School",
+   "slug": "kokugaku-school",
+   "method": "page-title",
+   "label": "日本国学——见日本哲学：日本国学 Kokugaku (Native Japan Studies) School"
+  },
+  {
+   "see": "Bioethics in Latin America",
+   "slug": "bioethics-latin-america",
+   "method": "page-title",
+   "label": "生命伦理学——见拉丁美洲的生命伦理学 bioethics"
+  },
+  {
+   "see": "Latin American Feminism",
+   "slug": "feminism-latin-america",
+   "method": "page-title",
+   "label": "女性主义——见女性主义哲学方法：拉丁美洲女性主义 feminism"
+  },
+  {
+   "see": "Judah Abrabanel",
+   "slug": "abrabanel",
+   "method": "page-title",
+   "label": "莱昂·埃布里奥——见犹大·莱昂·阿布拉瓦内尔 Leone Ebreo"
+  },
+  {
+   "see": "Edmund Husserl",
+   "slug": "husserl",
+   "method": "page-title",
+   "label": "生活世界——见埃德蒙德·胡塞尔 lifeworld"
+  },
+  {
+   "see": "Advance Directives and Substitute Decision-Making",
+   "slug": "advance-directives",
+   "method": "page-title",
+   "label": "生前遗嘱——见预先指示和替代决策 living wills"
+  },
+  {
+   "see": "The Development of Proof Theory",
+   "slug": "proof-theory-development",
+   "method": "page-title",
+   "label": "证明论——见证明论：证明论的发展 proof theory"
+  },
+  {
+   "see": "The Early Development of Set Theory",
+   "slug": "settheory-early",
+   "method": "page-title",
+   "label": "早期集合论——见集合论：集合论的早期发展 set theory, early"
+  },
+  {
+   "see": "Wittgenstein’s Logical Atomism",
+   "slug": "wittgenstein-atomism",
+   "method": "page-title",
+   "label": "维特根斯坦——见路德维希·维特根斯坦：维特根斯坦的逻辑原子主义 Wittgenstein’s"
+  },
+  {
+   "see": "17th and 18th Century Theories of Emotions",
+   "slug": "emotions-17th18th",
+   "method": "page-title",
+   "label": "情感理论——见情绪：17 和 18 世纪的情感理论 theory of emotion"
+  },
+  {
+   "see": "The Equivalence of Mass and Energy",
+   "slug": "equivME",
+   "method": "page-title",
+   "label": "质能等价——见质能等价 mass/energy equivalence"
+  },
+  {
+   "see": "Mathematical Style",
+   "slug": "mathematical-style",
+   "method": "page-title",
+   "label": "风格——见风格：数学风格 style"
+  },
+  {
+   "see": "Kant’s Philosophy of Mathematics",
+   "slug": "kant-mathematics",
+   "method": "page-title",
+   "label": "康德——见伊曼努尔·康德：康德的数学哲学 Kant"
+  },
+  {
+   "see": "Wittgenstein’s Philosophy of Mathematics",
+   "slug": "wittgenstein-mathematics",
+   "method": "page-title",
+   "label": "维特根斯坦——见路德维希·维特根斯坦：维特根斯坦的数学哲学 Wittgenstein"
+  },
+  {
+   "see": "Chinese Philosophy and Chinese Medicine",
+   "slug": "chinese-phil-medicine",
+   "method": "page-title",
+   "label": "中国中医哲学——见中国哲学：中国哲学与中医 medicine: Chinese philosophy"
+  },
+  {
+   "see": "Medieval Political Philosophy",
+   "slug": "medieval-political",
+   "method": "page-title",
+   "label": "政治——见政治哲学：中世纪政治哲学 political"
+  },
+  {
+   "see": "Medieval Theories of Analogy",
+   "slug": "analogy-medieval",
+   "method": "page-title",
+   "label": "类比——见中世纪的类比理论 analogy"
+  },
+  {
+   "see": "Medieval Theories of the Categories",
+   "slug": "medieval-categories",
+   "method": "page-title",
+   "label": "范畴——见中世纪的范畴理论 categories"
+  },
+  {
+   "see": "Medieval Theories of Causation",
+   "slug": "causation-medieval",
+   "method": "page-title",
+   "label": "因果——见中世纪的因果理论 causation"
+  },
+  {
+   "see": "Medieval Theories of Conscience",
+   "slug": "conscience-medieval",
+   "method": "page-title",
+   "label": "良心——见中世纪的良心理论 conscience"
+  },
+  {
+   "see": "Medieval Theories of Consequence",
+   "slug": "consequence-medieval",
+   "method": "page-title",
+   "label": "结果——见中世纪结果理论 consequence"
+  },
+  {
+   "see": "Medieval Theories of Demonstration",
+   "slug": "demonstration-medieval",
+   "method": "page-title",
+   "label": "证明——见中世纪的证明理论 demonstration"
+  },
+  {
+   "see": "Medieval Theories of the Emotions",
+   "slug": "medieval-emotions",
+   "method": "page-title",
+   "label": "情感——见情感：中世纪情感理论 emotion"
+  },
+  {
+   "see": "Medieval Theories of Future Contingents",
+   "slug": "medieval-futcont",
+   "method": "page-title",
+   "label": "未来偶然性——见未来偶然事件：中世纪的未来偶然性理论 future contingents"
+  },
+  {
+   "see": "Medieval Theories of Haecceity",
+   "slug": "medieval-haecceity",
+   "method": "page-title",
+   "label": "此性——见此性：中世纪的此性理论 haecceity"
+  },
+  {
+   "see": "Medieval Theories of Modality",
+   "slug": "modality-medieval",
+   "method": "page-title",
+   "label": "模态——见模态：中世纪的模态理论 modality"
+  },
+  {
+   "see": "Medieval Theories of Obligationes",
+   "slug": "obligationes",
+   "method": "page-title",
+   "label": "义务——见中世纪的义务理论 obligationes"
+  },
+  {
+   "see": "Medieval Theories of Practical Reason",
+   "slug": "practical-reason-med",
+   "method": "page-title",
+   "label": "实践理性——见中世纪的实践理性 practical reason"
+  },
+  {
+   "see": "Medieval Theories: Properties of Terms",
+   "slug": "medieval-terms",
+   "method": "page-title",
+   "label": "词项属性——见词项：中世纪词项属性理论 properties of terms"
+  },
+  {
+   "see": "Medieval Theories of Relations",
+   "slug": "relations-medieval",
+   "method": "page-title",
+   "label": "关系——见关系：中世纪关系理论 relations"
+  },
+  {
+   "see": "Medieval Theories of Singular Terms",
+   "slug": "singular-terms-medieval",
+   "method": "page-title",
+   "label": "单称词项——见单称词项：中世纪的单称词项理论 singular terms"
+  },
+  {
+   "see": "Medieval Theories of the Syllogism",
+   "slug": "medieval-syllogism",
+   "method": "page-title",
+   "label": "三段论——见三段论：中世纪的三段论理论 syllogism"
+  },
+  {
+   "see": "Medieval Theories of Transcendentals",
+   "slug": "transcendentals-medieval",
+   "method": "page-title",
+   "label": "超越——见中世纪的超越理论 transcendentals"
+  },
+  {
+   "see": "Mental Disorder (Illness)",
+   "slug": "mental-disorder",
+   "method": "page-title",
+   "label": "精神疾病——见精神障碍（精神疾病）mental illness"
+  },
+  {
+   "see": "The Epistemology of Modality",
+   "slug": "modality-epistemology",
+   "method": "page-title",
+   "label": "模态认识论——见模态：模态认识论 modal epistemology"
+  },
+  {
+   "see": "Modern Origins of Modal Logic",
+   "slug": "logic-modal-origins",
+   "method": "page-title",
+   "label": "现代起源——见逻辑史：现代模态逻辑的起源 modern origins"
+  },
+  {
+   "see": "Plato’s Myths",
+   "slug": "plato-myths",
+   "method": "page-title",
+   "label": "柏拉图的秘所思——见柏拉图：柏拉图的秘所思 myths, Plato’s"
+  },
+  {
+   "see": "The Kokugaku (Native Japan Studies) School",
+   "slug": "kokugaku-school",
+   "method": "page-title",
+   "label": "日本国学——见日本哲学：日本国学 Native Japan Studies (Kokugaku) School"
+  },
+  {
+   "see": "The Natural Law Tradition in Ethics",
+   "slug": "natural-law-ethics",
+   "method": "page-title",
+   "label": "伦理学传统——见伦理学：伦理学中的自然法传统 tradition in ethics"
+  },
+  {
+   "see": "Analytic Philosophy in Early Modern India",
+   "slug": "early-modern-india",
+   "method": "page-title",
+   "label": "新正理派——见早期现代印度的分析哲学 Navya-Nyāya"
+  },
+  {
+   "see": "Cusanus, Nicolaus \\[Nicolas of Cusa\\]",
+   "slug": "cusanus",
+   "method": "page-title",
+   "label": "库萨的尼古拉——见库萨的尼古拉 Nicolas of Cusa"
+  },
+  {
+   "see": "Edmund Husserl",
+   "slug": "husserl",
+   "method": "page-title",
+   "label": "意向对象——见埃德蒙德·胡塞尔 noema"
+  },
+  {
+   "see": "Nonconceptual Mental Content",
+   "slug": "content-nonconceptual",
+   "method": "page-title",
+   "label": "非概念性内容——见非概念性心智内容 nonconceptual content"
+  },
+  {
+   "see": "The Normative Status of Logic",
+   "slug": "logic-normative",
+   "method": "page-title",
+   "label": "逻辑——见逻辑的规范性地位 logic"
+  },
+  {
+   "see": "The Normativity of Meaning and Content",
+   "slug": "meaning-normativity",
+   "method": "page-title",
+   "label": "意义——见意义：意义和内容的规范性 meaning"
+  },
+  {
+   "see": "Normativity in Metaethics",
+   "slug": "normativity-metaethics",
+   "method": "page-title",
+   "label": "元伦理学——见元伦理学的规范性 metaethics"
+  },
+  {
+   "see": "The St. Petersburg Paradox",
+   "slug": "paradox-stpetersburg",
+   "method": "page-title",
+   "label": "圣彼得堡悖论——见圣彼得堡悖论 St. Petersburg paradox"
+  },
+  {
+   "see": "The Sophists",
+   "slug": "sophists",
+   "method": "page-title",
+   "label": "自然与习俗——见智者 physis and nomos"
+  },
+  {
+   "see": "Religious Diversity (Pluralism)",
+   "slug": "religious-pluralism",
+   "method": "page-title",
+   "label": "宗教——见宗教多样性 religious"
+  },
+  {
+   "see": "Isaac Polqar",
+   "slug": "polqar",
+   "method": "page-title",
+   "label": "以撒·波尔卡尔——见以撒·波尔卡尔 Polgar, Isaac"
+  },
+  {
+   "see": "Classical Logic",
+   "slug": "logic-classical",
+   "method": "page-title",
+   "label": "低阶谓词演算——见逻辑学：经典逻辑 predicate calculus"
+  },
+  {
+   "see": "Preference Logic",
+   "slug": "logic-preference",
+   "method": "page-title",
+   "label": "逻辑——见偏好逻辑 logic"
+  },
+  {
+   "see": "ethics, biomedical: privacy and medicine",
+   "slug": "privacy-health",
+   "method": "manual/page-title: SEP 页面 Privacy in Health Care and Research",
+   "label": "医学——见生物医学伦理学：隐私与医疗 Privacy and Medicine"
+  },
+  {
+   "see": "Imprecise Probabilities",
+   "slug": "imprecise-probabilities",
+   "method": "page-title",
+   "label": "不确定概率——见非精确概率 probabilities, indeterminate"
+  },
+  {
+   "see": "The Sophists",
+   "slug": "sophists",
+   "method": "page-title",
+   "label": "普罗狄科——见智者 Prodicus"
+  },
+  {
+   "see": "Ancient Theories of Soul",
+   "slug": "ancient-soul",
+   "method": "page-title",
+   "label": "灵魂——见古代灵魂理论 psyche"
+  },
+  {
+   "see": "Ancient Skepticism",
+   "slug": "skepticism-ancient",
+   "method": "page-title",
+   "label": "皮浪主义——见怀疑论：古代怀疑论 Pyrrhonism"
+  },
+  {
+   "see": "Philosophical Issues in Quantum Theory",
+   "slug": "qt-issues",
+   "method": "page-title",
+   "label": "测量问题——见量子理论：量子理论的哲学问题 the measurement problem"
+  },
+  {
+   "see": "Indispensability Arguments in the Philosophy of Mathematics",
+   "slug": "mathphil-indis",
+   "method": "page-title",
+   "label": "不可或缺性论证——见数学哲学：数学哲学中的不可或缺性论证 indispensability argument"
+  },
+  {
+   "see": "Bayesian Epistemology",
+   "slug": "epistemology-bayesian",
+   "method": "page-title",
+   "label": "贝叶斯主义——见认识论：贝叶斯认识论 Bayesian"
+  },
+  {
+   "see": "Natural Theology and Natural Religion",
+   "slug": "natural-theology",
+   "method": "page-title",
+   "label": "自然——见自然神学与自然宗教 natural"
+  },
+  {
+   "see": "Richard Sylvan \\[Routley\\]",
+   "slug": "sylvan-routley",
+   "method": "page-title",
+   "label": "理查德·劳特利（理查德·西尔万）——见理查德·西尔万（理查德·劳特利） Routley [Sylvan], Richard"
+  },
+  {
+   "see": "Russell’s Logical Atomism",
+   "slug": "logical-atomism",
+   "method": "page-title",
+   "label": "逻辑原子主义——见逻辑原子主义：罗素的逻辑原子主义 logical atomism"
+  },
+  {
+   "see": "John Scottus Eriugena",
+   "slug": "scottus-eriugena",
+   "method": "page-title",
+   "label": "约翰内斯·司各特·爱留根纳——见约翰内斯·司各特·爱留根纳 Scottus [Scotus] Eriugena [Erigena], John"
+  },
+  {
+   "see": "John Duns Scotus",
+   "slug": "duns-scotus",
+   "method": "page-title",
+   "label": "约翰·邓·司各脱——见约翰·邓·司各脱 Scotus, John Duns"
+  },
+  {
+   "see": "Michel de Montaigne",
+   "slug": "montaigne",
+   "method": "page-title",
+   "label": "雷蒙·塞邦——见米歇尔·德·蒙田 Sebond, Raymond"
+  },
+  {
+   "see": "Feminist Perspectives on the Self",
+   "slug": "feminism-self",
+   "method": "page-title",
+   "label": "女性主义对自我的观点——见女性主义哲学主题：女性主义对自我的观点 feminist perspectives on the"
+  },
+  {
+   "see": "The Analytic/Synthetic Distinction",
+   "slug": "analytic-synthetic",
+   "method": "page-title",
+   "label": "综合——见分析/综合的区别 synthetic"
+  },
+  {
+   "see": "Callicles and Thrasymachus",
+   "slug": "callicles-thrasymachus",
+   "method": "page-title",
+   "label": "塞拉西马柯——见柏拉图：卡利克勒斯和塞拉西马柯 Thrasymachus"
+  },
+  {
+   "see": "Kant’s Transcendental Arguments",
+   "slug": "kant-transcendental",
+   "method": "page-title",
+   "label": "康德——见伊曼努尔·康德：康德的先验论证 Kant"
+  },
+  {
+   "see": "Tarski’s Truth Definitions",
+   "slug": "tarski-truth",
+   "method": "page-title",
+   "label": "塔尔斯基的真之定义——见阿尔弗莱德·塔尔斯基：塔尔斯基的真之定义 Tarski’s theory of truth"
+  },
+  {
+   "see": "Intuitionistic Type Theory",
+   "slug": "type-theory-intuitionistic",
+   "method": "page-title",
+   "label": "建构主义——见类型论：直觉主义类型论 constructive"
+  },
+  {
+   "see": "Units and Levels of Selection",
+   "slug": "selection-units",
+   "method": "page-title",
+   "label": "自然选择的单位与层次——见自然选择：选择的单位与层次 units and levels of natural selection"
+  },
+  {
+   "see": "The Unity of Science",
+   "slug": "scientific-unity",
+   "method": "page-title",
+   "label": "统一科学——见科学：统一科学 unity of science"
+  },
+  {
+   "see": "Rule Consequentialism",
+   "slug": "consequentialism-rule",
+   "method": "page-title",
+   "label": "规则——见后果主义：规则后果主义 rule"
+  },
+  {
+   "see": "The Problem of the Many",
+   "slug": "problem-of-many",
+   "method": "page-title",
+   "label": "组合的模糊性——见多的难题 vagueness of composition"
+  },
+  {
+   "see": "The Value of Knowledge",
+   "slug": "knowledge-value",
+   "method": "page-title",
+   "label": "知识——见知识的价值 knowledge"
+  },
+  {
+   "see": "Normative Economics and Economic Justice",
+   "slug": "economic-justice",
+   "method": "page-title",
+   "label": "福利经济学——见规范经济学与经济正义 welfare economics"
+  },
+  {
+   "see": "Ramsey and Intergenerational Welfare Economics",
+   "slug": "ramsey-economics",
+   "method": "page-title",
+   "label": "拉姆齐与代际——见弗兰克·拉姆齐：拉姆齐的代际福利经济学 intergenerational, and Ramsey"
+  },
+  {
+   "see": "The Cambridge Platonists",
+   "slug": "cambridge-platonists",
+   "method": "page-title",
+   "label": "本杰明·惠科特——见剑桥柏拉图学派 Whichcote, Benjamin"
+  },
+  {
+   "see": "Zermelo’s Axiomatization of Set Theory",
+   "slug": "zermelo-set-theory",
+   "method": "page-title",
+   "label": "公理化集合论——见策梅洛的公理化集合论 axiomatization of set theory"
+  }
+ ]
+}
