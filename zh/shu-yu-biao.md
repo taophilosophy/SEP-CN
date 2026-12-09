@@ -777,6 +777,7 @@
 
 | aumann correlated equilibrium | aumann correlated equilibrium | 奥曼相关均衡 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | admissible place selection | admissible place selection | 容许位置选择 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| atomic number | atomic number | 原子序数 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1889,6 +1890,9 @@
 | coordination equilibrium | coordination equilibrium | 协调均衡 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | commonplace thesis | commonplace thesis | 常识论题 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | chaotic system | chaotic system | 混沌系统 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| constant proportions | constant proportions | 定比 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| chemical bond | chemical bond | 化学键 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| chemical properties | chemical properties | 化学性质 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2945,6 +2949,7 @@
 | endogenous correlated equilibrium | endogenous correlated equilibrium | 内生相关均衡 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
 | effective measure zero | effective measure zero | 有效零测度 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | effectively computable | effectively computable | 有效可计算 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| electron density | electron density | 电子密度 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5441,6 +5446,8 @@
 | mutation theory | mutation theory | 突变理论 | cancer | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 | measure zero | measure zero | 零测度 | chance-randomness | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | ml-random sequence | ml-random sequence | Martin-Löf 随机序列 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| molecular structure | molecular structure | 分子结构 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| molecular shape | molecular shape | 分子形状 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6853,6 +6860,7 @@
 | property of large numbers | property of large numbers | 大数性质 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | prefix-free kolmogorov complexity | prefix-free kolmogorov complexity | 无前缀柯尔莫哥洛夫复杂度 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | periodic orbit | periodic orbit | 周期轨道 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| periodic table | periodic table | 元素周期表 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7340,6 +7348,7 @@
 | ryōbu mandara | 両部曼荼羅 | 两部曼荼罗 | kukai | 真言宗汉语传统（胎藏/金刚界合称） | 2026-11-09 |
 | ryōshu | 領主 | 领主 | kokugaku-school | 日本近世社会；学界通行 | 2026-11-28 |
 
+| reaction mechanism | reaction mechanism | 反应机理 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 ## S
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8370,6 +8379,7 @@
 | stable trial principle | stable trial principle | 稳定试验原则 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | symbol shift | symbol shift | 符号移位 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | sensitive dependence | sensitive dependence | 敏感依赖 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| structural conception | structural conception | 结构观念 | chemistry | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

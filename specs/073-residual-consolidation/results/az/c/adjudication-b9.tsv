@@ -1,0 +1,11 @@
+slug	key	type	freq	grade	translation	basis	exit
+chemistry	periodic table	phrase	24	A_direct	元素周期表	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	molecular structure	phrase	19	A_direct	分子结构	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	structural conception	phrase	14	A_direct	结构观念	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry；chemical bonding 的结构观念	registered
+chemistry	atomic number	phrase	11	A_direct	原子序数	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	constant proportions	phrase	11	A_direct	定比	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry；定比定律	registered
+chemistry	electron density	phrase	11	A_direct	电子密度	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	chemical bond	phrase	10	A_direct	化学键	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	chemical properties	phrase	8	A_direct	化学性质	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	molecular shape	phrase	8	A_direct	分子形状	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	reaction mechanism	phrase	8	A_direct	反应机理	学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry	registered

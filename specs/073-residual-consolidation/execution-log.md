@@ -357,6 +357,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,316、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b8.tsv`、`tasks/manifests/2026-12-09-azc-b8.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B9 批（化学哲学 10 条）
+
+1. **写入**：periodic table→元素周期表、molecular structure→分子结构、structural conception→结构观念、atomic number→原子序数、constant proportions→定比、electron density→电子密度、chemical bond→化学键、chemical properties→化学性质、molecular shape→分子形状、reaction mechanism→反应机理；首见 chemistry；TBX 9,316→9,326，概念行累计 84 条。
+2. **核证**：Tavily 检索化学哲学与定比／原子序数／电子密度／化学键中文用例（2026-12-10）。
+3. **学科域**：化学哲学在 `zh/mu-lu-s.md` 为物理科学哲学下 `###` 分区，按二级分区记 `科学、逻辑与数学.物理科学哲学`。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,326、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b9.tsv`、`tasks/manifests/2026-12-10-azc-b9.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

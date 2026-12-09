@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9316; keys_unique=9316; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9326; keys_unique=9326; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -9301,6 +9301,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>admissible place selection</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>容许位置选择</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-1b046c85ff069298">
+        <descrip type="key">atomic number</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">原子核中质子数所决定的元素序数</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">9321</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>atomic number</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>原子序数</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
@@ -22703,6 +22718,51 @@
         <langSec xml:lang="en"><termSec><term>chaotic system</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>混沌系统</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-540b5903f0c11a9b">
+        <descrip type="key">constant proportions</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">同一化合物中各元素质量比恒定的定律</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9322</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>constant proportions</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>定比</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-66673b15b80b3d06">
+        <descrip type="key">chemical bond</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">使原子结合成分子的相互作用</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9324</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>chemical bond</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>化学键</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-21ee8e7cb2a0c00b">
+        <descrip type="key">chemical properties</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">物质在化学反应中表现出的性质</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9325</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>chemical properties</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>化学性质</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -35401,6 +35461,21 @@
         <descrip type="firstOccurrence">chance-randomness</descrip>
         <langSec xml:lang="en"><termSec><term>effectively computable</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>有效可计算</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-65ffcd8bdc85d3b4">
+        <descrip type="key">electron density</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">空间中电子出现概率的分布密度</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9323</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>electron density</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>电子密度</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
@@ -65340,6 +65415,36 @@
         <langSec xml:lang="en"><termSec><term>ml-random sequence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Martin-Löf 随机序列</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-f252d0505ee83aab">
+        <descrip type="key">molecular structure</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">分子中原子及其化学键的空间排列方式</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9319</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>molecular structure</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>分子结构</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a97b715c738ad6b4">
+        <descrip type="key">molecular shape</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">分子中原子核的空间几何构型</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9326</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>molecular shape</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>分子形状</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
         <descrip type="source">学界惯例（教法案例术语）</descrip>
@@ -82317,6 +82422,21 @@
         <langSec xml:lang="en"><termSec><term>periodic orbit</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>周期轨道</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-b9ccbcad159cf177">
+        <descrip type="key">periodic table</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">按原子序数排列元素并体现周期性规律的表</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9318</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>periodic table</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>元素周期表</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -88092,6 +88212,21 @@
         <descrip type="firstOccurrence">kokugaku-school</descrip>
         <langSec xml:lang="ja"><termSec><term>領主</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>领主</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-b7b6be67d2752f12">
+        <descrip type="key">reaction mechanism</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">化学反应由反应物到产物所经历的步骤序列</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">9327</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>reaction mechanism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>反应机理</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
@@ -100597,6 +100732,21 @@
         <descrip type="firstOccurrence">chaos</descrip>
         <langSec xml:lang="en"><termSec><term>sensitive dependence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>敏感依赖</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a7578c503eff1ab6">
+        <descrip type="key">structural conception</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">把化学键视为分子内部物质组成部分的观念</descrip>
+        <descrip type="source">学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9320</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <langSec xml:lang="en"><termSec><term>structural conception</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>结构观念</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>

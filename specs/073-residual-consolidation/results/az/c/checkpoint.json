@@ -1,7 +1,7 @@
 {
   "section": "c",
-  "status": "b8-complete",
-  "at": "2026-12-09",
+  "status": "b9-complete",
+  "at": "2026-12-10",
   "baseline": {
     "head": "1ca9f66c9",
     "head_note": "I0 重钉 de9616392；后续并行 CI action ed63e0ff5 与 I-c 试点提交；内容树仅 TBX 因本轮 3 条写入前进",
@@ -118,9 +118,19 @@
     "sensitive dependence",
     "periodic orbit",
     "bohmian mechanics",
-    "chaotic system"
+    "chaotic system",
+    "periodic table",
+    "molecular structure",
+    "structural conception",
+    "atomic number",
+    "constant proportions",
+    "electron density",
+    "chemical bond",
+    "chemical properties",
+    "molecular shape",
+    "reaction mechanism"
   ],
-  "concept_rows": 74,
+  "concept_rows": 84,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -134,9 +144,10 @@
     "B5 写入博弈论 5 条（common-knowledge）；TBX 9,281→9,286，概念行 44 条；TBX sha256 8ee588bf…；render 后 zh/shu-yu-biao.md 同步 9,286",
     "B6 写入共同知识认识论与博弈论 10 条（common-knowledge）；TBX 9,286→9,296，概念行 54 条；TBX sha256 7c140afb…；extensive form→扩展式、strategic form→战略式经 Tavily 中文用例核证",
     "B7 写入概率论基础与算法随机性 10 条（chance-randomness）；TBX 9,296→9,306，概念行 64 条；principal principle／commonplace thesis／single-case chance 学界未见固定中译，凭证记“通行直译”；place selection 参考中文维基“适当选取子数列”",
-    "B8 写入算法随机性余项与混沌基础 10 条（chance-randomness 5＋chaos 5）；TBX 9,306→9,316，概念行 74 条；bohmian mechanics 池标 person 按理论名登记"
+    "B8 写入算法随机性余项与混沌基础 10 条（chance-randomness 5＋chaos 5）；TBX 9,306→9,316，概念行 74 条；bohmian mechanics 池标 person 按理论名登记",
+    "B9 写入化学哲学 10 条（chemistry）；TBX 9,316→9,326，概念行 84 条；跨日批次日期改记 2026-12-10；化学哲学在 mu-lu-s 为物理科学哲学下 ### 分区，学科域按二级分区记“科学、逻辑与数学.物理科学哲学”"
   ],
-  "next": "chance-randomness 余项（baker’s transformation／definitely computable 等中低频）与 chaos 余项（time series／initial state／nonlinear models 等）可续批；common-knowledge 余项（common truism 等）；B_check 3（superior man／real ruler／absurd reasoning）待回源；I-c 余 170 件",
+  "next": "ceteris-paribus 为下批主料（exclusive cp-laws／comparative cp-laws／disturbing factors／counterfactual suppositions／normal conditions／strict completion／best system／normic laws 等）；chance-randomness／chaos／common-knowledge 余项可续；B_check 3（superior man／real ruler／absurd reasoning）待回源；I-c 余 169 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
@@ -237,5 +248,17 @@
     "concept_rows": 10,
     "manifest": "tasks/manifests/2026-12-09-azc-b8.json",
     "adjudication": "results/az/c/adjudication-b8.tsv"
+  },
+  "b9": {
+    "slugs": [
+      "chemistry"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b9.json",
+    "adjudication": "results/az/c/adjudication-b9.tsv"
   }
 }
