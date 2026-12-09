@@ -1,0 +1,89 @@
+# 079 执行记录（2026-12-10）：全量回归缺陷收口
+
+## 范围
+
+承接 12-09 第四轮（顶栏、药丸、搜索修复）后的浏览器全量回归。12-09 夜间一轮 178 项断言
+报 5 类失败；本轮逐项定性、修复、复测，新增移动端与公式页断言。
+
+## 缺陷、定性与修复
+
+### 1 公式静默不渲染（CSP 拦截 CDN 字形）
+
+* 现象：`/`、`/mu-lu-s/`、`/summary/` 控制台报 `cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.1.3/...` 违反 `script-src 'self'`。
+* 定性：主题随包 MathJax 4.1.3 的 SVG 输出按用字动态取字形脚本；站点 CSP 下限不放宽。
+* 处置：换 **MathJax 3.2.2 单文件** `tex-svg.js`（gzip 663.5 KB），删除 `static/mathjax/sre/`（4.6 MB）；
+  第三方锁、README、CHANGELOG 同步。决策见 **ADR-0124**。
+* 验收：`/en/d/decision-theory/` 出现 `mjx-container`；全量回归零 CSP/零外部请求。
+
+### 2 侧栏分组字号仍是 14px（选择器特异度）
+
+* 现象：`.sep-nav a`（0,1,1）压过 `.sep-nav-group-link`（0,1,0），分组标题 14px，与 book.bsdcn.org 的 12px 不符。
+* 处置：`.sep-nav .sep-nav-group-link`（0,2,0）。登记时一度被旧工作区副本覆盖，已重新落盘并在主题仓 **6473b82** 复核。
+
+### 3 `/en/symbols/*` 三枚图标 404
+
+* 现象：英文词条 `../../symbols/{inpho.png,pp.gif,sepman-icon.jpg}` 解析到 `/en/symbols/`；中文页解析到 `/symbols/`。全站 3,748 处引用。
+* 根因：`static/` 是 builder 产物（构建前整目录删除），书稿仓 `public/` 只允许 3 个站点图标。
+* 处置：`docs/public/symbols/`（源在 SEP-CN `public/symbols/`）＋ builder 白名单新增目录 `symbols`，
+  同一份复制到 `static/symbols/` 与 `static/en/symbols/`；新增回归测试 `copies_symbols_into_both_trees`。
+* 证据：本地产物两处均在；全量回归零 4xx。
+
+### 4 根页没有分类目录切换
+
+* 现象：`/shu-yu-biao/`、`/ren-ming-biao/`、`/mu-lu-s/`、`/summary/` 只有一套目录（前言＋各卷入口），无切换按钮。
+* 定性：**不是缺陷**。分类目录按卷生成（`toc.catalog.<letter>.<lang>.json`），根页无卷属；给根页套全站
+  分类目录会让每页多出上千个节点（单卷分类目录已 246 KB / 1,470 节点）。前言页 `qian-yan/*` 属
+  构建器的「前言卷」，有分类目录，双面板正常。
+* 处置：测试口径改为「根页单面板、无切换；正文页双面板、一个可见切换」。记入本节，避免下次回归误判。
+
+### 5 窄屏无法切换目录
+
+* 现象：≤47.99rem 时 `.sep-catalog-switch` 整体 `display:none`，抽屉里也没有按钮，移动端只能看原版目录。
+* 处置：`sidebar.html` 在两套目录都在时输出 `.sep-sidebar-switch`（窄屏显示、桌面隐藏）；
+  `catalog.js` 改为遍历全部 `[data-catalog-toggle]`，文案/`aria-pressed`/`is-active` 同步；
+  CSS 基础规则先于窄屏媒体查询（同特异度顺序坑）。主题快照基线 `tests/snapshots/entry.html` 随之更新。
+* 验收：移动端「目录」抽屉内出现按钮，点击切到分类目录并可切回。
+
+### 6 搜索 Esc 关不掉弹窗
+
+* 现象：查询非空时第一次 Esc 只清空输入（Chrome 对 `input[type=search]` 的默认行为），弹窗不关；
+  用户视角是“Esc 失效”。
+* 处置：`search.js` 输入框 `keydown` 捕获 `Escape` → `preventDefault()` + `closeSearch()`；清空交给清空按钮。
+* 验收：一次 Esc 关闭；重开正常。
+
+### 7 Pagefind 的“零结果”难构造（测试口径，非缺陷）
+
+* 观察：`zzzz`（16）、`qqzzxxvv`（10）、`aeiouxyz`（26）都有结果，`不存在zzz` 7 条——Pagefind 的前缀/分词召回很宽。
+* 处置：空态断言改用 `@@@@`（实测 0 条）。中文检索召回宽属索引器行为，另行评估，不改测试预期以外的逻辑。
+
+## 验收（2026-12-10，本地干净构建）
+
+构建：临时根（`content`/`static` junction ＋ 主题干净 worktree `6473b82`），`zola build --minify`，
+Pagefind 1.6.0（2,458 页 / 829,696 词），`tools/metrics.py` `budget=ok`（MathJax 663.5 KB，SRE 0）。
+
+| 轮次 | 断言 | 失败 | 控制台 | 页面异常 | 请求失败 | 4xx/5xx |
+| ---- | ----: | ----: | ----: | ----: | ----: | ----: |
+| 桌面（1440×900，15 页） | 185 | **0** | 0 | 0 | 0 | 0 |
+| 移动（390×844，同页集） | 187 | **0** | 0 | 0 | 0 | 0 |
+
+覆盖：首页三药丸、无侧栏、搜索入口；正文页侧栏 14px／6px 圆角／6×12 内边距／32px 行高；
+分组 12px／600；双面板与切换（桌面顶栏、移动抽屉）；搜索「康德」有结果、空态、一次 Esc；
+深浅色切换；移动导航屏开合；页脚无 GitHub/问题反馈且含「彫刻工藝研究社 © 2024-2026」；
+logo 加载；公式页 `mjx-container`；404 页；符号图零 4xx。
+
+## 提交
+
+| 仓 | 提交 | 内容 |
+| ---- | ---- | ---- |
+| zola-sep | `17ac134` | MathJax 3.2.2、删除 SRE、第三方锁、分组字号 |
+| zola-sep | `e1d779b` | 搜索一次 Esc 关闭 |
+| zola-sep | `5680987` | 窄屏抽屉切换按钮 |
+| zola-sep | `6473b82` | 恢复分组选择器特异度、更新快照基线 |
+| SEP-CN | `da3f5b3c6` | `public/symbols/` 三枚符号图 |
+| 壳仓 | `3364fc2` | builder 符号图白名单＋两子模块指针 |
+
+## 残余
+
+* 移动端切换按钮位于「目录」抽屉顶部；抽屉关闭时不可见属预期。
+* Pagefind 召回偏宽（拉丁串与中文片段都易命中），检索质量另立任务，不在主题范围。
+* 线上验收（搜索、页脚、公式、符号图、移动抽屉）待 Pages 部署完成后复跑。
