@@ -279,6 +279,14 @@
 4. **同步链三缺陷已修并推送**：`fetch catalog` 保留 `items[].bundle`（复跑验证 1,875/1,875）、`fetch --all` 转换改走 Rust `convert entry --write --normalize` 且只转真变更件、`compare` supplement-only 落变更文件；`compare` 三件补文件已入库。
 5. **开工判据**：A0 七条继续成立；写库批准沿用 2026-12-05；写队列空；I-c 可开工。证据 `results/az/p0-preflight-2026-12-09.md`。
 
+## 2026-12-09 — I-c 试点首批写入（3 条）与门禁窄例外
+
+1. **写入**：`cancer cells`→癌细胞、`breast cancer`→乳腺癌、`immune system`→免疫系统；TBX 9,242→9,245，概念行 3 条（`baseline/term-concepts.md`），`zh/shu-yu-biao.md` 渲染 9,245 行。
+2. **口径实证**：`termbase add` 只写 TBX，不写概念层；概念层须另写 `baseline/term-concepts.md`，`check term-concepts` 读渲染后的 `zh/shu-yu-biao.md`。
+3. **门禁**：`termbase check --idempotent`、`render --check`、`check term-concepts --strict`、`check terms`、`check-md`、`relations --all` 全绿；`check junk` 与 I 组 `gates.log` 契约冲突，已加窄例外 `specs/**/results/az/**/gates.log`（Rust＋Python 同口径，单测各 1）。
+4. **裁定**：44 条 freq≥5 new/unjudged：A_direct 3／B_check 15／C_deferred 13／I_person 7／W_work 6；B_check 15 条待核证后写第二批。
+5. **证据**：`results/az/c/adjudication.tsv`、`checkpoint.json`、`gates.log`、`tasks/manifests/2026-12-09-azc-pilot.json`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

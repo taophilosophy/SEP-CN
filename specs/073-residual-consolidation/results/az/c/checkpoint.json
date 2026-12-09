@@ -1,11 +1,11 @@
 {
   "section": "c",
-  "status": "pilot-triage",
+  "status": "pilot-write-3",
   "at": "2026-12-09",
   "baseline": {
-    "head": "ed63e0ff5",
-    "head_note": "I0 重钉为 de9616392；后续仅并行 CI action 提交 ed63e0ff5，内容树未变",
-    "terms_sha256": "9c61a5672bb1337d14bbcc2af5c179efe5684478fedad03a0ed885a69d445181",
+    "head": "1ca9f66c9",
+    "head_note": "I0 重钉 de9616392；后续并行 CI action ed63e0ff5 与 I-c 试点提交；内容树仅 TBX 因本轮 3 条写入前进",
+    "terms_sha256": "b074da5b99a241fbaf0a0d22037c3c4a53aed6bd9640e61eebb3dd69b1e5ed4c",
     "persons_sha256": "fa8821714e7d4b2e833f725c1c106de0b935e5127908182a49f31e3990fd70c1",
     "pool_sha256": "0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007"
   },
@@ -15,16 +15,18 @@
   "freq_ge_5_new_unjudged": 44,
   "adjudication": {
     "file": "results/az/c/adjudication.tsv",
-    "grades": {"B_check": 18, "C_deferred": 13, "I_person": 7, "W_work": 6},
-    "exits": {"verify": 18, "deferred": 8, "reject_fragment": 4, "person_line": 7, "work_line": 6, "reject_trunc": 1}
+    "grades": {"A_direct": 3, "B_check": 15, "C_deferred": 13, "I_person": 7, "W_work": 6},
+    "exits": {"registered": 3, "verify": 15, "deferred": 8, "reject_fragment": 4, "person_line": 7, "work_line": 6, "reject_trunc": 1}
   },
+  "registered": ["cancer cells", "breast cancer", "immune system"],
+  "concept_rows": 3,
+  "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
-    "变体折叠改为保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell；不把 genomic/means 这类单数词误并",
-    "池状态 published@ 必须视为已登记；research program 因此移出 new",
+    "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
+    "池状态 published@ 视为已登记；research program 因此移出 new",
     "person 类型有误判：conventional justice、cancer genome、tissue organization 是术语，enchiridion ethicum 是著作；按语义分流",
-    "B_check 的 18 条译法均为待核提案，未核证不得进正文或 TBX",
-    "I-c 余 166 件未跑；本轮只覆盖 5 件 pilot"
+    "termbase add 只写 TBX，不写 baseline/term-concepts.md；概念层须另写行，term-concepts 校验读渲染后的 zh/shu-yu-biao.md",
+    "首批 3 条标准医学术语已写入：TBX 9,242→9,245，概念行 3 条，四跑绿"
   ],
-  "next": "B_check 18 条逐条核证译法与依据（术语在线/权威译本/学界惯例），先写 3–5 条 TBX＋概念行并跑四跑；C_deferred 13 条留池；再推进 I-c 余 166 件",
-  "raw_candidates": "state/az-c-pilot-candidates-v4.tsv（本地，不入库）"
+  "next": "B_check 15 条逐条核证译法与依据，分批写 TBX（写前重钉 terms SHA b074da5b）；C_deferred 13 条留池；I-c 余 166 件待续"
 }

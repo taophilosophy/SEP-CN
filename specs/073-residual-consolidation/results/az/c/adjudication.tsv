@@ -21,11 +21,11 @@ camus	rebel camus	phrase	9	1	0	1	new	W_work	《反抗者》	著作名（E2 L3）
 camus	sanitary squads	quoted	8	1	0	1	pool_unjudged	C_deferred		历史性组织名/引语，不裁为术语	deferred
 camus	absurd reasoning	quoted	5	1	0	1	pool_unjudged	B_check	荒诞推理	待核：加缪研究	verify
 camus	worth living	phrase	5	1	0	1	pool_unjudged	C_deferred		句子片段（Is life worth living?）	reject_fragment
-cancer	cancer cells	phrase	30	1	0	1	pool_unjudged	B_check	癌细胞	待核：肿瘤生物学通行	verify
+cancer	cancer cells	phrase	30	1	0	1	pool_unjudged	A_direct	癌细胞	学界通行（肿瘤生物学）；Tavily 核证 2026-12-09；首见 cancer	registered
 cancer	cancer research	phrase	14	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
 cancer	cancer stem	phrase	14	1	0	1	new	C_deferred		截断（cancer stem cell）	reject_trunc
 cancer	evolutionary history	phrase	9	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
-cancer	breast cancer	quoted	8	1	0	1	pool_unjudged	B_check	乳腺癌	待核：医学通行	verify
+cancer	breast cancer	quoted	8	1	0	1	pool_unjudged	A_direct	乳腺癌	学界通行（临床医学）；Tavily 核证 2026-12-09；首见 cancer	registered
 cancer	cancer risk	phrase	7	1	0	1	new	B_check	癌症风险	待核：肿瘤生物学通行	verify
 cancer	important role	phrase	7	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
 cancer	cancer genome	person	6	1	0	1	pool_unjudged	B_check	癌症基因组	待核：肿瘤生物学通行	verify
@@ -37,7 +37,7 @@ cancer	cancer classification	phrase	5	1	0	1	new	B_check	癌症分类	待核：�
 cancer	cancer researchers	phrase	5	1	0	1	new	C_deferred		泛称	deferred
 cancer	challenges facing	phrase	5	1	0	1	pool_unjudged	C_deferred		片段	reject_fragment
 cancer	evolutionary perspective	phrase	5	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
-cancer	immune system	phrase	5	1	0	1	pool_unjudged	B_check	免疫系统	待核：生物学通行	verify
+cancer	immune system	phrase	5	1	0	1	pool_unjudged	A_direct	免疫系统	学界通行（免疫学）；Tavily 核证 2026-12-09；首见 cancer	registered
 cancer	life history	phrase	5	1	0	1	new	B_check	生活史	待核：生物学哲学	verify
 cancer	like cancer	phrase	5	1	0	1	new	C_deferred		片段	reject_fragment
 cancer	mutation theory	phrase	5	1	0	1	new	B_check	突变理论	待核：生物学哲学	verify

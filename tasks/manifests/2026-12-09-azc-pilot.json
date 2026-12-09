@@ -1,0 +1,56 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-09",
+  "kind": "pilot",
+  "scope": {
+    "slugs": ["callicles-thrasymachus", "cambridge-platonists", "campanella", "camus", "cancer"],
+    "note": "I-c 试点 5 件；本轮只登记 cancer 的 3 条标准医学术语，其余候选见 adjudication.tsv"
+  },
+  "terms": [
+    {
+      "key": "cancer cells",
+      "target": "癌细胞",
+      "source_ref": "学界通行（肿瘤生物学）；Tavily 核证 2026-12-09；首见 cancer",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "cancer",
+      "subject_field": "科学、逻辑与数学.医学哲学",
+      "definition": "由正常组织细胞恶性转化而来、具有持续增殖与侵袭能力的细胞群体"
+    },
+    {
+      "key": "breast cancer",
+      "target": "乳腺癌",
+      "source_ref": "学界通行（临床医学）；Tavily 核证 2026-12-09；首见 cancer",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "cancer",
+      "subject_field": "科学、逻辑与数学.医学哲学",
+      "definition": "发生于乳腺上皮组织的恶性肿瘤"
+    },
+    {
+      "key": "immune system",
+      "target": "免疫系统",
+      "source_ref": "学界通行（免疫学）；Tavily 核证 2026-12-09；首见 cancer",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "cancer",
+      "subject_field": "科学、逻辑与数学.生物哲学",
+      "definition": "由免疫器官、免疫细胞与免疫活性物质构成、识别并清除异己的防御体系"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（3 行，2026-12-09）",
+  "checks": {
+    "termbase_check_idempotent": "true",
+    "render_check": "up_to_date",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0",
+    "relations_all": "docs=2420 collisions=25 aliases=510 polysemy=50"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

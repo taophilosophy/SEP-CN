@@ -1028,6 +1028,7 @@
 | Byzantine | — | 拜占庭 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | byzantine philosophy | — | 拜占庭哲学 | 语料回收（f20 审计 2026-11-25） | 学界惯例；哲学史分区通名；凭证 2026-11-25 | 2026-11-25 |
 
+| breast cancer | breast cancer | 乳腺癌 | cancer | 学界通行（临床医学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## C
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1864,6 +1865,7 @@
 | Cynics | — | 犬儒派 | 首现（timon-phlius） | 学界惯例（古希腊哲学流派；本库无独立词条）；凭证 2026-11-07 | 2026-11-07 |
 | cystic fibrosis | — | 囊性纤维化 | genetics | 医学通行译名；凭证 2026-11-11（主会话直译 g/genetics） | 2026-11-11 |
 
+| cancer cells | cancer cells | 癌细胞 | cancer | 学界通行（肿瘤生物学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4209,6 +4211,7 @@
 | ʿilm al-nafs | علم النفس | 灵魂之学 | ibn-kammuna | 学界惯例（阿拉伯哲学学科名，the science of the soul）；凭证 2026-11-10 | 2026-11-10 |
 | ʿirfān | عرفان | 灵知论 | arabic-islamic-mysticism | 伊朗语境 gnosticism 通行音译义 | 2026-11-07 |
 
+| immune system | immune system | 免疫系统 | cancer | 学界通行（免疫学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

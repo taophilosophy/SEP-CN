@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9242; keys_unique=9242; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9245; keys_unique=9245; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -12292,6 +12292,21 @@
         <descrip type="firstOccurrence">语料回收（f20 审计 2026-11-25）</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>拜占庭哲学</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-04c79dbd0e044021">
+        <descrip type="key">breast cancer</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">发生于乳腺上皮组织的恶性肿瘤</descrip>
+        <descrip type="source">学界通行（临床医学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">9245</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>breast cancer</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>乳腺癌</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-320857f02ab5fdb0">
         <descrip type="key">cake cutting</descrip>
         <descrip type="source">学界通行译法（公平分配文献比喻性术语）；凭证 2026-11-07</descrip>
@@ -22327,6 +22342,21 @@
         <descrip type="order">1837</descrip>
         <descrip type="firstOccurrence">genetics</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>囊性纤维化</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-d3fdfc3272cb4fde">
+        <descrip type="key">cancer cells</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.医学哲学</descrip>
+        <descrip type="definition">由正常组织细胞恶性转化而来、具有持续增殖与侵袭能力的细胞群体</descrip>
+        <descrip type="source">学界通行（肿瘤生物学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9244</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>cancer cells</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>癌细胞</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -50397,6 +50427,21 @@
         <descrip type="firstOccurrence">arabic-islamic-mysticism</descrip>
         <langSec xml:lang="ar"><termSec><term>عرفان</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>灵知论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-d148fa27ad252c77">
+        <descrip type="key">immune system</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.生物哲学</descrip>
+        <descrip type="definition">由免疫器官、免疫细胞与免疫活性物质构成、识别并清除异己的防御体系</descrip>
+        <descrip type="source">学界通行（免疫学）；Tavily 核证 2026-12-09；首见 cancer</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-09</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9246</descrip>
+        <descrip type="firstOccurrence">cancer</descrip>
+        <langSec xml:lang="en"><termSec><term>immune system</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>免疫系统</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
