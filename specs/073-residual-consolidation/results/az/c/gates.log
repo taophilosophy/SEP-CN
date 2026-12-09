@@ -1,0 +1,13 @@
+# 073-I-c pilot gates — 2026-12-09 (read-only; no TBX writes)
+
+## sep check terms
+exit 0 hard [] dangling 0
+
+## sep check term-concepts --strict
+exit 0 missing_count 0
+
+## sep termbase relations --all
+exit 0 {'docs': 2420, 'collisions': 25, 'aliases': 510, 'polysemy': 50}
+
+## sep termbase coverage
+exit 0 docs_checked 14 gaps 677

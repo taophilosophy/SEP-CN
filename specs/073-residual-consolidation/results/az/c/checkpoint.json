@@ -1,0 +1,24 @@
+{
+  "section": "c",
+  "status": "pilot-readonly",
+  "at": "2026-12-09",
+  "baseline": {
+    "head": "de9616392",
+    "terms_sha256": "9c61a5672bb1337d14bbcc2af5c179efe5684478fedad03a0ed885a69d445181",
+    "persons_sha256": "fa8821714e7d4b2e833f725c1c106de0b935e5127908182a49f31e3990fd70c1",
+    "pool_sha256": "0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007"
+  },
+  "slugs": ["callicles-thrasymachus", "cambridge-platonists", "campanella", "camus", "cancer"],
+  "candidates": 10224,
+  "states": {"new": 8963, "pool_unjudged": 984, "registered": 226, "pool_rejected": 51},
+  "freq_ge_5_new_unjudged": 48,
+  "findings": [
+    "cancer stem cells 是已登记 cancer stem cell 的复数变体；三源 state 只做 casefold，未折叠单复数，裁定前须补变体映射",
+    "Rebel 已登记（《反抗者》）；work 类候选入 work_line，不重复登记",
+    "person 候选（henry more、ralph cudworth、john smith 等）入 persons.tsv，不写 terms",
+    "atheismus triumphatus 等 italic 为著作名，入 E2/work_line",
+    "ms 为 The Myth of Sisyphus 缩写，非术语"
+  ],
+  "next": "补单复数/变体折叠；对 48 条 freq≥5 候选逐条 A/B/C；先分流 person/work/quoted，再写 terms；写库单线程",
+  "raw_candidates": "state/az-c-pilot-candidates.tsv（本地，不入库）"
+}

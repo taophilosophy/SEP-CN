@@ -1,9 +1,9 @@
 slug	title	source_words	candidates	new_registered	missing_concept	from_supplement	status	evidence
-callicles-thrasymachus	卡利克勒斯和塞拉西马柯 Callicles and Thrasymachus (Rachel Barney)	11718	0	0	0	0	待执行	
-cambridge-platonists	剑桥柏拉图学派 The Cambridge Platonists (Sarah Hutton)	5754	0	0	0	0	待执行	
-campanella	托马斯·康帕内拉 Tommaso Campanella (Germana Ernst、Jean-Paul De Lucca)	13131	0	0	0	0	待执行	
-camus	阿尔贝·加缪 Albert Camus (Ronald Aronson)	13066	0	0	0	0	待执行	
-cancer	癌症 Cancer (Anya Plutynski、Lucie Laplane)	17871	0	0	0	0	待执行	
+callicles-thrasymachus	卡利克勒斯和塞拉西马柯 Callicles and Thrasymachus (Rachel Barney)	11718	1678	0	0	0	部分	results/az/c/checkpoint.json
+cambridge-platonists	剑桥柏拉图学派 The Cambridge Platonists (Sarah Hutton)	5754	993	0	0	0	部分	results/az/c/checkpoint.json
+campanella	托马斯·康帕内拉 Tommaso Campanella (Germana Ernst、Jean-Paul De Lucca)	13131	2247	0	0	0	部分	results/az/c/checkpoint.json
+camus	阿尔贝·加缪 Albert Camus (Ronald Aronson)	13066	2391	0	0	0	部分	results/az/c/checkpoint.json
+cancer	癌症 Cancer (Anya Plutynski、Lucie Laplane)	17871	2915	0	0	0	部分	results/az/c/checkpoint.json
 capability-approach	可行能力 The Capability Approach (Ingrid Robeyns、Morten Fibieger Byskov)	19053	0	0	0	0	待执行	
 capitalism	资本主义 Capitalism (Chiara Cordelli)	18781	0	0	0	0	待执行	
 cardano	吉罗拉莫·卡尔达诺 Girolamo [Geronimo] Cardano (Guido Giglioni、Jonathan Regier)	13154	0	0	0	0	待执行	
