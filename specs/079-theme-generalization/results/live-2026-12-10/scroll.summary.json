@@ -1,0 +1,213 @@
+{
+  "url": "https://taophilosophy.github.io/h/habermas/",
+  "wallMs": 15846,
+  "navError": null,
+  "mode": "scroll",
+  "totalSamples": 20486,
+  "sampleIntervalUs": 200,
+  "perf": {
+    "ttfb": 1299.6000000238419,
+    "domContentLoaded": 2741.600000023842,
+    "load": 3733.4000000953674,
+    "resources": 47,
+    "transferKB": 1672,
+    "byType": {
+      "script": {
+        "count": 12,
+        "transfer": 24594,
+        "duration": 3721.100000143051
+      },
+      "link": {
+        "count": 8,
+        "transfer": 68495,
+        "duration": 2587.899999976158
+      },
+      "img": {
+        "count": 1,
+        "transfer": 69848,
+        "duration": 478.10000002384186
+      },
+      "css": {
+        "count": 25,
+        "transfer": 1488916,
+        "duration": 28225.70000052452
+      },
+      "other": {
+        "count": 1,
+        "transfer": 60333,
+        "duration": 421.10000002384186
+      }
+    }
+  },
+  "perfMetrics": {
+    "Timestamp": 554289.111137,
+    "AudioHandlers": 0,
+    "AudioWorkletProcessors": 0,
+    "Documents": 3,
+    "Frames": 3,
+    "JSEventListeners": 119,
+    "LayoutObjects": 3064,
+    "MediaKeySessions": 0,
+    "MediaKeys": 0,
+    "Nodes": 3442,
+    "Resources": 138,
+    "ContextLifecycleStateObservers": 10,
+    "V8PerContextDatas": 3,
+    "WorkerGlobalScopes": 0,
+    "UACSSResources": 0,
+    "RTCPeerConnections": 0,
+    "ResourceFetchers": 3,
+    "AdSubframes": 0,
+    "DetachedScriptStates": 0,
+    "ArrayBufferContents": 0,
+    "LayoutCount": 62,
+    "RecalcStyleCount": 262,
+    "LayoutDuration": 1.465774,
+    "RecalcStyleDuration": 0.112014,
+    "DevToolsCommandDuration": 0.003403,
+    "ScriptDuration": 0.143628,
+    "V8CompileDuration": 0.000822,
+    "TaskDuration": 3.678227,
+    "TaskOtherDuration": 1.952586,
+    "ThreadTime": 2.637726,
+    "ProcessTime": 5.266636,
+    "JSHeapUsedSize": 1385196,
+    "JSHeapTotalSize": 2621440,
+    "FirstMeaningfulPaint": 554276.049298,
+    "DomContentLoaded": 554276.044819,
+    "NavigationStart": 554273.303356
+  },
+  "events": {
+    "console": [],
+    "pageerror": [],
+    "requestfailed": [],
+    "badResponse": []
+  },
+  "topSelf": [
+    {
+      "fn": "(idle)",
+      "samples": 15302,
+      "pct": 74.7
+    },
+    {
+      "fn": "(program)",
+      "samples": 3085,
+      "pct": 15.1
+    },
+    {
+      "fn": "scrollTo",
+      "samples": 1725,
+      "pct": 8.4
+    },
+    {
+      "fn": "activate @ /js/toc.js:35",
+      "samples": 164,
+      "pct": 0.8
+    },
+    {
+      "fn": "updateTopState @ /js/theme.js:54",
+      "samples": 50,
+      "pct": 0.2
+    },
+    {
+      "fn": "absoluteTop @ /js/toc.js:30",
+      "samples": 42,
+      "pct": 0.2
+    },
+    {
+      "fn": "(anonymous) @ /js/toc.js:56",
+      "samples": 30,
+      "pct": 0.1
+    },
+    {
+      "fn": "update @ /js/toc.js:51",
+      "samples": 24,
+      "pct": 0.1
+    },
+    {
+      "fn": "(garbage collector)",
+      "samples": 11,
+      "pct": 0.1
+    },
+    {
+      "fn": "setTimeout",
+      "samples": 11,
+      "pct": 0.1
+    },
+    {
+      "fn": "(anonymous)",
+      "samples": 7,
+      "pct": 0
+    },
+    {
+      "fn": "requestAnimationFrame",
+      "samples": 6,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/theme-init.js:3",
+      "samples": 4,
+      "pct": 0
+    },
+    {
+      "fn": "getComputedStyle",
+      "samples": 4,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/toc.js:83",
+      "samples": 3,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/nav.js:1",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/math.js:1",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "UtilityScript",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "i",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/theme-init.js:1",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "matchMedia",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/theme.js:1",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "querySelectorAll",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "markCurrent @ /js/nav.js:197",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "isProbablyReaderable",
+      "samples": 1,
+      "pct": 0
+    }
+  ]
+}
