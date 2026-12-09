@@ -271,6 +271,14 @@
 4. **en 纯度审计**：`bin/md_purity_audit.py` 重跑 2,423 件（幂等，两次 SHA-256 相同）；表格外裸尖括号 **216 处／52 件**（如 `<life>`、`<the Academy>`、`<this>`、`<p>`），上游 `&lt;...&gt;` 被转换器还原为裸尖括号，CommonMark 按 raw HTML 吞字，违反 ADR-0121 §5；清单 `results/en-md-purity-violations.tsv`。全量盘点改写 `state/en-md-purity-audit.tsv`（运行态，不入库）。控制未接线，归 A2.3b。
 5. **未处置**：`specs/078-independent-security-audit/` 为并行会话在途（11:49 起），不触碰；zola-sep 未跟踪件（Vercel 部署脚本、`SECURITY-AUDIT-2026-12-08.md`）属另一仓，另案。
 
+## 2026-12-09 — 上游同步后 I0 重钉
+
+1. **同步**：目录＋全量 html 完成；32 件真变更、2 件新 intake；证据 `specs/001-sep-sync-pipeline/results/sync-2026-12-09.md`。
+2. **新钉**：HEAD `2d8414dbb`、`terms.tbx` `9c61a567…`、`persons.tbx` `fa882171…`、`term-pool` `0fa2aac0…`、`en` `82dcbcaa…`、`html` `58cff6a1…`、1,875 件、rustc 1.100.1。
+3. **波次**：a 160→161（`art-ethical-value`）、t 69→70（`taxation`），总 1,873→1,875；I-c 171 不变；`results/az/a.tsv`／`t.tsv` 已补行。
+4. **同步链三缺陷已修并推送**：`fetch catalog` 保留 `items[].bundle`（复跑验证 1,875/1,875）、`fetch --all` 转换改走 Rust `convert entry --write --normalize` 且只转真变更件、`compare` supplement-only 落变更文件；`compare` 三件补文件已入库。
+5. **开工判据**：A0 七条继续成立；写库批准沿用 2026-12-05；写队列空；I-c 可开工。证据 `results/az/p0-preflight-2026-12-09.md`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
