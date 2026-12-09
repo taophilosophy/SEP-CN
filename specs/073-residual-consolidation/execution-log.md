@@ -405,6 +405,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,374、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b14.tsv`、`tasks/manifests/2026-12-10-azc-b14.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B15 批（颜色哲学 10 条）
+
+1. **写入**：color vision→色觉、color eliminativism→颜色取消论、color constancy→颜色恒常性、color science→颜色科学、color fictionalism→颜色虚构论、color experiences→颜色经验、color terms→颜色词、normal observers→正常观察者、color realism→颜色实在论、viewing conditions→观察条件；首见 color；TBX 9,374→9,384，概念行累计 144 条。
+2. **核证**：Tavily 检索颜色恒常性、色觉、颜色实在论中文用例（2026-12-10）。
+3. **类型纠偏**：`color eliminativism`／`color fictionalism`／`color realism` 候选池标 person，按立场短语登记。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,384、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b15.tsv`、`tasks/manifests/2026-12-10-azc-b15.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

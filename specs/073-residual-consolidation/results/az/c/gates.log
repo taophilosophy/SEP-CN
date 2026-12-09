@@ -1,4 +1,4 @@
-# 073-I-c gates — 2026-12-09 起（只读三源＋134 条术语写入：pilot 15＋B2 6＋B3 12＋B4 6＋B5 5＋B6 10＋B7 10＋B8 10＋B9 10＋B10 10＋B11 10＋B12 10＋B13 10＋B14 10）
+# 073-I-c gates — 2026-12-09 起（只读三源＋144 条术语写入：pilot 15＋B2 6＋B3 12＋B4 6＋B5 5＋B6 10＋B7 10＋B8 10＋B9 10＋B10 10＋B11 10＋B12 10＋B13 10＋B14 10＋B15 10）
 
 ## sep check terms
 exit 0 hard [] dangling 0
@@ -145,5 +145,13 @@ term-concepts --strict exit 0 missing_count 0
 check terms exit 0 hard [] dangling 0
 render --check exit 0 up_to_date True entries 9374
 check --idempotent exit 0 entries 9374 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B15（颜色哲学 10 条；TBX 9,384；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9384
+check --idempotent exit 0 entries 9384 idempotent True
 check-md exit 0
 check junk exit 0 hits 0

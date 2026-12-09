@@ -1903,6 +1903,14 @@
 | classical compatibilist | classical compatibilist | 古典相容论者 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | carnap sentence | carnap sentence | 卡尔纳普语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | critical theory | critical theory | 批判理论 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Critical Theory 的审定名词库凭证（termonline-all·自然辩证法·科学哲学，2026-10-31 浏览器通道） | 2026-12-10 |
+| color vision | color vision | 色觉 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color constancy | color constancy | 颜色恒常性 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color science | color science | 颜色科学 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color experiences | color experiences | 颜色经验 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color terms | color terms | 颜色词 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color realism | color realism | 颜色实在论 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color eliminativism | color eliminativism | 颜色取消论 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color fictionalism | color fictionalism | 颜色虚构论 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5791,6 +5799,7 @@
 | normic laws | normic laws | 常态定律 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
 | normative foundations | normative foundations | 规范基础 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 | national socialism | national socialism | 国家社会主义 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| normal observers | normal observers | 正常观察者 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 ## O
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9284,6 +9293,7 @@
 | vyāsajya-vṛtti-dharma | — | 共转属性 | early-modern-india | 正理义译（properties which occur jointly；集体属性）；凭证 2026-11-10；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-10 |
 | vyatireka | व्यतिरेक | 异无（异品无） | early-modern-india | 学界惯例；因明“异品无”通行（agreement in absence；与 anvaya 同有对举）；凭证 2026-11-10；FLAG 裁定 2026-11-21：与 anvaya 同有（同品有）对举；原译“同无”与自注矛盾，系“异无”之误 | 2026-11-21 |
 
+| viewing conditions | viewing conditions | 观察条件 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 ## W
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

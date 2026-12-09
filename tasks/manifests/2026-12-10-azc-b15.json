@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b15",
+  "scope": {
+    "slugs": [
+      "color"
+    ],
+    "note": "I-c B15 批：颜色哲学与知觉 10 条"
+  },
+  "terms": [
+    {
+      "key": "color vision",
+      "target": "色觉",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "对光波长差异产生颜色知觉的视觉能力"
+    },
+    {
+      "key": "color eliminativism",
+      "target": "颜色取消论",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为日常颜色属性不存在、应被取消的立场"
+    },
+    {
+      "key": "color constancy",
+      "target": "颜色恒常性",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "照明变化时物体表面颜色知觉保持相对不变的现象"
+    },
+    {
+      "key": "color science",
+      "target": "颜色科学",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "研究颜色知觉、测量与再现的跨学科领域"
+    },
+    {
+      "key": "color fictionalism",
+      "target": "颜色虚构论",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为颜色话语有用但不指称真实属性的立场"
+    },
+    {
+      "key": "color experiences",
+      "target": "颜色经验",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "主体对颜色属性的现象经验"
+    },
+    {
+      "key": "color terms",
+      "target": "颜色词",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "语言中表达颜色范畴的词项"
+    },
+    {
+      "key": "normal observers",
+      "target": "正常观察者",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "在标准条件下视觉功能正常的观察者"
+    },
+    {
+      "key": "color realism",
+      "target": "颜色实在论",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为颜色是对象客观具有的属性的立场"
+    },
+    {
+      "key": "viewing conditions",
+      "target": "观察条件",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "影响颜色知觉的照明与背景等观察环境"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9384）",
+    "render_check": "up_to_date（entries=9384）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b15.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}
