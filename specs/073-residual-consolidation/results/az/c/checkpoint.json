@@ -1,24 +1,30 @@
 {
   "section": "c",
-  "status": "pilot-readonly",
+  "status": "pilot-triage",
   "at": "2026-12-09",
   "baseline": {
-    "head": "de9616392",
+    "head": "ed63e0ff5",
+    "head_note": "I0 重钉为 de9616392；后续仅并行 CI action 提交 ed63e0ff5，内容树未变",
     "terms_sha256": "9c61a5672bb1337d14bbcc2af5c179efe5684478fedad03a0ed885a69d445181",
     "persons_sha256": "fa8821714e7d4b2e833f725c1c106de0b935e5127908182a49f31e3990fd70c1",
     "pool_sha256": "0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007"
   },
   "slugs": ["callicles-thrasymachus", "cambridge-platonists", "campanella", "camus", "cancer"],
   "candidates": 10224,
-  "states": {"new": 8963, "pool_unjudged": 984, "registered": 226, "pool_rejected": 51},
-  "freq_ge_5_new_unjudged": 48,
+  "states": {"new": 8932, "pool_unjudged": 960, "registered": 236, "pool_rejected": 50, "registered_variant": 46},
+  "freq_ge_5_new_unjudged": 44,
+  "adjudication": {
+    "file": "results/az/c/adjudication.tsv",
+    "grades": {"B_check": 18, "C_deferred": 13, "I_person": 7, "W_work": 6},
+    "exits": {"verify": 18, "deferred": 8, "reject_fragment": 4, "person_line": 7, "work_line": 6, "reject_trunc": 1}
+  },
   "findings": [
-    "cancer stem cells 是已登记 cancer stem cell 的复数变体；三源 state 只做 casefold，未折叠单复数，裁定前须补变体映射",
-    "Rebel 已登记（《反抗者》）；work 类候选入 work_line，不重复登记",
-    "person 候选（henry more、ralph cudworth、john smith 等）入 persons.tsv，不写 terms",
-    "atheismus triumphatus 等 italic 为著作名，入 E2/work_line",
-    "ms 为 The Myth of Sisyphus 缩写，非术语"
+    "变体折叠改为保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell；不把 genomic/means 这类单数词误并",
+    "池状态 published@ 必须视为已登记；research program 因此移出 new",
+    "person 类型有误判：conventional justice、cancer genome、tissue organization 是术语，enchiridion ethicum 是著作；按语义分流",
+    "B_check 的 18 条译法均为待核提案，未核证不得进正文或 TBX",
+    "I-c 余 166 件未跑；本轮只覆盖 5 件 pilot"
   ],
-  "next": "补单复数/变体折叠；对 48 条 freq≥5 候选逐条 A/B/C；先分流 person/work/quoted，再写 terms；写库单线程",
-  "raw_candidates": "state/az-c-pilot-candidates.tsv（本地，不入库）"
+  "next": "B_check 18 条逐条核证译法与依据（术语在线/权威译本/学界惯例），先写 3–5 条 TBX＋概念行并跑四跑；C_deferred 13 条留池；再推进 I-c 余 166 件",
+  "raw_candidates": "state/az-c-pilot-candidates-v4.tsv（本地，不入库）"
 }

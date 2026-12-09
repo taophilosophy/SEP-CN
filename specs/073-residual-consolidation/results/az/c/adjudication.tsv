@@ -1,0 +1,45 @@
+slug	key	type	freq	files	from_supplement	in_main	state	grade	translation	basis	exit
+callicles-thrasymachus	immoralism	ism	7	1	0	1	pool_unjudged	B_check	不道德主义	待核：伦理学通行译法	verify
+callicles-thrasymachus	conventional justice	person	6	1	0	1	pool_unjudged	B_check	习俗正义	待核：古代哲学，与自然正义相对	verify
+callicles-thrasymachus	superior man	phrase	6	1	0	1	new	B_check	优越者	待核：柏拉图《高尔吉亚篇》语境	verify
+callicles-thrasymachus	immoralist challenge	phrase	5	1	0	1	new	C_deferred		泛短语，待与 immoralism 合并	deferred
+callicles-thrasymachus	real ruler	phrase	5	1	0	1	new	B_check	真正的统治者	待核：色拉叙马霍斯语境	verify
+callicles-thrasymachus	real ruler’	phrase	5	1	0	1	new	C_deferred		撇号残片（抽取伪形）	reject_fragment
+cambridge-platonists	henry more	person	7	1	0	1	new	I_person	亨利·莫尔	人名线（I29/I30）	person_line
+cambridge-platonists	ralph cudworth	person	7	1	0	1	new	I_person	拉尔夫·卡德沃思	人名线（I29/I30）	person_line
+cambridge-platonists	john smith	person	6	1	0	1	pool_unjudged	I_person	约翰·史密斯	人名线（I29/I30）	person_line
+cambridge-platonists	benjamin whichcote	person	5	1	0	1	pool_unjudged	I_person	本杰明·惠奇科特	人名线（I29/I30）	person_line
+cambridge-platonists	enchiridion ethicum	person	5	1	0	1	pool_unjudged	W_work	《伦理学手册》	著作名（E2 L3）	work_line
+cambridge-platonists	nathaniel culverwell	person	5	1	0	1	pool_unjudged	I_person	纳撒尼尔·卡尔弗韦尔	人名线（I29/I30）	person_line
+cambridge-platonists	peter sterry	person	5	1	0	1	pool_unjudged	I_person	彼得·斯特里	人名线（I29/I30）	person_line
+campanella	atheismus triumphatus	italic	8	1	0	1	pool_unjudged	W_work	《无神论被战胜》	著作名（E2 L3）	work_line
+campanella	philosophia sensibus demonstrata	italic	8	1	0	1	pool_unjudged	W_work	《感官所显示的哲学》	著作名（E2 L3）	work_line
+campanella	philosophia realis	italic	6	1	0	1	pool_unjudged	W_work	《实在哲学》	著作名（E2 L3）	work_line
+campanella	tommaso campanella	person	5	1	0	1	pool_unjudged	I_person	托马索·康帕内拉	人名线（I29/I30）	person_line
+camus	ms	italic	37	1	0	1	pool_unjudged	W_work	《西西弗神话》缩写	著作名缩写（E2 L3）	work_line
+camus	rebel camus	phrase	9	1	0	1	new	W_work	《反抗者》	著作名（E2 L3）	work_line
+camus	sanitary squads	quoted	8	1	0	1	pool_unjudged	C_deferred		历史性组织名/引语，不裁为术语	deferred
+camus	absurd reasoning	quoted	5	1	0	1	pool_unjudged	B_check	荒诞推理	待核：加缪研究	verify
+camus	worth living	phrase	5	1	0	1	pool_unjudged	C_deferred		句子片段（Is life worth living?）	reject_fragment
+cancer	cancer cells	phrase	30	1	0	1	pool_unjudged	B_check	癌细胞	待核：肿瘤生物学通行	verify
+cancer	cancer research	phrase	14	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
+cancer	cancer stem	phrase	14	1	0	1	new	C_deferred		截断（cancer stem cell）	reject_trunc
+cancer	evolutionary history	phrase	9	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
+cancer	breast cancer	quoted	8	1	0	1	pool_unjudged	B_check	乳腺癌	待核：医学通行	verify
+cancer	cancer risk	phrase	7	1	0	1	new	B_check	癌症风险	待核：肿瘤生物学通行	verify
+cancer	important role	phrase	7	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
+cancer	cancer genome	person	6	1	0	1	pool_unjudged	B_check	癌症基因组	待核：肿瘤生物学通行	verify
+cancer	cancer progression	phrase	6	1	0	1	new	B_check	癌症进展	待核：肿瘤生物学通行	verify
+cancer	cancer types	phrase	6	1	0	1	new	B_check	癌症类型	待核：肿瘤生物学通行	verify
+cancer	cell death	phrase	6	1	0	1	new	B_check	细胞死亡	待核：生物学通行	verify
+cancer	disease classification	phrase	6	1	0	1	new	B_check	疾病分类	待核：医学哲学	verify
+cancer	cancer classification	phrase	5	1	0	1	new	B_check	癌症分类	待核：肿瘤生物学通行	verify
+cancer	cancer researchers	phrase	5	1	0	1	new	C_deferred		泛称	deferred
+cancer	challenges facing	phrase	5	1	0	1	pool_unjudged	C_deferred		片段	reject_fragment
+cancer	evolutionary perspective	phrase	5	1	0	1	pool_unjudged	C_deferred		泛搭配	deferred
+cancer	immune system	phrase	5	1	0	1	pool_unjudged	B_check	免疫系统	待核：生物学通行	verify
+cancer	life history	phrase	5	1	0	1	new	B_check	生活史	待核：生物学哲学	verify
+cancer	like cancer	phrase	5	1	0	1	new	C_deferred		片段	reject_fragment
+cancer	mutation theory	phrase	5	1	0	1	new	B_check	突变理论	待核：生物学哲学	verify
+cancer	spatial scales	phrase	5	1	0	1	new	C_deferred		泛搭配	deferred
+cancer	tissue organization	person	5	1	0	1	pool_unjudged	B_check	组织构成	待核：生物学哲学	verify

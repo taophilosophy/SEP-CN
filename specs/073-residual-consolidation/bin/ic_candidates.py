@@ -24,9 +24,39 @@ POOL = ROOT / "tasks" / "term-pool.json"
 CACHE = ROOT / "specs" / "008-terminology-campaign" / "results" / "harvest-cache"
 
 
-def load_tbx_keys() -> set[str]:
+def load_tbx_keys() -> dict[str, str]:
     text = TBX.read_text(encoding="utf-8")
-    return {k.casefold() for k in re.findall(r'<descrip type="key">(.*?)</descrip>', text)}
+    keys = re.findall(r'<descrip type="key">(.*?)</descrip>', text)
+    return {k.casefold(): k for k in keys}
+
+
+SINGULAR_S = {
+    "means", "series", "species", "politics", "ethics", "physics", "mathematics",
+    "metaphysics", "economics", "statistics", "dynamics", "genetics", "semantics",
+    "pragmatics", "aesthetics", "analysis", "basis", "crisis", "thesis", "hypothesis",
+    "status", "apparatus", "corpus", "genus", "consensus", "nexus", "praxis", "logos",
+    "ethos", "pathos", "cosmos", "telos", "polis", "campus", "virus", "focus", "locus",
+    "modus", "habitus",
+}
+
+
+def variants(k: str) -> set[str]:
+    """保守复数→单数变体；只用于候选侧，避免把单数形容词误并到复数名词。"""
+    if k in SINGULAR_S:
+        return set()
+    out: set[str] = set()
+    if k.endswith("ies") and len(k) > 3:
+        out.add(k[:-3] + "y")
+    if k.endswith("es") and len(k) > 2:
+        out.add(k[:-2])
+    if k.endswith("s") and not k.endswith("ss") and len(k) > 1:
+        out.add(k[:-1])
+    irregular = {"men": "man", "women": "woman", "children": "child", "people": "person"}
+    for plur, sing in irregular.items():
+        if k.endswith(" " + plur):
+            out.add(k[: -len(plur)] + sing)
+    out.discard(k)
+    return out
 
 
 def load_pool_status() -> dict[str, str]:
@@ -64,7 +94,7 @@ def main() -> int:
     for slug in slugs:
         files = cache_files(args.section, slug)
         if not files:
-            rows.append((slug, "", "", 0, 0, 0, 0, "no_cache", ""))
+            rows.append((slug, "", "", 0, 0, 0, 0, "no_cache", "", "", "", "", "", ""))
             stat["no_cache"] += 1
             continue
         agg: dict[str, dict] = {}
@@ -85,14 +115,22 @@ def main() -> int:
                 agg.setdefault(key, {"freq": 0, "files": 0, "supp": 0, "main": 0})["form"] = form
         for key, rec in agg.items():
             kf = key.casefold()
+            variant_of = ""
             if kf in registered:
                 state = "registered"
-            elif pool_status.get(kf, "") == "new":
-                state = "pool_unjudged"
-            elif pool_status.get(kf, "").startswith("rejected"):
-                state = "pool_rejected"
             else:
-                state = "new"
+                match = next((registered[v] for v in variants(kf) if v in registered), "")
+                if match:
+                    state = "registered_variant"
+                    variant_of = match
+                elif pool_status.get(kf, "") == "new":
+                    state = "pool_unjudged"
+                elif pool_status.get(kf, "").startswith("published"):
+                    state = "registered"
+                elif pool_status.get(kf, "").startswith("rejected"):
+                    state = "pool_rejected"
+                else:
+                    state = "new"
             stat[state] += 1
             rows.append(
                 (
@@ -104,6 +142,7 @@ def main() -> int:
                     rec["supp"],
                     rec["main"],
                     state,
+                    variant_of,
                     rec.get("form", key),
                     "",
                     "",
@@ -115,7 +154,7 @@ def main() -> int:
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8", newline="\n") as f:
-        f.write("slug\tkey\ttype\tfreq\tfiles\tfrom_supplement\tin_main\tstate\tform\tgrade\ttranslation\tbasis\texit\n")
+        f.write("slug\tkey\ttype\tfreq\tfiles\tfrom_supplement\tin_main\tstate\tvariant_of\tform\tgrade\ttranslation\tbasis\texit\n")
         for r in rows:
             f.write("\t".join(str(x) for x in r) + "\n")
     print(
