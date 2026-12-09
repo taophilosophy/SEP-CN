@@ -228,6 +228,15 @@ pagefind = true
   Rust 审计（31 HTML / 0 告警）全绿。
 - 壳仓：`zola check` 0 orphan；`metrics.py` budget=ok；G29 中文逐目录扫描 0 残留。
 
+### 性能分析（火焰图，2026-12-09）
+
+按用户指令对主题与部署分别做 CPU 采样（Chrome＋CDP Profiler，200 µs）并生成火焰图。
+结论：不是 JS 瓶颈；部署侧主要成本是 **CJK 字体分片**（单页 ~1.5 MB、18–25 个
+woff2 请求，字体换入引发重排）与 **GitHub Pages TTFB**（1.5–3.4 s）。滚动场景
+`LayoutDuration` 2.36 s、JS 仅 0.15 s；`toc.activate`（0.9%）、`updateTopState`
+（0.2%）属微热点。完整数据、读数与建议见
+`results/perf-2026-12-09.md` 与同目录 `*.svg`／`*.summary.json`。
+
 ## 残余与后续
 
 - 别名解析率 441/641（69%）；剩余 200 条 catalog 无对应条目，按 1.1 原则**不猜**，保留纯文本并在报告计数。若要提高，须回上游 contents.html 补别名或由人工逐条裁定（新任务）。
