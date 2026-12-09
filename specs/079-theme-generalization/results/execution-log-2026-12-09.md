@@ -93,6 +93,44 @@
 （`art, definition of`）或干脆未收录该别名。这类无法用可逆规则还原，
 按 1.1 原则交人工，不猜。
 
+## 别名逐条裁定（用户 2026-12-09：「逐条裁定目标，不计成本」）
+
+### 方法（可复算）
+
+对 200 条 catalog 与标题反查都判不出的别名，按以下顺序定案：
+
+1. **页面标题索引**（198 条）：扫描 `html/<slug>/index.html` 的 `<title>`，
+   去掉 ` (Stanford Encyclopedia of Philosophy)` 后缀，按 1.1 归一化
+   （小写、去撇号、只留字母数字）建索引。1,875 个页面、**0 同题冲突**，
+   因此命中唯一，可直接定案。
+   证据：`state/title-index.json`。
+2. **联网核查**（2 条）：
+   - `Croce's Aesthetics` → `croce-aesthetics`：SEP **已归档**的独立条目
+     （Winter 2023 版），本地 `html/` 未收录，故保留纯文本、不产生死链；
+   - `ethics, biomedical: privacy and medicine` → `privacy-health`
+     （页面标题 `Privacy in Health Care and Research`），上游 see 表未收录此行。
+
+### 落盘
+
+`baseline/alias-rulings.json`（schema `sep-cn-alias-rulings/1`，200 行）：
+每行 `see` / `slug` / `method` / `label`。`method` 取值
+`page-title`（机检可复算）或 `manual`（人工核查，附理由）。
+
+builder 的 `AliasIndex::load_rulings()` 将其作为**最高优先级**（在
+`href_text` 精确匹配与标题反查之前）；文件缺失时自动退回两级索引，行为不变。
+
+### 效果
+
+| 指标 | 裁定前 | 裁定后 |
+| ---- | ---- | ---- |
+| `aliases_found` | 441 | **638** |
+| `aliases_unresolved` | 200 | **3** |
+| 可点击别名（A 卷线上） | 128 | **131** |
+| 可点击别名（C 卷线上） | — | **149** |
+
+剩 3 条未解析：1 条为归档条目 `croce-aesthetics`（本地无页面，按契约留纯文本），
+2 条因目标在其他卷、按卷裁剪时不进入本卷侧栏（属正常行为，非缺陷）。
+
 ## 残余与后续
 
 - 别名解析率 441/641（69%）；剩余 200 条 catalog 无对应条目，按 1.1 原则**不猜**，保留纯文本并在报告计数。若要提高，须回上游 contents.html 补别名或由人工逐条裁定（新任务）。
