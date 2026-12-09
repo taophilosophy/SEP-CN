@@ -1,0 +1,11 @@
+slug	key	type	freq	grade	translation	basis	exit
+ceteris-paribus	exclusive cp-laws	phrase	35	A_direct	排他性 CP 定律	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；学界未见固定中译，CP 保留缩写	registered
+ceteris-paribus	disturbing factors	phrase	20	A_direct	干扰因素	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus	registered
+ceteris-paribus	normal conditions	phrase	20	A_direct	正常条件	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；候选池误标 person，按短语登记	registered
+ceteris-paribus	counterfactual suppositions	phrase	16	A_direct	反事实假设	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；候选池误标 person，按短语登记	registered
+ceteris-paribus	comparative cp-laws	phrase	14	A_direct	比较性 CP 定律	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；学界未见固定中译，CP 保留缩写	registered
+ceteris-paribus	stability theory	phrase	10	A_direct	稳定性理论	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus	registered
+ceteris-paribus	strict completion	phrase	9	A_direct	严格补全	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus	registered
+ceteris-paribus	normic laws	phrase	9	A_direct	常态定律	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；候选池误标 person，按短语登记；学界未见固定中译，通行直译	registered
+ceteris-paribus	special science laws	phrase	9	A_direct	特殊科学定律	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus	registered
+ceteris-paribus	best system	phrase	8	A_direct	最佳系统	学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；休谟主义“最佳系统分析”	registered

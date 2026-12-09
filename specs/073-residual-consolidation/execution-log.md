@@ -365,6 +365,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,326、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b9.tsv`、`tasks/manifests/2026-12-10-azc-b9.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B10 批（其他条件不变律 10 条）
+
+1. **写入**：exclusive cp-laws→排他性 CP 定律、comparative cp-laws→比较性 CP 定律、disturbing factors→干扰因素、counterfactual suppositions→反事实假设、normal conditions→正常条件、strict completion→严格补全、best system→最佳系统、normic laws→常态定律、special science laws→特殊科学定律、stability theory→稳定性理论；首见 ceteris-paribus；TBX 9,326→9,336，概念行累计 94 条。
+2. **译名凭证**：exclusive／comparative cp-laws 学界未见固定中译，CP 保留缩写并在依据注明；normic laws 通行直译“常态定律”；best system 参休谟主义“最佳系统分析”。
+3. **类型纠偏**：`normal conditions`／`counterfactual suppositions`／`normic laws` 候选池标 person，按短语登记。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,336、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b10.tsv`、`tasks/manifests/2026-12-10-azc-b10.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

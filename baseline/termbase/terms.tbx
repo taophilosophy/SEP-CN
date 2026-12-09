@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9326; keys_unique=9326; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9336; keys_unique=9336; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -12442,6 +12442,21 @@
         <langSec xml:lang="en"><termSec><term>bohmian mechanics</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>玻姆力学</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-27012a0f90a02271">
+        <descrip type="key">best system</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">以简单性与强度最优的系统化来刻画定律的进路</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">9334</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>best system</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>最佳系统</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-320857f02ab5fdb0">
         <descrip type="key">cake cutting</descrip>
         <descrip type="source">学界通行译法（公平分配文献比喻性术语）；凭证 2026-11-07</descrip>
@@ -22763,6 +22778,36 @@
         <langSec xml:lang="en"><termSec><term>chemical properties</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>化学性质</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-7e0eb3a8186b5f4e">
+        <descrip type="key">comparative cp-laws</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">要求前件未提及的变量保持不变的其他条件不变定律</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9329</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>comparative cp-laws</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>比较性 CP 定律</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-3529bdaf0d7a2591">
+        <descrip type="key">counterfactual suppositions</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">用于检验定律稳定性或不变性的反事实情境</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9331</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>counterfactual suppositions</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>反事实假设</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -28903,6 +28948,21 @@
         <descrip type="firstOccurrence">chaos</descrip>
         <langSec xml:lang="en"><termSec><term>dynamical system</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>动力系统</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-5258f54e4aaac134">
+        <descrip type="key">disturbing factors</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">影响定律适用、须排除或控制的外在因素</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">9330</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>disturbing factors</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>干扰因素</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e6670a7a41e60d76">
         <descrip type="key">E-language</descrip>
@@ -35476,6 +35536,21 @@
         <descrip type="firstOccurrence">chemistry</descrip>
         <langSec xml:lang="en"><termSec><term>electron density</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>电子密度</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-0768cb3c428f1de7">
+        <descrip type="key">exclusive cp-laws</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">要求定律前件未提及的因素均不出现的其他条件不变定律</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">9328</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>exclusive cp-laws</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>排他性 CP 定律</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
@@ -69168,6 +69243,36 @@
         <descrip type="firstOccurrence">jaina-philosophy</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>《逻辑导论注》</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-d6e3550404c1ddbf">
+        <descrip type="key">normal conditions</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">使定律得以正常适用的默认环境条件</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">N</descrip>
+        <descrip type="order">9332</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>normal conditions</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>正常条件</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-04386349981b4ccd">
+        <descrip type="key">normic laws</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">表达“多数情况下如何”而非严格全称的规律</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">N</descrip>
+        <descrip type="order">9335</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>normic laws</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>常态定律</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f9a42efce38899ca">
         <descrip type="key">obex gratiae</descrip>
         <descrip type="source">奥雷奥利救恩论术语，拉丁原词括注；凭证 2026-11-10</descrip>
@@ -100747,6 +100852,51 @@
         <descrip type="firstOccurrence">chemistry</descrip>
         <langSec xml:lang="en"><termSec><term>structural conception</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>结构观念</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-d032e773cc3debe6">
+        <descrip type="key">strict completion</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">把全部排除性条件明确写尽的补全形式</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9333</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>strict completion</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>严格补全</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-6c4f909246feeb2d">
+        <descrip type="key">special science laws</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">特殊科学（非基础物理）中的规律</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9336</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>special science laws</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>特殊科学定律</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-05d5a62230443cf2">
+        <descrip type="key">stability theory</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">以规律在反事实假设下的稳定性来区分定律的进路</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9337</descrip>
+        <descrip type="firstOccurrence">ceteris-paribus</descrip>
+        <langSec xml:lang="en"><termSec><term>stability theory</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>稳定性理论</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
