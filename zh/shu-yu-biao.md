@@ -1911,6 +1911,14 @@
 | color realism | color realism | 颜色实在论 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 | color eliminativism | color eliminativism | 颜色取消论 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 | color fictionalism | color fictionalism | 颜色虚构论 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color primitivism | color primitivism | 颜色原始主义 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color physicalism | color physicalism | 颜色物理主义 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color relationalism | color relationalism | 颜色关系主义 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color irrealism | color irrealism | 颜色非实在论 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color objectivism | color objectivism | 颜色客观主义 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color subjectivism | color subjectivism | 颜色主观主义 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color dispositionalism | color dispositionalism | 颜色倾向主义 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color perception | color perception | 颜色知觉 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8435,6 +8443,7 @@
 | second-order desires | second-order desires | 二阶欲望 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | semantic rules | semantic rules | 语义规则 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | social struggles | social struggles | 社会斗争 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| subjective qualities | subjective qualities | 主观性质 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9126,6 +9135,7 @@
 
 | universal test | universal test | 通用检验 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | ultimate source | ultimate source | 终极来源 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| unique hues | unique hues | 独特色相 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 ## V
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

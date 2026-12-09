@@ -413,6 +413,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,384、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b15.tsv`、`tasks/manifests/2026-12-10-azc-b15.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B16 批（颜色本体论立场 10 条）
+
+1. **写入**：color primitivism→颜色原始主义、color physicalism→颜色物理主义、color relationalism→颜色关系主义、color irrealism→颜色非实在论、color objectivism→颜色客观主义、color subjectivism→颜色主观主义、color dispositionalism→颜色倾向主义、unique hues→独特色相、subjective qualities→主观性质、color perception→颜色知觉；首见 color；TBX 9,384→9,394，概念行累计 154 条。
+2. **核证**：Tavily 检索“色彩原始主义”（色彩哲学中文资料）、颜色客观主义／主观主义中文用例（2026-12-10）；其余为颜色哲学通行直译。
+3. **类型纠偏**：各立场词候选池多标 person，统按立场短语登记（依据逐条注明）。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,394、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b16.tsv`、`tasks/manifests/2026-12-10-azc-b16.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

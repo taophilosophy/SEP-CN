@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9384; keys_unique=9384; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9394; keys_unique=9394; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -23037,6 +23037,126 @@
         <descrip type="firstOccurrence">color</descrip>
         <langSec xml:lang="en"><termSec><term>color fictionalism</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>颜色虚构论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-cd4b4d17221ffc63">
+        <descrip type="key">color primitivism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">把颜色视为不可还原的独特属性的立场</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9388</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color primitivism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色原始主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-95a4eedb78148e2e">
+        <descrip type="key">color physicalism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">认为颜色可还原为物理属性的立场</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9389</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color physicalism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色物理主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-45f2a97d88b3ffde">
+        <descrip type="key">color relationalism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">认为颜色是对象、观察者与环境之间关系的立场</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9390</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color relationalism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色关系主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-5e358f764c1b1634">
+        <descrip type="key">color irrealism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">否认颜色具有客观实在性的立场</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9391</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color irrealism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色非实在论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-8f4b9ef63aa3c384">
+        <descrip type="key">color objectivism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">认为颜色独立于观察者而客观存在的立场</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9392</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color objectivism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色客观主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-d12153fa209d1a05">
+        <descrip type="key">color subjectivism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">认为颜色依赖于观察者经验的立场</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9393</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color subjectivism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色主观主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-35c0c10fd2381c6a">
+        <descrip type="key">color dispositionalism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">认为颜色是对象在观察条件下引发特定经验的倾向的立场</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9394</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color dispositionalism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色倾向主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-6ece16e8d6934d3d">
+        <descrip type="key">color perception</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">对物体表面颜色的知觉</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9397</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>color perception</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>颜色知觉</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -101583,6 +101703,21 @@
         <langSec xml:lang="en"><termSec><term>social struggles</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>社会斗争</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-4aa4c543502b3da6">
+        <descrip type="key">subjective qualities</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">经验中呈现的、不可进一步分析的性质</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9396</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>subjective qualities</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>主观性质</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
         <descrip type="source">triangular norm 通行译法；凭证 2026-11-09</descrip>
@@ -109878,6 +110013,21 @@
         <descrip type="firstOccurrence">compatibilism</descrip>
         <langSec xml:lang="en"><termSec><term>ultimate source</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>终极来源</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-bb2bc98b95b401a2">
+        <descrip type="key">unique hues</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">不能由其他色相混合而成的四种基本色相</descrip>
+        <descrip type="source">学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">U</descrip>
+        <descrip type="order">9395</descrip>
+        <descrip type="firstOccurrence">color</descrip>
+        <langSec xml:lang="en"><termSec><term>unique hues</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>独特色相</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-153f85f898b48ef3">
         <descrip type="key">Vādanyāya</descrip>
