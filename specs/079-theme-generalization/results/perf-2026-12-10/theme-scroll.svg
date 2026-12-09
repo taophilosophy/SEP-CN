@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128"><rect width="100%" height="100%" fill="#1b1b1f"/><g><rect x="0.00" y="0" width="1200.00" height="15" fill="hsl(23 55% 45%)"><title>(root)
+self 0.00% · subtree 100.00%</title></rect></g><g><rect x="0.00" y="16" width="49.49" height="15" fill="hsl(61 55% 53%)"><title>(program)
+self 4.12% · subtree 4.12%</title></rect></g><g><rect x="49.49" y="16" width="1141.57" height="15" fill="hsl(165 55% 53%)"><title>(idle)
+self 95.13% · subtree 95.13%</title></rect></g><g><rect x="1191.06" y="16" width="0.40" height="15" fill="hsl(286 55% 53%)"><title>(anonymous) @ theme-init.js:1
+self 0.00% · subtree 0.03%</title></rect></g><g><rect x="1191.06" y="32" width="0.40" height="15" fill="hsl(288 55% 61%)"><title>(anonymous) @ theme-init.js:3
+self 0.03% · subtree 0.03%</title></rect></g><g><rect x="1191.46" y="16" width="0.81" height="15" fill="hsl(250 55% 53%)"><title>(anonymous) @ a11y.js:1
+self 0.07% · subtree 0.07%</title></rect></g><g><rect x="1192.27" y="16" width="0.48" height="15" fill="hsl(199 55% 53%)"><title>(anonymous) @ nav.js:1
+self 0.00% · subtree 0.04%</title></rect></g><g><rect x="1192.27" y="32" width="0.38" height="15" fill="hsl(90 55% 61%)"><title>querySelectorAll
+self 0.03% · subtree 0.03%</title></rect></g><g><rect x="1192.64" y="32" width="0.30" height="15" fill="hsl(5 55% 61%)"><title>markCurrent @ nav.js:197
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1192.75" y="16" width="0.71" height="15" fill="hsl(50 55% 53%)"><title>(anonymous) @ toc.js:1
+self 0.05% · subtree 0.06%</title></rect></g><g><rect x="1192.75" y="32" width="0.30" height="15" fill="hsl(264 55% 61%)"><title>update @ toc.js:51
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1193.46" y="16" width="0.30" height="15" fill="hsl(234 55% 53%)"><title>(anonymous) @ search.js:1
+self 0.00% · subtree 0.01%</title></rect></g><g><rect x="1193.46" y="32" width="0.30" height="15" fill="hsl(305 55% 61%)"><title>setDetailed @ search.js:44
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1193.56" y="16" width="0.33" height="15" fill="hsl(211 55% 53%)"><title>(anonymous) @ footnotes.js:89
+self 0.00% · subtree 0.03%</title></rect></g><g><rect x="1193.56" y="32" width="0.33" height="15" fill="hsl(53 55% 61%)"><title>k @ littlefoot.js:1
+self 0.00% · subtree 0.03%</title></rect></g><g><rect x="1193.56" y="48" width="0.33" height="15" fill="hsl(24 55% 45%)"><title>N @ littlefoot.js:1
+self 0.00% · subtree 0.03%</title></rect></g><g><rect x="1193.56" y="64" width="0.30" height="15" fill="hsl(38 55% 53%)"><title>(anonymous) @ littlefoot.js:1
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1193.69" y="64" width="0.30" height="15" fill="hsl(38 55% 53%)"><title>(anonymous) @ littlefoot.js:1
+self 0.00% · subtree 0.02%</title></rect></g><g><rect x="1193.69" y="80" width="0.30" height="15" fill="hsl(30 55% 61%)"><title>T @ littlefoot.js:1
+self 0.02% · subtree 0.02%</title></rect></g><g><rect x="1193.89" y="16" width="0.54" height="15" fill="hsl(263 55% 53%)"><title>(garbage collector)
+self 0.04% · subtree 0.04%</title></rect></g><g><rect x="1194.43" y="16" width="0.30" height="15" fill="hsl(92 55% 53%)"><title>(anonymous)
+self 0.00% · subtree 0.02%</title></rect></g><g><rect x="1194.43" y="32" width="0.30" height="15" fill="hsl(92 55% 61%)"><title>(anonymous)
+self 0.01% · subtree 0.02%</title></rect></g><g><rect x="1194.43" y="48" width="0.30" height="15" fill="hsl(306 55% 45%)"><title>isProbablyReaderable
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1194.43" y="64" width="0.30" height="15" fill="hsl(92 55% 53%)"><title>(anonymous)
+self 0.00% · subtree 0.01%</title></rect></g><g><rect x="1194.43" y="80" width="0.30" height="15" fill="hsl(38 55% 61%)"><title>isNodeVisible
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1194.63" y="16" width="0.34" height="15" fill="hsl(92 55% 53%)"><title>(anonymous)
+self 0.01% · subtree 0.03%</title></rect></g><g><rect x="1194.63" y="32" width="0.30" height="15" fill="hsl(105 55% 61%)"><title>evaluate
+self 0.01% · subtree 0.02%</title></rect></g><g><rect x="1194.63" y="48" width="0.30" height="15" fill="hsl(92 55% 45%)"><title>(anonymous)
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1194.63" y="64" width="0.30" height="15" fill="hsl(332 55% 53%)"><title>scrollBy
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1194.97" y="16" width="2.73" height="15" fill="hsl(18 55% 53%)"><title>(anonymous) @ toc.js:83
+self 0.01% · subtree 0.23%</title></rect></g><g><rect x="1194.97" y="32" width="2.56" height="15" fill="hsl(264 55% 61%)"><title>update @ toc.js:51
+self 0.08% · subtree 0.21%</title></rect></g><g><rect x="1194.97" y="48" width="0.48" height="15" fill="hsl(288 55% 45%)"><title>(anonymous) @ toc.js:56
+self 0.02% · subtree 0.04%</title></rect></g><g><rect x="1194.97" y="64" width="0.30" height="15" fill="hsl(278 55% 53%)"><title>absoluteTop @ toc.js:30
+self 0.02% · subtree 0.02%</title></rect></g><g><rect x="1195.44" y="48" width="1.09" height="15" fill="hsl(352 55% 45%)"><title>activate @ toc.js:35
+self 0.09% · subtree 0.09%</title></rect></g><g><rect x="1197.69" y="16" width="1.99" height="15" fill="hsl(32 55% 53%)"><title>updateTopState @ theme.js:54
+self 0.17% · subtree 0.17%</title></rect></g><g><rect x="1199.69" y="16" width="0.31" height="15" fill="hsl(92 55% 53%)"><title>(anonymous)
+self 0.00% · subtree 0.03%</title></rect></g><g><rect x="1199.69" y="32" width="0.31" height="15" fill="hsl(27 55% 61%)"><title>_jsonValueNoThrow
+self 0.01% · subtree 0.03%</title></rect></g><g><rect x="1199.69" y="48" width="0.30" height="15" fill="hsl(321 55% 45%)"><title>jsonValue
+self 0.00% · subtree 0.02%</title></rect></g><g><rect x="1199.69" y="64" width="0.30" height="15" fill="hsl(173 55% 53%)"><title>serializeAsCallArgument
+self 0.00% · subtree 0.02%</title></rect></g><g><rect x="1199.69" y="80" width="0.30" height="15" fill="hsl(8 55% 61%)"><title>serialize
+self 0.00% · subtree 0.02%</title></rect></g><g><rect x="1199.69" y="96" width="0.30" height="15" fill="hsl(306 55% 45%)"><title>innerSerialize
+self 0.01% · subtree 0.02%</title></rect></g><g><rect x="1199.69" y="112" width="0.30" height="15" fill="hsl(262 55% 53%)"><title>isError
+self 0.01% · subtree 0.01%</title></rect></g></svg>

@@ -1,0 +1,69 @@
+{
+ "url": "http://127.0.0.1:4173/demo/entry/",
+ "mode": "idle",
+ "samples": 8675,
+ "totalMs": 6495.1,
+ "nav": {
+  "ttfbMs": 4,
+  "dclMs": 351,
+  "loadMs": 518
+ },
+ "nodes": 371,
+ "resources": {
+  "js": 63282,
+  "css": 218557,
+  "img": 706,
+  "font": 970288,
+  "other": 3368
+ },
+ "metrics": {
+  "TaskDuration": 0.42,
+  "LayoutDuration": 0.27,
+  "LayoutCount": 8,
+  "RecalcStyleDuration": 0.02,
+  "ScriptDuration": 0.03,
+  "JSHeapUsedSize": 1
+ },
+ "topSelf": [
+  {
+   "label": "(idle)",
+   "selfPct": 93.47
+  },
+  {
+   "label": "(program)",
+   "selfPct": 6.15
+  },
+  {
+   "label": "(anonymous) @ nav.js:1",
+   "selfPct": 0.12
+  },
+  {
+   "label": "(garbage collector)",
+   "selfPct": 0.08
+  },
+  {
+   "label": "(anonymous) @ theme-init.js:3",
+   "selfPct": 0.08
+  },
+  {
+   "label": "(anonymous) @ theme.js:1",
+   "selfPct": 0.06
+  },
+  {
+   "label": "isProbablyReaderable",
+   "selfPct": 0.01
+  },
+  {
+   "label": "isNodeVisible",
+   "selfPct": 0.01
+  },
+  {
+   "label": "initialize",
+   "selfPct": 0.01
+  },
+  {
+   "label": "(anonymous)",
+   "selfPct": 0.01
+  }
+ ]
+}
