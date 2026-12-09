@@ -72,5 +72,21 @@
     "第二批写入 conventional justice→习俗正义、immoralism→非道德主义；TBX 9,245→9,247，概念行 5 条",
     "第三批写入 10 条医学／生物学术语；TBX 9,247→9,257，概念行 15 条；仅剩 B_check 3（superior man／real ruler／absurd reasoning）"
   ],
-  "next": "B_check 3 条（superior man／real ruler／absurd reasoning）核证；C_deferred 13 条留池；I-c 余 166 件；写前重钉 terms SHA 8a170ae8"
+  "next": "I-c 余 166 件按 freq≥10 优先分批（1,425 条）；每批 20–30 件，先分流 person/work，再 B_check/A；freq 5–9 的 3,759 条留池复评；pilot 5 件已写 15 条",
+  "full_c": {
+    "slugs": 171,
+    "candidates": 443635,
+    "states": {
+      "new": 384392,
+      "pool_unjudged": 46136,
+      "registered": 9320,
+      "registered_variant": 1772,
+      "pool_rejected": 2015
+    },
+    "freq_ge_5_new_unjudged": 5184,
+    "freq_ge_10_new_unjudged": 1425,
+    "freq_ge_20_new_unjudged": 314,
+    "summary": "results/az/c/candidates-summary.tsv",
+    "raw": "state/az-c-all-candidates.tsv（本地，不入库）"
+  }
 }
