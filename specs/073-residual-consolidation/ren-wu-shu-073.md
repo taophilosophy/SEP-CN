@@ -1,7 +1,8 @@
 # 073 任务书：070 剩余与 071 合并收口
 
 - 出单：2026-12-04（用户指令）
-- 状态：**任务书 rev 2（2026-12-04）；原 074 并入 I 组、原 075 并入 H 组，两号销号；只出卡、基线、补遗分析，不执行**。执行按组、按批另行批准；写库、删 Python、改 CI、改结构均属破坏性或高影响动作，须先干跑再执行。
+- 状态：**任务书 rev 3（2026-12-10）；原 074 并入 I 组、原 075 并入 H 组，两号销号；只出卡、基线、补遗分析，不执行**。执行按组、按批另行批准；写库、删 Python、改 CI、改结构均属破坏性或高影响动作，须先干跑再执行。
+- rev 3（2026-12-10 用户裁定）：① **删除口径改为“替换确认即删”**——每件 Python 的 Rust 替换件先经 **A0.0 以当前 Python 全量复核**，再通过该件验收（parity 全等／测试等价／CI 同面实跑绿），方可在同批 `git rm`；仍有 Python 消费者的，随该消费者迁移完成即删并登记依赖；不得引用移植时的旧 parity 报告；不再积压到 A3.2 批量删除。A3.2 收窄为退役项、Tier C、uv 链路与终验。② 计数口径补齐：A0.0、A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门入册，A 组 36→39，合计 108→114（与 `tasks.md` 实测一致）。本次只改卡，不执行。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
 - 外交付：原 074 的 27 波／W2／W4／T052 见 `i-az-sweep.md` 与 I 组；原 075 的 484 条分诊证据见 `bin/p11_triage.py` 与 `results/p11-*`；H 组承接其 B1–B3。
@@ -31,7 +32,7 @@
 
 | 组 | 名称 | 任务 | 依赖 |
 | ---- | ---- | ---- | ---- |
-| A | 必要前提与 I 组交付门 | A0–A5 | 无；A0 是 I 组硬门 |
+| A | 必要前提与 I 组交付门 | A0.0–A5 | 无；A0 是 I 组硬门；A0.0 是对件删除前置 |
 | B | 069 TBX 收口 | B1–B5 | A2.7、A5.6 可并行；写 TBX 单线程 |
 | C | 064 残项 | C1–C3 | A2.6、A3.4 |
 | D | 关系处置 | D1–D7 | A1.1–A1.4、A2.7 |
@@ -43,6 +44,20 @@
 | Z | 收尾：全量复核与结束补遗 | Z1–Z8 | A–I 全部、I 回传 |
 
 ## 1 A 组：必要前提与 I 组交付门
+
+### 073-A0.0 存量 Python 替换差异复核（删除前置；A 组第一项）
+
+- **状态**：待执行（2026-12-10 用户指令新增）。不占源任务号，单列计数。
+- **目标**：凡“Rust 替换件已存在、Python 原件仍在”的件，逐件以**当前工作树 Python** 为 oracle 重跑差异复核；Python 在移植后可能继续改动，移植时的 parity 报告只能作线索，不能作删除依据。
+- **任务**：
+  1. 建全量清单：`git ls-files '*.py'` ∩ 替换台账（`tool-inventory.json`、A2／B1 parity 记录），分三类：已替换未删（本件对象）／无替换件（留 A3.2 或留项）／豁免（`create-pdf.yml` 的 PDF 链按 ADR-0107 §5 保留，不在删除面）。
+  2. 逐件复核**当前** Python 与 Rust 的差异：Python 当前 SHA-256 对移植基线 SHA；重跑该件既定 parity（逐字节／逐字段／语义），禁抽样、禁引用旧报告；Python 自移植后的任何改动均登记为差异并回源解释。
+  3. 消费者核查：每件列出 Python 侧残余消费者（测试、脚本、CI、文档命令）；仍有消费者的，删除随该消费者迁移完成，登记依赖；无消费者的，方可进入对件删除。
+  4. 差异处置三选一并留证：Rust 跟随修正（修后重跑）／Python 改动无效（回退或登记）／判不了则挂起，该件不得删除。
+  5. 产出 `results/a0-0-python-rust-diff.tsv`＋`results/a0-0-report.md`：逐件列路径、Python 当前 SHA、移植基线 SHA、差异、当前 parity 结果、消费者、删除时点结论、日期。
+- **验收**：“已替换未删”件 0 未复核；每件有当前 parity 证据与差异结论；每件有消费者清单与删除时点结论；未复核件不得进入“替换确认即删”流程；清单与 `git ls-files '*.py'` 可对账；不把旧 parity 报告当当前证据。
+- **证据**：`results/a0-0-*`、`git ls-files` 前后、逐件 parity 输出。
+- **依赖**：无（A 组开工先做本件）；其结论是对件删除的唯一放行依据；不阻塞 I 组（A0）与不涉及删除的只读工作。输出是 A2／A3.1／B3 对件删除的前置。
 
 ### 073-A0 I 组开工门（交付门）
 
@@ -59,6 +74,22 @@
 - **验收**：`results/handoff-gate-074.md` 逐条列“条件／命令／输出／结论／日期”；7 条全绿；用户签“可开工”。
 - **证据**：上述文件＋命令输出＋SHA-256＋签注。
 - **注意**：A0 不要求 T041 已删 Python；只要求 I 组使用的命令已由 Rust 承担。若 Python 仍在，I 组不得调用 Python 入口，只能把它当 oracle 对照并留痕。
+
+### 073-A0b 壳站 CI 全绿（2026-12-08 用户指令新增）
+
+- **状态**：完成（2026-12-08）；证据 `results/shell-ci-anchor-fix.md`。不占源任务号，单列计数。
+- **目标**：壳仓 `quality` 与“站点部署”两条红工作流全绿；修法只落壳仓构建层，`en/` 与 `html/` 零改动。
+- **任务**：① builder 单测 hermetic 化（不依赖调用方 cwd 的 `../docs`）；② 站点转换层继承上游标题 id（上游短 id／旧式 `<a name>`），与按标题文字重算的 slug 并行；③ 上游自身死锚（`recursive-functions#1.6`）走壳仓显式豁免＋勘误表登记。
+- **验收**：builder 27＋6 测试绿（移走 `docs` 软链亦绿）；`bun run build` 成功；`bun run check` 三关全过（`linkcheck broken=0 ignored=1`）；`test:quality` 9/9。
+- **证据**：`results/shell-ci-anchor-fix.md`、壳仓工作流运行记录。
+
+### 073-A0c 部署触发链改造（2026-12-09 用户指令新增）
+
+- **状态**：完成（2026-12-09）；证据 `results/trigger-chain-test.md`。不占源任务号，单列计数。
+- **目标**：上游主题仓／内容仓任一变动可被发现并构建部署；用户裁定只靠定时轮询、不引跨仓 token。
+- **任务**：低频 cron 开窗（`17 0,6,12,18`）＋窗口内每 5 分钟 `ls-remote` 轮询；`sync` 独立并发组；子模块指针留 `main`；push 与手动两档保留。
+- **验收**：push 档 CI 连跑两次全绿；手动同步档两次全绿；本地窗口实测抓到双指针变化；探针清理。
+- **证据**：`results/trigger-chain-test.md`、壳仓 `deploy.yml` diff、运行记录。
 
 ### 073-A1 071 W0 前置（源 071-T001–T010）
 
@@ -91,14 +122,17 @@
 | ID | 源 | 任务 | 验收 |
 | ---- | ---- | ---- | ---- |
 | A2.1 | T039 | 共享库四 partial：`axis_lib`／`common`／`naming_lib`／`register_lib`；调用方全切 Rust；仅测试消费的 API 列清单 | 无 Python import；两库 partial 关闭或转“仅测试 API 待删”；`cargo test` 绿 |
-| A2.2 | T031 | `fetch`／`fetch_all` partial 收口；apply-add 实跑验收；drift `--assembly`；删对应 Python；notes 按 en 折叠：只登记 `files[].kind = "notes"`，不建独立任务／`SUMMARY`／`mu-lu-s` 行 | 最新快照四方重建与钉存全等；G1–G5；`git ls-files` 对应文件删除；无独立 notes 条目 |
-| A2.3 | T032 | 转换链残项：`baseline/entries.json` 更新；删 Python；notes 并入主词条 `## Notes（原文脚注）`（中文 `## 脚注`），不产独立 notes 文件 | 全库 1,873＋545 全等（第四次全库已有基线）；entries 更新可复算；无 Python 调用；`en/`／`zh/` 无独立 notes 文件 |
-| A2.4 | T033 | 辅助链残项：确认 divergence／patch pool／roundtrip 全迁；删 Python | 逐项 parity 报告；`git ls-files` 对应文件删除 |
+| A2.2 | T031 | `fetch`／`fetch_all` partial 收口；apply-add 实跑验收；drift `--assembly`；A0.0 复核通过后对件即删；notes 按 en 折叠：只登记 `files[].kind = "notes"`，不建独立任务／`SUMMARY`／`mu-lu-s` 行 | 最新快照四方重建与钉存全等；G1–G5；A0.0 该件结论＋本件验收全等即 `git rm`（rev 3）；无独立 notes 条目 |
+| A2.2b | 2026-12-10 新增 | 1.1 lint 门：`apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响 `en/` 件后，跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121／0122） | 受影响件 0 issue；本地链接无缺失或逐条入报告；门可红可绿；不改 `en/` 正文 |
+| A2.3 | T032 | 转换链残项：`baseline/entries.json` 更新；A0.0 复核通过后对件即删；notes 并入主词条 `## Notes（原文脚注）`（中文 `## 脚注`），不产独立 notes 文件 | 全库 1,873＋545 全等（第四次全库已有基线）；entries 更新可复算；无 Python 调用；A0.0 该件结论＋验收全等即删（rev 3）；`en/`／`zh/` 无独立 notes 文件 |
+| A2.3b | 2026-12-10 新增 | 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接；golden 覆盖 MD004／MD022／MD049／MD060 与相对／绝对／归档链接；锚点判据与壳仓 `anchor_key` 同口径（剥标签／实体、只留 ASCII 字母数字小写、顺序游标）；`notes.html#note-N` 按 §6.1 折叠后目标落在主词条 notes 节 | 216 处／52 件裸尖括号（`results/en-md-purity-violations.tsv`）清零或逐条登记；13 处跨页标题锚点与 60 处 notes 锚点判据不误报；golden 全绿 |
+| A2.4 | T033 | 辅助链残项：确认 divergence／patch pool／roundtrip 全迁；A0.0 复核通过后对件即删 | 逐项 parity 报告；A0.0 该件结论＋验收全等即 `git rm`（rev 3） |
 | A2.5 | T034 | `task_ops` 残项：create 覆盖 flags、find_zh_doc 三级、term `--docs` 定点、错误码映射；notes 变更随主词条重译，补充材料随主任务 `scope_files` 交割 | `task_plan` 决策逐条一致；二次序列化字节一致；错误码与 Python 对齐；notes 不新建任务 |
+| A2.5b | 2026-12-10 新增 | 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint＋本地链接检查，缺失目标入报告（ADR-0121／0122） | 三条命令各有用例；报告含缺失目标；门可红可绿 |
 | A2.6 | T035 | `check_all` 9→25 编排：每门带必要参数；`sep check --all` 覆盖 25 门 | `total:25`；与 `--list-gates` 键集合一致；红项可归因 |
 | A2.7 | T036 | `term_harvest` 五路提取引擎＋缓存；`termhood_ok` 守卫保持；`mandatory_backfill` 依赖的 `check terms --docs` 定点先迁 | ≥3 件试金石；全库抽取 parity；I 组可调用；`mandatory_backfill` 解除阻塞或标留项 |
 | A2.8 | T037 | 术语在线四件：`termonline_token`／`tl_crawler`／`tl_browser_batch`／`tl_jwt_crawl`；ADR-0113 留项 | 不新增 DPAPI 依赖；恢复有效会话后三条查询试金石；未恢复则保持留项，不计完成 |
-| A2.9 | T038 | `mandatory_backfill`、`indep_review` 等生成器／运维残项；retire 项按清单删除 | 幂等＋产物字节全等；retire 项删除；`rules/05/tools.md` 同步 |
+| A2.9 | T038 | `mandatory_backfill`、`indep_review` 等生成器／运维残项；retire 项清单交 A3.2 统一退役 | 幂等＋产物字节全等；retire 清单完整移交 A3.2；`rules/05/tools.md` 同步 |
 
 - **依赖**：A2.1→A2.2／A2.5；A2.7 是 A0 硬条件；A2.9 等 A2.7 的 `--docs`。
 - **证据**：`results/a2-*`、逐件 parity、`git ls-files` 前后、`cargo test`。
@@ -113,14 +147,14 @@
 | ID | 源 | 任务 | 验收 |
 | ---- | ---- | ---- | ---- |
 | A3.0 | T068 | 伞任务：Tier A＋B 本地长期脚本全 Rust；`rules/05/tools.md` 同步；文档无 `python tools/` | Tier A＋B Python 计数 0；登记表与 `sep` 命令一一对应；T041 后复核 |
-| A3.1 | T040 | 测试迁移：77 个 `tools/tests/test_*.py`＋2 个 golden runner 迁 `cargo test`／`sep golden`；逐文件对拍 | `cargo test` 全绿且总数不低于 309＋迁移新增；`sep golden --all` 31/31；无 Python 测试门 |
-| A3.2 | T041 | 删除与退役：13 retire（含 `tools/__init__.py`）＋85 ported＋9 partial（迁完后）＋81 测试＋6 个 T056 Tier C＋`pyproject.toml`／`uv.lock`／`uv-shadow.yml` | `git ls-files 'tools/*.py'` 为空；`uv` 链路删除；删除前逐批 `git rm`，禁 `git add -f` |
+| A3.1 | T040 | 测试迁移：77 个 `tools/tests/test_*.py`＋2 个 golden runner 迁 `cargo test`／`sep golden`；以当前 Python 测试为 oracle 逐文件对拍，迁一件、验一件、删一件（A0.0 同规） | 每个 Python 测试文件删除前有当前对拍等价证据；`cargo test` 全绿且总数不低于 309＋迁移新增；`sep golden --all` 31/31；无 Python 测试门 |
+| A3.2 | T041 | 残项收口与终验：13 retire（含 `tools/__init__.py`）＋6 个 T056 Tier C＋`pyproject.toml`／`uv.lock`／`uv-shadow.yml` 链路；核对 A2／A3.1 是否已按“A0.0 复核＋替换确认即删”删净（85 ported／9 partial／81 测试不在本任务重复删除） | `git ls-files 'tools/*.py'` 为空；`uv` 链路删除；未删净件逐件列原因；删除用 `git rm`，禁 `git add -f` |
 | A3.3 | T042 | 零 Python 门禁：`sep check`／`fetch`／`audit`／`termbase` 覆盖全部原命令；CI 绿 | `git ls-files 'tools/*.py'` 为空；`sep --help` 覆盖登记表；CI 实际运行绿 |
 | A3.4 | T055／T069 | CI 收口：移除 `unittest` 门；CodeQL 去 `python` 语言；白名单外无 `setup-python`／`python tools/`／内联 Python；红项演练 | 25 门全 `sep`；工作流 grep 0；红→绿演练日志；CI 时长 ≤ 基线＋20% |
 
 - **依赖**：A3.1→A3.2→A3.3；A3.4 等 A3.1（unittest 门最后移除）；`create-pdf.yml` 按 2026-12-03 裁定豁免。
 - **证据**：`results/a3-*`、`git ls-files`、CI 运行记录、红项演练日志。
-- **注意**：先补后删（ADR-0107）；A3.2 删除前必须 A2 全部可迁项完成，T037 留项单独列明。
+- **注意**：先补后删（ADR-0107）不变；删的时点按 2026-12-10 用户裁定改为“A0.0 复核＋替换确认即删”——每件 Python 先经 A0.0 以当前 Python 重跑差异复核，再由该件 Rust 替换通过本件验收（parity 全等／测试等价／CI 同面实跑绿）后同批 `git rm`，不再归拢 A3.2；仍有 Python 消费者的，随该消费者迁移完成即删并登记依赖；T037 留项单独列明。禁在替换未验收或 A0.0 未复核前删除，禁为清零降判据。
 
 ### 073-A4 Rust 工程治理残项（源 070-T064–T067）
 
@@ -167,7 +201,7 @@
 - **任务**：按 069 T022–T029 执行；重点 T028（G9 按 extract 语义对账放行后的 render parity）。
 - **验收**：`sep termbase render --check` 字节一致；二次 render 空 diff；生成头正确；`check-md` 绿；WP 验收签字。
 - **证据**：`results/b1-*`、render diff、`sep termbase check --idempotent`。
-- **依赖**：A2.1（termbase 共享库）；删除 Python 可并入 A3.2。
+- **依赖**：A2.1（termbase 共享库）；B1 的 Python 版已于 2026-12-05 删除（证据 `results/b1-baseline-2026-12-05.md`），不在 A0.0 删除面；后续 B3 涉及的新件按 A0.0 规则。
 
 ### 073-B2 069 WP-04（源 070-T023，069 T031–T037）
 
@@ -185,7 +219,7 @@
 - **任务**：按 069 T041–T045 执行；切换前三次 parity；回退演练必须真跑；文档同步 `rules/` 与 `specs/`。
 - **验收**：10 项逐项勾选；三次 parity 记录；回退演练成功；文档同步；WP 验收。
 - **证据**：`results/b3-*`、parity 记录、回退日志。
-- **依赖**：B2；A3.2（删 Python 前完成 parity）。
+- **依赖**：B2；对件删除随 A0.0 复核＋切换 parity 确认即删；A3.2 终验前完成 parity。
 
 ### 073-B4 069 WP-07（源 070-T025，069 T081–T105）
 
@@ -583,7 +617,10 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 
 | 组 | 执行单元 | 说明 |
 | ---- | ----: | ---- |
-| A | 36 | A0 1＋A1 10＋A2 9＋A3 5＋A4 4＋A5 7 |
+| A | 39 | A0 1＋A1 10＋A2 12（含 A2.2b／A2.3b／A2.5b 三 lint 门）＋A3 5＋A4 4＋A5 7 |
+| A0.0 | 1 | 存量 Python 替换差异复核（2026-12-10 用户指令；单列，不计入 A 组 39） |
+| A0b | 1 | 壳站 CI 全绿（2026-12-08 用户指令；单列，不计入 A 组 39） |
+| A0c | 1 | 部署触发链改造（2026-12-09 用户指令；单列，不计入 A 组 39） |
 | B | 5 | B1–B5 |
 | C | 3 | C1–C3 |
 | D | 7 | D1–D7 |
@@ -593,15 +630,16 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 | H | 4 | H1–H4（H0 已完成，不计） |
 | I | 35 | I0＋27 波＋I28＋I29–I33＋I34 |
 | Z | 8 | Z1–Z8 |
-| **合计** | **108** | 含新增 A0／A1.10／E5／H4／Z7；T068 为伞任务，与 A2／A3 重叠计数 |
+| **合计** | **114** | 108＋A0.0＋A0b＋A0c＋三 lint 门；T068 为伞任务，与 A2／A3 重叠计数 |
 
-- 源任务映射：070 未完成 30 项＋071 未完成 36 项＋原 074 35 单元＋原 075 3 批次＝104 项；另设 A0／A1.10／E5／H4／Z7 等收口单元，合计 108（T068 伞任务只计一次）。
-- 批次：A 组按 A1→A2→A5→A3→A4 分 5 批；B 组 5 批；C／D／E／F／G／H 各按任务分批；I 组按 8 批（P0＋6 大节＋8 中节＋8 小节＋W2＋W4＋回传）；Z 组 1 批＋Z7 复算 1 批。具体批次在 `plan.md`。
-- 检查点：A0、A2.7、A3.2、A5.7、B1／B3／B5、D7、E5、F3、G2、H4、I34、Z3、Z7。
+- 源任务映射：070 未完成 30 项＋071 未完成 36 项＋原 074 35 单元＋原 075 3 批次＝104 项；另设 A0／A1.10／E5／H4／Z7 等收口单元，合计 108；再计入 A0.0／A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门，合计 114（T068 伞任务只计一次）。
+- 批次：A 组按 A0.0→A1→A2→A5→A3→A4 分 6 批（A0.0 为删除前置）；B 组 5 批；C／D／E／F／G／H 各按任务分批；I 组按 8 批（P0＋6 大节＋8 中节＋8 小节＋W2＋W4＋回传）；Z 组 1 批＋Z7 复算 1 批。具体批次在 `plan.md`。A3.2 只作残项收口与终验，不再承担批量删除。
+- 检查点：A0.0、A0、A2.7、A3.2、A5.7、B1／B3／B5、D7、E5、F3、G2、H4、I34、Z3、Z7。
 
 ## 12 变更控制
 
 - 本任务书修订须经用户批准；任务号、验收判据、批次、留项的任何变更记入 `tasks.md` 头注与 `execution-log.md`。
 - 新增标准、放宽依赖白名单、删除工作流、改变结构、删除 Python、写 TBX 均属不可逆或高影响动作，须先出 ADR／任务书修订，再执行。
+- 2026-12-10 裁定：对件删除按“A0.0 复核＋替换确认即删”执行，属 rev 3 已批口径，不再逐件另立批次；退役项与 uv 链路仍归 A3.2 统一收口。
 - 执行中发现范围扩大、验收不可达或与既有规则冲突，立即停手，向用户提问并按 §11／§12 登记裁定，不得自行降级验收。
 - 本任务书不替代 073 `spec.md`／`plan.md`／`tasks.md`；冲突时以用户最新裁定为准，其次本任务书，其次 `spec.md`。

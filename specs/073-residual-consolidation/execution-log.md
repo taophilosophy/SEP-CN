@@ -499,10 +499,21 @@
 7. **未写与待裁**：六片共 11 条 `verify` 未写（mapping account、group intentions、absolute explanation、complete explanation、structural counterfactuals、causal relata、métissage、container view、tuistic preferences、borderline contradictions 等）；并键申请约 20 组、疑似撞形 10 余组、工作行 16 条、`conscientia` 与 `woodin cardinals` 待裁，均未并入本批。
 8. **口径**：`rule-consequentialism` 库内已是合并键（`Rule Consequentialism / rule-consequentialism`），候选拆分形不得新建行；`curry’s paradox` 等 U+2019 变体一律键形归一、不另立。
 
+## 2026-12-10 — 任务书 rev 3：A0.0 复核与“替换确认即删”（只改卡，不执行）
+
+用户裁定：修订任务书，但本会话不执行；既存 `.py` 已被替换仍未被删除的，可能又发生差异，必须严格复核所有原有实现及其差异，确保无误；该复核作为 A 组前置最开始的任务。删除规则：一旦确认替换完美就立刻删除。
+
+1. **任务书 rev 3**：新增 **A0.0 存量 Python 替换差异复核**（A 组第一项、删除前置）：以**当前工作树 Python** 为 oracle，逐件重跑差异与 parity（当前 SHA 对移植基线 SHA；禁抽样、禁引用旧报告），并做消费者核查（测试／脚本／CI／文档命令）；输出 `results/a0-0-*`。
+2. **删除口径**：由“积压到 A3.2 批量删除”改为“A0.0 复核＋替换确认即删”——对件验收全等（parity／测试等价／CI 同面实跑绿）后当场 `git rm`；仍有 Python 消费者的，随消费者迁移完成即删并登记依赖。A3.2 收窄为 13 retire＋6 Tier C＋uv 链路与终验。
+3. **重开**：A2.2／A2.3／A2.4 由完成改为未完成（parity 仍算完成，删除未执行）；计数基线 113／53／60 → 新增 A0.0 后 114／53／61 → 重开后 114／50／64。
+4. **计数**：A0.0、A0b／A0c、A2.2b／A2.3b／A2.5b 入册；A 组 36→39，合计 108→114（任务书 §11 与 `tasks.md` 同步）。
+5. **同步**：`tasks.md` rev 7 头注与 A2／A3 行、计数；`plan.md` P2／P4 出口、A0.0／A3.2 检查点、回退行；`spec.md` §6.2 与风险行；本记录。
+6. **未执行**：未删任何 Python、未动 CI、未跑迁移、未写库；本会话只改文档。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
 - DC-1／DC-2／DC-3、T050、shared 归属句、`bundle` 落点、任务账契约仍待裁。
 - T037 术语在线四件待有效会话恢复后复评；A4.3 的 4 周净构需日历时间。
 - 0124／0125 MathJax 口径互斥待裁。
-- golden 6 例重录（A3.1／Z1 前置，须早于 A3.2 删 Python）。
+- golden 6 例重录（A3.1／Z1 前置，须早于对件删除；rev 3 口径：A0.0 复核＋替换确认即删）。

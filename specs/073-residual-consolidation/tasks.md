@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 2）
+# 073 任务清单（勾选摘要，rev 7）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -7,14 +7,16 @@
 > 2026-12-08 rev 4：新增 **A0b 壳站 CI 全绿**为首个待办（用户指令），已完成；计数 46→47／62→61。
 > 2026-12-09 rev 5：新增 **A0c 部署触发链改造**（用户指令“任一变动即构建部署”），已完成；计数 47→48／62→61。
 > 2026-12-10 rev 6（主代理独立复核后修正，经用户批准 P0）：① A2.2b／A2.3b／A2.5b 三个 1.x lint 门（ADR-0121／0122）入册，A 组 36→39，合计 110→113；② B1–B4 已勾而表未更新，B 组 0→4 完成；③ B5 关闭（`check_stages` 原红已消，红项 0；证据 `results/b5-close-2026-12-10.md`）；④ A4.3 由“部分”改判“待执行（等日历）”——results 无 netbuild 记录，0/4 不成立“部分”；⑤ 计数由表载 110／48／62 改为实测 113／53／60；⑥ 用户授权本会话滚动多个子代理，范围限 073（ADR-0034 的当轮显式批准例外），登记见 `execution-log.md`。任务书 §11 的 108 口径未含 A0b／A0c／三 lint 门，待任务书 rev 3 一并更新（需用户批准），本文件以实测为准。
+> 2026-12-10 rev 7（用户裁定，任务书 rev 3 同步）：Python 删除改为 **A0.0 复核＋替换确认即删**——对件 Rust 替换先经 A0.0 以**当前** Python 重跑差异复核（禁引用移植时旧 parity），再通过本件验收（parity 全等／测试等价／CI 同面实跑绿）后当场 `git rm`，不再归 A3.2；A3.2 收窄为 13 retire＋6 Tier C＋uv 链路与终验。A2.2／A2.3／A2.4 原“删 Python 归 A3.2”注记与 A3.1 旧迁移口径作废，改为 A0.0 复核＋验收全等即删（rev 7）；新增 A0.0 单列计数，合计 114／50／64（A2.2／A2.3／A2.4 因删除未执行重开）。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
 - [x] **A0b 壳站 CI 全绿**：`quality` 与“站点部署”两条红工作流根因定位并修复——① builder 单测非 hermetic（`../docs` 依赖调用方 cwd，CI 不检出 docs 即红）；② 17 处 en 锚点不存在（上游 HTML 标题自带短 id／旧式 `<a name>`，`en/` 镜像按标题文字重算 slug 致断）。修法：**只在壳仓 builder 转换层继承上游标题 id**，`en/` 与 `html/` 零改动，`yuanwen.py` 未改；余 1 处上游自身死锚（`recursive-functions#1.6`，目标二义）走站点层显式豁免＋勘误表 §二十五 登记。验证：builder 27＋6 测试绿（移走 docs 软链亦绿）、`bun run build` 成功、`bun run check` 三关全过、`test:quality` 9/9、`linkcheck broken=0 ignored=1`（修前 17）。证据 `results/shell-ci-anchor-fix.md`
 - [x] **A0c 部署触发链改造**：实测确认两个缺口——① 主题仓／内容仓 push **不触发**壳仓（壳仓只监听自身 push/schedule）；② 高频 cron 被实质降频（`7,37` 的 59 次运行中位间隔 8.37 小时，达成率约 6%；对照组 3 次/天的低频 cron 达成率也仅 61%，即降频为账号级普遍现象）。用户裁定“只靠定时轮询、不引跨仓 token”。改造：`cron: "17 0,6,12,18 * * *"` 低频开窗 ＋ `tools/poll-upstream.sh` 窗口内每 5 分钟 `ls-remote` 轮询（320 分钟窗口，受 6 小时作业上限约束），有变立即更新子模块并构建；`sync` 放独立并发组 `poll-upstream`（否则长跑会把 push 构建堵在 `pages` 组外最长 5 小时）；子模块更新后按用户要求留在 `main`（`merge-base --is-ancestor` 判真领先，避免误报）。验证：push 档两条 CI 连跑两次全绿、手动同步档两次全绿、本地窗口实测抓到双指针变化、探针已清理。证据 `results/trigger-chain-test.md`
 
-## A 必要前提与 I 组交付门（36）
+## A 必要前提与 I 组交付门（39；A0.0 单列）
 
+- [ ] A0.0 存量 Python 替换差异复核（已替换未删件逐件以当前 Python 重跑 parity；禁抽样、禁引用旧报告；`results/a0-0-*`；A 组第一项、删除前置）
 - [x] A0 I 组开工门（7 条全绿＋用户签“可开工”并批准写库；证据 `results/handoff-gate-074.md`）
 - [x] A1.1 T001 路径与表头修复（Rust 主＋Python oracle；3 回归；证据 `results/a1-1-1-2-report.md`）
 - [x] A1.2 T002 `--all` 模式（1,889 件；分节 TSV；`results/a1-relations-all.tsv`）
@@ -27,9 +29,9 @@
 - [x] A1.9 T010a `term-anchor` 门接线（阈值 2.0%；`results/a1-9-report.md`）
 - [x] A1.10 `subjectField` 受控表（36 个二级分区；`tools/data/subject-fields.json`；`results/a1-10-subject-fields.md`）
 - [x] A2.1 T039 共享库四 partial（四库转 ported；仅测试 API 清单；`results/a2-1-report.md`）
-- [x] A2.2 T031 fetch／fetch_all 残项＋apply-add＋drift `--assembly`（dry-run／resume 与 drift 全等；apply-add 演练 6/6；删 Python 归 A3.2；`results/a2-2-report.md`）
-- [x] A2.3 T032 entries.json 更新（全库 1873＋545 全等；--write 免抖动字节相同；删 Python 归 A3.2；`results/a2-3-report.md`）
-- [x] A2.4 T033 辅助链 parity 汇总（9 ported＋2 retire；三门绿；删 Python 归 A3.2；`results/a2-4-report.md`）
+- [ ] A2.2 T031 fetch／fetch_all 残项＋apply-add＋drift `--assembly`（parity 已完成：dry-run／resume 与 drift 全等、apply-add 演练 6/6；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-2-report.md`）
+- [ ] A2.3 T032 entries.json 更新（parity 已完成：全库 1873＋545 全等、--write 免抖动字节相同；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-3-report.md`）
+- [ ] A2.4 T033 辅助链 parity 汇总（parity 已完成：9 ported＋2 retire、三门绿；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-4-report.md`）
 - [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
 - [ ] A2.2b 1.1 lint 门：`apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响 `en/` 件后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121/0122）
 - [ ] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接；golden 覆盖 MD004／MD022／MD049／MD060 与相对／绝对／归档链接（ADR-0121/0122）；**前置盘点（2026-12-08）**：`bin/md_purity_audit.py` 检出表格外裸尖括号 216 处／52 件，清单 `results/en-md-purity-violations.tsv`；**锚点判据补充（A0b 实测）**：en 侧跨页标题锚点 13 处全部依赖上游短 id（与标题文字 slug 无一相同），判据须与壳仓 builder `anchor_key` 同口径（剥标签/实体、只留 ASCII 字母数字小写、顺序游标），否则全数误报；另有 60 处 `notes.html#note-N`（34 件）指向注释页，同属“锚点目标须存在”的检查对象（按 §6.1 折叠后目标落在主词条 notes 节内，不得要求独立 notes 页）
@@ -42,8 +44,8 @@
 - [ ] A2.8 T037 术语在线四件（ADR-0113 留项，不计完成）
 - [x] A2.9 T038 mandatory_backfill 迁 `sep task backfill`（幂等＋indent=1 单测；retire 清单归 A3.2；`results/a2-9-report.md`）
 - [ ] A3.0 T068 伞任务：Tier A＋B Python 计数 0＋tools.md 同步
-- [ ] A3.1 T040 77 测试文件＋2 golden runner 迁 Rust
-- [ ] A3.2 T041 删除 13 retire（含 `tools/__init__.py`）＋85 ported＋9 partial＋81 测试＋6 Tier C＋uv 链路
+- [ ] A3.1 T040 77 测试文件＋2 golden runner 迁 Rust（以当前 Python 测试为 oracle 逐文件对拍；迁一件、验一件、删一件；A0.0 同规）
+- [ ] A3.2 T041 残项收口与终验：13 retire（含 `tools/__init__.py`）＋6 Tier C＋uv 链路；85 ported／9 partial／81 测试已随对件删除，不重复；终验 `git ls-files 'tools/*.py'` 为空
 - [ ] A3.3 T042 `git ls-files 'tools/*.py'` 为空＋CI 绿
 - [ ] A3.4 T055／T069 unittest 门移除＋CodeQL 去 Python＋红项演练
 - [ ] A4.1 T064 `cli/*` 域拆分（lib.rs 减负；语义不变）
@@ -166,9 +168,10 @@
 
 | 组 | 单元 | 已完成 | 剩余 |
 | ---- | ----: | ----: | ----: |
+| A0.0 存量 Python 复核 | 1 | 0 | 1 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
-| A | 39 | 27 | 12 |
+| A | 39 | 24 | 15 |
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -178,8 +181,8 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 113 | 53 | 60 |
+| 合计 | 114 | 50 | 64 |
 
-> 2026-12-10 复核口径：上表为逐行勾选实测值（rev 6）。A 组 39＝原 36＋A2.2b／A2.3b／A2.5b；合计 113＝任务书 §11 的 108＋A0b＋A0c＋三 lint 门（任务书 §11 待 rev 3 更新）。
+> 2026-12-10 复核口径：上表为逐行勾选实测值（rev 7）。A 组 39＝原 36＋A2.2b／A2.3b／A2.5b；合计 114＝任务书 §11 的 114（108＋A0.0＋A0b＋A0c＋三 lint 门），两处已同步。A2.2／A2.3／A2.4 因“对件删除未执行”由完成重开（parity 仍算已完成，删除待 A0.0＋消费者核查）。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
