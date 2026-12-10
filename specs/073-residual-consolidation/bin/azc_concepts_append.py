@@ -22,6 +22,11 @@ DATE = '2026-12-10'
 HEADER = '| 键 | 定义 | 学科域 | 概念关系 | 依据 | 裁定日期 |'
 
 
+def norm_quote(x):
+    """直角引号「」→“”（`check quotes` 门禁要求；见 2026-12-10 CI 红）。"""
+    return (x or '').replace('「', '“').replace('」', '”')
+
+
 def norm_relation(rel):
     if not rel or not rel.strip():
         return ''
@@ -68,8 +73,8 @@ def main(argv):
             if not c:
                 print('缺概念行，跳过: %s' % r['key']); continue
             row = '| %s | %s | %s | %s | %s | %s |' % (
-                r['key'], c['definition'], c['subjectField'],
-                norm_relation(c['relatedConcept']), r['basis'], DATE)
+                r['key'], norm_quote(c['definition']), c['subjectField'],
+                norm_relation(c['relatedConcept']), norm_quote(r['basis']), DATE)
             add.append(row)
             have.add(r['key'])
     print('to append = %d' % len(add))

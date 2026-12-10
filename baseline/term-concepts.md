@@ -213,31 +213,31 @@
 | conscious awareness | 对自身心理状态的觉知 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 | multiple drafts | 丹尼特关于意识内容并行编辑、无中心舞台的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 | phenomenal structure | 经验内容的现象组织方式 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
-| confirmation measures | 把证据对假说的支持程度表示为 0 到 1 之间数值的函数 | 西方哲学史.现代哲学 | 关联：ramsey sentence | 多译形择一（确证度／确证测度），取「确证测度」；来源：《概率确证测度的评估与选择》（中山大学逻辑与认知研究所 studiesinlogic，2026-12-10 检索）；首见 carnap.inductive-logic | 2026-12-10 |
-| theoretical language | 由理论词项构成、不能完全还原为观察语句的科学语言层次 | 西方哲学史.现代哲学 | 关联：observation language | 学界通行（分析哲学／科学哲学：观察语言—理论语言对举）；既有 zh 译可指（在册「观察语言」「理论概念」）；首见 carnap | 2026-12-10 |
-| observation terms | 直接由观察谓词界定、不依赖科学理论的科学语言基本词项 | 西方哲学史.现代哲学 | 关联：observation language | 学界通行（科学哲学：观察词项／理论词项对举）；既有 zh 译可指（在册「观察语言」近族）；首见 carnap | 2026-12-10 |
-| faithful model assumption | 断定模型状态空间与目标系统真实可能状态密切对应的方法论预设 | 科学、逻辑与数学.一般科学哲学 | 关联：faithful model；关联：target system | 直译合成，成分在册（「忠实模型」忠实模型）；学界通行（混沌建模争论，Werndl 一系）；首见 chaos | 2026-12-10 |
+| confirmation measures | 把证据对假说的支持程度表示为 0 到 1 之间数值的函数 | 西方哲学史.现代哲学 | 关联：ramsey sentence | 多译形择一（确证度／确证测度），取“确证测度”；来源：《概率确证测度的评估与选择》（中山大学逻辑与认知研究所 studiesinlogic，2026-12-10 检索）；首见 carnap.inductive-logic | 2026-12-10 |
+| theoretical language | 由理论词项构成、不能完全还原为观察语句的科学语言层次 | 西方哲学史.现代哲学 | 关联：observation language | 学界通行（分析哲学／科学哲学：观察语言—理论语言对举）；既有 zh 译可指（在册“观察语言”“理论概念”）；首见 carnap | 2026-12-10 |
+| observation terms | 直接由观察谓词界定、不依赖科学理论的科学语言基本词项 | 西方哲学史.现代哲学 | 关联：observation language | 学界通行（科学哲学：观察词项／理论词项对举）；既有 zh 译可指（在册“观察语言”近族）；首见 carnap | 2026-12-10 |
+| faithful model assumption | 断定模型状态空间与目标系统真实可能状态密切对应的方法论预设 | 科学、逻辑与数学.一般科学哲学 | 关联：faithful model；关联：target system | 直译合成，成分在册（“忠实模型”忠实模型）；学界通行（混沌建模争论，Werndl 一系）；首见 chaos | 2026-12-10 |
 | time series | 按相继时刻依次记录某量观测值所形成的有序数据列 | 科学、逻辑与数学.一般科学哲学 | 关联：state space | 统计学通行直译（时间序列分析）；首见 chaos | 2026-12-10 |
-| planck’s constant | 联系辐射量子能量与频率、标定经典描述失效界限的基本物理常量 | 科学、逻辑与数学.物理科学哲学 | 关联：quantum chaology | 物理学通行直译（《物理学名词》体系；大陆通作「普朗克常数」）；首见 chaos | 2026-12-10 |
-| infinite binary sequences | 由 0 与 1 组成、没有末项的符号串，是随机性判定的对象 | 科学、逻辑与数学.一般科学哲学 | 关联：binary sequence；关联：infinite sequence | 合成直译，二成分均在册（「二进制序列」「无限序列」）；首见 chance-randomness | 2026-12-10 |
-| chance process | 结果取决于客观机遇、可反复产生不确定结局的物理过程 | 科学、逻辑与数学.一般科学哲学 | 关联：fair coin；关联：single-case chance | 多译形择一（机会过程／机遇过程），取「机会过程」；来源：有道词典 chance process 词条（2026-12-10 检索）；首见 chance-randomness | 2026-12-10 |
-| open set | 由基本集取任意并集得出的点集，是测度可加性适用的一般对象 | 科学、逻辑与数学.数学哲学 | 关联：basic set | 数学通行直译（拓扑学「开集」；正文以基本集之并集定义）；既有 zh 译可指（在册「基本集」基本集）；首见 chance-randomness.algorithmic-randomness | 2026-12-10 |
-| morally responsible agency | 行动者足以承受道德褒贬的能动状态与能力 | 形而上学与认识论.行动哲学 | 关联：responsible agency | 在册「责任能动性」责任能动性之道德限定形；来源：费希尔一系中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
-| morally reactive attitudes | 以怨恨、感激等情感回应为内容、构成责任实践基础的人际态度 | 形而上学与认识论.行动哲学 | 关联：reactive attitudes | 在册「反应性态度」反应性态度之道德限定形，直译合成；来源：斯特劳森《自由与怨恨》中译通行语境（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
-| reasons-responsive mechanism | 驱动行动、并对相关理由保持适度敏感的心理运作方式 | 形而上学与认识论.行动哲学 | 关联：guidance control；关联：regulative control | 多译形择一（理由回应性／理由响应／对理由敏感），取「理由响应」；来源：费希尔与拉维扎《责任与控制》中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
-| willing addict | 既有吸毒的一阶欲望、又认同该欲望而不图摆脱的成瘾者 | 形而上学与认识论.行动哲学 | 关联：first-order desires；关联：second-order desires | 多译形择一，取「心甘情愿的瘾君子」（与「不情愿的瘾君子」对举）；来源：法兰克福《意志的自由与个人的概念》中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
-| classical incompatibilist argument | 以无可避免为由推出自由与决定论不相容的推理形式 | 形而上学与认识论.行动哲学 | 关联：consequence argument；关联：source incompatibilist argument | 仿在册「古典相容论者」（古典相容论者）定名；学界通行；首见 compatibilism | 2026-12-10 |
-| autonomous agency | 行动者依其反思认可的信念与价值自行决定行动的能力 | 形而上学与认识论.行动哲学 | 关联：self-control | 多译形择一（自主性／自主能动性），取与在册「责任能动性」同族之形；来源：Mele 自主性论述中文评述（2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
-| classical compatibilism | 以霍布斯、休谟为代表、把自由理解为不受外部阻碍的立场 | 形而上学与认识论.行动哲学 | 关联：classical compatibilist | 仿在册「古典相容论者」定名；学界通行；首见 compatibilism | 2026-12-10 |
-| real self | 经反思认同而真正代表行动者本人的欲望层级结构 | 形而上学与认识论.行动哲学 | 关联：second-order desires | 多译形择一（真我／真实自我），取「真实自我」；来源：法兰克福层级理论中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
+| planck’s constant | 联系辐射量子能量与频率、标定经典描述失效界限的基本物理常量 | 科学、逻辑与数学.物理科学哲学 | 关联：quantum chaology | 物理学通行直译（《物理学名词》体系；大陆通作“普朗克常数”）；首见 chaos | 2026-12-10 |
+| infinite binary sequences | 由 0 与 1 组成、没有末项的符号串，是随机性判定的对象 | 科学、逻辑与数学.一般科学哲学 | 关联：binary sequence；关联：infinite sequence | 合成直译，二成分均在册（“二进制序列”“无限序列”）；首见 chance-randomness | 2026-12-10 |
+| chance process | 结果取决于客观机遇、可反复产生不确定结局的物理过程 | 科学、逻辑与数学.一般科学哲学 | 关联：fair coin；关联：single-case chance | 多译形择一（机会过程／机遇过程），取“机会过程”；来源：有道词典 chance process 词条（2026-12-10 检索）；首见 chance-randomness | 2026-12-10 |
+| open set | 由基本集取任意并集得出的点集，是测度可加性适用的一般对象 | 科学、逻辑与数学.数学哲学 | 关联：basic set | 数学通行直译（拓扑学“开集”；正文以基本集之并集定义）；既有 zh 译可指（在册“基本集”基本集）；首见 chance-randomness.algorithmic-randomness | 2026-12-10 |
+| morally responsible agency | 行动者足以承受道德褒贬的能动状态与能力 | 形而上学与认识论.行动哲学 | 关联：responsible agency | 在册“责任能动性”责任能动性之道德限定形；来源：费希尔一系中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| morally reactive attitudes | 以怨恨、感激等情感回应为内容、构成责任实践基础的人际态度 | 形而上学与认识论.行动哲学 | 关联：reactive attitudes | 在册“反应性态度”反应性态度之道德限定形，直译合成；来源：斯特劳森《自由与怨恨》中译通行语境（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| reasons-responsive mechanism | 驱动行动、并对相关理由保持适度敏感的心理运作方式 | 形而上学与认识论.行动哲学 | 关联：guidance control；关联：regulative control | 多译形择一（理由回应性／理由响应／对理由敏感），取“理由响应”；来源：费希尔与拉维扎《责任与控制》中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| willing addict | 既有吸毒的一阶欲望、又认同该欲望而不图摆脱的成瘾者 | 形而上学与认识论.行动哲学 | 关联：first-order desires；关联：second-order desires | 多译形择一，取“心甘情愿的瘾君子”（与“不情愿的瘾君子”对举）；来源：法兰克福《意志的自由与个人的概念》中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| classical incompatibilist argument | 以无可避免为由推出自由与决定论不相容的推理形式 | 形而上学与认识论.行动哲学 | 关联：consequence argument；关联：source incompatibilist argument | 仿在册“古典相容论者”（古典相容论者）定名；学界通行；首见 compatibilism | 2026-12-10 |
+| autonomous agency | 行动者依其反思认可的信念与价值自行决定行动的能力 | 形而上学与认识论.行动哲学 | 关联：self-control | 多译形择一（自主性／自主能动性），取与在册“责任能动性”同族之形；来源：Mele 自主性论述中文评述（2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
+| classical compatibilism | 以霍布斯、休谟为代表、把自由理解为不受外部阻碍的立场 | 形而上学与认识论.行动哲学 | 关联：classical compatibilist | 仿在册“古典相容论者”定名；学界通行；首见 compatibilism | 2026-12-10 |
+| real self | 经反思认同而真正代表行动者本人的欲望层级结构 | 形而上学与认识论.行动哲学 | 关联：second-order desires | 多译形择一（真我／真实自我），取“真实自我”；来源：法兰克福层级理论中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
 | temporal structure | 经验或事件序列中各时刻之间的先后、间隔与并存关系 | 形而上学与认识论.心灵哲学 | 关联：temporal experience | 学界通行直译（时间结构／时间经验在册）；首见 consciousness-temporal | 2026-12-10 |
-| objective duration | 被经验对象在公共时间中实际占有的间隔，与主观感受相对 | 形而上学与认识论.心灵哲学 | 关联：phenomenal duration | 仿在册「现象持续时间」定名（现象持续时间），直译合成；首见 consciousness-temporal.figdesc | 2026-12-10 |
-| retentionalism | 把时间经验解释为当下时刻包含对刚逝内容之保持的理论 | 形而上学与认识论.心灵哲学 | 关联：retentional model | 胡塞尔 retention（滞留）通行中译＋「论」后缀；来源：孟强《第三滞留的现象学起源》（中国社会科学院哲学研究所，2026-12-10 检索）；首见 consciousness-temporal | 2026-12-10 |
-| pure coordination | 各参与者收益一致、只要选择同一选项便能互利的博弈情境 | 科学、逻辑与数学.社会科学哲学 | 关联：coordination equilibrium | 博弈论通行直译（纯协调博弈；与在册「协调均衡」同族）；首见 common-knowledge | 2026-12-10 |
+| objective duration | 被经验对象在公共时间中实际占有的间隔，与主观感受相对 | 形而上学与认识论.心灵哲学 | 关联：phenomenal duration | 仿在册“现象持续时间”定名（现象持续时间），直译合成；首见 consciousness-temporal.figdesc | 2026-12-10 |
+| retentionalism | 把时间经验解释为当下时刻包含对刚逝内容之保持的理论 | 形而上学与认识论.心灵哲学 | 关联：retentional model | 胡塞尔 retention（滞留）通行中译＋“论”后缀；来源：孟强《第三滞留的现象学起源》（中国社会科学院哲学研究所，2026-12-10 检索）；首见 consciousness-temporal | 2026-12-10 |
+| pure coordination | 各参与者收益一致、只要选择同一选项便能互利的博弈情境 | 科学、逻辑与数学.社会科学哲学 | 关联：coordination equilibrium | 博弈论通行直译（纯协调博弈；与在册“协调均衡”同族）；首见 common-knowledge | 2026-12-10 |
 | symmetric reasoners | 彼此之间一方由某命题推得另一命题、各方皆然的认知主体 | 科学、逻辑与数学.社会科学哲学 | 关联：common knowledge | 正文形式定义（A*-symmetric reasoners），直译；来源：Vanderschraaf & Sillari 原文术语（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
-| payoff structure | 博弈中各策略组合所对应结果被赋予数值的分布格局 | 科学、逻辑与数学.社会科学哲学 | 关联：strategic form | 多译形择一（payoff 有收益／支付两译，取「收益」）；来源：博弈论术语表（payoff 收益，2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
-| best response | 在他人策略既定下使自身收益最大化的策略选择 | 科学、逻辑与数学.社会科学哲学 | 关联：pure strategy | 博弈论通行直译；来源：CORE Econ 中文版 §4.3「最优反应」（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
-| common prior | 各方在信念更新前共享同一概率分布的建模设定 | 科学、逻辑与数学.社会科学哲学 | 关联：aumann correlated equilibrium；关联：bayesian rationality | 多译形择一（共同先验／共同先验假设），取「共同先验」；来源：知经「共同先验」词条、Edgepedia「相关均衡」（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| payoff structure | 博弈中各策略组合所对应结果被赋予数值的分布格局 | 科学、逻辑与数学.社会科学哲学 | 关联：strategic form | 多译形择一（payoff 有收益／支付两译，取“收益”）；来源：博弈论术语表（payoff 收益，2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| best response | 在他人策略既定下使自身收益最大化的策略选择 | 科学、逻辑与数学.社会科学哲学 | 关联：pure strategy | 博弈论通行直译；来源：CORE Econ 中文版 §4.3“最优反应”（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| common prior | 各方在信念更新前共享同一概率分布的建模设定 | 科学、逻辑与数学.社会科学哲学 | 关联：aumann correlated equilibrium；关联：bayesian rationality | 多译形择一（共同先验／共同先验假设），取“共同先验”；来源：知经“共同先验”词条、Edgepedia“相关均衡”（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
 | color concepts | 用语言或知觉归类颜色的心智表征，争论其是否独立于语词 | 形而上学与认识论.心灵哲学 | 关联：color terms；关联：color perception | 学界通行直译（颜色哲学／语言哲学，维特根斯坦“颜色概念的逻辑”用法）；首见 color | 2026-12-10 |
 | surface colors | 物体表面反射或散射光线形成的颜色，与光源色相对 | 形而上学与认识论.心灵哲学 | 关联：color constancy；关联：color vision | 学界通行直译（颜色科学：表面色对孔径色）；首见 color.color-science-complexities，main 亦见 | 2026-12-10 |
 | light sources | 自身发出可见辐射、充当颜色知觉刺激物的物体 | 形而上学与认识论.心灵哲学 | 关联：viewing conditions；关联：color vision | 学界通行直译（颜色科学：光源色与物体色并列）；首见 color.color-science-complexities | 2026-12-10 |

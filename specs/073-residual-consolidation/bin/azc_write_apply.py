@@ -14,6 +14,7 @@ import csv
 import json
 import os
 import subprocess
+import time
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
@@ -64,6 +65,14 @@ def main(argv):
                 args += ['--relation', r['relation']]
             p = subprocess.run(args, cwd=ROOT, capture_output=True, text=True)
             code = p.returncode
+            tries = 1
+            while code == 3 and tries < 4:      # rc=3 EXIT_DATA_ERROR：多为并发读导致的文件占用，退避重试
+                time.sleep(2 * tries)
+                p = subprocess.run(args, cwd=ROOT, capture_output=True, text=True)
+                code = p.returncode
+                tries += 1
+            if tries > 1:
+                print('     retry x%d -> rc=%d' % (tries - 1, code))
             brief = ''
             try:
                 j = json.loads(p.stdout)

@@ -41,6 +41,11 @@ def tbx_keys():
     return set(keys), {fold(k) for k in keys}
 
 
+def norm_quote(x):
+    """直角引号「」→“”（`check quotes` 门禁要求；见 2026-12-10 CI 红）。"""
+    return (x or '').replace('「', '“').replace('」', '”')
+
+
 def section_of(key):
     for ch in key:
         up = ch.upper()
@@ -116,8 +121,8 @@ def main(argv):
                 rejects.append([sq, slug, key, 'missing_concept_row', ''])
                 continue
             seen[fk] = sq
-            plan.append([sq, slug, key, key, trans, basis, DATE, OWNER,
-                         section_of(key), c[5], c[1], c[2], norm_relation(c[3])])
+            plan.append([sq, slug, key, key, norm_quote(trans), norm_quote(basis), DATE, OWNER,
+                         section_of(key), c[5], norm_quote(c[1]), c[2], norm_relation(c[3])])
     hdr = ['slice', 'slug', 'key', 'source', 'target', 'source_ref', 'date', 'owner',
            'section', 'first', 'definition', 'subject_field', 'relation']
     with open(os.path.join(OUT, out_name), 'w', encoding='utf-8', newline='') as f:
@@ -139,4 +144,9 @@ def main(argv):
 
 
 if __name__ == '__main__':
-    sys.exit(main(sys.argv[1:] or ['sq1', 'sq2', 'sq3', 'sq4']))
+    argv = sys.argv[1:]
+    if '--slices' in argv:
+        i = argv.index('--slices')
+        SLICES = os.path.join(ROOT, argv[i + 1])
+        del argv[i:i + 2]
+    sys.exit(main(argv or ['sq1', 'sq2', 'sq3', 'sq4']))
