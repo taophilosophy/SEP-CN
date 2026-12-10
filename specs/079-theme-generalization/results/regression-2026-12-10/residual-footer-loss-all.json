@@ -1,0 +1,97 @@
+{
+  "scope": "全站内容页 4,917（中文 2,469＋英文 2,448；排除 zh/ 跳转存根与 404）",
+  "scanned": 4917,
+  "affected": 6,
+  "affectedUrls": [
+    "/en/b/bayes-theorem/",
+    "/en/b/buridan/",
+    "/en/h/heytesbury/",
+    "/en/k/kant-spacetime/",
+    "/en/p/probability-medieval-renaissance/",
+    "/en/r/robert-kilwardby/"
+  ],
+  "affectedScripts": {
+    "/en/b/bayes-theorem/": 2,
+    "/en/b/buridan/": 3,
+    "/en/h/heytesbury/": 3,
+    "/en/k/kant-spacetime/": 2,
+    "/en/p/probability-medieval-renaissance/": 2,
+    "/en/r/robert-kilwardby/": 2
+  },
+  "chineseSideAffected": 0,
+  "oneFooterSectionPages": 59,
+  "navigationTimeouts": [
+    "/en/c/consciousness/",
+    "/en/c/conscience/"
+  ],
+  "timeoutRetry": [
+    {
+      "url": "/en/c/consciousness/",
+      "attempts": [
+        {
+          "status": 200,
+          "ms": 737,
+          "footers": 2,
+          "scripts": 13
+        },
+        {
+          "status": 200,
+          "ms": 732,
+          "footers": 2,
+          "scripts": 13
+        }
+      ]
+    },
+    {
+      "url": "/en/c/conscience/",
+      "attempts": [
+        {
+          "status": 200,
+          "ms": 657,
+          "footers": 2,
+          "scripts": 13
+        },
+        {
+          "status": 200,
+          "ms": 616,
+          "footers": 2,
+          "scripts": 13
+        }
+      ]
+    }
+  ],
+  "criterion": "正常内容页 2 个 footer＋12 个脚本；6 页为 0 footer＋2–3 scripts；字母/索引页 1 footer＋12 scripts 属正常",
+  "rootCause": "正文未闭合 <table>/<blockquote>/<del> 链把文末 TOC/页脚/脚本解析进脚注 <ol>，littlefoot 清脚注时整块删除",
+  "liveRecheck": {
+    "/en/b/bayes-theorem/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    },
+    "/en/b/buridan/": {
+      "footers": 0,
+      "scripts": 3,
+      "toc": false
+    },
+    "/en/h/heytesbury/": {
+      "footers": 0,
+      "scripts": 3,
+      "toc": false
+    },
+    "/en/k/kant-spacetime/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    },
+    "/en/p/probability-medieval-renaissance/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    },
+    "/en/r/robert-kilwardby/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    }
+  }
+}

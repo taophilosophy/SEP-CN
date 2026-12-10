@@ -52,6 +52,7 @@
 ## 5. 本轮修复
 
 - `b34d0be` 搜索：Pagefind 截断回退门。按公开 API 复核命中证据：正文/标题有词以查询词开头，或页面在 `"查询词"` 精确结果集内（同词干）；两者皆无即丢弃；CJK 查询跳过。
+- `5b5985e` 搜索：贴顶态白字规则 `html.sep-at-top .sep-search-btn` 收窄为 `html.sep-at-top .sep-header .sep-search-btn`。原规则特异性高于弹窗自身规则，把弹窗内返回/详细列表/清空三个按钮染成近白 `#f9f5f3`，落在羊皮纸底上；移动端三按钮同时显示故“几乎不可见”。线上 Pixel 5 复测三按钮计算色均为 `rgb(80,80,80)`。
 - `6e1f392` 数学／性能：移除 MathJax 4 已不存在的 `options.safe`；贴顶态类从 `<html>` 收窄到顶栏、本地导航与目录按钮，首帧类在 `theme.js` 中转移后移除。
 - `2df6eca` 数学／布局：补齐 7 个按需 TeX 扩展（boldsymbol／braket／bussproofs／mhchem／extpfeil／unicode／color）与 mhchem 字体；正文宽表包 `.sep-table-wrap` 横向滚动容器（`width:max-content`＋`min-width:100%`），无 JS 时保留窄屏 `display:block` 兜底。
 - `4733fb3` 布局：窄屏 MathJax 外层 `.sep-math` 成为横向滚动容器（display 公式块级、行内公式行内块），修复宽公式把正文撑宽/裁切；移动端 110 个溢出页定向复扫归零。
@@ -102,22 +103,23 @@
 
 直接重跑 `tools/yuanwen.py logic-propositional` 会额外产生 81 行漂移（列表符 `*`→`-`、表头分隔宽度、H1 空行、页脚 Friends 表由 HTML 转 Markdown 表），与本次 bug 无关。故采用**只替换两行＋规范化 prooftree 命令**的最小修正，并在 `baseline/entries.json` 更新该词条 `sha256`／`converted_at`；转换器本身已修，后续全量重转如需采纳格式漂移，应另立批次。
 
-## 9. 补扫：6 个 en 页文档尾部丢失（TOC／页脚／脚本）
+## 9. 补扫：全站页脚/脚本完整性（6 页尾部丢失）
 
-§3 的状态码、控制台与溢出扫描不检查页脚/脚本完整性；补扫 `en/` 全部 2,448 页（运行时 `footer` 计数与 `document.scripts` 计数）后发现 **6 页文档尾部整体丢失**：
+§3 的状态码、控制台与溢出扫描不检查页脚/脚本完整性；补扫全站内容页 **4,917 页**（中文 2,469＋英文 2,448，排除 `zh/` 跳转存根与 404）后发现 **6 页文档尾部整体丢失，全部在英文侧，中文侧 0 页**：
 
 - `/en/b/bayes-theorem/`、`/en/b/buridan/`、`/en/h/heytesbury/`、`/en/k/kant-spacetime/`、`/en/p/probability-medieval-renaissance/`、`/en/r/robert-kilwardby/`。
-- 判据：正常内容页应有 2 个 `<footer>`（文末 `sep-doc-footer`＋站点 `sep-footer`）与 12 个脚本；这 6 页为 0 个页脚、2–3 个脚本（仅 `theme-init.js` 与 `littlefoot.js`）。28 个字母索引页只有 1 个页脚但脚本 12，属正常形态。
+- 判据：正常内容页应有 2 个 `<footer>`（文末 `sep-doc-footer`＋站点 `sep-footer`）与 12 个脚本；这 6 页为 0 个页脚、2–3 个脚本（仅 `theme-init.js` 与 `littlefoot.js`）。59 个字母/索引页只有 1 个页脚但脚本 12，属正常形态。
 - 根因：`en/` 正文含未闭合的 `<table>/<blockquote>/<del>` 链（上游 HTML→Markdown 转换遗留），浏览器把文末的页内 TOC、页脚与 `</body>` 前的脚本整体解析进脚注 `<ol>`；`littlefoot` 处理脚注时把该子树一并清除。线上 `/en/b/bayes-theorem/` 复现同上（0 页脚、2 脚本）。
 - 影响：这些页面**不加载**搜索、目录、脚注、MathJax 等主题脚本，页内 TOC 与页脚缺失；正文仍可读。
-- 复核（2026-12-10 线上逐页）：6 页均复现 0 个 `<footer>`、2–3 个脚本、无 `.sep-aside` 页内 TOC；不是本地构建或服务器假象。
-- 建议：在转换层收口（表格/引用闭合、脚注节移到正文之后、或对未闭合标签做显式修复），并加一条构建后“每页 footer/scripts 计数”门禁。证据：`en-footer-scan.jsonl`（2,448 行）与 `en-footer-summary.json`（扫描临时目录，未入库）；小体积汇总 `residual-en-footer-loss.json`。
+- 复核（线上逐页）：6 页均复现 0 个 `<footer>`、2–3 个脚本、无 `.sep-aside` 页内 TOC；不是本地构建或服务器假象。
+- 导航超时排除：首轮扫描有 2 页（`/en/c/consciousness/`、`/en/c/conscience/`）在 DCL 超时；定向重试各 2 次均 200、2 个页脚、13 个脚本，判为扫描期间渲染进程抖动，不计缺陷。
+- 建议：在转换层收口（表格/引用闭合、脚注节移到正文之后、或对未闭合标签做显式修复），并加一条构建后“每页 footer/scripts 计数”门禁。证据：`footer-scan-all.jsonl`（4,917 行）与 `footer-scan-all-summary.json`、`footer-timeout-retry.json`（扫描临时目录，未入库）；小体积汇总 `residual-footer-loss-all.json`。
 
-### 9.1 MathJax `html` 扩展仍缺（1 条 404）
+### 9.1 公式全量与 MathJax 扩展 404
 
 公式全量（784 个含 `.sep-math` 的页面逐页等待 `mjx-container`）结果：783 页落成；唯一失败页 `/en/l/logic-propositional/` 的 TypeError 来自本地 `docs` 子模块落后于 `afa3def66` 的 prooftree 修正，线上该页已 726 个 `mjx`、无 TypeError。
 
-但线上该页仍有 **1 条 404**：`/mathjax/input/tex/extensions/html.js`。复核请求发起栈：`loadScript → load → loadAll`，即 MathJax 4 的**扩展依赖加载**，不是页面里的 `\html*` 宏触发（该页无 `\class`／`\style`／`\cssId`／`\href`）；`2df6eca` 打包的 7 个扩展未含 `html`，建议直接补齐该扩展文件，或查明是哪一个扩展声明了 `html` 依赖后一并处理。
+扩展 404 复核：早期单页曾在 `/en/l/logic-propositional/` 捕获 1 条 `/mathjax/input/tex/extensions/html.js` 404，发起栈为 `loadScript → load → loadAll`（MathJax 扩展加载，不是页面 `\html*` 宏）；随后线上重新部署后再测不再复现。以 **784 页全量复扫（`load`＋3 秒）为准：0 页出现 MathJax 扩展 404**。注意等待窗口必须覆盖 MathJax typeset：首轮 `DCL`＋1.5 秒会漏掉延迟扩展请求。若后续再现，直接补齐 `html.js` 或查明依赖来源。证据：`live-ext-404-summary.json`。
 
 
 
