@@ -89150,16 +89150,16 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-propositional.md",
-        "sha256": "a1365b610f9634ebd0e5e47c971f27298da51b9c1e948a28ee0402ee758e545a",
+        "sha256": "6ae90b0c22657e83d4aed441d60638e67ea992dd6b0f4f0e9a0a3d638727a754",
         "source_sha256": "6d10b64cb000c43bbacb3b0c097a552c60762e2eca2413503c15db60105ca0b6",
-        "converted_at": "2026-12-07T08:56:23Z",
         "cite_markers": 21,
         "cite_defs": 55,
         "supplements": [],
         "images": [
           "en/assets/logic-propositional/large-figure.svg"
         ],
-        "notes": 0
+        "notes": 0,
+        "converted_at": "2026-12-10T11:01:03Z"
       }
     },
     {
@@ -155636,5 +155636,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T22:45:17Z"
+  "updated_at": "2026-12-10T11:01:03Z"
 }

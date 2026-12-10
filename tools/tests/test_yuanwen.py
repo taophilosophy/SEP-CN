@@ -17,6 +17,7 @@ from tools.yuanwen import (  # noqa: E402
     extract_blocks_raw,
     inline_to_md,
     link_citations,
+    iter_math_spans,
     protect_cross_block_math,
     render_blocks,
     restore_cross_block_math,
@@ -38,6 +39,22 @@ class TestInline(unittest.TestCase):
         self.assertNotIn("&lt;", out)
         # 用户 2026-10-27：数学定界符统一为 LaTeX（$…$）
         self.assertIn("$\\beta < \\alpha$", out)
+
+    def test_nested_inline_math_balanced(self):
+        # logic-propositional 判例：prooftree 外层 \(…\) 内还有 \AxiomC{\(…\)}。
+        # 旧非贪婪在首个内层 \) 截断，整条公式被切成残缺 $ 片段。
+        src = (r"\(\begin{prooftree} \AxiomC{\(\rA\supset\rB\)}"
+               r"\AxiomC{\(\rA\)}\BinaryInfC{\(\rB\)} \end{prooftree}\)")
+        out = inline_to_md(src)
+        self.assertEqual(out, '$' + src[2:-2] + '$')
+        self.assertEqual(out.count('$'), 2)
+        self.assertEqual(list(iter_math_spans(src)), [(0, len(src))])
+
+    def test_cross_block_nested_inline_math(self):
+        region, stash = protect_cross_block_math(r"<p>\(a \(b\) <p>c\)</p>")
+        self.assertEqual(len(stash), 1)
+        text = restore_cross_block_math(region, stash)
+        self.assertIn("$a \\(b\\) <p>c$", text)
 
     def test_nested_math_in_env_no_sentinel_leak(self):
         # logic-intensional 判例（2026-11-25）：裸排 align 里 \mbox{… \(f\) …}

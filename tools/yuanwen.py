@@ -45,6 +45,59 @@ from tools.common import writable_path  # noqa: E402
 BLOCK_OPEN_RE = re.compile(
     r'<(?P<tag>h1|h2|h3|h4|h5|h6|p|blockquote|table|ul|ol|dl|pre|div)\b(?P<attrs>[^>]*)>', re.I)
 MATH_RE = re.compile(r'(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))', re.S)
+
+
+def _math_span_end(s, i, opener, closer):
+    r"""从 i 起的平衡定界符跨度结束位置；不匹配返回 None。
+
+    `\(…\)` 体内可出现内层 `\(…\)`（SEP 的 prooftree：外层行内公式里每个
+    `\AxiomC{\(…\)}` 又是一段行内公式）。旧非贪婪 `.*?` 在内层 `\)` 处截断，
+    把一条 prooftree 切成多个残缺 `$` 片段（logic-propositional 判例）。
+    这里对 `\(`/`\)`、`\[`/`\]` 计深度取最外层；`\\(` 是 TeX 换行，不是定界符。
+    """
+    if not s.startswith(opener, i):
+        return None
+    if i > 0 and s[i - 1] == '\\':
+        return None
+    depth = 1
+    j = i + len(opener)
+    while j < len(s):
+        if s.startswith(opener, j) and (j == 0 or s[j - 1] != '\\'):
+            depth += 1
+            j += len(opener)
+            continue
+        if s.startswith(closer, j) and (j == 0 or s[j - 1] != '\\'):
+            depth -= 1
+            j += len(closer)
+            if depth == 0:
+                return j
+            continue
+        j += 1
+    return None
+
+
+def iter_math_spans(s, dollar=True):
+    r"""按出现顺序产出 (start, end) 数学跨度；`\(…\)`/`\[…\]` 平衡匹配。"""
+    i = 0
+    n = len(s)
+    while i < n:
+        if dollar and s.startswith('$$', i):
+            j = s.find('$$', i + 2)
+            if j != -1:
+                yield i, j + 2
+                i = j + 2
+                continue
+        matched = False
+        for opener, closer in ((r'\[', r'\]'), (r'\(', r'\)')):
+            end = _math_span_end(s, i, opener, closer)
+            if end is not None:
+                yield i, end
+                i = end
+                matched = True
+                break
+        if matched:
+            continue
+        i += 1
 SUP_KEEP_RE = re.compile(r'<(su[bp])>.*?</\1>', re.S | re.I)
 NOTE_REF_RE = re.compile(
     r'<sup>\s*\[?\s*<a\s+href="notes\.html#(?P<ref>[A-Za-z0-9_-]+)"[^>]*>\s*[^<]*\s*</a>\s*\]?\s*</sup>', re.I)
@@ -144,21 +197,25 @@ def protect_cross_block_math(region):
     匹配曾把 40KB 正文整段当公式吞进占位符，标题/列表全部失联。
     """
     stash = {}
-
-    def _repl(m):
-        inner = m.group(1)
+    out = []
+    last = 0
+    for start, end in iter_math_spans(region, dollar=False):
+        out.append(region[last:start])
+        inner = region[start:end]
         if not CROSS_BLOCK_TAG_RE.search(inner):
-            return m.group(0)
-        if (re.search(r'<h[1-6]\b', inner, re.I)
+            out.append(inner)
+        elif (re.search(r'<h[1-6]\b', inner, re.I)
                 or len(re.findall(r'<(?:p|div|ul|ol|li|table|blockquote|dl|pre)\b',
                                   inner, re.I)) > 2
                 or len(inner) > 4000):
-            return m.group(0)  # 跨度过大/含标题：是未配对定界符，不保护
-        key = '\x00M%d\x00' % len(stash)
-        stash[key] = inner
-        return key
-
-    return CROSS_MATH_RE.sub(_repl, region), stash
+            out.append(inner)  # 跨度过大/含标题：是未配对定界符，不保护
+        else:
+            key = '\x00M%d\x00' % len(stash)
+            stash[key] = inner
+            out.append(key)
+        last = end
+    out.append(region[last:])
+    return ''.join(out), stash
 
 
 def restore_cross_block_math(text, stash):
@@ -579,17 +636,22 @@ def inline_to_md(html, slug=None):
     s = _balanced_subsup(s, 'sub')
     s = _balanced_subsup(s, 'sup')
     store = []
-
-    def _stash(m):
+    out = []
+    last = 0
+    for start, end in iter_math_spans(s):
+        out.append(s[last:start])
+        span = s[start:end]
         # 护栏（D16）：真实公式不含原始 HTML 标签（源中真 < 一律写作 &lt;，
         # 裸 < 按浏览器语义即标签）。含标签的 \(…\) 是未配对定界符
         # （如 typelogical-grammar 的 40KB 吞段），按普通文本走标签管线。
-        if TAGLIKE_RE.search(m.group(0)):
-            return m.group(0)
-        store.append(m.group(0))
-        return '\x00%d\x00' % (len(store) - 1)
-
-    s = MATH_RE.sub(_stash, s)
+        if TAGLIKE_RE.search(span):
+            out.append(span)
+        else:
+            store.append(span)
+            out.append('\x00%d\x00' % (len(store) - 1))
+        last = end
+    out.append(s[last:])
+    s = ''.join(out)
     # 裸排显示环境（SEP `\begin{align}` 不套定界符，ADR-0049 决策 6）先暂存：
     # 其内容是 TeX 而非正文文字，若走下面的文本层转义会被双写反斜杠、星号
     # 也会被转义成 `\*`（epistemology-visual-thinking 判例：`\begin{align\*}`
