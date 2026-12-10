@@ -94,6 +94,25 @@ logo 加载；公式页 `mjx-container`；404 页；符号图零 4xx。
   CPU 与 12-09 同构；`perf-2026-12-09.md` §6 记读数。
 * 截图：`shots-2026-12-10/`（首页、正文侧栏、公式页、移动抽屉）。
 
+## 更正（同日晚，用户裁定）：恢复 MathJax 4.1.3
+
+上文第 1 条“换 3.2.2”被用户当轮裁定推翻：**“恢复 MathJax 4，必须最新版本，禁止无安全、
+功能外的降级，必须显式确认通过”**。复核后确认 3.2.2 属以降级换 CSP 通行，不可取。
+
+* 最新版本：npm `mathjax` `latest` 与 GitHub Releases 均为 **4.1.3**（2026-07-03）。
+* 4.1.3 的 `tex-svg.js` 只内嵌基础字形，动态字区分片（`@mathjax/mathjax-newcm-font`）默认走
+  jsDelivr；官方自托管办法是配置 `loader.paths.fonts`（或 `output.fontPath`）。
+* 落地：恢复 `static/mathjax/tex-svg.js`（与 npm 逐字节同 SHA-256）与 `sre/`，新增
+  `static/mathjax/fonts/mathjax-newcm-font/{package.json,svg.js,svg/dynamic/*.js}`（40 分片），
+  `static/js/math.js` 设 `loader.paths.fonts`；CSP 保持 `script-src 'self'`。
+* 预算：新增 `mathjax_fonts_gzip_kb ≤ 3600`（实测 3,412.6）；`mathjax_gzip_kb` 602.8、
+  `sre_worker_gzip_kb` 122.4 回到 v4 口径。
+* 决策记录：**ADR-0125** 取代 ADR-0124（后者标 superseded，保留决策史）。
+* 显式验收（本地干净构建）：MathJax 4.1.3，三页 `mjx-container` 545／533／1,206、`merrors` 0；
+  字形请求为 `…/mathjax/fonts/mathjax-newcm-font/svg/dynamic/calligraphic.js`、SRE 为
+  `…/mathjax/sre/*`，**HTTP 请求主机只有本机，CDN 请求 0**；桌面 185／移动 187 项全绿，
+  console/pageerror/requestfailed/4xx 全为 0。
+
 ## 残余
 
 * 移动端切换按钮位于“目录”抽屉顶部；抽屉关闭时不可见属预期。
