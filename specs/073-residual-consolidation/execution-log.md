@@ -461,8 +461,20 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,443、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b21.tsv`、`tasks/manifests/2026-12-10-azc-b21.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — 073 全卡独立复核与 P0 收尾（用户指令）
+
+1. **复核口径**：现场实跑，不引用旧报告。`sep check --all` 27 门 26 绿；`check terms`／`term-concepts --strict`／`check --idempotent`／`check stages` 均 exit 0；TBX `conceptEntry` 9,443、键无重复、`formerId` 5 条；`tools/*.py` 存量 195；池 71,936（`new` 57,099）但**无 `layer` 字段**；`results/` 无 netbuild 记录。
+2. **记账修正（tasks.md rev 6）**：表载 110／48／62 改实测 113／53／60；A 组 36→39（A2.2b／A2.3b／A2.5b 三 lint 门入册）；B 组 0→4（B1–B4 已勾未统计），B5 关闭后 5／5；合计差额 3＝三 lint 门。
+3. **B5 关闭**：`check stages` 红项 0（原记 ST5 红已消）；27 门唯一红为 `unittest`，6 例全在 `test_rust_parity`，因 golden 陈旧（4 例信封结构演进、2 例语料变动：`registry_rows` 9,442、`fetch_audit` rc 0↔1），非 B5 遗留、非代码回归。证据 `results/b5-close-2026-12-10.md`。
+4. **A4.3 改判**：0/4 净构记录，“部分完成”不成立，改“待执行（等日历）”。
+5. **用户裁定三项**（2026-12-10 12:57）：① 批准 P0；② 波完成判据按 deferred 合法边界执行（写入 `i-az-sweep.md` §10.1）；③ 批准并行架构（子代理只读裁定、写库单线程），并授权本会话滚动子代理、范围限 073（写入 §10.2）。
+6. **档位口径**：本批起 `A_direct`＝无歧义直译，`B_check`＝联网核证／多译法择一；存量 204 条 A_direct 不追溯改写，重定归 Z7（§10.3）。
+7. **首批并行起跑**：I-c 剩余件切片 4 片共 30 件（cap 10/5/10/10，入册上限 238 条），切片与候选摘表落 `results/az/c/slices/`，契约 `BRIEF.md`，子代理 sq1–sq4 并行只读产出，写库待主代理串行。
+8. **未提交工作树**（非本卡范围，待裁）：`rules/adr/0124`（M，MathJax 3.2.2）、`rules/adr/0125`（新，恢复 MathJax 4）二者口径互斥；`specs/008/results/orig-missing.txt`（M）、`rules/reference/translation-methodology/`（新，未跟踪）。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
 - DC-1／DC-2／DC-3、T050、shared 归属句、`bundle` 落点、任务账契约仍待裁。
 - T037 术语在线四件待有效会话恢复后复评；A4.3 的 4 周净构需日历时间。
+- 0124／0125 MathJax 口径互斥待裁。
