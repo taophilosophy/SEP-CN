@@ -445,6 +445,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,424、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b19.tsv`、`tasks/manifests/2026-12-10-azc-b19.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B20 批（心灵计算理论余项 10 条）
+
+1. **写入**：computational description→计算描述、formal syntactic description→形式句法描述、syntactic description→句法描述、memory locations→记忆位置、causal topology→因果拓扑、content-involving computationalism→内容涉入计算主义、perceptual psychology→知觉心理学、structuralist computationalism→结构主义计算主义、representational theory of mind→心灵表征理论、intentional realism→意向实在论；首见 computational-mind；TBX 9,424→9,433（并键减 1），概念行累计 194 条。
+2. **重复行处置**：`Intentional realism`（specs/058 语料回收大写键）与新小写键重复，`termbase set` 补承旧凭证后 `merge`，重渲染复绿。
+3. **归并**：`representational theory of mind` 候选仅见缩写 `cctm rtm`，按全称登记并在依据注明。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,433、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b20.tsv`、`tasks/manifests/2026-12-10-azc-b20.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

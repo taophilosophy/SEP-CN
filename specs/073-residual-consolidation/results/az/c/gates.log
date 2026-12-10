@@ -1,4 +1,4 @@
-# 073-I-c gates — 2026-12-09 起（只读三源＋184 条术语写入：pilot 15＋B2 6＋B3 12＋B4 6＋B5 5＋B6 10＋B7 10＋B8 10＋B9 10＋B10 10＋B11 10＋B12 10＋B13 10＋B14 10＋B15 10＋B16 10＋B17 10＋B18 10＋B19 10）
+# 073-I-c gates — 2026-12-09 起（只读三源＋194 条术语写入：pilot 15＋B2 6＋B3 12＋B4 6＋B5 5＋B6 10＋B7 10＋B8 10＋B9 10＋B10 10＋B11 10＋B12 10＋B13 10＋B14 10＋B15 10＋B16 10＋B17 10＋B18 10＋B19 10＋B20 10）
 
 ## sep check terms
 exit 0 hard [] dangling 0
@@ -185,5 +185,15 @@ term-concepts --strict exit 0 missing_count 0
 check terms exit 0 hard [] dangling 0
 render --check exit 0 up_to_date True entries 9424
 check --idempotent exit 0 entries 9424 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B20（心灵计算理论余项 10 条；TBX 9,433＝9,434 并键减 1；2026-12-10）
+### 初检：check terms 硬红（大写键 Intentional realism 重复）
+### 处置：termbase set 补承旧凭证 → merge 大写键 → 重渲染
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9433
+check --idempotent exit 0 entries 9433 idempotent True
 check-md exit 0
 check junk exit 0 hits 0

@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9424; keys_unique=9424; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9433; keys_unique=9433; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -23248,6 +23248,51 @@
         <langSec xml:lang="en"><termSec><term>classical computationalism</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>古典计算主义</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-752219957b46194f">
+        <descrip type="key">computational description</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">按计算过程与算法刻画认知的描述</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9430</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>computational description</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>计算描述</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-b508e2ca1937a925">
+        <descrip type="key">content-involving computationalism</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">认为计算过程可涉及语义内容的计算主义立场</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9432</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>content-involving computationalism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>内容涉入计算主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-0a669eceeb6e4061">
+        <descrip type="key">causal topology</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">计算模型所刻画的抽象因果结构</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9433</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>causal topology</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>因果拓扑</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -39589,6 +39634,21 @@
         <langSec xml:lang="en"><termSec><term>frankfurt school</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>法兰克福学派</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-3057b9ed920f37ee">
+        <descrip type="key">formal syntactic description</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">以形式化句法规则刻画心理过程的描述</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">9429</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>formal syntactic description</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>形式句法描述</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-771d127a419f95e7">
         <descrip type="key">Gale-Shapley algorithm</descrip>
         <descrip type="source">学界通行译法（匹配理论通行）；凭证 2026-11-07</descrip>
@@ -50045,18 +50105,6 @@
         <langSec xml:lang="und"><termSec><term>ཞེན་ཡུལ་</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>意向境（zhen yul，亦作“所执境”）</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-5ed98c359c01d175">
-        <descrip type="key">Intentional realism</descrip>
-        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-23</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">I</descrip>
-        <descrip type="order">4018</descrip>
-        <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>意向实在论</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-e93e37e5265ecb15">
         <descrip type="key">intentional species</descrip>
         <descrip type="source">学界通行（与 species 种相行配套，中世纪知觉论）；凭证 2026-11-08</descrip>
@@ -51832,6 +51880,23 @@
         <descrip type="firstOccurrence">computational-mind</descrip>
         <langSec xml:lang="en"><termSec><term>intentional description</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>意向描述</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-0fdb16557e78e45d">
+        <descrip type="key">intentional realism</descrip>
+        <descrip type="formerId">t-5ed98c359c01d175</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">认为意向状态真实存在且具有因果作用的立场</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind；承 specs/058 语料回收大写键 Intentional realism 的凭证（学界通行译名，审定库无对口命中，2026-11-23）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">9437</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <descrip type="alias">Intentional realism</descrip>
+        <langSec xml:lang="en"><termSec><term>intentional realism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>意向实在论</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
@@ -66324,6 +66389,21 @@
         <descrip type="firstOccurrence">computational-mind</descrip>
         <langSec xml:lang="en"><termSec><term>mental computation</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>心理计算</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-223ea13a831d9003">
+        <descrip type="key">memory locations</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">图灵机纸带上存储符号的单元</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9434</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>memory locations</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>记忆位置</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
@@ -83497,6 +83577,21 @@
         <langSec xml:lang="en"><termSec><term>phenomenal unity</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>现象统一性</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-e3be73f608b988f8">
+        <descrip type="key">perceptual psychology</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">研究知觉过程的心理学分支</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9435</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>perceptual psychology</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>知觉心理学</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -89377,6 +89472,21 @@
         <descrip type="firstOccurrence">computational-mind</descrip>
         <langSec xml:lang="en"><termSec><term>representational properties</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>表征性质</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-5ec9e330cdff7a6f">
+        <descrip type="key">representational theory of mind</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">以心理表征解释命题态度的理论</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">9436</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>representational theory of mind</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>心灵表征理论</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
@@ -102092,6 +102202,36 @@
         <descrip type="firstOccurrence">computational-mind</descrip>
         <langSec xml:lang="en"><termSec><term>scientific psychology</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>科学心理学</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e2544d0a4dd3f6ab">
+        <descrip type="key">syntactic description</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">仅按符号的句法形式刻画心理过程的描述</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9428</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>syntactic description</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>句法描述</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-2a71101df6af42e9">
+        <descrip type="key">structuralist computationalism</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">认为计算在于抽象因果结构的实现、与物理实现无关的立场</descrip>
+        <descrip type="source">学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">9431</descrip>
+        <descrip type="firstOccurrence">computational-mind</descrip>
+        <langSec xml:lang="en"><termSec><term>structuralist computationalism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>结构主义计算主义</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>

@@ -115,7 +115,7 @@
 > 前置硬门：A0；A0 的硬条件＝A1.1–A1.10＋A2.7＋A5.2–A5.4＋A5.7。A5.7 依赖 A5.2→A5.3 与 A5.2→A5.4。A5.1／A5.5／A5.6／A3 不是 I 组硬前置。
 
 - [x] I0 前置核验（A0 七条＋重钉基准＋样本试读＋写队列；`results/az/p0-preflight.md`；2026-12-09 重钉 `results/az/p0-preflight-2026-12-09.md`）
-- [ ] I-c（171，第 1；进行中：已写 184 条＝pilot 15＋B2–B19 169，callicles-thrasymachus／cancer／chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus／carnap／compatibilism／critical-theory／color／consciousness-intentionality／consciousness-temporal／computational-mind 十四件已部分，证据 `results/az/c/checkpoint.json`）
+- [ ] I-c（171，第 1；进行中：已写 194 条＝pilot 15＋B2–B20 179，callicles-thrasymachus／cancer／chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus／carnap／compatibilism／critical-theory／color／consciousness-intentionality／consciousness-temporal／computational-mind 十四件已部分，证据 `results/az/c/checkpoint.json`）
 - [ ] I-p（164，第 2）
 - [ ] I-a（161，第 3）
 - [ ] I-s（160，第 4）

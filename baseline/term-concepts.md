@@ -193,3 +193,13 @@
 | mental computation | 心灵所进行的符号操作或信息加工 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | scientific psychology | 以实验方法研究心理现象的科学学科 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | classical computationalism | 认为认知是经典符号计算的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| syntactic description | 仅按符号的句法形式刻画心理过程的描述 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| formal syntactic description | 以形式化句法规则刻画心理过程的描述 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| computational description | 按计算过程与算法刻画认知的描述 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| structuralist computationalism | 认为计算在于抽象因果结构的实现、与物理实现无关的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| content-involving computationalism | 认为计算过程可涉及语义内容的计算主义立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| causal topology | 计算模型所刻画的抽象因果结构 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| memory locations | 图灵机纸带上存储符号的单元 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| perceptual psychology | 研究知觉过程的心理学分支 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| representational theory of mind | 以心理表征解释命题态度的理论 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| intentional realism | 认为意向状态真实存在且具有因果作用的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
