@@ -112,6 +112,14 @@ logo 加载；公式页 `mjx-container`；404 页；符号图零 4xx。
   字形请求为 `…/mathjax/fonts/mathjax-newcm-font/svg/dynamic/calligraphic.js`、SRE 为
   `…/mathjax/sre/*`，**HTTP 请求主机只有本机，CDN 请求 0**；桌面 185／移动 187 项全绿，
   console/pageerror/requestfailed/4xx 全为 0。
+* 线上验收（部署 run 48485373904 success 后）：同组断言复跑通过——桌面 185／移动 187，
+  失败 0、console 0、pageerror 0、请求失败 0、4xx 0；`MathJax.version=4.1.3`，
+  `fontPath=https://taophilosophy.github.io/mathjax/fonts`；实际请求
+  `…/fonts/mathjax-newcm-font/svg/dynamic/calligraphic.js` 与
+  `…/sre/{speech-worker.js,mathmaps/base.json,en.json,nemeth.json}` 均为本站主机，
+  **主机集合只有 `taophilosophy.github.io`（另有 blob:），CDN 0**。
+  注：页面切换会中止仍在飞的懒加载（Pagefind 片段／SRE 语言地图），`net::ERR_ABORTED`
+  已单列计数、不判失败；被中止的资源均单独 200 复核。
 
 ## 残余
 
