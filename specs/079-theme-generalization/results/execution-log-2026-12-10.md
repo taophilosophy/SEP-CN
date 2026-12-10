@@ -121,6 +121,25 @@ logo 加载；公式页 `mjx-container`；404 页；符号图零 4xx。
   注：页面切换会中止仍在飞的懒加载（Pagefind 片段／SRE 语言地图），`net::ERR_ABORTED`
   已单列计数、不判失败；被中止的资源均单独 200 复核。
 
+## 控制台与 DevTools Issues 清零
+
+用户指令：“解决所有控制台提示，告警，错误”。
+
+审计口径（Playwright + CDP，线上 20 页：首页、卷首页、正文、根页、前言、404、中英，
+另做搜索/目录/深浅色交互与移动端 3 页 + 抽屉）：
+
+* `console` 全类型（log/info/warning/error）、`pageerror`、`requestfailed`、
+  响应 ≥400、CDP `Log.entryAdded`（浏览器级 deprecation/intervention/CSP）、
+  `Runtime.exceptionThrown`、`securitypolicyviolation`——**全部 0 条**（桌面与移动）。
+* Chrome DevTools **Issues** 仅 1 条：`LazyLoadImageIssue`，`/en/d/decision-theory/` 首图
+  `loading=lazy` 却在视口内（页面仍会加载，属标记无效）。
+  - 处置：新增 `tools/eager_first_image.py`，产物层把每页正文
+    （`data-pagefind-body`）第一张 `<img>` 的 `loading=lazy` 改为 `eager`，其余图片保持懒加载
+    （避免 256 图长页一次性拉全）；脚本幂等（第一张已 eager 即不再改）。
+  - 接线：`deploy.yml` 在 `zola build` 与 Pagefind 之间调用；本地验证
+    （`public-local` 构建 + 修正 326 页）Issues 0，线上部署后 Issues 0。
+* 结论：控制台与 Issues 两面板均无提示、告警、错误；未改内容与 `html/`。
+
 ## 残余
 
 * 移动端切换按钮位于“目录”抽屉顶部；抽屉关闭时不可见属预期。
