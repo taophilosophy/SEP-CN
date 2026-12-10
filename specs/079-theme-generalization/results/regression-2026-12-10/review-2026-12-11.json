@@ -1,0 +1,52 @@
+{
+  "reviewed_at": "2026-12-11T02:35:00Z",
+  "macro_batch": {
+    "local_js_total": 464,
+    "parsed_macros": 276,
+    "no_macros": 188,
+    "parse_failures": 0,
+    "main_changed": 255,
+    "supplements_changed": 107,
+    "en_files_changed": 362,
+    "baseline_hash_mismatch": 0,
+    "idempotency_changes": 0,
+    "en_integrity_slugs": 255,
+    "en_integrity_problems": 0,
+    "en_patches_checked": 4,
+    "en_patches_mismatch": 0,
+    "non_math_changed_lines": 8,
+    "non_math_note": "8 行为空行变化，无正文内容改动"
+  },
+  "live": {
+    "macro_pages": 513,
+    "status_200": 513,
+    "console_messages": 0,
+    "http_404": 0,
+    "overflow_pages": 0,
+    "logic_propositional_mjx": 726,
+    "logic_propositional_console": 0,
+    "html_textA_occurrences": 407,
+    "html_rA_occurrences": 0
+  },
+  "deploy": {
+    "successful_run": 48611545330,
+    "stuck_run": 48584797740,
+    "stuck_reason": "deploy job waiting on github-pages environment; deployment 8446237677 marked inactive",
+    "pending_run": 48607034483,
+    "concurrency_workaround": "pages -> pages-2 (shell commit 69050c3; logical diff 2 lines)",
+    "risk": "卡住的旧 run（pre-batch）若日后执行，可能覆盖批量宏展开结果；需监控或重跑"
+  },
+  "format": {
+    "logic_propositional_html_entity": 10,
+    "pre_existing": 9,
+    "math_escaped_ampersand": 1
+  },
+  "commits": [
+    "faa7a68e0",
+    "caef09b6e",
+    "e6e83b2",
+    "61787a2",
+    "69050c3",
+    "8498aabe3"
+  ]
+}

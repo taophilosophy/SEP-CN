@@ -128,5 +128,33 @@
 
 扩展 404 复核：早期单页曾在 `/en/l/logic-propositional/` 捕获 1 条 `/mathjax/input/tex/extensions/html.js` 404，发起栈为 `loadScript → load → loadAll`（MathJax 扩展加载，不是页面 `\html*` 宏）；随后线上重新部署后再测不再复现。以 **784 页全量复扫（`load`＋3 秒）为准：0 页出现 MathJax 扩展 404**。注意等待窗口必须覆盖 MathJax typeset：首轮 `DCL`＋1.5 秒会漏掉延迟扩展请求。若后续再现，直接补齐 `html.js` 或查明依赖来源。证据：`live-ext-404-summary.json`。
 
+## 10. 复核补遗（2026-12-11）
+
+### 10.1 宏展开批量复核
+
+- 范围：464 个 local.js 中 **276 个可解析出宏**，188 个为空对象或无 `macros` 键（0 个解析失败）；实际改动 **255 个主件＋107 个补充件＝362 个 en 文件**。另 21 个可解析词条因正文未使用宏而未变。
+- 一致性：255 个主件 `baseline/entries.json` 的 `sha256` 与 en 实测 **0 失配**；对当前 en 再跑一次 `expand_macros_in_markdown` **0 变化**（幂等）。
+- 质量：255 个主件 `en_integrity` 全量复跑，`problems` **0**；`check_en_patches --strict` 4 条 0 失配；`test_yuanwen*` 129 项通过。
+- 改动面：commit `caef09b6e` 的 8,201 行增删中，仅 8 行为空行变化，其余全部落在数学行；无正文内容改动。
+- 线上：513 个宏页面（主词条＋补充件，全小写路由）**全部 200、控制台 0、404 0、溢出 0**；`/en/l/logic-propositional/` 726 mjx、0 消息，HTML 中 `text{A}` 407 处、`\rA` 0 处。与 §9.1 的 784 公式页扩展 404 复扫（0 页）口径一致。
+
+### 10.2 部署事件与并发组
+
+- 成功部署：`48611545330`（pages-2）完成；线上内容为批量宏展开＋html 扩展。
+- 卡住旧运行：`48584797740`（pre-batch，sha 535eec1）自 2026-12-10T15:59Z 起 deploy 作业一直 waiting 于 `github-pages` 环境；对应 deployment `8446237677` 已标 **inactive**。
+- 并发组：为绕开被旧 deploy 占住的 `pages` 槽，壳仓 `69050c3` 把 build/deploy 并发组临时改为 **pages-2**（逻辑 diff 2 行；整文件 diff 242 行系行尾归一，非语义改动）。
+- 残留风险：旧 run 与 pending run `48607034483` 仍在队列；若 pre-batch 旧 run 日后真正执行，可能覆盖批量宏展开结果。缓解：旧 deployment 已 inactive，需在站点变更后复测；确认旧 run 清理后把并发组恢复为 `pages`。
+
+### 10.3 格式与残余
+
+- `check_format_closure` 对 `logic-propositional` 报 10 条 `html-entity`：9 条为原有正文 `&`，1 条为宏展开后数学内的 `\&`（TeX 转义，非正文实体）；`en_integrity`/补丁池均通过，未引入正文层 `&`。
+- 188 个“无宏”local.js 已逐个确认无 `macros` 键，不是解析漏；无需展开。
+- §9 的 6 页尾部丢失属上游未闭合标签/转换层问题，与本批宏展开无交集；另列。
+
+### 10.4 提交与推送状态
+
+- 内容仓、主题仓、壳仓 `git log origin/main..main` 均为空；本复核证据 `review-2026-12-11.json` 与本补遗随本次提交推送。
+- 相关提交：`faa7a68e0`（宏展开）、`caef09b6e`（批量）、`e6e83b2`（html 扩展）、`61787a2`（docs 指针）、`69050c3`（并发组）、`8498aabe3`（报告）、本补遗提交。
+
 
 
