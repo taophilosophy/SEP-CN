@@ -1,0 +1,68 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+anchored instruction	以录像故事为宏观背景、让学生在真实情境中界定并解决复杂问题的教学方式（CTGV 提出）。	科学、逻辑与数学.认知科学哲学	关联：critical thinking	D1	critical-thinking
+deutsch-wolfram thesis	有限可实现的物理系统皆可被遵循有限手段的通用计算机完美模拟这一主张（多伊奇、沃尔弗拉姆 1985）。	科学、逻辑与数学.计算与信息哲学	关联：Church-Turing thesis；关联：physical Church-Turing thesis	D1	church-turing
+equivalence argument	论证可计算性的诸种形式刻画彼此等价、因而共同支持丘奇论题的一类推理。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：Church's thesis；关联：computable function	D1	church-turing
+modest physical ctt	凡物理计算系统所能计算的函数，皆可由图灵机计算这一有限制的主张（皮西尼尼）。	科学、逻辑与数学.计算与信息哲学	关联：physical Church-Turing thesis；关联：computability theory	D1	computation-physicalsystems
+bold physical ctt	任何物理过程皆为图灵可计算的极强主张，皮西尼尼据实数多不可计算而否定之。	科学、逻辑与数学.计算与信息哲学	关联：physical Church-Turing thesis；关联：pancomputationalism	D1	computation-physicalsystems
+mapping account	以物理状态与计算状态之间存在对应、且状态转变相互映现来界定一个系统执行何种计算的说明方式。	科学、逻辑与数学.计算与信息哲学	关联：pancomputationalism；关联：computation	D2	computation-physicalsystems
+multiply realizable	同一心理状态或功能角色可由多种不同的物理状态或神经基质实现的性质。	形而上学与认识论.心灵哲学	关联：functionalism；关联：computationalism	D1	computational-mind
+computational level	马尔三层次分析中最抽象的一层，仅刻画从输入到输出的映射而不涉算法与实现。	科学、逻辑与数学.认知科学哲学	关联：computationalism；关联：algorithm	D1	computational-mind
+neural network models	以大量简单单元的加权连接与并行激活来刻画认知过程的计算模型。	科学、逻辑与数学.认知科学哲学	关联：connectionism；关联：computational model	D1	computational-mind
+evil-making properties	使行为或品格成为恶的那些特征，如造成重大伤害的动机、感受与漠视。	价值理论.元伦理学	上位：moral evil；关联：character	D2	concept-evil
+evil personhood	一个人因稳定的恶劣品质或倾向而成为恶人的那种身份，与行为的恶相区别。	价值理论.元伦理学	上位：moral personhood；关联：character	D2	concept-evil
+intolerable harm	卡德用以界定恶的核心要素：可预见且严重到使人无法合理承受的生命损害。	价值理论.规范伦理学	关联：moral evil	D2	concept-evil
+causal field	麦基用语：使某因素成其为原因的背景条件总体。	形而上学与认识论.形而上学	上位：Causation；关联：causal relevance	D2	causation-regularity
+ranking function	施波恩用以表示信念状态的函数，为每个可能世界指派非负整数以标示其意外程度。	形而上学与认识论.形而上学	关联：Causation；关联：causal inference	D1	causation-regularity
+regularity theory	把因果关联化归为事件类型之间恒定相继的立场，休谟为其经典来源。	形而上学与认识论.形而上学	上位：Causation	D1	causation-regularity
+nei-wai	儒家礼制中以家室与公务为两端、并据以分派男女职责的空间—礼制界线。	哲学传统.中国哲学	关联：yin-yang；关联：patriarchy	D1	confucian-gender
+shehui xingbie	以社会制度与文化期待而非生理差异解释男女角色分工的范畴，二十世纪八十年代后汉语学界引入。	哲学传统.中国哲学	关联：gender identity；关联：patriarchy	D2	confucian-gender
+confucian feminism	以儒家经典与礼制为资源、主张在两性关系中重建伦理秩序的当代理论取向。	价值理论.性别、种族与性哲学	上位：Confucianism	D2	confucian-gender
+coordination problem	若干行为者须就同一行动方案达成一致、且各方偏好彼此呼应的情境（刘易斯）。	科学、逻辑与数学.社会科学哲学	上位：game theory；关联：Nash equilibrium	D1	convention
+payoff matrix	以行列表格列出各行为者在每一行动组合下所得结果的博弈表示法。	科学、逻辑与数学.社会科学哲学	上位：game theory；关联：payoff function	D1	convention
+coarse correlated equilibrium	允许行为者依据粗糙的公共信号选择行动、从而较纳什均衡更易达成的均衡形式。	科学、逻辑与数学.社会科学哲学	上位：correlated equilibrium；关联：Nash equilibrium	D2	convention
+bian	后期墨家所从事的论说与驳难活动，被视为判定是非、确立标准的首要能力。	哲学传统.中国哲学	关联：chinese philosophy；关联：argumentation	D2	chinese-logic-language
+cognitive disability	智力功能与适应能力显著低于常态、并影响日常生活的状态。	价值理论.应用伦理学	上位：disability；关联：moral status / moral standing	D1	cognitive-disability
+radical cognitive disability	智力功能严重受损、以致难以审慎推理与自主决策的状态。	价值理论.应用伦理学	上位：disability；关联：impairment	D1	cognitive-disability
+species membership	个体因属于某一生物物种而获得的身份，常被用作赋予道德地位的依据。	价值理论.应用伦理学	关联：human species；关联：moral status / moral standing	D1	cognitive-disability
+flrw models	假定宇宙在大尺度上均匀且各向同性的相对论宇宙模型，为膨胀宇宙的标准背景。	科学、逻辑与数学.物理科学哲学	上位：relativistic cosmology；关联：Big Bang	D1	cosmology
+cosmological constant	爱因斯坦场方程中代表真空能量密度的项，可驱动宇宙加速膨胀。	科学、逻辑与数学.物理科学哲学	关联：relativistic cosmology；关联：Big Bang	D1	cosmology
+physics horizon	斯米克与埃利斯用语：物理学理论不再能据以作出可独立检验之预言的那条边界。	科学、逻辑与数学.物理科学哲学	关联：cosmology；关联：universe	D2	cosmology
+welfare-state capitalism	以累进税与再分配制度矫正市场结果、同时保留私有产权与市场的经济体制（罗尔斯晚期所论）。	价值理论.政治与社会哲学	关联：market economy；关联：distributive justice	D2	capitalism
+labor power	劳动者在雇佣关系中出卖的、创造价值的能力与体能总和（马克思）。	价值理论.政治与社会哲学	关联：Marxism；关联：market economy	D1	capitalism
+wage labor	以出卖劳动换取工资、且劳动过程受雇主支配的就业形式。	价值理论.政治与社会哲学	关联：Marxism；关联：market economy	D1	capitalism
+joint commitment	吉尔伯特用语：各方各自表达意愿并由此共同形成、彼此相待的联合意愿状态。	形而上学与认识论.心灵哲学	上位：collective intentionality；关联：collective commitment	D1	collective-intentionality
+shared intention	布拉特曼用语：多人各自持有并相互呼应、从而得以共同行动的态度结构。	形而上学与认识论.心灵哲学	上位：collective intentionality；关联：joint intention	D1	collective-intentionality
+collective acceptance	群体成员共同把某命题当作推理与行动的前提，而不必各自相信其为真。	形而上学与认识论.心灵哲学	上位：collective intentionality；关联：joint intention	D1	collective-intentionality
+backward causation	主张原因在时间上晚于其结果、因果作用沿时间反方向运行的假说。	形而上学与认识论.形而上学	关联：Causation；关联：Retrocausality	D1	causation-backwards
+bilking argument	布莱克与弗卢提出的反驳：若在结果出现后可介入阻止所谓原因，该关系便非回溯运行。	形而上学与认识论.形而上学	关联：Causation；关联：Retrocausality	D2	causation-backwards
+advanced waves	波动方程的回溯解所对应的、沿时间反向传播的波，常被引为回溯因果的物理例证。	科学、逻辑与数学.物理科学哲学	关联：Retrocausality	D1	causation-backwards
+filial piety	子女对父母所负的赡养、顺从与丧祭义务，儒家视为仁德之本与教化起点。	哲学传统.中国哲学	上位：Confucianism	D1	comparphil-chiwes
+radical incommensurability	不同传统之间缺乏共同尺度、以致无法在不失真的前提下互译或互评的主张。	形而上学与认识论.认识论	上位：incommensurability	D2	comparphil-chiwes
+endoplasmic reticulum	细胞质中由膜围成的管道与囊泡网络，参与蛋白质的合成、修饰与运输。	科学、逻辑与数学.生物哲学		D1	cell-biology
+golgi apparatus	由扁平膜囊堆叠而成、对蛋白质进行加工分类与包装的细胞器。	科学、逻辑与数学.生物哲学		D1	cell-biology
+cell fractionation	用离心把破碎后的细胞按组分密度与大小逐级分开、以便分别研究其功能的方法。	科学、逻辑与数学.生物哲学		D1	cell-biology
+five agents	木火土金水五类基本力量及其相生相克关系，用以解释自然与人事的变化。	哲学传统.中国哲学	关联：yin-yang；关联：chinese philosophy	D1	chinese-phil-science
+jixia academy	战国齐都临淄城下的官办学术机构，诸子在此讲学论辩、著书立说。	哲学传统.中国哲学	关联：chinese philosophy	D1	chinese-phil-science
+uncivil disobedience	违反法律且不遵循公开、非暴力、愿受罚等规范的政治抗议行动。	价值理论.政治与社会哲学	上位：civil disobedience	D2	civil-disobedience
+principled disobedience	出于坚定的道德或政治信念而故意违法、无论是否合乎公民不服从全部标准的行动。	价值理论.政治与社会哲学	上位：civil disobedience	D2	civil-disobedience
+last resort	在合法渠道均已用尽之后才可采取的非常行动这一正当性条件。	价值理论.政治与社会哲学	关联：civil disobedience	D1	civil-disobedience
+mental paint	布洛克用语：经验中承载现象性质、本身却不表征外物的内在特征。	形而上学与认识论.心灵哲学	关联：representationalism；关联：qualia	D2	consciousness-representational
+strong representationalism	主张现象特征完全由表征内容穷尽、不承认任何非表征现象残余的立场。	形而上学与认识论.心灵哲学	上位：representationalism	D1	consciousness-representational
+inverted earth	布洛克设想的思想实验：地球颜色词与感受质互换而行为不变，以检验表征主义。	形而上学与认识论.心灵哲学	关联：representationalism；关联：qualia	D2	consciousness-representational
+cultural evolution	文化特征通过变异、选择与传递而在群体间随时间变化的过程。	科学、逻辑与数学.认知科学哲学	关联：cultural adaptation；关联：evolutionary psychology	D1	culture-cogsci
+dual inheritance	人类文化特征的传递与基因演化并行、且两者相互作用的理论框架。	科学、逻辑与数学.认知科学哲学	关联：cultural adaptation；关联：evolutionary psychology	D2	culture-cogsci
+social learning	通过观察他人行为及其后果而获得技能与信念的学习方式。	科学、逻辑与数学.认知科学哲学	关联：imitation；关联：cultural adaptation	D1	culture-cogsci
+arts faculty	中世纪巴黎大学中讲授七艺、并为神学与法学预备生的基础学部。	西方哲学史.中世纪哲学	关联：medieval philosophy	D1	condemnation
+censured propositions	1277 年巴黎主教坦皮尔所列、被判定为异端或危险的 219 条论题。	西方哲学史.中世纪哲学	关联：medieval philosophy	D1	condemnation
+parisian articles	上述 219 条论题的汇编称名，原题《在英格兰与巴黎所谴责之错误集》。	西方哲学史.中世纪哲学	关联：medieval philosophy	D2	condemnation
+fa	先秦政治思潮中公开颁行的成文规则与标准，涵盖刑赏、名分与职守。	哲学传统.中国哲学	关联：Legalism；关联：chinese philosophy	D1	chinese-legalism
+shi	君主凭其职位而拥有的号令臣民之权，与刑赏规则、驭臣之术并列为治术三要素。	哲学传统.中国哲学	关联：Legalism；关联：chinese philosophy	D2	chinese-legalism
+cloned embryos	经体细胞核移植或胚胎分裂产生、尚处早期发育阶段的胚胎。	科学、逻辑与数学.生物哲学	关联：reproductive cloning；关联：stem cell	D1	cloning
+somatic cell	除生殖系以外的身体各类细胞，其核可移入去核卵以复制个体。	科学、逻辑与数学.生物哲学	关联：somatic cell nuclear transfer (SCNT)	D1	cloning
+uniform circular motion	天体沿圆形轨道以恒定角速度运行的运动，为古代天文学的基本预设。	西方哲学史.文艺复兴与宗教改革	关联：Copernicanism	D1	copernicus
+psychological certainty	主体对命题毫无怀疑、无法设想其为假的感受状态，与命题确有保证相区别。	形而上学与认识论.认识论	上位：certainty；关联：epistemic certainty	D1	certainty
+non-deceiving god	笛卡尔用以担保清楚分明知觉之真理性、且非骗子的神。	形而上学与认识论.认识论	关联：certainty；关联：Cartesian Skeptical Argument	D2	certainty
+middle nature	康威体系中处于神与受造自然之间、传递生命与作用的中介存在（她以基督当之）。	西方哲学史.近代哲学	关联：Neoplatonism；关联：substance	D1	conway
+third species	康威三分序列中最低的一层，其所谓受造自然，兼具精神性与可变性。	西方哲学史.近代哲学	关联：substance；关联：emanation	D2	conway
+created substance	康威体系中由神流溢而出、与神同具精神性却可变的万物。	西方哲学史.近代哲学	关联：substance；关联：emanation	D1	conway
+dialogue form	以人物交谈推进论证的写作形式，西塞罗借以引介希腊哲学于拉丁文。	西方哲学史.古代哲学		D1	cicero

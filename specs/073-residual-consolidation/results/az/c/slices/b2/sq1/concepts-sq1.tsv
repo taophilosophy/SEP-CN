@@ -1,0 +1,78 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+individual constants	形式语言中用来指称论域特定对象的初始符号，与谓词和变项分列。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：first-order logic；关联：quantifier	D1	carnap.inductive-logic
+similarity circles	准分析所得、由彼此相似且极大化的基本经验构成的类，为构造性质概念的起点。	科学、逻辑与数学.一般科学哲学	关联：similarity；关联：phenomenalist constitution	D1	carnap.aufbau
+epsilon terms	由希尔伯特 ε 算子作用于公式所得的指称词项，可在理论中替代存在量化。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：epsilon calculus；关联：existential quantifier	D1	carnap.reconstruct-sci-theories
+apparent motion	静止画面快速连续呈现而被知觉为位移运动的现象，为电影模型所援引。	形而上学与认识论.心灵哲学	关联：temporal experience；关联：cinematic model	D1	consciousness-temporal
+visible persistence	刺激撤除后视知觉痕迹在短时间内存留的现象，约持续数十至数百毫秒。	形而上学与认识论.心灵哲学	关联：temporal experience；关联：cinematic model	D2	consciousness-temporal.specious-present
+static snapshots	电影模型所设想的彼此独立、不含内部变化的瞬间经验片段。	形而上学与认识论.心灵哲学	上位：cinematic model；关联：temporal experience	D1	consciousness-temporal
+unnaturalness argument	以造物跨越物种界限为不自然、故属不当为由的反对理由。	价值理论.应用伦理学	关联：chimera；关联：species	D1	chimeras
+dignity-grounding capacities	被视为赋予个体以人的尊严的那些认知与情感能力。	价值理论.应用伦理学	上位：human dignity；关联：chimera	D1	chimeras
+moral confusion argument	以造物会搅乱人兽界限的社会理解、故应禁止为由的论证。	价值理论.应用伦理学	关联：chimera；关联：species	D1	chimeras
+polynomial hierarchy	多项式时间图灵机交替使用存在与全称量词所定义的复杂性类的层级。	科学、逻辑与数学.计算与信息哲学	上位：complexity；关联：polynomial time	D1	computational-complexity
+space complexity	计算过程中图灵机纸带格子数随输入规模增长的函数度量。	科学、逻辑与数学.计算与信息哲学	上位：complexity；关联：polynomial time	D1	computational-complexity
+cobham-edmonds thesis	断言可有效计算的函数恰为多项式时间可计算函数的论题。	科学、逻辑与数学.计算与信息哲学	关联：polynomial time；关联：computability theory	D1	computational-complexity
+common interests	社群成员彼此共享、须由共同安排加以满足的那些利益。	价值理论.政治与社会哲学	上位：common good	D1	common-good
+sectional interests	特定群体或派系特有、未必与全体成员共享的利益。	价值理论.政治与社会哲学	关联：common good	D1	common-good
+least advantaged	罗尔斯式分配视角下处境最差的社会成员群体。	价值理论.政治与社会哲学	关联：common good；关联：equality	D1	common-good
+causal asymmetry	因果关联在时间方向与解释顺序上表现出的单向特征。	科学、逻辑与数学.物理科学哲学	关联：causal relation；关联：temporal passage	D1	causation-physics
+green’s functions	线性微分算子的逆核，用以由源项叠加出系统的响应。	科学、逻辑与数学.物理科学哲学	关联：causal relation	D1	causation-physics
+dominant cause	诸多共同起作用的条件中对结果贡献最大、可用于解释结果的那一项。	科学、逻辑与数学.物理科学哲学	关联：causal relation	D2	causation-physics
+equal protection	宪法要求法律对处于类似处境者给予同等对待的原则。	价值理论.法哲学	上位：equality；关联：civil rights	D1	civil-rights
+antidiscrimination rights	免受基于特定身份特征的差别对待的法定请求权。	价值理论.法哲学	关联：discrimination；关联：civil rights	D1	civil-rights
+black codes	美国内战後南部各州限制黑人自由、迁徙与缔约的成文法规。	价值理论.法哲学	关联：civil rights	D2	civil-rights
+faithfulness condition	要求因果图蕴含的独立性关系与概率分布完全对应的预设。	科学、逻辑与数学.一般科学哲学	关联：causal relation；关联：algorithm	D1	causation-probabilistic
+background context	评估某因素是否提高结果概率时被固定下来的其余条件。	科学、逻辑与数学.一般科学哲学	关联：causal relation	D1	causation-probabilistic
+causal relata	因果陈述中充任原因与结果位置的事件或事实。	形而上学与认识论.形而上学	关联：causal relation	D1	causation-probabilistic
+unity thesis	断言同一主体在某一时刻的全部现象意识状态必然相互贯通的命题。	形而上学与认识论.心灵哲学	关联：phenomenal unity；关联：unity of consciousness	D1	consciousness-unity
+phenomenal disunity	同一主体在某一时刻的意识状态缺乏整体贯通的情形。	形而上学与认识论.心灵哲学	关联：phenomenal unity；关联：unity of consciousness	D1	consciousness-unity
+access unity	若干意识状态的内容可为同一套消费系统共同取用的性质。	形而上学与认识论.心灵哲学	关联：unity of consciousness；关联：attention	D1	consciousness-unity
+broad content	依赖主体所处环境的对象、因而不随内部状态改变的心理内容。	形而上学与认识论.语言哲学	关联：narrow content；关联：Twin Earth	D1	content-narrow
+conceptual role semantics	以表达式在推理与知觉中的角色来判定其意义的理论。	形而上学与认识论.语言哲学	关联：narrow content；关联：intentionality	D1	content-narrow
+content assignment	按规则为每一心理状态系统性地配定其所表征内容的做法。	形而上学与认识论.语言哲学	关联：narrow content；关联：Twin Earth	D2	content-narrow
+cursive script	汉代以来形成的笔画连绵省简、便于疾书的字体。	价值理论.美学	关联：aesthetics；关联：aesthetic value	D1	chinese-painting-calligraphy
+brush stroke	书写或绘画中一笔落下所形成的、可见运行力度的痕迹。	价值理论.美学	关联：aesthetics	D1	chinese-painting-calligraphy
+xin	古典中国思想中兼摄知觉、情感与思虑的心之官能。	哲学传统.中国哲学	上位：mind；关联：xing	D1	chinese-mind
+jian ai	墨家主张无差等地爱一切人的伦理原则。	哲学传统.中国哲学	关联：ren	D1	chinese-mind
+shi fei	区分正当与不当、可作与不可作的规范判断能力。	哲学传统.中国哲学	关联：ren	D1	chinese-mind
+mereological essentialism	认为一个整体的每一部分对该整体而言都是本质构成的学说。	形而上学与认识论.形而上学	上位：mereology	D1	chisholm
+brentano’s thesis	一切心理现象皆指向某个对象的论断，为意向性学说之滥觞。	形而上学与认识论.心灵哲学	关联：intentionality	D1	chisholm
+ens per alio	齐硕姆本体论中须依赖他物方能存在的那类实体。	形而上学与认识论.形而上学	上位：being；关联：substance	D2	chisholm
+democratic citizenship	在民主政体中成员享有的、参与集体自治的平等身份。	价值理论.政治与社会哲学	上位：citizenship；关联：democracy	D1	citizenship
+differentiated citizenship	按群体差异配置不同权利与承认的成员资格安排。	价值理论.政治与社会哲学	上位：citizenship；关联：equality	D1	citizenship
+social rights	获得基本生活保障与公共服务的成员资格性请求权。	价值理论.政治与社会哲学	上位：citizenship；关联：equality	D1	citizenship
+filial piety	子女对父母应尽的敬养与顺从之德。	哲学传统.中国哲学	关联：Confucian；关联：junzi	D1	confucius
+ritual propriety	依礼制节文而行、使情感与身份各得其分的举止规范。	哲学传统.中国哲学	关联：Confucian；关联：ren	D1	confucius
+liberal universalism	主张自由主义价值适用于一切社会的立场。	价值理论.政治与社会哲学	关联：communitarianism；关联：nationalism	D1	communitarianism
+asian values	1990 年代东亚政要与学者用以抗衡西方公民自由的话语。	价值理论.政治与社会哲学	关联：communitarianism	D1	communitarianism
+communal life	以共同实践与共享理解为基础的群体生活方式。	价值理论.政治与社会哲学	关联：communitarianism；关联：solidarity	D1	communitarianism
+meaningful human control	要求致命或重大决策的关键环节始终处于人类理解与否决能力之内的原则。	价值理论.应用伦理学	关联：responsibility；关联：autonomy	D1	computing-responsibility
+technological artifacts	由人类设计制造、承载特定功能与用途的人造对象。	科学、逻辑与数学.计算与信息哲学	关联：responsibility；关联：agency	D1	computing-responsibility
+ethical agents	能依据伦理规范作出判断并据以行动的实体，分隐性、显性与完全三类。	科学、逻辑与数学.计算与信息哲学	关联：agency；关联：responsibility	D1	computing-responsibility
+conceptual space	由既有概念及其组合规则所界定的、可供探索的可能思想区域。	价值理论.美学	上位：creativity	D1	creativity
+divergent thinking	由一个起点向多个方向生成多种候选答案的思维样式。	价值理论.美学	关联：creativity	D1	creativity
+insight	问题解决中突然出现、因表征重组而得的领会。	价值理论.美学	关联：creativity	D2	creativity
+polythetic approach	以若干特征的部分具备而非单一本质来划定类别的做法。	形而上学与认识论.宗教哲学	上位：concept	D2	concept-religion
+monothetic definition	以一组必要且充分条件划定类别界限的界定方式。	形而上学与认识论.宗教哲学	上位：concept	D2	concept-religion
+social genus	由社会互动与制度实践构成、可容纳多种形态的类别。	形而上学与认识论.宗教哲学	关联：institution	D1	concept-religion
+ens reale	克劳伯格本体论中最狭义的存有，专指实体而非其样态。	西方哲学史.近代哲学	上位：being；关联：substance	D1	clauberg
+esse objectivum	观念在心灵中被把握时所具的存在方式，与心外实存相对。	西方哲学史.近代哲学	关联：being；关联：intentionality	D2	clauberg
+corporeal substance	广延的、由部分构成的物质性实体，为笛卡尔物理学争议之焦点。	西方哲学史.近代哲学	上位：substance；关联：dualism	D1	clauberg
+kantian constructivism	以实践理性的自我立法程序生成道德与政治规范的立场。	价值理论.元伦理学	上位：constructivism；关联：categorical imperative	D1	constructivism-metaethics
+humean constructivism	认为规范出自行动者既有欲望经实践推理所作的整合。	价值理论.元伦理学	上位：constructivism；关联：normativity	D1	constructivism-metaethics
+constitutive norms	使某类活动成为其所是的规则，违之则不成其为该活动。	价值理论.元伦理学	关联：normativity；关联：agency	D1	constructivism-metaethics
+pure concepts	克罗齐美学中兼具表达性、普遍性与具体性并由先天综合起作用的概念。	价值理论.美学	关联：idealism；关联：aesthetics	D1	croce
+pseudo concepts	克罗齐用以指称仅具抽象普遍性或实用性的表象，与纯粹概念对举。	价值理论.美学	关联：aesthetics	D1	croce
+historical materialism	以生产方式变迁解释社会结构与意识形态更替的学说。	西方哲学史.现代哲学	关联：idealism；关联：sociology	D1	croce
+positive philosophy	孔德主张以观察与实验确立的规律取代神学与形而上学思辨的体系。	西方哲学史.现代哲学	上位：positivism；关联：sociology	D1	comte
+spiritual power	孔德设想由学者与教士行使、用以引导舆论与教育的非强制权威。	西方哲学史.现代哲学	关联：positivism；关联：sociology	D1	comte
+positive spirit	以观察、实验与规律探求为取向的理智态度。	西方哲学史.现代哲学	关联：positivism	D1	comte
+fitness theory	以道德要求是否契合人的理性本性来奠定其约束力的学说。	西方哲学史.近代哲学	关联：obligation；关联：moral obligation	D1	cockburn
+moral fitness	行为或规则与理性存在者本性相契合的性质。	西方哲学史.近代哲学	关联：obligation	D1	cockburn
+moral cosmopolitanism	主张每个人对一切人均负有同等基本道德义务的立场。	价值理论.政治与社会哲学	上位：cosmopolitanism	D1	cosmopolitanism
+economic cosmopolitanism	以全球市场与自由贸易推进人类联合的主张。	价值理论.政治与社会哲学	上位：cosmopolitanism	D1	cosmopolitanism
+cosmopolitan ideal	视全人类为一道德共同体并据此安排制度与忠诚的构想。	价值理论.政治与社会哲学	上位：cosmopolitanism	D1	cosmopolitanism
+explanatory schema	认知科学中贯通计算、表征与神经实现诸层次的一般解释框架。	科学、逻辑与数学.认知科学哲学	上位：cognitive science	D1	cognitive-science
+theoretical neuroscience	以数学模型刻画神经系统计算与表征的交叉研究领域。	科学、逻辑与数学.认知科学哲学	关联：neuroscience；关联：cognitive science	D1	cognitive-science
+computational procedures	按规则对符号逐步实施变换、可机械执行的操作序列。	科学、逻辑与数学.认知科学哲学	关联：algorithm；关联：cognitive science	D2	cognitive-science
+stage theory	把发展描述为若干年龄相关且结构不同的相继时期的学说。	价值理论.应用伦理学	关联：development	D2	childhood
+aristotelian conception	以四因与潜能—现实说明儿童成长在数上连续的看法。	西方哲学史.古代哲学	关联：development；关联：Aristotelianism	D2	childhood

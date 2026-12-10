@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "sq-batch-1-complete",
+  "status": "b2-complete",
   "at": "2026-12-10",
   "baseline": {
     "head": "1ca9f66c9",
@@ -252,7 +252,7 @@
     "(本批明细见 writeplan-2026-12-10.tsv)",
     "(本批明细见 writeplan-2026-12-10.tsv)"
   ],
-  "concept_rows": 370,
+  "concept_rows": 791,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -546,7 +546,7 @@
     "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
     "adjudication": "results/az/c/adjudication-b21.tsv"
   },
-  "registered_total": 370,
+  "registered_total": 791,
   "sq_batches": {
     "sq1": {
       "slugs": [

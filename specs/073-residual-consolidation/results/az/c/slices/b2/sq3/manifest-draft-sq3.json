@@ -1,0 +1,282 @@
+[
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "church",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（可计算性／语言哲学）；原文语境核读 en/c/church.md；termbase 只读核对已登记键（丘奇论题／定理不再重复登记）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "counterfactuals",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（条件句语义、认知科学）；与首批已登记 variably strict／strict analysis／accessible world 分列避重",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "collective-responsibility",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（行动哲学、责任理论）；候选多为截断短语，记 deferred",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "causation-metaphysics",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（因果形而上学）；神经元图见 en/c/causation-metaphysics.figdesc.md",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "consciousness-neuroscience",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（意识科学、视觉科学）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "corruption",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（中译本《什么可以打败美国》余丽娜译，文汇出版社 2018：“依赖性腐败”“机构腐败”）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "ceteris-paribus",
+    "new_terms": 1,
+    "merges": [],
+    "basis": "学界通行（Schurz 2002 比较／排他两类 CP 定律）；首批已登记 15 条，本片仅补 1 条",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "causation-counterfactual",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（反事实因果理论、结构方程模型）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "coercion",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（强制理论、政治哲学）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "closure-epistemic",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（认识论闭合之争、传递失败）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "compositionality",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（形式语义学、语言哲学）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "conservation-biology",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（Sarkar 2002 题名仍为英文，place prioritization 无中文学界定译）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "cyrenaics",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "学界通行（古代哲学）；pathê 已于库内登记，未重复",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "contractualism",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（契约论；reasonably reject、convergence argument）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "category-mistakes",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（语言哲学；无意义／无真值两派与预设失败）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "constructivism-political",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（罗尔斯政治建构主义、理性直觉主义）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "concepts",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（概念结构三大理论）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "contract-law",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（合同法、法经济学通行中译）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "clarke",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "学界通行（宗教哲学；神圣自由、道德属性）；Homogeneity Principle 语境不足以定性，记 deferred",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "contractarianism-contemporary",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（政治哲学、博弈论）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "chinese-metaphysics",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "原文具见 en/c/chinese-metaphysics.md（ti／yong 对举）；qi 键已存，vital energy 未重复登记",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "categories",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（亚里士多德范畴学说、sortal 理论）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "content-externalism",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（心灵外在主义、延展心灵论）；extended mind 为库内既有键，仅作关系目标",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "crescas",
+    "new_terms": 1,
+    "merges": [],
+    "basis": "原文具见 en/c/crescas.md §4“Critiques of Aristotelian science”",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "conceptual-art",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（中文 SEP 译稿《概念艺术》、分析美学“艺术本体论”均作“载体媒介”“认知价值”）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "change",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文自释（en/c/change.md：Priest 电影式观点、von Wright 连续变化）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "carneades",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "学界通行（希腊化认识论；认知印象／可信印象）",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 3,
+    "slug": "collingwood-aesthetics",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "原文自释（en/c/collingwood-aesthetics.md：art proper、raw material）；候选仅 2 条，已穷尽",
+    "date": "2026-12-10",
+    "owner": "sq3"
+  }
+]

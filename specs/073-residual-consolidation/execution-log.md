@@ -488,9 +488,21 @@
 9. **子代理遗留处置**：sq4 报 6 条 `verify`（mapping account／group intentions／absolute explanation／complete explanation／structural counterfactuals／causal relata）**未写**，待回源；三片共提出并键申请约 15 组、疑似撞形若 4 组、工作行 6 条、人名 1 待核，均交主代理后续批次与 D 组，本批不并键。
 10. **发现（交 A 组／069）**：① 装配产物 `baseline/term-concepts.md` 缺“由 TBX 生成”的路径，只能追加维护，属装配链缺口，建议 069 增 `termbase render --kind concepts`；② 候选表 v2 与 TBX 的时点差会持续制造“假 new”，建议 `term_harvest` 或 prescreen 每次运行前重算 state。
 
+## 2026-12-10 — I-c 第二批（b2）六片并行与全波覆盖
+
+1. **分片**：剩余 166 件按剩余队列轮转分六片（27–28 件／片），cap＝3，每片上限 81–84 条；契约 `slices/b2/BRIEF-b2.md`。候选摘表已按**当前** TBX 键预滤，避免第一批的“假 new”。
+2. **裁定**：六片均自跑校验器 0 问题；主代理独立复算 6/6 通过（件 166／裁定行 497／入册 421／概念 421）。
+3. **写库**（三批，单线程）：b2a＝sq2+sq6（146）→ b2b＝sq1+sq3（151）→ b2c＝sq4+sq5（124）；合计 **421 条**，TBX 9,609→**10,030**；`c` 波累计登记 370→**791**，覆盖 165／171 件。
+4. **写入故障与处置**：第 16 条 `termbase add` 返回 rc=3（EXIT_DATA_ERROR），单条重跑即成功；判定为 Windows 文件占用竞态（子代理并发读 TBX，写入走临时文件＋改名）。已在执行器加「仅对 rc=3 退避重试，最多 3 次并留痕」，不改其余失败语义；残留 `.terms.tbx.tmp-25544` 已清，库完整性 `idempotent=true`。
+5. **CI 红与修复**：`check quotes`（直角引号总检）112 处违规，全部来自本批依据串中的 `「」`。修法：23 条走 `termbase set --field source_ref` 归一为 `“”`，`baseline/term-concepts.md` 22 行同步，重渲染；并在 `azc_write_plan.py`／`azc_concepts_append.py` 加 `norm_quote()` 防复发。修后本地 `check quotes` ok，`sep check --all` 26／27 绿（唯一红仍为 unittest 的 golden 陈旧）。
+6. **记账**：`c.tsv` 逐件回填（171 行，状态按「部分＞待补＞完成」合并）；`checkpoint.json` `registered_total`＝791、`concept_rows`＝791、状态 `b2-complete`；六片 manifest 按**实际写入**生成（`tasks/manifests/2026-12-10-azc-sqN-b2.json`）。
+7. **未写与待裁**：六片共 11 条 `verify` 未写（mapping account、group intentions、absolute explanation、complete explanation、structural counterfactuals、causal relata、métissage、container view、tuistic preferences、borderline contradictions 等）；并键申请约 20 组、疑似撞形 10 余组、工作行 16 条、`conscientia` 与 `woodin cardinals` 待裁，均未并入本批。
+8. **口径**：`rule-consequentialism` 库内已是合并键（`Rule Consequentialism / rule-consequentialism`），候选拆分形不得新建行；`curry’s paradox` 等 U+2019 变体一律键形归一、不另立。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
 - DC-1／DC-2／DC-3、T050、shared 归属句、`bundle` 落点、任务账契约仍待裁。
 - T037 术语在线四件待有效会话恢复后复评；A4.3 的 4 周净构需日历时间。
 - 0124／0125 MathJax 口径互斥待裁。
+- golden 6 例重录（A3.1／Z1 前置，须早于 A3.2 删 Python）。

@@ -1,0 +1,86 @@
+slug	key	type	freq	grade	translation	basis	exit
+carnap	individual constants	phrase	16	A_direct	个体常项	学界通行（数理逻辑）；首见 carnap.inductive-logic（$L_N$ 以一列个体常项为基础）；与谓词、变项分列	registered
+carnap	similarity circles	quoted	16	A_direct	相似圈	《世界的逻辑构造》中译通行语（Ähnlichkeitskreise，准分析所得极大相似类）；原文见 carnap.methodology:71	registered
+carnap	epsilon terms	phrase	15	A_direct	ε 项	学界通行（希尔伯特 ε 算子；库内已有 ε 演算、ε 公理）；原文见 carnap.reconstruct-sci-theories:232	registered
+carnap	logically true	phrase	17	A_direct	逻辑真	库内已有 logical truth＝逻辑真理，本键仅形容词形，折叠后语义同指；申请并键、本片不重复入册	verify
+carnap	observational terms	phrase	21	A_direct	观察词项	库内已有 observation terms（观察词项），仅 observational／observation 词形差异；申请并键、本片不重复入册	verify
+consciousness-temporal	apparent motion	quoted	7	A_direct	似动	心理学通行（格式塔运动知觉研究，“似动现象”）；原文见 consciousness-temporal:807 脚注	registered
+consciousness-temporal	visible persistence	italic	6	B_check	视觉持存	汉语文献多作“图像持久性／视觉暂留”，本篇取“持存”以与滞留（retention）族分流；WebSearch 核证 2026-12-10（hci.top《人机交互手册》A1.30.1、百度百科“视觉暂留”）；多译法择一	registered
+consciousness-temporal	static snapshots	phrase	6	A_direct	静态快照	学界通行（电影模型论战用语）；原文见 consciousness-temporal:225；与 specious present 对立	registered
+consciousness-temporal	duree	foreign	5	A_direct	绵延	库内已有 duration＝绵延（柏格森义），本键为法语原词转写，语义同指；申请并键、本片不重复入册	verify
+chimeras	unnaturalness argument	person	44	A_direct	不自然性论证	学界通行（生物伦理学）；原文见 chimeras:25（专节）；候选池误标 person，按术语登记	registered
+chimeras	dignity-grounding capacities	phrase	28	A_direct	奠定尊严的能力	直译；篇中界定人的尊严源于某些认知与情感能力（chimeras:131）；首见 chimeras	registered
+chimeras	moral confusion argument	phrase	9	A_direct	道德混乱论证	学界通行（Robert／Baylis 用语）；原文见 chimeras:63（专节）	registered
+computational-complexity	polynomial hierarchy	person	14	A_direct	多项式层级	学界通行（计算复杂性，PH）；原文见 computational-complexity:319；候选池误标 person	registered
+computational-complexity	space complexity	phrase	12	A_direct	空间复杂度	学界通行；原文见 computational-complexity:61；与 time complexity 对举	registered
+computational-complexity	cobham-edmonds thesis	italic	13	B_check	科巴姆-埃德蒙兹论题	多译法择一；WebSearch 核证 2026-12-10（Edgepedia 中文“艾伦·科巴姆”“杰克·埃德蒙兹”条与 jovanaeducation 术语页均作“科巴姆—埃德蒙兹论题”，亦作“库汉姆—爱德蒙茨论题”）	registered
+common-good	common interests	phrase	47	A_direct	共同利益	学界通行（政治哲学）；原文见 common-good:7（共同善所满足的共享利益）	registered
+common-good	sectional interests	phrase	14	A_direct	局部利益	学界通行（政治哲学，与 common interests 对举）；原文见 common-good:111	registered
+common-good	least advantaged	phrase	12	A_direct	最不利者	罗尔斯学说通行汉译；原文见 common-good:119（差别原则语境）	registered
+common-good	prioritarianism	ism	7	A_direct	优先主义	库内已有 prioritarian / Prioritarianism＝优先主义，仅词形差异；申请并键、本片不重复入册	verify
+causation-physics	causal asymmetry	phrase	17	A_direct	因果不对称性	学界通行（物理哲学）；原文见 causation-physics:172；与时间反演对称性对举	registered
+causation-physics	green’s functions	phrase	11	A_direct	格林函数	数学物理通行汉译；原文见 causation-physics:166（专节 2.5.2）；指系统对源项的响应核	registered
+causation-physics	dominant cause	italic	8	A_direct	主导原因	学界通行（Frisch 用语）；原文见 causation-physics:52	registered
+civil-rights	equal protection	person	22	A_direct	平等保护	美国宪法学通行汉译（第十四修正案平等保护条款）；原文见 civil-rights:11；候选池误标 person	registered
+civil-rights	antidiscrimination rights	quoted	12	A_direct	反歧视权利	学界通行（美国民权法研究）；原文见 civil-rights:7；与库内 Antidiscrimination Principle＝反歧视原则 分列	registered
+civil-rights	black codes	person	7	A_direct	黑人法典	美国史通行汉译；原文见 civil-rights:31；内战后南部各州限制黑人自由之立法	registered
+causation-probabilistic	faithfulness condition	person	11	A_direct	忠实性条件	学界通行（Spirtes／Pearl 因果图理论）；原文见 causation-probabilistic:301；候选池误标 person	registered
+causation-probabilistic	background context	phrase	14	A_direct	背景语境	学界通行（概率因果论，辛普森悖论语境）；原文见 causation-probabilistic:188（专节 2.4）	registered
+causation-probabilistic	causal relata	phrase	5	A_direct	因果相关项	学界通行（因果形而上学）；原文见 causation-probabilistic:82（the relata of the causal claim）	registered
+consciousness-unity	unity thesis	person	37	A_direct	统一性论题	学界通行（意识统一性研究）；原文见 consciousness-unity:23；候选池误标 person	registered
+consciousness-unity	phenomenal disunity	phrase	14	A_direct	现象的不统一	学界通行（与 phenomenal unity 对举）；原文见 consciousness-unity:194	registered
+consciousness-unity	access unity	phrase	13	A_direct	通达统一	学界通行（Block 现象／通达二分）；原文见 consciousness-unity:38；与 access disunity 对举	registered
+content-narrow	broad content	phrase	50	A_direct	宽内容	学界通行（与库内 narrow content＝窄内容 对举）；原文见 content-narrow:21	registered
+content-narrow	conceptual role semantics	phrase	6	A_direct	概念角色语义学	学界通行（Block／Harman）；原文见 content-narrow:119	registered
+content-narrow	content assignment	quoted	13	A_direct	内容指派	直译（YVH 系统性内容配定）；原文见 content-narrow:225	registered
+chinese-painting-calligraphy	cursive script	phrase	25	A_direct	草书	书学通行（张怀瓘《书断》列草书一体）；原文见 chinese-painting-calligraphy:77	registered
+chinese-painting-calligraphy	brush stroke	phrase	7	A_direct	笔触	画学通行；原文见 chinese-painting-calligraphy:35	registered
+chinese-mind	xin	italic	10	A_direct	心（heart-mind）	原文以 *xin* 与 heart-mind 对举（chinese-mind:7、386）；库内 benxin＝本心、xinxue＝心学 同族，单字键未登记；首见 chinese-mind	registered
+chinese-mind	jian ai	italic	6	A_direct	兼爱	墨家通行汉译；原文见 chinese-mind:107（*jian ai*）；与儒家 ren＝仁 分列	registered
+chinese-mind	shi fei	phrase	8	A_direct	是非	原文作 *shi/fei*（chinese-mind:161、195），孟学通行语；首见 chinese-mind	registered
+chisholm	mereological essentialism	phrase	7	A_direct	部分论本质主义	学界通行（Chisholm 1973）；原文见 chisholm:137	registered
+chisholm	brentano’s thesis	phrase	10	A_direct	布伦塔诺论题	学界通行（意向性学说）；原文见 chisholm:240（专节 8）	registered
+chisholm	ens per alio	italic	9	A_direct	依存存在者	经院本体论通行汉译（与 ens per se 自存对举）；原文见 chisholm:123	registered
+chisholm	prima facie obligation	phrase	5	A_direct	初显义务	库内已有 prima facie duty＝初显义务，语义同指（罗斯用语）；申请并键、本片不重复入册	verify
+citizenship	democratic citizenship	phrase	7	A_direct	民主公民身份	学界通行（政治哲学）；原文见 citizenship:95	registered
+citizenship	differentiated citizenship	phrase	5	A_direct	差异化公民身份	学界通行（Young／Kymlicka 讨论）；原文见 citizenship:69	registered
+citizenship	social rights	phrase	6	A_direct	社会权利	学界通行（马歇尔公民权三维之一）；原文见 citizenship:17	registered
+confucius	filial piety	person	35	A_direct	孝道	学界通行；原文见 confucius:39；库内 Xiaojing＝《孝经》 为典籍另指，不冲突；候选池误标 person	registered
+confucius	ritual propriety	quoted	10	A_direct	礼（li）	学界通行；原文见 confucius:67；与库内 ren＝仁、junzi＝君子 同域分列	registered
+confucius	analects	italic	57	A_direct	《论语》	库内已有 Analects / Lun yu / Lunyu＝《论语》，仅键形差异；申请并键、本片不重复入册	verify
+confucius	spring and autumn annals	italic	6	A_direct	《春秋》	库内已有 Chunqiu＝《春秋》，同指异名；申请并键、本片不重复入册	verify
+communitarianism	liberal universalism	phrase	7	A_direct	自由主义普遍主义	学界通行（社群主义论战用语）；原文见 communitarianism:21	registered
+communitarianism	asian values	quoted	5	A_direct	亚洲价值观	学界通行（1990 年代东亚论述）；原文见 communitarianism:27（带引号，标 quoted）	registered
+communitarianism	communal life	phrase	10	A_direct	社群生活	学界通行；原文见 communitarianism:85	registered
+computing-responsibility	meaningful human control	italic	8	B_check	有意义的人类控制	WebSearch 核证 2026-12-10（新浪新闻 2026-12-09 转载 CCW 谈判报道、光明网 2026-11-16 文均用“有意义的人类控制”）；亦作“有意义的人为控制”	registered
+computing-responsibility	technological artifacts	phrase	12	A_direct	技术人工物	学界通行（技术哲学）；原文见 computing-responsibility:7	registered
+computing-responsibility	ethical agents	phrase	5	A_direct	伦理能动者	学界通行（Moor 2006 三分：隐性／显性／完全伦理能动者）；原文见 computing-responsibility:93	registered
+creativity	conceptual space	quoted	13	A_direct	概念空间	学界通行（Boden 创造力理论）；原文见 creativity:65	registered
+creativity	divergent thinking	quoted	6	A_direct	发散性思维	心理学通行（Guilford）；原文见 creativity:353；与 convergent thinking 对举	registered
+creativity	insight	italic	7	A_direct	顿悟	心理学通行（格式塔问题解决研究）；原文见 creativity:39；与 genius＝天才 分列	registered
+concept-religion	polythetic approach	phrase	15	B_check	多征进路	WebSearch 2026-12-10 未见汉语宗教学通行定形（四川大学道教与宗教文化研究所讲座记录等未用语），取 poly-／mono- 对举直译，存疑后定	registered
+concept-religion	monothetic definition	phrase	6	B_check	单征定义	同上检索 2026-12-10；指以必要且充分条件界定类别，与多征进路对举；存疑后定	registered
+concept-religion	social genus	phrase	7	B_check	社会类属	WebSearch 2026-12-10 未见定译（Schilbrack 用语），取与 biological species concept＝生物学物种概念 一致的“类属”直译；存疑后定	registered
+clauberg	ens reale	italic	5	A_direct	实在存在者	经院本体论通行汉译；原文见 clauberg:94（最狭义的存有，专指实体）；与 ens realissimum＝最实在的存在者 分列	registered
+clauberg	esse objectivum	italic	6	A_direct	客观存在	经院／笛卡尔学派通行汉译（观念在心灵中的存在方式）；原文见 clauberg:90	registered
+clauberg	corporeal substance	phrase	5	A_direct	物体实体	学界通行（笛卡尔物理学）；原文见 clauberg:120；与 incorporeal substance 对举	registered
+constructivism-metaethics	kantian constructivism	person	24	A_direct	康德式建构主义	学界通行（Rawls 1980 杜威讲座）；原文见 constructivism-metaethics:17；候选池误标 person	registered
+constructivism-metaethics	humean constructivism	phrase	13	A_direct	休谟式建构主义	学界通行（Street）；原文见 constructivism-metaethics:101（专节 3）	registered
+constructivism-metaethics	constitutive norms	phrase	8	A_direct	构成性规范	学界通行（构成性规范 vs 调节性规范）；原文见 constructivism-metaethics:105	registered
+croce	pure concepts	phrase	6	A_direct	纯粹概念	学界通行（克罗齐《美学》）；原文见 croce:49	registered
+croce	pseudo concepts	phrase	5	A_direct	伪概念	学界通行（克罗齐）；原文见 croce:47；与纯粹概念对举	registered
+croce	historical materialism	person	8	A_direct	历史唯物主义	学界通行；原文见 croce:33；候选池误标 person，按术语登记	registered
+comte	positive philosophy	person	7	A_direct	实证哲学	学界通行（《实证哲学教程》）；原文见 comte:9；候选池误标 person	registered
+comte	spiritual power	person	17	A_direct	精神权力	学界通行（孔德承圣西门）；原文见 comte:49；指学者与教士引导舆论的非强制权威	registered
+comte	positive spirit	person	6	A_direct	实证精神	学界通行；原文见 comte:31	registered
+cockburn	fitness theory	phrase	13	A_direct	适合性理论	直译（Clarkean moral fitness；与生物学 fitness＝适合度 分流）；原文见 cockburn:7	registered
+cockburn	moral fitness	phrase	7	A_direct	道德适合性	直译；原文见 cockburn:7	registered
+cosmopolitanism	moral cosmopolitanism	phrase	7	A_direct	道德世界主义	学界通行（道德／政治／经济三分）；原文见 cosmopolitanism:55	registered
+cosmopolitanism	economic cosmopolitanism	phrase	5	A_direct	经济世界主义	学界通行；原文见 cosmopolitanism:73	registered
+cosmopolitanism	cosmopolitan ideal	phrase	6	A_direct	世界主义理想	直译；原文见 cosmopolitanism:21	registered
+cognitive-science	explanatory schema	phrase	7	A_direct	解释图式	学界通行；原文见 cognitive-science:85	registered
+cognitive-science	theoretical neuroscience	phrase	6	A_direct	理论神经科学	学界通行；原文见 cognitive-science:160	registered
+cognitive-science	computational procedures	phrase	6	A_direct	计算程序	学界通行；原文见 cognitive-science:7	registered
+cognitive-science	computational models	phrase	14	A_direct	计算模型	库内已有 computational model＝计算模型，仅单复数差异；申请并键、本片不重复入册	verify
+childhood	stage theory	phrase	5	A_direct	阶段理论	发展心理学通行；原文见 childhood:19；与库内 multistage theory＝多阶段理论 分列	registered
+childhood	aristotelian conception	quoted	6	A_direct	亚里士多德式构想	直译；原文见 childhood:13	registered

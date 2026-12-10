@@ -1,0 +1,76 @@
+slug	key	type	freq	grade	translation	basis	exit
+church	intuitively computable	phrase	10	A_direct	直观可计算	学界通行（可计算性理论；intuitively computable 与形式刻画对举）；首见 church；未标审定	registered
+church	formalized language	phrase	8	A_direct	形式化语言	学界通行（数理逻辑）；首见 church；指符号与构成规则均经明确规定的语言；未标审定	registered
+church	complex expressions	phrase	9	A_direct	复合表达式	学界通行（语言哲学）；首见 church；本篇指由更简单单位按句法组合者；未标审定	registered
+counterfactuals	strict conditional	phrase	7	A_direct	严格条件句	学界通行（条件句逻辑）；首见 counterfactuals；与变严格（variably strict）解读对举	registered
+counterfactuals	closest worlds	phrase	6	A_direct	最接近世界	学界通行（Lewis 1973 相似度语义 closest worlds）；首见 counterfactuals	registered
+counterfactuals	counterfactual thinking	phrase	7	A_direct	反事实思维	学界通行（认知科学；counterfactual thinking 与 counterfactual reasoning 并用）；首见 counterfactuals	registered
+collective-responsibility	group intentions	phrase	20	A_direct	群体意向	学界通行（行动哲学；与库内 collective intentionality 同域分列）；首见 collective-responsibility	registered
+collective-responsibility	collective obligations	phrase	7	A_direct	集体义务	学界通行（规范伦理学；collective obligations 与 collective responsibility 并论）；首见 collective-responsibility	registered
+collective-responsibility	backward looking	phrase	15	A_direct	回溯性	学界通行（责任理论；backward-looking 与 forward-looking 对举，本篇反复使用）；首见 collective-responsibility；构词直译	registered
+causation-metaphysics	causal relata	phrase	15	A_direct	因果相关项	学界通行（因果形而上学；relata 通作“相关项”）；首见 causation-metaphysics	registered
+causation-metaphysics	token variables	phrase	10	A_direct	个例变量	学界通行（因果模型文献；token／type 二分通作“个例／类型”）；首见 causation-metaphysics；构词直译	registered
+causation-metaphysics	neuron diagrams	phrase	7	A_direct	神经元图	原文自释（en/c/causation-metaphysics.figdesc.md 节点连线示意）；首见 causation-metaphysics.figdesc；构词直译	registered
+consciousness-neuroscience	binocular rivalry	phrase	17	A_direct	双眼竞争	学界通行（视觉科学）；首见 consciousness-neuroscience	registered
+consciousness-neuroscience	global neuronal workspace	italic	12	A_direct	全局神经元工作空间	学界通行（意识科学；global neuronal workspace 为 Baars／Dehaene 模型名）；首见 consciousness-neuroscience	registered
+consciousness-neuroscience	recurrent processing	phrase	20	A_direct	递归加工	学界通行（意识科学；recurrent processing 与 feedforward 对举）；首见 consciousness-neuroscience	registered
+corruption	institutional corruption	phrase	69	A_direct	制度性腐败	学界通行（应用伦理学；中译本《什么可以打败美国》作“机构腐败”，学界另通行“制度性腐败”）；首见 corruption	registered
+corruption	dependence corruption	phrase	12	B_check	依赖性腐败	B_check：莱西格（Lessig 2011）用语；中译本《什么可以打败美国》（余丽娜译，文汇出版社 2018）作“依赖性腐败”，WebSearch 核证 2026-12-10；多译法择一（亦作“依赖型腐败”）	registered
+corruption	political corruption	phrase	12	A_direct	政治腐败	学界通行（政治伦理；political corruption）；首见 corruption	registered
+ceteris-paribus	exclusive cp-law	italic	15	A_direct	排他性 CP 定律	学界通行（科学哲学；Schurz 2002 分 comparative 与 exclusive 两类）；首见 ceteris-paribus；cp-law 保留 CP 缩写	registered
+causation-counterfactual	counterfactual dependence	phrase	19	A_direct	反事实依赖	学界通行（因果理论；counterfactual dependence）；首见 causation-counterfactual	registered
+causation-counterfactual	structural equations framework	phrase	9	A_direct	结构方程框架	学界通行（因果模型；structural equations framework，Pearl／Hitchcock）；首见 causation-counterfactual	registered
+causation-counterfactual	chancy causation	phrase	11	A_direct	概率因果	学界通行（概率因果研究；chancy causation 与确定性因果对举）；首见 causation-counterfactual	registered
+coercion	state coercion	phrase	15	A_direct	国家强制	学界通行（政治哲学；state coercion）；首见 coercion	registered
+coercion	coercive threats	phrase	9	A_direct	强制性威胁	学界通行（强制理论；coercive threats 与 coercive offers 对举）；首见 coercion	registered
+coercion	coercive power	phrase	7	A_direct	强制力	学界通行（强制理论；coercive power）；首见 coercion；构词直译	registered
+closure-epistemic	transmission failure	phrase	6	A_direct	传递失败	学界通行（认识论；transmission failure 与闭合之争相连，Wright 起）；首见 closure-epistemic	registered
+closure-epistemic	skeptical hypotheses	phrase	20	A_direct	怀疑论假设	学界通行（认识论；分 wholesale 与 piecemeal 两类）；首见 closure-epistemic	registered
+closure-epistemic	knowledge closure	italic	5	A_direct	知识闭合	学界通行（认识论；knowledge closure／closure principle）；首见 closure-epistemic	registered
+compositionality	complex expression	phrase	46	A_direct	复合表达式	学界通行（语言哲学；complex expression 与 basic expression 对举）；首见 compositionality	registered
+compositionality	reverse compositionality	italic	14	A_direct	反向组合性	学界通行（语言哲学；reverse compositionality，Szabó 2000 起通行）；首见 compositionality	registered
+compositionality	direct compositionality	italic	10	A_direct	直接组合性	学界通行（形式语义学；direct compositionality，Barker／Jacobson 2007 起通行）；首见 compositionality	registered
+conservation-biology	conservation biology	person	44	A_direct	保护生物学	学界通行（生物哲学；conservation biology 通作“保护生物学”）；首见 conservation-biology；候选池误标 person，按术语登记	registered
+conservation-biology	invasive species	phrase	11	A_direct	入侵物种	学界通行（生态学；invasive species）；首见 conservation-biology	registered
+conservation-biology	place prioritization	phrase	12	B_check	地点优先排序	B_check：未见中文学界定译；WebSearch 2026-12-10 检得 Sarkar 等 2002 “Place prioritization for biodiversity content”题名仍为英文（知网／ResearchGate 收录），按构词取“优先排序”，待权威译本复核	registered
+cyrenaics	presentist hedonism	phrase	6	A_direct	当下主义快乐论	学界通行（古代哲学；昔勒尼派只认当下快乐为善，学界称 presentist hedonism）；首见 cyrenaics	registered
+cyrenaics	cyrenaic school	phrase	10	A_direct	昔勒尼学派	学界通行（古代哲学；Cyrenaic school）；首见 cyrenaics	registered
+contractualism	reasonably reject	phrase	30	A_direct	合理拒绝	学界通行（契约论；reasonably reject 为斯坎伦式检验）；首见 contractualism	registered
+contractualism	convergence argument	phrase	16	A_direct	趋同论证	学界通行（规范伦理学；convergence argument 指后果论化论证）；首见 contractualism	registered
+contractualism	individualist restriction	person	14	A_direct	个体主义限制	学界通行（契约论；individualist restriction）；首见 contractualism；候选池误标 person，按术语登记	registered
+category-mistakes	meaninglessness view	phrase	25	A_direct	无意义观	学界通行（语言哲学；meaninglessness view 与 truthvaluelessness view 对举）；首见 category-mistakes	registered
+category-mistakes	truthvaluelessness view	phrase	16	A_direct	无真值观	学界通行（语言哲学；truthvaluelessness view）；首见 category-mistakes	registered
+category-mistakes	presupposition failure	phrase	15	A_direct	预设失败	学界通行（语言哲学；presupposition failure）；首见 category-mistakes	registered
+constructivism-political	political constructivism	person	28	A_direct	政治建构主义	学界通行（政治哲学；political constructivism 为罗尔斯用语）；首见 constructivism-political；候选池误标 person，按术语登记	registered
+constructivism-political	rational intuitionism	italic	12	A_direct	理性直觉主义	学界通行（元伦理学；rational intuitionism 为罗尔斯所批立场）；首见 constructivism-political	registered
+constructivism-political	constructive procedure	phrase	5	A_direct	建构程序	学界通行（政治哲学；constructive procedure）；首见 constructivism-political	registered
+concepts	classical theory	phrase	13	A_direct	古典理论	学界通行（心灵哲学；classical theory of concepts）；首见 concepts	registered
+concepts	prototype theory	italic	9	A_direct	原型理论	学界通行（心灵哲学；prototype theory，Rosch 起）；首见 concepts	registered
+concepts	conceptual atomism	italic	5	A_direct	概念原子论	学界通行（心灵哲学；conceptual atomism 与 holism 对举）；首见 concepts	registered
+contract-law	specific performance	quoted	7	A_direct	实际履行	学界通行（合同法；specific performance 通作“实际履行”“强制履行”）；首见 contract-law	registered
+contract-law	efficient breach	quoted	5	A_direct	效率违约	学界通行（法经济学；efficient breach，波斯纳起）；首见 contract-law	registered
+contract-law	expectation damages	quoted	5	A_direct	期待损害赔偿	学界通行（合同法；expectation damages／expectation interest，期待利益）；首见 contract-law；亦作“预期损害赔偿”	registered
+clarke	divine freedom	phrase	6	A_direct	神圣自由	学界通行（宗教哲学；divine freedom）；首见 clarke	registered
+clarke	moral attributes	phrase	5	A_direct	道德属性	学界通行（宗教哲学；moral attributes 与 metaphysical attributes 对举）；首见 clarke	registered
+contractarianism-contemporary	justificatory problem	phrase	19	A_direct	证成问题	学界通行（政治哲学；justificatory problem 与 political problem 对举）；首见 contractarianism-contemporary	registered
+contractarianism-contemporary	social contract theory	phrase	15	A_direct	社会契约论	学界通行（政治哲学；social contract theory）；首见 contractarianism-contemporary	registered
+contractarianism-contemporary	stag hunt	person	6	A_direct	猎鹿博弈	学界通行（博弈论；stag hunt，卢梭用语）；首见 contractarianism-contemporary；候选池误标 person，按术语登记	registered
+chinese-metaphysics	ti	italic	13	A_direct	体	原文具见 en/c/chinese-metaphysics.md（ti 与 yong 对举）；首见 chinese-metaphysics	registered
+chinese-metaphysics	yong	italic	11	A_direct	用	原文具见同篇（yong 与 ti 对举）；首见 chinese-metaphysics	registered
+categories	sortal terms	phrase	8	A_direct	类别词	学界通行（形而上学；sortal term 通作“类别词”）；首见 categories	registered
+categories	summum genus	italic	8	A_direct	最高属	学界通行（形而上学；summum genus 通作“最高属”）；首见 categories	registered
+categories	primary substances	phrase	5	A_direct	第一实体	学界通行（亚里士多德研究；primary substance 通作“第一实体”）；首见 categories	registered
+content-externalism	individuation dependence	italic	5	A_direct	个体化依赖	学界通行（心灵哲学；individuation dependence，Burge 起）；首见 content-externalism	registered
+content-externalism	information-bearing structures	phrase	5	A_direct	承载信息的结构	学界通行（延展心灵论；information-bearing structures）；首见 content-externalism；构词直译	registered
+content-externalism	state-oriented extended mind	phrase	6	A_direct	状态导向的延展心灵	学界通行（延展心灵论；state-oriented 与 process-oriented 对举）；首见 content-externalism；构词直译	registered
+crescas	aristotelian science	phrase	8	A_direct	亚里士多德科学	学界通行（中世纪哲学；Aristotelian science 指以亚里士多德自然哲学与逻辑为框架的知识体系）；原文具见 en/c/crescas.md §4“Critiques of Aristotelian science”；首见 crescas	registered
+conceptual-art	cognitive value	phrase	14	A_direct	认知价值	学界通行（美学；cognitive value 与 aesthetic value 对举；中文 SEP 译稿亦作“认知价值”）；首见 conceptual-art	registered
+conceptual-art	vehicular medium	italic	9	B_check	载体媒介	B_check：戴维斯（Davies 2004）用语；中文 SEP 译稿《概念艺术》与《分析美学的“艺术本体论”》均作“载体媒介”，WebSearch 核证 2026-12-10	registered
+conceptual-art	artistic media	phrase	7	A_direct	艺术媒介	学界通行（美学；artistic media／artistic medium）；首见 conceptual-art	registered
+change	cinematic view	phrase	8	A_direct	电影式观点	原文自释（en/c/change.md 引 Priest《In Contradiction》“a succession of stills in a film”）；首见 change；构词直译	registered
+change	continuous change	phrase	6	A_direct	连续变化	原文自释（von Wright 区间本体论，en/c/change.md §6）；首见 change	registered
+change	temporal change	italic	7	A_direct	时间性变化	学界通行（形而上学；temporal change 与空间位移对举）；首见 change	registered
+carneades	cognitive impressions	phrase	10	A_direct	认知印象	学界通行（古代哲学；cognitive impression 为斯多亚派真理标准）；首见 carneades	registered
+carneades	probable impressions	phrase	6	A_direct	可信印象	学界通行（古代哲学；probable impression 为卡尔涅阿德斯用语）；首见 carneades	registered
+collingwood-aesthetics	art proper	phrase	15	A_direct	真正的艺术	原文自释（en/c/collingwood-aesthetics.md：art proper 与 craft／magic／amusement 对举）；首见 collingwood-aesthetics	registered
+collingwood-aesthetics	raw material	phrase	5	A_direct	素材	原文自释（同篇“the words as the raw material”）；首见 collingwood-aesthetics	registered

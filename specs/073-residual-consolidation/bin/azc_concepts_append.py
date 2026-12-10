@@ -48,6 +48,10 @@ def norm_relation(rel):
 
 def main(argv):
     go = '--go' in argv
+    global SLICES
+    if '--slices' in argv:
+        SLICES = os.path.join(ROOT, argv[argv.index('--slices') + 1])
+        argv = [a for a in argv if a != '--slices' and a != argv[argv.index('--slices') + 1]]
     slices = [a for a in argv if a.startswith('sq')]
     text = open(CON, encoding='utf-8').read()
     if HEADER not in text:

@@ -1,0 +1,276 @@
+[
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "critical-thinking",
+    "new_terms": 1,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（百度百科／科普中国审核条目“锚定教学”、中国侨网《多媒体网络技术与情境教学》）；余项为测验名与机构名截断、例句专名，无合格术语",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "church-turing",
+    "new_terms": 2,
+    "merges": [
+      { "from": "church’s thesis", "to": "Church's thesis" }
+    ],
+    "basis": "WebSearch 核证 2026-12-10（李建会、夏永红《宇宙是一个计算机吗？》，《世界哲学》2018(2)：多伊奇／沃夫拉姆）；弯撇号候选与库内直撇号条目同指，申请并键",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "computation-physicalsystems",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（同上中译：温和的／极端的物理丘奇-图灵论题、简单映射解释）",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "computational-mind",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（心灵哲学、认知科学）；原文具见 computational-mind 主文",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "concept-evil",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "按本篇用法直译（evil-making properties／evil personhood／intolerable harm）；未见汉译定名，译形待权威译本复核",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "causation-regularity",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（因果形而上学；麦基因果场、施波恩排序函数）；原文具见本篇",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "confucian-gender",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文“*nei* 內／*wai* 外”“*shehui xingbie* 社會性别”；繁体原文转简体主形",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "convention",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（北京大学前沿计算研究中心 ICML 2023 解读、CMU 计算博弈课程中文讲义作“粗相关均衡”）；原文具见 payoff matrix",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "chinese-logic-language",
+    "new_terms": 1,
+    "merges": [],
+    "basis": "原文“the *bian* (disputation)”“*Mohist Canons*”“*Xiao Qu*”；两件书名转工作行不计入术语",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "cognitive-disability",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文具见“radical cognitive disabilities”“species membership”；直译",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "cosmology",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文具见“FLRW models”“cosmological constant”“physics horizon”；学界通行",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "capitalism",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文具见“welfare-state capitalism”“labor power”“wage labor”；译本通行",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "collective-intentionality",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（《哲学分析》2024(2) 罗志达文、中国社会科学网 2023-01-10 文）",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "causation-backwards",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（中国人民大学佛研所刊文作“逆向因果关系／挫败论据”）；原文具见 advanced waves",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "comparphil-chiwes",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "直取汉语原词“孝”；radical incommensurability 直译；Analects／Daodejing／Mencius 库内已有，不重复登记",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "cell-biology",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "生物学通行；原文具见“endoplasmic reticulum”“Golgi apparatus”“Cell fractionation”",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "chinese-phil-science",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "原文“the Five Agents (*wu xing* 五行)”“Jixia Academy”；yang sheng／Huang Di neijing 库内已有",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "civil-disobedience",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文具见“uncivil disobedience”“principled disobedience”；last resort 为公民不服从的限定条件",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "consciousness-representational",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（《自然辩证法通讯》2020 年第 42 卷第 7 期译“心灵颜料”）；原文具见 inverted earth",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "culture-cogsci",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文具见“cultural evolution”“dual inheritance theory”“social learning”",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "condemnation",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文具见“arts faculty in Paris”“censured propositions”“Parisian Articles”",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "chinese-legalism",
+    "new_terms": 2,
+    "merges": [
+      { "from": "fajia", "to": "Legalism" }
+    ],
+    "basis": "原文具见“*fa* tradition”“positional power (*shi* 勢)”；fajia 与库内 Legalism＝法家 同指，申请并键",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "cloning",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "原文具见“cloned embryo”“somatic cell”；reproductive cloning／stem cell 库内已有",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "copernicus",
+    "new_terms": 1,
+    "merges": [],
+    "basis": "原文具见“uniform circular motion”；*Commentariolus* 转工作行",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "certainty",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "原文具见“psychological certainty”“non-deceiving God”；库内已有 certainty／epistemic certainty，分列不并",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "conway",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文具见“Middle Nature”“the third species”“Created substance”",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 5,
+    "slug": "cicero",
+    "new_terms": 1,
+    "merges": [],
+    "basis": "原文“written in dialogue form”；natural law 库内已有，不重复登记",
+    "date": "2026-12-10",
+    "owner": "sq5"
+  }
+]

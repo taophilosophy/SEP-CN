@@ -1,0 +1,114 @@
+slug	key	type	freq	grade	translation	basis	exit
+chaos	unique evolution	phrase	11	A_direct	唯一演化	混沌哲学用语：系统自有初态起只有单一路径、不出现非确定性分叉；en/c/chaos.md 第294、408行语境核；首见 chaos	registered
+chaos	chaos explanations	phrase	17	A_direct	混沌解释	以对初始条件的敏感依赖与非周期性说明系统宏观行为的解释类型；首见 chaos	registered
+chaos	lyapunov exponents	phrase	68	C_deferred		复数变体，与已登记 lyapunov exponent 指同一量，不另立键；首见 chaos	deferred
+common-knowledge	backwards induction solution	phrase	24	A_direct	逆向归纳解	博弈论通行直译（逆向归纳＋解概念）；en/c/common-knowledge.md 第608行语境核；首见 common-knowledge	registered
+common-knowledge	e-mail game	phrase	6	A_direct	电子邮件博弈	Rubinstein 1989 的协调博案例证，已为博弈论通用名；en/c 第710、754行语境核；首见 common-knowledge	registered
+common-knowledge	hierarchical account	phrase	6	A_direct	层级式说明	把共同知识展开为「甲知乙知甲知……」无穷层级的定义方式（account 取“说明”）；en/c 第225、325行语境核；首见 common-knowledge	registered
+common-knowledge	possibility sets	phrase	7	C_deferred		复数变体，与已登记 possibility set 重复；首见 common-knowledge	deferred
+color	standard viewing conditions	phrase	5	A_direct	标准观察条件	颜色哲学通行译法，与“正常观察者”成对使用；en/c/color.md 第186、361行语境核；首见 color	registered
+color	normal perceivers	phrase	4	A_direct	正常感知者	同上；en/c 第375行 disposition to appear…to normal perceivers 语境核；首见 color	registered
+color	color adverbialism	phrase	5	A_direct	颜色副词论	Chirimuuta 的关系论立场名，adverbialism 通译“副词论”；en/c 第399–403行语境核；首见 color	registered
+color	color experience	phrase	8	C_deferred		单数变体，与已登记 color experiences 重复；首见 color	deferred
+causation-mani	manipulability theory	phrase	29	A_direct	可操纵性理论	因果哲学通行直译，Woodward 干预主义的核心主张；首见 causation-mani	registered
+causation-mani	interventionist account	phrase	16	A_direct	干预主义说明	同上（interventionist 通译“干预主义”）；首见 causation-mani	registered
+causation-mani	causal modeling	phrase	6	A_direct	因果建模	与已登记 causal models 同族，指以图与结构方程刻画因果依赖的做法；首见 causation-mani	registered
+causation-mani	possibility constrained	phrase	14	C_deferred		原文斜体引语 possibility-constrained 的截断，非独立术语；首见 causation-mani	reject_fragment
+category-theory	adjoint functors	phrase	12	A_direct	伴随函子	范畴论通行直译；首见 category-theory	registered
+category-theory	natural transformations	phrase	9	A_direct	自然变换	范畴论通行直译；首见 category-theory	registered
+category-theory	categorical logic	phrase	9	A_direct	范畴逻辑	逻辑学／数学哲学通行直译；首见 category-theory	registered
+category-theory	topos theory	phrase	5	C_deferred		与已登记 topos 语义重叠，二者分工须先理清；首见 category-theory	deferred
+consciousness-animal	animal consciousness	phrase	36	A_direct	动物意识	心灵哲学通行直译，本论题主术语；首见 consciousness-animal	registered
+consciousness-animal	distribution question	phrase	11	A_direct	分布问题	Birch 等用语，问意识体验在动物各分类群中如何分布；首见 consciousness-animal	registered
+consciousness-animal	unlimited associative learning	phrase	6	A_direct	无限制联想学习	Birch 提出的 UAL 假说名，字面对译；首见 consciousness-animal	registered
+consciousness-animal	animal sentience	phrase	8	C_deferred		与已登记 Sentience 语义重叠，且属论题泛称；首见 consciousness-animal	deferred
+connectives-logic	generalized consequence relation	phrase	47	A_direct	广义后承关系	证明论通行直译，允许多前提多结论的后承结构；首见 connectives-logic	registered
+connectives-logic	conservative extension	phrase	8	A_direct	保守扩充	逻辑学通行直译；首见 connectives-logic	registered
+connectives-logic	unique characterization	phrase	11	A_direct	唯一刻画	证明论通行直译，Belknap 传统的 central 概念；首见 connectives-logic	registered
+connectives-logic	insertion rules	phrase	7	C_deferred		复数变体，且与 left/right insertion 分工未定，暂不立键；首见 connectives-logic	deferred
+curry-paradox	curry sentence	italic	28	A_direct	柯里语句	悖论研究通行直译，指“若本句真则 A”型自指句；首见 curry-paradox	registered
+curry-paradox	structural contraction	quoted	7	A_direct	结构收缩	结构证明论通行直译；首见 curry-paradox	registered
+curry-paradox	property abstraction	phrase	7	A_direct	属性抽象	语义学通行直译（property abstraction principle）；首见 curry-paradox	registered
+curry-paradox	curry’s paradox	quoted	56	C_deferred		与已登记 Curry’s paradox 仅撇号形态不同，属重复键，不另立；首见 curry-paradox	deferred
+consciousness-higher	higher-order thought theory	phrase	6	A_direct	高阶思想理论	高阶理论族通行直译（HOT theory）；首见 consciousness-higher	registered
+consciousness-higher	inner-sense theory	italic	14	A_direct	内感觉理论	同上（inner sense 通译“内感觉”）；首见 consciousness-higher	registered
+consciousness-higher	self-representational theory	italic	6	A_direct	自我表征理论	同上；首见 consciousness-higher	registered
+consciousness-higher	hot theory	phrase	40	C_deferred		HOT 缩写式，正名 higher-order thought theory，不另立键；首见 consciousness-higher	deferred
+content-teleological	teleosemantic theories	phrase	13	A_direct	目的论语义学理论	teleosemantics 通译“目的论语义学”，此为复数理论群称；首见 content-teleological	registered
+content-teleological	distal content	phrase	8	A_direct	远端内容	与 proximal 相对，表征哲学通行译法；首见 content-teleological	registered
+content-teleological	content ascriptions	phrase	9	A_direct	内容归赋	ascription 通译“归赋”，指把某状态描述为具特定内容；首见 content-teleological	registered
+content-teleological	millikan’s theory	phrase	15	C_deferred		带人名的理论泛称，语义已由 teleosemantics 覆盖；首见 content-teleological	deferred
+christiantheology-philosophy	analytic theology	phrase	14	A_direct	分析神学	宗教哲学通行直译；首见 christiantheology-philosophy	registered
+christiantheology-philosophy	penal substitution	phrase	5	A_direct	刑罚代赎论	救赎论通行译法，华语神学界多用“代赎”；异译“刑罚代替论”；首见 christiantheology-philosophy	registered
+christiantheology-philosophy	divine persons	phrase	5	A_direct	神圣位格	三一论通行译法（person 通译“位格”）；首见 christiantheology-philosophy	registered
+christiantheology-philosophy	christian theology	phrase	13	C_deferred		论题名泛称，非术语条目；首见 christiantheology-philosophy	deferred
+connectionism	hidden units	phrase	13	A_direct	隐藏单元	联结主义／神经网络通行直译；首见 connectionism	registered
+connectionism	distributed representations	phrase	5	A_direct	分布式表征	同上；首见 connectionism	registered
+connectionism	predictive coding	phrase	9	A_direct	预测编码	认知科学通行直译；首见 connectionism	registered
+connectionism	neural net	phrase	11	C_deferred		简称泛称，正形为 neural network，不另立键；首见 connectionism	deferred
+content-causal	disjunction problem	phrase	6	A_direct	析取问题	因果内容理论核心难题的通行译名；首见 content-causal	registered
+content-causal	asymmetric dependency	phrase	6	A_direct	非对称依赖	Fodor 理论名，通译“非对称依赖”；首见 content-causal	registered
+content-causal	content-determining causes	phrase	12	A_direct	内容决定原因	字面对译，指使表征获得特定内容的原因；首见 content-causal	registered
+content-causal	best test theory	phrase	5	C_deferred		专名理论译法未定（Dretske 的 best test），须回源核定；首见 content-causal	deferred
+civic-education	civic education	quoted	70	A_direct	公民教育	教育学／政治哲学通行直译，本论题主术语；首见 civic-education	registered
+civic-education	civic virtue	phrase	10	A_direct	公民德性	共和主义传统通行译法；异译“公民美德”；首见 civic-education	registered
+civic-education	character education	phrase	8	A_direct	品格教育	教育学通行直译；首见 civic-education	registered
+civic-education	good citizens	phrase	11	C_deferred		泛称且为复数，未达术语门槛；首见 civic-education	deferred
+content-nonconceptual	nonconceptual content	phrase	100	A_direct	非概念性内容	心灵哲学通行直译，本论题主术语；首见 content-nonconceptual	registered
+content-nonconceptual	demonstrative concepts	phrase	17	A_direct	指示性概念	同上（demonstrative 通译“指示性”）；首见 content-nonconceptual	registered
+content-nonconceptual	generality constraint	phrase	7	A_direct	普遍性约束	Evans 用语，中译多作“普遍性约束”；首见 content-nonconceptual	registered
+content-nonconceptual	autonomy thesis	phrase	8	C_deferred		论题名泛称，须限定为“内容自主性论题”，暂不立键；首见 content-nonconceptual	deferred
+consequence-medieval	necessary truth-preservation	phrase	17	A_direct	必然保真	逻辑史通行直译；首见 consequence-medieval	registered
+consequence-medieval	valid consequence	phrase	7	A_direct	有效后承	中世纪逻辑通行译法（consequentia 译“后承”）；首见 consequence-medieval	registered
+consequence-medieval	extrinsic middles	phrase	6	A_direct	外在中项	中世纪论题学用语，与 intrinsic middles 相对；首见 consequence-medieval	registered
+consequence-medieval	dutilh novaes	person	22	I_person	卡塔琳娜·杜蒂尔·诺瓦埃斯	persons.tbx 已收录 Dutilh Novaes, Catarina；本词条著者；首见 consequence-medieval	person_line
+consequence-medieval	de puritate	italic	8	W_work	《论逻辑技艺的纯粹性》	书名（Burley, De puritate artis logicae），工作行；首见 consequence-medieval	work_line
+computational-philosophy	agent-based modeling	phrase	7	A_direct	基于主体的建模	计算社会科学通行直译；异译“主体建模”；首见 computational-philosophy	registered
+computational-philosophy	epistemic landscape	italic	12	A_direct	认知景观	Grim 等用语，以地形喻认知策略分布；首见 computational-philosophy	registered
+computational-philosophy	opinion polarization	phrase	5	A_direct	意见极化	计算社会学通行直译；首见 computational-philosophy	registered
+computational-philosophy	logic theorist	person	5	C_deferred		程序名（Newell & Simon, 1956），非哲学术语；首见 computational-philosophy	deferred
+contextualism-epistemology	epistemic position	phrase	9	A_direct	认知立场	认识论通行直译（DeRose 的 position 用法）；首见 contextualism-epistemology	registered
+contextualism-epistemology	knowledge attributions	phrase	8	A_direct	知识归赋	同上，attribution 通译“归赋”；首见 contextualism-epistemology	registered
+contextualism-epistemology	subject sensitive	person	6	A_direct	主体敏感的	subject-sensitive invariantism 的简称，取形容词义；首见 contextualism-epistemology	registered
+contextualism-epistemology	ibid	italic	21	C_deferred		拉丁引注缩写，非术语；首见 contextualism-epistemology	reject_fragment
+cardano	celestial heat	phrase	7	A_direct	天体热	文艺复兴自然哲学通行译法，指天体注入的热力；首见 cardano	registered
+cardano	girolamo cardano	person	6	I_person	吉罗拉莫·卡尔达诺	persons.tbx 已收录 Cardano, Girolamo；本词条传主；首见 cardano	person_line
+cardano	de utilitate	italic	43	W_work	《论逆境的效用》	书名（De utilitate ex adversis capienda），工作行；首见 cardano	work_line
+cardano	sublunary world	phrase	5	C_deferred		与已登记 sublunar world / sublunary world 重复；首见 cardano	deferred
+constructive-empiricism	empirically adequate	phrase	28	A_direct	经验适当	van Fraassen 术语，中译多作“经验适当”；首见 constructive-empiricism	registered
+constructive-empiricism	observable phenomena	phrase	11	A_direct	可观察现象	同上，与理论实体相对；首见 constructive-empiricism	registered
+constructive-empiricism	scientific image	phrase	8	A_direct	科学形象	同上，与显现形象相对；首见 constructive-empiricism	registered
+constructive-empiricism	constructive empiricist	phrase	105	C_deferred		立场持有者泛称（constructive empiricism 已登记）；首见 constructive-empiricism	deferred
+concept-emotion-india	final liberation	phrase	5	A_direct	最终解脱	印度哲学通行译法；首见 concept-emotion-india	registered
+concept-emotion-india	pure consciousness	phrase	5	A_direct	纯粹意识	数论—瑜伽系通行译法；首见 concept-emotion-india	registered
+concept-emotion-india	purusa	foreign	19	C_deferred		与已登记 puruṣa 变音折叠后同形，属重复键；首见 concept-emotion-india	deferred
+concept-emotion-india	vijnanas	foreign	10	C_deferred		复数变体，与已登记 vijñāna 重复；首见 concept-emotion-india	deferred
+creationism	creation science	person	13	A_direct	神创科学	反进化论研究纲领的通译；异译“创造科学”；首见 creationism	registered
+creationism	explanatory filter	person	6	A_direct	解释过滤器	Dembski 用语，中译多作“解释过滤器”；首见 creationism	registered
+creationism	literalism	ism	8	A_direct	字面主义	释经学通行译法；首见 creationism	registered
+creationism	intelligent design theory	phrase	10	C_deferred		与已登记 intelligent design 语义重叠，不另立键；首见 creationism	deferred
+cassirer	marburg school	person	8	A_direct	马堡学派	哲学史通行译法；首见 cassirer	registered
+cassirer	cultural sciences	person	16	A_direct	文化科学	新康德主义通行译法（Kulturwissenschaften）；首见 cassirer	registered
+cassirer	mythical thought	person	11	A_direct	神话思维	卡西尔符号形式哲学通行译法；首见 cassirer	registered
+cassirer	das erkenntnisproblem	person	5	W_work	《认识问题》	书名（Das Erkenntnisproblem in der Philosophie und Wissenschaft der neueren Zeit），工作行；首见 cassirer	work_line
+conscience-medieval	deontic proposition	quoted	5	A_direct	道义命题	中世纪义务逻辑通行译法；首见 conscience-medieval	registered
+conscience-medieval	stephen langton	person	6	I_person	斯蒂芬·兰顿	persons.tbx 无键；坎特伯雷大主教（约1150–1228），良心学说史关键人物；首见 conscience-medieval	person_line
+conscience-medieval	summa theologica	italic	16	W_work	《神学大全》	书名（Thomas Aquinas, Summa theologica），工作行；首见 conscience-medieval	work_line
+conscience-medieval	natural law	phrase	24	C_deferred		与已登记 natural law / natural law theory 重复；首见 conscience-medieval	deferred
+colonialism	indigenous peoples	person	10	A_direct	土著人民	政治哲学／人类学通行译法；首见 colonialism	registered
+colonialism	economic exploitation	phrase	8	A_direct	经济剥削	同上；首见 colonialism	registered
+colonialism	oriental despotism	quoted	5	A_direct	东方专制主义	魏特夫《东方专制主义》通行译名；首见 colonialism	registered
+colonialism	natural law	phrase	8	C_deferred		与已登记 natural law / natural law theory 重复；首见 colonialism	deferred
+catharine-macaulay	catharine macaulay	person	6	I_person	凯瑟琳·麦考利	persons.tbx 无键；英国共和派史家（1731–1791），本词条传主；首见 catharine-macaulay	person_line
+catharine-macaulay	elizabeth montagu	person	6	I_person	伊丽莎白·蒙塔古	persons.tbx 无键（仅有 Richard Montague）；蓝袜社核心（1718–1800）；首见 catharine-macaulay	person_line
+catharine-macaulay	sarah scott	person	6	I_person	萨拉·斯科特	persons.tbx 无键；英国小说家、蒙塔古之妹（1721–1795）；首见 catharine-macaulay	person_line
+catharine-macaulay	loose remarks	person	5	W_work	《散论》	书名（Loose Remarks on Mr. Hobbes’s Philosophical Rudiments），工作行；首见 catharine-macaulay	work_line
+catharine-macaulay	philosophical rudiments	person	7	W_work	《哲学原理：论政府与社会》	书名（霍布斯 De Cive 英译名 Philosophical Rudiments），工作行；首见 catharine-macaulay	work_line
+catharine-macaulay	great britain	person	8	C_deferred		国名，非术语；首见 catharine-macaulay	reject_fragment
+catharine-macaulay	english civil	person	6	C_deferred		截断（English Civil War），非术语；首见 catharine-macaulay	reject_trunc
+conscience	moral authority	phrase	8	A_direct	道德权威	伦理学通行译法；首见 conscience	registered
+conscience	moral standard	phrase	6	A_direct	道德标准	同上；首见 conscience	registered
+conscience	motivational force	phrase	6	A_direct	动机力量	同上（moral motivation 语境）；首见 conscience	registered
+crathorn	robert holkot	person	6	I_person	罗伯特·霍尔科特	persons.tbx 已收录 Holkot, Robert / Robert Holcot；首见 crathorn	person_line
+crathorn	william crathorn	person	5	I_person	威廉·克雷索恩	persons.tbx 已收录 Crathorn, William；本词条传主；首见 crathorn	person_line
+crathorn	sent	italic	13	C_deferred		截断（sentences／sentential），片段；首见 crathorn	reject_trunc

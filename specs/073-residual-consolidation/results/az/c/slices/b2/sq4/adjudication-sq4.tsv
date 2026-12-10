@@ -1,0 +1,76 @@
+slug	key	type	freq	grade	translation	basis	exit
+chance-randomness	deterministic chance	italic	8	B_check	决定论式机遇	承库内 objective chance=客观机遇；多译择一，WebSearch 核证 2026-12-10（CNKI 译介 Gallow《A subjectivist’s guide to deterministic chance》作“确定性机会”，本片取与决定论对举的“决定论式机遇”）；首见 chance-randomness	registered
+chance-randomness	undermining futures	phrase	8	B_check	侵蚀性未来	Lewis 1994 术语；WebSearch 核证 2026-12-10（aiwiki《戴维·刘易斯》译“自我消解的未来”，为异形；本片按 undermining 字面取“侵蚀性未来”）；首见 chance-randomness.basic-chance	registered
+chance-randomness	random sampling	phrase	8	A_direct	随机抽样	统计学通行直译（与随机试验、目的性抽样对举）；首见 chance-randomness	registered
+chinese-change	yin line	phrase	8	A_direct	阴爻	《周易》经传通行（阴画之位，与阳并称）；承库内 yin-yang=阴阳；首见 chinese-change	registered
+chinese-change	yang line	phrase	7	A_direct	阳爻	《周易》经传通行（阳画之位，与阴并称）；承库内 yin-yang=阴阳；首见 chinese-change	registered
+chinese-change	hexagram lines	phrase	7	A_direct	六爻	《周易》筮法通行（一卦六画）；上位为库内 yijing / i ching；首见 chinese-change	registered
+cosmological-argument	necessary propositions	phrase	7	A_direct	必然命题	模态形而上学通行直译（与偶然命题对举）；首见 cosmological-argument（主文与 supplement 并见）	registered
+cosmological-argument	contingent proposition	phrase	7	A_direct	偶然命题	模态形而上学通行直译（与必然命题对举）；首见 cosmological-argument	registered
+cosmological-argument	initial singularity	phrase	6	A_direct	初始奇点	宇宙学通行直译（大爆炸模型的时间开端边界）；首见 cosmological-argument	registered
+cosmological-argument	absolute explanation	phrase	13	B_check	绝对解释	仅见于 cosmological-argument.argument-strong；与 complete explanation 对举，无对口中译，待回源	verify
+cosmological-argument	complete explanation	phrase	15	B_check	完备解释	多译择一（完备解释／完整解释），无对口中译，待回源；首见 cosmological-argument	verify
+collins	homogeneity principle	phrase	38	A_direct	同质性原理	Clarke 论证中的命名（同类性质只生同类性质）；承库内 homogeneity=同质性；首见 collins	registered
+collins	emergent properties	phrase	16	A_direct	涌现属性	形而上学与心灵哲学通行直译；首见 collins	registered
+computational-linguistics	supervised learning	italic	8	A_direct	监督学习	机器学习通行直译（与无监督、强化学习对举）；首见 computational-linguistics	registered
+computational-linguistics	logical semantics	phrase	8	A_direct	逻辑语义学	语言哲学与计算语言学通行直译；首见 computational-linguistics	registered
+computational-linguistics	text corpora	phrase	8	A_direct	文本语料库	语料库语言学通行直译；首见 computational-linguistics	registered
+clinical-research	clinical equipoise	phrase	7	B_check	临床均势	多译择一（临床均势／临床均衡／临床平衡），WebSearch 核证 2026-12-10（科普中国《因效果过于明显，这款新药提前终止了试验》；“中国胸心血管外科临床杂志”AHA 声明解读均作“临床均势”）；首见 clinical-research	registered
+clinical-research	non-therapeutic research	phrase	7	A_direct	非治疗性研究	生命伦理通行直译（与治疗性研究对举）；首见 clinical-research	registered
+clinical-research	pediatric research	phrase	10	A_direct	儿科研究	医学伦理通行直译；首见 clinical-research	registered
+computer-science	abstract machine	phrase	8	A_direct	抽象机器	计算哲学通行直译（与物理机器对举）；首见 computer-science	registered
+computer-science	formal verification	phrase	7	A_direct	形式验证	软件工程与计算哲学通行直译；首见 computer-science	registered
+computer-science	computational problem	phrase	15	A_direct	计算问题	可计算性理论通行直译；首见 computer-science	registered
+continuity	infinitesimal quantities	quoted	7	A_direct	无穷小量	数学分析通行直译；首见 continuity	registered
+continuity	constructive real	phrase	7	A_direct	构造性实数	构造主义数学通行直译（与标准实数对举）；首见 continuity	registered
+continuity	constructive analysis	phrase	5	A_direct	构造性分析	构造主义数学通行直译（Bishop 传统）；首见 continuity	registered
+criminal-law	mens rea	italic	52	B_check	犯意	多译择一（犯意／犯罪意图／犯罪心理），WebSearch 核证 2026-12-10（百度百科“犯意”条：对应拉丁 mens rea；维基“犯罪意識”条简称犯意）；首见 criminal-law	registered
+criminal-law	actus reus	italic	14	A_direct	犯罪行为	英美刑法通行直译（与犯意对举）；首见 criminal-law	registered
+consequentialism-rule	global consequentialism	phrase	9	B_check	全域后果主义	多译择一（全域／全局／整体后果主义），WebSearch 核证 2026-12-10（SEP《规则后果主义》中译作“全域(global)后果主义”）；首见 consequentialism-rule	registered
+consequentialism-rule	moral wrongness	phrase	11	A_direct	道德错误性	规范伦理学通行直译（与道德正确性对举）；首见 consequentialism-rule	registered
+conditionals	truth-functional conditional	phrase	5	B_check	真值函项条件句	多译择一（真值函项／真值函数），WebSearch 核证 2026-12-10（台大哲学系《指示條件句》作“真值函數語句連接詞”）；首见 conditionals	registered
+conditionals	context set	phrase	8	B_check	语境集合	多译择一（语境集合／脉络集合），WebSearch 核证 2026-12-10（HyRead《指示條件句、脈絡與爭論》述 Stalnaker 之 context set）；首见 conditionals	registered
+constitutionalism	constitutional interpretation	phrase	19	A_direct	宪法解释	宪法学通行直译；WebSearch 核证 2026-12-10（中国法学网《域外宪法文本解释方法的历史演进》）；首见 constitutionalism	registered
+constitutionalism	originalism	italic	17	B_check	原旨主义	多译择一（原旨主义／原意主义），WebSearch 核证 2026-12-10（恩施州中院《美国宪法解释机制的运行模式》、成都法院网均作“原旨主义”）；首见 constitutionalism	registered
+constitutionalism	constitutional review	phrase	9	B_check	违宪审查	多译择一（违宪审查／合宪性审查），WebSearch 核证 2026-12-10（中国法学网同文“合宪性审查”与“违宪审查”并见）；首见 constitutionalism	registered
+chemistry	elemental composition	phrase	6	A_direct	元素组成	化学哲学通行直译（与分子结构对举）；首见 chemistry	registered
+chemistry	molecular species	phrase	5	A_direct	分子物种	化学哲学通行直译（同类分子的类）；首见 chemistry	registered
+capability-approach	conversion factors	phrase	21	B_check	转换因素	多译择一（转换因素／转化系数），WebSearch 核证 2026-12-10（Edgepedia《能力方法》、gklibrary《可行能力方法》均作“转换因素”）；首见 capability-approach	registered
+capability-approach	resourcism	ism	5	A_direct	资源主义	承 -ism 构词；WebSearch 核证 2026-12-10（Edgepedia《能力方法》作“资源主义”并与能力方法对举）；首见 capability-approach	registered
+capability-approach	interpersonal comparison	phrase	5	A_direct	人际比较	福利经济学通行直译（人际可比性议题）；首见 capability-approach	registered
+collingwood	absolute presuppositions	phrase	11	A_direct	绝对预设	柯林武德《形而上学论》核心术语通行直译；首见 collingwood	registered
+collingwood	presuppositional analysis	phrase	10	A_direct	预设分析	承库内 presupposition=预设；柯林武德方法之通行称法；首见 collingwood	registered
+collingwood	explanatory pluralism	phrase	7	A_direct	解释多元论	科学哲学通行直译；首见 collingwood	registered
+causal-explanation-science	non-causal explanation	phrase	6	A_direct	非因果解释	科学哲学通行直译（与因果解释对举）；首见 causal-explanation-science	registered
+causal-explanation-science	explanatory depth	phrase	8	A_direct	解释深度	科学解释文献通行直译；首见 causal-explanation-science	registered
+causal-explanation-science	interventionist accounts	phrase	7	A_direct	干预主义解释	Woodward 干预主义之通行译法（accounts 作“解释”）；首见 causal-explanation-science	registered
+confucianism-modern	transcendental self	phrase	9	B_check	超越的自我	多译择一（超越的自我／先验自我），WebSearch 核证 2026-12-10（《超越、内在超越与超越生死》述牟宗三“超越的根据”与“本心”用法）；首见 confucianism-modern	registered
+confucianism-modern	empirical self	phrase	7	A_direct	经验自我	康德哲学通行直译（与超越自我对举）；首见 confucianism-modern	registered
+confucianism-modern	fundamental mind	phrase	7	B_check	本心	牟宗三术语，WebSearch 核证 2026-12-10（Springer《The Problem with Autonomy: Mou Zongsan and Free Will》以 fundamental mind 释本心；HyRead《牟宗三哲學中的具體的普遍》作“本心”）；首见 confucianism-modern	registered
+cosmology-theology	quantum cosmology	phrase	11	A_direct	量子宇宙学	物理宇宙学通行直译；首见 cosmology-theology	registered
+cosmology-theology	cosmological models	phrase	13	A_direct	宇宙学模型	物理宇宙学通行直译；首见 cosmology-theology	registered
+condillac	natural signs	phrase	11	A_direct	自然符号	孔狄亚克《论感觉》术语通行直译（与人为符号对举）；首见 condillac	registered
+condillac	instituted signs	phrase	5	A_direct	人为符号	孔狄亚克术语通行直译（signes d’institution）；首见 condillac	registered
+critical-phil-race	racial identities	phrase	10	A_direct	种族身份	批判种族哲学通行直译；首见 critical-phil-race	registered
+critical-phil-race	anti-black racism	quoted	5	A_direct	反黑人种族主义	批判种族哲学通行直译；首见 critical-phil-race	registered
+critical-phil-race	métissage	foreign	0	B_check	混融	Glissant 术语，多译（混融／混血／族际混杂），无对口中译凭证，待回源；首见 critical-phil-race	verify
+common-ground-pragmatics	doxastic logic	phrase	6	A_direct	信念逻辑	哲学逻辑通行直译；承库内 dynamic doxastic logic=动态信念逻辑；首见 common-ground-pragmatics	registered
+common-ground-pragmatics	container view	phrase	9	B_check	容器观	多译择一（容器观／容器论），无对口中译；WebSearch 核证 2026-12-10（中文文献多径述“把共同基础视为可能世界集合的观点”而未定译），待回源；首见 common-ground-pragmatics	verify
+children	philosophical inquiry	phrase	5	A_direct	哲学探究	李普曼儿童哲学文献通行直译（探究共同体之活动）；首见 children	registered
+children	harry stottlemeier’s discovery	italic	9	W_work	《哈里·斯托特迈尔的发现》	李普曼 1974 年儿童哲学小说书名，通行音译加书名号；首见 children	work_line
+chinese-social-political	fa	italic	12	A_direct	法度	法家术语通行直译（法家之 fa，与礼、刑对举）；首见 chinese-social-political	registered
+chinese-social-political	analects	italic	10	W_work	《论语》	儒家经典通行译名；首见 chinese-social-political	work_line
+consciousness	van gulick	person	30	C_deferred		人名（Robert Van Gulick），属 persons 范围，不入术语；首见 consciousness	reject_fragment
+consciousness	conscious	italic	10	C_deferred		形容词单用，行文片段；首见 consciousness	reject_fragment
+consciousness	priori	italic	9	C_deferred		a priori 截断形；首见 consciousness	reject_trunc
+consciousness	depend upon	phrase	8	C_deferred		行文搭配，非术语；首见 consciousness	reject_fragment
+causation-medieval	efficient causality	phrase	5	A_direct	动力因果性	亚里士多德四因之通行译法（动力因的因果样态）；首见 causation-medieval	registered
+causation-medieval	opera theologica	work	15	W_work	《神学著作集》	中世纪著作集通行译名（如奥卡姆全集分卷）；首见 causation-medieval	work_line
+causation-medieval	expositio physicorum	work	12	W_work	《物理学注疏》	中世纪《物理学》注疏体裁通行译名；首见 causation-medieval	work_line
+contractarianism	mutual advantage	phrase	5	A_direct	互利	契约论通行直译（与相互不利对举）；首见 contractarianism	registered
+contractarianism	initial situation	phrase	10	A_direct	初始情境	契约论通行直译（含自然状态、原初状态诸形）；首见 contractarianism	registered
+contractarianism	tuistic preferences	phrase	5	B_check	涉他偏好	Sugden 术语（tuistic 取自拉丁 tuus），无对口中译，暂拟“涉他偏好”，待回源；首见 contractarianism	verify
+contradiction	contradictory negation	phrase	13	A_direct	矛盾否定	语言学与逻辑学通行直译（与反对否定对举）；首见 contradiction	registered
+contradiction	borderline contradictions	quoted	7	B_check	边界矛盾	多译（边界矛盾／边缘矛盾），无对口中译，待回源；首见 contradiction	verify
+cordemoy	discernement	italic	9	C_deferred		法语原词（Cordemoy 之 discernement），需法语哲学语境核证，暂挂；首见 cordemoy	deferred
+cordemoy	cordemoy claims	phrase	5	C_deferred		行文片段（作者主张引述），非术语；首见 cordemoy	reject_fragment

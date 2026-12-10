@@ -1,0 +1,488 @@
+[
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "carnap",
+    "new_terms": 3,
+    "merges": [
+      {
+        "from": "logically true",
+        "to": "logical truth"
+      },
+      {
+        "from": "observational terms",
+        "to": "observation terms"
+      }
+    ],
+    "basis": "学界通行直译；原文见 en/c/carnap.aufbau.md:80、carnap.methodology.md:71、carnap.reconstruct-sci-theories.md:232、carnap.inductive-logic.md:29；2 条近重复键申请并键",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "consciousness-temporal",
+    "new_terms": 3,
+    "merges": [
+      {
+        "from": "duree",
+        "to": "duration"
+      }
+    ],
+    "basis": "学界通行（运动知觉研究）；WebSearch 核证 2026-12-10（hci.top 手册 A1.30.1）；原文见 en/c/consciousness-temporal.specious-present.md:111",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "consequentializing",
+    "new_terms": 0,
+    "merges": [],
+    "basis": "上一批已登记 10 键；余项为分析式短语与专名，counterpart theory 属疑似撞形另记，本片无合格新词",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "chimeras",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（生物伦理学三个论证）；原文见 en/c/chimeras.md:25、63、131",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "computational-complexity",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（Edgepedia 中文“科巴姆”条、jovanaeducation 术语页）；原文见 en/c/computational-complexity.md:61、125、319",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "common-good",
+    "new_terms": 3,
+    "merges": [
+      {
+        "from": "prioritarianism",
+        "to": "prioritarian / Prioritarianism"
+      }
+    ],
+    "basis": "学界通行（政治哲学）；原文见 en/c/common-good.md:7、111、119；prioritarianism 与库内同指，申请并键",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "causation-physics",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（物理哲学）；原文见 en/c/causation-physics.md:52、166、172",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "civil-rights",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（美国宪法学／民权法）；原文见 en/c/civil-rights.md:7、11、31",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "causation-probabilistic",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（因果图理论）；原文见 en/c/causation-probabilistic.md:82、188、301",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "consciousness-unity",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（意识统一性研究）；原文见 en/c/consciousness-unity.md:23、38、194",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "content-narrow",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（语言哲学）；原文见 en/c/content-narrow.md:21、119、225",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "chinese-painting-calligraphy",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "书学／画学通行；原文见 en/c/chinese-painting-calligraphy.md:35、77；余项为图注与画家人名，未达入册门槛",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "chinese-mind",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "原文音义配对具见 en/c/chinese-mind.md:7、107、161、195；单字键按库内体例加括注",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "chisholm",
+    "new_terms": 3,
+    "merges": [
+      {
+        "from": "prima facie obligation",
+        "to": "prima facie duty"
+      }
+    ],
+    "basis": "学界通行（Chisholm 本体论与意向性）；原文见 en/c/chisholm.md:123、137、240；prima facie obligation 与库内同指，申请并键",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "citizenship",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（公民身份三维）；原文见 en/c/citizenship.md:17、69、95",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "confucius",
+    "new_terms": 2,
+    "merges": [
+      {
+        "from": "analects",
+        "to": "Analects / Lun yu / Lunyu"
+      },
+      {
+        "from": "spring and autumn annals",
+        "to": "Chunqiu"
+      }
+    ],
+    "basis": "学界通行；原文见 en/c/confucius.md:39、67；Analects、Spring and Autumn Annals 与库内同指，申请并键",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "communitarianism",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（社群主义论战）；原文见 en/c/communitarianism.md:21、27、85",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "computing-responsibility",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（新浪新闻 2026-12-09 CCW 报道）；原文见 en/c/computing-responsibility.md:7、93、127",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "creativity",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（Boden／Guilford）；原文见 en/c/creativity.md:39、65、353",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "concept-religion",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "WebSearch 2026-12-10 未见汉语通行定形，取直译并存疑后定；原文见 en/c/concept-religion.md:9、55",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "clauberg",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "经院／笛卡尔学派通行汉译；原文见 en/c/clauberg.md:90、94、120",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "constructivism-metaethics",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（Rawls 1980；Street）；原文见 en/c/constructivism-metaethics.md:17、101、105",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "croce",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（克罗齐美学）；原文见 en/c/croce.md:33、47、49",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "comte",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（孔德研究）；原文见 en/c/comte.md:9、31、49",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "cockburn",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "直译，与生物学 fitness＝适合度 分流；原文见 en/c/cockburn.md:7；余项为书名与人名",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "cosmopolitanism",
+    "new_terms": 3,
+    "merges": [],
+    "basis": "学界通行（三种世界主义之分）；原文见 en/c/cosmopolitanism.md:21、55、73",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "cognitive-science",
+    "new_terms": 3,
+    "merges": [
+      {
+        "from": "computational models",
+        "to": "computational model"
+      }
+    ],
+    "basis": "学界通行；原文见 en/c/cognitive-science.md:7、85、160；computational models 与库内同指，申请并键",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": 1,
+    "slug": "childhood",
+    "new_terms": 2,
+    "merges": [],
+    "basis": "学界通行（发展心理学／古代哲学）；原文见 en/c/childhood.md:13、19；残留 3 件，2 件达门槛",
+    "date": "2026-12-10",
+    "owner": "sq1",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/adjudication-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/concepts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/counts-sq1.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq1/findings-sq1.md"
+    ]
+  }
+]

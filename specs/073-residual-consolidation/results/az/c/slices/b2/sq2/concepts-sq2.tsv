@@ -1,0 +1,73 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+unique evolution	系统自给定初态出发只沿单一路径演化、不出现分叉的性征	科学、逻辑与数学.物理科学哲学	上位：determinism；关联：chaos theory；关联：classical chaos	D1	chaos
+chaos explanations	借助对初始条件的敏感依赖与非周期性说明系统宏观行为的解释类型	科学、逻辑与数学.物理科学哲学	关联：chaos theory；关联：initial condition	D1	chaos
+backwards induction solution	完全信息博弈中依逆向归纳求得、且为唯一纳什均衡的解	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Nash equilibrium；关联：common knowledge；关联：game theory	D1	common-knowledge
+e-mail game	以信息传递次数逐层递推、刻画共同知识难以达成的协调博弈	科学、逻辑与数学.逻辑学与逻辑哲学	关联：common knowledge；关联：epistemic logic	D1	common-knowledge
+hierarchical account	把共同知识展开为无穷层级“甲知乙知甲知……”的阐释方式	科学、逻辑与数学.逻辑学与逻辑哲学	关联：common knowledge；关联：epistemic logic	D2	common-knowledge
+standard viewing conditions	判定物体真实颜色时所默认的照明与观察环境设定	形而上学与认识论.心灵哲学	上位：viewing conditions；关联：color relationalism	D1	color
+normal perceivers	视觉机能正常、被用作颜色判断参照标准的人类观察者	形而上学与认识论.心灵哲学	关联：viewing conditions；关联：color experiences	D1	color
+color adverbialism	认为颜色属于知觉过程、而非对象或心灵之属性的关系论变体	形而上学与认识论.心灵哲学	上位：color relationalism；关联：Adverbialism	D1	color
+manipulability theory	以“若操纵 X 则 Y 随之改变”界定因果联系的理论	形而上学与认识论.形而上学	关联：interventionism；关联：causal models	D1	causation-mani
+interventionist account	用理想化干预下变量间的响应关系刻画因果主张的进路	形而上学与认识论.形而上学	关联：causal models；关联：intervention variable	D1	causation-mani
+causal modeling	以有向图与结构方程表示变量间因果依赖的建模方法	形而上学与认识论.形而上学	上位：causal models；关联：intervention variable	D1	causation-mani
+adjoint functors	一对方向相反、其复合与恒等态射自然对应的函子	科学、逻辑与数学.数学哲学	关联：Category Theory；关联：topos	D1	category-theory
+natural transformations	在两个函子之间逐对象给出态射、并使相应方块交换的映射族	科学、逻辑与数学.数学哲学	关联：Category Theory；关联：topos	D1	category-theory
+categorical logic	以范畴与态射结构刻画逻辑系统及其模型的研究纲领	科学、逻辑与数学.数学哲学	关联：Category Theory；关联：topos	D1	category-theory
+animal consciousness	非人动物所具有的主观体验，以及它是否及如何存在的问题	形而上学与认识论.心灵哲学	关联：phenomenal consciousness；关联：Sentience	D1	consciousness-animal
+distribution question	探究体验在动物各分类群中如何分布、界限何在的问题	形而上学与认识论.心灵哲学	关联：phenomenal consciousness；关联：Sentience	D1	consciousness-animal
+unlimited associative learning	把任意刺激与任意强化物建立联系的能力，被视为意识的标志	形而上学与认识论.心灵哲学	关联：associative learning；关联：Sentience	D1	consciousness-animal
+generalized consequence relation	允许多个前提与多个结论的结构化推论关系	科学、逻辑与数学.逻辑学与逻辑哲学	上位：consequence relation；关联：sequent calculus	D1	connectives-logic
+conservative extension	扩充系统不新证得原系统语言内任何新定理的逻辑性质	科学、逻辑与数学.逻辑学与逻辑哲学	关联：consequence relation；关联：proof theory	D1	connectives-logic
+unique characterization	推理规则唯一确定一个联结词之意义、排除其他解释的性质	科学、逻辑与数学.逻辑学与逻辑哲学	关联：proof theory；关联：consequence relation	D1	connectives-logic
+curry sentence	由“若本句为真则 A”构成、可据以推出任意命题的自指句	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Curry's paradox；关联：contraction axiom	D1	curry-paradox
+structural contraction	允许同一前提在推论中被重复使用的结构规则	科学、逻辑与数学.逻辑学与逻辑哲学	上位：contraction axiom；关联：Curry's paradox	D1	curry-paradox
+property abstraction	由任一开语句构造相应属性或类的原理	科学、逻辑与数学.逻辑学与逻辑哲学	关联：Curry's paradox；关联：substitution	D1	curry-paradox
+higher-order thought theory	一心理状态有意识，当且仅当主体对它持有高阶思想	形而上学与认识论.心灵哲学	上位：higher-order theories；关联：higher-order thought	D1	consciousness-higher
+inner-sense theory	以内部知觉官能对一阶状态的内感觉解释意识的学说	形而上学与认识论.心灵哲学	上位：higher-order theories；关联：inner sense	D1	consciousness-higher
+self-representational theory	有意识状态同时表征自身、从而对自身在场的观点	形而上学与认识论.心灵哲学	上位：higher-order theories；关联：inner sense	D1	consciousness-higher
+teleosemantic theories	以表征系统的演化功能或目的解释心理内容的理论群	形而上学与认识论.心灵哲学	关联：teleosemantics；关联：misrepresentation	D1	content-teleological
+distal content	表征所指向的外部对象或事态，与近端刺激相区别	形而上学与认识论.心灵哲学	关联：teleosemantics；关联：mental representations	D1	content-teleological
+content ascriptions	把某状态描述为具有特定内容的话语实践	形而上学与认识论.心灵哲学	关联：misrepresentation；关联：mental representations	D1	content-teleological
+analytic theology	以分析哲学的概念工具与论证方式处理神学命题的进路	形而上学与认识论.宗教哲学	关联：analytic philosophy；关联：Trinity	D1	christiantheology-philosophy
+penal substitution	基督在十字架上承担人类罪罚、以代受刑罚完成救赎的学说	形而上学与认识论.宗教哲学	关联：substitution；关联：Trinity	D1	christiantheology-philosophy
+divine persons	三一上帝中彼此有别而同一本质的三个位格	形而上学与认识论.宗教哲学	上位：Trinity；关联：substitution	D2	christiantheology-philosophy
+hidden units	位于输入与输出之间、不能由外部直接观测的人工神经单元	科学、逻辑与数学.认知科学哲学	上位：connectionism；关联：systematicity	D1	connectionism
+distributed representations	由大量单元的活动模式共同承载、与单元无一一对应的信息编码	科学、逻辑与数学.认知科学哲学	上位：connectionism；关联：systematicity	D1	connectionism
+predictive coding	以自上而下的预测与预测误差最小化解释知觉加工的框架	科学、逻辑与数学.认知科学哲学	关联：connectionism；关联：mental representations	D1	connectionism
+disjunction problem	因果信息论难以说明表征何以不析取地指向错误对象的难题	形而上学与认识论.心灵哲学	关联：misrepresentation；关联：teleosemantics	D1	content-causal
+asymmetric dependency	表征由与对象的依赖关系确定、而反向依赖不成立的情形	形而上学与认识论.心灵哲学	关联：misrepresentation；关联：teleosemantics	D1	content-causal
+content-determining causes	使表征获得特定内容、而非仅引发其发生的那些原因	形而上学与认识论.心灵哲学	关联：misrepresentation；关联：mental representations	D1	content-causal
+civic education	培养公民德性、政治参与能力与公共理性的学校教育	价值理论.政治与社会哲学	关联：citizenship；关联：deliberative democracy	D1	civic-education
+civic virtue	公民参与公共事务、维护共同善所需的品格与习惯	价值理论.政治与社会哲学	关联：citizenship；关联：civic humanism	D1	civic-education
+character education	以培养道德品格与行为习惯为目标的学校教育方式	价值理论.政治与社会哲学	关联：citizenship；关联：moral judgment	D1	civic-education
+nonconceptual content	主体无需具备相应概念即可拥有的知觉表征内容	形而上学与认识论.心灵哲学	上位：conceptual content；关联：perceptual experience	D1	content-nonconceptual
+demonstrative concepts	借“这”“那”等指示词确定对象、用以把握细粒度内容的概念	形而上学与认识论.心灵哲学	关联：demonstrative reference；关联：nonconceptualism	D1	content-nonconceptual
+generality constraint	思想若由概念构成，则须能任意重组以构成新思想的要求	形而上学与认识论.心灵哲学	关联：conceptual content；关联：perceptual experience	D1	content-nonconceptual
+necessary truth-preservation	前提真则结论必真、不容许前提真而结论假的推论性质	科学、逻辑与数学.逻辑学与逻辑哲学	上位：consequence relation；关联：antecedent/consequent	D1	consequence-medieval
+valid consequence	中世纪逻辑中依形式规则从前件推出后件的推论关系	西方哲学史.中世纪哲学	关联：consequence relation；关联：antecedent/consequent	D1	consequence-medieval
+extrinsic middles	中世纪论题学中借外部证据连接前件与后件的中项	西方哲学史.中世纪哲学	关联：consequence relation；关联：antecedent/consequent	D2	consequence-medieval
+agent-based modeling	由大量遵循简单规则的主体互动模拟宏观社会现象的建模方式	科学、逻辑与数学.计算与信息哲学	关联：simulation；关联：social epistemology	D1	computational-philosophy
+epistemic landscape	以适切度地形表示认知策略分布与演化路径的模型	科学、逻辑与数学.计算与信息哲学	关联：simulation；关联：social epistemology	D1	computational-philosophy
+opinion polarization	群体成员在互动后立场趋于两端的现象	科学、逻辑与数学.计算与信息哲学	关联：group polarization；关联：social epistemology	D1	computational-philosophy
+epistemic position	主体在特定语境中所处的、决定其知识归属是否为真的位置	形而上学与认识论.认识论	上位：contextualism；关联：epistemic luck	D1	contextualism-epistemology
+knowledge attributions	把知识归于某人时所作的评价性断言	形而上学与认识论.认识论	关联：contextualism；关联：epistemic luck	D1	contextualism-epistemology
+subject sensitive	知识归属的真值随主体所处情境特征而变的立场	形而上学与认识论.认识论	关联：contextualism；关联：epistemic luck	D2	contextualism-epistemology
+celestial heat	文艺复兴自然哲学中由天体发出、赋予万物生命与运动的热力	西方哲学史.文艺复兴与宗教改革	关联：sublunary beings；关联：celestial spheres	D1	cardano
+empirically adequate	理论关于可观察对象的断言与观察结果相符的性质	科学、逻辑与数学.一般科学哲学	上位：constructive empiricism；关联：observable	D1	constructive-empiricism
+observable phenomena	原则上可由人类感官直接感知的现象，与理论实体相对	科学、逻辑与数学.一般科学哲学	上位：observable；关联：constructive empiricism	D1	constructive-empiricism
+scientific image	科学理论所描述的、由微观实体构成的世界的整体图景	科学、逻辑与数学.一般科学哲学	上位：constructive empiricism；关联：scientific realism	D1	constructive-empiricism
+final liberation	印度哲学中脱离轮回系缚、达至究竟自在的目标状态	哲学传统.印度哲学	关联：yoga；关联：ātman	D1	concept-emotion-india
+pure consciousness	瑜伽派中离于对象与心念活动、自性独存的觉知	哲学传统.印度哲学	关联：puruṣa；关联：ātman	D1	concept-emotion-india
+creation science	以圣经创世记述为前提、自称科学的反进化论研究纲领	科学、逻辑与数学.生物哲学	关联：evolution；关联：natural selection	D1	creationism
+explanatory filter	按偶然、设计、必然三支依次排除以判定设计存在的程序	科学、逻辑与数学.生物哲学	上位：intelligent design；关联：evolution	D1	creationism
+literalism	主张按字面义解经、视创世记述为史实的释经立场	科学、逻辑与数学.生物哲学	关联：intelligent design；关联：evolution	D2	creationism
+marburg school	以先验方法重释康德、强调科学事实之逻辑构造的新康德学派	西方哲学史.现代哲学	上位：neo-Kantianism；关联：symbolic form	D1	cassirer
+cultural sciences	研究语言、神话、艺术等文化形式之建构的科学群	西方哲学史.现代哲学	关联：symbolic form；关联：neo-Kantianism	D1	cassirer
+mythical thought	以形象与情感的直接同一把握世界的原初思维形式	西方哲学史.现代哲学	关联：symbolic form；关联：neo-Kantianism	D1	cassirer
+deontic proposition	表达某行为应当或允许被做的规范命题	西方哲学史.中世纪哲学	关联：deontic logic；关联：moral judgment	D1	conscience-medieval
+indigenous peoples	先于殖民者定居、保有自身文化与社会组织的族群	价值理论.政治与社会哲学	关联：colonialism；关联：imperialism	D1	colonialism
+economic exploitation	一方无偿占有他方劳动成果的不对等经济关系	价值理论.政治与社会哲学	上位：exploitation；关联：colonialism	D1	colonialism
+oriental despotism	魏特夫用以描述治水社会权力高度集中之政体的概念	价值理论.政治与社会哲学	关联：imperialism；关联：Orientalism	D1	colonialism
+moral authority	使某要求具有约束力、可正当地要求服从的地位或力量	价值理论.规范伦理学	关联：conscience；关联：practical reason	D1	conscience
+moral standard	评判行为对错所依据的规范尺度	价值理论.规范伦理学	关联：conscience；关联：moral judgment	D1	conscience
+motivational force	道德判断驱动主体实际去行动的力量	价值理论.规范伦理学	关联：moral motivation；关联：conscience	D1	conscience

@@ -1,0 +1,648 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "batch": "b2",
+  "slice": "sq4",
+  "date": "2026-12-10",
+  "owner": "sq4",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 59,
+  "slugs": {
+    "chance-randomness": {
+      "new_terms": [
+        {
+          "key": "deterministic chance",
+          "translation": "决定论式机遇",
+          "definition": "在规律与初始条件已全然固定的世界图景中仍可赋予结果、并据以引导置信的客观机遇",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：objective chance；关联：determinism",
+          "anchor": "chance-randomness",
+          "basis": "承库内 objective chance=客观机遇；多译择一，WebSearch 核证 2026-12-10（CNKI 译介 Gallow《A subjectivist’s guide to deterministic chance》作“确定性机会”，本片取与决定论对举的“决定论式机遇”）；首见 chance-randomness"
+        },
+        {
+          "key": "undermining futures",
+          "translation": "侵蚀性未来",
+          "definition": "其一旦实现便会使当下所赋予的机遇数值不再成立的那类可能未来进程",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：objective chance；关联：determinism",
+          "anchor": "chance-randomness",
+          "basis": "Lewis 1994 术语；WebSearch 核证 2026-12-10（aiwiki《戴维·刘易斯》译“自我消解的未来”，为异形；本片按 undermining 字面取“侵蚀性未来”）；首见 chance-randomness.basic-chance"
+        },
+        {
+          "key": "random sampling",
+          "translation": "随机抽样",
+          "definition": "使总体中每一成员以相同机会入选、据以推断总体的抽取程序",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "",
+          "anchor": "chance-randomness",
+          "basis": "统计学通行直译（与随机试验、目的性抽样对举）；首见 chance-randomness"
+        }
+      ]
+    },
+    "chinese-change": {
+      "new_terms": [
+        {
+          "key": "yin line",
+          "translation": "阴爻",
+          "definition": "六画之卦中画线中断的那个位，象征柔顺、处下与被支配的一侧",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：yin-yang",
+          "anchor": "chinese-change",
+          "basis": "《周易》经传通行（阴画之位，与阳并称）；承库内 yin-yang=阴阳；首见 chinese-change"
+        },
+        {
+          "key": "yang line",
+          "translation": "阳爻",
+          "definition": "六画之卦中画线连续的那个位，象征刚健、居尊与主导的一侧",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：yin-yang",
+          "anchor": "chinese-change",
+          "basis": "《周易》经传通行（阳画之位，与阴并称）；承库内 yin-yang=阴阳；首见 chinese-change"
+        },
+        {
+          "key": "hexagram lines",
+          "translation": "六爻",
+          "definition": "构成一卦的六条画线，自下而上依次称初、二、三、四、五、上",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Yijing / I Ching",
+          "anchor": "chinese-change",
+          "basis": "《周易》筮法通行（一卦六画）；上位为库内 yijing / i ching；首见 chinese-change"
+        }
+      ]
+    },
+    "cosmological-argument": {
+      "new_terms": [
+        {
+          "key": "necessary propositions",
+          "translation": "必然命题",
+          "definition": "在一切可能世界皆为真、其否定无从成立的那类命题",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：logical necessity",
+          "anchor": "cosmological-argument",
+          "basis": "模态形而上学通行直译（与偶然命题对举）；首见 cosmological-argument（主文与 supplement 并见）"
+        },
+        {
+          "key": "contingent proposition",
+          "translation": "偶然命题",
+          "definition": "真值取决于世界实际情形、本可依其他方式为真或为假的那类命题",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：contingent facts",
+          "anchor": "cosmological-argument",
+          "basis": "模态形而上学通行直译（与必然命题对举）；首见 cosmological-argument"
+        },
+        {
+          "key": "initial singularity",
+          "translation": "初始奇点",
+          "definition": "宇宙演化解中密度与曲率趋于无穷、通常被当作时间开端的时空边界",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：Big Bang",
+          "anchor": "cosmological-argument",
+          "basis": "宇宙学通行直译（大爆炸模型的时间开端边界）；首见 cosmological-argument"
+        }
+      ]
+    },
+    "collins": {
+      "new_terms": [
+        {
+          "key": "homogeneity principle",
+          "translation": "同质性原理",
+          "definition": "由某类性质只能产生同类性质、整体不得具有其部分所无性质的限制",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "上位：homogeneity",
+          "anchor": "collins",
+          "basis": "Clarke 论证中的命名（同类性质只生同类性质）；承库内 homogeneity=同质性；首见 collins"
+        },
+        {
+          "key": "emergent properties",
+          "translation": "涌现属性",
+          "definition": "复合对象的组织方式所产生、其构成部分单独并不具备的性质",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：emergent evolution",
+          "anchor": "collins",
+          "basis": "形而上学与心灵哲学通行直译；首见 collins"
+        }
+      ]
+    },
+    "computational-linguistics": {
+      "new_terms": [
+        {
+          "key": "supervised learning",
+          "translation": "监督学习",
+          "definition": "依据已标注的输入输出样本调整模型参数、以求泛化的学习方式",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "",
+          "anchor": "computational-linguistics",
+          "basis": "机器学习通行直译（与无监督、强化学习对举）；首见 computational-linguistics"
+        },
+        {
+          "key": "logical semantics",
+          "translation": "逻辑语义学",
+          "definition": "以逻辑形式刻画语句真值与推理有效性的语义研究纲领",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "",
+          "anchor": "computational-linguistics",
+          "basis": "语言哲学与计算语言学通行直译；首见 computational-linguistics"
+        },
+        {
+          "key": "text corpora",
+          "translation": "文本语料库",
+          "definition": "为语言研究而汇集、按统一标准标注的成规模书面文本集合",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computational linguistics",
+          "anchor": "computational-linguistics",
+          "basis": "语料库语言学通行直译；首见 computational-linguistics"
+        }
+      ]
+    },
+    "clinical-research": {
+      "new_terms": [
+        {
+          "key": "clinical equipoise",
+          "translation": "临床均势",
+          "definition": "专家共同体对试验各组疗法优劣尚无确定结论、因而允许随机分配的状态",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "上位：research ethics",
+          "anchor": "clinical-research",
+          "basis": "多译择一（临床均势／临床均衡／临床平衡），WebSearch 核证 2026-12-10（科普中国《因效果过于明显，这款新药提前终止了试验》；“中国胸心血管外科临床杂志”AHA 声明解读均作“临床均势”）；首见 clinical-research"
+        },
+        {
+          "key": "non-therapeutic research",
+          "translation": "非治疗性研究",
+          "definition": "不求给受试者本人带来医疗好处、仅为获取普遍知识的试验安排",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：research ethics",
+          "anchor": "clinical-research",
+          "basis": "生命伦理通行直译（与治疗性研究对举）；首见 clinical-research"
+        },
+        {
+          "key": "pediatric research",
+          "translation": "儿科研究",
+          "definition": "以儿童为受试对象、须另行处理代理同意与发育差异的医学探究",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：informed consent",
+          "anchor": "clinical-research",
+          "basis": "医学伦理通行直译；首见 clinical-research"
+        }
+      ]
+    },
+    "computer-science": {
+      "new_terms": [
+        {
+          "key": "abstract machine",
+          "translation": "抽象机器",
+          "definition": "由状态、转移规则与输入输出关系界定、不含物理细节的计算模型",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：computational model",
+          "anchor": "computer-science",
+          "basis": "计算哲学通行直译（与物理机器对举）；首见 computer-science"
+        },
+        {
+          "key": "formal verification",
+          "translation": "形式验证",
+          "definition": "以形式化规格与证明手段判定系统是否满足其规范的程序",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：algorithm",
+          "anchor": "computer-science",
+          "basis": "软件工程与计算哲学通行直译；首见 computer-science"
+        },
+        {
+          "key": "computational problem",
+          "translation": "计算问题",
+          "definition": "可由有限步骤的机械程序判定或求解的一类输入输出对应关系",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computation",
+          "anchor": "computer-science",
+          "basis": "可计算性理论通行直译；首见 computer-science"
+        }
+      ]
+    },
+    "continuity": {
+      "new_terms": [
+        {
+          "key": "infinitesimal quantities",
+          "translation": "无穷小量",
+          "definition": "绝对值小于任何给定正数、在标准实数系内并不存在的量",
+          "subject_field": "科学、逻辑与数学.数学哲学",
+          "relation": "关联：smooth infinitesimal analysis",
+          "anchor": "continuity",
+          "basis": "数学分析通行直译；首见 continuity"
+        },
+        {
+          "key": "constructive real",
+          "translation": "构造性实数",
+          "definition": "以可计算的逼近序列连同收敛模给出、不经排中律断言的实数",
+          "subject_field": "科学、逻辑与数学.数学哲学",
+          "relation": "上位：real numbers",
+          "anchor": "continuity",
+          "basis": "构造主义数学通行直译（与标准实数对举）；首见 continuity"
+        },
+        {
+          "key": "constructive analysis",
+          "translation": "构造性分析",
+          "definition": "只在可构造对象上展开、拒绝非构造性存在证明的数学分析分支",
+          "subject_field": "科学、逻辑与数学.数学哲学",
+          "relation": "",
+          "anchor": "continuity",
+          "basis": "构造主义数学通行直译（Bishop 传统）；首见 continuity"
+        }
+      ]
+    },
+    "criminal-law": {
+      "new_terms": [
+        {
+          "key": "mens rea",
+          "translation": "犯意",
+          "definition": "行为人实施被禁止行为之际的心理状态，通常含故意、明知与轻率",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：criminal responsibility",
+          "anchor": "criminal-law",
+          "basis": "多译择一（犯意／犯罪意图／犯罪心理），WebSearch 核证 2026-12-10（百度百科“犯意”条：对应拉丁 mens rea；维基“犯罪意識”条简称犯意）；首见 criminal-law"
+        },
+        {
+          "key": "actus reus",
+          "translation": "犯罪行为",
+          "definition": "构成犯罪的客观外部举动或结果，包括被禁止的作为与不作为",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：criminal responsibility",
+          "anchor": "criminal-law",
+          "basis": "英美刑法通行直译（与犯意对举）；首见 criminal-law"
+        }
+      ]
+    },
+    "consequentialism-rule": {
+      "new_terms": [
+        {
+          "key": "global consequentialism",
+          "translation": "全域后果主义",
+          "definition": "把行为、规则、动机与制裁的实施一并交由后果加以评价的立场",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：consequentialism",
+          "anchor": "consequentialism-rule",
+          "basis": "多译择一（全域／全局／整体后果主义），WebSearch 核证 2026-12-10（SEP《规则后果主义》中译作“全域(global)后果主义”）；首见 consequentialism-rule"
+        },
+        {
+          "key": "moral wrongness",
+          "translation": "道德错误性",
+          "definition": "行为因违反正确道德标准而具有的、可据以责备的属性",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：consequentialism",
+          "anchor": "consequentialism-rule",
+          "basis": "规范伦理学通行直译（与道德正确性对举）；首见 consequentialism-rule"
+        }
+      ]
+    },
+    "conditionals": {
+      "new_terms": [
+        {
+          "key": "truth-functional conditional",
+          "translation": "真值函项条件句",
+          "definition": "真值完全由前后件真值决定、相当于材料蕴含的复合语句",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：conditional",
+          "anchor": "conditionals",
+          "basis": "多译择一（真值函项／真值函数），WebSearch 核证 2026-12-10（台大哲学系《指示條件句》作“真值函數語句連接詞”）；首见 conditionals"
+        },
+        {
+          "key": "context set",
+          "translation": "语境集合",
+          "definition": "会话各方共同接受、用以限定可能世界范围的那组命题",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "上位：common ground",
+          "anchor": "conditionals",
+          "basis": "多译择一（语境集合／脉络集合），WebSearch 核证 2026-12-10（HyRead《指示條件句、脈絡與爭論》述 Stalnaker 之 context set）；首见 conditionals"
+        }
+      ]
+    },
+    "constitutionalism": {
+      "new_terms": [
+        {
+          "key": "constitutional interpretation",
+          "translation": "宪法解释",
+          "definition": "确定宪法条文含义、据以判断政府行为界限的活动",
+          "subject_field": "价值理论.法哲学",
+          "relation": "上位：Constitution",
+          "anchor": "constitutionalism",
+          "basis": "宪法学通行直译；WebSearch 核证 2026-12-10（中国法学网《域外宪法文本解释方法的历史演进》）；首见 constitutionalism"
+        },
+        {
+          "key": "originalism",
+          "translation": "原旨主义",
+          "definition": "主张依制宪时的原初公共含义或制宪者意图理解宪法条文的立场",
+          "subject_field": "价值理论.法哲学",
+          "relation": "上位：Constitutionalism",
+          "anchor": "constitutionalism",
+          "basis": "多译择一（原旨主义／原意主义），WebSearch 核证 2026-12-10（恩施州中院《美国宪法解释机制的运行模式》、成都法院网均作“原旨主义”）；首见 constitutionalism"
+        },
+        {
+          "key": "constitutional review",
+          "translation": "违宪审查",
+          "definition": "由法院或专门机关审查立法与行政行为是否符合宪法的制度",
+          "subject_field": "价值理论.法哲学",
+          "relation": "上位：Constitutionalism",
+          "anchor": "constitutionalism",
+          "basis": "多译择一（违宪审查／合宪性审查），WebSearch 核证 2026-12-10（中国法学网同文“合宪性审查”与“违宪审查”并见）；首见 constitutionalism"
+        }
+      ]
+    },
+    "chemistry": {
+      "new_terms": [
+        {
+          "key": "elemental composition",
+          "translation": "元素组成",
+          "definition": "物质中各元素原子按种类计的数量配比关系",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：chemical composition",
+          "anchor": "chemistry",
+          "basis": "化学哲学通行直译（与分子结构对举）；首见 chemistry"
+        },
+        {
+          "key": "molecular species",
+          "translation": "分子物种",
+          "definition": "具有确定原子排列与键合方式的同类分子所构成的类",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "上位：substance",
+          "anchor": "chemistry",
+          "basis": "化学哲学通行直译（同类分子的类）；首见 chemistry"
+        }
+      ]
+    },
+    "capability-approach": {
+      "new_terms": [
+        {
+          "key": "conversion factors",
+          "translation": "转换因素",
+          "definition": "把资源或商品转化为实际可行之事的个人、社会与环境条件",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：capability approach",
+          "anchor": "capability-approach",
+          "basis": "多译择一（转换因素／转化系数），WebSearch 核证 2026-12-10（Edgepedia《能力方法》、gklibrary《可行能力方法》均作“转换因素”）；首见 capability-approach"
+        },
+        {
+          "key": "resourcism",
+          "translation": "资源主义",
+          "definition": "仅以资源与基本善的持有量衡量分配正义的立场",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：capability approach",
+          "anchor": "capability-approach",
+          "basis": "承 -ism 构词；WebSearch 核证 2026-12-10（Edgepedia《能力方法》作“资源主义”并与能力方法对举）；首见 capability-approach"
+        },
+        {
+          "key": "interpersonal comparison",
+          "translation": "人际比较",
+          "definition": "在不同人之间对福利或能力水平作可通约衡量的操作",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：well-being",
+          "anchor": "capability-approach",
+          "basis": "福利经济学通行直译（人际可比性议题）；首见 capability-approach"
+        }
+      ]
+    },
+    "collingwood": {
+      "new_terms": [
+        {
+          "key": "absolute presuppositions",
+          "translation": "绝对预设",
+          "definition": "一定时期被不加质疑地接受、构成提问前提而不论真假的命题",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "上位：presupposition",
+          "anchor": "collingwood",
+          "basis": "柯林武德《形而上学论》核心术语通行直译；首见 collingwood"
+        },
+        {
+          "key": "presuppositional analysis",
+          "translation": "预设分析",
+          "definition": "通过揭示各时期提问所依赖的前提来把握思想变迁的方法",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "关联：presupposition",
+          "anchor": "collingwood",
+          "basis": "承库内 presupposition=预设；柯林武德方法之通行称法；首见 collingwood"
+        },
+        {
+          "key": "explanatory pluralism",
+          "translation": "解释多元论",
+          "definition": "主张各学科各有不可相互还原的解释形式的立场",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：explanation",
+          "anchor": "collingwood",
+          "basis": "科学哲学通行直译；首见 collingwood"
+        }
+      ]
+    },
+    "causal-explanation-science": {
+      "new_terms": [
+        {
+          "key": "non-causal explanation",
+          "translation": "非因果解释",
+          "definition": "不援引原因、而诉诸数学结构、对称性或均衡条件的科学说明",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "上位：scientific explanation",
+          "anchor": "causal-explanation-science",
+          "basis": "科学哲学通行直译（与因果解释对举）；首见 causal-explanation-science"
+        },
+        {
+          "key": "explanatory depth",
+          "translation": "解释深度",
+          "definition": "一项说明在刻画相关依赖关系上相对竞争说明的精细与充分程度",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "上位：scientific explanation",
+          "anchor": "causal-explanation-science",
+          "basis": "科学解释文献通行直译；首见 causal-explanation-science"
+        },
+        {
+          "key": "interventionist accounts",
+          "translation": "干预主义解释",
+          "definition": "以干预之下的反事实变化界定因果相关性的说明框架",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "上位：causal explanation",
+          "anchor": "causal-explanation-science",
+          "basis": "Woodward 干预主义之通行译法（accounts 作“解释”）；首见 causal-explanation-science"
+        }
+      ]
+    },
+    "confucianism-modern": {
+      "new_terms": [
+        {
+          "key": "transcendental self",
+          "translation": "超越的自我",
+          "definition": "新儒家指不受经验条件限定、作为道德创造根源的主体",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Confucianism",
+          "anchor": "confucianism-modern",
+          "basis": "多译择一（超越的自我／先验自我），WebSearch 核证 2026-12-10（《超越、内在超越与超越生死》述牟宗三“超越的根据”与“本心”用法）；首见 confucianism-modern"
+        },
+        {
+          "key": "empirical self",
+          "translation": "经验自我",
+          "definition": "受气质、欲望与社会条件限定的现实人格层面",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Confucianism",
+          "anchor": "confucianism-modern",
+          "basis": "康德哲学通行直译（与超越自我对举）；首见 confucianism-modern"
+        },
+        {
+          "key": "fundamental mind",
+          "translation": "本心",
+          "definition": "人人本具、能自发产生道德行为的心体",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Confucianism",
+          "anchor": "confucianism-modern",
+          "basis": "牟宗三术语，WebSearch 核证 2026-12-10（Springer《The Problem with Autonomy: Mou Zongsan and Free Will》以 fundamental mind 释本心；HyRead《牟宗三哲學中的具體的普遍》作“本心”）；首见 confucianism-modern"
+        }
+      ]
+    },
+    "cosmology-theology": {
+      "new_terms": [
+        {
+          "key": "quantum cosmology",
+          "translation": "量子宇宙学",
+          "definition": "把量子理论施于整个宇宙、用以说明其起源的宇宙论分支",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "上位：cosmology",
+          "anchor": "cosmology-theology",
+          "basis": "物理宇宙学通行直译；首见 cosmology-theology"
+        },
+        {
+          "key": "cosmological models",
+          "translation": "宇宙学模型",
+          "definition": "以度规与物质分布刻画宇宙整体结构及其演化的理论方案",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "上位：cosmology",
+          "anchor": "cosmology-theology",
+          "basis": "物理宇宙学通行直译；首见 cosmology-theology"
+        }
+      ]
+    },
+    "condillac": {
+      "new_terms": [
+        {
+          "key": "natural signs",
+          "translation": "自然符号",
+          "definition": "与所指事件有天然联系、无需约定便会引起联想的感官标记",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：Sensation",
+          "anchor": "condillac",
+          "basis": "孔狄亚克《论感觉》术语通行直译（与人为符号对举）；首见 condillac"
+        },
+        {
+          "key": "instituted signs",
+          "translation": "人为符号",
+          "definition": "经社会约定而与观念相联、可由主体随意支配的记号",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "",
+          "anchor": "condillac",
+          "basis": "孔狄亚克术语通行直译（signes d’institution）；首见 condillac"
+        }
+      ]
+    },
+    "critical-phil-race": {
+      "new_terms": [
+        {
+          "key": "racial identities",
+          "translation": "种族身份",
+          "definition": "个人或群体据以自我理解并被他人归类的种族归属形态",
+          "subject_field": "价值理论.性别、种族与性哲学",
+          "relation": "关联：racism",
+          "anchor": "critical-phil-race",
+          "basis": "批判种族哲学通行直译；首见 critical-phil-race"
+        },
+        {
+          "key": "anti-black racism",
+          "translation": "反黑人种族主义",
+          "definition": "以黑人为目标、贯穿制度与日常实践的系统性贬抑",
+          "subject_field": "价值理论.性别、种族与性哲学",
+          "relation": "上位：racism",
+          "anchor": "critical-phil-race",
+          "basis": "批判种族哲学通行直译；首见 critical-phil-race"
+        }
+      ]
+    },
+    "common-ground-pragmatics": {
+      "new_terms": [
+        {
+          "key": "doxastic logic",
+          "translation": "信念逻辑",
+          "definition": "以模态算子刻画信念并借助可能世界语义加以解释的推理系统",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：dynamic doxastic logic",
+          "anchor": "common-ground-pragmatics",
+          "basis": "哲学逻辑通行直译；承库内 dynamic doxastic logic=动态信念逻辑；首见 common-ground-pragmatics"
+        }
+      ]
+    },
+    "children": {
+      "new_terms": [
+        {
+          "key": "philosophical inquiry",
+          "translation": "哲学探究",
+          "definition": "以共同提问、相互质疑与建构论证为形式的群体思维活动",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "上位：philosophy for children",
+          "anchor": "children",
+          "basis": "李普曼儿童哲学文献通行直译（探究共同体之活动）；首见 children"
+        }
+      ]
+    },
+    "chinese-social-political": {
+      "new_terms": [
+        {
+          "key": "fa",
+          "translation": "法度",
+          "definition": "法家主张公开颁行、以赏罚为保证的客观行为规范",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "",
+          "anchor": "chinese-social-political",
+          "basis": "法家术语通行直译（法家之 fa，与礼、刑对举）；首见 chinese-social-political"
+        }
+      ]
+    },
+    "causation-medieval": {
+      "new_terms": [
+        {
+          "key": "efficient causality",
+          "translation": "动力因果性",
+          "definition": "由施动者引起变化、而非提供目的或形式的因果类型",
+          "subject_field": "西方哲学史.中世纪哲学",
+          "relation": "上位：Causation；关联：efficient cause",
+          "anchor": "causation-medieval",
+          "basis": "亚里士多德四因之通行译法（动力因的因果样态）；首见 causation-medieval"
+        }
+      ]
+    },
+    "contractarianism": {
+      "new_terms": [
+        {
+          "key": "mutual advantage",
+          "translation": "互利",
+          "definition": "各方合作后所得均优于各自独处境况的情形",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：contractarianism",
+          "anchor": "contractarianism",
+          "basis": "契约论通行直译（与相互不利对举）；首见 contractarianism"
+        },
+        {
+          "key": "initial situation",
+          "translation": "初始情境",
+          "definition": "契约论为订约各方设定的假想起始条件与处境",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：contractarianism",
+          "anchor": "contractarianism",
+          "basis": "契约论通行直译（含自然状态、原初状态诸形）；首见 contractarianism"
+        }
+      ]
+    },
+    "contradiction": {
+      "new_terms": [
+        {
+          "key": "contradictory negation",
+          "translation": "矛盾否定",
+          "definition": "使肯定与否定恰相排斥、二者必有一假的那种否定形式",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：contradiction",
+          "anchor": "contradiction",
+          "basis": "语言学与逻辑学通行直译（与反对否定对举）；首见 contradiction"
+        }
+      ]
+    }
+  },
+  "note": "new_terms 以实际写入 TBX 为准（键存在于库内且该片标 registered）。"
+}
