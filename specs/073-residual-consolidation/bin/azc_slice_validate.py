@@ -161,4 +161,9 @@ def main(slices):
 
 
 if __name__ == '__main__':
-    sys.exit(main(sys.argv[1:] or ['sq1', 'sq2', 'sq3', 'sq4']))
+    argv = sys.argv[1:]
+    if '--slices' in argv:
+        i = argv.index('--slices')
+        SLICES = os.path.join(ROOT, argv[i + 1])
+        del argv[i:i + 2]
+    sys.exit(main(argv or ['sq1', 'sq2', 'sq3', 'sq4']))

@@ -1,0 +1,604 @@
+slug	key	type	freq	files	from_supplement	in_main	state	variant_of	form	grade	translation	basis	exit
+chaos	lyapunov exponents	quoted	68	5	1	1	pool_unjudged		Lyapunov exponents				
+chaos	global lyapunov	phrase	64	5	1	1	pool_unjudged		global Lyapunov				
+chaos	quantum systems	phrase	55	1	1	0	pool_unjudged		quantum systems				
+chaos	global lyapunov exponents	phrase	36	5	1	1	pool_unjudged		global Lyapunov exponents				
+chaos	dynamical systems	phrase	30	5	1	1	pool_unjudged		dynamical systems				
+chaos	exponential growth	phrase	29	4	1	1	pool_unjudged		exponential growth				
+chaos	classical chaotic	phrase	26	2	1	1	pool_unjudged		classical chaotic				
+chaos	chaotic systems	phrase	22	4	1	1	pool_unjudged		chaotic systems				
+chaos	target systems	phrase	21	1	0	1	pool_unjudged		target systems				
+chaos	model assumption	phrase	19	2	1	1	new		model assumption				
+chaos	actual-world systems	phrase	19	1	0	1	new		actual-world systems				
+chaos	parameter values	phrase	17	2	1	1	pool_unjudged		parameter values				
+chaos	chaos explanations	phrase	17	1	0	1	new		chaos explanations				
+chaos	positive global	phrase	15	4	1	1	new		positive global				
+chaos	classical systems	phrase	15	2	1	1	pool_unjudged		classical systems				
+chaos	positive global lyapunov	phrase	14	3	1	1	new		positive global Lyapunov				
+chaos	chaotic models	phrase	13	3	1	1	new		chaotic models				
+chaos	nonlinear models	phrase	13	2	1	1	new		nonlinear models				
+chaos	initial state	phrase	12	3	1	1	pool_unjudged		initial state				
+chaos	energy spectra	phrase	12	2	1	0	new		energy spectra				
+chaos	chaos models	phrase	12	1	0	1	new		chaos models				
+chaos	random matrices	phrase	12	1	1	0	new		random matrices				
+chaos	periodic orbits	phrase	11	3	1	1	new		periodic orbits				
+chaos	unique evolution	phrase	11	2	1	1	pool_unjudged		unique evolution				
+chaos	energy levels	phrase	11	1	1	0	new		energy levels				
+chaos	model state	phrase	10	3	1	1	new		model state				
+chaos	corresponding classical	phrase	10	2	1	1	new		corresponding classical				
+chaos	nonlinear systems	phrase	10	2	1	1	new		nonlinear systems				
+chaos	system behavior	phrase	10	2	1	1	new		system behavior				
+chaos	systems exhibiting	phrase	10	2	1	1	new		systems exhibiting				
+common-knowledge	backwards induction solution	phrase	24	2	1	1	pool_unjudged		backwards induction solution				
+common-knowledge	induction solution	phrase	24	2	1	1	pool_unjudged		induction solution				
+common-knowledge	agent knows	phrase	17	2	1	1	pool_unjudged		agent knows				
+common-knowledge	endogenous correlated	phrase	17	2	1	1	new		endogenous correlated				
+common-knowledge	figure	italic	17	1	0	1	pool_unjudged		Figure				
+common-knowledge	aumann correlated	phrase	15	2	1	1	new		Aumann correlated				
+common-knowledge	common-knowledge proof	phrase	14	1	0	1	new		common-knowledge proof				
+common-knowledge	proof common-knowledge	phrase	13	1	0	1	new		Proof common-knowledge				
+common-knowledge	proof of proposition	topic	11	11	1	0	pool_unjudged		Proof of Proposition				
+common-knowledge	common knowledge hierarchy	phrase	11	1	0	1	new		common knowledge hierarchy				
+common-knowledge	sufficiently high	phrase	11	1	0	1	pool_unjudged		sufficiently high				
+common-knowledge	correlated equilibrium concept	phrase	9	1	0	1	new		correlated equilibrium concept				
+common-knowledge	figure game	phrase	9	1	0	1	new		Figure game				
+common-knowledge	finite set	phrase	8	2	1	1	pool_unjudged		finite set				
+common-knowledge	classical argument	italic	8	1	0	1	pool_unjudged		classical argument				
+common-knowledge	bayesian rational	phrase	7	3	1	1	new		Bayesian rational				
+common-knowledge	agents follow	phrase	7	2	1	1	new		agents follow				
+common-knowledge	lizzi knows	phrase	7	2	1	1	new		Lizzi knows				
+common-knowledge	possibility sets	phrase	7	1	0	1	new		possibility sets				
+common-knowledge	agents’ partitions	phrase	6	3	1	1	new		agents’ partitions				
+common-knowledge	joanna knows	phrase	6	2	1	1	new		Joanna knows				
+common-knowledge	achieve common	phrase	6	1	0	1	new		achieve common				
+common-knowledge	cathy’s information	phrase	6	1	0	1	new		Cathy’s information				
+common-knowledge	common truism	italic	6	1	0	1	pool_unjudged		common truism				
+common-knowledge	commonly known	italic	6	1	0	1	pool_unjudged		commonly known				
+common-knowledge	convention	italic	6	1	0	1	pool_unjudged		Convention				
+common-knowledge	coordination problem	phrase	6	1	0	1	pool_unjudged		coordination problem				
+common-knowledge	department store	person	6	1	0	1	pool_unjudged		Department Store				
+common-knowledge	e-mail game	phrase	6	1	0	1	new		e-mail game				
+common-knowledge	hierarchical account	phrase	6	1	0	1	new		Hierarchical Account				
+color	canary yellow	phrase	13	1	0	1	new		canary yellow				
+color	naive realist	person	9	2	1	1	pool_unjudged		Naïve Realist				
+color	realist primitivism	person	9	2	1	1	pool_unjudged		Realist Primitivism				
+color	ordinary color	phrase	9	1	0	1	new		ordinary color				
+color	byrne hilbert	phrase	8	3	1	1	new		Byrne Hilbert				
+color	color experience	phrase	8	2	1	1	pool_unjudged		color experience				
+color	color	topic	7	3	1	1	pool_unjudged		color				
+color	physical bodies	phrase	7	2	1	1	pool_unjudged		physical bodies				
+color	primitivist realism	person	7	2	1	1	pool_unjudged		Primitivist Realism				
+color	color physicalist	person	7	1	0	1	pool_unjudged		Color Physicalist				
+color	relationalism	ism	7	1	0	1	pool_unjudged		Relationalism				
+color	irrealism	ism	6	1	0	1	new		Irrealism				
+color	blue	quoted	5	2	1	1	pool_unjudged		blue				
+color	boghossian velleman	phrase	5	2	1	1	new		Boghossian Velleman				
+color	certain properties	phrase	5	2	1	1	pool_unjudged		certain properties				
+color	standard conditions	phrase	5	2	1	1	pool_unjudged		standard conditions				
+color	causal compatibilism	person	5	1	0	1	pool_unjudged		Causal Compatibilism				
+color	color adverbialism	person	5	1	0	1	pool_unjudged		Color Adverbialism				
+color	color terms apply	phrase	5	1	0	1	new		color terms apply				
+color	dual referent	person	5	1	0	1	pool_unjudged		Dual Referent				
+color	scientific tradition	phrase	5	1	0	1	new		scientific tradition				
+color	standard viewing	phrase	5	1	0	1	new		standard viewing				
+color	standard viewing conditions	phrase	5	1	0	1	new		standard viewing conditions				
+color	terms apply	phrase	5	1	0	1	new		terms apply				
+color	color order	phrase	4	2	1	1	new		color order				
+color	color system	person	4	2	1	1	pool_unjudged		Color System				
+color	film colors	phrase	4	2	1	1	new		film colors				
+color	hue saturation	phrase	4	2	1	1	new		hue saturation				
+color	normal perceivers	phrase	4	2	1	1	new		normal perceivers				
+color	realist theory	phrase	4	2	1	1	pool_unjudged		Realist Theory				
+causation-mani	manipulability theory	phrase	29	2	1	1	pool_unjudged		manipulability theory				
+causation-mani	interventionist account	phrase	16	3	1	1	pool_unjudged		interventionist account				
+causation-mani	causal relationships	phrase	16	1	0	1	pool_unjudged		causal relationships				
+causation-mani	possibility constrained	italic	14	1	0	1	pool_unjudged		possibility constrained				
+causation-mani	free act	quoted	13	1	0	1	pool_unjudged		free act				
+causation-mani	causal effect	quoted	12	1	0	1	pool_unjudged		causal effect				
+causation-mani	manipulability theories	phrase	12	1	0	1	new		Manipulability theories				
+causation-mani	causal relationship	phrase	11	1	0	1	pool_unjudged		causal relationship				
+causation-mani	free action	quoted	10	1	0	1	pool_unjudged		free action				
+causation-mani	causal notions	phrase	8	1	0	1	pool_unjudged		causal notions				
+causation-mani	von wright	phrase	7	2	1	1	pool_unjudged		von Wright				
+causation-mani	counterfactual formulation	phrase	7	1	0	1	new		counterfactual formulation				
+causation-mani	direct cause	phrase	7	1	0	1	pool_unjudged		direct cause				
+causation-mani	interventionist accounts	phrase	7	1	0	1	new		interventionist accounts				
+causation-mani	relevant notion	phrase	6	3	1	1	pool_unjudged		relevant notion				
+causation-mani	agency theory	phrase	6	2	1	1	new		agency theory				
+causation-mani	causal modeling	phrase	6	2	1	1	pool_unjudged		causal modeling				
+causation-mani	well-defined notion	phrase	6	1	0	1	new		well-defined notion				
+causation-mani	unmanipulable causes	phrase	5	3	1	1	new		unmanipulable causes				
+causation-mani	causal route	phrase	5	2	1	1	new		causal route				
+causation-mani	causal terms	phrase	5	2	1	1	pool_unjudged		causal terms				
+causation-mani	causal concepts	phrase	5	1	0	1	pool_unjudged		causal concepts				
+causation-mani	claims like	phrase	5	1	0	1	pool_unjudged		claims like				
+causation-mani	interventionist framework	phrase	5	1	0	1	new		interventionist framework				
+causation-mani	setting intervention	italic	5	1	0	1	pool_unjudged		setting intervention				
+causation-mani	similarity ordering	phrase	5	1	0	1	new		similarity ordering				
+causation-mani	strong centering	quoted	5	1	0	1	pool_unjudged		strong centering				
+causation-mani	causal interpretation	phrase	4	2	1	1	new		causal interpretation				
+causation-mani	causal notion	phrase	4	2	1	1	new		causal notion				
+causation-mani	causes	quoted	4	2	1	1	pool_unjudged		causes				
+category-theory	mac lane	person	68	2	1	1	pool_unjudged		Mac Lane				
+category-theory	van oosten	person	12	2	1	1	pool_unjudged		Van Oosten				
+category-theory	adjoint functors	phrase	12	1	0	1	new		adjoint functors				
+category-theory	eilenberg mac	phrase	10	2	1	1	new		Eilenberg Mac				
+category-theory	eilenberg mac lane	phrase	10	2	1	1	new		Eilenberg Mac Lane				
+category-theory	categorical logic	phrase	9	2	1	1	new		categorical logic				
+category-theory	algebraic topology	phrase	9	1	0	1	new		algebraic topology				
+category-theory	natural transformations	italic	9	1	0	1	pool_unjudged		natural transformations				
+category-theory	topological spaces	phrase	9	1	0	1	pool_unjudged		topological spaces				
+category-theory	lane moerdijk	phrase	8	2	1	1	new		Lane Moerdijk				
+category-theory	mac lane moerdijk	phrase	8	2	1	1	new		Mac Lane Moerdijk				
+category-theory	forgetful functor	phrase	8	1	0	1	new		forgetful functor				
+category-theory	homological algebra	phrase	8	1	0	1	new		homological algebra				
+category-theory	makkai reyes	phrase	7	2	1	1	new		Makkai Reyes				
+category-theory	et al	italic	6	2	1	1	pool_unjudged		et al				
+category-theory	abgrp	italic	6	1	0	1	pool_unjudged		AbGrp				
+category-theory	higher-dimensional categories	quoted	6	1	0	1	pool_unjudged		higher-dimensional categories				
+category-theory	identity functor	phrase	6	1	0	1	new		identity functor				
+category-theory	set theoretical	phrase	6	1	0	1	pool_unjudged		set theoretical				
+category-theory	topological space	phrase	6	1	0	1	pool_unjudged		topological space				
+category-theory	categorical doctrines	quoted	5	1	0	1	pool_unjudged		categorical doctrines				
+category-theory	categorical framework	phrase	5	1	0	1	new		categorical framework				
+category-theory	left adjoint	phrase	5	1	0	1	new		left adjoint				
+category-theory	right adjoint	phrase	5	1	0	1	new		right adjoint				
+category-theory	topos theory	phrase	5	1	0	1	new		topos theory				
+category-theory	weak categories	phrase	5	1	0	1	new		weak categories				
+category-theory	blass scedrov	phrase	4	2	1	1	new		Blass Scedrov				
+category-theory	lambek scott	phrase	4	2	1	1	new		Lambek Scott				
+category-theory	landry marquis	phrase	4	2	1	1	new		Landry Marquis				
+category-theory	baez dolan	phrase	3	2	1	1	new		Baez Dolan				
+consciousness-animal	animal consciousness	phrase	36	2	1	1	pool_unjudged		animal consciousness				
+consciousness-animal	distribution question	person	11	1	0	1	new		Distribution Question				
+consciousness-animal	phenomenological question	person	10	1	0	1	new		Phenomenological Question				
+consciousness-animal	cognitive abilities	phrase	9	2	1	1	pool_unjudged		cognitive abilities				
+consciousness-animal	it’s like	phrase	9	1	0	1	pool_unjudged		it’s like				
+consciousness-animal	animal behavior	phrase	8	1	0	1	pool_unjudged		animal behavior				
+consciousness-animal	animal consciousness research	quoted	8	1	0	1	pool_unjudged		animal consciousness research				
+consciousness-animal	animal sentience	person	8	1	0	1	new		Animal Sentience				
+consciousness-animal	nonhuman animals	phrase	8	1	0	1	pool_unjudged		nonhuman animals				
+consciousness-animal	big pictures	phrase	7	2	1	1	new		Big Pictures				
+consciousness-animal	consciousness research	phrase	7	1	0	1	new		consciousness research				
+consciousness-animal	something it’s like	quoted	7	1	0	1	pool_unjudged		something it’s like				
+consciousness-animal	cephalopod mollusks	person	6	2	1	1	new		Cephalopod Mollusks				
+consciousness-animal	consciousness science	phrase	6	2	1	1	new		consciousness science				
+consciousness-animal	human case	phrase	6	1	0	1	pool_unjudged		human case				
+consciousness-animal	unlimited associative learning	quoted	6	1	0	1	new		unlimited associative learning				
+consciousness-animal	complex active	phrase	5	2	1	1	new		complex active				
+consciousness-animal	complex active body	phrase	5	2	1	1	new		complex active body				
+consciousness-animal	decapod crustaceans	person	5	2	1	1	pool_unjudged		Decapod Crustaceans				
+consciousness-animal	wide agreement	phrase	5	2	1	1	pool_unjudged		wide agreement				
+consciousness-animal	animal cognition	phrase	5	1	0	1	pool_unjudged		animal cognition				
+consciousness-animal	behaviorism	ism	5	1	0	1	new		behaviorism				
+consciousness-animal	facilitation hypothesis	italic	5	1	0	1	pool_unjudged		facilitation hypothesis				
+consciousness-animal	non-avian reptiles	quoted	5	1	1	0	pool_unjudged		non-avian reptiles				
+consciousness-animal	something it’s	phrase	5	1	0	1	new		something it’s				
+consciousness-animal	unlimited associative	person	5	1	0	1	pool_unjudged		Unlimited Associative				
+consciousness-animal	active body	phrase	4	2	1	1	new		active body				
+consciousness-animal	animal models	phrase	4	2	1	1	pool_unjudged		animal models				
+consciousness-animal	evolutionary big	person	4	2	1	1	new		Evolutionary Big				
+consciousness-animal	evolutionary big pictures	quoted	4	2	1	1	pool_unjudged		Evolutionary Big Pictures				
+connectives-logic	generalized consequence	phrase	47	1	0	1	pool_unjudged		generalized consequence				
+connectives-logic	generalized consequence relations	phrase	26	1	0	1	pool_unjudged		generalized consequence relations				
+connectives-logic	generalized consequence relation	phrase	21	1	0	1	pool_unjudged		generalized consequence relation				
+connectives-logic	boolean valuations	phrase	18	1	0	1	new		Boolean valuations				
+connectives-logic	rules governing	phrase	14	1	0	1	pool_unjudged		rules governing				
+connectives-logic	uniquely characterize	italic	13	1	0	1	pool_unjudged		uniquely characterize				
+connectives-logic	determinant-induced conditions	phrase	11	1	0	1	new		determinant-induced conditions				
+connectives-logic	unique characterization	phrase	11	1	0	1	new		unique characterization				
+connectives-logic	ary connective	phrase	10	1	0	1	pool_unjudged		ary connective				
+connectives-logic	conjunctive combinations	italic	10	1	0	1	pool_unjudged		conjunctive combinations				
+connectives-logic	consequence relation determined	phrase	10	1	0	1	new		consequence relation determined				
+connectives-logic	primitive connectives	phrase	10	1	0	1	new		primitive connectives				
+connectives-logic	relation determined	phrase	10	1	0	1	new		relation determined				
+connectives-logic	disjunctive combinations	phrase	9	1	0	1	new		disjunctive combinations				
+connectives-logic	relational connection	phrase	9	1	0	1	new		relational connection				
+connectives-logic	uniquely characterized	italic	9	1	0	1	pool_unjudged		uniquely characterized				
+connectives-logic	conservative extension	phrase	8	1	0	1	pool_unjudged		conservative extension				
+connectives-logic	sequent-to-sequent rules	phrase	8	1	0	1	new		sequent-to-sequent rules				
+connectives-logic	behaves according	phrase	7	1	0	1	new		behaves according				
+connectives-logic	calculus rules	phrase	7	1	0	1	new		calculus rules				
+connectives-logic	insertion rule	phrase	7	1	0	1	new		insertion rule				
+connectives-logic	insertion rules	phrase	7	1	0	1	new		insertion rules				
+connectives-logic	left insertion	phrase	7	1	0	1	new		left insertion				
+connectives-logic	left rule	phrase	7	1	0	1	new		left rule				
+connectives-logic	logical frameworks	italic	7	1	0	1	pool_unjudged		logical frameworks				
+connectives-logic	right insertion	phrase	7	1	0	1	new		right insertion				
+connectives-logic	sequent calculus rules	phrase	7	1	0	1	new		sequent calculus rules				
+connectives-logic	conditions induced	phrase	6	1	0	1	new		conditions induced				
+connectives-logic	elimination rule	phrase	6	1	0	1	pool_unjudged		elimination rule				
+connectives-logic	elimination rules	phrase	6	1	0	1	pool_unjudged		elimination rules				
+curry-paradox	curry’s paradox	quoted	56	1	0	1	new		Curry’s paradox				
+curry-paradox	curry sentence	italic	28	1	0	1	pool_unjudged		Curry sentence				
+curry-paradox	curry-paradox lemma	phrase	19	2	1	1	pool_unjudged		Curry-Paradox Lemma				
+curry-paradox	paradox lemma	person	18	2	1	1	pool_unjudged		Paradox Lemma				
+curry-paradox	troubling claim	person	16	1	0	1	pool_unjudged		Troubling Claim				
+curry-paradox	curry paradoxes	phrase	13	1	0	1	new		Curry paradoxes				
+curry-paradox	troubling corollary	person	13	1	0	1	pool_unjudged		Troubling Corollary				
+curry-paradox	intersubstitutable according	phrase	12	1	0	1	new		intersubstitutable according				
+curry-paradox	generalized curry	person	11	1	0	1	pool_unjudged		Generalized Curry				
+curry-paradox	weakly contraction-free	italic	11	1	0	1	pool_unjudged		weakly contraction-free				
+curry-paradox	logical responses	italic	10	1	0	1	pool_unjudged		Logical responses				
+curry-paradox	strongly contraction-free	italic	10	1	0	1	pool_unjudged		strongly contraction-free				
+curry-paradox	weakly detachment-free	italic	10	1	0	1	pool_unjudged		weakly detachment-free				
+curry-paradox	v-curry paradoxes	phrase	9	1	0	1	new		v-Curry paradoxes				
+curry-paradox	curry connective	phrase	8	1	0	1	new		Curry connective				
+curry-paradox	detachment-free responses	phrase	8	1	0	1	new		Detachment-free responses				
+curry-paradox	curry sentences	phrase	7	2	1	1	new		Curry sentences				
+curry-paradox	property abstraction	phrase	7	2	1	1	new		property abstraction				
+curry-paradox	detachment-free response	phrase	7	1	0	1	new		detachment-free response				
+curry-paradox	structural contraction	quoted	7	1	0	1	pool_unjudged		structural contraction				
+curry-paradox	topic-specific responses	italic	7	1	0	1	pool_unjudged		Topic-specific responses				
+curry-paradox	contraction-free response	phrase	6	1	0	1	new		contraction-free response				
+curry-paradox	contraction-free responses	phrase	6	1	0	1	new		contraction-free responses				
+curry-paradox	curry paradox	phrase	6	1	0	1	new		Curry paradox				
+curry-paradox	curry-complete theory	phrase	6	1	0	1	new		Curry-complete theory				
+curry-paradox	strongly detachment-free	italic	6	1	0	1	pool_unjudged		strongly detachment-free				
+curry-paradox	v-curry paradox	phrase	6	1	0	1	new		v-Curry paradox				
+curry-paradox	conditional proof	phrase	5	1	0	1	pool_unjudged		conditional proof				
+curry-paradox	consequence connective	italic	5	1	0	1	pool_unjudged		consequence connective				
+curry-paradox	generalized curry paradoxes	phrase	5	1	0	1	new		generalized Curry paradoxes				
+consciousness-higher	phenomenally conscious	phrase	47	1	0	1	pool_unjudged		phenomenally conscious				
+consciousness-higher	hot theory	phrase	40	1	0	1	pool_unjudged		HOT theory				
+consciousness-higher	perceptual states	phrase	16	1	0	1	pool_unjudged		perceptual states				
+consciousness-higher	van gulick	person	16	1	0	1	pool_unjudged		Van Gulick				
+consciousness-higher	perceptual state	phrase	15	1	0	1	pool_unjudged		perceptual state				
+consciousness-higher	inner-sense theory	italic	14	1	0	1	pool_unjudged		Inner-Sense Theory				
+consciousness-higher	conscious mental	phrase	13	1	0	1	pool_unjudged		conscious mental				
+consciousness-higher	first-order perceptual	phrase	11	1	0	1	new		first-order perceptual				
+consciousness-higher	higher-order theory	phrase	11	1	0	1	pool_unjudged		higher-order theory				
+consciousness-higher	actualist hot	phrase	10	1	0	1	new		actualist HOT				
+consciousness-higher	higher-order representation	phrase	10	1	0	1	pool_unjudged		higher-order representation				
+consciousness-higher	higher-order theorists	phrase	10	1	0	1	new		higher-order theorists				
+consciousness-higher	analog content	phrase	9	1	0	1	new		analog content				
+consciousness-higher	conscious mental state	phrase	8	1	0	1	new		conscious mental state				
+consciousness-higher	higher-order representations	phrase	8	1	0	1	new		higher-order representations				
+consciousness-higher	pfc activity	phrase	8	1	0	1	new		PFC activity				
+consciousness-higher	phenomenally conscious experience	phrase	8	1	0	1	new		phenomenally conscious experience				
+consciousness-higher	analog non-conceptual	phrase	7	1	0	1	new		analog non-conceptual				
+consciousness-higher	recognitional concepts	phrase	7	1	0	1	new		recognitional concepts				
+consciousness-higher	actualist hot theory	phrase	6	1	0	1	new		actualist HOT theory				
+consciousness-higher	dispositional hot	phrase	6	1	0	1	new		dispositional HOT				
+consciousness-higher	dispositional hot theory	phrase	6	1	0	1	new		dispositional HOT theory				
+consciousness-higher	feel	italic	6	1	0	1	pool_unjudged		feel				
+consciousness-higher	first-order state	phrase	6	1	0	1	new		first-order state				
+consciousness-higher	higher-order analog	phrase	6	1	0	1	new		higher-order analog				
+consciousness-higher	higher-order thought theory	phrase	6	1	0	1	new		higher-order thought theory				
+consciousness-higher	hot theorist	phrase	6	1	0	1	new		HOT theorist				
+consciousness-higher	inner sense theory	quoted	6	1	0	1	pool_unjudged		inner sense theory				
+consciousness-higher	seeming	italic	6	1	0	1	pool_unjudged		seeming				
+consciousness-higher	self-representational theory	italic	6	1	0	1	pool_unjudged		Self-Representational Theory				
+content-teleological	teleological theories	phrase	40	1	0	1	pool_unjudged		teleological theories				
+content-teleological	small dark	phrase	22	1	0	1	pool_unjudged		small dark				
+content-teleological	millikan’s theory	phrase	15	1	0	1	new		Millikan’s theory				
+content-teleological	dark moving	phrase	13	1	0	1	new		dark moving				
+content-teleological	frog food	phrase	13	1	0	1	new		frog food				
+content-teleological	small dark moving	phrase	13	1	0	1	new		small dark moving				
+content-teleological	teleosemantic theories	phrase	13	1	0	1	pool_unjudged		teleosemantic theories				
+content-teleological	teleological theory	phrase	11	1	0	1	new		teleological theory				
+content-teleological	there’s fly	italic	10	1	0	1	pool_unjudged		there’s fly				
+content-teleological	there’s frog food	italic	10	1	0	1	pool_unjudged		there’s frog food				
+content-teleological	content ascriptions	phrase	9	1	0	1	new		content ascriptions				
+content-teleological	representational states	phrase	9	1	0	1	pool_unjudged		representational states				
+content-teleological	distal content	phrase	8	1	0	1	new		distal content				
+content-teleological	etiological theory	phrase	7	1	0	1	new		etiological theory				
+content-teleological	frog’s representation	phrase	7	1	0	1	new		frog’s representation				
+content-teleological	sensory-perceptual representation	phrase	7	1	0	1	new		sensory-perceptual representation				
+content-teleological	channel conditions	quoted	6	1	0	1	pool_unjudged		channel conditions				
+content-teleological	functional norms	phrase	6	1	0	1	new		functional norms				
+content-teleological	relevant notion	phrase	6	1	0	1	pool_unjudged		relevant notion				
+content-teleological	representational systems	phrase	6	1	0	1	pool_unjudged		representational systems				
+content-teleological	carry information	phrase	5	1	0	1	pool_unjudged		carry information				
+content-teleological	complex causal	phrase	5	1	0	1	pool_unjudged		complex causal				
+content-teleological	crude causal	phrase	5	1	0	1	new		crude causal				
+content-teleological	crude causal theory	phrase	5	1	0	1	new		crude causal theory				
+content-teleological	distal feature	phrase	5	1	0	1	new		distal feature				
+content-teleological	exploitable relations	phrase	5	1	0	1	new		exploitable relations				
+content-teleological	frog’s visual	phrase	5	1	0	1	new		frog’s visual				
+content-teleological	frog’s visual system	phrase	5	1	0	1	new		frog’s visual system				
+content-teleological	millikan’s biosemantics	phrase	5	1	0	1	new		Millikan’s biosemantics				
+content-teleological	neander’s theory	phrase	5	1	0	1	new		Neander’s theory				
+christiantheology-philosophy	christian thinkers	phrase	16	1	0	1	pool_unjudged		Christian thinkers				
+christiantheology-philosophy	analytic theology	person	14	1	0	1	pool_unjudged		analytic theology				
+christiantheology-philosophy	christian apr	person	14	1	0	1	pool_unjudged		Christian APR				
+christiantheology-philosophy	christian theology	person	13	1	0	1	pool_unjudged		Christian Theology				
+christiantheology-philosophy	analytic philosophers	phrase	11	1	0	1	pool_unjudged		analytic philosophers				
+christiantheology-philosophy	analytic philosophical	phrase	11	1	0	1	pool_unjudged		analytic philosophical				
+christiantheology-philosophy	christian tradition	phrase	11	1	0	1	pool_unjudged		Christian tradition				
+christiantheology-philosophy	analytic philosophical theology	phrase	10	1	0	1	new		analytic philosophical theology				
+christiantheology-philosophy	christian doctrines	phrase	9	1	0	1	pool_unjudged		Christian doctrines				
+christiantheology-philosophy	christian philosophers	person	9	1	0	1	pool_unjudged		Christian Philosophers				
+christiantheology-philosophy	christian orthodoxy	phrase	7	1	0	1	new		Christian orthodoxy				
+christiantheology-philosophy	qua	italic	7	1	0	1	pool_unjudged		qua				
+christiantheology-philosophy	revealed truths	quoted	7	1	0	1	new		revealed truths				
+christiantheology-philosophy	christian theological	phrase	6	1	0	1	pool_unjudged		Christian theological				
+christiantheology-philosophy	christian thought	phrase	6	1	0	1	pool_unjudged		Christian thought				
+christiantheology-philosophy	cooperation account	phrase	6	1	0	1	new		Cooperation account				
+christiantheology-philosophy	father son	phrase	6	1	0	1	pool_unjudged		Father Son				
+christiantheology-philosophy	institutes	italic	6	1	0	1	pool_unjudged		Institutes				
+christiantheology-philosophy	logical problem	phrase	6	1	0	1	pool_unjudged		logical problem				
+christiantheology-philosophy	van inwagen	phrase	6	1	0	1	pool_unjudged		van Inwagen				
+christiantheology-philosophy	christ saves	phrase	5	1	0	1	new		Christ saves				
+christiantheology-philosophy	christian analytic	phrase	5	1	0	1	new		Christian analytic				
+christiantheology-philosophy	disjunction view	phrase	5	1	0	1	new		Disjunction view				
+christiantheology-philosophy	divine persons	phrase	5	1	0	1	pool_unjudged		divine persons				
+christiantheology-philosophy	incompatible properties	phrase	5	1	0	1	pool_unjudged		incompatible properties				
+christiantheology-philosophy	narrowness worry	phrase	5	1	0	1	new		narrowness worry				
+christiantheology-philosophy	penal substitution	phrase	5	1	0	1	pool_unjudged		penal substitution				
+christiantheology-philosophy	personal sin	quoted	5	1	0	1	new		Personal sin				
+christiantheology-philosophy	philosophical arguments	phrase	5	1	0	1	pool_unjudged		Philosophical arguments				
+christiantheology-philosophy	qua move	quoted	5	1	0	1	pool_unjudged		qua move				
+connectionism	training set	phrase	20	1	0	1	pool_unjudged		training set				
+connectionism	connectionist models	phrase	19	1	0	1	pool_unjudged		connectionist models				
+connectionism	john loves mary	quoted	15	1	0	1	pool_unjudged		John loves Mary				
+connectionism	mary loves john	quoted	15	1	0	1	pool_unjudged		Mary loves John				
+connectionism	hidden units	phrase	13	1	0	1	new		hidden units				
+connectionism	neural net	phrase	11	1	0	1	pool_unjudged		neural net				
+connectionism	golden age	person	10	1	0	1	pool_unjudged		Golden Age				
+connectionism	john loves	phrase	10	1	0	1	pool_unjudged		John loves				
+connectionism	neural nets	quoted	10	1	0	1	pool_unjudged		neural nets				
+connectionism	symbolic processing	phrase	10	1	0	1	new		symbolic processing				
+connectionism	activation patterns	phrase	9	1	0	1	new		activation patterns				
+connectionism	predictive coding	phrase	9	1	0	1	new		predictive coding				
+connectionism	loves john	phrase	8	1	0	1	pool_unjudged		loves John				
+connectionism	loves mary	phrase	8	1	0	1	pool_unjudged		loves Mary				
+connectionism	mary loves	phrase	8	1	0	1	pool_unjudged		Mary loves				
+connectionism	output units	phrase	8	1	0	1	new		output units				
+connectionism	systematicity debate	phrase	8	1	0	1	new		systematicity debate				
+connectionism	deep nets	phrase	7	1	0	1	new		deep nets				
+connectionism	human cognition	phrase	7	1	0	1	pool_unjudged		human cognition				
+connectionism	input units	phrase	7	1	0	1	new		input units				
+connectionism	connectionist research	phrase	6	1	0	1	new		connectionist research				
+connectionism	activation value	phrase	5	1	0	1	new		activation value				
+connectionism	adversarial examples	quoted	5	1	0	1	pool_unjudged		adversarial examples				
+connectionism	distributed representations	phrase	5	1	0	1	new		distributed representations				
+connectionism	human intelligence	phrase	5	1	0	1	pool_unjudged		human intelligence				
+connectionism	semantical systematicity	phrase	5	1	0	1	new		semantical systematicity				
+connectionism	strong semantical	phrase	5	1	0	1	new		strong semantical				
+connectionism	strong semantical systematicity	phrase	5	1	0	1	new		strong semantical systematicity				
+connectionism	strong systematicity	phrase	5	1	0	1	new		strong systematicity				
+content-causal	means dog	phrase	13	1	0	1	new		means dog				
+content-causal	content-determining causes	phrase	12	1	0	1	new		content-determining causes				
+content-causal	non-content-determining causes	phrase	10	1	0	1	new		non-content-determining causes				
+content-causal	dogs cause	phrase	9	1	0	1	new		dogs cause				
+content-causal	mean dog	phrase	9	1	0	1	new		mean dog				
+content-causal	sufficiency conditions	phrase	8	1	0	1	new		sufficiency conditions				
+content-causal	best test	person	7	1	0	1	new		Best Test				
+content-causal	dependency theory	person	7	1	0	1	pool_unjudged		Dependency Theory				
+content-causal	foxes cause	phrase	7	1	0	1	new		foxes cause				
+content-causal	satisfied since	phrase	7	1	0	1	new		satisfied since				
+content-causal	thereby break	phrase	7	1	0	1	new		thereby break				
+content-causal	asymmetric dependency	person	6	1	0	1	new		Asymmetric Dependency				
+content-causal	determining causes	phrase	6	1	0	1	new		determining causes				
+content-causal	disjunction problem	phrase	6	1	0	1	new		disjunction problem				
+content-causal	dog law	phrase	6	1	0	1	new		dog law				
+content-causal	lsd microelectrodes	phrase	6	1	0	1	new		LSD microelectrodes				
+content-causal	syntactic item	phrase	6	1	0	1	new		syntactic item				
+content-causal	asymmetric causal	person	5	1	0	1	pool_unjudged		Asymmetric Causal				
+content-causal	best test theory	italic	5	1	0	1	pool_unjudged		Best Test Theory				
+content-causal	colleen currently	phrase	5	1	0	1	new		Colleen currently				
+content-causal	connecting particular	phrase	5	1	0	1	new		connecting particular				
+content-causal	good lighting	phrase	5	1	0	1	new		good lighting				
+content-causal	particular patterns	phrase	5	1	0	1	new		particular patterns				
+content-causal	reliable misrepresentations	phrase	5	1	0	1	new		reliable misrepresentations				
+content-causal	sensory projections	phrase	5	1	0	1	new		sensory projections				
+content-causal	spreadsheet biography	quoted	5	1	0	1	pool_unjudged		spreadsheet biography				
+content-causal	test theory	person	5	1	0	1	new		Test Theory				
+civic-education	civic education	quoted	70	1	0	1	pool_unjudged		civic education				
+civic-education	democratic character	quoted	11	1	0	1	pool_unjudged		democratic character				
+civic-education	good citizen	phrase	11	1	0	1	new		good citizen				
+civic-education	good citizens	phrase	11	1	0	1	pool_unjudged		good citizens				
+civic-education	civic virtue	phrase	10	1	0	1	pool_unjudged		Civic virtue				
+civic-education	public schools	phrase	10	1	0	1	pool_unjudged		public schools				
+civic-education	character education	phrase	8	1	0	1	pool_unjudged		character education				
+civic-education	good citizenship	phrase	8	1	0	1	new		good citizenship				
+civic-education	good government	phrase	8	1	0	1	pool_unjudged		good government				
+civic-education	good persons	phrase	8	1	0	1	new		Good persons				
+civic-education	representative government	person	8	1	0	1	pool_unjudged		Representative Government				
+civic-education	conscious social reproduction	quoted	7	1	0	1	pool_unjudged		conscious social reproduction				
+civic-education	conscious social	phrase	6	1	0	1	new		conscious social				
+civic-education	democratic participation	phrase	6	1	0	1	pool_unjudged		democratic participation				
+civic-education	good man	phrase	6	1	0	1	pool_unjudged		good man				
+civic-education	mutual respect	phrase	6	1	0	1	pool_unjudged		mutual respect				
+civic-education	william damon	person	6	1	0	1	pool_unjudged		William Damon				
+civic-education	capacities necessary	phrase	5	1	0	1	new		capacities necessary				
+civic-education	future citizens	phrase	5	1	0	1	new		future citizens				
+civic-education	good character	quoted	5	1	0	1	pool_unjudged		good character				
+civic-education	good lives	phrase	5	1	0	1	pool_unjudged		good lives				
+civic-education	good societies	phrase	5	1	0	1	new		good societies				
+civic-education	political participation	phrase	5	1	0	1	pool_unjudged		political participation				
+civic-education	social studies	person	5	1	0	1	pool_unjudged		Social Studies				
+content-nonconceptual	nonconceptual content	phrase	100	1	0	1	pool_unjudged		nonconceptual content				
+content-nonconceptual	demonstrative concepts	phrase	17	1	0	1	pool_unjudged		demonstrative concepts				
+content-nonconceptual	perceptual states	phrase	15	1	0	1	pool_unjudged		perceptual states				
+content-nonconceptual	conceptual capacities	phrase	14	1	0	1	pool_unjudged		conceptual capacities				
+content-nonconceptual	representational states	phrase	11	1	0	1	pool_unjudged		Representational states				
+content-nonconceptual	conceptual constraint	phrase	9	1	0	1	new		conceptual constraint				
+content-nonconceptual	autonomy thesis	person	8	1	0	1	pool_unjudged		Autonomy Thesis				
+content-nonconceptual	correct specification	phrase	7	1	0	1	new		correct specification				
+content-nonconceptual	generality constraint	person	7	1	0	1	pool_unjudged		Generality Constraint				
+content-nonconceptual	personal level	phrase	7	1	0	1	new		personal level				
+content-nonconceptual	scenario content	italic	7	1	0	1	pool_unjudged		scenario content				
+content-nonconceptual	without possessing	phrase	7	1	0	1	new		without possessing				
+content-nonconceptual	concept possession	phrase	5	1	0	1	pool_unjudged		concept possession				
+content-nonconceptual	concepts possessed	phrase	5	1	0	1	new		concepts possessed				
+content-nonconceptual	concepts required	phrase	5	1	0	1	new		concepts required				
+content-nonconceptual	conceptual thought	phrase	5	1	0	1	pool_unjudged		conceptual thought				
+content-nonconceptual	demonstrative concept	phrase	5	1	0	1	new		demonstrative concept				
+content-nonconceptual	distal environment	phrase	5	1	0	1	new		distal environment				
+content-nonconceptual	global accounts	phrase	5	1	0	1	new		global accounts				
+content-nonconceptual	grain argument	phrase	5	1	0	1	new		grain argument				
+content-nonconceptual	human infants	phrase	5	1	0	1	pool_unjudged		human infants				
+content-nonconceptual	red	italic	5	1	0	1	pool_unjudged		red				
+content-nonconceptual	waterfall illusion	phrase	5	1	0	1	new		waterfall illusion				
+consequence-medieval	dutilh novaes	person	22	1	0	1	pool_unjudged		Dutilh Novaes				
+consequence-medieval	summa logicae	person	21	1	0	1	new		Summa Logicae				
+consequence-medieval	necessary truth-preservation	italic	17	1	0	1	pool_unjudged		necessary truth-preservation				
+consequence-medieval	ancient commentators	phrase	11	1	0	1	pool_unjudged		ancient commentators				
+consequence-medieval	medieval authors	phrase	11	1	0	1	pool_unjudged		medieval authors				
+consequence-medieval	buridan’s treatise	phrase	9	1	0	1	new		Buridan’s treatise				
+consequence-medieval	de puritate	italic	8	1	0	1	pool_unjudged		De Puritate				
+consequence-medieval	ockham’s summa	phrase	7	1	0	1	new		Ockham’s Summa				
+consequence-medieval	valid consequence	phrase	7	1	0	1	new		valid consequence				
+consequence-medieval	century treatises	phrase	6	1	0	1	new		century treatises				
+consequence-medieval	dial	italic	6	1	0	1	pool_unjudged		Dial				
+consequence-medieval	extrinsic middles	phrase	6	1	0	1	new		extrinsic middles				
+consequence-medieval	ockham’s summa logicae	phrase	6	1	0	1	new		Ockham’s Summa Logicae				
+consequence-medieval	sentential propositional	phrase	6	1	0	1	new		sentential propositional				
+consequence-medieval	topical framework	phrase	6	1	0	1	new		topical framework				
+consequence-medieval	british tradition	phrase	5	1	0	1	new		British tradition				
+consequence-medieval	enthymematic consequences	phrase	5	1	0	1	new		enthymematic consequences				
+consequence-medieval	imperfect inferences	phrase	5	1	0	1	new		imperfect inferences				
+consequence-medieval	late century	phrase	5	1	0	1	pool_unjudged		late century				
+consequence-medieval	latin medieval	phrase	5	1	0	1	pool_unjudged		Latin medieval				
+consequence-medieval	modal sentences	phrase	5	1	0	1	pool_unjudged		modal sentences				
+computational-philosophy	figure	italic	19	1	0	1	pool_unjudged		Figure				
+computational-philosophy	epistemic landscape	italic	12	1	0	1	pool_unjudged		epistemic landscape				
+computational-philosophy	grass wet	person	11	1	1	0	pool_unjudged		Grass Wet				
+computational-philosophy	extended description	phrase	9	1	0	1	pool_unjudged		extended description				
+computational-philosophy	residential segregation	phrase	9	1	0	1	new		residential segregation				
+computational-philosophy	computational techniques	phrase	8	1	0	1	new		computational techniques				
+computational-philosophy	interactive simulation	phrase	8	1	0	1	new		interactive simulation				
+computational-philosophy	agent-based modeling	phrase	7	1	0	1	pool_unjudged		agent-based modeling				
+computational-philosophy	epistemic landscapes	phrase	7	1	0	1	new		Epistemic landscapes				
+computational-philosophy	shaking hand	quoted	6	1	0	1	pool_unjudged		shaking hand				
+computational-philosophy	stable regions	phrase	6	1	0	1	new		stable regions				
+computational-philosophy	cognitive diversity	phrase	5	1	0	1	pool_unjudged		cognitive diversity				
+computational-philosophy	computational modeling	phrase	5	1	0	1	pool_unjudged		computational modeling				
+computational-philosophy	computational models	phrase	5	1	0	1	pool_unjudged		computational models				
+computational-philosophy	logic theorist	person	5	1	0	1	pool_unjudged		Logic Theorist				
+computational-philosophy	opinion polarization	phrase	5	1	0	1	new		opinion polarization				
+computational-philosophy	scientific communication	phrase	5	1	0	1	new		scientific communication				
+computational-philosophy	stochastic strategies	phrase	4	2	1	1	new		stochastic strategies				
+computational-philosophy	full value	phrase	2	2	1	1	new		full value				
+computational-philosophy	initial pool	phrase	2	2	1	1	new		initial pool				
+contextualism-epistemology	ibid	italic	21	1	0	1	pool_unjudged		ibid				
+contextualism-epistemology	knows that	italic	20	1	0	1	pool_unjudged		knows that				
+contextualism-epistemology	know	quoted	14	1	0	1	pool_unjudged		know				
+contextualism-epistemology	knowledge’ sentences	phrase	12	1	0	1	new		knowledge’ sentences				
+contextualism-epistemology	epistemic position	phrase	9	1	0	1	pool_unjudged		epistemic position				
+contextualism-epistemology	express truth	phrase	8	1	0	1	new		express truth				
+contextualism-epistemology	keith derose	person	8	1	0	1	pool_unjudged		Keith DeRose				
+contextualism-epistemology	knowledge attributions	phrase	8	1	0	1	pool_unjudged		knowledge attributions				
+contextualism-epistemology	ordinary claims	phrase	7	1	0	1	new		ordinary claims				
+contextualism-epistemology	properly ignored	quoted	7	1	0	1	new		properly ignored				
+contextualism-epistemology	high standards	phrase	6	1	0	1	pool_unjudged		high standards				
+contextualism-epistemology	john hawthorne	person	6	1	0	1	pool_unjudged		John Hawthorne				
+contextualism-epistemology	knowledge claims	phrase	6	1	0	1	pool_unjudged		knowledge claims				
+contextualism-epistemology	propositions expressed	phrase	6	1	0	1	pool_unjudged		propositions expressed				
+contextualism-epistemology	subject sensitive	person	6	1	0	1	pool_unjudged		Subject Sensitive				
+contextualism-epistemology	timothy williamson	person	6	1	0	1	pool_unjudged		Timothy Williamson				
+contextualism-epistemology	depends upon	phrase	5	1	0	1	pool_unjudged		depends upon				
+contextualism-epistemology	express truths	phrase	5	1	0	1	new		express truths				
+contextualism-epistemology	knowledge attributing	phrase	5	1	0	1	new		knowledge attributing				
+cardano	de utilitate	italic	43	1	0	1	pool_unjudged		De utilitate				
+cardano	theonoston	italic	28	1	0	1	pool_unjudged		Theonoston				
+cardano	garcia valverde	person	16	1	0	1	new		García Valverde				
+cardano	arcanis aeternitatis	phrase	10	1	0	1	new		arcanis aeternitatis				
+cardano	de arcanis aeternitatis	italic	10	1	0	1	pool_unjudged		De arcanis aeternitatis				
+cardano	cardano maintains	phrase	8	1	0	1	new		Cardano maintains				
+cardano	celestial heat	phrase	7	1	0	1	new		celestial heat				
+cardano	de natura	italic	7	1	0	1	pool_unjudged		De natura				
+cardano	de uno	italic	7	1	0	1	pool_unjudged		De uno				
+cardano	cardano’s moral	phrase	6	1	0	1	new		Cardano’s moral				
+cardano	de libris propriis	italic	6	1	0	1	pool_unjudged		De libris propriis				
+cardano	girolamo cardano	person	6	1	0	1	pool_unjudged		Girolamo Cardano				
+cardano	libris propriis	phrase	6	1	0	1	new		libris propriis				
+cardano	adversis capienda	phrase	5	1	0	1	new		adversis capienda				
+cardano	published posthumously	phrase	5	1	0	1	pool_unjudged		published posthumously				
+cardano	somniorum synesiorum	person	5	1	0	1	pool_unjudged		Somniorum Synesiorum				
+cardano	sublunary world	phrase	5	1	0	1	pool_unjudged		sublunary world				
+constructive-empiricism	constructive empiricist	phrase	105	1	0	1	pool_unjudged		constructive empiricist				
+constructive-empiricism	empirically adequate	phrase	28	1	0	1	pool_unjudged		empirically adequate				
+constructive-empiricism	constructive empiricist’s	phrase	13	1	0	1	new		constructive empiricist’s				
+constructive-empiricism	observable phenomena	phrase	11	1	0	1	pool_unjudged		observable phenomena				
+constructive-empiricism	van fraassen’s	phrase	10	1	0	1	pool_unjudged		van Fraassen’s				
+constructive-empiricism	constructive empiricists	phrase	9	1	0	1	new		constructive empiricists				
+constructive-empiricism	scientific realists	phrase	9	1	0	1	pool_unjudged		scientific realists				
+constructive-empiricism	theory acceptance	phrase	9	1	0	1	new		theory acceptance				
+constructive-empiricism	n’s reports	phrase	8	1	0	1	new		N’s reports				
+constructive-empiricism	scientific image	phrase	8	1	0	1	pool_unjudged		Scientific Image				
+constructive-empiricism	scientific realist	phrase	8	1	0	1	pool_unjudged		scientific realist				
+constructive-empiricism	empirically inadequate	phrase	5	1	0	1	new		empirically inadequate				
+constructive-empiricism	inflationary metaphysics	quoted	5	1	0	1	pool_unjudged		inflationary metaphysics				
+constructive-empiricism	unaided veridical	phrase	5	1	0	1	new		unaided veridical				
+constructive-empiricism	unaided veridical perception	phrase	5	1	0	1	new		unaided veridical perception				
+constructive-empiricism	veridical perception	phrase	5	1	0	1	pool_unjudged		veridical perception				
+concept-emotion-india	purusa	foreign	19	1	0	1	new		puruṣa				
+concept-emotion-india	klesas	foreign	16	1	0	1	new		kleśas				
+concept-emotion-india	prakrti	foreign	14	1	0	1	new		prakṛti				
+concept-emotion-india	vijnana	foreign	12	1	0	1	new		vijñāna				
+concept-emotion-india	vijnanas	foreign	10	1	0	1	new		vijñānas				
+concept-emotion-india	buddhist philosophers	phrase	7	1	0	1	pool_unjudged		Buddhist philosophers				
+concept-emotion-india	mental phenomenon	phrase	7	1	0	1	pool_unjudged		mental phenomenon				
+concept-emotion-india	love hatred	phrase	6	1	0	1	new		love hatred				
+concept-emotion-india	raga	foreign	6	1	0	1	new		rāga				
+concept-emotion-india	rational thought	phrase	6	1	0	1	pool_unjudged		rational thought				
+concept-emotion-india	atman	foreign	5	1	0	1	new		ātman				
+concept-emotion-india	desire something	phrase	5	1	0	1	new		desire something				
+concept-emotion-india	final liberation	phrase	5	1	0	1	new		final liberation				
+concept-emotion-india	pure consciousness	phrase	5	1	0	1	pool_unjudged		pure consciousness				
+concept-emotion-india	western philosophers	phrase	5	1	0	1	pool_unjudged		Western philosophers				
+creationism	creation science	person	13	1	0	1	pool_unjudged		Creation Science				
+creationism	design theory	phrase	10	1	0	1	new		Design Theory				
+creationism	genesis flood	person	10	1	0	1	pool_unjudged		Genesis Flood				
+creationism	intelligent design theory	phrase	10	1	0	1	new		Intelligent Design Theory				
+creationism	literalism	ism	8	1	0	1	pool_unjudged		literalism				
+creationism	michael behe	person	8	1	0	1	pool_unjudged		Michael Behe				
+creationism	charles darwin	person	6	1	0	1	new		Charles Darwin				
+creationism	explanatory filter	person	6	1	0	1	pool_unjudged		Explanatory Filter				
+creationism	fossil record	phrase	6	1	0	1	pool_unjudged		fossil record				
+creationism	michael ruse	person	6	1	0	1	pool_unjudged		Michael Ruse				
+creationism	scopes trial	person	6	1	0	1	pool_unjudged		Scopes Trial				
+creationism	supreme court	person	6	1	0	1	pool_unjudged		Supreme Court				
+creationism	genuine science	phrase	5	1	0	1	new		genuine science				
+creationism	richard dawkins	person	5	1	0	1	pool_unjudged		Richard Dawkins				
+cassirer	cultural sciences	person	16	1	0	1	pool_unjudged		cultural sciences				
+cassirer	mythical thought	person	11	1	0	1	pool_unjudged		Mythical Thought				
+cassirer	genetic conception	phrase	9	1	0	1	new		genetic conception				
+cassirer	marburg school	person	8	1	0	1	pool_unjudged		Marburg School				
+cassirer	natural sciences	phrase	8	1	0	1	pool_unjudged		natural sciences				
+cassirer	martin heidegger	person	6	1	0	1	new		Martin Heidegger				
+cassirer	modern mathematical	phrase	6	1	0	1	pool_unjudged		modern mathematical				
+cassirer	modern philosophical idealism	quoted	6	1	0	1	pool_unjudged		modern philosophical idealism				
+cassirer	symbolic meaning	quoted	6	1	0	1	new		symbolic meaning				
+cassirer	das erkenntnisproblem	person	5	1	0	1	pool_unjudged		Das Erkenntnisproblem				
+cassirer	developmental process	phrase	5	1	0	1	pool_unjudged		developmental process				
+cassirer	philosophical empiricism	phrase	5	1	0	1	new		philosophical empiricism				
+conscience-medieval	natural law	phrase	24	1	0	1	new		natural law				
+conscience-medieval	summa theologica	italic	16	1	0	1	pool_unjudged		Summa theologica				
+conscience-medieval	quaestiones disputatae	italic	10	1	0	1	pool_unjudged		Quaestiones disputatae				
+conscience-medieval	conscientia	italic	6	1	0	1	pool_unjudged		conscientia				
+conscience-medieval	stephen langton	person	6	1	0	1	pool_unjudged		Stephen Langton				
+conscience-medieval	syneidesis	italic	6	1	0	1	pool_unjudged		syneidesis				
+conscience-medieval	deontic proposition	quoted	5	1	0	1	pool_unjudged		deontic proposition				
+conscience-medieval	deontic propositions	phrase	5	1	0	1	new		deontic propositions				
+conscience-medieval	inclination towards	phrase	5	1	0	1	new		inclination towards				
+conscience-medieval	summa theologica i-ii	phrase	5	1	0	1	new		Summa theologica I-II				
+conscience-medieval	theologica i-ii	phrase	5	1	0	1	new		theologica I-II				
+colonialism	indigenous peoples	person	10	1	0	1	pool_unjudged		Indigenous Peoples				
+colonialism	economic exploitation	phrase	8	1	0	1	pool_unjudged		economic exploitation				
+colonialism	natural law	phrase	8	1	0	1	new		natural law				
+colonialism	white masks	person	8	1	0	1	pool_unjudged		White Masks				
+colonialism	black skin	person	6	1	0	1	pool_unjudged		Black Skin				
+colonialism	native peoples	phrase	6	1	0	1	new		native peoples				
+colonialism	political domination	phrase	6	1	0	1	new		political domination				
+colonialism	scottish enlightenment	person	6	1	0	1	pool_unjudged		Scottish Enlightenment				
+colonialism	oriental despotism	quoted	5	1	0	1	pool_unjudged		Oriental despotism				
+catharine-macaulay	great britain	person	8	1	0	1	pool_unjudged		Great Britain				
+catharine-macaulay	philosophical rudiments	person	7	1	0	1	pool_unjudged		Philosophical Rudiments				
+catharine-macaulay	catharine macaulay	person	6	1	0	1	pool_unjudged		Catharine Macaulay				
+catharine-macaulay	elizabeth montagu	person	6	1	0	1	pool_unjudged		Elizabeth Montagu				
+catharine-macaulay	english civil	person	6	1	0	1	pool_unjudged		English Civil				
+catharine-macaulay	sarah scott	person	6	1	0	1	pool_unjudged		Sarah Scott				
+catharine-macaulay	loose remarks	person	5	1	0	1	pool_unjudged		Loose Remarks				
+conscience	john paul	person	8	1	0	1	pool_unjudged		John Paul				
+conscience	moral authority	phrase	8	1	0	1	pool_unjudged		moral authority				
+conscience	negative feelings	phrase	8	1	0	1	pool_unjudged		negative feelings				
+conscience	catholic church	person	7	1	0	1	pool_unjudged		Catholic Church				
+conscience	moral standard	phrase	6	1	0	1	pool_unjudged		moral standard				
+conscience	motivational force	phrase	6	1	0	1	pool_unjudged		motivational force				
+crathorn	sent	italic	13	1	0	1	pool_unjudged		Sent				
+crathorn	robert holkot	person	6	1	0	1	pool_unjudged		Robert Holkot				
+crathorn	william crathorn	person	5	1	0	1	pool_unjudged		William Crathorn				

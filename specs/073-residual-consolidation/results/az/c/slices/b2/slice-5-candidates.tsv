@@ -1,0 +1,585 @@
+slug	key	type	freq	files	from_supplement	in_main	state	variant_of	form	grade	translation	basis	exit
+critical-thinking	thinking skills	person	27	4	1	1	pool_unjudged		Thinking Skills				
+critical-thinking	think critically	phrase	25	3	1	1	pool_unjudged		think critically				
+critical-thinking	thinking abilities	phrase	22	4	1	1	pool_unjudged		thinking abilities				
+critical-thinking	california critical	person	16	3	1	1	pool_unjudged		California Critical				
+critical-thinking	ennis millman	phrase	16	3	1	1	new		Ennis Millman				
+critical-thinking	cornell critical	person	15	3	1	1	pool_unjudged		Cornell Critical				
+critical-thinking	laboratory school	person	14	3	1	1	pool_unjudged		Laboratory School				
+critical-thinking	facione giancarlo	phrase	13	3	1	1	new		Facione Giancarlo				
+critical-thinking	thinking process	phrase	13	2	1	1	pool_unjudged		thinking process				
+critical-thinking	critical thinking process	phrase	12	2	1	1	new		critical thinking process				
+critical-thinking	suction pump	italic	12	1	0	1	pool_unjudged		Suction pump				
+critical-thinking	paul elder	phrase	10	3	1	1	new		Paul Elder				
+critical-thinking	educational goal	phrase	10	2	1	1	new		educational goal				
+critical-thinking	rash	italic	10	1	0	1	pool_unjudged		Rash				
+critical-thinking	transit	italic	10	1	0	1	pool_unjudged		Transit				
+critical-thinking	thinking test	person	9	1	0	1	pool_unjudged		Thinking Test				
+critical-thinking	california critical thinking	phrase	8	3	1	1	new		California Critical Thinking				
+critical-thinking	cornell critical thinking	phrase	8	3	1	1	new		Cornell Critical Thinking				
+critical-thinking	ennis millman tomko	phrase	8	3	1	1	new		Ennis Millman Tomko				
+critical-thinking	millman tomko	phrase	8	3	1	1	new		Millman Tomko				
+critical-thinking	evaluation staff	person	8	2	1	1	pool_unjudged		Evaluation Staff				
+critical-thinking	good thinking	phrase	8	2	1	1	new		good thinking				
+critical-thinking	learning assessment	phrase	8	2	1	1	new		Learning Assessment				
+critical-thinking	thinking assessment	phrase	8	2	1	0	pool_unjudged		thinking assessment				
+critical-thinking	thinking critically	phrase	8	1	0	1	new		thinking critically				
+critical-thinking	high school	phrase	7	4	1	1	pool_unjudged		high school				
+critical-thinking	thinking tests	person	7	4	1	1	pool_unjudged		Thinking Tests				
+critical-thinking	thinking appraisal	person	7	3	1	1	pool_unjudged		Thinking Appraisal				
+critical-thinking	anchored instruction	italic	7	2	1	1	new		Anchored instruction				
+critical-thinking	collegiate learning	person	7	2	1	1	pool_unjudged		Collegiate Learning				
+church-turing	church’s thesis	quoted	26	1	0	1	pool_unjudged		Church’s thesis				
+church-turing	turing’s thesis	phrase	23	2	1	1	pool_unjudged		Turing’s thesis				
+church-turing	human computation	phrase	19	1	0	1	pool_unjudged		human computation				
+church-turing	universal turing	phrase	17	1	0	1	pool_unjudged		universal Turing				
+church-turing	von neumann	person	15	2	1	1	pool_unjudged		Von Neumann				
+church-turing	copeland shagrir	phrase	14	2	1	1	new		Copeland Shagrir				
+church-turing	computable numbers	person	14	1	0	1	pool_unjudged		Computable Numbers				
+church-turing	effective methods	italic	14	1	0	1	pool_unjudged		effective methods				
+church-turing	positive integers	phrase	14	1	0	1	pool_unjudged		positive integers				
+church-turing	discrete deterministic	phrase	12	1	0	1	new		discrete deterministic				
+church-turing	turing’s argument	phrase	12	1	0	1	new		Turing’s argument				
+church-turing	essential features	phrase	11	1	0	1	pool_unjudged		essential features				
+church-turing	finite number	phrase	11	1	0	1	pool_unjudged		finite number				
+church-turing	type machine	phrase	11	1	0	1	new		type machine				
+church-turing	deutsch-wolfram thesis	phrase	10	1	0	1	new		Deutsch-Wolfram thesis				
+church-turing	hilbert’s thesis	italic	10	1	0	1	pool_unjudged		Hilbert’s thesis				
+church-turing	human computer	phrase	10	1	0	1	new		human computer				
+church-turing	mechanical	italic	10	1	0	1	pool_unjudged		mechanical				
+church-turing	systematic method	quoted	10	1	0	1	new		systematic method				
+church-turing	turing’s analysis	phrase	10	1	0	1	pool_unjudged		Turing’s analysis				
+church-turing	equivalence argument	italic	9	1	0	1	pool_unjudged		equivalence argument				
+church-turing	turing-machine computable	quoted	8	1	0	1	new		Turing-machine computable				
+church-turing	ordinary turing	phrase	7	1	0	1	new		ordinary Turing				
+church-turing	philosophers’ stone	quoted	7	1	1	0	pool_unjudged		philosophers’ stone				
+church-turing	simulation thesis	quoted	7	1	0	1	pool_unjudged		Simulation thesis				
+church-turing	universal machine	phrase	7	1	0	1	pool_unjudged		universal machine				
+church-turing	copeland fan	phrase	6	2	1	1	new		Copeland Fan				
+church-turing	hilbert ackermann	phrase	6	2	1	1	pool_unjudged		Hilbert Ackermann				
+church-turing	ars generalis	person	6	1	0	1	pool_unjudged		ars generalis				
+church-turing	calculable function	phrase	6	1	0	1	new		calculable function				
+computation-physicalsystems	physical ctt	person	55	1	0	1	pool_unjudged		Physical CTT				
+computation-physicalsystems	modest physical	person	37	1	0	1	pool_unjudged		Modest Physical				
+computation-physicalsystems	bold physical	person	36	1	0	1	pool_unjudged		Bold Physical				
+computation-physicalsystems	mathematical ctt	person	27	1	0	1	pool_unjudged		Mathematical CTT				
+computation-physicalsystems	physical state	phrase	25	1	0	1	pool_unjudged		physical state				
+computation-physicalsystems	modest physical ctt	italic	20	1	0	1	pool_unjudged		Modest Physical CTT				
+computation-physicalsystems	bold physical ctt	italic	19	1	0	1	pool_unjudged		Bold Physical CTT				
+computation-physicalsystems	computing system	phrase	16	1	0	1	pool_unjudged		computing system				
+computation-physicalsystems	every physical	phrase	15	1	0	1	pool_unjudged		every physical				
+computation-physicalsystems	real-valued quantities	phrase	14	1	0	1	new		real-valued quantities				
+computation-physicalsystems	digital computers	italic	13	1	0	1	pool_unjudged		digital computers				
+computation-physicalsystems	mapping account	phrase	13	1	0	1	new		mapping account				
+computation-physicalsystems	arbitrary real-valued	phrase	12	1	0	1	new		arbitrary real-valued				
+computation-physicalsystems	arbitrary real-valued quantities	phrase	12	1	0	1	new		arbitrary real-valued quantities				
+computation-physicalsystems	computational state	phrase	12	1	0	1	new		computational state				
+computation-physicalsystems	maps onto	phrase	11	1	0	1	pool_unjudged		maps onto				
+computation-physicalsystems	simple mapping	phrase	11	1	0	1	new		simple mapping				
+computation-physicalsystems	computational descriptions	phrase	10	1	0	1	new		computational descriptions				
+computation-physicalsystems	every physical system	phrase	10	1	0	1	new		every physical system				
+computation-physicalsystems	map onto	phrase	10	1	0	1	pool_unjudged		map onto				
+computation-physicalsystems	computational theory	phrase	9	1	0	1	pool_unjudged		computational theory				
+computation-physicalsystems	concrete physical	phrase	9	1	0	1	pool_unjudged		concrete physical				
+computation-physicalsystems	effective procedure	phrase	9	1	0	1	pool_unjudged		effective procedure				
+computation-physicalsystems	physical process	phrase	9	1	0	1	pool_unjudged		physical process				
+computation-physicalsystems	quantum computing	phrase	9	1	0	1	pool_unjudged		quantum computing				
+computation-physicalsystems	cellular automaton	phrase	8	1	0	1	pool_unjudged		cellular automaton				
+computation-physicalsystems	computing systems	phrase	8	1	0	1	new		computing systems				
+computation-physicalsystems	et al	italic	8	1	0	1	pool_unjudged		et al				
+computation-physicalsystems	finite state	phrase	8	1	0	1	new		finite state				
+computation-physicalsystems	physical state transitions	phrase	8	1	0	1	new		physical state transitions				
+computational-mind	formal syntactic	phrase	33	1	0	1	pool_unjudged		formal syntactic				
+computational-mind	cctm rtm	phrase	20	1	0	1	pool_unjudged		CCTM RTM				
+computational-mind	computational models	phrase	18	1	0	1	pool_unjudged		computational models				
+computational-mind	biologically plausible	quoted	10	1	0	1	new		biologically plausible				
+computational-mind	classical computationalists	phrase	9	1	0	1	new		classical computationalists				
+computational-mind	intentional descriptions	italic	9	1	0	1	pool_unjudged		intentional descriptions				
+computational-mind	read write	phrase	9	1	0	1	new		read write				
+computational-mind	read write memory	phrase	9	1	0	1	new		read write memory				
+computational-mind	twin visua	person	9	1	0	1	pool_unjudged		Twin Visua				
+computational-mind	write memory	phrase	9	1	0	1	new		write memory				
+computational-mind	emmanuel macron	person	8	1	0	1	pool_unjudged		Emmanuel Macron				
+computational-mind	internal neurophysiology	phrase	8	1	0	1	new		internal neurophysiology				
+computational-mind	john loves	person	8	1	0	1	pool_unjudged		JOHN LOVES				
+computational-mind	turing-style models	phrase	8	1	0	1	new		Turing-style models				
+computational-mind	computational neuroscientists	phrase	7	1	0	1	new		Computational neuroscientists				
+computational-mind	computing system	quoted	7	1	0	1	pool_unjudged		computing system				
+computational-mind	memory location	phrase	7	1	0	1	new		memory location				
+computational-mind	multiply realizable	italic	7	1	0	1	pool_unjudged		multiply realizable				
+computational-mind	syntactic properties	phrase	7	1	0	1	pool_unjudged		syntactic properties				
+computational-mind	cctm rtm fsc	phrase	6	1	0	1	new		CCTM RTM FSC				
+computational-mind	cognitive scientists	phrase	6	1	0	1	pool_unjudged		cognitive scientists				
+computational-mind	computational level	quoted	6	1	0	1	pool_unjudged		computational level				
+computational-mind	deep neural	phrase	6	1	0	1	new		deep neural				
+computational-mind	intentional psychology	phrase	6	1	0	1	new		intentional psychology				
+computational-mind	mentalese symbols	phrase	6	1	0	1	new		Mentalese symbols				
+computational-mind	network models	phrase	6	1	0	1	pool_unjudged		network models				
+computational-mind	neural engineering	person	6	1	0	1	pool_unjudged		Neural Engineering				
+computational-mind	neural network models	phrase	6	1	0	1	new		neural network models				
+computational-mind	organizationally invariant	italic	6	1	0	1	pool_unjudged		organizationally invariant				
+computational-mind	role within	phrase	6	1	0	1	pool_unjudged		role within				
+concept-evil	evil actions	phrase	63	1	0	1	pool_unjudged		evil actions				
+concept-evil	perform evil	phrase	33	1	0	1	pool_unjudged		perform evil				
+concept-evil	perform evil actions	phrase	33	1	0	1	pool_unjudged		perform evil actions				
+concept-evil	evil action	phrase	27	1	0	1	pool_unjudged		evil action				
+concept-evil	evil persons	phrase	26	1	0	1	pool_unjudged		evil persons				
+concept-evil	significant harm	phrase	21	1	0	1	pool_unjudged		significant harm				
+concept-evil	evil-making properties	phrase	18	1	0	1	new		evil-making properties				
+concept-evil	evil character	phrase	14	1	0	1	new		evil character				
+concept-evil	claudia card	person	13	1	0	1	pool_unjudged		Claudia Card				
+concept-evil	todd calder	person	13	1	0	1	pool_unjudged		Todd Calder				
+concept-evil	evil personhood	phrase	12	1	0	1	new		evil personhood				
+concept-evil	eve garrard	person	11	1	0	1	pool_unjudged		Eve Garrard				
+concept-evil	evil feelings	phrase	11	1	0	1	new		evil feelings				
+concept-evil	regularity accounts	phrase	11	1	0	1	new		regularity accounts				
+concept-evil	luke russell	person	10	1	0	1	pool_unjudged		Luke Russell				
+concept-evil	term evil’	phrase	10	1	0	1	new		term evil’				
+concept-evil	dispositional account	phrase	9	1	0	1	pool_unjudged		dispositional account				
+concept-evil	bad upbringings	phrase	8	1	0	1	new		bad upbringings				
+concept-evil	daniel haybron	person	8	1	0	1	pool_unjudged		Daniel Haybron				
+concept-evil	morally responsible	phrase	8	1	0	1	pool_unjudged		morally responsible				
+concept-evil	allow significant	phrase	7	1	0	1	new		allow significant				
+concept-evil	allow significant harm	phrase	7	1	0	1	new		allow significant harm				
+concept-evil	atrocity paradigm	person	7	1	0	1	pool_unjudged		Atrocity Paradigm				
+concept-evil	broad sense	phrase	7	1	0	1	pool_unjudged		broad sense				
+concept-evil	evil institutions	phrase	7	1	0	1	new		evil institutions				
+concept-evil	intolerable harm	phrase	7	1	0	1	new		intolerable harm				
+concept-evil	qualitatively distinct	phrase	7	1	0	1	pool_unjudged		qualitatively distinct				
+concept-evil	theorists writing	phrase	7	1	0	1	new		theorists writing				
+concept-evil	unworthy goal	italic	7	1	0	1	pool_unjudged		unworthy goal				
+concept-evil	dispositional accounts	phrase	6	1	0	1	pool_unjudged		dispositional accounts				
+causation-regularity	regularity theory	person	28	1	0	1	pool_unjudged		Regularity Theory				
+causation-regularity	minimally sufficient	italic	13	1	0	1	new		minimally sufficient				
+causation-regularity	mackie’s theory	phrase	12	1	0	1	new		Mackie’s theory				
+causation-regularity	causal field	italic	11	1	0	1	pool_unjudged		causal field				
+causation-regularity	causal model	phrase	11	1	0	1	pool_unjudged		causal model				
+causation-regularity	inference relation	phrase	11	1	0	1	new		inference relation				
+causation-regularity	ranking function	phrase	11	1	0	1	new		ranking function				
+causation-regularity	regularity theories	phrase	11	1	0	1	new		regularity theories				
+causation-regularity	inferential theories	phrase	10	1	0	1	pool_unjudged		Inferential theories				
+causation-regularity	inferential path	phrase	9	1	0	1	new		inferential path				
+causation-regularity	antecedent conditions	phrase	8	1	0	1	pool_unjudged		antecedent conditions				
+causation-regularity	humean regularity	person	8	1	0	1	pool_unjudged		Humean Regularity				
+causation-regularity	causal scenarios	phrase	7	1	0	1	new		causal scenarios				
+causation-regularity	certain type	phrase	7	1	0	1	pool_unjudged		certain type				
+causation-regularity	david lewis	person	7	1	0	1	new		David Lewis				
+causation-regularity	minimally necessary	italic	7	1	0	1	pool_unjudged		minimally necessary				
+causation-regularity	negative factors	phrase	7	1	0	1	new		negative factors				
+causation-regularity	putative effect	phrase	7	1	0	1	new		putative effect				
+causation-regularity	ramsey test	person	7	1	0	1	pool_unjudged		Ramsey Test				
+causation-regularity	temporal precedence	phrase	7	1	0	1	pool_unjudged		temporal precedence				
+causation-regularity	token event	phrase	7	1	0	1	new		token event				
+causation-regularity	presumed cause	phrase	6	1	0	1	new		presumed cause				
+causation-regularity	ranking functions	phrase	6	1	0	1	new		ranking functions				
+causation-regularity	regular connection	phrase	6	1	0	1	new		regular connection				
+causation-regularity	singular causal	phrase	6	1	0	1	pool_unjudged		singular causal				
+causation-regularity	singular causal relations	phrase	6	1	0	1	new		singular causal relations				
+causation-regularity	sufficient clusters	phrase	6	1	0	1	new		sufficient clusters				
+causation-regularity	active causal	phrase	5	1	0	1	new		active causal				
+causation-regularity	background theory	phrase	5	1	0	1	pool_unjudged		background theory				
+causation-regularity	causal laws	phrase	5	1	0	1	pool_unjudged		causal laws				
+confucian-gender	ban zhao	person	39	1	0	1	new		Ban Zhao				
+confucian-gender	nei	italic	30	1	0	1	pool_unjudged		nei				
+confucian-gender	wai	italic	19	1	0	1	pool_unjudged		wai				
+confucian-gender	ban zhao’s	phrase	13	1	0	1	new		Ban Zhao’s				
+confucian-gender	guan zhong	person	12	1	0	1	pool_unjudged		Guan Zhong				
+confucian-gender	nei-wai	italic	12	1	0	1	pool_unjudged		nei-wai				
+confucian-gender	third-world	quoted	10	1	0	1	pool_unjudged		third-world				
+confucian-gender	confucian feminism	phrase	9	1	0	1	new		Confucian feminism				
+confucian-gender	feminist theorizing	phrase	9	1	0	1	pool_unjudged		feminist theorizing				
+confucian-gender	gender	quoted	9	1	0	1	pool_unjudged		gender				
+confucian-gender	literary genre	phrase	9	1	0	1	pool_unjudged		literary genre				
+confucian-gender	nujie	italic	9	1	0	1	new		Nujie				
+confucian-gender	third-world women	phrase	9	1	0	1	new		third-world women				
+confucian-gender	didactic texts	phrase	8	1	0	1	new		didactic texts				
+confucian-gender	exemplary women	person	8	1	0	1	pool_unjudged		exemplary women				
+confucian-gender	spousal relationship	phrase	8	1	0	1	new		spousal relationship				
+confucian-gender	empress renxiaowen	person	7	1	0	1	pool_unjudged		Empress Renxiaowen				
+confucian-gender	lienu	foreign	7	1	0	1	new		lienü				
+confucian-gender	talented women	phrase	7	1	0	1	new		talented women				
+confucian-gender	woman liu	person	7	1	0	1	pool_unjudged		Woman Liu				
+confucian-gender	gender oppression	phrase	6	1	0	1	pool_unjudged		gender oppression				
+confucian-gender	gender-based division	phrase	6	1	0	1	new		gender-based division				
+confucian-gender	household management	phrase	6	1	0	1	pool_unjudged		household management				
+confucian-gender	intellectual traditions	phrase	6	1	0	1	pool_unjudged		intellectual traditions				
+confucian-gender	marriage rite	phrase	6	1	0	1	new		marriage rite				
+confucian-gender	mencius	italic	6	1	0	1	new		Mencius				
+confucian-gender	shehui xingbie	italic	6	1	0	1	pool_unjudged		shehui xingbie				
+confucian-gender	side	italic	6	1	0	1	pool_unjudged		side				
+confucian-gender	song ruoxin	person	6	1	0	1	pool_unjudged		Song Ruoxin				
+confucian-gender	state governance	phrase	6	1	0	1	new		state governance				
+convention	payoff matrix	person	15	1	0	1	pool_unjudged		payoff matrix				
+convention	lewis’s account	phrase	14	1	0	1	pool_unjudged		Lewis’s account				
+convention	coordination problem	italic	13	1	0	1	pool_unjudged		coordination problem				
+convention	lewisian convention	phrase	12	1	0	1	new		Lewisian convention				
+convention	social convention	quoted	12	1	0	1	pool_unjudged		social convention				
+convention	expected payoff	phrase	10	1	0	1	pool_unjudged		expected payoff				
+convention	peter vanderschraaf	person	10	1	0	1	pool_unjudged		Peter Vanderschraaf				
+convention	wayne davis	person	10	1	0	1	pool_unjudged		Wayne Davis				
+convention	equilibrium selection	person	9	1	0	1	pool_unjudged		Equilibrium Selection				
+convention	convention	italic	8	1	0	1	pool_unjudged		Convention				
+convention	conventionalist theories	phrase	8	1	0	1	new		conventionalist theories				
+convention	peyton young	person	8	1	0	1	pool_unjudged		Peyton Young				
+convention	restaurant rendezvous	person	8	1	0	1	pool_unjudged		Restaurant Rendezvous				
+convention	nelson goodman	person	7	1	0	1	pool_unjudged		Nelson Goodman				
+convention	treatise	italic	7	1	0	1	pool_unjudged		Treatise				
+convention	brian skyrms	person	6	1	0	1	pool_unjudged		Brian Skyrms				
+convention	coarse correlated	phrase	6	1	0	1	new		coarse correlated				
+convention	coarse correlated equilibrium	italic	6	1	0	1	pool_unjudged		coarse correlated equilibrium				
+convention	coordination problems	phrase	6	1	0	1	pool_unjudged		Coordination problems				
+convention	donald davidson	person	6	1	0	1	pool_unjudged		Donald Davidson				
+convention	everyone knows	phrase	6	1	0	1	pool_unjudged		everyone knows				
+convention	explicit agreement	phrase	6	1	0	1	new		explicit agreement				
+convention	inference rule	phrase	6	1	0	1	new		inference rule				
+convention	ken binmore	arabic	6	1	0	1	pool_unjudged		Ken Binmore				
+convention	lewis’s analysis	phrase	6	1	0	1	new		Lewis’s analysis				
+convention	lewis’s definition	phrase	6	1	0	1	new		Lewis’s definition				
+convention	rudolf carnap	person	6	1	0	1	pool_unjudged		Rudolf Carnap				
+convention	seumas miller	person	6	1	0	1	pool_unjudged		Seumas Miller				
+convention	sophisticated bayesian	person	6	1	0	1	pool_unjudged		Sophisticated Bayesian				
+convention	sophisticated bayesian learning	italic	6	1	0	1	pool_unjudged		Sophisticated Bayesian learning				
+chinese-logic-language	early chinese	person	27	1	0	1	pool_unjudged		Early Chinese				
+chinese-logic-language	white horse	quoted	17	1	0	1	pool_unjudged		white horse				
+chinese-logic-language	chinese philosophers	phrase	16	1	0	1	pool_unjudged		Chinese philosophers				
+chinese-logic-language	classical chinese	person	13	1	0	1	pool_unjudged		Classical Chinese				
+chinese-logic-language	early chinese philosophers	phrase	12	1	0	1	pool_unjudged		early Chinese philosophers				
+chinese-logic-language	lesser selection	person	12	1	0	1	pool_unjudged		Lesser Selection				
+chinese-logic-language	warring states	person	12	1	0	1	pool_unjudged		Warring States				
+chinese-logic-language	killing people	quoted	10	1	0	1	pool_unjudged		killing people				
+chinese-logic-language	mohist canons	person	10	1	0	1	pool_unjudged		Mohist Canons				
+chinese-logic-language	bian	italic	9	1	0	1	pool_unjudged		bian				
+chinese-logic-language	horse	quoted	9	1	0	1	pool_unjudged		horse				
+chinese-logic-language	valid inference	phrase	9	1	0	1	pool_unjudged		valid inference				
+chinese-logic-language	normative standards	phrase	8	1	0	1	pool_unjudged		normative standards				
+chinese-logic-language	universal love	quoted	8	1	0	1	pool_unjudged		universal love				
+chinese-logic-language	correct use	phrase	7	1	0	1	pool_unjudged		correct use				
+chinese-logic-language	entering wood	quoted	7	1	0	1	pool_unjudged		entering wood				
+chinese-logic-language	real similarities	phrase	7	1	0	1	new		real similarities				
+chinese-logic-language	riding horses	quoted	7	1	0	1	pool_unjudged		riding horses				
+chinese-logic-language	xiao qu	italic	7	1	0	1	pool_unjudged		Xiao Qu				
+chinese-logic-language	ethical conduct	phrase	6	1	0	1	pool_unjudged		ethical conduct				
+chinese-logic-language	greater selection	person	6	1	0	1	pool_unjudged		Greater Selection				
+chinese-logic-language	justified execution	quoted	6	1	0	1	pool_unjudged		justified execution				
+chinese-logic-language	killing robbers	quoted	6	1	0	1	pool_unjudged		killing robbers				
+chinese-logic-language	states period	phrase	6	1	0	1	pool_unjudged		States period				
+chinese-logic-language	tong	italic	6	1	0	1	new		tong				
+chinese-logic-language	warring states period	phrase	6	1	0	1	pool_unjudged		Warring States period				
+chinese-logic-language	admissible substitute	phrase	5	1	0	1	new		admissible substitute				
+chinese-logic-language	chinese philosophers’	phrase	5	1	0	1	new		Chinese philosophers’				
+chinese-logic-language	chinese thought	phrase	5	1	0	1	pool_unjudged		Chinese thought				
+chinese-logic-language	correct naming	person	5	1	0	1	new		Correct Naming				
+cognitive-disability	full moral	phrase	102	1	0	1	pool_unjudged		full moral				
+cognitive-disability	radical cognitive	phrase	25	1	0	1	pool_unjudged		radical cognitive				
+cognitive-disability	cognitive disabilities	phrase	24	1	0	1	pool_unjudged		cognitive disabilities				
+cognitive-disability	cognitive impairments	phrase	14	1	0	1	pool_unjudged		cognitive impairments				
+cognitive-disability	radical cognitive disabilities	quoted	14	1	0	1	pool_unjudged		radical cognitive disabilities				
+cognitive-disability	cognitively disabled	phrase	13	1	0	1	pool_unjudged		cognitively disabled				
+cognitive-disability	homo sapiens	italic	11	1	0	1	pool_unjudged		Homo sapiens				
+cognitive-disability	cognitively normal	phrase	10	1	0	1	new		cognitively normal				
+cognitive-disability	radical cognitive impairments	phrase	9	1	0	1	new		radical cognitive impairments				
+cognitive-disability	equal moral	phrase	7	1	0	1	pool_unjudged		equal moral				
+cognitive-disability	equal moral status	phrase	7	1	0	1	pool_unjudged		equal moral status				
+cognitive-disability	individual attributes	phrase	7	1	0	1	new		individual attributes				
+cognitive-disability	radically impaired	phrase	7	1	0	1	new		radically impaired				
+cognitive-disability	species membership	phrase	7	1	0	1	pool_unjudged		species membership				
+cognitive-disability	cognitively nondisabled	phrase	6	1	0	1	new		cognitively nondisabled				
+cognitive-disability	confer moral	phrase	6	1	0	1	new		confer moral				
+cognitive-disability	confer moral status	phrase	6	1	0	1	new		confer moral status				
+cognitive-disability	disabled humans	phrase	6	1	0	1	new		disabled humans				
+cognitive-disability	moral equals	phrase	6	1	0	1	pool_unjudged		moral equals				
+cognitive-disability	radically disabled	phrase	6	1	0	1	new		radically disabled				
+cognitive-disability	range concept	quoted	6	1	0	1	pool_unjudged		range concept				
+cognitive-disability	significant cognitive	phrase	6	1	0	1	pool_unjudged		significant cognitive				
+cognitive-disability	cognitive disability	phrase	5	1	0	1	pool_unjudged		cognitive disability				
+cognitive-disability	cognitively disabled human	phrase	5	1	0	1	new		cognitively disabled human				
+cognitive-disability	disabled human	phrase	5	1	0	1	new		disabled human				
+cognitive-disability	disabled human beings	phrase	5	1	0	1	new		disabled human beings				
+cognitive-disability	genetic basis	quoted	5	1	0	1	pool_unjudged		genetic basis				
+cognitive-disability	ground moral	phrase	5	1	0	1	pool_unjudged		ground moral				
+cognitive-disability	ground moral status	phrase	5	1	0	1	new		ground moral status				
+cognitive-disability	human being	quoted	5	1	0	1	pool_unjudged		human being				
+cosmology	initial state	quoted	25	1	0	1	pool_unjudged		initial state				
+cosmology	flrw models	phrase	21	1	0	1	pool_unjudged		FLRW models				
+cosmology	dark matter	phrase	18	1	0	1	pool_unjudged		dark matter				
+cosmology	structure formation	person	15	1	0	1	pool_unjudged		Structure Formation				
+cosmology	dark energy	person	14	1	0	1	new		Dark energy				
+cosmology	early universe	phrase	13	1	0	1	pool_unjudged		early universe				
+cosmology	cosmic time	quoted	12	1	0	1	pool_unjudged		cosmic time				
+cosmology	cosmological constant	phrase	10	1	0	1	pool_unjudged		cosmological constant				
+cosmology	inflaton field	phrase	10	1	0	1	new		inflaton field				
+cosmology	fundamental constants	phrase	8	1	0	1	new		fundamental constants				
+cosmology	physics horizon	quoted	8	1	0	1	pool_unjudged		physics horizon				
+cosmology	cosmological models	phrase	7	1	0	1	pool_unjudged		cosmological models				
+cosmology	global properties	phrase	7	1	0	1	pool_unjudged		global properties				
+cosmology	initial singularity	phrase	7	1	0	1	new		initial singularity				
+cosmology	particle physics	phrase	7	1	0	1	pool_unjudged		particle physics				
+cosmology	rival theories	phrase	7	1	0	1	pool_unjudged		Rival theories				
+cosmology	background radiation	phrase	6	1	0	1	new		background radiation				
+cosmology	baryonic matter	phrase	6	1	0	1	new		baryonic matter				
+cosmology	flrw model	phrase	6	1	0	1	new		FLRW model				
+cosmology	inflationary cosmology	phrase	6	1	0	1	new		Inflationary cosmology				
+cosmology	observed universe	phrase	6	1	0	1	new		observed universe				
+cosmology	ordinary matter	phrase	6	1	0	1	new		Ordinary matter				
+cosmology	pocket universes	phrase	6	1	0	1	new		pocket universes				
+cosmology	anthropic reasoning	phrase	5	1	0	1	new		anthropic reasoning				
+cosmology	background model	phrase	5	1	0	1	new		background model				
+cosmology	core theories	phrase	5	1	0	1	new		core theories				
+cosmology	fundamental observers	quoted	5	1	0	1	pool_unjudged		fundamental observers				
+cosmology	length scales	phrase	5	1	0	1	new		length scales				
+cosmology	singularity theorems	phrase	5	1	0	1	pool_unjudged		singularity theorems				
+cosmology	typical observer	quoted	5	1	0	1	pool_unjudged		typical observer				
+capitalism	market exchange	phrase	10	1	0	1	pool_unjudged		market exchange				
+capitalism	labor power	quoted	9	1	0	1	pool_unjudged		labor power				
+capitalism	capital accumulation	phrase	8	1	0	1	new		capital accumulation				
+capitalism	economic system	phrase	8	1	0	1	pool_unjudged		economic system				
+capitalism	von platz	person	8	1	0	1	pool_unjudged		Von Platz				
+capitalism	welfare-state capitalism	phrase	8	1	0	1	new		welfare-state capitalism				
+capitalism	capitalist economy	phrase	7	1	0	1	pool_unjudged		capitalist economy				
+capitalism	free markets	phrase	7	1	0	1	pool_unjudged		free markets				
+capitalism	adam smith	person	6	1	0	1	new		Adam Smith				
+capitalism	basic status	phrase	6	1	0	1	new		basic status				
+capitalism	capitalist mode	phrase	6	1	0	1	new		capitalist mode				
+capitalism	contemporary philosophical	phrase	6	1	0	1	pool_unjudged		contemporary philosophical				
+capitalism	dalla costa	person	6	1	0	1	pool_unjudged		Dalla Costa				
+capitalism	economic freedom	phrase	6	1	0	1	new		Economic freedom				
+capitalism	friedrich hayek	person	6	1	0	1	pool_unjudged		Friedrich Hayek				
+capitalism	high liberals	quoted	6	1	0	1	pool_unjudged		high liberals				
+capitalism	van parijs	person	6	1	0	1	pool_unjudged		Van Parijs				
+capitalism	competitive market	phrase	5	1	0	1	pool_unjudged		Competitive market				
+capitalism	economic liberties	phrase	5	1	0	1	new		economic liberties				
+capitalism	labor markets	phrase	5	1	0	1	new		labor markets				
+capitalism	labor time	phrase	5	1	0	1	new		labor time				
+capitalism	liquidity preference	quoted	5	1	0	1	pool_unjudged		liquidity preference				
+capitalism	market competition	phrase	5	1	0	1	new		market competition				
+capitalism	modern capitalism	phrase	5	1	0	1	new		modern capitalism				
+capitalism	normative defenses	phrase	5	1	0	1	new		normative defenses				
+capitalism	wage labor	phrase	5	1	0	1	pool_unjudged		wage labor				
+capitalism	white supremacy	phrase	5	1	0	1	pool_unjudged		white supremacy				
+collective-intentionality	taj mahal	person	42	1	0	1	pool_unjudged		Taj Mahal				
+collective-intentionality	intentional attitudes	phrase	20	1	0	1	pool_unjudged		intentional attitudes				
+collective-intentionality	joint commitment	phrase	16	1	0	1	pool_unjudged		joint commitment				
+collective-intentionality	individual ownership	person	15	1	0	1	pool_unjudged		Individual Ownership				
+collective-intentionality	shared intention	italic	15	1	0	1	pool_unjudged		Shared intention				
+collective-intentionality	agents involved	phrase	12	1	0	1	pool_unjudged		agents involved				
+collective-intentionality	collective acceptance	italic	10	1	0	1	pool_unjudged		Collective acceptance				
+collective-intentionality	collective intentional	phrase	10	1	0	1	new		Collective intentional				
+collective-intentionality	individual agents	phrase	10	1	0	1	pool_unjudged		individual agents				
+collective-intentionality	collective intentions	person	9	1	0	1	pool_unjudged		Collective Intentions				
+collective-intentionality	joint activity	phrase	9	1	0	1	pool_unjudged		joint activity				
+collective-intentionality	joint commitments	phrase	7	1	0	1	pool_unjudged		joint commitments				
+collective-intentionality	mahal together	phrase	7	1	0	1	new		Mahal together				
+collective-intentionality	taj mahal together	phrase	7	1	0	1	new		Taj Mahal together				
+collective-intentionality	individual agents involved	phrase	6	1	0	1	new		individual agents involved				
+collective-intentionality	individual intentionality	phrase	6	1	0	1	new		individual intentionality				
+collective-intentionality	individual ownership thesis	phrase	6	1	0	1	new		Individual Ownership Thesis				
+collective-intentionality	irreducibility claim	person	6	1	0	1	pool_unjudged		Irreducibility Claim				
+collective-intentionality	ownership thesis	phrase	6	1	0	1	new		Ownership Thesis				
+collective-intentionality	raimo tuomela	person	6	1	0	1	pool_unjudged		Raimo Tuomela				
+collective-intentionality	collective intentional attitudes	phrase	5	1	0	1	new		Collective intentional attitudes				
+collective-intentionality	group agency	phrase	5	1	0	1	pool_unjudged		group agency				
+collective-intentionality	michael bratman	person	5	1	0	1	pool_unjudged		Michael Bratman				
+collective-intentionality	mode accounts	phrase	5	1	0	1	new		mode accounts				
+collective-intentionality	wilfrid sellars	person	5	1	0	1	pool_unjudged		Wilfrid Sellars				
+causation-backwards	backward causation	phrase	85	1	0	1	pool_unjudged		backward causation				
+causation-backwards	fortune teller	phrase	20	1	0	1	pool_unjudged		fortune teller				
+causation-backwards	normal observer	phrase	11	1	0	1	new		normal observer				
+causation-backwards	younger self	phrase	11	1	0	1	pool_unjudged		younger self				
+causation-backwards	time sense	phrase	10	1	0	1	new		time sense				
+causation-backwards	bilking argument	phrase	9	1	0	1	new		bilking argument				
+causation-backwards	causal loops	phrase	9	1	0	1	pool_unjudged		Causal loops				
+causation-backwards	forward causation	phrase	9	1	0	1	new		forward causation				
+causation-backwards	player’s choice	phrase	9	1	0	1	new		player’s choice				
+causation-backwards	backward causal	phrase	8	1	0	1	new		backward causal				
+causation-backwards	advanced waves	phrase	7	1	0	1	new		advanced waves				
+causation-backwards	positive energy	phrase	7	1	0	1	new		positive energy				
+causation-backwards	facto irreversible	phrase	6	1	0	1	new		facto irreversible				
+causation-backwards	max black	person	6	1	0	1	pool_unjudged		Max Black				
+causation-backwards	negative energy	phrase	6	1	0	1	new		negative energy				
+causation-backwards	temporal order	phrase	6	1	0	1	pool_unjudged		temporal order				
+causation-backwards	time reversal	phrase	6	1	0	1	pool_unjudged		time reversal				
+causation-backwards	facto irreversible processes	phrase	5	1	0	1	new		facto irreversible processes				
+causation-backwards	houdini’s prediction	phrase	5	1	0	1	new		Houdini’s prediction				
+causation-backwards	irreversible processes	phrase	5	1	0	1	new		irreversible processes				
+causation-backwards	perfect judge	phrase	5	1	0	1	new		perfect judge				
+causation-backwards	physical processes	phrase	5	1	0	1	pool_unjudged		physical processes				
+causation-backwards	player’s decision	phrase	5	1	0	1	new		player’s decision				
+comparphil-chiwes	van norden	person	14	1	0	1	pool_unjudged		Van Norden				
+comparphil-chiwes	analects	italic	11	1	0	1	new		Analects				
+comparphil-chiwes	mencius	italic	11	1	0	1	new		Mencius				
+comparphil-chiwes	western tradition	phrase	10	1	0	1	pool_unjudged		Western tradition				
+comparphil-chiwes	chinese tradition	phrase	9	1	0	1	pool_unjudged		Chinese tradition				
+comparphil-chiwes	nichomachean ethics	person	9	1	0	1	pool_unjudged		Nichomachean Ethics				
+comparphil-chiwes	daodejing	italic	8	1	0	1	new		Daodejing				
+comparphil-chiwes	another tradition	phrase	7	1	0	1	pool_unjudged		another tradition				
+comparphil-chiwes	chinese thought	phrase	7	1	0	1	pool_unjudged		Chinese thought				
+comparphil-chiwes	filial piety	phrase	7	1	0	1	pool_unjudged		filial piety				
+comparphil-chiwes	modern western	person	7	1	0	1	pool_unjudged		Modern Western				
+comparphil-chiwes	radical incommensurability	phrase	7	1	0	1	new		radical incommensurability				
+comparphil-chiwes	confucian tradition	phrase	6	1	0	1	pool_unjudged		Confucian tradition				
+comparphil-chiwes	east asian	person	6	1	0	1	pool_unjudged		East Asian				
+comparphil-chiwes	impersonal concern	phrase	6	1	0	1	new		impersonal concern				
+comparphil-chiwes	philosophical traditions	phrase	6	1	0	1	pool_unjudged		philosophical traditions				
+comparphil-chiwes	western traditions	phrase	6	1	0	1	new		Western traditions				
+comparphil-chiwes	chinese thinkers	phrase	5	1	0	1	pool_unjudged		Chinese thinkers				
+comparphil-chiwes	classical chinese	person	5	1	0	1	pool_unjudged		Classical Chinese				
+comparphil-chiwes	confucian texts	phrase	5	1	0	1	pool_unjudged		Confucian texts				
+comparphil-chiwes	shen ming	person	5	1	0	1	pool_unjudged		Shen Ming				
+comparphil-chiwes	wuwei	italic	5	1	0	1	new		wuwei				
+cell-biology	cell biology	person	69	1	0	1	pool_unjudged		cell biology				
+cell-biology	cell biologists	phrase	28	1	0	1	pool_unjudged		cell biologists				
+cell-biology	electron microscopy	phrase	11	1	0	1	new		electron microscopy				
+cell-biology	general cytology	person	9	1	0	1	pool_unjudged		General Cytology				
+cell-biology	living cells	phrase	8	1	0	1	new		living cells				
+cell-biology	cell components	phrase	7	1	0	1	new		cell components				
+cell-biology	cell fractionation	phrase	7	1	0	1	new		cell fractionation				
+cell-biology	default state	quoted	7	1	0	1	pool_unjudged		default state				
+cell-biology	living systems	phrase	7	1	0	1	pool_unjudged		living systems				
+cell-biology	within cells	phrase	7	1	0	1	new		within cells				
+cell-biology	figure	italic	6	1	0	1	pool_unjudged		Figure				
+cell-biology	living organisms	phrase	6	1	0	1	pool_unjudged		living organisms				
+cell-biology	philosophical analysis	person	6	1	0	1	pool_unjudged		Philosophical Analysis				
+cell-biology	cell structure	phrase	5	1	0	1	new		cell structure				
+cell-biology	endoplasmic reticulum	italic	5	1	0	1	new		endoplasmic reticulum				
+cell-biology	feedforward loop	italic	5	1	0	1	pool_unjudged		feedforward loop				
+cell-biology	golgi apparatus	phrase	5	1	0	1	new		Golgi apparatus				
+cell-biology	light microscope	phrase	5	1	0	1	new		light microscope				
+cell-biology	light microscopy	phrase	5	1	0	1	new		light microscopy				
+cell-biology	protoplasm theory	phrase	5	1	0	1	new		protoplasm theory				
+chinese-phil-science	five agents	person	26	1	0	1	pool_unjudged		Five Agents				
+chinese-phil-science	warring states	person	19	1	0	1	pool_unjudged		Warring States				
+chinese-phil-science	zou yan	person	11	1	0	1	new		Zou Yan				
+chinese-phil-science	chinese science	quoted	10	1	0	1	pool_unjudged		Chinese science				
+chinese-phil-science	nathan sivin	person	10	1	0	1	pool_unjudged		Nathan Sivin				
+chinese-phil-science	nurturing life	person	10	1	0	1	pool_unjudged		Nurturing Life				
+chinese-phil-science	han dynasty	phrase	9	1	0	1	pool_unjudged		Han dynasty				
+chinese-phil-science	tian wen	italic	8	1	0	1	pool_unjudged		tian wen				
+chinese-phil-science	early china	phrase	6	1	0	1	pool_unjudged		early China				
+chinese-phil-science	early chinese	phrase	6	1	0	1	pool_unjudged		early Chinese				
+chinese-phil-science	han shu bibliographic	phrase	6	1	0	1	new		Han shu Bibliographic				
+chinese-phil-science	joseph needham	person	6	1	0	1	pool_unjudged		Joseph Needham				
+chinese-phil-science	masters textualists	phrase	6	1	0	1	new		Masters textualists				
+chinese-phil-science	shu bibliographic	phrase	6	1	0	1	new		shu Bibliographic				
+chinese-phil-science	shu bibliographic treatise	phrase	6	1	0	1	new		shu Bibliographic Treatise				
+chinese-phil-science	huang di neijing	italic	5	1	0	1	new		Huang Di neijing				
+chinese-phil-science	jixia academy	person	5	1	0	1	new		Jixia Academy				
+chinese-phil-science	medical classics	person	5	1	0	1	new		Medical Classics				
+chinese-phil-science	philosophical texts	phrase	5	1	0	1	pool_unjudged		philosophical texts				
+civil-disobedience	civil disobedients	phrase	33	1	0	1	pool_unjudged		civil disobedients				
+civil-disobedience	black lives	person	14	1	0	1	pool_unjudged		Black Lives				
+civil-disobedience	civilly disobedient	phrase	9	1	0	1	new		civilly disobedient				
+civil-disobedience	political participation	phrase	9	1	0	1	pool_unjudged		political participation				
+civil-disobedience	last resort	person	8	1	0	1	pool_unjudged		Last Resort				
+civil-disobedience	principled disobedience	phrase	8	1	0	1	new		Principled disobedience				
+civil-disobedience	property damage	italic	8	1	0	1	pool_unjudged		Property damage				
+civil-disobedience	uncivil disobedience	italic	8	1	0	1	pool_unjudged		Uncivil disobedience				
+civil-disobedience	black lives matter	phrase	7	1	0	1	new		Black Lives Matter				
+civil-disobedience	lives matter	phrase	7	1	0	1	pool_unjudged		Lives Matter				
+civil-disobedience	hunger strikes	phrase	6	1	0	1	new		hunger strikes				
+civil-disobedience	law enforcement	phrase	6	1	0	1	pool_unjudged		law enforcement				
+civil-disobedience	advance warning	phrase	5	1	0	1	new		advance warning				
+civil-disobedience	civil	italic	5	1	0	1	pool_unjudged		civil				
+civil-disobedience	civil disobedient	phrase	5	1	0	1	new		civil disobedient				
+civil-disobedience	civil disobedients’	phrase	5	1	0	1	new		civil disobedients’				
+civil-disobedience	participation rights	phrase	5	1	0	1	new		participation rights				
+civil-disobedience	widely accepted	phrase	5	1	0	1	pool_unjudged		widely accepted				
+consciousness-representational	sensory quality	phrase	33	1	0	1	pool_unjudged		sensory quality				
+consciousness-representational	it’s like	phrase	25	1	0	1	pool_unjudged		it’s like				
+consciousness-representational	inverted earth	person	19	1	0	1	pool_unjudged		Inverted Earth				
+consciousness-representational	representational theory	phrase	19	1	0	1	pool_unjudged		representational theory				
+consciousness-representational	wil properties	phrase	9	1	0	1	new		WIL properties				
+consciousness-representational	experience represents	phrase	7	1	0	1	pool_unjudged		experience represents				
+consciousness-representational	mental paint	quoted	7	1	0	1	pool_unjudged		mental paint				
+consciousness-representational	higher-order representation	quoted	6	1	0	1	pool_unjudged		higher-order representation				
+consciousness-representational	qualitative property	phrase	6	1	0	1	new		qualitative property				
+consciousness-representational	strong representationalism	phrase	6	1	0	1	new		Strong representationalism				
+consciousness-representational	bertie’s experience	phrase	5	1	0	1	new		Bertie’s experience				
+consciousness-representational	first-order sense	phrase	5	1	0	1	new		first-order sense				
+consciousness-representational	george edward	person	5	1	0	1	pool_unjudged		George Edward				
+consciousness-representational	it’s like properties	phrase	5	1	0	1	new		it’s like properties				
+consciousness-representational	like properties	phrase	5	1	0	1	new		like properties				
+consciousness-representational	qualities themselves	phrase	5	1	0	1	new		qualities themselves				
+consciousness-representational	sensory qualities themselves	phrase	5	1	0	1	new		sensory qualities themselves				
+culture-cogsci	social learning	phrase	33	1	0	1	pool_unjudged		social learning				
+culture-cogsci	cultural capacities	italic	12	1	0	1	pool_unjudged		cultural capacities				
+culture-cogsci	evolutionary psychologists	person	10	1	0	1	pool_unjudged		Evolutionary Psychologists				
+culture-cogsci	individual learning	phrase	9	1	0	1	pool_unjudged		individual learning				
+culture-cogsci	boyd richerson	phrase	8	1	0	1	pool_unjudged		Boyd Richerson				
+culture-cogsci	cultural evolution	phrase	8	1	0	1	pool_unjudged		cultural evolution				
+culture-cogsci	cultural information	phrase	8	1	0	1	new		cultural information				
+culture-cogsci	cultural variants	phrase	7	1	0	1	new		cultural variants				
+culture-cogsci	cultural variation	phrase	7	1	0	1	pool_unjudged		cultural variation				
+culture-cogsci	dual inheritance	phrase	6	1	0	1	new		dual inheritance				
+culture-cogsci	cultural epidemiologists	phrase	5	1	0	1	new		cultural epidemiologists				
+culture-cogsci	epistemic norms	phrase	5	1	0	1	pool_unjudged		epistemic norms				
+culture-cogsci	philosophical methodology	phrase	5	1	0	1	pool_unjudged		philosophical methodology				
+culture-cogsci	psychological diversity	phrase	5	1	0	1	new		psychological diversity				
+culture-cogsci	richerson boyd	phrase	5	1	0	1	pool_unjudged		Richerson Boyd				
+culture-cogsci	transmitted culture	quoted	5	1	0	1	pool_unjudged		transmitted culture				
+condemnation	tempier’s condemnation	phrase	19	1	0	1	new		Tempier’s condemnation				
+condemnation	arts faculty	phrase	9	1	0	1	pool_unjudged		arts faculty				
+condemnation	introductory letter	phrase	8	1	0	1	new		introductory letter				
+condemnation	parisian articles	person	8	1	0	1	pool_unjudged		Parisian articles				
+condemnation	bishop tempier	person	7	1	0	1	new		Bishop Tempier				
+condemnation	censured propositions	phrase	7	1	0	1	new		censured propositions				
+condemnation	john wippel	person	6	1	0	1	pool_unjudged		John Wippel				
+condemnation	roland hissette	person	6	1	0	1	pool_unjudged		Roland Hissette				
+condemnation	collectio errorum	italic	5	1	0	1	pool_unjudged		Collectio errorum				
+condemnation	condemned articles	phrase	5	1	0	1	new		condemned articles				
+condemnation	flumen aquae vivae	italic	5	1	0	1	pool_unjudged		Flumen aquae vivae				
+condemnation	stephen tempier	person	5	1	0	1	pool_unjudged		Stephen Tempier				
+condemnation	tempier’s action	phrase	5	1	0	1	new		Tempier’s action				
+condemnation	tempier’s list	phrase	5	1	0	1	new		Tempier’s list				
+chinese-legalism	fa	italic	97	1	0	1	pool_unjudged		fa				
+chinese-legalism	han fei	person	81	1	0	1	new		Han Fei				
+chinese-legalism	shang yang	person	60	1	0	1	new		Shang Yang				
+chinese-legalism	lord shang	person	54	1	0	1	pool_unjudged		Lord Shang				
+chinese-legalism	shen dao	person	26	1	0	1	new		Shen Dao				
+chinese-legalism	han fei’s	phrase	17	1	0	1	new		Han Fei’s				
+chinese-legalism	fajia	italic	16	1	0	1	pool_unjudged		fajia				
+chinese-legalism	shen buhai	person	16	1	0	1	new		Shen Buhai				
+chinese-legalism	warring states	person	12	1	0	1	pool_unjudged		Warring States				
+chinese-legalism	shang yang’s	phrase	11	1	0	1	new		Shang Yang’s				
+chinese-legalism	sima tan	person	9	1	0	1	pool_unjudged		Sima Tan				
+chinese-legalism	hundred schools	person	5	1	0	1	pool_unjudged		Hundred Schools				
+chinese-legalism	shi	italic	5	1	0	1	pool_unjudged		shi				
+cloning	embryonic stem	phrase	20	1	0	1	pool_unjudged		Embryonic stem				
+cloning	genetically identical	phrase	15	1	0	1	pool_unjudged		genetically identical				
+cloning	cloned embryos	phrase	12	1	0	1	new		cloned embryos				
+cloning	human cloning	person	11	1	0	1	new		Human Cloning				
+cloning	cloning research	phrase	10	1	0	1	new		cloning research				
+cloning	genetically related	phrase	7	1	0	1	pool_unjudged		genetically related				
+cloning	human reproductive cloning	phrase	6	1	0	1	new		human reproductive cloning				
+cloning	early embryo	phrase	5	1	0	1	new		early embryo				
+cloning	human reproductive	phrase	5	1	0	1	new		human reproductive				
+cloning	ivf embryos	phrase	5	1	0	1	new		IVF embryos				
+cloning	somatic cell	phrase	5	1	0	1	new		somatic cell				
+copernicus	narratio prima	italic	10	1	0	1	pool_unjudged		Narratio prima				
+copernicus	commentariolus	italic	9	1	0	1	pool_unjudged		Commentariolus				
+copernicus	prutenic tables	person	8	1	0	1	pool_unjudged		Prutenic Tables				
+copernicus	copernicus’s work	phrase	7	1	0	1	new		Copernicus’s work				
+copernicus	nicolaus copernicus	person	7	1	0	1	pool_unjudged		Nicolaus Copernicus				
+copernicus	mw	italic	6	1	0	1	pool_unjudged		MW				
+copernicus	uniform circular	phrase	6	1	0	1	pool_unjudged		uniform circular				
+copernicus	west prussia	person	6	1	0	1	pool_unjudged		West Prussia				
+copernicus	circular motion	phrase	5	1	0	1	pool_unjudged		circular motion				
+copernicus	uniform circular motion	phrase	5	1	0	1	new		uniform circular motion				
+certainty	van cleve	person	8	1	0	1	pool_unjudged		Van Cleve				
+certainty	absolutely certain	phrase	7	1	0	1	pool_unjudged		absolutely certain				
+certainty	subject’s belief	phrase	7	1	0	1	pool_unjudged		subject’s belief				
+certainty	highest degree	phrase	6	1	0	1	pool_unjudged		highest degree				
+certainty	psychological certainty	phrase	6	1	0	1	new		psychological certainty				
+certainty	third meditation	person	6	1	0	1	pool_unjudged		Third Meditation				
+certainty	distinct perceptions	phrase	5	1	0	1	pool_unjudged		distinct perceptions				
+certainty	non-deceiving god	phrase	5	1	0	1	new		non-deceiving God				
+conway	anne conway	person	18	1	0	1	pool_unjudged		Anne Conway				
+conway	middle nature	person	13	1	0	1	pool_unjudged		Middle Nature				
+conway	created nature	person	6	1	0	1	new		Created Nature				
+conway	created substance	phrase	6	1	0	1	pool_unjudged		created substance				
+conway	third species	phrase	6	1	0	1	new		third species				
+conway	conway’s system	phrase	5	1	0	1	new		Conway’s system				
+conway	henry more	person	5	1	0	1	new		Henry More				
+cicero	cicero himself	phrase	7	1	0	1	new		Cicero himself				
+cicero	cicero’s philosophical	phrase	6	1	0	1	new		Cicero’s philosophical				
+cicero	dialogue form	phrase	5	1	0	1	pool_unjudged		dialogue form				
+cicero	natural law	phrase	5	1	0	1	new		natural law				
