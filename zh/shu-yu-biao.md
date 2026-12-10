@@ -1928,6 +1928,9 @@
 | computational description | computational description | 计算描述 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | content-involving computationalism | content-involving computationalism | 内容涉入计算主义 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | causal topology | causal topology | 因果拓扑 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| cartesian theater | cartesian theater | 笛卡尔剧场 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| cerebral celebrity | cerebral celebrity | 大脑名人 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| conscious awareness | conscious awareness | 意识觉察 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3527,6 +3530,7 @@
 
 | global lyapunov exponent | global lyapunov exponent | 全局李雅普诺夫指数 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | genealogical critique | genealogical critique | 谱系学批判 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| global workspace | global workspace | 全局工作空间 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 ## H
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3805,6 +3809,7 @@
 | hysteria | — | 癔症 | george-eliot 首译 | 医学通行；审定名词库（termonline-all·心理学名词 10.104，2014）作“癔症”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-12 |
 
 | human interests | human interests | 人类旨趣 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；《知识与人类旨趣》 | 2026-12-10 |
+| higher-order theories | higher-order theories | 高阶理论 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 ## I
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5511,6 +5516,8 @@
 | machine functionalism | machine functionalism | 机器功能主义 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | mental computation | mental computation | 心理计算 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | memory locations | memory locations | 记忆位置 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| meta-mental consciousness | meta-mental consciousness | 元心理意识 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| multiple drafts | multiple drafts | 多重草稿 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6937,6 +6944,8 @@
 | phenomenal duration | phenomenal duration | 现象持续时间 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | phenomenal unity | phenomenal unity | 现象统一性 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | perceptual psychology | perceptual psychology | 知觉心理学 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| property dualism | property dualism | 属性二元论 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| phenomenal structure | phenomenal structure | 现象结构 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7026,6 +7035,7 @@
 
 | quantum chaology | quantum chaology | 量子混沌学 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | quantum system | quantum system | 量子系统 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| qualitative consciousness | qualitative consciousness | 质性意识 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 ## R
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

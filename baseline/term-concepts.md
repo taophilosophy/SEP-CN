@@ -203,3 +203,13 @@
 | perceptual psychology | 研究知觉过程的心理学分支 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | representational theory of mind | 以心理表征解释命题态度的理论 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | intentional realism | 认为意向状态真实存在且具有因果作用的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| global workspace | 把意识解释为信息进入全局广播工作空间的理论模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| cartesian theater | 丹尼特用以批判“脑内屏幕”式意识观的隐喻 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| higher-order theories | 以高阶心理状态解释意识的理论族 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| meta-mental consciousness | 以对心理状态的心理状态为特征的意识 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| property dualism | 认为心理属性不可还原为物理属性的二元论 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| qualitative consciousness | 具有现象性质（qualia）的意识 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| cerebral celebrity | 丹尼特用语：在多重草稿竞争中胜出而进入意识的内容 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness；学界未见固定中译，通行直译 | 2026-12-10 |
+| conscious awareness | 对自身心理状态的觉知 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| multiple drafts | 丹尼特关于意识内容并行编辑、无中心舞台的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| phenomenal structure | 经验内容的现象组织方式 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |

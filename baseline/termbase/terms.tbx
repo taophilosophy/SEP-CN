@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9433; keys_unique=9433; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9443; keys_unique=9443; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -23293,6 +23293,51 @@
         <langSec xml:lang="en"><termSec><term>causal topology</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>因果拓扑</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-f2b4fbc9c4f9575b">
+        <descrip type="key">cartesian theater</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">丹尼特用以批判“脑内屏幕”式意识观的隐喻</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9439</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>cartesian theater</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>笛卡尔剧场</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-1bae4dbdcd267393">
+        <descrip type="key">cerebral celebrity</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">丹尼特用语：在多重草稿竞争中胜出而进入意识的内容</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9444</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>cerebral celebrity</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>大脑名人</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-452f511e0cfaeaab">
+        <descrip type="key">conscious awareness</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">对自身心理状态的觉知</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">9445</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>conscious awareness</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>意识觉察</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -42510,6 +42555,21 @@
         <langSec xml:lang="en"><termSec><term>genealogical critique</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>谱系学批判</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-ff73053e68923523">
+        <descrip type="key">global workspace</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">把意识解释为信息进入全局广播工作空间的理论模型</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">G</descrip>
+        <descrip type="order">9438</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>global workspace</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>全局工作空间</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-825000433378aefc">
         <descrip type="key">ha-Emunah ha-Ramah</descrip>
         <descrip type="source">本库译名（伊本·达乌德著，约 1160；英译 The Exalted Faith；语料 8 处一致）（2026-11-24 语料核对，凭证 works-batch28-2026-11-24.md）</descrip>
@@ -45840,6 +45900,21 @@
         <descrip type="firstOccurrence">critical-theory</descrip>
         <langSec xml:lang="en"><termSec><term>human interests</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>人类旨趣</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-05eb270ff38ecdfc">
+        <descrip type="key">higher-order theories</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">以高阶心理状态解释意识的理论族</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">H</descrip>
+        <descrip type="order">9440</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>higher-order theories</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>高阶理论</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-8c1ec4936228067e">
         <descrip type="key">I and Thou</descrip>
@@ -66405,6 +66480,36 @@
         <langSec xml:lang="en"><termSec><term>memory locations</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>记忆位置</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-be560beb42dafbee">
+        <descrip type="key">meta-mental consciousness</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">以对心理状态的心理状态为特征的意识</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9441</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>meta-mental consciousness</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>元心理意识</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-b03a0cab154b8676">
+        <descrip type="key">multiple drafts</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">丹尼特关于意识内容并行编辑、无中心舞台的模型</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">9446</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>multiple drafts</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>多重草稿</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
         <descrip type="source">学界惯例（教法案例术语）</descrip>
@@ -83592,6 +83697,36 @@
         <langSec xml:lang="en"><termSec><term>perceptual psychology</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>知觉心理学</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-1abb0726e3f769ce">
+        <descrip type="key">property dualism</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">认为心理属性不可还原为物理属性的二元论</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9442</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>property dualism</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>属性二元论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-53f5c4a06d31c843">
+        <descrip type="key">phenomenal structure</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">经验内容的现象组织方式</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">9447</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>phenomenal structure</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>现象结构</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -84621,6 +84756,21 @@
         <descrip type="firstOccurrence">chaos</descrip>
         <langSec xml:lang="en"><termSec><term>quantum system</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>量子系统</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-4ad50afcda72e719">
+        <descrip type="key">qualitative consciousness</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">具有现象性质（qualia）的意识</descrip>
+        <descrip type="source">学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-10</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">Q</descrip>
+        <descrip type="order">9443</descrip>
+        <descrip type="firstOccurrence">consciousness</descrip>
+        <langSec xml:lang="en"><termSec><term>qualitative consciousness</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>质性意识</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-445a84b2b72b09b1">
         <descrip type="key">Rabbanites</descrip>

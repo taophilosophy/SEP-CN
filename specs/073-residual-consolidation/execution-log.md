@@ -453,6 +453,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,433、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b20.tsv`、`tasks/manifests/2026-12-10-azc-b20.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B21 批（意识 10 条）
+
+1. **写入**：global workspace→全局工作空间、cartesian theater→笛卡尔剧场、higher-order theories→高阶理论、meta-mental consciousness→元心理意识、property dualism→属性二元论、qualitative consciousness→质性意识、cerebral celebrity→大脑名人、conscious awareness→意识觉察、multiple drafts→多重草稿、phenomenal structure→现象结构；首见 consciousness；TBX 9,433→9,443，概念行累计 204 条。
+2. **核证**：Tavily 检索全局工作空间理论（中文维基）、多重草稿模型（中文维基）、笛卡尔剧场中文用例（2026-12-10）；cerebral celebrity 未见固定中译，通行直译并注明。
+3. **类型纠偏**：`global workspace`／`cartesian theater` 候选池标 person，按理论／隐喻名登记。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,443、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b21.tsv`、`tasks/manifests/2026-12-10-azc-b21.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

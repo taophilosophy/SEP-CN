@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b20-complete",
+  "status": "b21-complete",
   "at": "2026-12-10",
   "baseline": {
     "head": "1ca9f66c9",
@@ -238,9 +238,19 @@
     "perceptual psychology",
     "structuralist computationalism",
     "representational theory of mind",
-    "intentional realism"
+    "intentional realism",
+    "global workspace",
+    "cartesian theater",
+    "higher-order theories",
+    "meta-mental consciousness",
+    "property dualism",
+    "qualitative consciousness",
+    "cerebral celebrity",
+    "conscious awareness",
+    "multiple drafts",
+    "phenomenal structure"
   ],
-  "concept_rows": 194,
+  "concept_rows": 204,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -266,9 +276,10 @@
     "B17 写入意识与意向性 10 条（consciousness-intentionality）；TBX 9,394→9,404，概念行 164 条；内感觉（亦译内在感觉）、认知现象学（通行直译）等已核证",
     "B18 写入时间意识 10 条（consciousness-temporal）；TBX 9,404→9,414，概念行 174 条；滞留模型依胡塞尔 retention 中译“滞留”；电影模型／延展模型池标 person 按模型名登记",
     "B19 写入心灵计算理论 10 条（computational-mind）；TBX 9,414→9,424，概念行 184 条；图灵机／神经网络／机器功能主义／古典计算主义均有中文用例；学科域取 mu-lu-s“计算与信息哲学”分区",
-    "B20 写入心灵计算理论余项 10 条（computational-mind）；TBX 9,424→9,433（并键减 1），概念行 194 条；intentional realism 与 specs/058 大写键重名，set 承证后 merge；representational theory of mind 由缩写 cctm rtm 归并登记"
+    "B20 写入心灵计算理论余项 10 条（computational-mind）；TBX 9,424→9,433（并键减 1），概念行 194 条；intentional realism 与 specs/058 大写键重名，set 承证后 merge；representational theory of mind 由缩写 cctm rtm 归并登记",
+    "B21 写入意识 10 条（consciousness）；TBX 9,433→9,443，概念行 204 条；全局工作空间／多重草稿模型有中文用例；cerebral celebrity 未见固定中译，通行直译"
   ],
-  "next": "computational-mind 余项（classical computational theory of mind／mental representation 细节等）转入低频；下一批转 consciousness 主条（意识）与 computational-linguistics；critical-theory／carnap／compatibilism／color 余项可续；B_check 3 待回源；I-c 余 157 件",
+  "next": "consciousness 余项（creature consciousness／state consciousness／transitive consciousness 等）与 computational-linguistics 为下批主料；critical-theory／carnap／compatibilism／color 余项可续；B_check 3 待回源；I-c 余 156 件",
   "full_c": {
     "slugs": 171,
     "candidates": 443635,
@@ -520,5 +531,17 @@
     ],
     "manifest": "tasks/manifests/2026-12-10-azc-b20.json",
     "adjudication": "results/az/c/adjudication-b20.tsv"
+  },
+  "b21": {
+    "slugs": [
+      "consciousness"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
+    "adjudication": "results/az/c/adjudication-b21.tsv"
   }
 }
