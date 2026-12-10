@@ -1,6 +1,6 @@
 # 翻译简报模板
 
-**说明**：本模板是项目级 L2 文件。字段定义见 [02-project/00-project-specification.md](../02-project/00-project-specification.md)；质量等级与阈值见 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md)。执行期间放 `.work/`，完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 清理或压缩。
+**说明**：本模板是项目级 L2 文件，承载任务书的内容参数。字段定义见 [02-project/00-project-specification.md](../02-project/00-project-specification.md)；质量等级与阈值见 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md)。完整任务书执行版见 [07-task-book.md](07-task-book.md)。执行期间放 `.work/`，完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 清理或压缩。
 
 ## 1. 基本信息
 

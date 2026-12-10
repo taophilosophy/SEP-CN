@@ -131,7 +131,9 @@
 * [08-templates/03-review-report.md](08-templates/03-review-report.md)
 * [08-templates/04-quality-scorecard.md](08-templates/04-quality-scorecard.md)
 * [08-templates/05-defect-log.md](08-templates/05-defect-log.md)
-* [08-templates/06-delivery-signoff.md](08-templates/06-delivery-signoff.md)
+* [08-templates/06-delivery-signoff.md](08-templates/06-delivery-signoff.md)：交付签收与完成报告。
+* [08-templates/07-task-book.md](08-templates/07-task-book.md)：可执行任务书（范围、角色、里程碑、验收、进度标记）。
+* [08-templates/08-four-piece-set.md](08-templates/08-four-piece-set.md)：四件套合并填报表（源审计、术语风格、审校 QA、签收）。
 
 **附录**
 

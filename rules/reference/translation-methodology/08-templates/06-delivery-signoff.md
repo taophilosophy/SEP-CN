@@ -1,6 +1,6 @@
 # 交付签收与完成报告模板
 
-**说明**：本模板用于 Q-A／Q-B 项目的放行签收，以及需要审计留档时的完成报告。规则见 [03-process/06-finalization-and-maintenance.md](../03-process/06-finalization-and-maintenance.md) 与 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md)。
+**说明**：本模板用于 Q-A／Q-B 项目的放行签收，以及需要审计留档时的完成报告。规则见 [03-process/06-finalization-and-maintenance.md](../03-process/06-finalization-and-maintenance.md) 与 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md)。四件套合并填报表见 [08-four-piece-set.md](08-four-piece-set.md)；本模板可单独使用，也可作为该表 D 部分的详版。
 
 ## 1. 基本信息
 
