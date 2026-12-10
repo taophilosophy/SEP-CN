@@ -1,0 +1,13 @@
+{
+  "pages": 784,
+  "ok": 783,
+  "bad": 1,
+  "mobileDocOverflowPages": 0,
+  "pagesWithMathScroll": 156,
+  "failedUrls": [
+    "/en/l/logic-propositional/"
+  ],
+  "errorKinds": [],
+  "scope": "local build docs@3545242b4 + theme@4733fb3；784 个含 .sep-math 页面逐页等待 mjx-container",
+  "knownStaleDocsFailure": "/en/l/logic-propositional/：本地 docs 落后于 afa3def66，线上已 726 mjx 且无 TypeError"
+}

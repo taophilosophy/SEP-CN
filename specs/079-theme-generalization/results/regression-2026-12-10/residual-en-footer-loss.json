@@ -1,0 +1,60 @@
+{
+  "scanned": 2448,
+  "zeroFooterPages": [
+    "/en/b/bayes-theorem/",
+    "/en/b/buridan/",
+    "/en/h/heytesbury/",
+    "/en/k/kant-spacetime/",
+    "/en/p/probability-medieval-renaissance/",
+    "/en/r/robert-kilwardby/"
+  ],
+  "zeroFooterScriptCounts": {
+    "/en/b/bayes-theorem/": 2,
+    "/en/b/buridan/": 3,
+    "/en/h/heytesbury/": 3,
+    "/en/k/kant-spacetime/": 2,
+    "/en/p/probability-medieval-renaissance/": 2,
+    "/en/r/robert-kilwardby/": 2
+  },
+  "oneFooterSectionPages": 28,
+  "criterion": "内容页应有 2 个 footer 与 12 个脚本；0 footer＋2–3 scripts 为文档尾部丢失",
+  "note": "local build = docs@3545242b4 + theme@5b5985e；线上 /en/b/bayes-theorem/ 复现 0 footer／2 scripts",
+  "liveRecheck20261210": {
+    "/en/b/bayes-theorem/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    },
+    "/en/b/buridan/": {
+      "footers": 0,
+      "scripts": 3,
+      "toc": false
+    },
+    "/en/h/heytesbury/": {
+      "footers": 0,
+      "scripts": 3,
+      "toc": false
+    },
+    "/en/k/kant-spacetime/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    },
+    "/en/p/probability-medieval-renaissance/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    },
+    "/en/r/robert-kilwardby/": {
+      "footers": 0,
+      "scripts": 2,
+      "toc": false
+    }
+  },
+  "htmlExtension": {
+    "url": "/mathjax/input/tex/extensions/html.js",
+    "status": 404,
+    "initiator": "MathJax loadAll（扩展依赖加载，非页面宏）",
+    "page": "/en/l/logic-propositional/"
+  }
+}
