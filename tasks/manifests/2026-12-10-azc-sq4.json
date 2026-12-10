@@ -1,0 +1,538 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "slice": "sq4",
+  "date": "2026-12-10",
+  "owner": "sq4",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 54,
+  "rejected": [],
+  "slugs": {
+    "computation-physicalsystems": {
+      "new_terms": [
+        {
+          "key": "physical computation",
+          "translation": "物理计算",
+          "definition": "由具体物理系统的部件及其组织所实现、可由计算描述刻画的过程",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：computation",
+          "anchor": "computation-physicalsystems",
+          "basis": "学界通行直译（计算与信息哲学）；首见 computation-physicalsystems"
+        },
+        {
+          "key": "computational states",
+          "translation": "计算状态",
+          "definition": "计算描述为系统设定、系统在运算进程中依次占据的离散取值",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computational description",
+          "anchor": "computation-physicalsystems",
+          "basis": "学界通行直译（计算与信息哲学）；首见 computation-physicalsystems；单数 computational state 同指，别名放行"
+        },
+        {
+          "key": "concrete computation",
+          "translation": "具体计算",
+          "definition": "由特定时空中的物理系统实际执行的计算过程",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computation",
+          "anchor": "computation-physicalsystems",
+          "basis": "与抽象计算对举的学界通行直译（计算哲学）；首见 computation-physicalsystems"
+        },
+        {
+          "key": "mechanistic account",
+          "translation": "机制论解释",
+          "definition": "以功能机制的组织与部件功能说明系统何以具备计算能力的学说",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：mechanism",
+          "anchor": "computation-physicalsystems",
+          "basis": "学界多译（机制论／机械论），取机制论以与库内 mechanism=机械论 区分；WebSearch 核证 2026-12-10（《机器意识的计算实现及其约束》机制论计算实现理论）；首见 computation-physicalsystems"
+        },
+        {
+          "key": "semantic account",
+          "translation": "语义论解释",
+          "definition": "要求被实现的状态必须具有表征内容才算作计算的学说",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computational description",
+          "anchor": "computation-physicalsystems",
+          "basis": "学界多译（语义论／语义解释）；WebSearch 核证 2026-12-10（李建会《计算主义：一种新的世界观》相关文章“计算的语义解释”）；首见 computation-physicalsystems"
+        },
+        {
+          "key": "unlimited pancomputationalism",
+          "translation": "无限制泛计算论",
+          "definition": "主张每个物理系统都执行一切计算、或至少大量互不等价计算的立场",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：pancomputationalism",
+          "anchor": "computation-physicalsystems",
+          "basis": "承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（李建会；Müller《Pancomputationalism: Theory or Metaphor?》评述）；首见 computation-physicalsystems"
+        },
+        {
+          "key": "limited pancomputationalism",
+          "translation": "有限泛计算论",
+          "definition": "主张每个物理系统至少执行某些计算、但并非执行一切计算的立场",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：pancomputationalism",
+          "anchor": "computation-physicalsystems",
+          "basis": "承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（同上，词条 3.1 节强弱版本对举）；首见 computation-physicalsystems"
+        },
+        {
+          "key": "ontic pancomputationalism",
+          "translation": "本体论泛计算论",
+          "definition": "认为宇宙在最基本层次上本身即为计算装置的物理学主张",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：pancomputationalism",
+          "anchor": "computation-physicalsystems",
+          "basis": "ontic=本体论＋泛计算论构词；WebSearch 核证 2026-12-10（同上，祖泽／弗雷德金“宇宙即计算机”）；首见 computation-physicalsystems"
+        },
+        {
+          "key": "analog computation",
+          "translation": "模拟计算",
+          "definition": "以连续取值的物理量直接表示并变换数值的计算方式",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：computation",
+          "anchor": "computation-physicalsystems",
+          "basis": "学界通行直译（与数字计算对举）；首见 computation-physicalsystems"
+        }
+      ]
+    },
+    "collective-responsibility": {
+      "new_terms": [
+        {
+          "key": "collective moral responsibility",
+          "translation": "集体道德责任",
+          "definition": "以群体为归属单位、依道德标准加以评价并追究的责任",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：collective responsibility",
+          "anchor": "collective-responsibility",
+          "basis": "承库内 collective responsibility=集体责任 与 moral responsibility=道德责任 合成；首见 collective-responsibility"
+        },
+        {
+          "key": "moral blameworthiness",
+          "translation": "道德应受责备性",
+          "definition": "行为者因其行为或疏忽而合乎情理地应受谴责的属性",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：blameworthiness",
+          "anchor": "collective-responsibility",
+          "basis": "承库内 blameworthiness=应受责备性；学界通行；首见 collective-responsibility"
+        },
+        {
+          "key": "forward-looking responsibility",
+          "translation": "前瞻性责任",
+          "definition": "朝向未来、着眼于补救损害与预防其再发生的责任形态",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：collective responsibility",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行（约纳斯责任伦理，与回溯性责任对举）；WebSearch 核证 2026-12-10（中国社会科学网／光明日报“前瞻性责任”）；首见 collective-responsibility"
+        },
+        {
+          "key": "remedial responsibility",
+          "translation": "补救责任",
+          "definition": "以消除已发生损害并防止其重演为内容的应答性义务",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：responsibility",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行直译（责任伦理，remedy=补救）；首见 collective-responsibility；词条内与前瞻性责任互训，仍保留独立行"
+        },
+        {
+          "key": "causal responsibility",
+          "translation": "因果责任",
+          "definition": "因自身行为或事态在因果上促成了某结果而承担的归属",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：causality",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行直译（与道德责任对举）；首见 collective-responsibility"
+        },
+        {
+          "key": "collective obligation",
+          "translation": "集体义务",
+          "definition": "落在群体而非其个别成员身上、要求其作为或不作为的约束",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：obligation",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行直译；首见 collective-responsibility"
+        },
+        {
+          "key": "moral agent",
+          "translation": "道德行动者",
+          "definition": "能依道德理由行动并因此可被归责的行为主体",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：moral agency",
+          "anchor": "collective-responsibility",
+          "basis": "依 rules/03 正反误用手册 agent=行动者；首见 collective-responsibility"
+        },
+        {
+          "key": "collective entities",
+          "translation": "集体实体",
+          "definition": "由多个个体按一定结构构成、可承载属性与行动的总体",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：social ontology",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行直译（社会本体论）；首见 collective-responsibility"
+        },
+        {
+          "key": "group solidarity",
+          "translation": "群体团结",
+          "definition": "成员彼此把对方利益当作自身利益加以关切而形成的联结",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：solidarity",
+          "anchor": "collective-responsibility",
+          "basis": "承库内 solidarity=团结；首见 collective-responsibility"
+        }
+      ]
+    },
+    "cosmological-argument": {
+      "new_terms": [
+        {
+          "key": "logical necessity",
+          "translation": "逻辑必然性",
+          "definition": "在一切可能世界均成立、不依赖任何经验条件的模态属性",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：necessary being",
+          "anchor": "cosmological-argument",
+          "basis": "学界通行直译（模态形而上学，与偶然性对举）；首见 cosmological-argument（主文与 supplement 并见）"
+        },
+        {
+          "key": "causal principle",
+          "translation": "因果原则",
+          "definition": "凡开始存在之物皆有其存在原因的形而上学命题",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：principle of sufficient reason",
+          "anchor": "cosmological-argument",
+          "basis": "学界通行直译（宗教哲学／形而上学）；首见 cosmological-argument（主文与 supplement 并见）"
+        },
+        {
+          "key": "actual infinite",
+          "translation": "实无限",
+          "definition": "作为确定整体已然完成的无限集合或无限多成员",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：infinity",
+          "anchor": "cosmological-argument",
+          "basis": "数学哲学通行（与潜无限对举）；WebSearch 核证 2026-12-10（Why Believe 中文、辅仁 PDF“真实／实无限”）；首见 cosmological-argument"
+        },
+        {
+          "key": "potential infinite",
+          "translation": "潜无限",
+          "definition": "只能不断增长、永不作为一个整体完成的无限序列",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：infinite",
+          "anchor": "cosmological-argument",
+          "basis": "数学哲学通行（与实无限对举）；WebSearch 核证 2026-12-10（同上“潛無限大”）；首见 cosmological-argument"
+        },
+        {
+          "key": "successive addition",
+          "translation": "逐次添加",
+          "definition": "由一个接一个地增添单位而形成集合或序列的方式",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：infinite",
+          "anchor": "cosmological-argument",
+          "basis": "学界多译（逐次添加／递次增加）；WebSearch 核证 2026-12-10（Edgepedia 中文“逐次添加论证”；辅仁 PDF“遞增（successive addition）”）；首见 cosmological-argument"
+        },
+        {
+          "key": "brute fact",
+          "translation": "赤裸事实",
+          "definition": "既无原因亦无法则解释、只能径直接受其为真的实情",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：principle of sufficient reason",
+          "anchor": "cosmological-argument",
+          "basis": "多译择一（赤裸事实／无情性事实／蛮事实），取分析形而上学通行“赤裸事实”；WebSearch 核证 2026-12-10（揆机译评“brute fact 译赤裸事实”）；首见 cosmological-argument"
+        },
+        {
+          "key": "personal explanation",
+          "translation": "人格化解释",
+          "definition": "以理性行动者的意向性行动说明某事件何以发生的解释类型",
+          "subject_field": "形而上学与认识论.宗教哲学",
+          "relation": "关联：Causation",
+          "anchor": "cosmological-argument",
+          "basis": "多译（人格化解释／位格解释）；WebSearch 核证 2026-12-10（辅仁 PDF“人格化解釋”；Reasonable Faith 中文“位格解释”）；首见 cosmological-argument"
+        },
+        {
+          "key": "contingent facts",
+          "translation": "偶然事实",
+          "definition": "在现实世界为真、但本可不真的诸事态",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：contingency",
+          "anchor": "cosmological-argument",
+          "basis": "学界通行直译（模态形而上学）；首见 cosmological-argument（主文与 supplement 并见）"
+        }
+      ]
+    },
+    "causal-models": {
+      "new_terms": [
+        {
+          "key": "causal models",
+          "translation": "因果模型",
+          "definition": "用变量与函数关系刻画系统中因果结构的数学框架",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：Causation",
+          "anchor": "causal-models",
+          "basis": "学界通行直译（因果推断／科学哲学）；首见 causal-models；单数 causal model 同指，别名放行，causation-metaphysics 复用不重复入册"
+        },
+        {
+          "key": "causal graph",
+          "translation": "因果图",
+          "definition": "以带箭头的节点连线表示变量间直接因果作用的图形",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：directed acyclic graph",
+          "anchor": "causal-models",
+          "basis": "学界通行直译；首见 causal-models"
+        },
+        {
+          "key": "markov condition",
+          "translation": "马尔可夫条件",
+          "definition": "要求每个变量在给定其父节点后与其余非后代变量独立的概率约束",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：conditional independence",
+          "anchor": "causal-models",
+          "basis": "学界通行（因果马尔可夫条件／马尔可夫假设）；WebSearch 核证 2026-12-10（集智读书会“因果马尔可夫假设”）；首见 causal-models；候选池误标 person，按术语登记"
+        },
+        {
+          "key": "markov equivalence class",
+          "translation": "马尔可夫等价类",
+          "definition": "蕴含同一组条件独立关系的全部有向无环图所成的集合",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：independence",
+          "anchor": "causal-models",
+          "basis": "学界通行直译（因果发现）；首见 causal-models"
+        },
+        {
+          "key": "exogenous variables",
+          "translation": "外生变量",
+          "definition": "其取值由模型之外因素决定、不受模型内其他变量影响的变量",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "",
+          "anchor": "causal-models",
+          "basis": "计量与因果推断通行译名；首见 causal-models"
+        },
+        {
+          "key": "endogenous variables",
+          "translation": "内生变量",
+          "definition": "其取值由模型内其他变量共同决定的变量",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "",
+          "anchor": "causal-models",
+          "basis": "计量与因果推断通行译名；首见 causal-models"
+        },
+        {
+          "key": "minimality condition",
+          "translation": "极小性条件",
+          "definition": "要求不存在同样满足马尔可夫条件的真子图的约束",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：independence",
+          "anchor": "causal-models",
+          "basis": "多译（极小性／最小性）；WebSearch 核证 2026-12-10（李海峰“极小性假设”；《推断因果关系理论》“极小性（minimality）”）；首见 causal-models；候选池误标 person"
+        },
+        {
+          "key": "common cause",
+          "translation": "共同原因",
+          "definition": "使两个变量因同一上游因素而产生相关性的因果结构",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：Causation",
+          "anchor": "causal-models",
+          "basis": "学界通行直译（赖兴巴赫共同原因结构）；首见 causal-models"
+        },
+        {
+          "key": "latent common causes",
+          "translation": "潜在共同原因",
+          "definition": "未被纳入变量集合、以双箭头表示的上游共有因素",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：Causation",
+          "anchor": "causal-models",
+          "basis": "多译（潜在／隐藏共同原因）；WebSearch 核证 2026-12-10（AI Wiki“潜在的共同原因”；腾讯云“隐藏共同原因”）；首见 causal-models"
+        }
+      ]
+    },
+    "causation-metaphysics": {
+      "new_terms": [
+        {
+          "key": "early preemption",
+          "translation": "早期抢先",
+          "definition": "备选原因在结果发生前即被实际原因取代的因果情形",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：preemption",
+          "anchor": "causation-metaphysics",
+          "basis": "承库内 preemption=抢先，早期／晚期抢先为学界通行对举；WebSearch 核证 2026-12-10（爱思想吴小安“前期先发制人（Early Preemption）”）；首见 causation-metaphysics"
+        },
+        {
+          "key": "preemptive prevention",
+          "translation": "抢先性阻止",
+          "definition": "潜在阻止者被另一阻止者提前取代、致结果仍不发生的情形",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：preemption",
+          "anchor": "causation-metaphysics",
+          "basis": "preemption=抢先（库内）＋prevention=阻止（学界）组合定译；WebSearch 核证 2026-12-10（中研院“原因阻断（preemption）…阻止（prevention）”）；首见 causation-metaphysics"
+        },
+        {
+          "key": "neuron diagram",
+          "translation": "神经元图",
+          "definition": "以圆点与箭头模拟神经元兴奋和抑制、用以检验因果判断的示意图",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：preemption",
+          "anchor": "causation-metaphysics",
+          "basis": "学界通行（Lewis 神经元图）；WebSearch 核证 2026-12-10（知网《实际因果的形式化模型》“路易斯…神经元图”）；首见 causation-metaphysics"
+        },
+        {
+          "key": "token cause",
+          "translation": "殊例原因",
+          "definition": "特定时空中的单个事件或事实对另一单个结果的致成作用",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation",
+          "anchor": "causation-metaphysics",
+          "basis": "依 rules/03 正反误用手册 token=殊例；与类型因果对举；首见 causation-metaphysics"
+        },
+        {
+          "key": "token influence",
+          "translation": "殊例影响",
+          "definition": "某变量取值对另一变量取值在具体情形中所产生的差异",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation",
+          "anchor": "causation-metaphysics",
+          "basis": "依 rules/03 手册 token=殊例；首见 causation-metaphysics"
+        },
+        {
+          "key": "causal claim",
+          "translation": "因果主张",
+          "definition": "断定某项目致成另一项目的陈述",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation",
+          "anchor": "causation-metaphysics",
+          "basis": "学界通行直译；首见 causation-metaphysics"
+        },
+        {
+          "key": "causal differences",
+          "translation": "因果差异",
+          "definition": "同一结果在不同精细程度描述下所显现的原因之别",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation",
+          "anchor": "causation-metaphysics",
+          "basis": "学界通行直译（精细度与因果差异）；首见 causation-metaphysics"
+        },
+        {
+          "key": "variable values",
+          "translation": "变量取值",
+          "definition": "变量所取的具体状态，常被视为因果关系的两端",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：structural equation",
+          "anchor": "causation-metaphysics",
+          "basis": "学界通行（因果模型以变量取值为相关项）；WebSearch 核证 2026-12-10（北大《实际因果的公理化》“变量及其取值”）；首见 causation-metaphysics"
+        },
+        {
+          "key": "circle-headed line",
+          "translation": "圆头箭头线",
+          "definition": "神经元图中表示抑制性联结、使下游不再兴奋的记号",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "",
+          "anchor": "causation-metaphysics.figdesc",
+          "basis": "依学界描述“带圆形箭头的边”（抑制性联结）定译；WebSearch 核证 2026-12-10（新浪《实际因果的反事实定义》）；首见 causation-metaphysics.figdesc"
+        }
+      ]
+    },
+    "computational-linguistics": {
+      "new_terms": [
+        {
+          "key": "computational linguistics",
+          "translation": "计算语言学",
+          "definition": "以计算模型处理与生成自然语言的学科",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：natural language",
+          "anchor": "computational-linguistics",
+          "basis": "学科通行译名；首见 computational-linguistics；候选池误标 person"
+        },
+        {
+          "key": "phrase structure",
+          "translation": "短语结构",
+          "definition": "句子由层层嵌套的短语按句法规则组合而成的组织方式",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：grammar",
+          "anchor": "computational-linguistics",
+          "basis": "语言学通行译名；首见 computational-linguistics；候选池误标 person"
+        },
+        {
+          "key": "semantic representation",
+          "translation": "语义表示",
+          "definition": "把语句意义编码为可供机器推理的形式结构",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：Semantics",
+          "anchor": "computational-linguistics",
+          "basis": "NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“结构化的语义表示”）；首见 computational-linguistics"
+        },
+        {
+          "key": "question answering",
+          "translation": "问答",
+          "definition": "系统依据所存知识直接回应自然语言提问的任务",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：knowledge representation",
+          "anchor": "computational-linguistics",
+          "basis": "NLP 通行译名（问答系统）；首见 computational-linguistics"
+        },
+        {
+          "key": "speech recognition",
+          "translation": "语音识别",
+          "definition": "把连续语音信号转写为文字序列的技术",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "",
+          "anchor": "computational-linguistics",
+          "basis": "NLP 通行译名；首见 computational-linguistics"
+        },
+        {
+          "key": "thematic roles",
+          "translation": "题元角色",
+          "definition": "谓词所指事件中参与者所承担的施事、受事等功能身份",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：Semantics",
+          "anchor": "computational-linguistics",
+          "basis": "多译（题元角色／语义角色／论旨角色），取题元角色；WebSearch 核证 2026-12-10（网易伏羲“题元理论”；CKIP 报告 thematic roles）；首见 computational-linguistics"
+        },
+        {
+          "key": "sense disambiguation",
+          "translation": "词义消歧",
+          "definition": "依据上下文确定多义词在具体用例中所取义项的任务",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：Semantics",
+          "anchor": "computational-linguistics",
+          "basis": "NLP 通行译名；首见 computational-linguistics"
+        },
+        {
+          "key": "POS tagging",
+          "translation": "词性标注",
+          "definition": "为文本中每个词赋予其语法类别标签的处理",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：grammar",
+          "anchor": "computational-linguistics",
+          "basis": "NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“与词性标注联合训练”）；首见 computational-linguistics"
+        },
+        {
+          "key": "sequence labeling",
+          "translation": "序列标注",
+          "definition": "对输入序列逐单元赋予类别标签的建模任务",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "",
+          "anchor": "computational-linguistics",
+          "basis": "NLP 通行译名；WebSearch 核证 2026-12-10（同上“视为序列标注”）；首见 computational-linguistics"
+        },
+        {
+          "key": "dialogue systems",
+          "translation": "对话系统",
+          "definition": "与人以自然语言多轮交互、维持会话目标的程序",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：natural language",
+          "anchor": "computational-linguistics",
+          "basis": "NLP 通行译名；首见 computational-linguistics"
+        }
+      ]
+    }
+  },
+  "gates": {
+    "check terms": 0,
+    "check term-concepts --strict": 0,
+    "termbase render --check": 0,
+    "termbase check --idempotent": 0,
+    "termbase check-md": 0,
+    "termbase relations --all": 0,
+    "termbase coverage": 0
+  },
+  "outputs": [
+    "results/az/c/slices/sq4/adjudication-sq4.tsv",
+    "results/az/c/slices/sq4/concepts-sq4.tsv",
+    "results/az/c/slices/sq4/findings-sq4.md",
+    "results/az/c/writeplan-2026-12-10.tsv"
+  ],
+  "note": "new_terms 为实际写入 TBX 的条目；rejected 为写库前按当前 TBX 键剔除的过期池态／跨片重复。"
+}

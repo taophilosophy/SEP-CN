@@ -15,13 +15,13 @@ category-mistakes	范畴错误 Category Mistakes (Ofra Magidor)	16553	2040	0	0	0
 category-theory	范畴论 Category Theory (Jean-Pierre Marquis)	15088	1979	0	0	0	待执行	results/az/c/candidates-summary.tsv
 catharine-macaulay	凯瑟琳·麦考利 Catharine Macaulay (Karen Green)	12086	1462	0	0	0	待执行	results/az/c/candidates-summary.tsv
 causal-explanation-science	科学解释的因果方法 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)	14171	1941	0	0	0	待执行	results/az/c/candidates-summary.tsv
-causal-models	因果模型 Causal Models (Christopher Hitchcock)	19178	2120	0	0	0	待补	results/az/c/candidates-summary.tsv
+causal-models	因果模型 Causal Models (Christopher Hitchcock)	19178	2120	9	0	0	待补	results/az/c/candidates-summary.tsv; results/az/c/slices/sq4/adjudication-sq4.tsv
 causation-backwards	逆向因果关系 Backward Causation (Jan Faye)	16606	1991	0	0	0	待执行	results/az/c/candidates-summary.tsv
 causation-counterfactual	因果反事实理论 Counterfactual Theories of Causation (Peter Menzies、Helen Beebee)	17022	2226	0	0	0	待执行	results/az/c/candidates-summary.tsv
 causation-law	法律中的因果关系 Causation in the Law (Michael Moore)	16830	2570	0	0	0	待执行	results/az/c/candidates-summary.tsv
 causation-mani	因果关系与可操纵性 Causation and Manipulability (James Woodward)	16597	2054	0	0	0	待执行	results/az/c/candidates-summary.tsv
 causation-medieval	中世纪的因果理论 Medieval Theories of Causation (Graham White)	6441	798	0	0	0	待执行	results/az/c/candidates-summary.tsv
-causation-metaphysics	形而上学中的因果关系 The Metaphysics of Causation (J. Dmitri Gallow)	17578	1639	0	0	0	待补	results/az/c/candidates-summary.tsv
+causation-metaphysics	形而上学中的因果关系 The Metaphysics of Causation (J. Dmitri Gallow)	17578	1639	9	0	0	待补	results/az/c/candidates-summary.tsv; results/az/c/slices/sq4/adjudication-sq4.tsv
 causation-physics	物理学中的因果关系 Causation in Physics (Mathias Frisch、Thomas Blanchard)	15617	2814	0	0	0	待执行	results/az/c/candidates-summary.tsv
 causation-probabilistic	概率因果关系 Probabilistic Causation (Christopher Hitchcock)	15744	1656	0	0	0	待执行	results/az/c/candidates-summary.tsv
 causation-regularity	因果的规律性和推理理论 Regularity and Inferential Theories of Causation (Holger Andreas、Mario Guenther)	16396	1744	0	0	0	待执行	results/az/c/candidates-summary.tsv
@@ -70,7 +70,7 @@ cognitive-disability	认知障碍与道德地位 Cognitive Disability and Moral 
 cognitive-science	认知科学 Cognitive Science (Paul Thagard)	6544	1150	0	0	0	待执行	results/az/c/candidates-summary.tsv
 cohen	赫尔曼·科恩 Hermann Cohen (Scott Edgar)	14616	2275	0	0	0	待执行	results/az/c/candidates-summary.tsv
 collective-intentionality	集体意向性 Collective Intentionality (David P. Schweikard、Hans Bernhard Schmid)	15061	2133	0	0	0	待执行	results/az/c/candidates-summary.tsv
-collective-responsibility	集体责任 Collective Responsibility (Marion Smiley)	22772	2695	0	0	0	待补	results/az/c/candidates-summary.tsv
+collective-responsibility	集体责任 Collective Responsibility (Marion Smiley)	22772	2695	9	0	0	待补	results/az/c/candidates-summary.tsv; results/az/c/slices/sq4/adjudication-sq4.tsv
 collingwood-aesthetics	罗宾·乔治·柯林武德的美学 Collingwood’s Aesthetics (Gary Kemp)	8473	1063	0	0	0	待执行	results/az/c/candidates-summary.tsv
 collingwood	罗宾·乔治·柯林武德 Robin George Collingwood (Giuseppina D’Oro、James Connelly)	19004	1962	0	0	0	待执行	results/az/c/candidates-summary.tsv
 collins	安东尼·柯林斯 Anthony Collins (William Uzgalis)	24195	2618	0	0	0	待执行	results/az/c/candidates-summary.tsv
@@ -85,9 +85,9 @@ comparphil-chiwes	比较哲学：中西哲学 Comparative Philosophy: Chinese an
 compatibilism	相容论 Compatibilism (Michael McKenna、D. Justin Coates)	15777	4382	18	0	0	部分	results/az/c/adjudication-b12.tsv; tasks/manifests/2026-12-10-azc-b12.json; results/az/c/slices/sq1/adjudication-sq1.tsv
 compositionality	组合性 Compositionality (Bryan Pickel、Zoltán Gendler Szabó)	19646	1922	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computability	可计算性与复杂度 Computability and Complexity (Neil Immerman)	8031	1049	0	0	0	待执行	results/az/c/candidates-summary.tsv
-computation-physicalsystems	物理系统中的计算 Computation in Physical Systems (Gualtiero Piccinini)	18817	2936	0	0	0	待补	results/az/c/candidates-summary.tsv
+computation-physicalsystems	物理系统中的计算 Computation in Physical Systems (Gualtiero Piccinini)	18817	2936	9	0	0	待补	results/az/c/candidates-summary.tsv; results/az/c/slices/sq4/adjudication-sq4.tsv
 computational-complexity	计算复杂性理论 Computational Complexity Theory (Walter Dean)	36284	3609	0	0	0	待执行	results/az/c/candidates-summary.tsv
-computational-linguistics	计算语言学 Computational Linguistics (Lenhart Schubert)	46589	11289	0	0	0	部分	results/az/c/candidates-summary.tsv
+computational-linguistics	计算语言学 Computational Linguistics (Lenhart Schubert)	46589	11289	10	0	0	部分	results/az/c/candidates-summary.tsv; results/az/c/slices/sq4/adjudication-sq4.tsv
 computational-mind	心灵计算理论 The Computational Theory of Mind (Michael Rescorla)	21888	5499	25	0	0	部分	results/az/c/adjudication-b19.tsv; results/az/c/adjudication-b20.tsv; tasks/manifests/2026-12-10-azc-b20.json; results/az/c/slices/sq2/adjudication-sq2.tsv
 computational-philosophy	计算哲学 Computational Philosophy (Patrick Grim、Daniel Singer)	24542	3827	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computer-science	计算机科学哲学 The Philosophy of Computer Science (Nicola Angius、Giuseppe Primiero、Raymond Turner)	21399	3345	0	0	0	待执行	results/az/c/candidates-summary.tsv
@@ -147,7 +147,7 @@ conway	安妮·康威 Lady Anne Conway (Sarah Hutton)	4211	600	0	0	0	待执行	r
 copernicus	尼古拉·哥白尼 Nicolaus Copernicus (Sheila Rabin)	8983	1138	0	0	0	待执行	results/az/c/candidates-summary.tsv
 cordemoy	热罗·德·科尔德穆瓦 Géraud de Cordemoy (Fred Ablondi)	5150	616	0	0	0	待执行	results/az/c/candidates-summary.tsv
 corruption	腐败 Corruption (Seumas Miller)	15959	2636	0	0	0	待执行	results/az/c/candidates-summary.tsv
-cosmological-argument	宇宙论论证 Cosmological Argument (Bruce Reichenbach)	28170	3691	0	0	0	待补	results/az/c/candidates-summary.tsv
+cosmological-argument	宇宙论论证 Cosmological Argument (Bruce Reichenbach)	28170	3691	8	0	0	待补	results/az/c/candidates-summary.tsv; results/az/c/slices/sq4/adjudication-sq4.tsv
 cosmology-30s	宇宙学：20 世纪 30 年代和 40 年代的方法论辩论 Cosmology: Methodological Debates in the 1930s and 1940s (George Gale)	10279	1807	0	0	0	待执行	results/az/c/candidates-summary.tsv
 cosmology-theology	宇宙学与神学 Cosmology and Theology (Hans Halvorson、Helge Kragh)	11698	2089	0	0	0	待执行	results/az/c/candidates-summary.tsv
 cosmology	宇宙学哲学 Philosophy of Cosmology (Christopher Smeenk、George Ellis)	20266	3272	0	0	0	待执行	results/az/c/candidates-summary.tsv

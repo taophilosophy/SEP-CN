@@ -1,0 +1,157 @@
+[
+  {
+    "wave": "I-c",
+    "slice": "slice-4",
+    "slug": "computation-physicalsystems",
+    "new_terms": [
+      "physical computation",
+      "computational states",
+      "concrete computation",
+      "mechanistic account",
+      "semantic account",
+      "unlimited pancomputationalism",
+      "limited pancomputationalism",
+      "ontic pancomputationalism",
+      "analog computation"
+    ],
+    "merges": [],
+    "basis": "9 条注册（5 条 A_direct、4 条 B_check 已留检索来源与日期）；1 条 mapping account 待回源（exit=verify）；3 条片段驳回；computational description 已在库（首见 computational-mind）不重复入册，physical CTT 为既有键 physical Church-Turing thesis 缩写别名",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/counts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/findings-sq4.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": "slice-4",
+    "slug": "collective-responsibility",
+    "new_terms": [
+      "collective moral responsibility",
+      "moral blameworthiness",
+      "forward-looking responsibility",
+      "remedial responsibility",
+      "causal responsibility",
+      "collective obligation",
+      "moral agent",
+      "collective entities",
+      "group solidarity"
+    ],
+    "merges": [],
+    "basis": "9 条注册（7 A_direct、2 B_check）；group intentions 多译待回源（exit=verify）；3 条截断／行文片段驳回；collective responsibility 与 moral responsibility 已在库，仅作上位复用",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/counts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/findings-sq4.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": "slice-4",
+    "slug": "cosmological-argument",
+    "new_terms": [
+      "causal principle",
+      "actual infinite",
+      "potential infinite",
+      "successive addition",
+      "brute fact",
+      "personal explanation",
+      "contingent facts",
+      "logical necessity"
+    ],
+    "merges": [],
+    "basis": "8 条注册（5 A_direct、3 B_check）；absolute explanation／complete explanation 待回源（exit=verify）；3 条片段驳回；kalām（凯拉姆）已在库、本片按复用撤回；principle of sufficient reason、necessary being 已在库，作上位引用",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/counts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/findings-sq4.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": "slice-4",
+    "slug": "causal-models",
+    "new_terms": [
+      "causal models",
+      "causal graph",
+      "markov condition",
+      "markov equivalence class",
+      "exogenous variables",
+      "endogenous variables",
+      "minimality condition",
+      "common cause",
+      "latent common causes"
+    ],
+    "merges": [],
+    "basis": "9 条注册（6 A_direct、3 B_check）；structural counterfactuals 待回源（exit=verify）；3 条示例／图表片段驳回；本件为因果域主册，causation-metaphysics 的同形键只记复用",    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/counts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/findings-sq4.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": "slice-4",
+    "slug": "causation-metaphysics",
+    "new_terms": [
+      "early preemption",
+      "preemptive prevention",
+      "neuron diagram",
+      "token cause",
+      "token influence",
+      "causal claim",
+      "causal differences",
+      "variable values",
+      "circle-headed line"
+    ],
+    "merges": [],
+    "basis": "9 条注册（4 A_direct、5 B_check）；causal relata 待回源（exit=verify）；2 条行文片段驳回、1 条图例用语暂挂；causal model／causal models 复用 causal-models 已册行，不重复入册",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/counts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/findings-sq4.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": "slice-4",
+    "slug": "computational-linguistics",
+    "new_terms": [
+      "computational linguistics",
+      "phrase structure",
+      "semantic representation",
+      "question answering",
+      "speech recognition",
+      "thematic roles",
+      "sense disambiguation",
+      "POS tagging",
+      "sequence labeling",
+      "dialogue systems"
+    ],
+    "merges": [],
+    "basis": "10 条注册（9 A_direct、1 B_check），达 cap；2 条例句与 1 条政治实体名驳回／暂挂；neural network 已在库（首见 computational-mind）不重复入册",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/counts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq4/findings-sq4.md"
+    ]
+  }
+]

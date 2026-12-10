@@ -249,9 +249,10 @@
     "conscious awareness",
     "multiple drafts",
     "phenomenal structure",
+    "(本批明细见 writeplan-2026-12-10.tsv)",
     "(本批明细见 writeplan-2026-12-10.tsv)"
   ],
-  "concept_rows": 316,
+  "concept_rows": 370,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -545,7 +546,7 @@
     "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
     "adjudication": "results/az/c/adjudication-b21.tsv"
   },
-  "registered_total": 316,
+  "registered_total": 370,
   "sq_batches": {
     "sq1": {
       "slugs": [

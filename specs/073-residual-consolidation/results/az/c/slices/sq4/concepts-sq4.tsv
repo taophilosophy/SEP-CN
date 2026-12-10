@@ -1,0 +1,55 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+physical computation	由具体物理系统的部件及其组织所实现、可由计算描述刻画的过程	科学、逻辑与数学.计算与信息哲学	上位:computation	D1	computation-physicalsystems
+computational states	计算描述为系统设定、系统在运算进程中依次占据的离散取值	科学、逻辑与数学.计算与信息哲学	关联:computational description	D1	computation-physicalsystems
+concrete computation	由特定时空中的物理系统实际执行的计算过程	科学、逻辑与数学.计算与信息哲学	关联:computation	D1	computation-physicalsystems
+mechanistic account	以功能机制的组织与部件功能说明系统何以具备计算能力的学说	科学、逻辑与数学.计算与信息哲学	关联:mechanism	D1	computation-physicalsystems
+semantic account	要求被实现的状态必须具有表征内容才算作计算的学说	科学、逻辑与数学.计算与信息哲学	关联:computational description	D2	computation-physicalsystems
+unlimited pancomputationalism	主张每个物理系统都执行一切计算、或至少大量互不等价计算的立场	科学、逻辑与数学.计算与信息哲学	上位:pancomputationalism	D1	computation-physicalsystems
+limited pancomputationalism	主张每个物理系统至少执行某些计算、但并非执行一切计算的立场	科学、逻辑与数学.计算与信息哲学	上位:pancomputationalism	D1	computation-physicalsystems
+ontic pancomputationalism	认为宇宙在最基本层次上本身即为计算装置的物理学主张	科学、逻辑与数学.计算与信息哲学	上位:pancomputationalism	D1	computation-physicalsystems
+analog computation	以连续取值的物理量直接表示并变换数值的计算方式	科学、逻辑与数学.计算与信息哲学	上位:computation	D1	computation-physicalsystems
+collective moral responsibility	以群体为归属单位、依道德标准加以评价并追究的责任	价值理论.规范伦理学	上位:collective responsibility	D1	collective-responsibility
+moral blameworthiness	行为者因其行为或疏忽而合乎情理地应受谴责的属性	价值理论.规范伦理学	关联:blameworthiness	D1	collective-responsibility
+forward-looking responsibility	朝向未来、着眼于补救损害与预防其再发生的责任形态	价值理论.规范伦理学	关联:collective responsibility	D1	collective-responsibility
+remedial responsibility	以消除已发生损害并防止其重演为内容的应答性义务	价值理论.规范伦理学	关联:responsibility	D1	collective-responsibility
+causal responsibility	因自身行为或事态在因果上促成了某结果而承担的归属	价值理论.规范伦理学	关联:causality	D1	collective-responsibility
+collective obligation	落在群体而非其个别成员身上、要求其作为或不作为的约束	价值理论.规范伦理学	关联:obligation	D1	collective-responsibility
+moral agent	能依道德理由行动并因此可被归责的行为主体	价值理论.规范伦理学	关联:moral agency	D1	collective-responsibility
+collective entities	由多个个体按一定结构构成、可承载属性与行动的总体	形而上学与认识论.形而上学	关联:social ontology	D1	collective-responsibility
+group solidarity	成员彼此把对方利益当作自身利益加以关切而形成的联结	价值理论.政治与社会哲学	关联:solidarity	D1	collective-responsibility
+logical necessity	在一切可能世界均成立、不依赖任何经验条件的模态属性	形而上学与认识论.形而上学	关联:necessary being	D1	cosmological-argument
+causal principle	凡开始存在之物皆有其存在原因的形而上学命题	形而上学与认识论.形而上学	上位:principle of sufficient reason	D1	cosmological-argument
+actual infinite	作为确定整体已然完成的无限集合或无限多成员	形而上学与认识论.形而上学	关联:infinity	D1	cosmological-argument
+potential infinite	只能不断增长、永不作为一个整体完成的无限序列	形而上学与认识论.形而上学	关联:infinite	D1	cosmological-argument
+successive addition	由一个接一个地增添单位而形成集合或序列的方式	形而上学与认识论.形而上学	关联:infinite	D1	cosmological-argument
+brute fact	既无原因亦无法则解释、只能径直接受其为真的实情	形而上学与认识论.形而上学	关联:principle of sufficient reason	D1	cosmological-argument
+personal explanation	以理性行动者的意向性行动说明某事件何以发生的解释类型	形而上学与认识论.宗教哲学	关联:Causation	D1	cosmological-argument
+contingent facts	在现实世界为真、但本可不真的诸事态	形而上学与认识论.形而上学	关联:contingency	D1	cosmological-argument
+causal models	用变量与函数关系刻画系统中因果结构的数学框架	科学、逻辑与数学.一般科学哲学	关联:Causation	D1	causal-models
+causal graph	以带箭头的节点连线表示变量间直接因果作用的图形	科学、逻辑与数学.一般科学哲学	关联:directed acyclic graph	D1	causal-models
+markov condition	要求每个变量在给定其父节点后与其余非后代变量独立的概率约束	科学、逻辑与数学.一般科学哲学	关联:conditional independence	D1	causal-models
+markov equivalence class	蕴含同一组条件独立关系的全部有向无环图所成的集合	科学、逻辑与数学.一般科学哲学	关联:independence	D1	causal-models
+exogenous variables	其取值由模型之外因素决定、不受模型内其他变量影响的变量	科学、逻辑与数学.一般科学哲学		D1	causal-models
+endogenous variables	其取值由模型内其他变量共同决定的变量	科学、逻辑与数学.一般科学哲学		D1	causal-models
+minimality condition	要求不存在同样满足马尔可夫条件的真子图的约束	科学、逻辑与数学.一般科学哲学	关联:independence	D1	causal-models
+common cause	使两个变量因同一上游因素而产生相关性的因果结构	科学、逻辑与数学.一般科学哲学	关联:Causation	D1	causal-models
+latent common causes	未被纳入变量集合、以双箭头表示的上游共有因素	科学、逻辑与数学.一般科学哲学	关联:Causation	D1	causal-models
+early preemption	备选原因在结果发生前即被实际原因取代的因果情形	形而上学与认识论.形而上学	上位:preemption	D1	causation-metaphysics
+preemptive prevention	潜在阻止者被另一阻止者提前取代、致结果仍不发生的情形	形而上学与认识论.形而上学	关联:preemption	D1	causation-metaphysics
+neuron diagram	以圆点与箭头模拟神经元兴奋和抑制、用以检验因果判断的示意图	形而上学与认识论.形而上学	关联:preemption	D1	causation-metaphysics
+token cause	特定时空中的单个事件或事实对另一单个结果的致成作用	形而上学与认识论.形而上学	关联:Causation	D1	causation-metaphysics
+token influence	某变量取值对另一变量取值在具体情形中所产生的差异	形而上学与认识论.形而上学	关联:Causation	D1	causation-metaphysics
+causal claim	断定某项目致成另一项目的陈述	形而上学与认识论.形而上学	关联:Causation	D1	causation-metaphysics
+causal differences	同一结果在不同精细程度描述下所显现的原因之别	形而上学与认识论.形而上学	关联:Causation	D2	causation-metaphysics
+variable values	变量所取的具体状态，常被视为因果关系的两端	形而上学与认识论.形而上学	关联:structural equation	D2	causation-metaphysics
+circle-headed line	神经元图中表示抑制性联结、使下游不再兴奋的记号	形而上学与认识论.形而上学		D2	causation-metaphysics.figdesc
+computational linguistics	以计算模型处理与生成自然语言的学科	科学、逻辑与数学.计算与信息哲学	关联:natural language	D1	computational-linguistics
+phrase structure	句子由层层嵌套的短语按句法规则组合而成的组织方式	科学、逻辑与数学.认知科学哲学	关联:grammar	D1	computational-linguistics
+semantic representation	把语句意义编码为可供机器推理的形式结构	科学、逻辑与数学.认知科学哲学	关联:Semantics	D1	computational-linguistics
+question answering	系统依据所存知识直接回应自然语言提问的任务	科学、逻辑与数学.计算与信息哲学	关联:knowledge representation	D1	computational-linguistics
+speech recognition	把连续语音信号转写为文字序列的技术	科学、逻辑与数学.计算与信息哲学		D1	computational-linguistics
+thematic roles	谓词所指事件中参与者所承担的施事、受事等功能身份	科学、逻辑与数学.认知科学哲学	关联:Semantics	D1	computational-linguistics
+sense disambiguation	依据上下文确定多义词在具体用例中所取义项的任务	科学、逻辑与数学.计算与信息哲学	关联:Semantics	D1	computational-linguistics
+POS tagging	为文本中每个词赋予其语法类别标签的处理	科学、逻辑与数学.计算与信息哲学	关联:grammar	D1	computational-linguistics
+sequence labeling	对输入序列逐单元赋予类别标签的建模任务	科学、逻辑与数学.计算与信息哲学		D1	computational-linguistics
+dialogue systems	与人以自然语言多轮交互、维持会话目标的程序	科学、逻辑与数学.计算与信息哲学	关联:natural language	D1	computational-linguistics

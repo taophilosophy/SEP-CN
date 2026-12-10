@@ -1,0 +1,79 @@
+slug	key	type	freq	grade	translation	basis	exit
+computation-physicalsystems	physical computation	phrase	13	A_direct	物理计算	学界通行直译（计算与信息哲学）；首见 computation-physicalsystems	registered
+computation-physicalsystems	computational states	phrase	26	A_direct	计算状态	学界通行直译（计算与信息哲学）；首见 computation-physicalsystems；单数 computational state 同指，别名放行	registered
+computation-physicalsystems	concrete computation	phrase	14	A_direct	具体计算	与抽象计算对举的学界通行直译（计算哲学）；首见 computation-physicalsystems	registered
+computation-physicalsystems	mechanistic account	phrase	11	B_check	机制论解释	学界多译（机制论／机械论），取机制论以与库内 mechanism=机械论 区分；WebSearch 核证 2026-12-10（《机器意识的计算实现及其约束》机制论计算实现理论）；首见 computation-physicalsystems	registered
+computation-physicalsystems	semantic account	phrase	21	B_check	语义论解释	学界多译（语义论／语义解释）；WebSearch 核证 2026-12-10（李建会《计算主义：一种新的世界观》相关文章“计算的语义解释”）；首见 computation-physicalsystems	registered
+computation-physicalsystems	unlimited pancomputationalism	italic	26	B_check	无限制泛计算论	承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（李建会；Müller《Pancomputationalism: Theory or Metaphor?》评述）；首见 computation-physicalsystems	registered
+computation-physicalsystems	limited pancomputationalism	italic	12	B_check	有限泛计算论	承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（同上，词条 3.1 节强弱版本对举）；首见 computation-physicalsystems	registered
+computation-physicalsystems	ontic pancomputationalism	italic	13	B_check	本体论泛计算论	ontic=本体论＋泛计算论构词；WebSearch 核证 2026-12-10（同上，祖泽／弗雷德金“宇宙即计算机”）；首见 computation-physicalsystems	registered
+computation-physicalsystems	analog computation	phrase	9	A_direct	模拟计算	学界通行直译（与数字计算对举）；首见 computation-physicalsystems	registered
+computation-physicalsystems	mapping account	phrase	13	B_check	映射论解释	多译择一（映射论解释／映射解释），与机制论、语义论并列，无直接对口中译，待回源；首见 computation-physicalsystems	verify
+computation-physicalsystems	modest physical	person	37	C_deferred		截断片段（原形 Modest Physical CTT），非独立术语，完整形式另批登记；首见 computation-physicalsystems	reject_trunc
+computation-physicalsystems	bold physical	person	36	C_deferred		截断片段（原形 Bold Physical CTT），非独立术语；首见 computation-physicalsystems	reject_trunc
+computation-physicalsystems	every physical	phrase	15	C_deferred		泛称片段（every physical system 截断），非术语；首见 computation-physicalsystems	reject_fragment
+collective-responsibility	collective moral responsibility	phrase	32	A_direct	集体道德责任	承库内 collective responsibility=集体责任 与 moral responsibility=道德责任 合成；首见 collective-responsibility	registered
+collective-responsibility	moral blameworthiness	phrase	40	A_direct	道德应受责备性	承库内 blameworthiness=应受责备性；学界通行；首见 collective-responsibility	registered
+collective-responsibility	forward-looking responsibility	phrase	16	B_check	前瞻性责任	学界通行（约纳斯责任伦理，与回溯性责任对举）；WebSearch 核证 2026-12-10（中国社会科学网／光明日报“前瞻性责任”）；首见 collective-responsibility	registered
+collective-responsibility	remedial responsibility	italic	18	A_direct	补救责任	学界通行直译（责任伦理，remedy=补救）；首见 collective-responsibility；词条内与前瞻性责任互训，仍保留独立行	registered
+collective-responsibility	causal responsibility	italic	12	A_direct	因果责任	学界通行直译（与道德责任对举）；首见 collective-responsibility	registered
+collective-responsibility	collective obligation	italic	10	A_direct	集体义务	学界通行直译；首见 collective-responsibility	registered
+collective-responsibility	moral agent	phrase	15	A_direct	道德行动者	依 rules/03 正反误用手册 agent=行动者；首见 collective-responsibility	registered
+collective-responsibility	collective entities	phrase	11	A_direct	集体实体	学界通行直译（社会本体论）；首见 collective-responsibility	registered
+collective-responsibility	group solidarity	phrase	7	A_direct	群体团结	承库内 solidarity=团结；首见 collective-responsibility	registered
+collective-responsibility	group intentions	phrase	20	B_check	群体意向	多译（群体意向／群体意图／集体意图），无直接对口凭证，待回源；首见 collective-responsibility	verify
+collective-responsibility	looking collective	phrase	37	C_deferred		截断片段（forward-looking collective responsibility 去头），非独立术语；首见 collective-responsibility	reject_trunc
+collective-responsibility	interestingly enough	phrase	10	C_deferred		行文虚词搭配，非术语；首见 collective-responsibility	reject_fragment
+collective-responsibility	now writing	phrase	8	C_deferred		行文片段，非术语；首见 collective-responsibility	reject_fragment
+cosmological-argument	logical necessity	phrase	5	A_direct	逻辑必然性	学界通行直译（模态形而上学，与偶然性对举）；首见 cosmological-argument（主文与 supplement 并见）	registered
+cosmological-argument	causal principle	phrase	36	A_direct	因果原则	学界通行直译（宗教哲学／形而上学）；首见 cosmological-argument（主文与 supplement 并见）	registered
+cosmological-argument	actual infinite	phrase	23	A_direct	实无限	数学哲学通行（与潜无限对举）；WebSearch 核证 2026-12-10（Why Believe 中文、辅仁 PDF“真实／实无限”）；首见 cosmological-argument	registered
+cosmological-argument	potential infinite	phrase	8	A_direct	潜无限	数学哲学通行（与实无限对举）；WebSearch 核证 2026-12-10（同上“潛無限大”）；首见 cosmological-argument	registered
+cosmological-argument	successive addition	phrase	8	B_check	逐次添加	学界多译（逐次添加／递次增加）；WebSearch 核证 2026-12-10（Edgepedia 中文“逐次添加论证”；辅仁 PDF“遞增（successive addition）”）；首见 cosmological-argument	registered
+cosmological-argument	brute fact	phrase	12	B_check	赤裸事实	多译择一（赤裸事实／无情性事实／蛮事实），取分析形而上学通行“赤裸事实”；WebSearch 核证 2026-12-10（揆机译评“brute fact 译赤裸事实”）；首见 cosmological-argument	registered
+cosmological-argument	personal explanation	italic	12	B_check	人格化解释	多译（人格化解释／位格解释）；WebSearch 核证 2026-12-10（辅仁 PDF“人格化解釋”；Reasonable Faith 中文“位格解释”）；首见 cosmological-argument	registered
+cosmological-argument	contingent facts	phrase	10	A_direct	偶然事实	学界通行直译（模态形而上学）；首见 cosmological-argument（主文与 supplement 并见）	registered
+cosmological-argument	absolute explanation	phrase	13	B_check	绝对解释	多译择一，无直接对口中译，待回源；首见 cosmological-argument.argument-strong	verify
+cosmological-argument	complete explanation	phrase	15	B_check	完备解释	多译择一（完备解释／完整解释），无直接对口中译，待回源；首见 cosmological-argument	verify
+cosmological-argument	big conjunctive	person	8	C_deferred		截断片段（Big Conjunctive Contingent Fact），非独立术语；首见 cosmological-argument	reject_trunc
+cosmological-argument	strong principle	person	7	C_deferred		截断片段（Strong Principle of Sufficient Reason），非独立术语；首见 cosmological-argument	reject_trunc
+cosmological-argument	indefinitely extendible	quoted	8	C_deferred		引文片段，非术语；首见 cosmological-argument	reject_fragment
+causal-models	causal models	phrase	24	A_direct	因果模型	学界通行直译（因果推断／科学哲学）；首见 causal-models；单数 causal model 同指，别名放行，causation-metaphysics 复用不重复入册	registered
+causal-models	causal graph	phrase	5	A_direct	因果图	学界通行直译；首见 causal-models	registered
+causal-models	markov condition	phrase	9	A_direct	马尔可夫条件	学界通行（因果马尔可夫条件／马尔可夫假设）；WebSearch 核证 2026-12-10（集智读书会“因果马尔可夫假设”）；首见 causal-models；候选池误标 person，按术语登记	registered
+causal-models	markov equivalence class	italic	11	A_direct	马尔可夫等价类	学界通行直译（因果发现）；首见 causal-models	registered
+causal-models	exogenous variables	phrase	11	A_direct	外生变量	计量与因果推断通行译名；首见 causal-models	registered
+causal-models	endogenous variables	phrase	6	A_direct	内生变量	计量与因果推断通行译名；首见 causal-models	registered
+causal-models	minimality condition	phrase	14	B_check	极小性条件	多译（极小性／最小性）；WebSearch 核证 2026-12-10（李海峰“极小性假设”；《推断因果关系理论》“极小性（minimality）”）；首见 causal-models；候选池误标 person	registered
+causal-models	common cause	phrase	13	A_direct	共同原因	学界通行直译（赖兴巴赫共同原因结构）；首见 causal-models	registered
+causal-models	latent common causes	phrase	12	B_check	潜在共同原因	多译（潜在／隐藏共同原因）；WebSearch 核证 2026-12-10（AI Wiki“潜在的共同原因”；腾讯云“隐藏共同原因”）；首见 causal-models	registered
+causal-models	structural counterfactuals	phrase	10	B_check	结构反事实	多译择一（结构反事实／结构式反事实），无直接对口中译，待回源；首见 causal-models	verify
+causal-models	gas level	italic	57	C_deferred		词条示例变量名（烤架例），非通用术语；首见 causal-models	reject_fragment
+causal-models	figure	italic	10	C_deferred		图表指称，非术语；首见 causal-models	reject_fragment
+causal-models	developed lung	foreign	9	C_deferred		截断片段（developed lung cancer），非独立术语；首见 causal-models	reject_trunc
+causation-metaphysics	early preemption	phrase	18	B_check	早期抢先	承库内 preemption=抢先，早期／晚期抢先为学界通行对举；WebSearch 核证 2026-12-10（爱思想吴小安“前期先发制人（Early Preemption）”）；首见 causation-metaphysics	registered
+causation-metaphysics	preemptive prevention	phrase	11	B_check	抢先性阻止	preemption=抢先（库内）＋prevention=阻止（学界）组合定译；WebSearch 核证 2026-12-10（中研院“原因阻断（preemption）…阻止（prevention）”）；首见 causation-metaphysics	registered
+causation-metaphysics	neuron diagram	phrase	26	B_check	神经元图	学界通行（Lewis 神经元图）；WebSearch 核证 2026-12-10（知网《实际因果的形式化模型》“路易斯…神经元图”）；首见 causation-metaphysics	registered
+causation-metaphysics	token cause	phrase	8	A_direct	殊例原因	依 rules/03 正反误用手册 token=殊例；与类型因果对举；首见 causation-metaphysics	registered
+causation-metaphysics	token influence	italic	8	A_direct	殊例影响	依 rules/03 手册 token=殊例；首见 causation-metaphysics	registered
+causation-metaphysics	causal claim	phrase	9	A_direct	因果主张	学界通行直译；首见 causation-metaphysics	registered
+causation-metaphysics	causal differences	italic	7	A_direct	因果差异	学界通行直译（精细度与因果差异）；首见 causation-metaphysics	registered
+causation-metaphysics	variable values	phrase	9	B_check	变量取值	学界通行（因果模型以变量取值为相关项）；WebSearch 核证 2026-12-10（北大《实际因果的公理化》“变量及其取值”）；首见 causation-metaphysics	registered
+causation-metaphysics	circle-headed line	phrase	11	B_check	圆头箭头线	依学界描述“带圆形箭头的边”（抑制性联结）定译；WebSearch 核证 2026-12-10（新浪《实际因果的反事实定义》）；首见 causation-metaphysics.figdesc	registered
+causation-metaphysics	causal relata	phrase	15	B_check	因果相关项	多译（因果相关项／因果项／关系项），无直接对口中译，待回源；首见 causation-metaphysics	verify
+causation-metaphysics	claims like	phrase	12	C_deferred		行文片段（claims like 1），非术语；首见 causation-metaphysics	reject_fragment
+causation-metaphysics	process leading	phrase	11	C_deferred		行文片段，非术语；首见 causation-metaphysics	reject_fragment
+causation-metaphysics	grey neuron	phrase	34	C_deferred		图例描述用语（灰色神经元表示放电），属图示说明而非术语，暂挂；首见 causation-metaphysics.figdesc	deferred
+computational-linguistics	computational linguistics	phrase	21	A_direct	计算语言学	学科通行译名；首见 computational-linguistics；候选池误标 person	registered
+computational-linguistics	phrase structure	phrase	16	A_direct	短语结构	语言学通行译名；首见 computational-linguistics；候选池误标 person	registered
+computational-linguistics	semantic representation	phrase	15	A_direct	语义表示	NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“结构化的语义表示”）；首见 computational-linguistics	registered
+computational-linguistics	question answering	phrase	11	A_direct	问答	NLP 通行译名（问答系统）；首见 computational-linguistics	registered
+computational-linguistics	speech recognition	phrase	10	A_direct	语音识别	NLP 通行译名；首见 computational-linguistics	registered
+computational-linguistics	thematic roles	phrase	10	B_check	题元角色	多译（题元角色／语义角色／论旨角色），取题元角色；WebSearch 核证 2026-12-10（网易伏羲“题元理论”；CKIP 报告 thematic roles）；首见 computational-linguistics	registered
+computational-linguistics	sense disambiguation	phrase	6	A_direct	词义消歧	NLP 通行译名；首见 computational-linguistics	registered
+computational-linguistics	POS tagging	phrase	7	A_direct	词性标注	NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“与词性标注联合训练”）；首见 computational-linguistics	registered
+computational-linguistics	sequence labeling	italic	8	A_direct	序列标注	NLP 通行译名；WebSearch 核证 2026-12-10（同上“视为序列标注”）；首见 computational-linguistics	registered
+computational-linguistics	dialogue systems	phrase	9	A_direct	对话系统	NLP 通行译名；首见 computational-linguistics	registered
+computational-linguistics	thetis loves mortal	quoted	6	C_deferred		例句（语义表示示例），非术语；首见 computational-linguistics	reject_fragment
+computational-linguistics	john seeks unicorn	quoted	6	C_deferred		例句（内涵语境示例），非术语；首见 computational-linguistics	reject_fragment
+computational-linguistics	communist china	person	5	C_deferred		政治实体名，非哲学／语言学技术术语，暂挂；首见 computational-linguistics	deferred

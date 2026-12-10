@@ -36,7 +36,11 @@ def main(argv):
     limit = None
     if '--limit' in argv:
         limit = int(argv[argv.index('--limit') + 1])
-    rows = list(csv.DictReader(open(PLAN, encoding='utf-8'), delimiter='\t'))
+    plan = PLAN
+    if '--plan' in argv:
+        plan = os.path.join(ROOT, 'specs', '073-residual-consolidation', 'results', 'az', 'c',
+                            argv[argv.index('--plan') + 1])
+    rows = list(csv.DictReader(open(plan, encoding='utf-8'), delimiter='\t'))
     have = tbx_keys()
     todo = [r for r in rows if r['key'] not in have]
     done = len(rows) - len(todo)

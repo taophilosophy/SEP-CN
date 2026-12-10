@@ -789,6 +789,8 @@
 | act-consequentialist counterpart theory | act-consequentialist counterpart theory | 行为后果论对应理论 | consequentializing | 本篇专名义（Portmore）：与目标学说在每一可能世界给出同一组道义判断的后果论理论；WebSearch 核证 2026-12-10（Portmore 2007 摘要“same set of deontic verdicts”）；取“对应理论”以免与刘易斯 counterpart theory 混 | 2026-12-10 |
 | agent-centered restrictions | agent-centered restrictions | 以行为者为中心的约束 | consequentializing | 学界通行；WebSearch 核证 2026-12-10（《哲学动态》2023 年第 6 期张会永文作“以行为者为中心的约束”）；亦作“以行动者为中心的限制” | 2026-12-10 |
 | act-consequentialist theory | act-consequentialist theory | 行为后果论理论 | consequentializing | 学界通行；act-consequentialism 依库内 consequentialism＝后果论 定“行为后果论”；首见 consequentializing | 2026-12-10 |
+| analog computation | analog computation | 模拟计算 | computation-physicalsystems | 学界通行直译（与数字计算对举）；首见 computation-physicalsystems | 2026-12-10 |
+| actual infinite | actual infinite | 实无限 | cosmological-argument | 数学哲学通行（与潜无限对举）；WebSearch 核证 2026-12-10（Why Believe 中文、辅仁 PDF“真实／实无限”）；首见 cosmological-argument | 2026-12-10 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1054,6 +1056,7 @@
 | background conditions | background conditions | 背景条件 | ceteris-paribus | 学界通行直译（与 disturbing factors 相对）；首见 ceteris-paribus | 2026-12-10 |
 | bloom’s taxonomy | bloom’s taxonomy | 布卢姆分类学 | critical-thinking | 学界通行（教育学；Bloom 通行作“布卢姆”，亦作“布鲁姆”）；首见 critical-thinking；指认知目标层级分类 | 2026-12-10 |
 | best outcome | best outcome | 最佳后果 | consequentializing | 学界通行（后果论）；outcome 在本篇作“后果”；首见 consequentializing；候选池误标 person，按术语登记 | 2026-12-10 |
+| brute fact | brute fact | 赤裸事实 | cosmological-argument | 多译择一（赤裸事实／无情性事实／蛮事实），取分析形而上学通行“赤裸事实”；WebSearch 核证 2026-12-10（揆机译评“brute fact 译赤裸事实”）；首见 cosmological-argument | 2026-12-10 |
 ## C
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1958,6 +1961,21 @@
 | critical thinking skills | critical thinking skills | 批判性思维技能 | critical-thinking | 学界通行；首见 critical-thinking；本篇与 ability 通用，取“技能”分流操作层面 | 2026-12-10 |
 | critical thinker | critical thinker | 批判性思维者 | critical-thinking | 学界通行；首见 critical-thinking；本篇界定为在适当场合倾向并能够审慎推理的人 | 2026-12-10 |
 | counterfactual reasoning | counterfactual reasoning | 反事实推理 | counterfactuals | 学界通行（逻辑学／认知科学）；首见 counterfactuals；与库内 counterfactual conditional＝反事实条件句 同域而分列 | 2026-12-10 |
+| computational states | computational states | 计算状态 | computation-physicalsystems | 学界通行直译（计算与信息哲学）；首见 computation-physicalsystems；单数 computational state 同指，别名放行 | 2026-12-10 |
+| concrete computation | concrete computation | 具体计算 | computation-physicalsystems | 与抽象计算对举的学界通行直译（计算哲学）；首见 computation-physicalsystems | 2026-12-10 |
+| collective moral responsibility | collective moral responsibility | 集体道德责任 | collective-responsibility | 承库内 collective responsibility=集体责任 与 moral responsibility=道德责任 合成；首见 collective-responsibility | 2026-12-10 |
+| causal responsibility | causal responsibility | 因果责任 | collective-responsibility | 学界通行直译（与道德责任对举）；首见 collective-responsibility | 2026-12-10 |
+| collective obligation | collective obligation | 集体义务 | collective-responsibility | 学界通行直译；首见 collective-responsibility | 2026-12-10 |
+| collective entities | collective entities | 集体实体 | collective-responsibility | 学界通行直译（社会本体论）；首见 collective-responsibility | 2026-12-10 |
+| causal principle | causal principle | 因果原则 | cosmological-argument | 学界通行直译（宗教哲学／形而上学）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| contingent facts | contingent facts | 偶然事实 | cosmological-argument | 学界通行直译（模态形而上学）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| causal models | causal models | 因果模型 | causal-models | 学界通行直译（因果推断／科学哲学）；首见 causal-models；单数 causal model 同指，别名放行，causation-metaphysics 复用不重复入册 | 2026-12-10 |
+| causal graph | causal graph | 因果图 | causal-models | 学界通行直译；首见 causal-models | 2026-12-10 |
+| common cause | common cause | 共同原因 | causal-models | 学界通行直译（赖兴巴赫共同原因结构）；首见 causal-models | 2026-12-10 |
+| causal claim | causal claim | 因果主张 | causation-metaphysics | 学界通行直译；首见 causation-metaphysics | 2026-12-10 |
+| causal differences | causal differences | 因果差异 | causation-metaphysics | 学界通行直译（精细度与因果差异）；首见 causation-metaphysics | 2026-12-10 |
+| circle-headed line | circle-headed line | 圆头箭头线 | causation-metaphysics.figdesc | 依学界描述“带圆形箭头的边”（抑制性联结）定译；WebSearch 核证 2026-12-10（新浪《实际因果的反事实定义》）；首见 causation-metaphysics.figdesc | 2026-12-10 |
+| computational linguistics | computational linguistics | 计算语言学 | computational-linguistics | 学科通行译名；首见 computational-linguistics；候选池误标 person | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2478,6 +2496,7 @@
 | ding | ding | 鼎 | chinese-change.appendix | 卦名，原文具见 en/c/chinese-change.appendix.md:82“Ding 鼎（The Cauldron）”；首见 chinese-change.appendix | 2026-12-10 |
 | decision method | decision method | 判定方法 | church-turing | 学界通行；首见 church-turing；与 decision problem（问题）分列，指判定该类问题的机械程序 | 2026-12-10 |
 | deontic verdicts | deontic verdicts | 道义判断 | consequentializing | 学界通行（规范伦理学 deontic）；首见 consequentializing；与评价性判断（好／更好）对举 | 2026-12-10 |
+| dialogue systems | dialogue systems | 对话系统 | computational-linguistics | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3031,6 +3050,9 @@
 | entscheidungsproblem | entscheidungsproblem | 判定问题 | church-turing | 德文原词，学界通行译“判定问题”；与库内 decision problem＝判定问题 一致；首见 church-turing，指希尔伯特所提判定性问题 | 2026-12-10 |
 | effective method | effective method | 能行方法 | church-turing | 学界通行（可计算性）；WebSearch 核证 2026-12-10（科普中国《判定问题》“能行的方法”）；亦作“有效方法”，取前者以免与 everyday 义混 | 2026-12-10 |
 | effectively calculable | effectively calculable | 能行可计算 | church-turing | 学界通行；WebSearch 核证 2026-12-10（科普中国《能行性和一般递归》“能行可计算函数”）；丘奇本篇旧译“有效可算”，取现行形 | 2026-12-10 |
+| exogenous variables | exogenous variables | 外生变量 | causal-models | 计量与因果推断通行译名；首见 causal-models | 2026-12-10 |
+| endogenous variables | endogenous variables | 内生变量 | causal-models | 计量与因果推断通行译名；首见 causal-models | 2026-12-10 |
+| early preemption | early preemption | 早期抢先 | causation-metaphysics | 承库内 preemption=抢先，早期／晚期抢先为学界通行对举；WebSearch 核证 2026-12-10（爱思想吴小安“前期先发制人（Early Preemption）”）；首见 causation-metaphysics | 2026-12-10 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3330,6 +3352,7 @@
 | faithful model assumption | faithful model assumption | 忠实模型假设 | chaos | 直译合成，成分在册（「忠实模型」忠实模型）；学界通行（混沌建模争论，Werndl 一系）；首见 chaos | 2026-12-10 |
 | functional calculus | functional calculus | 函项演算 | church-turing | 学界通行（数理逻辑）；首见 church-turing；本篇指丘奇的一阶函项演算 | 2026-12-10 |
 | footian procedure | footian procedure | 富特式程序 | consequentializing | Foot 通行译“富特”（菲利帕·富特），-footian 构词作“富特式”；WebSearch 2026-12-10 检索知网 Portmore 论文中译仅见机译（“以施动者为中心的后果性限制”），不可采；存疑后定，待复核；候选池误标 person | 2026-12-10 |
+| forward-looking responsibility | forward-looking responsibility | 前瞻性责任 | collective-responsibility | 学界通行（约纳斯责任伦理，与回溯性责任对举）；WebSearch 核证 2026-12-10（中国社会科学网／光明日报“前瞻性责任”）；首见 collective-responsibility | 2026-12-10 |
 ## G
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3573,6 +3596,7 @@
 | great refusal | great refusal | 大拒绝 | critical-theory | 马尔库塞专门用语；百度百科“大拒绝”、人民论坛网、中国社会科学院马克思主义研究院文均用之；Tavily 核证 2026-12-10；首见 critical-theory；候选池误标 person | 2026-12-10 |
 | grelling’s paradox | grelling’s paradox | 格雷林悖论 | church | 语义悖论通行译名；WebSearch 核证 2026-12-10（MathWorld 中文版“格雷林悖论”；另见“格雷林-纳尔逊悖论”）；亦作“格瑞林悖论” | 2026-12-10 |
 | ge | ge | 革 | chinese-change.appendix | 卦名，原文具见 en/c/chinese-change.appendix.md:81“Ge 革（Radical Change）”；首见 chinese-change.appendix | 2026-12-10 |
+| group solidarity | group solidarity | 群体团结 | collective-responsibility | 承库内 solidarity=团结；首见 collective-responsibility | 2026-12-10 |
 ## H
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4911,6 +4935,9 @@
 | logistic method | logistic method | 逻辑方法 | church | 学界通行（逻辑学）；SEP/SEOP“Alonzo Church”条释 logistic method 为建立形式化语言之方法，WebSearch 核证 2026-12-10；亦作“形式化方法”，多译法择一，取前形 | 2026-12-10 |
 | limit assumption | limit assumption | 极限假设 | counterfactuals | 刘易斯 1973 用语；WebSearch 核证 2026-12-10（Semantics and Pragmatics 10:18“The Limit Assumption”条释义）；亦作“极限假定” | 2026-12-10 |
 | line statements | line statements | 爻辞 | chinese-change | 系于每卦六爻之下的占断文字；原文“hexagram and line statements”；首见 chinese-change；与卦辞分列 | 2026-12-10 |
+| limited pancomputationalism | limited pancomputationalism | 有限泛计算论 | computation-physicalsystems | 承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（同上，词条 3.1 节强弱版本对举）；首见 computation-physicalsystems | 2026-12-10 |
+| logical necessity | logical necessity | 逻辑必然性 | cosmological-argument | 学界通行直译（模态形而上学，与偶然性对举）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| latent common causes | latent common causes | 潜在共同原因 | causal-models | 多译（潜在／隐藏共同原因）；WebSearch 核证 2026-12-10（AI Wiki“潜在的共同原因”；腾讯云“隐藏共同原因”）；首见 causal-models | 2026-12-10 |
 ## M
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5579,6 +5606,12 @@
 | morally responsible agency | morally responsible agency | 道德责任能动性 | compatibilism | 在册「责任能动性」责任能动性之道德限定形；来源：费希尔一系中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
 | morally reactive attitudes | morally reactive attitudes | 道德反应态度 | compatibilism | 在册「反应性态度」反应性态度之道德限定形，直译合成；来源：斯特劳森《自由与怨恨》中译通行语境（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
 | machine states | machine states | 机器状态 | computational-mind | 学界通行直译（自动机理论，与中央处理器配套）；首见 computational-mind | 2026-12-10 |
+| mechanistic account | mechanistic account | 机制论解释 | computation-physicalsystems | 学界多译（机制论／机械论），取机制论以与库内 mechanism=机械论 区分；WebSearch 核证 2026-12-10（《机器意识的计算实现及其约束》机制论计算实现理论）；首见 computation-physicalsystems | 2026-12-10 |
+| moral blameworthiness | moral blameworthiness | 道德应受责备性 | collective-responsibility | 承库内 blameworthiness=应受责备性；学界通行；首见 collective-responsibility | 2026-12-10 |
+| moral agent | moral agent | 道德行动者 | collective-responsibility | 依 rules/03 正反误用手册 agent=行动者；首见 collective-responsibility | 2026-12-10 |
+| markov condition | markov condition | 马尔可夫条件 | causal-models | 学界通行（因果马尔可夫条件／马尔可夫假设）；WebSearch 核证 2026-12-10（集智读书会“因果马尔可夫假设”）；首见 causal-models；候选池误标 person，按术语登记 | 2026-12-10 |
+| markov equivalence class | markov equivalence class | 马尔可夫等价类 | causal-models | 学界通行直译（因果发现）；首见 causal-models | 2026-12-10 |
+| minimality condition | minimality condition | 极小性条件 | causal-models | 多译（极小性／最小性）；WebSearch 核证 2026-12-10（李海峰“极小性假设”；《推断因果关系理论》“极小性（minimality）”）；首见 causal-models；候选池误标 person | 2026-12-10 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5902,6 +5935,7 @@
 | narrative consciousness | narrative consciousness | 叙事意识 | consciousness | 学界通行直译（叙事自我／意识流对照）；首见 consciousness | 2026-12-10 |
 | normal form | normal form | 范式 | church | 学界通行（数理逻辑，公式的标准句法形式）；首见 church；候选池标 italic，按术语登记 | 2026-12-10 |
 | non-consequentialist theory | non-consequentialist theory | 非后果论理论 | consequentializing | 学界通行（规范伦理学）；词干依库内 consequentialism＝后果论（亦作“后果主义”）；首见 consequentializing | 2026-12-10 |
+| neuron diagram | neuron diagram | 神经元图 | causation-metaphysics | 学界通行（Lewis 神经元图）；WebSearch 核证 2026-12-10（知网《实际因果的形式化模型》“路易斯…神经元图”）；首见 causation-metaphysics | 2026-12-10 |
 ## O
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6128,6 +6162,7 @@
 | objective duration | objective duration | 客观持续时间 | consciousness-temporal.figdesc | 仿在册「现象持续时间」定名（现象持续时间），直译合成；首见 consciousness-temporal.figdesc | 2026-12-10 |
 | observation statements | observation statements | 观察陈述 | critical-thinking | 学界通行（科学哲学；与理论陈述对举）；首见 critical-thinking，主文亦见 | 2026-12-10 |
 | ordering semantics | ordering semantics | 排序语义学 | counterfactuals | 学界通行（模态与条件句语义，以相似度或优先序为基本结构）；首见 counterfactuals | 2026-12-10 |
+| ontic pancomputationalism | ontic pancomputationalism | 本体论泛计算论 | computation-physicalsystems | ontic=本体论＋泛计算论构词；WebSearch 核证 2026-12-10（同上，祖泽／弗雷德金“宇宙即计算机”）；首见 computation-physicalsystems | 2026-12-10 |
 ## P
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7025,6 +7060,12 @@
 | pure substances | pure substances | 纯净物 | chemistry | 学界通行直译（亚里士多德同质部分讨论的核心对象）；首见 chemistry | 2026-12-10 |
 | problem solving | problem solving | 问题解决 | critical-thinking | 学界通行（认知心理学）；首见 critical-thinking；本篇与 critical thinking 分列，勿混 | 2026-12-10 |
 | propositional calculus | propositional calculus | 命题演算 | church-turing | 学界通行（逻辑学）；首见 church-turing；与库内 first-order logic＝一阶逻辑 同域分列 | 2026-12-10 |
+| physical computation | physical computation | 物理计算 | computation-physicalsystems | 学界通行直译（计算与信息哲学）；首见 computation-physicalsystems | 2026-12-10 |
+| potential infinite | potential infinite | 潜无限 | cosmological-argument | 数学哲学通行（与实无限对举）；WebSearch 核证 2026-12-10（同上“潛無限大”）；首见 cosmological-argument | 2026-12-10 |
+| personal explanation | personal explanation | 人格化解释 | cosmological-argument | 多译（人格化解释／位格解释）；WebSearch 核证 2026-12-10（辅仁 PDF“人格化解釋”；Reasonable Faith 中文“位格解释”）；首见 cosmological-argument | 2026-12-10 |
+| preemptive prevention | preemptive prevention | 抢先性阻止 | causation-metaphysics | preemption=抢先（库内）＋prevention=阻止（学界）组合定译；WebSearch 核证 2026-12-10（中研院“原因阻断（preemption）…阻止（prevention）”）；首见 causation-metaphysics | 2026-12-10 |
+| phrase structure | phrase structure | 短语结构 | computational-linguistics | 语言学通行译名；首见 computational-linguistics；候选池误标 person | 2026-12-10 |
+| POS tagging | POS tagging | 词性标注 | computational-linguistics | NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“与词性标注联合训练”）；首见 computational-linguistics | 2026-12-10 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7118,6 +7159,7 @@
 | qualitative character | qualitative character | 质性特征 | consciousness-intentionality | 学界通行直译（心灵哲学，与 qualia 同义域）；首见 consciousness-intentionality | 2026-12-10 |
 | quantum chemistry | quantum chemistry | 量子化学 | chemistry | 学界通行直译（化学分支）；首见 chemistry | 2026-12-10 |
 | qian | qian | 乾 | chinese-change | 卦名，原文具见 en/c/chinese-change.md:61“Qian 乾（䷀ The Creative, #1）”；首见 chinese-change | 2026-12-10 |
+| question answering | question answering | 问答 | computational-linguistics | NLP 通行译名（问答系统）；首见 computational-linguistics | 2026-12-10 |
 ## R
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7530,6 +7572,7 @@
 | real ruler | real ruler | 真正的统治者 | callicles-thrasymachus | Thrasymachus 的 ho ontōs archōn；中译作“严格意义上的统治者”，取“真正的统治者”；Tavily 核证 2026-12-10；首见 callicles-thrasymachus | 2026-12-10 |
 | reflective thinking | reflective thinking | 反思性思维 | critical-thinking | 学界通行（教育学；杜威用语）；首见 critical-thinking；依 rules/03 语境分流 reflection→反思，勿作“反映” | 2026-12-10 |
 | right-making feature | right-making feature | 正当性特征 | consequentializing | 元伦理学 right-making 通作“使……正当”；WebSearch 2026-12-10（《哲学动态》2023(6) 张会永文、Portmore 2007 摘要）未见该词定译，取“正当性特征”短式，存疑后定 | 2026-12-10 |
+| remedial responsibility | remedial responsibility | 补救责任 | collective-responsibility | 学界通行直译（责任伦理，remedy=补救）；首见 collective-responsibility；词条内与前瞻性责任互训，仍保留独立行 | 2026-12-10 |
 ## S
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8586,6 +8629,12 @@
 | suspend judgment | suspend judgment | 悬置判断 | critical-thinking | 学界通行（认识论，suspension of judgment）；首见 critical-thinking；亦作“搁置判断” | 2026-12-10 |
 | strict analysis | strict analysis | 严格分析 | counterfactuals | 与“变严格分析”对举；WebSearch 核证 2026-12-10（同上论文“常严格蕴含分析／变严格蕴含分析”）；取短式，亦作“严格蕴含分析” | 2026-12-10 |
 | sobel sequences | sobel sequences | Sobel 序列 | counterfactuals | 反例序列专名；WebSearch 核证 2026-12-10（北京大学上述论文作“Sobel序列”）；专名保留拉丁形，不音译 | 2026-12-10 |
+| semantic account | semantic account | 语义论解释 | computation-physicalsystems | 学界多译（语义论／语义解释）；WebSearch 核证 2026-12-10（李建会《计算主义：一种新的世界观》相关文章“计算的语义解释”）；首见 computation-physicalsystems | 2026-12-10 |
+| successive addition | successive addition | 逐次添加 | cosmological-argument | 学界多译（逐次添加／递次增加）；WebSearch 核证 2026-12-10（Edgepedia 中文“逐次添加论证”；辅仁 PDF“遞增（successive addition）”）；首见 cosmological-argument | 2026-12-10 |
+| semantic representation | semantic representation | 语义表示 | computational-linguistics | NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“结构化的语义表示”）；首见 computational-linguistics | 2026-12-10 |
+| speech recognition | speech recognition | 语音识别 | computational-linguistics | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
+| sense disambiguation | sense disambiguation | 词义消歧 | computational-linguistics | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
+| sequence labeling | sequence labeling | 序列标注 | computational-linguistics | NLP 通行译名；WebSearch 核证 2026-12-10（同上“视为序列标注”）；首见 computational-linguistics | 2026-12-10 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9131,6 +9180,9 @@
 | temporal structure | temporal structure | 时间结构 | consciousness-temporal | 学界通行直译（时间结构／时间经验在册）；首见 consciousness-temporal | 2026-12-10 |
 | turing-style computation | turing-style computation | 图灵式计算 | computational-mind | 学界通行直译（计算主义）；首见 computational-mind | 2026-12-10 |
 | truth values | truth values | 真值 | church | 学界通行（逻辑学／语言哲学）；首见 church；本篇与 sense and reference 同一语义层用语，未标审定 | 2026-12-10 |
+| token cause | token cause | 殊例原因 | causation-metaphysics | 依 rules/03 正反误用手册 token=殊例；与类型因果对举；首见 causation-metaphysics | 2026-12-10 |
+| token influence | token influence | 殊例影响 | causation-metaphysics | 依 rules/03 手册 token=殊例；首见 causation-metaphysics | 2026-12-10 |
+| thematic roles | thematic roles | 题元角色 | computational-linguistics | 多译（题元角色／语义角色／论旨角色），取题元角色；WebSearch 核证 2026-12-10（网易伏羲“题元理论”；CKIP 报告 thematic roles）；首见 computational-linguistics | 2026-12-10 |
 ## U
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9291,6 +9343,7 @@
 | universal laws | universal laws | 普遍定律 | ceteris-paribus | 学界通行直译；首见 ceteris-paribus | 2026-12-10 |
 | universal turing machine | universal turing machine | 通用图灵机 | church-turing | 学界通行；首见 church-turing；以编码程序为输入而模拟任一图灵机 | 2026-12-10 |
 | ultimate right-making feature | ultimate right-making feature | 终极正当性特征 | consequentializing | 同上词族加“终极”限定；篇中定义为其余正当性理由皆可归约于其上的那一项；首见 consequentializing | 2026-12-10 |
+| unlimited pancomputationalism | unlimited pancomputationalism | 无限制泛计算论 | computation-physicalsystems | 承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（李建会；Müller《Pancomputationalism: Theory or Metaphor?》评述）；首见 computation-physicalsystems | 2026-12-10 |
 ## V
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9462,6 +9515,7 @@
 | visual system | visual system | 视觉系统 | color.color-special-topics | 学界通行直译（视觉科学／计算神经科学）；首见 color.color-special-topics | 2026-12-10 |
 | visual consciousness | visual consciousness | 视觉意识 | consciousness-intentionality | 学界通行直译（知觉哲学）；首见 consciousness-intentionality | 2026-12-10 |
 | variably strict | variably strict | 变严格 | counterfactuals | 学界通行（条件句语义）；WebSearch 核证 2026-12-10（北京大学逻辑学论文《反事实条件句与Sobel序列》作“变严格蕴含分析”）；本篇作定语用 | 2026-12-10 |
+| variable values | variable values | 变量取值 | causation-metaphysics | 学界通行（因果模型以变量取值为相关项）；WebSearch 核证 2026-12-10（北大《实际因果的公理化》“变量及其取值”）；首见 causation-metaphysics | 2026-12-10 |
 ## W
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

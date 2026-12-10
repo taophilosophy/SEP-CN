@@ -74,10 +74,22 @@ def read(path):
         return list(csv.reader(f.read().splitlines(), delimiter='\t'))
 
 
-def main(slices):
+def main(argv):
+    out_name = 'writeplan-2026-12-10.tsv'
+    done_path = None
+    if '--out' in argv:
+        out_name = argv[argv.index('--out') + 1]
+    if '--done' in argv:
+        done_path = argv[argv.index('--done') + 1]
+    slices = [a for a in argv if a.startswith('sq')]
+    done = set()
+    if done_path and os.path.exists(done_path):
+        for r in csv.DictReader(open(done_path, encoding='utf-8'), delimiter='\t'):
+            done.add(r['key'])
     keyset, folded = tbx_keys()
     plan, rejects = [], []
     seen = {}
+    batch_done = 0
     for sq in slices:
         d = os.path.join(SLICES, sq)
         adj = read(os.path.join(d, 'adjudication-%s.tsv' % sq))[1:]
@@ -90,6 +102,9 @@ def main(slices):
             if ex != 'registered':
                 continue
             fk = fold(key)
+            if key in done:
+                batch_done += 1
+                continue
             if fk in folded:
                 rejects.append([sq, slug, key, 'already_in_tbx', ''])
                 continue
@@ -105,11 +120,12 @@ def main(slices):
                          section_of(key), c[5], c[1], c[2], norm_relation(c[3])])
     hdr = ['slice', 'slug', 'key', 'source', 'target', 'source_ref', 'date', 'owner',
            'section', 'first', 'definition', 'subject_field', 'relation']
-    with open(os.path.join(OUT, 'writeplan-%s.tsv' % DATE), 'w', encoding='utf-8', newline='') as f:
+    with open(os.path.join(OUT, out_name), 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, delimiter='\t', lineterminator='\n')
         w.writerow(hdr)
         w.writerows(plan)
-    with open(os.path.join(OUT, 'writeplan-rejects.tsv'), 'w', encoding='utf-8', newline='') as f:
+    rej_name = ('writeplan-rejects-%s' % out_name.replace('writeplan-', ''))
+    with open(os.path.join(OUT, rej_name), 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, delimiter='\t', lineterminator='\n')
         w.writerow(['slice', 'slug', 'key', 'reason', 'detail'])
         w.writerows(rejects)
@@ -117,6 +133,7 @@ def main(slices):
     print('plan rows = %d' % len(plan))
     print('by slice  = %s' % dict(Counter(p[0] for p in plan)))
     print('rejects   = %d %s' % (len(rejects), dict(Counter(r[3] for r in rejects))))
+    print('batch_done= %d' % batch_done)
     print('by section= %s' % dict(sorted(Counter(p[8] for p in plan).items())))
     return 0
 

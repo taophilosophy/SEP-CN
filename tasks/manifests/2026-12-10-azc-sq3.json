@@ -6,22 +6,7 @@
   "owner": "sq3",
   "kind": "并行只读裁定 → 主代理串行写库",
   "new_terms_total": 53,
-  "rejected": [
-    {
-      "slice": "sq3",
-      "slug": "church-turing",
-      "key": "turing machine",
-      "reason": "already_in_tbx",
-      "detail": ""
-    },
-    {
-      "slice": "sq3",
-      "slug": "church-turing",
-      "key": "turing’s thesis",
-      "reason": "already_in_tbx",
-      "detail": ""
-    }
-  ],
+  "rejected": [],
   "slugs": {
     "church": {
       "new_terms": [

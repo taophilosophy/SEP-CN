@@ -6,15 +6,7 @@
   "owner": "sq1",
   "kind": "并行只读裁定 → 主代理串行写库",
   "new_terms_total": 24,
-  "rejected": [
-    {
-      "slice": "sq1",
-      "slug": "carnap",
-      "key": "confirmation measures",
-      "reason": "already_in_tbx",
-      "detail": ""
-    }
-  ],
+  "rejected": [],
   "slugs": {
     "carnap": {
       "new_terms": [

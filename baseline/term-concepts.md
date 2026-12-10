@@ -325,3 +325,57 @@
 | agent-centered restrictions | 禁止行动者为促成更大总体善而违背某些道德要求的原则。 | 价值理论.规范伦理学 | 关联：obligation | 学界通行；WebSearch 核证 2026-12-10（《哲学动态》2023 年第 6 期张会永文作“以行为者为中心的约束”）；亦作“以行动者为中心的限制” | 2026-12-10 |
 | act-consequentialist theory | 仅按行为后果的评价优劣判定行为正当性的目的论伦理学说。 | 价值理论.规范伦理学 | 上位：consequentialism | 学界通行；act-consequentialism 依库内 consequentialism＝后果论 定“行为后果论”；首见 consequentializing | 2026-12-10 |
 | best outcome | 在可选方案对应的诸后果中评价排序最高的那一个。 | 价值理论.规范伦理学 | 关联：consequentialism；关联：value | 学界通行（后果论）；outcome 在本篇作“后果”；首见 consequentializing；候选池误标 person，按术语登记 | 2026-12-10 |
+| physical computation | 由具体物理系统的部件及其组织所实现、可由计算描述刻画的过程 | 科学、逻辑与数学.计算与信息哲学 | 上位：computation | 学界通行直译（计算与信息哲学）；首见 computation-physicalsystems | 2026-12-10 |
+| computational states | 计算描述为系统设定、系统在运算进程中依次占据的离散取值 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational description | 学界通行直译（计算与信息哲学）；首见 computation-physicalsystems；单数 computational state 同指，别名放行 | 2026-12-10 |
+| concrete computation | 由特定时空中的物理系统实际执行的计算过程 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation | 与抽象计算对举的学界通行直译（计算哲学）；首见 computation-physicalsystems | 2026-12-10 |
+| mechanistic account | 以功能机制的组织与部件功能说明系统何以具备计算能力的学说 | 科学、逻辑与数学.计算与信息哲学 | 关联：mechanism | 学界多译（机制论／机械论），取机制论以与库内 mechanism=机械论 区分；WebSearch 核证 2026-12-10（《机器意识的计算实现及其约束》机制论计算实现理论）；首见 computation-physicalsystems | 2026-12-10 |
+| semantic account | 要求被实现的状态必须具有表征内容才算作计算的学说 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational description | 学界多译（语义论／语义解释）；WebSearch 核证 2026-12-10（李建会《计算主义：一种新的世界观》相关文章“计算的语义解释”）；首见 computation-physicalsystems | 2026-12-10 |
+| unlimited pancomputationalism | 主张每个物理系统都执行一切计算、或至少大量互不等价计算的立场 | 科学、逻辑与数学.计算与信息哲学 | 上位：pancomputationalism | 承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（李建会；Müller《Pancomputationalism: Theory or Metaphor?》评述）；首见 computation-physicalsystems | 2026-12-10 |
+| limited pancomputationalism | 主张每个物理系统至少执行某些计算、但并非执行一切计算的立场 | 科学、逻辑与数学.计算与信息哲学 | 上位：pancomputationalism | 承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（同上，词条 3.1 节强弱版本对举）；首见 computation-physicalsystems | 2026-12-10 |
+| ontic pancomputationalism | 认为宇宙在最基本层次上本身即为计算装置的物理学主张 | 科学、逻辑与数学.计算与信息哲学 | 上位：pancomputationalism | ontic=本体论＋泛计算论构词；WebSearch 核证 2026-12-10（同上，祖泽／弗雷德金“宇宙即计算机”）；首见 computation-physicalsystems | 2026-12-10 |
+| analog computation | 以连续取值的物理量直接表示并变换数值的计算方式 | 科学、逻辑与数学.计算与信息哲学 | 上位：computation | 学界通行直译（与数字计算对举）；首见 computation-physicalsystems | 2026-12-10 |
+| collective moral responsibility | 以群体为归属单位、依道德标准加以评价并追究的责任 | 价值理论.规范伦理学 | 上位：collective responsibility | 承库内 collective responsibility=集体责任 与 moral responsibility=道德责任 合成；首见 collective-responsibility | 2026-12-10 |
+| moral blameworthiness | 行为者因其行为或疏忽而合乎情理地应受谴责的属性 | 价值理论.规范伦理学 | 关联：blameworthiness | 承库内 blameworthiness=应受责备性；学界通行；首见 collective-responsibility | 2026-12-10 |
+| forward-looking responsibility | 朝向未来、着眼于补救损害与预防其再发生的责任形态 | 价值理论.规范伦理学 | 关联：collective responsibility | 学界通行（约纳斯责任伦理，与回溯性责任对举）；WebSearch 核证 2026-12-10（中国社会科学网／光明日报“前瞻性责任”）；首见 collective-responsibility | 2026-12-10 |
+| remedial responsibility | 以消除已发生损害并防止其重演为内容的应答性义务 | 价值理论.规范伦理学 | 关联：responsibility | 学界通行直译（责任伦理，remedy=补救）；首见 collective-responsibility；词条内与前瞻性责任互训，仍保留独立行 | 2026-12-10 |
+| causal responsibility | 因自身行为或事态在因果上促成了某结果而承担的归属 | 价值理论.规范伦理学 | 关联：causality | 学界通行直译（与道德责任对举）；首见 collective-responsibility | 2026-12-10 |
+| collective obligation | 落在群体而非其个别成员身上、要求其作为或不作为的约束 | 价值理论.规范伦理学 | 关联：obligation | 学界通行直译；首见 collective-responsibility | 2026-12-10 |
+| moral agent | 能依道德理由行动并因此可被归责的行为主体 | 价值理论.规范伦理学 | 关联：moral agency | 依 rules/03 正反误用手册 agent=行动者；首见 collective-responsibility | 2026-12-10 |
+| collective entities | 由多个个体按一定结构构成、可承载属性与行动的总体 | 形而上学与认识论.形而上学 | 关联：social ontology | 学界通行直译（社会本体论）；首见 collective-responsibility | 2026-12-10 |
+| group solidarity | 成员彼此把对方利益当作自身利益加以关切而形成的联结 | 价值理论.政治与社会哲学 | 关联：solidarity | 承库内 solidarity=团结；首见 collective-responsibility | 2026-12-10 |
+| logical necessity | 在一切可能世界均成立、不依赖任何经验条件的模态属性 | 形而上学与认识论.形而上学 | 关联：necessary being | 学界通行直译（模态形而上学，与偶然性对举）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| causal principle | 凡开始存在之物皆有其存在原因的形而上学命题 | 形而上学与认识论.形而上学 | 上位：principle of sufficient reason | 学界通行直译（宗教哲学／形而上学）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| actual infinite | 作为确定整体已然完成的无限集合或无限多成员 | 形而上学与认识论.形而上学 | 关联：infinity | 数学哲学通行（与潜无限对举）；WebSearch 核证 2026-12-10（Why Believe 中文、辅仁 PDF“真实／实无限”）；首见 cosmological-argument | 2026-12-10 |
+| potential infinite | 只能不断增长、永不作为一个整体完成的无限序列 | 形而上学与认识论.形而上学 | 关联：infinite | 数学哲学通行（与实无限对举）；WebSearch 核证 2026-12-10（同上“潛無限大”）；首见 cosmological-argument | 2026-12-10 |
+| successive addition | 由一个接一个地增添单位而形成集合或序列的方式 | 形而上学与认识论.形而上学 | 关联：infinite | 学界多译（逐次添加／递次增加）；WebSearch 核证 2026-12-10（Edgepedia 中文“逐次添加论证”；辅仁 PDF“遞增（successive addition）”）；首见 cosmological-argument | 2026-12-10 |
+| brute fact | 既无原因亦无法则解释、只能径直接受其为真的实情 | 形而上学与认识论.形而上学 | 关联：principle of sufficient reason | 多译择一（赤裸事实／无情性事实／蛮事实），取分析形而上学通行“赤裸事实”；WebSearch 核证 2026-12-10（揆机译评“brute fact 译赤裸事实”）；首见 cosmological-argument | 2026-12-10 |
+| personal explanation | 以理性行动者的意向性行动说明某事件何以发生的解释类型 | 形而上学与认识论.宗教哲学 | 关联：Causation | 多译（人格化解释／位格解释）；WebSearch 核证 2026-12-10（辅仁 PDF“人格化解釋”；Reasonable Faith 中文“位格解释”）；首见 cosmological-argument | 2026-12-10 |
+| contingent facts | 在现实世界为真、但本可不真的诸事态 | 形而上学与认识论.形而上学 | 关联：contingency | 学界通行直译（模态形而上学）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| causal models | 用变量与函数关系刻画系统中因果结构的数学框架 | 科学、逻辑与数学.一般科学哲学 | 关联：Causation | 学界通行直译（因果推断／科学哲学）；首见 causal-models；单数 causal model 同指，别名放行，causation-metaphysics 复用不重复入册 | 2026-12-10 |
+| causal graph | 以带箭头的节点连线表示变量间直接因果作用的图形 | 科学、逻辑与数学.一般科学哲学 | 关联：directed acyclic graph | 学界通行直译；首见 causal-models | 2026-12-10 |
+| markov condition | 要求每个变量在给定其父节点后与其余非后代变量独立的概率约束 | 科学、逻辑与数学.一般科学哲学 | 关联：conditional independence | 学界通行（因果马尔可夫条件／马尔可夫假设）；WebSearch 核证 2026-12-10（集智读书会“因果马尔可夫假设”）；首见 causal-models；候选池误标 person，按术语登记 | 2026-12-10 |
+| markov equivalence class | 蕴含同一组条件独立关系的全部有向无环图所成的集合 | 科学、逻辑与数学.一般科学哲学 | 关联：independence | 学界通行直译（因果发现）；首见 causal-models | 2026-12-10 |
+| exogenous variables | 其取值由模型之外因素决定、不受模型内其他变量影响的变量 | 科学、逻辑与数学.一般科学哲学 |  | 计量与因果推断通行译名；首见 causal-models | 2026-12-10 |
+| endogenous variables | 其取值由模型内其他变量共同决定的变量 | 科学、逻辑与数学.一般科学哲学 |  | 计量与因果推断通行译名；首见 causal-models | 2026-12-10 |
+| minimality condition | 要求不存在同样满足马尔可夫条件的真子图的约束 | 科学、逻辑与数学.一般科学哲学 | 关联：independence | 多译（极小性／最小性）；WebSearch 核证 2026-12-10（李海峰“极小性假设”；《推断因果关系理论》“极小性（minimality）”）；首见 causal-models；候选池误标 person | 2026-12-10 |
+| common cause | 使两个变量因同一上游因素而产生相关性的因果结构 | 科学、逻辑与数学.一般科学哲学 | 关联：Causation | 学界通行直译（赖兴巴赫共同原因结构）；首见 causal-models | 2026-12-10 |
+| latent common causes | 未被纳入变量集合、以双箭头表示的上游共有因素 | 科学、逻辑与数学.一般科学哲学 | 关联：Causation | 多译（潜在／隐藏共同原因）；WebSearch 核证 2026-12-10（AI Wiki“潜在的共同原因”；腾讯云“隐藏共同原因”）；首见 causal-models | 2026-12-10 |
+| early preemption | 备选原因在结果发生前即被实际原因取代的因果情形 | 形而上学与认识论.形而上学 | 上位：preemption | 承库内 preemption=抢先，早期／晚期抢先为学界通行对举；WebSearch 核证 2026-12-10（爱思想吴小安“前期先发制人（Early Preemption）”）；首见 causation-metaphysics | 2026-12-10 |
+| preemptive prevention | 潜在阻止者被另一阻止者提前取代、致结果仍不发生的情形 | 形而上学与认识论.形而上学 | 关联：preemption | preemption=抢先（库内）＋prevention=阻止（学界）组合定译；WebSearch 核证 2026-12-10（中研院“原因阻断（preemption）…阻止（prevention）”）；首见 causation-metaphysics | 2026-12-10 |
+| neuron diagram | 以圆点与箭头模拟神经元兴奋和抑制、用以检验因果判断的示意图 | 形而上学与认识论.形而上学 | 关联：preemption | 学界通行（Lewis 神经元图）；WebSearch 核证 2026-12-10（知网《实际因果的形式化模型》“路易斯…神经元图”）；首见 causation-metaphysics | 2026-12-10 |
+| token cause | 特定时空中的单个事件或事实对另一单个结果的致成作用 | 形而上学与认识论.形而上学 | 关联：Causation | 依 rules/03 正反误用手册 token=殊例；与类型因果对举；首见 causation-metaphysics | 2026-12-10 |
+| token influence | 某变量取值对另一变量取值在具体情形中所产生的差异 | 形而上学与认识论.形而上学 | 关联：Causation | 依 rules/03 手册 token=殊例；首见 causation-metaphysics | 2026-12-10 |
+| causal claim | 断定某项目致成另一项目的陈述 | 形而上学与认识论.形而上学 | 关联：Causation | 学界通行直译；首见 causation-metaphysics | 2026-12-10 |
+| causal differences | 同一结果在不同精细程度描述下所显现的原因之别 | 形而上学与认识论.形而上学 | 关联：Causation | 学界通行直译（精细度与因果差异）；首见 causation-metaphysics | 2026-12-10 |
+| variable values | 变量所取的具体状态，常被视为因果关系的两端 | 形而上学与认识论.形而上学 | 关联：structural equation | 学界通行（因果模型以变量取值为相关项）；WebSearch 核证 2026-12-10（北大《实际因果的公理化》“变量及其取值”）；首见 causation-metaphysics | 2026-12-10 |
+| circle-headed line | 神经元图中表示抑制性联结、使下游不再兴奋的记号 | 形而上学与认识论.形而上学 |  | 依学界描述“带圆形箭头的边”（抑制性联结）定译；WebSearch 核证 2026-12-10（新浪《实际因果的反事实定义》）；首见 causation-metaphysics.figdesc | 2026-12-10 |
+| computational linguistics | 以计算模型处理与生成自然语言的学科 | 科学、逻辑与数学.计算与信息哲学 | 关联：natural language | 学科通行译名；首见 computational-linguistics；候选池误标 person | 2026-12-10 |
+| phrase structure | 句子由层层嵌套的短语按句法规则组合而成的组织方式 | 科学、逻辑与数学.认知科学哲学 | 关联：grammar | 语言学通行译名；首见 computational-linguistics；候选池误标 person | 2026-12-10 |
+| semantic representation | 把语句意义编码为可供机器推理的形式结构 | 科学、逻辑与数学.认知科学哲学 | 关联：Semantics | NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“结构化的语义表示”）；首见 computational-linguistics | 2026-12-10 |
+| question answering | 系统依据所存知识直接回应自然语言提问的任务 | 科学、逻辑与数学.计算与信息哲学 | 关联：knowledge representation | NLP 通行译名（问答系统）；首见 computational-linguistics | 2026-12-10 |
+| speech recognition | 把连续语音信号转写为文字序列的技术 | 科学、逻辑与数学.计算与信息哲学 |  | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
+| thematic roles | 谓词所指事件中参与者所承担的施事、受事等功能身份 | 科学、逻辑与数学.认知科学哲学 | 关联：Semantics | 多译（题元角色／语义角色／论旨角色），取题元角色；WebSearch 核证 2026-12-10（网易伏羲“题元理论”；CKIP 报告 thematic roles）；首见 computational-linguistics | 2026-12-10 |
+| sense disambiguation | 依据上下文确定多义词在具体用例中所取义项的任务 | 科学、逻辑与数学.计算与信息哲学 | 关联：Semantics | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
+| POS tagging | 为文本中每个词赋予其语法类别标签的处理 | 科学、逻辑与数学.计算与信息哲学 | 关联：grammar | NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“与词性标注联合训练”）；首见 computational-linguistics | 2026-12-10 |
+| sequence labeling | 对输入序列逐单元赋予类别标签的建模任务 | 科学、逻辑与数学.计算与信息哲学 |  | NLP 通行译名；WebSearch 核证 2026-12-10（同上“视为序列标注”）；首见 computational-linguistics | 2026-12-10 |
+| dialogue systems | 与人以自然语言多轮交互、维持会话目标的程序 | 科学、逻辑与数学.计算与信息哲学 | 关联：natural language | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
