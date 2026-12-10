@@ -1,0 +1,14 @@
+{
+  "scope": "276 个可解析 local.js 宏的 en 主词条 + 其补充件（全小写站点路由）",
+  "urls": 513,
+  "statuses": {"200": 513},
+  "console_messages": 0,
+  "http_errors": 0,
+  "overflow_pages": 0,
+  "broken_images": 0,
+  "converter_commit": "caef09b6e",
+  "theme_html_extension_commit": "e6e83b2",
+  "deploy_run": 48611545330,
+  "checked_at": "2026-12-11T02:20:00Z",
+  "note": "批量宏展开 255 主件 + 107 补充件；logic-propositional 单页另测 726 mjx / 0 消息。"
+}

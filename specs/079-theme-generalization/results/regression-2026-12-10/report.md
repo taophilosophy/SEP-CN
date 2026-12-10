@@ -17,7 +17,7 @@
 - 回归套件：桌面 13/13、移动 13/13；主题仓 CI（f13f866）build 与 Pages 均绿。
 - 全站桌面：4,917 页 200，1 页瞬时 503（`/i/impartiality/`，复测 200）；扩展 404 为 0，横向溢出为 0，破图为 0，页面异常为 0。
 - 全站移动：见 §3。
-- 控制台：修复前抽样 5 条 `MathJax: Invalid option "safe"` 告警、全站 65 条 MathJax 扩展 404；修复后除 `/en/l/logic-propositional/` 外为 0；该页在 `afa3def66`（prooftree 命令规范化）部署后复测，桌面/移动均 0，残余宏字形保真问题见 §8.2。
+- 控制台：修复前抽样 5 条 `MathJax: Invalid option "safe"` 告警、全站 65 条 MathJax 扩展 404；修复后除 `/en/l/logic-propositional/` 外为 0；该页在 `afa3def66`（prooftree 命令规范化）部署后复测，桌面/移动均 0；宏字形展开亦已修复（§8.2）。
 - 性能：39 页桌面抽样忙时 17.9 s，其中 `updateTopState` 1.45 s（32 页触发整页样式重算）；移动端 4× 降速忙时 53.7 s，`updateTopState` 289 ms。局部类化后线上复测 `questions` 71.9→0 ms、`kilvington` 54.0→0 ms、`sartre` 60.0→3.0 ms。
 
 ## 3. 全站扫描
@@ -66,7 +66,7 @@
 - 第一步 `a41241162`：平衡定界符扫描 + 两行替换为单段 `$…$`；部署 `48531684930` 后这两行正确，但整页仍有 12 条 TypeError／12 条 Noise／12 条 SRE 警告。
 - 第二步 `afa3def66`：`normalize_prooftree` 把同页 23 处 `\Axiom$…$`、13 处 `\UnaryInf$…$`、5 处 `\BinaryInf$…$` 规范为带 C 形态；部署 `48550549066` 后线上清零。
 - 上游 `html/logic-propositional/index.html:1181-1183` 是合法形式：`\(\begin{prooftree} ... \end{prooftree}\)`；补丁池 C2 准入不收分隔符改写，故修复走转换层而非手改正文。
-- 残余宏字形保真问题（`\rA` 等 local.js 宏未加载）见 §8.2。
+- 宏字形保真已修：转换层展开 local.js 宏，513 个宏页面复测 0 消息（§8.2）。
 
 ## 7. 证据
 
@@ -76,6 +76,7 @@
 - `desktop-console.json`、`mobile-console.json`：39 页抽样控制台原始记录（修复前）。
 - `desktop-summary.json`、`mobile-summary.json`、`mobile-fix-summary.json`：全站/定向扫描的紧凑汇总（状态、控制台模式、溢出页、问题页）。
 - `prooftree-verify.json`：`/en/l/logic-propositional/` 修复后桌面/移动线上复测（0 消息、726 mjx）。
+- `macro-verify.json`：513 个宏页面定向复扫（全部 200、0 消息、0 溢出）。
 - `sample-pages.json`：固定种子抽样清单。
 - 全站原始 JSONL 与汇总在扫描临时目录，未入库；报告只保留结论与抽样证据。
 
@@ -88,16 +89,22 @@
 - `afa3def66`：转换器新增 `normalize_prooftree`，仅改 `\begin{prooftree}…\end{prooftree}` 内非 C 命令为 `\AxiomC{\(…\)}`／`\UnaryInfC{…}`／`\BinaryInfC{…}`；单测锁定（原始形态复现 TypeError，规范化形态零消息）。该页 en 的非 C 命令已全部替换（`\Axiom$`／`\UnaryInf$`／`\BinaryInf$` 计数均为 0）。
 - 部署 `48550549066` 成功。线上复测（`prooftree-verify.json`）：桌面与 Pixel 5 均 **726 个 mjx、控制台 0 条、404 0、横向溢出 0**；12 条 TypeError／12 条 Noise／12 条 SRE 警告全部消失。
 
-### 8.2 宏配置缺口（既有保真问题，仍在）
+### 8.2 宏字形保真（已修复）
 
-主题 `math.js` 只设置定界符/fonts，不加载上游 `local.js`。`local.js` 定义 `rA`／`rB`／`CPC` 等宏并加载 `bussproofs`／`extpfeil`／`centernot`；缺失时 `\rA` 被 TeX 解释为 `\r`（重音）＋ A，**静默渲染成错误字形而非控制台错误**。这是既有内容保真问题，不是本轮引入，也会影响其他带 local 宏的词条；需页面级宏加载或转换层宏展开方案，单列任务处理。
+主题 `math.js` 原不加载上游 `local.js`，`\rA` 被 TeX 解释为 `\r`（重音）＋ A，静默渲染成错误字形。
+
+- `faa7a68e0`：转换器新增 `parse_macros_text`／`expand_macros`，读取 `html/<slug>/local.js` 的 `macros`（兼容 `TeX`／`Macros` 大写），只在数学体内展开；`\rA`→`\text{A}`、`\turnstile{\CPC}` 等按定义替换。
+- `caef09b6e`：批量展开 255 个主件＋107 个补充件；276 个 local.js 能解析出宏，另有 188 个为空对象或无宏，不受影响。抽样 `en_integrity` 通过，补丁池 4 条 0 失配。
+- `\class`／`\style` 由 `parr` 等宏触发，补 `html` TeX 扩展（主题 `e6e83b2`，锁文件 8 个扩展）；部署 `48611545330` 成功。
+- 线上复测：513 个宏页面（主词条＋补充件，全小写路由）**全部 200、控制台 0、404 0、溢出 0**（`macro-verify.json`）；`logic-propositional` 单页 726 mjx／0 消息。
+- 格式检查 `check_format_closure` 对该页仍有 10 条 `html-entity`（原有 9 条＋展开后数学内的 `\&` 1 条），属数学 TeX/既有项，文件格式闭合非全绿。
 
 ### 8.3 格式检查补遗
 
 - `check_format_closure.py en/l/logic-propositional.md` 报 9 条 `html-entity`（未转义 `&`），行号 53、173、207、231、251、457、557、612、718；均为本次两行之外的**原有**问题，未纳入本轮修改，故该文件格式闭合**不是全绿**。
 - `en_integrity.py logic-propositional`：`problems` 为空。
 - `check_en_patches.py --slug logic-propositional --strict`：无失配。
-- 转换器单测 `tools/tests/test_yuanwen*.py`：128 项通过（含嵌套定界符与 prooftree 规范化用例）。
+- 转换器单测 `tools/tests/test_yuanwen*.py`：129 项通过（含嵌套定界符、prooftree 规范化与 local 宏展开用例）。
 
 ### 8.4 重生成策略说明
 
