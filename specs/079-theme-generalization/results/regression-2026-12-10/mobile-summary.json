@@ -1,0 +1,1402 @@
+{
+ "profile": "mobile",
+ "pages": 4918,
+ "statuses": {
+  "200": 4916,
+  "None": 2
+ },
+ "navErrors": 2,
+ "console": {
+  "log": 12,
+  "error": 12
+ },
+ "consolePatterns": [
+  {
+   "pattern": "log | Noise",
+   "count": 12
+  },
+  {
+   "pattern": "error | TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (h",
+   "count": 12
+  }
+ ],
+ "bad": {},
+ "overflowPages": [
+  {
+   "url": "https://taophilosophy.github.io/en/a/axiom-choice-choice-and-type-theory/",
+   "overflow": 80
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/a/axiom-choice/",
+   "overflow": 26
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/b/bell-theorem/",
+   "overflow": 331
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/b/bohr-correspondence/",
+   "overflow": 97
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/b/bounded-rationality-bias-variance-decomp/",
+   "overflow": 130
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/causation-metaphysics/",
+   "overflow": 46
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/cellular-automata/",
+   "overflow": 201
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/chaos-global-lyapunov-exponents/",
+   "overflow": 118
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/church-supplemente/",
+   "overflow": 247
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/church-supplementf/",
+   "overflow": 95
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/church/",
+   "overflow": 256
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/common-knowledge-proof2-05/",
+   "overflow": 107
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/common-knowledge/",
+   "overflow": 111
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/connectives-logic/",
+   "overflow": 180
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/counterfactuals-debates/",
+   "overflow": 46
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/curry-paradox/",
+   "overflow": 111
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/decision-theory/",
+   "overflow": 110
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/definitions/",
+   "overflow": 206
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/dynamic-epistemic-appendix-h-recursion/",
+   "overflow": 128
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/dynamic-epistemic/",
+   "overflow": 47
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/epistemology-bayesian-supplement/",
+   "overflow": 69
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/equivme/",
+   "overflow": 63
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/ergodic-hierarchy/",
+   "overflow": 78
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/essential-accidental-origin-essentialism/",
+   "overflow": 105
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/evil/",
+   "overflow": 357
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/fitch-paradox/",
+   "overflow": 166
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/formal-belief/",
+   "overflow": 385
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/frege-theorem-rule-substitution/",
+   "overflow": 11
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/frege-theorem/",
+   "overflow": 280
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/games-abstraction/",
+   "overflow": 87
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/gauge-theories/",
+   "overflow": 160
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/generalized-quantifiers/",
+   "overflow": 256
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/goedel-incompleteness/",
+   "overflow": 149
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/h/heritability/",
+   "overflow": 99
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/i/identity-time/",
+   "overflow": 186
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/i/intuitionism/",
+   "overflow": 218
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/i/intuitionistic-logic-development/",
+   "overflow": 49
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/k/kant-conceptualism/",
+   "overflow": 72
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/lambda-calculus/",
+   "overflow": 83
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/lesniewski/",
+   "overflow": 164
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-ai/",
+   "overflow": 246
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-algebraic-propositional/",
+   "overflow": 320
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-combinatory/",
+   "overflow": 21
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-conditionals-supplement/",
+   "overflow": 206
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-conditionals/",
+   "overflow": 258
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-deontic/",
+   "overflow": 322
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-dependence/",
+   "overflow": 164
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-free/",
+   "overflow": 303
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-higher-order/",
+   "overflow": 171
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-inductive/",
+   "overflow": 118
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-information-supplement/",
+   "overflow": 238
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-information/",
+   "overflow": 241
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-intensional/",
+   "overflow": 229
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-intuitionistic/",
+   "overflow": 103
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-justification/",
+   "overflow": 2
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-many-sorted/",
+   "overflow": 154
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-modal-origins/",
+   "overflow": 170
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-modal/",
+   "overflow": 273
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-preference/",
+   "overflow": 178
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-propositional/",
+   "overflow": 311
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-provability/",
+   "overflow": 192
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logicism/",
+   "overflow": 179
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/paradox-simpson/",
+   "overflow": 164
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/plural-quant/",
+   "overflow": 327
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/pm-notation-dots/",
+   "overflow": 35
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/pm-notation/",
+   "overflow": 318
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/possibilism-actualism/",
+   "overflow": 136
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/prediction-accommodation/",
+   "overflow": 126
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/preferences-revealed-preference/",
+   "overflow": 115
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/preferences/",
+   "overflow": 102
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/principia-mathematica/",
+   "overflow": 418
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/prisoner-dilemma/",
+   "overflow": 26
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/probability-interpret/",
+   "overflow": 203
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/proof-theory-appendix-c/",
+   "overflow": 145
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/proof-theory-appendix-d/",
+   "overflow": 381
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/proof-theory/",
+   "overflow": 243
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/properties/",
+   "overflow": 139
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-collapse/",
+   "overflow": 165
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-decoherence/",
+   "overflow": 61
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-everett/",
+   "overflow": 351
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-manyworlds/",
+   "overflow": 69
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qt-uncertainty/",
+   "overflow": 181
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/quantum-field-theory/",
+   "overflow": 36
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/ramsey-economics/",
+   "overflow": 100
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/reasoning-analogy/",
+   "overflow": 61
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/reasoning-automated/",
+   "overflow": 278
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/recursive-functions-ackermann-peter/",
+   "overflow": 83
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/reverse-mathematics/",
+   "overflow": 181
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/russell-paradox-supplement/",
+   "overflow": 110
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/russell-paradox/",
+   "overflow": 208
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/ruth-barcan-marcus/",
+   "overflow": 410
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/scientific-objectivity/",
+   "overflow": 56
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/scientific-progress/",
+   "overflow": 57
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/scientific-reproducibility/",
+   "overflow": 332
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/self-reference/",
+   "overflow": 167
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/statphys-boltzmann/",
+   "overflow": 7
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/structure-scientific-theories/",
+   "overflow": 200
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/tense-aspect/",
+   "overflow": 287
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/theoretical-terms-science/",
+   "overflow": 227
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/transmission-justification-warrant-formalizations/",
+   "overflow": 221
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-axiomatic/",
+   "overflow": 97
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-values-slingshot-argument/",
+   "overflow": 327
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-values-suszko-thesis/",
+   "overflow": 178
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-values/",
+   "overflow": 131
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truthlikeness-complex-frameworks/",
+   "overflow": 255
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/type-theory-church/",
+   "overflow": 218
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/w/weyl-supplement/",
+   "overflow": 26
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/w/weyl/",
+   "overflow": 193
+  },
+  {
+   "url": "https://taophilosophy.github.io/k/kant-conceptualism/",
+   "overflow": 72
+  },
+  {
+   "url": "https://taophilosophy.github.io/l/logic-preference/",
+   "overflow": 158
+  }
+ ],
+ "brokenImagePages": [],
+ "issuePages": [
+  {
+   "url": "https://taophilosophy.github.io/en/a/axiom-choice-choice-and-type-theory/",
+   "status": 200,
+   "navError": null,
+   "overflow": 80,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/a/axiom-choice/",
+   "status": 200,
+   "navError": null,
+   "overflow": 26,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/b/bell-theorem/",
+   "status": 200,
+   "navError": null,
+   "overflow": 331,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/b/bohr-correspondence/",
+   "status": 200,
+   "navError": null,
+   "overflow": 97,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/b/bounded-rationality-bias-variance-decomp/",
+   "status": 200,
+   "navError": null,
+   "overflow": 130,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/causation-metaphysics/",
+   "status": 200,
+   "navError": null,
+   "overflow": 46,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/cellular-automata/",
+   "status": 200,
+   "navError": null,
+   "overflow": 201,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/chaos-global-lyapunov-exponents/",
+   "status": 200,
+   "navError": null,
+   "overflow": 118,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/church-supplemente/",
+   "status": 200,
+   "navError": null,
+   "overflow": 247,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/church-supplementf/",
+   "status": 200,
+   "navError": null,
+   "overflow": 95,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/church/",
+   "status": 200,
+   "navError": null,
+   "overflow": 256,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/common-knowledge-proof2-05/",
+   "status": 200,
+   "navError": null,
+   "overflow": 107,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/common-knowledge/",
+   "status": 200,
+   "navError": null,
+   "overflow": 111,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/connectives-logic/",
+   "status": 200,
+   "navError": null,
+   "overflow": 180,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/counterfactuals-debates/",
+   "status": 200,
+   "navError": null,
+   "overflow": 46,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/c/curry-paradox/",
+   "status": 200,
+   "navError": null,
+   "overflow": 111,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/decision-theory/",
+   "status": 200,
+   "navError": null,
+   "overflow": 110,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/definitions/",
+   "status": 200,
+   "navError": null,
+   "overflow": 206,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/dynamic-epistemic-appendix-h-recursion/",
+   "status": 200,
+   "navError": null,
+   "overflow": 128,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/d/dynamic-epistemic/",
+   "status": 200,
+   "navError": null,
+   "overflow": 47,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/epistemology-bayesian-supplement/",
+   "status": 200,
+   "navError": null,
+   "overflow": 69,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/equivme/",
+   "status": 200,
+   "navError": null,
+   "overflow": 63,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/ergodic-hierarchy/",
+   "status": 200,
+   "navError": null,
+   "overflow": 78,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/essential-accidental-origin-essentialism/",
+   "status": 200,
+   "navError": null,
+   "overflow": 105,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/e/evil/",
+   "status": 200,
+   "navError": null,
+   "overflow": 357,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/fitch-paradox/",
+   "status": 200,
+   "navError": null,
+   "overflow": 166,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/formal-belief/",
+   "status": 200,
+   "navError": null,
+   "overflow": 385,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/frege-theorem-rule-substitution/",
+   "status": 200,
+   "navError": null,
+   "overflow": 11,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/f/frege-theorem/",
+   "status": 200,
+   "navError": null,
+   "overflow": 280,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/games-abstraction/",
+   "status": 200,
+   "navError": null,
+   "overflow": 87,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/gauge-theories/",
+   "status": 200,
+   "navError": null,
+   "overflow": 160,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/generalized-quantifiers/",
+   "status": 200,
+   "navError": null,
+   "overflow": 256,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/g/goedel-incompleteness/",
+   "status": 200,
+   "navError": null,
+   "overflow": 149,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/h/heritability/",
+   "status": 200,
+   "navError": null,
+   "overflow": 99,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/i/identity-time/",
+   "status": 200,
+   "navError": null,
+   "overflow": 186,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/i/intuitionism/",
+   "status": 200,
+   "navError": null,
+   "overflow": 218,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/i/intuitionistic-logic-development/",
+   "status": 200,
+   "navError": null,
+   "overflow": 49,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/k/kant-conceptualism/",
+   "status": 200,
+   "navError": null,
+   "overflow": 72,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/lambda-calculus/",
+   "status": 200,
+   "navError": null,
+   "overflow": 83,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/lesniewski/",
+   "status": 200,
+   "navError": null,
+   "overflow": 164,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-ai/",
+   "status": 200,
+   "navError": null,
+   "overflow": 246,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-algebraic-propositional/",
+   "status": 200,
+   "navError": null,
+   "overflow": 320,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-combinatory/",
+   "status": 200,
+   "navError": null,
+   "overflow": 21,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-conditionals-supplement/",
+   "status": 200,
+   "navError": null,
+   "overflow": 206,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-conditionals/",
+   "status": 200,
+   "navError": null,
+   "overflow": 258,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-deontic/",
+   "status": 200,
+   "navError": null,
+   "overflow": 322,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-dependence/",
+   "status": 200,
+   "navError": null,
+   "overflow": 164,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-free/",
+   "status": 200,
+   "navError": null,
+   "overflow": 303,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-higher-order/",
+   "status": 200,
+   "navError": null,
+   "overflow": 171,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-inductive/",
+   "status": 200,
+   "navError": null,
+   "overflow": 118,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-information-supplement/",
+   "status": 200,
+   "navError": null,
+   "overflow": 238,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-information/",
+   "status": 200,
+   "navError": null,
+   "overflow": 241,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-intensional/",
+   "status": 200,
+   "navError": null,
+   "overflow": 229,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-intuitionistic/",
+   "status": 200,
+   "navError": null,
+   "overflow": 103,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-justification/",
+   "status": 200,
+   "navError": null,
+   "overflow": 2,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-many-sorted/",
+   "status": 200,
+   "navError": null,
+   "overflow": 154,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-modal-origins/",
+   "status": 200,
+   "navError": null,
+   "overflow": 170,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-modal/",
+   "status": 200,
+   "navError": null,
+   "overflow": 273,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-preference/",
+   "status": 200,
+   "navError": null,
+   "overflow": 178,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-propositional/",
+   "status": 200,
+   "navError": null,
+   "overflow": 311,
+   "console": [
+    {
+     "type": "log",
+     "text": "Noise",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "error",
+     "text": "TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660430)\n    at om.inference (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660014)\n    at om.",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "log",
+     "text": "Noise",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "error",
+     "text": "TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660430)\n    at om.inference (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660014)\n    at om.",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "log",
+     "text": "Noise",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "error",
+     "text": "TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660430)\n    at om.inference (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660014)\n    at om.",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    }
+   ],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-provability/",
+   "status": 200,
+   "navError": null,
+   "overflow": 192,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/l/logicism/",
+   "status": 200,
+   "navError": null,
+   "overflow": 179,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/paradox-simpson/",
+   "status": 200,
+   "navError": null,
+   "overflow": 164,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/plural-quant/",
+   "status": 200,
+   "navError": null,
+   "overflow": 327,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/pm-notation-dots/",
+   "status": 200,
+   "navError": null,
+   "overflow": 35,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/pm-notation/",
+   "status": 200,
+   "navError": null,
+   "overflow": 318,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/possibilism-actualism/",
+   "status": 200,
+   "navError": null,
+   "overflow": 136,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/prediction-accommodation/",
+   "status": 200,
+   "navError": null,
+   "overflow": 126,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/preferences-revealed-preference/",
+   "status": 200,
+   "navError": null,
+   "overflow": 115,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/preferences/",
+   "status": 200,
+   "navError": null,
+   "overflow": 102,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/principia-mathematica/",
+   "status": 200,
+   "navError": null,
+   "overflow": 418,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/prisoner-dilemma/",
+   "status": 200,
+   "navError": null,
+   "overflow": 26,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/probability-interpret/",
+   "status": 200,
+   "navError": null,
+   "overflow": 203,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/proof-theory-appendix-c/",
+   "status": 200,
+   "navError": null,
+   "overflow": 145,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/proof-theory-appendix-d/",
+   "status": 200,
+   "navError": null,
+   "overflow": 381,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/proof-theory/",
+   "status": 200,
+   "navError": null,
+   "overflow": 243,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/p/properties/",
+   "status": 200,
+   "navError": null,
+   "overflow": 139,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-collapse/",
+   "status": 200,
+   "navError": null,
+   "overflow": 165,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-decoherence/",
+   "status": 200,
+   "navError": null,
+   "overflow": 61,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-everett/",
+   "status": 200,
+   "navError": null,
+   "overflow": 351,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qm-manyworlds/",
+   "status": 200,
+   "navError": null,
+   "overflow": 69,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/qt-uncertainty/",
+   "status": 200,
+   "navError": null,
+   "overflow": 181,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/q/quantum-field-theory/",
+   "status": 200,
+   "navError": null,
+   "overflow": 36,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/ramsey-economics/",
+   "status": 200,
+   "navError": null,
+   "overflow": 100,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/reasoning-analogy/",
+   "status": 200,
+   "navError": null,
+   "overflow": 61,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/reasoning-automated/",
+   "status": 200,
+   "navError": null,
+   "overflow": 278,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/recursive-functions-ackermann-peter/",
+   "status": 200,
+   "navError": null,
+   "overflow": 83,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/reverse-mathematics/",
+   "status": 200,
+   "navError": null,
+   "overflow": 181,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/russell-paradox-supplement/",
+   "status": 200,
+   "navError": null,
+   "overflow": 110,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/russell-paradox/",
+   "status": 200,
+   "navError": null,
+   "overflow": 208,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/r/ruth-barcan-marcus/",
+   "status": 200,
+   "navError": null,
+   "overflow": 410,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/scientific-objectivity/",
+   "status": 200,
+   "navError": null,
+   "overflow": 56,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/scientific-progress/",
+   "status": 200,
+   "navError": null,
+   "overflow": 57,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/scientific-reproducibility/",
+   "status": 200,
+   "navError": null,
+   "overflow": 332,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/self-reference/",
+   "status": 200,
+   "navError": null,
+   "overflow": 167,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/statphys-boltzmann/",
+   "status": 200,
+   "navError": null,
+   "overflow": 7,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/s/structure-scientific-theories/",
+   "status": 200,
+   "navError": null,
+   "overflow": 200,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/tense-aspect/",
+   "status": 200,
+   "navError": null,
+   "overflow": 287,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/theoretical-terms-science/",
+   "status": 200,
+   "navError": null,
+   "overflow": 227,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/transmission-justification-warrant-formalizations/",
+   "status": 200,
+   "navError": null,
+   "overflow": 221,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-axiomatic/",
+   "status": 200,
+   "navError": null,
+   "overflow": 97,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-values-slingshot-argument/",
+   "status": 200,
+   "navError": null,
+   "overflow": 327,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-values-suszko-thesis/",
+   "status": 200,
+   "navError": null,
+   "overflow": 178,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truth-values/",
+   "status": 200,
+   "navError": null,
+   "overflow": 131,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/truthlikeness-complex-frameworks/",
+   "status": 200,
+   "navError": null,
+   "overflow": 255,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/t/type-theory-church/",
+   "status": 200,
+   "navError": null,
+   "overflow": 218,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/w/weyl-supplement/",
+   "status": 200,
+   "navError": null,
+   "overflow": 26,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/en/w/weyl/",
+   "status": 200,
+   "navError": null,
+   "overflow": 193,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/k/kant-conceptualism/",
+   "status": 200,
+   "navError": null,
+   "overflow": 72,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/l/logic-preference/",
+   "status": 200,
+   "navError": null,
+   "overflow": 158,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/s/skepticism-content-externalism/",
+   "status": null,
+   "navError": "Error: goto: net::ERR_CONNECTION_CLOSED at https://taophilosophy.github.io/s/skepticism-content-externalism/\nCall log:\n\u001b[2m  - navigating to \"https://taophilosophy.github.io/s/skepticism-content-externalism/\", waiting until \"load\"\u001b[22m\n",
+   "overflow": null,
+   "console": [],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/s/spacetime-singularities/",
+   "status": null,
+   "navError": "Error: goto: Navigation to \"https://taophilosophy.github.io/s/spacetime-singularities/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n\u001b[2m  - navigating to \"https://taophilosophy.github.io/s/spacetime-singularities/\", waiting until \"load\"\u001b[22m\n",
+   "overflow": 0,
+   "console": [],
+   "bad": []
+  }
+ ]
+}

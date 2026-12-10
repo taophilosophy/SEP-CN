@@ -1,0 +1,99 @@
+{
+ "profile": "desktop",
+ "pages": 4918,
+ "statuses": {
+  "200": 4917,
+  "503": 1
+ },
+ "navErrors": 0,
+ "console": {
+  "log": 12,
+  "error": 13
+ },
+ "consolePatterns": [
+  {
+   "pattern": "log | Noise",
+   "count": 12
+  },
+  {
+   "pattern": "error | TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (h",
+   "count": 12
+  },
+  {
+   "pattern": "error | Failed to load resource: the server responded with a status of 503 ()",
+   "count": 1
+  }
+ ],
+ "bad": {
+  "503 https://taophilosophy.github.io/i/impartiality/": 1
+ },
+ "overflowPages": [],
+ "brokenImagePages": [],
+ "issuePages": [
+  {
+   "url": "https://taophilosophy.github.io/en/l/logic-propositional/",
+   "status": 200,
+   "navError": null,
+   "overflow": 0,
+   "console": [
+    {
+     "type": "log",
+     "text": "Noise",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "error",
+     "text": "TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660430)\n    at om.inference (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660014)\n    at om.",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "log",
+     "text": "Noise",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "error",
+     "text": "TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660430)\n    at om.inference (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660014)\n    at om.",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "log",
+     "text": "Noise",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    },
+    {
+     "type": "error",
+     "text": "TypeError: Cannot read properties of null (reading 'getAttribute')\n    at om.getSemantics (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1647426)\n    at om.getFormulas (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660430)\n    at om.inference (https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834:1:1660014)\n    at om.",
+     "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+     "line": 0
+    }
+   ],
+   "bad": []
+  },
+  {
+   "url": "https://taophilosophy.github.io/i/impartiality/",
+   "status": 503,
+   "navError": null,
+   "overflow": 0,
+   "console": [
+    {
+     "type": "error",
+     "text": "Failed to load resource: the server responded with a status of 503 ()",
+     "url": "https://taophilosophy.github.io/i/impartiality/",
+     "line": 0
+    }
+   ],
+   "bad": [
+    {
+     "status": 503,
+     "url": "https://taophilosophy.github.io/i/impartiality/"
+    }
+   ]
+  }
+ ]
+}
