@@ -46,6 +46,26 @@ BLOCK_OPEN_RE = re.compile(
     r'<(?P<tag>h1|h2|h3|h4|h5|h6|p|blockquote|table|ul|ol|dl|pre|div)\b(?P<attrs>[^>]*)>', re.I)
 MATH_RE = re.compile(r'(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))', re.S)
 
+PROOFTREE_RE = re.compile(r'\\begin\{prooftree\}[\s\S]*?\\end\{prooftree\}')
+PROOFTREE_INF_RE = re.compile(
+    r'\\(Axiom|UnaryInf|BinaryInf|TrinaryInf|QuaternaryInf|QuinaryInf)'
+    r'(?![A-Za-z])\s*\$((?:\\.|[^$\\])*)\$')
+
+
+def normalize_prooftree(text):
+    r"""把 bussproofs 4 不接受的 `\Axiom$…$` 形态规范为 `\AxiomC{\(…\)}`。
+
+    logic-propositional 判例：MathJax 4 的 bussproofs 对 `\Axiom$…$`/
+    `\UnaryInf$…$`/`\BinaryInf$…$` 会在 `getSemantics` 抛 null 并刷 12 条
+    console error ＋ 12 条 Noise ＋ SRE 警告；改成带 C 的形态后同一公式
+    typeset 零消息。只改 prooftree 环境内，已经是 `…C` 的写法不动。
+    """
+    def _block(m):
+        block = m.group(0)
+        return PROOFTREE_INF_RE.sub(
+            lambda x: '\\%sC{\\(%s\\)}' % (x.group(1), x.group(2)), block)
+    return PROOFTREE_RE.sub(_block, text)
+
 
 def _math_span_end(s, i, opener, closer):
     r"""从 i 起的平衡定界符跨度结束位置；不匹配返回 None。
@@ -226,7 +246,7 @@ def restore_cross_block_math(text, stash):
         elif v.startswith('\\[') and v.endswith('\\]'):
             v = '$$' + v[2:-2] + '$$'
         text = text.replace(key, v)
-    return text
+    return normalize_prooftree(text)
 
 
 # ---------------------------------------------------------------- blocks ----
@@ -876,7 +896,7 @@ def inline_to_md(html, slug=None):
     for idx, val in enumerate(tstore):
         # 嵌套表段原样还原：不解码、不归一（HTML 段不参与 markdown 处理）
         s = s.replace('\x00T%d\x00' % idx, val)
-    return s
+    return normalize_prooftree(s)
 
 
 TABLE_OPEN_RE = re.compile(r'<table[\s>]', re.I)

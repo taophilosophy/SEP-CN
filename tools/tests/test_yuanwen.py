@@ -18,6 +18,7 @@ from tools.yuanwen import (  # noqa: E402
     inline_to_md,
     link_citations,
     iter_math_spans,
+    normalize_prooftree,
     protect_cross_block_math,
     render_blocks,
     restore_cross_block_math,
@@ -49,6 +50,19 @@ class TestInline(unittest.TestCase):
         self.assertEqual(out, '$' + src[2:-2] + '$')
         self.assertEqual(out.count('$'), 2)
         self.assertEqual(list(iter_math_spans(src)), [(0, len(src))])
+
+    def test_prooftree_commands_normalized(self):
+        # MathJax 4 的 bussproofs 对 \Axiom$…$ 抛 getSemantics null；
+        # 转换层统一成带 C 的形态（logic-propositional 判例）。
+        src = r"$$\begin{prooftree} \Axiom$A$ \UnaryInf$B$ \end{prooftree}$$"
+        out = inline_to_md(src)
+        self.assertIn(r"\AxiomC{\(A\)}", out)
+        self.assertIn(r"\UnaryInfC{\(B\)}", out)
+        self.assertNotIn(r"\Axiom$", out)
+        self.assertEqual(
+            normalize_prooftree(r"\AxiomC{\(A\)}"),
+            r"\AxiomC{\(A\)}",
+        )
 
     def test_cross_block_nested_inline_math(self):
         region, stash = protect_cross_block_math(r"<p>\(a \(b\) <p>c\)</p>")
