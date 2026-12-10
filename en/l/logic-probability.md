@@ -274,7 +274,7 @@ Consider the following example:
 * $\mathcal{P}$ associates with $(0,H)$ and $(0,T)$ the distribution mapping $(0,H)$ and $(0,T)$ each to $1/2$, and associates with $(1,H)$ and $(1,T)$ the distribution mapping $(1,H)$ to $2/3$ and $(1,T)$ to $1/3$,
 * $V$ maps $h$ to the set $\{(0,H),(1,H)\}$ and $t$ to the set $\{(0,T),(1,T)\}$.
 
-Then the following formula is true at $(0,H)$: $\neg \Box h \wedge (\neg \Box P(h)= 1/2) \wedge (\Diamond P(h) = 1/2)$. This can be read as *it is not known that $h$ is true, and it is not known that the probability of $h$ is $1/2$, but it is possible that the probability of $h$ is $1/2$.*
+Then the following formula is true at $(0,H)$: $\neg \Box h \wedge (\neg \Box P(h)= 1/2) \wedge (\unicode{x2B26} P(h) = 1/2)$. This can be read as *it is not known that $h$ is true, and it is not known that the probability of $h$ is $1/2$, but it is possible that the probability of $h$ is $1/2$.*
 
 ### 4.5 Constraints on Quantitative and Qualitative Interaction
 

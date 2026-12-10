@@ -201,7 +201,7 @@ The conversion of hypothetical propositions is explicitly discussed only in a sh
 
 In the conversion of conditional propositions, the parameters that matter are the quantity of the proposition to be converted and that of its converse, and the type of conditional (*luzūmī* or *ittifāqī*), while the antecedent and the consequent are treated in a way analogous to the way in which terms are treated in the conversion of categoricals. The following are notable as well as frequently used conversion principles:
 
-$$ \begin{align} (\eC^{i})pq & ⊢ (\eC^{i})qp & (\textit{Qiyās}, \textrm{ VII.3}) \\ (\aC)pq & ⊢ (\iC)qp\\ (\iC)pq & ⊢ (\iC)qp \end{align} $$
+$$ \begin{align} (\textrm{e-}\mathbb{C}^{i})pq & ⊢ (\textrm{e-}\mathbb{C}^{i})qp & (\textit{Qiyās}, \textrm{ VII.3}) \\ (\textrm{a-}\mathbb{C})pq & ⊢ (\textrm{i-}\mathbb{C})qp\\ (\textrm{i-}\mathbb{C})pq & ⊢ (\textrm{i-}\mathbb{C})qp \end{align} $$
 
 ### 4.5 Inferential Relations among Hypotheticals
 
@@ -215,8 +215,8 @@ In *Qiyās* VII.1, Avicenna considers a basic set of quantified conditional stat
 
 The scheme of classification of disjunctive propositions is analogous to that of conditionals. Disjunctive statements consisting of two parts are quantified as a-, e-, i-, and o-propositions (where negative propositions express absence of conflict or incompatibility between the disjuncts at all (some) times and under all (some) circumstances) with sixteen permutations for each case depending on the quality and quantity of the parts (see [Appendix B](ibn-sina-logic.appendix-b.md)). In this case, however, the situation is complicated by the fact that different types of disjunctions have different logical properties, with specific considerations applying to each type. Besides, in the schematic representations offered below, I prefer to retain the quantificational features of the disjuncts, as Avicenna seems to differentiate explicitly between real and unreal disjunctions in virtue, among other things, of their having affirmative or negative parts, another point that deserves more attention (for a preliminary analysis see Street 1995)[^street-1995]. In general, for Avicenna disjunctions and conditionals are not inter-definable without qualification.
 
-1. Avicenna addresses the relation between disjunctions and conditionals first. The main distinction is between the case in which the disjunction is (i) real (exclusive and exhaustive) and the case in which it is (ii) unreal (to be taken here in the sense of inclusive).[^note-12] In case (i), the negation of a disjunct implies the affirmation of the other disjunct and the affirmation of a disjunct implies the negation of the other disjunct. In case (ii), the negation of a disjunct implies the affirmation of the other disjunct, but the affirmation of a disjunct does not imply the negation of the other disjunct. Thus, for instance the following relations hold, as instances of the schemata $(\aD^1)pq \rightarrow (\aC)\neg pq$ and $(\aD^1)pq \rightarrow (\aC)p\neg q$: $$\begin{align} (\aD^{1})\ra^{1}\ra^{2} & \rightarrow (\aC)\ro^{1}\ra^{2 }\\ (\aD^{1})\ra^{1}\ra^{2} & \rightarrow^{ } (\aC)\ro^{2}\ra^{1}\\ (\aD^{1})\ra^{1}\ra^{2} & \rightarrow (\aC)\ra^{1}\ro^{2 }\\ (\aD^{1})\ra^{1}\ra^{2} & \rightarrow (\aC)\ra^{2}\ro^{1} \end{align} $$ By contrast, if the disjunction is unreal (inclusive), only the following relations hold: $$\begin{align} (\aD^{3})\ra^{1}\ra^{2} & \rightarrow (\aC)\ro^{1}\ra^{2 }\\ (\aD^{3})\ra^{1}\ra^{2} & \rightarrow^{ } (\aC)\ro^{2}\ra^{1} \end{align} $$
-1. In analogy with the case of conditionals, Avicenna also discusses inferential relations among disjunctions (*Qiyās* VII.2, 379.17–381.10), where notable cases are, for real affirmative disjunctions with affirmative parts: $$\begin{align} (\aD^{1})\ra^{1}\ra^{2} & \rightarrow (\eD)\ro^{1}\ra^{2}\\ (\aD^{1})\ra^{1}\ra^{2} & \rightarrow (\eD)\ro^{2}\ra^{1} \end{align} $$ Thus, an exclusive and exhaustive universal affirmative disjunction entails a proposition that expresses universal absence of conflict between one of the disjuncts and the contradictory of the other (“from ‘Always either every A is B or every C is D’ one can infer ‘Never either not every A is B or every C is D’ and ‘Never either not every C is D or every A is B’”, *Qiyās* VII.2, 380.1–4). The converse is not generally true, as the negative disjunction may be true in virtue of an impossible disjunct that is not in conflict with the other (according to the semantics of negative disjunctions discussed in *Qiyās* V.5). The same holds for (i-$\mathbb{D}$¹) and (o-$\mathbb{D}$¹) propositions.
+1. Avicenna addresses the relation between disjunctions and conditionals first. The main distinction is between the case in which the disjunction is (i) real (exclusive and exhaustive) and the case in which it is (ii) unreal (to be taken here in the sense of inclusive).[^note-12] In case (i), the negation of a disjunct implies the affirmation of the other disjunct and the affirmation of a disjunct implies the negation of the other disjunct. In case (ii), the negation of a disjunct implies the affirmation of the other disjunct, but the affirmation of a disjunct does not imply the negation of the other disjunct. Thus, for instance the following relations hold, as instances of the schemata $(\textrm{a-}\mathbb{D}^1)pq \rightarrow (\textrm{a-}\mathbb{C})\neg pq$ and $(\textrm{a-}\mathbb{D}^1)pq \rightarrow (\textrm{a-}\mathbb{C})p\neg q$: $$\begin{align} (\textrm{a-}\mathbb{D}^{1})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow (\textrm{a-}\mathbb{C})\mathrm{o}^{1}\mathrm{a}^{2 }\\ (\textrm{a-}\mathbb{D}^{1})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow^{ } (\textrm{a-}\mathbb{C})\mathrm{o}^{2}\mathrm{a}^{1}\\ (\textrm{a-}\mathbb{D}^{1})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow (\textrm{a-}\mathbb{C})\mathrm{a}^{1}\mathrm{o}^{2 }\\ (\textrm{a-}\mathbb{D}^{1})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow (\textrm{a-}\mathbb{C})\mathrm{a}^{2}\mathrm{o}^{1} \end{align} $$ By contrast, if the disjunction is unreal (inclusive), only the following relations hold: $$\begin{align} (\textrm{a-}\mathbb{D}^{3})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow (\textrm{a-}\mathbb{C})\mathrm{o}^{1}\mathrm{a}^{2 }\\ (\textrm{a-}\mathbb{D}^{3})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow^{ } (\textrm{a-}\mathbb{C})\mathrm{o}^{2}\mathrm{a}^{1} \end{align} $$
+1. In analogy with the case of conditionals, Avicenna also discusses inferential relations among disjunctions (*Qiyās* VII.2, 379.17–381.10), where notable cases are, for real affirmative disjunctions with affirmative parts: $$\begin{align} (\textrm{a-}\mathbb{D}^{1})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow (\textrm{e-}\mathbb{D})\mathrm{o}^{1}\mathrm{a}^{2}\\ (\textrm{a-}\mathbb{D}^{1})\mathrm{a}^{1}\mathrm{a}^{2} & \rightarrow (\textrm{e-}\mathbb{D})\mathrm{o}^{2}\mathrm{a}^{1} \end{align} $$ Thus, an exclusive and exhaustive universal affirmative disjunction entails a proposition that expresses universal absence of conflict between one of the disjuncts and the contradictory of the other (“from ‘Always either every A is B or every C is D’ one can infer ‘Never either not every A is B or every C is D’ and ‘Never either not every C is D or every A is B’”, *Qiyās* VII.2, 380.1–4). The converse is not generally true, as the negative disjunction may be true in virtue of an impossible disjunct that is not in conflict with the other (according to the semantics of negative disjunctions discussed in *Qiyās* V.5). The same holds for (i-$\mathbb{D}$¹) and (o-$\mathbb{D}$¹) propositions.
 1. The relations among disjunctions and conditionals, a theme of obvious interest from the standpoint of modern logic, reflect the complexity of the above distinctions. Avicenna investigates relations such as, for instance, the triangulation between (a-$\mathbb{D}$), (a-$\mathbb{C}$), and (e-$\mathbb{D}$) propositions (*Qiyās* VII.2, 381.11–17): ![(a-$\mathbb{D}$^1)pq with arrows pointing to (e-$\mathbb{D}$^1)¬pq and to (a-$\mathbb{C}$^l)¬pq and also an arrow pointing from the last to the second to the last item](../assets/ibn-sina-logic/diagram1.svg)
 
 This is only an example of a more complex network of inferential relations that should be complemented with an exhaustive list and an accurate analysis of the inferences used in the treatment of syllogisms, especially in *Qiyās* VI.
@@ -381,13 +381,13 @@ Case 8: the disjunction is unreal, the shared part is the consequent of the cond
 
 An example of case 1, from the first group, is the following (*Qiyās* VI.2, 305.8–10):
 
-$$ (\aD^{1})rq; (\aC)pr \vdash (\aC)p\neg q $$
+$$ (\textrm{a-}\mathbb{D}^{1})rq; (\textrm{a-}\mathbb{C})pr \vdash (\textrm{a-}\mathbb{C})p\neg q $$
 
 > Always, either C is D or A is B; Always, if H is Z, then C is D ⊢ Always, if H is Z, then A is not B
 
 but also (*Nağāt* 82, xix)
 
-$$ (\aD^{1})rq; (\aC)pr \vdash \aD^{1})pq $$
+$$ (\textrm{a-}\mathbb{D}^{1})rq; (\textrm{a-}\mathbb{C})pr \vdash \textrm{a-}\mathbb{D}^{1})pq $$
 
 > Always, either C is D or A is B; Always, if H is Z, then C is D ⊢ Always, either H is Z or A is B
 
@@ -403,17 +403,17 @@ The combinations considered in this case all involve at least an unreal disjunct
 
 The first mood, where the two premises are both affirmative and one has a negative part, is as follows (*Qiyās* VI.3, 321.4–5)
 
-$$ (\aD^{3})r\neg q; (\aD^{1})pr \vdash (\aD^{1/3})\neg p\neg q $$
+$$ (\textrm{a-}\mathbb{D}^{3})r\neg q; (\textrm{a-}\mathbb{D}^{1})pr \vdash (\textrm{a-}\mathbb{D}^{1/3})\neg p\neg q $$
 
-The proof is based on turning the two disjunctive premises into the conditional statements that logically follow from them, namely $(\aD^{3})r\neg q \vdash (\aC)\neg r\neg q$, and $(\aD^{1})pr \vdash (\aC)p\neg r$. From such conditional premises, one may easily derive the conditional conclusion $(\aC)p\neg q$, which in turn entails the disjunctive proposition $(\aD^{1/3})\neg p\neg q$.
+The proof is based on turning the two disjunctive premises into the conditional statements that logically follow from them, namely $(\textrm{a-}\mathbb{D}^{3})r\neg q \vdash (\textrm{a-}\mathbb{C})\neg r\neg q$, and $(\textrm{a-}\mathbb{D}^{1})pr \vdash (\textrm{a-}\mathbb{C})p\neg r$. From such conditional premises, one may easily derive the conditional conclusion $(\textrm{a-}\mathbb{C})p\neg q$, which in turn entails the disjunctive proposition $(\textrm{a-}\mathbb{D}^{1/3})\neg p\neg q$.
 
 An example with affirmative universal unreal disjunctive premises sharing a negative part is as follows (*Qiyās* VI.3, 323.14–324.5)
 
-$$ (\aD^{3})\neg rq; (\aD^{3})p\neg r \vdash (\oD^{3})pq $$
+$$ (\textrm{a-}\mathbb{D}^{3})\neg rq; (\textrm{a-}\mathbb{D}^{3})p\neg r \vdash (\textrm{o-}\mathbb{D}^{3})pq $$
 
 which is equivalent to the following syllogism
 
-$$ (\aC)rq; (\aC)rp \vdash (\iC)pq $$
+$$ (\textrm{a-}\mathbb{C})rq; (\textrm{a-}\mathbb{C})rp \vdash (\textrm{i-}\mathbb{C})pq $$
 
 in virtue of inferential relations holding among disjunctions and conditionals.[^note-20]
 

@@ -59,7 +59,7 @@ The main task in understanding what Everett had in mind is in figuring out preci
 
 Consider measuring the $x$-spin of a spin-½ system. Such a system will be found to be either “$x$-spin up” or “$x$-spin down”. Suppose that $J$ is a good observer. For Everett, being a good $x$-spin observer meant that $J$ has the following two dispositions, where the arrows below represent the time-evolution of the composite system as described by rule 4a:
 
-$$\begin{align} \tag{1} &|\ldquo\mbox{ready}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S \rightarrow |\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S \\ \tag{2} &|\ldquo\mbox{ready}\rdquo\rangle_J |\mbox{$x$-spin down}\rangle_S \rightarrow |\ldquo\mbox{$x$-spin down}\rdquo\rangle_J |\mbox{$x$-spin down}\rangle_S \end{align}$$
+$$\begin{align} \tag{1} &|{\text{“}}\mbox{ready}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S \rightarrow |{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S \\ \tag{2} &|{\text{“}}\mbox{ready}{\text{”}}\rangle_J |\mbox{$x$-spin down}\rangle_S \rightarrow |{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J |\mbox{$x$-spin down}\rangle_S \end{align}$$
 
 So if $J$ measures a system that is determinately $x$-spin up, then $J$ will determinately record “$x$-spin up”; and if $J$ measures a system that is determinately $x$-spin down, then $J$ will determinately record “$x$-spin down”. And in each case we will suppose that the spin of the object system $S$ is undisturbed by the interaction.
 
@@ -69,19 +69,19 @@ $$\frac{1}{\sqrt{2}}(|\mbox{$x$-spin up}\rangle_S + |\mbox{$x$-spin down}\rangle
 
 The initial state of the composite system is:
 
-$$|\ldquo\mbox{ready}\rdquo\rangle_J \frac{1}{\sqrt{2}}(|\mbox{$x$-spin up}\rangle_S + |\mbox{$x$-spin down}\rangle_S).$$
+$$|{\text{“}}\mbox{ready}{\text{”}}\rangle_J \frac{1}{\sqrt{2}}(|\mbox{$x$-spin up}\rangle_S + |\mbox{$x$-spin down}\rangle_S).$$
 
 Here $J$ is determinately ready to make an $x$-spin measurement, but the object system $ S$, according to rule 3, has no determinate $x$-spin. Given $J$’s two dispositions and the fact that the deterministic dynamics (rule 4a) is linear, the state of the composite system after her $x$-spin measurement will be:
 
-$$\frac{1}{\sqrt{2}}(|\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S + |\ldquo\mbox{$x$-spin down}\rdquo\rangle_J|\mbox{$x$-spin down}\rangle_S).$$
+$$\frac{1}{\sqrt{2}}(|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S + |{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J|\mbox{$x$-spin down}\rangle_S).$$
 
 Call this state $\boldsymbol{E}$ . On the standard formulation of quantum mechanics, at some point during the measurement interaction the state collapses resulting in either
 
-$$|\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S$$
+$$|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S$$
 
 or
 
-$$|\ldquo\mbox{$x$-spin down}\rdquo\rangle_J|\mbox{$x$-spin down}\rangle_S,$$
+$$|{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J|\mbox{$x$-spin down}\rangle_S,$$
 
 each with probability 1/2. In the former case, $J$ ends up with the determinate measurement record “spin up”, and in the later she ends up with the determinate measurement record “spin down”.
 
@@ -89,7 +89,7 @@ In contrast, no such collapse occurs on Everett’s proposal. Rather, the post-m
 
 Further, Everett held that one might, at least in principle, show by means of a Wigner’s Friend interference experiment that the post-measurement state is in fact $\boldsymbol{E}$. Consider an observable $\boldsymbol{A}$ of the composite system $J{+}S$ that has state $\boldsymbol{E}$ as an eigenstate corresponding to eigenvalue +1 and the orthogonal state
 
-$$\frac{1}{\sqrt{2}}(|\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S - |\ldquo\mbox{$x$-spin down}\rdquo\rangle_J|\mbox{$x$-spin down}\rangle_S).$$
+$$\frac{1}{\sqrt{2}}(|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S - |{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J|\mbox{$x$-spin down}\rangle_S).$$
 
 as an eigenstate corresponding to eigenvalue $-1.$ If Everett is right and $\boldsymbol{E}$ is in fact the post-measurement state, then an observation of $\boldsymbol{A}$ would always yield $+1.$ But if a collapse occurs in the interaction between $J$ and $S,$ then an $\boldsymbol{A}$-measurement might yield $+1$ or $-1,$ each with probability 1/2 since the post-measurement collapsed states are at 45 degree angles to the rays containing the eigenstates of $\boldsymbol{A}$.
 
@@ -123,11 +123,11 @@ $$\alpha |\!\uparrow_x\rangle_{S_k} + \beta |\!\downarrow_x\rangle_{S_k}.$$
 
 Suppose that M interacts with each system in turn and perfectly correlates its $k$th memory register with the $x$-spin of system $S_k$ by the linear dynamics. This will produce an increasingly complicated entangled superposition of different sequences of measurement outcomes. After one measurement, the state of M and $S_1$ will be:
 
-$$\alpha |\ldquo{\uparrow}\rdquo\rangle_M |\!\uparrow\rangle_{S_1} + \beta |\ldquo{\downarrow}\rdquo\rangle_M |\!\downarrow\rangle_{S_1}.$$
+$$\alpha |{\text{“}}{\uparrow}{\text{”}}\rangle_M |\!\uparrow\rangle_{S_1} + \beta |{\text{“}}{\downarrow}{\text{”}}\rangle_M |\!\downarrow\rangle_{S_1}.$$
 
 After two measurements, the state of M, $S_1$, and $S_2$ will be
 
-$$\begin{aligned} \alpha^2 |\ldquo{\uparrow\uparrow}\rdquo\rangle_M |\!\uparrow\rangle_{S_1} |\!\uparrow\rangle_{S_2} &+ \alpha\beta |\ldquo{\uparrow\downarrow}\rdquo\rangle_M |\!\uparrow\rangle_{S_1} |\!\downarrow\rangle_{S_2} \\ &+ \beta\alpha |\ldquo{\downarrow\uparrow}\rdquo\rangle_M |\!\downarrow\rangle_{S_1} |\!\uparrow\rangle_{S_2} + \beta^2 |\ldquo{\downarrow\downarrow}\rdquo\rangle_M |\!\downarrow\rangle_{S_1} |\!\downarrow_x\rangle_{S_2}. \end{aligned}$$
+$$\begin{aligned} \alpha^2 |{\text{“}}{\uparrow\uparrow}{\text{”}}\rangle_M |\!\uparrow\rangle_{S_1} |\!\uparrow\rangle_{S_2} &+ \alpha\beta |{\text{“}}{\uparrow\downarrow}{\text{”}}\rangle_M |\!\uparrow\rangle_{S_1} |\!\downarrow\rangle_{S_2} \\ &+ \beta\alpha |{\text{“}}{\downarrow\uparrow}{\text{”}}\rangle_M |\!\downarrow\rangle_{S_1} |\!\uparrow\rangle_{S_2} + \beta^2 |{\text{“}}{\downarrow\downarrow}{\text{”}}\rangle_M |\!\downarrow\rangle_{S_1} |\!\downarrow_x\rangle_{S_2}. \end{aligned}$$
 
 Here there are four branches, and again the typically measure for each branch is the norm-squared of the associated amplitude. After $k$ measurements in the present case there will be $2^k$ terms representing all possible sequences of records.
 
@@ -197,15 +197,15 @@ The second is a point to which Everett repeatedly returned in his deductions of 
 
 The idea is that if there is no collapse of the quantum-mechanical state, an ideal modeled observer like $J$ would have the sure-fire disposition *falsely* to report and hence to believe that she had a perfectly ordinary, fully sharp and determinate measurement record. The trick is to consider not what result the observer got, but rather whether she believes that she got *some* specific determinate result. If the post-measurement state was:
 
-$$ |\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S $$
+$$ |{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S $$
 
 then $J$ would report “I got a determinate result, either spin up or spin down” and presumably so believe. And she would make precisely the same report and believe that she got a determinate result if she ended up in the post-measurement state:
 
-$$|\ldquo\mbox{$x$-spin down}\rdquo\rangle_J |\mbox{$x$-spin down}\rangle_S$$
+$$|{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J |\mbox{$x$-spin down}\rangle_S$$
 
 So, by the linearity of the dynamics, $J$ would *falsely* report “I got a determinate result, either spin up or spin down” and believe that she got a determinate result when in post-measurement state $\boldsymbol{E}$:
 
-$$\frac{1}{\sqrt{2}}(|\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S + |\ldquo\mbox{$x$-spin down}\rdquo\rangle_J|\mbox{$x$-spin down}\rangle_S). $$
+$$\frac{1}{\sqrt{2}}(|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S + |{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J|\mbox{$x$-spin down}\rangle_S). $$
 
 Thus, insofar as her beliefs agree with her sure-fire dispositions to report that she got a fully determinate result, it would seem to $J$ that she got a perfectly determinate ordinary measurement result even when she did not. That is, she does not determinately believe that she got “spin up”, and she does not determinately believe that she got “spin down”, but she does determinately believe that she got “*either* spin up or spin down.”
 
@@ -295,11 +295,11 @@ On the bare theory there is no distinction between absolute and relative states 
 
 Since $J$ would report that she had a determinate result in post-measurement state:
 
-$$|\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S$$
+$$|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S$$
 
 and would report that she had a determinate result in post-measurement state:
 
-$$|\ldquo\mbox{$x$-spin down}\rdquo\rangle_J |\mbox{$x$-spin down}\rangle_S$$
+$$|{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J |\mbox{$x$-spin down}\rangle_S$$
 
 $J$ would, by the linearity of the dynamics, also report that she got a perfectly determinate result, either spin up or spin down, in the post-measurement state $J$ gets when observing $S$ in state
 
@@ -307,7 +307,7 @@ $$ \alpha|\mbox{$x$-spin up}\rangle_S + \beta|\mbox{$x$-spin down}\rangle_S.$$
 
 Assuming that she perfectly correlates her record with the $x$-spin of $S$ in a way that does not disturb its spin, then on the linear dynamics (rule 4a), the resultant post-measurement state in this case is
 
-$$\alpha|\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S + \beta|\ldquo\mbox{$x$-spin down}\rdquo\rangle_J|\mbox{$x$-spin down}\rangle_S.$$
+$$\alpha|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S + \beta|{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J|\mbox{$x$-spin down}\rangle_S.$$
 
 If asked in this state $J$ would be in a superposition of reporting “I got a determinate result, either spin up or spin down” in the first branch and reporting “I got a determinate result, either spin up or spin down” in the second branch, which is an eigenstate of reporting “I got a determinate result, either spin up or spin down.” Hence, if we assume that her reports are in fact true of her experience, it would *appear* to $J$ that she got a perfectly determinate ordinary measurement result even when she did not determinately get “spin up” and she did not determinately get “spin down”. One might think of this as a *disjunctive experience*. The disjunctive experience is not an experience of either ordinary determinate result, but it is one where the observer is convinced that her result is “determinately spin up *or* determinately spin down”.
 
@@ -327,7 +327,7 @@ The many-minds theory distinguishes between an observer’s *physical state* and
 
 On this dynamics, then, if a measurement interaction between $J$ and $S$ produces post-measurement state
 
-$$\alpha|\ldquo\mbox{$x$-spin up}\rdquo\rangle_J |\mbox{$x$-spin up}\rangle_S + \beta|\ldquo\mbox{$x$-spin down}\rdquo\rangle_J|\mbox{$x$-spin down}\rangle_S,$$
+$$\alpha|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S + \beta|{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J|\mbox{$x$-spin down}\rangle_S,$$
 
 then one should expect $|\alpha|^2$proportion of $J$’s minds to end up associated with the result “spin up” (the first term of the expression) and $|\beta|^2$proportion of $J$’s minds to end up associated with the result “spin down” (the second term of the expression). We will also suppose that the mental dynamics is memory-preserving so that once a mind is associated with a particular branch it remains associated with the descendants of that branch. See Barrett 1995 for a discussion of the dynamics.
 

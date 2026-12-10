@@ -204,17 +204,17 @@ $R$
 
 **(14)**
 
-$\hat{z}(z\! =\! z \amp R) = \hat{z}(z\! =\! z)$
+$\hat{z}(z\! =\! z \mathbin{\&} R) = \hat{z}(z\! =\! z)$
 
 **(15)**
 
-$\hat{z}(z\! =\! z \amp S) = \hat{z}(z\! =\! z $)
+$\hat{z}(z\! =\! z \mathbin{\&} S) = \hat{z}(z\! =\! z $)
 
 **(16)**
 
 $S$
 
-(The hat over a variable symbolizes the description operator: so “$\hat{z}$” means *the $z$ such that …*) This is because (13) and (14) are logically equivalent, as are (15) and (16), while the only difference between (14) and (15) is that (14) contains the expression (Davidson calls it a “singular term”) “$\hat{z} (z\! =\! z \amp R)$” whereas (15) contains “$\hat{z} (z\! =\! z \amp S)$”,
+(The hat over a variable symbolizes the description operator: so “$\hat{z}$” means *the $z$ such that …*) This is because (13) and (14) are logically equivalent, as are (15) and (16), while the only difference between (14) and (15) is that (14) contains the expression (Davidson calls it a “singular term”) “$\hat{z} (z\! =\! z \mathbin{\&} R)$” whereas (15) contains “$\hat{z} (z\! =\! z \mathbin{\&} S)$”,
 
 > and these refer to the same thing if *S* and *R* are alike in truth value. Hence any two sentences have the same reference if they have the same truth value. (1984: 19)
 

@@ -254,12 +254,12 @@ $\mathcal{M}$, $w \models U \varphi$    iff    for all *v*  , $\mathcal
 
 With this modality, the language gains greater expressive power to define generic preference notions related to the lifting problem. We provide one example:
 
-$$\varphi\geq^{\forall\exists}\psi \coloneq U(\varphi\rightarrow\lozenge^{\geq}\psi).$$
+$$\varphi\geq^{\forall\exists}\psi \mathbin{\,:=\,} U(\varphi\rightarrow\lozenge^{\geq}\psi).$$
 
 We can read $\varphi\geq^{\forall\exists}\psi$ as “for each *φ*-world, there exists a *ψ*-world which is as good as that *φ*-world”. We can define other notions of generic preference in a similar manner. For instance, $\forall\exists$-preference and $\exists\exists$-preference can be defined in the language as follows:
 
-1. $\varphi\geq^{\forall\exists}\psi \coloneq U(\varphi\rightarrow\langle\geq\rangle\psi)$
-2. $\varphi\geq^{\exists\exists}\psi \coloneq E(\varphi\land\langle\geq\rangle\psi)$
+1. $\varphi\geq^{\forall\exists}\psi \mathbin{\,:=\,} U(\varphi\rightarrow\langle\geq\rangle\psi)$
+2. $\varphi\geq^{\exists\exists}\psi \mathbin{\,:=\,} E(\varphi\land\langle\geq\rangle\psi)$
 
 Van Benthem, Girard, and Roy (2009) argue that $\geq^{\forall\forall}$ under *ceteris paribus* represents the notion of “preference” intended by von Wright (1963)[^wright-1963] in his seminal work on preference logic and offers an axiomatization for it. The logic of *ceteris paribus* preference will be discussed in Section 6.
 
@@ -269,7 +269,7 @@ Halpern (1997)[^halpern-1997] proposed a complete axiomatization for the logic o
 
 Given a preference model $\mathcal{M}=(W, \succeq, V)$, the preference formula is interpreted as follows:
 
-> $\mathcal{M} \models \varphi > \psi$ iff $\llbracket \varphi \rrbracket _{\mathcal{M}}$ is nonempty, $\forall v \in \llbracket \psi \rrbracket _{\mathcal{M}}\exists u \in \llbracket \varphi \rrbracket _{\mathcal{M}}$ such that $u\succ v$ and *u* dominates $\llbracket \psi \rrbracket _{\mathcal{M}}$
+> $\mathcal{M} \models \varphi > \psi$ iff $\mathopen{[\![} \varphi \mathclose{]\!]} _{\mathcal{M}}$ is nonempty, $\forall v \in \mathopen{[\![} \psi \mathclose{]\!]} _{\mathcal{M}}\exists u \in \mathopen{[\![} \varphi \mathclose{]\!]} _{\mathcal{M}}$ such that $u\succ v$ and *u* dominates $\mathopen{[\![} \psi \mathclose{]\!]} _{\mathcal{M}}$
 
 and *u* dominates *V* if there is no $v' \in V$ such that $v'\succ u$.
 
@@ -288,9 +288,9 @@ The complete axiomatization of Halpern (1997)[^halpern-1997] when $\succeq$ is a
 
 A recent paper by Shi and Sun (2021) explores an alternative method of preference lifting known as the Egli-Milner order. This bidirectional approach, formally defined below, considers both the best and worst elements across sets, aligning with the maximin principle of favorably balancing the worst outcomes:
 
-$$\mathcal{M}, w \models \varphi \geq \psi \text{ iff } \begin{cases} (1) \ \forall x \in \llbracket\varphi\rrbracket_w \ \exists y \in \llbracket\psi\rrbracket_w : x \succeq_w y; \\ (2) \ \forall x \in \llbracket\psi\rrbracket_w \ \exists y \in \llbracket\varphi\rrbracket_w : y \succeq_w x \end{cases}$$
+$$\mathcal{M}, w \models \varphi \geq \psi \text{ iff } \begin{cases} (1) \ \forall x \in \mathopen{[\![}\varphi\mathclose{]\!]}_w \ \exists y \in \mathopen{[\![}\psi\mathclose{]\!]}_w : x \succeq_w y; \\ (2) \ \forall x \in \mathopen{[\![}\psi\mathclose{]\!]}_w \ \exists y \in \mathopen{[\![}\varphi\mathclose{]\!]}_w : y \succeq_w x \end{cases}$$
 
-where $\llbracket\varphi\rrbracket_w$ denotes the set of *w*-accessible worlds that satisfy *φ*. Traditionally applied in fields like denotational semantics, Shi and Sun (2021) extend the Egli-Milner order to preference logic by developing a complete axiomatic system for the “convex order” derived from a total pre-order.
+where $\mathopen{[\![}\varphi\mathclose{]\!]}_w$ denotes the set of *w*-accessible worlds that satisfy *φ*. Traditionally applied in fields like denotational semantics, Shi and Sun (2021) extend the Egli-Milner order to preference logic by developing a complete axiomatic system for the “convex order” derived from a total pre-order.
 
 ## 4. Reason-based preference
 

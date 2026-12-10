@@ -126,7 +126,7 @@ Other than the truth predicate, we will assume that our language is interpreted 
 
 Clauses (1) and (2) simply specify what it is for $M$ to be a classical model of the $\boldsymbol{T}$-free fragment of $L$. Clauses (3) and (4) ensure that $L$, when interpreted, can talk about its own sentences. Given a ground model, we will consider the prospects of providing a satisfying interpretation of $\boldsymbol{T}$. The most obvious desideratum is that the ground model, expanded to include an interpretation of $\boldsymbol{T}$, satisfy Tarski’s T-biconditionals, i.e., the biconditionals of the form
 
-$$ \boldsymbol{T}\lsquo A\rsquo \text{ iff } A $$
+$$ \boldsymbol{T}{\text{‘}} A{\text{’}} \text{ iff } A $$
 
 for each $A \in$ $\textit{Sent}_L$.
 
@@ -172,11 +172,11 @@ Re (2): The only potential problematic self-reference is in the sentence $\bolds
 
 Proof of (3). Suppose that $M_3 ' = \langle D_3 ,I_3 '\rangle$ is a classical expansion of $M_3$ to all of $L_3$. Since $M_3 '$ is an expansion of $M_3, I_3$ and $I_3 '$ agree on all the names of $L_3$. So
 
-$$ I_3 '(\lambda) = I_3 (\lambda) = \neg \boldsymbol{T}\lambda = I_3(\lsquo \neg \boldsymbol{T}\lambda \rsquo) = I_3 '(\lsquo \neg \boldsymbol{T}\lambda\rsquo). $$
+$$ I_3 '(\lambda) = I_3 (\lambda) = \neg \boldsymbol{T}\lambda = I_3({\text{‘}} \neg \boldsymbol{T}\lambda {\text{’}}) = I_3 '({\text{‘}} \neg \boldsymbol{T}\lambda{\text{’}}). $$
 
 So the sentences $\boldsymbol{T}\lambda$ and $\boldsymbol{T}$‘$\neg \boldsymbol{T}\lambda$’ have the same truth value in $M_3 '$. So the T-biconditional
 
-$$ \boldsymbol{T}\lsquo \neg \boldsymbol{T}\lambda\rsquo \equiv \neg \boldsymbol{T}\lambda $$
+$$ \boldsymbol{T}{\text{‘}} \neg \boldsymbol{T}\lambda{\text{’}} \equiv \neg \boldsymbol{T}\lambda $$
 
 is false in $M_3 '$.
 
@@ -389,13 +389,13 @@ Suppose that $L$ is a truth language, and that $M = \langle D,I\rangle$ is a gro
 
 We now illustrate these concepts with an example. The example will also illustrate a new concept to be defined afterwards.
 
-**Example 3.9** Suppose that $L$ is a truth language containing nonquote names $\beta , \alpha_0, \alpha_1, \alpha_2, \alpha_3,\ldots$, and unary predicates $G$ and $\boldsymbol{T}$. Let $B$ be the sentence $$ \boldsymbol{T}\beta \vee \forall x\forall y(Gx \amp \neg \boldsymbol{T}x \amp Gy \amp \neg \boldsymbol{T}y \supset x=y). $$
+**Example 3.9** Suppose that $L$ is a truth language containing nonquote names $\beta , \alpha_0, \alpha_1, \alpha_2, \alpha_3,\ldots$, and unary predicates $G$ and $\boldsymbol{T}$. Let $B$ be the sentence $$ \boldsymbol{T}\beta \vee \forall x\forall y(Gx \mathbin{\&} \neg \boldsymbol{T}x \mathbin{\&} Gy \mathbin{\&} \neg \boldsymbol{T}y \supset x=y). $$
 
-Let $A_0$ be the sentence $\exists x(Gx \amp \neg \boldsymbol{T}x)$. And for each $n \ge 0$, let $A_{n+1}$ be the sentence $\boldsymbol{T}\alpha_n$. Consider the following ground model $M = \langle D,I\rangle$
+Let $A_0$ be the sentence $\exists x(Gx \mathbin{\&} \neg \boldsymbol{T}x)$. And for each $n \ge 0$, let $A_{n+1}$ be the sentence $\boldsymbol{T}\alpha_n$. Consider the following ground model $M = \langle D,I\rangle$
 
 $$\begin{align} D &= \textit{Sent}_L \\ I(\beta) &= B \\ I(\alpha_n) &= A_n \\ I(G)(A) &= \mathbf{t} \text{ iff } A = A_n \text{ for some } n \end{align}$$
 
-Thus, the extension of $G$ is the following set of sentences: $\{A_0, A_1, A_2, A_3 , \ldots \} = \{\exists x(Gx \amp \neg \boldsymbol{T}x), \boldsymbol{T}\alpha_0, \boldsymbol{T}\alpha_1, \boldsymbol{T} \alpha_2, \boldsymbol{T}\alpha_3 , \ldots \}$. Let $h$ be any hypothesis for which we have, $h(B) = \mathbf{f}$ and for each natural number $n$,
+Thus, the extension of $G$ is the following set of sentences: $\{A_0, A_1, A_2, A_3 , \ldots \} = \{\exists x(Gx \mathbin{\&} \neg \boldsymbol{T}x), \boldsymbol{T}\alpha_0, \boldsymbol{T}\alpha_1, \boldsymbol{T} \alpha_2, \boldsymbol{T}\alpha_3 , \ldots \}$. Let $h$ be any hypothesis for which we have, $h(B) = \mathbf{f}$ and for each natural number $n$,
 
 $$ h(A_n) = \mathbf{f}. $$
 
@@ -419,15 +419,15 @@ Suppose that $L$ is a truth language, and that $M = \langle D,I\rangle$ is a gro
 
 **Theorem 3.12**
 
-Suppose that $L$ is a truth language, and that $M = \langle D,I\rangle$ is a ground model. Then, for every sentence $A$ of $L$, the following is valid in $M$ by $\boldsymbol{T}^{\#}$: $$ \boldsymbol{T}\lsquo \neg A\rsquo \equiv \neg \boldsymbol{T}\lsquo A\rsquo. $$
+Suppose that $L$ is a truth language, and that $M = \langle D,I\rangle$ is a ground model. Then, for every sentence $A$ of $L$, the following is valid in $M$ by $\boldsymbol{T}^{\#}$: $$ \boldsymbol{T}{\text{‘}} \neg A{\text{’}} \equiv \neg \boldsymbol{T}{\text{‘}} A{\text{’}}. $$
 
 **Theorem 3.13**
 
-There is a truth language $L$ and a ground model $M = \langle D,I\rangle$ and a sentence $A$ of $L$ such that the following is *not* valid in $M$ by $\boldsymbol{T}^*$: $$ \boldsymbol{T}\lsquo \neg A\rsquo \equiv \neg \boldsymbol{T}\lsquo A\rsquo. $$
+There is a truth language $L$ and a ground model $M = \langle D,I\rangle$ and a sentence $A$ of $L$ such that the following is *not* valid in $M$ by $\boldsymbol{T}^*$: $$ \boldsymbol{T}{\text{‘}} \neg A{\text{’}} \equiv \neg \boldsymbol{T}{\text{‘}} A{\text{’}}. $$
 
 Gupta and Belnap 1993, Section 6C, note similar advantages of $\boldsymbol{T}^{\#}$ over $\boldsymbol{T}^*$. For example, $\boldsymbol{T}^{\#}$ does, but $\boldsymbol{T}^*$ does not, validate the following semantic principles:
 
-$$\begin{align} \boldsymbol{T}\lsquo A \amp B\rsquo &\equiv \boldsymbol{T}\lsquo A\rsquo \amp \boldsymbol{T}\lsquo B\rsquo \\ \boldsymbol{T}\lsquo A \vee B\rsquo &\equiv \boldsymbol{T}\lsquo A\rsquo \vee \boldsymbol{T}\lsquo B\rsquo \end{align}$$
+$$\begin{align} \boldsymbol{T}{\text{‘}} A \mathbin{\&} B{\text{’}} &\equiv \boldsymbol{T}{\text{‘}} A{\text{’}} \mathbin{\&} \boldsymbol{T}{\text{‘}} B{\text{’}} \\ \boldsymbol{T}{\text{‘}} A \vee B{\text{’}} &\equiv \boldsymbol{T}{\text{‘}} A{\text{’}} \vee \boldsymbol{T}{\text{‘}} B{\text{’}} \end{align}$$
 
 Gupta and Belnap remain noncommittal about which of $\boldsymbol{T}^{\#}$ and $\boldsymbol{T}^*$ (and a further alternative that they define, $\boldsymbol{T}^c)$ is preferable.
 
@@ -449,11 +449,11 @@ First, they suggest that the signification of $\boldsymbol{T}$, given a ground m
 
 Gupta and Belnap’s related suggestion concerning the ‘iff’ in the T-biconditionals is that, rather than being the classical biconditional, this ‘iff’ is the distinctive biconditional used to *define* a previously undefined concept. In 1993, Gupta and Belnap present the revision theory of truth as a special case of a revision theory of *circularly defined concepts*. Suppose that $L$ is a language with a unary predicate $F$ and a binary predicate $R$. Consider a new concept expressed by a predicate $G$, introduced through a definition like this:
 
-$$ Gx =_{df} \forall y(Ryx \supset Fx) \vee \exists y(Ryx \amp Gx). $$
+$$ Gx =_{df} \forall y(Ryx \supset Fx) \vee \exists y(Ryx \mathbin{\&} Gx). $$
 
 Suppose that we start with a domain of discourse, $D$, and an interpretation of the predicate $F$ and the relation symbol $R$. Gupta and Belnap’s revision-theoretic treatment of concepts thus circularly introduced allows one to give categorical verdicts, for certain $d \in D$ about whether or not $d$ satisfies $G$. Other objects will be unstable relative to $G$: we will be able categorically to assert neither that $d$ satisfies $G$ nor that d does not satisfy $G$. In the case of truth, Gupta and Belnap take the set of T-biconditionals of the form
 
-$$\tag{10} \boldsymbol{T}\lsquo A\rsquo =_{df} A $$
+$$\tag{10} \boldsymbol{T}{\text{‘}} A{\text{’}} =_{df} A $$
 
 together to give the definition of the concept of truth. It is their treatment of ‘$=_{df}$’ (the ‘iff’ of definitional concept introduction), together with the T-biconditionals of the form (10), that determine the revision rule $\tau_M$.
 
@@ -485,7 +485,7 @@ It is worth seeing how a theory of truth might violate this principle. Consider 
 
 (11) is true
 
-As noted above, Kripke’s three-valued semantics allows three truth values, true $(\mathbf{t})$, false $(\mathbf{f})$, and neither $(\mathbf{n})$. Given a ground model $M = \langle D,I\rangle$ for a truth language $L$, the candidate interpretations of $\boldsymbol{T}$ are three-valued interpretations, i.e., functions $h:D \rightarrow \{\mathbf{t}, \mathbf{f}, \mathbf{n}\}$. Given a three-valued interpretation of $\boldsymbol{T}$, and a scheme for evaluating the truth value of composite sentences in terms of their parts, we can specify a truth value $\textit{Val}_{M+h}(A) = \mathbf{t}, \mathbf{f}$ or $\mathbf{n}$, for every sentence $A$ of $L$. The central theorem of the three-valued semantics is that, given any ground model $M$, there is a three-valued interpretation h of $\boldsymbol{T}$ so that, for every sentence $A$, we have $\textit{Val}_{M+h}(\boldsymbol{T}\lsquo A\rsquo) = \textit{Val}_{M+h}(A)$.[^note-8] We will call such an interpretation of $\boldsymbol{T}$ an *acceptable* interpretation. Our point here is this: if there’s a truth-teller, as in (11), then there is not only one acceptable interpretation of $\boldsymbol{T}$; there are three: one according to which (11) is true, one according to which (11) is false, and one according to which (11) is neither. Thus, there is no single “correct” interpretation of $\boldsymbol{T}$ given a ground model M. Thus the three-valued semantics seems to violate the supervenience of semantics.[^note-9]
+As noted above, Kripke’s three-valued semantics allows three truth values, true $(\mathbf{t})$, false $(\mathbf{f})$, and neither $(\mathbf{n})$. Given a ground model $M = \langle D,I\rangle$ for a truth language $L$, the candidate interpretations of $\boldsymbol{T}$ are three-valued interpretations, i.e., functions $h:D \rightarrow \{\mathbf{t}, \mathbf{f}, \mathbf{n}\}$. Given a three-valued interpretation of $\boldsymbol{T}$, and a scheme for evaluating the truth value of composite sentences in terms of their parts, we can specify a truth value $\textit{Val}_{M+h}(A) = \mathbf{t}, \mathbf{f}$ or $\mathbf{n}$, for every sentence $A$ of $L$. The central theorem of the three-valued semantics is that, given any ground model $M$, there is a three-valued interpretation h of $\boldsymbol{T}$ so that, for every sentence $A$, we have $\textit{Val}_{M+h}(\boldsymbol{T}{\text{‘}} A{\text{’}}) = \textit{Val}_{M+h}(A)$.[^note-8] We will call such an interpretation of $\boldsymbol{T}$ an *acceptable* interpretation. Our point here is this: if there’s a truth-teller, as in (11), then there is not only one acceptable interpretation of $\boldsymbol{T}$; there are three: one according to which (11) is true, one according to which (11) is false, and one according to which (11) is neither. Thus, there is no single “correct” interpretation of $\boldsymbol{T}$ given a ground model M. Thus the three-valued semantics seems to violate the supervenience of semantics.[^note-9]
 
 The RTT does not assign a truth value to the truth-teller, (11). Rather, it gives an analysis of the kind of reasoning that one might engage in with respect to the truth-teller: If we start with a hypothesis $h$ according to which (11) is true, then upon revision (11) remains true. And if we start with a hypothesis $h$ according to which (11) is not true, then upon revision (11) remains not true. And that is all that the concept of truth leaves us with. Given this behaviour of (11), the RTT tells us that (11) is neither categorically true nor categorically false, but this is quite different from a verdict that (11) is neither true nor false.
 
@@ -505,7 +505,7 @@ To obtain a signification of $\boldsymbol{T}$ and a notion of validity based on 
 
 ### 5.1 Three-valued semantics
 
-We have given only the barest exposition of the three-valued semantics, in our discussion of the supervenience of the signification of truth, above. Given a truth language $L$ and a ground model $M$, we defined an *acceptable* three-valued interpretation of $\boldsymbol{T}$ as an interpretation $h:D \rightarrow \{\mathbf{t}, \mathbf{f}, \mathbf{n}\}$ such that $\textit{Val}_{M+h}(\boldsymbol{T}\lsquo A\rsquo) = \textit{Val}_{M+h}(A)$ for each sentence $A$ of $L$. In general, given a ground model $M$, there are many acceptable interpretations of $\boldsymbol{T}$. Suppose that each of these is indeed a truly acceptable interpretation. Then the three-valued semantics violates the supervenience of the signification of $\boldsymbol{T}$.
+We have given only the barest exposition of the three-valued semantics, in our discussion of the supervenience of the signification of truth, above. Given a truth language $L$ and a ground model $M$, we defined an *acceptable* three-valued interpretation of $\boldsymbol{T}$ as an interpretation $h:D \rightarrow \{\mathbf{t}, \mathbf{f}, \mathbf{n}\}$ such that $\textit{Val}_{M+h}(\boldsymbol{T}{\text{‘}} A{\text{’}}) = \textit{Val}_{M+h}(A)$ for each sentence $A$ of $L$. In general, given a ground model $M$, there are many acceptable interpretations of $\boldsymbol{T}$. Suppose that each of these is indeed a truly acceptable interpretation. Then the three-valued semantics violates the supervenience of the signification of $\boldsymbol{T}$.
 
 Suppose, on the other hand, that, for each ground model $M$, we can isolate a privileged acceptable interpretation as *the* correct interpretation of $\boldsymbol{T}$. Gupta and Belnap present a number of considerations against the three-valued semantics, so conceived. (See Gupta & Belnap 1993, Chapter 3.)[^gupta-1993] One principal argument is that the central theorem, i.e., that for each ground model there is an acceptable interpretation, only holds when the underlying language is expressively impoverished in certain ways: for example, the three-valued approach fails if the language has a connective ${\sim}$ with the following truth table:
 
@@ -553,7 +553,7 @@ $$ Gx =_{df} A(x,G) $$
 
 where $A(x,G)$ is the formula
 
-$$ \forall y(Ryx \supset Fx) \vee \exists y(Ryx \amp Gx). $$
+$$ \forall y(Ryx \supset Fx) \vee \exists y(Ryx \mathbin{\&} Gx). $$
 
 In this context, a *ground model* is a classical model $M = \langle D,I\rangle$ of the language $L$: we start with a domain of discourse, $D$, and an interpretation of the predicate $F$ and the relation symbol $R$. We would like to extend $M$ to an interpretation of the language $L + G$. So, in this context, an hypothesis will be thought of as an hypothesized extension for the newly introduced concept $G$. Formally, a hypothesis is simply a function $h:D \rightarrow \{\mathbf{t}, \mathbf{f}\}$. Given a hypothesis $h$, we take $M+h$ to be the classical model $M+h = \langle D,I'\rangle$, where $I'$ interprets $F$ and $R$ in the same way as $I$, and where $I'(G) = h$. Given a hypothesized interpretation $h$ of $G$, we generate a new interpretation of $G$ as follows: and object $d \in D$ is in the new extension of $G$ just in case the defining formula $A(x,G)$ is true of $d$ in the model $M+h$. Formally, we use the ground model $M$ and the definition $D$ to define a *revision rule*, $\delta_{D,M}$, mapping hypotheses to hypotheses, i.e., hypothetical interpretations of $G$ to hypothetical interpretations of $G$. In particular, for any formula $B$ with one free variable $x$, and $d \in D$, we can define the truth value $\textit{Val}_{M+h,d}(B)$ in the standard way. Then,
 

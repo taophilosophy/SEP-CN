@@ -21,9 +21,9 @@ In fact, in his 1943 review of Carnap’s (1942), Church gives a version of the 
 
 The following is a somewhat pared down version of Church’s argument (cf. the entry on [truth values](../t/truth-values.md)):
 
-$$ \tag{1} S $$ $$ \tag{2} \{x: x = x \amp \{ \textrm{not-}S\} = \Lambda $$ $$ \tag{3} \Lambda = \Lambda $$
+$$ \tag{1} S $$ $$ \tag{2} \{x: x = x \mathbin{\&} \{ \textrm{not-}S\} = \Lambda $$ $$ \tag{3} \Lambda = \Lambda $$
 
-Here $S$ is any true sentence. $\Lambda$ is the empty set. Line (1) records that $S$ is true. Line (2) is obviously true since “not-S” is false, and so $\{x: x = x \amp \textrm{not-}S\}$ has no elements. (1) and (2) are logically equivalent, so assuming that logically equivalent sentences have the same denotation, (1) and (2) denote the same thing. (3) may be derived from (2) by (A). Thus (1) and (3) must have the same denotation; but as Church exclaims, they are as different as can be: “one sentence is L-true and the other not!” ((3) is “L-true” (a logical truth), while $S$ may be assumed not to be.)
+Here $S$ is any true sentence. $\Lambda$ is the empty set. Line (1) records that $S$ is true. Line (2) is obviously true since “not-S” is false, and so $\{x: x = x \mathbin{\&} \textrm{not-}S\}$ has no elements. (1) and (2) are logically equivalent, so assuming that logically equivalent sentences have the same denotation, (1) and (2) denote the same thing. (3) may be derived from (2) by (A). Thus (1) and (3) must have the same denotation; but as Church exclaims, they are as different as can be: “one sentence is L-true and the other not!” ((3) is “L-true” (a logical truth), while $S$ may be assumed not to be.)
 
 This argument relies not only on (A) but also on
 
@@ -211,7 +211,7 @@ In both the postscript (1968) and (1982), Church discusses another—now famous�
 
 See Smullyan 1947 and 1948. But now a further problem arises. Elaborating on remarks by Quine, Church notes that the following theorems are “hardly avoidable” if modal logic is formulated using sentential operators:
 
-$$\tag{4} \nsim F(x) \supset_x \hdot F(y) \supset_y x\ne y $$ $$\tag{5} (x) \sim \Diamond x\ne x $$ $$\tag{6} \Diamond[x \ne y] \supset_{xy} x\ne y.$$
+$$\tag{4} \mathord{\sim} F(x) \supset_x \mathbin{\mathbf{.}} F(y) \supset_y x\ne y $$ $$\tag{5} (x) \sim \Diamond x\ne x $$ $$\tag{6} \Diamond[x \ne y] \supset_{xy} x\ne y.$$
 
 (Note that Church adopts the following notational conventions from Russell’s (PM). First, a connective can take a variable as subscript: that variable becomes a universal quantifier whose scope is precisely that of the connective. Second, a dot placed before a connective or (as above) a quantifier brackets a proposition.) (6) follows from (4) and (5), which may be taken as axioms definitive of equality. Church says of (6) that it is a version of Murphy’s Law: What can go wrong will go wrong! He also formulates a parallel argument using belief in place of possibility:
 

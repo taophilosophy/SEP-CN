@@ -52,7 +52,7 @@ A function concept may now be called *extensional* if and only if it requires fu
 
 An issue from which conceptual confusion might arise is that the two terminologies potentially pass different verdicts on the function concept at work in the *λ*-calculus. To see this, consider the following two functions:
 
-$$\begin{align} \addone &:= \lambda x[x+1] \\ \addtwosubtractone &:= \lambda x[[x+2]-1] \end{align}$$
+$$\begin{align} {\mathbf{\scriptsize ADD}\text{-}\mathbf{\scriptsize ONE}} &:= \lambda x[x+1] \\ {\mathbf{\scriptsize ADD}\text{-}\mathbf{\scriptsize TWO}\text{-}\mathbf{\scriptsize SUBTRACT}\text{-}\mathbf{\scriptsize ONE}} &:= \lambda x[[x+2]-1] \end{align}$$
 
 These two functions are clearly extensionally equivalent: they assign the same value to the same input at the actual world. Moreover, given standard assumptions in possible worlds semantics, the two functions are also *intensionally* equivalent. If we assume that mathematical facts, like facts about addition and subtraction, are necessary in the sense that they are the same at every possible world, then we get that the two functions give the same value to the arguments at *every* possible world. So, an intensional function concept would require the two functions to be identical. In the *λ*-calculus, however, it’s not clear at all that we should identify the two functions. Formally speaking, without the help of some other principle, we cannot show that the two *λ*-terms denote the same function. Moreover, informally speaking, on the conception of *functions-as-rules*, it’s not even clear that we *should* identify them: the two terms involve genuinely different rules, and so we might be tempted to say that they denote different functions.
 
@@ -122,7 +122,7 @@ As defined earlier, a ***combinator*** is a *λ*-term with no free variables. On
 
 | Name | Definition & Comments |
 | ---- | --------------------- |
-| $\bS$ | $\lambda x[\lambda y[\lambda z[xz(yz)]]]$ Keep in mind that ‘$xz(yz)$’ is to be understood as the application $(xz)(yz)$ of $xz$ to $yz. \bS$ can thus be understood as a substitute-and-apply operator: $z$ ‘intervenes’ between $x$ and $y$: instead of applying $x$ to $y$, we apply $xz$ to $yz$. |
+| $\mathbf{S}$ | $\lambda x[\lambda y[\lambda z[xz(yz)]]]$ Keep in mind that ‘$xz(yz)$’ is to be understood as the application $(xz)(yz)$ of $xz$ to $yz. \mathbf{S}$ can thus be understood as a substitute-and-apply operator: $z$ ‘intervenes’ between $x$ and $y$: instead of applying $x$ to $y$, we apply $xz$ to $yz$. |
 | $\mathbf{K}$ | $\lambda x[\lambda y[x]]$ The value of $\mathbf{K}M$ is the constant function whose value for any argument is simply $M.$ |
 | $\mathbf{I}$ | $\lambda x[x]$ The identity function. |
 | $\mathbf{B}$ | $\lambda x[\lambda y[\lambda z[x(yz)]]]$ Recall that ‘$xyz$’ is to be understood as $(xy)z$, so this combinator is not a trivial identity function. |
@@ -146,9 +146,9 @@ Below is a table of notational conventions employed in this entry.
 
 ## 3. Brief history of *λ*-calculus
 
-*λ*-calculus arose from the study of functions as rules. Already the essential ingredients of the subject can be found in Frege’s pioneering work (Frege, 1893)[^frege-1893]. Frege observed, as we did above, that in the study of functions it is sufficient to focus on unary functions (i.e., functions that take exactly one argument). (The procedure of viewing a multiple-arity operation as a sequence of abstractions that yield an equivalent unary operation is called ***currying*** the operation. Perhaps it would be more historically accurate to call the operation ***fregeing***, but there are often miscarriages of justice in the appellation of mathematical ideas.) In the 1920s, the mathematician Moses Schönfinkel took the subject further with his study of so-called *combinators*. As was common in the early days of the subject, Schönfinkel was interested in the kinds of transformations that one sees in formal logic, and his combinators were intended to be a contribution to the foundations of formal logic. By analogy with the reduction that one sees in classical propositional logic with the Sheffer stroke, Schöfinkel established the astonishing result that the all functions (in the sense of all transformations) could be given in terms of the combinators $\mathbf{K}$ and $\bS$; later we will see the definition of these combinators.
+*λ*-calculus arose from the study of functions as rules. Already the essential ingredients of the subject can be found in Frege’s pioneering work (Frege, 1893)[^frege-1893]. Frege observed, as we did above, that in the study of functions it is sufficient to focus on unary functions (i.e., functions that take exactly one argument). (The procedure of viewing a multiple-arity operation as a sequence of abstractions that yield an equivalent unary operation is called ***currying*** the operation. Perhaps it would be more historically accurate to call the operation ***fregeing***, but there are often miscarriages of justice in the appellation of mathematical ideas.) In the 1920s, the mathematician Moses Schönfinkel took the subject further with his study of so-called *combinators*. As was common in the early days of the subject, Schönfinkel was interested in the kinds of transformations that one sees in formal logic, and his combinators were intended to be a contribution to the foundations of formal logic. By analogy with the reduction that one sees in classical propositional logic with the Sheffer stroke, Schöfinkel established the astonishing result that the all functions (in the sense of all transformations) could be given in terms of the combinators $\mathbf{K}$ and $\mathbf{S}$; later we will see the definition of these combinators.
 
-**Theorem** For every term $M$ made up of $\mathbf{K}$ and $\bS$ and the variable $x$, there exists a term $F$ (built only from $\mathbf{K}$ and $\bS)$ such that we can derive $Fx = M$.
+**Theorem** For every term $M$ made up of $\mathbf{K}$ and $\mathbf{S}$ and the variable $x$, there exists a term $F$ (built only from $\mathbf{K}$ and $\mathbf{S})$ such that we can derive $Fx = M$.
 
 (The proof that these two suffice to represent all functions is beyond the scope of this entry. For further discussion, see the entry on [combinatory logic](../l/logic-combinatory.md).) One can prove the theorem constructively: there is an algorithm that, given $M$, produces the required $F$. Church called this $F$ ‘$\lambda x[M]$’ (Church, 1932)[^church-1932].[^note-3] From this perspective, the *β*-rule can be justified: if ‘$\lambda x[M]$’ is to be a function $F$ satisfying $Fx = M$, then $\lambda x[M]$x should transform to $M$. This is just a special case of the more general principle that for all $N, (\lambda x[M])N$ should transform to $M[x := N]$.
 
@@ -156,7 +156,7 @@ Although today we have more clearly delimited systems of abstraction and rewriti
 
 The *λ*-calculus earns a special place in the history of logic because it was the source of the first undecidable problem. The problem is: given *λ*-terms $M$ and $N$, determine whether $M = N$. (A theory of equational reasoning about *λ*-terms has not yet been defined; the definition will come later.) This problem was shown to be undecidable.
 
-Another early problem in the *λ*-calculus was whether it is consistent at all. In this context, inconsistency means that all terms are equal: one can reduce any *λ*-term $M$ to any other *λ*-term $N$. That this is not the case is an early result of *λ*-calculus. Initially one had results showing that certain terms were not interconvertible (e.g., $\mathbf{K}$ and $\bS)$; later, a much more powerful result, the so-called Church-Rosser theorem, helped shed more light on *β*-conversion and could be used to give quick proofs of the non-inter-convertibility of whole classes of *λ*-terms. See below for more detailed discussion of consistency.
+Another early problem in the *λ*-calculus was whether it is consistent at all. In this context, inconsistency means that all terms are equal: one can reduce any *λ*-term $M$ to any other *λ*-term $N$. That this is not the case is an early result of *λ*-calculus. Initially one had results showing that certain terms were not interconvertible (e.g., $\mathbf{K}$ and $\mathbf{S})$; later, a much more powerful result, the so-called Church-Rosser theorem, helped shed more light on *β*-conversion and could be used to give quick proofs of the non-inter-convertibility of whole classes of *λ*-terms. See below for more detailed discussion of consistency.
 
 The *λ*-calculus was a somewhat obscure formalism until the 1960s, when, at last, a ‘mathematical’ semantics was found. Its relation to programming languages was also clarified. Till then the only models of *λ*-calculus were ‘syntactic’, that is, were generated in the style of Henkin and consisted of equivalence classes of *λ*-terms (for suitable notions of equivalence). Applications in the semantics of natural language, thanks to developments by Montague and other linguists, helped to ‘spread the word’ about the subject. Since then the *λ*-calculus enjoys a respectable place in mathematical logic, computer science, linguistics (see, e.g., Heim and Kratzer 1998)[^heim-1998], and kindred fields.
 
@@ -185,10 +185,10 @@ More generally, any sequence $s$—finite or infinite—starting with a *λ*-ter
 1. Continuing with *β*-reduction Example 2, the two-term sequence $$ (\lambda x[x])a, a $$ is a *β*-reduction sequence from $(\lambda x[x])a$ to $a$. If $a$ is a variable, then this *β*-reduction sequence cannot be prolonged, and there are no other *β*-reduction sequences commencing with $(\lambda x[x])a$; thus, the set of *β*-reduction sequences commencing with $(\lambda x[x])a$ is finite and contains no infinite sequences.
 1. The combinator $\boldsymbol{\Omega}$ has the curious property that $\Omega \rhd_{\beta ,1} \Omega$. Every term of every *β*-reduction sequence commencing with $\boldsymbol{\Omega}$ (finite or infinite) is equal to $\boldsymbol{\Omega}$.
 1. Consider the term $\mathbf{K}a\boldsymbol{\Omega}$. There are infinitely many reduction sequences commencing with this term:
-1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
-1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
-1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
-1. $\bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \rhd_{\beta ,1} \bK a\boldsymbol{\Omega} \ldots$ If $a$ is a variable, one can see that all finite reduction sequences commencing with $\bK a\boldsymbol{\Omega}$ end at $a$, and there is exactly one infinite reduction sequence.
+1. $\mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
+1. $\mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} \mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
+1. $\mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} \mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} \mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} a$
+1. $\mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} \mathbf{K} a\boldsymbol{\Omega} \rhd_{\beta ,1} \mathbf{K} a\boldsymbol{\Omega} \ldots$ If $a$ is a variable, one can see that all finite reduction sequences commencing with $\mathbf{K} a\boldsymbol{\Omega}$ end at $a$, and there is exactly one infinite reduction sequence.
 
 **Definition** A ***\(\beta\)-redex*** of a *λ*-term $M$ is (an occurrence of) a subterm of $M$ of the form $(\lambda x[P])Q$. (‘redex’ comes from ‘reducible expression.) A *β*-redex is simply a candidate for an application of *β*-reduction. Doing so, one ***contracts*** the *β*-redex. A term is said to be in ***\(\beta\)-normal form*** if it has no *β*-redexes.
 
@@ -295,7 +295,7 @@ The rule $\boldsymbol{\omega}$ has infinitely many hypotheses: on the assumption
 
 Is the *λ*-calculus consistent? The question might not be well-posed. The *λ*-calculus is not a logic for reasoning about propositions; there is no apparent notion of contradiction $(\bot)$ or a method of forming absurd propositions (e.g., $p \wedge \neg p)$. Thus ‘inconsistency’ of the *λ*-calculus cannot mean that $\bot$, or some formula tantamount to $\bot$, is derivable. A suitable notion of ‘consistent’ is, however, available. Intuitively, a logic is inconsistent if it permits us to derive too much. The theory **\(\lambda\)** is a theory of equations. We can thus take inconsistency of **\(\lambda\)** to mean: *all equations are derivable*. Such a property, if it were true of **\(\lambda\)**, would clearly show that **\(\lambda\)** is of little use as a formal theory.
 
-Early formulations of the idea of *λ*-calculus by A. Church were indeed inconsistent; see (Barendregt, 1985, appendix 2)[^barendregt-1985] or (Rosser, 1985) for a discussion. To take a concrete problem: how do we know that the equation $\bK = \mathbf{I}$ is not a theorem of **\(\lambda\)**? The two terms are obviously intuitively distinct. $\bK$ is a function of two arguments, whereas $\mathbf{I}$ is a function of one argument. If we could show that $\bK = \mathbf{I}$, then we could show that $\mathbf{KK} = \mathbf{IK}$, whence $\mathbf{KK} = \bK$ would be a theorem of **\(\lambda\)**, along with many other equations that strike us as intuitively unacceptable. But when we’re investigating a formal theory such as **\(\lambda\)**, intuitive unacceptability by no means implies underivability. What is missing is a deeper understanding of *β*-reduction.
+Early formulations of the idea of *λ*-calculus by A. Church were indeed inconsistent; see (Barendregt, 1985, appendix 2)[^barendregt-1985] or (Rosser, 1985) for a discussion. To take a concrete problem: how do we know that the equation $\mathbf{K} = \mathbf{I}$ is not a theorem of **\(\lambda\)**? The two terms are obviously intuitively distinct. $\mathbf{K}$ is a function of two arguments, whereas $\mathbf{I}$ is a function of one argument. If we could show that $\mathbf{K} = \mathbf{I}$, then we could show that $\mathbf{KK} = \mathbf{IK}$, whence $\mathbf{KK} = \mathbf{K}$ would be a theorem of **\(\lambda\)**, along with many other equations that strike us as intuitively unacceptable. But when we’re investigating a formal theory such as **\(\lambda\)**, intuitive unacceptability by no means implies underivability. What is missing is a deeper understanding of *β*-reduction.
 
 An early result that gave such an understanding is known as the Church-Rosser theorem:
 
@@ -305,13 +305,13 @@ An early result that gave such an understanding is known as the Church-Rosser th
 
 The Church-Rosser theorem gives us, among other things, that the plain *λ*-calculus—that is, the theory **\(\lambda\)** of equations between *λ*-terms—is consistent, in the sense that not all equations are derivable.
 
-As an illustration, we can use the Church-Rosser theorem to solve the earlier problem of showing that the two terms $\bK$ and $\mathbf{I}$ are not identified by **\(\lambda\)**. The two terms are in *β*-normal form, so from them there are no *β*-reduction sequences at all. If $\bK = \mathbf{I}$ were a theorem of **\(\lambda\)**, then there would be a term $M$ from which there is a *β*-reduction path to both $\mathbf{I}$ and $\bK$. The Church-Rosser theorem then implies the two paths diverging from $M$ can be merged. But this is impossible, since $\bK$ and $\mathbf{I}$ are distinct *β*-normal forms.
+As an illustration, we can use the Church-Rosser theorem to solve the earlier problem of showing that the two terms $\mathbf{K}$ and $\mathbf{I}$ are not identified by **\(\lambda\)**. The two terms are in *β*-normal form, so from them there are no *β*-reduction sequences at all. If $\mathbf{K} = \mathbf{I}$ were a theorem of **\(\lambda\)**, then there would be a term $M$ from which there is a *β*-reduction path to both $\mathbf{I}$ and $\mathbf{K}$. The Church-Rosser theorem then implies the two paths diverging from $M$ can be merged. But this is impossible, since $\mathbf{K}$ and $\mathbf{I}$ are distinct *β*-normal forms.
 
-The Church-Rosser theorem implies the existence of *β*-reduction sequences commencing from $\bK$ and from $\mathbf{I}$ that end at a common term. But there are no *β*-reduction sequences at all commencing from $\mathbf{I}$, because it is in *β*-normal form, and likewise for $\bK$.
+The Church-Rosser theorem implies the existence of *β*-reduction sequences commencing from $\mathbf{K}$ and from $\mathbf{I}$ that end at a common term. But there are no *β*-reduction sequences at all commencing from $\mathbf{I}$, because it is in *β*-normal form, and likewise for $\mathbf{K}$.
 
 **Theorem** **\(\lambda\)** is consistent, in the sense that not every equation is a theorem.
 
-To prove the theorem, it is sufficient to produce one underivable equation. We have already worked through an example: we used the Church-Rosser theorem to show that the equation $\bK = \mathbf{I}$ is not a theorem of **\(\lambda\)**. Of course, there’s nothing special about these two terms. A significant generalization of this result is available: *if $M$ and $N$ in \(\beta\)-normal form but $M$ is distinct from $N$, then the equation $M = N$ is not a theorem of **\(\lambda\)***. (This simple condition for underivability does not generally hold if we add additional rules of inference to **\(\lambda\)**.)
+To prove the theorem, it is sufficient to produce one underivable equation. We have already worked through an example: we used the Church-Rosser theorem to show that the equation $\mathbf{K} = \mathbf{I}$ is not a theorem of **\(\lambda\)**. Of course, there’s nothing special about these two terms. A significant generalization of this result is available: *if $M$ and $N$ in \(\beta\)-normal form but $M$ is distinct from $N$, then the equation $M = N$ is not a theorem of **\(\lambda\)***. (This simple condition for underivability does not generally hold if we add additional rules of inference to **\(\lambda\)**.)
 
 The theories **$\lambda \eta$** and **$\lambda \omega$** are likewise consistent. One can prove these consistency results along the lines of the consistency proof for **\(\lambda\)** by extending the Church-Rosser theorem to the wider senses of derivability of these theories.
 
@@ -352,21 +352,21 @@ For the definition of our *λ*-models, we work with ***valuations***—a concept
 
 As a useful piece of notation, for *ρ* a valuation in some applicative structure $(D,\cdot)$, $x$ a variable, and $d\in D$ an object, we define the valuation $\rho[x\mapsto d]$ by saying that: $$\rho[x\mapsto d](y)=\begin{cases} d & \text{ if }y=x\\ \rho(y) & \text{otherwise}\end{cases}$$ That is, $\rho[x\mapsto d]$ is the result of changing the value of $x$ to be $d$, while leaving all other other values under *ρ* unchanged.
 
-**Definition** A *syntactical \(\lambda\)-model* is a triple $\mathfrak{M}=(D,\cdot,\llbracket \ \rrbracket)$, where $(D,\cdot)$ is an applicative structure and $\llbracket \ \rrbracket$ is a function that assigns to every *λ*-term M and valuation *ρ* a denotation $\llbracket M\rrbracket_\rho\in D$ subject to the following constraints:
+**Definition** A *syntactical \(\lambda\)-model* is a triple $\mathfrak{M}=(D,\cdot,[\![ \ ]\!])$, where $(D,\cdot)$ is an applicative structure and $[\![ \ ]\!]$ is a function that assigns to every *λ*-term M and valuation *ρ* a denotation $[\![ M]\!]_\rho\in D$ subject to the following constraints:
 
-1. $\llbracket x\rrbracket_\rho=\rho(x)$
-1. $\llbracket MN\rrbracket_\rho=\llbracket M\rrbracket_\rho\cdot \llbracket N\rrbracket_\rho$
-1. $\llbracket \lambda xM\rrbracket_\rho\cdot d=\llbracket M\rrbracket_{\rho[x\mapsto d]}$, for all $d\in D$
-1. $\llbracket \lambda xM\rrbracket_\rho = \llbracket \lambda xN\rrbracket_\rho$, whenever for all $d\in D$, we have $\llbracket M\rrbracket_{\rho[x\mapsto d]}=\llbracket N\rrbracket_{\rho[x\mapsto d]}$
-1. $\llbracket M\rrbracket_\rho=\llbracket M\rrbracket_\sigma$, whenever $\rho(x)=\sigma(x)$ for all $x\in \mathbf{FV}(M)$
+1. $[\![ x]\!]_\rho=\rho(x)$
+1. $[\![ MN]\!]_\rho=[\![ M]\!]_\rho\cdot [\![ N]\!]_\rho$
+1. $[\![ \lambda xM]\!]_\rho\cdot d=[\![ M]\!]_{\rho[x\mapsto d]}$, for all $d\in D$
+1. $[\![ \lambda xM]\!]_\rho = [\![ \lambda xN]\!]_\rho$, whenever for all $d\in D$, we have $[\![ M]\!]_{\rho[x\mapsto d]}=[\![ N]\!]_{\rho[x\mapsto d]}$
+1. $[\![ M]\!]_\rho=[\![ M]\!]_\sigma$, whenever $\rho(x)=\sigma(x)$ for all $x\in \mathbf{FV}(M)$
 
-Intuitively, in a model $\mathfrak{M}$, $\llbracket M\rrbracket_\rho$ is the function-object denoted by the *λ*-term $M$ under the valuation *ρ*.
+Intuitively, in a model $\mathfrak{M}$, $[\![ M]\!]_\rho$ is the function-object denoted by the *λ*-term $M$ under the valuation *ρ*.
 
 It is now straight-forward to define what it means for a *λ*-model $\mathfrak{M}$ to satisfy an equation $M=N$, symbolically $\mathfrak{M}\vDash M=N$:
 
 **Definition** (satisfaction).
 
-$$\mathfrak{M}\vDash M=N\text{ iff for all }\rho\text{, we have } \llbracket M\rrbracket_\rho=\llbracket N\rrbracket_\rho$$
+$$\mathfrak{M}\vDash M=N\text{ iff for all }\rho\text{, we have } [\![ M]\!]_\rho=[\![ N]\!]_\rho$$
 
 In words: an equation $M=N$ holds in a model $\mathfrak{M}$ just in case the *λ*-terms $M$ and $N$ have the same denotation under every valuation in the underlying applicative structure.
 
@@ -384,7 +384,7 @@ We then define the ***term model*** for $\boldsymbol{\lambda}$, $\mathfrak{T}$, 
 
 * $D=\{[M]_\boldsymbol{\lambda}:M\text{ is a }\lambda\text{-term}\}$
 * $[M]_\boldsymbol{\lambda}\cdot [N]_\boldsymbol{\lambda}=[MN]_\boldsymbol{\lambda}$
-* $\llbracket M\rrbracket_\rho=[M[x_1:=N_1]\ldots[x_n:=N_n]]_\boldsymbol{\lambda}$, where $\mathbf{FV}(M)=\{x_1,\ldots,x_n\}$ and $\rho(x_1)=N_1, \ldots,\rho(x_n)=N_n$
+* $[\![ M]\!]_\rho=[M[x_1:=N_1]\ldots[x_n:=N_n]]_\boldsymbol{\lambda}$, where $\mathbf{FV}(M)=\{x_1,\ldots,x_n\}$ and $\rho(x_1)=N_1, \ldots,\rho(x_n)=N_n$
 
 It is easily seen that this indeed defines a syntactical *λ*-model. In fact, it is easily checked that in the term model for $\boldsymbol{\lambda}$, we have that:
 
@@ -398,7 +398,7 @@ The proof is a simple proof by contraposition, which uses the term model $\mathf
 
 But there are reasons to be dissatisfied with the syntactical *λ*-models as a semantics for the *λ*-calculus. For one, by virtue of clauses 3. and 4. mirroring rules $\boldsymbol{\beta}$ and $\boldsymbol{\xi}$, the soundness result is ‘baked into’ the semantics, as it were. This is unsatisfactory from a semantic perspective since it means that via the syntactical *λ*-models, we don’t really learn anything directly about what conditions an applicative structure needs to satisfy in order to adequately model the *λ*-calculus.
 
-A related worry is that the clauses 3. and 4. are not *recursive* in nature. That is, they don’t allow us to compute the denotation of a complex *λ*-term from the denotations of its parts and information about the syntactic operation used to combine them. In our syntax (see section 2), there are two ways of constructing complex *λ*-terms: application terms of the form $MN$ and abstraction terms of the form $(\lambda x[M])$. Clause 1. of our syntactical *λ*-models is a recursive clause for the syntactical application operation, but we don’t have a recursive clause for the syntactical operation of *λ*-abstraction. Clauses 3. and 4. are rather conditions on the denotation function $\llbracket \ \rrbracket$ than recursive clauses. This is unsatisfactory since it means that we’re not really given a compositional semantics for the *λ*-operator by the syntactical *λ*-models.
+A related worry is that the clauses 3. and 4. are not *recursive* in nature. That is, they don’t allow us to compute the denotation of a complex *λ*-term from the denotations of its parts and information about the syntactic operation used to combine them. In our syntax (see section 2), there are two ways of constructing complex *λ*-terms: application terms of the form $MN$ and abstraction terms of the form $(\lambda x[M])$. Clause 1. of our syntactical *λ*-models is a recursive clause for the syntactical application operation, but we don’t have a recursive clause for the syntactical operation of *λ*-abstraction. Clauses 3. and 4. are rather conditions on the denotation function $[\![ \ ]\!]$ than recursive clauses. This is unsatisfactory since it means that we’re not really given a compositional semantics for the *λ*-operator by the syntactical *λ*-models.
 
 These worries are taken care of in the development of ***syntax-free \(\lambda\)-models***. A comprehensive discussion of syntax-free models goes beyond the scope of this entry; but see (Barendregt, 1985, chapter 5.2)[^barendregt-1985] and (Hinley and Seldin, 2008, chapter 15B) for the details. Suffice it to say that the definition of syntax-free *λ*-models involves determining precisely under which conditions an applicative structure is suitable for interpreting the *λ*-calculus. The resulting *λ*-models, then, indeed provide (something much closer to) a recursive, compositional semantics, where the syntactical operation of *λ*-abstraction is interepreted by a corresponding semantic operation on applicative structures.
 
@@ -420,17 +420,17 @@ One of the advantages of having different models is that one sees different aspe
 
 A sister formalism of the *λ*-calculus, developed slightly earlier, deals with variable-free combinations. ***Combinatory logic*** is indeed even simpler than the *λ*-calculus, since it lacks a notion of variable binding.
 
-The language of combinatory logic is built up from ***combinators*** and variables. There is some flexibility in precisely which combinators are chosen as basic, but some standard ones are $\mathbf{I}, \bK , \bS, \mathbf{B}$ and $\mathbf{C}$. (The names are not arbitrary.)
+The language of combinatory logic is built up from ***combinators*** and variables. There is some flexibility in precisely which combinators are chosen as basic, but some standard ones are $\mathbf{I}, \mathbf{K} , \mathbf{S}, \mathbf{B}$ and $\mathbf{C}$. (The names are not arbitrary.)
 
 As with the *λ*-calculus, with combinatory logic one is interested in *reducibility* and *provability*. The principal reduction relations are:
 
 | Combinator | Reduction Axiom |
 | ---------- | --------------- |
-| $\bI$ | $\bI x = x$ |
-| $\bK$ | $\bK xy = x$ |
-| $\bS$ | $\bS xyz = xz(yz)$ |
-| $\bB$ | $\bB xyz = x(yz)$ |
-| $\bC$ | $\bC xyz = xzy$ |
+| $\mathbf{I}$ | $\mathbf{I} x = x$ |
+| $\mathbf{K}$ | $\mathbf{K} xy = x$ |
+| $\mathbf{S}$ | $\mathbf{S} xyz = xz(yz)$ |
+| $\mathbf{B}$ | $\mathbf{B} xyz = x(yz)$ |
+| $\mathbf{C}$ | $\mathbf{C} xyz = xzy$ |
 
 There is a passage from *λ*-calculus to combinatory logic via translation. It turns out that although combinatory logic lacks a notion of abstraction, one can define such a notion and thereby simulate the *λ*-calculus in combinatory logic. Here is one translation; it is defined recursively.
 
@@ -438,18 +438,18 @@ There is a passage from *λ*-calculus to combinatory logic via translation. It t
 | ---- | ---------- | ----------- | --------- |
 | 1 | $x$ | $x$ | (unconditional) |
 | 2 | $MN$ | M$^*$N$^*$ | (unconditional) |
-| 3 | $\lambda x[M]$ | $\bK$M | $x$ does not occur freely in M |
-| 4 | $\lambda x[x]$ | $\bI$ | (unconditional) |
+| 3 | $\lambda x[M]$ | $\mathbf{K}$M | $x$ does not occur freely in M |
+| 4 | $\lambda x[x]$ | $\mathbf{I}$ | (unconditional) |
 | 5 | $\lambda x[Mx]$ | M | $x$ does not occur freely in M |
-| 6 | $\lambda x[MN]$ | $\bB M(\lambda x[N)]^*$ | $x$ does not occur freely in M |
-| 7 | $\lambda x[MN]$ | $\bC (\lambda x[M])^*$N | $x$ does not occur freely in $N$ |
-| 8 | $\lambda x[MN]$ | $\bS M^*N^*$ | $x$ occurs freely in both $M$ and $N$ |
+| 6 | $\lambda x[MN]$ | $\mathbf{B} M(\lambda x[N)]^*$ | $x$ does not occur freely in M |
+| 7 | $\lambda x[MN]$ | $\mathbf{C} (\lambda x[M])^*$N | $x$ does not occur freely in $N$ |
+| 8 | $\lambda x[MN]$ | $\mathbf{S} M^*N^*$ | $x$ occurs freely in both $M$ and $N$ |
 
 This translation works inside-out, rather than outside-in. To illustrate:
 
-1. The translation of the term $\lambda y[y]$, a representative of the identity function, is mapped by this translation to the identity combinator $\bI$ (because of Rule 4), as expected.
-1. The *λ*-term $\lambda x[\lambda y[x]]$ that we have been calling ‘$\bK$’is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[x]] &\equiv \lambda x[\bK x] &\langle \text{Rule 1}\rangle \\ &\equiv \bK &\langle \text{Rule 3} \rangle \end{align}$$
-1. The *λ*-term $\lambda x[\lambda y[yx]]$ that switches its two arguments is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[yx]] &\equiv \lambda x[\bC(\lambda y[y])^* x] &\langle\text{Rule 8}\rangle \\ &\equiv \lambda x[\bC\bI x] &\langle\lambda y[y] \equiv \bI,\text{ by Rule 4}\rangle \\ &\equiv \bB\bC\bI)(\lambda x[x])^* &\langle\text{Rule 7}\rangle \\ &\equiv \bB(\bC\bI)\bI &\langle(\lambda x[x])^* \equiv \bI,\text{ by Rule 4}\rangle \end{align}$$ We can confirm that the *λ*-term $\lambda x[\lambda y[yx]]$ and the translated combinatory logic term $\bB(\bC\bI)\bI$ have analogous applicative behavior: for all *λ*-terms $P$ and $Q$ we have $$ (\lambda x[\lambda y[yx]])PQ \rhd (\lambda y[yP]) \rhd QP; $$ likewise, for all combinatory logic terms $P$ and $Q$ we have $$ \bB(\bC\bI)\bI PQ \rhd (\bC\bI)(\bI P)Q \rhd \bI Q(\bI P) \rhd Q(\bI P) \rhd QP $$
+1. The translation of the term $\lambda y[y]$, a representative of the identity function, is mapped by this translation to the identity combinator $\mathbf{I}$ (because of Rule 4), as expected.
+1. The *λ*-term $\lambda x[\lambda y[x]]$ that we have been calling ‘$\mathbf{K}$’is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[x]] &\equiv \lambda x[\mathbf{K} x] &\langle \text{Rule 1}\rangle \\ &\equiv \mathbf{K} &\langle \text{Rule 3} \rangle \end{align}$$
+1. The *λ*-term $\lambda x[\lambda y[yx]]$ that switches its two arguments is mapped by this translation to: $$\begin{align} \lambda x[\lambda y[yx]] &\equiv \lambda x[\mathbf{C}(\lambda y[y])^* x] &\langle\text{Rule 8}\rangle \\ &\equiv \lambda x[\mathbf{C}\mathbf{I} x] &\langle\lambda y[y] \equiv \mathbf{I},\text{ by Rule 4}\rangle \\ &\equiv \mathbf{B}\mathbf{C}\mathbf{I})(\lambda x[x])^* &\langle\text{Rule 7}\rangle \\ &\equiv \mathbf{B}(\mathbf{C}\mathbf{I})\mathbf{I} &\langle(\lambda x[x])^* \equiv \mathbf{I},\text{ by Rule 4}\rangle \end{align}$$ We can confirm that the *λ*-term $\lambda x[\lambda y[yx]]$ and the translated combinatory logic term $\mathbf{B}(\mathbf{C}\mathbf{I})\mathbf{I}$ have analogous applicative behavior: for all *λ*-terms $P$ and $Q$ we have $$ (\lambda x[\lambda y[yx]])PQ \rhd (\lambda y[yP]) \rhd QP; $$ likewise, for all combinatory logic terms $P$ and $Q$ we have $$ \mathbf{B}(\mathbf{C}\mathbf{I})\mathbf{I} PQ \rhd (\mathbf{C}\mathbf{I})(\mathbf{I} P)Q \rhd \mathbf{I} Q(\mathbf{I} P) \rhd Q(\mathbf{I} P) \rhd QP $$
 
 We can give but a glimpse of combinatory logic; for more on the subject, consult the entry on [combinatory logic](../l/logic-combinatory.md). Many of the issues discussed here for *λ*-calculus have analogues in combinatory logic, and vice versa.
 
@@ -469,15 +469,15 @@ Here are two senses in which *λ*-calculus is connected with logic.
 
 #### 9.1.1 Terms as logical constants
 
-In the table of combinators above, we defined combinators $\bT$ and $\bF$ and said that they serve as representations in the *λ*-calculus of the truth values true and false, respectively. How do these terms function as truth values?
+In the table of combinators above, we defined combinators $\mathbf{T}$ and $\mathbf{F}$ and said that they serve as representations in the *λ*-calculus of the truth values true and false, respectively. How do these terms function as truth values?
 
-It turns out that when one is treating *λ*-calculus as a kind of programming language, one can write conditional statements “If $P$ then $A$ else $B$” simply as $PAB$, where of course $P, A$, and $B$ are understood as *λ*-terms. If $P \rhd \bT$, that is, P is ‘true’, then we have
+It turns out that when one is treating *λ*-calculus as a kind of programming language, one can write conditional statements “If $P$ then $A$ else $B$” simply as $PAB$, where of course $P, A$, and $B$ are understood as *λ*-terms. If $P \rhd \mathbf{T}$, that is, P is ‘true’, then we have
 
-$$ \text{if-}P\text{-then-}A\text{-else-}B := PAB \rhd \bT AB \rhd A, $$
+$$ \text{if-}P\text{-then-}A\text{-else-}B := PAB \rhd \mathbf{T} AB \rhd A, $$
 
-(recall that, by definition, $\bT \equiv \bK$) and if $P \rhd \bF$, that is, $P$ is ‘false’, then
+(recall that, by definition, $\mathbf{T} \equiv \mathbf{K}$) and if $P \rhd \mathbf{F}$, that is, $P$ is ‘false’, then
 
-$$ \text{if-}P\text{-then-}A\text{-else-}B := PAB \rhd \bF AB \rhd B, $$
+$$ \text{if-}P\text{-then-}A\text{-else-}B := PAB \rhd \mathbf{F} AB \rhd B, $$
 
 (recall that, by definition, $\mathbf{F} \equiv \mathbf{KI})$ which is just what we expect from a notion of if-then-else. If $P$ reduces neither to $\mathbf{T}$ nor $\mathbf{F}$, then we cannot in general say what $\text{if-}P\text{-then-}A\text{-else-}B$ is.
 
@@ -501,13 +501,13 @@ The above two rules define the assignment of types to applications and to abstra
 
 The above definition of the set of terms of type theory is sufficient to rule out terms such as $xx$. Of course, ‘$xx$’ is not a typed term at all for the simple reason that no types have been assigned to it. What is meant is that there is no type *σ* that could be assigned to $x$ such that ‘$xx$’ could be annotated in a legal way to make a typed term. We cannot assign to $x$ a type variable, because then the type of the left-hand $x$ would fail to be a function type (i.e., a type of the shape ‘$\sigma \rightarrow \tau$’). Moreover, we cannot assign to $x$ a function type $\sigma \rightarrow \tau$, because then then *σ* would be equal to $\sigma \rightarrow \tau$, which is impossible.
 
-As a leading example, consider the types that are assigned to the combinators $\bI$, $\bK$, and $\bS$:
+As a leading example, consider the types that are assigned to the combinators $\mathbf{I}$, $\mathbf{K}$, and $\mathbf{S}$:
 
 | Combinator | Type[^note-5] |
 | ---------- | ------------- |
-| $\bI$ | $a \rightarrow a$ |
-| $\bK$ | $a \rightarrow(b \rightarrow a)$ |
-| $\bS$ | $ (a \rightarrow(b \rightarrow c)) \rightarrow ((a \rightarrow b) \rightarrow(a \rightarrow c))$ |
+| $\mathbf{I}$ | $a \rightarrow a$ |
+| $\mathbf{K}$ | $a \rightarrow(b \rightarrow a)$ |
+| $\mathbf{S}$ | $ (a \rightarrow(b \rightarrow c)) \rightarrow ((a \rightarrow b) \rightarrow(a \rightarrow c))$ |
 
 (See Hindley (1997)[^hindley-1997] *Table of principal types* for a more extensive listing.) If we read ‘$\rightarrow$’ as implication and type variables as propositional variables, then we recognize three familiar tautologies in the right-hand column of the table. The language used is meager: there are only propositional variables and implication; there are no other connectives.
 
@@ -529,8 +529,8 @@ One can represent natural numbers in a simple way, as follows:
 
 **Definition** (ordered tuples, natural numbers) The ordered tuple $\langle a_0,\ldots a_n\rangle$ of *λ*-terms is defined as $\lambda x[x a_0\ldots a_n]$. One then defines the *λ*-term $\ulcorner n\urcorner$ corresponding to the natural number $n$ as: $\ulcorner 0\urcorner = \mathbf{I}$ and, for every $k$, $\ulcorner k + 1\urcorner = \langle \mathbf{F}, \ulcorner k\urcorner\rangle$.
 
-1. The *λ*-term corresponding to the number 1, on this representation, is: $$\begin{align} \ulcorner 1 \urcorner &\equiv \langle\bF,\ulcorner 0\urcorner\rangle \\ &\equiv \langle\bF,\bI\rangle \\ &\equiv \lambda x[x\mathbf{FI}] \end{align}$$
-1. The *λ*-term corresponding to the number 2, on this representation, is: $$\begin{align} \ulcorner 2 \urcorner &\equiv \langle\bF,\ulcorner 1\urcorner\rangle \\ &\equiv \lambda x[x\mathbf{F}\lambda x[x\mathbf{FI}]] \end{align}$$
+1. The *λ*-term corresponding to the number 1, on this representation, is: $$\begin{align} \ulcorner 1 \urcorner &\equiv \langle\mathbf{F},\ulcorner 0\urcorner\rangle \\ &\equiv \langle\mathbf{F},\mathbf{I}\rangle \\ &\equiv \lambda x[x\mathbf{FI}] \end{align}$$
+1. The *λ*-term corresponding to the number 2, on this representation, is: $$\begin{align} \ulcorner 2 \urcorner &\equiv \langle\mathbf{F},\ulcorner 1\urcorner\rangle \\ &\equiv \lambda x[x\mathbf{F}\lambda x[x\mathbf{FI}]] \end{align}$$
 1. Similarly, $\ulcorner 3\urcorner$ is $\lambda x[x\mathbf{F}\lambda x[x\mathbf{F}\lambda x[x\mathbf{FI}]]]$.
 
 Various representations of natural numbers are available; this representation is but one.[^note-6]
@@ -577,17 +577,17 @@ According to this approach, one can use a *λ* to treat essentially any formula,
 
 One can ‘internalize’ this functional approach. This is done in the case of various *property theories*, formal theories for reasoning about properties as metaphysical objects (Bealer 1982, Zalta 1983, Menzel 1986, 1993, and Turner 1987)[^bealer-1982][^menzel-1986][^menzel-1993][^turner-1987][^zalta-1983]. This kind of theory is employed in certain metaphysical investigations where properties are metaphysical entities to be investigated. In these theories, metaphysical relations are (or are among) the objects of interest; just as we add term-building symbols + and $\times$ in formal theories of arithmetic to build numbers, *λ* is used in property theory to build relations. This approach contrasts with the approach above. There, *λ* was added to the grammar of first-order logic by making it a recipe for building atomic formulas; it was a new formula-building operator, like $\vee$ or $\rightarrow$ or the other connectives. In the case of property theories, the *λ* plays a role more like + and $\times$ in formal theories of arithmetic: it is used to construct relations (which, in this setting, are to be understood as a kind of metaphysical object). Unlike + and $\times$, though, the *λ* binds variables.
 
-To give an illustration of how *λ* is used in this setting, let us inspect the grammar of a typical application (McMichael and Zalta, 1980)[^mcmichael-1980]. One typically has a *predication operator* (or, more precisely, a family of predication operators) $p_k (k \ge 0)$. In a language where we have terms $\mary$ and $\john$ and a binary relation loves, we can formally express:
+To give an illustration of how *λ* is used in this setting, let us inspect the grammar of a typical application (McMichael and Zalta, 1980)[^mcmichael-1980]. One typically has a *predication operator* (or, more precisely, a family of predication operators) $p_k (k \ge 0)$. In a language where we have terms ${\mathbf{\scriptsize MARY}}$ and ${\mathbf{\scriptsize JOHN}}$ and a binary relation loves, we can formally express:
 
-* John loves Mary: $\loves(\john ,\mary)$
-* The property that John loves Mary: $\lambda[\loves(\john ,\mary)]$ (note that the *λ* is binding no variables; we might call this ‘vacuous binding’. Such properties can be understood as propositions.)
-* The property of an object $x$ that John loves it: $\lambda x [\loves(\john,x)]$.
-* The property that Mary is loved by something: $\lambda[\exists x(\loves(x,\mary))]$ (another instance of vacuous binding, viz., proposition)
-* The predication of the property of $x$ that John loves $x$ to Mary: $p_1 (\lambda x[\loves(\john,x)],\mary)$.
-* The (0-ary) predication of the property that John loves Mary: $p_0 (\lambda x[\loves(\john,\mary)])$.
-* The property of objects $x$ and $y$ that $x$ loves $y$: $\lambda xy[\loves(x,y)]$.
-* The property of an objects $x$ that $x$ loves itself: $\lambda x[\loves(x,x)]$.
-* The predication of the property of objects $x$ and $y$ that $x$ loves $y$ to John and Mary (in that order): $p_2 (\lambda xy[\loves(x,y)],\john,\mary)$.
+* John loves Mary: ${\mathrm{loves}}({\mathbf{\scriptsize JOHN}} ,{\mathbf{\scriptsize MARY}})$
+* The property that John loves Mary: $\lambda[{\mathrm{loves}}({\mathbf{\scriptsize JOHN}} ,{\mathbf{\scriptsize MARY}})]$ (note that the *λ* is binding no variables; we might call this ‘vacuous binding’. Such properties can be understood as propositions.)
+* The property of an object $x$ that John loves it: $\lambda x [{\mathrm{loves}}({\mathbf{\scriptsize JOHN}},x)]$.
+* The property that Mary is loved by something: $\lambda[\exists x({\mathrm{loves}}(x,{\mathbf{\scriptsize MARY}}))]$ (another instance of vacuous binding, viz., proposition)
+* The predication of the property of $x$ that John loves $x$ to Mary: $p_1 (\lambda x[{\mathrm{loves}}({\mathbf{\scriptsize JOHN}},x)],{\mathbf{\scriptsize MARY}})$.
+* The (0-ary) predication of the property that John loves Mary: $p_0 (\lambda x[{\mathrm{loves}}({\mathbf{\scriptsize JOHN}},{\mathbf{\scriptsize MARY}})])$.
+* The property of objects $x$ and $y$ that $x$ loves $y$: $\lambda xy[{\mathrm{loves}}(x,y)]$.
+* The property of an objects $x$ that $x$ loves itself: $\lambda x[{\mathrm{loves}}(x,x)]$.
+* The predication of the property of objects $x$ and $y$ that $x$ loves $y$ to John and Mary (in that order): $p_2 (\lambda xy[{\mathrm{loves}}(x,y)],{\mathbf{\scriptsize JOHN}},{\mathbf{\scriptsize MARY}})$.
 
 We reason with these *λ*-terms using a *β*-conversion principle such as:
 
@@ -635,25 +635,25 @@ The second author would like to acknowledge the useful comments and suggestions 
 
 There is a small price to pay for such an approach, though: the definition of substitution is somewhat more complicated than the straightforward definition given here. There is even some nondeterminism in such an approach to substitution: if we need to rewrite free occurrences of $y$ in $M$ before substituting $M$ for free occurrences of $x$ in $\lambda y[A]$, how should we do it? Which of the infinitely many variables should we choose? One can get around this difficulty by using a predefined enumeration of the set of variables, or by other syntactic measures such as the so-called de Bruijn representation of terms (which this entry does not treat). Our straightforward approach suffices for this entry’s introductory purposes.
 
-[^note-3]: The theorem says given $M$ one can find at least one $F$ that $Fx = M$, but in fact there are infinitely many. For example, if $Fx = M$, then $\bK F \bK$ also works. Church’s initial understanding of $\lambda x[M]$ was existential—a solution of $Fx = M$ for $F$—though nowadays one understands $\lambda x[M]$ as a unique object, namely, the function that, given $x$, produces $M$.
+[^note-3]: The theorem says given $M$ one can find at least one $F$ that $Fx = M$, but in fact there are infinitely many. For example, if $Fx = M$, then $\mathbf{K} F \mathbf{K}$ also works. Church’s initial understanding of $\lambda x[M]$ was existential—a solution of $Fx = M$ for $F$—though nowadays one understands $\lambda x[M]$ as a unique object, namely, the function that, given $x$, produces $M$.
 
 [^note-4]: This is not to say that no sense whasotever can be made of adding 5 and the identity function. The intention of this example is to motivate the differentiation of a domain of discourse into kinds or types.
 
 Indeed, if one wanted, one possible strategy for interpreting such a combination would be to ‘promote’ the number 5 by reading it as the constant function $\lambda x$[5]; we then need to understand addition of unary functions. One can can naturally understand $(\lambda x[5]) + (\lambda x[x]$) as $(\lambda x[5 + x])$.
 
-[^note-5]: If an untyped *λ*-term $M$ can be assigned one type, then it can be assigned infinitely many types: for any type variable $a$ occurs in the type *σ* assigned to $M$, one can substitute any type *τ*, and the result is still a type for $M$. For example, the combinator $\bI$ can be assigned the type $a \rightarrow a.$ Thus, it can be assigned the types:
+[^note-5]: If an untyped *λ*-term $M$ can be assigned one type, then it can be assigned infinitely many types: for any type variable $a$ occurs in the type *σ* assigned to $M$, one can substitute any type *τ*, and the result is still a type for $M$. For example, the combinator $\mathbf{I}$ can be assigned the type $a \rightarrow a.$ Thus, it can be assigned the types:
 
 $$\begin{align} &a \rightarrow a \\ &a \rightarrow(a \rightarrow a) \\ &(a \rightarrow a) \rightarrow a \\ &(a \rightarrow a) \rightarrow(a \rightarrow a) \\ &\vdots \end{align}$$
 
 It is thus not correct to talk about *the* type of a typable term.
 
-Nonetheless, a result known as the *principal type theorem* assures us that the situation with $\bI$ just illustrated is typical: if a term $M$ can be assigned a type at all, then there is a type *τ* such that all types that can be assigned to $M$ are instances of *τ*. Such a type is called a *principal type* of $M$. Even though it is improper to talk about *the* principal type of a typable term—if $a$ and $b$ are distinct type variables, then $a \rightarrow a$ and $b \rightarrow b$ are distinct principal types of $\bI$—there is still a precise sense in which there is one and only one principal type of a typable term: $a \rightarrow a$ and $b \rightarrow b$ are simply (uniform) substitution instances of each other.
+Nonetheless, a result known as the *principal type theorem* assures us that the situation with $\mathbf{I}$ just illustrated is typical: if a term $M$ can be assigned a type at all, then there is a type *τ* such that all types that can be assigned to $M$ are instances of *τ*. Such a type is called a *principal type* of $M$. Even though it is improper to talk about *the* principal type of a typable term—if $a$ and $b$ are distinct type variables, then $a \rightarrow a$ and $b \rightarrow b$ are distinct principal types of $\mathbf{I}$—there is still a precise sense in which there is one and only one principal type of a typable term: $a \rightarrow a$ and $b \rightarrow b$ are simply (uniform) substitution instances of each other.
 
 There is an algorithm for computing principal types; see (Hindley, 1997, chapter 3)[^hindley-1997].
 
-[^note-6]: **Definition**: For a natural number $n$, define $\bc_n$, the $n$th ***Church numeral***, as $\lambda f[\lambda x[f^n x]]$. $(\text{‘}f^n x\text{’}$ is the application of the $n$-fold iteration of $f$ to $x.)$
+[^note-6]: **Definition**: For a natural number $n$, define $\mathbf{c}_n$, the $n$th ***Church numeral***, as $\lambda f[\lambda x[f^n x]]$. $(\text{‘}f^n x\text{’}$ is the application of the $n$-fold iteration of $f$ to $x.)$
 
-Thus $\bc_0$, the Church numeral for the natural number 0, is $\lambda x[x], \bc_1$ is $\lambda f[\lambda x[fx]], \bc_2$ is $\lambda f[\lambda x[f(fx)]]$, and so forth.
+Thus $\mathbf{c}_0$, the Church numeral for the natural number 0, is $\lambda x[x], \mathbf{c}_1$ is $\lambda f[\lambda x[fx]], \mathbf{c}_2$ is $\lambda f[\lambda x[f(fx)]]$, and so forth.
 
 [^baader-1999]: Baader, Franz and Tobias Nipkow, 1999, *Term Rewriting and All That*, Cambridge: Cambridge University Press.
 

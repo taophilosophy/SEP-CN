@@ -89,15 +89,15 @@ Having replaced Boole’s fundamental operations with total operations, Jevons p
 
 > I shall consider the two forms $A = B$ and $B = A$ to express exactly the same identity written differently.
 
-For a final form of his algebra of logic we turn to the laws which he had scattered over 40 pages in *Principles of Science* (1874), having replaced his earlier use of + by $\ORjev$, evidently to move further away from any appearance of a connection with the algebra of numbers:
+For a final form of his algebra of logic we turn to the laws which he had scattered over 40 pages in *Principles of Science* (1874), having replaced his earlier use of + by $\mathbin{\cdot\kern-.3em\mid\kern-.3em\cdot}$, evidently to move further away from any appearance of a connection with the algebra of numbers:
 
 Laws of Combination
 
-$$ \begin{align} A &= AA = AAA = \& c & \mbox{Law of Simplicity (p. 33)}\\ AB &= BA & \mbox{A Law of Commutativeness (p. 35)}\\ A \ORjev A & = A &\mbox{Law of Unity (p. 72)}\\ A \ORjev B &= B \ORjev A &\mbox{A Law of Commutativeness (p. 72)}\\ A(B \ORjev C) &= AB \ORjev AC & \mbox{(no name given) (p. 76)}\\ \end{align} $$
+$$ \begin{align} A &= AA = AAA = \& c & \mbox{Law of Simplicity (p. 33)}\\ AB &= BA & \mbox{A Law of Commutativeness (p. 35)}\\ A \mathbin{\cdot\kern-.3em\mid\kern-.3em\cdot} A & = A &\mbox{Law of Unity (p. 72)}\\ A \mathbin{\cdot\kern-.3em\mid\kern-.3em\cdot} B &= B \mathbin{\cdot\kern-.3em\mid\kern-.3em\cdot} A &\mbox{A Law of Commutativeness (p. 72)}\\ A(B \mathbin{\cdot\kern-.3em\mid\kern-.3em\cdot} C) &= AB \mathbin{\cdot\kern-.3em\mid\kern-.3em\cdot} AC & \mbox{(no name given) (p. 76)}\\ \end{align} $$
 
 Laws of Thought
 
-$$ \begin{align} A &= A & \mbox{Law of Identity (p. 74)}\\ Aa &= o & \mbox{Law of Contradiction (p. 74)}\\ A &= AB \ORjev Ab & \mbox{Law of Duality (p. 74)}\\ \end{align} $$
+$$ \begin{align} A &= A & \mbox{Law of Identity (p. 74)}\\ Aa &= o & \mbox{Law of Contradiction (p. 74)}\\ A &= AB \mathbin{\cdot\kern-.3em\mid\kern-.3em\cdot} Ab & \mbox{Law of Duality (p. 74)}\\ \end{align} $$
 
 For his single rule of inference Jevons chose his principle of substitution—in modern terms this was essentially a combination of ground replacement and transitivity. He showed how to derive transitivity of equality from this; he could have derived symmetry as well but did not. The associative law was missing—it was implicit in the lack of parentheses in his expressions.
 

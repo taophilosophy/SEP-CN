@@ -26,7 +26,7 @@ If we understand the theory of the reals prior to the cuts, we can say that each
 
 A bolder move (given a theory of the rationals but no prior theory of the reals) is to *define* the real numbers as cuts. Notice that this requires us to have not only a theory of the rational numbers (not difficult to develop) but also a theory of sets of rational numbers: if we are to understand a real number to be identified with a cut in the rational numbers, where a cut is a pair of sets of rational numbers, we do need to understand what a set of rational numbers is. If we are to demonstrate the existence of particular real numbers, we need to have some idea what sets of rational numbers there are.
 
-An example: when we have defined the rationals, and then defined the reals as the collection of Dedekind cuts, how do we define the square root of 2? It is reasonably straightforward to show that $(\{x \in \mathbf{Q} \mid x \lt 0 \vee x^2 \lt 2\}, \{x \in \mathbf{Q} \mid x \gt 0 \amp x^2 \ge 2\})$ is a cut and (once we define arithmetic operations) that it is the positive square root of two. When we formulate this definition, we appear to presuppose that any property of rational numbers determines a set containing just those rational numbers that have that property.
+An example: when we have defined the rationals, and then defined the reals as the collection of Dedekind cuts, how do we define the square root of 2? It is reasonably straightforward to show that $(\{x \in \mathbf{Q} \mid x \lt 0 \vee x^2 \lt 2\}, \{x \in \mathbf{Q} \mid x \gt 0 \mathbin{\&} x^2 \ge 2\})$ is a cut and (once we define arithmetic operations) that it is the positive square root of two. When we formulate this definition, we appear to presuppose that any property of rational numbers determines a set containing just those rational numbers that have that property.
 
 ### 1.2 The Frege-Russell definition of the natural numbers
 
@@ -50,7 +50,7 @@ This is called the *axiom of extensionality*.
 
 It also seems reasonable to suppose that there are things which are not sets, but which are capable of being members of sets (such objects are often called *atoms* or *urelements*). These objects will have no elements (like the empty set) but will be distinct from one another and from the empty set. This suggests the alternative weaker axiom of extensionality (perhaps actually closer to common sense),
 
-$$ [\textrm{set}(A) \amp \textrm{set}(B) \amp \forall x(x \in A \leftrightarrow x \in B)] \rightarrow A = B $$
+$$ [\textrm{set}(A) \mathbin{\&} \textrm{set}(B) \mathbin{\&} \forall x(x \in A \leftrightarrow x \in B)] \rightarrow A = B $$
 
 with an accompanying axiom of sethood
 
@@ -62,7 +62,7 @@ $$ \forall x(x \in A \leftrightarrow P(x)). $$
 
 This is called the *axiom of comprehension*. If we have weak extensionality and a sethood predicate, we might want to say
 
-$$ \exists A(\textrm{set}(A) \amp \forall x(x \in A \leftrightarrow P(x))) $$
+$$ \exists A(\textrm{set}(A) \mathbin{\&} \forall x(x \in A \leftrightarrow P(x))) $$
 
 The theory with these two axioms of extensionality and comprehension (usually without sethood predicates) is called *naive set theory*.
 
@@ -130,7 +130,7 @@ $$ \exists A^{n+1}\forall x^n (x^n \in A^{n+1} \leftrightarrow \phi) $$
 
 Predicative mathematics does not permit unrestricted mathematical induction: In impredicative type theory, we can define 0 and the “successor” $A^+$ of a set just as we did above in naive set theory (in a given type $n)$ then define the set of natural numbers:
 
-$$ \begin{aligned} \mathbf{N}^{n+1} = \{m^n \mid\forall A^{n+1}[[0^n \in A^{n+1} \amp \forall B^n (B^n \in A^{n+1} \rightarrow (B^+)^n \in A^{n+1})] \\ \rightarrow m^n \in A^{n+1}] \} \end{aligned} $$
+$$ \begin{aligned} \mathbf{N}^{n+1} = \{m^n \mid\forall A^{n+1}[[0^n \in A^{n+1} \mathbin{\&} \forall B^n (B^n \in A^{n+1} \rightarrow (B^+)^n \in A^{n+1})] \\ \rightarrow m^n \in A^{n+1}] \} \end{aligned} $$
 
 Russell would object that the set $\mathbf{N}^{n+1}$ is being “defined” in terms of facts about *all* sets $A^{n+1}$: something is a type $n + 1$ natural number just in case it belongs to all type $n + 1$ inductive sets. But one of the type $n + 1$ sets in terms of which it is being “defined” is $\mathbf{N}^{n+1}$ itself. (Independently of predicativist scruples, one does need an Axiom of Infinity to ensure that all natural numbers exist; this is frequently added to *TST*, as is the Axiom of Choice).
 
@@ -156,7 +156,7 @@ The original theory *Z* of Zermelo (1908)[^zermelo-1908] had the following axiom
 
 **Pairing:** For any objects $a$ and $b$, there is a set $\{a, b\} = \{x \mid x = a \lor x = b\}$. (the original axiom also provided the empty set and singleton sets).
 
-**Union:** For any set $A$, there is a set $\cup A = \{x \mid \exists y(x \in y \amp y \in A)\}$. The union of $A$ contains all the elements of elements of $A$.
+**Union:** For any set $A$, there is a set $\cup A = \{x \mid \exists y(x \in y \mathbin{\&} y \in A)\}$. The union of $A$ contains all the elements of elements of $A$.
 
 **Power Set:** For any set $A$, there is a set $\wp(A) = \{x \mid \forall y(y \in x \rightarrow y \in A)\}$. The power set of $A$ is the set of all subsets of $A$.
 
@@ -170,7 +170,7 @@ We note that we do not need an axiom asserting the existence of $\varnothing$ (w
 
 Every axiom of Zermelo set theory except Choice is an axiom of naive set theory. Zermelo chose enough axioms so that the mathematical applications of set theory could be carried out and restricted the axioms sufficiently that the paradoxes could not apparently be derived.
 
-The most general comprehension axiom of *Z* is the axiom of Separation. If we try to replicate the Russell paradox by constructing the set $R' = \{x \in A \mid x \not\in x\}$, we discover that $R' \in R' \leftrightarrow R' \in A \amp R' \not\in R'$, from which we deduce $R' \not\in A$. For any set $A$, we can construct a set which does not belong to it. Another way to put this is that *Z* proves that there is no universal set: if we had the universal set $V$, we would have naive comprehension, because we could define $\{x \mid P(x)\}$ as $\{x \in V \mid P(x)\}$ for any property $P(x)$, including the fatal $x \not\in x$.
+The most general comprehension axiom of *Z* is the axiom of Separation. If we try to replicate the Russell paradox by constructing the set $R' = \{x \in A \mid x \not\in x\}$, we discover that $R' \in R' \leftrightarrow R' \in A \mathbin{\&} R' \not\in R'$, from which we deduce $R' \not\in A$. For any set $A$, we can construct a set which does not belong to it. Another way to put this is that *Z* proves that there is no universal set: if we had the universal set $V$, we would have naive comprehension, because we could define $\{x \mid P(x)\}$ as $\{x \in V \mid P(x)\}$ for any property $P(x)$, including the fatal $x \not\in x$.
 
 In order to apply the axiom of separation, we need to have some sets $A$ from which to carve out subsets using properties. The other axioms allow the construction of a lot of sets (all sets needed for classical mathematics outside of set theory, though not all of the sets that even Cantor had constructed with apparent safety).
 
@@ -184,7 +184,7 @@ The formulation of the axiom of separation was made explicit: “for each formul
 
 The non-sets are usually abandoned (so the formulation of Extensionality is stronger) though *ZFA* (Zermelo-Fraenkel set theory with atoms) was used in the first independence proofs for the Axiom of Choice.
 
-The axiom scheme of Replacement was added by Fraenkel to make it possible to construct larger sets (even $\aleph_{\omega}$ cannot be proved to exist in Zermelo set theory). The basic idea is that any collection the same size as a set is a set, which can be logically formulated as follows: if $\phi(x,y)$ is a functional formula [this means $\forall x\forall y\forall z[(\phi(x,y) \amp \phi(x,z)) \rightarrow y = z$] and $A$ is a set then there is a set $\{y \mid \exists x \in A(\phi(x,y))\}$.
+The axiom scheme of Replacement was added by Fraenkel to make it possible to construct larger sets (even $\aleph_{\omega}$ cannot be proved to exist in Zermelo set theory). The basic idea is that any collection the same size as a set is a set, which can be logically formulated as follows: if $\phi(x,y)$ is a functional formula [this means $\forall x\forall y\forall z[(\phi(x,y) \mathbin{\&} \phi(x,z)) \rightarrow y = z$] and $A$ is a set then there is a set $\{y \mid \exists x \in A(\phi(x,y))\}$.
 
 The axiom scheme of Foundation was added to support a definite conception of what the universe of sets is like. The idea of the cumulative hierarchy of sets is that we construct sets in a sequence of stages indexed by the ordinals: at stage 0, the empty set is constructed; at stage $\alpha + 1$, all subsets of the set of stage *α* sets are constructed; at a limit stage *λ*, the union of all stages with index less than *λ* is constructed. Replacement is important for the implementation of this idea, as *Z* only permits one to construct sets belonging to the stages $V_n$ and $V_{\omega +n}$ for $n$ a natural number (we use the notation $V_{\alpha}$ for the collection of all sets constructed at stage $\alpha)$. The intention of the Foundation Axiom is to assert that every set belongs to some $V_{\alpha}$ ; the commonest formulation is the mysterious assertion that for any nonempty set $A$, there is an element $x$ of $A$ such that $x$ is disjoint from $A$. To see that this is at least implied by Foundation, consider that there must be a smallest *α* such that $A$ meets $V_{\alpha}$, and any $x$ in this $V_{\alpha}$ will have elements (if any) only of smaller rank and so not in $A$.
 
@@ -282,13 +282,13 @@ To see the point (mainly, to understand what Set Comprehension says) it is a goo
 
 The formula $x = a \lor x = b$ (where $a$ and $b$ are sets) does not mention sethood, has only the sets $a$ and $b$ as parameters, and is true only of sets. Thus it defines a set, and Pairing is true for sets.
 
-The formula $\exists y(x \in y \amp y \in a)$, where $a$ is a set, does not mention sethood, has only the set $a$ as a parameter, and is true only of sets by the Axiom of Elements (any witness $y$ belongs to the set $a$, so $y$ is a set, and $x$ belongs to the set $y$, so $x$ is a set). Thus Union is true for sets.
+The formula $\exists y(x \in y \mathbin{\&} y \in a)$, where $a$ is a set, does not mention sethood, has only the set $a$ as a parameter, and is true only of sets by the Axiom of Elements (any witness $y$ belongs to the set $a$, so $y$ is a set, and $x$ belongs to the set $y$, so $x$ is a set). Thus Union is true for sets.
 
 The formula $\forall y(y \in x \rightarrow y \in a)$, where $a$ is a set, does not mention sethood, has only the set $a$ as a parameter, and is true only of sets by the Axiom of Subsets. Thus Power Set is true for sets.
 
 The big surprise is that this system proves Infinity. The formula $x \ne x$ clearly defines a set, the empty set $\varnothing$. Consider the formula
 
-$$ \forall I\left[\varnothing \in I \amp \forall y(y \in I \rightarrow y\cup \{y\} \in I) \rightarrow x \in I\right] $$
+$$ \forall I\left[\varnothing \in I \mathbin{\&} \forall y(y \in I \rightarrow y\cup \{y\} \in I) \rightarrow x \in I\right] $$
 
 This formula does not mention sethood and has no parameters (or just the set parameter $\varnothing)$. The class $V$ of all sets has $\varnothing$ as a member and contains $y \cup \{y\}$ if it contains $y$ by Pairing and Union for sets (already shown). Thus any $x$ satisfying this formula is a set, whence the extension of the formula is a set (clearly the usual set of von Neumann natural numbers). So Infinity is true in the sets of Ackermann set theory.
 
@@ -364,7 +364,7 @@ Of these set theories, only *NFU* with Infinity, Choice and possibly further str
 
 A model of *NFU* can be constructed as follows. Well-known results of model theory allow the construction of a nonstandard model of *ZFC* (actually, a model of Mac Lane set theory suffices) with an external automorphism $j$ which moves a rank $V_{\alpha}$. We stipulate without loss of generality that $j(\alpha) \lt \alpha$. The universe of our model of *NFU* will be $V_{\alpha}$ and the membership relation will be defined as
 
-$$ x \in_{NFU} y \equiv_{def} j(x) \in y \amp y \in V_{j(\alpha)+1} $$
+$$ x \in_{NFU} y \equiv_{def} j(x) \in y \mathbin{\&} y \in V_{j(\alpha)+1} $$
 
 (where $\in$ is the membership relation of the nonstandard model). The proof that this is a model of *NFU* is not long, but it is involved enough that we refer the reader elsewhere. The basic idea is that the automorphism allows us to code the (apparent) power set $V_{\alpha +1}$ of our universe $V_{\alpha}$ into the “smaller” $V_{j(\alpha)+1}$ which is included in our universe; the left over objects in $V_{\alpha} - V_{j(\alpha)+1}$ become urelements. Note that $V_{\alpha} - V_{j(\alpha)+1}$ is most of the domain of the model of *NFU* in a quite strong sense: almost all of the universe is made up of urelements (note that each $V_{\beta +1}$ is the power set of $V_{\beta}$, and so is strictly larger in size, and not one but many stages intervene between $V_{j(\alpha)+1}$ (the collection of “sets”) and $V_{\alpha}$ (the “universe”)). This construction is related to the construction used by Jensen, but is apparently first described explicitly in Boffa 1988.
 
@@ -426,7 +426,7 @@ Positive comprehension is motivated superficially by an attack on one of the ele
 
 We mention that we are aware that positive comprehension with the additional generalization of positive formulas allowing one to include set abstracts $\{x \mid \phi \}$ (with *φ* generalized positive) in generalized positive formulas is consistent, but turns out not to be consistent with extensionality. We are not very familiar with this theory, so have no additional comments to make about it; do notice that the translations of formulas with set abstracts in them into first order logic without abstracts are definitely not positive in our more restricted sense, and so one may expect some kind of trouble!
 
-The motivation for the kinds of positive set theory we are familiar with is *topological*. We are to understand the sets as closed sets under some topology. Finite unions and intersections of closed sets are closed; this supports the inclusion of $\{x \mid \phi \lor \psi \}$ and $\{x \mid \phi \amp \psi \}$ as sets if $\{x \mid \phi \}$ and $\{x \mid \psi \}$ are sets. Arbitrary intersections of closed sets are closed: this supports our adoption of even bounded universal quantification (if each $\{x \mid \phi(y)\}$ is a set, then $\{x \mid \forall y\phi(y)\}$ is the intersection of all of these sets, and so should be closed, and $\{x \in A \mid \forall y\phi(y)\}$ is also an intersection of closed sets and so should be closed. The motivation for permitting $\{x \mid \exists y\phi(y)\}$ when each $\{x \mid \phi(y)\}$ exists is more subtle, since infinite unions do not as a rule preserve closedness: the idea is that the set of pairs $(x, y)$ such that $\phi(x, y)$ is closed, and the topology is such that the projection of a closed set is closed. Compactness of the topology suffices. Moreover, we now need to be aware that formulas with several parameters need to be considered in terms of a product topology.
+The motivation for the kinds of positive set theory we are familiar with is *topological*. We are to understand the sets as closed sets under some topology. Finite unions and intersections of closed sets are closed; this supports the inclusion of $\{x \mid \phi \lor \psi \}$ and $\{x \mid \phi \mathbin{\&} \psi \}$ as sets if $\{x \mid \phi \}$ and $\{x \mid \psi \}$ are sets. Arbitrary intersections of closed sets are closed: this supports our adoption of even bounded universal quantification (if each $\{x \mid \phi(y)\}$ is a set, then $\{x \mid \forall y\phi(y)\}$ is the intersection of all of these sets, and so should be closed, and $\{x \in A \mid \forall y\phi(y)\}$ is also an intersection of closed sets and so should be closed. The motivation for permitting $\{x \mid \exists y\phi(y)\}$ when each $\{x \mid \phi(y)\}$ exists is more subtle, since infinite unions do not as a rule preserve closedness: the idea is that the set of pairs $(x, y)$ such that $\phi(x, y)$ is closed, and the topology is such that the projection of a closed set is closed. Compactness of the topology suffices. Moreover, we now need to be aware that formulas with several parameters need to be considered in terms of a product topology.
 
 An additional very powerful principle should be expected to hold in a topological model: for any class $C$ whatsoever (any collection of sets), the intersection of all sets which include $C$ as a subclass should be a set. Every class has a set closure.
 
@@ -712,7 +712,7 @@ A recent proposal of Andrzej Kisielewicz (1998)[^kisielewicz-1998] is that the p
 
 We present the axiomatics. The primitive notions of this theory are equality $(=)$ and the two flavors $\in$ and *ε* of membership. A formula *φ* is *uniform* if it does not mention *ε*. If *φ* is a uniform formula, $\phi^*$ is the corresponding formula with $\in$ replaced by *ε* throughout. A set $A$ is *regular* iff it has the same extension with respect to both membership relations: $x \in A \equiv x \varepsilon A$.
 
-The comprehension axiom asserts that for any uniform formula $\phi(x)$ in which all parameters (free variables other than $x$) are regular, there is an object $A$, for which we use the notation $\{x \mid \phi(x)\}$, such that $\forall x ((x \in A \equiv \phi^*) \amp (x \varepsilon A \equiv \phi))$.
+The comprehension axiom asserts that for any uniform formula $\phi(x)$ in which all parameters (free variables other than $x$) are regular, there is an object $A$, for which we use the notation $\{x \mid \phi(x)\}$, such that $\forall x ((x \in A \equiv \phi^*) \mathbin{\&} (x \varepsilon A \equiv \phi))$.
 
 The extensionality axiom asserts that for any $A$ and $B$, $\forall x(x \in A \equiv x \varepsilon B) \rightarrow A = B$. Notice that any object to which this axiom applies is regular.
 

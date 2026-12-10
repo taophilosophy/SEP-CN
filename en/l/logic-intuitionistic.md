@@ -28,9 +28,9 @@ and *ex falso sequitur quodlibet*:
 
 $$ \neg A \rightarrow (A \rightarrow B). $$
 
-Brouwer [1908] observed that LEM was abstracted from finite situations, then extended without justification to statements about infinite collections. For example, let $x, y$ range over the natural numbers $0, 1, 2, \ldots$ and let $B(y)$ abbreviate $(\primepred(y) \oldand \primepred(y+2)),$ where $\primepred(y)$ expresses “$y$ is a prime number.” Then $\forall y (B(y) \vee \neg B(y))$ holds intuitionistically as well as classically, because in order to determine whether or not a natural number is prime we need only check whether or not it has a divisor strictly between itself and 1.
+Brouwer [1908] observed that LEM was abstracted from finite situations, then extended without justification to statements about infinite collections. For example, let $x, y$ range over the natural numbers $0, 1, 2, \ldots$ and let $B(y)$ abbreviate $(\mathop{\mathrm{prime}}(y) \mathbin{\&} \mathop{\mathrm{prime}}(y+2)),$ where $\mathop{\mathrm{prime}}(y)$ expresses “$y$ is a prime number.” Then $\forall y (B(y) \vee \neg B(y))$ holds intuitionistically as well as classically, because in order to determine whether or not a natural number is prime we need only check whether or not it has a divisor strictly between itself and 1.
 
-But if $A(x)$ abbreviates $\exists y(y\gt x \oldand B(y)),$ then in order to assert $\forall x (A(x) \vee \neg A(x))$ intuitionistically we would need an *effective* (cf. [the Church-Turing thesis](../c/church-turing.md)) method to determine whether or not there is a pair of twin primes larger than an arbitrary natural number $x,$ and so far no such method is known. An obvious *semi-effective* method is to list the prime number pairs using a refinement of Eratosthenes’ sieve (generating the natural numbers one by one and striking out every number $y$ which fails to satisfy $B(y)$), and if there is a pair of twin primes larger than $x$ this method will eventually find the first one. However, $\forall x A(x)$ expresses the Twin Primes Conjecture, which has not yet been proved or disproved, so in the present state of our knowledge we can assert neither $\forall x (A(x) \vee \neg A(x))$ nor $\forall x A(x) \vee \neg \forall x A(x).$
+But if $A(x)$ abbreviates $\exists y(y\gt x \mathbin{\&} B(y)),$ then in order to assert $\forall x (A(x) \vee \neg A(x))$ intuitionistically we would need an *effective* (cf. [the Church-Turing thesis](../c/church-turing.md)) method to determine whether or not there is a pair of twin primes larger than an arbitrary natural number $x,$ and so far no such method is known. An obvious *semi-effective* method is to list the prime number pairs using a refinement of Eratosthenes’ sieve (generating the natural numbers one by one and striking out every number $y$ which fails to satisfy $B(y)$), and if there is a pair of twin primes larger than $x$ this method will eventually find the first one. However, $\forall x A(x)$ expresses the Twin Primes Conjecture, which has not yet been proved or disproved, so in the present state of our knowledge we can assert neither $\forall x (A(x) \vee \neg A(x))$ nor $\forall x A(x) \vee \neg \forall x A(x).$
 
 One may object that these examples depend on the fact that the Twin Primes Conjecture has not yet been settled. A number of Brouwer’s original “counterexamples” depended on problems (such as Fermat’s Last Theorem) which have since been solved. But to Brouwer the general LEM was equivalent to the *a priori* assumption that *every* mathematical problem has a solution—an assumption he rejected, anticipating Gödel’s incompleteness theorem by a quarter of a century.
 
@@ -38,7 +38,7 @@ The rejection of LEM has far-reaching consequences. On the one hand:
 
 * Intuitionistically, *reductio ad absurdum* only proves *negative* statements, since $\neg \neg A \rightarrow A$ does not hold in general. (If it did, LEM would follow by *modus ponens* from the intuitionistically provable $\neg \neg(A \vee \neg A).$)
 * Intuitionistic propositional logic does not have a finite truth-table interpretation. There are infinitely many distinct axiomatic systems between intuitionistic and classical logic.
-* Not every propositional formula has an intuitionistically equivalent disjunctive or conjunctive normal form, built from prime formulas and their negations using only $\vee$ and $\oldand.$
+* Not every propositional formula has an intuitionistically equivalent disjunctive or conjunctive normal form, built from prime formulas and their negations using only $\vee$ and $\mathbin{\&}.$
 * Not every predicate formula has an intuitionistically equivalent prenex normal form, with all the quantifiers at the front.
 * While $\forall x \neg \neg(A(x) \vee \neg A(x))$ is a theorem of intuitionistic predicate logic, $\neg \neg \forall x(A(x) \vee \neg A(x))$ is not; so $\neg \forall x(A(x) \vee \neg A(x))$ is consistent with intuitionistic predicate logic.
 
@@ -52,17 +52,17 @@ On the other hand:
 
 ## 2. Intuitionistic First-Order Predicate Logic
 
-Formalized intuitionistic logic is naturally motivated by the informal Brouwer-Heyting-Kolmogorov explanation of intuitionistic truth, outlined in the entries on [intuitionism in the philosophy of mathematics](../i/intuitionism.md) and [the development of intuitionistic logic](../i/intuitionistic-logic-development.md). The constructive independence of the logical operations $\oldand, \vee , \rightarrow , \neg , \forall , \exists$ contrasts with the classical situation, where e.g., $A \vee B$ is equivalent to $\neg(\neg A \oldand \neg B),$ and $\exists xA(x)$ is equivalent to $\neg \forall x \neg A(x).$ From the B-H-K viewpoint, a sentence of the form $A \vee B$ asserts that either a proof of $A,$ or a proof of $B,$ has been constructed; while $\neg(\neg A \oldand \neg B)$ asserts that an algorithm has been constructed which would effectively convert any pair of constructions proving $\neg A$ and $\neg B$ respectively, into a proof of a known contradiction.
+Formalized intuitionistic logic is naturally motivated by the informal Brouwer-Heyting-Kolmogorov explanation of intuitionistic truth, outlined in the entries on [intuitionism in the philosophy of mathematics](../i/intuitionism.md) and [the development of intuitionistic logic](../i/intuitionistic-logic-development.md). The constructive independence of the logical operations $\mathbin{\&}, \vee , \rightarrow , \neg , \forall , \exists$ contrasts with the classical situation, where e.g., $A \vee B$ is equivalent to $\neg(\neg A \mathbin{\&} \neg B),$ and $\exists xA(x)$ is equivalent to $\neg \forall x \neg A(x).$ From the B-H-K viewpoint, a sentence of the form $A \vee B$ asserts that either a proof of $A,$ or a proof of $B,$ has been constructed; while $\neg(\neg A \mathbin{\&} \neg B)$ asserts that an algorithm has been constructed which would effectively convert any pair of constructions proving $\neg A$ and $\neg B$ respectively, into a proof of a known contradiction.
 
 ### 2.1 The formal systems $\mathbf{H–IPC}$ and $\mathbf{H–IQC}$
 
-Following is a Hilbert-style formalism $\mathbf{H–IQC}$ from Kleene [1952] (cf. Troelstra and van Dalen [1988]) for intuitionistic first-order predicate logic. The language $L$ of $\mathbf{H–IQC}$ has predicate letters $P, Q(.), \ldots$ of all arities and individual variables $x, y, z, \ldots$ (with or without subscripts $1, 2, \ldots$), as well as symbols $\oldand, \vee , \rightarrow , \neg , \forall , \exists$ for the logical connectives and quantifiers, and parentheses (, ). The *atomic* (or *prime*) *formulas* of $L$ are expressions such as $P, Q(x), R(x, y, x)$ where $P, Q({.}), R({.}{.}{.})$ are $0$-ary, $1$-ary and $3$-ary predicate letters respectively; that is, the result of filling each blank in a predicate letter by an individual variable symbol is a prime formula. The *(well-formed) formulas* of $L$ are defined inductively as follows:
+Following is a Hilbert-style formalism $\mathbf{H–IQC}$ from Kleene [1952] (cf. Troelstra and van Dalen [1988]) for intuitionistic first-order predicate logic. The language $L$ of $\mathbf{H–IQC}$ has predicate letters $P, Q(.), \ldots$ of all arities and individual variables $x, y, z, \ldots$ (with or without subscripts $1, 2, \ldots$), as well as symbols $\mathbin{\&}, \vee , \rightarrow , \neg , \forall , \exists$ for the logical connectives and quantifiers, and parentheses (, ). The *atomic* (or *prime*) *formulas* of $L$ are expressions such as $P, Q(x), R(x, y, x)$ where $P, Q({.}), R({.}{.}{.})$ are $0$-ary, $1$-ary and $3$-ary predicate letters respectively; that is, the result of filling each blank in a predicate letter by an individual variable symbol is a prime formula. The *(well-formed) formulas* of $L$ are defined inductively as follows:
 
 * Each atomic formula is a *formula*.
-* If $A$ and $B$ are *formulas*, so are $(A \oldand B), (A \vee B), (A \rightarrow B)$ and $\neg A.$
+* If $A$ and $B$ are *formulas*, so are $(A \mathbin{\&} B), (A \vee B), (A \rightarrow B)$ and $\neg A.$
 * If $A$ is a *formula* and $x$ is a variable, then $\forall xA$ and $\exists xA$ are *formulas*.
 
-In general, we use $A, B, C$ as metavariables for well-formed formulas and $x, y, z$ as metavariables for individual variables. Anticipating applications (for example to intuitionistic arithmetic) we use $s, t$ as metavariables for *terms*; in the case of pure predicate logic, terms are simply individual variables. An occurrence of a variable $x$ in a formula $A$ is *bound* if it is within the scope of a quantifier $\forall x$ or $\exists x,$ otherwise *free*. Intuitionistically as classically, $(A \leftrightarrow B)$ abbreviates $((A \rightarrow B) \oldand (B \rightarrow A)),$ and parentheses will be omitted when this causes no confusion.
+In general, we use $A, B, C$ as metavariables for well-formed formulas and $x, y, z$ as metavariables for individual variables. Anticipating applications (for example to intuitionistic arithmetic) we use $s, t$ as metavariables for *terms*; in the case of pure predicate logic, terms are simply individual variables. An occurrence of a variable $x$ in a formula $A$ is *bound* if it is within the scope of a quantifier $\forall x$ or $\exists x,$ otherwise *free*. Intuitionistically as classically, $(A \leftrightarrow B)$ abbreviates $((A \rightarrow B) \mathbin{\&} (B \rightarrow A)),$ and parentheses will be omitted when this causes no confusion.
 
 There are three rules of inference:
 
@@ -74,11 +74,11 @@ There are three rules of inference:
 
 The axioms are all formulas of the following forms, where in the last two schemas the subformula $A(t)$ is the result of substituting an occurrence of the term $t$ for every free occurrence of $x$ in $A(x),$ and no variable free in $t$ becomes bound in $A(t)$ as a result of the substitution.
 
-$$\begin{array}{l} A \rightarrow(B \rightarrow A) \\ (A \rightarrow B) \rightarrow ((A \rightarrow (B \rightarrow C)) \rightarrow(A \rightarrow C)) \\ A \rightarrow(B \rightarrow (A \oldand B)) \\ (A \oldand B) \rightarrow A \\ (A \oldand B) \rightarrow B \\ A \rightarrow (A \vee B) \\ B \rightarrow (A \vee B) \\ (A \rightarrow C) \rightarrow ((B \rightarrow C) \rightarrow((A \vee B) \rightarrow C)) \\ (A \rightarrow B) \rightarrow ((A \rightarrow \neg B) \rightarrow \neg A) \\ \neg A \rightarrow(A \rightarrow B) \\ \forall xA(x) \rightarrow A(t) \\ A(t) \rightarrow \exists xA(x) \end{array}$$
+$$\begin{array}{l} A \rightarrow(B \rightarrow A) \\ (A \rightarrow B) \rightarrow ((A \rightarrow (B \rightarrow C)) \rightarrow(A \rightarrow C)) \\ A \rightarrow(B \rightarrow (A \mathbin{\&} B)) \\ (A \mathbin{\&} B) \rightarrow A \\ (A \mathbin{\&} B) \rightarrow B \\ A \rightarrow (A \vee B) \\ B \rightarrow (A \vee B) \\ (A \rightarrow C) \rightarrow ((B \rightarrow C) \rightarrow((A \vee B) \rightarrow C)) \\ (A \rightarrow B) \rightarrow ((A \rightarrow \neg B) \rightarrow \neg A) \\ \neg A \rightarrow(A \rightarrow B) \\ \forall xA(x) \rightarrow A(t) \\ A(t) \rightarrow \exists xA(x) \end{array}$$
 
 A *proof* is any finite sequence of formulas, each of which is an axiom or an immediate consequence, by a rule of inference, of (one or two) preceding formulas of the sequence. Any proof is said to *prove* its last formula, which is called a *theorem* or *provable formula* of first-order intuitionistic predicate logic. A *derivation of* a formula $E$ *from* a collection $F$ of *assumptions* is any sequence of formulas, each of which belongs to $F$ or is an axiom or an immediate consequence, by a rule of inference, of preceding formulas of the sequence, such that $E$ is the last formula of the sequence. If such a derivation exists, we say $E$ is *derivable from* $F.$
 
-Intuitionistic propositional logic $\mathbf{H–IPC}$ is the subsystem of $\mathbf{H–IQC}$ which results when the language is restricted to formulas built from proposition letters $P, Q, R,\ldots$ using the propositional connectives $\oldand, \vee , \rightarrow$ and $\neg,$ and only the propositional postulates are used. Thus the last two rules of inference and the last two axiom schemas are absent from the propositional subsystem.
+Intuitionistic propositional logic $\mathbf{H–IPC}$ is the subsystem of $\mathbf{H–IQC}$ which results when the language is restricted to formulas built from proposition letters $P, Q, R,\ldots$ using the propositional connectives $\mathbin{\&}, \vee , \rightarrow$ and $\neg,$ and only the propositional postulates are used. Thus the last two rules of inference and the last two axiom schemas are absent from the propositional subsystem.
 
 If, in the given list of axiom schemas for intuitionistic propositional or first-order predicate logic, the law expressing *ex falso sequitur quodlibet*:
 
@@ -156,7 +156,7 @@ While identity can of course be added to intuitionistic logic, for applications 
 
 Intuitionistic (Heyting) arithmetic $\mathbf{HA}$ and classical (Peano) arithmetic $\mathbf{PA}$ share the same first-order language and the same non-logical axioms; only the logic is different. In addition to the logical connectives, quantifiers and parentheses and the individual variables $x, y, z,\ldots$ (also used as metavariables), the language $L(\mathbf{HA})$ of arithmetic has a binary predicate symbol $=,$ individual constant $0,$ unary function constant $S,$ and finitely or countably infinitely many additional constants for primitive recursive functions including addition and multiplication; the precise choice is a matter of taste and convenience. *Terms* are built from variables and $0$ using the function constants; in particular, each natural number $n$ is expressed in the language by the *numeral* $\mathbf{n}$ obtained by applying $S$ $n$ times to $0$ (e.g., $S(S(0))$ is the numeral for $2$). *Prime formulas* are of the form $(s = t)$ where $s, t$ are terms, and *compound formulas* are obtained from these as usual.
 
-The logical axioms and rules of $\mathbf{HA}$ are those of first-order intuitionistic predicate logic $\mathbf{IQC}.$ The nonlogical axioms include the reflexive, symmetric and transitive properties of $=$: $$ \forall x (x = x),$$ $$ \forall x \forall y (x = y \rightarrow y = x),$$ $$ \forall x \forall y \forall z ((x = y \oldand y = z) \rightarrow x = z);$$ the axiom characterizing $0$ as the least natural number:
+The logical axioms and rules of $\mathbf{HA}$ are those of first-order intuitionistic predicate logic $\mathbf{IQC}.$ The nonlogical axioms include the reflexive, symmetric and transitive properties of $=$: $$ \forall x (x = x),$$ $$ \forall x \forall y (x = y \rightarrow y = x),$$ $$ \forall x \forall y \forall z ((x = y \mathbin{\&} y = z) \rightarrow x = z);$$ the axiom characterizing $0$ as the least natural number:
 
 $$ \forall x\neg(S(x) = 0),$$
 
@@ -170,23 +170,23 @@ $$\forall x\forall y (x = y \rightarrow S(x) = S(y));$$
 
 the primitive recursive defining equations for each function constant, in particular for addition: $$ \forall x (x + 0 = x),$$ $$ \forall x \forall y (x + S(y) = S(x + y));$$ and multiplication: $$ \forall x (x \cdot 0 = 0),$$ $$ \forall x \forall y (x \cdot S(y) = (x \cdot y) + x);$$ and the (universal closure of the) schema of mathematical induction, for arbitrary formulas $A(x)$:
 
-$$ ( A(0) \oldand \forall x (A(x) \rightarrow A(S(x))) ) \rightarrow \forall x A(x).$$
+$$ ( A(0) \mathbin{\&} \forall x (A(x) \rightarrow A(S(x))) ) \rightarrow \forall x A(x).$$
 
 Extensional equality axioms for all function constants are derivable by mathematical induction from the equality axiom for $S$ and the primitive recursive function axioms.
 
-The natural order relation $x \lt y$ can be defined in $\mathbf{HA}$ by $\exists z(S(z) + x = y),$ or by the quantifier-free formula $S(x) \dotminus y = 0$ if the symbol and primitive recursive defining equations for predecessor : $$ Pd(0) = 0,$$ $$ \forall x (Pd(S(x)) = x)$$ and cutoff subtraction : $$ \forall x (x \dotminus 0 = x),$$ $$ \forall x \forall y (x \dotminus S(y) = Pd(x \dotminus y))$$ are present in the formalism. $\mathbf{HA}$ proves the comparative law
+The natural order relation $x \lt y$ can be defined in $\mathbf{HA}$ by $\exists z(S(z) + x = y),$ or by the quantifier-free formula $S(x) \mathbin{{-}\hspace{-.5em}{\raise 1ex{\scriptsize .}}\hspace{.3em}} y = 0$ if the symbol and primitive recursive defining equations for predecessor : $$ Pd(0) = 0,$$ $$ \forall x (Pd(S(x)) = x)$$ and cutoff subtraction : $$ \forall x (x \mathbin{{-}\hspace{-.5em}{\raise 1ex{\scriptsize .}}\hspace{.3em}} 0 = x),$$ $$ \forall x \forall y (x \mathbin{{-}\hspace{-.5em}{\raise 1ex{\scriptsize .}}\hspace{.3em}} S(y) = Pd(x \mathbin{{-}\hspace{-.5em}{\raise 1ex{\scriptsize .}}\hspace{.3em}} y))$$ are present in the formalism. $\mathbf{HA}$ proves the comparative law
 
 $$\forall x \forall y (x \lt y \vee x = y \vee y \lt x)$$
 
 and an intuitionistic form of the least number principle, for arbitrary formulas $A(x)$:
 
-$$\begin{aligned} \forall x[&\forall y (y \lt x \rightarrow (A(y) \vee \neg A(y))) \rightarrow \\ &(\exists y ((y \lt x \oldand A(y)) \oldand \forall z(z \lt y \rightarrow \neg A(z)))\ \vee \\ &\forall y(y \lt x \rightarrow \neg A(y)))]. \end{aligned}$$
+$$\begin{aligned} \forall x[&\forall y (y \lt x \rightarrow (A(y) \vee \neg A(y))) \rightarrow \\ &(\exists y ((y \lt x \mathbin{\&} A(y)) \mathbin{\&} \forall z(z \lt y \rightarrow \neg A(z)))\ \vee \\ &\forall y(y \lt x \rightarrow \neg A(y)))]. \end{aligned}$$
 
 The hypothesis is needed because not all arithmetical formulas are decidable in $\mathbf{HA}.$ However, $\forall x\forall y(x = y \vee \neg(x = y))$ can be proved directly by mathematical induction, and so:
 
 * Prime formulas (and hence all *quantifier-free* formulas) are decidable and stable in $\mathbf{HA}.$
 
-If $A(x)$ is decidable in $\mathbf{HA},$ then by induction on $x$ so are $\forall y (y \lt x \rightarrow A(y))$ and $\exists y (y \lt x \oldand A(y)).$ Hence:
+If $A(x)$ is decidable in $\mathbf{HA},$ then by induction on $x$ so are $\forall y (y \lt x \rightarrow A(y))$ and $\exists y (y \lt x \mathbin{\&} A(y)).$ Hence:
 
 * Formulas in which all quantifiers are *bounded* are decidable and stable in $\mathbf{HA}.$
 
@@ -231,11 +231,11 @@ The more sophisticated **negative translation** of classical into intuitionistic
 1. Intuitionistic predicate logic proves $g(A) \leftrightarrow \neg \neg g(A).$
 1. If classical predicate logic proves $A,$ then intuitionistic predicate logic proves $g(A).$
 
-The proofs are straightforward from the following inductive definition of $g(A)$ (using Gentzen’s direct translation of implication, rather than Gödel’s in terms of $\neg$ and $\oldand$):
+The proofs are straightforward from the following inductive definition of $g(A)$ (using Gentzen’s direct translation of implication, rather than Gödel’s in terms of $\neg$ and $\mathbin{\&}$):
 
-$$\begin{align*} g(P) &\text{ is } \neg \neg P, \text{ if } P \text{ is prime}.\\ g(A \oldand B) &\text{ is } g(A) \oldand g(B). \\ g(A \vee B) &\text{ is } \neg(\neg g(A) \oldand \neg g(B)). \\ g(A \rightarrow B) &\text{ is } g(A) \rightarrow g(B). \\ g(\neg A) &\text{ is } \neg g(A). \\ g(\forall xA(x)) &\text{ is }\forall x g(A(x)). \\ g(\exists xA(x)) &\text{ is } \neg \forall x\neg g(A(x)). \end{align*}$$
+$$\begin{align*} g(P) &\text{ is } \neg \neg P, \text{ if } P \text{ is prime}.\\ g(A \mathbin{\&} B) &\text{ is } g(A) \mathbin{\&} g(B). \\ g(A \vee B) &\text{ is } \neg(\neg g(A) \mathbin{\&} \neg g(B)). \\ g(A \rightarrow B) &\text{ is } g(A) \rightarrow g(B). \\ g(\neg A) &\text{ is } \neg g(A). \\ g(\forall xA(x)) &\text{ is }\forall x g(A(x)). \\ g(\exists xA(x)) &\text{ is } \neg \forall x\neg g(A(x)). \end{align*}$$
 
-For each formula $A,$ $g(A)$ is provable intuitionistically if and only if $A$ is provable classically. In particular, if $B \oldand \neg B$ were classically provable for some formula $B,$ then $g(B) \oldand \neg g(B)$ (which is $g(B \oldand \neg B))$ would in turn be provable intuitionistically. Hence:
+For each formula $A,$ $g(A)$ is provable intuitionistically if and only if $A$ is provable classically. In particular, if $B \mathbin{\&} \neg B$ were classically provable for some formula $B,$ then $g(B) \mathbin{\&} \neg g(B)$ (which is $g(B \mathbin{\&} \neg B))$ would in turn be provable intuitionistically. Hence:
 
 1. Classical and intuitionistic predicate logic are equiconsistent.
 
@@ -275,7 +275,7 @@ is not intuitionistically provable. Another important example of an admissible n
 
 * If $(A \rightarrow B) \rightarrow (A \vee C)$ is a theorem, so is $((A \rightarrow B) \rightarrow A) \vee ((A \rightarrow B) \rightarrow C).$
 
-The two-valued truth table interpretation of classical propositional logic $\mathbf{CPC}$ gives rise to a simple proof that every admissible rule of $\mathbf{CPC}$ is derivable: otherwise, some assignment to $A,$ $B,$ etc. would make the hypothesis true and the conclusion false, and by substituting e.g. $P \rightarrow P$ for the letters assigned “true” and $P \oldand \neg P$ for those assigned “false” one would have a provable hypothesis and unprovable conclusion. The fact that the intuitionistic situation is more interesting leads to many natural questions, some of which have recently been answered.
+The two-valued truth table interpretation of classical propositional logic $\mathbf{CPC}$ gives rise to a simple proof that every admissible rule of $\mathbf{CPC}$ is derivable: otherwise, some assignment to $A,$ $B,$ etc. would make the hypothesis true and the conclusion false, and by substituting e.g. $P \rightarrow P$ for the letters assigned “true” and $P \mathbin{\&} \neg P$ for those assigned “false” one would have a provable hypothesis and unprovable conclusion. The fact that the intuitionistic situation is more interesting leads to many natural questions, some of which have recently been answered.
 
 By generalizing Mints’s Rule, Visser and de Jongh identified a recursively enumerable sequence of successively stronger admissible rules (“Visser’s rules”) which, they conjectured, formed a *basis* for the admissible rules of $\mathbf{IPC}$ in the sense that every admissible rule is derivable from the disjunction property and one of the rules of the sequence. Building on work of Ghilardi [1999], Iemhoff [2001] succeeded in proving their conjecture. Rybakov [1997] proved that the collection of all admissible rules of $\mathbf{IPC}$ is decidable but has no finite basis. Visser [2002] showed that his rules are also the admissible propositional rules of $\mathbf{HA},$ and of $\mathbf{HA}$ extended by Markov’s Principle MP (defined in Section 5.2 below). More recently, Jerabek [2008] found an independent basis for the admissible rules of $\mathbf{IPC},$ with the property that no rule in the basis derives another.
 
@@ -287,11 +287,11 @@ Not every admissible predicate rule of $\mathbf{IQC}$ is admissible for all form
 
 While they have not been completely classified, the admissible rules of intuitionistic predicate logic are known to include **Markov’s Rule** for decidable predicates:
 
-* If $\forall x(A(x) \vee \neg A(x)) \oldand \neg \forall x\neg A(x)$ is a theorem, so is $\exists x A(x).$
+* If $\forall x(A(x) \vee \neg A(x)) \mathbin{\&} \neg \forall x\neg A(x)$ is a theorem, so is $\exists x A(x).$
 
 And the following **Independence-of-Premise Rule** (where $y$ is assumed not to occur free in $A(x))$:
 
-* If $\forall x(A(x) \vee \neg A(x)) \oldand (\forall x A(x) \rightarrow \exists y B(y))$ is a theorem, so is $\exists y (\forall x A(x) \rightarrow B(y)).$
+* If $\forall x(A(x) \vee \neg A(x)) \mathbin{\&} (\forall x A(x) \rightarrow \exists y B(y))$ is a theorem, so is $\exists y (\forall x A(x) \rightarrow B(y)).$
 
 Both rules are also admissible for $\mathbf{HA}.$ The corresponding implications (MP and IP respectively), which are not provable intuitionistically, are verified by Gödel’s “Dialectica” interpretation of $\mathbf{HA}$ (cf. Section 6.3 below). So is the implication (CT) corresponding to one of the most interesting admissible rules of Heyting arithmetic, let us call it the **Church-Kleene Rule**:
 
@@ -323,7 +323,7 @@ $k$ $\Vdash$ $Q(d_0 ,\ldots, d_n)$ if and only if $(d_0 ,\ldots ,d_n) \in T(Q, k
 
 Now define $k$ $\Vdash$ $E$ (which may be read “ $k$ *forces* $E$ ”) for compound sentences $E$ of $L(k)$ inductively as follows:
 
-| $k$ $\Vdash$ $(A \oldand B)$ | if $k$ $\Vdash$ $A$ and $k$ $\Vdash$ $B.$ |
+| $k$ $\Vdash$ $(A \mathbin{\&} B)$ | if $k$ $\Vdash$ $A$ and $k$ $\Vdash$ $B.$ |
 | ---------------------------- | ----------------------------------------- |
 | $k$ $\Vdash$ $(A \vee B)$ | if $k$ $\Vdash$ $A$ or $k$ $\Vdash$ $B.$ |
 | $k$ $\Vdash$ $(A \rightarrow B)$ | if, for every $k' \ge k,$ if $k'$ $\Vdash$ $A$ then $k'$ $\Vdash$ $B.$ |
@@ -377,7 +377,7 @@ One way to implement the B-H-K explanation of intuitionistic truth for arithmeti
 
 | $e$ realizes $r = t$ | if $r = t$ is true. |
 | -------------------- | ------------------- |
-| $e$ realizes $A \oldand B$ | if $e$ codes a pair $(f,g)$ such that $f$ realizes $A$ and $g$ realizes $B.$ |
+| $e$ realizes $A \mathbin{\&} B$ | if $e$ codes a pair $(f,g)$ such that $f$ realizes $A$ and $g$ realizes $B.$ |
 | $e$ realizes $A \vee B$ | if $e$ codes a pair $(f,g)$ such that if $f = 0$ then $g$ realizes $A,$ and if $f \gt 0$ then $g$ realizes $B.$ |
 | $e$ realizes $A\rightarrow B$ | if, whenever $f$ realizes $A,$ then the $e$th partial recursive function is defined at $f$ and its value realizes $B.$ |
 | $e$ realizes $\neg A$ | if no $f$ realizes $A.$ |
@@ -392,7 +392,7 @@ Some nonintuitionistic principles can be shown to be realizable. For example, *M
 
 **(MP)**
 
-$\forall x (A(x) \vee \neg A(x)) \oldand \neg \forall x \neg A(x) \rightarrow \exists x A(x).$
+$\forall x (A(x) \vee \neg A(x)) \mathbin{\&} \neg \forall x \neg A(x) \rightarrow \exists x A(x).$
 
 Although unprovable in $\mathbf{HA},$ MP is realizable by an argument which uses Markov’s Principle informally. But realizability is a fundamentally nonclassical interpretation. In $\mathbf{HA}$ it is possible to express an axiom of recursive choice CT (for “Church’s Thesis”), which contradicts LEM but is (constructively) realizable. Hence by Nelson’s Theorem, $\mathbf{HA}$ $+$ MP $+$ CT is consistent.
 
@@ -406,16 +406,16 @@ De Jongh [1970] combined realizability with Kripke modeling to show that intuiti
 
 The proof of this version of de Jongh’s Theorem does not need realizability; cf. Smorynski [1973]. As an example, Rosser’s form of Gödel’s Incompleteness Theorem provides a sentence $C$ of $L(\mathbf{HA})$ such that $\mathbf{PA}$ proves neither $C$ nor $\neg C,$ so by the disjunction property $\mathbf{HA}$ cannot prove $(C \vee \neg C).$ But de Jongh’s semantical proof also established that every intuitionistically unprovable predicate formula of a restricted kind has an arithmetical substitution instance which is unprovable in $\mathbf{HA}.$ Using a syntactic method, Daniel Leivant [1979] extended de Jongh’s Theorem to all intuitionistically unprovable predicate formulas, proving that $\mathbf{IQC}$ is arithmetically complete for $\bf{HA}.$ See van Oosten [1991] for a historical exposition and a simpler proof of the full theorem, using abstract realizability with Beth models instead of Kripke models.
 
-Without claiming that number-realizability coincides with intuitionistic arithmetical truth, Nelson observed that for each formula $A$ of $L(\mathbf{HA})$ the predicate “$y$ realizes $A$” can be expressed in $\mathbf{HA}$ by another formula (abbreviated “$y \realizesrel A$”), and the schema $A \leftrightarrow \exists y (y \realizesrel A)$ is consistent with $\mathbf{HA}.$ Troelstra [1973] showed that $(A \leftrightarrow \exists y (y \realizesrel A))$ is *equivalent* over $\mathbf{HA}$ to “extended Church’s Thesis” ECT, a stronger version of CT enabling recursive choice under assumptions which are “almost negative” (containing no $\vee,$ and with $\exists x$ only applied to prime formulas). While $\mathbf{HA}$ is sound but not complete for Kleene’s number-realizability, the next theorem shows that $\mathbf{HA}$ + ECT is both sound and complete for this interpretation.
+Without claiming that number-realizability coincides with intuitionistic arithmetical truth, Nelson observed that for each formula $A$ of $L(\mathbf{HA})$ the predicate “$y$ realizes $A$” can be expressed in $\mathbf{HA}$ by another formula (abbreviated “$y \mathrel{\mathrm{re}} A$”), and the schema $A \leftrightarrow \exists y (y \mathrel{\mathrm{re}} A)$ is consistent with $\mathbf{HA}.$ Troelstra [1973] showed that $(A \leftrightarrow \exists y (y \mathrel{\mathrm{re}} A))$ is *equivalent* over $\mathbf{HA}$ to “extended Church’s Thesis” ECT, a stronger version of CT enabling recursive choice under assumptions which are “almost negative” (containing no $\vee,$ and with $\exists x$ only applied to prime formulas). While $\mathbf{HA}$ is sound but not complete for Kleene’s number-realizability, the next theorem shows that $\mathbf{HA}$ + ECT is both sound and complete for this interpretation.
 
 > **Troelstra’s Characterization Theorem (for number-realizability over $\mathbf{HA}$) [1973]**
 > If $A$ is a closed formula of the language $L(\mathbf{HA}),$ then:
 >
 >
-> 1. $\mathbf{HA}$ + ECT $\vdash$ $(A \leftrightarrow \exists y (y \realizesrel A)).$
-> 1. $\mathbf{HA}$ + ECT $\vdash$ $A$ if and only if $\mathbf{HA}$ $\vdash$ $\exists y (y \realizesrel A).$
+> 1. $\mathbf{HA}$ + ECT $\vdash$ $(A \leftrightarrow \exists y (y \mathrel{\mathrm{re}} A)).$
+> 1. $\mathbf{HA}$ + ECT $\vdash$ $A$ if and only if $\mathbf{HA}$ $\vdash$ $\exists y (y \mathrel{\mathrm{re}} A).$
 
-In $\mathbf{HA}$ $+$ MP $+$ ECT, which Troelstra considers to be a formalization of Russian recursive mathematics (cf. section 3.2 of the entry on [constructive mathematics](../m/mathematics-constructive.md)), every formula of the form $(y \realizesrel A)$ has an equivalent “classical” prenex form $A'(y)$ consisting of a quantifier-free subformula preceded by alternating “classical” quantifiers of the forms $\neg \neg \exists x $ and $\forall z \neg \neg ,$ and so $\exists y A'(y)$ is a kind of prenex form of $A.$
+In $\mathbf{HA}$ $+$ MP $+$ ECT, which Troelstra considers to be a formalization of Russian recursive mathematics (cf. section 3.2 of the entry on [constructive mathematics](../m/mathematics-constructive.md)), every formula of the form $(y \mathrel{\mathrm{re}} A)$ has an equivalent “classical” prenex form $A'(y)$ consisting of a quantifier-free subformula preceded by alternating “classical” quantifiers of the forms $\neg \neg \exists x $ and $\forall z \neg \neg ,$ and so $\exists y A'(y)$ is a kind of prenex form of $A.$
 
 ## 6. Additional Topics and Further Reading
 
@@ -425,11 +425,11 @@ At present there are several other entries in this encyclopedia treating intuiti
 
 A *subintuitionistic propositional logic* can be obtained from $\mathbf{IPC}$ by restricting the language, or weakening the logic, or both. An extreme example of the first is $\mathbf{RN},$ intuitionistic logic with a single propositional variable $P,$ which is named after its discoverers Rieger and Nishimura [1960]. $\mathbf{RN}$ is characterized by the *Rieger-Nishimura lattice* of infinitely many nonequivalent formulas $F_n$ such that every formula whose only propositional variable is $P$ is equivalent by intuitionistic logic to some $F_n.$ Nishimura’s version is
 
-$$\begin{align*} F_{\infty} &= P \rightarrow P. \\ F_0 &= P \oldand \neg P. \\ F_1 &= P. \\ F_2 &= \neg P.\\ F_{2 n + 3} &= F_{2 n + 1} \vee F_{ 2n + 2}. \\ F_{2 n + 4} &= F_{2 n + 3} \rightarrow F_{2 n + 1}. \end{align*}$$
+$$\begin{align*} F_{\infty} &= P \rightarrow P. \\ F_0 &= P \mathbin{\&} \neg P. \\ F_1 &= P. \\ F_2 &= \neg P.\\ F_{2 n + 3} &= F_{2 n + 1} \vee F_{ 2n + 2}. \\ F_{2 n + 4} &= F_{2 n + 3} \rightarrow F_{2 n + 1}. \end{align*}$$
 
 In $\mathbf{RN}$ neither $F_{2 n + 1}$ nor $F_{2 n + 2}$ implies the other; but $F_{2 n}$ implies $F_{2 n + 1},$ and $F_{2 n + 1}$ implies each of $F_{2 n + 3}$ and $F_{2 n + 4}.$
 
-Fragments of $\mathbf{IPC}$ missing one or more logical connectives restrict the language and incidentally the logic, since the intuitionistic connectives $\oldand,$ $\vee,$ $\rightarrow,$ $\neg$ are logically independent over $\mathbf{IPC}.$ Rose [1953] proved that the *implicationless fragment* (without $\rightarrow$) is complete with respect to realizability, in the sense that if every arithmetical substitution instance of a propositional formula $E$ without $\rightarrow$ is (number)-realizable then $E$ is a theorem of $\mathbf{IPC}.$ This result contrasts with:
+Fragments of $\mathbf{IPC}$ missing one or more logical connectives restrict the language and incidentally the logic, since the intuitionistic connectives $\mathbin{\&},$ $\vee,$ $\rightarrow,$ $\neg$ are logically independent over $\mathbf{IPC}.$ Rose [1953] proved that the *implicationless fragment* (without $\rightarrow$) is complete with respect to realizability, in the sense that if every arithmetical substitution instance of a propositional formula $E$ without $\rightarrow$ is (number)-realizable then $E$ is a theorem of $\mathbf{IPC}.$ This result contrasts with:
 
 **Rose’s Theorem** [1953] $\mathbf{IPC}$ is incomplete with respect to realizability.
 
@@ -445,7 +445,7 @@ Griss contested Brouwer’s use of negation, objecting to both the law of contra
 
 An *intermediate propositional logic* is any consistent collection of propositional formulas containing all the axioms of $\mathbf{IPC}$ and closed under *modus ponens* and substitution of arbitrary formulas for proposition letters. Each intermediate propositional logic is contained in $\mathbf{CPC}.$ Some particular intermediate propositional logics, characterized by adding one or more classically correct but intuitionistically unprovable axiom schemas to $\mathbf{IPC},$ have been studied extensively.
 
-One of the simplest intermediate propositional logics is the Gödel-Dummett logic $\mathbf{LC},$ obtained by adding to $\mathbf{IPC}$ the schema $(A \rightarrow B) \vee (B \rightarrow A)$ which is valid on all and only those Kripke frames in which the partial order of the nodes is linear. Gödel [1932] used an infinite sequence of successively stronger intermediate logics to show that $\mathbf{IPC}$ has no finite truth-table interpretation. For each positive integer $n,$ let $\mathbf{G_n}$ be $\mathbf{LC}$ plus the schema $(A_1 \rightarrow A_2) \vee \ldots \vee (A_1 \oldand \ldots \oldand A_n \rightarrow A_{n + 1}).$ Then $\mathbf{G_n}$ is valid on all and only those linearly ordered Kripke frames with no more than $n$ nodes.
+One of the simplest intermediate propositional logics is the Gödel-Dummett logic $\mathbf{LC},$ obtained by adding to $\mathbf{IPC}$ the schema $(A \rightarrow B) \vee (B \rightarrow A)$ which is valid on all and only those Kripke frames in which the partial order of the nodes is linear. Gödel [1932] used an infinite sequence of successively stronger intermediate logics to show that $\mathbf{IPC}$ has no finite truth-table interpretation. For each positive integer $n,$ let $\mathbf{G_n}$ be $\mathbf{LC}$ plus the schema $(A_1 \rightarrow A_2) \vee \ldots \vee (A_1 \mathbin{\&} \ldots \mathbin{\&} A_n \rightarrow A_{n + 1}).$ Then $\mathbf{G_n}$ is valid on all and only those linearly ordered Kripke frames with no more than $n$ nodes.
 
 The Jankov logic $\mathbf{KC},$ which adds to $\mathbf{IPC}$ the principle of *testability* $\neg A \vee \neg \neg A,$ obviously does not have the disjunction property. The Kreisel-Putnam logic $\mathbf{KP},$ obtained by adding to $\mathbf{IPC}$ the schema $(\neg A \rightarrow (B \vee C)) \rightarrow((\neg A \rightarrow B) \vee (\neg A \rightarrow C)),$ has the disjunction property but does not satisfy all the Visser rules. The intermediate logic obtained by adding the schema
 

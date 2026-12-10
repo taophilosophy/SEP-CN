@@ -38,11 +38,11 @@ A three tier tree
 
 * Player *A*
 * Player *E* (link label is Left)
-* $\win_A$ (link label is left)
-* $\win_E$ (link label is right)
+* $\textsf{win}_A$ (link label is left)
+* $\textsf{win}_E$ (link label is right)
 * Player *E* (link label is Right)
-* $\win_E$ (link label is left)
-* $\win_A$ (link label is right)
+* $\textsf{win}_E$ (link label is left)
+* $\textsf{win}_A$ (link label is right)
 
 ### Figure 3 description
 
@@ -115,11 +115,11 @@ A three tier tree. The second tier nodes have no text associated with them.
 
 * root *r*
 * unlabeled node (link back is labeled $R_A$)
-* $\win_E$ (link back is labeled $R_E$)
-* $\win_A$ (link back is labeled $R_E$)
+* $\textsf{win}_E$ (link back is labeled $R_E$)
+* $\textsf{win}_A$ (link back is labeled $R_E$)
 * unlabeled node (link back is labeled $R_A$)
-* $\win_A$ (link back is labeled $R_E$)
-* $\win_E$ (link back is labeled $R_E$)
+* $\textsf{win}_A$ (link back is labeled $R_E$)
+* $\textsf{win}_E$ (link back is labeled $R_E$)
 
 ### Figure 7 description
 
@@ -128,12 +128,12 @@ A three tier tree. The second tier nodes have no text associated with them.
 A three tier tree
 
 * Player *A*
-* Player *E* (link back is labeled $\move_A$)
-* *p* (link back is labeled $\move_E$)
-* *p* (link back is labeled $\move_E$)
-* Player *E* (link back is labeled $\move_A$)
-* $p,q$ (link back is labeled $\move_E$)
-* *q* (link back is labeled $\move_E$)
+* Player *E* (link back is labeled $\textsf{move}_A$)
+* *p* (link back is labeled $\textsf{move}_E$)
+* *p* (link back is labeled $\textsf{move}_E$)
+* Player *E* (link back is labeled $\textsf{move}_A$)
+* $p,q$ (link back is labeled $\textsf{move}_E$)
+* *q* (link back is labeled $\textsf{move}_E$)
 
 ### Figure 8 description
 
@@ -157,10 +157,10 @@ A three tier tree, some of the links are bold.
 
 * Player *A*
 * Player *E*
-* $O_1$ (link back is bold and labeled $\best_E$, between this and its sibling node $O_2$ is the expression $\substack{\prec_A\\\approx_E}$)
-* $O_2$ (link back is bold and labeled $\best_E$, besides the expression between here and sibling node $O_2$ there is between here and same tier node $O_3$ another expression $\substack{\prec_A\\\succ_E}$)
-* Player *E* (link back is bold and labeled $\best_A$)
-* $O_3$ (link back is bold and labeled $\best_E$, besides the expression between here and same tier node $O_2$ there is between this and its sibling node $O_4$ the expression $\substack{\prec_A\\\succ_E}$)
+* $O_1$ (link back is bold and labeled $\textsf{best}_E$, between this and its sibling node $O_2$ is the expression $\substack{\prec_A\\\approx_E}$)
+* $O_2$ (link back is bold and labeled $\textsf{best}_E$, besides the expression between here and sibling node $O_2$ there is between here and same tier node $O_3$ another expression $\substack{\prec_A\\\succ_E}$)
+* Player *E* (link back is bold and labeled $\textsf{best}_A$)
+* $O_3$ (link back is bold and labeled $\textsf{best}_E$, besides the expression between here and same tier node $O_2$ there is between this and its sibling node $O_4$ the expression $\substack{\prec_A\\\succ_E}$)
 * $O_4$ (note expression previously described between here and $O_3$)
 
 ### Figure 10 description
@@ -171,11 +171,11 @@ A three tier tree
 
 * Player *E*
 * $m'$ (with a label of *A*; link back has a label of $h_L$; a dashed line labeled *A* links to its sibling node described later)
-* $\win_A$ (link back is labeled $p_L$)
-* $\win_E$ (link back is labeled $p_R$)
+* $\textsf{win}_A$ (link back is labeled $p_L$)
+* $\textsf{win}_E$ (link back is labeled $p_R$)
 * $m$ (with a label of *A*; link back has a label of $h_R$; a dashed line labeled *A* links to its sibling node described earlier)
-* $\win_E$ (link back is labeled $p_L$)
-* $\win_A$ (link back is labeled $p_R$)
+* $\textsf{win}_E$ (link back is labeled $p_L$)
+* $\textsf{win}_A$ (link back is labeled $p_R$)
 
 ### Figure 11 description
 
@@ -185,15 +185,15 @@ A four tier tree. Note that Players are labeled with capital letters but that mo
 
 * Player *E*
 * $m'$ (labeled with a capital *A*; link back is labeled with lowercase *a*; a dashed line labeled with a capital *A* links to its tier 2 sibling node described later)
-* $\win_E$ (this is on tier 4 not 3)
+* $\textsf{win}_E$ (this is on tier 4 not 3)
 * *n* (this is on tier 3; labeled with a capital *A*; a dashed line labeled with a capital *E* links to another tier 3 node described later)
-* $\win_E$ (link back is labeled lowercase *c*)
-* $\win_A$ (link back is labeled lowercase *d*)
+* $\textsf{win}_E$ (link back is labeled lowercase *c*)
+* $\textsf{win}_A$ (link back is labeled lowercase *d*)
 * *m* (labeled with a capital *A*; link back is labeled with lowercase *b*; a dashed line labeled with a capital *A* links to its tier 2 sibling node described earlier)
 * $n'$ (labeled with a capital *E*; a dashed line labeled with a capital *E* links to another tier 3 node described earlier)
-* $\win_A$ (link back is labeled lowercase *c*)
-* $\win_E$ (link back is labeled lowercase *d*)
-* $\win_A$ (this is on tier 4 not 3)
+* $\textsf{win}_A$ (link back is labeled lowercase *c*)
+* $\textsf{win}_E$ (link back is labeled lowercase *d*)
+* $\textsf{win}_A$ (this is on tier 4 not 3)
 
 ### Figure 12 description
 

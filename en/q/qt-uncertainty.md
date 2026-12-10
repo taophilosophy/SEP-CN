@@ -24,9 +24,9 @@ Heisenberg introduced his famous relations in an article of 1927, entitled *Uebe
 
 Why was this issue of the *Anschaulichkeit* of quantum mechanics such a prominent concern to Heisenberg? This question has already been considered by a number of commentators (Jammer 1974; Miller 1982; de Regt 1997; Beller 1999)[^beller-1999][^jammer-1974][^miller-1982][^regt-1997]. For the answer, it turns out, we must go back a little in time. In 1925 Heisenberg had developed the first coherent mathematical formalism for quantum theory (Heisenberg 1925)[^heisenberg-1925]. His leading idea was that only those quantities that are in principle observable should play a role in the theory, and that all attempts to form a picture of what goes on inside the atom should be avoided. In atomic physics the observational data were obtained from spectroscopy and associated with atomic transitions. Thus, Heisenberg was led to consider the “transition quantities” as the basic ingredients of the theory. Max Born, later that year, realized that the transition quantities obeyed the rules of matrix calculus, a branch of mathematics that was not so well-known then as it is now. In a famous series of papers Heisenberg, Born and Jordan developed this idea into the matrix mechanics version of quantum theory.
 
-Formally, matrix mechanics remains close to classical mechanics. The central idea is that all physical quantities must be represented by infinite self-adjoint matrices (later identified with operators on a Hilbert space). It is postulated that the matrices $\bQ$ and $\bP$ representing the canonical position and momentum variables of a particle satisfy the so-called canonical commutation rule
+Formally, matrix mechanics remains close to classical mechanics. The central idea is that all physical quantities must be represented by infinite self-adjoint matrices (later identified with operators on a Hilbert space). It is postulated that the matrices $\boldsymbol{Q}$ and $\boldsymbol{P}$ representing the canonical position and momentum variables of a particle satisfy the so-called canonical commutation rule
 
-$$\tag{1} \bQ\bP - \bP\bQ = i\hslash$$
+$$\tag{1} \boldsymbol{Q}\boldsymbol{P} - \boldsymbol{P}\boldsymbol{Q} = i\hslash$$
 
 where $\hslash = h/2\pi$, $h$ denotes Planck’s constant, and boldface type is used to represent matrices (or operators). The new theory scored spectacular empirical success by encompassing nearly all spectroscopic data known at the time, especially after the concept of the electron spin was included in the theoretical framework.
 
@@ -92,7 +92,7 @@ Let us now analyse Heisenberg’s argument in more detail. Note that, even in th
 
 Let us try to see, adopting this more elaborate set-up, if we can complete Heisenberg’s argument. We have now been able to give empirical meaning to the “change of momentum” of the electron, $p_{f} - p_{i}$. Heisenberg’s argument claims that the order of magnitude of this change is at least inversely proportional to the inaccuracy of the position measurement:
 
-$$\tag{8} \abs{p_{f} - p_{i}} \delta q \sim h$$
+$$\tag{8} {\lvert p_{f} - p_{i} \rvert} \delta q \sim h$$
 
 However, can we now draw the conclusion that the momentum is only imprecisely defined? Certainly not. Before the position measurement, its value was $p_{i}$, after the measurement it is $p_{f}$. One might, perhaps, claim that the value at the very instant of the position measurement is not yet defined, but we could simply settle this by a convention, e.g., we might assign the mean value $(p_{i} + p_{f})/2$ to the momentum at this instant. But then, the momentum is precisely determined at all instants, and Heisenberg’s formulation of the uncertainty principle no longer follows. The above attempt of completing Heisenberg’s argument thus overshoots its mark.
 
@@ -110,7 +110,7 @@ Although Heisenberg admits that we can consistently attribute values of momentum
 
 Apparently, in his view, a measurement does not only serve to give meaning to a quantity, it *creates* a particular value for this quantity. This may be called the “measurement=creation” principle. It is an ontological principle, for it states what is physically real.
 
-This then leads to the following picture. First we measure the momentum of the electron very accurately. By “measurement= meaning”, this entails that the term “the momentum of the particle” is now well-defined. Moreover, by the “measurement=creation” principle, we may say that this momentum is physically real. Next, the position is measured with inaccuracy $\delta q$. At this instant, the position of the particle becomes well-defined and, again, one can regard this as a physically real attribute of the particle. However, the momentum has now changed by an amount that is unpredictable by an order of magnitude $\abs{p_{f} - p_{i}} \sim h/\delta q$. The meaning and validity of this claim can be verified by a subsequent momentum measurement.
+This then leads to the following picture. First we measure the momentum of the electron very accurately. By “measurement= meaning”, this entails that the term “the momentum of the particle” is now well-defined. Moreover, by the “measurement=creation” principle, we may say that this momentum is physically real. Next, the position is measured with inaccuracy $\delta q$. At this instant, the position of the particle becomes well-defined and, again, one can regard this as a physically real attribute of the particle. However, the momentum has now changed by an amount that is unpredictable by an order of magnitude ${\lvert p_{f} - p_{i} \rvert} \sim h/\delta q$. The meaning and validity of this claim can be verified by a subsequent momentum measurement.
 
 The question is then what status we shall assign to the momentum of the electron just before its final measurement. Is it real? According to Heisenberg it is not. Before the final measurement, the best we can attribute to the electron is some unsharp, or fuzzy momentum. These terms are meant here in an ontological sense, characterizing a real attribute of the electron.
 
@@ -168,27 +168,27 @@ A second point is the question whether the theoretical structure or the quantita
 
 When Heisenberg introduced his relation, his argument was based only on qualitative examples. He did not provide a general, exact derivation of his relations.[^note-3] Indeed, he did not even give a definition of the uncertainties $\delta q$, etc., occurring in these relations. Of course, this was consistent with the announced goal of that paper, i.e., to provide some qualitative understanding of quantum mechanics for simple experiments.
 
-The first mathematically exact formulation of the uncertainty relations is due to Kennard. He proved in 1927 the theorem that for all normalized state vectors $\ket{\psi}$ the following inequality holds:
+The first mathematically exact formulation of the uncertainty relations is due to Kennard. He proved in 1927 the theorem that for all normalized state vectors ${\lvert \psi \rangle}$ the following inequality holds:
 
-$$\tag{9} \Delta_{\psi}\bP \Delta_{\psi}\bQ \ge \hslash/2 $$
+$$\tag{9} \Delta_{\psi}\boldsymbol{P} \Delta_{\psi}\boldsymbol{Q} \ge \hslash/2 $$
 
-Here, $\Delta_{\psi}\bP$ and $\Delta_{\psi}\bQ$ are standard deviations of position and momentum in the state vector $\ket{\psi}$, i.e.,
+Here, $\Delta_{\psi}\boldsymbol{P}$ and $\Delta_{\psi}\boldsymbol{Q}$ are standard deviations of position and momentum in the state vector ${\lvert \psi \rangle}$, i.e.,
 
-$$\tag{10} \begin{align*} (\Delta_{\psi}\bP)^2 &= \expval{\bP^2}_{\psi} - \expval{\bP}_{\psi}^2 \\ (\Delta_{\psi}\bQ)^2 &= \expval{\bQ^2}_{\psi} - \expval{\bQ}_{\psi}^2 \end{align*}$$
+$$\tag{10} \begin{align*} (\Delta_{\psi}\boldsymbol{P})^2 &= {\langle \boldsymbol{P}^2 \rangle}_{\psi} - {\langle \boldsymbol{P} \rangle}_{\psi}^2 \\ (\Delta_{\psi}\boldsymbol{Q})^2 &= {\langle \boldsymbol{Q}^2 \rangle}_{\psi} - {\langle \boldsymbol{Q} \rangle}_{\psi}^2 \end{align*}$$
 
-where $\expval{\cdot}_{\psi} = \expvalexp{\cdot}{\psi}$ denotes the expectation value in state $\ket{\psi}$. Equivalently we can use the wave function $\psi(q)$ and its Fourier transform:
+where ${\langle \cdot \rangle}_{\psi} = {\langle \psi {\mid} \cdot {\mid} \psi \rangle}$ denotes the expectation value in state ${\lvert \psi \rangle}$. Equivalently we can use the wave function $\psi(q)$ and its Fourier transform:
 
-$$\begin{align*} \tag{11} \psi(q) &= \braket{q}{\psi} \\ \notag \tilde{\psi}(p) & = \braket{p}{\psi} =\frac{1}{\sqrt{2\pi \hbar} }\int \! \! dq\, e^{-ipq/\hbar} \psi(q) \end{align*}$$
+$$\begin{align*} \tag{11} \psi(q) &= {\langle q {\mid} \psi \rangle} \\ \notag \tilde{\psi}(p) & = {\langle p {\mid} \psi \rangle} =\frac{1}{\sqrt{2\pi \hbar} }\int \! \! dq\, e^{-ipq/\hbar} \psi(q) \end{align*}$$
 
 to write
 
-$$\begin{align*} (\Delta_\psi {\bQ})^2 & = \! \int\!\! dq\, \abs{\psi(q)}^2 q^2 - \left(\int \!\!dq \, \abs{\psi(q)}^2 q \right)^2 \\ (\Delta_\psi {\bP})^2 & = \! \int \!\!dp \, \abs{\tilde{\psi}(p)}^2 p^2 - \left(\int\!\!dp \, \abs{\tilde{\psi}(p)}^2 p \right)^2 \end{align*}$$
+$$\begin{align*} (\Delta_\psi {\boldsymbol{Q}})^2 & = \! \int\!\! dq\, {\lvert \psi(q) \rvert}^2 q^2 - \left(\int \!\!dq \, {\lvert \psi(q) \rvert}^2 q \right)^2 \\ (\Delta_\psi {\boldsymbol{P}})^2 & = \! \int \!\!dp \, {\lvert \tilde{\psi}(p) \rvert}^2 p^2 - \left(\int\!\!dp \, {\lvert \tilde{\psi}(p) \rvert}^2 p \right)^2 \end{align*}$$
 
-The inequality (9) was generalized by Robertson (1929)[^robertson-1929] who proved that for all observables (self-adjoint operators) $\bA$ and $\bB$:
+The inequality (9) was generalized by Robertson (1929)[^robertson-1929] who proved that for all observables (self-adjoint operators) $\boldsymbol{A}$ and $\boldsymbol{B}$:
 
-$$\tag{12} \Delta _{\psi}\bA \Delta_{\psi}\bB \ge \frac{1}{2} \abs{\expval{[\bA,\bB]}_{\psi}} $$
+$$\tag{12} \Delta _{\psi}\boldsymbol{A} \Delta_{\psi}\boldsymbol{B} \ge \frac{1}{2} {\lvert {\langle [\boldsymbol{A},\boldsymbol{B}] \rangle}_{\psi} \rvert} $$
 
-where $[\bA,\bB] := \bA\bB - \bB\bA$ denotes the commutator.
+where $[\boldsymbol{A},\boldsymbol{B}] := \boldsymbol{A}\boldsymbol{B} - \boldsymbol{B}\boldsymbol{A}$ denotes the commutator.
 
 Since the above inequalities (9) and (12) have the virtue of being exact, in contrast to Heisenberg’s original semi-quantitative formulation, it is tempting to regard them as the exact counterpart of Heisenberg’s relations (2)–(4). Indeed, such was Heisenberg’s own view. In his Chicago Lectures (Heisenberg 1930: 15–19)[^heisenberg-1930], he presented Kennard’s derivation of relation (9) and claimed that “this proof does not differ at all in mathematical content” from his semi-quantitative argument, the only difference being that now “the proof is carried through exactly”.
 
@@ -294,7 +294,7 @@ In the previous two sections we have seen how both Heisenberg and Bohr attribute
 
 So the question may be asked what alternative views of the uncertainty relations are still viable. Of course, this problem is intimately connected with that of the interpretation of the wave function, and hence of quantum mechanics as a whole. Since there is no consensus about the latter, one cannot expect consensus about the interpretation of the uncertainty relations either. Here we only describe a point of view, which we call the “minimal interpretation”, that seems to be shared by both the adherents of the Copenhagen interpretation and of other views.
 
-In quantum mechanics a system is supposed to be described by its wave function, also called its quantum state or state vector. Given the state vector $\ket{\psi}$, one can derive probability distributions for all the physical quantities pertaining to the system, usually called its observables, such as its position, momentum, angular momentum, energy, etc. The operational meaning of these probability distributions is that they correspond to the distribution of the values obtained for these quantities in a long series of repetitions of the measurement. More precisely, one imagines a great number of copies of the system under consideration, all prepared in the same way. On each copy the momentum, say, is measured. Generally, the outcomes of these measurements differ and a distribution of outcomes is obtained. The theoretical momentum distribution derived from the quantum state is supposed to coincide with the hypothetical distribution of outcomes obtained in an infinite series of repetitions of the momentum measurement. The same holds, *mutatis mutandis*, for all the other physical quantities pertaining to the system. Note that no simultaneous measurements of two or more quantities are required in defining the operational meaning of the probability distributions.
+In quantum mechanics a system is supposed to be described by its wave function, also called its quantum state or state vector. Given the state vector ${\lvert \psi \rangle}$, one can derive probability distributions for all the physical quantities pertaining to the system, usually called its observables, such as its position, momentum, angular momentum, energy, etc. The operational meaning of these probability distributions is that they correspond to the distribution of the values obtained for these quantities in a long series of repetitions of the measurement. More precisely, one imagines a great number of copies of the system under consideration, all prepared in the same way. On each copy the momentum, say, is measured. Generally, the outcomes of these measurements differ and a distribution of outcomes is obtained. The theoretical momentum distribution derived from the quantum state is supposed to coincide with the hypothetical distribution of outcomes obtained in an infinite series of repetitions of the momentum measurement. The same holds, *mutatis mutandis*, for all the other physical quantities pertaining to the system. Note that no simultaneous measurements of two or more quantities are required in defining the operational meaning of the probability distributions.
 
 The uncertainty relations discussed above can be considered as statements about the spreads of the probability distributions of the several physical quantities arising from the same state. For example, the uncertainty relation between the position and momentum of a system may be understood as the statement that the position and momentum distributions cannot both be arbitrarily narrow—in some sense of the word “narrow”—in any quantum state. Inequality (9) is an example of such a relation in which the standard deviation is employed as a measure of spread. From this characterization of uncertainty relations follows that a more detailed interpretation of the quantum state than the one given in the previous paragraph is not required to study uncertainty relations as such. In particular, a further ontological or linguistic interpretation of the notion of uncertainty, as limits on the applicability of our concepts given by Heisenberg or Bohr, need not be supposed.
 
@@ -308,7 +308,7 @@ If one feels that statements about inaccuracy of measurement, or the possibility
 
 ## 5. Alternative measures of uncertainty
 
-While the standard deviation is the most well-known quantitative measure for uncertainty or the spread in the probability distribution, it is not the only one, and indeed it has distinctive drawbacks that other such measures may lack. For example, in the definition of the standard deviations (11) one can see that that the probability density function $\abs{\psi(q)}^2$ is weighed by a quadratic factor $q^2$ that puts increasing emphasis on its tails. Therefore, the value of $\Delta_\psi \bQ$ will depend predominantly at how this density behaves at the tails: if these falls off very quickly, e.g., like a Gaussian, it will be small, but if the tails drop off only slowly the standard deviation may be very large, even when most probability is concentrated in a small interval.
+While the standard deviation is the most well-known quantitative measure for uncertainty or the spread in the probability distribution, it is not the only one, and indeed it has distinctive drawbacks that other such measures may lack. For example, in the definition of the standard deviations (11) one can see that that the probability density function ${\lvert \psi(q) \rvert}^2$ is weighed by a quadratic factor $q^2$ that puts increasing emphasis on its tails. Therefore, the value of $\Delta_\psi \boldsymbol{Q}$ will depend predominantly at how this density behaves at the tails: if these falls off very quickly, e.g., like a Gaussian, it will be small, but if the tails drop off only slowly the standard deviation may be very large, even when most probability is concentrated in a small interval.
 
 The upshot of this objection is that having a lower bound on the product of the standard deviations of position and momentum, as the Heisenberg-Kennard uncertainty relation (9) gives, does not by itself rule out a state where *both* the probability densities for position and momentum are extremely concentrated, in the sense of having more than $(1- \epsilon)$ of their probability concentrated in a a region of size smaller than *δ*, for any choice of $\epsilon, \delta >0$. This means, in our view, that relation (9) actually fails to express what most physicists would take to be the very core idea of the uncertainty principle.
 
@@ -318,29 +318,29 @@ One way to deal with this objection is to consider alternative measures to quant
 
 The most straightforward alternative is to pick some value *α* close to one, say $\alpha = 0.9$, and ask for the width of the smallest interval that supports the fraction *α* of the total probability distribution in position and similarly for momentum:
 
-$$\begin{align*} \tag{15} W_{\alpha}(\bQ, \psi) &:= \inf_{\abs{I}} \left\{ I: \int_I {\abs{\psi(q)}}^2 dq \geq \alpha \right\} \\ \notag W_{\beta}(\bP,\psi) &:= \inf_I \left\{\int_I \abs{\tilde\psi(p)}^2 dp \geq \beta \right\} \end{align*}$$
+$$\begin{align*} \tag{15} W_{\alpha}(\boldsymbol{Q}, \psi) &:= \inf_{{\lvert I \rvert}} \left\{ I: \int_I {{\lvert \psi(q) \rvert}}^2 dq \geq \alpha \right\} \\ \notag W_{\beta}(\boldsymbol{P},\psi) &:= \inf_I \left\{\int_I {\lvert \tilde\psi(p) \rvert}^2 dp \geq \beta \right\} \end{align*}$$
 
 In a previous work (Uffink and Hilgevoord 1985)[^uffink-1985][^uffink-1985-2] we called such measures *bulk widths*, because they indicate how concentrated the ”bulk” (i.e., fraction *α* or *β*) of the probability distribution is. Landau and Pollak (1961) obtained an uncertainty relation in terms of these bulk widths.
 
-$$\begin{align*} \tag{16} W_\alpha (\bQ, \psi) W_\beta (\bP, \psi) &\geq 2\pi \hbar \left( \alpha \beta - \sqrt{(1-\alpha)(1-\beta)} \right)^2 \\ \notag &\mbox{if } \alpha+ \beta \geq 1/2 \end{align*}\label{LP}$$
+$$\begin{align*} \tag{16} W_\alpha (\boldsymbol{Q}, \psi) W_\beta (\boldsymbol{P}, \psi) &\geq 2\pi \hbar \left( \alpha \beta - \sqrt{(1-\alpha)(1-\beta)} \right)^2 \\ \notag &\mbox{if } \alpha+ \beta \geq 1/2 \end{align*}\label{LP}$$
 
 This Landau-Pollak inequality shows that if the choices of $\alpha, \beta$ are not too low, there is a state-independent lower bound on the product of the bulk widths of the position and momentum distribution for any quantum state.
 
 Note that bulk widths are not so sensitive to the behavior of the tails of the distributions and, therefore, the Landau-Pollak inequality is immune to the objection above.Thus, this inequality expresses constraints on quantum mechanical states not contained in relation (9). Further, by the well-known Bienaymé-Chebyshev inequality, one has
 
-$$\begin{align*} \tag{17} W_\alpha (\bQ,\psi) &\leq \frac{2}{\sqrt {1- \alpha}} \Delta_\psi \bQ \\ \notag W_\beta (\bP, \psi) &\leq \frac{2}{\sqrt {1- \beta}} \Delta_\psi \bP \end{align*}$$
+$$\begin{align*} \tag{17} W_\alpha (\boldsymbol{Q},\psi) &\leq \frac{2}{\sqrt {1- \alpha}} \Delta_\psi \boldsymbol{Q} \\ \notag W_\beta (\boldsymbol{P}, \psi) &\leq \frac{2}{\sqrt {1- \beta}} \Delta_\psi \boldsymbol{P} \end{align*}$$
 
-so that inequality (16) implies (by choosing $\alpha,\beta$ optimal) that $ \Delta_\psi \bQ \Delta_\psi \bP \geq 0.12 \hbar $. This, obviously, is not the best lower bound for the product of standard deviations, but the important point is here that the Landau-Pollak inequality (16) in terms of bulk widths *implies* the existence of a lower bound on the product of standard deviations, while conversely, the Heisenberg-Kennard equality (9) does *not imply* any bound on the product of bulk widths. A generalization of this approach to non-commuting observables in a finite-dimensional Hilbert space is discussed in Uffink 1990.
+so that inequality (16) implies (by choosing $\alpha,\beta$ optimal) that $ \Delta_\psi \boldsymbol{Q} \Delta_\psi \boldsymbol{P} \geq 0.12 \hbar $. This, obviously, is not the best lower bound for the product of standard deviations, but the important point is here that the Landau-Pollak inequality (16) in terms of bulk widths *implies* the existence of a lower bound on the product of standard deviations, while conversely, the Heisenberg-Kennard equality (9) does *not imply* any bound on the product of bulk widths. A generalization of this approach to non-commuting observables in a finite-dimensional Hilbert space is discussed in Uffink 1990.
 
 ### 5.2 Entropic uncertainty relations
 
-Another approach to express the uncertainty principle is to use entropic measures of uncertainty. The foremost example of these is the *Shannon entropy*, which for the position and momentum distribution of a given state vector $\ket{\psi}$ may be defined as:
+Another approach to express the uncertainty principle is to use entropic measures of uncertainty. The foremost example of these is the *Shannon entropy*, which for the position and momentum distribution of a given state vector ${\lvert \psi \rangle}$ may be defined as:
 
-$$\begin{align*} \tag{18} H(\bQ, \psi) &:= -\int \abs{\psi(q)}^2 \ln \abs{\psi(q)}^2 dq \\ \notag H(\bP, \psi) &:= -\int \abs{\tilde{\psi}(p)}^2 \ln \abs{\tilde{\psi}(p)}^2 dp \end{align*}$$
+$$\begin{align*} \tag{18} H(\boldsymbol{Q}, \psi) &:= -\int {\lvert \psi(q) \rvert}^2 \ln {\lvert \psi(q) \rvert}^2 dq \\ \notag H(\boldsymbol{P}, \psi) &:= -\int {\lvert \tilde{\psi}(p) \rvert}^2 \ln {\lvert \tilde{\psi}(p) \rvert}^2 dp \end{align*}$$
 
 One can then show (see Beckner 1975; Białinicki-Birula and Micielski 1975)[^beckner-1975][^białinicki-birula-1975] that
 
-$$\tag{19} H(\bQ, \psi) + H(\bP,\psi) \geq \ln (e \pi \hbar) $$
+$$\tag{19} H(\boldsymbol{Q}, \psi) + H(\boldsymbol{P},\psi) \geq \ln (e \pi \hbar) $$
 
 A nice feature of this entropic uncertainty relation is that it provides a strict improvement of the Heisenberg-Kennard relation. That is to say, one can show (independently of quantum theory) that for any probability density function $p(x)$
 
@@ -348,17 +348,17 @@ $$\tag{20} -\int\! p(x) \ln p(x) dx \leq \ln (\sqrt{2 \pi e} \Delta x )$$
 
 Applying this to the inequality (19) we get:
 
-$$\tag{21} \frac{\hslash}{2} \leq(2\pi e)^{-1} \exp (H(\bQ, \psi) + H(\bP,\psi)) \leq \Delta_\psi \bQ\Delta_\psi \bP $$
+$$\tag{21} \frac{\hslash}{2} \leq(2\pi e)^{-1} \exp (H(\boldsymbol{Q}, \psi) + H(\boldsymbol{P},\psi)) \leq \Delta_\psi \boldsymbol{Q}\Delta_\psi \boldsymbol{P} $$
 
 showing that the entropic uncertainty relation implies the Heisenberg-Kennard uncertainty relation. A drawback of this relation is that it does not completely evade the objection mentioned above, (i.e., these entropic measures of uncertainty can become as large as one pleases while $1-\epsilon$ of the probability in the distribution is concentrated on a very small interval), but the examples needed to show this are admittedly more far-fetched.
 
-For non-commuting observables in a $n$-dimensional Hilbert space, one can similarly define an entropic uncertainty in the probability distribution $\abs{\braket{a_i}{\psi}}^2$ for a given state $\ket{\psi}$ and a complete set of eigenstates $\ket{a_i}$, $ (i= 1, \ldots n)$, of the observable $\bA$:
+For non-commuting observables in a $n$-dimensional Hilbert space, one can similarly define an entropic uncertainty in the probability distribution ${\lvert {\langle a_i {\mid} \psi \rangle} \rvert}^2$ for a given state ${\lvert \psi \rangle}$ and a complete set of eigenstates ${\lvert a_i \rangle}$, $ (i= 1, \ldots n)$, of the observable $\boldsymbol{A}$:
 
-$$\tag{22} H(\bA ,\psi) := -\sum_{i=1}^n \abs{\braket{a_i}{\psi}}^2 \ln \abs{\braket{a_i}{\psi}}^2 $$
+$$\tag{22} H(\boldsymbol{A} ,\psi) := -\sum_{i=1}^n {\lvert {\langle a_i {\mid} \psi \rangle} \rvert}^2 \ln {\lvert {\langle a_i {\mid} \psi \rangle} \rvert}^2 $$
 
-and $H(\bB,\psi)$ similarly in terms of the probability distribution $\abs{\braket{b_j}{\psi}}^2$ for a complete set of eigenstates $\ket{b_j}$, ($j =1, \ldots, n$) of observable $\bB$. Then we obtain the uncertainty relation (Maassen and Uffink 1988)[^maassen-1988]:
+and $H(\boldsymbol{B},\psi)$ similarly in terms of the probability distribution ${\lvert {\langle b_j {\mid} \psi \rangle} \rvert}^2$ for a complete set of eigenstates ${\lvert b_j \rangle}$, ($j =1, \ldots, n$) of observable $\boldsymbol{B}$. Then we obtain the uncertainty relation (Maassen and Uffink 1988)[^maassen-1988]:
 
-$$\tag{23} H( bA, \psi) + H(\bB, \psi) \geq 2 \ln \max_{i,j} \abs{\braket{a_i}{b_j}}, $$
+$$\tag{23} H( bA, \psi) + H(\boldsymbol{B}, \psi) \geq 2 \ln \max_{i,j} {\lvert {\langle a_i {\mid} b_j \rangle} \rvert}, $$
 
 which was further generalized and improved by (Frank and Lieb 2012)[^frank-2012]. The most important advantage of these relations is that, in contrast to Robertson’s inequality (12), the lower bound is a positive constant, independent of the state.
 
@@ -366,7 +366,7 @@ which was further generalized and improved by (Frank and Lieb 2012)[^frank-2012]
 
 Both the standard deviation and the alternative measures of uncertainty considered in the previous subsection (and many more that we have not mentioned!) are designed to indicate the width or spread of a single given probability distribution. Applied to quantum mechanics, where the probability distributions for position and momentum are obtained from a given quantum state vector, one can use them to formulate uncertainty relations that characterize the spread in those distribution for any given state. The resulting inequalities then express limitations on what state-preparations quantum mechanics allows. They are thus expressions of what may be called a *preparation uncertainty principle*:
 
-> In quantum mechanics, it is impossible to prepare any system in a state $\ket{\psi}$ such that its position and momentum are both precisely predictable, in the sense of having both the expected spread in a measurement of position and the expected spread in a momentum measurement arbitrarily small.
+> In quantum mechanics, it is impossible to prepare any system in a state ${\lvert \psi \rangle}$ such that its position and momentum are both precisely predictable, in the sense of having both the expected spread in a measurement of position and the expected spread in a momentum measurement arbitrarily small.
 
 The relations (9, 16, 19) all belong to this category; the mere difference being that they employ different measures of spread: viz. the standard deviation, the bulk width or the Shannon entropy.
 
@@ -382,31 +382,31 @@ A rather natural question thus arises whether there are further inequalities in 
 
 This formulation of the uncertainty principle has always remained controversial. Uncertainty relations that would express this alleged principle are often called “error-disturbance” relations or “noise-disturbance” relations We will look at two recent proposals to search for such relations: Ozawa (2003)[^ozawa-2003] and Busch, Lahti, and Werner (2013).
 
-In Ozawa’s approach, we assume that a system $\cal S$ of interest in state $\ket{\psi}$ is coupled to a measurement device $\cal M$ in state $\ket{\chi}$, and their interaction is governed by a unitary operator $U$. On the Hilbert space of the joint system the observable $\bQ$ of the system $\cal S$ we are interested in is represented by
+In Ozawa’s approach, we assume that a system $\cal S$ of interest in state ${\lvert \psi \rangle}$ is coupled to a measurement device $\cal M$ in state ${\lvert \chi \rangle}$, and their interaction is governed by a unitary operator $U$. On the Hilbert space of the joint system the observable $\boldsymbol{Q}$ of the system $\cal S$ we are interested in is represented by
 
-$$\tag{24} \bQ_{\rm in} = \bQ \otimes \mathbb{1}$$
+$$\tag{24} \boldsymbol{Q}_{\rm in} = \boldsymbol{Q} \otimes \mathbb{1}$$
 
 The measurement interaction will allow us to perform an (inaccurate) measurement of this quantity by reading off a pointer observable $\boldsymbol{Q'}$ of the measurement device after the interaction. Hence this inaccurate observable may be represented as
 
-$$\tag{25} \bQ'_{\rm out} = U^\dagger( \mathbb{1} \otimes \bQ') U$$
+$$\tag{25} \boldsymbol{Q}'_{\rm out} = U^\dagger( \mathbb{1} \otimes \boldsymbol{Q}') U$$
 
-The measure of noise in the measurement of $\bQ$ is then chosen as:
+The measure of noise in the measurement of $\boldsymbol{Q}$ is then chosen as:
 
-$$\tag{26} \epsilon_\psi(\bQ) := \expval{(\bQ'_{\rm out} - \bQ_{\rm in})^2}_{\psi \otimes \chi}^{1/2}$$
+$$\tag{26} \epsilon_\psi(\boldsymbol{Q}) := {\langle (\boldsymbol{Q}'_{\rm out} - \boldsymbol{Q}_{\rm in})^2 \rangle}_{\psi \otimes \chi}^{1/2}$$
 
-A comparison of the initial momentum $\bP_{\rm in} = \bP \otimes \mathbb{1}$ and the final momentum after the measurement $\bP_{\rm out} = U^\dagger (\bP \otimes \mathbb{1})U$ is made by choosing a measure of the disturbance of $\bP$ by the measurement procedure:
+A comparison of the initial momentum $\boldsymbol{P}_{\rm in} = \boldsymbol{P} \otimes \mathbb{1}$ and the final momentum after the measurement $\boldsymbol{P}_{\rm out} = U^\dagger (\boldsymbol{P} \otimes \mathbb{1})U$ is made by choosing a measure of the disturbance of $\boldsymbol{P}$ by the measurement procedure:
 
-$$\tag{27} \eta_\psi(\bP):= \expval{(\bP_{\rm in} - \bP_{\rm out})^2}_{\psi\otimes\chi}^{1/2} $$
+$$\tag{27} \eta_\psi(\boldsymbol{P}):= {\langle (\boldsymbol{P}_{\rm in} - \boldsymbol{P}_{\rm out})^2 \rangle}_{\psi\otimes\chi}^{1/2} $$
 
-Ozawa obtained an inequality involving those two measures, which, however, is more involved than previous uncertainty relations. For our purposes, however, the important point is that Ozawa showed that the product $\epsilon_\psi (\bQ) \eta_\psi (\bP)$ has no positive lower bound. His conclusion from this was that Heisenberg’s noise-disturbance relation is violated.
+Ozawa obtained an inequality involving those two measures, which, however, is more involved than previous uncertainty relations. For our purposes, however, the important point is that Ozawa showed that the product $\epsilon_\psi (\boldsymbol{Q}) \eta_\psi (\boldsymbol{P})$ has no positive lower bound. His conclusion from this was that Heisenberg’s noise-disturbance relation is violated.
 
 Yet, whether Ozawa’s result indeed succeeds in formulating Heisenberg’s qualitative discussion of disturbance and accuracy in the microscope example has come under dispute. See Busch, Lahti and Werner (2013, and 2014 (Other Internet Resources)), and Ozawa (2013, Other Internet Resources).
 
-An objection raised in this dispute is that a quantity like $\expval{(\bQ'_{\rm out} - \bQ_{\rm in})^2}^{1/2}$ tells us very little about how good the observable ${\bQ'}_{\rm out}$ can stand in as an inaccurate measurement of $\bQ_{\rm in}$. The main point to observe here is that these operators generally do not commute, and that measurements of $\bQ'_{\rm out}$, of $\bQ_{\rm in}$ and of their difference will require altogether three different measurement contexts. To require that $\epsilon_\psi(\bQ)$ vanishes, for example, means only that the state prepared belongs to the linear subspace corresponding to the zero eigenvalue of the operator $\bQ'_{\rm out} - {\bQ}_{\rm in}$, and therefore that $\expval{\bQ'_{\rm out}}_\psi = \expval{\bQ_{\rm in}}_\psi$, but this does not preclude that the probability distribution of $\bQ_{\rm out}$ in state *ψ* might be wildly different from that of $\bQ_{\rm in}$. But then no one would think of $\bQ_{\rm out}$ as an accurate measurement of $\bQ_{\rm in}$ so that the definition of $\epsilon_\psi(\bQ)$ does not express what it is supposed to express. A similar objection can also be raised against $\eta_\psi (\bP)$.
+An objection raised in this dispute is that a quantity like ${\langle (\boldsymbol{Q}'_{\rm out} - \boldsymbol{Q}_{\rm in})^2 \rangle}^{1/2}$ tells us very little about how good the observable ${\boldsymbol{Q}'}_{\rm out}$ can stand in as an inaccurate measurement of $\boldsymbol{Q}_{\rm in}$. The main point to observe here is that these operators generally do not commute, and that measurements of $\boldsymbol{Q}'_{\rm out}$, of $\boldsymbol{Q}_{\rm in}$ and of their difference will require altogether three different measurement contexts. To require that $\epsilon_\psi(\boldsymbol{Q})$ vanishes, for example, means only that the state prepared belongs to the linear subspace corresponding to the zero eigenvalue of the operator $\boldsymbol{Q}'_{\rm out} - {\boldsymbol{Q}}_{\rm in}$, and therefore that ${\langle \boldsymbol{Q}'_{\rm out} \rangle}_\psi = {\langle \boldsymbol{Q}_{\rm in} \rangle}_\psi$, but this does not preclude that the probability distribution of $\boldsymbol{Q}_{\rm out}$ in state *ψ* might be wildly different from that of $\boldsymbol{Q}_{\rm in}$. But then no one would think of $\boldsymbol{Q}_{\rm out}$ as an accurate measurement of $\boldsymbol{Q}_{\rm in}$ so that the definition of $\epsilon_\psi(\boldsymbol{Q})$ does not express what it is supposed to express. A similar objection can also be raised against $\eta_\psi (\boldsymbol{P})$.
 
-Another observation is that Ozawa’s conclusion that there is no lower bound for his error-disturbance product for is not at all surprising. That is, even without probing the system by a measurement apparatus, one can show that such a lower bound does not exist. If the initial state of a system is prepared at time $t=0$ as a Gaussian quasi-monochromatic wave packet with $\expval{\bQ_0}_\psi =0$ and evolves freely, we can use a time-of-flight measurement to learn about its later position. Ehrenfest’s theorem tells us: $\expval{\bQ_t}_\psi = \frac{t}{m} \expval{\bP}_\psi$.
+Another observation is that Ozawa’s conclusion that there is no lower bound for his error-disturbance product for is not at all surprising. That is, even without probing the system by a measurement apparatus, one can show that such a lower bound does not exist. If the initial state of a system is prepared at time $t=0$ as a Gaussian quasi-monochromatic wave packet with ${\langle \boldsymbol{Q}_0 \rangle}_\psi =0$ and evolves freely, we can use a time-of-flight measurement to learn about its later position. Ehrenfest’s theorem tells us: ${\langle \boldsymbol{Q}_t \rangle}_\psi = \frac{t}{m} {\langle \boldsymbol{P} \rangle}_\psi$.
 
-Hence, as an approximative measurement of the position $\bQ_t$, one could propose the observable $\bQ'_t = \frac{t}{m}\bP$. It is known that under the stated conditions (and with $m$ and $t$ large) this approximation holds very well, i.e., we do not only have $\expval{\bQ'_t -\bQ_t}_\psi =0$, but also $\expval{(\bQ'_t -\bQ_t)^2} \approx 0$, as nearly as we please. But since $\bQ'_t$ is just the momentum multiplied by a constant, its measurement will obviously not disturb the momentum of the system. In other words, for this example, one has $\epsilon_\psi (\bQ)$ as small as we please with zero disturbance of the momentum. Therefore, any hopes that there could be a positive lower bound for the product $\epsilon_\psi (\bQ) \eta_\psi (\bP)$ seem to be dashed, even with the simplest of measurement schemes, i.e. a free evolution.
+Hence, as an approximative measurement of the position $\boldsymbol{Q}_t$, one could propose the observable $\boldsymbol{Q}'_t = \frac{t}{m}\boldsymbol{P}$. It is known that under the stated conditions (and with $m$ and $t$ large) this approximation holds very well, i.e., we do not only have ${\langle \boldsymbol{Q}'_t -\boldsymbol{Q}_t \rangle}_\psi =0$, but also ${\langle (\boldsymbol{Q}'_t -\boldsymbol{Q}_t)^2 \rangle} \approx 0$, as nearly as we please. But since $\boldsymbol{Q}'_t$ is just the momentum multiplied by a constant, its measurement will obviously not disturb the momentum of the system. In other words, for this example, one has $\epsilon_\psi (\boldsymbol{Q})$ as small as we please with zero disturbance of the momentum. Therefore, any hopes that there could be a positive lower bound for the product $\epsilon_\psi (\boldsymbol{Q}) \eta_\psi (\boldsymbol{P})$ seem to be dashed, even with the simplest of measurement schemes, i.e. a free evolution.
 
 Ozawa’s results do not show that Heisenberg’s analysis of the microscope argument was wrong. Rather, they throw doubt on the appropriateness of the definitions he used to formalize Heisenberg’s informal argument.
 
@@ -420,17 +420,17 @@ $$\tag{29} \begin{align*} M_1(q) &= \int\! dp M(p,q)\\ M_2(p) &= \int\! dq M(p,q
 
 are also POVM’s in their own right and represent the unsharp position $Q'$ and unsharp momentum $P'$ observables respectively. (Note that these do *not* refer to a self-adjoint operator!)
 
-For a system prepared in a state $\ket{\psi}$, the joint probability density of obtaining outcomes $(p,q)$ in the joint unsharp measurement (28) is then
+For a system prepared in a state ${\lvert \psi \rangle}$, the joint probability density of obtaining outcomes $(p,q)$ in the joint unsharp measurement (28) is then
 
-$$\tag{30} \rho(p,q) := \expvalexp{M(p,q)}{\psi},$$
+$$\tag{30} \rho(p,q) := {\langle \psi {\mid} M(p,q) {\mid} \psi \rangle},$$
 
 while the marginals of this joint probability distribution give the distributions for $Q'$ and $P'$.
 
-$$\begin{align*} \tag{31} \mu'(q) &: = \int \! dp \, \rho(p,q) = \expvalexp{M_1(q)}{\psi} \\ \notag \nu'(p) &:= \int \! dp \, \rho(p,q) = \expvalexp{M_2(q)}{\psi} \end{align*}$$
+$$\begin{align*} \tag{31} \mu'(q) &: = \int \! dp \, \rho(p,q) = {\langle \psi {\mid} M_1(q) {\mid} \psi \rangle} \\ \notag \nu'(p) &:= \int \! dp \, \rho(p,q) = {\langle \psi {\mid} M_2(q) {\mid} \psi \rangle} \end{align*}$$
 
-Since a joint sharp measurement of position and momentum is impossible in quantum mechanics, these marginal distributions (31) obtained from $M$ will differ from that of ideal measurements of $\bQ$ and of $\bP$ on the system of interest in state $\ket{\psi}$. However, one can indicate how much these marginals deviate from separate exact position and momentum measurements on the state $\ket{\psi}$ by a pairwise comparison of (31) to the exact distributions
+Since a joint sharp measurement of position and momentum is impossible in quantum mechanics, these marginal distributions (31) obtained from $M$ will differ from that of ideal measurements of $\boldsymbol{Q}$ and of $\boldsymbol{P}$ on the system of interest in state ${\lvert \psi \rangle}$. However, one can indicate how much these marginals deviate from separate exact position and momentum measurements on the state ${\lvert \psi \rangle}$ by a pairwise comparison of (31) to the exact distributions
 
-$$\begin{align*} \tag{32} \mu(q) &:= \abs{\braket{q}{\psi}}^2 \\ \notag \nu(p) &:= \abs{\braket{p}{\psi}}^2 \end{align*}$$
+$$\begin{align*} \tag{32} \mu(q) &:= {\lvert {\langle q {\mid} \psi \rangle} \rvert}^2 \\ \notag \nu(p) &:= {\lvert {\langle p {\mid} \psi \rangle} \rvert}^2 \end{align*}$$
 
 In order to do so, BLW propose a distance function $D$ between probability distributions, such that $D(\mu, \mu')$ tells us how close the marginal position distribution $\mu'(q)$ for the unsharp position $Q'$ is to the exact distribution $\mu(q)$ in a sharp position measurement, and likewise, $D(\nu ,\nu')$ tells us how close the marginal momentum distribution $\nu'(p)$ for $P'$ is to the exact momentum distribution $\nu(p)$.
 
@@ -440,9 +440,9 @@ The distance they chose is the Wasserstein-2 distance, a.k.a. (a variation on) t
 
 $$\tag{33} D(\mu, \mu') := \inf_\gamma \left(\iint (x-y)^2 \gamma (x,y) dx dy \right)^{1/2}$$
 
-Applying this definition to the case at hand, i.e.  pairwise to the quantum mechanical distributions $\mu'(q)$ and $\mu(q)$ and to $\nu'(p)$ and $\nu(p)$ in (31) and (32), BLW’s final step is to take a supremum over all possible input states $\ket{\psi}$ to obtain
+Applying this definition to the case at hand, i.e.  pairwise to the quantum mechanical distributions $\mu'(q)$ and $\mu(q)$ and to $\nu'(p)$ and $\nu(p)$ in (31) and (32), BLW’s final step is to take a supremum over all possible input states ${\lvert \psi \rangle}$ to obtain
 
-$$\tag{34} \begin{align*} \Delta(Q, Q') & = \sup_{\ket{\psi}} D(\mu, \mu') \\ \Delta(P, P') & = \sup_{\ket{\psi}} D(\nu, \nu') \end{align*} $$
+$$\tag{34} \begin{align*} \Delta(Q, Q') & = \sup_{{\lvert \psi \rangle}} D(\mu, \mu') \\ \Delta(P, P') & = \sup_{{\lvert \psi \rangle}} D(\nu, \nu') \end{align*} $$
 
 From these definitions, they obtain
 
@@ -456,7 +456,7 @@ But we also think there is an undesirable feature of the BLW approach. This is d
 
 To elucidate: In concrete applications, one would prepare a system in some state (not exactly known) and perform a given joint measurement $M$ of $Q'$ and $P'$. If it is given that, say, $\Delta(Q,Q')$ is very small, one can safely infer that $Q$ has been measured with small inaccuracy, since this guarantees that the measured position distribution differs very little from what an exact position measurement would give, regardless of the state of the system. Now, one would like to be able to infer that in this case the disturbance of the momentum $P$ from $P'$ must be considerable *for the state prepared*. But the BLW only gives us:
 
-$$ \Delta(P, P') = \sup_{\ket{\psi}} D(\nu, \nu') \geq \frac{\hbar}{2 \Delta(Q, Q')} $$
+$$ \Delta(P, P') = \sup_{{\lvert \psi \rangle}} D(\nu, \nu') \geq \frac{\hbar}{2 \Delta(Q, Q')} $$
 
 and this does not imply anything for the state in question! Thus, the BLW uncertainty relation does not rule out that for some states it might be possible to perform a joint measurement in which both $D(\mu, \mu')$ and $D(\nu, \nu')$ are very small, and in this sense have negligibe error and disturbance. It seems premature to say that this vindicates Heisenberg’s intuitions.
 

@@ -206,13 +206,13 @@ Two Gentzen style proofs. The first (a) starting from the bottom going up is
 
 * $A$
 * above is a line labeled (TONK-Elim-L)
-* above and centered is $(A \tonk B)$
+* above and centered is $(A {\mathbin{\small\rm\ TONK\ }} B)$
 
 The second (b) starting from the bottom going up is
 
 * $B$
 * above is a line labeled (TONK-Elim-R)
-* branch 1: above and to the left is $(A \tonk B)$
+* branch 1: above and to the left is $(A {\mathbin{\small\rm\ TONK\ }} B)$
 * branch 2: above and to the right is $B$
 * above is ⋮
 * above is $[A]$
@@ -221,7 +221,7 @@ The second (b) starting from the bottom going up is
 
 A Gentzen style proof. Describing from the bottom up:
 
-* $(A \tonk B)$
+* $(A {\mathbin{\small\rm\ TONK\ }} B)$
 * above is a line labeled (TONK-I)
 * branch 1 above and to the left is $A$
 * branch 2 above and to the left is $B$
@@ -314,17 +314,17 @@ Figure (a):
 
 * 1 $A$
 * 2 ⋮
-* 3 $(A \tonk B)$ rule: TONK-I
+* 3 $(A {\mathbin{\small\rm\ TONK\ }} B)$ rule: TONK-I
 
 Figure (b):
 
-* 1 $(A \tonk B)$
+* 1 $(A {\mathbin{\small\rm\ TONK\ }} B)$
 * 2 ⋮
 * 3 $A$ rule: TONK-E-L
 
 Figure (c):
 
-* 1 $(A \tonk B)$
+* 1 $(A {\mathbin{\small\rm\ TONK\ }} B)$
 * 2 $A$
 * fitch bar
 * 3 ⋮
@@ -340,16 +340,16 @@ Figure (d):
 * 3 ⋮
 * 4 $B$
 * 5 ⋮
-* 6 $(A \tonk B)$ rule: TONK-I
+* 6 $(A {\mathbin{\small\rm\ TONK\ }} B)$ rule: TONK-I
 
 Figure (e) (which is the same as (b)):
 
-* 1 $(A \tonk B)$
+* 1 $(A {\mathbin{\small\rm\ TONK\ }} B)$
 * 2 ⋮
 * 3 $A$ rule: TONK-E-L
 
 Figure (f):
 
-* 1 $(A \tonk B)$
+* 1 $(A {\mathbin{\small\rm\ TONK\ }} B)$
 * 2 ⋮
 * 3 $B$ rule: TONK-E-R

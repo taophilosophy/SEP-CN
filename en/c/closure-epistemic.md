@@ -126,7 +126,7 @@ Here are three closure principles that are implied by SPC:
 
 *Addition Closure* (AC): if $S$ knows $P$, and believes $(P \vee Q)$ because it’s implied by $P$, then $S$ knows $(P \vee Q)$.
 
-*Simplification Closure* (SC): if $S$ knows $(P \amp Q)$, and believes $P$ because it’s implied by $(P \amp Q)$, then $S$ knows $P$.
+*Simplification Closure* (SC): if $S$ knows $(P \mathbin{\&} Q)$, and believes $P$ because it’s implied by $(P \mathbin{\&} Q)$, then $S$ knows $P$.
 
 *Equivalence Closure* (EC): If $S$ knows $P, P$ is logically equivalent to $Q$, and $S$ believes $Q$ because it is implied by $P$, then $S$ knows $Q$.
 
@@ -139,7 +139,7 @@ It is widely claimed that renouncing *these* closure principles is *extremely* u
 And here’s the second:
 
 1. $H$
-2. So, $H \amp \neg BIV$ 1, EC[^note-25]
+2. So, $H \mathbin{\&} \neg BIV$ 1, EC[^note-25]
 3. So, $\neg BIV$ 2, SC
 
 So both Nozick and Dretske must either deny both SC and AC or deny EC on pain of allowing knowledge of $\neg BIV$ by inference from $H$. If a belief is basis-sensitive then so is any belief logically equivalent to it.[^note-26] So both Nozick and Dretske have to, and did, affirm EC. But Nozick, while denying SC, affirmed AC (Nozick 1981, 228)[^nozick-1981], and so is susceptible to the first way above; and Dretske affirmed both AC and SC, and so is susceptible to both ways (Dretske 1970, 1009)[^dretske-1970]. Since both claim that closure fails from $H$ to $\neg BIV$, both accounts are, as written, inconsistent.
@@ -218,7 +218,7 @@ However, since $DM$ implies $LZ, p(\neg DM\mid LZ) \lt p(\neg DM)$: $LZ$ *lowers
 
 It remains true that, since $Z$ implies $\neg DM, p(\neg DM\mid LZ) \ge p(Z\mid LZ)$. Since $p(\neg DM\mid LZ) \lt p(\neg DM), p(\neg DM) \gt p(Z\mid LZ)$: the prior probability of $\neg DM$ is higher than the probability of $Z$ given $LZ$. So, if $LZ$ confers a sufficiently high probability for knowledge on $Z$, then $\neg DM$ must already be sufficiently probable in light, presumably, of background evidence $(BE)$.[^note-41] Such evidence might, say, indicate that reputable zoos are unlikely to disguise their animals.[^note-42] So transmission fails: you don’t learn $\neg DM$ by inference from $Z$, but from $BE$. But closure is still preserved (Klein 1995)[^klein-1995].
 
-However, since $p(Q) \ge p(P)$ whenever $P$ implies $Q$, your inferring $Q$ from $P$ is, on this approach, not only irrelevant in Dretske cases, but in *all* cases. Even if, unlike Dretske cases, your evidence $E$ for $P$ raises $Q$’s antecedent probability provided by $BE$ above the threshold required for knowledge, the warrant you have for $Q$ is still provided by the combined evidence $(E \amp BE)$. And you have that warrant as soon as you acquire $E$, and so before you infer $Q$ from $P$. That inference delivers no more evidence than you already have.
+However, since $p(Q) \ge p(P)$ whenever $P$ implies $Q$, your inferring $Q$ from $P$ is, on this approach, not only irrelevant in Dretske cases, but in *all* cases. Even if, unlike Dretske cases, your evidence $E$ for $P$ raises $Q$’s antecedent probability provided by $BE$ above the threshold required for knowledge, the warrant you have for $Q$ is still provided by the combined evidence $(E \mathbin{\&} BE)$. And you have that warrant as soon as you acquire $E$, and so before you infer $Q$ from $P$. That inference delivers no more evidence than you already have.
 
 But transmission requires that you acquire a new warrant *because you infer* $Q$ *from* $P$. So transmission fails in every case. But transmission was only supposed to fail in Dretske cases (Alspector-Kelly 2019, §5.5)[^alspector-kelly-2019]. More generally, if your warrant for $P$ inevitably suffices as a warrant for $Q$ whenever $P$ implies $Q$, then this counts against, rather than in favor of, transmission: it implies that transmission always fails or, at least, that it is aways superfluous (see Moretti and Piazza 2023’s “indirectness template” for transmission failure)[^moretti-2023][^moretti-2023-2].[^note-43]<sup>,</sup> [^note-44]
 
@@ -244,7 +244,7 @@ The frontloader can, however, endorse this alternative version of closure:
 
 SPWC: if (i) you know $P$, and believe $Q$ because it’s implied by $P$, then either (ii) you know $Q$ because of (i) or (iii) you have a different warrant for $Q$.[^note-51]
 
-But frontloading may still be too demanding. Note that the arguments for frontloading wouldn’t apply if $LZ$ implied $Z$. But, since $LZ$ is a fallible basis for $Z$—$LZ \amp \neg Z$ is possible, as in $DM$—you need an antecedent warrant for $\neg DM$. The basis, $B_2$, that delivers that warrant is itself either fallible or infallible. If the former, you also need a prior warrant for $\neg(B_2 \amp DM)$. The basis for that warrant, $B_3$, is also either fallible or not. If the former, then you also need a warrant for $\neg(B_3 \amp (B_2 \amp DM))$. And if that basis, $B_4$, is fallible…. This sequence can only terminate in infallible bases. So our beliefs are only warranted if they have infallible bases. But, arguably, the bases for almost all of our beliefs are fallible. Skepticism threatens (Alspector-Kelly 2019, §§6.4–6.6)[^alspector-kelly-2019].
+But frontloading may still be too demanding. Note that the arguments for frontloading wouldn’t apply if $LZ$ implied $Z$. But, since $LZ$ is a fallible basis for $Z$—$LZ \mathbin{\&} \neg Z$ is possible, as in $DM$—you need an antecedent warrant for $\neg DM$. The basis, $B_2$, that delivers that warrant is itself either fallible or infallible. If the former, you also need a prior warrant for $\neg(B_2 \mathbin{\&} DM)$. The basis for that warrant, $B_3$, is also either fallible or not. If the former, then you also need a warrant for $\neg(B_3 \mathbin{\&} (B_2 \mathbin{\&} DM))$. And if that basis, $B_4$, is fallible…. This sequence can only terminate in infallible bases. So our beliefs are only warranted if they have infallible bases. But, arguably, the bases for almost all of our beliefs are fallible. Skepticism threatens (Alspector-Kelly 2019, §§6.4–6.6)[^alspector-kelly-2019].
 
 ### 3.3 Sources of Warrant
 
@@ -326,7 +326,7 @@ A classic illustration is the lottery paradox (Kyburg 1961)[^kyburg-1961]. It’
 
 One can deny, as many do, that you know, of each losing ticket, that that ticket will lose, however probable its losing might be. Perhaps, for example, knowing $P$ requires, not only that $P$ is probable on your evidence, but also that your belief in $P$ is safe, which, as per §2.8 above, these beliefs are not. But suppose that you do in fact know every one of the thousands of individual claims you’ve made in your book, each of which is, then, both safe and probable on your evidence. Those claims together imply their conjunction. However, as you modestly concede, it’s likely that at least one claim in the book is wrong. That conjunction is therefore improbable. On the view we’re considering, then, you don’t know it, and MPC fails.[^note-66] Preserving MPC in this case requires, not that high probability is not sufficient for knowledge, but that it isn’t necessary: your belief can count as known even if its probability on your evidence is very low. Even those who don’t endorse high probability as sufficient for knowledge might balk at the idea that you can know $P$ despite $P$’s being highly improbable on your evidence (but see Williamson 2009a and 2014, and Smith 2016a and 2025)[^smith-2016a][^smith-2025][^williamson-2009a][^williamson-2014][^williamson-2025].
 
-A compromise is to endorse SPC and reject MPC. But one problem with doing so is that the intuitions supporting SPC seem to equally support MPC. A purported cost of closure denial discussed in §2.5 above is that closure deniers are forced to reject highly intuitive closure principles like addition closure, simplification closure, or equivalence closure. But many simple multi-premise closure principles—employing conjunction introduction, modus ponens, modus tollens, disjunctive syllogism, etc.—are equally highly intuitive, and are all susceptible to the risk-accrual problem. Moreover, “I know $P$ and I know $Q$, but I don’t know $P \amp Q$” (for example) seems as abominable as any single-premise version.
+A compromise is to endorse SPC and reject MPC. But one problem with doing so is that the intuitions supporting SPC seem to equally support MPC. A purported cost of closure denial discussed in §2.5 above is that closure deniers are forced to reject highly intuitive closure principles like addition closure, simplification closure, or equivalence closure. But many simple multi-premise closure principles—employing conjunction introduction, modus ponens, modus tollens, disjunctive syllogism, etc.—are equally highly intuitive, and are all susceptible to the risk-accrual problem. Moreover, “I know $P$ and I know $Q$, but I don’t know $P \mathbin{\&} Q$” (for example) seems as abominable as any single-premise version.
 
 Another concern with the compromise is that our inferential dispositions aren’t infallible: you could believe $Q$ because, you think, it follows from $P$ when, in fact, it doesn’t. So the risk that the conclusion could be false is a function, not only of the risk that the premises are false, but also that the inference is faulty. These can combine, so that the risk that the conclusion is false is too high for it to count as known (Lasonen 2008)[^lasonen-2008].
 
@@ -429,7 +429,7 @@ In general, there’s much yet to explore concerning the relationship between cl
 
 [^note-24]: $H$ implies $\neg BIV$, as does $\neg BIV$. Since both disjuncts of $H \vee \neg BIV$ imply $\neg BIV$, so does the disjunction. And $\neg BIV$ implies the disjunction because it implies the $\neg BIV$ disjunct. So $H \vee \neg BIV$ and $\neg BIV$ imply each other. So they’re equivalent.
 
-[^note-25]: $H$ implies both itself and $\neg BIV$, and so implies both conjuncts of $H \amp \neg BIV$. And the conjunction—in particular, the left conjunct—implies $H$. So $H$ and $H \amp \neg BIV$ imply each other. So they’re equivalent.
+[^note-25]: $H$ implies both itself and $\neg BIV$, and so implies both conjuncts of $H \mathbin{\&} \neg BIV$. And the conjunction—in particular, the left conjunct—implies $H$. So $H$ and $H \mathbin{\&} \neg BIV$ imply each other. So they’re equivalent.
 
 [^note-26]: This is because logically equivalent propositions are true (or false) in the same possible worlds.
 
@@ -457,7 +457,7 @@ In general, there’s much yet to explore concerning the relationship between cl
 
 [^note-38]: This is in line with the use of “warrant” in Plantinga 1993a and 1993b as the difference between mere true belief and knowledge. See, however, note 48 below on another use of “warrant”.
 
-[^note-39]: If $DM$ implies $LZ$, then $DM$ is logically equivalent to $(DM \amp LZ). DM$ and $(DM \amp LZ)$ are, therefore, equiprobable. $p(DM\mid LZ) = p(DM \amp LZ)/p(LZ)$, so $p(DM\mid LZ)$ also equals $p(DM)/p(LZ)$. Assuming that $0 \lt p(LZ) \lt 1$, $p(DM)/p(LZ) \gt p(DM)$. So $p(DM\mid LZ) \gt p(DM)$. Since $p(DM) = 1 - p(\neg DM)$, $p(DM\mid LZ) = 1 - p(\neg DM\mid LZ)$. So $p(\neg DM\mid LZ) \lt p(\neg DM)$.
+[^note-39]: If $DM$ implies $LZ$, then $DM$ is logically equivalent to $(DM \mathbin{\&} LZ). DM$ and $(DM \mathbin{\&} LZ)$ are, therefore, equiprobable. $p(DM\mid LZ) = p(DM \mathbin{\&} LZ)/p(LZ)$, so $p(DM\mid LZ)$ also equals $p(DM)/p(LZ)$. Assuming that $0 \lt p(LZ) \lt 1$, $p(DM)/p(LZ) \gt p(DM)$. So $p(DM\mid LZ) \gt p(DM)$. Since $p(DM) = 1 - p(\neg DM)$, $p(DM\mid LZ) = 1 - p(\neg DM\mid LZ)$. So $p(\neg DM\mid LZ) \lt p(\neg DM)$.
 
 [^note-40]: Sharon and Spectre 2017a wield this point in a general argument against closure. Although $LZ$ is evidence for $Z$, it isn’t evidence for $\neg DM$. So evidence closure is false: that $P$ implies $Q$ doesn’t ensure that evidence for $P$ is evidence for $Q$. Sharon and Spectre utilize this in a number of arguments for the openness of knowledge itself. Yablo 2017 and Comesaña 2017 critique those arguments; Sharon and Spectre 2017b respond to those critiques.
 
@@ -467,7 +467,7 @@ In general, there’s much yet to explore concerning the relationship between cl
 
 [^note-43]: The term “transmission” is, unfortunately, misleading in that it suggests that the warrant for the premise is somehow transferred to the conclusion, so that the former also warrants the latter. This is, in fact, antithetical to the concept of transmission according to which the warrant for the conclusion is acquired by inferring it from the premise, since that inference is otiose if the premise’s warrant already warrants the conclusion.
 
-[^note-44]: In response, one might offer an entirely different closure principle: if you know $P$ on the basis of evidence $E$ and, perhaps, background evidence $BE, P$ implies $Q$, and you also believe $Q$ on the basis of $E \amp BE$, then you know $Q$. (In Dretske cases $Q$ would be known solely on the basis of $BE$ and despite $E$.) Notably, this principle doesn’t require that you are aware that $P$ implies $Q$ or that you believe $Q$ because it is so implied, and so doesn’t express any intuition to the effect that inference expands knowledge. Whether such a closure principle is viable, intuitively or theoretically, is an unexplored question.
+[^note-44]: In response, one might offer an entirely different closure principle: if you know $P$ on the basis of evidence $E$ and, perhaps, background evidence $BE, P$ implies $Q$, and you also believe $Q$ on the basis of $E \mathbin{\&} BE$, then you know $Q$. (In Dretske cases $Q$ would be known solely on the basis of $BE$ and despite $E$.) Notably, this principle doesn’t require that you are aware that $P$ implies $Q$ or that you believe $Q$ because it is so implied, and so doesn’t express any intuition to the effect that inference expands knowledge. Whether such a closure principle is viable, intuitively or theoretically, is an unexplored question.
 
 [^note-45]: Frontloading is also called “conservatism” in the literature (opposing the “dogmatism” discussed in §3.4 below). The term “conservatism” is, however, sometimes directly associated with the views of Crispin Wright, which are somewhat more specific.
 

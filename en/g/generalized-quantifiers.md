@@ -10,7 +10,7 @@ Generalized quantifiers are now standard equipment in the toolboxes of both logi
 
 The term “generalized quantifier” reflects that these entities were introduced in logic as generalizations of the standard quantifiers of modern logic, $\forall$ and $\exists$.[^note-1] In retrospect one may say that $\forall$ and $\exists$ have been found to be just two instances of a much more general concept of quantifier, making the term “generalized” superfluous. Today it is also common to use just “quantifier” for the general notion, but “generalized quantifier” is still frequent for historical reasons. This article employs both terms, with a tendency to insert “generalized” in logical contexts, and to drop it in linguistic contexts.
 
-We distinguish *quantifier expressions* from what they signify or denote, the (generalized) quantifiers themselves. In logical languages, quantifier expressions are variable-binding operators. Thus, $\exists$ is the familiar operator such that in a formula $\exists x\f$,[^note-2] $\exists x$ binds all free occurrences of *x* in $\f$. It signifies the quantifier “there exists”—we’ll see shortly exactly what this object is. Likewise, the symbol $Q_0$ is often used as a variable-binding operator signifying “there exist infinitely many”.
+We distinguish *quantifier expressions* from what they signify or denote, the (generalized) quantifiers themselves. In logical languages, quantifier expressions are variable-binding operators. Thus, $\exists$ is the familiar operator such that in a formula $\exists x\varphi$,[^note-2] $\exists x$ binds all free occurrences of *x* in $\varphi$. It signifies the quantifier “there exists”—we’ll see shortly exactly what this object is. Likewise, the symbol $Q_0$ is often used as a variable-binding operator signifying “there exist infinitely many”.
 
 In natural languages a variety of expressions have been seen as quantifier expressions, for example, each of the following English expressions:
 
@@ -51,31 +51,31 @@ In fact, the only significant difference between Frege’s notion of a second-le
 
 ## 4. Generalizing the Universal and Existential Quantifier
 
-Modern predicate logic fixes the meaning of $\forall$ and $\exists$ with the respective clauses in the truth definition, which specifies inductively the conditions under which a formula $\f(x_1,\ldots,x_n)$ (with at most $x_1,\ldots,x_n$ free) is *satisfied* by corresponding elements $a_1,\ldots,a_n$ in a model $\M = (M,I)$ (where *M* is the universe and *I* the interpretation function assigning suitable extensions to non-logical symbols): $\M \models \f(a_1,\ldots,a_n)$. The clauses are (where “iff” as usual stands for “if and only if”)
+Modern predicate logic fixes the meaning of $\forall$ and $\exists$ with the respective clauses in the truth definition, which specifies inductively the conditions under which a formula $\varphi(x_1,\ldots,x_n)$ (with at most $x_1,\ldots,x_n$ free) is *satisfied* by corresponding elements $a_1,\ldots,a_n$ in a model $\mathcal{M} = (M,I)$ (where *M* is the universe and *I* the interpretation function assigning suitable extensions to non-logical symbols): $\mathcal{M} \models \varphi(a_1,\ldots,a_n)$. The clauses are (where “iff” as usual stands for “if and only if”)
 
 **(1)**
 
-$\M \models \forall x\p(x,a_1,\ldots,a_n)$ iff for each $a\in M$, $\M \models \p(a,a_1,\ldots,a_n)$
+$\mathcal{M} \models \forall x\psi(x,a_1,\ldots,a_n)$ iff for each $a\in M$, $\mathcal{M} \models \psi(a,a_1,\ldots,a_n)$
 
 **(2)**
 
-$\M \models \exists x\p(x,a_1,\ldots,a_n)$ iff there is some $a\in M$ s.t. $\M \models \p(a,a_1,\ldots,a_n)$
+$\mathcal{M} \models \exists x\psi(x,a_1,\ldots,a_n)$ iff there is some $a\in M$ s.t. $\mathcal{M} \models \psi(a,a_1,\ldots,a_n)$
 
-To introduce other quantifiers, one needs to appreciate what kind of expressions $\forall$ and $\exists$ are. Syntactically, they are operators binding one variable in one formula. To see how they work semantically it is useful to rewrite (1) and (2) slightly. First, every formula $\p(x)$ with one free variable denotes in a model $\M$ a subset of *M*; the set of individuals in *M* satisfying $\p(x)$. More generally, if $\p(x,x_1,\ldots,x_n) = \p(x,\xbar)$ has at most the free variables shown and $\abar = a_1,\ldots,a_n$ are elements of *M*, let
+To introduce other quantifiers, one needs to appreciate what kind of expressions $\forall$ and $\exists$ are. Syntactically, they are operators binding one variable in one formula. To see how they work semantically it is useful to rewrite (1) and (2) slightly. First, every formula $\psi(x)$ with one free variable denotes in a model $\mathcal{M}$ a subset of *M*; the set of individuals in *M* satisfying $\psi(x)$. More generally, if $\psi(x,x_1,\ldots,x_n) = \psi(x,\bar{x})$ has at most the free variables shown and $\bar{a} = a_1,\ldots,a_n$ are elements of *M*, let
 
-$$\p(x,\abar)^{\M,x} = \{a\in M: \M \models \p(a,\abar)\}$$
+$$\psi(x,\bar{a})^{\mathcal{M},x} = \{a\in M: \mathcal{M} \models \psi(a,\bar{a})\}$$
 
-be the *extension* of $\p(x,\xbar)$ in $\M$ relative to $a_1,\ldots,a_n$. Then we can reformulate (1) and (2) as follows:
+be the *extension* of $\psi(x,\bar{x})$ in $\mathcal{M}$ relative to $a_1,\ldots,a_n$. Then we can reformulate (1) and (2) as follows:
 
 **(3)**
 
-$\M \models \forall x\p(x,\abar)$ iff $\p(x,\abar)^{\M,x} = M$
+$\mathcal{M} \models \forall x\psi(x,\bar{a})$ iff $\psi(x,\bar{a})^{\mathcal{M},x} = M$
 
 **(4)**
 
-$\M \models \exists x\p(x,\abar)$ iff $\p(x,\abar)^{\M,x} \neq\emp$
+$\mathcal{M} \models \exists x\psi(x,\bar{a})$ iff $\psi(x,\bar{a})^{\mathcal{M},x} \neq\emptyset$
 
-Thus, the conditions on the right hand side emerge as *properties of the sets* $\p(x,\abar)$. In fact, we can think of $\forall$ and $\exists$ as denoting these properties, i.e., the property of being identical to the universe, and of being non-empty, respectively. And now it is easy to think of other properties of sets that can also be treated as quantifiers, for example, the property of containing at least 5, or exactly 3, elements, or of being infinite.[^note-6]
+Thus, the conditions on the right hand side emerge as *properties of the sets* $\psi(x,\bar{a})$. In fact, we can think of $\forall$ and $\exists$ as denoting these properties, i.e., the property of being identical to the universe, and of being non-empty, respectively. And now it is easy to think of other properties of sets that can also be treated as quantifiers, for example, the property of containing at least 5, or exactly 3, elements, or of being infinite.[^note-6]
 
 Note that these properties depend only on the universe *M*, not on the rest of the model. Extensionally, they are simply sets of subsets of *M*. This leads to the following definition. essentially from Mostowski (1957)[^mostowski-1957]:
 
@@ -83,11 +83,11 @@ Note that these properties depend only on the universe *M*, not on the rest of t
 
 **(5)**
 
-a. syntactically, a variable-binding operator such that whenever $\f$ is a formula so is $Qx\f$, and $Qx$ binds all free occurrences of *x* in $\f$;
+a. syntactically, a variable-binding operator such that whenever $\varphi$ is a formula so is $Qx\varphi$, and $Qx$ binds all free occurrences of *x* in $\varphi$;
 
 **b.**
 
-semantically, a mapping from arbitrary universes (non-empty sets) *M* to a set $Q_M$ of subsets of *M*, which interprets formulas of the form $Qx\f$ according to the clause $$\tag{i} \M \models Q x\p(x,\abar) \text{ iff } \p(x,\abar)^{\M,x} \in Q_M $$
+semantically, a mapping from arbitrary universes (non-empty sets) *M* to a set $Q_M$ of subsets of *M*, which interprets formulas of the form $Qx\varphi$ according to the clause $$\tag{i} \mathcal{M} \models Q x\psi(x,\bar{a}) \text{ iff } \psi(x,\bar{a})^{\mathcal{M},x} \in Q_M $$
 
 Here we use the same symbol for the quantifier expression and the mapping that it signifies or denotes. Thus, $\forall$ is now taken to denote the universal quantifier, also written $\forall$, which is the mapping given by
 
@@ -95,19 +95,19 @@ $$\forall_M = \{M\}$$
 
 for all *M*. Similarly, $\exists$ denotes the mapping defined by
 
-$$\exists_M = \{A\subseteq M: A\neq\emp\}$$
+$$\exists_M = \{A\subseteq M: A\neq\emptyset\}$$
 
 And here are some other generalized quantifiers (where $|A|$ is the size or cardinality of $A$):
 
 $$\begin{alignat}{2} \tag{6}\label{ex-qlist1} (\exists_{\geq 5})_M & = \{A\subseteq M: |A| \geq 5\}\\ (\exists_{= 3})_M & = \{A\subseteq M: |A|= 3\}\\ (Q_0)_M & = \{A\subseteq M: A \text{ is infinite}\}\\ (Q^R)_M & = \{A\subseteq M: |A| > |M-A|\} & \textrm{ (the “Rescher}\\ && \textrm{quantifier”)} \\ (Q_{\text{even}})_M & = \{A\subseteq M: |A| \text{ is even}\} \end{alignat} $$
 
-We now have a precise notion of a generalized quantifier, of which $\forall$ and $\exists$ are instances, along with infinitely many others. Moreover, we see how to extend first-order logic *FO* to a logic $\FO(Q)$, by adding the clause (5a) to the formation rules, and the clause (5b-i) to the truth definition. Similarly if we add more than one generalized quantifier: $\FO(Q_1,\ldots,Q_n)$.
+We now have a precise notion of a generalized quantifier, of which $\forall$ and $\exists$ are instances, along with infinitely many others. Moreover, we see how to extend first-order logic *FO* to a logic $\textit{FO}(Q)$, by adding the clause (5a) to the formation rules, and the clause (5b-i) to the truth definition. Similarly if we add more than one generalized quantifier: $\textit{FO}(Q_1,\ldots,Q_n)$.
 
-In such a logic one may be a able to say things that are not expressible in *FO*. For example, it is well-known that in *FO* the notion of finiteness cannot be expressed. Thus there is no way to say, of an ordering relation $<$, that each element has only finitely many predecessors, for instance. But this is just the sort of thing one can express in $\FO(Q_0)$:
+In such a logic one may be a able to say things that are not expressible in *FO*. For example, it is well-known that in *FO* the notion of finiteness cannot be expressed. Thus there is no way to say, of an ordering relation $<$, that each element has only finitely many predecessors, for instance. But this is just the sort of thing one can express in $\textit{FO}(Q_0)$:
 
 $$\tag{7} \forall x \neg Q_0 y (y < x) $$
 
-Likewise, one cannot say in *FO* that a (finite) set *A* contains exactly half of the elements of the universe *M*, but that is expressible in $\FO(Q^R)$:
+Likewise, one cannot say in *FO* that a (finite) set *A* contains exactly half of the elements of the universe *M*, but that is expressible in $\textit{FO}(Q^R)$:
 
 $$\tag{8} \neg Q^RxA(x) \wedge \neg Q^Rx\neg A(x) $$
 
@@ -117,21 +117,21 @@ $$\tag{8} \neg Q^RxA(x) \wedge \neg Q^Rx\neg A(x) $$
 
 Further generalization is possible. First, we can let *Q* bind one variable in two or more formulas. Second, we can let it simultaneously bind two or more variables in (some of) these formulas. The *typing* of *Q* indicates this: *Q* is of type ${\langle}n_1,\ldots,n_k{\rangle}$ (where each $n_i$ is a natural number $\geq 1$) if it applies to *k* formulas, and binds $n_i$ variables in the *i*th formula. This explains why the quantifiers in the previous section were said to be of type ${\langle}1{\rangle}$.
 
-In the general case, one normally chooses distinct variables $x_{i1},$…,$x_{in_i} = \xbar_i$ for $1\leq i \leq k$, so that a formula beginning with *Q* has the form
+In the general case, one normally chooses distinct variables $x_{i1},$…,$x_{in_i} = \bar{x}_i$ for $1\leq i \leq k$, so that a formula beginning with *Q* has the form
 
-$$ Q\xbar_1,\ldots,\xbar_k(\f_1,\ldots,\f_k) $$
+$$ Q\bar{x}_1,\ldots,\bar{x}_k(\varphi_1,\ldots,\varphi_k) $$
 
-where all free occurrences of $x_{i1},\ldots,x_{in_i} $ in $\f_i$ become bound. Now *Q* associates with each universe *M* a *k*-ary relation $Q_M$ between relations over *M*, where the *i*th argument is an $n_i$-ary relation between individuals. The corresponding clause in the truth definition becomes
+where all free occurrences of $x_{i1},\ldots,x_{in_i} $ in $\varphi_i$ become bound. Now *Q* associates with each universe *M* a *k*-ary relation $Q_M$ between relations over *M*, where the *i*th argument is an $n_i$-ary relation between individuals. The corresponding clause in the truth definition becomes
 
-$$\begin{align} \tag{9}&\M\models Q\xbar_1,\ldots,\xbar_k (\p_1(\xbar_1,\abar),\ldots,\p_k(\xbar_k,\abar)) \textrm{ iff }\\ &Q_M(\p_1(\xbar_1,\abar)^{\M,\xbar_1},\ldots,\p_k(\xbar_k,\abar)^{\M,\xbar_k}) \end{align}$$
+$$\begin{align} \tag{9}&\mathcal{M}\models Q\bar{x}_1,\ldots,\bar{x}_k (\psi_1(\bar{x}_1,\bar{a}),\ldots,\psi_k(\bar{x}_k,\bar{a})) \textrm{ iff }\\ &Q_M(\psi_1(\bar{x}_1,\bar{a})^{\mathcal{M},\bar{x}_1},\ldots,\psi_k(\bar{x}_k,\bar{a})^{\mathcal{M},\bar{x}_k}) \end{align}$$
 
-Here $\p_i(\xbar_i,\ybar)$ is a formula with at most the free variables shown, $\abar$ is a sequence of elements of *M* corresponding to $\ybar$, and $\p_i(\xbar_i,\abar)^{\M,\xbar_i}$ is the extension of $\p_i(\xbar_i,\ybar)$ in $\M$ relative to $\abar$, i.e., the set of $n_i$-tuples $\bbar_i$ such that $\M\models\p_i(\bbar_i,\abar)$.
+Here $\psi_i(\bar{x}_i,\bar{y})$ is a formula with at most the free variables shown, $\bar{a}$ is a sequence of elements of *M* corresponding to $\bar{y}$, and $\psi_i(\bar{x}_i,\bar{a})^{\mathcal{M},\bar{x}_i}$ is the extension of $\psi_i(\bar{x}_i,\bar{y})$ in $\mathcal{M}$ relative to $\bar{a}$, i.e., the set of $n_i$-tuples $\bar{b}_i$ such that $\mathcal{M}\models\psi_i(\bar{b}_i,\bar{a})$.
 
 This is the official concept of a generalized quantifier in this article. It was introduced by Lindström (1966)[^lindström-1966], and these quantifiers are sometimes called “Lindström quantifiers”.[^note-7] If we fix *M* to the universe containing “everything”, we essentially have Frege’s notion of a second-level concept.[^note-8]
 
 *Q* is *monadic* if on each universe *M* it is a relation between subsets of *M*, i.e., if its type is ${\langle}1,\ldots,1{\rangle}$; otherwise it is *polyadic*. For example, the Aristotelian quantifiers mentioned earlier are of type ${\langle}1,1{\rangle}$:[^note-9]
 
-$$\begin{align} \tag{10}\label{ex-qlist2} \textit{all}_M(A,B) & \iff A \subseteq B\\ \textit{some}_M(A,B) & \iff A \cap B \neq\emp\\ \textit{no}_M(A,B) & \iff A \cap B = \emp\\ \textit{not all}_M(A,B) & \iff A \not\subseteq B \end{align} $$
+$$\begin{align} \tag{10}\label{ex-qlist2} \textit{all}_M(A,B) & \iff A \subseteq B\\ \textit{some}_M(A,B) & \iff A \cap B \neq\emptyset\\ \textit{no}_M(A,B) & \iff A \cap B = \emptyset\\ \textit{not all}_M(A,B) & \iff A \not\subseteq B \end{align} $$
 
 Here are some more type ${\langle}1,1{\rangle}$ quantifiers:[^note-10]
 
@@ -147,27 +147,27 @@ $$\textit{most} [x,y (A(x),\neg B(y)).$$
 
 Here are a few polyadic quantifiers with their types given on the right:
 
-$$\begin{alignat}{2} \label{ex-qlist4}\tag{12} W_M(R) &\iff R \text{ is a well-ordering of } M & {\langle}2{\rangle} \\ (Q_0^n)_M(R) & \iff \text{there is an infinite} \\ & \hphantom{\iff\ } A\subseteq M \ST A^n \subseteq R & {\langle}n{\rangle}\\ Res^k(\textit{most})_M(R,S) & \iff |R\cap S| > |R-S| & {\langle}k,k{\rangle}\\ \textit{RECIP}_M(A,R) & \iff \textrm{for all distinct } a,b\in A \\ &\hphantom{\iff\ } \textrm{ there is } n\geq 1 \\ &\hphantom{\iff\ } \textrm{ and } c_0,\ldots,c_n \ST c_0 = a \\ &\hphantom{\iff\ } {} \amp c_n = b \amp c_iRc_{i+1} \textrm{ for } i < n\quad & {\langle}1,2{\rangle} \end{alignat} $$
+$$\begin{alignat}{2} \label{ex-qlist4}\tag{12} W_M(R) &\iff R \text{ is a well-ordering of } M & {\langle}2{\rangle} \\ (Q_0^n)_M(R) & \iff \text{there is an infinite} \\ & \hphantom{\iff\ } A\subseteq M \mathbin{\textrm{s.t.}} A^n \subseteq R & {\langle}n{\rangle}\\ Res^k(\textit{most})_M(R,S) & \iff |R\cap S| > |R-S| & {\langle}k,k{\rangle}\\ \textit{RECIP}_M(A,R) & \iff \textrm{for all distinct } a,b\in A \\ &\hphantom{\iff\ } \textrm{ there is } n\geq 1 \\ &\hphantom{\iff\ } \textrm{ and } c_0,\ldots,c_n \mathbin{\textrm{s.t.}} c_0 = a \\ &\hphantom{\iff\ } {} \mathbin{\&} c_n = b \mathbin{\&} c_iRc_{i+1} \textrm{ for } i < n\quad & {\langle}1,2{\rangle} \end{alignat} $$
 
 *W* and $Q_0^n$ come from logic and set theory. $Res^k(\textit{most})$ is the *resumption* of *most* to *k*-tuples. Resumption can be applied to any quantifier (in the syntax, this means replacing each individual variable by a corresponding *k*-tuple of variables); it has logical uses but also, like *RECIP*, uses in the interpretation of certain sentences in natural languages; see section 16 below.
 
 ## 6. Topic Neutrality
 
-Both Mostowski and Lindström had one additional condition in their definitions of generalized quantifiers: they should not distinguish isomorphic models. Informally, they are “topic-neutral”: the truth of a statement of the form $\f = Qx,yz(A(x),R(y,z))$, say, in a model $\M$ doesn’t depend on the particular individuals *M* consists of. If the individuals of *M* are mapped in a one-one fashion onto the individuals of another universe $M'$, and if *A* and *R* are mapped accordingly, one obtains an *isomorphic* model $\M'$. *Isomorphism Closure* then says that $\M\models\f$ iff $\M'\models\f$.
+Both Mostowski and Lindström had one additional condition in their definitions of generalized quantifiers: they should not distinguish isomorphic models. Informally, they are “topic-neutral”: the truth of a statement of the form $\varphi = Qx,yz(A(x),R(y,z))$, say, in a model $\mathcal{M}$ doesn’t depend on the particular individuals *M* consists of. If the individuals of *M* are mapped in a one-one fashion onto the individuals of another universe $M'$, and if *A* and *R* are mapped accordingly, one obtains an *isomorphic* model $\mathcal{M}'$. *Isomorphism Closure* then says that $\mathcal{M}\models\varphi$ iff $\mathcal{M}'\models\varphi$.
 
-More formally, if $\M = (M,I)$ and $\M' = (M',I')$ are models for the same vocabulary *V* of non-logical symbols, *f* is an *isomorphism* from $\M$ to $\M'$, iff
+More formally, if $\mathcal{M} = (M,I)$ and $\mathcal{M}' = (M',I')$ are models for the same vocabulary *V* of non-logical symbols, *f* is an *isomorphism* from $\mathcal{M}$ to $\mathcal{M}'$, iff
 
 * *f* is a bijection (a one-one onto function) from *M* to $M'$;
 * whenever *P* is an *n*-ary predicate symbol in *V* and $a_1,\ldots,a_n \in M$, $$ (a_1,\ldots,a_n) \in I(P) \textrm{ iff } (f(a_1),\ldots,f(a_n)) \in I'(P); $$
 * whenever *c* is an individual constant in *V*, $I'(c) = f(I(c))$.
 
-$\M$ and $\M'$ are *isomorphic*, in symbols,
+$\mathcal{M}$ and $\mathcal{M}'$ are *isomorphic*, in symbols,
 
-$$\M \cong \M'$$
+$$\mathcal{M} \cong \mathcal{M}'$$
 
-if there is an isomorphism from one to the other. Now if *Q* is a generalized quantifier of type ${\langle}n_1,\ldots,n_k{\rangle}$, $P_i$ is an $n_i$-ary predicate symbol for $1\leq i\leq k$, $\M = (M,I)$ is a model for the vocabulary $\{P_1,\ldots,P_k\}$, and $R_i = I(P_i)$, we also write
+if there is an isomorphism from one to the other. Now if *Q* is a generalized quantifier of type ${\langle}n_1,\ldots,n_k{\rangle}$, $P_i$ is an $n_i$-ary predicate symbol for $1\leq i\leq k$, $\mathcal{M} = (M,I)$ is a model for the vocabulary $\{P_1,\ldots,P_k\}$, and $R_i = I(P_i)$, we also write
 
-$$\M = (M,R_1,\ldots,R_k)$$
+$$\mathcal{M} = (M,R_1,\ldots,R_k)$$
 
 Then *Q* satisfies *Isomorphism Closure*, or just Isom, if the following holds:
 
@@ -177,9 +177,9 @@ One easily checks that all the generalized quantifiers exemplified so far are in
 
 **Fact 2**
 
-If $L = \FO(Q_1,\ldots,Q_n)$, each $Q_i$ is Isom, $\f$ is an *L-sentence*, and $\M \cong \M'$, then $\M\models\f \Leftrightarrow \M'\models\f$.
+If $L = \textit{FO}(Q_1,\ldots,Q_n)$, each $Q_i$ is Isom, $\varphi$ is an *L-sentence*, and $\mathcal{M} \cong \mathcal{M}'$, then $\mathcal{M}\models\varphi \Leftrightarrow \mathcal{M}'\models\varphi$.
 
-Second, Isom takes a particularly interesting form for *monadic* quantifiers. If $\M = (M,A_1,\ldots,A_k)$, where $A_i \subseteq M$ for each *i*, then $A_1,\ldots,A_k$ *partition* *M* into $2^k$ pairwise disjoint subsets (some of which may be empty); let us call them the *parts* of $\M$. We illustrate with $k=2$ and $\M = (M,A,B)$:
+Second, Isom takes a particularly interesting form for *monadic* quantifiers. If $\mathcal{M} = (M,A_1,\ldots,A_k)$, where $A_i \subseteq M$ for each *i*, then $A_1,\ldots,A_k$ *partition* *M* into $2^k$ pairwise disjoint subsets (some of which may be empty); let us call them the *parts* of $\mathcal{M}$. We illustrate with $k=2$ and $\mathcal{M} = (M,A,B)$:
 
 ![two intersecting circles inside a box (the box labeled 'M') with 'A intersecting B' labeling the circle intersection and 'A minus B' and 'B minus A' labeling the non-intersecting parts of the circles. The area inside the box but not in the circles is labeled 'M minus (A union B)'](../assets/generalized-quantifiers/fig1.svg)
 
@@ -199,7 +199,7 @@ etc., and similarly for the type ${\langle}1{\rangle}$ examples we gave.
 
 More generally, under Isom, monadic quantifiers can be seen as relations between (cardinal) numbers. For example, if *Q* is of type ${\langle}1{\rangle}$, then define (using the same symbol *Q* for the relation between numbers)
 
-$$ Q(\kappa,\lambda) \iff \text{there is } (M,A) \ST |M\!-\!A|=\kappa \amp |A|=\lambda \amp Q_M(A) $$
+$$ Q(\kappa,\lambda) \iff \text{there is } (M,A) \mathbin{\textrm{s.t.}} |M\!-\!A|=\kappa \mathbin{\&} |A|=\lambda \mathbin{\&} Q_M(A) $$
 
 Isom guarantees that this is well-defined, and we have
 
@@ -219,23 +219,23 @@ $$\begin{align} \tag{15} \textit{all} & = \forall{^{\text{rel}}}\\ \textit{some}
 
 ## 8. Expressive Power
 
-We described how generalized quantifiers can be added to *FO*, resulting in more expressive logics. A *logic* in this sense roughly consist of a set of sentences, a class of models, and a truth relation (or a satisfaction relation) between sentences and models. Such logics are often called *model-theoretic logics*, since they are defined semantically in terms of models and truth, rather than proof-theoretically in terms of a deductive system for deriving theorems.[^note-11] Here we restrict attention to logics of the form $\FO(Q_1,Q_2,\ldots)$, formed by adding generalized quantifiers to *FO*, where each quantifier comes with a formation rule and a semantic clause for the truth definition as described in section 5 above.
+We described how generalized quantifiers can be added to *FO*, resulting in more expressive logics. A *logic* in this sense roughly consist of a set of sentences, a class of models, and a truth relation (or a satisfaction relation) between sentences and models. Such logics are often called *model-theoretic logics*, since they are defined semantically in terms of models and truth, rather than proof-theoretically in terms of a deductive system for deriving theorems.[^note-11] Here we restrict attention to logics of the form $\textit{FO}(Q_1,Q_2,\ldots)$, formed by adding generalized quantifiers to *FO*, where each quantifier comes with a formation rule and a semantic clause for the truth definition as described in section 5 above.
 
 There is an obvious way to compare the expressive power of model-theoretic logics. $L_2$ is *at least as expressive as* $L_1$, in symbols,
 
 $$L_1 \leq L_2$$
 
-if every $L_1$-sentence $\f$ is *logically equivalent* to some $L_2$-sentence $\p$, i.e., $\f$ and $\p$ are true in the same models. Also, $L_1$ and $L_2$ have the *same expressive power*, $L_1 \equiv L_2$, if $L_1 \leq L_2$ and $L_2 \leq L_1$, and $L_2$ is *stronger* than $L_1$, $L_1 < L_2$, if $L_1 \leq L_2$ but $L_2 \not\leq L_1$. Thus, $L_1 < L_2$ if everything that can be said in $L_1$ can also be said in $L_2$, but there is some $L_2$-sentence which is not equivalent to any sentence in $L_1$.
+if every $L_1$-sentence $\varphi$ is *logically equivalent* to some $L_2$-sentence $\psi$, i.e., $\varphi$ and $\psi$ are true in the same models. Also, $L_1$ and $L_2$ have the *same expressive power*, $L_1 \equiv L_2$, if $L_1 \leq L_2$ and $L_2 \leq L_1$, and $L_2$ is *stronger* than $L_1$, $L_1 < L_2$, if $L_1 \leq L_2$ but $L_2 \not\leq L_1$. Thus, $L_1 < L_2$ if everything that can be said in $L_1$ can also be said in $L_2$, but there is some $L_2$-sentence which is not equivalent to any sentence in $L_1$.
 
-How does one establish facts about expressive power? It seems as if in order to show $L_1 \leq L_2$ one has to go through all of the infinitely many sentences in $L_1$ and for each one find an equivalent in $L_2$. But in practice it suffices to show that the generalized quantifiers in $L_1$ are *definable* in $L_2$. If *Q* is of type ${\langle}1,2{\rangle}$, say, *Q* is *definable* in $L_2$ if there is an $L_2$-sentence $\p$ whose non-logical vocabulary consists exactly of one unary and one binary predicate symbol, such that for all models $\M = (M,A,R)$,
+How does one establish facts about expressive power? It seems as if in order to show $L_1 \leq L_2$ one has to go through all of the infinitely many sentences in $L_1$ and for each one find an equivalent in $L_2$. But in practice it suffices to show that the generalized quantifiers in $L_1$ are *definable* in $L_2$. If *Q* is of type ${\langle}1,2{\rangle}$, say, *Q* is *definable* in $L_2$ if there is an $L_2$-sentence $\psi$ whose non-logical vocabulary consists exactly of one unary and one binary predicate symbol, such that for all models $\mathcal{M} = (M,A,R)$,
 
-$$Q_M(A,R) \iff (M,A,R)\models\p$$
+$$Q_M(A,R) \iff (M,A,R)\models\psi$$
 
 Similarly for other types. For example, the quantifier *all* is definable in *FO*, since the following holds:
 
 $$\textit{all}_M(A,B) \iff (M,A,B)\models \forall x(A(x) \rightarrow B(x))$$
 
-Likewise, $Q^R$ is definable in $\FO(\textit{most})$, since
+Likewise, $Q^R$ is definable in $\textit{FO}(\textit{most})$, since
 
 $$(Q^R)_M(A) \iff (M,A,B)\models \textit{most}\: x(x=x, A(x))$$
 
@@ -243,13 +243,13 @@ $$(Q^R)_M(A) \iff (M,A,B)\models \textit{most}\: x(x=x, A(x))$$
 
 **(16)**
 
-For any generalized quantifier *Q*, *Q* is definable in $\FO(Q{^{\text{rel}}})$.
+For any generalized quantifier *Q*, *Q* is definable in $\textit{FO}(Q{^{\text{rel}}})$.
 
 Such facts about definability can be easy or hard to establish,[^note-12] but they suffice to establish positive facts about expressivity, since we have:
 
 **Fact 4**
 
-$\FO(Q_1,\ldots,Q_n) \leq L$ if and only if each $Q_i$ is definable in *L*.
+$\textit{FO}(Q_1,\ldots,Q_n) \leq L$ if and only if each $Q_i$ is definable in *L*.
 
 On the other hand, to prove *inexpressibility*, i.e., that some sentence is *not* equivalent to any *L*-sentence, is harder. One way that sometimes works is to establish that $L_1$ has some property that $L_2$ lacks; then one might be able to conclude that $L_1 \not\leq L_2$. Some properties that are typical of *FO*, but fail for most stronger logics, are:
 
@@ -258,17 +258,17 @@ On the other hand, to prove *inexpressibility*, i.e., that some sentence is *not
 * The *compactness property*: If no model makes every element of the set of sentences *Φ* true, then there is a finite subset *Ψ* of *Φ* such that no model makes every sentence in *Ψ* true.
 * The *completeness property*: The set of valid sentences is recursively enumerable (i.e., can be generated by some formal system).
 
-For example, $\FO(Q_0)$ does not have the compactness property.[^note-13] This can be seen by looking at the set of sentences
+For example, $\textit{FO}(Q_0)$ does not have the compactness property.[^note-13] This can be seen by looking at the set of sentences
 
 $$\Phi \:=\: \{\neg Q_0x(x=x)\} \cup \{\theta_n: n=1,2,\ldots\}$$
 
-where $\theta_n$ is an *FO*-sentence saying that there are at least *n* elements in the universe. If you take any finite subset $\Phi'$ of *Φ*, and *M* is a universe whose cardinality is the largest *n* such that $\theta_n$ belongs to $\Phi'$, then all sentences in $\Phi'$ are true in *M*. But no universe can make all sentences in *Φ* true. And this shows that $Q_0$ is not definable in *FO*, i.e., that $\FO(Q_0) \not\leq \FO$, since otherwise we could replace *Φ* by an equivalent set of *FO*-sentences, but *FO* does have the compactness property, so that it impossible.
+where $\theta_n$ is an *FO*-sentence saying that there are at least *n* elements in the universe. If you take any finite subset $\Phi'$ of *Φ*, and *M* is a universe whose cardinality is the largest *n* such that $\theta_n$ belongs to $\Phi'$, then all sentences in $\Phi'$ are true in *M*. But no universe can make all sentences in *Φ* true. And this shows that $Q_0$ is not definable in *FO*, i.e., that $\textit{FO}(Q_0) \not\leq \textit{FO}$, since otherwise we could replace *Φ* by an equivalent set of *FO*-sentences, but *FO* does have the compactness property, so that it impossible.
 
-However, this way of proving inexpressibility only works for logics with properties like those above. Moreover, they only work if infinite universes are allowed, but interesting inexpressibility facts hold also for finite models, for example, the fact that $Q^R$ and $Q_{\text{even}}$ are not definable in *FO*, or that *most* = $(Q^R){^{\text{rel}}}$ is not definable in $\FO(Q^R)$. Logicians have developed much more direct and efficient methods of showing undefinability results that work also for finite models.[^note-14]
+However, this way of proving inexpressibility only works for logics with properties like those above. Moreover, they only work if infinite universes are allowed, but interesting inexpressibility facts hold also for finite models, for example, the fact that $Q^R$ and $Q_{\text{even}}$ are not definable in *FO*, or that *most* = $(Q^R){^{\text{rel}}}$ is not definable in $\textit{FO}(Q^R)$. Logicians have developed much more direct and efficient methods of showing undefinability results that work also for finite models.[^note-14]
 
-The above properties in fact *characterize* *FO*, in the sense that no proper extension of *FO* can have (certain combinations of) them. This is the content of a celebrated theorem about model-theoretic logics, Lindström’s Theorem, a version of which is given below. For an accessible proof see, for example, Ebbinghaus, Flum, and Thomas (1994). We say that a logic $L = \FO(Q_1,\ldots,Q_n)$ *relativizes* if the “converse” of (16) holds for each $Q_i$, i.e., if each $(Q_i){^{\text{rel}}}$ is definable in *L*.
+The above properties in fact *characterize* *FO*, in the sense that no proper extension of *FO* can have (certain combinations of) them. This is the content of a celebrated theorem about model-theoretic logics, Lindström’s Theorem, a version of which is given below. For an accessible proof see, for example, Ebbinghaus, Flum, and Thomas (1994). We say that a logic $L = \textit{FO}(Q_1,\ldots,Q_n)$ *relativizes* if the “converse” of (16) holds for each $Q_i$, i.e., if each $(Q_i){^{\text{rel}}}$ is definable in *L*.
 
-**Theorem 5 (Lindström)** If *L* is compact and has the Löwenheim property, then $L \equiv \FO$. Also, provided *L* relativizes, if *L* is complete and has the Löwenheim property, or if *L* has both the Löwenheim and the Tarski properties, then $L \equiv \FO$.
+**Theorem 5 (Lindström)** If *L* is compact and has the Löwenheim property, then $L \equiv \textit{FO}$. Also, provided *L* relativizes, if *L* is complete and has the Löwenheim property, or if *L* has both the Löwenheim and the Tarski properties, then $L \equiv \textit{FO}$.
 
 ## 9. Generalized Quantifiers and Computation
 
@@ -280,11 +280,11 @@ A *finite automaton* has a finite number of *states*, including a start state an
 
 A slightly more complex automaton, the *pushdown* automaton, has rudimentary memory resources in the form a of stack of symbols that can be pushed or popped from the top, enabling it to keep track to some extent of what went on at earlier steps. Another result by van Benthem is that the type ${\langle}1{\rangle}$ quantifiers accepted by pushdown automata are precisely those for which the corresponding binary relation between numbers is definable (with first-order means) in *additive arithmetic*, i.e., in the model $(N,+)$, where $N = \{0,1,2,\ldots\}$. An example is $Q^R$ (or its relativization *most*): we have $Q^R(m,n) \Leftrightarrow m < n$, and the right hand side is definable in $(N,+)$ by $\exists x (x \neq 0 \wedge m + x = n)$.[^note-18]
 
-Thus, an algorithmic characterization is matched with a logical one. This is one prominent direction in the study of algorithmic complexity. Consider now the most general abstract automata or computational devices, i.e., *Turing machines*. One (of many) interesting complexity classes is PTIME: a problem, identified with its corresponding set of words, is PTIME if there is a polynomial $p(x)$ and a Turing machine accepting *W* such that whenever $w \in W$ has length *n*, the accepting computation takes at most $p(n)$ steps. PTIME problems are usually considered “tractable”, whereas more complex problems are “intractable”, such as EXPTIME ones, where the number of steps required may grow exponentially. An early result by Immerman and Vardi is that the PTIME sets of (words coding) finite models are precisely those describable by single sentences in $\FO(\LFP)$, which is *FO* logic with an added mechanism for forming *least fixed-points*.[^note-19] Here we need to represent not just monadic models but arbitrary ones. For example, a binary relation on the universe $\{1,\ldots,m\}$ can be represented by a word $w_{11}\cdots w_{1m}\# \ldots \#w_{m1}\cdots w_{mm}$, where the relation holds of $(i,j)$ iff $w_{ij} = 1$. But this time the order does seem to matter, and in fact the Immerman and Vardi result just mentioned only holds for models with a given linear order and a binary predicate symbol standing for that order.
+Thus, an algorithmic characterization is matched with a logical one. This is one prominent direction in the study of algorithmic complexity. Consider now the most general abstract automata or computational devices, i.e., *Turing machines*. One (of many) interesting complexity classes is PTIME: a problem, identified with its corresponding set of words, is PTIME if there is a polynomial $p(x)$ and a Turing machine accepting *W* such that whenever $w \in W$ has length *n*, the accepting computation takes at most $p(n)$ steps. PTIME problems are usually considered “tractable”, whereas more complex problems are “intractable”, such as EXPTIME ones, where the number of steps required may grow exponentially. An early result by Immerman and Vardi is that the PTIME sets of (words coding) finite models are precisely those describable by single sentences in $\textit{FO}(\textit{LFP})$, which is *FO* logic with an added mechanism for forming *least fixed-points*.[^note-19] Here we need to represent not just monadic models but arbitrary ones. For example, a binary relation on the universe $\{1,\ldots,m\}$ can be represented by a word $w_{11}\cdots w_{1m}\# \ldots \#w_{m1}\cdots w_{mm}$, where the relation holds of $(i,j)$ iff $w_{ij} = 1$. But this time the order does seem to matter, and in fact the Immerman and Vardi result just mentioned only holds for models with a given linear order and a binary predicate symbol standing for that order.
 
-Logics like $\FO(\LFP)$ can be recast as logics of the form $\FO(Q_1,Q_2,\ldots)$. Here infinitely many quantifiers may be required, but in some cases a single one suffices. As to $\FO(\LFP)$, it suffices to add all the resumptions (see the end of section 5 above) of a single quantifier. More generally, let $\FO^*(Q_1,Q_2,\ldots)$ be like $\FO(Q_1,Q_2,\ldots)$ but with mechanisms for making relativizations (section 7) and for resuming each $Q_i$ to *k*-tuples for each *k*. Then there is a single quantifier *Q* such that $\FO(\LFP) = \FO^*(Q)$.
+Logics like $\textit{FO}(\textit{LFP})$ can be recast as logics of the form $\textit{FO}(Q_1,Q_2,\ldots)$. Here infinitely many quantifiers may be required, but in some cases a single one suffices. As to $\textit{FO}(\textit{LFP})$, it suffices to add all the resumptions (see the end of section 5 above) of a single quantifier. More generally, let $\textit{FO}^*(Q_1,Q_2,\ldots)$ be like $\textit{FO}(Q_1,Q_2,\ldots)$ but with mechanisms for making relativizations (section 7) and for resuming each $Q_i$ to *k*-tuples for each *k*. Then there is a single quantifier *Q* such that $\textit{FO}(\textit{LFP}) = \textit{FO}^*(Q)$.
 
-So generalized quantifiers remain a simple and versatile way of adding expressive power to *FO*. One natural question was if the logical characterization of PTIME mentioned above could be improved using generalized quantifiers, in particular if one could remove the restriction to ordered structures in this way. The answer, however, turned out to be negative, since Hella (1989)[^hella-1989] proved that the PTIME computable properties of arbitrary finite structures cannot be characterized by adding a finite number of generalized quantifiers to *FO*, or even to $\FO(\LFP)$. The question of whether PTIME can be characterized by a logic of the form $\FO^*(Q)$ remains open, however (indeed, solving it would be a major breakthrough in complexity theory).
+So generalized quantifiers remain a simple and versatile way of adding expressive power to *FO*. One natural question was if the logical characterization of PTIME mentioned above could be improved using generalized quantifiers, in particular if one could remove the restriction to ordered structures in this way. The answer, however, turned out to be negative, since Hella (1989)[^hella-1989] proved that the PTIME computable properties of arbitrary finite structures cannot be characterized by adding a finite number of generalized quantifiers to *FO*, or even to $\textit{FO}(\textit{LFP})$. The question of whether PTIME can be characterized by a logic of the form $\textit{FO}^*(Q)$ remains open, however (indeed, solving it would be a major breakthrough in complexity theory).
 
 ## 10. Generalized Quantifiers and Natural Language
 
@@ -485,11 +485,11 @@ However, just as the non-Isom quantifier *three*$^{\textit{student}}$ results by
 
 Given that John denotes an individual *j*, the determiner John’s can be defined, for all *M* and all $A,B\subseteq M$, by[^note-29]
 
-$$ \texttt{John’s}_M(A,B) \iff \emp\neq A\cap R_j\subseteq B $$
+$$ \texttt{John’s}_M(A,B) \iff \emptyset\neq A\cap R_j\subseteq B $$
 
 where $R_j = \{b\in M\!: R(j,b)\}$ and *R* is some “possessor” relation; it is well-known that this relation varies a lot with the circumstances—one could be talking about the books that John owns, or has written, or borrowed, or bought as a present to Mary, etc. Suppose *R* is ownership. Then (29) says that John owns at least one book, and that all of the books he owns were stolen. Now consider the more general “quantifier” defined, for $a\in M$, $R\subseteq M^2$, and $A,B\subseteq M$, by
 
-$$\mathbf{P}_M(a,R,A,B) \iff \emp\neq A \cap R_a \subseteq B$$
+$$\mathbf{P}_M(a,R,A,B) \iff \emptyset\neq A \cap R_a \subseteq B$$
 
 We could say that this is a generalized quantifier of type ${\langle}0,2,1,1{\rangle}$, letting 0 stand for individuals. $\mathbf{P}$ is Isom (extending definition \\eqref{ex-isom} in the obvious way to quantifiers of this type), and John’s results by freezing the first two arguments to suitable values.
 
@@ -549,7 +549,7 @@ Adverbs like usually, seldom, always, never can be taken to denote generalized q
 
 $$Res^2(\textit{most})(R,S) \iff |R\cap S| > |R-S|$$
 
-So in (38b), $R(a,b)$ iff $a \in \textit{person}$ and $b \in \textit{fireman}$ and $a\: \textit{rescued } b$, and $S(a,b)$ iff *a* *is grateful to* *b*. It can be shown that for many quantifiers, in particular *most*, $Res^n(Q)$ is not definable in $\FO(Q)$. In fact, $Res^2(\textit{most})$ is not definable from any finite number of monadic quantifiers, so it is an example of an irreducibly polyadic quantifier.[^note-33]
+So in (38b), $R(a,b)$ iff $a \in \textit{person}$ and $b \in \textit{fireman}$ and $a\: \textit{rescued } b$, and $S(a,b)$ iff *a* *is grateful to* *b*. It can be shown that for many quantifiers, in particular *most*, $Res^n(Q)$ is not definable in $\textit{FO}(Q)$. In fact, $Res^2(\textit{most})$ is not definable from any finite number of monadic quantifiers, so it is an example of an irreducibly polyadic quantifier.[^note-33]
 
 Next:
 
@@ -563,7 +563,7 @@ Most of the parliament members refer to each other indirectly.
 
 Here (39a) can have the truth conditions
 
-$$\exists X \subseteq \textit{Boston pitcher} [|X| = 5 \amp \textit{RECIP}(X, \textit{sat alongside})]$$
+$$\exists X \subseteq \textit{Boston pitcher} [|X| = 5 \mathbin{\&} \textit{RECIP}(X, \textit{sat alongside})]$$
 
 where *RECIP* is the type ${\langle}1,2{\rangle}$ quantifier defined in \\eqref{ex-qlist4}. That is, there is a set of five Boston pitchers such that if you take any two of those, either they sit next to each other, or there is one pitcher, or two, or at most three (all in the chosen set), between them. Similarly for (39b). This is just one of several constructions of polyadic quantifiers that occur in reciprocal sentences.[^note-34]
 
@@ -581,7 +581,7 @@ Most boys in your class and most girls in my class have all dated each other.
 
 where the intended reading is that there is a subset *X* of *A* containing most of the elements of *A*, and a similarly large subset *Y* of *B*, such that each pair $(a,b)$ where $a \in X$ and $b \in Y$ belongs to the relation *R*. More generally, we have a polyadic quantifier of type ${\langle}1,1,2{\rangle}$ defined for any $Q_1,Q_2$ of type ${\langle}1,1{\rangle}$ by
 
-$$\begin{align} \tag{42}\label{ex-br} &Br(Q_1,Q_2)(A,B,R) \iff\\ \exists X\subseteq A \: \exists Y&\subseteq B \, [Q_1(A,X) \amp Q_2(B,Y) \amp X\times Y \subseteq R] \end{align}$$
+$$\begin{align} \tag{42}\label{ex-br} &Br(Q_1,Q_2)(A,B,R) \iff\\ \exists X\subseteq A \: \exists Y&\subseteq B \, [Q_1(A,X) \mathbin{\&} Q_2(B,Y) \mathbin{\&} X\times Y \subseteq R] \end{align}$$
 
 Quite plausibly, this gives a reading of (40). Note that *x* and *y* here are *independent* of each other. If one instead would use any one of the linear sentences
 
@@ -589,7 +589,7 @@ $$\begin{align} &\textit{most}\: x(A(x),\textit{most}\: y(B(y),R(x,y)))\\ &\text
 
 then either *y* depends on *x* or vice versa. The two-dimensional syntax in (41) reflects this semantic independence.[^note-35]
 
-It can be shown that $Br(\textit{most},\textit{most})$ is not expressible in $\FO(\textit{most})$ alone; indeed not with any finite number of monadic quantifiers (for a proof, see Hella, Väänänen, and Westerståhl (1997)). On the other hand, branching quantifiers are obtained with a “lifting” operation applied to monadic quantifiers, and similarly for resumption. Indeed, although natural language exhibits numerous polyadic quantifiers well beyond the Frege boundary, one might still make a case for the claim that these are all obtained *from* monadic quantifiers in systematic ways.
+It can be shown that $Br(\textit{most},\textit{most})$ is not expressible in $\textit{FO}(\textit{most})$ alone; indeed not with any finite number of monadic quantifiers (for a proof, see Hella, Väänänen, and Westerståhl (1997)). On the other hand, branching quantifiers are obtained with a “lifting” operation applied to monadic quantifiers, and similarly for resumption. Indeed, although natural language exhibits numerous polyadic quantifiers well beyond the Frege boundary, one might still make a case for the claim that these are all obtained *from* monadic quantifiers in systematic ways.
 
 ## 17. GQ Theory and Linguistics
 
@@ -677,7 +677,7 @@ These are just glimpses of ongoing research. The investigation of how speakers p
 
 [^note-9]: These are the modern variants. Aristotle considered all with existential import, i.e.,
 
-$$(\textit{all}_{\,\text{ei}})_M(A,B) \iff \emp\neq A \subseteq B$$
+$$(\textit{all}_{\,\text{ei}})_M(A,B) \iff \emptyset\neq A \subseteq B$$
 
 and similarly for not all, which he took to be the negation of $\textit{all}_{\,\text{ei}}$.
 
@@ -687,7 +687,7 @@ and similarly for not all, which he took to be the negation of $\textit{all}_{\,
 
 [^note-12]: Here is a fact which is non-trivial but still relatively easy to prove:
 
-$$\FO(\textit{MO}) \equiv \FO(Q_0,\textit{most})$$
+$$\textit{FO}(\textit{MO}) \equiv \textit{FO}(Q_0,\textit{most})$$
 
 See Peters and Westerståhl (2006) for proofs of this and similar facts.
 
@@ -703,19 +703,19 @@ See Peters and Westerståhl (2006) for proofs of this and similar facts.
 
 [^note-18]: Here 0 can be defined as the unique *y* in *N* such that $y + y = y$. For more results in this area, see M. Mostowski (1998)[^mostowski-1998] and Steinert-Threlkeld and Icard (2013).
 
-[^note-19]: This is one way of providing for *recursive definitions* in the logic. A simpler operator that one can add is the transitive closure operator. If *R* is a binary relation, the *transitive closure* of *R*, $\TC(R)$, is the smallest transitive relation containing *R*. It can also be defined as follows (cf. the definition of *RECIP* in the list (12)):
+[^note-19]: This is one way of providing for *recursive definitions* in the logic. A simpler operator that one can add is the transitive closure operator. If *R* is a binary relation, the *transitive closure* of *R*, $\textit{TC}(R)$, is the smallest transitive relation containing *R*. It can also be defined as follows (cf. the definition of *RECIP* in the list (12)):
 
-$$\begin{align} a\TC(R)b &\iff \\ &\exists n \geq 1\, \exists x_0,\ldots,x_{n} [x_0 = a \wedge x_{n} = b \wedge x_iRx_{i+1} \text{ for } i<n] \end{align}$$
+$$\begin{align} a\textit{TC}(R)b &\iff \\ &\exists n \geq 1\, \exists x_0,\ldots,x_{n} [x_0 = a \wedge x_{n} = b \wedge x_iRx_{i+1} \text{ for } i<n] \end{align}$$
 
-Note the quantification over *n*: $\TC(R)$ is not in general definable in *FO* from *R*. It can also be defined recursively:
+Note the quantification over *n*: $\textit{TC}(R)$ is not in general definable in *FO* from *R*. It can also be defined recursively:
 
-$$a\TC(R)b \iff aRb \vee \exists x [aRx \wedge x\TC(R)b]$$
+$$a\textit{TC}(R)b \iff aRb \vee \exists x [aRx \wedge x\textit{TC}(R)b]$$
 
-To be able to do this *inside* our logic we can add formulas of the form $\TC(x,y,\f)(u,v)$ whenever $\f$ is a formula, and the semantic rule that when $a,b \in M$, $\p(x,y,\zbar)$ has the free variables shown, and $\cbar$ corresponds to $\zbar$,
+To be able to do this *inside* our logic we can add formulas of the form $\textit{TC}(x,y,\varphi)(u,v)$ whenever $\varphi$ is a formula, and the semantic rule that when $a,b \in M$, $\psi(x,y,\bar{z})$ has the free variables shown, and $\bar{c}$ corresponds to $\bar{z}$,
 
-$$\M\models \TC(x,y,\p(x,y,\cbar))(a,b) \iff (a,b) \in \TC(\p(x,y,\cbar)^{\M,x,y})$$
+$$\mathcal{M}\models \textit{TC}(x,y,\psi(x,y,\bar{c}))(a,b) \iff (a,b) \in \textit{TC}(\psi(x,y,\bar{c})^{\mathcal{M},x,y})$$
 
-This gives us the logic $\FO(\TC)$; the LFP operator generalizes this to other forms of recursion. See Ebbinghaus and Flum (1995) for details about the definitions, and for results about these logics, including those mentioned in this and the next two paragraphs.
+This gives us the logic $\textit{FO}(\textit{TC})$; the LFP operator generalizes this to other forms of recursion. See Ebbinghaus and Flum (1995) for details about the definitions, and for results about these logics, including those mentioned in this and the next two paragraphs.
 
 [^note-20]: Thereby contradicting common claims that natural languages are too unsystematic and chaotic to allow for a mathematically precise treatment; cf., for example, Russell’s “Misleading Form Thesis”. See Montague (1974)[^montague-1974], in particular the papers “Universal grammar” and “The proper treatment of quantification in ordinary English”.
 
@@ -725,7 +725,7 @@ This gives us the logic $\FO(\TC)$; the LFP operator generalizes this to other f
 
 [^note-23]: (a) is practically immediate, and for (b) it is easy to verify that $Q{^{\text{rel}}}$ always satisfies Conserv and Ext when *Q* is of type ${\langle}1{\rangle}$. In the other direction, any Conserv and Ext $Q'$ has a type ${\langle}1{\rangle}$ “counterpart” *Q* defined by $Q_{M}(B) \Leftrightarrow Q'_{M}(M,B)$; then
 
-$$ \begin{align} Q{^{\text{rel}}}_{M}(A,B) & \iff Q_{A}(A\cap B) & \text{(by definition of }Q{^{\text{rel}}})\\ & \iff Q'_{A}(A,A\cap B) & \text{(by definition of } Q') \\ & \iff Q'_{M}(A,A\cap B) & \text{(by E}\textsc{XT})\\ &\iff Q'_{M}(A,B) & \text{(by C}\textsc{ONSERV}), \end{align} $$
+$$ \begin{align} Q{^{\text{rel}}}_{M}(A,B) & \iff Q_{A}(A\cap B) & \text{(by definition of }Q{^{\text{rel}}})\\ & \iff Q'_{A}(A,A\cap B) & \text{(by definition of } Q') \\ & \iff Q'_{M}(A,A\cap B) & \text{(by E}\scriptsize{\text{XT}})\\ &\iff Q'_{M}(A,B) & \text{(by C}\scriptsize{\text{ONSERV}}), \end{align} $$
 
 so $Q' = Q{^{\text{rel}}}$.
 
@@ -759,7 +759,7 @@ The antecedent doesn’t say that all of his dogs escape, only that some of them
 
 Note that the construction in (42) only makes good sense when $Q_1$ and $Q_2$ are *right monotone increasing*, i.e., $Q_i(A,B)$ and $B\subseteq B'$ entails that $Q_(A,B')$, $i = 1,2$. Then
 
-$$Q_i(A,B) \iff \exists X\, [Q_i(A,X) \amp X \subseteq B]$$
+$$Q_i(A,B) \iff \exists X\, [Q_i(A,X) \mathbin{\&} X \subseteq B]$$
 
 and one sees that (42) is a generalization of this. There has been some discussion about if and how (42) can be reformulated for other quantifiers; apart from Barwise (1979)[^barwise-1979], see Westerståhl (1987)[^westerståhl-1987] and Sher (1997)[^sher-1997].
 

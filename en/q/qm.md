@@ -28,72 +28,72 @@ How much of this kind of knowledge is needed to approach the philosophical probl
 
 ### 2.1 Vectors and vector spaces
 
-A **vector** $A$, written ‘$\ket{A}$’, is a mathematical object characterized by a length, $|A|$, and a direction. A normalized vector is a vector of length 1; i.e., $|A| = 1$. Vectors can be added together, multiplied by constants (including complex numbers), and multiplied together. Vector addition maps any pair of vectors onto another vector, specifically, the one you get by moving the second vector so that its tail coincides with the tip of the first, without altering the length or direction of either, and then joining the tail of the first to the tip of the second. This addition rule is known as the parallelogram law. So, for example, adding vectors $\ket{A}$ and $\ket{B}$ yields vector $\ket{C} (= \ket{A} + \ket{B})$ as in Figure 1:
+A **vector** $A$, written ‘${\lvert A \rangle}$’, is a mathematical object characterized by a length, $|A|$, and a direction. A normalized vector is a vector of length 1; i.e., $|A| = 1$. Vectors can be added together, multiplied by constants (including complex numbers), and multiplied together. Vector addition maps any pair of vectors onto another vector, specifically, the one you get by moving the second vector so that its tail coincides with the tip of the first, without altering the length or direction of either, and then joining the tail of the first to the tip of the second. This addition rule is known as the parallelogram law. So, for example, adding vectors ${\lvert A \rangle}$ and ${\lvert B \rangle}$ yields vector ${\lvert C \rangle} (= {\lvert A \rangle} + {\lvert B \rangle})$ as in Figure 1:
 
 ![vector addition](../assets/qm/figure1.gif)
 
 *Figure 1*. Vector Addition
 
-Multiplying a vector $\ket{A}$ by $n$, where $n$ is a constant, gives a vector which is the same direction as $\ket{A}$ but whose length is $n$ times $\ket{A}$’s length.
+Multiplying a vector ${\lvert A \rangle}$ by $n$, where $n$ is a constant, gives a vector which is the same direction as ${\lvert A \rangle}$ but whose length is $n$ times ${\lvert A \rangle}$’s length.
 
-In a real vector space, the (inner or dot) product of a pair of vectors $\ket{A}$ and $\ket{B}$, written ‘$\braket{A}{B}$’ is a scalar equal to the product of their lengths (or ‘norms’) times the cosine of the angle, *θ*, between them:
+In a real vector space, the (inner or dot) product of a pair of vectors ${\lvert A \rangle}$ and ${\lvert B \rangle}$, written ‘${\langle A \mid B \rangle}$’ is a scalar equal to the product of their lengths (or ‘norms’) times the cosine of the angle, *θ*, between them:
 
-$$ \braket{A}{B} = |A| |B| \cos \theta $$
+$$ {\langle A \mid B \rangle} = |A| |B| \cos \theta $$
 
-Let $\ket{A_1}$ and $\ket{A_2}$ be vectors of length 1 (“unit vectors”) such that $\braket{A_1}{A_2} = 0$. (So the angle between these two unit vectors must be 90 degrees.) Then we can represent any two-dimensional vector $\ket{B}$ in terms of our unit vectors as follows:
+Let ${\lvert A_1 \rangle}$ and ${\lvert A_2 \rangle}$ be vectors of length 1 (“unit vectors”) such that ${\langle A_1 \mid A_2 \rangle} = 0$. (So the angle between these two unit vectors must be 90 degrees.) Then we can represent any two-dimensional vector ${\lvert B \rangle}$ in terms of our unit vectors as follows:
 
-$$ \ket{B} = b_1 \ket{A_1} + b_2 \ket{A_2} $$
+$$ {\lvert B \rangle} = b_1 {\lvert A_1 \rangle} + b_2 {\lvert A_2 \rangle} $$
 
-For example, here is a graph which shows how $\ket{B}$ can be represented as the sum of the two unit vectors $\ket{A_1}$ and $\ket{A_2}$:
+For example, here is a graph which shows how ${\lvert B \rangle}$ can be represented as the sum of the two unit vectors ${\lvert A_1 \rangle}$ and ${\lvert A_2 \rangle}$:
 
 ![figure2](../assets/qm/figure2.gif)
 
-*Figure 2*. Representing $\ket{B}$ by Vector Addition of Unit Vectors
+*Figure 2*. Representing ${\lvert B \rangle}$ by Vector Addition of Unit Vectors
 
-Now the definition of the inner product $\braket{A}{B}$ has to be modified to apply to complex spaces. Let $c^*$ be the complex conjugate of $c$. (When $c$ is a complex number of the form $a \pm bi$, then the complex conjugate $c^*$ of $c$ is defined as follows:
+Now the definition of the inner product ${\langle A \mid B \rangle}$ has to be modified to apply to complex spaces. Let $c^*$ be the complex conjugate of $c$. (When $c$ is a complex number of the form $a \pm bi$, then the complex conjugate $c^*$ of $c$ is defined as follows:
 
 $$ [a+bi]^* = a-bi \\ [a-bi]^* = a+bi $$
 
-So, for all complex numbers $c$, $[c^*]^* = c$, but $c^* = c$ just in case $c$ is real.) Now definition of the inner product of $\ket{A}$ and $\ket{B}$ for complex spaces can be given in terms of the conjugates of complex coefficients as follows. Where $\ket{A_1}$ and $\ket{A_2}$ are the unit vectors described earlier, $\ket{A} = a_1 \ket{A_1} + a_2 \ket{A_2}$ and $\ket{B} = b_1 \ket{A_1} + b_2 \ket{A_2}$, then
+So, for all complex numbers $c$, $[c^*]^* = c$, but $c^* = c$ just in case $c$ is real.) Now definition of the inner product of ${\lvert A \rangle}$ and ${\lvert B \rangle}$ for complex spaces can be given in terms of the conjugates of complex coefficients as follows. Where ${\lvert A_1 \rangle}$ and ${\lvert A_2 \rangle}$ are the unit vectors described earlier, ${\lvert A \rangle} = a_1 {\lvert A_1 \rangle} + a_2 {\lvert A_2 \rangle}$ and ${\lvert B \rangle} = b_1 {\lvert A_1 \rangle} + b_2 {\lvert A_2 \rangle}$, then
 
-$$ \braket{A}{B} = (a_1^*)(b_1) + (a_2^*)(b_2) $$
+$$ {\langle A \mid B \rangle} = (a_1^*)(b_1) + (a_2^*)(b_2) $$
 
-The most general and abstract notion of an inner product, of which we’ve now defined two special cases, is as follows. $\braket{A}{B}$ is an inner product on a vector space $V$ just in case
+The most general and abstract notion of an inner product, of which we’ve now defined two special cases, is as follows. ${\langle A \mid B \rangle}$ is an inner product on a vector space $V$ just in case
 
-1. $\braket{A}{A} = |A|^2$, and $\braket{A}{A}=0$ if and only if $A=0$
-2. $\braket{B}{A} = \braket{A}{B}^*$
-3. $\braket{B}{A+C}=\braket{B}{A} + \braket{B}{C}$.
+1. ${\langle A \mid A \rangle} = |A|^2$, and ${\langle A \mid A \rangle}=0$ if and only if $A=0$
+2. ${\langle B \mid A \rangle} = {\langle A \mid B \rangle}^*$
+3. ${\langle B \mid A+C \rangle}={\langle B \mid A \rangle} + {\langle B \mid C \rangle}$.
 
 It follows from this that
 
-1. the length of $\ket{A}$ is the square root of inner product of $\ket{A}$ with itself, i.e., $$ |A| = \sqrt{\braket{A}{A}} $$
+1. the length of ${\lvert A \rangle}$ is the square root of inner product of ${\lvert A \rangle}$ with itself, i.e., $$ |A| = \sqrt{{\langle A \mid A \rangle}} $$
 
 and
 
-1. $\ket{A}$ and $\ket{B}$ are mutually perpendicular, or **orthogonal**, if, and only if, $\braket{A}{B} = 0$.
+1. ${\lvert A \rangle}$ and ${\lvert B \rangle}$ are mutually perpendicular, or **orthogonal**, if, and only if, ${\langle A \mid B \rangle} = 0$.
 
 A **vector space** is a set of vectors closed under addition, and multiplication by constants, **an inner product space** is a vector space on which the operation of vector multiplication has been defined, and the **dimension** of such a space is the maximum number of nonzero, mutually orthogonal vectors it contains.
 
-Any collection of $N$ mutually orthogonal vectors of length 1 in an $N$-dimensional vector space constitutes an **orthonormal basis** for that space. Let $\ket{A_1}, \ldots, \ket{A_N}$ be such a collection of unit vectors. Then every vector in the space can be expressed as a sum of the form:
+Any collection of $N$ mutually orthogonal vectors of length 1 in an $N$-dimensional vector space constitutes an **orthonormal basis** for that space. Let ${\lvert A_1 \rangle}, \ldots, {\lvert A_N \rangle}$ be such a collection of unit vectors. Then every vector in the space can be expressed as a sum of the form:
 
-$$ \ket{B} = b_1 \ket{A_1} + b_2 \ket{A_2} + \ldots + b_N \ket{A_N}, $$
+$$ {\lvert B \rangle} = b_1 {\lvert A_1 \rangle} + b_2 {\lvert A_2 \rangle} + \ldots + b_N {\lvert A_N \rangle}, $$
 
-where $b_i = \braket{B}{A_i}$. The $b_i$’s here are known as $B$’s **expansion coefficients** in the $A$-basis.[^note-5]
+where $b_i = {\langle B \mid A_i \rangle}$. The $b_i$’s here are known as $B$’s **expansion coefficients** in the $A$-basis.[^note-5]
 
 Notice that:
 
-1. for all vectors $A$, $B$, and $C$ in a given space, $$ \braket{A}{B+C} = \braket{A}{B} + \braket{A}{C} $$
-2. for any vectors $M$ and $Q$, expressed in terms of the $A$-basis, $$ \ket{M} + \ket{Q} = \sum_{i=1}^N (m_i + q_i) \ket{A_i}, $$ and $$ \braket{M}{Q} = \sum_{i=1}^N m_i^* q_i $$
+1. for all vectors $A$, $B$, and $C$ in a given space, $$ {\langle A \mid B+C \rangle} = {\langle A \mid B \rangle} + {\langle A \mid C \rangle} $$
+2. for any vectors $M$ and $Q$, expressed in terms of the $A$-basis, $$ {\lvert M \rangle} + {\lvert Q \rangle} = \sum_{i=1}^N (m_i + q_i) {\lvert A_i \rangle}, $$ and $$ {\langle M \mid Q \rangle} = \sum_{i=1}^N m_i^* q_i $$
 
 There is another way of writing vectors, namely by writing their expansion coefficients (relative to a given basis) in a column, like so:
 
-$$ \ket{Q} = \begin{bmatrix} q_1 \\ q_2 \end{bmatrix} $$
+$$ {\lvert Q \rangle} = \begin{bmatrix} q_1 \\ q_2 \end{bmatrix} $$
 
-where $q_i = \braket{Q}{A_i}$ and the $A_i$ are the chosen basis vectors.
+where $q_i = {\langle Q \mid A_i \rangle}$ and the $A_i$ are the chosen basis vectors.
 
 When we are dealing with vector spaces of infinite dimension, since we can’t write the whole column of expansion coefficients needed to pick out a vector since it would have to be infinitely long, so instead we write down the function (called the ‘wave function’ for $Q$, usually represented $\psi(i))$ which has those coefficients as values. We write down, that is, the function:
 
-$$ \psi(i) = q_i = \braket{Q}{A_i} $$
+$$ \psi(i) = q_i = {\langle Q \mid A_i \rangle} $$
 
 Given any vector in, and any basis for, a vector space, we can obtain the wave-function of the vector in that basis; and given a wave-function for a vector, in a particular basis, we can construct the vector whose wave-function it is. Since it turns out that most of the important operations on vectors correspond to simple algebraic operations on their wave-functions, this is the usual way to represent state-vectors.
 
@@ -101,7 +101,7 @@ When a pair of physical systems interact, they form a composite system, and, in 
 
 In a little more detail: if $\{v_{i}^A\}$ is an orthonormal basis for $H_A$ and $\{u_{j}^B\}$ is an orthonormal basis for $H_B$, then the set of pairs $(v_{i}^A, u_{j}^B)$ is taken to form an orthonormal basis for the tensor product space $H_A \otimes H_B$. The notation $v_i^A \otimes u_j^B$ is used for the pair $(v_{i}^A,u_{j}^B)$, and inner product on $H_A \otimes H_B$ is defined as:[^note-6]
 
-$$ \braket{v_i^A \otimes u_m^B}{v_j^A \otimes u_n^B} = \braket{v_i^A}{v_j^A} \braket{u_m^B}{u_n^B} $$
+$$ {\langle v_i^A \otimes u_m^B \mid v_j^A \otimes u_n^B \rangle} = {\langle v_i^A \mid v_j^A \rangle} {\langle u_m^B \mid u_n^B \rangle} $$
 
 It is a result of this construction that although every vector in $H_A \otimes H_B$ is a linear sum of vectors expressible in the form $v^A \otimes u^B$, not every vector in the space is itself expressible in that form, and it turns out that
 
@@ -112,20 +112,20 @@ It is a result of this construction that although every vector in $H_A \otimes H
 
 ### 2.2 Operators
 
-An **operator** $O$ is a mapping of a vector space onto itself; it takes any vector $\ket{B}$ in a space onto another vector $\ket{B'}$ also in the space; $O \ket{B} = \ket{B'}$. **Linear operators** are operators that have the following properties:
+An **operator** $O$ is a mapping of a vector space onto itself; it takes any vector ${\lvert B \rangle}$ in a space onto another vector ${\lvert B' \rangle}$ also in the space; $O {\lvert B \rangle} = {\lvert B' \rangle}$. **Linear operators** are operators that have the following properties:
 
-1. $O(\ket{A} + \ket{B}) = O \ket{A} + O \ket{B}$, and
-2. $O(c \ket{A}) = c(O \ket{A})$.
+1. $O({\lvert A \rangle} + {\lvert B \rangle}) = O {\lvert A \rangle} + O {\lvert B \rangle}$, and
+2. $O(c {\lvert A \rangle}) = c(O {\lvert A \rangle})$.
 
 Just as any vector in an $N$-dimensional space can be represented by a column of $N$ numbers, relative to a choice of basis for the space, any linear operator on the space can be represented in a column notation by $N^2$ numbers:
 
 $$O = \begin{bmatrix} O_{11} & O_{12} \\ O_{21} & O_{22} \end{bmatrix}$$
 
-where $O_{ij} = \braket{A_i}{O \mid A_j}$ and the $A_N$ are the basis vectors of the space. The effect of the linear operator $O$ on the vector $B$ is, then, given by
+where $O_{ij} = {\langle A_i \mid O \mid A_j \rangle}$ and the $A_N$ are the basis vectors of the space. The effect of the linear operator $O$ on the vector $B$ is, then, given by
 
-$$\begin{align} O \ket{B} &= \begin{bmatrix} O_{11} & O_{12} \\ O_{21} & O_{22} \end{bmatrix} \times \begin{bmatrix} b_1 \\ b_2 \end{bmatrix} \\ &= \begin{bmatrix} (O_{11}b_1 + O_{12}b_2) \\ (O_{21}b_1 + O_{22}b_2) \end{bmatrix} \\ &= (O_{11}b_1 + O_{12}b_2)|A_1\rangle + (O_{21}b_1 + O_{22}b_2|A_2\rangle \\ &=|B'\rangle \end{align}$$
+$$\begin{align} O {\lvert B \rangle} &= \begin{bmatrix} O_{11} & O_{12} \\ O_{21} & O_{22} \end{bmatrix} \times \begin{bmatrix} b_1 \\ b_2 \end{bmatrix} \\ &= \begin{bmatrix} (O_{11}b_1 + O_{12}b_2) \\ (O_{21}b_1 + O_{22}b_2) \end{bmatrix} \\ &= (O_{11}b_1 + O_{12}b_2)|A_1\rangle + (O_{21}b_1 + O_{22}b_2|A_2\rangle \\ &=|B'\rangle \end{align}$$
 
-Two more definitions before we can say what Hilbert spaces are, and then we can turn to quantum mechanics. $\ket{B}$ is an **eigenvector** of $O$ with eigenvalue $a$ if, and only if, $O \ket{B} = a \ket{B}$. Different operators can have different eigenvectors, but the eigenvector/operator relation depends only on the operator and vectors in question, and not on the particular basis in which they are expressed; the eigenvector/operator relation is, that is to say, invariant under change of basis. A **Hermitean operator** is an operator which has the property that there is an orthonormal basis consisting of its eigenvectors and those eigenvalues are all real.
+Two more definitions before we can say what Hilbert spaces are, and then we can turn to quantum mechanics. ${\lvert B \rangle}$ is an **eigenvector** of $O$ with eigenvalue $a$ if, and only if, $O {\lvert B \rangle} = a {\lvert B \rangle}$. Different operators can have different eigenvectors, but the eigenvector/operator relation depends only on the operator and vectors in question, and not on the particular basis in which they are expressed; the eigenvector/operator relation is, that is to say, invariant under change of basis. A **Hermitean operator** is an operator which has the property that there is an orthonormal basis consisting of its eigenvectors and those eigenvalues are all real.
 
 A **Hilbert space**, finally, is a vector space on which an inner product is defined, and which is complete, i.e., which is such that any Cauchy sequence of vectors in the space converges to a vector in the space. All finite-dimensional inner product spaces are complete, and I will restrict myself to these. The infinite case involves some complications that are not fruitfully entered into at this stage.
 
@@ -147,11 +147,11 @@ Four basic principles of quantum mechanics are:
 
 **(3.4)**
 
-**Dynamics.** a. *Contexts of type 1*: Given the state of a system at $t$ and the forces and constraints to which it is subject, there is an equation, ‘**Schrödinger’s equation**’, that gives the state at any other time $U \ket{v_t} \rightarrow \ket{v_{t'}}$.[^note-8] The important properties of $U$ for our purposes are that it is **deterministic**, which is to say that it takes the state of a system at one time into a unique state at any other, it is **unitary**, which means that it is an automorphism of the Hilbert space on which it acts (i.e., a mapping of that space onto itself that preserves the linear space structure and inner product), and it is **linear**, which is to say that if it takes a state $\ket{A}$ onto the state $\ket{A'}$, and it takes the state $\ket{B}$ onto the state $\ket{B'}$, then it takes any state of the form $\alpha \ket{A} + \beta \ket{B}$ onto the state $\alpha \ket{A'} + \beta \ket{B'}$.
+**Dynamics.** a. *Contexts of type 1*: Given the state of a system at $t$ and the forces and constraints to which it is subject, there is an equation, ‘**Schrödinger’s equation**’, that gives the state at any other time $U {\lvert v_t \rangle} \rightarrow {\lvert v_{t'} \rangle}$.[^note-8] The important properties of $U$ for our purposes are that it is **deterministic**, which is to say that it takes the state of a system at one time into a unique state at any other, it is **unitary**, which means that it is an automorphism of the Hilbert space on which it acts (i.e., a mapping of that space onto itself that preserves the linear space structure and inner product), and it is **linear**, which is to say that if it takes a state ${\lvert A \rangle}$ onto the state ${\lvert A' \rangle}$, and it takes the state ${\lvert B \rangle}$ onto the state ${\lvert B' \rangle}$, then it takes any state of the form $\alpha {\lvert A \rangle} + \beta {\lvert B \rangle}$ onto the state $\alpha {\lvert A' \rangle} + \beta {\lvert B' \rangle}$.
 
 **b.**
 
-*Contexts of type 2* (“Measurement Contexts”):[^note-9] Carrying out a “measurement” of an observable $B$ on a system in a state $\ket{A}$ has the effect of collapsing the system into a $B$-eigenstate corresponding to the eigenvalue observed. This is known as the **Collapse Postulate**. Which *particular* $B$-eigenstate it collapses into is a matter of probability, and the probabilities are given by a rule known as **Born’s Rule**: $$ \Pr(b_i) = |\braket{A}{B=b_i}|^2 $$
+*Contexts of type 2* (“Measurement Contexts”):[^note-9] Carrying out a “measurement” of an observable $B$ on a system in a state ${\lvert A \rangle}$ has the effect of collapsing the system into a $B$-eigenstate corresponding to the eigenvalue observed. This is known as the **Collapse Postulate**. Which *particular* $B$-eigenstate it collapses into is a matter of probability, and the probabilities are given by a rule known as **Born’s Rule**: $$ \Pr(b_i) = |{\langle A \mid B=b_i \rangle}|^2 $$
 
 There are two important points to note about these two kinds of contexts:
 
@@ -190,9 +190,9 @@ These are all straightforward consequences of taking vectors and operators in Hi
 
 Anyone trying to come to an understanding about what quantum mechanics says about the world has to grapple with one remaining fact. This problem is not an issue with Hilbert spaces, but of the dynamics – the rules that describe the trajectories that systems follow through the space. From a physical point of view, it is far more worrisome than anything discussed to this point. It not only presents difficulties to someone trying to provide an *interpretation* of the theory, but also seems to point to a logical inconsistency in the theory’s foundations.
 
-Suppose that we have a system $S$ and a device $S^*$ which measures an observable $A$ on $S$ with values $\{a_1, a_2, a_3, ...\}$. Then there is some state of $S^*$ (the ‘ground state’), and some observable $B$ with values $\{b_1, b_2, b_3, ...\}$ pertaining to $S^*$ (its ‘pointer observable’, so called because it is whatever plays the role of the pointer on a dial on the front of a schematic measuring instrument in registering the result of the experiment), which are such that, if $S^*$ is started in its ground state and interacts in an appropriate way with $S$, and if the value of $A$ immediately before the interaction is $a_1$, then $B$’s value immediately thereafter is $b_1$. If, however, $A$’s value immediately before the interaction is $a_2$, then $B$’s value afterwards is $b_2$; if the value of $A$ immediately before the interaction is $a_3$, then $B$’s value immediately after is $b_3$, and so on. That is just what it *means* to say that $S^*$ measures $A$. So, if we represent the joint, partial state of $S$ and $S^*$ (just the part of it which specifies the value of [$A$ on $S$ & $B$ on $S^*$], the observable whose values correspond to joint assignments of values to the measured observable on $S$ and the pointer observable on $S^*$) by the vector $\ket{A=a_i}_s \ket{B=b_i}_{s^*}$, and let “$\rightarrow$” stand in for the dynamical description of the interaction between the two, to say that $S^*$ is a measuring instrument for $A$ is to say that the dynamical laws entail that,
+Suppose that we have a system $S$ and a device $S^*$ which measures an observable $A$ on $S$ with values $\{a_1, a_2, a_3, ...\}$. Then there is some state of $S^*$ (the ‘ground state’), and some observable $B$ with values $\{b_1, b_2, b_3, ...\}$ pertaining to $S^*$ (its ‘pointer observable’, so called because it is whatever plays the role of the pointer on a dial on the front of a schematic measuring instrument in registering the result of the experiment), which are such that, if $S^*$ is started in its ground state and interacts in an appropriate way with $S$, and if the value of $A$ immediately before the interaction is $a_1$, then $B$’s value immediately thereafter is $b_1$. If, however, $A$’s value immediately before the interaction is $a_2$, then $B$’s value afterwards is $b_2$; if the value of $A$ immediately before the interaction is $a_3$, then $B$’s value immediately after is $b_3$, and so on. That is just what it *means* to say that $S^*$ measures $A$. So, if we represent the joint, partial state of $S$ and $S^*$ (just the part of it which specifies the value of [$A$ on $S$ & $B$ on $S^*$], the observable whose values correspond to joint assignments of values to the measured observable on $S$ and the pointer observable on $S^*$) by the vector ${\lvert A=a_i \rangle}_s {\lvert B=b_i \rangle}_{s^*}$, and let “$\rightarrow$” stand in for the dynamical description of the interaction between the two, to say that $S^*$ is a measuring instrument for $A$ is to say that the dynamical laws entail that,
 
-$$\begin{align} \ket{A=a_1}_s \ket{B=\text{ground state}}_{s^*} &\rightarrow \ket{A=a_1}_s \ket{B=b_1}_{s^*} \\ \ket{A=a_2}_s \ket{B=\text{ground state}}_{s^*} &\rightarrow \ket{A=a_2}_s \ket{B=b_2}_{s^*} \\ \ket{A=a_3}_s \ket{B=\text{ground state}}_{s^*} &\rightarrow \ket{A=a_3}_s \ket{B=b_3}_{s^*} \end{align}$$
+$$\begin{align} {\lvert A=a_1 \rangle}_s {\lvert B=\text{ground state} \rangle}_{s^*} &\rightarrow {\lvert A=a_1 \rangle}_s {\lvert B=b_1 \rangle}_{s^*} \\ {\lvert A=a_2 \rangle}_s {\lvert B=\text{ground state} \rangle}_{s^*} &\rightarrow {\lvert A=a_2 \rangle}_s {\lvert B=b_2 \rangle}_{s^*} \\ {\lvert A=a_3 \rangle}_s {\lvert B=\text{ground state} \rangle}_{s^*} &\rightarrow {\lvert A=a_3 \rangle}_s {\lvert B=b_3 \rangle}_{s^*} \end{align}$$
 
 and so on.[^note-12]
 
@@ -202,23 +202,23 @@ Now, it follows from (3.1), above, that there are states of $S$ (too many to cou
 
 Suppose, for example, that we start $S^*$ in its ground state, and $S$ in the state
 
-$$ \frac{1}{\sqrt{2}} \ket{A = a_1}_s + \frac{1}{\sqrt{2}} \ket{A=a_2}_s $$
+$$ \frac{1}{\sqrt{2}} {\lvert A = a_1 \rangle}_s + \frac{1}{\sqrt{2}} {\lvert A=a_2 \rangle}_s $$
 
 It is a consequence of the rules for obtaining the state-space of the composite system that the combined state of the pair is
 
-$$ \frac{1}{\sqrt{2}} \ket{A=a_1}_s \ket{B=\text{ground state}}_{s^*} + \frac{1}{\sqrt{2}} \ket{A = a_2}_s \ket{B = \text{ground state}}_{s^*} $$
+$$ \frac{1}{\sqrt{2}} {\lvert A=a_1 \rangle}_s {\lvert B=\text{ground state} \rangle}_{s^*} + \frac{1}{\sqrt{2}} {\lvert A = a_2 \rangle}_s {\lvert B = \text{ground state} \rangle}_{s^*} $$
 
 and it follows from the fact that $S^*$ is a measuring instrument for $A$, and the linearity of $U$ that their combined state *after* interaction, is
 
-$$ \frac{1}{\sqrt{2}} \ket{A=a_1}_s \ket{B=b_1}_{s^*} + \frac{1}{\sqrt{2}} \ket{A = a_2}_s \ket{B = b_2}_{s^*} $$
+$$ \frac{1}{\sqrt{2}} {\lvert A=a_1 \rangle}_s {\lvert B=b_1 \rangle}_{s^*} + \frac{1}{\sqrt{2}} {\lvert A = a_2 \rangle}_s {\lvert B = b_2 \rangle}_{s^*} $$
 
 This, however, is inconsistent with the dynamical rule for contexts of type 2, for the dynamical rule for contexts of type 2 (and if there are any such contexts, *this* is one) entails that the state of the pair after interaction is *either*
 
-$$ \ket{A=a_1}_s \ket{B=b_1}_{s^*} $$
+$$ {\lvert A=a_1 \rangle}_s {\lvert B=b_1 \rangle}_{s^*} $$
 
 or
 
-$$ \ket{A=a_2}_s \ket{B=b_2}_{s^*} $$
+$$ {\lvert A=a_2 \rangle}_s {\lvert B=b_2 \rangle}_{s^*} $$
 
 Indeed, it entails that there is a precise probability of $\frac{1}{2}$ that it will end up in the former, and a probability of $\frac{1}{2}$ that it will end up in the latter.
 
@@ -290,7 +290,7 @@ The last three decades have been a golden age for studying foundations of quantu
 
 [^note-6]: The reader can satisfy herself that since $(v_{i}^A, u_{j}^B)$ spans $H_A \otimes H_B$, the equation defines, by linearity, an inner product on the whole space, and also that, since $|v| = 0$ just in case $v$ is the zero vector, it follows that $v^A\otimes 0 = 0 = 0\otimes u^B$.
 
-[^note-7]: The correspondence isn’t unique; any vectors $\ket{A}$ and $@ \ket{A}$ where $@$ is any complex number of absolute value 1 correspond to the same state. There may be other redundancies; some interpretations, for instance, invoke what are called superselection rules that identify states represented by distinct normalized vectors. (i) is modified below, when mixed states are defined.
+[^note-7]: The correspondence isn’t unique; any vectors ${\lvert A \rangle}$ and $@ {\lvert A \rangle}$ where $@$ is any complex number of absolute value 1 correspond to the same state. There may be other redundancies; some interpretations, for instance, invoke what are called superselection rules that identify states represented by distinct normalized vectors. (i) is modified below, when mixed states are defined.
 
 [^note-8]: The equation is usually expressed in the form $i \frac{dv}{dt} = \mathbf{H}v$, where $v$ is the system’s state vector and $\mathbf{H}$ the operator representing its energy, but, again, the details aren’t immediately important.
 

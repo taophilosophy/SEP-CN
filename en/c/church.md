@@ -134,7 +134,7 @@ In Church’s philosophy of logic, the phenomenon of deductive reasoning is assu
 
 > plus whatever is required in object language or metalanguage for the adequacy, generality, and simplicity of the theory. (1962b [BE: 608])
 
-This attitude required Church to accept not only first order logic but also the logic of second and higher orders, so that he could study logic in all its generality. It was not enough to accept, for example, “$(x) F(x) \supset F(y)$”, because there are infinitely many sentences of this form requiring one to also accept “$(F)(y) \hdot (x) F(x) \supset F(y)$” “by generalization from infinitely many analytic sentences of the appropriate form” (1962b [BE: 608]). (Note Church’s notational convention that a dot placed before a connective or (as above) a quantifier brackets a proposition.)
+This attitude required Church to accept not only first order logic but also the logic of second and higher orders, so that he could study logic in all its generality. It was not enough to accept, for example, “$(x) F(x) \supset F(y)$”, because there are infinitely many sentences of this form requiring one to also accept “$(F)(y) \mathbin{\mathbf{.}} (x) F(x) \supset F(y)$” “by generalization from infinitely many analytic sentences of the appropriate form” (1962b [BE: 608]). (Note Church’s notational convention that a dot placed before a connective or (as above) a quantifier brackets a proposition.)
 
 Another consideration Church offered in favor of second order logic was the more pragmatic one that a greater understanding of mathematical theories could be obtained by comparing their formulations in first and second order languages (1956a: chapter V). (Discussion of this topic is beyond the scope of this entry; but see Myhill (1953)[^myhill-1953], Shapiro (1991, 2001)[^shapiro-1991][^shapiro-2001], Button and Walsh (2018) and the citations therein. See also the entries on [model theory](../m/model-theory.md), [second and higher order logic](../l/logic-higher-order.md), and [Skolem’s Paradox](../p/paradox-skolem.md).)
 
@@ -236,9 +236,9 @@ In sum:
 
 Church argues as follows: Let $O1,$ $O2,$ and $O3$ be independent observation sentences (no one of them entails any other), and suppose $S$ is any sentence whatsoever—it might be “The Nothing Nots”. Church shows that Ayer’s definition entails that either $S$ or its negation “It is not the case that the Nothing Nots”, is meaningful. For consider the disjunctive sentence
 
-$$ R: (\nsim O1 \cdot O2) \lor (O3 \cdot \nsim S) $$
+$$ R: (\mathord{\sim} O1 \cdot O2) \lor (O3 \cdot \mathord{\sim} S) $$
 
-$R$ together with $O1$ entails the observation sentence $O3$ and hence $R$ is directly verifiable. Also, $S$ and $R$ entail $O2$. This means that $S$ is indirectly verifiable, *unless* $R$ alone entails $O2$. But if $R$ alone entails $O2,$ then its right hand disjunct alone entails $O2,$ and hence $\nsim S$ is directly verifiable. So either $S$ or $\nsim S$ is meaningful and therefore many sentences that Ayer would reject as meaningless are meaningful according to his definitions.
+$R$ together with $O1$ entails the observation sentence $O3$ and hence $R$ is directly verifiable. Also, $S$ and $R$ entail $O2$. This means that $S$ is indirectly verifiable, *unless* $R$ alone entails $O2$. But if $R$ alone entails $O2,$ then its right hand disjunct alone entails $O2,$ and hence $\mathord{\sim} S$ is directly verifiable. So either $S$ or $\mathord{\sim} S$ is meaningful and therefore many sentences that Ayer would reject as meaningless are meaningful according to his definitions.
 
 It is worth mentioning that the foregoing argument may *seem* to depend crucially on a somewhat contested feature of classical propositional logic. The argument appeals to the principle that if $A \lor B$ logically entails $C$, then $B$ alone logically entails $C$. But this in turn rests on the principle that $B$ alone logically entails $A \lor B$, for any $A$, and this principle is rejected by so-called containment logics (for which see [§3.1 of the entry on connexive logic](../l/logic-connexive.md)). However, it is possible to revise Church’s argument so that it is compatible with containment-logical principles. So in fact Church’s argument is not in this way beholden to classical logic.
 
@@ -469,7 +469,7 @@ The *r*-type of $D$ is then $(i (i))/1$, for the purposes of the following.
 
 Church first shows how GP may be derived within STT using certain principles concerning $D$, the first of which is a principle of “univocacy”:
 
-$$\tag{*} D(v,F) \supset_{v F} \hdot D(v,G) \supset_{G} \hdot F(x) \equiv_{x} G(x).$$
+$$\tag{*} D(v,F) \supset_{v F} \mathbin{\mathbf{.}} D(v,G) \supset_{G} \mathbin{\mathbf{.}} F(x) \equiv_{x} G(x).$$
 
 (Note the following notational conventions. Firstly, a connective can take a variable as subscript: that variable becomes a universal quantifier whose scope is precisely that of the connective. Secondly, a dot placed before a connective brackets a proposition. The stars are also Church’s notation.) Church decides to avoid the stronger axiom asserting that $D$ is functional due to complications concerning identity in the ramified theory, but the effect is the same. The axiom \* guarantees a weaker form of functionality: It is a function from words as individuals to extensions of propositional functions, assuming the axiom of extensionality for such extensions. Next Church invokes an informally stated principle that he describes as “reasonable”:
 
@@ -479,29 +479,29 @@ Whenever an individual or a propositional function has been determined in some u
 
 On this basis, he says, the constant “het” may be introduced together with an axiom defining it implicitly:
 
-$$\tag*{***} \het(w) \equiv_{w} (\exists F) \hdot D(w, F) \cdot \nsim F(w).$$
+$$\tag*{***} \textrm{het}(w) \equiv_{w} (\exists F) \mathbin{\mathbf{.}} D(w, F) \cdot \mathord{\sim} F(w).$$
 
-(Note the difference between the dot placed before the connective and the conjunction sign itself.) By a simple deduction from the three starred principles and basic logic, Church derives both $\het(v)$ and $\nsim \het(v)$. Church’s deduction closely resembles one given by Copi (1971)[^copi-1971], who attributes it to Ramsey. (See [supplement F](church.supplementF.md).)
+(Note the difference between the dot placed before the connective and the conjunction sign itself.) By a simple deduction from the three starred principles and basic logic, Church derives both $\textrm{het}(v)$ and $\mathord{\sim} \textrm{het}(v)$. Church’s deduction closely resembles one given by Copi (1971)[^copi-1971], who attributes it to Ramsey. (See [supplement F](church.supplementF.md).)
 
 Church clearly thinks that the starred principles are “reasonable” and that the only problem is that they make use of an impredicative definition, namely, \*\*\*, and that when the starred principles are suitably ramified, the problem can be solved in the manner Russell (1908)[^russell-1908] foresaw and implemented, if imperfectly (PM). He remarks that
 
-$$\tag*{****} \het^{m+1} (w) \equiv_{w} (\exists F^{1/m}) \hdot D(w,F) \cdot \nsim F(w)$$
+$$\tag*{****} \textrm{het}^{m+1} (w) \equiv_{w} (\exists F^{1/m}) \mathbin{\mathbf{.}} D(w,F) \cdot \mathord{\sim} F(w)$$
 
 which replaces \*\*\*, when level indicators are supplied, defines an infinite list of het predicates, “het²”, “het³”, …, and the two other starred principles are also to be supplied with level indicators. Church now gives what appears to be a hastily composed list of inferences with annotations but no comment. However, Church in effect here proves the analogues of theorems (6) and (7) of (1976), with $D$ in place of Val. These are:
 
-$$\tag{\(6'\)} \left[D^{m +1} (v, G^{1/m+1}) \hdot G(x) \equiv_{x} \het^{m+1} (x)\right] \supset \nsim \het^{n+1} (v), \textrm{ if } m \ge n $$ $$ \tag{\(7'\)} \left[D^{m +1} (v, G^{1/m+1}) \hdot G(x) \equiv_{x} \het^{m+1} (x)\right] \supset \het^{n+1} (v), \textrm{ if } m \lt n. $$
+$$\tag{\(6'\)} \left[D^{m +1} (v, G^{1/m+1}) \mathbin{\mathbf{.}} G(x) \equiv_{x} \textrm{het}^{m+1} (x)\right] \supset \mathord{\sim} \textrm{het}^{n+1} (v), \textrm{ if } m \ge n $$ $$ \tag{\(7'\)} \left[D^{m +1} (v, G^{1/m+1}) \mathbin{\mathbf{.}} G(x) \equiv_{x} \textrm{het}^{m+1} (x)\right] \supset \textrm{het}^{n+1} (v), \textrm{ if } m \lt n. $$
 
 To derive these, Church assumes that:
 
-$$\tag{5} \het^{n+1} (v) \supset \het^{m+1} (v), \text{ if } m \ge n.$$
+$$\tag{5} \textrm{het}^{n+1} (v) \supset \textrm{het}^{m+1} (v), \text{ if } m \ge n.$$
 
 (5) is a theorem of (1976).
 
-Note that, as in the case of Val, the level $m+1$ of $D^{m+1}$ is determined entirely by the level of its second argument place. (5) is needed as a lemma in the proofs of ($6'$) and ($7'$). In (1995a) Church appeals to (5) without comment, perhaps assuming implicitly the $D$-analogue of axiom (4) of (1976) reflecting that the types of the semantical predicates are cumulative—as are the types of (1976) in general. It is also worth noting that in the background is an *r*-typed version of the principle \*\* asserting that at any level $m$ there is a word $v$ denoting a property having the same extension as $\het^m$. (Compare theorem (8) of (1976).)
+Note that, as in the case of Val, the level $m+1$ of $D^{m+1}$ is determined entirely by the level of its second argument place. (5) is needed as a lemma in the proofs of ($6'$) and ($7'$). In (1995a) Church appeals to (5) without comment, perhaps assuming implicitly the $D$-analogue of axiom (4) of (1976) reflecting that the types of the semantical predicates are cumulative—as are the types of (1976) in general. It is also worth noting that in the background is an *r*-typed version of the principle \*\* asserting that at any level $m$ there is a word $v$ denoting a property having the same extension as $\textrm{het}^m$. (Compare theorem (8) of (1976).)
 
-In this scheme, the question whether the word “heterological” is heterological becomes the question whether a word $v$ denoting that property, or rather a word with same extension, is heterological; and the answer is that it depends on the level of the property $\het^{m+1}$.
+In this scheme, the question whether the word “heterological” is heterological becomes the question whether a word $v$ denoting that property, or rather a word with same extension, is heterological; and the answer is that it depends on the level of the property $\textrm{het}^{m+1}$.
 
-At levels equal to or less than $m+1$, $\het(v)$ is false; that is, $v$ is autological. At levels greater than $m+1$, v is heterological; this, according to ($6'$) and ($7'$). There is, therefore, no *one* property of heterologicality such that it is possible to ask whether a word for it is heterological or not; and this blocks GP.
+At levels equal to or less than $m+1$, $\textrm{het}(v)$ is false; that is, $v$ is autological. At levels greater than $m+1$, v is heterological; this, according to ($6'$) and ($7'$). There is, therefore, no *one* property of heterologicality such that it is possible to ask whether a word for it is heterological or not; and this blocks GP.
 
 Church’s point of view is that the semantical primitives and principles, including \*\*, that were added to STT to obtain GP are all “reasonable”. The only thing missing is ramification. This is in essence why Church thought that RTT provides the framework for the solution to the semantical paradoxes. (For more details see [supplement F](church.supplementF.md).)
 
@@ -523,11 +523,11 @@ It follows that it is impossible for $a$ to know $k'$ at time $t$. A generalizat
 
 The generalization—which Church does not formulate and which was first formulated by Fitch (1963)[^fitch-1963]—has become known as “The Knowability Paradox” or “Fitch’s Paradox” and it has been the subject of a great deal of wide-ranging commentary collected in Salerno’s (2009)[^salerno-2009]. Fitch’s argument may be formulated as follows:
 
-1. Assume for *reductio* that $K(p \hdot \neg Kp)$.
-2. Then $Kp \hdot K\neg Kp$, assuming $K(q \hdot r)$ implies $Kq \hdot Kr$, for arbitrary $q$ and $r$.
+1. Assume for *reductio* that $K(p \mathbin{\mathbf{.}} \neg Kp)$.
+2. Then $Kp \mathbin{\mathbf{.}} K\neg Kp$, assuming $K(q \mathbin{\mathbf{.}} r)$ implies $Kq \mathbin{\mathbf{.}} Kr$, for arbitrary $q$ and $r$.
 3. $\neg Kp$, assuming $Kq$ implies $q$, for arbitrary $q$.
-4. Hence, $Kp \hdot \neg Kp$ by logic.
-5. Therefore, $K(p \hdot \neg Kp)$ cannot possibly be true, and therefore, $p \hdot \neg Kp$ is unknowable.
+4. Hence, $Kp \mathbin{\mathbf{.}} \neg Kp$ by logic.
+5. Therefore, $K(p \mathbin{\mathbf{.}} \neg Kp)$ cannot possibly be true, and therefore, $p \mathbin{\mathbf{.}} \neg Kp$ is unknowable.
 
 Fitch, in his (1963), does not state the argument 1—5, but instead notes that the proof of his generalized conclusion is “similar” to Church’s argument. Surprisingly, Church does not comment on the incompatibility of a Fitch-style generalization with the logical positivist doctrine that any meaningful and true proposition is in principle verifiable and hence knowable. The contemporary revival of Fitch’s argument, however, is almost entirely devoted to this issue and, more generally, to the consequences of Fitch’s argument for widely held views committed to the principle that there are no unknowable truths.
 

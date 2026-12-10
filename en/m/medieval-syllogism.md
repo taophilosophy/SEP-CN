@@ -523,7 +523,7 @@ This is not as crazy as it might first seem. Consider the following schema in qu
 
 **(6:3)**
 
-$\forall x (Bx \amp \Diamond(c = x) \supset Bc)$.
+$\forall x (Bx \mathbin{\&} \Diamond(c = x) \supset Bc)$.
 
 If (6:3) is an accurate interpretation of (6:2), then it seems true since $(\Diamond(t = t') \supset(t = t'))$ is true for identity statements in Kripke’s S5 if $t$ and $t'$ are rigid designators.
 

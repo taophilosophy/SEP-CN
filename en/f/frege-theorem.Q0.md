@@ -18,7 +18,7 @@ So, by the definition of Predecessor, we have to show that there is a concept $F
 
 1. $Fx$
 2. $\#[\lambda z \, \mathit{Precedes}^{+}(z,0)] = \#F$
-3. $0 = \#[\lambda u \, Fu\amp u\neq x]$
+3. $0 = \#[\lambda u \, Fu\mathbin{\&} u\neq x]$
 
 We can demonstrate that there is an $F$ and $x$ for which (1), (2) and (3) hold if we pick $F$ to be $[\lambda z \, \mathit{Precedes}^{+}(z,0)]$ and pick $x$ to be 0. We now establish (1), (2), and (3) for these choices.
 
@@ -36,19 +36,19 @@ which we know by the logic of identity.
 
 To show (3) holds, we need to show:
 
-$0 = [\lambda u \, [\lambda z \, \mathit{Precedes}^{+}(z,0)]u\amp u\neq 0]$
+$0 = [\lambda u \, [\lambda z \, \mathit{Precedes}^{+}(z,0)]u\mathbin{\&} u\neq 0]$
 
 But, by applying *λ*-Conversion, we have to show:
 
-(A)  $0 = \#[\lambda u \, \mathit{Precedes}^{+}(u,0)\amp u\neq 0]$
+(A)  $0 = \#[\lambda u \, \mathit{Precedes}^{+}(u,0)\mathbin{\&} u\neq 0]$
 
 To show (A), it suffices to show the following, in virtue of the Lemma Concerning Zero (in our subsection on The Concept *Natural Number* in §4):
 
-$\neg\exists x ([\lambda u \, \mathit{Precedes}^{+}(u,0) \amp u\neq 0]x)$
+$\neg\exists x ([\lambda u \, \mathit{Precedes}^{+}(u,0) \mathbin{\&} u\neq 0]x)$
 
 And by *λ*-Conversion, it suffices to show:
 
-(B)  $\neg\exists x (\mathit{Precedes}^{+}(x,0)\amp x\neq 0)$
+(B)  $\neg\exists x (\mathit{Precedes}^{+}(x,0)\mathbin{\&} x\neq 0)$
 
 We establish (B) as follows.
 

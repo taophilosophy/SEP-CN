@@ -22,15 +22,15 @@ For Bar-Hillel and Carnap, *the amount of semantic information encoded by a sent
 
 Where $s$ is a sentence and $W$ is the set of all possible worlds, content is defined as follows:
 
-$$\tCont(s) := \{x\in W : x\vdash \neg s\}$$
+$$\text{Cont}(s) := \{x\in W : x\vdash \neg s\}$$
 
 Given that the *intension* of a sentence $s$ is the set of all worlds in which the sentence if *true*, and that the content of a sentence is the set of all worlds in which $s$ is *false*, the intension and the content of a sentence $s$ form a partition on the set of all worlds $W$.
 
 Bar-Hillel and Carnap define two distinct methods for *quantitative* calculations of semantic information—a *content measure* (cont), and an *information measure* (inf). They start with an *a priori* probability measure of a sentence $s$, $p(s)$, which is gotten from an *a priori distribution*. The *a priori* distribution onto $W$ sums to 1, and we assume that all assignments are equiprobable, hence the *a priori* probability measure is the value of $p(s)$ that results from this distribution. In this case, *cont* and *inf* can be defined as follows:
 
-$$\begin{align} \tcont(s) &:= 1 - p(s)\\ \inf(s) &:= \log_2\frac{1}{1 - \tcont(s)} \end{align}$$
+$$\begin{align} \text{cont}(s) &:= 1 - p(s)\\ \inf(s) &:= \log_2\frac{1}{1 - \text{cont}(s)} \end{align}$$
 
-The two measures are required for technical reasons—in order to capture additivity on *content independence* and *inductive independence* respectively. Two sentences $s$ and $s'$ are content independent when they do not have any worlds in common. Two sentences $s$ and $s'$ are inductively independent when the conditional probability of each sentence given the other is identical to their initial unconditional probability. Additivity on inductive independence fails for cont, since it might be the case that $\tcont(s\wedge s') \neq \tcont(s) + \tcont(s')$ on account of $p(s)$ and $p(s')$ having worlds in common—that is, on account of them not being content independent in spite of their being inductively independent. For additivity to hold on cont, it is *content independence*, as opposed to inductive independence that is required. By contrast, additivity on inductive independence does not fail for inf. Bar-Hillel and Carnap’s proof is non-trivial (found on their 1952: 244–5).
+The two measures are required for technical reasons—in order to capture additivity on *content independence* and *inductive independence* respectively. Two sentences $s$ and $s'$ are content independent when they do not have any worlds in common. Two sentences $s$ and $s'$ are inductively independent when the conditional probability of each sentence given the other is identical to their initial unconditional probability. Additivity on inductive independence fails for cont, since it might be the case that $\text{cont}(s\wedge s') \neq \text{cont}(s) + \text{cont}(s')$ on account of $p(s)$ and $p(s')$ having worlds in common—that is, on account of them not being content independent in spite of their being inductively independent. For additivity to hold on cont, it is *content independence*, as opposed to inductive independence that is required. By contrast, additivity on inductive independence does not fail for inf. Bar-Hillel and Carnap’s proof is non-trivial (found on their 1952: 244–5).
 
 ### 1.1 Problems for the theory of semantic information
 
@@ -43,7 +43,7 @@ Thirdly and more generally, Bar-Hillel and Carnap’s theory of semantic informa
 
 BCP refers to the fact that Bar-Hillel and Carnap’s theory of semantic information assigns maximal information to contradictory sentences. Where $\perp$ is an arbitrary contradiction, given that $\perp$ will be false in all possible worlds, we have the following via (1), (2), and (3) respectively:
 
-$$\begin{align} \tCont(\perp) &= W\; (\text{i.e., maximal content})\\ \tcont(\perp) &= 1\\ \inf(\perp) &= \infty\end{align}$$
+$$\begin{align} \text{Cont}(\perp) &= W\; (\text{i.e., maximal content})\\ \text{cont}(\perp) &= 1\\ \inf(\perp) &= \infty\end{align}$$
 
 Bar-Hillel and Carnap (1952: 229)[^carnap-1952] responded to this situation as follows:
 
@@ -53,7 +53,7 @@ There are two dimensions to this response that have caused concern in philosophi
 
 SOD refers to the fact philosophical accounts of information are yet to give an account of the informativeness of logical truths and deductive inferences. Bar-Hillel and Carnap’s theory of semantic information assigns minimal information to logical truths (and valid deductive inferences can be transformed into logical truths by conjoining the premises into an antecedent of a conditional that takes the conclusion as its consequent). Where $\top$ is an arbitrary tautology, given that $\top$ will be false in all possible worlds, we have the following via (1), (2), and (3) respectively:
 
-$$\begin{align} \tCont(\top) &= \varnothing\\ \tcont(\top) &= 0\\ \inf(\top) &= 0\end{align}$$
+$$\begin{align} \text{Cont}(\top) &= \varnothing\\ \text{cont}(\top) &= 0\\ \inf(\top) &= 0\end{align}$$
 
 With respect to logically true sentences returning a minimal information value, Bar-Hillel and Carnap (1952: 223)[^carnap-1952] respond as follows:
 
@@ -146,23 +146,23 @@ The theory of information channels, *channel theory*, emerged from [situation se
 
 Situation theory focused on *constraints* early on, with constraints thought of most usefully as *conditionals*. Situation theory builds its semantic theory on an Austinian theory of truth—where an utterance $u_s$ of a declarative sentence $s$ is putting forward a claim that is about some type of situation $x$, such that $x$ is of some type *φ* (Barwise 1993: 4)[^barwise-1993]. Austin (1950)[^austin-1950] calls the type *φ* the descriptive content of $s,$ with *φ* specifying the type of situation (or event or thing etc.) in the world that is being described. He calls the situation $x$ itself the *demonstrative content of $s$*. In other words, *φ* describes the content of $s$, and $x$ is the content *demonstrated* by $s$—which is just to say that it is the part of the world about which the utterer of $u_s$ is speaking when they utter $s$.
 
-According to Barwise, for any conditional statement *if $s_1$ then $s_2$*, such that the descriptive content of $s_1$ is of type *φ*, and the descriptive content of $s_2$ is of type *ψ*, the descriptive content of *if $s_1$ then $s_2$* is the constraint $\phi\to\psi$. Constraints are connections between types. The *demonstrative content* of *if $s_1$ then $s_2$* will be a connection between the demonstrative contents of $s_1$ and $s_2$. Supposing that $x$ is the demonstrative content of *φ*, and $y$ is the demonstrative content of *ψ*, the demonstrative content of *if $s_1$ then $s_2$* will be a connection between $x$ and $y$, with this connection being an *information channel* $c$ between $x$ and $y$, written $x\cmapsto y$. As Barwise puts it succinctly:
+According to Barwise, for any conditional statement *if $s_1$ then $s_2$*, such that the descriptive content of $s_1$ is of type *φ*, and the descriptive content of $s_2$ is of type *ψ*, the descriptive content of *if $s_1$ then $s_2$* is the constraint $\phi\to\psi$. Constraints are connections between types. The *demonstrative content* of *if $s_1$ then $s_2$* will be a connection between the demonstrative contents of $s_1$ and $s_2$. Supposing that $x$ is the demonstrative content of *φ*, and $y$ is the demonstrative content of *ψ*, the demonstrative content of *if $s_1$ then $s_2$* will be a connection between $x$ and $y$, with this connection being an *information channel* $c$ between $x$ and $y$, written $x\mathbin{\overset{c}{\mapsto}} y$. As Barwise puts it succinctly:
 
 > By an *information channel*, let us mean one of these relations between situations, since it is these relations which allow information about one situation to be gleaned from another situation. (1993: 5)
 
 The proposal in sum is that when we express a constraint $\phi\to\psi$ by way of uttering *if $s_1$ then $s_2$*, we are making a claim to the effect that *there is an information channel supporting the constraint*. For an information channel to support a constraint, Barwise’ proposal is the following:
 
-$$\text{If }x\vDash\phi, \:x\cmapsto y,\text{ and } \phi\to\psi, \text{ then } y\vDash \psi$$
+$$\text{If }x\vDash\phi, \:x\mathbin{\overset{c}{\mapsto}} y,\text{ and } \phi\to\psi, \text{ then } y\vDash \psi$$
 
 (11) states that if information of type *φ* is true at the situation $x$, and there is an information channel $c$ from the situation $x$ to the situation $y$, and there is a constraint from information of type *φ* to information of type *ψ*, then information of type *ψ* is true at the situation $y$.
 
-Barwise refines the notion of a situation to that of “site”—a structured object that contains information. We now have sites $x,$ $y,$ $z,$… and types $\phi,$ $\psi,$…, where $x:\phi$ is read as *the information site $x$ is of type* *φ*. With the qualification that the channels may or may not be among the sites, and that $x\cmapsto y$ is a three-place (ternary) relation between information sites and channels. Barwise formulates the *Soundness Axiom* for channel theory as follows:
+Barwise refines the notion of a situation to that of “site”—a structured object that contains information. We now have sites $x,$ $y,$ $z,$… and types $\phi,$ $\psi,$…, where $x:\phi$ is read as *the information site $x$ is of type* *φ*. With the qualification that the channels may or may not be among the sites, and that $x\mathbin{\overset{c}{\mapsto}} y$ is a three-place (ternary) relation between information sites and channels. Barwise formulates the *Soundness Axiom* for channel theory as follows:
 
-$$c: \phi\to\psi \text{ iff } \text{ for all sites } x, y, \text{ if } x\cmapsto y\text{ and } x:\phi, \text{ then } y:\psi.$$
+$$c: \phi\to\psi \text{ iff } \text{ for all sites } x, y, \text{ if } x\mathbin{\overset{c}{\mapsto}} y\text{ and } x:\phi, \text{ then } y:\psi.$$
 
 At this stage, things are starting to look decidedly *modal* in spirit, if not in practice.
 
-Barwise and Perry’s *situations* and Austin’s *demonstrative contents*, are simply partial worlds under a different name. That is, they are *incomplete possible worlds*. Austin’s types, the *descriptive contents* of statements, are looking very much like propositions—in particular the proposition that describes the claim being made by an utterance. With a little bit of license, we might think of Austin’s demonstrative content of a statement as that statement’s *truthmaker* in a fine-grained sense. Barwise’ notation in (11) above with respect to $x\vDash\phi$ betrays this reading. Moreover, given that $x\cmapsto y$ is a ternary relation, (12) is starting to look very much like a semantic clause for the conditional that turns on a three-place accessibility relation in something like a Kripke frame.
+Barwise and Perry’s *situations* and Austin’s *demonstrative contents*, are simply partial worlds under a different name. That is, they are *incomplete possible worlds*. Austin’s types, the *descriptive contents* of statements, are looking very much like propositions—in particular the proposition that describes the claim being made by an utterance. With a little bit of license, we might think of Austin’s demonstrative content of a statement as that statement’s *truthmaker* in a fine-grained sense. Barwise’ notation in (11) above with respect to $x\vDash\phi$ betrays this reading. Moreover, given that $x\mathbin{\overset{c}{\mapsto}} y$ is a ternary relation, (12) is starting to look very much like a semantic clause for the conditional that turns on a three-place accessibility relation in something like a Kripke frame.
 
 The semantics from Routley *et al.*’s (1982) relevance logic gives the evaluation conditions on a three-place accessibility relation, where the notion of an accessibility relation is familiar from their role in Kripke frames, used to specify the semantics of modal logic. Barwise notes the connection explicitly:
 

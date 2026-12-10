@@ -50,8 +50,8 @@ The above is only one of the many approaches to unsharp credences. For details a
 
 Comparative probabilities can express nuanced opinions that elude *real-valued* unconditional credences (as mentioned in section 3.3). But Easwaran (2014: sec. 2.4) suggests that comparative probabilities can still be represented *numerically* if there can be conditional credences given a proposition that has a zero credence (such conditional credences are the topic of section 3.4):
 
-1. $A$ is taken to be more probable than $B$ iff, conditional on $A \cup B$, $A$ has a higher credence than $B$ does, i.e., $\Cr(A \mid A \cup B) > \Cr(B \mid A \cup B)$.[^note-10]
-2. $A$ is taken to be as probable as $B$ is iff $\Cr(A \mid A \cup B) = \Cr(B \mid A \cup B)$.
+1. $A$ is taken to be more probable than $B$ iff, conditional on $A \cup B$, $A$ has a higher credence than $B$ does, i.e., $\textrm{Cr}(A \mid A \cup B) > \textrm{Cr}(B \mid A \cup B)$.[^note-10]
+2. $A$ is taken to be as probable as $B$ is iff $\textrm{Cr}(A \mid A \cup B) = \textrm{Cr}(B \mid A \cup B)$.
 
 Sentences (i) and (ii) can be taken to express a definition of comparative probabilities or, alternatively, a normative constraint. Let’s see how this account works for the Coin Case: Given the disjunction of “the coin is fair” and “the coin is both fair and unfair”, the credence in fairness should be 1 and the credence in the logical contradiction should be 0. So by (i), the fairness of the coin is taken as more probable than the logical contradiction, even though both are assigned unconditional credence 0.
 
@@ -84,15 +84,15 @@ Clauses (ii) and (iii) suggest that the Principle of Maximum Entropy is *not* co
 
 There is a worry about the Maximum Entropy Principle: when this principle is applied repeatedly across different times, it might violate the Principle of Conditionalization. The following is a putative counterexample due to Seidenfeld (1979). Suppose that the set of the possibilities under consideration is $\Omega = \{1, 2, 3, 4, 5, 6\}$, and that the initial set of the coherent priors to choose from, $S_\textrm{old}$, is defined by
 
-$S_\textrm{old}$ = the set of the probability distributions $\Cr$ over $\Omega$ such that
+$S_\textrm{old}$ = the set of the probability distributions $\textrm{Cr}$ over $\Omega$ such that
 
-$$\sum_{x = 1}^{6} x\,\Cr\big(\{x\}\big) = 3.5.$$
+$$\sum_{x = 1}^{6} x\,\textrm{Cr}\big(\{x\}\big) = 3.5.$$
 
-The least committal (flattest) distribution in $S_\textrm{old}$ turns out to be the distribution $\Cr_\textrm{old}$ that assigns equal credences $1/6$ to each of the six possibilities in $\Omega$. So, by the Maximum Entropy Principle, $\Cr_\textrm{old}$ is the uniquely permissible prior. Now, suppose that we receive new evidence $E = \{2, 4, 6\}$, the set of the even-numbered possibilities. The result of conditionalizing the prior $\Cr_\textrm{old}$ on $E$ is the credence distribution $\Cr_\textrm{new}$ that assigns equal credences $1/3$ to the even-numbered possibilities and credences 0 to the other possibilities. But Seidenfeld (1979) argues that, after $E$ is received as new evidence, the updated set of the coherent priors to choose from, $S_\textrm{new}$, should be the initial set $S_\textrm{old}$ “restricted” by $E$ in the following sense:
+The least committal (flattest) distribution in $S_\textrm{old}$ turns out to be the distribution $\textrm{Cr}_\textrm{old}$ that assigns equal credences $1/6$ to each of the six possibilities in $\Omega$. So, by the Maximum Entropy Principle, $\textrm{Cr}_\textrm{old}$ is the uniquely permissible prior. Now, suppose that we receive new evidence $E = \{2, 4, 6\}$, the set of the even-numbered possibilities. The result of conditionalizing the prior $\textrm{Cr}_\textrm{old}$ on $E$ is the credence distribution $\textrm{Cr}_\textrm{new}$ that assigns equal credences $1/3$ to the even-numbered possibilities and credences 0 to the other possibilities. But Seidenfeld (1979) argues that, after $E$ is received as new evidence, the updated set of the coherent priors to choose from, $S_\textrm{new}$, should be the initial set $S_\textrm{old}$ “restricted” by $E$ in the following sense:
 
-$$S_\textrm{new} = S_\textrm{old} \cap \{\Cr: \Cr(E) = 1\}.$$
+$$S_\textrm{new} = S_\textrm{old} \cap \{\textrm{Cr}: \textrm{Cr}(E) = 1\}.$$
 
-Now, if we apply the Principle of Maximum Entropy to $S_\textrm{new}$, the chosen posterior cannot be the one $\Cr_\textrm{new}$ obtained by conditionalization on $E$. The reason is that $\Cr_\textrm{new}$ cannot be the least committal (flattest) one in $S_\textrm{new}$, for it is already not in $S_\textrm{old}$. (Indeed, $\sum_{x = 1}^{6} x\, \Cr_\textrm{new}\big(\{x\}\big) = 4 \neq 3.5$.) For a reply in favor of objective Bayesianism, see J. Williamson (2010: ch. 4), who also presents other influential challenges to the Maximum Entropy Principle, together with his replies to them.
+Now, if we apply the Principle of Maximum Entropy to $S_\textrm{new}$, the chosen posterior cannot be the one $\textrm{Cr}_\textrm{new}$ obtained by conditionalization on $E$. The reason is that $\textrm{Cr}_\textrm{new}$ cannot be the least committal (flattest) one in $S_\textrm{new}$, for it is already not in $S_\textrm{old}$. (Indeed, $\sum_{x = 1}^{6} x\, \textrm{Cr}_\textrm{new}\big(\{x\}\big) = 4 \neq 3.5$.) For a reply in favor of objective Bayesianism, see J. Williamson (2010: ch. 4), who also presents other influential challenges to the Maximum Entropy Principle, together with his replies to them.
 
 ### E. Objective Bayesianism and Impermissive Bayesianism
 
@@ -116,35 +116,35 @@ Note how this is immune from the Physics Student Case: the student did not think
 
 In the main text Jeffrey conditionalization is stated with respect to an evidential proposition $E$, but it is often stated more generally with respect to a finite partition $\{E_i : i = 1, \ldots, n\}$ of propositions (which are by definition mutually exclusive and jointly exhaustive):
 
-* *The Principle of Jeffrey Conditionalization.* It ought to be that, whenever the immediate effect of the experience that one just received is a change of the credences in the elements of a finite partition $\{E_i : i = 1, \ldots, n\}$ and those credences were all nonzero right before the change, then one’s credence change from $\Cr$ to $\Cr_\textrm{new}$ meet any one of the following equivalent conditions: (1) for each partition element $E_i$ whose new credence is (still) nonzero, the credence ratios of the propositions that each entail $E_i$ are preserved from $\Cr$ to $\Cr_\textrm{new}$, or equivalently, (2) for each partition element $E_i$ whose new credence is (still) nonzero, the conditional credences given $E_i$ are preserved from $\Cr$ to $\Cr_\textrm{new}$, or equivalently, $$ \begin{align} \Cr(X) &= \sum_{i = 1}^{n} \underbrace{\Cr(X \mid E_i)}_\textrm{held constant} \wcdot \Cr(E_i)\\ &\downarrow\\ \underbrace{\Cr_\textrm{new}(X)}_{\substack{\textrm{new weighted}\\ \textrm{average}}} &= \sum_{i = 1}^{n} \underbrace{\Cr(X \mid E_i)}_\textrm{held constant} \cdot \underbrace{\Cr_\textrm{new}(E_i)}_\textrm{new weight} \end{align}\tag{3} $$
+* *The Principle of Jeffrey Conditionalization.* It ought to be that, whenever the immediate effect of the experience that one just received is a change of the credences in the elements of a finite partition $\{E_i : i = 1, \ldots, n\}$ and those credences were all nonzero right before the change, then one’s credence change from $\textrm{Cr}$ to $\textrm{Cr}_\textrm{new}$ meet any one of the following equivalent conditions: (1) for each partition element $E_i$ whose new credence is (still) nonzero, the credence ratios of the propositions that each entail $E_i$ are preserved from $\textrm{Cr}$ to $\textrm{Cr}_\textrm{new}$, or equivalently, (2) for each partition element $E_i$ whose new credence is (still) nonzero, the conditional credences given $E_i$ are preserved from $\textrm{Cr}$ to $\textrm{Cr}_\textrm{new}$, or equivalently, $$ \begin{align} \textrm{Cr}(X) &= \sum_{i = 1}^{n} \underbrace{\textrm{Cr}(X \mid E_i)}_\textrm{held constant} \cdot \textrm{Cr}(E_i)\\ &\downarrow\\ \underbrace{\textrm{Cr}_\textrm{new}(X)}_{\substack{\textrm{new weighted}\\ \textrm{average}}} &= \sum_{i = 1}^{n} \underbrace{\textrm{Cr}(X \mid E_i)}_\textrm{held constant} \cdot \underbrace{\textrm{Cr}_\textrm{new}(E_i)}_\textrm{new weight} \end{align}\tag{3} $$
 
-The equivalence among the three formulations (1)–(3) assumes Probabilism and the Ratio Formula. In formulation (3), the prior credence $\Cr(X)$ is expressed as a weighted average of some conditional credences, and the credence change is expressed as a change *only* in the weights, holding the conditional credences constant.
+The equivalence among the three formulations (1)–(3) assumes Probabilism and the Ratio Formula. In formulation (3), the prior credence $\textrm{Cr}(X)$ is expressed as a weighted average of some conditional credences, and the credence change is expressed as a change *only* in the weights, holding the conditional credences constant.
 
 ### H. Proof of the Result about the Red Jelly Bean
 
 To prove Weisberg’s (2009b) result about the Red Jelly Bean Case, that it cannot be accommodated by Jeffrey conditionalization, we need a bit of elementary probability theory:
 
-* *Proposition (Symmetry of Independence)* Suppose that $\Cr$ is probabilistic, that $\Cr(A)$ and $\Cr(B)$ lie strictly between 0 and 1, and that the Ratio Formula holds. Then the following conditions are equivalent: $$\begin{align} \Cr(A \mid B) & = \Cr(A)\tag{1}\\ \Cr(B \mid A) & = \Cr(B \mid \neg A)\tag{2}\\ \Cr(A \mid B) & = \Cr(A \mid \neg B)\tag{3}\\ \end{align} $$
+* *Proposition (Symmetry of Independence)* Suppose that $\textrm{Cr}$ is probabilistic, that $\textrm{Cr}(A)$ and $\textrm{Cr}(B)$ lie strictly between 0 and 1, and that the Ratio Formula holds. Then the following conditions are equivalent: $$\begin{align} \textrm{Cr}(A \mid B) & = \textrm{Cr}(A)\tag{1}\\ \textrm{Cr}(B \mid A) & = \textrm{Cr}(B \mid \neg A)\tag{2}\\ \textrm{Cr}(A \mid B) & = \textrm{Cr}(A \mid \neg B)\tag{3}\\ \end{align} $$
 
-Any of those three clauses can be used to define the independence between propositions $A$ and $B$ with respect to credence assignment $\Cr$. Now, assume the following two conditions from the Red Jelly Bean Case:
+Any of those three clauses can be used to define the independence between propositions $A$ and $B$ with respect to credence assignment $\textrm{Cr}$. Now, assume the following two conditions from the Red Jelly Bean Case:
 
-$$ \begin{align} \Cr_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) & < \Cr_\textrm{new}( \textsf{red} )\tag{a}\\ \Cr_\textrm{old}( \textsf{red} \mid \textsf{tricky} ) & = \Cr_\textrm{old}( \textsf{red} )\tag{b}\\ \end{align} $$
+$$ \begin{align} \textrm{Cr}_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) & < \textrm{Cr}_\textrm{new}( \textsf{red} )\tag{a}\\ \textrm{Cr}_\textrm{old}( \textsf{red} \mid \textsf{tricky} ) & = \textrm{Cr}_\textrm{old}( \textsf{red} )\tag{b}\\ \end{align} $$
 
-Suppose, for *reductio*, that $\Cr_\textrm{old}$ is obtained from $\Cr_\textrm{old}$ by a Jeffrey conditionalization on $\textsf{red}$. Then (b) implies the following, by (1) $\Rightarrow$ (2):
+Suppose, for *reductio*, that $\textrm{Cr}_\textrm{old}$ is obtained from $\textrm{Cr}_\textrm{old}$ by a Jeffrey conditionalization on $\textsf{red}$. Then (b) implies the following, by (1) $\Rightarrow$ (2):
 
-$$ \Cr_\textrm{old}( \textsf{tricky} \mid \textsf{red} ) = \Cr_\textrm{old}( \textsf{tricky} \mid \neg\textsf{red} ) . $$
+$$ \textrm{Cr}_\textrm{old}( \textsf{tricky} \mid \textsf{red} ) = \textrm{Cr}_\textrm{old}( \textsf{tricky} \mid \neg\textsf{red} ) . $$
 
 That implies the following, thanks to the conditional credences preserved by Jeffrey conditionalization on $\textsf{red}$:
 
-$$ \Cr_\textrm{new}( \textsf{tricky} \mid \textsf{red} ) = \Cr_\textrm{new}( \textsf{tricky} \mid \neg\textsf{red} ). $$
+$$ \textrm{Cr}_\textrm{new}( \textsf{tricky} \mid \textsf{red} ) = \textrm{Cr}_\textrm{new}( \textsf{tricky} \mid \neg\textsf{red} ). $$
 
 That implies the following, by (2) $\Rightarrow$ (3):
 
-$$ \Cr_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) = \Cr_\textrm{new}( \textsf{red} \mid \neg\textsf{tricky} ). $$
+$$ \textrm{Cr}_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) = \textrm{Cr}_\textrm{new}( \textsf{red} \mid \neg\textsf{tricky} ). $$
 
 That implies the following, by (3) $\Rightarrow$ (1):
 
-$$ \Cr_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) = \Cr_\textrm{new}( \textsf{red}). $$
+$$ \textrm{Cr}_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) = \textrm{Cr}_\textrm{new}( \textsf{red}). $$
 
 But this result contradicts (a), as desired.
 

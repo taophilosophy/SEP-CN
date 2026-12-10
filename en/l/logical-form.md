@@ -270,11 +270,11 @@ This invited the thought that other philosophical puzzles might *dissolve* if we
 
 This led Russell to say that natural language names are disguised descriptions. On this view, ‘Hesperus’ is semantically associated with a complex predicate—say, for illustration, a predicate of the form ‘$E(x) \land S(x)$’, suggesting ‘evening star’. In which case, ‘Hesperus is bright’ expresses a proposition of the form
 
-$$\lsquo\exists x \{[E(x) \land S(x)] \land \forall y \{[E(y) \land S(y)] \rightarrow y = x\} \land B(x)\}\rsquo. $$
+$${\text{‘}}\exists x \{[E(x) \land S(x)] \land \forall y \{[E(y) \land S(y)] \rightarrow y = x\} \land B(x)\}{\text{’}}. $$
 
 It also follows that Hesperus exists iff $\exists x [E(x) \land S(x)]$; and this would be challenged by Kripke (1980) and others; see the entries on [rigid-designators](../r/rigid-designators.md) and [names](../n/names.md). But by analyzing names as descriptions—quantificational expressions, as opposed to logical constants (like ‘$b$’) that indicate individuals—Russell offered an attractive account of why the proposition that Hesperus is bright differs from the proposition that Phosphorus is bright. Instead of saying that propositional constituents are Fregean senses, Russell could say that ‘Phosphorus is bright’ expresses a proposition of the form
 
-$$\lsquo\exists x \{[M(x) \land S(x)] \land \forall y \{[M(y) \land S(y)] \rightarrow y = x\} \land B(x)\}\rsquo ;$$
+$${\text{‘}}\exists x \{[M(x) \land S(x)] \land \forall y \{[M(y) \land S(y)] \rightarrow y = x\} \land B(x)\}{\text{’}} ;$$
 
 where ‘$E(x)$’ and ‘$M(x)$’ indicate different functions, specified (respectively) in terms of evenings and mornings. This leaves room for the discovery that the complex predicates ‘$E(x) \land S(x)$’ and ‘$M(x) \land S(x)$’ both indicate functions that map Venus and nothing else to the truth-value **T**. The hypothesis was that the propositions expressed with ‘Hesperus is bright’ and ‘Phosphorus is bright’ have different (fundamental) constituents, even though Hesperus is Phosphorus, but not because propositional constituents are “ways of presenting” Bedeutungen. Similarly, the idea was that the propositions expressed with ‘Hesperus is Hesperus’ and ‘Hesperus is Phosphorus’ differ, because only the latter has predicational/unsaturated constituents corresponding to ‘Phosphorus’. Positing unexpected logical forms seemed to have explanatory payoffs.
 
@@ -302,11 +302,11 @@ For present purposes, we can abstract away from the details of debates about whe
 
 Frege’s Begriffsschrift, recall, was designed to capture the Dedekind-Peano axioms for arithmetic, including the axiom of induction; see the entry on [Frege’s theorem and foundations for arithmetic](../f/frege-theorem.md). This required quantification into positions occupiable by predicates, as well as positions occupiable by names. Using modern notation, Frege allowed for formulae like ‘$(Fa \land Fb) \rightarrow \exists X (Xa \land Xb)$’ and ‘$\forall x \forall y [x = y \leftrightarrow \forall X (Xx \leftrightarrow Xy)]$’. And he took second-order quantification to be quantification over functions. This is to say, for example, that ‘$\exists X (Xa \land Xb)$’ is true iff: there is a function, $X$, that maps both the individual called ‘$a$’ and the individual called ‘$b$’ onto the truth-value **T**. Frege also took it to be a truth of logic that for any predicate $P$, there is a function such that for each individual $x$, that function maps $x$ to **T** iff $x$ satisfies (or “falls under”) $P$. In which case, for each predicate, there is the set of all and only the things that satisfy the predicate. The axioms for Frege’s logic thus generated [Russell’s paradox](../r/russell-paradox.md), given predicates like ‘is not a member of itself’. This invited attempts to *weaken* the axioms, while preserving second-order quantification. But for various reasons, Quine and others advocated a restriction to a first-order fragment of Frege’s logic, disallowing quantification into positions occupied by predicates. ([Kurt Gödel](../g/goedel.md) had proved the completeness of first-order predicate calculus, thus providing a purely formal criterion for what followed from what in that language. Quine also held that second-order quantification illicitly treated predicates as names for sets, thereby spoiling Frege’s conception of propositions as unified by virtue of having unsaturated predicational constituents that are satisfied by things denoted by names.) On Quine’s view, we should replace
 
-$$\lsquo (Fa \land Fb) \rightarrow \exists X (Xa \land Xb)\rsquo$$
+$${\text{‘}} (Fa \land Fb) \rightarrow \exists X (Xa \land Xb){\text{’}}$$
 
 with explicit first-order quantification over sets, as in
 
-$$\lsquo (Fa \land Fb) \rightarrow \exists s (a \in s \land b \in s)\rsquo ;$$
+$${\text{‘}} (Fa \land Fb) \rightarrow \exists s (a \in s \land b \in s){\text{’}} ;$$
 
 where ‘$\in$’ stands for ‘is an element of’, and this second conditional is not a logical truth, but rather a hypothesis (to be evaluated holistically) concerning sets.
 
@@ -328,7 +328,7 @@ Just as we can describe ‘likes’ as a predicate satisfied by ordered pairs $\
 
 Using restricted quantifiers, and thinking about determiners as devices for indicating relations between functions, also suggests an alternative to Russell’s treatment of ‘the’. The formula
 
-$$\lsquo \exists x \{B(x) \land \forall y [B(y) \rightarrow x = y] \land S(x)\}\rsquo$$
+$${\text{‘}} \exists x \{B(x) \land \forall y [B(y) \rightarrow x = y] \land S(x)\}{\text{’}}$$
 
 can be rewritten as ‘$\exists x{:}B(x)\[S(x)] \land |B| = 1$’, interpreted as follows: for some individual $x$ such that $x$ is a boy, $x$ sang; and the number of (relevant) boys is exactly one. On this view, ‘the boy’ still does not correspond to a constituent of the formalism; nor does ‘the’. But one can depart farther from Russell’s notation, while emphasizing his idea that ‘the’ is relevantly like ‘some’ and ‘every’. For one can analyze ‘the boy sang’ as ‘$!x:\textrm{Boy}(x)\[\textrm{Sang}(x)]$’, specifying the propositional contribution of ‘$!$’—on a par with as ‘$\exists$’ and ‘$\forall$’—as follows:
 
@@ -338,7 +338,7 @@ This way of encoding Russell’s theory preserves his central claim. While there
 
 It is worth noting, briefly, a potential implication for inferences like ‘The boy sang, so some boy sang’. If the logical form of ‘The boy sang’ is
 
-$$\lsquo\exists x{:}B(x) [S(x)] \land |B| = 1\rsquo ,$$
+$${\text{‘}}\exists x{:}B(x) [S(x)] \land |B| = 1{\text{’}} ,$$
 
 then the inference is an instance of the schema ‘$\textbf{A} \land \textbf{B}$, so $\textbf{A}$’. But if the logical form of ‘The boy sang’ is simply ‘$!(x){:}B(x)\[S(x)]$’, the premise and conclusion have the same form, differing only by substitution of ‘$!$’ for ‘$\exists$’. In which case, the impeccability of the inference depends on the specific contributions of ‘the/$!$’ and ‘some/$\exists$’. Only when these contributions are “spelled out,” perhaps in terms of set-intersection, would the validity of the inference be manifest; see, e.g., King (2002)[^king-2002]. So even if grammar and logic do not diverge in this case, one might say that grammatical structure does not *reveal* the logical structure. From this perspective, further analysis of ‘the’ is required. Those who are skeptical of an analytic/synthetic distinction can say that it remains more a decision than a discovery to say that ‘Some boy sang’ follows from ‘The boy sang’. In general, and especially with regard to aspects of propositional form indicated with individual words, issues about logical form are connected with issues about the [analytic-synthetic distinction](../a/analytic-synthetic.md).
 
@@ -350,7 +350,7 @@ $$\forall y{:}\textrm{Doctor}(y) [\textrm{Likes}(\textrm{Juliet}, y)] $$
 
 We can rewrite ‘$\textrm{Likes}(\textrm{Juliet}, y)$’ as ‘$[\textrm{Likes}(y)](\textrm{Juliet})$’, to reflect the fact that ‘likes’ combines with a direct object to form a phrase, which in turn combines with a subject. But this does not affect the main point: ‘every’ seems to be a grammatical constituent of the verb phrase ‘likes every doctor’; yet it also seems to indicate the main quantifier of the expressed proposition. In natural language, ‘likes’ and ‘every doctor’ form a phrase. But with respect to logical form, it is as if ‘likes’ combines with ‘Juliet’ and a variable to form a complex predicate that is in turn an external argument of the higher-order predicate ‘every’. Similar remarks apply to ‘Some boy likes every doctor’ and
 
-$$\lsquo[\exists x{:}\textrm{Boy}(x)]\[\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}\rsquo.$$
+$${\text{‘}}[\exists x{:}\textrm{Boy}(x)]\[\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}{\text{’}}.$$
 
 So it seems that mismatches remain in the very places that troubled medieval logicians—viz., quantificational direct objects and other examples of complex predicates with quantificational constituents.
 
@@ -476,7 +476,7 @@ The idea was that a sentence has both a deep structure (DS), which reflects sema
 
 Clearly, (28L) does not reflect the pronounced word order in English. But the idea was that PF determines pronunciation, while LF was said to be the level at which the scope of a natural language quantifier is determined; see May (1985)[^may-1985][^may-1985-2]. If we think about ‘every’ as a kind of second-order transitive predicate, which can combine with two predicates like ‘doctor’ and ‘Juliet likes ( \_ )<sub>*i*</sub>’ to form a complete sentence, we should expect that at some level of analysis, the sentence ‘Juliet likes every doctor’ has the structure indicated in (28L). And mapping (28L) to the Fregean logical form
 
-$$\lsquo [\forall x{:}\textrm{Doctor}(x)]\{\textrm{Likes}(\textrm{Juliet}, x)\}\rsquo$$
+$${\text{‘}} [\forall x{:}\textrm{Doctor}(x)]\{\textrm{Likes}(\textrm{Juliet}, x)\}{\text{’}}$$
 
 is trivial. Similarly, consider the following:
 
@@ -494,11 +494,11 @@ is trivial. Similarly, consider the following:
 
 If the surface structure (29S) can be mapped onto either (29L) or (29L′), then (29S) can be easily mapped onto the Fregean logical forms
 
-$$\lsquo[\exists x{:}\textrm{Boy}(x)]\[\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}\rsquo$$
+$${\text{‘}}[\exists x{:}\textrm{Boy}(x)]\[\forall y{:}\textrm{Doctor}(y)]\{\textrm{Likes}(x,y)\}{\text{’}}$$
 
 and
 
-$$\lsquo [\forall y{:}\textrm{Doctor}(y)]\[\exists x{:} \textrm{Boy}(x)]\{\textrm{Likes}(x,y)\}\rsquo . $$
+$${\text{‘}} [\forall y{:}\textrm{Doctor}(y)]\[\exists x{:} \textrm{Boy}(x)]\{\textrm{Likes}(x,y)\}{\text{’}} . $$
 
 This assimilates quantifier scope ambiguity to the structural ambiguity of examples like ‘Juliet saw the boy with binoculars’. More generally, many apparent examples of grammar/logic mismatches were rediagnosed as mismatches between different aspects of grammatical structure—between those aspects that determine pronunciation, and those that determine interpretation. In one sense, this is fully in keeping with the idea that in natural language, “surface appearances” are often misleading with regard to propositional structure. But it also makes room for the idea that grammatical structure and logical structure converge, in ways that can be discovered through investigation, once we move beyond traditional subject-predicate conceptions of structure with regard to both logic and grammar.
 

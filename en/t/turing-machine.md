@@ -38,7 +38,7 @@ Note that $T_{\textrm{Simple}}$ will never enter a configuration where it is sca
 
 *Table 2:* Transition table for $T_{\textrm{Simple}}$
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$S_0$</td> <td>$S_1$</td> </tr> <tr> <td>$q_1$</td> <td>$S_{0}\opR q_{2}$</td> <td>$S_{0}\opR q_{2}$</td> </tr> <tr> <td>$q_2$</td> <td>$S_{1}\opR q_{1}$</td> <td>$S_{1}\opR q_{1}$</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$S_0$</td> <td>$S_1$</td> </tr> <tr> <td>$q_1$</td> <td>$S_{0}\mathbin{R} q_{2}$</td> <td>$S_{0}\mathbin{R} q_{2}$</td> </tr> <tr> <td>$q_2$</td> <td>$S_{1}\mathbin{R} q_{1}$</td> <td>$S_{1}\mathbin{R} q_{1}$</td> </tr> </tbody> </table>
 
 Where current definitions of Turing machines usually have only one type of symbols (usually just 0 and 1; it was proven by Shannon that any Turing machine can be reduced to a binary Turing machine (Shannon 1956)[^shannon-1956][^shannon-1956-2]) Turing also considered *computing machines* that use two kinds of symbols: the *figures* which consist entirely of 0s and 1s and the so-called *symbols of the second kind*. These are differentiated on the Turing machine tape by using a system of alternating squares of figures and symbols of the second kind. One sequence of alternating squares contains the figures and is called the sequence of *F*-squares. It contains the *sequence computed by the machine*; the other is called the sequence of *E*-squares. The latter are used to mark *F*-squares and are there to “assist the memory” (Turing 1936–7: 232)[^turing-1936]. The content of the *E*-squares is liable to change. *F*-squares however cannot be changed which means that one cannot implement algorithms whereby earlier computed digits need to be changed. Moreover, the machine will never print a symbol on an *F*-square if the *F*-square preceding it has not been computed yet. This usage of *F* and *E*-squares can be quite useful (see Sec. 2.3) but, as was shown by Emil L. Post, it results in a number of complications (see Sec. 1.2).
 
@@ -133,7 +133,7 @@ Table 4 gives the transition table of a Turing machine $T_{\textrm{Add}_2}$ whic
 
 *Table 4:* Transition table for $T_{\textrm{Add}_2}$
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td style="text-align:center">0</td> <td style="text-align:center">1</td> </tr> <tr> <td>$q_1$</td> <td>/</td> <td>$0\opR q_2$</td> </tr> <tr> <td>$q_2$</td> <td>$1\opR q_3$</td> <td>$1\opR q_2$</td> </tr> <tr> <td>$q_3$</td> <td>$0\opR q_{4}$</td> <td>$1\opL q_3$</td> </tr> <tr> <td>$q_4$</td> <td>$/$</td> <td>$0\opR q_{\textrm{halt}}$</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td style="text-align:center">0</td> <td style="text-align:center">1</td> </tr> <tr> <td>$q_1$</td> <td>/</td> <td>$0\mathbin{R} q_2$</td> </tr> <tr> <td>$q_2$</td> <td>$1\mathbin{R} q_3$</td> <td>$1\mathbin{R} q_2$</td> </tr> <tr> <td>$q_3$</td> <td>$0\mathbin{R} q_{4}$</td> <td>$1\mathbin{L} q_3$</td> </tr> <tr> <td>$q_4$</td> <td>$/$</td> <td>$0\mathbin{R} q_{\textrm{halt}}$</td> </tr> </tbody> </table>
 
 The idea of doing an addition with Turing machines when using unary representation is to shift the leftmost number *n* one square to the right. This is achieved by erasing the leftmost 1 of the $n +1$ 1s (this is done in state $q_1$) and then setting the 0 between the $n+1$ and $m+1$ 1s to 1 (state $q_2$). We then have $n + m + 2$ 1s on the tape and so we still need to erase one additional 1. This is done by erasing the leftmost 1 (states $q_3$ and $q_4$). Figure 4 shows this computation for $3 + 4$.
 
@@ -147,7 +147,7 @@ We can generalize $T_{\textrm{Add}_2}$ to a Turing machine $T_{\textrm{Add}_i}$ 
 
 *Table 5:* Transition table for $T_{\textrm{Add}_i}$
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td style="text-align:center">0</td> <td style="text-align:center">1</td> </tr> <tr> <td>$q_1$</td> <td>/</td> <td>$0\opR q_2$</td> </tr> <tr> <td>$q_2$</td> <td>$1\opR q_3$</td> <td>$1\opR q_2$</td> </tr> <tr> <td>$q_3$</td> <td>$0\opL q_{6}$</td> <td>$1\opL q_4$</td> </tr> <tr> <td>$q_4$</td> <td>$0\opR q_5$</td> <td>$1\opL q_4$</td> </tr> <tr> <td>$q_5$</td> <td>/</td> <td>$0\opR q_1$</td> </tr> <tr> <td>$q_6$</td> <td>$0\opR q_{\textrm{halt}}$</td> <td>$1\opL q_6$</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td style="text-align:center">0</td> <td style="text-align:center">1</td> </tr> <tr> <td>$q_1$</td> <td>/</td> <td>$0\mathbin{R} q_2$</td> </tr> <tr> <td>$q_2$</td> <td>$1\mathbin{R} q_3$</td> <td>$1\mathbin{R} q_2$</td> </tr> <tr> <td>$q_3$</td> <td>$0\mathbin{L} q_{6}$</td> <td>$1\mathbin{L} q_4$</td> </tr> <tr> <td>$q_4$</td> <td>$0\mathbin{R} q_5$</td> <td>$1\mathbin{L} q_4$</td> </tr> <tr> <td>$q_5$</td> <td>/</td> <td>$0\mathbin{R} q_1$</td> </tr> <tr> <td>$q_6$</td> <td>$0\mathbin{R} q_{\textrm{halt}}$</td> <td>$1\mathbin{L} q_6$</td> </tr> </tbody> </table>
 
 The machine $T_{\textrm{Add}_i}$ uses the principle of shifting the addends to the right which was also used for $T_{\textrm{Add}_2}$. More particularly, $T_{add_i}$ computes the sum of $n_1 + 1$, $n_2 + 1$,… $n_i+1$ from left to right, viz. it computes this sum as follows:
 

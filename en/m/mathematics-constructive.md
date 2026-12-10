@@ -28,17 +28,17 @@ There exist irrational numbers $a, b$ such that $a^b$ is rational.
 
 A slick classical proof goes as follows. Either $\sqrt{2}^{\sqrt{2}}$ is rational, in which case we take $a = b = \sqrt{2}$; or else $\sqrt{2}^{\sqrt{2}}$ is irrational, in which case we take $a = \sqrt{2}^{\sqrt{2}}$ and $b = \sqrt{2}$ (see Dummett 1977 [2000], 6)[^dummett-1977]. But as it stands, this proof does not enable us to pinpoint which of the two choices of the pair $(a,b)$ has the required property. In order to determine the correct choice of $(a,b)$, we would need to decide whether $\sqrt{2}^{\sqrt{2}}$ is rational or irrational, which is precisely to employ our initial interpretation of disjunction with $P$ the statement “$\sqrt{2}^{\sqrt{2}}$ is rational”.
 
-Here is another illustration of the difference between interpretations. Consider the following simple statement about the set $\bR$ of real numbers:
+Here is another illustration of the difference between interpretations. Consider the following simple statement about the set $\mathbf{R}$ of real numbers:
 
-$$ \tag{*} \forall x \in \bR (x = 0 \vee x \ne 0), $$
+$$ \tag{*} \forall x \in \mathbf{R} (x = 0 \vee x \ne 0), $$
 
-where, for reasons that we divulge shortly, $x \ne 0$ means that we can find a rational number $r$ with $0 \lt r \lt \abs{x}$. A natural computational interpretation of (\*) is that we have a procedure which, applied to any real number $x$, either tells us that $x = 0$ or else tells us that $x \ne 0$. (For example, such a procedure might output 0 if $x = 0$, and 1 if $x \ne 0$.) However, because the computer can handle real numbers only by means of finite rational approximations, we have the problem of *underflow*, in which a sufficiently small positive number can be misread as 0 by the computer; so there cannot be a decision procedure that justifies the statement (\*). In other words, we cannot expect (\*) to hold under our natural computational interpretation of the quantifier $\forall$ and the connective $\vee$.
+where, for reasons that we divulge shortly, $x \ne 0$ means that we can find a rational number $r$ with $0 \lt r \lt {\lvert x \rvert}$. A natural computational interpretation of (\*) is that we have a procedure which, applied to any real number $x$, either tells us that $x = 0$ or else tells us that $x \ne 0$. (For example, such a procedure might output 0 if $x = 0$, and 1 if $x \ne 0$.) However, because the computer can handle real numbers only by means of finite rational approximations, we have the problem of *underflow*, in which a sufficiently small positive number can be misread as 0 by the computer; so there cannot be a decision procedure that justifies the statement (\*). In other words, we cannot expect (\*) to hold under our natural computational interpretation of the quantifier $\forall$ and the connective $\vee$.
 
-Let’s examine this from another angle. Let $G(n)$ act as shorthand for the statement “$2n + 2$ is a sum of two primes”, where $n$ ranges over the positive integers, and define an infinite binary sequence $\ba = (a_1 ,a_2,\ldots)$ as follows:
+Let’s examine this from another angle. Let $G(n)$ act as shorthand for the statement “$2n + 2$ is a sum of two primes”, where $n$ ranges over the positive integers, and define an infinite binary sequence $\mathbf{a} = (a_1 ,a_2,\ldots)$ as follows:
 
 $$ a_n = \begin{cases} 0 &\text{if } G(k) \text{ holds for all } k \le n \\ 1 &\text{if } \neg G(k) \text{ holds for some } k \le n \\ \end{cases} $$
 
-There is no question that $\ba$ is a computationally well-defined sequence, in the sense that we have an algorithm for computing $a_n$ for each $n$: check the even numbers $4,6,8,\ldots ,2n+2$ to determine whether each of them is a sum of two primes; in that case, set $a_n = 0$, and in the contrary case, set $a_n = 1$. Now consider the real number whose $n$ᵗʰ binary digit is $a_n$:
+There is no question that $\mathbf{a}$ is a computationally well-defined sequence, in the sense that we have an algorithm for computing $a_n$ for each $n$: check the even numbers $4,6,8,\ldots ,2n+2$ to determine whether each of them is a sum of two primes; in that case, set $a_n = 0$, and in the contrary case, set $a_n = 1$. Now consider the real number whose $n$ᵗʰ binary digit is $a_n$:
 
 $$\begin{align*} x &= (0\cdot a_1 a_2 \cdots)_{2} \\ &= 2^{-1}a_1 + 2^{-2}a_2 + \cdots \\ &=\sum_{n=1}^{\infty} 2^{-n}a_n. \end{align*}$$
 
@@ -86,33 +86,33 @@ To summarise: to prove $\neg p$, we may, and normally do, assume $p$ and derive 
 We turn now to intuitionistic logic in practice. What sort of things are we looking for if we are serious about developing mathematics in such a way that when a theorem asserts the existence of an object $x$ with a property $P(x)$, then the proof of the theorem embodies algorithms for constructing $x$ and for demonstrating, by whatever calculations are necessary, that $x$ has the property $P(x)$. Here are some examples of theorems, each followed by an informal description of the requirements for its constructive proof.
 
 1. For each real number $x$, either $x = 0$ or $x \ne 0$. *Proof requirement*: An algorithm which, applied to a given real number $x$, decides whether $x = 0$ or $x \ne 0$. Note that, in order to make this decision, the algorithm might use not only the data describing $x$ but also the data showing that $x$ is actually a real number.
-1. Each nonempty subset $S$ of $\bR$ *that is bounded above has a least upper bound*. *Proof requirement*: An algorithm which, applied to a set $S$ of real numbers, a member $s$ of $S$, and an upper bound for $S$,
+1. Each nonempty subset $S$ of $\mathbf{R}$ *that is bounded above has a least upper bound*. *Proof requirement*: An algorithm which, applied to a set $S$ of real numbers, a member $s$ of $S$, and an upper bound for $S$,
 1. computes an object $b$ and shows that $b$ is a real number;
 1. shows that $x \le b$ for each $x \in S$; and
 1. given a real number $b' \lt b$, computes an element $x$ of $S$ such that $x \gt b'$.
 1. If $f$ is a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$, then there exists $x$ such that $0 \lt x \lt 1$ and $f(x) = 0$. *Proof requirement*: An algorithm which, applied to the function $f$, a modulus of continuity for $f$, and the values $f(0)$ and $f(1)$,
 1. computes an object $x$ and shows that $x$ is a real number between 0 and 1; and
 1. shows that $f(x) = 0$.
-1. If $f$ is a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$, then for each $\varepsilon \gt 0$ there exists $x$ such that $0 \lt x \lt 1$ and $\abs{f(x)} \lt \varepsilon$. *Proof requirement*: An algorithm which, applied to the function $f$, a modulus of continuity for $f$, the values $f(0)$ and $f(1)$, and a positive number *ε*,
+1. If $f$ is a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$, then for each $\varepsilon \gt 0$ there exists $x$ such that $0 \lt x \lt 1$ and ${\lvert f(x) \rvert} \lt \varepsilon$. *Proof requirement*: An algorithm which, applied to the function $f$, a modulus of continuity for $f$, the values $f(0)$ and $f(1)$, and a positive number *ε*,
 1. computes an object $x$ and shows that $x$ is a real number between 0 and 1; and
-1. shows that $\abs{f(x)} \lt \varepsilon$.
+1. shows that ${\lvert f(x) \rvert} \lt \varepsilon$.
 
 We already have reasons for doubting that (A) has a constructive proof. If the proof requirements for (B) can be fulfilled, then, given any mathematical statement $P$, we can apply our proof of (B) to compute a rational approximation $z$ to the supremum *σ* of the set
 
-$$ S = \{0\} \cup \{x \in \bR: P \wedge x = 1\} $$
+$$ S = \{0\} \cup \{x \in \mathbf{R}: P \wedge x = 1\} $$
 
-with error $\lt \bfrac{1}{4}$. We can then determine whether $z \gt \bfrac{1}{4}$, in which case $\sigma \gt 0$, or $z \lt \bfrac{3}{4}$, when $\sigma \lt 1$. In the first case, there exists $x \in S$ with $x \gt 0$, so we must have $x = 1$ and therefore $P$. In the case $\sigma \lt 1$, we have $\neg P$. Thus (B) implies the law of excluded middle.
+with error $\lt {^{1}\!\unicode{x2044}_{\!4}}$. We can then determine whether $z \gt {^{1}\!\unicode{x2044}_{\!4}}$, in which case $\sigma \gt 0$, or $z \lt {^{3}\!\unicode{x2044}_{\!4}}$, when $\sigma \lt 1$. In the first case, there exists $x \in S$ with $x \gt 0$, so we must have $x = 1$ and therefore $P$. In the case $\sigma \lt 1$, we have $\neg P$. Thus (B) implies the law of excluded middle.
 
 However, in Bishop’s constructive theory of the real numbers, based on Cauchy sequences with a preassigned convergence rate, we can prove the following *constructive least-upper-bound principle*:
 
-> Let $S$ be a nonempty subset of $\bR$ that is bounded above. Then $S$ has a least upper bound if and only if it is *upper-order located*, in the sense that for all real numbers $\alpha , \beta$ with $\alpha \lt \beta$, either *β* is an upper bound for $S$ or else there exists $x \in S$ with $x \gt \alpha$ (Bishop & Bridges [1985], p. 37, Proposition (4.3)).
+> Let $S$ be a nonempty subset of $\mathbf{R}$ that is bounded above. Then $S$ has a least upper bound if and only if it is *upper-order located*, in the sense that for all real numbers $\alpha , \beta$ with $\alpha \lt \beta$, either *β* is an upper bound for $S$ or else there exists $x \in S$ with $x \gt \alpha$ (Bishop & Bridges [1985], p. 37, Proposition (4.3)).
 
-In passing, we mention an alternative development of the constructive theory of $\bR$ based on interval arithmetic; see Chapter 2 of Bridges & Vîță [2006].
+In passing, we mention an alternative development of the constructive theory of $\mathbf{R}$ based on interval arithmetic; see Chapter 2 of Bridges & Vîță [2006].
 
 Each of statements (C) and (D), which are classically equivalent, is a version of the Intermediate Value Theorem. In these statements, a *modulus of continuity* for $f$ is a set $\Omega$ of ordered pairs $(\varepsilon ,\delta)$ of positive real numbers with the following two properties:
 
 * for each $\varepsilon \gt 0$ there exists $\delta \gt 0$ such that $(\varepsilon ,\delta) \in \Omega$
-* for each $(\varepsilon , \delta) \in \Omega$, and for all $x,y \in [0,1]$ with $\abs{x - y} \lt \delta$, we have $\abs{f(x) - f(y)} \lt \varepsilon$.
+* for each $(\varepsilon , \delta) \in \Omega$, and for all $x,y \in [0,1]$ with ${\lvert x - y \rvert} \lt \delta$, we have ${\lvert f(x) - f(y) \rvert} \lt \varepsilon$.
 
 Statement (C) entails another essentially nonconstructive principle, the *lesser limited principle of omniscience* (**LLPO**):
 
@@ -120,7 +120,7 @@ For each binary sequence $(a_1,a_2,\ldots)$ with at most one term equal to 1, ei
 
 Statement (D), a weak form of (C), can be proved constructively, using an interval-halving argument of a standard type. The following stronger constructive intermediate value theorem, which suffices for most practical purposes, is proved using an approximate-interval-halving argument:
 
-Let $f$ be a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$. Suppose also that $f$ is *locally nonzero*, in the sense that for each $x \in [0,1]$ and each $r \gt 0$, there exists $y$ such that $\abs{x - y} \lt r$ and $f(y) \ne 0$. Then there exists $x$ such that $0 \lt x \lt 1$ and $f(x) = 0$.
+Let $f$ be a continuous real-valued mapping on the closed interval $[0,1]$ such that $f(0)\cdot f(1) \lt 0$. Suppose also that $f$ is *locally nonzero*, in the sense that for each $x \in [0,1]$ and each $r \gt 0$, there exists $y$ such that ${\lvert x - y \rvert} \lt r$ and $f(y) \ne 0$. Then there exists $x$ such that $0 \lt x \lt 1$ and $f(x) = 0$.
 
 The situation of the intermediate value theorem is typical of many in constructive analysis, where we find one classical theorem with several constructive versions, some or all of which may be equivalent under classical logic.
 
@@ -131,8 +131,8 @@ For each binary sequence $(a_n)$, if it is contradictory that all the terms $a_n
 This principle is equivalent to a number of simple classical propositions, including the following:
 
 * For each real number $x$, if it is contradictory that $x$ equal 0, then $x \ne 0$ (in the sense we mentioned earlier).
-* For each real number $x$, if it is contradictory that $x$ equal 0, then there exists $y \in \bR$ such that $xy = 1$.
-* For each one-one continuous mapping $f : [0,1] \rightarrow \bR$, if $x \ne y$, then $f(x) \ne f(y)$.
+* For each real number $x$, if it is contradictory that $x$ equal 0, then there exists $y \in \mathbf{R}$ such that $xy = 1$.
+* For each one-one continuous mapping $f : [0,1] \rightarrow \mathbf{R}$, if $x \ne y$, then $f(x) \ne f(y)$.
 
 Markov’s principle represents an unbounded search: if you have a proof that all terms $a_n$ being 0 leads to a contradiction, then, by testing the terms $a_1,a_2,a_3,\ldots$ in turn, you are guaranteed to come across a term equal to 1; but this guarantee does not extend to an assurance that you will find the desired term before the end of the universe. Most practitioners of constructive mathematics view Markov’s principle with at least suspicion, if not downright disbelief. Such views are reinforced by the observation that there is a Kripke Model showing that **MP** is not constructively derivable (Bridges & Richman [1987], 137–138.)
 
@@ -162,45 +162,45 @@ In order to describe the logic used by the intuitionist mathematician, it was ne
 
 Intuitionistic mathematics, **INT**, diverges from other types of constructive mathematics in its interpretation of the term “sequence”. Normally, a sequence in constructive mathematics is given by a rule which determines, in advance, how to construct each of its terms; such a sequence may be said to be *lawlike* or *predeterminate*. Brouwer generalised this notion of a sequence to include the possibility of constructing the terms one-by-one, the choice of each term being made freely, or subject only to certain restrictions stipulated in advance. Most manipulations of sequences do not require that they be predeterminate, and can be performed on these more general *free choice sequences*.
 
-Thus, for the intuitionist, a real number $\bx = (x_1 ,x_2,\ldots)$—essentially, a Cauchy sequence of rational numbers—need not be given by a rule: its terms $x_1 ,x_2,\ldots$, are simply rational numbers, successively constructed, subject only to some kind of Cauchy restriction such as the following one used by Bishop [1967]:
+Thus, for the intuitionist, a real number $\mathbf{x} = (x_1 ,x_2,\ldots)$—essentially, a Cauchy sequence of rational numbers—need not be given by a rule: its terms $x_1 ,x_2,\ldots$, are simply rational numbers, successively constructed, subject only to some kind of Cauchy restriction such as the following one used by Bishop [1967]:
 
-$$ \forall m\forall n \left[ \abs{x_m - x_n} \le \left(\frac{1}{m} + \frac{1}{n}\right)\right] $$
+$$ \forall m\forall n \left[ {\lvert x_m - x_n \rvert} \le \left(\frac{1}{m} + \frac{1}{n}\right)\right] $$
 
-Once free choice sequences are admitted into mathematics, so, perhaps to one’s initial surprise, are certain strong choice principles. Let $P$ be a subset of $\bN^{\bN} \times \bN$ (where $\bN$ denotes the set of natural numbers and, for sets $A$ and $B, B^A$ denotes the set of mappings from $A$ into $B)$, and suppose that for each $\ba \in \bN^{\bN}$ there exists $n \in \bN$ such that $(\ba,n) \in P$. From a constructive point of view, this means that we have a procedure, applicable to sequences, that computes $n$ for any given $\ba$. According to Brouwer, the construction of an element of $\bN^{\bN}$ is forever incomplete: a generic sequence $\ba$ is *purely extensional*, in the sense that at any given moment we can know nothing about $\ba$ other than a finite set of its terms. It follows that our procedure must be able to calculate, from some finite initial sequence $(a_0 ,\ldots ,a_N)$ of terms of $\ba$, a natural number $n$ such that $P(\ba,n)$. If $\bb \in \bN^{\bN}$ is any sequence such that $b_{k} = a_{k}$ for $0 \le k \le N$, then our procedure must return the same $n$ for $\bb$ as it does for $\ba$. This means that $n$ is a continuous function of $\ba$ with respect to the topology on $\bN^{\bN}$ given by the metric
+Once free choice sequences are admitted into mathematics, so, perhaps to one’s initial surprise, are certain strong choice principles. Let $P$ be a subset of $\mathbf{N}^{\mathbf{N}} \times \mathbf{N}$ (where $\mathbf{N}$ denotes the set of natural numbers and, for sets $A$ and $B, B^A$ denotes the set of mappings from $A$ into $B)$, and suppose that for each $\mathbf{a} \in \mathbf{N}^{\mathbf{N}}$ there exists $n \in \mathbf{N}$ such that $(\mathbf{a},n) \in P$. From a constructive point of view, this means that we have a procedure, applicable to sequences, that computes $n$ for any given $\mathbf{a}$. According to Brouwer, the construction of an element of $\mathbf{N}^{\mathbf{N}}$ is forever incomplete: a generic sequence $\mathbf{a}$ is *purely extensional*, in the sense that at any given moment we can know nothing about $\mathbf{a}$ other than a finite set of its terms. It follows that our procedure must be able to calculate, from some finite initial sequence $(a_0 ,\ldots ,a_N)$ of terms of $\mathbf{a}$, a natural number $n$ such that $P(\mathbf{a},n)$. If $\mathbf{b} \in \mathbf{N}^{\mathbf{N}}$ is any sequence such that $b_{k} = a_{k}$ for $0 \le k \le N$, then our procedure must return the same $n$ for $\mathbf{b}$ as it does for $\mathbf{a}$. This means that $n$ is a continuous function of $\mathbf{a}$ with respect to the topology on $\mathbf{N}^{\mathbf{N}}$ given by the metric
 
-$$ \varrho : (\ba,\bb) \rightsquigarrow \inf\{2^{-n} : a_k = b_k \text{ for } 0 \le k \le n\}. $$
+$$ \varrho : (\mathbf{a},\mathbf{b}) \rightsquigarrow \inf\{2^{-n} : a_k = b_k \text{ for } 0 \le k \le n\}. $$
 
 We are therefore led to the following *principle of continuous choice*, which we divide into a continuity part and a choice part.
 
-**CC1** : Any function from $\bN^{\bN}$ to $\bN$ is continuous.
+**CC1** : Any function from $\mathbf{N}^{\mathbf{N}}$ to $\mathbf{N}$ is continuous.
 
-**CC2** : If $P \subseteq \bN^{\bN} \times \bN$, and for each $\ba \in \bN^{\bN}$ there exists $n \in \bN$ such that $(\ba,n) \in P$, then there is a function $f : \bN^{\bN} \rightarrow \bN$ such that $(\ba,f(\ba)) \in P$ for all $\ba \in \bN^{\bN}$.
+**CC2** : If $P \subseteq \mathbf{N}^{\mathbf{N}} \times \mathbf{N}$, and for each $\mathbf{a} \in \mathbf{N}^{\mathbf{N}}$ there exists $n \in \mathbf{N}$ such that $(\mathbf{a},n) \in P$, then there is a function $f : \mathbf{N}^{\mathbf{N}} \rightarrow \mathbf{N}$ such that $(\mathbf{a},f(\mathbf{a})) \in P$ for all $\mathbf{a} \in \mathbf{N}^{\mathbf{N}}$.
 
 If $P$ and $f$ are as in CC2, then we say that $f$ is a *choice function* for $P$.
 
 The omniscience principles LPO and LLPO are demonstrably false under the hypotheses CC1–2; but MP is consistent with it. Among the remarkable consequences of CC1–2 are the following.
 
-* Any function from $\bN^{\bN}$ or $2^{\bN}$ to a metric space is pointwise continuous.
+* Any function from $\mathbf{N}^{\mathbf{N}}$ or $2^{\mathbf{N}}$ to a metric space is pointwise continuous.
 * Every mapping from a nonempty complete separable metric space to a metric space is pointwise continuous.
-* Every map from the real line $\bR$ to itself is pointwise continuous.
-* Let $X$ be a complete separable normed space, $Y$ a normed space, and $(u_n)$ a sequence of linear mappings from $X$ to $Y$ such that for each unit vector $x$ of $X$, $$ \phi(x) = \sup\{ \Vert u_n(x)\rVert : n \in \bN \} $$ exists. Then there exists $c \gt 0$ such that $\lVert u_n (x)\rVert \le c$ for all $n\in \bN$ and all unit vectors $x$ of $X$ (*Uniform boundedness principle*).
+* Every map from the real line $\mathbf{R}$ to itself is pointwise continuous.
+* Let $X$ be a complete separable normed space, $Y$ a normed space, and $(u_n)$ a sequence of linear mappings from $X$ to $Y$ such that for each unit vector $x$ of $X$, $$ \phi(x) = \sup\{ \Vert u_n(x)\rVert : n \in \mathbf{N} \} $$ exists. Then there exists $c \gt 0$ such that $\lVert u_n (x)\rVert \le c$ for all $n\in \mathbf{N}$ and all unit vectors $x$ of $X$ (*Uniform boundedness principle*).
 
 Each of these statements appears to contradict known classical theorems. However, the comparison with classical mathematics should not be made superficially: in order to understand that there is no real contradiction here, we must appreciate that the meaning of such terms as “function” and even “real number” in intuitionistic mathematics is quite different from that in the classical setting. (In practice, intuitionistic mathematics cannot be compared, readily and directly, with classical mathematics.)
 
 Brouwer’s introspection over the nature of functions and the continuum led him to a second principle, which, unlike that of continuous choice, is classically valid. This principle requires a little more background for its explanation.
 
-For any set $S$ we denote by $S^*$ the set of all finite sequences of elements of $S$, including the empty sequence $(\ )$. If $\alpha = (a_1 ,\ldots ,a_n)$ is in $S^*$, then $n$ is called the *length* of *α* and is denoted by $\abs{\alpha}$. If $m \in \bN$, and *α* is a finite or infinite sequence in $S$ of length at least $m$, then we denote by $\bar{\alpha}(m)$ the finite sequence consisting of the first $m$ terms of *α*. Note that $\bar{\alpha}(0) = (\ )$ and $\abs{\bar{\alpha}(0)}$ = 0 . If $\alpha \in S^*$ and $\beta = \bar{\alpha}(m)$ for some $m$, we say that *α* is an *extension* of *β*, and that *β* is a *restriction* of *α*.
+For any set $S$ we denote by $S^*$ the set of all finite sequences of elements of $S$, including the empty sequence $(\ )$. If $\alpha = (a_1 ,\ldots ,a_n)$ is in $S^*$, then $n$ is called the *length* of *α* and is denoted by ${\lvert \alpha \rvert}$. If $m \in \mathbf{N}$, and *α* is a finite or infinite sequence in $S$ of length at least $m$, then we denote by $\bar{\alpha}(m)$ the finite sequence consisting of the first $m$ terms of *α*. Note that $\bar{\alpha}(0) = (\ )$ and ${\lvert \bar{\alpha}(0) \rvert}$ = 0 . If $\alpha \in S^*$ and $\beta = \bar{\alpha}(m)$ for some $m$, we say that *α* is an *extension* of *β*, and that *β* is a *restriction* of *α*.
 
 A subset *σ* of $S$ is said to be *detachable* (from $S)$ if
 
 $$ \forall x\in S (x \in \sigma \vee x \not\in \sigma). $$
 
-A detachable subset *σ* of $\bN^*$ is called a *fan* if
+A detachable subset *σ* of $\mathbf{N}^*$ is called a *fan* if
 
-* it is closed under restriction: for each $\alpha \in \bN^*$ and each $n$, if $\bar{\alpha}(n) \in S$, then $\bar{\alpha}(k) \in S$ whenever $0 \le k \le n$; and
-* for each $\alpha \in \sigma$, the set $$ \{ \alpha^* n \in S: n \in \bN \} $$ is finite or empty, where $\alpha^* n$ denotes the finite sequence obtained by adjoining the natural number $n$ to the terms of *α*.
+* it is closed under restriction: for each $\alpha \in \mathbf{N}^*$ and each $n$, if $\bar{\alpha}(n) \in S$, then $\bar{\alpha}(k) \in S$ whenever $0 \le k \le n$; and
+* for each $\alpha \in \sigma$, the set $$ \{ \alpha^* n \in S: n \in \mathbf{N} \} $$ is finite or empty, where $\alpha^* n$ denotes the finite sequence obtained by adjoining the natural number $n$ to the terms of *α*.
 
-A *path* in a fan *σ* is a sequence *α*, finite or infinite, such that $\bar{\alpha}(n) \in \sigma$ for each applicable $n$. We say that a path *α* is *blocked* by a subset $B$ if some restriction of *α* is in $B$; if no restriction of *α* is in $B$, we say that *α* *misses* $B$. A subset $B$ of a fan *σ* is called a *bar* for *σ* if each infinite path of *σ* is blocked by $B$; a bar $B$ for *σ* is *uniform* if there exists $n \in \bN$ such that each path of length $n$ is blocked by $B$.
+A *path* in a fan *σ* is a sequence *α*, finite or infinite, such that $\bar{\alpha}(n) \in \sigma$ for each applicable $n$. We say that a path *α* is *blocked* by a subset $B$ if some restriction of *α* is in $B$; if no restriction of *α* is in $B$, we say that *α* *misses* $B$. A subset $B$ of a fan *σ* is called a *bar* for *σ* if each infinite path of *σ* is blocked by $B$; a bar $B$ for *σ* is *uniform* if there exists $n \in \mathbf{N}$ such that each path of length $n$ is blocked by $B$.
 
 At last we can state Brouwer’s next principle of intuitionism, *the fan theorem for detachable bars* (FT$_D$):
 
@@ -224,28 +224,28 @@ In the late 1940s, the Russian mathematician A.A. Markov began the development o
 
 One obstacle faced by the mathematician attempting to come to grips with RUSS is that, being expressed in the language of recursion theory, it is not easily readable; indeed, on opening a page of Kushner’s excellent lectures [1985], one might be forgiven for wondering whether this is analysis or logic. (This remark should be tempered with reference to the two relatively readable books on classical recursive analysis by Aberth [1980, 2001].) Fortunately, one can get to the heart of RUSS by an axiomatic approach due to Richman [1983] (see also Chapter 3 of Bridges & Richman [1987]).
 
-First, we define a set $S$ to be *countable* if there is a mapping from a detachable subset of $\bN$ onto $S$. With intuitionistic logic we cannot prove that every subset of $\bN$ is detachable (the reader is invited to provide a Brouwerian example to demonstrate this). Countable subsets of $\bN$ in Richman’s axiomatic approach are the counterparts of recursively enumerable sets in the normal development of RUSS.
+First, we define a set $S$ to be *countable* if there is a mapping from a detachable subset of $\mathbf{N}$ onto $S$. With intuitionistic logic we cannot prove that every subset of $\mathbf{N}$ is detachable (the reader is invited to provide a Brouwerian example to demonstrate this). Countable subsets of $\mathbf{N}$ in Richman’s axiomatic approach are the counterparts of recursively enumerable sets in the normal development of RUSS.
 
-By a *partial function* on $\bN$ we mean a mapping whose domain is a subset of $\bN$; if the domain is $\bN$ itself, then we call the function a *total function* on $\bN$. Richman’s approach to RUSS is based on intuitionistic logic and a single axiom of *computable partial functions* (**CPF**):
+By a *partial function* on $\mathbf{N}$ we mean a mapping whose domain is a subset of $\mathbf{N}$; if the domain is $\mathbf{N}$ itself, then we call the function a *total function* on $\mathbf{N}$. Richman’s approach to RUSS is based on intuitionistic logic and a single axiom of *computable partial functions* (**CPF**):
 
-There is an enumeration $\phi_0 ,\phi_1,\ldots$ of the set of all partial functions from $\bN$ to $\bN$ with countable domains.
+There is an enumeration $\phi_0 ,\phi_1,\ldots$ of the set of all partial functions from $\mathbf{N}$ to $\mathbf{N}$ with countable domains.
 
 It is remarkable what can be deduced cleanly and quickly using this principle. For example, we can prove the following result, which almost immediately shows that **LLPO**, and hence **LPO**, are false in the recursive setting.
 
-> There is a total function $f : \bN \times \bN \rightarrow \{0,1\}$ such that
+> There is a total function $f : \mathbf{N} \times \mathbf{N} \rightarrow \{0,1\}$ such that
 >
 >
 > * for each $m$ there exists at most one $n$ such that $f(m,n) = 1$; and
-> * for each total function $f : \bN \rightarrow \{0,1\}$, there exist $m,k$ in $\bN$ such that $f(m,2k+f(m)) = 1$.
+> * for each total function $f : \mathbf{N} \rightarrow \{0,1\}$, there exist $m,k$ in $\mathbf{N}$ such that $f(m,2k+f(m)) = 1$.
 
 Of more interest, however, are results such as the following within RUSS.
 
-* *Specker’s Theorem* (Specker [1949]): There exists a strictly increasing sequence $(r_1 ,r_2,\ldots)$ of rational numbers in the closed interval $[0,1]$ such that for each $x \in \bR$ there exist $N \in \bN$ and $\delta \gt 0$ such that $\abs{x - r_n} \ge \delta$ for all $n \ge N$.
-* For each $\varepsilon \gt 0$, there exists a sequence $(I_1 ,I_2,\ldots)$, of bounded open intervals in $\bR$ such that $\bR \subseteq \bigcup_{n=1}^{\infty} I_n$ and $\sum_{n=1}^N \abs{I_n} \lt \varepsilon$ for each N. (Such a sequence of intervals is called an *ε*-*singular cover* of $\bR$.)
-* There exists a pointwise continuous function $f : [0,1] \rightarrow \bR$ that is not uniformly continuous.
-* There exists a positive-valued uniformly continuous function $f : [0,1] \rightarrow \bR$ whose infimum is 0.
+* *Specker’s Theorem* (Specker [1949]): There exists a strictly increasing sequence $(r_1 ,r_2,\ldots)$ of rational numbers in the closed interval $[0,1]$ such that for each $x \in \mathbf{R}$ there exist $N \in \mathbf{N}$ and $\delta \gt 0$ such that ${\lvert x - r_n \rvert} \ge \delta$ for all $n \ge N$.
+* For each $\varepsilon \gt 0$, there exists a sequence $(I_1 ,I_2,\ldots)$, of bounded open intervals in $\mathbf{R}$ such that $\mathbf{R} \subseteq \bigcup_{n=1}^{\infty} I_n$ and $\sum_{n=1}^N {\lvert I_n \rvert} \lt \varepsilon$ for each N. (Such a sequence of intervals is called an *ε*-*singular cover* of $\mathbf{R}$.)
+* There exists a pointwise continuous function $f : [0,1] \rightarrow \mathbf{R}$ that is not uniformly continuous.
+* There exists a positive-valued uniformly continuous function $f : [0,1] \rightarrow \mathbf{R}$ whose infimum is 0.
 
-From a classical viewpoint, these results fit into place when one realises that words such as “function” and “real number” should be interpreted as “recursive function” and “recursive real number” respectively. Note that the second of the above four recursive theorems is a strong recursive counterexample to the open-cover compactness property of the (recursive) real line; and the fourth is a recursive counterexample to the classical theorem that every uniformly continuous mapping of a compact set into $\bR$ attains its infimum.
+From a classical viewpoint, these results fit into place when one realises that words such as “function” and “real number” should be interpreted as “recursive function” and “recursive real number” respectively. Note that the second of the above four recursive theorems is a strong recursive counterexample to the open-cover compactness property of the (recursive) real line; and the fourth is a recursive counterexample to the classical theorem that every uniformly continuous mapping of a compact set into $\mathbf{R}$ attains its infimum.
 
 ### 3.3 Bishop’s Constructive Mathematics
 
@@ -269,7 +269,7 @@ Before ending our tour of varieties of modern constructive mathematics, we visit
 
 Here, in his own words, is an informal explanation of the ideas underlying ML:
 
-> We shall think of *mathematical objects* or *constructions*. Every mathematical object is of a certain kind or *type* [… and] is always given together with its type. … A type is defined by describing what we have to do in order to construct an object of that type. … Put differently, a type is well-defined if we understand … what it means to be an object of that type. Thus, for instance $\bN \rightarrow \bN$ [functions from $\bN$ to $\bN$] is a type, not because we know particular number theoretic functions like the primitive recursive ones, but because we think we understand the notion of number theoretic function *in general*. (Martin-Löf [975])
+> We shall think of *mathematical objects* or *constructions*. Every mathematical object is of a certain kind or *type* [… and] is always given together with its type. … A type is defined by describing what we have to do in order to construct an object of that type. … Put differently, a type is well-defined if we understand … what it means to be an object of that type. Thus, for instance $\mathbf{N} \rightarrow \mathbf{N}$ [functions from $\mathbf{N}$ to $\mathbf{N}$] is a type, not because we know particular number theoretic functions like the primitive recursive ones, but because we think we understand the notion of number theoretic function *in general*. (Martin-Löf [975])
 
 In particular, in this system every proposition can be represented as a type: namely, the type of proofs of the proposition. Conversely, each type determines a proposition: namely, the proposition that the type in question is inhabited. So when we think of a certain type $T$ as a proposition, we interpret the formula
 
@@ -291,17 +291,17 @@ There is a careful, and highly detailed, set of rules for formalising ML. We wil
 
 When actually doing constructive mathematics in type theory, one often needs to equip completely presented sets (types) with an equivalence relation, the combination being known as a *setoid*. Mappings are then functions that respect those equivalence relations. This is in close agreement with the way Bishop presented his informal theory of sets. The dependent types of Martin-Löf are useful for constructing subsets. For instance, the real numbers can be constructed using the $\Sigma$-type (see Martin-Löf [1984]):
 
-$$ (\Sigma x \in \bN_+\rightarrow \bQ)(\Pi m \in \bN_+)(\Pi n \in \bN_+)\left[\abs{x_{m} - x_{n}} \le \left(\frac{1}{m} + \frac{1}{n}\right)\right], $$
+$$ (\Sigma x \in \mathbf{N}_+\rightarrow \mathbf{Q})(\Pi m \in \mathbf{N}_+)(\Pi n \in \mathbf{N}_+)\left[{\lvert x_{m} - x_{n} \rvert} \le \left(\frac{1}{m} + \frac{1}{n}\right)\right], $$
 
-An element of this type $B$ is thereby a pair consisting of a convergent sequence $\bx$ of rationals and a proof $p$ that it is convergent. A suitable equivalence relation ${\sim}$ on $R$ is defined by taking $(x,p)\sim(y,q)$ to mean
+An element of this type $B$ is thereby a pair consisting of a convergent sequence $\mathbf{x}$ of rationals and a proof $p$ that it is convergent. A suitable equivalence relation ${\sim}$ on $R$ is defined by taking $(x,p)\sim(y,q)$ to mean
 
-$$ \forall m \in \bN_+ \left(\abs{x_{m} - y_{m}} \le \frac{2}{m}\right). $$
+$$ \forall m \in \mathbf{N}_+ \left({\lvert x_{m} - y_{m} \rvert} \le \frac{2}{m}\right). $$
 
-The resulting *setoid of real numbers* is $\bR = (R,{\sim})$. We can readily prove that
+The resulting *setoid of real numbers* is $\mathbf{R} = (R,{\sim})$. We can readily prove that
 
-$$ \forall x \in \bR\, \exists n \in Z (n \lt x \lt n+2) $$
+$$ \forall x \in \mathbf{R}\, \exists n \in Z (n \lt x \lt n+2) $$
 
-and then, using the type-theoretic axiom of choice (see Section 4 below), find a function $f : \bR\rightarrow \bZ$ such that $f(x) \lt x \lt f(x)+2$. However, there is no reason to believe that the function $f$ respects the equivalence relations—that is, that $f(x) = f(y)$ holds if $x \sim y$.
+and then, using the type-theoretic axiom of choice (see Section 4 below), find a function $f : \mathbf{R}\rightarrow \mathbf{Z}$ such that $f(x) \lt x \lt f(x)+2$. However, there is no reason to believe that the function $f$ respects the equivalence relations—that is, that $f(x) = f(y)$ holds if $x \sim y$.
 
 Every constructive proof embodies an algorithm that, in principle, can be extracted and recast as a computer program; moreover, the constructive proof is itself a verification that the algorithm is correct — that is, meets its specification. One major advantage of Martin-Löf’s formal approach to constructive mathematics is that it greatly facilitates the extraction of programs from proofs. This has led to serious work on the implementation of constructive mathematics in various locations (see Martin-Löf [1980], Constable [1986], Hayashi & Nakano [1988], Schwichtenberg [2009]). Some recent implementations of type theory for proof extraction are Coq and Agda (see the links in Other Internet Resources).
 
@@ -319,9 +319,9 @@ $$ \forall x\in A ((x,f(x)) \in S). $$
 
 Now, if this is to hold under a constructive interpretation, then for a given $x \in A$, the value $f(x)$ of the choice function will depend not only on $x$ *but also on the data proving that $x$ belongs to $A.$* In general, we cannot expect to produce a choice function of this sort. However, the BHK interpretation of the hypotheses in the axiom is that there is an algorithm $\mathcal{A}$ which, applied to any given $x \in A$, produces an element $y \in B$ such that $(x,y) \in S$. If $A$ is a *completely presented set*, one for which no work beyond the construction of each element in the set is required to prove that the element does indeed belong to $A$, then we might reasonably expect the algorithm $\mathcal{A}$ to be a choice function. In Martin-Löf’s type theory, *every set is completely presented* and, in keeping with the BHK interpretation, the axiom of choice is derivable.
 
-On the other hand, in Bishop-style mathematics, completely presented–––or, in his terminology, *basic*–––sets are rare, one example being $\bN$; so we might expect that the axiom of choice would not be derivable. In fact, as was shown by Diaconescu [1975] and Goodman & Myhill [1978], and prefigured by Bishop himself in Problem 2 on page 58 of Bishop 1967, the axiom of choice implies the law of excluded middle. Clearly, the Diaconescu-Goodman-Myhill theorem applies only under the assumption that not every set is completely presented.
+On the other hand, in Bishop-style mathematics, completely presented–––or, in his terminology, *basic*–––sets are rare, one example being $\mathbf{N}$; so we might expect that the axiom of choice would not be derivable. In fact, as was shown by Diaconescu [1975] and Goodman & Myhill [1978], and prefigured by Bishop himself in Problem 2 on page 58 of Bishop 1967, the axiom of choice implies the law of excluded middle. Clearly, the Diaconescu-Goodman-Myhill theorem applies only under the assumption that not every set is completely presented.
 
-Constructive mathematicians not working in ML typically reject the full axiom of choice but embrace the axiom of countable choice, in which the domain of choice is $\bN$, and dependent choice. But some prefer to work without even countable choice, on the grounds that to speak of an infinity of choices without giving a rule presents a difficulty that is just as great whether or not the infinity is denumerable. Interestingly, Lebesgue made precisely this point in a letter to Borel (see Moore [2013], page 316):
+Constructive mathematicians not working in ML typically reject the full axiom of choice but embrace the axiom of countable choice, in which the domain of choice is $\mathbf{N}$, and dependent choice. But some prefer to work without even countable choice, on the grounds that to speak of an infinity of choices without giving a rule presents a difficulty that is just as great whether or not the infinity is denumerable. Interestingly, Lebesgue made precisely this point in a letter to Borel (see Moore [2013], page 316):
 
 > I agree completely with Hadamard when he states that to speak of an infinity of choices without giving a rule presents a difficulty that is just as great whether or not the infinity is denumerable.
 
@@ -331,7 +331,7 @@ A particular case of interest is the Fundamental Theorem of Algebra: every compl
 
 For further analysis of the axiom of choice in set theory and type theory see Martin-Löf [2006], and the SEP entries on [category theory](../c/category-theory.md), [type theory](../t/type-theory.md), and [intuitionistic type theory](../t/type-theory-intuitionistic.md).
 
-We now recall the *power set axiom* of classical set theory: if $X$ is a set, then so is its *power set* $$ \textrm{sb}(X)≡ \{S: S \subset X\}. $$ Since this definition is impredicative, most constructive mathematicians hesitate to regard $\textrm{sb}(X)$ as a set. What they normally use, and we shall adopt, as the constructive replacement for the power set axiom is the *axiom of exponentiation* : If $A$ and $B$ are sets, then so is the set of all mappings from $A$ into $B$. In particular, the class $2^{\bN}$ of all binary sequences is a set.
+We now recall the *power set axiom* of classical set theory: if $X$ is a set, then so is its *power set* $$ \textrm{sb}(X)≡ \{S: S \subset X\}. $$ Since this definition is impredicative, most constructive mathematicians hesitate to regard $\textrm{sb}(X)$ as a set. What they normally use, and we shall adopt, as the constructive replacement for the power set axiom is the *axiom of exponentiation* : If $A$ and $B$ are sets, then so is the set of all mappings from $A$ into $B$. In particular, the class $2^{\mathbf{N}}$ of all binary sequences is a set.
 
 In order to discuss the Continuum Hypothesis, we need notions of comparative size for classes $A$ and $B$. We say that
 
@@ -340,17 +340,17 @@ In order to discuss the Continuum Hypothesis, we need notions of comparative siz
 
 In the first case we write $A$ ≅ $B$, and in the second, $A ≲ B$.
 
-A consequence of the axiom of replacement in constructive Zermelo–Fraenkel set theory, [CZF](../s/set-theory-constructive.md), is that if $A$ is a set and $B$ is a class that is equinumerous with $A$, then $B$ is also a set. It follows that the class $$ \textrm{dch}(\bN)≡ \{S \subset\bN : \forall x \in \bN (x \in S \vee x \not\in S)\} $$ of detachable subsets of $\bN$, being equivalent to $2^{\bN}$, is a set.
+A consequence of the axiom of replacement in constructive Zermelo–Fraenkel set theory, [CZF](../s/set-theory-constructive.md), is that if $A$ is a set and $B$ is a class that is equinumerous with $A$, then $B$ is also a set. It follows that the class $$ \textrm{dch}(\mathbf{N})≡ \{S \subset\mathbf{N} : \forall x \in \mathbf{N} (x \in S \vee x \not\in S)\} $$ of detachable subsets of $\mathbf{N}$, being equivalent to $2^{\mathbf{N}}$, is a set.
 
-Classically, every subset of $\bN$ is detachable from $\bN$, so $\textrm{dch}(\bN)$ = $\textrm{sb}(\bN)$. But this is not the case constructively: if for each statement $p$ the set $$ \{x \in 1 : p \vee \neg p \} $$ were in $\textrm{dch}(\bN)$, then we could derive the law of excluded middle.
+Classically, every subset of $\mathbf{N}$ is detachable from $\mathbf{N}$, so $\textrm{dch}(\mathbf{N})$ = $\textrm{sb}(\mathbf{N})$. But this is not the case constructively: if for each statement $p$ the set $$ \{x \in 1 : p \vee \neg p \} $$ were in $\textrm{dch}(\mathbf{N})$, then we could derive the law of excluded middle.
 
-The *classical Continuum Hypothesis* states that there is no set whose cardinality lies strictly between that of the set $\bN$ and that of $\textrm{sb}(\bN)$. We can state this more formally as follows: $$ \forall C(\bN ≲ C≲ \textrm{sb}(\bN) \Rightarrow C \cong \bN \vee C \cong \textrm{sb}(\bN)) $$ or, equivalently, $$ \forall C(\bN ≲ C≲ \textrm{sb}(\bN) \wedge \neg(C ≲ \bN) \Rightarrow C \cong \textrm{sb}(\bN)) $$ Constructively acceptable classical equivalents of these two statements are: $$ \forall C(\bN ≲ C ≲ \textrm{dch}(\bN) \Rightarrow C \cong \bN \vee C \cong \textrm{dch}(\bN)) $$ and the one that we take as our *constructive Continuum Hypothesis*, $\textrm{CH}$, $$ \forall C(\bN ≲ C≲ \textrm{dch}(\bN) \wedge \neg(C \cong \bN) \Rightarrow C \cong \textrm{dch}(\bN)) $$
+The *classical Continuum Hypothesis* states that there is no set whose cardinality lies strictly between that of the set $\mathbf{N}$ and that of $\textrm{sb}(\mathbf{N})$. We can state this more formally as follows: $$ \forall C(\mathbf{N} ≲ C≲ \textrm{sb}(\mathbf{N}) \Rightarrow C \cong \mathbf{N} \vee C \cong \textrm{sb}(\mathbf{N})) $$ or, equivalently, $$ \forall C(\mathbf{N} ≲ C≲ \textrm{sb}(\mathbf{N}) \wedge \neg(C ≲ \mathbf{N}) \Rightarrow C \cong \textrm{sb}(\mathbf{N})) $$ Constructively acceptable classical equivalents of these two statements are: $$ \forall C(\mathbf{N} ≲ C ≲ \textrm{dch}(\mathbf{N}) \Rightarrow C \cong \mathbf{N} \vee C \cong \textrm{dch}(\mathbf{N})) $$ and the one that we take as our *constructive Continuum Hypothesis*, $\textrm{CH}$, $$ \forall C(\mathbf{N} ≲ C≲ \textrm{dch}(\mathbf{N}) \wedge \neg(C \cong \mathbf{N}) \Rightarrow C \cong \textrm{dch}(\mathbf{N})) $$
 
-We sketch a proof that $\textrm{CH}$ implies the law of excluded middle. First we note that $2^{\bN}$ is uncountable in the strong sense: Cantor’s diagonal argument shows that if $S$ is a countable subset of $2^{\bN}$, then there exists $f \in 2^{\bN}$ such that $f \notin S$. Assuming $\textrm{CH}$, we now define $$ X≡ \{S \in \textrm{dch}(\bN) : p \vee \neg p \}$$ and $$ \textrm{C}≡\bN \cup X. $$ Then $\bN ≲C≲\textrm{dch}(\bN)$. If $C \cong \bN $, then $p \vee \neg p $ is false, which is absurd. Hence $\neg (C \cong \bN)$ and therefore $C \cong \textrm{dch}(\bN)$. But $\textrm{dch}(\bN)$, being equinumerous with $2^{\bN}$ , is uncountable, so there exists $S \in \textrm{dch}(\bN)$ that does not belong to the countable subset $\bN$ of $\textrm{dch}(\bN)$. Thus $S \in C $, and therefore $p \vee \neg p $ holds.
+We sketch a proof that $\textrm{CH}$ implies the law of excluded middle. First we note that $2^{\mathbf{N}}$ is uncountable in the strong sense: Cantor’s diagonal argument shows that if $S$ is a countable subset of $2^{\mathbf{N}}$, then there exists $f \in 2^{\mathbf{N}}$ such that $f \notin S$. Assuming $\textrm{CH}$, we now define $$ X≡ \{S \in \textrm{dch}(\mathbf{N}) : p \vee \neg p \}$$ and $$ \textrm{C}≡\mathbf{N} \cup X. $$ Then $\mathbf{N} ≲C≲\textrm{dch}(\mathbf{N})$. If $C \cong \mathbf{N} $, then $p \vee \neg p $ is false, which is absurd. Hence $\neg (C \cong \mathbf{N})$ and therefore $C \cong \textrm{dch}(\mathbf{N})$. But $\textrm{dch}(\mathbf{N})$, being equinumerous with $2^{\mathbf{N}}$ , is uncountable, so there exists $S \in \textrm{dch}(\mathbf{N})$ that does not belong to the countable subset $\mathbf{N}$ of $\textrm{dch}(\mathbf{N})$. Thus $S \in C $, and therefore $p \vee \neg p $ holds.
 
 Incidentally, although, in light of the BHK interpretation of '$\vee$', the first of our two constructive statements classically equivalent to the classical Continuum Hypothesis might appear to be stronger than $\textrm{CH}$, since the latter implies the law of excluded middle it is constructively equivalent to the former.
 
-The foregoing work on $\textrm{CH}$ can be formalised in [CZF](../s/set-theory-constructive.md), which is equiconsistent with classical Zermelo–Fraenkel set theory, [ZF](../z/zermelo-set-theory.md). If we allow ourselves to invoke the Gödel–Cohen theorem that the Continuum Hypothesis is independent of ZF, then we can draw some interesting conclusions by looking more closely at our proof that $\textrm{CH}$ implies LEM. To do so, take $p=\textrm{CH}$ in our proof, so that $$ X≡ \{S \in \textrm{dch}(\bN) : \textrm {CH} \vee \neg \textrm{CH} \}. $$ If $X=0$, then $\neg (\textrm{CH} \vee \neg \textrm{CH})$, which is absurd; so $\neg(X=0)$. On the other hand, if $X$ is inhabited — that is, contains a point — then $\textrm{CH} \vee \neg \textrm{CH}$, so under the constructive interpretation of '$\vee$', either we have a proof of $\textrm{CH}$ or else we have a proof of $\neg \textrm{CH}$. Since this runs counter to the aforementioned Gödel–Cohen theorem, we may regard $X$ as an explicit example of a set that is not empty but for which it is impossible to construct a member. This, in itself, is not uninteresting; but it also gives a new insight into the constructive status of $\textrm{CH}$. From our proof that $\textrm{CH}$ implies LEM we see that the set $C≡\bN \cup X$ satisfies $$ \bN≲C≲\textrm{dch}(\bN) \wedge \neg(C \cong \bN). $$ Also, $$ \neg(C \cong \textrm{dch}(\bN)) \Rightarrow X=0, $$ which is absurd, so $\neg\neg(C \cong \textrm{dch}(\bN))$. On the other hand, $$ C \cong \textrm{dch}(\bN) \Rightarrow \textrm{CH} \vee \neg \textrm{CH}. $$ Thus, provided $\textrm{CH}$ is independent of CZF (which, in view of equiconsistency of CZF and ZF, it had better be), we see that $C$ is an explicit example of a set that has the property $$ \bN≲C≲\textrm{dch}(\bN) \wedge \neg(C\cong \bN) \wedge \neg \neg (C \cong \textrm{dch}(\bN)) $$ but, within CZF, cannot be proved equinumerous with $\textrm{dch}(\bN)$.
+The foregoing work on $\textrm{CH}$ can be formalised in [CZF](../s/set-theory-constructive.md), which is equiconsistent with classical Zermelo–Fraenkel set theory, [ZF](../z/zermelo-set-theory.md). If we allow ourselves to invoke the Gödel–Cohen theorem that the Continuum Hypothesis is independent of ZF, then we can draw some interesting conclusions by looking more closely at our proof that $\textrm{CH}$ implies LEM. To do so, take $p=\textrm{CH}$ in our proof, so that $$ X≡ \{S \in \textrm{dch}(\mathbf{N}) : \textrm {CH} \vee \neg \textrm{CH} \}. $$ If $X=0$, then $\neg (\textrm{CH} \vee \neg \textrm{CH})$, which is absurd; so $\neg(X=0)$. On the other hand, if $X$ is inhabited — that is, contains a point — then $\textrm{CH} \vee \neg \textrm{CH}$, so under the constructive interpretation of '$\vee$', either we have a proof of $\textrm{CH}$ or else we have a proof of $\neg \textrm{CH}$. Since this runs counter to the aforementioned Gödel–Cohen theorem, we may regard $X$ as an explicit example of a set that is not empty but for which it is impossible to construct a member. This, in itself, is not uninteresting; but it also gives a new insight into the constructive status of $\textrm{CH}$. From our proof that $\textrm{CH}$ implies LEM we see that the set $C≡\mathbf{N} \cup X$ satisfies $$ \mathbf{N}≲C≲\textrm{dch}(\mathbf{N}) \wedge \neg(C \cong \mathbf{N}). $$ Also, $$ \neg(C \cong \textrm{dch}(\mathbf{N})) \Rightarrow X=0, $$ which is absurd, so $\neg\neg(C \cong \textrm{dch}(\mathbf{N}))$. On the other hand, $$ C \cong \textrm{dch}(\mathbf{N}) \Rightarrow \textrm{CH} \vee \neg \textrm{CH}. $$ Thus, provided $\textrm{CH}$ is independent of CZF (which, in view of equiconsistency of CZF and ZF, it had better be), we see that $C$ is an explicit example of a set that has the property $$ \mathbf{N}≲C≲\textrm{dch}(\mathbf{N}) \wedge \neg(C\cong \mathbf{N}) \wedge \neg \neg (C \cong \textrm{dch}(\mathbf{N})) $$ but, within CZF, cannot be proved equinumerous with $\textrm{dch}(\mathbf{N})$.
 
 ## 5. Constructive Reverse Mathematics
 
@@ -384,15 +384,15 @@ For $b$ in $\{0,1\}$ we write $\alpha^{\frown}b$ rather than $\alpha^{\frown}(b)
 
 $$\tag{1} B = \{u \in 2^* : \forall v\in 2^* (u^{\frown}v \in D)\} $$
 
-for some detachable subset $D$ of $2^*$. Every detachable subset of $2^*$ is a $\mathsf{c}$-subset. On the other hand, by a $\Pi^{0}_1$-*subset* of $2^*$ we mean a subset $B$ of $2^*$ with the following property: there exists a detachable subset $S$ of $2^* \times \bN$ such that
+for some detachable subset $D$ of $2^*$. Every detachable subset of $2^*$ is a $\mathsf{c}$-subset. On the other hand, by a $\Pi^{0}_1$-*subset* of $2^*$ we mean a subset $B$ of $2^*$ with the following property: there exists a detachable subset $S$ of $2^* \times \mathbf{N}$ such that
 
-$$ \forall u\in 2^*\,\forall n\in \bN\, ((u,n) \in S \Rightarrow (u^{\frown}0,n) \in S \wedge (u^{\frown}1,n) \in S) $$
+$$ \forall u\in 2^*\,\forall n\in \mathbf{N}\, ((u,n) \in S \Rightarrow (u^{\frown}0,n) \in S \wedge (u^{\frown}1,n) \in S) $$
 
 and
 
-$$ B = \{u \in 2^* :\forall n\in \bN((u,n) \in S)\}. $$
+$$ B = \{u \in 2^* :\forall n\in \mathbf{N}((u,n) \in S)\}. $$
 
-Every $\mathsf{c}$-subset $B$ of $2^*$ is a $\Pi^{0}_1$-subset: simply take $S = D \times \bN$, where $D$ is a detachable subset of $2^*$ such that (1) holds.
+Every $\mathsf{c}$-subset $B$ of $2^*$ is a $\Pi^{0}_1$-subset: simply take $S = D \times \mathbf{N}$, where $D$ is a detachable subset of $2^*$ such that (1) holds.
 
 If $?$ denotes a property of subsets of $2^*$, then Brouwer’s *fan theorem for* $?$-*bars* tells us that every bar with the property $?$ is a uniform bar. We are particularly interested in the fan theorem for detachable bars (already discussed in Section 3.1):
 
@@ -434,7 +434,7 @@ This, though, is only half of the solution. To prove that the implication from (
 * if $B$ is a bar, then (2) holds, and
 * if (3) holds, then $B$ is a uniform bar.
 
-The canonical example of such results is that of Julian and Richman [1984], in which $S$ is the set of values of a given uniformly continuous mapping $f : [0,1] \rightarrow \bR, T$ is the set of positive real numbers, and
+The canonical example of such results is that of Julian and Richman [1984], in which $S$ is the set of values of a given uniformly continuous mapping $f : [0,1] \rightarrow \mathbf{R}, T$ is the set of positive real numbers, and
 
 $$ P(s,t) \equiv (s \ge t). $$
 
@@ -448,12 +448,12 @@ $$ \exists t \gt 0 \forall x \in [0,1] (f(x) \ge t). $$
 
 The Julian-Richman results are as follows.
 
-**Theorem 1**: Let $f : [0,1] \rightarrow \bR$ be uniformly continuous. Then there exists a detachable subset $B$ of $2^*$ such that
+**Theorem 1**: Let $f : [0,1] \rightarrow \mathbf{R}$ be uniformly continuous. Then there exists a detachable subset $B$ of $2^*$ such that
 
 * if $f(x) \gt 0$ for each $x \in [0,1]$, then $B$ is a bar, and
 * if $B$ is a uniform bar, then $\inf f \gt 0$.
 
-**Theorem 2**: Let $B$ be a detachable subset of $2^*$. Then there exists a uniformly continuous $f : [0,1] \rightarrow \bR$ such that
+**Theorem 2**: Let $B$ be a detachable subset of $2^*$. Then there exists a uniformly continuous $f : [0,1] \rightarrow \mathbf{R}$ such that
 
 * if $B$ is a bar, then $f(x) \gt 0$ for each $x \in [0,1]$, and
 * if inf $f \gt 0$, then $B$ is a uniform bar.
@@ -483,7 +483,7 @@ In, for example, the last of these, we say that a map $f$ of a metric space $(X,
 
 A major open problem in CRM is that of finding a form of the fan theorem that is equivalent, over BISH, to the *uniform continuity theorem for* $[0,1]$,
 
-**UCT**$_{[0,1]}$: Every pointwise continuous mapping of $[0,1]$ into $\bR$ is uniformly continuous,
+**UCT**$_{[0,1]}$: Every pointwise continuous mapping of $[0,1]$ into $\mathbf{R}$ is uniformly continuous,
 
 the proposition for which Brouwer originally developed his proof of the fan theorem. (Note that UCT$_{[0,1]}$ is equivalent, relative to BISH, to the general uniform continuity theorem for metric spaces: Every pointwise continuous mapping of a complete, totally bounded metric space into a metric space is uniformly continuous. See, for example, Loeb [2005].)
 
@@ -501,7 +501,7 @@ For additional material on the fan theorem in constructive reverse mathematics, 
 
 Interested readers may pursue the topic of constructive reverse mathematics in greater detail in the following supplementary document:
 
-> [Ishihara’s principle $\BDN$ and the anti-Specker Property](mathematics-constructive.supplement1.md)
+> [Ishihara’s principle $\mathsf{BD}\text{-}\mathbf{N}$ and the anti-Specker Property](mathematics-constructive.supplement1.md)
 
 ## 6. Constructive Algebra and Topology
 

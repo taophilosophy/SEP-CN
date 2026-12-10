@@ -139,7 +139,7 @@ For instance: imagine experimenter $S'$ measures the spin of the electron $S$, a
 
 Why? Because quantum theory predicts so, as can be seen from the following: with respect to $S''$, the first interaction yields a quantum state of the form
 
-$$ \begin{align} & \ket{\text{spin up}} \times \ket{\text{paper with text } \lsq\text{spin up}\rsq} \\ & + \ket{\text{spin down}} \times \ket{\text{paper with text } \lsq\text{spin down}\rsq} \end{align} $$
+$$ \begin{align} & {\lvert \text{spin up} \rangle} \times {\lvert \text{paper with text } {\text{‘}}\text{spin up}{\text{’}} \rangle} \\ & + {\lvert \text{spin down} \rangle} \times {\lvert \text{paper with text } {\text{‘}}\text{spin down}{\text{’}} \rangle} \end{align} $$
 
 Measuring the spin projects the state on one single branch of the two, and both branches lead to consistency. Therefore, as long as we do not chase subtle interference phenomena hidden behind decoherence, RQM implies that we all ‘see the same world’.
 

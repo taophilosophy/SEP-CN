@@ -54,13 +54,13 @@ It is remarkable that nominals together with satisfaction operators allow us to 
 
 The identity relation on a set has the well-known properties reflexivity, symmetry, and transitivity, which is reflected in the fact that the formulas
 
-$$\begin{align*} & \mathtt{@_a a} \\ & \mathtt{@_a b \rightarrow @_b a} \\ &(\mathtt{@_a b \amp @_b c) \rightarrow @_a c} \end{align*}$$
+$$\begin{align*} & \mathtt{@_a a} \\ & \mathtt{@_a b \rightarrow @_b a} \\ &(\mathtt{@_a b \mathbin{\&} @_b c) \rightarrow @_a c} \end{align*}$$
 
 are valid formulas of hybrid logic. Also the formula
 
-$$ (\mathtt{@_ab \amp @_a\phi) \rightarrow @_b\phi} $$
+$$ (\mathtt{@_ab \mathbin{\&} @_a\phi) \rightarrow @_b\phi} $$
 
-is valid. This is the rule of replacement. Note the similarity to the formula $\mathtt{(a=b \amp \phi(a)) \rightarrow \phi(b)}$ in first-order logic with equality (commonly called Leibniz’ Law).
+is valid. This is the rule of replacement. Note the similarity to the formula $\mathtt{(a=b \mathbin{\&} \phi(a)) \rightarrow \phi(b)}$ in first-order logic with equality (commonly called Leibniz’ Law).
 
 Beside nominals and satisfaction operators, in what follows we shall consider the so-called *binders* $\mathtt{\forall}$ and $\mathtt{\downarrow}$ allowing us to build formulas $\mathtt{\forall a \phi}$ and $\mathtt{{\downarrow} a \phi}$. The binders bind nominals to points in two different ways: The $\mathtt{\forall}$ binder quantifies over points analogous to the standard first-order universal quantifier, that is, $\mathtt{\forall a \phi}$ is true relative to $w$ if and only if whatever point the nominal $\mathtt{a}$ refers to, it is the case that $\mathtt{\phi}$ is true relative to $w$. The $\mathtt{\downarrow}$ binder binds a nominal to the point of evaluation, that is, $\mathtt{{\downarrow} a \phi}$ is true relative to $w$ if and only if $\mathtt{\phi}$ is true relative to $w$ when $\mathtt{a}$ refers to $w$. It turns out that the $\mathtt{\downarrow}$ binder is definable in terms of $\mathtt{\forall}$ (as shown below).
 

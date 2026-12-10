@@ -182,27 +182,27 @@ From the perspective of kinematics, there is little new in Leibniz’s positive 
 
 One of the conservation laws that Leibniz takes to govern the behavior of material bodies is what he calls the *conservation of relative velocity* (GM VI.227/Langley 667). According to this principle, two perfectly elastic bodies will maintain the same relative velocity with respect to their common center of gravity before and after collision.[^note-25] That is, letting *A* and *B* represent two elastic balls involved in a head on collision:
 
-$$\begin{align} \Velocity\ A_{\before} &- \Velocity\ B_{\before} = \\ & \Velocity\ B_{\after} - \Velocity\ A_{\after} \end{align}$$
+$$\begin{align} \text{Velocity}\ A_{\text{before}} &- \text{Velocity}\ B_{\text{before}} = \\ & \text{Velocity}\ B_{\text{after}} - \text{Velocity}\ A_{\text{after}} \end{align}$$
 
 or more simply:
 
-$$ V_{A\ \before} - V_{B\ \before} = V_{B\ \after} - V_{A\ \after} $$
+$$ V_{A\ \text{before}} - V_{B\ \text{before}} = V_{B\ \text{after}} - V_{A\ \text{after}} $$
 
 Leibniz suggests that the conservation of relative velocity is rooted in the conservation of the ability of the two colliding bodies to perform work on one another. The guiding idea here seems to be that the ability of, say, the balls *A* and *B* to act on one another in virtue of their relative motion, should not be lost at all (at least in idealized cases), so that after a collision they should continue to have the same ability to act on one another as they had before they collided, and thus that they should have the same relative velocity after the collision as they had before.[^note-26]
 
 A second conservation law Leibniz calls the *conservation of quantity of progress*. According to it, two bodies will maintain the same relative progress – where progress is measured by the quantity of mass (*molem*) times velocity – before and after collision (GM VI.227/Langley 667). Thus, letting *A* and *B* once again represent two balls involved in a head on collision:
 
-$$\begin{align} (\Mass\ A\times V_{A\ \before}) &+ (\Mass\ B\times V_{B\ \before}) = \\ &(\Mass\ B\times V_{B\ \after}) + (\Mass\ A\times V_{A\ \after}) \end{align}$$
+$$\begin{align} (\text{Mass}\ A\times V_{A\ \text{before}}) &+ (\text{Mass}\ B\times V_{B\ \text{before}}) = \\ &(\text{Mass}\ B\times V_{B\ \text{after}}) + (\text{Mass}\ A\times V_{A\ \text{after}}) \end{align}$$
 
 or more simply:
 
-$$\begin{align} M_A \times V_{A\ \before} &+ M_B \times V_{B\ \before} = \\ &M_B \times V_{B\ \after} + M_A \times V_{A\ \after} \end{align}$$
+$$\begin{align} M_A \times V_{A\ \text{before}} &+ M_B \times V_{B\ \text{before}} = \\ &M_B \times V_{B\ \text{after}} + M_A \times V_{A\ \text{after}} \end{align}$$
 
 Leibniz’s conservation of progress is closely related to the Cartesian law of conservation of quantity of motion (and the more familiar law of the conservation of momentum). As Leibniz is at pains to emphasize, however, his law differs from the Cartesian law at least in that it traffics in “signed” velocities rather than scalar speeds. Leibniz is thus able to maintain that although “it will be found that the total progress is conserved, or that there is as much progress in the same direction before or after the impact” nonetheless the quantity of motion, as measured simply by speed times mass is not conserved (GM VI.217/Langley 658).
 
 Leibniz’s third law applies the conservation of *vis* *viva* to cases of impact. It therefore maintains that the “motive” or “living” force, as measured by mass times velocity squared for a pair of bodies is the same before and after collision (GM VI.227/Langley 667–668):
 
-$$\begin{align} M_A \times (V_{A\ \before})^2 &+ M_B \times (V_{B\ \before})^2 = \\ &M_B \times (V_{B\ \after})^2 + M_A \times (V_{A\ \after})^2 \end{align}$$
+$$\begin{align} M_A \times (V_{A\ \text{before}})^2 &+ M_B \times (V_{B\ \text{before}})^2 = \\ &M_B \times (V_{B\ \text{after}})^2 + M_A \times (V_{A\ \text{after}})^2 \end{align}$$
 
 Unlike the quantity of progress, but like relative velocity, the quantity of *vis* *viva* appears to be conserved only in elastic collisions. At the macro-level, when a lump of soft clay strikes another lump of soft clay, their momentum is conserved but kinetic energy is lost. As noted above, rather than abandon the universality of his third law, Leibniz suggests instead that energy is conserved but redistributed to the minute parts of which the clay is composed. In this way, he tells us “that which is absorbed by the minute parts is not absolutely lost for the universe, although it is lost for the total force of the concurrent bodies” (GM VI.231/Langley 670).
 

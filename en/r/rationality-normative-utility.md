@@ -48,7 +48,7 @@ Expected utility theorists often interpret probability as measuring individual d
 
 What is it to have a probability on the supposition that the agent chooses $A$? Here, there are two basic types of answer, corresponding to evidential decision theory and causal decision theory.
 
-According to evidential decision theory, endorsed by Jeffrey (1983)[^jeffrey-1983], the relevant suppositional probability $P_{A}(o)$ is the conditional probability $P(o \mid A)$, defined as the ratio of two unconditional probabilities: $P(A \amp o) / P(A)$.
+According to evidential decision theory, endorsed by Jeffrey (1983)[^jeffrey-1983], the relevant suppositional probability $P_{A}(o)$ is the conditional probability $P(o \mid A)$, defined as the ratio of two unconditional probabilities: $P(A {\, \& \,} o) / P(A)$.
 
 Against Jeffrey’s definition of expected utility, Spohn (1977)[^spohn-1977] and Levi (1991)[^levi-1991] object that a decision-maker should not assign probabilities to the very acts under deliberation: when freely deciding whether to perform an act $A$, you shouldn’t take into account your beliefs about whether you will perform $A$. If Spohn and Levi are right, then Jeffrey’s ratio is undefined (since its denominator is undefined).
 
@@ -80,8 +80,8 @@ We can generalze Savage’s proposal by letting $f_{A,s}$ be a probability funct
 
 In some cases—most famously the Newcomb problem—the Jeffrey definition and the Savage definition of expected utility come apart. But whenever the following two conditions are satisfied, they agree.
 
-* Acts are probabilistically independent of states. In formal terms, for all acts $A$ and states $s$, $$ P(s) = P(s \mid A) = \frac{P(s \amp A)}{P(A)}. $$ (This is the condition that is violated in the Newcomb problem.)
-* For all outcomes $o$, acts $A$, and states $s$, $f_{A,s}(o)$ is equal to the conditional probability of $o$ given $A$ and $s$; in formal terms, $$ f_{A,s}(o) = P(o \mid A \amp s) = \frac{P(o \amp A \amp s)}{P(A \amp s)}.$$ (The need for this condition arises when acts and states fail to uniquely determine an outcome; see Lewis 1981.)[^lewis-1981]
+* Acts are probabilistically independent of states. In formal terms, for all acts $A$ and states $s$, $$ P(s) = P(s \mid A) = \frac{P(s {\, \& \,} A)}{P(A)}. $$ (This is the condition that is violated in the Newcomb problem.)
+* For all outcomes $o$, acts $A$, and states $s$, $f_{A,s}(o)$ is equal to the conditional probability of $o$ given $A$ and $s$; in formal terms, $$ f_{A,s}(o) = P(o \mid A {\, \& \,} s) = \frac{P(o {\, \& \,} A {\, \& \,} s)}{P(A {\, \& \,} s)}.$$ (The need for this condition arises when acts and states fail to uniquely determine an outcome; see Lewis 1981.)[^lewis-1981]
 
 ### 1.2 Outcome Utilities
 
@@ -109,13 +109,13 @@ To see why, consider the umbrella example again. This time, I’ve filled in a p
 
 The expected utility of taking the umbrella is
 
-$$ \begin{align} EU(\take)&= P_{\take}(\encumbered, \dry) \cdot 5 \\ & \quad + P_{\take}(\wet) \cdot 0 \\ & \quad + P_{\take}(\free, dry) \cdot 10 \\ &=5 \end{align} $$
+$$ \begin{align} EU({\textit{take}})&= P_{{\textit{take}}}({\textit{encumbered}}, {\textit{dry}}) \cdot 5 \\ & \quad + P_{{\textit{take}}}({\textit{wet}}) \cdot 0 \\ & \quad + P_{{\textit{take}}}({\textit{free}}, dry) \cdot 10 \\ &=5 \end{align} $$
 
 while the expected utility of leaving the umbrella is
 
-$$ \begin{align} EU(\leave)&= P_{\leave}(\encumbered, \dry) \cdot 5 \\ & \quad + P_{\leave}(\wet) \cdot 0 \\ & \quad + P_{\leave}(\free, dry) \cdot 10 \\ &=4 \end{align} $$
+$$ \begin{align} EU({\textit{leave}})&= P_{{\textit{leave}}}({\textit{encumbered}}, {\textit{dry}}) \cdot 5 \\ & \quad + P_{{\textit{leave}}}({\textit{wet}}) \cdot 0 \\ & \quad + P_{{\textit{leave}}}({\textit{free}}, dry) \cdot 10 \\ &=4 \end{align} $$
 
-Since $EU(\take) \gt EU(\leave)$, expected utility theory tells me that taking the umbrella is better than leaving it.
+Since $EU({\textit{take}}) \gt EU({\textit{leave}})$, expected utility theory tells me that taking the umbrella is better than leaving it.
 
 But now, suppose we change the utilities of the outcomes: instead of using $U$, we use $U'$.
 
@@ -123,13 +123,13 @@ But now, suppose we change the utilities of the outcomes: instead of using $U$, 
 
 The new expected utility of taking the umbrella is
 
-$$ \begin{align} EU'(\take)&= P_{\take}(\encumbered, \dry) \cdot 4 \\ & \quad + P_{\take}(\wet) \cdot 2 \\ & \quad + P_{\take}(\free, dry) \cdot 8 \\ &= 4 \end{align} $$
+$$ \begin{align} EU'({\textit{take}})&= P_{{\textit{take}}}({\textit{encumbered}}, {\textit{dry}}) \cdot 4 \\ & \quad + P_{{\textit{take}}}({\textit{wet}}) \cdot 2 \\ & \quad + P_{{\textit{take}}}({\textit{free}}, dry) \cdot 8 \\ &= 4 \end{align} $$
 
 while the new expected utility of leaving the umbrella is
 
-$$ \begin{align} EU'(\leave)&= P_{\leave}(\encumbered, \dry) \cdot 4 \\ & \quad + P_{\leave}(\wet) \cdot 2 \\ & \quad + P_{\leave}(\free, dry) \cdot 8 \\ &= 4.4 \end{align} $$
+$$ \begin{align} EU'({\textit{leave}})&= P_{{\textit{leave}}}({\textit{encumbered}}, {\textit{dry}}) \cdot 4 \\ & \quad + P_{{\textit{leave}}}({\textit{wet}}) \cdot 2 \\ & \quad + P_{{\textit{leave}}}({\textit{free}}, dry) \cdot 8 \\ &= 4.4 \end{align} $$
 
-Since $EU'(\take) \lt EU'(\leave)$, expected utility theory tells me that leaving the umbrella is better than taking it.
+Since $EU'({\textit{take}}) \lt EU'({\textit{leave}})$, expected utility theory tells me that leaving the umbrella is better than taking it.
 
 The utility functions $U$ and $U'$ rank the outcomes in exactly the same way: *free, dry* is best; *encumbered, dry* ranks in the middle; and *wet* is worst. Yet expected utility theory gives different advice in the two versions of the problem. So there must be some substantive difference between preferences appropriately described by $U$, and preferences appropriately described by $U'$. Otherwise, expected utility theory is fickle, and liable to change its advice when fed different descriptions of the same problem.
 
@@ -217,11 +217,11 @@ Von Neumann and Morgenstern (1944) claim that preferences are defined over a dom
 
 Instead of taking probabilities for granted, as von Neumann and Morgenstern do, Savage (1972)[^savage-1972] defines them in terms of preferences over acts. Savage posits three separate domains. Probability attaches to *events*, which we can think of as disjunctions of states, while utility and intrinsic preference attach to *outcomes*. Expected utility and non-intrinsic preference attach to *acts*.
 
-For Savage, acts, states, and outcomes must satisfy certain constraints. Acts must be wholly under the agent’s control (so publishing my paper in *Mind* is not an act, since it depends partly on the editor’s decision, which I do not control). Outcomes must have the same utility regardless of which state obtains (so "I win a fancy car" is not an outcome, since the utility of the fancy car will be greater in states where the person I most want to impress wishes I had a fancy car, and less in states where I lose my driver’s license). No state can rule out the performance of any act, and an act and a state together must determine an outcome with certainty. For each outcome $o$, there is a constant act which yields $o$ in every state. (Thus, if world peace is an outcome, there is an act that results in world peace, no matter what the state of the world.) Finally, he assumes for any two acts $A$ and $B$ and any event $E$, there is a mixed act $A_E \amp B_{\sim E}$ that yields the same outcome as $A$ if $E$ is true, and the same outcome as $B$ otherwise. (Thus, if world peace and the end of the world are both outcomes, then there is a mixed act that results in world peace if a certain coin lands heads, and the end of the world otherwise.)
+For Savage, acts, states, and outcomes must satisfy certain constraints. Acts must be wholly under the agent’s control (so publishing my paper in *Mind* is not an act, since it depends partly on the editor’s decision, which I do not control). Outcomes must have the same utility regardless of which state obtains (so "I win a fancy car" is not an outcome, since the utility of the fancy car will be greater in states where the person I most want to impress wishes I had a fancy car, and less in states where I lose my driver’s license). No state can rule out the performance of any act, and an act and a state together must determine an outcome with certainty. For each outcome $o$, there is a constant act which yields $o$ in every state. (Thus, if world peace is an outcome, there is an act that results in world peace, no matter what the state of the world.) Finally, he assumes for any two acts $A$ and $B$ and any event $E$, there is a mixed act $A_E {\, \& \,} B_{\sim E}$ that yields the same outcome as $A$ if $E$ is true, and the same outcome as $B$ otherwise. (Thus, if world peace and the end of the world are both outcomes, then there is a mixed act that results in world peace if a certain coin lands heads, and the end of the world otherwise.)
 
 Savage postulates a preference relation over acts, and gives axioms governing that preference relation. He then defines subjective probabilities, or degrees of belief, in terms of preferences. The key move is to define an “at least as likely as” relation between events; I paraphrase here.
 
-> Suppose $A$ and $B$ are constant acts such that $A$ is preferred to $B$. Then $E$ is at least as likely as $F$ just in case the agent either prefers $A_E \amp B_{\sim E}$ (the act that yields $A$ if $E$ obtains, and $B$ otherwise) to $A_F \amp B_{\sim F}$ (the act that yields $A$ if $F$ obtains, and $B$ otherwise), or else is indifferent between $A_E \amp B_{\sim E}$ and $A_F \amp B_{\sim F}$.
+> Suppose $A$ and $B$ are constant acts such that $A$ is preferred to $B$. Then $E$ is at least as likely as $F$ just in case the agent either prefers $A_E {\, \& \,} B_{\sim E}$ (the act that yields $A$ if $E$ obtains, and $B$ otherwise) to $A_F {\, \& \,} B_{\sim F}$ (the act that yields $A$ if $F$ obtains, and $B$ otherwise), or else is indifferent between $A_E {\, \& \,} B_{\sim E}$ and $A_F {\, \& \,} B_{\sim F}$.
 
 The thought behind the definition is that the agent considers $E$ at least as likely as $F$ just in case she would *not* rather bet on $F$ than on $E$).
 
@@ -290,8 +290,8 @@ Allais (1953)[^allais-1953] and Ellsberg (1961)[^ellsberg-1961] propose examples
 > *Independence*. Suppose that $A$ and $A^*$ are two acts that produce the same outcomes in the event that $E$ is false. Then, for any act $B$, one must have
 >
 >
-> * $A$ is preferred to $A^*$ if and only if $A_E \amp B_{\sim E}$ is preferred to $A^*_E \amp B_{\sim E}$
-> * The agent is indifferent between $A$ and $A^*$ if and only if she is indifferent between $A_E \amp B_{\sim E}$ and $A^*_E \amp B_{\sim E}$
+> * $A$ is preferred to $A^*$ if and only if $A_E {\, \& \,} B_{\sim E}$ is preferred to $A^*_E {\, \& \,} B_{\sim E}$
+> * The agent is indifferent between $A$ and $A^*$ if and only if she is indifferent between $A_E {\, \& \,} B_{\sim E}$ and $A^*_E {\, \& \,} B_{\sim E}$
 
 In other words, if two acts have the same consequences whenever $E$ is false, then the agent’s preferences between those two acts should depend only on their consequences when $E$ is true. On Savage’s definition of expected utility, expected utility theory entails Independence. And on Jeffrey’s definition, expected utility theory entails Independence in the presence of the assumption that the states are probabilistically independent of the acts.
 

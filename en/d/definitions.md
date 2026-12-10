@@ -58,7 +58,7 @@ Sometimes a definition is offered neither descriptively nor stipulatively but as
 
 A simple illustration of explication is provided by the definition of ordered pair in set theory. Here, the pair $\langle x,y\rangle$ is defined as the set $\{\{x\}, \{x,y\}\}$. Viewed as an explication, this definition does not purport to capture all aspects of the antecedent uses of ‘ordered pair’ in mathematics (and in ordinary life); instead, it aims to capture the essential uses. The essential fact about our use of ‘ordered pair’ is that it is governed by the principle that pairs are identical iff their respective components are identical:
 
-$$ \langle x, y\rangle = \langle u, v\rangle \text{ iff } x = u \amp y = v. $$
+$$ \langle x, y\rangle = \langle u, v\rangle \text{ iff } x = u \mathbin{\&} y = v. $$
 
 And it can be verified that the above definition satisfies the principle. The definition does have some consequences that do not accord with the ordinary notion. For example, the definition implies that an object $x$ is a member of a member of the pair $\langle x, y\rangle$, and this implication is no part of the ordinary notion. But the mismatch is not an objection to the explication. What is important for explication is not antecedent meaning but function. So long as the latter is preserved, the former can be let go. It is this feature of explication that led W. V. O. Quine (1960, §53) to extol its virtues and to uphold the definition of “ordered pair” as a philosophical paradigm.
 
@@ -86,19 +86,19 @@ The kinds into which we have sorted definitions are not mutually exclusive, nor 
 
 Many definitions—stipulative, descriptive, and explicative—can be analyzed into three elements: the term that is defined $(X)$, an expression containing the defined term $(\ldots X\ldots)$, and another expression $(- - - - - - -)$ that is equated by the definition with this expression. Such definitions can be represented thus:
 
-$$\tag{2} X: \ldots X \ldots \eqdf - - - - - - - . $$
+$$\tag{2} X: \ldots X \ldots \,=_{\textrm{df}}\, - - - - - - - . $$
 
 (We are setting aside ostensive definitions, which plainly require a richer representation.) When the defined term is clear from the context, the representation may be simplified to
 
-$$ \ldots X \ldots \eqdf - - - - - - - . $$
+$$ \ldots X \ldots \,=_{\textrm{df}}\, - - - - - - - . $$
 
-The expression on the left-hand side of ‘$\eqdf$’ (i.e., $\ldots X\ldots)$ is the *definiendum of* the definition, and the expression on the right-hand side is its *definiens*—it being assumed that the definiendum and the definiens belong to the same logical category. Note the distinction between defined term and definiendum: the defined term in the present example is $X$; the definiendum is the unspecified expression on the left-hand side of ‘$\eqdf$’, which may or may not be identical to $X$. (Some authors call the defined term ‘the definiendum’; some others use the expression confusedly, sometimes to refer to the defined term and sometimes to the definiendum proper.) Not all definitions found in the logical and philosophical literature fit under scheme (2). Partial definitions, for example, fall outside the scheme; another example is provided by definitions of logical constants in terms of introduction and elimination rules governing them. Nonetheless, definitions that conform to (2) are the most important, and they will be our primary concern.
+The expression on the left-hand side of ‘$\,=_{\textrm{df}}\,$’ (i.e., $\ldots X\ldots)$ is the *definiendum of* the definition, and the expression on the right-hand side is its *definiens*—it being assumed that the definiendum and the definiens belong to the same logical category. Note the distinction between defined term and definiendum: the defined term in the present example is $X$; the definiendum is the unspecified expression on the left-hand side of ‘$\,=_{\textrm{df}}\,$’, which may or may not be identical to $X$. (Some authors call the defined term ‘the definiendum’; some others use the expression confusedly, sometimes to refer to the defined term and sometimes to the definiendum proper.) Not all definitions found in the logical and philosophical literature fit under scheme (2). Partial definitions, for example, fall outside the scheme; another example is provided by definitions of logical constants in terms of introduction and elimination rules governing them. Nonetheless, definitions that conform to (2) are the most important, and they will be our primary concern.
 
 Let us focus on stipulative definitions and reflect on their logic. Some of the important lessons here carry over, as we shall see, to descriptive and explicative definitions. For simplicity, let us consider the case where a single definition stipulatively introduces a term. (Multiple definitions bring notational complexity but raise no new conceptual issues.) Suppose, then, that a language $L$, the *ground* language, is expanded through the addition of a new term $X$ to an *expanded* language $L^{+}$, where $X$ is stipulatively defined by a definition $\mathcal{D}$ of form (2). What logical rules govern $\mathcal{D}$? What requirements must the definition fulfill?
 
 Before we address these questions, let us take note of a distinction that is not marked in logic books but which is useful in thinking about definitions. In one kind of definition—call it *homogeneous* definition—the defined term and the definiendum belong to the same logical category. So, a singular term is defined via a singular term; a general term via a general term; a sentence via a sentence; and so on. Let us say that a homogeneous definition is *regular* iff its definiendum is identical to the defined term. Here are some examples of regular homogeneous definitions:
 
-$$\tag{3} \begin{align*} 1: 1 &\eqdf \text{the successor of } 0, \\ \text{man}: \text{man} &\eqdf \text{rational animal}, \\ \text{The True}: \text{The True} &\eqdf \text{everything is identical to itself}. \end{align*}$$
+$$\tag{3} \begin{align*} 1: 1 &\,=_{\textrm{df}}\, \text{the successor of } 0, \\ \text{man}: \text{man} &\,=_{\textrm{df}}\, \text{rational animal}, \\ \text{The True}: \text{The True} &\,=_{\textrm{df}}\, \text{everything is identical to itself}. \end{align*}$$
 
 Note that ‘The True’, as defined above, belongs to the category of sentence, not that of singular term.
 
@@ -106,15 +106,15 @@ It is sometimes said that definitions are mere recipes for abbreviations. Thus, 
 
 In the second kind of definition—call it a *heterogeneous* definition—the defined term and the definiendum belong to different logical categories. So, for example, a general term (e.g., ‘man’) may be defined using a sentential definiendum (e.g., ‘$x$ is a man’). For another example, a singular term (e.g., ‘1’) may be defined using a predicate (e.g., ‘is identical to 1’). Heterogeneous definitions are far more common than homogeneous ones. In familiar first-order languages, for instance, it is pointless to define, say, a one-place predicate $G$ by a homogeneous definition. These languages have no resources for forming compound predicates; hence, the definiens of a homogeneous definition of $G$ is bound to be atomic. In a heterogeneous definition, however, the definiens can easily be complex; for example,
 
-$$\tag{4} Gx \eqdf x \gt 3 \amp x \lt 10. $$
+$$\tag{4} Gx \,=_{\textrm{df}}\, x \gt 3 \mathbin{\&} x \lt 10. $$
 
 If the language has a device for nominalization of predicates—e.g., a class abstraction operator—we could give a different sort of heterogeneous definition for *G*:
 
-$$\tag{5} \text{the class of } G \text{s} \eqdf \text{the class of numbers between 3 and 10.}$$
+$$\tag{5} \text{the class of } G \text{s} \,=_{\textrm{df}}\, \text{the class of numbers between 3 and 10.}$$
 
 Observe that a heterogeneous definition such as (4) is not a mere abbreviation. For one thing, we regard the expression $x$ in it as a genuine variable which admits of substitution and binding. So, the definiendum *Gx* is not a *mere* abbreviation for the definiens. Moreover, if such definitions were abbreviations, they would be subject to the requirement that the definiendum must be *shorter* than the definiens, but no such requirement exists. On the other hand, genuine requirements on definitions would make little sense. The following stipulation is not a legitimate definition:
 
-$$\tag{6} Gx \eqdf x \gt y \amp x \lt 10. $$
+$$\tag{6} Gx \,=_{\textrm{df}}\, x \gt y \mathbin{\&} x \lt 10. $$
 
 But if it is viewed as a mere abbreviation, there is nothing illegitimate about it. (Indeed, mathematicians routinely make use of abbreviations of this kind, suppressing variables that are temporarily uninteresting.)
 
@@ -174,11 +174,11 @@ For concreteness, let us fix the ground language $L$ to be a classical first-ord
 
 The normal form of definitions can be specified as follows. The definitions of names $a, n$-ary predicates $H$, and $n$-ary function symbols $f$ must be, respectively, of the following forms:
 
-$$\begin{align} \tag{7} a = x &\eqdf \psi(x), \\ \tag{8} H(x_{1},\ldots , x_{n}) &\eqdf \phi\,(x_{1},\ldots, x_{n}), \\ \tag{9} f(x_{1},\ldots,x_{n})= y &\eqdf \chi(x_{1},\ldots, x_{n}, y), \end{align}$$
+$$\begin{align} \tag{7} a = x &\,=_{\textrm{df}}\, \psi(x), \\ \tag{8} H(x_{1},\ldots , x_{n}) &\,=_{\textrm{df}}\, \phi\,(x_{1},\ldots, x_{n}), \\ \tag{9} f(x_{1},\ldots,x_{n})= y &\,=_{\textrm{df}}\, \chi(x_{1},\ldots, x_{n}, y), \end{align}$$
 
 where the variables $x_{1}$, …, $x_{n}$, $y$ are all distinct, and the definiens in each case satisfies conditions that can be separated into a general and a specific part.[^note-7] The general condition on the definiens is the same in each case: it must not contain the defined term or any free variables other than those in the definiendum. The general conditions remain the same when the traditional account of definition is applied to non-classical logics (e.g., to many-valued and modal logics). The specific conditions are more variable. In classical logic, the specific condition on the definiens $\psi(x)$ of (7) is that it satisfy an existence and uniqueness condition: that it be provable that something satisfies $\psi(x)$ and that at most one thing satisfies $\psi(x)$.[^note-8] There are no specific conditions on (8), but the condition on (9) parallels that on (7). An existence and uniqueness claim must hold: the universal closure of the formula
 
-$$\begin{align} \exists y\,\chi(x_{1},\ldots, x_{n}, y) \amp \forall u\forall v[&\chi(x_{1},\ldots, x_{n}, u) \\ &\amp\ \chi(x_{1},\ldots, x_{n}, v) \rightarrow u = v] \end{align}$$
+$$\begin{align} \exists y\,\chi(x_{1},\ldots, x_{n}, y) \mathbin{\&} \forall u\forall v[&\chi(x_{1},\ldots, x_{n}, u) \\ &\mathbin{\&}\ \chi(x_{1},\ldots, x_{n}, v) \rightarrow u = v] \end{align}$$
 
 must be provable.[^note-9]
 
@@ -188,7 +188,7 @@ Definitions that conform to (7)–(9) are heterogeneous; the definiendum is sent
 
 The traditional account makes possible simple logical rules for definitions and also a simple semantics for the expanded language. Suppose definition $\mathcal{D}$ has a sentential definiendum. (In classical logic, all definitions can easily be transformed to meet this condition.) Let $\mathcal{D}$ be
 
-$$\tag{10} \phi(x_{1},\ldots,x_{n}) \eqdf \psi(x_{1},\ldots, x_{n}), $$
+$$\tag{10} \phi(x_{1},\ldots,x_{n}) \,=_{\textrm{df}}\, \psi(x_{1},\ldots, x_{n}), $$
 
 where $x_{1}$, …, $x_{n}$ are all the variables free in either *φ* or *ψ*. And let $\phi(t_{1},\ldots,t_{n})$ and $\psi(t_{1},\ldots,t_{n})$ result by the simultaneous substitution of terms $t_{1}$, …, $t_{n}$ for $x_{1}$, …, $x_{n}$ in, respectively, $\phi(x_{1},\ldots, x_{n})$ and $\psi(x_{1},\ldots, x_{n})$; changing bound variables as necessary. Then the rules of inference governing $\mathcal{D}$ are simply these:
 
@@ -200,19 +200,19 @@ Note that the inferential force of adding definition (10) to the language is the
 
 $$\tag{11} \phi(x_{1},\ldots, x_{n}) \leftrightarrow \psi(x_{1},\ldots,x_{n}). $$
 
-However, this similarity in the logical behavior of (10) and (11) should not obscure the great differences between the biconditional (‘$\leftrightarrow$’) and definitional equivalence (‘$\eqdf$’). The former is a sentential connective, but the latter is trans-categorical: not only formulas, but also predicates, names, and items of other logical categories can occur on the two sides of ‘$\eqdf$’. Moreover, the biconditional can be iterated—e.g., $((\phi \leftrightarrow \psi) \leftrightarrow \chi)$—but not definitional equivalence. Finally, a term can be introduced by a stipulative definition into a ground language whose logical resources are confined, say, to classical conjunction and disjunction. This is perfectly feasible, even though the biconditional is not expressible in the language. In such cases, the inferential role of the stipulative definition is not mirrored by any formula of the extended language.
+However, this similarity in the logical behavior of (10) and (11) should not obscure the great differences between the biconditional (‘$\leftrightarrow$’) and definitional equivalence (‘$\,=_{\textrm{df}}\,$’). The former is a sentential connective, but the latter is trans-categorical: not only formulas, but also predicates, names, and items of other logical categories can occur on the two sides of ‘$\,=_{\textrm{df}}\,$’. Moreover, the biconditional can be iterated—e.g., $((\phi \leftrightarrow \psi) \leftrightarrow \chi)$—but not definitional equivalence. Finally, a term can be introduced by a stipulative definition into a ground language whose logical resources are confined, say, to classical conjunction and disjunction. This is perfectly feasible, even though the biconditional is not expressible in the language. In such cases, the inferential role of the stipulative definition is not mirrored by any formula of the extended language.
 
 The traditional account of definitions should not be viewed as *requiring* definitions to be in normal form. The only requirements that it imposes are (i) that the definiendum contain the defined term; (ii) that the definiendum and the definiens belong to the same logical category; and (iii) the definition satisfies Conservativeness and Eliminability. So long as these requirements are met, there are no further restrictions. The definiendum, like the definiens, can be complex; and the definiens, like the definiendum, can contain the defined term. So, for example, there is nothing *formally* wrong if the definition of the functional expression ‘the number of’ has as its definiendum the formula ‘the number of $F$s is the number of $G$s’. The role of normal forms is only to provide an easy way of ensuring that definitions satisfy Conservativeness and Eliminability; they do not provide the only legitimate format for stipulatively introducing a term. Thus, the reason why (4) is, but (6) is not, a legitimate definition is not that (4) is in normal form and (6) is not.
 
-$$\begin{align*} \tag{4} Gx &\eqdf x \gt 3 \amp x \lt 10. \\ \tag{6} Gx &\eqdf x \gt y \amp x \lt 10. \end{align*}$$
+$$\begin{align*} \tag{4} Gx &\,=_{\textrm{df}}\, x \gt 3 \mathbin{\&} x \lt 10. \\ \tag{6} Gx &\,=_{\textrm{df}}\, x \gt y \mathbin{\&} x \lt 10. \end{align*}$$
 
 The reason is that (4) respects, but (6) does not, the two criteria. (The ground language is assumed here to contain ordinary arithmetic; under this assumption, the second definition implies a contradiction.) The following two definitions are also not in normal form:
 
-$$\begin{align*} \tag{12} Gx &\eqdf (x \gt 3 \amp x \lt 10) \amp y = y. \\ \tag{13} Gx &\eqdf [x = 0 \amp(G0 \vee G1)] \vee [x = 1 \amp ({\sim}G0 \amp {\sim}G1)]. \end{align*}$$
+$$\begin{align*} \tag{12} Gx &\,=_{\textrm{df}}\, (x \gt 3 \mathbin{\&} x \lt 10) \mathbin{\&} y = y. \\ \tag{13} Gx &\,=_{\textrm{df}}\, [x = 0 \mathbin{\&}(G0 \vee G1)] \vee [x = 1 \mathbin{\&} ({\sim}G0 \mathbin{\&} {\sim}G1)]. \end{align*}$$
 
 But both should count as legitimate under the traditional account, since they meet the Conservativeness and Eliminability criteria. It follows that the two definitions can be put in normal form. Definition (12) is plainly equivalent to (4), and definition (13) is equivalent to (14):
 
-$$\tag{14} Gx \eqdf x = 0. $$
+$$\tag{14} Gx \,=_{\textrm{df}}\, x = 0. $$
 
 Observe that the definiens of (13) is not logically equivalent to any $G$-free formula. Nevertheless, the definition has a normal form.
 
@@ -226,11 +226,11 @@ Here the first equation—called the *base* clause—defines the value of the fu
 
 It is a part of our ordinary practice that we sometimes define terms not absolutely but conditionally. We sometimes affirm a definition not outright but within the scope of a condition, which may either be left tacit or may be set down explicitly. So, for example, we may define *F*(*x*, *y*) to express the notion “first cousin once removed” by stipulating that
 
-$$\tag{16} \begin{align} F(x, y) \eqdf \exists u\exists v (&u \text{ is a parent of } x \\ &\amp\ v \text{ is a grand parent of } y \\ &\amp\ u \text{ is a sibling of } v), \end{align}$$
+$$\tag{16} \begin{align} F(x, y) \,=_{\textrm{df}}\, \exists u\exists v (&u \text{ is a parent of } x \\ &\mathbin{\&}\ v \text{ is a grand parent of } y \\ &\mathbin{\&}\ u \text{ is a sibling of } v), \end{align}$$
 
 where it is understood that the variables range over humans. For another example, when defining division, we may explicitly set down as a condition on the definition that the divisor not be 0. We may stipulate that
 
-$$\tag{17} (y/x = z) \eqdf (y = x . z), $$
+$$\tag{17} (y/x = z) \,=_{\textrm{df}}\, (y = x . z), $$
 
 but with the proviso that $ x \neq 0 $. This practice may appear to violate the Eliminability criterion, for it appears that conditional definitions do not ensure the eliminability of the defined terms in all sentences. Thus (16) does not enable us to prove the equivalence of
 
@@ -244,11 +244,11 @@ However, if there is a violation of Eliminability here, it is a superficial one,
 
 The second way—the way that conforms best to our actual formal practices—is to understand the applications of the defined term in cases where the antecedent condition fails as “don’t care cases” and to make a suitable stipulation concerning such applications. So, we may stipulate that nothing other than a human has first cousins once removed, and we may stipulate that the result of dividing any number by 0 is 0. Thus we may replace (17) by
 
-$$\tag{20} (y/x = z) \eqdf [x \neq 0 \amp y = x.z] \vee [x = 0 \amp z = 0]. $$
+$$\tag{20} (y/x = z) \,=_{\textrm{df}}\, [x \neq 0 \mathbin{\&} y = x.z] \vee [x = 0 \mathbin{\&} z = 0]. $$
 
 The resulting definitions satisfy the Eliminability criterion. The second way forces us to exercise care in reading sentences with defined terms. So, for example, the sentence
 
-$$\tag{21} \exists x \exists y \exists z(x \gt y \amp x/z = y/z), $$
+$$\tag{21} \exists x \exists y \exists z(x \gt y \mathbin{\&} x/z = y/z), $$
 
 though true when division in defined as in (20), does not express an interesting mathematical truth but one that is merely a byproduct of our treatment of the “don’t care cases.” Despite this cost, the gain in simplicity in the notion of proof may well warrant, in some contexts, the move to a definition such as (20).
 
@@ -258,7 +258,7 @@ See Suppes 1957 for a different perspective on conditional definitions.
 
 The above viewpoint allows the traditional account to bring within its fold ideas that might at first sight seem contrary to it. It is sometimes suggested that a term $X$ can be introduced axiomatically, that is, by laying down as axioms certain sentences of the expanded language $L^{+}$. The axioms are then said to *implicitly* define $X$. This idea is easily accommodated within the traditional account. Let a *theory* be a set of sentences of the expanded language $L^{+}$. Then, to say that a theory $T^*$ is an *implicit* (*stipulative*) *definition of X* is to say that $X$ is governed by the definition
 
-$$ \phi \eqdf \text{The True}, $$
+$$ \phi \,=_{\textrm{df}}\, \text{The True}, $$
 
 where *φ* is the conjunction of the members of $T^*$. (If $T^*$ is infinite then a stipulation of the above form will be needed for each sentence *ψ* in $T^*$.)[^note-11] The definition is legitimate, according to the traditional account, so long as it meets the Conservativeness and Eliminability criteria. If it does meet these criteria, let us call $T^*$ *admissible* (*for a definition* *of X*). So, the traditional account accommodates the idea that theories can stipulatively introduce new terms, but it imposes a strong demand: the theories must be admissible.[^note-12]
 
@@ -310,11 +310,11 @@ Another departure from the traditional theory begins with the idea not that the 
 
 **(22)**
 
-$z$ is a liar $\eqdf$ all propositions asserted by $z$ are false;
+$z$ is a liar $\,=_{\textrm{df}}\,$ all propositions asserted by $z$ are false;
 
 **(23)**
 
-$z$ belongs to $\mathbf{N}$ $\eqdf$ $z$ belongs to every inductive class, where a class is inductive when it contains 0 and is closed under the successor operation.
+$z$ belongs to $\mathbf{N}$ $\,=_{\textrm{df}}\,$ $z$ belongs to every inductive class, where a class is inductive when it contains 0 and is closed under the successor operation.
 
 Russell argued that such definitions involve a subtle kind of vicious circle. The definiens of the first definition invokes, Russell thought, the totality of all propositions, but the definition, if legitimate, would result in propositions that can only be defined by reference to this totality. Similarly, the second definition attempts to define the class $\mathbf{N}$ by reference to all classes, which includes the class $\mathbf{N}$ that is being defined. Russell maintained that such definitions are illegitimate. And he imposed the following requirement—called, the “Vicious-Circle Principle”—on definitions and concepts. (Henri Poincaré had also proposed a similar idea.)
 
@@ -338,7 +338,7 @@ For further discussion of the Vicious-Circle Principle, see Russell 1908, Whiteh
 
 The paradoxes can also be used to motivate a conclusion that is the very opposite to Russell’s. Consider the following definition of a one-place predicate $G$:
 
-$$\tag{24} \begin{align*} Gx \eqdf x = \text{Socrates} &\vee (x = \text{Plato} \amp Gx) \\ &\vee (x = \text{Aristotle} \amp {\sim}Gx). \end{align*}$$
+$$\tag{24} \begin{align*} Gx \,=_{\textrm{df}}\, x = \text{Socrates} &\vee (x = \text{Plato} \mathbin{\&} Gx) \\ &\vee (x = \text{Aristotle} \mathbin{\&} {\sim}Gx). \end{align*}$$
 
 This definition is essentially circular; it is not reducible to one in normal form. Still, intuitively, it provides substantial guidance on the use of $G$. The definition dictates, for instance, that Socrates falls under $G$, and that nothing apart from the three ancient philosophers mentioned does so. The definition leaves unsettled the status of only two objects, namely, Plato and Aristotle. If we suppose that Plato falls under $G$, the definition yields that Plato does fall under $G$ (since Plato satisfies the definiens), thus confirming our supposition. The same thing happens if we suppose the opposite, namely, that Plato does not fall under $G$; again our supposition is confirmed. With Aristotle, any attempt to decide whether he falls under $G$ lands us in an even more precarious situation: if we suppose that Aristotle falls under $G$, we are led to conclude by the definition that he does not fall under $G$ (since he does not satisfy the definiens); and, conversely, if we suppose that he does not fall under $G$, we are led to conclude that he does. But even on Plato and Aristotle, the behavior of $G$ is not unfamiliar: $G$ is behaving here in the way the concept of truth behaves on the Truth Teller (“What I am now saying is true”) and the Liar (“What I am now saying is not true”). More generally, there is a strong parallel between the behavior of the concept of truth and that of concepts defined by circular definitions. Both are typically well defined on a range of cases, and both display a variety of unusual logical behavior on the other cases. Indeed, all the different kinds of perplexing logical behavior found with the concept of truth are found also in concepts defined by circular definitions. This strong parallelism suggests that since truth is manifestly a legitimate concept, so also are concepts defined by circular definitions such as (18). The paradoxes, according to this viewpoint, cast no doubt on the legitimacy of the concept of truth. They show only that the logic and semantics of circular concepts is different from that of non-circular ones. This viewpoint is developed in the *revision theory of definitions*.
 
@@ -358,7 +358,7 @@ Revision processes help provide a semantics for circular definitions.[^note-14] 
 
 Let us observe some general features of the revision theory of definitions. (i) Under this theory, the logic and semantics of non-circular definitions—i.e., definitions in normal form—remain the same as in the traditional account. The introduction and elimination rules hold unrestrictedly, and revision stages are dispensable. The deviations from the traditional account occur only over circular definitions. (ii) Under the theory, circular definitions do not disturb the logic of the ground language. Sentences containing defined terms are subject to the same logical laws as sentences of the ground language. (iii) Conservativeness holds. No definition, no matter how vicious the circularity in it, entails anything new in the ground language. Even the utterly paradoxical definition
 
-$$ Gx \eqdf {\sim}Gx $$
+$$ Gx \,=_{\textrm{df}}\, {\sim}Gx $$
 
 respects the Conservativeness requirement. (iv) Eliminability fails to hold. Sentences of the expanded language are not, in general, reducible to those of the ground language. This failure has two sources. First, revision theory fixes the use, in assertion and argument, of sentences of the expanded language but without reducing the sentences to those of the ground language. The theory thus meets the Use criterion, but not the stronger one of Eliminability. Second, in this theory, a definition can add logical and expressive power to a ground language. The addition of a circular definition can result in the definability of new sets. This is another reason why Eliminability fails.
 

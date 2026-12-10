@@ -84,11 +84,11 @@ $x$ was a member of the Beatles,
 
 which, together with a comprehension axiom for classes, invites the error of thinking that this propositional function is an entity that determines a class containing John, Paul, George and Ringo, consider the proposition $p$ and its argument:
 
-$$(p~x/a; q) \amp q\equiv x=a\vee x=b \vee x=c \vee x=d.$$
+$$(p~x/a; q) \mathbin{\&} q\equiv x=a\vee x=b \vee x=c \vee x=d.$$
 
 In other words,
 
-$q$ is the proposition that results from $p$ by the substitution of $x$ for all occurrences of $a$ $\amp$ $q$ is true if and only if $x$ is either John, Paul$,$ George, or Ringo$.$
+$q$ is the proposition that results from $p$ by the substitution of $x$ for all occurrences of $a$ $\mathbin{\&}$ $q$ is true if and only if $x$ is either John, Paul$,$ George, or Ringo$.$
 
 So, the correct values for $x$ make $q$ true. However,
 
@@ -100,7 +100,7 @@ John Lennon = John Lennon, John Lennon.
 
 In general, Russell can define the relation $\in$ that mimics class membership in terms of the truth of the result of substitution:
 
-$$x\in p~ x/a\equiv_{df} (p~x/a; q)\amp q.$$
+$$x\in p~ x/a\equiv_{df} (p~x/a; q)\mathbin{\&} q.$$
 
 However, ‘$p~x/a$’ does not denote a class. It is an incomplete symbol that has meaning only in the context of a larger expressions like the ones above that describe substitution relations between propositions.
 

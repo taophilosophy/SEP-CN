@@ -187,11 +187,11 @@ It seems obvious that the Petrograd game is worth more than the St. Petersburg g
 
 Is the Petrograd game worth more than the St. Petersburg game because the outcomes of the Petrograd game *dominate* those of the St. Petersburg game? In this context, dominance means that the player will always win \$1 more regardless of which state of the world turns out to be the true state, that is, regardless of how many times the coin is flipped. The problem is that it is easy to imagine versions of the Petrograd game to which the dominance principle would not be applicable. Imagine, for instance, a version of the Petrograd game that is exactly like the one in Table 1 except that for some very improbable outcome (say, if the coin lands heads for the first time on the 100ᵗʰ flip) the player wins 1 unit *less* than in the St. Petersburg game. This game, the Petrogradskij game, does not dominate the St. Petersburg game. However, since it is almost certain that the player will be better off by playing the Petrogradskij game a plausible decision theory should be able to explain why the Petrogradskij game is worth more than the St. Petersburg game.
 
-Colyvan claims that we can solve this puzzle by introducing a new version of expected utility theory called Relative Expected Utility Theory (REUT). According to REUT we should calculate the difference in expected utility between the two options for each possible outcome. Formally, the relative expected utility ($\reu$) of act $A_k$ over $A_l$ is
+Colyvan claims that we can solve this puzzle by introducing a new version of expected utility theory called Relative Expected Utility Theory (REUT). According to REUT we should calculate the difference in expected utility between the two options for each possible outcome. Formally, the relative expected utility ($\textit{REU}$) of act $A_k$ over $A_l$ is
 
-$$ \reu(A_k,A_l) = \sum_{i=1}^n p_i(u_{ki} - u_{li}). $$
+$$ \textit{REU}(A_k,A_l) = \sum_{i=1}^n p_i(u_{ki} - u_{li}). $$
 
-According to Colyvan, it is rational to choose $A_k$ over $A_l$ if and only if $\reu(A_k,A_l) \gt 0$.
+According to Colyvan, it is rational to choose $A_k$ over $A_l$ if and only if $\textit{REU}(A_k,A_l) \gt 0$.
 
 Colyvan’s REUT neatly explains why the Petrograd game is worth more than the St. Petersburg game because the relative expected utility is 1. REUT also explains why the Petrogradskij game is worth more than the St. Petersburg game: the difference in expected utility is $1 - (\frac{1}{2})^{100}$ which is > 0.
 

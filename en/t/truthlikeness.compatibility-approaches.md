@@ -44,7 +44,7 @@ First, suppose that all the worlds in the range of $A$ are exactly the same dist
 
 > ***The uniform distance principle***: If the worlds in the range of $A$ are of a uniform distance $d$ from the actual world then the distance of $A$ from the actual world is also $d$.
 
-Note that *average* and *min-max-average* both obey *uniform distance* while *min-sum-average* does not. *min-sum-average* is based on the intuition that adding new disjuncts decreases truthlikeness, unless the new disjunct improves the minimum distance. For example, on *min-sum-average* if it is hot and rainy, the false proposition $(h \amp{\sim}r)\vee({\sim}h \amp r)$ is further from the truth than either of its two false disjuncts, even though both disjuncts are the same distance from the truth.
+Note that *average* and *min-max-average* both obey *uniform distance* while *min-sum-average* does not. *min-sum-average* is based on the intuition that adding new disjuncts decreases truthlikeness, unless the new disjunct improves the minimum distance. For example, on *min-sum-average* if it is hot and rainy, the false proposition $(h \mathbin{\&}{\sim}r)\vee({\sim}h \mathbin{\&} r)$ is further from the truth than either of its two false disjuncts, even though both disjuncts are the same distance from the truth.
 
 Let $A^{v/u}$ be any proposition that differs from $A$ only in that it contains $v$ rather than $u$, and suppose that $v$ is closer to the actual world than $u$. Clearly $A^{v/u}$ cannot be *further* from the actual world than $A$ is.
 

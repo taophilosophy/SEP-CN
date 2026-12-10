@@ -227,11 +227,11 @@ Williamson supports the thesis that knowledge of metaphysical modality is a spec
 
 **(NEC)**
 
-$\Box A \text{ iff } (\neg A \boxarrow \bot)$ (it is necessary that $A$ *iff* if it were not the case that $A$ a contradiction would follow)
+$\Box A \text{ iff } (\neg A \mathrel{{\Box}\kern-1.5pt\raise1pt{\rightarrow}} \bot)$ (it is necessary that $A$ *iff* if it were not the case that $A$ a contradiction would follow)
 
 **(POS)**
 
-$\Diamond A \text{ iff } \neg (A \boxarrow \bot)$ (it is possible that $A$ *iff* it is not the case that if $A$ were true a contradiction would follow)
+$\Diamond A \text{ iff } \neg (A \mathrel{{\Box}\kern-1.5pt\raise1pt{\rightarrow}} \bot)$ (it is possible that $A$ *iff* it is not the case that if $A$ were true a contradiction would follow)
 
 Thus, we can identify the following two key theses in Williamson’s counterfactual theory:
 
@@ -256,7 +256,7 @@ As Williamson explains, the general procedure we use to arrive at (Rock) is the 
 
 > [O]ne supposes the antecedent and develops the supposition, adding further judgments within the supposition by reasoning, offline predictive mechanisms, and other offline judgments. The imagining may but need not be perceptual imagining. All of one’s background beliefs are available from within the scope of the supposition as a description of one’s actual circumstances for the purposes of comparison with the counterfactual circumstances… Some but not all of one’s background knowledge and beliefs are also available within the scope of the supposition as a description of the counterfactual circumstances, according to complex criteria… To a first approximation: one asserts the counterfactual conditional if and only if the development [of the antecedent] eventually leads one to add the consequent. (2007: 152–153)
 
-The same procedure can be applied to evaluate the counterfactuals that figure in (NEC) and (POS), in order to gain modal knowledge. Based on the logical equivalence in (POS), we can come to know “$\diamond A$” by knowing “$\neg(A \boxarrow \bot)$”. And we know the latter through a counterfactual development, much like in the (Rock) example. For example, we might assess whether it is *metaphysically possible* for the rock to have ended in the lake, by using the logical equivalence (POS). The simple procedure will be to counterfactually suppose that the rock did end in the lake and check whether a contradiction would follow, as we develop that supposition in imagination as “realistically” as we can (2007: 142).
+The same procedure can be applied to evaluate the counterfactuals that figure in (NEC) and (POS), in order to gain modal knowledge. Based on the logical equivalence in (POS), we can come to know “$\diamond A$” by knowing “$\neg(A \mathrel{{\Box}\kern-1.5pt\raise1pt{\rightarrow}} \bot)$”. And we know the latter through a counterfactual development, much like in the (Rock) example. For example, we might assess whether it is *metaphysically possible* for the rock to have ended in the lake, by using the logical equivalence (POS). The simple procedure will be to counterfactually suppose that the rock did end in the lake and check whether a contradiction would follow, as we develop that supposition in imagination as “realistically” as we can (2007: 142).
 
 **(Rock-POS)**
 
@@ -264,7 +264,7 @@ If the rock had ended in the lake no contradiction would have followed.
 
 If (Rock-POS) is true, we are warranted in asserting that it is metaphysically possible for the rock to have ended in the lake.
 
-In addition, based on the logical equivalence (NEC), we can come to know “$\Box A$” by knowing “$\neg A \boxarrow \bot$”. And we know the latter through a counterfactual development of the antecedent of the counterfactual (“$\neg A$”), much like in the (Rock) example. If the counterfactual development of “$\neg A$” yields a contradiction (i.e., the consequent of the counterfactual in question), we assent to the counterfactual and thereby come to know that A is necessary. To take another example from Williamson:
+In addition, based on the logical equivalence (NEC), we can come to know “$\Box A$” by knowing “$\neg A \mathrel{{\Box}\kern-1.5pt\raise1pt{\rightarrow}} \bot$”. And we know the latter through a counterfactual development of the antecedent of the counterfactual (“$\neg A$”), much like in the (Rock) example. If the counterfactual development of “$\neg A$” yields a contradiction (i.e., the consequent of the counterfactual in question), we assent to the counterfactual and thereby come to know that A is necessary. To take another example from Williamson:
 
 > If we know enough chemistry, our counterfactual development of the supposition that gold is [not] the element with atomic number 79 will generate a contradiction. (2007: 164)
 

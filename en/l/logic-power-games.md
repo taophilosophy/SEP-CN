@@ -130,7 +130,7 @@ Properties of these relations can be expressed by means of modal logics. To do s
 
 The interpretation in a model $M$ based on such a frame, for $R \in \{\preceq, \prec, \sim\}$, is then as follows (note that these modalities are normal):
 
-$$ M,w \models \Diamond^{R}_i \varphi\enskip \mbox{ if and only if }\enskip M,w^{\prime} \models \varphi, \mbox{ for some } w^{\prime} \mbox{ with } w R_i w^{\prime}$$
+$$ M,w \models \Diamond^{R}_i \varphi\hspace{.5em} \mbox{ if and only if }\hspace{.5em} M,w^{\prime} \models \varphi, \mbox{ for some } w^{\prime} \mbox{ with } w R_i w^{\prime}$$
 
 The relations in question often come with extra properties. For instance, $\preceq_i$ is usually taken to satisfy the following:
 
@@ -146,7 +146,7 @@ However this is not the case for connectedness, as modal languages such as this 
 
 To characterize connectedness we need to introduce a special type of operator: the universal (or global) modality (Goranko & Passy 1992)[^goranko-1992]. This modality expresses properties of all the states in a domain $W$ of a model $M$ and it is interpreted as follows.
 
-$$ M,w \models A\varphi \enskip\mbox{ if and only if }\enskip M,w^{\prime} \models \varphi, \mbox{ for all } w^{\prime} \in W$$
+$$ M,w \models A\varphi \hspace{.5em}\mbox{ if and only if }\hspace{.5em} M,w^{\prime} \models \varphi, \mbox{ for all } w^{\prime} \in W$$
 
 The formula $\neg A \neg \varphi$ will be abbreviated $E\varphi$. The symbol $E$ is the existential dual of $A$ and it indicates that a certain formula holds at some state in the model. With the global modality we have a genuine addition of expressivity (together with further costs and further gains, as shown in Goranko & Passy 1992)[^goranko-1992], therefore we can express validity in a model by means of expressing truth in a world, witness the fact that $M,w \models A \varphi$ holds if and only if $ \models_M \varphi$ does.
 
@@ -168,7 +168,7 @@ The relation $\prec_i$, i.e., the relation of strict preference, can be defined 
 
 Irreflexivity is not definable in basic modal logic (Blackburn *et al*. 2001)[^blackburn-2001]. However if the atomic propositions are powerful enough to tell each outcome apart, then irreflexivity becomes definable. For instance let $w_k$ be a variable identifying world $w_k$.[^note-4] We have the following.
 
-**Proposition 3.** $$\models_F w_k \to \neg \Diamond^\prec_i w_k \enskip\mbox{ if and only if }\enskip \prec_i \mbox{ is irreflexive} $$
+**Proposition 3.** $$\models_F w_k \to \neg \Diamond^\prec_i w_k \hspace{.5em}\mbox{ if and only if }\hspace{.5em} \prec_i \mbox{ is irreflexive} $$
 
 Finally, the indifference relation $\sim$ satisfies the properties of reflexivity, transitivity and symmetry. While reflexivity and transitivity are defined analogously to the previous modalities, symmetry is defined as follows.
 
@@ -176,7 +176,7 @@ Finally, the indifference relation $\sim$ satisfies the properties of reflexivit
 
 While the axioms for the first two are similar to the ones for $\preceq_i$, symmetry is characterized as follows
 
-**Proposition 4.** $$\models_F (\psi \to \Box^{\sim}_i \Diamond^{\sim}_i\psi) \enskip\mbox{ if and only if }\enskip \sim_i \mbox{ is symmetric} $$
+**Proposition 4.** $$\models_F (\psi \to \Box^{\sim}_i \Diamond^{\sim}_i\psi) \hspace{.5em}\mbox{ if and only if }\hspace{.5em} \sim_i \mbox{ is symmetric} $$
 
 The three properties above say, together, that each $\sim_i$ is mathematically an **equivalence relation**, i.e., a relation such that
 
@@ -198,7 +198,7 @@ Utility functions naturally induce preference relations, in the following sense.
 
 **Definition 5.** Let $u$ be a utility function. We say that $\succeq^*_i$ **corresponds to** $u$ if the following holds:
 
-$$w \succeq^*_i w' \enskip\textrm{ if and only if }\enskip u_i(w) \geq u_i(w')$$
+$$w \succeq^*_i w' \hspace{.5em}\textrm{ if and only if }\hspace{.5em} u_i(w) \geq u_i(w')$$
 
 Notice how every weak linear order over a finite set of outcomes corresponds to some utility function.
 
@@ -256,7 +256,7 @@ The language used to talk about Coalition Models is **Coalition Logic** (Pauly 2
 
 The satisfaction relation of the formulas of the form $[C]\varphi$ with respect to a pair $M,w$ is defined as follows:
 
-$$M,w\models [C]\varphi \enskip\textrm{if and only if}\enskip \varphi^M\in E_w(C) $$
+$$M,w\models [C]\varphi \hspace{.5em}\textrm{if and only if}\hspace{.5em} \varphi^M\in E_w(C) $$
 
 where, $\varphi^M = \{w\in W \mid M,w\models\varphi\}$.
 

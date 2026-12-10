@@ -141,7 +141,7 @@ Throughout, we use the following notation for counterfactuals due to Robert Stal
 
 **Notation** $A \gt C$ symbolizes the counterfactual *if $A$ were the case, $C$ would be the case* (more precisely: *if it were/had been the case that $A$, it would be/have been the case that $C$* ).
 
-In the philosophical literature, one also sees a different notation due to David Lewis (1973b,c): $A \mathbin{\Box\!\!\rightarrow} C$. (Lewis also uses $A \mathbin{\Diamond\!\!\!\rightarrow} C$ for *might*-counterfactuals.) These notations are about as prevalent in the literature.[^note-5]
+In the philosophical literature, one also sees a different notation due to David Lewis (1973b,c): $A \mathbin{\Box\!\!\rightarrow} C$. (Lewis also uses $A \mathbin{\unicode{x2B26}\!\!\!\rightarrow} C$ for *might*-counterfactuals.) These notations are about as prevalent in the literature.[^note-5]
 
 ### 3.1 Goodman’s Problem
 
@@ -256,15 +256,15 @@ Despite its simplicity, the strict analysis has not been as popular amongst phil
 
 ### 4.1 Strict Conditionals
 
-According to the strict analysis, counterfactuals are **strict conditionals**, meaning their antecedent necessarily implies their consequent. C. I. Lewis introduced $A \strictif C$ for the strict conditional from $A$ to $C$. Nowadays, this is canonically expressed using tools from [modal logic](../l/logic-modal.md).
+According to the strict analysis, counterfactuals are **strict conditionals**, meaning their antecedent necessarily implies their consequent. C. I. Lewis introduced $A \mathbin{\unicode{x297d}} C$ for the strict conditional from $A$ to $C$. Nowadays, this is canonically expressed using tools from [modal logic](../l/logic-modal.md).
 
-Modal logic extends standard propositional logic with two operators: $\Box$ (necessity) and $\Diamond$ (possibility). Roughly, $\Box A$ says “it is necessary that $A$”, while $\Diamond A$ says “it is possible that $A$”. These are analyzed using the notion of an “accessible world”. Intuitively, an accessible world is just a world that is possible in the relevant sense, be it metaphysical, nomological, epistemic, or deontic. Formally, accessibility is represented as a binary relation $R$ over a set of worlds $W$. Thus, $wRv$ says that $v$ is possible from $w$’s perspective, i.e., $w$ can “access” $v$. So $\Box A$ says that $A$ is true at every accessible world, while $\Diamond A$ says that $A$ is true at some accessible world.[^note-12]
+Modal logic extends standard propositional logic with two operators: $\Box$ (necessity) and $\unicode{x2B26}$ (possibility). Roughly, $\Box A$ says “it is necessary that $A$”, while $\unicode{x2B26} A$ says “it is possible that $A$”. These are analyzed using the notion of an “accessible world”. Intuitively, an accessible world is just a world that is possible in the relevant sense, be it metaphysical, nomological, epistemic, or deontic. Formally, accessibility is represented as a binary relation $R$ over a set of worlds $W$. Thus, $wRv$ says that $v$ is possible from $w$’s perspective, i.e., $w$ can “access” $v$. So $\Box A$ says that $A$ is true at every accessible world, while $\unicode{x2B26} A$ says that $A$ is true at some accessible world.[^note-12]
 
-Canonically, $A \strictif C$ is defined as $\Box(A \mathbin{\supset} C)$, where $\supset$ is the material conditional. In other words:
+Canonically, $A \mathbin{\unicode{x297d}} C$ is defined as $\Box(A \mathbin{\supset} C)$, where $\supset$ is the material conditional. In other words:
 
-**Strict Conditional Semantics** $A \strictif C$ is true iff $C$ is true at every accessible world where $A$ is true.
+**Strict Conditional Semantics** $A \mathbin{\unicode{x297d}} C$ is true iff $C$ is true at every accessible world where $A$ is true.
 
-Figure 1 illustrates this semantics. In this minimal model, $A \strictif C$ is true at $w$: every $A$-world with an incoming arrow from $w$ (i.e., $v$ and $u$) is also a $C$-world. By contrast, $C \strictif A$ is false at $w$, since $s$ is not an $A$-world.
+Figure 1 illustrates this semantics. In this minimal model, $A \mathbin{\unicode{x297d}} C$ is true at $w$: every $A$-world with an incoming arrow from $w$ (i.e., $v$ and $u$) is also a $C$-world. By contrast, $C \mathbin{\unicode{x297d}} A$ is false at $w$, since $s$ is not an $A$-world.
 
 ![A model illustrating the strict conditional analysis. There are four worlds: w, v, u, and s. World w can access worlds v, u, and s. Worlds v and u satisfy A, while worlds v, u, and s satisfy C.](../assets/counterfactuals/fig-strict.svg)
 
@@ -276,12 +276,12 @@ The logic of strict conditionals we obtain from this semantics depends on the co
 
 While the strict analysis seems relatively simple and straightforward, it faces an immediate problem: it validates all of the counterfactual fallacies (section 3.3).
 
-* **Antecedent Strengthening:** $A \strictif C \vDash (A \wedge B) \strictif C$
-* **Transitivity:** $A \strictif B, B \strictif C \vDash A \strictif C$
-* **Contraposition:** $A \strictif C \vDash \neg C \strictif \neg A$
-* **SDA:** $(A \vee B) \strictif C \vDash (A \strictif C) \wedge (B \strictif C)$
+* **Antecedent Strengthening:** $A \mathbin{\unicode{x297d}} C \vDash (A \wedge B) \mathbin{\unicode{x297d}} C$
+* **Transitivity:** $A \mathbin{\unicode{x297d}} B, B \mathbin{\unicode{x297d}} C \vDash A \mathbin{\unicode{x297d}} C$
+* **Contraposition:** $A \mathbin{\unicode{x297d}} C \vDash \neg C \mathbin{\unicode{x297d}} \neg A$
+* **SDA:** $(A \vee B) \mathbin{\unicode{x297d}} C \vDash (A \mathbin{\unicode{x297d}} C) \wedge (B \mathbin{\unicode{x297d}} C)$
 
-The reason Antecedent Strengthening holds for $\strictif$ is simple: since $A \wedge B$ entails $A$, every $(A \wedge B)$-world is an $A$-world. Thus, if every accessible $A$-world is a $C$-world (i.e., $A \strictif C$), then so is every accessible $(A \wedge B)$-world (i.e., $(A \wedge B) \strictif C$). The other counterfactual fallacies are validated for similar reasons.
+The reason Antecedent Strengthening holds for $\mathbin{\unicode{x297d}}$ is simple: since $A \wedge B$ entails $A$, every $(A \wedge B)$-world is an $A$-world. Thus, if every accessible $A$-world is a $C$-world (i.e., $A \mathbin{\unicode{x297d}} C$), then so is every accessible $(A \wedge B)$-world (i.e., $(A \wedge B) \mathbin{\unicode{x297d}} C$). The other counterfactual fallacies are validated for similar reasons.
 
 David Lewis (1973b)[^lewis-1973b] and Robert Stalnaker (1968)[^stalnaker-1968] argued the counterexamples to these principles (section 3.3) refuted strict analyses. They concluded one must build a semantics around non-monotonicity (section 5).
 
@@ -431,7 +431,7 @@ Given the limit assumption, the ordering semantics can be equivalently stated as
 
 **Ordering Semantics (simplified with the limit assumption)** $A \gt C$ is true iff all of the closest accessible $A$-worlds are $C$-worlds.
 
-Figure 3 illustrates the ordering semantics. In this model, $A \gt C$ is true at $w$, since the closest $A$-worlds (in this case, $u_1$ and $u_3$), are all $C$-worlds. By contrast, $C \gt A$ is false since there is a closest $C$-world (in fact, both of them, i.e., $v_1$ and $v_2$) that is not an $A$-world. Notice that neither of the corresponding strict conditionals ($A \strictif C$ and $C \strictif A$) are true.
+Figure 3 illustrates the ordering semantics. In this model, $A \gt C$ is true at $w$, since the closest $A$-worlds (in this case, $u_1$ and $u_3$), are all $C$-worlds. By contrast, $C \gt A$ is false since there is a closest $C$-world (in fact, both of them, i.e., $v_1$ and $v_2$) that is not an $A$-world. Notice that neither of the corresponding strict conditionals ($A \mathbin{\unicode{x297d}} C$ and $C \mathbin{\unicode{x297d}} A$) are true.
 
 ![A model of the ordering semantics. The center is world w. The closest worlds to w are C-worlds but not A-worlds. Further away are worlds that are both A-worlds and C-worlds. Further away still are worlds that are A-worlds but not C-worlds.](../assets/counterfactuals/fig-order.svg)
 

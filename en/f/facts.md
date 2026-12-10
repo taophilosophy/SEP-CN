@@ -116,7 +116,7 @@ This suggests that clauses such as “that Sam is sad” can only flank the iden
 
 Another account of expressions such as “the fact that *Fa*” builds on suggestions made by Russell in 1913 (Hochberg 2001)[^hochberg-2001]. Let ‘$\mathbf{T}$’, ‘$\mathbf{A}$’ and ‘$\mathbf{IN}$’ express the relations ‘is a term in’, ‘is an attribute in’ and ‘informs’, respectively. These relations are the formal ontological relations between atomic facts, on the one hand, and their terms (objects), attributes (properties) and forms, on the other hand. Then the structure of “the fact that *Fa* exists” is:
 
-$$ \mathrm{E}![\iota f(\mathbf{T}(a, f) \amp \mathbf{A}(F, f) \amp \mathbf{IN}(\phi x, f))] $$
+$$ \mathrm{E}![\iota f(\mathbf{T}(a, f) \mathbin{\&} \mathbf{A}(F, f) \mathbin{\&} \mathbf{IN}(\phi x, f))] $$
 
 That is, the fact that contains $a$ as a term and $F$ as an attribute and that is of the form $\phi x$ exists. It has also been argued that what underlies talk about an object exemplifying a property is just the relations of being a term in a fact and being an attribute in a fact (Sprigge 1970)[^sprigge-1970].
 
@@ -205,38 +205,38 @@ In this section we deal with some basic modal issues related to facts. More prec
 
 Let $W$ be the set of all possible worlds, $F$ the function which assigns to each world $w$ the set $F_w$ of facts which exist in it, and $F$ the union of all the $F_w s$, i.e., the set of all facts. We assume that $W$ has infinitely many members. This is a reasonable assumption, which will have some importance in what follows with respect to certain entailment claims we are going to make (not having the assumption would force us to distinguish cases). Since we are dealing with theories of facts, we shall also assume that $F$ is non-empty. Although perhaps there are impossible states of affairs or situations, we take it that there are no impossible facts. That is why there is no room for them in our framework.
 
-Where $x$ is a fact, $\ES(x)$ (the *existence-set* of $x$) is the set of all worlds at which $x$ exists. And where $G$ is a set of facts, $\CES(G)$ (the *conjunctive-existence-set* of $G$) is $\cap_{x\in G} \ES(x)$, i.e., the set of worlds at which all elements of $G$ exist, and $\DES(G)$ (the *disjunctive-existence-set* of $G$) is $\cup_{x\in G} \ES(x)$, i.e., the set of worlds at which some elements of $G$ exist. Notice that $\CES(\varnothing) = W$, $\DES(\varnothing) = \varnothing$, and that given any $G \ne \varnothing$, $\CES(G) \subseteq \DES(G)$. (Here and elsewhere, we borrow some vocabulary and symbolism from Fine 1982.)[^fine-1982]
+Where $x$ is a fact, $\textrm{es}(x)$ (the *existence-set* of $x$) is the set of all worlds at which $x$ exists. And where $G$ is a set of facts, $\textrm{ces}(G)$ (the *conjunctive-existence-set* of $G$) is $\cap_{x\in G} \textrm{es}(x)$, i.e., the set of worlds at which all elements of $G$ exist, and $\textrm{des}(G)$ (the *disjunctive-existence-set* of $G$) is $\cup_{x\in G} \textrm{es}(x)$, i.e., the set of worlds at which some elements of $G$ exist. Notice that $\textrm{ces}(\varnothing) = W$, $\textrm{des}(\varnothing) = \varnothing$, and that given any $G \ne \varnothing$, $\textrm{ces}(G) \subseteq \textrm{des}(G)$. (Here and elsewhere, we borrow some vocabulary and symbolism from Fine 1982.)[^fine-1982]
 
 #### 2.1.1 Some Characterization Principles
 
-We shall say that a set of facts $G$ *characterizes* a set of worlds $V$ iff $\CES(G) = V$, and that a fact $x$ *characterizes* a set of worlds $V$ iff $\ES(x) = V$ (no confusion should arise from the ambiguity of ‘characterize’). At this very early point some work can already be done.
+We shall say that a set of facts $G$ *characterizes* a set of worlds $V$ iff $\textrm{ces}(G) = V$, and that a fact $x$ *characterizes* a set of worlds $V$ iff $\textrm{es}(x) = V$ (no confusion should arise from the ambiguity of ‘characterize’). At this very early point some work can already be done.
 
 We assume the following definitions:
 
 * $F^{\#} =$ the set of all contingent facts (i.e., of all facts whose existence-set is not $W$);
 * $P(F) =$ the set of all sets of facts;
 * $P(F)^* =$ the set of all non-empty sets of facts;
-* $\pi(F) =$ the set of all sets of facts $G$ with $G \ne \varnothing$ and $\CES(G) \ne \varnothing$.
+* $\pi(F) =$ the set of all sets of facts $G$ with $G \ne \varnothing$ and $\textrm{ces}(G) \ne \varnothing$.
 
-Of special interest are the following Boolean principles (‘$\setsub$’ refers to the operation of set-theoretic subtraction):
+Of special interest are the following Boolean principles (‘$\mathbin{\backslash}$’ refers to the operation of set-theoretic subtraction):
 
 **B1.**
 
-If $x\in F^{\#}$, then some fact characterizes $W \setsub \ES(x)$;
+If $x\in F^{\#}$, then some fact characterizes $W \mathbin{\backslash} \textrm{es}(x)$;
 
 **B2.**
 
-If $G\in \pi(F)$, then some fact characterizes $\CES(G)$;
+If $G\in \pi(F)$, then some fact characterizes $\textrm{ces}(G)$;
 
 **B3.**
 
-If $G\in P(F)^*$, some fact characterizes $\DES(G)$;
+If $G\in P(F)^*$, some fact characterizes $\textrm{des}(G)$;
 
 **B4.**
 
 Some fact characterizes $W$.
 
-If facts can be negated, then the negation of fact $x$ (if any) will have existence-set $W \setsub \ES(x)$. If facts can be conjoined, then the conjunction of the facts in set $G$ (if any) will have existence-set $\CES(G)$. And if facts can be disjoined, then the disjunction of the facts in set $G$ (if any) will have existence-set $\DES(G)$. One can then understand why we call these principles ‘Boolean’.
+If facts can be negated, then the negation of fact $x$ (if any) will have existence-set $W \mathbin{\backslash} \textrm{es}(x)$. If facts can be conjoined, then the conjunction of the facts in set $G$ (if any) will have existence-set $\textrm{ces}(G)$. And if facts can be disjoined, then the disjunction of the facts in set $G$ (if any) will have existence-set $\textrm{des}(G)$. One can then understand why we call these principles ‘Boolean’.
 
 B1 and B3 together entail B4. Assuming B1 and B4, B2 is equivalent to B3. Notice that if it is assumed that every world contains at least one fact (a principle we shall call ‘*Plenitude*’), then B3 implies B4 (take $G = F)$. Also notice that both B1 and B4 entail *Plenitude*. See Figure 1.
 
@@ -302,7 +302,7 @@ W$4'$ is equivalent to B$2 +$ W$3'$, W$2'$ plus B3 yields W$4'$, W$1'$ plus B2 y
 
 All the previous principles are compatible with there being distinct facts existing at exactly the very same worlds. One may wish to deny that this is possible, and adopt:
 
-*Modal Criterion*. Two facts are identical if they have the same existence-set, i.e., $x = y$ whenever $\ES(x) = \ES(y)$.
+*Modal Criterion*. Two facts are identical if they have the same existence-set, i.e., $x = y$ whenever $\textrm{es}(x) = \textrm{es}(y)$.
 
 This provides a modal criterion for the identity of facts. If *Modal Criterion* is accepted, each B-principle is equivalent to the result of replacing in the principle ‘some fact’ by ‘a unique fact’. The same holds of W2, W$2'$, W4 and W$4'$.
 
@@ -312,17 +312,17 @@ This provides a modal criterion for the identity of facts. If *Modal Criterion* 
 
 #### 2.1.2 Facts as Sets of Worlds, Worlds as Facts, Worlds as Sets (or Pluralities, or Sums) of Facts
 
-There is a view according to which propositions are sets of worlds. One might prefer to identify *facts* with sets of worlds (this is what is done in Restall 2004)[^restall-2004]. On this view, for every fact $x$, $\ES(x) = x$, and for every world $w, F_w = \{x : x\in F$ and $w\in x\}$. *Modal Criterion* is then satisfied. Suppose that all non-empty sets of worlds are facts. This is a very natural option for the view under consideration, and is actually countenanced by Restall. Then the strong W4 is satisfied.
+There is a view according to which propositions are sets of worlds. One might prefer to identify *facts* with sets of worlds (this is what is done in Restall 2004)[^restall-2004]. On this view, for every fact $x$, $\textrm{es}(x) = x$, and for every world $w, F_w = \{x : x\in F$ and $w\in x\}$. *Modal Criterion* is then satisfied. Suppose that all non-empty sets of worlds are facts. This is a very natural option for the view under consideration, and is actually countenanced by Restall. Then the strong W4 is satisfied.
 
 On a dual view, worlds are taken to be sets of facts, a world being identified with its own domain: for every world $w, F_w = w$. On that view, *No Twins* is trivially true. Variants on that view take worlds to be pluralities, or mereological sums of facts. Cresswell (Cresswell 1972)[^cresswell-1972] is in the set camp, Wittgenstein (*TLP*), it seems, in the plurality camp.
 
-Still another view is that worlds are themselves facts (Suszko 1968, Plantinga 1974 and Zalta 1991)[^plantinga-1974][^suszko-1968][^zalta-1991]. A natural claim, on that view, is that each world belongs to its own domain and to it only, i.e., that for every world $w$, $\ES(w) = \{w\}$. If this is accepted, *No Twins* and W2 are true.
+Still another view is that worlds are themselves facts (Suszko 1968, Plantinga 1974 and Zalta 1991)[^plantinga-1974][^suszko-1968][^zalta-1991]. A natural claim, on that view, is that each world belongs to its own domain and to it only, i.e., that for every world $w$, $\textrm{es}(w) = \{w\}$. If this is accepted, *No Twins* and W2 are true.
 
 Here is a simple theory which goes in that direction (Wolniewicz 1982)[^wolniewicz-1982]. Let us take the notion of a fact *containing* another fact as a primitive. We shall use ‘$x \le y$’ for ‘$x$ is contained in $y$’, and we shall take relation $\le$ to be reflexive, antisymmetric and transitive. One option is to define fact containment in modal terms (i.e., define ‘$x \le y$’ as ‘necessarily, $x$ exists if $y$ does’), but we shall remain neutral on this issue.
 
 Let us define a *world* as a maximal fact under the relation of fact-containment: $x$ is a world iff for every fact $y$, if $x \le y$, then $x = y$. We assume that every fact is contained in some world.
 
-We then define the domain $F_w$ of world $w$ to be the set of all facts $w$ contains. Thus the union of all the domains is the set of all facts. Clearly, each world belongs to its own domain and to it only: $\ES(w) = \{w\}$. So (as we previously pointed out) *No Twins* and W2 hold, and *Modal Criterion* is ensured if we accept the principle according to which two facts are identical provided that they are contained in the very same worlds.
+We then define the domain $F_w$ of world $w$ to be the set of all facts $w$ contains. Thus the union of all the domains is the set of all facts. Clearly, each world belongs to its own domain and to it only: $\textrm{es}(w) = \{w\}$. So (as we previously pointed out) *No Twins* and W2 hold, and *Modal Criterion* is ensured if we accept the principle according to which two facts are identical provided that they are contained in the very same worlds.
 
 ### 2.2 Boolean Operations on Facts
 
@@ -336,7 +336,7 @@ $\cdot ^\textbf{n}$ is a total function from $F^{\#}$ to $F^{\#}$;
 
 **N2.**
 
-If $x = y^\textbf{n}$, then $\ES(x) = W \setsub \ES(y)$;
+If $x = y^\textbf{n}$, then $\textrm{es}(x) = W \mathbin{\backslash} \textrm{es}(y)$;
 
 **N3.**
 
@@ -352,7 +352,7 @@ $\cdot^{\textbf{c}}$ is a total function from $\pi(F)$ to $F$;
 
 **C2.**
 
-If $x = G^{\textbf{c}}$, then $\ES(x) = \CES(G)$ (for $G\in \pi(F))$;
+If $x = G^{\textbf{c}}$, then $\textrm{es}(x) = \textrm{ces}(G)$ (for $G\in \pi(F))$;
 
 **C3.**
 
@@ -372,7 +372,7 @@ $\cdot^{\textbf{d}}$ is a total function from $P(F)^*$ to $F$;
 
 **D2.**
 
-If $x = G^{\textbf{d}}$, then $\ES(x) = \DES(G)$ (for $G\in P(F)^*$);
+If $x = G^{\textbf{d}}$, then $\textrm{es}(x) = \textrm{des}(G)$ (for $G\in P(F)^*$);
 
 **D3.**
 
@@ -384,7 +384,7 @@ $(\cup_{K\in G} K)^{\textbf{d}} = (\cup_{K\in G} \{K^{\textbf{d}}\})^{\textbf{d}
 
 The existence of a negation operation ensures the truth of B3. In turn, the existence of an operation of disjunction is ensured if *Modal Criterion* and B3 are accepted—in particular under the view of facts as sets of worlds; in that case, union is a disjunction operation.
 
-Suppose all three operations are accepted (in which case all the Bs are true). It is then possible to define an operation in terms of negation and conjunction which behaves almost exactly like disjunction. Let $\varrho(F)$ be the set of all sets of facts $G$ with $G \ne \varnothing$ and $\DES(G) \ne W$. Where $H$ is any set of facts, we let $\mathbf{n}H$ be $\{x^\textbf{n}$ : $x\in H\cap F^{\#}\}$, the *negative image* of $H$. This disjunction-like operation, $\cdot^{\delta}$, is a (total) function from $\varrho(F)$ to $F^{\#}$ defined by the following condition: $G^{\delta} = (\mathbf{n}G)^{\textbf{{cn}}}$. $\cdot^{\delta}$ behaves like disjunction in that it satisfies the principles resulting from replacing ‘$P(F)^*$’ by ‘$\varrho(F)$’ in D1–D4.
+Suppose all three operations are accepted (in which case all the Bs are true). It is then possible to define an operation in terms of negation and conjunction which behaves almost exactly like disjunction. Let $\varrho(F)$ be the set of all sets of facts $G$ with $G \ne \varnothing$ and $\textrm{des}(G) \ne W$. Where $H$ is any set of facts, we let $\mathbf{n}H$ be $\{x^\textbf{n}$ : $x\in H\cap F^{\#}\}$, the *negative image* of $H$. This disjunction-like operation, $\cdot^{\delta}$, is a (total) function from $\varrho(F)$ to $F^{\#}$ defined by the following condition: $G^{\delta} = (\mathbf{n}G)^{\textbf{{cn}}}$. $\cdot^{\delta}$ behaves like disjunction in that it satisfies the principles resulting from replacing ‘$P(F)^*$’ by ‘$\varrho(F)$’ in D1–D4.
 
 Some extra principles must then presumably be introduced, as we presumably want $^{\textbf{d}}$ and $^{\delta}$ to coincide on $\varrho(F)$. We may just adopt the principle which says this:
 
@@ -500,7 +500,7 @@ As we pointed out above, one view about facts is that to be a fact is to be a tr
 
 By ‘proposition’, we shall mean *truth-bearer*, and remain neutral as to whether truth-bearers are sentences, statements, beliefs or abstract objects expressed by sentences, for instance—except in section 2.4.1.
 
-Each world $w$ has its set $\textrm{T}_w$ of true propositions, and we call $\TS(p)$ (the *truth-set* of $p$) the set of all worlds at which $p$ is true. Where $p$ is a proposition, let $\ES(p)$ (the *existence-set* of $p$) be the set of all worlds at which it exists.
+Each world $w$ has its set $\textrm{T}_w$ of true propositions, and we call $\textrm{ts}(p)$ (the *truth-set* of $p$) the set of all worlds at which $p$ is true. Where $p$ is a proposition, let $\textrm{es}(p)$ (the *existence-set* of $p$) be the set of all worlds at which it exists.
 
 #### 2.4.1 Facts as True Propositions
 
@@ -512,7 +512,7 @@ The world-relative view comes in several variants. Two such variants which will 
 
 There is a conception of propositions according to which they are sets of worlds (see, e.g., Stalnaker 1976)[^stalnaker-1976]. On such a conception, the truth-set of a proposition is the proposition itself, and issues about propositional existence remain: it may be held that propositions exist necessarily, or that their existence is in general world-relative. The first option seems intrinsically the most natural, and a proponent of the world-relative view will most naturally identify the existence-set of a proposition with its truth-set—or so it seems.
 
-Where $w$ is a world, let $P_w$ be the set of propositions which exists in it, and let $P$ be $\cup_{w\in W} P_{w}$, the set of all propositions. On the view that to be a fact is to be a true proposition, the set of facts which exist in world $w$ is the set of all propositions which exist and are true at $w$, i.e., $F_{w} = T_w \cap P_{w}$, and the existence-set of a fact $x$ is $\ES(x) \cap \TS(x)$. (There is a similar view according to which all facts are true propositions, while some true propositions—say, the complex ones—may not be facts, but we leave it aside.) Of course, under the assumption that no proposition can be true without existing, in particular under the assumption that they exist necessarily, for every world $w, F_{w} = T_{w}$, and the existence-set of a fact $x$ is $\TS(x)$.
+Where $w$ is a world, let $P_w$ be the set of propositions which exists in it, and let $P$ be $\cup_{w\in W} P_{w}$, the set of all propositions. On the view that to be a fact is to be a true proposition, the set of facts which exist in world $w$ is the set of all propositions which exist and are true at $w$, i.e., $F_{w} = T_w \cap P_{w}$, and the existence-set of a fact $x$ is $\textrm{es}(x) \cap \textrm{ts}(x)$. (There is a similar view according to which all facts are true propositions, while some true propositions—say, the complex ones—may not be facts, but we leave it aside.) Of course, under the assumption that no proposition can be true without existing, in particular under the assumption that they exist necessarily, for every world $w, F_{w} = T_{w}$, and the existence-set of a fact $x$ is $\textrm{ts}(x)$.
 
 Suppose that propositions exist necessarily. It is plausible to say that propositions can be freely negated, conjoined and disjoined to other propositions. On that view, there are operations of negation, conjunction and disjunction of facts which obey the principles we previously introduced. The resulting view is thus extremely strong. If not all propositions exist necessarily, then questions related to the Boolean operations receive answers which may vary according to the existence-conditions which are imposed on propositions.
 
@@ -537,7 +537,7 @@ Let us say that a property *φ* is a *fact-condition* iff it is a binary relatio
 
 *Determination* clearly entails *Supervenience*.
 
-Let us examine some stronger principles. Let us say that some given facts (jointly) *necessitate* proposition $p$ iff $p$ is true in every world where they all exist. The facts in set $G$ (jointly) necessitate $p$ iff $\CES(G) \subseteq \TS(p)$. Let us also say that some given facts (jointly) *make true* proposition $p$ in world $w$ iff they all exist in $w$ and they necessitate the proposition. Let us finally say that proposition $p$ *represents* some given facts iff in every world where $p$ is true, some of them exist. Proposition $p$ represents the facts in $G$ iff $\TS(p) \subseteq \DES(G)$.
+Let us examine some stronger principles. Let us say that some given facts (jointly) *necessitate* proposition $p$ iff $p$ is true in every world where they all exist. The facts in set $G$ (jointly) necessitate $p$ iff $\textrm{ces}(G) \subseteq \textrm{ts}(p)$. Let us also say that some given facts (jointly) *make true* proposition $p$ in world $w$ iff they all exist in $w$ and they necessitate the proposition. Let us finally say that proposition $p$ *represents* some given facts iff in every world where $p$ is true, some of them exist. Proposition $p$ represents the facts in $G$ iff $\textrm{ts}(p) \subseteq \textrm{des}(G)$.
 
 Our definition of truthmaking fails to capture the explanatory character of the notion people have usually in mind when they talk about truth*making*. If something makes a given proposition true, it is usually assumed, then the existence of that thing explains the truth of the proposition. Now it should be clear that truthmaking as we have defined it is not explanatory in this sense. For everything whatsoever is a truthmaker (in our sense) for any necessary proposition, while arguably, the obtaining of the fact that Philipp lives in Geneva fails to explain the truth of your favourite tautology. Or again, consider Socrates and its singleton-set, {Socrates}. It may be argued, as we previously stressed, that granted that there are such things as the fact that Socrates exists and the fact that {Socrates} exists, these two facts obtain in exactly the same worlds. Assume this is the case. Now some may be happy with the view that the fact that Socrates exists is a truthmaker (in the usual sense) for the proposition that Socrates exists—and so with the view that the obtaining of the fact explains the truth of the proposition, but the view that the truth of that proposition is explained by the obtaining of the fact that the singleton exists is highly implausible. Yet if the fact that Socrates exists is a truthmaker (in our sense) for the proposition that Socrates exists, then the fact that the singleton exists is also a truthmaker (in our sense) for that proposition.
 
@@ -549,38 +549,38 @@ Let us now turn to the stronger principles. A very strong principle connecting p
 
 **P1.**
 
-$\forall p\in P^{\circ} \exists x\in F \, \ES(x) = \TS(p)$.
+$\forall p\in P^{\circ} \exists x\in F \, \textrm{es}(x) = \textrm{ts}(p)$.
 
 ($P^{\circ}$ is the set of all propositions which can be true.)
 
-This is a very strong principle. Under reasonable assumptions, P1 entails the strong principle W4. For instance, this is so under the assumption that every set of worlds is the truth-set of some proposition. This assumption trivially holds if sets of worlds are taken to be propositions, but such an assumption is not needed. For let $V$ be any set of worlds. Assume that *No Twins* is true. To each world $w$ associate the conjunction $c_w$ of all propositions true in $w$ (we suppose it exists), and consider the disjunction $d_V$ of all $c_w, w\in V$ (we suppose it exists). Then $\TS(d_V) = V$.
+This is a very strong principle. Under reasonable assumptions, P1 entails the strong principle W4. For instance, this is so under the assumption that every set of worlds is the truth-set of some proposition. This assumption trivially holds if sets of worlds are taken to be propositions, but such an assumption is not needed. For let $V$ be any set of worlds. Assume that *No Twins* is true. To each world $w$ associate the conjunction $c_w$ of all propositions true in $w$ (we suppose it exists), and consider the disjunction $d_V$ of all $c_w, w\in V$ (we suppose it exists). Then $\textrm{ts}(d_V) = V$.
 
-Theory F(A)-Cond described in Fine 1982 licences P1, as well as the theory put forward in Zalta 1991 (cf. the supplementary document [Some Formal Theories in the Literature](facts.formal-theories.md)). As we saw, Taylor (1985)[^taylor-1985] has no modal theory of facts, but it seems that in a natural modal extension of his theory, P1 should hold. Notice that P1 is immediate on the view that facts are sets of worlds, and that all non-empty sets of worlds are facts (the view put forward in Restall 2004)[^restall-2004]. For then, $\ES(x) = x$ for any fact $x$.
+Theory F(A)-Cond described in Fine 1982 licences P1, as well as the theory put forward in Zalta 1991 (cf. the supplementary document [Some Formal Theories in the Literature](facts.formal-theories.md)). As we saw, Taylor (1985)[^taylor-1985] has no modal theory of facts, but it seems that in a natural modal extension of his theory, P1 should hold. Notice that P1 is immediate on the view that facts are sets of worlds, and that all non-empty sets of worlds are facts (the view put forward in Restall 2004)[^restall-2004]. For then, $\textrm{es}(x) = x$ for any fact $x$.
 
 P1 might be accepted by a proponent of theory $\textrm{T}_4$. Consider the following assumptions $(H_0$ is a selected independent set which generates $F$ via Booleanization):
 
 1. All propositions are Boolean compounds of propositions taken from a special set, the set of *atomic propositions*;
-2. To each atomic proposition $p$ corresponds a fact $x$ in $H_0$ such that $\ES(x) = \TS(p)$.
+2. To each atomic proposition $p$ corresponds a fact $x$ in $H_0$ such that $\textrm{es}(x) = \textrm{ts}(p)$.
 
 A friend of $\textrm{T}_4$ may be willing to accept them, and doing so he will thereby endorse P1.
 
-There is a simpler argument against P1 enemies of disjunctive facts may advance. Take any two propositions $p$ and $q$ and assume they have a disjunction $r$ (we may assume that $p$ can be true and $q$ false, and vice versa). By P1, there are facts $x, y$ and $z$ such that $\ES(x) = \TS(p)$ and $\ES(y) = \TS(q)$ and $\ES(z) = \TS(r)$. So $\ES(z) = \ES(x) \cup \ES(y)$, and $z$ behaves like a disjunctive fact: it exists in a world iff $x$ or $y$ does.
+There is a simpler argument against P1 enemies of disjunctive facts may advance. Take any two propositions $p$ and $q$ and assume they have a disjunction $r$ (we may assume that $p$ can be true and $q$ false, and vice versa). By P1, there are facts $x, y$ and $z$ such that $\textrm{es}(x) = \textrm{ts}(p)$ and $\textrm{es}(y) = \textrm{ts}(q)$ and $\textrm{es}(z) = \textrm{ts}(r)$. So $\textrm{es}(z) = \textrm{es}(x) \cup \textrm{es}(y)$, and $z$ behaves like a disjunctive fact: it exists in a world iff $x$ or $y$ does.
 
 Those who take these to be problems may endorse the following weaker principle: for every proposition $p$ which can be true and every world $w$ at which it is true, there is a fact which makes it true. That principle is equivalent to: for every proposition $p$ which can be true, there exists a set of facts $G$ whose members are represented by $p$ such that every member of $G$ necessitates $p$. To put it differently, for every proposition which can be true, there is set of facts whose disjunctive existence-set is identical to the proposition’s truth-set:
 
 **P2.**
 
-$\forall p\in P^{\circ} \exists G\subseteq F \, \DES(G) = \TS(p)$.
+$\forall p\in P^{\circ} \exists G\subseteq F \, \textrm{des}(G) = \textrm{ts}(p)$.
 
 This principle is endorsed by Armstrong (1997)[^armstrong-1997], and seems to be taken by Fine as fitting his theory C-Cond (Fine 1982; cf. the supplementary document [Some Formal Theories in the Literature](facts.formal-theories.md)).
 
 But there are still potential problems, this time related to conjunction.
 
-For take the conjunctive proposition that Socrates is a philosopher and Frege is human. P2 tells us that there is a set of facts $K$ such that $\DES(K)$ is the truth-set of that proposition. What is that set of facts? One may be tempted to answer: the set whose sole member is the fact that Socrates is a philosopher and Frege is human. It is hard to see which other answer could be provided, and so P2 seems to commit one to conjunctive facts.
+For take the conjunctive proposition that Socrates is a philosopher and Frege is human. P2 tells us that there is a set of facts $K$ such that $\textrm{des}(K)$ is the truth-set of that proposition. What is that set of facts? One may be tempted to answer: the set whose sole member is the fact that Socrates is a philosopher and Frege is human. It is hard to see which other answer could be provided, and so P2 seems to commit one to conjunctive facts.
 
-Those who are bothered by these features of P1 and P2 may wish to adopt the following principle: there is a special set of propositions $Q$ such that (i) the restriction of P1 to $Q$ holds, i.e., for every $p$ in $Q$, there is a fact $x$ such that $\ES(x) = \TS(p)$, and (ii) for every world $w$ where a proposition $p$ is true, there is a part $R$ of $Q$ whose members are true, and such that in every world where they are true, $p$ is true.
+Those who are bothered by these features of P1 and P2 may wish to adopt the following principle: there is a special set of propositions $Q$ such that (i) the restriction of P1 to $Q$ holds, i.e., for every $p$ in $Q$, there is a fact $x$ such that $\textrm{es}(x) = \textrm{ts}(p)$, and (ii) for every world $w$ where a proposition $p$ is true, there is a part $R$ of $Q$ whose members are true, and such that in every world where they are true, $p$ is true.
 
-But there are still potential problems, which actually affect P2 as well, this time related to negation. Take the negative proposition that Socrates is not a philosopher. By P2, there is a set of facts $K$ such that $\DES(K)$ is the truth-set of that proposition. What is that set of facts? One may wish to answer: the set whose sole member is the fact that Socrates is not a philosopher. Again, it is hard to think of any alternative, and so P2 seems to commit one to negative facts. Alternatively, assume the previous principle. Shall we take the proposition that Socrates is not a philosopher to be in $Q$ or not? If we do, then we are in the same situation as before: we seem to be committed to negative facts. If we do not, it is hard to see which set of propositions $R \subseteq Q$ satisfying condition (ii) above we are going to choose.
+But there are still potential problems, which actually affect P2 as well, this time related to negation. Take the negative proposition that Socrates is not a philosopher. By P2, there is a set of facts $K$ such that $\textrm{des}(K)$ is the truth-set of that proposition. What is that set of facts? One may wish to answer: the set whose sole member is the fact that Socrates is not a philosopher. Again, it is hard to think of any alternative, and so P2 seems to commit one to negative facts. Alternatively, assume the previous principle. Shall we take the proposition that Socrates is not a philosopher to be in $Q$ or not? If we do, then we are in the same situation as before: we seem to be committed to negative facts. If we do not, it is hard to see which set of propositions $R \subseteq Q$ satisfying condition (ii) above we are going to choose.
 
 In order to deal with negative propositions, Armstrong (1997)[^armstrong-1997] invokes a certain kind of facts which he calls ‘totality facts’, facts which can be designated by means of expressions of type ‘the fact that $X$ are all the $F$s that there are’, where ‘$X$’ is a rigid plural designator and ‘$F$’ a predicate. The proposition that Socrates is not a philosopher is made true, on his view, by the fact that the atomic facts which actually obtain are all the atomic facts there are—a totality fact.
 
@@ -588,14 +588,14 @@ Those who are reluctant to admit disjunctive, conjunctive, negative and totality
 
 **P3.**
 
-$\forall p\in P^{\circ} \exists G\subseteq P(F)\times P(F) \cup_{\langle G,H\rangle \in G} (\CES(G) \cap(W \setsub \DES(H)))$ $= \TS(p).$
+$\forall p\in P^{\circ} \exists G\subseteq P(F)\times P(F) \cup_{\langle G,H\rangle \in G} (\textrm{ces}(G) \cap(W \mathbin{\backslash} \textrm{des}(H)))$ $= \textrm{ts}(p).$
 
 P3 says that the following is true of every proposition $p$ which can be true: for every world where $p$ is true, there are two sets of facts $G$ and $H$ such that (i) in $w$, all members of $G$ exist and none of $H$ do, and (ii) in every world where this is the case, $p$ is true. That principle is rather ugly, but it does what it should do.
 
 P3 might be accepted by a proponent of theory $\textrm{T}_1$. Consider the following assumptions:
 
 1. All propositions are Boolean compounds of propositions taken from a special set, the set of *atomic propositions*;
-2. To each atomic proposition $p$ corresponds a fact $x$ in $F$ such that $\ES(x) = \TS(p)$.
+2. To each atomic proposition $p$ corresponds a fact $x$ in $F$ such that $\textrm{es}(x) = \textrm{ts}(p)$.
 
 A friend of $\textrm{T}_1$ may be willing to accept them—Wittgenstein (*TLP*) does—and if he does, he will thereby accept P3.
 

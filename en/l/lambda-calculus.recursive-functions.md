@@ -35,19 +35,19 @@ To show that the class of recursive functions can be represented in the *λ*-cal
 
 We begin with a representation of natural numbers as *λ*-terms. Define $\ulcorner n\urcorner$ by recursion as:
 
-$$\begin{align} \ulcorner 0\urcorner &= \bI \\ \ulcorner n + 1\urcorner &= \lambda x[x\bF\ulcorner n\urcorner] \end{align}$$
+$$\begin{align} \ulcorner 0\urcorner &= \mathbf{I} \\ \ulcorner n + 1\urcorner &= \lambda x[x\mathbf{F}\ulcorner n\urcorner] \end{align}$$
 
-Intuitively, to represent primitive recursion, one ought be able to proceed by cases because one has to test whether an argument is zero (‘base case’) or non-zero (‘recursion case’). One naturally searches for an analogue in the *λ*-calculus for an ‘if-then-else’ term-building operation. The $\bB$ combinator accomplishes this. That is, $\bB$ (given our representation of the constant-true and constant-false by the *λ*-terms $\bT$ and $\bF$) has the property that
+Intuitively, to represent primitive recursion, one ought be able to proceed by cases because one has to test whether an argument is zero (‘base case’) or non-zero (‘recursion case’). One naturally searches for an analogue in the *λ*-calculus for an ‘if-then-else’ term-building operation. The $\mathbf{B}$ combinator accomplishes this. That is, $\mathbf{B}$ (given our representation of the constant-true and constant-false by the *λ*-terms $\mathbf{T}$ and $\mathbf{F}$) has the property that
 
-$$ \bB\bT xy = x \text{ and } \bB\bF xy = y $$
+$$ \mathbf{B}\mathbf{T} xy = x \text{ and } \mathbf{B}\mathbf{F} xy = y $$
 
-for all terms $x$ and $y$. We need, further, *λ*-terms representing the number-theoretic operations of successor and predecessor. In other words, we need *λ*-terms $\Succ$ (successor), $\Pred$ (predecessor), and $\Zero$ (test for zero) satisfying
+for all terms $x$ and $y$. We need, further, *λ*-terms representing the number-theoretic operations of successor and predecessor. In other words, we need *λ*-terms $\mathop{\mathbf{Succ}}$ (successor), $\mathop{\mathbf{Pred}}$ (predecessor), and $\mathop{\mathbf{Zero}}$ (test for zero) satisfying
 
-$$\begin{align} &\Succ \ulcorner n\urcorner = \ulcorner n + 1\urcorner \\ &\Pred \ulcorner n + 1\urcorner = \ulcorner n\urcorner \\ &\Zero 0 = \bT \\ &\Zero \ulcorner n + 1\urcorner = \bF \end{align}$$
+$$\begin{align} &\mathop{\mathbf{Succ}} \ulcorner n\urcorner = \ulcorner n + 1\urcorner \\ &\mathop{\mathbf{Pred}} \ulcorner n + 1\urcorner = \ulcorner n\urcorner \\ &\mathop{\mathbf{Zero}} 0 = \mathbf{T} \\ &\mathop{\mathbf{Zero}} \ulcorner n + 1\urcorner = \mathbf{F} \end{align}$$
 
-for all natural numbers $n$. With this representation of natural numbers, one can then show that the terms $\Succ, \Pred$, and $\Zero$ defined as
+for all natural numbers $n$. With this representation of natural numbers, one can then show that the terms $\mathop{\mathbf{Succ}}, \mathop{\mathbf{Pred}}$, and $\mathop{\mathbf{Zero}}$ defined as
 
-$$\begin{align} \Succ &:= \lambda x[\lambda y[y\bF x]] \\ \Pred &:= \lambda x[x\bF] \\ \Zero &:= \lambda x[x\bT] \end{align}$$
+$$\begin{align} \mathop{\mathbf{Succ}} &:= \lambda x[\lambda y[y\mathbf{F} x]] \\ \mathop{\mathbf{Pred}} &:= \lambda x[x\mathbf{F}] \\ \mathop{\mathbf{Zero}} &:= \lambda x[x\mathbf{T}] \end{align}$$
 
 have properties (1)–(4).
 
@@ -55,8 +55,8 @@ Representation of the initial recursive functions in the *λ*-calculus
 
 | Function | Representation |
 | -------- | -------------- |
-| $Z$ | *λ*x[$\bI$] |
-| $S$ | $\Succ$ |
+| $Z$ | *λ*x[$\mathbf{I}$] |
+| $S$ | $\mathop{\mathbf{Succ}}$ |
 | $U_{n,k}$ | $\lambda x_1 \ldots \lambda$x$_n$[x$_k$] |
 
 Substitution/composition is represented straightforwardly: given that the *λ*-terms $G^*$ and $H^*$ represent the number-theoretic functions $G$ and $H$, the composition of $G$ and $H$ is given simply by
@@ -65,25 +65,25 @@ $$ \lambda x_1 \ldots x_n [H^* x_1 \ldots x_{k-1}(G^* x_1 \ldots x_n)x_{k+1}\ldo
 
 The desired representation of definition by primitive recursion is a term $Fxy$ satisfying
 
-$$ Fxy = \ifthenelse \Zero x, Gy, H(\Pred xy,y)) $$
+$$ Fxy = \mathbf{if}\text{-}\mathbf{then}\text{-}\mathbf{else} \mathop{\mathbf{Zero}} x, Gy, H(\mathop{\mathbf{Pred}} xy,y)) $$
 
 The existence of such a term is settled by a *fixed-point theorem*:
 
 **Theorem** For every term $F$, there exists a term $X$ such that $X = FX$.
 
-(One can use Curry’s ‘paradoxical’ fixed-point combinator $\bY$ for this purpose.) The final task is to represent, in the *λ*-calculus, the number-theoretic minimalization operation $\mu$ defined on properties of natural numbers:
+(One can use Curry’s ‘paradoxical’ fixed-point combinator $\mathbf{Y}$ for this purpose.) The final task is to represent, in the *λ*-calculus, the number-theoretic minimalization operation $\mu$ defined on properties of natural numbers:
 
 $\mu x[\phi(x)] =$ the smallest natural number $n$ for which the number-theoretic property $\phi(n)$ holds
 
 An adequate representation of $\mu$ in the *λ*-calculus is defined in stages. Define, for a *λ*-term $P$, the two terms $H_P$ and $\mu P$ as
 
-$$\begin{align} H_P &:= \bTheta (\lambda h[\lambda z[\ifthenelse Pz, z, h \Succ z]] \\ \mu P &:= H_P\ulcorner 0\urcorner \end{align}$$
+$$\begin{align} H_P &:= \mathbf{\Theta} (\lambda h[\lambda z[\mathbf{if}\text{-}\mathbf{then}\text{-}\mathbf{else} Pz, z, h \mathop{\mathbf{Succ}} z]] \\ \mu P &:= H_P\ulcorner 0\urcorner \end{align}$$
 
 The second clause of the definition can be intuitively understood as computing thus: Does 0 have property $P$? If so, then stop; $\mu P$ is 0. If not, does 1 have property $P$? If so, then 1 is the answer. Proceeding in this fashion, one will eventually stop and the computed value will be $\mu P$. The fixed-point operator **\(\Theta\)** accomplishes the ‘looping’. One can then show that if $X$ is a *λ*-term with the property that
 
-* for all natural numbers $n$: either $P\ulcorner n\urcorner = \bT$ or $P\ulcorner n\urcorner = \bF$
+* for all natural numbers $n$: either $P\ulcorner n\urcorner = \mathbf{T}$ or $P\ulcorner n\urcorner = \mathbf{F}$
 
-and if there exists a natural number $n$ such that $P\ulcorner n\urcorner = \bT$, then $\mu P$ is the least natural number $m$ such that $P\ulcorner m\urcorner = \bT$. With these ingredients in place, one can then prove the following representation theorem (due to Church):
+and if there exists a natural number $n$ such that $P\ulcorner n\urcorner = \mathbf{T}$, then $\mu P$ is the least natural number $m$ such that $P\ulcorner m\urcorner = \mathbf{T}$. With these ingredients in place, one can then prove the following representation theorem (due to Church):
 
 **Theorem** For every number-theoretic function $f$, we have that $f$ is recursive iff $f$ is *λ*-definable.
 

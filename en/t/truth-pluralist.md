@@ -146,7 +146,7 @@ Initially, Lynch’s brand of functionalism attempted to implicitly define the d
 
 so as to isolate the *τ*-terms from the non-theoretical (‘old, original, other’) $o$-terms. Fourthly, all instances of ‘true’ and other cognate or closely related *τ*-terms are then replaced by subscripted variables $x_1 , \ldots ,x_n$. The resulting open sentence is prefixed with existential quantifiers to bind them. Next, the Ramsey sentence is embedded in a material biconditional; this allows functionalists to then specify the conditions by which a given truth-apt sentence $p$ has a property that plays the $F$-role:
 
-* (30) $p$ has some property $\varrho_i$ realizing the $F$-role $\equiv \exists x_1 , \ldots ,\exists x_n [R(x_1 , \ldots ,x_n , \omicron_1,\ldots , \omicron_n ) \amp p$ has $x_1$],
+* (30) $p$ has some property $\varrho_i$ realizing the $F$-role $\equiv \exists x_1 , \ldots ,\exists x_n [R(x_1 , \ldots ,x_n , \omicron_1,\ldots , \omicron_n ) \mathbin{\&} p$ has $x_1$],
 
 where, say, the variable $x_1$ is the one that replaced ‘true’. Having specified the conditions under which $p$ has some property realizing $F$, functionalists can then derive another material biconditional stating that $p$ is true iff $p$ has some property realizing the $F$-role.
 

@@ -255,7 +255,7 @@ In the Coen brothers’ film, the character Arthur Gopnik, a mathematician, spen
 
 This package, they say, implies the thermodynamic arrow. We “derive” entropy (*S*) increase from basic physics by making a case at time $t$ that
 
-$$\begin{align} P(S \text{ increases } &\mid M(t) \amp M(0) \amp \text{uniform-probability-over-}M(0)) \\ &= \text{high} \end{align}$$
+$$\begin{align} P(S \text{ increases } &\mid M(t) \mathbin{\&} M(0) \mathbin{\&} \text{uniform-probability-over-}M(0)) \\ &= \text{high} \end{align}$$
 
 Boltzmann, Gibbs and many others make the case, although it’s worth bearing in mind that they do so rigorously only in ideal cases and much remains controversial. Still, it strikes many as physically plausible. One could say a lot more, but let’s grant this. Then he first problem of the direction of time is blocked by the Past Hypothesis. One conditionalizes on the uniform distribution given $M(0)$ and $M(t)$, not merely $M(t)$. The constraint at one end of the universe makes the claim that ‘earlier entropy was higher’ unlikely. If correct, we have an honest-to-goodness reduction of a special science law “the second law of thermodynamics” from the bottom.
 

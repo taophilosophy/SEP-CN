@@ -204,11 +204,11 @@ In *The Problems of Philosophy* (1912), Russell gives a sustained argument for t
 
 Linsky (1999)[^linsky-1999] argues that Russell distinguished between propositional functions and universals, and it would be difficult to see how he could have identified them. When Russell believed in propositions, he thought of propositions as complex structures of individuals and universals. Consider, for example, the proposition that Dave loves Carol:
 
-> $\langle\Loves,d,c\rangle$
+> $\langle\textit{Loves},d,c\rangle$
 
 The principle of multiple analyses allows us to construct several different propositional functions from this proposition. Among them are those that are represented by the following expressions:
 
-> $\hat{x}\Loves(x,c), \hat{y}\Loves(d,y), \hat{R}R(d,c), \ldots$
+> $\hat{x}\textit{Loves}(x,c), \hat{y}\textit{Loves}(d,y), \hat{R}R(d,c), \ldots$
 
 Russell continued to believe in the existence of universals, even after he had abandoned propositions. This view is discussed further in section section 9.
 
@@ -236,15 +236,15 @@ With regard to abstractions, however, it would seem that propositional functions
 
 We can then construct other functions, such as
 
-> $\hat{R}(\hat{x}R(x,c))\Loves,$
+> $\hat{R}(\hat{x}R(x,c))\textit{Loves},$
 
 which is extensionally the same as
 
-> $\hat{x}\Loves(x,c).$
+> $\hat{x}\textit{Loves}(x,c).$
 
 Note that
 
-> $\hat{R}R(d,c)\Loves, \hat{x}\Loves(x,c)d, \ldots $
+> $\hat{R}R(d,c)\textit{Loves}, \hat{x}\textit{Loves}(x,c)d, \ldots $
 
 and similar constructions are not the same as the proposition that Dave loves Carol. That proposition, if it exists (and is a “Russellian proposition”), is not a construction and does not have propositional functions as constituents. But we should also note that the construction of propositional functions allows that there do exist these sorts of *complete* constructions that might substitute for propositions in some contexts.
 

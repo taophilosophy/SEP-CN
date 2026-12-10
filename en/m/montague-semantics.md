@@ -147,8 +147,8 @@ For Montague the principle of compositionality did not seem to be a subject of d
 
 It has been claimed that Montague’s analysis of pronouns is not compositional. This is, however, not the case. In order to explain the compositional nature of his treatment of pronouns, both Janssen (1997)[^janssen-1997] and Dowty (2007)[^dowty-2007] explain how variables are interpreted in logic; we follow their explanations. Consider the following clauses from the traditional Tarskian interpretation of predicate logic.
 
-1. $\llbracket \varphi \wedge \psi \rrbracket^g = \mathbf{1}$ if and only if $\llbracket \varphi \rrbracket^g = \mathbf{1}$ and $\llbracket \psi \rrbracket^g = \mathbf{1}$
-2. $\llbracket \exists \ x\varphi \rrbracket^g = \mathbf{1}$ if and only if for some $h, h \sim_x g$ and $\llbracket \varphi \rrbracket^h = \mathbf{1}$
+1. $[\![ \varphi \wedge \psi ]\!]^g = \mathbf{1}$ if and only if $[\![ \varphi ]\!]^g = \mathbf{1}$ and $[\![ \psi ]\!]^g = \mathbf{1}$
+2. $[\![ \exists \ x\varphi ]\!]^g = \mathbf{1}$ if and only if for some $h, h \sim_x g$ and $[\![ \varphi ]\!]^h = \mathbf{1}$
 
 The first clause says: $\varphi \wedge \psi$ is true when using assignment $g$ if and only if *φ* and *ψ* are true when the assignment $g$ is used. In the second clause assignments $h$ are introduced (by $\sim_x g)$ which are equal to $g$ except maybe for the value they assign to variable $x$. Montague uses the same format, with the difference that besides $g$ he also has $i$, the time of reference and $j$, the possible world, as superscripts.
 

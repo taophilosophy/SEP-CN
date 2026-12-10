@@ -34,7 +34,7 @@ This experiment also demonstrated that cathode rays were deflected by a magnetic
 
 ![Figure 15](../assets/physics-experiment/figure15.jpg)
 
-*Figure 15.* Thomson’s apparatus for demonstrating that cathode rays are deflected by an electric field. It was also used to measure $\bfrac{m}{e}$. From Thomson (1897).
+*Figure 15.* Thomson’s apparatus for demonstrating that cathode rays are deflected by an electric field. It was also used to measure ${^{m}\unicode{x2044}_{e}}$. From Thomson (1897).
 
 There was, however, a problem for the view that cathode rays were negatively charged particles. Several experiments, in particular those of Hertz, had failed to observe the deflection of cathode rays by an electrostatic field. Thomson proceeded to answer this objection. His apparatus is shown in Figure 15. Cathode rays from C pass through a slit in the anode A, and through another slit at B. They then passed between plates D and E and produced a narrow well-defined phosphorescent patch at the end of the tube, which also had a scale attached to measure any deflection. When Hertz had performed the experiment he had found no deflection when a potential difference was applied across D and E. He concluded that the electrostatic properties of the cathode ray are either *nil* or very feeble. Thomson admitted that when he first performed the experiment he also saw no effect. “on repeating this experiment [that of Hertz] I at first got the same result [no deflection], but subsequent experiments showed that the absence of deflexion is due to the conductivity conferred on the rarefied gas by the cathode rays”.[^note-A7-5] On measuring this conductivity it was found that it diminished very rapidly as the exhaustion increased; it seemed that on trying Hertz’s experiment at very high exhaustion there might be a chance of detecting the deflexion of the cathode rays by an electrostatic force (Thomson 1897, p. 296). Thomson did perform the experiment at lower pressure [higher exhaustion] and observed the deflection.[^note-A7-6]
 
@@ -44,7 +44,7 @@ Thomson concluded:
 
 Having established that cathode rays were negatively charged material particles, Thomson went on to discuss what the particles were. “What are these particles? are they atoms, or molecules, or matter in a still finer state of subdivision” (p. 302). To investigate this question Thomson made measurements on the charge to mass ratio of cathode rays. Thomson’s method used both the electrostatic and magnetic deflection of the cathode rays.[^note-A7-8] The apparatus is shown in Figure 15. It also included a magnetic field that could be created perpendicular to both the electric field and the trajectory of the cathode rays.
 
-Let us consider a beam of particles of mass $m$ charge $e$, and velocity $v$. Suppose the beam passes through an electric field F in the region between plates D and E, which has a length $L$. The time for a particle to pass through this region $t = \bfrac{L}{v}$. The electric force on the particle is $Fe$ and its acceleration $a = \bfrac{Fe}{m}$. The deflection d at the end of the region is given by
+Let us consider a beam of particles of mass $m$ charge $e$, and velocity $v$. Suppose the beam passes through an electric field F in the region between plates D and E, which has a length $L$. The time for a particle to pass through this region $t = {^{L}\unicode{x2044}_{v}}$. The electric force on the particle is $Fe$ and its acceleration $a = {^{Fe}\unicode{x2044}_{m}}$. The deflection d at the end of the region is given by
 
 $$ d = \frac{1}{2} at^2 = \frac{1}{2}\left(\frac{eF}{m}\right)\frac{L^2}{v^{2}}. $$
 
@@ -56,9 +56,9 @@ This determined the velocity of the beam. Thus,
 
 $$ \frac{e}{m} = \frac{2dF}{B^2L^2}. $$
 
-Each of the quantities in the above expression was measured so the $\bfrac{e}{m}$ or $\bfrac{m}{e}$ could be determined.
+Each of the quantities in the above expression was measured so the ${^{e}\unicode{x2044}_{m}}$ or ${^{m}\unicode{x2044}_{e}}$ could be determined.
 
-Using this method Thomson found a value of $\bfrac{m}{e}$ of $(1.29\pm 0.17) \times 10^{-7}$. This value was independent of both the gas in the tube and of the metal used in the cathode, suggesting that the particles were constituents of the atoms of all substances. It was also far smaller, by a factor of 1000, than the smallest value previously obtained, $10^{-4}$, that of the hydrogen ion in electrolysis.
+Using this method Thomson found a value of ${^{m}\unicode{x2044}_{e}}$ of $(1.29\pm 0.17) \times 10^{-7}$. This value was independent of both the gas in the tube and of the metal used in the cathode, suggesting that the particles were constituents of the atoms of all substances. It was also far smaller, by a factor of 1000, than the smallest value previously obtained, $10^{-4}$, that of the hydrogen ion in electrolysis.
 
 Thomson remarked that this might be due to the smallness of $m$ or to the largeness of $e$. He argued that $m$ was small citing Lenard’s work on the range of cathode rays in air. The range, which is related to the mean free path for collisions, and which depends on the size of the object, was 0.5 cm. The mean free path for molecules in air was approximately $10^{-5}$ cm. If the cathode ray traveled so much farther than a molecule before colliding with an air molecule, Thomson argued that it must be much smaller than a molecule.[^note-A7-9]
 

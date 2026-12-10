@@ -64,7 +64,7 @@ Amongst trivalent logics based on variations of de Finetti’s table, some syste
 
 Cooper, Olkhovikov, and Cantwell define an inference to be valid if the conclusion is not false whenever all the premises are not false, for all trivalent valuations of the language. A central feature of their systems is that the full deduction theorem holds (a feature also stressed by Jeffrey 1963 and Belnap 1973)[^belnap-1973][^jeffrey-1963]:
 
-$$\tag{DT} \Gamma, A\vDash B \tiff \Gamma\vDash A>B.$$
+$$\tag{DT} \Gamma, A\vDash B \mathop{\text{ iff }} \Gamma\vDash A>B.$$
 
 One difference between their systems is that Cooper defines validity relative to trivalent valuations that are atom-classical; another is that Cooper uses so-called quasi-conjunction and disjunction (see below), whereas Olkhovikov and Cantwell use the common min and max rules for conjunction and disjunction, respectively. For Cooper and Cantwell, in particular, and similarly for Belnap (1973)[^belnap-1973], a central motivation for this conditional is the validation of the principle of Negation Commutation for the conditional, namely the conjunction of:
 
@@ -124,7 +124,7 @@ The basic idea behind “variably strict conditionals” (an expression due to D
 
 ##### Relative modalities
 
-Though not historically the first, arguably the simplest way of expressing the idea of a strict conditional whose necessity varies depending on the antecedent can be found in Chellas (1975)[^chellas-1975] and Segerberg (1989)[^segerberg-1989], who describe a conditional $A>B$ as a relative modality, namely a sententially indexed modality $\Box_{A}B$, with the corresponding accessibility relation $R_{\lvert A\rvert^{M}}$ for every sentence $A$. A relative-modality frame or *rm-frame* can be defined as a pair $\langle W, R\rangle$ where $R$ is a ternary relation on $W\times W\times \cP(W)$. In practice we can write $R_Uvw$ instead of $RvwU$, and see $R$ as assigning a binary relation over worlds relative to a proposition $U$. An *rm-model* is a triple $M = \langle W, R, V\rangle$ such that $\langle W, R\rangle$ is an rm-frame and $V$ a valuation function. Given an rm-model $M$, the truth condition for the conditional is this:
+Though not historically the first, arguably the simplest way of expressing the idea of a strict conditional whose necessity varies depending on the antecedent can be found in Chellas (1975)[^chellas-1975] and Segerberg (1989)[^segerberg-1989], who describe a conditional $A>B$ as a relative modality, namely a sententially indexed modality $\Box_{A}B$, with the corresponding accessibility relation $R_{\lvert A\rvert^{M}}$ for every sentence $A$. A relative-modality frame or *rm-frame* can be defined as a pair $\langle W, R\rangle$ where $R$ is a ternary relation on $W\times W\times \mathcal{P}(W)$. In practice we can write $R_Uvw$ instead of $RvwU$, and see $R$ as assigning a binary relation over worlds relative to a proposition $U$. An *rm-model* is a triple $M = \langle W, R, V\rangle$ such that $\langle W, R\rangle$ is an rm-frame and $V$ a valuation function. Given an rm-model $M$, the truth condition for the conditional is this:
 
 $$\tag*{(VSC)-rm } \begin{align} \ M, w \Vdash A >B & \quad\text{iff}\ \text{for all } v \text{ such that } R_{\lvert A\rvert^{M}} wv, \ M, v \Vdash B\\ & \quad\text{iff}\ R_{\lvert A\rvert^{M}}(w) \subseteq \lvert B\rvert^M.\\ \end{align} $$
 
@@ -132,7 +132,7 @@ Note that $R$ could be defined on $W\times W\times L_2$, letting $R_A(w)$ depend
 
 ##### Selection functions
 
-An equivalent definition is in terms of selection functions (Stalnaker 1968; Nute 1980)[^nute-1980][^stalnaker-1968]. An *sf-frame* is a pair $\langle W, f\rangle$ where $W$ is a non-empty set of *possible worlds* and $f: W \times \cP(W) \to \cP(W)$ is a function taking a world and a proposition (i.e., a set of worlds) and yielding a proposition. $f$ is called the *selection function* of the model, and intuitively $v \in f(w,U)$, where $U\subseteq W$, means that world $v$ is a world in $U$ that is (in some sense) *closest* or *most similar* to $w$, as compared to all the other worlds in $U$. The correspondence with the previous approach is straightforward, if we let $f(w,\lvert A\rvert^M)$ coincide with $R_{\lvert A\rvert^M}(w)$. An *sf-model* is a triple $M = \langle W, f, V\rangle$ such that $\langle W, f\rangle$ is an sf-frame and $V$ is a valuation function. The truth condition for the variably strict conditional becomes:
+An equivalent definition is in terms of selection functions (Stalnaker 1968; Nute 1980)[^nute-1980][^stalnaker-1968]. An *sf-frame* is a pair $\langle W, f\rangle$ where $W$ is a non-empty set of *possible worlds* and $f: W \times \mathcal{P}(W) \to \mathcal{P}(W)$ is a function taking a world and a proposition (i.e., a set of worlds) and yielding a proposition. $f$ is called the *selection function* of the model, and intuitively $v \in f(w,U)$, where $U\subseteq W$, means that world $v$ is a world in $U$ that is (in some sense) *closest* or *most similar* to $w$, as compared to all the other worlds in $U$. The correspondence with the previous approach is straightforward, if we let $f(w,\lvert A\rvert^M)$ coincide with $R_{\lvert A\rvert^M}(w)$. An *sf-model* is a triple $M = \langle W, f, V\rangle$ such that $\langle W, f\rangle$ is an sf-frame and $V$ is a valuation function. The truth condition for the variably strict conditional becomes:
 
 $$\tag*{(VSC)-sf} \begin{align} \ M, w \Vdash A >B & \quad\text{iff}\ \text{for all } v \in f(w,\lvert A\rvert^M), \ M, v \Vdash B\\ & \quad\text{iff}\ f(w,\lvert A\rvert^M) \subseteq \lvert B\rvert^M.\\ \end{align} $$
 
@@ -146,7 +146,7 @@ $$\tag*{(VSC)-o-L } \begin{align} \ M, w \Vdash A >B & \quad\text{iff}\ \text{fo
 
 These truth-conditions, however, make sense only if $\lvert A\rvert^M_w$ possesses minimal elements under $\prec_w$, that is, only if we can assume (L), in which we write $v \preceq_w u$ for $v \prec_w u$ or $v = u$:
 
-$$\tag{L } \forall w \in W \;\forall u \in \lvert A\rvert^M_w \;\exists v \in \lvert A\rvert^M_w ((v\preceq_w u) \amp \neg\exists v' \in \lvert A\rvert^M_w (v'\prec_w v)).$$
+$$\tag{L } \forall w \in W \;\forall u \in \lvert A\rvert^M_w \;\exists v \in \lvert A\rvert^M_w ((v\preceq_w u) \mathbin{\&} \neg\exists v' \in \lvert A\rvert^M_w (v'\prec_w v)).$$
 
 (L) is a slight generalization of the *Limit Assumption* of Lewis (1973, 1981)[^lewis-1973][^lewis-1981]. While most researchers are ready to endorse the Limit Assumption, Lewis rejects it. According to him, for a counterfactual such as “If Fred was taller than 2 meters, he would be in the university basketball team” there is no closest world that would make the antecedent true. Ordering semantics can deal with failures of (L) by stating more complex truth conditions.
 
@@ -184,7 +184,7 @@ $$u\prec_w v \ \textrm{ iff for all } U \subseteq W \text{ such that } u,v \in U
 
 or, if $f$ can take propositions with two elements,
 
-$$u\prec_w v \tiff v\notin f(w,\{u,v\}).$$
+$$u\prec_w v \mathop{\text{ iff }} v\notin f(w,\{u,v\}).$$
 
 These preferences “rationalize” the selections made by $f$. This, however, works only under certain constraints. In this respect sf-models are more general than o-models. They are also easier to work with, and giving up the Limit Assumption is generally viewed as inadequate from a linguistic point of view (see Stalnaker 1980; Schlenker 2004; S. Kaufmann 2017 for more on (L)).
 
@@ -246,13 +246,13 @@ Beside the systems mentioned, other intermediate systems between **CK** and **C2
 
 ### 3.4 Nonmonotonic logic and preferential models
 
-Earlier we mentioned that system **P** corresponds to the flat fragment of system **B**. Given the centrality of system **P**, here we say more about the way Kraus, Lehmann and Magidor defined it as a system of nonmonotonic logic. KLM do not aim at characterizing which formulae are logically valid, but at specifying closure conditions for rational sets of conditionals. They read the conditional $A>C$ (actually they use the notation $A\pipsim C$), with $A$ and $B$ only from $L_0$, as expressing a default of the form “if $A$ then normally $C$” or “$C$ is a plausible consequence of $A$”. They start with models right away, but their models are slightly different from the ones we have seen so far. Importantly, KLM have no use for a truth value of a conditional at a single world, but only look at the “consequence relation” determined by a full model. What KLM call “states” are more like information states than like possible worlds, what they call “worlds” are valuations, i.e., assignments of truth values to the propositional variables of the language. KLM’s preferential models are similar to the o-models discussed above, except there is only one binary relation for the full model rather than one for each world in the model.
+Earlier we mentioned that system **P** corresponds to the flat fragment of system **B**. Given the centrality of system **P**, here we say more about the way Kraus, Lehmann and Magidor defined it as a system of nonmonotonic logic. KLM do not aim at characterizing which formulae are logically valid, but at specifying closure conditions for rational sets of conditionals. They read the conditional $A>C$ (actually they use the notation $A\mathbin{{|}\mkern-3mu{\sim}} C$), with $A$ and $B$ only from $L_0$, as expressing a default of the form “if $A$ then normally $C$” or “$C$ is a plausible consequence of $A$”. They start with models right away, but their models are slightly different from the ones we have seen so far. Importantly, KLM have no use for a truth value of a conditional at a single world, but only look at the “consequence relation” determined by a full model. What KLM call “states” are more like information states than like possible worlds, what they call “worlds” are valuations, i.e., assignments of truth values to the propositional variables of the language. KLM’s preferential models are similar to the o-models discussed above, except there is only one binary relation for the full model rather than one for each world in the model.
 
-A *cumulative model* $M$ for a universe $W$ is a triple $\langle S, l, < \rangle$ where $S$ is a set of states, $l: S \rightarrow \cP(W)$ is a labeling function assigning to each state a non-empty set of worlds from the universe $W$, and $<$ is a binary relation on $S$ satisfying the *smoothness condition*: for all $A\in L_0$ and all $s$ such that $s\mathrel|\mathrel{\mkern-3mu}\equiv A$ either $s$ is minimal in $\hat{A} = \{s \in S: s\mathrel|\mathrel{\mkern-3mu}\equiv A\}$ or there is an $s' < s$ that is minimal in $\hat{A}$. Here $s\mathrel|\mathrel{\mkern-3mu}\equiv A$ (read: $s$ satisfies $A$) means that for every world $w$ in $l(s)$, $w \Vdash A$.
+A *cumulative model* $M$ for a universe $W$ is a triple $\langle S, l, < \rangle$ where $S$ is a set of states, $l: S \rightarrow \mathcal{P}(W)$ is a labeling function assigning to each state a non-empty set of worlds from the universe $W$, and $<$ is a binary relation on $S$ satisfying the *smoothness condition*: for all $A\in L_0$ and all $s$ such that $s\mathrel|\mathrel{\mkern-3mu}\equiv A$ either $s$ is minimal in $\hat{A} = \{s \in S: s\mathrel|\mathrel{\mkern-3mu}\equiv A\}$ or there is an $s' < s$ that is minimal in $\hat{A}$. Here $s\mathrel|\mathrel{\mkern-3mu}\equiv A$ (read: $s$ satisfies $A$) means that for every world $w$ in $l(s)$, $w \Vdash A$.
 
 The smoothness condition is almost the same as condition (L) of section 3.2.1 above. This notion of a model allows for a modification of the classical definition of entailment in such a way that it becomes compatible with the idea of defeasibility or nonmonotonicity:
 
-Given a cumulative model $M = \langle S, l, < \rangle$, the entailment relation $\pipsim _M$ defined by $M$ is given by: $A \pipsim _{M} B$ iff for all states $s$ minimal in $\hat{A}$, $s\mathrel|\mathrel{\mkern-3mu}\equiv B$.
+Given a cumulative model $M = \langle S, l, < \rangle$, the entailment relation $\mathbin{{|}\mkern-3mu{\sim}} _M$ defined by $M$ is given by: $A \mathbin{{|}\mkern-3mu{\sim}} _{M} B$ iff for all states $s$ minimal in $\hat{A}$, $s\mathrel|\mathrel{\mkern-3mu}\equiv B$.
 
 Thus every single cumulative model defines a preferential entaliment relation—one with respect to which a sentence *A* typically entails much more than just its classical logical consequences.
 
@@ -260,23 +260,23 @@ Kraus, Lehmann, and Magidor (1990) focused on a particular class of cumulative m
 
 Lehmann and Magidor (1992) focused on a subfamily of preferential models, the so-called ranked models. A *ranked model* $R$ is a preferential model $\langle S, l, < \rangle$ where the strict partial order $<$ satisfies Modularity: for all $s, t, u \in S$, if $s<t$, then $u<t$ or $s<u$.
 
-These modes are called “ranked” because the property of Modularity of the strict partial order < is equivalent to there being a totally ordered set $\Omega$ (the strict order on $\Omega$ will be denoted by $\bangle$) and a ranking function $r : S \rightarrow \Omega$ such that $s < t$ iff $r(s) \bangle r(t)$. Intuitively, a state of smaller rank is “more normal” than a state of higher rank.
+These modes are called “ranked” because the property of Modularity of the strict partial order < is equivalent to there being a totally ordered set $\Omega$ (the strict order on $\Omega$ will be denoted by $\mathbin{\angle}$) and a ranking function $r : S \rightarrow \Omega$ such that $s < t$ iff $r(s) \mathbin{\angle} r(t)$. Intuitively, a state of smaller rank is “more normal” than a state of higher rank.
 
-The main representation theorem of Kraus, Lehmann, and Magidor concerns the system **P** in terms of preferential models. Below we repeat the rules of the system, except that here axioms come in argument form (the entailment symbol “$\pipsim$” is not part of the object language), and inference rules in meta-argument form. The rules in the systems they consider are not thought of as validity preserving. They are rather taken to be closure conditions: any reasonable nonnomotonic inference relation $\pipsim $ is such that when it includes the premises (sometimes, though, the premises are *exclusion* conditions, see RMon, DRat and NRat below), then it includes the conclusion, too. Kraus, Lehmann and Magidor’s representation results then state that an inference relations $\pipsim $ is reasonable in this syntactically specified sense just in case it can be defined by a model with certain properties.
+The main representation theorem of Kraus, Lehmann, and Magidor concerns the system **P** in terms of preferential models. Below we repeat the rules of the system, except that here axioms come in argument form (the entailment symbol “$\mathbin{{|}\mkern-3mu{\sim}}$” is not part of the object language), and inference rules in meta-argument form. The rules in the systems they consider are not thought of as validity preserving. They are rather taken to be closure conditions: any reasonable nonnomotonic inference relation $\mathbin{{|}\mkern-3mu{\sim}} $ is such that when it includes the premises (sometimes, though, the premises are *exclusion* conditions, see RMon, DRat and NRat below), then it includes the conclusion, too. Kraus, Lehmann and Magidor’s representation results then state that an inference relations $\mathbin{{|}\mkern-3mu{\sim}} $ is reasonable in this syntactically specified sense just in case it can be defined by a model with certain properties.
 
-$$\tag*{ID\(_{\pipsim}\)} A \pipsim A $$ $$\tag*{LLE\(_{\pipsim}\)} \frac{\models A \equiv B \qquad A \pipsim C}{B \pipsim C}$$ $$\tag*{RW\(_{\pipsim}\)} \frac{\models A \supset B \qquad C \pipsim A}{C \pipsim B}$$ $$\tag*{CCut\(_{\pipsim}\)} \frac{A \pipsim B \qquad A \wedge B \pipsim C}{A \pipsim C}$$ $$\tag*{CMon\(_{\pipsim}\)} \frac{A \pipsim B \qquad A \pipsim C}{A \wedge B \pipsim C}$$ $$\tag*{AND\(_{\pipsim}\)} \frac{A \pipsim B \qquad A \pipsim C}{A \pipsim B \wedge C}$$ $$\tag*{OR\(_{\pipsim}\)} \frac{A \pipsim C \qquad B \pipsim C}{A \vee B \pipsim C}$$
+$$\tag*{ID\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} A \mathbin{{|}\mkern-3mu{\sim}} A $$ $$\tag*{LLE\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{\models A \equiv B \qquad A \mathbin{{|}\mkern-3mu{\sim}} C}{B \mathbin{{|}\mkern-3mu{\sim}} C}$$ $$\tag*{RW\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{\models A \supset B \qquad C \mathbin{{|}\mkern-3mu{\sim}} A}{C \mathbin{{|}\mkern-3mu{\sim}} B}$$ $$\tag*{CCut\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{A \mathbin{{|}\mkern-3mu{\sim}} B \qquad A \wedge B \mathbin{{|}\mkern-3mu{\sim}} C}{A \mathbin{{|}\mkern-3mu{\sim}} C}$$ $$\tag*{CMon\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{A \mathbin{{|}\mkern-3mu{\sim}} B \qquad A \mathbin{{|}\mkern-3mu{\sim}} C}{A \wedge B \mathbin{{|}\mkern-3mu{\sim}} C}$$ $$\tag*{AND\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{A \mathbin{{|}\mkern-3mu{\sim}} B \qquad A \mathbin{{|}\mkern-3mu{\sim}} C}{A \mathbin{{|}\mkern-3mu{\sim}} B \wedge C}$$ $$\tag*{OR\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{A \mathbin{{|}\mkern-3mu{\sim}} C \qquad B \mathbin{{|}\mkern-3mu{\sim}} C}{A \vee B \mathbin{{|}\mkern-3mu{\sim}} C}$$
 
-In Kraus, Lehmann, and Magidor (1990), rules ID$_{\pipsim}$, LLE$_{\pipsim}$, RW$_{\pipsim}$, CCut$_{\pipsim}$ and CMon$_{\pipsim}$ together define the system **C** of *cumulative reasoning*; AND$_{\pipsim}$ is a derived rule of **C**. If OR$_{\pipsim}$ is added, one gets system **P** of *preferential reasoning*; if one keeps AND$_{\pipsim}$, CCut$_{\pipsim}$ can be derived from the other rules of **P**.
+In Kraus, Lehmann, and Magidor (1990), rules ID$_{\mathbin{{|}\mkern-3mu{\sim}}}$, LLE$_{\mathbin{{|}\mkern-3mu{\sim}}}$, RW$_{\mathbin{{|}\mkern-3mu{\sim}}}$, CCut$_{\mathbin{{|}\mkern-3mu{\sim}}}$ and CMon$_{\mathbin{{|}\mkern-3mu{\sim}}}$ together define the system **C** of *cumulative reasoning*; AND$_{\mathbin{{|}\mkern-3mu{\sim}}}$ is a derived rule of **C**. If OR$_{\mathbin{{|}\mkern-3mu{\sim}}}$ is added, one gets system **P** of *preferential reasoning*; if one keeps AND$_{\mathbin{{|}\mkern-3mu{\sim}}}$, CCut$_{\mathbin{{|}\mkern-3mu{\sim}}}$ can be derived from the other rules of **P**.
 
 Lehmann and Magidor (1992) prove that the system **R** of *rational reasoning* that is obtained by adding the following rule of Rational Monotonicity to the above set of rules is complete with respect to ranked models.
 
-$$\tag*{RMon\(_{\pipsim}\)} \frac{A \pipsim C \qquad A \npipsim \neg B} {A \wedge B \pipsim C} $$
+$$\tag*{RMon\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{A \mathbin{{|}\mkern-3mu{\sim}} C \qquad A \mathbin{{|}\mkern-3mu{\not\sim}} \neg B} {A \wedge B \mathbin{{|}\mkern-3mu{\sim}} C} $$
 
-This rule has an untypical form in that one of its premises is the denial of a nonmonotonic implication; such rules are called “non-Horn”. If RMon$_{\pipsim}$ is added to **P**, then CM$_{\pipsim}$ can be replaced by the rule that infers $A\wedge B\pipsim \bot$ from $A\pipsim \bot$. Arló-Costa and Shapiro (1992) proved that the system obtained by dropping CMon$_{\pipsim}$ from **R** is sound and complete with respect to “rough” ranked models in which the ordering of the states is no longer subject to the smoothness condition.
+This rule has an untypical form in that one of its premises is the denial of a nonmonotonic implication; such rules are called “non-Horn”. If RMon$_{\mathbin{{|}\mkern-3mu{\sim}}}$ is added to **P**, then CM$_{\mathbin{{|}\mkern-3mu{\sim}}}$ can be replaced by the rule that infers $A\wedge B\mathbin{{|}\mkern-3mu{\sim}} \bot$ from $A\mathbin{{|}\mkern-3mu{\sim}} \bot$. Arló-Costa and Shapiro (1992) proved that the system obtained by dropping CMon$_{\mathbin{{|}\mkern-3mu{\sim}}}$ from **R** is sound and complete with respect to “rough” ranked models in which the ordering of the states is no longer subject to the smoothness condition.
 
 Other important non-Horn rules in the literature are “Disjunctive Rationality” and “Negation Rationality”:
 
-$$\tag*{DRat\(_{\pipsim}\)} \frac{A\vee B \pipsim C \qquad A \npipsim C} {B \pipsim C} $$ $$\tag*{NRat\(_{\pipsim}\)} \frac{A \pipsim C \qquad A\wedge B \npipsim C}{A \wedge \neg B \pipsim C} $$
+$$\tag*{DRat\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{A\vee B \mathbin{{|}\mkern-3mu{\sim}} C \qquad A \mathbin{{|}\mkern-3mu{\not\sim}} C} {B \mathbin{{|}\mkern-3mu{\sim}} C} $$ $$\tag*{NRat\(_{\mathbin{{|}\mkern-3mu{\sim}}}\)} \frac{A \mathbin{{|}\mkern-3mu{\sim}} C \qquad A\wedge B \mathbin{{|}\mkern-3mu{\not\sim}} C}{A \wedge \neg B \mathbin{{|}\mkern-3mu{\sim}} C} $$
 
 Negation Rationality is weaker than Disjunctive Rationality, which in turn is weaker than Rational Monotonicity (see Lehmann & Magidor 1992)[^lehmann-1992].
 
@@ -345,7 +345,7 @@ An account of the co-tenability idea based on possible worlds was further elabor
 
 ### 4.2 Premise frames
 
-More formally, a *premise frame* is a pair $\langle W, \Gamma\rangle$ where $W$ is a non-empty set of possible worlds and $\Gamma: W \to \cP(\cP(W))$ is as a function assigning to any world $w$ a set of propositions—the premises for $w$. One may, but need not stipulate that $w$ does, and all other worlds do not, belong to every proposition in $\Gamma(w)$ (Centering). For the sake of simplicity, we assume that $W$ is finite. A *premise model* is a triple $M = \langle W, \Gamma, V\rangle$ such that $\langle W, \Gamma\rangle$ is a premise frame and $V$ a valuation function. For any proposition $F$, let $\Gamma(w)\bot F$ denote the set of all subsets of $\Gamma(w)$ that are consistent with $F$ but have no proper supersets in $\Gamma(w)$ that are also consistent with $F$. That is, $\Gamma(w)\bot F$ is the set of subsets of $\Gamma(w)$ that are maximally consistent with $F$. The truth conditions for conditionals are:
+More formally, a *premise frame* is a pair $\langle W, \Gamma\rangle$ where $W$ is a non-empty set of possible worlds and $\Gamma: W \to \mathcal{P}(\mathcal{P}(W))$ is as a function assigning to any world $w$ a set of propositions—the premises for $w$. One may, but need not stipulate that $w$ does, and all other worlds do not, belong to every proposition in $\Gamma(w)$ (Centering). For the sake of simplicity, we assume that $W$ is finite. A *premise model* is a triple $M = \langle W, \Gamma, V\rangle$ such that $\langle W, \Gamma\rangle$ is a premise frame and $V$ a valuation function. For any proposition $F$, let $\Gamma(w)\bot F$ denote the set of all subsets of $\Gamma(w)$ that are consistent with $F$ but have no proper supersets in $\Gamma(w)$ that are also consistent with $F$. That is, $\Gamma(w)\bot F$ is the set of subsets of $\Gamma(w)$ that are maximally consistent with $F$. The truth conditions for conditionals are:
 
 $$\tag{PS} M, w \Vdash A >C \text{ iff for each } X \in \Gamma(w)\bot\lvert A\rvert^M, \\ \bigcap (X\cup \lvert A\rvert^M) \subseteq \lvert C\rvert^M. $$
 
@@ -397,11 +397,11 @@ Central to probabilistic treatments of conditionals is the notion of conditional
 
 Now consider the problem of determining the probability that if a fair die lands even, it will land on six. The probability of the material conditional “either it is not even, or it is a six” is
 
-$$\Pr(1\vee 3\vee 5\vee 6)=\nicefrac{2}{3}.$$
+$$\Pr(1\vee 3\vee 5\vee 6)=\mathchoice{\frac{2}{3}}{{2}/{3}}{\frac{2}{3}}{\frac{2}{3}}.$$
 
 This clearly exceeds the probability sought, which is instead captured in terms of the conditional probability of getting a six assuming it is an even number,
 
-$$\Pr(6 \mid 2\vee 4 \vee 6)=\nicefrac{1}{3}.$$
+$$\Pr(6 \mid 2\vee 4 \vee 6)=\mathchoice{\frac{1}{3}}{{1}/{3}}{\frac{1}{3}}{\frac{1}{3}}.$$
 
 More generally, the probability $\Pr(A\supset C)$ of any material conditional is never less than the conditional probability $\Pr(C\mkern2mu|\mkern2muA)$, a point apparently first stressed by Reichenbach (1949, p. 437).
 
@@ -494,7 +494,7 @@ Consider now $\Pr(A>C)$. Assume Stalnaker’s semantics for $A>C$; what does the
 
 *Figure 4:* Example with $W=\{u,v,w\}$ and prior probabilities $\Pr(u)=p$, $\Pr(v)=q$ and $\Pr(w)=r$. In the figure a red dashed arrow from $x$ to $y$ represents that $y$ is the closest $A$-world to $x$ [An extended description of Figure 4 is in the supplement.]
 
-An example from Edgington (2020)[^edgington-2020] can help to figure out the difference. Assume a stack of 100 straws, out of which 90 are 10 cm long, 1 is 11 cm long, and 9 are 20 cm long. Consider the conditional “if the straw is longer than 10 cm, then it is shorter than 15 cm”. Assume similarity between worlds is set by the closeness in lengths between straws. The probability of the set of worlds in which Stalnaker’s conditional is true is $\nicefrac{91}{100}$, since the 10-cm-straw worlds and the 11-cm-straw world are such that the closest world in which the straw is longer than 10 cm is indeed a world where it is less than 15 cm. But the conditional probability for the conditional is $\nicefrac{1}{10}$, since only one of the straws that are 11 cm or 20 cm long is less than 15 cm.
+An example from Edgington (2020)[^edgington-2020] can help to figure out the difference. Assume a stack of 100 straws, out of which 90 are 10 cm long, 1 is 11 cm long, and 9 are 20 cm long. Consider the conditional “if the straw is longer than 10 cm, then it is shorter than 15 cm”. Assume similarity between worlds is set by the closeness in lengths between straws. The probability of the set of worlds in which Stalnaker’s conditional is true is $\mathchoice{\frac{91}{100}}{{91}/{100}}{\frac{91}{100}}{\frac{91}{100}}$, since the 10-cm-straw worlds and the 11-cm-straw world are such that the closest world in which the straw is longer than 10 cm is indeed a world where it is less than 15 cm. But the conditional probability for the conditional is $\mathchoice{\frac{1}{10}}{{1}/{10}}{\frac{1}{10}}{\frac{1}{10}}$, since only one of the straws that are 11 cm or 20 cm long is less than 15 cm.
 
 The upshot of these considerations is that starting from Stalnaker’s conditional, we can see that its probability is not the conditional probability, but the imaging probability (for more on imaging, we refer to Günther 2018)[^günther-2018]. Conversely, starting from the conditional probability of $C$ given $A$, we have seen that it is not in general equal to the probability of any possible world proposition. Importantly, Adams’s Thesis remains coherent for simple conditionals *qua* definition, because it stipulates that the probability of a conditional sentence is a certain conditional probability. However, as an empirical thesis, Stalnaker’s Hypothesis states a substantive identity between quantities defined separately, and we now see better why it should fail. Whether Adams’ Thesis holds as a matter of empirical fact and even for simple conditionals is still debated. Recent findings, to which we return in section 7, suggest that relevance considerations also come into play (Douven 2016; Skovgaard-Olsen, Singmann, & Klauer 2016)[^douven-2016][^skovgaard-olsen-2016].
 
@@ -520,7 +520,7 @@ While Stalnaker rendered Ramsey’s suggestion about the role of “if $A$” in
 
 ### 6.1 Belief revision models and the Ramsey test
 
-A *belief set* over a language $L$ is a set of sentences that is closed under a given background logic $\iCn$ (i.e., a *theory* in the logician’s sense). A *belief revision model* (BRM) is a pair $M = \langle \cK, *\rangle$, where $\cK$ is a set of belief sets over $L$ and \*: $\cK \times L \to \cK$ is a belief revision function assigning to every belief set $K$ and every sentence $A$ a revised belief set $K*A$. The acceptance condition for conditionals at a belief set in a belief revision model is a straightforward formalization of Ramsey’s test:
+A *belief set* over a language $L$ is a set of sentences that is closed under a given background logic $\textit{Cn}$ (i.e., a *theory* in the logician’s sense). A *belief revision model* (BRM) is a pair $M = \langle \mathcal{K}, *\rangle$, where $\mathcal{K}$ is a set of belief sets over $L$ and \*: $\mathcal{K} \times L \to \mathcal{K}$ is a belief revision function assigning to every belief set $K$ and every sentence $A$ a revised belief set $K*A$. The acceptance condition for conditionals at a belief set in a belief revision model is a straightforward formalization of Ramsey’s test:
 
 $$\tag{RT} M, K \Vdash_{acc} A >B \text{ if and only if } B \in K*A.$$
 
@@ -528,7 +528,7 @@ Gärdenfors’s (1978, 1988: sects. 7.1–7.2) initial idea was to take conditio
 
 $$\tag{GRT} A >B \in K (\text{in } M) \text{ if and only if } B \in K*A.$$
 
-Principles for the logic of conditionals then fall out directly of the following rationality postulates for belief revision introduced by Gärdenfors (1978)[^gärdenfors-1978] and Alchourrón, Gärdenfors, and Makinson (“AGM”, 1985). Using the abbreviation $K+A$ for $\iCn(K\cup\{A\})$, the eight AGM-postulates read as follows: For all belief sets $K$ (in all BRMs $M$) and all sentences $A$ and $B$,
+Principles for the logic of conditionals then fall out directly of the following rationality postulates for belief revision introduced by Gärdenfors (1978)[^gärdenfors-1978] and Alchourrón, Gärdenfors, and Makinson (“AGM”, 1985). Using the abbreviation $K+A$ for $\textit{Cn}(K\cup\{A\})$, the eight AGM-postulates read as follows: For all belief sets $K$ (in all BRMs $M$) and all sentences $A$ and $B$,
 
 | ($*$1) | $K*A$ is a belief set. | (Closure) |
 | ------ | ---------------------- | --------- |
@@ -540,7 +540,7 @@ Principles for the logic of conditionals then fall out directly of the following
 | ($*$7) | $K*(A\wedge B) \subseteq(K*A)+B$. | (Superexpansion) |
 | ($*$8) | If $\neg B \notin K*A$, then $(K*A)+B \subseteq K*(A\wedge B)$ | (Subexpansion, Rational Monotonicity) |
 
-The numbering is AGM’s, the names are due to Hansson (1999)[^hansson-1999]. Postulates ($*$3) and ($*$4) taken together say that if the input $A$ is consistent with the belief set $K$, then the background logic alone is sufficient to guide belief revision. When ($*$1) and ($*$2) are present and $\iCn$ is a monotonic consequence operation, ($*$4) is equivalent to the *Preservation Principle* stating that if $A$ is consistent with $K$, then all elements of $K$ are preserved in $K*A$:
+The numbering is AGM’s, the names are due to Hansson (1999)[^hansson-1999]. Postulates ($*$3) and ($*$4) taken together say that if the input $A$ is consistent with the belief set $K$, then the background logic alone is sufficient to guide belief revision. When ($*$1) and ($*$2) are present and $\textit{Cn}$ is a monotonic consequence operation, ($*$4) is equivalent to the *Preservation Principle* stating that if $A$ is consistent with $K$, then all elements of $K$ are preserved in $K*A$:
 
 **(Pres)**
 
@@ -548,7 +548,7 @@ If $\neg A\not\in K$, then $K \subseteq K*A$. (Preservation)
 
 AGM called ($*$1)–($*$6) the *basic* set of postulates. The *supplementary* postulates ($*$7) and ($*$8) concern composite belief revisions of the form $K*(A\wedge B)$. The idea is that, if $K$ is to be changed minimally so as to include two sentences $A$ and $B$, such a change should be possible by first revising $K$ with respect to $A$ and then expanding $K*A$ by $B$—provided that $B$ does not contradict the beliefs in $K*A$.
 
-The logic of conditionals then mirrors the logic of belief revision: ($*$1) corresponds to RCK, ($*$2) to ID, ($*$3) to SM, a weakened version of ($*$4) (viz., if $A \in K$ and $K$ is consistent, then $K \subseteq K*A$) to CS, ($*$6) corresponds to LLE, ($*$7) to OR and ($*$8) to RMon. In establishing this logic, Gärdenfors used the following notion of validity: a sentence $A$ is valid in a BRM $M$ if there is no consistent $K\in \cK$ with $\neg A\in K$. A sentence $A$ is valid iff it is valid in every BRM. Arló-Costa and Levi (1996)[^levi-1996] call this notion *negative validity* and contrast it with a notion of *positive validity* that they argue is preferable: $A$ is positively valid in a BRM $M$ if $A\in K$ for every $K\in \cK$.
+The logic of conditionals then mirrors the logic of belief revision: ($*$1) corresponds to RCK, ($*$2) to ID, ($*$3) to SM, a weakened version of ($*$4) (viz., if $A \in K$ and $K$ is consistent, then $K \subseteq K*A$) to CS, ($*$6) corresponds to LLE, ($*$7) to OR and ($*$8) to RMon. In establishing this logic, Gärdenfors used the following notion of validity: a sentence $A$ is valid in a BRM $M$ if there is no consistent $K\in \mathcal{K}$ with $\neg A\in K$. A sentence $A$ is valid iff it is valid in every BRM. Arló-Costa and Levi (1996)[^levi-1996] call this notion *negative validity* and contrast it with a notion of *positive validity* that they argue is preferable: $A$ is positively valid in a BRM $M$ if $A\in K$ for every $K\in \mathcal{K}$.
 
 ### 6.2 Gärdenfors’s triviality theorem
 
@@ -556,7 +556,7 @@ Gärdenfors (1986; 1988 sects. 7.4–7.7) soon noticed that coupling the Ramsey 
 
 * **Triviality Theorem (Gärdenfors):**A belief revision model satisfies the AGM postulates ($*$4) and ($*$5) and Gärdenfors’s Ramsey Test only if it is trivial in the sense that it does not contain any belief set that is logically compatible with three sentences $A$, $B$ and $C$ that are pairwise inconsistent with each other.
 
-A quick and simple proof goes as follows: Suppose for reductio that we have a BRM $M = \langle \cK, *\rangle$ with a belief set $K\in \cK$ that is logically compatible with three pairwise inconsistent sentences $A$, $B$ and $C$. First notice that
+A quick and simple proof goes as follows: Suppose for reductio that we have a BRM $M = \langle \mathcal{K}, *\rangle$ with a belief set $K\in \mathcal{K}$ that is logically compatible with three pairwise inconsistent sentences $A$, $B$ and $C$. First notice that
 
 $$B\in K+(\neg A\wedge B) = (K+(A\vee B))+\neg A \subseteq(K+(A\vee B))*\neg A,$$
 
@@ -630,7 +630,7 @@ If $A >B\wedge C$, then $A>B$ or $A>C$.
 
 **($>$2a)**
 
-$A>C \tiff (A >A\wedge C \text{ and }A >A\vee C)$.
+$A>C \mathop{\text{ iff }} (A >A\wedge C \text{ and }A >A\vee C)$.
 
 In general conditionals with a relevance reading tend to behave in rather unusual and unruly ways. Raidl (2021)[^raidl-2021] develops a general technique of transferring completeness results for more “well-behaved” suppositional conditionals $>$ to relevance-expressing conditionals definable in terms of $>$. He is thus able to cover the proposal of Crupi and Iacona as well as that of Rott in a unified manner.
 
@@ -672,11 +672,11 @@ Kratzer formulates the restrictor view of conditionals by relativizing the seman
 
 **(Kratzer’s *Must*)**
 
-$$ M, w,\Gamma, \Delta\Vdash \Box C \tiff \max_{\Gamma(w)}\left(\bigcap \Delta(w)\right)\subseteq \lvert C\rvert^{M,w,\Gamma, \Delta}$$
+$$ M, w,\Gamma, \Delta\Vdash \Box C \mathop{\text{ iff }} \max_{\Gamma(w)}\left(\bigcap \Delta(w)\right)\subseteq \lvert C\rvert^{M,w,\Gamma, \Delta}$$
 
 The conditional “if $A$ then $C$” can be treated as a binary modality $\Box(A,C)$, with the following truth conditions, where $(\Delta+A)(w)$ equals $\Delta(w) \cup \{\lvert A\rvert^{M,w,\Gamma, \Delta}\}$:
 
-**(Restricted *Must*)** $$M, w,\Gamma, \Delta\Vdash \Box (A,C) \tiff M, w, \Gamma, (\Delta+A) \Vdash \Box C$$
+**(Restricted *Must*)** $$M, w,\Gamma, \Delta\Vdash \Box (A,C) \mathop{\text{ iff }} M, w, \Gamma, (\Delta+A) \Vdash \Box C$$
 
 For bare conditionals, Kratzer postulates that the antecedent also restricts a covert modal. This particular assumption is a source of controversy. Several authors point out that while *if*-clauses may restrict operators, modal operators and conditional operators can also have separate contributions (von Fintel 1994; M. Kaufmann & S. Kaufmann 2015)[^fintel-1994][^kaufmann-2015].
 

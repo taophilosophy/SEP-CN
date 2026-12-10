@@ -38,9 +38,9 @@ One last preliminary. The recent literature on location and mereology tends to b
 We begin by distinguishing four location relations. Often it is assumed that one of these is fundamental and involved in the definitions of the others—more on that shortly. For now, we give informal glosses of the four relations.
 
 * **Exact location**: $x$ is exactly located at region $y$ if and only if $x$ has (or has-at$-y)$ exactly the same shape and size as $y$ and stands (or stands-at$-y)$ in all the same spatial or spatiotemporal relations to other entities as does $y$.[^note-2] (See Casati & Varzi 1999: 119–120; Bittner, Donnelly, & Smith 2004; Gilmore 2006: 200–202; Sattig 2006: 48)[^bittner-2004][^casati-1999][^donnelly-2004][^gilmore-2006][^sattig-2006]. In symbols: $L(x, y)$
-* **Weak location:** $x$ is weakly located at region $y$ if and only if $y$ is ‘not completely free of’ $x$ (Parsons 2007: 203)[^parsons-2007]. $\WKL(x, y)$
-* **Entire location**: $x$ is entirely located at region $y$ if and only if $x$ ‘lies within’ $y$ (Parsons 2007: 203; Correia 2022: 560)[^correia-2022][^parsons-2007]. $\EL(x, y)$
-* **Pervasive location**: $x$ is pervasively located at region $y$ if and only if $y$ is no larger than $x$ and $x$ ‘completely fills’ $y$ (Parsons 2008: 429; Correia 2022: 560)[^correia-2022][^parsons-2008]. $\PL(x, y)$
+* **Weak location:** $x$ is weakly located at region $y$ if and only if $y$ is ‘not completely free of’ $x$ (Parsons 2007: 203)[^parsons-2007]. $\textit{WKL}(x, y)$
+* **Entire location**: $x$ is entirely located at region $y$ if and only if $x$ ‘lies within’ $y$ (Parsons 2007: 203; Correia 2022: 560)[^correia-2022][^parsons-2007]. $\textit{EL}(x, y)$
+* **Pervasive location**: $x$ is pervasively located at region $y$ if and only if $y$ is no larger than $x$ and $x$ ‘completely fills’ $y$ (Parsons 2008: 429; Correia 2022: 560)[^correia-2022][^parsons-2008]. $\textit{PL}(x, y)$
 
 Figure 1 illustrates cases of these four relations.
 
@@ -60,21 +60,21 @@ Typically, one of the relations above is taken to be fundamental and used to def
 
 **(DS2a.1)**
 
-$x$ is exactly located at $y$ $=_{\df}$ $x$ is weakly located at all and only those entities that overlap $y$ $$L(x, y) =_{\df} \forall z[\WKL(x, z) \leftrightarrow O(y, z)]$$
+$x$ is exactly located at $y$ $=_{\textit{df}}$ $x$ is weakly located at all and only those entities that overlap $y$ $$L(x, y) =_{\textit{df}} \forall z[\textit{WKL}(x, z) \leftrightarrow O(y, z)]$$
 
 According to this definition, it is analytic, hence impossible, that nothing is strongly multilocated. To save space, we will assume henceforth that exact location is the unique fundamental locative relation, and that the other three relations are defined, as follows:
 
 **(DS1.1)**
 
-$x$ is weakly located at $y$ $=_{\df}$ $x$ is exactly located at something that overlaps $y$. $$\WKL(x, y) =_{\df} \exists z[L(x, z) \amp O(z, y)]$$
+$x$ is weakly located at $y$ $=_{\textit{df}}$ $x$ is exactly located at something that overlaps $y$. $$\textit{WKL}(x, y) =_{\textit{df}} \exists z[L(x, z) \mathbin{\&} O(z, y)]$$
 
 **(DS1.2)**
 
-$x$ is entirely located at $y$ $=_{\df}$ $x$ is exactly located at some part of $y$. $$\EL(x, y) =_{\df}\exists z[L(x, z) \amp P(z, y)]$$
+$x$ is entirely located at $y$ $=_{\textit{df}}$ $x$ is exactly located at some part of $y$. $$\textit{EL}(x, y) =_{\textit{df}}\exists z[L(x, z) \mathbin{\&} P(z, y)]$$
 
 **(DS1.3)**
 
-$x$ is pervasively located at $y$ $=_{\df}$ $x$ is exactly located at something of which $y$ is a part. $$\PL(x, y) =_{\df} \exists z[L(x, z) \amp P(y, z)]$$
+$x$ is pervasively located at $y$ $=_{\textit{df}}$ $x$ is exactly located at something of which $y$ is a part. $$\textit{PL}(x, y) =_{\textit{df}} \exists z[L(x, z) \mathbin{\&} P(y, z)]$$
 
 For a sketch of some theories arising from other views about which relations are defined, and how, see the supplementary document [Systems of Location](location-mereology.systems-of-location.md).
 
@@ -101,7 +101,7 @@ If we assume that exact location is the one fundamental locational relation, tha
 
 Casati and Varzi (1999: 121) propose two principles:
 
-* **Functionality:** Nothing has more than one exact location. $$\forall x\forall y\forall z[(L(x, y) \amp L(x, z)) \rightarrow y = z]$$
+* **Functionality:** Nothing has more than one exact location. $$\forall x\forall y\forall z[(L(x, y) \mathbin{\&} L(x, z)) \rightarrow y = z]$$
 * **Conditional Reflexivity:** Exact locations are exactly located at themselves. $$\forall x\forall y[L(x, y) \rightarrow L(y, y)]$$
 
 Functionality bans multilocation, which we discuss in Section 6. It tells us that nothing is exactly located at more than one region, or indeed, at more than one entity.
@@ -118,23 +118,23 @@ According to Conditional Reflexivity, exact locations are exactly located at the
 
 Note, however, that cases in which a region is exactly located at itself do not conflict with
 
-* **Antisymmetry of Location:** No two entities are exactly located at each other. $$\forall x\forall y[(L(x, y) \amp L(y, x)) \rightarrow x = y]$$
+* **Antisymmetry of Location:** No two entities are exactly located at each other. $$\forall x\forall y[(L(x, y) \mathbin{\&} L(y, x)) \rightarrow x = y]$$
 
 Antisymmetry of Location may salvage some of the motivation for Asymmetry of Location while still harmonizing with Conditional Reflexivity. Antisymmetry of Location is a logical consequence of Functionality and Conditional Reflexivity (as is the view that exact location is transitive).
 
 If we further assume that Obama is not identical to his exact location $r$, we get the result that there are two different entities exactly located at $r$—namely, $r$ and Obama. In that case, we have a counterexample to another purely locational principle that some have found attractive:
 
-* **Injectivity of Location:** No two entities share an exact location. $$\forall x\forall y\forall z[(L(x, z) \amp L(y, z)) \rightarrow x = y]$$
+* **Injectivity of Location:** No two entities share an exact location. $$\forall x\forall y\forall z[(L(x, z) \mathbin{\&} L(y, z)) \rightarrow x = y]$$
 
 Opponents of co-location may take this as a *reductio* of Conditional Reflexivity. Others may take it as a reason to reject Injectivity of Location in favor of a weaker variant, e.g.:
 
-* **Conditional Injectivity of Location:** If neither $x$ nor $y$ is identical to $z$, then if each of them is exactly located at $z$, then $x$ and $y$ are identical to each other. $$\forall x\forall y\forall z[(\neg x = z \amp \neg y = z) \rightarrow ((L(x, z) \amp L(y, z)) \rightarrow x = y)]$$
+* **Conditional Injectivity of Location:** If neither $x$ nor $y$ is identical to $z$, then if each of them is exactly located at $z$, then $x$ and $y$ are identical to each other. $$\forall x\forall y\forall z[(\neg x = z \mathbin{\&} \neg y = z) \rightarrow ((L(x, z) \mathbin{\&} L(y, z)) \rightarrow x = y)]$$
 
 Conditional Injectivity is equivalent to the claim that whenever two different entities share a given exact location, one of them is identical to that location. This may salvage some of the motivation for the ban on co-location, while still harmonizing with Conditional Reflexivity.
 
 In the presence of Conditional Reflexivity the ‘region predicate’ can be defined as:
 
-* **Regionhood:** $R(x) =_{\df} L(x, x)$
+* **Regionhood:** $R(x) =_{\textit{df}} L(x, x)$
 
 That is, regions are the entities located at themselves. In turn this helps formulating restricted mereological principles such as “any plurality of regions has a fusion”.
 
@@ -186,9 +186,9 @@ The four questions that we consider—Is interpenetration possible? Are extended
 
 Even if interpenetration, extended simples, unextended complexes, and multilocation are all possible, some substantive principles linking parthood and location may still survive. For example, the possibility of interpenetration and extended simples poses no threat to:
 
-* **Expansivity:** Necessarily, if $x$ is a part of $y$, and if $x$ is exactly located at $z$ and $y$ is exactly located at $w$, then $z$ is a part of $w$: “the part’s location is a part of the whole’s location”.[^note-4] $$\Box \forall x\forall y\forall z\forall w[[P(x, y) \amp L(x, z) \amp L(y, w)] \rightarrow P(z, w)]$$
+* **Expansivity:** Necessarily, if $x$ is a part of $y$, and if $x$ is exactly located at $z$ and $y$ is exactly located at $w$, then $z$ is a part of $w$: “the part’s location is a part of the whole’s location”.[^note-4] $$\Box \forall x\forall y\forall z\forall w[[P(x, y) \mathbin{\&} L(x, z) \mathbin{\&} L(y, w)] \rightarrow P(z, w)]$$
 
-* **Delegation:** Necessarily, if $x$ is complex and is exactly located at $y$, then for any part $z$ of $y$, some proper part $w$ of $x$ is exactly located at some region that overlaps $z$.[^note-5] $$\begin{align} \Box\forall z\forall x\forall y &\left[ \left[ C(x) \amp L(x,y) \amp P(z,y)\right] \right. \\ & \rightarrow \exists w\exists v \left.\left[ PP(w,x) \amp O(v,z) \amp L(w,v) \right]\right] \end{align}$$
+* **Delegation:** Necessarily, if $x$ is complex and is exactly located at $y$, then for any part $z$ of $y$, some proper part $w$ of $x$ is exactly located at some region that overlaps $z$.[^note-5] $$\begin{align} \Box\forall z\forall x\forall y &\left[ \left[ C(x) \mathbin{\&} L(x,y) \mathbin{\&} P(z,y)\right] \right. \\ & \rightarrow \exists w\exists v \left.\left[ PP(w,x) \mathbin{\&} O(v,z) \mathbin{\&} L(w,v) \right]\right] \end{align}$$
 
 Roughly, Expansivity says that an object must extend out at least as far as its parts: it must go where its parts go; and Delegation says that if an object is complex, then it must not extend out farther than its proper parts: it must not go anywhere that its proper parts do not go. Expansivity rules out cases like the following (Figure 3), in which the object $a$ is a part of the object $o$, but $a$’s exact location, $r_a$, is *not* a part of $o$’s exact location, $r$.
 
@@ -196,7 +196,7 @@ Roughly, Expansivity says that an object must extend out at least as far as its 
 
 *Figure 3:* The object $a$ is part of the object $o$, but $a$’s exact location $r_a$ is not a part of $o$’s exact location, $r$. *Ruled out by Expansitivity*. [An extended description of figure 3 is in the supplement.]
 
-The idea behind Delegation, in slightly different terms, is that a complex entity cannot be weakly located at a certain region unless one of its proper parts—a ‘delegate’—is also weakly located there. Regarding the formal statement of Delegation, one might wonder why it is not formulated with ‘$\PP(u, z)$’ in place of ‘$O(u, z)$’ in the consequent. The reason for this is that Delegation is meant to be friendly to extended simples. Suppose that a complex, spherical object, $c$, is exactly located a spherical region, $r$. Suppose that $c$ is composed of two hemispherical simples, $h$ and $h*$, and that $r$ is composed of continuum-many simple points, each plurality of which composes a region that is a part of $r$. Then, contrary to the proposed revision, it will not be true that for every part $y$ of $r$, some proper part of $c$ is exactly located at a region that has $y$ as a proper part. Consider, for example, the spherical region $r*$ with the same center point as, but half the volume as, $r$ itself. $c$ does not have a proper part that is exactly located at $r*$, nor does it have a proper part whose exact location has $r*$ as a proper part. But, as Delegation requires, $c$ does have a proper part $(h$, for example) that has an exact location that overlaps $r*$.
+The idea behind Delegation, in slightly different terms, is that a complex entity cannot be weakly located at a certain region unless one of its proper parts—a ‘delegate’—is also weakly located there. Regarding the formal statement of Delegation, one might wonder why it is not formulated with ‘$\textit{PP}(u, z)$’ in place of ‘$O(u, z)$’ in the consequent. The reason for this is that Delegation is meant to be friendly to extended simples. Suppose that a complex, spherical object, $c$, is exactly located a spherical region, $r$. Suppose that $c$ is composed of two hemispherical simples, $h$ and $h*$, and that $r$ is composed of continuum-many simple points, each plurality of which composes a region that is a part of $r$. Then, contrary to the proposed revision, it will not be true that for every part $y$ of $r$, some proper part of $c$ is exactly located at a region that has $y$ as a proper part. Consider, for example, the spherical region $r*$ with the same center point as, but half the volume as, $r$ itself. $c$ does not have a proper part that is exactly located at $r*$, nor does it have a proper part whose exact location has $r*$ as a proper part. But, as Delegation requires, $c$ does have a proper part $(h$, for example) that has an exact location that overlaps $r*$.
 
 Delegation rules out cases like the following (Figure 4), in which $o^*$ is a complex object that is exactly located at region $r^*$, but $r^*$ has a part $r_a$ that does not overlap an exact location of any of $o^*$’s proper parts:
 
@@ -221,13 +221,13 @@ Finally, a particular view, i.e. (unrestricted) supersubstantivalism, entails me
 
 In this section we consider some arguments for the following principle:
 
-* **No Interpenetration** Necessarily, if $x$ and $y$ have exact locations that overlap, then $x$ and $y$ themselves overlap. $$\Box \forall x\forall y\forall z\forall w[(L(x, z) \amp L(y, w) \amp O(z, w)) \rightarrow O(x, y)]$$
+* **No Interpenetration** Necessarily, if $x$ and $y$ have exact locations that overlap, then $x$ and $y$ themselves overlap. $$\Box \forall x\forall y\forall z\forall w[(L(x, z) \mathbin{\&} L(y, w) \mathbin{\&} O(z, w)) \rightarrow O(x, y)]$$
 
 According to No Interpenetration, it is metaphysically impossible for entities of any type to ‘pass through one another’ without sharing parts—in the manner of a ghost passing through a solid brick wall. There is a related principle that deserves some comment. The related principle says that, necessarily, if $x$’s exact location is a part of $y$’s exact location, then $x$ is a part of $y$. In symbols:
 
 **(1)**
 
-Necessarily, if $x$ is exactly located at a part of $y$’s exact location, then $x$ is part of $y$. $$\Box \forall x\forall y\forall z\forall w[(L(x, z) \amp L(y, w) \amp P(z, w)) \rightarrow P(x, y)]$$
+Necessarily, if $x$ is exactly located at a part of $y$’s exact location, then $x$ is part of $y$. $$\Box \forall x\forall y\forall z\forall w[(L(x, z) \mathbin{\&} L(y, w) \mathbin{\&} P(z, w)) \rightarrow P(x, y)]$$
 
 This principle may seem to say basically the same thing as No Interpenetration but to say it more simply—using the primitive predicate ‘*P*’ instead of the defined predicate ‘$O$’. Why then focus on No Interpenetration instead of (1)?
 
@@ -261,7 +261,7 @@ The third response to the argument from universals and tropes is to say, ‘True
 
 **(2)**
 
-Necessarily, if material objects $x$ and $y$ have exact locations that overlap, then $x$ and $y$ themselves overlap. $$ \Box \forall x\forall y\forall z\forall w[(M(x) \amp M(y) \amp L(x, z) \amp L(y, w) \amp O(z, w)) \rightarrow O(x, y)] $$
+Necessarily, if material objects $x$ and $y$ have exact locations that overlap, then $x$ and $y$ themselves overlap. $$ \Box \forall x\forall y\forall z\forall w[(M(x) \mathbin{\&} M(y) \mathbin{\&} L(x, z) \mathbin{\&} L(y, w) \mathbin{\&} O(z, w)) \rightarrow O(x, y)] $$
 
 This response also handles potential counterexamples to No Interpenetration arising from regions, sets, events, portions of stuff, holes, spirits, and other ‘immaterial entities’.
 
@@ -352,7 +352,7 @@ Say that an entity is *extended* just in case it is a spatiotemporal entity and 
 
 Are there any extended simples? Could there be? Those who answer ‘No’ to both questions will be inclined to accept
 
-* **No Extended Simples** (NXS) Necessarily, if $x$ is exactly located at $y$ and $y$ is complex, then $x$ is complex. $$\Box \forall x\forall y[[L(x, y) \amp C(y)] \rightarrow C(x)]$$
+* **No Extended Simples** (NXS) Necessarily, if $x$ is exactly located at $y$ and $y$ is complex, then $x$ is complex. $$\Box \forall x\forall y[[L(x, y) \mathbin{\&} C(y)] \rightarrow C(x)]$$
 
 Strictly speaking, NXS does not say that extended simples are impossible; rather, it says that simples with complex exact locations are impossible. It leaves open the possibility that there are extended simple regions and extended simple entities that are exactly located at them. (For more on extended simple regions and discrete space or spacetime, see Forrest 1995; Tognazzini 2006; Braddon-Mitchell & Miller 2006; McDaniel 2007b, 2007c; Dainton 2010: 294–301; Spencer 2010, 2014; Hagar 2014; Jaeger 2014; Kleinschmidt 2016; Goodsell et al. 2020; and Baron & Le Bihan 2022b.)[^baron-2022b][^braddon-mitchell-2006][^dainton-2010][^forrest-1995][^goodsell-2020][^hagar-2014][^jaeger-2014][^kleinschmidt-2016][^mcdaniel-2007b][^mcdaniel-2007c][^miller-2006][^spencer-2010][^spencer-2014][^tognazzini-2006] And NXS rules out the possibility that there is a point-sized material simple that is exactly located at a point-sized but mereologically complex region (e.g., a region that is the fusion of several point-sized tropes each of which is at zero distance from each of the others).
 
@@ -360,7 +360,7 @@ For the most part, however, it will do no harm to treat the debate over extended
 
 Unextended complexes are objects that are mereologically complex and exactly located at regions that are simple and so, we assume, pointlike. Are there unextended complexes? Could there be? Those who answer ‘No’ to both questions will be inclined to accept:
 
-* **No Unextended Complexes (NUC)** Necessarily, if $x$ is exactly located at $y$ and $y$ is simple, then $x$ is simple. $$\Box \forall x\forall y[[L(x, y) \amp \neg C(y)] \rightarrow \neg C(x)]$$
+* **No Unextended Complexes (NUC)** Necessarily, if $x$ is exactly located at $y$ and $y$ is simple, then $x$ is simple. $$\Box \forall x\forall y[[L(x, y) \mathbin{\&} \neg C(y)] \rightarrow \neg C(x)]$$
 
 Strictly speaking, NUC says that complexes with simple exact locations are impossible, but for the most part, it will do no harm to treat the debate over unextended complexes as a debate over NUC.
 
@@ -408,11 +408,11 @@ Fusions of co-located point-like entities qualify as unextended complexes. Picku
 
 In the second case, the following principle will be violated:
 
-* **Expansivity\*:** Necessarily, if $x$ is part of $y$ and $y$ is exactly located at $w$, then there is a subregion $z$ of $w$ such that $x$ is exactly located at $w$. $$\Box \forall x \forall y \forall w [ P(x, y) \amp L(y, w) \rightarrow \exists z (P(z, w) \amp L(x, w))] $$
+* **Expansivity\*:** Necessarily, if $x$ is part of $y$ and $y$ is exactly located at $w$, then there is a subregion $z$ of $w$ such that $x$ is exactly located at $w$. $$\Box \forall x \forall y \forall w [ P(x, y) \mathbin{\&} L(y, w) \rightarrow \exists z (P(z, w) \mathbin{\&} L(x, w))] $$
 
 We should note that Expansivity\* is similar (in spirit) to Expansivity in Section 3, but is slightly stronger. Depending on whether one takes the parts of the pointy complex to have at least weak locations—Pickup being silent on that—one would also have a violation of
 
-* **Exactness +**: Necessarily, if a thing is weakly located somewhere, then it is exactly located somewhere. $$\Box \forall x [\exists y \WKL (x, y) \rightarrow \exists y L(x, y)]$$
+* **Exactness +**: Necessarily, if a thing is weakly located somewhere, then it is exactly located somewhere. $$\Box \forall x [\exists y \textit{WKL} (x, y) \rightarrow \exists y L(x, y)]$$
 
 Pickup offers yet another argument in favor of the possibility of unextended complexes. The argument has it that unless a reason is given for the difference between the case of extended simples and the case of unextended complexes one should treat their possibilities equally. That is, if one finds extended simples possible, then one should find unextended complexes possible as well. A possible reply is that, as we saw, extended simples and unextended complexes violate very different principles of location. One could have different attitudes towards those principles which would then warrant different attitudes towards the metaphysical possibility of the (allegedly) problematic entities—see for example, Calosi (2023)[^calosi-2023].
 
@@ -420,13 +420,13 @@ Pickup offers yet another argument in favor of the possibility of unextended com
 
 To say that an object is multilocated is to say that it has more than one exact location: ‘$x$ is multilocated’ means
 
-$$\exists y_1\exists y_2 [L(x, y_1) \amp L(x, y_2) \amp y_1\ne y_2].$$
+$$\exists y_1\exists y_2 [L(x, y_1) \mathbin{\&} L(x, y_2) \mathbin{\&} y_1\ne y_2].$$
 
 (For an attempt to motivate a slightly different definition of multilocation, designed to allow for cases of multilocation in absence of exact location, see Calosi 2022a, Correia 2022.)[^calosi-2022a][^correia-2022] We consider a series of putative *examples* of multi-location in Section 6.3.
 
 The debate over multilocation concerns
 
-* **Functionality+** Necessarily, nothing has more than one exact location. $$\Box \forall x\forall y_1\forall y_2 [[L(x, y_1) \amp L(x, y_2)] \rightarrow y_1 =y_2]$$
+* **Functionality+** Necessarily, nothing has more than one exact location. $$\Box \forall x\forall y_1\forall y_2 [[L(x, y_1) \mathbin{\&} L(x, y_2)] \rightarrow y_1 =y_2]$$
 
 Opponents of multilocation accept Functionality+. Friends of multilocation typically want to affirm something stronger than the negation of Functionality+. They typically accept the possibility of an entity that is exactly located at each of two regions that do not even overlap.
 
@@ -562,13 +562,13 @@ Consider the following scenario. *Clifford* is a statue of a dog that is made of
 
 *Kibble* is a proper part of *Clifford*
 
-$\PP(k, c)$
+$\textit{PP}(k, c)$
 
 **(9)**
 
 *Odie* is a proper part of *Kibble*
 
-$\PP(o, k)$
+$\textit{PP}(o, k)$
 
 But it turns out that *Odie* is a time traveling *Clifford* that shrank a little. Thus,
 
@@ -606,7 +606,7 @@ $b_1 = b_2 = \ldots = b_{100}$
 
 $\textit{Brick}_{1 (2, 3, …, 100)}$ is a proper part of *Wall*
 
-$\PP(b_1, w), \PP(b_2, w),\ldots, \PP(b_{100}, w)$
+$\textit{PP}(b_1, w), \textit{PP}(b_2, w),\ldots, \textit{PP}(b_{100}, w)$
 
 It is easily seen that (11) and (12) violate Weak Supplementation in that there is no part of *Wall* which is disjoint from $\textit{Brick}_{1(2, 3, …, 100)}$.
 
@@ -619,7 +619,7 @@ One possible reaction to this argument is to simply take it as an argument again
 So far, we have discussed some strategies to resist the arguments *individually*. Other things being equal, one should prefer a more systematic reply that applies to all such cases independently of (some of) their respective details. We will consider two such general strategies. First, Smid (2023b)[^smid-2023b] argues that at least *some* relevant premises in *all* the arguments derive their plausibility *solely* from controversial principles linking parthood and location such as:
 
 * **Strong Partition:** If $x$ is exactly located at a subregion of the exact location of $w$, it is part of $w$ $$\forall x\forall y \forall w\forall z [ L(x, y) \land L(w, z) \land P(y, z) \rightarrow P(x, w)]$$
-* **Strong Proper Partition:** If $x$ is exactly located at a proper subregion of the exact location of $w$, it is a proper part of $w$[^note-17] $$\forall x\forall y \forall w\forall z [L(x, y) \land L(w, z) \land \PP(y, z) \rightarrow \PP(x, w)]$$
+* **Strong Proper Partition:** If $x$ is exactly located at a proper subregion of the exact location of $w$, it is a proper part of $w$[^note-17] $$\forall x\forall y \forall w\forall z [L(x, y) \land L(w, z) \land \textit{PP}(y, z) \rightarrow \textit{PP}(x, w)]$$
 
 If he is right, then one can reject these principles and undermine the arguments against multilocation. Second, one could relativize mereological claims of parthood. This raises two related questions:
 
@@ -628,14 +628,14 @@ If he is right, then one can reject these principles and undermine the arguments
 
 Suppose one answers (i) by claiming that parthood should be three-place. How should we answer (ii)? ‘Natural’ candidates include external time, personal time, the exact location of the part, and the exact location of the whole. Kleinschmidt (2011)[^kleinschmidt-2011] argues that none would work. For the sake of brevity, we will focus on the case in which one takes parthood to be a four-place relation (thus answering (i) above) where the two additional slots are filled by the exact location of the part and the exact location of whole respectively, thus answering (ii). (This is the “Location Principle” below.) This is suggested independently by both Gilmore (2009)[^gilmore-2009] and Kleinschmidt (2011)[^kleinschmidt-2011]. Gilmore (2009)[^gilmore-2009] provides a more detailed proposal so we will stick to that. Indeed Gilmore (2009)[^gilmore-2009] argues that friends of multilocation have independent reasons—reasons having nothing to do with time travel—to treat the fundamental parthood relation as a four-place relation. Let $P^4(x, y, z, w)$ stand for “$x$ at $y$ is part of $z$ at $w$”. Then, according to Gilmore, four-place parthood obeys the following principles:
 
-* **Location Principle:** If $x$ at $y$ is a part of $z$ at $w$, then: $x$ is exactly located at $y$ and $z$ is exactly located at $w$. $$\forall x\forall y\forall z\forall w[P^4 (x, y, z, w)\rightarrow[L(x, y) \amp L(z,w)]]$$
+* **Location Principle:** If $x$ at $y$ is a part of $z$ at $w$, then: $x$ is exactly located at $y$ and $z$ is exactly located at $w$. $$\forall x\forall y\forall z\forall w[P^4 (x, y, z, w)\rightarrow[L(x, y) \mathbin{\&} L(z,w)]]$$
 * **Reflexivity<sub>4P</sub>:** If $x$ is exactly located at $y$, then $x$ at $y$ is a part of $x$ at $y.$ $$\forall x\forall y[L(x, y)\rightarrow P^4 (x, y, x, y)]$$
-* **Transitivity<sub>4P</sub>:** If $x_1$ at $x_2$ is a part of $y_1$ at $y_2$ and $y_1$ at $y_2$ is a part of $z_1$ at $z_2$, then $x_1$ at $x_2$ is a part of $z_1$ at $z_2$. $$ \begin{align} &\forall x_1\forall x_2\forall y_1\forall y_2\forall z_1\forall z_2 \\ &\qquad[[P^4 (x_1, x_2, y_1, y_2) \amp P^4 (y_1, y_2, z_1, z_2)] \\ &\qquad\qquad\rightarrow P^4 (x_1, x_2, z_1, z_2)] \end{align} $$
-* **Weak Supplementation<sub>4P</sub>:** If $x_1$ at $x_2$ is a part of $y_1$ at $y_2$ and either $x_1$ is not identical to $y_1$ or $x_2$ is not identical to $y_2$, then for some $z_1$ and some $z_2$: $z_1$ at $z_2$ is a part of $y_1$ at $y_2$ and $z_1$ at $z_2$ does not overlap $x_1$ at $x_2$, $$ \begin{multline} \forall x_1\forall x_2\forall y_1\forall y_2 [[P^4 (x_1, x_2, y_1, y_2) \amp [x_1\ne y_1 \vee x_2\ne y_2]] \\ \rightarrow \exists z_1\exists z_2 [P^4 (z_1, z_2, y_1, y_2) \amp \neg \exists w_1\exists w_2 [O^4 (z_1, z_2, x_1, x_2)]] \end{multline} $$
+* **Transitivity<sub>4P</sub>:** If $x_1$ at $x_2$ is a part of $y_1$ at $y_2$ and $y_1$ at $y_2$ is a part of $z_1$ at $z_2$, then $x_1$ at $x_2$ is a part of $z_1$ at $z_2$. $$ \begin{align} &\forall x_1\forall x_2\forall y_1\forall y_2\forall z_1\forall z_2 \\ &\qquad[[P^4 (x_1, x_2, y_1, y_2) \mathbin{\&} P^4 (y_1, y_2, z_1, z_2)] \\ &\qquad\qquad\rightarrow P^4 (x_1, x_2, z_1, z_2)] \end{align} $$
+* **Weak Supplementation<sub>4P</sub>:** If $x_1$ at $x_2$ is a part of $y_1$ at $y_2$ and either $x_1$ is not identical to $y_1$ or $x_2$ is not identical to $y_2$, then for some $z_1$ and some $z_2$: $z_1$ at $z_2$ is a part of $y_1$ at $y_2$ and $z_1$ at $z_2$ does not overlap $x_1$ at $x_2$, $$ \begin{multline} \forall x_1\forall x_2\forall y_1\forall y_2 [[P^4 (x_1, x_2, y_1, y_2) \mathbin{\&} [x_1\ne y_1 \vee x_2\ne y_2]] \\ \rightarrow \exists z_1\exists z_2 [P^4 (z_1, z_2, y_1, y_2) \mathbin{\&} \neg \exists w_1\exists w_2 [O^4 (z_1, z_2, x_1, x_2)]] \end{multline} $$
 
 where four-place overlapping is defined via:
 
-* **Overlapping<sub>4P</sub>:** ‘$x_1$ at $x_2$ overlaps $y_1$ at $y_2$’ means ‘some $z_1$, at some $z_2$, is a part both of $x_1$ at $x_2$ and of $y_1$ at $y_2$’ $$\kern-3pt O^4 (x_1, x_2, y_1, y_2) =_{\df} \exists z_1\exists z_2 [P^4 (z_1, z_2, x_1, x_2) \amp P^4 (z_1, z_2, y_1,y_2)] $$
+* **Overlapping<sub>4P</sub>:** ‘$x_1$ at $x_2$ overlaps $y_1$ at $y_2$’ means ‘some $z_1$, at some $z_2$, is a part both of $x_1$ at $x_2$ and of $y_1$ at $y_2$’ $$\kern-3pt O^4 (x_1, x_2, y_1, y_2) =_{\textit{df}} \exists z_1\exists z_2 [P^4 (z_1, z_2, x_1, x_2) \mathbin{\&} P^4 (z_1, z_2, y_1,y_2)] $$
 
 It is easy to see how this handles the Minimal Mereology argument. In effect, Effingham and Robson’s scenario simply respects Weak Supplementation<sub>4P</sub>. Consider the following simplified representation of the case:
 
@@ -647,8 +647,8 @@ Here, *Brick* at $r_1$ is a part of *Wall* at $r_w$. Moreover, *Brick* at $r_1$ 
 
 What about the Ground Mereology argument? Gilmore (2009)[^gilmore-2009] does not discuss this case. However, the four-place notion of parthood might be helpful here as well, even if things are a little less straightforward. Once proper parthood is defined (and a lot might hang on this definition), plausibly the four-place counterparts of Transitivity and Asymmetry of Proper Parthood are given by:
 
-* **Proper Parthood Transitivity<sub>4P</sub>:** If $x_1$ at $x_2$ is a proper part of y$_1$ at y$_2$ and y$_1$ at y$_2$ is a proper part of $z_1$ at $z_2$, then $x_1$ at $x_2$ is a proper part of $z_1$ at $z_2$. $$ \begin{multline} \forall x_1\forall x_2\forall y_1\forall y_2\forall z_1\forall z_2 [[\PP^4 (x_1, x_2, y_1, y_2) \\ \amp \PP^4 (y_1, y_2, z_1, z_2)] \rightarrow \PP^4 (x_1, x_2, z_1, z_2)] \end{multline} $$
-* **Proper Parthood Asymmetry<sub>4P</sub>:** If $x_1$ at $x_2$ is a proper part of $y_1$ at $y_2$, then $y_1$ at $y_2$ is not a proper part of $x_1$ at $x_2$. $$(\forall x_1\forall x_2\forall y_1\forall y_2 [\PP^4 (x_1, x_2, y_1, y_2) \rightarrow \neg(\PP^4 (y_1, y_2, x_1, x_2)]$$
+* **Proper Parthood Transitivity<sub>4P</sub>:** If $x_1$ at $x_2$ is a proper part of y$_1$ at y$_2$ and y$_1$ at y$_2$ is a proper part of $z_1$ at $z_2$, then $x_1$ at $x_2$ is a proper part of $z_1$ at $z_2$. $$ \begin{multline} \forall x_1\forall x_2\forall y_1\forall y_2\forall z_1\forall z_2 [[\textit{PP}^4 (x_1, x_2, y_1, y_2) \\ \mathbin{\&} \textit{PP}^4 (y_1, y_2, z_1, z_2)] \rightarrow \textit{PP}^4 (x_1, x_2, z_1, z_2)] \end{multline} $$
+* **Proper Parthood Asymmetry<sub>4P</sub>:** If $x_1$ at $x_2$ is a proper part of $y_1$ at $y_2$, then $y_1$ at $y_2$ is not a proper part of $x_1$ at $x_2$. $$(\forall x_1\forall x_2\forall y_1\forall y_2 [\textit{PP}^4 (x_1, x_2, y_1, y_2) \rightarrow \neg(\textit{PP}^4 (y_1, y_2, x_1, x_2)]$$
 
 Now, go back to Kleinschmidt (2011)[^kleinschmidt-2011] case, and to **Claim 1** in Section 6.6.1. Clearly $x_1 = z_1 =$ *Clifford* = *Odie*, $x_2 = r_3, y_1 =$ *Kibble*, $y_2 = r_2$, and, finally, $z_2 = r_1$. Consider Asymmetry first. There we have that
 
@@ -673,7 +673,7 @@ Transitivity<sub>4P</sub> yields that
 
 Note that this does not violate the 4-place counterpart of Irreflexivity of Proper Parthood, which is, arguably:
 
-* **Proper Parthood Irreflexivity<sub>4P</sub>:** If $x$ is exactly located at $y$, then $x$ at $y$ is not a proper part of $x$ at $y$. $$\forall x\forall y[L(x, y)\rightarrow \neg \PP^4 (x, y, x, y)]$$
+* **Proper Parthood Irreflexivity<sub>4P</sub>:** If $x$ is exactly located at $y$, then $x$ at $y$ is not a proper part of $x$ at $y$. $$\forall x\forall y[L(x, y)\rightarrow \neg \textit{PP}^4 (x, y, x, y)]$$
 
 Thus, one may argue that at first sight the notion of four-place parthood can handle the violation of Transitivity as well. It should be noted however that the success or failure of the arguments above crucially depend on the interaction of four-place parthood with identity. For example, the Asymmetry argument depends upon whether one can plausibly deny that *Clifford* at $r_3$ is identical to *Odie* at $r_1$. And the Transitivity argument depends upon whether one can plausibly deny the following: if $x$ at $r_1$ is a proper part of $x$ at $r_2$ (with $r_{1} \neq r_{2}$ ), then $x \neq x$.
 

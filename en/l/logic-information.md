@@ -120,21 +120,21 @@ The ontologies in (a) span a wide spectrum of entities. They are meant to reflec
 
 Roughly speaking, situations are highly structured parts of a system, such as a class session, a scene as seen from a certain perspective, a war, etc. Situations are the basic supporters of information. Infons, on the other hand, are the informational issues that situations may or may not support. The simplest kind of informational issue is whether some entities $a_1 , \ldots ,a_n$ stand (or do not stand) in a relation $R$ when playing the roles $r_1 , \ldots ,r_n$, respectively. Such basic infon is usually denoted as
 
-$$ \llangle R, r_1 : a_1 , \ldots ,r_n : a_n, i\rrangle. $$
+$$ \langle\!\langle R, r_1 : a_1 , \ldots ,r_n : a_n, i\rangle\!\rangle. $$
 
 where $i$ is 1 or 0, according to whether the issue is positive or negative.
 
 Infons are not intrinsic bearers of truth, and they are not claims either. They are simply informational issues that may or may not be supported by particular situations. We’ll write $s \models \sigma$ to mean that the situation $s$ supports the infon *σ*. As an example, a successful transaction whereby Mary bought a piece of cheese in the local market is a situation that supports the infon
 
-$$ \sigma = \llangle bought, what : cheese, who : Mary, 1\rrangle. $$
+$$ \sigma = \langle\!\langle bought, what : cheese, who : Mary, 1\rangle\!\rangle. $$
 
 This situation does *not* support the infon
 
-$$ \llangle bought, what : cheese, who : Mary, 0\rrangle $$
+$$ \langle\!\langle bought, what : cheese, who : Mary, 0\rangle\!\rangle $$
 
 because Mary did buy cheese. Nor does the situation support the infon
 
-$$ \llangle landed, who : Armstrong, where : Moon, 1\rrangle, $$
+$$ \langle\!\langle landed, who : Armstrong, where : Moon, 1\rangle\!\rangle, $$
 
 because Armstrong is not part of the situation in question at all.
 
@@ -142,7 +142,7 @@ The discrimination or individuation of a situation by an agent does not entail t
 
 Besides individuals, relations, locations, situations and basic infons, there are various kinds of parametric and abstract entities. For example, there is a mechanism of *type abstraction*. According to it, if $y$ is a parameter for situations, then
 
-$$ T_y = [y \mid y \models \llangle bought, what : cheese, who : x, 1\rrangle] $$
+$$ T_y = [y \mid y \models \langle\!\langle bought, what : cheese, who : x, 1\rangle\!\rangle] $$
 
 is the type of situations where somebody buys cheese. There will be some basic types in an ontology, and many other types obtained via abstraction, as just described.
 
@@ -463,11 +463,11 @@ Bisimulation is naturally a central notion for the information-as-range perspect
 
 As for the correlational stance, in situation theory bisimulation turns out to be the right notion in determining whether two infons that might look structurally different are actually the same as pieces of information. For example, one possible analysis of Liar-like claims leads to infons that are nested in themselves, such as
 
-$$ \sigma = \llangle \text{True}, \text{what} : \sigma , 0\rrangle. $$
+$$ \sigma = \langle\!\langle \text{True}, \text{what} : \sigma , 0\rangle\!\rangle. $$
 
 One can naturally depict the structure of *σ* as a labelled graph, which will be bisimilar to the graph associated with the apparently different infon
 
-$$ \psi = \llangle \text{True}, \text{what} : \llangle \text{True}, \text{what} : \psi , 0\rrangle , 0\rrangle. $$
+$$ \psi = \langle\!\langle \text{True}, \text{what} : \langle\!\langle \text{True}, \text{what} : \psi , 0\rangle\!\rangle , 0\rangle\!\rangle. $$
 
 The notion of bisimulation appeared independently in computer science, so it so no surprise that it also features in matters related to the information-as-code approach, with its focus on representation and computation. In particular, several versions of bisimulation have been applied to classes of automata to determine when two of them are behaviourally equivalent, and data encodings such as
 

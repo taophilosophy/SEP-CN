@@ -19,9 +19,9 @@ Axioms:
 1. All truth-functional tautologies.
 2. *ID*: $(\phi \Rightarrow \phi)$
 3. *MOD*: $(\neg \phi \Rightarrow \phi) \rightarrow(\psi \Rightarrow \phi)$
-4. *CSO*: $[(\phi \Rightarrow \psi) \amp(\psi \Rightarrow \phi)] \rightarrow [(\phi \Rightarrow \chi) \leftrightarrow(\psi \Rightarrow \chi)]$
-5. *CV*: $(\phi \Rightarrow \psi) \rightarrow[((\phi \amp \chi) \Rightarrow \psi) \vee (\phi \Rightarrow \neg \chi)]$
+4. *CSO*: $[(\phi \Rightarrow \psi) \mathbin{\&}(\psi \Rightarrow \phi)] \rightarrow [(\phi \Rightarrow \chi) \leftrightarrow(\psi \Rightarrow \chi)]$
+5. *CV*: $(\phi \Rightarrow \psi) \rightarrow[((\phi \mathbin{\&} \chi) \Rightarrow \psi) \vee (\phi \Rightarrow \neg \chi)]$
 6. *MP*: $(\phi \Rightarrow \psi) \rightarrow(\phi \rightarrow \psi)$
-7. *CS*: $(\phi \amp \psi) \rightarrow(\phi \Rightarrow \psi)$
+7. *CS*: $(\phi \mathbin{\&} \psi) \rightarrow(\phi \Rightarrow \psi)$
 
 The last two axioms, *MP* and *CS*, correspond to weak and strong centering, respectively (in effect, the stipulation that the actual world is one of the most, or uniquely the most, normal of all worlds). For nonmonotonic logic, these conditions, and these two axioms, must be dropped. The fifth axiom, *CV*, is the object-language correlate of Rational Monotony.

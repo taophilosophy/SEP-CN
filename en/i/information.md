@@ -841,15 +841,15 @@ We briefly discuss the application of vector spaces in quantum physics. Classica
 
 **Definition:** The *quantum bit*, or *qubit*, is a generalization of the classical bit. The quantum state of qubit is represented as the linear superposition of two orthonormal basis vectors:
 
-$$\ket{0} = \begin{bmatrix}1 \\ 0 \end{bmatrix}, \ket{1} = \begin{bmatrix}0 \\ 1 \end{bmatrix} $$
+$${\lvert 0 \rangle} = \begin{bmatrix}1 \\ 0 \end{bmatrix}, {\lvert 1 \rangle} = \begin{bmatrix}0 \\ 1 \end{bmatrix} $$
 
-Here the so-called Dirac or “bra-ket” notion is used: where $\ket{0}$ and $\ket{1}$ are pronounced as “ket 0” and “ket 1”. The two vectors together form the *computational basis* $\{\ket{0}, \ket{1}\}$, which defines a vector in a two-dimensional *Hilbert space*. A combination of *n* qubits is represented by a *superposition vector* in a $2^n$ dimensional Hilbert space, e.g.:
+Here the so-called Dirac or “bra-ket” notion is used: where ${\lvert 0 \rangle}$ and ${\lvert 1 \rangle}$ are pronounced as “ket 0” and “ket 1”. The two vectors together form the *computational basis* $\{{\lvert 0 \rangle}, {\lvert 1 \rangle}\}$, which defines a vector in a two-dimensional *Hilbert space*. A combination of *n* qubits is represented by a *superposition vector* in a $2^n$ dimensional Hilbert space, e.g.:
 
-$$\ket{00} = \begin{bmatrix}1 \\ 0 \\ 0 \\ 0 \end{bmatrix}, \ket{01} = \begin{bmatrix} 0 \\ 1 \\ 0 \\ 0 \end{bmatrix}, \ket{10} = \begin{bmatrix}0 \\ 0 \\ 1 \\ 0 \end{bmatrix}, \ket{11} = \begin{bmatrix} 0 \\ 0 \\ 0 \\ 1 \end{bmatrix} $$
+$${\lvert 00 \rangle} = \begin{bmatrix}1 \\ 0 \\ 0 \\ 0 \end{bmatrix}, {\lvert 01 \rangle} = \begin{bmatrix} 0 \\ 1 \\ 0 \\ 0 \end{bmatrix}, {\lvert 10 \rangle} = \begin{bmatrix}0 \\ 0 \\ 1 \\ 0 \end{bmatrix}, {\lvert 11 \rangle} = \begin{bmatrix} 0 \\ 0 \\ 0 \\ 1 \end{bmatrix} $$
 
 A pure qubit is a coherent *superposition* of the basis states:
 
-$$\ket{\psi} = \alpha\ket{0} + \beta\ket{1}$$
+$${\lvert \psi \rangle} = \alpha{\lvert 0 \rangle} + \beta{\lvert 1 \rangle}$$
 
 where *α* and *β* are complex numbers, with the constraint:
 

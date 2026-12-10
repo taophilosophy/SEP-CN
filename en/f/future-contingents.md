@@ -94,7 +94,7 @@ By iterative uses of the $Y$- and $T$-operators we may define operators correspo
 
 It should also be mentioned that it is generally assumed that all philosophical and logical aspects of the topic of future contingency can be satisfactory discussed in terms of discrete tense-logic. This means that regarding the topic of future contingency, we may choose to limit the discussion to the discrete case. On the other hand, in some discussions there is no reason to make a limitation of this kind. Prior based the metric version of his general tense-logical system on the operators:
 
-$$\begin{align} F(x) \quad & \ldquo\text{in } x \text{ time units it will be the case that } \ldots\rdquo \\ P(x) \quad & \ldquo x \text{ time units ago it was the case that } \ldots\rdquo \\ \Box \quad & \ldquo\text{it is necessary that } \ldots\rdquo \end{align}$$
+$$\begin{align} F(x) \quad & {\text{“}}\text{in } x \text{ time units it will be the case that } \ldots{\text{”}} \\ P(x) \quad & {\text{“}} x \text{ time units ago it was the case that } \ldots{\text{”}} \\ \Box \quad & {\text{“}}\text{it is necessary that } \ldots{\text{”}} \end{align}$$
 
 Here the $x$ in the tense operators, $F(x)$ and $P(x)$, does not have to be a natural number, but can take any positive value, allowing for the case that time is non-discrete. Prior showed how the argument from section 1 can be formalized in terms of this general tense-logic.
 
@@ -169,7 +169,7 @@ In Prior’s opinion the notion of branching time is certainly not unproblematic
 
 It seems that Prior right from the beginning was aware of the basic conceptual problems involved in the notion of branching time. However, he certainly found this notion useful as long as it is applied carefully. During the 1960s he substantially developed the idea. He worked out the formal details of several different systems, which constitute different and even competing interpretations of the idea of branching time, as we shall see below.
 
-A tense-logical model (TIME,$\le$,C,$\TRUE$) based on a branching time system is a structure, where (TIME,$\le)$ is a partially ordered set of moments of time, and C is a set of so-called histories or chronicles i.e., maximally ordered linear subsets in (TIME,$\le)$. It is standard procedure how to define “=” and “$\lt$” in terms of “$\le$”. The before/after relation, $\lt$, is supposed to be irreflexive, asymmetric, transitive and backwards linear. Backwards linearity means “no backwards branching” i.e.
+A tense-logical model (TIME,$\le$,C,$\textit{TRUE}$) based on a branching time system is a structure, where (TIME,$\le)$ is a partially ordered set of moments of time, and C is a set of so-called histories or chronicles i.e., maximally ordered linear subsets in (TIME,$\le)$. It is standard procedure how to define “=” and “$\lt$” in terms of “$\le$”. The before/after relation, $\lt$, is supposed to be irreflexive, asymmetric, transitive and backwards linear. Backwards linearity means “no backwards branching” i.e.
 
 $$ (t_1 \lt t_0 \wedge t_2 \lt t_0) \supset (t_1 \lt t_2 \vee t_2 \lt t_1 \vee t_2 = t_1) $$
 
@@ -179,7 +179,7 @@ In addition, historical connectedness may be considered as an axiom, i.e., it ma
 
 In many branching time models C will just be the set of all maximally ordered linear subsets in (TIME,$\le)$. In such cases C will not be an independent parameter of the model. In other cases, however, there will be some additional restrictions on C, i.e., it will be a proper subset of the set of all maximally ordered linear subsets in (TIME,$\le)$. In some branching time models there will also be introduced a relation of (counterfactually) co-temporaneous moments. Given that such a relation is an equivalence relation, it may give rise to the definition of instants as equivalence classes of co-temporaneous moments.
 
-For any propositional constant, $p$, and any moment in TIME, $t$, there is a truth-value, $\TRUE(p,t)$. This means that the truth-value of a propositional constant does not vary with the chronicles. The truth-value of a propositional constant depends only on the moment. On this basis the truth-value of any well formed formula (wff) has to be defined recursively. In the following sections we shall see that this can be done in several different ways.
+For any propositional constant, $p$, and any moment in TIME, $t$, there is a truth-value, $\textit{TRUE}(p,t)$. This means that the truth-value of a propositional constant does not vary with the chronicles. The truth-value of a propositional constant depends only on the moment. On this basis the truth-value of any well formed formula (wff) has to be defined recursively. In the following sections we shall see that this can be done in several different ways.
 
 It may, however, be objected that it is problematic to operate with two different kinds of propositions: 1) propositional constants with truth-values that do not vary with the chronicles and 2) other wffs with truth-values that may vary with the chronicles. Thomason (1970, p. 280) has pointed out that this distinction means that substitution of propositions in the system will have to be restricted, since we will not be allowed to substitute a propositional constant with an arbitrary wff. Prior was aware of this, but he argued that it is in fact possible to handle a system with restrictions on the substitution-rules. (See Prior 1967, p. 122 ff.)[^prior-1967]
 
@@ -208,34 +208,34 @@ In general, it does not seem possible to solve the problem of future contingents
 
 The solution Prior himself favored is based on so-called Peircean models. Prior demonstrated that the semantics of these models can be presented in two different ways. In the following we shall concentrate on the first of these possibilities, but also comment briefly on the other possible approach to the Peircean solution.
 
-In order to define the Peircean models according to Prior’s first attempt, it is assumed that there is a valuation function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of a Peircean model, $\Peirce(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$ and any chronicle $c$ with $t \in c$:
+In order to define the Peircean models according to Prior’s first attempt, it is assumed that there is a valuation function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of a Peircean model, $\textit{Peirce}(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$ and any chronicle $c$ with $t \in c$:
 
-| (a) | $\Peirce(t,c, p)=1$ | iff | $\TRUE(p,t)=1$, where $p$ is any propositional constant. |
+| (a) | $\textit{Peirce}(t,c, p)=1$ | iff | $\textit{TRUE}(p,t)=1$, where $p$ is any propositional constant. |
 | --- | ------------------- | --- | -------------------------------------------------------- |
-| (b) | $\Peirce(t,c, p\wedge q)=1$ | iff | both $\Peirce(t,c,p)=1$ and $\Peirce(t,c,q) =1$ |
-| (c) | $\Peirce(t,c,{\sim}p)=1$ | iff | not $\Peirce(t,c,p)=1$ |
-| (d) | $\Peirce(t,c,Fp) =1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $t \lt t'$ such that $\Peirce(t',c',p) = 1$ |
-| (e) | $\Peirce(t,c,Pp)=1$ | iff | $\Peirce(t',c,p)=1$ for some $t' \in c$ with $t' \lt t$ |
-| (f) | $\Peirce(t,c,\Diamond p)=1$ | iff | $\Peirce(t,c',p) =1$ for some $c'$ with $t \in c'$ |
+| (b) | $\textit{Peirce}(t,c, p\wedge q)=1$ | iff | both $\textit{Peirce}(t,c,p)=1$ and $\textit{Peirce}(t,c,q) =1$ |
+| (c) | $\textit{Peirce}(t,c,{\sim}p)=1$ | iff | not $\textit{Peirce}(t,c,p)=1$ |
+| (d) | $\textit{Peirce}(t,c,Fp) =1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $t \lt t'$ such that $\textit{Peirce}(t',c',p) = 1$ |
+| (e) | $\textit{Peirce}(t,c,Pp)=1$ | iff | $\textit{Peirce}(t',c,p)=1$ for some $t' \in c$ with $t' \lt t$ |
+| (f) | $\textit{Peirce}(t,c,\unicode{x2B26} p)=1$ | iff | $\textit{Peirce}(t,c',p) =1$ for some $c'$ with $t \in c'$ |
 
 Strictly speaking, (a)–(f) do not define the function $Peirce$. These conditions only explain when $Peirce$ has the value 1. However, here and in all models below we assume that the valuation function has the range $\{0,1\}$. The value is 0, if it does not follow from the recursive definition that it is 1.
 
 In the Peircean system another future operator corresponding to the notion of “possible future” may also be defined, i.e.,
 
-| (g) | $\Peirce(t,c,fp) = 1$ | iff | $\Peirce(t',c',p) = 1$ for some $c'$ with $t \in c'$ and some $t' \in c'$ with $t \lt t'$ |
+| (g) | $\textit{Peirce}(t,c,fp) = 1$ | iff | $\textit{Peirce}(t',c',p) = 1$ for some $c'$ with $t \in c'$ and some $t' \in c'$ with $t \lt t'$ |
 | --- | --------------------- | --- | ----------------------------------------------------------------------------------------- |
 
 In addition, $G$ may be defined as ${\sim}f{\sim}$ and $g$ as ${\sim}F{\sim}$. In this way the Peircean system comprises four different future-oriented operators $(f, g, F, G)$.
 
-It should also be mentioned that we can define the necessity operator, $\Box$, in the usual manner, i.e., as ${\sim} \Diamond{\sim}$.
+It should also be mentioned that we can define the necessity operator, $\Box$, in the usual manner, i.e., as ${\sim} \unicode{x2B26}{\sim}$.
 
-$\Peirce(t,c,q) = 1$ can be read ‘$q$ is true at $t$ in the chronicle $c$’. A formula $q$ is said to be Peirce-valid if and only if $\Peirce(t,c,q) = 1$ for any $t$ in any $c$ in any branching time structure (TIME,$\le$,C) and any valuation function *TRUE*.
+$\textit{Peirce}(t,c,q) = 1$ can be read ‘$q$ is true at $t$ in the chronicle $c$’. A formula $q$ is said to be Peirce-valid if and only if $\textit{Peirce}(t,c,q) = 1$ for any $t$ in any $c$ in any branching time structure (TIME,$\le$,C) and any valuation function *TRUE*.
 
-To obtain a metric version of the Peircean system, a duration function has to be added. Let $\dur(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’, where $t_1$ and $t_2$ belong to the same chronicle, and where $x$ is a positive number[^note-3]. Using this function (d) and (e) above are replaced by:
+To obtain a metric version of the Peircean system, a duration function has to be added. Let $\textit{dur}(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’, where $t_1$ and $t_2$ belong to the same chronicle, and where $x$ is a positive number[^note-3]. Using this function (d) and (e) above are replaced by:
 
-| $(\text{d}')$ | $\Peirce(t,c,F(x)p) = 1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $\dur(t,t',x)$ such that $\Peirce(t',c',p) = 1$ |
+| $(\text{d}')$ | $\textit{Peirce}(t,c,F(x)p) = 1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $\textit{dur}(t,t',x)$ such that $\textit{Peirce}(t',c',p) = 1$ |
 | ------------- | ------------------------ | --- | ----------------------------------------------------------------------------------------------------------- |
-| $(\text{e}')$ | $\Peirce(t,c,P(x)p) = 1$ | iff | $\Peirce(t',c,p) = 1$ for some $t' \in c$ with $\dur(t',t,x)$ |
+| $(\text{e}')$ | $\textit{Peirce}(t,c,P(x)p) = 1$ | iff | $\textit{Peirce}(t',c,p) = 1$ for some $t' \in c$ with $\textit{dur}(t',t,x)$ |
 
 Given the truth clauses (a)–(e), the modality introduced in (f) is rather trivial. For instance it follows that
 
@@ -289,31 +289,31 @@ For such reasons many scholars have found it rather problematic to reject (P5). 
 
 In *Past, Present and Future* Prior presented his so-called Ockhamist system, which accepts (P5) but rejects (P3) (see Prior 1967, p. 126 ff.)[^prior-1967]. This system is inspired by some of the ideas formulated by William of Ockham.
 
-As with the Peircean semantics, it is assumed that there is a truth-function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of an Ockhamist model, $\Ock(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$, and any chronicle $c$ with $t \in c$:
+As with the Peircean semantics, it is assumed that there is a truth-function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of an Ockhamist model, $\textit{Ock}(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$, and any chronicle $c$ with $t \in c$:
 
-| (a) | $\Ock(t,c,p)=1$ | iff | $\TRUE(p,t)=1$, where $p$ is any propositional constant. |
+| (a) | $\textit{Ock}(t,c,p)=1$ | iff | $\textit{TRUE}(p,t)=1$, where $p$ is any propositional constant. |
 | --- | --------------- | --- | -------------------------------------------------------- |
-| (b) | $\Ock(t,c,p\wedge q)=1$ | iff | both $\Ock(t,c,p)=1$ and $\Ock(t,c,q)=1$ |
-| (c) | $\Ock(t,c,{\sim}p)=1$ | iff | not $\Ock(t,c,p)=1$ |
-| (d) | $\Ock(t,c,Fp)=1$ | iff | $\Ock(t',c,p)=1$ for some $t' \in c$ with $t \lt t'$ |
-| (e) | $\Ock(t,c,Pp) = 1$ | iff | $\Ock(t',c,p)=1$ for some $t' \in c$ with $t' \lt t$ |
-| (f) | $\Ock(t,c,\Diamond p) = 1$ | iff | $\Ock(t,c',p)=1$ for some $c' \in C(t)$ |
+| (b) | $\textit{Ock}(t,c,p\wedge q)=1$ | iff | both $\textit{Ock}(t,c,p)=1$ and $\textit{Ock}(t,c,q)=1$ |
+| (c) | $\textit{Ock}(t,c,{\sim}p)=1$ | iff | not $\textit{Ock}(t,c,p)=1$ |
+| (d) | $\textit{Ock}(t,c,Fp)=1$ | iff | $\textit{Ock}(t',c,p)=1$ for some $t' \in c$ with $t \lt t'$ |
+| (e) | $\textit{Ock}(t,c,Pp) = 1$ | iff | $\textit{Ock}(t',c,p)=1$ for some $t' \in c$ with $t' \lt t$ |
+| (f) | $\textit{Ock}(t,c,\unicode{x2B26} p) = 1$ | iff | $\textit{Ock}(t,c',p)=1$ for some $c' \in C(t)$ |
 
 Here $C(t)$ is defined as the set of chronicles through $t$, i.e., $C(t) = \{c\mid t \in c\}$.
 
-We define the dual operators, $H, G$, and $\Box$ in the usual manner as ${\sim}P{\sim}, {\sim}F{\sim}$, and ${\sim} \Diamond{\sim}$ respectively.
+We define the dual operators, $H, G$, and $\Box$ in the usual manner as ${\sim}P{\sim}, {\sim}F{\sim}$, and ${\sim} \unicode{x2B26}{\sim}$ respectively.
 
-$\Ock(t,c,p) = 1$ can be read ‘$p$ is true at $t$ in the chronicle $c$’. A formula $p$ is said to be Ockham-valid if and only if $\Ock(t,c,p) = 1$ for any $t$ in any $c$ in any branching time structure, (TIME,$\le$,C) and any valuation function *TRUE*. Here C should not be taken as an independent parameter. In this case C is just the set of all maximally ordered linear subsets in (TIME,$\le)$. Furthermore, it should be noted that relative to a single chronicle, (a) – (e) are exactly the same definitions as those used in linear tense-logic (i.e. the tense-logic which follows if (TIME,$\le)$ is a linear structure).
+$\textit{Ock}(t,c,p) = 1$ can be read ‘$p$ is true at $t$ in the chronicle $c$’. A formula $p$ is said to be Ockham-valid if and only if $\textit{Ock}(t,c,p) = 1$ for any $t$ in any $c$ in any branching time structure, (TIME,$\le$,C) and any valuation function *TRUE*. Here C should not be taken as an independent parameter. In this case C is just the set of all maximally ordered linear subsets in (TIME,$\le)$. Furthermore, it should be noted that relative to a single chronicle, (a) – (e) are exactly the same definitions as those used in linear tense-logic (i.e. the tense-logic which follows if (TIME,$\le)$ is a linear structure).
 
 Prior himself did not accept the view represented in the Ockhamist system, but as many later researchers he was interested in the exploration of the system. It should be mentioned that the basic views held by Belnap *et al*. (2001) are in fact rather close to Priorean Ockhamism, although there are certainly many further developments of the theory in Belnap’s philosophical writings on the subject (Belnap 1992, 2002, 2003, 2005)[^belnap-1992][^belnap-2002][^belnap-2003][^belnap-2005]. Belnap has strongly emphasized the distinction between what he calls ‘plain truth’ and “settled truth”. Whereas plain truth corresponds to the branch-dependent truth used in the Ockhamistic model, settled truth will be branch-independent, i.e., truth at a moment of time. It should also be pointed out that in the definition of $Ock$, only (d) differs from the corresponding Peircean definition. In fact, Prior (1967, p.130) has pointed out that the Peircean system may be seen as a fragment of the Ockhamistic system in which $F$ does not occur except as immediately preceded by an necessity operator.
 
-To obtain a metric version of the Ockhamist system, a duration function has to be added. Let $\dur(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’. Using this formalism, (d) and (e) are replaced by:
+To obtain a metric version of the Ockhamist system, a duration function has to be added. Let $\textit{dur}(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’. Using this formalism, (d) and (e) are replaced by:
 
-| $(\text{d}')$ | $\Ock(t,c,F(x)p) = 1$ | iff | $\Ock(t',c,p) = 1$ for some $t' \in c$ with $\dur(t,t',x)$ |
+| $(\text{d}')$ | $\textit{Ock}(t,c,F(x)p) = 1$ | iff | $\textit{Ock}(t',c,p) = 1$ for some $t' \in c$ with $\textit{dur}(t,t',x)$ |
 | ------------- | --------------------- | --- | ---------------------------------------------------------- |
-| $(\text{e}')$ | $\Ock(t,c,P(x)p) = 1$ | iff | $\Ock(t',c,p) = 1$ for some $t' \in c$ with $\dur(t',t,x)$ |
+| $(\text{e}')$ | $\textit{Ock}(t,c,P(x)p) = 1$ | iff | $\textit{Ock}(t',c,p) = 1$ for some $t' \in c$ with $\textit{dur}(t',t,x)$ |
 
-It can be verified that neither $P(x)q \supset \Box P(x)q$ nor $Pq \supset \Box Pq$ are Ockham-valid for all $q$. Let for instance $q$ stand for $F(y)p$. It is easy to verify that $P(x)F(y)p \supset \Box P(x)F(y)p$ will not in general hold in an Ockhamistic branching time model. This may be illustrated using the following diagram, in which it is easily seen that $\Ock(t, c_1, P(x)F(y)p) = 1$, whereas $\Ock(t, c_1, \Box P(x)F(y)p) = 0$ since $\Ock(t, c_2, P(x)F(y)p) = 0$.
+It can be verified that neither $P(x)q \supset \Box P(x)q$ nor $Pq \supset \Box Pq$ are Ockham-valid for all $q$. Let for instance $q$ stand for $F(y)p$. It is easy to verify that $P(x)F(y)p \supset \Box P(x)F(y)p$ will not in general hold in an Ockhamistic branching time model. This may be illustrated using the following diagram, in which it is easily seen that $\textit{Ock}(t, c_1, P(x)F(y)p) = 1$, whereas $\textit{Ock}(t, c_1, \Box P(x)F(y)p) = 0$ since $\textit{Ock}(t, c_2, P(x)F(y)p) = 0$.
 
 ![Figure 3](../assets/future-contingents/fc_figure_3.png)
 
@@ -331,9 +331,9 @@ However, it may be disputed that Prior’s Ockhamist system fits the ideas formu
 
 An alternative approach to the semantics for future contingents is inspired by the works of Leibniz and has been called a Leibnizian semantics (see Øhrstrøm and Hasle 1995)[^øhrstrøm-1995]. According to this view the set of possible histories is not seen as a traditional tree structure, but as a system of “parallel lines”. On the set of “parallel lines” a relation corresponding to *qualitative identity up to a certain instant* is defined. In such a model it will be straightforward to introduce truth-values for future contingents.
 
-The idea can be introduced in terms of Prior’s Ockhamistic model. As mentioned above any maximally ordered linear subset in (TIME,$\le)$ will be accepted as a chronicle in the Ockhamistic model. However, in the Leibnizian model only some of these subsets will be accepted as chronicles, although the union of all chronicles will still be the full set TIME, i.e., any moment will belong to at least one Leibnizian chronicle. The set of “parallel lines” in the system may just be a subset of the set of all chronicles considered in the Ockhamistic model. Formally, each temporal moment in the Leibnizian semantics corresponds to a pair of a moment of time, $m$, and a chronicle, $c$, with $m \in c$. This means that any Leibnizian time can be written as a structured formal object $\temp(m,c)$, where $m \in c$. The Leibnizian valuation function can be defined in terms of Prior’s Ockhamistic model in the following way:
+The idea can be introduced in terms of Prior’s Ockhamistic model. As mentioned above any maximally ordered linear subset in (TIME,$\le)$ will be accepted as a chronicle in the Ockhamistic model. However, in the Leibnizian model only some of these subsets will be accepted as chronicles, although the union of all chronicles will still be the full set TIME, i.e., any moment will belong to at least one Leibnizian chronicle. The set of “parallel lines” in the system may just be a subset of the set of all chronicles considered in the Ockhamistic model. Formally, each temporal moment in the Leibnizian semantics corresponds to a pair of a moment of time, $m$, and a chronicle, $c$, with $m \in c$. This means that any Leibnizian time can be written as a structured formal object $\textit{temp}(m,c)$, where $m \in c$. The Leibnizian valuation function can be defined in terms of Prior’s Ockhamistic model in the following way:
 
-$$ \textit{Leib}(\textit{temp}(m,c),p) = \Ock(m,c,p) $$
+$$ \textit{Leib}(\textit{temp}(m,c),p) = \textit{Ock}(m,c,p) $$
 
 Formally, this means that in the Leibnizian semantics the truth-value of a proposition only depends on the Leibnizian time. According to this semantics (P3) is obviously not valid in general.
 
@@ -343,9 +343,9 @@ On the Leibnizian view $p \supset P(x)F(x)p$ holds, whereas $p \supset P(x)\Box 
 
 <table> <tbody> <tr> <td> <img alt="Figure 4" border="0" src="../assets/future-contingents/fc_figure_4.png" style="height:160px; width:219px" /> </td> <td> <table> <tbody> <tr> <td>t$_1 ' =$ temp(m$_1$,c$')$</td> </tr> <tr> <td>t$_1 =$ temp(m$_1$,c)</td> </tr> <tr> <td>t$_2 ' =$ temp(m$_2 '$,c$')$</td> </tr> <tr> <td>t$_2 =$ temp(m$_2$,c)</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
 
-This diagram illustrates that chronicles may be represented as parallel lines up to a certain temporal instant (containing both $t_1 = \temp(m_1,c)$ and $t_1 ' =\temp(m_1,c'))$, from where they diverge. Until the “branching point” the chronicles are indistinguishable.
+This diagram illustrates that chronicles may be represented as parallel lines up to a certain temporal instant (containing both $t_1 = \textit{temp}(m_1,c)$ and $t_1 ' =\textit{temp}(m_1,c'))$, from where they diverge. Until the “branching point” the chronicles are indistinguishable.
 
-According to a Leibnizian semantics propositions without modal operators, such as $p \supset P(x)F(x)p$, will have to be evaluated within the sub-model defined by the chronicle (i.e., in fact a linear model). The point is that to determine the truth-value of a formula without modals at a Leibnizian time defined as $t =\temp(m,c)$, one need not look at other chronicles than $c$ if the evaluation is going to take place on the basis of Leibnizian semantics. However, in the above model the proposition $p \supset P(x)\Box F(x)p$ will not be true at $t_2 =\temp(m_2,c)$ since even if $p$ is true at $t_2$ and $t_1 =\temp(m_1,c)$ is a time $x$ time units earlier earlier than $t_2$, the proposition $\Box F(x)p$ will be false at $t_1$, since there is a co-temporal moment $t_1 '$ at which $F(x)p$ is false.
+According to a Leibnizian semantics propositions without modal operators, such as $p \supset P(x)F(x)p$, will have to be evaluated within the sub-model defined by the chronicle (i.e., in fact a linear model). The point is that to determine the truth-value of a formula without modals at a Leibnizian time defined as $t =\textit{temp}(m,c)$, one need not look at other chronicles than $c$ if the evaluation is going to take place on the basis of Leibnizian semantics. However, in the above model the proposition $p \supset P(x)\Box F(x)p$ will not be true at $t_2 =\textit{temp}(m_2,c)$ since even if $p$ is true at $t_2$ and $t_1 =\textit{temp}(m_1,c)$ is a time $x$ time units earlier earlier than $t_2$, the proposition $\Box F(x)p$ will be false at $t_1$, since there is a co-temporal moment $t_1 '$ at which $F(x)p$ is false.
 
 From a formal point of view the semantics of the Leibnizian theory may be seen as an alternative interpretation of the semantics of the Ockhamist theory with the only difference that in the Leibnizian theory not all maximal linear subsets have to be accepted as proper chronicles in the model.
 
@@ -369,7 +369,7 @@ The Leibnizian and Prior’s Ockhamistic views seem to be very similar, and most
 
 ### 5.3 The True Futurist Theory: The Thin Red Line
 
-The medieval assumption of the true future can in terms of modern logic and a branching time model be rendered as meaning that there is a privileged branch (i.e., a specific chronicle) in the model. If $b$ is this privileged branch, then the truth-value of a proposition, $p$, at a moment of time, $t$, may be defined in terms of the Ockhamistic valuation function as $\Ock(t,b,p)$. We may speak of “the actual future” (Lucas 1989)[^lucas-1989]. This solution has been studied in (Øhrstrøm 1981)[^øhrstrøm-1981]. Similar ideas are further elaborated and discussed in (Malpass et al. 2012)[^malpass-2012], (Borghini et al. 2013)[^borghini-2013], (Iacona 2013)[^iacona-2013] and (Iacone 2014). Consider, for instance, the following model, in which the arrows indicate the true future at any moment.
+The medieval assumption of the true future can in terms of modern logic and a branching time model be rendered as meaning that there is a privileged branch (i.e., a specific chronicle) in the model. If $b$ is this privileged branch, then the truth-value of a proposition, $p$, at a moment of time, $t$, may be defined in terms of the Ockhamistic valuation function as $\textit{Ock}(t,b,p)$. We may speak of “the actual future” (Lucas 1989)[^lucas-1989]. This solution has been studied in (Øhrstrøm 1981)[^øhrstrøm-1981]. Similar ideas are further elaborated and discussed in (Malpass et al. 2012)[^malpass-2012], (Borghini et al. 2013)[^borghini-2013], (Iacona 2013)[^iacona-2013] and (Iacone 2014). Consider, for instance, the following model, in which the arrows indicate the true future at any moment.
 
 ![Figure 6](../assets/future-contingents/fc_figure_6.png)
 
@@ -379,9 +379,9 @@ What makes the specified branch privileged? Is it just that it represents what i
 
 Some authors have held that the idea of a privileged branch is incompatible with indeterminism. Hence Rich Thomason (1970, 1984)[^thomason-1970][^thomason-1984] has argued that from an indeterministic point of view no special branch deserves to be called the true future. Of course, the problem is what exactly the idea of indeterminism implies. According to MacFarlane, it is problematic to give one future branch a special status, if we want to hang on to objective indeterminism regarding the future (MacFarlane 2003, p. 325)[^macfarlane-2003]. On the other hand, although the true futurist theory does contain some intricate notions, it has not been shown to be inconsistent, and a supporter of the theory may still hold that the theory correctly explains what reality is like. It should be borne in mind that true futurist theory was introduced exactly to avoid what many have held to be counter-intuitive tenets, e.g. that all future contingents are false now (the Peircean view), or that they have no chronicle-independent truth-values now (the Ockhamistic view). Therefore, it should be carefully considered which approach ultimately leads to the fewest problems.
 
-According to Belnap and Green a true futurist theory should include the idea that at any moment of time – including any counterfactual moment – there is a true future, a so-called “thin red line” (Belnap and Green 1994)[^belnap-1994], passing through that moment. Formally, this means that there must be a function, $\TRL$, which gives the true future for any moment of time, $t$. More precisely, $\TRL(t)$ yields the linear past as well as the true future of $t$, extended to a maximal set.[^note-5]
+According to Belnap and Green a true futurist theory should include the idea that at any moment of time – including any counterfactual moment – there is a true future, a so-called “thin red line” (Belnap and Green 1994)[^belnap-1994], passing through that moment. Formally, this means that there must be a function, $\textit{TRL}$, which gives the true future for any moment of time, $t$. More precisely, $\textit{TRL}(t)$ yields the linear past as well as the true future of $t$, extended to a maximal set.[^note-5]
 
-In fact, the idea of adding a function like $\TRL$ to the semantical model had earlier been suggested by (McKim and Davis 1976)[^mckim-1976] and by (Thomason and Gupta 1980)[^thomason-1980]. But unlike Belnap and Green these authors did not name the function in any spectacular way.
+In fact, the idea of adding a function like $\textit{TRL}$ to the semantical model had earlier been suggested by (McKim and Davis 1976)[^mckim-1976] and by (Thomason and Gupta 1980)[^thomason-1980]. But unlike Belnap and Green these authors did not name the function in any spectacular way.
 
 It would of course be fatal for the true futurist theory if it could be demonstrated that it contradicts assumptions which we for other reasons should accept. Belnap and Green (1994) have argued that there are in fact such fundamental problems related to the true futurist picture. They have argued that it is not sufficient for the model to specify a preferred branch corresponding to the true history (past, present, and future): it must be assumed that there is a preferred branch at *every* counterfactual moment. They have illustrated their view using the following statement:
 
@@ -389,7 +389,7 @@ It would of course be fatal for the true futurist theory if it could be demonstr
 
 This statement may be represented in terms of tense logic with *τ* representing tails and *η* heads, respectively:
 
-$$ F(1)\eta \wedge \Diamond F(1)(\tau \wedge \Diamond F(1)\eta \wedge F(1)(\tau \wedge \Box F(1)\tau)) $$
+$$ F(1)\eta \wedge \unicode{x2B26} F(1)(\tau \wedge \unicode{x2B26} F(1)\eta \wedge F(1)(\tau \wedge \Box F(1)\tau)) $$
 
 and in terms of the following branching time structure:
 
@@ -399,32 +399,32 @@ The example shows that if we want to take this kind of everyday reasoning into a
 
 **(TRL1)**
 
-$t \in \TRL(t)$
+$t \in \textit{TRL}(t)$
 
 should hold in general. Moreover, they have also maintained that:
 
 **(TRL2)**
 
-$t_1 \lt t_2 \supset \TRL(t_1) = \TRL(t_2)$
+$t_1 \lt t_2 \supset \textit{TRL}(t_1) = \textit{TRL}(t_2)$
 
-should hold for the TRL-function. On the other hand, they have argued that the combination of (TRL1) and (TRL2) is inconsistent with the very idea of branching time. The reason is that if (TRL1) and (TRL2) are both accepted, it follows from $t_1 \lt t_2$ that $t_2 \in \TRL(t_1)$ i.e., that all moments of time after $t_1$ would have to belong to the thin red line through $t_1$, which means that there will in fact be no branching at all. However, it is very hard to see why a true futurist would have to accept (TRL2), which seems to be too strong a requirement. Rather than (TRL2), the weaker condition (TRL2′) can be employed:
+should hold for the TRL-function. On the other hand, they have argued that the combination of (TRL1) and (TRL2) is inconsistent with the very idea of branching time. The reason is that if (TRL1) and (TRL2) are both accepted, it follows from $t_1 \lt t_2$ that $t_2 \in \textit{TRL}(t_1)$ i.e., that all moments of time after $t_1$ would have to belong to the thin red line through $t_1$, which means that there will in fact be no branching at all. However, it is very hard to see why a true futurist would have to accept (TRL2), which seems to be too strong a requirement. Rather than (TRL2), the weaker condition (TRL2′) can be employed:
 
 **(TRL2′)**
 
-$(t_1 \lt t_2 \wedge t_2 \in \TRL(t_1)) \supset \TRL(t_1) = \TRL(t_2)$
+$(t_1 \lt t_2 \wedge t_2 \in \textit{TRL}(t_1)) \supset \textit{TRL}(t_1) = \textit{TRL}(t_2)$
 
 This seems to be much more natural in relation to the notion of a true futurist branching time logic. Belnap has later accepted that (TRL2′) is a plausible alternative to (TRL2) (see Belnap et al. 2001, p. 169)[^belnap-2001].
 
-(TRL1) and (TRL2′) are essential in a branching time structure with a TRL-function. This may be illustrated using a discrete tense-logic like the one mentioned in section 2. We shall assume that there are two functions, $\next$ and $back$, from TIME to TIME such that $\next(t)$ is the moment just after $t$ on $\TRL(t)$, and $back(t)$ is the moment just before $t$ on $\TRL(t)$. The similarity to the “tomorrow” $T(p)$ and “yesterday” $Y(p)$ of section 2 – and hence, to Prior’s considerations in (Prior 1967)[^prior-1967] – is worth noting, even though the functions ranged over propositions rather than times. Starting from an arbitrary moment $t_0$ we may define $t_n = \next^n(t_0)$ for $n = 1,2,3,\ldots.$ It follows from (TRL1) and (TRL2′) that $\TRL(t_0) = \TRL(t_1) = \TRL(t_2) =\TRL(t_3) = \ldots$ and that $t_n \in \TRL(t_0)$ for any $n$. In other words, we might have started from the functions $\next$ and $\back$ in order to define the function, $\TRL$. Taking $t_0$ as now the function $\next$ would by iterative use constitute the elements of the future part of $\TRL(t_0)$. Similarly, the past part of $\TRL(t_0)$, i.e., PAST$(t_0)$ could be established by iterative use of $back$, given that the branching time structure is backwards linear (as mentioned in section 3). In consequence, it turns out that there is a nice correspondence between a discrete branching time system defined in terms of $\TRL$ and $\lt$ on the one hand, and on the other hand the same system defined in terms of the functions, $\next$ and $\back$. In this way, a study of the discrete case leads to an interesting illustration of the idea of the thin red line as well as to an emphasis of the importance of (TRL1) and (TRL2′).
+(TRL1) and (TRL2′) are essential in a branching time structure with a TRL-function. This may be illustrated using a discrete tense-logic like the one mentioned in section 2. We shall assume that there are two functions, $\textit{next}$ and $back$, from TIME to TIME such that $\textit{next}(t)$ is the moment just after $t$ on $\textit{TRL}(t)$, and $back(t)$ is the moment just before $t$ on $\textit{TRL}(t)$. The similarity to the “tomorrow” $T(p)$ and “yesterday” $Y(p)$ of section 2 – and hence, to Prior’s considerations in (Prior 1967)[^prior-1967] – is worth noting, even though the functions ranged over propositions rather than times. Starting from an arbitrary moment $t_0$ we may define $t_n = \textit{next}^n(t_0)$ for $n = 1,2,3,\ldots.$ It follows from (TRL1) and (TRL2′) that $\textit{TRL}(t_0) = \textit{TRL}(t_1) = \textit{TRL}(t_2) =\textit{TRL}(t_3) = \ldots$ and that $t_n \in \textit{TRL}(t_0)$ for any $n$. In other words, we might have started from the functions $\textit{next}$ and $\textit{back}$ in order to define the function, $\textit{TRL}$. Taking $t_0$ as now the function $\textit{next}$ would by iterative use constitute the elements of the future part of $\textit{TRL}(t_0)$. Similarly, the past part of $\textit{TRL}(t_0)$, i.e., PAST$(t_0)$ could be established by iterative use of $back$, given that the branching time structure is backwards linear (as mentioned in section 3). In consequence, it turns out that there is a nice correspondence between a discrete branching time system defined in terms of $\textit{TRL}$ and $\lt$ on the one hand, and on the other hand the same system defined in terms of the functions, $\textit{next}$ and $\textit{back}$. In this way, a study of the discrete case leads to an interesting illustration of the idea of the thin red line as well as to an emphasis of the importance of (TRL1) and (TRL2′).
 
 In general, we can inductively define a chronicle-independent valuation function, using *TRUE*, which as mentioned in section 4.2 gives a truth-value (0 or 1) for any propositional constant at any moment in TIME, and using the TRL-function. On this basis, the valuation function, $T(t,p)$ can be defined recursively for any wff $p$, and any moment of time $t$:
 
-| (a) | $T(t, p) = 1$ | iff | $\TRUE(p,t) = 1$, where $p$ is any propositional constant. |
+| (a) | $T(t, p) = 1$ | iff | $\textit{TRUE}(p,t) = 1$, where $p$ is any propositional constant. |
 | --- | ------------- | --- | ---------------------------------------------------------- |
 | (b) | $T(t, p\wedge q) = 1$ | iff | both $T(t,p) = 1$ and $T(t,q) = 1$ |
 | (c) | $T(t,{\sim}p) = 1$ | iff | not $T(t,p) = 1$ |
 | (d) | $T(t,Pq) = 1$ | iff | there is some $t'$ with $t'\lt t$ and $T(t',q) = 1$ |
-| (e) | $T(t,Fq) = 1$ | iff | there is some $t' \in \TRL(t)$ with $t\lt t'$ and $T(t',q) = 1$ |
+| (e) | $T(t,Fq) = 1$ | iff | there is some $t' \in \textit{TRL}(t)$ with $t\lt t'$ and $T(t',q) = 1$ |
 
 $T(t,q) = 1$ can be read ‘$q$ is true at $t$’. As in section 4.2 the valuation function has the range $\{0,1\}$. A formula $q$ is said to be T-valid if and only if $T(t,q) = 1$ for any $t$ in any branching time structure (TIME,$\le$,C), any valuation function *TRUE*, and any TRL-function defined on TIME.
 
@@ -432,9 +432,9 @@ This means that sentences only involving tenses are what Belnap (in honor of Car
 
 As in sections 4.2 and 5.1, it is possible to extend the language in order to take metrical notions into consideration:
 
-| $T(t,P(x)q) = 1$ | iff | $\exists t'{:} \dur(t',t,x) \amp T(t',q) = 1$ |
+| $T(t,P(x)q) = 1$ | iff | $\exists t'{:} \textit{dur}(t',t,x) \mathbin{\&} T(t',q) = 1$ |
 | ---------------- | --- | --------------------------------------------- |
-| $T(t,F(x)q) = 1$ | iff | $\exists t'{:} \dur(t,t',x) \amp t' \in \TRL(t) \amp T(t',q) = 1$ |
+| $T(t,F(x)q) = 1$ | iff | $\exists t'{:} \textit{dur}(t,t',x) \mathbin{\&} t' \in \textit{TRL}(t) \mathbin{\&} T(t',q) = 1$ |
 
 Belnap and Green have argued that the constraints on the TRL-function should give rise to a logic in which the following theorems hold:
 
@@ -452,7 +452,7 @@ $q \supset PFq$
 
 If we accept the constraints (TRL1) and (TRL2′), and use the above recursive definition of the valuation function $T(t,p)$, we obtain a semantics according to which (T1) and (T2) are valid.
 
-However, with the semantics presented above, (T3) will not be valid. To see why this is the case, consider a situation with a moment of time $t_1$ such that $t_1 \not\in \TRL(t_0)$ for any $t_0\lt t_1$. Assume that $t_1$ is the only moment at which $q$ is true. Then $PFq$, hence also $q \supset PFq$, will be false at $t_1$.
+However, with the semantics presented above, (T3) will not be valid. To see why this is the case, consider a situation with a moment of time $t_1$ such that $t_1 \not\in \textit{TRL}(t_0)$ for any $t_0\lt t_1$. Assume that $t_1$ is the only moment at which $q$ is true. Then $PFq$, hence also $q \supset PFq$, will be false at $t_1$.
 
 Even the formula
 
@@ -472,7 +472,7 @@ The rejection of (T3) and (T3′) is not the only problem related to a TRL-seman
 
 There is, however, a simpler strategy which makes it possible to ensure the validity of (T3) and (T3′) even if one wants to insist on the assumption of the thin red line. This can be done by defining “true at time $t$” in terms of “true at time $t$ and chronicle $c$”, as it is defined in the Ockhamist semantics:
 
-$$ T(t,p) = \Ock(t, \TRL(t),p) $$
+$$ T(t,p) = \textit{Ock}(t, \textit{TRL}(t),p) $$
 
 where $p$ is an arbitrary propositional expression. $T(t,p) = 1$ can be read “$p$ is true at $t$”. This idea of obtaining a thin red line semantics by introducing a unique historical parameter has been discussed in (MacFarlane 2003, 330–331, cf. n. 10)[^macfarlane-2003].
 
@@ -484,31 +484,31 @@ The following validity definition may be suggested:
 
 **(V)**
 
-A formula $p$ is said to be TRL-valid if and only if $\Ock(t,\TRL(t),p) = 1$ for any $t$ in any branching time structure, (TIME,$\le$,C), any valuation function *TRUE*, any definition of $C(t)$ with $\TRL(t) \in C(t)$ and $C(t) \subseteq \{c \in C\mid t \in c\}$ for all $t$, and any TRL-function for which (TRL1) and (TRL2′) hold.
+A formula $p$ is said to be TRL-valid if and only if $\textit{Ock}(t,\textit{TRL}(t),p) = 1$ for any $t$ in any branching time structure, (TIME,$\le$,C), any valuation function *TRUE*, any definition of $C(t)$ with $\textit{TRL}(t) \in C(t)$ and $C(t) \subseteq \{c \in C\mid t \in c\}$ for all $t$, and any TRL-function for which (TRL1) and (TRL2′) hold.
 
 Given this definition it is easily seen that (T1–3) and (T3′) are all TRL-valid. Regarding the interplay between the tense operators and the modal operator, it is straightforward to verify that the following is TRL-valid:
 
 **(T4)**
 
-$F(x)p \supset \Diamond F(x)p$
+$F(x)p \supset \unicode{x2B26} F(x)p$
 
 whereas (P3) in section 2 will not be TRL-valid for propositions depending on the future. However, the notion of validity suggested above may also allow for the following definition of $C(t)$, which has been discussed in (Braüner *et al*. 2000)[^braüner-2000]:
 
-$C(t) = \{c \mid t \in c \amp \TRL(t')=c$, for all $t' \in c$ with $t \lt t'\}$
+$C(t) = \{c \mid t \in c \mathbin{\&} \textit{TRL}(t')=c$, for all $t' \in c$ with $t \lt t'\}$
 
-Note that with this definition (TRL1) and (TRL2′) together say exactly that $\TRL(t) \in C(t)$. Also note that $C(t)$ may contain more branches than just $\TRL(t)$.
+Note that with this definition (TRL1) and (TRL2′) together say exactly that $\textit{TRL}(t) \in C(t)$. Also note that $C(t)$ may contain more branches than just $\textit{TRL}(t)$.
 
 However, it should be mentioned that the possibility operator in this model is somewhat surprising. In the obvious metrical extension of the system the following formula is invalidated:
 
 **(T5)**
 
-$F(x)\Diamond F(y)p \supset \Diamond F(x)F(y)p$
+$F(x)\unicode{x2B26} F(y)p \supset \unicode{x2B26} F(x)F(y)p$
 
 According to the usual Ockhamist semantics (T5) is valid. The rejection of (T5) in the system presented in (Braüner et al. 2000)[^braüner-2000] may be illustrated with reference to the following model:
 
 ![Figure 9](../assets/future-contingents/fc_figure_9.png)
 
-Here it is assumed that $\TRL(t)=c_2$ for all $t$ on $c_2$ after $t_2$ and that $\TRL(t)=c_3$ for all $t$ on $c_3$ after $t_2$. Clearly, this means that $C(t_2)=\{c_2,c_3\}$. In consequence, the proposition $\Diamond F(y)p$ holds at $t_2$. This means that $F(x)\Diamond F(y)p$ is true at $t_1$. However, the proposition $\Diamond F(x)F(y)p$ is false at $t_1$, since $c_2$ is not included in $C(t_1)$. According to the definition, $C(t_1)$ should include exactly the chronicles which pass through $t_1$ and which immediately after $t_1$ are specified by the TRL-function. This means that $C(t_1)=\{c_1,c_3\}$, and then (T5) turns out to be false at $t_1$.
+Here it is assumed that $\textit{TRL}(t)=c_2$ for all $t$ on $c_2$ after $t_2$ and that $\textit{TRL}(t)=c_3$ for all $t$ on $c_3$ after $t_2$. Clearly, this means that $C(t_2)=\{c_2,c_3\}$. In consequence, the proposition $\unicode{x2B26} F(y)p$ holds at $t_2$. This means that $F(x)\unicode{x2B26} F(y)p$ is true at $t_1$. However, the proposition $\unicode{x2B26} F(x)F(y)p$ is false at $t_1$, since $c_2$ is not included in $C(t_1)$. According to the definition, $C(t_1)$ should include exactly the chronicles which pass through $t_1$ and which immediately after $t_1$ are specified by the TRL-function. This means that $C(t_1)=\{c_1,c_3\}$, and then (T5) turns out to be false at $t_1$.
 
 This rejection of (T5) amounts to the following idea: a chronicle may not be available as a possibility now, although it may later become available. That is, new possibilities may show up.
 
@@ -516,21 +516,21 @@ This example illustrates that true futurist logics satisfying requirements which
 
 It is still an open question which definition of TRL-validity we should prefer, if we want it to include a semantical definition of what it means for a future contingent to be true, and if we want it to ensure the validity of (T3) and (T3′). In addition to the two solutions mentioned above, we may consider a use of a TRL-function that appears to bring us very close to Molina’s notion of middle knowledge mentioned in section 1 (see Øhrstrøm 2014)[^øhrstrøm-2014]. The idea is to let the evaluation of the truth-value of a proposition depend on two moments, $s$ and $t$, instead of just one (see MacFarlane 2003; MacFarlane 2014; De Florio and Frigerio 2020)[^macfarlane-2003][^macfarlane-2014]. We may speak of the truth-value of a proposition at the moment $t$ from the perspective of moment $s$. Whereas $t$ is the moment of evaluation, $s$ is the “context of utterance” or at least a moment at which the statement in question is imagined to be considered.
 
-Given the TRL-function, $\TRL$, and a moment $s$, we introduce an adjusted thin red line function, $\TRL_s$, by defining that $\TRL_s$ and $TRL$ differ only for moments that belong to the past of $s$, in which case $\TRL_s$ gives the chronicle $TRL(s)$. In other words, $\TRL_s(t) = \TRL(s)$ for $t \lt s$, and otherwise $\TRL_s(t) = \TRL(t)$. Intuitively, using $\TRL_s$ means that $s$ is conceived as the perspective of the statement in question, and it is actual in the sense that at any moment before it would belong to the true future according to the evaluation currently used. It is easy to verify that $\TRL_s$, like $TRL$, satisfy the constraints (TRL1) and (TRL2′). This means that $\TRL_s$ formally qualifies as a thin red line function for an arbitrary moment, $s$, in the same sense as $\TRL$.
+Given the TRL-function, $\textit{TRL}$, and a moment $s$, we introduce an adjusted thin red line function, $\textit{TRL}_s$, by defining that $\textit{TRL}_s$ and $TRL$ differ only for moments that belong to the past of $s$, in which case $\textit{TRL}_s$ gives the chronicle $TRL(s)$. In other words, $\textit{TRL}_s(t) = \textit{TRL}(s)$ for $t \lt s$, and otherwise $\textit{TRL}_s(t) = \textit{TRL}(t)$. Intuitively, using $\textit{TRL}_s$ means that $s$ is conceived as the perspective of the statement in question, and it is actual in the sense that at any moment before it would belong to the true future according to the evaluation currently used. It is easy to verify that $\textit{TRL}_s$, like $TRL$, satisfy the constraints (TRL1) and (TRL2′). This means that $\textit{TRL}_s$ formally qualifies as a thin red line function for an arbitrary moment, $s$, in the same sense as $\textit{TRL}$.
 
-We may illustrate the idea using discrete time. Assuming that every chronicle in TIME is isomorphic with the set of integers, there will for each chronicle be a function, $back$, from TIME to TIME such that $back(t)$ is the moment on the chronicle that is just before the moment $t$. Furthermore, there is a function $\next_s$ such that $\next_s(t)$ is the moment following immediately after $t$ on $\TRL_s(t)$.
+We may illustrate the idea using discrete time. Assuming that every chronicle in TIME is isomorphic with the set of integers, there will for each chronicle be a function, $back$, from TIME to TIME such that $back(t)$ is the moment on the chronicle that is just before the moment $t$. Furthermore, there is a function $\textit{next}_s$ such that $\textit{next}_s(t)$ is the moment following immediately after $t$ on $\textit{TRL}_s(t)$.
 
-It should be noted that it follows from (TRL1–2) that $\TRL_s(t) = \TRL_s(\next_s(t)) = \TRL_s(\next_{s}^2(t)) = \ldots$ and in general that $\next_{s}^n(t) \in \TRL_s(t)$ for any natural number $n$. In addition, it should be mentioned that since the branching-time system is backwards linear, there is no need to specify the chronicle in $back(t)$.
+It should be noted that it follows from (TRL1–2) that $\textit{TRL}_s(t) = \textit{TRL}_s(\textit{next}_s(t)) = \textit{TRL}_s(\textit{next}_{s}^2(t)) = \ldots$ and in general that $\textit{next}_{s}^n(t) \in \textit{TRL}_s(t)$ for any natural number $n$. In addition, it should be mentioned that since the branching-time system is backwards linear, there is no need to specify the chronicle in $back(t)$.
 
 Assuming that there is a basic assignment function giving a truth-value for each propositional letter at each instant, we may then introduce the following recursive definition of the truth-value of a tense-logical proposition at the moment $t$ seen from the perspective of the moment, $s$:
 
 | $T(t,s,p)=1$ | iff | $p$ is a propositional letter assigned with the truth-value 1 at the moment $t$. |
 | ------------ | --- | -------------------------------------------------------------------------------- |
-| $T(t,s,P(n)p)=1$ | iff | $T(\back^n(t),s,p)=1$ |
-| $T(t,s,F(n)p)=1$ | iff | $T(\next_{s}^n(t),s,p)=1$ |
-| $T(t,s,\Diamond p)=1$ | iff | $\exists t': t\lt t' \amp T(t,t',p)=1$ |
+| $T(t,s,P(n)p)=1$ | iff | $T(\textit{back}^n(t),s,p)=1$ |
+| $T(t,s,F(n)p)=1$ | iff | $T(\textit{next}_{s}^n(t),s,p)=1$ |
+| $T(t,s,\unicode{x2B26} p)=1$ | iff | $\exists t': t\lt t' \mathbin{\&} T(t,t',p)=1$ |
 
-Negation and the propositional connectives are treated in the traditional manner. The necessity operator, $\Box$, is defined as $\sim \Diamond \sim$.
+Negation and the propositional connectives are treated in the traditional manner. The necessity operator, $\Box$, is defined as $\sim \unicode{x2B26} \sim$.
 
 A tense-logical proposition, $p$, is said to be valid in general iff for any branching-time system with a valuation function, $T$, defined in this manner it holds that $T(t,t,p)=1$ at any instant $t$ in the branching-time system.
 
@@ -538,17 +538,17 @@ If we identify t and s in this way, it is obvious that we obtain:
 
 **(O1)**
 
-$\next_{t}^n(\back^n(t))=t$
+$\textit{next}_{t}^n(\textit{back}^n(t))=t$
 
 **(O2)**
 
-$\back^n(\next_{t}^n (t))=t$
+$\textit{back}^n(\textit{next}_{t}^n (t))=t$
 
 It follows from (O1–2) that $P(n)F(n)p \equiv p$ and $F(n)P(n)p \equiv p$ are valid theses in the semantics. Furthermore, it is easily verified that (T3′), (T4), and (T5) are valid as well in the system. It is also obvious that $P(n)F(n+m)p \supset \Box P(n)F(n+m)p$ is not valid in general according to this semantics. In consequence, the crucial principle (P3) should be rejected on this view. It seems that the semantics sketched here will have all the properties, which one would expect in Ockhamistic (and Molinistic) semantics (see Øhrstrøm 2014; Øhrstrøm and Jakobsen 2018; De Florio and Frigerio 2019)[^øhrstrøm-2014][^øhrstrøm-2018].
 
 ### 5.4 The Supervaluationist Theory
 
-Some logicians have argued that the notion of true future is unacceptable on philosophical grounds or that it is at least unnecessary, since it is possible to establish a semantic model accepting (P5) but rejecting (P3) without involving any idea of a true future. Richmond H. Thomason (1970, 1981, 1984)[^thomason-1970][^thomason-1981][^thomason-1984] has formulated a theory based on so-called supervaluations. According to this theory a proposition $p$ is true at a moment $t$ if and only if it is true at $t$ for every chronicle $c$ passing through $t$, and a proposition $p$ is false if and only if it is false for every chronicle $c$ passing through $t$. Formally speaking, we may again use the Ock-function to recursively define truth at a moment $t$ and a chronicle $c$. Then we may define truth at a moment of time by supervaluating. This means that $p$ is true at $t$ if and only if $\Ock(t,c,p) = 1$ for all $c$ with $t \in c$. Future contingent propositions will not meet that condition, nor will their negations, so they are considered neither true nor false. They are “indeterminate” in the sense that they lack truth-values.
+Some logicians have argued that the notion of true future is unacceptable on philosophical grounds or that it is at least unnecessary, since it is possible to establish a semantic model accepting (P5) but rejecting (P3) without involving any idea of a true future. Richmond H. Thomason (1970, 1981, 1984)[^thomason-1970][^thomason-1981][^thomason-1984] has formulated a theory based on so-called supervaluations. According to this theory a proposition $p$ is true at a moment $t$ if and only if it is true at $t$ for every chronicle $c$ passing through $t$, and a proposition $p$ is false if and only if it is false for every chronicle $c$ passing through $t$. Formally speaking, we may again use the Ock-function to recursively define truth at a moment $t$ and a chronicle $c$. Then we may define truth at a moment of time by supervaluating. This means that $p$ is true at $t$ if and only if $\textit{Ock}(t,c,p) = 1$ for all $c$ with $t \in c$. Future contingent propositions will not meet that condition, nor will their negations, so they are considered neither true nor false. They are “indeterminate” in the sense that they lack truth-values.
 
 This theory allows the supervaluationist to reject (P3) and to accept future excluded middle, (P5), without accepting the idea of ‘the thin red line’ or “the true future”. It should be pointed out, however, that although this theory implies a rejection of (P3), it does in fact accept a related inference principle i.e., if $P(x)p$ is true at a certain moment of time, $t$, then $\Box P(x)p$ will also be true at $t$.
 
@@ -558,7 +558,7 @@ A distinctive feature of Thomason’s theory is that the usual truth-functional 
 
 ### 5.5 Relativist Theory
 
-Recently John MacFarlane (2003, 2008)[^macfarlane-2003][^macfarlane-2008] has suggested a new approach to the problem of future contingents. Like Nuel Belnap *et al*. (2001), MacFarlane challenges the classical notion that the truth-value of a statement or proposition should be determined solely with respect to the context (including the moment) of utterance. He also agrees with Belnap and Green in rejecting the idea of the true future (i.e., the thin red line). But unlike Belnap, MacFarlane does not want to give up all talk of truth in a context. In this way MacFarlane accepts the same definition as Belnap, Green and Thomason of $\Ock(t,c,p)$, where $t$ is a moment of time and $c$ is a history (or a chronicle), but differs on “truth at a moment” or “truth at a context”.
+Recently John MacFarlane (2003, 2008)[^macfarlane-2003][^macfarlane-2008] has suggested a new approach to the problem of future contingents. Like Nuel Belnap *et al*. (2001), MacFarlane challenges the classical notion that the truth-value of a statement or proposition should be determined solely with respect to the context (including the moment) of utterance. He also agrees with Belnap and Green in rejecting the idea of the true future (i.e., the thin red line). But unlike Belnap, MacFarlane does not want to give up all talk of truth in a context. In this way MacFarlane accepts the same definition as Belnap, Green and Thomason of $\textit{Ock}(t,c,p)$, where $t$ is a moment of time and $c$ is a history (or a chronicle), but differs on “truth at a moment” or “truth at a context”.
 
 According to MacFarlane’s theory the truth of a statement should be relativised to both a context of utterance and a context of assessment. The context of utterance is the context in which the speech act is made. The context of assessment is the context in which we assess the speech act. According to the theory, a statement $S$ is true as used in the context $C$ and assessed in the context $C'$, if and only if $S$ is true at $m$ for every chronicle $c$ passing through $m$ and $m'$, where $m$ and $m'$ are moments within the contexts $C$ and $C'$ with $m \le m'$. This means that a statement like “it will be sunny tomorrow” is true as uttered yesterday and assessed from today, given that it is in fact sunny today. But it will not be true assessed from yesterday, given that it was not settled yesterday that today would be sunny.
 
@@ -574,7 +574,7 @@ The classification of Belnap’s view in the above diagram is based on the assum
 
 Regarding the classification represented in the diagram it should be noted that from a logical point of view the two rows are not mutually exclusive. However, although it would in principle be possible to reject both (P3) and (P5), we do not know any important theory of that kind.
 
-It should also be noted that the theories in the first row all formally make use of the Ockhamist recursive semantics, although they differ in how or whether truth at a moment of time is defined in terms of $\Ock(t,c,p)$.
+It should also be noted that the theories in the first row all formally make use of the Ockhamist recursive semantics, although they differ in how or whether truth at a moment of time is defined in terms of $\textit{Ock}(t,c,p)$.
 
 As we have seen, there are ongoing philosophical debates regarding future contingents. There is still a focus on the questions represented in the diagram, but other problems are also discussed. One problem which has attracted much attention is the study of future contingents as seen in relation to branching space-time and various ideas within physics. Here Belnap (1992, 2003, 2005)[^belnap-1992][^belnap-2003][^belnap-2005], Müller (2007, Müller *et al*. 2008)[^müller-2008], and Placek (2000)[^placek-2000] have contributed significantly.
 

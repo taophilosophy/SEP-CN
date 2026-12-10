@@ -58,7 +58,7 @@ For concreteness, suppose that have a system whose observables include a positio
 
 The equation of motion obeyed by a quantum state vector is the *Schrödinger equation.* It is constructed by first forming the operator $\hat{H}$corresponding to the Hamiltonian of the system, which represents the total energy of the system. The rate of change of a state vector is proportional to the result of operating on the vector with the Hamiltonian operator $\hat{H}$.
 
-$$ i \hbar {\,\D}/{\D t}\, \ket{\psi (t)} = \hat{H} \ket{\psi (t)}. $$
+$$ i \hbar {\,{\mathrm{d}}}/{{\mathrm{d}} t}\, {\left\lvert \psi (t) \right\rangle} = \hat{H} {\left\lvert \psi (t) \right\rangle}. $$
 
 There is an operator that takes a state at time 0 into a state at time $t$; it is given by
 
@@ -66,9 +66,9 @@ $$ U(t) = \exp\left(\frac{{-}i H t}{\hbar}\right). $$
 
 This operator is a linear operator that implements a one-one mapping of the Hilbert space to itself that preserves the inner product of any two vectors; operators with these properties are called *unitary operators*, and, for this reason, evolution according to the Schrödinger equation is called *unitary evolution.*
 
-For our purposes, the most important features of this equation is that it is *deterministic* and *linear*. The state vector at any time, together with the equation, uniquely determines the state vector at any other time. Linearity means that, if two vectors $\ket{\psi_1(0)}$ and $\ket{\psi_2(0)}$ evolve into vectors $\ket{\psi_1(t) }$ and $\ket{\psi_2(t)}$, respectively, then, if the state at time 0 is a linear combination of these two, the state at any time $t$ will be the corresponding linear combination of $\ket{\psi_1(t)}$ and $\ket{\psi_2(t)}$.
+For our purposes, the most important features of this equation is that it is *deterministic* and *linear*. The state vector at any time, together with the equation, uniquely determines the state vector at any other time. Linearity means that, if two vectors ${\left\lvert \psi_1(0) \right\rangle}$ and ${\left\lvert \psi_2(0) \right\rangle}$ evolve into vectors ${\left\lvert \psi_1(t)  \right\rangle}$ and ${\left\lvert \psi_2(t) \right\rangle}$, respectively, then, if the state at time 0 is a linear combination of these two, the state at any time $t$ will be the corresponding linear combination of ${\left\lvert \psi_1(t) \right\rangle}$ and ${\left\lvert \psi_2(t) \right\rangle}$.
 
-$$ a\ket{\psi_{1}(0)} + b\ket{\psi_{2}(0)} \rightarrow a\ket{\psi_{1}(t)} + b\ket{\psi_{2}(t)} . $$
+$$ a{\left\lvert \psi_{1}(0) \right\rangle} + b{\left\lvert \psi_{2}(0) \right\rangle} \rightarrow a{\left\lvert \psi_{1}(t) \right\rangle} + b{\left\lvert \psi_{2}(t) \right\rangle} . $$
 
 The Heisenberg picture, on the other hand, employs different operators $\hat{X}(t)$, $\hat{X}(t')$ for position, depending on the time considered (and similarly for momentum and other observables). If $\hat{A}(t)$is a family of Heisenberg picture operators representing some observable at different times, the members of the family satisfy the Heisenberg equation of motion,
 
@@ -110,15 +110,15 @@ If the spectrum of the chosen observable is a continuum (as it is, for example, 
 
 Given two disjoint physical systems, $A$ and $B$, with which we associate Hilbert spaces $H_{A}$ and $H_{B}$, the Hilbert space associated with the composite system is the tensor product space, denoted $H_{A} \otimes H_{B}$.
 
-When the two systems are independently prepared in pure states $\ket{\psi}$ and $\ket{\phi}$, the state of the composite system is the *product state* $\ket{\psi} \otimes \ket{\phi}$ (sometimes written with the cross, $\otimes$, omitted).
+When the two systems are independently prepared in pure states ${\left\lvert \psi \right\rangle}$ and ${\left\lvert \phi \right\rangle}$, the state of the composite system is the *product state* ${\left\lvert \psi \right\rangle} \otimes {\left\lvert \phi \right\rangle}$ (sometimes written with the cross, $\otimes$, omitted).
 
 In addition to the product states, the tensor product space contains linear combinations of product states, that is, state vectors of the form
 
-$$ a\ket{\psi_{1}} \otimes \ket{\phi_{1}} + b\ket{\psi_{2}} \otimes \ket{\phi_{2}} $$
+$$ a{\left\lvert \psi_{1} \right\rangle} \otimes {\left\lvert \phi_{1} \right\rangle} + b{\left\lvert \psi_{2} \right\rangle} \otimes {\left\lvert \phi_{2} \right\rangle} $$
 
 The tensor product space can be defined as the smallest Hilbert space containing all of the product states. Any pure state represented by a state vector that is not a product vector is an *entangled state*.
 
-The state of the composite system assigns probabilities to outcomes of all experiments that can be performed on the composite system. We can also consider a restriction to experiments performed on system $A$, or a restriction to experiments performed to $B$. Such restrictions yields states of $A$ and $B$, respectively, called the *reduced states* of the systems. When the state of the composite system $AB$ is an entangled state, then the reduced states of $A$ and $B$ are mixed states. To see this, suppose that in the above state the vectors $\ket{\phi_{1}}$ and $\ket{\phi_{2}}$ represent distinguishable states. If one confines one’s attention to experiments performed on $A$, it makes no difference whether an experiment is also performed on $B$. An experiment performed on $B$ that distinguishes $\ket{\phi_{1}}$ and $\ket{\phi_{2}}$ projects the state of $A$ into either $\ket{\psi_{1}}$ or $\ket{\psi_{2}}$, with probabilities $\abs{a}^{2}$ and $\abs{b}^{2}$, respectively, and probabilities for outcomes of experiments performed on $A$ are the corresponding averages of probabilities for states $\ket{\psi_{1}}$ and $\ket{\psi_{2}}$. These probabilities, as mentioned, are the same as those for the situation in which no experiment is performed on $B$. Thus, even if no experiment is performed on $B$, the probabilities of outcomes of experiments on $A$ are exactly as if system $A$ is either in the state represented by $\ket{\psi_{1}}$ or the state represented by $\ket{\psi_{2}}$, with probabilities $\abs{a}^{2}$ and $\abs{b}^{2}$, respectively.
+The state of the composite system assigns probabilities to outcomes of all experiments that can be performed on the composite system. We can also consider a restriction to experiments performed on system $A$, or a restriction to experiments performed to $B$. Such restrictions yields states of $A$ and $B$, respectively, called the *reduced states* of the systems. When the state of the composite system $AB$ is an entangled state, then the reduced states of $A$ and $B$ are mixed states. To see this, suppose that in the above state the vectors ${\left\lvert \phi_{1} \right\rangle}$ and ${\left\lvert \phi_{2} \right\rangle}$ represent distinguishable states. If one confines one’s attention to experiments performed on $A$, it makes no difference whether an experiment is also performed on $B$. An experiment performed on $B$ that distinguishes ${\left\lvert \phi_{1} \right\rangle}$ and ${\left\lvert \phi_{2} \right\rangle}$ projects the state of $A$ into either ${\left\lvert \psi_{1} \right\rangle}$ or ${\left\lvert \psi_{2} \right\rangle}$, with probabilities ${\lvert a \rvert}^{2}$ and ${\lvert b \rvert}^{2}$, respectively, and probabilities for outcomes of experiments performed on $A$ are the corresponding averages of probabilities for states ${\left\lvert \psi_{1} \right\rangle}$ and ${\left\lvert \psi_{2} \right\rangle}$. These probabilities, as mentioned, are the same as those for the situation in which no experiment is performed on $B$. Thus, even if no experiment is performed on $B$, the probabilities of outcomes of experiments on $A$ are exactly as if system $A$ is either in the state represented by ${\left\lvert \psi_{1} \right\rangle}$ or the state represented by ${\left\lvert \psi_{2} \right\rangle}$, with probabilities ${\lvert a \rvert}^{2}$ and ${\lvert b \rvert}^{2}$, respectively.
 
 In general, any state, pure or mixed, that is neither a product state nor a mixture of product states, is called an *entangled state.*
 
@@ -132,21 +132,21 @@ Quantum entanglement results in a form of nonlocality that is alien to classical
 
 If quantum theory is meant to be (in principle) a universal theory, it should be applicable, in principle, to all physical systems, including systems as large and complicated as our experimental apparatus. It is easy to show that linear evolution of quantum states, when applied to macroscopic objects, will routinely lead to superpositions of macroscopically distinct states. Among the circumstances in which this will happen are experimental set-ups, and much of the early discussions focussed on how to construe the process of measurement in quantum-mechanical terms. For this reason, the interpretational issues have come to be referred to as the *measurement problem*. In the first decades of discussion of the foundations of quantum mechanics, it was commonly referred to as the *problem of observation*.
 
-Consider a schematized experiment. Suppose we have a quantum system that can be prepared in at least two distinguishable states, $\ket{0} _{S}$ and $\ket{1} _{S}$. Let $\ket{R} _{A}$ be a ready state of the apparatus, that is, a state in which the apparatus is ready to make a measurement.
+Consider a schematized experiment. Suppose we have a quantum system that can be prepared in at least two distinguishable states, ${\left\lvert 0 \right\rangle} _{S}$ and ${\left\lvert 1 \right\rangle} _{S}$. Let ${\left\lvert R \right\rangle} _{A}$ be a ready state of the apparatus, that is, a state in which the apparatus is ready to make a measurement.
 
 If the apparatus is working properly, and if the measurement is a minimally disturbing one, the coupling of the system $S$ with the apparatus $A$ should result in an evolution that predictably yields results of the form
 
-$$ \ket{0} _{S} \ket{R} _{A} \Rightarrow \ket{0} _{S}\ket{“0” } _{A} $$ $$ \ket{1} _{S} \ket{R} _{A} \Rightarrow \ket{1} _{S}\ket{“1”} _{A} $$
+$$ {\left\lvert 0 \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \Rightarrow {\left\lvert 0 \right\rangle} _{S}{\left\lvert “0”  \right\rangle} _{A} $$ $$ {\left\lvert 1 \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \Rightarrow {\left\lvert 1 \right\rangle} _{S}{\left\lvert “1” \right\rangle} _{A} $$
 
-where $\ket{“0” } _{A}$ and $\ket{“1”} _{A}$ are apparatus states indicating results 0 and 1, respectively.
+where ${\left\lvert “0”  \right\rangle} _{A}$ and ${\left\lvert “1” \right\rangle} _{A}$ are apparatus states indicating results 0 and 1, respectively.
 
-Now suppose that the system $S$ is prepared in a superposition of the states $\ket{0} _{S}$ and $\ket{1}_{S}$.
+Now suppose that the system $S$ is prepared in a superposition of the states ${\left\lvert 0 \right\rangle} _{S}$ and ${\left\lvert 1 \right\rangle}_{S}$.
 
-$$ \ket{\psi(0)} _{S} = a\ket{0} _{S} + b\ket{1} _{S}, $$
+$$ {\left\lvert \psi(0) \right\rangle} _{S} = a{\left\lvert 0 \right\rangle} _{S} + b{\left\lvert 1 \right\rangle} _{S}, $$
 
 where $a$ and $b$ are both nonzero. If the evolution that leads from the pre-experimental state to the post-experimental state is linear Schrödinger evolution, then we will have
 
-$$ \ket{\psi(0)} _{S} \ket{R} _{A} \rightarrow a\ket{0} _{S} \ket{“0” } _{A} + b\ket{1} _{S}\ket{“1” } _{A}. $$
+$$ {\left\lvert \psi(0) \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \rightarrow a{\left\lvert 0 \right\rangle} _{S} {\left\lvert “0”  \right\rangle} _{A} + b{\left\lvert 1 \right\rangle} _{S}{\left\lvert “1”  \right\rangle} _{A}. $$
 
 This is not an eigenstate of the instrument reading variable, but is, rather, a state in which the reading variable and the system variable are entangled with each other. The eigenstate-eigenvalue link, applied to a state like this, does not yield a definite result for the instrument reading. The problem of what to make of this is called the “measurement problem” which is discussed in more detail below.
 
@@ -218,17 +218,17 @@ These results involving extended Wigner’s friend scenarios have engendered con
 
 A quantum state that is a superposition of two distinct terms, such as
 
-$$ \ket{\psi} = a \ket{\psi_{1}} + b \ket{\psi_{2}} , $$
+$$ {\left\lvert \psi \right\rangle} = a {\left\lvert \psi_{1} \right\rangle} + b {\left\lvert \psi_{2} \right\rangle} , $$
 
-where $\ket{\psi_{1}}$ and $\ket{\psi_{2}}$ are distinguishable states, is not the same state as a mixture of $\ket{\psi_{1}}$ and $\ket{\psi_{2}}$, which would be appropriate for a situation in which the state prepared was either $\ket{\psi_{1}}$ or $\ket{\psi_{2}}$, but we don’t know which. The difference between a coherent superposition of two terms and a mixture has empirical consequences. To see this, consider the double-slit experiment, in which a beam of particles (such as electrons, neutrons, or photons) passes through two narrow slits and then impinges on a screen, where the particles are detected. Take $\ket{\psi_{1}}$ to be a state in which a particle passes through the top slit, and $\ket{\psi_{2}}$, a state in which it passes through the bottom slit. The fact that the state is a superposition of these two alternatives is exhibited in interference fringes at the screen, alternating bands of high and low rates of absorption.
+where ${\left\lvert \psi_{1} \right\rangle}$ and ${\left\lvert \psi_{2} \right\rangle}$ are distinguishable states, is not the same state as a mixture of ${\left\lvert \psi_{1} \right\rangle}$ and ${\left\lvert \psi_{2} \right\rangle}$, which would be appropriate for a situation in which the state prepared was either ${\left\lvert \psi_{1} \right\rangle}$ or ${\left\lvert \psi_{2} \right\rangle}$, but we don’t know which. The difference between a coherent superposition of two terms and a mixture has empirical consequences. To see this, consider the double-slit experiment, in which a beam of particles (such as electrons, neutrons, or photons) passes through two narrow slits and then impinges on a screen, where the particles are detected. Take ${\left\lvert \psi_{1} \right\rangle}$ to be a state in which a particle passes through the top slit, and ${\left\lvert \psi_{2} \right\rangle}$, a state in which it passes through the bottom slit. The fact that the state is a superposition of these two alternatives is exhibited in interference fringes at the screen, alternating bands of high and low rates of absorption.
 
 This is often expressed in terms of a difference between classical and quantum probabilities. If the particles were classical particles, the probability of detection at some point $p$ of the screen would simply be a weighted average of two conditional probabilities: the probability of detection at $p$, given that the particle passed through the top slit, and the probability of detection at $p$, given that the particle passed through the bottom slit. The appearance of interference is an index of nonclassicality.
 
-Suppose, now, that the electrons interact with something else (call it the *environment*) on the way to the screen, that could serve as a “which-way” detector; that is, the state of this auxiliary system becomes entangled with the state of the electron in such a way that its state is correlated with $\ket{\psi_{1}}$ and $\ket{\psi_{2}}$. Then the state of the quantum system, $s$, and its environment, $e$, is
+Suppose, now, that the electrons interact with something else (call it the *environment*) on the way to the screen, that could serve as a “which-way” detector; that is, the state of this auxiliary system becomes entangled with the state of the electron in such a way that its state is correlated with ${\left\lvert \psi_{1} \right\rangle}$ and ${\left\lvert \psi_{2} \right\rangle}$. Then the state of the quantum system, $s$, and its environment, $e$, is
 
-$$ \ket{\psi} _{se} = a \ket{ \psi_{1}} _{s} \ket{ \phi_{1}} _{e} + b \ket{ \psi_{2}}_{s} \ket{ \phi_{2}} _{e} $$
+$$ {\left\lvert \psi \right\rangle} _{se} = a {\left\lvert  \psi_{1} \right\rangle} _{s} {\left\lvert  \phi_{1} \right\rangle} _{e} + b {\left\lvert  \psi_{2} \right\rangle}_{s} {\left\lvert  \phi_{2} \right\rangle} _{e} $$
 
-If the environment states $\ket{\phi_{1}} _{e}$ are $\ket{\phi_{2}}_{e}$ are distinguishable states, then this completely destroys the interference fringes: the particles interact with the screen as if they determinately went through one slit or the other, and the pattern that emerges is the result of overlaying the two single-slit patterns. That is, we can treat the particles as if they followed (approximately) definite trajectories, and apply probabilities in a classical manner.
+If the environment states ${\left\lvert \phi_{1} \right\rangle} _{e}$ are ${\left\lvert \phi_{2} \right\rangle}_{e}$ are distinguishable states, then this completely destroys the interference fringes: the particles interact with the screen as if they determinately went through one slit or the other, and the pattern that emerges is the result of overlaying the two single-slit patterns. That is, we can treat the particles as if they followed (approximately) definite trajectories, and apply probabilities in a classical manner.
 
 Now, macroscopic objects are typically in interaction with a large and complex environment—they are constantly being bombarded with air molecules, photons, and the like. As a result, the reduced state of such a system quickly becomes a mixture of quasi-classical states, a phenomenon known as *decoherence*.
 

@@ -36,7 +36,7 @@ Believing you are an anti-expert is not compatible with coherence and decent kno
 
 The problem with self-attributing unreliability coherently doesn’t go away if the degree of unreliability is more modest. Consider the following property:
 
-I’m not perfect (INP) $P((P(q) \gt .99 \amp -q )\textrm{ or } (P(q) \lt .01 \amp q)) \gt .05$
+I’m not perfect (INP) $P((P(q) \gt .99 \mathbin{\&} -q )\textrm{ or } (P(q) \lt .01 \mathbin{\&} q)) \gt .05$
 
 This says that you are at least 5% confident that you’re highly confident of *q* though it’s false or lack confidence in *q* though it’s true. It is a softened version of anti-expertise, and you can’t coherently fulfill it, have $P(q) >.99$, and have perfect knowledge of your beliefs. For in that case $P(P(q) > .99) = 1$, which means INP can only be true if $P(-q) > .05$. But $P(-q) > .05$ implies $P(q) < .95$ which contradicts $P(q) > .99$. The point survives if you have imperfect but good knowledge of what your beliefs are. The self-doubt expressed through INP is quite modest, but is no more consistent than attributing to oneself anti-expertise, and this will be so for any value of INP’s right hand side that is not equal to $P(-q)$.
 
@@ -64,7 +64,7 @@ Synchronic Reflection (SR) $P_{0}(q\mid P_{0}(q)=x) = x $
 
 which says that my degree of belief in *q* now given that I now believe *q* to degree *x* should be *x*, seems less open to question. Christensen (2007b)[^christensen-2007b] also calls this principle Self-Respect (SR). This is not the tautology that if I believe *q* to degree *x* then I believe *q* to degree *x*, for in a logically equivalent form the principle is
 
-Synchronic Reflection/Self-Respect (SR) $[P_{0}(q \amp P_{0}(q)=x)\mid P_{0}(P_{0}(q)=x)] = x $
+Synchronic Reflection/Self-Respect (SR) $[P_{0}(q \mathbin{\&} P_{0}(q)=x)\mid P_{0}(P_{0}(q)=x)] = x $
 
 which does not follow from either deductive logic or the probability axioms alone. But SR has been widely endorsed as unobjectionable, and according to some even undeniable, as a requirement of rationality (van Fraassen 1984: 248; Vickers 2000: 160; Koons 1992: 23—Skyrms 1980 sees as useful a version of it he calls Miller’s Principle, though he also shows it is subject to counterexamples)[^koons-1992][^skyrms-1980][^fraassen-1984][^vickers-2000].
 
@@ -215,17 +215,17 @@ Another approach that sees rationality constraints between the two orders as bas
 
 We can write a description of the relation of the subject’s belief in *q* to the way the world is—her reliability—as an objective conditional probability:
 
-Calibration Curve $\PR(q\mid P(q)=x) = y $
+Calibration Curve $\textit{PR}(q\mid P(q)=x) = y $
 
 The objective probability of *q* given that the subject believes *q* to degree *x* is *y*. This is a curve, a function that allows reliability *y* to vary with the independent variable of confidence, *x*, with different variables used in order to allow for the possibility that the subject’s degree of belief tends not to match the objective probability, and that the level and direction of mismatch can vary with the level of confidence. The curve is specific to proposition *q* and to the subject whose probability function is *P*. A subject is calibrated on *q*, on this definition, if his calibration curve is the line $x = y$.[^note-4]
 
 Calibration curves are widely studied by empirical psychologists who find that human beings’ reliability tends on average to vary systematically and uniformly with confidence, with for example high confidence tending to overconfidence, as in eyewitness testimony. Despite the averages found when subjects take tests in controlled settings, the curves also vary with sub-group, individual traits, professional skills, and particular circumstances. All manner of higher-order evidence about a subject’s belief-forming processes, methods, circumstances, track-record, and competences are relevant to estimating this function. In real life no one could get enough evidence in one lifetime to warrant certainty about an individual’s calibration curve for *q* in a set of circumstances, but if one is a Bayesian one can form a confidence about what a person’s calibration curve is, or what value it has for some argument *x*, that is proportional to the strength of one’s evidence about this, and one can have such a confidence about one’s own calibration curve.
 
-On this approach epistemic self-doubt is a state where one is confident and more or less correct that one believes *q* to degree *x*, that is, $P(q) = x$, but also has an uncomfortably high level of confidence, say $≥ .5$, that one is unreliable about *q* at that confidence. That is, one has confidence $≥ .5$ that the objective probability of *q* when one has *x*-level of confidence in *q* is different from *x*, which we would write $P(\PR(q\mid P(q)=x) \ne x) ≥ .5$. Let us say that the different value is *y*, so $P(\PR(q\mid P(q)=x) = y) ≥ .5$, $y \ne x$. Whether or not the reason for this unreliability is that one tends to mistake evidential support relations and whether one does or does not think a given evidential support relation obtains, make no general difference to this evaluation which is simply about whether one tends to get things right when doing the sort of thing one did in coming to be confident in *q* to level *x*;[^note-5] it is about the relation between one’s confidence and the way things are.
+On this approach epistemic self-doubt is a state where one is confident and more or less correct that one believes *q* to degree *x*, that is, $P(q) = x$, but also has an uncomfortably high level of confidence, say $≥ .5$, that one is unreliable about *q* at that confidence. That is, one has confidence $≥ .5$ that the objective probability of *q* when one has *x*-level of confidence in *q* is different from *x*, which we would write $P(\textit{PR}(q\mid P(q)=x) \ne x) ≥ .5$. Let us say that the different value is *y*, so $P(\textit{PR}(q\mid P(q)=x) = y) ≥ .5$, $y \ne x$. Whether or not the reason for this unreliability is that one tends to mistake evidential support relations and whether one does or does not think a given evidential support relation obtains, make no general difference to this evaluation which is simply about whether one tends to get things right when doing the sort of thing one did in coming to be confident in *q* to level *x*;[^note-5] it is about the relation between one’s confidence and the way things are.
 
 On this view, a state of self-doubt involves a combination of states of the following sort:
 
-$$ \begin{align*} P(q) & = x\\ P(P(q) = x) & = .99 \qquad\textrm{(high)}\\ P(\PR(q\mid P(q) = x) = y) & ≥ .5, \qquad y \ne x\\ \end{align*} $$
+$$ \begin{align*} P(q) & = x\\ P(P(q) = x) & = .99 \qquad\textrm{(high)}\\ P(\textit{PR}(q\mid P(q) = x) = y) & ≥ .5, \qquad y \ne x\\ \end{align*} $$
 
 You actually believe *q* to degree *x*, you are confident (say at .99) that you so believe, and you have an uncomfortably high level of confidence that you are not calibrated for *q* at *x*, that the objective probability of *q* when you are *x* confident of *q* is *y*. This state escapes incoherence for two reasons. One is that one’s confidence either about one’s degree of belief or one’s reliability is not 1, and unlike some conditional probability formulations of self-doubt above, the slightest uncertainty is enough to make it coherent to attribute a large discrepancy between your believed confidence and your believed reliability.
 
@@ -233,17 +233,17 @@ This is made possible by the second factor, that (un)reliability is expressed he
 
 Once the defeating information about the relation of a subject’s credences to the world is expressed in objective probability it can be represented explicitly as a consideration the subject takes on board in assessing the quality of the degree of belief she takes herself to have in *q* and resolving the question what her degree of belief should be, thus:
 
-$$ P(q\mid P(q)=x \amp \PR(q\mid P(q)=x)=y) = ? $$
+$$ P(q\mid P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x)=y) = ? $$
 
 This asks for the degree of belief the subject should have in *q* on condition that she actually has degree of belief *x* in *q* and the objective probability of *q* given that she has degree of belief *x* in *q* is *y*. This expression is the left-hand side of Self-Respect/Synchronic Reflection with a further conjunct added to its condition. SR doesn’t specify what to do when there is another conjunct and so is not suited to explicitly represent the question of self-doubt, which means that the self-doubting examples above are not counterexamples to it (Roush 2009)[^roush-2009]. However, some in the past have endorsed variants on an unrestricted version of SR (Koons 1992; Gaifman 1988)[^gaifman-1988][^koons-1992] where the value of this expression is *x* regardless of what other conjunct might be present:
 
-Unrestricted Self-Respect (USR)[^note-6] $P(q\mid P(q)=x \amp r) = x$, for *r* any proposition
+Unrestricted Self-Respect (USR)[^note-6] $P(q\mid P(q)=x \mathbin{\&} r) = x$, for *r* any proposition
 
 Dutch book arguments that might give support to SR do not do the same for USR, leaving us with a need to find other ways of evaluating it when r is the statement of a calibration curve.
 
-It is not incoherent but it is baldly counterintuitive to suppose that the subject should have degree of belief *x* when she believes that her so believing is an indicator that the objective probability of *q* is not *x*, and a principled argument can also be made to this effect (Roush 2009)[^roush-2009]. Unpacking the condition $P(q)=x \amp \PR(q\mid P(q)=x) = y$, it seems to say that my credence is *x* and when my credence is *x* the objective probability is *y*, inviting us to discharge and infer that the objective probability is *y*. If so,[^note-7] then the expression would reduce to:
+It is not incoherent but it is baldly counterintuitive to suppose that the subject should have degree of belief *x* when she believes that her so believing is an indicator that the objective probability of *q* is not *x*, and a principled argument can also be made to this effect (Roush 2009)[^roush-2009]. Unpacking the condition $P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x) = y$, it seems to say that my credence is *x* and when my credence is *x* the objective probability is *y*, inviting us to discharge and infer that the objective probability is *y*. If so,[^note-7] then the expression would reduce to:
 
-$$ P(q\mid \PR(q)=y) = ? $$
+$$ P(q\mid \textit{PR}(q)=y) = ? $$
 
 which is the left-hand side of a generalization of the Principal Principle (see entry on [David Lewis](../d/david-lewis.md))
 
@@ -251,13 +251,13 @@ Principal Principle (PP)[^note-8] $P(q\mid Ch(q)=y) = y$
 
 from chance to any type of objective probability. PP says that your credences in propositions should conform to what you take to be their chances of being true, and, admissibility issues notwithstanding, it is hard to deny that there exists a domain in which the Principal Principle is compelling, and surely one where the generalization to any type of objective probability is too. If so then the answer to the question what the subject’s credence in *q* ought to be in light of her consideration of information about her reliability is:
 
-Cal $P(q\mid (P(q)=x \amp \PR(q\mid P(q)=x)=y)) = y $
+Cal $P(q\mid (P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x)=y)) = y $
 
 Cal says that your credence in *q* given that your credence in *q* is *x* and the objective probability of *q* given that your credence in *q* is *x* is *y*, should be *y*.
 
 Cal is a synchronic constraint, but if we revise our credences by conditionalization then it implies a diachronic constraint:
 
-Re-Cal $P_{n+1}(q) = P_{n}(q\mid (P_{n}(q)=x \amp \PR(q\mid P_{n}(q)=x)=y)) = y $
+Re-Cal $P_{n+1}(q) = P_{n}(q\mid (P_{n}(q)=x \mathbin{\&} \textit{PR}(q\mid P_{n}(q)=x)=y)) = y $
 
 This calibration approach tells the subject how to respond to information about her cognitive impairment in every case. It uses the information about herself to correct her belief about the world. Intuitively it is a graded generalization of the thought that if you knew of someone (or yourself) that he invariably had false beliefs, then you could gain a true belief by negating everything he said.
 
@@ -265,7 +265,7 @@ Cal and Re-Cal give an explicit characterization of self-doubt and justification
 
 Although self-doubt under the current definition of it is not an incoherent state, Cal implies that rationality always requires a resolution of the doubt that brings matching between the two levels, and tells us that the matching consists in the alignment of subjective and perceived objective probabilities. High confidences in “*q*”, “I have confidence *x* in *q*”, and “the objective probability of *q* when I have confidence *x* in *q* is low” are not incoherent, but they do violate the Principal Principle. Re-Cal tells us how to get back in line with PP.
 
-Though Re-Cal has us conditioning on second-order evidence, the adjustment it recommends depends on both first- and second-order evidence and does not always favor one level or the other. How much authority the second-order claim about the reliability/calibration curve has depends very much on the quality of one’s evidence about it. This can be seen by imagining being uncertain about, e.g., one’s calibration curve, i.e., $P(\PR(q\mid P(q) = x) = y) < 1$, and doing a Jeffrey conditionalization version of Re-Cal (Roush 2017, Other Internet Resources). But even in case one has perfect knowledge of one’s calibration curve, the role of the first-order evidence in determining one’s first-order belief is ineliminable. The verdict, the level of confidence, that the first order gave you for *q* is the index for determining which point on the calibration curve is relevant to potentially correcting your degree of belief. To understand why this is far from trivial, recall that the curve can in principle and does often in fact have different magnitudes and directions of distortion at different confidences. The verdict’s dependence on the first-order evidential support relation is different from that of EC in another way, since it uses not the objective support relation at the first order but the consequences of the subject’s take on it. Thus, Ana above would not be left not knowing how to make herself rational.
+Though Re-Cal has us conditioning on second-order evidence, the adjustment it recommends depends on both first- and second-order evidence and does not always favor one level or the other. How much authority the second-order claim about the reliability/calibration curve has depends very much on the quality of one’s evidence about it. This can be seen by imagining being uncertain about, e.g., one’s calibration curve, i.e., $P(\textit{PR}(q\mid P(q) = x) = y) < 1$, and doing a Jeffrey conditionalization version of Re-Cal (Roush 2017, Other Internet Resources). But even in case one has perfect knowledge of one’s calibration curve, the role of the first-order evidence in determining one’s first-order belief is ineliminable. The verdict, the level of confidence, that the first order gave you for *q* is the index for determining which point on the calibration curve is relevant to potentially correcting your degree of belief. To understand why this is far from trivial, recall that the curve can in principle and does often in fact have different magnitudes and directions of distortion at different confidences. The verdict’s dependence on the first-order evidential support relation is different from that of EC in another way, since it uses not the objective support relation at the first order but the consequences of the subject’s take on it. Thus, Ana above would not be left not knowing how to make herself rational.
 
 The fact that the update proceeds by conditionalization means that all of the kinds of evaluation of evidence that conditionalization imposes come along with that. Misleading self-doubting defeaters troubled some authors above and led them to level-splitting views, but they are handled by Re-Cal as conditionalization always handles them. Self-doubting defeaters are processed at face value as relevant to the calibration curve in proportion to their quality as evidence. Convergence theorems tell us that if the world isn’t systematically deceptive then the misleading defeaters will be washed out, that is, defeated by some other evidence, in the long run. In some cases that will happen only long after we’re all dead, but if one views that as inadequate then that is a dissatisfaction with subjective Bayesianism, and is not specific to its usage here.
 
@@ -303,19 +303,19 @@ The approach to epistemic self-doubt in terms of higher-order probability allows
 
 [^note-6]: Though not noted by authors who have endorsed it, it is evident that USR needs admissibility conditions to rule out obvious counterexamples such as taking *r* to be *q* itself. Since the calibration approach being discussed does not depend on USR this can be ignored in this context.
 
-[^note-7]: $P(q)=x$ and $\PR(q\mid P(q)=x)=y$ do not by themselves imply $\PR(q)=y$. To discharge that conditional probability requires that $\PR(P(q)=x)$ is high, so one must ask under what conditions the credence being *x* makes the objective probability high that the credence is *x*. Under what conditions does *A* imply that *A* is objectively probable? This is an interesting question but it can be avoided in the derivation by appealing to a variation on the Principal Principle (Vranas 2004)[^vranas-2004],
+[^note-7]: $P(q)=x$ and $\textit{PR}(q\mid P(q)=x)=y$ do not by themselves imply $\textit{PR}(q)=y$. To discharge that conditional probability requires that $\textit{PR}(P(q)=x)$ is high, so one must ask under what conditions the credence being *x* makes the objective probability high that the credence is *x*. Under what conditions does *A* imply that *A* is objectively probable? This is an interesting question but it can be avoided in the derivation by appealing to a variation on the Principal Principle (Vranas 2004)[^vranas-2004],
 
-Conditional Principle (CP) $P(q\mid B \amp Ch(q\mid B)=y) = y $
+Conditional Principle (CP) $P(q\mid B \mathbin{\&} Ch(q\mid B)=y) = y $
 
 to which no one has objected. The generalization of the Conditional Principle from chance to any objective type of probability is:
 
-General Conditional Principle (GCP} $P(q\mid B \amp \PR(q\mid B)=y) = y $
+General Conditional Principle (GCP} $P(q\mid B \mathbin{\&} \textit{PR}(q\mid B)=y) = y $
 
 This says that the credence in *q* given that *B* is true and that the objective probability of *q* given that *B* is true is *y*, is *y*. Here too there are questions of admissibility, but as with PP it’s easy to expect that there exists a useful domain in which CP and GCP are true.
 
 Cal below is an instance of GCP:
 
-Cal $P(q\mid (P(q)=x \amp \PR(q\mid P(q)=x)=y)) = y $
+Cal $P(q\mid (P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x)=y)) = y $
 
 [^note-8]: This formulation of PP suppresses a conjunct *r* of the kind that USR above has, meaning that it also requires admissibility conditions to identify the domain in which it is true. Those would be carried over in the use of PP in what follows here.
 

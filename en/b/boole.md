@@ -264,7 +264,7 @@ Boole expressed a propositional formula $\Phi(X,Y, \ldots)$ by an elective equat
 
 For example, the elective expression for *$X$ is true or $Y$ is true*, with *or* inclusive, is thus $xy + x(1 - y) + (1 - x)y = 1$, which simplifies to $x + y - xy = 1$.
 
-Boole did not have the modern view that a propositional formula can be considered as a function on the truth values $\{\rT, \rF\}$, taking values in $\{\rT,\rF\}$. The function viewpoint gives us an algorithm to determine which constituents are to be summed to give the desired elective expression, namely those constituents associated with the cases for which the propositional formula has the value $\rT$.
+Boole did not have the modern view that a propositional formula can be considered as a function on the truth values $\{\mathrm{T}, \mathrm{F}\}$, taking values in $\{\mathrm{T},\mathrm{F}\}$. The function viewpoint gives us an algorithm to determine which constituents are to be summed to give the desired elective expression, namely those constituents associated with the cases for which the propositional formula has the value $\mathrm{T}$.
 
 By not viewing propositional formulas as functions on $\{$T, F$\}$ Boole missed out on being the inventor of truth tables. His algebraic method of analyzing hypothetical syllogisms was to transform each of the hypothetical premises into an elective equation, and then apply his algebra of logic (which was developed for categorical propositions). For example, the premises *$X$ is true or $Y$ is true*, with *or* inclusive, and *$X$ is false* are expressed by the equations $x + y - xy = 1$ and $x = 0$. From these it immediately follows that $y = 1$, giving the conclusion *$Y$ is true*.
 

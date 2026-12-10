@@ -56,9 +56,9 @@ In the simplest sort of model, an organism has to deal with an environment that 
 
 The individual elements of the matrix $W_{ij}$ are the fitness consequences of response $i$ in state $j$. So, for instance, $W_{21}$ denotes the fitness consequences of $R_2$ in $S_1$. If we let $W_{11}$ and $W_{22}$ equal one and $W_{12}$ and $W_{21}$ equal zero, then there is a clear evolutionary advantage to performing $R_1$ in $S_1$ and $R_2$ in $S_2$.
 
-However, the organism must first detect the state of the environment, and detectors are not in general perfectly reliable. If the organism responds automatically to the detector, we can use the probabilities of responses given states to characterize the reliability of the detector. We write the probability of $R_1$ given $S_1$ as $\Pr(R_1 \mid S_1)$. This allows us to calculate that responding to the detector rather than always choosing $R_1$ or $R_2$ will be advantageous just in case the following inequality holds (cf. Godfrey-Smith 1996)[^godfrey-smith-1996]:
+However, the organism must first detect the state of the environment, and detectors are not in general perfectly reliable. If the organism responds automatically to the detector, we can use the probabilities of responses given states to characterize the reliability of the detector. We write the probability of $R_1$ given $S_1$ as $\text{Pr}(R_1 \mid S_1)$. This allows us to calculate that responding to the detector rather than always choosing $R_1$ or $R_2$ will be advantageous just in case the following inequality holds (cf. Godfrey-Smith 1996)[^godfrey-smith-1996]:
 
-$$ \frac{\Pr(R_2 \mid S_2)}{1-\Pr(R_1 \mid S_1)} \gt \frac{\Pr(S_1)(W_{11}-W_{21})}{(1-\Pr(S_1))(W_{22}-W_{12})} $$
+$$ \frac{\text{Pr}(R_2 \mid S_2)}{1-\text{Pr}(R_1 \mid S_1)} \gt \frac{\text{Pr}(S_1)(W_{11}-W_{21})}{(1-\text{Pr}(S_1))(W_{22}-W_{12})} $$
 
 This simple model demonstrates that whether or not flexible responses are adaptive depends on the particular characteristics of the fitness differences that the responses make, the probability of the various states of the environment, and the reliability of the detector. The particular result is calculated assuming that detecting the environmental state and the flexible response system is free in evolutionary terms. More complete analyses would include the costs of these factors.
 
@@ -72,7 +72,7 @@ Population dynamics, sometimes referred to as “replicator dynamics”, offers 
 
 Population dynamics models the evolution of populations. A population is a collection of individuals, which are categorized according to type. The types in genetics are genes, in evolutionary game theory, strategies. The types of interest in epistemological models would be types of cognitive apparatuses, or cognitive strategies — ways of responding to environmental cues, ways of manipulating representations, and so forth. Roughly, EEM models focus on the inherited and EET models focus on the learned. The evolution of the population consists in changes of the relative frequency of the different types within the population. Selection, typified by differential reproductive success, is represented as follows. Each type has a growth rate or “fitness”, designated by $w$, and a frequency designated by $p$. The frequency of type $i$ at the next generation $p'_i$ is simply the old frequency multiplied by the fitness and divided by the mean fitness of the population “$\overline{w}$”.
 
-$$p'_i = p_i \cdot w_i \frasl \overline{w} $$
+$$p'_i = p_i \cdot w_i \unicode{x2044} \overline{w} $$
 
 Division by $\overline{w}$ has the effect of “normalizing” the frequencies, so that they add up to one after each is multiplied by its fitness. It also makes evident that the frequency of a type will increase just in case its fitness is higher than the current population average.
 
@@ -80,7 +80,7 @@ Division by $\overline{w}$ has the effect of “normalizing” the frequencies, 
 
 Fitnesses, which should be understood simply as the aggregation of probable-growth factors that drive the dynamics of large populations, may depend on a variety of factors. Fitness components differ from variation components in that they affect population frequencies proportionally to those frequencies, that is to say, multiplicatively. Fitness components in biological evolution include mortality and reproductive rate. In cultural evolution, they include transmission probability and rejection probability. Within either sort of model, what matters is how fitnesses change as a result of other changing factors within the model. In the simplest cases, fitnesses are fixed and the type with the highest fitness inevitably dominates the population. In more complex cases, fitnesses may depend on variable factors like who one plays against, or the state of a variable environment. Most commonly, variable fitnesses are calculated using a payoff matrix like the one above. In general, to calculate the expected fitness of a type, one multiplies the fitness a type would have in each situation times the likelihood that individuals in the population will confront that situation and adds the resulting products.
 
-$$ w_i = S_A \Pr(A)\cdot W_{iA} $$
+$$ w_i = S_A \text{Pr}(A)\cdot W_{iA} $$
 
 where $W_{iA}$ is type $i$’s fitness in situation $A$. This sort of calculation assumes that the effects of the various situations are additive. More complex situations can be modeled, of course, but additive matrices are the standard. It should be noted, however, that matrix-driven evolution can exhibit quite complex behavior. For instance, chaotic behavior is possible with as few as four strategies (Skyrms 1992)[^skyrms-1992].
 

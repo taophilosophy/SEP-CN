@@ -56,23 +56,23 @@ $$\forall m, n. m > 0 \supset \exists q, r. mq + r = n \wedge m > r $$
 
 A formal proof (in the usual sense) of this theorem is a sequence (or tree) of formulas, where the last (root) formula is the theorem and each formula in the sequence is either an axiom (a leaf) or the result of applying an inference rule to some earlier (higher) formulas.
 
-When the division theorem is proved in intuitionistic type theory, we do not only build a formal proof in the usual sense but also a *construction* (or *proof-object*) “$\divi$” which witnesses the truth of the theorem. We write
+When the division theorem is proved in intuitionistic type theory, we do not only build a formal proof in the usual sense but also a *construction* (or *proof-object*) “$\textrm{div}$” which witnesses the truth of the theorem. We write
 
-$$\divi : \forall m, n {:} \N.\, m > 0 \supset \exists q, r {:} \N.\, mq + r = n \wedge m > r $$
+$$\textrm{div} : \forall m, n {:} \mathrm{N}.\, m > 0 \supset \exists q, r {:} \mathrm{N}.\, mq + r = n \wedge m > r $$
 
-to express that $\divi$ is a proof-object for the division theorem, that is, an element of the type representing the division theorem. When propositions are represented as types, the $\forall$-quantifier is identified with the dependent function space former (or general cartesian product) *Π*, the $\exists$-quantifier with the dependent pairs type former (or general disjoint sum) $\Sigma$, conjunction $\wedge$ with cartesian product $ \times $, the identity relation = with the type former $\I$ of proof-objects of identities, and the greater than relation $>$ with the type former $\GT$ of proof-objects of greater-than statements. Using “type-notation” we thus write
+to express that $\textrm{div}$ is a proof-object for the division theorem, that is, an element of the type representing the division theorem. When propositions are represented as types, the $\forall$-quantifier is identified with the dependent function space former (or general cartesian product) *Π*, the $\exists$-quantifier with the dependent pairs type former (or general disjoint sum) $\Sigma$, conjunction $\wedge$ with cartesian product $ \times $, the identity relation = with the type former $\mathrm{I}$ of proof-objects of identities, and the greater than relation $>$ with the type former $\mathrm{GT}$ of proof-objects of greater-than statements. Using “type-notation” we thus write
 
-$$ \divi : \Pi m, n {:} \N.\, \GT(m,0)\rightarrow \Sigma q, r {:} \N.\, \I(\N,mq + r,n) \times \GT(m,r) $$
+$$ \textrm{div} : \Pi m, n {:} \mathrm{N}.\, \mathrm{GT}(m,0)\rightarrow \Sigma q, r {:} \mathrm{N}.\, \mathrm{I}(\mathrm{N},mq + r,n) \times \mathrm{GT}(m,r) $$
 
-to express that the proof object “$\divi$” is a function that maps two numbers $m$ and $n$ and a proof-object $p$ witnessing that $m > 0$ to a quadruple $(q,(r,(s,t)))$, where $q$ is the quotient and $r$ is the remainder obtained when dividing $n$ by $m$. The third component $s$ is a proof-object witnessing the fact that $mq + r = n$ and the fourth component $t$ is a proof object witnessing $m > r $.
+to express that the proof object “$\textrm{div}$” is a function that maps two numbers $m$ and $n$ and a proof-object $p$ witnessing that $m > 0$ to a quadruple $(q,(r,(s,t)))$, where $q$ is the quotient and $r$ is the remainder obtained when dividing $n$ by $m$. The third component $s$ is a proof-object witnessing the fact that $mq + r = n$ and the fourth component $t$ is a proof object witnessing $m > r $.
 
-Crucially, $\divi$ is not only a function in the classical sense; it is also a function in the intuitionistic sense, that is, a program which computes the output $(q,(r,(s,t)))$ when given $m$, $n$, $p$ as inputs. This program is a term in a lambda calculus with special constants, that is, a program in a functional programming language.
+Crucially, $\textrm{div}$ is not only a function in the classical sense; it is also a function in the intuitionistic sense, that is, a program which computes the output $(q,(r,(s,t)))$ when given $m$, $n$, $p$ as inputs. This program is a term in a lambda calculus with special constants, that is, a program in a functional programming language.
 
 #### 2.1.3 An extension of first-order predicate logic
 
 Intuitionistic type theory can be considered as an extension of first-order logic, much as higher order logic is an extension of first order logic. In higher order logic we find some individual domains which can be interpreted as any sets we like. If there are relational constants in the signature these can be interpreted as any relations between the sets interpreting the individual domains. On top of that we can quantify over relations, and over relations of relations, etc. We can think of higher order logic as first-order logic equipped with a way of introducing new domains of quantification: if $S_1, \ldots, S_n$ are domains of quantification then $(S_1,\ldots,S_n)$ is a new domain of quantification consisting of all the n-ary relations between the domains $S_1,\ldots,S_n$. Higher order logic has a straightforward set-theoretic interpretation where $(S_1,\ldots,S_n)$ is interpreted as the power set $P(A_1 \times \cdots \times A_n)$ where $A_i$ is the interpretation of $S_i$, for $i=1,\ldots,n$. This is the kind of higher order logic or simple theory of types that Ramsey, Church and others introduced.
 
-Intuitionistic type theory can be viewed in a similar way, only here the possibilities for introducing domains of quantification are richer, one can use $\Sigma, \Pi, +, \I$ to construct new ones from old. (Section 3.1; Martin-Löf 1998 [1972])[^martin-löf-1998]. Intuitionistic type theory has a straightforward set-theoretic interpretation as well, where $\Sigma$, *Π* etc are interpreted as the corresponding set-theoretic constructions; see below. We can add to intuitionistic type theory unspecified individual domains just as in HOL. These are interpreted as sets as for HOL. Now we exhibit a difference from HOL: in intuitionistic type theory we can introduce unspecified family symbols. We can introduce $T$ as a family of types over the individual domain $S$:
+Intuitionistic type theory can be viewed in a similar way, only here the possibilities for introducing domains of quantification are richer, one can use $\Sigma, \Pi, +, \mathrm{I}$ to construct new ones from old. (Section 3.1; Martin-Löf 1998 [1972])[^martin-löf-1998]. Intuitionistic type theory has a straightforward set-theoretic interpretation as well, where $\Sigma$, *Π* etc are interpreted as the corresponding set-theoretic constructions; see below. We can add to intuitionistic type theory unspecified individual domains just as in HOL. These are interpreted as sets as for HOL. Now we exhibit a difference from HOL: in intuitionistic type theory we can introduce unspecified family symbols. We can introduce $T$ as a family of types over the individual domain $S$:
 
 $$T(x)\; {\rm type} \;(x{:}S).$$
 
@@ -90,11 +90,11 @@ The interpretation of relations as families allows for keeping track of proofs o
 
 In [Montague semantics](../m/montague-semantics.md), higher order logic is used to give semantics of natural language (and examples as above). Ranta (1994)[^ranta-1994] introduced the idea to instead employ intuitionistic type theory to better capture sentence structure with the help of dependent types.
 
-In contrast, how would the mathematical relation $>$ between natural numbers be handled in intuitionistic type theory? First of all we need a type of numbers $\N$. We could in principle introduce an unspecified individual domain $\N$, and then add axioms just as we do in first-order logic when we set up the axiom system for Peano arithmetic. However this would not give us the desirable computational interpretation. So as explained below we lay down introduction rules for constructing new natural numbers in $\N$ and elimination and computation rules for defining functions on $\N$ (by recursion). The standard order relation $>$ should satisfy
+In contrast, how would the mathematical relation $>$ between natural numbers be handled in intuitionistic type theory? First of all we need a type of numbers $\mathrm{N}$. We could in principle introduce an unspecified individual domain $\mathrm{N}$, and then add axioms just as we do in first-order logic when we set up the axiom system for Peano arithmetic. However this would not give us the desirable computational interpretation. So as explained below we lay down introduction rules for constructing new natural numbers in $\mathrm{N}$ and elimination and computation rules for defining functions on $\mathrm{N}$ (by recursion). The standard order relation $>$ should satisfy
 
-$$ x \gt y \text{ iff there exists } z{:} \N \text{ such that } y+z+1 = x. $$
+$$ x \gt y \text{ iff there exists } z{:} \mathrm{N} \text{ such that } y+z+1 = x. $$
 
-The right hand is rendered as $\Sigma z{:}\N.\, \I(\N,y+z+1,x)$ in intuitionistic type theory, and we take this as definition of relation $>$. ($+$ is defined by recursive equations, $\I$ is the identity type construction). Now all the properties of $>$ are determined by the mentioned introduction and elimination and computation rules for $\N$.
+The right hand is rendered as $\Sigma z{:}\mathrm{N}.\, \mathrm{I}(\mathrm{N},y+z+1,x)$ in intuitionistic type theory, and we take this as definition of relation $>$. ($+$ is defined by recursive equations, $\mathrm{I}$ is the identity type construction). Now all the properties of $>$ are determined by the mentioned introduction and elimination and computation rules for $\mathrm{N}$.
 
 #### 2.1.4 A logic with several forms of judgment
 
@@ -122,21 +122,21 @@ is fundamental to intuitionistic type theory. This principle is also known as th
 
 So what are these proof-objects like? They should not be thought of as logical derivations, but rather as some (structured) symbolic evidence that something is true. Another term for such evidence is “truth-maker”.
 
-It is instructive, as a somewhat crude first approximation, to replace types by ordinary sets in this correspondence. Define a set $\E_{m,n}$, depending on $m, n \in {{\mathbb N}}$, by:
+It is instructive, as a somewhat crude first approximation, to replace types by ordinary sets in this correspondence. Define a set $\mathrm{E}_{m,n}$, depending on $m, n \in {{\mathbb N}}$, by:
 
-$$\E_{m,n} = \left\{\begin{array}{ll} \{0\} & \mbox{if \(m = n\)}\\ \varnothing & \mbox{if \(m \ne n\).} \end{array} \right.$$
+$$\mathrm{E}_{m,n} = \left\{\begin{array}{ll} \{0\} & \mbox{if \(m = n\)}\\ \varnothing & \mbox{if \(m \ne n\).} \end{array} \right.$$
 
-Then $\E_{m,n}$ is nonempty exactly when $m=n$. The set $\E_{m,n}$ corresponds to the proposition $m=n$, and the number $0$ is a proof-object (truth-maker) inhabiting the sets $\E_{m,m}$.
+Then $\mathrm{E}_{m,n}$ is nonempty exactly when $m=n$. The set $\mathrm{E}_{m,n}$ corresponds to the proposition $m=n$, and the number $0$ is a proof-object (truth-maker) inhabiting the sets $\mathrm{E}_{m,m}$.
 
 Consider the proposition that *$m$ is an even number* expressed as the formula $\exists n \in {{\mathbb N}}. m= 2n$. We can build a set of proof-objects corresponding to this formula by using the general set-theoretic sum operation. Suppose that $A_n$ ($n\in {{\mathbb N}}$) is a family of sets. Then its disjoint sum is given by the set of pairs
 
 $$ (\Sigma n \in {{\mathbb N}})A_n = \{ (n,a) : n \in {{\mathbb N}}, a \in A_n\}.$$
 
-If we apply this construction to the family $A_n = \E_{m,2n}$ we see that $(\Sigma n \in {{\mathbb N}})\E_{m,2n}$ is nonempty exactly when there is an $n\in {{\mathbb N}}$ with $m=2n$. Using the general set-theoretic product operation $(\Pi n \in {{\mathbb N}})A_n$ we can similarly obtain a set corresponding to a universally quantified proposition.
+If we apply this construction to the family $A_n = \mathrm{E}_{m,2n}$ we see that $(\Sigma n \in {{\mathbb N}})\mathrm{E}_{m,2n}$ is nonempty exactly when there is an $n\in {{\mathbb N}}$ with $m=2n$. Using the general set-theoretic product operation $(\Pi n \in {{\mathbb N}})A_n$ we can similarly obtain a set corresponding to a universally quantified proposition.
 
 ### 2.4 Dependent Types
 
-In intuitionistic type theory there are primitive type formers $\Sigma$ and *Π* for general sums and products, and $\I$ for identity types, analogous to the set-theoretic constructions described above. The *identity type* $\I(\N,m,n)$ corresponding to the set $\E_{m,n}$ is an example of a *dependent type* since it depends on the elements $m$*,* *n :* $\N$. It is also called an *indexed family of types* since it is a family of types indexed by $m$ and $n$. Similarly, we can form the general disjoint sum $\Sigma x {:} A.\, B$ and the general cartesian product $\Pi x {:} A.\, B$ of such a family of types $B$ indexed by $x {:} A$, corresponding to the set theoretic sum and product operations above.
+In intuitionistic type theory there are primitive type formers $\Sigma$ and *Π* for general sums and products, and $\mathrm{I}$ for identity types, analogous to the set-theoretic constructions described above. The *identity type* $\mathrm{I}(\mathrm{N},m,n)$ corresponding to the set $\mathrm{E}_{m,n}$ is an example of a *dependent type* since it depends on the elements $m$*,* *n :* $\mathrm{N}$. It is also called an *indexed family of types* since it is a family of types indexed by $m$ and $n$. Similarly, we can form the general disjoint sum $\Sigma x {:} A.\, B$ and the general cartesian product $\Pi x {:} A.\, B$ of such a family of types $B$ indexed by $x {:} A$, corresponding to the set theoretic sum and product operations above.
 
 Dependent types can also be defined by primitive recursion. An example is the type of $n$-tuples $A^n$ of elements of type $A$ and indexed by $n {:} N$ defined by the equations
 
@@ -156,19 +156,19 @@ where $\Sigma x {:} A.\, B$ is the disjoint sum of the $A$-indexed family of typ
 
 For example, consider the proposition
 
-$$\begin{equation} \forall m {:} \N.\, \exists n {:} \N.\, m \lt n \wedge \mathrm{Prime}(n) \tag{1}\label{prop1} \end{equation}$$
+$$\begin{equation} \forall m {:} \mathrm{N}.\, \exists n {:} \mathrm{N}.\, m \lt n \wedge \mathrm{Prime}(n) \tag{1}\label{prop1} \end{equation}$$
 
-expressing that there are arbitrarily large primes. Under the Curry-Howard interpretation this becomes the type $\Pi m {:} \N.\, \Sigma n {:} \N.\, m \lt n \times \mathrm{Prime}(n)$ of functions which map a number $m$ to a triple $(n,(p,q))$, where $n$ is a number, $p$ is a proof that $m \lt n$ and $q$ is a proof that $n$ is prime. This is the *proofs as programs* principle: a constructive proof that there are arbitrarily large primes becomes a program which given any number produces a larger prime together with proofs that it indeed is larger and indeed is prime.
+expressing that there are arbitrarily large primes. Under the Curry-Howard interpretation this becomes the type $\Pi m {:} \mathrm{N}.\, \Sigma n {:} \mathrm{N}.\, m \lt n \times \mathrm{Prime}(n)$ of functions which map a number $m$ to a triple $(n,(p,q))$, where $n$ is a number, $p$ is a proof that $m \lt n$ and $q$ is a proof that $n$ is prime. This is the *proofs as programs* principle: a constructive proof that there are arbitrarily large primes becomes a program which given any number produces a larger prime together with proofs that it indeed is larger and indeed is prime.
 
 Note that the proof which derives a contradiction from the assumption that there is a largest prime is not constructive, since it does not explicitly give a way to compute an even larger prime. To turn this proof into a constructive one we have to show explicitly how to construct the larger prime. (Since proposition (\\ref{prop1}) above is a $\Pi^0_2$-formula we can use Friedman’s A-translation to turn such a proof in classical arithmetic into a proof in intuitionistic arithmetic and thus into a proof in intuitionistic type theory.)
 
 ## 3. Basic Intuitionistic Type Theory
 
-We now present a core version of intuitionistic type theory, closely related to the first version of the theory presented by Martin-Löf in 1972 (Martin-Löf 1998 [1972])[^martin-löf-1998]. In addition to the type formers needed for the Curry-Howard interpretation of typed intuitionistic predicate logic listed above, we have two types: the type $\N$ of natural numbers and the type $\U$ of small types.
+We now present a core version of intuitionistic type theory, closely related to the first version of the theory presented by Martin-Löf in 1972 (Martin-Löf 1998 [1972])[^martin-löf-1998]. In addition to the type formers needed for the Curry-Howard interpretation of typed intuitionistic predicate logic listed above, we have two types: the type $\mathrm{N}$ of natural numbers and the type $\mathrm{U}$ of small types.
 
-The resulting theory contains intuitionistic number theory $\HA$ (Heyting arithmetic), Gödel’s System $\T$ of primitive recursive functions of higher type, and the theory $\HA^\omega$ of Heyting arithmetic of higher type.
+The resulting theory contains intuitionistic number theory $\mathbf{HA}$ (Heyting arithmetic), Gödel’s System $\mathrm{T}$ of primitive recursive functions of higher type, and the theory $\mathbf{HA}^\omega$ of Heyting arithmetic of higher type.
 
-This core intuitionistic type theory is not only the original one, but perhaps the minimal version which exhibits the essential features of the theory. Later extensions with primitive identity types, well-founded tree types, universe hierarchies, and general notions of inductive and inductive-recursive definitions have increased the proof-theoretic strength of the theory and also made it more convenient for programming and formalization of mathematics. For example, with the addition of well-founded trees we can interpret the Constructive Zermelo-Fraenkel Set Theory $\CZF$ of Aczel (1978 [1977]). However, we will wait until the next section to describe those extensions.
+This core intuitionistic type theory is not only the original one, but perhaps the minimal version which exhibits the essential features of the theory. Later extensions with primitive identity types, well-founded tree types, universe hierarchies, and general notions of inductive and inductive-recursive definitions have increased the proof-theoretic strength of the theory and also made it more convenient for programming and formalization of mathematics. For example, with the addition of well-founded trees we can interpret the Constructive Zermelo-Fraenkel Set Theory $\mathbf{CZF}$ of Aczel (1978 [1977]). However, we will wait until the next section to describe those extensions.
 
 ### 3.1 Judgments
 
@@ -257,45 +257,45 @@ $$\frac{\Gamma \vdash A = A'\hspace{2em} \Gamma, x {:} A \vdash B=B'} {\Gamma \v
 
 ### 3.5 Natural Numbers
 
-As in Peano arithmetic the natural numbers are generated by 0 and the successor operation $\s$. The elimination rule states that these are the only possible ways to generate a natural number.
+As in Peano arithmetic the natural numbers are generated by 0 and the successor operation $\mathrm{s}$. The elimination rule states that these are the only possible ways to generate a natural number.
 
-We write $f(c) = \R(c,d,xy.e)$ for the function which is defined by primitive recursion on the natural number $c$ with base case $d$ and step function $xy.e$ (or alternatively $\lambda xy.e$) which maps the value $y$ for the previous number $x {:} \N$ to the value for $\s(x)$. Note that $\R$ is a new variable-binding operator: the variables $x$ and $y$ become bound in $e$.
+We write $f(c) = \mathrm{R}(c,d,xy.e)$ for the function which is defined by primitive recursion on the natural number $c$ with base case $d$ and step function $xy.e$ (or alternatively $\lambda xy.e$) which maps the value $y$ for the previous number $x {:} \mathrm{N}$ to the value for $\mathrm{s}(x)$. Note that $\mathrm{R}$ is a new variable-binding operator: the variables $x$ and $y$ become bound in $e$.
 
-$\N$-formation. $$\Gamma \vdash \N$$
+$\mathrm{N}$-formation. $$\Gamma \vdash \mathrm{N}$$
 
-$\N$-introduction. $$\Gamma \vdash 0 {:} \N \hspace{2em} \frac{\Gamma \vdash a {:} \N} {\Gamma \vdash s(a) {:} \N}$$
+$\mathrm{N}$-introduction. $$\Gamma \vdash 0 {:} \mathrm{N} \hspace{2em} \frac{\Gamma \vdash a {:} \mathrm{N}} {\Gamma \vdash s(a) {:} \mathrm{N}}$$
 
-$\N$-elimination.
+$\mathrm{N}$-elimination.
 
-$$\frac{ \Gamma, x {:} \N \vdash C \hspace{1em} \Gamma \vdash c {:} \N \hspace{1em} \Gamma \vdash d {:} C[x := 0] \hspace{1em} \Gamma, y {:} \N, z {:} C[x := y] \vdash e {:} C[x := s(y)] } { \Gamma \vdash \R(c,d,yz.e) {:} C[x := c] }$$
+$$\frac{ \Gamma, x {:} \mathrm{N} \vdash C \hspace{1em} \Gamma \vdash c {:} \mathrm{N} \hspace{1em} \Gamma \vdash d {:} C[x := 0] \hspace{1em} \Gamma, y {:} \mathrm{N}, z {:} C[x := y] \vdash e {:} C[x := s(y)] } { \Gamma \vdash \mathrm{R}(c,d,yz.e) {:} C[x := c] }$$
 
-$\N$-equality (under appropriate premises). $$\begin{align*} \R(0,d,yz.e) &= d {:} C[x := 0]\\ \R(s(a),d,yz.e) &= e[y := a, z := \R(a,d,yz.e)] {:} C[x := s(a)] \end{align*}$$
+$\mathrm{N}$-equality (under appropriate premises). $$\begin{align*} \mathrm{R}(0,d,yz.e) &= d {:} C[x := 0]\\ \mathrm{R}(s(a),d,yz.e) &= e[y := a, z := \mathrm{R}(a,d,yz.e)] {:} C[x := s(a)] \end{align*}$$
 
-The rule of $\N$-elimination simultaneously expresses the type of a function defined by primitive recursion and, under the Curry-Howard interpretation, the rule of mathematical induction: we prove the property $C$ of a natural number $x$ by induction on $x$.
+The rule of $\mathrm{N}$-elimination simultaneously expresses the type of a function defined by primitive recursion and, under the Curry-Howard interpretation, the rule of mathematical induction: we prove the property $C$ of a natural number $x$ by induction on $x$.
 
-Gödel’s System $\T$ is essentially intuitionistic type theory with only the type formers $\N$ and $A \rightarrow B$ (the type of functions from $A$ to $B$, which is the special case of $(\Pi x {:} A)B$ where $B$ does not depend on $x {:} A$). Since there are no dependent types in System $\T$ the rules can be simplified.
+Gödel’s System $\mathrm{T}$ is essentially intuitionistic type theory with only the type formers $\mathrm{N}$ and $A \rightarrow B$ (the type of functions from $A$ to $B$, which is the special case of $(\Pi x {:} A)B$ where $B$ does not depend on $x {:} A$). Since there are no dependent types in System $\mathrm{T}$ the rules can be simplified.
 
 ### 3.6 The Universe of Small Types
 
 Martin-Löf’s first version of type theory (Martin-Löf 1971a)[^martin-löf-1971a] had an axiom stating that there is a type of all types. This was proved inconsistent by Girard who found that the Burali-Forti paradox could be encoded in this theory.
 
-To overcome this pathological impredicativity, but still retain some of its expressivity, Martin-Löf introduced in 1972 a universe $\U$ of small types closed under all type formers of the theory, except itself (Martin-Löf 1998 [1972])[^martin-löf-1998]. The rules are:
+To overcome this pathological impredicativity, but still retain some of its expressivity, Martin-Löf introduced in 1972 a universe $\mathrm{U}$ of small types closed under all type formers of the theory, except itself (Martin-Löf 1998 [1972])[^martin-löf-1998]. The rules are:
 
-$\U$-formation. $$\Gamma \vdash \U$$
+$\mathrm{U}$-formation. $$\Gamma \vdash \mathrm{U}$$
 
-$\U$-introduction. $$\Gamma \vdash \varnothing {:} \U \hspace{3em} \Gamma \vdash 1 {:} \U$$ $$\frac{\Gamma \vdash A {:} \U\hspace{2em} \Gamma \vdash B {:} \U} {\Gamma \vdash A + B {:} \U} \hspace{3em} \frac{\Gamma \vdash A {:} \U\hspace{2em} \Gamma \vdash B {:} \U} {\Gamma \vdash A \times B {:} \U}$$ $$\frac{\Gamma \vdash A {:} \U\hspace{2em} \Gamma \vdash B {:} \U} {\Gamma \vdash A \rightarrow B {:} \U}$$ $$\frac{\Gamma \vdash A {:} U\hspace{2em} \Gamma, x {:} A \vdash B {:} \U} {\Gamma \vdash \Sigma x {:} A.\, B {:} \U} \hspace{3em} \frac{\Gamma \vdash A {:} \U\hspace{2em} \Gamma, x {:} A \vdash B {:} \U} {\Gamma \vdash \Pi x {:} A.\, B {:} \U}$$ $$\Gamma \vdash \N {:} \U$$
+$\mathrm{U}$-introduction. $$\Gamma \vdash \varnothing {:} \mathrm{U} \hspace{3em} \Gamma \vdash 1 {:} \mathrm{U}$$ $$\frac{\Gamma \vdash A {:} \mathrm{U}\hspace{2em} \Gamma \vdash B {:} \mathrm{U}} {\Gamma \vdash A + B {:} \mathrm{U}} \hspace{3em} \frac{\Gamma \vdash A {:} \mathrm{U}\hspace{2em} \Gamma \vdash B {:} \mathrm{U}} {\Gamma \vdash A \times B {:} \mathrm{U}}$$ $$\frac{\Gamma \vdash A {:} \mathrm{U}\hspace{2em} \Gamma \vdash B {:} \mathrm{U}} {\Gamma \vdash A \rightarrow B {:} \mathrm{U}}$$ $$\frac{\Gamma \vdash A {:} U\hspace{2em} \Gamma, x {:} A \vdash B {:} \mathrm{U}} {\Gamma \vdash \Sigma x {:} A.\, B {:} \mathrm{U}} \hspace{3em} \frac{\Gamma \vdash A {:} \mathrm{U}\hspace{2em} \Gamma, x {:} A \vdash B {:} \mathrm{U}} {\Gamma \vdash \Pi x {:} A.\, B {:} \mathrm{U}}$$ $$\Gamma \vdash \mathrm{N} {:} \mathrm{U}$$
 
-$\U$-elimination. $$\frac{\Gamma \vdash A {:} \U} {\Gamma \vdash A}$$
+$\mathrm{U}$-elimination. $$\frac{\Gamma \vdash A {:} \mathrm{U}} {\Gamma \vdash A}$$
 
-Since $\U$ is a type, we can use $\N$-elimination to define small types by primitive recursion. For example, if $A : \U$, we can define the type of $n$-tuples of elements in $A$ as follows:
+Since $\mathrm{U}$ is a type, we can use $\mathrm{N}$-elimination to define small types by primitive recursion. For example, if $A : \mathrm{U}$, we can define the type of $n$-tuples of elements in $A$ as follows:
 
-$$A^n = \R(n,1,xy.A \times y) {:} \U$$
+$$A^n = \mathrm{R}(n,1,xy.A \times y) {:} \mathrm{U}$$
 
-This type-theoretic universe $\U$ is analogous to a Grothendieck universe in set theory which is a set of sets closed under all the ways sets can be constructed in Zermelo-Fraenkel set theory. The existence of a Grothendieck universe cannot be proved from the usual axioms of Zermelo-Fraenkel set theory but needs a new axiom.
+This type-theoretic universe $\mathrm{U}$ is analogous to a Grothendieck universe in set theory which is a set of sets closed under all the ways sets can be constructed in Zermelo-Fraenkel set theory. The existence of a Grothendieck universe cannot be proved from the usual axioms of Zermelo-Fraenkel set theory but needs a new axiom.
 
 In Martin-Löf (1975)[^martin-löf-1975] the universe is extended to a countable hierarchy of universes
 
-$$\U_0 : \U_1 : \U_2 : \cdots .$$
+$$\mathrm{U}_0 : \mathrm{U}_1 : \mathrm{U}_2 : \cdots .$$
 
 In this way each type has a type, not only each small type.
 
@@ -305,9 +305,9 @@ Above, we introduced the equality judgment
 
 $$\tag{4}\label{defeq} \Gamma \vdash a = a' {:} A.$$
 
-This is usually called a “definitional equality” because it can be decided by normalizing the terms $a$ and $a'$ and checking whether the normal forms are identical. However, this equality is a judgment and not a proposition (type) and we cannot prove such judgmental equalities by induction. For this reason we need to introduce propositional identity types. For example, the identity type for natural numbers $\I(\N,m,n)$can be defined by $\U$-valued primitive recursion. We can then express and prove the Peano axioms. Moreover, extensional equality of functions can be defined by
+This is usually called a “definitional equality” because it can be decided by normalizing the terms $a$ and $a'$ and checking whether the normal forms are identical. However, this equality is a judgment and not a proposition (type) and we cannot prove such judgmental equalities by induction. For this reason we need to introduce propositional identity types. For example, the identity type for natural numbers $\mathrm{I}(\mathrm{N},m,n)$can be defined by $\mathrm{U}$-valued primitive recursion. We can then express and prove the Peano axioms. Moreover, extensional equality of functions can be defined by
 
-$$\I(\N\rightarrow \N,f,f') = \Pi x {:} \N. \I(\N,f\,x,f'\,x).$$
+$$\mathrm{I}(\mathrm{N}\rightarrow \mathrm{N},f,f') = \Pi x {:} \mathrm{N}. \mathrm{I}(\mathrm{N},f\,x,f'\,x).$$
 
 ### 3.8 The Axiom of Choice is a Theorem
 
@@ -334,17 +334,17 @@ In 1986 Martin-Löf proposed a reformulation of intuitionistic type theory; see 
 
 Remark 4.1. Note that the word “set” is used in several different senses in the type theory community. In the logical framework it means “small type”. In Bishop’s constructive mathematics it means a type with an equivalence relations. To avoid confusion the latter are often called “setoids” or “extensional sets” in type. A third use of the word “set” is in homotopy type theory is as “h-set” meaning a type the identity type of which is a proposition. See below.
 
-The logical framework has only two type formers: $\Pi x {:} A. B$ (usually written $(x {:} A)B$ or $(x {:} A) \rightarrow B$ in the logical framework formulation) and $\U$ (usually called $\Set$). The rules for $\Pi x{:} A. B$ ($(x {:} A) \rightarrow B$) are the same as given above (including *η*-conversion). The rules for $\U$ ($\Set$) are also the same, except that the logical framework only stipulates closure under *Π*-type formation.
+The logical framework has only two type formers: $\Pi x {:} A. B$ (usually written $(x {:} A)B$ or $(x {:} A) \rightarrow B$ in the logical framework formulation) and $\mathrm{U}$ (usually called $\textrm{Set}$). The rules for $\Pi x{:} A. B$ ($(x {:} A) \rightarrow B$) are the same as given above (including *η*-conversion). The rules for $\mathrm{U}$ ($\textrm{Set}$) are also the same, except that the logical framework only stipulates closure under *Π*-type formation.
 
 The other small type formers (“set formers”) are introduced in the theory of sets. In the logical framework formulation each formation, introduction, and elimination rule can be expressed as the typing of a new constant. For example, the rules for natural numbers become
 
-$$\begin{align*} \N &: \Set,\\ 0 &: \N,\\ \s &: \N \rightarrow \N,\\ \R &: (C {:} \N \rightarrow \Set) \rightarrow C\,0 \rightarrow (( x {:} \N) \rightarrow C\,x \rightarrow C\,(\s\,x)) \rightarrow (c {:} \N) \rightarrow C\,c. \end{align*}$$
+$$\begin{align*} \mathrm{N} &: \textrm{Set},\\ 0 &: \mathrm{N},\\ \mathrm{s} &: \mathrm{N} \rightarrow \mathrm{N},\\ \mathrm{R} &: (C {:} \mathrm{N} \rightarrow \textrm{Set}) \rightarrow C\,0 \rightarrow (( x {:} \mathrm{N}) \rightarrow C\,x \rightarrow C\,(\mathrm{s}\,x)) \rightarrow (c {:} \mathrm{N}) \rightarrow C\,c. \end{align*}$$
 
-where we have omitted the common context *Γ*, since the types of these constants are closed. Note that the recursion operator $R$ has a first argument $C {:} \N \rightarrow \Set$ unlike in the original formulation.
+where we have omitted the common context *Γ*, since the types of these constants are closed. Note that the recursion operator $R$ has a first argument $C {:} \mathrm{N} \rightarrow \textrm{Set}$ unlike in the original formulation.
 
 Moreover, the equality rules can be expressed as equations
 
-$$\begin{align*} \R\, C\, d\, e\, 0 &= d {:} C\,0\\ \R\, C\, d\, e\, (\s\, a) &= e\, a\, (\R\, C\, d\, e\, a) {:} C\,(\s\,a) \end{align*}$$
+$$\begin{align*} \mathrm{R}\, C\, d\, e\, 0 &= d {:} C\,0\\ \mathrm{R}\, C\, d\, e\, (\mathrm{s}\, a) &= e\, a\, (\mathrm{R}\, C\, d\, e\, a) {:} C\,(\mathrm{s}\,a) \end{align*}$$
 
 under suitable assumptions.
 
@@ -354,35 +354,35 @@ In the sequel we will present several extensions of type theory. To keep the pre
 
 As we mentioned above, identity on natural numbers can be defined by primitive recursion. Identity relations on other types can also be defined in the basic version of intuitionistic type theory presented in section 2.
 
-However, Martin-Löf (1975)[^martin-löf-1975] extended intuitionistic type theory with a uniform primitive identity type former $\I$ for all types. The rules for $\I$ express that the identity relation is inductively generated by the proof of reflexivity, a canonicial constant called $\r$. (Note that $\r$ was coded by the number 0 in the introductory presentation of proof-objects in 2.3). The elimination rule for the identity type is a generalization of identity elimination in predicate logic and introduces an elimination constant $\J$. We here show the formulation due to Paulin-Mohring (1993)[^paulin-mohring-1993] rather than the original formulation of Martin-Löf (1975)[^martin-löf-1975]. The inference rules are the following.
+However, Martin-Löf (1975)[^martin-löf-1975] extended intuitionistic type theory with a uniform primitive identity type former $\mathrm{I}$ for all types. The rules for $\mathrm{I}$ express that the identity relation is inductively generated by the proof of reflexivity, a canonicial constant called $\mathrm{r}$. (Note that $\mathrm{r}$ was coded by the number 0 in the introductory presentation of proof-objects in 2.3). The elimination rule for the identity type is a generalization of identity elimination in predicate logic and introduces an elimination constant $\mathrm{J}$. We here show the formulation due to Paulin-Mohring (1993)[^paulin-mohring-1993] rather than the original formulation of Martin-Löf (1975)[^martin-löf-1975]. The inference rules are the following.
 
-$\I$-formation. $$\frac{\Gamma \vdash A \hspace{1em} \Gamma \vdash a {:} A \hspace{1em} \Gamma \vdash a' {:} A} {\Gamma \vdash \I(A,a,a')}$$
+$\mathrm{I}$-formation. $$\frac{\Gamma \vdash A \hspace{1em} \Gamma \vdash a {:} A \hspace{1em} \Gamma \vdash a' {:} A} {\Gamma \vdash \mathrm{I}(A,a,a')}$$
 
-$\I$-introduction. $$\frac{\Gamma \vdash A \hspace{1em} \Gamma \vdash a {:} A} {\Gamma \vdash \r {:} \I(A,a,a)}$$
+$\mathrm{I}$-introduction. $$\frac{\Gamma \vdash A \hspace{1em} \Gamma \vdash a {:} A} {\Gamma \vdash \mathrm{r} {:} \mathrm{I}(A,a,a)}$$
 
-$\I$-elimination.
+$\mathrm{I}$-elimination.
 
-$$\frac{ \Gamma, x {:} A, y {:} \I(A,a,x) \vdash C \hspace{1em} \Gamma \vdash b {:} A \hspace{1em} \Gamma \vdash c {:} \I(A,a,b) \hspace{1em} \Gamma \vdash d {:} C[x := a, y := r]} { \Gamma \vdash \J(c,d) {:} C[x := b, y:= c]}$$
+$$\frac{ \Gamma, x {:} A, y {:} \mathrm{I}(A,a,x) \vdash C \hspace{1em} \Gamma \vdash b {:} A \hspace{1em} \Gamma \vdash c {:} \mathrm{I}(A,a,b) \hspace{1em} \Gamma \vdash d {:} C[x := a, y := r]} { \Gamma \vdash \mathrm{J}(c,d) {:} C[x := b, y:= c]}$$
 
-$\I$-equality (under appropriate assumptions).
+$\mathrm{I}$-equality (under appropriate assumptions).
 
-$$\begin{align*} \J(r,d) &= d \end{align*}$$
+$$\begin{align*} \mathrm{J}(r,d) &= d \end{align*}$$
 
-Note that if $C$ only depends on $x : A$ and not on the proof $y : \I(A,a,x)$ (and we also suppress proof objects) in the rule of $\I$-elimination we recover the rule of identity elimination in predicate logic.
+Note that if $C$ only depends on $x : A$ and not on the proof $y : \mathrm{I}(A,a,x)$ (and we also suppress proof objects) in the rule of $\mathrm{I}$-elimination we recover the rule of identity elimination in predicate logic.
 
-By constructing a model of type theory where types are interpreted as *groupoids* (categories where all arrows are isomorphisms) Hofmann and Streicher (1998) showed that it cannot be proved in intuitionistic type theory that all proofs of $I(A,a,b)$ are identical. This may seem as an incompleteness of the theory and Streicher suggested a new axiom $\K$ from which it follows that all proofs of $\I(A,a,b)$ are identical to $\r$.
+By constructing a model of type theory where types are interpreted as *groupoids* (categories where all arrows are isomorphisms) Hofmann and Streicher (1998) showed that it cannot be proved in intuitionistic type theory that all proofs of $I(A,a,b)$ are identical. This may seem as an incompleteness of the theory and Streicher suggested a new axiom $\mathrm{K}$ from which it follows that all proofs of $\mathrm{I}(A,a,b)$ are identical to $\mathrm{r}$.
 
-The $\I$-type is often called the *intensional identity type*, since it does not satisfy the principle of function extensionality. Intuitionistic type theory with the intensional identity type is also often called *intensional intuitionistic type theory* to distinguish it from *extensional intuitionistic type theory* which will be presented in section 7.1.
+The $\mathrm{I}$-type is often called the *intensional identity type*, since it does not satisfy the principle of function extensionality. Intuitionistic type theory with the intensional identity type is also often called *intensional intuitionistic type theory* to distinguish it from *extensional intuitionistic type theory* which will be presented in section 7.1.
 
 ### 4.3 Well-Founded Trees
 
-A type of well-founded trees of the form $\W x {:} A. B$ was introduced in Martin-Löf 1982 (and in a more restricted form by Scott 1970)[^scott-1970]. Elements of $\W x {:} A. B$ are trees of varying and arbitrary branching: varying, because the branching type $B$ is indexed by $x {:} A$ and arbitrary because $B$ can be arbitrary. The type is given by a *generalized inductive definition* since the well-founded trees may be infinitely branching. We can think of $\W x{:}A. B$ as the free term algebra, where each $a {:} A$ represents a term constructor $\sup\,a$ with (possibly infinite) arity $B[x := a]$.
+A type of well-founded trees of the form $\mathrm{W} x {:} A. B$ was introduced in Martin-Löf 1982 (and in a more restricted form by Scott 1970)[^scott-1970]. Elements of $\mathrm{W} x {:} A. B$ are trees of varying and arbitrary branching: varying, because the branching type $B$ is indexed by $x {:} A$ and arbitrary because $B$ can be arbitrary. The type is given by a *generalized inductive definition* since the well-founded trees may be infinitely branching. We can think of $\mathrm{W} x{:}A. B$ as the free term algebra, where each $a {:} A$ represents a term constructor $\sup\,a$ with (possibly infinite) arity $B[x := a]$.
 
-$\W$-formation. $$\frac{\Gamma \vdash A\hspace{2em} \Gamma, x {:} A \vdash B} {\Gamma \vdash \W x {:} A. B}$$
+$\mathrm{W}$-formation. $$\frac{\Gamma \vdash A\hspace{2em} \Gamma, x {:} A \vdash B} {\Gamma \vdash \mathrm{W} x {:} A. B}$$
 
-$\W$-introduction. $$\frac{\Gamma \vdash a {:} A \hspace{2em} \Gamma, y {:} B[x:=a] \vdash b : Wx{:}A. B} {\Gamma \vdash \sup(a, y.b) : \W x {:} A. B}$$
+$\mathrm{W}$-introduction. $$\frac{\Gamma \vdash a {:} A \hspace{2em} \Gamma, y {:} B[x:=a] \vdash b : Wx{:}A. B} {\Gamma \vdash \sup(a, y.b) : \mathrm{W} x {:} A. B}$$
 
-We omit the rules of $\W$-elimination and $\W$-equality.
+We omit the rules of $\mathrm{W}$-elimination and $\mathrm{W}$-equality.
 
 Adding well-founded trees to intuitionistic type theory increases its proof-theoretic strength significantly (Setzer (1998)[^setzer-1998]).
 
@@ -390,11 +390,11 @@ Adding well-founded trees to intuitionistic type theory increases its proof-theo
 
 An important application of well-founded trees is Aczel’s (1978)[^aczel-1978] construction of a type-theoretic model of Constructive Zermelo Fraenkel Set Theory. To this end he defines the type of iterative sets as
 
-$$\V = \W x {:} \U. x.$$
+$$\mathrm{V} = \mathrm{W} x {:} \mathrm{U}. x.$$
 
-Let $A {:} \U$ be a small type, and $x {:} A\vdash M$ be an indexed family of iterative sets. Then $\sup(A,x.M)$, or with a more suggestive notation $\{ M\mid x {:} A\}$, is an iterative set. To paraphrase: an iterative set is a family of iterative sets indexed by a small type.
+Let $A {:} \mathrm{U}$ be a small type, and $x {:} A\vdash M$ be an indexed family of iterative sets. Then $\sup(A,x.M)$, or with a more suggestive notation $\{ M\mid x {:} A\}$, is an iterative set. To paraphrase: an iterative set is a family of iterative sets indexed by a small type.
 
-Note that an iterative set is a data-structure in the sense of functional programming: a possibly infinitely branching well-founded tree. Different trees may represent the same set. We therefore need to define a notion of extensional equality between iterative sets which disregards repetition and order of elements. This definition is formally similar to the definition of bisimulation of processes in process algebra. The type $\V$ up to extensional equality can be viewed as a constructive type-theoretic model of the cumulative hierarchy, see the entry on [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) for further information about CZF.
+Note that an iterative set is a data-structure in the sense of functional programming: a possibly infinitely branching well-founded tree. Different trees may represent the same set. We therefore need to define a notion of extensional equality between iterative sets which disregards repetition and order of elements. This definition is formally similar to the definition of bisimulation of processes in process algebra. The type $\mathrm{V}$ up to extensional equality can be viewed as a constructive type-theoretic model of the cumulative hierarchy, see the entry on [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) for further information about CZF.
 
 ### 4.5 Inductive Definitions
 
@@ -406,15 +406,15 @@ We have already seen the type of natural numbers and the type of well-founded tr
 
 The type formers $0, 1, +, \times, \rightarrow, \Sigma,$ and *Π* which interpret the logical constants for intuitionistic predicate logic are examples of degenerate inductive definitions. Even the identity type (in intensional intuitionistic type theory) is inductively generated; it is the type of proofs generated by the reflexivity axiom. Its elimination rule expresses proof by pattern matching on the proof of reflexivity.
 
-The common structure of the rules of the type formers can be captured by a general schema for inductive definitions (Dybjer 1991)[^dybjer-1991]. This general schema has many useful instances, for example, the type $\List(A)$ of lists with elements of type $A$ has the following introduction rules:
+The common structure of the rules of the type formers can be captured by a general schema for inductive definitions (Dybjer 1991)[^dybjer-1991]. This general schema has many useful instances, for example, the type $\textrm{List}(A)$ of lists with elements of type $A$ has the following introduction rules:
 
-$$\Gamma \vdash \nil {:} \List(A) \hspace{3em} \frac{\Gamma \vdash a {:} A\hspace{2em}\Gamma \vdash as {:} \List(A)} {\Gamma \vdash \cons(a,as) {:} \List(A)}$$
+$$\Gamma \vdash \textrm{nil} {:} \textrm{List}(A) \hspace{3em} \frac{\Gamma \vdash a {:} A\hspace{2em}\Gamma \vdash as {:} \textrm{List}(A)} {\Gamma \vdash \textrm{cons}(a,as) {:} \textrm{List}(A)}$$
 
 Other useful instances are types of binary trees and other trees such as the infinitely branching trees of the Brouwer ordinals of the second and higher number classes.
 
 The general schema does not only cover inductively defined types, but also inductively defined families of types, such as the identity relation. The above mentioned type $A^n$ of $n$-tuples of type $A$ was defined above by primitive recursion on $n$. It can also be defined as an inductive family with the following introduction rules
 
-$$\Gamma \vdash \nil {:} A^0 \hspace{3em} \frac{\Gamma \vdash a {:} A\hspace{2em}\Gamma \vdash as {:} A^n} {\Gamma \vdash \cons(a,as) {:} A^{\s(n)}}$$
+$$\Gamma \vdash \textrm{nil} {:} A^0 \hspace{3em} \frac{\Gamma \vdash a {:} A\hspace{2em}\Gamma \vdash as {:} A^n} {\Gamma \vdash \textrm{cons}(a,as) {:} A^{\mathrm{s}(n)}}$$
 
 The schema for inductive types and families is a type-theoretic generalization of a schema for iterated inductive definitions in predicate logic (formulated in natural deduction) presented by Martin-Löf (1971b)[^martin-löf-1971b]. This paper immediately preceded Martin-Löf’s first version of intuitionistic type theory. It is both conceptually and technically a forerunner to the development of the theory.
 
@@ -424,25 +424,25 @@ It is an essential feature of proof assistants such as Agda and Coq that it enab
 
 We already mentioned that there are two main definition principles in intuitionistic type theory: the inductive definition of types (sets) and the (primitive, structural) definition of functions by recursion on the way the elements of such types are inductively generated. Usually, the inductive definition of a set comes first: the formation and introduction rules make no reference to the elimination rule. However, there are definitions in intuitionistic type theory for which this is not the case and we simultaneously inductively generate a type and a function from that type defined by structural recursion. Such definitions are simultaneously *inductive-recursive*.
 
-The first example of such an inductive-recursive definition is an alternative formulation *à la Tarski* of the universe of small types. Above we presented the universe formulated *à la Russell*, where there is no notational distinction between the element $A {:} \U$ and the corresponding type $A$. For a universe *à la* Tarski there is such a distinction, for example, between the element $\hat{\N} {:} \U$ and the corresponding type $\N$. The element $\hat{\N}$ is called the *code* for $\N$.
+The first example of such an inductive-recursive definition is an alternative formulation *à la Tarski* of the universe of small types. Above we presented the universe formulated *à la Russell*, where there is no notational distinction between the element $A {:} \mathrm{U}$ and the corresponding type $A$. For a universe *à la* Tarski there is such a distinction, for example, between the element $\hat{\mathrm{N}} {:} \mathrm{U}$ and the corresponding type $\mathrm{N}$. The element $\hat{\mathrm{N}}$ is called the *code* for $\mathrm{N}$.
 
 The elimination rule for the universe *à la* Tarski is:
 
-$$\frac{\Gamma \vdash a {:} \U} {\Gamma \vdash \T(a)}$$
+$$\frac{\Gamma \vdash a {:} \mathrm{U}} {\Gamma \vdash \mathrm{T}(a)}$$
 
-This expresses that there is a function $\T$ which maps a code $a$ to its corresponding type $T(a)$. The equality rules define this correspondence. For example,
+This expresses that there is a function $\mathrm{T}$ which maps a code $a$ to its corresponding type $T(a)$. The equality rules define this correspondence. For example,
 
-$$\T(\hat{\N}) = \N.$$
+$$\mathrm{T}(\hat{\mathrm{N}}) = \mathrm{N}.$$
 
-We see that $\U$ is inductively generated with one introduction rule for each small type former, and $\T$ is defined by recursion on these small type formers. The simultaneous inductive-recursive nature of this definition becomes apparent in the rules for *Π* for example. The introduction rule is
+We see that $\mathrm{U}$ is inductively generated with one introduction rule for each small type former, and $\mathrm{T}$ is defined by recursion on these small type formers. The simultaneous inductive-recursive nature of this definition becomes apparent in the rules for *Π* for example. The introduction rule is
 
-$$\frac{\Gamma \vdash a {:} \U\hspace{2em} \Gamma, x {:} \T(a) \vdash b {:} \U} {\Gamma \vdash \hat{\Pi} x {:} a. b {:} \U}$$
+$$\frac{\Gamma \vdash a {:} \mathrm{U}\hspace{2em} \Gamma, x {:} \mathrm{T}(a) \vdash b {:} \mathrm{U}} {\Gamma \vdash \hat{\Pi} x {:} a. b {:} \mathrm{U}}$$
 
 and the corresponding equality rule is
 
-$$\T(\hat{\Pi}x {:} a. b) = \Pi x {:} \T(a). \T(b)$$
+$$\mathrm{T}(\hat{\Pi}x {:} a. b) = \Pi x {:} \mathrm{T}(a). \mathrm{T}(b)$$
 
-Note that the introduction rule for $\U$ refers to $\T$, and hence that $\U$ and $\T$ must be defined simultaneously.
+Note that the introduction rule for $\mathrm{U}$ refers to $\mathrm{T}$, and hence that $\mathrm{U}$ and $\mathrm{T}$ must be defined simultaneously.
 
 There are a number of other universe constructions which are defined inductive-recursively: universe hierarchies, superuniverses (Palmgren 1998; Rathjen, Griffor, and Palmgren 1998)[^palmgren-1998][^rathjen-1998], and Mahlo universes (Setzer 2000)[^setzer-2000]. These universes are analogues of certain large cardinals in set theory: inaccessible, hyperinaccessible, and Mahlo cardinals.
 
@@ -452,13 +452,13 @@ A large class of inductive-recursive definitions, including the above, can be ca
 
 ## 5. Meaning Explanations
 
-The consistency of intuitionistic type theory relative to set theory can be proved by model constructions. Perhaps the simplest method is an interpretation whereby each type-theoretic concept is given its corresponding set-theoretic meaning, as outlined in section 2.3. For example the type of functions $A \rightarrow B$ is interpreted as the set of all functions in the set-theoretic sense between the set denoted by $A$ and the set denoted by $B$. To interpret $\U$ we need a set-theoretic universe which is closed under all (set-theoretic analogues of) the type constructors. Such a universe can be proved to exist if we assume the existence of an inaccessible cardinal *κ* and interpret $\U$ by $V_\kappa$ in the cumulative hierarchy.
+The consistency of intuitionistic type theory relative to set theory can be proved by model constructions. Perhaps the simplest method is an interpretation whereby each type-theoretic concept is given its corresponding set-theoretic meaning, as outlined in section 2.3. For example the type of functions $A \rightarrow B$ is interpreted as the set of all functions in the set-theoretic sense between the set denoted by $A$ and the set denoted by $B$. To interpret $\mathrm{U}$ we need a set-theoretic universe which is closed under all (set-theoretic analogues of) the type constructors. Such a universe can be proved to exist if we assume the existence of an inaccessible cardinal *κ* and interpret $\mathrm{U}$ by $V_\kappa$ in the cumulative hierarchy.
 
 Alternatives are realizability models, and for intensional type theory, a model of terms in normal forms. The latter can also be used for proving decidability of the judgments of the theory.
 
 Mathematical models only prove consistency relative to classical set theory (or whatever other meta-theory we are using). Is it possible to be convinced about the consistency of the theory in a more direct way, so called *simple minded consistency* (Martin-Löf 1984)[^martin-löf-1984]? In fact, is there a way to explain what it *means* for a judgment to be correct in a direct *pre-mathematical* way? And given that we know what the judgments mean can we then be convinced that the inference rules of the theory are valid? An answer to this problem was proposed by Martin-Löf in 1979 in the paper “Constructive Mathematics and Computer Programming” (Martin-Löf 1982)[^martin-löf-1982] and elaborated later on in numerous lectures and notes, see for example, Martin-Löf (1984, 1987)[^martin-löf-1984][^martin-löf-1987]. These meaning explanations for intuitionistic type theory are also referred to as the *direct semantics*, *intuitive semantics*, *informal semantics*, *standard semantics*, or the *syntactico-semantical* approach to meaning theory.
 
-This meaning theory follows the Wittgensteinian meaning-as-use tradition. The meaning is based on rules for building objects (introduction rules) of types and computation rules (elimination rules) for computing with these objects. A difference from much of the Wittgensteinian tradition is that also higher order types like $\N \rightarrow \N$ are given meaning using rules.
+This meaning theory follows the Wittgensteinian meaning-as-use tradition. The meaning is based on rules for building objects (introduction rules) of types and computation rules (elimination rules) for computing with these objects. A difference from much of the Wittgensteinian tradition is that also higher order types like $\mathrm{N} \rightarrow \mathrm{N}$ are given meaning using rules.
 
 To explain the meaning of a judgment we must first know how the terms in the judgment are computed to canonical form. Then the formation rules explain how correct canonical types are built and the introduction rules explain how correct canonical objects of such canonical types are built. We quote (Martin-Löf 1982)[^martin-löf-1982]:
 
@@ -472,19 +472,19 @@ In spite of the *pre-mathematical* nature of this meaning theory, its technical 
 
 The meaning of a judgment is explained in terms of the computation of the types and terms in the judgment. These computations stop when a canonical form is reached. By canonical form we mean a term where the outermost form is a constructor (introduction form). These are the canonical forms used in lazy functional programming (for example in the Haskell language).
 
-For the purpose of illustration we consider meaning explanations only for three type formers: $\N, \Pi x {:} A.B$, and $\U$. The context free grammar for the terms of this fragment of Intuitionistic Type Theory is as follows:
+For the purpose of illustration we consider meaning explanations only for three type formers: $\mathrm{N}, \Pi x {:} A.B$, and $\mathrm{U}$. The context free grammar for the terms of this fragment of Intuitionistic Type Theory is as follows:
 
-$$ a :: = 0 \mid \s(a) \mid \lambda x.a \mid \N \mid \Pi x{:}a.a \mid \U \mid \R(a,a,xx.a) \mid a\,a . $$
+$$ a :: = 0 \mid \mathrm{s}(a) \mid \lambda x.a \mid \mathrm{N} \mid \Pi x{:}a.a \mid \mathrm{U} \mid \mathrm{R}(a,a,xx.a) \mid a\,a . $$
 
 The canonical terms are generated by the following grammar:
 
-$$v :: = 0 \mid \s(a) \mid \lambda x.a \mid \N \mid \Pi x{:}a.a \mid \U ,$$
+$$v :: = 0 \mid \mathrm{s}(a) \mid \lambda x.a \mid \mathrm{N} \mid \Pi x{:}a.a \mid \mathrm{U} ,$$
 
-where $a$ ranges over arbitrary, not necessarily canonical, terms. Note that $\s(a)$ is canonical even if $a$ is not.
+where $a$ ranges over arbitrary, not necessarily canonical, terms. Note that $\mathrm{s}(a)$ is canonical even if $a$ is not.
 
 To explain how terms are computed to canonical form, we introduce the relation $a \Rightarrow v$ between *closed* terms $a$ and canonical forms (values) $v$ given by the following computation rules:
 
-$$ \frac{c \Rightarrow 0\hspace{1em}d \Rightarrow v}{\R(c,d,xy.e)\Rightarrow v} \hspace{2em} \frac{c \Rightarrow \s(a)\hspace{1em}e[x := d,y := \R(a,d,xy.e)]\Rightarrow v}{\R(c,d,xy.e)\Rightarrow v} $$ $$ \frac{f\Rightarrow \lambda x.b\hspace{1em}b[x := a]\Rightarrow v}{f\,a \Rightarrow v} $$
+$$ \frac{c \Rightarrow 0\hspace{1em}d \Rightarrow v}{\mathrm{R}(c,d,xy.e)\Rightarrow v} \hspace{2em} \frac{c \Rightarrow \mathrm{s}(a)\hspace{1em}e[x := d,y := \mathrm{R}(a,d,xy.e)]\Rightarrow v}{\mathrm{R}(c,d,xy.e)\Rightarrow v} $$ $$ \frac{f\Rightarrow \lambda x.b\hspace{1em}b[x := a]\Rightarrow v}{f\,a \Rightarrow v} $$
 
 in addition to the rule
 
@@ -498,25 +498,25 @@ A categorical judgment is a judgment where the context is empty and there are no
 
 The meaning of the categorical judgment $\vdash A$ is that $A$ has a canonical type as value. In our fragment this means that either of the following holds:
 
-* $A \Rightarrow \N$,
-* $A \Rightarrow \U$,
+* $A \Rightarrow \mathrm{N}$,
+* $A \Rightarrow \mathrm{U}$,
 * $A \Rightarrow \Pi x {:} B. C$ and furthermore that $\vdash B$ and $x {:} B \vdash C$.
 
 The meaning of the categorical judgment $\vdash a {:} A$ is that $a$ has a canonical term of the canonical type of $A$ as value. In our fragment this means that either of the following holds:
 
-* $A \Rightarrow \N$ and either $a \Rightarrow 0$ or $a \Rightarrow \s(b)$ and $\vdash b {:} \N$,
-* $A \Rightarrow \U$ and either $a \Rightarrow \N$ or $a \Rightarrow \Pi x {:} b. c$ where furthermore $\vdash b {:} \U$ and $x {:} b \vdash c {:} \U$,
+* $A \Rightarrow \mathrm{N}$ and either $a \Rightarrow 0$ or $a \Rightarrow \mathrm{s}(b)$ and $\vdash b {:} \mathrm{N}$,
+* $A \Rightarrow \mathrm{U}$ and either $a \Rightarrow \mathrm{N}$ or $a \Rightarrow \Pi x {:} b. c$ where furthermore $\vdash b {:} \mathrm{U}$ and $x {:} b \vdash c {:} \mathrm{U}$,
 * $A \Rightarrow \Pi x {:} B. C$ and $a \Rightarrow \lambda x.c$ and $x {:} B \vdash c {:} C$.
 
 The meaning of the categorical judgment $\vdash A = A'$ is that $A$ and $A'$ have the same canonical types as values. In our fragment this means that either of the following holds:
 
-* $A \Rightarrow \N$ and $A' \Rightarrow \N$,
-* $A \Rightarrow \U$ and $A' \Rightarrow \U$,
+* $A \Rightarrow \mathrm{N}$ and $A' \Rightarrow \mathrm{N}$,
+* $A \Rightarrow \mathrm{U}$ and $A' \Rightarrow \mathrm{U}$,
 * $A \Rightarrow \Pi x {:} B. C$ and $A' \Rightarrow \Pi x {:} B'. C'$ and furthermore that $\vdash B = B'$ and $x {:} B \vdash C = C'$.
 
 The meaning of the categorical judgment $\vdash a = a' {:} A$ is explained in a similar way.
 
-It is a tacit assumption of the meaning explanations that the repeated computations of canonical forms is well-founded. For example, a natural number is the result of finitely many computations of the successor function $\s$ ended by $0$. A computation which results in infinitely many computations of $\s$ is not a natural number in intuitionistic type theory. (However, there are extensions of type theory, for example, partial type theory, and non-standard type theory, where such infinite computations can occur, see section 7.3. To justify the rules of such theories the present meaning explanations do not suffice.)
+It is a tacit assumption of the meaning explanations that the repeated computations of canonical forms is well-founded. For example, a natural number is the result of finitely many computations of the successor function $\mathrm{s}$ ended by $0$. A computation which results in infinitely many computations of $\mathrm{s}$ is not a natural number in intuitionistic type theory. (However, there are extensions of type theory, for example, partial type theory, and non-standard type theory, where such infinite computations can occur, see section 7.3. To justify the rules of such theories the present meaning explanations do not suffice.)
 
 ### 5.3 The Meaning of Hypothetical Judgments
 
@@ -584,17 +584,17 @@ As explained in the entry on [*constructive mathematics*](../m/mathematics-const
 
 **6.5.2 Groupoid model**
 
-A groupoid is a category where all arrows are isomorphisms. Setoids correspond to groupoids with at most one arrow between any two objects: the elements of the underlying type of the setoid correspond to the objects of the groupoid and the equivalence relation is isomorphism of objects. Groupoids form a model of intuitionistic type theory with a universe $\U$ (Hofmann and Streicher 1998)[^hofmann-1998], where elements of $\I(\U,A,B)$are isomorphisms between A and B. Since there may be several such isomorphism, Hofmann and Streicher’s model refutes the uniqueness of identity proofs rule of extensional type theory. Hofmann and Streicher also showed that the groupoid model justifies the prinicple of universe extensionality, stating that the substitution map associated with the $J$-operator
+A groupoid is a category where all arrows are isomorphisms. Setoids correspond to groupoids with at most one arrow between any two objects: the elements of the underlying type of the setoid correspond to the objects of the groupoid and the equivalence relation is isomorphism of objects. Groupoids form a model of intuitionistic type theory with a universe $\mathrm{U}$ (Hofmann and Streicher 1998)[^hofmann-1998], where elements of $\mathrm{I}(\mathrm{U},A,B)$are isomorphisms between A and B. Since there may be several such isomorphism, Hofmann and Streicher’s model refutes the uniqueness of identity proofs rule of extensional type theory. Hofmann and Streicher also showed that the groupoid model justifies the prinicple of universe extensionality, stating that the substitution map associated with the $J$-operator
 
-$$ \I(\U,A,B) \to A \cong B $$
+$$ \mathrm{I}(\mathrm{U},A,B) \to A \cong B $$
 
 has an inverse. This is a first step towards Voevodsky’s univalence axiom. The groupoid model also provides a first connection with homotopy theory. Objects correspond to points of a topological space and arrows correspond to paths between points. There may be several paths between two points, but paths are identified up to homotopy, that is, up to continuous tranformation of paths.
 
 **6.5.3 Infinity groupoid models**
 
-The identity type former $\I(A,a,b)$can be iterated. We can thus consider the type $\I(\I(A,a,b),p,q)$of identities between identity proofs $p, q : \I(A,a,b)$    , etc. This suggests a correspondence with higher categories and higher groupoids where one considers 2-cells (arrows between arrows), 3-cells (arrows between 2-cells), etc. Similarly, in homotopy theory one considers higher homotopies, such as homotopies between homotopies, etc. An infinity groupoid has $n$-cells for all $n$. Precise connections between identity types and infinity groupoids were discovered by (Awodey and Warren 2009)[^awodey-2009], (Lumsdaine 2010)[^lumsdaine-2010], and (van den Berg and Garner 2011)[^berg-2011]. Voevodsky realized that the whole of intensional intuitionistic type theory could be modelled by Kan simplical sets, a presentation of infinity groupoids studied in classical homotopy theory. This model satisfies the *univalence axiom* that states that the substitution map associated with the $J$-operator
+The identity type former $\mathrm{I}(A,a,b)$can be iterated. We can thus consider the type $\mathrm{I}(\mathrm{I}(A,a,b),p,q)$of identities between identity proofs $p, q : \mathrm{I}(A,a,b)$    , etc. This suggests a correspondence with higher categories and higher groupoids where one considers 2-cells (arrows between arrows), 3-cells (arrows between 2-cells), etc. Similarly, in homotopy theory one considers higher homotopies, such as homotopies between homotopies, etc. An infinity groupoid has $n$-cells for all $n$. Precise connections between identity types and infinity groupoids were discovered by (Awodey and Warren 2009)[^awodey-2009], (Lumsdaine 2010)[^lumsdaine-2010], and (van den Berg and Garner 2011)[^berg-2011]. Voevodsky realized that the whole of intensional intuitionistic type theory could be modelled by Kan simplical sets, a presentation of infinity groupoids studied in classical homotopy theory. This model satisfies the *univalence axiom* that states that the substitution map associated with the $J$-operator
 
-$$\I(\U,A,B) \to A \simeq B$$
+$$\mathrm{I}(\mathrm{U},A,B) \to A \simeq B$$
 
 is an equivalence. Equivalence ($\simeq$) here refers to a general notion of equivalence of higher dimensional objects, as in the sequence *equal elements, isomorphic sets, equivalent groupoids, biequivalent bigroupoids*, etc. The univalence axiom expresses that “everything is preserved by equivalence”, thereby realizing the informal categorical slogan that all categorical constructions are preserved by isomorphism, and its generalization, that all constructions of categories are preserved by equivalence of categories, etc.
 
@@ -604,51 +604,51 @@ The axiom of univalence was originally justified by Voevodsky’s simplical set 
 
 ### 7.1 Extensional Type Theory
 
-In extensional intuitionistic type theory (Martin-Löf 1982)[^martin-löf-1982] the rules of $\I$-elimination and $\I$-equality for the general identity type are replaced by the following two rules:
+In extensional intuitionistic type theory (Martin-Löf 1982)[^martin-löf-1982] the rules of $\mathrm{I}$-elimination and $\mathrm{I}$-equality for the general identity type are replaced by the following two rules:
 
-$$\frac{\Gamma\vdash c {:} \I(A,a,a')} {\Gamma \vdash a=a' {:} A} \hspace{3em} \frac{\Gamma\vdash c{:}\I(A,a,a')} {\Gamma\vdash c = \r {:} \I(A,a,a')}$$
+$$\frac{\Gamma\vdash c {:} \mathrm{I}(A,a,a')} {\Gamma \vdash a=a' {:} A} \hspace{3em} \frac{\Gamma\vdash c{:}\mathrm{I}(A,a,a')} {\Gamma\vdash c = \mathrm{r} {:} \mathrm{I}(A,a,a')}$$
 
 The first causes the distinction between propositional and judgmental equality to disappear. The second forces identity proofs to be unique. Unlike the rules for the intensional identity type former, the rules for extensional identity types do not fit into the schema for inductively defined types mentioned above.
 
 These rules are however justified by the meaning explanations in Martin-Löf (1982)[^martin-löf-1982]. This is because the categorical judgment
 
-$$\vdash c {:} \I(A,a,a')$$
+$$\vdash c {:} \mathrm{I}(A,a,a')$$
 
-is valid iff $c \Rightarrow \r$ and the judgment $\vdash a = a' {:} A$ is valid.
+is valid iff $c \Rightarrow \mathrm{r}$ and the judgment $\vdash a = a' {:} A$ is valid.
 
 However, these rules make it possible to define terms without normal forms. Since the type-checking algorithm relies on the computation of normal forms of types, it no longer works for extensional type theory, see (Castellan, Clairambault, and Dybjer 2015)[^castellan-2015].
 
 On the other hand, certain constructions which are not available in intensional type theory are possible in extensional type theory. For example, function extensionality
 
-$$(\Pi x {:} A. \I(B,f\,x,f'\,x)) \rightarrow \I(\Pi x{:}A.B,f,f')$$
+$$(\Pi x {:} A. \mathrm{I}(B,f\,x,f'\,x)) \rightarrow \mathrm{I}(\Pi x{:}A.B,f,f')$$
 
 is a theorem.
 
-Another example is that $\W$-types can be used for encoding other inductively defined types in Extensional Type Theory. For example, the Brouwer ordinals of the second and higher number classes can be defined as special instances of the $\W$-type (Martin-Löf 1984)[^martin-löf-1984]. More generally, it can be shown that all inductively defined types which are given by a *strictly positive type operator* can be represented as instances of well-founded trees (Dybjer 1997)[^dybjer-1997].
+Another example is that $\mathrm{W}$-types can be used for encoding other inductively defined types in Extensional Type Theory. For example, the Brouwer ordinals of the second and higher number classes can be defined as special instances of the $\mathrm{W}$-type (Martin-Löf 1984)[^martin-löf-1984]. More generally, it can be shown that all inductively defined types which are given by a *strictly positive type operator* can be represented as instances of well-founded trees (Dybjer 1997)[^dybjer-1997].
 
 ### 7.2 Univalent Foundations and Homotopy Type Theory
 
-Univalent foundations refer to Voevodsky’s programme for a new foundation of mathematics based on intuitionistic type theory with the univalence axiom as explained in section 6.5.3 about infinity groupoids. Voevodsky introduced the notion of h-level of a type. One defines an h-proposition as a type where all elements (proofs) are identified. Furthermore, one defines an h-set as a type A where the identity type $\I(A,a,b)$ is a proposition. An h-set is said to have h-level 0, and in general one defines a type A to have h-level $n+1$ provided $\I(A,a,b)$ has h-level $n$. Although univalent foundations concern preservation of mathematical structure in general, applications within homotopy theory are particularly actively investigated. Intensional type theory extended with the univalence axiom and so called higher inductive types is therefore also called “homotopy type theory”. We refer to the entry on [type theory](../t/type-theory.md) and the book on Homotopy type theory (The Univalent Foundations Program, 2013*)[^univalent-2013]* for details.
+Univalent foundations refer to Voevodsky’s programme for a new foundation of mathematics based on intuitionistic type theory with the univalence axiom as explained in section 6.5.3 about infinity groupoids. Voevodsky introduced the notion of h-level of a type. One defines an h-proposition as a type where all elements (proofs) are identified. Furthermore, one defines an h-set as a type A where the identity type $\mathrm{I}(A,a,b)$ is a proposition. An h-set is said to have h-level 0, and in general one defines a type A to have h-level $n+1$ provided $\mathrm{I}(A,a,b)$ has h-level $n$. Although univalent foundations concern preservation of mathematical structure in general, applications within homotopy theory are particularly actively investigated. Intensional type theory extended with the univalence axiom and so called higher inductive types is therefore also called “homotopy type theory”. We refer to the entry on [type theory](../t/type-theory.md) and the book on Homotopy type theory (The Univalent Foundations Program, 2013*)[^univalent-2013]* for details.
 
 ### 7.3 Partial and Non-Standard Type Theory
 
-Intuitionistic type theory is not intended to model Brouwer’s notion of *free choice sequence*, although lawlike choice sequences can be modelled as functions from $\N$. However, there are extensions of the theory which incorporate such choice sequences: namely *partial type theory* and *non-standard type theory* (Martin-Löf 1990)[^martin-löf-1990]. The types in partial type theory can be interpreted as Scott domains (Martin-Löf 1986, Palmgren and Stoltenberg-Hansen 1990, Palmgren 1991)[^martin-löf-1986][^martin-löf-1990][^palmgren-1991][^palmgren-1990]. In this way a type $\N$ which contains an infinite number $\infty$ can be interpreted. However, in partial type theory all types are inhabited by a least element $\bot$, and thus the propositions as types principle is not maintained. Non-standard type theory incorporates non-standard elements, such as an infinite number $\infty {:} \N$ without inhabiting all types.
+Intuitionistic type theory is not intended to model Brouwer’s notion of *free choice sequence*, although lawlike choice sequences can be modelled as functions from $\mathrm{N}$. However, there are extensions of the theory which incorporate such choice sequences: namely *partial type theory* and *non-standard type theory* (Martin-Löf 1990)[^martin-löf-1990]. The types in partial type theory can be interpreted as Scott domains (Martin-Löf 1986, Palmgren and Stoltenberg-Hansen 1990, Palmgren 1991)[^martin-löf-1986][^martin-löf-1990][^palmgren-1991][^palmgren-1990]. In this way a type $\mathrm{N}$ which contains an infinite number $\infty$ can be interpreted. However, in partial type theory all types are inhabited by a least element $\bot$, and thus the propositions as types principle is not maintained. Non-standard type theory incorporates non-standard elements, such as an infinite number $\infty {:} \mathrm{N}$ without inhabiting all types.
 
 ### 7.4 Impredicative Type Theory
 
-The inconsistent version of intuitionistic type theory of Martin-Löf (1971a)[^martin-löf-1971a] was based on the strongly impredicative axiom that there is a type of all types. However, (Coquand and Huet 1988)[^coquand-1988] showed with their calculus of constructions, that there is a powerful impredicative but consistent version of type theory. In this theory the universe $\U$ (usually called ${\bf Prop}$ in this theory) is closed under the following formation rule for cartesian product of families of types:
+The inconsistent version of intuitionistic type theory of Martin-Löf (1971a)[^martin-löf-1971a] was based on the strongly impredicative axiom that there is a type of all types. However, (Coquand and Huet 1988)[^coquand-1988] showed with their calculus of constructions, that there is a powerful impredicative but consistent version of type theory. In this theory the universe $\mathrm{U}$ (usually called ${\bf Prop}$ in this theory) is closed under the following formation rule for cartesian product of families of types:
 
-$$\frac{\Gamma \vdash A \hspace{2em} \Gamma, x {:} A \vdash B {:} \U} {\Gamma \vdash \Pi x {:} A. B {:} \U}$$
+$$\frac{\Gamma \vdash A \hspace{2em} \Gamma, x {:} A \vdash B {:} \mathrm{U}} {\Gamma \vdash \Pi x {:} A. B {:} \mathrm{U}}$$
 
-This rule is more general than the rule for constructing small cartesian products of families of small types in intuitionistic type theory, since we can now quantify over arbitrary types $A$, including $\U$, and not just small types. We say that $\U$ is impredicative since we can construct a new element of it by quantifying over all elements, even the element which is constructed.
+This rule is more general than the rule for constructing small cartesian products of families of small types in intuitionistic type theory, since we can now quantify over arbitrary types $A$, including $\mathrm{U}$, and not just small types. We say that $\mathrm{U}$ is impredicative since we can construct a new element of it by quantifying over all elements, even the element which is constructed.
 
 The motivation for this theory was that inductively defined types and families of types become definable in terms of impredicative quantification. For example, the type of natural numbers can be defined as the type of Church numerals:
 
-$$\N = \Pi X {:} \U. X \rightarrow (X \rightarrow X) \rightarrow X {:} \U$$
+$$\mathrm{N} = \Pi X {:} \mathrm{U}. X \rightarrow (X \rightarrow X) \rightarrow X {:} \mathrm{U}$$
 
 This is an impredicative definition, since it is a small type which is constructed by quantification over all small types. Similarly we can define an identity type by impredicative quantification:
 
-$$\I(A,a,a')= \Pi X {:} A \rightarrow \U. X\,a \rightarrow X\,a' {:} \U$$
+$$\mathrm{I}(A,a,a')= \Pi X {:} A \rightarrow \mathrm{U}. X\,a \rightarrow X\,a' {:} \mathrm{U}$$
 
 This is Leibniz’ definition of equality: $a$ and $a'$ are equal iff they satisfy the same properties (ranged over by $X$).
 

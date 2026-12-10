@@ -14,8 +14,8 @@ $\mu_w (C / B \cap \bigcup A) = \Sigma_{w' \in \cup A}\, \mu_{w'}(C / B) \times 
 
 The logic of extreme higher-order probabilities consists of Lewis’s $VC$ conditional logic, minus Strong Centering, and plus the following two axiom schemata, which I call Skyrms’s axioms (Koons 2000, Appendix B):
 
-$(p \Rightarrow(q \Rightarrow r)) \leftrightarrow((p \amp q) \Rightarrow r)$
+$(p \Rightarrow(q \Rightarrow r)) \leftrightarrow((p \mathbin{\&} q) \Rightarrow r)$
 
-$[(p \Rightarrow \neg(q \Rightarrow r)) \amp \neg((p \amp q) \Rightarrow \bot)] \leftrightarrow \neg((p \amp q) \Rightarrow r)$
+$[(p \Rightarrow \neg(q \Rightarrow r)) \mathbin{\&} \neg((p \mathbin{\&} q) \Rightarrow \bot)] \leftrightarrow \neg((p \mathbin{\&} q) \Rightarrow r)$
 
-In both cases, “$p$” must be a Boolean combination of $\Rightarrow$-conditionals. The variables “$q$” and “$r$” may be replaced by any two formulas. The formula $\neg((p \amp q) \Rightarrow \bot)$ expresses the joint possibility of $p$ and $q$ (in the sense that they don’t defeasibly imply a logical absurdity, $\bot)$.
+In both cases, “$p$” must be a Boolean combination of $\Rightarrow$-conditionals. The variables “$q$” and “$r$” may be replaced by any two formulas. The formula $\neg((p \mathbin{\&} q) \Rightarrow \bot)$ expresses the joint possibility of $p$ and $q$ (in the sense that they don’t defeasibly imply a logical absurdity, $\bot)$.

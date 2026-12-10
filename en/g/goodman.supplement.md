@@ -26,13 +26,13 @@ Leonard and Goodman note that identity, “=”, (and dually non-identity, “�
 
 **I.02**
 
-$x \overlaps y =_{df} \exists z\ (z \lt x \land z \lt y)$ $x$ overlaps $y$ iff there is something that is both part of $x$ and part of $y$
+$x {\mathbin{\mathbf{o}}} y =_{df} \exists z\ (z \lt x \land z \lt y)$ $x$ overlaps $y$ iff there is something that is both part of $x$ and part of $y$
 
 The following are definitions of the mereological fusion (the “sum-individual”) and nucleus (the “product-individual”). Note that both definitions employ set-theoretic terminology.
 
 **I.03**
 
-$x \fusion \alpha =_{df} \forall z\ (z \int x \equiv \forall y\ (y \in \alpha \supset z \int y))$ $x$ is the fusion of set *α* iff: anything that is discrete from $x$ is discrete from any member of set *α*, and *vice versa*
+$x {\mathbin{\mbox{Fu}}} \alpha =_{df} \forall z\ (z \int x \equiv \forall y\ (y \in \alpha \supset z \int y))$ $x$ is the fusion of set *α* iff: anything that is discrete from $x$ is discrete from any member of set *α*, and *vice versa*
 
 **I.04**
 
@@ -62,13 +62,13 @@ Note that “$V$” denotes the class of all individuals; “$\cup$” denotes t
 
 $R^\prime y =_{df} (\iota x)Rxy$
 
-So, for example, if we read “$x \fusion \alpha$” as “$x$ is the fusion of *α*”, we can understand “$\mathbin{\mbox{Fu}^\prime} \alpha$” as “the fusion of *α*”, i.e., the individual that is the fusion of all members of set *α*.
+So, for example, if we read “$x {\mathbin{\mbox{Fu}}} \alpha$” as “$x$ is the fusion of *α*”, we can understand “$\mathbin{\mbox{Fu}^\prime} \alpha$” as “the fusion of *α*”, i.e., the individual that is the fusion of all members of set *α*.
 
 With these definitions in hand, Leonard and Goodman postulate three axioms:
 
 **I.1**
 
-$ \exists x\ x \in \alpha \supset \exists y\ y \fusion \alpha$ if set *α* is not empty, then *α* has a fusion (i.e., unrestricted fusion)
+$ \exists x\ x \in \alpha \supset \exists y\ y {\mathbin{\mbox{Fu}}} \alpha$ if set *α* is not empty, then *α* has a fusion (i.e., unrestricted fusion)
 
 **I.12**
 
@@ -76,27 +76,27 @@ $x \lt y \land y \lt x \supset x = y$ if $x$ is a part of $y$ and $y$ is a part 
 
 **I.13**
 
-$x \overlaps y \equiv \neg (x \int y)$ $x$ overlaps $y$ iff $x$ is not discrete from $y$
+$x {\mathbin{\mathbf{o}}} y \equiv \neg (x \int y)$ $x$ overlaps $y$ iff $x$ is not discrete from $y$
 
 Leonard and Goodman do not give a full exploration of the system, but they state some informative theorems, including the transitivity and reflexivity of parthood, the transitivity and irreflexivity of proper-parthood, commutativity and reflexivity of overlap, the existence of the binary mereological sum, and its commutativity and associativity. They also observe that “[a]nalogues to DeMorgan's formula appear under interesting conditions” (Leonard and Goodman 1940: 50):
 
 **I.85**
 
-$(x \overlaps y \land x \ne U \land y \ne U) \supset xy = -(-x + -y)$ If $x$ and $y$ overlap, and neither is identical to the universe, then the product of $x$ and $y$ is the complement individual of the sum of the complement of $x$ and the complement of $y$ (i.e., under the given conditions, the DeMorgan equivalence holds for mereological product and sum)
+$(x {\mathbin{\mathbf{o}}} y \land x \ne U \land y \ne U) \supset xy = -(-x + -y)$ If $x$ and $y$ overlap, and neither is identical to the universe, then the product of $x$ and $y$ is the complement individual of the sum of the complement of $x$ and the complement of $y$ (i.e., under the given conditions, the DeMorgan equivalence holds for mereological product and sum)
 
 The system can be shown to be equivalent to Tarski's (1929) axiomatization of Leśniewski mereology (see Ridder 2002 for the equivalence proof). Systems of this strength are now known as *classical mereology*. The distinctive features of classical mereology are *unrestricted fusion* (there is an individual that is the fusion of any collection of individuals, no matter how heterogeneous and dispersed they are—as discussed in the main text), and that various *supplementation* principles hold (see Simons 1987; see also the discussion of supplementation in the entry on [mereology](../m/mereology.md)). Classical mereology can easily be seen to be equivalent to a complete [Boolean algebra](../b/boolalg-math.md) with the zero-element removed (Tarski 1935; Simons 1987: 25; Ridder 2002: ch. 3; Cotnoir and Varzi 2019; see the discussion of unrestricted composition in the entry on [mereology](../m/mereology.md)).
 
-The version of the Calculus of Individuals that Goodman uses in *A Study of Qualities* (SQ) is essentially the same as the one presented above: it is a minor variant of the system presented by Leonard and Goodman and equivalent to it. Like the former version, it is based on discreteness as a primitive notion and formulated using class terms. Both of these features change in the version of the calculus that Goodman presents in *The Structure of Appearance* (SA), ten years later in 1951*.* Goodman now rejects the use of class terms (see the main text, §3) and formulates a nominalistically acceptable version of the calculus. The primitive Goodman now chooses is overlap, “$\overlaps$”, instead of its discreteness. As I.13 above suggests, the relations are straightforwardly interdefinable. Indeed, Goodman defines “discrete” in SA (§II.4) in analogy to the above mentioned axiom of the previous version of the calculus:
+The version of the Calculus of Individuals that Goodman uses in *A Study of Qualities* (SQ) is essentially the same as the one presented above: it is a minor variant of the system presented by Leonard and Goodman and equivalent to it. Like the former version, it is based on discreteness as a primitive notion and formulated using class terms. Both of these features change in the version of the calculus that Goodman presents in *The Structure of Appearance* (SA), ten years later in 1951*.* Goodman now rejects the use of class terms (see the main text, §3) and formulates a nominalistically acceptable version of the calculus. The primitive Goodman now chooses is overlap, “${\mathbin{\mathbf{o}}}$”, instead of its discreteness. As I.13 above suggests, the relations are straightforwardly interdefinable. Indeed, Goodman defines “discrete” in SA (§II.4) in analogy to the above mentioned axiom of the previous version of the calculus:
 
 **D2.041**
 
-$x \int y =_{df} \neg (x \overlaps y)$ $x$ is discrete from $y$ iff $x$ does not overlap $y$
+$x \int y =_{df} \neg (x {\mathbin{\mathbf{o}}} y)$ $x$ is discrete from $y$ iff $x$ does not overlap $y$
 
 “Part” is also defined based on overlap rather than discreteness.
 
 **D2.042**
 
-$x \lt y =_{df} \forall z\ (z \overlaps x \supset z \overlaps y)$ $x$ is a part of $y$ iff anything that overlaps with $x$ also overlaps with $y$
+$x \lt y =_{df} \forall z\ (z {\mathbin{\mathbf{o}}} x \supset z {\mathbin{\mathbf{o}}} y)$ $x$ is a part of $y$ iff anything that overlaps with $x$ also overlaps with $y$
 
 The *definiens* of “proper part” does not appeal to identity:
 
@@ -108,7 +108,7 @@ In fact, Goodman now defines identity in terms of overlap:
 
 **D2.044**
 
-$ x = y =_{df} \forall z\ (z \overlaps x \equiv z \overlaps y)$ $x$ is identical to $y$ iff: anything that overlaps $x$ also overlaps $y$, and *vice versa*
+$ x = y =_{df} \forall z\ (z {\mathbin{\mathbf{o}}} x \equiv z {\mathbin{\mathbf{o}}} y)$ $x$ is identical to $y$ iff: anything that overlaps $x$ also overlaps $y$, and *vice versa*
 
 Further, Goodman defines the binary mereological notions of product and sum, and what we called the “complement individual” above (Goodman here chooses the phrase “negate of an individual” for it):
 
@@ -122,7 +122,7 @@ $-x =_{df} (\iota z)\forall y\ (y \int x \equiv z \lt y)$ the complement individ
 
 **D2.047**
 
-$x + y =_{df} (\iota z)\forall w\ (w \overlaps z \equiv (w \overlaps x \lor w \overlaps y))$ the mereological sum of $x$ and $y$ is the individual that overlaps all and only those individual that overlap either $x$ or $y$
+$x + y =_{df} (\iota z)\forall w\ (w {\mathbin{\mathbf{o}}} z \equiv (w {\mathbin{\mathbf{o}}} x \lor w {\mathbin{\mathbf{o}}} y))$ the mereological sum of $x$ and $y$ is the individual that overlaps all and only those individual that overlap either $x$ or $y$
 
 Goodman remarks that we cannot define the mereological sum of $x$ and $y$ as that individual that has as parts all and only those individuals that are part of either $x$ or $y$, $(\iota z)\forall w\ (w \lt z \equiv (w \lt x \lor w \lt y))$, which might be tempting in analogy to the definition of product. A given mereological sum, $z$, of a part of $x$ and a part of $y$ will be a part of $x + y$, while $z$ need not be itself a part of either summand (SA: 36).
 
@@ -130,11 +130,11 @@ The system has one axiom, and two axiom schemata. The axiom is formulated in ter
 
 **2.41**
 
-$x \overlaps y \equiv \exists z\forall w\ (w \overlaps z \supset (w \overlaps x \land w \overlaps y))$ “If and only if two individuals $x$ and $z$ overlap is there some individual $z$ (viz., and individual wholly contained within $x$ and within $y$), such that whatever overlaps $z$ also overlaps both $x$ and $y$” (SA: 34)
+$x {\mathbin{\mathbf{o}}} y \equiv \exists z\forall w\ (w {\mathbin{\mathbf{o}}} z \supset (w {\mathbin{\mathbf{o}}} x \land w {\mathbin{\mathbf{o}}} y))$ “If and only if two individuals $x$ and $z$ overlap is there some individual $z$ (viz., and individual wholly contained within $x$ and within $y$), such that whatever overlaps $z$ also overlaps both $x$ and $y$” (SA: 34)
 
 Since Goodman uses no class terms in his formulation of the Calculus of Individuals in SA, there are no definitions or axioms for fusion or nucleus. Instead, Goodman employs axiom schemata to do the work. It may be permitted to formulate these in the following way (Goodman only formalizes a definite description of the individual, but not the full axiom schema). Where *φ* can be any predicate, simple or complex:
 
-> $\exists x\ \varphi(x) \supset \exists z\forall y\ (z \overlaps y \equiv \exists v\ (\varphi(v) \land v \overlaps y))$
+> $\exists x\ \varphi(x) \supset \exists z\forall y\ (z {\mathbin{\mathbf{o}}} y \equiv \exists v\ (\varphi(v) \land v {\mathbin{\mathbf{o}}} y))$
 >
 > If there is an individual that is *φ*, then there is an individual that overlaps all and only those individuals that overlap some individual that is *φ*
 >

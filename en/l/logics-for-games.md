@@ -42,7 +42,7 @@ In this way, the usual logical techniques can be brought to bear. For instance, 
 
 **Example** Winning strategies.
 
-Consider the following game tree, with move relations for both players, and propositional letters $\win_{i}$ marking winning positions for player *i*.
+Consider the following game tree, with move relations for both players, and propositional letters $\textsf{win}_{i}$ marking winning positions for player *i*.
 
 ![A game tree with extended description in the link in the caption below](../assets/logics-for-games/fig2.svg)
 
@@ -50,17 +50,17 @@ Consider the following game tree, with move relations for both players, and prop
 
 Clearly, player *E* has a winning strategy against player *A*, i.e., a recipe that guarantees her to win, no matter what *A* does. This is expressed by a modal formula capturing exactly the right dynamics:
 
-$$[\move_A]\langle \move_E\rangle \win_E$$
+$$[\textsf{move}_A]\langle \textsf{move}_E\rangle \textsf{win}_E$$
 
-Here $[\move_A]$ is the universal modality “for all moves by player *A*”, and $\langle \move_E\rangle$ is the existential modality “for some move by player *E*”. This two-step modality- or quantifier-based response pattern is typical for strategic powers of players in arbitrary games, as it captures the essence of sequential interaction. Crucially, logical laws can acquire game-theoretic import. For instance, the law of Excluded Middle applied to the above formula yields:
+Here $[\textsf{move}_A]$ is the universal modality “for all moves by player *A*”, and $\langle \textsf{move}_E\rangle$ is the existential modality “for some move by player *E*”. This two-step modality- or quantifier-based response pattern is typical for strategic powers of players in arbitrary games, as it captures the essence of sequential interaction. Crucially, logical laws can acquire game-theoretic import. For instance, the law of Excluded Middle applied to the above formula yields:
 
-$${[\move_A]\langle \move_E\rangle \win_E} \lor {\neg[\move_A]\langle \move_E\rangle \win_E}$$
+$${[\textsf{move}_A]\langle \textsf{move}_E\rangle \textsf{win}_E} \lor {\neg[\textsf{move}_A]\langle \textsf{move}_E\rangle \textsf{win}_E}$$
 
 or in a logically equivalent formulation:
 
-$$ {[\move_A]\langle \move_E\rangle \win_E} \lor {\langle \move_A\rangle [\move_E]\neg \win_E}$$
+$$ {[\textsf{move}_A]\langle \textsf{move}_E\rangle \textsf{win}_E} \lor {\langle \textsf{move}_A\rangle [\textsf{move}_E]\neg \textsf{win}_E}$$
 
-In two-step games like the above, where exactly one player wins (i.e., $\win_A\leftrightarrow\neg\win_E$), the latter formula expresses that either player *E* or player *A* has a winning strategy. More generally, this disjunctive assertion is a special case of Zermelo’s theorem, stating that every finite full information game is determined.
+In two-step games like the above, where exactly one player wins (i.e., $\textsf{win}_A\leftrightarrow\neg\textsf{win}_E$), the latter formula expresses that either player *E* or player *A* has a winning strategy. More generally, this disjunctive assertion is a special case of Zermelo’s theorem, stating that every finite full information game is determined.
 
 Having established the connection to logical languages, further model-theoretic themes can be applied fruitfully to games. Language based reasoning allows, for instance, to examine the preservation of properties between different games, based on the exact syntactic shape of their definition. Besides, logical syntax also supports logical proof theory. Hence, the latter’s rich pool of proof calculi may help to analyze basic results in game theory. This entry illustrates major recurring patterns of reasoning about interaction that come to light in this way.
 
@@ -172,7 +172,7 @@ This may be a good point to stress once more that the present section is concern
 
 The choice of invariance relations mirrors which structure is deemed relevant within a given perspective on games. A central tool for bringing out such relevant aspects is the existence of a logical language matching some invariance relation. In general, the more fine-grained the invariance perspective, the more distinctions a matching language should be able to make.
 
-For a start, if one is interested in the properties a player can bring about through moves, a good choice of language is based on modalities $\langle \move_i\rangle \varphi$, expressing that at least one of *i*’s available moves leads to a next stage satisfying *φ*. The following illustrates how this language works in a given extensive form game.
+For a start, if one is interested in the properties a player can bring about through moves, a good choice of language is based on modalities $\langle \textsf{move}_i\rangle \varphi$, expressing that at least one of *i*’s available moves leads to a next stage satisfying *φ*. The following illustrates how this language works in a given extensive form game.
 
 **Example** Modal game language.
 
@@ -180,9 +180,9 @@ For a start, if one is interested in the properties a player can bring about thr
 
 *Figure 6.* ⓘ
 
-The modal formula $[\move_A]\langle \move_E\rangle \win_E$, true at root *r*, expresses that *E* has a strategy that ensures her a win in two steps: whatever *A* does, *E* can react in such a way that she ends up in a node where she wins. In a more fine-grained perspective, the modal language could add expressions $[a],[b]\ldots$ for specific move types $a,b,\ldots$. In this language, the coarse-grained modality $\langle \move_i\rangle \varphi$ is definable by the disjunction $\bigvee_{a\text{ is a move for }i}\langle a \rangle\varphi$, making the new language a refinement of the old.
+The modal formula $[\textsf{move}_A]\langle \textsf{move}_E\rangle \textsf{win}_E$, true at root *r*, expresses that *E* has a strategy that ensures her a win in two steps: whatever *A* does, *E* can react in such a way that she ends up in a node where she wins. In a more fine-grained perspective, the modal language could add expressions $[a],[b]\ldots$ for specific move types $a,b,\ldots$. In this language, the coarse-grained modality $\langle \textsf{move}_i\rangle \varphi$ is definable by the disjunction $\bigvee_{a\text{ is a move for }i}\langle a \rangle\varphi$, making the new language a refinement of the old.
 
-In this way, general results of modal logic apply to games. For instance, take pointed models such as game trees with an indicator for the current moment. Whenever two such pointed models $\G,m$ and $\G',m'$ are bisimilar in the first sense defined above, the equivalence $\G, m\vDash\varphi$ iff $\G', m'\vDash\varphi$ holds for all formulas *φ* in a sufficiently rich modal language with modalities $[a]$ for each move label. Thus, one can switch between syntactic, language based perspectives and semantic invariance relations, depending on what is convenient for a given perspective on games. Entirely similar points hold for bisimulations and modal languages for power perspectives, or for strategic form games.
+In this way, general results of modal logic apply to games. For instance, take pointed models such as game trees with an indicator for the current moment. Whenever two such pointed models $\mathcal{G},m$ and $\mathcal{G}',m'$ are bisimilar in the first sense defined above, the equivalence $\mathcal{G}, m\vDash\varphi$ iff $\mathcal{G}', m'\vDash\varphi$ holds for all formulas *φ* in a sufficiently rich modal language with modalities $[a]$ for each move label. Thus, one can switch between syntactic, language based perspectives and semantic invariance relations, depending on what is convenient for a given perspective on games. Entirely similar points hold for bisimulations and modal languages for power perspectives, or for strategic form games.
 
 Finally, modal languages do not have exclusive rights. If still more fine-grained perspectives are needed, more expressive first-order or higher-order languages become serious contenders for describing games.
 
@@ -190,19 +190,19 @@ Finally, modal languages do not have exclusive rights. If still more fine-graine
 
 A language for games facilitates both, defining properties of games and reasoning about them. An example are winning strategies for players in a two-step extensive game as just discussed. More generally, for any finite extensive game, there are formulas $\varphi_j$ for each agent *j* that are true iff *j* has a winning strategy:
 
-$$\varphi_j:=[\move_i]\langle \move_j\rangle[\move_i]\ldots \win_j$$
+$$\varphi_j:=[\textsf{move}_i]\langle \textsf{move}_j\rangle[\textsf{move}_i]\ldots \textsf{win}_j$$
 
 where the number of operators in the formula corresponds to the depth of the tree.
 
 Thus, logical laws governing reasoning with such formulas acquire game-theoretic content. For instance, the negation of the statement that one player, *A*, has a winning strategy is provably equivalent to saying that the other player, *E*, has a winning strategy, at least in those cases where *A* wins if and only if *E* does not:
 
-$$\begin{aligned} \neg \varphi_A &= \neg\langle \move_A\rangle [\move_E]\langle \move_E\rangle\ldots \win_A \\ & \leftrightarrow [\move_A]\langle \move_E\rangle[\move_E]\ldots \neg \win_A\\ & \leftrightarrow [\move_A]\langle \move_E\rangle[\move_E]\ldots \win_E=\varphi_E \end{aligned}$$
+$$\begin{aligned} \neg \varphi_A &= \neg\langle \textsf{move}_A\rangle [\textsf{move}_E]\langle \textsf{move}_E\rangle\ldots \textsf{win}_A \\ & \leftrightarrow [\textsf{move}_A]\langle \textsf{move}_E\rangle[\textsf{move}_E]\ldots \neg \textsf{win}_A\\ & \leftrightarrow [\textsf{move}_A]\langle \textsf{move}_E\rangle[\textsf{move}_E]\ldots \textsf{win}_E=\varphi_E \end{aligned}$$
 
 Hence, the logical law of excluded middle in its modal guise corresponds to Zermelo’s theorem, stating determinacy for finite games.
 
 Yet, there are limitations to such characterizations of game-theoretic properties in terms of logical laws. Formulas stating whether some player has a winning strategy change from model to model, as the number of modal operators depends on the size of the game tree. In fact, there is no uniform formula in the basic modal language expressing that player *i* can win in an arbitrary finite extensive form game. Such a formula can only be found in the modal μ-calculus (Venema 2008)[^venema-2008], where the statement that *i* has winning strategy can be expressed with the fixed-point formula
 
-$$\mu p. \, (\win_{i} \lor\, (\turn_i\land \langle i\rangle p)\lor\bigwedge_{j\neq i}(\turn_j\land\, [j]p)$$
+$$\mu p. \, (\textsf{win}_{i} \lor\, (\textsf{turn}_i\land \langle i\rangle p)\lor\bigwedge_{j\neq i}(\textsf{turn}_j\land\, [j]p)$$
 
 The more general point here is that the recursive nature of game-theoretic equilibria and solution concepts reflects naturally in logics with fixed-point operators for induction and recursion.
 
@@ -260,10 +260,10 @@ In terms of matching logical languages, this suggest a *multi-modal* approach, w
 
 Games in strategic form can be viewed naturally as models for a modal language of choice and uncertainty, where each *state* *m* consists of a strategy profiles, i.e., a sequence $(m_1,m_2\ldots)$ listing each player’s choice of action. For convenience, the preference modality has been included:
 
-| $\G,m\vDash[\approx_i]\varphi$ | Given the opponents’ actions, *φ* holds whatever *i* does. |
+| $\mathcal{G},m\vDash[\approx_i]\varphi$ | Given the opponents’ actions, *φ* holds whatever *i* does. |
 | ------------------------------ | ---------------------------------------------------------- |
-| $\G,m\vDash[\equiv_i]\varphi$ | Given *i*’s choice, *φ* holds whatever the opponents do. |
-| $\G,m\vDash[\preceq_i]\varphi$ | *φ* holds in all states at least as good as the current one. |
+| $\mathcal{G},m\vDash[\equiv_i]\varphi$ | Given *i*’s choice, *φ* holds whatever the opponents do. |
+| $\mathcal{G},m\vDash[\preceq_i]\varphi$ | *φ* holds in all states at least as good as the current one. |
 
 This multi-modal language can express a variety of statements about strategic form games, such as:
 
@@ -294,7 +294,7 @@ In a program format, strategies start with basic actions, representing individua
 
 The language of PDL then has modal operators $[\pi]$ for every program *π* that can be defined from the basic actions and the operations just described. A simple such strategy advises player *i* to do *a* whenever it is her turn. The following formula states that this strategy ensures that *φ* holds throughout:
 
-$$ [((?\turn_i \mathbin{;} a)\, \cup \, (?\turn_j \mathbin{;} \move_j))^{*}]\varphi $$
+$$ [((?\textsf{turn}_i \mathbin{;} a)\, \cup \, (?\textsf{turn}_j \mathbin{;} \textsf{move}_j))^{*}]\varphi $$
 
 Program definitions for strategies given here are closely related to the use of finite automata for defining strategies in computer science and game theory (Osborne & Rubinstein 1994; Grädel, Thomas, & Wilke 2002; Ramanujam & Simon 2008)[^grädel-2002][^osborne-1994][^ramanujam-2008].
 
@@ -388,11 +388,11 @@ Expressing Nash equilibrium has served as a benchmark for logics of strategic ga
 
 ### 3.3 Backward Induction in Extensive Form Games
 
-Here is a high-level description of Backward Induction. In extensive game forms, the aim is to introduce a new preference-based relation $\best_i$, denoting that some move is the best a player can do at some given state. Thus, $\best_i$ is a subset of player *i*’s total move relation, to be defined in a suitable manner.
+Here is a high-level description of Backward Induction. In extensive game forms, the aim is to introduce a new preference-based relation $\textsf{best}_i$, denoting that some move is the best a player can do at some given state. Thus, $\textsf{best}_i$ is a subset of player *i*’s total move relation, to be defined in a suitable manner.
 
-For final moves, standard decision theory suggests that a choice is best for the active player if no other move leads to a better outcome. When extending the analysis to earlier positions of the game, things depend crucially on players’ expectations about their opponents’ future behavior. Several possible policies exist, depending on the types of player involved. A widespread assumption in epistemic game theory is common belief in rationality, i.e., that all players involved are rational, believe their opponents to be rational, believe their opponents to believe that opponents are rational, and so on. In line with this assumption, the following algorithm extends the $\best_i$ relation recursively to non-terminal nodes:
+For final moves, standard decision theory suggests that a choice is best for the active player if no other move leads to a better outcome. When extending the analysis to earlier positions of the game, things depend crucially on players’ expectations about their opponents’ future behavior. Several possible policies exist, depending on the types of player involved. A widespread assumption in epistemic game theory is common belief in rationality, i.e., that all players involved are rational, believe their opponents to be rational, believe their opponents to believe that opponents are rational, and so on. In line with this assumption, the following algorithm extends the $\textsf{best}_i$ relation recursively to non-terminal nodes:
 
-> Whenever player *i* is to move at state *s*, possible choices are assessed by comparing what would happen if, after that move, everybody followed their $\best$ relation. A possible move at *s* is included in *i*’s $\best$ relation if the best outcome of this move followed by repeated $\best$ moves by all players is at least as good as every other move *i* could make at *s*, followed by $\best$ moves by all players.
+> Whenever player *i* is to move at state *s*, possible choices are assessed by comparing what would happen if, after that move, everybody followed their $\textsf{best}$ relation. A possible move at *s* is included in *i*’s $\textsf{best}$ relation if the best outcome of this move followed by repeated $\textsf{best}$ moves by all players is at least as good as every other move *i* could make at *s*, followed by $\textsf{best}$ moves by all players.
 
 Here is how this bottom-up procedure works in practice.
 
@@ -404,15 +404,15 @@ Here is how this bottom-up procedure works in practice.
 
 This procedure is a qualitative version of classic game theory’s Backward Induction, which is based on utility values rather than preference relations (Leyton-Brown & Shoham 2008)[^leyton-brown-2008][^shoham-2008].
 
-Backward Induction and the resulting $\best$ relation is a prime example for the complex entanglement of preferences, information and action. A key modal axiom governing this relation was identified by van Benthem, van Otterloo, and Roy (2006). $\best^*$ denotes here the transitive closure of the union of all $\best_i$ relations.
+Backward Induction and the resulting $\textsf{best}$ relation is a prime example for the complex entanglement of preferences, information and action. A key modal axiom governing this relation was identified by van Benthem, van Otterloo, and Roy (2006). $\textsf{best}^*$ denotes here the transitive closure of the union of all $\textsf{best}_i$ relations.
 
-$$ (\turn_i\land\langle \best\rangle[\best^*](\operatorname{end}\rightarrow p))\rightarrow[\move_i]\langle \best^*\rangle(\operatorname{end}\land\langle \preceq_i\rangle p) $$
+$$ (\textsf{turn}_i\land\langle \textsf{best}\rangle[\textsf{best}^*](\operatorname{end}\rightarrow p))\rightarrow[\textsf{move}_i]\langle \textsf{best}^*\rangle(\operatorname{end}\land\langle \preceq_i\rangle p) $$
 
 Describing the limit of a dynamic process with a static property, this equivalence exemplifies a family of *characterization theorems* that play a crucial role within the logical analysis of games. Other dynamic perspectives can be analyzed in a similar logical style (Liu 2011)[^liu-2011].
 
 ### 3.4 Iterated Removal of Dominated Strategies
 
-Iterative reasoning strategies akin to Backward Induction also exist for games in strategic form. Rather than defining a new unary move-predicate $\best$, however, these procedures work by eliminating suboptimal actions. An action *a* is labeled suboptimal or *dominated* if there is some other available action, *b*, that guarantees a better result than *a*, no matter what the opponents do. In this case a rational player should drop *a* from her space of admissible acts, as she would never play it.
+Iterative reasoning strategies akin to Backward Induction also exist for games in strategic form. Rather than defining a new unary move-predicate $\textsf{best}$, however, these procedures work by eliminating suboptimal actions. An action *a* is labeled suboptimal or *dominated* if there is some other available action, *b*, that guarantees a better result than *a*, no matter what the opponents do. In this case a rational player should drop *a* from her space of admissible acts, as she would never play it.
 
 Just as Backward Induction, dominance reasoning has an iterative flavor. Assuming common belief of rationality, players can expect their opponents to also drop dominated actions from consideration. Doing so reduces the game and might render further moves dominated, as is illustrated in the following example. Within the left-to-right temporal progression, moves are greyed out as they get discarded. Players’ preferences are represented with numerical values with 1 the best and 4 the worst.
 
@@ -452,7 +452,7 @@ Within *extensive games with imperfect information*, all such cases are represen
 
 While allowing agents to lack information of various kinds, the above analysis makes one structural assumption about players: they always know which moves are available to them at a given node. In extensive games with imperfect information, this translates to the requirement that whenever two states are indistinguishable to some agent, they coincide on the set of her possible actions.
 
-The move from perfect to imperfect information has major implications for strategic reasoning. In the game depicted above, player *A* cannot distinguish between being at *m* and $m'$. When at the former, she may, for all she knows, be at $m'$ instead. Hence *A*’s decision needs to account for both possibilities; she cannot base her choice on any property that holds at only of those locations. In particular, *A* has no available strategy that guarantees her ending up in a $\win_A$ node. Since *E* cannot ensure a win either, no player has a winning strategy. This is a central difference with finite perfect information games, where it is guaranteed that one of the players has a winning strategy, cf. Section 2.4.
+The move from perfect to imperfect information has major implications for strategic reasoning. In the game depicted above, player *A* cannot distinguish between being at *m* and $m'$. When at the former, she may, for all she knows, be at $m'$ instead. Hence *A*’s decision needs to account for both possibilities; she cannot base her choice on any property that holds at only of those locations. In particular, *A* has no available strategy that guarantees her ending up in a $\textsf{win}_A$ node. Since *E* cannot ensure a win either, no player has a winning strategy. This is a central difference with finite perfect information games, where it is guaranteed that one of the players has a winning strategy, cf. Section 2.4.
 
 #### 3.6.2 The logic of imperfect information
 
@@ -462,7 +462,7 @@ $\mathcal{M},m\vDash K_i\varphi\quad$ all states $m' \text{ with } m\,-\,-\,-\,-
 
 This language is best illustrated with the above game tree. To this end, interpret the tree as the classic children’s game where one player, *A*, has to guess in which hand her opponent, *E*, hides some little token. Once *E* has hidden the token in, say, her right hand (move $h_R$), the guessing player has a winning move *de re*: she should pick *right* ($p_R$). However, as the token was placed in secret, she may not know that picking *right* is a winning move: the player has no winning strategy *de dicto*. This is expressed by:
 
-$$\mathcal{M},m\vDash [p_R]\win_A\land\neg K_A[p_R] \win_A.$$
+$$\mathcal{M},m\vDash [p_R]\textsf{win}_A\land\neg K_A[p_R] \textsf{win}_A.$$
 
 In a game theoretic setting, the *de re* vs. *de dicto* distinction has been studied by Horty and Pacuit (2017)[^pacuit-2017][^pacuit-2017-2] and van Benthem (2001)[^benthem-2001].
 
@@ -488,7 +488,7 @@ This *No Miracles* property expresses that players can only learn by observing m
 
 Of course, logic does not presuppose that all players have perfect memory, or that they cannot pick up any information outside the progression of play. Epistemic action language can equally well be employed to analyze more general scenarios where the above axioms do not hold. Especially within dynamic-epistemic versions, epistemic logics can produce modified versions that cover many more cases than those described here (van Benthem 2014)[^benthem-2014][^benthem-2014-2][^benthem-2014-3]. Moreover, further modalities from epistemic logic make sense, in particular, those for common or distributed knowledge in groups of players (Fagin, Halpern et al. 1995; Meyer & van der Hoek 1995)[^fagin-1995][^meyer-1995].
 
-An epistemic component with operators $K_i$ fits with many logical perspectives on games. In particular, epistemic extensions are as compatible with coarse logics such as the earlier-mentioned $[\move_i]$-setting with a single move-modality per player, as with fine logics where each individual action type is represent by a distinct modality $[a]$. In fact, in Section 2.6, epistemic operators were used for analyzing games in strategic form, where modalities naturally relate to uncertainty about the other players’ strategies.
+An epistemic component with operators $K_i$ fits with many logical perspectives on games. In particular, epistemic extensions are as compatible with coarse logics such as the earlier-mentioned $[\textsf{move}_i]$-setting with a single move-modality per player, as with fine logics where each individual action type is represent by a distinct modality $[a]$. In fact, in Section 2.6, epistemic operators were used for analyzing games in strategic form, where modalities naturally relate to uncertainty about the other players’ strategies.
 
 #### 3.6.3 Uncertainty about options and preferences
 
@@ -532,7 +532,7 @@ These clauses are intended to work in finite as well as in infinite settings. Ho
 
 In various scenarios, agents reason not only about the opponents’ preferences or admissible moves, but also about their beliefs about the game and others’ behavior therein. In fact, such higher-order reasoning can have a major impact on game play. A prime example is the Backward Induction procedure of Section 3.3, where the construction of a best move relation crucially relied on common knowledge of rationality. More generally, agent’s best moves frequently depend upon what they expect others to do. This phenomenon is especially prominent for simultaneous move games, where it occurs in both coordinative scenarios (Skyrms 2003; Lewis 2002)[^lewis-2002][^skyrms-2003] as well as competitive ones (Hotelling 1929)[^hotelling-1929]. More details can be found in the entry on [epistemic game theory](../e/epistemic-game.md).
 
-Arbitrary first and higher order levels of knowledge and belief can be represented with the above relational models, the standard tool in [epistemic](../l/logic-epistemic.md) and doxastic logic. For information in extensive form games, the epistemic-doxastic perspective on states can be combined with $\move$-relations in exactly the way described before. The result are *epistemic-doxastic trees* or *forests* that can represent most types of knowledge or belief players might have about the game, including its exact shape, previous moves, opponents’ preferences or opponents’ first- and higher-order beliefs on any of these matters.
+Arbitrary first and higher order levels of knowledge and belief can be represented with the above relational models, the standard tool in [epistemic](../l/logic-epistemic.md) and doxastic logic. For information in extensive form games, the epistemic-doxastic perspective on states can be combined with $\textsf{move}$-relations in exactly the way described before. The result are *epistemic-doxastic trees* or *forests* that can represent most types of knowledge or belief players might have about the game, including its exact shape, previous moves, opponents’ preferences or opponents’ first- and higher-order beliefs on any of these matters.
 
 Outside of logic, higher-order information has also been modeled in classical game theory. Quantitative frameworks represent information as probability distributions over a given event space. In this setting, higher-order information corresponds to probability distributions over probability distributions of the right kind. More specifically, $n^{\textrm{th}}$ order information corresponds to a probability distribution over the space of $(n-1)^{\textrm{th}}$ order beliefs. As shown by Harsanyi (1967–1968), the limit of specifying higher and higher levels of information can be represented as a type space, where each agents’ type is a probability distribution over states of nature and the other players’ types. In an abstract sense to be discussed below, these types correspond to states in standard models of modal logic.
 
@@ -596,27 +596,27 @@ The Backward Induction algorithm is usually presented in a quantitative setting,
 
 The principle driving the Backward Induction algorithm is that no player should ever select a move that is dominated by another move available at the same moment. Dominance here works in a recursive manner. Move *a* dominates move *b* if the corresponding player prefers each final outcome reachable from *a* by following Backward Induction moves to every outcome reachable from *b* by Backward Induction moves.
 
-**Public announcement of rationality** In one perspective, Backward Induction can be understood as a process of prior-to-play deliberation, executed by players whose minds proceed in harmony. Deliberation steps are repeated public announcements ($!\rat$) of rationality-at-nodes:
+**Public announcement of rationality** In one perspective, Backward Induction can be understood as a process of prior-to-play deliberation, executed by players whose minds proceed in harmony. Deliberation steps are repeated public announcements ($!\textsf{rat}$) of rationality-at-nodes:
 
-**$\rat $**
+**$\textsf{rat} $**
 
 no player arrived at the current node via a strictly dominated move
 
 Dominance here is a relation between the outcomes available after a certain move has been made. In one interpretation, some move *a* dominates another move *b* if every outcome that remains obtainable after *a* is preferred to any outcome reachable after a *b* move. However, there is a dynamic twist: crucially, the game tree considered, and hence the outcomes available, changes during the deliberation procedure.
 
-The semantics of [announcement updates](../d/dynamic-epistemic.md) works by trimming models. $!\varphi$ transforms a model *M* into a sub-model $M_{|\varphi}$ consisting of all those points in *M* that satisfy *φ*, while deleting all $\neg\varphi$ nodes. Relations on $M_{|\varphi}$ are those inherited from *M*. Crucially, deletion may change the truth value of formulas: after announcing $!\varphi$, some nodes in $M_{|\varphi}$ may satisfy $\neg\varphi$. In particular, with *M* the set of points in a game tree, the set of available histories may keep shrinking as successive announcements are made. Hence, repeated announcements of $!\rat $ make sense. In finite games, this process always reaches a limit, a smallest subgame where no move is dominated by another.
+The semantics of [announcement updates](../d/dynamic-epistemic.md) works by trimming models. $!\varphi$ transforms a model *M* into a sub-model $M_{|\varphi}$ consisting of all those points in *M* that satisfy *φ*, while deleting all $\neg\varphi$ nodes. Relations on $M_{|\varphi}$ are those inherited from *M*. Crucially, deletion may change the truth value of formulas: after announcing $!\varphi$, some nodes in $M_{|\varphi}$ may satisfy $\neg\varphi$. In particular, with *M* the set of points in a game tree, the set of available histories may keep shrinking as successive announcements are made. Hence, repeated announcements of $!\textsf{rat} $ make sense. In finite games, this process always reaches a limit, a smallest subgame where no move is dominated by another.
 
 **Example** Solving games through iterated assertions of rationality.
 
-Consider the following game, already introduced in Section 1.1. Iterated announcements of $!\rat $ removes nodes that can only be reached by dominated moves as long as this can be done. The trace of this procedure is:
+Consider the following game, already introduced in Section 1.1. Iterated announcements of $!\textsf{rat} $ removes nodes that can only be reached by dominated moves as long as this can be done. The trace of this procedure is:
 
 ![This has three game tree diagrams illustrating the example. The extended description (link in figure caption) will describe the tree.](../assets/logics-for-games/fig15.svg)
 
 *Figure 15.* ⓘ
 
-Here, the Backward Induction solution emerges step by step. Stage 1 of the procedure rules out the leaf labeled with ($2,2$) as the only point where $\rat $ fails. Stage 2 then rules out *E*’s choice node as new node where $\rat$ fails. In the resulting game tree, $\rat $ holds throughout.
+Here, the Backward Induction solution emerges step by step. Stage 1 of the procedure rules out the leaf labeled with ($2,2$) as the only point where $\textsf{rat} $ fails. Stage 2 then rules out *E*’s choice node as new node where $\textsf{rat}$ fails. In the resulting game tree, $\textsf{rat} $ holds throughout.
 
-More generally, let $(!\varphi, M)^\#$ be the limit (i.e., the first fixed point) of *M* under repeatedly announcing *φ* as long as it still true. In any game tree, the fixed-point $(!\rat , M)^\#$ has $\rat$ true throughout. Its nodes contain the actual play computed by the Backward Induction algorithm (van Benthem 2014)[^benthem-2014][^benthem-2014-2][^benthem-2014-3].
+More generally, let $(!\varphi, M)^\#$ be the limit (i.e., the first fixed point) of *M* under repeatedly announcing *φ* as long as it still true. In any game tree, the fixed-point $(!\textsf{rat} , M)^\#$ has $\textsf{rat}$ true throughout. Its nodes contain the actual play computed by the Backward Induction algorithm (van Benthem 2014)[^benthem-2014][^benthem-2014-2][^benthem-2014-3].
 
 **Limit behavior** Rationality is ‘self-fulfilling’ in the limit: if players commit to it in deliberation for long enough, they prune away all irrational moves and, *a fortiori*, all moves incompatible with common belief of rationality. The final outcome is a model with rational play at every point, a form of common knowledge of rationality. However, iterated announcements can also yield a different type of limit behavior: self-refutation. A prime example for this is the classic Muddy Children puzzle (Gierasimczuk & Szymanik 2011)[^gierasimczuk-2011] where repeatedly communicating ignorance leads to knowledge in the end. Also within game theory, a number of situations exist where (credible) announcements of future irrationality can leave some player better off than the Backward Induction solution (Leyton-Brown & Shoham 2008)[^leyton-brown-2008][^shoham-2008]. Limit behavior of announcements in infinite games is studied in Baltag, Bezhanishvili & Fernández-Duque (2022), linking up with Cantor’s derivative in classical topology.
 
@@ -624,7 +624,7 @@ More generally, let $(!\varphi, M)^\#$ be the limit (i.e., the first fixed point
 
 **Iterated belief revision.** A different perspective of pre-game deliberation is couched in terms of belief instead of knowledge. The driving force here is rationality-in-belief:
 
-$\rat^*$
+$\textsf{rat}^*$
 
 players never chose any move dominated by another in light of their beliefs how play will proceed from then on.
 
@@ -634,7 +634,7 @@ In plausibility semantics (briefly introduced in Section 3.6), an agent believes
 
 Here is how this mechanism works in a game setting. Start with all end nodes equiplausible for all players. Since upgrades proceed by public announcement, all players will share the same beliefs throughout. In the procedure to follow, a move *x* is *dominated in belief* by a move *y* of the same choice node if, in the acting agent’s plausibility ordering, the most plausible end nodes reachable after *y* are all better for her than each most plausible end node compatible with move *x*. Now perform radical upgrades of type
 
-$\Uparrow\rat^*$
+$\Uparrow\textsf{rat}^*$
 
 If *y* is dominated in belief by *x*, make all end nodes following *x* more plausible than those after *y*.
 
@@ -646,17 +646,17 @@ Here are the stages for the new procedure in the preceding example, where the le
 
 *Figure 16.* ⓘ
 
-In the top node of the leftmost tree, going right is not dominated in beliefs for player *A* by going left. So, $\rat ^*$ only affects *E*’s turn, and radical upgrade with $\Uparrow\rat ^*$ makes $(0, 3)$ more plausible than $(2,2)$ . After this change, going right has become dominated in beliefs in the top node, and a new upgrade takes place, making *A*’s going left most plausible.
+In the top node of the leftmost tree, going right is not dominated in beliefs for player *A* by going left. So, $\textsf{rat} ^*$ only affects *E*’s turn, and radical upgrade with $\Uparrow\textsf{rat} ^*$ makes $(0, 3)$ more plausible than $(2,2)$ . After this change, going right has become dominated in beliefs in the top node, and a new upgrade takes place, making *A*’s going left most plausible.
 
-Iterated upgrade with $\rat ^*$ always stabilizes to a fixed plausibility order, which is the same for all players. Identifying each history of a game with its end node allows for a belief analysis of Backward Induction (van Benthem & Gheerbrant 2010)[^benthem-2010]. On finite trees, the histories emerging when all players resort to their Backward Induction strategies exactly correspond to the most plausible end nodes created by iterated radical upgrade with rationality-in-belief. An alternative dynamic-epistemic characterization of Backward Induction, using similar ideas in a different mix, can be found in Baltag, Smets, and Zvesper (2009).
+Iterated upgrade with $\textsf{rat} ^*$ always stabilizes to a fixed plausibility order, which is the same for all players. Identifying each history of a game with its end node allows for a belief analysis of Backward Induction (van Benthem & Gheerbrant 2010)[^benthem-2010]. On finite trees, the histories emerging when all players resort to their Backward Induction strategies exactly correspond to the most plausible end nodes created by iterated radical upgrade with rationality-in-belief. An alternative dynamic-epistemic characterization of Backward Induction, using similar ideas in a different mix, can be found in Baltag, Smets, and Zvesper (2009).
 
 Stabilization cannot be taken for granted. For other assertions *φ*, iterated upgrades $\Uparrow\varphi$ can lead to oscillating or divergent plausibility orders. However, this divergence is limited. While cycles can occur for conditional beliefs, every truthful iterated sequence of radical upgrades eventually stabilizes all propositional beliefs (Baltag & Smets 2009)[^baltag-2009][^baltag-2009-2].
 
-**Fixed-point logic** In a more technical perspective, Backward Induction strategies can be defined as largest subrelation of the total $\move$ relation that has at least one successor at each non-terminal node, while satisfying a confluence property between action and preference:
+**Fixed-point logic** In a more technical perspective, Backward Induction strategies can be defined as largest subrelation of the total $\textsf{move}$ relation that has at least one successor at each non-terminal node, while satisfying a confluence property between action and preference:
 
 **$CF(s)$**
 
-$\forall x\forall y(( \turn_i(x)\land xsy)\rightarrow\forall z (x\, \move\, z\rightarrow$ $\exists u\exists v(\sfend(u)\land \sfend(v)\land y s^* v\land z s^* u\land u\leq_i v)))$
+$\forall x\forall y(( \textsf{turn}_i(x)\land xsy)\rightarrow\forall z (x\, \textsf{move}\, z\rightarrow$ $\exists u\exists v(\textsf{end}(u)\land \textsf{end}(v)\land y s^* v\land z s^* u\land u\leq_i v)))$
 
 This fact is the basis for proving that Backward Induction is definable in First Order Fix point logic *LFP(FFO)* (van Benthem & Gheerbrant 2010)[^benthem-2010]. Results in this line of research connect game solution and game-theoretic equilibria with fixed-point logics of computation. In simple settings, such as that of Zermelo’s Theorem mentioned earlier, modal fixed-point logics akin to μ-calculus suffice.
 

@@ -24,16 +24,16 @@ Nicod’s work was an influential source for Carl Gustav Hempel’s (1943, 1945)
 
 Hempel’s theory addresses the non-deductive relation of confirmation between evidence and hypothesis, but relies thoroughly on standard logic for its full technical formulation. As a consequence, it also goes beyond Nicod’s idea in terms of clarity and rigor.
 
-Let $\bL$ be the set of the closed sentences of a first-order logical language $L$ (finite, for simplicity) and consider $h, e \in \bL$. Also let $e$, the evidence statement, be consistent and contain individual constants only (no quantifier), and let $I(e)$ be the set of all constants occurring (non-vacuously) in $e$. So, for example, if $e = Qa \wedge Ra$, then $I(e) = \{a\}$, and if $e = Qa \wedge Qb$, then $I(e) = \{a,b\}$. (The non-vacuity clause is meant to ensure that if sentence $e$ happens to be, say, $Qa \wedge Qb \wedge (Rc \vee \neg Rc)$, then $I(e)$ still is $\{a, b\}$, for $e$ does not really state anything non-trivial about the individual denoted by $c$. See Sprenger 2011a, 241–242.) Hempel’s theory relies on the technical construct of the *development* of hypothesis $h$ for evidence $e$, or the $e$-development of $h$, indicated by $dev_{e}(h)$. Intuitively, $dev_{e}(h)$ is all that (and only what) $h$ says once restricted to the individuals mentioned (non-vacuously) in $e$, i.e., exactly those denoted by the elements of $I(e)$.
+Let ${\mathbf{L}}$ be the set of the closed sentences of a first-order logical language $L$ (finite, for simplicity) and consider $h, e \in {\mathbf{L}}$. Also let $e$, the evidence statement, be consistent and contain individual constants only (no quantifier), and let $I(e)$ be the set of all constants occurring (non-vacuously) in $e$. So, for example, if $e = Qa \wedge Ra$, then $I(e) = \{a\}$, and if $e = Qa \wedge Qb$, then $I(e) = \{a,b\}$. (The non-vacuity clause is meant to ensure that if sentence $e$ happens to be, say, $Qa \wedge Qb \wedge (Rc \vee \neg Rc)$, then $I(e)$ still is $\{a, b\}$, for $e$ does not really state anything non-trivial about the individual denoted by $c$. See Sprenger 2011a, 241–242.) Hempel’s theory relies on the technical construct of the *development* of hypothesis $h$ for evidence $e$, or the $e$-development of $h$, indicated by $dev_{e}(h)$. Intuitively, $dev_{e}(h)$ is all that (and only what) $h$ says once restricted to the individuals mentioned (non-vacuously) in $e$, i.e., exactly those denoted by the elements of $I(e)$.
 
 The notion of the $e$-development of hypothesis $h$ can be given an entirely general and precise definition, but we’ll not need this level of detail here. Suffice it to say that the $e$-development of a universally quantified material conditional $\forall x(Fx \rightarrow Gx)$ is just as expected, that is: $Fa \rightarrow Ga$ in case $I(e) = \{a\}$; $(Fa \rightarrow Ga) \wedge (Fb \rightarrow Gb)$ in case $I(e) = \{a,b\}$, and so on. Following Hempel, we will take universally quantified material conditionals as canonical logical representations of relevant hypotheses. So, for instance, we will count a statement of the form $\forall x(Fx \rightarrow Gx)$ as an adequate rendition of, say, “all pieces of copper conduct electricity”.
 
 In Hempel’s theory, evidence statement $e$ is said to confirm hypothesis $h$ just in case it entails, not $h$ in its full extension, but suitable *instantiations* of $h$. The technical notion of the $e$-development of $h$ is devised to identify precisely those relevant instantiations, that is, the consequences of $h$ as restricted to the individuals involved in $e$. More precisely, Hempelian confirmation can be defined as follows:
 
-**Hempelian confirmation** For any $h,e \in \bL$ such that $e$ is consistent and contains individual constants only (no quantifier):
+**Hempelian confirmation** For any $h,e \in {\mathbf{L}}$ such that $e$ is consistent and contains individual constants only (no quantifier):
 
-1. evidence $e$ *directly Hempel-confirms* hypothesis $h$ if and only if $e \vDash dev_{e}(h)$; $e$ *Hempel-confirms* $h$ if and only if, for some $s \in \bL$, $e \vDash dev_{e}(s)$ and $s \vDash h$;
-2. evidence $e$ *directly Hempel-disconfirms* hypothesis $h$ if and only if $e \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ if and only if, for some $s \in \bL, e \vDash dev_{e}(s)$ and $s \vDash \neg h$;
+1. evidence $e$ *directly Hempel-confirms* hypothesis $h$ if and only if $e \vDash dev_{e}(h)$; $e$ *Hempel-confirms* $h$ if and only if, for some $s \in {\mathbf{L}}$, $e \vDash dev_{e}(s)$ and $s \vDash h$;
+2. evidence $e$ *directly Hempel-disconfirms* hypothesis $h$ if and only if $e \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ if and only if, for some $s \in {\mathbf{L}}, e \vDash dev_{e}(s)$ and $s \vDash \neg h$;
 3. evidence $e$ *is Hempel-neutral* for hypothesis $h$ otherwise.
 
 In each of clauses (i) and (ii), Hempelian confirmation (disconfirmation, respectively) is a generalization of *direct* Hempelian confirmation (disconfirmation). To retrieve the latter as a special case of the former, one only has to posit $s = h$ $(\neg h$, respectively, for disconfirmation).
@@ -91,10 +91,10 @@ The above, widely known “paradoxes” then suggest that Hempel’s analysis of
 
 To overcome the latter difficulty, Clark Glymour (1980a)[^glymour-1980a] embedded a refined version of Hempelian confirmation by instances in his analysis of scientific reasoning. In Glymour’s revision, hypothesis $h$ is confirmed by some evidence $e$ even if appropriate auxiliary hypotheses and assumptions must be involved for $e$ to entail the relevant instances of $h$. This important theoretical move turns confirmation into a *three*-place relation concerning the evidence, the target hypothesis, and (a conjunction of) auxiliaries. Originally, Glymour presented his sophisticated neo-Hempelian approach in stark contrast with the competing traditional view of so-called *hypothetico-deductivism* (HD). Despite his explicit intentions, however, several commentators have pointed out that, partly because of the due recognition of the role of auxiliary assumptions, Glymour’s proposal and HD end up being plagued by similar difficulties (see, e.g., Horwich 1983, Woodward 1983, and Worrall 1982)[^horwich-1983][^woodward-1983][^worrall-1982]. In the next section, we will discuss the HD framework for confirmation and also compare it with Hempelian confirmation. It will thus be convenient to have a suitable extended definition of the latter, following the remarks above. Here is one that serves our purposes:
 
-**Hempelian confirmation (extended)** For any $h, e, k \in \bL$ such that $e$ contains individual constants only (no quantifier), $k$ contains quantifiers only (no individual constant), $\alpha\ = dev_{e}(k)$, $k \not\vDash h$, and $e\wedge \alpha$ is consistent:
+**Hempelian confirmation (extended)** For any $h, e, k \in {\mathbf{L}}$ such that $e$ contains individual constants only (no quantifier), $k$ contains quantifiers only (no individual constant), $\alpha\ = dev_{e}(k)$, $k \not\vDash h$, and $e\wedge \alpha$ is consistent:
 
-1. $e$ *directly Hempel-confirms* $h$ *relative to* $k$ if and only if $e\wedge \alpha \vDash dev_{e}(h)$; $e$ *Hempel-confirms* $h$ *relative to* $k$ if and only if, for some $s \in \bL, e\wedge \alpha \vDash dev_{e}(s)$ and $s\wedge k \vDash h$;
-2. $e$ *directly Hempel-disconfirms* $h$ *relative to* $k$ if and only if $e\wedge \alpha \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ *relative to* $k$ if and only if, for some $s\in \bL, e\wedge k \vDash dev_{e}(s)$ and $s\wedge k \vDash \neg h$;
+1. $e$ *directly Hempel-confirms* $h$ *relative to* $k$ if and only if $e\wedge \alpha \vDash dev_{e}(h)$; $e$ *Hempel-confirms* $h$ *relative to* $k$ if and only if, for some $s \in {\mathbf{L}}, e\wedge \alpha \vDash dev_{e}(s)$ and $s\wedge k \vDash h$;
+2. $e$ *directly Hempel-disconfirms* $h$ *relative to* $k$ if and only if $e\wedge \alpha \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ *relative to* $k$ if and only if, for some $s\in {\mathbf{L}}, e\wedge k \vDash dev_{e}(s)$ and $s\wedge k \vDash \neg h$;
 3. $e$ *is Hempel-neutral* for $h$ *relative to* $k$ otherwise.
 
 One can see that in the above definition *α* includes the $e$-development of further general auxiliary hypotheses (in fact, equations as applied to specific established values, in typical examples from Glymour 1980a)[^glymour-1980a], where such hypotheses are meant to be conjoined in a single statement $k$ for convenience. This implies that the only terms occurring (non-vacuously) in *α* are individual constants already occurring (non-vacuously) in $e$. For an empty $k$ (that is, tautologous: $k = \top$), *α* must be empty too, and the original (restricted) definition of Hempelian confirmation applies. As for the proviso that $k \not\vDash h$, it rules out undesired cases of circularity—akin to so-called “macho” bootstrap confirmation, as discussed in Earman and Glymour 1988 (for more on Glymour’s theory and its implications, see Douven and Meijs 2006, and references therein)[^douven-2006].
@@ -103,7 +103,7 @@ One can see that in the above definition *α* includes the $e$-development of fu
 
 The central idea of hypothetico-deductive (HD) confirmation can be roughly described as “deduction-in-reverse”: evidence is said to confirm a hypothesis in case the latter, while not entailed by the former, is able to entail it, with the help of suitable auxiliary hypotheses and assumptions. The basic version (sometimes labelled “naïve”) of the HD notion of confirmation can be spelled out thus:
 
-**HD-confirmation** For any $h, e, k \in \bL$ such that $h\wedge k$ is consistent:
+**HD-confirmation** For any $h, e, k \in {\mathbf{L}}$ such that $h\wedge k$ is consistent:
 
 1. $e$ *HD-confirms* $h$ *relative to* $k$ if and only if $h\wedge k \vDash e$ and $k \not\vDash e$;
 2. $e$ *HD-disconfirms* $h$ *relative to* $k$ if and only if $h\wedge k \vDash \neg e$, and $k \not\vDash \neg e$;
@@ -115,11 +115,11 @@ Note that clause (ii) above represents HD-disconfirmation as plain logical incon
 
 HD-confirmation and Hempelian confirmation convey different intuitions (see Huber 2008a for an original analysis)[^huber-2008a]. They are, in fact, distinct and strictly incompatible notions. This will be effectively illustrated by the consideration of the following conditions.
 
-**Entailment condition** (EC) For any $h,e,k \in \bL$, if $e\wedge k$ is consistent, $e\wedge k \vDash h$ and $k \not\vDash h$, then $e$ confirms $h$ relative to $k$.
+**Entailment condition** (EC) For any $h,e,k \in {\mathbf{L}}$, if $e\wedge k$ is consistent, $e\wedge k \vDash h$ and $k \not\vDash h$, then $e$ confirms $h$ relative to $k$.
 
-**Confirmation complementarity** (CC) For any $h, e, k \in \bL$, $e$ confirms $h$ relative to $k$ if and only if $e$ disconfirms $\neg h$ relative to $k$.
+**Confirmation complementarity** (CC) For any $h, e, k \in {\mathbf{L}}$, $e$ confirms $h$ relative to $k$ if and only if $e$ disconfirms $\neg h$ relative to $k$.
 
-**Special consequence condition** (SCC) For any $h, e, k \in \bL$, if $e$ confirms $h$ relative to $k$ and $h\wedge k \vDash h^*$, then $e$ confirms $h^*$ relative to $k$.
+**Special consequence condition** (SCC) For any $h, e, k \in {\mathbf{L}}$, if $e$ confirms $h$ relative to $k$ and $h\wedge k \vDash h^*$, then $e$ confirms $h^*$ relative to $k$.
 
 On the implicit proviso that $k$ is empty (that is, tautologous: $k = \top$), Hempel (1943, 1945)[^hempel-1943][^hempel-1945] himself had put forward (EC) and (SCC) as compelling adequacy conditions for any theory of confirmation, and devised his own proposal accordingly. As for (CC), he took it as a plain definitional truth (1943, 127). Moreover, Hempelian confirmation (extended) satisfies all conditions above (of course, for arguments $h$, $e$ and $k$ for which it is defined). HD-confirmation, on the contrary, violates all of them. Let us briefly discuss each one in turn.
 
@@ -127,7 +127,7 @@ It is rather common for a theory of ampliative (non-deductive) reasoning to reta
 
 The violation of (EC) and (CC) by HD-confirmation is arguably a reason for concern, for those conditions seem highly plausible. The special consequence condition (SCC), on the other hand, deserves separate and careful consideration. As we will see later on, (SCC) is a strong constraint, and far from sacrosanct. For now, let us point out one major philosophical motivation in its favor. (SCC) has often been invoked as a means to ensure the fulfilment of the following condition (see, e.g., Hesse 1975, 88; Horwich 1983, 57)[^hesse-1975][^horwich-1983]:
 
-**Predictive inference condition** (PIC) For any $e, k \in \bL$, if $e$ confirms $\forall x(Fx \rightarrow Gx)$ relative to $k$, then $e$ confirms $F(a) \rightarrow G(a)$ relative to $k$.
+**Predictive inference condition** (PIC) For any $e, k \in {\mathbf{L}}$, if $e$ confirms $\forall x(Fx \rightarrow Gx)$ relative to $k$, then $e$ confirms $F(a) \rightarrow G(a)$ relative to $k$.
 
 In fact, (PIC) readily follows from (SCC) and so it is satisfied by Hempel’s theory. It says that, if evidence $e$ confirms “all $F$s are $G$s”, then it also confirms that a further object will be $G$ if it is $F$. Notably, this does not hold for HD-confirmation. Here is why. Given $k = Fa$ (i.e., the assumption that $a$ comes from the $F$ population), we have that $e = Ga$ HD-confirms $h = \forall x(Fx \rightarrow Gx)$, because the latter entails the former (given $k$). (That’s the HD reconstruction of Nicod’s insight, see below.) We also have, of course, that $h$ entails $h^* = Fb \rightarrow Gb$. And yet, contrary to (PIC), since $h^*$ does not entail $e$ (given $k$), it is not HD-confirmed by it either. The troubling conclusion is that the observation that a swan is white (or that a million of them are, for that matters) does not HD-confirm the prediction that a further swan will be found to be white.
 
@@ -163,7 +163,7 @@ The issues above look contrived and artificial to some people’s taste—even a
 
 It is fair to say that, at its roots, the kind of challenges that the HD framework faces with scientific reasoning is not so different from the main puzzles that arise from philosophical considerations of a more formal kind. Still, the two areas turn out to be complementary in important ways. The following statement will serve as a useful starting point to extend the scope of our discussion.
 
-**Underdetermination Theorem (UT) for “naïve” HD-confirmation** For any contingent $h, e \in \bL$, if $h$ and $e$ are logically consistent, there exists some $k \in \bL$ such that $e$ HD-confirms $h$ relative to $k$.
+**Underdetermination Theorem (UT) for “naïve” HD-confirmation** For any contingent $h, e \in {\mathbf{L}}$, if $h$ and $e$ are logically consistent, there exists some $k \in {\mathbf{L}}$ such that $e$ HD-confirms $h$ relative to $k$.
 
 (UT) is an elementary logical fact that has been long recognized (see, e.g., Glymour 1980a, 36)[^glymour-1980a]. In purely formal terms, just positing $k = h \rightarrow e$ will do for a proof. To appreciate how (UT) can spark any philosophical interest, one has to combine it with some insightful remarks first put forward by Pierre Duhem (1906)[^duhem-1906] and then famously revived by Quine (1951)[^quine-1951] in a more radical style. (Indeed, (UT) essentially amounts to the “entailment version” of “Quinean underdetermination” in Laudan 1990, 274.)
 
@@ -211,7 +211,7 @@ Of course, many intermediate positions exist between extreme forms of permissivi
 
 ### 3.1 Probabilistic confirmation as *firmness*
 
-Let us consider a set $\bP$ of probability functions representing possible states of belief about a domain that is described in a finite language $L$ with $\bL$ the set of its closed sentences. From now on, unless otherwise specified, whenever considering some $h, e, k \in \bL$ and $P \in \bP$, we will invariably rely on the following provisos:
+Let us consider a set ${\mathbf{P}}$ of probability functions representing possible states of belief about a domain that is described in a finite language $L$ with ${\mathbf{L}}$ the set of its closed sentences. From now on, unless otherwise specified, whenever considering some $h, e, k \in {\mathbf{L}}$ and $P \in {\mathbf{P}}$, we will invariably rely on the following provisos:
 
 1. both $e\wedge k$ and $h\wedge k$ are consistent;
 2. $P(e\wedge k), P(h\wedge k) \gt 0;$
@@ -221,31 +221,31 @@ Let us consider a set $\bP$ of probability functions representing possible state
 
 (These assumptions are convenient and critical for technical reasons, but not entirely innocent. Festa 1999 and Kuipers 2000, 44 ff., discuss some limiting cases that are left aside here owing to these constraints.)[^festa-1999][^kuipers-2000]
 
-A probabilistic theory of confirmation can be spelled out through the definition of a function $C_{P}(h, e\mid k): \{\bL^3 \times \bP\} \rightarrow \Re$ representing the degree of confirmation that hypothesis $h$ receives from evidence $e$ relative to $k$ and probability function $P$. $C_{P}(h,e\mid k)$ will then have relevant probabilities as its building blocks, according to the following basic postulate of probabilistic confirmation:
+A probabilistic theory of confirmation can be spelled out through the definition of a function $C_{P}(h, e\mid k): \{{\mathbf{L}}^3 \times {\mathbf{P}}\} \rightarrow \Re$ representing the degree of confirmation that hypothesis $h$ receives from evidence $e$ relative to $k$ and probability function $P$. $C_{P}(h,e\mid k)$ will then have relevant probabilities as its building blocks, according to the following basic postulate of probabilistic confirmation:
 
-**(P0) Formality** There exists a function $g$ such that, for any $h, e, k \in \bL$ and any $P \in \bP$, $C_{P}(h,e\mid k) = g[P(h\wedge e\mid k),P(h\mid k),P(e\mid k)]$.
+**(P0) Formality** There exists a function $g$ such that, for any $h, e, k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}}$, $C_{P}(h,e\mid k) = g[P(h\wedge e\mid k),P(h\mid k),P(e\mid k)]$.
 
 Note that the probability distribution over the algebra generated by $h$ and $e$, conditional on $k$, is entirely determined by $P(h\wedge e\mid k)$, $P(h\mid k)$ and $P(e\mid k)$. Hence, (P0) simply states that $C_{P}(h, e\mid k)$ depends on that distribution, and nothing else. (The label for this assumption is taken from Tentori, Crupi, and Osherson 2007, 2010.)[^crupi-2010][^crupi-2010-2][^crupi-2007][^tentori-2007][^tentori-2010]
 
 Hempelian and HD confirmation, as discussed above, are *qualitative* theories of confirmation. They only tell us *whether* evidence $e$ confirms (disconfirms) hypothesis $h$ given $k$. However, assessments of the *amount* of support that some evidence brings to a hypothesis are commonly involved in scientific reasoning, as well as in other domains, if only in the form of *comparative* judgments such as “hypothesis $h$ is more strongly confirmed by $e_{1}$ than by $e_{2}$” or “$e$ confirms $h_{1}$ to a greater extent than $h_{2}$”. Consider, for instance, the following principle, a veritable cornerstone of probabilistic confirmation in all of its variations (see Crupi, Chater, and Tentori 2013 for a list of references)[^crupi-2013][^crupi-2013-2]:
 
-**(P1) Final probability** For any $h,e_{1},e_{2},k \in \bL$ and any $P \in \bP$, $C_{P}(h,e_{1}\mid k) \gtreqless C_{P}(h, e_{2}\mid k)$ if and only if $P(h\mid e_{1} \wedge k) \gtreqless P(h\mid e_{2} \wedge k).$
+**(P1) Final probability** For any $h,e_{1},e_{2},k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}}$, $C_{P}(h,e_{1}\mid k) \gtreqless C_{P}(h, e_{2}\mid k)$ if and only if $P(h\mid e_{1} \wedge k) \gtreqless P(h\mid e_{2} \wedge k).$
 
 (P1) is itself a comparative, or *ordinal*, principle, stating that, for any fixed hypothesis $h$, the final (or posterior) probability and confirmation always move in the same direction in the light of data, $e$ (given $k$). Interestingly, (P0) and (P1) are already sufficient to single out one traditional class of measures of probabilistic confirmation, if conjoined with the following (see Crupi and Tentori 2016, 656, Schippers 2017, and also Törnebohm 1966, 81)[^crupi-2016][^schippers-2017][^törnebohm-1966]:
 
-**(P2) Local equivalence** For any $h_{1},h_{2},e,k \in \bL$ and any $P\in \bP$, if $h_{1}$ and $h_{2}$ are logically equivalent given $e$ and $k$, then $C_{P}(h_{1},e\mid k) = C_{P}(h_{2}, e\mid k).$
+**(P2) Local equivalence** For any $h_{1},h_{2},e,k \in {\mathbf{L}}$ and any $P\in {\mathbf{P}}$, if $h_{1}$ and $h_{2}$ are logically equivalent given $e$ and $k$, then $C_{P}(h_{1},e\mid k) = C_{P}(h_{2}, e\mid k).$
 
 The following can then be shown:
 
-**Theorem 1** (P0), (P1) and (P2) hold if and only if there exists a strictly increasing function $f$ such that, for any $h, e, k \in \bL$ and any $P \in \bP$, $C_{P}(h, e\mid k) = f[P(h\mid e\wedge k)]$.
+**Theorem 1** (P0), (P1) and (P2) hold if and only if there exists a strictly increasing function $f$ such that, for any $h, e, k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}}$, $C_{P}(h, e\mid k) = f[P(h\mid e\wedge k)]$.
 
-Theorem 1 provides a simple axiomatic characterization of the class of confirmation functions that are strictly increasing with the final probability of the hypothesis given the evidence (and $k$) (proven in Schippers 2017)[^schippers-2017]. All the functions in this class are *ordinally equivalent*, meaning that they imply the same rank order of $C_{P}(h, e\mid k)$ and $C_{P^*}(h^*,e^*\mid k^*)$ for any $h, h^*,e, e^*,k, k^* \in \bL$ and any $P, P^* \in \bP.$
+Theorem 1 provides a simple axiomatic characterization of the class of confirmation functions that are strictly increasing with the final probability of the hypothesis given the evidence (and $k$) (proven in Schippers 2017)[^schippers-2017]. All the functions in this class are *ordinally equivalent*, meaning that they imply the same rank order of $C_{P}(h, e\mid k)$ and $C_{P^*}(h^*,e^*\mid k^*)$ for any $h, h^*,e, e^*,k, k^* \in {\mathbf{L}}$ and any $P, P^* \in {\mathbf{P}}.$
 
 By (P0), (P1) and (P2), we thus have $C_{P}(h, e\mid k) = f[P(h\mid e \wedge k)]$, implying that the more likely $h$ is given the evidence the more it is confirmed. This approach explicates confirmation precisely as the *overall credibility* of a hypothesis (*firmness* is Carnap’s 1950/1962 telling term, xvi)[^carnap-1950]. In this view, “Bayesian confirmation theory is little more than the examination of [the] properties” of the posterior probability function (Howson 2000, 179)[^howson-2000].
 
 As we will see, the ordinal level of analysis is a solid and convenient middle ground between a purely qualitative and a thoroughly quantitative (metric) notion of confirmation. To begin with, ordinal notions are in general sufficient to move “upwards” to the qualitative level as follows:
 
-**Qualitative confirmation from ordinal relations** (QC) For any $h, e, k \in \bL$ and any $P \in \bP$:
+**Qualitative confirmation from ordinal relations** (QC) For any $h, e, k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}}$:
 
 * $e$ $C_{P}$-*confirms* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) \gt C_{P}(\neg h, e\mid k);$
 * $e$ $C_{P}$-*disconfirms* $h$ *relative to* $k$ if and only if $C_{P}(h, e\mid k) \lt C_{P}(\neg h, e\mid k);$
@@ -253,13 +253,13 @@ As we will see, the ordinal level of analysis is a solid and convenient middle g
 
 Given Theorem 1, (P0), (P1) and (P2) can be combined with the definitions in (QC) to derive the following qualitative notion of probabilistic confirmation as firmness:
 
-**Confirmation as firmness ($F$-confirmation, qualitative)** For any $h, e, k \in \bL$ and any $P \in \bP$:
+**Confirmation as firmness ($F$-confirmation, qualitative)** For any $h, e, k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}}$:
 
-* $e$ $F$-*confirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \gt \bfrac{1}{2};$
-* $e$ $F$-*disconfirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \lt \bfrac{1}{2};$
-* $e$ *is* $F$-*neutral for* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) = \bfrac{1}{2}.$
+* $e$ $F$-*confirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \gt {^{1}\unicode{x2044}_{2}};$
+* $e$ $F$-*disconfirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) \lt {^{1}\unicode{x2044}_{2}};$
+* $e$ *is* $F$-*neutral for* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k) = {^{1}\unicode{x2044}_{2}}.$
 
-The point of qualitative $F$-confirmation is thus straightforward: $h$ is said to be (dis)confirmed by $e$ (given $k$) if it is more likely than not to be true (false). (Sometimes a threshold higher than a probability $\bfrac{1}{2}$ is identified, but this complication would add little for our present purposes.)
+The point of qualitative $F$-confirmation is thus straightforward: $h$ is said to be (dis)confirmed by $e$ (given $k$) if it is more likely than not to be true (false). (Sometimes a threshold higher than a probability ${^{1}\unicode{x2044}_{2}}$ is identified, but this complication would add little for our present purposes.)
 
 The ordinal notion of confirmation is of high theoretical significance because ordinal divergences, unlike purely quantitative differences, imply opposite comparative judgments for some evidence-hypothesis pairs. A refinement from the ordinal to a properly quantitative level is also be of interest, however, and much useful for tractability and applications. For example, one can have 0 as a convenient neutrality threshold for confirmation as firmness, provided that the following functional representation is adopted (see Peirce 1878 for an early occurrence)[^peirce-1878]:
 
@@ -269,7 +269,7 @@ $$\begin{align} F(h,e\mid k) & = \log\left[\frac{P(h\mid e \wedge k)}{P(\neg h\m
 
 A quantitative requirement that is often put forward is the following stringent form of additivity:
 
-**Strict additivity** (SA) For any $h, e_{1},e_{2},k \in \bL$ and any $P \in \bP$, $\ \ \ C_{P}(h, e_{1} \wedge e_{2}\mid k) = C_{P}(h, e_{1}\mid k) + C_{P}(h, e_{2}\mid e_{1} \wedge k).$
+**Strict additivity** (SA) For any $h, e_{1},e_{2},k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}}$, $\ \ \ C_{P}(h, e_{1} \wedge e_{2}\mid k) = C_{P}(h, e_{1}\mid k) + C_{P}(h, e_{2}\mid e_{1} \wedge k).$
 
 Although extraneous to $F$-confirmation, Strict Additivity will prove of use later on for the discussion of further variants of Bayesian confirmation theory.
 
@@ -277,7 +277,7 @@ Although extraneous to $F$-confirmation, Strict Additivity will prove of use lat
 
 Confirmation as firmness shares a number of structural properties with Hempelian confirmation. It satisfies the Special Consequence Condition, thus the Predictive Inference Condition too. It satisfies the Entailment Condition and, in virtue of (P1), extends it smoothly to the following ordinal counterpart:
 
-**Entailment condition (ordinal extension)** (EC-Ord) For any $h, e_{1},e_{2},k\in \bL$ such that $k \not\vDash h$ and any $P \in \bP$ :
+**Entailment condition (ordinal extension)** (EC-Ord) For any $h, e_{1},e_{2},k\in {\mathbf{L}}$ such that $k \not\vDash h$ and any $P \in {\mathbf{P}}$ :
 
 1. if, $e_{1}\wedge k \vDash h$ and $e_{2}\wedge k \not\vDash h$, then $h$ is more confirmed by $e_{1}$ than by $e_{2}$ relative to $k$, that is, $C_{P}(h, e_{1}\mid k) \gt C_{P}(h, e_{2}\mid k);$
 2. if, $e_{1}\wedge k\vDash h$ and $e_{2}\wedge k\vDash h,$ then $h$ is equally confirmed by $e_{1}$ and by $e_{2}$ relative to $k$, that is, $C_{P}(h, e_{1}\mid k) = C_{P}(h, e_{2}\mid k).$
@@ -286,13 +286,13 @@ According to (EC-Ord) not only is classical entailment retained as a case of con
 
 $F$-confirmation also satisfies Confirmation Complementarity and, moreover, extends it to its appealing ordinal counterpart (see Crupi, Festa, and Buttasi 2010, 85–86)[^crupi-2010][^crupi-2010-2], that is:
 
-**Confirmation complementarity (ordinal extension)** (CC-Ord) $C_{P}(\neg h, e\mid k)$ is a strictly decreasing function of $C_{P}(h, e\mid k)$, that is, for any $h, h^*,e, e^*,k \in \bL$ and any $P\in \bP,$ $C_{P}(h, e\mid k)\gtreqless C_{P}(h^*,e^*\mid k)$ if and only if $C_{P}(\neg h, e\mid k) \lesseqgtr C_{P}(\neg h^*,e^*\mid k).$
+**Confirmation complementarity (ordinal extension)** (CC-Ord) $C_{P}(\neg h, e\mid k)$ is a strictly decreasing function of $C_{P}(h, e\mid k)$, that is, for any $h, h^*,e, e^*,k \in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k)\gtreqless C_{P}(h^*,e^*\mid k)$ if and only if $C_{P}(\neg h, e\mid k) \lesseqgtr C_{P}(\neg h^*,e^*\mid k).$
 
 (CC-Ord) neatly reflects Keynes’ (1921, 80) remark that “an argument is always as near to proving or disproving a proposition, as it is to disproving or proving its contradictory”. Indeed, quantitatively, the measure $F(h, e\mid k)$ instantiates Confirmation Complementarity in a simple and elegant way, that is, it satisfies $C_{P}(h, e\mid k) = -C_{P}(\neg h, e\mid k).$
 
 $F$-confirmation also implies another attractive quantitative result, alleviating the ailments of the irrelevant conjunction paradox. In the statement below, indicating this result, the *irrelevance* of $c$ for hypothesis $h$ and evidence $e$ (relative to $k$) is meant to amount to the probabilistic independence of $c$ from $h, e$ and their conjunction (given $k$), that is, to $P(h \wedge c\mid k) = P(h\mid k)P(c\mid k),$ $P(e \wedge c\mid k) = P(e\mid k)P(c\mid k)$, and $P(h \wedge e \wedge c\mid k) = P(h \wedge e\mid k)P(c\mid k)$, respectively.
 
-**Confirmation upon irrelevant conjunction (ordinal solution)** (CIC) For any $h, e, c, k \in \bL$ and any $P \in \bP,$ if $e$ confirms $h$ relative to $k$ and $c$ is irrelevant for $h$ and $e$ relative to $k$, then $\ \ \ C_{P}(h, e\mid k) \gt C_{P}(h \wedge c, e\mid k).$
+**Confirmation upon irrelevant conjunction (ordinal solution)** (CIC) For any $h, e, c, k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}},$ if $e$ confirms $h$ relative to $k$ and $c$ is irrelevant for $h$ and $e$ relative to $k$, then $\ \ \ C_{P}(h, e\mid k) \gt C_{P}(h \wedge c, e\mid k).$
 
 So, even in case it is qualitatively preserved across the tacking of $c$ onto $h$, the positive confirmation afforded by $e$ is at least bound to quantitatively *decrease* thereby.
 
@@ -307,7 +307,7 @@ In both cases, whether $e$ $F$-confirms $h$ or not (relative to $k$) critically 
 
 For the purposes of our discussion, the following condition reveals another debatable aspect of the firmness explication of confirmation.
 
-**Consistency condition** (Cons) For any $h, h^*,e, k \in \bL$ and any $P \in \bP$, if $k \vDash \neg(h\wedge h^*)$ then $e$ confirms $h$ given $k$ if and only if $e$ disconfirms $h^*$ given $k$.
+**Consistency condition** (Cons) For any $h, h^*,e, k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}}$, if $k \vDash \neg(h\wedge h^*)$ then $e$ confirms $h$ given $k$ if and only if $e$ disconfirms $h^*$ given $k$.
 
 (Cons) says that evidence $e$ can never confirm incompatible hypotheses. But consider, by way of illustration, a clinical case of an infectious disease of unknown origin, and suppose that $e$ is the failure of antibiotic treatment. Arguably, there is nothing wrong in saying that, by discrediting bacteria as possible causes, the evidence confirms (viz. provides some support for) any of a number of alternative viral diagnoses. This judgment clashes with (Cons), though, which then seems an overly strong constraint.
 
@@ -317,11 +317,11 @@ Notably, (Cons) was defended by Hempel (1945)[^hempel-1945] and, in fact, one ca
 
 We’ve seen that the firmness notion of probabilistic confirmation can be singled out through one ordinal constraint, (P2), in addition to the fundamental principles (P0)–(P1). The counterpart condition for the so-called *relevance* notion of probabilistic confirmation is the following:
 
-**(P3) Tautological evidence** For any $h_{1},h_{2},k\in \bL$ and any $P\in \bP$, $C_{P}(h_{1},\top \mid k) = C_{P}(h_{2},\top \mid k).$
+**(P3) Tautological evidence** For any $h_{1},h_{2},k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}}$, $C_{P}(h_{1},\top \mid k) = C_{P}(h_{2},\top \mid k).$
 
 (P3) implies that any hypothesis is equally “confirmed” by empty evidence. We will say that $C_{P}(h, e\mid k)$ represents the probabilistic relevance notion of confirmation, or relevance-confirmation, if and only if it satisfies (P0), (P1) and (P3). These conditions are sufficient to derive the following, purely qualitative principle, according to the definitional method in (QC) above (see Crupi and Tentori 2014, 82, and Crupi 2015)[^crupi-2015][^crupi-2014].
 
-**Probabilistic relevance confirmation (qualitative)** For any $h, e, k \in \bL$ and any $P\in \bP:$
+**Probabilistic relevance confirmation (qualitative)** For any $h, e, k \in {\mathbf{L}}$ and any $P\in {\mathbf{P}}:$
 
 * $e$ *relevance-confirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k)\gt P(h\mid k);$
 * $e$ *relevance-disconfirms* $h$ *relative to* $k$ if and only if $P(h\mid e \wedge k)\lt P(h\mid k);$
@@ -333,9 +333,9 @@ The qualitative notions of confirmation as firmness and as relevance are demonst
 
 The qualitative notion of relevance confirmation already has some interesting consequences. It implies, for instance, the following remarkable fact:
 
-**Complementary Evidence** (CompE) For any $h, e, k\in \bL$ and any $P\in \bP,$ $e$ confirms $h$ relative to $k$ if and only if $\neg e$ disconfirms $h$ relative to $k.$
+**Complementary Evidence** (CompE) For any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $e$ confirms $h$ relative to $k$ if and only if $\neg e$ disconfirms $h$ relative to $k.$
 
-The importance of (CompE) can be illustrated as follows. Consider the case of a father suspected of abusing his child. Suppose that the child does claim that s/he has been abused (label this evidence $e$). A forensic psychiatrist, when consulted, declares that this confirms guilt $(h)$. Alternatively, suppose that the child is asked and does *not* report having been abused $(\neg e).$ As pointed out by Dawes (2001)[^dawes-2001], it may well happen that a forensic psychiatrist will nonetheless interpret *this* as evidence confirming guilt (suggesting that violence has prompted the child’s denial). One might want to argue that, other things being equal, this kind of “heads I win, tails you lose” judgment would be inconsistent, and thus in principle untenable. Whoever concurs with this line of argument (as Dawes 2001 himself did)[^dawes-2001] is likely to be relying on the relevance notion of confirmation. In fact, no other notion of confirmation considered so far provides a general foundation for this judgment. $F$-confirmation, in particular, would not do, for it does allow that both $e$ and $\neg e$ confirm $h$ (relative to $k$). This is because, mathematically, it is perfectly possible for both $P(h\mid e \wedge k)$ and $P(h\mid \neg e \wedge k)$ to be arbitrarily high above $\bfrac{1}{2}.$ Condition (CompE), on the contrary, ensures that *only one* between the complementary statements $e$ and $\neg e$ can confirm hypothesis $h$ (relative to $k$). (To be precise, HD-confirmation also satisfies condition CompE, yet it would fail the above example all the same, although for a different reason, that is, because the connection between $h$ and $e$ is plausibly one of probabilistic dependence but not of logical entailment.)
+The importance of (CompE) can be illustrated as follows. Consider the case of a father suspected of abusing his child. Suppose that the child does claim that s/he has been abused (label this evidence $e$). A forensic psychiatrist, when consulted, declares that this confirms guilt $(h)$. Alternatively, suppose that the child is asked and does *not* report having been abused $(\neg e).$ As pointed out by Dawes (2001)[^dawes-2001], it may well happen that a forensic psychiatrist will nonetheless interpret *this* as evidence confirming guilt (suggesting that violence has prompted the child’s denial). One might want to argue that, other things being equal, this kind of “heads I win, tails you lose” judgment would be inconsistent, and thus in principle untenable. Whoever concurs with this line of argument (as Dawes 2001 himself did)[^dawes-2001] is likely to be relying on the relevance notion of confirmation. In fact, no other notion of confirmation considered so far provides a general foundation for this judgment. $F$-confirmation, in particular, would not do, for it does allow that both $e$ and $\neg e$ confirm $h$ (relative to $k$). This is because, mathematically, it is perfectly possible for both $P(h\mid e \wedge k)$ and $P(h\mid \neg e \wedge k)$ to be arbitrarily high above ${^{1}\unicode{x2044}_{2}}.$ Condition (CompE), on the contrary, ensures that *only one* between the complementary statements $e$ and $\neg e$ can confirm hypothesis $h$ (relative to $k$). (To be precise, HD-confirmation also satisfies condition CompE, yet it would fail the above example all the same, although for a different reason, that is, because the connection between $h$ and $e$ is plausibly one of probabilistic dependence but not of logical entailment.)
 
 Remarks such as the foregoing have induced some contemporary Bayesian theorists to dismiss the notion of confirmation as firmness altogether, concluding with I.J. Good (1968, 134)[^good-1968] that “if you had $P(h\mid e \wedge k)$ close to unity, but less than $P(h\mid k)$, you *ought not* to say that $h$ was confirmed by $e$” (also see Salmon 1975, 13)[^salmon-1975]. Let us follow this suggestion and proceed to consider the ordinal (and quantitative) notions of relevance confirmation.
 
@@ -343,19 +343,19 @@ Remarks such as the foregoing have induced some contemporary Bayesian theorists 
 
 Just as with firmness, the ordinal analysis of relevance confirmation can be characterized axiomatically. With the relevance notion, however, a larger set of options arises. Consider the following principles.
 
-**(P4) Disjunction of alternative hypotheses** For any $e, h_{1},h_{2},k\in \bL$ and any $P\in \bP,$ if $k\vDash \neg (h_{1} \wedge h_{2})$, then $C_{P}(h_{1},e\mid k) \gtreqless C_{P}(h_{1} \vee h_{2},e\mid k)$ if and only if $P(h_{2}\mid e \wedge k)\gtreqless P(h_{2}\mid k).$
+**(P4) Disjunction of alternative hypotheses** For any $e, h_{1},h_{2},k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ if $k\vDash \neg (h_{1} \wedge h_{2})$, then $C_{P}(h_{1},e\mid k) \gtreqless C_{P}(h_{1} \vee h_{2},e\mid k)$ if and only if $P(h_{2}\mid e \wedge k)\gtreqless P(h_{2}\mid k).$
 
-**(P5) Law of likelihood** For any $e, h_{1}, h_{2}, k\in \bL$ and any $P\in \bP,$ $C_{P}(h_{1}, e\mid k)\gtreqless C_{P}(h_{2}, e\mid k)$ if and only if $P(e\mid h_{1} \wedge k)\gtreqless P(e\mid h_{2} \wedge k).$
+**(P5) Law of likelihood** For any $e, h_{1}, h_{2}, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h_{1}, e\mid k)\gtreqless C_{P}(h_{2}, e\mid k)$ if and only if $P(e\mid h_{1} \wedge k)\gtreqless P(e\mid h_{2} \wedge k).$
 
-**(P6) Modularity (for conditionally independent data)** For any $e_{1},e_{2},h, k\in \bL$ and any $P\in \bP,$ if $P(e_{1}\mid \pm h \wedge e_{2} \wedge k)=P(e_{1}\mid \pm h \wedge k),$ then $C_{P}(h, e_{1}\mid e_{2} \wedge k) = C_{P}(h, e_{1}\mid k).$
+**(P6) Modularity (for conditionally independent data)** For any $e_{1},e_{2},h, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ if $P(e_{1}\mid \pm h \wedge e_{2} \wedge k)=P(e_{1}\mid \pm h \wedge k),$ then $C_{P}(h, e_{1}\mid e_{2} \wedge k) = C_{P}(h, e_{1}\mid k).$
 
 All the above conditions occur more or less widely in the literature (see Crupi, Chater, and Tentori 2013 and Crupi and Tentori 2016 for references and discussion)[^crupi-2013][^crupi-2016][^crupi-2013-2]. Interestingly, they’re all pairwise incompatible on the background of the Formality and the Final Probability principles (P0 and P1 above). Indeed, they sort out the relevance notion of confirmation into three distinct, classic families of measures, as follows (Crupi, Chater, and Tentori 2013; Crupi and Tentori 2016; Heckerman 1988; Merin 2021; Sprenger and Hartmann 2020, Ch. 1)[^crupi-2013][^crupi-2016][^crupi-2013-2][^heckerman-1988][^merin-2021]:
 
 **Theorem 2** Given (P0) and (P1):
 
-1. (P4) holds if and only if $C_{P}(h, e\mid k)$ is a *probability difference measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in \bL$ and any $P\in \bP,$ $C_{P}(h, e\mid k) = f[P(h\mid e \wedge k) - P(h\mid k)];$
-2. (P5) holds if and only if $C_{P}(h, e\mid k)$ is a *probability ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in \bL$ and any $P\in \bP,$ $C_{P}(h, e\mid k) =f[\frac{P(h\mid e \wedge k)}{P(h\mid k)}];$
-3. (P6) holds if and only if $C_{P}(h, e\mid k)$ is a *likelihood ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in \bL$ and any $P\in \bP,$ $C_{P}(h, e\mid k) =f[\frac{P(e\mid h \wedge k)}{P(e\mid \neg h \wedge k)}].$
+1. (P4) holds if and only if $C_{P}(h, e\mid k)$ is a *probability difference measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) = f[P(h\mid e \wedge k) - P(h\mid k)];$
+2. (P5) holds if and only if $C_{P}(h, e\mid k)$ is a *probability ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) =f[\frac{P(h\mid e \wedge k)}{P(h\mid k)}];$
+3. (P6) holds if and only if $C_{P}(h, e\mid k)$ is a *likelihood ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) =f[\frac{P(e\mid h \wedge k)}{P(e\mid \neg h \wedge k)}].$
 
 If a strictly additive behavior (SA above) is imposed, one functional form is singled out for the quantitative representation of confirmation corresponding to each of the clauses above:
 
@@ -373,13 +373,13 @@ Before discussing briefly this set of alternative quantitative measures of relev
 
 The confirmation-theoretic counterparts are fairly straightforward:
 
-**(P7) Contraposition of confirmation** For any $e, h, k\in \bL$ and any $P\in \bP,$ if $e$ relevance-confirms $h$ relative to $k,$ then $C_{P}(h, e\mid k) = C_{P}(\neg e,\neg h\mid k).$
+**(P7) Contraposition of confirmation** For any $e, h, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ if $e$ relevance-confirms $h$ relative to $k,$ then $C_{P}(h, e\mid k) = C_{P}(\neg e,\neg h\mid k).$
 
-**(P8) Commutativity of disconfirmation** For any $e, h, k \in \bL$ and any $P \in \bP,$ if $e$ relevance-disconfirms $h$ relative to $k$, then $C_{P}(h, e\mid k) = C_{P}(e, h\mid k).$
+**(P8) Commutativity of disconfirmation** For any $e, h, k \in {\mathbf{L}}$ and any $P \in {\mathbf{P}},$ if $e$ relevance-disconfirms $h$ relative to $k$, then $C_{P}(h, e\mid k) = C_{P}(e, h\mid k).$
 
 The following can then be proven (Crupi and Tentori 2013)[^crupi-2013][^crupi-2013-2]:
 
-**Theorem 3** Given (P0) and (P1), (P7) and (P8) hold if and only if $C_{P}(h, e\mid k)$ is a *relative distance measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in \bL$ and any $P\in \bP,$ $C_{P}(h, e\mid k) = f[Z(h, e\mid k)],$ where:
+**Theorem 3** Given (P0) and (P1), (P7) and (P8) hold if and only if $C_{P}(h, e\mid k)$ is a *relative distance measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) = f[Z(h, e\mid k)],$ where:
 
 $ Z(h,e\mid k)= \begin{cases} \dfrac{P(h\mid e \wedge k) - P(h\mid k)}{1-P(h\mid k)} & \mbox{if } P(h\mid e \wedge k) \ge P(h\mid k) \\ \\ \dfrac{P(h\mid e \wedge k) - P(h\mid k)}{P(h\mid k)} & \mbox{if } P(h\mid e \wedge k) \lt P(h\mid k) \end{cases} $
 
@@ -393,7 +393,7 @@ Arguments have been offered by Huber (2008b)[^huber-2008b] in favor of $D$, by P
 
 Let us go back to a classical HD case, where the (consistent) conjunction $h \wedge k$ (but not $k$ alone) entails $e.$ The following can be proven:
 
-**Surprising prediction theorem** (SP) For any $e, h, k \in \bL$ and any $P\in \bP$ such that $h \wedge k\vDash e$ and $k\not\vDash e:$
+**Surprising prediction theorem** (SP) For any $e, h, k \in {\mathbf{L}}$ and any $P\in {\mathbf{P}}$ such that $h \wedge k\vDash e$ and $k\not\vDash e:$
 
 1. if $P(e\mid k)\lt 1,$ then $e$ relevance-confirms $h$ relative to $k$ and $C_{P}(h, e\mid k)$ is a decreasing function of $P(e\mid k);$
 2. if $P(e\mid k) = 1,$ then $e$ is relevance-neutral for $h$ relative to $k.$
@@ -449,8 +449,8 @@ $$blite(x) \equiv (ex_{t\le T}(x)\rightarrow black(x)) \wedge (\neg ex_{t\le T}(
 
 As always heretofore, we assume $h = \forall x(raven(x)\rightarrow black(x)),$ $h^* = \forall x(raven(x)\rightarrow blite(x)).$ We then consider the set up where $k = raven(a) \wedge ex_{t\le T}(a),$ $e= black(a),$ and $P(e\mid k)\lt 1.$ Various authors have noted that, with Bayesian relevance confirmation, one has that $P(h\mid k)\gt P(h^*\mid k)$ is sufficient to imply that $C_{P}(h, e\mid k)\gt C_{P}(h^*,e\mid k)$ (see Gaifman 1979, 127–128; Sober 1994, 229–230; and Fitelson 2008, 131)[^fitelson-2008][^gaifman-1979][^sober-1994]. So, as long as the black hypothesis is perceived as initially more credible than its blite counterpart, the former will be more strongly confirmed than the latter. Of course, $P(h\mid k)\gt P(h^*\mid k)$ is an entirely commonsensical assumption, yet these same authors have generally, and quite understandably, failed to see this result as philosophically illuminating. Lacking some interesting, non-question-begging story as to why that inequality should obtain, no solution of the paradox seems to emerge. More modestly, one could point out that a measure of relevance confirmation $C_{P}(h, e\mid k)$ implies (i) and (ii) below.
 
-1. Necessarily (that is, for any $P\in \bP$), $e$ confirms $h$ relative to $k$.
-2. Possibly (that is, for some $P\in \bP$), each one of the following obtains:
+1. Necessarily (that is, for any $P\in {\mathbf{P}}$), $e$ confirms $h$ relative to $k$.
+2. Possibly (that is, for some $P\in {\mathbf{P}}$), each one of the following obtains:
 3. $e$ confirms that a raven will be black if examined after $T$, that is, $(raven(b)\wedge \neg ex_{t\le T}(b)) \rightarrow black(b),$ relative to $k$; *and*
 4. $e$ does *not* confirm that a raven will be white if examined after $T$, that is, $(raven(b)\wedge \neg ex_{t\le T}(b)) \rightarrow white(b),$ relative to $k$.
 
@@ -749,7 +749,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^mill-1843]: Mill, J.S., 1843/1872, *A System of Logic*, Honolulu: University Press of the Pacific, 2002.
 
-[^milne-1996]: Milne, P., 1996, “$\Log[P(h\mid eb)/P(h\mid b)]$ Is the One True Measure of Confirmation”, *Philosophy of Science*, 63: 21–6.
+[^milne-1996]: Milne, P., 1996, “${\mathrm{Log}}[P(h\mid eb)/P(h\mid b)]$ Is the One True Measure of Confirmation”, *Philosophy of Science*, 63: 21–6.
 
 [^milne-2014]: –––, 2014, “Information, Confirmation, and Conditionals”, *Journal of Applied Logic*, 12: 252–262.
 

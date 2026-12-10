@@ -146,46 +146,46 @@ Every uniformly continuous mapping between metric spaces is strongly continuous.
 * If $f$ is strongly continuous and $f(X)$ is totally bounded, then $f$ is uniformly continuous.
 * If $X$ is totally bounded and $f$ is strongly continuous, then $f$ is uniformly continuous.
 
-The proofs of the second and fourth of these results are particularly involved, and introduce a proof technique that has other applications, for example in the theory of convergence of sequences of functions between apartness spaces. Note that we cannot pass, in general, from uniform sequential continuity to uniform continuity without using $\BDN$.
+The proofs of the second and fourth of these results are particularly involved, and introduce a proof technique that has other applications, for example in the theory of convergence of sequences of functions between apartness spaces. Note that we cannot pass, in general, from uniform sequential continuity to uniform continuity without using $\mathsf{BD}\text{-}\mathbf{N}$.
 
 We refer the reader to Chapter 3 of Bridges & Vîță [2011] for more information, including an extensive bibliography, about set-set apartness relations.
 
 ### Point-free topology
 
-In point-free topology the ideal objects (points) $X$ are taken as basic and we group them together in ever narrower so-called *open sets*. The set $O(X)$ of open sets defines the topology, and is required to be closed under arbitrary unions and finite intersections. The open sets are often described in terms of basic open sets, so that every open set may be written as a union of such sets. These basic open sets can be thought of as approximations to the points. To give a specific example, the topology of the real line $\bR$ may be described in terms of the basic open sets
+In point-free topology the ideal objects (points) $X$ are taken as basic and we group them together in ever narrower so-called *open sets*. The set $O(X)$ of open sets defines the topology, and is required to be closed under arbitrary unions and finite intersections. The open sets are often described in terms of basic open sets, so that every open set may be written as a union of such sets. These basic open sets can be thought of as approximations to the points. To give a specific example, the topology of the real line $\mathbf{R}$ may be described in terms of the basic open sets
 
-$$ (p, q) = \{x \in \bR : p \lt x \lt q \} $$
+$$ (p, q) = \{x \in \mathbf{R} : p \lt x \lt q \} $$
 
 where $p$ and $q$ are rational numbers. Each such basic open, an interval with rational endpoints, is specified by finite information and approximates all the real numbers $x$ in the interval.
 
 We may try to reverse the order of concepts, and take the basic opens, or approximations, as fundamental, and derive the ideal objects or points from the opens and their mutual relations. This is what is done in point-free topology, a field which has a long history going back to Wallman [1938], Menger [1940] and in its current form, Ehresmann & Isbell; see Picardo & Pultr [2011]. There is also a precursor in point-free geometry (Whitehead [1919]). We shall here concentrate on *formal topology* (Sambin [1987]), which is a version of *locale theory* (Johnstone [1982], Joyal & Tierney [1984], Picardo & Pultr [2011]), where special consideration has been given to issues of constructivity and predicativity. Some seminal examples in formal topology were developed earlier in Martin-Löf [1970].
 
-A *formal topology* is a triple $\langle A, \le, \cov \rangle$ consisting of a set $A$ of basic opens, a transitive and reflexive relation $\le$ on $A$, and a relation cov between elements of $A$ and subsets of $A$. The relation $a \le b$ is understood as (formal) inclusion, whereas $a$ cov $U$ is read $a$ is covered by $U$. These are supposed to satisfy the following natural axioms.
+A *formal topology* is a triple $\langle A, \le, \mathbin{\mathrm{cov}} \rangle$ consisting of a set $A$ of basic opens, a transitive and reflexive relation $\le$ on $A$, and a relation cov between elements of $A$ and subsets of $A$. The relation $a \le b$ is understood as (formal) inclusion, whereas $a$ cov $U$ is read $a$ is covered by $U$. These are supposed to satisfy the following natural axioms.
 
-* $\mathbf{ER}$ (extension and reflexity): $a \cov U$, whenever $a \le b$ for some $b \in U$
-* $\mathbf{T}$ (transitivity): $a \cov V$, whenever $a \cov U$, and for each $b \in U$, $b \cov V$
-* $\mathbf{L}$ (localization): If $b \cov U$ and $a \le b$, then $a \cov a \downarrow U$, where $$ a \downarrow U \equiv \{x \in A : x \le a \wedge \exists y \in U (x \le y\}). $$
+* $\mathbf{ER}$ (extension and reflexity): $a \mathbin{\mathrm{cov}} U$, whenever $a \le b$ for some $b \in U$
+* $\mathbf{T}$ (transitivity): $a \mathbin{\mathrm{cov}} V$, whenever $a \mathbin{\mathrm{cov}} U$, and for each $b \in U$, $b \mathbin{\mathrm{cov}} V$
+* $\mathbf{L}$ (localization): If $b \mathbin{\mathrm{cov}} U$ and $a \le b$, then $a \mathbin{\mathrm{cov}} a \downarrow U$, where $$ a \downarrow U \equiv \{x \in A : x \le a \wedge \exists y \in U (x \le y\}). $$
 
 A *point* in this topology is an inhabited subset *α* of basic opens which satisfies these conditions:
 
 * $\mathbf{F}$ (filtering): If $a, b \in \alpha$, then there exists $c \in \alpha$ with $c \le a$ and $c \le b$.
-* $\mathbf{S}$ (splitting): If $a \in \alpha$ and $a \cov U$, then for some $b \in U, b \in \alpha$.
+* $\mathbf{S}$ (splitting): If $a \in \alpha$ and $a \mathbin{\mathrm{cov}} U$, then for some $b \in U, b \in \alpha$.
 
 We think of a point as a set of approximations. The filtering property insures that any two approximations have a common refinement, whereas the splitting property allows an approximation to be refined in any way the cover relation allows.
 
 For any set $U \subseteq A$, we let $U^*$ be the set of all points *α* where $a \in U$ for some $a \in \alpha$. It can be shown that the points together with the sets $U^*$ form a point-set topology in the usual sense, and that formal cover implies point-wise cover:
 
-$$ a \cov U \Rightarrow \{a\}^* \subseteq U^*. $$
+$$ a \mathbin{\mathrm{cov}} U \Rightarrow \{a\}^* \subseteq U^*. $$
 
 The converse implication usually fails.
 
-For any $S \subseteq A$, we may define an associated closed subspace of $\bA \equiv\langle A, \le, \cov\rangle$ by redefining the cover relation:
+For any $S \subseteq A$, we may define an associated closed subspace of $\mathbf{A} \equiv\langle A, \le, \mathbin{\mathrm{cov}}\rangle$ by redefining the cover relation:
 
-$$ a \covs U \equiv a \cov S \cup U. $$
+$$ a \mathbin{\mathrm{cov}_S} U \equiv a \mathbin{\mathrm{cov}} S \cup U. $$
 
-Note that if $a \cov S$, then $a \covs \varnothing$, so, in effect, the open set determined by $S$, gets identified with the empty set, as far as mutual covering goes. The topology
+Note that if $a \mathbin{\mathrm{cov}} S$, then $a \mathbin{\mathrm{cov}_S} \varnothing$, so, in effect, the open set determined by $S$, gets identified with the empty set, as far as mutual covering goes. The topology
 
-$$ \mathbf{A}\text{-}S \equiv \langle A, \le, \covs\rangle $$
+$$ \mathbf{A}\text{-}S \equiv \langle A, \le, \mathbin{\mathrm{cov}_S}\rangle $$
 
 represents the subspace corresponding to the points not in $S$.
 
@@ -195,24 +195,24 @@ To illustrate the methods of formal topology, we give a proof of the point-free 
 
 *Every cover of the unit interval by open sets has a finitely enumerable subcover.*
 
-Note the use of “finitely enumerable” here. A set $S$ is called *finitely enumerable* if there exist a positive integer $N$ and a mapping $f$ of $\{1, \ldots ,N\}$ onto $S$. If the mapping $f$ is one-one, then we say that $S$ is *finite*. If the pairset $\{0, x\}$ is finite, then we can decide whether $x$ equals 0 or not. Thus (see Section 1 above), the statement “every finitely enumerable subset of $\bR$ is finite” implies LPO.
+Note the use of “finitely enumerable” here. A set $S$ is called *finitely enumerable* if there exist a positive integer $N$ and a mapping $f$ of $\{1, \ldots ,N\}$ onto $S$. If the mapping $f$ is one-one, then we say that $S$ is *finite*. If the pairset $\{0, x\}$ is finite, then we can decide whether $x$ equals 0 or not. Thus (see Section 1 above), the statement “every finitely enumerable subset of $\mathbf{R}$ is finite” implies LPO.
 
-To prove HBT, we need to construct the point-free reals. Accordingly, let $\bR \equiv\langle I, \le_I, \cov\rangle$ be the formal topology given by the following data: $I$ is the set of pairs $(p, q)$ where
+To prove HBT, we need to construct the point-free reals. Accordingly, let $\mathbf{R} \equiv\langle I, \le_I, \mathbin{\mathrm{cov}}\rangle$ be the formal topology given by the following data: $I$ is the set of pairs $(p, q)$ where
 
 * $p \lt q$ are rational numbers, and
 * such pairs are ordered by setting $(p', q') \le_I (p, q)$ if and only if $p \le p'$ and $q' \le q$.
 
-A pair in $I$ is regarded as specifying an interval with rational end points. The cover relation $\cov$ is the smallest cover relation that satisfies the following axioms:
+A pair in $I$ is regarded as specifying an interval with rational end points. The cover relation $\mathbin{\mathrm{cov}}$ is the smallest cover relation that satisfies the following axioms:
 
 **R1**
 
-for $p \lt p' \lt q' \lt q, (p, q) \cov \{(p, q'),(p', q)\}$
+for $p \lt p' \lt q' \lt q, (p, q) \mathbin{\mathrm{cov}} \{(p, q'),(p', q)\}$
 
 **R2**
 
-for $p \lt q, (p, q) \cov \{(p', q') : p \lt p' \lt q' \lt q\}$
+for $p \lt q, (p, q) \mathbin{\mathrm{cov}} \{(p', q') : p \lt p' \lt q' \lt q\}$
 
-These axioms describe two principal ways of covering an interval by shorter intervals. The points of $\bR$ are the *real numbers*. We define the order of the points by taking $\alpha \lt \beta$ if and only if there exist $(p, q) \in \alpha$ and $(p', q') \in \beta$ with $q \lt p'$; we then take $\beta \le \alpha$ to mean that $\alpha \lt \beta$ is false. It is possible to show using transfinite induction on covers (cf. Coquand *et al.* 2003) that we have the following alternative characterisation of the above cover relation:
+These axioms describe two principal ways of covering an interval by shorter intervals. The points of $\mathbf{R}$ are the *real numbers*. We define the order of the points by taking $\alpha \lt \beta$ if and only if there exist $(p, q) \in \alpha$ and $(p', q') \in \beta$ with $q \lt p'$; we then take $\beta \le \alpha$ to mean that $\alpha \lt \beta$ is false. It is possible to show using transfinite induction on covers (cf. Coquand *et al.* 2003) that we have the following alternative characterisation of the above cover relation:
 
 $(p, q)$ cov $U$ holds if and only if for any $r \lt s$ with $p \lt r \lt s \lt q$, there exist $t_1 \lt t_2 \lt \ldots \lt t_n, n \ge 3$, with $r = t_1, s = t_n$, such that each $(t_i, t_{i+2}) (1\le i \le n - 2)$ is included in some interval of $U$ (Cederquist & Negri [1996]).
 
@@ -222,7 +222,7 @@ $$ S \equiv \{(p, q) \in I : q \lt 0\} \cup \{(p, q) \in I : 1 \lt p\}. $$
 
 It can be shown that the points of $\mathbf{R}\text{-}S$ are the real numbers in the interval [0, 1].
 
-We now have the ingredients to prove HBT. To say that $U$ covers the unit interval $\mathbf{R}\text{-}S$ means that $(p, q) \covs U$ for all $(p, q)$. In particular $(-2, 3) \covs U$; that is, $(-2, 3) \cov S \cup U$. Hence for $r = -1 \lt s = 2$ there are $t_1 \lt t_2 \lt \ldots \lt t_n$ with $r = t_1$ and $s = t_n$, such that each $(t_i, t_{i+2}) (1 \le i \le n-2)$ is included in some interval of $S \cup U$. Thus for $i = 1, \ldots ,n - 2$, there exists $(p_i, q_i) \in S \cup U$ with $(t_i, t_{i+2}) \le(p_i, q_i)$. It follows that there is a finitely enumerable $F \subset U$ such that $(-1, 2) \covs F$. But $(p, q) \covs (-1, 2)$ for all $(p, q) \in I$, so by transitivity, $(p, q) \covs F$. Hence $F$ is a finitely enumerable subcover of the unit interval. This establishes the theorem.
+We now have the ingredients to prove HBT. To say that $U$ covers the unit interval $\mathbf{R}\text{-}S$ means that $(p, q) \mathbin{\mathrm{cov}_S} U$ for all $(p, q)$. In particular $(-2, 3) \mathbin{\mathrm{cov}_S} U$; that is, $(-2, 3) \mathbin{\mathrm{cov}} S \cup U$. Hence for $r = -1 \lt s = 2$ there are $t_1 \lt t_2 \lt \ldots \lt t_n$ with $r = t_1$ and $s = t_n$, such that each $(t_i, t_{i+2}) (1 \le i \le n-2)$ is included in some interval of $S \cup U$. Thus for $i = 1, \ldots ,n - 2$, there exists $(p_i, q_i) \in S \cup U$ with $(t_i, t_{i+2}) \le(p_i, q_i)$. It follows that there is a finitely enumerable $F \subset U$ such that $(-1, 2) \mathbin{\mathrm{cov}_S} F$. But $(p, q) \mathbin{\mathrm{cov}_S} (-1, 2)$ for all $(p, q) \in I$, so by transitivity, $(p, q) \mathbin{\mathrm{cov}_S} F$. Hence $F$ is a finitely enumerable subcover of the unit interval. This establishes the theorem.
 
 Another surprising result about compactness is that Tychonoff’s theorem holds for formal topologies (Coquand [1992]). In classical point-set topology this theorem is equivalent to the Axiom of Choice (Johnstone [1982]). Moreover, the classically highly non-constructive Stone-Čech compactification has as well a constructive point-free version (Curi [2010]).
 

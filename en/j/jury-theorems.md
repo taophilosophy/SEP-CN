@@ -55,7 +55,7 @@ This section states and discusses three jury theorems about majority decisions b
 
 Jury theorems operate in a probabilistic framework: anything unknown is modelled as a random event or variable (defined relative to some background probability space[^note-1]).
 
-*Notation:* For any jury theorem of the entry, the probability function (of the underlying probability space) is denoted $P$. Where needed by a jury theorem, the event that individual $i (=1, 2, \ldots)$ is correct is denoted $R_{i}$, and for each possible group size $n\in\{1,2,\ldots\}$ the event that a majority is correct (i.e., that more than half of $R_{1},\ldots,R_{n}$ hold) is denoted $\Maj_{n}$.[^note-2]
+*Notation:* For any jury theorem of the entry, the probability function (of the underlying probability space) is denoted $P$. Where needed by a jury theorem, the event that individual $i (=1, 2, \ldots)$ is correct is denoted $R_{i}$, and for each possible group size $n\in\{1,2,\ldots\}$ the event that a majority is correct (i.e., that more than half of $R_{1},\ldots,R_{n}$ hold) is denoted $\textit{Maj}_{n}$.[^note-2]
 
 ### 2.1 Condorcet’s Jury Theorem
 
@@ -71,7 +71,7 @@ Condorcet’s theorem assumes that correctness is independent across individuals
 
 **Unconditional Competence (UC).** The (unconditional) individual correctness probability $P(R_{i})$—the *general competence*—exceeds $\frac{1}{2}$ and is the same for all individuals $i$.
 
-**Condorcet’s Jury Theorem:** Assuming UI and UC, the probability of majority correctness, $P(\Maj_{n})$, increases in (odd[^note-5]) group size $n$ and converges to 1.
+**Condorcet’s Jury Theorem:** Assuming UI and UC, the probability of majority correctness, $P(\textit{Maj}_{n})$, increases in (odd[^note-5]) group size $n$ and converges to 1.
 
 This theorem paints an optimistic picture of the wisdom of crowds, by concluding that majority outcomes are not only increasingly reliable as voters are added, but also infallible in the limit.
 
@@ -83,9 +83,9 @@ Figure 1 illustrates increasing majority reliability, for different levels of in
 
 Why does this theorem hold? Intuitively, UI and UC imply that the individual judgments behave like independent tosses of the same coin biased towards the truth. The more often the coin is tossed, the more likely the majority of the tosses are “correct”, and this likelihood converges to one.
 
-Technically, the increasing-reliability conclusion follows via a non-trivial combinatorial argument. The infallibility conclusion has an easy proof, which can be sketched here. By UC, general competence $p=P(R_{i})$ is voter-independent. The group’s proportion of correct votes is a random variable that converges stochastically to $p$ by the law of large numbers, using UI. So, as $p>\frac{1}{2}$ by UC, the probability that this proportion exceeds $\frac{1}{2}$, which is precisely $P(\Maj_{n})$, converges to 1 as $n\rightarrow\infty$.
+Technically, the increasing-reliability conclusion follows via a non-trivial combinatorial argument. The infallibility conclusion has an easy proof, which can be sketched here. By UC, general competence $p=P(R_{i})$ is voter-independent. The group’s proportion of correct votes is a random variable that converges stochastically to $p$ by the law of large numbers, using UI. So, as $p>\frac{1}{2}$ by UC, the probability that this proportion exceeds $\frac{1}{2}$, which is precisely $P(\textit{Maj}_{n})$, converges to 1 as $n\rightarrow\infty$.
 
-Although “increases” should be read as “weakly increases” in Condorcet’s and the other two jury theorems, the stronger conclusion of strictly increasing $P(\Maj_{n})$ holds in all non-degenerate cases of these theorems.[^note-6]
+Although “increases” should be read as “weakly increases” in Condorcet’s and the other two jury theorems, the stronger conclusion of strictly increasing $P(\textit{Maj}_{n})$ holds in all non-degenerate cases of these theorems.[^note-6]
 
 ### 2.2 The problem of common causes of votes
 
@@ -121,7 +121,7 @@ These are the revised premises and theorem.
 
 **Conditional Competence (CC).** For any value $x$ of the facts $\mathbf{x}$, the conditional correctness probability $P(R_{i}|x)$—the *specific competence on* $x$—exceeds $\frac{1}{2}$ and is the same for all individuals $i$.
 
-**Conditional Jury Theorem:** Assuming CI and CC, the probability of majority correctness, $P(\Maj_{n})$, increases in (odd[^note-8]) group size $n$ and converges to 1.
+**Conditional Jury Theorem:** Assuming CI and CC, the probability of majority correctness, $P(\textit{Maj}_{n})$, increases in (odd[^note-8]) group size $n$ and converges to 1.
 
 This theorem reaches the same optimistic conclusions as Condorcet’s theorem, but based on new premises. The new independence assumption is more plausible to the extent that the facts $\mathbf{x}$ include common causes or proxies thereof. If the facts are the state of the world—a *very* rough proxy of common causes—one obtains the literature’s most common form of conditionalisation and the classical *State*-Conditional Jury Theorem (e.g., Austen-Smith & Banks 1996)[^austen-smith-1996]. The Conditional Jury Theorem generalises this familiar jury theorem to an arbitrary target of conditionalisation $\mathbf{x}$. Replacing state-conditionalisation by arbitrary conditionalisation makes the jury theorem more flexible, opening the door to genuinely plausible independence assumptions.
 
@@ -166,7 +166,7 @@ This leads to the following jury theorem (Dietrich & Spiekermann 2013a)[^dietric
 
 **Tendency to Competence (TC):** The conditional correctness probability $P(R_{i}|\mathbf{x})$—the *specific competence*—tends to exceed $\frac{1}{2}$ and is the same for all individuals $i$.
 
-**Competence-Sensitive Jury Theorem:** Assuming CI and TC, the probability of majority correctness, $P(\Maj_{n})$, increases in (odd[^note-9]) group size $n$ and converges to a value which is below 1 unless CC holds.
+**Competence-Sensitive Jury Theorem:** Assuming CI and TC, the probability of majority correctness, $P(\textit{Maj}_{n})$, increases in (odd[^note-9]) group size $n$ and converges to a value which is below 1 unless CC holds.
 
 What is the limit of majority correctness under CI and TC? It is the probability that the facts (e.g., the shared evidence) are truth-conducive plus half the probability that the facts are neutral.[^note-10] Loosely speaking, group performance in the limit is as good as the facts. Unsurprisingly, the group cannot beat the facts. It should already count as a success to match the facts asymptotically.
 
@@ -473,15 +473,15 @@ Jury theorems fall into the epistemic camp. What distinguishes them within epist
 
 [^note-1]: A *probability space* is a mathematical representation of what could happen, and with what probability. Formally, it is a structure $(\Omega,\mathcal{E},P)$ with the following components. Firstly, $\Omega$ is a non-empty set of *(possible) worlds*. Secondly, $\mathcal{E}$ is a set of *events* $E\subseteq\Omega$, representing propositions (such as *the defendant is guilty* or *individual* $3$ *votes correctly* or *the majority votes correctly in the group of size* $9$). $\mathcal{E}$ might contain *all* subsets of $\Omega$; in practice it contains at least those subsets which represent interesting propositions. Technically, $\mathcal{E}$ must be a *σ*-algebra: it contains the tautology ($\Omega\in\mathcal{E}$), is closed under negation ($E\in\mathcal{E}\Rightarrow\Omega\backslash E\in\mathcal{E}$), and is closed under countable disjunction ($E_{1},E_{2},\ldots\in\mathcal{E}\Rightarrow E_{1}\cup E_{2}\cup\dots\in\mathcal{E}$). Thirdly, $P$ is a probability measure on $\mathcal{E}$, i.e., a function assigning a probability $P(E)\in\lbrack0,1]$ to each event $E\in\mathcal{E}$, subject to the probability axioms: $P(\Omega)=1$ and, for all disjoint events $E_{1},E_{2},\ldots\in\mathcal{E}$, $P(E_{1}\cup E_{2}\cup\dots)=P(E_{1})+P(E_{2})+\cdots$.
 
-[^note-2]: Formally, $\Maj_{n}=\cup_{I\subseteq \{1,\ldots,n\}:\left\vert I\right\vert >n/2}\cap_{i\in I}R_{i}$, the event that, for *some* subset $I$ containing a majority, *all* members of $I$ are correct.
+[^note-2]: Formally, $\textit{Maj}_{n}=\cup_{I\subseteq \{1,\ldots,n\}:\left\vert I\right\vert >n/2}\cap_{i\in I}R_{i}$, the event that, for *some* subset $I$ containing a majority, *all* members of $I$ are correct.
 
 [^note-3]: In the literature, the term “Condorcet jury theorem” sometimes refers to slightly different theorems, or to a vague type of theorem. The most basic rendition is chosen here.
 
 [^note-4]: Formal models often define the state as an alternative (the “correct” one), so that the votes and the state all take values in the same set (the set of alternatives) and $R_{i}$ is the event that $i$’s vote equals the state. This makes the model more parsimonious. But philosophically it lumps together different objects. In a highly explicit but unparsimonious model of the court’s decision between *convict* and *acquit*, the state is neither the correct alternative, nor *guilty* or *innocent*, but a complex fact about the defendant’s actions. Here the state takes values in a large set of possible complex facts, and the function mapping each possible state value to the corresponding correct attentive is many-to-one.
 
-[^note-5]: The growing-reliability conclusion is restricted to bodies of odd size: the probability of majority correctness $P(\Maj_{n})$ increases as group size $n$ moves from 1 to 3, to 5, etc. Excluding even-sized groups is necessary because there can be ties in such groups, reducing the probability of a correct majority. For instance, $P(\Maj_{n})$ *falls* from $n=1$ to $n=2$, because majority correctness in the 1-member group only requires individual 1 to be correct (the event $R_{1}$) whereas majority correctness in the 2-member group requires two individuals to be correct (the event $R_{1}\cap R_{2}$). The restriction to odd $n$ could be lifted if ties are broken by an independent toss of a fair coin.
+[^note-5]: The growing-reliability conclusion is restricted to bodies of odd size: the probability of majority correctness $P(\textit{Maj}_{n})$ increases as group size $n$ moves from 1 to 3, to 5, etc. Excluding even-sized groups is necessary because there can be ties in such groups, reducing the probability of a correct majority. For instance, $P(\textit{Maj}_{n})$ *falls* from $n=1$ to $n=2$, because majority correctness in the 1-member group only requires individual 1 to be correct (the event $R_{1}$) whereas majority correctness in the 2-member group requires two individuals to be correct (the event $R_{1}\cap R_{2}$). The restriction to odd $n$ could be lifted if ties are broken by an independent toss of a fair coin.
 
-[^note-6]: For instance, in Condorcet’s Jury Theorem, $P(\Maj_{n})$ grows strictly *except* if individuals are infallible, i.e., if $P(R_{i})=1$.
+[^note-6]: For instance, in Condorcet’s Jury Theorem, $P(\textit{Maj}_{n})$ grows strictly *except* if individuals are infallible, i.e., if $P(R_{i})=1$.
 
 [^note-7]: For general $\mathbf{x}$, the probability of an event $A$ conditional on $\mathbf{x}$, $P(A|\mathbf{x})$, remains definable (see standard probability textbooks). But $P(A|\mathbf{x})$ is a *non-unique* function of $\mathbf{x}$ if some or all values $x$ of $\mathbf{x}$ have probability $P(x)=0$. Still any two versions of $P(A|\mathbf{x})$ are essentially identical: they coincide outside a zero-probability event; equivalently, they coincide except if $\mathbf{x}$ takes a value in some zero-probability set of values. To restate CI and CC generally, after “any value $x$ of the facts $\mathbf{x}$” add “except possibly from a zero-probability set of values”. Later in Section 2.5, to restate TC generally, after “is the same for all individuals $i$” add “almost surely, i.e., except possibly in a zero-probability event” (the generalized definition of “tending to exceed $\frac{1}{2}$” is given in Dietrich & Spiekermann 2013a)[^dietrich-2013a].
 
@@ -491,7 +491,7 @@ Jury theorems fall into the epistemic camp. What distinguishes them within epist
 
 [^note-10]: Formally,
 
-$$\lim_{n\rightarrow\infty}Pr(\Maj_{n})=Pr\left( \mathbf{p}>\frac{1}{2}\right) +\frac{1}{2}Pr\left( \mathbf{p}=\frac{1}{2}\right),$$
+$$\lim_{n\rightarrow\infty}Pr(\textit{Maj}_{n})=Pr\left( \mathbf{p}>\frac{1}{2}\right) +\frac{1}{2}Pr\left( \mathbf{p}=\frac{1}{2}\right),$$
 
 where $\mathbf{p}$ denotes specific competence, $Pr(R_{i}|\mathbf{x})$, which does not depend on $i$ by TC.
 

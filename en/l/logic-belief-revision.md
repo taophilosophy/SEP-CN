@@ -34,19 +34,19 @@ It is important to note the specific character of these models. They are *input-
 
 ### 1.3 Formal preliminaries
 
-The belief-representing sentences form a language. (As is usual in logic, the language is identified with the set of all sentences it contains.) Sentences, i.e., elements of this language, will be represented by lowercase letters $(p, q\ldots)$ and sets of sentences by capital letters. This language contains the usual truth-functional connectives: negation $(\neg)$, conjunction $(\amp)$, disjunction $(\vee)$, implication $(\rightarrow)$, and equivalence ($\leftrightarrow$). $\smbot$ denotes an arbitrary contradiction (“falsum”), and $\smtop$ an arbitrary tautology.
+The belief-representing sentences form a language. (As is usual in logic, the language is identified with the set of all sentences it contains.) Sentences, i.e., elements of this language, will be represented by lowercase letters $(p, q\ldots)$ and sets of sentences by capital letters. This language contains the usual truth-functional connectives: negation $(\neg)$, conjunction $(\mathbin{\&})$, disjunction $(\vee)$, implication $(\rightarrow)$, and equivalence ($\leftrightarrow$). ${\scriptsize \bot}$ denotes an arbitrary contradiction (“falsum”), and ${\scriptsize \top}$ an arbitrary tautology.
 
-To express the logic, a Tarskian *consequence operator* will be used. Intuitively speaking, for any set $A$ of sentences, $\Cn(A)$ is the set of logical consequences of $A$. More formally, a consequence operation on a given language is a function $\Cn$ from sets of sentences to sets of sentences. It satisfies the following three conditions:
+To express the logic, a Tarskian *consequence operator* will be used. Intuitively speaking, for any set $A$ of sentences, $\mathrm{Cn}(A)$ is the set of logical consequences of $A$. More formally, a consequence operation on a given language is a function $\mathrm{Cn}$ from sets of sentences to sets of sentences. It satisfies the following three conditions:
 
-*Inclusion (reflexivity)*: $A\subseteq \Cn(A)$
+*Inclusion (reflexivity)*: $A\subseteq \mathrm{Cn}(A)$
 
-*Monotony*: If $A\subseteq B$, then $\Cn(A) \subseteq \Cn(B)$
+*Monotony*: If $A\subseteq B$, then $\mathrm{Cn}(A) \subseteq \mathrm{Cn}(B)$
 
-*Iteration (transitivity)* : $\Cn(A) = \Cn(\Cn(A))$
+*Iteration (transitivity)* : $\mathrm{Cn}(A) = \mathrm{Cn}(\mathrm{Cn}(A))$
 
-$\Cn$ is assumed to be supraclassical, i.e. if $p$ can be derived from $A$ by classical truth-functional logic, then $p \in \Cn(A)$. $A$ is a belief set if and only if $A = \Cn(A)$. In what follows, $K$ will denote a belief set. $X \vdash p$ is an alternative notation for $p \in \Cn(X)$, and $X \not\vdash p$ for $p \not\in \Cn(X)$. $\Cn(\varnothing)$ is the set of tautologies.
+$\mathrm{Cn}$ is assumed to be supraclassical, i.e. if $p$ can be derived from $A$ by classical truth-functional logic, then $p \in \mathrm{Cn}(A)$. $A$ is a belief set if and only if $A = \mathrm{Cn}(A)$. In what follows, $K$ will denote a belief set. $X \vdash p$ is an alternative notation for $p \in \mathrm{Cn}(X)$, and $X \not\vdash p$ for $p \not\in \mathrm{Cn}(X)$. $\mathrm{Cn}(\varnothing)$ is the set of tautologies.
 
-The expansion of $K$ by a sentence $p$, i.e. the operation that just adds $p$ and removes nothing, is denoted $K+p$ and defined as follows: $K+p = \Cn(K\cup \{p\})$.
+The expansion of $K$ by a sentence $p$, i.e. the operation that just adds $p$ and removes nothing, is denoted $K+p$ and defined as follows: $K+p = \mathrm{Cn}(K\cup \{p\})$.
 
 ## 2. Contraction
 
@@ -64,11 +64,11 @@ The limiting case when for all sentences $p$, $\gamma(K\bot p)$ has exactly one 
 
 Partial meet contraction of a belief set satisfies six postulates that are called the *basic Gärdenfors postulates* (or basic AGM postulates). To begin with, when a belief set $K$ is contracted by a sentence $p$, the outcome should be logically closed.
 
-*Closure*: $K\div p = \Cn(K\div p)$
+*Closure*: $K\div p = \mathrm{Cn}(K\div p)$
 
-Contraction should be successful, i.e., $K\div p$ should not imply $p$ (or not contain $p$, which is the same thing if Closure is satisfied). However, it would be too much to require that $p \not\in \Cn(K\div p)$ for all sentences $p$, since it cannot hold if $p$ is a tautology. The success postulate has to be conditional on $p$ not being logically true.
+Contraction should be successful, i.e., $K\div p$ should not imply $p$ (or not contain $p$, which is the same thing if Closure is satisfied). However, it would be too much to require that $p \not\in \mathrm{Cn}(K\div p)$ for all sentences $p$, since it cannot hold if $p$ is a tautology. The success postulate has to be conditional on $p$ not being logically true.
 
-*Success*: If $p \not\in \Cn(\varnothing)$, then $p \not\in \Cn(K\div p)$.
+*Success*: If $p \not\in \mathrm{Cn}(\varnothing)$, then $p \not\in \mathrm{Cn}(K\div p)$.
 
 The Success postulate has been put in doubt since there may be sentences other than tautologies that an epistemic agent may refuse to withdraw. (On operations that do not satisfy Success, see Section 6.5.)
 
@@ -80,11 +80,11 @@ Inclusion is usually considered to be a constitutive property of contraction. Ho
 
 If the sentence to be contracted is not included in the original belief set, then contraction by that sentence involves no change at all. Such contractions are idle (vacuous) operations, and they should leave the original set unchanged.
 
-*Vacuity*: If $p \not\in \Cn(K)$, then $K\div p = K$.
+*Vacuity*: If $p \not\in \mathrm{Cn}(K)$, then $K\div p = K$.
 
 Logically equivalent sentences should be treated alike in contraction:
 
-*Extensionality*: If $p\leftrightarrow q \in \Cn(\varnothing)$, then $K\div p = K\div q$.
+*Extensionality*: If $p\leftrightarrow q \in \mathrm{Cn}(\varnothing)$, then $K\div p = K\div q$.
 
 Extensionality guarantees that the logic of contraction is extensional in the sense of allowing logically equivalent sentences to be freely substituted for each other.
 
@@ -100,13 +100,13 @@ A selection function for a belief set $K$ should, for all sentences $p$, select 
 
 In order to characterize transitively relational partial meet contraction, postulates are needed that refer to contraction by conjunctions.
 
-In order to give up a conjunction $p \amp q$, the agent must relinquish either her belief in $p$ or her belief in $q$ (or both). Suppose that contracting by $p \amp q$ leads to loss of the belief in $p$, i.e., that $p \not\in K\div(p \amp q)$. It can be expected that in this case contraction by $p \amp q$ should lead to the loss of all beliefs that would have been lost in order to contract by $p$. Another way to express this is that everything that is retained in $K\div(p \amp q)$ is also retained in $K\div p$:
+In order to give up a conjunction $p \mathbin{\&} q$, the agent must relinquish either her belief in $p$ or her belief in $q$ (or both). Suppose that contracting by $p \mathbin{\&} q$ leads to loss of the belief in $p$, i.e., that $p \not\in K\div(p \mathbin{\&} q)$. It can be expected that in this case contraction by $p \mathbin{\&} q$ should lead to the loss of all beliefs that would have been lost in order to contract by $p$. Another way to express this is that everything that is retained in $K\div(p \mathbin{\&} q)$ is also retained in $K\div p$:
 
-*Conjunctive inclusion*: If $p \not\in K\div(p \amp q)$, then $K\div(p \amp q) \subseteq K\div p$.
+*Conjunctive inclusion*: If $p \not\in K\div(p \mathbin{\&} q)$, then $K\div(p \mathbin{\&} q) \subseteq K\div p$.
 
-Another fairly reasonable principle for contraction by conjunctions is that whatever can withstand both contraction by $p$ and contraction by $q$ can also withstand contraction by $p \amp q$. In other words, whatever is an element of both $K\div p$ and $K\div q$ is also an element of $K\div(p \amp q)$.
+Another fairly reasonable principle for contraction by conjunctions is that whatever can withstand both contraction by $p$ and contraction by $q$ can also withstand contraction by $p \mathbin{\&} q$. In other words, whatever is an element of both $K\div p$ and $K\div q$ is also an element of $K\div(p \mathbin{\&} q)$.
 
-*Conjunctive overlap*: $(K\div p) \cap (K\div q) \subseteq K\div(p \amp q)$
+*Conjunctive overlap*: $(K\div p) \cap (K\div q) \subseteq K\div(p \mathbin{\&} q)$
 
 Conjunctive overlap and Conjunctive inclusion are commonly called *Gärdenfors’s supplementary postulates* for belief contraction. An operation $\div$ for $K$ is a transitively relational partial meet contraction if and only if it satisfies the six basic postulates and in addition both Conjunctive overlap and Conjunctive inclusion.
 
@@ -118,9 +118,9 @@ The following symbols will be used for epistemic entrenchment:
 
 $p\le q : p$ is at most as entrenched as $q$.
 
-$p\lt q : p$ is less entrenched than $q$. $((p\le q) \amp \neg(q\le p)))$
+$p\lt q : p$ is less entrenched than $q$. $((p\le q) \mathbin{\&} \neg(q\le p)))$
 
-$p\equiv q : p$ and $q$ are equally entrenched. $((p\le q) \amp(q\le p))$
+$p\equiv q : p$ and $q$ are equally entrenched. $((p\le q) \mathbin{\&}(q\le p))$
 
 Gärdenfors has proposed the following five postulates for epistemic entrenchment. They are often referred to as the standard postulates for entrenchment:
 
@@ -128,17 +128,17 @@ Gärdenfors has proposed the following five postulates for epistemic entrenchmen
 
 *Dominance*: If $p \vdash q$, then $p\le q$.
 
-*Conjunctiveness*: Either $p\le(p \amp q)$ or $q\le(p \amp q)$.
+*Conjunctiveness*: Either $p\le(p \mathbin{\&} q)$ or $q\le(p \mathbin{\&} q)$.
 
 *Minimality*: If the belief set $K$ is consistent, then $p \not\in K$ if and only if $p\le q$ for all $q$.
 
-*Maximality*: If $q\le p$ for all $q$, then $p \in \Cn(\varnothing)$.
+*Maximality*: If $q\le p$ for all $q$, then $p \in \mathrm{Cn}(\varnothing)$.
 
 It follows from the first three of these postulates that an entrenchment relation satisfies connectivity (completeness), i.e. it holds for all $p$ and $q$ that either $p\le q$ or $q\le p$.
 
 An entrenchment relation $\le$ gives rise to an operation $\div$ of entrenchment-based contraction according to the following definition:
 
-$q \in K\div p$ if and only if $q \in K$ and either $p \lt(p \vee q)$ or $p \in \Cn(\varnothing)$.
+$q \in K\div p$ if and only if $q \in K$ and either $p \lt(p \vee q)$ or $p \in \mathrm{Cn}(\varnothing)$.
 
 Entrenchment-based contraction has been shown to coincide exactly with transitively relational partial meet contraction. For a thorough discussion and more results on entrenchment relations, see Rott 2001.
 
@@ -157,11 +157,11 @@ Core-retainment requires of an excluded sentence $q$ that it in some way contrib
 
 Attempts have been made to construct operations of contraction on belief sets that do not satisfy Recovery. Arguably, the most plausible of these constructions is the operation of *severe withdrawal* that has been thoroughly investigated by Hans Rott and Maurice Pagnucco (2000). It can be constructed from an operation of epistemic entrenchment by modifying the definition as follows:
 
-$q \in K\div p$ if and only if $q \in K$ and either $p \lt q$ or $p \in \Cn(\varnothing)$.
+$q \in K\div p$ if and only if $q \in K$ and either $p \lt q$ or $p \in \mathrm{Cn}(\varnothing)$.
 
 Severe withdrawal has interesting features, but it also has the following property:
 
-*Expulsiveness*: If $p \not\in \Cn(\varnothing)$ and $q \not\in \Cn(\varnothing)$ then either $p \not\in K\div q$ or $q \not\in K\div p$.
+*Expulsiveness*: If $p \not\in \mathrm{Cn}(\varnothing)$ and $q \not\in \mathrm{Cn}(\varnothing)$ then either $p \not\in K\div q$ or $q \not\in K\div p$.
 
 This is a highly implausible property of belief contraction, since it does not allow unrelated beliefs to be undisturbed by each other’s contraction. Consider a scholar who believes that her car is parked in front of the house. She also believes that Shakespeare wrote the Tempest. It should be possible for her to give up the first of these beliefs while retaining the second. She should also be able to give up the second without giving up the first. Expulsiveness does not allow this. The construction of a plausible operation of contraction for belief sets that does not satisfy Recovery is still an open issue.
 
@@ -175,7 +175,7 @@ If $\div$ is a partial meet contraction, then the operation $*$ that is defined 
 
 Partial meet revision has been axiomatically characterized. An operation $*$ is a partial meet revision if and only if it satisfies the following six postulates:
 
-*Closure*: $K* p = \Cn(K* p)$
+*Closure*: $K* p = \mathrm{Cn}(K* p)$
 
 *Success*: $p \in K* p$
 
@@ -185,15 +185,15 @@ Partial meet revision has been axiomatically characterized. An operation $*$ is 
 
 *Consistency*: $K* p$ is consistent if $p$ is consistent.
 
-*Extensionality*: If $(p \leftrightarrow q) \in \Cn(\varnothing)$, then $K* p = K* q$.
+*Extensionality*: If $(p \leftrightarrow q) \in \mathrm{Cn}(\varnothing)$, then $K* p = K* q$.
 
 These six postulates are commonly called the *basic Gärdenfors postulates for revision.* The most controversial of them is Success. It implies that in response to an inconsistent input sentence, the epistemic agent will acquire an inconsistent belief set, according to which she holds each and every sentence in the language to be true. Even for consistent input sentences, Success is contestable. It is not implausible for an epistemic agent to consider some statements to be so implausible that nothing can make her believe in them. For belief revision models that do not satisfy Success, see section 6.3. and 6.4.
 
 The following two supplementary postulates are parts of the standard repertoire:
 
-*Superexpansion*: $K* (p \amp q) \subseteq(K* p)+q$
+*Superexpansion*: $K* (p \mathbin{\&} q) \subseteq(K* p)+q$
 
-*Subexpansion*: If $\neg q \not\in \Cn(K* p)$, then $(K* p)+q \subseteq K* (p \amp q)$.
+*Subexpansion*: If $\neg q \not\in \mathrm{Cn}(K* p)$, then $(K* p)+q \subseteq K* (p \mathbin{\&} q)$.
 
 These postulates are closely related to the supplementary postulates for contraction. Let $*$ be the partial meet revision defined from the partial meet contraction $\div$ via the Levi identity. Then $*$ satisfies superexpansion if and only if $\div$ satisfies conjunctive overlap. Furthermore, $*$ satisfies subexpansion if and only if $\div$ satisfies conjunctive inclusion.
 
@@ -263,7 +263,7 @@ Belief bases have been introduced to capture this feature of the structure of hu
 
 In belief base models, changes are performed on the belief base, which is not logically closed. The underlying intuition is that the merely derived beliefs are not worth retaining for their own sake. If one of them loses the support that it had in basic beliefs, then it will be automatically discarded.
 
-For every belief base $A$, there is a belief set $\Cn(A)$ that represents the beliefs held according to $A$. On the other hand, one and the same belief set can be represented by different belief bases. In this sense, belief bases have more expressive power than belief sets. As an example, the two belief bases $\{p, q\}$ and $\{p, p \leftrightarrow q\}$ have the same logical closure. They are therefore *statically equivalent*, in the sense of representing the same beliefs. On the other hand, the following example shows that they are not *dynamically equivalent* in the sense of behaving in the same way under operations of change. They can be taken to represent different ways of holding the same beliefs.
+For every belief base $A$, there is a belief set $\mathrm{Cn}(A)$ that represents the beliefs held according to $A$. On the other hand, one and the same belief set can be represented by different belief bases. In this sense, belief bases have more expressive power than belief sets. As an example, the two belief bases $\{p, q\}$ and $\{p, p \leftrightarrow q\}$ have the same logical closure. They are therefore *statically equivalent*, in the sense of representing the same beliefs. On the other hand, the following example shows that they are not *dynamically equivalent* in the sense of behaving in the same way under operations of change. They can be taken to represent different ways of holding the same beliefs.
 
 Let $p$ denote that the Liberal Party will support the proposal to subsidize the steel industry, and let $q$ denote that Ms. Smith, who is a liberal MP, will vote in favour of that proposal.
 
@@ -281,7 +281,7 @@ In belief revision theory it has mostly been taken for granted that belief sets 
 
 Partial meet contraction, as defined in Section 2.1, is equally applicable to belief bases. Note that $A\bot p$ is the set of maximal subsets of $A$ that do not imply $p$; it is not sufficient that they do not contain $p$. Hence
 
-$$ \{p, p \amp q, p \vee q, p \leftrightarrow q\} \bot p = \{\{p \vee q\}, \{p \leftrightarrow q\}\}. $$
+$$ \{p, p \mathbin{\&} q, p \vee q, p \leftrightarrow q\} \bot p = \{\{p \vee q\}, \{p \leftrightarrow q\}\}. $$
 
 Most of the basic postulates for partial meet contraction on belief sets hold for belief bases as well. However, Recovery does not hold for partial meet contraction of belief bases. This can be seen from the following example (which is adopted from Isaac Levi (2004)[^levi-2004], who used it for other purposes):
 
@@ -289,17 +289,17 @@ Let the belief set $K$ include both a belief that the coin was tossed $(c)$ and 
 
 (1) If partial meet contraction is performed directly on the belief set, then it follows from Recovery that $h \in K\div c+c$, i.e. $h$ comes back with $c$. This is contrary to reasonable intuitions.
 
-(2) If partial meet contraction is instead performed on a belief base for $K$, then recovery can be avoided. Let the belief base be $\{p_1 ,\ldots ,p_n, c, h\}$, where the background beliefs $p_1 ,\ldots ,p_n$ are unrelated to $c$ and $h$, whereas $h$ logically implies $c$. Then $K = \Cn(\{p_1 ,\ldots ,p_n, c, h\})$. Since $h$ implies $c$, it will have to go when $c$ is removed, so that $K\div c = \Cn(\{p_1 ,\ldots ,p_n\})$. When $c$ is reinserted, the outcome is $(K\div c)+c = \Cn(\{p_1 ,\ldots ,p_n, c\})$, which does not contain $h$, as desired.
+(2) If partial meet contraction is instead performed on a belief base for $K$, then recovery can be avoided. Let the belief base be $\{p_1 ,\ldots ,p_n, c, h\}$, where the background beliefs $p_1 ,\ldots ,p_n$ are unrelated to $c$ and $h$, whereas $h$ logically implies $c$. Then $K = \mathrm{Cn}(\{p_1 ,\ldots ,p_n, c, h\})$. Since $h$ implies $c$, it will have to go when $c$ is removed, so that $K\div c = \mathrm{Cn}(\{p_1 ,\ldots ,p_n\})$. When $c$ is reinserted, the outcome is $(K\div c)+c = \mathrm{Cn}(\{p_1 ,\ldots ,p_n, c\})$, which does not contain $h$, as desired.
 
 The following representation theorem has been obtained for partial meet contraction on belief bases (Hansson 1999)[^hansson-1999]. An operation $\div$ is a partial meet contraction for a set $A$ if and only if it satisfies the following four postulates:
 
-*Success*: If $p \not\in \Cn(\varnothing)$, then $p \not\in \Cn(A\div p)$.
+*Success*: If $p \not\in \mathrm{Cn}(\varnothing)$, then $p \not\in \mathrm{Cn}(A\div p)$.
 
 *Inclusion*: $A\div p \subseteq A$
 
-*Relevance*: If $q \in A$ and $q \not\in A\div p$, then there is a set $A'$ such that $A\div p \subseteq A' \subseteq A$ and that $p \not\in \Cn(A')$ but $p \in \Cn(A'\cup \{q\})$.
+*Relevance*: If $q \in A$ and $q \not\in A\div p$, then there is a set $A'$ such that $A\div p \subseteq A' \subseteq A$ and that $p \not\in \mathrm{Cn}(A')$ but $p \in \mathrm{Cn}(A'\cup \{q\})$.
 
-*Uniformity*: If it holds for all subsets $A'$ of $A$ that $p \in \Cn(A')$ if and only if $q \in \Cn(A')$, then $A\div p = A\div q$.
+*Uniformity*: If it holds for all subsets $A'$ of $A$ that $p \in \mathrm{Cn}(A')$ if and only if $q \in \mathrm{Cn}(A')$, then $A\div p = A\div q$.
 
 The Relevance postulate has much the same function as Recovery has for belief sets, namely to prevent unnecessary losses of beliefs.
 
@@ -307,13 +307,13 @@ An alternative approach to contraction of belief bases has been proposed under t
 
 ### 5.3 Consolidation
 
-If a belief base is inconsistent, then it can be made consistent by removing enough of its more dispensable elements. This operation is called consolidation. (It was introduced in Hansson 1991.)[^hansson-1991] The consolidation of a belief base $A$ is denoted $A!$. A plausible way to perform consolidation is to contract by falsum (contradiction), i.e. $A! = A\div\smbot$.
+If a belief base is inconsistent, then it can be made consistent by removing enough of its more dispensable elements. This operation is called consolidation. (It was introduced in Hansson 1991.)[^hansson-1991] The consolidation of a belief base $A$ is denoted $A!$. A plausible way to perform consolidation is to contract by falsum (contradiction), i.e. $A! = A\div{\scriptsize \bot}$.
 
 Unfortunately, this recipe for consolidation of inconsistent belief bases does not have a plausible counterpart for inconsistent belief sets. The reason is that since belief revision operates within classical logic, there is only one inconsistent belief set. Once an inconsistent belief set has been obtained, all distinctions have been lost, and consolidation cannot restore them.
 
 ### 5.4 Belief base revision
 
-The operation of expansion for belief sets, $K+p = \Cn(K\cup \{p\})$, was constructed to ensure that the outcome is logically closed. This is not desirable for belief bases, and therefore expansion on belief bases must be different from expansion on belief sets. For any belief base $A$ and sentence $p$, $A +' p$, the (*non-closing*) *expansion* of $A$ by $p$, is the set $A\cup \{p\}$.
+The operation of expansion for belief sets, $K+p = \mathrm{Cn}(K\cup \{p\})$, was constructed to ensure that the outcome is logically closed. This is not desirable for belief bases, and therefore expansion on belief bases must be different from expansion on belief sets. For any belief base $A$ and sentence $p$, $A +' p$, the (*non-closing*) *expansion* of $A$ by $p$, is the set $A\cup \{p\}$.
 
 Just like the corresponding operations for belief sets, revision operations for belief bases can be constructed out of two suboperations: expansion by $p$ and contraction by $\neg p$. According to the Levi identity $(A* p = (A\div \neg p) +' p)$, the contractive suboperation should take place first. Alternatively, the two suboperations may take place in reverse order, $A* p = (A+'p) \div \neg p$. This latter possibility does not exist for belief sets. If $K\cup \{p\}$ is inconsistent, then $K+p$ is always the same, namely identical to the whole language, independently of the identity of $K$ and of $p$, so that all distinctions are lost. For belief bases, this limitation is not present, and thus there are two distinct ways to obtain revision from contraction and expansion:
 
@@ -325,19 +325,19 @@ Intuitively, external revision by $p$ is revision with an *intermediate inconsis
 
 ### 5.5 Connections between belief bases and belief sets
 
-A contraction on a belief base gives rise to a contraction on its corresponding belief set. Let $A$ be a belief base and $K = \Cn(A)$ its corresponding belief set. Furthermore, let $-$ be a contraction on $A$. It gives rise to an operation $\div$ of *base-generated contraction* on $K$, such that for all sentences $p: K\div p = \Cn(A-p)$. Base-generated contraction has been axiomatically characterized. An operation $\div$ on a consistent belief set $K$ is generated by an operation of partial meet contraction for some finite base for $K$ if and only if it satisfies the following eight postulates:
+A contraction on a belief base gives rise to a contraction on its corresponding belief set. Let $A$ be a belief base and $K = \mathrm{Cn}(A)$ its corresponding belief set. Furthermore, let $-$ be a contraction on $A$. It gives rise to an operation $\div$ of *base-generated contraction* on $K$, such that for all sentences $p: K\div p = \mathrm{Cn}(A-p)$. Base-generated contraction has been axiomatically characterized. An operation $\div$ on a consistent belief set $K$ is generated by an operation of partial meet contraction for some finite base for $K$ if and only if it satisfies the following eight postulates:
 
-*Closure*: $K\div p = \Cn(K\div p)$
+*Closure*: $K\div p = \mathrm{Cn}(K\div p)$
 
-*Success*: If $p \not\in \Cn(\varnothing)$, then $p \not\in \Cn(K\div p)$.
+*Success*: If $p \not\in \mathrm{Cn}(\varnothing)$, then $p \not\in \mathrm{Cn}(K\div p)$.
 
 *Inclusion*: $K\div p \subseteq K$
 
-*Vacuity*: If $p \not\in \Cn(K)$, then $K\div p = K$.
+*Vacuity*: If $p \not\in \mathrm{Cn}(K)$, then $K\div p = K$.
 
-*Extensionality*: If $p\leftrightarrow q \in \Cn(\varnothing)$, then $K\div p = K\div q$.
+*Extensionality*: If $p\leftrightarrow q \in \mathrm{Cn}(\varnothing)$, then $K\div p = K\div q$.
 
-*Finitude*: There is a finite set $X$ such that for every sentence $p$, $K\div p = \Cn(X')$ for some $X' \subseteq X$.
+*Finitude*: There is a finite set $X$ such that for every sentence $p$, $K\div p = \mathrm{Cn}(X')$ for some $X' \subseteq X$.
 
 *Symmetry*: If it holds for all $r$ that $K\div r \vdash p$ if and only if $K\div r \vdash q$, then $K\div p = K\div q$.
 
@@ -409,13 +409,13 @@ One useful approach to updating is to assign time indices to the sentences, as p
 
 By replacement is meant an operation that replaces one sentence by another in a belief set. It is an operation with two variables, such that $[p/q]$ replaces $p$ by $q$. Hence, $K[p/q]$ is a belief set that contains $q$ but not $p$.
 
-Replacement aims both at the removal of a sentence $p$ and the addition of a sentence $q$. This amounts to two success conditions, $p \not\in K[p/q]$ and $q \in K[p/q]$. However, these two conditions cannot both be satisfied without exception. First, just as for belief contraction, an exception must be made from the first of them in the case when $p$ is a tautology and so cannot be removed. Secondly, the two conditions are not compatible in cases when $q$ logically implies $p$. This can be dealt with by extending the exception that is provided for in the Success postulate for contraction from cases when $p \in \Cn(\varnothing)$ to cases when $p \in \Cn(\{q\})$. This gives rise to the following two success conditions:
+Replacement aims both at the removal of a sentence $p$ and the addition of a sentence $q$. This amounts to two success conditions, $p \not\in K[p/q]$ and $q \in K[p/q]$. However, these two conditions cannot both be satisfied without exception. First, just as for belief contraction, an exception must be made from the first of them in the case when $p$ is a tautology and so cannot be removed. Secondly, the two conditions are not compatible in cases when $q$ logically implies $p$. This can be dealt with by extending the exception that is provided for in the Success postulate for contraction from cases when $p \in \mathrm{Cn}(\varnothing)$ to cases when $p \in \mathrm{Cn}(\{q\})$. This gives rise to the following two success conditions:
 
-*Contractive success*: If $p \not\in \Cn(\{q\})$, then $p \not\in \Cn(K[p/q]$).
+*Contractive success*: If $p \not\in \mathrm{Cn}(\{q\})$, then $p \not\in \mathrm{Cn}(K[p/q]$).
 
 *Revision success*: $q \in K[p/q]$
 
-Replacement can be used as a kind of “Sheffer stroke” for belief revision, i.e. as an operation in terms of which the other operations can be defined. Contraction by $p$ can be defined as $K[p/\smtop]$ and revision by $p$ as $K[\smbot/p]$, where $\smbot$ is falsum and $\smtop$ is tautology. Provided that the unperformable suboperation of removing the tautology $\smtop$ is treated as an empty suboperation, expansion by $p$ can be defined as $K[\smtop/p]$.
+Replacement can be used as a kind of “Sheffer stroke” for belief revision, i.e. as an operation in terms of which the other operations can be defined. Contraction by $p$ can be defined as $K[p/{\scriptsize \top}]$ and revision by $p$ as $K[{\scriptsize \bot}/p]$, where ${\scriptsize \bot}$ is falsum and ${\scriptsize \top}$ is tautology. Provided that the unperformable suboperation of removing the tautology ${\scriptsize \top}$ is treated as an empty suboperation, expansion by $p$ can be defined as $K[{\scriptsize \top}/p]$.
 
 ### 7.3 Multiple contraction and revision
 
@@ -423,17 +423,17 @@ By multiple contraction is meant the simultaneous contraction of more than one s
 
 There are two major types of multiple contraction. In *package contraction*, all elements of the input set are retracted: they have to go in a package. In *choice contraction* it suffices to remove at least one of them. Hence, the success conditions for the two types of multiple contraction are as follows:
 
-*Package success*: If $B\cap \Cn(\varnothing) = \varnothing$ then $B\cap \Cn(A\div B) = \varnothing$
+*Package success*: If $B\cap \mathrm{Cn}(\varnothing) = \varnothing$ then $B\cap \mathrm{Cn}(A\div B) = \varnothing$
 
-*Choice success*: If $B \nsubseteq \Cn(\varnothing)$, then $B \nsubseteq \Cn(A\div B)$.
+*Choice success*: If $B \nsubseteq \mathrm{Cn}(\varnothing)$, then $B \nsubseteq \mathrm{Cn}(A\div B)$.
 
 Partial meet contraction and kernel contraction can both be generalized fairly straight-forwardly to both package and choice variants of multiple contraction.
 
 The construction of package revision gives rise to an interesting extension of the notion of negation. The reason why contraction by $\neg p$ is performed as a suboperation of revision by $p$ is that $p$ can be consistently added to a set if and only if it does not imply $\neg p$. In a logic satisfying compactness a set $B$ can be consistently added to another set if and only if this other set does not imply any element of the set $\neg B$, which is defined as follows:
 
-*Negation of a set*: $p \in \neg B$ if and only if $p$ is either a negation of an element of $B\cup \{\smtop\}$ or a disjunction of negations of elements of $B\cup \{\smtop\}$.
+*Negation of a set*: $p \in \neg B$ if and only if $p$ is either a negation of an element of $B\cup \{{\scriptsize \top}\}$ or a disjunction of negations of elements of $B\cup \{{\scriptsize \top}\}$.
 
-(This works because in a compact logic it holds for any set $A$ that $A \cup B \vdash \smbot$ if and only if there is a finite subset $\{b_1,\ldots,b_n\}$ of $B$ such that $A \cup \{b_1,\ldots,b_n\} \vdash \smbot$, which is equivalent with $A \vdash \neg b_1 \vee \cdots \vee \neg b_n$. In a non-compact logic, this condition is not satisfied.)
+(This works because in a compact logic it holds for any set $A$ that $A \cup B \vdash {\scriptsize \bot}$ if and only if there is a finite subset $\{b_1,\ldots,b_n\}$ of $B$ such that $A \cup \{b_1,\ldots,b_n\} \vdash {\scriptsize \bot}$, which is equivalent with $A \vdash \neg b_1 \vee \cdots \vee \neg b_n$. In a non-compact logic, this condition is not satisfied.)
 
 Therefore multiple revision can be defined from (package) multiple contraction and expansion via a generalized Levi identity:
 
@@ -453,7 +453,7 @@ Lindström and Rabinowicz (1991) constructed indeterministic contraction by givi
 
 ### 7.5 Relevance-sensitive operations of change
 
-The AGM model contains no protection against drastic changes leading to the removal of information that lacks connection with the input. For instance, the AGM postulates for revision are satisfied by an operation $*$ such that $K*p = \Cn(\{p\})$ whenever $K$ logically implies $\neg p$ and otherwise $K*p = \Cn(K\cup \{p\})$. This contradicts the seemingly plausible assumption that the operation should only remove (some of the) information that in some way relates to what the input ($p$) refers to. Another way to express this is that changes should be restricted to those parts of the belief set that are relevant for the input. Such *relevance-sensitive* belief change can be developed by adding further conditions to the AGM model. Revision postulates have been proposed that protect irrelevant previous beliefs against change. It has also been shown that the AGM postulates are compatible with such additional requirements (Parikh 1999; Peppas et al. 2004)[^parikh-1999][^peppas-2004].
+The AGM model contains no protection against drastic changes leading to the removal of information that lacks connection with the input. For instance, the AGM postulates for revision are satisfied by an operation $*$ such that $K*p = \mathrm{Cn}(\{p\})$ whenever $K$ logically implies $\neg p$ and otherwise $K*p = \mathrm{Cn}(K\cup \{p\})$. This contradicts the seemingly plausible assumption that the operation should only remove (some of the) information that in some way relates to what the input ($p$) refers to. Another way to express this is that changes should be restricted to those parts of the belief set that are relevant for the input. Such *relevance-sensitive* belief change can be developed by adding further conditions to the AGM model. Revision postulates have been proposed that protect irrelevant previous beliefs against change. It has also been shown that the AGM postulates are compatible with such additional requirements (Parikh 1999; Peppas et al. 2004)[^parikh-1999][^peppas-2004].
 
 Relevance-sensitive operations for both contraction and revision have been constructed. Most of these constructions are inspired by Belnap’s (1960)[^belnap-1960] suggestion that two propositions are relevant to each other if and only if there is some atomic formula (elementary letter) that is necessary for expressing both of them. A partition of the set of atomic formulas can be used to split (divide) the belief set $K$ into parts, each of which only uses elementary letters from one of the parts (cells) of the partition. It has been proved that all belief sets have a unique finest (most fine-grained) splitting (Parikh 1999; Kourousias and Makinson 2007)[^kourousias-2007][^parikh-1999]. For a useful overview of this research area, see Makinson (2009)[^makinson-2009].
 
@@ -551,7 +551,7 @@ The other major formal construction is a choice function (selection function) th
 
 Descriptor revision makes it possible to investigate operations of change more generally, and to discuss properties that can hold for operations with different types of the success conditions. Let $ \Psi$ and *Ξ* be descriptors, i.e. sets of sentences containing the $ \mathfrak{B}$ operator. Let $K ⊩\Psi$ denote that $K$ satisfies all the conditions in *Ψ*. Some examples of such general properties of descriptor revision are:
 
-*Closure*: $K \circ \Psi = \Cn(K \circ \Psi)$
+*Closure*: $K \circ \Psi = \mathrm{Cn}(K \circ \Psi)$
 
 *Relative success*: $K \circ \Psi \Vdash \Psi$ or $ K \circ \Psi=K$
 
@@ -571,7 +571,7 @@ In formal models of belief change, the belief set represents the set of full bel
 
 In probabilistic models of belief change, the belief state is represented by a probability function $p$, rather than a belief set. However, just as in AGM revision, the inputs that induce an epistemic agent to change her belief state are propositions. According to the standard method for changing a probability function (Bayes’ rule), revision of $p$ by an input $s$ results in a new probability function $p'$, such that for all propositions $x$:
 
-$$p'(x) = \frac{p(s \amp x)}{p(s)}$$
+$$p'(x) = \frac{p(s \mathbin{\&} x)}{p(s)}$$
 
 Notably, this definition only works if $p(s)>0$, i.e. if the prior probability of the input is above zero. If $p(s)=0$, then revision by $s$ is impossible. The only way to bypass this limitation without giving up Bayes' rule is to refrain from assigning probability 0 to contingent propositions. Instead, a low positive probability can be assigned to them. Hence, instead of assigning probability 0 to the proposition that the Pope is a Hindu, we can assign a low probability such as 0.00001 to it. However, although this solution works for a single revision, it does not always work for iterated revision. In particular, it does not allow us to revise first by a proposition and then by its negation. If you revise $p$ by $s$ to obtain a new probability function $p'$, then you will obtain $p'(s)=1$ and $p'(\neg s)=0$, and consequently $p'$ cannot be revised by $\neg s$.
 
@@ -579,33 +579,33 @@ Notably, this definition only works if $p(s)>0$, i.e. if the prior probability o
 
 Since we have both full beliefs and credences, it would be an advantage to include both of them in one and the same formal model. However, it has turned out to be difficult to include full beliefs and probabilities in one and the same model. An obvious first try would be to use a probability function and identify the propositions with probability 1 as the set of full beliefs. Such a belief set would be closed under logical consequence. However, in such a model, no full belief can be given up. This is because there is no plausible operation of change that can take us from a probability function that assigns probability 1 to a proposition to a probability function that that assigns a lower probability to the same proposition. Our ability to give up full beliefs is an essential component of our cognitive abilities, and it is one of the major advantages of belief revision models that they can represent such changes. Therefore, this is not a promising approach.
 
-Another way to construct a unified belief model is to introduce a probability limit below 1 to distinguish between full beliefs and credences. Letting $\bp$ be a probability function and $t$ the limit, this would amount to the following criterion:
+Another way to construct a unified belief model is to introduce a probability limit below 1 to distinguish between full beliefs and credences. Letting $\mathbf{p}$ be a probability function and $t$ the limit, this would amount to the following criterion:
 
-$a$ is a full belief if and only if $\bp(a)>t$ (Kyburg’s criterion)
+$a$ is a full belief if and only if $\mathbf{p}(a)>t$ (Kyburg’s criterion)
 
 For this to be at all plausible, $t$ will have to be fairly close to 1, for instance $t=0.95$. This approach was proposed by Henry Kyburg (1961, pp. 196–198). Foley (1993, pp. 140–141) called it the “Lockean thesis”. This is now the established terminology, although Locke did not propose such a probability limit. Kyburg’s criterion has a major problem, namely that it allows for cases in which each of two propositions is a full belief, but their conjunction is not. To see this, let $a_1$ and $a_2$ represent two propositions such that
 
-$$\bp(a_1 \amp a_2) = 0.94$$
+$$\mathbf{p}(a_1 \mathbin{\&} a_2) = 0.94$$
 
 and
 
-$$\bp(a_1 \amp \neg a_2) = \bp(\neg a_1 \amp a_2) = 0.02$$
+$$\mathbf{p}(a_1 \mathbin{\&} \neg a_2) = \mathbf{p}(\neg a_1 \mathbin{\&} a_2) = 0.02$$
 
-and let $t=0.95$. Then both $a_1$ and $a_2$ are full beliefs, but $a_1 \amp a_2$ is not.
+and let $t=0.95$. Then both $a_1$ and $a_2$ are full beliefs, but $a_1 \mathbin{\&} a_2$ is not.
 
-To avoid this problem, several authors have replaced the fixed limit $t$ by a more complex criterion that ensures that the resulting set of full beliefs is logically closed (Lin and Kelly 2012a, 2012b, Leitgeb 2014, 2017)[^leitgeb-2014][^leitgeb-2017][^lin-2012a][^lin-2012b]. This can be done by letting the assignment of full beliefs be determined by the numerical relations between the probabilities of maximally specified alternatives. Leitgeb assumes a set $W=\{w_1,\ldots,w_n\}$, where each $w_k$ is a maxiset, i.e., a maximal consistent subset of the language (“possible world”), and a probability function $\bp$ on $W$. A set $K$ of propositions is an admissible set of full beliefs for $W$ if and only if there is some $V \subseteq W$ such that:
+To avoid this problem, several authors have replaced the fixed limit $t$ by a more complex criterion that ensures that the resulting set of full beliefs is logically closed (Lin and Kelly 2012a, 2012b, Leitgeb 2014, 2017)[^leitgeb-2014][^leitgeb-2017][^lin-2012a][^lin-2012b]. This can be done by letting the assignment of full beliefs be determined by the numerical relations between the probabilities of maximally specified alternatives. Leitgeb assumes a set $W=\{w_1,\ldots,w_n\}$, where each $w_k$ is a maxiset, i.e., a maximal consistent subset of the language (“possible world”), and a probability function $\mathbf{p}$ on $W$. A set $K$ of propositions is an admissible set of full beliefs for $W$ if and only if there is some $V \subseteq W$ such that:
 
-$K= \cap V$ and $\bp(w) \gt \bp(W \setminus V)$ for all $w ∈ V$ (Leitgeb’s criterion)
+$K= \cap V$ and $\mathbf{p}(w) \gt \mathbf{p}(W \setminus V)$ for all $w ∈ V$ (Leitgeb’s criterion)
 
-Thus, each maxiset $w$ that is compatible with all the epistemic agent’s beliefs (i.e., $w \in V$) has to have a probability that is higher than the sum of the probabilities of all maxisets that are incompatible with the agent’s beliefs (i.e., higher than the sum of the probabilities of all elements of $W \setminus V)$. Depending on $W$ and $\bp$, there may be one or several sets $K$ that satisfy Leitgeb’s criterion. Each of the belief sets obtained in this way satisfies logical closure. In this model, the partitioning of the alternatives represented by maxisets has a decisive impact on the epistemic agent’s full beliefs. It should also be noted that this model allows for full belief in a proposition to which the epistemic agent assigns a probability only slightly above 0.5. To see this, let $W= \{w_0,\ldots,w_{49}\}$, $\bp(w_0) =0.51$, $\bp(w_1) = \bp(w_2) = \cdots = \bp(w_{49}) = 0.01$, $a \in w_0$ and $a \notin w_1 \cup \cdots \cup w_{49}$. Then Leitgeb’s criterion supports full belief in $a$, although its probability is only 0.51.
+Thus, each maxiset $w$ that is compatible with all the epistemic agent’s beliefs (i.e., $w \in V$) has to have a probability that is higher than the sum of the probabilities of all maxisets that are incompatible with the agent’s beliefs (i.e., higher than the sum of the probabilities of all elements of $W \setminus V)$. Depending on $W$ and $\mathbf{p}$, there may be one or several sets $K$ that satisfy Leitgeb’s criterion. Each of the belief sets obtained in this way satisfies logical closure. In this model, the partitioning of the alternatives represented by maxisets has a decisive impact on the epistemic agent’s full beliefs. It should also be noted that this model allows for full belief in a proposition to which the epistemic agent assigns a probability only slightly above 0.5. To see this, let $W= \{w_0,\ldots,w_{49}\}$, $\mathbf{p}(w_0) =0.51$, $\mathbf{p}(w_1) = \mathbf{p}(w_2) = \cdots = \mathbf{p}(w_{49}) = 0.01$, $a \in w_0$ and $a \notin w_1 \cup \cdots \cup w_{49}$. Then Leitgeb’s criterion supports full belief in $a$, although its probability is only 0.51.
 
-Another approach is based on primitive dyadic (“conditional”) probability functions that are interpreted as representing conditional probabilities. If $\bP$ is a primitive dyadic probability function, then $\bP(a,b)$ is a number between 0 and 1 that is interpreted as the probability of $a$, given $b$. The dyadic probability function $\bP$ can be seen as a generalization of a standard (monadic) probability function $\bp$, such that $\bp(x) = \bP(x,\smtop)$ for all $x$. Revision of a dyadic probability function $\bP$ by a proposition $a$ gives rise to a new monadic probability function $\bp'$, such that $p'(x) = \bP(x,a)$ for all $x$. The set of full beliefs associated with $\bp'$ is $\{x \mid p'(x) = 1\} = \{x \mid \bP(x,a)=1\}$. Notably, this works even if $\bp(a) = \bP(a,\smtop) =0$, and we then have $p'(a) = \bP(a,a) = 1$ and consequently $\bp'(\neg a) = 0$. Thus, the dyadic generalization $\bP$ of $\bp$ provided us with an operation that could remove a full belief, namely $\neg a$, from $\bp$.
+Another approach is based on primitive dyadic (“conditional”) probability functions that are interpreted as representing conditional probabilities. If $\mathbf{P}$ is a primitive dyadic probability function, then $\mathbf{P}(a,b)$ is a number between 0 and 1 that is interpreted as the probability of $a$, given $b$. The dyadic probability function $\mathbf{P}$ can be seen as a generalization of a standard (monadic) probability function $\mathbf{p}$, such that $\mathbf{p}(x) = \mathbf{P}(x,{\scriptsize \top})$ for all $x$. Revision of a dyadic probability function $\mathbf{P}$ by a proposition $a$ gives rise to a new monadic probability function $\mathbf{p}'$, such that $p'(x) = \mathbf{P}(x,a)$ for all $x$. The set of full beliefs associated with $\mathbf{p}'$ is $\{x \mid p'(x) = 1\} = \{x \mid \mathbf{P}(x,a)=1\}$. Notably, this works even if $\mathbf{p}(a) = \mathbf{P}(a,{\scriptsize \top}) =0$, and we then have $p'(a) = \mathbf{P}(a,a) = 1$ and consequently $\mathbf{p}'(\neg a) = 0$. Thus, the dyadic generalization $\mathbf{P}$ of $\mathbf{p}$ provided us with an operation that could remove a full belief, namely $\neg a$, from $\mathbf{p}$.
 
-However, this construction has a severe limitation. The operation that provided us with $\bp'$ to replace $\bp$ did not provide us with a new dyadic probability function to replace $\bP$. Therefore, iterated belief change with this method is not possible.
+However, this construction has a severe limitation. The operation that provided us with $\mathbf{p}'$ to replace $\mathbf{p}$ did not provide us with a new dyadic probability function to replace $\mathbf{P}$. Therefore, iterated belief change with this method is not possible.
 
 Yet another approach to the combination of probabilistic and full beliefs makes use of hyperreal probabilities (Hansson 2023)[^hansson-2023]. A belief state is represented by a probability function that has the hyperreal numbers in the inclusive interval between 0 and 1 as its codomain. Full beliefs are represented by the propositions whose probability is either 1 or infinitesimally smaller than 1. These propositions form a logically closed set. Uncertain beliefs are represented by propositions with probabilities that differ from 1 by a positive real number. Changes in the belief state are represented by Jeffrey conditionalization of the probability function.
 
-We can think of each hyperreal probability function $\bp$ as an iceberg, with the set of full beliefs as its tip. If we study the effects of changes only on the tip of the iceberg, then what we see is a model of changes in a belief set. For revisions with logically consistent inputs, what we then see is AGM revisions. For logically consistent inputs, an operation of revision on a set of full beliefs is an AGM revision if and only if there is a hyperreal probability function that has it as the part of the revision that affects the “tip of the iceberg”. (In the limiting case of revision by a logically inconsistent input, this probability-based operation leaves the belief set unchanged, whereas AGM revision has the inconsistent belief set as its outcome.) This model differs from the other attempts to combine probabilistic and full beliefs in that the epistemic agent can have either an uncertain or a full belief in a proposition, never both at the same time.
+We can think of each hyperreal probability function $\mathbf{p}$ as an iceberg, with the set of full beliefs as its tip. If we study the effects of changes only on the tip of the iceberg, then what we see is a model of changes in a belief set. For revisions with logically consistent inputs, what we then see is AGM revisions. For logically consistent inputs, an operation of revision on a set of full beliefs is an AGM revision if and only if there is a hyperreal probability function that has it as the part of the revision that affects the “tip of the iceberg”. (In the limiting case of revision by a logically inconsistent input, this probability-based operation leaves the belief set unchanged, whereas AGM revision has the inconsistent belief set as its outcome.) This model differs from the other attempts to combine probabilistic and full beliefs in that the epistemic agent can have either an uncertain or a full belief in a proposition, never both at the same time.
 
 ## References（引用注释）
 

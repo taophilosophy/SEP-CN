@@ -12,15 +12,15 @@ The method proceeds in two steps:
 
 ### 1. Symbol numbers
 
-To begin with, to each primitive symbol $s$ of the language of the formalized system $F$ at stake, a natural number $\num(s)$, called the *symbol number* of $s$, is attached. It does not matter how and in which order this is done—that is arbitrary—but once it is done, it is obviously kept fixed.
+To begin with, to each primitive symbol $s$ of the language of the formalized system $F$ at stake, a natural number $\boldsymbol{\raise1pt{\scriptsize\#}}(s)$, called the *symbol number* of $s$, is attached. It does not matter how and in which order this is done—that is arbitrary—but once it is done, it is obviously kept fixed.
 
 For example, in the case of the standard language of arithmetic, with symbols $0, ', +, \times , =$, (, ), $\neg , \rightarrow , \forall$ (for simplicity, let us assume that $\neg , \rightarrow$ and $\forall$ are the only primitive logical symbols, and that $\wedge , \vee , \leftrightarrow$ and $\exists$ are defined with the help of them), one might proceed, e.g., as follows:
 
-| $\num(\lsq 0\rsq) = 1$ | $\num(\lsq {=}\rsq) = 5$ | $\num(\lsq \neg\rsq) = 9$ |
+| $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} 0{\text{’}}) = 1$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {=}{\text{’}}) = 5$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} \neg{\text{’}}) = 9$ |
 | ---------------------- | ------------------------ | ------------------------- |
-| $\num(\lsq\,'\,\rsq) = 2$ | $\num(\lsq (\rsq ) = 6$ | $\num(\lsq \forall\rsq) = 10$ |
-| $\num(\lsq {+}\rsq) = 3$ | $\num(\lsq )\rsq) = 7$ | $\num(\lsq x_i\rsq) = 11 + i$ |
-| $\num(\lsq {\times}\rsq) = 4$ | $\num(\lsq {\rightarrow}\rsq) = 8$ | |
+| $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}}\,'\,{\text{’}}) = 2$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} ({\text{’}} ) = 6$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} \forall{\text{’}}) = 10$ |
+| $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {+}{\text{’}}) = 3$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} ){\text{’}}) = 7$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} x_i{\text{’}}) = 11 + i$ |
+| $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {\times}{\text{’}}) = 4$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {\rightarrow}{\text{’}}) = 8$ | |
 
 ### 2. Coding sequences
 
@@ -44,9 +44,9 @@ For example, the sequence $\langle 3, 1, 2\rangle$ is coded as $2^3 \times 3^1 \
 
 #### Combining the two steps:
 
-Given these two methods, it is possible to code an arbitrary expression of the language by a single number: first, replace each symbol $s$ by it symbol number $\num(s)$. This way a sequence of symbols becomes a sequence of numbers. Second, using the above powers of primes coding, associate to this sequence of numbers a unique single number as its code—its “Gödel number”.
+Given these two methods, it is possible to code an arbitrary expression of the language by a single number: first, replace each symbol $s$ by it symbol number $\boldsymbol{\raise1pt{\scriptsize\#}}(s)$. This way a sequence of symbols becomes a sequence of numbers. Second, using the above powers of primes coding, associate to this sequence of numbers a unique single number as its code—its “Gödel number”.
 
-For example, take the simple expression $\lsq0 = 0\rsq.$ As it was stipulated above that the symbol numbers of the symbols ‘0’ and ‘=’ are 1 and 5, respectively, the corresponding sequence of the symbol numbers is: $\langle 1, 5, 1\rangle$. The code (that is, the Gödel number) of $\lsq 0 = 0\rsq$ then is:
+For example, take the simple expression ${\text{‘}}0 = 0{\text{’}}.$ As it was stipulated above that the symbol numbers of the symbols ‘0’ and ‘=’ are 1 and 5, respectively, the corresponding sequence of the symbol numbers is: $\langle 1, 5, 1\rangle$. The code (that is, the Gödel number) of ${\text{‘}} 0 = 0{\text{’}}$ then is:
 
 $$ 2^1 \times 3^5 \times 5^1 = 2 \times 243 \times 5 = 2430. $$
 
@@ -62,9 +62,9 @@ $$ 2^1 \times 3^2 $$
 
 Focusing on the powers, we see that this represents the sequence $\langle 1, 2\rangle$, and recalling the relevant symbol numbers:
 
-$$\begin{align} 1 &= \num(\lsq 0\rsq) \\ 2 &= \num(\lsq\,'\,\rsq) \end{align}$$
+$$\begin{align} 1 &= \boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} 0{\text{’}}) \\ 2 &= \boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}}\,'\,{\text{’}}) \end{align}$$
 
-it can be seen that the encoded sequence of symbols is $\langle 0, '\rangle$, that is, the expression that is coded by 18 is $\lsq 0'\rsq$.
+it can be seen that the encoded sequence of symbols is $\langle 0, '\rangle$, that is, the expression that is coded by 18 is ${\text{‘}} 0'{\text{’}}$.
 
 ### 3. Defining syntactical properties and operations
 

@@ -818,17 +818,17 @@ A number of authors over the years have thought that our standard practices of q
 
 ### 6.1 Token Quotes
 
-Reichenbach (1947, p. 284) writes: ‘Whereas the ordinary-quotes operation leads from a word to the name of that word, the token-quotes operation leads from a token to a token denoted by that token’. Reichenbach uses little arrows ($\tokenquote{\,}$) for token quotes, so that the sign (39):
+Reichenbach (1947, p. 284) writes: ‘Whereas the ordinary-quotes operation leads from a word to the name of that word, the token-quotes operation leads from a token to a token denoted by that token’. Reichenbach uses little arrows (${^{\scriptsize \searrow}{\,}^{\scriptsize \swarrow}}$) for token quotes, so that the sign (39):
 
 **(39)**
 
-$\tokenquote{a}$
+${^{\scriptsize \searrow}{a}^{\scriptsize \swarrow}}$
 
 represents not a name for the token of ‘a’, but a token for it. That is, the token in (39) cannot be repeated. (40), for example, is not only a token different from (39) but refers to a different token (Reichenbach 1947, pp. 285–86)[^reichenbach-1947].
 
 **(40)**
 
-$\tokenquote{a}$
+${^{\scriptsize \searrow}{a}^{\scriptsize \swarrow}}$
 
 Token quotes then are much like writing a demonstrative expression like ‘this’ and fastening to it an object to produce a symbol of that object. (As noted above, some authors (Bennett 1988, Saka 1998, Washington 1992)[^bennett-1988][^saka-1998][^washington-1992] opine that this is how ordinary quotation sometimes functions.)
 

@@ -54,11 +54,11 @@ Identity, morphisms, and composition satisfy two axioms:
 
 *Associativity* : If $\boldsymbol{f}: X \rightarrow Y, \boldsymbol{g}: Y \rightarrow Z$ and $\boldsymbol{h}: Z \rightarrow W$, then $\boldsymbol{h} \circ (\boldsymbol{g} \circ \boldsymbol{f}) = (\boldsymbol{h} \circ \boldsymbol{g}) \circ \boldsymbol{f}.$
 
-*Identity* : If $\boldsymbol{f}: X \rightarrow Y$, then $(\mathbf{id}_Y \circ \mathbf{f}) = \boldsymbol{f}$ and $(\boldsymbol{f} \circ \id_X) = \boldsymbol{f}.$
+*Identity* : If $\boldsymbol{f}: X \rightarrow Y$, then $(\mathbf{id}_Y \circ \mathbf{f}) = \boldsymbol{f}$ and $(\boldsymbol{f} \circ \text{id}_X) = \boldsymbol{f}.$
 
 This is the definition one finds in most textbooks of category theory. As such it explicitly relies on a set theoretical background and language. An alternative, suggested by Lawvere in the early sixties, is to develop an adequate language and background framework for a category of categories. We will not present the formal framework here, for it would take us too far from our main concern, but the basic idea is to define what are called weak $n$-categories (and weak *ω*-categories), and what had been called categories would then be called weak 1-categories (and sets would be weak 0-categories). (See, for instance, Baez 1997, Makkai 1998, Leinster 2004, Baez & May 2010, Simpson 2011.)[^baez-1997][^baez-2011][^baez-2010][^baez-2010-2][^leinster-2004][^makkai-1998][^simpson-2011]
 
-Also in the sixties, Lambek proposed to look at categories as deductive systems. This begins with the notion of a *graph*, consisting of two classes *Arrows* and *Objects*, and two mappings between them, $\boldsymbol{s}: \Arrows \rightarrow \Objects$ and $\boldsymbol{t}: \Arrows \rightarrow \Objects$, namely the source and the target mappings. The arrows are usually called the “oriented edges” and the objects “nodes” or “vertices”. Following this, a *deductive system* is a graph with a specified arrow:
+Also in the sixties, Lambek proposed to look at categories as deductive systems. This begins with the notion of a *graph*, consisting of two classes *Arrows* and *Objects*, and two mappings between them, $\boldsymbol{s}: \text{Arrows} \rightarrow \text{Objects}$ and $\boldsymbol{t}: \text{Arrows} \rightarrow \text{Objects}$, namely the source and the target mappings. The arrows are usually called the “oriented edges” and the objects “nodes” or “vertices”. Following this, a *deductive system* is a graph with a specified arrow:
 
 (R1) $\mathbf{id}_X : X \rightarrow X$,
 
@@ -70,7 +70,7 @@ Of course, the objects of a deductive system are normally thought of as *formula
 
 **Definition** (Lambek): A *category* is a deductive system in which the following equations hold between proofs: for all $\boldsymbol{f}: X \rightarrow Y, \boldsymbol{g}: Y \rightarrow Z$ and $\boldsymbol{h}: Z \rightarrow W$,
 
-(E1) $\boldsymbol{f} \circ \id_X = \boldsymbol{f}$,   $\mathbf{id}_Y \circ \boldsymbol{f} = \boldsymbol{f}$,   $\boldsymbol{h} \circ (\boldsymbol{g} \circ \boldsymbol{f}) = (\boldsymbol{h} \circ \boldsymbol{g}) \circ \boldsymbol{f}.$
+(E1) $\boldsymbol{f} \circ \text{id}_X = \boldsymbol{f}$,   $\mathbf{id}_Y \circ \boldsymbol{f} = \boldsymbol{f}$,   $\boldsymbol{h} \circ (\boldsymbol{g} \circ \boldsymbol{f}) = (\boldsymbol{h} \circ \boldsymbol{g}) \circ \boldsymbol{f}.$
 
 Thus, by imposing an adequate equivalence relation upon proofs, any deductive system can be turned into a category. It is therefore legitimate to think of a category as an algebraic encoding of a deductive system. This phenomenon is already well-known to logicians, but probably not to its fullest extent. An example of such an algebraic encoding is the Lindenbaum-Tarski algebra, a Boolean algebra corresponding to classical propositional logic. Since a Boolean algebra is a poset, it is also a category. (Notice also that Boolean algebras with appropriate homomorphisms between them form another useful category in logic.) Thus far we have merely a change of vocabulary. Things become more interesting when first-order and higher-order logics are considered. The Lindenbaum-Tarski algebra for these systems, when properly carried out, yields categories, sometimes called “conceptual categories” or “syntactic categories” (Mac Lane & Moerdijk 1992, Makkai & Reyes 1977, Pitts 2000)[^mac-1992][^makkai-1977][^pitts-2000].
 

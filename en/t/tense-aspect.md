@@ -64,15 +64,15 @@ We will not go into further details concerning the linguistic realization of ten
 
 ## 2. Temporal Logic
 
-Temporal logic was introduced by Arthur Prior (see for instance Prior 1967)[^prior-1967]. Here we will sketch only propositional temporal logic (for a more thorough introduction the reader is advised to consult Gamut 1991: chapters 2 and 3)[^gamut-1991] and the entry on [temporal logic.](../l/logic-temporal.md) Temporal logic introduces operators $\bG$, $\bH$, $\bF$ and $\bP$, which are similar to the modal operators $\Box$ and $\Diamond$. We summarize the intuitive meaning of these operators in Table 1.
+Temporal logic was introduced by Arthur Prior (see for instance Prior 1967)[^prior-1967]. Here we will sketch only propositional temporal logic (for a more thorough introduction the reader is advised to consult Gamut 1991: chapters 2 and 3)[^gamut-1991] and the entry on [temporal logic.](../l/logic-temporal.md) Temporal logic introduces operators $\mathbf{G}$, $\mathbf{H}$, $\mathbf{F}$ and $\mathbf{P}$, which are similar to the modal operators $\Box$ and $\unicode{x2B26}$. We summarize the intuitive meaning of these operators in Table 1.
 
 *Table 1.*
 
-| $\bG\phi$ | it is always going to be the case that *φ* |
+| $\mathbf{G}\phi$ | it is always going to be the case that *φ* |
 | --------- | ------------------------------------------ |
-| $\bH\phi$ | it always has been the case that *φ* |
-| $\bF\phi$ | it will at some stage in the future be the case that *φ* |
-| $\bP\phi$ | it was at some stage in the past that *φ* |
+| $\mathbf{H}\phi$ | it always has been the case that *φ* |
+| $\mathbf{F}\phi$ | it will at some stage in the future be the case that *φ* |
+| $\mathbf{P}\phi$ | it was at some stage in the past that *φ* |
 
 By adding the above operators to propositional logic we extend propositional logic to propositional temporal logic. Let $q$ abbreviate the sentence *Sam is working*, then we are able to express the following verb tenses in temporal logic:
 
@@ -100,28 +100,28 @@ $\textbf{FP}q$   Sam will have worked.
 
 $\textbf{PF}q$   Sam would work.
 
-A model $\sM$ for propositional temporal logic consists of a nonempty set $T$ of moments of time, an earlier than relation $\prec$ and a valuation function $I$ which for each moment of time and each proposition letter $q$ assigns a truth value $I_{\sM ,t}(q)$. The following definition characterizes $I_{\sM ,t}(\phi)$ for the temporal operators.
+A model $\mathscr{M}$ for propositional temporal logic consists of a nonempty set $T$ of moments of time, an earlier than relation $\prec$ and a valuation function $I$ which for each moment of time and each proposition letter $q$ assigns a truth value $I_{\mathscr{M} ,t}(q)$. The following definition characterizes $I_{\mathscr{M} ,t}(\phi)$ for the temporal operators.
 
-**Definition 1.** *Let $\sM$ be a model, then $I_{\sM ,t}(\phi)$ is defined by the following clauses:*
+**Definition 1.** *Let $\mathscr{M}$ be a model, then $I_{\mathscr{M} ,t}(\phi)$ is defined by the following clauses:*
 
-1. $I_{\sM ,t}(\bG\phi) = 1$ *iff for all* $t' \in T$ *such that* $t \prec t' : I_{\sM ,t'}(\phi) = 1$.
-2. $I_{\sM ,t}(\bH\phi) = 1$ *iff for all* $t' \in T$ *such that* $t' \prec t : I_{\sM ,t'}(\phi) = 1$.
-3. $I_{\sM ,t}(\bF\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t \prec t' : I_{\sM ,t'}(\phi) = 1$.
-4. $I_{\sM ,t}(\bP\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t' \prec t : I_{\sM ,t'}(\phi) = 1$.
+1. $I_{\mathscr{M} ,t}(\mathbf{G}\phi) = 1$ *iff for all* $t' \in T$ *such that* $t \prec t' : I_{\mathscr{M} ,t'}(\phi) = 1$.
+2. $I_{\mathscr{M} ,t}(\mathbf{H}\phi) = 1$ *iff for all* $t' \in T$ *such that* $t' \prec t : I_{\mathscr{M} ,t'}(\phi) = 1$.
+3. $I_{\mathscr{M} ,t}(\mathbf{F}\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t \prec t' : I_{\mathscr{M} ,t'}(\phi) = 1$.
+4. $I_{\mathscr{M} ,t}(\mathbf{P}\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t' \prec t : I_{\mathscr{M} ,t'}(\phi) = 1$.
 
-These clauses are analogous to the clauses which define the modal operators $\Box$ and $\Diamond$—with $\bG$ and $\bH$ corresponding to $\Box$, and $\bF$ and $\bP$ to $\Diamond$—but instead of possible worlds the valuation function takes moments of time as arguments. Therefore principle (5) is valid in any model, since the modal analogue is valid for $\Box$ independently of the accessibility relation.
+These clauses are analogous to the clauses which define the modal operators $\Box$ and $\unicode{x2B26}$—with $\mathbf{G}$ and $\mathbf{H}$ corresponding to $\Box$, and $\mathbf{F}$ and $\mathbf{P}$ to $\unicode{x2B26}$—but instead of possible worlds the valuation function takes moments of time as arguments. Therefore principle (5) is valid in any model, since the modal analogue is valid for $\Box$ independently of the accessibility relation.
 
 **5.**
 
-$~\bG(\phi \rightarrow \psi) \rightarrow(\bG\phi \rightarrow \bG\psi)$ (and analogously for $\bH)$.
+$~\mathbf{G}(\phi \rightarrow \psi) \rightarrow(\mathbf{G}\phi \rightarrow \mathbf{G}\psi)$ (and analogously for $\mathbf{H})$.
 
-However, principle (6), which is often considered as valid for $\Box$, is presumably not valid for $\bG$.
+However, principle (6), which is often considered as valid for $\Box$, is presumably not valid for $\mathbf{G}$.
 
 **6.**
 
-$~\bG\phi \rightarrow \phi$
+$~\mathbf{G}\phi \rightarrow \phi$
 
-Formula (6) is equivalent to $\phi \rightarrow \bF\phi$. The latter formula says that if *φ* is the case then *φ* will be the case, which is intuitively incorrect. Suppose that $\prec$ is irreflexive; this assumption makes sense since it means that no time point is earlier than itself. But under this assumption, Principle (6) is obviously wrong. For extensions of temporal logic and more examples concerning the correspondence between properties of models and the validity or invalidity of formulas see Gamut 1991: chapter 2.
+Formula (6) is equivalent to $\phi \rightarrow \mathbf{F}\phi$. The latter formula says that if *φ* is the case then *φ* will be the case, which is intuitively incorrect. Suppose that $\prec$ is irreflexive; this assumption makes sense since it means that no time point is earlier than itself. But under this assumption, Principle (6) is obviously wrong. For extensions of temporal logic and more examples concerning the correspondence between properties of models and the validity or invalidity of formulas see Gamut 1991: chapter 2.
 
 This concludes our brief remarks about temporal logic. We now turn to an alternative approach due to the philosopher Hans Reichenbach.
 

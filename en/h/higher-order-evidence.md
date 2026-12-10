@@ -147,7 +147,7 @@ What if you’re uncertain about what’s rational? Arguably, this is Aisha’s 
 
 The principle Rational Reflection makes this thought more precise in a degreed-belief, or “credence” setting. (Christensen (2010b)[^christensen-2010b] introduces and discusses the principle at length. Salow (2018)[^salow-2018] and Skipper (2021)[^skipper-2021] are proponents of the principle. Elga (2013)[^elga-2013] and Dorst (2020)[^dorst-2020] amend it, as we’ll see later.) Roughly, according to Rational Reflection, one’s credences (“Cr” in the formulation below) should align with those that one regards as rational (“Pr”):
 
-**Rational Reflection:** $\Cr(A\mid \Pr(A) = n) = n$
+**Rational Reflection:** $\textrm{Cr}(A\mid \textrm{Pr}(A) = n) = n$
 
 If this principle were a true rational requirement, then rational agents in situations like Aisha’s would end up with a strong coherence between their first-order beliefs and their beliefs about what is rational. Rational Reflection says, for instance, that it cannot be rational for Aisha to be rationally *certain* that it is rational to have .9 confidence in *G*, without *also* having .9 confidence in *G*. And it cannot be rational for Aisha to be uncertain, without also adopting a weighted average of the credences that she regards as possibly rational (weighted by her credence, in each, that it is rational). In the version of the case discussed in the introduction, one might interpret Aisha’s higher-order evidence as indicating that her high confidence in *G* is only 50% likely to be rational, given her first-order evidence. If it is 50% likely that high confidence is rational, and 50% likely that low confidence is rational, Aisha should plausibly adopt the weighted average of these possibilities and arrive at a middling level of credence. Rational Reflection supports this explanation of the story.
 
@@ -177,7 +177,7 @@ Here is why: suppose the hand is at 20 minutes after the hour, and Chloe’s cre
 
 Adam Elga (2013)[^elga-2013] argues that this sort of situation motivates a different principle, which he calls “New Rational Reflection” (following Ned Hall’s “New Principal Principle”, and the argument in favor of it; see Hall 1994)[^hall-1994]. Elga argues that just as we should not in general defer (directly) to experts when we know more than they do, we should not in general defer to rationality in cases where it is rational to doubt one’s rationality. If we use “Cr” for an agent’s credence, and “Pr” for a candidate ideally rational credence, we can express Elga’s principle as follows:
 
-**New Rational Reflection:** $\Cr(A\mid \textrm{Pr is ideal}) = \Pr(A\mid \textrm{Pr is ideal})$
+**New Rational Reflection:** $\textrm{Cr}(A\mid \textrm{Pr is ideal}) = \textrm{Pr}(A\mid \textrm{Pr is ideal})$
 
 Both Rational Reflection and New Rational Reflection have us defer to rationality as we would defer to an expert. But whereas Rational Reflection has us defer to rationality as an expert with *exactly our evidence*, New Rational Reflection has us defer to rationality as an expert who has our evidence *and is certain that it is an expert*. Elga argues that this is the right way to defer to experts more generally, making New Rational Reflection (on his view) simply a more carefully-formulated expert deference principle. (See Pettigrew & Titelbaum 2014 for a concurrent view.)[^pettigrew-2014]
 

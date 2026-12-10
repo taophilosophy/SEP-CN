@@ -24,7 +24,7 @@ Different mathematical representations of a game describe other features of the 
 
 A game in strategic form represents a situation in which all the players make a single decision simultaneously without stochastic moves.
 
-Figure 1 is an example of a game in strategic form. There are two players, Ann and Bob, and each has two available actions: $N = \{\Ann, \Bob\}$, $S_{\Ann} = \{u, d\}$ and $S_{\Bob} = \{l, r\}$. The players’ utilities $u_{\Ann}$ and $u_{\Bob}$ are displayed in the cells of the matrix (the first number in the tuple is Ann’s utility and the second number is Bob’s utility). If Bob chooses $l$, for instance, Ann prefers the outcome she would get by choosing $u$ to the one she would get by choosing $d$ since $u_{\Ann}(u,l) > u_{\Ann}(d,l)$, but this preference is reversed if Bob chooses $r$. In the game in Figure 1, there are 4 outcomes of the game corresponding to the 4 different strategy profiles $\{(u,l), (u, r), (d, l), (d,r)\}$ (represented by each of the 4 cells in the matrix displayed in Figure 1).
+Figure 1 is an example of a game in strategic form. There are two players, Ann and Bob, and each has two available actions: $N = \{{\textrm{Ann}}, {\textrm{Bob}}\}$, $S_{{\textrm{Ann}}} = \{u, d\}$ and $S_{{\textrm{Bob}}} = \{l, r\}$. The players’ utilities $u_{{\textrm{Ann}}}$ and $u_{{\textrm{Bob}}}$ are displayed in the cells of the matrix (the first number in the tuple is Ann’s utility and the second number is Bob’s utility). If Bob chooses $l$, for instance, Ann prefers the outcome she would get by choosing $u$ to the one she would get by choosing $d$ since $u_{{\textrm{Ann}}}(u,l) > u_{{\textrm{Ann}}}(d,l)$, but this preference is reversed if Bob chooses $r$. In the game in Figure 1, there are 4 outcomes of the game corresponding to the 4 different strategy profiles $\{(u,l), (u, r), (d, l), (d,r)\}$ (represented by each of the 4 cells in the matrix displayed in Figure 1).
 
 <table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>u</em></th> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
 
@@ -141,7 +141,7 @@ The function *σ* assigns to each state a unique outcome of the game. If $\sigma
 
 Given a state $w\in W$, the element of the partition $\Pi_i$ containing $w$, denoted $\Pi_i(w)$, is called player $i$’s *information set at $w$*. Following standard terminology, if $\Pi_i(w)\subseteq E$, we say the player $i$ *knows* that the event $E$ holds at state $w$. Formally, for each player $i$ we define a knowledge function that assigns to every event $E$ the event that the player $i$ knows that $E$:
 
-**Definition 2.2 (Knowledge Function)** Let $\cM=\langle W,(\Pi_i)_{i\in N },\sigma\rangle$ be an epistemic model for a game. The **knowledge function** for $i\in N$ based on $\cM$ is the function $K_i:\wp(W)\rightarrow\wp(W)$ defined as follow: for all $E\subseteq W$,
+**Definition 2.2 (Knowledge Function)** Let ${\mathcal M}=\langle W,(\Pi_i)_{i\in N },\sigma\rangle$ be an epistemic model for a game. The **knowledge function** for $i\in N$ based on ${\mathcal M}$ is the function $K_i:\wp(W)\rightarrow\wp(W)$ defined as follow: for all $E\subseteq W$,
 
 $$K_i(E)=\{w \mid \Pi_i(w)\subseteq E\}$$
 
@@ -209,14 +209,14 @@ An **epistemic-plausibility model** of a game $G = \langle N, (S_i)_{i\in N}, (u
 
 The plausibility ordering not only describes the players’ beliefs, but also how the players’ revise their beliefs in the presence of new information (see Section 4.3 of Baltag & Renne 2016 for a discussion)[^baltag-2016]. Different types of belief operators can be defined using the plausibility ordering. We first need some notation. First, for an event $E\subseteq W$, let
 
-$$\Max_{\succeq_i}(E)=\{v\in W\ |\ v\succeq_i w \text{ for all \(w\in E\) }\}$$
+$${\textit{Max}}_{\succeq_i}(E)=\{v\in W\ |\ v\succeq_i w \text{ for all \(w\in E\) }\}$$
 
 denote the set of maximal elements of $E$ according to $\succeq_i$. Second, the plausibility relation $\succeq_i$ can be lifted to subsets of $W$ as follows: $X\succeq_i Y\text{ if, and only if, \(x\succeq_i y$ for all $x\in X$ and $y\in Y$.}\\)
 
-* *Belief:* For any event $E\subseteq W$, let $B_i(E)=\{w \mid \Max_{\succeq_i}(\Pi_i(w))\subseteq E\}$ This is the usual notion of belief which satisfies the standard properties discussed above (e.g., consistency and positive and negative introspection).
+* *Belief:* For any event $E\subseteq W$, let $B_i(E)=\{w \mid {\textit{Max}}_{\succeq_i}(\Pi_i(w))\subseteq E\}$ This is the usual notion of belief which satisfies the standard properties discussed above (e.g., consistency and positive and negative introspection).
 * *Robust Belief:* For any event $E\subseteq W$, let $\textit{RB}_i(E)=\{w \mid v\in E, \mbox{ for all } v \mbox{ with } v \succeq_i w\}$ So, $E$ is robustly believed if it is true in all worlds at least as plausible then the current world. This stronger notion of belief has also been called *certainty* by some authors (cf. Leyton-Brown & Shoham 2008: sec. 13.7)[^leyton-brown-2008].
-* *Strong Belief:* For any event $E\subseteq W$, let $$ \begin{multline} \SB_i(E)=\{w \mid E \cap \Pi_i(w) \neq \emptyset \text{ and } \\ (E \cap \Pi_i(w)) \succeq_{i} (- E \cap \Pi_i(w))\} \end{multline} $$ So, $E$ is strongly believed provided it is epistemically possible and player $i$ considers *any* state in $E$ more plausible than *any* state in the complement of $E$.
-* *Conditional Belief:* For events $E, F\subseteq W$, let $$B_i^F(E)=\{w \mid \Max_{\succeq_i}(F\cap \Pi_i(w))\subseteq E\} $$ So, ‘$B_i^F$’ encodes what agent $i$ will believe upon receiving (possibly misleading) evidence that $F$ is true.
+* *Strong Belief:* For any event $E\subseteq W$, let $$ \begin{multline} {\textit{SB}}_i(E)=\{w \mid E \cap \Pi_i(w) \neq \emptyset \text{ and } \\ (E \cap \Pi_i(w)) \succeq_{i} (- E \cap \Pi_i(w))\} \end{multline} $$ So, $E$ is strongly believed provided it is epistemically possible and player $i$ considers *any* state in $E$ more plausible than *any* state in the complement of $E$.
+* *Conditional Belief:* For events $E, F\subseteq W$, let $$B_i^F(E)=\{w \mid {\textit{Max}}_{\succeq_i}(F\cap \Pi_i(w))\subseteq E\} $$ So, ‘$B_i^F$’ encodes what agent $i$ will believe upon receiving (possibly misleading) evidence that $F$ is true.
 
 The standard approach in epistemic game theory is to represent the players’ beliefs using probabilities rather than using plausibility orderings to represent the players’ *qualitative* beliefs:
 
@@ -275,7 +275,7 @@ Each state in an epistemic-probability model of a game describes the players’ 
 * $[s_{-i}]=\{w\mid \sigma(w)_{-i} = s_{-i}\}=\bigcap_{j\ne i} [s_j]$ is the event that all the players except $i$ choose their action in $s_{-i}$.
 * $[s] = \{w\mid \sigma(w)=s\} = \bigcap_i [s_i]$ is the event that the outcome of the game is $s$.
 
-For each player $i$, let $S_{-i} = \times_{j\ne i} S_j$ be all the possible combinations of choices of all players except $i$. For each $i\in N$ and each $s_{-i}\in S_{-i}$, $p_i^w([s_{-i}])$ is the probability that player $i$ assigns to the other players choosing their strategies in $s_{-i}$. Then, the **expected utility** of player $i$’s choice in state $w$, denoted $\EU(i,w)$, is:
+For each player $i$, let $S_{-i} = \times_{j\ne i} S_j$ be all the possible combinations of choices of all players except $i$. For each $i\in N$ and each $s_{-i}\in S_{-i}$, $p_i^w([s_{-i}])$ is the probability that player $i$ assigns to the other players choosing their strategies in $s_{-i}$. Then, the **expected utility** of player $i$’s choice in state $w$, denoted ${\textit{EU}}(i,w)$, is:
 
 $$\sum_{s_{-i} \in S_{-i}} p_i^w([s_{-i}])u(\sigma(w)_i, s_{-i})$$
 
@@ -283,7 +283,7 @@ where $u(\sigma(w)_i, s_{-i})$ is the utility assigned to the strategy profile $
 
 $$\sum_{s_{-i} \in S_{-i}} p_i^w([s_{-i}])u_i(\sigma(w)_i, s_{-i})\ge\sum_{s_{-i} \in S_{-i}} p_i^w([s_{-i}])u_i(s', s_{-i}) $$
 
-Then, for each $i\in N$, the event $\Rat_i = \{w \mid \mbox{ \(i$ is rational in state } w\\}\\) is the event that player $i$ is rational, and $\Rat=\bigcap_{i\in N } \Rat_i$ is the event that all players are rational.
+Then, for each $i\in N$, the event ${\mathsf{Rat}}_i = \{w \mid \mbox{ \(i$ is rational in state } w\\}\\) is the event that player $i$ is rational, and ${\mathsf{Rat}}=\bigcap_{i\in N } {\mathsf{Rat}}_i$ is the event that all players are rational.
 
 To illustrate the above definitions, consider the epistemic-probability model depicted in Figure 7 for the game depicted in Figure 4. The profile $(u, r)$ corresponds to the following events:
 
@@ -293,23 +293,23 @@ To illustrate the above definitions, consider the epistemic-probability model de
 
 For $w\in \{w_1, w_2, w_3\}$, we have the following:
 
-$$ \begin{align*} \EU(\sigma_a(w),w) &= \EU(u, w)\\ & = p_a^{w}([l])u_a(u,l) + p_a^{w}([r])u_a(u,r) \\ &= \frac{1}{2} \cdot 3 + \frac{1}{2} \cdot 0 \\ &= \frac{3}{2} \end{align*} $$ $$ \begin{align*} \EU(d,w) &= p_a^{w}([l])u_a(d,l) + p_a^{w}([r])u_a(d,r) \\ &= \frac{1}{2}\cdot 0 + \frac{1}{2} \cdot 1 \\ &= \frac{1}{2} \end{align*} $$
+$$ \begin{align*} {\textit{EU}}(\sigma_a(w),w) &= {\textit{EU}}(u, w)\\ & = p_a^{w}([l])u_a(u,l) + p_a^{w}([r])u_a(u,r) \\ &= \frac{1}{2} \cdot 3 + \frac{1}{2} \cdot 0 \\ &= \frac{3}{2} \end{align*} $$ $$ \begin{align*} {\textit{EU}}(d,w) &= p_a^{w}([l])u_a(d,l) + p_a^{w}([r])u_a(d,r) \\ &= \frac{1}{2}\cdot 0 + \frac{1}{2} \cdot 1 \\ &= \frac{1}{2} \end{align*} $$
 
 For $w\in \{w_4, w_5, w_6\}$, we have the following:
 
-$$ \begin{align*} \EU(\sigma_a(w),w) &= \EU(d, w)\\ & = p_a^{w}([l])u_a(d,l) + p_a^{w}([r])u_a(d,r) \\ &= \frac{1}{6} \cdot 0 +\frac{5}{6} \cdot 1 \\ &= \frac{5}{6} \end{align*} $$ $$ \begin{align*} \EU(u,w) &= p_a^{w}([l])u_a(u,l) + p_a^{w}([r])u_a(u,r) \\ &= \frac{1}{6} \cdot 3 +\frac{5}{6} \cdot 0 \\ &= \frac{1}{2} \end{align*} $$
+$$ \begin{align*} {\textit{EU}}(\sigma_a(w),w) &= {\textit{EU}}(d, w)\\ & = p_a^{w}([l])u_a(d,l) + p_a^{w}([r])u_a(d,r) \\ &= \frac{1}{6} \cdot 0 +\frac{5}{6} \cdot 1 \\ &= \frac{5}{6} \end{align*} $$ $$ \begin{align*} {\textit{EU}}(u,w) &= p_a^{w}([l])u_a(u,l) + p_a^{w}([r])u_a(u,r) \\ &= \frac{1}{6} \cdot 3 +\frac{5}{6} \cdot 0 \\ &= \frac{1}{2} \end{align*} $$
 
 Thus, we have that
 
-$$\Rat_a = \{w_1, w_2, w_3, w_4, w_5, w_6\}.$$
+$${\mathsf{Rat}}_a = \{w_1, w_2, w_3, w_4, w_5, w_6\}.$$
 
 A similar calculation shows that
 
-$$\Rat_b = \{w_1, w_4, w_3, w_6\}.$$
+$${\mathsf{Rat}}_b = \{w_1, w_4, w_3, w_6\}.$$
 
 Thus,
 
-$$\Rat = \{w_1, w_4, w_3, w_6\}.$$
+$${\mathsf{Rat}} = \{w_1, w_4, w_3, w_6\}.$$
 
 ### 2.2 Type Spaces
 
@@ -430,13 +430,13 @@ The first- and second-order beliefs for the players encoded in the above type sp
 * $p^2_{t_1}(u, p^1_{t^\prime_2}) = 0.1$.
 * Since there is a unique type for Ann, Bob is certain that Ann is of type $t_1$, and so Bob’s second-order (and higher-order) probabilities are based only on his first-order beliefs.
 
-The above type space is a very compact description of the players’ beliefs. It is not hard to see that every type space can be transformed into an epistemic-probability model. Suppose that $\cT= \langle S, (T_i)_{i\in N}, (\lambda_i)_{i\in N}\rangle$ is a type space for a game $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$. We can transform $\cT$ into the epistemic-probability model $\cM^\cT = \langle W^\cT, (\sim^\cT_i)_{i\in N}, (P^\cT_i)_{i\in N}\rangle$, where
+The above type space is a very compact description of the players’ beliefs. It is not hard to see that every type space can be transformed into an epistemic-probability model. Suppose that ${\mathcal T}= \langle S, (T_i)_{i\in N}, (\lambda_i)_{i\in N}\rangle$ is a type space for a game $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$. We can transform ${\mathcal T}$ into the epistemic-probability model ${\mathcal M}^{\mathcal T} = \langle W^{\mathcal T}, (\sim^{\mathcal T}_i)_{i\in N}, (P^{\mathcal T}_i)_{i\in N}\rangle$, where
 
-* $W^\cT = T\times S$, where $T=\times_{i\in N}T_i$ and $S=\times_{i\in N} S_i$
-* For $(t,s), (t', s')\in W^\cT$, we have $(t,s)\sim^\cT_i (t',s')$ if and only if $t_i=t'_i$ and $s_i = s'_i$
-* $P^\cT_i$ is the function where for $(t,s)\in W^\cT$, $P^\cT_i(t,s)$ is the following probability: $$P^\cT_i(t,s)(t',s') = \begin{cases} \lambda_i(t)(t'_{-i}, s'_{-i}) & \mbox{ if \((t',s')\in [(t,s)]_i\)}\\ 0 & \mbox{ otherwise} \end{cases}$$
+* $W^{\mathcal T} = T\times S$, where $T=\times_{i\in N}T_i$ and $S=\times_{i\in N} S_i$
+* For $(t,s), (t', s')\in W^{\mathcal T}$, we have $(t,s)\sim^{\mathcal T}_i (t',s')$ if and only if $t_i=t'_i$ and $s_i = s'_i$
+* $P^{\mathcal T}_i$ is the function where for $(t,s)\in W^{\mathcal T}$, $P^{\mathcal T}_i(t,s)$ is the following probability: $$P^{\mathcal T}_i(t,s)(t',s') = \begin{cases} \lambda_i(t)(t'_{-i}, s'_{-i}) & \mbox{ if \((t',s')\in [(t,s)]_i\)}\\ 0 & \mbox{ otherwise} \end{cases}$$
 
-It is immediate that $\cT$ and $\cM^\cT$ are equivalent game models in the sense that they generate the same hierarchies of beliefs. To illustrate the above construct, the following epistemic-probability model is $\cM^\cT$, where $\cT$ is the type space from the above Example 2.8. (In the the figure below, rather than representing the function $P_i$ for each player $i\in \{a,b\}$, prior probabilities $p_a$ and $p_b$ are given and the functions $P_a$ and $P_b$ are derived by conditioning as explained in Section 2.1.2.)
+It is immediate that ${\mathcal T}$ and ${\mathcal M}^{\mathcal T}$ are equivalent game models in the sense that they generate the same hierarchies of beliefs. To illustrate the above construct, the following epistemic-probability model is ${\mathcal M}^{\mathcal T}$, where ${\mathcal T}$ is the type space from the above Example 2.8. (In the the figure below, rather than representing the function $P_i$ for each player $i\in \{a,b\}$, prior probabilities $p_a$ and $p_b$ are given and the functions $P_a$ and $P_b$ are derived by conditioning as explained in Section 2.1.2.)
 
 ![a diagram: link to extended description below](../assets/epistemic-game/fig11.png)
 
@@ -460,24 +460,24 @@ For each state $(t,s)$, for each player $i\in N$, $t\in T_i$, player $i$’s fir
 
 $$ p^1_{t_i}(s_{-i})= \sum_{t_{-i}\in T_{-i}}\lambda_i(t_i)(s_{-i},t_{-i}) $$
 
-Given a state $(t,s)$, we say that $i$ is rational in $(t,s)$ when $s_i$ maximizes player $i$’s expected utility with respect to $i$’s first-order beliefs $p_{t_i}^1$ (for a strategy $x$ and probability $p$, we write $\EU(x, p)$ for the expected utility of $x$ with respect to $p$). That is, $i$ is rational in $(t,s)$ when for all $s'\in S_i$,
+Given a state $(t,s)$, we say that $i$ is rational in $(t,s)$ when $s_i$ maximizes player $i$’s expected utility with respect to $i$’s first-order beliefs $p_{t_i}^1$ (for a strategy $x$ and probability $p$, we write ${\textit{EU}}(x, p)$ for the expected utility of $x$ with respect to $p$). That is, $i$ is rational in $(t,s)$ when for all $s'\in S_i$,
 
-$$\begin{align*} \EU(s_i, p^1_{t_i}) & = \sum_{s'_{-i} \in S_{-i}} p^1_{t_i}(s'_{-i})u_i(s_i, s'_{-i})\\ & \ge\sum_{s'_{-i} \in S_{-i}} p^1_{t_i}(s'_{-i})u_i(s', s'_{-i}) \\ & = \EU(s', p^1_{t_i}) \\ \end{align*} $$
+$$\begin{align*} {\textit{EU}}(s_i, p^1_{t_i}) & = \sum_{s'_{-i} \in S_{-i}} p^1_{t_i}(s'_{-i})u_i(s_i, s'_{-i})\\ & \ge\sum_{s'_{-i} \in S_{-i}} p^1_{t_i}(s'_{-i})u_i(s', s'_{-i}) \\ & = {\textit{EU}}(s', p^1_{t_i}) \\ \end{align*} $$
 
-Let $\Rat\subseteq T\times S$ be the set of states in which all players are rational:
+Let ${\mathsf{Rat}}\subseteq T\times S$ be the set of states in which all players are rational:
 
-$$\Rat = \{(t,s) \mid (t,s)\in T\times S\mbox{ and \(i\) is rational in \((t,s)\) for all \(i\in N\) }\}$$
+$${\mathsf{Rat}} = \{(t,s) \mid (t,s)\in T\times S\mbox{ and \(i\) is rational in \((t,s)\) for all \(i\in N\) }\}$$
 
-Given the set $\Rat$ of states in which all players are rational, we define the following sets:
+Given the set ${\mathsf{Rat}}$ of states in which all players are rational, we define the following sets:
 
-* $\Rat_i = \{(t_i, s_i)\mid (t,s)\in \Rat\}$
-* $\Rat_{-i} = \{(t_{-i}, s_{-i})\mid (t,s)\in \Rat\}$
+* ${\mathsf{Rat}}_i = \{(t_i, s_i)\mid (t,s)\in {\mathsf{Rat}}\}$
+* ${\mathsf{Rat}}_{-i} = \{(t_{-i}, s_{-i})\mid (t,s)\in {\mathsf{Rat}}\}$
 
 To illustrate the above definitions, consider the game in Figure 4 and the type space from the above Example 2.8. The following calculations show that $u$ maximizes expected utility for player *a* given her beliefs defined by $t_1$:
 
-$$ \begin{align*} \EU(u,p^1_{t_1}) &= p^1_{t_a}(l)u_a(u,l) + p^1_{t_a}(r)u_a(u,r)\\ & = [\lambda_a(t_1)(l, t^\prime_1) + \lambda_a(t_1)(l ,t^\prime_2)]\cdot u_a(u,l) \\ &\qquad {} + [\lambda_a(t_1)(r, t^\prime_1) + \lambda_a(t_1)(r,t^\prime_2)] \cdot u_a(u,r) \\ &= (0.5 + 0.4) \cdot 3 + (0 + 0.1)\cdot 0 \\ &= 2.7 \end{align*} $$ $$ \begin{align*} \EU(d,p^1_{t_1}) &= p^1_{t_a}(l)u_a(d,l) + p_{t_a}(r)u_a(d,r)\\ & = [\lambda_a(t_1)(l,t^\prime_1) + \lambda_a(t_1)(l,t^\prime_2)]\cdot u_a(d,l) \\ & \qquad {} + [\lambda_a(t_1)(r, t^\prime_1) + \lambda_a(t_1)(r, t^\prime_2)] \cdot u_a(d,r) \\ &= (0.5 + 0.4) \cdot 0 + (0 + 0.1)\cdot 1 \\ &= 0.1 \end{align*}$$
+$$ \begin{align*} {\textit{EU}}(u,p^1_{t_1}) &= p^1_{t_a}(l)u_a(u,l) + p^1_{t_a}(r)u_a(u,r)\\ & = [\lambda_a(t_1)(l, t^\prime_1) + \lambda_a(t_1)(l ,t^\prime_2)]\cdot u_a(u,l) \\ &\qquad {} + [\lambda_a(t_1)(r, t^\prime_1) + \lambda_a(t_1)(r,t^\prime_2)] \cdot u_a(u,r) \\ &= (0.5 + 0.4) \cdot 3 + (0 + 0.1)\cdot 0 \\ &= 2.7 \end{align*} $$ $$ \begin{align*} {\textit{EU}}(d,p^1_{t_1}) &= p^1_{t_a}(l)u_a(d,l) + p_{t_a}(r)u_a(d,r)\\ & = [\lambda_a(t_1)(l,t^\prime_1) + \lambda_a(t_1)(l,t^\prime_2)]\cdot u_a(d,l) \\ & \qquad {} + [\lambda_a(t_1)(r, t^\prime_1) + \lambda_a(t_1)(r, t^\prime_2)] \cdot u_a(d,r) \\ &= (0.5 + 0.4) \cdot 0 + (0 + 0.1)\cdot 1 \\ &= 0.1 \end{align*}$$
 
-Since $\EU(u, p^1_{t_1}) > \EU(d, p^1_{t_1})$, $u$ maximizes expected utility for the type $t_1$. Similar calculations show that $\Rat = \{(t_1, t^\prime_1, u, l), (t_1, t^\prime_2, u, r)\}.$
+Since ${\textit{EU}}(u, p^1_{t_1}) > {\textit{EU}}(d, p^1_{t_1})$, $u$ maximizes expected utility for the type $t_1$. Similar calculations show that ${\mathsf{Rat}} = \{(t_1, t^\prime_1, u, l), (t_1, t^\prime_2, u, r)\}.$
 
 ### 2.3 Common Knowledge and Belief
 
@@ -487,7 +487,7 @@ Suppose that $G$ is a game with players $N$ and that $(K_i)_{i\in N}$ are knowle
 
 * An event $E$ is **mutual knowledge** if all of the players know that $E$: For each event $E$ let $$ K(E)\ \ :=\ \ \bigcap_{i\in N}K_i(E). $$
 * For $k\ge 0$, the ***k*th-level knowledge** of an event $E$ is defined recursively as follows: $$ K^0(E)=E \qquad{\text{and for \(k\ge 1\),}}\quad K^k(E)=K(K^{k-1}(E)) $$
-* If $E$ is **common knowledge** for a group of players, then not only does every player know that $E$ is true, but this fact is completely transparent to all the players. Then, following Aumann (1976)[^aumann-1976], **common knowledge** of $E$ is defined as the following infinite conjunction: $$ \CK(E)=\bigcap_{k\ge 0}K^k(E) $$ Unpacking the definitions, we have $$ \CK(E)=E\cap K(E) \cap K(K(E)) \cap K(K(K(E)))\cap \cdots $$ Consult Barwise 1988, Heifetz 1999a, Cubitt & Sugden 2014, and Lederman 2018b for a discussion of alternative definitions of common knowledge.
+* If $E$ is **common knowledge** for a group of players, then not only does every player know that $E$ is true, but this fact is completely transparent to all the players. Then, following Aumann (1976)[^aumann-1976], **common knowledge** of $E$ is defined as the following infinite conjunction: $$ {\textit{CK}}(E)=\bigcap_{k\ge 0}K^k(E) $$ Unpacking the definitions, we have $$ {\textit{CK}}(E)=E\cap K(E) \cap K(K(E)) \cap K(K(K(E)))\cap \cdots $$ Consult Barwise 1988, Heifetz 1999a, Cubitt & Sugden 2014, and Lederman 2018b for a discussion of alternative definitions of common knowledge.
 
 The approach to defining common knowledge outlined above can be viewed as a recipe for defining common (robust/strong) belief (simply replace the knowledge operators $K_i$ with the appropriate belief operator). For instance, the definition of common belief in a type space follows a similar pattern.
 
@@ -505,7 +505,7 @@ $$ B^1(E)=B(E) \qquad{\text{and for \(k\geq 2\),}}\quad B^k(E)=B(B^{k-1}(E)) $$
 
 Finally, **common belief** of $E$ is also defined as above:
 
-$$\CB(E)=\bigcap_{k\geq 1}B^k(E)$$
+$${\textit{CB}}(E)=\bigcap_{k\geq 1}B^k(E)$$
 
 See Bonanno (1996)[^bonanno-1996] and Lismont & Mongin (1994, 2003) for a discussion of the logic of common belief. Although we do not discuss it in this entry, a probabilistic variant of common belief was introduced by Monderer & Samet (1989).
 
@@ -553,7 +553,7 @@ Brandenburger and Keisler formalize the above argument in order to prove a very 
 
 $$\lambda_a:T_a\rightarrow \wp(T_b)\qquad\lambda_b:T_b\rightarrow\wp(T_a)$$
 
-A set of **conjectures about Ann (*a*)** is a subset $\cC_a\subseteq \wp(T_a)$ (similarly, the set of conjectures about Bob is a subset $\cC_b\subseteq \wp(T_b)$). A structure $\langle (T_a, T_b), (\lambda_a, \lambda_b)\rangle$ is said to be **assumption-complete** for the conjectures $\cC_a$ and $\cC_b$ provided for each conjecture in $\cC_a$ there is a type that assumes that conjecture (similarly for Bob). Formally, for each $Y\in\cC_b$ there is a $t\in T_a$ such that $\lambda_a(t)=Y$, and similarly for Bob. As we remarked above, a simple counting argument shows that when $\cC_a=\wp(T_a)$ and $\cC_b=\wp(T_b)$, then assumption-complete models only exist in trivial cases. A much deeper result is:
+A set of **conjectures about Ann (*a*)** is a subset ${\mathcal C}_a\subseteq \wp(T_a)$ (similarly, the set of conjectures about Bob is a subset ${\mathcal C}_b\subseteq \wp(T_b)$). A structure $\langle (T_a, T_b), (\lambda_a, \lambda_b)\rangle$ is said to be **assumption-complete** for the conjectures ${\mathcal C}_a$ and ${\mathcal C}_b$ provided for each conjecture in ${\mathcal C}_a$ there is a type that assumes that conjecture (similarly for Bob). Formally, for each $Y\in{\mathcal C}_b$ there is a $t\in T_a$ such that $\lambda_a(t)=Y$, and similarly for Bob. As we remarked above, a simple counting argument shows that when ${\mathcal C}_a=\wp(T_a)$ and ${\mathcal C}_b=\wp(T_b)$, then assumption-complete models only exist in trivial cases. A much deeper result is:
 
 **Theorem 2.9 (Brandenburger & Keisler 2006: Theorem 5.4)[^brandenburger-2006]** There is no assumption-complete type structure for the set of conjectures that contains the first-order definable subsets.
 
@@ -637,7 +637,7 @@ $\ \rightarrowtail\ $
 
 For arbitrary large (finite) strategic games, if all players are *rational* and there is **common belief that all players are rational**, then the players’ choices will be a strategy profile that is iteratively non-dominated. Before stating the formal result, we illustrate it with an example. Consider a type space
 
-$$\cT=\langle (T_a, T_b), (\lambda_a,\lambda_b), S\rangle,$$
+$${\mathcal T}=\langle (T_a, T_b), (\lambda_a,\lambda_b), S\rangle,$$
 
 where $N=\{a, b\}$ is the set of players (*a* for Ann and *b* for Bob) and $S$ is the set of strategy profiles in the game depicted in Figure 12. Suppose that there are two types for Ann $(T_a=\{a_1, a_2\})$ and three types for Bob $(T_b=\{b_1, b_2, b_3\})$. The type functions $\lambda_a$ and $\lambda_b$ are defined as follows:
 
@@ -655,10 +655,10 @@ where $N=\{a, b\}$ is the set of players (*a* for Ann and *b* for Bob) and $S$ i
 
 We then consider the pairs $(s,t)$ where $s\in S_i$ and $t\in T_i$ and identify all the rational pairs as in Section 2.2.4 (i.e., where $s$ is a best response to $\lambda_i(t)$).
 
-* $\Rat_a=\{(x, a_1), (y, a_1), (z, a_2)\}$
-* $\Rat_b=\{(l, b_1), (c, b_1), (l, b_2), (c, b_2), (l, b_3) \}$
+* ${\mathsf{Rat}}_a=\{(x, a_1), (y, a_1), (z, a_2)\}$
+* ${\mathsf{Rat}}_b=\{(l, b_1), (c, b_1), (l, b_2), (c, b_2), (l, b_3) \}$
 
-The next step is to identify the types that *believe* that the other players are rational. For the type $a_1$, we have $\lambda_a(a_1)(\Rat_b)=1$; however, $\lambda_a(a_2)(b_2,r)=0.5$ but $(r,b_2)\not\in \Rat_b$. Thus, type $b_2$ does not believe that player *b* is rational. This can be turned into an iterative process based on the definition of common belief for Type Spaces from Section 2.3: For each $i\in N$, let $R_i^1=\Rat_i$. Suppose that for each $i\in N$, $R_i^n$ has been defined. Then, define $R_{-i}^n$ as follows:
+The next step is to identify the types that *believe* that the other players are rational. For the type $a_1$, we have $\lambda_a(a_1)({\mathsf{Rat}}_b)=1$; however, $\lambda_a(a_2)(b_2,r)=0.5$ but $(r,b_2)\not\in {\mathsf{Rat}}_b$. Thus, type $b_2$ does not believe that player *b* is rational. This can be turned into an iterative process based on the definition of common belief for Type Spaces from Section 2.3: For each $i\in N$, let $R_i^1={\mathsf{Rat}}_i$. Suppose that for each $i\in N$, $R_i^n$ has been defined. Then, define $R_{-i}^n$ as follows:
 
 $$R_{-i}^n=\{(s,t) \mid \text{\(s\in S_{-i}\), \(t\in T_{-j}\), and for each \(j\ne i\), \((s_j,t_j)\in R_j^n\)}\}. $$
 
@@ -674,7 +674,7 @@ Thus, all the profiles that survive iterative removal of strictly dominated stra
 
 Note that, the above process need not generate *all* strategies that survive iteratively removing strictly dominated strategies. For example, consider a type space with a single type $a_1$ for Ann and a single type $b_1$ for Bob. Suppose that $\lambda_a(l, b_1)= 1 = \lambda_b(u, a_1)$. Then, $(u,l)$ is the only strategy profile in this model and obviously rationality and common belief of rationality is satisfied. However, for any type space, if a strategy profile is consistent with rationality and common belief of rationality, then it must be a strategy that is in the set of strategies that survive iteratively removing strictly dominated strategies (Brandenburger & Dekel 1987; Tan & Werlang 1988)[^brandenburger-1987][^tan-1988]:
 
-**Theorem 3.4** Suppose that $G$ is a strategic game and $\cT$ is any type space for $G$. If $(s,t)$ is a state in $\cT$ in which all the players are rational and there is common belief of rationality—formally, for each $i$,
+**Theorem 3.4** Suppose that $G$ is a strategic game and ${\mathcal T}$ is any type space for $G$. If $(s,t)$ is a state in ${\mathcal T}$ in which all the players are rational and there is common belief of rationality—formally, for each $i$,
 
 $$(s_i, t_i)\in \bigcap_{n\ge 1} R_i^n$$
 
@@ -710,18 +710,18 @@ The second assumption needed for the proof of Lemma 3.2 involves games with more
 
 Note that $y$ is not strictly dominated for Charles. As expected from Lemma 3.2, it is easy to find a probability measure $p\in\Delta(S_a\times S_b)$ such that $y$ is a best response to $p$. Suppose that $p(u,l)=p(d,r)=0.5$. Then,
 
-$$\begin{align*} \EU(x,p) & =3 * 0.5 + 0 * 0.5 \\ & =1.5\\ & = 0*0.5 + 3* 0.5 \\ & = \EU(z,p)\\ \end{align*} $$
+$$\begin{align*} {\textit{EU}}(x,p) & =3 * 0.5 + 0 * 0.5 \\ & =1.5\\ & = 0*0.5 + 3* 0.5 \\ & = {\textit{EU}}(z,p)\\ \end{align*} $$
 
-while $\EU(y,p)=2$. However, there is no probability measure $p\in \Delta(S_a\times S_b)$ such that $y$ is a best response to $p$ and $p(u,l)=p(u)\cdot p(l)$ (i.e., Charles believes that Ann and Bob’s choices are independent). To see this, suppose that $p$ is any probability representing Charles’ beliefs about Ann and Bob’s choices such that *α* is the probability assigned to $u$ and *β* is the probability assigned to $l$ and $p(u,l) = p(u)p(l)=\alpha\beta$. Note that this means that: $p(u, r) = \alpha(1-\beta),$ $p(d, l) = (1-\alpha)\beta$, and $p(d, r)=(1-\alpha)(1-\beta)$. Then, we have:
+while ${\textit{EU}}(y,p)=2$. However, there is no probability measure $p\in \Delta(S_a\times S_b)$ such that $y$ is a best response to $p$ and $p(u,l)=p(u)\cdot p(l)$ (i.e., Charles believes that Ann and Bob’s choices are independent). To see this, suppose that $p$ is any probability representing Charles’ beliefs about Ann and Bob’s choices such that *α* is the probability assigned to $u$ and *β* is the probability assigned to $l$ and $p(u,l) = p(u)p(l)=\alpha\beta$. Note that this means that: $p(u, r) = \alpha(1-\beta),$ $p(d, l) = (1-\alpha)\beta$, and $p(d, r)=(1-\alpha)(1-\beta)$. Then, we have:
 
-* The expected utility of $x$ is $$\begin{align*} \EU(x, p) & = 3\alpha\beta +3\alpha(1-\beta)\\ & =3\alpha(\beta+(1-\beta))\\ & =3\alpha;\\ \end{align*} $$
-* The expected utility of $y$ is $$\EU(y, p) = 2\alpha\beta + 2(1-\alpha)(1-\beta);$$ and
-* The expected utility of $z$ is $$ \begin{align*} \EU(z, p) & = 3(1-\alpha)\beta+3(1-\alpha)(1-\beta) \\ &= 3(1-\alpha)(\beta+(1-\beta))\\ & =3(1-\alpha). \end{align*}$$
+* The expected utility of $x$ is $$\begin{align*} {\textit{EU}}(x, p) & = 3\alpha\beta +3\alpha(1-\beta)\\ & =3\alpha(\beta+(1-\beta))\\ & =3\alpha;\\ \end{align*} $$
+* The expected utility of $y$ is $${\textit{EU}}(y, p) = 2\alpha\beta + 2(1-\alpha)(1-\beta);$$ and
+* The expected utility of $z$ is $$ \begin{align*} {\textit{EU}}(z, p) & = 3(1-\alpha)\beta+3(1-\alpha)(1-\beta) \\ &= 3(1-\alpha)(\beta+(1-\beta))\\ & =3(1-\alpha). \end{align*}$$
 
 There are two cases:
 
-1. Suppose that $1-\alpha \leq \alpha$. Then, $$\begin{align*} \EU(y, p) & = 2\alpha \beta + 2(1-\alpha)(1-\beta) \\ &\leq 2\alpha \beta + 2\alpha(1-\beta) \\ & =2\alpha \\ & < 3\alpha \\ & = \EU(x,p).\\ \end{align*}$$ Hence, $y$ is not a best response since $\EU(x,p) > \EU(y, p)$.
-1. Suppose that $\alpha < 1-\alpha$. Then, $$\begin{align*} \EU(y, p) & = 2\alpha \beta + 2(1-\alpha)(1-\beta)\\ &<2(1-\alpha) \beta + 2(1-\alpha)(1-\beta) \\ & =2(1-\alpha) \\ & < 3(1-\alpha) \\ & = \EU(z,p). \\ \end{align*}$$ Hence, $y$ is not a best response since $\EU(z,p) > \EU(y,p)$.
+1. Suppose that $1-\alpha \leq \alpha$. Then, $$\begin{align*} {\textit{EU}}(y, p) & = 2\alpha \beta + 2(1-\alpha)(1-\beta) \\ &\leq 2\alpha \beta + 2\alpha(1-\beta) \\ & =2\alpha \\ & < 3\alpha \\ & = {\textit{EU}}(x,p).\\ \end{align*}$$ Hence, $y$ is not a best response since ${\textit{EU}}(x,p) > {\textit{EU}}(y, p)$.
+1. Suppose that $\alpha < 1-\alpha$. Then, $$\begin{align*} {\textit{EU}}(y, p) & = 2\alpha \beta + 2(1-\alpha)(1-\beta)\\ &<2(1-\alpha) \beta + 2(1-\alpha)(1-\beta) \\ & =2(1-\alpha) \\ & < 3(1-\alpha) \\ & = {\textit{EU}}(z,p). \\ \end{align*}$$ Hence, $y$ is not a best response since ${\textit{EU}}(z,p) > {\textit{EU}}(y,p)$.
 
 In either case, $y$ is not a best response to $p$. Thus, although $y$ is strictly dominated for Charles, there is no probability over the choices of Ann and Bob such that Ann and Bob’s choices are independent and $y$ is a best response to that probability.
 
@@ -737,20 +737,20 @@ Sequential games, called games in extensive form, describe the order that the pl
 
 **Definition 3.6 (Perfect Information Game in Extensive Form)** A perfect information game in extensive form is a tuple
 
-$$\langle N, T, \Act, \tau, (u_i)_{i\in N}\rangle,$$
+$$\langle N, T, {\textit{Act}}, \tau, (u_i)_{i\in N}\rangle,$$
 
 where
 
 * $N$ is a finite set of players;
-* $T$ is a tree describing the order of choices for each player: Formally, $T$ consists of a set of nodes and an immediate successor relation $\rightarrowtail$ (i.e., if $v$ and $v'$ are nodes, then $v\rightarrowtail v'$ means that $v'$ is the node immediately following $v$, called the successor of $v$). Suppose that $Z$ is the set of terminal nodes (i.e., nodes without any successors) and $V$ is the remaining nodes (called decision nodes). Let $v_0$ denote the initial node (i.e., the **root** of the tree). Each transition from a node $v$ to a successor node $v'$ is labeled by an **action** from the set $\Act$. We write $\Act(v)$ denote the set of actions available at $v$.
+* $T$ is a tree describing the order of choices for each player: Formally, $T$ consists of a set of nodes and an immediate successor relation $\rightarrowtail$ (i.e., if $v$ and $v'$ are nodes, then $v\rightarrowtail v'$ means that $v'$ is the node immediately following $v$, called the successor of $v$). Suppose that $Z$ is the set of terminal nodes (i.e., nodes without any successors) and $V$ is the remaining nodes (called decision nodes). Let $v_0$ denote the initial node (i.e., the **root** of the tree). Each transition from a node $v$ to a successor node $v'$ is labeled by an **action** from the set ${\textit{Act}}$. We write ${\textit{Act}}(v)$ denote the set of actions available at $v$.
 * *τ* is a turn function assigning a player to each decision node $v\in V$. For each player $i\in N$, let $V_i=\{v\in V \mid \tau(v)=i\}$ be the set of nodes where $i$ is moving.
 * $u_i: Z\rightarrow \mathbb{R}$ is the utility function for player $i$ assigning real numbers to each terminal node.
 
 A strategy is a plan that tells a player what to do at all of her decision nodes, even those which are excluded by the strategy itself.
 
-**Definition 3.7 (Strategies)** Suppose that $G=\langle N, T, \Act, \tau, (u_i)_{i\in N}\rangle$ is a game in extensive form. A **strategy** for player $i$ in $G$ is a function $s:V_i \rightarrow \Act$ where for all $v\in V_i$, $s(v)\in \Act(v)$. For each player $i$, let $S_i$ be the set of strategies for player $i$ in $G$. A **strategy profile** for $G$, denoted ${\mathbf{s}}$, is an element of $\times_{i\in N} S_i$. Given a strategy profile ${\mathbf{s}}$, we write ${\mathbf{s}}_i$ for player $i$’s component of ${\mathbf{s}}$ and ${\mathbf{s}}_{-i}$ for the sequence of strategies from ${\mathbf{s}}$ for all players except $i$.
+**Definition 3.7 (Strategies)** Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i\in N}\rangle$ is a game in extensive form. A **strategy** for player $i$ in $G$ is a function $s:V_i \rightarrow {\textit{Act}}$ where for all $v\in V_i$, $s(v)\in {\textit{Act}}(v)$. For each player $i$, let $S_i$ be the set of strategies for player $i$ in $G$. A **strategy profile** for $G$, denoted ${\mathbf{s}}$, is an element of $\times_{i\in N} S_i$. Given a strategy profile ${\mathbf{s}}$, we write ${\mathbf{s}}_i$ for player $i$’s component of ${\mathbf{s}}$ and ${\mathbf{s}}_{-i}$ for the sequence of strategies from ${\mathbf{s}}$ for all players except $i$.
 
-Each strategy profile ${\mathbf{s}}$ for an extensive game $G=\langle N, T, \Act, \tau, (u_i)_{i\in N}\rangle$ generates a **path** through $T$, where a path is a sequence of nodes $v_0, v_1, \ldots, v_k$, where $v_k$ is a terminal node and for all $0\leq j < k$, $v_{i+1} = \mathbf{s}_{\tau(v_i)}(v_i)$. We say that $v$ is **reached** by a strategy profile ${\mathbf{s}}$ if $v$ is on the path generated by ${\mathbf{s}}$. Suppose that $v$ is any node in an extensive game. Let $\out(v,{\mathbf{s}})$ be the terminal node that is reached if, starting at node $v$, all the players move according to their respective strategies in the profile ${\mathbf{s}}$. Given a decision node $v\in V_i$ for player $i$, a strategy $s\in S_i$ for player $i$, and a set $X\subseteq S_{-i}$ of strategy profiles of the opponents of $i$, let $\Out_i(v,s, X)=\{\out(v, (s, s_{-i})) \mid s_{-i}\in X\}$. That is, $\Out_i(v, s, X)$ is the set of terminal nodes that may be reached if, starting at node $v$, player $i$ uses strategy $s$ and $i$’s opponents use a strategy profile from $X$.
+Each strategy profile ${\mathbf{s}}$ for an extensive game $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i\in N}\rangle$ generates a **path** through $T$, where a path is a sequence of nodes $v_0, v_1, \ldots, v_k$, where $v_k$ is a terminal node and for all $0\leq j < k$, $v_{i+1} = \mathbf{s}_{\tau(v_i)}(v_i)$. We say that $v$ is **reached** by a strategy profile ${\mathbf{s}}$ if $v$ is on the path generated by ${\mathbf{s}}$. Suppose that $v$ is any node in an extensive game. Let ${\textit{out}}(v,{\mathbf{s}})$ be the terminal node that is reached if, starting at node $v$, all the players move according to their respective strategies in the profile ${\mathbf{s}}$. Given a decision node $v\in V_i$ for player $i$, a strategy $s\in S_i$ for player $i$, and a set $X\subseteq S_{-i}$ of strategy profiles of the opponents of $i$, let ${\textit{Out}}_i(v,s, X)=\{{\textit{out}}(v, (s, s_{-i})) \mid s_{-i}\in X\}$. That is, ${\textit{Out}}_i(v, s, X)$ is the set of terminal nodes that may be reached if, starting at node $v$, player $i$ uses strategy $s$ and $i$’s opponents use a strategy profile from $X$.
 
 Figure 17 shows an example of a game in extensive form (this game from Rosenthal (1981)[^rosenthal-1981] is called the **centipede game**).
 
@@ -758,20 +758,20 @@ Figure 17 shows an example of a game in extensive form (this game from Rosenthal
 
 *Figure 17:* A centipede game [An extended description of figure 17 is in the supplement.]
 
-The decision nodes for *a* and *b* are $V_A=\{v_1, v_3\}$ and $V_B=\{v_2\}$; and the terminal nodes are $O=\{o_1, o_2, o_3, o_4\}$. The labels of the edges are the actions of each player. For instance, $\Act(v_1)=\{O_1, I_1\}$. There are four strategies for *a* and two strategies for *b*. To simplify notation, we denote the players’ strategies by the sequence of choices at each of their decision nodes. For example, *a*’s strategy $s_A^1$ defined as $s_A^1(v_1)=O_1$ and $s_A^1(v_3)=O_3$ is denoted by the sequence $O_1O_3$. Thus, *a*’s strategies are:
+The decision nodes for *a* and *b* are $V_A=\{v_1, v_3\}$ and $V_B=\{v_2\}$; and the terminal nodes are $O=\{o_1, o_2, o_3, o_4\}$. The labels of the edges are the actions of each player. For instance, ${\textit{Act}}(v_1)=\{O_1, I_1\}$. There are four strategies for *a* and two strategies for *b*. To simplify notation, we denote the players’ strategies by the sequence of choices at each of their decision nodes. For example, *a*’s strategy $s_A^1$ defined as $s_A^1(v_1)=O_1$ and $s_A^1(v_3)=O_3$ is denoted by the sequence $O_1O_3$. Thus, *a*’s strategies are:
 
 * $s_A^1=O_1O_3$,
 * $s_A^2=O_1I_3$,
 * $s_A^3=I_1O_3$ and
 * $s_A^4=I_1I_3$.
 
-Note that *a*’s strategy $s_A^2$ specifies a move at $v_3$, even though the earlier move at $v_1$, $O_1$, means that *a* will not be given a chance to move at $v_3$. Similarly, Bob’s strategies will be denoted by $s_B^1=O_2$ and $s_B^2=I_2$, giving the actions chosen by *b* at his decision node. Then, for example, $\out(v_2,(s_A^2, s_B^2))=o_4$. Finally, if $X=\{s_A^1, s_A^4\}$, then
+Note that *a*’s strategy $s_A^2$ specifies a move at $v_3$, even though the earlier move at $v_1$, $O_1$, means that *a* will not be given a chance to move at $v_3$. Similarly, Bob’s strategies will be denoted by $s_B^1=O_2$ and $s_B^2=I_2$, giving the actions chosen by *b* at his decision node. Then, for example, ${\textit{out}}(v_2,(s_A^2, s_B^2))=o_4$. Finally, if $X=\{s_A^1, s_A^4\}$, then
 
-$$\Out_B(v_2,s_B^2, X)=\{o_3, o_4\}.$$
+$${\textit{Out}}_B(v_2,s_B^2, X)=\{o_3, o_4\}.$$
 
-Given a game in extensive form $G=\langle N, T, \Act, \tau, (u_i)_{i\in N}\rangle$ and a decision node $v$, the **subgame** generated by $v$ is the game in extensive form defined by restricting $G$ to $v$ and all nodes reachable from $v$ (so $v$ is the root in the subgame of $G$ generated by $v$). For instance, in addition of the full game in Figure 17, there are two subgames: one generated by $v_2$ and the other generated by $v_3$. A strategy profile $\mathbf{s}$ is a subgame perfect equilibrium of a game in extensive form $G$ if, for any subgame of $G$, no player $i$ has an incentive to deviate from $\mathbf{s}_i$ given that the other players are following $\mathbf{s}_{-i}$. That is, there is no $s'\in S_i$ such that
+Given a game in extensive form $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i\in N}\rangle$ and a decision node $v$, the **subgame** generated by $v$ is the game in extensive form defined by restricting $G$ to $v$ and all nodes reachable from $v$ (so $v$ is the root in the subgame of $G$ generated by $v$). For instance, in addition of the full game in Figure 17, there are two subgames: one generated by $v_2$ and the other generated by $v_3$. A strategy profile $\mathbf{s}$ is a subgame perfect equilibrium of a game in extensive form $G$ if, for any subgame of $G$, no player $i$ has an incentive to deviate from $\mathbf{s}_i$ given that the other players are following $\mathbf{s}_{-i}$. That is, there is no $s'\in S_i$ such that
 
-$$u_i(\out(s', \mathbf{s}_{-i})) > u_i(\out(\mathbf{s}))$$
+$$u_i({\textit{out}}(s', \mathbf{s}_{-i})) > u_i({\textit{out}}(\mathbf{s}))$$
 
 For the game in Figure 17 the unique subgame perfect equilibrium is $(O_1O_3, O_2)$.
 
@@ -789,25 +789,25 @@ There are many ways to describe the players’ knowledge and beliefs in games in
 
 **Definition 3.8 (Epistemic model for games in extensive form)** An **epistemic model of a game in extensive form**
 
-$$G=\langle N, T, \Act, \tau, (u_i)_{i \in N}\rangle$$
+$$G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$$
 
 is a tuple $\langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ where $W$ is a nonempty set of states; for each $i\in N$, $\Pi_i$ is a partition on $W$; and $\sigma:W\rightarrow \times_{i\in N} S_i$ is a function assigning to each state $w$, a strategy profile for $G$. If $\sigma(w)={\mathbf{s}}$, then we write $\sigma_i(w)$ for ${\mathbf{s}}_i$ and $\sigma_{-i}(w)$ for ${\mathbf{s}}_{-i}$. As usual, we assume that players know their own strategies: for all $w\in W$, if $w'\in \Pi_i(w)$, then $\sigma_i(w)=\sigma_i(w')$.
 
 The rationality of a strategy at a decision node depends both on what actions the strategy prescribes at all future decision nodes *and* what the players know or believe about the strategies that their opponents are following. Since we are working with non-probabilistic models of knowledge in this section, we use a corresponding qualitative notion of rational choice.
 
-Let $S_{-i}(w)=\{\sigma_{-i}(w') \mid w'\in \Pi_i(w)\}$ be the set of strategy profiles of player $i$’s opponents that $i$ thinks are possible at state $w$. Then, $\Out_i(v, s, S_{-i}(w))$ is the set of outcomes that player $i$ thinks are possible starting at node $v$ if she follows strategy $s$.
+Let $S_{-i}(w)=\{\sigma_{-i}(w') \mid w'\in \Pi_i(w)\}$ be the set of strategy profiles of player $i$’s opponents that $i$ thinks are possible at state $w$. Then, ${\textit{Out}}_i(v, s, S_{-i}(w))$ is the set of outcomes that player $i$ thinks are possible starting at node $v$ if she follows strategy $s$.
 
-**Definition 3.9 (Rationality at a decision node)** Suppose that $G=\langle N, T, \Act, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information (see Definition 3.6) and $\cM = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$ (see Definition 3.8). Player $i$ is **rational at node $v\in V_i$ in state $w$** provided that, for all strategies $s\in S_i$ such that $s\ne \sigma_i(w)$, there is are terminal nodes $o'\in \Out_i(v, s, S_{-i}(w))$ and $o\in \Out_i(v, \sigma_i(w), S_{-i}(w))$ such that $u_i(o)\ge u_i(o')$.
+**Definition 3.9 (Rationality at a decision node)** Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information (see Definition 3.6) and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$ (see Definition 3.8). Player $i$ is **rational at node $v\in V_i$ in state $w$** provided that, for all strategies $s\in S_i$ such that $s\ne \sigma_i(w)$, there is are terminal nodes $o'\in {\textit{Out}}_i(v, s, S_{-i}(w))$ and $o\in {\textit{Out}}_i(v, \sigma_i(w), S_{-i}(w))$ such that $u_i(o)\ge u_i(o')$.
 
 Thus, a player $i$ is rational at a decision node $v\in V_i$ in state $w$ provided that $i$ does not know that there is an alternative strategy that would always give her a strictly higher payoff.
 
 **Definition 3.10 (Substantive rationality)** Suppose that
 
-$$G=\langle N, T, \Act, \tau, (u_i)_{i \in N}\rangle$$
+$$G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$$
 
-is a game in extensive form with perfect information and $\cM = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $w$.
+is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $w$.
 
-Note player $i$ is substantively rational at state $w$ when $i$ is rational at *all* of $i$’s decision nodes, even those that are ruled-out at previous decision nodes of player $i$ according to $i$’s strategy at $w$. The event that player $i$ is substantively rational is defined as follows: $\SRat_i=\{w \mid \mbox{player } i$ is substantively rational at state $w\}$; and so, the event that all players are substantively rational is $\SRat=\bigcap_{i\in N} \SRat_i$. Common knowledge of (substantive) rationality is then defined as in Section 2.3. In the remainder of this section, “common knowledge of rationality” will mean common knowledge of substantive rationality.
+Note player $i$ is substantively rational at state $w$ when $i$ is rational at *all* of $i$’s decision nodes, even those that are ruled-out at previous decision nodes of player $i$ according to $i$’s strategy at $w$. The event that player $i$ is substantively rational is defined as follows: ${\mathsf{SRat}}_i=\{w \mid \mbox{player } i$ is substantively rational at state $w\}$; and so, the event that all players are substantively rational is ${\mathsf{SRat}}=\bigcap_{i\in N} {\mathsf{SRat}}_i$. Common knowledge of (substantive) rationality is then defined as in Section 2.3. In the remainder of this section, “common knowledge of rationality” will mean common knowledge of substantive rationality.
 
 #### 3.2.3 Common Knowledge of Rationality and Subgame Perfect Equilibrium
 
@@ -848,7 +848,7 @@ Let us assume that *a* always knows what state she is in: $\Pi_A(w_i) = \{w_i\}$
 
 The idea that players might change their mind upon observing deviations from the subgame perfect equilibrium solution has been captured in various ways. In the remainder of this section, following Stalnaker (1996, 1999)[^stalnaker-1996][^stalnaker-1999] and Halpern (2001)[^halpern-2001], we add a **selection function** to the epistemic model from Definition 3.8. See Bicchieri (1988a)[^bicchieri-1988a] for a similar approach to representing how the players revise their beliefs in a game in extensive form.
 
-Suppose that $G=\langle N, T, \Act, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and $\cM = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$. A selection function for $\cM$ is a function $f:W\times V\rightarrow W$, where $V$ is the set of decision nodes in $T$, mapping pairs $(w, v)$ consisting of a state $w \in W$ and a node $v$ from $T$ to a state $f(w, v)\in W$. Intuitively, $f(w,v)=w'$ means that if the players would reach state $v$ by the strategy profile $\sigma(w)$ (we say **$v$ is reached in the state $w$**), then the players would change their knowledge from what is described at state $w$ to what is described at $w'$. Of course not every such selection function captures rational belief revision policies. Stalnaker (1996)[^stalnaker-1996] imposes the following three postulates for the selection function $f$, inspired by classical belief revision theory (Alchourrón, Gärdenfors, & Makinson 1985)[^alchourrón-1985].
+Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$. A selection function for ${\mathcal M}$ is a function $f:W\times V\rightarrow W$, where $V$ is the set of decision nodes in $T$, mapping pairs $(w, v)$ consisting of a state $w \in W$ and a node $v$ from $T$ to a state $f(w, v)\in W$. Intuitively, $f(w,v)=w'$ means that if the players would reach state $v$ by the strategy profile $\sigma(w)$ (we say **$v$ is reached in the state $w$**), then the players would change their knowledge from what is described at state $w$ to what is described at $w'$. Of course not every such selection function captures rational belief revision policies. Stalnaker (1996)[^stalnaker-1996] imposes the following three postulates for the selection function $f$, inspired by classical belief revision theory (Alchourrón, Gärdenfors, & Makinson 1985)[^alchourrón-1985].
 
 1. (*success*): The node $v$ is reached in $f(w,v)$.
 1. (*centering*): If $v$ is reachable in $w$ then $f(w,v) = w$.
@@ -856,7 +856,7 @@ Suppose that $G=\langle N, T, \Act, \tau, (u_i)_{i \in N}\rangle$ is a game in e
 
 The key idea is to adapt the definition of substantive rationality (Definition 3.10) to take into account the possibility that players may change what they know about the other players in response to observed choices.
 
-**Definition 3.12 (Substantive rationality with selection functions)** Suppose that $G=\langle N, T, \Act, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and $\cM = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$, and $f$ is a selection function for $\cM$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $f(w,v)$.
+**Definition 3.12 (Substantive rationality with selection functions)** Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$, and $f$ is a selection function for ${\mathcal M}$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $f(w,v)$.
 
 There is a unique function $f$ satisfying the above three postulates for the model described in Example 3.11. Crucially, we have that $f(w_1, v_2) = w_2$ and $f(w_1, v_3) = w_4$: from the perspective of $w_1$, if $v_3$ was reached then *a* would still play $I_3$ and this would be common knowledge (since $\Pi_A(w_4) = \Pi_B(w_4) = \{w_4\}$). If, however, $v_2$ was reached in $w_1$, then *b* would still play $O_2$. Observe that this choice is not irrational for *b*. The reason is that $f(w_1, v_2) = w_2$, and at $w_2$, we have that *b* is uncertain of what *a* will do at $v_3$: Since, $\Pi_B(w_2) = \{w_2,w_3\}$, he considers it possible that *a* will play either $I_3$ or $O_3$. In this case it is not irrational for *b* to play $O_2$. Now, since $\Pi_A(w_1) = \Pi_B(w_1) = \{w_1\}$, it is common knowledge at $w_1$ that both players are substantively rational at all nodes according to Definition 3.12. Yet, $\sigma(w_1)$ is not the subgame perfect equilibrium of that game.
 
@@ -892,7 +892,7 @@ Many authors have observed that equilibrium play involve the players having *cor
 
 *Figure 19*
 
-The game has two pure-strategy Nash equilibria: $(u,l)$ and $(d,r)$, where $(u, l)$ Parteo-dominates $(d, r)$ (both players strictly prefer the outcome $(u,l)$ to the outcome $(d, r)$). There is also a mixed-strategy equilibrium where *a* and *b* play, respectively, $u$ and $l$ with probability 1/3 (we denote this mixed-strategy for *a* by $(1/3u, 2/3d)$ and for *b* by $(1/3l, 2/3r)$). Suppose that $\cT$ is a type space for the game with three types for each player $T_A=\{a_1,a_2, a_3\}$ and $T_B=\{b_1,b_2,b_3\}$ with the following type functions:
+The game has two pure-strategy Nash equilibria: $(u,l)$ and $(d,r)$, where $(u, l)$ Parteo-dominates $(d, r)$ (both players strictly prefer the outcome $(u,l)$ to the outcome $(d, r)$). There is also a mixed-strategy equilibrium where *a* and *b* play, respectively, $u$ and $l$ with probability 1/3 (we denote this mixed-strategy for *a* by $(1/3u, 2/3d)$ and for *b* by $(1/3l, 2/3r)$). Suppose that ${\mathcal T}$ is a type space for the game with three types for each player $T_A=\{a_1,a_2, a_3\}$ and $T_B=\{b_1,b_2,b_3\}$ with the following type functions:
 
 <table> <caption>$\lambda_A(a_1)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0.5</td> <td>0.5</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
 

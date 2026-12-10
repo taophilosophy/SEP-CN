@@ -133,7 +133,7 @@ def parse_macros_text(text):
     只接受该对象的字面量（字符串或 [字符串, 数字]）；解析失败返回 {}，
     不执行上游 JS。
     """
-    m = re.search(r'\bmacros\s*:', text)
+    m = re.search(r'\bmacros\s*:', text, re.I)
     if not m:
         return {}
     i = _skip_js_ws(text, m.end())

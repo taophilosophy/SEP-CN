@@ -216,36 +216,36 @@ Here, then, suppose we are interested in the probability that the original resul
 
 $$\tag{1} p(T\mid F) = \frac{p(T)p(F\mid T)}{p(F)} $$
 
-Relatedly, we could instead be interested in the confidence ratio that the original result is true or false given the failure to replicate. This ratio is representable as $\frac{p(T\mid F)}{p(\nneg T\mid F)}$ where $\nneg T$ represents the proposition that the original result is false. According to the standard Bayesian probability calculus, this ratio in turn is related to a product of ratios concerning
+Relatedly, we could instead be interested in the confidence ratio that the original result is true or false given the failure to replicate. This ratio is representable as $\frac{p(T\mid F)}{p(\mathord{\sim} T\mid F)}$ where $\mathord{\sim} T$ represents the proposition that the original result is false. According to the standard Bayesian probability calculus, this ratio in turn is related to a product of ratios concerning
 
-1. the confidence that the original result is true $\frac{p(T)}{p(\nneg T)}$ and
-2. the expectation of a replication failure on the condition that the result is true or false $\frac{p(F\mid T)}{p(F\mid \nneg T)}$.
+1. the confidence that the original result is true $\frac{p(T)}{p(\mathord{\sim} T)}$ and
+2. the expectation of a replication failure on the condition that the result is true or false $\frac{p(F\mid T)}{p(F\mid \mathord{\sim} T)}$.
 
 This relation is expressed in the equation:
 
-$$\tag{2} \frac{p(T\mid F)}{p(\nneg T\mid F)} = \frac{p(T)}{p(\nneg T)} \frac{p(F\mid T)}{p(F\mid \nneg T)} $$
+$$\tag{2} \frac{p(T\mid F)}{p(\mathord{\sim} T\mid F)} = \frac{p(T)}{p(\mathord{\sim} T)} \frac{p(F\mid T)}{p(F\mid \mathord{\sim} T)} $$
 
-Now Earp and Trafimow assign some values to the terms on the right-hand of the equation for (2). Supposing that the aficionado is confident in the original results, they set the ratio $\frac{p(T)}{p(\nneg T)}$ to 50, meaning that the aficionado is initially fifty times more confident that the results are true than that the results are false.
+Now Earp and Trafimow assign some values to the terms on the right-hand of the equation for (2). Supposing that the aficionado is confident in the original results, they set the ratio $\frac{p(T)}{p(\mathord{\sim} T)}$ to 50, meaning that the aficionado is initially fifty times more confident that the results are true than that the results are false.
 
-They also set the ratio $\frac{p(F\mid T)}{p(F\mid \nneg T)}$. about the conditional expectation of a replication failure to 0.5, meaning that the aficionado is considerably less confident that there will be a replication failure if the original result is true than if it is false. They point out that the extent to which the aficionado is less confident depends on the quality of so-called *auxiliary assumptions* about the replication experiment. Here, auxiliary assumptions are assumptions which enable one to infer that particular things should be observable if the theory under test is true. The intuitive idea is that the higher the quality of the assumptions about a replication study, the more one would expect to observe a successful replication if the original result was true. While they do not specify precisely what makes such auxiliary assumptions have high “quality” in this context, presumably this quality concerns the extent to which the assumptions are probably true and the extent to which the replication experiment is an appropriate test of the veracity of the original results if the assumptions are true.
+They also set the ratio $\frac{p(F\mid T)}{p(F\mid \mathord{\sim} T)}$. about the conditional expectation of a replication failure to 0.5, meaning that the aficionado is considerably less confident that there will be a replication failure if the original result is true than if it is false. They point out that the extent to which the aficionado is less confident depends on the quality of so-called *auxiliary assumptions* about the replication experiment. Here, auxiliary assumptions are assumptions which enable one to infer that particular things should be observable if the theory under test is true. The intuitive idea is that the higher the quality of the assumptions about a replication study, the more one would expect to observe a successful replication if the original result was true. While they do not specify precisely what makes such auxiliary assumptions have high “quality” in this context, presumably this quality concerns the extent to which the assumptions are probably true and the extent to which the replication experiment is an appropriate test of the veracity of the original results if the assumptions are true.
 
 Once the ratios on the right-hand of equation (2) are set as such, one can see that a replication failure would reduce one’s confidence in the original results:
 
-$$\tag{3} \begin{align} \frac{p(T\mid F)}{p(\nneg T\mid F)} & = \frac{p(T)}{p(\nneg T)} \frac{p(F\mid T)}{p(F\mid \nneg T)} \\ & = (50)(0.5) \\ & = 25\\ \end{align} $$
+$$\tag{3} \begin{align} \frac{p(T\mid F)}{p(\mathord{\sim} T\mid F)} & = \frac{p(T)}{p(\mathord{\sim} T)} \frac{p(F\mid T)}{p(F\mid \mathord{\sim} T)} \\ & = (50)(0.5) \\ & = 25\\ \end{align} $$
 
-Here, then, a replication failure would reduce the aficionado’s confidence that the original result was true so that the aficionado would be only 25 times more confident that the result is true given a failure (as per $\frac{p(T\mid F)}{p(\nneg T\mid F)}$) rather than 50 times more confident that it is true (as per $\frac{p(T)}{p(\nneg T)}$).
+Here, then, a replication failure would reduce the aficionado’s confidence that the original result was true so that the aficionado would be only 25 times more confident that the result is true given a failure (as per $\frac{p(T\mid F)}{p(\mathord{\sim} T\mid F)}$) rather than 50 times more confident that it is true (as per $\frac{p(T)}{p(\mathord{\sim} T)}$).
 
 Nevertheless, the aficionado may still be confident that the original result is true, but we can see how such confidence would decrease with successive replication failures. More formally, let $F_N$ be the last replication failure in a sequence of *N* replication failures $\langle F_1,F_2,\ldots,F_N\rangle$. Then, the aficionado’s confidence in the original result given the *N*th replication failure is expressible in the equation:[^note-3]
 
-$$\tag{4} \frac{p(T\mid F_N)}{p(\nneg T\mid F_N)} = \frac{p(T)}{p(\nneg T)} \frac{p(F_1\mid T)}{p(F_1\mid \nneg T)} \frac{p(F_2\mid T)}{p(F_2\mid \nneg T)} \cdots \frac{p(F_N\mid T)}{p(F_N\mid \nneg T)} $$
+$$\tag{4} \frac{p(T\mid F_N)}{p(\mathord{\sim} T\mid F_N)} = \frac{p(T)}{p(\mathord{\sim} T)} \frac{p(F_1\mid T)}{p(F_1\mid \mathord{\sim} T)} \frac{p(F_2\mid T)}{p(F_2\mid \mathord{\sim} T)} \cdots \frac{p(F_N\mid T)}{p(F_N\mid \mathord{\sim} T)} $$
 
 For example, suppose there are 10 replication failures, and so $N=10$. Suppose further that the confidence ratios for the replication failures are set such that:
 
-$$\tag{5} \begin{multline} \phantom{ab}\frac{p(F_1\mid T)}{p(F_1\mid \nneg T)} \frac{p(F_2\mid T)}{p(F_2\mid \nneg T)} \cdots \frac{p(F_{10}\mid T)}{p(F_{10}\mid \nneg T)}\\ \phantom{ab} = (0.5)(0.8) (0.7)(0.65) (0.75)(0.56) (0.69)(0.54) (0.73)(0.52) \end{multline} $$
+$$\tag{5} \begin{multline} \phantom{ab}\frac{p(F_1\mid T)}{p(F_1\mid \mathord{\sim} T)} \frac{p(F_2\mid T)}{p(F_2\mid \mathord{\sim} T)} \cdots \frac{p(F_{10}\mid T)}{p(F_{10}\mid \mathord{\sim} T)}\\ \phantom{ab} = (0.5)(0.8) (0.7)(0.65) (0.75)(0.56) (0.69)(0.54) (0.73)(0.52) \end{multline} $$
 
 Then,
 
-$$\tag{6} \begin{align} \frac{p(T \mid F_{10})}{p(\nneg T \mid F_{10})} & = 0.54 \\ & = \frac{p(T)}{p(\nneg T)} \frac{p(F_1\mid T)}{p(F_1\mid \nneg T)} \frac{p(F_2\mid T)}{p(F_2\mid \nneg T)} \cdots \frac{p(F_{10}\mid T)}{p(F_{10}\mid \nneg T)} \\ & = (50)(0.5)(0.8)\ldots(0.52) \end{align} $$
+$$\tag{6} \begin{align} \frac{p(T \mid F_{10})}{p(\mathord{\sim} T \mid F_{10})} & = 0.54 \\ & = \frac{p(T)}{p(\mathord{\sim} T)} \frac{p(F_1\mid T)}{p(F_1\mid \mathord{\sim} T)} \frac{p(F_2\mid T)}{p(F_2\mid \mathord{\sim} T)} \cdots \frac{p(F_{10}\mid T)}{p(F_{10}\mid \mathord{\sim} T)} \\ & = (50)(0.5)(0.8)\ldots(0.52) \end{align} $$
 
 Here, then, the aficionado’s confidence in the original result decreases so that they are more confident that it was false than that it was true. Hence, on Earp and Trafimow’s Bayesian account, successive replication failures can progressively erode one’s confidence that an original result is true, even if one was initially highly confident in the original result and even if no single replication failure by itself was conclusive.[^note-4]
 
@@ -334,7 +334,7 @@ The subject of reproducibility is associated with a turbulent period in contempo
 
 [^note-2]: Like Feest (2016)[^feest-2016], other philosophers of science may recognize a resemblance between the experimenter’s regress and the Duhem-Quine problem: both problems concern the limitations of evidence insofar as it putatively underdetermines which propositions to accept.
 
-[^note-3]: Technically, the term $p(T \mid F_N)$ should instead be $p(T \mid F_1 \amp F_2 \amp \ldots \amp F_N)$ since $p(T \mid F_N)$ is the probability of *T* conditional on only the last replication failure $F_N$ and not the other failures (unless, of course, by $p(T \mid F_N)$, they really mean some other probability function $p\prime$ which has conditionalized on the other failures and would thus be a different probability function than the one used for $ p(T))$. The other replications failures would ideally feature in the antecedent conditions of particular other conditional probabilities too. Regardless, we have reproduced Earp and Trafimow’s presentation of the Bayesian framework here despite these technical details.
+[^note-3]: Technically, the term $p(T \mid F_N)$ should instead be $p(T \mid F_1 \mathbin{\&} F_2 \mathbin{\&} \ldots \mathbin{\&} F_N)$ since $p(T \mid F_N)$ is the probability of *T* conditional on only the last replication failure $F_N$ and not the other failures (unless, of course, by $p(T \mid F_N)$, they really mean some other probability function $p\prime$ which has conditionalized on the other failures and would thus be a different probability function than the one used for $ p(T))$. The other replications failures would ideally feature in the antecedent conditions of particular other conditional probabilities too. Regardless, we have reproduced Earp and Trafimow’s presentation of the Bayesian framework here despite these technical details.
 
 [^note-4]: Technically, this is only given an additional principle not discussed explicitly by Earp and Trafimow. This is the principle of conditionalisation whereby one’s so-called *posterior* degree of belief in a proposition *P* *after* the receipt of some evidence *E* should be equal to their *prior* degree of belief in *P* given *E* *before* the receipt of evidence *E*. Earp and Trafimow only explicitly discuss the relations between degrees of belief at a given time (synchronic relations), rather than the relations between degrees of belief at two different points in time (diachronic relations).
 

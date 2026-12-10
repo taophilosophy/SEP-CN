@@ -232,7 +232,7 @@ Later, with the same example, “it is not that he believes [a proposition] $p$,
 >
 > Besides definite answers ‘If $p$, $q$ will result’, we often get ones ‘If $p$, $q$ might result’ or ‘$q$ would probably result’. Here the degree of probability is not a degree of belief in ‘Not-$p$ or $q$’, but a degree of belief in $q$ given $p$, which it is evidently possible to have without a definite degree of belief in $p$, $p$ not being an intellectual problem. And our conduct is largely determined by these degrees of hypothetical belief. (1929b, [FM] 246)
 
-Two observations are in order: first, in the case of certainty that if $A$, $B$, provided that $A$ does not have probability 0, degree of belief in the material conditional and the conditional degree of belief in $B$ given $A$ coincide. Writing “$\bel$” for degree of belief: if $\bel(A \amp \neg B$) = 0 but $\bel(A) \neq 0$, both $\bel(A \supset B) = 1$ and $\bel(B \given A) = 1.$ The only other case in which they coincide is if $\bel(A) = 1.$ Otherwise, $\bel(A \supset B) \gt \bel(B \given A),$ radically so when $\bel(B \given A)$ is low but $\bel(\neg A)$ is high. Second, it is clear that Ramsey does not reductively define conditional degree of belief in terms of the ratio: $\bel(A \amp B)/\bel(A),$ for the conditional degree of belief can be assessed even without any specific value for $\bel(A).$ Indeed, in the fundamental law stated above, the right-hand side is much more use as a route to the probability of a conjunction, rather than the other way round.
+Two observations are in order: first, in the case of certainty that if $A$, $B$, provided that $A$ does not have probability 0, degree of belief in the material conditional and the conditional degree of belief in $B$ given $A$ coincide. Writing “$\textit{bel}$” for degree of belief: if $\textit{bel}(A \mathbin{\&} \neg B$) = 0 but $\textit{bel}(A) \neq 0$, both $\textit{bel}(A \supset B) = 1$ and $\textit{bel}(B \mathbin{\text{given}} A) = 1.$ The only other case in which they coincide is if $\textit{bel}(A) = 1.$ Otherwise, $\textit{bel}(A \supset B) \gt \textit{bel}(B \mathbin{\text{given}} A),$ radically so when $\textit{bel}(B \mathbin{\text{given}} A)$ is low but $\textit{bel}(\neg A)$ is high. Second, it is clear that Ramsey does not reductively define conditional degree of belief in terms of the ratio: $\textit{bel}(A \mathbin{\&} B)/\textit{bel}(A),$ for the conditional degree of belief can be assessed even without any specific value for $\textit{bel}(A).$ Indeed, in the fundamental law stated above, the right-hand side is much more use as a route to the probability of a conjunction, rather than the other way round.
 
 Ramsey does not treat counterfactual conditionals in terms of conditional degrees of belief. The famous footnote continues:
 
@@ -297,7 +297,7 @@ It is plausible that Ramsey intended a similar account for partial beliefs – t
 Like other quantities throughout the sciences, Ramsey argues, ‘the degree of a belief… has no precise meaning unless we specify more exactly how it is to be measured’ (1926a, [FM] 167). To precisify his account, therefore, Ramsey sketches a procedure for the measurement of partial belief, which includes as an initial part also the measurement of desires (or ‘utilities’). The procedure takes as input the subject’s preferences over
 
 * *worlds*, or more accurately propositions that are maximally specific with respect to matters the subject cares about, and
-* *gambles*, including especially binary gambles of the form ‘world $\omega_1$ if $p$, and world $\omega_2$ otherwise’, and ternary gambles of the form ‘$\omega_1$ if $p \amp q$, $\omega_2$ if $p \amp \neg{q}$, and $\omega_3$ otherwise’.
+* *gambles*, including especially binary gambles of the form ‘world $\omega_1$ if $p$, and world $\omega_2$ otherwise’, and ternary gambles of the form ‘$\omega_1$ if $p \mathbin{\&} q$, $\omega_2$ if $p \mathbin{\&} \neg{q}$, and $\omega_3$ otherwise’.
 
 With those as inputs, the procedure supplies precise numerical representations of her partial beliefs and utilities provided the agents’ preferences satisfy a number of ‘coherence’ requirements. The procedure can be roughly summarised as follows. First, we elicit the subject’s preferences by offering her a sequence of choices between pairs of worlds and/or gambles. Then, on the assumption that the subject is an expected utility maximiser, we can use her preferences to determine her numerical utilities. Given her utilities, we can finally define the subject’s degree of belief towards the proposition $p$ in terms of her utilities for gambles conditional on $p$. The following paragraphs will briefly discuss these three steps in turn. More thorough treatments of Ramsey’s procedure can be found in Sahlin 1990, Bradley 2001, and Elliott 2017; see also Neth 2019 for an extension of the Ramseyan procedure beyond expected utility theory.
 
@@ -314,14 +314,14 @@ The second step of Ramsey’s procedure takes us from preferences to utilities. 
 Ramsey’s point here is that, given some background psychological assumptions, it will be possible – at least sometimes – to specify *exactly* what a subject’s degrees of belief and utilities are once we have enough information about her preferences. However, Ramsey leaves the details of this ‘general psychological theory’ almost entirely implicit. We can clarify matters on his behalf by breaking the theory into three parts:
 
 * First, there exists a function *φ* that associates gambles with real numbers, such that the subject weakly prefers a gamble $\gamma_1$ to another gamble $\gamma_2$ just in case $\varphi(\gamma_1)\geq\varphi(\gamma_2)$
-* Second, this function *φ* ‘decomposes’ into two further real-valued functions $\bel$ and $des,$ in the sense that if *γ* is the binary gamble ‘$\omega_1$ if $p$, $\omega_2$ if $\neg{p}$’ then $\varphi(\gamma) = bel(p){\cdot}des(\omega_1\&{}p) + (1-bel(p)){\cdot}des(\omega_2\&\neg{}p)$ (and likewise for ternary gambles, *mutatis mutandis*)
-* Third, $bel$ and $des$ represent the subject’s partial beliefs and utilities respectively; for instance, $bel(p)\geq\bel(q)$ just in case the subject’s degree of belief towards $p$ is at least as great as their degree of belief towards $q$, and likewise $des(p)\geq{}des(q)$ just in case the subject desires that $p$ at least as much as they desire that $q$
+* Second, this function *φ* ‘decomposes’ into two further real-valued functions $\textit{bel}$ and $des,$ in the sense that if *γ* is the binary gamble ‘$\omega_1$ if $p$, $\omega_2$ if $\neg{p}$’ then $\varphi(\gamma) = bel(p){\cdot}des(\omega_1\&{}p) + (1-bel(p)){\cdot}des(\omega_2\&\neg{}p)$ (and likewise for ternary gambles, *mutatis mutandis*)
+* Third, $bel$ and $des$ represent the subject’s partial beliefs and utilities respectively; for instance, $bel(p)\geq\textit{bel}(q)$ just in case the subject’s degree of belief towards $p$ is at least as great as their degree of belief towards $q$, and likewise $des(p)\geq{}des(q)$ just in case the subject desires that $p$ at least as much as they desire that $q$
 
 In other words, Ramsey assumes that our preferences conform to the rule of *expected utility maximisation*, where the expected utility of a gamble is given by the weighted average of the utilities of its outcomes, the weights being provided by the subject’s degrees of belief. While Ramsey recognised that these assumptions involve some idealisation, he justifies them by noting that the development of any measurement process ‘cannot be accomplished without introducing a certain amount of hypothesis or fiction’ (1926a, [FM] 168), and that the assumptions come close enough to the truth to render them still useful (1926a, [FM] 173).
 
 The reasoning by which we go from preferences to a numerical representation of utilities is complicated, and in Ramsey’s paper mostly left unstated. It begins with the notion of an *ethically neutral proposition*, which can here be defined as:
 
-**Ethical Neutrality:** $p$ is *ethically neutral* for a subject iff, for all worlds *ω* consistent with $p$ and $\neg{p}$, the subject is indifferent between *ω*, $\omega \amp p$, and $\omega \amp \neg{p}$.
+**Ethical Neutrality:** $p$ is *ethically neutral* for a subject iff, for all worlds *ω* consistent with $p$ and $\neg{p}$, the subject is indifferent between *ω*, $\omega \mathbin{\&} p$, and $\omega \mathbin{\&} \neg{p}$.
 
 That is, a proposition $p$ is ethically neutral if the truth or falsity of $p$ is a matter of indifference to the subject, regardless of the wider context in which its truth or falsity obtains. Having characterised ethical neutrality in terms of preferences, Ramsey uses it to construct a definition (in terms of preferences over gambles) for when the *difference in utility* between two worlds $\omega_1$ and $\omega_2$ *is equal to* the difference in utility between $\omega_3$ and $\omega_4$.[^note-2] This *equal differences in utility* definition provides Ramsey with the resources needed to sketch a *representation theorem*, which constitutes the centrepiece of his paper. According to this theorem, the subject’s preferences over worlds and gambles will satisfy eight relatively simple conditions (or ‘axioms’) only if there exists at least one function, $des$, which represents the subject’s preferences over worlds in the sense that $\omega_1$ is weakly preferred to $\omega_2$ if and only if $des(\omega_1) \geq des(\omega_2)$. Moreover, this function will be unique up to positive linear transformations – that is, for any other function $des^*$ with the same property, $des^*(x) = des(x)r+c $ (for some positive real number $r$ and constant $c$). As such, $des$ is an *interval scale* representation: a numerical scale in which intervals of differences are meaningful. For instance, the difference in utility between $\omega_1$ and $\omega_2$ is at least as great as that between $\omega_3$ and $\omega_4$ just in case $des(\omega_1) - des(\omega_2) \geq des(\omega_3) - des(\omega_4) $. (Other examples of interval scales include temperatures as measured in degrees Celsius or Fahrenheit, and yearly dates as measured in the A.D. and Buddhist or Hindu systems.) Given Ramsey’s background ‘general psychological theory’, the implication is that the subject’s preferences will satisfy Ramsey’s eight axioms only if this function $des$ represents her utilities on an interval scale.
 
@@ -345,7 +345,7 @@ As Ramsey notes,
 
 Ramsey’s definition of conditional probability (1926a, [FM] 180) follows an essentially similar strategy. Having thus outlined his strategy for defining degrees of belief, Ramsey proves that from his preference conditions and subsequent definitions, the following ‘laws of probability’ follow:
 
-$$\begin{align} &bel(p) + bel(\neg p) = 1\\ &bel(p \,|\, q) + \bel(\neg p \,|\, q) = 1\\ &bel(p \amp q) = bel(p)bel(q \,|\, p)\\ &bel(p \amp q) + bel(p \amp \neg q) = bel(p)\\ &bel(p \,\vee\, q) = bel(p) + bel(q), \text{where }p\amp q\text{ is impossible} \end{align}$$
+$$\begin{align} &bel(p) + bel(\neg p) = 1\\ &bel(p \,|\, q) + \textit{bel}(\neg p \,|\, q) = 1\\ &bel(p \mathbin{\&} q) = bel(p)bel(q \,|\, p)\\ &bel(p \mathbin{\&} q) + bel(p \mathbin{\&} \neg q) = bel(p)\\ &bel(p \,\vee\, q) = bel(p) + bel(q), \text{where }p\mathbin{\&} q\text{ is impossible} \end{align}$$
 
 Ramsey goes on to say:
 
@@ -442,7 +442,7 @@ Despite being employed as a mathematician at Cambridge Ramsey only published one
 
 Of these three Ramsey is best known within philosophy for his somewhat sketchy description of what later became known as the Dutch Book argument or theorem, see Vineberg 2016. In his unpublished paper “Truth and Probability” (1926a), Ramsey proposed a set of axioms and assumptions, his *Laws of Preference*, which enable a subject to correlate the value of options $\alpha, \beta, \gamma$ and the preference relation between them with real numbers under the standard ordering. Using *α* etc. as Ramsey does to denote both the option and its correlated real number allows a subject in turn to equate their degree of belief in a proposition $p$ with the ratio
 
-$$\bel(p)= \frac{\alpha- \gamma}{\beta - \gamma}$$
+$$\textit{bel}(p)= \frac{\alpha- \gamma}{\beta - \gamma}$$
 
 when, as far as the subject is concerned, the option
 
@@ -458,15 +458,15 @@ Ramsey then asserted that for partial belief (i.e. not certain belief) “This a
 
 $$\begin{align} \xi + \text{receive } (1-x)t, &\text{ if } p \text{ is true} \\ \xi + \text{receive } -xt, &\text{ if } p \text{ is false} \end{align}$$
 
-As above this gives $\bel(p)=x$, from which we might surmise that Ramsey intends $\bel(p)$ to be that number for which the options:
+As above this gives $\textit{bel}(p)=x$, from which we might surmise that Ramsey intends $\textit{bel}(p)$ to be that number for which the options:
 
-$$\begin{align} \text{receive } (1-\bel(p))t, &\text{ if } p \text{ is true} \\ \text{receive } {-}\bel(p)t, &\text{ if } p \text{ is false} \end{align}$$
+$$\begin{align} \text{receive } (1-\textit{bel}(p))t, &\text{ if } p \text{ is true} \\ \text{receive } {-}\textit{bel}(p)t, &\text{ if } p \text{ is false} \end{align}$$
 
 are all equally acceptable to the subject. (There is an assumption here that the stake $t$ is not so great as to incur “diminishing marginal utility”.)
 
-With this definition of the function $\bel(p)$ and its further extension $\bel(p\mid q)$ to conditional belief in $p$ given $q$, for which Ramsey claims credit, he argues that if a subject’s degrees of belief are consistent in the sense of obeying these Laws of Preference (alternatively, as Ramsey simply states, do not allow a [Dutch] book to be made against him by which he would lose in any event) then $Bel$ must satisfy the “fundamental laws of probable belief (degrees of belief between 0 and 1)”, which he gives as:
+With this definition of the function $\textit{bel}(p)$ and its further extension $\textit{bel}(p\mid q)$ to conditional belief in $p$ given $q$, for which Ramsey claims credit, he argues that if a subject’s degrees of belief are consistent in the sense of obeying these Laws of Preference (alternatively, as Ramsey simply states, do not allow a [Dutch] book to be made against him by which he would lose in any event) then $Bel$ must satisfy the “fundamental laws of probable belief (degrees of belief between 0 and 1)”, which he gives as:
 
-$$\begin{align} &\bel(p) + \bel(\neg p) = 1, \\ &\bel(p\mid q) + \bel(\neg p\mid q) = 1, \\ &\bel(p \wedge q) = \bel(q\mid p) \cdot \bel(p), \\ &\bel(p \wedge q) + \bel(p \wedge \neg q) = \bel(p). \end{align}$$
+$$\begin{align} &\textit{bel}(p) + \textit{bel}(\neg p) = 1, \\ &\textit{bel}(p\mid q) + \textit{bel}(\neg p\mid q) = 1, \\ &\textit{bel}(p \wedge q) = \textit{bel}(q\mid p) \cdot \textit{bel}(p), \\ &\textit{bel}(p \wedge q) + \textit{bel}(p \wedge \neg q) = \textit{bel}(p). \end{align}$$
 
 Ramsey also states, again without proof, the converse (1926a, [FM], 183):
 
@@ -476,7 +476,7 @@ Nowadays, this result is commonly attributed to John Kemeny (1955)[^kemeny-1955]
 
 Such casual allusions to important new mathematical results without further explanation seems to have been a feature of Ramsey’s writing.
 
-Unaware of Ramsey’s result, Bruno de Finetti published (1931) a detailed direct proof that if a subject’s (unconditional) degrees of belief $\bel(p)$ do not allow such a book, he calls such a subject *coherent*, then $\bel$ must satisfy what would later become know as Kolmogorov’s Axioms (1933) for a finitely additive probability function and conversely. In consequence of this fuller explication the forward direction of the Dutch Book argument for belief as probability is commonly attributed to de Finetti alone.
+Unaware of Ramsey’s result, Bruno de Finetti published (1931) a detailed direct proof that if a subject’s (unconditional) degrees of belief $\textit{bel}(p)$ do not allow such a book, he calls such a subject *coherent*, then $\textit{bel}$ must satisfy what would later become know as Kolmogorov’s Axioms (1933) for a finitely additive probability function and conversely. In consequence of this fuller explication the forward direction of the Dutch Book argument for belief as probability is commonly attributed to de Finetti alone.
 
 In recent times Dutch Book arguments have become an established topic in philosophy and mathematics in terms of analysing and extending the original argument to other logics, see Vineberg 2016.
 

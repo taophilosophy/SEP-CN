@@ -20,7 +20,7 @@ The structural language of display sequents makes use of various context-sensiti
 
 Two slightly different display calculi for bi-intuitionistic logic have been presented in Goré 2000 and Wansing 2008. Onishi uses a variant of the sequent rules from Goré 2000. The structure connectives have a context-dependent reading depending on whether they appear in antecedent or succedent position of a sequent. Their intuitive understanding as operations from the logical object language is as follows:
 
-$$\begin{array}{rccccccc} & \mathbf{I} & ; & > & \sharp & \flat & \\ \mbox{in antecedent position} & \top & \wedge & \coimp & \blacktriangleright & \blacktriangleleft \\ \mbox{in succedent position} & \bot & \vee & \rightarrow & \rhd & \lhd \\ \end{array}$$
+$$\begin{array}{rccccccc} & \mathbf{I} & ; & > & \sharp & \flat & \\ \mbox{in antecedent position} & \top & \wedge & \mathbin{-\kern-.5em<} & \blacktriangleright & \blacktriangleleft \\ \mbox{in succedent position} & \bot & \vee & \rightarrow & \rhd & \lhd \\ \end{array}$$
 
 This understanding justifies the following display rules for $\sharp$ and $\flat$ and the following left and right introduction rules for the four negation connectives:
 
@@ -39,12 +39,12 @@ $A \vdash \rhd B \, / \, B \vdash \lhd A,$ $A \vdash B \, / \, \rhd B \vdash \rh
 The following list of sequents are valid on a *Bi*N-frame just in case the first-order condition given above it is satisfied (the corresponding structural sequent rule is given on the right):
 
 * $\forall x \forall y (x \frown y \Rightarrow y \frown x)$ $A \vdash \rhd \rhd A \qquad X \vdash \sharp Y \, / \, Y \vdash \sharp X$
-* $\forall x \forall y (x\frown y \Rightarrow \exists z ( x \leq z \amp z \leq y \amp x \frown z))$: $(A \rightarrow B) \vdash (\rhd B \rightarrow \rhd A) \qquad X \vdash \sharp (Y ;Z) \, / \, X \vdash Y > \sharp Z$
+* $\forall x \forall y (x\frown y \Rightarrow \exists z ( x \leq z \mathbin{\&} z \leq y \mathbin{\&} x \frown z))$: $(A \rightarrow B) \vdash (\rhd B \rightarrow \rhd A) \qquad X \vdash \sharp (Y ;Z) \, / \, X \vdash Y > \sharp Z$
 * $\forall x \, x\frown x$ $(A \wedge \rhd A) \vdash B \qquad X \vdash \sharp Y \, / \, X \vdash Y > \mathbf{I}$
 * $\forall x \exists y \, x \frown y$ $\rhd \top \vdash \bot \qquad X \vdash \sharp \mathbf{I} \, /\, X \vdash \mathbf{I}$
 * $\forall x \forall y (x \frown y \Rightarrow y \leq x)$ $B \vdash A \vee \rhd A \qquad (X; Y) \vdash Z \, / \, X \vdash (\sharp Y ; Z)$
-* $\forall x \forall y \forall z ((x \frown y \amp x \frown z) \Rightarrow \exists w (y \leq w \amp z \leq w \amp x \frown w))$ $\rhd (A \wedge B) \vdash (\rhd A \vee \rhd B) \qquad X \vdash \sharp (Y;Z) \, / \, X \vdash (\sharp Y ; \sharp Z)$
-* $\forall x \exists y (x \frown y \amp \forall z (y \frown z \Rightarrow z \leq x))$ $\rhd \rhd A \vdash A$
+* $\forall x \forall y \forall z ((x \frown y \mathbin{\&} x \frown z) \Rightarrow \exists w (y \leq w \mathbin{\&} z \leq w \mathbin{\&} x \frown w))$ $\rhd (A \wedge B) \vdash (\rhd A \vee \rhd B) \qquad X \vdash \sharp (Y;Z) \, / \, X \vdash (\sharp Y ; \sharp Z)$
+* $\forall x \exists y (x \frown y \mathbin{\&} \forall z (y \frown z \Rightarrow z \leq x))$ $\rhd \rhd A \vdash A$
 
 Whereas the first six of the above sequents correspond with the listed purely structural sequent rules, for double negation elimination it is not clear whether there exists a corresponding structural rule. From the point of view of proof-theoretic semantics (see the entry on [proof-theoretic semantics](../p/proof-theoretic-semantics.md)) these correspondences are appealing for it may be held that the above introduction rules of the four negations once and for all fix their meaning, so that variations of meaning can be spelled out in purely structural terms. The emerging kite of negations as impossibility is shown in Figure 5.
 
@@ -54,11 +54,11 @@ Whereas the first six of the above sequents correspond with the listed purely st
 
 Onishi then defines a dualization function, $(\cdot )^t$ (notation adjusted), that maps formulas from the language with $\rhd$ and $\lhd$ into formulas from the language with $\blacktriangleright$ and $\blacktriangleleft$, and vice versa. In particular,
 
-$$ \begin{array}{ccccccc} (A \wedge B )^t & = & (A ^t \vee B^t) & \; & (A \vee B )^t & = & (A ^t \wedge B^t) \\ (A \rightarrow B )^t & = & (B^t \coimp A^t) & \; & (A \coimp B )^t & = & (B ^t \rightarrow A^t) \\ (\rhd A)^t & = & \blacktriangleright A ^t & \; & (\lhd A )^t & = & \blacktriangleleft A ^t \\ (\blacktriangleright A)^t & = & \rhd A ^t & \; & (\blacktriangleleft A )^t & = & \lhd A ^t \\ \end{array} $$
+$$ \begin{array}{ccccccc} (A \wedge B )^t & = & (A ^t \vee B^t) & \; & (A \vee B )^t & = & (A ^t \wedge B^t) \\ (A \rightarrow B )^t & = & (B^t \mathbin{-\kern-.5em<} A^t) & \; & (A \mathbin{-\kern-.5em<} B )^t & = & (B ^t \rightarrow A^t) \\ (\rhd A)^t & = & \blacktriangleright A ^t & \; & (\lhd A )^t & = & \blacktriangleleft A ^t \\ (\blacktriangleright A)^t & = & \rhd A ^t & \; & (\blacktriangleleft A )^t & = & \lhd A ^t \\ \end{array} $$
 
 This translation is extended to sequents and to the first-order language of conditions on frames, so as to obtain dual frame correspondences for sequents in the language with $\blacktriangleright$ and a dual kite of negations as unnecessity, charting negations dual to the ones form the kite of negations as impossibility. Moreover, Onishi notes that the dual Ockham, dual de Morgan, and dual classical negations are just the Ockham, de Morgan, and classical negations expressed by unnecessity. Since the characteristic principles of preminimal negation as impossibility are translated as the characteristic principles of negation as unnecessity, and vice versa, the identification of $\rhd$ and $\blacktriangleright $ results in Ockham negation. The axioms that express the identification of negation as impossibility and negation as unnecessity, $\rhd A \vdash \blacktriangleright A$ and $\blacktriangleright A \vdash \rhd A$, correspond with the following frame conditions and structural sequent rules:
 
-$$ \begin{array}{ccc} \rhd A \vdash \blacktriangleright A & \forall x \exists y (x \frown y \amp x \smile y) & \flat X \vdash \flat Y \, / \, Y \vdash X \\ \blacktriangleright A \vdash \rhd A & \forall x \forall y \forall z ((x \frown y \amp x \smile z) \Rightarrow y \leq z) & X \vdash Y \, / \, \sharp Y \vdash \sharp X \\ \end{array}$$
+$$ \begin{array}{ccc} \rhd A \vdash \blacktriangleright A & \forall x \exists y (x \frown y \mathbin{\&} x \smile y) & \flat X \vdash \flat Y \, / \, Y \vdash X \\ \blacktriangleright A \vdash \rhd A & \forall x \forall y \forall z ((x \frown y \mathbin{\&} x \smile z) \Rightarrow y \leq z) & X \vdash Y \, / \, \sharp Y \vdash \sharp X \\ \end{array}$$
 
 With the identification of negation as impossibility and negation as unnecessity we are led to the united kite of negations shown in Figure 6.
 

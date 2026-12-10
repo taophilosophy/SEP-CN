@@ -26,7 +26,7 @@ Although it is with von Wright 1951a that symbolic deontic logic takes off as an
 
 It is fair to say that von Wright 1951a launched deontic logic as an area of active research. There was a flurry of responses, and not a year has gone by since without published work in this area. Here, we briefly outline the main differences between von Wright’s 1951a system and SDL.
 
-First, in von Wright’s 1951a system, variables ranged over *act types* instead of propositions. As a result, the deontic operator symbols (e.g., $\OB$) were interpreted as applying not to sentences, but to names of act types (cf. “to attend” or “attending”) to yield a sentence (e.g., “it is obligatory to attend” or “attending is obligatory”). Consequently, iterated deontic sequences (e.g., $\OB \OB A$) were not well-formed formulas and shouldn’t have been on his intended interpretation, since $\OB A$ (unlike $A)$ is a sentence, not an act description, so not suitable for having $\OB$ as a prefix to it (cf. “it is obligatory it is obligatory to run” or “running is obligatory is obligatory”). However, von Wright does think that there can be negations, disjunctions and conjunctions of act types, and so he uses standard connectives to generate not only complex normative sentences (e.g., $\OB A \amp \PE A)$, but complex act descriptions (e.g., $A \amp \neg B)$, and thus complex normative sentences involving them (e.g., $\OB (A \amp \neg B) \rightarrow \PE (A \amp \neg B))$. The standard connectives of PC are thus used in a systematically ambiguous way in von Wright’s initial system with the hope of no confusion, but a more refined approach (as he recognized) would call for the usual truth-functional operators and a second set of act-type-compounding analogues to these.[^note-98] Still in line with this different interpretation, mixed formulas (e.g., $A \rightarrow \OB A)$ were not well-formed in his 1951 system. (Cf. “If to run then it is obligatory to run”.) The standard violation condition for an obligation (e.g., $\OB p \amp \neg p)$ is also not expressible in his system. Finally, von Wright rejected NEC, but otherwise accepts analogues to the basic principles of SDL.
+First, in von Wright’s 1951a system, variables ranged over *act types* instead of propositions. As a result, the deontic operator symbols (e.g., $\mathord{\textbf{O}\mathrm{B}}$) were interpreted as applying not to sentences, but to names of act types (cf. “to attend” or “attending”) to yield a sentence (e.g., “it is obligatory to attend” or “attending is obligatory”). Consequently, iterated deontic sequences (e.g., $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} A$) were not well-formed formulas and shouldn’t have been on his intended interpretation, since $\mathord{\textbf{O}\mathrm{B}} A$ (unlike $A)$ is a sentence, not an act description, so not suitable for having $\mathord{\textbf{O}\mathrm{B}}$ as a prefix to it (cf. “it is obligatory it is obligatory to run” or “running is obligatory is obligatory”). However, von Wright does think that there can be negations, disjunctions and conjunctions of act types, and so he uses standard connectives to generate not only complex normative sentences (e.g., $\mathord{\textbf{O}\mathrm{B}} A \mathbin{\&} \mathord{\textbf{P}\mathrm{E}} A)$, but complex act descriptions (e.g., $A \mathbin{\&} \neg B)$, and thus complex normative sentences involving them (e.g., $\mathord{\textbf{O}\mathrm{B}} (A \mathbin{\&} \neg B) \rightarrow \mathord{\textbf{P}\mathrm{E}} (A \mathbin{\&} \neg B))$. The standard connectives of PC are thus used in a systematically ambiguous way in von Wright’s initial system with the hope of no confusion, but a more refined approach (as he recognized) would call for the usual truth-functional operators and a second set of act-type-compounding analogues to these.[^note-98] Still in line with this different interpretation, mixed formulas (e.g., $A \rightarrow \mathord{\textbf{O}\mathrm{B}} A)$ were not well-formed in his 1951 system. (Cf. “If to run then it is obligatory to run”.) The standard violation condition for an obligation (e.g., $\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg p)$ is also not expressible in his system. Finally, von Wright rejected NEC, but otherwise accepts analogues to the basic principles of SDL.
 
 Researchers quickly opted for a syntactic approach where the variables and operators are interpreted propositionally as they are in PC (Prior 1955 [1962], Anderson 1956, Kanger 1957 [1971], and Hintikka 1957), and von Wright soon adopted this course himself in his key revisions of his “old system” (e.g. von Wright 1956, von Wright 1964, von Wright 1965, and the more widely read von Wright 1971 being essentially an amalgamation of the latter two articles). Note that this is essentially a return to the approach in Mally’s deontic logic of a few decades before.
 
@@ -36,36 +36,36 @@ The following alternative axiom system, which is provably equivalent to SDL, “
 
 | SDL′ | All tautologous formulae of the language | (TAUT) |
 | ---- | ---------------------------------------- | ------ |
-| | $\OB (p \amp q) \rightarrow(\OB p \amp \OB q) $ | ($\OB$-M) |
-| | $(\OB p \amp \OB q) \rightarrow \OB (p \amp q) $ | ($\OB$-C) |
-| | $\neg \OB \bot $ | ($\OB$-OD) |
-| | $\OB \top $ | ($\OB$-N) |
+| | $\mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q) $ | ($\mathord{\textbf{O}\mathrm{B}}$-M) |
+| | $(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q) \rightarrow \mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) $ | ($\mathord{\textbf{O}\mathrm{B}}$-C) |
+| | $\neg \mathord{\textbf{O}\mathrm{B}} \bot $ | ($\mathord{\textbf{O}\mathrm{B}}$-OD) |
+| | $\mathord{\textbf{O}\mathrm{B}} \top $ | ($\mathord{\textbf{O}\mathrm{B}}$-N) |
 | | If $\vdash p$ and $\vdash p \rightarrow q$, then $\vdash q$ | (MP) |
-| | If $\vdash p \leftrightarrow q$, then $\OB p\leftrightarrow \OB q $ | ($\OB$-RE) |
+| | If $\vdash p \leftrightarrow q$, then $\mathord{\textbf{O}\mathrm{B}} p\leftrightarrow \mathord{\textbf{O}\mathrm{B}} q $ | ($\mathord{\textbf{O}\mathrm{B}}$-RE) |
 
-Regarding SDL’s expressive powers, advocates typically endorse the Traditional Definitional Scheme discussed in Section 1.2. So let us note here that given those definitions of the remaining operators, we can derive a variety of theorems and rules governing them, some suggestive of alternative axiomatizations. For example, given $\PE p \eqdf \neg \OB \neg p$, it is easy to show that $\OB$-K is equivalent to
+Regarding SDL’s expressive powers, advocates typically endorse the Traditional Definitional Scheme discussed in Section 1.2. So let us note here that given those definitions of the remaining operators, we can derive a variety of theorems and rules governing them, some suggestive of alternative axiomatizations. For example, given $\mathord{\textbf{P}\mathrm{E}} p \stackrel{\tiny\textit{def}}{=} \neg \mathord{\textbf{O}\mathrm{B}} \neg p$, it is easy to show that $\mathord{\textbf{O}\mathrm{B}}$-K is equivalent to
 
-$$\neg \PE (p \amp \neg q) \rightarrow(\PE \neg q \rightarrow \PE \neg p),$$
+$$\neg \mathord{\textbf{P}\mathrm{E}} (p \mathbin{\&} \neg q) \rightarrow(\mathord{\textbf{P}\mathrm{E}} \neg q \rightarrow \mathord{\textbf{P}\mathrm{E}} \neg p),$$
 
-NC is equivalent to $\neg \PE p \rightarrow \PE \neg p$, and $\OB$-NEC is equivalent to if $\vdash \neg p$, then $\vdash \neg \PE p$.[^note-100] In fact, we could have used any of our first four normative statuses ($\OB$, $\PE$, $\IM$, $\OM$) from the Traditional Scheme as primitive to given alternative characterizations of SDL, but using $\OB$ is more prevalent.
+NC is equivalent to $\neg \mathord{\textbf{P}\mathrm{E}} p \rightarrow \mathord{\textbf{P}\mathrm{E}} \neg p$, and $\mathord{\textbf{O}\mathrm{B}}$-NEC is equivalent to if $\vdash \neg p$, then $\vdash \neg \mathord{\textbf{P}\mathrm{E}} p$.[^note-100] In fact, we could have used any of our first four normative statuses ($\mathord{\textbf{O}\mathrm{B}}$, $\mathord{\textbf{P}\mathrm{E}}$, $\mathord{\textbf{I}\mathrm{M}}$, $\mathord{\textbf{O}\mathrm{M}}$) from the Traditional Scheme as primitive to given alternative characterizations of SDL, but using $\mathord{\textbf{O}\mathrm{B}}$ is more prevalent.
 
 ### D. Two Counter-Models Regarding Additions to SDL
 
-We now provide a counter-model to show that $\OB$-U, $\OB (\OB p \rightarrow p)$, is indeed a genuine (non-derivable) addition to SDL:
+We now provide a counter-model to show that $\mathord{\textbf{O}\mathrm{B}}$-U, $\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$, is indeed a genuine (non-derivable) addition to SDL:
 
 ![a graph of three dots: link to extended description below](../assets/logic-deontic/fig-graph-b.svg)
 
 *Fig. D.1* [An extended description of figure D.1.]
 
-Here, seriality holds, since each of the three worlds has at least one world acceptable to it (in fact, exactly one), but *secondary reflexivity* fails, since although $j$ is acceptable to $i, j$ is not acceptable to itself. Now look at the top annotations regarding the assignment of truth or falsity to $p$ at $j$ and $k$. The lower deontic formulae derive from this assignment and the acceptability relation. (The value of $p$ at $i$ won’t matter.) Since $p$ holds at $k$, which exhausts the worlds acceptable to $j, \OB p$ must hold at $j$, but then, since $p$ itself is false at $j$, $(\OB p \rightarrow p)$ must be false at $j$. But $j$ is acceptable to $i$, so not all $i$-acceptable worlds are ones where $(\OB p \rightarrow p)$ holds, so $\OB (\OB p \rightarrow p)$ must be false at $i$.[^note-101] We have already proven that seriality, which holds in all models, automatically validates NC. It is easy to show that the remaining ingredients of SDL hold here as well.[^note-102]
+Here, seriality holds, since each of the three worlds has at least one world acceptable to it (in fact, exactly one), but *secondary reflexivity* fails, since although $j$ is acceptable to $i, j$ is not acceptable to itself. Now look at the top annotations regarding the assignment of truth or falsity to $p$ at $j$ and $k$. The lower deontic formulae derive from this assignment and the acceptability relation. (The value of $p$ at $i$ won’t matter.) Since $p$ holds at $k$, which exhausts the worlds acceptable to $j, \mathord{\textbf{O}\mathrm{B}} p$ must hold at $j$, but then, since $p$ itself is false at $j$, $(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ must be false at $j$. But $j$ is acceptable to $i$, so not all $i$-acceptable worlds are ones where $(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ holds, so $\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ must be false at $i$.[^note-101] We have already proven that seriality, which holds in all models, automatically validates NC. It is easy to show that the remaining ingredients of SDL hold here as well.[^note-102]
 
-We proved above that $(\OB \OB p \rightarrow \OB p)$ is derivable from $\OB$-U. Here is a model that shows that the converse fails:
+We proved above that $(\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} p)$ is derivable from $\mathord{\textbf{O}\mathrm{B}}$-U. Here is a model that shows that the converse fails:
 
 ![a graph of four dots: link to extended description below](../assets/logic-deontic/fig-graph-c.svg)
 
 *Fig. D.2* [An extended description of figure D.2.]
 
-It is left to the reader to verify that given the acceptability relation and indicated assignments to $p$ at $j$ and $k, \OB \OB p \rightarrow \OB p$ must be (vacuously) true at $i$, while $\OB (\OB p \rightarrow p)$ must be false at $i$.
+It is left to the reader to verify that given the acceptability relation and indicated assignments to $p$ at $j$ and $k, \mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$ must be (vacuously) true at $i$, while $\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ must be false at $i$.
 
 ### E. Formalization for a Conditional Deontic Logic
 
@@ -131,21 +131,21 @@ Goble 2003 shows that the axiom system for dyadic obligation above is sound and 
 
 ### F. Non-Performance versus Refraining/Forbearing
 
-Another interesting operator can be defined via a condition involving embedding of “$\BA$”:
+Another interesting operator can be defined via a condition involving embedding of “$\mathord{\textbf{B}\mathrm{A}}$”:
 
-$$\RF p \eqdf \BA \neg \BA p.$$
+$$\mathord{\textbf{R}\mathrm{F}} p \stackrel{\tiny\textit{def}}{=} \mathord{\textbf{B}\mathrm{A}} \neg \mathord{\textbf{B}\mathrm{A}} p.$$
 
 This expresses a widely endorsed analysis of refraining (or “forbearing”).[^note-103] In quasi-English, *it is a case of refraining by our agent that* $p$ if and only if our agent brings it about that she does not bring it about that $p$. The importance of this in agency theory is based on the assumption that refraining from doing something is distinct from simply not doing something. In the current agential framework, this boils down to the denial of the following claim:
 
-$$*: \neg \BA p \rightarrow \RF p.$$
+$$*: \neg \mathord{\textbf{B}\mathrm{A}} p \rightarrow \mathord{\textbf{R}\mathrm{F}} p.$$
 
-No agent brings about logical truths, but neither does an agent bring it about (by anything she does do) that she doesn’t bring about such logical truths. It has nothing to do with what she does. That \* can’t hold is easily proven given any consistent system with $\BA$-RE and $\BA$-NO. So refraining from $p$ is not equivalent to merely not bringing about $p$. Whether or not it is of great importance in deontic logic itself is a more controversial matter. It would hinge on matters like whether or not there is a difference between being obligated to not bring it about that $p$ and being obligated to bring it about that you don’t bring it about that $p$.
+No agent brings about logical truths, but neither does an agent bring it about (by anything she does do) that she doesn’t bring about such logical truths. It has nothing to do with what she does. That \* can’t hold is easily proven given any consistent system with $\mathord{\textbf{B}\mathrm{A}}$-RE and $\mathord{\textbf{B}\mathrm{A}}$-NO. So refraining from $p$ is not equivalent to merely not bringing about $p$. Whether or not it is of great importance in deontic logic itself is a more controversial matter. It would hinge on matters like whether or not there is a difference between being obligated to not bring it about that $p$ and being obligated to bring it about that you don’t bring it about that $p$.
 
 An alternative account sometimes given of refraining is that of inaction coupled with ability: to refrain from bringing it about that $p$ is to be *able* to bring it about that $p$ and to not bring it about that $p$. (See von Wright 1963, on “forbearance”.) This might be expressed as follows:
 
-$$\RF p \eqdf \neg \BA p \amp \AB p,$$
+$$\mathord{\textbf{R}\mathrm{F}} p \stackrel{\tiny\textit{def}}{=} \neg \mathord{\textbf{B}\mathrm{A}} p \mathbin{\&} \mathord{\textbf{A}\mathrm{B}} p,$$
 
-where “$\AB$” is interpreted as an agential *ability* operator, perhaps a compound operator of the broad form “$\Diamond \BA p$”, with “$\Diamond$“ suitably constrained (e.g., as what is now still possible or still possible relative to our agent). In some frameworks, the two proposed analysans of refraining are provably equivalent (e.g., Horty 2001).[^note-104] Informally one might argue that if I am able to bring it about that $p$ and don’t, then I don’t bring it about that $p$ by whatever it is that I do bring about instead, and so I refrain per the first analysis; and if I truly bring it about by what I do that I don’t bring it about that $p$, then I must have been able to bring it about that $p$ even though I didn’t, so I refrain per the second analysis.
+where “$\mathord{\textbf{A}\mathrm{B}}$” is interpreted as an agential *ability* operator, perhaps a compound operator of the broad form “$\Diamond \mathord{\textbf{B}\mathrm{A}} p$”, with “$\Diamond$“ suitably constrained (e.g., as what is now still possible or still possible relative to our agent). In some frameworks, the two proposed analysans of refraining are provably equivalent (e.g., Horty 2001).[^note-104] Informally one might argue that if I am able to bring it about that $p$ and don’t, then I don’t bring it about that $p$ by whatever it is that I do bring about instead, and so I refrain per the first analysis; and if I truly bring it about by what I do that I don’t bring it about that $p$, then I must have been able to bring it about that $p$ even though I didn’t, so I refrain per the second analysis.
 
 ### F. The Paradox of Epistemic Obligation (Åqvist 1967)
 
@@ -171,23 +171,23 @@ $r$
 
 **(2′)**
 
-$\OB K_j r$
+$\mathord{\textbf{O}\mathrm{B}} K_j r$
 
 **(3′)**
 
-$\OB r$
+$\mathord{\textbf{O}\mathrm{B}} r$
 
-But it is a logical truth that if one knows that $p$, then $p$ is the case—Jones knows the bank is being robbed only if it is being robbed. So $\vdash K_j r \rightarrow r$ would hold in any system augmented with a faithful logic of knowledge. So in such a system, it would follow by RM that $\vdash \OB K_j r \rightarrow \OB r$ and from this conditional and (2′), we can derive (3′) by MP.[^note-105] However, it hardly seems to follow from the fact that it is obligatory that the guard knows that the bank is being robbed, that it is likewise obligatory that the bank is being robbed. More generally, it seems that any plausible enrichment of SDL with a knowledge operator has the implausible property that, if an agent is obligated to know that a certain (impermissible) state of affairs obtains, then this state of affairs is itself also obligatory.[^note-106]
+But it is a logical truth that if one knows that $p$, then $p$ is the case—Jones knows the bank is being robbed only if it is being robbed. So $\vdash K_j r \rightarrow r$ would hold in any system augmented with a faithful logic of knowledge. So in such a system, it would follow by RM that $\vdash \mathord{\textbf{O}\mathrm{B}} K_j r \rightarrow \mathord{\textbf{O}\mathrm{B}} r$ and from this conditional and (2′), we can derive (3′) by MP.[^note-105] However, it hardly seems to follow from the fact that it is obligatory that the guard knows that the bank is being robbed, that it is likewise obligatory that the bank is being robbed. More generally, it seems that any plausible enrichment of SDL with a knowledge operator has the implausible property that, if an agent is obligated to know that a certain (impermissible) state of affairs obtains, then this state of affairs is itself also obligatory.[^note-106]
 
 ### G. Collapse of Conflicts into Impossible Obligations
 
-We saw in Section 3 that Kant’s Law, when represented as $\OB p \rightarrow \Diamond p$, is a theorem of KT*d*. A weaker, and so more plausible, claim than that of Kant’s Law is that something cannot be obligatory unless it is at least *logically* possible. In SDL, this might be expressed by the rule:
+We saw in Section 3 that Kant’s Law, when represented as $\mathord{\textbf{O}\mathrm{B}} p \rightarrow \Diamond p$, is a theorem of KT*d*. A weaker, and so more plausible, claim than that of Kant’s Law is that something cannot be obligatory unless it is at least *logically* possible. In SDL, this might be expressed by the rule:
 
-If $\vdash \neg p$ then $\vdash \neg \OB p$.
+If $\vdash \neg p$ then $\vdash \neg \mathord{\textbf{O}\mathrm{B}} p$.
 
-This is easily derivable in SDL from $\OB$-NEC and NC. Claiming that Romeo is not obligated to square the circle even if he solemnly promised Juliet is a reasonable stance, and one essential to the vast majority of deontic systems, since they endorse $\OB$-OD (i.e., $\vdash \neg \OB \bot)$.[^note-107]
+This is easily derivable in SDL from $\mathord{\textbf{O}\mathrm{B}}$-NEC and NC. Claiming that Romeo is not obligated to square the circle even if he solemnly promised Juliet is a reasonable stance, and one essential to the vast majority of deontic systems, since they endorse $\mathord{\textbf{O}\mathrm{B}}$-OD (i.e., $\vdash \neg \mathord{\textbf{O}\mathrm{B}} \bot)$.[^note-107]
 
-However, this points to another puzzle for SDL. The rule above is equivalent to $\vdash \OB$-OD in any system with $\OB$-RE, and in fact, in the context of SDL, these are both equivalent to NC. That is, we could replace the latter axiom with either $\OB$-OD or the preceding rule and have a system equivalent to SDL. In particular, in any system with K and RM, $(\OB p \amp \OB \neg p) \leftrightarrow \OB \bot $ is a theorem. The distinction between conflicts of obligation and logically impossible obligations collapses. Separating NC from $\OB$-OD is now quite routine in conflict-allowing deontic logics.[^note-108]
+However, this points to another puzzle for SDL. The rule above is equivalent to $\vdash \mathord{\textbf{O}\mathrm{B}}$-OD in any system with $\mathord{\textbf{O}\mathrm{B}}$-RE, and in fact, in the context of SDL, these are both equivalent to NC. That is, we could replace the latter axiom with either $\mathord{\textbf{O}\mathrm{B}}$-OD or the preceding rule and have a system equivalent to SDL. In particular, in any system with K and RM, $(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p) \leftrightarrow \mathord{\textbf{O}\mathrm{B}} \bot $ is a theorem. The distinction between conflicts of obligation and logically impossible obligations collapses. Separating NC from $\mathord{\textbf{O}\mathrm{B}}$-OD is now quite routine in conflict-allowing deontic logics.[^note-108]
 
 ### H. A Puzzle About Kant’s Law
 
@@ -205,13 +205,13 @@ Let us represent the above sentences in KT*d* (which includes SDL), but suppleme
 
 **(1′)**
 
-$\OB \BA p$
+$\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} p$
 
 **(2′)**
 
-${\sim}\Diamond \BA p$[^note-109]
+${\sim}\Diamond \mathord{\textbf{B}\mathrm{A}} p$[^note-109]
 
-(1) and (2) appear to be consistent. Often, people are unable to fulfill their financial obligations, yet it is a truism that financial obligations are obligations. However in KT*d*, it is a theorem that $\OB q \rightarrow \Diamond q$. So, with **B**A*p* as *q*, from (1)′, we derive $\Diamond \BA q$, contradicting (2)′.
+(1) and (2) appear to be consistent. Often, people are unable to fulfill their financial obligations, yet it is a truism that financial obligations are obligations. However in KT*d*, it is a theorem that $\mathord{\textbf{O}\mathrm{B}} q \rightarrow \Diamond q$. So, with **B**A*p* as *q*, from (1)′, we derive $\Diamond \mathord{\textbf{B}\mathrm{A}} q$, contradicting (2)′.
 
 For a variant of this example, consider:
 
@@ -231,23 +231,23 @@ I’m obligated to pay you ten dollars, but I can’t.
 
 [^note-99]: 99\. The interrelationships between the rules and axioms which constitute the equivalence between these systems is taken for granted in work on deontic logic, and is thus useful to know.
 
-[^note-100]: 100\. By RE and some PC manipulations, $\OB$-K is equivalent to
+[^note-100]: 100\. By RE and some PC manipulations, $\mathord{\textbf{O}\mathrm{B}}$-K is equivalent to
 
-$$\neg \neg \OB \neg(p \amp \neg q) \rightarrow(\neg \OB \neg \neg q \rightarrow \neg \OB \neg \neg p),$$
+$$\neg \neg \mathord{\textbf{O}\mathrm{B}} \neg(p \mathbin{\&} \neg q) \rightarrow(\neg \mathord{\textbf{O}\mathrm{B}} \neg \neg q \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg \neg p),$$
 
-and then by definition of $\PE$, we get
+and then by definition of $\mathord{\textbf{P}\mathrm{E}}$, we get
 
-$$\neg \PE (p \amp \neg q) \rightarrow(\PE \neg q \rightarrow \PE \neg p).$$
+$$\neg \mathord{\textbf{P}\mathrm{E}} (p \mathbin{\&} \neg q) \rightarrow(\mathord{\textbf{P}\mathrm{E}} \neg q \rightarrow \mathord{\textbf{P}\mathrm{E}} \neg p).$$
 
 By PC, NC is equivalent to
 
-$$\neg \neg \OB \neg \neg p \rightarrow \neg \OB \neg p,$$
+$$\neg \neg \mathord{\textbf{O}\mathrm{B}} \neg \neg p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p,$$
 
-and this is equivalent by definition to $\neg \PE \neg p \rightarrow \PE p$. Lastly, by PC, $\OB$-NEC is equivalent to if $\vdash \neg p$ then $\vdash \neg \neg \OB \neg p$, and this is equivalent by definition to: if $\vdash \neg p$ then $\vdash \neg \PE p$,
+and this is equivalent by definition to $\neg \mathord{\textbf{P}\mathrm{E}} \neg p \rightarrow \mathord{\textbf{P}\mathrm{E}} p$. Lastly, by PC, $\mathord{\textbf{O}\mathrm{B}}$-NEC is equivalent to if $\vdash \neg p$ then $\vdash \neg \neg \mathord{\textbf{O}\mathrm{B}} \neg p$, and this is equivalent by definition to: if $\vdash \neg p$ then $\vdash \neg \mathord{\textbf{P}\mathrm{E}} p$,
 
-[^note-101]: 101\. Note that this is in contrast to $j$ itself, where the latter formula does hold, for the reader can easily verify that $(\OB p \rightarrow p)$ holds at $k$ in this model, and $k$ is the only world acceptable to $j$.
+[^note-101]: 101\. Note that this is in contrast to $j$ itself, where the latter formula does hold, for the reader can easily verify that $(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ holds at $k$ in this model, and $k$ is the only world acceptable to $j$.
 
-[^note-102]: 102\. The remaining items hold independently of seriality. Completing the proof amounts to both a proof of SDL’s soundness with respect to our semantics, and of $\OB$-U’s invalidity and so non-derivability in SDL.
+[^note-102]: 102\. The remaining items hold independently of seriality. Completing the proof amounts to both a proof of SDL’s soundness with respect to our semantics, and of $\mathord{\textbf{O}\mathrm{B}}$-U’s invalidity and so non-derivability in SDL.
 
 [^note-103]: 103\. It has been most utilized by Belnap and coworkers. See Belnap et al. 2001, and its references to prior papers.
 

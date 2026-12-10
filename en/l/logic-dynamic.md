@@ -69,7 +69,7 @@ Informally, the mapping $R$ assigns to each atomic program $\pi\in\Pi_0$ some bi
 * $V((A\lor B) = V(A) \cup V(B)$
 * $V([\alpha]A) = \{x \mid \text{for all worlds } y, \text{ if } xR(\alpha)y \text{ then } y \in V(A)\}$
 
-If $x \in V(A)$ then we say that $A$ is satisfied at state $x$ in $M$, or $\ldquo M, x$ sat $A\rdquo$.
+If $x \in V(A)$ then we say that $A$ is satisfied at state $x$ in $M$, or ${\text{“}} M, x$ sat $A{\text{”}}$.
 
 ![Model M = (W,R,V) as specified in the paragraph below](../assets/logic-dynamic/model1.png)
 

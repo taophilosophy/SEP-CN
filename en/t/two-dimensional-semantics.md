@@ -40,13 +40,13 @@ For instance, consider a particular utterance of ‘I’ made by Barack Obama du
 
 *Obama’s use of ‘I’ in his inaugural address:*
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \BO, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \mathrm{BO}, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> </tbody> </table>
 
-This simple one-dimensional matrix reflects the fact that, when used in this context, ‘I’ refers rigidly to Obama at every possible circumstance of evaluation—even at the counterfactual worlds $w_2$ and $w_3$, in which John McCain or Hillary Rodham Clinton won the 2008 presidential election. The context-dependence of the expression ‘I’ is revealed when we evaluate the use of ‘I’ with respect to different possible contexts of use. Let’s consider two other contexts: $\langle w_2, \JM, t_0\rangle$ is a world in which McCain won the election, centered on him at his inaugural address; and $\langle w_3, \HC, t_0\rangle$ is a world in which Clinton won, centered on her at her inaugural address. We then rely on our implicit understanding of the semantic rules governing ‘I’ to generate two more rows for our matrix:
+This simple one-dimensional matrix reflects the fact that, when used in this context, ‘I’ refers rigidly to Obama at every possible circumstance of evaluation—even at the counterfactual worlds $w_2$ and $w_3$, in which John McCain or Hillary Rodham Clinton won the 2008 presidential election. The context-dependence of the expression ‘I’ is revealed when we evaluate the use of ‘I’ with respect to different possible contexts of use. Let’s consider two other contexts: $\langle w_2, \mathrm{JM}, t_0\rangle$ is a world in which McCain won the election, centered on him at his inaugural address; and $\langle w_3, \mathrm{HC}, t_0\rangle$ is a world in which Clinton won, centered on her at her inaugural address. We then rely on our implicit understanding of the semantic rules governing ‘I’ to generate two more rows for our matrix:
 
 *Kaplanian character of ‘I’:*
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \BO, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> <tr> <td>$\langle w_2, \JM, t_0\rangle$</td> <td>JM</td> <td>JM</td> <td>JM</td> </tr> <tr> <td>$\langle w_3, \HC, t_0\rangle$</td> <td>HC</td> <td>HC</td> <td>HC</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \mathrm{BO}, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> <tr> <td>$\langle w_2, \mathrm{JM}, t_0\rangle$</td> <td>JM</td> <td>JM</td> <td>JM</td> </tr> <tr> <td>$\langle w_3, \mathrm{HC}, t_0\rangle$</td> <td>HC</td> <td>HC</td> <td>HC</td> </tr> </tbody> </table>
 
 What the matrix reveals is that the expression ‘I’ rigidly designates different individuals, depending on the context in which it is used. Thus the 2D matrix provides a graphic illustration of how content of the expression ‘I’ varies, depending on the context in which it is used.
 
@@ -54,7 +54,7 @@ Such 2D matrices can be used to represent the differences between the semantic r
 
 *Kaplanian character of ‘the inaugural speaker in 2009’:*
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \BO, t_0\rangle$</td> <td>BO</td> <td>JM</td> <td>HC</td> </tr> <tr> <td>$\langle w_2, \JM, t_0\rangle$</td> <td>BO</td> <td>JM</td> <td>HC</td> </tr> <tr> <td>$\langle w_3, \HC, t_0\rangle$</td> <td>BO</td> <td>JM</td> <td>HC</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \mathrm{BO}, t_0\rangle$</td> <td>BO</td> <td>JM</td> <td>HC</td> </tr> <tr> <td>$\langle w_2, \mathrm{JM}, t_0\rangle$</td> <td>BO</td> <td>JM</td> <td>HC</td> </tr> <tr> <td>$\langle w_3, \mathrm{HC}, t_0\rangle$</td> <td>BO</td> <td>JM</td> <td>HC</td> </tr> </tbody> </table>
 
 Unlike the matrix for ‘I’, the horizontal rows of this 2D matrix are all exactly the same. This reflects the fact that the expression ‘the inaugural speaker in 2009’ is not context-sensitive: it always represents the very same property irrespective of the context in which it is used—namely, the property of being the person who delivers the inaugural US presidential address in 2009. This property is exemplified by different individuals at different possible worlds: the person who is the inaugural speaker at $w_1$ is Obama, at $w_2$ it’s McCain, and at $w_3$ it’s Clinton. In general, the sequence arrayed along the rows of this matrix reflects the variety of different individuals who could instantiate the property represented by ‘the inaugural speaker’ in different circumstances. Of course, no finite matrix can fully capture the range of variation, but it can give a useful partial representation of the property in question.
 
@@ -62,7 +62,7 @@ The matrix for a proper name like ‘Barack Obama’ reveals another very differ
 
 *Kaplanian character of ‘Barack Obama’:*
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \BO, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> <tr> <td>$\langle w_2, \JM, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> <tr> <td>$\langle w_3, \HC, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \mathrm{BO}, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> <tr> <td>$\langle w_2, \mathrm{JM}, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> <tr> <td>$\langle w_3, \mathrm{HC}, t_0\rangle$</td> <td>BO</td> <td>BO</td> <td>BO</td> </tr> </tbody> </table>
 
 According to Kaplan, proper names are context-invariant: they always have the very same content irrespective of the context in which they are used. Proper names are also rigid designators: they pick out a single individual at every possible world. The upshot is that the 2D matrix for a proper name will be completely uniform: the very same individual appears in every cell of the matrix. This reflects the idea that the semantic function of a name in a public language is simply to pick out a particular individual, not to convey any information about how to identify the individual in question. [For a different account of proper names, see §2.2 below.]
 
@@ -76,7 +76,7 @@ To illustrate, we can construct a partial 2D matrix for the sentence using our p
 
 *Kaplanian character of ‘I am here’*
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \BO, t_0\rangle$</td> <td><strong>T</strong></td> <td>T</td> <td>F</td> </tr> <tr> <td>$\langle w_2, \JM, t_0\rangle$</td> <td>F</td> <td><strong>T</strong></td> <td>F</td> </tr> <tr> <td>$\langle w_3, \HC, t_0\rangle$</td> <td>T</td> <td>F</td> <td><strong>T</strong></td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$w_1$</td> <td>$w_2$</td> <td>$w_3$</td> </tr> <tr> <td>$\langle w_1, \mathrm{BO}, t_0\rangle$</td> <td><strong>T</strong></td> <td>T</td> <td>F</td> </tr> <tr> <td>$\langle w_2, \mathrm{JM}, t_0\rangle$</td> <td>F</td> <td><strong>T</strong></td> <td>F</td> </tr> <tr> <td>$\langle w_3, \mathrm{HC}, t_0\rangle$</td> <td>T</td> <td>F</td> <td><strong>T</strong></td> </tr> </tbody> </table>
 
 The horizontal rows of the matrix represent the different propositions expressed by the sentence in each context of use. Each utterance expresses a different contingent proposition, as can be seen by the fact that each contains both ‘T’s and ‘F’s, and that the patterns differ. The 2D matrix also graphically represents the fact that the sentence is guaranteed to be true whenever uttered. Notice the diagonal of the matrix running from the top left corner to the bottom right, which contains all ‘T’s. This reflects the fact that the sentence is guaranteed to be true whenever uttered. With a nod to Stalnaker (1978)[^stalnaker-1978], we can call this the *diagonal intension* of the sentence. In Kaplan’s semantic framework, a necessary diagonal intension indicates that a sentence is *logically valid* and *analytic*.[^note-5]
 
@@ -96,7 +96,7 @@ Standard possible worlds semantics lacks the expressive power to capture what is
 
 **$(1')$**
 
-$\Diamond \forall x(\mathcal{A}\Red(x) \rightarrow \Shiny(x))$
+$\unicode{x2B26} \forall x(\mathcal{A}\text{Red}(x) \rightarrow \text{Shiny}(x))$
 
 This sentence is true just in case there is some possible world, *w*, in which everything that is red in the designated world, $w_@$, is shiny in *w*.
 
@@ -476,11 +476,11 @@ Many thanks to David Chalmers, Lloyd Humberstone, Frank Jackson, Robert Stalnake
 
 ### Notes to [The 2D Argument Against Materialism](two-dimensional-semantics.supplement.md)
 
-[^note-25]: 25\. Chalmers argues that establishing the stability of phenomenal terms like ‘pain’ is not really essential to establishing his anti-materialist conclusion (1996, 2009). His idea is that the *epistemic 1-intension* for ‘pain’ itself corresponds to a property—call it ‘diagonal pain’—that does not supervene on the physical properties of the actual world. Diagonal pain $is$ instantiated in the actual world and it is *not* instantiated in the scenario that, if actual, would make $(P \amp \neg Q)$ true. Given that there is a metaphysically possible world for every coherent scenario (premise 4), there will be a possible world just like ours physically but without diagonal pain. Since the actual world has a property—diagonal pain—that doesn’t supervene on the physical, it follows that materialism is false.
+[^note-25]: 25\. Chalmers argues that establishing the stability of phenomenal terms like ‘pain’ is not really essential to establishing his anti-materialist conclusion (1996, 2009). His idea is that the *epistemic 1-intension* for ‘pain’ itself corresponds to a property—call it ‘diagonal pain’—that does not supervene on the physical properties of the actual world. Diagonal pain $is$ instantiated in the actual world and it is *not* instantiated in the scenario that, if actual, would make $(P \mathbin{\&} \neg Q)$ true. Given that there is a metaphysically possible world for every coherent scenario (premise 4), there will be a possible world just like ours physically but without diagonal pain. Since the actual world has a property—diagonal pain—that doesn’t supervene on the physical, it follows that materialism is false.
 
 [^note-26]: 26\. Chalmers in fact believes that phenomenal terms are stable, but he is less confident of the semantic stability of microphysical predicates like ‘is a quark’: perhaps different intrinsic properties are picked out depending on what the actual world is like. To allow for this possibility, Chalmers weakens the conclusion of his argument: either materialism is false or phenomenal properties are determined by the intrinsic nature of basic physical properties (Chalmers 2009)[^chalmers-2009]. As Chalmers emphasizes, most materialists will reject even this weaker conclusion, since it denies that phenomenal properties can be explained by the structural and causal properties studied by the physical sciences.
 
-[^note-27]: 27\. Chalmers (2009, §5) replies that the criticism misfires because it targets the apriori coherence of an explicitly modal claim, $\Diamond(P \amp \neg Q)$, rather than the apriori coherence of $(P \amp \neg Q)$.
+[^note-27]: 27\. Chalmers (2009, §5) replies that the criticism misfires because it targets the apriori coherence of an explicitly modal claim, $\unicode{x2B26}(P \mathbin{\&} \neg Q)$, rather than the apriori coherence of $(P \mathbin{\&} \neg Q)$.
 
 ### Notes to [Objections to Generalized 2D Semantics](two-dimensional-semantics.objections-2d.md)
 

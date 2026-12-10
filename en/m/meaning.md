@@ -407,9 +407,9 @@ The problem is that it seems that any theory which implies at least one T-senten
 
 > *S* is *T* in *L* iff *p*,
 
-then, since *p* is logically equivalent to $p \amp \nsim(q \amp \nsim q)$, the theory will also entail the T-sentence
+then, since *p* is logically equivalent to $p \mathbin{\&} \mathord{\sim}(q \mathbin{\&} \mathord{\sim} q)$, the theory will also entail the T-sentence
 
-> *S* is *T* in *L* iff $p \amp \nsim(q \amp \nsim q)$,
+> *S* is *T* in *L* iff $p \mathbin{\&} \mathord{\sim}(q \mathbin{\&} \mathord{\sim} q)$,
 
 which, if the first is interpretive, won’t be. But then the theory will entail at least one non-interpretive T-sentence, and someone who knows the theory will not know which of the relevant sentences is interpretive and which not; such a person therefore would not understand the language.
 

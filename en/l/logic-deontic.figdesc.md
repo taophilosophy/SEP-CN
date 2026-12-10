@@ -21,34 +21,34 @@ Implication lines connect Necessary to Possible and Impossible to Non-Necessary.
 
 A hexagon with the corners labeled clockwise as
 
-1. $\OB p$
-1. $\IM p$
-1. $\NO p$
-1. $\OM p$
-1. $\PE p$
-1. $\OP p$
+1. $\mathord{\textbf{O}\mathrm{B}} p$
+1. $\mathord{\textbf{I}\mathrm{M}} p$
+1. $\mathord{\textbf{N}\mathrm{O}} p$
+1. $\mathord{\textbf{O}\mathrm{M}} p$
+1. $\mathord{\textbf{P}\mathrm{E}} p$
+1. $\mathord{\textbf{O}\mathrm{P}} p$
 
 Using the same legend as figure 2, the following lines connect each corner to all the others
 
 * Implication [arrowed line],
-* $\OB p$ (corner 1) to $\NO p$ (corner 3)
-* $\OB p$ (corner 1) to $\PE p$ (corner 5)
-* $\IM p$ (corner 2) to $\NO p$ (corner 3)
-* $\IM p$ (corner 2) to $\OM p$ (corner 4)
-* $\OP p$ (corner 6) to $\OM p$ (corner 4)
-* $\OP p$ (corner 6) to $\PE p$ (corner 5)
+* $\mathord{\textbf{O}\mathrm{B}} p$ (corner 1) to $\mathord{\textbf{N}\mathrm{O}} p$ (corner 3)
+* $\mathord{\textbf{O}\mathrm{B}} p$ (corner 1) to $\mathord{\textbf{P}\mathrm{E}} p$ (corner 5)
+* $\mathord{\textbf{I}\mathrm{M}} p$ (corner 2) to $\mathord{\textbf{N}\mathrm{O}} p$ (corner 3)
+* $\mathord{\textbf{I}\mathrm{M}} p$ (corner 2) to $\mathord{\textbf{O}\mathrm{M}} p$ (corner 4)
+* $\mathord{\textbf{O}\mathrm{P}} p$ (corner 6) to $\mathord{\textbf{O}\mathrm{M}} p$ (corner 4)
+* $\mathord{\textbf{O}\mathrm{P}} p$ (corner 6) to $\mathord{\textbf{P}\mathrm{E}} p$ (corner 5)
 * Contraries [dotted blue line],
-* $\OB p$ and $\IM p$ (corners 1 and 2)
-* $\OB p$ and $\OP p$ (corners 1 and 6)
-* $\IM p$ and $\OP p$ (corners 2 and 6)
+* $\mathord{\textbf{O}\mathrm{B}} p$ and $\mathord{\textbf{I}\mathrm{M}} p$ (corners 1 and 2)
+* $\mathord{\textbf{O}\mathrm{B}} p$ and $\mathord{\textbf{O}\mathrm{P}} p$ (corners 1 and 6)
+* $\mathord{\textbf{I}\mathrm{M}} p$ and $\mathord{\textbf{O}\mathrm{P}} p$ (corners 2 and 6)
 * Subcontraries [green line],
-* $\NO p$ and $\OM p$ (corners 3 and 4)
-* $\NO p$ and $\PE p$ (corners 3 and 5)
-* $\PE p$ and $\OM p$ (corners 4 and 5)
+* $\mathord{\textbf{N}\mathrm{O}} p$ and $\mathord{\textbf{O}\mathrm{M}} p$ (corners 3 and 4)
+* $\mathord{\textbf{N}\mathrm{O}} p$ and $\mathord{\textbf{P}\mathrm{E}} p$ (corners 3 and 5)
+* $\mathord{\textbf{P}\mathrm{E}} p$ and $\mathord{\textbf{O}\mathrm{M}} p$ (corners 4 and 5)
 * Contradictories [dashed purple lines].
-* $\OB p$ and $\OM p$ (corners 1 and 4)
-* $\IM p$ and $\PE p$ (corners 2 and 5)
-* $\NO p$ and $\OP p$ (corners 3 and 6)
+* $\mathord{\textbf{O}\mathrm{B}} p$ and $\mathord{\textbf{O}\mathrm{M}} p$ (corners 1 and 4)
+* $\mathord{\textbf{I}\mathrm{M}} p$ and $\mathord{\textbf{P}\mathrm{E}} p$ (corners 2 and 5)
+* $\mathord{\textbf{N}\mathrm{O}} p$ and $\mathord{\textbf{O}\mathrm{P}} p$ (corners 3 and 6)
 
 ### Figure 5 description
 
@@ -75,16 +75,16 @@ The first and second are braced as “Some $x: p$”. The second and third are b
 
 A diagram of six boxes in a row. All boxes have a blue dot at the bottom and $A^i$ below.
 
-1. first box is labeled “$\OB p$:” and contains “All $p$”
-1. second box is labeled “$\PE p$:” and contains “Some $p$”
-1. third box is labeled “$\IM p$:” and contains “No $p$”
-1. fourth box is labeled “$\OM p$:” and contains “Some $\neg p$”
-1. fifth box is labeled “$\OP p$:” and contains “Some $p$ and Some $\neg p$”
-1. sixth box is labeled “$\NO p$:” and contains “All $p$ or No $p$”
+1. first box is labeled “$\mathord{\textbf{O}\mathrm{B}} p$:” and contains “All $p$”
+1. second box is labeled “$\mathord{\textbf{P}\mathrm{E}} p$:” and contains “Some $p$”
+1. third box is labeled “$\mathord{\textbf{I}\mathrm{M}} p$:” and contains “No $p$”
+1. fourth box is labeled “$\mathord{\textbf{O}\mathrm{M}} p$:” and contains “Some $\neg p$”
+1. fifth box is labeled “$\mathord{\textbf{O}\mathrm{P}} p$:” and contains “Some $p$ and Some $\neg p$”
+1. sixth box is labeled “$\mathord{\textbf{N}\mathrm{O}} p$:” and contains “All $p$ or No $p$”
 
 ### Figure 9 description
 
-A vertical bar with three vertical dots below it. The top of the bar is labelled $\OB p:$ and an arrow pointing to the top of the bar is labelled “all $p$-worlds here”. A brace encloses both the bar and the dots and is labelled “the $i$-ranked worlds (the higher the level, the better the worlds within it, relative to $i$)”.
+A vertical bar with three vertical dots below it. The top of the bar is labelled $\mathord{\textbf{O}\mathrm{B}} p:$ and an arrow pointing to the top of the bar is labelled “all $p$-worlds here”. A brace encloses both the bar and the dots and is labelled “the $i$-ranked worlds (the higher the level, the better the worlds within it, relative to $i$)”.
 
 ### Figure 10 description
 
@@ -94,12 +94,12 @@ Two overlapping blue boxes. In the intersection of the two boxes is a blue dot. 
 
 Six pairs of two overlapping blue boxes. Below each pair is “$R^i$”. Each pair also has a blue dot in the intersection of the two boxes.
 
-1. first pair is labelled “$\OB p:$ DEM” and has the blue dot labelled “All $p$”.
-1. second pair is labelled “$\PE p:$ DEM” and has the blue dot labelled “Some $p$”.
-1. third pair is labelled “$\IM p:$ DEM” and has the blue dot labelled “No $p$”.
-1. fourth pair is labelled “$\OM p:$ DEM” and has the blue dot labelled “Some $\neg p$”.
-1. fifth pair is labelled “$\OP p:$ DEM” and has the blue dot labelled “Some $p$ and Some $\neg p$”.
-1. sixth pair is labelled “$\NO p:$ DEM” and has the blue dot labelled “All $p$ or No $p$”.
+1. first pair is labelled “$\mathord{\textbf{O}\mathrm{B}} p:$ DEM” and has the blue dot labelled “All $p$”.
+1. second pair is labelled “$\mathord{\textbf{P}\mathrm{E}} p:$ DEM” and has the blue dot labelled “Some $p$”.
+1. third pair is labelled “$\mathord{\textbf{I}\mathrm{M}} p:$ DEM” and has the blue dot labelled “No $p$”.
+1. fourth pair is labelled “$\mathord{\textbf{O}\mathrm{M}} p:$ DEM” and has the blue dot labelled “Some $\neg p$”.
+1. fifth pair is labelled “$\mathord{\textbf{O}\mathrm{P}} p:$ DEM” and has the blue dot labelled “Some $p$ and Some $\neg p$”.
+1. sixth pair is labelled “$\mathord{\textbf{N}\mathrm{O}} p:$ DEM” and has the blue dot labelled “All $p$ or No $p$”.
 
 ## Long descriptions for some figures in the [supplement to Deontic Logic](logic-deontic.supplement.md)
 
@@ -107,8 +107,8 @@ Six pairs of two overlapping blue boxes. Below each pair is “$R^i$”. Each pa
 
 A graph of three dots: $i, j, k$.
 
-1. first dot is labelled $i$. There is the comment “So $\neg\OB(\OB p \rightarrow p)$”.
-1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\OB p$ and $\neg(\OB p \rightarrow p)$”.
+1. first dot is labelled $i$. There is the comment “So $\neg\mathord{\textbf{O}\mathrm{B}}(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
+1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\mathord{\textbf{O}\mathrm{B}} p$ and $\neg(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
 1. third dot is labelled $k$ and has $p$ above it. There is no comment.
 
 An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An arrow also points from dot $k$ back to itself.
@@ -117,8 +117,8 @@ An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An 
 
 A graph of four dots: $i, j, k, l$. Similar to figure D.1.
 
-1. first dot is labelled $i$. There is the comment “So $\OB \OB p \rightarrow \OB p$ and $\neg\OB(\OB p \rightarrow p)$”.
-1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\neg(\OB p \rightarrow p)$”.
+1. first dot is labelled $i$. There is the comment “So $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$ and $\neg\mathord{\textbf{O}\mathrm{B}}(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
+1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\neg(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
 1. third dot is labelled $k$ and has $p$ above it. There is no comment.
 1. fourth dot is labelled $l$.
 

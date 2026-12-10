@@ -101,11 +101,11 @@ Another way of showing that donkey pronouns are problematic is by considering ho
 
 **[9a]**
 
-$\forall x[[\textrm{donkey}(x) \amp \textrm{own}(\textrm{Pedro},x)] \rightarrow \textrm{beat}(\textrm{Pedro},x)]$
+$\forall x[[\textrm{donkey}(x) \mathbin{\&} \textrm{own}(\textrm{Pedro},x)] \rightarrow \textrm{beat}(\textrm{Pedro},x)]$
 
 **[9b]**
 
-$\forall x \forall y[[\textrm{farmer}(x) \amp \textrm{donkey}(y) \amp \textrm{own}(x,y)] \rightarrow \textrm{beat}(x,y)]$
+$\forall x \forall y[[\textrm{farmer}(x) \mathbin{\&} \textrm{donkey}(y) \mathbin{\&} \textrm{own}(x,y)] \rightarrow \textrm{beat}(x,y)]$
 
 So the problem is not that predicate logic fails to capture the meanings of [7a] and [7b]. The problem is, rather, how to derive [9a] and [9b] from [7a] and [7b] in a principled way. In order to derive these logical forms, we have to assume not only that an indefinite expression buried in a subordinate position ends up having wide scope, but also that it acquires universal force in the process. A theory based on such assumptions might capture the facts, but it would be clearly ad hoc, and would generate a host of false predictions, as well.
 
@@ -121,11 +121,11 @@ A discourse representation structure (DRS) is a mental representation built up b
 
 **[1]**
 
-$\cb{[\R{x},\R{y}: \textrm{farmer}(\R{x}),\textrm{donkey}(\R{y}),\textrm{chased}(\R{x},\R{y})]}$
+${\color{DarkMagenta}{[\mathrm{x},\mathrm{y}: \textrm{farmer}(\mathrm{x}),\textrm{donkey}(\mathrm{y}),\textrm{chased}(\mathrm{x},\mathrm{y})]}}$
 
-The universe of this DRS contains two discourse referents, $\cb{\R{x}}$ and $\cb{\R{y}},$ and its condition set is $\{\cb{\textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{chased}(\R{x},\R{y})}\}.$
+The universe of this DRS contains two discourse referents, ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}},$ and its condition set is $\{{\color{DarkMagenta}{\textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{chased}(\mathrm{x},\mathrm{y})}}\}.$
 
-A DRS like the one in [1] can be given a straightforward model-theoretic interpretation. In DRT this is done by means of **embedding functions**, which are partial functions from discourse referents to individuals in a given model $M$; or put otherwise, an embedding function is a partial variable assignment. An embedding function $f$ **verifies** [1] in $M$ iff the domain of $f$ includes at least $\cb{\R{x}}$ and $\cb{\R{y}}$, and according to $M$ it is the case that $f(\cb{\R{x}})$ is a farmer, $f(\cb{\R{y}})$ is a donkey, and $f(\cb{\R{x}})$ chased $f(\cb{\R{y}}).$
+A DRS like the one in [1] can be given a straightforward model-theoretic interpretation. In DRT this is done by means of **embedding functions**, which are partial functions from discourse referents to individuals in a given model $M$; or put otherwise, an embedding function is a partial variable assignment. An embedding function $f$ **verifies** [1] in $M$ iff the domain of $f$ includes at least ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}}$, and according to $M$ it is the case that $f({\color{DarkMagenta}{\mathrm{x}}})$ is a farmer, $f({\color{DarkMagenta}{\mathrm{y}}})$ is a donkey, and $f({\color{DarkMagenta}{\mathrm{x}}})$ chased $f({\color{DarkMagenta}{\mathrm{y}}}).$
 
 Meanwhile it will have become clear that the DRS in [1] is designed to reflect the intuitive meaning of:
 
@@ -133,7 +133,7 @@ Meanwhile it will have become clear that the DRS in [1] is designed to reflect t
 
 A farmer chased a donkey.
 
-Indeed, it is claimed that, in the absence of any information about the context in which this sentence is uttered, [1] is the semantic representation of [2]. So the indefinite expressions “a farmer” and “a donkey” prompt the introduction of two new discourse referents, $\cb{\R{x}}$ and $\cb{\R{y}}$, and contribute the information that $\cb{\R{x}}$ is a farmer and $\cb{\R{y}}$ a donkey, while the verb contributes the information that the former chased the latter.
+Indeed, it is claimed that, in the absence of any information about the context in which this sentence is uttered, [1] is the semantic representation of [2]. So the indefinite expressions “a farmer” and “a donkey” prompt the introduction of two new discourse referents, ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}}$, and contribute the information that ${\color{DarkMagenta}{\mathrm{x}}}$ is a farmer and ${\color{DarkMagenta}{\mathrm{y}}}$ a donkey, while the verb contributes the information that the former chased the latter.
 
 If a discourse begins with an utterance of [2], the DRS in [1] is constructed, and this DRS forms the background against which the next utterance is interpreted. Suppose now that [2] is followed by a token of [3a]:
 
@@ -143,23 +143,23 @@ He caught it.
 
 **[3b]**
 
-$\cb{[\ulR{v}, \ulR{w}: \textrm{caught}(\R{v},\R{w})]}$
+${\color{DarkMagenta}{[\underline{\mathrm{v}}, \underline{\mathrm{w}}: \textrm{caught}(\mathrm{v},\mathrm{w})]}}$
 
-[3b] is the DRS that reflects the semantic content of [3a] before the pronouns are resolved. In this DRS, the anaphoric pronouns “he” and “it” in [3a] are represented by the discourse referents $\cb{\R{v}}$ and $\cb{\R{w}},$ respectively. These discourse referents are underlined to indicate that they require an antecedent. Since [3a] is uttered in the context of [1], the next step in the interpretation of this sentence is to merge the DRS in [3b] with that in [1]. The result of this merging operation is [4a]:
+[3b] is the DRS that reflects the semantic content of [3a] before the pronouns are resolved. In this DRS, the anaphoric pronouns “he” and “it” in [3a] are represented by the discourse referents ${\color{DarkMagenta}{\mathrm{v}}}$ and ${\color{DarkMagenta}{\mathrm{w}}},$ respectively. These discourse referents are underlined to indicate that they require an antecedent. Since [3a] is uttered in the context of [1], the next step in the interpretation of this sentence is to merge the DRS in [3b] with that in [1]. The result of this merging operation is [4a]:
 
 **[4a]**
 
-$\cb{[\R{x}, \R{y}, \ulR{v}, \ulR{w}: \textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{chased}(\R{x},\R{y}), \textrm{caught}(\R{v},\R{w})]}$
+${\color{DarkMagenta}{[\mathrm{x}, \mathrm{y}, \underline{\mathrm{v}}, \underline{\mathrm{w}}: \textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{chased}(\mathrm{x},\mathrm{y}), \textrm{caught}(\mathrm{v},\mathrm{w})]}}$
 
-Since [3a] is immediately preceded by [2], the antecedent of “he” is probably (though not necessarily) “a farmer”, while “it” is anaphorically dependent on “a donkey”. At the DRS level, this is represented by equating the discourse referents $\cb{\R{v}}$ and $\cb{\R{w}}$ with $\cb{\R{x}}$ and $\cb{\R{y}}$, respectively. These operations yield [4b], which is equivalent to [4c]. Either DRS is verified in a model $M$ iff $M$ features a farmer who chased and caught a donkey.
+Since [3a] is immediately preceded by [2], the antecedent of “he” is probably (though not necessarily) “a farmer”, while “it” is anaphorically dependent on “a donkey”. At the DRS level, this is represented by equating the discourse referents ${\color{DarkMagenta}{\mathrm{v}}}$ and ${\color{DarkMagenta}{\mathrm{w}}}$ with ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}}$, respectively. These operations yield [4b], which is equivalent to [4c]. Either DRS is verified in a model $M$ iff $M$ features a farmer who chased and caught a donkey.
 
 **[4b]**
 
-$\cb{ [\R{x}, \R{y}, \R{v}, \R{w}: \R{v} = \R{x}, \R{w} = \R{y}, \textrm{farmer}(x), \textrm{donkey}(\R{y}), \textrm{chased}(\R{x},\R{y}), \textrm{caught}(\R{v},\R{w})] }$
+${\color{DarkMagenta}{ [\mathrm{x}, \mathrm{y}, \mathrm{v}, \mathrm{w}: \mathrm{v} = \mathrm{x}, \mathrm{w} = \mathrm{y}, \textrm{farmer}(x), \textrm{donkey}(\mathrm{y}), \textrm{chased}(\mathrm{x},\mathrm{y}), \textrm{caught}(\mathrm{v},\mathrm{w})] }}$
 
 **[4c]**
 
-$\cb{[\R{x}, \R{y}: \textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{chased}(\R{x},\R{y}), \textrm{caught}(\R{x},\R{y})]}$
+${\color{DarkMagenta}{[\mathrm{x}, \mathrm{y}: \textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{chased}(\mathrm{x},\mathrm{y}), \textrm{caught}(\mathrm{x},\mathrm{y})]}}$
 
 Thus far, we have only considered DRSs with simple conditions, but in order to account for negated and conditional sentences, say, complex conditions are required.
 
@@ -169,13 +169,13 @@ Pedro doesn’t have a donkey.
 
 **[5b]**
 
-$\cb{[_{1} \R{x}: \textrm{Pedro}(\R{x}), \neg [_{2} \R{y}: \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})] ]}$
+${\color{DarkMagenta}{[_{1} \mathrm{x}: \textrm{Pedro}(\mathrm{x}), \neg [_{2} \mathrm{y}: \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})] ]}}$
 
 [5b] is the sentence DRS corresponding to [5a]. This DRS contains a condition that consists of a DRS prefixed by a negation sign. For ease of reference we will sometimes adorn DRSs with numerical labels, as we have done in [5b], and use these in names like “[5b₁]”, “[5b₂]”, and so on. In general, labeling of DRSs will be top-down and left-to-right, so the main (or principal) DRS will always be number one.
 
-A function $f$ verifies [5b₁] in a model $M$ iff $f$ maps $\cb{\R{x}}$ onto an individual in $M$ which “is a Pedro”, i.e., which is called “Pedro”, and $f$ cannot be extended to a function *g* which verifies [5b₂]. That is to say, no such *g* should map $\cb{\R{y}}$ onto a donkey that Pedro owns.
+A function $f$ verifies [5b₁] in a model $M$ iff $f$ maps ${\color{DarkMagenta}{\mathrm{x}}}$ onto an individual in $M$ which “is a Pedro”, i.e., which is called “Pedro”, and $f$ cannot be extended to a function *g* which verifies [5b₂]. That is to say, no such *g* should map ${\color{DarkMagenta}{\mathrm{y}}}$ onto a donkey that Pedro owns.
 
-[5b₂] contains a token of the discourse referent $\cb{\R{x}}$ which is introduced externally, in the DRS in which [5b₂] is embedded, i.e., [5b₁]. Apart from that, [5b₂] also introduces a discourse referent of its own, i.e., $\cb{\R{y}}$, which is associated with the indefinite NP “a donkey”, and whose scope is delimited by [5b₂]. Consequently, it doesn’t make sense to refer to $\cb{\R{y}}$ outside of [5b₂]. In DRT, this is taken to explain why the “lifespan” of the individual introduced by the indefinite NP in [5a] is delimited by the scope of the negation operator. If [5a] were followed by [6a], for example, the pronoun could not be linked to the indefinite:
+[5b₂] contains a token of the discourse referent ${\color{DarkMagenta}{\mathrm{x}}}$ which is introduced externally, in the DRS in which [5b₂] is embedded, i.e., [5b₁]. Apart from that, [5b₂] also introduces a discourse referent of its own, i.e., ${\color{DarkMagenta}{\mathrm{y}}}$, which is associated with the indefinite NP “a donkey”, and whose scope is delimited by [5b₂]. Consequently, it doesn’t make sense to refer to ${\color{DarkMagenta}{\mathrm{y}}}$ outside of [5b₂]. In DRT, this is taken to explain why the “lifespan” of the individual introduced by the indefinite NP in [5a] is delimited by the scope of the negation operator. If [5a] were followed by [6a], for example, the pronoun could not be linked to the indefinite:
 
 **[6a]**
 
@@ -183,15 +183,15 @@ It is grey.
 
 **[6b]**
 
-$\cb{[\ulR{z}: \textrm{grey}(\R{z})]}$
+${\color{DarkMagenta}{[\underline{\mathrm{z}}: \textrm{grey}(\mathrm{z})]}}$
 
 **[6c]**
 
-$\cb{[_{1} \R{x}, \ulR{z}: \textrm{Pedro}(\R{x}), \neg [_{2} \R{y}:\textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})], \textrm{grey}(\R{z})]}$
+${\color{DarkMagenta}{[_{1} \mathrm{x}, \underline{\mathrm{z}}: \textrm{Pedro}(\mathrm{x}), \neg [_{2} \mathrm{y}:\textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})], \textrm{grey}(\mathrm{z})]}}$
 
-If we merge [5b] and [6b], which is the sentence DRS corresponding with [6a], we obtain [6c]. In this representation, the discourse referent $\cb{\R{z}}$ does not have access to $\cb{\R{y}}$, because $\cb{\R{y}}$ is introduced in a DRS that is not accessible to the DRS in which $\cb{\R{z}}$ is introduced, and therefore it is not possible to bind $\cb{\R{z}}$ to $\cb{\R{y}}$. In other words, if [6a] is preceded by [5a], the pronoun cannot be anaphorically linked to the indefinite. This prediction appears to be correct.
+If we merge [5b] and [6b], which is the sentence DRS corresponding with [6a], we obtain [6c]. In this representation, the discourse referent ${\color{DarkMagenta}{\mathrm{z}}}$ does not have access to ${\color{DarkMagenta}{\mathrm{y}}}$, because ${\color{DarkMagenta}{\mathrm{y}}}$ is introduced in a DRS that is not accessible to the DRS in which ${\color{DarkMagenta}{\mathrm{z}}}$ is introduced, and therefore it is not possible to bind ${\color{DarkMagenta}{\mathrm{z}}}$ to ${\color{DarkMagenta}{\mathrm{y}}}$. In other words, if [6a] is preceded by [5a], the pronoun cannot be anaphorically linked to the indefinite. This prediction appears to be correct.
 
-Accessibility is in the first instance a relation between DRSs; derivatively, it is also a relation between discourse referents. [6c₁] is accessible to [6c₂], but not the other way round, and therefore the discourse referents introduced in [6c₁], i.e., $\cb{\R{x}}$ and $\cb{\R{z}}$, are accessible from [6c₂], but conversely, if we are in [6c₁] we have no access to [6c₂] and its discourse referents, i.e., $\cb{\R{y}}$. Thus in [6c] anaphora is not possible because $\cb{\R{y}}$ is not accessible to $\cb{\R{z}}$. In [4a], by contrast, anaphora is possible, because $\cb{\R{x}}$ and $\cb{\R{y}}$ are accessible to $\cb{\R{v}}$ and $\cb{\R{w}}$ (the accessibility relation being reflexive). The notion of accessibility is crucial to DRT’s account of anaphora, and it is important to note that it is not stipulated, but is entailed by the semantics of the DRS language. [6c₁] is accessible to [6c₂] because every embedding function that must be considered for [6c₂] is an extension of an embedding function for [6c₁], and it is for this reason that every discourse referent in [6c₁] is also defined in [6c₂]. The converse, however, does not hold.
+Accessibility is in the first instance a relation between DRSs; derivatively, it is also a relation between discourse referents. [6c₁] is accessible to [6c₂], but not the other way round, and therefore the discourse referents introduced in [6c₁], i.e., ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{z}}}$, are accessible from [6c₂], but conversely, if we are in [6c₁] we have no access to [6c₂] and its discourse referents, i.e., ${\color{DarkMagenta}{\mathrm{y}}}$. Thus in [6c] anaphora is not possible because ${\color{DarkMagenta}{\mathrm{y}}}$ is not accessible to ${\color{DarkMagenta}{\mathrm{z}}}$. In [4a], by contrast, anaphora is possible, because ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}}$ are accessible to ${\color{DarkMagenta}{\mathrm{v}}}$ and ${\color{DarkMagenta}{\mathrm{w}}}$ (the accessibility relation being reflexive). The notion of accessibility is crucial to DRT’s account of anaphora, and it is important to note that it is not stipulated, but is entailed by the semantics of the DRS language. [6c₁] is accessible to [6c₂] because every embedding function that must be considered for [6c₂] is an extension of an embedding function for [6c₁], and it is for this reason that every discourse referent in [6c₁] is also defined in [6c₂]. The converse, however, does not hold.
 
 Like negated sentences, conditionals give rise to complex DRS-conditions, too. [7] gives an example:
 
@@ -201,17 +201,17 @@ If Pedro owns a donkey, he beats it.
 
 **[7b]**
 
-$\cb{[_{1} \R{x}: \textrm{Pedro}(\R{x}), [_{2} \R{y}: \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})] \Rightarrow [_3 \ulR{v}, \ulR{w}: \textrm{beats}(\R{v},\R{w})] ]}$
+${\color{DarkMagenta}{[_{1} \mathrm{x}: \textrm{Pedro}(\mathrm{x}), [_{2} \mathrm{y}: \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})] \Rightarrow [_3 \underline{\mathrm{v}}, \underline{\mathrm{w}}: \textrm{beats}(\mathrm{v},\mathrm{w})] ]}}$
 
-[7b] is the sentence DRS which corresponds to [7a], and assuming for convenience that this sentence is uttered in an empty context, it is also the initial DRS of the discourse. The complex condition in this structure is interpreted as follows: if $f$ is to verify [7b₁] in the current model, then $f(\cb{\R{x}})$ must be an individual called “Pedro”, and every extension of $f$ which verifies [7b₂] must itself be extendable to a function that verifies [7b₃]. It follows from this that [7b₁] is accessible to [7b₂], which in its turn is accessible to [7b₃], and therefore $\cb{\R{v}}$ may be linked up to $\cb{\R{x}}$ (accessibility being a transitive relation) and $\cb{\R{w}}$ to $\cb{\R{y}}$. The result is [7c], which is equivalent to [7d], both DRSs saying that Pedro beats every donkey he owns.
+[7b] is the sentence DRS which corresponds to [7a], and assuming for convenience that this sentence is uttered in an empty context, it is also the initial DRS of the discourse. The complex condition in this structure is interpreted as follows: if $f$ is to verify [7b₁] in the current model, then $f({\color{DarkMagenta}{\mathrm{x}}})$ must be an individual called “Pedro”, and every extension of $f$ which verifies [7b₂] must itself be extendable to a function that verifies [7b₃]. It follows from this that [7b₁] is accessible to [7b₂], which in its turn is accessible to [7b₃], and therefore ${\color{DarkMagenta}{\mathrm{v}}}$ may be linked up to ${\color{DarkMagenta}{\mathrm{x}}}$ (accessibility being a transitive relation) and ${\color{DarkMagenta}{\mathrm{w}}}$ to ${\color{DarkMagenta}{\mathrm{y}}}$. The result is [7c], which is equivalent to [7d], both DRSs saying that Pedro beats every donkey he owns.
 
 **[7c]**
 
-$\cb{[_1 \R{x}, \R{v}: \R{v} = \R{x}, \textrm{Pedro}(\R{x}),[_{2} \R{y}, \R{w}: \R{w} = \R{y}, \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})] \Rightarrow [_{3} : \textrm{beats}(\R{v},\R{w})] ]}$
+${\color{DarkMagenta}{[_1 \mathrm{x}, \mathrm{v}: \mathrm{v} = \mathrm{x}, \textrm{Pedro}(\mathrm{x}),[_{2} \mathrm{y}, \mathrm{w}: \mathrm{w} = \mathrm{y}, \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})] \Rightarrow [_{3} : \textrm{beats}(\mathrm{v},\mathrm{w})] ]}}$
 
 **[7d]**
 
-$\cb{[_{1} \R{x}: \textrm{Pedro}(\R{x}), [_{2} \R{y}: \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})] \Rightarrow [_{3} : \textrm{beats}(\R{x},\R{y})] ]}$
+${\color{DarkMagenta}{[_{1} \mathrm{x}: \textrm{Pedro}(\mathrm{x}), [_{2} \mathrm{y}: \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})] \Rightarrow [_{3} : \textrm{beats}(\mathrm{x},\mathrm{y})] ]}}$
 
 ### 3.2 Quantifiers vs. indefinites
 
@@ -223,9 +223,9 @@ Every farmer who owns a donkey beats it.
 
 **[8b]**
 
-$\cb{[_{1} : [_{2} \R{x}, \R{y}: \textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})](\forall \R{x})[_{3} \ulR{v}, \ulR{w}: \textrm{beats}(\R{v},\R{w})] ])}$
+${\color{DarkMagenta}{[_{1} : [_{2} \mathrm{x}, \mathrm{y}: \textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})](\forall \mathrm{x})[_{3} \underline{\mathrm{v}}, \underline{\mathrm{w}}: \textrm{beats}(\mathrm{v},\mathrm{w})] ])}}$
 
-There are two ways of spelling out the interpretation of so-called **duplex conditions** of the form $K(\cb{\forall} x) K'.$ On its weak interpretation, [8a] means that every farmer who owns a donkey beats at least one of the donkeys he owns; on its strong interpretation the sentence says that every farmer beats every donkey he owns. While the strong reading is the most natural choice for [8a], other donkey sentences prefer a weak reading:
+There are two ways of spelling out the interpretation of so-called **duplex conditions** of the form $K({\color{DarkMagenta}{\forall}} x) K'.$ On its weak interpretation, [8a] means that every farmer who owns a donkey beats at least one of the donkeys he owns; on its strong interpretation the sentence says that every farmer beats every donkey he owns. While the strong reading is the most natural choice for [8a], other donkey sentences prefer a weak reading:
 
 **[9]**
 
@@ -241,17 +241,17 @@ Some farmers who own a donkey beat it.
 
 This can only be construed as saying that some donkey-owning farmers beat at least one of their donkeys. More generally, the universally quantified donkey sentences seem to be the only ones to license both interpretations. It is not entirely clear why this should be the case (see Kanazawa 1994; Geurts 2002)[^geurts-2002][^kanazawa-1994].
 
-Whether weak or strong, the interpretation of a condition of the form $K(Qx)K',$ where $Q$ may be any quantifier, makes $K$ accessible to $K',$ and in this respect (which is the fulcrum of the DRT analysis) conditionals and quantified sentences are the same. Consequently, the discourse referents $\cb{\R{x}}$ and $\cb{\R{y}}$ in [8b₂] are accessible to $\cb{\R{v}}$ and $\cb{\R{w}}$ in [8b₃], and the latter may be equated to the former. The resulting representation is [8c], which is equivalent to [8d].
+Whether weak or strong, the interpretation of a condition of the form $K(Qx)K',$ where $Q$ may be any quantifier, makes $K$ accessible to $K',$ and in this respect (which is the fulcrum of the DRT analysis) conditionals and quantified sentences are the same. Consequently, the discourse referents ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}}$ in [8b₂] are accessible to ${\color{DarkMagenta}{\mathrm{v}}}$ and ${\color{DarkMagenta}{\mathrm{w}}}$ in [8b₃], and the latter may be equated to the former. The resulting representation is [8c], which is equivalent to [8d].
 
 **[8c]**
 
-$\cb{[_{1} : [_{2} \R{x}, \R{y}, \R{v}, \R{w}: \R{v} = \R{x}, \R{w} = \R{y}, \textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})](\forall \R{x})[_{3} : \textrm{beats}(\R{v},\R{w})] ]}$
+${\color{DarkMagenta}{[_{1} : [_{2} \mathrm{x}, \mathrm{y}, \mathrm{v}, \mathrm{w}: \mathrm{v} = \mathrm{x}, \mathrm{w} = \mathrm{y}, \textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})](\forall \mathrm{x})[_{3} : \textrm{beats}(\mathrm{v},\mathrm{w})] ]}}$
 
 **[8d]**
 
-$\cb{[_{1} : [_{2} \R{x}, \R{y}: \textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})](\forall \R{x})[_{3} : \textrm{beats}(\R{x},\R{y})] ]}$
+${\color{DarkMagenta}{[_{1} : [_{2} \mathrm{x}, \mathrm{y}: \textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})](\forall \mathrm{x})[_{3} : \textrm{beats}(\mathrm{x},\mathrm{y})] ]}}$
 
-The DRT analysis of quantified expressions like “all” or “most” is fairly standard. A quantifier binds a variable and delivers the truth conditions one should expect. Indefinites are different. An indefinite like “a donkey” is treated not as a quantifier but simply as device for introducing a discourse referent and one or more conditions; on the DRT account, indefinites have no quantifying force of their own. What quantifying force they seem to have is not theirs, but derives from the environment in which they occur. If the semantic material associated with “a donkey” is introduced in the main DRS, as in [4c], the quantifying effect will be existential, owing to the fact that this DRS is verified in a model $M$ iff **there is** a way of verifying it in $M$. If the semantic material associated with “a donkey” is introduced in the antecedent of a conditional, as in [7d], the quantifying effect will be universal, owing to the fact that a condition of the form $K\cb{\Rightarrow} K'$ is verified in $M$ iff **every** way of verifying $K$ can be extended to a way of verifying $K'.$ This view on indefinites lies at the heart of DRT.
+The DRT analysis of quantified expressions like “all” or “most” is fairly standard. A quantifier binds a variable and delivers the truth conditions one should expect. Indefinites are different. An indefinite like “a donkey” is treated not as a quantifier but simply as device for introducing a discourse referent and one or more conditions; on the DRT account, indefinites have no quantifying force of their own. What quantifying force they seem to have is not theirs, but derives from the environment in which they occur. If the semantic material associated with “a donkey” is introduced in the main DRS, as in [4c], the quantifying effect will be existential, owing to the fact that this DRS is verified in a model $M$ iff **there is** a way of verifying it in $M$. If the semantic material associated with “a donkey” is introduced in the antecedent of a conditional, as in [7d], the quantifying effect will be universal, owing to the fact that a condition of the form $K{\color{DarkMagenta}{\Rightarrow}} K'$ is verified in $M$ iff **every** way of verifying $K$ can be extended to a way of verifying $K'.$ This view on indefinites lies at the heart of DRT.
 
 DRT was one of the first semantic theories to go beyond the sentence boundary, and take into account how the interpretation of an expression may depend on the preceding discourse. Looking back at the examples discussed in the foregoing, we see that, if the DRT approach is on the right track, sentence boundaries are not as important as the Fregean (or Chomskyan) conception of language would have it. In particular, there is essentially no difference between the DRT analysis of cross-sentential anaphora, as exemplified by the mini-discourse [2]–[3a], and sentence-internal anaphora, as in [7a] or [9a]. In either case, the pronoun simply serves to pick up an accessible discourse referent. This raises the question of how DRT’s new-fangled notion of anaphora relates to the dichotomy between referential and bound-variable pronouns. Curiously, this issue doesn’t seem to have received much attention yet.
 
@@ -273,7 +273,7 @@ DRSs are set-theoretic objects built from **discourse referents** and **DRS-cond
 
 **DRSs and DRS-conditions**
 
-A DRS $K$ is a pair $\langle U_K, \textit{Con}_K\rangle$, where $U_K$ is a set of discourse referents, and $\textit{Con}_K$ is a set of DRS-conditions. If $P$ is an n-place predicate, and $x_1, \ldots, x_n$ are discourse referents, then $P(x_1, \ldots, x_n)$ is a DRS-condition. If $x$ and $y$ are discourse referents, then $x \cb{=} y$ is a DRS-condition. If $K$ and $K'$ are DRSs, then $\cb{\neg} K,$ $K \cb{\Rightarrow} K',$ and $K \cb{\lor } K'$ are DRS-conditions. If $K$ and $K'$ are DRSs and $x$ is a discourse referent, then $K(\cb{\forall} x )K'$ is a DRS-condition.
+A DRS $K$ is a pair $\langle U_K, \textit{Con}_K\rangle$, where $U_K$ is a set of discourse referents, and $\textit{Con}_K$ is a set of DRS-conditions. If $P$ is an n-place predicate, and $x_1, \ldots, x_n$ are discourse referents, then $P(x_1, \ldots, x_n)$ is a DRS-condition. If $x$ and $y$ are discourse referents, then $x {\color{DarkMagenta}{=}} y$ is a DRS-condition. If $K$ and $K'$ are DRSs, then ${\color{DarkMagenta}{\neg}} K,$ $K {\color{DarkMagenta}{\Rightarrow}} K',$ and $K {\color{DarkMagenta}{\lor }} K'$ are DRS-conditions. If $K$ and $K'$ are DRSs and $x$ is a discourse referent, then $K({\color{DarkMagenta}{\forall}} x )K'$ is a DRS-condition.
 
 Note that there are no conditions corresponding to conjoined sentences. Such sentences are dealt with, rather, by merging the DRSs associated with their parts, where the merge of two DRSs $K$ and $K'$ is defined as their pointwise union:
 
@@ -287,11 +287,11 @@ Officially, DRSs are set-theoretical objects, but in this article we use a linea
 
 **Official DRS:**
 
-$\cb{\langle \{\}, \{\langle \{\R{x}, \R{y}\}, \{\textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})\}\rangle \Rightarrow \langle \{\}, \{\textrm{beats}(\R{x},\R{y})\}\rangle \} \rangle }$
+${\color{DarkMagenta}{\langle \{\}, \{\langle \{\mathrm{x}, \mathrm{y}\}, \{\textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})\}\rangle \Rightarrow \langle \{\}, \{\textrm{beats}(\mathrm{x},\mathrm{y})\}\rangle \} \rangle }}$
 
 **Linear notation:**
 
-$\cb{[: [\R{x}, \R{y}: \textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})] \Rightarrow [: \textrm{beats}(\R{x},\R{y})]]}$
+${\color{DarkMagenta}{[: [\mathrm{x}, \mathrm{y}: \textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})] \Rightarrow [: \textrm{beats}(\mathrm{x},\mathrm{y})]]}}$
 
 **Box notation:**
 
@@ -303,15 +303,15 @@ The choice between these formats is one of convenience, and does not have any th
 
 Accessibility is a relation between DRSs that is transitive and reflexive, i.e., it is a preorder. More in particular, it is the smallest preorder for which the following holds, for all DRSs $K$, $K'$, and $K''$: if $\textit{Con}_{K}$ contains a condition of the form …
 
-* $\cb{\neg} K',$ then $K$ is accessible to $K'$
-* $K'\cb{\lor} K'',$ then $K$ is accessible to $K'$ and $K''$
-* $K' \cb{\rightarrow} K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
-* $K'(\cb{\forall} x)K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
+* ${\color{DarkMagenta}{\neg}} K',$ then $K$ is accessible to $K'$
+* $K'{\color{DarkMagenta}{\lor}} K'',$ then $K$ is accessible to $K'$ and $K''$
+* $K' {\color{DarkMagenta}{\rightarrow}} K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
+* $K'({\color{DarkMagenta}{\forall}} x)K''$, then $K$ is accessible to $K'$ and $K'$ is accessible to $K''$
 
 To illustrate, in the following schematic representations, every DRS is accessible to all and only those DRSs whose number doesn’t precede its own (so every DRS is accessible to itself):
 
-* $\cb{[_{1} \ldots [_{2} \ldots ](\forall x)[_{3} \ldots \neg [_{4} \ldots ] ] ]}$
-* $\cb{[_{1} \ldots [_{2} \ldots ] \rightarrow [_{3} \ldots \neg [_{4} \ldots ] ] ]}$
+* ${\color{DarkMagenta}{[_{1} \ldots [_{2} \ldots ](\forall x)[_{3} \ldots \neg [_{4} \ldots ] ] ]}}$
+* ${\color{DarkMagenta}{[_{1} \ldots [_{2} \ldots ] \rightarrow [_{3} \ldots \neg [_{4} \ldots ] ] ]}}$
 
 The **accessible domain** of a DRS $K,$ $A_{K},$ is the set of discourse referents that occur in some $K'$ that is accessible to $K$, i.e., $A_{K} = \{x : K'$ is accessible to $K$ and $x \in U_{K'}\}.$ The main constraint which DRT imposes on the interpretation of anaphora is this:
 
@@ -329,9 +329,9 @@ $[_{S} [_{S} \textrm{ If} [_{S} [_{\textrm{NP}} \textrm{a farmer}] [_{\textrm{VP
 
 **[1b]**
 
-$\cb{[_{1} : [_{2} \R{x}, \R{y}: \textrm{farmer}(\R{x}), \textrm{donkey}(\R{y}), \textrm{owns}(\R{x},\R{y})] \Rightarrow [_{3} \R{u}, \R{v}: \textrm{beats}(\R{u},\R{v})] ]}$
+${\color{DarkMagenta}{[_{1} : [_{2} \mathrm{x}, \mathrm{y}: \textrm{farmer}(\mathrm{x}), \textrm{donkey}(\mathrm{y}), \textrm{owns}(\mathrm{x},\mathrm{y})] \Rightarrow [_{3} \mathrm{u}, \mathrm{v}: \textrm{beats}(\mathrm{u},\mathrm{v})] ]}}$
 
-Syntactically speaking, neither “a farmer” nor “a donkey” can bind (in the sense of Chomsky 1986)[^chomsky-1986] an expression beyond the smallest clause in which they occur. In particular, neither can bind any of the pronouns in the main clause of [1a]. But the discourse referents associated with these indefinites, i.e., $\cb{\R{x}}$ and $\cb{\R{y}}$, are in the accessible domain of [1b₃], and therefore the anaphoric discourse referents in this embedded DRS can be linked to $\cb{\R{x}}$ and $\cb{\R{y}}$. Put otherwise, they are bindable at a semantic but not at a syntactic level.
+Syntactically speaking, neither “a farmer” nor “a donkey” can bind (in the sense of Chomsky 1986)[^chomsky-1986] an expression beyond the smallest clause in which they occur. In particular, neither can bind any of the pronouns in the main clause of [1a]. But the discourse referents associated with these indefinites, i.e., ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}}$, are in the accessible domain of [1b₃], and therefore the anaphoric discourse referents in this embedded DRS can be linked to ${\color{DarkMagenta}{\mathrm{x}}}$ and ${\color{DarkMagenta}{\mathrm{y}}}$. Put otherwise, they are bindable at a semantic but not at a syntactic level.
 
 ### 4.3 Semantics
 
@@ -343,11 +343,11 @@ In the following we define what it takes for an embedding function to verify a D
 
 **Verifying embeddings**
 
-$f$ verifies a DRS $K$ iff $f$ verifies all conditions in $\textit{Con}_{K}.$ $f$ verifies $P(x_{1}, \ldots , x_{n})$ iff $\langle f(x_{1}),$ …, $f(x_{n})\rangle \in I(P).$ $f$ verifies $x\cb{=}y$ iff $f(x) = f(y).$ $f$ verifies $\cb{\neg }K$ iff there is no $g$ such that $f[K]g$ and $g$ verifies $K.$ $f$ verifies $K\cb{\lor }K'$ iff there is a $g$ such that $f[K]g$ and $g$ verifies $K$ or $K'.$ $f$ verifies $K\cb{\Rightarrow }K'$ iff, for all $f[K]g$ such that $g$ verifies $K$, there is an $h$ such that $g[K']h$ and $h$ verifies $K'.$ $f$ verifies $K(\cb{\forall} x)K'$ iff, for all individuals $d \in D_{M}$ and for all $f[K]g$ such that $g(x) = d$ and $g$ verifies $K$, every $h$ such that $g[K']h$ verifies $K'.$
+$f$ verifies a DRS $K$ iff $f$ verifies all conditions in $\textit{Con}_{K}.$ $f$ verifies $P(x_{1}, \ldots , x_{n})$ iff $\langle f(x_{1}),$ …, $f(x_{n})\rangle \in I(P).$ $f$ verifies $x{\color{DarkMagenta}{=}}y$ iff $f(x) = f(y).$ $f$ verifies ${\color{DarkMagenta}{\neg }}K$ iff there is no $g$ such that $f[K]g$ and $g$ verifies $K.$ $f$ verifies $K{\color{DarkMagenta}{\lor }}K'$ iff there is a $g$ such that $f[K]g$ and $g$ verifies $K$ or $K'.$ $f$ verifies $K{\color{DarkMagenta}{\Rightarrow }}K'$ iff, for all $f[K]g$ such that $g$ verifies $K$, there is an $h$ such that $g[K']h$ and $h$ verifies $K'.$ $f$ verifies $K({\color{DarkMagenta}{\forall}} x)K'$ iff, for all individuals $d \in D_{M}$ and for all $f[K]g$ such that $g(x) = d$ and $g$ verifies $K$, every $h$ such that $g[K']h$ verifies $K'.$
 
 The last clause gives a strong interpretation to universal duplex conditions (cf. Section 3.2); the weak interpretation is obtainable as follows:
 
-* $f$ verifies $K(\cb{\forall }x)K'$ iff, for all individuals $d \in D_{M}$ for which there is a $g$ such that $f[K]g,$ $g(x) = d,$ and $g$ verifies $K$, there is an $h$ such that $g$[K']h\\) and $h$ verifies $K'.$
+* $f$ verifies $K({\color{DarkMagenta}{\forall }}x)K'$ iff, for all individuals $d \in D_{M}$ for which there is a $g$ such that $f[K]g,$ $g(x) = d,$ and $g$ verifies $K$, there is an $h$ such that $g$[K']h\\) and $h$ verifies $K'.$
 
 A DRS is true in a given model iff we can find a verifying embedding for it, as follows:
 
@@ -359,9 +359,9 @@ To see how accessibility follows from these definitions, the critical junctures 
 
 **[2]**
 
-$\cb{[\R{x}: \R{A}(\R{x}), [\R{y}: \R{B}(\R{x},\R{y})] \rightarrow [\R{z}: \R{C}(\R{x},\R{y},\R{z})] ]}$
+${\color{DarkMagenta}{[\mathrm{x}: \mathrm{A}(\mathrm{x}), [\mathrm{y}: \mathrm{B}(\mathrm{x},\mathrm{y})] \rightarrow [\mathrm{z}: \mathrm{C}(\mathrm{x},\mathrm{y},\mathrm{z})] ]}}$
 
-This DRS is true iff we can find an embedding function $f$, $\textit{Dom}(f) = {\cb{\R{x}}},$ which verifies all conditions in [2], which is to say that $f(\cb{\R{x}})$ must be an $\cb{\R{A}},$ and $f$ verifies the complex condition $\cb{[y: \R{B}(\R{x},\R{y})] \rightarrow [\R{z}: \R{C}(\R{x},\R{y},\R{z})]}.$ The latter requirement is met iff every extension $g$ of $f$, $\textit{Dom}(g) = \{\cb{\R{x},\R{y}\}},$ such that $g$ verifies $\cb{[\R{y}: \R{B}(\R{x},\R{y})]}$ can be extended to a function $h, \textit{Dom}(h) = {\cb{\R{x},\R{y},\R{z}}},$ such that $h$ verifies $\cb{[\R{z}: \R{C}(\R{x},\R{y},\R{z})]}.$ Hence, no matter how we choose $g$, $g(\cb{\R{x}})$ must be the same individual as $f(\cb{\R{x}},$) and for any $g,$ no matter how we choose $h,$ $h(\cb{\R{x}})$ and $h(\cb{\R{y}})$ must be the same as $g(\cb{\R{x}})$ and $g(\cb{\R{y}}),$ respectively. This is why $\cb{\R{x}}$ is in the accessible domain associated with the antecedent of the conditional, and why $\cb{\R{y}}$ is in the accessible domain associated with the consequent.
+This DRS is true iff we can find an embedding function $f$, $\textit{Dom}(f) = {{\color{DarkMagenta}{\mathrm{x}}}},$ which verifies all conditions in [2], which is to say that $f({\color{DarkMagenta}{\mathrm{x}}})$ must be an ${\color{DarkMagenta}{\mathrm{A}}},$ and $f$ verifies the complex condition ${\color{DarkMagenta}{[y: \mathrm{B}(\mathrm{x},\mathrm{y})] \rightarrow [\mathrm{z}: \mathrm{C}(\mathrm{x},\mathrm{y},\mathrm{z})]}}.$ The latter requirement is met iff every extension $g$ of $f$, $\textit{Dom}(g) = \{{\color{DarkMagenta}{\mathrm{x},\mathrm{y}\}}},$ such that $g$ verifies ${\color{DarkMagenta}{[\mathrm{y}: \mathrm{B}(\mathrm{x},\mathrm{y})]}}$ can be extended to a function $h, \textit{Dom}(h) = {{\color{DarkMagenta}{\mathrm{x},\mathrm{y},\mathrm{z}}}},$ such that $h$ verifies ${\color{DarkMagenta}{[\mathrm{z}: \mathrm{C}(\mathrm{x},\mathrm{y},\mathrm{z})]}}.$ Hence, no matter how we choose $g$, $g({\color{DarkMagenta}{\mathrm{x}}})$ must be the same individual as $f({\color{DarkMagenta}{\mathrm{x}}},$) and for any $g,$ no matter how we choose $h,$ $h({\color{DarkMagenta}{\mathrm{x}}})$ and $h({\color{DarkMagenta}{\mathrm{y}}})$ must be the same as $g({\color{DarkMagenta}{\mathrm{x}}})$ and $g({\color{DarkMagenta}{\mathrm{y}}}),$ respectively. This is why ${\color{DarkMagenta}{\mathrm{x}}}$ is in the accessible domain associated with the antecedent of the conditional, and why ${\color{DarkMagenta}{\mathrm{y}}}$ is in the accessible domain associated with the consequent.
 
 ## 5. Applications and extensions
 
@@ -391,21 +391,21 @@ Every farmer who owns a donkey beats it.
 
 Whenever Pedro tried to kiss Juanita, she slapped him.
 
-In an event-based semantics, it is natural to construe [2b] as quantifying over events, just like [2a] quantifies over individuals. In conjunction with the DRT treatment of quantification, this allows us to interpret the tense in “slapped” as referring back to the event introduced in the subordinate clause, along the following lines (where $\cb{\rar}$ stands for the “right after” relation, $\cb{\ul{\R{e}}''}$ is the variable introduced by the tense in “slapped”, and its underlining indicates that it requires an antecedent):
+In an event-based semantics, it is natural to construe [2b] as quantifying over events, just like [2a] quantifies over individuals. In conjunction with the DRT treatment of quantification, this allows us to interpret the tense in “slapped” as referring back to the event introduced in the subordinate clause, along the following lines (where ${\color{DarkMagenta}{\mathrel{\supset\kern-.1em\subset}}}$ stands for the “right after” relation, ${\color{DarkMagenta}{\underline{\mathrm{e}}''}}$ is the variable introduced by the tense in “slapped”, and its underlining indicates that it requires an antecedent):
 
 **[3a]**
 
-$\cb{[\R{x}, \R{y}: \textrm{Pedro}(\R{x}), \textrm{Juanita}(\R{y}),}$
+${\color{DarkMagenta}{[\mathrm{x}, \mathrm{y}: \textrm{Pedro}(\mathrm{x}), \textrm{Juanita}(\mathrm{y}),}}$
 
-$\cb{[\R{e}: \textrm{try-to-kiss}(\R{e},\R{x},\R{y})](\forall \R{e})[\R{e}', \ul{\R{e}}'' : \R{e}'' \rar \R{e}', \textrm{slap}(\R{e}',\R{y},\R{x})] ]}$
+${\color{DarkMagenta}{[\mathrm{e}: \textrm{try-to-kiss}(\mathrm{e},\mathrm{x},\mathrm{y})](\forall \mathrm{e})[\mathrm{e}', \underline{\mathrm{e}}'' : \mathrm{e}'' \mathrel{\supset\kern-.1em\subset} \mathrm{e}', \textrm{slap}(\mathrm{e}',\mathrm{y},\mathrm{x})] ]}}$
 
 **[3b]**
 
-$\cb{[\R{x}, \R{y}: \textrm{Pedro}(\R{x}), \textrm{Juanita}(y),}$
+${\color{DarkMagenta}{[\mathrm{x}, \mathrm{y}: \textrm{Pedro}(\mathrm{x}), \textrm{Juanita}(y),}}$
 
-$\cb{[\R{e}: \textrm{try-to-kiss}(\R{e},\R{x},\R{y})](\forall \R{e})[\R{e}': \R{e} \rar \R{e}', \textrm{slap}(\R{e}',\R{y},\R{x})] ]}$
+${\color{DarkMagenta}{[\mathrm{e}: \textrm{try-to-kiss}(\mathrm{e},\mathrm{x},\mathrm{y})](\forall \mathrm{e})[\mathrm{e}': \mathrm{e} \mathrel{\supset\kern-.1em\subset} \mathrm{e}', \textrm{slap}(\mathrm{e}',\mathrm{y},\mathrm{x})] ]}}$
 
-In [3a] the past tense in “slapped” introduces an anaphoric element, which can be bound in the restrictor of the quantifier, just as an ordinary donkey pronoun might be bound. The result, after a minor simplification, is [3b], which says that every event $\cb{\R{e}}$ of Pedro trying to kiss Juanita is immediately followed by an event $\cb{\R{e}'}$ of her slapping him. Note that, although this DRS captures the most natural interpretation of the past tense in “slapped”, it leaves the past tense in “tried” unaccounted for. But this is as it should be, for if tense is anaphoric, then that tense, too, should be linked to a salient time point, which seems to be right: in the absence of a context that furnishes such a time, [2b] is simply infelicitous; it is like saying “He is handsome” when it is not clear whom the pronoun is intended to refer to.
+In [3a] the past tense in “slapped” introduces an anaphoric element, which can be bound in the restrictor of the quantifier, just as an ordinary donkey pronoun might be bound. The result, after a minor simplification, is [3b], which says that every event ${\color{DarkMagenta}{\mathrm{e}}}$ of Pedro trying to kiss Juanita is immediately followed by an event ${\color{DarkMagenta}{\mathrm{e}'}}$ of her slapping him. Note that, although this DRS captures the most natural interpretation of the past tense in “slapped”, it leaves the past tense in “tried” unaccounted for. But this is as it should be, for if tense is anaphoric, then that tense, too, should be linked to a salient time point, which seems to be right: in the absence of a context that furnishes such a time, [2b] is simply infelicitous; it is like saying “He is handsome” when it is not clear whom the pronoun is intended to refer to.
 
 ### 5.2 Presupposition
 
@@ -517,18 +517,18 @@ A special type of intentionality is that of singular or *de re* attitudes: belie
 
 A complete mental state representation then consists of
 
-1. a set of internal anchors and attitude descriptions, each consisting of a DRS paired with a mode indicator (e.g., $\cb{\textrm{ANCH}},$ $\cb{\textrm{BEL}},$ $\cb{\textrm{DES}})$ and possibly sharing discourse referents, and
+1. a set of internal anchors and attitude descriptions, each consisting of a DRS paired with a mode indicator (e.g., ${\color{DarkMagenta}{\textrm{ANCH}}},$ ${\color{DarkMagenta}{\textrm{BEL}}},$ ${\color{DarkMagenta}{\textrm{DES}}})$ and possibly sharing discourse referents, and
 2. an external anchor mapping the internally anchored discourse referents to objects of acquaintance.
 
 By way of illustration, the mental state representation below describes my *de re* belief that this cup $c$ I’m holding now contains coffee, along with the desire that it is still warm:
 
 **[13a]**
 
-internal mental state: $$\cb{\begin{multline} \{ \langle \textrm{ANCH } \R{x}, [\R{x}: \textrm{cup}(\R{x}), \textrm{hold}(\R{i},\R{x})]\rangle ,\\ \langle \textrm{BEL}, [\R{y}: \textrm{contains}(\R{x},\R{y}), \textrm{coffee}(\R{y})]\rangle ,\\ \langle \textrm{DES}, [: \textrm{warm}(\R{y})]\rangle \} \end{multline}}$$
+internal mental state: $${\color{DarkMagenta}{\begin{multline} \{ \langle \textrm{ANCH } \mathrm{x}, [\mathrm{x}: \textrm{cup}(\mathrm{x}), \textrm{hold}(\mathrm{i},\mathrm{x})]\rangle ,\\ \langle \textrm{BEL}, [\mathrm{y}: \textrm{contains}(\mathrm{x},\mathrm{y}), \textrm{coffee}(\mathrm{y})]\rangle ,\\ \langle \textrm{DES}, [: \textrm{warm}(\mathrm{y})]\rangle \} \end{multline}}}$$
 
 **[13b]**
 
-external anchor: $\cb{\{\langle \R{x},c\rangle \}}$
+external anchor: ${\color{DarkMagenta}{\{\langle \mathrm{x},c\rangle \}}}$
 
 Compartmentalized mental state representations with entity representations like in [13] have been turned into semantic theories of attitude ascriptions and used to solve a variety of familiar philosophical puzzles, such as those involving Kripke’s (1979)[^kripke-1979] Pierre who believes Londres is pretty but London is not (i.e., puzzles involving “double vision”, see Asher 1986; Kamp 2015)[^asher-1986][^kamp-2015], Geach’s (1967)[^geach-1967] Hob who believes a witch killed his cow while Nob believes she, the same witch, blighted his mare (i.e., puzzles of intentional identity, see Asher 1987)[^asher-1987], and Karttunen’s (1973)[^karttunen-1973] examples of presuppositions triggered under non-doxastic attitude verbs but filtered out by doxastic ones (i.e., puzzles involving parasitic attitudes, see Maier 2015)[^maier-2015]. Other applications of what Kamp calls Mental State DRT (MSDRT) include semantic analyses of specific indefinites (Kamp & Bende-Farkas 2019)[^kamp-2019] and reference to fictional entities (Maier 2017; Kamp 2021)[^kamp-2021][^maier-2017]. All of the semantic analyses listed above exploit the dual nature of DRT, i.e., they use both the representational level (featuring (in)accessible discourse referents, embedded DRS’s, presupposition accommodation, etc.) and the model-theoretic semantics (featuring entities, possible worlds, contexts etc.)
 
@@ -594,7 +594,7 @@ Figure 2 [An extended description of figure 2 is in the supplement.]
 
 Anaphora and presupposition resolution rely on a modified notion of accessibility that incorporates the Right Frontier Constraint (Polanyi 1988)[^polanyi-1988]. The model-theoretic interpretation of an SDRS is built around a set of special interpretation rules for the various discourse relations. Narration for instance comes with a semantic interpretation rule that states that the both relata hold and moreover the main events they introduce stand in a relation of temporal progression. Some notational shortcuts: $K{\pi}$ is the DRS associated with label *π* (i.e. the $K$ such that $\pi : K$ occurs somewhere in the SDRS); $e_{\pi}$ is the unique event discourse referent that occurs in $U(K_{\pi})$ (for readability we left out event referents from the example SDRS above, but for the purpose of modelling narrative temporal progression in SDRT we should treat every verb phrase as introducing an event discourse referent).
 
-> $f$ verifies $\cb{\textrm{Narration}(\pi_{1},\pi_{2})}$ iff there is an embedding function $g$ such that $f[K_{\cb{\pi_1}}]g$ and $g$ verifies $K_{\cb{\pi_1}},$ and there is an embedding $h$ such that $g[K_{\cb{\pi_2}}]h$ and $h$ verifies $K_{\cb{\pi_2}}$ and moreover $h(e_{\cb{\pi_1}}) \rar h(e_{\cb{\pi_2}})$
+> $f$ verifies ${\color{DarkMagenta}{\textrm{Narration}(\pi_{1},\pi_{2})}}$ iff there is an embedding function $g$ such that $f[K_{{\color{DarkMagenta}{\pi_1}}}]g$ and $g$ verifies $K_{{\color{DarkMagenta}{\pi_1}}},$ and there is an embedding $h$ such that $g[K_{{\color{DarkMagenta}{\pi_2}}}]h$ and $h$ verifies $K_{{\color{DarkMagenta}{\pi_2}}}$ and moreover $h(e_{{\color{DarkMagenta}{\pi_1}}}) \mathrel{\supset\kern-.1em\subset} h(e_{{\color{DarkMagenta}{\pi_2}}})$
 
 Although we’re treating SDRT here as an extension of DRT, the theory of discourse structure it provides is entirely compatible with other forms of dynamic semantics providing the contents of the elementary discourse units. In fact, SDRT does not even require those units to be linguistic in nature—as long as we’re interpreting sequences of discourse units that express propositional contents and introduce discourse referents for events and individuals. The framework has thus proved useful for studying multimodal discourse like speech-plus-gesture (Lascarides &Stone 2009)[^lascarides-2009], text-plus-emoji (Maier 2023)[^maier-2023], or even primarily visual narratives like comics and film (Bateman &Wildfeuer 2014)[^bateman-2014].
 
@@ -606,7 +606,7 @@ These theories are allegedly “non-representational”, but what exactly does t
 
 **[1]**
 
-$\exists x [\textrm{donkey}(x) \amp \textrm{own}(\textrm{Pedro},x)] \amp \textrm{beat}(\textrm{Pedro},x)$
+$\exists x [\textrm{donkey}(x) \mathbin{\&} \textrm{own}(\textrm{Pedro},x)] \mathbin{\&} \textrm{beat}(\textrm{Pedro},x)$
 
 DPL’s semantics ensures that, unlike in classical logic, the last occurrence of $x$ is bound by the existential quantifier. The way this works is that DPL analyzes sentence meanings in terms of variable assignments, which are manipulated by the logical constants in such as way that [1] is true in a model $M$ iff $M$’s domain features an individual which, when assigned to the variable $x,$ makes each of the atomic sentences in [1] come out true in $M$. Formally, this is implemented by stipulating that the meaning of a sentence is a relation between variable assignments.
 

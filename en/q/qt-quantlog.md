@@ -20,7 +20,7 @@ The quantum-probabilistic formalism, as developed by von Neumann [1932], assumes
 
 ### 1.2 The “Logic” of Projections
 
-As stressed by von Neumann, the $\{0,1\}$-valued observables may be regarded as encoding propositions about—or, to use his phrasing, properties of—the state of the system. It is not difficult to show that a self-adjoint operator $P$ with spectrum contained in the two-point set $\{0,1\}$ must be a projection; i.e., $P^2 = P$. Such operators are in one-to-one correspondence with the closed subspaces of $\mathbf{H}$. Indeed, if $P$ is a projection, its range is closed, and any closed subspace is the range of a unique projection. If $u$ is any unit vector, then $\langle Pu,u\rangle = \llvert Pu\rrvert ^2$ is the expected value of the corresponding observable in the state represented by $u$. Since this observable is $\{0,1\}$-valued, we can interpret this expected value as the *probability* that a measurement of the observable will produce the “affirmative” answer 1. In particular, the affirmative answer will have probability 1 if and only if *Pu = u*; that is, $u$ lies in the range of $P$. Von Neumann concludes that
+As stressed by von Neumann, the $\{0,1\}$-valued observables may be regarded as encoding propositions about—or, to use his phrasing, properties of—the state of the system. It is not difficult to show that a self-adjoint operator $P$ with spectrum contained in the two-point set $\{0,1\}$ must be a projection; i.e., $P^2 = P$. Such operators are in one-to-one correspondence with the closed subspaces of $\mathbf{H}$. Indeed, if $P$ is a projection, its range is closed, and any closed subspace is the range of a unique projection. If $u$ is any unit vector, then $\langle Pu,u\rangle = {\lvert}{\lvert} Pu{\rvert}{\rvert} ^2$ is the expected value of the corresponding observable in the state represented by $u$. Since this observable is $\{0,1\}$-valued, we can interpret this expected value as the *probability* that a measurement of the observable will produce the “affirmative” answer 1. In particular, the affirmative answer will have probability 1 if and only if *Pu = u*; that is, $u$ lies in the range of $P$. Von Neumann concludes that
 
 > … the relation between the properties of a physical system on the one hand, and the projections on the other, makes possible a sort of logical calculus with these. However, in contrast to the concepts of ordinary logic, this system is extended by the concept of “simultaneous decidability” which is characteristic for quantum mechanics. (1932: 253)
 
@@ -28,7 +28,7 @@ Let’s examine this “logical calculus” of projections. Ordered by set-inclu
 
 $$\mathbf{M} \rightarrow \mathbf{M}^{\bot} = \{v\in \mathbf{H} \mid \forall u\in \mathbf{M}(\langle v,u\rangle = 0)\}.$$
 
-In view of the above-mentioned one-one correspondence between closed subspaces and projections, we may impose upon the set $L(\mathbf{H})$ the structure of a complete orthocomplemented lattice, defining $P\le Q$, where $\rran (P) \subseteq \rran (Q)$ and $P' = 1 - P$ (so that $\rran (P') = \rran (P)^{\bot})$. It is straightforward that $P\le Q$ just in case $PQ = QP = P$. More generally, if *PQ = QP*, then $PQ = P\wedge Q$, the meet of $P$ and $Q$ in $L(\mathbf{H})$; also in this case their join is given by $P\vee Q = P+Q - PQ$.
+In view of the above-mentioned one-one correspondence between closed subspaces and projections, we may impose upon the set $L(\mathbf{H})$ the structure of a complete orthocomplemented lattice, defining $P\le Q$, where $\textit{ran} (P) \subseteq \textit{ran} (Q)$ and $P' = 1 - P$ (so that $\textit{ran} (P') = \textit{ran} (P)^{\bot})$. It is straightforward that $P\le Q$ just in case $PQ = QP = P$. More generally, if *PQ = QP*, then $PQ = P\wedge Q$, the meet of $P$ and $Q$ in $L(\mathbf{H})$; also in this case their join is given by $P\vee Q = P+Q - PQ$.
 
 **1.1 Lemma**: Let $P$ and $Q$ be projection operators on the Hilbert space $\mathbf{H}$. The following are equivalent:
 
@@ -40,7 +40,7 @@ Adhering to the idea that commuting observables—in particular, projections—a
 
 ### 1.3 Probability Measures and Gleason’s Theorem
 
-The foregoing discussion motivates the following. Call projections $P$ and $Q$ *orthogonal*, and write $P\binbot Q$ iff $P \le Q'$. Note that $P\binbot Q$ iff $PQ = QP = 0$. If $P$ and $Q$ are orthogonal projections, then their join is simply their sum; traditionally, this is denoted $P\oplus Q$. We denote the identity mapping on $\mathbf{H}$ by $\mathbf{1}$.
+The foregoing discussion motivates the following. Call projections $P$ and $Q$ *orthogonal*, and write $P\mathbin{\bot} Q$ iff $P \le Q'$. Note that $P\mathbin{\bot} Q$ iff $PQ = QP = 0$. If $P$ and $Q$ are orthogonal projections, then their join is simply their sum; traditionally, this is denoted $P\oplus Q$. We denote the identity mapping on $\mathbf{H}$ by $\mathbf{1}$.
 
 **1.2 Definition**: A (countably additive) *probability measure* on $L(\mathbf{H})$ is a mapping $\mu : L \rightarrow$ [0,1] such that $\mu(\mathbf{1}) = 1$ and, for any sequence of pair-wise orthogonal projections $P_i, i = 1,2$,…
 
@@ -150,7 +150,7 @@ Let $S$ be a set, understood for the moment as the state-space of a physical sys
 
 Let $\mathbf{H}$ denote a complex Hilbert space and let $\mathcal{A}_{\mathbf{H}}$ denote the collection of (unordered) orthonormal bases of $\mathbf{H}$. Thus, the outcome-space $X$ of $\mathcal{A}_{\mathbf{H}}$ will be the unit sphere of $\mathbf{H}$. Note that if $u$ is any unit vector of $\mathbf{H}$ and $E \in \mathcal{A}_{\mathbf{H}}$ is any orthonormal basis, we have
 
-$$\sum_{x\in E} \lvert\langle u,x\rangle\rvert^2 = \llvert u\rrvert ^2 = 1$$
+$$\sum_{x\in E} \lvert\langle u,x\rangle\rvert^2 = {\lvert}{\lvert} u{\rvert}{\rvert} ^2 = 1$$
 
 Thus, each unit vector of $\mathbf{H}$ determines a probability weight on $\mathcal{A}_{\mathbf{H}}$. Quantum mechanics asks us to take this literally: any “maximal” discrete quantum-mechanical observable is modeled by an orthonormal basis, and any pure quantum mechanical state, by a unit vector in exactly this way. Conversely, every orthonormal basis and every unit vector are understood to correspond to such a measurement and such a state.
 
@@ -162,9 +162,9 @@ Associated with any probabilistic model $(\mathcal{A},\Delta)$ are several parti
 
 ### 4.1 Operational Logics
 
-If $\mathcal{A}$ is a test space, an $\mathcal{A}$*-event* is a set of $\mathcal{A}$-outcomes that is contained in some test. In other words, an $\mathcal{A}$-event is simply an event in the classical sense for any one of the tests belonging to $\mathcal{A}$. Now, if $A$ and $B$ are two $\mathcal{A}$-events, we say that $A$ and $B$ are *orthogonal*, and write $A\binbot B$, if they are disjoint and their union is again an event. We say that two orthogonal events are *complements* of one another if their union is a test. We say that events $A$ and $B$ are *perspective*, and write $A\sim B$, if they share any common complement. (Notice that any two tests $E$ and $F$ are perspective, since they are both complementary to the empty event.)
+If $\mathcal{A}$ is a test space, an $\mathcal{A}$*-event* is a set of $\mathcal{A}$-outcomes that is contained in some test. In other words, an $\mathcal{A}$-event is simply an event in the classical sense for any one of the tests belonging to $\mathcal{A}$. Now, if $A$ and $B$ are two $\mathcal{A}$-events, we say that $A$ and $B$ are *orthogonal*, and write $A\mathbin{\bot} B$, if they are disjoint and their union is again an event. We say that two orthogonal events are *complements* of one another if their union is a test. We say that events $A$ and $B$ are *perspective*, and write $A\sim B$, if they share any common complement. (Notice that any two tests $E$ and $F$ are perspective, since they are both complementary to the empty event.)
 
-**4.1 Definition**: A test space $\mathcal{A}$ is said to be *algebraic* if for all events $A, B, C$ of $\mathcal{A}$, $A\sim B \binbot C$ implies $A\binbot C$.
+**4.1 Definition**: A test space $\mathcal{A}$ is said to be *algebraic* if for all events $A, B, C$ of $\mathcal{A}$, $A\sim B \mathbin{\bot} C$ implies $A\mathbin{\bot} C$.
 
 While it is possible to construct perfectly plausible examples of test spaces that are not algebraic, many test spaces that one encounters in nature do enjoy this property. In particular, the Borel and quantum test spaces described in the preceding section are algebraic. The more important point is that, as an axiom, algebraicity is relatively benign, in the sense that many test spaces can be “completed” to become algebraic. In particular, if every outcome has probability greater than 1/2 in at least one state, then $\mathcal{A}$ is contained in an algebraic test space $\mathcal{B}$ having the same outcomes and the same states as $\mathcal{A}$ (see Gudder [1989] for details).
 
@@ -172,7 +172,7 @@ It can be shown[^note-11] that test space $\mathcal{A}$ is algebraic if and only
 
 For all events $A, B$ of $\mathcal{A}$, if $A\sim B$, then any complement of $B$ is a complement of $A$.
 
-From this, it is not hard to see that, for an algebraic test space $\mathcal{A}$, the relation $\sim $ of perspectivity is then an equivalence relation on the set of $\mathcal{A}$-events. More than this, if $\mathcal{A}$ is algebraic, then $\sim $ is a *congruence* for the partial binary operation of forming unions of orthogonal events: in other words, for all $\mathcal{A}$-events $A, B$, and $C, A\sim B$ and $B\binbot C$ imply that $A\binbot C$ and $A\cup C \sim B\cup C$.
+From this, it is not hard to see that, for an algebraic test space $\mathcal{A}$, the relation $\sim $ of perspectivity is then an equivalence relation on the set of $\mathcal{A}$-events. More than this, if $\mathcal{A}$ is algebraic, then $\sim $ is a *congruence* for the partial binary operation of forming unions of orthogonal events: in other words, for all $\mathcal{A}$-events $A, B$, and $C, A\sim B$ and $B\mathbin{\bot} C$ imply that $A\mathbin{\bot} C$ and $A\cup C \sim B\cup C$.
 
 Let $\Pi(\mathcal{A})$ be the set of equivalence classes of $\mathcal{A}$-events under perspectivity, and denote the equivalence class of an event $A$ by $p(A)$; we then have a natural partial binary operation on $\Pi(\mathcal{A})$ defined by $p(A)\oplus p(B) = p(A\cup B)$ for orthogonal events $A$ and $B$. Setting 0 :$= p(\varnothing)$ and 1 :$= p(E), E$ any member of $\mathcal{A}$, we obtain a partial-algebraic structure $(\Pi(\mathcal{A}),\oplus ,0,1)$, called the *logic* of $\mathcal{A}$. This satisfies the following conditions:
 
@@ -191,7 +191,7 @@ Thus, the logic of an algebraic test space is an orthoalgebra. One can show that
 
 ### 4.2 Orthocoherence
 
-Any orthoalgebra $\mathbf{L}$ is partially ordered by the relation $a\le b$ iff $b = a\oplus c$ for some $c\binbot a$. Relative to this ordering, the mapping $a\rightarrow a'$ is an orthocomplementation and $a\binbot b$ iff $a\le b'$. It can be shown that $a\oplus b$ is always a minimal upper bound for $a$ and $b$, but it is generally not the *least* upper bound. Indeed, we have the following (Foulis, Greechie and Ruttimann [1992], Theorem 2.12):
+Any orthoalgebra $\mathbf{L}$ is partially ordered by the relation $a\le b$ iff $b = a\oplus c$ for some $c\mathbin{\bot} a$. Relative to this ordering, the mapping $a\rightarrow a'$ is an orthocomplementation and $a\mathbin{\bot} b$ iff $a\le b'$. It can be shown that $a\oplus b$ is always a minimal upper bound for $a$ and $b$, but it is generally not the *least* upper bound. Indeed, we have the following (Foulis, Greechie and Ruttimann [1992], Theorem 2.12):
 
 **4.3 Lemma**: For an orthoalgebra $(\mathbf{L},\oplus ,0,1)$, the following are equivalent:
 
@@ -293,7 +293,7 @@ $$\mathcal{A}_5 = \{\{a,x,b\}, \{b,y,c\}, \{c,z,d\}, \{d,w,e\}, \{e,v,a\}\}$$
 
 consisting of five three-outcome tests pasted together in a loop. This test space is by no means pathological; it is both ortho-coherent and algebraic, and its logic is an orthomodular lattice. Moreover, it admits a separating set of dispersion-free states and hence, a classical interpretation. It can also be embedded in the test space $\mathcal{A}_{\mathbf{H}}$ of any 3-dimensional Hilbert space $\mathbf{H}$. Now consider how we might model a compound system consisting of two separated sub-systems each modeled by $\mathcal{A}_5$. We would need to construct a test space $\mathcal{B}$ and a mapping $\otimes : X \times X \rightarrow Y = \cup \mathcal{B}$ satisfying, minimally, the following;
 
-1. For all outcomes $x, y, z \in X$, if $x\binbot y$, then $x\otimes z \binbot y\otimes z$ and $z\otimes x \binbot z\otimes y$,
+1. For all outcomes $x, y, z \in X$, if $x\mathbin{\bot} y$, then $x\otimes z \mathbin{\bot} y\otimes z$ and $z\otimes x \mathbin{\bot} z\otimes y$,
 2. For each pair of states $\alpha , \beta \in \Omega(\mathcal{A}_5)$, there exists at least one state *ω* on $\mathcal{B}$ such that $\omega(x\otimes y) = \alpha(x)\beta(y)$, for all outcomes $x, y \in X$.
 
 Foulis and Randall show that no such embedding exists for which $\mathcal{B}$ is orthocoherent. Indeed, suppose we have a test space $\mathcal{B}$ and an embedding satisfying conditions (a) and (b). Consider the set of outcomes
@@ -400,9 +400,9 @@ A remarkable recent result of J. van de Wetering ([2019]) shows that any finite-
 
 [^note-10]: It is worth remarking that all approaches to a generalized probability theory contain some mechanism for identifying outcomes of distinct measurements or values of distinct observables, though this mechanism varies from author to author . The most common approaches are to identify outcomes that are equi-probable in every state (as in the work of Mackey), or to identify outcomes that are certain (i.e., have probability 1) in exactly the same states (as in the work of Piron). Both of these prescriptions become problematic in the context of sequential measurements—see, e.g., Cooke and Hilgevoord 1981. The Foulis-Randall theory has the advantage of remaining neutral as to the precise mechanism whereby outcomes are identified.
 
-[^note-11]: It is easy to see that this condition, which is sometimes used as the definition of algebraicity, implies algebraicity as we have defined it. For the converse, we argue as follows. Let $A, B, C$ be events of an algebraic test space $\mathcal{A}$, with $A \sim B$ and $C$ complementary to $B$. Then, because $\mathcal{A}$ is algebraic, $A\binbot C$, and so $A\cup C$ is an event. To show that $C$ is complementary to $A$, we need to show that $A\cup C$ is a test. To do this, let $D$ be complementary to $A\cup C$. Then $C\cup D$ is complementary to $A$, and, since $A \sim B$ , we have $(C\cup D)\binbot B$. But then $B\cup C\cup D$ is an event, containing the test $B\cup C$.
+[^note-11]: It is easy to see that this condition, which is sometimes used as the definition of algebraicity, implies algebraicity as we have defined it. For the converse, we argue as follows. Let $A, B, C$ be events of an algebraic test space $\mathcal{A}$, with $A \sim B$ and $C$ complementary to $B$. Then, because $\mathcal{A}$ is algebraic, $A\mathbin{\bot} C$, and so $A\cup C$ is an event. To show that $C$ is complementary to $A$, we need to show that $A\cup C$ is a test. To do this, let $D$ be complementary to $A\cup C$. Then $C\cup D$ is complementary to $A$, and, since $A \sim B$ , we have $(C\cup D)\mathbin{\bot} B$. But then $B\cup C\cup D$ is an event, containing the test $B\cup C$.
 
-In an algebraic test space, tests are maximal events; that is, a test has no non-empty complement. If $E$ and $F$ are tests and $E\subseteq F$, then we have $F \sim E$ (since the empty set is a common complement of $F$ and $E$); since $E\binbot(F / E)$, we have $F\binbot(F / E)$ as well, and so $(F / E)$ is empty, and $F = E$.
+In an algebraic test space, tests are maximal events; that is, a test has no non-empty complement. If $E$ and $F$ are tests and $E\subseteq F$, then we have $F \sim E$ (since the empty set is a common complement of $F$ and $E$); since $E\mathbin{\bot}(F / E)$, we have $F\mathbin{\bot}(F / E)$ as well, and so $(F / E)$ is empty, and $F = E$.
 
 It follows that $D$ is empty, whence $A\cup C$ is a test.
 

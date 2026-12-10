@@ -180,13 +180,13 @@ The negation-related and the indifference-related “good” respectively “bad
 
 A proposal for defining preferences in terms of the monadic predicates for “good” and “bad” was put forward by van Benthem (1982, p. 195). It assumes that goodness and badness are defined in relation to an alternative set, so that for instance $G_{\{x,y\}}x$ means that $x$ is good among the alternatives in $\{x,y\}$ and $B_{\{x,z,w\}}x$ that $x$ is bad among the alternatives in $\{x,z,w\}$. This gives rise to the following definitions:
 
-$x \succ y$ if and only if $G_{\{x,y\}}x \amp \neg G_{\{x,y\}}y$  (goodness-based preference)
+$x \succ y$ if and only if $G_{\{x,y\}}x \mathbin{\&} \neg G_{\{x,y\}}y$  (goodness-based preference)
 
-$x \succ y$ if and only if $B_{\{x,y\}}y \amp \neg B_{\{x,y\}}x$  (badness-based preference)
+$x \succ y$ if and only if $B_{\{x,y\}}y \mathbin{\&} \neg B_{\{x,y\}}x$  (badness-based preference)
 
 However, these two definitions are not equivalent, and neither of them is plausible in all cases. For instance, let $x$ be good and not bad in the context $\{x,y\}$, and let $y$ be neither good nor bad in the same context. Then $x \succ y$ holds according to first definition but $\neg(x \succ y)$ according to the second. To avoid such problems, Hansson and Liu (2014) proposed the following definition:
 
-$x \succ y$ if and only if either $G_{\{x,y\}}x \amp \neg G_{\{x,y\}}y$ or $B_{\{x,y\}}y \amp \neg B_{\{x,y\}}x$ (bivalently based preference)
+$x \succ y$ if and only if either $G_{\{x,y\}}x \mathbin{\&} \neg G_{\{x,y\}}y$ or $B_{\{x,y\}}y \mathbin{\&} \neg B_{\{x,y\}}x$ (bivalently based preference)
 
 ## 3. Numerical Representation of Preference
 

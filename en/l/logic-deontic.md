@@ -54,11 +54,11 @@ Alethic modal logic is the logic of necessary truth and related notions. Conside
 
 Although all of the above operators are generally deemed definable in terms of any one of the first four, the necessity operator, usually symbolized as a box, $\Box$, is typically taken as primitive and the rest defined accordingly. Where “$\neg$”, “&” , and “$\vee$” denote classical negation, conjunction, and disjunction, the definitions are as follows:
 
-> * It is possible that $p$ $(\Diamond p)$ $ \eqdf \neg \Box \neg p$
-> * It is impossible that $p$ $ \eqdf \Box \neg p$
-> * It is non-necessary that $p$ $ \eqdf \neg \Box p$
-> * It is contingent that $p$ $ \eqdf \neg \Box p \amp \neg \Box \neg p$
-> * It is non-contingent that $p$ $ \eqdf \Box p \vee \Box \neg p$
+> * It is possible that $p$ $(\Diamond p)$ $ \stackrel{\tiny\textit{def}}{=} \neg \Box \neg p$
+> * It is impossible that $p$ $ \stackrel{\tiny\textit{def}}{=} \Box \neg p$
+> * It is non-necessary that $p$ $ \stackrel{\tiny\textit{def}}{=} \neg \Box p$
+> * It is contingent that $p$ $ \stackrel{\tiny\textit{def}}{=} \neg \Box p \mathbin{\&} \neg \Box \neg p$
+> * It is non-contingent that $p$ $ \stackrel{\tiny\textit{def}}{=} \Box p \vee \Box \neg p$
 
 It was also routinely assumed that the following threefold partition of propositions holds:
 
@@ -88,18 +88,18 @@ We now turn to some of the analogies involved in what is a corresponding bit of 
 
 Expressed as sentential operators, the six normative statuses of what we will call “the Traditional Scheme” are:
 
-> * it is obligatory that $(\OB)$
-> * it is permissible that $(\PE)$
-> * it is impermissible that $(\IM)$
-> * it is omissible that $(\OM)$
-> * it is optional that $(\OP)$
-> * it is non-optional that $(\NO)$.[^note-10]
+> * it is obligatory that $(\mathord{\textbf{O}\mathrm{B}})$
+> * it is permissible that $(\mathord{\textbf{P}\mathrm{E}})$
+> * it is impermissible that $(\mathord{\textbf{I}\mathrm{M}})$
+> * it is omissible that $(\mathord{\textbf{O}\mathrm{M}})$
+> * it is optional that $(\mathord{\textbf{O}\mathrm{P}})$
+> * it is non-optional that $(\mathord{\textbf{N}\mathrm{O}})$.[^note-10]
 
-The first three are the most often cited, the fourth is often not labeled, and the fifth has regularly been mislabeled as “it is a matter of *indifference* that”, and so likewise for the sixth. Typically, one of the first two is taken as primitive, and the others defined in terms of it, but any of the first four can play the same defining role. The most prevalent approach is to take $\OB$ as primitive, and define the rest as follows:[^note-11]
+The first three are the most often cited, the fourth is often not labeled, and the fifth has regularly been mislabeled as “it is a matter of *indifference* that”, and so likewise for the sixth. Typically, one of the first two is taken as primitive, and the others defined in terms of it, but any of the first four can play the same defining role. The most prevalent approach is to take $\mathord{\textbf{O}\mathrm{B}}$ as primitive, and define the rest as follows:[^note-11]
 
-$$ \begin{align} \PE p & \eqdf \neg \OB \neg p\\ \IM p & \eqdf \OB \neg p \\ \OM p & \eqdf \neg \OB p \\ \OP p & \eqdf (\neg \OB p \amp \neg \OB \neg p).\\ \NO p & \eqdf (\OB p \vee \OB \neg p).\\ \end{align} $$
+$$ \begin{align} \mathord{\textbf{P}\mathrm{E}} p & \stackrel{\tiny\textit{def}}{=} \neg \mathord{\textbf{O}\mathrm{B}} \neg p\\ \mathord{\textbf{I}\mathrm{M}} p & \stackrel{\tiny\textit{def}}{=} \mathord{\textbf{O}\mathrm{B}} \neg p \\ \mathord{\textbf{O}\mathrm{M}} p & \stackrel{\tiny\textit{def}}{=} \neg \mathord{\textbf{O}\mathrm{B}} p \\ \mathord{\textbf{O}\mathrm{P}} p & \stackrel{\tiny\textit{def}}{=} (\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{O}\mathrm{B}} \neg p).\\ \mathord{\textbf{N}\mathrm{O}} p & \stackrel{\tiny\textit{def}}{=} (\mathord{\textbf{O}\mathrm{B}} p \vee \mathord{\textbf{O}\mathrm{B}} \neg p).\\ \end{align} $$
 
-These definitions imply that something is permissible iff (if and only if) its negation is not obligatory, impermissible iff its negation is obligatory, omissible iff it is not obligatory, optional iff neither it nor its negation is obligatory, and non-optional iff it is either obligatory or impermissible. Call this “The Traditional *Definitional* Scheme (TDS)”. It, or minor variants, are found as far back as Ockham in European thought, and quite explicitly in Leibniz in the modern period.[^note-12] If one began with $\OB$ alone and considered the formulas on the right above, one could easily be led to consider them as at least candidate defining conditions for those on the left. Although not uncontestable, they are natural, and this scheme has been very widely employed. Now if the reader looks back at our use of the necessity operator in defining the remaining five alethic modal operators, it will be clear that these are perfectly analogous to the five deontic definitions above. From the formal standpoint, the one is merely a syntactic variant of the other: just replace $\OB$ with $\Box$, $\PE$ with $\Diamond$, etc.
+These definitions imply that something is permissible iff (if and only if) its negation is not obligatory, impermissible iff its negation is obligatory, omissible iff it is not obligatory, optional iff neither it nor its negation is obligatory, and non-optional iff it is either obligatory or impermissible. Call this “The Traditional *Definitional* Scheme (TDS)”. It, or minor variants, are found as far back as Ockham in European thought, and quite explicitly in Leibniz in the modern period.[^note-12] If one began with $\mathord{\textbf{O}\mathrm{B}}$ alone and considered the formulas on the right above, one could easily be led to consider them as at least candidate defining conditions for those on the left. Although not uncontestable, they are natural, and this scheme has been very widely employed. Now if the reader looks back at our use of the necessity operator in defining the remaining five alethic modal operators, it will be clear that these are perfectly analogous to the five deontic definitions above. From the formal standpoint, the one is merely a syntactic variant of the other: just replace $\mathord{\textbf{O}\mathrm{B}}$ with $\Box$, $\mathord{\textbf{P}\mathrm{E}}$ with $\Diamond$, etc.
 
 In addition to the TDS, it was traditionally assumed that the following, call it “The Traditional Threefold Classification (TTC)” holds:
 
@@ -117,8 +117,8 @@ Furthermore, as indicated earlier, an analog to the modal square, “The Deontic
 
 Given these analogies, it is unsurprising that our primitive operator, read here as “it is obligatory that”, is often referred to as “deontic *necessity*”. However, there are also obvious disanalogies with alethic necessity. Before, we cited two principles for alethic necessity whose deontic analogs are clearly false:
 
-> * If $\OB p$ then $p$ (if it is obligatory that $p$, then $p$ is true).
-> * If $p$, then $\PE p$ (if $p$ is true, then it is permissible).
+> * If $\mathord{\textbf{O}\mathrm{B}} p$ then $p$ (if it is obligatory that $p$, then $p$ is true).
+> * If $p$, then $\mathord{\textbf{P}\mathrm{E}} p$ (if $p$ is true, then it is permissible).
 
 Obligations can be violated, and impermissible things do happen.[^note-15] However, as researchers turned to generalizations of alethic modal logic, they began to consider wider classes of modal logics, including ones where the necessity operator was *not* truth-implicating. This too encouraged seeing deontic logic as falling within modal logic so-generalized. In fact, recognizing possibilities like this helped to fuel the generalizations of what began with a focus on alethic modal logic to *normal modal logics* (Lemmon & Scott 1977)[^lemmon-1977].
 
@@ -128,60 +128,60 @@ We will revisit the Traditional Scheme in a more precise and unifying way in the
 
 ### 2.1 SDL Syntax
 
-*Standard Deontic Logic* (SDL) is the most cited and studied system of deontic logic, and one of the first deontic logics axiomatically specified. SDL includes classical propositional logic, and is essentially a distinguished member of the most studied class of propositional modal logics: “normal modal logics”. SDL is a “monadic” deontic logic, since its primitive deontic operator is a one-place operator (like $\neg$, and unlike &): it applies to a *single* sentence to yield a compound sentence.[^note-16] This operator, $\OB$, is often taken as primitive within SDL and as explained in Section 1.2, other operators can be defined from it following the Traditional Definitional Scheme.
+*Standard Deontic Logic* (SDL) is the most cited and studied system of deontic logic, and one of the first deontic logics axiomatically specified. SDL includes classical propositional logic, and is essentially a distinguished member of the most studied class of propositional modal logics: “normal modal logics”. SDL is a “monadic” deontic logic, since its primitive deontic operator is a one-place operator (like $\neg$, and unlike &): it applies to a *single* sentence to yield a compound sentence.[^note-16] This operator, $\mathord{\textbf{O}\mathrm{B}}$, is often taken as primitive within SDL and as explained in Section 1.2, other operators can be defined from it following the Traditional Definitional Scheme.
 
-Assume again that we have a language of classical propositional logic (PC) with an infinite set of propositional variables, the truth functional operators $\neg$ and $\rightarrow$ (and perhaps any of &, $\vee$ and $\leftrightarrow$ as well), and the operator, $\OB$. SDL is then often axiomatized as follows:[^note-17]
+Assume again that we have a language of classical propositional logic (PC) with an infinite set of propositional variables, the truth functional operators $\neg$ and $\rightarrow$ (and perhaps any of &, $\vee$ and $\leftrightarrow$ as well), and the operator, $\mathord{\textbf{O}\mathrm{B}}$. SDL is then often axiomatized as follows:[^note-17]
 
 | SDL: | All tautologous formulas of the language | (TAUT) |
 | ---- | ---------------------------------------- | ------ |
-| | $\OB (p \rightarrow q) \rightarrow(\OB p \rightarrow \OB q)$ | ($\OB$-K) |
-| | $\OB p \rightarrow \neg \OB \neg p$ | (NC) |
+| | $\mathord{\textbf{O}\mathrm{B}} (p \rightarrow q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} q)$ | ($\mathord{\textbf{O}\mathrm{B}}$-K) |
+| | $\mathord{\textbf{O}\mathrm{B}} p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p$ | (NC) |
 | | If $\vdash p$ and $\vdash p \rightarrow q$ then $\vdash q$ | (MP) |
-| | If $\vdash p$ then $\vdash \OB p$ | ($\OB$-NEC) |
+| | If $\vdash p$ then $\vdash \mathord{\textbf{O}\mathrm{B}} p$ | ($\mathord{\textbf{O}\mathrm{B}}$-NEC) |
 
-TAUT combined with modus ponens (MP) gives us the full inferential power of PC. $\OB$-K, which is the K-axiom common to all normal modal logics, tells us that if a material conditional is obligatory, and its antecedent is too, then so is its consequent.[^note-18] NC tells us that $p$ is obligatory only if its negation isn’t. The rule $\OB$-NEC tells us that if anything is a theorem, then the claim that that thing is obligatory is also a theorem. Note that this guarantees that something is always obligatory (even if only logical truths).[^note-19]
+TAUT combined with modus ponens (MP) gives us the full inferential power of PC. $\mathord{\textbf{O}\mathrm{B}}$-K, which is the K-axiom common to all normal modal logics, tells us that if a material conditional is obligatory, and its antecedent is too, then so is its consequent.[^note-18] NC tells us that $p$ is obligatory only if its negation isn’t. The rule $\mathord{\textbf{O}\mathrm{B}}$-NEC tells us that if anything is a theorem, then the claim that that thing is obligatory is also a theorem. Note that this guarantees that something is always obligatory (even if only logical truths).[^note-19]
 
-Each of the distinctively deontic principles, $\OB$-K, NC, and $\OB$-NEC are contestable, and we will consider criticisms of them in Section 6. However, to avoid immediate confusion for those new to deontic logic, it is perhaps worth noting that $\OB$-NEC is generally deemed a convenience that, among other things, assures that SDL is in fact one of the well-studied normal modal logics.[^note-20] Few have spilled blood to defend its cogency substantively, and often these practical compromises are wise, especially in early stages of research.
+Each of the distinctively deontic principles, $\mathord{\textbf{O}\mathrm{B}}$-K, NC, and $\mathord{\textbf{O}\mathrm{B}}$-NEC are contestable, and we will consider criticisms of them in Section 6. However, to avoid immediate confusion for those new to deontic logic, it is perhaps worth noting that $\mathord{\textbf{O}\mathrm{B}}$-NEC is generally deemed a convenience that, among other things, assures that SDL is in fact one of the well-studied normal modal logics.[^note-20] Few have spilled blood to defend its cogency substantively, and often these practical compromises are wise, especially in early stages of research.
 
 SDL can be seen as a normalized version of von Wright’s original proposal in von Wright 1951a, though there are some significant differences in terms of the formal language, validities, and its interpretation. A quick comparison of both systems can be found in the supplement B on von Wright’s 1951a System and SDL.
 
 Below we list some theorems and two important derived rules of SDL.[^note-21]
 
-| $\neg \OB \bot$ | ($\OB$-OD) |
+| $\neg \mathord{\textbf{O}\mathrm{B}} \bot$ | ($\mathord{\textbf{O}\mathrm{B}}$-OD) |
 | --------------- | ---------- |
-| $\OB (p \amp q) \rightarrow(\OB p \amp \OB q)$ | ($\OB$-M) |
-| $\OB p \vee \OP p \vee \IM p$ | ($\OB$-Exhaustion) |
-| $\OB \top$ | ($\OB$-N) |
-| If $\vdash p \rightarrow q$ then $\vdash \OB p\rightarrow \OB q$ | ($\OB$-RM) |
-| If $\vdash p \leftrightarrow q$ then $\vdash \OB p\leftrightarrow \OB q$ | ($\OB$-RE) |
+| $\mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q)$ | ($\mathord{\textbf{O}\mathrm{B}}$-M) |
+| $\mathord{\textbf{O}\mathrm{B}} p \vee \mathord{\textbf{O}\mathrm{P}} p \vee \mathord{\textbf{I}\mathrm{M}} p$ | ($\mathord{\textbf{O}\mathrm{B}}$-Exhaustion) |
+| $\mathord{\textbf{O}\mathrm{B}} \top$ | ($\mathord{\textbf{O}\mathrm{B}}$-N) |
+| If $\vdash p \rightarrow q$ then $\vdash \mathord{\textbf{O}\mathrm{B}} p\rightarrow \mathord{\textbf{O}\mathrm{B}} q$ | ($\mathord{\textbf{O}\mathrm{B}}$-RM) |
+| If $\vdash p \leftrightarrow q$ then $\vdash \mathord{\textbf{O}\mathrm{B}} p\leftrightarrow \mathord{\textbf{O}\mathrm{B}} q$ | ($\mathord{\textbf{O}\mathrm{B}}$-RE) |
 
-We will be discussing virtually all of these subsequently. For now, let’s indicate a few derivations. We show that $\OB$-RM is a derived rule of SDL, and note three corollaries.[^note-22]
+We will be discussing virtually all of these subsequently. For now, let’s indicate a few derivations. We show that $\mathord{\textbf{O}\mathrm{B}}$-RM is a derived rule of SDL, and note three corollaries.[^note-22]
 
-* **Show:** If $\vdash p \rightarrow q$, then $\vdash \OB p \rightarrow \OB q$. ($\OB$-RM)
-* **Proof:** Suppose $\vdash p \rightarrow q$. Then by OB-NEC, $\vdash \OB (p \rightarrow q)$, and then by $\OB$-K, $\vdash \OB p \rightarrow \OB q$.
-* **Corollary 1:** $\vdash \OB p \rightarrow \OB (p \vee q)$. (Weakening)
-* **Corollary 2:** If $\vdash p \leftrightarrow q$ then $\vdash \OB p \leftrightarrow \OB q$ ($\OB$-RE)
-* **Corollary 3:** $\vdash \OB (p \amp q) \rightarrow(\OB p \amp \OB q)$. ($\OB$-M)
+* **Show:** If $\vdash p \rightarrow q$, then $\vdash \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} q$. ($\mathord{\textbf{O}\mathrm{B}}$-RM)
+* **Proof:** Suppose $\vdash p \rightarrow q$. Then by OB-NEC, $\vdash \mathord{\textbf{O}\mathrm{B}} (p \rightarrow q)$, and then by $\mathord{\textbf{O}\mathrm{B}}$-K, $\vdash \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} q$.
+* **Corollary 1:** $\vdash \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} (p \vee q)$. (Weakening)
+* **Corollary 2:** If $\vdash p \leftrightarrow q$ then $\vdash \mathord{\textbf{O}\mathrm{B}} p \leftrightarrow \mathord{\textbf{O}\mathrm{B}} q$ ($\mathord{\textbf{O}\mathrm{B}}$-RE)
+* **Corollary 3:** $\vdash \mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q)$. ($\mathord{\textbf{O}\mathrm{B}}$-M)
 
 An alternative formulation of SDL can be found in supplement C on Alternative Axiomatization of SDL.
 
 SDL can be strengthened by adding additional axioms; in particular, we might consider adding axioms with nested deontic operators. For example, suppose we added the following formula as an axiom to SDL:
 
-$$ \tag{\(\OB\)-U} \OB (\OB p \rightarrow p) $$
+$$ \tag{\(\mathord{\textbf{O}\mathrm{B}}\)-U} \mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p) $$
 
-Call the resulting system “SDL+” for easy reference in this entry. This says (roughly) that it is required that obligations be fulfilled. This is not a theorem of SDL (as we will see in Section 2.3), so SDL+ is a genuine strengthening of SDL. Furthermore, it makes a logically *contingent* proposition (i.e., that $\OB p \rightarrow p)$ obligatory *as a matter of deontic logic*. SDL does not have this feature. With this addition to SDL, it is easy to prove $\OB \OB p \rightarrow \OB p$, a formula involving an iterated occurrence of our main operator.[^note-23] This formula asserts that if it is obligatory that $p$ be obligatory, then $p$ *is* obligatory. (Cf. “the only things that are required to be obligatory are those that actually are”).[^note-24] It should be noted that these are often given an impersonal *ought* reading, so that $\OB$-U would be read as “It ought to be the case that if it ought to be the case that $p$ then it is)”.[^note-25]
+Call the resulting system “SDL+” for easy reference in this entry. This says (roughly) that it is required that obligations be fulfilled. This is not a theorem of SDL (as we will see in Section 2.3), so SDL+ is a genuine strengthening of SDL. Furthermore, it makes a logically *contingent* proposition (i.e., that $\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ obligatory *as a matter of deontic logic*. SDL does not have this feature. With this addition to SDL, it is easy to prove $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$, a formula involving an iterated occurrence of our main operator.[^note-23] This formula asserts that if it is obligatory that $p$ be obligatory, then $p$ *is* obligatory. (Cf. “the only things that are required to be obligatory are those that actually are”).[^note-24] It should be noted that these are often given an impersonal *ought* reading, so that $\mathord{\textbf{O}\mathrm{B}}$-U would be read as “It ought to be the case that if it ought to be the case that $p$ then it is)”.[^note-25]
 
 ### 2.2 The Traditional Scheme Revisited
 
-In identifying the Traditional Definitional Scheme (TDS) in Section 1.2, we noted that it was widely recognized that we could have taken another notion than *obligation* from our first four primary normative statuses and defined the rest in terms of that one. So, it is expected that we should be able to generate the corresponding equivalences derivatively from the scheme we did settle on, where $\OB$ is taken as primitive. For example, it is obviously desirable to have $\OB p \leftrightarrow \neg \PE \neg p$ as part of the Traditional Scheme, as this expresses the equivalence between what would have been definiens and definiendum had “$\PE$” been taken as primitive. However, this equivalence is not thus far derivable. For $\OB p \leftrightarrow \neg \PE \neg p$ is definitionally equivalent to $\OB p \leftrightarrow \neg \neg \OB \neg \neg p$, that is, $\OB p \leftrightarrow \OB \neg \neg p$, but the latter formula is not a tautology, so we cannot in turn derive $\OB p \leftrightarrow \neg \PE \neg p$. So more is presupposed in the Traditional Scheme than what has been noted above. A natural thought is a rule of inference needs to be added, one allowing for the replacement of provably equivalent formulas in the context of “$\OB$”, namely $\OB$-RE in Corollary 2 above. Let’s take this to be tacitly part of the Traditional Scheme.
+In identifying the Traditional Definitional Scheme (TDS) in Section 1.2, we noted that it was widely recognized that we could have taken another notion than *obligation* from our first four primary normative statuses and defined the rest in terms of that one. So, it is expected that we should be able to generate the corresponding equivalences derivatively from the scheme we did settle on, where $\mathord{\textbf{O}\mathrm{B}}$ is taken as primitive. For example, it is obviously desirable to have $\mathord{\textbf{O}\mathrm{B}} p \leftrightarrow \neg \mathord{\textbf{P}\mathrm{E}} \neg p$ as part of the Traditional Scheme, as this expresses the equivalence between what would have been definiens and definiendum had “$\mathord{\textbf{P}\mathrm{E}}$” been taken as primitive. However, this equivalence is not thus far derivable. For $\mathord{\textbf{O}\mathrm{B}} p \leftrightarrow \neg \mathord{\textbf{P}\mathrm{E}} \neg p$ is definitionally equivalent to $\mathord{\textbf{O}\mathrm{B}} p \leftrightarrow \neg \neg \mathord{\textbf{O}\mathrm{B}} \neg \neg p$, that is, $\mathord{\textbf{O}\mathrm{B}} p \leftrightarrow \mathord{\textbf{O}\mathrm{B}} \neg \neg p$, but the latter formula is not a tautology, so we cannot in turn derive $\mathord{\textbf{O}\mathrm{B}} p \leftrightarrow \neg \mathord{\textbf{P}\mathrm{E}} \neg p$. So more is presupposed in the Traditional Scheme than what has been noted above. A natural thought is a rule of inference needs to be added, one allowing for the replacement of provably equivalent formulas in the context of “$\mathord{\textbf{O}\mathrm{B}}$”, namely $\mathord{\textbf{O}\mathrm{B}}$-RE in Corollary 2 above. Let’s take this to be tacitly part of the Traditional Scheme.
 
-Suppose now that we have the same language as that of SDL, along with the rule RE governing $\OB$. We saw in Section 1.2 that in addition to TDS, the Traditional Threefold Classification (TTC) and/or the Deontic Square (DS) of Opposition were often explicitly endorsed in pre-symbolic investigations of deontic logic.[^note-26]
+Suppose now that we have the same language as that of SDL, along with the rule RE governing $\mathord{\textbf{O}\mathrm{B}}$. We saw in Section 1.2 that in addition to TDS, the Traditional Threefold Classification (TTC) and/or the Deontic Square (DS) of Opposition were often explicitly endorsed in pre-symbolic investigations of deontic logic.[^note-26]
 
 Given TDS and RE, it turns out that DS and TTC are each *tautologically equivalent* to the principle that obligations cannot conflict (and thus to one another):[^note-27]
 
-$$\tag*{NC:} \neg(\OB p \amp \OB \neg p). $$
+$$\tag*{NC:} \neg(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p). $$
 
-So the Traditional Scheme rests squarely on the soundness of NC, along with $\OB$-RE and the TDS. In fact, the Traditional Scheme can be seen as a widely endorsed, informal counterpart of a deontic logic composed of just PC, $\OB$-RE and NC, a (proper) fragment of SDL.[^note-28]
+So the Traditional Scheme rests squarely on the soundness of NC, along with $\mathord{\textbf{O}\mathrm{B}}$-RE and the TDS. In fact, the Traditional Scheme can be seen as a widely endorsed, informal counterpart of a deontic logic composed of just PC, $\mathord{\textbf{O}\mathrm{B}}$-RE and NC, a (proper) fragment of SDL.[^note-28]
 
 ### 2.3 SDL Semantics
 
@@ -209,17 +209,17 @@ The fundamental idea here is that the normative status of a proposition from the
 
 Thus, $p$ is *obligatory* iff it holds in all the $i$-acceptable worlds, *permissible* iff it holds in some such world, *impermissible* iff it holds in no such world, *omissible* iff its negation holds in some such world, *optional* iff $p$ holds in some such world, and so does $\neg p$, *and non-optional* when $p$ either holds at all such worlds or at none*.* If a formula is true at every world in any such model of serially-related worlds, then the formula is *valid*.[^note-32]
 
-To illustrate the workings of this framework, consider NC, $\OB p \rightarrow \neg \OB \neg p$. This is valid in this framework because of seriality. For suppose that $\OB p$ holds at any world $i$ in any model. Then each $i$-acceptable world is one where $p$ holds, and by the seriality of the acceptability relation, there must be at least one such world. Call it $j$. Now we can see that $\neg \OB \neg p$ must hold at $i$ as well, for otherwise, $\OB \neg p$ would hold at $i$, in which case, $\neg p$ would have to hold at all the $i$-acceptable worlds, including $j$. But then p as well as $\neg p$ would hold at $j$ itself, which is impossible (by the semantics for “$\neg$”). The other axioms and rules of SDL can be similarly shown to be valid, as can all the principles listed above as derivable in SDL.
+To illustrate the workings of this framework, consider NC, $\mathord{\textbf{O}\mathrm{B}} p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p$. This is valid in this framework because of seriality. For suppose that $\mathord{\textbf{O}\mathrm{B}} p$ holds at any world $i$ in any model. Then each $i$-acceptable world is one where $p$ holds, and by the seriality of the acceptability relation, there must be at least one such world. Call it $j$. Now we can see that $\neg \mathord{\textbf{O}\mathrm{B}} \neg p$ must hold at $i$ as well, for otherwise, $\mathord{\textbf{O}\mathrm{B}} \neg p$ would hold at $i$, in which case, $\neg p$ would have to hold at all the $i$-acceptable worlds, including $j$. But then p as well as $\neg p$ would hold at $j$ itself, which is impossible (by the semantics for “$\neg$”). The other axioms and rules of SDL can be similarly shown to be valid, as can all the principles listed above as derivable in SDL.
 
-In contrast, $\OB$-U, the axiom $\OB (\OB p \rightarrow p)$ that we added to SDL to get SDL+, is not valid in the class of serial models. In order to validate $\OB$-U, we need the further requirement of “secondary reflexivity”: that any $i$-acceptable world, $j$, must be in turn *acceptable to itself*. We can illustrate such an $i$ and $j$ as follows:
+In contrast, $\mathord{\textbf{O}\mathrm{B}}$-U, the axiom $\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ that we added to SDL to get SDL+, is not valid in the class of serial models. In order to validate $\mathord{\textbf{O}\mathrm{B}}$-U, we need the further requirement of “secondary reflexivity”: that any $i$-acceptable world, $j$, must be in turn *acceptable to itself*. We can illustrate such an $i$ and $j$ as follows:
 
 ![two dots labelled i and j; an arrowed line points from i to j; another arrowed line points from j back to j](../assets/logic-deontic/fig-graph-a.svg)
 
 *Fig. 8*
 
-Here we imagine that the arrows indicate relative acceptability, thus here, $j$ (and only $j)$ is acceptable to $i$, and $j$ (and only $j)$ is acceptable to $j$. If all worlds that are acceptable to any given world have this property of self-acceptability, then our axiom is valid. For assume that this property holds throughout our models, and for reductio, suppose that for some arbitrary world $i, \OB (\OB p \rightarrow p)$ is false at $i$. Then not all $i$-acceptable worlds are worlds where $\OB p \rightarrow p$ is true. So, there must be an $i$-acceptable world, say $j$, where $\OB p$ is true, but $p$ is false. Since $\OB p$ is true at $j$, then $p$ must be true at all $j$-acceptable worlds. But by stipulation, $j$ is acceptable to itself, so $p$ must be true at $j$, but this contradicts our assumption that $p$ was false at $j$. Thus $\OB (\OB p \rightarrow p)$ must be true at all worlds, after all. Two counter-models showing that $\OB$-U is not derivable in SDL, and that SDL+ $\OB \OB p \rightarrow \OB p$ does not imply $\OB$-U can be found in supplement D: Two Counter-Models Regarding Additions to SDL.
+Here we imagine that the arrows indicate relative acceptability, thus here, $j$ (and only $j)$ is acceptable to $i$, and $j$ (and only $j)$ is acceptable to $j$. If all worlds that are acceptable to any given world have this property of self-acceptability, then our axiom is valid. For assume that this property holds throughout our models, and for reductio, suppose that for some arbitrary world $i, \mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ is false at $i$. Then not all $i$-acceptable worlds are worlds where $\mathord{\textbf{O}\mathrm{B}} p \rightarrow p$ is true. So, there must be an $i$-acceptable world, say $j$, where $\mathord{\textbf{O}\mathrm{B}} p$ is true, but $p$ is false. Since $\mathord{\textbf{O}\mathrm{B}} p$ is true at $j$, then $p$ must be true at all $j$-acceptable worlds. But by stipulation, $j$ is acceptable to itself, so $p$ must be true at $j$, but this contradicts our assumption that $p$ was false at $j$. Thus $\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ must be true at all worlds, after all. Two counter-models showing that $\mathord{\textbf{O}\mathrm{B}}$-U is not derivable in SDL, and that SDL+ $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$ does not imply $\mathord{\textbf{O}\mathrm{B}}$-U can be found in supplement D: Two Counter-Models Regarding Additions to SDL.
 
-We should also note that one alternative semantic picture for SDL is where we have a set of world-relative ordering relations, one for each world $i$ in W, where $j \ge_i k$ iff $j$ is as good as $k$ (and perhaps better) relative to $i$. We might then assume that from the standpoint of any world $i$, a) each world is as good as itself, b) if one is as good as a second, and the second is as good as a third, then the first is as good as the third, c) and for any two worlds, either the first is as good as the second or vice versa (i.e., respectively, each such $\ge_i$ is reflexive, transitive, and connected in W). As a matter of fact, this approach also determines SDL. (See Goble 2003 for one of the few proofs of this claim.)[^goble-2003] If we then add “The Limit Assumption”, that for each world $i$, there is always at least one world as good as all worlds (i.e., one $i$-best world) we can easily generate our earlier semantics for SDL derivatively. We need only add the natural analogue here to our prior truth-conditions for $\OB$: $\OB p$ is true at a world $i$ iff $p$ is true at all the $i$-best worlds:
+We should also note that one alternative semantic picture for SDL is where we have a set of world-relative ordering relations, one for each world $i$ in W, where $j \ge_i k$ iff $j$ is as good as $k$ (and perhaps better) relative to $i$. We might then assume that from the standpoint of any world $i$, a) each world is as good as itself, b) if one is as good as a second, and the second is as good as a third, then the first is as good as the third, c) and for any two worlds, either the first is as good as the second or vice versa (i.e., respectively, each such $\ge_i$ is reflexive, transitive, and connected in W). As a matter of fact, this approach also determines SDL. (See Goble 2003 for one of the few proofs of this claim.)[^goble-2003] If we then add “The Limit Assumption”, that for each world $i$, there is always at least one world as good as all worlds (i.e., one $i$-best world) we can easily generate our earlier semantics for SDL derivatively. We need only add the natural analogue here to our prior truth-conditions for $\mathord{\textbf{O}\mathrm{B}}$: $\mathord{\textbf{O}\mathrm{B}} p$ is true at a world $i$ iff $p$ is true at all the $i$-best worlds:
 
 ![a vertical bar: link to extended description below](../assets/logic-deontic/fig-bar-a.svg)
 
@@ -246,20 +246,20 @@ Now consider the following axiom system, “K*d*”:
 | | If $\vdash p$ and $\vdash p \rightarrow q$ then $\vdash q$ | (MP) |
 | | If $\vdash p$ then $\vdash \Box p$ | (NEC) |
 
-K*d* is just the normal modal logic K with $\Diamond d$ added.[^note-34] $\Diamond d$ is interpreted as telling us that it is possible that all normative demands are met. In import when added to system K, it is similar to (though stronger than) the “No Conflicts” axiom of SDL. *All* of the Traditional Scheme’s deontic operators are easily defined derivatively once we provide “the reductive clause” for $\OB$:
+K*d* is just the normal modal logic K with $\Diamond d$ added.[^note-34] $\Diamond d$ is interpreted as telling us that it is possible that all normative demands are met. In import when added to system K, it is similar to (though stronger than) the “No Conflicts” axiom of SDL. *All* of the Traditional Scheme’s deontic operators are easily defined derivatively once we provide “the reductive clause” for $\mathord{\textbf{O}\mathrm{B}}$:
 
-$$\OB p \eqdf \Box(d \rightarrow p)$$
+$$\mathord{\textbf{O}\mathrm{B}} p \stackrel{\tiny\textit{def}}{=} \Box(d \rightarrow p)$$
 
 So in K*d*, $p$ is *obligatory* if $p$ is necessitated by all normative demands being met, *permissible* if $p$ is compatible with all normative demands being met, etc. Since none of the operators of the Traditional Scheme are taken as primitive, and the basic logic is a modal logic with necessity and/or possibility as the primitive modal operators, this is referred to as “a reduction” (of deontic logic to modal logic).
 
 Proofs of SDL-ish formulas are then just K-proofs of the corresponding modal formulae involving “$d$”.[^note-35] It is well-known that all theorems of SDL are derivable in K*d* and conversely, that if some formula in the language of SDL is not a theorem of SDL, then its translation following the Kangerian reduction is also not a theorem of K*d*.[^note-36] In addition to containing all theorems of SDL, we note a few theorems that are specific to K*d* because of the non-overlapping syntactic ingredients, $d, \Box$, and $\Diamond$:
 
-| $\vdash \OB d $ | $(\OB d)$ |
+| $\vdash \mathord{\textbf{O}\mathrm{B}} d $ | $(\mathord{\textbf{O}\mathrm{B}} d)$ |
 | --------------- | --------- |
-| $\vdash \Box(p \rightarrow q) \rightarrow(\OB p \rightarrow \OB q)$ | (RM’) |
-| $\vdash \Box p \rightarrow \OB p$ | (Nec’) |
-| $\vdash \OB p \rightarrow \Diamond p$ | (“Kant’s Law”)[^note-37] |
-| $\vdash \neg \Diamond(\OB p \amp \OB \neg p)$ | (NC’) |
+| $\vdash \Box(p \rightarrow q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} q)$ | (RM’) |
+| $\vdash \Box p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$ | (Nec’) |
+| $\vdash \mathord{\textbf{O}\mathrm{B}} p \rightarrow \Diamond p$ | (“Kant’s Law”)[^note-37] |
+| $\vdash \neg \Diamond(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p)$ | (NC’) |
 
 These are easily derived.[^note-38]
 
@@ -267,23 +267,23 @@ Although our underlying modal system is just K, adding further non-deontic axiom
 
 $$ \Box p \rightarrow p \tag{T} $$
 
-Call the system that results “KT*d*”. Now our previously mentioned axiom $\OB$-U of SDL+ is derivable, which we showed is not derivable in SDL itself:[^note-39]
+Call the system that results “KT*d*”. Now our previously mentioned axiom $\mathord{\textbf{O}\mathrm{B}}$-U of SDL+ is derivable, which we showed is not derivable in SDL itself:[^note-39]
 
-$$ \vdash \OB (\OB p \rightarrow p) $$
+$$ \vdash \mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p) $$
 
 So, reflecting on the fact that SDL+ is derivable in KT*d*, we see that the Andersonian-Kangerian reduction must either rely on a non-truth-implicating conception of necessity in order for its pure deontic fragment to match SDL, or SDL itself is not susceptible to the Andersonian-Kangerian reduction. Put another way, the most plausible version of the Andersonian-Kangerian reduction can’t help but view “Standard Deontic Logic” as too weak and perhaps this offers indirect support for **O**B-U.
 
 Anderson’s approach is effectively equivalent to Kanger’s. First, consider the fact that we can easily define another constant in K*d*, as follows:
 
-$$ s \eqdf \neg d. $$
+$$ s \stackrel{\tiny\textit{def}}{=} \neg d. $$
 
 where this new constant would now be derivatively read as follows:
 
 > “some (relevant) normative demand has been violated”.
 
-Clearly our current axiom, $\Diamond d$, could be replaced with $\neg \Box s$, asserting that it is not necessary that some normative demand is violated. We could then define $\OB$ as:
+Clearly our current axiom, $\Diamond d$, could be replaced with $\neg \Box s$, asserting that it is not necessary that some normative demand is violated. We could then define $\mathord{\textbf{O}\mathrm{B}}$ as:
 
-$$ \OB p \eqdf \Box(\neg p \rightarrow s). $$
+$$ \mathord{\textbf{O}\mathrm{B}} p \stackrel{\tiny\textit{def}}{=} \Box(\neg p \rightarrow s). $$
 
 Essentially, Anderson took this equivalent course with “$s$” being his primitive (initially standing for something like “the sanction has been invoked” or “there is a liability to sanction”). Accordingly, he added  $\neg \Box s$ as an axiom to KT and various normal modal extensions of it.[^note-40]
 
@@ -311,13 +311,13 @@ Given these semantic elements, if you apply them carefully to the definitions of
 
 If that intersection is permeated by $p$-worlds, $p$ is obligatory; if it contains some $p$-world, $p$ is permissible, etc.[^note-42]
 
-If we wish to validate T, $\Box p \rightarrow p$ (and derivatively, $\OB$-U, $(\OB (\OB p \rightarrow p))$, we need only stipulate that the accessibility relation, R, is reflexive: that each world $i$ is $i$-accessible (possible relative to itself):
+If we wish to validate T, $\Box p \rightarrow p$ (and derivatively, $\mathord{\textbf{O}\mathrm{B}}$-U, $(\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p))$, we need only stipulate that the accessibility relation, R, is reflexive: that each world $i$ is $i$-accessible (possible relative to itself):
 
 ![a blue dot labelled i with an arrowed line going from the dot and back to it.](../assets/logic-deontic/fig-graph-d.svg)
 
 *Fig. 12*
 
-For then $\Box p \rightarrow p$ must be true at any world $i$, for if $\Box p$ is true at $i$, then $p$ is true at each $i$-accessible world, which includes $i$, since $i$ is self-accessible. This will indirectly yield the result that $\OB (\OB p \rightarrow p)$ is true in all such models as well.
+For then $\Box p \rightarrow p$ must be true at any world $i$, for if $\Box p$ is true at $i$, then $p$ is true at each $i$-accessible world, which includes $i$, since $i$ is self-accessible. This will indirectly yield the result that $\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ is true in all such models as well.
 
 Having introduced deontic logic’s classical points of departure, we now turn to a number of problems, paradoxes, and related logics that are studied in the field today. Here, our aim is mainly to map out the various topics that are central stage in deontic logic; for reasons of space, we cannot present theories or logics in much detail.
 
@@ -333,7 +333,7 @@ It ought to be that Jones goes to assist his neighbors.
 
 **(1′)**
 
-$\OB g$.
+$\mathord{\textbf{O}\mathrm{B}} g$.
 
 **(2)**
 
@@ -341,7 +341,7 @@ It ought to be that if Jones goes, then he tells them he is coming.
 
 **(2′)**
 
-$\OB (g \rightarrow t)$.
+$\mathord{\textbf{O}\mathrm{B}} (g \rightarrow t)$.
 
 **(3)**
 
@@ -349,7 +349,7 @@ If Jones doesn’t go, then he ought not tell them he is coming.
 
 **(3′)**
 
-$\neg g \rightarrow \OB \neg t$.
+$\neg g \rightarrow \mathord{\textbf{O}\mathrm{B}} \neg t$.
 
 **(4)**
 
@@ -365,34 +365,34 @@ One obvious answer would be: just apply SDL to (1′)–(4′) above. The follow
 
 | **First Path** | **Second Path** | **Third Path** |
 | -------------- | --------------- | -------------- |
-| (1′) $\OB g$ | (1′) $\OB g $ | (1′) $\OB g$ |
-| (2′) $\OB(g \rightarrow t)$ | (2′) $\OB(g \rightarrow t)$ | (2″) $g \rightarrow \OB t$ |
-| (3′) $\neg g \rightarrow \OB \neg t $ | (3″ ) $\OB (\neg g \rightarrow \neg t) $ | (3′) $\neg g \rightarrow \OB \neg t$ |
+| (1′) $\mathord{\textbf{O}\mathrm{B}} g$ | (1′) $\mathord{\textbf{O}\mathrm{B}} g $ | (1′) $\mathord{\textbf{O}\mathrm{B}} g$ |
+| (2′) $\mathord{\textbf{O}\mathrm{B}}(g \rightarrow t)$ | (2′) $\mathord{\textbf{O}\mathrm{B}}(g \rightarrow t)$ | (2″) $g \rightarrow \mathord{\textbf{O}\mathrm{B}} t$ |
+| (3′) $\neg g \rightarrow \mathord{\textbf{O}\mathrm{B}} \neg t $ | (3″ ) $\mathord{\textbf{O}\mathrm{B}} (\neg g \rightarrow \neg t) $ | (3′) $\neg g \rightarrow \mathord{\textbf{O}\mathrm{B}} \neg t$ |
 | (4′) $\neg g$ | (4′) $\neg g$ | (4′) $\neg g$ |
-| From (1′), (2′), $\OB t.$ From (3′), (4′), $\OB \neg t.$ By NC, consistency is lost. | (1′) implies (3″ ). Independence is lost. | (4′) implies (2″). Independence is lost. |
+| From (1′), (2′), $\mathord{\textbf{O}\mathrm{B}} t.$ From (3′), (4′), $\mathord{\textbf{O}\mathrm{B}} \neg t.$ By NC, consistency is lost. | (1′) implies (3″ ). Independence is lost. | (4′) implies (2″). Independence is lost. |
 
-The first path, as Chisholm notes, leads to contradiction via $\OB$-K, MP and NC. The second and third paths take a different route, interpreting the conditionals in (2) and (3) uniformly. However, for the second path, the symbolization of (3) follows from that of (1), and for the third path, the symbolization of (2) follows from that of (4). Each SDL symbolization of the original violates one of our desiderata: either mutual consistency or joint independence.[^note-43]
+The first path, as Chisholm notes, leads to contradiction via $\mathord{\textbf{O}\mathrm{B}}$-K, MP and NC. The second and third paths take a different route, interpreting the conditionals in (2) and (3) uniformly. However, for the second path, the symbolization of (3) follows from that of (1), and for the third path, the symbolization of (2) follows from that of (4). Each SDL symbolization of the original violates one of our desiderata: either mutual consistency or joint independence.[^note-43]
 
 ### 4.2 Two Types of Detachment and Two Ways of Enriching SDL
 
 If von Wright launched deontic logic as an academic area of research, Chisholm’s paradox, and similar cases, were the booster rocket that provided the escape velocity deontic logic needed from subsumption under normal modal logics, thus solidifying deontic logic’s status as a distinct branch of logic. It is now virtually universally acknowledged that Chisholm was right: the sort of conditional deontic claim expressed in (3) can’t be faithfully represented in SDL, nor more generally by a composite of some sort of unary deontic operator and *material* conditional. The views diverge however where it comes to exactly what should be added to SDL in order to represent conditional obligations. This divergence in turn relates to a distinction between two types of detachment in deontic reasoning.[^note-44]
 
-Let “$\OB (q\mid p)$” be shorthand for a conditional obligation or ought statement like that in the natural language sentence, (3), above. So we will read $\OB (q\mid p)$ as “if $p$, then it ought to be (or it is obligatory) that $q$”. Suppose we also assume that monadic obligations are disguised dyadic obligations, per the following analysis:
+Let “$\mathord{\textbf{O}\mathrm{B}} (q\mid p)$” be shorthand for a conditional obligation or ought statement like that in the natural language sentence, (3), above. So we will read $\mathord{\textbf{O}\mathrm{B}} (q\mid p)$ as “if $p$, then it ought to be (or it is obligatory) that $q$”. Suppose we also assume that monadic obligations are disguised dyadic obligations, per the following analysis:
 
-$$ \OB p \eqdf \OB (p\mid \top). $$
+$$ \mathord{\textbf{O}\mathrm{B}} p \stackrel{\tiny\textit{def}}{=} \mathord{\textbf{O}\mathrm{B}} (p\mid \top). $$
 
 This analysis has been widely employed.[^note-45]
 
 With this in mind, we distinguish between two relevant types of“detachment principles” (Greenspan 1975)[^greenspan-1975] that we might ascribe to these iffy-‘*ought*’s (and *must*s):
 
-* *Factual Detachment* (FD): $p \amp \OB (q\mid p) \vdash \OB q$
-* *Deontic Detachment* (DD): $\OB p \amp \OB (q\mid p) \vdash \OB q$.[^note-46]
+* *Factual Detachment* (FD): $p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} (q\mid p) \vdash \mathord{\textbf{O}\mathrm{B}} q$
+* *Deontic Detachment* (DD): $\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} (q\mid p) \vdash \mathord{\textbf{O}\mathrm{B}} q$.[^note-46]
 
 *Factual detachment* tells us that from $p$, and a deontic conditional to the effect that if $p$ then it ought to be that $q$, we can conclude that it ought to be that $q$. *Deontic Detachment* in contrast tells us that from it ought to be that $p$ and if $p$, then it ought to be that $q$, we can conclude that it ought to be that $q$. If we interpret a deontic conditional as a material conditional with an obligatory consequent (as in (3′) above), FD, but not DD is supported. Conversely, if we interpret deontic conditionals as obligatory material conditionals (as in (2′) above), DD, but not FD is supported. Although we have argued earlier that neither of these interpretations is acceptable, the contrast reveals a general problem. Unrestricted endorsement of both types of detachment is not tenable, since it leads implausibly to the conclusion that Jones is both obligated to tell (the neighbor he is coming) and obligated to not tell. Thus researchers tended to part company over which principle of the two to endorse (Loewer and Belzer 1983)[^loewer-1983].
 
 The Factual Detachment camp typically endorses the view that the conditional in (3) in the Chisholm Quartet needs to be interpreted as a non-material conditional, but otherwise things are as they seem in (3): we have a conditional obligation that is a simple composite of a non-material conditional and a pure unary deontic operator in the consequent:
 
-$\OB (q\mid p) \eqdf p \Rightarrow \OB q$, for some independent conditional.[^note-47]
+$\mathord{\textbf{O}\mathrm{B}} (q\mid p) \stackrel{\tiny\textit{def}}{=} p \Rightarrow \mathord{\textbf{O}\mathrm{B}} q$, for some independent conditional.[^note-47]
 
 Typically, the conditional $\Rightarrow$ is of the sort made famous by Stalnaker and Lewis (Stalnaker 1968, Lewis 1973)[^lewis-1973][^stalnaker-1968].[^note-48] It is then generally maintained that deontic detachment is flawed, since the conditional obligations like those in (2) tell us only what to do in ideal circumstances, but they do not necessarily provide “cues”[^note-49] for action *in the actual world*, where things are often typically quite sub-ideal, as (4) combined with (1) indicate. Thus from the fact that Jones ought to go and he ought to tell if he goes, it doesn’t follow that what he ought to *actually* do is tell—that would be so only if it was also a fact that he goes to their aid. At best, we can only say that he ought *ideally* to go (Jones and Pörn 1981).
 
@@ -400,13 +400,13 @@ This suggestion seems a bit more difficult when we change the conditional to som
 
 The deontic detachment camp represented conditional obligations via dyadic non-composite obligation operators modeled syntactically on conditional probability, following Danielsson 1968; B. Hansson 1969; von Wright 1956, 1964; Lewis 1973, 1974; and Feldman 1986.[^note-51] On this view, deontic conditionals are viewed as idioms: the meaning of the compound is not a straightforward function of the meaning of the parts. The underlying intuition regarding the Chisholm example is that even if it might be true that we will violate some obligation, that doesn’t get us off the hook from obligations that derive from the original one that we will violate. If I must go help and I must inform my neighbors that I’m coming, if I do go help, then I must inform them, and the fact that I will in fact violate the primary obligation does not block the derivative obligation any more than it blocks the primary obligation.
 
-One early semantic picture for the latter camp was that a sentence of the form $\OB (q\mid p)$ is true at a world $i$ iff the $i$-best $p$-worlds are all $q$-worlds. $\OB q$ is then true iff $\OB (q\mid \top),$ and so iff all the unqualifiedly $i$-best worlds are $q$-worlds (B. Hansson 1969)[^hansson-1969]. Note that this weds preference-based semantic orderings with dyadic conditional obligations.[^note-52] This reflects a widespread trend. Factual detachment does not work in this case, since even if our world is an I-don’t-go-help-world, and the best among the I-don’t-go-help-worlds are I-don’t-call-worlds, it does not follow that the *unqualifiedly* best worlds are I-don’t-call-worlds. In this example, these authors would maintain that the unqualifiedly best worlds are both I-go worlds and I-call worlds, and the fact that I won’t do what I’m supposed to do won’t change that.[^note-53]
+One early semantic picture for the latter camp was that a sentence of the form $\mathord{\textbf{O}\mathrm{B}} (q\mid p)$ is true at a world $i$ iff the $i$-best $p$-worlds are all $q$-worlds. $\mathord{\textbf{O}\mathrm{B}} q$ is then true iff $\mathord{\textbf{O}\mathrm{B}} (q\mid \top),$ and so iff all the unqualifiedly $i$-best worlds are $q$-worlds (B. Hansson 1969)[^hansson-1969]. Note that this weds preference-based semantic orderings with dyadic conditional obligations.[^note-52] This reflects a widespread trend. Factual detachment does not work in this case, since even if our world is an I-don’t-go-help-world, and the best among the I-don’t-go-help-worlds are I-don’t-call-worlds, it does not follow that the *unqualifiedly* best worlds are I-don’t-call-worlds. In this example, these authors would maintain that the unqualifiedly best worlds are both I-go worlds and I-call worlds, and the fact that I won’t do what I’m supposed to do won’t change that.[^note-53]
 
 But one is compelled to ask those in the Deontic Detachment camp: what then is the point of such apparent conditionals if we can’t ever detach them from their apparent antecedents, and how are these conditionals related to regular ones? This seems to be the central challenge for this camp. Thus they often endorse a restricted form of factual detachment, of which the following is a representative instance:
 
-* *Restricted Factual Detachment*: $\Box p \amp \OB (q\mid p) \rightarrow \OB q$.
+* *Restricted Factual Detachment*: $\Box p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} (q\mid p) \rightarrow \mathord{\textbf{O}\mathrm{B}} q$.
 
-Here $\Box p$ might mean various things, for example that $p$ is physically unalterable or necessary as of this moment in history.[^note-54] Only if $p$ is settled true in some sense, can we conclude from $\OB (q\mid p)$ that $\OB q$. This certainly helps, but it still leaves us with a bit of a puzzle about why this apparent composite of a conditional and a deontic operator is actually some sort of primitive idiom.
+Here $\Box p$ might mean various things, for example that $p$ is physically unalterable or necessary as of this moment in history.[^note-54] Only if $p$ is settled true in some sense, can we conclude from $\mathord{\textbf{O}\mathrm{B}} (q\mid p)$ that $\mathord{\textbf{O}\mathrm{B}} q$. This certainly helps, but it still leaves us with a bit of a puzzle about why this apparent composite of a conditional and a deontic operator is actually some sort of primitive idiom.
 
 Many in philosophical logic found the dyadic operator approach untenable (or solely provisional) for this very reason (Thomason,1981b, Bonevac 1998)[^bonevac-1998][^thomason-1981b]. Compositionality would seem to require a modular approach, one for the semantics of conditionals and another for modals, so that the meaning of a deontic conditional would be a function of the separate meanings of say “if” and “ought”. This is deemed essential by almost all linguists, reinforced especially by the advocacy and work of Angelika Kratzer on conditionals (Kratzer 1986) and on deontic conditionals in particular (Kratzer 1991). Here we can give only a brief and very simplified sketch of Kratzer's main contribution as it pertains to the contention that the semantics for deontic conditionals should be compositional.
 
@@ -422,13 +422,13 @@ Even among monadic deontic notions, and even if we stay within the realm of over
 
 #### 5.1.1 Optionality vs. Indifference
 
-Let us start with the distinction between indifference and optionality.[^note-56] In general, optionality of a given state of affairs or action need not imply that it is morally indifferent. For instance, it may be optional that you attend a faculty meeting, but not a matter of indifference that you do so. However, when deontic logicians and ethicists gave an operator label for the condition $(\neg \OB p \amp \neg \OB \neg p)$, it was almost invariably “it is indifferent that $p$”, ($\IN p$). It would then seem to follow from the theorem
+Let us start with the distinction between indifference and optionality.[^note-56] In general, optionality of a given state of affairs or action need not imply that it is morally indifferent. For instance, it may be optional that you attend a faculty meeting, but not a matter of indifference that you do so. However, when deontic logicians and ethicists gave an operator label for the condition $(\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{O}\mathrm{B}} \neg p)$, it was almost invariably “it is indifferent that $p$”, ($\mathord{\textbf{I}\mathrm{N}} p$). It would then seem to follow from the theorem
 
-$$\OB p \vee(\neg \OB p \amp \neg \OB \neg p) \vee \IM \neg p,$$
+$$\mathord{\textbf{O}\mathrm{B}} p \vee(\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{O}\mathrm{B}} \neg p) \vee \mathord{\textbf{I}\mathrm{M}} \neg p,$$
 
 that
 
-$$(\neg \OB p \amp \neg \IM \neg p) \rightarrow \IN p,$$
+$$(\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{I}\mathrm{M}} \neg p) \rightarrow \mathord{\textbf{I}\mathrm{N}} p,$$
 
 that is, everything that is neither obligatory nor prohibited is a matter of indifference. But many actions are neither obligatory nor prohibited, yet they are hardly matters of indifference. A particularly intriguing class of such actions are those that are deemed supererogatory (e.g., volunteering for a costly or risky good endeavor where others are equally qualified and no one person is obligated). SDL can represent optionality, but not indifference, despite the fact that the latter concept has been a purported target for representation since nearly its beginning.
 
@@ -442,9 +442,9 @@ Although you can skip the meeting, you ought to attend.
 
 This seems to be a perfectly sensible piece of advice. (1) appears to imply that it is optional that you attend—that you *can* attend and that you *can* fail to attend. The latter two uses of “can” express permissibility. Yet “ought” is the reading widely given for deontic necessity in deontic logic (and in ethical theory), and then “permissibility” is routinely presented as its dual. However, if we symbolize (1) above accordingly, we get,
 
-$$\tag{\(1'\)} \PE \neg p \amp \OB p$$
+$$\tag{\(1'\)} \mathord{\textbf{P}\mathrm{E}} \neg p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} p$$
 
-which is just $\neg \OB p \amp \OB p$ in disguise (given $\OB$-RE and the Traditional Definitional Scheme). So (1′), given NC, yields a contradiction. Another way to put this is that the “can” of permissibility seems to be the dual of “must” not the dual of “ought”. This yields a dilemma: either deontic necessity represents “ought”, in which case, its dual does not represent permissibility (and neither does any other construction in SDL), or permissibility is represented, but “ought” is inexpressible, despite the ubiquitous assumption otherwise. That “ought” is the dual of permissibility is really a largely overlooked dubious yet pervasive bipartisan presupposition in both ethical theory and deontic logic.[^note-58]
+which is just $\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} p$ in disguise (given $\mathord{\textbf{O}\mathrm{B}}$-RE and the Traditional Definitional Scheme). So (1′), given NC, yields a contradiction. Another way to put this is that the “can” of permissibility seems to be the dual of “must” not the dual of “ought”. This yields a dilemma: either deontic necessity represents “ought”, in which case, its dual does not represent permissibility (and neither does any other construction in SDL), or permissibility is represented, but “ought” is inexpressible, despite the ubiquitous assumption otherwise. That “ought” is the dual of permissibility is really a largely overlooked dubious yet pervasive bipartisan presupposition in both ethical theory and deontic logic.[^note-58]
 
 #### 5.1.3 The Least One Can Do
 
@@ -470,32 +470,32 @@ We routinely talk about both what *ought to be* and what people *ought to do*. T
 
 Let us start by introducing some basics from the logical study of agency.[^note-60] Here, the idea is that we treat expressions of the type “x brings it about that” or “x sees to it that” as agent-indexed modal operators. Focusing, as we will do here, on the case of a single agent called Jane Doe, let us introduce the following notation:
 
-* $\BA$: Jane Doe brings it about that.[^note-61]
+* $\mathord{\textbf{B}\mathrm{A}}$: Jane Doe brings it about that.[^note-61]
 
 Then the following claims expressing Jane Doe’s agency with respect to a proposition p are to be distinguished:
 
-* $\BA p$: Jane Doe brings it about that $p$
-* $\BA \neg p$: Jane Doe brings it about that $\neg p$
-* $\neg \BA p$: Jane Doe does not bring it about that $p$
-* $\neg \BA \neg p$: Jane Doe does not bring it about that $\neg p$.
+* $\mathord{\textbf{B}\mathrm{A}} p$: Jane Doe brings it about that $p$
+* $\mathord{\textbf{B}\mathrm{A}} \neg p$: Jane Doe brings it about that $\neg p$
+* $\neg \mathord{\textbf{B}\mathrm{A}} p$: Jane Doe does not bring it about that $p$
+* $\neg \mathord{\textbf{B}\mathrm{A}} \neg p$: Jane Doe does not bring it about that $\neg p$.
 
-Plainly, if neither of the first two hold, then the conjunction of the last two holds. In such a case we might say that Jane Doe is *passive* with respect to $p$, or more adequately, passive about determining *p*’s truth value.[^note-62] Let’s introduce $\PV$ as an abbreviation for this:[^note-63]
+Plainly, if neither of the first two hold, then the conjunction of the last two holds. In such a case we might say that Jane Doe is *passive* with respect to $p$, or more adequately, passive about determining *p*’s truth value.[^note-62] Let’s introduce $\mathord{\textbf{P}\mathrm{V}}$ as an abbreviation for this:[^note-63]
 
-$$\PV p \eqdf \neg \BA p \amp \neg \BA \neg p.$$
+$$\mathord{\textbf{P}\mathrm{V}} p \stackrel{\tiny\textit{def}}{=} \neg \mathord{\textbf{B}\mathrm{A}} p \mathbin{\&} \neg \mathord{\textbf{B}\mathrm{A}} \neg p.$$
 
 See also supplement F: Non-Performance versus Refraining/Forbearing.
 
 Having thus enriched our propositional language, we can now consider some logical principles for the new operator. Virtually all accounts take it to satisfy the rule for replacement of equivalents:
 
-If $p \leftrightarrow q$ is a theorem, so is $\BA p \leftrightarrow \BA q$ ($\BA$-RE),
+If $p \leftrightarrow q$ is a theorem, so is $\mathord{\textbf{B}\mathrm{A}} p \leftrightarrow \mathord{\textbf{B}\mathrm{A}} q$ ($\mathord{\textbf{B}\mathrm{A}}$-RE),
 
 as well as the truth scheme,
 
-$\BA p \rightarrow p$ ($\BA$-T).[^note-64]
+$\mathord{\textbf{B}\mathrm{A}} p \rightarrow p$ ($\mathord{\textbf{B}\mathrm{A}}$-T).[^note-64]
 
 Taken together, these principles entail that, relative to a fixed proposition $p$ and an agent, a threefold partition emerges:
 
-| $\BA p$ | $\PV p$ | $\BA {\neg p}$ |
+| $\mathord{\textbf{B}\mathrm{A}} p$ | $\mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{B}\mathrm{A}} {\neg p}$ |
 | ------- | ------- | -------------- |
 
 *Fig. 13*
@@ -516,7 +516,7 @@ Jane Doe ought to light the candle
 
 **(1′)**
 
-$\OB \BA p$
+$\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} p$
 
 **(2)**
 
@@ -524,7 +524,7 @@ Jane Doe ought not to light the candle
 
 **(2′)**
 
-$\OB \neg \BA p$
+$\mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{B}\mathrm{A}} p$
 
 **(3)**
 
@@ -532,7 +532,7 @@ Jane Doe ought to bring it about that the candle is not lit
 
 **(3′)**
 
-$\OB \BA \neg p$
+$\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} \neg p$
 
 **(4)**
 
@@ -540,7 +540,7 @@ Jane Doe may (is permitted to) light the candle
 
 **(4′)**
 
-$\neg \OB \neg \BA p$
+$\neg \mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{B}\mathrm{A}} p$
 
 **(5)**
 
@@ -548,7 +548,7 @@ Jane Doe may not (is permitted not to) light the candle
 
 **(5′)**
 
-$\neg \OB \BA p$
+$\neg \mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} p$
 
 Here, (2′) would, e.g., express that Jane Doe is positively obligated to not bring it about that $p$; note that this need not preclude that some other agent can still bring it about that $p$, or that $p$ is in itself obligatory. Note also that (2′) is distinct from (5′), which merely expresses that it is not required of Jane Doe that she lights the candle. That is, Jane’s lighting the candle would be a violation of (2), but not of (5). (3) is, on most accounts of agency and obligation, strictly stronger than (2): (3) implies not only that Jane should not light the candle, but that she should bring it about that no one else lights the candle either (e.g., by keeping it in some locked box).
 
@@ -558,35 +558,35 @@ Logics that combine operators for (impersonal) obligation and agency have been v
 
 One way in which agency operators have been fruitfully employed is in the study of what are called *normative positions*.[^note-68] A set of normative positions is intended to describe the set of mutually exclusive and jointly exhaustive positions that a person or set of persons may be in regarding a proposition and with respect to a logic governing a set of selected primitive normative statuses and agency operators. Recall the partition regarding how Jane Doe may be positioned agentially with respect to $p$: she may either bring about $p$, bring about its negation, or be passive with respect to $p$. Now also recall our partition with respect obligation from Section 1:
 
-| $\OB p$ | $\PE p \amp \PE {\neg p}$ | $\IM {p}$ |
+| $\mathord{\textbf{O}\mathrm{B}} p$ | $\mathord{\textbf{P}\mathrm{E}} p \mathbin{\&} \mathord{\textbf{P}\mathrm{E}} {\neg p}$ | $\mathord{\textbf{I}\mathrm{M}} {p}$ |
 | ------- | ------------------------- | --------- |
 
 *Fig. 14*
 
-We might consider “merging” these two partitions, as it were, and try to get a representation of the possible ways Jane Doe may be positioned normatively with respect to her agency regarding $p$. Given certain choices of logic for $\BA$ and for $\OB$, we obtain a set of mutually exclusive and exhaustive “normative positions”:
+We might consider “merging” these two partitions, as it were, and try to get a representation of the possible ways Jane Doe may be positioned normatively with respect to her agency regarding $p$. Given certain choices of logic for $\mathord{\textbf{B}\mathrm{A}}$ and for $\mathord{\textbf{O}\mathrm{B}}$, we obtain a set of mutually exclusive and exhaustive “normative positions”:
 
-| $\OB \BA p$ | $\OB \BA \neg p$ | $\OB \PV p$ | $\PE \BA p$ $\PE \BA \neg p$ $\PE \PV p$ | $\PE \BA p$ $\PE \BA \neg p$ $\OB \neg \PV p$ | $\PE \BA p$ $\OB \neg \BA \neg p$ $\PE \PV p$ | $\OB \neg \BA p$ $\PE \BA \neg p$ $\PE \PV p$ |
+| $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} p$ | $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} \neg p$ | $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{P}\mathrm{V}} p$ |
 | ----------- | ---------------- | ----------- | ---------------------------------------- | --------------------------------------------- | --------------------------------------------- | --------------------------------------------- |
 
 #### 5.2.4 Challenges to the Meinong-Chisholm Analysis
 
-The Meinong-Chisholm analysis that lies at the core of the theory of normative positions is, however, not uncontested. Following an earlier criticism by Geach (1982)[^geach-1982], in the third chapter of the influential monograph, Horty (2001)[^horty-2001], Horty has attacked one specific form of the Meinong-Chisholm reduction from a semantic viewpoint. Recall that in the standard semantics for SDL, for any formula p, $\OB$p is true whenever p holds at all the deontically best alternatives. Horty shows that, when combined with the STIT semantics for agency championed in Belnap et al. 2001, this gives rise to counterintuitive cases.[^note-69] Suppose, e.g., that an agent can choose between two things: to gamble or not to gamble. If the agent gambles, there is a possibility that he wins \$5, but there is also a possibility that he loses the \$5 he currently has. If he doesn’t gamble, then he keeps his money but cannot make any profit. Now, granting that worlds where one has more money are better than worlds where one has less, the best worlds are those where the agent wins \$5. Consequently, the best worlds are worlds in which the agent does gamble. Hence, where g denotes that the agent gambles,
+The Meinong-Chisholm analysis that lies at the core of the theory of normative positions is, however, not uncontested. Following an earlier criticism by Geach (1982)[^geach-1982], in the third chapter of the influential monograph, Horty (2001)[^horty-2001], Horty has attacked one specific form of the Meinong-Chisholm reduction from a semantic viewpoint. Recall that in the standard semantics for SDL, for any formula p, $\mathord{\textbf{O}\mathrm{B}}$p is true whenever p holds at all the deontically best alternatives. Horty shows that, when combined with the STIT semantics for agency championed in Belnap et al. 2001, this gives rise to counterintuitive cases.[^note-69] Suppose, e.g., that an agent can choose between two things: to gamble or not to gamble. If the agent gambles, there is a possibility that he wins \$5, but there is also a possibility that he loses the \$5 he currently has. If he doesn’t gamble, then he keeps his money but cannot make any profit. Now, granting that worlds where one has more money are better than worlds where one has less, the best worlds are those where the agent wins \$5. Consequently, the best worlds are worlds in which the agent does gamble. Hence, where g denotes that the agent gambles,
 
-$$\OB \BA g$$
+$$\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} g$$
 
 is true in this case. Yet intuitively, it is not true that the agent ought to gamble. Absent further information, gambling and not gambling both have their pros and cons in this case, and hence one would not make any recommendation for either.[^note-70] More generally, Horty takes this example to show that from “it ought to be that the agent brings about $p$”, it does not follow that “the agent ought to bring about $p$”.[^note-71]
 
-Horty’s argument has been criticized from various angles: one may, e.g., question whether the same applies to non-standard semantics for $\OB$ (Broersen & van der Torre 2003; McNamara 2004b)[^broersen-2003][^mcnamara-2004b], or one may argue that very similar issues also arise in context where no agency is involved (Danielsson 2002)[^danielsson-2002]. Finally, it should be noted that at the syntactic level, relatively little changes to the basic properties of the (now agent-relative) operator $\OB$: it will still be a KD-type normal modal operator. However, its interaction with other such modal operators, and the relation between obligations of different agents and groups can now be studied in much more fine-grained terms.[^note-72] Moreover, Horty’s incorporation of game-theoretic ideas into the semantics of deontic logic opens up a whole range of new possibilities for logical investigations, a suggestion from Bartha 2002 that was taken up in Tamminga 2013.
+Horty’s argument has been criticized from various angles: one may, e.g., question whether the same applies to non-standard semantics for $\mathord{\textbf{O}\mathrm{B}}$ (Broersen & van der Torre 2003; McNamara 2004b)[^broersen-2003][^mcnamara-2004b], or one may argue that very similar issues also arise in context where no agency is involved (Danielsson 2002)[^danielsson-2002]. Finally, it should be noted that at the syntactic level, relatively little changes to the basic properties of the (now agent-relative) operator $\mathord{\textbf{O}\mathrm{B}}$: it will still be a KD-type normal modal operator. However, its interaction with other such modal operators, and the relation between obligations of different agents and groups can now be studied in much more fine-grained terms.[^note-72] Moreover, Horty’s incorporation of game-theoretic ideas into the semantics of deontic logic opens up a whole range of new possibilities for logical investigations, a suggestion from Bartha 2002 that was taken up in Tamminga 2013.
 
 #### 5.2.5 Deontic Complements
 
 Another issue that has been disputed in this context is whether or not deontic operators necessarily call for agential complements or not.[^note-73] Consider the
 
-*Strict Deontic Complement Thesis* (SDCT): Each fundamental deontic status must be followed immediately by an operator ascribing agency to an agent (here, by “$\BA$”) to be well-formed.
+*Strict Deontic Complement Thesis* (SDCT): Each fundamental deontic status must be followed immediately by an operator ascribing agency to an agent (here, by “$\mathord{\textbf{B}\mathrm{A}}$”) to be well-formed.
 
-A *strict omission* (refraining) is now a formula of the form $\RF p$ (i.e., $\BA \neg \BA p)$. “$\neg \BA p$” is just a *non-action*. *Strict deontic omissions* are deontic operators immediately followed by strict omissions. Note that if we substitute “$\BA p$” for “$p$” in the equivalences associated with the Traditional Definitional Scheme, we obtain formulas that violate SDCT. For instance, the first schema would yield
+A *strict omission* (refraining) is now a formula of the form $\mathord{\textbf{R}\mathrm{F}} p$ (i.e., $\mathord{\textbf{B}\mathrm{A}} \neg \mathord{\textbf{B}\mathrm{A}} p)$. “$\neg \mathord{\textbf{B}\mathrm{A}} p$” is just a *non-action*. *Strict deontic omissions* are deontic operators immediately followed by strict omissions. Note that if we substitute “$\mathord{\textbf{B}\mathrm{A}} p$” for “$p$” in the equivalences associated with the Traditional Definitional Scheme, we obtain formulas that violate SDCT. For instance, the first schema would yield
 
-$$\IM \BA p \leftrightarrow \OB \neg \BA p$$
+$$\mathord{\textbf{I}\mathrm{M}} \mathord{\textbf{B}\mathrm{A}} p \leftrightarrow \mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{B}\mathrm{A}} p$$
 
 Essentially, non-action statements would have to be replaced by strict omissions.
 
@@ -596,15 +596,15 @@ Belnap et al. 2001 provisionally defends SDCT (cf. Shroeder 2011). McNamara 2004
 
 Aside from the preceding operators in this section, there are a number of other types of modal operators one could sensibly add to a given deontic logic. Far from being exhaustive, let us just give a few examples and mention well-known issues that arise from such enrichments.
 
-In some normative systems (e.g., legal systems), explicit permissions, prohibitions and obligations are given. So it would seem to be possible for there to be normative systems with gaps: systems where something is neither explicitly obligatory, impermissible, nor permissible because, say, it is neither explicitly commanded, prohibited or permitted by the relevant authority. For instance, it may well have been undecided, legally speaking, whether storing someone’s search data on a website was permissible or not prior to any new law being cast to regulate this practice. Yet $\OB p \vee(\PE p \amp \PE \neg p) \vee \IM p$ is a thesis (“exhaustion”) of SDL (given the Traditional Definitional Scheme), which makes any such gaps impossible. There is no place for this fourth category in SDL, as it does not allow for such *normative gaps* (von Wright 1968)[^wright-1968].[^note-74] SDL is not designed to represent a notion of explicitly stated obligations, permissions, etc.
+In some normative systems (e.g., legal systems), explicit permissions, prohibitions and obligations are given. So it would seem to be possible for there to be normative systems with gaps: systems where something is neither explicitly obligatory, impermissible, nor permissible because, say, it is neither explicitly commanded, prohibited or permitted by the relevant authority. For instance, it may well have been undecided, legally speaking, whether storing someone’s search data on a website was permissible or not prior to any new law being cast to regulate this practice. Yet $\mathord{\textbf{O}\mathrm{B}} p \vee(\mathord{\textbf{P}\mathrm{E}} p \mathbin{\&} \mathord{\textbf{P}\mathrm{E}} \neg p) \vee \mathord{\textbf{I}\mathrm{M}} p$ is a thesis (“exhaustion”) of SDL (given the Traditional Definitional Scheme), which makes any such gaps impossible. There is no place for this fourth category in SDL, as it does not allow for such *normative gaps* (von Wright 1968)[^wright-1968].[^note-74] SDL is not designed to represent a notion of explicitly stated obligations, permissions, etc.
 
-One way to accommodate gaps, without revising the Traditional Definitional Scheme or the underlying logic of the classical connectives, is by enriching SDL with a modal operator $\NS$ that refers explicitly to the normative system at hand: $\NS\OB p$ then means something like “according to the normative system, $p$ is obligatory”. Normative gaps can be expressed by such sentences as
+One way to accommodate gaps, without revising the Traditional Definitional Scheme or the underlying logic of the classical connectives, is by enriching SDL with a modal operator $\mathord{\textbf{N}\mathrm{S}}$ that refers explicitly to the normative system at hand: $\mathord{\textbf{N}\mathrm{S}}\mathord{\textbf{O}\mathrm{B}} p$ then means something like “according to the normative system, $p$ is obligatory”. Normative gaps can be expressed by such sentences as
 
-$$\neg \NS\OB p \amp \neg \NS (\PE p \amp \PE \neg p) \amp \neg \NS\IM p.$$
+$$\neg \mathord{\textbf{N}\mathrm{S}}\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{N}\mathrm{S}} (\mathord{\textbf{P}\mathrm{E}} p \mathbin{\&} \mathord{\textbf{P}\mathrm{E}} \neg p) \mathbin{\&} \neg \mathord{\textbf{N}\mathrm{S}}\mathord{\textbf{I}\mathrm{M}} p.$$
 
 Note that this is perfectly consistent with the claim
 
-$$\NS (\OB p \vee(\PE p \amp \PE \neg p) \vee \IM p),$$
+$$\mathord{\textbf{N}\mathrm{S}} (\mathord{\textbf{O}\mathrm{B}} p \vee(\mathord{\textbf{P}\mathrm{E}} p \mathbin{\&} \mathord{\textbf{P}\mathrm{E}} \neg p) \vee \mathord{\textbf{I}\mathrm{M}} p),$$
 
 which just says that according to the normative system, the proposition $p$ is either obligatory, optional, or impermissible.[^note-75]
 
@@ -612,7 +612,7 @@ Other types of modalities that display interesting interaction with deontic noti
 
 **(FO)**
 
-If in all future states, $p$ is the case, then $\OB p$
+If in all future states, $p$ is the case, then $\mathord{\textbf{O}\mathrm{B}} p$
 
 should hold. Similar observations can be made in terms of the Andersonian-Kangerian reduction of SDL. If we read the deontic constant $d$ atemporally as “all obligations past, present, and future are met”, then the only relevant worlds are those so ideal that in them there has never been a single violation of a mandatory norm. But as a parent, I may be obligated to lock the front door at night even though this would not be a norm unless there had been past violations of other norms (e.g., against theft and murder). People also acquire obligations over time, create them for themselves and for others, discharge them, etc.[^note-76]
 
@@ -630,7 +630,7 @@ A view still held by some researchers within deontic logic and meta-ethics, and 
 
 A widespread distinction that was put forward in an attempt to overcome the dilemma is that between a *norm* and a *normative proposition*.[^note-77] Consider a normative sentence such as “You may park here for one hour”. This sentence may be used by an authority to provide permission on the spot or it may be used by a passerby to report on an already existing norm (e.g., a standing municipal regulation). The activity of using a normative sentence as in the first case is sometimes referred to as “norming”—it creates a norm by granting permission by the very use of the sentence. The second use is often said to be descriptive, since the sentence is then not used to grant permission, but to report that permission to do so is a standing state. It is often maintained that the two uses are mutually exclusive, and only the latter use allows for truth or falsity. Some have however challenged the exclusiveness of the division, by blending semantics and speech-act theory (especially regarding performatives). They thereby suggest that one who is in authority to grant a permission can not only grant it by performing the speech act of uttering the relevant sentence (as in the first example), but also thereby makes what it said true— that the person *is* permitted to park (as in the second example with the passerby)).[^note-78]
 
-If one agrees that norm-propositions are distinct from norms, one may insist that the realm of deontic logic is limited to norm-propositions, perhaps interpreted with a standard semantics in terms of truth at possible worlds. Where some normative system, $n$, is the basis in some state, $w$, for a set of normative propositions, one could just say that $\OB p$ is true at a state, $w$, in virtue of the fact that according to the norms in $n$ that apply in $w$, $p$ is required. However, this still leaves a Jörgensenian gap: it remains unclear what it means that a set of norms requires a certain state of affairs (given the way the world currently is). Isn’t there still a need for a framework to model systems of norms, their possible structural features, and how they generate normative propositions? If a normative system $n$ requires $p$ and $n$ also requires $q$, *how* does it do so, and does it then also require $(p \amp q)$, and if so, *in virtue of what* features of $n$?[^note-79]
+If one agrees that norm-propositions are distinct from norms, one may insist that the realm of deontic logic is limited to norm-propositions, perhaps interpreted with a standard semantics in terms of truth at possible worlds. Where some normative system, $n$, is the basis in some state, $w$, for a set of normative propositions, one could just say that $\mathord{\textbf{O}\mathrm{B}} p$ is true at a state, $w$, in virtue of the fact that according to the norms in $n$ that apply in $w$, $p$ is required. However, this still leaves a Jörgensenian gap: it remains unclear what it means that a set of norms requires a certain state of affairs (given the way the world currently is). Isn’t there still a need for a framework to model systems of norms, their possible structural features, and how they generate normative propositions? If a normative system $n$ requires $p$ and $n$ also requires $q$, *how* does it do so, and does it then also require $(p \mathbin{\&} q)$, and if so, *in virtue of what* features of $n$?[^note-79]
 
 An alternative route is to give up on truth-functional (possible world) semantics. One may, e.g., assume a primitive notion of “norms” (sometimes also called “imperatives”), which generate “obligations” in a purely syntactic fashion. Originating in the work on conflict-tolerant deontic logics (van Fraassen 1973, cf. Hansen 2008 and especially Hansen 2013)[^hansen-2008][^hansen-2013][^fraassen-1973], this route became most influential under the banner of Input/Output logic (Makinson & van der Torre 2000, 2001; Parent & van der Torre 2013)[^makinson-2000][^makinson-2001][^parent-2013][^torre-2000]. The “semantics” of I/O-logics is purely operational: it specifies a set of obligations (propositional formulas) that result from the application of factual detachment to (a) a set of factual statements (closed under PC) and (b) a set of conditional norms, i.e., pairs of propositional formulas, closed under a given set of logical rules, R. Variations regarding R give rise to various “input/output relations” (hence, I/O-logics). See Parent and van der Torre 2018 for a short primer.
 
@@ -650,7 +650,7 @@ A different approach to actions in deontic logic originates in Segerberg 1982, a
 
 Rather than questioning its semantic foundations on their own terms, one may also argue against SDL in view of the logical principles it validates. Here we outline a number of distinct arguments and examples that have been raised against specific principles of SDL, after which we show how some of these can be overcome by moving to weaker systems.
 
-Let us start with $\OB$-NEC. This rule requires that any tautological statement is obligatory. Now consider the following statement:
+Let us start with $\mathord{\textbf{O}\mathrm{B}}$-NEC. This rule requires that any tautological statement is obligatory. Now consider the following statement:
 
 **(1)**
 
@@ -658,21 +658,21 @@ Nothing is obligatory.
 
 It seems that what (1) expresses, an absence of obligations, is possible. For example, consider a time when no rational agents existed in the universe. Why should we think that any obligations—even those pertaining to tautological states of affairs—existed then?[^note-84]
 
-If we are reading $\OB$ as simply “it ought to be the case that”, it is not clear that there is anything counterintuitive about $\OB \top$ (now read as, essentially, “it ought to be that contradictions are false”), but there is also no longer any obvious connection to what is obligatory or permissible for that reading, or to what people ought to do. A different way of avoiding the counterintuitive consequences of $\OB$-NEC is by distinguishing between “vacuous” obligations such as $\OB (p \vee \neg p)$ and those that require the satisfaction of some logically contingent statement such as $\OB (p \amp \neg q)$. This can, e.g., be done by enriching one’s language with a modal operator $\Box$ for “settled true” (cf. Belnap 2001 et al., Horty 2001)[^belnap-2001][^horty-2001].
+If we are reading $\mathord{\textbf{O}\mathrm{B}}$ as simply “it ought to be the case that”, it is not clear that there is anything counterintuitive about $\mathord{\textbf{O}\mathrm{B}} \top$ (now read as, essentially, “it ought to be that contradictions are false”), but there is also no longer any obvious connection to what is obligatory or permissible for that reading, or to what people ought to do. A different way of avoiding the counterintuitive consequences of $\mathord{\textbf{O}\mathrm{B}}$-NEC is by distinguishing between “vacuous” obligations such as $\mathord{\textbf{O}\mathrm{B}} (p \vee \neg p)$ and those that require the satisfaction of some logically contingent statement such as $\mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} \neg q)$. This can, e.g., be done by enriching one’s language with a modal operator $\Box$ for “settled true” (cf. Belnap 2001 et al., Horty 2001)[^belnap-2001][^horty-2001].
 
-Next on the list of problematic principles is $\OB$-RM, also known as the principle of Inheritance. This principle states that whenever something is obligatory, then everything that is a logical consequence is also obligatory (“inherits” that status). There are various well-known examples highlighting problems with $\OB$-RM. The earliest and most well-known challenge to RM is *Ross’s Paradox* (Ross 1941)[^ross-1941]. From
+Next on the list of problematic principles is $\mathord{\textbf{O}\mathrm{B}}$-RM, also known as the principle of Inheritance. This principle states that whenever something is obligatory, then everything that is a logical consequence is also obligatory (“inherits” that status). There are various well-known examples highlighting problems with $\mathord{\textbf{O}\mathrm{B}}$-RM. The earliest and most well-known challenge to RM is *Ross’s Paradox* (Ross 1941)[^ross-1941]. From
 
 **(1)**
 
 “It is obligatory that the letter is mailed”
 
-formalized as $\OB m$, we can derive:
+formalized as $\mathord{\textbf{O}\mathrm{B}} m$, we can derive:
 
 **(2)**
 
 “It is obligatory that the letter is mailed (m) or the letter is burned (b).”
 
-Formalized as $\OB(m \vee b)$. It seems rather odd to say that an obligation to mail the letter entails an obligation to mail the letter or burn it (where burning the letter is presumably forbidden), one that can be fulfilled by burning the letter, which invites from the offender: “Well at least I did one required thing by burning it”.
+Formalized as $\mathord{\textbf{O}\mathrm{B}}(m \vee b)$. It seems rather odd to say that an obligation to mail the letter entails an obligation to mail the letter or burn it (where burning the letter is presumably forbidden), one that can be fulfilled by burning the letter, which invites from the offender: “Well at least I did one required thing by burning it”.
 
 While weakening from $m$ to $m \vee b$ gives problems, similar issues arise when we weaken a conjunction to one of its conjuncts. This is illustrated by the famous *Good Samaritan Paradox* (Prior 1958)[^prior-1958]:[^note-85]
 
@@ -686,17 +686,17 @@ It is obligatory that Smith has been robbed.
 
 Supposing that Jones helps Smith who has been robbed if and only if Jones helps Smith and Smith has been robbed, it would appear that a correct way to symbolize (1) and (2) in SDLs is:
 
-$$\tag{\(1'\)} \OB (h \amp r) $$ $$\tag{\(2'\)} \OB r$$
+$$\tag{\(1'\)} \mathord{\textbf{O}\mathrm{B}} (h \mathbin{\&} r) $$ $$\tag{\(2'\)} \mathord{\textbf{O}\mathrm{B}} r$$
 
-By $\OB$-RM, $\OB(h \amp r)$ entails $\OB r$. However, it hardly seems that if helping the robbed man is obligatory it follows that his being robbed is likewise obligatory.[^note-86] A much-discussed, epistemic variant of the Good Samaritan is discussed in supplement G, the Paradox of Epistemic Obligation.
+By $\mathord{\textbf{O}\mathrm{B}}$-RM, $\mathord{\textbf{O}\mathrm{B}}(h \mathbin{\&} r)$ entails $\mathord{\textbf{O}\mathrm{B}} r$. However, it hardly seems that if helping the robbed man is obligatory it follows that his being robbed is likewise obligatory.[^note-86] A much-discussed, epistemic variant of the Good Samaritan is discussed in supplement G, the Paradox of Epistemic Obligation.
 
-There have been various responses to these RM-related paradoxes. Some defend RM and blame the Ross paradox on an elementary confusion (Føllesdal & Hilpinen 1971)[^føllesdal-1971][^hilpinen-1971] or cite pragmatic features to explain away the puzzle (Castañeda 1981)[^castañeda-1981]: no one would, e.g., merely utter the statement that John ought to mail or burn the letter, knowing that in fact John ought to just mail the letter. Similarly, it has been argued that the Good Samaritan paradox is really a conditional obligation paradox, and so RM is not the real source of the paradox (Castañeda 1981; Tomberlin 1981)[^castañeda-1981][^tomberlin-1981]. However, since these paradoxes all at least *appear* to depend on $\OB$-RM, a natural solution to the problems is to undercut the paradoxes by rejecting $\OB$-RM itself. Two accessible and closely related examples of approaches to deontic logic that reject $\OB$-RM from a principled philosophical perspective are Jackson 1985 and Goble 1990a.[^note-87] A third, somewhat different principled strategy is proposed in Cariani 2013 and studied in formal detail in Van De Putte 2019. Finally, in S. O. Hansson 1990, and more elaborately in S. O. Hansson 2001, S. O. Hansson develops systems of deontic logic where he analyzes prohibitive and prescriptive deontic notions in terms of abstract properties of various preference orderings (e.g., a normative status is prohibitive whenever anything worse than something that has that status also has it). He also sees $\OB$-RM as the main culprit in the paradoxes of standard deontic logic, and thus he methodically explores non-standard frameworks where $\OB$-RM is not sound.[^note-88]
+There have been various responses to these RM-related paradoxes. Some defend RM and blame the Ross paradox on an elementary confusion (Føllesdal & Hilpinen 1971)[^føllesdal-1971][^hilpinen-1971] or cite pragmatic features to explain away the puzzle (Castañeda 1981)[^castañeda-1981]: no one would, e.g., merely utter the statement that John ought to mail or burn the letter, knowing that in fact John ought to just mail the letter. Similarly, it has been argued that the Good Samaritan paradox is really a conditional obligation paradox, and so RM is not the real source of the paradox (Castañeda 1981; Tomberlin 1981)[^castañeda-1981][^tomberlin-1981]. However, since these paradoxes all at least *appear* to depend on $\mathord{\textbf{O}\mathrm{B}}$-RM, a natural solution to the problems is to undercut the paradoxes by rejecting $\mathord{\textbf{O}\mathrm{B}}$-RM itself. Two accessible and closely related examples of approaches to deontic logic that reject $\mathord{\textbf{O}\mathrm{B}}$-RM from a principled philosophical perspective are Jackson 1985 and Goble 1990a.[^note-87] A third, somewhat different principled strategy is proposed in Cariani 2013 and studied in formal detail in Van De Putte 2019. Finally, in S. O. Hansson 1990, and more elaborately in S. O. Hansson 2001, S. O. Hansson develops systems of deontic logic where he analyzes prohibitive and prescriptive deontic notions in terms of abstract properties of various preference orderings (e.g., a normative status is prohibitive whenever anything worse than something that has that status also has it). He also sees $\mathord{\textbf{O}\mathrm{B}}$-RM as the main culprit in the paradoxes of standard deontic logic, and thus he methodically explores non-standard frameworks where $\mathord{\textbf{O}\mathrm{B}}$-RM is not sound.[^note-88]
 
-One very general semantic framework for logics that can invalidate necessitation, inheritance, and/or other principles of normal modal logics is the neighborhood semantic framework.[^note-89]  A neighborhood semantics works with a set of possible worlds (just like Kripke-style semantics) but replaces the accessibility relation with a neighborhood function $\rN$ that maps every world $w$ onto a set of sets $X, Y,\ldots$ of possible worlds $\rN(w)$, often thought of as a set of propositions. On such a semantics, $\OB p$ is true at a world $w$ iff the set of all $p$-worlds is in the neighborhood of $w$, i.e.
+One very general semantic framework for logics that can invalidate necessitation, inheritance, and/or other principles of normal modal logics is the neighborhood semantic framework.[^note-89]  A neighborhood semantics works with a set of possible worlds (just like Kripke-style semantics) but replaces the accessibility relation with a neighborhood function $\mathrm{N}$ that maps every world $w$ onto a set of sets $X, Y,\ldots$ of possible worlds $\mathrm{N}(w)$, often thought of as a set of propositions. On such a semantics, $\mathord{\textbf{O}\mathrm{B}} p$ is true at a world $w$ iff the set of all $p$-worlds is in the neighborhood of $w$, i.e.
 
-$$ M, w \vDash \OB p \textrm{ iff } |p| \in \rN(w) $$
+$$ M, w \vDash \mathord{\textbf{O}\mathrm{B}} p \textrm{ iff } |p| \in \mathrm{N}(w) $$
 
-On the weakest logic characterized by such neighborhood models (the minimal “classical modal logic”, E), only $\OB$-RE is valid. Additional validities and rules can be obtained by imposing specific conditions on the neighborhood functions. Furthermore, neighborhood semantics can be naturally generalized to deal with conditional obligations (Chellas 1974, 1980)[^chellas-1974][^chellas-1980], and combined with semantic accounts of related concepts such as agency and ability (McNamara 2019)[^mcnamara-2019]. It can also accommodate conflict-tolerant logics, as we will see next.
+On the weakest logic characterized by such neighborhood models (the minimal “classical modal logic”, E), only $\mathord{\textbf{O}\mathrm{B}}$-RE is valid. Additional validities and rules can be obtained by imposing specific conditions on the neighborhood functions. Furthermore, neighborhood semantics can be naturally generalized to deal with conditional obligations (Chellas 1974, 1980)[^chellas-1974][^chellas-1980], and combined with semantic accounts of related concepts such as agency and ability (McNamara 2019)[^mcnamara-2019]. It can also accommodate conflict-tolerant logics, as we will see next.
 
 ### 6.4 Deontic Dilemmas and Conflict-Tolerant Deontic Logics: Rejecting NC
 
@@ -712,33 +712,33 @@ It is obligatory that I now do not meet Jones (say, as promised to Smith, anothe
 
 Here it would seem that I have a conflict of obligations, in fact a quite direct and explicit one, since what I promised one person would happen, I promised another would not happen. People do (e.g., under pressure or distraction) make conflicting promises (cf. conflicting appointments), and it appears that they incur conflicting obligations as a result.[^note-91] But consider the natural representation of these in SDLs:
 
-$$\tag{\(1'\)} \OB j$$ $$\tag{\(2'\)} \OB \neg j$$
+$$\tag{\(1'\)} \mathord{\textbf{O}\mathrm{B}} j$$ $$\tag{\(2'\)} \mathord{\textbf{O}\mathrm{B}} \neg j$$
 
-These premises are inconsistent in SDL. First, they are simply excluded by NC $(\OB p \rightarrow \neg \OB \neg p)$.[^note-92] But merely giving up NC is not sufficient. In fact, any normal modal logic (hence, any logic that contains K and Necessitation, or equivalently, $\OB$-RM, $\OB$-C, and $\OB$-RE based on PC) will generate deontic explosion:
+These premises are inconsistent in SDL. First, they are simply excluded by NC $(\mathord{\textbf{O}\mathrm{B}} p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p)$.[^note-92] But merely giving up NC is not sufficient. In fact, any normal modal logic (hence, any logic that contains K and Necessitation, or equivalently, $\mathord{\textbf{O}\mathrm{B}}$-RM, $\mathord{\textbf{O}\mathrm{B}}$-C, and $\mathord{\textbf{O}\mathrm{B}}$-RE based on PC) will generate deontic explosion:
 
 **(DEX)**
 
-For every $p, q: \OB p, \OB \neg p \vdash \OB q$.
+For every $p, q: \mathord{\textbf{O}\mathrm{B}} p, \mathord{\textbf{O}\mathrm{B}} \neg p \vdash \mathord{\textbf{O}\mathrm{B}} q$.
 
-In effect this means that once one has conflicting obligations, everything is obligatory. Apart from this trivializing aspect, the validity of $\OB$-RM and $\OB$-C also means that having two incompatible obligations implausibly reduces to having a single self-contradictory obligation, cf. supplement H, Collapse of conflicts into impossible obligations.
+In effect this means that once one has conflicting obligations, everything is obligatory. Apart from this trivializing aspect, the validity of $\mathord{\textbf{O}\mathrm{B}}$-RM and $\mathord{\textbf{O}\mathrm{B}}$-C also means that having two incompatible obligations implausibly reduces to having a single self-contradictory obligation, cf. supplement H, Collapse of conflicts into impossible obligations.
 
-As for $\OB$-N and $\OB$-RM, this problem can be tackled in various ways. Let us start with those who develop conflict-tolerant deontic logics, by giving up one or more of the aforementioned principles. This gives rise to three distinct classes of such logics:
+As for $\mathord{\textbf{O}\mathrm{B}}$-N and $\mathord{\textbf{O}\mathrm{B}}$-RM, this problem can be tackled in various ways. Let us start with those who develop conflict-tolerant deontic logics, by giving up one or more of the aforementioned principles. This gives rise to three distinct classes of such logics:
 
-* *Non-aggregative deontic logics*, which invalidate $\OB$-C (aka the Aggregation rule for OB). Here, the classical example is the logic $\bP$ (see, e.g., Goble 2003)[^goble-2003], which is characterized by various semantics that weaken specific features of SDL’s possible worlds-semantics.
-* *Inheritance-free deontic logics*, or logics that only satisfy a weakened form of $\OB$-RM. Here, Goble’s DPM-systems (Goble 2005)[^goble-2005] are particularly well-studied.
+* *Non-aggregative deontic logics*, which invalidate $\mathord{\textbf{O}\mathrm{B}}$-C (aka the Aggregation rule for OB). Here, the classical example is the logic $\mathord{\textbf{P}}$ (see, e.g., Goble 2003)[^goble-2003], which is characterized by various semantics that weaken specific features of SDL’s possible worlds-semantics.
+* *Inheritance-free deontic logics*, or logics that only satisfy a weakened form of $\mathord{\textbf{O}\mathrm{B}}$-RM. Here, Goble’s DPM-systems (Goble 2005)[^goble-2005] are particularly well-studied.
 * *Paraconsistent (and possibly relevant) deontic logics*, which refute the *Ex Falso Quodlibet* principle that underlies deontic explosion. These logics preserve the full “modal part” of SDL, at the cost of giving up on classicality for negation. Semantically, such logics can be obtained by allowing for non-classical (or so-called “impossible”) worlds in which, e.g., both $p$ and $\neg p$ can be true.
 
-However, giving up on any of these three principles may be too drastic. Suppose, e.g., that, apart from the obligations (1) and (2) mentioned above, I also face the obligation to visit Tom ($t$), and in case I visit Tom, to hand him over a letter from Jane ($l$). So we have as premises $\OB j$, $\OB \neg j$, $\OB t$, $\OB (t \rightarrow l)$. Suppose moreover that $t$ and $l$ are perfectly compatible with either of $j$ or $\neg j$. Then any of the three above-mentioned strategies would still invalidate the inference to $\OB l$: we can no longer infer that I ought to hand over the letter.
+However, giving up on any of these three principles may be too drastic. Suppose, e.g., that, apart from the obligations (1) and (2) mentioned above, I also face the obligation to visit Tom ($t$), and in case I visit Tom, to hand him over a letter from Jane ($l$). So we have as premises $\mathord{\textbf{O}\mathrm{B}} j$, $\mathord{\textbf{O}\mathrm{B}} \neg j$, $\mathord{\textbf{O}\mathrm{B}} t$, $\mathord{\textbf{O}\mathrm{B}} (t \rightarrow l)$. Suppose moreover that $t$ and $l$ are perfectly compatible with either of $j$ or $\neg j$. Then any of the three above-mentioned strategies would still invalidate the inference to $\mathord{\textbf{O}\mathrm{B}} l$: we can no longer infer that I ought to hand over the letter.
 
 More recently, it has been argued that by using a non-monotonic framework such as adaptive logics, one can accommodate deontic conflicts and yet retain most of the inferential power of SDL. The rough idea behind this account is that one only rejects certain principles of SDL when they concern obligations that are in fact conflicted (in view of the premises). See Goble 2013 and Van de Putte et al. (2021) for an overview of such adaptive deontic logics.
 
 Another shortcoming of most existing conflict-tolerant deontic logics is that they only focus on the above-mentioned paradigmatic case of binary conflicts between logically contradictory obligations. In contrast, conflicts often arise between obligations that are just incompatible in view of the circumstances one finds oneself in, and hence have a contingent basis.[^note-93] In principle, SDL would be perfectly fine with such “contingent” conflicts, and we could express them in an enriched language by formulas of the type
 
-$$\tag{DC} \OB p \amp \OB q \amp \neg \Diamond(p \amp q)$$
+$$\tag{DC} \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q \mathbin{\&} \neg \Diamond(p \mathbin{\&} q)$$
 
-However, (DC) in combination with ($\OB$-C) yields triviality as soon as we endorse a minimalistic version of Kant’s law that *ought implies can*:
+However, (DC) in combination with ($\mathord{\textbf{O}\mathrm{B}}$-C) yields triviality as soon as we endorse a minimalistic version of Kant’s law that *ought implies can*:
 
-$$\tag{OiC} \OB p \rightarrow \Diamond p$$
+$$\tag{OiC} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \Diamond p$$
 
 Similar problems arise if we try to formalize contingent deontic conflicts following the Andersonian-Kangerian reduction, as shown in supplement I, A puzzle surrounding Kant’s law.
 
@@ -755,9 +755,9 @@ If we define an “obligations dilemma” as a conflict of obligations where nei
 
 ### 6.5 Hyperintensionality of Deontic Modals and Truthmaker Semantics
 
-Recently, the puzzles related to $\OB$-NEC, Inheritance, and Deontic Explosion have been taken to reflect a more general (alleged) feature of deontic modals, i.e., their *hyperintensionality*. In the syntactic sense, a modal operator is hyperintensional if it is not closed under the replacement of classical, truth-functionally equivalent formulas. On this view, $\OB p$ is, e.g., not equivalent to $\OB$ $((p \amp q) \vee(p \amp \neg q))$, even if the truth of $p$ always coincides with the truth of $(p \amp q) \vee(p \amp \neg q)$. Semantically, this means that such an operator cannot be interpreted as an intensional modal operator, using (classical) possible-worlds semantics.
+Recently, the puzzles related to $\mathord{\textbf{O}\mathrm{B}}$-NEC, Inheritance, and Deontic Explosion have been taken to reflect a more general (alleged) feature of deontic modals, i.e., their *hyperintensionality*. In the syntactic sense, a modal operator is hyperintensional if it is not closed under the replacement of classical, truth-functionally equivalent formulas. On this view, $\mathord{\textbf{O}\mathrm{B}} p$ is, e.g., not equivalent to $\mathord{\textbf{O}\mathrm{B}}$ $((p \mathbin{\&} q) \vee(p \mathbin{\&} \neg q))$, even if the truth of $p$ always coincides with the truth of $(p \mathbin{\&} q) \vee(p \mathbin{\&} \neg q)$. Semantically, this means that such an operator cannot be interpreted as an intensional modal operator, using (classical) possible-worlds semantics.
 
-A promising recent semantic framework for hyperintensional logics is that of truthmaker semantics (Fine 2017)[^fine-2017]. On such a semantics, propositions are interpreted by “truthmakers”, resp. “falsemakers” rather than sets of worlds, where these entities are related to one another in terms of a mereological (parthood) relation. For instance, a truthmaker for “it rains” would be simply a state of it’s raining, nothing less and nothing more. A truthmaker for “(it rains and the sun shines) or (it rains and the sun does not shine)” can be either of two things: a fusion of a state of it’s raining with a state of the sun’s shining, or a fusion of a state of it’s raining with a state of the sun’s not shining (and hence, the latter, a falsemaker of “the sun shines”). Formally, the set of truthmakers of $p$ may, e.g., be $\{X, X'\}$, while the set of truthmakers of $(p \amp q) \vee(p \amp \neg q)$ may be $\{X*Y,$ $X*Z,$ $X'*Z,$ $X'*Z\}$, with the “\*” symbol denoting a fusion operation.[^note-96] Fine applied this framework to the logic of imperatives and to deontic logic proper in a series of papers (Fine 2018a,b)[^fine-2018a] where “actions” play the role usually played by truthmakers in the semantics of indicative sentences, and analogous to the truthmaking and falsemaking relations between truthmakers and propositions, such actions can be either in compliance with or contravening a given command. For instance, the imperative “Sing or dance!” is interpreted in terms of (a) the actions that are in (exact) compliance with it, and (b) the actions that are in (exact) contravention of it. For the case of conditional obligations, additional complications arise, as one may also *avoid* a conditional by making its antecedent false.[^note-97] Similar ideas, though worked out in different ways, can be found in Anglberger and Korbmacher 2020, which also relate truthmaker semantics to Goble’s logic BDL from Goble 2013. See also Fine’s more recent extensions in Fine 2025. For a full-fledged discussion of the hyperintensionality of normativity and formal approaches to it, see Faroldi 2019.
+A promising recent semantic framework for hyperintensional logics is that of truthmaker semantics (Fine 2017)[^fine-2017]. On such a semantics, propositions are interpreted by “truthmakers”, resp. “falsemakers” rather than sets of worlds, where these entities are related to one another in terms of a mereological (parthood) relation. For instance, a truthmaker for “it rains” would be simply a state of it’s raining, nothing less and nothing more. A truthmaker for “(it rains and the sun shines) or (it rains and the sun does not shine)” can be either of two things: a fusion of a state of it’s raining with a state of the sun’s shining, or a fusion of a state of it’s raining with a state of the sun’s not shining (and hence, the latter, a falsemaker of “the sun shines”). Formally, the set of truthmakers of $p$ may, e.g., be $\{X, X'\}$, while the set of truthmakers of $(p \mathbin{\&} q) \vee(p \mathbin{\&} \neg q)$ may be $\{X*Y,$ $X*Z,$ $X'*Z,$ $X'*Z\}$, with the “\*” symbol denoting a fusion operation.[^note-96] Fine applied this framework to the logic of imperatives and to deontic logic proper in a series of papers (Fine 2018a,b)[^fine-2018a] where “actions” play the role usually played by truthmakers in the semantics of indicative sentences, and analogous to the truthmaking and falsemaking relations between truthmakers and propositions, such actions can be either in compliance with or contravening a given command. For instance, the imperative “Sing or dance!” is interpreted in terms of (a) the actions that are in (exact) compliance with it, and (b) the actions that are in (exact) contravention of it. For the case of conditional obligations, additional complications arise, as one may also *avoid* a conditional by making its antecedent false.[^note-97] Similar ideas, though worked out in different ways, can be found in Anglberger and Korbmacher 2020, which also relate truthmaker semantics to Goble’s logic BDL from Goble 2013. See also Fine’s more recent extensions in Fine 2025. For a full-fledged discussion of the hyperintensionality of normativity and formal approaches to it, see Faroldi 2019.
 
 ## 7. Conclusion
 
@@ -805,7 +805,7 @@ Various people have helped with this and prior renditions. We thank Ruth Barcan 
 
 [^note-9]: For some deontic schemes in Islamic thought, see Carney 1983, Reinhart 1983, Hourani 1985, and Rahman et al. 2019, Rahman et al. 2022.
 
-[^note-10]: Deontic operators will appear with an initial boldface letter. These abbreviations are not standard. “O” is routinely used instead of “$\OB$”, and “O” is often read as “It ought to be the case that”, “P” is used instead of “$\PE$”, and if used at all, “F” (for “forbidden”) is used instead of “$\IM$” and “I” (for “indifference”) is used instead of “$\OP$”. Deontic non-necessity, here denoted by “$\OM$” is seldom labeled, and likewise for non-optionality. The double letter choices used here are easy mnemonics expressing *all six* basic conditions, and they will facilitate later discussion involving just what notions to take SDL and kin to be modeling, and how it might be enriched to handle other related normative notions. Both deontic logic and ethical theory are fraught with difficulties when it comes to interchanging allegedly equivalent expressions for one another. Here we choose to read the primitive operator as “it is obligatory that” so that all continuity with permissibility, impermissibility, and optionality is retained. “It is obligatory that” may also be read personally, but non-agentially as “it is obligatory *for Jones* that”. (See Krogh & Herrestad 1996 and McNamara 2004a.)[^krogh-1996][^mcnamara-2004a] We will return to these issues again in Section 5.2.
+[^note-10]: Deontic operators will appear with an initial boldface letter. These abbreviations are not standard. “O” is routinely used instead of “$\mathord{\textbf{O}\mathrm{B}}$”, and “O” is often read as “It ought to be the case that”, “P” is used instead of “$\mathord{\textbf{P}\mathrm{E}}$”, and if used at all, “F” (for “forbidden”) is used instead of “$\mathord{\textbf{I}\mathrm{M}}$” and “I” (for “indifference”) is used instead of “$\mathord{\textbf{O}\mathrm{P}}$”. Deontic non-necessity, here denoted by “$\mathord{\textbf{O}\mathrm{M}}$” is seldom labeled, and likewise for non-optionality. The double letter choices used here are easy mnemonics expressing *all six* basic conditions, and they will facilitate later discussion involving just what notions to take SDL and kin to be modeling, and how it might be enriched to handle other related normative notions. Both deontic logic and ethical theory are fraught with difficulties when it comes to interchanging allegedly equivalent expressions for one another. Here we choose to read the primitive operator as “it is obligatory that” so that all continuity with permissibility, impermissibility, and optionality is retained. “It is obligatory that” may also be read personally, but non-agentially as “it is obligatory *for Jones* that”. (See Krogh & Herrestad 1996 and McNamara 2004a.)[^krogh-1996][^mcnamara-2004a] We will return to these issues again in Section 5.2.
 
 [^note-11]: In this essay we will slide over the distinction between abbreviational definitions of operators not officially in the formal language, and axiom systems with languages containing these operators, and axioms directly encoding the force of such definitions as equivalences.
 
@@ -817,21 +817,21 @@ Various people have helped with this and prior renditions. We thank Ruth Barcan 
 
 [^note-15]: The logic of Mally 1926 endorsed the first formula above. Mally reluctantly embraced it since it followed from premises that seemed faultless to him. See the entry on [Mally’s deontic logic](../m/mally-deontic.md).
 
-[^note-16]: In a monadic system one can easily *define* dyadic deontic operators *of sorts* Hintikka 1971. For example, we might define “deontic implication” as $\OB (p \rightarrow q)$ . We will consider non-monadic systems in Section 4.
+[^note-16]: In a monadic system one can easily *define* dyadic deontic operators *of sorts* Hintikka 1971. For example, we might define “deontic implication” as $\mathord{\textbf{O}\mathrm{B}} (p \rightarrow q)$ . We will consider non-monadic systems in Section 4.
 
 [^note-17]: “$\vdash$“ before a formula indicates it is a theorem of the relevant system.
 
 [^note-18]: Note that this axiomatization, and all others here, use “axiom schemata”: schematic specifications by syntactic pattern of classes of axioms (rather than particular axioms generalized via a substitution rule). We will nonetheless slough over the distinction here and often refer to such schemes as just “axioms”.
 
-[^note-19]: Compare the rule that contradictions are not permissible: if $\vdash \neg p$ then $\vdash \neg \PE p$. $\OB$-NEC is often said to be equivalent to “not everything is permissible”, and thus to rule out only “normative systems” that have no normative force at all.
+[^note-19]: Compare the rule that contradictions are not permissible: if $\vdash \neg p$ then $\vdash \neg \mathord{\textbf{P}\mathrm{E}} p$. $\mathord{\textbf{O}\mathrm{B}}$-NEC is often said to be equivalent to “not everything is permissible”, and thus to rule out only “normative systems” that have no normative force at all.
 
 [^note-20]: SDL is a normal modal logic often called “D” (for “Deontic”) or “KD”, and the “No Conflicts” axiom, NC, is often referred to as the “D axiom”, in the context of normal modal logics, the characteristic axiom of system D.
 
-[^note-21]: $\OB$-OD should not be confused with NC. $\OB$-OD asserts that no single logical contradiction can be obligatory, whereas NC asserts that there can no (binary) deontic conflicts.
+[^note-21]: $\mathord{\textbf{O}\mathrm{B}}$-OD should not be confused with NC. $\mathord{\textbf{O}\mathrm{B}}$-OD asserts that no single logical contradiction can be obligatory, whereas NC asserts that there can no (binary) deontic conflicts.
 
-[^note-22]: $\OB$-RE is the fundamental rule for “Classical Systems of modal logic”, a class that includes normal modal logics as a proper subset. See Chellas 1980 and Pacuit 2017.
+[^note-22]: $\mathord{\textbf{O}\mathrm{B}}$-RE is the fundamental rule for “Classical Systems of modal logic”, a class that includes normal modal logics as a proper subset. See Chellas 1980 and Pacuit 2017.
 
-[^note-23]: For $\OB(\OB p \rightarrow p) \rightarrow(\OB \OB p \rightarrow \OB p)$ is just a special instance of $\OB$-K.
+[^note-23]: For $\mathord{\textbf{O}\mathrm{B}}(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p) \rightarrow(\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} p)$ is just a special instance of $\mathord{\textbf{O}\mathrm{B}}$-K.
 
 [^note-24]: See Chellas 1980, 193–194, for a concise critical discussion of the comparative plausibility of these two formulas. (The chapters on deontic logic in this seminal textbook are gems.)
 
@@ -839,15 +839,15 @@ Various people have helped with this and prior renditions. We thank Ruth Barcan 
 
 [^note-26]: Symbolically formulated, these are:
 
-$$\begin{align} \tag*{DS} (\OB p &\leftrightarrow \neg \OM p) \amp (\IM p \leftrightarrow \neg \PE p) \amp \neg(\OB p \amp \IM p) \\ & {} \amp \neg(\neg \PE p \amp \neg \OM p) \amp (\OB p \rightarrow \PE p) \amp (\IM p \rightarrow \OM p).\\ \end{align} $$ $$\begin{align} \tag*{TTC} (\OB p \vee \OP p &\vee \IM p) \amp \neg(\OB p \amp \IM p) \\ &{} \amp \neg(\OB p \amp \OP p) \amp \neg(\OP p \amp \IM p). \end{align} $$
+$$\begin{align} \tag*{DS} (\mathord{\textbf{O}\mathrm{B}} p &\leftrightarrow \neg \mathord{\textbf{O}\mathrm{M}} p) \mathbin{\&} (\mathord{\textbf{I}\mathrm{M}} p \leftrightarrow \neg \mathord{\textbf{P}\mathrm{E}} p) \mathbin{\&} \neg(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{I}\mathrm{M}} p) \\ & {} \mathbin{\&} \neg(\neg \mathord{\textbf{P}\mathrm{E}} p \mathbin{\&} \neg \mathord{\textbf{O}\mathrm{M}} p) \mathbin{\&} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{P}\mathrm{E}} p) \mathbin{\&} (\mathord{\textbf{I}\mathrm{M}} p \rightarrow \mathord{\textbf{O}\mathrm{M}} p).\\ \end{align} $$ $$\begin{align} \tag*{TTC} (\mathord{\textbf{O}\mathrm{B}} p \vee \mathord{\textbf{O}\mathrm{P}} p &\vee \mathord{\textbf{I}\mathrm{M}} p) \mathbin{\&} \neg(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{I}\mathrm{M}} p) \\ &{} \mathbin{\&} \neg(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{P}} p) \mathbin{\&} \neg(\mathord{\textbf{O}\mathrm{P}} p \mathbin{\&} \mathord{\textbf{I}\mathrm{M}} p). \end{align} $$
 
 [^note-27]: For in primitive notation, DS becomes
 
-$$\begin{align} (\OB p &\leftrightarrow \neg \neg \OB p) \amp (\OB \neg p \leftrightarrow \neg \neg \OB \neg p) \amp \neg(\OB p \amp \OB \neg p) \\ & {} \amp \neg(\neg \neg \OB \neg p \amp \neg \neg \OB p) \amp (\OB p \rightarrow \neg \OB \neg p) \\ & {} \amp (\OB \neg p \rightarrow \neg \OB p), \end{align}$$
+$$\begin{align} (\mathord{\textbf{O}\mathrm{B}} p &\leftrightarrow \neg \neg \mathord{\textbf{O}\mathrm{B}} p) \mathbin{\&} (\mathord{\textbf{O}\mathrm{B}} \neg p \leftrightarrow \neg \neg \mathord{\textbf{O}\mathrm{B}} \neg p) \mathbin{\&} \neg(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p) \\ & {} \mathbin{\&} \neg(\neg \neg \mathord{\textbf{O}\mathrm{B}} \neg p \mathbin{\&} \neg \neg \mathord{\textbf{O}\mathrm{B}} p) \mathbin{\&} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p) \\ & {} \mathbin{\&} (\mathord{\textbf{O}\mathrm{B}} \neg p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} p), \end{align}$$
 
 and although the first two conjuncts are tautologies, the remaining four are each tautologically equivalent to NC above. Similarly, TTC becomes
 
-$$\begin{align} (\OB p &\vee(\neg \OB p \amp \neg \OB \neg p) \vee \OB \neg p) \\ &{} \amp [\neg(\OB p \amp \OB \neg p) \amp \neg(\OB p \amp (\neg \OB p \amp \neg \OB \neg p)) \\ &{} \quad\: {} \amp \neg((\neg \OB p \amp \neg \OB \neg p) \amp \OB \neg p)], \end{align} $$
+$$\begin{align} (\mathord{\textbf{O}\mathrm{B}} p &\vee(\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{O}\mathrm{B}} \neg p) \vee \mathord{\textbf{O}\mathrm{B}} \neg p) \\ &{} \mathbin{\&} [\neg(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p) \mathbin{\&} \neg(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} (\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{O}\mathrm{B}} \neg p)) \\ &{} \quad\: {} \mathbin{\&} \neg((\neg \mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \neg \mathord{\textbf{O}\mathrm{B}} \neg p) \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p)], \end{align} $$
 
 and although the exhaustiveness clause is tautological, as are the last two conjuncts of the exclusiveness clause, the first conjunct of that clause is just NC again.
 
@@ -865,29 +865,29 @@ and although the exhaustiveness clause is tautological, as are the last two conj
 
 [^note-34]: K is the basic (weakest) normal modal logic. (See Chellas 1980, or the entry [modal logic](../l/logic-modal.md).)[^chellas-1980] Traditionally, and in keeping with the intended interpretation of modal operators when employed for the reduction, the underlying modal logic had T as a theorem, indicating that necessity is here truth-implicating. We begin with K instead because T generates a system *stronger* than SDL. We will look at the addition of T shortly. Åqvist 2002 is an excellent source on the meta-theory of the relationship between SDL-ish deontic logics and corresponding Andersonian-Kangerian modal logics, as well as the main dyadic (primitive conditional operator) versions of these logics. Smiley 1963 is a landmark in the comparative study of such deontic systems.
 
-[^note-35]: First consider the very simple proof of a mixed formula $\OB d$: By PC, we have $d \rightarrow d$ as a theorem. Then by NEC, it follows that $\Box(d \rightarrow d)$, that is, $\OB d$. Next consider a proof of a key formula of SDL, NC, $\OB p \rightarrow \neg \OB \neg p$. As usual, in proofs with deontic operators, we make free use of the rules and theorems that carry over from the normal modal logic K. For reductio, assume $\neg(\OB p \rightarrow \neg \OB \neg p)$, that is,
+[^note-35]: First consider the very simple proof of a mixed formula $\mathord{\textbf{O}\mathrm{B}} d$: By PC, we have $d \rightarrow d$ as a theorem. Then by NEC, it follows that $\Box(d \rightarrow d)$, that is, $\mathord{\textbf{O}\mathrm{B}} d$. Next consider a proof of a key formula of SDL, NC, $\mathord{\textbf{O}\mathrm{B}} p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p$. As usual, in proofs with deontic operators, we make free use of the rules and theorems that carry over from the normal modal logic K. For reductio, assume $\neg(\mathord{\textbf{O}\mathrm{B}} p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p)$, that is,
 
 $$\neg(\Box(d\rightarrow p) \rightarrow \neg \Box(d\rightarrow \neg p)).$$
 
 So
 
-$$\Box(d \rightarrow p) \amp \Box(d \rightarrow \neg p).$$
+$$\Box(d \rightarrow p) \mathbin{\&} \Box(d \rightarrow \neg p).$$
 
-and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. But then along with $\Diamond d, \Diamond(p \amp \neg p)$ follows in modal logic K. Yet it is a theorem of K that $\neg \Diamond(p \amp \neg p)$, so we get a contradiction.
+and then from the modal logic K, $\Box(d \rightarrow(p \mathbin{\&} \neg p))$ follows. But then along with $\Diamond d, \Diamond(p \mathbin{\&} \neg p)$ follows in modal logic K. Yet it is a theorem of K that $\neg \Diamond(p \mathbin{\&} \neg p)$, so we get a contradiction.
 
 [^note-36]: See for example Åqvist 2002 or Åqvist 1987.
 
 [^note-37]: Scare quotes because *Kant’s* law is more accurately rendered as involving agency (if Doe is obligated to bring something about then Doe is able to do so), but the label is often used in deontic logic for almost any implication from something’s being obligatory to something’s being possible, roughly any formula that comes close to saying “if obligatory $p$ then possible (in some sense) *p"*.
 
-[^note-38]: We proved the first above, and given our definition of $\OB$, RM′ and NEC′ follow from standard features of the modal logic K alone, but Kant’s Law and NC′ also depend on the distinctive deontic axiom, $\Diamond d$.
+[^note-38]: We proved the first above, and given our definition of $\mathord{\textbf{O}\mathrm{B}}$, RM′ and NEC′ follow from standard features of the modal logic K alone, but Kant’s Law and NC′ also depend on the distinctive deontic axiom, $\Diamond d$.
 
-[^note-39]: By T, $\vdash \Box(d \rightarrow p) \rightarrow(d \rightarrow p)$. Then by PC, we get $\vdash d \rightarrow[\Box(d \rightarrow p) \rightarrow p]$. From this, by NEC, we have $\vdash \Box(d \rightarrow[\Box(d \rightarrow p) \rightarrow p])$, that is, $\OB (\OB p \rightarrow p)$, by definition of $\OB$.
+[^note-39]: By T, $\vdash \Box(d \rightarrow p) \rightarrow(d \rightarrow p)$. Then by PC, we get $\vdash d \rightarrow[\Box(d \rightarrow p) \rightarrow p]$. From this, by NEC, we have $\vdash \Box(d \rightarrow[\Box(d \rightarrow p) \rightarrow p])$, that is, $\mathord{\textbf{O}\mathrm{B}} (\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$, by definition of $\mathord{\textbf{O}\mathrm{B}}$.
 
-[^note-40]: Anderson was famous as a founding figure in [relevance logic](../l/logic-relevance.md) (Anderson 1967)[^anderson-1967], and along with using strict implication, $\Box(p \rightarrow q)$, he also explored the use of a relevant (and thus neither material nor strict) implication, $\Rightarrow$, to express the reduction as: $\OB p \eqdf \neg p \Rightarrow s$. (See Anderson 1967 , where a system called “R” of “relevant implication” is favored. A bit more on this can be found within the entry on [Mally’s deontic logic](../m/mally-deontic.md). See further references there.)[^anderson-1967] These alternatives reﬂect the fact that there is an issue in both Kanger’s and Anderson’s strict necessitation (or entailment) approaches of just what notion of “necessity” is involved in claiming that meetings all normative demands (or avoiding the sanction) in some sense *necessitates* p.
+[^note-40]: Anderson was famous as a founding figure in [relevance logic](../l/logic-relevance.md) (Anderson 1967)[^anderson-1967], and along with using strict implication, $\Box(p \rightarrow q)$, he also explored the use of a relevant (and thus neither material nor strict) implication, $\Rightarrow$, to express the reduction as: $\mathord{\textbf{O}\mathrm{B}} p \stackrel{\tiny\textit{def}}{=} \neg p \Rightarrow s$. (See Anderson 1967 , where a system called “R” of “relevant implication” is favored. A bit more on this can be found within the entry on [Mally’s deontic logic](../m/mally-deontic.md). See further references there.)[^anderson-1967] These alternatives reﬂect the fact that there is an issue in both Kanger’s and Anderson’s strict necessitation (or entailment) approaches of just what notion of “necessity” is involved in claiming that meetings all normative demands (or avoiding the sanction) in some sense *necessitates* p.
 
 [^note-41]: Note that this means that, for generality, we assume that what is possible may vary from one world to another. This is standard in this sort of semantics for modal logics. For example, if we wanted to model physical possibility and necessity, what is physically possible for our world, may not be so for some other logically possible world with different fundamental physical laws than ours. By adding certain constraints, we can generate a picture where what is possible does not vary at all from one world to another. See the entry on [modal logic](../l/logic-modal.md).
 
-[^note-42]: More explicitly, since $\OB p \eqdf \Box(d \rightarrow p)$, we need only look at $\Box(d \rightarrow p)$. The latter will be true at a world $i$, iff $(d \rightarrow p)$ is true at all the $i$-accessible worlds. But given the truth-conditions for the material conditional “$\rightarrow$“, that just amounts to saying $p$ is true at all those $i$-accessible worlds (if any) where $d$ is true, which in turn holds iff $p$ is true at all the $i$-accessible worlds falling within DEM, i.e., at their intersection (which is non-empty by strong seriality). Similarly for the other deontic operators.
+[^note-42]: More explicitly, since $\mathord{\textbf{O}\mathrm{B}} p \stackrel{\tiny\textit{def}}{=} \Box(d \rightarrow p)$, we need only look at $\Box(d \rightarrow p)$. The latter will be true at a world $i$, iff $(d \rightarrow p)$ is true at all the $i$-accessible worlds. But given the truth-conditions for the material conditional “$\rightarrow$“, that just amounts to saying $p$ is true at all those $i$-accessible worlds (if any) where $d$ is true, which in turn holds iff $p$ is true at all the $i$-accessible worlds falling within DEM, i.e., at their intersection (which is non-empty by strong seriality). Similarly for the other deontic operators.
 
 [^note-43]: A more dramatic case is the Gentle Murderer Paradox (Forrester 1984)[^forrester-1984], which concerns the obligation to kill gently, in case one will violate the obligation to not kill at all. Prakken and Sergot 1996 presented a famous variant that avoids temporal or agential solutions to the contrary-to-duty paradox, involving stative regulations for a housing community: there must be no fence; if there is a fence, it must be white. (A forerunner of CTDs is the “paradox of derived obligation/commitment” Prior 1954.)[^prior-1954]
 
@@ -897,9 +897,9 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-46]: The turnstile is sometimes replaced with a material conditional symbol, and then FD/DD appear as axioms or theorems.
 
-[^note-47]: Smith 1994 notes that adding factual detachment to SDL with $\OB (q\mid p)$ interpreted as $\OB (p \rightarrow q)$, yields Mally’s problem: $\vdash \OB p \leftrightarrow p$. Smith, crediting Andrew Jones, shows that already in PC, $\OB$-D, $\OB$-RE, and FD yields $\OB p \rightarrow p$, which is still enough to make Voltaire, who chastised Leibniz for claiming this was the best of all possible words, grin. Clearly a non-material conditional is essential for this camp.
+[^note-47]: Smith 1994 notes that adding factual detachment to SDL with $\mathord{\textbf{O}\mathrm{B}} (q\mid p)$ interpreted as $\mathord{\textbf{O}\mathrm{B}} (p \rightarrow q)$, yields Mally’s problem: $\vdash \mathord{\textbf{O}\mathrm{B}} p \leftrightarrow p$. Smith, crediting Andrew Jones, shows that already in PC, $\mathord{\textbf{O}\mathrm{B}}$-D, $\mathord{\textbf{O}\mathrm{B}}$-RE, and FD yields $\mathord{\textbf{O}\mathrm{B}} p \rightarrow p$, which is still enough to make Voltaire, who chastised Leibniz for claiming this was the best of all possible words, grin. Clearly a non-material conditional is essential for this camp.
 
-[^note-48]: Mott 1973 and Chellas 1974 (and Chellas 1980)[^chellas-1980], and Thomason 1981b are early advocates for analyses of the puzzle that combine a *non-material* conditional and a *unary* deontic operator to form a genuine componential compound, $p \Rightarrow \OB q$, for representing conditionals like (3) above. DeCew 1981 is an important early critical response to this sort of approach. Tomberlin 1981 contains an influential informal discussion of various approaches. Bonevac 1998 argues against taking conditional obligation to be a primitive non-componential dyadic operator, suggesting roughly that techniques like those developed in AI (e.g., Brewka 1989)[^brewka-1989] for defeasible reasoning suffice for handling woes with CTDs. Smith (1993, 1994)[^smith-1993][^smith-1994], in contrast, stresses the difference between violability and defeasibility, and the relevance of the former rather than the latter to CTDs.
+[^note-48]: Mott 1973 and Chellas 1974 (and Chellas 1980)[^chellas-1980], and Thomason 1981b are early advocates for analyses of the puzzle that combine a *non-material* conditional and a *unary* deontic operator to form a genuine componential compound, $p \Rightarrow \mathord{\textbf{O}\mathrm{B}} q$, for representing conditionals like (3) above. DeCew 1981 is an important early critical response to this sort of approach. Tomberlin 1981 contains an influential informal discussion of various approaches. Bonevac 1998 argues against taking conditional obligation to be a primitive non-componential dyadic operator, suggesting roughly that techniques like those developed in AI (e.g., Brewka 1989)[^brewka-1989] for defeasible reasoning suffice for handling woes with CTDs. Smith (1993, 1994)[^smith-1993][^smith-1994], in contrast, stresses the difference between violability and defeasibility, and the relevance of the former rather than the latter to CTDs.
 
 [^note-49]: See Van Eck 1982.
 
@@ -909,7 +909,7 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-52]: As Makinson 1993 notes, it was also a forerunner of semantics for defeasible conditionals generally (cf. “if $p$, normally $q$”).
 
-[^note-53]: In Benthem, Grossi, & Liu 2014, it is shown how Hansson-style deontic operators are definable in a richer language featuring normal modal operators that talk about “what is true at all worlds at least as good as the present one”. There, detachment is modeled as a dynamic operation: the formula $\OB (p\mid q) \rightarrow[!q]\OB p$ expresses that, if $p$ is obligatory conditional on $q$, then a public announcement of $q$ makes $p$ obligatory simpliciter. Liu 2011 provides an impressively systematic exploration of these and related ideas. See the entry on [dynamic epistemic logic](../d/dynamic-epistemic.md) for an introduction to dynamic operations (including public announcements) on possible worlds models.
+[^note-53]: In Benthem, Grossi, & Liu 2014, it is shown how Hansson-style deontic operators are definable in a richer language featuring normal modal operators that talk about “what is true at all worlds at least as good as the present one”. There, detachment is modeled as a dynamic operation: the formula $\mathord{\textbf{O}\mathrm{B}} (p\mid q) \rightarrow[!q]\mathord{\textbf{O}\mathrm{B}} p$ expresses that, if $p$ is obligatory conditional on $q$, then a public announcement of $q$ makes $p$ obligatory simpliciter. Liu 2011 provides an impressively systematic exploration of these and related ideas. See the entry on [dynamic epistemic logic](../d/dynamic-epistemic.md) for an introduction to dynamic operations (including public announcements) on possible worlds models.
 
 [^note-54]: The idea is perhaps implicit in B. Hansson 1969 [1971]; it is argued for explicitly in Greenspan 1975, and adopted by many since.
 
@@ -925,13 +925,13 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-60]: The material discussed in this section were introduced in Kanger 1957 [1971] and Kanger & Kanger 1966 [1972]. For the sake of simplicity, we focus here on some basic syntactic principles of such logics. Some key references for the logic of agency are Belnap & Perloff 1988; Belnap 1991; Belnap et al. 2001; Elgesem 1993, 1997; Hilpinen 1997a, 1997b; Segerberg 1982, 1989, 1992.
 
-[^note-61]: With two or more agents, we would need to represent agents explicitly: $\BA_s p$, $\BA_{s'} p$, etc. “E” has often been used for this operator.
+[^note-61]: With two or more agents, we would need to represent agents explicitly: $\mathord{\textbf{B}\mathrm{A}}_s p$, $\mathord{\textbf{B}\mathrm{A}}_{s'} p$, etc. “E” has often been used for this operator.
 
 [^note-62]: This “passivity” terminology, although used elsewhere, is perhaps not ideal and can’t seriously be viewed as an analysis of “passivity” per se, since one might bring about neither a proposition nor its negation, and yet be quite influential regarding it (e.g., intentionally and actively increasing its probability without making it happen), thus the longer and more cumbersome expression.
 
 [^note-63]: Note that one can introduce rough analogues to our traditional definitional schemes for deontic operators (cf. Section 2 of this entry), giving rise to other agential operators.
 
-[^note-64]: However, see Section 6.4 for arguments against $\OB$-RE and for the hyperintensionality of deontic operators.
+[^note-64]: However, see Section 6.4 for arguments against $\mathord{\textbf{O}\mathrm{B}}$-RE and for the hyperintensionality of deontic operators.
 
 [^note-65]: The idea discussed in this section was introduced in Meinong 1894 [1968], 1917 [1972] and Chisholm 1963b, 1964, 1974. Chisholm attributes the idea to Nicolai Hartmann.
 
@@ -953,7 +953,7 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-74]: See also Alchourrón & Bulygin 1971.
 
-[^note-75]: If one were to also reject the latter claim but keep full SDL, the modality $\NS$ should become non-normal: necessitation for it would have to be rejected. See Section 6.3 for a discussion of (deontic) necessitation and semantics that allow one to get rid of it.
+[^note-75]: If one were to also reject the latter claim but keep full SDL, the modality $\mathord{\textbf{N}\mathrm{S}}$ should become non-normal: necessitation for it would have to be rejected. See Section 6.3 for a discussion of (deontic) necessitation and semantics that allow one to get rid of it.
 
 [^note-76]: Two classics on time and deontic logic are Thomason 1981a, 1981b, where temporal and deontic interactions are discussed, including a distinction between *deliberative “ought”s* (future-oriented/decision-oriented “ought”s) versus judgmental “ought”s (past present or future oriented “ought”s from an purely evaluative, rather than action-oriented perspective). (Cf. the notion of “cues” for action in Van Eck 1982)[^van-1982]. Some other important earlier entries are Loewer & Belzer 1983; Åqvist & Hoepelman 1981; and Chellas 1969. For a sample of some more recent work, see Bailhache 1998, as well as Brown 1996a for an attempt to develop a diachronic logic of obligations, representing obligations coming to be, and being discharged over time, where, for example, someone can now have an obligation to bring about p only if p is (now) false. See Governatori, Hulstijn, et al. 2007 for a typology of deadlines framed in a modal temporal defeasible logic.
 
@@ -971,11 +971,11 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-83]: In Kulicki & Trypuz 2017, a logic is proposed that combines both deontic claims about states of affairs and deontic claims about actions, and allows one to study their interrelation through principles such as “if action a necessarily results in a state of affairs that is forbidden, then action a is also forbidden.” Other recent papers that combine deontic logics of actions and states of affairs with PDL-like modalities for action types are Craven & Sergot 2008; Canavotto & Giordani 2019; and Ju & van Eijck 2019; Ju and Nygren 2023.
 
-[^note-84]: Von Wright 1951a notes that since the denial of $\neg \OB\top$ is provably equivalent to $\PE\bot$ (given the traditional definitional scheme and $\OB$-RE), and since both $\OB\top$ and $\PE\bot$ are odd, we should opt for a “principle of contingency”, which says that $\OB\top$ and $\PE\bot$ are both logically contingent. Von Wright 1963 argues that $\OB\top$ (and $\PE\top$) do not express real prescriptions (pp.152-4). Føllesdal & Hilpinen 1971 suggests that excluding $\OB$-N only excludes “*empty* normative systems” (i.e., normative systems with no obligations), and perhaps not even that, since no one can fail to fulfill $\OB\top$ anyway, so why worry, cf. Prior 1958. However, since it is dubious that anyone can bring it about that $\top$, it would seem to be equally dubious that anyone can “fulfill” $\OB\top$, and thus matters are not so simple. al-Hibri 1978 discusses various early takes on this problem, rejects $\OB$-N, and later develops a deontic logic without it. Note that similar observations can be coined in terms of “violations”, a notion central to CTDs. Von Wright 1963 comes close to endorsing violability as essential to any obligation (1963: 154), but the context there is more complex and less straightforward. Jones & Pörn 1985 explicitly rejects $\OB$-N for “ought”, taking violability to be essential to what people ought to do.
+[^note-84]: Von Wright 1951a notes that since the denial of $\neg \mathord{\textbf{O}\mathrm{B}}\top$ is provably equivalent to $\mathord{\textbf{P}\mathrm{E}}\bot$ (given the traditional definitional scheme and $\mathord{\textbf{O}\mathrm{B}}$-RE), and since both $\mathord{\textbf{O}\mathrm{B}}\top$ and $\mathord{\textbf{P}\mathrm{E}}\bot$ are odd, we should opt for a “principle of contingency”, which says that $\mathord{\textbf{O}\mathrm{B}}\top$ and $\mathord{\textbf{P}\mathrm{E}}\bot$ are both logically contingent. Von Wright 1963 argues that $\mathord{\textbf{O}\mathrm{B}}\top$ (and $\mathord{\textbf{P}\mathrm{E}}\top$) do not express real prescriptions (pp.152-4). Føllesdal & Hilpinen 1971 suggests that excluding $\mathord{\textbf{O}\mathrm{B}}$-N only excludes “*empty* normative systems” (i.e., normative systems with no obligations), and perhaps not even that, since no one can fail to fulfill $\mathord{\textbf{O}\mathrm{B}}\top$ anyway, so why worry, cf. Prior 1958. However, since it is dubious that anyone can bring it about that $\top$, it would seem to be equally dubious that anyone can “fulfill” $\mathord{\textbf{O}\mathrm{B}}\top$, and thus matters are not so simple. al-Hibri 1978 discusses various early takes on this problem, rejects $\mathord{\textbf{O}\mathrm{B}}$-N, and later develops a deontic logic without it. Note that similar observations can be coined in terms of “violations”, a notion central to CTDs. Von Wright 1963 comes close to endorsing violability as essential to any obligation (1963: 154), but the context there is more complex and less straightforward. Jones & Pörn 1985 explicitly rejects $\mathord{\textbf{O}\mathrm{B}}$-N for “ought”, taking violability to be essential to what people ought to do.
 
-[^note-85]: Prior cast it using this variant of RM: If $\vdash p \rightarrow q$ then $\vdash \IM q \rightarrow \IM p$ (the impermissibility of Smith being robbed then appears to wrongly imply the impermissibility of helping him who has been robbed). See also Åqvist 1967, which has been very influential.
+[^note-85]: Prior cast it using this variant of RM: If $\vdash p \rightarrow q$ then $\vdash \mathord{\textbf{I}\mathrm{M}} q \rightarrow \mathord{\textbf{I}\mathrm{M}} p$ (the impermissibility of Smith being robbed then appears to wrongly imply the impermissibility of helping him who has been robbed). See also Åqvist 1967, which has been very influential.
 
-[^note-86]: This paradox can also be cast equivalently with just one agent, and via $\IM$ as easily as $\OB$: “The Victims Paradox” notes that the victim of the crime helps herself only if there was a crime. If it is impermissible that there be a crime, it will follow under similar symbolization that it is impermissible for the victim of the crime to help herself, which hardly sounds right. Similarly for “The Robber’s (Repenter’s) Paradox”, where now we focus on the robber making amends (or repenting) for his crime, and again we seem to get the result that it is impermissible for the robber to make amends for his crime, suggesting a rather convenient argument against all obligations to ever make amends for one’s crimes. These early variations were used to show that certain initially proposed solutions to the Good Samaritan paradox didn’t really solve the problem. Both versions are found in Nowell-Smith & Lemmon 1960.
+[^note-86]: This paradox can also be cast equivalently with just one agent, and via $\mathord{\textbf{I}\mathrm{M}}$ as easily as $\mathord{\textbf{O}\mathrm{B}}$: “The Victims Paradox” notes that the victim of the crime helps herself only if there was a crime. If it is impermissible that there be a crime, it will follow under similar symbolization that it is impermissible for the victim of the crime to help herself, which hardly sounds right. Similarly for “The Robber’s (Repenter’s) Paradox”, where now we focus on the robber making amends (or repenting) for his crime, and again we seem to get the result that it is impermissible for the robber to make amends for his crime, suggesting a rather convenient argument against all obligations to ever make amends for one’s crimes. These early variations were used to show that certain initially proposed solutions to the Good Samaritan paradox didn’t really solve the problem. Both versions are found in Nowell-Smith & Lemmon 1960.
 
 [^note-87]: Jackson 1985 argues for an approach to “ought to be” that links it to counterfactuals, and he informally explores its semantics and logic; Goble 1990a makes a similar case for “good” and “bad” (as well as “ought”), formally tying these to logical features of counterfactuals explicitly. Goble 1990b contains the main technical details and axiomatization of this approach.
 
@@ -987,7 +987,7 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-91]: Whether or not these obligations are both all-things-considered and non-overridden obligations is a further issue, to which we return below. For our purposes here, the point is that they appear to be obligations.
 
-[^note-92]: Since it seems clear that obligations can conflict, SDL can’t represent the general notion of an obligation. It is perhaps better to assume that any logic containing NC requires a qualified reading of $\OB$, such as “it is *overridingly obligatory* that $p$”. NC appears to be *analytic* if we read the operator this way.
+[^note-92]: Since it seems clear that obligations can conflict, SDL can’t represent the general notion of an obligation. It is perhaps better to assume that any logic containing NC requires a qualified reading of $\mathord{\textbf{O}\mathrm{B}}$, such as “it is *overridingly obligatory* that $p$”. NC appears to be *analytic* if we read the operator this way.
 
 [^note-93]: Lemmon 1962a stresses that a conflict of obligations does not entail a contradiction. Williams 1965 stresses the contingency of conflicts of obligation and contrasts this in passing with inconsistency as unrealizability in any world. Marcus 1980 stresses more explicitly the standard world-theoretic conception of consistency, and applies it to moral codes whereby a code’s consistency entails only that there is *some* eligible world where the code is obeyable, and that this by no means entails that the code must be obeyable in *all* eligible worlds Marcus 1996.
 
@@ -1005,23 +1005,23 @@ and then from the modal logic K, $\Box(d \rightarrow(p \amp \neg p))$ follows. B
 
 [^note-99]: 99\. The interrelationships between the rules and axioms which constitute the equivalence between these systems is taken for granted in work on deontic logic, and is thus useful to know.
 
-[^note-100]: 100\. By RE and some PC manipulations, $\OB$-K is equivalent to
+[^note-100]: 100\. By RE and some PC manipulations, $\mathord{\textbf{O}\mathrm{B}}$-K is equivalent to
 
-$$\neg \neg \OB \neg(p \amp \neg q) \rightarrow(\neg \OB \neg \neg q \rightarrow \neg \OB \neg \neg p),$$
+$$\neg \neg \mathord{\textbf{O}\mathrm{B}} \neg(p \mathbin{\&} \neg q) \rightarrow(\neg \mathord{\textbf{O}\mathrm{B}} \neg \neg q \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg \neg p),$$
 
-and then by definition of $\PE$, we get
+and then by definition of $\mathord{\textbf{P}\mathrm{E}}$, we get
 
-$$\neg \PE (p \amp \neg q) \rightarrow(\PE \neg q \rightarrow \PE \neg p).$$
+$$\neg \mathord{\textbf{P}\mathrm{E}} (p \mathbin{\&} \neg q) \rightarrow(\mathord{\textbf{P}\mathrm{E}} \neg q \rightarrow \mathord{\textbf{P}\mathrm{E}} \neg p).$$
 
 By PC, NC is equivalent to
 
-$$\neg \neg \OB \neg \neg p \rightarrow \neg \OB \neg p,$$
+$$\neg \neg \mathord{\textbf{O}\mathrm{B}} \neg \neg p \rightarrow \neg \mathord{\textbf{O}\mathrm{B}} \neg p,$$
 
-and this is equivalent by definition to $\neg \PE \neg p \rightarrow \PE p$. Lastly, by PC, $\OB$-NEC is equivalent to if $\vdash \neg p$ then $\vdash \neg \neg \OB \neg p$, and this is equivalent by definition to: if $\vdash \neg p$ then $\vdash \neg \PE p$,
+and this is equivalent by definition to $\neg \mathord{\textbf{P}\mathrm{E}} \neg p \rightarrow \mathord{\textbf{P}\mathrm{E}} p$. Lastly, by PC, $\mathord{\textbf{O}\mathrm{B}}$-NEC is equivalent to if $\vdash \neg p$ then $\vdash \neg \neg \mathord{\textbf{O}\mathrm{B}} \neg p$, and this is equivalent by definition to: if $\vdash \neg p$ then $\vdash \neg \mathord{\textbf{P}\mathrm{E}} p$,
 
-[^note-101]: 101\. Note that this is in contrast to $j$ itself, where the latter formula does hold, for the reader can easily verify that $(\OB p \rightarrow p)$ holds at $k$ in this model, and $k$ is the only world acceptable to $j$.
+[^note-101]: 101\. Note that this is in contrast to $j$ itself, where the latter formula does hold, for the reader can easily verify that $(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$ holds at $k$ in this model, and $k$ is the only world acceptable to $j$.
 
-[^note-102]: 102\. The remaining items hold independently of seriality. Completing the proof amounts to both a proof of SDL’s soundness with respect to our semantics, and of $\OB$-U’s invalidity and so non-derivability in SDL.
+[^note-102]: 102\. The remaining items hold independently of seriality. Completing the proof amounts to both a proof of SDL’s soundness with respect to our semantics, and of $\mathord{\textbf{O}\mathrm{B}}$-U’s invalidity and so non-derivability in SDL.
 
 [^note-103]: 103\. It has been most utilized by Belnap and coworkers. See Belnap et al. 2001, and its references to prior papers.
 

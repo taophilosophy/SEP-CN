@@ -12,19 +12,19 @@ In 1904 Ernst Zermelo formulated the Axiom of Choice (abbreviated as *AC* throug
 
 > Imagine that with every subset $M'$ there is associated an arbitrary element $m_{1}'$, that occurs in $M'$ itself; let $m_{1}'$ be called the “distinguished” element of $M'$. This yields a “covering” $g$ of the set $M$ by certain elements of the set $M$. The number of these coverings is equal to the product [of the cardinalities of all the subsets $M'$] and is certainly different from 0.
 
-The last sentence of this quotation—which asserts, in effect, that coverings always exist for the collection of nonempty subsets of any (nonempty) set—is Zermelo’s first formulation of the Axiom of Choice[^note-1]. This is now usually stated in terms of *choice functions*: here a choice function on a collection $\sH$ of nonempty sets is a map $f$ with domain $\sH$ such that $f(X) \in X$ for every $X \in \sH$.
+The last sentence of this quotation—which asserts, in effect, that coverings always exist for the collection of nonempty subsets of any (nonempty) set—is Zermelo’s first formulation of the Axiom of Choice[^note-1]. This is now usually stated in terms of *choice functions*: here a choice function on a collection ${\mathcal{H}}$ of nonempty sets is a map $f$ with domain ${\mathcal{H}}$ such that $f(X) \in X$ for every $X \in {\mathcal{H}}$.
 
-As a very simple example, let $\sH$ be the collection of nonempty subsets of $\{0, 1\}$, i.e., $\sH = \{\{0\}, \{1\}, \{0,1\}\}$. Then $\sH$ has the two distinct choice functions $f_{1}$ and $f_{2}$ given by:
+As a very simple example, let ${\mathcal{H}}$ be the collection of nonempty subsets of $\{0, 1\}$, i.e., ${\mathcal{H}} = \{\{0\}, \{1\}, \{0,1\}\}$. Then ${\mathcal{H}}$ has the two distinct choice functions $f_{1}$ and $f_{2}$ given by:
 
 $$\begin{align} f_{1}(\{0\}) &= 0 \\ f_{1}(\{1\}) &= 1 \\ f_{1}(\{0, 1\}) &= 0 \\ f_{2}(\{0\}) &= 0 \\ f_{2}(\{1\}) &= 1 \\ f_{2}(\{0, 1\}) &= 1 \end{align}$$
 
-A more interesting example of a choice function is provided by taking $\sH$ to be the set of (unordered) pairs of real numbers and the function to be that assigning to each pair its least element. A different choice function is obtained by assigning to each pair its greatest element. Clearly many more choice functions on $\sH$ can be defined.
+A more interesting example of a choice function is provided by taking ${\mathcal{H}}$ to be the set of (unordered) pairs of real numbers and the function to be that assigning to each pair its least element. A different choice function is obtained by assigning to each pair its greatest element. Clearly many more choice functions on ${\mathcal{H}}$ can be defined.
 
 Stated in terms of choice functions, Zermelo’s first formulation of *AC* reads:
 
 **AC1**: Any collection of nonempty sets has a choice function.
 
-**AC1** can be reformulated in terms of *indexed* or *variable sets*. An indexed collection of sets $\sA = \{A_{i}: i \in I\}$ may be conceived as a *variable set*, to wit, as a set *varying* over the index set $I$. Each $A_{i}$ is then the “value” of the variable set $\sA$ at *stage* $i$. A *choice function* on $\sA$ is a map $f: I \rightarrow \bigcup_{i\in I} A_{i}$ such that $f(i) \in A_{i}$ for all $i\in I$. A choice function on $\sA$ is thus a “choice” of an element of the variable set $\sA$ at each stage; in other words, a choice function on $\sA$ is a *variable element* of $\sA$. **AC1** is then equivalent to the assertion
+**AC1** can be reformulated in terms of *indexed* or *variable sets*. An indexed collection of sets ${\mathcal{A}} = \{A_{i}: i \in I\}$ may be conceived as a *variable set*, to wit, as a set *varying* over the index set $I$. Each $A_{i}$ is then the “value” of the variable set ${\mathcal{A}}$ at *stage* $i$. A *choice function* on ${\mathcal{A}}$ is a map $f: I \rightarrow \bigcup_{i\in I} A_{i}$ such that $f(i) \in A_{i}$ for all $i\in I$. A choice function on ${\mathcal{A}}$ is thus a “choice” of an element of the variable set ${\mathcal{A}}$ at each stage; in other words, a choice function on ${\mathcal{A}}$ is a *variable element* of ${\mathcal{A}}$. **AC1** is then equivalent to the assertion
 
 **AC2**: Any indexed collection of sets has a choice function.
 
@@ -34,7 +34,7 @@ Informally speaking, **AC2** amounts to the assertion that a variable set with a
 
 **AC3**: For any relation $R$ between sets $A$, $B$,
 
-$$ {\forall x\inn A}\ \exists y\inn B[R(x,y)] \Rightarrow \exists f[f: A \rightarrow B \amp {\forall x\inn A}[R(x,fx)]]. $$
+$$ {\forall x\,{\in}\, A}\ \exists y\,{\in}\, B[R(x,y)] \Rightarrow \exists f[f: A \rightarrow B \mathbin{\&} {\forall x\,{\in}\, A}[R(x,fx)]]. $$
 
 In other words, every relation contains a function having the same domain.
 
@@ -42,11 +42,11 @@ Finally **AC3** is easily shown to be equivalent (in the usual set theories) to:
 
 **AC4**: Any surjective function has a right inverse.
 
-In a 1908 paper Zermelo introduced a modified form of *AC*. Let us call a *transversal* (or *choice set*) for a family of sets $\sH$ any subset $T \subseteq \bigcup \sH$ for which each intersection $T \cap X$ for $X \in \sH$ has exactly one element. As a very simple example, let $\sH = \{\{0\}, \{1\}, \{2, 3\}\}$. Then $\sH$ has the two transversals $\{0, 1, 2\}$ and $\{0, 1, 3\}$. A more substantial example is afforded by letting $\sH$ be the collection of all lines in the Euclidean plane parallel to the $x$-axis. Then the set $T$ of points on the $y$-axis is a transversal for $\sH$.
+In a 1908 paper Zermelo introduced a modified form of *AC*. Let us call a *transversal* (or *choice set*) for a family of sets ${\mathcal{H}}$ any subset $T \subseteq \bigcup {\mathcal{H}}$ for which each intersection $T \cap X$ for $X \in {\mathcal{H}}$ has exactly one element. As a very simple example, let ${\mathcal{H}} = \{\{0\}, \{1\}, \{2, 3\}\}$. Then ${\mathcal{H}}$ has the two transversals $\{0, 1, 2\}$ and $\{0, 1, 3\}$. A more substantial example is afforded by letting ${\mathcal{H}}$ be the collection of all lines in the Euclidean plane parallel to the $x$-axis. Then the set $T$ of points on the $y$-axis is a transversal for ${\mathcal{H}}$.
 
 Stated in terms of transversals, then, Zermelo’s second (1908) formulation of *AC* amounts to the assertion that any family of mutually disjoint nonempty sets has a transversal.[^note-3]
 
-Zermelo asserts that “the purely objective character” of this principle “is immediately evident.” In making this assertion Zermelo meant to emphasize the fact that in this form the principle makes no appeal to the possibility of making “choices”. It may also be that Zermelo had the following “combinatorial” justification of the principle in mind. Given a family $\sH$ of mutually disjoint nonempty sets, call a subset $S \subseteq \bigcup \sH$ a *selector* for $\sH$ if $S\cap X \ne \varnothing$ for all $X \in \sH$. Clearly selectors for $\sH$ exist; $\bigcup \sH$ itself is an example. Now one can imagine taking a selector $S$ for $\sH$ and “thinning out” each intersection $S \cap X$ for $X\in \sH$ until it contains just a single element. The result is a transversal for $\sH$. This argument, suitably refined, yields a precise derivation of *AC* in this formulation from the set-theoretical principle known as *Zorn’s lemma* (see below).
+Zermelo asserts that “the purely objective character” of this principle “is immediately evident.” In making this assertion Zermelo meant to emphasize the fact that in this form the principle makes no appeal to the possibility of making “choices”. It may also be that Zermelo had the following “combinatorial” justification of the principle in mind. Given a family ${\mathcal{H}}$ of mutually disjoint nonempty sets, call a subset $S \subseteq \bigcup {\mathcal{H}}$ a *selector* for ${\mathcal{H}}$ if $S\cap X \ne \varnothing$ for all $X \in {\mathcal{H}}$. Clearly selectors for ${\mathcal{H}}$ exist; $\bigcup {\mathcal{H}}$ itself is an example. Now one can imagine taking a selector $S$ for ${\mathcal{H}}$ and “thinning out” each intersection $S \cap X$ for $X\in {\mathcal{H}}$ until it contains just a single element. The result is a transversal for ${\mathcal{H}}$. This argument, suitably refined, yields a precise derivation of *AC* in this formulation from the set-theoretical principle known as *Zorn’s lemma* (see below).
 
 Let us call Zermelo’s 1908 formulation the *combinatorial* axiom of choice:
 
@@ -67,7 +67,7 @@ Here is a brief chronology of *AC*:[^note-6]
 | 1904/1908 | Zermelo introduces axioms of set theory, explicitly formulates *AC* and uses it to prove the well-ordering theorem, thereby raising a storm of controversy. |
 | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1904 | Russell recognizes *AC* as the *multiplicative axiom*: the product of arbitrary nonzero cardinal numbers is nonzero. |
-| 1914 | Hausdorff derives from *AC* the existence of nonmeasurable sets in the “paradoxical” form that $\bfrac{1}{2}$ of a sphere is congruent to $\bfrac{1}{3}$ of it (Hausdorff 1914)[^hausdorff-1914]. |
+| 1914 | Hausdorff derives from *AC* the existence of nonmeasurable sets in the “paradoxical” form that ${^{1}\unicode{x2044}_{2}}$ of a sphere is congruent to ${^{1}\unicode{x2044}_{3}}$ of it (Hausdorff 1914)[^hausdorff-1914]. |
 | 1922 | Fraenkel introduces the “permutation method” to establish independence of *AC* from a system of set theory with atoms (Fraenkel 1922)[^fraenkel-1922]. |
 | 1924 | Building on the work of Hausdorff, Banach and Tarski derive from *AC* their paradoxical decompositions of the sphere. |
 | 1926 | Hilbert introduces into his proof theory the “transfinite” or “epsilon” axiom as a version of *AC* . (Hilbert 1926)[^hilbert-1926]. |
@@ -90,23 +90,23 @@ The point here is that for a symmetric function $f$ defined on $P$ there is a fi
 
 This argument shows that collections of *sets of atoms* need not necessarily have choice functions, but it fails to establish the same fact for the “usual” sets of mathematics, for example the set of real numbers. This had to wait until 1963 when Paul Cohen showed that it is consistent with the standard axioms of set theory (which preclude the existence of atoms) to assume that a countable collection of pairs of sets of real numbers fails to have a choice function. The core of Cohen’s method of proof—the celebrated method of *forcing*—was vastly more general than any previous technique; nevertheless his independence proof also made essential use of permutation and symmetry in essentially the form in which Fraenkel had originally employed them.
 
-Gödel’s proof of the relative consistency of *AC* with the axioms of set theory (see the entry on [Kurt Gödel](../g/goedel.md)) rests on an entirely different idea: that of *definability*. He introduced a new hierarchy of sets—the *constructible* hierarchy—by analogy with the cumulative type hierarchy. We recall that the latter is defined by the following recursion on the ordinals, where $\sP(X)$ is the power set of $X$, *α* is an ordinal, and *λ* is a limit ordinal::
+Gödel’s proof of the relative consistency of *AC* with the axioms of set theory (see the entry on [Kurt Gödel](../g/goedel.md)) rests on an entirely different idea: that of *definability*. He introduced a new hierarchy of sets—the *constructible* hierarchy—by analogy with the cumulative type hierarchy. We recall that the latter is defined by the following recursion on the ordinals, where ${\mathcal{P}}(X)$ is the power set of $X$, *α* is an ordinal, and *λ* is a limit ordinal::
 
-$$\begin{align} V_0 &= \varnothing \\ V_{\alpha+1} &= \sP(V_{\alpha}) \\ V_{\lambda} &= {\bigcup}_{\alpha \lt \lambda} V_{\alpha} \end{align}$$
+$$\begin{align} V_0 &= \varnothing \\ V_{\alpha+1} &= {\mathcal{P}}(V_{\alpha}) \\ V_{\lambda} &= {\bigcup}_{\alpha \lt \lambda} V_{\alpha} \end{align}$$
 
-The constructible hierarchy is defined by a similar recursion on the ordinals, where $\Def(X)$ is the set of all subsets of $X$ which are first-order definable in the structure $(X, \in, (x)_{x\in X})$:[^note-7]
+The constructible hierarchy is defined by a similar recursion on the ordinals, where ${\mathrm{Def}}(X)$ is the set of all subsets of $X$ which are first-order definable in the structure $(X, \in, (x)_{x\in X})$:[^note-7]
 
-$$\begin{align} L_0 &= \varnothing \\ L_{\alpha+1} &= \Def(L_{\alpha}) \\ L_{\lambda} &= {\bigcup}_{\alpha\lt \lambda} L_{\alpha} \end{align}$$
+$$\begin{align} L_0 &= \varnothing \\ L_{\alpha+1} &= {\mathrm{Def}}(L_{\alpha}) \\ L_{\lambda} &= {\bigcup}_{\alpha\lt \lambda} L_{\alpha} \end{align}$$
 
-The *constructible universe* is the class $L = \bigcup_{\alpha\in \Ord} L_{\alpha}$; the members of $L$ are the *constructible sets*. Gödel showed that (assuming the axioms of Zermelo-Fraenkel set theory **ZF**) the structure $(L, \in)$ is a model of **ZF** and also of *AC* as well as the Generalized Continuum Hypothesis). The relative consistency of *AC* with **ZF** follows.
+The *constructible universe* is the class $L = \bigcup_{\alpha\in {\mathrm{Ord}}} L_{\alpha}$; the members of $L$ are the *constructible sets*. Gödel showed that (assuming the axioms of Zermelo-Fraenkel set theory **ZF**) the structure $(L, \in)$ is a model of **ZF** and also of *AC* as well as the Generalized Continuum Hypothesis). The relative consistency of *AC* with **ZF** follows.
 
-It was also observed by Gödel (1964)[^gödel-1964] (and, independently, by Myhill and Scott 1971, Takeuti 1963 and Post 1951)[^myhill-1971] that a simpler proof of the relative consistency of *AC* can be formulated in terms of *ordinal definability*. If we write $\rD(X)$ for the set of all subsets of $X$ which are first-order definable in the structure $(X, \in)$, then the class OD of *ordinal definable sets* is defined to be the union $\bigcup_{\alpha\in \Ord} D(V_{\alpha})$. The class HOD of *hereditarily ordinal definable sets* consists of all sets $a$ for which $a$, the members of $a$, the members of members of $a$, … etc., are all ordinal definable. It can then be shown that the structure (HOD, $\in$) is a model of **ZF** + *AC* , from which the relative consistency of *AC* with **ZF** again follows.[^note-8]
+It was also observed by Gödel (1964)[^gödel-1964] (and, independently, by Myhill and Scott 1971, Takeuti 1963 and Post 1951)[^myhill-1971] that a simpler proof of the relative consistency of *AC* can be formulated in terms of *ordinal definability*. If we write ${\mathrm{D}}(X)$ for the set of all subsets of $X$ which are first-order definable in the structure $(X, \in)$, then the class OD of *ordinal definable sets* is defined to be the union $\bigcup_{\alpha\in {\mathrm{Ord}}} D(V_{\alpha})$. The class HOD of *hereditarily ordinal definable sets* consists of all sets $a$ for which $a$, the members of $a$, the members of members of $a$, … etc., are all ordinal definable. It can then be shown that the structure (HOD, $\in$) is a model of **ZF** + *AC* , from which the relative consistency of *AC* with **ZF** again follows.[^note-8]
 
 ## 3. Maximal Principles and Zorn’s Lemma
 
 The Axiom of Choice is closely allied to a group of mathematical propositions collectively known as *maximal principles*. Broadly speaking, these propositions assert that certain conditions are sufficient to ensure that a partially ordered set contains at least one *maximal element*, that is, an element such that, with respect to the given partial ordering, no element strictly exceeds it.
 
-To see the connection between the idea of a maximal element and *AC*, let us return to the latter’s formulation **AC2** in terms of indexed sets. Accordingly suppose we are given an indexed family of nonempty sets $\sA = \{A_{i}:i \in I\}.$ Let us define a *potential choice function* on $\sA$ to be a function $f$ whose domain is a subset of $I$ such that $f(i) \in A_{i}$ for all $i\in J$. (Here the use of the qualifier *potential* is suggested by the fact that the domain is a subset of $I$; recall that a choice function $f$ on $\sA$ has the same properties as what we are now calling potential choice functions except that the domain of $f$ is required to be all of $I$, not just a subset.) The set $P$ of potential choice functions on $\sA$ can be partially ordered by inclusion: we agree that, for potential choice functions $f, g \in P$, the relation $f \le g$ holds provided that the domain of $f$ is included in that of $g$ and the value of $f$ at an element of its domain coincides with the value of $g$ there. It is now easy to see that the maximal elements of $P$ with respect to the partial ordering $\le$ are precisely the choice functions on $\sA$.
+To see the connection between the idea of a maximal element and *AC*, let us return to the latter’s formulation **AC2** in terms of indexed sets. Accordingly suppose we are given an indexed family of nonempty sets ${\mathcal{A}} = \{A_{i}:i \in I\}.$ Let us define a *potential choice function* on ${\mathcal{A}}$ to be a function $f$ whose domain is a subset of $I$ such that $f(i) \in A_{i}$ for all $i\in J$. (Here the use of the qualifier *potential* is suggested by the fact that the domain is a subset of $I$; recall that a choice function $f$ on ${\mathcal{A}}$ has the same properties as what we are now calling potential choice functions except that the domain of $f$ is required to be all of $I$, not just a subset.) The set $P$ of potential choice functions on ${\mathcal{A}}$ can be partially ordered by inclusion: we agree that, for potential choice functions $f, g \in P$, the relation $f \le g$ holds provided that the domain of $f$ is included in that of $g$ and the value of $f$ at an element of its domain coincides with the value of $g$ there. It is now easy to see that the maximal elements of $P$ with respect to the partial ordering $\le$ are precisely the choice functions on ${\mathcal{A}}$.
 
 *Zorn’s Lemma* is the best-known principle ensuring the existence of such maximal elements. To state it, we need a few definitions. Given a partially ordered set $(P, \le)$, an *upper bound* for a subset $X$ of $P$ is an element $a\in P$ for which $x\le a$ for every $x\in X$; a *maximal element* of $P$ may then be defined as an element $a$ for which the set of upper bounds of $\{a\}$ coincides with $\{a\}$, which essentially means that no element of $P$ is strictly larger than $a$. A *chain* in $(P,\le)$ is a subset $C$ of $P$ such that, for any $x$, $y\in P$, either $x\le y$ or $y\le x$. $P$ is said to be *inductive* if every chain in $P$ has an upper bound. Now Zorn’s Lemma asserts:
 
@@ -116,11 +116,11 @@ Why is Zorn’s Lemma plausible? Here is an informal argument. Given a nonempty 
 
 This argument, suitably rigorized, gives a proof[^note-9] of **ZL** from **AC1** in Zermelo-Fraenkel set theory: in this proof **AC1** is used to “pick” the elements referred to in the informal argument.
 
-Another version of Zorn’s Lemma can be given in terms of collections of sets. Given a collection $\sH$ of sets, let us call a *nest* in $\sH$ any subcollection $\sN$ of $\sH$ such that, for any pair of members of $\sN$, one is included in the other.[^note-10] Call $\sH$ *strongly inductive* if the union of any nest in $\sH$ is a member of $\sH$. Zorn’s Lemma may then be equivalently restated as the assertion that any nonempty strongly inductive collection $\sH$ of sets has a maximal member, that is, a member properly included in no member of $\sH$. This may in turn be formulated in a dual form. Call a family of sets *strongly reductive* if it is closed under intersections of nests. Then any nonempty strongly reductive family of sets has a *minimal* element, that is, a member properly including no member of the family.
+Another version of Zorn’s Lemma can be given in terms of collections of sets. Given a collection ${\mathcal{H}}$ of sets, let us call a *nest* in ${\mathcal{H}}$ any subcollection ${\mathcal{N}}$ of ${\mathcal{H}}$ such that, for any pair of members of ${\mathcal{N}}$, one is included in the other.[^note-10] Call ${\mathcal{H}}$ *strongly inductive* if the union of any nest in ${\mathcal{H}}$ is a member of ${\mathcal{H}}$. Zorn’s Lemma may then be equivalently restated as the assertion that any nonempty strongly inductive collection ${\mathcal{H}}$ of sets has a maximal member, that is, a member properly included in no member of ${\mathcal{H}}$. This may in turn be formulated in a dual form. Call a family of sets *strongly reductive* if it is closed under intersections of nests. Then any nonempty strongly reductive family of sets has a *minimal* element, that is, a member properly including no member of the family.
 
-**AC2** is now easily derived from Zorn’s Lemma in this alternative form. For the set $P$ of potential choice functions on an indexed family of sets $\sA$ is clearly nonempty and is readily shown to be strongly inductive; so Zorn’s lemma yields the existence of a choice function on $\sA$.
+**AC2** is now easily derived from Zorn’s Lemma in this alternative form. For the set $P$ of potential choice functions on an indexed family of sets ${\mathcal{A}}$ is clearly nonempty and is readily shown to be strongly inductive; so Zorn’s lemma yields the existence of a choice function on ${\mathcal{A}}$.
 
-**CAC** can be derived from **ZL** in a way echoing the “combinatorial” justification of **CAC** sketched above. Accordingly suppose we are given a family $\sH$ of mutually disjoint nonempty sets; call a subset $S \subseteq \bigcup \sH$ a *sampling* for $\sH$ if, for any $X\in \sH$, either $X \subseteq S$ or $S \cap X$ is nonempty and finite. Minimal samplings are precisely transversals for $\sH$;[^note-11] and the collection $\sT$ of samplings is clearly nonempty since it contains $\bigcup \sH$. So if it can be shown that $\sT$ is strongly reductive,[^note-12] Zorn’s lemma will yield a minimal element of $\sT$ and so a transversal for $\sH$. The strong reductiveness of $\sT$ may be seen as follows: suppose that $\{S_{i}: i\in I\}$ is a nest of samplings; let $S = {\bigcap}_{i\in I} S_{i}$. We need to show that $S$ is itself a sampling; to this end let $X \in \sH$ and suppose $\neg(X \subseteq S)$. Then there is $i \in I$ for which $\neg(X \subseteq S_{i})$; since $S_{i}$ is a sampling, $S_{i}\cap X$ is finite and nonempty, say $S_{i}\cap X = \{x_{1}, \ldots, x_{n}\}$. Clearly $S\cap X$ is then finite; suppose for the sake of contradiction that $S\cap X = \varnothing$. Then for each $k = 1,\ldots,n$ there is $i_k \in I$ for which $\neg(x_k \in S_{i_k})$. It follows that $\neg(S_{i} \subseteq S_{i_k})$, for $k = 1, \ldots, n$. So, since the $S_{i}$ form a chain, each $S_{i_k}$ is a subset of $S_{i}$. Let $S_{j}$ be the least of $S_{i_1},\ldots, S_{i_k}$; then $S_{j}\subseteq S_{i}$. But since $\neg(x_{k} \in S_{j})$, for $k = 1, \ldots, n$, it now follows that $S_{j} \cap X = \varnothing$, contradicting the fact that $S_{j}$ is a sampling. Therefore $S \cap X\ne \varnothing$; and $S$ is a sampling as claimed.
+**CAC** can be derived from **ZL** in a way echoing the “combinatorial” justification of **CAC** sketched above. Accordingly suppose we are given a family ${\mathcal{H}}$ of mutually disjoint nonempty sets; call a subset $S \subseteq \bigcup {\mathcal{H}}$ a *sampling* for ${\mathcal{H}}$ if, for any $X\in {\mathcal{H}}$, either $X \subseteq S$ or $S \cap X$ is nonempty and finite. Minimal samplings are precisely transversals for ${\mathcal{H}}$;[^note-11] and the collection ${\mathcal{T}}$ of samplings is clearly nonempty since it contains $\bigcup {\mathcal{H}}$. So if it can be shown that ${\mathcal{T}}$ is strongly reductive,[^note-12] Zorn’s lemma will yield a minimal element of ${\mathcal{T}}$ and so a transversal for ${\mathcal{H}}$. The strong reductiveness of ${\mathcal{T}}$ may be seen as follows: suppose that $\{S_{i}: i\in I\}$ is a nest of samplings; let $S = {\bigcap}_{i\in I} S_{i}$. We need to show that $S$ is itself a sampling; to this end let $X \in {\mathcal{H}}$ and suppose $\neg(X \subseteq S)$. Then there is $i \in I$ for which $\neg(X \subseteq S_{i})$; since $S_{i}$ is a sampling, $S_{i}\cap X$ is finite and nonempty, say $S_{i}\cap X = \{x_{1}, \ldots, x_{n}\}$. Clearly $S\cap X$ is then finite; suppose for the sake of contradiction that $S\cap X = \varnothing$. Then for each $k = 1,\ldots,n$ there is $i_k \in I$ for which $\neg(x_k \in S_{i_k})$. It follows that $\neg(S_{i} \subseteq S_{i_k})$, for $k = 1, \ldots, n$. So, since the $S_{i}$ form a chain, each $S_{i_k}$ is a subset of $S_{i}$. Let $S_{j}$ be the least of $S_{i_1},\ldots, S_{i_k}$; then $S_{j}\subseteq S_{i}$. But since $\neg(x_{k} \in S_{j})$, for $k = 1, \ldots, n$, it now follows that $S_{j} \cap X = \varnothing$, contradicting the fact that $S_{j}$ is a sampling. Therefore $S \cap X\ne \varnothing$; and $S$ is a sampling as claimed.
 
 We note that while Zorn’s lemma and the Axiom of Choice are set-theoretically equivalent, it is much more difficult to derive the former from the latter than vice-versa.
 
@@ -162,13 +162,13 @@ $$ \bigcap_{i\in I} \bigcup_{j\in J} M_{i,j} = \bigcup_{f\in J^I} \bigcap_{i\in 
 
 A much-studied special case of *AC* is the
 
-**Principle of Dependent Choices** (Bernays 1942, Tarski 1948)[^bernays-1942][^tarski-1948]. For any nonempty relation $R$ on a set $A$ for which $\range(R) \subseteq \domain(R)$, there is a function $f: \omega \rightarrow A$ such that, for all $n\in \omega, R(f(n),f(n+1))$. This principle, although (much) weaker than *AC*, cannot be proved without it in the context of the remaining axioms of set theory.
+**Principle of Dependent Choices** (Bernays 1942, Tarski 1948)[^bernays-1942][^tarski-1948]. For any nonempty relation $R$ on a set $A$ for which ${\mathrm{range}}(R) \subseteq {\mathrm{domain}}(R)$, there is a function $f: \omega \rightarrow A$ such that, for all $n\in \omega, R(f(n),f(n+1))$. This principle, although (much) weaker than *AC*, cannot be proved without it in the context of the remaining axioms of set theory.
 
 Mathematical equivalents of *AC* include:
 
 * **Tychonov’s Theorem** (1930): the product of compact topological spaces is compact. This was proved equivalent to *AC* in Kelley 1950. But for compact Hausdorff spaces it is equivalent to **BPI** (see below) and hence weaker than *AC*
 * **Löwenheim-Skolem-Tarski Theorem** (Löwenheim 1915, Skolem 1920, Tarski and Vaught 1957)[^tarski-1957]: a first-order sentence having a model of infinite cardinality *κ* also has a model of any infinite cardinality $\mu$ such that $\mu \le \kappa$. This was proved equivalent to *AC* by Tarski.
-* **Krein-Milman Theorem**: the unit ball $B$ of the dual of a real normed linear space has an extreme point, that is, one which is not an interior point of any line segment in $B$. This was proved equivalent to *AC* in Bell and Fremlin 1972a. There it is shown that, given any indexed family $\sA$ of nonempty sets, there is a natural bijection between choice functions on $\sA$ and the extreme points of the unit ball of the dual of a certain real normed linear space constructed from $\sA$.
+* **Krein-Milman Theorem**: the unit ball $B$ of the dual of a real normed linear space has an extreme point, that is, one which is not an interior point of any line segment in $B$. This was proved equivalent to *AC* in Bell and Fremlin 1972a. There it is shown that, given any indexed family ${\mathcal{A}}$ of nonempty sets, there is a natural bijection between choice functions on ${\mathcal{A}}$ and the extreme points of the unit ball of the dual of a certain real normed linear space constructed from ${\mathcal{A}}$.
 * Every distributive lattice has a maximal ideal. This was proved equivalent to *AC* in Klimovsky 1958, and for lattices of sets in Bell and Fremlin 1972.
 * Every commutative ring with identity has a maximal ideal. This was proved equivalent to *AC* by Hodges 1979.
 
@@ -209,7 +209,7 @@ Up to now we have tacitly assumed our background logic to be the usual classical
 
 **Extensionality of Functions**: $\forall X \forall Y \forall F[X \approx Y \rightarrow FX = FY]$, where $X \approx Y$ is an abbreviation for $\forall x[X(x) \leftrightarrow Y(x)]$, that is, $X$ and $Y$ are *extensionally equivalent*.
 
-**Two Distinct Individuals**: $\uO \ne \uI$, where $\uO$ and $\uI$ are individual constants.
+**Two Distinct Individuals**: ${\underline{0}} \ne {\underline{1}}$, where ${\underline{0}}$ and ${\underline{1}}$ are individual constants.
 
 Now let $A$ be a given proposition. By Predicative Comprehension, we may introduce predicate constants $U$, $V$ together with the assertions
 
@@ -289,19 +289,19 @@ Over intuitionistic logic, **Lin**, **Stone** and **Ex** are consequences of **S
 
 In what follows the empty set is denoted by 0, $\{0\}$ by 1, and $\{0, 1\}$ by 2.
 
-We formulate the following choice principles—here $X$ is an arbitrary set, $\Fun(X)$ the class of functions with domain $X$ and $\phi(x,y)$ an arbitrary formula of the language of set theory with at most the free variables $x$, $y$:
+We formulate the following choice principles—here $X$ is an arbitrary set, ${\mathrm{Fun}}(X)$ the class of functions with domain $X$ and $\phi(x,y)$ an arbitrary formula of the language of set theory with at most the free variables $x$, $y$:
 
-| **AC**$_X$ | $\forall x\in X\ \exists y \phi(x,y) \rightarrow \exists f \in \Fun(X)\ \forall x \in X\ \phi(x,fx)$ |
+| **AC**$_X$ | $\forall x\in X\ \exists y \phi(x,y) \rightarrow \exists f \in {\mathrm{Fun}}(X)\ \forall x \in X\ \phi(x,fx)$ |
 | ---------- | ---------------------------------------------------------------------------------------------------- |
-| **AC**$^*_X$ | ${\exists f \inn \Fun(X)} [{\forall x\inn X}\ \exists y \phi(x,y) \rightarrow {\forall x \inn X}\ \phi(x,fx)]$ |
-| **DAC**$_X$ | $\forall f \inn Fun(X)\ {\exists x \inn X}\ \phi(x,fx) \rightarrow {\exists x \inn X}\ \forall y \phi(x,y)$ |
-| **DAC**$^*_X$ | ${\exists f \inn \Fun(X)}\ [{\exists x\inn X}\ \phi(x,fx) \rightarrow {\exists x \inn X}\ \forall y \phi(x,y)]$ |
+| **AC**$^*_X$ | ${\exists f \,{\in}\, {\mathrm{Fun}}(X)} [{\forall x\,{\in}\, X}\ \exists y \phi(x,y) \rightarrow {\forall x \,{\in}\, X}\ \phi(x,fx)]$ |
+| **DAC**$_X$ | $\forall f \,{\in}\, Fun(X)\ {\exists x \,{\in}\, X}\ \phi(x,fx) \rightarrow {\exists x \,{\in}\, X}\ \forall y \phi(x,y)$ |
+| **DAC**$^*_X$ | ${\exists f \,{\in}\, {\mathrm{Fun}}(X)}\ [{\exists x\,{\in}\, X}\ \phi(x,fx) \rightarrow {\exists x \,{\in}\, X}\ \forall y \phi(x,y)]$ |
 
 The first two of these are forms of *AC* for $X$; while classically equivalent, in **IST** **AC**$^*_X$ implies **AC**$_X$, but not conversely. The principles **DAC**$_X$ and **DAC**$^*_X$ are *dual* forms of the axiom of choice for $X$: classically they are both equivalent to **AC**$_X$ and **AC**$^*_X$ but intuitionistically **DAC**$^*_X$ implies **DAC**$_X$, and not conversely.
 
 We also formulate the *weak extensional selection principle*, in which $\alpha(x)$ and $\beta(x)$ are any formulas with at most the variable $x$ free:
 
-**WESP**: ${\exists x\inn 2}\ \alpha(x) \wedge {\exists x \inn 2}\ \beta(x) \rightarrow {\exists x \inn 2}\ {\exists y \inn 2}\ [\alpha(x) \wedge \beta(y) \wedge [{\forall x \inn 2}\ [\alpha(x) \leftrightarrow \beta(x)] \rightarrow x = y]].$
+**WESP**: ${\exists x\,{\in}\, 2}\ \alpha(x) \wedge {\exists x \,{\in}\, 2}\ \beta(x) \rightarrow {\exists x \,{\in}\, 2}\ {\exists y \,{\in}\, 2}\ [\alpha(x) \wedge \beta(y) \wedge [{\forall x \,{\in}\, 2}\ [\alpha(x) \leftrightarrow \beta(x)] \rightarrow x = y]].$
 
 This principle, a straightforward consequence of the axiom of choice, asserts that, for any pair of instantiated properties of members of 2, instances may be assigned to the properties in a manner that depends just on their extensions.
 
@@ -321,13 +321,13 @@ Next, while **AC**$_2$ is easily proved in **IST**, by contrast we have
 
 In order to provide choice schemes equivalent to **Lin** and **Stone** we introduce
 
-**ac**$^*_X$: ${\exists f \inn 2^X} [{\forall x\inn X}\ {\exists y \inn 2}\ \phi(x,y) \rightarrow {\exists x \inn X}\ \phi(x,fx)]$
+**ac**$^*_X$: ${\exists f \,{\in}\, 2^X} [{\forall x\,{\in}\, X}\ {\exists y \,{\in}\, 2}\ \phi(x,y) \rightarrow {\exists x \,{\in}\, X}\ \phi(x,fx)]$
 
-**wac**$^*_X$: ${\exists f \inn 2^X} [{\forall x \inn X}\ {\exists y \inn 2}\ \phi(x,y) \rightarrow {\forall x \inn X}\ \phi(x,fx)]$ provided it is provable in **IST** that $\forall x[\phi(x,0) \rightarrow \neg\phi(x,1)]$
+**wac**$^*_X$: ${\exists f \,{\in}\, 2^X} [{\forall x \,{\in}\, X}\ {\exists y \,{\in}\, 2}\ \phi(x,y) \rightarrow {\forall x \,{\in}\, X}\ \phi(x,fx)]$ provided it is provable in **IST** that $\forall x[\phi(x,0) \rightarrow \neg\phi(x,1)]$
 
 Clearly **ac**$^*_X$ is equivalent to
 
-${\exists f \inn 2^X}[{\forall x \inn X}[\phi(x,0) \vee \phi(x,1)] \rightarrow {\forall x \inn X}\ \phi(x,fx)]$
+${\exists f \,{\in}\, 2^X}[{\forall x \,{\in}\, X}[\phi(x,0) \vee \phi(x,1)] \rightarrow {\forall x \,{\in}\, X}\ \phi(x,fx)]$
 
 and similarly for **dac**$^*_X$.
 
@@ -387,7 +387,7 @@ The author and editors would like to thank Jesse Alama for carefully reading thi
 
 [^note-10]: Thus a nest in $S$ is a chain in $S$ partially ordered by set inclusion.
 
-[^note-11]: That minimal samplings are transversals requires demonstration. Suppose $S$ is a minimal sampling; then, given $X\in \sI$ either (1) $S\cap X$ is finite nonempty or (2) $X \subseteq S$. In case (1) $S\cap X$ cannot contain two distinct elements because the removal of one of them from $S$ would yield a sampling smaller than $S$, violating its minimality. So in this case $S\cap X$ must be a singleton. In case (2) $S$ cannot contain two distinct elements $a$, $b$ since, if it did, $S' = [(S - X) \cup \{a\}]$ would be a sampling smaller than $S$ (notice that $S' \cap X = \{a\}$ and the relations of $S'$ with the members of $\sI - \{X\}$ are the same as those of $S$), again violating the minimality of $S$. So in this case $X$, and *a fortiori* $S\cap X$ must be a singleton.
+[^note-11]: That minimal samplings are transversals requires demonstration. Suppose $S$ is a minimal sampling; then, given $X\in {\mathcal{I}}$ either (1) $S\cap X$ is finite nonempty or (2) $X \subseteq S$. In case (1) $S\cap X$ cannot contain two distinct elements because the removal of one of them from $S$ would yield a sampling smaller than $S$, violating its minimality. So in this case $S\cap X$ must be a singleton. In case (2) $S$ cannot contain two distinct elements $a$, $b$ since, if it did, $S' = [(S - X) \cup \{a\}]$ would be a sampling smaller than $S$ (notice that $S' \cap X = \{a\}$ and the relations of $S'$ with the members of ${\mathcal{I}} - \{X\}$ are the same as those of $S$), again violating the minimality of $S$. So in this case $X$, and *a fortiori* $S\cap X$ must be a singleton.
 
 [^note-12]: Had we elected to follow more closely the intuitive combinatorial derivation of *AC* as sketched above by using selectors instead of samplings we would have encountered the obstacle that—unlike the set of samplings—the set of selectors is not necessarily reductive.
 

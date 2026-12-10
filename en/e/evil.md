@@ -268,67 +268,67 @@ More than two centuries later, Paul Draper, inspired by Hume, set out and defend
 
 Draper then focused upon three sets of propositions about occurrences of pleasure and pain, dealing, respectively, with (a) the experience of pleasure and pain, by moral agents, which is known to be biologically useful, (b) the experience of pleasure and pain, by sentient beings that are not moral agents, which is known to be biologically useful, and (c) the experience of pleasure and pain, by sentient beings, which is not known to be biologically useful, and Draper then argued that, where ‘O’ expresses the conjunction of all those propositions, and ‘T’ expresses the proposition that God exists, the probability that O is the case given HI is greater than the probability of O given T. It then follows, provided that the initial probability of T is no greater than that of HI, that T is more likely to be false than to be true.
 
-To set out Draper’s argument in a little more detail, let us use ‘$\Pr(P \mid Q)$ ’ to stand for either the logical probability, or, as Draper (1996, 27) himself does, the epistemic probability, that $P$ is true, given that $Q$ is true, and then use the following instance of what is known as Bayes’ Theorem
+To set out Draper’s argument in a little more detail, let us use ‘${\bf Pr}(P \mid Q)$ ’ to stand for either the logical probability, or, as Draper (1996, 27) himself does, the epistemic probability, that $P$ is true, given that $Q$ is true, and then use the following instance of what is known as Bayes’ Theorem
 
-$$ \tag{1} \Pr(H \mid E) = \frac{\Pr(H) \Pr(E \mid H)}{\Pr(H)\Pr(E \mid H) + \Pr(J)\Pr(E \mid J)} $$
+$$ \tag{1} {\bf Pr}(H \mid E) = \frac{{\bf Pr}(H) {\bf Pr}(E \mid H)}{{\bf Pr}(H){\bf Pr}(E \mid H) + {\bf Pr}(J){\bf Pr}(E \mid J)} $$
 
-This instance of Bayes’ Theorem deals with the simple case where one has two hypotheses H and J that are mutually exclusive and jointly exhaustive, and where one is interested in $\Pr(H \mid E)$, that is, the probability that H is true given evidence E. What this instance of Bayes’ Theorem does is provide one with a way of calculating that probability, provided that one knows, first of all, $\Pr(H)$ and $\Pr(J)$—that is, the a priori logical probabilities of $H$ and $J$—and also, second, $\Pr(E \mid H)$ and $\Pr(E \mid J)$—that is, the logical probability of $E$ given, respectively, only $H$ and only $J$. By substitution in (1), we have:
+This instance of Bayes’ Theorem deals with the simple case where one has two hypotheses H and J that are mutually exclusive and jointly exhaustive, and where one is interested in ${\bf Pr}(H \mid E)$, that is, the probability that H is true given evidence E. What this instance of Bayes’ Theorem does is provide one with a way of calculating that probability, provided that one knows, first of all, ${\bf Pr}(H)$ and ${\bf Pr}(J)$—that is, the a priori logical probabilities of $H$ and $J$—and also, second, ${\bf Pr}(E \mid H)$ and ${\bf Pr}(E \mid J)$—that is, the logical probability of $E$ given, respectively, only $H$ and only $J$. By substitution in (1), we have:
 
-$$ \tag{2} \Pr(HI \mid O) = \frac{\Pr(HI)\Pr(O \mid HI)}{\Pr(HI)\Pr(O \mid HI) + \Pr(T)\Pr(O \mid T)} $$
+$$ \tag{2} {\bf Pr}(HI \mid O) = \frac{{\bf Pr}(HI){\bf Pr}(O \mid HI)}{{\bf Pr}(HI){\bf Pr}(O \mid HI) + {\bf Pr}(T){\bf Pr}(O \mid T)} $$
 
 Similarly, by interchanging ‘HI’ and ‘T’, we also have:
 
-$$ \tag{3} \Pr(T \mid O) = \frac{\Pr(T)\Pr(O \mid T)}{\Pr(T)\Pr(O \mid T) + \Pr(HI)\Pr(O \mid HI)} $$
+$$ \tag{3} {\bf Pr}(T \mid O) = \frac{{\bf Pr}(T){\bf Pr}(O \mid T)}{{\bf Pr}(T){\bf Pr}(O \mid T) + {\bf Pr}(HI){\bf Pr}(O \mid HI)} $$
 
 If we then divide (2) by (3) we arrive at the following very useful equation:
 
-$$ \tag{4} \frac{\Pr(HI \mid O)}{\Pr(T \mid O)} = \frac{\Pr(HI)\Pr(O \mid HI)}{\Pr(T)\Pr(O \mid T)} $$
+$$ \tag{4} \frac{{\bf Pr}(HI \mid O)}{{\bf Pr}(T \mid O)} = \frac{{\bf Pr}(HI){\bf Pr}(O \mid HI)}{{\bf Pr}(T){\bf Pr}(O \mid T)} $$
 
 So far, this is simply a matter of probability theory. But now Draper introduces two substantive claims. The first is that the a priori probability of the hypothesis of indifference is not less than the a priori probability of theism, so that we have
 
-$$ \tag{5} \Pr(HI) \ge \Pr(T) $$
+$$ \tag{5} {\bf Pr}(HI) \ge {\bf Pr}(T) $$
 
 Draper’s second substantive claim is that the conjunction of propositions about pleasure and pain to which Draper refers, and which is represented by ‘$O$’ is more likely to be true if the hypothesis of indifference is true than if theism is true. So we have
 
-$$ \tag{6} \Pr(O \mid HI) \gt \Pr(O \mid T) $$
+$$ \tag{6} {\bf Pr}(O \mid HI) \gt {\bf Pr}(O \mid T) $$
 
-But provided that $\Pr(T)$ and $\Pr(O \mid T)$ are not equal to zero—which is surely very reasonable—(5) and (6) can be rewritten as
+But provided that ${\bf Pr}(T)$ and ${\bf Pr}(O \mid T)$ are not equal to zero—which is surely very reasonable—(5) and (6) can be rewritten as
 
-$$ \tag{7} \frac{\Pr(HI)}{\Pr(T)} \ge 1 $$
+$$ \tag{7} \frac{{\bf Pr}(HI)}{{\bf Pr}(T)} \ge 1 $$
 
 and
 
-$$ \tag{8} \frac{\Pr(O \mid HI)}{\Pr(O \mid T)} \gt 1 $$
+$$ \tag{8} \frac{{\bf Pr}(O \mid HI)}{{\bf Pr}(O \mid T)} \gt 1 $$
 
 It then follows, by multiplying (7) and (8), that
 
-$$ \tag{9} \frac{\Pr(HI)\Pr(O \mid HI)}{\Pr(T)\Pr(O \mid T)} \gt 1 $$
+$$ \tag{9} \frac{{\bf Pr}(HI){\bf Pr}(O \mid HI)}{{\bf Pr}(T){\bf Pr}(O \mid T)} \gt 1 $$
 
 This, together with (4), then entails:
 
-$$ \tag{10} \frac{\Pr(HI \mid O)}{\Pr(T \mid O)} \gt 1 $$
+$$ \tag{10} \frac{{\bf Pr}(HI \mid O)}{{\bf Pr}(T \mid O)} \gt 1 $$
 
 Finally, Draper assumes (as a substantive premise) that the hypothesis of indifference is logically incompatible with theism:
 
-$$ \tag{11} HI \text{ entails } \negt T $$
+$$ \tag{11} HI \text{ entails } {\sim} T $$
 
 It then follows from (10) and (11) that
 
-$$ \tag{12} \Pr(\negt T \mid O) \gt \Pr(T \mid O) $$
+$$ \tag{12} {\bf Pr}({\sim} T \mid O) \gt {\bf Pr}(T \mid O) $$
 
 So we have the result that, given the facts about pleasure and pain summarized by ‘$O$’, theism is more likely to be false than to be true.
 
-There are various points at which one might respond to this argument. First, it might be argued that the assumption that the hypothesis of indifference is logically incompatible with theism is not obviously true. For might it not be logically possible that there was an omnipotent, omniscient, and morally perfect being who created a neutral environment in which evolution could take place in a chancy way, and who afterwards did not intervene in any way? But, if so, then while $T$ would be true, $HI$ might also be true—as it would be if there were no other nonhuman persons. So, at the very least, it is not clear that $HI$ entails $\negt T$.
+There are various points at which one might respond to this argument. First, it might be argued that the assumption that the hypothesis of indifference is logically incompatible with theism is not obviously true. For might it not be logically possible that there was an omnipotent, omniscient, and morally perfect being who created a neutral environment in which evolution could take place in a chancy way, and who afterwards did not intervene in any way? But, if so, then while $T$ would be true, $HI$ might also be true—as it would be if there were no other nonhuman persons. So, at the very least, it is not clear that $HI$ entails ${\sim} T$.
 
-Secondly, it might also be argued that the substantive premise introduced at (5)—that is, $\Pr(HI) \ge \Pr(T)$— is open to question. Draper supports it by arguing that whereas the hypothesis of theism involves some ontological commitment, the Hypothesis of Indifference does not. But, on the other hand, the latter involves a completely universal generalization about the absence of any action upon the earth by any nonhuman persons, of either a benevolent or malevolent sort, and it is far from clear why the prior probability of this being so should be greater than the prior probability of theism.
+Secondly, it might also be argued that the substantive premise introduced at (5)—that is, ${\bf Pr}(HI) \ge {\bf Pr}(T)$— is open to question. Draper supports it by arguing that whereas the hypothesis of theism involves some ontological commitment, the Hypothesis of Indifference does not. But, on the other hand, the latter involves a completely universal generalization about the absence of any action upon the earth by any nonhuman persons, of either a benevolent or malevolent sort, and it is far from clear why the prior probability of this being so should be greater than the prior probability of theism.
 
 Both of these objections can be avoided, however, by simply shifting from $HI$ to a different alternative hypothesis that Draper also mentions, namely, “The Indifferent Deity Hypothesis”:
 
 > There exists an omnipotent and omniscient person who created the Universe and who has no intrinsic concern about the pain or pleasure of other beings. (1989, 26)
 
-Thirdly, it can be objected that the argument does not really move far beyond two of its three crucial assumptions—the assumptions set out, namely, at steps (5) and (11), to the effect that $\Pr(HI) \ge \Pr(T)$, and $HI$ entails $\negt T$. For given those assumptions, it follows immediately that $\Pr(T) \le 0.5$, and so the rest of the argument merely moves from that conclusion to the conclusion that $\Pr(T) \lt 0.5$.
+Thirdly, it can be objected that the argument does not really move far beyond two of its three crucial assumptions—the assumptions set out, namely, at steps (5) and (11), to the effect that ${\bf Pr}(HI) \ge {\bf Pr}(T)$, and $HI$ entails ${\sim} T$. For given those assumptions, it follows immediately that ${\bf Pr}(T) \le 0.5$, and so the rest of the argument merely moves from that conclusion to the conclusion that ${\bf Pr}(T) \lt 0.5$.
 
-One response to this objection is that the move from $\Pr(T) \le 0.5$ to $\Pr(T) \lt 0.5$ is not insignificant, since it is a move from a situation in which acceptance of theism may not be irrational to one where it is certainly is. Nevertheless, the objection does bring out an important point, namely, that the argument as it stands says nothing at all about how much below 0.5 the probability of theism is.
+One response to this objection is that the move from ${\bf Pr}(T) \le 0.5$ to ${\bf Pr}(T) \lt 0.5$ is not insignificant, since it is a move from a situation in which acceptance of theism may not be irrational to one where it is certainly is. Nevertheless, the objection does bring out an important point, namely, that the argument as it stands says nothing at all about how much below 0.5 the probability of theism is.
 
 Fourthly, objections can be directed at the arguments that Draper offers in support of a third substantive premise—namely, that introduced at (6). Some of the objections directed against this premise are less than impressive—and some seem very implausible indeed, as in the case, for example, of Peter van Inwagen, who has to appeal to quite an extraordinary claim about the conditions that one must satisfy in order to claim that a world is logically possible:
 
@@ -338,7 +338,7 @@ Such objections tend to suggest that any flaws in Draper’s argument in support
 
 Finally, rather than attacking the argument itself, one might instead argue that, while it is sound, the conclusion is not really a significant one. For what matters is not whether there is *some evidence* relative to which it is unlikely that theism is true. What matters is whether theism is improbable relative to our *total* evidence. But, then, suppose that we introduce some different observations—$O^*$—such that it seems plausible that $O^*$ is more likely to be the case if theism is true that if the Hypothesis of Indifference is true. For example, $O^*$ might be some proposition about the occurrences of experiences that seem to be experiences of a loving deity. The question then is whether the appropriate revision of the first substantive premise is plausible. That is, do we have good reason for thinking that the following statement is true:
 
-$$ \tag{\(6^\&\)} \Pr(O \amp O^* \mid HI) \gt \Pr(O \amp O^* \mid T) \, ? $$
+$$ \tag{\(6^\&\)} {\bf Pr}(O \mathbin{\&} O^* \mid HI) \gt {\bf Pr}(O \mathbin{\&} O^* \mid T) \, ? $$
 
 At the very least, it would seem that $(6^{\&})$ is much more problematic than $(6)$. But if that is right, then the above, Draper-style argument, even if all of its premises are true, is not as significant as it may initially appear, since if $(6^{\&})$ is not true, the conclusion that theism is more likely to be false than to be true can be undercut by introducing additional evidence of a pro-theist sort.
 
@@ -359,97 +359,97 @@ Rowe’s new argument can be summarized as follows. First, its formulation invol
 
 Secondly, the object of the argument as a whole is to start out from some probabilistic assumptions, and then to move deductively, using only axioms of probability theory, to the following two conclusions:
 
-$$\begin{align} \tag{C1} & \Pr(G \mid P \amp k) \lt \Pr(G \mid k) \\ \tag{C2} & \Pr(G \mid P \amp k) \lt 0.5 \,. \end{align}$$
+$$\begin{align} \tag{C1} & {\bf Pr}(G \mid P \mathbin{\&} k) \lt {\bf Pr}(G \mid k) \\ \tag{C2} & {\bf Pr}(G \mid P \mathbin{\&} k) \lt 0.5 \,. \end{align}$$
 
 The first conclusion, then, is that the probability that God exists is lower given the combination of $P$ together with our background knowledge than it is given our background knowledge alone. Thus $P$ disconfirms $G$ in the sense of lowering the probability of $G$. The second conclusion is that $P$ disconfirms $G$ in a different sense—namely, it, together with our background knowledge, makes it more likely than not that $G$ is false.
 
 Thirdly, in order to establish the first conclusion, Rowe needs only the following three assumptions:
 
-$$\begin{align} \tag{1} & \Pr(P \mid \negt G \amp k) = 1 \\ \tag{2} & \Pr(\negt G \mid k) \gt 0 \\ \tag{3} & \Pr(P \mid G \amp k) \lt 1 \end{align}$$
+$$\begin{align} \tag{1} & {\bf Pr}(P \mid {\sim} G \mathbin{\&} k) = 1 \\ \tag{2} & {\bf Pr}({\sim} G \mid k) \gt 0 \\ \tag{3} & {\bf Pr}(P \mid G \mathbin{\&} k) \lt 1 \end{align}$$
 
-Fourthly, all three assumptions, interpreted as Rowe does, are surely eminently reasonable. As regards (1), it follows from the fact that for any two propositions $q$ and $r$, if $q$ entails $r$ then $\Pr(r \mid q) = 1$, together with the fact that Rowe interprets $P$ in such a way that $\negt G$ entails $P$, since he interprets $P$ as saying that it is not the case that there is an omnipotent, omniscient, and perfectly good being together with some known good that justifies that being in allowing $E_1$ and $E_2$.
+Fourthly, all three assumptions, interpreted as Rowe does, are surely eminently reasonable. As regards (1), it follows from the fact that for any two propositions $q$ and $r$, if $q$ entails $r$ then ${\bf Pr}(r \mid q) = 1$, together with the fact that Rowe interprets $P$ in such a way that ${\sim} G$ entails $P$, since he interprets $P$ as saying that it is not the case that there is an omnipotent, omniscient, and perfectly good being together with some known good that justifies that being in allowing $E_1$ and $E_2$.
 
-As regards (2), it certainly seems plausible, assuming that the existence of God is not logically necessary, that there is at least some non-zero probability that God does not exist, given our background knowledge. But one can derive (2), provided that one is willing to accept the (not uncontroversial) principle that only necessarily false propositions have a probability equal to zero. (This principle is very plausible if one accepts the idea of infinitesimals. If one does not, one may hold that some contingent propositions have a probability equal to zero.) Given this assumption, the reasoning is then that $\Pr(\negt G \mid k)$ can be equal to zero only if the conjunction $\negt G \amp k$ is necessarily false, which can be case only if either $G$ is a necessary truth, or else $k$ entails $G$, neither of which is the case.
+As regards (2), it certainly seems plausible, assuming that the existence of God is not logically necessary, that there is at least some non-zero probability that God does not exist, given our background knowledge. But one can derive (2), provided that one is willing to accept the (not uncontroversial) principle that only necessarily false propositions have a probability equal to zero. (This principle is very plausible if one accepts the idea of infinitesimals. If one does not, one may hold that some contingent propositions have a probability equal to zero.) Given this assumption, the reasoning is then that ${\bf Pr}({\sim} G \mid k)$ can be equal to zero only if the conjunction ${\sim} G \mathbin{\&} k$ is necessarily false, which can be case only if either $G$ is a necessary truth, or else $k$ entails $G$, neither of which is the case.
 
-Similarly, (3) also seems plausible, and here too one can derive (3) provided that one is willing to accept the principle that only necessarily false propositions have a probability equal to zero. Here the reasoning will be that $\Pr (P\mid G \amp k)$ can be equal to one only if the conjunction $\negt P \amp G \amp k$ is necessarily false, which can be case only if either $\negt P$ is necessarily false, or the conjunction $G \amp k$ entails $P$, neither of which is the case.
+Similarly, (3) also seems plausible, and here too one can derive (3) provided that one is willing to accept the principle that only necessarily false propositions have a probability equal to zero. Here the reasoning will be that ${\bf Pr} (P\mid G \mathbin{\&} k)$ can be equal to one only if the conjunction ${\sim} P \mathbin{\&} G \mathbin{\&} k$ is necessarily false, which can be case only if either ${\sim} P$ is necessarily false, or the conjunction $G \mathbin{\&} k$ entails $P$, neither of which is the case.
 
 Secondly, if the existence of God is neither a logically necessary truth nor entailed by our background knowledge, and if the existence of God together with our background knowledge does not logically entail that no good that we know of justifies an omnipotent, omniscient, perfectly good being in permitting $E_1$ and $E_2$, then one can support (2) and (3) by appealing to the very plausible principle that the probability of $r$ given $q$ is equal to one if and only if $q$ entails $r$.
 
 Finally, to establish the second conclusion—that is, that relative to our background knowledge together with proposition $P$ it is more likely than not that God does not exist—Rowe needs only one additional assumption:
 
-$$ \tag{4} \Pr(G \mid k) \le 0.5 $$
+$$ \tag{4} {\bf Pr}(G \mid k) \le 0.5 $$
 
 Given assumptions (1), (2), and (3), how does the argument for the first conclusion go? In outline, one first uses (1), (2), and (3) to prove that
 
-$$ \notag \Pr(P \mid k) \gt \Pr(P \mid G \amp k) \ $$
+$$ \notag {\bf Pr}(P \mid k) \gt {\bf Pr}(P \mid G \mathbin{\&} k) \ $$
 
 It then follows very quickly that
 
-$$ \notag \Pr(G \mid k) \gt \Pr(G \mid P \amp k) \ $$
+$$ \notag {\bf Pr}(G \mid k) \gt {\bf Pr}(G \mid P \mathbin{\&} k) \ $$
 
 Assumption (4) then allows one to conclude that
 
-$$ \notag \Pr(G \mid P \amp k)\lt 0.5\ \ $$
+$$ \notag {\bf Pr}(G \mid P \mathbin{\&} k)\lt 0.5\ \ $$
 
 Here are the details.
 
 The key starting point is with the following theorem of probability theory (Compare Draper, 1996, 268):
 
-$$ \tag{5} \Pr(P \mid k) = [\Pr(\negt G\mid k)\times \Pr(P \mid \negt G \amp k)] + [\Pr(G\mid k)\times \Pr(P \mid G \amp k)] $$
+$$ \tag{5} {\bf Pr}(P \mid k) = [{\bf Pr}({\sim} G\mid k)\times {\bf Pr}(P \mid {\sim} G \mathbin{\&} k)] + [{\bf Pr}(G\mid k)\times {\bf Pr}(P \mid G \mathbin{\&} k)] $$
 
 Substituting into (5) using assumption (1) then gives one:
 
-$$ \tag{6} \Pr(P \mid k) = [\Pr(\negt G\mid k) \times 1] + [\Pr(G\mid k)\times \Pr(P \mid G \amp k)] $$
+$$ \tag{6} {\bf Pr}(P \mid k) = [{\bf Pr}({\sim} G\mid k) \times 1] + [{\bf Pr}(G\mid k)\times {\bf Pr}(P \mid G \mathbin{\&} k)] $$
 
 Next, it is a truth of probability theory that
 
-$$ \tag{7} \Pr(G \mid k) = [1 - \Pr(\negt G \mid k)] $$
+$$ \tag{7} {\bf Pr}(G \mid k) = [1 - {\bf Pr}({\sim} G \mid k)] $$
 
 Using (7) to substitute into (6) one has
 
-$$\begin{align} \tag{8} &\Pr(P \mid k) \\ \notag &= \Pr(\negt G\mid k) + [[1 - \Pr(\negt G \mid k)]\times \Pr(P \mid G \amp k)] \\ \notag &= \Pr(\negt G\mid k) + \Pr(P \mid G \amp k) - [\Pr(\negt G \mid k)\times \Pr(P \mid G \amp k)] \\ \end{align}$$
+$$\begin{align} \tag{8} &{\bf Pr}(P \mid k) \\ \notag &= {\bf Pr}({\sim} G\mid k) + [[1 - {\bf Pr}({\sim} G \mid k)]\times {\bf Pr}(P \mid G \mathbin{\&} k)] \\ \notag &= {\bf Pr}({\sim} G\mid k) + {\bf Pr}(P \mid G \mathbin{\&} k) - [{\bf Pr}({\sim} G \mid k)\times {\bf Pr}(P \mid G \mathbin{\&} k)] \\ \end{align}$$
 
-Subtracting $\Pr(P \mid G \amp k)$ from each side of (8) then gives one:
+Subtracting ${\bf Pr}(P \mid G \mathbin{\&} k)$ from each side of (8) then gives one:
 
-$$\begin{align} \tag{9} &\Pr(P \mid k) - \Pr(P \mid G \amp k) \\ \notag &= \Pr(\negt G\mid k) - [\Pr(\negt G \mid k)\times \Pr(P \mid G \amp k)] \\ \notag &= \Pr(\negt G\mid k)\times [1 - \Pr(P \mid G \amp k)] \end{align}$$
+$$\begin{align} \tag{9} &{\bf Pr}(P \mid k) - {\bf Pr}(P \mid G \mathbin{\&} k) \\ \notag &= {\bf Pr}({\sim} G\mid k) - [{\bf Pr}({\sim} G \mid k)\times {\bf Pr}(P \mid G \mathbin{\&} k)] \\ \notag &= {\bf Pr}({\sim} G\mid k)\times [1 - {\bf Pr}(P \mid G \mathbin{\&} k)] \end{align}$$
 
-But then in view of assumption (2) we have that $\Pr(\negt G \mid k) \gt 0$, while in view of assumption (3) we have that $\Pr(P \mid G \amp k) \lt 1$, and thus that $[1 - \Pr(P \mid G \amp k)] \gt 0$, so that it then follows from (9) that
+But then in view of assumption (2) we have that ${\bf Pr}({\sim} G \mid k) \gt 0$, while in view of assumption (3) we have that ${\bf Pr}(P \mid G \mathbin{\&} k) \lt 1$, and thus that $[1 - {\bf Pr}(P \mid G \mathbin{\&} k)] \gt 0$, so that it then follows from (9) that
 
-$$ \tag{10} \Pr(P \mid k) -\Pr(P \mid G \amp k) \gt 0. \ $$
+$$ \tag{10} {\bf Pr}(P \mid k) -{\bf Pr}(P \mid G \mathbin{\&} k) \gt 0. \ $$
 
 So one has
 
-$$ \tag{11} \Pr(P \mid k) \gt \Pr(P \mid G \amp k) \ $$
+$$ \tag{11} {\bf Pr}(P \mid k) \gt {\bf Pr}(P \mid G \mathbin{\&} k) \ $$
 
 The next stage involve showing that it follows from (11) that
 
-$$ \notag \Pr(G \mid P \amp k) \lt \Pr(G \mid k) \ $$
+$$ \notag {\bf Pr}(G \mid P \mathbin{\&} k) \lt {\bf Pr}(G \mid k) \ $$
 
 This is done as follows.
 
 First, it follows from the definition of conditional probability one has
 
-$$ \tag{12} \Pr(P \amp G\amp k) = \Pr(G \mid P \amp k)] \times \Pr(P\mid k) $$
+$$ \tag{12} {\bf Pr}(P \mathbin{\&} G\mathbin{\&} k) = {\bf Pr}(G \mid P \mathbin{\&} k)] \times {\bf Pr}(P\mid k) $$
 
 and
 
-$$ \tag{13} \Pr(P \amp G\amp k) = \Pr(P \mid G \amp k)] \times \Pr(G\mid k) $$
+$$ \tag{13} {\bf Pr}(P \mathbin{\&} G\mathbin{\&} k) = {\bf Pr}(P \mid G \mathbin{\&} k)] \times {\bf Pr}(G\mid k) $$
 
 So we have
 
-$$ \tag{14} \Pr(G \mid P \amp k)] \times \Pr(P\mid k) = \Pr(P \mid G \amp k)] \times \Pr(G\mid k) $$
+$$ \tag{14} {\bf Pr}(G \mid P \mathbin{\&} k)] \times {\bf Pr}(P\mid k) = {\bf Pr}(P \mid G \mathbin{\&} k)] \times {\bf Pr}(G\mid k) $$
 
-Dividing both sides of (13) by $\Pr(G \mid k) \times \Pr(P \mid k)$ then gives one:
+Dividing both sides of (13) by ${\bf Pr}(G \mid k) \times {\bf Pr}(P \mid k)$ then gives one:
 
-$$ \tag{15} \frac{\Pr(G \mid P \amp k)}{\Pr(G \mid k)} = \frac{\Pr(P \mid G \amp k)}{\Pr(P \mid k)} $$
+$$ \tag{15} \frac{{\bf Pr}(G \mid P \mathbin{\&} k)}{{\bf Pr}(G \mid k)} = \frac{{\bf Pr}(P \mid G \mathbin{\&} k)}{{\bf Pr}(P \mid k)} $$
 
 It then follows from (15) together with (11) that
 
-$$ \tag{16} \Pr(G \mid P \amp k) \lt \Pr(G \mid k) $$
+$$ \tag{16} {\bf Pr}(G \mid P \mathbin{\&} k) \lt {\bf Pr}(G \mid k) $$
 
 Finally, it then follows from (16) together with (4) that
 
-$$ \tag{17} \Pr(G \mid P \amp k) \lt 0.5 $$
+$$ \tag{17} {\bf Pr}(G \mid P \mathbin{\&} k) \lt 0.5 $$
 
 #### 3.4.2 The Flaw in the Argument
 
@@ -459,15 +459,15 @@ In fact, however, Rowe’s argument is unsound. The reason is connected with the
 
 A good way of approaching the objection that I have in mind is by considering the following, preliminary objection to Rowe’s argument for the conclusion that
 
-$$ \notag \Pr(G \mid P \amp k) \lt 0.5 \, . $$
+$$ \notag {\bf Pr}(G \mid P \mathbin{\&} k) \lt 0.5 \, . $$
 
 The objection is based on upon the observation that Rowe’s argument involves, as we saw above, only the following four premises:
 
-$$\begin{align} \tag{1} & \Pr(P \mid \negt G \amp k) = 1 \\ \tag{2} & \Pr(\negt G \mid k) \gt 0 \\ \tag{3} & \Pr(P \mid G \amp k) \lt 1 \\ \tag{4} & \Pr(G \mid k) \le 0.5 \end{align}$$
+$$\begin{align} \tag{1} & {\bf Pr}(P \mid {\sim} G \mathbin{\&} k) = 1 \\ \tag{2} & {\bf Pr}({\sim} G \mid k) \gt 0 \\ \tag{3} & {\bf Pr}(P \mid G \mathbin{\&} k) \lt 1 \\ \tag{4} & {\bf Pr}(G \mid k) \le 0.5 \end{align}$$
 
-Notice now, first, that the proposition $P$ enters only into the first and the third of these premises, and secondly, that the truth of both of these premises is easily secured. Thus, for the first premise to be true, all that is needed is that $\negt G$ entails $P$, while for the third premise to be true, all that is needed, according to most systems of inductive logic, is that $P$ is not entailed by $G \amp k$, since according to most systems of inductive logic, $\Pr(P \mid G \amp k) \lt 1$ is only false if $P$ is entailed by $G \amp k$.
+Notice now, first, that the proposition $P$ enters only into the first and the third of these premises, and secondly, that the truth of both of these premises is easily secured. Thus, for the first premise to be true, all that is needed is that ${\sim} G$ entails $P$, while for the third premise to be true, all that is needed, according to most systems of inductive logic, is that $P$ is not entailed by $G \mathbin{\&} k$, since according to most systems of inductive logic, ${\bf Pr}(P \mid G \mathbin{\&} k) \lt 1$ is only false if $P$ is entailed by $G \mathbin{\&} k$.
 
-Given assumptions (1), (2), and (3), how does the argument for the first conclusion go? In outline, one first uses (1), (2), and (3) to prove that $\Pr(P \mid G \amp k) \lt 1$
+Given assumptions (1), (2), and (3), how does the argument for the first conclusion go? In outline, one first uses (1), (2), and (3) to prove that ${\bf Pr}(P \mid G \mathbin{\&} k) \lt 1$
 
 Consider, now, what happens if, for example, Rowe’s $P$ is replaced by:
 
@@ -475,7 +475,7 @@ Consider, now, what happens if, for example, Rowe’s $P$ is replaced by:
 
 Statements (1) and (3) will both be true given that replacement, while statements (2) and (4) are unaffected, and one will be able to derive the same conclusions as in Rowe’s Bayesian argument. But if this is so, then the theist can surely claim, it would seem, that the fact that Rowe’s ‘$P$’ refers to evil in the world turns out to play no crucial role in Rowe’s new argument!
 
-This objection, however, is open to the following reply. The reason that I am justified in believing the proposition that either God does not exist or there is a pen in my pocket is that I am justified in believing that there is a pen in my pocket. The proposition that either God does not exist or there is a pen in my pocket therefore does not represent the total evidence that I have. But the argument in question cannot be set out in terms of the proposition that, we can suppose, does in this case represent one’s total evidence—namely, the proposition that there is a pen in my pocket—since *that* proposition is not entailed by $\negt G$.
+This objection, however, is open to the following reply. The reason that I am justified in believing the proposition that either God does not exist or there is a pen in my pocket is that I am justified in believing that there is a pen in my pocket. The proposition that either God does not exist or there is a pen in my pocket therefore does not represent the total evidence that I have. But the argument in question cannot be set out in terms of the proposition that, we can suppose, does in this case represent one’s total evidence—namely, the proposition that there is a pen in my pocket—since *that* proposition is not entailed by ${\sim} G$.
 
 The conclusion, in short, is that the above parody of Rowe’s argument doesn’t work, since the parody violates the following requirement:
 
@@ -484,25 +484,25 @@ The conclusion, in short, is that the above parody of Rowe’s argument doesn’
 
 But this response to the above objection to the argument for the conclusion that
 
-$$ \notag \Pr(G \mid P \amp k) \lt 0.5 $$
+$$ \notag {\bf Pr}(G \mid P \mathbin{\&} k) \lt 0.5 $$
 
 now makes it clear that there a *decisive objection* to the argument as a whole. For notice that if $P$—the statement that
 
 > No good we know of justifies an omnipotent, omniscient, perfectly good being in permitting $E_1$ and $E_2$
 
-—is interpreted in such a way that $\negt G$ entails $P$, it is then logically equivalent to the following disjunctive statement:
+—is interpreted in such a way that ${\sim} G$ entails $P$, it is then logically equivalent to the following disjunctive statement:
 
-$$ \notag \negt G \text{ or } P^* $$
+$$ \notag {\sim} G \text{ or } P^* $$
 
 where $P^*$ is the proposition that Rowe sets out in footnote 8 of his article, namely:
 
 > No good we know of *would* justify God, (*if he exists*) in permitting $E_1$ and $E_2$ (1996, 283)
 
-Once this is noticed, it is clear that Rowe’s argument is open to precisely the same response as that used against the objection to the parody argument just considered, since the justification that one can offer for $\negt G$ or $P^*$ is in fact just a justification of the second disjunct—that is, $P^*$. This means that in appealing to $P$ (i.e., to $(\negt G)$ or $P^*$) one is not making use of one’s total evidence. So Rowe’s argument, if it is to be sound, must instead be formulated in terms of $P^*$.
+Once this is noticed, it is clear that Rowe’s argument is open to precisely the same response as that used against the objection to the parody argument just considered, since the justification that one can offer for ${\sim} G$ or $P^*$ is in fact just a justification of the second disjunct—that is, $P^*$. This means that in appealing to $P$ (i.e., to $({\sim} G)$ or $P^*$) one is not making use of one’s total evidence. So Rowe’s argument, if it is to be sound, must instead be formulated in terms of $P^*$.
 
-But while $\negt G$ entails $P$, it does not entail $P^*$. So the result of replacing ‘*P*’ by ‘*P*\*’ in statement (1)—that is
+But while ${\sim} G$ entails $P$, it does not entail $P^*$. So the result of replacing ‘*P*’ by ‘*P*\*’ in statement (1)—that is
 
-$$ \tag{\(1^*\)} \Pr(P^* \mid \negt G \amp k) = 1 $$
+$$ \tag{\(1^*\)} {\bf Pr}(P^* \mid {\sim} G \mathbin{\&} k) = 1 $$
 
 —will not be true, and so an argument of the form that Rowe offers will not go through. Rowe’s Bayesian argument is, therefore, unsound.
 

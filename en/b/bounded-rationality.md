@@ -312,7 +312,7 @@ An example of a probability judgment task is Kahneman and Tversky’s Taxi-cab p
 >
 > Question: What is the probability that the cab involved in the accident was Blue rather than Green? (Tversky & Kahneman 1977: 3–3)[^tversky-1977].
 
-Continuing, Kahneman and Tversky report that several hundred subjects have been given slight variations of this question and for all versions the modal and median responses was 0.8, instead of the correct answer of $\bfrac{12}{29}$ ($\approx 0.41$).
+Continuing, Kahneman and Tversky report that several hundred subjects have been given slight variations of this question and for all versions the modal and median responses was 0.8, instead of the correct answer of ${^{12}\!\unicode{x2044}_{\!29}}$ ($\approx 0.41$).
 
 > Thus, the intuitive judgment of probability coincides with the credibility of the witness and ignores the relevant base-rate, i.e., the relative frequency of Green and Blue cabs. (Tversky & Kahneman 1977: 3–3)[^tversky-1977]
 

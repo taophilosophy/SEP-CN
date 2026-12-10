@@ -190,26 +190,26 @@ The above finishes the introductory tutorial on Bayesian epistemology. The follo
 
 To facilitate subsequent discussions, a bit of mathematical formalism is needed. Indeed, the two core Bayesian norms were only stated above in a simple, finite setting (section 1.2), but there can be an infinity of possibilities under consideration. For example, think about this question: What’s the objective, physical chance for a carbon-14 atom to decay in 20 years? Every possible chance in the unit interval $[0, 1]$ is a possibility to which a credence can be assigned. So the two core Bayesian norms need to be stated in a more general way than above.
 
-Let $\Omega$ be a set of possibilities that are mutually exclusive and jointly exhaustive. There is no restriction on the size of $\Omega$; it can be finite or infinite. Let $\cal A$ be a set of propositions identified with some subsets of $\Omega$. Assume that $\cal A$ contains $\Omega$ and the empty set $\varnothing$, and is closed under the standard Boolean operations: conjunction (intersection), disjunction (union), and negation (complement). This closure assumption means that, whenever $A$ and $B$ are in $\cal A$, so are their intersection $A \cap B$, union $A \cup B$, and complement $\Omega \mcomplement A$, which are often written in logical notation as conjunction $A \wedge B$, disjunction $A \vee B$, and negation $\neg A$. When $\cal A$ satisfies the assumption just stated, it is called an *algebra* of sets/propositions.[^note-2]
+Let $\Omega$ be a set of possibilities that are mutually exclusive and jointly exhaustive. There is no restriction on the size of $\Omega$; it can be finite or infinite. Let $\cal A$ be a set of propositions identified with some subsets of $\Omega$. Assume that $\cal A$ contains $\Omega$ and the empty set $\varnothing$, and is closed under the standard Boolean operations: conjunction (intersection), disjunction (union), and negation (complement). This closure assumption means that, whenever $A$ and $B$ are in $\cal A$, so are their intersection $A \cap B$, union $A \cup B$, and complement $\Omega \smallsetminus A$, which are often written in logical notation as conjunction $A \wedge B$, disjunction $A \vee B$, and negation $\neg A$. When $\cal A$ satisfies the assumption just stated, it is called an *algebra* of sets/propositions.[^note-2]
 
-Let $\Cr$ be an assignment of credences to some propositions. We will often think of $\Cr(A)$ as denoting one’s credence in proposition $A$ and refer to $\Cr$ as one’s *credence function* or *credence assignment*. Next, we need a definition from probability theory:
+Let $\textrm{Cr}$ be an assignment of credences to some propositions. We will often think of $\textrm{Cr}(A)$ as denoting one’s credence in proposition $A$ and refer to $\textrm{Cr}$ as one’s *credence function* or *credence assignment*. Next, we need a definition from probability theory:
 
-* *Definition (Probability Measure).* A credence function $\Cr(\wcdot)$ is said to be *probabilistic*, also called a *probability measure*, if it is a real-valued function defined on an algebra ${\cal A}$ of propositions and satisfies the three axioms of probability:
-* (*Non-Negativity*) $\Cr(A) \ge 0$ for every $A$ in $\cal A$.
-* (*Normalization*) $\Cr(\Omega) = 1$.
-* (*Finite Additivity*) $\Cr(A \cup B) = \Cr(A) + \Cr(B)$ for any two incompatible propositions (i.e., disjoint sets) $A$ and $B$ in $\cal A$.
+* *Definition (Probability Measure).* A credence function $\textrm{Cr}(\cdot)$ is said to be *probabilistic*, also called a *probability measure*, if it is a real-valued function defined on an algebra ${\cal A}$ of propositions and satisfies the three axioms of probability:
+* (*Non-Negativity*) $\textrm{Cr}(A) \ge 0$ for every $A$ in $\cal A$.
+* (*Normalization*) $\textrm{Cr}(\Omega) = 1$.
+* (*Finite Additivity*) $\textrm{Cr}(A \cup B) = \textrm{Cr}(A) + \textrm{Cr}(B)$ for any two incompatible propositions (i.e., disjoint sets) $A$ and $B$ in $\cal A$.
 
 Now Probabilism can be stated as follows:
 
 * *Probabilism (Standard Version).* One’s assignment of credences at each time ought to be a probability measure.
 
-When it is clear from the context that the credence assignment $\Cr$ is assumed to be probabilistic, it is often written $\Pr$ or $P$. The process of conditionalization can be defined as follows:
+When it is clear from the context that the credence assignment $\textrm{Cr}$ is assumed to be probabilistic, it is often written $\Pr$ or $P$. The process of conditionalization can be defined as follows:
 
-* *Definition (Conditionalization).* Suppose that $\Cr(E) \neq 0$. A (new) credence function $\Cr'(\wcdot)$ is said to be obtained from (old) credence function $\Cr(\wcdot)$ by *conditionalization* on $E$ if, for each $X \in {\cal A}$, $$\Cr'(X) = \frac{\Cr(X\cap E)}{\Cr(E)}.$$
+* *Definition (Conditionalization).* Suppose that $\textrm{Cr}(E) \neq 0$. A (new) credence function $\textrm{Cr}'(\cdot)$ is said to be obtained from (old) credence function $\textrm{Cr}(\cdot)$ by *conditionalization* on $E$ if, for each $X \in {\cal A}$, $$\textrm{Cr}'(X) = \frac{\textrm{Cr}(X\cap E)}{\textrm{Cr}(E)}.$$
 
-Conditionalization changes the credence in $X$ from $\Cr(X)$ to $\Cr'(X)$, which can be understood as involving two steps:
+Conditionalization changes the credence in $X$ from $\textrm{Cr}(X)$ to $\textrm{Cr}'(X)$, which can be understood as involving two steps:
 
-$$\Cr(X) \ovrightarrow{(i)} \Cr(X \cap E) \ovrightarrow{(ii)} \frac{\Cr(X\cap E)}{\Cr(E)} = \Cr'(X) .$$
+$$\textrm{Cr}(X) \overset{\text{(i)}}{\longrightarrow} \textrm{Cr}(X \cap E) \overset{\text{(ii)}}{\longrightarrow} \frac{\textrm{Cr}(X\cap E)}{\textrm{Cr}(E)} = \textrm{Cr}'(X) .$$
 
 Transition (i) corresponds to the zeroing step in the informal presentation in section 1.2 of conditionalization; transition (ii), the rescaling step. Now the second norm can be stated as follows:
 
@@ -217,19 +217,19 @@ Transition (i) corresponds to the zeroing step in the informal presentation in s
 
 The two norms just stated reduce to the informal versions presented in the tutorial section 1.2 when $\Omega$ contains only finitely many possibilities and $\cal A$ is the set of all subsets of $\Omega$.
 
-Let $\Cr(X \mid E)$ denote one’s credence in $X$ on the supposition of the truth of $E$ (whether or not one will actually receive $E$ as new evidence); it is also called credence in $X$ given $E$, or credence in $X$ conditional on $E$. So $\Cr(X \mid E)$ denotes a *conditional* credence, while $\Cr(X)$ denotes an *unconditional* one. The connection between those two kinds of credences is often expressed by
+Let $\textrm{Cr}(X \mid E)$ denote one’s credence in $X$ on the supposition of the truth of $E$ (whether or not one will actually receive $E$ as new evidence); it is also called credence in $X$ given $E$, or credence in $X$ conditional on $E$. So $\textrm{Cr}(X \mid E)$ denotes a *conditional* credence, while $\textrm{Cr}(X)$ denotes an *unconditional* one. The connection between those two kinds of credences is often expressed by
 
 *The Ratio Formula*
 
-$$\Cr(X\mid E) = \frac{\Cr(X \cap E)}{\Cr(E)} \quad\text{ if } \Cr(E) \neq 0.$$
+$$\textrm{Cr}(X\mid E) = \frac{\textrm{Cr}(X \cap E)}{\textrm{Cr}(E)} \quad\text{ if } \textrm{Cr}(E) \neq 0.$$
 
-It is debatable whether this formula should be construed as a definition or as a normative constraint. See Hájek (2003)[^hájek-2003] for some objections to the definitional construal and for further discussion. $\Cr(X \mid E)$ is often taken as shorthand for the credence in $X$ that results from conditionalization on $E$, assuming that the Ratio Formula holds.
+It is debatable whether this formula should be construed as a definition or as a normative constraint. See Hájek (2003)[^hájek-2003] for some objections to the definitional construal and for further discussion. $\textrm{Cr}(X \mid E)$ is often taken as shorthand for the credence in $X$ that results from conditionalization on $E$, assuming that the Ratio Formula holds.
 
 Many applications of Bayesian epistemology make use *Bayes’ theorem*. It has different versions, of which two are particularly simple:
 
-* *Bayes’ Theorem (Simplest Version).* Suppose that $\Cr$ is probabilistic and assigns nonzero credences to $H$ and $E$, and that the Ratio Formula holds.[^note-3] Then we have: $$ \Cr(H\mid E) = \frac{\Cr(E \mid H) \cdot \Cr(H)}{\Cr(E)} . $$
+* *Bayes’ Theorem (Simplest Version).* Suppose that $\textrm{Cr}$ is probabilistic and assigns nonzero credences to $H$ and $E$, and that the Ratio Formula holds.[^note-3] Then we have: $$ \textrm{Cr}(H\mid E) = \frac{\textrm{Cr}(E \mid H) \cdot \textrm{Cr}(H)}{\textrm{Cr}(E)} . $$
 
-* *Bayes’ Theorem (Finite Version).* Suppose further that hypotheses $H_1, \ldots, H_N$ are mutually exclusive and finite in number, and that each is assigned a nonzero credence and their disjunction is assigned credence 1 by $\Cr$. Then we have: $$ \Cr(H_i\mid E) = \frac{\Cr(E \mid H_i) \cdot \Cr(H_i)}{\sum_{j=1}^{N} \Cr(E \mid H_j) \cdot \Cr(H_j)} . $$
+* *Bayes’ Theorem (Finite Version).* Suppose further that hypotheses $H_1, \ldots, H_N$ are mutually exclusive and finite in number, and that each is assigned a nonzero credence and their disjunction is assigned credence 1 by $\textrm{Cr}$. Then we have: $$ \textrm{Cr}(H_i\mid E) = \frac{\textrm{Cr}(E \mid H_i) \cdot \textrm{Cr}(H_i)}{\sum_{j=1}^{N} \textrm{Cr}(E \mid H_j) \cdot \textrm{Cr}(H_j)} . $$
 
 This theorem is often useful for calculating credences that result from conditionalization on evidence $E$, which are represented on the left side of the formula. Indeed, this theorem is very useful and important in statistical applications of Bayesian epistemology (see section 3.5 below). For more on the significance of this theorem, see the entry on [Bayes’ theorem](../b/bayes-theorem.md). But this theorem is not essential to some other applications of Bayesian epistemology. Indeed, the case studies in the tutorial section make no reference to Bayes’ theorem. As Earman (1992: ch. 1) points out in his presentation of Bayes’ (1763) seminal essay, Bayesian epistemology is *Bayesian* not really because Bayes’ theorem is used in a certain way, but because Bayes’ essay already contains the core ideas of Bayesian epistemology: Probabilism and the Principle of Conditionalization.
 
@@ -261,7 +261,7 @@ The above two versions of Probabilism are still similar in that they both imply 
 
 Probabilism, as stated in section 2, implies Finite Additivity, the norm that one’s credence in the disjunction of two incompatible disjuncts ought to be equal to the sum of the credences in those two disjuncts. Finite Additivity can be naturally strengthened as follows:
 
-* *Countable Additivity.* It ought to be that, for any propositions $A_1,$ $A_2,$…, $A_n,$… that are mutually exclusive, if one has credences in those propositions and in their disjunction $\bigcup_{n=1}^{\infty} A_n$, then one’s credence function $\Cr$ satisfies the following formula: $$\Cr\left( \bigcup_{n=1}^{\infty} A_n \right) = \sum_{n = 1}^{\infty} \Cr\left(A_n\right).$$
+* *Countable Additivity.* It ought to be that, for any propositions $A_1,$ $A_2,$…, $A_n,$… that are mutually exclusive, if one has credences in those propositions and in their disjunction $\bigcup_{n=1}^{\infty} A_n$, then one’s credence function $\textrm{Cr}$ satisfies the following formula: $$\textrm{Cr}\left( \bigcup_{n=1}^{\infty} A_n \right) = \sum_{n = 1}^{\infty} \textrm{Cr}\left(A_n\right).$$
 
 Countable Additivity has extensive applications, both in statistics and in philosophy of science; for a concise summary and relevant references, see J. Williamson (1999: sec. 3).
 
@@ -271,11 +271,11 @@ Although Countable Additivity is a natural strengthening of Finite Additivity, t
 
 The answer seems to be 0. To see why, note that all those propositions $A_n$ should be assigned equal credences $c$, by the fairness of the lottery. Then it is not hard to show that, in order to satisfy Probabilism, a positive $c$ is too high and a negative $c$ is too low.[^note-4] So, by Probabilism, the only alternative is $c = 0$. But this result violates Countable Additivity: by the fairness of the lottery, the left side is
 
-$$\Cr\left(\bigcup_{n = 1}^{\infty} A_n\right) = 1,$$
+$$\textrm{Cr}\left(\bigcup_{n = 1}^{\infty} A_n\right) = 1,$$
 
 but the right side is
 
-$$\sum_{n = 1}^{\infty} \Cr\left(A_n\right) = \sum_{n=1}^{\infty} c = 0.$$
+$$\sum_{n = 1}^{\infty} \textrm{Cr}\left(A_n\right) = \sum_{n=1}^{\infty} c = 0.$$
 
 De Finetti thus concludes that this is a counterexample to Countable Additivity. For closely related worries about Countable Additivity, see Kelly (1996: ch. 13) and Seidenfeld (2001)[^seidenfeld-2001]. Also see Bartha (2004: sec. 3) for discussions and further references.
 
@@ -313,15 +313,15 @@ Note that the second response makes use of one’s ordering of comparative proba
 
 ### 3.4 Norms of Conditional Credences
 
-In Bayesian epistemology, a doxastic state is standardly represented by a credence assignment $\Cr$, with conditional credences characterized by
+In Bayesian epistemology, a doxastic state is standardly represented by a credence assignment $\textrm{Cr}$, with conditional credences characterized by
 
 *The Ratio Formula*
 
-$$ \Cr(A\mid B) = \frac{\Cr(A \cap B)}{\Cr(B)}\quad \text{ if } \Cr(B) \neq 0.$$
+$$ \textrm{Cr}(A\mid B) = \frac{\textrm{Cr}(A \cap B)}{\textrm{Cr}(B)}\quad \text{ if } \textrm{Cr}(B) \neq 0.$$
 
 The Ratio Formula might be taken to define conditional credences (on the left) in terms of unconditional credences (on the right), or be taken as a normative constraint on those two kinds of mental states without defining one by the other. See Hájek (2003)[^hájek-2003] for some objections to the definitional construal and for further discussion.
 
-Whether the Ratio Formula is construed as a definition or a norm, it applies only when the conditioning proposition $B$ is assigned a nonzero credence: $\Cr(B) \neq 0$. But perhaps this qualification is too restrictive:
+Whether the Ratio Formula is construed as a definition or a norm, it applies only when the conditioning proposition $B$ is assigned a nonzero credence: $\textrm{Cr}(B) \neq 0$. But perhaps this qualification is too restrictive:
 
 * *Example (Coin, Continued).* Conditional on “the coin is fair”, the agent has a 0.5 credence in “the coin will land heads the next time it is tossed”—and rightly so. But this agent assigns a *zero* credence in the conditioning proposition, “the coin is fair”, as in the previous Coin Case.
 
@@ -331,13 +331,13 @@ There are three possible ways out. They differ in the importance they attribute 
 
 On the *reformatory* approach, the Ratio Formula is no longer important and, instead, is derived as a mere consequence of something more fundamental. While the standard Bayesian view takes norms of unconditional credences to be fundamental and then uses the Ratio Formula as a bridge to conditional credences, the reformatory approach reverses the direction, taking norms of conditional credences as fundamental. Following Popper (1959)[^popper-1959] and Rényi (1970)[^rényi-1970], this idea can be implemented with a version of Probabilism designed directly for conditional credences:
 
-* *Probabilism (Conditional Version).* It ought to be that one’s assignment of conditional credences $\Cr( \wcdot \mid \wcdot)$ is a Popper-Rényi function over an algebra ${\cal A}$ of propositions, namely, a function satisfying the following axioms:
-* (*Probability*) For any logically consistent proposition $A \in {\cal A}$ held fixed, $\Cr( \wcdot \mid A)$ is a probability measure on ${\cal A}$ with $\Cr( A \mid A) = 1$.
-* (*Multiplication*) For any propositions $A$, $B$, and $C$ in ${\cal A}$ such that $B \cap C$ is logically consistent, $$\Cr(A\cap B \mid C) = \Cr(A \mid B \cap C) \cdot \Cr(B \mid C) .$$
+* *Probabilism (Conditional Version).* It ought to be that one’s assignment of conditional credences $\textrm{Cr}( \cdot \mid \cdot)$ is a Popper-Rényi function over an algebra ${\cal A}$ of propositions, namely, a function satisfying the following axioms:
+* (*Probability*) For any logically consistent proposition $A \in {\cal A}$ held fixed, $\textrm{Cr}( \cdot \mid A)$ is a probability measure on ${\cal A}$ with $\textrm{Cr}( A \mid A) = 1$.
+* (*Multiplication*) For any propositions $A$, $B$, and $C$ in ${\cal A}$ such that $B \cap C$ is logically consistent, $$\textrm{Cr}(A\cap B \mid C) = \textrm{Cr}(A \mid B \cap C) \cdot \textrm{Cr}(B \mid C) .$$
 
 This approach is often called the approach of *coherent conditional probability*, because it seeks to impose coherence constraints directly on conditional credences without a detour through unconditional credences. Once those constraints are in place, one may then add a constraint—normative or definitional—on unconditional credences:
 
-$$\Cr(A) = \Cr(A \mid \top),$$
+$$\textrm{Cr}(A) = \textrm{Cr}(A \mid \top),$$
 
 where $\top$ is a logical truth. From the above we can derive the Ratio Formula and the standard version of Probabilism. See Hájek (2003)[^hájek-2003] for a defense of this approach. A Dutch Book argument for the conditional version of Probabilism is developed by Stalnaker (1970)[^stalnaker-1970].
 
@@ -350,9 +350,9 @@ Between the conservative and the reformatory, there is the *middle* way, due to 
 
 In that case, it seems tempting to accept the norm or definition that conditionalization on $B$ be approximated by successive conditionalizations on $B_1, B_2, \ldots$, or in symbols:
 
-$$\Cr(A \mid B) = \lim_{i \to \infty}\Cr(A \mid B_i),$$
+$$\textrm{Cr}(A \mid B) = \lim_{i \to \infty}\textrm{Cr}(A \mid B_i),$$
 
-where each term $\Cr(A \mid B_i)$ is governed by the Ratio Formula because $\Cr(B_i)$ is nonzero by design. An important consequence of this approach is that, when one chooses a different sequence of propositions to approximate $B$, the limit of conditionalizations might be different, and, hence, a credence conditional on $B$ is, or ought to be, relativized to how one presents $B$ as the limit of a sequence of approximating propositions. This relativization is often illustrated with what’s called the *Borel-Kolmogorov paradox*; see Rescorla (2015)[^rescorla-2015] for an accessible presentation and discussion. Once the mathematical details are refined, this approach becomes what’s known as the theory of *regular conditional probability*.[^note-5] A Dutch Book argument for this way of assigning conditional credences is developed by Rescorla (2018)[^rescorla-2018].
+where each term $\textrm{Cr}(A \mid B_i)$ is governed by the Ratio Formula because $\textrm{Cr}(B_i)$ is nonzero by design. An important consequence of this approach is that, when one chooses a different sequence of propositions to approximate $B$, the limit of conditionalizations might be different, and, hence, a credence conditional on $B$ is, or ought to be, relativized to how one presents $B$ as the limit of a sequence of approximating propositions. This relativization is often illustrated with what’s called the *Borel-Kolmogorov paradox*; see Rescorla (2015)[^rescorla-2015] for an accessible presentation and discussion. Once the mathematical details are refined, this approach becomes what’s known as the theory of *regular conditional probability*.[^note-5] A Dutch Book argument for this way of assigning conditional credences is developed by Rescorla (2018)[^rescorla-2018].
 
 For a critical comparison of those three approaches to conditional credences, see the survey by Easwaran (2019)[^easwaran-2019].
 
@@ -360,17 +360,17 @@ For a critical comparison of those three approaches to conditional credences, se
 
 Recall the Coin Case discussed above: one’s credence in “the coin will land heads the next time it is tossed” conditional on “the coin is fair” is equal to 0.5. This 0.5 conditional credence seems to be the only permissible alternative until the result of the next coin toss is observed. This example suggests a general norm, which connects chances to conditional credences:
 
-* *The Principal Principle/Direct Inference Principle.* Let $\Cr$ be one’s prior, i.e., the credence assignment that one has at the beginning of an inquiry. Let $E$ be the event that such and such things will happen at a certain future time. Let $A$ be a proposition that entails $\Ch(E) = c$, which says that the chance for $E$ to come out true is equal to $c$. Then one’s prior $\Cr$ ought to be such that $\Cr(E \mid A) = c$, if $A$ is an “ordinary” proposition in that it is logically equivalent to the conjunction of $\Ch(E) = c$ with an “admissible” proposition.
+* *The Principal Principle/Direct Inference Principle.* Let $\textrm{Cr}$ be one’s prior, i.e., the credence assignment that one has at the beginning of an inquiry. Let $E$ be the event that such and such things will happen at a certain future time. Let $A$ be a proposition that entails $\textrm{Ch}(E) = c$, which says that the chance for $E$ to come out true is equal to $c$. Then one’s prior $\textrm{Cr}$ ought to be such that $\textrm{Cr}(E \mid A) = c$, if $A$ is an “ordinary” proposition in that it is logically equivalent to the conjunction of $\textrm{Ch}(E) = c$ with an “admissible” proposition.
 
-The if-clause refers to “admissible” propositions, which are roughly propositions that give no more information about whether or not $E$ is true than is already contained in $\Ch(E) = c$. To see why we need the qualification imposed by the if-clause, suppose for instance that the event $E$ is “the coin will land heads the next time it is tossed”. If the conditioning proposition $A$ is “the coin is fair”, it is a paradigmatic example of an “ordinary” proposition. This reproduces the Coin Case, with the conditional credence being the chance 0.5. Alternatively, if the conditioning proposition $A$ is the conjunction of “the coin is fair” and $E$, then the conditional credence $\Cr(E \mid A)$ should be 1 rather than the 0.5 chance of $E$ that $A$ entails. After all, to be given this $A$ is to be given a lot of information, which entails $E$. So this case is supposed to be ruled out by an account of “admissible” propositions. Lewis (1980)[^lewis-1980] initiates a systematic quest for such an account, which has invited counterexamples and responses. See Joyce (2011: sec. 4.2) for a survey.
+The if-clause refers to “admissible” propositions, which are roughly propositions that give no more information about whether or not $E$ is true than is already contained in $\textrm{Ch}(E) = c$. To see why we need the qualification imposed by the if-clause, suppose for instance that the event $E$ is “the coin will land heads the next time it is tossed”. If the conditioning proposition $A$ is “the coin is fair”, it is a paradigmatic example of an “ordinary” proposition. This reproduces the Coin Case, with the conditional credence being the chance 0.5. Alternatively, if the conditioning proposition $A$ is the conjunction of “the coin is fair” and $E$, then the conditional credence $\textrm{Cr}(E \mid A)$ should be 1 rather than the 0.5 chance of $E$ that $A$ entails. After all, to be given this $A$ is to be given a lot of information, which entails $E$. So this case is supposed to be ruled out by an account of “admissible” propositions. Lewis (1980)[^lewis-1980] initiates a systematic quest for such an account, which has invited counterexamples and responses. See Joyce (2011: sec. 4.2) for a survey.
 
 The Principal Principle has been defended with an argument based on considerations about the accuracies of credences (Pettigrew 2012)[^pettigrew-2012], and with a nonstandard Dutch Book argument (Pettigrew 2020a: sec. 2.8)[^pettigrew-2020a].
 
 The Principal Principle is important perhaps mainly because of its extensive applications in Bayesian statistics, in which this principle is more often called the Direct Inference Principle. To illustrate, suppose that you are somehow certain that one of the following two hypotheses is true: $H_1 =$ “the coin has a bias 0.4” and $H_2 =$ “the coin has a bias 0.6”, which are paradigmatic examples of “ordinary” hypotheses. Then your credence in the first hypothesis $H_1$ given evidence $E$ that the coin lands heads ought to be expressible as follows:[^note-6]
 
-$$\begin{align} \Cr(H_1 \mid E) &= \frac{ \Cr(E \mid H_1) \cdot \Cr(H_1) }{ \sum_{i =1}^2 \Cr(E \mid H_i) \cdot \Cr(H_i) } &{\text{by Bayes' Theorem}\\ \text{(as stated in §2)}} \\ &= \frac{ 0.4 \cdot \Cr(H_1) }{ 0.4 \cdot \Cr(H_1) + 0.6 \cdot \Cr(H_2) } &{\text{by the Principal}\\ \text{Principle}} \end{align}$$
+$$\begin{align} \textrm{Cr}(H_1 \mid E) &= \frac{ \textrm{Cr}(E \mid H_1) \cdot \textrm{Cr}(H_1) }{ \sum_{i =1}^2 \textrm{Cr}(E \mid H_i) \cdot \textrm{Cr}(H_i) } &{\text{by Bayes' Theorem}\\ \text{(as stated in §2)}} \\ &= \frac{ 0.4 \cdot \textrm{Cr}(H_1) }{ 0.4 \cdot \textrm{Cr}(H_1) + 0.6 \cdot \textrm{Cr}(H_2) } &{\text{by the Principal}\\ \text{Principle}} \end{align}$$
 
-So Bayes’ Theorem works by expressing posterior credences in terms of some prior credences $\Cr(H_i)$ and some prior conditional credences $\Cr(E \mid H_i)$. The latter, called *likelihoods*, are *subjective* opinions, but they can be replaced by *objective* chances thanks to the Principal Principle. So this principle is often taken to be an important way to reduce some subjective factors in the Bayesian account of scientific inference. For discussions of other subjective factors, see section 4.1.
+So Bayes’ Theorem works by expressing posterior credences in terms of some prior credences $\textrm{Cr}(H_i)$ and some prior conditional credences $\textrm{Cr}(E \mid H_i)$. The latter, called *likelihoods*, are *subjective* opinions, but they can be replaced by *objective* chances thanks to the Principal Principle. So this principle is often taken to be an important way to reduce some subjective factors in the Bayesian account of scientific inference. For discussions of other subjective factors, see section 4.1.
 
 Even though the Principal Principle has important, extensive applications in Bayesian statistics as just explained, de Finetti (1970 [1974]) argues that it is actually dispensable and thus need not be accepted as a norm. To be more specific, he argues that the Principal Principle is dispensable in a way that changes little of the actual practice of Bayesian statistics. His argument relies on his *exchangeability theorem*. See Gillies (2000: 69–82)[^gillies-2000] for a non-technical introduction to this topic; also see Joyce (2011: sec. 4.1) for a more advanced survey.
 
@@ -380,7 +380,7 @@ We have just discussed the Principal Principle, which in a sense asks one to def
 
 Here is another example of a deference principle, proposed by van Fraassen (1984)[^fraassen-1984]:
 
-* *The Reflection Principle.* One’s credence at any time $t_1$ in a proposition $A$, conditional on the proposition that one’s future credence at $t_2$ $(> t_1)$ in $A$ will be equal to $x$, ought to be equal to $x$; or put symbolically: $$\Cr_{t_1}( A \mid \Cr_{t_2}(A) = x ) = x.$$ More generally, it ought to be that $$\Cr_{t_1}( A \mid \Cr_{t_2}(A) \in [x, x'] ) \in [x, x'].$$
+* *The Reflection Principle.* One’s credence at any time $t_1$ in a proposition $A$, conditional on the proposition that one’s future credence at $t_2$ $(> t_1)$ in $A$ will be equal to $x$, ought to be equal to $x$; or put symbolically: $$\textrm{Cr}_{t_1}( A \mid \textrm{Cr}_{t_2}(A) = x ) = x.$$ More generally, it ought to be that $$\textrm{Cr}_{t_1}( A \mid \textrm{Cr}_{t_2}(A) \in [x, x'] ) \in [x, x'].$$
 
 Here, one’s future self is taken as an expert to which one ought to defer. The Reflection Principle admits of a Dutch Book argument (van Fraassen 1984)[^fraassen-1984]. There is another way to defend the Reflection Principle: this synchronic norm is argued to follow from the *synchronic* norm that one ought, at any time, to be fully certain that one will follow the *diachronic* Principle of Conditionalization (as suggested by Weisberg’s 2007 modification of van Fraassen’s 1995 argument)[^fraassen-1995][^weisberg-2007].
 
@@ -388,13 +388,13 @@ The Reflection Principle has invited some putative counterexamples. Here is one,
 
 * *Example (Dinner).* Today is March 15, 1989. Someone is very confident that she is now having spaghetti for dinner. She is also very confident that, on March 15, 1990 (exactly one year from today), she will have completely forgotten what she is having for dinner now.
 
-So, this person’s current assignment of credences $\Cr_\textrm{1989}$ has the following properties, where $A$ is the proposition that she has spaghetti for dinner on March 15, 1989:
+So, this person’s current assignment of credences $\textrm{Cr}_\textrm{1989}$ has the following properties, where $A$ is the proposition that she has spaghetti for dinner on March 15, 1989:
 
-$$\begin{align} \Cr_\textrm{1989} \big( A \big) &= \text{high} \\ \Cr_\textrm{1989} \Big( \Cr_\textrm{1989+1}(A) \mbox{ is low} \Big) &= \text{high} . \end{align}$$
+$$\begin{align} \textrm{Cr}_\textrm{1989} \big( A \big) &= \text{high} \\ \textrm{Cr}_\textrm{1989} \Big( \textrm{Cr}_\textrm{1989+1}(A) \mbox{ is low} \Big) &= \text{high} . \end{align}$$
 
-But conditionalization on a proposition with a high credence can only slightly change the credence assignment. For such a conditionalization involves lowering just a small bit of credence down to zero and hence it only requires a slight rescaling, by a factor close to 1. So, assuming that $\Cr$ is a probability measure, we have:
+But conditionalization on a proposition with a high credence can only slightly change the credence assignment. For such a conditionalization involves lowering just a small bit of credence down to zero and hence it only requires a slight rescaling, by a factor close to 1. So, assuming that $\textrm{Cr}$ is a probability measure, we have:
 
-$$ \Cr_\textrm{1989} \Big( A \Bigm\vert \Cr_\textrm{1989+1}(A) \mbox{ is low} \Big) = \text{still high} , $$
+$$ \textrm{Cr}_\textrm{1989} \Big( A \Bigm\vert \textrm{Cr}_\textrm{1989+1}(A) \mbox{ is low} \Big) = \text{still high} , $$
 
 which violates the Reflection Principle.
 
@@ -573,17 +573,17 @@ Jeffrey proposes a now-standard solution that replaces conditionalization by a m
 
 This reduces to standard conditionalization in the special case that $e = 1$. The above formulation is quite simplified; see supplement G for a general statement. This principle has been defended with a Dutch Book argument; see Armendt (1980)[^armendt-1980] and Skyrms (1984)[^skyrms-1984] for discussions.
 
-Jeffrey conditionalization is flexible enough to accommodate the Mudrunner Case. Suppose that the immediate effect of the gambler’s sky-looking experience is to raise the credence in $E$, i.e. $\Cr(\mathsf{muddy})$. One feature of Jeffrey conditionalization is that, since certain credence ratios are required to be held constant, one has to hold constant the conditional credences given $E$ and also those given $\neg E$, such as $\Cr(\mathsf{win} \mid \mathsf{muddy})$ and $\Cr(\mathsf{win} \mid \neg\mathsf{muddy})$. The credences mentioned above can be used to express $\Cr(\mathsf{win})$ as follows (thanks to Probabilism and the Ratio Formula):
+Jeffrey conditionalization is flexible enough to accommodate the Mudrunner Case. Suppose that the immediate effect of the gambler’s sky-looking experience is to raise the credence in $E$, i.e. $\textrm{Cr}(\mathsf{muddy})$. One feature of Jeffrey conditionalization is that, since certain credence ratios are required to be held constant, one has to hold constant the conditional credences given $E$ and also those given $\neg E$, such as $\textrm{Cr}(\mathsf{win} \mid \mathsf{muddy})$ and $\textrm{Cr}(\mathsf{win} \mid \neg\mathsf{muddy})$. The credences mentioned above can be used to express $\textrm{Cr}(\mathsf{win})$ as follows (thanks to Probabilism and the Ratio Formula):
 
-$$\begin{multline} \Cr(\mathsf{win}) = \underbrace{\Cr(\mathsf{win} \mid \mathsf{muddy})}_\textrm{high, held constant} \wcdot \underbrace{\Cr(\mathsf{muddy})}_\textrm{raised} \\ {} + \underbrace{\Cr(\mathsf{win} \mid \neg\mathsf{muddy})}_\textrm{low, held constant} \wcdot \underbrace{\Cr(\neg\mathsf{muddy})}_\textrm{lowered}. \end{multline}$$
+$$\begin{multline} \textrm{Cr}(\mathsf{win}) = \underbrace{\textrm{Cr}(\mathsf{win} \mid \mathsf{muddy})}_\textrm{high, held constant} \cdot \underbrace{\textrm{Cr}(\mathsf{muddy})}_\textrm{raised} \\ {} + \underbrace{\textrm{Cr}(\mathsf{win} \mid \neg\mathsf{muddy})}_\textrm{low, held constant} \cdot \underbrace{\textrm{Cr}(\neg\mathsf{muddy})}_\textrm{lowered}. \end{multline}$$
 
-It seems natural to suppose that the first conditional credence is high and the second is low, by the description of the Mudrunner Case. The annotations in the above equation imply that $\Cr(\mathsf{win})$ must go up. This is how Jeffrey conditionalization accommodates the Mudrunner Case.
+It seems natural to suppose that the first conditional credence is high and the second is low, by the description of the Mudrunner Case. The annotations in the above equation imply that $\textrm{Cr}(\mathsf{win})$ must go up. This is how Jeffrey conditionalization accommodates the Mudrunner Case.
 
 Although Jeffrey conditionalization is more flexible than conditionalization, there is the worry that it is still too inflexible due to something it inherits from conditionalization: the preservation of certain credence ratios or conditional credences (Bacchus, Kyburg, & Thalos 1990; Weisberg 2009b)[^bacchus-1990][^weisberg-2009b]. Here is an example due to Weisberg (2009b: sec. 5):
 
-* *Example (Red Jelly Bean).* An agent with a prior $\Cr_\textrm{old}$ has a look at a jelly bean. The reddish appearance of that jelly bean has only one immediate effect on this agent’s credences: an increased credence in the proposition that $(\textsf{red})$ there is a red jelly bean. Then this agent comes to have a posterior $\Cr_\textrm{new}$. If this agent later learns that $(\textsf{tricky})$ the lighting is tricky, her credence in the redness of the jelly bean will drop. So, ($a$) $\Cr_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) < \Cr_\textrm{new}( \textsf{red} )$. But if, instead, the tricky lighting had been learned *before* the look at the jelly bean, it would not have changed the credence in the jelly bean’s redness; that is: ($b$) $\Cr_\textrm{old}( \textsf{red} \mid \textsf{tricky} ) = \Cr_\textrm{old}( \textsf{red} ).$
+* *Example (Red Jelly Bean).* An agent with a prior $\textrm{Cr}_\textrm{old}$ has a look at a jelly bean. The reddish appearance of that jelly bean has only one immediate effect on this agent’s credences: an increased credence in the proposition that $(\textsf{red})$ there is a red jelly bean. Then this agent comes to have a posterior $\textrm{Cr}_\textrm{new}$. If this agent later learns that $(\textsf{tricky})$ the lighting is tricky, her credence in the redness of the jelly bean will drop. So, ($a$) $\textrm{Cr}_\textrm{new}( \textsf{red} \mid \textsf{tricky} ) < \textrm{Cr}_\textrm{new}( \textsf{red} )$. But if, instead, the tricky lighting had been learned *before* the look at the jelly bean, it would not have changed the credence in the jelly bean’s redness; that is: ($b$) $\textrm{Cr}_\textrm{old}( \textsf{red} \mid \textsf{tricky} ) = \textrm{Cr}_\textrm{old}( \textsf{red} ).$
 
-Yet it can be proved (with elementary probability theory) that $\Cr_\textrm{new}$ cannot be obtained from $\Cr_\textrm{old}$ by a Jeffrey conditionalization on $\textsf{red}$ (assuming the two conditions $(a)$ and $(b)$ in the above case, the Ratio Formula, and that $\Cr_\textrm{old}$ is probabilistic). See supplement H for a sketch of proof.
+Yet it can be proved (with elementary probability theory) that $\textrm{Cr}_\textrm{new}$ cannot be obtained from $\textrm{Cr}_\textrm{old}$ by a Jeffrey conditionalization on $\textsf{red}$ (assuming the two conditions $(a)$ and $(b)$ in the above case, the Ratio Formula, and that $\textrm{Cr}_\textrm{old}$ is probabilistic). See supplement H for a sketch of proof.
 
 The above example is used by Weisberg (2009b)[^weisberg-2009b] not just to argue against the Principle of Jeffrey Conditionalization, but also to illustrate a more general point: that principle is in tension with an influential thesis called *confirmational holism*, most famously defended by Duhem (1906)[^duhem-1906] and Quine (1951)[^quine-1951]. Confirmational holism says roughly that how one should revise one’s beliefs depends on a good deal of one’s background opinions—such as the opinions about the quality of the lighting, the reliability of one’s vision, the details of one’s experimental setup (which are conjoined with a tested scientific theory to predict experimental outcomes). In reply, Konek (forthcoming) develops and defends an even more flexible version of conditionalization, flexible enough to be compatible with confirmational holism. For more on confirmational holism, see the entry on [underdetermination of scientific theory](../s/scientific-underdetermination.md) and the survey by Ivanova (2021)[^ivanova-2021].
 
@@ -651,15 +651,15 @@ Tails and it’s Tuesday.
 
 If we are told that it’s Monday ($A \vee B$), we will judge that the coin’s landing heads ($A$) is as probable as its landing tails ($B$). So
 
-$$\Cr(A \mid A \vee B) = \Cr(B \mid A \vee B) = 1/2.$$
+$$\textrm{Cr}(A \mid A \vee B) = \textrm{Cr}(B \mid A \vee B) = 1/2.$$
 
 If we are told that it lands tails ($B \vee C$), we will judge that today being Monday ($B$) and today being Tuesday ($C$) are equally probable. So
 
-$$\Cr(B \mid B \vee C) = \Cr(C \mid B \vee C) = 1/2.$$
+$$\textrm{Cr}(B \mid B \vee C) = \textrm{Cr}(C \mid B \vee C) = 1/2.$$
 
 The only way to meet the above conditions is to distribute the unconditional credences evenly:
 
-$$\Cr(A) = \Cr(B) = \Cr(C) = 1/3.$$
+$$\textrm{Cr}(A) = \textrm{Cr}(B) = \textrm{Cr}(C) = 1/3.$$
 
 Hence the credence in landing heads, $A$, is equal to $1/3$, or so Elga concludes. This result seems to challenge the Principle of Conditionalization, which recommends the answer $1/2$ as explained above. For more on the Sleeping Beauty problem, see the survey by Titelbaum (2013b)[^titelbaum-2013b].
 
@@ -780,9 +780,9 @@ I thank Alan Hájek for his incredibly extensive, extremely helpful comments. I 
 
 [^note-5]: The theory of regular conditional probability actually involves more ideas than presented in the main text, because this theory is also designed to generalize an equivalent form of the Ratio Formula. More specifically, the Ratio Formula is equivalent to the following formula (assuming Probabilism):
 
-$$\Cr(A \cap B) = \sum_{k = 1}^n \Cr(A \mid B_k) \, \Cr(B_k),$$
+$$\textrm{Cr}(A \cap B) = \sum_{k = 1}^n \textrm{Cr}(A \mid B_k) \, \textrm{Cr}(B_k),$$
 
-where $\Cr(B_k)$ is nonzero for each $k$ and propositions $B_1,$…, $B_n$ form a partition of $B$ (i.e., $B_1,$…, $B_n$ are mutually exclusive and their union is $B$). The above equivalent form of the Ratio Formula has a generalized version, which is important for many applications in probability theory and statistics. The generalization replaces the sum by an integral, allows $\Cr(B_i)$ to be zero, and hence makes use of conditionalization on a zero-credence proposition. It is this generalization that the theory of regular conditional probability is partly designed for. See Rescorla (2015)[^rescorla-2015] for an accessible presentation.
+where $\textrm{Cr}(B_k)$ is nonzero for each $k$ and propositions $B_1,$…, $B_n$ form a partition of $B$ (i.e., $B_1,$…, $B_n$ are mutually exclusive and their union is $B$). The above equivalent form of the Ratio Formula has a generalized version, which is important for many applications in probability theory and statistics. The generalization replaces the sum by an integral, allows $\textrm{Cr}(B_i)$ to be zero, and hence makes use of conditionalization on a zero-credence proposition. It is this generalization that the theory of regular conditional probability is partly designed for. See Rescorla (2015)[^rescorla-2015] for an accessible presentation.
 
 [^note-6]: If a continuum of hypotheses is considered instead, as is often the case in statistical applications, then the summation $\sum$ will have to be replaced by an integral $\int$.
 

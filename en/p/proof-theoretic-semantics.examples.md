@@ -95,13 +95,13 @@ This derivation is $\mathcal{J}$-valid, as it is the result of a composition of 
 
 As our second example, we show that the rule of importation
 
-$$\tag{$R_{\imp}$} \frac{A\to(B\to C)}{A \land B \to C} $$
+$$\tag{$R_{\textit{imp}}$} \frac{A\to(B\to C)}{A \land B \to C} $$
 
-is valid with respect to the justification $\mathcal{J}_{\imp} = \{sr(\rightarrow),sr(\wedge),r_1,r_2\}$, where $sr(\rightarrow)$ and $sr(\wedge)$ are, as before, the standard reductions for implication and conjunction, and $r_1$ and $r_2$ are the following reductions:
+is valid with respect to the justification $\mathcal{J}_{\textit{imp}} = \{sr(\rightarrow),sr(\wedge),r_1,r_2\}$, where $sr(\rightarrow)$ and $sr(\wedge)$ are, as before, the standard reductions for implication and conjunction, and $r_1$ and $r_2$ are the following reductions:
 
 ![table of reductions](../assets/proof-theoretic-semantics/fig1.17.png)
 
-We have to show that for every $\mathcal{J} \supseteq \mathcal{J}_{\imp}$ and for every closed $\mathcal{J}$-valid derivation
+We have to show that for every $\mathcal{J} \supseteq \mathcal{J}_{\textit{imp}}$ and for every closed $\mathcal{J}$-valid derivation
 
 $$\begin{prooftree} \AxiomC{$\mathcal{D}$} \noLine\UnaryInfC{$A\to(B\to C)$} \end{prooftree}$$
 
@@ -127,11 +127,11 @@ $$\begin{prooftree} \AxiomC{(1)} \noLine\UnaryInfC{$[A\land B]$} \UnaryInfC{$A$}
 
 The latter derivation structure is $\mathcal{J}$-valid as being composed of the $\mathcal{J}$-valid derivation structure $\mathcal{D}'$ and $\mathcal{J}$-valid rules $(\wedge$ elimination and $\rightarrow$ elimination are $\mathcal{J}$-valid, because $sr(\rightarrow)$ and $sr(\wedge)$ are in $\mathcal{J} )$.
 
-Alternatively, $R_{\imp}$ can be shown to be valid with respect to $\mathcal{J}_{\imp}' = \{sr(\rightarrow),sr(\wedge),r_3\}$, where $r_3$ is defined as:
+Alternatively, $R_{\textit{imp}}$ can be shown to be valid with respect to $\mathcal{J}_{\textit{imp}}' = \{sr(\rightarrow),sr(\wedge),r_3\}$, where $r_3$ is defined as:
 
 ![derivation list](../assets/proof-theoretic-semantics/fig1.24.png)
 
-The comparison of the standard reductions $(sr(\rightarrow), sr(\wedge), sr(\vee))$ with the reductions $r_1,r_2$ and $r_3$ shows that the former are elementary in the sense that they just compose given subderivations, whereas $r_1,r_2$ and $r_3$ use additional steps to generate their output. $r_1$ uses $\rightarrow$ E and introduction rules, $r_2$ uses $\wedge$E and introduction rules, and $r_3$ uses both $\rightarrow$ E and $\wedge$E, and introduction rules. In using standard elimination inferences, both $\mathcal{J}_{\imp}$ and $\mathcal{J}_{\imp}'$ have to rely on the standard reductions for the connectives involved. $\mathcal{J}_{\imp}$ can be viewed more elementary than $\mathcal{J}_{\imp}'$ in that it not simply produces a natural deduction derivation, but requires first a reduction of the premiss derivation of $R_{\imp}$ in order to be able to apply $r_1$. In generating a derivation of the conclusion of $R_{\imp}$ from its premiss, $\mathcal{J}'_{\imp}$ comes nearest to constructive semantics, where just a transformation of derivations is required. The example of importation shows that not every valid rule has a justification consisting of elementary reductions only. As soon as one has a right-iterated implication in the premiss of a rule, we have to rely on non-elementary reductions to establish its validity.
+The comparison of the standard reductions $(sr(\rightarrow), sr(\wedge), sr(\vee))$ with the reductions $r_1,r_2$ and $r_3$ shows that the former are elementary in the sense that they just compose given subderivations, whereas $r_1,r_2$ and $r_3$ use additional steps to generate their output. $r_1$ uses $\rightarrow$ E and introduction rules, $r_2$ uses $\wedge$E and introduction rules, and $r_3$ uses both $\rightarrow$ E and $\wedge$E, and introduction rules. In using standard elimination inferences, both $\mathcal{J}_{\textit{imp}}$ and $\mathcal{J}_{\textit{imp}}'$ have to rely on the standard reductions for the connectives involved. $\mathcal{J}_{\textit{imp}}$ can be viewed more elementary than $\mathcal{J}_{\textit{imp}}'$ in that it not simply produces a natural deduction derivation, but requires first a reduction of the premiss derivation of $R_{\textit{imp}}$ in order to be able to apply $r_1$. In generating a derivation of the conclusion of $R_{\textit{imp}}$ from its premiss, $\mathcal{J}'_{\textit{imp}}$ comes nearest to constructive semantics, where just a transformation of derivations is required. The example of importation shows that not every valid rule has a justification consisting of elementary reductions only. As soon as one has a right-iterated implication in the premiss of a rule, we have to rely on non-elementary reductions to establish its validity.
 
 Remarks on Prawitz’s completeness conjecture
 

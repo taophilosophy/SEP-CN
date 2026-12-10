@@ -16,19 +16,19 @@ Suppose that a student is considering whether to study for an exam. He reasons t
 
 An act’s expected utility is a probability-weighted average of its possible outcomes’ utilities. Possible states of the world that are mutually exclusive and jointly exhaustive, and so form a partition, generate an act’s possible outcomes. An act-state pair specifies an outcome. In the example, the act of studying and the state of passing form an outcome comprising the effort of studying and the benefit of passing. The expected utility of studying is the probability of passing if one studies times the utility of studying and passing plus the probability of not passing if one studies times the utility of studying and not passing. In compact notation,
 
-$$ \textit{EU} (S) = P(P \mbox{ if } S) \util (S \amp P) + P({\sim}P \mbox{ if } S) \util (S \amp{\sim}P). $$
+$$ \textit{EU} (S) = P(P \mbox{ if } S) \,\textit{U} (S \mathbin{\&} P) + P({\sim}P \mbox{ if } S) \,\textit{U} (S \mathbin{\&}{\sim}P). $$
 
 Each product specifies the probability and utility of a possible outcome. The sum is a probability-weighted average of the possible outcomes’ utilities.
 
-How should decision theory interpret the probability of a state $S$ if one performs an act $A$, that is, $P(S \mbox{ if }A)$? Probability theory offers a handy suggestion. It has an account of conditional probabilities that decision theory may adopt. Decision theory may take $P(S \mbox{ if }A)$ as the probability of the state conditional on the act. Then $P(S \mbox{ if }A)$ equals $P(S\mid A)$, which probability theory defines as $P(S \amp A)/P(A)$ when $P(A) \ne 0$. Some theorists call expected utility computed using conditional probabilities conditional expected utility. I call it expected utility *tout court* because the formula using conditional probabilities generalizes a simpler formula for expected utility that uses nonconditional probabilities of states. Also, some theorists call an act’s expected utility its utility *tout court* because an act’s expected utility appraises the act and yields the act’s utility in ideal cases. I call it expected utility because a person by mistake may attach more or less utility to a bet than its expected utility warrants. The equality of an act’s utility and its expected utility is normative rather than definitional.
+How should decision theory interpret the probability of a state $S$ if one performs an act $A$, that is, $P(S \mbox{ if }A)$? Probability theory offers a handy suggestion. It has an account of conditional probabilities that decision theory may adopt. Decision theory may take $P(S \mbox{ if }A)$ as the probability of the state conditional on the act. Then $P(S \mbox{ if }A)$ equals $P(S\mid A)$, which probability theory defines as $P(S \mathbin{\&} A)/P(A)$ when $P(A) \ne 0$. Some theorists call expected utility computed using conditional probabilities conditional expected utility. I call it expected utility *tout court* because the formula using conditional probabilities generalizes a simpler formula for expected utility that uses nonconditional probabilities of states. Also, some theorists call an act’s expected utility its utility *tout court* because an act’s expected utility appraises the act and yields the act’s utility in ideal cases. I call it expected utility because a person by mistake may attach more or less utility to a bet than its expected utility warrants. The equality of an act’s utility and its expected utility is normative rather than definitional.
 
 Expected utilities obtained from conditional probabilities steer the student’s deliberations in the right direction.
 
-$$\textit{EU} (S) = P(P\mid S)\util (S \amp P) + P({\sim}P\mid S)\util (S \amp{\sim}P), $$
+$$\textit{EU} (S) = P(P\mid S)\,\textit{U} (S \mathbin{\&} P) + P({\sim}P\mid S)\,\textit{U} (S \mathbin{\&}{\sim}P), $$
 
 and
 
-$$\textit{EU} ({\sim}S) = P(P\mid {\sim}S)\util ({\sim}S \amp P) + P({\sim}P\mid {\sim}S)\util ({\sim}S \amp{\sim}P). $$
+$$\textit{EU} ({\sim}S) = P(P\mid {\sim}S)\,\textit{U} ({\sim}S \mathbin{\&} P) + P({\sim}P\mid {\sim}S)\,\textit{U} ({\sim}S \mathbin{\&}{\sim}P). $$
 
 Because of studying’s effect on the probability of passing, $P(P\mid S) \gt P(P\mid {\sim}S)$ and $P({\sim}P\mid S) \lt P({\sim}P\mid {\sim}S)$. So $\textit{EU} (S) \gt \textit{EU} ({\sim}S)$, assuming that studying’s increase in the probability of passing compensates for the effort of studying. Maximization of expected utility recommends studying.
 
@@ -66,7 +66,7 @@ Robert Stalnaker (1968)[^stalnaker-1968] presented truth conditions for subjunct
 
 In a letter to Lewis, Stalnaker (1972)[^stalnaker-1972] proposed a way of reconciling decision principles in Newcomb’s problem. He suggested calculating an act’s expected utility using probabilities of conditionals in place of conditional probabilities. Accordingly,
 
-$$ \textit{EU} (A) = \sum_i P(A \gt S_i)\util (A \amp S_i), $$
+$$ \textit{EU} (A) = \sum_i P(A \gt S_i)\,\textit{U} (A \mathbin{\&} S_i), $$
 
 where $A \gt S_i$ stands for the conditional that if $A$ were performed then $S_i$ would obtain. Thus, instead of using the probability of a prediction of one-boxing given one-boxing, one should use the probability of the conditional that if the agent were to pick just one box, then the prediction would have been one-boxing. Because the agent’s act does not cause the prediction, the probability of the conditional equals the probability that the prediction is one-boxing. Also, consider the conditional that if the agent were to pick both boxes, then the prediction would have been one-boxing. Its probability similarly equals the probability that the prediction is one-boxing. The act the agent performs does not affect any prediction’s probability because the prediction occurs prior to the act. Consequently, using probabilities of conditionals to compute expected utility, two-boxing’s expected utility exceeds one-boxing’s expected utility. Therefore, the principle of expected-utility maximization makes the same recommendation as does the principle of dominance.
 
@@ -82,17 +82,17 @@ Consider a conditional asserting that if an option were adopted, then a certain 
 
 Brian Skyrms (1980: Sec IIC; 1982) presented a version of causal decision theory that dispenses with probabilities of subjunctive conditionals. His theory separates factors that the agent’s act may influence from factors that the agent’s act may not influence. It lets $K_i$ stand for a possible full specification of factors that an agent may not influence and lets $C_j$ stand for a possible (but not necessarily full) specification of factors that the agent may influence. The set of $K_i$ forms a partition, and the set of $C_j$ forms a partition. The formula for an act’s expected utility first calculates its expected utility using factors the agent may influence, with respect to each possible combination of factors outside the agent’s influence. Then it computes a probability-weighted average of those conditional expected utilities. An act’s expected utility calculated this way is the act’s $K$-expectation, $\textit{EU}_k(A)$. According to Skyrms’s definition,
 
-$$\textit{EU}_k(A) = \sum_i P(K_i)\sum_j P(C_j \mid K_i \amp A)\util (C_j \amp K_i \amp A).$$
+$$\textit{EU}_k(A) = \sum_i P(K_i)\sum_j P(C_j \mid K_i \mathbin{\&} A)\,\textit{U} (C_j \mathbin{\&} K_i \mathbin{\&} A).$$
 
 Skyrms holds that an agent should select an act that maximizes $K$-expectation.
 
 Lewis (1981)[^lewis-1981] presented a version of causal decision theory that calculates expected utility using probabilities of dependency hypotheses instead of probabilities of subjunctive conditionals. A dependency hypothesis for an agent at a time is a maximally specific proposition about how the things the agent cares about do and do not depend causally on his present acts. An option’s expected utility is its probability-weighted average utility with respect to a partition of dependency hypotheses $K_i$. Lewis defines the expected utility of an option $A$ as
 
-$$ \textit{EU} (A) = \sum_i P(K_i)\util (K_i \amp A) $$
+$$ \textit{EU} (A) = \sum_i P(K_i)\,\textit{U} (K_i \mathbin{\&} A) $$
 
-and holds that to act rationally is to realize an option that maximizes expected utility. His formula for an option’s expected utility is the same as Skyrms’s assuming that $U(K_i \amp A)$ may be expanded with respect to a partition of factors the agent may influence, using the formula
+and holds that to act rationally is to realize an option that maximizes expected utility. His formula for an option’s expected utility is the same as Skyrms’s assuming that $U(K_i \mathbin{\&} A)$ may be expanded with respect to a partition of factors the agent may influence, using the formula
 
-$$ U(K_i \amp A) = \sum_j P(C_j\mid K_i \amp A)\util (C_j \amp K_i \amp A). $$
+$$ U(K_i \mathbin{\&} A) = \sum_j P(C_j\mid K_i \mathbin{\&} A)\,\textit{U} (C_j \mathbin{\&} K_i \mathbin{\&} A). $$
 
 Skyrms’s and Lewis’s calculations of expected utility dispense with causal probabilities. They build causality into states of the world so that causal probabilities are unnecessary. In cases such as Newcomb’s problem, their calculations yield the same recommendations as calculations of expected utility employing probabilities of subjunctive conditionals. The various versions of causal decision theory make equivalent recommendations when cases meet their background assumptions. Adam Bales (2016)[^bales-2016] compares versions in special cases that do not meet the background assumptions.
 
@@ -120,7 +120,7 @@ Ellery Eells (1981, 1982)[^eells-1981][^eells-1982] contends that evidential dec
 
 A noncontentious elaboration of Newcomb’s problem posits that the agent’s choice and its prediction have a common cause. The agent’s choice is evidence of the common cause and evidence of the choice’s prediction. Once an agent acquires the probability of the common cause, he may put aside the evidence his choice provides about the prediction. That evidence is superfluous. Given the probability of the common cause, the probability of a prediction of one-boxing is constant with respect to his options. Similarly, the probability of a prediction of two-boxing is constant with respect to his options. Because the probability of a prediction is the same conditional on either option, the expected utility of two-boxing exceeds the expected utility of one-boxing according to evidential decision theory. Horgan (1981 [1985]) and Huw Price (1986)[^price-1986] make similar points.
 
-Suppose that an event $S$ is a sign of a cause $C$ that produces an effect $E$. For the probability of $E$, knowing whether $C$ holds makes superfluous knowing whether $S$ holds. Observation of $C$ *screens off* the evidence that $S$ provides for $E$. That is, $P(E\mid C \amp S) = P(E\mid C)$. In Newcomb’s problem, assuming that the agent is rational, his beliefs and desires are a common cause of his choice and the prediction. So his choice is a sign of the prediction’s content. For the probability of a prediction of one-boxing, knowing one’s beliefs and desires makes superfluous knowing the choice that they yield. Knowledge of the common cause screens off evidence that the choice provides about the prediction. Hence, the probability of a prediction of one-boxing is constant with respect to one’s choice, and maximization of evidential expected-utility agrees with the principle of dominance. This defense of evidential decision theory is called the tickle defense because it assumes that an introspected condition screens off the correlation between choice and prediction.
+Suppose that an event $S$ is a sign of a cause $C$ that produces an effect $E$. For the probability of $E$, knowing whether $C$ holds makes superfluous knowing whether $S$ holds. Observation of $C$ *screens off* the evidence that $S$ provides for $E$. That is, $P(E\mid C \mathbin{\&} S) = P(E\mid C)$. In Newcomb’s problem, assuming that the agent is rational, his beliefs and desires are a common cause of his choice and the prediction. So his choice is a sign of the prediction’s content. For the probability of a prediction of one-boxing, knowing one’s beliefs and desires makes superfluous knowing the choice that they yield. Knowledge of the common cause screens off evidence that the choice provides about the prediction. Hence, the probability of a prediction of one-boxing is constant with respect to one’s choice, and maximization of evidential expected-utility agrees with the principle of dominance. This defense of evidential decision theory is called the tickle defense because it assumes that an introspected condition screens off the correlation between choice and prediction.
 
 Eells’s defense of evidential decision theory assumes that an agent chooses according to beliefs and desires and knows his beliefs and desires. Some agents may not choose this way and may not have this knowledge. Decision theory should prescribe a rational choice for such agents, and evidential decision theory may not do that correctly, as Lewis (1981: 10–11)[^lewis-1981] and John Pollock (2010)[^pollock-2010] argue. Armendt (1988b: 326–329)[^armendt-1988b] and David Papineau (2001: 252–255)[^papineau-2001] concur that the phenomenon of screening off does not in all cases make evidential decision theory yield the results of causal decision theory.
 
@@ -146,7 +146,7 @@ Besides clarifying its general interpretation of probability and utility, causal
 
 A common formula for an act’s expected utility takes the utility for an act-state pair, the utility of the act’s outcome in the state, to be the utility of the act’s and the state’s conjunction:
 
-$$ \textit{EU} (A) = \sum_i P(A \gt S_i)\util (A \amp S_i). $$
+$$ \textit{EU} (A) = \sum_i P(A \gt S_i)\,\textit{U} (A \mathbin{\&} S_i). $$
 
 Does causal decision theory need an alternative, more causally-sensitive utility for an act-state pair? Weirich (1980)[^weirich-1980] argues that it does. A person contemplating a wager that the capital of Missouri is Jefferson City entertains the consequences if he *were* to make the wager given that St. Louis *is* Missouri’s capital. A rational deliberator subjunctively supposes an act attending to causal relations and indicatively supposes a state attending to evidential relations, but can suppose an act’s and a state’s conjunction only one way. Furthermore, using the utility of an act’s and a state’s conjunction prevents an act’s expected utility from being partition-invariant. The next subsection elaborates this point.
 
@@ -164,41 +164,41 @@ Dominance does not apply to this representation. It nonetheless settles the prob
 
 The expected utility principle, using probabilities of conditionals, applies to Figure 2’s representation of Newcomb’s problem. Letting $P1$ stand for a prediction of one-boxing and $P2$ stand for a prediction of two-boxing, the acts’ expected utilities are:
 
-$$ \begin{align} \textit{EU} (1) & = P(1 \gt R)\util (\$1{,}000{,}000) + P(1 \gt W)0\\ & = P(P1)\util (\$1{,}000{,}000)\\ \textit{EU} (2) & = P(2 \gt R)\util (\$1{,}000) + P(2 \gt W)\util (\$1{,}001{,}000)\\ & = P(P2)\util (\$1{,}000) + P(P1)\util (\$1{,}000{,}000)\\ \end{align} $$
+$$ \begin{align} \textit{EU} (1) & = P(1 \gt R)\,\textit{U} (\$1{,}000{,}000) + P(1 \gt W)0\\ & = P(P1)\,\textit{U} (\$1{,}000{,}000)\\ \textit{EU} (2) & = P(2 \gt R)\,\textit{U} (\$1{,}000) + P(2 \gt W)\,\textit{U} (\$1{,}001{,}000)\\ & = P(P2)\,\textit{U} (\$1{,}000) + P(P1)\,\textit{U} (\$1{,}000{,}000)\\ \end{align} $$
 
 Hence $\textit{EU}(1) \lt EU(2)$. This result agrees with the verdict of causal decision theory given other accurate representations of the problem. Provided that causal decision theory uses a partition-invariant formula for expected utility, its recommendations are independent of a decision problem’s representation.
 
 Lewis (1981: 12–13)[^lewis-1981] observes that the formula
 
-$$ EU(A) = \sum_i P(S_i)\util (A \amp S_i) $$
+$$ EU(A) = \sum_i P(S_i)\,\textit{U} (A \mathbin{\&} S_i) $$
 
-is not partition invariant. Its results depend on the partition of states. If a state is a set of worlds with equal utilities, then with respect to a partition of such states every act has the same expected utility. An element $S_i$ of the partition obscures the effects of $A$ that the utility of an outcome should evaluate. Lewis overcomes this problem by using only partitions of dependency hypotheses. However, causal decision theory may craft a partition-invariant formula for expected utility by adopting a substitute for $U(A \amp S_i)$.
+is not partition invariant. Its results depend on the partition of states. If a state is a set of worlds with equal utilities, then with respect to a partition of such states every act has the same expected utility. An element $S_i$ of the partition obscures the effects of $A$ that the utility of an outcome should evaluate. Lewis overcomes this problem by using only partitions of dependency hypotheses. However, causal decision theory may craft a partition-invariant formula for expected utility by adopting a substitute for $U(A \mathbin{\&} S_i)$.
 
 Sobel (1994: Chap. 9) investigates partition invariance. Putting his work in this essay’s notation, he proceeds as follows. First, he takes a canonical computation of an option’s expected utility to use worlds as states. His basic formula is
 
-$$ \textit{EU} (A) = \sum_i P(A \gt W_i)\util (W_i). $$
+$$ \textit{EU} (A) = \sum_i P(A \gt W_i)\,\textit{U} (W_i). $$
 
 A world $W_i$ absorbs an act performed in it. Only the worlds in which $A$ holds contribute positive probabilities and so affect the sum. Next, Sobel searches for other computations, using coarse-grained states, that are equivalent to the canonical computation. A suitable specification of utilities achieves partition invariance given his assumptions. According to a theorem he proves (1994: 185),
 
-$$ U(A) = \sum_i P(S_i)\util (A \mbox{ given } S_i) $$
+$$ U(A) = \sum_i P(S_i)\,\textit{U} (A \mbox{ given } S_i) $$
 
 for any partition of states.
 
 Joyce (2000: S11) also articulates for causal decision theory a partition-invariant formula for an act’s expected utility. He achieves partition invariance, assuming that
 
-$$ \textit{EU} (A) = \sum_i P(A \gt S_i)\util (A \amp S_i), $$
+$$ \textit{EU} (A) = \sum_i P(A \gt S_i)\,\textit{U} (A \mathbin{\&} S_i), $$
 
-by stipulating that $U(A \amp S_i)$ equals
+by stipulating that $U(A \mathbin{\&} S_i)$ equals
 
-$$ \sum_{ij} P^A(W_j\mid S_i)\util (W_j), $$
+$$ \sum_{ij} P^A(W_j\mid S_i)\,\textit{U} (W_j), $$
 
-where $W_j$ is a world and $P^A$ stands for the probability image of $A$. Weirich (2001: Secs. 3.2, 4.2.2), as Sobel does, substitutes $U(A \mbox{ given }S_i)$ for $U(A \amp S_i)$ in the formula for expected utility and interprets $U(A \mbox{ given }S_i)$ as the utility of the outcome that $A$’s realization would produce if $S$ obtains. Accordingly, $U(A \mbox{ given }S_i)$ responds to $A$’s causal consequences in worlds where $S_i$ holds. Then the formula
+where $W_j$ is a world and $P^A$ stands for the probability image of $A$. Weirich (2001: Secs. 3.2, 4.2.2), as Sobel does, substitutes $U(A \mbox{ given }S_i)$ for $U(A \mathbin{\&} S_i)$ in the formula for expected utility and interprets $U(A \mbox{ given }S_i)$ as the utility of the outcome that $A$’s realization would produce if $S$ obtains. Accordingly, $U(A \mbox{ given }S_i)$ responds to $A$’s causal consequences in worlds where $S_i$ holds. Then the formula
 
-$$ \textit{EU} (A) = \sum_i P(S_i) \util (A \mbox{ given }S_i) $$
+$$ \textit{EU} (A) = \sum_i P(S_i) \,\textit{U} (A \mbox{ given }S_i) $$
 
 is invariant with respect to partitions in which states are probabilistically independent of the act. A more complex formula,
 
-$$ \textit{EU} (A) = \sum_i P(S_i \mbox{ if }A)\util (A \mbox{ given } (S_i \mbox{ if } A)), $$
+$$ \textit{EU} (A) = \sum_i P(S_i \mbox{ if }A)\,\textit{U} (A \mbox{ given } (S_i \mbox{ if } A)), $$
 
 assuming a causal interpretation of its probabilities, relaxes all restriction on partitions. $U(A \mbox{ given }(S_i \mbox{ if }A))$ is the utility of the outcome if $A$ were realized, given that it is the case that $S_i$ would obtain if $A$ were realized.
 
@@ -208,25 +208,25 @@ One issue concerning outcomes is their comprehensiveness. Are an act’s outcome
 
 In Sobel’s canonical formula for expected utility,
 
-$$ \textit{EU} (A) = \sum_i P(A \gt W_i)\util (W_i). $$
+$$ \textit{EU} (A) = \sum_i P(A \gt W_i)\,\textit{U} (W_i). $$
 
 The formula, from one perspective, omits states of the world because the outcomes themselves form a partition. The distinction between states and outcomes dissolves because worlds play the role of both states and outcomes. States are dispensable means of generating outcomes that are exclusive and exhaustive. According to a basic principle, an act’s expected utility is a probability-weighted average of possible outcomes that are exclusive and exhaustive, such as the worlds to which the act may lead.
 
 Suppose that a world’s utility comes from realization of basic intrinsic desires and aversions. Granting that the utilities of their realizations are additive, the utility of a world is a sum of the utilities of their realizations. Then besides being a probability-weighted average of the utilities of worlds to which it may lead, an option’s expected utility is also a probability-weighted average of the realizations of basic intrinsic desires and aversions. In this formula for its expected utility, states play no explicit role:
 
-$$ \textit{EU} (A) = \sum_i P(A \gt B_i)\util (B_i), $$
+$$ \textit{EU} (A) = \sum_i P(A \gt B_i)\,\textit{U} (B_i), $$
 
 where $B_i$ ranges over possible realizations of basic intrinsic desires and aversions. The formula considers for each basic desire and aversion the prospect of its realization if the act were performed. It takes the act’s expected utility as the sum of the prospects’ utilities. The formula provides an economical representation of an act’s expected utility. It eliminates states and obtains expected utility directly from outcomes taken as realizations of basic desires and aversions.
 
-To illustrate calculation of an act’s expected utility using basic intrinsic desires and aversions, suppose that an agent has no basic intrinsic aversions and just two basic intrinsic desires, one for health and the other for wisdom. The utility of health is 4, and the utility of wisdom is 8. In the formula for expected utility, a world covers only matters about which the agent cares. In the example, a world is a proposition specifying whether the agent has health and whether he has wisdom. Accordingly, there are four worlds: $$ \begin{align} H \amp W, \\ H \amp {\sim}W, \\ {\sim}H \amp W, \\ {\sim}H \amp {\sim}W.\\ \end{align} $$
+To illustrate calculation of an act’s expected utility using basic intrinsic desires and aversions, suppose that an agent has no basic intrinsic aversions and just two basic intrinsic desires, one for health and the other for wisdom. The utility of health is 4, and the utility of wisdom is 8. In the formula for expected utility, a world covers only matters about which the agent cares. In the example, a world is a proposition specifying whether the agent has health and whether he has wisdom. Accordingly, there are four worlds: $$ \begin{align} H \mathbin{\&} W, \\ H \mathbin{\&} {\sim}W, \\ {\sim}H \mathbin{\&} W, \\ {\sim}H \mathbin{\&} {\sim}W.\\ \end{align} $$
 
 Suppose that $A$ is equally likely to generate any world. Using worlds,
 
-$$ \begin{align} \textit{EU} (A) & = P(A \gt(H \amp W))\util (H \amp W) \\ &\qquad + P(A \gt(H \amp{\sim}W))\util (H \amp{\sim}W) \\ &\qquad + P(A \gt({\sim}H \amp W))\util ({\sim}H \amp W) \\ &\qquad + P(A \gt({\sim}H \amp{\sim}W))\util ({\sim}H \amp{\sim}W) \\ & = (0.25)(12) + (0.25)(4) + (0.25)(8) + (0.25)(0) \\ & = 6.\\ \end{align} $$
+$$ \begin{align} \textit{EU} (A) & = P(A \gt(H \mathbin{\&} W))\,\textit{U} (H \mathbin{\&} W) \\ &\qquad + P(A \gt(H \mathbin{\&}{\sim}W))\,\textit{U} (H \mathbin{\&}{\sim}W) \\ &\qquad + P(A \gt({\sim}H \mathbin{\&} W))\,\textit{U} ({\sim}H \mathbin{\&} W) \\ &\qquad + P(A \gt({\sim}H \mathbin{\&}{\sim}W))\,\textit{U} ({\sim}H \mathbin{\&}{\sim}W) \\ & = (0.25)(12) + (0.25)(4) + (0.25)(8) + (0.25)(0) \\ & = 6.\\ \end{align} $$
 
 Using basic intrinsic attitudes,
 
-$$ \begin{align} \textit{EU} (A) &= P(A \gt H)\util (H) + P(A \gt W)\util (W) \\ & = (0.5)(4) + (0.5)(8) \\ & = 6. \end{align} $$
+$$ \begin{align} \textit{EU} (A) &= P(A \gt H)\,\textit{U} (H) + P(A \gt W)\,\textit{U} (W) \\ & = (0.5)(4) + (0.5)(8) \\ & = 6. \end{align} $$
 
 The two methods of computing an option’s utility are equivalent given that, under supposition of an act’s realization, the probability of a basic intrinsic desire’s or aversion’s realization is the sum of the probabilities of the worlds that realize it.
 
@@ -236,7 +236,7 @@ In deliberations, a first-person action proposition represents an act. The propo
 
 Isaac Levi (2000)[^levi-2000] objects to any decision theory that attaches probabilities to acts. He holds that deliberation crowds out prediction. While deliberating, an agent does not have beliefs or degrees of belief about the act that she will perform. Levi holds that Newcomb’s problem, and evidential and causal decision theories that address it, involve mistaken assignments of probabilities to an agent’s acts. He rejects both Jeffrey’s ([1965] 1983) evidential decision theory and Joyce’s (1999)[^joyce-1999] causal decision theory because they allow an agent to assign probabilities to her acts during deliberation.
 
-In opposition to Levi’s views, Joyce (2002)[^joyce-2002] argues that (1) causal decision theory need not accommodate an agent’s assigning probabilities to her acts, but (2) a deliberating agent may legitimately assign probabilities to her acts. Evidential decision theory computes an act’s expected utility using the probability of a state given the act, $P(S\mid A)$, defined as $P(S \amp A)/P(A)$. The fraction’s denominator assigns a probability to an act. Causal decision theory replaces $P(S\mid A)$ with $P(A \gt S)$ or a similar causal probability. It need not assign a probability to an act.
+In opposition to Levi’s views, Joyce (2002)[^joyce-2002] argues that (1) causal decision theory need not accommodate an agent’s assigning probabilities to her acts, but (2) a deliberating agent may legitimately assign probabilities to her acts. Evidential decision theory computes an act’s expected utility using the probability of a state given the act, $P(S\mid A)$, defined as $P(S \mathbin{\&} A)/P(A)$. The fraction’s denominator assigns a probability to an act. Causal decision theory replaces $P(S\mid A)$ with $P(A \gt S)$ or a similar causal probability. It need not assign a probability to an act.
 
 May an agent deliberating assign probabilities to her possible acts? Yes, a deliberator may sensibly assign probabilities to any events, including her acts. Causal decision theory may accommodate such probabilities by forgoing their measurement with betting quotients. According to that method of measurement, willingness to make bets indicates probabilities. Suppose that a person is willing to take either side of a bet in which the stake for the event is $x$ and the stake against the event is $y$. Then the probability the person assigns to the event is the betting quotient $x/(x + y)$. This method of measurement may fail when the event is an agent’s own future act. A bet on an act’s realization may influence the act’s probability, as a thermometer’s temperature may influence the temperature of a liquid it measures.
 

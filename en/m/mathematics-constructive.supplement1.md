@@ -4,23 +4,23 @@
 
 ## Supplement to Constructive Mathematics
 
-## Ishihara’s principle $\BDN$ and the anti-Specker Property
+## Ishihara’s principle $\mathsf{BD}\text{-}\mathbf{N}$ and the anti-Specker Property
 
-### Ishihara’s principle $\BDN$
+### Ishihara’s principle $\mathsf{BD}\text{-}\mathbf{N}$
 
-We consider another principle of great significance for constructive reverse mathematics. Following Ishihara [1992], we say that an inhabited subset $S$ of the set $\mathbf{N}$ of natural numbers is *pseudobounded* if for each sequence $(s_n)_{n\ge 1}$ in $S$, $s_n/n \rightarrow 0$ as $n \rightarrow \infty$. This brings us to *Ishihara’s principle* $(\BDN)$:
+We consider another principle of great significance for constructive reverse mathematics. Following Ishihara [1992], we say that an inhabited subset $S$ of the set $\mathbf{N}$ of natural numbers is *pseudobounded* if for each sequence $(s_n)_{n\ge 1}$ in $S$, $s_n/n \rightarrow 0$ as $n \rightarrow \infty$. This brings us to *Ishihara’s principle* $(\mathsf{BD}\text{-}\mathbf{N})$:
 
 Every inhabited, countable, pseudobounded subset of $\mathbf{N}$ is bounded.
 
-This principle has the unusual property of being derivable in all three main interpretations—CLASS, INT, RUSS—of BISH but not in BISH alone: Lietz has shown that $\BDN$ fails in various realizability models of extensional Martin-Löf type theory; see Lietz [2004] and Lietz & Streicher [2011].
+This principle has the unusual property of being derivable in all three main interpretations—CLASS, INT, RUSS—of BISH but not in BISH alone: Lietz has shown that $\mathsf{BD}\text{-}\mathbf{N}$ fails in various realizability models of extensional Martin-Löf type theory; see Lietz [2004] and Lietz & Streicher [2011].
 
-Ishihara [1992, Theorem 4] has shown that $\BDN$ is equivalent, over BISH, to each of the statements:
+Ishihara [1992, Theorem 4] has shown that $\mathsf{BD}\text{-}\mathbf{N}$ is equivalent, over BISH, to each of the statements:
 
 Every sequentially continuous mapping of a complete, separable metric space into a metric space is pointwise continuous;
 
 Every sequentially continuous mapping of a separable metric space into a metric space is pointwise continuous.
 
-He and other authors have subsequently proved that $\BDN$ is a necessary and sufficient addition to BISH to ensure the derivability of a number of results allowing us to pass from sequential to pointwise properties. One important example occurs with Banach’s inverse mapping theorem from functional analysis. The classical theorem states that the inverse of a bijective bounded linear mapping between Banach spaces is continuous; but Ishihara [1994], working with separable spaces, has shown that the best possible conclusion in BISH is the sequential continuity of the inverse map, and that to pass from that to full continuity, it is necessary and sufficient to work in BISH + $\BDN$.
+He and other authors have subsequently proved that $\mathsf{BD}\text{-}\mathbf{N}$ is a necessary and sufficient addition to BISH to ensure the derivability of a number of results allowing us to pass from sequential to pointwise properties. One important example occurs with Banach’s inverse mapping theorem from functional analysis. The classical theorem states that the inverse of a bijective bounded linear mapping between Banach spaces is continuous; but Ishihara [1994], working with separable spaces, has shown that the best possible conclusion in BISH is the sequential continuity of the inverse map, and that to pass from that to full continuity, it is necessary and sufficient to work in BISH + $\mathsf{BD}\text{-}\mathbf{N}$.
 
 ### The anti-Specker Property
 

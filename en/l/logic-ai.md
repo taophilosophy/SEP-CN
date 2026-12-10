@@ -247,23 +247,23 @@ The *Situation Calculus*, developed by John McCarthy, is the origin of most of t
 
 Apparently, Priorian tense logic had no influence on Amarel. But there is no important difference between Amarel’s world-states and those of Priorian tense logic. The “situations” of the Situation Calculus are these same world-states, under a new name.[^note-15] They resemble possible worlds in modal logic in providing abstract locations that support a consistent and complete collection of truths. As in tense logic, these locations are ordered, and change is represented by variations in truth conditions from one location to another. The differences, of course, are inspired by the intended use of the Situation Calculus: it is meant to formalize Simon’s representation of the planning problem, in which a single agent reasons about scenarios in which sequential actions are performed.[^note-16] Change in the situation calculus is dynamic, driven by the performance of actions. Therefore the fundamental model theoretic component is
 
-$$ \sc{Result}(\ra,\rs,\rs'), $$
+$$ \style{font-variant-caps: small-caps}{\text{Result}}(\mathrm{a},\mathrm{s},\mathrm{s}'), $$
 
-the relation between an action a, an input situation s in which a is performed, and an output situation $\rs'$ immediately subsequent to the performance of the action. Usually (though this is not absolutely necessary) the deterministic assumption is made that $\rs'$ is unique.
+the relation between an action a, an input situation s in which a is performed, and an output situation $\mathrm{s}'$ immediately subsequent to the performance of the action. Usually (though this is not absolutely necessary) the deterministic assumption is made that $\mathrm{s}'$ is unique.
 
 All this, of course, presupposes a discrete picture of time. As in other action-driven frameworks, such ss game theory and the theory of digital computation, such a picture appears to be indispensible.
 
-In general, actions can be successfully performed only under certain limited circumstances. This could be modeled by allowing for cases in which there is no $\rs'$ such that $\sc{Result}(\ra,\rs,\rs')$. Often, however, it is assumed that $\sc{Result}$ is in fact a total function, but that in cases in which s does not meet the “preconditions” of a, there are no restrictions on the $\rs'$ satisfying $\sc{Result}(\ra,\rs,\rs')$. This means that the causal effects of a will be entirely unconstrained in such cases, and in the presence of inertial laws “performing” a will leave things unchanged.
+In general, actions can be successfully performed only under certain limited circumstances. This could be modeled by allowing for cases in which there is no $\mathrm{s}'$ such that $\style{font-variant-caps: small-caps}{\text{Result}}(\mathrm{a},\mathrm{s},\mathrm{s}')$. Often, however, it is assumed that $\style{font-variant-caps: small-caps}{\text{Result}}$ is in fact a total function, but that in cases in which s does not meet the “preconditions” of a, there are no restrictions on the $\mathrm{s}'$ satisfying $\style{font-variant-caps: small-caps}{\text{Result}}(\mathrm{a},\mathrm{s},\mathrm{s}')$. This means that the causal effects of a will be entirely unconstrained in such cases, and in the presence of inertial laws “performing” a will leave things unchanged.
 
-A planning problem starts with a limited repertoire of actions (where preconditions and effects are associated with each action), an initial situation, and a goal (which can be treated as a formula). A planning problem is a matter of finding a sequence of actions that will achieve the goal, given the initial situation. That is, given a goal $G$ and initial situation s, the problem will consist of finding a sequence $\ra_1, \ldots,\ra_n$ of actions which will transform s into a final situation $\rs_n$ that satisfies $G$. The planning problem is in effect a search for such a sequence of actions. The success conditions for the search can be characterized in a formalism like the Situation Calculus, which allows information about the results of actions to be expressed.
+A planning problem starts with a limited repertoire of actions (where preconditions and effects are associated with each action), an initial situation, and a goal (which can be treated as a formula). A planning problem is a matter of finding a sequence of actions that will achieve the goal, given the initial situation. That is, given a goal $G$ and initial situation s, the problem will consist of finding a sequence $\mathrm{a}_1, \ldots,\mathrm{a}_n$ of actions which will transform s into a final situation $\mathrm{s}_n$ that satisfies $G$. The planning problem is in effect a search for such a sequence of actions. The success conditions for the search can be characterized in a formalism like the Situation Calculus, which allows information about the results of actions to be expressed.
 
 Nothing has been said up till now about the actual language of the Situation Calculus. The crucial thing is how change is to be expressed. With tense logic in mind, it would be natural to invoke a modality like $[a]A$, with the truth condition
 
-$$ \vDash_{\small{s}}[a]A \text{ iff } \vDash_{\small{\rs'}}A, \text{ where } \vDash \sc{Result}(\ra,\rs)=\rs'. $$
+$$ \vDash_{\small{s}}[a]A \text{ iff } \vDash_{\small{\mathrm{s}'}}A, \text{ where } \vDash \style{font-variant-caps: small-caps}{\text{Result}}(\mathrm{a},\mathrm{s})=\mathrm{s}'. $$
 
 This formalization, in the style of dynamic logic, is in fact an attractive alternative to McCarthy’s.
 
-But McCarthy & Hayes 1969 deploys a language that is much closer to first-order logic. (This formalization style is characteristic of McCarthy’s work; see McCarthy 1979.)[^mccarthy-1979] Actions are treated as individuals. And propositions whose truth values can change over time (propositional *fluents*) are also treated as individuals. Where $s$ denotes a situation and $f$ a fluent, $\Holds(f,\rs)$ says that $f$ is true in $\rs$.
+But McCarthy & Hayes 1969 deploys a language that is much closer to first-order logic. (This formalization style is characteristic of McCarthy’s work; see McCarthy 1979.)[^mccarthy-1979] Actions are treated as individuals. And propositions whose truth values can change over time (propositional *fluents*) are also treated as individuals. Where $s$ denotes a situation and $f$ a fluent, $\texttt{Holds}(f,\mathrm{s})$ says that $f$ is true in $\mathrm{s}$.
 
 ### 4.3 Formalizing Microworlds
 
@@ -297,11 +297,11 @@ Nonmonotonic solutions to the Frame Problem make inertia a default; changes are 
 
 We can illustrate the formalization with Reiter’s default logic. Recall that in Reiter’s theory, defaults are represented as rules, not as axioms; this means that we need to use default rule schemata to formalize inertia. For each fluent, action, and situation, the inertia schema will include the following rule:
 
-$$\tag*{\textbf{Inertia:}} \leadsto \Holds(f,s) \leftrightarrow \Holds(f, \ttResult(a, s)) $$
+$$\tag*{\textbf{Inertia:}} \leadsto \texttt{Holds}(f,s) \leftrightarrow \texttt{Holds}(f, \texttt{Result}(a, s)) $$
 
 This way of doing things makes any change in the truth value of a fluent a *prima facie* anomaly. But it follows from Reiter’s account of extensions that such defaults are overridden when they conflict with the (monotonic) axioms giving the state dynamics. If, for instance, there is a monotonic causal axiom for the action move-P4-to-Q4 ensuring that moving a certain pawn to Q4 will locate the pawn at Q4, the instance
 
-$$\begin{aligned} &\Holds(\mathsf{At}(\mathsf{Q2}, \mathsf{Pawn4}), \mathsf{s_0}) \\ &\quad\leftrightarrow\ \Holds(\mathsf{At}(\mathsf{Q2}, \mathsf{Pawn4}),\ttResult(\mathsf{move\text{-}P4\text{-}to\text{-}Q4}, \mathsf{s_0})) \end{aligned}$$
+$$\begin{aligned} &\texttt{Holds}(\mathsf{At}(\mathsf{Q2}, \mathsf{Pawn4}), \mathsf{s_0}) \\ &\quad\leftrightarrow\ \texttt{Holds}(\mathsf{At}(\mathsf{Q2}, \mathsf{Pawn4}),\texttt{Result}(\mathsf{move\text{-}P4\text{-}to\text{-}Q4}, \mathsf{s_0})) \end{aligned}$$
 
 of $\mathbf{IR}$ will be overridden, and there will be no extension in which the pawn remains where it was after performing the move-P4-to-Q4 action. **Inertia** will then ensure that the other pieces stay put.
 
@@ -335,31 +335,31 @@ The Yale Shooting Anomaly involves three actions: load, shoot, and wait. A propo
 
 Causal information regarding the axioms is formalized as follows.
 
-| **Load:** | $\forall s(\Holds(\Loaded, \ttResult(\load, s))$ |
+| **Load:** | $\forall s(\texttt{Holds}(\textsf{Loaded}, \texttt{Result}(\textsf{load}, s))$ |
 | --------- | ------------------------------------------------ |
-| **Shoot 1:** | $\forall s (\Holds(\Loaded, s)\ \rightarrow$ $\Holds(\lnot \Alive, \ttResult(\shoot, s)))$ |
-| **Shoot 2:** | $\forall s (\Holds(\Loaded, s)\ \rightarrow$ $\Holds(\lnot \Loaded, \ttResult(\shoot, s)))$ |
+| **Shoot 1:** | $\forall s (\texttt{Holds}(\textsf{Loaded}, s)\ \rightarrow$ $\texttt{Holds}(\lnot \textsf{Alive}, \texttt{Result}(\textsf{shoot}, s)))$ |
+| **Shoot 2:** | $\forall s (\texttt{Holds}(\textsf{Loaded}, s)\ \rightarrow$ $\texttt{Holds}(\lnot \textsf{Loaded}, \texttt{Result}(\textsf{shoot}, s)))$ |
 
 There is no Wait Axiom.
 
 We will formalize the inertial reasoning in this scenario using Reiter’s default logic. The set $D$ of defaults for this theory consists of all instances of the inertial schema $\mathbf{IR}$. In the initial situation, Fred is alive and the pistol is unloaded.
 
-| **IC1:** | $\Holds(\Alive, s_0)$ |
+| **IC1:** | $\texttt{Holds}(\textsf{Alive}, s_0)$ |
 | -------- | --------------------- |
-| **IC2:** | $\lnot\Holds(\Loaded, s_0)$ |
+| **IC2:** | $\lnot\texttt{Holds}(\textsf{Loaded}, s_0)$ |
 
 The monotonic theory $W$ of the scenario consists of: (1) the action axioms **Load**, **Shoot 1** and **Shoot 2** and (2) the initial conditions $\mathbf{IC1}$ and $\mathbf{IC2}$.
 
-Let $s_1=\ttResult(\load, s_0),$ $s_2=\ttResult(\mathsf{wait}, s_1)$, and $s_3=\ttResult(\shoot, s_2)$.
+Let $s_1=\texttt{Result}(\textsf{load}, s_0),$ $s_2=\texttt{Result}(\mathsf{wait}, s_1)$, and $s_3=\texttt{Result}(\textsf{shoot}, s_2)$.
 
-The Yale Shooting Anomaly involves the action sequence load; wait; shoot, passing from $\rs_0$ to $\rs_3$, as follows.
+The Yale Shooting Anomaly involves the action sequence load; wait; shoot, passing from $\mathrm{s}_0$ to $\mathrm{s}_3$, as follows.
 
-| $\rs_0$ | $\ttload$ $\rightarrow$ | $\rs_1$ | $\ttwait$ $\rightarrow$ | $\rs_2$ | $\ttshoot$ $\rightarrow$ | $\rs_3$ |
+| $\mathrm{s}_0$ | $\texttt{load}$ $\rightarrow$ | $\mathrm{s}_1$ | $\texttt{wait}$ $\rightarrow$ | $\mathrm{s}_2$ | $\texttt{shoot}$ $\rightarrow$ | $\mathrm{s}_3$ |
 | ------- | ----------------------- | ------- | ----------------------- | ------- | ------------------------ | ------- |
 
 It is an anomaly—a challenge to a naive theory of inertia—because default logic allows an extension according to which the pistol is unloaded and Fred is alive in the final situation $s_3$. The anomalous extension is pictured as follows.
 
-| $\ttAlive$ $\lnot\ttLoaded$ $\rs_0$ | $\ttload$ $\rightarrow$ | $\ttAlive$ $\ttLoaded$ $\rs_1$ | $\ttwait$ $\rightarrow$ | $\ttAlive$ $\lnot\ttLoaded$ $\rs_2$ | $\ttshoot$ $\rightarrow$ | $\ttAlive$ $\lnot\ttLoaded$ $\rs_3$ |
+| $\texttt{Alive}$ $\lnot\texttt{Loaded}$ $\mathrm{s}_0$ | $\texttt{load}$ $\rightarrow$ | $\texttt{Alive}$ $\texttt{Loaded}$ $\mathrm{s}_1$ | $\texttt{wait}$ $\rightarrow$ | $\texttt{Alive}$ $\lnot\texttt{Loaded}$ $\mathrm{s}_2$ | $\texttt{shoot}$ $\rightarrow$ | $\texttt{Alive}$ $\lnot\texttt{Loaded}$ $\mathrm{s}_3$ |
 | ----------------------------------- | ----------------------- | ------------------------------ | ----------------------- | ----------------------------------- | ------------------------ | ----------------------------------- |
 
 In narrative form, what happens in this extension is this. At first, Fred is alive and the pistol is unloaded. After loading, the pistol is loaded and Fred remains alive. After waiting, the pistol becomes unloaded and Fred remains alive. Shooting is then vacuous because the pistol is unloaded. So finally, after shooting, Fred remains alive and the pistol remains unloaded.
@@ -392,7 +392,7 @@ Baker 1989 works with circumscriptive versions of the Yale Shooting Anomaly. Rec
 
 In the earliest circumscriptive solutions to the Frame Problem, the inertial rule $\textbf{CIR}$ is stated using an abnormality predicate.
 
-$$\tag*{\textbf{CIR}:} \forall f, s, a [\lnot \texttt{Ab}(f, a, s)\rightarrow [\Holds(f, s)\leftrightarrow \Holds(f, \ttResult(a, s))]] $$
+$$\tag*{\textbf{CIR}:} \forall f, s, a [\lnot \texttt{Ab}(f, a, s)\rightarrow [\texttt{Holds}(f, s)\leftrightarrow \texttt{Holds}(f, \texttt{Result}(a, s))]] $$
 
 This axiom uses a biconditional, so that it can be used for retrodiction; this is typical of the more recent formulations of commonsense inertia. An unsophisticated solution to the frame problem minimizes the abnormality predicate while allowing the Holds predicate to vary and keeping all other parameters fixed. This succumbs to the Yale Shooting Anomaly in much the same way that default logic does. Circumscription does not involve multiple extensions, so the anomaly appears as inability to conclude that Fred is dead after the shooting.
 
@@ -424,16 +424,16 @@ Although it is not evident, Turner’s account of preferred models turns out to 
 
 The axioms that specify the effects of actions treat these effects as caused; for instance, the axiom schema for loading would read as follows:
 
-> | **Causal-Load:** | $[c]\Holds(\Loaded, \ttResult(\load, s))$[^note-25] |
+> | **Causal-Load:** | $[c]\texttt{Holds}(\textsf{Loaded}, \texttt{Result}(\textsf{load}, s))$[^note-25] |
 > | ---------------- | --------------------------------------------------- |
 
 Ramifications of the immediate effects of actions are also treated as caused. And there are two nonmonotonic inertial axiom schemata:
 
-$$\begin{aligned} ([c] \Holds(f, s)\land {}&\Holds(f, \ttResult(a, s))) \\ &\rightarrow [c]\Holds(f, \ttResult(a, s)) \end{aligned}$$
+$$\begin{aligned} ([c] \texttt{Holds}(f, s)\land {}&\texttt{Holds}(f, \texttt{Result}(a, s))) \\ &\rightarrow [c]\texttt{Holds}(f, \texttt{Result}(a, s)) \end{aligned}$$
 
 and
 
-$$\begin{aligned} ([c] \lnot\Holds(f, s)\land {}&\lnot\Holds(f, \ttResult(a, s))) \\ &\rightarrow [c]\lnot\Holds(f, \ttResult(a, s)) \end{aligned}$$
+$$\begin{aligned} ([c] \lnot\texttt{Holds}(f, s)\land {}&\lnot\texttt{Holds}(f, \texttt{Result}(a, s))) \\ &\rightarrow [c]\lnot\texttt{Holds}(f, \texttt{Result}(a, s)) \end{aligned}$$
 
 Thus, a true proposition can be caused either because it is the direct or indirect effect of an action, or because it involves the persistence of a caused proposition. Initial conditions are also considered to be caused, by stipulation.
 
@@ -441,11 +441,11 @@ To illustrate the workings of this approach, consider the simplest case: a langu
 
 The theory $T$ contains an initial condition
 
-$$\Holds( \mathsf{f}, \mathsf{s}_0)$$
+$$\texttt{Holds}( \mathsf{f}, \mathsf{s}_0)$$
 
 and a statement that the initial condition is caused,
 
-$$[c]\Holds( \mathsf{f}, \mathsf{s}_0),$$
+$$[c]\texttt{Holds}( \mathsf{f}, \mathsf{s}_0),$$
 
 Two models of $T$ satisfy conditions (1) and (2):
 
@@ -453,23 +453,23 @@ $$ M_1 = \langle I_1,\{I_1\}\rangle \text{ and } M_2 = \langle I_2,\{I_2\}\rangl
 
 where
 
-$$I_1=\{\Holds( \mathsf{f}, \mathsf{s}_0), \Holds( \mathsf{f}, \mathsf{s}_1)\} \text{ and }I_2=\{\Holds( \mathsf{f}, \mathsf{s}_0), \lnot\Holds( \mathsf{f}, \mathsf{s}_1)\}. $$
+$$I_1=\{\texttt{Holds}( \mathsf{f}, \mathsf{s}_0), \texttt{Holds}( \mathsf{f}, \mathsf{s}_1)\} \text{ and }I_2=\{\texttt{Holds}( \mathsf{f}, \mathsf{s}_0), \lnot\texttt{Holds}( \mathsf{f}, \mathsf{s}_1)\}. $$
 
-$M_1$ is the intended model, in which nothing changes. It satisfies Condition (3), since if $\langle I_1, S\rangle$ satisfies $T$ then it satisfies $[c]\Holds(\mathrm{f}, \mathrm{s}_1)$ by the inertial axiom
+$M_1$ is the intended model, in which nothing changes. It satisfies Condition (3), since if $\langle I_1, S\rangle$ satisfies $T$ then it satisfies $[c]\texttt{Holds}(\mathrm{f}, \mathrm{s}_1)$ by the inertial axiom
 
-$$([c]\Holds(\mathsf{f}, \mathsf{s}_0)\land \Holds(\mathsf{f}, \mathsf{s}_1))\rightarrow [c]\Holds(\mathsf{f}, \mathsf{s}_1)$$
+$$([c]\texttt{Holds}(\mathsf{f}, \mathsf{s}_0)\land \texttt{Holds}(\mathsf{f}, \mathsf{s}_1))\rightarrow [c]\texttt{Holds}(\mathsf{f}, \mathsf{s}_1)$$
 
 Therefore, $S = \{I_1\}$.
 
-$M_2$ is an anomalous model, in which the fluent ceases spontaneously. This model does not satisfy Condition (3), since $M_3 = \langle I_2,\{I_1, I_2\}\rangle$ also satisfies $T$; in particular, it satisfies the inertial axiom for f because it fails to satisfy $\Holds(\mathsf{f}, \mathsf{s}_1)$. So, while $M_1$ is a preferred model, $M_2$ is not.
+$M_2$ is an anomalous model, in which the fluent ceases spontaneously. This model does not satisfy Condition (3), since $M_3 = \langle I_2,\{I_1, I_2\}\rangle$ also satisfies $T$; in particular, it satisfies the inertial axiom for f because it fails to satisfy $\texttt{Holds}(\mathsf{f}, \mathsf{s}_1)$. So, while $M_1$ is a preferred model, $M_2$ is not.
 
 Turner’s approach avoids the problem of contraposition by giving causal relations the form
 
-$$[\sc{Background-Conditions} \land \sc{Cause}]\rightarrow [c]\sc{Effect}$$
+$$[\style{font-variant-caps: small-caps}{\text{Background-Conditions}} \land \style{font-variant-caps: small-caps}{\text{Cause}}]\rightarrow [c]\style{font-variant-caps: small-caps}{\text{Effect}}$$
 
 When contraposed, this becomes
 
-$$[\sc{Cause}\land \lnot [c] \sc{Effect}]\rightarrow \lnot \sc{Background-Conditions}$$
+$$[\style{font-variant-caps: small-caps}{\text{Cause}}\land \lnot [c] \style{font-variant-caps: small-caps}{\text{Effect}}]\rightarrow \lnot \style{font-variant-caps: small-caps}{\text{Background-Conditions}}$$
 
 which does not have the form of a causal law.
 
@@ -569,7 +569,7 @@ In McCarthy 1993b, McCarthy recommends the study of languages containing a const
 
 $$\textit{ist}(c, \phi),$$
 
-where $\textit{ist}$ is read “is-true.” This is analogous to the $\Holds$ construct of the situation calculus—but now $c$ stands for a context, and *φ* is a possibly complex propositional representation, which many (including McCarthy) take to refer to a sentence.
+where $\textit{ist}$ is read “is-true.” This is analogous to the $\texttt{Holds}$ construct of the situation calculus—but now $c$ stands for a context, and *φ* is a possibly complex propositional representation, which many (including McCarthy) take to refer to a sentence.
 
 There are analogies here both to modal logic and to languages with an explicit truth predicate. But the applications that are envisioned for a logic of context create opportunities and problems that are in many ways new. Work on the logic of context subsequent to McCarthy’s original suggestion, includes McCarthy & Buvac 1998, Guha 1991, and some of the papers in the conference volumes Akman *et al*. 2001 and Bouquet *et al*. 1999. For extensions of Richard Montague’s Intensional Logic motivated by McCarthy’s suggestions, see Thomason 2003 and 2005.
 

@@ -306,8 +306,8 @@ When it comes to fine-tuning, Sober considers $h_{\textrm{design}}$ = ‘the con
 
 one has to consider the role of the observer, who is analogous to the net in the fishing example. Since human observers could only detect constants in the life-permitting range, Sober argues, the correct probabilities are
 
-> $ P(\textrm{you observe that the constants are right} | h_{\textrm{design}} \amp \textrm{you exist}) =$
-> $\;\; P(\textrm{you observe that the constants are right} | h_{\textrm{chance}} \amp \textrm{you exist}) $
+> $ P(\textrm{you observe that the constants are right} | h_{\textrm{design}} \mathbin{\&} \textrm{you exist}) =$
+> $\;\; P(\textrm{you observe that the constants are right} | h_{\textrm{chance}} \mathbin{\&} \textrm{you exist}) $
 
 Given this equality, fine-tuning does not favor $h_{\textrm{design}}$ over $h_{\textrm{chance}}$. The selection effect prevents any confirmation of design.
 

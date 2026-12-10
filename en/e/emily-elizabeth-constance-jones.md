@@ -83,7 +83,7 @@ There are also foundational worries. As W. E. Johnson objected in an early excha
 
 On Jones’s analysis, (3)’s logical form is given by ‘Socrates is identical to some mortal.’ Using contemporary notation, this becomes (4) (recall that, for Jones, ‘some mortal’ refers to a class):
 
-1. $\exists y (y\in \{x | \textit{Mortal}(x)\}\amp \textit{Socrates}=y)$
+1. $\exists y (y\in \{x | \textit{Mortal}(x)\}\mathbin{\&} \textit{Socrates}=y)$
 
 As Johnson notes, in thus specifying the set of mortals (‘the set of things *x* such that *x* is a mortal’), we are invoking the relation of predication—the very notion that Lotze, and by implication Jones, rejected as unintelligible. (Jones responds in Jones 1893a; see Ostertag 2023 and 2025, 12–14, for discussion; see also Ladd–Franklin 1890, 562, for related criticisms.)[^ostertag-2023][^ostertag-2025]
 

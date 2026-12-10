@@ -30,15 +30,15 @@ Standard probability theory consists of three axioms:
 
 | Axiom | In words | In symbols |
 | ----- | -------- | ---------- |
-| Non-negativity | The probability of any proposition $A$ is greater than or equal to 0. | $\Pr(A)\geq 0$ |
-| Normality | The probability of any logical tautology is 1. | If $\models A$, then $\Pr(A)=1$ |
-| Additivity | The probability of the disjunction of two propositions $A$ and $B$ is the sum of their respective probabilities, provided the two propositions are logically incompatible. | If $\models \neg (A \wedge B)$, then $\Pr(A\vee B)=\Pr(A)+\Pr(B)$ |
+| Non-negativity | The probability of any proposition $A$ is greater than or equal to 0. | $\textsf{Pr}(A)\geq 0$ |
+| Normality | The probability of any logical tautology is 1. | If $\models A$, then $\textsf{Pr}(A)=1$ |
+| Additivity | The probability of the disjunction of two propositions $A$ and $B$ is the sum of their respective probabilities, provided the two propositions are logically incompatible. | If $\models \neg (A \wedge B)$, then $\textsf{Pr}(A\vee B)=\textsf{Pr}(A)+\textsf{Pr}(B)$ |
 
-An important notion in probability theory is that of conditional probability, that is, the probability of a proposition $A$ conditional on a proposition $B$, in symbols, $\Pr( A\pmid B)$. Although it is sometimes taken as a primitive notion, conditional probability is usually defined as the probability of the conjunction $\Pr(A \wedge B)$ divided by the probability of the proposition being conditioned on, $\Pr(B)$, or in other words,
+An important notion in probability theory is that of conditional probability, that is, the probability of a proposition $A$ conditional on a proposition $B$, in symbols, $\textsf{Pr}( A\mid B)$. Although it is sometimes taken as a primitive notion, conditional probability is usually defined as the probability of the conjunction $\textsf{Pr}(A \wedge B)$ divided by the probability of the proposition being conditioned on, $\textsf{Pr}(B)$, or in other words,
 
-$$\Pr(A \pmid B)= \frac{\Pr(A \wedge B)}{\Pr(B)}\quad \text{ assuming \(\Pr(B)\neq 0\).}$$
+$$\textsf{Pr}(A \mid B)= \frac{\textsf{Pr}(A \wedge B)}{\textsf{Pr}(B)}\quad \text{ assuming \(\textsf{Pr}(B)\neq 0\).}$$
 
-This notion is crucial in legal applications. The fact-finders at trial might want to know the probability of “The defendant was at the scene when the crime was committed” conditional on “Mrs. Dale asserts she saw the defendant run away from the scene”. Or they might want to know the probability of “The defendant is the source of the traces found at the crime scene” conditional on “The DNA expert asserts that the defendant’s DNA matches the traces at the scene.” In general, the fact-finders are interested in the probability of a given hypothesis $H$ about what happened conditional on the available evidence $E$, in symbols, $\Pr(H \pmid E)$.
+This notion is crucial in legal applications. The fact-finders at trial might want to know the probability of “The defendant was at the scene when the crime was committed” conditional on “Mrs. Dale asserts she saw the defendant run away from the scene”. Or they might want to know the probability of “The defendant is the source of the traces found at the crime scene” conditional on “The DNA expert asserts that the defendant’s DNA matches the traces at the scene.” In general, the fact-finders are interested in the probability of a given hypothesis $H$ about what happened conditional on the available evidence $E$, in symbols, $\textsf{Pr}(H \mid E)$.
 
 Most legal probabilists agree that the probabilities ascribed to statements that are disputed in a trial—such as “The defendant is the source of the crime traces” or “The defendant was at the crime scene when the crime was committed”—should be understood as evidence-based degrees of belief (see, for example, Cullison 1969; Kaye 1979b; Nance 2016)[^cullison-1969][^kaye-1979b][^nance-2016]. This interpretation addresses the worry that since past events did or did not happen, their probabilities should be 1 or 0. Even if the objective chances are 1 or 0, statements about past events could still be assigned different degrees of belief given the evidence available. In addition, degrees of belief are better suited than frequencies for applications to unrepeatable events, such as actions of individuals, which are often the focus of trial disputes Further engagement with these issues lies beyond the scope of this entry (for a more extensive discussion, see the entry on the [interpretations of probability](../p/probability-interpret.md) as well as Childers 2013; Gillies 2000; Mellor 2004; Skyrms 1966).
 
@@ -52,17 +52,17 @@ Setting aside the practical difficulties of assigning probabilities to different
 
 A common error that probability theory helps to identify consists in assuming without justification that two events are independent of one another. A theorem of probability theory states that the probability of the conjunction of two events, $A\wedge B$, equals the product of the probabilities of the conjuncts, $A$ and $B$, that is,
 
-$$\Pr(A \wedge B) = \Pr(A)\times \Pr(B),$$
+$$\textsf{Pr}(A \wedge B) = \textsf{Pr}(A)\times \textsf{Pr}(B),$$
 
-provided $A$ and $B$ are independent of one another in the sense that the conditional probability $\Pr(A \pmid B)$ is the same as the unconditional probability $\Pr(A)$. More formally, note that
+provided $A$ and $B$ are independent of one another in the sense that the conditional probability $\textsf{Pr}(A \mid B)$ is the same as the unconditional probability $\textsf{Pr}(A)$. More formally, note that
 
-$$\Pr(A \pmid B)=\frac{\Pr(A \wedge B)}{\Pr(B)},$$
+$$\textsf{Pr}(A \mid B)=\frac{\textsf{Pr}(A \wedge B)}{\textsf{Pr}(B)},$$
 
 so
 
-$$\Pr(A \wedge B)=\Pr(A)\times \Pr(B)$$
+$$\textsf{Pr}(A \wedge B)=\textsf{Pr}(A)\times \textsf{Pr}(B)$$
 
-provided $\Pr(A)=\Pr(A \pmid B)$. The latter equality means that learning about $B$ does not change one's degree of belief about $A$.
+provided $\textsf{Pr}(A)=\textsf{Pr}(A \mid B)$. The latter equality means that learning about $B$ does not change one's degree of belief about $A$.
 
 The trial of Janet and Malcolm Collins, a couple accused of robbery in 1964 Los Angeles, illustrates how the lack of independence between events can be overlooked. The couple was identified based on features at the time considered unusual. The prosecutor called an expert witness, a college mathematician, to the stand, and asked him to consider the following features and assume they had the following probabilities: black man with a beard (1 in 10), man with a mustache (1 in 4), white woman with blond hair (1 out of 3), woman with a ponytail (1 out of 10), interracial couple in a car (1 out of 1000), couple driving a yellow convertible (1 out of 10). The mathematician, correctly, calculated the probability of a random couple displaying all these features on the assumption of independence: 1 in 12 million (assuming the individual probability estimates were correct). Relying on this argument, the jury convicted the couple. If those features are so rare in Los Angeles and the robbers had them—the jury must have reasoned—the Collins must be the robbers.
 
@@ -72,59 +72,59 @@ The British case R. v. Clark (EWCA Crim 54, 2000) is another example of how the 
 
 $$\frac{1}{8,543}\times \frac{1}{8,543}, \quad \text{which approximately equals} \quad \frac{1}{73\times 10^6}$$
 
-or 1 in 73 million. This impressively low number no doubt played a role in the outcome of the case. Sally Clark was convicted of murdering her two infant sons (though the conviction was ultimately reversed on appeal). The $\slashfrac{1}{(73\times 10^6)}$ figure rests on the assumption of independence. This assumption is seemingly false since environmental or genetic factors may predispose a family to SIDS (for a fuller discussion of this point, see Dawid 2002; Barker 2017; Sesardic 2007)[^barker-2017][^dawid-2002][^sesardic-2007].
+or 1 in 73 million. This impressively low number no doubt played a role in the outcome of the case. Sally Clark was convicted of murdering her two infant sons (though the conviction was ultimately reversed on appeal). The $1/(73\times 10^6)$ figure rests on the assumption of independence. This assumption is seemingly false since environmental or genetic factors may predispose a family to SIDS (for a fuller discussion of this point, see Dawid 2002; Barker 2017; Sesardic 2007)[^barker-2017][^dawid-2002][^sesardic-2007].
 
 #### 1.2.2 The prosecutor’s fallacy
 
-Another mistake that people often make while assessing the evidence presented at trial consists in conflating the two directions of conditional probability, $\Pr(A\pmid B)$ and $\Pr(B \pmid A)$. For instance, if you toss a die, the probability that the result is 2 given that it is even (which equals $\slashfrac{1}{3}$) is different from the probability that the result is even given that it is 2 (which equals 1).
+Another mistake that people often make while assessing the evidence presented at trial consists in conflating the two directions of conditional probability, $\textsf{Pr}(A\mid B)$ and $\textsf{Pr}(B \mid A)$. For instance, if you toss a die, the probability that the result is 2 given that it is even (which equals $1/3$) is different from the probability that the result is even given that it is 2 (which equals 1).
 
-In criminal cases, confusion about the two directions of conditional probability can lead to exaggerating the probability of the prosecutor’s hypothesis. Suppose an expert testifies that the blood found at the crime scene matches the defendant’s and it is 5% probable that a person unrelated to the crime—someone who is *not* the source of the blood found at the scene—would match by coincidence. Some may be tempted to interpret this statement as saying that the probability that the defendant is not the source of the blood is 5% and thus it is 95% probable that the defendant is the source. This flawed interpretation is known as the *prosecutor’s fallacy*, sometimes also called the *transposition fallacy* (Thompson and Schumann 1987)[^thompson-1987]. The 5% figure is the conditional probability $\Pr(\match \pmid \neg \source)$ that, assuming the defendant is not the *source* of the crime scene blood $(\neg \source),$ he would still *match* $(\match).$ The 5% figure is not the probability $\Pr(\neg \source \pmid \match)$ that, if the defendant matches ($\match$), he is not the source ($\neg \source$). By conflating the two directions and thinking that
+In criminal cases, confusion about the two directions of conditional probability can lead to exaggerating the probability of the prosecutor’s hypothesis. Suppose an expert testifies that the blood found at the crime scene matches the defendant’s and it is 5% probable that a person unrelated to the crime—someone who is *not* the source of the blood found at the scene—would match by coincidence. Some may be tempted to interpret this statement as saying that the probability that the defendant is not the source of the blood is 5% and thus it is 95% probable that the defendant is the source. This flawed interpretation is known as the *prosecutor’s fallacy*, sometimes also called the *transposition fallacy* (Thompson and Schumann 1987)[^thompson-1987]. The 5% figure is the conditional probability $\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})$ that, assuming the defendant is not the *source* of the crime scene blood $(\neg \textsf{s}),$ he would still *match* $(\textsf{m}).$ The 5% figure is not the probability $\textsf{Pr}(\neg \textsf{s} \mid \textsf{m})$ that, if the defendant matches ($\textsf{m}$), he is not the source ($\neg \textsf{s}$). By conflating the two directions and thinking that
 
-$$\Pr(\neg \source \pmid \match)=\Pr(\match \pmid \neg \source)=5\%,$$
+$$\textsf{Pr}(\neg \textsf{s} \mid \textsf{m})=\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})=5\%,$$
 
-one is led to erroneously conclude that $\Pr(\source \pmid \match)=95\%$.
+one is led to erroneously conclude that $\textsf{Pr}(\textsf{s} \mid \textsf{m})=95\%$.
 
-The same conflation occurred in the Collins case discussed earlier. Even if the calculations were correct, the 1 in 12 million probability that a random couple would have the specified characteristics should be interpreted as $\Pr(\match\pmid \textsf{innocent})$, not as the probability that the Collins were innocent given that they matched the eyewitness description, $\Pr(\textsf{innocent}\pmid \match)$. Presumably, the jurors convicted the Collins because they thought it was virtually impossible that they were not the robbers. But the 1 in 12 million figure, assuming it is correct, only shows that $\Pr(\match\pmid \textsf{innocent})$ equals $\slashfrac{1}{(12\times 10^6)}$, not that $\Pr(\textsf{innocent}\pmid \match)$ equals $\slashfrac{1}{(12\times 10^6)}$.
+The same conflation occurred in the Collins case discussed earlier. Even if the calculations were correct, the 1 in 12 million probability that a random couple would have the specified characteristics should be interpreted as $\textsf{Pr}(\textsf{m}\mid \textsf{innocent})$, not as the probability that the Collins were innocent given that they matched the eyewitness description, $\textsf{Pr}(\textsf{innocent}\mid \textsf{m})$. Presumably, the jurors convicted the Collins because they thought it was virtually impossible that they were not the robbers. But the 1 in 12 million figure, assuming it is correct, only shows that $\textsf{Pr}(\textsf{m}\mid \textsf{innocent})$ equals $1/(12\times 10^6)$, not that $\textsf{Pr}(\textsf{innocent}\mid \textsf{m})$ equals $1/(12\times 10^6)$.
 
 #### 1.2.3 Bayes’ theorem and the base rate fallacy
 
-The relation between the probability of the hypothesis given the evidence, $\Pr(H \pmid E)$, and the probability of the evidence given the hypothesis, $\Pr(E \pmid H)$, is captured by Bayes’ theorem:
+The relation between the probability of the hypothesis given the evidence, $\textsf{Pr}(H \mid E)$, and the probability of the evidence given the hypothesis, $\textsf{Pr}(E \mid H)$, is captured by Bayes’ theorem:
 
-$$ \Pr(H \pmid E) = \frac{\Pr(E \pmid H)}{\Pr(E)} \times \Pr(H),\quad\text{ assuming } \Pr(E) \neq 0.$$
+$$ \textsf{Pr}(H \mid E) = \frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E)} \times \textsf{Pr}(H),\quad\text{ assuming } \textsf{Pr}(E) \neq 0.$$
 
-The probability $\Pr(H)$ is called the *prior* probability of $H$ (it is prior to taking evidence $E$ into account) and $\Pr(H\pmid E)$ is the *posterior* probability of $H$. This terminology is standard, but is slightly misleading because it suggests a temporal ordering which does not have to be there. Next, consider the ratio
+The probability $\textsf{Pr}(H)$ is called the *prior* probability of $H$ (it is prior to taking evidence $E$ into account) and $\textsf{Pr}(H\mid E)$ is the *posterior* probability of $H$. This terminology is standard, but is slightly misleading because it suggests a temporal ordering which does not have to be there. Next, consider the ratio
 
-$$\frac{\Pr(E \pmid H)}{\Pr(E)},$$
+$$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E)},$$
 
-sometimes called the *Bayes factor*.[^note-1] This is the ratio between the probability $\Pr(E \pmid H)$ of observing evidence $E$ assuming $H$ (often called the likelihood) and the probability $\Pr(E)$ of observing $E$. By the *law of total probability*, $\Pr(E)$ results from adding the probability of observing $E$ assuming $H$ and the probability of observing $E$ assuming $\neg H$, each weighted by the prior probabilities of $H$ and $\neg H$ respectively:
+sometimes called the *Bayes factor*.[^note-1] This is the ratio between the probability $\textsf{Pr}(E \mid H)$ of observing evidence $E$ assuming $H$ (often called the likelihood) and the probability $\textsf{Pr}(E)$ of observing $E$. By the *law of total probability*, $\textsf{Pr}(E)$ results from adding the probability of observing $E$ assuming $H$ and the probability of observing $E$ assuming $\neg H$, each weighted by the prior probabilities of $H$ and $\neg H$ respectively:
 
-$$\Pr(E)= \Pr(E \pmid H)\times \Pr(H)+\Pr(E \pmid \neg H)\times \Pr(\neg H).$$
+$$\textsf{Pr}(E)= \textsf{Pr}(E \mid H)\times \textsf{Pr}(H)+\textsf{Pr}(E \mid \neg H)\times \textsf{Pr}(\neg H).$$
 
-As is apparent from Bayes’ theorem, multiplying the prior probability by the Bayes factor yields the posterior probability $\Pr(H \pmid E)$. Other things being equal, the lower the prior probability $\Pr(H)$, the lower the posterior probability $\Pr(H \pmid E)$. The *base rate fallacy* consists in ignoring the effect of the prior probability on the posterior (Kahneman and Tversky 1973)[^kahneman-1973]. This leads to thinking that the posterior probability of a hypothesis given the evidence is different than it actually is (Koehler 1996)[^koehler-1996].
+As is apparent from Bayes’ theorem, multiplying the prior probability by the Bayes factor yields the posterior probability $\textsf{Pr}(H \mid E)$. Other things being equal, the lower the prior probability $\textsf{Pr}(H)$, the lower the posterior probability $\textsf{Pr}(H \mid E)$. The *base rate fallacy* consists in ignoring the effect of the prior probability on the posterior (Kahneman and Tversky 1973)[^kahneman-1973]. This leads to thinking that the posterior probability of a hypothesis given the evidence is different than it actually is (Koehler 1996)[^koehler-1996].
 
-Consider the blood evidence example discussed previously. By Bayes’ theorem, the two conditional probabilities $\Pr(\neg \source \pmid \match)$ and $\Pr(\match \pmid \neg \source)$ are related as follows:
+Consider the blood evidence example discussed previously. By Bayes’ theorem, the two conditional probabilities $\textsf{Pr}(\neg \textsf{s} \mid \textsf{m})$ and $\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})$ are related as follows:
 
-$$ \Pr(\neg \source \pmid \match) = \\ \frac{\Pr(\match \pmid \neg \source)\times \Pr(\neg \source)} {\Pr(\match \pmid \neg \source)\times \Pr(\neg \source) + \Pr(\match \pmid \source)\times \Pr(\source)}. $$
+$$ \textsf{Pr}(\neg \textsf{s} \mid \textsf{m}) = \\ \frac{\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})\times \textsf{Pr}(\neg \textsf{s})} {\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})\times \textsf{Pr}(\neg \textsf{s}) + \textsf{Pr}(\textsf{m} \mid \textsf{s})\times \textsf{Pr}(\textsf{s})}. $$
 
-Absent any other compelling evidence to the contrary, it should initially be very likely that the defendant, as anyone else, had little to do with the crime. Say, for illustrative purposes, that the prior probability $\Pr(\neg \source)= .99$ and so $\Pr(\source)=.01$ (more on how to assess prior probabilities later in §1.4). Next, $\Pr(\match \pmid \source)$ can be set approximately to $1$, because if the defendant were the source of the blood at the crime scene, he should match the blood at the scene (setting aside the possibility of false negatives). The expert estimated the probability that someone who is not the source would coincidentally match the blood found at the scene—that is, $\Pr(\match \pmid \neg \source)$—as equal to .05. By Bayes’ theorem,
+Absent any other compelling evidence to the contrary, it should initially be very likely that the defendant, as anyone else, had little to do with the crime. Say, for illustrative purposes, that the prior probability $\textsf{Pr}(\neg \textsf{s})= .99$ and so $\textsf{Pr}(\textsf{s})=.01$ (more on how to assess prior probabilities later in §1.4). Next, $\textsf{Pr}(\textsf{m} \mid \textsf{s})$ can be set approximately to $1$, because if the defendant were the source of the blood at the crime scene, he should match the blood at the scene (setting aside the possibility of false negatives). The expert estimated the probability that someone who is not the source would coincidentally match the blood found at the scene—that is, $\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})$—as equal to .05. By Bayes’ theorem,
 
-$$ \Pr(\neg \source \pmid \match) = \frac{.05}{(.05 \times .99)+ (1 \times .01)} \times .99 \approx .83.$$
+$$ \textsf{Pr}(\neg \textsf{s} \mid \textsf{m}) = \frac{.05}{(.05 \times .99)+ (1 \times .01)} \times .99 \approx .83.$$
 
-The posterior probability that the defendant is the source, $\Pr(\source\pmid \match)$ is roughly $1-.83=.17$, much lower than the exaggerated value of .95. This posterior probability would have dropped even lower if the prior probability were lower. A similar analysis applies to the Collins case. If the prior probability of the Collins’s guilt is sufficiently low—say in 1 in 6 million—the posterior guilt probability given the match with the eyewitness description would be roughly .7, much less impressive than
+The posterior probability that the defendant is the source, $\textsf{Pr}(\textsf{s}\mid \textsf{m})$ is roughly $1-.83=.17$, much lower than the exaggerated value of .95. This posterior probability would have dropped even lower if the prior probability were lower. A similar analysis applies to the Collins case. If the prior probability of the Collins’s guilt is sufficiently low—say in 1 in 6 million—the posterior guilt probability given the match with the eyewitness description would be roughly .7, much less impressive than
 
 $$\left(1-\frac{1}{12\times 10^6}\right)\approx .9999999.$$
 
 #### 1.2.4 Defense attorney’s fallacy
 
-Although base rate information should not be overlooked, paying excessive attention to it and ignoring other evidence leads to the so-called *defense attorney’s fallacy*. As before, suppose the prosecutor expert testifies that the defendant matches the traces found at the crime scene and there is a 5% probability that a random person, unrelated to the crime, would coincidentally match, so $\Pr(\match\pmid \neg\source)=.05$. To claim that it is 95% likely that the defendant is the source of the traces, or in symbols, $\Pr(\source\pmid \textsf{ match})=.95$, would be to commit the prosecutor’s fallacy described earlier. But suppose the defense argues that, since the population in town is 10,000 people, $5\%$ of them would match by coincidence, that is, $10,000\times 5\%=500$ people. Since the defendant could have left the traces as any of the other 499 people, he is $\slashfrac{1}{500}=.2\%$ likely to be the source, a rather unimpressive figure. The match—the defense concludes—is worthless evidence.
+Although base rate information should not be overlooked, paying excessive attention to it and ignoring other evidence leads to the so-called *defense attorney’s fallacy*. As before, suppose the prosecutor expert testifies that the defendant matches the traces found at the crime scene and there is a 5% probability that a random person, unrelated to the crime, would coincidentally match, so $\textsf{Pr}(\textsf{m}\mid \neg\textsf{s})=.05$. To claim that it is 95% likely that the defendant is the source of the traces, or in symbols, $\textsf{Pr}(\textsf{s}\mid \textsf{ match})=.95$, would be to commit the prosecutor’s fallacy described earlier. But suppose the defense argues that, since the population in town is 10,000 people, $5\%$ of them would match by coincidence, that is, $10,000\times 5\%=500$ people. Since the defendant could have left the traces as any of the other 499 people, he is $1/500=.2\%$ likely to be the source, a rather unimpressive figure. The match—the defense concludes—is worthless evidence.
 
-This analysis portrays the prosecutor’s case as weaker than it need be. If the investigators narrowed down the set of suspects to, say, 100 people—a potential piece of information the defense ignored—the match would make the defendant 16% likely to be the source. This fact can be verified using Bayes’ theorem (left as an exercise for the reader). Even assuming, as the defense claims, that the pool of suspects comprises as many as 10,000 people, the prior probability that the defendant is the source would be $\slashfrac{1}{10,000}$, and since the defendant matches the traces, this probability should rise to (approximately) $\slashfrac{1}{500}$. Given the upward shift in the probability from $\slashfrac{1}{10,000}$ to $\slashfrac{1}{500}$, the match should not be considered worthless evidence (more on this later in §2.1).
+This analysis portrays the prosecutor’s case as weaker than it need be. If the investigators narrowed down the set of suspects to, say, 100 people—a potential piece of information the defense ignored—the match would make the defendant 16% likely to be the source. This fact can be verified using Bayes’ theorem (left as an exercise for the reader). Even assuming, as the defense claims, that the pool of suspects comprises as many as 10,000 people, the prior probability that the defendant is the source would be $1/10,000$, and since the defendant matches the traces, this probability should rise to (approximately) $1/500$. Given the upward shift in the probability from $1/10,000$ to $1/500$, the match should not be considered worthless evidence (more on this later in §2.1).
 
 ### 1.3 Odds version of Bayes’ theorem
 
-The version of Bayes’ theorem considered so far is informationally demanding since the law of total probability—which spells out $\Pr(E)$, the denominator in the Bayes factor $\slashfrac{\Pr(E \pmid H)}{\Pr(E)}$—requires one to consider $H$ and the catch-all alternative hypothesis $\neg H$, comprising all possible alternatives to $H$. A simpler version of Bayes’ theorem is the so-called odds formulation:
+The version of Bayes’ theorem considered so far is informationally demanding since the law of total probability—which spells out $\textsf{Pr}(E)$, the denominator in the Bayes factor $\textsf{Pr}(E \mid H)/\textsf{Pr}(E)$—requires one to consider $H$ and the catch-all alternative hypothesis $\neg H$, comprising all possible alternatives to $H$. A simpler version of Bayes’ theorem is the so-called odds formulation:
 
-$$ \frac{\Pr(H \pmid E)} {\Pr(H' \pmid E)} = \frac{\Pr(E \pmid H)}{\Pr(E \pmid H')} \times \frac{\Pr(H)} {\Pr(H')},$$
+$$ \frac{\textsf{Pr}(H \mid E)} {\textsf{Pr}(H' \mid E)} = \frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid H')} \times \frac{\textsf{Pr}(H)} {\textsf{Pr}(H')},$$
 
 or in words:
 
@@ -132,71 +132,71 @@ $$\textit{posterior odds} = \textit{likelihood ratio} \times \textit{prior odds}
 
 The ratio
 
-$$\frac{\Pr(H)}{\Pr(H')}$$
+$$\frac{\textsf{Pr}(H)}{\textsf{Pr}(H')}$$
 
 represents the *prior odds*, where $H$ and $H'$ are two competing hypotheses, not necessarily one the complement of the other. The *likelihood ratio*
 
-$$\frac{\Pr(E \pmid H)}{\Pr(E \pmid H')}$$
+$$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid H')}$$
 
 compares the probability of the same item of evidence $E$ given the two hypotheses. The *posterior odds*
 
-$$\frac{\Pr(H \pmid E)}{\Pr(H' \pmid E)}$$
+$$\frac{\textsf{Pr}(H \mid E)}{\textsf{Pr}(H' \mid E)}$$
 
-compares the probabilities of the hypotheses given the evidence. This ratio is different from the probability $\Pr(H \pmid E)$ of a specific hypothesis given the evidence.
+compares the probabilities of the hypotheses given the evidence. This ratio is different from the probability $\textsf{Pr}(H \mid E)$ of a specific hypothesis given the evidence.
 
 As an illustration, consider the Sally Clark case (previously discussed in §1.2). The two hypotheses to compare are that Sally Clark’s sons died of natural causes (natural) and that Clark killed them (kill). The evidence available is that the two sons died in similar circumstances one after the other (two deaths). By Bayes’ theorem (in the odds version),
 
-$$\frac{\Pr(\textsf{kill} \pmid \textsf{two deaths})}{\Pr(\textsf{natural} \pmid \textsf{two deaths})} = \frac{\Pr(\textsf{two deaths} \pmid \textsf{kill})}{\Pr(\textsf{two deaths} \pmid \textsf{natural})} \times \frac{\Pr(\textsf{kill})}{\Pr(\textsf{natural})}.$$
+$$\frac{\textsf{Pr}(\textsf{kill} \mid \textsf{two deaths})}{\textsf{Pr}(\textsf{natural} \mid \textsf{two deaths})} = \frac{\textsf{Pr}(\textsf{two deaths} \mid \textsf{kill})}{\textsf{Pr}(\textsf{two deaths} \mid \textsf{natural})} \times \frac{\textsf{Pr}(\textsf{kill})}{\textsf{Pr}(\textsf{natural})}.$$
 
 The likelihood ratio
 
-$$\frac{\Pr(\textsf{two deaths} \pmid \textsf{kill})}{\Pr(\textsf{two deaths} \pmid \textsf{natural})}$$
+$$\frac{\textsf{Pr}(\textsf{two deaths} \mid \textsf{kill})}{\textsf{Pr}(\textsf{two deaths} \mid \textsf{natural})}$$
 
 compares the likelihood of the evidence (two deaths) under each hypothesis (kill v. natural). Since under either hypothesis both babies would have died—by natural causes or killing—the ratio should equal to one (Dawid 2002)[^dawid-2002]. What about the prior odds
 
-$$\frac{\Pr(\textsf{kill})}{\Pr(\textsf{natural})}?$$
+$$\frac{\textsf{Pr}(\textsf{kill})}{\textsf{Pr}(\textsf{natural})}?$$
 
-Recall the $\slashfrac{1}{(73\times 10^6)}$ figure given by the pediatrician Roy Meadow. This figure was intended to convey how unlikely it was that two babies would die of natural causes, one after the other. If it is so unlikely that both would die of natural causes—one might reason—it must be likely that they did not actually die of natural causes and quite likely that Clark killed them. But did she?
+Recall the $1/(73\times 10^6)$ figure given by the pediatrician Roy Meadow. This figure was intended to convey how unlikely it was that two babies would die of natural causes, one after the other. If it is so unlikely that both would die of natural causes—one might reason—it must be likely that they did not actually die of natural causes and quite likely that Clark killed them. But did she?
 
 The prior probability that they died of natural causes should be compared to the prior probability that a mother would kill them. To have a rough idea, suppose that in a mid-size country like the United Kingdom 1 million babies are born every year of whom 100 are murdered by their mothers. So the chance that a mother would kill one baby in a year is 1 in 10,000. What is the chance that the same mother kills *two* babies? Say we appeal to the (controversial) assumption of independence. On this assumption, the chance that a mother kills two babies equals 1 in 100 million. Assuming independence,
 
-$$\Pr(\textsf{natural})=\frac{1}{73\times10^6}$$
+$$\textsf{Pr}(\textsf{natural})=\frac{1}{73\times10^6}$$
 
 and
 
-$$\Pr(\textsf{kill})=\frac{1}{100\times 10^6}.$$
+$$\textsf{Pr}(\textsf{kill})=\frac{1}{100\times 10^6}.$$
 
 This means that the prior odds would equal .73. With a likelihood ratio of one, the posterior odds would also equal .73. On this analysis, that Clark killed her sons would be .73 times less likely than they died of natural causes, or in other words, the natural cause hypothesis is 1.37 times more likely than the hypothesis that Clark killed her sons.
 
 A limitation of this analysis should be kept in mind. The .73 ratio is a measure of the probability of one hypothesis compared to another. From this ratio alone, the posterior probability of the individual hypotheses cannot be deduced. Only if the competing hypotheses $H$ and $H'$ are exclusive and exhaustive, say one is the negation of the other, can the posterior probability be derived from the posterior odds
 
-$$PO=\frac{P(H \pmid E)}{ P(H' \pmid E)}$$
+$$PO=\frac{P(H \mid E)}{ P(H' \mid E)}$$
 
 via the equality
 
-$$\Pr(H\pmid E)= \frac{PO}{1+PO}.$$
+$$\textsf{Pr}(H\mid E)= \frac{PO}{1+PO}.$$
 
 But the hypotheses kill and natural are not exhaustive, since the two babies could have died in other ways. So the posterior odds
 
-$$\frac{\Pr(\textsf{kill} \pmid \textsf{two deaths})}{\Pr(\textsf{natural} \pmid \textsf{two deaths})}$$
+$$\frac{\textsf{Pr}(\textsf{kill} \mid \textsf{two deaths})}{\textsf{Pr}(\textsf{natural} \mid \textsf{two deaths})}$$
 
 cannot be translated into the posterior probabilities of individual hypotheses. (A more sophisticated probabilistic analysis is presented in §3.3.)
 
 ### 1.4 Where do the numbers come from?
 
-In the examples considered so far, probabilities were assigned on the basis of empirical frequencies and expert opinions. For example, an expert testimony that only 5% of people possess a particular blood type was used to set $\Pr(\match \pmid \neg \source)=.05$. Probabilities were also assigned on the basis of common sense, for example, $\Pr(\match \pmid \source)$ was set to 1 assuming that if someone is the source of the crime traces, the person must match the crime traces (setting aside the possibility of framing, fabrication of the traces or false negatives in the test results). But probabilities need not always be assigned exact values. Agreeing on an exact value can in fact be extremely difficult, especially for prior probabilities. This is a challenge for legal probabilism (see later in §7.3). One way to circumvent this challenge is to avoid setting exact values and adopt plausible intervals. This method is based on *sensitivity analysis*, an assessment of how prior probabilities affect other probabilities.
+In the examples considered so far, probabilities were assigned on the basis of empirical frequencies and expert opinions. For example, an expert testimony that only 5% of people possess a particular blood type was used to set $\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})=.05$. Probabilities were also assigned on the basis of common sense, for example, $\textsf{Pr}(\textsf{m} \mid \textsf{s})$ was set to 1 assuming that if someone is the source of the crime traces, the person must match the crime traces (setting aside the possibility of framing, fabrication of the traces or false negatives in the test results). But probabilities need not always be assigned exact values. Agreeing on an exact value can in fact be extremely difficult, especially for prior probabilities. This is a challenge for legal probabilism (see later in §7.3). One way to circumvent this challenge is to avoid setting exact values and adopt plausible intervals. This method is based on *sensitivity analysis*, an assessment of how prior probabilities affect other probabilities.
 
-Consider the paternity case State v. Boyd (331 N.W.2d 480, Minn. 1983). Expert witness Dr. Polesky testified that 1,121 unrelated men would have to be randomly selected from the general population before another man could be found with all the appropriate genes to have fathered the child in question. This formulation can be misleading since the expected number of matching DNA profiles need not be the same as the number of matching profiles actually found in a population (the error of thinking otherwise is called the expected value fallacy). On a more careful formulation, the probability that a random person would be a match is $\slashfrac{1}{1121}$, or in symbols,
+Consider the paternity case State v. Boyd (331 N.W.2d 480, Minn. 1983). Expert witness Dr. Polesky testified that 1,121 unrelated men would have to be randomly selected from the general population before another man could be found with all the appropriate genes to have fathered the child in question. This formulation can be misleading since the expected number of matching DNA profiles need not be the same as the number of matching profiles actually found in a population (the error of thinking otherwise is called the expected value fallacy). On a more careful formulation, the probability that a random person would be a match is $1/1121$, or in symbols,
 
-$$\Pr(\match\pmid \neg \textsf{father})=\frac{1}{1121}.$$
+$$\textsf{Pr}(\textsf{m}\mid \neg \textsf{father})=\frac{1}{1121}.$$
 
-As explained earlier in §1.2.3, this probability cannot be easily translated into the probability that a person whose genetic profile matches is the father, or in symbols, $\Pr(\textsf{father}\pmid \match)$. The latter should be calculated using Bayes’ theorem:
+As explained earlier in §1.2.3, this probability cannot be easily translated into the probability that a person whose genetic profile matches is the father, or in symbols, $\textsf{Pr}(\textsf{father}\mid \textsf{m})$. The latter should be calculated using Bayes’ theorem:
 
-$$\begin{align} \Pr(\textsf{father}\pmid \match) & = \frac{ \Pr(\match\pmid \textsf{father}) \times \Pr(\textsf{father}) } { \Pr(\match \pmid \textsf{father}) \times \Pr(\textsf{father}) + \Pr(\match \pmid \textsf{not-father}) \times \Pr(\textsf{not-father}) } \end{align}$$
+$$\begin{align} \textsf{Pr}(\textsf{father}\mid \textsf{m}) & = \frac{ \textsf{Pr}(\textsf{m}\mid \textsf{father}) \times \textsf{Pr}(\textsf{father}) } { \textsf{Pr}(\textsf{m} \mid \textsf{father}) \times \textsf{Pr}(\textsf{father}) + \textsf{Pr}(\textsf{m} \mid \textsf{not-father}) \times \textsf{Pr}(\textsf{not-father}) } \end{align}$$
 
-In actual practice, the formula to establish paternity is more complicated (Kaiser and Seber, 1983)[^kaiser-1983], but for the sake of illustration, we abstract away from this complexity. Suppose the prior probability that the defendant would be the father is as low as .01, or in symbols, $\Pr(\textsf{father})=.01$. Plugging in this prior probability into Bayes theorem, along with $\Pr(\textsf{m}\pmid \textsf{father})=1$ and $\Pr(\textsf{m}\pmid \textsf{not-father})=1/1,121$, gives a probability of paternity $\Pr(\textsf{father}\pmid \textsf{m})$ that is equal to about .92.
+In actual practice, the formula to establish paternity is more complicated (Kaiser and Seber, 1983)[^kaiser-1983], but for the sake of illustration, we abstract away from this complexity. Suppose the prior probability that the defendant would be the father is as low as .01, or in symbols, $\textsf{Pr}(\textsf{father})=.01$. Plugging in this prior probability into Bayes theorem, along with $\textsf{Pr}(\textsf{m}\mid \textsf{father})=1$ and $\textsf{Pr}(\textsf{m}\mid \textsf{not-father})=1/1,121$, gives a probability of paternity $\textsf{Pr}(\textsf{father}\mid \textsf{m})$ that is equal to about .92.
 
-But why take the prior probability $\Pr(\textsf{father})$ to be .01 and not something else? The idea in sensitivity analysis is to look at a range of plausible probability assignments and investigate the impact of such choices. In legal applications, the key question is whether assignments that are most favorable to the defendant would still return a strong evidentiary case against the defendant. In the case at hand, the expert testimony is so strong that for a wide spectrum of the prior probability $\Pr(\textsf{father})$, the posterior probability $\Pr(\textsf{father} \pmid \match)$ remains high, as the plot in figure 1 shows.
+But why take the prior probability $\textsf{Pr}(\textsf{father})$ to be .01 and not something else? The idea in sensitivity analysis is to look at a range of plausible probability assignments and investigate the impact of such choices. In legal applications, the key question is whether assignments that are most favorable to the defendant would still return a strong evidentiary case against the defendant. In the case at hand, the expert testimony is so strong that for a wide spectrum of the prior probability $\textsf{Pr}(\textsf{father})$, the posterior probability $\textsf{Pr}(\textsf{father} \mid \textsf{m})$ remains high, as the plot in figure 1 shows.
 
 ![graph titled Sensitivity analysis for a paternity case: x-axis is labeled P(father) and goes from 0 to 1; y-axis is labeled P(father|match) and goes from 0 to 1. The line goes sharply up from 0,0 to almost 0,1 then almost horizontal to 1,1](../assets/legal-probabilism/sensitivity.png)
 
@@ -208,53 +208,53 @@ The posterior surpasses .9 once the prior is above approximately .008. In a pate
 
 Difficulties in assessing probabilities go hand in hand with the choice of the hypotheses of interest. To some approximation, hypotheses can be divided into three levels: offence, activity, and source level hypotheses. At the offence level, the issue is whether the defendant is guilty, as in the statement “Smith is guilty of manslaughter”. At the activity level, hypotheses describe what happened and what those involved did or did not do. An example of activity level hypothesis is “Smith stabbed the victim”. Finally, source level hypotheses describe the source of the traces, such as “The victim left the stains at the scene”, without specifying how the traces got there. Overlooking differences in hypothesis level can lead to serious confusions.
 
-Consider a case in which a DNA match is the primary incriminating evidence. DNA evidence is one of the most widely used forms of quantitative evidence currently available, but it does not work much differently from blood evidence or other forms of trace evidence. In testifying about a DNA match, trial experts will often assess the probability that a random person, unrelated to the crime, would coincidentally match the crime stain profile (Foreman et al. 2003)[^foreman-2003]. This is called the Genotype Probability or Random Match Probability, which can be extremely low, in the order of 1 in 100 million or even lower (Donnelly 1995; Kaye and Sensabaugh 2011; Wasserman 2002)[^donnelly-1995][^kaye-2011][^wasserman-2002]. It is tempting to equate the random match probability to $\Pr(\match \pmid \textsf{innocence})$ and together with the prior $\Pr(\textsf{innocence})$ use Bayes’ theorem to calculate the posterior probability of innocence $\Pr(\textsf{innocence} \pmid \match)$. This would be a mistake. Applying Bayes’ theorem is of course recommended and helps to avoid the prosecutor’s fallacy, the conflation of $\Pr(\textsf{innocence} \pmid \match)$ and $\Pr(\match \pmid \textsf{innocence})$. The problem here lies elsewhere. Equating the random match probability with $\Pr(\match \pmid \textsf{innocence})$ overlooks the difference between offense, activity and source level hypotheses. A DNA match cannot speak directly to the question of guilt or innocence. Even if the suspect is the source of the genetic material at the scene, the match does not establish that the defendant did visit the scene and came into contact with the victim, and even if they did, it does not follow that they committed the crime they were accused of.
+Consider a case in which a DNA match is the primary incriminating evidence. DNA evidence is one of the most widely used forms of quantitative evidence currently available, but it does not work much differently from blood evidence or other forms of trace evidence. In testifying about a DNA match, trial experts will often assess the probability that a random person, unrelated to the crime, would coincidentally match the crime stain profile (Foreman et al. 2003)[^foreman-2003]. This is called the Genotype Probability or Random Match Probability, which can be extremely low, in the order of 1 in 100 million or even lower (Donnelly 1995; Kaye and Sensabaugh 2011; Wasserman 2002)[^donnelly-1995][^kaye-2011][^wasserman-2002]. It is tempting to equate the random match probability to $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$ and together with the prior $\textsf{Pr}(\textsf{innocence})$ use Bayes’ theorem to calculate the posterior probability of innocence $\textsf{Pr}(\textsf{innocence} \mid \textsf{m})$. This would be a mistake. Applying Bayes’ theorem is of course recommended and helps to avoid the prosecutor’s fallacy, the conflation of $\textsf{Pr}(\textsf{innocence} \mid \textsf{m})$ and $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$. The problem here lies elsewhere. Equating the random match probability with $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$ overlooks the difference between offense, activity and source level hypotheses. A DNA match cannot speak directly to the question of guilt or innocence. Even if the suspect is the source of the genetic material at the scene, the match does not establish that the defendant did visit the scene and came into contact with the victim, and even if they did, it does not follow that they committed the crime they were accused of.
 
 Few forms of evidence can speak directly to offense level hypotheses. Circumstantial evidence that is more amenable to a probabilistic quantification, such as DNA matches and other trace evidence, does not. Eyewitness testimony may speak more directly to offense level hypotheses, but it is also less easily amenable to a probabilistic quantification (see however Friedman 1987, recent results by Wixted and Wells 2017, and a survey of related issues by Urbaniak et al. 2020)[^friedman-1987][^urbaniak-2020][^urbaniak-2020-2][^wixted-2017]. This makes it difficult to assign probabilities to offense level hypotheses. Moving beyond source level hypotheses requires a close collaboration between scientists, investigators and attorneys (see Cook et al. 1998 for a discussion)[^cook-1998].
 
 ## 2. The Strength of Evidence
 
-The posterior probability of a hypothesis given the evidence should not be confused with the strength (or probative value, weight) of the evidence in favor of the hypothesis. The strength of an item of evidence reflects its impact on the probability of the hypothesis. Suppose the prior probability of $H$ is extremely low, say $\Pr(H)=.001$, but taking evidence $E$ into account brings this probability up to 35%, that is, $\Pr(H \pmid E)=.35$. This is a dramatic upward shift. Even though the posterior probability of $H$ given $E$ is not high, $E$ strongly favors $H$. This section examines how probability theory helps to assess the strength of evidence.
+The posterior probability of a hypothesis given the evidence should not be confused with the strength (or probative value, weight) of the evidence in favor of the hypothesis. The strength of an item of evidence reflects its impact on the probability of the hypothesis. Suppose the prior probability of $H$ is extremely low, say $\textsf{Pr}(H)=.001$, but taking evidence $E$ into account brings this probability up to 35%, that is, $\textsf{Pr}(H \mid E)=.35$. This is a dramatic upward shift. Even though the posterior probability of $H$ given $E$ is not high, $E$ strongly favors $H$. This section examines how probability theory helps to assess the strength of evidence.
 
 ### 2.1 Bayes factor v. likelihood ratio
 
 The notion of strength of evidence—as distinct from prior and posterior probability—can be captured formally in a number of different ways (for a comprehensive discussion, see the entry on [confirmation theory](../c/confirmation.md)). One measure of the strength of evidence is the Bayes factor
 
-$$\frac{\Pr(E \pmid H)}{\Pr(E)}$$
+$$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E)}$$
 
 (already discussed in §1.2.3). This is an intuitively plausible measure of evidential strength. Note that by Bayes’ theorem
 
-$$ \Pr(H \pmid E) = \textit{BayesFactor}(H, E) \times \Pr(H),$$
+$$ \textsf{Pr}(H \mid E) = \textit{BayesFactor}(H, E) \times \textsf{Pr}(H),$$
 
-and thus the Bayes factor is greater than one if and only if the posterior probability $\Pr(H \pmid E)$ is higher than the prior probability $\Pr(H)$. The greater the Bayes factor (for values above one), the greater the upward shift from prior to posterior probability, the more strongly $E$ positively supports $H$. Conversely, the smaller the Bayes factor (for values below one), the greater the downward shift from prior to posterior probability, the more strongly $E$ negatively supports $H$. If $\Pr(H)=\Pr(H\pmid E)$ the evidence has no impact, upwards or downwards, on the prior probability of $H$.
+and thus the Bayes factor is greater than one if and only if the posterior probability $\textsf{Pr}(H \mid E)$ is higher than the prior probability $\textsf{Pr}(H)$. The greater the Bayes factor (for values above one), the greater the upward shift from prior to posterior probability, the more strongly $E$ positively supports $H$. Conversely, the smaller the Bayes factor (for values below one), the greater the downward shift from prior to posterior probability, the more strongly $E$ negatively supports $H$. If $\textsf{Pr}(H)=\textsf{Pr}(H\mid E)$ the evidence has no impact, upwards or downwards, on the prior probability of $H$.
 
 The Bayes factor is an absolute measure of evidence $E$’s support toward $H$ since it compares the probability of $E$ under hypothesis $H$ against the probability of $E$ in general. The denominator is calculated following the law of total probability:
 
-$$\Pr(E)= \Pr(E \pmid H) \Pr(H)+\Pr(E \pmid \neg H) \Pr(\neg H).$$
+$$\textsf{Pr}(E)= \textsf{Pr}(E \mid H) \textsf{Pr}(H)+\textsf{Pr}(E \mid \neg H) \textsf{Pr}(\neg H).$$
 
 The catch-all alternative hypothesis $\neg H$ can be replaced by a more fine-grained set of alternatives, say $H_1, H_2, \dots H_k$, provided $H$ and its alternatives cover the entire space of possibilities. The law of total probability would then read:
 
-$$\Pr(E) = \Pr(E\pmid H)\Pr(H) +\sum_{i=1}^k \Pr(E\pmid H_i)\Pr(H_i).$$
+$$\textsf{Pr}(E) = \textsf{Pr}(E\mid H)\textsf{Pr}(H) +\sum_{i=1}^k \textsf{Pr}(E\mid H_i)\textsf{Pr}(H_i).$$
 
 Instead of Bayes factor, the strength of evidence can be assessed by means of the likelihood ratio, a comparative measure of whether evidence $E$ supports a hypothesis $H$ more than a competing hypothesis $H'$, in symbols,
 
-$$\frac{\Pr(E \pmid H)}{\Pr(E \pmid H')}.$$
+$$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid H')}.$$
 
 An expert, for instance, may testify that the blood-staining on the jacket of the defendant is ten times more likely to be seen if the wearer of the jacket hit the victim (hypothesis $H$) rather than if he did not (hypothesis $H'$) (Aitken, Roberts, & Jackson 2010, 38)[^aitken-2010]. If the evidence supports $H$ more than $H'$, the ratio would be above one, and if the evidence supports $H'$ more than $H$, the ratio would be below one. The greater the likelihood ratio (for values above one), the stronger the evidence in favor of $H$ as contrasted with $H'$. The smaller the likelihood ratio (for values below one), the stronger the evidence in favor of the competing hypothesis $H'$ as contrasted with $H$.
 
 The relationship between likelihood ratio
 
-$$\frac{\Pr(E \pmid H)}{\Pr(E \pmid H')}$$
+$$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid H')}$$
 
 and posterior odds
 
-$$\frac{\Pr(H \pmid E)}{\Pr(H' \pmid E)}$$
+$$\frac{\textsf{Pr}(H \mid E)}{\textsf{Pr}(H' \mid E)}$$
 
 is apparent in the odds version of Bayes’ theorem (see earlier in §1.3). If the likelihood ratio is greater (lower) than one, the posterior odds will be greater (lower) than the prior odds of $H$. The likelihood ratio, then, is a measure of the upward or downward impact of the evidence on the odds of two hypotheses $H$ and $H'$.
 
-A competitor of the likelihood ratio as a measure of evidentiary strength is an even simpler notion, the probability $\Pr(E \pmid H)$. It is tempting to think that, whenever $\Pr(E \pmid H)$ is low, $E$ should be strong evidence against $H$. Consider an example by Triggs and Buckleton (2014). In a child abuse case, the prosecutor offers evidence that a couple’s child rocks (a movement pattern) and that only 3% of non-abused children rock, $\Pr(\textsf{child rocks} \pmid \textsf{no abuse})=.03$. If it is unlikely that a non-abused child would rock, the fact that this child rocks might seem strong evidence of abuse. But this reading of the 3% figure is mistaken. It could well be that 3% of abused children rock, $\Pr(\textsf{child rocks} \pmid \textsf{abuse})=.03$. If rocking is unlikely under either hypothesis—which means the likelihood ratio
+A competitor of the likelihood ratio as a measure of evidentiary strength is an even simpler notion, the probability $\textsf{Pr}(E \mid H)$. It is tempting to think that, whenever $\textsf{Pr}(E \mid H)$ is low, $E$ should be strong evidence against $H$. Consider an example by Triggs and Buckleton (2014). In a child abuse case, the prosecutor offers evidence that a couple’s child rocks (a movement pattern) and that only 3% of non-abused children rock, $\textsf{Pr}(\textsf{child rocks} \mid \textsf{no abuse})=.03$. If it is unlikely that a non-abused child would rock, the fact that this child rocks might seem strong evidence of abuse. But this reading of the 3% figure is mistaken. It could well be that 3% of abused children rock, $\textsf{Pr}(\textsf{child rocks} \mid \textsf{abuse})=.03$. If rocking is unlikely under either hypothesis—which means the likelihood ratio
 
-$$\frac{\Pr(\textsf{child rocks} \pmid \textsf{abuse})}{\Pr(\textsf{child rocks} \pmid \textsf{no abuse})}$$
+$$\frac{\textsf{Pr}(\textsf{child rocks} \mid \textsf{abuse})}{\textsf{Pr}(\textsf{child rocks} \mid \textsf{no abuse})}$$
 
 equals one—rocking cannot count as evidence of abuse. In order to avoid exaggerations of the evidence, it is best to assess it by means of the likelihood ratio rather the probability of the evidence given a hypothesis (ENFSI 2015; Royall 1997)[^european-2015][^royall-1997].
 
@@ -264,11 +264,11 @@ To better understand likelihood ratios, it is instructive to look at DNA evidenc
 
 #### 2.2.1 Random match v. database match
 
-Suppose an expert testifies that the crime traces genetically match the defendant and that the random match probability is extremely low, say 1 in 100 million. The random match probability—often interpreted as the probability that someone who is not the source would coincidentally match, $\Pr(\match \pmid \neg \source)$—is a common measure of the strength of a DNA match. The lower this probability, the more strongly incriminating the match. Strictly speaking, a match is strong evidence that the defendant is the source only if the likelihood ratio
+Suppose an expert testifies that the crime traces genetically match the defendant and that the random match probability is extremely low, say 1 in 100 million. The random match probability—often interpreted as the probability that someone who is not the source would coincidentally match, $\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})$—is a common measure of the strength of a DNA match. The lower this probability, the more strongly incriminating the match. Strictly speaking, a match is strong evidence that the defendant is the source only if the likelihood ratio
 
-$$\frac{\Pr(\textsf{DNA match} \pmid \source)}{\Pr(\textsf{DNA match} \pmid \neg \source)}$$
+$$\frac{\textsf{Pr}(\textsf{DNA match} \mid \textsf{s})}{\textsf{Pr}(\textsf{DNA match} \mid \neg \textsf{s})}$$
 
-is significantly greater than one. In practice, however, when the random match probability is low—that is, $\Pr(\match \pmid \neg \source)$ is low—the likelihood ratio should be significantly above one because the probability that the individual who is the source would match, $\Pr(\match \pmid \source)$, should be high so long as the test has a low false negative rate. For practical purposes, then, a low random match probability does count as strong incriminating evidence.
+is significantly greater than one. In practice, however, when the random match probability is low—that is, $\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})$ is low—the likelihood ratio should be significantly above one because the probability that the individual who is the source would match, $\textsf{Pr}(\textsf{m} \mid \textsf{s})$, should be high so long as the test has a low false negative rate. For practical purposes, then, a low random match probability does count as strong incriminating evidence.
 
 When it comes to cold-hit matches, however, further complications arise. The Puckett case can serve as an illustration. In 2008, John Puckett was identified through a database search of 338,000 profiles. He was the only individual in the database who matched the traces collected from Diana Sylvester, a victim of rape in 1972. The expert witness testified that Puckett’s genetic profile should occur randomly among Caucasian men with a frequency of 1 in 1.1 million. This would seem strong evidence against Puckett’s innocence. But the DNA expert for the defense, Bicka Barlow, pointed out that besides the cold-hit match the evidence against Puckett was slim. Barlow argued that the correct assessment of the cold-hit match required to multiply 1/1.1 million by the size of the database. Call the result of this multiplication the *database match probability*. Multiplying 1/1.1 million by 338,000 yields a database match probability of roughly 1/3, an unimpressive figure. If someone in the database could match with a probability of 1/3, the cold-hit match should not count as strong evidence against Puckett. This was Barlow’s argument.
 
@@ -282,25 +282,25 @@ Another analogy is sometimes used to argue that the evidentiary value of a cold-
 
 A more principled way to assess cold-hit matches is based on the likelihood ratio. The proposal draws from the literature on the so-called *island problem*, studied by Eggleston (1978)[^eggleston-1978], Dawid (1994)[^dawid-1994], and Dawid and Mortera (1996). Let the prosecutor’s hypothesis $H_p$ be “The suspect is the source of the crime traces” and the defense hypothesis $H_d$ be “The suspect is not the source of the crime traces”. Let $M$ be the DNA match between the crime stain and the suspect (included in the database) and $D$ the information that no one among the profiles in the database, except for the suspect, matches the crime stain. The likelihood ratio associated with $M$ and $D$ should be (Balding and Donnelly 1996; Taroni et al. 2014)[^balding-1996][^taroni-2014]:
 
-$$V = \frac{\Pr(M,D\pmid H_p)}{\Pr(M,D\pmid H_d)}.$$
+$$V = \frac{\textsf{Pr}(M,D\mid H_p)}{\textsf{Pr}(M,D\mid H_d)}.$$
 
-Since $\Pr(A\wedge B)=\Pr(A\pmid B)\times \Pr(B)$, for any statement $A$ and $B$, this ratio can be written as
+Since $\textsf{Pr}(A\wedge B)=\textsf{Pr}(A\mid B)\times \textsf{Pr}(B)$, for any statement $A$ and $B$, this ratio can be written as
 
-$$ V = \frac{\Pr(M\pmid H_p,D)}{\Pr(M\pmid H_d,D)} \times \frac{\Pr(D\pmid H_p)}{\Pr(D\pmid H_d)}.$$
+$$ V = \frac{\textsf{Pr}(M\mid H_p,D)}{\textsf{Pr}(M\mid H_d,D)} \times \frac{\textsf{Pr}(D\mid H_p)}{\textsf{Pr}(D\mid H_d)}.$$
 
 The first ratio
 
-$$\frac{\Pr(M\pmid H_p,D)}{\Pr(M\pmid H_d,D)}$$
+$$\frac{\textsf{Pr}(M\mid H_p,D)}{\textsf{Pr}(M\mid H_d,D)}$$
 
-is roughly $\slashfrac{1}{\gamma}$, where *γ* is the random match probability. The second ratio
+is roughly $1/\gamma$, where *γ* is the random match probability. The second ratio
 
-$$\frac{\Pr(D\pmid H_p)}{\Pr(D\pmid H_d)}$$
+$$\frac{\textsf{Pr}(D\mid H_p)}{\textsf{Pr}(D\mid H_d)}$$
 
 is the *database search ratio*, defined as follows (for details, see Balding and Donnelly 1996; Taroni et al. 2014)[^balding-1996][^taroni-2014]:
 
-$$ \frac{\Pr(D\pmid H_p)}{\Pr(D\pmid H_d)} = \frac{1}{1-\varphi},$$
+$$ \frac{\textsf{Pr}(D\mid H_p)}{\textsf{Pr}(D\mid H_d)} = \frac{1}{1-\varphi},$$
 
-where $\Pr(S \pmid H_d)=\varphi$ and $S$ stands for the proposition that someone in the database is the source of the crime traces. Donnelly and Friedman (1999) derived a similar formula for this ratio. As the database gets larger, *φ* increases and the database search ratio increases. This ratio equals one only if no one in the database could be the source.
+where $\textsf{Pr}(S \mid H_d)=\varphi$ and $S$ stands for the proposition that someone in the database is the source of the crime traces. Donnelly and Friedman (1999) derived a similar formula for this ratio. As the database gets larger, *φ* increases and the database search ratio increases. This ratio equals one only if no one in the database could be the source.
 
 Since the likelihood ratio $V$ of the cold-hit match results by multiplying the likelihood ratio of the DNA match and the database search ratio, $V$ will always be greater than the mere likelihood ratio of the match (except for the unrealistic case in which $\varphi=0$) . Thus, a cold-hit DNA match should count as stronger evidence than a DNA match of a previously identified suspect. Dawid and Mortera (1996) study different database search strategies and consider the possibility that information about the match is itself uncertain, but the general point remains. Under reasonable assumptions, ignoring the database search would give a conservative assessment of the evidentiary strength of the cold-hit match.
 
@@ -314,13 +314,13 @@ The likelihood ratio is helpful for assessing the strength of the evidence, as t
 
 Consider again a stylized DNA evidence case. Suppose the prosecutor puts forward the hypothesis that the suspect left the traces found at the crime scene. This hypothesis is well supported by laboratory analyses showing that the defendant genetically matches the traces. The defense, however, responds by putting forward the following *ad hoc* hypothesis: “The crime stain was left by some unknown person who happened to have the same genotype as the suspect”. Since the probability of the DNA match given either hypothesis is 1, the likelihood ratio equals 1 (Evett, Jackson, and Lambert 2000)[^evett-2000]. The problem generalizes. For any item of evidence and any given prosecutor’s hypothesis $H$, there is an *ad hoc* competing hypothesis $H^*$ such that
 
-$$\frac{\Pr(E \pmid H)}{\Pr(E \pmid H^*)}=1.$$
+$$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid H^*)}=1.$$
 
 Hypothesis $H^*$ is a just-so hypothesis, one that is selected only because it explains the evidence just as well as hypothesis $H$ does (Mayo 2018: 30–55)[^mayo-2018]. If no further constraints are placed on the choice of the competing hypotheses—it would seem—no evidence could ever incriminate a defendant.
 
 Judges and jurors will often recognize *ad hoc* hypotheses for what they are—artificial theories that should not be taken seriously. Perhaps, the common sense of the participants in a trial will suffice to constrain the choice of hypotheses in the right way. But real cases are complex, and it is not always obvious whether a choice of competing hypotheses, which are not obviously *ad hoc*, is legitimate or not.
 
-A notable example is R. v. George (2007 EWCA Crim 2722). Barry George was accused of murdering British journalist and TV celebrity Jill Dando. A single particle of firearm residue was found one year later in George’s coat pocket and it matched the residue from the crime scene. This was the key incriminating evidence against him. George was convicted, and his first appeal was unsuccessful. After the first appeal, Ian Evett from the Forensic Science Service worried that the evidence had not been properly assessed at trial. The jurors were presented with the conditional probability of finding the firearm residue in George’s coat given the defense hypothesis that George *did not* fire the gun. This probability was estimated to be quite low. But the jurors were not presented with the conditional probability of finding the same evidence given the prosecutor’s hypothesis that George *did* fire the gun that shot Dando. An expert witness, Mr. Keeley, was asked to provide both conditional probabilities and estimated them to be $\slashfrac{1}{100}$, which indicated that the firearm residue had no probative value. George appealed again in 2007, and relying on Keely’s estimates, won the appeal.
+A notable example is R. v. George (2007 EWCA Crim 2722). Barry George was accused of murdering British journalist and TV celebrity Jill Dando. A single particle of firearm residue was found one year later in George’s coat pocket and it matched the residue from the crime scene. This was the key incriminating evidence against him. George was convicted, and his first appeal was unsuccessful. After the first appeal, Ian Evett from the Forensic Science Service worried that the evidence had not been properly assessed at trial. The jurors were presented with the conditional probability of finding the firearm residue in George’s coat given the defense hypothesis that George *did not* fire the gun. This probability was estimated to be quite low. But the jurors were not presented with the conditional probability of finding the same evidence given the prosecutor’s hypothesis that George *did* fire the gun that shot Dando. An expert witness, Mr. Keeley, was asked to provide both conditional probabilities and estimated them to be $1/100$, which indicated that the firearm residue had no probative value. George appealed again in 2007, and relying on Keely’s estimates, won the appeal.
 
 A study of the trial transcript shows that Keeley’s choice of hypotheses lacked coherence and the likelihood ratio based on them was therefore meaningless. On one occasion, Keeley compared the hypothesis that the particle found in George’s pocket came from a gun fired by George himself, and the alternative hypothesis that the particle came from another source. On another occasion, Keeley took the prosecutor’s hypothesis to be “The particle found in George’s pocket came from the gun that killed Dando.” But the conditional probability of the evidence given this hypothesis should not be low. It should actually be one. The most charitable reading of the trial transcript suggests that the expert had in mind the hypotheses “George was the man who shot Dando” and “The integrity of George’s coat was corrupted”. But Keeley gave no justification for why these hypotheses should be compared in the likelihood ratio (see Fenton et al. 2014 for details)[^fenton-2014].
 
@@ -336,11 +336,11 @@ There are other good reasons why the hypotheses in the likelihood ratio should b
 
 The evidence positively supports each hypothesis, yet it is conceivable that the likelihood ratio should equal one in this context. Further, consider two competing hypotheses that are not exhaustive. Suppose Fred and Bill attempted to rob a man. The victim resisted, was struck on the head and died. Say $H_p$ stand for “Fred struck the fatal blow” and $H_d$ stand for “Bill struck the fatal blow”. The hypotheses are not exhaustive because a third hypothesis is “The man did not die from the blow”. Suppose $E$ is the information that the victim had a heart attack six months earlier. The likelihood ratio
 
-$$\frac{\Pr(E \pmid H_p)}{\Pr(E \pmid H_d)}$$
+$$\frac{\textsf{Pr}(E \mid H_p)}{\textsf{Pr}(E \mid H_d)}$$
 
 equals one since
 
-$$\Pr(E\pmid H_p)=\Pr(E\pmid H_d).$$
+$$\textsf{Pr}(E\mid H_p)=\textsf{Pr}(E\mid H_d).$$
 
 Yet $E$ reduces the probability of both $H_p$ and $H_d$. So, in this case, the evidence negatively supports each hypothesis, contrary to what the likelihood ratio suggests.
 
@@ -352,7 +352,7 @@ Exclusive and exhaustive hypotheses guard against arbitrary comparisons and ensu
 
 A case study that further illustrates the limitations of the likelihood ratio as a measure of evidentiary strength is the two-stain problem, originally formulated by Evett (1987)[^evett-1987].
 
-In Evett’s original formulation, two stains from two different sources are left at the crime scene, and the suspect’s blood matches one of them. Let the first hypothesis be that the suspect was one of the two men who committed the crime and the second hypothesis the negation of the first. Evett (1987)[^evett-1987] shows (see his paper for details) that the likelihood ratio of the match relative to these two hypotheses is $\slashfrac{1}{2q_1}$ where $q_1$ is the estimated frequency of the characteristics of the first stain. Surprisingly, the likelihood ratio does not depend on the frequency associated with the second stain.
+In Evett’s original formulation, two stains from two different sources are left at the crime scene, and the suspect’s blood matches one of them. Let the first hypothesis be that the suspect was one of the two men who committed the crime and the second hypothesis the negation of the first. Evett (1987)[^evett-1987] shows (see his paper for details) that the likelihood ratio of the match relative to these two hypotheses is $1/2q_1$ where $q_1$ is the estimated frequency of the characteristics of the first stain. Surprisingly, the likelihood ratio does not depend on the frequency associated with the second stain.
 
 Consider now a more complex two-stain scenario. Suppose a crime was committed by two people, who left two stains at the crime scene: one on a pillow and another on a sheet. John Smith, who was arrested for a different reason, genetically matches the DNA on the pillow, but not the one on the sheet. Meester and Sjerps (2004) argue that there are three plausible pairs of hypotheses associated with numerically different likelihood ratios (see their paper for details). The three options are listed in table 2, where $R$ is the random match probability of Smith’s genetic profile and *δ* the prior probability that Smith was one of the crime scene donors.
 
@@ -364,7 +364,7 @@ Consider now a more complex two-stain scenario. Suppose a crime was committed by
 | Smith was the pillow stain donor. | Smith was not one of the crime scene donors. | $R$ |
 | Smith was the pillow stain donor. | Smith was not the pillow stain donor. | $\frac{R(2-\delta)}{2(1-\delta)}$ |
 
-Even though the likelihood ratios are numerically different, their posterior probabilities given the evidence are the same. Note that the prior odds of the three $H_p$’s in the table should be written in terms of *δ*. Following (Meester and Sjerps 2004)[^meester-2004], the prior odds of the first hypothesis in the table are $\slashfrac{\delta}{(1-\delta)}$. The prior odds of the second hypothesis are $\slashfrac{(\delta/2)}{(1-\delta)}$. The prior odds of the third hypothesis are $\slashfrac{(\delta/2)}{(1-(\delta/2))}$. In each case, the posterior odds—the result of multiplying the prior odds by the likelihood ratio—are the same: $R\times \slashfrac{\delta}{(2(1-\delta))}$. So despite differences in the likelihood ratio, the posterior odds of the different hypotheses are the same so long as the priors are appropriately related.
+Even though the likelihood ratios are numerically different, their posterior probabilities given the evidence are the same. Note that the prior odds of the three $H_p$’s in the table should be written in terms of *δ*. Following (Meester and Sjerps 2004)[^meester-2004], the prior odds of the first hypothesis in the table are $\delta/(1-\delta)$. The prior odds of the second hypothesis are $(\delta/2)/(1-\delta)$. The prior odds of the third hypothesis are $(\delta/2)/(1-(\delta/2))$. In each case, the posterior odds—the result of multiplying the prior odds by the likelihood ratio—are the same: $R\times \delta/(2(1-\delta))$. So despite differences in the likelihood ratio, the posterior odds of the different hypotheses are the same so long as the priors are appropriately related.
 
 Meester and Sjerps (2004) recommend that each likelihood ratio should be accompanied by a tabular account of how a choice of prior odds (or prior probabilities) will impact the posterior odds, for a sensible range of priors (for a general discussion of this strategy, called “sensitivity analysis”, see earlier discussion in §1.4). In this way, the impact of the likelihood ratio is made clear, no matter the hypotheses chosen. This strategy concedes that likelihood ratios are insufficiently informative, and that they should be combined with other information, such as a range of priors, to allow for an adequate assessment of the evidence.
 
@@ -372,7 +372,7 @@ Meester and Sjerps (2004) recommend that each likelihood ratio should be accompa
 
 So far we examined how probability theory can help to assess single items of evidence such as a DNA match. But things are often more complicated. In legal cases, different lines of evidence may converge, such as two witnesses who testify that the defendant was seen at the crime scene, or they may diverge, such as a witness who asserts the defendant was seen at the crime scene while DNA testing shows no genetic match between the defendant and the scene. Another source of complexity is that the hypotheses put forward by the parties in a trial are often complex structures of statements. How can different statements, and their supporting evidence, be combined and the overall prosecutor’s case (or the defense’s case) be evaluated?
 
-The probability of a hypothesis given multiple pieces of evidence can, in principle, be assessed by sequential applications of Bayes’ theorem. Consider, for example, a case in which the defendant faces two pieces of incriminating evidence: a DNA match and hair evidence found at the scene matching the defendant’s hair color. Assume—as is often done—that someone’s hair color is independent of someone’s genetic profile. Say the likelihood ratio of hair evidence is 40 and the likelihood ratio of the DNA match is 200, that is, it is 40 times more likely (and 200 times more likely) to find the evidence given the guilt hypothesis than the innocence hypothesis. If the prior odds of guilt to innocence are $\slashfrac{1}{1000}$, the posterior odds would be $\slashfrac{1}{1000}\times 40\times 200=8$.
+The probability of a hypothesis given multiple pieces of evidence can, in principle, be assessed by sequential applications of Bayes’ theorem. Consider, for example, a case in which the defendant faces two pieces of incriminating evidence: a DNA match and hair evidence found at the scene matching the defendant’s hair color. Assume—as is often done—that someone’s hair color is independent of someone’s genetic profile. Say the likelihood ratio of hair evidence is 40 and the likelihood ratio of the DNA match is 200, that is, it is 40 times more likely (and 200 times more likely) to find the evidence given the guilt hypothesis than the innocence hypothesis. If the prior odds of guilt to innocence are $1/1000$, the posterior odds would be $1/1000\times 40\times 200=8$.
 
 These calculations are straightforward, but in more realistic cases, there will be complications. The parties at trial will often put forward several piecemeal claims that need to be combined together to form a theory of what happened. For example, the prosecutor may present eyewitness testimony to argue that the defendant ran away from the crime scene, along with documentary evidence as proof of a motive. The different piecemeal claims, each supported by distinct pieces of evidence, must be combined to form structured hypotheses about what happened. Since different claims and different pieces of evidence may depend on one another, direct calculations would soon become unmanageable. Fortunately, a tool exists to make the task easier: Bayesian networks. This section identifies guidelines for deploying Bayesian networks in the presentation, aggregation and evaluation of complex bodies of evidence and hypotheses.
 
@@ -394,11 +394,11 @@ The .01 figure for $H=\text{murderer}$ rests on the assumption that, absent any 
 
 <table> <caption>Table 4</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$W=\text{seen}$</th> <td>.7</td> <td>.4</td> </tr> <tr> <th scope="row" style="text-align:right">$W=\text{not.seen}$</th> <td>.3</td> <td>.6</td> </tr> </tbody> </table>
 
-<table> <caption>Table 5</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\BT=\text{match}$</th> <td>1</td> <td>.063</td> </tr> <tr> <th scope="row" style="text-align:right">$\BT=\text{no.match}$</th> <td>0</td> <td>.937</td> </tr> </tbody> </table>
+<table> <caption>Table 5</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\textit{BT}=\text{match}$</th> <td>1</td> <td>.063</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{no.match}$</th> <td>0</td> <td>.937</td> </tr> </tbody> </table>
 
 According to the tables above, even if the defendant is not the culprit, the eyewitness testimony would still incriminate him with probability of .4, while the blood evidence with probability equal to only .063. The blood type frequency estimate is realistic (Lucy 2013: 141)[^lucy-2013], and so are the conditional probabilities for the eyewitness identification. As expected, eyewitness testimony is assumed to be less trustworthy than blood match evidence (but for complications about assessing eyewitness testimony, see Wixted and Wells 2017; Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2][^wixted-2017].
 
-The three probability tables above are all that is needed to define the probability distribution. The tables do not specify probabilistic dependencies between nodes that are not in a relation of child/parent, such as *BT* and $W$. Since there is no arrow between them, nodes *BT* and $W$ are assumed to be independent conditional on $H$, that is, $\Pr(W \pmid H)=\Pr(W \pmid H \wedge \BT)$. This fact represents, as part of the structure of the network, the independence between eyewitness testimony and blood evidence. A generalization of this fact is the so-called Markov condition (see the textbook by Neapolitan [2004] and the supplement on Bayesian networks of the entry on [artificial intelligence](../a/artificial-intelligence.md).)
+The three probability tables above are all that is needed to define the probability distribution. The tables do not specify probabilistic dependencies between nodes that are not in a relation of child/parent, such as *BT* and $W$. Since there is no arrow between them, nodes *BT* and $W$ are assumed to be independent conditional on $H$, that is, $\textsf{Pr}(W \mid H)=\textsf{Pr}(W \mid H \wedge \textit{BT})$. This fact represents, as part of the structure of the network, the independence between eyewitness testimony and blood evidence. A generalization of this fact is the so-called Markov condition (see the textbook by Neapolitan [2004] and the supplement on Bayesian networks of the entry on [artificial intelligence](../a/artificial-intelligence.md).)
 
 While the Bayesian network above—comprising a directed acyclic graph along with probability tables—is simple, a correct intuitive assessment of the probability of the hypothesis given the evidence is already challenging. Try to guess the probability that the defendant committed the murder ($H=\text{murderer}$) given the following states of the evidence:
 
@@ -408,9 +408,9 @@ While the Bayesian network above—comprising a directed acyclic graph along wit
 
 Already at this level of complexity, calculations by hand become cumbersome. In contrast, software for Bayesian networks (see, for example, the $\textsf{R}$ package $\textsf{bnlearn}$ developed by Marco Scutari and described in Scutari and Denis 2015)[^scutari-2015] will easily give the following results:
 
-<table> <caption>Table 6</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\BT=\text{match},W=?$</th> <td>.138</td> </tr> <tr> <th scope="row" style="text-align:right">$\BT=\text{match},W=\text{not.seen}$</th> <td>.074</td> </tr> <tr> <th scope="row" style="text-align:right">$\BT=\text{match}, W=\text{seen}$</th> <td>.219</td> </tr> </tbody> </table>
+<table> <caption>Table 6</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\textit{BT}=\text{match},W=?$</th> <td>.138</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{match},W=\text{not.seen}$</th> <td>.074</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{match}, W=\text{seen}$</th> <td>.219</td> </tr> </tbody> </table>
 
-Perhaps surprisingly the posterior probability of $H$ = murderer is about .22 even when both pieces of evidence are incriminating ($\BT=\text{match}, W=\text{seen}$).
+Perhaps surprisingly the posterior probability of $H$ = murderer is about .22 even when both pieces of evidence are incriminating ($\textit{BT}=\text{match}, W=\text{seen}$).
 
 ### 3.2 Idioms
 
@@ -471,7 +471,7 @@ According to the calculation by Fenton and Neil (2013 [2018]) (see their paper f
 
 *Table 8*
 
-| Evidence (cumulative) | $\Pr(\textrm{Clark guilty})$ |
+| Evidence (cumulative) | $\textsf{Pr}(\textrm{Clark guilty})$ |
 | --------------------- | ---------------------------- |
 | A bruising | .2887 |
 | A no signs of disease | .3093 |
@@ -494,7 +494,7 @@ This definition is formulated in a probabilistic language. Legal probabilists in
 
 Let $E$ be the evidence, $H$ the prosecutor’s or plaintiff’s hypothesis, and $H'$ the defense’s hypothesis. The likelihood ratio is defined as follows:
 
-$$ LR(E,H,H') = \frac{P(E\pmid H)}{P(E\pmid H')}$$
+$$ LR(E,H,H') = \frac{P(E\mid H)}{P(E\mid H')}$$
 
 On the likelihood ratio interpretation, relevance depends on the choice of the competing hypotheses. A piece of evidence is relevant—in relation to a pair of hypotheses $H$ and $H'$—provided the likelihood ratio $LR(E, H, H')$ is different from one and irrelevant otherwise. For example, the bloody knife found in the suspect’s home is relevant evidence in favor of the prosecutor’s hypothesis because we think it is far more likely to find such evidence if the suspect committed the crime (prosecutor’s hypothesis) than if he didn’t (defense hypothesis) (Finkelstein 2009)[^finkelstein-2009]. In general, for values greater than one, $LR(E, H, H')>1$, the evidence supports the prosecutor’s or plaintiff’s hypothesis $H$, and for values below one, $LR(E, H, H')<1$, the evidence supports the defense’s hypothesis $H'$. If the evidence is equally likely under either hypothesis, $LR(E, H, H')=1$, the evidence is irrelevant.
 
@@ -506,7 +506,7 @@ This account of relevance has been challenged by cases in which the evidence is 
 
 Counterexamples of this sort abound. Suppose a prisoner and two guards had an altercation because the prisoner refused to return a food tray. The prisoner had not received a package sent to him by his family and kept the tray in protest. According to the defense, the prisoner was attacked by the guards, but according to the prosecution, he attacked the guards. The information about the package sent to the prisoner and the withholding of the tray fails to favor either version of the facts, yet it is relevant evidence (Pardo 2013)[^pardo-2013].
 
-It is true that if a piece of evidence $E$ fits equally well with two competing hypotheses $H$ and $H'$, then $P(E\pmid H)=P(E\pmid H')$ and thus $LR(E,H,H')$ will equal 1. But the likelihood ratio may change depending on the selection of hypotheses. Rule 401 makes clear that relevant evidence should have
+It is true that if a piece of evidence $E$ fits equally well with two competing hypotheses $H$ and $H'$, then $P(E\mid H)=P(E\mid H')$ and thus $LR(E,H,H')$ will equal 1. But the likelihood ratio may change depending on the selection of hypotheses. Rule 401 makes clear that relevant evidence should have
 
 > any tendency to make the existence of *any fact that is of consequence* [emphasis ours] to the determination of the action more probable or less probable.
 
@@ -548,11 +548,11 @@ Even if numerical thresholds cannot be used in the daily business of trial proce
 
 ### 5.3 Minimizing expected costs
 
-Expected utility theory recommends agents to take the course of action that, among the available alternatives, maximizes expected utility. On this view, the standard of proof is met whenever the expected utility (or cost) of a decision against the defendant (say, a conviction) is greater (or lower) than the expected utility (or cost) of a decision in favor of the defendant (say, an acquittal) (DeKay 1996; Hamer 2004; Kaplan 1968)[^dekay-1996][^hamer-2004][^kaplan-1968]. Let $c(CI)$ be the cost of convicting a factually innocent defendant and $c(AG)$ the cost of acquitting a factually guilty defendant. For a conviction to be justified, the expected cost of convicting an innocent—that is, $c(CI)$ discounted by the probability of innocence $[1-\Pr(G\pmid E)]$—must be lower than the expected cost of acquitting a guilty defendant—that is, $c(AG)$ discounted by the probability of guilt $\Pr(G\pmid E)$. This holds just in case
+Expected utility theory recommends agents to take the course of action that, among the available alternatives, maximizes expected utility. On this view, the standard of proof is met whenever the expected utility (or cost) of a decision against the defendant (say, a conviction) is greater (or lower) than the expected utility (or cost) of a decision in favor of the defendant (say, an acquittal) (DeKay 1996; Hamer 2004; Kaplan 1968)[^dekay-1996][^hamer-2004][^kaplan-1968]. Let $c(CI)$ be the cost of convicting a factually innocent defendant and $c(AG)$ the cost of acquitting a factually guilty defendant. For a conviction to be justified, the expected cost of convicting an innocent—that is, $c(CI)$ discounted by the probability of innocence $[1-\textsf{Pr}(G\mid E)]$—must be lower than the expected cost of acquitting a guilty defendant—that is, $c(AG)$ discounted by the probability of guilt $\textsf{Pr}(G\mid E)$. This holds just in case
 
-$$\frac{\Pr(G\pmid E)}{1- \Pr(G\pmid E)} > \frac{c(CI)}{c(AG)}.$$
+$$\frac{\textsf{Pr}(G\mid E)}{1- \textsf{Pr}(G\mid E)} > \frac{c(CI)}{c(AG)}.$$
 
-This inequality serves to identify the probability threshold that should be met for decisions against the defendant. When the cost ratio $\slashfrac{c(CI)}{c(AG)}$ is set to 9—which might be appropriate in a criminal case since convicting an innocent is often considered more harmful than acquitting a guilty defendant (however, see Laudan 2016)[^laudan-2016]—the inequality holds only if $\Pr(G \pmid E)$ meets the .9 threshold. The same analysis *mutatis mutandis* applies to civil cases in which mistaken decisions comprise mistaken attributions of liability (false positives) and mistaken failures to attribute liability (false negatives). If the cost ratio is one—as might be appropriate in a civil case in which false positives and false negatives are equally harmful—the inequality holds only if the probability that the defendant is liable meets the .5 threshold.
+This inequality serves to identify the probability threshold that should be met for decisions against the defendant. When the cost ratio $c(CI)/c(AG)$ is set to 9—which might be appropriate in a criminal case since convicting an innocent is often considered more harmful than acquitting a guilty defendant (however, see Laudan 2016)[^laudan-2016]—the inequality holds only if $\textsf{Pr}(G \mid E)$ meets the .9 threshold. The same analysis *mutatis mutandis* applies to civil cases in which mistaken decisions comprise mistaken attributions of liability (false positives) and mistaken failures to attribute liability (false negatives). If the cost ratio is one—as might be appropriate in a civil case in which false positives and false negatives are equally harmful—the inequality holds only if the probability that the defendant is liable meets the .5 threshold.
 
 ![first graph: link to extended description below](../assets/legal-probabilism/civil2.png) ![second graph: link to extended description below](../assets/legal-probabilism/criminal4.png)
 
@@ -620,7 +620,7 @@ Third, legal probabilists can observe that probabilistic claims based on naked s
 
 Fourth, legal probabilists can insist that verdicts solely based on naked statistics do not promote the goal of expected utility maximization. This is not so much because the naked statistics are bad evidence, but rather, because reliance on them may have a number of unintended costs, such as suboptimal allocation of the burden of error or lack of deterrence. In *Blue Bus*, for example, a verdict against the company with the largest market share might create a perverse economic incentive against larger companies (Posner 1973)[^posner-1973]. It is unclear how this explanation could be extended to other cases such as *Gatecrasher* or *Prisoner*, and there are even variants of *Blue Bus* not susceptible to this objection (Wells 1992)[^wells-1992]. Alternatively, Dahlman (2020)[^dahlman-2020] argues that verdicts based on naked statistical evidence do not provide any added incentive for lawful conduct because they would not make a distinction between lawful and unlawful behavior. (On deterrence and naked statistics, see also Enoch, Spectre, and Fisher 2012; Enoch and Fisher 2015)[^enoch-2015][^enoch-2012].
 
-Fifth, another line of response for legal probabilists is to concede that the paradoxes of naked statistical evidence demonstrate the inadequacy of simple probabilistic thresholds as proof standards (Urbaniak 2019)[^urbaniak-2019]. Instead of the posterior probability of liability, a number of scholars have focused on the likelihood ratio $P(E\pmid H)/P(E \pmid H')$. Their argument is that, even though naked statistical evidence can support a high posterior probability of liability, the likelihood ratio of this evidence equals one because it could be presented against a defendant no matter what the defendant did. If so, naked statistical evidence should have no evidential value (Cheng 2012; Sullivan 2019)[^cheng-2012][^sullivan-2019]. However, Dahlman (2020)[^dahlman-2020] has criticized this argument noting that, under plausible assumptions, the likelihood ratio of naked statistical evidence is significantly greater than one. Di Bello (2019) argues that in cases such as *Prisoner* and *Gatecrasher* the likelihood ratio could take a range of different values depending on the background information that is taken into account. The likelihood ratio of naked statistical evidence in those scenarios is therefore neither one nor greater than one, but strictly speaking unknown (for a critique of this argument, see Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2].
+Fifth, another line of response for legal probabilists is to concede that the paradoxes of naked statistical evidence demonstrate the inadequacy of simple probabilistic thresholds as proof standards (Urbaniak 2019)[^urbaniak-2019]. Instead of the posterior probability of liability, a number of scholars have focused on the likelihood ratio $P(E\mid H)/P(E \mid H')$. Their argument is that, even though naked statistical evidence can support a high posterior probability of liability, the likelihood ratio of this evidence equals one because it could be presented against a defendant no matter what the defendant did. If so, naked statistical evidence should have no evidential value (Cheng 2012; Sullivan 2019)[^cheng-2012][^sullivan-2019]. However, Dahlman (2020)[^dahlman-2020] has criticized this argument noting that, under plausible assumptions, the likelihood ratio of naked statistical evidence is significantly greater than one. Di Bello (2019) argues that in cases such as *Prisoner* and *Gatecrasher* the likelihood ratio could take a range of different values depending on the background information that is taken into account. The likelihood ratio of naked statistical evidence in those scenarios is therefore neither one nor greater than one, but strictly speaking unknown (for a critique of this argument, see Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2].
 
 Finally, legal probabilists can reformulate probabilistic standards of proof using the concept of knowledge. Moss (2018)[^moss-2018] argues that a probabilistic belief, just like a full belief, can constitute knowledge. This notion of probabilistic knowledge can be used to formulate an account of standards of proof for trial decisions (Moss, 2018: ch. 10; Moss, forthcoming)[^moss-2018]. The preponderance standard for civil cases would be met if, based on the evidence presented at trial, judges or jurors have at least .5 credence that the defendant is liable, and this probabilistic belief constitutes knowledge. The standard in criminal cases—proof beyond a reasonable doubt—would instead require knowledge of the probabilistic belief that the defendant is extremely likely to be guilty or simply full-fledged knowledge of guilt. To the extent that naked statistical evidence does not warrant full-fledged knowledge or probabilistic knowledge, knowledge-based accounts offer a solution to the puzzles of naked statistical evidence. In addition, the probabilistic knowledge account of standards of proof promises to vindicate the intuition that probability alone is not enough for legal proof while also acknowledging the key role that probability plays in decision-making at trial (however, for a critique of knowledge-based accounts of legal proof from a legal standpoint, see Allen 2021)[^allen-2021].
 
@@ -638,15 +638,15 @@ Without rejecting the conjunction principle of the common law, legal probabilist
 
 Although the original paradox pertains to posterior probabilities of liability, Dawid argues that the paradox does not arise for likelihood ratios. Garbolino (2014)[^garbolino-2014] also recommends switching to likelihood ratios. Yet the conjunction paradox still arises for likelihood ratios when the items of evidence, say $a$ and $b$, are assessed relative to a composite hypothesis, say $A \wedge B$. Suppose $a$ and $b$ provide positive support for $A$ and $B$, respectively. Urbaniak (2019)[^urbaniak-2019] shows that the combined likelihood ratio
 
-$$\frac{\Pr(a \wedge b \pmid A\wedge B)}{\Pr(a\wedge b \pmid \neg (A \wedge B))}$$
+$$\frac{\textsf{Pr}(a \wedge b \mid A\wedge B)}{\textsf{Pr}(a\wedge b \mid \neg (A \wedge B))}$$
 
 can be lower than the individual likelihood ratios
 
-$$\frac{\Pr(a \pmid A)}{\Pr(a \pmid \neg A)}$$
+$$\frac{\textsf{Pr}(a \mid A)}{\textsf{Pr}(a \mid \neg A)}$$
 
 and
 
-$$\frac{\Pr(b \pmid B)}{\Pr(b \pmid \neg B)}.$$
+$$\frac{\textsf{Pr}(b \mid B)}{\textsf{Pr}(b \mid \neg B)}.$$
 
 Cheng (2012)[^cheng-2012] provides another probability-based solution to the conjunction paradox. He argues that the standard of proof in civil cases should require that the plaintiff’s hypothesis be comparatively more probable on the evidence than the defendant’s hypothesis. On this account, the probability of $A\wedge B$ given the overall evidence in a case should be compared with the probability of the alternative hypotheses given the same evidence. The alternatives to be considered are as follows:
 
@@ -664,15 +664,15 @@ Cohen (1977)[^cohen-1977] leveled a few other objections against legal probabili
 
 #### 7.2.1 Completeness
 
-The statement $\Pr(\neg H\pmid E) = 1-\Pr(H\pmid E)$ is a theorem of the probability calculus. If the probability of $H$ given $E$ is low, the probability of $\neg H$ given the same evidence must be high. This fact may seem to create evidence from ignorance. If $E$ is meager evidence of $H$ (that is, $\Pr(H \pmid E)$ is low), it must be strong evidence for the negation of $H$ (that is, $\Pr(\neg H \pmid E)$ is high). This seems wrong. Intuitively, some evidence can weakly support both a hypothesis and its negation. For example, suppose one has heard a rumor that the defendant spent the night at the bar when the crime was committed. The rumor is weak evidence for the claim that the defendant spent the night at the bar. It does not follow that the rumor is strong evidence that the defendant did *not* spend the night at the bar. Evidence may actually have no bearing whatsoever on a hypothesis. Probability seems unable to capture this fact, or at least this is the objection.
+The statement $\textsf{Pr}(\neg H\mid E) = 1-\textsf{Pr}(H\mid E)$ is a theorem of the probability calculus. If the probability of $H$ given $E$ is low, the probability of $\neg H$ given the same evidence must be high. This fact may seem to create evidence from ignorance. If $E$ is meager evidence of $H$ (that is, $\textsf{Pr}(H \mid E)$ is low), it must be strong evidence for the negation of $H$ (that is, $\textsf{Pr}(\neg H \mid E)$ is high). This seems wrong. Intuitively, some evidence can weakly support both a hypothesis and its negation. For example, suppose one has heard a rumor that the defendant spent the night at the bar when the crime was committed. The rumor is weak evidence for the claim that the defendant spent the night at the bar. It does not follow that the rumor is strong evidence that the defendant did *not* spend the night at the bar. Evidence may actually have no bearing whatsoever on a hypothesis. Probability seems unable to capture this fact, or at least this is the objection.
 
-This difficulty motivated the development of a non-classical theory of probability and evidential support by Dempster (1968)[^dempster-1968] and Shafer (1976)[^shafer-1976]. Legal probabilists, however, need not reject classical probability theory. They can respond that the difficulty just described arises only because one is inclined to measure the strength of evidence in terms of the posterior probability $\Pr(H \pmid E)$, rather than by means of the likelihood ratio (on this distinction, see earlier in Section 2). If $E$ weakly supports $H$—that is, the likeklihood ratio
+This difficulty motivated the development of a non-classical theory of probability and evidential support by Dempster (1968)[^dempster-1968] and Shafer (1976)[^shafer-1976]. Legal probabilists, however, need not reject classical probability theory. They can respond that the difficulty just described arises only because one is inclined to measure the strength of evidence in terms of the posterior probability $\textsf{Pr}(H \mid E)$, rather than by means of the likelihood ratio (on this distinction, see earlier in Section 2). If $E$ weakly supports $H$—that is, the likeklihood ratio
 
-$$\frac{\Pr(E \pmid H)}{\Pr(E \pmid \neg H)}$$
+$$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid \neg H)}$$
 
 is barely above one—it does not follow that $E$ strongly supports $\neg H$. In fact, it rather follows follows that $E$ weakly disfavors $\neg H$, because
 
-$$\frac{\Pr(E \pmid \neg H)}{\Pr(E \pmid H)}$$
+$$\frac{\textsf{Pr}(E \mid \neg H)}{\textsf{Pr}(E \mid H)}$$
 
 will be slightly below one.
 
@@ -684,9 +684,9 @@ More recently, better probabilistic accounts of corroboration have been develope
 
 ### 7.3 The problem of priors
 
-Another objection often leveled against legal probabilism is the problem of priors. This problem emerges as one sets out to assess the posterior probability of a hypothesis given the available evidence, $\Pr(H \pmid E)$.
+Another objection often leveled against legal probabilism is the problem of priors. This problem emerges as one sets out to assess the posterior probability of a hypothesis given the available evidence, $\textsf{Pr}(H \mid E)$.
 
-To carry out the calculations, Bayes’ theorem requires as a starting point the prior probability of the hypothesis, $\Pr(H)$, irrespective of the evidence. The correct assessment of this prior probability is by no means obvious. Different strategies have been proposed.
+To carry out the calculations, Bayes’ theorem requires as a starting point the prior probability of the hypothesis, $\textsf{Pr}(H)$, irrespective of the evidence. The correct assessment of this prior probability is by no means obvious. Different strategies have been proposed.
 
 First, the prior probability can be equated to $1/k$ where $k$ is the number of alternative equiprobable hypotheses. If there are $k$ possible hypotheses and no one is more probable than the other, it is natural to assign $1/k$ to each hypothesis. This approach, however, would render prior probabilities quite sensitive to the choice of hypotheses and thus potentially arbitrary. In addition, this approach is particularly unsuitable for criminal cases. If two hypotheses are “the defendant is guilty” and “the defendant is innocent”, the prior probability of each would be 50%. Defendants in criminal cases, however, should be presumed innocent until proven guilty. Prior probability of guilt at the level of .5 seems excessive. The presumption of innocence—a procedural protection afforded to all defendants in many countries—should require that the prior probability of guilt be set to a small value (Allen et al. 1995)[^allen-1995]. But it is unclear how low that value should be. Would .001 be sufficiently low or should it be .000001? All that can be said, perhaps, is that in criminal cases the prior probability of guilt should be extremely low (Friedman 2000)[^friedman-2000].
 
@@ -710,7 +710,7 @@ Allen and Pardo (2007) argue that the reference class problem poses a challenge 
 
 It is tempting to dismiss this challenge by noting that expert witnesses work with multiple reference classes and entertain plausible ranges of values (Nance 2007)[^nance-2007]. In fact, relying on multiple reference classes is customary in the assessment of DNA evidence. In Darling v. State, 808 So. 2d 145 (Fla. 2002), for example, a Polish woman living in Orlando was sexually assaulted and killed. The DNA expert testified about multiple random match probabilities, relying on frequencies about African-Americans, Caucasians and Southeastern Hispanics from the Miami area. Since the perpetrator could have belonged to any of these ethnic groups, the groups considered by the expert were all relevant under different scenarios of what could have happened.
 
-Unlike expert witnesses, appellate courts often prefer that only one reference class be considered. In another case, Michael Pizarro, who matched the crime traces, was convicted of raping and suffocating his 13-year-old-half-sister (People v. Pizarro, 110 Cal.App.4th 530, 2003). The FBI analyst testified at trial that the likelihood of finding another unrelated Hispanic individual with the same genetic profile was approximately $\slashfrac{1}{250,000}$. Since the race of the perpetrator was not known, Pizarro appealed arguing that the DNA evidence was inadmissible. The appellate court sided with Pizarro and objected to the presentation of frequency estimates for the Hispanic population as well as frequencies for any other racial or ethnic groups. The court wrote:
+Unlike expert witnesses, appellate courts often prefer that only one reference class be considered. In another case, Michael Pizarro, who matched the crime traces, was convicted of raping and suffocating his 13-year-old-half-sister (People v. Pizarro, 110 Cal.App.4th 530, 2003). The FBI analyst testified at trial that the likelihood of finding another unrelated Hispanic individual with the same genetic profile was approximately $1/250,000$. Since the race of the perpetrator was not known, Pizarro appealed arguing that the DNA evidence was inadmissible. The appellate court sided with Pizarro and objected to the presentation of frequency estimates for the Hispanic population as well as frequencies for any other racial or ethnic groups. The court wrote:
 
 > It does not matter how many Hispanics, Caucasians, Blacks, or Native Americans resemble the perpetrator if the perpetrator is actually Asian.
 

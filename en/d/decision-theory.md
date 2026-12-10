@@ -76,7 +76,7 @@ Before concluding this discussion of measuring utility, two related limitations 
 
 The last section provided an interval-valued utility representation of a person’s preferences over lotteries, on the assumption that lotteries are evaluated in terms of expected utility. Some might find this a bit quick. Why should we assume that people evaluate lotteries in terms of their expected utilities? The vNM theorem effectively shores up the gaps in reasoning by shifting attention back to the preference relation. In addition to Transitivity and Completeness, vNM introduce further principles governing rational preferences over lotteries, and show that an agent’s preferences can be represented as maximising expected utility whenever her preferences satisfy these principles.
 
-Let us first define, in formal terms, the expected utility of a lottery: Let $L_i$ be a lottery from the set $\bL$ of lotteries, and $O_{ik}$ the outcome, or prize, of lottery $L_i$ that arises with probability $p_{ik}$. The expected utility of $L_i$ is then defined as:
+Let us first define, in formal terms, the expected utility of a lottery: Let $L_i$ be a lottery from the set $\mathbf{L}$ of lotteries, and $O_{ik}$ the outcome, or prize, of lottery $L_i$ that arises with probability $p_{ik}$. The expected utility of $L_i$ is then defined as:
 
 **The vNM equation.**
 
@@ -84,11 +84,11 @@ $$EU(L_i) \mathbin{\dot{=}} \sum_k u(O_{ik}) \cdot p_{ik}$$
 
 The assumption made earlier can now be formally stated:
 
-$$\begin{equation}\tag{2} \text{For any}\ L_i, L_j\in \bL: L_i\preceq L_j\Leftrightarrow EU(L_i)\leq EU(L_j) \end{equation}$$
+$$\begin{equation}\tag{2} \text{For any}\ L_i, L_j\in \mathbf{L}: L_i\preceq L_j\Leftrightarrow EU(L_i)\leq EU(L_j) \end{equation}$$
 
 When the above holds, we say that there is an expected utility function that represents the agent’s preferences; in other words, the agent can be represented as *maximising expected utility*.
 
-The question that vNM address is: What sort of preferences can be thus represented? To answer this question, we must return to the underlying preference relation $\preceq$ over the set of options, in this case involving lotteries. The vNM theorem requires the set $\bL$ of lotteries to be rather extensive: it is closed under “probability mixture”, that is, if $L_i, L_j\in \bL$, then compound lotteries that have $L_i$ and $L_j$ as possible prizes are also in $\bL$. (Another technical assumption, that will not be discussed in detail, is that compound lotteries can always be reduced, in accordance with the laws of probability, to simple lotteries that only involve basic prizes.)
+The question that vNM address is: What sort of preferences can be thus represented? To answer this question, we must return to the underlying preference relation $\preceq$ over the set of options, in this case involving lotteries. The vNM theorem requires the set $\mathbf{L}$ of lotteries to be rather extensive: it is closed under “probability mixture”, that is, if $L_i, L_j\in \mathbf{L}$, then compound lotteries that have $L_i$ and $L_j$ as possible prizes are also in $\mathbf{L}$. (Another technical assumption, that will not be discussed in detail, is that compound lotteries can always be reduced, in accordance with the laws of probability, to simple lotteries that only involve basic prizes.)
 
 A basic rationality constraint on the preference relation has already been discussed—that it weakly orders the options (i.e., satisfies Transitivity and Completeness). The following notation will be used to introduce the two additional vNM axioms of preference: $\{pA, (1-p)B\}$ denotes a lottery that results either in $A$, with probability $p$, or $B$, with probability $1-p$, where $A$ and $B$ can be final outcomes but can also be lotteries.
 
@@ -120,7 +120,7 @@ While the above reasoning may seem compelling, Allais’ preferences conflict wi
 
 Decision theorists have reacted in different ways to Allais’ Paradox. This issue will be revisited in Section 5.1, when challenges to EU theory will be discussed. The present goal is simply to show that Continuity and Independence are compelling constraints on rational preference, although not without their detractors. The result vNM proved can be summarised thus:
 
-**Theorem 2** (von Neumann-Morgenstern) Let $\bO$ be a finite set of outcomes, $\bL$ a set of corresponding lotteries that is closed under probability mixture and $\preceq$ a weak preference relation on $\bL$. Then $\preceq$ satisfies axioms 1–4 if and only if there exists a function $u$, from $\bO$ into the set of real numbers, that is unique up to positive linear transformation, and relative to which $\preceq$ can be represented as maximising expected utility.
+**Theorem 2** (von Neumann-Morgenstern) Let $\mathbf{O}$ be a finite set of outcomes, $\mathbf{L}$ a set of corresponding lotteries that is closed under probability mixture and $\preceq$ a weak preference relation on $\mathbf{L}$. Then $\preceq$ satisfies axioms 1–4 if and only if there exists a function $u$, from $\mathbf{O}$ into the set of real numbers, that is unique up to positive linear transformation, and relative to which $\preceq$ can be represented as maximising expected utility.
 
 David Kreps (1988)[^kreps-1988] gives an accessible illustration of the proof of this theorem.
 
@@ -148,33 +148,33 @@ Savage’s act/state(event)/outcome distinction can be naturally represented in 
 
 *Table 2.* Savage-style decision table
 
-Before discussing Savage’s axioms, let us state the result that they give rise to. The following notation will be used: $f$, $g$, etc, are various acts, i.e., functions from the set $\bS$ of states of the world to the set $\bO$ of outcomes, with $\bF$ the set of these functions. $f(s_i)$ denotes the outcome of $f$ when state $s_i\in\bS$ is actual. The expected utility of $f$, according to Savage’s theory, denoted $U(f)$, is given by:
+Before discussing Savage’s axioms, let us state the result that they give rise to. The following notation will be used: $f$, $g$, etc, are various acts, i.e., functions from the set $\mathbf{S}$ of states of the world to the set $\mathbf{O}$ of outcomes, with $\mathbf{F}$ the set of these functions. $f(s_i)$ denotes the outcome of $f$ when state $s_i\in\mathbf{S}$ is actual. The expected utility of $f$, according to Savage’s theory, denoted $U(f)$, is given by:
 
 Savage’s equation $U(f)=\sum_i u(f(s_i))\cdot P(s_i)$
 
 The result Savage proved can be stated as follows:[^note-6]
 
-**Theorem 3** (Savage). Let $\preceq$ be a weak preference relation on $\bF$. If $\preceq$ satisfies Savage’s axioms, then the following holds:
+**Theorem 3** (Savage). Let $\preceq$ be a weak preference relation on $\mathbf{F}$. If $\preceq$ satisfies Savage’s axioms, then the following holds:
 
-* The agent’s confidence in the actuality of the states in $\bS$ can be represented by a *unique* (and finitely additive) probability function, $P$;
-* the strength of her desires for the ultimate outcomes in $\bO$ can be represented by a utility function, $u$, that is unique up to positive linear transformation;
-* and the pair $(P, u)$ gives rise to an expected utility function, $U$, that represents her preferences for the alternatives in $\bF$; i.e., for any $f, g\in\bF$: $$f\preceq g\Leftrightarrow U(f)\leq U(g)$$
+* The agent’s confidence in the actuality of the states in $\mathbf{S}$ can be represented by a *unique* (and finitely additive) probability function, $P$;
+* the strength of her desires for the ultimate outcomes in $\mathbf{O}$ can be represented by a utility function, $u$, that is unique up to positive linear transformation;
+* and the pair $(P, u)$ gives rise to an expected utility function, $U$, that represents her preferences for the alternatives in $\mathbf{F}$; i.e., for any $f, g\in\mathbf{F}$: $$f\preceq g\Leftrightarrow U(f)\leq U(g)$$
 
 The above result may seem remarkable; in particular, the fact that a person’s preferences can determine a unique probability function that represents her beliefs. On a closer look, however, it is evident that some of our beliefs can be determined by examining our preferences. Suppose you are offered a choice between two lotteries, one that results in you winning a nice prize if a coin comes up heads but getting nothing if the coin comes up tails, another that results in you winning the same prize if the coin comes up tails but getting nothing if the coin comes up heads. Then assuming that the desirability of the prize (and similarly the desirability of no prize) is independent of how the coin lands, your preference between the two lotteries should be entirely determined by your comparative beliefs for the two ways in which the coin can land. For instance, if you strictly prefer the first lottery to the second, then that suggests you consider heads more likely than tails.
 
-The above observation suggests that one can gauge an agent’s comparative beliefs, and perhaps more, from her preferences. Savage went one step further than this, and *defined* comparative belief in terms of preferences. To state Savage’s definition, let $\wcbrel$ be a weak comparative belief relation, defined on the set $\bS$ of states of the world. ($\cbrel$ and $\wcbsim$ are defined in terms of $\wcbrel $ in the usual way.)
+The above observation suggests that one can gauge an agent’s comparative beliefs, and perhaps more, from her preferences. Savage went one step further than this, and *defined* comparative belief in terms of preferences. To state Savage’s definition, let $\mathrel{.\precsim.}$ be a weak comparative belief relation, defined on the set $\mathbf{S}$ of states of the world. ($\mathrel{.\prec.}$ and $\mathrel{.\sim.}$ are defined in terms of $\mathrel{.\precsim.} $ in the usual way.)
 
-**Definition 1** (Comparative Belief). Suppose $E$ and $F$ are two events (i.e., subsets of $\bS$). Suppose $X$ and $Y$ are two outcomes and $f$ and $g$ two acts, with the following properties:
+**Definition 1** (Comparative Belief). Suppose $E$ and $F$ are two events (i.e., subsets of $\mathbf{S}$). Suppose $X$ and $Y$ are two outcomes and $f$ and $g$ two acts, with the following properties:
 
 * $f(s_i)=X$ for all $s_i\in E$, but $f(s_i)=Y$ for all $s_i\not\in E$,
 * $g(s_i)=X$ for all $s_i\in F$, but $g(s_i)=Y$ for all $s_i\not\in F$,
 * $Y\preceq X$.
 
-Then $E \wcbrel F\Leftrightarrow f\preceq g$.
+Then $E \mathrel{.\precsim.} F\Leftrightarrow f\preceq g$.
 
 Definition 1 is based on the simple observation that one would generally prefer to stake a good outcome on a more rather than less probable event. But the idea that this *defines* comparative belief might seem questionable. We could, for instance, imagine people who are instrumentally irrational, and as a result fail to prefer $g$ to $f$, even when the above conditions all hold and they find $F$ more likely than $E$. Moreover, this definition raises the question of how to define the comparative belief for those who are indifferent between *all* outcomes (Eriksson and Hájek 2007)[^eriksson-2007]. Perhaps no such people exist (and Savage’s axiom P5 indeed makes clear that his result does not pertain to such people). Nevertheless, it seems a definition of comparative belief should not preclude that such people, if existent, have *strict* comparative beliefs. Savage suggests that this definition of comparative belief is plausible in light of his axiom P4, which will be stated below. In any case, it turns out that when a person’s preferences satisfy Savage’s axioms, we can read off her preferences a comparative belief relation that can be represented by a (unique) probability function.
 
-Without further ado, let us state Savage’s axioms in turn. These are intended as constraints on an agent’s preference relation, $\preceq$, over a set of acts, $\bF$, as described above. The first of Savage’s axioms is the basic ordering axiom.
+Without further ado, let us state Savage’s axioms in turn. These are intended as constraints on an agent’s preference relation, $\preceq$, over a set of acts, $\mathbf{F}$, as described above. The first of Savage’s axioms is the basic ordering axiom.
 
 **P1**. (Ordering) The relation $\preceq$ is complete and transitive.
 
@@ -196,7 +196,7 @@ The intuition behind the STP is that if $g$ is weakly preferred to $f$, then tha
 
 Savage also requires that the desirability of an outcome be independent of the state in which it occurs, as this is necessary for it to be possible to determine a comparative belief relation from an agent’s preferences. To formalise this requirement, Savage introduces the notion of a *null* event, defined as follows:
 
-**Definition 2** (Null) Event *E* is null just in case for any alternatives $f,g\in\bF$, $f\sim g$ given *E*.
+**Definition 2** (Null) Event *E* is null just in case for any alternatives $f,g\in\mathbf{F}$, $f\sim g$ given *E*.
 
 The intuition is that null events are those events an agent is certain will not occur. If and only if an agent is certain that $E$ will not occur, then she is indifferent between *any* acts given $E$. The following axiom then stipulates that knowing what state is actual does not affect the preference ordering over *outcomes*:
 
@@ -222,23 +222,23 @@ Less formally (and stated in terms of strict preference), the idea is that if yo
 
 The next axiom is arguably not a rationality requirement, but one of Savage’s “structural axioms” (Suppes 2002)[^suppes-2002]. An agent needs to have some variation in preference for it to be possible to read off her comparative beliefs from her preferences; and, more generally, for it to be possible to represent her as maximising expected utility. To this end, the next axiom simply requires that there be some alternatives between which the agent is not indifferent:
 
-**P5**. There are some $f,g\in\bF$ such that $f\prec g$.
+**P5**. There are some $f,g\in\mathbf{F}$ such that $f\prec g$.
 
-When these five axioms are satisfied, the agent’s preferences give rise to a comparative belief relation, $\wcbrel $, which has the property of being a *qualitative probability* relation, which is necessary for it to be possible to represent $\wcbrel $ by a probability function. In other words, $\wcbrel $ satisfies the following three conditions, for any events $E$, $F$ and $G$:
+When these five axioms are satisfied, the agent’s preferences give rise to a comparative belief relation, $\mathrel{.\precsim.} $, which has the property of being a *qualitative probability* relation, which is necessary for it to be possible to represent $\mathrel{.\precsim.} $ by a probability function. In other words, $\mathrel{.\precsim.} $ satisfies the following three conditions, for any events $E$, $F$ and $G$:
 
-1. $\wcbrel $ is transitive and complete,
-2. if $E\cap G=\emptyset=F\cap G$, then $E \wcbrel F\Leftrightarrow E\cup G \wcbrel F\cup G$,
-3. $\emptyset \wcbrel E,$ $\emptyset \cbrel \bS$
+1. $\mathrel{.\precsim.} $ is transitive and complete,
+2. if $E\cap G=\emptyset=F\cap G$, then $E \mathrel{.\precsim.} F\Leftrightarrow E\cup G \mathrel{.\precsim.} F\cup G$,
+3. $\emptyset \mathrel{.\precsim.} E,$ $\emptyset \mathrel{.\prec.} \mathbf{S}$
 
 Being a qualitative probability relation is, however, not sufficient to ensure the possibility of probabilistic representation. To ensure this possibility, Savage added the following structural axiom:
 
-**P6**. (Non-atomicity) Suppose $f\prec g$. Then for *any* $X\in\bO$, there is a finite partition, $\{E_1, E_2, … E_m\}$, of $\bS$ such that:
+**P6**. (Non-atomicity) Suppose $f\prec g$. Then for *any* $X\in\mathbf{O}$, there is a finite partition, $\{E_1, E_2, … E_m\}$, of $\mathbf{S}$ such that:
 
 * $f'(s_i)=X$ for any $s_i\in E_j$, but $f'(s_i)=f(s_i)$ for any $s_i\not\in E_j$,
 * $g'(s_i)=X$ for any $s_i\in E_j$, but $g'(s_i)=g(s_i)$ for any $s_i\not\in E_j$,
 * $f'\prec g$ and $f\prec g'$.
 
-Like the Continuity axiom of vNM, Non-Atomicity implies that no matter how bad an outcome $X$ is, if $g$ is already preferred to $f$, then if we add $X$ as one of the possible outcomes of $g$—thereby constructing a modified alternative $g'$—the modified alternative will still be preferred to *f* as long as the probability of $X$ is sufficiently small. (Similarly, no matter how *good* X is, we can add it as one of the possible outcomes of *f*, thus creating $f'$ which is still dispreferred to *g.*) In effect, Non-Atomicity implies that $\bS$ contains events of arbitrarily small probability. It is not too difficult to imagine how that could be satisfied. For instance, any event $F$ can be partitioned into two equiprobable sub-events according to whether some coin would come up heads or tails if it were tossed. Each sub-event could be similarly partitioned according to the outcome of the second toss of the same coin, and so on.
+Like the Continuity axiom of vNM, Non-Atomicity implies that no matter how bad an outcome $X$ is, if $g$ is already preferred to $f$, then if we add $X$ as one of the possible outcomes of $g$—thereby constructing a modified alternative $g'$—the modified alternative will still be preferred to *f* as long as the probability of $X$ is sufficiently small. (Similarly, no matter how *good* X is, we can add it as one of the possible outcomes of *f*, thus creating $f'$ which is still dispreferred to *g.*) In effect, Non-Atomicity implies that $\mathbf{S}$ contains events of arbitrarily small probability. It is not too difficult to imagine how that could be satisfied. For instance, any event $F$ can be partitioned into two equiprobable sub-events according to whether some coin would come up heads or tails if it were tossed. Each sub-event could be similarly partitioned according to the outcome of the second toss of the same coin, and so on.
 
 Savage showed that whenever these six axioms are satisfied, the comparative belief relation can be represented by a *unique* probability function. Having done so, he could rely on the vNM representation theorem to show that an agent who satisfies all six axioms[^note-7] can be represented as maximising expected utility, relative to a unique probability function that plausibly represents the agent’s beliefs over the states and a cardinal utility function that plausibly represents the agent’s desires for ultimate outcomes (recall the statement of Savage’s theorem above).[^note-8] Savage’s own proof is rather complicated, but Kreps (1988)[^kreps-1988] provides a useful illustration of it.
 
@@ -415,9 +415,9 @@ A recently defended complete decision theory without Continuity is the *lexicogr
 
 There has been recent interest in yet a further challenge to expected utility theory, namely, the challenge from *unawareness*. In fact, unawareness presents a challenge for all extant normative theories of choice. To keep things simple, we shall however focus on Savage’s expected utility theory to illustrate the challenge posed by unawareness.
 
-As the reader will recall, Savage takes for granted a set of possible outcomes $\bO$, and another set of possible states of the world $\bS$, and defines the set of acts, $\bF$, as the set of all functions from $\bS$ to $\bO$. Moreover, his representation theorem has been interpreted as justifying the claim that a rational person always performs the act in $\bF$ that maximises expected utility, relative to a probability measure over $\bS$ and a utility measure over $\bO$.
+As the reader will recall, Savage takes for granted a set of possible outcomes $\mathbf{O}$, and another set of possible states of the world $\mathbf{S}$, and defines the set of acts, $\mathbf{F}$, as the set of all functions from $\mathbf{S}$ to $\mathbf{O}$. Moreover, his representation theorem has been interpreted as justifying the claim that a rational person always performs the act in $\mathbf{F}$ that maximises expected utility, relative to a probability measure over $\mathbf{S}$ and a utility measure over $\mathbf{O}$.
 
-Now, Savage’s theory is neutral about how to interpret the states in $\bS$ and the outcomes in $\bO$. For instance, the theory is consistent with interpreting $\bS$ and $\bO$ as respectively the sets of *all logically possible* states and outcomes, but it is also consistent with interpreting $\bS$ and $\bO$ as respectively the sets of states and outcomes *that some modeller recognises*, or the sets of states and outcomes *that the decision-maker herself recognises*.
+Now, Savage’s theory is neutral about how to interpret the states in $\mathbf{S}$ and the outcomes in $\mathbf{O}$. For instance, the theory is consistent with interpreting $\mathbf{S}$ and $\mathbf{O}$ as respectively the sets of *all logically possible* states and outcomes, but it is also consistent with interpreting $\mathbf{S}$ and $\mathbf{O}$ as respectively the sets of states and outcomes *that some modeller recognises*, or the sets of states and outcomes *that the decision-maker herself recognises*.
 
 If the theory is meant to describe the reasoning of a decision-maker, the first two interpretations would seem inferior to the third. The problem with the first two interpretations is that the decision-maker might be *unaware* of some of the logically possible states and outcomes, as well as some of the states and outcomes that the modeller is aware of. (Having said that, one may identify the states and outcomes that the agent is unaware of by reference to those of which the modeller is aware.)
 
@@ -529,7 +529,7 @@ Finally, decision theory should be of great interest to philosophers of mind and
 
 [^note-5]: This problem of nonsensical acts is considered by some to be the main problem with Savage’s result (see, e.g., Joyce 1999: 108)[^joyce-1999]. We raise this issue again below when discussing weaknesses of Savage’s theory.
 
-[^note-6]: To keep things simple, we will assume that the set $\bO$ is finite, but Savage proved a similar result for an infinite $\bO$.
+[^note-6]: To keep things simple, we will assume that the set $\mathbf{O}$ is finite, but Savage proved a similar result for an infinite $\mathbf{O}$.
 
 [^note-7]: When the set of outcomes is infinite, the agent needs to satisfy an additional axiom. But to keep things simple, we will assume finitely many outcomes.
 

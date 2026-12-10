@@ -58,7 +58,7 @@ Moving down from targets that concern a particular type of entity, one might als
 
 There is one count policy of some metaphysical interest worth mentioning, which is to count by the number of individuals (self-identicals) present. Thus one might say, for a given target, that there are exactly three individuals involved. Restricting our domain of quantification to the target, this would be to uphold the formula:
 
-> $\exists x\exists y\exists z(x\ne y \amp x\ne z \amp y\ne z \amp \forall v(v=x \vee v=y \vee v=z))$
+> $\exists x\exists y\exists z(x\ne y \mathbin{\&} x\ne z \mathbin{\&} y\ne z \mathbin{\&} \forall v(v=x \vee v=y \vee v=z))$
 
 Unless one thinks that identity itself is a relative notion (Geach 1962)[^geach-1962], or that there is some other problem with this formalism, this formula represents a perfectly legitimate count policy. My point is that it is not the only legitimate count policy. It is perfectly legitimate to count the copse as one, without denying the presence of the five trees, or identifying them.
 
@@ -93,17 +93,17 @@ Note that existence monism should not be confused with the formula: $\exists x\f
 
 In order to properly characterize existence monism, one should first introduce a predicate ‘$C$’ that denotes the property of being a concrete object. (The notion of being a concrete object is natural and useful, so this should be clear enough to work with.) Then one can introduce the formula:
 
-> *Existence monism*: $\exists x(Cx \amp \forall y(Cy \rightarrow x=y))$
+> *Existence monism*: $\exists x(Cx \mathbin{\&} \forall y(Cy \rightarrow x=y))$
 
 The corresponding logical formulae for existence pluralism and nihilism then run:
 
-> *Existence pluralism*: $\exists x\exists y (Cx \amp Cy \amp x\ne y)$
+> *Existence pluralism*: $\exists x\exists y (Cx \mathbin{\&} Cy \mathbin{\&} x\ne y)$
 >
 > *Existence nihilism*: ${\sim}\exists xCx$
 
 It is not built into the formulation of *Existence monism* that the one concretum has any particular nature. It might be my nose or your left foot. It might be material (realist) or mental (idealist) or neutral. Idealist and neutral forms of existence monism may or may not identify the One with some sort of divinity. Materialist and neutral forms of existence monism typically identify the One with the whole cosmos (Horgan and Potrč’s “blobject”). Using ‘$u$’ as a dedicated constant for the cosmos, which may be defined mereologically as the sum of all concreta, one thus reaches:
 
-> *Existence monism (cosmic)*: $\exists !xCx \amp Cu$
+> *Existence monism (cosmic)*: $\exists !xCx \mathbin{\&} Cu$
 
 This says that there is exactly one concretum, namely the cosmos.
 
@@ -223,11 +223,11 @@ Priority monism targets concrete objects and counts by basic tokens. It holds th
 
 In order to properly characterize priority monism, one should introduce a predicate ‘$B$’ that denotes the property of being a basic concrete object. Then one can introduce the formula:
 
-> *Priority monism*: $\exists x(Bx \amp \forall y(By \rightarrow x=y))$
+> *Priority monism*: $\exists x(Bx \mathbin{\&} \forall y(By \rightarrow x=y))$
 
 The corresponding logical formulae for priority pluralism and nihilism then run:
 
-> *Priority pluralism*: $\exists x\exists y(Bx \amp By \amp x\ne y)$
+> *Priority pluralism*: $\exists x\exists y(Bx \mathbin{\&} By \mathbin{\&} x\ne y)$
 >
 > *Priority nihilism*: ${\sim}\exists xBx$[^note-31]
 
@@ -235,11 +235,11 @@ The formulae associated with priority monism are thus the same formulae as for e
 
 It is standard for priority monists and nihilists to also have views about the “size” of the basic concreta. Like the existence monist, the priority monist standardly associates her one basic concretum with the whole cosmos. Using ‘$u$’ as a dedicated constant for the cosmos, one thus reaches:
 
-> *Priority monism (cosmic)*: $\exists !xBx \amp Bu$
+> *Priority monism (cosmic)*: $\exists !xBx \mathbin{\&} Bu$
 
 This says that there is exactly one basic concretum, namely the cosmos.[^note-32] Likewise the priority pluralist standardly associates her many basic concreta with proper parts of the cosmos:
 
-> *Priority pluralism (partial)*: $\exists x\exists y(Bx \amp By \amp x\ne y) \amp{\sim}Bu$
+> *Priority pluralism (partial)*: $\exists x\exists y(Bx \mathbin{\&} By \mathbin{\&} x\ne y) \mathbin{\&}{\sim}Bu$
 
 This adds that the cosmos is not among the basic concreta.
 
@@ -259,17 +259,17 @@ Formally speaking, this natural approach begins with an irreflexive and transiti
 
 Ontological foundationalism may then be formulated as the following thesis:
 
-> *Ontological foundationalism*: $\forall x(Fx \vee \exists y(Fy \amp Pyx))$
+> *Ontological foundationalism*: $\forall x(Fx \vee \exists y(Fy \mathbin{\&} Pyx))$
 
 In words, ontological foundationalism holds that every entity is either basic or posterior to something basic. In content, what ontological foundationalism excludes is the prospect of something being neither itself foundational nor founded on something else that is foundational.[^note-35]
 
 Within the domain of concrete objects, a basic object is then a concrete object that has no concrete object prior to it:
 
-> *Basic concreta*: $Bx =_{df} Cx \amp{\sim}\exists y(Cy \amp Pyx)$
+> *Basic concreta*: $Bx =_{df} Cx \mathbin{\&}{\sim}\exists y(Cy \mathbin{\&} Pyx)$
 
 Here ‘$C$’ continues to denote the property of being a concrete object (as per the formulation of existence monism: §2), and ‘$P$’ the priority relation. This defines the predicate ‘$B$’ used in the formulations of priority monism, pluralism, and nihilism above. Object foundationalism may then be defined as the following thesis:
 
-> *Concreta foundationalism*: $\forall x(Cx \rightarrow(Bx \vee \exists y(By \amp Pyx)))$
+> *Concreta foundationalism*: $\forall x(Cx \rightarrow(Bx \vee \exists y(By \mathbin{\&} Pyx)))$
 
 In words, concreta foundationalism holds that every concrete object is either basic-among-the-concreta or posterior to something basic-among-the-concreta.
 
@@ -283,7 +283,7 @@ Under a certain natural picture about basic objects, *Priority monism* and *Prio
 > (Sum:$x(Bx)$ is the mereological sum of all things that are such that $Bx$.)
 >
 > *No overlaps*:
-> $\forall x\forall y((Bx \amp By \amp x\ne y) \rightarrow{\sim}\exists z(\text{PART}zx \amp \text{PART}zy))$
+> $\forall x\forall y((Bx \mathbin{\&} By \mathbin{\&} x\ne y) \rightarrow{\sim}\exists z(\text{PART}zx \mathbin{\&} \text{PART}zy))$
 
 *No gaps* expresses the requirement that the sum of all the basic entities is the cosmos as a whole. No portion of the cosmos is left uncovered. *No overlaps* expresses the requirement that the basic entities be mereologically disjoint, having no common parts.
 
@@ -293,7 +293,7 @@ The picture given by *No gaps* and *No overlaps* is one on which the basic concr
 
 *No gaps* also renders *Priority monism* equivalent to *Priority monism (cosmic)*. For if only one concretum is basic, and it must sum to the cosmos, then it must be the cosmos. Likewise *No overlaps* renders *Priority pluralism* equivalent to *Priority pluralism (partial*). For if many concreta are basic, then the cosmos cannot be among the basic concreta or it will overlap the others.
 
-Given *No gaps* plus *No overlaps*, further equivalences follow. On the monistic side, the two conjuncts of *Priority monism (cosmic)*—$\exists !xBx$ and $Bu$—turn out to be mutually entailing. And likewise on the pluralistic side, the two conjuncts of *Priority pluralism (partial)*—$\exists x\exists y(Bx \amp By \amp x\ne y)$ and ${\sim}Bu$—turn out to be mutually entailing. That is to say that, given the tiling constraint, the numerical thesis that the number of basic concreta is one turns out equivalent to the holistic thesis that the basic concretum is mereologically maximal.
+Given *No gaps* plus *No overlaps*, further equivalences follow. On the monistic side, the two conjuncts of *Priority monism (cosmic)*—$\exists !xBx$ and $Bu$—turn out to be mutually entailing. And likewise on the pluralistic side, the two conjuncts of *Priority pluralism (partial)*—$\exists x\exists y(Bx \mathbin{\&} By \mathbin{\&} x\ne y)$ and ${\sim}Bu$—turn out to be mutually entailing. That is to say that, given the tiling constraint, the numerical thesis that the number of basic concreta is one turns out equivalent to the holistic thesis that the basic concretum is mereologically maximal.
 
 Since *Priority monism* turns out equivalent to *Priority monism (cosmic)* which turns out equivalent to $Bu$, and *Priority pluralism* turns out equivalent to *Priority pluralism (partial)* and so equivalent to ${\sim}Bu$, *Priority monism* and *Priority pluralism* turn out to be contradictories. They are exhaustive and exclusive conceptions of the basic concreta. Given the tiling constraint, *Priority monism* and *Priority pluralism* turn out to be exhaustive and exclusive conceptions of how to carve nature at the joints.
 

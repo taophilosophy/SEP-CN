@@ -141,7 +141,7 @@ Allowing for the change in terminology over the centuries, Butler’s descriptio
 
 Historically, probabilistic arguments for miracles have centered on the credibility of eyewitness testimony to the miraculous. Where $T_i (M)$ stands for “Witness $i$ testifies that $M$,” we may write the relevant form of Bayes’s Theorem as
 
-$$\begin{align} &\frac{P(M\mid T_1 (M) \amp \ldots\amp T_n (M))}{P({\sim}M\mid T_1 (M) \amp \ldots \amp T_n (M))} = \\ &\qquad \frac{P(M)}{P({\sim}M)} \times \frac{P(T_1 (M) \amp \ldots \amp T_n (M)\mid M)}{P(T_1 (M) \amp \ldots \amp T_n (M)\mid {\sim}M)} \end{align}$$
+$$\begin{align} &\frac{P(M\mid T_1 (M) \mathbin{\&} \ldots\mathbin{\&} T_n (M))}{P({\sim}M\mid T_1 (M) \mathbin{\&} \ldots \mathbin{\&} T_n (M))} = \\ &\qquad \frac{P(M)}{P({\sim}M)} \times \frac{P(T_1 (M) \mathbin{\&} \ldots \mathbin{\&} T_n (M)\mid M)}{P(T_1 (M) \mathbin{\&} \ldots \mathbin{\&} T_n (M)\mid {\sim}M)} \end{align}$$
 
 If we assume that these testimonies are independent of each other relative both to $M$ and to ${\sim}M$—an assumption that should not be made casually (Kruskal 1988)[^kruskal-1988]—we can replace the final term on the right with the product
 

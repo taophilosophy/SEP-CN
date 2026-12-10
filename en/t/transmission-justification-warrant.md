@@ -18,49 +18,49 @@ Consider proposition $q$ constituting the conclusion of an argument having propo
 
 *Toadstool*
 
-**$\rE_1$.**
+**$\mathrm{E}_1$.**
 
 Three hours ago, Jones inadvertently consumed a large risotto of Boletus Satana.
 
-**$\rP_1$.**
+**$\mathrm{P}_1$.**
 
 Jones has absorbed a lethal quantity of the toxins that toadstool contains.
 
 Therefore:
 
-**$\rQ_1$.**
+**$\mathrm{Q}_1$.**
 
 Jones will shortly die.
 
-Here $s$ can deductively infer $\rQ_1$ from $\rP_1$ given background information.[^note-1] Suppose $s$ acquires justification for $\rP_1$ by learning $\rE_1$. $ s$ will also acquire justification for $\rQ_1$ in virtue of her knowledge of the inferential relation from $\rP_1$ to $\rQ_1$ and her justification for $\rP_1$.[^note-2] Thus, $s$’s justification for $\rP_1$ will transmit to $\rQ_1$.
+Here $s$ can deductively infer $\mathrm{Q}_1$ from $\mathrm{P}_1$ given background information.[^note-1] Suppose $s$ acquires justification for $\mathrm{P}_1$ by learning $\mathrm{E}_1$. $ s$ will also acquire justification for $\mathrm{Q}_1$ in virtue of her knowledge of the inferential relation from $\mathrm{P}_1$ to $\mathrm{Q}_1$ and her justification for $\mathrm{P}_1$.[^note-2] Thus, $s$’s justification for $\mathrm{P}_1$ will transmit to $\mathrm{Q}_1$.
 
 It is widely recognized that epistemic justification sometimes *fails* to transmit across an inference or argument. In interesting cases of transmission failure, $s$ has justification for believing $p$ and knows the inferential link between $p$ and $q$, but $s$ has no justification for believing $q$ *in virtue of* her justification for $p$ and her knowledge of the inferential link. Here is an example from Wright (2003)[^wright-2003]. Suppose $s$’s background information entails that Jessica and Jocelyn are indistinguishable twins. Consider this possible reasoning:
 
 *Twins*
 
-**$\rE_2$.**
+**$\mathrm{E}_2$.**
 
 This girl looks just like Jessica.
 
-**$\rP_2$.**
+**$\mathrm{P}_2$.**
 
 This girl is actually Jessica.
 
 Therefore:
 
-**$\rQ_2$.**
+**$\mathrm{Q}_2$.**
 
 This girl is not Jocelyn.
 
-In *Twins* $\rE_2$ can give $s$ justification for believing $\rP_2$ only if $s$ has *independent* justification for believing $\rQ_2$ in the first instance. Suppose that $s$ does have independent justification for believing $\rQ_2$, and imagine that $s$ learns $\rE_2$. In this case $s$ will acquire justification for believing $\rP_2$ from $\rE_2$. But it is intuitive that $s$ will acquire no justification for $\rQ_2$ *in virtue of* her justification for believing $\rP_2$ based on $\rE_2$ and her knowledge of the inferential link between $\rP_2$ and $\rQ_2$. So, *Twins* instantiates transmission failure when $\rQ_2$ is independently justified.
+In *Twins* $\mathrm{E}_2$ can give $s$ justification for believing $\mathrm{P}_2$ only if $s$ has *independent* justification for believing $\mathrm{Q}_2$ in the first instance. Suppose that $s$ does have independent justification for believing $\mathrm{Q}_2$, and imagine that $s$ learns $\mathrm{E}_2$. In this case $s$ will acquire justification for believing $\mathrm{P}_2$ from $\mathrm{E}_2$. But it is intuitive that $s$ will acquire no justification for $\mathrm{Q}_2$ *in virtue of* her justification for believing $\mathrm{P}_2$ based on $\mathrm{E}_2$ and her knowledge of the inferential link between $\mathrm{P}_2$ and $\mathrm{Q}_2$. So, *Twins* instantiates transmission failure when $\mathrm{Q}_2$ is independently justified.
 
-An argument incapable of transmitting to its conclusion a *specific* justification for its premise(s)—e.g., a justification based on evidence $e$—may be able to transmit to the same conclusion a different justification for its premise(s)—e.g., one based on different evidence $e^*$. Replace for instance $\rE_2$ with
+An argument incapable of transmitting to its conclusion a *specific* justification for its premise(s)—e.g., a justification based on evidence $e$—may be able to transmit to the same conclusion a different justification for its premise(s)—e.g., one based on different evidence $e^*$. Replace for instance $\mathrm{E}_2$ with
 
-$\rE_2^*.$
+$\mathrm{E}_2^*.$
 
 This girl’s passport certifies she is Jessica.
 
-in *Twins*, $\rE_2^*$ can provide $s$ with justification for believing $\rP_2$ even if $s$ has no independent justification for $\rQ_2$. Suppose then that $s$ has no independent justification for $\rQ_2$, and that she acquires $\rE_2^*$. It is intuitive that $s$ will acquire justification from $\rE_2^*$ for $\rP_2$ that does transmit to $\rQ_2$. Now the inference from $\rP_2$ to $\rQ_2$ instantiates epistemic transmission.
+in *Twins*, $\mathrm{E}_2^*$ can provide $s$ with justification for believing $\mathrm{P}_2$ even if $s$ has no independent justification for $\mathrm{Q}_2$. Suppose then that $s$ has no independent justification for $\mathrm{Q}_2$, and that she acquires $\mathrm{E}_2^*$. It is intuitive that $s$ will acquire justification from $\mathrm{E}_2^*$ for $\mathrm{P}_2$ that does transmit to $\mathrm{Q}_2$. Now the inference from $\mathrm{P}_2$ to $\mathrm{Q}_2$ instantiates epistemic transmission.
 
 Although many of the epistemologists participating in the debate on epistemic transmission and transmission failure speak of transmission of *warrant*, rather than *justification*, almost all of them use the term ‘warrant’ to refer to some kind of epistemic justification (in Sect. 3.3 we will however consider an account of warrant transmission failure in which ‘warrant’ is interpreted differently.) Most epistemologists investigating epistemic transmission and transmission failure—e.g., Wright (2011, 2007, 2004, 2003, 2002 and 1985), Davies (2003, 2000 and 1998), Dretske (2005)[^dretske-2005], Pryor (2004)[^pryor-2004], Moretti (2012)[^moretti-2012] and Moretti & Piazza (2013)—broadly identify the epistemic property capable of being transmitted with *propositional* justification.[^note-3] Only a few authors explicitly focus on transmission of *doxastic* justification—e.g., Silins (2005)[^silins-2005], Davies (2009)[^davies-2009] and Tucker (2010a and 2010b [OIR]). In this entry we follow the majority in discussing transmission and transmission failure of justification as phenomena primarily pertaining to propositional justification. (See however the supplement on [Transmission of Propositional Justification *versus* Transmission of Doxastic Justification.](transmission-justification-warrant.propositional-doxastic.md))
 
@@ -130,57 +130,57 @@ Pritchard’s principle, to begin with, concerns (perceptual) knowledge and not 
 
 *Zebra*
 
-**$\rE_3$.**
+**$\mathrm{E}_3$.**
 
 The animals in the pen look like zebras.
 
-**$\rP_3$.**
+**$\mathrm{P}_3$.**
 
 The animals in the pen are zebras.
 
 Therefore:
 
-**$\rQ_3$.**
+**$\mathrm{Q}_3$.**
 
 The animals in the pen are not mules cleverly disguised to look like zebras.
 
-According to Pritchard, the evidence set of a normal zoo-goer standing before the zebra enclosure typically includes, above and beyond $\rE_3$, the background proposition that
+According to Pritchard, the evidence set of a normal zoo-goer standing before the zebra enclosure typically includes, above and beyond $\mathrm{E}_3$, the background proposition that
 
-**$(\rE_B)$**
+**$(\mathrm{E}_B)$**
 
 to disguise mules like zebras would be very costly and time-consuming, would bring no comparable benefit and would be relatively easy to unmask.
 
-Suppose $s$ knows $\rP_3$ on the basis of her evidence set, and competently deduces $\rQ_3$ from $\rP_3$ thereby coming to believe $\rQ_3$. Pritchard’s *evidential transmission principle* apparently accommodates the fact that $s$ thereby comes to know $\rQ_3$. For her evidence set—because of its inclusion of $\rE_B$—sufficiently supports $\rQ_3$. But the *principle of epistemic transmission* is not satisfied. Although
+Suppose $s$ knows $\mathrm{P}_3$ on the basis of her evidence set, and competently deduces $\mathrm{Q}_3$ from $\mathrm{P}_3$ thereby coming to believe $\mathrm{Q}_3$. Pritchard’s *evidential transmission principle* apparently accommodates the fact that $s$ thereby comes to know $\mathrm{Q}_3$. For her evidence set—because of its inclusion of $\mathrm{E}_B$—sufficiently supports $\mathrm{Q}_3$. But the *principle of epistemic transmission* is not satisfied. Although
 
 **(C1$_{\textit{Zebra}}$)**
 
-$s$ has justification for $\rP_3$ and
+$s$ has justification for $\mathrm{P}_3$ and
 
 **(C2$_{\textit{Zebra}}$)**
 
-she knows that $\rP_3$ entails $\rQ_3$,
+she knows that $\mathrm{P}_3$ entails $\mathrm{Q}_3$,
 
-she has justification for believing $\rQ_3$ in virtue of, not (C1$_{\textit{Zebra}}$) and (C2$_{\textit{Zebra}}$), but the independent support lent to it by $\rE_B$.
+she has justification for believing $\mathrm{Q}_3$ in virtue of, not (C1$_{\textit{Zebra}}$) and (C2$_{\textit{Zebra}}$), but the independent support lent to it by $\mathrm{E}_B$.
 
 Condition (C3) suffices to distinguish the notion of epistemic transmission from different notions in the neighborhood. However, as it stands, it is still unsuitable for the purpose to completely characterize epistemic transmission. The problem is that there are cases in which it is intuitive that the justification for $p$ based on $e$ transmits to $q$ even if (C3), strictly speaking, is *not* satisfied. These cases can be described as situations in which *only part* of the justification that $s$ has for $q$ is based on her justification for $p$ and her knowledge of the entailment from $p$ to $q$. Consider this example. Suppose you are traveling on a train heading to Edinburgh. At 16:00, as you enter Newcastle upon Tyne, you spot the train station sign. Then, at 16:05, the ticket controller tells you that you are not yet in Scotland. Now consider the following reasoning:
 
 *Journey*
 
-**$\rE_4$.**
+**$\mathrm{E}_4$.**
 
 At 16:05 the ticket controller tells you that you are not yet in Scotland.
 
-**$\rP_4$.**
+**$\mathrm{P}_4$.**
 
 You are not yet in Scotland.
 
 Therefore:
 
-**$\rQ_4$.**
+**$\mathrm{Q}_4$.**
 
 You are not yet in Edinburgh.
 
-As you learn $\rE_4$, given suitable background information, you get justification for $\rP_4$; moreover, to the extent to which you know that not being in Scotland is sufficient for not being in Edinburgh, you also acquire via transmission justification for $\rQ_4$. This additional justification is transmitted irrespective of the fact that you *already* have justification for $\rQ_4$, acquired by spotting the train station sign ‘Newcastle upon Tyne’. If (C3) were read as requiring that the *whole* of the justification available for a proposition $q$ were had in virtue of the satisfaction of (C1) and (C2), cases like these would become invisible.
+As you learn $\mathrm{E}_4$, given suitable background information, you get justification for $\mathrm{P}_4$; moreover, to the extent to which you know that not being in Scotland is sufficient for not being in Edinburgh, you also acquire via transmission justification for $\mathrm{Q}_4$. This additional justification is transmitted irrespective of the fact that you *already* have justification for $\mathrm{Q}_4$, acquired by spotting the train station sign ‘Newcastle upon Tyne’. If (C3) were read as requiring that the *whole* of the justification available for a proposition $q$ were had in virtue of the satisfaction of (C1) and (C2), cases like these would become invisible.
 
 A way to deal with this complication is to amend the tripartite analysis of epistemic transmission by turning (C3) into (C3$^{+}$), saying that *at least part* of the justification that $s$ has for $q$ has been achieved by her in virtue of the satisfaction of (C1) and (C2). Let us say that a justification for $q$ is an *additional* justification for $q$ whenever it is not a *first-time* justification for it. Condition (C3$^{+}$) can be reformulated as this disjunction:
 
@@ -220,21 +220,21 @@ Here is an example from Moretti (2012)[^moretti-2012]. Your background informati
 
 *Lottery*
 
-**$\rE_5$.**
+**$\mathrm{E}_5$.**
 
 The lottery winner’s passport certifies she was born in 1980.
 
-**$\rP_5$.**
+**$\mathrm{P}_5$.**
 
 The lottery’s winner was born in 1980.
 
 Therefore:
 
-**$\rQ_5$.**
+**$\mathrm{Q}_5$.**
 
 The lottery’s winner was not born in 1970.
 
-Given its high chance, $\rQ_5$ is already justified on your background information only. It is intuitive that as you learn $\rE_5$, you acquire an additional quantitatively strengthening justification for $\rQ_5$ via transmission. For your justification for $\rP_5$ transmitted to $\rQ_5$ is intuitively quantitatively stronger than your initial justification for $\rQ_5$.
+Given its high chance, $\mathrm{Q}_5$ is already justified on your background information only. It is intuitive that as you learn $\mathrm{E}_5$, you acquire an additional quantitatively strengthening justification for $\mathrm{Q}_5$ via transmission. For your justification for $\mathrm{P}_5$ transmitted to $\mathrm{Q}_5$ is intuitively quantitatively stronger than your initial justification for $\mathrm{Q}_5$.
 
 In many cases when $q$ receives via transmission from $p$ an additional independent justification, $q$ also receives a quantitatively strengthening justification. This is not always true though. For there seem to be cases in which an additional independent justification transmitted from $p$ to $q$ intuitively *lessens* an antecedent justification for $q$ (cf. Wright 2011)[^wright-2011].
 
@@ -298,25 +298,25 @@ The current literature treats transmission failure as a self-standing phenomenon
 
 The most trivial cases of transmission failure are such that (C3$^{+}$) is unsatisfied because (C1) or (C2) are unsatisfied, but it is also true that (C3$^{+}$) would have been satisfied if both (C1) and (C2) have been satisfied (cf. Tucker 2010b [OIR]). It deserves emphasis that these cases involve arguments that aren’t unsuitable for the purpose to transmit justification depending on evidence $e$: had the epistemic circumstances been congenial to the satisfaction of (C1) and (C2), these arguments would have transmitted the justification based on $e$ from $p$ to $q$. As we could put the point, these arguments are *transmissive* of the justification depending on $e$.[^note-4]
 
-Cases of transmission failure of a more interesting variety are those in which, regardless of the validity of closure of justification, (C3$^{+}$) isn’t satisfied because it could not have been satisfied, no matter whether or not (C1) and (C2) have been satisfied. These cases concern arguments *non-transmissive* of justification depending on a given evidence, i.e., arguments incapable of transmitting justification depending on that evidence under any epistemic circumstance. An example in point is *Twins*. Suppose first that $s$ has independent justification for $\rQ_2$. In those circumstances
+Cases of transmission failure of a more interesting variety are those in which, regardless of the validity of closure of justification, (C3$^{+}$) isn’t satisfied because it could not have been satisfied, no matter whether or not (C1) and (C2) have been satisfied. These cases concern arguments *non-transmissive* of justification depending on a given evidence, i.e., arguments incapable of transmitting justification depending on that evidence under any epistemic circumstance. An example in point is *Twins*. Suppose first that $s$ has independent justification for $\mathrm{Q}_2$. In those circumstances
 
 **(C1$_{\textit{Twins}}$)**
 
-$s$ has justification from $\rE_2$ for $\rP_2$.
+$s$ has justification from $\mathrm{E}_2$ for $\mathrm{P}_2$.
 
 Furthermore
 
 **(C2$_{\textit{Twins}}$)**
 
-$s$ does know that $\rP_2$ entails $\rQ_2$.
+$s$ does know that $\mathrm{P}_2$ entails $\mathrm{Q}_2$.
 
-However, $s$ hasn’t justification for $\rQ_2$ in virtue of the satisfaction of (C1$_{\textit{Twins}}$) and (C2$_{\textit{Twins}}$). So (C3$^{+}$) is not met. Suppose now that $s$ has no independent justification for $\rQ_2$. Then, it isn’t the case that
+However, $s$ hasn’t justification for $\mathrm{Q}_2$ in virtue of the satisfaction of (C1$_{\textit{Twins}}$) and (C2$_{\textit{Twins}}$). So (C3$^{+}$) is not met. Suppose now that $s$ has no independent justification for $\mathrm{Q}_2$. Then, it isn’t the case that
 
 **(C1$_{\textit{Twins}}$)**
 
-$s$ has justification from $\rE_2$ for $\rP_2$.
+$s$ has justification from $\mathrm{E}_2$ for $\mathrm{P}_2$.
 
-So, (C3$^{+}$) is not met either. Since there is no other possibility—either $s$ has independent justification for $\rQ_2$ or she doesn’t—it cannot be the case that $s$’s belief that $\rQ_2$ is justified *in virtue of* her justification for $\rP_2$ from $\rE_2$ and her knowledge that $\rP_2$ entails $\rQ_2$.
+So, (C3$^{+}$) is not met either. Since there is no other possibility—either $s$ has independent justification for $\mathrm{Q}_2$ or she doesn’t—it cannot be the case that $s$’s belief that $\mathrm{Q}_2$ is justified *in virtue of* her justification for $\mathrm{P}_2$ from $\mathrm{E}_2$ and her knowledge that $\mathrm{P}_2$ entails $\mathrm{Q}_2$.
 
 Note that none of the cases of transmission failure of justification considered above entails failure of epistemic closure. For in none of these cases $s$ has justification for believing $p, s$ knows that $p$ entails $q$, and $s$ fails to have justification for believing $q$.
 
@@ -338,35 +338,35 @@ Instantiating the *information-dependence template* appears sufficient for an ar
 
 *Twins*
 
-**$\rE_2$.**
+**$\mathrm{E}_2$.**
 
 This girl looks just like Jessica.
 
-**$\rP_2$.**
+**$\mathrm{P}_2$.**
 
 This girl is actually Jessica.
 
 Therefore:
 
-**$\rQ_2$.**
+**$\mathrm{Q}_2$.**
 
 This girl is not Jocelyn.
 
-Suppose $s$’s background information entails that Jessica and Jocelyn are indistinguishable twins. Imagine that $s$ acquires $\rE_2$. It is intuitive that $\rE_2$ could justify $\rP_2$ for $s$ only if $s$ had *independent* justification for believing $\rQ_2$ in the first instance. Thus, *Twins* instantiates the *information-dependence template*. Note that $s$ acquires first-time justification for $\rQ_2$ in *Twins* only if
+Suppose $s$’s background information entails that Jessica and Jocelyn are indistinguishable twins. Imagine that $s$ acquires $\mathrm{E}_2$. It is intuitive that $\mathrm{E}_2$ could justify $\mathrm{P}_2$ for $s$ only if $s$ had *independent* justification for believing $\mathrm{Q}_2$ in the first instance. Thus, *Twins* instantiates the *information-dependence template*. Note that $s$ acquires first-time justification for $\mathrm{Q}_2$ in *Twins* only if
 
 **(C1$_{\textit{Twins}}$)**
 
-$\rE_2$ gives her justification for $\rP_2$,
+$\mathrm{E}_2$ gives her justification for $\mathrm{P}_2$,
 
 **(C2$_{\textit{Twins}}$)**
 
-$s$ knows that $\rP_2$ entails $\rQ_2$ and
+$s$ knows that $\mathrm{P}_2$ entails $\mathrm{Q}_2$ and
 
 **(C3$^{\textrm{ft}}_{\textit{Twins}}$)**
 
-$s$ acquires first-time justification for believing $\rQ_2$ *in virtue of* (C1$_{\textit{Twins}}$) and (C2$_{\textit{Twins}}$).
+$s$ acquires first-time justification for believing $\mathrm{Q}_2$ *in virtue of* (C1$_{\textit{Twins}}$) and (C2$_{\textit{Twins}}$).
 
-The satisfaction of (C3$^{\textrm{ft}}_{\textit{Twins}}$) requires $s$’s justification for believing $\rQ_2$ *not* to be independent of $s$’s justification from $\rE_2$ for $\rP_2$. However, if (C1$_{\textit{Twins}}$) is true, the *informational-dependence template* requires $s$ to have justification for believing $\rQ_2$ *independently* of $s$’s justification from $\rE_2$ for $\rP_2$. Thus, when the *information-dependence template* is instantiated, (C1$_{\textit{Twins}}$) and (C3$^{\textrm{ft}}_{\textit{Twins}}$) cannot be satisfied at once. In general, no argument satisfying this template together with a given evidence will be transmissive of first-time justification based on that evidence.
+The satisfaction of (C3$^{\textrm{ft}}_{\textit{Twins}}$) requires $s$’s justification for believing $\mathrm{Q}_2$ *not* to be independent of $s$’s justification from $\mathrm{E}_2$ for $\mathrm{P}_2$. However, if (C1$_{\textit{Twins}}$) is true, the *informational-dependence template* requires $s$ to have justification for believing $\mathrm{Q}_2$ *independently* of $s$’s justification from $\mathrm{E}_2$ for $\mathrm{P}_2$. Thus, when the *information-dependence template* is instantiated, (C1$_{\textit{Twins}}$) and (C3$^{\textrm{ft}}_{\textit{Twins}}$) cannot be satisfied at once. In general, no argument satisfying this template together with a given evidence will be transmissive of first-time justification based on that evidence.
 
 One may wonder whether a deductive argument from $p$ to $q$ instantiating the *information-dependence template* is unable to transmit *additional* justification for $q$. The answer seems affirmative when the additional justification is *independent* justification. Suppose the *information-dependence template* is instantiated such that $s$’s justification for $p$ from $e$ depends on $s$’s independent justification for $q$. Note that $s$ acquires additional independent justification for $q$ only if
 
@@ -392,31 +392,31 @@ We have seen that non-transmissivity may depend on premise-circularity or relian
 
 *Soccer*
 
-**$\rE_6$.**
+**$\mathrm{E}_6$.**
 
 Jones has just kicked the ball between the white posts.
 
-**$\rP_6$.**
+**$\mathrm{P}_6$.**
 
 Jones has just scored a goal.
 
 Therefore:
 
-**$\rQ_6$.**
+**$\mathrm{Q}_6$.**
 
 A game of soccer is taking place.
 
-Suppose $s$ learns evidence $\rE_6$. On ordinary background information,
+Suppose $s$ learns evidence $\mathrm{E}_6$. On ordinary background information,
 
 **(C1$_{\textit{Socc}}$)**
 
-$\rE_6$ justifies $\rP_6$ for $s$,
+$\mathrm{E}_6$ justifies $\mathrm{P}_6$ for $s$,
 
 **(C2$_{\textit{Socc}}$)**
 
-$s$ knows that $\rP_6$ entails $\rQ_6$, and $\rE_6$ also justifies $\rQ_6$ for $s$.
+$s$ knows that $\mathrm{P}_6$ entails $\mathrm{Q}_6$, and $\mathrm{E}_6$ also justifies $\mathrm{Q}_6$ for $s$.
 
-It seems false, however, that $\rQ_6$ is justified for $s$ *in virtue of* the satisfaction of (C1$_{\textit{Socc}}$) and (C2$_{\textit{Socc}}$). Quite the reverse, $\rQ_6$ seems justified for $s$ by $\rE_6$ independently the satisfaction of (C1$_{\textit{Socc}}$) and (C2$_{\textit{Socc}}$). This is so because in the (imagined) actual scenario it seems true that $s$ would still possess a justification for $\rQ_6$ based on $\rE_6$ even if $\rE_6$ did *not* justify $\rP_6$ for $s$. In fact suppose $s$ had noticed that the referee’s assistant raised her flag to signal Jones’s off-side. Against this altered background information, $\rE_6$ would no longer justify $\rP_6$ for $s$ but it would still justify $\rQ_6$ for $s$. Thus, *Soccer* is non-transmissive of the justification depending on $\rE_6$. In general, no argument instantiating *indirectness* in relation to some evidence is transmissive of justification based on that evidence.
+It seems false, however, that $\mathrm{Q}_6$ is justified for $s$ *in virtue of* the satisfaction of (C1$_{\textit{Socc}}$) and (C2$_{\textit{Socc}}$). Quite the reverse, $\mathrm{Q}_6$ seems justified for $s$ by $\mathrm{E}_6$ independently the satisfaction of (C1$_{\textit{Socc}}$) and (C2$_{\textit{Socc}}$). This is so because in the (imagined) actual scenario it seems true that $s$ would still possess a justification for $\mathrm{Q}_6$ based on $\mathrm{E}_6$ even if $\mathrm{E}_6$ did *not* justify $\mathrm{P}_6$ for $s$. In fact suppose $s$ had noticed that the referee’s assistant raised her flag to signal Jones’s off-side. Against this altered background information, $\mathrm{E}_6$ would no longer justify $\mathrm{P}_6$ for $s$ but it would still justify $\mathrm{Q}_6$ for $s$. Thus, *Soccer* is non-transmissive of the justification depending on $\mathrm{E}_6$. In general, no argument instantiating *indirectness* in relation to some evidence is transmissive of justification based on that evidence.
 
 The *information-dependence template* and *indirectness* are diagnostics for a deductive argument’s inability to transmit the justification for its premise(s) $p$ based on evidence $e$ to its conclusion $q$, where $e$ is conceived of as a *believed* proposition capable of supplying *inferential* and (typically) *fallible* justification for $p$. (Note that even though $e$ is conceived of as a belief, the collateral information $i$, which is part of the *template*, doesn’t need to be believed on some views.) The justification for a proposition $p$ might come in other forms. For instance, it has been proposed that a proposition $p$ about the perceivable environment around the subject $s$ can be justified by the fact that $s$ *sees* that $p$ (where ‘*sees*’ is taken to be factive). In this case, $s$ is claimed to attain a kind of *non-inferential* and *infallible* justification for believing $p$. This view has been explored by *epistemological disjunctivists* (see for instance McDowell 1982, 1994 and 2008, and Pritchard 2007, 2008, 2009, 2011 and 2012a)[^mcdowell-1982][^mcdowell-1994][^mcdowell-2008][^pritchard-2007][^pritchard-2008][^pritchard-2009][^pritchard-2011][^pritchard-2012a].
 
@@ -446,69 +446,69 @@ To see how this template works, consider again the following triad:
 
 *Zebra*
 
-**$\rE_3$.**
+**$\mathrm{E}_3$.**
 
 The animals in the pen look like zebras.
 
-**$\rP_3$.**
+**$\mathrm{P}_3$.**
 
 The animals in the pen are zebras.
 
 Therefore:
 
-**$\rQ_3$.**
+**$\mathrm{Q}_3$.**
 
 The animals in the pen are not mules cleverly disguised to look like zebras.
 
-The justification from $\rE_3$ for $\rP_3$ arguably fails to transmit across the inference from $\rP_3$ to $\rQ_3$ because of the satisfaction of the *information-dependence template*. For it seems true that $s$ could acquire a justification for believing $\rP_3$ on the basis of $\rE_3$ only if $s$ had an independent justification for believing $\rQ_3$. Now suppose that $s$’s justification for $\rP_3$ is based on, not $\rE_3$ but $s$’s *seeing* that $\rP_3$. Let’s call *Zebra\** the corresponding variant of *Zebra*. Given the *non-inferential* nature of the justification considered for $\rP_3$, *Zebra\** could not instantiate the *information-dependence template*. However, it is easy to check that *Zebra\** instantiates the *disjunctive template*. To begin with,
+The justification from $\mathrm{E}_3$ for $\mathrm{P}_3$ arguably fails to transmit across the inference from $\mathrm{P}_3$ to $\mathrm{Q}_3$ because of the satisfaction of the *information-dependence template*. For it seems true that $s$ could acquire a justification for believing $\mathrm{P}_3$ on the basis of $\mathrm{E}_3$ only if $s$ had an independent justification for believing $\mathrm{Q}_3$. Now suppose that $s$’s justification for $\mathrm{P}_3$ is based on, not $\mathrm{E}_3$ but $s$’s *seeing* that $\mathrm{P}_3$. Let’s call *Zebra\** the corresponding variant of *Zebra*. Given the *non-inferential* nature of the justification considered for $\mathrm{P}_3$, *Zebra\** could not instantiate the *information-dependence template*. However, it is easy to check that *Zebra\** instantiates the *disjunctive template*. To begin with,
 
 **(D1$_{\textit{Zebra}}$)**
 
-$\rP_3$ entails $\rQ_3$;
+$\mathrm{P}_3$ entails $\mathrm{Q}_3$;
 
 **(D2$_{\textit{Zebra}}$)**
 
-$s$’s justification for believing $\rP_3$ is constituted by $s$’s seeing that $\rP_3$, which is subjectively indistinguishable from the state that $s$ would be in if it were true that $\rR_{\textit{Zebra}}$. the animals in the pen are mules cleverly disguised to look like zebras;
+$s$’s justification for believing $\mathrm{P}_3$ is constituted by $s$’s seeing that $\mathrm{P}_3$, which is subjectively indistinguishable from the state that $s$ would be in if it were true that $\mathrm{R}_{\textit{Zebra}}$. the animals in the pen are mules cleverly disguised to look like zebras;
 
 **(D3$_{\textit{Zebra}}$)**
 
-$\rR_{\textit{Zebra}}$ is incompatible with $\rP_3$; and, trivially,
+$\mathrm{R}_{\textit{Zebra}}$ is incompatible with $\mathrm{P}_3$; and, trivially,
 
 **(D4$_{\textit{Zebra}}$)**
 
-if $\rQ_3$ were false $\rR_{\textit{Zebra}}$ would be true.
+if $\mathrm{Q}_3$ were false $\mathrm{R}_{\textit{Zebra}}$ would be true.
 
-Since *Zebra\** instantiates the *disjunctive template*, it is non-transmissive of at least *first-time* justification. In fact note that $s$ acquires first-time justification for $\rQ_3$ in this case if and only if
+Since *Zebra\** instantiates the *disjunctive template*, it is non-transmissive of at least *first-time* justification. In fact note that $s$ acquires first-time justification for $\mathrm{Q}_3$ in this case if and only if
 
 **(C1$_{\textit{Zebra}}$)**
 
-$s$ has justification for $\rP_3$ based on seeing that $\rP_3$,
+$s$ has justification for $\mathrm{P}_3$ based on seeing that $\mathrm{P}_3$,
 
 **(C2$_{\textit{Zebra}}$)**
 
-$s$ knows that $\rP_3$ entails $\rQ_3$, and
+$s$ knows that $\mathrm{P}_3$ entails $\mathrm{Q}_3$, and
 
 **(C3$^{\textrm{ft}}_{\textit{Zebra}}$)**
 
-$s$ acquires first-time justification for believing $\rQ_3$ in virtue of (C1$_{\textit{Zebra}}$) and (C2$_{\textit{Zebra}}$).
+$s$ acquires first-time justification for believing $\mathrm{Q}_3$ in virtue of (C1$_{\textit{Zebra}}$) and (C2$_{\textit{Zebra}}$).
 
-Also note that (C3$^{\textrm{ft}}_{\textit{Zebra}}$) requires $s$’s justification for believing $\rQ_3$ *not* to be independent of $s$’s justification for $\rP_3$ based on seeing that $\rP_3$. However, if (C1$_{\textit{Zebra}}$) is true, the *disjunctive template* requires $s$ to have justification for believing $\rQ_3$ *independent* of $s$’s justification for $\rP_3$ based on her seeing that $\rP_3$. (For if $s$ could not independently exclude that $\rQ_3$ is false, given (D4), (D3) and (D2), $s$ could not exclude that the incompatible alternative $\rR_{\textit{Zebra}}$ to $\rP_3$, which $s$ cannot subjectively distinguish from $\rP_3$ on the ground of her seeing that $\rP_3$, is true.) Thus, when the *disjunctive template* is instantiated, (C1$_{\textit{Zebra}}$) and (C3$^{\textrm{ft}}_{\textit{Zebra}}$) cannot be satisfied at once.
+Also note that (C3$^{\textrm{ft}}_{\textit{Zebra}}$) requires $s$’s justification for believing $\mathrm{Q}_3$ *not* to be independent of $s$’s justification for $\mathrm{P}_3$ based on seeing that $\mathrm{P}_3$. However, if (C1$_{\textit{Zebra}}$) is true, the *disjunctive template* requires $s$ to have justification for believing $\mathrm{Q}_3$ *independent* of $s$’s justification for $\mathrm{P}_3$ based on her seeing that $\mathrm{P}_3$. (For if $s$ could not independently exclude that $\mathrm{Q}_3$ is false, given (D4), (D3) and (D2), $s$ could not exclude that the incompatible alternative $\mathrm{R}_{\textit{Zebra}}$ to $\mathrm{P}_3$, which $s$ cannot subjectively distinguish from $\mathrm{P}_3$ on the ground of her seeing that $\mathrm{P}_3$, is true.) Thus, when the *disjunctive template* is instantiated, (C1$_{\textit{Zebra}}$) and (C3$^{\textrm{ft}}_{\textit{Zebra}}$) cannot be satisfied at once.
 
 The disjunctive template has been criticized by McLaughlin (2003)[^mclaughlin-2003] on the ground that the template is instantiated whenever the justification for $p$ is fallible, i.e. compatible with $p$’s falsity. Here is an example from Brown (2004)[^brown-2004]. Take this deductive argument:
 
 *Fox*
 
-**$\rP_7$.**
+**$\mathrm{P}_7$.**
 
 The animal in the garbage is a fox.
 
 Therefore:
 
-**$\rQ_7$.**
+**$\mathrm{Q}_7$.**
 
 The animal in the garbage is not a cat.
 
-Suppose $s$ has a fallible justification for believing $\rP_7$ based on $s$’s *experience* as if the animal in the garbage is a fox. Take now $\rR_{\textit{fox}}$ to be $\rP_7$’s logical negation. Since the justification that $s$ has for $\rP_7$ is fallible, condition (D2) above is met *by default*. As one can easily check, conditions (D1), (D3), and (D4) are also met. So, *Fox* instantiates the *disjunctive template*. Yet it is intuitive that *Fox* does transmit justification to its conclusion.
+Suppose $s$ has a fallible justification for believing $\mathrm{P}_7$ based on $s$’s *experience* as if the animal in the garbage is a fox. Take now $\mathrm{R}_{\textit{fox}}$ to be $\mathrm{P}_7$’s logical negation. Since the justification that $s$ has for $\mathrm{P}_7$ is fallible, condition (D2) above is met *by default*. As one can easily check, conditions (D1), (D3), and (D4) are also met. So, *Fox* instantiates the *disjunctive template*. Yet it is intuitive that *Fox* does transmit justification to its conclusion.
 
 One could respond to McLaughlin that his objection is misplaced because the *disjunctive template* is meant to apply to *infallible*, and not fallible, justification. A more interesting response to McLaughlin is to refine some condition listed in the *disjunctive template* to block McLaughlin’s argument while letting this template account for transmission failure of both fallible and infallible justification. Wright (2011)[^wright-2011] for instance suggests replacing (D3) with the following condition:[^note-7]
 
@@ -518,7 +518,7 @@ $r$ is incompatible with some presupposition of the cognitive project of obtaini
 
 According to Wright’s (2011)[^wright-2011] characterization, a presupposition of a cognitive project is any condition such that doubting it before carrying out the project would rationally commit one to doubting the significance or competence of the project irrespective of its outcome.[^note-8] For a wide class of cognitive projects, examples of these presuppositions include: the normal and proper functioning of the relevant cognitive faculties, the reliability of utilized instruments, the obtaining of the circumstances congenial to the proposed method of investigation, the soundness of relevant principles of inference utilized in developing and collating one’s results, and so on.
 
-With (D3$^{*}$) in the place of (D3), *Fox* no longer instantiates the *disjunctive template*. For the truth of $\rR_{\textit{fox}}$, stating that the animal in the garbage is not a fox, appears to jeopardize no presupposition of the cognitive project of obtaining perceptual justification for $\rP_7$. Thus (D3$^{*}$) is not fulfilled. On the other hand, arguments that intuitively don’t transmit do satisfy (D3$^{*}$). Take *Zebra\**. In this case $\rR_{\textit{fox}}$ states that the animals in the pen are mules cleverly disguised to look like zebras. Since $\rR_{\textit{fox}}$ entails that conditions are unsuitable for attaining perceptual justification for believing $\rP_3$, $\rR_{\textit{fox}}$ looks incompatible with a presupposition of the cognitive project of obtaining perceptual justification for $\rP_3$. Thus, $\rR_{\textit{fox}}$ does satisfy (D3$^{*}$) in this case.
+With (D3$^{*}$) in the place of (D3), *Fox* no longer instantiates the *disjunctive template*. For the truth of $\mathrm{R}_{\textit{fox}}$, stating that the animal in the garbage is not a fox, appears to jeopardize no presupposition of the cognitive project of obtaining perceptual justification for $\mathrm{P}_7$. Thus (D3$^{*}$) is not fulfilled. On the other hand, arguments that intuitively don’t transmit do satisfy (D3$^{*}$). Take *Zebra\**. In this case $\mathrm{R}_{\textit{fox}}$ states that the animals in the pen are mules cleverly disguised to look like zebras. Since $\mathrm{R}_{\textit{fox}}$ entails that conditions are unsuitable for attaining perceptual justification for believing $\mathrm{P}_3$, $\mathrm{R}_{\textit{fox}}$ looks incompatible with a presupposition of the cognitive project of obtaining perceptual justification for $\mathrm{P}_3$. Thus, $\mathrm{R}_{\textit{fox}}$ does satisfy (D3$^{*}$) in this case.
 
 ### 3.3 Non-Standard Accounts
 
@@ -528,25 +528,25 @@ According to Smith (2009)[^smith-2009], epistemic justification requires *reliab
 
 *Zebra*
 
-**$\rE_3$.**
+**$\mathrm{E}_3$.**
 
 The animals in the pen look like zebras.
 
-**$\rP_3$.**
+**$\mathrm{P}_3$.**
 
 The animals in the pen are zebras.
 
 Therefore:
 
-**$\rQ_3$.**
+**$\mathrm{Q}_3$.**
 
 The animals in the pen are not mules cleverly disguised to look like zebras.
 
-$s$’s belief that $\rP_3$ is reliable in Smith’s sense when it is based on $s$’s belief that $\rE_3$. (Disguising mules to make them look like zebras is certainly an *abnormal* practice.) Thus, all possible $\rE_3$-worlds that are as normal as the truth of $\rE_3$ permits aren’t worlds in which the animals in the pen are cleverly disguised mules. Rather, they are $\rP_3$-worlds—i.e., worlds in which the animals in the pen *are* zebras.
+$s$’s belief that $\mathrm{P}_3$ is reliable in Smith’s sense when it is based on $s$’s belief that $\mathrm{E}_3$. (Disguising mules to make them look like zebras is certainly an *abnormal* practice.) Thus, all possible $\mathrm{E}_3$-worlds that are as normal as the truth of $\mathrm{E}_3$ permits aren’t worlds in which the animals in the pen are cleverly disguised mules. Rather, they are $\mathrm{P}_3$-worlds—i.e., worlds in which the animals in the pen *are* zebras.
 
-Smith describes two ways in which a belief can possess this property of being reliable. One is that a belief that $p$ has it in virtue of the modal relationship with its basis $e$. In this case, $e$ is a contributing reliable basis. Another possibility is when it is the content of the belief that $p$, rather than the belief’s modal relationship with its basis $e$, that guarantees by itself the belief’s reliability. In this case, $e$ is a non-contributing reliable basis. An example of the first kind is $s$’s belief that $\rP_3$, which is reliable because of its modal relationship with $\rE_3$. There are obviously many sufficiently normal worlds in which $\rP_3$ is false, but no sufficiently normal world in which $\rP_3$ is false and $\rE_3$ true. An example of the second kind is $s$’s belief that $\rQ_3$ as based on $\rE_3$. It is this belief’s content, and not its modal relationship with $\rE_3$, that guarantees its reliability. As Smith puts it, there are no sufficiently normal worlds in which $\rE_3$ is true and $\rQ_3$ is false, but this is simply because there are no sufficiently normal worlds in which $\rQ_3$ is false.
+Smith describes two ways in which a belief can possess this property of being reliable. One is that a belief that $p$ has it in virtue of the modal relationship with its basis $e$. In this case, $e$ is a contributing reliable basis. Another possibility is when it is the content of the belief that $p$, rather than the belief’s modal relationship with its basis $e$, that guarantees by itself the belief’s reliability. In this case, $e$ is a non-contributing reliable basis. An example of the first kind is $s$’s belief that $\mathrm{P}_3$, which is reliable because of its modal relationship with $\mathrm{E}_3$. There are obviously many sufficiently normal worlds in which $\mathrm{P}_3$ is false, but no sufficiently normal world in which $\mathrm{P}_3$ is false and $\mathrm{E}_3$ true. An example of the second kind is $s$’s belief that $\mathrm{Q}_3$ as based on $\mathrm{E}_3$. It is this belief’s content, and not its modal relationship with $\mathrm{E}_3$, that guarantees its reliability. As Smith puts it, there are no sufficiently normal worlds in which $\mathrm{E}_3$ is true and $\mathrm{Q}_3$ is false, but this is simply because there are no sufficiently normal worlds in which $\mathrm{Q}_3$ is false.
 
-According to Smith, a deductive inference from $p$ to $q$ fails to transmit to $q$ justification relative to $p$’s basis $e$, if $e$ is a contributing reliable basis for believing $p$ but is a non-contributing reliable basis for believing $q$. In this case the inference fails to *explain* $q$’s reliability: if $s$ deduced one proposition from another, she would reliably believe $q$, but not—not even in part—in virtue of having inferred $q$ from $p$ (as held on the basis of $e)$. *Zebra* fails to transmit to $\rQ_3$ justification relative to $\rP_3$’s basis $\rE_3$ in this sense.[^note-9]
+According to Smith, a deductive inference from $p$ to $q$ fails to transmit to $q$ justification relative to $p$’s basis $e$, if $e$ is a contributing reliable basis for believing $p$ but is a non-contributing reliable basis for believing $q$. In this case the inference fails to *explain* $q$’s reliability: if $s$ deduced one proposition from another, she would reliably believe $q$, but not—not even in part—in virtue of having inferred $q$ from $p$ (as held on the basis of $e)$. *Zebra* fails to transmit to $\mathrm{Q}_3$ justification relative to $\mathrm{P}_3$’s basis $\mathrm{E}_3$ in this sense.[^note-9]
 
 Let’s turn to Alspector-Kelly (2015)[^alspector-kelly-2015]. As we have seen, Wright’s analysis of failure of warrant transmission interprets the epistemic good whose transmission is in question as, roughly, the same as epistemic justification.[^note-10] By so doing, Wright departs from Plantinga’s (1993a, 1993b)[^plantinga-1993a][^plantinga-1993b] influential understanding of warrant as the epistemic quality that (whatever it is) suffices to turn true belief into knowledge. One might wonder, however, if there are deductive arguments incapable of transmitting warrant in Plantinga’s sense. (Hereafter we use ‘warrant’ only to refer to Plantinga’s warrant.) Alspector-Kelly answers this question affirmatively contending that certain arguments cannot transmit warrant because the cognitive project of establishing their conclusion via inferring it from their premise is *procedurally self-defeating.*
 
@@ -554,7 +554,7 @@ Alspector-Kelly follows Wright (2012)[^wright-2012] in characterizing a cognitiv
 
 Enabling conditions can be *opaque*. An enabling condition of a cognitive project is opaque, relative to some actual or possible result, if it is the case that whenever the execution of the associated procedure yields this result, it would have produced the same result had the condition been unfulfilled. The enabling condition that $o$ be illuminated of the cognitive project just considered is not opaque, since looking at $o$ never produces the same response about $o$’s color when $o$ is illuminated and when it isn’t. (In the second case, it produces *no* response.)
 
-Now consider the cognitive project of establishing by sight whether ($\rP_3)$ the animals enclosed in the pen are zebras. An enabling condition of this project states that ($\rQ_3)$ the animals in the pen are not mules disguised to look like zebras. For one couldn’t learn whether $\rP_3$ is true by looking, if $\rQ_3$were true. $\rQ_3$ is opaque with respect to the possible outcome that $\rP_3$. In fact, suppose $\rQ_3$ is satisfied because the pen contains (undisguised) zebras. In this case, looking at them will attest they are zebras, and the execution of the procedure associated with this project will yield the outcome that $\rP_3$. But this is exactly the outcome that would be generated by the execution of the same procedure if $\rQ_3$ were *not* satisfied. In this case too, looking at the animals would produce the response that $\rP_3$.
+Now consider the cognitive project of establishing by sight whether ($\mathrm{P}_3)$ the animals enclosed in the pen are zebras. An enabling condition of this project states that ($\mathrm{Q}_3)$ the animals in the pen are not mules disguised to look like zebras. For one couldn’t learn whether $\mathrm{P}_3$ is true by looking, if $\mathrm{Q}_3$were true. $\mathrm{Q}_3$ is opaque with respect to the possible outcome that $\mathrm{P}_3$. In fact, suppose $\mathrm{Q}_3$ is satisfied because the pen contains (undisguised) zebras. In this case, looking at them will attest they are zebras, and the execution of the procedure associated with this project will yield the outcome that $\mathrm{P}_3$. But this is exactly the outcome that would be generated by the execution of the same procedure if $\mathrm{Q}_3$ were *not* satisfied. In this case too, looking at the animals would produce the response that $\mathrm{P}_3$.
 
 We can now elucidate the notion of a *procedurally self-defeating* cognitive project. The distinguishing feature of any project of this type is that it seeks to answer the question whether an *opaque* enabling condition—call it ‘$q$’—of the project itself is fulfilled. A project of this type has the defect that it necessarily produces the response that $q$ is fulfilled when $q$ is unfulfilled. Given this, it is intuitive that it cannot yield warrant to believe $q$.
 
@@ -562,9 +562,9 @@ As an example of a procedurally self-defeating project, consider trying to answe
 
 Alspector-Kelly contends that arguments like *Zebra* don’t transmit warrant because the cognitive project of determining inferentially whether their conclusion is true is procedurally self-defeating in the sense advertised. Let’s apply the explanation to *Zebra*.
 
-Imagine you carry out *Zebra*. This initially commits you to executing the project of establishing whether $\rP_3$ by looking. Suppose you get $\rE_3$ and hence $\rP_3$ as an outcome. As we have seen, $\rQ_3$ is an opaque enabling condition relative to the outcome $\rP_3$ of the cognitive project you have executed. Imagine that now, having received $\rP_3$ as a response to your first question, you embark in the second project which carrying out *Zebra* commits you to: establishing whether $\rQ_3$ is true by inference from $\rP_3$. This project appears doomed.
+Imagine you carry out *Zebra*. This initially commits you to executing the project of establishing whether $\mathrm{P}_3$ by looking. Suppose you get $\mathrm{E}_3$ and hence $\mathrm{P}_3$ as an outcome. As we have seen, $\mathrm{Q}_3$ is an opaque enabling condition relative to the outcome $\mathrm{P}_3$ of the cognitive project you have executed. Imagine that now, having received $\mathrm{P}_3$ as a response to your first question, you embark in the second project which carrying out *Zebra* commits you to: establishing whether $\mathrm{Q}_3$ is true by inference from $\mathrm{P}_3$. This project appears doomed.
 
-$\rQ_3$ is an enabling condition of the initial project of determining whether $\rP_3$, which is opaque with respect to the very *premise* $\rP_3$. It follows from this that $\rQ_3$ is also an enabling condition of the second project. For if $\rQ_3$ were unfulfilled, you couldn’t learn $\rP_3$ and, *a fortiori,* you couldn’t learn anything else—$\rQ_3$ included—by inference from $\rP_3$. Another consequence is that $\rQ_3$ is an enabling condition of the second project that is *opaque* relative to the very outcome that $\rQ_3$. Suppose first that $\rQ_3$ is true and that, having visually inspected the pen, you have verified $\rP_3$. You then execute the inferential procedure associated with the second project and produce the outcome that $\rQ_3$. Now consider the case in which $\rQ_3$ is false. Looking into the pen still generates the outcome that $\rP_3$ is true. Thus, when you execute the procedure associated with the second project, you still infer that $\rQ_3$ is true. Since you would get the result that $\rQ_3$ is true even if $\rQ_3$ were false, the second project is procedurally self-defeating. In conclusion, carrying out *Zebra* commits you to executing a project that cannot generate warrant for believing its conclusion $\rQ_3$. This explanation of non-transmissivity generalizes to all structurally similar arguments.
+$\mathrm{Q}_3$ is an enabling condition of the initial project of determining whether $\mathrm{P}_3$, which is opaque with respect to the very *premise* $\mathrm{P}_3$. It follows from this that $\mathrm{Q}_3$ is also an enabling condition of the second project. For if $\mathrm{Q}_3$ were unfulfilled, you couldn’t learn $\mathrm{P}_3$ and, *a fortiori,* you couldn’t learn anything else—$\mathrm{Q}_3$ included—by inference from $\mathrm{P}_3$. Another consequence is that $\mathrm{Q}_3$ is an enabling condition of the second project that is *opaque* relative to the very outcome that $\mathrm{Q}_3$. Suppose first that $\mathrm{Q}_3$ is true and that, having visually inspected the pen, you have verified $\mathrm{P}_3$. You then execute the inferential procedure associated with the second project and produce the outcome that $\mathrm{Q}_3$. Now consider the case in which $\mathrm{Q}_3$ is false. Looking into the pen still generates the outcome that $\mathrm{P}_3$ is true. Thus, when you execute the procedure associated with the second project, you still infer that $\mathrm{Q}_3$ is true. Since you would get the result that $\mathrm{Q}_3$ is true even if $\mathrm{Q}_3$ were false, the second project is procedurally self-defeating. In conclusion, carrying out *Zebra* commits you to executing a project that cannot generate warrant for believing its conclusion $\mathrm{Q}_3$. This explanation of non-transmissivity generalizes to all structurally similar arguments.
 
 ## 4. Applications
 
@@ -576,53 +576,53 @@ Much of the contemporary debate on Moore’s proof of an external world (see Moo
 
 *Moore*
 
-**$\rE_8$.**
+**$\mathrm{E}_8$.**
 
 My experience is in all respects as of a hand held up in front of my face.
 
-**$\rP_8$.**
+**$\mathrm{P}_8$.**
 
 Here is a hand.
 
 Therefore:
 
-**$\rQ_8$.**
+**$\mathrm{Q}_8$.**
 
 There is a material world (since any hand is a material object existing in space).
 
-Evidence $\rE_8$ in *Moore* is constituted by a proposition *believed* by $s$. One might suggest, however, that this is a misinterpretation of Moore’s proof (and variants of it that we shall consider shortly). One might argue that what is meant to give $s$ justification for believing $\rP_8$ is $s$’s *experience* of a hand. Nevertheless, most of the epistemologists participating in this debate implicitly or explicitly assume that one’s experience as if $p$ and one’s belief that one has an experience as if $p$ have the same justifying power (cf. White 2006 and Silins 2007)[^silins-2007][^white-2006].
+Evidence $\mathrm{E}_8$ in *Moore* is constituted by a proposition *believed* by $s$. One might suggest, however, that this is a misinterpretation of Moore’s proof (and variants of it that we shall consider shortly). One might argue that what is meant to give $s$ justification for believing $\mathrm{P}_8$ is $s$’s *experience* of a hand. Nevertheless, most of the epistemologists participating in this debate implicitly or explicitly assume that one’s experience as if $p$ and one’s belief that one has an experience as if $p$ have the same justifying power (cf. White 2006 and Silins 2007)[^silins-2007][^white-2006].
 
 Many philosophers find Moore’s proof unsuccessful. Philosophers have proposed explanations of this impression according to which *Moore* is non-transmissive in some of the senses described in Sect. 3 (see mainly Wright 1985, 2002, 2007 and 2011)[^wright-1985][^wright-2002][^wright-2007][^wright-2011].[^note-11]A different explanation is that Moore’s proof does transmit justification but is dialectically ineffective (see mainly Pryor 2004)[^pryor-2004].
 
-According to Wright, there exist *cornerstone propositions* (or simply *cornerstones*), where $c$ is a cornerstone for an area of discourse $d$ just in case for any proposition $p$ belonging to $d, p$ could not be justified for any subject $s$ if $s$ had no independent justification for accepting $c$ (see mainly Wright 2004)[^wright-2004].[^note-12] Cornerstones for the area of discourse about perceivable things are for instance the *logical negations of skeptical conjectures*, such as the proposition that one’s experiences are nothing but one’s hallucinations caused by a Cartesian demon or the Matrix. Wright contends that the conclusion $\rQ_8$ of *Moore* is also a cornerstone for the area of discourse about perceivable things. Adapting terminology introduced by Pryor (2004)[^pryor-2004], Wright’s conception of the architecture of perceptual justification thus treats $\rQ_8$ *conservatively* with respect to any perceptual hypothesis $p$: if $s$ had no independent justification for $\rQ_8$, no proposition $e$ describing an apparent perception could supply $s$ with *prima facie* justification for any perceptual hypothesis $p$. It follows from this that *Moore* instantiates the *information-dependence template* considered in Sect. 3.2. For $\rQ_8$ is part of the collateral information which $s$ needs independent justification for if $s$ is to receive some justification for $\rP_8$ from $\rE_8$. Hence *Moore* is non-transmissive (see mainly Wright 2002)[^wright-2002]. Note that the thesis that Moore’s proof is epistemologically useless because non-transmissive in this sense is compatible with the claim that by learning $\rE_8, s$ does acquire a justification for believing $\rP_8$. For instance, Wright (2004)[^wright-2004] contends that we all have a special kind of *non-evidential* justification, which he calls *entitlement*, for accepting $\rQ_8$ as well as other cornerstones in general.[^note-13] So, by learning $\rE_8$ we do acquire justification for $\rP_8$. Wright’s analysis of Moore’s proof and Wright’s conservatism have mostly been criticized in conjunction with his theory of entitlement. A presentation of these objections is beyond the scope of this entry. (See however Davies 2004; Pritchard 2005; Jenkins 2007. For a defense of Wright’s views see for instance Neta 2007 and Wright 2014.)[^davies-2004][^jenkins-2007][^neta-2007][^pritchard-2005][^wright-2007][^wright-2014]
+According to Wright, there exist *cornerstone propositions* (or simply *cornerstones*), where $c$ is a cornerstone for an area of discourse $d$ just in case for any proposition $p$ belonging to $d, p$ could not be justified for any subject $s$ if $s$ had no independent justification for accepting $c$ (see mainly Wright 2004)[^wright-2004].[^note-12] Cornerstones for the area of discourse about perceivable things are for instance the *logical negations of skeptical conjectures*, such as the proposition that one’s experiences are nothing but one’s hallucinations caused by a Cartesian demon or the Matrix. Wright contends that the conclusion $\mathrm{Q}_8$ of *Moore* is also a cornerstone for the area of discourse about perceivable things. Adapting terminology introduced by Pryor (2004)[^pryor-2004], Wright’s conception of the architecture of perceptual justification thus treats $\mathrm{Q}_8$ *conservatively* with respect to any perceptual hypothesis $p$: if $s$ had no independent justification for $\mathrm{Q}_8$, no proposition $e$ describing an apparent perception could supply $s$ with *prima facie* justification for any perceptual hypothesis $p$. It follows from this that *Moore* instantiates the *information-dependence template* considered in Sect. 3.2. For $\mathrm{Q}_8$ is part of the collateral information which $s$ needs independent justification for if $s$ is to receive some justification for $\mathrm{P}_8$ from $\mathrm{E}_8$. Hence *Moore* is non-transmissive (see mainly Wright 2002)[^wright-2002]. Note that the thesis that Moore’s proof is epistemologically useless because non-transmissive in this sense is compatible with the claim that by learning $\mathrm{E}_8, s$ does acquire a justification for believing $\mathrm{P}_8$. For instance, Wright (2004)[^wright-2004] contends that we all have a special kind of *non-evidential* justification, which he calls *entitlement*, for accepting $\mathrm{Q}_8$ as well as other cornerstones in general.[^note-13] So, by learning $\mathrm{E}_8$ we do acquire justification for $\mathrm{P}_8$. Wright’s analysis of Moore’s proof and Wright’s conservatism have mostly been criticized in conjunction with his theory of entitlement. A presentation of these objections is beyond the scope of this entry. (See however Davies 2004; Pritchard 2005; Jenkins 2007. For a defense of Wright’s views see for instance Neta 2007 and Wright 2014.)[^davies-2004][^jenkins-2007][^neta-2007][^pritchard-2005][^wright-2007][^wright-2014]
 
-As anticipated, other philosophers contend that Moore’s proof does transmit justification and that its ineffectiveness has a different explanation. An important conception of the architecture of perceptual justification, called *dogmatism* in Pryor (2000, 2004)[^pryor-2000][^pryor-2004], embraces a generalized form of *liberalism* about perceptual justification. This form of liberalism is opposed to Wright’s *conservatism*, and claims that to have *prima facie* perceptual justification for believing $p$ from an apparent perception that $p, s$ doesn’t need independent justification for believing the negation of skeptical conjectures or non-perceiving hypotheses like $\notQ_8$. This is so, for the dogmatist, because our experiences give us *immediate* and *prima facie* justification for believing their contents. Saying that perceptual justification is immediate is saying that it doesn’t presuppose—not even in part—justification for anything else. Saying that justification is prima facie is saying that it can be defeated by additional evidence. Our perceptual justification would be defeated, for example, by evidence that a relevant non-perceiving hypothesis is true or just as probable as its negation. For instance, $s$’s perceptual justification for $\rP_8$ would be defeated by evidence that $\notQ_8$ is true, or that $\rQ_8$ and $\notQ_8$ are equally probable. On this point the dogmatist and Wright do agree. They disagree on whether $s$’s perceptual justification for $\rP_8$ requires independent justification for believing or accepting $\rQ_8$. The dogmatist denies that $s$ needs that independent justification. Thus, according to the dogmatist, Moore’s proof *transmits* the perceptual justification available for its premise to the conclusion.[^note-14]
+As anticipated, other philosophers contend that Moore’s proof does transmit justification and that its ineffectiveness has a different explanation. An important conception of the architecture of perceptual justification, called *dogmatism* in Pryor (2000, 2004)[^pryor-2000][^pryor-2004], embraces a generalized form of *liberalism* about perceptual justification. This form of liberalism is opposed to Wright’s *conservatism*, and claims that to have *prima facie* perceptual justification for believing $p$ from an apparent perception that $p, s$ doesn’t need independent justification for believing the negation of skeptical conjectures or non-perceiving hypotheses like $\textrm{Not-Q}_8$. This is so, for the dogmatist, because our experiences give us *immediate* and *prima facie* justification for believing their contents. Saying that perceptual justification is immediate is saying that it doesn’t presuppose—not even in part—justification for anything else. Saying that justification is prima facie is saying that it can be defeated by additional evidence. Our perceptual justification would be defeated, for example, by evidence that a relevant non-perceiving hypothesis is true or just as probable as its negation. For instance, $s$’s perceptual justification for $\mathrm{P}_8$ would be defeated by evidence that $\textrm{Not-Q}_8$ is true, or that $\mathrm{Q}_8$ and $\textrm{Not-Q}_8$ are equally probable. On this point the dogmatist and Wright do agree. They disagree on whether $s$’s perceptual justification for $\mathrm{P}_8$ requires independent justification for believing or accepting $\mathrm{Q}_8$. The dogmatist denies that $s$ needs that independent justification. Thus, according to the dogmatist, Moore’s proof *transmits* the perceptual justification available for its premise to the conclusion.[^note-14]
 
-The dogmatist argues (or may argue), however, that Moore’s proof is *dialectically* flawed (cf. Pryor 2004)[^pryor-2004]. The contention is that Moore’s is unsuccessful because it is useless for the purpose to convince the idealist or the external world skeptic that there is an external (material) world. In short, neither the idealist nor the global skeptic believes that there is an external world. Since they don’t believe $\rQ_8$, they are rationally required to distrust any *perceptual* evidence offered in favor of $\rP_8$ in the first instance. For this reason they both will reject Moore’s proof as one based on an unjustified premise.[^note-15] Moretti (2014)[^moretti-2014] suggests that the dogmatist could alternatively contend that Moore’s proof is non-transmissive because $s$’s experience of a hand gives $s$ *immediate* justification for believing both the premise $\rP_8$ and the *conclusion* $\rQ_8$ of the proof at once. According to this diagnosis, Moore’s proof is *epistemically* flawed because it instantiates a variant of *indirectness* (in which the evidence is an *experience* of a hand). Pryor’s analysis of Moore’s proof has principally been criticized in conjunction with his liberalism in epistemology of perception. (See Cohen 2002, 2005; Schiffer 2004; Wright 2007; White 2006; Siegel & Silins 2015.)[^cohen-2002][^cohen-2005][^schiffer-2004][^siegel-2015][^white-2006][^wright-2007]
+The dogmatist argues (or may argue), however, that Moore’s proof is *dialectically* flawed (cf. Pryor 2004)[^pryor-2004]. The contention is that Moore’s is unsuccessful because it is useless for the purpose to convince the idealist or the external world skeptic that there is an external (material) world. In short, neither the idealist nor the global skeptic believes that there is an external world. Since they don’t believe $\mathrm{Q}_8$, they are rationally required to distrust any *perceptual* evidence offered in favor of $\mathrm{P}_8$ in the first instance. For this reason they both will reject Moore’s proof as one based on an unjustified premise.[^note-15] Moretti (2014)[^moretti-2014] suggests that the dogmatist could alternatively contend that Moore’s proof is non-transmissive because $s$’s experience of a hand gives $s$ *immediate* justification for believing both the premise $\mathrm{P}_8$ and the *conclusion* $\mathrm{Q}_8$ of the proof at once. According to this diagnosis, Moore’s proof is *epistemically* flawed because it instantiates a variant of *indirectness* (in which the evidence is an *experience* of a hand). Pryor’s analysis of Moore’s proof has principally been criticized in conjunction with his liberalism in epistemology of perception. (See Cohen 2002, 2005; Schiffer 2004; Wright 2007; White 2006; Siegel & Silins 2015.)[^cohen-2002][^cohen-2005][^schiffer-2004][^siegel-2015][^white-2006][^wright-2007]
 
-Some authors (e.g., Wright 2003; Pryor 2004; White 2006; Silins 2007; Neta 2010)[^neta-2010][^pryor-2004][^silins-2007][^white-2006][^wright-2003] have investigated whether certain *variants* of Moore are transmissive of justification. These arguments start from a premise like $\rP_8$, describing a (supposed) perceivable state of affairs of the external world, and deduce from it the logical negation of a relevant *skeptical conjecture*. Consider for example the variant of *Moore* that starts from $\rP_8$ and replaces $\rQ_8$ with:
+Some authors (e.g., Wright 2003; Pryor 2004; White 2006; Silins 2007; Neta 2010)[^neta-2010][^pryor-2004][^silins-2007][^white-2006][^wright-2003] have investigated whether certain *variants* of Moore are transmissive of justification. These arguments start from a premise like $\mathrm{P}_8$, describing a (supposed) perceivable state of affairs of the external world, and deduce from it the logical negation of a relevant *skeptical conjecture*. Consider for example the variant of *Moore* that starts from $\mathrm{P}_8$ and replaces $\mathrm{Q}_8$ with:
 
-$\rQ_8^*$.
+$\mathrm{Q}_8^*$.
 
 It is not the case that I am a handless brain in a vat fed with the hallucination of a hand held up in front of my face.
 
 Let’s call *Moore\** this variant of *Moore*. While dogmatists *à la* Pryor argue that *Moore\** is transmissive but dialectically flawed (cf. Pryor 2004)[^pryor-2004], conservatives *à la* Wright contend that it is non-transmissive (cf. Wright 2007)[^wright-2007]. Although it remains very controversial whether or not *Moore* is transmissive, epistemologists have found some *prima facie* reason to think that arguments like *Moore\** are non-transmissive.
 
-An important difference between *Moore* and *Moore\** is this: whereas the logical negation of $\rQ_8$ does *not* explain the evidential statement $\rE_8$ (“My experience is in all respects as of a hand held up in front of my face”) adduced in support of $\rP_8$, the logical negation of $\rQ_8^*$—$\notQ_8^*$—somewhat *explains* $\rE_8$. Since $\notQ_8^*$ provides a potential explanation of $\rE_8$, is it intuitive that $\rE_8$ is *evidence* (perhaps very week) for believing $\notQ_8^*$. It is easy to conclude from this that $s$ cannot acquire justification for believing $\rQ_8^*$ via transmission through *Moore\** upon learning $\rE_8$. For it is intuitive that if this were the case, $\rE_8$ should count as evidence for $\rQ_8^*$. But this is impossible: one and the same proposition cannot simultaneously be evidence for a hypothesis and its logical negation. By formalizing intuitions of this type, White (2006)[^white-2006] has put forward a simple Bayesian argument to the effect that *Moore\** and similar variants of *Moore* are not transmissive of justification.[^note-16] (See Silins 2007 for discussion. For responses to White, see Weatherson 2007; Kung 2010; Moretti 2015.)[^kung-2010][^moretti-2015][^silins-2007][^weatherson-2007]
+An important difference between *Moore* and *Moore\** is this: whereas the logical negation of $\mathrm{Q}_8$ does *not* explain the evidential statement $\mathrm{E}_8$ (“My experience is in all respects as of a hand held up in front of my face”) adduced in support of $\mathrm{P}_8$, the logical negation of $\mathrm{Q}_8^*$—$\textrm{Not-Q}_8^*$—somewhat *explains* $\mathrm{E}_8$. Since $\textrm{Not-Q}_8^*$ provides a potential explanation of $\mathrm{E}_8$, is it intuitive that $\mathrm{E}_8$ is *evidence* (perhaps very week) for believing $\textrm{Not-Q}_8^*$. It is easy to conclude from this that $s$ cannot acquire justification for believing $\mathrm{Q}_8^*$ via transmission through *Moore\** upon learning $\mathrm{E}_8$. For it is intuitive that if this were the case, $\mathrm{E}_8$ should count as evidence for $\mathrm{Q}_8^*$. But this is impossible: one and the same proposition cannot simultaneously be evidence for a hypothesis and its logical negation. By formalizing intuitions of this type, White (2006)[^white-2006] has put forward a simple Bayesian argument to the effect that *Moore\** and similar variants of *Moore* are not transmissive of justification.[^note-16] (See Silins 2007 for discussion. For responses to White, see Weatherson 2007; Kung 2010; Moretti 2015.)[^kung-2010][^moretti-2015][^silins-2007][^weatherson-2007]
 
-From the above analysis it is easy to conclude that the *information-dependence template* is satisfied by *Moore\** and akin proofs. In fact note that if $\rE_8$ is evidence for both $\rP_8$ and $\notQ_8^*$, it seems correct to say that $s$ can acquire a justification for believing $\rP_8$ only if $s$ has independent justification for *disbelieving* $\notQ_8^*$ and thus *believing* $\rQ_8^*$. Since $\notQ_8^*$ counts as a *non-perceiving* hypothesis for Pryor, this gives us a reason to doubt dogmatism (cf. White 2006)[^white-2006].[^note-17]
+From the above analysis it is easy to conclude that the *information-dependence template* is satisfied by *Moore\** and akin proofs. In fact note that if $\mathrm{E}_8$ is evidence for both $\mathrm{P}_8$ and $\textrm{Not-Q}_8^*$, it seems correct to say that $s$ can acquire a justification for believing $\mathrm{P}_8$ only if $s$ has independent justification for *disbelieving* $\textrm{Not-Q}_8^*$ and thus *believing* $\mathrm{Q}_8^*$. Since $\textrm{Not-Q}_8^*$ counts as a *non-perceiving* hypothesis for Pryor, this gives us a reason to doubt dogmatism (cf. White 2006)[^white-2006].[^note-17]
 
 Coliva (2012, 2015)[^coliva-2012][^coliva-2015] defends a view—baptized by her *moderatism*—that aims to be a middle way between Wright’s conservatism and Pryor’s dogmatism. The moderate contends—against the conservative—that cornerstones cannot be justified and that to possess perceptual justification $s$ needs no justification for accepting any cornerstones. On the other hand, the moderate claims—against the dogmatist—that to possess perceptual justification $s$ needs to *assume* (without justification) relevant cornerstones.[^note-18] By relying on her variant of the *information-dependent template* described in Sect. 3.2, Coliva concludes that neither *Moore* nor any proof like *Moore\** is transmissive. (For a critical discussion of moderatism see Avnur 2017; Baghramian 2017; Millar 2017; Volpe 2017; Coliva 2017.)[^avnur-2017][^baghramian-2017][^coliva-2017][^millar-2017][^volpe-2017]
 
-Epistemological disjunctivists like McDowell and Pritchard have argued that in paradigmatic cases of perceptual knowledge, what is meant to give $s$ justification for believing $\rP_8$ is, not $\rE_8$, but $s$’s factive state of seeing that $\rP_8$. This seems to have consequences for the question whether *Moore\** transmits propositional justification. Pritchard explicitly defends the claim that when $s$ sees that $\rP_8$, thereby learning that $\rP_8, s$ can come to know by inference from $\rP_8$ the negation of any skeptical hypothesis inconsistent with $\rP_8$, like $\rQ_8^*$ (cf. Pritchard 2012a: 129–30)[^pritchard-2012a]. This may encourage the belief that, for Pritchard, *Moore\** can transmit the justification for $\rP_8$, based on *s’*s seeing that $\rP_8$, to $\rQ_8^*$ (see Lockhart 2018 for an explicit argument to this effect)[^lockhart-2018]. This claim must however be handled with some care.
+Epistemological disjunctivists like McDowell and Pritchard have argued that in paradigmatic cases of perceptual knowledge, what is meant to give $s$ justification for believing $\mathrm{P}_8$ is, not $\mathrm{E}_8$, but $s$’s factive state of seeing that $\mathrm{P}_8$. This seems to have consequences for the question whether *Moore\** transmits propositional justification. Pritchard explicitly defends the claim that when $s$ sees that $\mathrm{P}_8$, thereby learning that $\mathrm{P}_8, s$ can come to know by inference from $\mathrm{P}_8$ the negation of any skeptical hypothesis inconsistent with $\mathrm{P}_8$, like $\mathrm{Q}_8^*$ (cf. Pritchard 2012a: 129–30)[^pritchard-2012a]. This may encourage the belief that, for Pritchard, *Moore\** can transmit the justification for $\mathrm{P}_8$, based on *s’*s seeing that $\mathrm{P}_8$, to $\mathrm{Q}_8^*$ (see Lockhart 2018 for an explicit argument to this effect)[^lockhart-2018]. This claim must however be handled with some care.
 
-As we have seen in Sect. 2, Pritchard contends that when one knows $p$ on the basis of evidence $e$, one can know $p$’s consequence $q$ by inference from $p$ only if $e$ sufficiently supports $q$. For Pritchard this condition is met when $s$’s support for believing $\rP_8$ is constituted by $s$’s seeing that $\rP_8, s$’s epistemic situation is objectively good (i.e., $s$’s cognitive faculties are working properly in a cooperative environment) and the skeptical hypothesis ruled out by $\rQ_8^*$ has not been epistemically motivated. For, in this case, $s$ has a reflectively accessible *factive* support for believing $\rP_8$ that *entails*—and so sufficiently supports—$\rQ_8^*$. Thus, in this case, nothing stands in the way of $s$ competently deducing $\rQ_8^*$ from $\rP_8$, thereby coming to know $\rQ_8^*$ on the basis of $\rP_8$.
+As we have seen in Sect. 2, Pritchard contends that when one knows $p$ on the basis of evidence $e$, one can know $p$’s consequence $q$ by inference from $p$ only if $e$ sufficiently supports $q$. For Pritchard this condition is met when $s$’s support for believing $\mathrm{P}_8$ is constituted by $s$’s seeing that $\mathrm{P}_8, s$’s epistemic situation is objectively good (i.e., $s$’s cognitive faculties are working properly in a cooperative environment) and the skeptical hypothesis ruled out by $\mathrm{Q}_8^*$ has not been epistemically motivated. For, in this case, $s$ has a reflectively accessible *factive* support for believing $\mathrm{P}_8$ that *entails*—and so sufficiently supports—$\mathrm{Q}_8^*$. Thus, in this case, nothing stands in the way of $s$ competently deducing $\mathrm{Q}_8^*$ from $\mathrm{P}_8$, thereby coming to know $\mathrm{Q}_8^*$ on the basis of $\mathrm{P}_8$.
 
-If upon *deducing* one proposition from another, $s$ comes to justifiably believe $\rQ_8^*$ for the first-time, the inference from $\rP_8$ to $\rQ_8^*$ presumably transmits *doxastic* justification. (See the supplement on [Transmission of Propositional Justification *versus* Transmission of Doxastic Justification.](transmission-justification-warrant.propositional-doxastic.md)) It is more dubious, however, that when $s$’s support for $\rP_8$ is constituted by $s$’s seeing that $\rP_8$, *Moore\** is also transmissive of *propositional* justification. For instance, one might contend that *Moore\** is non-transmissive because it instantiates the *disjunctive template* described in Sect. 3.2 (cf. Wright 2002)[^wright-2002]. To start with, $\rP_8$ entails $\rQ_8^*$, so (D1) is satisfied. Let $\rR^{*}_{\textit{Moore}}$ be the proposition that this is no hand but $s$ is victim of a hallucination of a hand held up before her face. Since $\rR^{*}_{\textit{Moore}}$ would be true if $\rQ_8^*$ were false, (D4) is also satisfied. Furthermore, take the grounds of $s$’s justification for $\rP_8$ to be $s$’s seeing that $\rP_8$. Since this experience is a state for $s$ indistinguishable from one in which $\rR^{*}_{\textit{Moore}}$ is true, (D2) is also satisfied. Finally, it might be argued that the proposition that one is not hallucinating is a presupposition of the cognitive project of learning about one’s environment through perception. It follows that $\rR^{*}_{\textit{Moore}}$ is incompatible with a presupposition of $s$’s cognitive project of learning about one’s environment through perception. Thus (D3$^{*}$) appears fulfilled too. So, *Moore\** won’t transmit the justification that $s$ has for $\rP_8$ to $\rQ_8^*$.
+If upon *deducing* one proposition from another, $s$ comes to justifiably believe $\mathrm{Q}_8^*$ for the first-time, the inference from $\mathrm{P}_8$ to $\mathrm{Q}_8^*$ presumably transmits *doxastic* justification. (See the supplement on [Transmission of Propositional Justification *versus* Transmission of Doxastic Justification.](transmission-justification-warrant.propositional-doxastic.md)) It is more dubious, however, that when $s$’s support for $\mathrm{P}_8$ is constituted by $s$’s seeing that $\mathrm{P}_8$, *Moore\** is also transmissive of *propositional* justification. For instance, one might contend that *Moore\** is non-transmissive because it instantiates the *disjunctive template* described in Sect. 3.2 (cf. Wright 2002)[^wright-2002]. To start with, $\mathrm{P}_8$ entails $\mathrm{Q}_8^*$, so (D1) is satisfied. Let $\mathrm{R}^{*}_{\textit{Moore}}$ be the proposition that this is no hand but $s$ is victim of a hallucination of a hand held up before her face. Since $\mathrm{R}^{*}_{\textit{Moore}}$ would be true if $\mathrm{Q}_8^*$ were false, (D4) is also satisfied. Furthermore, take the grounds of $s$’s justification for $\mathrm{P}_8$ to be $s$’s seeing that $\mathrm{P}_8$. Since this experience is a state for $s$ indistinguishable from one in which $\mathrm{R}^{*}_{\textit{Moore}}$ is true, (D2) is also satisfied. Finally, it might be argued that the proposition that one is not hallucinating is a presupposition of the cognitive project of learning about one’s environment through perception. It follows that $\mathrm{R}^{*}_{\textit{Moore}}$ is incompatible with a presupposition of $s$’s cognitive project of learning about one’s environment through perception. Thus (D3$^{*}$) appears fulfilled too. So, *Moore\** won’t transmit the justification that $s$ has for $\mathrm{P}_8$ to $\mathrm{Q}_8^*$.
 
-To resist this conclusion, a disjunctivist might insist that *Moore\**, relative to $s$’s support for $\rP_8$ supplied by $s$’s seeing that $\rP_8$, doesn’t always instantiate the *disjunctive template* because (D2) isn’t necessarily fulfilled (cf. Lockhart 2018.)[^lockhart-2018] By invoking a distinction drawn by Pritchard (2012a)[^pritchard-2012a], one might contend that (D2) isn’t necessarily fulfilled because $s$, though unable to introspectively discriminate seeing that $\rP_8$ from hallucinating it, may have evidence that favors the hypothesis that she is in the first state, which makes the state reflectively accessible. For Pritchard, this happens—as we have seen—when $s$ sees that $\rP_8$ in good epistemic conditions and the skeptical conjecture that $s$ is having a hallucination of a hand hasn’t been epistemically motivated. In this case, $s$ can come to know $\rQ_8^*$ by inference from $\rP_8$ even if she is unable to introspectively discriminate one situation from the other.
+To resist this conclusion, a disjunctivist might insist that *Moore\**, relative to $s$’s support for $\mathrm{P}_8$ supplied by $s$’s seeing that $\mathrm{P}_8$, doesn’t always instantiate the *disjunctive template* because (D2) isn’t necessarily fulfilled (cf. Lockhart 2018.)[^lockhart-2018] By invoking a distinction drawn by Pritchard (2012a)[^pritchard-2012a], one might contend that (D2) isn’t necessarily fulfilled because $s$, though unable to introspectively discriminate seeing that $\mathrm{P}_8$ from hallucinating it, may have evidence that favors the hypothesis that she is in the first state, which makes the state reflectively accessible. For Pritchard, this happens—as we have seen—when $s$ sees that $\mathrm{P}_8$ in good epistemic conditions and the skeptical conjecture that $s$ is having a hallucination of a hand hasn’t been epistemically motivated. In this case, $s$ can come to know $\mathrm{Q}_8^*$ by inference from $\mathrm{P}_8$ even if she is unable to introspectively discriminate one situation from the other.
 
-Pritchard’s thesis that, in good epistemic conditions, $s$’s factive support for believing $\rP_8$ coinciding with $s$’s seeing that $\rP_8$ is reflectively accessible is controversial (cf. Piazza 2016 and Lockhart 2018)[^lockhart-2018][^piazza-2016]. Since this thesis is essential to the contention that *Moore\** may not instantiate the *disjunctive template* and may thus be transmissive of propositional justification, the latter contention is also controversial.
+Pritchard’s thesis that, in good epistemic conditions, $s$’s factive support for believing $\mathrm{P}_8$ coinciding with $s$’s seeing that $\mathrm{P}_8$ is reflectively accessible is controversial (cf. Piazza 2016 and Lockhart 2018)[^lockhart-2018][^piazza-2016]. Since this thesis is essential to the contention that *Moore\** may not instantiate the *disjunctive template* and may thus be transmissive of propositional justification, the latter contention is also controversial.
 
 So far we have focused on perceptual justification. Now let’s switch to *religious* justification. Shaw (2019)[^shaw-2019] aims to motivate a view in religious epistemology—he contends that the ‘theist in the street’, though unaware of the traditional arguments for theism, can find independent rational support for believing that God exists through proofs for His existence. These proofs are based on religious experiences and parallel in structure Moore’s proof of an external world interpreted as having the premise supported by an experience.
 
@@ -630,19 +630,19 @@ A Moorean proof for the existence of God is one that deduces a belief that God e
 
 *God*
 
-**$\rP_9$.**
+**$\mathrm{P}_9$.**
 
 God is comforting me just now.
 
 Therefore:
 
-**$\rQ_9$.**
+**$\mathrm{Q}_9$.**
 
 God exists.
 
-Note that the ‘good’ case in which my experience that $\rP_9$ is veridical has a corresponding, subjectively indistinguishable, ‘bad’ case, in which it only seems to me that $\rP_9$ because I’m suffering from a delusional religious experience. A concern is, therefore, that *God* may instantiate the *disjunctive template*. In this case, my experience as if $\rP_9$ could actually justify $\rP_9$ only if I had independent justification for $\rQ_9$ (cf. Pritchard 2012b)[^pritchard-2012b]. If so, *God* isn’t transmissive.
+Note that the ‘good’ case in which my experience that $\mathrm{P}_9$ is veridical has a corresponding, subjectively indistinguishable, ‘bad’ case, in which it only seems to me that $\mathrm{P}_9$ because I’m suffering from a delusional religious experience. A concern is, therefore, that *God* may instantiate the *disjunctive template*. In this case, my experience as if $\mathrm{P}_9$ could actually justify $\mathrm{P}_9$ only if I had independent justification for $\mathrm{Q}_9$ (cf. Pritchard 2012b)[^pritchard-2012b]. If so, *God* isn’t transmissive.
 
-Shaw (2019)[^shaw-2019] concedes that *God* is dialectically ineffective. To defend its transmissivity, he appeals to religious epistemological disjunctivism, which says that an M-belief that $p$ can enjoy infallible rational support in virtue of one’s *pneuming* that $p$, where this mental state is both factive and accessible on reflection. Shaw intends ‘pneuming that $p$’ to stand as a kind of religious-perceptual analogue to ‘seeing that $p$’ (cf. Shaw 2016, 2019)[^shaw-2016][^shaw-2019]. When it comes to *God*, my belief that $\rP_9$ is supposed to be justified by my pneuming that God is comforting me just now. As we have seen in the case of *Moore\**, a worry is that conceiving of the justification for $\rP_9$ along epistemological disjunctivist lines may not suffice to exempt *God* from the charge of instantiating the *disjunctive template* and being thus non-transmissive.
+Shaw (2019)[^shaw-2019] concedes that *God* is dialectically ineffective. To defend its transmissivity, he appeals to religious epistemological disjunctivism, which says that an M-belief that $p$ can enjoy infallible rational support in virtue of one’s *pneuming* that $p$, where this mental state is both factive and accessible on reflection. Shaw intends ‘pneuming that $p$’ to stand as a kind of religious-perceptual analogue to ‘seeing that $p$’ (cf. Shaw 2016, 2019)[^shaw-2016][^shaw-2019]. When it comes to *God*, my belief that $\mathrm{P}_9$ is supposed to be justified by my pneuming that God is comforting me just now. As we have seen in the case of *Moore\**, a worry is that conceiving of the justification for $\mathrm{P}_9$ along epistemological disjunctivist lines may not suffice to exempt *God* from the charge of instantiating the *disjunctive template* and being thus non-transmissive.
 
 ### 4.2 McKinsey’s Paradox
 
@@ -650,45 +650,45 @@ McKinsey (1991, 2002, 2003, 2007)[^mckinsey-1991][^mckinsey-2002][^mckinsey-2003
 
 *Water*
 
-**$\rP_{10}$.**
+**$\mathrm{P}_{10}$.**
 
 I am thinking that water is wet.
 
-**$\rP_{11}$.**
+**$\mathrm{P}_{11}$.**
 
 If I am thinking that water is wet, then I have (or my linguistic community has) been embedded in an environment that contains water.
 
 Therefore:
 
-**$\rQ_{10}$.**
+**$\mathrm{Q}_{10}$.**
 
 I have (or my linguistic community has) been embedded in an environment that contains water.
 
-*Water* produces an absurdity. If the privileged access thesis is true, $s$ knows $\rP_{10}$ *non-empirically*. If semantic externalism is true, $s$ knows $\rP_{11}$ *a priori* by conceptual analysis. Since $\rP_{10}$ and $\rP_{11}$ do entail $\rQ_{10}$ and knowledge is presumably closed under known entailment, $s$ knows $\rQ_{10}$—which is an *empirical* proposition—by simply competently deducing it from $\rP_{10}$ and $\rP_{11}$ and without conducting any *empirical investigation*. Since this is absurd, McKinsey concludes that the privileged access thesis or semantic externalism must be false.
+*Water* produces an absurdity. If the privileged access thesis is true, $s$ knows $\mathrm{P}_{10}$ *non-empirically*. If semantic externalism is true, $s$ knows $\mathrm{P}_{11}$ *a priori* by conceptual analysis. Since $\mathrm{P}_{10}$ and $\mathrm{P}_{11}$ do entail $\mathrm{Q}_{10}$ and knowledge is presumably closed under known entailment, $s$ knows $\mathrm{Q}_{10}$—which is an *empirical* proposition—by simply competently deducing it from $\mathrm{P}_{10}$ and $\mathrm{P}_{11}$ and without conducting any *empirical investigation*. Since this is absurd, McKinsey concludes that the privileged access thesis or semantic externalism must be false.
 
-One way to resist McKinsey’s *incompatibilist* conclusion that the privileged access thesis and externalism about mental content cannot be true together is to argue that *Water* is non-transmissive. Since knowledge is presumably closed under known entailment, it remains true that $s$ cannot know $\rP_{10}$ and $\rP_{11}$ while failing to know $\rQ_{10}$. However, McKinsey’s paradox originates from the stronger conclusion—motivated by the claim that *Water* is a deductively valid argument featuring premises knowable non-empirically—that $s$, by running *Water*, could know *non-empirically* the *empirical* proposition $\rQ_{10}$ that she or members of her community have had contact with water. This is precisely what could not happen if *Water* is non-transmissive: in this case $s$ couldn’t learn $\rQ_{10}$ on the basis of her non-empirical justification for $\rP_{10}$ and $\rP_{11}$, and her knowledge of the entailment between $\rP_{10}$, $\rP_{11}$, and $\rQ_{10}$ (see mainly Wright 2000, 2003, 2011)[^wright-2000][^wright-2003][^wright-2011].[^note-19]
+One way to resist McKinsey’s *incompatibilist* conclusion that the privileged access thesis and externalism about mental content cannot be true together is to argue that *Water* is non-transmissive. Since knowledge is presumably closed under known entailment, it remains true that $s$ cannot know $\mathrm{P}_{10}$ and $\mathrm{P}_{11}$ while failing to know $\mathrm{Q}_{10}$. However, McKinsey’s paradox originates from the stronger conclusion—motivated by the claim that *Water* is a deductively valid argument featuring premises knowable non-empirically—that $s$, by running *Water*, could know *non-empirically* the *empirical* proposition $\mathrm{Q}_{10}$ that she or members of her community have had contact with water. This is precisely what could not happen if *Water* is non-transmissive: in this case $s$ couldn’t learn $\mathrm{Q}_{10}$ on the basis of her non-empirical justification for $\mathrm{P}_{10}$ and $\mathrm{P}_{11}$, and her knowledge of the entailment between $\mathrm{P}_{10}$, $\mathrm{P}_{11}$, and $\mathrm{Q}_{10}$ (see mainly Wright 2000, 2003, 2011)[^wright-2000][^wright-2003][^wright-2011].[^note-19]
 
-A first possibility to defend the thesis that *Water* is non-transmissive is to argue that it instantiates the *disjunctive template* (considered in Sect. 3.2) (cf. Wright 2000, 2003, 2011)[^wright-2000][^wright-2003][^wright-2011]. If *Water* is non-transmissive, $s$ could acquire a justification for, or knowledge of, $\rP_{10}$ and $\rP_{11}$ only if $s$ had an *independent* justification for, or knowledge of, $\rQ_{10}$. (And to avoid the absurd result that McKinsey recoils from, this independent justification should be empirical.) If this diagnosis is correct, one need not deny $\rP_{10}$ or $\rP_{11}$ to reject the intuitively false claim that $s$ could know the empirical proposition $\rQ_{10}$ in virtue of only non-empirical knowledge.
+A first possibility to defend the thesis that *Water* is non-transmissive is to argue that it instantiates the *disjunctive template* (considered in Sect. 3.2) (cf. Wright 2000, 2003, 2011)[^wright-2000][^wright-2003][^wright-2011]. If *Water* is non-transmissive, $s$ could acquire a justification for, or knowledge of, $\mathrm{P}_{10}$ and $\mathrm{P}_{11}$ only if $s$ had an *independent* justification for, or knowledge of, $\mathrm{Q}_{10}$. (And to avoid the absurd result that McKinsey recoils from, this independent justification should be empirical.) If this diagnosis is correct, one need not deny $\mathrm{P}_{10}$ or $\mathrm{P}_{11}$ to reject the intuitively false claim that $s$ could know the empirical proposition $\mathrm{Q}_{10}$ in virtue of only non-empirical knowledge.
 
-To substantiate the thesis that *Water* instantiates the *disjunctive template* one should first emphasize that the kind of externalism about mental content underlying $\rP_{10}$ is compatible with the possibility that $s$ suffers from illusion of content. Were this to happen with $\rP_{10}, s$ would seem to introspect that she believes that water is wet whereas there is nothing like that content to be believed by $s$ in the first instance. Consider:
+To substantiate the thesis that *Water* instantiates the *disjunctive template* one should first emphasize that the kind of externalism about mental content underlying $\mathrm{P}_{10}$ is compatible with the possibility that $s$ suffers from illusion of content. Were this to happen with $\mathrm{P}_{10}, s$ would seem to introspect that she believes that water is wet whereas there is nothing like that content to be believed by $s$ in the first instance. Consider:
 
-**$\rR_{\textit{water}}$.**
+**$\mathrm{R}_{\textit{water}}$.**
 
 ‘water’ refers to *no* natural kind so that there is *no* content expressed by the sentence ‘water is wet’.
 
-$s$’s state of having introspective justification for believing $\rP_{10}$ is arguably subjectively indistinguishable from a situation in which $\rR_{\textit{water}}$ is true. Thus condition (D2) of the *disjunctive template* is met. Moreover, $\rR_{\textit{water}}$ appears incompatible with an obvious presupposition of $s$’s cognitive project of attaining introspective justification for believing $\rP_{10}$, at least if the content that water is wet embedded in $\rP_{10}$ is constrained by $s$ or her linguistic community having being in contact with water. Thus condition (D3$^{*}$) is also met. Furthermore, $\rP_{10}$ entails $\rQ_{10}$ (when $\rP_{11}$ is in background information). Hence, condition (D1) is fulfilled. If one could also show that (D4) is satisfied in *Water*, in the sense that if $\rQ_{10}$ were false $\rR_{\textit{water}}$ would be true, one would have shown that the *disjunctive template* is satisfied by *Water*. Wright (2000)[^wright-2000] takes (D4) to be fulfilled and concludes that the *disjunctive template* is satisfied by *Water*.
+$s$’s state of having introspective justification for believing $\mathrm{P}_{10}$ is arguably subjectively indistinguishable from a situation in which $\mathrm{R}_{\textit{water}}$ is true. Thus condition (D2) of the *disjunctive template* is met. Moreover, $\mathrm{R}_{\textit{water}}$ appears incompatible with an obvious presupposition of $s$’s cognitive project of attaining introspective justification for believing $\mathrm{P}_{10}$, at least if the content that water is wet embedded in $\mathrm{P}_{10}$ is constrained by $s$ or her linguistic community having being in contact with water. Thus condition (D3$^{*}$) is also met. Furthermore, $\mathrm{P}_{10}$ entails $\mathrm{Q}_{10}$ (when $\mathrm{P}_{11}$ is in background information). Hence, condition (D1) is fulfilled. If one could also show that (D4) is satisfied in *Water*, in the sense that if $\mathrm{Q}_{10}$ were false $\mathrm{R}_{\textit{water}}$ would be true, one would have shown that the *disjunctive template* is satisfied by *Water*. Wright (2000)[^wright-2000] takes (D4) to be fulfilled and concludes that the *disjunctive template* is satisfied by *Water*.
 
 Unfortunately, the claim that (D4) is satisfied in *Water* cannot easily be vindicated (cf. Wright 2003)[^wright-2003]. Condition (D4) is satisfied in *Water* only if it is true that if $s$ (or $s$’s linguistic community) had not been embedded in an environment that contains *water*, the term ‘water’ would have referred to no natural kind. This is true only if the closest possible world $w$ in which this counterfactual’s antecedent is true is like Boghossian’s (1997)[^boghossian-1997] *Dry Earth*—namely, a world where no one has ever had any contact with any kind of watery stuff, and all apparent contacts with it are always due to multi-sensory hallucination. If $w$ is not *Dry Earth*, but Putnam’s *Twin Earth*, however, the counterfactual turns out false, as in this possible world people usually have contact with some other watery stuff that they call ‘water’. So, in this world ‘water’ refers to a natural kind, though not to H₂O. Since determining which of *Dry Earth* or *Twin Earth* is modally closer to the actual world (supposing $s$ is in the actual world)—and so determining whether (D4) is satisfied in *Water*—is a potentially elusive task, the claim that *Water* instantiates the *disjunctive template* appears less than fully warranted.[^note-20]
 
 An alternative dissolution of McKinsey paradox—also based on a diagnosis of non-transmissivity—seems to be available if one considers the proposition that
 
-**$\rQ_{11}$.**
+**$\mathrm{Q}_{11}$.**
 
 $s$ (or $s$’s linguistic community) has been embedded in an environment containing some *watery substance* (cf. Wright 2003 and 2011)[^wright-2003][^wright-2011].
 
-This alternative strategy assumes that $\rQ_{11}$, rather than $\rQ_{10}$, is a presupposition of $s$’s cognitive project of attaining introspective justification for $\rP_{10}$.
+This alternative strategy assumes that $\mathrm{Q}_{11}$, rather than $\mathrm{Q}_{10}$, is a presupposition of $s$’s cognitive project of attaining introspective justification for $\mathrm{P}_{10}$.
 
-Even if *Water* doesn’t instantiate the *disjunctive template*, a new diagnosis of what’s wrong with McKinsey’s paradox could rest on the claim that the different argument yielded by expanding *Water* with $\rQ_{11}$ as conclusion—call it *Water\**—instantiates the *disjunctive template*. If $\rR_{\textit{water}}$ is the same proposition as above, it is easy to see that *Water\** satisfies conditions (D4), (D2), and (D3$^{*}$) of the *disjunctive template*. Furthermore (D1) is satisfied at least in the sense that it seems *a priori* that $\rP_{10}$ via $\rQ_{10}$ entails $\rQ_{11}$ (if $\rP_{11}$ is in background information) (cf. Wright 2011)[^wright-2011]. On this novel diagnosis of non-transmissivity, what would be paradoxical is that $s$ could earn justification for $\rQ_{11}$ in virtue of her non-empirical justification for $\rP_{10}$ and $\rP_{11}$ and her knowledge of the *a priori* link from $\rP_{10}$, $\rP_{11}$ via $\rQ_{10}$ to $\rQ_{11}$. If one follows Wright’s (2003)[^wright-2003] suggestion[^note-21] that $s$ is *entitled* to accept $\rQ_{11}$—namely, the presupposition that there is a watery substance that provides ‘water’ with its extension—*Water* becomes *innocuously* transmissive, and the apparent paradox surrounding *Water* vanishes. This is so at least if one grants that it is *a priori* that water is the watery stuff of our actual acquaintance, once it is presupposed that there is any watery stuff of our actual acquaintance. For useful criticism of responses of this type to McKinsey’s paradox see Sainsbury (2000)[^sainsbury-2000], Pritchard (2002)[^pritchard-2002], Brown (2003, 2004)[^brown-2003][^brown-2004], McLaughlin (2003)[^mclaughlin-2003], McKinsey (2003)[^mckinsey-2003], and Kallestrup (2011)[^kallestrup-2011].
+Even if *Water* doesn’t instantiate the *disjunctive template*, a new diagnosis of what’s wrong with McKinsey’s paradox could rest on the claim that the different argument yielded by expanding *Water* with $\mathrm{Q}_{11}$ as conclusion—call it *Water\**—instantiates the *disjunctive template*. If $\mathrm{R}_{\textit{water}}$ is the same proposition as above, it is easy to see that *Water\** satisfies conditions (D4), (D2), and (D3$^{*}$) of the *disjunctive template*. Furthermore (D1) is satisfied at least in the sense that it seems *a priori* that $\mathrm{P}_{10}$ via $\mathrm{Q}_{10}$ entails $\mathrm{Q}_{11}$ (if $\mathrm{P}_{11}$ is in background information) (cf. Wright 2011)[^wright-2011]. On this novel diagnosis of non-transmissivity, what would be paradoxical is that $s$ could earn justification for $\mathrm{Q}_{11}$ in virtue of her non-empirical justification for $\mathrm{P}_{10}$ and $\mathrm{P}_{11}$ and her knowledge of the *a priori* link from $\mathrm{P}_{10}$, $\mathrm{P}_{11}$ via $\mathrm{Q}_{10}$ to $\mathrm{Q}_{11}$. If one follows Wright’s (2003)[^wright-2003] suggestion[^note-21] that $s$ is *entitled* to accept $\mathrm{Q}_{11}$—namely, the presupposition that there is a watery substance that provides ‘water’ with its extension—*Water* becomes *innocuously* transmissive, and the apparent paradox surrounding *Water* vanishes. This is so at least if one grants that it is *a priori* that water is the watery stuff of our actual acquaintance, once it is presupposed that there is any watery stuff of our actual acquaintance. For useful criticism of responses of this type to McKinsey’s paradox see Sainsbury (2000)[^sainsbury-2000], Pritchard (2002)[^pritchard-2002], Brown (2003, 2004)[^brown-2003][^brown-2004], McLaughlin (2003)[^mclaughlin-2003], McKinsey (2003)[^mckinsey-2003], and Kallestrup (2011)[^kallestrup-2011].
 
 ## References（引用注释）
 
@@ -713,11 +713,11 @@ Even if *Water* doesn’t instantiate the *disjunctive template*, a new diagnosi
 
 [^note-1]: For instance $s$’s background information should in this case include scientific assumptions—e.g., that a lethal quantity of the toxins contained in the specified mushrooms will kill an ordinary human being who has taken no antidote shortly after its absorption—and assumptions about Jones—e.g., that Jones is an ordinary individual who has taken no antidote.
 
-[^note-2]: $\rE_1$ provides $s$ with justification for $\rP_1$ only given some background information. For instance, $s$’s background information should include assumptions about the toadstools in the risotto—e.g., that a large risotto of Boletus Satana is sufficiently rich in lethal toxins.
+[^note-2]: $\mathrm{E}_1$ provides $s$ with justification for $\mathrm{P}_1$ only given some background information. For instance, $s$’s background information should include assumptions about the toadstools in the risotto—e.g., that a large risotto of Boletus Satana is sufficiently rich in lethal toxins.
 
 [^note-3]: It is standard practice to distinguish *propositional* justification from *doxastic* justification. Roughly, a subject $s$ has propositional justification for believing a proposition $p$ just in case, whether or not $s$ actually believes $p$, it would be epistemically appropriate for $s$ to believe $p$. On the other hand, $s$ is doxastically justified in believing $p$ just in case $s$ has propositional justification for believing $p$ and $s$ actually believes $p$ in virtue of that justification.
 
-[^note-4]: Consider for instance *Toadstool*. Suppose that $s$ acquires no justification from $\rE_1$ for $\rP_1$ because $s$ ignores $\rE_1$ or has a defeater of the justification from $\rE_1$ for $\rP_1$, or that $s$ ignores that $\rP_1$ entails $\rQ_1$. In these cases, whether or not $\rQ_1$ is justified for $s, s$ has no justification for $\rQ_1$ *in virtue of* $s$’s justification from $\rE_1$ for $\rP_1$ and $s$’s knowledge that $\rP_1$ entails $\rQ_1$. Yet if $\rE_1$ had been known by $s$ or if $s$ had no defeater of the justification from $\rE_1$ for $\rP_1$, and $s$ had known that $\rP_1$ entails $\rQ_1, s$ would have acquired some justification for $\rQ_1$ in virtue of her justification for $\rP_1$ from $\rE_1$ and her knowledge of the entailment from $\rP_1$ to $\rQ_1$.
+[^note-4]: Consider for instance *Toadstool*. Suppose that $s$ acquires no justification from $\mathrm{E}_1$ for $\mathrm{P}_1$ because $s$ ignores $\mathrm{E}_1$ or has a defeater of the justification from $\mathrm{E}_1$ for $\mathrm{P}_1$, or that $s$ ignores that $\mathrm{P}_1$ entails $\mathrm{Q}_1$. In these cases, whether or not $\mathrm{Q}_1$ is justified for $s, s$ has no justification for $\mathrm{Q}_1$ *in virtue of* $s$’s justification from $\mathrm{E}_1$ for $\mathrm{P}_1$ and $s$’s knowledge that $\mathrm{P}_1$ entails $\mathrm{Q}_1$. Yet if $\mathrm{E}_1$ had been known by $s$ or if $s$ had no defeater of the justification from $\mathrm{E}_1$ for $\mathrm{P}_1$, and $s$ had known that $\mathrm{P}_1$ entails $\mathrm{Q}_1, s$ would have acquired some justification for $\mathrm{Q}_1$ in virtue of her justification for $\mathrm{P}_1$ from $\mathrm{E}_1$ and her knowledge of the entailment from $\mathrm{P}_1$ to $\mathrm{Q}_1$.
 
 [^note-5]: This is presumably what Wright actually means. For instance, Wright resumes the *information dependence template* by saying that the justification from $e$ for $p$ cannot transmit to $p$’s consequence $q$
 
@@ -755,61 +755,61 @@ $$\Pr(x\mid y) \gt \Pr(x)$$
 
 i.e., $y$ *confirms* $x$. It is plausible that
 
-$$\Pr (\rE_8\mid \rP_8) \cong \Pr(\rE_8\mid \notQ_8^*) \cong 1$$
+$$\Pr (\mathrm{E}_8\mid \mathrm{P}_8) \cong \Pr(\mathrm{E}_8\mid \textrm{Not-Q}_8^*) \cong 1$$
 
-i.e., $s$’s credence in $\rE_8$ should be close to certainty if the truth of $\rP_8$ or the truth of $\notQ_8^*$ were given to her. Furthermore, since $s$ shouldn’t in general expect to have an experience of a hand,
+i.e., $s$’s credence in $\mathrm{E}_8$ should be close to certainty if the truth of $\mathrm{P}_8$ or the truth of $\textrm{Not-Q}_8^*$ were given to her. Furthermore, since $s$ shouldn’t in general expect to have an experience of a hand,
 
-$$\Pr(\rE_8) \ll 1$$
+$$\Pr(\mathrm{E}_8) \ll 1$$
 
-i.e., $s$’s *prior* credence in $\rE_8$ should be far from certainty. Thus
+i.e., $s$’s *prior* credence in $\mathrm{E}_8$ should be far from certainty. Thus
 
-$$\Pr(\rE_8\mid \rP_8) \gt \Pr(\rE_8)$$
+$$\Pr(\mathrm{E}_8\mid \mathrm{P}_8) \gt \Pr(\mathrm{E}_8)$$
 
 and
 
-$$\Pr(\rE_8\mid \notQ_8^*) \gt \Pr(\rE_8).$$
+$$\Pr(\mathrm{E}_8\mid \textrm{Not-Q}_8^*) \gt \Pr(\mathrm{E}_8).$$
 
 The first inequality entails that
 
-$$\Pr(\rP_8\mid \rE_8) \gt \Pr(\rP_8),$$
+$$\Pr(\mathrm{P}_8\mid \mathrm{E}_8) \gt \Pr(\mathrm{P}_8),$$
 
 and the second that
 
-$$\Pr(\notQ_8^*\mid \rE_8) \gt \Pr(\notQ_8^*).$$
+$$\Pr(\textrm{Not-Q}_8^*\mid \mathrm{E}_8) \gt \Pr(\textrm{Not-Q}_8^*).$$
 
-So $\rE_8$ confirms both $\rP_8$ and $\notQ_8^*$. This indicates that when $s$ learns $\rE_8$, $s$ acquires some justification for both $\rP_8$ and $\notQ_8^*$. It can be shown that
+So $\mathrm{E}_8$ confirms both $\mathrm{P}_8$ and $\textrm{Not-Q}_8^*$. This indicates that when $s$ learns $\mathrm{E}_8$, $s$ acquires some justification for both $\mathrm{P}_8$ and $\textrm{Not-Q}_8^*$. It can be shown that
 
-$$\Pr(\notQ_8^*\mid \rE_8) \gt \Pr(\notQ_8^*)$$
+$$\Pr(\textrm{Not-Q}_8^*\mid \mathrm{E}_8) \gt \Pr(\textrm{Not-Q}_8^*)$$
 
 entails that
 
-$$\Pr(\rQ_8^*\mid \rE_8) \lt \Pr(\rQ_8^*).$$
+$$\Pr(\mathrm{Q}_8^*\mid \mathrm{E}_8) \lt \Pr(\mathrm{Q}_8^*).$$
 
-This indicates that when $s$ learns $\rE_8, s$’s justification for $\rQ_8^*$ *decreases*. Thus, it seems that when $s$ experiences as if there is a hand before her face, $s$ cannot acquire justification for $\rQ_8^*$. White concludes from this that if $s$ has perceptual justification for $\rP_8$, this justification cannot transmit from $\rP_8$ to its logical consequence $\rQ_8$. (For a more complete explanation of the formalism see the supplement on [Bayesian Formalizations of the *Information-Dependence Template*](transmission-justification-warrant.formalizations.md).)
+This indicates that when $s$ learns $\mathrm{E}_8, s$’s justification for $\mathrm{Q}_8^*$ *decreases*. Thus, it seems that when $s$ experiences as if there is a hand before her face, $s$ cannot acquire justification for $\mathrm{Q}_8^*$. White concludes from this that if $s$ has perceptual justification for $\mathrm{P}_8$, this justification cannot transmit from $\mathrm{P}_8$ to its logical consequence $\mathrm{Q}_8$. (For a more complete explanation of the formalism see the supplement on [Bayesian Formalizations of the *Information-Dependence Template*](transmission-justification-warrant.formalizations.md).)
 
 [^note-17]: One of White’s (2006)[^white-2006] Bayesian arguments against dogmatism would seem to attest that the *information-dependence template* is satisfied by *Moore*\*. White argues that since
 
-$$\Pr(\notQ_8^*\mid \rE_8) \gt \Pr(\notQ_8^*)$$
+$$\Pr(\textrm{Not-Q}_8^*\mid \mathrm{E}_8) \gt \Pr(\textrm{Not-Q}_8^*)$$
 
-i.e., $\rE_8$ confirms $\notQ_8^*$—it necessarily follows that
+i.e., $\mathrm{E}_8$ confirms $\textrm{Not-Q}_8^*$—it necessarily follows that
 
-$$\Pr(\rQ_8^*\mid \rE_8) \lt \Pr(\rQ_8^*)$$
+$$\Pr(\mathrm{Q}_8^*\mid \mathrm{E}_8) \lt \Pr(\mathrm{Q}_8^*)$$
 
-i.e., $\rE_8$ disconfirms $\rQ_8^*$ (see note 16 above). Furthermore, since $\rP_8$ entails $\rQ_8^*$, it necessarily follows that
+i.e., $\mathrm{E}_8$ disconfirms $\mathrm{Q}_8^*$ (see note 16 above). Furthermore, since $\mathrm{P}_8$ entails $\mathrm{Q}_8^*$, it necessarily follows that
 
-$$\Pr(\rP_8\mid \rE_8) \le \Pr(\rQ_8^*\mid \rE_8).$$
+$$\Pr(\mathrm{P}_8\mid \mathrm{E}_8) \le \Pr(\mathrm{Q}_8^*\mid \mathrm{E}_8).$$
 
 The last two inequalities trivially imply by transitivity that
 
-$$\Pr(\rP_8\mid \rE_8) \lt \Pr(\rQ_8^*).$$
+$$\Pr(\mathrm{P}_8\mid \mathrm{E}_8) \lt \Pr(\mathrm{Q}_8^*).$$
 
-As White suggests, if we model epistemic justification as sufficiently high rational credence, the last inequality says that $\rE_8$ can justify $\rP_8$ only if there is prior justification for $\rQ_8^*$. In fact suppose $j$ is the justification threshold. The inequality implies that
+As White suggests, if we model epistemic justification as sufficiently high rational credence, the last inequality says that $\mathrm{E}_8$ can justify $\mathrm{P}_8$ only if there is prior justification for $\mathrm{Q}_8^*$. In fact suppose $j$ is the justification threshold. The inequality implies that
 
-$$\Pr(\rP_8\mid \rE_8) \gt j$$
+$$\Pr(\mathrm{P}_8\mid \mathrm{E}_8) \gt j$$
 
 only if
 
-$$\Pr(\rQ_8^*) \gt j.$$
+$$\Pr(\mathrm{Q}_8^*) \gt j.$$
 
 For responses to White, see for instance Silins (2007)[^silins-2007], Weatherson (2007)[^weatherson-2007], Kung (2010)[^kung-2010] and Moretti (2015)[^moretti-2015]. (For a more complete explanation of the formalism see the supplement on [Bayesian Formalizations of the *Information-Dependence Template*](transmission-justification-warrant.formalizations.md).)
 
@@ -817,7 +817,7 @@ For responses to White, see for instance Silins (2007)[^silins-2007], Weatherson
 
 [^note-19]: Davies (1998, 2000, 2003 and 2009) proposes an independent diagnosis of non-transmissivity of McKinsey’s argument that exploits Davies’ controversial notion of transmissivity as ability to resolve doubt.
 
-[^note-20]: Things get worse as one considers Wright’s (2011)[^wright-2011] reformulation of (D4) as (D4$^{*}$): *not-q* *entails* $r$. In this case it is clear that *Water* does *not* instantiate the (so reformulated) *disjunctive template*. For it seems possible that $s$ (or $s$’s community) has failed to be embedded in an environment that contains water—so that $\notQ_{10}$ is true—but ‘water’ nonetheless *refers* to a natural kind (the watery substance abounding on *Twin Earth*)—so that $\rR_{\textit{water}}$ is false.
+[^note-20]: Things get worse as one considers Wright’s (2011)[^wright-2011] reformulation of (D4) as (D4$^{*}$): *not-q* *entails* $r$. In this case it is clear that *Water* does *not* instantiate the (so reformulated) *disjunctive template*. For it seems possible that $s$ (or $s$’s community) has failed to be embedded in an environment that contains water—so that $\textrm{Not-Q}_{10}$ is true—but ‘water’ nonetheless *refers* to a natural kind (the watery substance abounding on *Twin Earth*)—so that $\mathrm{R}_{\textit{water}}$ is false.
 
 [^note-21]: Endorsed more hesitantly in Wright (2011)[^wright-2011].
 

@@ -135,13 +135,13 @@ We now describe the proof of the two theorems, formulating Gödel’s results in
 
 Before proceeding to the details of the formal proof, we define the notion of *ω*-consistency used by Gödel in the First Incompleteness Theorem: $P$ is *\(\omega\)-consistent* if $P \vdash \neg \phi(\underline{n})$ for all $n$ implies $P \not\vdash \exists x\phi(x)$. Naturally this implies consistency and follows from the assumption that the natural numbers satisfy the axioms of Peano arithmetic.
 
-One of the main technical tools used in the proof is *Gödel numbering*, a mechanism which assigns natural numbers to terms and formulas of our formal theory $P$. There are different ways of doing this. The most common is based on the unique representation of natural numbers as products of powers of primes. Each symbol $s$ of number theory is assigned a positive natural number $\num(s)$ in a fixed but arbitrary way, e.g.
+One of the main technical tools used in the proof is *Gödel numbering*, a mechanism which assigns natural numbers to terms and formulas of our formal theory $P$. There are different ways of doing this. The most common is based on the unique representation of natural numbers as products of powers of primes. Each symbol $s$ of number theory is assigned a positive natural number ${\raise1pt{\scriptsize\#}}(s)$ in a fixed but arbitrary way, e.g.
 
-$$\begin{align} \begin{split} \num(0) &= 1 \\ \num(1) &= 2 \\ \num(+) &= 3 \\ \num(\times) & = 4 \end{split} \quad \begin{split} \num(=) &= 5 \\ \num(() &= 6 \\ \num()) &= 7 \\ \num(\wedge) &= 8 \end{split} \quad \begin{split} \num(\neg) &= 9 \\ \num(\forall) &= 10 \\ \num(v_i) &= 11+i\\ \phantom{\#(0)} \end{split} \end{align}$$
+$$\begin{align} \begin{split} {\raise1pt{\scriptsize\#}}(0) &= 1 \\ {\raise1pt{\scriptsize\#}}(1) &= 2 \\ {\raise1pt{\scriptsize\#}}(+) &= 3 \\ {\raise1pt{\scriptsize\#}}(\times) & = 4 \end{split} \quad \begin{split} {\raise1pt{\scriptsize\#}}(=) &= 5 \\ {\raise1pt{\scriptsize\#}}(() &= 6 \\ {\raise1pt{\scriptsize\#}}()) &= 7 \\ {\raise1pt{\scriptsize\#}}(\wedge) &= 8 \end{split} \quad \begin{split} {\raise1pt{\scriptsize\#}}(\neg) &= 9 \\ {\raise1pt{\scriptsize\#}}(\forall) &= 10 \\ {\raise1pt{\scriptsize\#}}(v_i) &= 11+i\\ \phantom{\#(0)} \end{split} \end{align}$$
 
 The natural number corresponding to a sequence $w = \lt w_0 ,\ldots ,w_k \gt$ of symbols is
 
-$$\ulcorner w\urcorner = 2^{\num(w_0)} \cdot 3^{\num(w_1)} \cdot \ldots \cdot p_{k}^{\num(w_k)},$$
+$$\ulcorner w\urcorner = 2^{{\raise1pt{\scriptsize\#}}(w_0)} \cdot 3^{{\raise1pt{\scriptsize\#}}(w_1)} \cdot \ldots \cdot p_{k}^{{\raise1pt{\scriptsize\#}}(w_k)},$$
 
 where $p_k$ is the $k+1$st prime. It is called its Gödel number and denoted by $\ulcorner w\urcorner$. In this way we can assign Gödel numbers to formulas, sequences of formulas (once a method for distinguishing when one formula ends and another begins has been adopted), and most notably, proofs.
 
@@ -153,15 +153,15 @@ $$\begin{alignat}{2} & \mathbf{N} \vDash\phi(n_1, \ldots, n_k) && \Rightarrow P 
 
 where $\underline{n}$ is the formal term which denotes the natural number $n$. (In $P$, this is $S(S(\ldots S$(0)…), where $n$ is the number of iterations of the successor function applied to the constant symbol 0.) One of the principal goals is to numeralwise express the predicate
 
-$\Prf(x, y)$: ‘the sequence with Gödel number $x$ is a proof of the sentence with Gödel number $y$.’
+$\textrm{Prf}(x, y)$: ‘the sequence with Gödel number $x$ is a proof of the sentence with Gödel number $y$.’
 
-Reaching this goal involves defining forty-five relations, each defined in terms of the preceding ones. These relations are all primitive recursive.[^note-10] Relations needed are, among others, those which assert of a natural number that it codes a sequence, or a formula, or an axiom, or that it is the code, denoted by $\text{Sb}(r^{u_1 \ldots u_n}_{Z(x_1)\ldots Z(x_n)})$, of a formula obtained from a formula with code $r$ by substituting for its free variable $u_i$ the $x_i$ th numeral for $i = 1, \ldots ,n$. The forty-fifth primitive recursive relation defined is $\Prf(x, y)$, and the forty-sixth is
+Reaching this goal involves defining forty-five relations, each defined in terms of the preceding ones. These relations are all primitive recursive.[^note-10] Relations needed are, among others, those which assert of a natural number that it codes a sequence, or a formula, or an axiom, or that it is the code, denoted by $\text{Sb}(r^{u_1 \ldots u_n}_{Z(x_1)\ldots Z(x_n)})$, of a formula obtained from a formula with code $r$ by substituting for its free variable $u_i$ the $x_i$ th numeral for $i = 1, \ldots ,n$. The forty-fifth primitive recursive relation defined is $\textrm{Prf}(x, y)$, and the forty-sixth is
 
-$\Prov(y)$: ‘the sentence with Gödel number $y$ is provable in $P$’
+$\textrm{Prov}(y)$: ‘the sentence with Gödel number $y$ is provable in $P$’
 
-which without being primitive recursive, is however obtained from $\Prf(x, y)$ by existentially quantifying $x$. ($\Prov(y)$ satisfies only the ‘positive’ part of numeralwise expressibility, and not the negative part; but the negative part is not needed.)
+which without being primitive recursive, is however obtained from $\textrm{Prf}(x, y)$ by existentially quantifying $x$. ($\textrm{Prov}(y)$ satisfies only the ‘positive’ part of numeralwise expressibility, and not the negative part; but the negative part is not needed.)
 
-In Theorem V of his paper, Gödel proves that any number theoretic predicate which is primitive recursive is numeralwise expressible in $P$. Thus since $\Prf(x, y)$ and substitution are primitive recursive, these are decided by $P$ when closed terms are substituted for the free variables $x$ and $y$. This is the heart of the matter as we will see. Another key point about numeralwise expressibility is that although we informally interpret, for example, $\Prov(\text{Sb}(r^{u_1 \ldots u_n}_{Z(x_1)\ldots Z(x_n)}))$, by: ‘the formula with Gödel number $r$ is provable if the Gödel number for the $x_i$ th numeral is substituted in place of the $i$ th variable,’ neither the formal statement within the theory $P$ nor anything we prove about it appeals to such meanings. On the contrary $\Prov(\text{Sb}(r^{u_1 \ldots u_n}_{Z(x_1)\ldots Z(x_n)}))$, is a meaningless string of logical and arithmetical symbols. As Gödel puts it in his introduction to his theorem V, ‘The fact that can be formulated vaguely by saying that every recursive relation is definable in the system $P$ (if the usual meaning is given to the formulas of this system) is expressed in precise language, *without* reference to any interpretation of the formulas of $P$, by the following Theorem (V) (Gödel 1986, p. 171, italics Gödel’s).
+In Theorem V of his paper, Gödel proves that any number theoretic predicate which is primitive recursive is numeralwise expressible in $P$. Thus since $\textrm{Prf}(x, y)$ and substitution are primitive recursive, these are decided by $P$ when closed terms are substituted for the free variables $x$ and $y$. This is the heart of the matter as we will see. Another key point about numeralwise expressibility is that although we informally interpret, for example, $\textrm{Prov}(\text{Sb}(r^{u_1 \ldots u_n}_{Z(x_1)\ldots Z(x_n)}))$, by: ‘the formula with Gödel number $r$ is provable if the Gödel number for the $x_i$ th numeral is substituted in place of the $i$ th variable,’ neither the formal statement within the theory $P$ nor anything we prove about it appeals to such meanings. On the contrary $\textrm{Prov}(\text{Sb}(r^{u_1 \ldots u_n}_{Z(x_1)\ldots Z(x_n)}))$, is a meaningless string of logical and arithmetical symbols. As Gödel puts it in his introduction to his theorem V, ‘The fact that can be formulated vaguely by saying that every recursive relation is definable in the system $P$ (if the usual meaning is given to the formulas of this system) is expressed in precise language, *without* reference to any interpretation of the formulas of $P$, by the following Theorem (V) (Gödel 1986, p. 171, italics Gödel’s).
 
 Gödel in his incompleteness theorems uses a method given in what is called nowadays Gödel’s Fixed Point Theorem. Although Gödel constructs a fixed point in the course of proving the incompleteness theorem, he does not state the fixed point theorem explicitly. The fixed point theorem is as follows:
 
@@ -173,29 +173,29 @@ A sentence is refutable from a theory if its negation is provable. The First Inc
 
 **Theorem 3** (Gödel’s First Incompleteness Theorem) If $P$ is *ω*-consistent, then there is a sentence which is neither provable nor refutable from $P$.
 
-*Proof:* By judicious coding of syntax referred to above, write a formula $\Prf(x,y)$[^note-11] of number theory, representable in $P$, so that
+*Proof:* By judicious coding of syntax referred to above, write a formula $\textrm{Prf}(x,y)$[^note-11] of number theory, representable in $P$, so that
 
-1. $n$ codes a proof of $\phi \Rightarrow P \vdash$ $\Prf(\underline{n}, \ulcorner \underline{\phi}\urcorner)$.
+1. $n$ codes a proof of $\phi \Rightarrow P \vdash$ $\textrm{Prf}(\underline{n}, \ulcorner \underline{\phi}\urcorner)$.
 
 and
 
 1. $n$ does not code a proof of $\phi \Rightarrow P \vdash \neg$Prf$(\underline{n}, \ulcorner \underline{\phi}\urcorner)$.
 
-Let $Prov(y)$ denote the formula $\exists x\Prf(x,y)$[^note-12]. By Theorem 2 there is a sentence *φ* with the property
+Let $Prov(y)$ denote the formula $\exists x\textrm{Prf}(x,y)$[^note-12]. By Theorem 2 there is a sentence *φ* with the property
 
-1. $P \vdash(\phi \leftrightarrow \neg\Prov(\ulcorner \underline{\phi}\urcorner))$.
+1. $P \vdash(\phi \leftrightarrow \neg\textrm{Prov}(\ulcorner \underline{\phi}\urcorner))$.
 
-Thus *φ* says ‘I am not provable.’ We now observe, if $P \vdash \phi$, then by (1) there is $n$ such that $P \vdash\Prf(\underline{n}, \ulcorner \underline{\phi}\urcorner)$, hence $P \vdash\Prov(\ulcorner \underline{\phi}\urcorner)$, hence, by (3) $P \vdash \neg \phi$, so $P$ is inconsistent. Thus
+Thus *φ* says ‘I am not provable.’ We now observe, if $P \vdash \phi$, then by (1) there is $n$ such that $P \vdash\textrm{Prf}(\underline{n}, \ulcorner \underline{\phi}\urcorner)$, hence $P \vdash\textrm{Prov}(\ulcorner \underline{\phi}\urcorner)$, hence, by (3) $P \vdash \neg \phi$, so $P$ is inconsistent. Thus
 
 1. $P \not\vdash \phi$
 
 Furthermore, by (4) and (2), we have
 
-$$P \vdash \neg\Prf(\underline{n}, \ulcorner \underline{\phi}\urcorner)$$
+$$P \vdash \neg\textrm{Prf}(\underline{n}, \ulcorner \underline{\phi}\urcorner)$$
 
 for all natural numbers $n$. By *ω*-consistency
 
-$$P \not\vdash \exists x\Prf(x,\ulcorner \underline{\phi}\urcorner).$$
+$$P \not\vdash \exists x\textrm{Prf}(x,\ulcorner \underline{\phi}\urcorner).$$
 
 Thus (3) gives $P \not\vdash \neg \phi$. We have shown that if $P$ is *ω*-consistent, then *φ* is independent of $P$.
 
@@ -203,15 +203,15 @@ On concluding the proof of the first theorem, Gödel remarks, “we can readily 
 
 #### 2.2.3 The Second Incompleteness Theorem
 
-The Second Incompleteness Theorem establishes the unprovability, in number theory, of the consistency of number theory. First we have to write down a number-theoretic formula that expresses the consistency of the axioms. This is surprisingly simple. We just let $\Con(P)$ be the sentence $\neg\Prov(\ulcorner \underline{0 = 1}\urcorner)$.
+The Second Incompleteness Theorem establishes the unprovability, in number theory, of the consistency of number theory. First we have to write down a number-theoretic formula that expresses the consistency of the axioms. This is surprisingly simple. We just let $\textrm{Con}(P)$ be the sentence $\neg\textrm{Prov}(\ulcorner \underline{0 = 1}\urcorner)$.
 
-**Theorem 4** (Gödel’s Second Incompleteness Theorem) If $P$ is consistent, then $\Con(P)$ is not provable from $P$.
+**Theorem 4** (Gödel’s Second Incompleteness Theorem) If $P$ is consistent, then $\textrm{Con}(P)$ is not provable from $P$.
 
-*Proof:* Let *φ* be as in (3). The reasoning used to infer ‘if $P \vdash \phi$, then $P \vdash 0 \ne 1$‘ does not go beyond elementary number theory, and can therefore, albeit with a lot of effort (see below), be formalized in $P$. This yields: $P \vdash (\Prov(\ulcorner \underline{\phi}\urcorner) \rightarrow \neg\Con(P))$, and thus by (3), $P \vdash(\Con(P) \rightarrow \phi)$. Since $P \not\vdash \phi$, we must have $P \not\vdash\Con(P)$.
+*Proof:* Let *φ* be as in (3). The reasoning used to infer ‘if $P \vdash \phi$, then $P \vdash 0 \ne 1$‘ does not go beyond elementary number theory, and can therefore, albeit with a lot of effort (see below), be formalized in $P$. This yields: $P \vdash (\textrm{Prov}(\ulcorner \underline{\phi}\urcorner) \rightarrow \neg\textrm{Con}(P))$, and thus by (3), $P \vdash(\textrm{Con}(P) \rightarrow \phi)$. Since $P \not\vdash \phi$, we must have $P \not\vdash\textrm{Con}(P)$.
 
 The above proof (sketch) of the Second Incompleteness Theorem is deceptively simple as it avoids the formalization. A rigorous proof would have to establish the proof of ‘if $P \vdash \phi$, then $P \vdash 0 \ne 1$’ in $P$.
 
-It is noteworthy that *ω*-consistency is not needed in the proof of Gödel’s Second Incompleteness Theorem. Also note that neither is $\neg\Con(P)$ provable, by the consistency of $P$ and the fact, now known as Löb’s theorem, that $P \vdash\Prov(\ulcorner \underline{\phi}\urcorner)$ implies $P \vdash \phi$.
+It is noteworthy that *ω*-consistency is not needed in the proof of Gödel’s Second Incompleteness Theorem. Also note that neither is $\neg\textrm{Con}(P)$ provable, by the consistency of $P$ and the fact, now known as Löb’s theorem, that $P \vdash\textrm{Prov}(\ulcorner \underline{\phi}\urcorner)$ implies $P \vdash \phi$.
 
 The assumption of *ω*-consistency in the First Incompleteness Theorem was eliminated by Rosser in 1936, and replaced by the weaker notion of consistency. Rosser’s generalization involves applying the fixed point theorem to the formula $R(x)$: ‘for all $z$: either $z$ is not the Gödel number of a proof of the formula with Gödel number $x$ or there is a proof shorter than $z$ of the negation of (the formula with Gödel number) $x$’ (see Rosser 1936)[^rosser-1936].
 
@@ -633,9 +633,9 @@ This entry was very much improved by discussion and correspondence with the foll
 
 [^note-10]: Gödel uses the word ‘recursive’ in place of primitive recursive. For a definition of the terms ‘recursive’ and ‘primitive recursive’ see Rogers 1967. The use of recursive functions apparently goes back to Grassman, see p. 147 of Wang 1957.
 
-[^note-11]: Gödel uses the notation $\textrm{B}(x,y)$ for $\Prf(x,y)$.
+[^note-11]: Gödel uses the notation $\textrm{B}(x,y)$ for $\textrm{Prf}(x,y)$.
 
-[^note-12]: Gödel uses the notation $\textrm{Bew}(y)$ for $\Prov(y)$.
+[^note-12]: Gödel uses the notation $\textrm{Bew}(y)$ for $\textrm{Prov}(y)$.
 
 [^note-13]: ‘Jetzt, Mengenlehre!’—and now, [on to] set theory!—Gödel is alleged to have said around that time (see p.128 of Wang 1993, as well as Dawson 1997.)[^dawson-1997][^wang-1993] Gödel’s interest in set theory may have begun to develop as early as 1928 when he requested at the library the volume containing Skolem’s Helsinki lecture. Dawson mentions that in 1930 Gödel requested works by Fraenkel (Einleitung in die Mengenlehre, in which Gödel will have noticed Fraenkel’s skepticism about Hilbert’s attempted proof of the continuum hypothesis), von Neumann, and the paper in which Hilbert had put the problem of deciding the continuum hypothesis on the agenda of twentieth century mathematics.
 

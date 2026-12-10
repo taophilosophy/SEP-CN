@@ -44,54 +44,54 @@ So, $EU(s_i',p)> EU(s_i,p)$, which means $s_i$ is not a best response to $p$.
 
 For the converse direction, we sketch the proof for two player games. The proof of the more general statement uses the *supporting hyperplane theorem* from convex analysis. We do not discuss this extension here (note that it is not completely trivial to extend this result to the many agent case as we must allow players to have beliefs about *correlated* choices of their opponents). Let $G=\langle S_1, S_2, u_1, u_2\rangle$ be a two-player game. Suppose that $\alpha\in \Delta(S_1)$ is not a best response to any $p\in\Delta(S_2)$. This means that for each $p\in \Delta(S_2)$ there is a $q\in\Delta(S_1)$ such that $U_1(q,p)>U_1(\alpha,p)$. We can define a function $b:\Delta(S_2)\rightarrow \Delta(S_1)$ where, for each $p\in\Delta(S_2)$, $U_1(b(p),p)>U_1(\alpha,p)$.
 
-Consider the game $(S_1, S_2, \ou_1, \ou_2)$ where
+Consider the game $(S_1, S_2, {\overline{u}}_1, {\overline{u}}_2)$ where
 
-$$\ou_1(s_1, s_2)=u_1(s_1,s_2) - U_1(\alpha, s_2)$$
+$${\overline{u}}_1(s_1, s_2)=u_1(s_1,s_2) - U_1(\alpha, s_2)$$
 
-and $\ou_2(s_1,s_2)=-\ou_1(s_1,s_2)$. This is a 2-person, zero-sum game, and so by the von Neumann minimax theorem, there is a mixed strategy Nash equilibrium $(p_1^*, p_2^*)$. Then, by the minimax theorem, for all $m\in\Delta(S_2)$, we have
+and ${\overline{u}}_2(s_1,s_2)=-{\overline{u}}_1(s_1,s_2)$. This is a 2-person, zero-sum game, and so by the von Neumann minimax theorem, there is a mixed strategy Nash equilibrium $(p_1^*, p_2^*)$. Then, by the minimax theorem, for all $m\in\Delta(S_2)$, we have
 
-$$\oU(p_1^*, m) \ge \oU_1(p_1^*, p_2^*) \ge \oU_1(b(p_2^*),p_2^*)$$
+$${\overline{U}}(p_1^*, m) \ge {\overline{U}}_1(p_1^*, p_2^*) \ge {\overline{U}}_1(b(p_2^*),p_2^*)$$
 
-We now prove that $\oU_1(b(p_2^*),p_2^*)> \oU_1(\alpha,p_2^*)$:
+We now prove that ${\overline{U}}_1(b(p_2^*),p_2^*)> {\overline{U}}_1(\alpha,p_2^*)$:
 
-$$ \begin{align*} \oU_1(b(p_2^*),p_2^*) &= \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)\ou_1(x,y)\\ &= \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)[u_1(x,y) - U_1(\alpha, y)]\\ &= \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)u_1(x,y) \\ &\quad\quad\quad - \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)U_1(\alpha, y)\\ &= U_1(b(p_2^*), p_2^*) - \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)U_1(\alpha, y)\\ &> U_1(\alpha,p_2^*) - \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)U_1(\alpha, y)\\ &> U_1(\alpha,p_2^*) \end{align*} $$
+$$ \begin{align*} {\overline{U}}_1(b(p_2^*),p_2^*) &= \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y){\overline{u}}_1(x,y)\\ &= \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)[u_1(x,y) - U_1(\alpha, y)]\\ &= \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)u_1(x,y) \\ &\quad\quad\quad - \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)U_1(\alpha, y)\\ &= U_1(b(p_2^*), p_2^*) - \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)U_1(\alpha, y)\\ &> U_1(\alpha,p_2^*) - \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)U_1(\alpha, y)\\ &> U_1(\alpha,p_2^*) \end{align*} $$
 
 Since $p_2^*(y) U_1(\alpha, y)$ does not depend on $x$, we have
 
 $$ \begin{align*} \sum_{x\in S_1}\sum_{y\in S_2} b(p_2^*)(x)p_2^*(y)U_1(\alpha, y) &= \sum_{x\in S_1} b(p_2^*)(x)\sum_{y\in S_2}p_2^*(y)U_1(\alpha,y)\\ &= \sum_{x\in S_1}b(p_2^*)(x)U_1(\alpha, p_2^*)\\ &= U_1(\alpha,p_2^*)\sum_{x\in S_1}b(p_2^*)(x)\\ &=U_1(\alpha,p_2^*) \end{align*}$$
 
-Hence, for all $m\in\Delta(S_2)$ we have $\oU_1(s_1^*,m)>0$ which implies for all $m\in\Delta(S_2)$, $U_1(s_1^*,m) > U_1(\alpha, m)$, and so *α* is strictly dominated by $p_1^*$. QED
+Hence, for all $m\in\Delta(S_2)$ we have ${\overline{U}}_1(s_1^*,m)>0$ which implies for all $m\in\Delta(S_2)$, $U_1(s_1^*,m) > U_1(\alpha, m)$, and so *α* is strictly dominated by $p_1^*$. QED
 
 ### 2. Proof of Theorem 2.9
 
 **Theorem 2.9 (Brandenburger & Keisler 2006: Theorem 5.4)** There is no assumption-complete type structure for the set of conjectures that contain the first-order definable subsets.
 
-To prove this theorem, we follow an idea from Abramsky & Zvesper (2015). Suppose that $\cC_a\subseteq\pow(T_a)$ is a set of *conjectures* about Ann states (similarly, let $\cC_b\subseteq\pow(T_b)$ be a set of conjectures about Bob states). We start with the flowing assumption:
+To prove this theorem, we follow an idea from Abramsky & Zvesper (2015). Suppose that ${\mathcal C}_a\subseteq{\wp}(T_a)$ is a set of *conjectures* about Ann states (similarly, let ${\mathcal C}_b\subseteq{\wp}(T_b)$ be a set of conjectures about Bob states). We start with the flowing assumption:
 
-For all $X\in \cC_a$ there is a $x_0\in T_a$ such that
+For all $X\in {\mathcal C}_a$ there is a $x_0\in T_a$ such that
 
 1. $\lambda_a(x_0)\ne\emptyset$: “in state $x_0$, Ann has consistent beliefs”
 1. $\lambda_a(x_0)\subseteq \{y \mid \lambda_b(y)=X\}$: “in state $x_0$, Ann believes that Bob assumes $X$”
 
 To prove the theorem, we need the following lemma.
 
-**Lemma S1** Under the above assumption, for each $X\in \cC_a$ there is an $x_0$ such that $$x_0\in X\text{ iff there is a \(y\in T_b\) such that \(y\in \lambda_a(x_0)\) and \(x_0\in\lambda_b(y)\)}$$
+**Lemma S1** Under the above assumption, for each $X\in {\mathcal C}_a$ there is an $x_0$ such that $$x_0\in X\text{ iff there is a \(y\in T_b\) such that \(y\in \lambda_a(x_0)\) and \(x_0\in\lambda_b(y)\)}$$
 
-*Proof of Lemma S1:* Suppose that $X\in\cC_a$. Then there is an $x_0\in T_a$ satisfying 1 and 2.
+*Proof of Lemma S1:* Suppose that $X\in{\mathcal C}_a$. Then there is an $x_0\in T_a$ satisfying 1 and 2.
 
 Suppose that $x_0\in X$. By 1., $\lambda_a(x_0)\ne\emptyset$ so there is a $y_0\in T_b$ such that $y_0\in\lambda_a(x_0)$. We show that $x_0\in\lambda_b(y_0)$. By 2., we have $y_0\in\lambda_a(x_0)\subseteq \{y \mid \lambda_b(y)=X\}$. Hence, $x_0\in X=\lambda_b(y_0)$, as desired.
 
 Suppose that there is a $y_0\in T_b$ such that $y_0\in\lambda_a(x_0)$ and $x_0\in \lambda_b(y_0)$. By 2., $y_0\in\lambda_a(x_0)\subseteq \{y \mid \lambda_b(y)=X\}$. Hence, $x_0\in\lambda_b(y_0)=X$, as desired. QED
 
-Consider a first-order language $\L$ whose signature contains binary relational symbols $R_a(x,y)$ and $R_b(x,y)$ defining $\lambda_a$ and $\lambda_b$ respectively. The language $\L$ is interpreted over qualitative type structures where the interpretation of $R_a$ is the set $\{(t,s) \mid t\in T_a, s\in T_b, \text{ and }s\in\lambda_a(t)\}$.
+Consider a first-order language ${\mathcal L}$ whose signature contains binary relational symbols $R_a(x,y)$ and $R_b(x,y)$ defining $\lambda_a$ and $\lambda_b$ respectively. The language ${\mathcal L}$ is interpreted over qualitative type structures where the interpretation of $R_a$ is the set $\{(t,s) \mid t\in T_a, s\in T_b, \text{ and }s\in\lambda_a(t)\}$.
 
-*Proof of Theorem 2.9.* Consider the formula *φ* in $\L$: $$\phi(x):=\exists y (R_a(x,y) \wedge R_b(y,x))$$
+*Proof of Theorem 2.9.* Consider the formula *φ* in ${\mathcal L}$: $$\phi(x):=\exists y (R_a(x,y) \wedge R_b(y,x))$$
 
 Then, the negation of *φ* is:
 
 $\neg\phi(x):=\forall y(R_a(x,y)\rightarrow\neg R_b(y,x))$: “all states $x$ where any state $y$ that Ann considers possible is such that Bob does not consider $x$ possible at $y$”. That is, this formulas says that “Ann believes that Bob’s assumption is *wrong*”.
 
-Suppose that $X\in\cC_a$ is defined by the formula $\neg\phi(x)$.
+Suppose that $X\in{\mathcal C}_a$ is defined by the formula $\neg\phi(x)$.
 
 Suppose that there is a $x_0\in T_a$ such that
 

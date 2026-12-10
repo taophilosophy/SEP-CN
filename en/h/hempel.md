@@ -22,7 +22,7 @@ At the University of Pittsburgh following his mandatory retirement from Princeto
 
 However surprising it may initially seem, contemporary developments in the philosophy of science can only be properly appreciated in relation to the historical background of logical positivism. Hempel himself attained a certain degree of prominence as a critic of this movement. *Language, Truth and Logic* (1936; 2ⁿᵈ edition, 1946), authored by A.J. Ayer, offers a lucid exposition of the movement, which was—with certain variations—based upon the analytic/synthetic distinction, the observational/theoretical distinction, and the verifiability criterion of meaningfulness. A fundamental desideratum motivating its members was to establish standards for separating genuine questions for which answers might be found from pseudo-questions for which no answers could be found.
 
-According to the first principle, sentences are *analytic* relative to a language framework $\mathbf{L}$ when their truth follows from its grammar and vocabulary alone. In English, “Bachelors are unmarried” cannot be false, since “bachelor $=_{\df}$ unmarried, adult male”. Sentences of this kind make no claims about the world, but instead reflect features of the linguistic framework as syntactical or semantic truths in $\mathbf{L}$. And sentences are *synthetic* when they make claims about the world. Their truth in $\mathbf{L}$ does not follow from its grammar and vocabulary alone but hinges upon properties of the world and its history. According to logical positivism, all such claims about the world have to be evaluated on the basis of experience, which means the kind of knowledge they display is *a posteriori*. But kinds of knowledge whose truth can be established independently of experience are *a priori*.
+According to the first principle, sentences are *analytic* relative to a language framework $\mathbf{L}$ when their truth follows from its grammar and vocabulary alone. In English, “Bachelors are unmarried” cannot be false, since “bachelor $=_{\textrm{df}}$ unmarried, adult male”. Sentences of this kind make no claims about the world, but instead reflect features of the linguistic framework as syntactical or semantic truths in $\mathbf{L}$. And sentences are *synthetic* when they make claims about the world. Their truth in $\mathbf{L}$ does not follow from its grammar and vocabulary alone but hinges upon properties of the world and its history. According to logical positivism, all such claims about the world have to be evaluated on the basis of experience, which means the kind of knowledge they display is *a posteriori*. But kinds of knowledge whose truth can be established independently of experience are *a priori*.
 
 Logical positivism affirmed that, given a language $\mathbf{L}$, all *a priori* knowledge is analytic and all synthetic knowledge is *a posteriori*, thus denying the existence of knowledge that is both synthetic and *a priori*. Indeed, the denial of the existence of synthetic *a priori* knowledge is commonly assumed to define the position known as “Empiricism”, while the affirmation of its existence defines “Rationalism”. Figure 1 thus reflects the intersection of kinds of sentences and kinds of knowledge on the Empiricist approach:
 
@@ -54,7 +54,7 @@ Hempel accordingly drew a distinction of fundamental importance between *pure* a
 
 The analytic/synthetic distinction took a decided hit when the noted logician, Willard van Orman Quine, published “Two Dogmas of Empiricism” (1953), challenging its adequacy. Quine argued that the notion of analyticity presupposes the notion of synonymy-in-use, which in turn presupposes understanding inter-substitutability-while-preserving-truth. He claimed none of the notions can be understood without the other, creating a circular relation between them. Thus, matching up a *definiens* with a *definiendum* could only be done if we already understood that the definiens specifies the meaning of the word that is being defined—a variation of “the paradox of analysis”, according to which we either already know the meaning of words (in which case analysis is unnecessary) or we do not (in which case it is impossible). The idea of analyticity appeared to have been deposed.
 
-The paper created a sensation and has been the most influential philosophical article of the past 100 years. But Quine explicitly allowed for the existence of the class of logical truths (such as “No unmarried man is married”) as *narrowly* analytic sentences and their relationship to *broadly* analytic sentences (such as “No bachelor is married”), when the definitional relationship between them has been suitably stipulated (as in “bachelor $=_{\df}$ unmarried, adult male” in a language framework $\mathbf{L})$. In cases of this kind, he conceded, inter-substitutability, synonymy, and analyticity are related in an unproblematic way. It would have been odd for a logician to deny the existence of logical truths or the role of stipulations, which are basic to the construction of formal systems, which suggests that he may not have actually defeated the idea of analyticity, after all (Fetzer 1993)[^fetzer-1993].
+The paper created a sensation and has been the most influential philosophical article of the past 100 years. But Quine explicitly allowed for the existence of the class of logical truths (such as “No unmarried man is married”) as *narrowly* analytic sentences and their relationship to *broadly* analytic sentences (such as “No bachelor is married”), when the definitional relationship between them has been suitably stipulated (as in “bachelor $=_{\textrm{df}}$ unmarried, adult male” in a language framework $\mathbf{L})$. In cases of this kind, he conceded, inter-substitutability, synonymy, and analyticity are related in an unproblematic way. It would have been odd for a logician to deny the existence of logical truths or the role of stipulations, which are basic to the construction of formal systems, which suggests that he may not have actually defeated the idea of analyticity, after all (Fetzer 1993)[^fetzer-1993].
 
 Indeed, Carnap (1939)[^carnap-1939] had explained that the process of constructing a vocabulary and a grammar for a language-in-use involves several stages, including observation of the use of language by members of the community, formulating hypotheses regarding the meaning of its phrases and expressions, and drawing inferences about the underlying grammar. These are pragmatic, semantic, and syntactical procedures, respectively, and decisions have to be made in arriving at a theory about the language as the outcome of empirical research. The construction of formal systems thus provides an illustration of the elements of artificial languages, where accounts of natural language counterparts can be subject to further testing and refinement. The linguistic practices of a specific community can thus be modeled and thereby overcome Quine’s professed objections.
 
@@ -66,19 +66,19 @@ About the same time, however, Hempel found reasons of his own for doubting that 
 
 **(D1)**
 
-$x$ is magnetic at $t =_{\df}$ if, at $t$, a small iron object is close to $x$, then it moves toward $x$
+$x$ is magnetic at $t =_{\textrm{df}}$ if, at $t$, a small iron object is close to $x$, then it moves toward $x$
 
 which could then be formalized by means of the horseshoe and suitable abbreviations,
 
-$$\tag{D2} Mxt =_{\df} Sxt \supset Txt* $$
+$$\tag{D2} Mxt =_{\textrm{df}} Sxt \supset Txt* $$
 
 where “$t^*$” is equal to or later than “$t$” and reflects that effects brought about by causes entail changes across time. Since the material “if \_\_\_ then …” is equivalent to “either not-\_\_\_ or …”, however, the meaning of (D2) turns out to be logically equivalent to,
 
-$$\tag{D3} Mxt =_{\df} \neg Sxt \vee Txt* $$
+$$\tag{D3} Mxt =_{\textrm{df}} \neg Sxt \vee Txt* $$
 
 which means that anything not subject to the test, such as a brown cow, is magnetic. Hempel acknowledged that the use of the *subjunctive conditional*, say, “\_\_\_ $\rightarrow \ldots$”, formalizing *what would be the case … if something \_\_\_ were the case*, in this case,
 
-$$\tag{D4} Mxt =_{\df} Sxt \rightarrow Txt* $$
+$$\tag{D4} Mxt =_{\textrm{df}} Sxt \rightarrow Txt* $$
 
 “if, at $t$, as small iron object were close to $x$, then it would move toward $x$ at $t^*$” (which assumes the satisfaction of the test condition) would avoid the problem, because these conditionals take for granted their antecedents are satisfied (that “*Sxt*” is true). But while acknowledging the importance of subjunctive conditionals for an understanding of both counterfactual conditionals and lawlike sentences, Hempel regarded their explication as not fully satisfactory and their use as “a program, rather than a solution” (Hempel 1952: 25).
 
@@ -348,7 +348,7 @@ A student of Reichenbach (1938, 1949)[^reichenbach-1938], Salmon had adopted and
 
 **(SR)**
 
-$P(G/F \amp H) = m$ and $P(G/F \amp \neg H) = n$, where $m \ne n$;
+$P(G/F \mathbin{\&} H) = m$ and $P(G/F \mathbin{\&} \neg H) = n$, where $m \ne n$;
 
 that is, the limiting frequency for $G$ in $F$-and-$H$ differs from the limiting frequency for $G$ in $F$-and-not-$H$. Properties whose presence does not make a difference to the limiting frequency for the occurrence of $G$ in $F$ would therefore qualify as statistically irrelevant. Relative frequencies were typically relied upon in practice, but in principle they had to be limiting.
 
@@ -396,9 +396,9 @@ This approach to explanation incorporates the causal relevance criterion, accord
 
 **(CR)**
 
-$(Fxt \amp Hxt) =m \Rightarrow Gxt*$ and $(Fxt \amp \neg Hxt) =n \Rightarrow Gxt*$, where $m \ne n$;
+$(Fxt \mathbin{\&} Hxt) =m \Rightarrow Gxt*$ and $(Fxt \mathbin{\&} \neg Hxt) =n \Rightarrow Gxt*$, where $m \ne n$;
 
-that is, the propensity for $G$, given $F \amp H$, differs from the propensity for $G$, given $F \amp \neg H$, where the presence or absence of $H$ affects the single-case causal tendency for $G$. The universal generalization of sentential functions like these thus produces *lawlike sentences*, while their instantiation to individual constants or to ambiguous names produces (what are known as) *nomological conditionals* (Fetzer 1981: 49–54)[^fetzer-1981]. The introduction of the probabilistic causal calculus $C$, moreover, responds to Salmon’s concerns by providing a formalization within intensional logic that resolves them (Fetzer & Nute 1979, 1980)[^fetzer-1979][^fetzer-1980]. Paul Humphreys (1985, 1989)[^humphreys-1985][^humphreys-1989] has argued that “propensities cannot be probabilities” because their *causal directedness* precludes satisfying symmetry conditions requiring probabilities from effects to causes as well as from causes to effects (on the plausible assumption that there are no propensities for effects to bring about their causes). A more linguistically precise characterization would be that propensities cannot be ‘standard probabilities’, which has no effect on their role in explanatory contexts.
+that is, the propensity for $G$, given $F \mathbin{\&} H$, differs from the propensity for $G$, given $F \mathbin{\&} \neg H$, where the presence or absence of $H$ affects the single-case causal tendency for $G$. The universal generalization of sentential functions like these thus produces *lawlike sentences*, while their instantiation to individual constants or to ambiguous names produces (what are known as) *nomological conditionals* (Fetzer 1981: 49–54)[^fetzer-1981]. The introduction of the probabilistic causal calculus $C$, moreover, responds to Salmon’s concerns by providing a formalization within intensional logic that resolves them (Fetzer & Nute 1979, 1980)[^fetzer-1979][^fetzer-1980]. Paul Humphreys (1985, 1989)[^humphreys-1985][^humphreys-1989] has argued that “propensities cannot be probabilities” because their *causal directedness* precludes satisfying symmetry conditions requiring probabilities from effects to causes as well as from causes to effects (on the plausible assumption that there are no propensities for effects to bring about their causes). A more linguistically precise characterization would be that propensities cannot be ‘standard probabilities’, which has no effect on their role in explanatory contexts.
 
 ## 7. The Problem of Provisos
 

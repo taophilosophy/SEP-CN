@@ -126,17 +126,17 @@ In a letter to Bayle of 1687, Leibniz gave the following formulation of the prin
 
 This would seem to indicate that Leibniz considered “transitions” of any kind as continuous. Certainly he held this to be the case in geometry and for natural processes, where it appears as the principle *Natura non facit saltus*. According to Leibniz, it is the Law of Continuity that allows geometry and the evolving methods of the infinitesimal calculus to be applicable in physics. The Principle of Continuity also furnished the chief grounds for Leibniz’s rejection of material atomism.
 
-The Principle of Continuity also played an important underlying role in Leibniz’s mathematical work, especially in his development of the infinitesimal calculus. Leibniz’s essays *Nova Methodus* of 1684 and *De Geometria Recondita* of 1686 may be said to represent the official births of the differential and integral calculi, respectively. His approach to the calculus, in which the use of infinitesimals, plays a central role, has combinatorial roots, traceable to his early work on derived sequences of numbers. Given a curve determined by correlated variables $x, y$, he wrote $\Dx$ and $\Dy$ for infinitesimal differences, or *differentials*, between the values $x$ and $y$: and $\Dy/\Dx$ for the ratio of the two, which he then took to represent the slope of the curve at the corresponding point. This suggestive, if highly formal procedure led Leibniz to evolve rules for calculating with differentials, which was achieved by appropriate modification of the rules of calculation for ordinary numbers.
+The Principle of Continuity also played an important underlying role in Leibniz’s mathematical work, especially in his development of the infinitesimal calculus. Leibniz’s essays *Nova Methodus* of 1684 and *De Geometria Recondita* of 1686 may be said to represent the official births of the differential and integral calculi, respectively. His approach to the calculus, in which the use of infinitesimals, plays a central role, has combinatorial roots, traceable to his early work on derived sequences of numbers. Given a curve determined by correlated variables $x, y$, he wrote $\mathop{\mathit{d} x}$ and $\mathop{\mathit{d} y}$ for infinitesimal differences, or *differentials*, between the values $x$ and $y$: and $\mathop{\mathit{d} y}/\mathop{\mathit{d} x}$ for the ratio of the two, which he then took to represent the slope of the curve at the corresponding point. This suggestive, if highly formal procedure led Leibniz to evolve rules for calculating with differentials, which was achieved by appropriate modification of the rules of calculation for ordinary numbers.
 
 Although the use of infinitesimals was instrumental in Leibniz’s approach to the calculus, in 1684 he introduced the concept of differential without mentioning infinitely small quantities, almost certainly in order to avoid foundational difficulties. He states without proof the following rules of differentiation:
 
 > If $a$ is constant, then
 >
-> $$ \begin{align} \D a & = 0\\ \D (ax) & = a \Dx\\ \D (x+y-z) & = \Dx + \Dy - \D z\\ \D (xy) & = x \Dy + y \Dx \\ \D (x/y) & = \frac{[- x \Dy + y \Dx ]}{y^2}\\ \D (x^p) & = px^{p-1}\Dx\text{, also for fractional \(p\)}\\ \end{align} $$
+> $$ \begin{align} \mathit{d} a & = 0\\ \mathit{d} (ax) & = a \mathop{\mathit{d} x}\\ \mathit{d} (x+y-z) & = \mathop{\mathit{d} x} + \mathop{\mathit{d} y} - \mathit{d} z\\ \mathit{d} (xy) & = x \mathop{\mathit{d} y} + y \mathop{\mathit{d} x} \\ \mathit{d} (x/y) & = \frac{[- x \mathop{\mathit{d} y} + y \mathop{\mathit{d} x} ]}{y^2}\\ \mathit{d} (x^p) & = px^{p-1}\mathop{\mathit{d} x}\text{, also for fractional \(p\)}\\ \end{align} $$
 
 But behind the formal beauty of these rules—an early manifestation of what was later to flower into differential algebra—the presence of infinitesimals makes itself felt, since Leibniz’s definition of tangent employs both infinitely small distances and the conception of a curve as an infinilateral polygon.
 
-Leibniz conceived of differentials $\Dx , \Dy$ as variables ranging over differences. This enabled him to take the important step of regarding the symbol $\D$ as an *operator* acting on variables, so paving the way for the *iterated application* of $\D $, leading to the higher differentials $\D\Dx = \D^2 x$, $\D^3 x = \D\D^2 x$, and in general $\D^{n+1}x = \D\D^{n}x$. Leibniz supposed that the first-order differentials $\Dx$, $\Dy$,…. were incomparably smaller than, or infinitesimal with respect to, the finite quantities $x$, $y$,…, and, in general, that an analogous relation obtained between the $(n+1)^{\textrm{th}}$-order differentials $\D^{n+1}x$ and the $n^{\textrm{th}}$-order differentials $\D^n x$. He also assumed that the $n^{\textrm{th}}$ power $(\Dx )^n$ of a first-order differential was of the same order of magnitude as an $n^{\textrm{th}}$-order differential $\D^{n} x$, in the sense that the quotient $\D^{n} x/(\Dx )^n$ is a finite quantity.
+Leibniz conceived of differentials $\mathop{\mathit{d} x} , \mathop{\mathit{d} y}$ as variables ranging over differences. This enabled him to take the important step of regarding the symbol $\mathit{d}$ as an *operator* acting on variables, so paving the way for the *iterated application* of $\mathit{d} $, leading to the higher differentials $\mathit{d}\mathop{\mathit{d} x} = \mathit{d}^2 x$, $\mathit{d}^3 x = \mathit{d}\mathit{d}^2 x$, and in general $\mathit{d}^{n+1}x = \mathit{d}\mathit{d}^{n}x$. Leibniz supposed that the first-order differentials $\mathop{\mathit{d} x}$, $\mathop{\mathit{d} y}$,…. were incomparably smaller than, or infinitesimal with respect to, the finite quantities $x$, $y$,…, and, in general, that an analogous relation obtained between the $(n+1)^{\textrm{th}}$-order differentials $\mathit{d}^{n+1}x$ and the $n^{\textrm{th}}$-order differentials $\mathit{d}^n x$. He also assumed that the $n^{\textrm{th}}$ power $(\mathop{\mathit{d} x} )^n$ of a first-order differential was of the same order of magnitude as an $n^{\textrm{th}}$-order differential $\mathit{d}^{n} x$, in the sense that the quotient $\mathit{d}^{n} x/(\mathop{\mathit{d} x} )^n$ is a finite quantity.
 
 For Leibniz the incomparable smallness of infinitesimals derived from their failure to satisfy Archimedes’ principle; and quantities differing only by an infinitesimal were to be considered equal. But while infinitesimals were conceived by Leibniz to be incomparably smaller than ordinary numbers, the Law of Continuity ensured that they were governed by the same laws as the latter.
 
@@ -154,11 +154,11 @@ And two postulates:
 1. Grant that two quantities, whose difference is an infinitely small quantity, may be taken (or used) indifferently for each other: or (what is the same thing) that a quantity, which is increased or decreased only by an infinitely small quantity, may be considered as remaining the same.
 2. Grant that a curve line may be considered as the assemblage of an infinite number of infinitely small right lines: or (what is the same thing) as a polygon with an infinite number of sides, each of an infinitely small length, which determine the curvature of the line by the angles they make with each other.
 
-Following Leibniz, L’Hôpital writes $\Dx$ for the differential of a variable quantity $x$. A typical application of these definitions and postulates is the determination of the differential of a product $xy$:
+Following Leibniz, L’Hôpital writes $\mathop{\mathit{d} x}$ for the differential of a variable quantity $x$. A typical application of these definitions and postulates is the determination of the differential of a product $xy$:
 
-$$ \begin{align} \D (xy) & = (x + \Dx )(y +\Dy ) - xy \\ & = y \Dx + x \Dy + \Dx \Dy \\ & = y \Dx + x \Dy .\\ \end{align} $$
+$$ \begin{align} \mathit{d} (xy) & = (x + \mathop{\mathit{d} x} )(y +\mathop{\mathit{d} y} ) - xy \\ & = y \mathop{\mathit{d} x} + x \mathop{\mathit{d} y} + \mathop{\mathit{d} x} \mathop{\mathit{d} y} \\ & = y \mathop{\mathit{d} x} + x \mathop{\mathit{d} y} .\\ \end{align} $$
 
-Here the last step is justified by Postulate I, since $\Dx \Dy$ is infinitely small in comparison to $y \Dx + x \Dy$.
+Here the last step is justified by Postulate I, since $\mathop{\mathit{d} x} \mathop{\mathit{d} y}$ is infinitely small in comparison to $y \mathop{\mathit{d} x} + x \mathop{\mathit{d} y}$.
 
 Leibniz’s calculus of differentials, resting as it did on somewhat insecure foundations, soon attracted criticism. The attack mounted by the Dutch physician Bernard Nieuwentijdt[^note-20] (1654–1718) in works of 1694–6 is of particular interest, since Nieuwentijdt offered his own account of infinitesimals which conflicts with that of Leibniz and has striking features of its own (see Mancosu 1996: 158–160)[^mancosu-1996]. Nieuwentijdt postulates a domain of quantities, or numbers, subject to a ordering relation of greater or less. This domain includes the ordinary finite quantities, but it is also presumed to contain infinitesimal and infinite quantities—a quantity being infinitesimal, or infinite, when it is smaller, or, respectively, greater, than any arbitrarily given finite quantity. The whole domain is governed by a version of the Archimedean principle to the effect that zero is the only quantity incapable of being multiplied sufficiently many times to equal any given quantity. Infinitesimal quantities may be characterized as quotients $b/m$ of a finite quantity $b$ by an infinite quantity $m$. In contrast with Leibniz’s differentials, Nieuwentijdt’s infinitesimals have the property that the product of any pair of them vanishes; in particular each infinitesimal is *nilsquare*, i.e., its square and all higher powers are zero (see Mancosu 1996: 159)[^mancosu-1996]. This fact enables Nieuwentijdt to show that, for any curve given by an algebraic equation, the hypotenuse of the differential triangle generated by an infinitesimal abscissal increment $e$ coincides with the segment of the curve between $x$ and $x + e$. That is, a curve truly *is* an infinilateral polygon.
 
@@ -171,24 +171,24 @@ The major differences between Nieuwentijdt’s and Leibniz’s calculi of infini
 | Products of infinitesimals are not absolute zeros | Products of infinitesimals are absolute zeros |
 | Infinitesimals can be neglected when infinitely small with respect to other quantities | (First-order) infinitesimals can never be neglected |
 
-In responding to Nieuwentijdt’s assertion that squares and higher powers of infinitesimals vanish, Leibniz objected that it is rather strange to posit that a segment $\Dx$ is different from zero and at the same time that the area of a square with side $\Dx$ is equal to zero (Mancosu 1996: 161)[^mancosu-1996]. Yet this oddity may be regarded as a consequence—apparently unremarked by Leibniz himself—of one of his own key principles, namely that curves may be considered as infinilateral polygons. Consider, for instance, the curve $y = x^2$. Given that the curve is an infinilateral polygon, the infinitesimal straight stretch of the curve between the abscissae 0 and $\Dx$ must coincide with the tangent to the curve at the origin—in this case, the axis of abscissae—between these two points. But then the point $(\Dx , \Dx ^2)$ must lie on the axis of abscissae, which means that $\Dx ^2 = 0$.
+In responding to Nieuwentijdt’s assertion that squares and higher powers of infinitesimals vanish, Leibniz objected that it is rather strange to posit that a segment $\mathop{\mathit{d} x}$ is different from zero and at the same time that the area of a square with side $\mathop{\mathit{d} x}$ is equal to zero (Mancosu 1996: 161)[^mancosu-1996]. Yet this oddity may be regarded as a consequence—apparently unremarked by Leibniz himself—of one of his own key principles, namely that curves may be considered as infinilateral polygons. Consider, for instance, the curve $y = x^2$. Given that the curve is an infinilateral polygon, the infinitesimal straight stretch of the curve between the abscissae 0 and $\mathop{\mathit{d} x}$ must coincide with the tangent to the curve at the origin—in this case, the axis of abscissae—between these two points. But then the point $(\mathop{\mathit{d} x} , \mathop{\mathit{d} x} ^2)$ must lie on the axis of abscissae, which means that $\mathop{\mathit{d} x} ^2 = 0$.
 
-Now Leibniz could retort that that this argument depends crucially on the assumption that the portion of the curve between abscissae 0 and $\Dx$ is indeed straight. If this be denied, then of course it does not follow that $\Dx ^2 = 0$. But if one grants, as Leibniz does, that that there is an infinitesimal straight stretch of the curve (a side, that is, of an infinilateral polygon coinciding with the curve) between abscissae 0 and $e$, say, which does not reduce to a single point then $e$ cannot be equated to 0 and yet the above argument shows that $e^2 = 0$. It follows that, if curves are infinilateral polygons, then the “lengths” of the sides of these latter must be nilsquare infinitesimals. Accordingly, to do full justice to Leibniz’s (as well as Nieuwentijdt’s) conception, *two* sorts of infinitesimals are required: first, “differentials” obeying—as laid down by Leibniz—the same algebraic laws as finite quantities; and second the (necessarily smaller) nilsquare infinitesimals which measure the lengths of the sides of infinilateral polygons. It may be said that Leibniz recognized the need for the first, but not the second type of infinitesimal and Nieuwentijdt, vice-versa. It is of interest to note that Leibnizian infinitesimals (differentials) are realized in nonstandard analysis, and nilsquare infinitesimals in smooth infinitesimal analysis (for both types of analysis see below). In fact it has been shown to be possible to combine the two approaches, so creating an analytic framework realizing both Leibniz’s and Nieuwentijdt’s conceptions of infinitesimal.
+Now Leibniz could retort that that this argument depends crucially on the assumption that the portion of the curve between abscissae 0 and $\mathop{\mathit{d} x}$ is indeed straight. If this be denied, then of course it does not follow that $\mathop{\mathit{d} x} ^2 = 0$. But if one grants, as Leibniz does, that that there is an infinitesimal straight stretch of the curve (a side, that is, of an infinilateral polygon coinciding with the curve) between abscissae 0 and $e$, say, which does not reduce to a single point then $e$ cannot be equated to 0 and yet the above argument shows that $e^2 = 0$. It follows that, if curves are infinilateral polygons, then the “lengths” of the sides of these latter must be nilsquare infinitesimals. Accordingly, to do full justice to Leibniz’s (as well as Nieuwentijdt’s) conception, *two* sorts of infinitesimals are required: first, “differentials” obeying—as laid down by Leibniz—the same algebraic laws as finite quantities; and second the (necessarily smaller) nilsquare infinitesimals which measure the lengths of the sides of infinilateral polygons. It may be said that Leibniz recognized the need for the first, but not the second type of infinitesimal and Nieuwentijdt, vice-versa. It is of interest to note that Leibnizian infinitesimals (differentials) are realized in nonstandard analysis, and nilsquare infinitesimals in smooth infinitesimal analysis (for both types of analysis see below). In fact it has been shown to be possible to combine the two approaches, so creating an analytic framework realizing both Leibniz’s and Nieuwentijdt’s conceptions of infinitesimal.
 
-The insistence that infinitesimals obey precisely the same algebraic rules as finite quantities forced Leibniz and the defenders of his differential calculus into treating infinitesimals, in the presence of finite quantities, *as if* they were zeros, so that, for example, $x + \Dx$ is treated as if it were the same as $x$. This was justified on the grounds that differentials are to be taken as variable, not fixed quantities, decreasing continually until reaching zero. Considered only in the “moment of their evanescence”, they were accordingly neither something nor absolute zeros.
+The insistence that infinitesimals obey precisely the same algebraic rules as finite quantities forced Leibniz and the defenders of his differential calculus into treating infinitesimals, in the presence of finite quantities, *as if* they were zeros, so that, for example, $x + \mathop{\mathit{d} x}$ is treated as if it were the same as $x$. This was justified on the grounds that differentials are to be taken as variable, not fixed quantities, decreasing continually until reaching zero. Considered only in the “moment of their evanescence”, they were accordingly neither something nor absolute zeros.
 
-Thus differentials (or infinitesimals) $\Dx$ were ascribed variously the four following properties:
+Thus differentials (or infinitesimals) $\mathop{\mathit{d} x}$ were ascribed variously the four following properties:
 
-1. $\Dx \approx 0$
-2. *neither $\Dx = 0$ nor $\Dx \ne 0$*
-3. $\Dx ^2 = 0$
-4. $\Dx \rightarrow 0$
+1. $\mathop{\mathit{d} x} \approx 0$
+2. *neither $\mathop{\mathit{d} x} = 0$ nor $\mathop{\mathit{d} x} \ne 0$*
+3. $\mathop{\mathit{d} x} ^2 = 0$
+4. $\mathop{\mathit{d} x} \rightarrow 0$
 
 where “$\approx$” stands for “indistinguishable from”, and “$\rightarrow 0$” stands for “becomes vanishingly small”. Of these properties only the last, in which a differential is considered to be a variable quantity tending to 0, survived the nineteenth century refounding of the calculus in terms of the limit concept.[^note-21]
 
 The leading practitioner of the calculus, indeed the leading mathematician of the eighteenth century, was Leonhard Euler[^note-22] (1707–83). Philosophically Euler was a thoroughgoing synechist. Rejecting Leibnizian monadism, he favored the Cartesian doctrine that the universe is filled with a continuous ethereal fluid and upheld the wave theory of light over the corpuscular theory propounded by Newton.
 
-Euler rejected the concept of infinitesimal in its sense as a quantity less than any assignable magnitude and yet unequal to 0, arguing: that differentials must be zeros, and $\Dy/\Dx$ the quotient $0/0$. Since for any number *α*, $\alpha \cdot 0 = 0$, Euler maintained that the quotient $0/0$ could represent any number whatsoever.[^note-23] For Euler *qua* formalist the calculus was essentially a procedure for determining the value of the expression $0/0$ in the manifold situations it arises as the ratio of evanescent increments.
+Euler rejected the concept of infinitesimal in its sense as a quantity less than any assignable magnitude and yet unequal to 0, arguing: that differentials must be zeros, and $\mathop{\mathit{d} y}/\mathop{\mathit{d} x}$ the quotient $0/0$. Since for any number *α*, $\alpha \cdot 0 = 0$, Euler maintained that the quotient $0/0$ could represent any number whatsoever.[^note-23] For Euler *qua* formalist the calculus was essentially a procedure for determining the value of the expression $0/0$ in the manifold situations it arises as the ratio of evanescent increments.
 
 But in the mathematical analysis of natural phenomena, Euler, along with a number of his contemporaries, did employ what amount to infinitesimals in the form of minute, but more or less concrete “elements” of continua, treating them not as atoms or monads in the strict sense—as parts of a continuum they must of necessity be divisible—but as being of sufficient minuteness to preserve their rectilinear *shape* under infinitesimal flow, yet allowing their *volume* to undergo infinitesimal change. This idea was to become fundamental in continuum mechanics.
 
@@ -224,7 +224,7 @@ Later in the *Critique* Kant enlarges on the issue of divisibility, asserting th
 
 The rapid development of mathematical analysis in the eighteenth century had not concealed the fact that its underlying concepts not only lacked rigorous definition, but were even (e.g., in the case of differentials and infinitesimals) of doubtful logical character. The lack of precision in the notion of continuous function—still vaguely understood as one which could be represented by a formula and whose associated curve could be smoothly drawn—had led to doubts concerning the validity of a number of procedures in which that concept figured. For example it was often assumed that every continuous function could be expressed as an infinite series by means of Taylor’s theorem. Early in the nineteenth century this and other assumptions began to be questioned, thereby initiating an inquiry into what was meant by a function in general and by a continuous function in particular.
 
-A pioneer in the matter of clarifying the concept of continuous function was the Bohemian priest, philosopher and mathematician Bernard Bolzano (1781–1848). In his *Rein analytischer Beweis* of 1817 he defines a (real-valued) function $f$ to be continuous at a point $x$ if the difference $f(x + \omega) - f(x)$ can be made smaller than any preselected quantity once we are permitted to take $w$ as small as we please. This is essentially the same as the definition of continuity in terms of the limit concept given a little later by Cauchy. Bolzano also formulated a definition of the derivative of a function free of the notion of infinitesimal (Bolzano 1851 [1950])[^bolzano-1851]. Bolzano repudiated Euler’s treatment of differentials as formal zeros in expressions such as $\Dy/\Dx$, suggesting instead that in determining the derivative of a function, increments $\Delta x,$ $\Delta y,$ …, be *finally set* to zero. For Bolzano differentials have the status of *ideal elements*, purely formal entities such as points and lines at infinity in projective geometry, or (as Bolzano himself mentions) imaginary numbers, whose use will never lead to false assertions concerning *real* quantities.
+A pioneer in the matter of clarifying the concept of continuous function was the Bohemian priest, philosopher and mathematician Bernard Bolzano (1781–1848). In his *Rein analytischer Beweis* of 1817 he defines a (real-valued) function $f$ to be continuous at a point $x$ if the difference $f(x + \omega) - f(x)$ can be made smaller than any preselected quantity once we are permitted to take $w$ as small as we please. This is essentially the same as the definition of continuity in terms of the limit concept given a little later by Cauchy. Bolzano also formulated a definition of the derivative of a function free of the notion of infinitesimal (Bolzano 1851 [1950])[^bolzano-1851]. Bolzano repudiated Euler’s treatment of differentials as formal zeros in expressions such as $\mathop{\mathit{d} y}/\mathop{\mathit{d} x}$, suggesting instead that in determining the derivative of a function, increments $\Delta x,$ $\Delta y,$ …, be *finally set* to zero. For Bolzano differentials have the status of *ideal elements*, purely formal entities such as points and lines at infinity in projective geometry, or (as Bolzano himself mentions) imaginary numbers, whose use will never lead to false assertions concerning *real* quantities.
 
 Although Bolzano anticipated the form that the rigorous formulation of the concepts of the calculus would assume, his work was largely ignored in his lifetime. The cornerstone for the rigorous development of the calculus was supplied by the ideas—essentially similar to Bolzano’s—of the great French mathematician Augustin-Louis Cauchy (1789–1857). In Cauchy’s work, as in Bolzano’s, a central role is played by a purely arithmetical concept of limit freed of all geometric and temporal intuition. Cauchy also formulates the condition for a sequence of real numbers to converge to a limit, and states his familiar criterion for convergence,[^note-26] namely, that a sequence $\langle s_n\rangle$ is convergent if and only if $s_{n+r} - s_n$ can be made less in absolute value than any preassigned quantity for all $r$ and sufficiently large $n$. Cauchy proves that this is necessary for convergence, but as to sufficiency of the condition merely remarks “when the various conditions are fulfilled, the convergence of the series is assured” (Kline 1972: 951)[^kline-1972]. In making this latter assertion he is implicitly appealing to geometric intuition, since he makes no attempt to define real numbers, observing only that irrational numbers are to be regarded as the limits of sequences of rational numbers.
 
@@ -242,7 +242,7 @@ The filling-up of gaps in the rational numbers through the “creation of new po
 
 It is to be noted that Dedekind does not identify irrational numbers with cuts; rather, each irrational number is newly “created” by a mental act, and remains quite distinct from its associated cut. Dedekind goes on to show how the domain of cuts, and thereby the associated domain of real numbers, can be ordered in such a way as to possess the property of *continuity*, viz.
 
-> if the system $\Re$ of all real numbers divides into two classes $\fA_1$, $\fA_2$ such that every number $a_1$ of the class $\fA_1$ is less than every number $a_2$ of the class $\fA_2$, then there exists one and only one number by which this separation is produced. (1872: section 5 [1999: 776])
+> if the system $\Re$ of all real numbers divides into two classes $\mathfrak{A}_1$, $\mathfrak{A}_2$ such that every number $a_1$ of the class $\mathfrak{A}_1$ is less than every number $a_2$ of the class $\mathfrak{A}_2$, then there exists one and only one number by which this separation is produced. (1872: section 5 [1999: 776])
 
 The most visionary “arithmetizer” of all was Georg Cantor[^note-31] (1845–1918). Cantor’s analysis of the continuum in terms of infinite point sets led to his theory of transfinite numbers and to the eventual freeing of the concept of set from its geometric origins as a collection of points, so paving the way for the emergence of the concept of general abstract set central to today’s mathematics. Like Weierstrass and Dedekind, Cantor aimed to formulate an adequate definition of the real numbers which avoided the presupposition of their prior existence, and he follows them in basing his definition on the rational numbers. Following Cauchy, he calls a sequence $a_1,$ $a_2 ,$…, $a_n,$… of rational numbers a *fundamental sequence* if there exists an integer $N$ such that, for any positive rational *ε*, there exists an integer $N$ such that $\lvert a_{n+m} - a_n \rvert \lt \varepsilon$ for all $m$ and all $n \gt N$. Any sequence $\langle a_n\rangle$ satisfying this condition is said to have a *definite limit b*. Dedekind had taken irrational numbers to be *mental objects* associated with cuts, so, analogously, Cantor regards these definite limits, as nothing more than *formal symbols* associated with fundamental sequences (Dauben 1979: 38)[^dauben-1979]. The domain $B$ of such symbols may be considered an enlargement of the domain $A$ of rational numbers. After imposing an arithmetical structure on the domain $B$, Cantor is emboldened to refer to its elements as (real) *numbers*. Nevertheless, he still insists that these “numbers” have no existence except as representatives of fundamental sequences. Cantor then shows that each point on the line corresponds to a definite element of $B$. Conversely, each element of $B$ should determine a definite point on the line. Realizing that the intuitive nature of the linear continuum precludes a rigorous proof of this property, Cantor simply assumes it as an axiom, just as Dedekind had done in regard to his principle of continuity.
 
@@ -314,15 +314,15 @@ This insight led to the creation of *nonstandard analysis*,[^note-41] which Robi
 
 After Robinson’s initial insight, a number of ways of presenting nonstandard analysis were developed. Here is a sketch of one of them.
 
-Starting with the classical real line $\Re$, a set-theoretic universe—the *standard universe*—is first constructed over it: here by such a universe is meant a set $U$ containing $\Re$ which is closed under the usual set-theoretic operations of union, power set, Cartesian products and subsets. Now write $\fU$ for the structure $(U, \in)$, where $\in$ is the usual membership relation on $U$: associated with this is the extension $\cL(U)$ of the first-order language of set theory to include a name $\boldsymbol{u}$ for each element $u$ of $U$. Now, using the well-known compactness theorem for first-order logic, $\fU$ is extended to a new structure $^*\fU = (^*U$, $^*{\in})$, called a *nonstandard universe*, satisfying the following key principle:
+Starting with the classical real line $\Re$, a set-theoretic universe—the *standard universe*—is first constructed over it: here by such a universe is meant a set $U$ containing $\Re$ which is closed under the usual set-theoretic operations of union, power set, Cartesian products and subsets. Now write $\mathfrak{U}$ for the structure $(U, \in)$, where $\in$ is the usual membership relation on $U$: associated with this is the extension $\mathcal{L}(U)$ of the first-order language of set theory to include a name $\boldsymbol{u}$ for each element $u$ of $U$. Now, using the well-known compactness theorem for first-order logic, $\mathfrak{U}$ is extended to a new structure $^*\mathfrak{U} = (^*U$, $^*{\in})$, called a *nonstandard universe*, satisfying the following key principle:
 
-**Saturation Principle**. Let *Φ* be a collection of $\cL(U)$-formulas with exactly one free variable. If *Φ* is *finitely satisfiable* in $\fU$, that is, if for any finite subset $\Phi '$ of *Φ* there is an element of $U$ which satisfies all the formulas of $\Phi '$ in $\fU$, then there is an element of $^*U$ which satisfies all the formulas of *Φ* in $^*\fU$.
+**Saturation Principle**. Let *Φ* be a collection of $\mathcal{L}(U)$-formulas with exactly one free variable. If *Φ* is *finitely satisfiable* in $\mathfrak{U}$, that is, if for any finite subset $\Phi '$ of *Φ* there is an element of $U$ which satisfies all the formulas of $\Phi '$ in $\mathfrak{U}$, then there is an element of $^*U$ which satisfies all the formulas of *Φ* in $^*\mathfrak{U}$.
 
-The saturation property expresses the intuitive idea that the nonstandard universe is very rich in comparison to the standard one. Indeed, while there may exist, for each finite subcollection $\cF$ of a given collection of properties $\cP$, an element of $U$ satisfying the members of $\cF$ in $\fU$, there may not necessarily be an element of $U$ satisfying *all* the members of $\cP$. The saturation of $^*\fU$ guarantees the existence of an element of $^*U$ which satisfies, in $^*\fU$, all the members of $\cP$. For example, suppose the set $\bbN$ of natural numbers is a member of $U$; for each $n \in \bbN$ let $P_n (x)$ be the property $x \in \bbN \amp n \lt x$. Then clearly, while each finite subcollection of the collection $\cP = \{P_n : n \in \bbN\}$ is satisfiable in $\fU$, the whole collection is not. An element of $^*U$ satisfying $\cP$ in $^*\fU$ will then be an “natural number” greater than every member of $\bbN$, that is, an *infinite* number.
+The saturation property expresses the intuitive idea that the nonstandard universe is very rich in comparison to the standard one. Indeed, while there may exist, for each finite subcollection $\mathcal{F}$ of a given collection of properties $\mathcal{P}$, an element of $U$ satisfying the members of $\mathcal{F}$ in $\mathfrak{U}$, there may not necessarily be an element of $U$ satisfying *all* the members of $\mathcal{P}$. The saturation of $^*\mathfrak{U}$ guarantees the existence of an element of $^*U$ which satisfies, in $^*\mathfrak{U}$, all the members of $\mathcal{P}$. For example, suppose the set $\mathbb{N}$ of natural numbers is a member of $U$; for each $n \in \mathbb{N}$ let $P_n (x)$ be the property $x \in \mathbb{N} \mathbin{\&} n \lt x$. Then clearly, while each finite subcollection of the collection $\mathcal{P} = \{P_n : n \in \mathbb{N}\}$ is satisfiable in $\mathfrak{U}$, the whole collection is not. An element of $^*U$ satisfying $\mathcal{P}$ in $^*\mathfrak{U}$ will then be an “natural number” greater than every member of $\mathbb{N}$, that is, an *infinite* number.
 
-From the saturation property it follows that $^*\fU$ satisfies the important
+From the saturation property it follows that $^*\mathfrak{U}$ satisfies the important
 
-**Transfer Principle**. If *σ* is any sentence of $\cL(U)$, then *σ* holds in $\fU$ if and only if it holds in $^*\fU$.
+**Transfer Principle**. If *σ* is any sentence of $\mathcal{L}(U)$, then *σ* holds in $\mathfrak{U}$ if and only if it holds in $^*\mathfrak{U}$.
 
 The transfer principle may be seen as a version of Leibniz’s continuity principle: it asserts that all first-order properties are preserved in the passage to or “transfer” from the standard to the nonstandard universe.
 
@@ -330,15 +330,15 @@ The members of $U$ are called *standard sets*, or *standard objects*; those in $
 
 If $A$ is a standard set, we may consider the collection $\hat{A}$—the *inflate* of $A$—consisting of all the \*-members of $A$: this is not necessarily a set nor even a \*-set. The inflate $\hat{A}$ of a standard set $A$ may be regarded as the same set $A$ viewed from a nonstandard vantage point. While clearly $A \subseteq \hat{A}$, $\hat{A}$ may contain “nonstandard” elements not in $A$. It can in fact be shown that *infinite* standard sets always get “inflated” in this way. Using the transfer principle, any function $f$ between standard sets automatically extends to a function—also written $f$—between their inflates.
 
-If $\fA = (A, R)$ is a mathematical structure, we may consider the structure $\hat{\fA} = (\hat{A},\hat{R})$. From the transfer principle it follows that $\fA$ and $\hat{\fA}$ have precisely the same first-order properties.
+If $\mathfrak{A} = (A, R)$ is a mathematical structure, we may consider the structure $\hat{\mathfrak{A}} = (\hat{A},\hat{R})$. From the transfer principle it follows that $\mathfrak{A}$ and $\hat{\mathfrak{A}}$ have precisely the same first-order properties.
 
-Now suppose that the set $\bbN$ of natural numbers is a member of $U$. Then so is the set $\Re$ of real numbers, since each real number may be identified with a set of natural numbers. $\Re$ may be regarded as an ordered field, and the same is therefore true of its inflate $\hat{\Re}$, since the latter has precisely the same first-order properties as $\Re$. $\hat{\Re}$ is called the *hyperreal line*, and its members *hyperreals*. A standard hyperreal is then just a real, to which we shall refer for emphasis as a *standard real*. Since $\Re$ is infinite, nonstandard hyperreals must exist. The saturation principle implies that there must be an *infinite* (nonstandard) hyperreal,[^note-42] that is, a hyperreal $a$ such that $a \gt n$ for every $n \in \bbN$. In that case its reciprocal 1/$a$ is infinitesimal in the sense of exceeding 0 and yet being smaller than 1/$n+1$ for every $n \in \bbN$. In general, we call a hyperreal *a infinitesimal* if its absolute value $\lvert a\rvert$ is less than 1/$n+1$ for every $n \in \bbN$. In that case the set $I$ of infinitesimals contains not just 0 but a substantial number (in fact, infinitely many) other elements. Clearly $I$ is an additive subgroup of $\Re$, that is, if $a, b \in I$, then $a - b \in I$.
+Now suppose that the set $\mathbb{N}$ of natural numbers is a member of $U$. Then so is the set $\Re$ of real numbers, since each real number may be identified with a set of natural numbers. $\Re$ may be regarded as an ordered field, and the same is therefore true of its inflate $\hat{\Re}$, since the latter has precisely the same first-order properties as $\Re$. $\hat{\Re}$ is called the *hyperreal line*, and its members *hyperreals*. A standard hyperreal is then just a real, to which we shall refer for emphasis as a *standard real*. Since $\Re$ is infinite, nonstandard hyperreals must exist. The saturation principle implies that there must be an *infinite* (nonstandard) hyperreal,[^note-42] that is, a hyperreal $a$ such that $a \gt n$ for every $n \in \mathbb{N}$. In that case its reciprocal 1/$a$ is infinitesimal in the sense of exceeding 0 and yet being smaller than 1/$n+1$ for every $n \in \mathbb{N}$. In general, we call a hyperreal *a infinitesimal* if its absolute value $\lvert a\rvert$ is less than 1/$n+1$ for every $n \in \mathbb{N}$. In that case the set $I$ of infinitesimals contains not just 0 but a substantial number (in fact, infinitely many) other elements. Clearly $I$ is an additive subgroup of $\Re$, that is, if $a, b \in I$, then $a - b \in I$.
 
-The members of the inflate $\hat{\bbN}$ of $\bbN$ are called *hypernatural numbers*. As for the hyperreals, it can be shown that $\hat{\bbN}$ also contains nonstandard elements which must exceed every member of $\bbN$; these are called *infinite* hypernatural numbers.
+The members of the inflate $\hat{\mathbb{N}}$ of $\mathbb{N}$ are called *hypernatural numbers*. As for the hyperreals, it can be shown that $\hat{\mathbb{N}}$ also contains nonstandard elements which must exceed every member of $\mathbb{N}$; these are called *infinite* hypernatural numbers.
 
 For hyperreals $a, b$ we define $a \approx b$ and say that $a$ and $b$ are *infinitesimally close* if $a - b \in I$. This is an equivalence relation on the hyperreal line: for each hyperreal $a$ we write $\mu(a)$ for the equivalence class of $a$ under this relation and call it the *monad* of $a$. The monad of a hyperreal $a$ thus consists of all the hyperreals that are infinitesimally close to $a$: it may be thought of as a small cloud centered at $a$. Note also that $\mu$(0) $= I$.
 
-A hyperreal $a$ is *finite* if it is not infinite; this means that $\lvert a\rvert \lt n$ for some $n \in \bbN$ . It is not difficult to show that finiteness is equivalent to the condition of *near-standardness*; here a hyperreal $a$ is *near-standard* if $a \approx r$ for some standard real $r$.
+A hyperreal $a$ is *finite* if it is not infinite; this means that $\lvert a\rvert \lt n$ for some $n \in \mathbb{N}$ . It is not difficult to show that finiteness is equivalent to the condition of *near-standardness*; here a hyperreal $a$ is *near-standard* if $a \approx r$ for some standard real $r$.
 
 Much of the usefulness of nonstandard analysis stems from the fact that statements of classical analysis involving limits or the $(\varepsilon , \delta)$ criterion admit succinct, intuitive translations into statements involving infinitesimals or infinite numbers, in turn enabling comparatively straightforward proofs to be given of classical theorems. Here are some examples of such translations:[^note-43]
 
@@ -364,7 +364,7 @@ Now of course, for any “given” real number there are a variety of ways of gi
 The real number line can be furnished with an axiomatic description. We begin by assuming the existence of a set $R$ with
 
 * a binary relation $\gt$ (*greater than*)
-* a corresponding *apartness relation* $\apart$ defined by $x \apart y \Leftrightarrow x \gt y$ or $y \gt x$
+* a corresponding *apartness relation* $\mathbin{\#}$ defined by $x \mathbin{\#} y \Leftrightarrow x \gt y$ or $y \gt x$
 * a unary operation $x \mapsto -x$
 * binary operations $(x, y) \mapsto (x + y$ (*addition*) and $(x, y) \mapsto xy$ (*multiplication*)
 * distinguished elements 0 (*zero*) and 1 (*one*) with $0 \ne 1$
@@ -388,16 +388,16 @@ These relations and operations are subject to the following three groups of axio
 * $x + (-x) = 0 xy = yx$
 * $(xy)z = x(yz)$
 * $1 x = x$
-* $xx^{-1} = 1$ if $x \apart 0$
+* $xx^{-1} = 1$ if $x \mathbin{\#} 0$
 * $x(y + z) = xy + xz$
 
 **Order Axioms**
 
-* $\neg(x \gt y \wland y \gt x)$
-* $x \gt y \Longrightarrow \forall z(x \gt z \wlor z \gt y)$
-* $\neg(x \apart y) \Longrightarrow x = y$
+* $\neg(x \gt y \mathbin{\;\land\;} y \gt x)$
+* $x \gt y \Longrightarrow \forall z(x \gt z \mathbin{\;\lor\;} z \gt y)$
+* $\neg(x \mathbin{\#} y) \Longrightarrow x = y$
 * $x \gt y \Longrightarrow \forall z(x + z \gt y + z)$
-* $(x \gt 0 \wland y \gt 0) \Longrightarrow xy \gt 0$.
+* $(x \gt 0 \mathbin{\;\land\;} y \gt 0) \Longrightarrow xy \gt 0$.
 
 The last two axioms introduce special properties of $\gt$ and $\ge$. In the second of these the notions *bounded above, bounded below, and bounded* are defined as in classical mathematics, and the *least upper bound*, if it exists, of a nonempty[^note-44] set $S$ of real numbers is the unique real number $b$ such that
 
@@ -413,27 +413,27 @@ The following basic properties of $\gt$ and $\ge$ can then be established.
 
 * $\neg(x \gt x)$
 * $x \ge x$
-* $x \gt y \wland y \gt z \Longrightarrow x \gt z$
-* $\neg(x \gt y \wland y \ge x)$
+* $x \gt y \mathbin{\;\land\;} y \gt z \Longrightarrow x \gt z$
+* $\neg(x \gt y \mathbin{\;\land\;} y \ge x)$
 * $(x \gt y \ge z) \Longrightarrow x \gt z$
 * $\neg(x \gt y) \Longleftrightarrow y \ge x$
 * $\neg \neg(x \ge y) \Longleftrightarrow \neg \neg(y \gt x)$
 * $(x \ge y \ge z) \Longrightarrow x \ge z$
-* $(x \ge y \wland y \ge x) \Longrightarrow x = y$
-* $\neg(x \gt y \wland x = y)$
+* $(x \ge y \mathbin{\;\land\;} y \ge x) \Longrightarrow x = y$
+* $\neg(x \gt y \mathbin{\;\land\;} x = y)$
 * $x \ge 0 \Longleftrightarrow \forall \varepsilon \gt 0(x \lt \varepsilon)$
-* $x + y \gt 0 \Longrightarrow (x \gt 0 \wlor y \gt 0)$
+* $x + y \gt 0 \Longrightarrow (x \gt 0 \mathbin{\;\lor\;} y \gt 0)$
 * $x \gt 0 \Longrightarrow -x \lt 0$
-* $(x \gt y \wland z \lt 0) \Longrightarrow yz \gt xz$
-* $x \apart 0 \Longrightarrow x^2 \gt 0$
+* $(x \gt y \mathbin{\;\land\;} z \lt 0) \Longrightarrow yz \gt xz$
+* $x \mathbin{\#} 0 \Longrightarrow x^2 \gt 0$
 * $1 \gt 0$
 * $x^2 \gt 0$
 * $0 \lt x \lt 1 \Longrightarrow x \gt x^2$
-* $x^2 \gt 0 \Longrightarrow x \apart 0$
+* $x^2 \gt 0 \Longrightarrow x \mathbin{\#} 0$
 * $n \in N^{+} \Longrightarrow n^{-1} \gt 0$
 * if $x \gt 0$ and $y \ge 0$, then $\exists n\in Z(nx \gt y)$
 * $x \gt 0 \Longrightarrow x^{-1} \gt 0$
-* $xy \gt 0 \Longrightarrow(x \ne 0 \wlor y \ne 0)$
+* $xy \gt 0 \Longrightarrow(x \ne 0 \mathbin{\;\lor\;} y \ne 0)$
 * if $a \lt b$, then $\exists r\in Q(a \lt r \lt b)$
 
 The constructive real line $R$ as introduced above is a model of **CA**. Are there any other models, that is, models not isomorphic to $R$. If classical logic is assumed, **CA** is a categorical theory and so the answer is no. But this is not the case within intuitionistic logic, for there it is possible for the Dedekind and Cantor reals to fail to be isomorphic, despite the fact that they are both models of **CA**.
@@ -456,7 +456,7 @@ Finally, it has been shown that a natural notion of infinitesimal can be develop
 
 A major development in the refounding of the concept of infinitesimal took place in the 1970s with the emergence of *synthetic differential geometry*, also known as *smooth infinitesimal analysis* (SIA).[^note-47] Based on the ideas of the American mathematician F. W. Lawvere, and employing the methods of category theory, smooth infinitesimal analysis provides an image of the world in which the continuous is an autonomous notion, not explicable in terms of the discrete. It provides a rigorous framework for mathematical analysis in which every function between spaces is smooth (i.e., differentiable arbitrarily many times, and so in particular continuous) and in which the use of limits in defining the basic notions of the calculus is replaced by *nilpotent infinitesimals*, that is, of quantities so small (but not actually zero) that some power—most usefully, the square—vanishes. Since in SIA all functions are continuous, it embodies in a striking way Leibniz’s principle of continuity *Natura non facit saltus*.
 
-In what follows, we use bold $\bR$ to distinguish the real line in SIA from its counterparts in classical and constructive analysis. In the usual development of the calculus, for any differentiable function $f$ on the real line $\bR, y = f(x)$, it follows from Taylor’s theorem that the increment $\delta y = f(x + \delta x) - f(x)$ in $y$ attendant upon an increment $\delta x$ in $x$ is determined by an equation of the form
+In what follows, we use bold $\mathbf{R}$ to distinguish the real line in SIA from its counterparts in classical and constructive analysis. In the usual development of the calculus, for any differentiable function $f$ on the real line $\mathbf{R}, y = f(x)$, it follows from Taylor’s theorem that the increment $\delta y = f(x + \delta x) - f(x)$ in $y$ attendant upon an increment $\delta x$ in $x$ is determined by an equation of the form
 
 $$\tag{1} \delta y = f '(x)\delta x + A(\delta x)^2,$$
 
@@ -464,7 +464,7 @@ where $f '(x)$ is the derivative of $f(x)$ and $A$ is a quantity whose value dep
 
 $$\tag{2} f(x + \delta x) - f(x) = \delta y = f '(x) \delta x.$$
 
-We shall call a quantity having the property that its square is zero a *nilsquare infinitesimal* or simply a *microquantity*. In SIA “enough” microquantities are present to ensure that equation (2) holds *nontrivially* for *arbitrary* functions $f: \bR \rightarrow \bR$. (Of course (2) holds trivially in standard mathematical analysis because there 0 is the sole microquantity in this sense.) The meaning of the term “nontrivial” here may be explicated in following way. If we replace $\delta x$ by the letter *ε* standing for an arbitrary microquantity, (2) assumes the form
+We shall call a quantity having the property that its square is zero a *nilsquare infinitesimal* or simply a *microquantity*. In SIA “enough” microquantities are present to ensure that equation (2) holds *nontrivially* for *arbitrary* functions $f: \mathbf{R} \rightarrow \mathbf{R}$. (Of course (2) holds trivially in standard mathematical analysis because there 0 is the sole microquantity in this sense.) The meaning of the term “nontrivial” here may be explicated in following way. If we replace $\delta x$ by the letter *ε* standing for an arbitrary microquantity, (2) assumes the form
 
 $$\tag{3} f(x + \varepsilon) - f(x) = \varepsilon f '(x).$$
 
@@ -480,11 +480,11 @@ $$\tag{4} f(\varepsilon) = f(0) + \varepsilon D,$$
 
 for all *ε*. *It is equation* (4) *that is taken as axiomatic in smooth infinitesimal analysis*. Let us write $\Delta$ for the set of microquantities, that is,
 
-$$\Delta = \{x: x \in \bR \land x^2 = 0\}.$$
+$$\Delta = \{x: x \in \mathbf{R} \land x^2 = 0\}.$$
 
-Then it is postulated that, for any $f: \Delta \rightarrow \bR$, there is a *unique $D \in \bR$* such that equation (4) holds for all *ε*. This says that the graph of $f$ is a straight line passing through $(0, f$(0)) with slope $\Delta$. Thus any function on $\Delta$ is what mathematicians term *affine*, and so this postulate is naturally termed the *principle* of *microaffineness*. It means that $\Delta$ *cannot be bent or broken*: it is subject only to *translations and rotations*—and yet is not (as it would have to be in ordinary analysis) identical with a point. $\Delta$ may be thought of as an entity possessing position and attitude, but lacking true extension.
+Then it is postulated that, for any $f: \Delta \rightarrow \mathbf{R}$, there is a *unique $D \in \mathbf{R}$* such that equation (4) holds for all *ε*. This says that the graph of $f$ is a straight line passing through $(0, f$(0)) with slope $\Delta$. Thus any function on $\Delta$ is what mathematicians term *affine*, and so this postulate is naturally termed the *principle* of *microaffineness*. It means that $\Delta$ *cannot be bent or broken*: it is subject only to *translations and rotations*—and yet is not (as it would have to be in ordinary analysis) identical with a point. $\Delta$ may be thought of as an entity possessing position and attitude, but lacking true extension.
 
-Now consider the space $\Delta^{\Delta}$ of maps from $\Delta$ to itself. It follows from the microaffineness principle that the subspace $(\Delta^{\Delta})_0$ of $\Delta^{\Delta}$ consisting of maps vanishing at 0 is isomorphic to $\bR$.[^note-48] The space $\Delta^{\Delta}$ is a monoid[^note-49] under composition which may be regarded as acting on $\Delta$ by evaluation: for $f \in \Delta^{\Delta},$ $f \cdot \varepsilon = f (\varepsilon)$. Its subspace $(\Delta^{\Delta})_0$ is a submonoid naturally identified as the space of *ratios of microquantities*. The isomorphism between $(\Delta^{\Delta})_0$ and $\bR$ noted above is easily seen to be an isomorphism of monoids (where $\bR$ is considered a monoid under its usual multiplication). It follows that $\bR$ itself may be regarded as the space of ratios of microquantities. This was essentially the view of Euler, who regarded (real) numbers as representing the possible results of calculating the ratio 0/0. For this reason Lawvere has suggested that $\bR$ be called the space of *Euler reals*.
+Now consider the space $\Delta^{\Delta}$ of maps from $\Delta$ to itself. It follows from the microaffineness principle that the subspace $(\Delta^{\Delta})_0$ of $\Delta^{\Delta}$ consisting of maps vanishing at 0 is isomorphic to $\mathbf{R}$.[^note-48] The space $\Delta^{\Delta}$ is a monoid[^note-49] under composition which may be regarded as acting on $\Delta$ by evaluation: for $f \in \Delta^{\Delta},$ $f \cdot \varepsilon = f (\varepsilon)$. Its subspace $(\Delta^{\Delta})_0$ is a submonoid naturally identified as the space of *ratios of microquantities*. The isomorphism between $(\Delta^{\Delta})_0$ and $\mathbf{R}$ noted above is easily seen to be an isomorphism of monoids (where $\mathbf{R}$ is considered a monoid under its usual multiplication). It follows that $\mathbf{R}$ itself may be regarded as the space of ratios of microquantities. This was essentially the view of Euler, who regarded (real) numbers as representing the possible results of calculating the ratio 0/0. For this reason Lawvere has suggested that $\mathbf{R}$ be called the space of *Euler reals*.
 
 If we think of a function $y = f(x)$ as defining a curve, then, for any $a$, the image under $f$ of the “microinterval” $\Delta + a$ obtained by translating $\Delta$ to $a$ is straight and coincides with the tangent to the curve at $x = a$. In this sense each curve is “infinitesimally straight”.
 
@@ -492,9 +492,9 @@ From the principle of microaffineness we deduce the important *principle of micr
 
 $$ \text{If } \varepsilon a = \varepsilon b \text{ for all } \varepsilon, \text{ then } a = b. $$
 
-For the premise asserts that the graph of the function $g: \Delta \rightarrow \bR$ defined by $g(\varepsilon) = a \varepsilon$ has both slope $a$ and slope $b$: the uniqueness condition in the principle of microaffineness then gives $a = b$. The principle of microcancellation supplies the exact sense in which there are “enough” infinitesimals in smooth infinitesimal analysis.
+For the premise asserts that the graph of the function $g: \Delta \rightarrow \mathbf{R}$ defined by $g(\varepsilon) = a \varepsilon$ has both slope $a$ and slope $b$: the uniqueness condition in the principle of microaffineness then gives $a = b$. The principle of microcancellation supplies the exact sense in which there are “enough” infinitesimals in smooth infinitesimal analysis.
 
-From the principle of microaffineness it also follows that *all functions on $\bR$ are continuous*, that is, *send neighboring points to neighboring points*. Here two points $x, y$ on $\bR$ are said to be neighbors if $x - y$ is in $\Delta$, that is, if $x$ and $y$ differ by a microquantity. To see this, given $f: \bR \rightarrow \bR$ and neighboring points $x, y$, note that $y = x + \varepsilon$ with *ε* in $\Delta$, so that
+From the principle of microaffineness it also follows that *all functions on $\mathbf{R}$ are continuous*, that is, *send neighboring points to neighboring points*. Here two points $x, y$ on $\mathbf{R}$ are said to be neighbors if $x - y$ is in $\Delta$, that is, if $x$ and $y$ differ by a microquantity. To see this, given $f: \mathbf{R} \rightarrow \mathbf{R}$ and neighboring points $x, y$, note that $y = x + \varepsilon$ with *ε* in $\Delta$, so that
 
 $$ \begin{align} f(y) - f(x) & = f(x + \varepsilon) - f(x)\\ & = \varepsilon f '(x).\\ \end{align} $$
 
@@ -512,28 +512,28 @@ $$ \begin{align} (fg)(x + \varepsilon) & = (fg)(x) + \varepsilon(fg)'(x) \\ & = 
 
 since $\varepsilon^2 = 0$. Therefore $\varepsilon(fg)' = \varepsilon(f'g + fg')$, and the result follows by microcancellation.
 
-A *stationary point* $a$ in $\bR$ of a function $f$: $\bR \rightarrow \bR$ is defined to be one in whose vicinity “infinitesimal variations” fail to change the value of $f$, that is, such that $f(a + \varepsilon) = f(a)$ for all *ε*. This means that $f(a) + \varepsilon f '(a)= f(a)$, so that $\varepsilon f'(a) = 0$ for all *ε*, whence it follows from microcancellation that $f'(a) = 0$. This is *Fermat’s rule*.
+A *stationary point* $a$ in $\mathbf{R}$ of a function $f$: $\mathbf{R} \rightarrow \mathbf{R}$ is defined to be one in whose vicinity “infinitesimal variations” fail to change the value of $f$, that is, such that $f(a + \varepsilon) = f(a)$ for all *ε*. This means that $f(a) + \varepsilon f '(a)= f(a)$, so that $\varepsilon f'(a) = 0$ for all *ε*, whence it follows from microcancellation that $f'(a) = 0$. This is *Fermat’s rule*.
 
 An important postulate concerning stationary points that we adopt in smooth infinitesimal analysis is the
 
-> *Constancy Principle*. If every point in an interval $J$ is a stationary point of $f: J \rightarrow \bR$ (that is, if $f'$ is identically 0), then $f$ is constant.
+> *Constancy Principle*. If every point in an interval $J$ is a stationary point of $f: J \rightarrow \mathbf{R}$ (that is, if $f'$ is identically 0), then $f$ is constant.
 
 Put succinctly, “universal local constancy implies global constancy”. It follows from this that two functions with identical derivatives differ by at most a constant.
 
-In ordinary analysis the continuum $\bR$ is connected in the sense that it cannot be split into two non empty subsets neither of which contains a limit point of the other. In smooth infinitesimal analysis it has the vastly stronger property of *indecomposability*: it cannot be split *in any way whatsoever* into two disjoint nonempty subsets. For suppose $\bR = U \cup V$ with $U \cap V = \varnothing$. Define $f: \bR \rightarrow \{0, 1\}$ by $f(x) = 1$ if $x \in U, f(x) = 0$ if $x \in V$. We claim that $f$ is constant. For we have
+In ordinary analysis the continuum $\mathbf{R}$ is connected in the sense that it cannot be split into two non empty subsets neither of which contains a limit point of the other. In smooth infinitesimal analysis it has the vastly stronger property of *indecomposability*: it cannot be split *in any way whatsoever* into two disjoint nonempty subsets. For suppose $\mathbf{R} = U \cup V$ with $U \cap V = \varnothing$. Define $f: \mathbf{R} \rightarrow \{0, 1\}$ by $f(x) = 1$ if $x \in U, f(x) = 0$ if $x \in V$. We claim that $f$ is constant. For we have
 
-$$(f(x) = 0 \text{ or } f(x) = 1) \amp(f(x + \varepsilon) = 0 \text{ or } f(x + \varepsilon) = 1).$$
+$$(f(x) = 0 \text{ or } f(x) = 1) \mathbin{\&}(f(x + \varepsilon) = 0 \text{ or } f(x + \varepsilon) = 1).$$
 
 This gives four possibilities:
 
-1. $f(x) = 0 \wamp f(x + \varepsilon) = 0$
-2. $f(x) = 0 \wamp f(x + \varepsilon) = 1$
-3. $f(x) = 1 \wamp f(x + \varepsilon) = 0$
-4. $f(x) = 1 \wamp f(x + \varepsilon) = 1$
+1. $f(x) = 0 \mathbin{\;\&\;} f(x + \varepsilon) = 0$
+2. $f(x) = 0 \mathbin{\;\&\;} f(x + \varepsilon) = 1$
+3. $f(x) = 1 \mathbin{\;\&\;} f(x + \varepsilon) = 0$
+4. $f(x) = 1 \mathbin{\;\&\;} f(x + \varepsilon) = 1$
 
 Possibilities (ii) and (iii) may be ruled out because $f$ is continuous. This leaves (i) and (iv), in either of which $f(x) = f(x + \varepsilon)$. So $f$ is locally, and hence globally, constant, that is, constantly 1 or 0. In the first case $V = \varnothing$ , and in the second $U = \varnothing$.
 
-We observe that the postulates of smooth infinitesimal analysis are *incompatible with the law of excluded middle of classical logic*. This incompatibility can be demonstrated in two ways, one informal and the other rigorous. First the informal argument. Consider the function $f$ defined for real numbers $x$ by $f(x) = 1$ if $x = 0$ and $f(x) = 0$ whenever $x \ne 0$. If the law of excluded middle held, each real number would then be either equal or unequal to 0, so that the function $f$ would be defined on the whole of $\bR$. But, considered as a function with domain $\bR,$ $f$ is clearly discontinuous. Since, as we know, in smooth infinitesimal analysis every function on $\bR$ is continuous, $f$ cannot have domain $\bR$ there.[^note-50] So the law of excluded middle fails in smooth infinitesimal analysis. To put it succinctly, *universal continuity implies the failure of the law of excluded middle*.
+We observe that the postulates of smooth infinitesimal analysis are *incompatible with the law of excluded middle of classical logic*. This incompatibility can be demonstrated in two ways, one informal and the other rigorous. First the informal argument. Consider the function $f$ defined for real numbers $x$ by $f(x) = 1$ if $x = 0$ and $f(x) = 0$ whenever $x \ne 0$. If the law of excluded middle held, each real number would then be either equal or unequal to 0, so that the function $f$ would be defined on the whole of $\mathbf{R}$. But, considered as a function with domain $\mathbf{R},$ $f$ is clearly discontinuous. Since, as we know, in smooth infinitesimal analysis every function on $\mathbf{R}$ is continuous, $f$ cannot have domain $\mathbf{R}$ there.[^note-50] So the law of excluded middle fails in smooth infinitesimal analysis. To put it succinctly, *universal continuity implies the failure of the law of excluded middle*.
 
 Here now is the rigorous argument. We show that the failure of the law of excluded middle can be derived from the principle of infinitesimal cancellation. To begin with, if $x \ne 0$, then $x^2 \ne 0$, so that, if $x^2 = 0$, then necessarily not $x \ne 0$. This means that
 
@@ -549,41 +549,41 @@ from which we derive by microcancellation the falsehood $1 = 0$. So again the la
 
 The “internal” logic of smooth infinitesimal analysis is accordingly not full classical logic. It is, instead, *intuitionistic* logic, that is, the logic derived from the constructive interpretation of mathematical assertions. In our brief sketch we did not notice this “change of logic” because, like much of elementary mathematics, the topics we discussed are naturally treated by constructive means such as direct computation.
 
-What are the *algebraic* and *order structures* on $\bR$ in SIA? As far as the former is concerned, there is little difference from the classical situation: in SIA $\bR$ is equipped with the usual addition and multiplication operations under which it is a field. In particular, $\bR$ satisfies the condition that each $x \ne 0$ has a multiplicative inverse. Notice, however, that since in SIA no microquantity (apart from 0 itself) is provably $\ne 0$, microquantities are not required to have multiplicative inverses (a requirement which would lead to inconsistency). From a strictly algebraic standpoint, $\bR$ in SIA differs from its classical counterpart only in being required to satisfy the principle of infinitesimal cancellation.
+What are the *algebraic* and *order structures* on $\mathbf{R}$ in SIA? As far as the former is concerned, there is little difference from the classical situation: in SIA $\mathbf{R}$ is equipped with the usual addition and multiplication operations under which it is a field. In particular, $\mathbf{R}$ satisfies the condition that each $x \ne 0$ has a multiplicative inverse. Notice, however, that since in SIA no microquantity (apart from 0 itself) is provably $\ne 0$, microquantities are not required to have multiplicative inverses (a requirement which would lead to inconsistency). From a strictly algebraic standpoint, $\mathbf{R}$ in SIA differs from its classical counterpart only in being required to satisfy the principle of infinitesimal cancellation.
 
-The situation is different, however, as regards the order structure of $\bR$ in SIA. Because of the failure of the law of excluded middle, the order relation $\lt$ on $\bR$ in SIA cannot satisfy the trichotomy law
+The situation is different, however, as regards the order structure of $\mathbf{R}$ in SIA. Because of the failure of the law of excluded middle, the order relation $\lt$ on $\mathbf{R}$ in SIA cannot satisfy the trichotomy law
 
-$$x \lt y \wlor y \lt x \wlor x = y,$$
+$$x \lt y \mathbin{\;\lor\;} y \lt x \mathbin{\;\lor\;} x = y,$$
 
-and accordingly $\lt$ must be a *partial*, rather than a *total* ordering. Since microquantities do not have multiplicative inverses, and $\bR$ is a field, any microquantity *ε* must satisfy
+and accordingly $\lt$ must be a *partial*, rather than a *total* ordering. Since microquantities do not have multiplicative inverses, and $\mathbf{R}$ is a field, any microquantity *ε* must satisfy
 
-$$\neg \varepsilon \lt 0 \wland \neg \varepsilon \gt 0.$$
+$$\neg \varepsilon \lt 0 \mathbin{\;\land\;} \neg \varepsilon \gt 0.$$
 
 Accordingly, if we define the relation $\lt$ by $x \lt y$ iff $\neg(y \lt x)$, then, for any microquantity *ε* we have
 
-$$\varepsilon \le 0 \wland \varepsilon \ge 0.$$
+$$\varepsilon \le 0 \mathbin{\;\land\;} \varepsilon \ge 0.$$
 
-Using these ideas we can identify three *infinitesimal neighborhoods* of 0 on $\bR$ in SIA, each of which is included in its successor. First, the set $\Delta$ of microquantities itself, next, the set $I = \{x \in \bR : \neg x \ne 0\}$ of elements indistinguishable from 0; finally, the set
+Using these ideas we can identify three *infinitesimal neighborhoods* of 0 on $\mathbf{R}$ in SIA, each of which is included in its successor. First, the set $\Delta$ of microquantities itself, next, the set $I = \{x \in \mathbf{R} : \neg x \ne 0\}$ of elements indistinguishable from 0; finally, the set
 
-$$ J = \{x \in \bR : x \le 0 \wland x \ge 0\}$$
+$$ J = \{x \in \mathbf{R} : x \le 0 \mathbin{\;\land\;} x \ge 0\}$$
 
 of elements neither less nor greater than 0. These three may be thought of as the infinitesimal neighborhoods of 0 defined *algebraically, logically, and order-theoretically*, respectively.
 
 In certain models of SIA the system of *natural numbers* possesses some subtle and intriguing features which make it possible to introduce another type of infinitesimal—the so-called *invertible* infinitesimals—resembling those of nonstandard analysis, whose presence engenders yet another infinitesimal neighborhood of 0 properly containing all those introduced above.
 
-In SIA the set $\bN $ of natural numbers can be defined to be the smallest subset of $\bR$ which contains 0 and is closed under the operation of adding 1. In some models of SIA, $\bR$ satisfies the *Archimedean principle* that every real number is majorized by a natural number. However, models of SIA have been constructed (Moerdijk & Reyes 1991)[^moerdijk-1991] in which $\bR$ is not Archimedean in this sense. In these models it is more natural to consider, in place of $\bN $, the set $\bNs$ of *smooth natural numbers* defined by
+In SIA the set $\mathbf{N} $ of natural numbers can be defined to be the smallest subset of $\mathbf{R}$ which contains 0 and is closed under the operation of adding 1. In some models of SIA, $\mathbf{R}$ satisfies the *Archimedean principle* that every real number is majorized by a natural number. However, models of SIA have been constructed (Moerdijk & Reyes 1991)[^moerdijk-1991] in which $\mathbf{R}$ is not Archimedean in this sense. In these models it is more natural to consider, in place of $\mathbf{N} $, the set $\mathbf{N^*}$ of *smooth natural numbers* defined by
 
-$$\bN^* = \{x \in \bR: 0 \le x \wland \sin \pi x = 0\}.$$
+$$\mathbf{N}^* = \{x \in \mathbf{R}: 0 \le x \mathbin{\;\land\;} \sin \pi x = 0\}.$$
 
-$\bNs$ is the set of points of intersection of the smooth curve $y = \sin \pi x$ with the positive $x$-axis. In these models $\bR$ can be shown to possess the Archimedean property *provided that in the definition $\bN $ is replaced by $\bNs$*. In these models, then, $\bN $ is a proper subset of $\bNs$: the members of $\bNs - \bN $ may be considered *nonstandard integers*. Multiplicative inverses of nonstandard integers are infinitesimals, but, being themselves invertible, they are of a different type from the ones we have considered so far. It is quite easy to show that they, as well as the infinitesimals in $J$ (and so also those in $\Delta$ and $I)$ are all contained in the set—a further infinitesimal neighborhood of 0—
+$\mathbf{N^*}$ is the set of points of intersection of the smooth curve $y = \sin \pi x$ with the positive $x$-axis. In these models $\mathbf{R}$ can be shown to possess the Archimedean property *provided that in the definition $\mathbf{N} $ is replaced by $\mathbf{N^*}$*. In these models, then, $\mathbf{N} $ is a proper subset of $\mathbf{N^*}$: the members of $\mathbf{N^*} - \mathbf{N} $ may be considered *nonstandard integers*. Multiplicative inverses of nonstandard integers are infinitesimals, but, being themselves invertible, they are of a different type from the ones we have considered so far. It is quite easy to show that they, as well as the infinitesimals in $J$ (and so also those in $\Delta$ and $I)$ are all contained in the set—a further infinitesimal neighborhood of 0—
 
-$$K = \{x \in \bR: \forall n \in \bN (-\tfrac{1}{n} \lt x \lt \tfrac{1}{n})\}$$
+$$K = \{x \in \mathbf{R}: \forall n \in \mathbf{N} (-\tfrac{1}{n} \lt x \lt \tfrac{1}{n})\}$$
 
-of *infinitely small* elements of $\bR$. The members of the set
+of *infinitely small* elements of $\mathbf{R}$. The members of the set
 
-$$\In = \{x \in K: x \ne 0\}$$
+$$\textit{In} = \{x \in K: x \ne 0\}$$
 
-of invertible elements of $K$ are naturally identified as *invertible* infinitesimals. Being obtained as inverses of “infinitely large” reals (i.e., reals $r$ satisfying $\forall n\in \bN (n \lt r) \lor \forall n\in \bN (r \lt -n)$) the members of $\In$ are the counterparts in SIA of the infinitesimals of nonstandard analysis.
+of invertible elements of $K$ are naturally identified as *invertible* infinitesimals. Being obtained as inverses of “infinitely large” reals (i.e., reals $r$ satisfying $\forall n\in \mathbf{N} (n \lt r) \lor \forall n\in \mathbf{N} (r \lt -n)$) the members of $\textit{In}$ are the counterparts in SIA of the infinitesimals of nonstandard analysis.
 
 Finally, a brief word on the *models* of SIA. These are the so-called smooth toposes, categories (see entry on [category theory](../c/category-theory.md)) of a certain kind in which all the usual mathematical operations can be performed but whose internal logic is intuitionistic and in which every map between spaces is smooth, that is, differentiable without limit. It is this “universal smoothness” that makes the presence of infinitesimal objects such as $\Delta$ possible. The construction of smooth toposes (Moerdijk & Reyes 1991)[^moerdijk-1991] guarantees the consistency of SIA with intuitionistic logic. This is so despite the evident fact that SIA is not consistent with classical logic.
 
@@ -699,23 +699,23 @@ For a comprehensive account of the evolution of the concepts of continuity and t
 
 > involves and was, in part, inspired by the so-called Non-standard models of Arithmetic whose existence was first pointed out by T. Skolem. (1966: vii [1996: xiii])
 
-[^note-42]: It follows that $\hat{\Re}$ is a nonarchimedean ordered field. One might question whether this is compatible with the facts that $\hat{\Re}$ and $\Re$ share the same first-order properties, but the latter is archimedean. These data are consistent because the archimedean property is not first-order. However, while $\hat{\Re}$ is nonarchimedean, it is \*-*archimedean* in the sense that, for any $a \in \hat{\Re}$ there is $n \in \hat{\bbN}$ for which $a \lt n$.
+[^note-42]: It follows that $\hat{\Re}$ is a nonarchimedean ordered field. One might question whether this is compatible with the facts that $\hat{\Re}$ and $\Re$ share the same first-order properties, but the latter is archimedean. These data are consistent because the archimedean property is not first-order. However, while $\hat{\Re}$ is nonarchimedean, it is \*-*archimedean* in the sense that, for any $a \in \hat{\Re}$ there is $n \in \hat{\mathbb{N}}$ for which $a \lt n$.
 
 [^note-43]: Robinson (1966 [1996: Ch. 3]). A number of “nonstandard” proofs of classical theorems may also be found there.
 
 [^note-44]: Here “nonempty” has the stronger constructive meaning that an element of the set in question can be constructed.
 
-[^note-45]: This may be seen to be plausible if one considers that the according to Brouwer the construction of a choice sequence is incompletable; at any given moment we can know nothing about it outside the identities of a finite number of its entries. Brouwer’s principle amounts to the assertion that every function from $\bbN^{\bbN}$ to $\bbN$ is continuous.
+[^note-45]: This may be seen to be plausible if one considers that the according to Brouwer the construction of a choice sequence is incompletable; at any given moment we can know nothing about it outside the identities of a finite number of its entries. Brouwer’s principle amounts to the assertion that every function from $\mathbb{N}^{\mathbb{N}}$ to $\mathbb{N}$ is continuous.
 
 [^note-46]: For an explicit statement of the principle of Bar Induction, see Ch. 3 of Dummett (1977)[^dummett-1977], or Ch. 5 of Bridges and Richman (1987).
 
 [^note-47]: See Kock (1981)[^kock-1981], Lavendhomme (1996)[^lavendhomme-1996], Lawvere (1980, 1998 [Other Internet Resources]), McLarty (1992)[^mclarty-1992], Moerdijk and Reyes (1991). For an elementary account of smooth infinitesimal analysis see Bell (1998)[^bell-1998].
 
-[^note-48]: For any $f \in(\Delta^{\Delta})_0$, the microaffineness axiom ensures that there is a unique $b \in \bR$ for which $f(\varepsilon) = b\varepsilon$ for all *ε*, and conversely each $b \in \bR$ yields the map $\varepsilon \mapsto b\varepsilon$ in $(\Delta^{\Delta})_0$.
+[^note-48]: For any $f \in(\Delta^{\Delta})_0$, the microaffineness axiom ensures that there is a unique $b \in \mathbf{R}$ for which $f(\varepsilon) = b\varepsilon$ for all *ε*, and conversely each $b \in \mathbf{R}$ yields the map $\varepsilon \mapsto b\varepsilon$ in $(\Delta^{\Delta})_0$.
 
 [^note-49]: A *monoid* is a multiplicative system (not necessarily commutative) with an identity element.
 
-[^note-50]: The domain of $f$ is in fact $(\bR - \{0\}) \cup \{0\}$, which, because of the failure of the law of excluded middle in SIA, is provably unequal to $\bR$.
+[^note-50]: The domain of $f$ is in fact $(\mathbf{R} - \{0\}) \cup \{0\}$, which, because of the failure of the law of excluded middle in SIA, is provably unequal to $\mathbf{R}$.
 
 [^aristotle-1980]: Aristotle, *Physics*, 2 volumes (Loeb Classical Library, 228 and 255), P. H. Wickstead and F. M. Cornford (trans), Cambridge, MA: Harvard University Press and Heinemann, 1980.
 

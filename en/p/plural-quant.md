@@ -22,7 +22,7 @@ More controversially, it has been argued that the resulting formal system with p
 
 ## 1. The Languages and Theories of Plural Quantification
 
-The logical formalisms that have dominated in the analytic tradition ever since Frege do not allow for plural quantification. In introductory logic courses students are therefore typically taught to paraphrase away plural locutions. For instance, they may be taught to render “Alice and Bob are hungry” as “Alice is hungry & Bob is hungry”, and “There are some apples on the table”, as “$\Exists{x} \Exists{y} (x$ is an apple on the table & $y$ is an apple on the table & $x \ne y)$”. However, not only are such paraphrases often unnatural, but they may not even be available. One of the most interesting examples of plural locutions which resist singular paraphrase is the so-called Geach-Kaplan sentence:
+The logical formalisms that have dominated in the analytic tradition ever since Frege do not allow for plural quantification. In introductory logic courses students are therefore typically taught to paraphrase away plural locutions. For instance, they may be taught to render “Alice and Bob are hungry” as “Alice is hungry & Bob is hungry”, and “There are some apples on the table”, as “$\mathop{\exists\hspace{.05em} x} \mathop{\exists\hspace{.05em} y} (x$ is an apple on the table & $y$ is an apple on the table & $x \ne y)$”. However, not only are such paraphrases often unnatural, but they may not even be available. One of the most interesting examples of plural locutions which resist singular paraphrase is the so-called Geach-Kaplan sentence:
 
 **(3)**
 
@@ -32,11 +32,11 @@ This sentence provably has no singular first-order paraphrase using only the pre
 
 How are we to formalize such sentences? The traditional view, defended for instance by Quine, is that all paraphrases must be given in classical first-order logic, if necessary supplemented with set theory. In particular, Quine suggests that (3) should be formalized as
 
-$$\begin{align} \tag{\(3'\)}\label{ex3prime} \Exists{S}(&\Exists{u}\mstop u \in S \amp \Forall{u}(u\in S \rightarrow Cu)\ \amp \\ &\Forall{u}\Forall{v}(u\in S \amp \textit{Auv} \rightarrow v\in S \amp u\ne v)) \end{align}$$
+$$\begin{align} \tag{\(3'\)}\label{ex3prime} \mathop{\exists\hspace{.05em} S}(&\mathop{\exists\hspace{.05em} u}\mathbin{.} u \in S \mathbin{\&} \mathop{\forall\hspace{.05em} u}(u\in S \rightarrow Cu)\ \mathbin{\&} \\ &\mathop{\forall\hspace{.05em} u}\mathop{\forall\hspace{.05em} v}(u\in S \mathbin{\&} \textit{Auv} \rightarrow v\in S \mathbin{\&} u\ne v)) \end{align}$$
 
 (1973: 111 and 1982: 293).[^note-3]
 
-In two important articles from the 1980s George Boolos challenges this traditional view (Boolos 1984 and 1985a)[^boolos-1984][^boolos-1985a]. He argues that it is simply a prejudice to insist that the plural locutions of natural language be paraphrased away. Instead he suggests that just as the singular quantifiers $\Forall{x}$ and $\Exists{x}$ get their legitimacy from the fact that they represent certain quantificational devices in natural language, so do their plural counterparts $\Forall{xx}$ and $\Exists{xx}$. For there can be no doubt that in natural language we use and understand the expressions “for any things” and “there are some things”.[^note-4] Since these quantifiers bind variables that take name (rather than predicate) position, they are *first-order* quantifiers, albeit *plural* ones.
+In two important articles from the 1980s George Boolos challenges this traditional view (Boolos 1984 and 1985a)[^boolos-1984][^boolos-1985a]. He argues that it is simply a prejudice to insist that the plural locutions of natural language be paraphrased away. Instead he suggests that just as the singular quantifiers $\mathop{\forall\hspace{.05em} x}$ and $\mathop{\exists\hspace{.05em} x}$ get their legitimacy from the fact that they represent certain quantificational devices in natural language, so do their plural counterparts $\mathop{\forall\hspace{.05em} xx}$ and $\mathop{\exists\hspace{.05em} xx}$. For there can be no doubt that in natural language we use and understand the expressions “for any things” and “there are some things”.[^note-4] Since these quantifiers bind variables that take name (rather than predicate) position, they are *first-order* quantifiers, albeit *plural* ones.
 
 ### 1.1 Regimenting plural quantification
 
@@ -55,17 +55,17 @@ I will now describe a simple formal language which is widely used in philosophy 
 9. $L_{\textrm{PFO}}$ has the following formulas:
 10. $R^{n}_i (t_1,\ldots, t_n)$ is a formula when $R^{n}_i$ is an $n$-adic predicate and $t_j$ are singular terms
 11. $t \prec T$ is a formula when $t$ is a singular term and $T$ a plural term
-12. $\neg \phi$ and $\phi \amp \psi$ are formulas when *φ* and *ψ* are formulas
-13. $\Exists{v}\mstop \phi$ and $\Exists{vv}\mstop \phi$ are formulas when *φ* is a formula and $v$ is a singular variable and $vv$ a plural one
+12. $\neg \phi$ and $\phi \mathbin{\&} \psi$ are formulas when *φ* and *ψ* are formulas
+13. $\mathop{\exists\hspace{.05em} v}\mathbin{.} \phi$ and $\mathop{\exists\hspace{.05em} vv}\mathbin{.} \phi$ are formulas when *φ* is a formula and $v$ is a singular variable and $vv$ a plural one
 14. the other connectives are regarded as abbreviations in the usual way.
 
 In $L_{\textrm{PFO}}$ we can formalize a number of English claims involving plurals. For instance, (2) can be formalized as
 
-$$ \tag{\(2'\)}\label{ex2prime} \Exists{xx} \Forall{u} (u\prec xx \rightarrow Au \amp Tu) $$
+$$ \tag{\(2'\)}\label{ex2prime} \mathop{\exists\hspace{.05em} xx} \mathop{\forall\hspace{.05em} u} (u\prec xx \rightarrow Au \mathbin{\&} Tu) $$
 
 And the Geach-Kaplan sentence (3) can be formalized as
 
-$$\begin{align} \tag{\(3''\)}\label{ex3pprime} \Exists{xx} [&\Forall{u}(u\prec xx \rightarrow Cu)\ \amp \\ &\Forall{u}\Forall{v}(u\prec xx \amp \textit{Auv} \rightarrow v\prec xx \amp u\ne v)]. \end{align}$$
+$$\begin{align} \tag{\(3''\)}\label{ex3pprime} \mathop{\exists\hspace{.05em} xx} [&\mathop{\forall\hspace{.05em} u}(u\prec xx \rightarrow Cu)\ \mathbin{\&} \\ &\mathop{\forall\hspace{.05em} u}\mathop{\forall\hspace{.05em} v}(u\prec xx \mathbin{\&} \textit{Auv} \rightarrow v\prec xx \mathbin{\&} u\ne v)]. \end{align}$$
 
 However, the language $L_{\textrm{PFO}}$ has one severe limitation. We see this by distinguishing between two kinds of plural predication. A predicate $P$ taking plural arguments is said to be *distributive* just in case it is analytic that: $P$ holds of some things $xx$ if and only if $P$ holds of each $u$ such that $u\prec xx$.[^note-5] For instance, the predicate “is on the table” is distributive, since it is analytic that some things $xx$ are on the table just in case each of $xx$ is on the table. A predicate $P$ that isn’t distributive is said to be *non-distributive* or *collective*.[^note-6] For instance, the predicate “form a circle” is non-distributive, since it is not analytic that whenever some things $xx$ form a circle, each of $xx$ forms a circle. Another example of non-distributive plural predication is the second argument-place of the logical predicate $\prec$: for it is not true (let alone analytic) that whenever $u$ is one of $xx, u$ is one of each of $xx$. It is therefore both natural and useful to consider a slightly richer language:
 
@@ -77,13 +77,13 @@ For now, the formal languages $L_{\textrm{PFO}}$ and $L_{\textrm{PFO}+}$ will be
 
 **(4)**
 
-$\Tr(x_i \prec xx_j) = \textrm{it}_i$ is one of them$_j$
+$\textit{Tr}(x_i \prec xx_j) = \textrm{it}_i$ is one of them$_j$
 
 **(5)**
 
-$\Tr(\Exists{xx_j}\mstop \phi) =$ there are some things$_j$ such that $\Tr(\phi)$
+$\textit{Tr}(\mathop{\exists\hspace{.05em} xx_j}\mathbin{.} \phi) =$ there are some things$_j$ such that $\textit{Tr}(\phi)$
 
-The other clauses are obvious, for instance: $\Tr(\phi \amp \psi) = (\Tr(\phi)$ and $\Tr(\psi))$. This translation allows us to interpret all sentences of $L_{\textrm{PFO}}$ and $L_{\textrm{PFO}+}$, relying on our intuitive understanding of English. It is useful to consider some examples. Applying $\Tr$ to (\\ref{ex2prime}), say, yields:
+The other clauses are obvious, for instance: $\textit{Tr}(\phi \mathbin{\&} \psi) = (\textit{Tr}(\phi)$ and $\textit{Tr}(\psi))$. This translation allows us to interpret all sentences of $L_{\textrm{PFO}}$ and $L_{\textrm{PFO}+}$, relying on our intuitive understanding of English. It is useful to consider some examples. Applying $\textit{Tr}$ to (\\ref{ex2prime}), say, yields:
 
 **(2″)**
 
@@ -95,17 +95,17 @@ We will now describe a theory *PFO* of plural first-order quantification based o
 
 Next we need some axioms which for suitable formulas $\phi(x)$ allow us to talk about the *φ*s. In ordinary English the use of plural locutions generally signals a concern with two or more objects. But the existence of two or more objects may not be semantically required; for instance, “The students who register for this class will learn a lot” seems capable of being true even if only one student registers. It is therefore both reasonable and convenient to demand only that there be at least one object satisfying $\phi(x).$ (Most people who write on the subject make this concession.) This gives rise to the *plural comprehension axioms*, which are the instances of the schema
 
-$$ \tag{Comp} \Exists{u} \phi(u) \rightarrow \Exists{xx} \Forall{u} (u\prec xx \leftrightarrow \phi(u)) $$
+$$ \tag{Comp} \mathop{\exists\hspace{.05em} u} \phi(u) \rightarrow \mathop{\exists\hspace{.05em} xx} \mathop{\forall\hspace{.05em} u} (u\prec xx \leftrightarrow \phi(u)) $$
 
 where *φ* is a formula in $L_{\textrm{PFO}}$ that contains “$u$” and possibly other variables free but contains no occurrence of “$xx$”. (That is, if something is *φ* then there are some things such that everything is one of them if and only if it is *φ*.) In order fully to capture the idea that all pluralities are non-empty, we also adopt the axiom
 
-$$ \tag{6} \Forall{xx} \Exists{u} (u \prec xx). $$
+$$ \tag{6} \mathop{\forall\hspace{.05em} xx} \mathop{\exists\hspace{.05em} u} (u \prec xx). $$
 
 (That is, for any things, there is something that is one of them.)
 
 Let *PFO*+ be the theory based on the language $L_{PFO+}$ which arises in an analogous way, but which in addition has the following axiom schema of indiscernibility, stating that coextensive pluralities satisfy the same formulas:
 
-$$ \tag{7} \Forall{xx}\Forall{yy} [\Forall{u}(u \prec xx \leftrightarrow u \prec yy) \rightarrow(\phi(xx) \leftrightarrow \phi(yy))] $$
+$$ \tag{7} \mathop{\forall\hspace{.05em} xx}\mathop{\forall\hspace{.05em} yy} [\mathop{\forall\hspace{.05em} u}(u \prec xx \leftrightarrow u \prec yy) \rightarrow(\phi(xx) \leftrightarrow \phi(yy))] $$
 
 (That is, for any things$_1$ and any things$_2$ (if something is one of them$_1$ if and only it is one of them$_2$, then they$_1$ are *φ* if and only if they$_2$ are $\phi)$.) This is a plural analogue of Leibniz’s law of indiscernibility of identicals, and as such needs to be restricted to formulas *φ* that don’t set up intensional contexts.
 
@@ -115,13 +115,13 @@ While the theories PFO and PFO+ represent what is today the most traditional for
 
 ## 2. Plural Quantification vs. Second-Order Quantification
 
-By “second-order logic” we understand a logic that extends ordinary first-order logic by allowing for quantification into *predicate* position. For instance, from “$a$ is an apple” we can in second-order logic infer “$\Exists{F}\mstop Fa$”. But the plural logics described above extend ordinary first-order logic in a different way, namely by allowing quantification into *plural argument* position. But predicates and plural noun phrases belong to different syntactic and semantic categories. For instance, the former consists of expressions that are unsaturated (in Frege’s sense) — that is, that contain gaps or argument places — whereas the latter consists of expressions that are saturated (Higginbotham 1998: sect. 7; Oliver and Smiley 2001 and 2016; Rayo and Yablo 2001: sect. X; Simons 1997; Williamson 2003: sect. IX; Yi 2005; Florio and Linnebo 2021)[^florio-2021][^higginbotham-1998][^oliver-2001][^oliver-2016][^rayo-2001][^simons-1997][^williamson-2003]. Accordingly, second-order quantification and plural quantification are generally regarded as different forms of quantification. In this section I discuss some of the differences and similarities.
+By “second-order logic” we understand a logic that extends ordinary first-order logic by allowing for quantification into *predicate* position. For instance, from “$a$ is an apple” we can in second-order logic infer “$\mathop{\exists\hspace{.05em} F}\mathbin{.} Fa$”. But the plural logics described above extend ordinary first-order logic in a different way, namely by allowing quantification into *plural argument* position. But predicates and plural noun phrases belong to different syntactic and semantic categories. For instance, the former consists of expressions that are unsaturated (in Frege’s sense) — that is, that contain gaps or argument places — whereas the latter consists of expressions that are saturated (Higginbotham 1998: sect. 7; Oliver and Smiley 2001 and 2016; Rayo and Yablo 2001: sect. X; Simons 1997; Williamson 2003: sect. IX; Yi 2005; Florio and Linnebo 2021)[^florio-2021][^higginbotham-1998][^oliver-2001][^oliver-2016][^rayo-2001][^simons-1997][^williamson-2003]. Accordingly, second-order quantification and plural quantification are generally regarded as different forms of quantification. In this section I discuss some of the differences and similarities.
 
 ### 2.1 Plural quantification and monadic second-order logic
 
-(Readers less interested in technical issues may want to skim this section.) Boolos observed that it is possible to interpret monadic second-order logic in the theory PFO.[^note-9] Let *MSO* be some standard axiomatization of (full impredicative) monadic second-order logic in some suitable language $L_{\textrm{MSO}}$ (Shapiro 1991: ch. 3; Boolos *et al.* 2002: ch. 22)[^shapiro-1991]. Boolos first defines a translation $\Tr'$ that maps any formula of $L_{\textrm{MSO}}$ to some formula of $L_{\textrm{PFO}}$. This definition, which proceeds by induction on the complexity of the formulas of $L_{\textrm{MSO}}$, has as its only non-trivial clauses the following two, which are concerned with the second-order variables:
+(Readers less interested in technical issues may want to skim this section.) Boolos observed that it is possible to interpret monadic second-order logic in the theory PFO.[^note-9] Let *MSO* be some standard axiomatization of (full impredicative) monadic second-order logic in some suitable language $L_{\textrm{MSO}}$ (Shapiro 1991: ch. 3; Boolos *et al.* 2002: ch. 22)[^shapiro-1991]. Boolos first defines a translation $\textit{Tr}'$ that maps any formula of $L_{\textrm{MSO}}$ to some formula of $L_{\textrm{PFO}}$. This definition, which proceeds by induction on the complexity of the formulas of $L_{\textrm{MSO}}$, has as its only non-trivial clauses the following two, which are concerned with the second-order variables:
 
-$$ \tag{8} \Tr'(X_jx_i) = x_i \prec xx_j $$ $$ \tag{9} \Tr'(\Exists{X_j}\mstop\phi) = \Exists{xx_j}\mstop\Tr'(\phi) \lor Tr'(\phi*) $$
+$$ \tag{8} \textit{Tr}'(X_jx_i) = x_i \prec xx_j $$ $$ \tag{9} \textit{Tr}'(\mathop{\exists\hspace{.05em} X_j}\mathbin{.}\phi) = \mathop{\exists\hspace{.05em} xx_j}\mathbin{.}\textit{Tr}'(\phi) \lor Tr'(\phi*) $$
 
 where $\phi*$ is the result of substituting $x_i \ne x_i$ everywhere for $X_j x_i$. The idea behind these two clauses is to replace talk about concepts (or whatever entities one takes the monadic second-order variables to range over) with talk about the objects that fall under these concepts. Thus, instead of saying that $x_i$ falls under the concept $X_j$, we say that $x_i$ is one of $xx_j$. The only difficulty is that some concepts have no instances, whereas all pluralities must encompass at least one thing. But the possibility that a concept be uninstantiated is accommodated by the second disjunct on the right-hand side of (9).
 
@@ -139,9 +139,9 @@ This limitation can be overcome (at least for technical purposes) if there is a 
 
 Another way in which plural quantification and second-order quantification come apart emerges in modal contexts. It is often a contingent matter whether an object falls under a concept. Although I am wearing shoes, I might not have done so. So there is a concept $F$ under which I fall but might not have fallen. In contrast, it seems that being one of some objects is never contingent. Consider the people $aa$ who are all and only the people currently wearing shoes. Then not only am I one of these people, but this seems to hold of necessity (assuming the existence of the relevant objects). Removing me from this plurality of people would just result in a different plurality. For the plurality $aa$ to be the plurality it is, it must include precisely the objects that it in fact includes. So in any world in which the objects $aa$ exist at all, I must be one of them. True, I might not have been wearing shoes. But even so I would have been one of $aa$, only then $aa$ would not have been all and only the people wearing shoes. Plural names and variables thus seem to be rigid in a way that is analogous to the familiar rigidity of singular names and variables: in any world in which a plural term denotes at all, it denotes the same objects. In particular, it is widely believed that pluralities are subject to the following two principles:
 
-$$ \tag{10} u \prec xx \rightarrow \Box(\EExists xx \rightarrow u \prec xx) $$ $$ \tag{11} \neg(u \prec xx) \rightarrow \Box(\EExists u \amp \EExists xx \rightarrow \neg(u \prec xx)) $$
+$$ \tag{10} u \prec xx \rightarrow \Box(\mathrm{E} xx \rightarrow u \prec xx) $$ $$ \tag{11} \neg(u \prec xx) \rightarrow \Box(\mathrm{E} u \mathbin{\&} \mathrm{E} xx \rightarrow \neg(u \prec xx)) $$
 
-where $\EExists xx$ and $\EExists u$ are suitable formalizations of the claims that respectively $xx$ and $u$ exist.[^note-10]
+where $\mathrm{E} xx$ and $\mathrm{E} u$ are suitable formalizations of the claims that respectively $xx$ and $u$ exist.[^note-10]
 
 ### 2.4 Higher levels of plural quantification?
 
@@ -174,7 +174,7 @@ Moreover, the very idea that the legitimacy of higher-level plural quantificatio
 
 ## 3. The Logicality Thesis
 
-It is often claimed that the theories PFO and PFO+ qualify as “pure logic”. We will refer to this (admittedly vague) claim as *the Logicality Thesis*. Since the corresponding languages are interpreted by the translation $\Tr$ into ordinary English, this is a claim about the logicality of certain axioms and inferences rules of ordinary English.[^note-12]
+It is often claimed that the theories PFO and PFO+ qualify as “pure logic”. We will refer to this (admittedly vague) claim as *the Logicality Thesis*. Since the corresponding languages are interpreted by the translation $\textit{Tr}$ into ordinary English, this is a claim about the logicality of certain axioms and inferences rules of ordinary English.[^note-12]
 
 Even before the Logicality Thesis is made more precise, it is possible to assess its plausibility for at least some of the axioms and inference rules of PFO and PFO+. First there are the tautologies and the inference rules governing identity and the singular quantifiers. There is broad consensus that these qualify as logical. Next there are the inference rules governing the plural quantifiers. Since these rules are completely analogous to the rules governing the singular quantifiers, it can hardly be denied that they too qualify as logical. Then there are the indiscernibility axioms and the axiom that all pluralities are non-empty. These axioms are unproblematic because they can plausibly be taken to be analytic. What remains are the plural comprehension axioms, where things are much less clear. For these axioms have no obvious singular counterparts, and their syntactical form indicates that they make existential claims. So it is not obvious that these axioms can be taken to be purely logical.
 
@@ -206,23 +206,23 @@ However, since the thesis that MSO is pure logic is very abstract, much of its c
 
 Both Fregean and post-Fregean logicism make essential use of second-order quantification. Frege defined the various objects of pure mathematics as extensions of concepts, and his famous Basic Law V stated that two concepts $F$ and $G$ have the same extension just in case they are co-extensive:
 
-$$ \tag{V} û\mstop Fu = û\mstop Gu \leftrightarrow \Forall{u}(Fu\leftrightarrow Gu) $$
+$$ \tag{V} û\mathbin{.} Fu = û\mathbin{.} Gu \leftrightarrow \mathop{\forall\hspace{.05em} u}(Fu\leftrightarrow Gu) $$
 
 But as is well known, Russell’s paradox shows that the second-order theory with (V) as an axiom is inconsistent.
 
 Philosophers have attempted to rescue some ideas of Fregean logicism by using axioms weaker than (V). One of the most important such attempts is Bob Hale and Crispin Wright’s *neo-logicism*, which gives up Frege’s theory of extensions but holds on to the central idea of his definition of cardinal numbers, namely that the number of $F$s is identical to the number of $G$s just in case the $F$s and the $G$s can be one-to-one correlated. This has become known as *Hume’s Principle*, and can be formalized as
 
-$$ \tag{HP} Nu.Fu = Nu\mstop Gu \leftrightarrow F\approx G $$
+$$ \tag{HP} Nu.Fu = Nu\mathbin{.} Gu \leftrightarrow F\approx G $$
 
 where $F\approx G$ says there is a relation that one-to-one correlates the $F$s and the $G$s. The second-order theory with (HP) as an axiom is consistent and allows us to derive all of ordinary (second-order Peano-Dedekind) arithmetic, using some very natural definitions (see the entry on [Frege’s Logic, Theorem, and Foundations for Arithmetic](../f/frege-theorem.md)).
 
-Even more modest is Boolos’s *sub-logicism*, which rejects the idea (endorsed by both logicists and neo-logicists) that there are logical objects, but insists that Frege’s definition of the *ancestral* of a relation can be used to show, as against Kant, that at least some non-trivial mathematics is analytic (Boolos 1985b)[^boolos-1985b]. Recall that a relation $R$ stands to its ancestral $\Rarel$ as the relation *is a parent of* stands to *is an ancestor of*. (More precisely, $\Rarel$ holds between two objects $x$ and $y$ just in case $x$ and $y$ are connected through a finite sequence of objects each of which bears $R$ to its successor.) Frege gives a second-order definition of the ancestral relation $\Rarel$ by laying down that $x$ and $y$ are related by $\Rarel$ just in case $y$ has every property that is had by $x$’s $R$-successors and inherited under the $R$-relation:
+Even more modest is Boolos’s *sub-logicism*, which rejects the idea (endorsed by both logicists and neo-logicists) that there are logical objects, but insists that Frege’s definition of the *ancestral* of a relation can be used to show, as against Kant, that at least some non-trivial mathematics is analytic (Boolos 1985b)[^boolos-1985b]. Recall that a relation $R$ stands to its ancestral $\mathrel{R^*}$ as the relation *is a parent of* stands to *is an ancestor of*. (More precisely, $\mathrel{R^*}$ holds between two objects $x$ and $y$ just in case $x$ and $y$ are connected through a finite sequence of objects each of which bears $R$ to its successor.) Frege gives a second-order definition of the ancestral relation $\mathrel{R^*}$ by laying down that $x$ and $y$ are related by $\mathrel{R^*}$ just in case $y$ has every property that is had by $x$’s $R$-successors and inherited under the $R$-relation:
 
-$$\begin{align}\tag{Def \(\Rarel\)} x\Rarel y \leftrightarrow \Forall{F}[&\Forall{u}(x\Rrel u \rightarrow Fu)\ \amp \\ &\Forall{u}(Fu \amp u\Rrel v \rightarrow Fv) \rightarrow Fy] \end{align}$$
+$$\begin{align}\tag{Def \(\mathrel{R^*}\)} x\mathrel{R^*} y \leftrightarrow \mathop{\forall\hspace{.05em} F}[&\mathop{\forall\hspace{.05em} u}(x\mathrel{R} u \rightarrow Fu)\ \mathbin{\&} \\ &\mathop{\forall\hspace{.05em} u}(Fu \mathbin{\&} u\mathrel{R} v \rightarrow Fv) \rightarrow Fy] \end{align}$$
 
-Using this definition, Frege 1879 proves some non-trivial mathematical truths, such as that the ancestral $\Rarel$ is transitive and that, for any functional relation $R$, the $R$-ancestors of any object are $\Rarel$-comparable. That is, he proved:
+Using this definition, Frege 1879 proves some non-trivial mathematical truths, such as that the ancestral $\mathrel{R^*}$ is transitive and that, for any functional relation $R$, the $R$-ancestors of any object are $\mathrel{R^*}$-comparable. That is, he proved:
 
-$$\text{Functional}(R) \amp x\Rarel y \amp x\Rarel z \rightarrow y\Rarel z \lor z\Rarel y. $$
+$$\text{Functional}(R) \mathbin{\&} x\mathrel{R^*} y \mathbin{\&} x\mathrel{R^*} z \rightarrow y\mathrel{R^*} z \lor z\mathrel{R^*} y. $$
 
 It has been suggested that PFO be used to accommodate the post-Fregean logicists’ need for second-order quantification. Since the ancestral of a dyadic predicate can be defined using only monadic second-order quantification, PFO does indeed serve the logical needs of Boolos’s sub-logicism.[^note-13] But since the neo-logicist definition of $F\approx G$ uses dyadic second-order logic, PFO alone does not have sufficient expressive power to accommodate the needs of neo-logicism.
 
@@ -240,7 +240,7 @@ There are some sets which are all and only the non-self-membered sets.
 
 If we formalize this as
 
-$$ \tag{\(13'\)} \Exists{R} \Forall{x} (Rx \leftrightarrow x\not\in x), $$
+$$ \tag{\(13'\)} \mathop{\exists\hspace{.05em} R} \mathop{\forall\hspace{.05em} x} (Rx \leftrightarrow x\not\in x), $$
 
 how is the quantifier $\exists{R}$ to be understood? It clearly cannot be taken to range over all sets, as this would lead straight to Russell’s paradox: (13′) would then assert the existence of the Russell-set. Three other responses are prominent in the literature.
 
@@ -400,7 +400,7 @@ The truth-value of (24) is thus determined as
 
 [(24)] $= [\mathbf{M}(\mathbf{s})] = [\mathbf{M}] ([\mathbf{s}]) = f(\textrm{Socrates}) =$ the true (if Socrates is mortal) or the false (otherwise).
 
-Frege took the connection between semantic values and ontological commitments to be a very close one. For on the above analysis, (24) supports two kinds of existential generalizations: not just to $\Exists{x}\mstop\mathbf{M}(x)$ (which is true just in case there exists some object which is mortal) but also to $\Exists{F}\mstop F(s)$ (which is true just in case there exists some concept under which Socrates falls). According to Frege, this shows that sentences such as (24) are ontologically committed not just to an object but also to a concept.
+Frege took the connection between semantic values and ontological commitments to be a very close one. For on the above analysis, (24) supports two kinds of existential generalizations: not just to $\mathop{\exists\hspace{.05em} x}\mathbin{.}\mathbf{M}(x)$ (which is true just in case there exists some object which is mortal) but also to $\mathop{\exists\hspace{.05em} F}\mathbin{.} F(s)$ (which is true just in case there exists some concept under which Socrates falls). According to Frege, this shows that sentences such as (24) are ontologically committed not just to an object but also to a concept.
 
 What matters for present purposes is not the truth or falsity of Frege’s claim about concepts but whether a cogent argument of this sort can be developed for plural expressions. To investigate this, let’s consider a simple non-distributive plural predication such as
 
@@ -460,11 +460,11 @@ Thanks to Salvatore Florio, Allen Hazen, Frode Kjosavik, Tom McKay, David Nicola
 
 [^note-2]: See Boolos 1984: 432–3 [1998a: 57] for an ingenious proof, which he attributes to David Kaplan. The basic idea is as follows. Assume for simplicity that the domain consists only of critics. Then the sentence can be formalized as
 
-$$\Exists{xx} \Forall{u}\Forall{v}(u\prec xx \amp \textit{Auv} \rightarrow v\prec xx \amp u\ne v).$$
+$$\mathop{\exists\hspace{.05em} xx} \mathop{\forall\hspace{.05em} u}\mathop{\forall\hspace{.05em} v}(u\prec xx \mathbin{\&} \textit{Auv} \rightarrow v\prec xx \mathbin{\&} u\ne v).$$
 
 Now reinterpret the predicate *Auv* as the arithmetical predicate $“u = 0 \vee u = v + 1”.$ The resulting sentence
 
-$$ \Exists{xx} \Forall{u}\Forall{v}(u\prec xx \amp(u = 0 \vee u = v + 1) \rightarrow v\prec xx \amp u\ne v) $$
+$$ \mathop{\exists\hspace{.05em} xx} \mathop{\forall\hspace{.05em} u}\mathop{\forall\hspace{.05em} v}(u\prec xx \mathbin{\&}(u = 0 \vee u = v + 1) \rightarrow v\prec xx \mathbin{\&} u\ne v) $$
 
 can be seen to be true in all and only non-standard models of arithmetic, by letting $xx$ be all and only the non-standard elements of the model. But it follows from the compactness theorem for first-order logic that any consistent first-order theory of arithmetic has both standard and non-standard models. Hence the original sentence cannot be formalized in a first-order language.
 

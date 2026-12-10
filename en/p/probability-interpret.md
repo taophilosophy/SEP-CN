@@ -166,13 +166,13 @@ Early proponents of logical probability include Johnson (1921)[^johnson-1921], K
 
 Any probability measure $m(-)$ over the state descriptions automatically extends to a measure over all sentences, since each sentence is equivalent to a disjunction of state descriptions; m in turn induces a confirmation function $c(-, -)$:
 
-$$ c(h,e) = \frac{m(h \amp e)}{m(e)} $$
+$$ c(h,e) = \frac{m(h \mathbin{\&} e)}{m(e)} $$
 
 There are infinitely many candidates for $m$, and hence $c$, even for very simple languages. Carnap argues for his favored measure “$m^*$” by insisting that the only thing that significantly distinguishes individuals from one another is some qualitative difference, not just a difference in labeling. Call a *structure description* a maximal set of state descriptions, each of which can be obtained from another by some permutation of the individual names. $m^*$ assigns each structure description equal measure, which in turn is divided equally among their constituent state descriptions. It gives greater weight to homogenous state descriptions than to heterogeneous ones, thus ‘rewarding’ uniformity among the individuals in accordance with putatively reasonable inductive practice. The induced $c^*$ allows inductive learning from experience.
 
 Consider, for example, a language that has three names, $a$, $b$ and $c$, for individuals, and one predicate $F$. For this language, the state descriptions are:
 
-$$\begin{array}{crcrcr} 1. & Fa &\amp& Fb &\amp& Fc \\ 2. & \neg Fa &\amp& Fb &\amp& Fc \\ 3. & Fa &\amp& \neg Fb &\amp& Fc \\ 4. & Fa &\amp& Fb &\amp& \neg Fc \\ 5. & \neg Fa &\amp& \neg Fb &\amp& Fc \\ 6. & \neg Fa &\amp& Fb &\amp& \neg Fc \\ 7. & Fa &\amp& \neg Fb &\amp& \neg Fc \\ 8. & \neg Fa &\amp& \neg Fb &\amp& \neg Fc \\ \end{array}$$
+$$\begin{array}{crcrcr} 1. & Fa &\mathbin{\&}& Fb &\mathbin{\&}& Fc \\ 2. & \neg Fa &\mathbin{\&}& Fb &\mathbin{\&}& Fc \\ 3. & Fa &\mathbin{\&}& \neg Fb &\mathbin{\&}& Fc \\ 4. & Fa &\mathbin{\&}& Fb &\mathbin{\&}& \neg Fc \\ 5. & \neg Fa &\mathbin{\&}& \neg Fb &\mathbin{\&}& Fc \\ 6. & \neg Fa &\mathbin{\&}& Fb &\mathbin{\&}& \neg Fc \\ 7. & Fa &\mathbin{\&}& \neg Fb &\mathbin{\&}& \neg Fc \\ 8. & \neg Fa &\mathbin{\&}& \neg Fb &\mathbin{\&}& \neg Fc \\ \end{array}$$
 
 There are four structure descriptions:
 
@@ -182,9 +182,9 @@ The measure $m^*$ assigns numbers to the state descriptions as follows: first, e
 
 $$\begin{array}{llll} \textit{State description} & \textit{Structure Description} & \textit{Weight} & \quad m^* \\ \left.\begin{array}{l} 1.\ Fa.Fb.Fc \end{array}\right. & \text{I. Everything is } F & 1/4 & \quad 1/4 \\ \left.\begin{array}{l} 2.\ \neg Fa.Fb.Fc\phantom{\neg} \\ 3.\ Fa.\neg Fb.Fc \\ 4.\ Fa.Fb.\neg Fc \end{array} \right\} & \text{II. Two } F\text{s, one }\neg F & 1/4 & \left\{\begin{array}{l} 1/12 \\ 1/12 \\ 1/12 \end{array}\right. \\ \left.\begin{array}{l} 5.\ \neg Fa.\neg Fb.Fc \\ 6.\ \neg Fa.Fb.\neg Fc \\ 7.\ Fa.\neg Fb.\neg Fc \end{array} \right\} & \text{III. One } F\text{, two }\neg F\text{s} & 1/4 & \left\{\begin{array}{l} 1/12 \\ 1/12 \\ 1/12 \end{array}\right. \\ \left.\begin{array}{l} 8.\ \neg Fa.\neg Fb.\neg Fc \end{array}\right. & \text{IV. Everything is } \neg F & 1/4 & \quad 1/4 \end{array}$$
 
-Notice that $m^*$ gives greater weight to the homogenous state descriptions 1 and 8 than to the heterogeneous ones. This will manifest itself in the inductive support that hypotheses can gain from appropriate evidence statements. Consider the hypothesis statement $h = Fc$, true in 4 of the 8 state descriptions, with *a priori* probability $m^*(h) = 1/2$. Suppose we examine individual “$a$” and find it has property $F$ — call this evidence $e$. Intuitively, $e$ is favorable (albeit weak) inductive evidence for $h$. We have: $m^*(h \amp e) = 1/3,$ $m^*(e) = 1/2$, and hence
+Notice that $m^*$ gives greater weight to the homogenous state descriptions 1 and 8 than to the heterogeneous ones. This will manifest itself in the inductive support that hypotheses can gain from appropriate evidence statements. Consider the hypothesis statement $h = Fc$, true in 4 of the 8 state descriptions, with *a priori* probability $m^*(h) = 1/2$. Suppose we examine individual “$a$” and find it has property $F$ — call this evidence $e$. Intuitively, $e$ is favorable (albeit weak) inductive evidence for $h$. We have: $m^*(h \mathbin{\&} e) = 1/3,$ $m^*(e) = 1/2$, and hence
 
-$$ c^*(h,e) = \frac{m^*(h \amp e)}{m^*(e)} = \frac{2}{3}. $$
+$$ c^*(h,e) = \frac{m^*(h \mathbin{\&} e)}{m^*(e)} = \frac{2}{3}. $$
 
 This is greater than the *a priori* probability $m^*(h) = 1/2$, so the hypothesis has been confirmed. It can be shown that in general $m^*$ yields a degree of confirmation $c^*$ that allows learning from experience.
 

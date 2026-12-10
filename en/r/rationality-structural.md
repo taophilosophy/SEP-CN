@@ -110,13 +110,13 @@ A common assumption in the literature on structural rationality is that agents h
 
 ### 2.1 Wide- vs. Narrow-Scope Requirements
 
-The most widely debated – and arguably most important – question about the form of structural requirements of rationality is whether these requirements take wide scope (e.g. Broome 1999; Wallace 2001; Bratman 2009b)[^bratman-2009b][^broome-1999][^wallace-2001] or narrow scope (e.g. Korsgaard 1997; Schroeder 2004; Kolodny 2005)[^kolodny-2005][^korsgaard-1997][^schroeder-2004]. To explain this distinction, recall that structural irrationality involves (at least in the vast majority of cases) a tension between at least two attitude-states (where an attitude-state might consist in either the presence or the absence of an attitude). For example, akrasia involves a tension between a belief to the effect that one ought to *Φ* $[\rBO\Phi]$ and the lack of an intention to *Φ* $[\rI\Phi].$ On the received view, having this combination of attitude-states is irrational in virtue of violating a requirement of structural rationality. And on a *prima facie* natural interpretation of such requirements, these requirements are conditional on one (or more) of the relevant attitude-states (the “antecedent state(s)”) and take scope over some other attitude-state (the “consequent state”). Thus, for example, a natural way to understand what Broome (2013)[^broome-2013] has dubbed the “enkratic requirement” – the requirement prohibiting akrasia – is as follows:
+The most widely debated – and arguably most important – question about the form of structural requirements of rationality is whether these requirements take wide scope (e.g. Broome 1999; Wallace 2001; Bratman 2009b)[^bratman-2009b][^broome-1999][^wallace-2001] or narrow scope (e.g. Korsgaard 1997; Schroeder 2004; Kolodny 2005)[^kolodny-2005][^korsgaard-1997][^schroeder-2004]. To explain this distinction, recall that structural irrationality involves (at least in the vast majority of cases) a tension between at least two attitude-states (where an attitude-state might consist in either the presence or the absence of an attitude). For example, akrasia involves a tension between a belief to the effect that one ought to *Φ* $[\text{BO}\Phi]$ and the lack of an intention to *Φ* $[\text{I}\Phi].$ On the received view, having this combination of attitude-states is irrational in virtue of violating a requirement of structural rationality. And on a *prima facie* natural interpretation of such requirements, these requirements are conditional on one (or more) of the relevant attitude-states (the “antecedent state(s)”) and take scope over some other attitude-state (the “consequent state”). Thus, for example, a natural way to understand what Broome (2013)[^broome-2013] has dubbed the “enkratic requirement” – the requirement prohibiting akrasia – is as follows:
 
-*Enkratic requirement, narrow-scope:* If $A$ believes that she ought to *Φ*, then rationality requires $A$ to intend to *Φ* $[\rBO\Phi \to \rR(\rI\Phi)].$
+*Enkratic requirement, narrow-scope:* If $A$ believes that she ought to *Φ*, then rationality requires $A$ to intend to *Φ* $[\text{BO}\Phi \to \text{R}(\text{I}\Phi)].$
 
 As several authors have emphasized, however, structural requirements can also be understood in a different way (Hill 1973; Greenspan 1975; Dancy 1977; Darwall 1983; and, more recently, Broome 1999, 2007c, 2013; Wallace 2001; Bratman 2009b; Brunero 2010, 2020; Way 2011)[^bratman-2009b][^broome-1999][^broome-2007c][^broome-2013][^brunero-2020][^dancy-1977][^darwall-1983][^greenspan-1975][^hill-1973][^wallace-2001][^way-2011]. According to this alternative reading, structural requirements are not conditional on the antecedent state; instead, both the antecedent and the consequent state are part of the scope of requirement, which is why this is called a ‘wide scope’ reading. In case of the enkratic requirement, this interpretation says:
 
-*Enkratic requirement, wide-scope:* Rationality requires of $A$ that [if $A$ believes that she ought to *Φ*, then $A$ intends to *Φ*] $[\rR(\rBO\Phi\to\rI\Phi)]$.
+*Enkratic requirement, wide-scope:* Rationality requires of $A$ that [if $A$ believes that she ought to *Φ*, then $A$ intends to *Φ*] $[\text{R}(\text{BO}\Phi\to\text{I}\Phi)]$.
 
 To illustrate the relevance of this distinction and the ways in which the two requirements have different consequences, consider Ava, an environmentalist activist who has gone astray and formed the belief that she ought to extinguish all human life. The narrow-scope and wide-scope enkratic requirements will have different results for our verdicts about Ava along two dimensions: *symmetry* and *detachment*.
 
@@ -126,33 +126,33 @@ Let’s now consider detachment. Consider the inference:
 
 **(1a)**
 
-$\rBO\Phi\to \rR(\rI\Phi)$
+$\text{BO}\Phi\to \text{R}(\text{I}\Phi)$
 
 **(2)**
 
-$\rBO\Phi$
+$\text{BO}\Phi$
 
 **So,**
 
 **(3)**
 
-$\rR(\rI\Phi)$
+$\text{R}(\text{I}\Phi)$
 
 This inference-pattern is valid via *modus ponens*. Applied to the case of Ava, this means that we can derive (or “detach”) a requirement for Ava to intend to extinguish human life (3) from the narrow-scope enkratic requirement (1a) and the premise that Ava believes that she ought to extinguish human life (2). The wide-scope account avoids this implication, for the following inference is not validated by the propositional calculus:
 
 **(1b)**
 
-$\rR(\rBO\Phi\to\rI\Phi)$
+$\text{R}(\text{BO}\Phi\to\text{I}\Phi)$
 
 **(2)**
 
-$\rBO\Phi$
+$\text{BO}\Phi$
 
 **So,**
 
 **(3)**
 
-$\rR(\rI\Phi)$
+$\text{R}(\text{I}\Phi)$
 
 Hence, the conclusion that Ava is rationally required to intend to extinguish all human life (3) does not obviously follow from the wide-scope enkratic requirement (1b) and the premise that Ava believes that she ought to extinguish all human life (2). In order for this inference to be valid, the deontic logic of rational requirements would need to contain the following axiom:
 

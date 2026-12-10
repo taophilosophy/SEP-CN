@@ -100,11 +100,11 @@ Patrick Maher (1988, 1990, 1993)[^maher-1988][^maher-1990][^maher-1993] presente
 
 The thought experiment contained two scenarios: in the first scenario, a subject (the accommodator) is presented with *E*, a sequence of 99 coin flips. *E* forms an apparently random sequence of heads and tails. The accommodator is then instructed to tell us the outcome of the first 100 flips—he responds by reciting *E* and then adding the prediction that the 100ᵗʰ toss will be heads—the conjunction of *E* and this last toss is *T*. In the other scenario, another subject (the predictor) is asked to predict the first 100 flip outcomes without witnessing any outcomes—the predictor endorses theory *T*. Thereafter the coin is flipped 99 times, *E* is established, and the predictor’s first 99 predictions are confirmed. The question is in which of these two scenarios is *T* better confirmed. It is strongly intuitive that *T* is better confirmed in the predictor’s scenario than in the accommodator’s scenario, suggesting that predictivism holds true in this case. If we allow ‘*O*’ to assert that evidence *E* was input into the construction of *T*, predictivism asserts:
 
-$$\tag{1} P(T \mid E \amp \neg O) \gt P(T \mid E \amp O) $$
+$$\tag{1} P(T \mid E \mathbin{\&} \neg O) \gt P(T \mid E \mathbin{\&} O) $$
 
 Maher argues that the successful prediction of the initial 99 flips constitutes persuasive evidence that the predictor ‘has a reliable method’ for making predictions of coin flip outcomes. *T*’s consistency with *E* in the case of the accommodator provides no particular evidence that the accommodator’s method of prediction is reliable—thus we have no particular reason to endorse his prediction about the 100ᵗʰ flip. Allowing *R* to assert that the method in question is reliable, and $M_T$ that method *M* generated hypothesis *T*, this amounts to:
 
-$$\tag{2} P(R \mid M_T \amp E \amp \neg O) \gt P(R\mid M_T \amp E \amp O) $$
+$$\tag{2} P(R \mid M_T \mathbin{\&} E \mathbin{\&} \neg O) \gt P(R\mid M_T \mathbin{\&} E \mathbin{\&} O) $$
 
 Maher’s (1988)[^maher-1988] provides a rigorous proof of (2), which is shown to entail (1) on various assumptions.
 

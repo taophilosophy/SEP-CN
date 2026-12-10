@@ -206,15 +206,15 @@ Davidson suggested that the best way to account for these inferential relations 
 
 (3\*)
 
-$\exists x(\textrm{Buttering}(x) \amp \textrm{By}(x, \textrm{Donald}) \amp \textrm{Object}(x, \textrm{toast})\ \amp $ $\textrm{Location}(x, \textrm{bathroom}) \amp \textrm{Time}(x, \textrm{12am}))$
+$\exists x(\textrm{Buttering}(x) \mathbin{\&} \textrm{By}(x, \textrm{Donald}) \mathbin{\&} \textrm{Object}(x, \textrm{toast})\ \mathbin{\&} $ $\textrm{Location}(x, \textrm{bathroom}) \mathbin{\&} \textrm{Time}(x, \textrm{12am}))$
 
 (4\*)
 
-$\exists x(\textrm{Buttering}(x) \amp \textrm{By}(x, \textrm{Donald}) \amp \textrm{Object}(x, \textrm{toast})\ \amp$ $\textrm{Location}(x, \textrm{bathroom}))$
+$\exists x(\textrm{Buttering}(x) \mathbin{\&} \textrm{By}(x, \textrm{Donald}) \mathbin{\&} \textrm{Object}(x, \textrm{toast})\ \mathbin{\&}$ $\textrm{Location}(x, \textrm{bathroom}))$
 
 (5\*)
 
-$\exists x(\textrm{Buttering}(x) \amp \textrm{By}(x, \textrm{Donald}) \amp \textrm{Object}(x, \textrm{toast}))$
+$\exists x(\textrm{Buttering}(x) \mathbin{\&} \textrm{By}(x, \textrm{Donald}) \mathbin{\&} \textrm{Object}(x, \textrm{toast}))$
 
 The entailment relations are then easily explained through the classical rules for conjunction and existential quantification. This analysis, which has been highly influential in formal semantics, appears to entail that actions are events, entities with a spatiotemporal location (since they admit of spatiotemporal modifiers), that possess the properties denoted by adverbial modifiers (such as who was engaged in them, or what the object of the action was).
 

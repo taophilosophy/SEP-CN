@@ -14,12 +14,12 @@ Suppose that there is a group of 21 voters who need to make a decision about whi
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 3 | $A\s B\s C\s D$ |
-| 5 | $A\s C\s B\s D$ |
-| 7 | $B\s D\s C\s A$ |
-| 6 | $C\s B\s D\s A$ |
+| 3 | $A\hspace{.6em} B\hspace{.6em} C\hspace{.6em} D$ |
+| 5 | $A\hspace{.6em} C\hspace{.6em} B\hspace{.6em} D$ |
+| 7 | $B\hspace{.6em} D\hspace{.6em} C\hspace{.6em} A$ |
+| 6 | $C\hspace{.6em} B\hspace{.6em} D\hspace{.6em} A$ |
 
-Read the table as follows: Each row represents a ranking for a group of voters in which candidates to the left are ranked higher. The numbers in the first column indicate the number of voters with that particular ranking. So, for example, the third row in the table indicates that 7 voters have the ranking $B\s D\s C\s A$ which means that each of the 7 voters rank $B$ first, $D$ second, $C$ third and $A$ last. Suppose that, as the social planner, you do not have any personal interest in the outcome of this election. Given the voters’ expressed opinions, which candidate should win the election? Since the voters disagree about the ranking of the candidates, there is no obvious candidate that best represents the group’s opinion. If there were only two candidates to choose from, there is a very straightforward answer: The winner should be the candidate or alternative that is supported by more than 50 percent of the voters (cf. the discussion below about May’s Theorem in Section 4.2). However, if there are more than two candidates, as in the above example, the statement “the candidate that is supported by more than 50 percent of the voters” can be interpreted in different ways, leading to different ideas about who should win the election.
+Read the table as follows: Each row represents a ranking for a group of voters in which candidates to the left are ranked higher. The numbers in the first column indicate the number of voters with that particular ranking. So, for example, the third row in the table indicates that 7 voters have the ranking $B\hspace{.6em} D\hspace{.6em} C\hspace{.6em} A$ which means that each of the 7 voters rank $B$ first, $D$ second, $C$ third and $A$ last. Suppose that, as the social planner, you do not have any personal interest in the outcome of this election. Given the voters’ expressed opinions, which candidate should win the election? Since the voters disagree about the ranking of the candidates, there is no obvious candidate that best represents the group’s opinion. If there were only two candidates to choose from, there is a very straightforward answer: The winner should be the candidate or alternative that is supported by more than 50 percent of the voters (cf. the discussion below about May’s Theorem in Section 4.2). However, if there are more than two candidates, as in the above example, the statement “the candidate that is supported by more than 50 percent of the voters” can be interpreted in different ways, leading to different ideas about who should win the election.
 
 One candidate who, at first sight, seems to be a good choice to win the election is $A$. Candidate $A$ is ranked first by more voters than any other candidate. ($A$ is ranked first by 8 voters, $B$ is ranked first by 7; $C$ is ranked first by 6; and $D$ is not ranked first by any of the voters.) Of course, 13 people rank $A$ *last*. So, while more voters rank $A$ first than any other candidate, more than half of the voters rank $A$ last. This suggests that $A$ should *not* be elected.
 
@@ -31,10 +31,10 @@ The choice, then, boils down to $B$ and $C$. It turns out that there are good ar
 
 | # Voters | $C$ versus $A$ | $C$ versus $B$ | $C$ versus $D$ |
 | -------- | -------------- | -------------- | -------------- |
-| 3 | $\bA\s \gB\s \bC\s \gD$ | $\gA\s \bB\s \bC\s \gD$ | $\gA\s \gB\s \bC\s \bD$ |
-| 5 | $\bA\s \bC\s \gB\s \gD$ | $\gA\s \bC\s \bB\s \gD$ | $\gA\s \bC\s \gB\s \bD$ |
-| 7 | $\gB\s \gD\s \bC\s \bA$ | $\bB\s \gD\s \bC\s \gA$ | $\gB\s \bD\s \bC\s \gA$ |
-| 6 | $ \bC\s \gB\s \gD\s \bA$ | $ \bC\s \bB\s \gD\s \gA$ | $ \bC\s \gB\s \bD\s \gA$ |
+| 3 | $\mathbf{A}\hspace{.6em} {\color{dimgray} B}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} \mathbf{B}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} {\color{dimgray} B}\hspace{.6em} \mathbf{C}\hspace{.6em} \mathbf{D}$ |
+| 5 | $\mathbf{A}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} B}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} \mathbf{C}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} B}\hspace{.6em} \mathbf{D}$ |
+| 7 | ${\color{dimgray} B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} \mathbf{C}\hspace{.6em} \mathbf{A}$ | $\mathbf{B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} A}$ | ${\color{dimgray} B}\hspace{.6em} \mathbf{D}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} A}$ |
+| 6 | $ \mathbf{C}\hspace{.6em} {\color{dimgray} B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} \mathbf{A}$ | $ \mathbf{C}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} {\color{dimgray} A}$ | $ \mathbf{C}\hspace{.6em} {\color{dimgray} B}\hspace{.6em} \mathbf{D}\hspace{.6em} {\color{dimgray} A}$ |
 | Totals: | 13 rank $C$ above $A$ 8 rank $A$ above $C$ | 11 rank $C$ above $B$ 10 rank $B$ above $C$ | 14 rank $C$ above $D$ 7 rank $D$ above $C$ |
 
 Condorcet’s idea is that $C$ should be declared the winner since she beats every other candidate in a one-on-one election. A candidate with this property is called a **Condorcet winner**. We can similarly define a **Condorcet loser**. In fact, in the above example, candidate $A$ is the Condorcet loser since she loses to every other candidate in a one-on-one election.
@@ -43,10 +43,10 @@ Condorcet’s idea is that $C$ should be declared the winner since she beats eve
 
 | # Voters | $B$ versus $A$ | $B$ versus $C$ | $B$ versus $D$ |
 | -------- | -------------- | -------------- | -------------- |
-| 3 | $\bA\s \bB\s \gC\s \gD$ | $\gA\s \bB\s \bC\s \gD$ | $\gA\s \bB\s \gC\s \bD$ |
-| 5 | $\bA\s \gC\s \bB\s \gD$ | $\gA\s \bC\s \bB\s \gD$ | $\gA\s \gC\s \bB\s \bD$ |
-| 7 | $\bB\s \gD\s \gC\s \bA$ | $\bB\s \gD\s \bC\s \gA$ | $\bB\s \bD\s \gC\s \gA$ |
-| 6 | $ \gC\s \bB\s \gD\s \bA$ | $ \bC\s \bB\s \gD\s \gA$ | $ \gC\s \bB\s \bD\s \gA$ |
+| 3 | $\mathbf{A}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} C}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} \mathbf{B}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} C}\hspace{.6em} \mathbf{D}$ |
+| 5 | $\mathbf{A}\hspace{.6em} {\color{dimgray} C}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} \mathbf{C}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} D}$ | ${\color{dimgray} A}\hspace{.6em} {\color{dimgray} C}\hspace{.6em} \mathbf{B}\hspace{.6em} \mathbf{D}$ |
+| 7 | $\mathbf{B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} {\color{dimgray} C}\hspace{.6em} \mathbf{A}$ | $\mathbf{B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} \mathbf{C}\hspace{.6em} {\color{dimgray} A}$ | $\mathbf{B}\hspace{.6em} \mathbf{D}\hspace{.6em} {\color{dimgray} C}\hspace{.6em} {\color{dimgray} A}$ |
+| 6 | $ {\color{dimgray} C}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} \mathbf{A}$ | $ \mathbf{C}\hspace{.6em} \mathbf{B}\hspace{.6em} {\color{dimgray} D}\hspace{.6em} {\color{dimgray} A}$ | $ {\color{dimgray} C}\hspace{.6em} \mathbf{B}\hspace{.6em} \mathbf{D}\hspace{.6em} {\color{dimgray} A}$ |
 | Totals: | 13 rank $B$ above $A$ 8 rank $A$ above $B$ | 10 rank $B$ above $C$ 11 rank $C$ above $B$ | 21 rank $B$ above $D$ 0 rank $D$ above $B$ |
 
 Candidate $B$ performs the same as $C$ in a head-to-head election with $A$, loses to $C$ by only one vote and beats $D$ in a landslide (everyone prefers $B$ over $D$). Borda suggests that we should take into account *all* of these facts when determining which candidate best represents the overall group opinion. To do this, Borda assigns a score to each candidate that reflects how much support he or she has among the electorate. Then, the candidate with the largest score is declared the winner. One way to calculate the score for each candidate is as follows (I will give an alternative method, which is easier to use, in the next section):
@@ -74,12 +74,12 @@ Different voting methods require different types of information from the voters 
 
 | # Voters | Ranking |
 | -------- | ------- |
-| $n_1$ | $A\s B\s C$ |
-| $n_2$ | $A\s C\s B$ |
-| $n_3$ | $B\s A\s C$ |
-| $n_4$ | $B\s C\s A$ |
-| $n_5$ | $C\s A\s B$ |
-| $n_6$ | $C\s B\s A$ |
+| $n_1$ | $A\hspace{.6em} B\hspace{.6em} C$ |
+| $n_2$ | $A\hspace{.6em} C\hspace{.6em} B$ |
+| $n_3$ | $B\hspace{.6em} A\hspace{.6em} C$ |
+| $n_4$ | $B\hspace{.6em} C\hspace{.6em} A$ |
+| $n_5$ | $C\hspace{.6em} A\hspace{.6em} B$ |
+| $n_6$ | $C\hspace{.6em} B\hspace{.6em} A$ |
 
 I can now be more precise about the definition of a Condorcet winner (loser). Given a ranking from each voter, the **majority relation** orders the candidates in terms of how they perform in one-on-one elections. More precisely, for candidates $Y$ and $Z$, write $Y \mathrel{>_M} Z$, provided that more voters rank candidate $Y$ above candidate $Z$ than the other way around. So, if the distribution of rankings is given in the above table, we have:
 
@@ -87,7 +87,7 @@ $$\begin{align} A\mathrel{>_M} B\ &\text{ just in case } n_1 + n_2 + n_5 > n_3 +
 
 A candidate $Y$ is called the **Condorcet winner** in an election scenario if $Y$ is the maximum of the majority ordering $>_M$ for that election scenario (that is, $Y$ is the Condorcet winner if $Y\mathrel{>_M} Z$ for all other candidates $Z$). The **Condorcet loser** is the candidate that is the minimum of the majority ordering.
 
-Rankings are one type of ballot. In this article, we will see examples of other types of ballots, such as selecting a single candidate, selecting a subset of candidates or assigning grades to candidates. Given a set of ballots $\mathcal{B}$, a **profile** for a set of voters specifies the ballot selected by each voter. Formally, a profile for set of voters $V=\{1,\ldots, n\}$ and a set of ballots $\mathcal{B}$ is a sequence $\bb=(b_1,\ldots, b_n)$, where for each voter $i$, $b_i$ is the ballot from $\mathcal{B}$ submitted by voter $i$.
+Rankings are one type of ballot. In this article, we will see examples of other types of ballots, such as selecting a single candidate, selecting a subset of candidates or assigning grades to candidates. Given a set of ballots $\mathcal{B}$, a **profile** for a set of voters specifies the ballot selected by each voter. Formally, a profile for set of voters $V=\{1,\ldots, n\}$ and a set of ballots $\mathcal{B}$ is a sequence $\mathbf{b}=(b_1,\ldots, b_n)$, where for each voter $i$, $b_i$ is the ballot from $\mathcal{B}$ submitted by voter $i$.
 
 A **voting method** is a function that assigns to each possible profile a *group decision*. The group decision may be a single candidate (the winning candidate), a set of candidates (when ties are allowed), or an ordering of the candidates (possibly allowing ties). Note that since a profile identifies the voter associated with each ballot, a voting method may take this information into account. This means that voting methods can be designed that select a winner (or winners) based only on the ballots of some subset of voters while ignoring all the other voters’ ballots. An extreme example of this is the so-called Arrovian dictatorship for voter $d$ that assigns to each profile the candidate ranked first by $d$. A natural way to rule out these types of voting methods is to require that a voting method is **anonymous**: the group decision should depend only on the number of voters that chose each ballot. This means that if two profiles are permutations of each other, then a voting method that is anonymous must assign the same group decision to both profiles. When studying voting methods that are anonymous, it is convenient to assume the inputs are **anonymized profiles**. An anonymous profile for a set of ballots $\mathcal{B}$ is a function from $\mathcal{B}$ to the set of integers $\mathbb{N}$. The election scenario discussed in the previous section is an example of an anonymized profile (assuming that each ranking not displayed in the table is assigned the number 0). In the remainder of this article (unless otherwise specified), I will restrict attention to anonymized profiles.
 
@@ -105,10 +105,10 @@ Plurality rule (also called **First Past the Post**) is a very simple method tha
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 1 | $A\s B\s C$ |
-| 7 | $A\s C\s B$ |
-| 7 | $B\s C\s A$ |
-| 6 | $C\s B\s A$ |
+| 1 | $A\hspace{.6em} B\hspace{.6em} C$ |
+| 7 | $A\hspace{.6em} C\hspace{.6em} B$ |
+| 7 | $B\hspace{.6em} C\hspace{.6em} A$ |
+| 6 | $C\hspace{.6em} B\hspace{.6em} A$ |
 
 Candidate $A$ is the Condorcet loser (both $B$ and $C$ beat candidate $A$, 13 – 8); however, $A$ is the plurality rule winner (assuming the voters vote for the candidate that they rank first). In fact, the plurality ranking ($A$ is first with 8 votes, $B$ is second with 7 votes and $C$ is third with 6 votes) reverses the majority ordering $C\mathrel{>_M} B\mathrel{>_M} A$. See Laslier 2012 for further criticisms of Plurality Rule and comparisons with other voting methods discussed in this article. One response to the above phenomenon is to require that candidates pass a certain threshold to be declared the winner.
 
@@ -122,23 +122,23 @@ A criticism of both plurality and quota rules is that they severely limit what v
 
 The voting methods discussed in this section require the voters to **rank** the candidates (see section 1.1 for the definition of a ranking). Providing a ranking of the candidates is much more expressive than simply selecting a single candidate. However, ranking *all* of the candidates can be very demanding, especially when there is a large number of them, since it can be difficult for voters to make distinctions between all the candidates. The most well-known example of a voting method that uses the voters’ rankings is Borda Count:
 
-**Borda Count**: Each voter provides a ranking of the candidates. Then, a score (the Borda score) is assigned to each candidate by a voter as follows: If there are $n$ candidates, give $n-1$ points to the candidate ranked first, $n-2$ points to the candidate ranked second,…, 1 point to the candidate ranked second to last and 0 points to candidate ranked last. So, the Borda score of candidate $A$, denoted $\BS(A)$, is calculated as follows (where $\#U$ denotes the number elements in the set $U)$: $$\begin{align} \BS(A) =\ &(n-1)\times \# \{i\ |\ i \text{ ranks \(A\) first}\}\\ &+ (n-2)\times \# \{i\ |\ i \text{ ranks \(A\) second}\} \\ &+ \cdots \\ &+ 1\times \# \{i\ |\ i \text{ ranks \(A\) second to last}\}\\ &+ 0\times \# \{i\ |\ i \text{ ranks \(A\) last}\} \end{align}$$ The candidate with the highest Borda score wins.
+**Borda Count**: Each voter provides a ranking of the candidates. Then, a score (the Borda score) is assigned to each candidate by a voter as follows: If there are $n$ candidates, give $n-1$ points to the candidate ranked first, $n-2$ points to the candidate ranked second,…, 1 point to the candidate ranked second to last and 0 points to candidate ranked last. So, the Borda score of candidate $A$, denoted $\textit{BS}(A)$, is calculated as follows (where $\#U$ denotes the number elements in the set $U)$: $$\begin{align} \textit{BS}(A) =\ &(n-1)\times \# \{i\ |\ i \text{ ranks \(A\) first}\}\\ &+ (n-2)\times \# \{i\ |\ i \text{ ranks \(A\) second}\} \\ &+ \cdots \\ &+ 1\times \# \{i\ |\ i \text{ ranks \(A\) second to last}\}\\ &+ 0\times \# \{i\ |\ i \text{ ranks \(A\) last}\} \end{align}$$ The candidate with the highest Borda score wins.
 
 Recall the example discussed in the introduction to Section 1. For each alternative, the Borda scores can be calculated using the above method:
 
-$$\begin{align} \BS(A) &= 3 \times 8 + 2 \times 0 + 1 \times 0 + 0 \times 13 = 24 \\ \BS(B) &= 3 \times 7 + 2 \times 9 + 1 \times 5 + 0 \times 0 = 44 \\ \BS(C) &= 3 \times 6 + 2 \times 5 + 1 \times 10 + 0 \times 0 = 38 \\ \BS(D) &= 3 \times 0 + 2 \times 7 + 1 \times 6 + 0 \times 8 = 20 \end{align}$$
+$$\begin{align} \textit{BS}(A) &= 3 \times 8 + 2 \times 0 + 1 \times 0 + 0 \times 13 = 24 \\ \textit{BS}(B) &= 3 \times 7 + 2 \times 9 + 1 \times 5 + 0 \times 0 = 44 \\ \textit{BS}(C) &= 3 \times 6 + 2 \times 5 + 1 \times 10 + 0 \times 0 = 38 \\ \textit{BS}(D) &= 3 \times 0 + 2 \times 7 + 1 \times 6 + 0 \times 8 = 20 \end{align}$$
 
 Borda Count is an example of a **scoring rule**. A scoring rule is any method that calculates a score based on weights assigned to candidates according to where they fall in the voters’ rankings. That is, a scoring rule for $n$ candidates is defined as follows: Fix a sequence of numbers $(s_1, s_2, \ldots, s_n)$ where $s_k\ge s_{k+1}$ for all $k=1,\ldots, n-1$. For each $k$,  $s_k $ is the score assigned to a alternatives ranked in position $k$. Then, the score for alternative $A$, denoted $Score(A)$, is calculated as follows:
 
 $$\begin{align} \textit{Score}(A)=\ &s_1\times \# \{i\ |\ i \text{ ranks \(A\) first}\}\\ &+ s_2\times \# \{i\ |\ i \text{ ranks \(A\) second}\}\\ &+ \cdots \\ &+ s_n\times \# \{i\ |\ i \text{ ranks \(A\) last}\}. \end{align}$$
 
-Borda count for $n$ alternatives uses scores $(n-1, n-2, \ldots, 0)$ (call $\BS(X)$ the Borda score for candidate $X$). Note that Plurality Rule can be viewed as a scoring rule that assigns 1 point to the first ranked candidate and 0 points to the other candidates. So, the **plurality score** of a candidate $X$ is the number of voters that rank $X$ first. Building on this idea, **$k$-Approval Voting** is a scoring method that gives 1 point to each candidate that is ranked in position $k$ or higher, and 0 points to all other candidates. To illustrate $k$-Approval Voting, consider the following election scenario:
+Borda count for $n$ alternatives uses scores $(n-1, n-2, \ldots, 0)$ (call $\textit{BS}(X)$ the Borda score for candidate $X$). Note that Plurality Rule can be viewed as a scoring rule that assigns 1 point to the first ranked candidate and 0 points to the other candidates. So, the **plurality score** of a candidate $X$ is the number of voters that rank $X$ first. Building on this idea, **$k$-Approval Voting** is a scoring method that gives 1 point to each candidate that is ranked in position $k$ or higher, and 0 points to all other candidates. To illustrate $k$-Approval Voting, consider the following election scenario:
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 2 | $A\s D\s B\s C$ |
-| 2 | $B\s D\s A\s C$ |
-| 1 | $C\s A\s B\s D$ |
+| 2 | $A\hspace{.6em} D\hspace{.6em} B\hspace{.6em} C$ |
+| 2 | $B\hspace{.6em} D\hspace{.6em} A\hspace{.6em} C$ |
+| 1 | $C\hspace{.6em} A\hspace{.6em} B\hspace{.6em} D$ |
 
 * The winners according to 1-Approval Voting (which is the same as Plurality Rule) are $A$ and $B.$
 * The winner according 2-Approval Voting is $D.$
@@ -156,7 +156,7 @@ Rather than focusing on the top two candidates, one can also iteratively remove 
 
 The Hare Rule is also called **Ranked-Choice Voting**, **Alternative Vote**, and **Instant Runoff**. If there are only three candidates, then the above two voting methods are the same (removing the candidate with the lowest plurality score is the same as keeping the two candidates with highest and second-highest plurality score). The following example shows that they can select different winners when there are more than three candidates:
 
-<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>7</td><td>$A\s B\s C\s D$</td></tr> <tr><td>5</td><td>$B\s C\s D\s A$</td></tr> <tr><td>4</td><td>$D\s B\s C\s A$</td></tr> <tr><td>3</td><td>$C\s D\s A\s B$</td></tr> <tr class="rule-above"><td colspan="2" class="small">Candidate $A$ is the Plurality with Runoff winner<br /> Candidate $D$ is the Hare Rule winner<br /> </td></tr> </table>
+<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>7</td><td>$A\hspace{.6em} B\hspace{.6em} C\hspace{.6em} D$</td></tr> <tr><td>5</td><td>$B\hspace{.6em} C\hspace{.6em} D\hspace{.6em} A$</td></tr> <tr><td>4</td><td>$D\hspace{.6em} B\hspace{.6em} C\hspace{.6em} A$</td></tr> <tr><td>3</td><td>$C\hspace{.6em} D\hspace{.6em} A\hspace{.6em} B$</td></tr> <tr class="rule-above"><td colspan="2" class="small">Candidate $A$ is the Plurality with Runoff winner<br /> Candidate $D$ is the Hare Rule winner<br /> </td></tr> </table>
 
 Candidate $A$ is the Plurality with Runoff winner: Candidates $A$ and $B$ are the top two candidates, being ranked first by 7 and 5 voters, respectively. In the runoff election (using the rankings from the above table), the groups voting for candidates $C$ and $D$ transfer their support to candidates $B$ and $A,$ respectively, with $A$ winning 10 – 9.
 
@@ -190,9 +190,9 @@ Approval voting is a very flexible method. Recall the election scenario illustra
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 2 | $\underline{A}\s D\s B\s C$ |
-| 2 | $\underline{B}\s D\s A\s C$ |
-| 1 | $\underline{C}\s \underline{A}\s B\s D$ |
+| 2 | $\underline{A}\hspace{.6em} D\hspace{.6em} B\hspace{.6em} C$ |
+| 2 | $\underline{B}\hspace{.6em} D\hspace{.6em} A\hspace{.6em} C$ |
+| 1 | $\underline{C}\hspace{.6em} \underline{A}\hspace{.6em} B\hspace{.6em} D$ |
 
 In this election scenario, $k$-Approval for $k=1,2,3$ cannot guarantee that the Condorcet winner $A$ is elected. The Approval ballot $(\{A\},\{B\}, \{A, C\})$ does elect the Condorcet winner. In fact, Brams (2008, Chapter 2) proves that if there is a unique Condorcet winner, then that candidate may be elected under approval voting (assuming that all voters vote *sincerely*: see Brams 2008, Chapter 2, for a discussion)[^brams-2008]. Note that approval voting may also elect other candidates (perhaps even the Condorcet loser). Whether this flexibility of Approval Voting should be seen as a virtue or a vice is debated in Brams, Fishburn and Merrill 1988a, 1988b and Saari and van Newenhizen 1988a, 1988b.
 
@@ -257,9 +257,9 @@ Condorcet’s original example was more complicated, but the following situation
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 1 | $A\s B\s C$ |
-| 1 | $B\s C\s A$ |
-| 1 | $C\s A\s B$ |
+| 1 | $A\hspace{.6em} B\hspace{.6em} C$ |
+| 1 | $B\hspace{.6em} C\hspace{.6em} A$ |
+| 1 | $C\hspace{.6em} A\hspace{.6em} B$ |
 
 Note that we have:
 
@@ -277,16 +277,16 @@ The example from Section 1 shows that Borda Count is not Condorcet consistent. I
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 30 | $A\s B\s C$ |
-| 1 | $A\s C\s B$ |
-| 29 | $B\s A\s C$ |
-| 10 | $B\s C\s A$ |
-| 10 | $C\s A\s B$ |
-| 1 | $C\s B\s A$ |
+| 30 | $A\hspace{.6em} B\hspace{.6em} C$ |
+| 1 | $A\hspace{.6em} C\hspace{.6em} B$ |
+| 29 | $B\hspace{.6em} A\hspace{.6em} C$ |
+| 10 | $B\hspace{.6em} C\hspace{.6em} A$ |
+| 10 | $C\hspace{.6em} A\hspace{.6em} B$ |
+| 1 | $C\hspace{.6em} B\hspace{.6em} A$ |
 
 The majority ordering is $A >_M B >_M C$, so $A$ is the Condorcet winner. Using the Borda rule, we have:
 
-$$\begin{align} \BS(A) &= 2\times 31 + 1 \times 39 + 0 \times 11 = 101 \\ \BS(B) &= 2 \times 39 + 1 \times 31 + 0 \times 11 = 109 \\ \BS(C) &= 2 \times 11 + 1 \times 11 + 0 \times 59 = 33 \end{align}$$
+$$\begin{align} \textit{BS}(A) &= 2\times 31 + 1 \times 39 + 0 \times 11 = 101 \\ \textit{BS}(B) &= 2 \times 39 + 1 \times 31 + 0 \times 11 = 109 \\ \textit{BS}(C) &= 2 \times 11 + 1 \times 11 + 0 \times 59 = 33 \end{align}$$
 
 So, candidate $B$ is the Borda winner. Condorcet pointed out something more: The only way to elect candidate $A$ using *any* scoring method is to assign more points to candidates ranked second than to candidates ranked first. Recall that a scoring method for 3 candidates fixes weights $s_1\ge s_2\ge s_3$, where $s_1$ points are assigned to candidates ranked 1st, $s_2$ points are assigned to candidates ranked 2nd, and $s_3$ points are assigned to candidates ranked last. To simplify the calculation, assume that candidates ranked last receive 0 points (i.e., $s_3=0$). Then, the scores assigned to candidates $A$ and $B$ are:
 
@@ -320,12 +320,12 @@ These voting methods (and the other Condorcet consistent methods) guarantee that
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 30 | $A\s B\s C$ |
-| 1 | $A\s C\s B$ |
-| 29 | $B\s A\s C$ |
-| 10 | $B\s C\s A$ |
-| 10 | $C\s A\s B$ |
-| 1 | $C\s B\s A$ |
+| 30 | $A\hspace{.6em} B\hspace{.6em} C$ |
+| 1 | $A\hspace{.6em} C\hspace{.6em} B$ |
+| 29 | $B\hspace{.6em} A\hspace{.6em} C$ |
+| 10 | $B\hspace{.6em} C\hspace{.6em} A$ |
+| 10 | $C\hspace{.6em} A\hspace{.6em} B$ |
+| 1 | $C\hspace{.6em} B\hspace{.6em} A$ |
 
 This is another example that shows that Borda’s method need not elect the Condorcet winner. The majority ordering is
 
@@ -333,21 +333,21 @@ $$ A >_M B >_M C, $$
 
 while the ranking given by the Borda score is
 
-$$ B >_{\Borda} A >_{\Borda} C. $$
+$$ B >_{\textit{Borda}} A >_{\textit{Borda}} C. $$
 
 However, there is an argument that candidate $B$ is the best choice for this electorate. Saari’s central observation is to note that the 81 voters can be divided into three groups:
 
-<table> <tr> <td> </td><td># Voters</td><td>Ranking</td></tr> <tr><td></td><td>10</td><td>$A\s B\s C$</td></tr> <tr><td>Group 1</td><td>10</td><td>$B\s C\s A$</td></tr> <tr class="rule-below"><td></td><td>10</td><td>$C\s A\s B$</td></tr> <tr><td></td><td>1</td><td>$A\s C\s B$</td></tr> <tr><td>Group 2</td><td>1</td><td>$C\s B\s A$</td></tr> <tr class="rule-below"><td></td><td>1</td><td>$B\s A\s C$</td></tr> <tr><td rowspan="2">Group 3</td><td>20</td><td>$A\s B\s C$</td></tr> <tr class="rule-below"><td>28</td><td>$B\s A\s C$</td></tr> </table>
+<table> <tr> <td> </td><td># Voters</td><td>Ranking</td></tr> <tr><td></td><td>10</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr><td>Group 1</td><td>10</td><td>$B\hspace{.6em} C\hspace{.6em} A$</td></tr> <tr class="rule-below"><td></td><td>10</td><td>$C\hspace{.6em} A\hspace{.6em} B$</td></tr> <tr><td></td><td>1</td><td>$A\hspace{.6em} C\hspace{.6em} B$</td></tr> <tr><td>Group 2</td><td>1</td><td>$C\hspace{.6em} B\hspace{.6em} A$</td></tr> <tr class="rule-below"><td></td><td>1</td><td>$B\hspace{.6em} A\hspace{.6em} C$</td></tr> <tr><td rowspan="2">Group 3</td><td>20</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr class="rule-below"><td>28</td><td>$B\hspace{.6em} A\hspace{.6em} C$</td></tr> </table>
 
 Groups 1 and 2 constitute majority cycles with the voters evenly distributed among the three possible rankings. Such profiles are called **Condorcet components**. These profiles form a perfect symmetry among the rankings. So, within each of these groups, it is natural to assume that the voters’ opinions cancel each other out; therefore, the decision should depend only on the voters in group 3. In group 3, candidate $B$ is the clear winner.
 
-Balinski and Laraki (2010, pgs. 74–83) have an interesting spin on Saari’s argument. Let $V$ be a ranking voting method (i.e., a voting method that requires voters to rank the alternatives). Say that $V$ **cancels properly** if for all profiles $\bR$, if $V$ selects $A$ as a winner in $\bP$, then $V$ selects $A$ as a winner in any profile $\bP+\bC$, where $\bC$ is a Condorcet component and $\bP+\bC$ is the profile that contains all the rankings from $\bP$ and $\bC$. Balinski and Laraki (2010, pg. 77) prove that there is no Condorcet consistent voting method that cancels properly. (See the discussion of the multiple districts paradox in Section 3.3 for a proof of a closely related result.)
+Balinski and Laraki (2010, pgs. 74–83) have an interesting spin on Saari’s argument. Let $V$ be a ranking voting method (i.e., a voting method that requires voters to rank the alternatives). Say that $V$ **cancels properly** if for all profiles $\mathbf{R}$, if $V$ selects $A$ as a winner in $\mathbf{P}$, then $V$ selects $A$ as a winner in any profile $\mathbf{P}+\mathbf{C}$, where $\mathbf{C}$ is a Condorcet component and $\mathbf{P}+\mathbf{C}$ is the profile that contains all the rankings from $\mathbf{P}$ and $\mathbf{C}$. Balinski and Laraki (2010, pg. 77) prove that there is no Condorcet consistent voting method that cancels properly. (See the discussion of the multiple districts paradox in Section 3.3 for a proof of a closely related result.)
 
 ### 3.2 Failures of Monotonicity
 
 A voting method is **monotonic** provided that receiving more support from the voters is always better for a candidate. There are different ways to make this idea precise (see Fishburn, 1982, Sanver and Zwicker, 2012, and Felsenthal and Tideman, 2013)[^felsenthal-2013][^fishburn-1982][^sanver-2012]. For instance, moving up in the rankings should not adversely affect a candidate’s chances to win an election. It is easy to see that Plurality Rule is monotonic in this sense: The more voters that rank a candidate first, the better chance the candidate has to win. Surprisingly, there are voting methods that do not satisfy this natural property. The most well-known example is Plurality with Runoff. Consider the two scenarios below. Note that the only difference between the them is the ranking of the fourth group of voters. This group of two voters ranks $B$ above $A$ above $C$ in scenario 1 and swaps $B$ and $A$ in scenario 2 (so, $A$ is now their top-ranked candidate; $B$ is ranked second; and $C$ is still ranked third).
 
-<table> <tr><td># Voters</td> <td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>6</td> <td>$A\s B\s C$</td> <td>$A\s B\s C$</td> </tr> <tr><td>5</td> <td>$C\s A\s B$</td> <td>$C\s A\s B$</td> </tr> <tr><td>4</td> <td>$B\s C\s A$</td> <td>$B\s C\s A$</td> </tr> <tr><td>2</td> <td>$\bB\s \bA\s C$</td> <td>$\bA\s \bB\s C$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: Candidate $A$ is the Plurality with Runoff winner</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: Candidate $C$ is the Plurality with Runoff winner</td> </tr> </table>
+<table> <tr><td># Voters</td> <td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>6</td> <td>$A\hspace{.6em} B\hspace{.6em} C$</td> <td>$A\hspace{.6em} B\hspace{.6em} C$</td> </tr> <tr><td>5</td> <td>$C\hspace{.6em} A\hspace{.6em} B$</td> <td>$C\hspace{.6em} A\hspace{.6em} B$</td> </tr> <tr><td>4</td> <td>$B\hspace{.6em} C\hspace{.6em} A$</td> <td>$B\hspace{.6em} C\hspace{.6em} A$</td> </tr> <tr><td>2</td> <td>$\mathbf{B}\hspace{.6em} \mathbf{A}\hspace{.6em} C$</td> <td>$\mathbf{A}\hspace{.6em} \mathbf{B}\hspace{.6em} C$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: Candidate $A$ is the Plurality with Runoff winner</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: Candidate $C$ is the Plurality with Runoff winner</td> </tr> </table>
 
 In scenario 1, candidates $A$ and $B$ both have a plurality score of 6 while candidate $C$ has a plurality score of 5. So, $A$ and $B$ move on to the runoff election. Assuming the voters do not change their rankings, the 5 voters that rank $C$ transfer their support to candidate $A$, giving her a total of 11 to win the runoff election. However, in scenario 2, even after moving up in the rankings of the fourth group ($A$ is now ranked first by this group), candidate $A$ does *not* win this election. In fact, by trying to give more support to the winner of the election in scenario 1, rather than solidifying $A$’s win, the last group’s least-preferred candidate ended up winning the election! The problem arises because in scenario 2, candidates $A$ and $B$ are swapped in the last group’s ranking. This means that $A$’s plurality score increases by 2 and $B$’s plurality score decreases by 2. As a consequence, $A$ and $C$ move on to the runoff election rather than $A$ and $B$. Candidate $C$ wins the runoff election with 9 voters that rank $C$ above $A$ compared to 8 voters that rank $A$ above $C$.
 
@@ -359,11 +359,11 @@ In this section, I discuss two related paradoxes that involve changes to the pop
 
 **No-Show Paradox**: One way that a candidate may receive “more support” is to have more voters show up to an election that support them. Voting methods that do not satisfy this version of monotonicity are said to be susceptible to the **no-show paradox** (Fishburn and Brams 1983)[^fishburn-1983]. Suppose that there are 3 candidates and 11 voters with the following rankings:
 
-<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>4</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>1</td><td>$C\s A\s B$</td></tr> <tr><td>3</td><td>$C\s B\s A$</td></tr> <tr class="rule-above"><td colspan="2" class="smaller">Candidate $C$ is the <br />Plurality with Runoff winner</td> </tr> </table>
+<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>4</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr><td>3</td><td>$B\hspace{.6em} C\hspace{.6em} A$</td></tr> <tr><td>1</td><td>$C\hspace{.6em} A\hspace{.6em} B$</td></tr> <tr><td>3</td><td>$C\hspace{.6em} B\hspace{.6em} A$</td></tr> <tr class="rule-above"><td colspan="2" class="smaller">Candidate $C$ is the <br />Plurality with Runoff winner</td> </tr> </table>
 
 In the first round, candidates $A$ and $C$ are both ranked first by 4 voters while $B$ is ranked first by only 3 voters. So, $A$ and $C$ move to the runoff round. In this round, the voters in the second column transfer their votes to candidate $C$, so candidate $C$ is the winner beating $A$ 7-4. Suppose that 2 voters in the first group do not show up to the election:
 
-<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>$\mathbf{2}$</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>1</td><td>$C\s A\s B$</td></tr> <tr><td>3</td><td>$C\s B\s A$</td></tr> <tr class="rule-above"><td colspan="2" class="smaller">Candidate $B$ is the <br />Plurality with Runoff winner</td> </tr> </table>
+<table> <tr> <td># Voters</td><td>Ranking</td></tr> <tr><td>$\mathbf{2}$</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr><td>3</td><td>$B\hspace{.6em} C\hspace{.6em} A$</td></tr> <tr><td>1</td><td>$C\hspace{.6em} A\hspace{.6em} B$</td></tr> <tr><td>3</td><td>$C\hspace{.6em} B\hspace{.6em} A$</td></tr> <tr class="rule-above"><td colspan="2" class="smaller">Candidate $B$ is the <br />Plurality with Runoff winner</td> </tr> </table>
 
 In this election, candidate $A$ has the lowest plurality score in the first round, so candidates $B$ and $C$ move to the runoff round. The first group’s votes are transferred to $B$, so $B$ is the winner beating $C$ 5-4. Since the 2 voters that did not show up to this election rank $B$ above $C$, they prefer the outcome of the second election in which they did not participate!
 
@@ -375,7 +375,7 @@ See Perez 2001, Campbell and Kelly 2002, Jimeno et al. 2009, Duddy 2014, Brandt 
 
 **Multiple Districts Paradox**: Suppose that a population is divided into districts. If a candidate wins each of the districts, one would expect that candidate to win the election over the entire population of voters (assuming that the two districts divide the set of voters into disjoint sets). This is certainly true for Plurality Rule: If a candidate is ranked first by the most voters in each of the districts, then that candidate will also be ranked first by a the most voters over the entire population. Interestingly, this is not true for all voting methods (Fishburn and Brams 1983)[^fishburn-1983]. The example below illustrates the paradox for Coombs Rule.
 
-<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="4">District 1</td><td>3</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>3</td><td>$C\s A\s B$</td></tr> <tr><td>1</td><td>$C\s B\s A$</td></tr> <tr class="rule-above"><td rowspan="2">District 2</td><td>2</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s A\s C$</td></tr> <tr class="rule-above"><td colspan="3" class="smaller">District 1: Candidate $B$ is the Coombs winner</td></tr> <tr><td colspan="3" class="smaller">District 2: Candidate $B$ is the Coombs winner</td> </tr> </table>
+<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="4">District 1</td><td>3</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr><td>3</td><td>$B\hspace{.6em} C\hspace{.6em} A$</td></tr> <tr><td>3</td><td>$C\hspace{.6em} A\hspace{.6em} B$</td></tr> <tr><td>1</td><td>$C\hspace{.6em} B\hspace{.6em} A$</td></tr> <tr class="rule-above"><td rowspan="2">District 2</td><td>2</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr><td>3</td><td>$B\hspace{.6em} A\hspace{.6em} C$</td></tr> <tr class="rule-above"><td colspan="3" class="smaller">District 1: Candidate $B$ is the Coombs winner</td></tr> <tr><td colspan="3" class="smaller">District 2: Candidate $B$ is the Coombs winner</td> </tr> </table>
 
 Candidate $B$ wins both districts:
 
@@ -385,7 +385,7 @@ Candidate $B$ wins both districts:
 
 Combining the two districts gives the following table:
 
-<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="5">Districts 1 + 2&nbsp;</td><td>5</td><td>$A\s B\s C$</td></tr> <tr><td>3</td><td>$B\s C\s A$</td></tr> <tr><td>3</td><td>$C\s A\s B$</td></tr> <tr><td>1</td><td>$C\s B\s A$</td></tr> <tr><td>3</td><td>$B\s A\s C$</td></tr> <tr class="rule-above"><td colspan="3" class="smaller"> Candidate $A$ is the Coombs winner</td> </tr> </table>
+<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="5">Districts 1 + 2&nbsp;</td><td>5</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr><td>3</td><td>$B\hspace{.6em} C\hspace{.6em} A$</td></tr> <tr><td>3</td><td>$C\hspace{.6em} A\hspace{.6em} B$</td></tr> <tr><td>1</td><td>$C\hspace{.6em} B\hspace{.6em} A$</td></tr> <tr><td>3</td><td>$B\hspace{.6em} A\hspace{.6em} C$</td></tr> <tr class="rule-above"><td colspan="3" class="smaller"> Candidate $A$ is the Coombs winner</td> </tr> </table>
 
 There are 15 total voters in the combined districts. None of the candidates are ranked first by 8 or more of the voters. Candidate $C$ receives the most last-place votes, so is eliminated in the first round. In the second round, candidate $A$ is beats candidate $B$ by 1 vote (8 voters rank $A$ above $B$ and 7 voters rank $B$ above $A$), and so is declared the winner. Thus, even though $B$ wins both districts, candidate $A$ wins the election when the districts are combined.
 
@@ -393,7 +393,7 @@ The other voting methods that are susceptible to the multiple-districts paradox 
 
 Suppose that $V$ is a voting method that always selects the Condorcet winner (if one exists) and that $V$ is not susceptible to the multiple-districts paradox. This means that if a candidate $X$ is among the winners according to $V$ in each of two districts, then $X$ must be among the winners according to $V$ in the combined districts. Consider the following two districts.
 
-<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="3">District 1</td><td>2</td><td>$A\s B\s C$</td></tr> <tr><td>2</td><td>$B\s C\s A$</td></tr> <tr><td>2</td><td>$C\s A\s B$</td></tr> <tr class="rule-above"><td rowspan="2">District 2</td><td>1</td><td>$A\s B\s C$</td> </tr> <tr><td>2</td><td>$B\s A\s C$</td> </tr> </table>
+<table> <tr><td></td><td># Voters</td><td>Ranking</td></tr> <tr><td rowspan="3">District 1</td><td>2</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td></tr> <tr><td>2</td><td>$B\hspace{.6em} C\hspace{.6em} A$</td></tr> <tr><td>2</td><td>$C\hspace{.6em} A\hspace{.6em} B$</td></tr> <tr class="rule-above"><td rowspan="2">District 2</td><td>1</td><td>$A\hspace{.6em} B\hspace{.6em} C$</td> </tr> <tr><td>2</td><td>$B\hspace{.6em} A\hspace{.6em} C$</td> </tr> </table>
 
 Note that in district 2 candidate $B$ is the Condorcet winner, so must be the only winner according to $V$. In district 1, there are no Condorcet winners. If candidate $B$ is among the winners according to $V$, then, in order to not be susceptible to the multiple districts paradox, $B$ must be among the winners in the combined districts. In fact, since $B$ is the only winner in district 2, $B$ must be the only winner in the combined districts. However, in the combined districts, candidate $A$ is the Condorcet winner, so must be the (unique) winner according to $V$. This is a contradiction, so $B$ cannot be among the winners according to $V$ in district 1. A similar argument shows that neither $A$ nor $C$ can be among the winners according to $V$ in district 1 by swapping $A$ and $B$ in the first case and $B$ with $C$ in the second case in the rankings of the voters in district 2. Since $V$ must assign at least one winner to every profile, this is a contradiction; and so, $V$ is susceptible to the multiple districts paradox.
 
@@ -446,17 +446,17 @@ There are two general types of manipulation that can be studied in the context o
 
 | # Voters | Ranking |
 | -------- | ------- |
-| 1 | $B\s D\s C\s A$ |
-| 1 | $A\s B\s D\s C$ |
-| 1 | $C\s A\s B\s D$ |
+| 1 | $B\hspace{.6em} D\hspace{.6em} C\hspace{.6em} A$ |
+| 1 | $A\hspace{.6em} B\hspace{.6em} D\hspace{.6em} C$ |
+| 1 | $C\hspace{.6em} A\hspace{.6em} B\hspace{.6em} D$ |
 
 Note that everyone prefers candidate $B$ over candidate $D$. Nonetheless, a moderator can ask the right questions so that candidate $D$ ends up being elected. The moderator proceeds as follows: First, ask the voters if they prefer candidate $A$ or candidate $B$. Since the voters prefer $A$ to $B$ by a margin of 2 to 1, the moderator declares that candidate $B$ is no longer in the running. The moderator then asks voters to choose between candidate $A$ and candidate $C$. Candidate $C$ wins this election 2–1, so candidate $A$ is removed. Finally, in the last round the chairman asks voters to choose between candidates $C$ and $D$. Candidate $D$ wins this election 2–1 and is declared the winner.
 
 A second type of manipulation focuses on how the voters themselves can manipulate the outcome of an election by *misrepresenting* their preferences. Consider the following two election scenarios with 7 voters and 3 candidates:
 
-<table> <tr><td># Voters</td><td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>1</td><td>$C\s D\s B\s A$</td> <td>$C\s D\s B\s A$</td></tr> <tr><td>1</td><td>$B\s A\s C\s D$</td> <td>$B\s A\s C\s D$</td> </tr> <tr><td>1</td><td>$A\s \bC\s \bB\s \bD$</td> <td>$A\s \bB\s \bD\s \bC$</td> </tr> <tr><td>1</td><td>$A\s C\s D\s B$</td> <td>$A\s C\s D\s B$</td> </tr> <tr><td>1</td><td>$D\s C\s A\s B$</td> <td>$D\s C\s A\s B$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: Candidate $C$ is the Borda winner <br /> ($\BS(A)=9, \BS(B)=5, \BS(C)=10$, and $\BS(D)=6$)</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: Candidate $A$ is the Borda winner<br /> ($\BS(A)=9, \BS(B)=6, \BS(C)=8$, and $\BS(D)=7$)</td> </tr> </table>
+<table> <tr><td># Voters</td><td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>1</td><td>$C\hspace{.6em} D\hspace{.6em} B\hspace{.6em} A$</td> <td>$C\hspace{.6em} D\hspace{.6em} B\hspace{.6em} A$</td></tr> <tr><td>1</td><td>$B\hspace{.6em} A\hspace{.6em} C\hspace{.6em} D$</td> <td>$B\hspace{.6em} A\hspace{.6em} C\hspace{.6em} D$</td> </tr> <tr><td>1</td><td>$A\hspace{.6em} \mathbf{C}\hspace{.6em} \mathbf{B}\hspace{.6em} \mathbf{D}$</td> <td>$A\hspace{.6em} \mathbf{B}\hspace{.6em} \mathbf{D}\hspace{.6em} \mathbf{C}$</td> </tr> <tr><td>1</td><td>$A\hspace{.6em} C\hspace{.6em} D\hspace{.6em} B$</td> <td>$A\hspace{.6em} C\hspace{.6em} D\hspace{.6em} B$</td> </tr> <tr><td>1</td><td>$D\hspace{.6em} C\hspace{.6em} A\hspace{.6em} B$</td> <td>$D\hspace{.6em} C\hspace{.6em} A\hspace{.6em} B$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: Candidate $C$ is the Borda winner <br /> ($\textit{BS}(A)=9, \textit{BS}(B)=5, \textit{BS}(C)=10$, and $\textit{BS}(D)=6$)</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: Candidate $A$ is the Borda winner<br /> ($\textit{BS}(A)=9, \textit{BS}(B)=6, \textit{BS}(C)=8$, and $\textit{BS}(D)=7$)</td> </tr> </table>
 
-The only difference between the two election scenarios is that the third voter changed the ranking of the bottom three candidates. In election scenario 1, the third voter has candidate $A$ ranked first, then $C$ ranked second, $B$ ranked third and $D$ ranked last. In election scenario 2, this voter still has $A$ ranked first, but ranks $B$ second, $D$ third and $C$ last. In election scenario 1, candidate $C$ is the Borda Count winner (the Borda scores are $\BS(A)=9, \BS(B)=5, \BS(C)=10$, and $\BS(D)=6$). In the election scenario 2, candidate $A$ is the Borda Count winner (the Borda scores are $\BS(A)=9, \BS(B)=6, \BS(C)=8$, and $\BS(D)=7$). According to her ranking in election scenario 1, this voter prefers the outcome in election scenario 2 (candidate $A$, the Borda winner in election scenario 2, is ranked above candidate $C$, the Borda winner in election scenario 1). So, if we assume that election scenario 1 represents the “true” preferences of the electorate, it is in the interest of the third voter to misrepresent her preferences as in election scenario 2. This is an instance of a general result known as the **Gibbard-Satterthwaite Theorem** (Gibbard 1973; Satterthwaite 1975)[^gibbard-1973][^satterthwaite-1975]: Under natural assumptions, there is no voting method that *guarantees* that voters will choose their ballots sincerely (for a precise statement of this theorem see Theorem 3.1.2 from Taylor 2005 or Section 3.3 of List 2013)[^list-2013][^list-2013-2][^taylor-2005].
+The only difference between the two election scenarios is that the third voter changed the ranking of the bottom three candidates. In election scenario 1, the third voter has candidate $A$ ranked first, then $C$ ranked second, $B$ ranked third and $D$ ranked last. In election scenario 2, this voter still has $A$ ranked first, but ranks $B$ second, $D$ third and $C$ last. In election scenario 1, candidate $C$ is the Borda Count winner (the Borda scores are $\textit{BS}(A)=9, \textit{BS}(B)=5, \textit{BS}(C)=10$, and $\textit{BS}(D)=6$). In the election scenario 2, candidate $A$ is the Borda Count winner (the Borda scores are $\textit{BS}(A)=9, \textit{BS}(B)=6, \textit{BS}(C)=8$, and $\textit{BS}(D)=7$). According to her ranking in election scenario 1, this voter prefers the outcome in election scenario 2 (candidate $A$, the Borda winner in election scenario 2, is ranked above candidate $C$, the Borda winner in election scenario 1). So, if we assume that election scenario 1 represents the “true” preferences of the electorate, it is in the interest of the third voter to misrepresent her preferences as in election scenario 2. This is an instance of a general result known as the **Gibbard-Satterthwaite Theorem** (Gibbard 1973; Satterthwaite 1975)[^gibbard-1973][^satterthwaite-1975]: Under natural assumptions, there is no voting method that *guarantees* that voters will choose their ballots sincerely (for a precise statement of this theorem see Theorem 3.1.2 from Taylor 2005 or Section 3.3 of List 2013)[^list-2013][^list-2013-2][^taylor-2005].
 
 ### 4.2 Characterization Results
 
@@ -478,25 +478,25 @@ These are natural properties to impose on any voting method. A surprising conseq
 
 | # Voters | Ranking |
 | -------- | ------- |
-| $n$ | $A\s B\s C$ |
-| $n$ | $B\s C\s A$ |
-| $n$ | $C\s A\s B$ |
+| $n$ | $A\hspace{.6em} B\hspace{.6em} C$ |
+| $n$ | $B\hspace{.6em} C\hspace{.6em} A$ |
+| $n$ | $C\hspace{.6em} A\hspace{.6em} B$ |
 
 By Universal Domain and resoluteness, $V$ must select exactly one of $A$, $B$, or $C$ as the winner. Assume that $V$ select $A$ as the winner (the argument when $V$ selects the other candidates is similar). Now, consider the profile in which every voter swaps candidate $A$ and $B$ in their rankings:
 
 | # Voters | Ranking |
 | -------- | ------- |
-| $n$ | $B\s A\s C$ |
-| $n$ | $A\s C\s B$ |
-| $n$ | $C\s B\s A$ |
+| $n$ | $B\hspace{.6em} A\hspace{.6em} C$ |
+| $n$ | $A\hspace{.6em} C\hspace{.6em} B$ |
+| $n$ | $C\hspace{.6em} B\hspace{.6em} A$ |
 
 By Neutrality and Universal Domain, $V$ must elect candidate $B$ in this election scenario. Now, consider the profile in which every voter in the above election scenario swaps candidates $B$ and $C$:
 
 | # Voters | Ranking |
 | -------- | ------- |
-| $n$ | $C\s A\s B$ |
-| $n$ | $A\s B\s C$ |
-| $n$ | $B\s C\s A$ |
+| $n$ | $C\hspace{.6em} A\hspace{.6em} B$ |
+| $n$ | $A\hspace{.6em} B\hspace{.6em} C$ |
+| $n$ | $B\hspace{.6em} C\hspace{.6em} A$ |
 
 By Neutrality and Universal Domain, $V$ must elect candidate $C$ in this election scenario. Notice that this last election scenario can be generated by permuting the voters in the first election scenario (to generate the last election scenario from the first election scenario, move the first group of voters to the 2nd position, the 2nd group of voters to the 3rd position and the 3rd group of voters to the first position). But this contradicts Anonymity since this requires $V$ to elect the same candidate in the first and third election scenario. To extend this result to more than 3 candidates, consider a profile in which candidates $A$, $B$, and $C$ are all ranked above any other candidate and the restriction to these three candidates forms a Condorcet component. If $V$ satisfies Unanimity, then no candidate except $A$, $B$ or $C$ can be elected. Then, the above argument shows that $V$ cannot satisfy Resoluteness, Universal Domain, Neutrality, and Anonymity. That is, there are no Resolute voting methods that satisfy Universal Domain, Anonymity, Neutrality, and Unanimity for 3 or more candidates (note that I have assumed that the number of voters is a multiple of 3, see Moulin 1983 for the full proof)[^moulin-1983].
 
@@ -518,7 +518,7 @@ Note that focusing on voting methods that limit the information required from th
 
 This means that if the voters’ rankings of two candidates $A$ and $B$ are the same in two different election scenarios, then the social rankings of $A$ and $B$ must be the same. This is a very strong property that has been extensively criticized (see Gaertner, 2006, for pointers to the relevant literature, and Cato, 2014, for a discussion of generalizations of this property)[^cato-2014][^gaertner-2006]. It is beyond the scope of this article to go into detail about the proof and the ramifications of Arrow’s theorem (see Morreau, 2014, for this discussion)[^morreau-2014], but I note that many of the voting methods we have discussed do not satisfy the above property. A striking example of a voting method that does not satisfy Independence of Irrelevant Alternatives is Borda Count. Consider the following two election scenarios:
 
-<table> <tr><td># Voters</td> <td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>3</td><td>$A\s B\s C\s \bX$</td> <td>$A\s B\s C\s \bX$</td> </tr> <tr><td>2</td><td>$B\s C\s A\s \bX$</td> <td>$B\s C\s \bX\s A$</td> </tr> <tr><td>2</td><td>$C\s A\s B\s \bX$</td> <td>$C\s \bX\s A\s B$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: The Borda ranking is $A &gt;_{\Borda} B &gt;_{\Borda} C &gt;_{\Borda} X$ <br /> ($\BS(A)=15$, $\BS(B)=14$, $\BS(C)=13$, and $\BS(X)=0$)</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: The Borda ranking is $C &gt;_{\Borda} B &gt;_{\Borda} A &gt;_{\Borda} X$ <br /> ($\BS(A)=11$, $\BS(B)=12$, $\BS(C)=13$, and $\BS(X)=6$)</td> </tr> </table>
+<table> <tr><td># Voters</td> <td><span class="smaller"><em>Scenario 1</em></span><br />Ranking</td> <td><span class="smaller"><em>Scenario 2</em></span><br />Ranking</td></tr> <tr><td>3</td><td>$A\hspace{.6em} B\hspace{.6em} C\hspace{.6em} \mathbf{X}$</td> <td>$A\hspace{.6em} B\hspace{.6em} C\hspace{.6em} \mathbf{X}$</td> </tr> <tr><td>2</td><td>$B\hspace{.6em} C\hspace{.6em} A\hspace{.6em} \mathbf{X}$</td> <td>$B\hspace{.6em} C\hspace{.6em} \mathbf{X}\hspace{.6em} A$</td> </tr> <tr><td>2</td><td>$C\hspace{.6em} A\hspace{.6em} B\hspace{.6em} \mathbf{X}$</td> <td>$C\hspace{.6em} \mathbf{X}\hspace{.6em} A\hspace{.6em} B$</td> </tr> <tr class="rule-above"><td colspan="3" class="smaller"><em>Scenario 1</em>: The Borda ranking is $A &gt;_{\textit{Borda}} B &gt;_{\textit{Borda}} C &gt;_{\textit{Borda}} X$ <br /> ($\textit{BS}(A)=15$, $\textit{BS}(B)=14$, $\textit{BS}(C)=13$, and $\textit{BS}(X)=0$)</td></tr> <tr><td colspan="3" class="smaller"><em>Scenario 2</em>: The Borda ranking is $C &gt;_{\textit{Borda}} B &gt;_{\textit{Borda}} A &gt;_{\textit{Borda}} X$ <br /> ($\textit{BS}(A)=11$, $\textit{BS}(B)=12$, $\textit{BS}(C)=13$, and $\textit{BS}(X)=6$)</td> </tr> </table>
 
 Notice that the relative rankings of candidates $A$, $B$ and $C$ are the same in both election scenarios. In the election scenario 2, the ranking of candidate $X$, that is uniformly ranked in last place in election scenario 1, is changed. The ranking according to the Borda score of the candidates in election scenario 1 puts $A$ first with 15 points, $B$ second with 14 points, $C$ third with 13 points, and $X$ last with 0 points. In election scenario 2, the ranking of $A$, $B$ and $C$ is reversed: Candidate $C$ is first with 13 voters; candidate $B$ is second with 12 points; candidate $A$ is third with 11 points; and candidate $X$ is last with 6 points. So, even though the relative rankings of candidates $A$, $B$ and $C$ do not differ in the two election scenarios, the position of candidate $X$ in the voters’ rankings reverses the Borda rankings of these candidates.
 

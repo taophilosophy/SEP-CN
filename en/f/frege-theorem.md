@@ -43,7 +43,7 @@ So, for example, $Pa$, $Rxy$, etc., are atomic formulas and these assert, respec
 
 The language we defined above is *second-order* because the last clause in the definition of the formulas sanctions both quantified formulas of the form $\forall x\phi$ and of the form $\forall F\phi$. In what follows, we employ the standard definitions of the following formulas:
 
-$$\begin{align*} & \phi \amp \psi \eqdef \neg(\phi \to \neg\psi) \\ & \phi \lor \psi \eqdef \neg\phi \to \psi \\ & \phi\equiv\psi \eqdef (\phi\to\psi) \amp (\psi\to\phi) \\ & \exists\alpha\phi \eqdef \neg\forall\alpha\neg\phi \end{align*}$$
+$$\begin{align*} & \phi \mathbin{\&} \psi \: =_{\mathit{df}} \, \neg(\phi \to \neg\psi) \\ & \phi \lor \psi \: =_{\mathit{df}} \, \neg\phi \to \psi \\ & \phi\equiv\psi \: =_{\mathit{df}} \, (\phi\to\psi) \mathbin{\&} (\psi\to\phi) \\ & \exists\alpha\phi \: =_{\mathit{df}} \, \neg\forall\alpha\neg\phi \end{align*}$$
 
 The first of the above defines the conjunction *φ* *and* *ψ*; the second defines the disjunction *φ* *or* *ψ*; the third defines the biconditional *φ* *if and only if* *ψ* (which we often abbreviate as *iff*); and the last defines the existentially quantified formula *there is an* *α* *such that* *φ*. It should be noted here that instead of using a linear string of symbols to express molecular and quantified formulas, Frege developed a two-dimensional notation for such formulas. Since we won’t be using Frege’s notation for complex formulas in what follows, we need not spend time describing it here.[^note-1]
 
@@ -59,7 +59,7 @@ Finally, it is important to mention that one can add the following clause to the
 
 * If $v_{1}$ and $v_{2}$ are any object terms, $v_{1} = v_{2}$ is a formula.
 
-Thus, formulas such as ‘$x = y$’ are part of the second-order predicate calculus with identity. Frege, too, had primitive identity statements; for him, identity is a binary function that maps a pair of objects to The True whenever those objects are the same object. So whereas we shall suppose that statements like ‘$2^{2} = 4$’ are simply true assertions and statements like ‘$2^{2} = 3$’ are simply false ones, Frege took ‘$2^{2} = 4$’ to be a name of The True and took ‘$2^{2} = 3$’ to be a name of The False. The statement form ‘$f(x) = y$’ plays an important role in Frege’s axioms and definitions, but we shall not need to assert claims of this form in order to derive Frege’s Theorem. Instead, we shall assume (a) that identity is simply a 2-place relation and (b) that a unary function $f$ is really a relation $R$ that has the following property: $Rxy \amp Rxz \to y = z$ (i.e., that functions are relations that always relate their first argument to at most one second argument). We may call such relations *functional relations*. In other words, when Frege asserts $ f(x) = y$, we may represent this as asserting that $f$ is a functional relation $R$ such that $Rxy$. This generalizes to $ n$-place relations for $n\geq2$. For example, where $+$ is the binary addition function of arithmetic, we may represent the arithmetic statement $2+3 = 5$ in our language as a claim of the form $+(2,3,5)$, where $+$ is taken to be a 3-place functional relation that obeys the condition: $+(x,y,z) \amp +(x,y,w) \to z = w$.
+Thus, formulas such as ‘$x = y$’ are part of the second-order predicate calculus with identity. Frege, too, had primitive identity statements; for him, identity is a binary function that maps a pair of objects to The True whenever those objects are the same object. So whereas we shall suppose that statements like ‘$2^{2} = 4$’ are simply true assertions and statements like ‘$2^{2} = 3$’ are simply false ones, Frege took ‘$2^{2} = 4$’ to be a name of The True and took ‘$2^{2} = 3$’ to be a name of The False. The statement form ‘$f(x) = y$’ plays an important role in Frege’s axioms and definitions, but we shall not need to assert claims of this form in order to derive Frege’s Theorem. Instead, we shall assume (a) that identity is simply a 2-place relation and (b) that a unary function $f$ is really a relation $R$ that has the following property: $Rxy \mathbin{\&} Rxz \to y = z$ (i.e., that functions are relations that always relate their first argument to at most one second argument). We may call such relations *functional relations*. In other words, when Frege asserts $ f(x) = y$, we may represent this as asserting that $f$ is a functional relation $R$ such that $Rxy$. This generalizes to $ n$-place relations for $n\geq2$. For example, where $+$ is the binary addition function of arithmetic, we may represent the arithmetic statement $2+3 = 5$ in our language as a claim of the form $+(2,3,5)$, where $+$ is taken to be a 3-place functional relation that obeys the condition: $+(x,y,z) \mathbin{\&} +(x,y,w) \to z = w$.
 
 ### 1.2 The Logic
 
@@ -68,7 +68,7 @@ The basic axioms and rules of inference governing statements in our second-order
 * The axioms for propositional logic. E.g., $\phi \to (\psi \to \phi)$ $(\phi \to (\psi \to \chi)) \to ((\phi \to \psi) \to (\phi \to \chi))$ $(\neg\phi \to \neg\psi) \to ((\neg\phi \to \psi) \to \phi)$
 * Universal Instantiation: $\forall\alpha\phi \to \phi^{\tau}_{\alpha}$, where both $\phi^{\tau}_{\alpha}$ is the result of uniformly substituting *τ* for the free occurrences of *α* in *φ*, and *τ* is substitutable for *α* (i.e., no variable free in *τ* becomes bound by any quantifier in $\phi^{\tau}_{\alpha}$). E.g., where ‘a’ is an object term and ‘P’ is a 1-place relation term, $\forall xPx \to Pa$ $\forall FFa \to Pa$ (The corresponding principle, Existential Introduction, for the existential quantifier, i.e., $\phi^{\tau}_{\alpha}\to \exists \alpha \phi$, is derivable.)
 * Quantifier Distribution: $\forall\alpha(\phi \to \psi) \to (\phi \to \forall\alpha\psi),$ where *α* is any variable that isn’t free in *φ*
-* Laws of Identity: $x\eqclose x$ $x\eqclose y \to (\phi \to \phi'),$ where $\phi'$ is the result of substituting one or more occurrences of $y$ for $x$ in *φ*.
+* Laws of Identity: $x\,{=}\, x$ $x\,{=}\, y \to (\phi \to \phi'),$ where $\phi'$ is the result of substituting one or more occurrences of $y$ for $x$ in *φ*.
 * Modus Ponens (MP): from *φ* and $\phi\to\psi$, we may infer *ψ*.
 * Rule of Generalization (GEN): from *φ*, we may infer $\forall\alpha\phi$.
 
@@ -98,21 +98,21 @@ Similarly the following is a Comprehension Principle for 2-place Relations:
 
 Although Frege didn’t explicitly formulate these comprehension principles, they are derivable in his system and constitute very important generalizations within his system that reveal its underlying theory of concepts and relations. We can see these principles at work by formulating the following instance of comprehension, where ‘$Ox$’ asserts that $x$ is *odd*:
 
-$\exists G\forall x(Gx \equiv (Ox \amp x \gt 5))$
+$\exists G\forall x(Gx \equiv (Ox \mathbin{\&} x \gt 5))$
 
 This asserts: there exists a concept $G$ such that for every object $x$, $x$ falls under $G$ if and only if $x$ is odd and greater than 5. If our second-order language were extended to include the primitive predicates ‘$O$’ and ‘$\gt$’ and the primitive object term ‘5’, then the above instance of the Comprehension Principle for Concepts would be an axiom (and hence, theorem) of second-order logic.
 
 Similarly, the following is an instance of the Comprehension Principle for Relations:
 
-$\exists R\forall x\forall y(Rxy \equiv (Ox \amp x \gt y))$
+$\exists R\forall x\forall y(Rxy \equiv (Ox \mathbin{\&} x \gt y))$
 
-This asserts the existence of a relation that objects $x$ and $ y$ bear to one another just in case the complex condition $Ox \amp x \gt y$ holds.
+This asserts the existence of a relation that objects $x$ and $ y$ bear to one another just in case the complex condition $Ox \mathbin{\&} x \gt y$ holds.
 
-Logicians nowadays typically distinguish the open formula *φ* in which the variable $x$ is free from the corresponding name of a concept. For example, they use the notation $[\lambda x \, Ox \amp x \gt 5]$ as the name of the complex concept *being an $x$ such that $x$ is odd and $x$ is greater than* 5 (or, more naturally, ‘being odd and greater than 5’). The term-forming operator $\lambda x$ (which we read as ‘being an $x$ such that’) combines with a formula *φ* in which $x$ is free to produce $[\lambda x\,\phi]$. The *λ*-expression is a name of the concept expressed by the formula *φ*. In what follows, the scope of the variable-binding operator $\lambda x$ in $[\lambda x\,\phi]$ applies to the entire formula *φ*, no matter how complex, so that instead of writing, for example, $[\lambda x\,(Ox \amp x \gt 5)]$, we shall simply write: $[\lambda x\, Ox \amp x \gt 5]$.
+Logicians nowadays typically distinguish the open formula *φ* in which the variable $x$ is free from the corresponding name of a concept. For example, they use the notation $[\lambda x \, Ox \mathbin{\&} x \gt 5]$ as the name of the complex concept *being an $x$ such that $x$ is odd and $x$ is greater than* 5 (or, more naturally, ‘being odd and greater than 5’). The term-forming operator $\lambda x$ (which we read as ‘being an $x$ such that’) combines with a formula *φ* in which $x$ is free to produce $[\lambda x\,\phi]$. The *λ*-expression is a name of the concept expressed by the formula *φ*. In what follows, the scope of the variable-binding operator $\lambda x$ in $[\lambda x\,\phi]$ applies to the entire formula *φ*, no matter how complex, so that instead of writing, for example, $[\lambda x\,(Ox \mathbin{\&} x \gt 5)]$, we shall simply write: $[\lambda x\, Ox \mathbin{\&} x \gt 5]$.
 
 This notation can be extended for relations. The expression:
 
-$[\lambda xy \, Ox \amp x \gt y]$
+$[\lambda xy \, Ox \mathbin{\&} x \gt y]$
 
 names the 2-place relation *being an* $x$ *and* $y$ *such that* $x$ *is odd and* $x$ *is greater than* $y$.
 
@@ -124,17 +124,17 @@ For the purposes of understanding Frege’s Theorem, we only need to introduce o
 
 This asserts: for any object $y$, $y$ falls under the concept $[\lambda x \, \phi]$ if and only if $y$ is such that $\phi^y_x$. So, using our example, the following is an instance of *λ*-conversion:
 
-$\forall y([\lambda x \, Ox \amp x \gt 5]y \equiv Oy \amp y \gt 5)$
+$\forall y([\lambda x \, Ox \mathbin{\&} x \gt 5]y \equiv Oy \mathbin{\&} y \gt 5)$
 
 This asserts: for any object $y$, $y$ falls under the concept *being odd and greater than* 5 if and only if $y$ is odd and greater than 5. Note that when the quantified variable $y$ is instantiated to some object term, the resulting instance of *λ*-Conversion is a biconditional. Thus, among the many consequences of this axiom we find: 6 falls under the concept *being odd and greater than* 5 if and only if 6 is odd and greater than 5 (in this case, the biconditional remains true because both sides are false).
 
 Some logicians call the rule of inference derived from the right-to-left direction of such biconditionals ‘*λ*-Abstraction’. For example, the inference from the premise:
 
-$O6 \amp 6 \gt 5$
+$O6 \mathbin{\&} 6 \gt 5$
 
 to the conclusion:
 
-$[\lambda x \, Ox \amp x \gt 5]6$
+$[\lambda x \, Ox \mathbin{\&} x \gt 5]6$
 
 is justified by *λ*-Abstraction. (Here we have a case of a valid inference in which the premise and the conclusion are both false.)
 
@@ -144,9 +144,9 @@ $\forall z\forall w([\lambda xy\, \phi]zw \equiv \phi^{z,w}_{x,y})$
 
 (In this formula $\phi^{z,w}_{x,y}$ is the result of simultaneously substituting $z$ for $x$ and $w$ for $y$ in *φ*.)
 
-The reader should construct an instance of this principle using our example $[\lambda xy \, Ox \amp x \gt y].$
+The reader should construct an instance of this principle using our example $[\lambda xy \, Ox \mathbin{\&} x \gt y].$
 
-It should be noted at this point that instead of using comprehension principles, Frege had a distinguished rule in his system that is equivalent to such principles, namely, his Rule of Substitution. Though Frege’s Rule of Substitution appears to allow the substitution of formulas *φ* for free concept variables $F$ in theorems of logic, we can understand this rule in terms of the second-order logic we’ve defined as follows: in any theorem of logic with a free variable $F^{n}$, one may both substitute any $n$-place *λ*-expression $[\lambda x_{1}\ldots x_{n}\, \phi]$ for $F^{n}$ and then perform *λ*-conversion. For example, in the second-order system we now have, one can infer $\forall x(Ox \amp x \gt 5 \equiv Ox \amp x \gt 5)$ from $\forall y(Fy \equiv Fy)$ by first substituting $[\lambda x \, Ox \amp x \gt 5]$ for $F$ and then using *λ*-Conversion on all the resulting subformulas containing the *λ*-expression that flank the $\equiv$ sign. Frege’s Rule of Substitution allows one to do all this in one step. Readers interested in learning a bit more about the connection between the Rule of Substitution and Comprehension Principles described above can consult the following supplementary document:
+It should be noted at this point that instead of using comprehension principles, Frege had a distinguished rule in his system that is equivalent to such principles, namely, his Rule of Substitution. Though Frege’s Rule of Substitution appears to allow the substitution of formulas *φ* for free concept variables $F$ in theorems of logic, we can understand this rule in terms of the second-order logic we’ve defined as follows: in any theorem of logic with a free variable $F^{n}$, one may both substitute any $n$-place *λ*-expression $[\lambda x_{1}\ldots x_{n}\, \phi]$ for $F^{n}$ and then perform *λ*-conversion. For example, in the second-order system we now have, one can infer $\forall x(Ox \mathbin{\&} x \gt 5 \equiv Ox \mathbin{\&} x \gt 5)$ from $\forall y(Fy \equiv Fy)$ by first substituting $[\lambda x \, Ox \mathbin{\&} x \gt 5]$ for $F$ and then using *λ*-Conversion on all the resulting subformulas containing the *λ*-expression that flank the $\equiv$ sign. Frege’s Rule of Substitution allows one to do all this in one step. Readers interested in learning a bit more about the connection between the Rule of Substitution and Comprehension Principles described above can consult the following supplementary document:
 
 [Frege’s Rule of Substitution](frege-theorem.rule-substitution.md)
 
@@ -198,7 +198,7 @@ ${\stackrel{,}{\epsilon}}(\epsilon^{2} - \epsilon) = {\stackrel{,}{\alpha}} (\al
 
 This equivalence will become embodied in Basic Law V. Indeed, Frege’s formulation of Basic Law V in **Gg I**, §20 can now be represented in our language (temporarily extended with function terms and functional application) as follows:
 
-**Basic Law V**: $\stackrel{,}{\epsilon}\! f(\epsilon) \eqclose \stackrel{,}{\alpha}\! g(\alpha) \equivwide \forall x[f(x) \eqclose g(x)]$
+**Basic Law V**: $\stackrel{,}{\epsilon}\! f(\epsilon) \,{=}\, \stackrel{,}{\alpha}\! g(\alpha) \,\equiv\, \forall x[f(x) \,{=}\, g(x)]$
 
 This principle asserts: the course-of-values of the function $f$ is identical to the course-of-values of the function $g$ if and only if $f$ and g map every object to the same value. [Actually, Frege uses an identity sign instead of the biconditional sign as the main connective of the principle. The reason he could do this is that, in his system, when two sentences are materially equivalent, they *name* the same truth value.] We shall soon see why this principle is inconsistent.
 
@@ -230,15 +230,15 @@ $$\begin{align*} &\{x\mid x + 4 = 5\} \\ &\{x\mid x + 2^{2} = 5\} \end{align*}$$
 
 Frege took advantage of his second-order language to *define* what it is for an object to be a member of an extension or set. Although Frege used the notation $x \cap y$ to designate the membership relation, we shall follow the more usual practice of using $x\in y$. Thus, the following captures the main features of Frege’s definition of membership in **Gg I**, §34:[^note-2]
 
-$x\in y \eqdef \exists G (y\eqclose \epsilon G \amp Gx)$
+$x\in y \: =_{\mathit{df}} \, \exists G (y\,{=}\, \epsilon G \mathbin{\&} Gx)$
 
 In other words, $x$ is an element of $y$ just in case $x$ falls under a concept of which $y$ is the extension. For example, given this definition, one can prove that John is a member of the extension of the concept *being happy* (formally: $j \in \epsilon H)$ from the premise that John falls under the concept *being happy* (‘$Hj$’). Here is a simple proof:
 
 | 1. $~ Hj$ | Premise |
 | --------- | ------- |
 | 2. $~ \epsilon H = \epsilon H$ | Instance of axiom $x=x$ |
-| 3. $~ \epsilon H\eqclose \epsilon H \amp Hj$ | from 1,2, by &-Introduction |
-| 4. $\exists G (\epsilon H\eqclose \epsilon G \amp Gj)$ | from 3, by Existential Introduction |
+| 3. $~ \epsilon H\,{=}\, \epsilon H \mathbin{\&} Hj$ | from 1,2, by &-Introduction |
+| 4. $\exists G (\epsilon H\,{=}\, \epsilon G \mathbin{\&} Gj)$ | from 3, by Existential Introduction |
 | 5. $~ j \in \epsilon H$ | from 4, by definition of $\in$ |
 
 Some readers may wish to examine a somewhat more complex example, in which the above definition of membership is used to prove that 1 $\in \epsilon[\lambda x \, x+2^2 = 5]$ given the premise that $ 1+2^{2} = 5$. ([A More Complex Example](frege-theorem.example.md))
@@ -261,11 +261,11 @@ But now the Existence of Extensions principle follows by universal generalizatio
 
 We can now represent the special case of Frege’s Basic Law V that applies to concepts, using our *ε* notation:
 
-**Basic Law V** (Special Case): $\epsilon F\eqclose \epsilon G \equivwide \forall x(Fx \equiv Gx)$
+**Basic Law V** (Special Case): $\epsilon F\,{=}\, \epsilon G \,\equiv\, \forall x(Fx \equiv Gx)$
 
 In this special case, Basic Law V asserts: the extension of the concept $F$ is identical to the extension of the concept $G$ if and only if all and only the objects that fall under $F$ fall under $G$ (i.e., if and only if the concepts $F$ and $G$ are materially equivalent). In more modern guise, Frege’s Basic Law V asserts that the set of $F$s is identical to the set of $G$s if and only if $F$ and $G$ are materially equivalent:
 
-$\{x\mid Fx\}\eqclose \{y\mid Gy\} \equivwide \forall z(Fz \equiv Gz)$
+$\{x\mid Fx\}\,{=}\, \{y\mid Gy\} \,\equiv\, \forall z(Fz \equiv Gz)$
 
 The example discussed above can now be seen as an instance of Basic Law V:
 
@@ -281,11 +281,11 @@ There are two important corollaries to Law V that play a role in what follows: t
 
 Basic Law V also correctly implies the Principle of Extensionality. This principle asserts that if two extensions have the same members, they are identical. Let us define ‘$x$ *is an extension*’ as follows:
 
-$\mathit{Extension}(x) \eqdef \exists F (x = \epsilon F)$
+$\mathit{Extension}(x) \: =_{\mathit{df}} \, \exists F (x = \epsilon F)$
 
 Then we may formally represent and derive the principle of extensionality as follows:
 
-**Principle of Extensionality**: $\mathit{Extension}(x) \amp \mathit{Extension}(y) \to [\forall z(z \in x\equiv z\in y) \to x\eqclose y]$
+**Principle of Extensionality**: $\mathit{Extension}(x) \mathbin{\&} \mathit{Extension}(y) \to [\forall z(z \in x\equiv z\in y) \to x\,{=}\, y]$
 
 ([Derivation of the Principle of Extensionality](frege-theorem.proof3.md))
 
@@ -297,13 +297,13 @@ In the next subsections, we describe the two ways of deriving a contradiction fr
 
 In the Appendix to **Gg II**, Frege shows that a contradiction can be derived from Basic Law V once we formulate the concept *being an x that is the extension of some concept which x doesn’t fall under*. We may use the following *λ*-expression to represent this concept:
 
-$[\lambda x \, \exists F (x\eqclose \epsilon F \amp \neg Fx)]$
+$[\lambda x \, \exists F (x\,{=}\, \epsilon F \mathbin{\&} \neg Fx)]$
 
 We know that there exists such a concept, since the open formula in the scope of $\lambda x$ can be used in the Comprehension Principle for Concepts. Now by the Existence of Extensions principle, the following concept exists and is correlated with it:
 
-$\epsilon[\lambda x \, \exists F(x\eqclose \epsilon F \amp \neg Fx)]$
+$\epsilon[\lambda x \, \exists F(x\,{=}\, \epsilon F \mathbin{\&} \neg Fx)]$
 
-It can now be proved that this extension falls under the concept $[\lambda x \, \exists F(x\eqclose \epsilon F \amp \neg Fx)]$ if and only if it does not.
+It can now be proved that this extension falls under the concept $[\lambda x \, \exists F(x\,{=}\, \epsilon F \mathbin{\&} \neg Fx)]$ if and only if it does not.
 
 ([First Derivation of the Contradiction](frege-theorem.proof1.md).)
 
@@ -321,27 +321,27 @@ Now at this point, we may universally generalize on the variable $F$ to get the 
 
 **Naive Comprehension Axiom for Extensions**: $\forall F\exists y\forall x(x\in y \equiv Fx)$
 
-The Naive Comprehension Axiom gives rise to Russell’s Paradox once we instantiate the quantified variable $F$ to the concept $[\lambda z \, z\notinclose z]$, where $z \notinclose z$ simply abbreviates $\neg(z\in z)$, to yield the following claim labeled (A):
+The Naive Comprehension Axiom gives rise to Russell’s Paradox once we instantiate the quantified variable $F$ to the concept $[\lambda z \, z\,{\notin}\, z]$, where $z \,{\notin}\, z$ simply abbreviates $\neg(z\in z)$, to yield the following claim labeled (A):
 
-(A) $\exists y\forall x(x\inclose y \equiv [\lambda z \, z\notinclose z]x)$
+(A) $\exists y\forall x(x\,{\in}\, y \equiv [\lambda z \, z\,{\notin}\, z]x)$
 
 The contradiction now goes as follows. Suppose $b$ is a witness to (A), so that we know:
 
-$\forall x(x\inclose b \equiv [\lambda z \, z\notinclose z]x)$
+$\forall x(x\,{\in}\, b \equiv [\lambda z \, z\,{\notin}\, z]x)$
 
 But we can now instantiate the universally quantified variable to the object $b$ to yield the following contradiction:
 
-$b\inclose b \equiv [\lambda z \, z\notinclose z]b $
+$b\,{\in}\, b \equiv [\lambda z \, z\,{\notin}\, z]b $
 
-But since $[\lambda z \, z\notinclose z]b \equiv b\notinclose b$ is an instance of *λ*-Conversion, it follows by a hypothetical syllogism that:
+But since $[\lambda z \, z\,{\notin}\, z]b \equiv b\,{\notin}\, b$ is an instance of *λ*-Conversion, it follows by a hypothetical syllogism that:
 
-$b\inclose b \equiv b \notinclose b $
+$b\,{\in}\, b \equiv b \,{\notin}\, b $
 
 But, then, using Existential Introduction (EI) to discharge the assumption that $b$ is a witness to (A), we obtain:
 
-$\exists x( x \inclose x \equiv x \notinclose x )$
+$\exists x( x \,{\in}\, x \equiv x \,{\notin}\, x )$
 
-The proof of this last conclusion (which asserts the existence of an extension that is a member of itself if and only if it is not) from the assumption $\forall x(x\inclose b \equiv [\lambda z \, z\notinclose z]x)$ establishes that the conclusion is derivable from (A), by Existential Elimination (EE).
+The proof of this last conclusion (which asserts the existence of an extension that is a member of itself if and only if it is not) from the assumption $\forall x(x\,{\in}\, b \equiv [\lambda z \, z\,{\notin}\, z]x)$ establishes that the conclusion is derivable from (A), by Existential Elimination (EE).
 
 (See the entry on [Russell’s Paradox](../r/russell-paradox.md).)
 
@@ -381,7 +381,7 @@ In **Gl**, Frege then moves from this realization, in which statements of number
 
 In order to state the definition of equinumerosity, we shall employ the well-known logical notion ‘there exists a unique $x$ such that *φ*’. To say that there exists a unique $x$ such that *φ* is to say: there is some $x$ such that *φ*, and anything $y$ which is such that *φ* is identical to $x$. In what follows, we use the notation ‘$\exists!x\phi$’ to abbreviate this notion of a formula being uniquely satisfied, and we define it formally as follows (where again, $\phi^y_x$ is the result of substituting $y$ for the free occurrences of $x$ in *φ*:
 
-$\exists!x\phi \eqdef \exists x[\phi \amp\forall y(\phi^y_x \to y = x)]$
+$\exists!x\phi \: =_{\mathit{df}} \, \exists x[\phi \mathbin{\&}\forall y(\phi^y_x \to y = x)]$
 
 Now, in terms of this logical notion of unique existence, we can state a definition of equinumerosity that is weaker than the one Frege gives in **Gl** (§§71, 72) but which nevertheless does the job:[^note-5]
 
@@ -389,7 +389,7 @@ Now, in terms of this logical notion of unique existence, we can state a definit
 
 In other words, $F$ and $G$ are equinumerous just in case there is a relation that establishes a one-to-one correspondence between the $F$s and the $G$s. If we let ‘$F \approx G$’ stand for equinumerosity, then the definition of this notion can be rendered formally as follows:
 
-$$\begin{align*} &F \approx G \eqdef \\ &\quad \exists R[\forall x(Fx \to \exists !y(Gy \amp Rxy)) \;\amp\; \forall x(Gx \to \exists!y (Fy \amp Ryx))] \end{align*}$$
+$$\begin{align*} &F \approx G \: =_{\mathit{df}} \, \\ &\quad \exists R[\forall x(Fx \to \exists !y(Gy \mathbin{\&} Rxy)) \;\mathbin{\&}\; \forall x(Gx \to \exists!y (Fy \mathbin{\&} Ryx))] \end{align*}$$
 
 To see that Frege’s definition of equinumerosity works correctly, consider the following two examples. In the first example, we have two concepts, $F$ and $G$, that are equinumerous:
 
@@ -399,7 +399,7 @@ To see that Frege’s definition of equinumerosity works correctly, consider the
 
 Although there are several different relations $R$ which demonstrate the equinumerosity of $F$ and $G$, the particular relation used in Figure 1 is:
 
-$R_{1} = [\lambda xy \, (x\eqclose a\amp y\eqclose f) \lor (x\eqclose b \amp y\eqclose g) \lor (x\eqclose c\amp y\eqclose e)]$
+$R_{1} = [\lambda xy \, (x\,{=}\, a\mathbin{\&} y\,{=}\, f) \lor (x\,{=}\, b \mathbin{\&} y\,{=}\, g) \lor (x\,{=}\, c\mathbin{\&} y\,{=}\, e)]$
 
 It is a simple exercise to show that $R_{1}$, as defined, is a ‘witness’ to the equinumerosity of $F$ and $G$ (according to the definition).
 
@@ -413,7 +413,7 @@ In this example, no relation $R$ can satisfy the definition of equinumerosity.
 
 Given the discussion so far, it seems reasonable to suggest that concepts $F$ and $G$ will be equinumerous whenever the number of objects falling under $F$ is identical to the number of objects falling under $G$. This suggestion will be codified by Hume’s Principle. However, before discussing this principle, the reader should convince him- or herself of the following four facts: (1) that the material equivalence of two concepts implies their equinumerosity, (2) that equinumerosity is reflexive, (3) that equinumerosity is symmetric, and (4) that equinumerosity is transitive. In formal terms, the following facts are provable:
 
-**Facts About Equinumerosity**: 1. $\forall x(Fx \equiv Gx) \to F\apprxclose G $ 2. $F \approx F$ 3. $F\apprxclose G \to G\apprxclose F$ 4. $F\apprxclose G \amp G\apprxclose H \to F\apprxclose H$
+**Facts About Equinumerosity**: 1. $\forall x(Fx \equiv Gx) \to F\,{\approx}\, G $ 2. $F \approx F$ 3. $F\,{\approx}\, G \to G\,{\approx}\, F$ 4. $F\,{\approx}\, G \mathbin{\&} G\,{\approx}\, H \to F\,{\approx}\, H$
 
 The proofs of these facts, in each case, require the identification of a relation that is a witness to the relevant equinumerosity claim. In some cases, it is easy to identify the relation in question. In other cases, the reader should be able to ‘construct’ such relations (using *λ*-notation) by considering the examples described above. Facts (2) – (4) establish that equinumerosity is an ‘equivalence relation’ which divides up the domain of concepts into ‘equivalence classes’ of equinumerous concepts.
 
@@ -425,13 +425,13 @@ In **Gl**, Frege contextually defined ‘the number of $F$s’ in terms of the p
 
 Using our notation ‘$\#F$’ to abbreviate ‘the number of $F$s’, we may formalize Hume’s Principle as follows:
 
-**Hume’s Principle**: $\#F\eqclose \#G \equiv F \approx G$
+**Hume’s Principle**: $\#F\,{=}\, \#G \equiv F \approx G$
 
 Hume’s Principle is taken to be a contextual definition of $\#F$ when the latter is assumed as a primitive notion governed by the principle: the principle doesn’t explicitly define ‘$\#F$’, but contextually defines it by defining contexts (in this case, identity statements) in which it occurs.[^note-7] As we shall see, Hume’s Principle is the basic principle upon which Frege forged his development of the theory of natural numbers. In **Gl**, Frege sketched the derivations of the basic laws of number theory from Hume’s Principle; these sketches were developed into more rigorous proofs in **Gg I**. We will examine these derivations in the following sections.
 
 Once Frege had a contextual definition of $\#F$, he then defined a cardinal number as any object which is the number of some concept:
 
-$x \textit{ is a cardinal number} \eqdef \exists F(x = \#F)$
+$x \textit{ is a cardinal number} \: =_{\mathit{df}} \, \exists F(x = \#F)$
 
 This represents the definition that appears in **Gl**, §72.
 
@@ -463,7 +463,7 @@ In what follows, we shall suppose that the second-order predicate calculus with 
 
 Before we turn to the definitions required for the proof of Frege’s Theorem, it would serve well to discuss one other group of insights underlying Frege’s analysis of numbers. The first is that the following series of concepts has a rather interesting property:
 
-$$\begin{align*} &C_0 = [\lambda x \, x\neqclose x] \\ &C_1 = [\lambda x \, x\eqclose \#C_0] \\ &C_2 = [\lambda x \, x\eqclose \#C_0 \lor x\eqclose \#C_1] \\ &C_3 = [\lambda x \, x\eqclose \#C_0 \lor x\eqclose \#C_1 \lor x\eqclose \#C_2] \\ &\text{etc.} \end{align*}$$
+$$\begin{align*} &C_0 = [\lambda x \, x\,{\neq}\, x] \\ &C_1 = [\lambda x \, x\,{=}\, \#C_0] \\ &C_2 = [\lambda x \, x\,{=}\, \#C_0 \lor x\,{=}\, \#C_1] \\ &C_3 = [\lambda x \, x\,{=}\, \#C_0 \lor x\,{=}\, \#C_1 \lor x\,{=}\, \#C_2] \\ &\text{etc.} \end{align*}$$
 
 The interesting property of this series is that for each concept $ C_k$, all and only the *numbers* of the concepts preceding $C_k$ in the sequence fall under $C_k$. So, for example, the concepts preceding $C_3$ are $C_0$, $C_1$, and $ C_2$. Accordingly, all and only the following numbers fall under $ C_3:\#C_0, \#C_1$, and $\#C_2$.
 
@@ -491,13 +491,13 @@ To accomplish these further goals, Frege proceeded (**Gl**, §76, and **Gg I**, 
 
 We may represent Frege’s definition formally in our language as follows:
 
-$$\begin{align*} &\mathit{Precedes}(x,y) \eqdef \\ &\quad \exists F\exists w(Fw\amp y\eqclose \#F \amp x\eqclose \#[\lambda z\, Fz \amp z\neqclose w]) \end{align*}$$
+$$\begin{align*} &\mathit{Precedes}(x,y) \: =_{\mathit{df}} \, \\ &\quad \exists F\exists w(Fw\mathbin{\&} y\,{=}\, \#F \mathbin{\&} x\,{=}\, \#[\lambda z\, Fz \mathbin{\&} z\,{\neq}\, w]) \end{align*}$$
 
-To illustrate this definition, let us temporarily assume that we know some facts about the natural numbers 1 and 2 to show that the definition properly predicts that $\mathit{Precedes}(1,2)$, even though we haven’t yet defined these natural numbers. Let the expression ‘$[\lambda z \, Azp]$’ denote the concept *author of Principia Mathematica*. Only Bertrand Russell (‘$r$’) and Alfred Whitehead fall under this concept. Let the expression ‘$[\lambda z \, Azp \amp z\neqclose r]$’ denote the concept *author of Principia Mathematica other than Russell*.[^note-10] Then the following may, for the purposes of this example, be taken as facts:
+To illustrate this definition, let us temporarily assume that we know some facts about the natural numbers 1 and 2 to show that the definition properly predicts that $\mathit{Precedes}(1,2)$, even though we haven’t yet defined these natural numbers. Let the expression ‘$[\lambda z \, Azp]$’ denote the concept *author of Principia Mathematica*. Only Bertrand Russell (‘$r$’) and Alfred Whitehead fall under this concept. Let the expression ‘$[\lambda z \, Azp \mathbin{\&} z\,{\neq}\, r]$’ denote the concept *author of Principia Mathematica other than Russell*.[^note-10] Then the following may, for the purposes of this example, be taken as facts:
 
 * Russell falls under the concept *author of Principia Mathematica*, i.e.,     $[\lambda z \, Azp]r$
 * 2 is the number of the concept *author of Principia Mathematica*, i.e.,     $2 = \#[\lambda z \, Azp]$
-* 1 is the number of the concept *author of Principia Mathematica other than Russell*, i.e.,     $1 = \#[\lambda z \, Azp \amp z\neqclose r] $
+* 1 is the number of the concept *author of Principia Mathematica other than Russell*, i.e.,     $1 = \#[\lambda z \, Azp \mathbin{\&} z\,{\neq}\, r] $
 
 If we assemble these truths into a conjunction and apply existential generalization in the appropriate places, the result is the definiens of the definition of predecessor instantiated to the numbers 1 and 2. Thus, if given certain facts about the number of objects falling under the certain concepts, the definition of predecessor correctly predicts that $\mathit{Precedes}(1,2)$.
 
@@ -511,17 +511,17 @@ Frege’s definition of the ancestral of $R$ requires a preliminary definition:
 
 In formal terms:
 
-$\mathit{Her}(F,R) \eqabbr \forall x\forall y(Rxy \to (Fx \to Fy))$
+$\mathit{Her}(F,R) \: =_{abbr} \, \forall x\forall y(Rxy \to (Fx \to Fy))$
 
 Intuitively, the idea is that $F$ is hereditary in the $R$-series if $F$ is always ‘passed along’ from $x$ to $y$ whenever $x$ and $y$ are a pair of $R$-related objects. (We warn the reader here that the notation ‘$\mathit{Her}(F,R)$’ is merely an abbreviation of a much longer statement. It is *not* a formula of our language having the form ‘$R(x,y)$’. In what follows, we sometimes introduce other such abbreviations.)
 
 Frege’s definition of the ancestral of $R$ can now be stated as follows:
 
-*x comes before y in the R-series* $\eqdef$ *y* falls under every $R$-hereditary concept *F* under which falls all the objects to which *x* bears $R$.
+*x comes before y in the R-series* $\: =_{\mathit{df}} \,$ *y* falls under every $R$-hereditary concept *F* under which falls all the objects to which *x* bears $R$.
 
 In other words, $y$ follows $x$ in the $R$-series whenever $y$ falls under every $R$-hereditary concept $F$ that is exemplified by everything immediately $R$-related to $x$. In formal terms:
 
-$R^*(x,y) \eqdef \forall F[(\forall z(Rxz \to Fz) \amp \mathit{Her}(F,R)) \to Fy]$
+$R^*(x,y) \: =_{\mathit{df}} \, \forall F[(\forall z(Rxz \to Fz) \mathbin{\&} \mathit{Her}(F,R)) \to Fy]$
 
 For example, Clinton’s father stands in the relation *father\* of* (i.e., *forefather*) to Chelsea because she falls under every hereditary concept that Clinton and his brother inherited from Clinton’s father. However, Clinton’s brother is not one of Chelsea’s forefathers, since he fails to be her father, her grandfather, or any of the other links in the chain of fathers from which Chelsea descended.
 
@@ -531,11 +531,11 @@ It is important to grasp the differences between a relation $R$ and its ancestra
 
 1. $Rxy \to R^*(x,y)$
 2. $\neg\forall R\forall x\forall y(R^*(x,y)\to Rxy)$
-3. $[R^*(x,y) \amp \forall z(Rxz \to Fz) \amp \mathit{Her}(F,R)] \to Fy$[^note-12]
+3. $[R^*(x,y) \mathbin{\&} \forall z(Rxz \to Fz) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$[^note-12]
 4. $R^*(x,y) \to \exists z \, Rzy$
-5. $[Fx \amp R^*(x,y) \amp \mathit{Her}(F,R)] \to Fy$
-6. $Rxy \amp R^*(y,z) \to R^*(x,z)$
-7. $R^*(x,y) \amp R^*(y,z) \to R^*(x,z)$
+5. $[Fx \mathbin{\&} R^*(x,y) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$
+6. $Rxy \mathbin{\&} R^*(y,z) \to R^*(x,z)$
+7. $R^*(x,y) \mathbin{\&} R^*(y,z) \to R^*(x,z)$
 
 The reader should consider what happens when $R$ is taken to be the relation (*immediately*) *precedes*. Appealing to our intuitive grasp of the numbers, we can say that it is an instance of Fact (1) that if 10 precedes 11, then 10 precedes\* 11. Moreover, precedes is a witness to Fact 2: that 10 precedes\* 12 does not imply that 10 precedes 12. The transitivity of precedes\* is an instance of Fact (7). Below, when we restrict ourselves to the natural numbers, it becomes intuitive to think of the difference between precedes and precedes\* as the difference between *immediately precedes* and *less-than*.
 
@@ -547,7 +547,7 @@ Given the notion of the ancestral of relation $R$, Frege then defines its weak a
 
 In formal terms:
 
-$R^{+}(x,y) \eqdef R^*(x,y) \lor x\eqclose y$
+$R^{+}(x,y) \: =_{\mathit{df}} \, R^*(x,y) \lor x\,{=}\, y$
 
 Frege would also read $R^{+}(x,y)$ as: $x$ is a member of the $R$-series ending with $y$. Logicians call $R^{+}$ the ‘weak-ancestral’ of $R$ because it is a weakened version of $R^*$. When we define the natural numbers below, and take $R$ to be *precedes*, we can intuitively regard its weak ancestral, *precedes*$^{+}$, as the relation *less-than-or-equal-to* on the natural numbers.
 
@@ -557,13 +557,13 @@ The general definition of the weak ancestral of $R$ yields the following facts, 
 
 1. $R^*(x,y) \to R^{+}(x,y)$
 2. $Rxy \to R^{+}(x,y)$
-3. $Rxy \amp R^{+}(y,z) \to R^*(x,z)$
-4. $R^{+}(x,y) \amp Ryz \to R^*(x,z)$
-5. $R^*(x,y) \amp Ryz \to R^{+}(x,z)$
+3. $Rxy \mathbin{\&} R^{+}(y,z) \to R^*(x,z)$
+4. $R^{+}(x,y) \mathbin{\&} Ryz \to R^*(x,z)$
+5. $R^*(x,y) \mathbin{\&} Ryz \to R^{+}(x,z)$
 6. $R^{+}(x,x)$       (Reflexivity)
-7. $R^*(x,y) \to \exists z[R^{+}(x,z) \amp Rzy]$ ([Proof of Fact 6 Concerning the Weak Ancestral](frege-theorem.WAfact6.md))
-8. $[Fx \amp R^{+}(x,y) \amp \mathit{Her}(F,R)] \to Fy$
-9. $R^*(x,y) \amp Rzy \amp R \text{ is 1-1} \to R^{+}(x,z)$[^note-14]
+7. $R^*(x,y) \to \exists z[R^{+}(x,z) \mathbin{\&} Rzy]$ ([Proof of Fact 6 Concerning the Weak Ancestral](frege-theorem.WAfact6.md))
+8. $[Fx \mathbin{\&} R^{+}(x,y) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$
+9. $R^*(x,y) \mathbin{\&} Rzy \mathbin{\&} R \text{ is 1-1} \to R^{+}(x,z)$[^note-14]
 
 The proofs of these facts are left as exercises.
 
@@ -571,11 +571,11 @@ The proofs of these facts are left as exercises.
 
 Frege’s definition of *natural number* requires one more preliminary definition. Frege identified the number 0 as the number of the concept *being non-self-identical*. That is:
 
-$0 \eqdef \#[\lambda x \, x\neq x]$
+$0 \: =_{\mathit{df}} \, \#[\lambda x \, x\neq x]$
 
 Since the logic of identity guarantees that no object is non-self-identical, nothing falls under the concept *being non-self-identical*. Had Frege’s explicit definition of the $\#F$ worked as he had intended, the number 0 would, in effect, be identified with the extension consisting of all those extensions of concepts under which nothing falls. However, for the present purposes, we may note that 0 is defined in terms of (a) the primitive notion ‘the number of $F$s’ and (b) a concept $([\lambda x \, x\neq x])$ whose existence is guaranteed by our second-order logic with identity and comprehension. It is straightforward to prove the following Lemma Concerning Zero from this definition of 0:
 
-**Lemma Concerning Zero**: $\#F\eqclose 0 \equivwide \neg\exists xFx$
+**Lemma Concerning Zero**: $\#F\,{=}\, 0 \,\equiv\, \neg\exists xFx$
 
 ([Proof of Lemma Concerning Zero](frege-theorem.proof4.md))
 
@@ -587,9 +587,9 @@ Frege’s definition of the concept *natural number* can now be stated in terms 
 
 This definition appears in **Gl**, §83, and **Gg I**, §46 as the definition of ‘finite number’. Indeed, the natural numbers are precisely the finite cardinals. In formal terms, Frege’s definition becomes:
 
-$Nx ~ \eqdef ~ \mathit{Precedes}^{+}(0,x)$
+$Nx ~ \: =_{\mathit{df}} \, ~ \mathit{Precedes}^{+}(0,x)$
 
-In what follows, we shall sometimes use the variables $m$, $n$, and $o$ to range over the natural numbers. In other words, we’ll use formulas of the form $\forall n(\ldots n\ldots)$ to abbreviate formulas of the form $\forall x(Nx \to \ldots x\ldots)$, and use formulas of the form $\exists n(\ldots n\ldots)$ to abbreviate formulas of the form $\exists x(Nx \amp \ldots x\ldots)$.
+In what follows, we shall sometimes use the variables $m$, $n$, and $o$ to range over the natural numbers. In other words, we’ll use formulas of the form $\forall n(\ldots n\ldots)$ to abbreviate formulas of the form $\forall x(Nx \to \ldots x\ldots)$, and use formulas of the form $\exists n(\ldots n\ldots)$ to abbreviate formulas of the form $\exists x(Nx \mathbin{\&} \ldots x\ldots)$.
 
 ## 5. Frege’s Theorem
 
@@ -609,9 +609,9 @@ It seems that Frege never actually identified this fact explicitly in **Gl** or 
 
 It is also a simple consequence of the foregoing that 0 doesn’t succeed any natural number. This can be represented formally as follows:
 
-**Theorem 2**: $\neg\exists x(Nx \amp \mathit{Precedes}(x,0))$
+**Theorem 2**: $\neg\exists x(Nx \mathbin{\&} \mathit{Precedes}(x,0))$
 
-*Proof*: Assume, for *reductio*, that some number, say $n$, is such that $\mathit{Precedes}(n,0)$. Then, by the definition of predecessor, it follows that there is a concept, say $Q$ and an object, say $c$, such that $Qc \amp 0\eqclose \#Q \amp n\eqclose \#[\lambda z\, Qz \amp z\neq c]$. But by the Lemma Concerning Zero (above), $0 = \#Q$ implies $\neg\exists xQx$, which contradicts the fact that $Qc$.
+*Proof*: Assume, for *reductio*, that some number, say $n$, is such that $\mathit{Precedes}(n,0)$. Then, by the definition of predecessor, it follows that there is a concept, say $Q$ and an object, say $c$, such that $Qc \mathbin{\&} 0\,{=}\, \#Q \mathbin{\&} n\,{=}\, \#[\lambda z\, Qz \mathbin{\&} z\neq c]$. But by the Lemma Concerning Zero (above), $0 = \#Q$ implies $\neg\exists xQx$, which contradicts the fact that $Qc$.
 
 See **Gl**, §78, Item (6); and **Gg I**, §109, Theorem 126.
 
@@ -619,7 +619,7 @@ See **Gl**, §78, Item (6); and **Gg I**, §109, Theorem 126.
 
 The fact that no two natural numbers have the same successor is somewhat more difficult to prove (cf. **Gl**, §78, Item (5); **Gg I**, §95, Theorem 89). We may formulate this theorem as follows, with $m$, $n$, and $o$ as restricted variables ranging over the natural numbers:
 
-**Theorem 3**: $\forall m\forall n\forall o[\mathit{Precedes}(m,o)\amp \mathit{Precedes}(n,o) \to m = n]$
+**Theorem 3**: $\forall m\forall n\forall o[\mathit{Precedes}(m,o)\mathbin{\&} \mathit{Precedes}(n,o) \to m = n]$
 
 In other words, this theorem asserts that predecessor is a one-to-one relation on the natural numbers. To prove this theorem, it suffices to prove that predecessor is a one-to-one relation full stop. One can prove that predecessor is one-to-one from Hume’s Principle, with the help of the following Equinumerosity Lemma, the proof of which is rather long and involved. The Equinumerosity Lemma asserts that when $F$ and $G$ are equinumerous, $x$ falls under $F$, and $ y$ falls under $G$, then the concept *object falling under F other than x* is equinumerous to the concept *object falling under G other than $y$*. The picture is something like this:
 
@@ -629,19 +629,19 @@ In other words, this theorem asserts that predecessor is a one-to-one relation o
 
 In terms of Figure 3, the Equinumerosity Lemma tells us that if there is a relation $R$ which is a witness to the equinumerosity of $ F$ and $G$, then there is a relation $R'$ which is a witness to the equinumerosity of the concepts that result when you restrict $ F$ and $G$ to the objects other than $x$ and $y$, respectively.
 
-To help us formalize the Equinumerosity Lemma, let $F^{-x}$ abbreviate the concept $[\lambda z \, Fz \amp z\neq x]$ and let $G^{-y}$ abbreviate the concept $ [\lambda z \, Gz \amp z \neq y]$. Then we have:
+To help us formalize the Equinumerosity Lemma, let $F^{-x}$ abbreviate the concept $[\lambda z \, Fz \mathbin{\&} z\neq x]$ and let $G^{-y}$ abbreviate the concept $ [\lambda z \, Gz \mathbin{\&} z \neq y]$. Then we have:
 
-**Equinumerosity Lemma**: $F\apprxclose G \amp Fx \amp Gy \to F^{-x}\apprxclose G^{-y}$
+**Equinumerosity Lemma**: $F\,{\approx}\, G \mathbin{\&} Fx \mathbin{\&} Gy \to F^{-x}\,{\approx}\, G^{-y}$
 
 ([Proof of Equinumerosity Lemma](frege-theorem.proof5.md))
 
 Now we can prove that Predecessor is a one-to-one relation from this Lemma and Hume’s Principle (cf. **Gg I**, §108):
 
-**Predecessor is One-to-One**: $\forall x\forall y\forall z[\mathit{Precedes}(x,z) \amp \mathit{Precedes}(y,z) \to x\eqclose y] $
+**Predecessor is One-to-One**: $\forall x\forall y\forall z[\mathit{Precedes}(x,z) \mathbin{\&} \mathit{Precedes}(y,z) \to x\,{=}\, y] $
 
 *Proof*: Assume that both a and b are precedessors of $c$. By the definition of predecessor, we know that there are concepts and objects $P$, $Q$, $d$, and $e$, such that:
 
-$$\begin{align*} & Pd \amp c\eqclose \#P \amp a\eqclose \#P^{-d} \\ & Qe \amp c\eqclose \#Q \amp b\eqclose \#Q^{-e} \end{align*}$$
+$$\begin{align*} & Pd \mathbin{\&} c\,{=}\, \#P \mathbin{\&} a\,{=}\, \#P^{-d} \\ & Qe \mathbin{\&} c\,{=}\, \#Q \mathbin{\&} b\,{=}\, \#Q^{-e} \end{align*}$$
 
 But if both $c = \#P$ and $c = \#Q$, then $\#P = \#Q$. So, by Hume’s Principle, $P \approx Q$. So, by the Equinumerosity Lemma, it follows that $P^{-d} \approx Q^{-e}$. If so, then by Hume’s Principle, $\#P^{-d} = \#Q^{-e}$. But then, $a = b$.
 
@@ -649,11 +649,11 @@ So, if Predecessor is a one-to-one relation, it is a one-to-one relation on the 
 
 It is important to mention here that not only is Predecessor a one-to-one relation, it is also a functional relation:
 
-**Predecessor is a Functional Relation**: $\forall x\forall y\forall z[\mathit{Precedes}(x,y)\amp \mathit{Precedes}(x,z)\to y\eqclose z]$
+**Predecessor is a Functional Relation**: $\forall x\forall y\forall z[\mathit{Precedes}(x,y)\mathbin{\&} \mathit{Precedes}(x,z)\to y\,{=}\, z]$
 
 This fact can be proved with the help of a kind of converse to the Equinumerosity Lemma:
 
-**Equinumerosity Lemma ‘Converse’**: $F^{-x}\apprxclose G^{-y} \amp Fx \amp Gy \towide F\apprxclose G$
+**Equinumerosity Lemma ‘Converse’**: $F^{-x}\,{\approx}\, G^{-y} \mathbin{\&} Fx \mathbin{\&} Gy \,{\to}\, F\,{\approx}\, G$
 
 We leave the proof of the Equinumerosity Lemma ‘Converse’ and the proof of Predecessor is a Functional Relation as exercises for the reader.
 
@@ -661,37 +661,37 @@ We leave the proof of the Equinumerosity Lemma ‘Converse’ and the proof of P
 
 Let us say that a concept $F$ is *hereditary on the natural numbers* just in case every ‘adjacent’ pair of numbers $n$ and $m$ ($n$ preceding $m$) is such that $m$ falls under $F$ whenever $n$ falls under $F$, i.e.,
 
-$\mathit{HerOn}(F,N) \eqabbr \forall n\forall m[\mathit{Precedes}(n,m)\to (Fn \to Fm)]$
+$\mathit{HerOn}(F,N) \: =_{abbr} \, \forall n\forall m[\mathit{Precedes}(n,m)\to (Fn \to Fm)]$
 
 Then we may state the Principle of Mathematical Induction as follows: if (a) $0$ falls under $F$ and (b) $F$ is hereditary on the natural numbers, then every natural number falls under $F$. In formal terms:
 
-**Theorem 4**: **Principle of Mathematical Induction**: $F0 \amp \mathit{HerOn}(F,N) \to \forall n Fn$
+**Theorem 4**: **Principle of Mathematical Induction**: $F0 \mathbin{\&} \mathit{HerOn}(F,N) \to \forall n Fn$
 
 Frege actually proves the Principle of Mathematical Induction from a more general principle that governs any $R$-series whatsoever. We will call the latter the General Principle of Induction. It asserts that whenever a falls under $F$, and $F$ is hereditary on the $R$-series beginning with $a$, then every member of that $R$-series falls under $F$. We can formalize the General Principle of Induction with the help of a strict understanding of ‘hereditary on the $R$-series beginning with $a$’. Here is a definition:
 
-$$\begin{align*} &\mathit{HerOn}(F, {}^{a}R^{+}) \eqabbr \\ &\quad \forall x\forall y[R^{+}(a,x)\amp R^{+}(a,y) \amp Rxy \towide (Fx \to Fy)] \end{align*}$$
+$$\begin{align*} &\mathit{HerOn}(F, {}^{a}R^{+}) \: =_{abbr} \, \\ &\quad \forall x\forall y[R^{+}(a,x)\mathbin{\&} R^{+}(a,y) \mathbin{\&} Rxy \,{\to}\, (Fx \to Fy)] \end{align*}$$
 
 In other words, $F$ is hereditary on the members of the $R$-series beginning with $a$ just in case every adjacent pair $x$ and $y$ in this series (with $x$ bearing $R$ to $y$) is such that $y$ falls under $F$ whenever $x$ falls under $F$. Now given this definition, we can reformulate the General Principle of Induction more strictly as:
 
-**General Principle of Induction**: $[Fa \amp \mathit{HerOn}(F, {}^{a}R^{+})] ~\to~ \forall x[R^{+}(a,x) \to Fx]$
+**General Principle of Induction**: $[Fa \mathbin{\&} \mathit{HerOn}(F, {}^{a}R^{+})] ~\to~ \forall x[R^{+}(a,x) \to Fx]$
 
 This is a version of Frege’s Theorem 152 in **Gg I**, §117.
 
 We may sketch the proof strategy as follows. Assume that the antecedent of the General Principle of Induction holds for an arbitrarily chosen concept, say $P$. That is, assume:
 
-$Pa \amp \mathit{HerOn}(P, {}^{a}R^{+})$
+$Pa \mathbin{\&} \mathit{HerOn}(P, {}^{a}R^{+})$
 
 Now to show $\forall x(R^{+}(a,x) \to Px)$, pick an arbitrary object, say $b$, and further assume $R^{+}(a,b)$. We then simply have to show $Pb$. We do this by invoking Fact (7) about $R^{+}$ (in our subsection on the Weak Ancestral in §4). Recall that Fact (7) is:
 
-$[Fx \amp R^{+}(x,y) \amp \mathit{Her}(F,R)] \to Fy$
+$[Fx \mathbin{\&} R^{+}(x,y) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$
 
-This is a theorem of logic containing the free variables $x$, $y$, and $F$. First, we instantiate $x$ and $y$ to $a$ and $b$, respectively. Then, we instantiate $F$ to the concept $[\lambda z \, R^{+}(a,z) \amp Pz]$ and apply *λ*-Conversion (though Frege could simply use his Rule of Substitution to achieve the same inference). The concept being instantiated for $F$ is the concept *member of the R-series beginning with a and which falls under P*. The result of instantiating the free variables in Fact (7) and then applying *λ*-Conversion yields a rather long conditional, with numerous conjuncts in the antecedent and the claim that $Pb$ in the consequent. Thus, if the antecedent can be established, the proof is done. For those following along with pencil and paper, all of the conjuncts in the antecedent are things we already know, with the exception of the claim that $[\lambda z \, R^{+}(a,z)\amp Pz]$ is hereditary on $R$. However, this claim can be established straightforwardly from things we know to be true (and, in particular, from facts contained in the antecedent of the Principle we are trying to prove, which we assumed as part of our conditional proof). The reader is encouraged to complete the proof as an exercise. For those who would like to check their work, we give the complete Proof of the General Principle of Induction here:
+This is a theorem of logic containing the free variables $x$, $y$, and $F$. First, we instantiate $x$ and $y$ to $a$ and $b$, respectively. Then, we instantiate $F$ to the concept $[\lambda z \, R^{+}(a,z) \mathbin{\&} Pz]$ and apply *λ*-Conversion (though Frege could simply use his Rule of Substitution to achieve the same inference). The concept being instantiated for $F$ is the concept *member of the R-series beginning with a and which falls under P*. The result of instantiating the free variables in Fact (7) and then applying *λ*-Conversion yields a rather long conditional, with numerous conjuncts in the antecedent and the claim that $Pb$ in the consequent. Thus, if the antecedent can be established, the proof is done. For those following along with pencil and paper, all of the conjuncts in the antecedent are things we already know, with the exception of the claim that $[\lambda z \, R^{+}(a,z)\mathbin{\&} Pz]$ is hereditary on $R$. However, this claim can be established straightforwardly from things we know to be true (and, in particular, from facts contained in the antecedent of the Principle we are trying to prove, which we assumed as part of our conditional proof). The reader is encouraged to complete the proof as an exercise. For those who would like to check their work, we give the complete Proof of the General Principle of Induction here:
 
 [Proof of the General Principle of Induction](frege-theorem.proof6.md)
 
 Now to derive Principle of Mathematical Induction from the General Principle of Induction, we formulate an instance of the latter by setting $a$ to $0$ and $R$ to *Precedes*:
 
-${[}F0 \amp \mathit{HerOn}(F, {}^{0}\mathit{Precedes}^{+}){]} \towide \forall x{[}\mathit{Precedes}^{+}(0,x) \to Fx{]}$
+${[}F0 \mathbin{\&} \mathit{HerOn}(F, {}^{0}\mathit{Precedes}^{+}){]} \,{\to}\, \forall x{[}\mathit{Precedes}^{+}(0,x) \to Fx{]}$
 
 When we expand the defined notation for $\mathit{HerOn}$, substitute the notation $Nx$ and $Ny$ for $\mathit{Precedes}^{+}(0,x)$ and $\mathit{Precedes}^{+}(0,y)$, respectively, and then employ our restricted quantifiers $\forall n(\ldots n\ldots)$ and $\forall m(\ldots m\ldots)$ for the claims of the form $\forall y(Ny \to \ldots y\ldots)$ and $\forall x(Nx \to \ldots x\ldots)$, respectively, the result is the Principle of Mathematical Induction (in which the notation $\mathit{HerOn}(F,N)$ has been eliminated in terms of its definiens).
 
@@ -699,7 +699,7 @@ When we expand the defined notation for $\mathit{HerOn}$, substitute the notatio
 
 Frege uses the Principle of Mathematical Induction to prove that every natural number has a successor that’s a natural number. We may formulate the theorem as follows:
 
-**Theorem 5**: $\forall x{[}Nx \to \exists y(Ny \amp \mathit{Precedes}(x,y)){]}$
+**Theorem 5**: $\forall x{[}Nx \to \exists y(Ny \mathbin{\&} \mathit{Precedes}(x,y)){]}$
 
 To reconstruct Frege’s strategy for proving this theorem, recall that the weak ancestral of the Predecessor relation, i.e., $\mathit{Precedes}^{+}(x,y)$, can be read as: $x$ is a member of the predecessor-series ending with $y$. Frege then considers the concept *member of the predecessor-series ending with n*, i.e., $[\lambda z \, \mathit{Precedes}^{+}(z,n)]$, where $n$ is a natural number. Frege then shows, by induction, that every natural number $n$ precedes the number of the concept *member of the predecessor-series ending with n*. That is, Frege proves that every natural number has a successor by proving the following Lemma on Successors by induction:
 
@@ -723,7 +723,7 @@ $[\lambda y\, \mathit{Precedes}(y,\#[\lambda z \, \mathit{Precedes}^{+}(z,y)])]$
 
 This is the concept: *being an object* $y$ *which precedes the number of the concept: member of the predecessor series ending in* $y$. Let us abbreviate the *λ*-expression that denotes this concept as ‘$Q$’. Our strategy is to instantiate the variable $F$ in the Principle of Mathematical Induction to $Q$. The result is therefore something that has been proved and that we therefore know to be true:
 
-$Q0 \amp \mathit{HerOn}(Q,N) \to \forall nQn$
+$Q0 \mathbin{\&} \mathit{HerOn}(Q,N) \to \forall nQn$
 
 Since the consequent is the reconfigured Lemma on Successors, Frege can prove this Lemma by proving both that $0$ falls under $Q$ (cf. **Gg I**, Theorem 154) and that $Q$ is hereditary on the natural numbers (cf. **Gg I**, Theorem 150):
 
@@ -743,7 +743,7 @@ Theorem 5 now follows from the Lemma on Successors and the fact that successors 
 
 From Frege’s Theorem, one can derive arithmetic. It is an immediate consequence Theorem 5 and the fact that Predecessor is a functional relation that every number has a *unique* successor. That means we can define the successor function by adding definite descriptions of the form ‘the $x$ such that *φ*’ to our language:
 
-$n' \eqdef$ the $x$ such that $\mathit{Precedes}(n,x)$
+$n' \: =_{\mathit{df}} \,$ the $x$ such that $\mathit{Precedes}(n,x)$
 
 We may then define the sequence of natural numbers succeeding $0$ as follows:
 
@@ -755,7 +755,7 @@ $$\begin{align*} &n + 0 = n \\ &n + m' = (n + m)' \end{align*}$$
 
 We may also officially define:
 
-$$\begin{align*} &n \lt m \eqdef \mathit{Precedes}^*(n,m) \\ &n \le m \eqdef \mathit{Precedes}^{+}(n,m) \end{align*}$$
+$$\begin{align*} &n \lt m \: =_{\mathit{df}} \, \mathit{Precedes}^*(n,m) \\ &n \le m \: =_{\mathit{df}} \, \mathit{Precedes}^{+}(n,m) \end{align*}$$
 
 These definitions constitute the foundations of arithmetic. Frege has thus insightfully derived the basic laws of arithmetic from Hume’s Principle in second-order logic. (Readers interested in how these results are affected when Hume’s Principle is combined with *predicative* second-order logic should consult Linnebo 2004.)[^linnebo-2004]
 
@@ -844,7 +844,7 @@ There is an object $x$ and an object $y$ such that: (1) $x$ is a unique extensio
 
 That is, for some defined or primitive notion $\mathit{Extension}(x,F)$ (‘$x$ is an extension of $F$’), (L) implies the analysis (D) as a matter of meaning:
 
-$$\begin{align*} \tag{D} &\exists x\exists y[\mathit{Extension}(x,F) \amp \forall z(\mathit{Extension}(z,F) \to z\eqclose x)\ \amp \\ &\quad \mathit{Extension}(y,G) \amp \forall z(\mathit{Extension}(z,G) \to z\eqclose y) \amp x\eqclose y] \end{align*}$$
+$$\begin{align*} \tag{D} &\exists x\exists y[\mathit{Extension}(x,F) \mathbin{\&} \forall z(\mathit{Extension}(z,F) \to z\,{=}\, x)\ \mathbin{\&} \\ &\quad \mathit{Extension}(y,G) \mathbin{\&} \forall z(\mathit{Extension}(z,G) \to z\,{=}\, y) \mathbin{\&} x\,{=}\, y] \end{align*}$$
 
 But if (R) implies (L) as a matter of meaning, and (L) implies (D) as a matter of meaning, then (R) implies (D) as a matter of meaning. This conclusion can be questioned: why should the material equivalence of $F$ and $G$ imply the existence claim (D) as a matter of meaning? In other words, the suggestion that Va (i.e., the right-to-left direction of Basic Law V) is analytic leads to a question that has no obvious answer. Below, this line of reasoning will be adapted to question the analyticity of the right-to-left direction of Hume’s Principle. See Boolos 1997 (307–309), for reasons why $Vb$ (the left-to-right direction of Hume’s Principle) is not analytic.]
 
@@ -862,7 +862,7 @@ $\#F = \#G$
 
 After all, the statement “$\#F = \#G$” is analyzable in a manner analogous to the way we analyzed “$\epsilon F = \epsilon G$” in the previous section, where we used Russell’s theory of description to analyze the sentence (L) as the sentence (D). Following that pattern, we take the primitive notion $\mathit{Numbers}(x,F)$ and analyze $\#F = \#G$ as:
 
-$$\begin{align*} &\exists x\exists y[\mathit{Numbers}(x,F) \amp \forall z(\mathit{Numbers}(z,F) \to z\eqclose x)\ \amp \\ &\quad \mathit{Numbers}(y,G) \amp \forall z (\mathit{Numbers}(z,G) \to z\eqclose y) \amp x\eqclose y] \end{align*}$$
+$$\begin{align*} &\exists x\exists y[\mathit{Numbers}(x,F) \mathbin{\&} \forall z(\mathit{Numbers}(z,F) \to z\,{=}\, x)\ \mathbin{\&} \\ &\quad \mathit{Numbers}(y,G) \mathbin{\&} \forall z (\mathit{Numbers}(z,G) \to z\,{=}\, y) \mathbin{\&} x\,{=}\, y] \end{align*}$$
 
 It is not clear why we should think that this last claim is implied by $F \approx G$ as a matter of meaning. The right-to-left direction of Hume’s Principle is not obviously analytic.
 
@@ -903,15 +903,15 @@ These two questions arise because of a limitation in the logical form of these F
 
 By way of example, consider modern set theory. Zermelo set theory $ (Z)$ has several distinctive set existence principles. For example, consider the well-known Subset (or Separation) Axiom:
 
-**Subset (Separation) Axiom of Z**: $\forall x[\mathit{Set}(x) \to \exists y[\mathit{Set}(y) \amp \forall z(z \in y \equiv (z \in x \amp \phi))]]$, where *φ* is any formula in which $y$ isn’t free
+**Subset (Separation) Axiom of Z**: $\forall x[\mathit{Set}(x) \to \exists y[\mathit{Set}(y) \mathbin{\&} \forall z(z \in y \equiv (z \in x \mathbin{\&} \phi))]]$, where *φ* is any formula in which $y$ isn’t free
 
 The Subset Axiom and the other set existence axioms in Z are distinct from Z’s identity principle for sets:
 
-**Identity Principle for Sets**: $\mathit{Set}(x) \amp \mathit{Set}(y) \to [\forall z(z \in x \equiv z \in y) \to x\eqclose y]$
+**Identity Principle for Sets**: $\mathit{Set}(x) \mathbin{\&} \mathit{Set}(y) \to [\forall z(z \in x \equiv z \in y) \to x\,{=}\, y]$
 
 Note that the second principle offers identity conditions in terms of the most salient features of sets, namely, the fact that they, unlike other objects, have members. The identity conditions for objects which *aren’t* sets, then, can be the standard principle that identifies objects whenever they fall under the same concepts. This leads us naturally to a very general principle of identity for any objects whatever:
 
-**General Principle of Identity**: $$\begin{align*} &x = y \eqdef [\mathit{Set}(x) \amp \mathit{Set}(y) \amp \forall z(z \in x \equiv z \in y)]\ \lor \\ &\quad [\neg \mathit{Set}(x) \amp \neg \mathit{Set}(y) \amp \forall F(Fx \equiv Fy)] \end{align*}$$
+**General Principle of Identity**: $$\begin{align*} &x = y \: =_{\mathit{df}} \, [\mathit{Set}(x) \mathbin{\&} \mathit{Set}(y) \mathbin{\&} \forall z(z \in x \equiv z \in y)]\ \lor \\ &\quad [\neg \mathit{Set}(x) \mathbin{\&} \neg \mathit{Set}(y) \mathbin{\&} \forall F(Fx \equiv Fy)] \end{align*}$$
 
 Now, if something is given to us *as a set* and we ask whether it is identical with an arbitrarily chosen object $x$, this specifies a clear condition that settles the matter. The only questions that remain for the theory $Z$ concern its existence principle: Do we know that the Subset Axiom and other set existence principles are true, and if so, how? The question of existence is thus laid bare. We do not approach it by attempting to justify a principle that implies the existence of sets via definite descriptions which we don’t yet know to be well-defined.
 
@@ -923,15 +923,15 @@ In some classic essays (1987 and 1986/87), Boolos appears to recommend this very
 
 Since Boolos calls this principle ‘Numbers’, it is no stretch to suppose that he would accept the following reformulation (in which ‘$\mathit{Number}(x)$’ is an undefined, primitive notion):
 
-**Numbers**: $\forall F\exists !x [\mathit{Number}(x) \amp \forall G(Gηx \equiv G\approx F)]$
+**Numbers**: $\forall F\exists !x [\mathit{Number}(x) \mathbin{\&} \forall G(Gηx \equiv G\approx F)]$
 
 Though Boolos doesn’t explicitly formulate an identity principle to complement Numbers, it seems clear that the following principle would offer identity conditions in terms of the most distinctive feature of numbers:
 
-**Identity Principle for Numbers**: $\mathit{Number}(x) \amp \mathit{Number}(y) \to [\forall G(Gηx \equiv Gηy) \to x\eqclose y]$
+**Identity Principle for Numbers**: $\mathit{Number}(x) \mathbin{\&} \mathit{Number}(y) \to [\forall G(Gηx \equiv Gηy) \to x\,{=}\, y]$
 
 It is then straightforward to formulate a general principle of identity, as we did in the case of the set theory $Z$:
 
-**General Principle of Identity**: $$\begin{align*} &x = y \eqdef [\mathit{Number}(x)\amp \mathit{Number}(y) \amp \forall F(Fηx \equiv Fηy)] \:\lor \\ &\quad [\neg \mathit{Number}(x) \amp \neg \mathit{Number}(y) \amp \forall F(Fx\equiv Fy)] \end{align*}$$
+**General Principle of Identity**: $$\begin{align*} &x = y \: =_{\mathit{df}} \, [\mathit{Number}(x)\mathbin{\&} \mathit{Number}(y) \mathbin{\&} \forall F(Fηx \equiv Fηy)] \:\lor \\ &\quad [\neg \mathit{Number}(x) \mathbin{\&} \neg \mathit{Number}(y) \mathbin{\&} \forall F(Fx\equiv Fy)] \end{align*}$$
 
 This formulation of Frege Arithmetic, in terms of Numbers and the General Principle of Identity, puts the Julius Caesar problem (described above) into better perspective; the condition ‘$\#F = x$’ is defined for arbitrary concepts $F$ and objects $x$. It openly faces the epistemological questions head-on: Do we know that Numbers is true, and if so, how? This is where philosophers need to concentrate their energies. [For a reconstruction of Frege Arithmetic with a more general version of the special instantiation relation η, see Zalta 1999.][^zalta-1999]
 
@@ -991,11 +991,11 @@ For a more complete description of Frege’s notation, see R. Cook’s Appendix 
 
 [^note-2]: For those who would like a strictly faithful understanding of Frege’s definition of membership in **Gg I**, §34, a more exact representation would be to use the definite description operator *ι* and to cast Frege’s definition as follows, where the symbol $\in$ replaces Frege’s symbol $\frown$ and where $G$ is any unary function symbol:
 
-$x\in y \eqdef \iota\alpha\exists G (y\eqclose \epsilon G \, \amp\, G(x)\! =\! \alpha )$
+$x\in y \: =_{\mathit{df}} \, \iota\alpha\exists G (y\,{=}\, \epsilon G \, \mathbin{\&}\, G(x)\! =\! \alpha )$
 
 What’s being defined here is the value of the function $x\in y$. And Frege defines it as: *the* object *α* such that there exists a function $G$ for which $y$ is the course-of-values for $G$ and *α* is the value of $G$ for the argument $x$. If we restrict this definition to those functions that are concepts, (a) the course of values $y$ becomes an extension of a concept, and (b) the object *α* in Frege’s definiens is a truth value and, indeed, signifies the truth-value The True when $x$ falls under the concept $G$. So the claim $G(x) = \alpha$ in Frege’s definition can be represented by the predication $Gx$. That means the variable *α* is no longer needed and so we can transform Frege’s term definition that identifies the value of the denoting term ‘$x\in y$’ to a formula definition that gives truth conditions for the formula ‘$x \in y$’. We eliminate the variable-binding description operator and the variable *α* from Frege’s definiens, so that the definiens in Frege’s definition now becomes:
 
-$x\in y \eqdef \exists G (y\eqclose \epsilon G \amp G(x))$
+$x\in y \: =_{\mathit{df}} \, \exists G (y\,{=}\, \epsilon G \mathbin{\&} G(x))$
 
 In other words, $x$ is an element of $y$ if and only if $y$ is the extension of some concept $G$ such that $Gx$. And this is the definition we’ve used in the text.
 
@@ -1005,13 +1005,13 @@ In other words, $x$ is an element of $y$ if and only if $y$ is the extension of 
 
 [^note-5]: The reason this is weaker than Frege’s definition is that his definition of equinumerosity requires any witness $R$ to the equinumerosity of *F* and *G* to be (globally) functional and one-to-one, where:
 
-* $R$ is *functional* $\eqdef$ $\forall x\forall y\forall z (Rxy \amp Rxz \to y=z)$
-* $R$ is *one-to-one* $\eqdef$ $\forall x\forall y\forall z (Rxz \amp Ryz \to x=y)$
+* $R$ is *functional* $\: =_{\mathit{df}} \,$ $\forall x\forall y\forall z (Rxy \mathbin{\&} Rxz \to y=z)$
+* $R$ is *one-to-one* $\: =_{\mathit{df}} \,$ $\forall x\forall y\forall z (Rxz \mathbin{\&} Ryz \to x=y)$
 
 That is, in **Gl** (§§71, 72), Frege says that *F* and *G* are equinumerous just in case:
 
 > *R* is functional & *R* is one-to-one &
-> $\forall x(Fx \to \exists y(Gy \amp Rxy)) \amp \forall y(Gy \to \exists x(Fx \amp Rxy)) $
+> $\forall x(Fx \to \exists y(Gy \mathbin{\&} Rxy)) \mathbin{\&} \forall y(Gy \to \exists x(Fx \mathbin{\&} Rxy)) $
 
 This is stronger than the definition of equinumerosity we’ve given in the text. The definition we’ve given doesn’t require $R$ to be functional generally; *R* might fail to be functional with respect to any non-$F$ objects it might relate to other things. For example, if *a* is a non-*F* object and *b* and *c* are distinct non-*G* objects, then *R* can witness the equinumerosity of *F* and *G* in the sense that we’ve defined in the text even though *R* relates the non-*F* object *a* to both the non-*G* objects *b* and *c*. But that is ruled out by Frege’s definition.
 
@@ -1027,7 +1027,7 @@ The idea in Hume does bear some resemblance to the principle Frege constructs, a
 
 [^note-7]: We call this an implicit or contextual definition rather than an explicit definition because the notation $\#F$ can only be eliminated when it appears in a context of the form ‘$\#F = \#G$’. By contrast, an explicit definition would take the form:
 
-$\#F \eqdef$ the object $x$ such that $\phi(x,F)$,
+$\#F \: =_{\mathit{df}} \,$ the object $x$ such that $\phi(x,F)$,
 
 where $\phi (x,F)$ is some condition on $x$ and $F$. This would allow us to eliminate the $\#F$ no matter what context it appears in. We shall examine Frege’s attempt to give such a definition momentarily.
 
@@ -1039,19 +1039,19 @@ The reader might also find the following observation by W. Demopoulos useful (fr
 
 > The characterization ‘Frege-Russell’ slurs over the fact that for Russell, the number associated with a set (concept of first level) is an entity of higher type than the set itself. Beginning with individuals – entities of lowest type – we proceed first to sets of individuals and then to classes of such sets (corresponding to Frege’s concepts of second level). For Russell, numbers, being classes, are of higher type than sets. But for Frege, extensions, and therefore numbers, belong to the totality of objects *whatever the level of concept with which they are associated*. Thus, while Russell and Frege both subscribe to *some* version of Hume’s Principle, their conceptions of the logical form of the cardinality operator, and therefore, that of the principle itself, are quite different: the operator is type *raising* for Russell [since it takes us from a set to a class], and type *lowering* for Frege [since it takes a concept (set) to an object (individual)]. This difference is fundamental, since it enables Frege to establish – on the basis of Hume’s principle – those of the Peano-Dedekind axioms of arithmetic which assert that the system of natural numbers is Dedekind infinite. By contrast, when the cardinality operator is type raising, Hume’s principle is rather weak, allowing for models of every finite power.
 
-[^note-9]: The higher-order version of the Law of Extensions asserts that a concept G is a member of the extension of the second-order concept *concept equinumerous to F* iff $G$ is equinumerous to $F$. If we temporarily suppose that we can have higher-order *λ*-expressions of the form $[\lambda H \, H\apprxclose F]$, then we could represent the extension of the second-order concept just described as:
+[^note-9]: The higher-order version of the Law of Extensions asserts that a concept G is a member of the extension of the second-order concept *concept equinumerous to F* iff $G$ is equinumerous to $F$. If we temporarily suppose that we can have higher-order *λ*-expressions of the form $[\lambda H \, H\,{\approx}\, F]$, then we could represent the extension of the second-order concept just described as:
 
-$\epsilon[\lambda H\, H\apprxclose F]$
+$\epsilon[\lambda H\, H\,{\approx}\, F]$
 
 Then, the higher-order law of extensions would be formalizable as follows:
 
-$G \in \epsilon[\lambda H\, H\apprxclose F] \equivwide G\apprxclose F$
+$G \in \epsilon[\lambda H\, H\,{\approx}\, F] \,\equiv\, G\,{\approx}\, F$
 
 This principle is used implicitly on several occasions in the derivation of Hume’s Principle in **Gl**. Those readers who read the material on the derivation of Hume’s Principle in **Gg** will see that this principle gets reformulated as the Lemma to the Proof of Hume’s Principle.
 
 [^note-10]: Strictly speaking, we should represent this concept as follows:
 
-$[\lambda z \, [\lambda y \, Ayp]z \amp z\neq r]$
+$[\lambda z \, [\lambda y \, Ayp]z \mathbin{\&} z\neq r]$
 
 But we have applied the following instance of *λ*-Conversion to the first conjunct within the matrix of the *λ*-expression:
 
@@ -1059,7 +1059,7 @@ $[\lambda y \, Ayp]z\equiv Azp$
 
 We thereby simplify the entire expression to:
 
-$[\lambda z \, Azp\amp z\neq r]$
+$[\lambda z \, Azp\mathbin{\&} z\neq r]$
 
 [^note-11]: The Facts numbered 3, 4, 5, and 6 correspond to Theorems 123, 124, 128, and 129, respectively, in **Gg I**. Facts 1, 5, and 7 correspond to Propositions 91, 84, and 98, respectively, in Part III of **Begr**.
 
@@ -1097,11 +1097,11 @@ $R^{*}(a,b)\rightarrow(\mathit{Her}(F,R)\rightarrow (\forall z(Raz\rightarrow Fz
 
 Now if we gather the 3 antecedents of the conditionals into a conjunction, we get the equivalent formula:
 
-$[R^{*}(a,b)\amp \mathit{Her}(F,R)\amp \forall z(Raz\rightarrow Fz)]\rightarrow Fb$
+$[R^{*}(a,b)\mathbin{\&} \mathit{Her}(F,R)\mathbin{\&} \forall z(Raz\rightarrow Fz)]\rightarrow Fb$
 
 Finally, if we switch the 2nd and 3rd conjuncts in the antecedent, and replace ‘$a$’ by ‘$x$’ and replace ‘$b$’ by ‘$y$’, we get:
 
-$[R^{*}(x,y)\amp \forall z(Rxz\rightarrow Fz)\amp \mathit{Her}(F,R)]\rightarrow Fy$
+$[R^{*}(x,y)\mathbin{\&} \forall z(Rxz\rightarrow Fz)\mathbin{\&} \mathit{Her}(F,R)]\rightarrow Fy$
 
 And this is our Fact 3.
 
@@ -1109,11 +1109,11 @@ And this is our Fact 3.
 
 [^note-14]: A relation $R$ is one-to-one (‘*R* is 1-1’) just in case it satisfies the following condition:
 
-$Rxz\amp Ryz\rightarrow x=y$
+$Rxz\mathbin{\&} Ryz\rightarrow x=y$
 
 So Fact 8 in the text is a fact about the weak ancestral whenever the relation R in question is 1-1. We shall prove that the Predecessor relation is 1-1 in the third subsection of Section 5. Then Fact 8 and the fact that Predecessor is 1-1 will both play a crucial role in the proof that every number has a successor.
 
-To prove Fact 8, assume that $R^{*}(a,b), Rcb$ and that $R$ is 1-1. We want to show $R^{+}(a,c)$. Now by Fact 5 concerning the weak ancestral, we know that it follows from $R^{*}(a,b)$ that $\exists z[R^{+}(a,z)\amp Rzb]$. So call an arbitrary such object ‘$d$’. So we know $R^{+}(a,d)\amp Rdb$. Now since $R$ is 1-1, it follows from $Rdb$ and $Rcb$, that $c=d$. So, $R^{+}(a,c)$, which is what we had to show.
+To prove Fact 8, assume that $R^{*}(a,b), Rcb$ and that $R$ is 1-1. We want to show $R^{+}(a,c)$. Now by Fact 5 concerning the weak ancestral, we know that it follows from $R^{*}(a,b)$ that $\exists z[R^{+}(a,z)\mathbin{\&} Rzb]$. So call an arbitrary such object ‘$d$’. So we know $R^{+}(a,d)\mathbin{\&} Rdb$. Now since $R$ is 1-1, it follows from $Rdb$ and $Rcb$, that $c=d$. So, $R^{+}(a,c)$, which is what we had to show.
 
 [^note-15]: See the work by Wright cited in the Bibliography for a defense of something like this position. Wright justifies this position on Fregean grounds by appealing to Frege’s Context Principle, which asserts that a word has no meaning (reference) except in the context of a proposition (truth).
 

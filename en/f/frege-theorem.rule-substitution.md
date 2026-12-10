@@ -14,9 +14,9 @@ To see the intent of this rule, first consider the following theorem of (Frege�
 
 $$\tag{A} \forall x(Fx \equiv Fx)$$
 
-Now Frege’s Rule of Substitution is intended to allow us to substitute complex formulas with a free variable x for ‘ $Fx$’. So, for example, we are allowed substitute the formula ‘ $Ox \amp x > 5$’ (‘ $x$ is odd and $x$ is greater than $5$’) for ‘ $Fx$’ in (A) to derive the following from (A):
+Now Frege’s Rule of Substitution is intended to allow us to substitute complex formulas with a free variable x for ‘ $Fx$’. So, for example, we are allowed substitute the formula ‘ $Ox \mathbin{\&} x > 5$’ (‘ $x$ is odd and $x$ is greater than $5$’) for ‘ $Fx$’ in (A) to derive the following from (A):
 
-$$\tag{B} \forall x[(Ox \amp x > 5)\equiv (Ox \amp x > 5)]$$
+$$\tag{B} \forall x[(Ox \mathbin{\&} x > 5)\equiv (Ox \mathbin{\&} x > 5)]$$
 
 Inferences such as this will be valid no matter what complex formula with $x$ free we substitute for $Fx$ in our universal claim (A). This is the idea behind Frege’s Rule of Substitution.
 

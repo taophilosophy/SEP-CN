@@ -48,7 +48,7 @@ Every sentence can be transformed into an equivalent sentence of the form $Fa$. 
 
 One can reconstruct Gödel’s proof in the form of an “official” logical inference. (The reconstruction below stems essentially from Neale (1995: 777—779, 789), although the exact formulation is somewhat different). Making use of the introduced notation, it is possible to prove that for any true sentences $A$ and $B$, $[A] = [B]$. For this an additional rule of inference governing the description operator will be needed:
 
-$$ \iota\dd\textsc{INTR}: \frac{A(x/a)}{a=(\iota x)(x=a \land A(x))} $$
+$$ \iota\textrm{-}{\scriptsize\textrm{INTR}}: \frac{A(x/a)}{a=(\iota x)(x=a \land A(x))} $$
 
 where $a$ is a singular term, $A (x)$ is a sentence containing at least one free occurrence of the variable $x$, and $A(x/a)$ is the result of replacing every occurrence of $x$ in $A(x)$ by $a$.
 
@@ -56,7 +56,7 @@ Note the close connection between this rule and (A1). As Neale (1995: 789) obser
 
 Another inference rule, which allows substitution for definite descriptions, is also taken from Neale (1995: 787):
 
-$$ \begin{array}{cccc} \iota\dd\textsc{SUB} & (\iota x)\phi = (\iota x) \psi & (\iota x)\phi = a & (\iota x)\phi = a \\ &\frac{A((\iota x)\phi)}{A((\iota x)\psi)} & \frac{A((\iota x)\phi)}{A(a)} & \frac{A(a)}{A((\iota x)\phi)} \end{array} $$
+$$ \begin{array}{cccc} \iota\textrm{-}{\scriptsize\textrm{SUB}} & (\iota x)\phi = (\iota x) \psi & (\iota x)\phi = a & (\iota x)\phi = a \\ &\frac{A((\iota x)\phi)}{A((\iota x)\psi)} & \frac{A((\iota x)\phi)}{A(a)} & \frac{A(a)}{A((\iota x)\phi)} \end{array} $$
 
 where in an expression of the form $\frac{A(y)}{A(z)}$ $A(z)$ is the result of replacing at least one occurrence of $y$ in $A(y)$ by $z$.
 
@@ -66,7 +66,7 @@ $$ \begin{gather} Fa \tag{G1}\\ a \ne b \tag{G2}\\ Gb \tag{G3}\\ \end{gather} $$
 
 Then one can proceed as follows:
 
-$$ \begin{align} a&=(\iota x)(x=a \wedge Fx) \quad\quad \textrm{G1}, \iota\dd\textsc{INTR}\tag{G4}\\ a&=(\iota x)(x=a \wedge x \ne b) \quad\quad\textrm{G2}, \iota\dd\textsc{INTR}\tag{G5}\\ b& =(\iota x)(x=b \wedge Gx) \quad\quad\textrm{G3}, \iota\dd\textsc{INTR}\tag{G6}\\ b&=(\iota x)(x=b \wedge a \ne x) \quad\quad\textrm{G2}, \iota\dd\textsc{INTR}\tag{G7}\\ (\iota x)(x=a \wedge Fx)& =(\iota x)(x=a \wedge x \ne b) \quad\quad\textrm{G4, G5}, \iota\dd\textsc{SUB}\tag{G8}\\ (\iota x)(x=b \wedge Gx)& =(\iota x)(x=b \wedge a \ne x) \quad\quad\textrm{G6, G7}, \iota\dd\textsc{SUB}\tag{G9}\\ [Fa] & = [a=(\iota x)(x=a \wedge Fx)] \quad\quad\textrm{(A1)}\tag{G10}\\ [a \ne b] & = [a=(\iota x)(x=a \wedge x \ne b)] \quad\quad\textrm{(A1)}\tag{G11}\\ [Fa] & = [a=(\iota x)(x=a \wedge x \ne b)] \quad\quad\textrm{G8, G10}, \iota\dd\textsc{SUB}\tag{G12}\\ [Fa] & = [a \ne b] \quad\quad \text{G11, G12}, \textit{Transitivity of} =\tag{G13}\\ [Gb] & = [b=(\iota x)(x=b \wedge Gx)] \quad\quad\textrm{(A1)}\tag{G14}\\ [a \ne b] & = [b=(\iota x)(x=b \wedge a \ne x)] \quad\quad\textrm{(A1)}\tag{G15}\\ [Gb] & = [b=(\iota x)(x=b \wedge x \ne a)] \quad\quad\textrm{G9, G14}, \iota\dd\textsc{SUB}\tag{G16}\\ [Gb] & = [a \ne b] \quad\quad\textrm{G15, G16}, \textit{Transitivity of} =\tag{G17}\\ [Fa] & = [Gb] \quad\quad\textrm{G13, G17}, \textit{Transitivity of} =\tag{G18}\\ \end{align} $$
+$$ \begin{align} a&=(\iota x)(x=a \wedge Fx) \quad\quad \textrm{G1}, \iota\textrm{-}{\scriptsize\textrm{INTR}}\tag{G4}\\ a&=(\iota x)(x=a \wedge x \ne b) \quad\quad\textrm{G2}, \iota\textrm{-}{\scriptsize\textrm{INTR}}\tag{G5}\\ b& =(\iota x)(x=b \wedge Gx) \quad\quad\textrm{G3}, \iota\textrm{-}{\scriptsize\textrm{INTR}}\tag{G6}\\ b&=(\iota x)(x=b \wedge a \ne x) \quad\quad\textrm{G2}, \iota\textrm{-}{\scriptsize\textrm{INTR}}\tag{G7}\\ (\iota x)(x=a \wedge Fx)& =(\iota x)(x=a \wedge x \ne b) \quad\quad\textrm{G4, G5}, \iota\textrm{-}{\scriptsize\textrm{SUB}}\tag{G8}\\ (\iota x)(x=b \wedge Gx)& =(\iota x)(x=b \wedge a \ne x) \quad\quad\textrm{G6, G7}, \iota\textrm{-}{\scriptsize\textrm{SUB}}\tag{G9}\\ [Fa] & = [a=(\iota x)(x=a \wedge Fx)] \quad\quad\textrm{(A1)}\tag{G10}\\ [a \ne b] & = [a=(\iota x)(x=a \wedge x \ne b)] \quad\quad\textrm{(A1)}\tag{G11}\\ [Fa] & = [a=(\iota x)(x=a \wedge x \ne b)] \quad\quad\textrm{G8, G10}, \iota\textrm{-}{\scriptsize\textrm{SUB}}\tag{G12}\\ [Fa] & = [a \ne b] \quad\quad \text{G11, G12}, \textit{Transitivity of} =\tag{G13}\\ [Gb] & = [b=(\iota x)(x=b \wedge Gx)] \quad\quad\textrm{(A1)}\tag{G14}\\ [a \ne b] & = [b=(\iota x)(x=b \wedge a \ne x)] \quad\quad\textrm{(A1)}\tag{G15}\\ [Gb] & = [b=(\iota x)(x=b \wedge x \ne a)] \quad\quad\textrm{G9, G14}, \iota\textrm{-}{\scriptsize\textrm{SUB}}\tag{G16}\\ [Gb] & = [a \ne b] \quad\quad\textrm{G15, G16}, \textit{Transitivity of} =\tag{G17}\\ [Fa] & = [Gb] \quad\quad\textrm{G13, G17}, \textit{Transitivity of} =\tag{G18}\\ \end{align} $$
 
 The inference can be easily repeated if instead of G2 we take its non-negated form $a=b$. That is, in any case (in view of the assumption that sentences do designate) $Fa$ and $Gb$ must have one and the same designation. But $Fa$ and $Gb$ may be completely different sentences having nothing (of semantic relevance) in common, except that they are both true, as had been assumed, such as “Socrates is wise” and “Mount Everest is high”. Then, taking into account the assumption (A2), one can easily extend this claim to any true sentences $A$ and $B$.
 

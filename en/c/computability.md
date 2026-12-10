@@ -200,15 +200,15 @@ For an input, $w$, let $n = \lvert w\rvert$ be the length of $w$. Following [Har
 
 For any function $T : \mathbf{N} \rightarrow \mathbf{N}$, let
 
-$$ \TIME[T(n)] = \{ A \mid A = L(M) \text{ for some } M \text{ that runs in time } T(n)\}. $$
+$$ {\mathrm{TIME}}[T(n)] = \{ A \mid A = L(M) \text{ for some } M \text{ that runs in time } T(n)\}. $$
 
-Alan Cobham and Jack Edmonds identified the complexity class, $\P$, of problems recognizable in some polynomial amount of time, as being an excellent mathematical wrapper of the class of feasible problems—those problems all of whose moderately-sized instances can be feasibly recognized,
+Alan Cobham and Jack Edmonds identified the complexity class, ${\mathrm{P}}$, of problems recognizable in some polynomial amount of time, as being an excellent mathematical wrapper of the class of feasible problems—those problems all of whose moderately-sized instances can be feasibly recognized,
 
-$$ \P = \bigcup_{i=1,2,\ldots} \TIME[n^{i}] $$
+$$ {\mathrm{P}} = \bigcup_{i=1,2,\ldots} {\mathrm{TIME}}[n^{i}] $$
 
-Any problem not in $\P$ is certainly not feasible. On the other hand, natural problems that have algorithms in $\P$, tend to eventually have algorithms discovered for them that are actually feasible.
+Any problem not in ${\mathrm{P}}$ is certainly not feasible. On the other hand, natural problems that have algorithms in ${\mathrm{P}}$, tend to eventually have algorithms discovered for them that are actually feasible.
 
-Many important complexity classes besides P have been defined and studied; a few of these are $\NP$, $\PSPACE$, and $\EXPTIME$. $\PSPACE$ consists of those problems solvable using some polynomial amount of memory space. $\EXPTIME$ is the set of problems solvable in time $2^{p(n)}$ for some polynomial, $p$.
+Many important complexity classes besides P have been defined and studied; a few of these are ${\mathrm{NP}}$, ${\mathrm{PSPACE}}$, and ${\mathrm{EXPTIME}}$. ${\mathrm{PSPACE}}$ consists of those problems solvable using some polynomial amount of memory space. ${\mathrm{EXPTIME}}$ is the set of problems solvable in time $2^{p(n)}$ for some polynomial, $p$.
 
 Perhaps the most interesting of the above classes is NP: nondeterministic polynomial time. The definition comes not from a real machine, but rather a mathematical abstraction. A nondeterministic Turing machine, $N$, makes a choice (guess) of one of two possible actions at each step. If, on input $w$, some sequence of these choices leads to acceptance, then we say that $\mathbf{N}$ accepts $w$, and we say the *nondeterministic time* taken by $\mathbf{N}$ on input $w$, is just the number of steps taken in the sequence that leads to acceptance. A nondeterministic machine is not charged for all the other possible choices it might have made, just the single sequence of correct choices.
 
@@ -244,11 +244,11 @@ Feder and Vardi’s conjecture led to an extremely productive research program. 
 
 The reason that the class NP is so well studied is that a large number of important practical problems are NP complete, including Subset Sum. None of these problems is known to have an algorithm that is faster than exponential time, although some NP-complete problems admit feasible approximations to their solutions.
 
-A great deal remains open about computational complexity. We know that strictly more of a particular computational resource lets us solve strictly harder problems, e.g. $\TIME[n]$ is strictly contained in $\TIME[n^{1.01}]$ and similarly for $\SPACE$ and other measures. However, the trade-offs between different computational resources is still quite poorly understood. It is obvious that $\P$ is contained in $\NP$. Furthermore, $\NP$ is contained in $\PSPACE$ because in $\PSPACE$ we can systematically try every single branch of an $\NP$ computation, reusing space for the successive branches, and accepting if any of these branches lead to acceptance. $\PSPACE$ is contained in $\EXPTIME$ because if a $\PSPACE$ machine takes more than exponential time, then it has exactly repeated some configuration so it must be in an infinite loop. The following are the known relationships between the above classes:
+A great deal remains open about computational complexity. We know that strictly more of a particular computational resource lets us solve strictly harder problems, e.g. ${\mathrm{TIME}}[n]$ is strictly contained in ${\mathrm{TIME}}[n^{1.01}]$ and similarly for ${\mathrm{SPACE}}$ and other measures. However, the trade-offs between different computational resources is still quite poorly understood. It is obvious that ${\mathrm{P}}$ is contained in ${\mathrm{NP}}$. Furthermore, ${\mathrm{NP}}$ is contained in ${\mathrm{PSPACE}}$ because in ${\mathrm{PSPACE}}$ we can systematically try every single branch of an ${\mathrm{NP}}$ computation, reusing space for the successive branches, and accepting if any of these branches lead to acceptance. ${\mathrm{PSPACE}}$ is contained in ${\mathrm{EXPTIME}}$ because if a ${\mathrm{PSPACE}}$ machine takes more than exponential time, then it has exactly repeated some configuration so it must be in an infinite loop. The following are the known relationships between the above classes:
 
-$$ \P \subseteq \NP \subseteq \PSPACE \subseteq \EXPTIME $$
+$$ {\mathrm{P}} \subseteq {\mathrm{NP}} \subseteq {\mathrm{PSPACE}} \subseteq {\mathrm{EXPTIME}} $$
 
-However, while it seems clear that $\P$ is strictly contained in $\NP$, that $\NP$ is strictly contained in $\PSPACE$, and that $\PSPACE$ is strictly contained in $\EXPTIME$, none of these inequalities has been proved. In fact, it is not even known that $\P$ is different from $\PSPACE$, nor that $\NP$ is different from $\EXPTIME$. The only known proper inclusion from the above is that $\P$ is strictly contained in $\EXPTIME$. The remaining questions concerning the relative power of different computational resources are fundamental unsolved problems in the theory of computation.
+However, while it seems clear that ${\mathrm{P}}$ is strictly contained in ${\mathrm{NP}}$, that ${\mathrm{NP}}$ is strictly contained in ${\mathrm{PSPACE}}$, and that ${\mathrm{PSPACE}}$ is strictly contained in ${\mathrm{EXPTIME}}$, none of these inequalities has been proved. In fact, it is not even known that ${\mathrm{P}}$ is different from ${\mathrm{PSPACE}}$, nor that ${\mathrm{NP}}$ is different from ${\mathrm{EXPTIME}}$. The only known proper inclusion from the above is that ${\mathrm{P}}$ is strictly contained in ${\mathrm{EXPTIME}}$. The remaining questions concerning the relative power of different computational resources are fundamental unsolved problems in the theory of computation.
 
 The following diagram maps out all the complexity classes we have discussed and a few more as well. The diagram comes from work in Descriptive Complexity [Immerman, 1999][^immerman-1999] which shows that all important complexity classes have descriptive characterizations. Fagin began this field by proving that NP = SO$\exists$, i.e., a property is in NP iff it is expressible in second-order existential logic [Fagin, 1974][^fagin-1974].
 

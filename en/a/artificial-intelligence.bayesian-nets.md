@@ -10,13 +10,13 @@ To explain Bayesian networks, and to provide a contrast between Bayesian probabi
 
 <table> <tr> <td></td> <td colspan="2"><i>weapon</i></td> <td colspan="2">$\lnot$<i>weapon</i></td> </tr> <tr> <td></td> <td><i>intuition</i></td> <td>$\lnot$<i>intuition</i></td> <td><i>intuition</i></td> <td>$\lnot$<i>intuition</i></td> </tr> <tr> <td><i>guilty</i></td> <td>0.208</td> <td>0.016</td> <td>0.072</td> <td>0.008</td> </tr> <tr> <td>$\lnot$<i>guilty</i></td> <td>0.013</td> <td>0.063</td> <td>0.134</td> <td>0.486</td> </tr> </table>
 
-*Joint Distribution for $\mathbf{P}(\Guilty,\Weapon,\Intuition)$*
+*Joint Distribution for $\mathbf{P}({\mathit Guilty},{\mathit Weapon},{\mathit Intuition})$*
 
-Were we to add the aforeintroduced discrete random variable $\PriceTChina$, we would of course have 40 events, corresponding in tabular form to the preceding table associated with each of the five possible values of $\PriceTChina$. That is, there are 40 events in
+Were we to add the aforeintroduced discrete random variable ${\mathit PriceTChina}$, we would of course have 40 events, corresponding in tabular form to the preceding table associated with each of the five possible values of ${\mathit PriceTChina}$. That is, there are 40 events in
 
-$$ \P(\Guilty, \Weapon, \Intuition, \PriceTChina) $$
+$$ \mathbf{P}({\mathit Guilty}, {\mathit Weapon}, {\mathit Intuition}, {\mathit PriceTChina}) $$
 
-Bayesian networks provide a economical way to represent the situation. Such networks are directed, acyclic graphs in which nodes correspond to random variables. When there is a directed link from node $N_i$ to node $N_j$, we say that $N_i$ is the **parent** of $N_j$. With each node $N_i$ there is a corresponding conditional probability distribution $$ P\left(N_i \ggiven Parents\left(N_i\right)\right) $$
+Bayesian networks provide a economical way to represent the situation. Such networks are directed, acyclic graphs in which nodes correspond to random variables. When there is a directed link from node $N_i$ to node $N_j$, we say that $N_i$ is the **parent** of $N_j$. With each node $N_i$ there is a corresponding conditional probability distribution $$ P\left(N_i \mathrel{\big\vert} Parents\left(N_i\right)\right) $$
 
 where, of course, $Parents(N_i)$ denotes the parents of $N_i$. The following figure shows such a network for the case we have been considering. The specific probability information is omitted; readers should at this point be able to readily calculate it using the machinery provided above.
 
@@ -30,13 +30,13 @@ $$ P\left(N_1=n_1 \land \ldots \land N_n=n_n\right) $$
 
 and abbreviated as $P(n_1, \ldots, n_n)$. Where $parents(N_i)$ denotes the specific assignments to the variables in the set of all parents of $N_i$, we can use a Bayesian net to produce the value of any entry via this equation:
 
-$$ \prod_{i=1}^{n} P\left(n_i \ggiven parents(N_i)\right) $$
+$$ \prod_{i=1}^{n} P\left(n_i \mathrel{\big\vert} parents(N_i)\right) $$
 
 In our murder example above, assume we want to compute $P\left(guilty, \lnot weapon, \lnot intuition, PriceTChina =5\right)$. We would use the following equation to do so.
 
-$$\begin{align*} P\Big(guilty, &\lnot weapon, \lnot intuition, PriceTChina =5\Big) = \\ &P\left(guilty\right) P\left(\lnot weapon \ggiven guilty \right) \times \\ &P\left(\lnot intuition \ggiven guilty \right) \times \\ &P\left(PriceTChina =5\right) \end{align*}$$
+$$\begin{align*} P\Big(guilty, &\lnot weapon, \lnot intuition, PriceTChina =5\Big) = \\ &P\left(guilty\right) P\left(\lnot weapon \mathrel{\big\vert} guilty \right) \times \\ &P\left(\lnot intuition \mathrel{\big\vert} guilty \right) \times \\ &P\left(PriceTChina =5\right) \end{align*}$$
 
-The Bayes net for the problem is shown fleshed out below. The values in the Bayes net below were computed using the table for the joint distribution of $\mathbf{P}(\Guilty,\Weapon,\Intuition)$ given above.[^note-b1]
+The Bayes net for the problem is shown fleshed out below. The values in the Bayes net below were computed using the table for the joint distribution of $\mathbf{P}({\mathit Guilty},{\mathit Weapon},{\mathit Intuition})$ given above.[^note-b1]
 
 ![Same network as above with conditional probability tables](../assets/artificial-intelligence/guilty_baysiannet2.png)
 

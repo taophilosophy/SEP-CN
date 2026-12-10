@@ -216,7 +216,7 @@ $\{x: Gx\}$ is abstract,
 
 is analyzed as something that can be rendered informally as:
 
-There is a *φ* such that for all $x~Gx$ if and only if $\phi x \amp \phi$ is abstract,
+There is a *φ* such that for all $x~Gx$ if and only if $\phi x \mathbin{\&} \phi$ is abstract,
 
 where *φ* is a variable for propositional functions. (See Russell 1910, 72, 188. For a formalization of this analysis in modern notation, see section 9 of the entry on the notation of [*Principia Mathematica*](../p/pm-notation.md). For further discussion of Russell’s theory of denoting phrases and its role in the elimination of classes and other paradoxical entities, see Urquhart 1994, Kaplan 2005, and Klement 2010a,b.) Of course, eliminating classes does not address the predicational version of Russell’s paradox. What is required, then, is a principle governing propositional functions that can block the paradox. Eventually, Russell would settle on the *vicious circle principle*, to which we return below. First, however, he considered another kind of no-classes theory – the aforementioned substitutional theory (Russell 1906, 1907)[^russell-1906][^russell-1907].
 

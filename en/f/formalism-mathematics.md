@@ -160,7 +160,7 @@ adding (italics are Carnap’s) ‘*A structure of this kind fulfils, simultaneo
 
 But what is to stop us freely stipulating, in accordance with the principle of tolerance, ‘bridge principles’ for operators which proof-theoretically behave like numerical operators— ‘the number of *φ*’s’—via their definitional occurrence in formulations of arithmetic axioms and where the bridge principles include the likes of:
 
-$$\begin{align} \text{the number of }\phi\text{s} &= 0 \leftrightarrow \exists x(\phi x \amp{\sim}\exists y(\phi y \amp y \ne x)) \\ \text{the number of }\phi\text{s} &= 1 \leftrightarrow{\sim}\exists x\phi x\, ? \end{align}$$
+$$\begin{align} \text{the number of }\phi\text{s} &= 0 \leftrightarrow \exists x(\phi x \mathbin{\&}{\sim}\exists y(\phi y \mathbin{\&} y \ne x)) \\ \text{the number of }\phi\text{s} &= 1 \leftrightarrow{\sim}\exists x\phi x\, ? \end{align}$$
 
 That is, we link the numeral for zero with a sentence stating there is exactly one entity of the appropriate type, the numeral for one with a sentence stating there are no such entities. If we do so, add the rules for standard decimal arithmetic, and then try to apply this calculus, disaster will ensue; but do we not need a *contentful* conservative extension result to show that for the calculi we do use, no disaster can occur?
 

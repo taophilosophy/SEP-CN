@@ -8,13 +8,13 @@ The *recursive functions* are a class of functions on the natural numbers studie
 
 This process may be illustrated by considering the familiar factorial function $x!$—i.e., the function which returns the product $1 \times 2 \times \ldots \times x$ if $x > 0$ and 1 otherwise. An alternative recursive definition of this function is as follows:
 
-$$\begin{align} \label{defnfact} \fact(0) & = 1 \\ \nonumber \fact(x+1) & = (x+1) \times \fact(x) \end{align}$$
+$$\begin{align} \label{defnfact} \textit{fact}(0) & = 1 \\ \nonumber \textit{fact}(x+1) & = (x+1) \times \textit{fact}(x) \end{align}$$
 
-Such a definition might at first appear circular in virtue of the fact that the value of $\fact(x)$ on the left hand side is defined in terms the same function on the righthand side. However a characteristic feature of recursive definitions is that they allow for the values of functions which they describe to be calculated by successively “unwinding” the clause for $x > 0$ until the clause for $x = 0$ (the so-called *base case*) is reached. For instance the value of $fact(4)$ may be calculated using the preceding definition as follows:
+Such a definition might at first appear circular in virtue of the fact that the value of $\textit{fact}(x)$ on the left hand side is defined in terms the same function on the righthand side. However a characteristic feature of recursive definitions is that they allow for the values of functions which they describe to be calculated by successively “unwinding” the clause for $x > 0$ until the clause for $x = 0$ (the so-called *base case*) is reached. For instance the value of $fact(4)$ may be calculated using the preceding definition as follows:
 
-$$\begin{align} \label{factcalc} \fact(4) &= 4 \times \fact(3) \\ & = 4 \times (3 \times \fact(2)) \nonumber \\ & = 4 \times (3 \times (2 \times \fact(1))) \nonumber \\ &=4 \times (3 \times (2 \times 1 \times (\fact(0)))) \nonumber \\ & = 4 \times (3 \times (2 \times (1 \times 1))) \nonumber \\ & = 24 \nonumber \\ \end{align}$$
+$$\begin{align} \label{factcalc} \textit{fact}(4) &= 4 \times \textit{fact}(3) \\ & = 4 \times (3 \times \textit{fact}(2)) \nonumber \\ & = 4 \times (3 \times (2 \times \textit{fact}(1))) \nonumber \\ &=4 \times (3 \times (2 \times 1 \times (\textit{fact}(0)))) \nonumber \\ & = 4 \times (3 \times (2 \times (1 \times 1))) \nonumber \\ & = 24 \nonumber \\ \end{align}$$
 
-Understood in this way, the defining equations (\\ref{defnfact}) provide an *algorithm* for computing $\fact(x)$—i.e., an effective procedure for calculating its values which can be carried out by a human or mechanical computing device within a finite number of steps. It is for this reason that a class of recursive definitions similar to that exemplified by (\\ref{defnfact})—i.e., the *general recursive functions*—were first employed as the mathematical model of computation on which recursive function theory was originally founded.
+Understood in this way, the defining equations (\\ref{defnfact}) provide an *algorithm* for computing $\textit{fact}(x)$—i.e., an effective procedure for calculating its values which can be carried out by a human or mechanical computing device within a finite number of steps. It is for this reason that a class of recursive definitions similar to that exemplified by (\\ref{defnfact})—i.e., the *general recursive functions*—were first employed as the mathematical model of computation on which recursive function theory was originally founded.
 
 Section 1 of this entry provides an overview of the foundational developments in logic and mathematics which led to the founding of recursive function theory in the 1930s. Section 2 surveys different forms of recursive definitions, inclusive of the *primitive* and *partial recursive functions* which are most central to the classical development of this subject. Section 3 provides an overview of computability theory, inclusive of the so-called *Recursion Theorem* (Section 3.4)—a result which highlights the centrality of recursion to computation in general as well as its relationship to self-reference. Subsequent updates to this entry will provide an overview of subrecursive hierarchies employed in proof theory and computer science as well as a more comprehensive treatment of contemporary computability theory.
 
@@ -121,7 +121,7 @@ From (\\ref{rep}) it follows that there exists a formula $\textrm{Prf}_{\mathsf{
 
 $$\textrm{Prov}_{\mathsf{P}}(y) =_{\textrm{df}} \exists x \textrm{Prf}_{\mathsf{P}}(x,y).$$
 
-Gödel famously named the latter formula $\sc{bew}(x)$ (for *beweisbar*) as it can be understood to express that there exists a proof from the axioms of $\mathsf{P}$ of the formula with Gödel number $y$. But unlike the other formulas representing primitive recursive relations which figure in its definition, $\textrm{Prov}_{\mathsf{P}}(x)$ contains an unbounded existential quantifier. And thus as Gödel is careful to observe, there is no reason to expect that it defines a primitive recursive relation.
+Gödel famously named the latter formula $\style{font-variant-caps: small-caps}{\text{bew}}(x)$ (for *beweisbar*) as it can be understood to express that there exists a proof from the axioms of $\mathsf{P}$ of the formula with Gödel number $y$. But unlike the other formulas representing primitive recursive relations which figure in its definition, $\textrm{Prov}_{\mathsf{P}}(x)$ contains an unbounded existential quantifier. And thus as Gödel is careful to observe, there is no reason to expect that it defines a primitive recursive relation.
 
 It is, nonetheless, this formula which Gödel uses to construct a sentence which is undecidable in $\mathsf{P}$. This can be accomplished by the application of the so-called *Diagonal Lemma* (see [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md#DiaSelRef)) which states that for every formula $\varphi(x)$ of $\mathsf{P}$, there exists a sentence $\psi_{\varphi}$ such that
 
@@ -152,7 +152,7 @@ One of Gödel’s goals was thus to provide a mathematical definition of the ter
 
 Already at the time of (1926), Hilbert had anticipated that it would be possible to formulate definitions of functions whose values could be computed in a recursive manner but which are not themselves primitive recursive. In order to illustrate how such a definition might be obtained, he presented a heuristic argument involving the following sequence of functions:
 
-$$\begin{align*} \alpha_0(x,y) &= x + 1 &\text{(successor)} \\ \alpha_1(x,y) &= x + y &\text{(addition)} \\ \alpha_2(x,y) &= x \times y &\text{(multiplication)} \\ \alpha_3(x,y) &= x^y &\text{(exponentiation)} \\ \alpha_4(x,y) &= \underbrace{x^{x^{\udots^x}}}_{y \textrm{ times}} &\text{(super-exponentiation)} \\ &\vdots \end{align*}$$
+$$\begin{align*} \alpha_0(x,y) &= x + 1 &\text{(successor)} \\ \alpha_1(x,y) &= x + y &\text{(addition)} \\ \alpha_2(x,y) &= x \times y &\text{(multiplication)} \\ \alpha_3(x,y) &= x^y &\text{(exponentiation)} \\ \alpha_4(x,y) &= \underbrace{x^{x^{\unicode{x22F0}^x}}}_{y \textrm{ times}} &\text{(super-exponentiation)} \\ &\vdots \end{align*}$$
 
 The functions in this sequence are defined so that $\alpha_{i+1}(x,y+1)$ is obtained by primitive recursion as $\alpha_i(\alpha_{i+1}(x,y),x)$, together with an appropriate base case. It thus makes sense to consider the function
 
@@ -192,7 +192,7 @@ $$\lambda y.\mathcal{Iter}(\beta(i),y)(\beta(i)(1)).$$
 
 With these definitions in place, it can now be verified that as $i$ varies over $\mathbb{N}$, $\beta(0), \beta(1), \ldots$ correspond to the following sequence of functions of increasing rate of growth:
 
-$$\begin{align*} \beta(0) & = \lambda x.x +1, \\ \beta(1) & = \lambda x.2 + (x + 3) - 3 = x+2, \\ \beta(2) & = \lambda x.2 \times x - 3, \\ \beta(3) & = \lambda x.2^{x+3} - 3, \\ \beta(4) &= \lambda x.\underbrace{2^{2^{\udots^2}}}_{x \textrm{ times}} - 3,\\ &\vdots \end{align*} $$
+$$\begin{align*} \beta(0) & = \lambda x.x +1, \\ \beta(1) & = \lambda x.2 + (x + 3) - 3 = x+2, \\ \beta(2) & = \lambda x.2 \times x - 3, \\ \beta(3) & = \lambda x.2^{x+3} - 3, \\ \beta(4) &= \lambda x.\underbrace{2^{2^{\unicode{x22F0}^2}}}_{x \textrm{ times}} - 3,\\ &\vdots \end{align*} $$
 
 This provides one means of defining what is now often called the *Péter function* (or also the *Ackermann-Péter function* ) as $\pi(i,x) = \lambda x.\beta(i)(x)$. $\pi(i,x)$ has the same order of growth as $\alpha_i(x,x)$ and it is possible to prove via the sort of argument sketched above that $\pi(i,x)$ is not primitive recursive (see, e.g., Péter 1967: ch. 9)[^péter-1967].
 
@@ -311,15 +311,15 @@ where $\ulcorner \cdot \urcorner$ is a Gödel numbering of the language of *φ* 
 
 **Proposition 1.1:** The characteristic functions of the following sets are not computable with respect to the relevant model:
 
-1. $\HP_T = \{\langle i,n \rangle : \text{the Turing machine \$T_i\$ halts on input \$n\$}\}$
-1. $\HP_L = \{\ulcorner M \urcorner : \text{the untyped \$\lambda\$-term \$M\$ has a normal form}\}$
-1. $\HP_{\textit{GR}} = \{\ulcorner \mathcal{E} \urcorner :$ the system of equations $\mathcal{E}$-term determines a general recursive function$\}$
+1. $\textit{HP}_T = \{\langle i,n \rangle : \text{the Turing machine \$T_i\$ halts on input \$n\$}\}$
+1. $\textit{HP}_L = \{\ulcorner M \urcorner : \text{the untyped \$\lambda\$-term \$M\$ has a normal form}\}$
+1. $\textit{HP}_{\textit{GR}} = \{\ulcorner \mathcal{E} \urcorner :$ the system of equations $\mathcal{E}$-term determines a general recursive function$\}$
 
-For instance, Part i of Proposition 1.1 shows that there is no Turing machine which outputs 1 if $T_i$ halts on $n$ and 0 otherwise. This is thus a formulation of Turing’s well-known [*unsolvability of the Halting Problem* (see the entry on Turing machines)](../t/turing-machine.md#HaltProbEnts). Part ii and iii would also now be described as expressing that the sets $\HP_T,$ $\HP_L,$ and $\HP_{\textit{GR}}$ are all *undecidable*. By taking into account the equivalence results summarized in Section 1.6, Proposition 1.1 thus shows that membership in these sets cannot be decided relative to *any* of the models in question.
+For instance, Part i of Proposition 1.1 shows that there is no Turing machine which outputs 1 if $T_i$ halts on $n$ and 0 otherwise. This is thus a formulation of Turing’s well-known [*unsolvability of the Halting Problem* (see the entry on Turing machines)](../t/turing-machine.md#HaltProbEnts). Part ii and iii would also now be described as expressing that the sets $\textit{HP}_T,$ $\textit{HP}_L,$ and $\textit{HP}_{\textit{GR}}$ are all *undecidable*. By taking into account the equivalence results summarized in Section 1.6, Proposition 1.1 thus shows that membership in these sets cannot be decided relative to *any* of the models in question.
 
 On this basis, Turing (for $\mathbf{T}$) and Church (for $\mathbf{L}$ and **GR**) then proved the following:
 
-**Proposition 1.2:** If $V$ were decidable (with respect to any of the models in question), then $\HP_T, \HP_L$, and $\HP_{GR}$ would be as well.
+**Proposition 1.2:** If $V$ were decidable (with respect to any of the models in question), then $\textit{HP}_T, \textit{HP}_L$, and $\textit{HP}_{GR}$ would be as well.
 
 The proofs which Turing and Church gave of these facts are constructive in the sense that they show how to effectively transform an individual instance of one of the models into a first-order formula such that the formula is valid if and only if the instance possesses the property in question—e.g., given a Turing machine $T_i$ and input $n \in \mathbb{N}$, we construct a formula $\varphi_{i,n}$ such that the computation $T_i(n)$ halts if and only if $\varphi_{i,n}$ is valid. This method thus anticipates the definition of *many-one reducibility* given in Section 3.5.1 below.
 
@@ -387,7 +387,7 @@ The full primitive recursion scheme generalizes (\\ref{prex1}) in two ways. Firs
 
 $$\begin{align} \label{prex2} h(0) & = n \\ \nonumber h(x+1) & = g(x,h(x)) \end{align}$$
 
-For instance, the definition of the factorial function $\fact(x)$ defined in the introduction to this entry can be obtained via (\\ref{prex2}) with $n = 1$ and
+For instance, the definition of the factorial function $\textit{fact}(x)$ defined in the introduction to this entry can be obtained via (\\ref{prex2}) with $n = 1$ and
 
 $$g(x_0,x_1) = mult(s(\pi^2_0(x_0, x_1)), \pi^2_1(x_0, x_1)).$$
 
@@ -479,9 +479,9 @@ Almost all number theoretic functions and relations encountered in ordinary math
 
 ##### a. Constant functions
 
-For each $k \in \mathbb{N}$ the constant *k*-function defined as $\const_k(x) = k$ is primitive recursive. In order to show this, we first define the constant 0-function by primitive recursion as follows:
+For each $k \in \mathbb{N}$ the constant *k*-function defined as $\textit{const}_k(x) = k$ is primitive recursive. In order to show this, we first define the constant 0-function by primitive recursion as follows:
 
-$$\begin{aligned} \const_0(0) & = \mathbf{0}\\ \const_0(x+1) & = \pi^{2}_{1}(x,const_{0}(x)) \end{aligned}$$
+$$\begin{aligned} \textit{const}_0(0) & = \mathbf{0}\\ \textit{const}_0(x+1) & = \pi^{2}_{1}(x,const_{0}(x)) \end{aligned}$$
 
 We may then define the constant *k*-function by repeated composition as
 
@@ -495,7 +495,7 @@ $$\begin{align} \label{exp} \textit{exp}(x,0) & = \overline{1}\\ \nonumber \text
 
 The super-exponentiation function
 
-$$x \uarrow y = \underbrace{x^{x^{\udots^x}}}_{y \textrm{ times}}$$
+$$x {\uparrow} y = \underbrace{x^{x^{\unicode{x22F0}^x}}}_{y \textrm{ times}}$$
 
 can be defined by primitive recursion in terms of repeated exponentiation as as follows:
 
@@ -503,7 +503,7 @@ $$\begin{align} \label{superexp} \textit{supexp}(x,0) & = \overline{1}\\ \nonumb
 
 The sequence of functions
 
-$$\begin{aligned} \alpha_0(x,y) & = x + y, \\ \alpha_1(x,y) & = x \times y, \\ \alpha_2(x,y) & = x^y, \\ \alpha_3(x,y) & = x \uarrow y, \\ &\vdots\\ \end{aligned}$$
+$$\begin{aligned} \alpha_0(x,y) & = x + y, \\ \alpha_1(x,y) & = x \times y, \\ \alpha_2(x,y) & = x^y, \\ \alpha_3(x,y) & = x {\uparrow} y, \\ &\vdots\\ \end{aligned}$$
 
 whose $i+1$st member is defined in terms of primitive recursion of the $i$th member form a hierarchy of functions whose values grow increasingly quickly in proportion to their inputs. While each function in this sequence is primitive recursive, we can also consider the function $\alpha(x,y)$ defined as $\alpha_x(y,y)$—a version of the so-called *Ackermann-Péter function* defined in Section 1.4—whose values are not bounded by any fixed function $\alpha_i$. As it can be shown that the values of $\alpha(x,y)$ are not bounded by any of the functions $\alpha_i(x,y)$, this shows that $\alpha(x,y)$ cannot be defined by any finite number of applications of the scheme $\mathcal{PrimRec}_1$. This provides a constructive proof that there exist functions of type $\mathbb{N}^2 \rightarrow \mathbb{N}$ which are not primitive recursive.
 
@@ -521,11 +521,11 @@ Note that the second clause of (\\ref{pred}) does not depend on the prior value 
 
 The *proper subtraction* function is given by
 
-$$x \dotminus y = \begin{cases} x - y & \text{ if } y \leq x \\ 0 & \text{otherwise} \end{cases}$$
+$$x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y = \begin{cases} x - y & \text{ if } y \leq x \\ 0 & \text{otherwise} \end{cases}$$
 
 This function is also primitive recursive since it may be defined as
 
-$$\begin{align} \label{dotminus} x \dotminus 0 & = x \\ \nonumber x \dotminus (y+1) & = \textit{pred}(x \dotminus y) \end{align}$$
+$$\begin{align} \label{dotminus} x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} 0 & = x \\ \nonumber x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (y+1) & = \textit{pred}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \end{align}$$
 
 ##### d. Absolute difference, signum, minimum, and maximum
 
@@ -533,23 +533,23 @@ The absolute difference function is defined as
 
 $$|x - y| = \begin{cases} x - y & \text{ if } y \leq x \\ y - x & \text{otherwise} \end{cases}$$
 
-$|x - y|$ may be defined by composition as $(x \dotminus y) + (y \dotminus x)$ and is hence primitive recursive since $\dotminus$ is.
+$|x - y|$ may be defined by composition as $(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) + (y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x)$ and is hence primitive recursive since $ \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}}$ is.
 
 The *signum* function is defined as
 
 $$\textit{sg}(x) = \begin{cases} 1 & \text{ if } x \neq 0 \\ 0 & \text{otherwise} \end{cases}$$
 
-This function may be defined by composition as $\textit{sg}(x) = 1 \dotminus (1 \dotminus x)$ and is hence primitive recursive as is the *inverted signum* function defined by $\overline{\textit{sg}}(x) = 1 \dotminus \textit{sg}(y)$ which returns 1 if $x = 0$ and 1 otherwise.
+This function may be defined by composition as $\textit{sg}(x) = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x)$ and is hence primitive recursive as is the *inverted signum* function defined by $\overline{\textit{sg}}(x) = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \textit{sg}(y)$ which returns 1 if $x = 0$ and 1 otherwise.
 
 The minimum and maximum functions may be similarly defined by composition from functions previously seen to be primitive recursive as follows:
 
-$$\begin{aligned} \min(x,y) & = \overline{\textit{sg}}(x \dotminus y) \times x + \textit{sg}(y \dotminus x) \times y\\ \max(x,y) & = \textit{sg}(x \dotminus y) \times x + \overline{\textit{sg}}(y \dotminus x) \times y\end{aligned}$$
+$$\begin{aligned} \min(x,y) & = \overline{\textit{sg}}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \times x + \textit{sg}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \times y\\ \max(x,y) & = \textit{sg}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \times x + \overline{\textit{sg}}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \times y\end{aligned}$$
 
 ##### e. Order and identity
 
 The characteristic functions of the *less than* relation ($<$) and *equality* relation ($=$) on the natural numbers are definable as follows:
 
-$$\begin{aligned} \chi_<(x,y) & = \textit{sg}(y \dotminus x) \\ \nonumber \chi_=(x,y) & = 1 \dotminus (\textit{sg}(x \dotminus y) + \textit{sg}(y \dotminus x))\end{aligned}$$
+$$\begin{aligned} \chi_<(x,y) & = \textit{sg}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \\ \nonumber \chi_=(x,y) & = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (\textit{sg}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) + \textit{sg}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x))\end{aligned}$$
 
 These relations are hence primitive recursive.
 
@@ -561,7 +561,7 @@ The set of primitive recursive relations is *closed under boolean operations*. I
 
 Given the interdefinability of the classical connectives, this follows upon noting the following:
 
-$$\begin{align*} \chi_{\neg P}(\vec{x}) & = 1 \dotminus \chi_{P}(\vec{x}) \\ \chi_{P \wedge Q}(\vec{x}) & = \chi_{P}(\vec{x}) \times \chi_{Q}(\vec{x}) \end{align*}$$
+$$\begin{align*} \chi_{\neg P}(\vec{x}) & = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \chi_{P}(\vec{x}) \\ \chi_{P \wedge Q}(\vec{x}) & = \chi_{P}(\vec{x}) \times \chi_{Q}(\vec{x}) \end{align*}$$
 
 ##### g. Bounded sums and products
 
@@ -589,23 +589,23 @@ $$m_R(\vec{x},y) = \Sigma_{i=0}^y \chi_{\forall z \leq y \neg R(\vec{x},z)}(\vec
 
 ##### j. Divisibility and primality
 
-A natural number $y$ is said to be *divisible* by $x$ just in case there exists a $z$ such that $x \times z = y$—i.e., $x$ divides $y$ without remainder. In this case we write $x \divides y$. Note that if $x \divides y$ holds, then this must be witnessed by a divisor $z \leq y$ such that $x \times z = y$. We may thus define $x \divides y$ in the following manner which shows that it is primitive recursive:
+A natural number $y$ is said to be *divisible* by $x$ just in case there exists a $z$ such that $x \times z = y$—i.e., $x$ divides $y$ without remainder. In this case we write $x \mathbin{\mid} y$. Note that if $x \mathbin{\mid} y$ holds, then this must be witnessed by a divisor $z \leq y$ such that $x \times z = y$. We may thus define $x \mathbin{\mid} y$ in the following manner which shows that it is primitive recursive:
 
-$$x \divides y \Longleftrightarrow \exists z \leq y(x \times z = y)$$
+$$x \mathbin{\mid} y \Longleftrightarrow \exists z \leq y(x \times z = y)$$
 
-We may also define the *non-divisibility* relations $x \notdivides y$ as $\neg(x \divides y)$ which shows that it too is primitive recursive.
+We may also define the *non-divisibility* relations $x \mathbin{\not\mid} y$ as $\neg(x \mathbin{\mid} y)$ which shows that it too is primitive recursive.
 
 Next recall that a natural number $x$ is *prime* just in case it is greater than 1 and is divisible by only 1 and itself. We may thus define the relation $\textit{Prime}(x)$ in the following manner which shows that it is primitive recursive:
 
-$$\begin{aligned} \textit{Prime}(x) \Longleftrightarrow \overline{1} < x \wedge \forall z \leq x(z \divides x \rightarrow (z = \overline{1} \vee z = x))\end{aligned}$$
+$$\begin{aligned} \textit{Prime}(x) \Longleftrightarrow \overline{1} < x \wedge \forall z \leq x(z \mathbin{\mid} x \rightarrow (z = \overline{1} \vee z = x))\end{aligned}$$
 
-The primes form a familiar infinite sequence $p_0 = 2,$ $p_1 = 3,$ $p_2 = 5,$ $p_3 = 7,$ $p_4 = 11,$…. Let $p(x) = p_x$—i.e., the function which returns the $x$th prime number. $p(x)$ can be defined by primitive recursion relative to the function $\nextPrime(x)$ which returns the least $y > x$ such that $y$ is prime as follows:
+The primes form a familiar infinite sequence $p_0 = 2,$ $p_1 = 3,$ $p_2 = 5,$ $p_3 = 7,$ $p_4 = 11,$…. Let $p(x) = p_x$—i.e., the function which returns the $x$th prime number. $p(x)$ can be defined by primitive recursion relative to the function $\textit{nextPrime}(x)$ which returns the least $y > x$ such that $y$ is prime as follows:
 
-$$\begin{aligned} p(0) & = \overline{2} \\ \nonumber p(x+1) & = \nextPrime(p(x))\end{aligned}$$
+$$\begin{aligned} p(0) & = \overline{2} \\ \nonumber p(x+1) & = \textit{nextPrime}(p(x))\end{aligned}$$
 
-Recall that Euclid’s Theorem states that there is always a prime number between $x$ and $x! + 1$ and also that $x! = \fact(x)$ is primitive recursive. It thus follows that $\nextPrime(x)$ can be defined via bounded minimization as follows:
+Recall that Euclid’s Theorem states that there is always a prime number between $x$ and $x! + 1$ and also that $x! = \textit{fact}(x)$ is primitive recursive. It thus follows that $\textit{nextPrime}(x)$ can be defined via bounded minimization as follows:
 
-$$\begin{aligned} \nextPrime(x) = m_{x < z \ \wedge \ \textit{Prime}(z)}(x,\fact(x)+1)\end{aligned}$$
+$$\begin{aligned} \textit{nextPrime}(x) = m_{x < z \ \wedge \ \textit{Prime}(z)}(x,\textit{fact}(x)+1)\end{aligned}$$
 
 It thus follows that $p(x)$ is primitive recursive.
 
@@ -623,15 +623,15 @@ $$\begin{aligned} \langle 3,1,4,1,5 \rangle & = 2^{4} \times 3^{2} \times 5^{5} 
 
 (Note that 1 is added to each exponent so that, e.g., 3, 1, 4, 1, 5 has a distinct code from that of 3, 1, 4, 1, 5, 0, etc.—i.e., so that the coding operation is *injective*.)
 
-The operation which takes a sequence of arbitrary length to its code does not have a fixed arity and hence is not given by a single primitive recursive function. But it is not hard to see that if we restrict attention to sequences of given length $k$, then $\langle n_0,n_1,\ldots,n_{k-1} \rangle : \mathbb{N}^k \rightarrow \mathbb{N}$ is primitive recursive as it is simply the bounded product given by (\\ref{primecode}). Consider next the function $\textit{element}(s,i) = n_i$ where $s = \langle n_0,n_1,\ldots,n_{k-1} \rangle$ and $0 \leq i \leq k-1$ and which returns 0 when $i$ is not in this range or $s = 0$ or 1 (and thus not a code of a sequence). In order to see that $\textit{element}(s,i)$ is also primitive recursive, first observe that it is possible to recover $\textit{len}(s)$—i.e., the *length* of the sequence coded by $s$—by searching for the least $i < s$ such that $p_i \divides s$ and $p_{i+1} \notdivides s$. Since $s$ also bounds all the primes $p_i$ which divide it we may define
+The operation which takes a sequence of arbitrary length to its code does not have a fixed arity and hence is not given by a single primitive recursive function. But it is not hard to see that if we restrict attention to sequences of given length $k$, then $\langle n_0,n_1,\ldots,n_{k-1} \rangle : \mathbb{N}^k \rightarrow \mathbb{N}$ is primitive recursive as it is simply the bounded product given by (\\ref{primecode}). Consider next the function $\textit{element}(s,i) = n_i$ where $s = \langle n_0,n_1,\ldots,n_{k-1} \rangle$ and $0 \leq i \leq k-1$ and which returns 0 when $i$ is not in this range or $s = 0$ or 1 (and thus not a code of a sequence). In order to see that $\textit{element}(s,i)$ is also primitive recursive, first observe that it is possible to recover $\textit{len}(s)$—i.e., the *length* of the sequence coded by $s$—by searching for the least $i < s$ such that $p_i \mathbin{\mid} s$ and $p_{i+1} \mathbin{\not\mid} s$. Since $s$ also bounds all the primes $p_i$ which divide it we may define
 
-$$\begin{aligned} len(s) = \begin{cases} 0 & \text{ if $s = 0$ or $s = 1$} \\ 1 + m_{p_z \divides s \wedge p_{z+1} \notdivides s}(s,s) & \text{ otherwise} \end{cases}\end{aligned}$$
+$$\begin{aligned} len(s) = \begin{cases} 0 & \text{ if $s = 0$ or $s = 1$} \\ 1 + m_{p_z \mathbin{\mid} s \wedge p_{z+1} \mathbin{\not\mid} s}(s,s) & \text{ otherwise} \end{cases}\end{aligned}$$
 
 It is straightforward to see that a function defined by cases with primitive recursive conditions is primitive recursive. So $\textit{len}(s)$ is primitive recursive as well. Similarly, it is easy to see that relation $ Seq(x) $ of being the code of a sequence is primitive recursive.
 
-Finally observe that $\textit{element}(s,i)$ is equal to the smallest exponent $n$ such that $p_i^{n+1} \divides s$ but $p_i^{n+2} \notdivides s$ and that such an exponent is also bounded by $s$. We may thus provide a primitive recursive definition of $\textit{element}(s,i)$ as follows:
+Finally observe that $\textit{element}(s,i)$ is equal to the smallest exponent $n$ such that $p_i^{n+1} \mathbin{\mid} s$ but $p_i^{n+2} \mathbin{\not\mid} s$ and that such an exponent is also bounded by $s$. We may thus provide a primitive recursive definition of $\textit{element}(s,i)$ as follows:
 
-$$\begin{aligned} \textit{element}(s,i) = \begin{cases} 0 & \text{ if $i \geq len(s)$ or $\neg Seq(s)$}\\ m_{p_i^{z+1} \divides s \wedge p_i^{z+2} \notdivides s}(s,s) \dotminus 1 & \text{ otherwise} \end{cases}\end{aligned}$$
+$$\begin{aligned} \textit{element}(s,i) = \begin{cases} 0 & \text{ if $i \geq len(s)$ or $\neg Seq(s)$}\\ m_{p_i^{z+1} \mathbin{\mid} s \wedge p_i^{z+2} \mathbin{\not\mid} s}(s,s)  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} 1 & \text{ otherwise} \end{cases}\end{aligned}$$
 
 The conventional abbreviation $(s)_i = \textit{element}(s,i)$ will be employed for this function below.
 
@@ -651,19 +651,19 @@ Suppose we now consider an alternative class of initial functions $In_{\mathbf{I
 
 This illustrates that if we slightly enlarge the class of initial functions, it is still possible to obtain the entire class **PR** via a scheme of functional iteration which at first appears less general than primitive recursion. See Odifreddi (1989: ch. I.5) for an account of further improvements which can be obtained in this direction.
 
-Other results show that the class **PR** also remains stable if primitive recursion is replaced with other schemes which may initially appear more general. The most familiar of these is the scheme of *course of values recursion* which is traditionally illustrated using the so-called *Fibonacci function* $\fib(x)$ which was briefly discussed at the beginning of Section 1. This may be defined as follows:
+Other results show that the class **PR** also remains stable if primitive recursion is replaced with other schemes which may initially appear more general. The most familiar of these is the scheme of *course of values recursion* which is traditionally illustrated using the so-called *Fibonacci function* $\textit{fib}(x)$ which was briefly discussed at the beginning of Section 1. This may be defined as follows:
 
 $$\begin{align} \label{fibdefn} fib(0) & = 0\\ \nonumber fib(1) & = 1\\ \nonumber fib(y+1) & = fib(y) + fib(y-1) \end{align}$$
 
-This definition can readily be used to calculate the values of $\fib(x)$ in a recursive manner—e.g.,
+This definition can readily be used to calculate the values of $\textit{fib}(x)$ in a recursive manner—e.g.,
 
-$$\begin{aligned} \fib(4) &= \fib(3) + \fib(2) \\ &= (\fib(2) + \fib(1)) + (\fib(1)+\fib(0)) \\ &= ((\fib(1) + \fib(0)) + 1) + (1 + 1) \\ &= ((1 + 1) + 1) + (1 + 1) \\ & = 5 \end{aligned}$$
+$$\begin{aligned} \textit{fib}(4) &= \textit{fib}(3) + \textit{fib}(2) \\ &= (\textit{fib}(2) + \textit{fib}(1)) + (\textit{fib}(1)+\textit{fib}(0)) \\ &= ((\textit{fib}(1) + \textit{fib}(0)) + 1) + (1 + 1) \\ &= ((1 + 1) + 1) + (1 + 1) \\ & = 5 \end{aligned}$$
 
-This gives rises to the familiar sequence 0, 1, 1, 2, 5, 8, 13, 21, 34, 55, 89, 144,… wherein $F_0 =0,$ $F_1 = 1,$ and $F_{i+2} = F_{i+1} + F_i.$ Note, however, the definition (\\ref{fibdefn}) cannot be directly assimilated to the primitive recursion scheme (\\ref{prscheme}) since the third clause defines the value of $\fib(y+1)$ in terms of *both* $\fib(y)$ and $\fib(y-1)$. It is, however, still possible to show that $\fib \in \textbf{PR}$. One means of doing this is to again make use of the binary coding and projection functions to first define an auxiliary function $g(0) = \langle 0,1 \rangle$ and
+This gives rises to the familiar sequence 0, 1, 1, 2, 5, 8, 13, 21, 34, 55, 89, 144,… wherein $F_0 =0,$ $F_1 = 1,$ and $F_{i+2} = F_{i+1} + F_i.$ Note, however, the definition (\\ref{fibdefn}) cannot be directly assimilated to the primitive recursion scheme (\\ref{prscheme}) since the third clause defines the value of $\textit{fib}(y+1)$ in terms of *both* $\textit{fib}(y)$ and $\textit{fib}(y-1)$. It is, however, still possible to show that $\textit{fib} \in \textbf{PR}$. One means of doing this is to again make use of the binary coding and projection functions to first define an auxiliary function $g(0) = \langle 0,1 \rangle$ and
 
 $$g(y+1) = \langle (g(y))_1,(g(y))_0 + (g(y))_1 \rangle$$
 
-which enumerates the pairs $\langle F_0,F_1 \rangle$, $\langle F_1, F_2 \rangle, \ldots$ It is then easy to see that $\fib(y) = (g(y))_0$.
+which enumerates the pairs $\langle F_0,F_1 \rangle$, $\langle F_1, F_2 \rangle, \ldots$ It is then easy to see that $\textit{fib}(y) = (g(y))_0$.
 
 (\\ref{fibdefn}) is thus an instance in which the value of the function $h$ at $y$ depends on both of the prior values $h(y-1)$ and $h(y-2)$ from its graph (for $y \geq 2$). It is, of course, also possible to consider cases where $h(y)$ depends on an arbitrary number of its preceding values $h(0), \ldots, h(y-1)$. To this end, suppose we are given $h(\vec{x},y)$ and then define
 
@@ -702,13 +702,13 @@ One means by which this can be accomplished builds on the observation that the b
 The class of so-called *partial recursive functions* is obtained from our prior definition of **PR** by closing under an operation similar to $\mu_R(\vec{x},z)$ which is applied to functions rather than relations. In order to define this class, we first introduce the following conventions regarding *partial functions* which extends those given at the beginning of Section 2:
 
 * A function $f:\mathbb{N}^k \rightarrow \mathbb{N}$ is called *total* if $f(\vec{n})$ is defined for all $\vec{n} \in \mathbb{N}^k$. Otherwise $f(\vec{x})$ is called *partial*.
-* We write $f(\vec{n})\darrow$ to express that $f(\vec{x})$ is defined at $\vec{n}$ and additionally $f(\vec{n})\darrow = m$ if $f(\vec{n})$ is defined at $\vec{n}$ and equal to $m$. Otherwise we write $f(\vec{n})\uarrow$ to express that $f(\vec{x})$ is undefined at $\vec{n}.$
-* The *domain* of $f(\vec{n})$ is the set $\textrm{dom}(f) = \{\vec{n} \in \mathbb{N}^k : f(\vec{n}) \darrow\}$.
+* We write $f(\vec{n}){\downarrow}$ to express that $f(\vec{x})$ is defined at $\vec{n}$ and additionally $f(\vec{n}){\downarrow} = m$ if $f(\vec{n})$ is defined at $\vec{n}$ and equal to $m$. Otherwise we write $f(\vec{n}){\uparrow}$ to express that $f(\vec{x})$ is undefined at $\vec{n}.$
+* The *domain* of $f(\vec{n})$ is the set $\textrm{dom}(f) = \{\vec{n} \in \mathbb{N}^k : f(\vec{n}) {\downarrow}\}$.
 * We write $f(\vec{x}) \simeq g(\vec{x})$ just in case for all $\vec{n} \in \mathbb{N}$, either $f(\vec{n})$ and $g(\vec{n})$ are both undefined or are both defined and equal.
 
 Suppose we are given a partial function $f(x_0,\ldots,x_{k-1},y)$. We now introduce terms of the form $\mu y f(x_0,\ldots,x_{k-1},y)$ defined as follows:
 
-$$\begin{align} \label{murec} \mu y f(x_0,\ldots,x_{k-1},y) = \begin{cases} z & \text{if } z \text{ is such that } \\ &\:\: f(x_0,\ldots,x_{k-1},z) = 0 \text{ and } \\ &\:\: \forall w < z(f(x_0,\ldots,x_1,w)\darrow \neq 0) \\ \uarrow & \text{otherwise} \end{cases}\end{align}$$
+$$\begin{align} \label{murec} \mu y f(x_0,\ldots,x_{k-1},y) = \begin{cases} z & \text{if } z \text{ is such that } \\ &\:\: f(x_0,\ldots,x_{k-1},z) = 0 \text{ and } \\ &\:\: \forall w < z(f(x_0,\ldots,x_1,w){\downarrow} \neq 0) \\ {\uparrow} & \text{otherwise} \end{cases}\end{align}$$
 
 In other words, $\mu y f(\vec{n},y)$ is equal to the least $m$ such that $f(\vec{n},m) = 0$ provided that such an $m$ exists and also that $f(\vec{n},i)$ is defined but not equal to 0 for all $0 \leq i < m$. On the other hand, $\mu y f(\vec{n},y)$ is undefined just in case either there is no $m$ such that $f(\vec{n},m) = 0$ or there is such a $m$ but $f(\vec{n},i)$ is undefined for some $i < m$.
 
@@ -728,7 +728,7 @@ Note finally that if $f(\vec{x})$ is recursive it may be defined via some finite
 
 Once we have defined the class **PartREC**, a question which naturally arises is whether all partial recursive functions can be defined in a canonical way. The *Normal Form Theorem*—originally due to Kleene (1936a)[^kleene-1936a]—provides a positive answer to this question by showing that a single application of the unbounded minimization operator suffices to obtain all such functions. In order to formulate this result, it is convenient to officially extend the application of the $\mu$-operator to primitive recursive relations $R(\vec{x})$ in the manner discussed at the beginning of this section—i.e.,
 
-$$\begin{align} \label{unboundedminrel} \mu y R(\vec{x},y) = \begin{cases} \text{the least $y$ such that $R(\vec{x},y)$} & \text{ if such a $y$ exists} \\ \uarrow & \text{ otherwise} \end{cases}\end{align}$$
+$$\begin{align} \label{unboundedminrel} \mu y R(\vec{x},y) = \begin{cases} \text{the least $y$ such that $R(\vec{x},y)$} & \text{ if such a $y$ exists} \\ {\uparrow} & \text{ otherwise} \end{cases}\end{align}$$
 
 **Theorem 2.3:** For all $k \in \mathbb{N}$ there exists a $k+2$-ary primitive recursive relation $T_k(e,\vec{x},s)$—the so-called *Kleene T-predicate*—and a primitive recursive function $u(x)$ (not depending on $k$) satisfying the following condition: for all *k*-ary partial recursive functions $f(\vec{x})$ there exists $e \in \mathbb{N}$ such that for all $\vec{n} \in \mathbb{N}^k$
 
@@ -810,24 +810,24 @@ Is the partial computable function $\phi_i(x)$ defined for input $n$?
 
 The pairs of natural numbers $\langle i,n \rangle$ corresponding to positive answers to this question determine a subset of $\mathbb{N} \times \mathbb{N}$ as follows:
 
-$$\begin{aligned} \HP = \{\langle i,n \rangle : \phi_i(n) \darrow\} \end{aligned}$$
+$$\begin{aligned} \textit{HP} = \{\langle i,n \rangle : \phi_i(n) {\downarrow}\} \end{aligned}$$
 
-A set (or *problem*) is said to be *undecidable* just in case its characteristic function is not computable. For instance let $h(x,y) = \chi_{\HP}(x,y)$ and observe that this, by definition, is a *total function*. The so-called *undecidability of the Halting Problem* may now be formulated as follows:
+A set (or *problem*) is said to be *undecidable* just in case its characteristic function is not computable. For instance let $h(x,y) = \chi_{\textit{HP}}(x,y)$ and observe that this, by definition, is a *total function*. The so-called *undecidability of the Halting Problem* may now be formulated as follows:
 
 **Theorem 3.3:** $h(x,y)$ is not a computable function.
 
 *Proof:* Suppose for a contradiction that $h(x,y)$ were computable. Consider the function $g(x)$ defined as
 
-$$\begin{aligned} g(x) = \begin{cases} 0 & \text{if } h(x,x) \darrow = 0 \\ \uarrow & \text{otherwise} \end{cases}\end{aligned}$$
+$$\begin{aligned} g(x) = \begin{cases} 0 & \text{if } h(x,x) {\downarrow} = 0 \\ {\uparrow} & \text{otherwise} \end{cases}\end{aligned}$$
 
-On the assumption that $h(x,y)$ is computable, $g(x)$ is partial computable since, e.g., it may be computed by a program which on input $x$ computes $h(x,x)$ and returns 0 just in case $h(x,x) = 0$ and otherwise goes into an infinite loop. It hence follows that $g(x) \simeq \phi_j(x)$ for some $j \in \mathbb{N}$. But now observe that one of the following two alternatives must hold: i) $g(j) \darrow$; or ii) $g(j)\uarrow$. We may thus reason by cases as follows:
+On the assumption that $h(x,y)$ is computable, $g(x)$ is partial computable since, e.g., it may be computed by a program which on input $x$ computes $h(x,x)$ and returns 0 just in case $h(x,x) = 0$ and otherwise goes into an infinite loop. It hence follows that $g(x) \simeq \phi_j(x)$ for some $j \in \mathbb{N}$. But now observe that one of the following two alternatives must hold: i) $g(j) {\downarrow}$; or ii) $g(j){\uparrow}$. We may thus reason by cases as follows:
 
-1. Suppose that $g(j) \darrow$. Then $h(j,j) = 0$ by definition of $g(x)$. Since $h(i,x)$ is the characteristic function of $\HP$, this means $\phi_j(j) \uarrow$. But then since $g(x) \simeq \phi_j(x)$, $g(j) \uarrow$, a contradiction.
-1. Suppose that $g(j) \uarrow$. Then $h(j,j) \neq 0$ by definition of $g(x)$. Since $h(x,y)$ is the characteristic function of $\HP$ (and hence total), the only other possibility is that $h(j,j) = 1$ which in turn implies that $\phi_j(j) \darrow$. But then since $g(x) \simeq \phi_j(x)$, $g(j) \darrow$, a contradiction. □
+1. Suppose that $g(j) {\downarrow}$. Then $h(j,j) = 0$ by definition of $g(x)$. Since $h(i,x)$ is the characteristic function of $\textit{HP}$, this means $\phi_j(j) {\uparrow}$. But then since $g(x) \simeq \phi_j(x)$, $g(j) {\uparrow}$, a contradiction.
+1. Suppose that $g(j) {\uparrow}$. Then $h(j,j) \neq 0$ by definition of $g(x)$. Since $h(x,y)$ is the characteristic function of $\textit{HP}$ (and hence total), the only other possibility is that $h(j,j) = 1$ which in turn implies that $\phi_j(j) {\downarrow}$. But then since $g(x) \simeq \phi_j(x)$, $g(j) {\downarrow}$, a contradiction. □
 
-$h(x,y)$ thus provides an initial example of a mathematically well-defined total function which is not computable. Other non-computable functions can be defined by considering decision problems similar to $\HP$. Some well-known examples are as follows:
+$h(x,y)$ thus provides an initial example of a mathematically well-defined total function which is not computable. Other non-computable functions can be defined by considering decision problems similar to $\textit{HP}$. Some well-known examples are as follows:
 
-$$\begin{align} \label{undecexs} K & = \{i : \phi_i(i) \darrow\} \\ Z &= \{i : \phi_i(n)\darrow = 0 \text{ for all $n \in \mathbb{N}$}\} \nonumber \\ \TOT & = \{i : \phi_i(n) \darrow \text{ for all $n \in \mathbb{N}$}\} \nonumber \\ \textit{FIN} & = \{i : \phi_i(n)\darrow \text{ for at most finitely many distinct } \text{$n \in \mathbb{N}$}\}\nonumber\\ & = \{i : W_i \text{ is finite} \} \nonumber \end{align}$$
+$$\begin{align} \label{undecexs} K & = \{i : \phi_i(i) {\downarrow}\} \\ Z &= \{i : \phi_i(n){\downarrow} = 0 \text{ for all $n \in \mathbb{N}$}\} \nonumber \\ \textit{TOT} & = \{i : \phi_i(n) {\downarrow} \text{ for all $n \in \mathbb{N}$}\} \nonumber \\ \textit{FIN} & = \{i : \phi_i(n){\downarrow} \text{ for at most finitely many distinct } \text{$n \in \mathbb{N}$}\}\nonumber\\ & = \{i : W_i \text{ is finite} \} \nonumber \end{align}$$
 
 Suppose we let $k(x), z(x), \textit{tot}(x)$, and $\textit{fin}(x)$ be the characteristic functions of these sets. By making suitable modifications to the proof of Theorem 3.3 it is possible to directly show the following:
 
@@ -837,17 +837,17 @@ For instance in the case of $k(x)$, we may argue as follows:
 
 1. define a function $g(x)$ which returns 0 if $k(x) = 0$ and which is undefined otherwise;
 1. as before, if $k(x)$ is assumed to be computable, then $g(x)$ is partial computable and there is hence an index $j$ such that $g(x) \simeq \phi_j(x)$;
-1. but now observe that $k(j) = 1$ iff $g(j) \uarrow$ iff $\phi_j(j) \uarrow$ iff $k(j) = 0$.
+1. but now observe that $k(j) = 1$ iff $g(j) {\uparrow}$ iff $\phi_j(j) {\uparrow}$ iff $k(j) = 0$.
 
 As this is again a contradictory situation, we may conclude that $k(x)$ is not computable.
 
-Note that each of the sets $I$ defined in (\\ref{undecexs}) has the following property: if $j \in I$ and $\phi_j(x) \simeq \phi_k(x)$, then $k \in I$ as well. Sets with this property are known as *index sets* as they collect together the indices of all partial computable functions which share a common “semantic” property—i.e., one which is completely determined by their graphs such as being coincident with the constant 0 function in the case of $Z$ or being defined on all inputs in the case of $\TOT$. An index set $I$ is called *non-trivial* if $I \neq \emptyset$ or $I \neq \mathbb{N}$—i.e., it fails to either include or exclude all indices. It is easy to see that all of the sets defined in (\\ref{undecexs}) are non-trivial index sets. The undecidability of these sets thus follows from the following more general result:
+Note that each of the sets $I$ defined in (\\ref{undecexs}) has the following property: if $j \in I$ and $\phi_j(x) \simeq \phi_k(x)$, then $k \in I$ as well. Sets with this property are known as *index sets* as they collect together the indices of all partial computable functions which share a common “semantic” property—i.e., one which is completely determined by their graphs such as being coincident with the constant 0 function in the case of $Z$ or being defined on all inputs in the case of $\textit{TOT}$. An index set $I$ is called *non-trivial* if $I \neq \emptyset$ or $I \neq \mathbb{N}$—i.e., it fails to either include or exclude all indices. It is easy to see that all of the sets defined in (\\ref{undecexs}) are non-trivial index sets. The undecidability of these sets thus follows from the following more general result:
 
 **Theorem 3.4** (Rice 1953)[^rice-1953]: If $I$ is a non-trivial index set, then $I$ is undecidable.
 
-*Proof:* Let $I$ be a non-trivial index set and suppose for a contradiction that $\chi_I(x)$ is computable. Consider the everywhere undefined unary function $u(x)$—i.e., $u(n) \uarrow$ for all $n \in \mathbb{N}$. Since $u(x)$ is partial computable, there is an index $b$ such that $\phi_b(x) \simeq u(x)$. We may suppose without loss of generality that $b \not\in I$. (If it is the case that $b \in I \neq \mathbb{N}$, then we can switch the role of $I$ with its complement $\overline{I}$ in the following argument and obtain the same result). Since $I \neq \emptyset$, we can also choose an index $a \in I$ and define a function as follows:
+*Proof:* Let $I$ be a non-trivial index set and suppose for a contradiction that $\chi_I(x)$ is computable. Consider the everywhere undefined unary function $u(x)$—i.e., $u(n) {\uparrow}$ for all $n \in \mathbb{N}$. Since $u(x)$ is partial computable, there is an index $b$ such that $\phi_b(x) \simeq u(x)$. We may suppose without loss of generality that $b \not\in I$. (If it is the case that $b \in I \neq \mathbb{N}$, then we can switch the role of $I$ with its complement $\overline{I}$ in the following argument and obtain the same result). Since $I \neq \emptyset$, we can also choose an index $a \in I$ and define a function as follows:
 
-$$\begin{aligned} f(x,y) = \begin{cases} \phi_a(y) & \text{if } k(x) = 1 \ \ \ \text{(i.e., if $\phi_x(x) \darrow$)} \\ \uarrow & \text{if } k(x) = 0 \ \ \ \text{(i.e., if $\phi_x(x) \uarrow$)} \end{cases} \nonumber\end{aligned}$$
+$$\begin{aligned} f(x,y) = \begin{cases} \phi_a(y) & \text{if } k(x) = 1 \ \ \ \text{(i.e., if $\phi_x(x) {\downarrow}$)} \\ {\uparrow} & \text{if } k(x) = 0 \ \ \ \text{(i.e., if $\phi_x(x) {\uparrow}$)} \end{cases} \nonumber\end{aligned}$$
 
 Note that $f(x,y)$ is partial computable since it is defined by cases in terms of $\phi_a(x)$ based on the value of $\phi_x(x)$. There is thus an index $c$ such that $f(x,y) \simeq \phi_c(x,y)$. By applying the *s-m-n* Theorem (3.1), we thus have that $\phi_c(x,y) \simeq \phi_{s^2_1(c,x)}(y)$. But note that we now have the following sequences of implications:
 
@@ -880,7 +880,7 @@ A related definition is that of a *computably enumerable* (or *c.e.*) *set*—i.
 
 **Definition 3.2:** $A \subseteq \mathbb{N}$ is *computably enumerable* (or c.e.) if $A = \emptyset$ or $A$ is the range of a computable function—i.e.,
 
-$$A = \{m : \phi_e(n)\darrow = m \text{ for some } n \in \mathbb{N}\}$$
+$$A = \{m : \phi_e(n){\downarrow} = m \text{ for some } n \in \mathbb{N}\}$$
 
 for some index $e$ of a total computable function.
 
@@ -890,7 +890,7 @@ If $A$ is computably enumerable, its members may thus be listed off as
 
 $$A = \{\phi_e(0), \phi_e(1), \phi_e(2), \ldots \}$$
 
-possibly with repetitions—e.g., the constant function $\const_{17}(x)$ enumerates the singleton set $\{17\}$, which is thereby c.e. It is easy to see that a computable set $A$ is computably enumerable. For if $A = \emptyset$, then $A$ is c.e. by definition. And if $A \neq \emptyset$, we may choose $a \in A$ and then define
+possibly with repetitions—e.g., the constant function $\textit{const}_{17}(x)$ enumerates the singleton set $\{17\}$, which is thereby c.e. It is easy to see that a computable set $A$ is computably enumerable. For if $A = \emptyset$, then $A$ is c.e. by definition. And if $A \neq \emptyset$, we may choose $a \in A$ and then define
 
 $$\begin{align} \label{cefromc} f(x) = \begin{cases} x & \text{if } \chi_A(x) = 1 \\ a & \text{otherwise} \end{cases} \end{align}$$
 
@@ -905,20 +905,20 @@ In proving facts about computably enumerable sets, it is often convenient to emp
 1. $A = \{n \in \mathbb{N}: \exists y R(n,y)\}$ for a computable relation $R$.
 1. $A$ is the domain of a partial computable function.
 
-The proof of Proposition 3.2 is largely a matter of unpacking definitions. For instance, to see that iv implies i, suppose that $A = \textrm{dom}(\phi_e)$—i.e., $A = \{n \in \mathbb{N} : \phi_e(n) \darrow\}$. If $A = \emptyset$ it is automatically c.e. Otherwise, there is an element $a \in A$. We may now define
+The proof of Proposition 3.2 is largely a matter of unpacking definitions. For instance, to see that iv implies i, suppose that $A = \textrm{dom}(\phi_e)$—i.e., $A = \{n \in \mathbb{N} : \phi_e(n) {\downarrow}\}$. If $A = \emptyset$ it is automatically c.e. Otherwise, there is an element $a \in A$. We may now define
 
 $$\begin{aligned} f(x) = \begin{cases} (x)_0 & \text{if } T_1(e,(x)_0,(x)_1) \\ a & \text{otherwise} \end{cases}\end{aligned}$$
 
 $f(x)$ thus treats its input as a pair $\langle n,s \rangle$ consisting of an input $n$ to $\phi_e(x)$ and a computation sequence $s$ as defined in the proof of the Normal Form Theorem (2.3). As $x$ varies over $\mathbb{N}$, it thus steps through all possible inputs $(x)_0$ to $\phi_e$ and also all possible witnesses $(x)_1$ to the fact that the computation of $\phi_e$ on $(x)_0$ halts. It then returns $(x)_0$ if $(x)_1$ is such a witness to a halting computation and $a$ otherwise. Thus the range of $f(x)$ will correspond to that of $\phi_e(x)$. And as $T_1(e,x,s)$ is computable (and in fact primitive recursive) relation, it is easy to see that $f(x)$ is a computable function with range $A$. This shows that $A$ is c.e. as desired.
 
-Part iv of Proposition 3.2 also provides a convenient uniform notation for computably enumerable sets—i.e., if $A = \textrm{dom}(\phi_e)$ we denote $A$ by $W_e = \{n : \phi_e(n) \darrow\}$. The sequence $W_0,W_1, W_2, \ldots$ thus provides a uniform enumeration of c.e. sets relative to our prior enumeration of unary partial computable functions. This notation also aids the formulation of the following:
+Part iv of Proposition 3.2 also provides a convenient uniform notation for computably enumerable sets—i.e., if $A = \textrm{dom}(\phi_e)$ we denote $A$ by $W_e = \{n : \phi_e(n) {\downarrow}\}$. The sequence $W_0,W_1, W_2, \ldots$ thus provides a uniform enumeration of c.e. sets relative to our prior enumeration of unary partial computable functions. This notation also aids the formulation of the following:
 
 **Proposition 3.3:**
 
 1. The computably enumerable sets are effectively closed under union, intersection, and cross product—i.e., there are computable functions $\textit{un}(x,y),$ $\textit{int}(x,y)$ and $\textit{cr}(x,y)$ such that if $A = W_i$ and $B = W_j$ then $$A \cup B = W_{\textit{un}(i,j)}, A \cap B = W_{\textit{int}(i,j)}$$ and $$\{\langle x,y \rangle : x \in A \ \& \ y \in B\} = W_{\textit{cr}(i,j)}.$$
 1. The computable sets are additionally closed under complementation and relative complementation—i.e., if $A$ and $B$ are recursive, then so are $\overline{A}$ and $A - B$.
 
-The proofs of these facts are also straightforward upon appeal to Church’s Thesis. For instance, if $\textrm{dom}(\phi_i) = A$ and $\textrm{dom}(\phi_j) = B$ then $\textit{un}(i,j)$ can be taken to be an index for a program which simulates the computation of $\phi_i(n)$ and $\phi_j(n)$ in alternate stages and halts just in case one of these subcomputations halt. Note also that if $A = W_i$ is computable, then $\chi_{\overline{A}}(x) = 1 \dotminus \chi_A(x)$ is also computable, from which it follows that $\overline{A}$ is computable.[^note-23]
+The proofs of these facts are also straightforward upon appeal to Church’s Thesis. For instance, if $\textrm{dom}(\phi_i) = A$ and $\textrm{dom}(\phi_j) = B$ then $\textit{un}(i,j)$ can be taken to be an index for a program which simulates the computation of $\phi_i(n)$ and $\phi_j(n)$ in alternate stages and halts just in case one of these subcomputations halt. Note also that if $A = W_i$ is computable, then $\chi_{\overline{A}}(x) = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \chi_A(x)$ is also computable, from which it follows that $\overline{A}$ is computable.[^note-23]
 
 A related observation is the following:
 
@@ -933,7 +933,7 @@ We have seen that the computable sets are contained in the computably enumerable
 
 A positive answer to both is provided by the following:
 
-**Corollary 3.1:** Recall the set $K = \{i : \phi_i(i) \darrow\}$—i.e., the so called *Diagonal Halting Problem*. $K$ is computably enumerable but not computable while $\overline{K}$ is not computably enumerable.
+**Corollary 3.1:** Recall the set $K = \{i : \phi_i(i) {\downarrow}\}$—i.e., the so called *Diagonal Halting Problem*. $K$ is computably enumerable but not computable while $\overline{K}$ is not computably enumerable.
 
 $K$ is clearly c.e. as it is the domain of $\mu s T_1(x,x,s)$. On the other hand, we have seen that the characteristic function of $K$—i.e., the function $\chi_K(x) = k(x)$ as defined in Section 3.2—is not computable. Thus $K$ is indeed a computably enumerable set which is not computable. To see that $\overline{K}$ is not c.e., observe that if it were, then $K$ would be computable by Proposition 3.4. This in turn suggests a sense in which it is “harder” to decide membership in $K$ than in any computable set. The hierarchies introduced in Sections 3.5 and Section 3.6 will provide a means of making such observations precise.
 
@@ -945,7 +945,7 @@ The result which is now most often referred to as *Kleene’s Recursion Theorem*
 
 *Proof:* Consider the function $g(x,y)$ defined as follows:
 
-$$\begin{aligned} g(x,y) = \begin{cases} \phi_{\phi_x(x)}(y) & \text{if } \phi_x(x) \darrow \\ \uarrow & \text{otherwise} \end{cases} \end{aligned}$$
+$$\begin{aligned} g(x,y) = \begin{cases} \phi_{\phi_x(x)}(y) & \text{if } \phi_x(x) {\downarrow} \\ {\uparrow} & \text{otherwise} \end{cases} \end{aligned}$$
 
 As it is evident that $g(x,y)$ is partial computable, $g(x,y) \simeq \phi_e(x,y)$ for some $e$. It thus follows by the *s-m-n* Theorem (3.1) that $\phi_e(x,y) \simeq \phi_{s^2_1(e,x)}(y)$. Let $b(x) = s^2_1(e,x)$ and note that we then have $\phi_{b(x)}(y)$ is the same function as $\phi_{\phi_x(x)}(y)$ provided that $\phi_x(x)$ is defined. Note that $b(x)$ is a total computable function and is defined independently of the given function $f(x)$.
 
@@ -957,9 +957,9 @@ $$\phi_n(y) \simeq \phi_{b(k)}(y) \simeq \phi_{\phi_k(k)}(y) \simeq \phi_{f(b(k)
 
 The Recursion Theorem is sometimes also referred to as the *Fixed Point Theorem*. Note, however, that Theorem 3.5 does not guarantee the existence of an extensional fixed point for the given function $f(x)$—i.e., a number $n$ such that $f(n) = n$. (In fact it is evident that there are computable functions for which no such value exists—e.g., $f(x) = x+1$.) ?But suppose we view $f(x)$ instead as a mapping on indices to partial computable functions or, more figuratively, as a means of transforming a *program* for computing a partial computable function into another program. On this interpretation, the theorem expresses that for every such computable transformation there is some program $n$ such that the function $\phi_n(y)$ which it computes is the same as the function $\phi_{f(n)}(y)$ computed by its image $f(n)$ under the transformation.
 
-As it may at first appear such an $n$ is defined in a circular manner, it is also *prima facie* unclear why such a program must exist. Indeed Soare (2016: 28–29)[^soare-2016] remarks that the foregoing proof of the Recursion Theorem is “very short but mysterious” and is “best visualized as a diagonal argument that fails”. In order to clarify both this comment and the proof, consider the matrix depicted in Figure 1 whose rows $R_i$ enumerate not the values of partial computable functions but rather the functions themselves—i.e., the row $R_i$ will contain the functions $\phi_{\phi_i(0)}, \phi_{\phi_i(1)}, \ldots$ with the understanding that if $\phi_i(j) \uarrow$, then $\phi_{\phi_i(j)}$ denotes the totally undefined function. (Such a depiction is originally due to Owings 1973.)[^owings-1973]
+As it may at first appear such an $n$ is defined in a circular manner, it is also *prima facie* unclear why such a program must exist. Indeed Soare (2016: 28–29)[^soare-2016] remarks that the foregoing proof of the Recursion Theorem is “very short but mysterious” and is “best visualized as a diagonal argument that fails”. In order to clarify both this comment and the proof, consider the matrix depicted in Figure 1 whose rows $R_i$ enumerate not the values of partial computable functions but rather the functions themselves—i.e., the row $R_i$ will contain the functions $\phi_{\phi_i(0)}, \phi_{\phi_i(1)}, \ldots$ with the understanding that if $\phi_i(j) {\uparrow}$, then $\phi_{\phi_i(j)}$ denotes the totally undefined function. (Such a depiction is originally due to Owings 1973.)[^owings-1973]
 
-$$\begin{matrix} \phi_{\phi_{0}(0)} & \phi_{\phi_{0}(1)} & \ldots & \phi_{\phi_{0}(i)} & \ldots& \phi_{\phi_{0}(d)} & \ldots& \phi_{\phi_{0}(h_{f}(i))}& \ldots\\ \phi_{\phi_{1}(0)} & \phi_{\phi_{1}(1)} & \ldots & \phi_{\phi_{1}(i)} & \ldots& \phi_{\phi_{1}(d)} & \ldots& \phi_{\phi_{1}(h_{f}(i))}& \ldots\\ ⋮&& ⋱ &&&&&⋮\\ \phi_{\phi_{i}(0)} & \ldots & \ldots & \phi_{\phi_{i}(i)} & \ldots & \phi_{\phi_{i}(d)} & \ldots& \phi_{\phi_{i}(h_{f}(i))} & \ldots \\ ⋮& & & & ⋱ & &&⋮\\ \phi_{\phi_{d}(0)} & \ldots& \ldots& \phi_{\phi_{d}(i)} & \ldots& \phi_{\phi_{d}(d)} & \ldots& \phi_{\phi_{d}(h_{f}(i))}& \ldots& \phi_{\phi_{d}(h_{f}(d))} \ldots\\ ⋮& & & & & & ⋱ & &&\uarrow\\ \phi_{\phi_{h_{f}(i)}(0)}& \ldots & \ldots& \phi_{\phi_{h_{f}(i)}(i)}& \ldots& \phi_{\phi_{h_{f}(i)}(d)}& \ldots& \phi_{\phi_{h_{f}(i)}(h_{f}(i))}& \ldots & \simeq \\ ⋮& & & & & && & ⋱ &\darrow\\ \phi_{\phi_{h_{f}(d)}(0)}& \ldots& \ldots& \phi_{\phi_{h_{f}(d)}(i)}& \ldots& \phi_{\phi_{h_{f}(d)}(d)}& \ldots& \phi_{\phi_{h_{f}(d)}(h_{f}(i))}& \ldots& \phi_{\phi_{h_{f}(d)}(h_{f}(d))} \ldots\\ ⋮\\ \end{matrix}$$
+$$\begin{matrix} \phi_{\phi_{0}(0)} & \phi_{\phi_{0}(1)} & \ldots & \phi_{\phi_{0}(i)} & \ldots& \phi_{\phi_{0}(d)} & \ldots& \phi_{\phi_{0}(h_{f}(i))}& \ldots\\ \phi_{\phi_{1}(0)} & \phi_{\phi_{1}(1)} & \ldots & \phi_{\phi_{1}(i)} & \ldots& \phi_{\phi_{1}(d)} & \ldots& \phi_{\phi_{1}(h_{f}(i))}& \ldots\\ ⋮&& ⋱ &&&&&⋮\\ \phi_{\phi_{i}(0)} & \ldots & \ldots & \phi_{\phi_{i}(i)} & \ldots & \phi_{\phi_{i}(d)} & \ldots& \phi_{\phi_{i}(h_{f}(i))} & \ldots \\ ⋮& & & & ⋱ & &&⋮\\ \phi_{\phi_{d}(0)} & \ldots& \ldots& \phi_{\phi_{d}(i)} & \ldots& \phi_{\phi_{d}(d)} & \ldots& \phi_{\phi_{d}(h_{f}(i))}& \ldots& \phi_{\phi_{d}(h_{f}(d))} \ldots\\ ⋮& & & & & & ⋱ & &&{\uparrow}\\ \phi_{\phi_{h_{f}(i)}(0)}& \ldots & \ldots& \phi_{\phi_{h_{f}(i)}(i)}& \ldots& \phi_{\phi_{h_{f}(i)}(d)}& \ldots& \phi_{\phi_{h_{f}(i)}(h_{f}(i))}& \ldots & \simeq \\ ⋮& & & & & && & ⋱ &{\downarrow}\\ \phi_{\phi_{h_{f}(d)}(0)}& \ldots& \ldots& \phi_{\phi_{h_{f}(d)}(i)}& \ldots& \phi_{\phi_{h_{f}(d)}(d)}& \ldots& \phi_{\phi_{h_{f}(d)}(h_{f}(i))}& \ldots& \phi_{\phi_{h_{f}(d)}(h_{f}(d))} \ldots\\ ⋮\\ \end{matrix}$$
 
 *Figure 1:* The matrix of partial computable functions employed in the proof of the Recursion Theorem (3.5)
 
@@ -992,7 +992,7 @@ It is useful to record the following alternative form of the Recursion Theorem:
 Here are some easy consequences in the spirit described above which make use of this formulation:
 
 1. There is a number $n$ such that $\phi_n(x) = x + n$. (This follows by taking $f(x,y) = y + x$ in Corollary 3.2. Analogous observations yield the existence of $n$ such that $\phi_n(x) = x \times n, \phi_n(x) = x^n$, etc.)
-1. There is a number $n$ such that $W_n = \{n\}$. (Take $$f(x,y) = \begin{cases} 0 & \text{if } x = y \\ \uarrow & \text{otherwise} \end{cases}$$ in Corollary 3.2.)
+1. There is a number $n$ such that $W_n = \{n\}$. (Take $$f(x,y) = \begin{cases} 0 & \text{if } x = y \\ {\uparrow} & \text{otherwise} \end{cases}$$ in Corollary 3.2.)
 1. Consider a term *τ* corresponding to a “program” which determines the partial computable program with index $\ulcorner \tau \urcorner$ (as described in Section 2.2.2). We say that such a program is *self-reproducing* if for all inputs $x$, the computation of *τ* on $x$ outputs $\ulcorner \tau \urcorner$. Since in order to construct *τ* it would seem that we need to know $\ulcorner \tau \urcorner$ in advance, it might appear that self-reproducing programs need not exist. Note, however, that transposed back into our official terminology, the existence of such a program is equivalent to the existence of a number $n$ such that $\phi_n(x) = n$. And this is guaranteed by applying Corollary 3.2 to the function $f(x,y) = x$.
 
 For further discussions of the Recursion Theorem in regard to self-reference and more advanced applications in computability theory see, e.g., Cutland (1980: ch. 11), Rogers (1987: ch. 11), Odifreddi (1989: ch. II.2), and Y. Moschovakis (2010)[^moschovakis-2010].
@@ -1047,7 +1047,7 @@ Using this notation, the foregoing example thus shows that $K \leq_m I$. These o
 1. If $B$ is computable, then so is $A$.
 1. If $B$ is computably enumerable, then so is $A$.
 
-By contraposing Proposition 3.5 it thus follows that in order to show that a set $B$ is non-computable (or non-c.e.) it suffices to show that there is a known non-computable (or non-c.e.) $A$ such that $A$ is many-one reducible to $B$. For instance suppose that we had first proven that the Diagonal Halting Problem $K = \{i : \phi_i(i) \darrow\} = A$ is non-computable. Then in order to show that the Halting Problem $\HP = \{\langle i,n \rangle : \phi_i(n) \darrow\} = B$ is also non-computable, it suffices to note that $f(x) = \langle x,x \rangle$—i.e., the computable pairing function of $x$ with itself—is a many-one reduction showing $K \leq_m \HP$.
+By contraposing Proposition 3.5 it thus follows that in order to show that a set $B$ is non-computable (or non-c.e.) it suffices to show that there is a known non-computable (or non-c.e.) $A$ such that $A$ is many-one reducible to $B$. For instance suppose that we had first proven that the Diagonal Halting Problem $K = \{i : \phi_i(i) {\downarrow}\} = A$ is non-computable. Then in order to show that the Halting Problem $\textit{HP} = \{\langle i,n \rangle : \phi_i(n) {\downarrow}\} = B$ is also non-computable, it suffices to note that $f(x) = \langle x,x \rangle$—i.e., the computable pairing function of $x$ with itself—is a many-one reduction showing $K \leq_m \textit{HP}$.
 
 Reducibility notions also typically come with an associated notion of what it means for a designated set to be *complete* relative to a class of sets—i.e., a set to which every set in the class may be reduced and which is itself a member of the class. As an initial example we have the following:
 
@@ -1056,19 +1056,19 @@ Reducibility notions also typically come with an associated notion of what it me
 1. $B$ is computable enumerable;
 1. For all computably enumerable sets $A$, $A \leq_m B$.
 
-An obvious example of a complete c.e. set is $\HP$. For since $\HP = \{\langle i,n \rangle : \exists s T_1(i,n,s)\}$ and $T_1(x,y,z)$ is a computable relation, it follows from Proposition 3.2 that $\HP$ is c.e. And on the other hand, if $A = W_i$, then $n \in A$ if and only if $\langle i,n \rangle \in \HP$ thus showing that $W_i \leq_m \HP$.
+An obvious example of a complete c.e. set is $\textit{HP}$. For since $\textit{HP} = \{\langle i,n \rangle : \exists s T_1(i,n,s)\}$ and $T_1(x,y,z)$ is a computable relation, it follows from Proposition 3.2 that $\textit{HP}$ is c.e. And on the other hand, if $A = W_i$, then $n \in A$ if and only if $\langle i,n \rangle \in \textit{HP}$ thus showing that $W_i \leq_m \textit{HP}$.
 
-It is, nonetheless, standard to take $K$ rather than $\HP$ as the canonical complete c.e. Although it might at first seem that $K$ contains “less computational information” than $\HP$, it is not hard to see that $K$ is also such that every c.e. set is *m*-reducible to it. For supposing that $A = W_i$, we may define a function
+It is, nonetheless, standard to take $K$ rather than $\textit{HP}$ as the canonical complete c.e. Although it might at first seem that $K$ contains “less computational information” than $\textit{HP}$, it is not hard to see that $K$ is also such that every c.e. set is *m*-reducible to it. For supposing that $A = W_i$, we may define a function
 
-$$\begin{aligned} \label{redK} f(x,y) = \begin{cases} 1 & \text{ if } \phi_i(x) \darrow \text{ (i.e., $x \in A$)} \\ \uarrow & \text{otherwise} \end{cases}\end{aligned}$$
+$$\begin{aligned} \label{redK} f(x,y) = \begin{cases} 1 & \text{ if } \phi_i(x) {\downarrow} \text{ (i.e., $x \in A$)} \\ {\uparrow} & \text{otherwise} \end{cases}\end{aligned}$$
 
 As $f(x,y)$ is clearly partial computable, the *s-m-n* Theorem (3.1) gives a total recursive function $s^2_1(i,x)$ such that $f(x,y) \simeq \phi_{s^2_1(i,x)}(y)$. We then have
 
-$$n \in A \ \Leftrightarrow \ \phi_i(n) \darrow \ \Leftrightarrow \ \phi_{s^2_1(i,n)}(s^2_1(i,n)) \darrow \ \Leftrightarrow \ s^2_1(i,n) \in K$$
+$$n \in A \ \Leftrightarrow \ \phi_i(n) {\downarrow} \ \Leftrightarrow \ \phi_{s^2_1(i,n)}(s^2_1(i,n)) {\downarrow} \ \Leftrightarrow \ s^2_1(i,n) \in K$$
 
-These biconditionals hold because $\phi_i(n) \darrow$ just in case $\phi_{s^2_1(i,n)}(y)$ is $\const_1(x)$ (i.e., the constant 1-function) as opposed to the everywhere undefined function just in case $\phi_{s^2_1(i,n)}(s^2_1(i,n)) \darrow$. But as the later condition is equivalent to $s^2_1(i,n) \in K$, $s^2_1(i,x)$ is a many-one reduction showing $A \leq_m K$.
+These biconditionals hold because $\phi_i(n) {\downarrow}$ just in case $\phi_{s^2_1(i,n)}(y)$ is $\textit{const}_1(x)$ (i.e., the constant 1-function) as opposed to the everywhere undefined function just in case $\phi_{s^2_1(i,n)}(s^2_1(i,n)) {\downarrow}$. But as the later condition is equivalent to $s^2_1(i,n) \in K$, $s^2_1(i,x)$ is a many-one reduction showing $A \leq_m K$.
 
-This illustrates a sense in which deciding membership in $K$ can also be understood as universal for computably enumerable sets or, alternatively, that there is no c.e. set which is any “harder” to solve than $K$. Nonetheless, there are problems that are harder to solve than $K$ in the sense that they could not be solved even if we possessed a decision algorithm for $K$. For instance, it will follow from results given below that while $K$ is *m*-reducible to $\TOT$, $\TOT$ is not *m*-reducible to $K$. This illustrates how *m*-reducibility can be used to study the *relative difficulty* of solving computational problems.
+This illustrates a sense in which deciding membership in $K$ can also be understood as universal for computably enumerable sets or, alternatively, that there is no c.e. set which is any “harder” to solve than $K$. Nonetheless, there are problems that are harder to solve than $K$ in the sense that they could not be solved even if we possessed a decision algorithm for $K$. For instance, it will follow from results given below that while $K$ is *m*-reducible to $\textit{TOT}$, $\textit{TOT}$ is not *m*-reducible to $K$. This illustrates how *m*-reducibility can be used to study the *relative difficulty* of solving computational problems.
 
 These considerations lead naturally to the notion of a *degree of difficulty*—another concept which can be made precise with respect to different reducibility notions. The version for many-one reducibility is given by the following definition:
 
@@ -1078,7 +1078,7 @@ It follows immediately from Definition 3.3 that $\leq_m$ is reflexive. It is als
 
 **Definition 3.6:** $\textrm{deg}_m(A)$—the *many-one* (or *m*-) *degree* of $A$—is the equivalence class of $A$ with respect to $\equiv_m$—i.e., $\textrm{deg}_m(A) = \{B \subseteq \mathbb{N} : B \equiv_m A\}$. We call an *m*-degree *computable* if it contains a computable set and *c.e*. if it contains a computably enumerable set.
 
-The *m*-degree $\textrm{deg}(A)$ of $A$ collects together all sets which are many-one equivalent to it. It can thus be thought of as an abstract representation of the relative difficulty of deciding membership in $A$ when this latter notion is in turn explicated in terms of *m*-reducibility. For instance, since our prior observations show that $\textrm{deg}_m(\HP) = \textrm{deg}_m(K)$, they are thus “equally difficult” c.e. degrees.
+The *m*-degree $\textrm{deg}(A)$ of $A$ collects together all sets which are many-one equivalent to it. It can thus be thought of as an abstract representation of the relative difficulty of deciding membership in $A$ when this latter notion is in turn explicated in terms of *m*-reducibility. For instance, since our prior observations show that $\textrm{deg}_m(\textit{HP}) = \textrm{deg}_m(K)$, they are thus “equally difficult” c.e. degrees.
 
 It is traditional to use boldface lower case Roman letters $\mathbf{a},\mathbf{b}, \ldots$ to denote degrees (although it should be kept in mind that these are *sets of sets of natural numbers*). We next define an ordering on *m*-degrees as follows:
 
@@ -1131,7 +1131,7 @@ and similarly for other arities. It is thus not difficult to see that we can the
 
 **Theorem 3.6:** For all $A \subseteq \mathbb{N}$, there is an *A*-partial computable function $\upsilon$ which is *universal* in the sense that for all unary *A*-partial computable functions $f(\vec{x})$, there is an $i \in \mathbb{N}$ such that $\upsilon^{A}(i,x) \simeq f(x)$.
 
-These observations in turn license the use of the expression *computable in $A$* to describe both a function $f(\vec{x})$ which is *A*-partial recursive and total and also a set $B$ such that $\chi_B(x)$ is computable in $A$. We also use the expression *computably enumerable* (c.e.) *in $A$* to describe a set $B$ which is the range of an *A*-partial recursive function and the notation $W^A_e$ to denote the domain of $\phi^{A}_e(x)$. It is then straightforward to see that many of our prior proofs about *non-computability* also carry over to the relativized setting—e.g., $K^A = \{i : \phi^{A}_i(i)\darrow\}$ is an example of a set which is computably enumerable in $A$ but not computable in $A$.
+These observations in turn license the use of the expression *computable in $A$* to describe both a function $f(\vec{x})$ which is *A*-partial recursive and total and also a set $B$ such that $\chi_B(x)$ is computable in $A$. We also use the expression *computably enumerable* (c.e.) *in $A$* to describe a set $B$ which is the range of an *A*-partial recursive function and the notation $W^A_e$ to denote the domain of $\phi^{A}_e(x)$. It is then straightforward to see that many of our prior proofs about *non-computability* also carry over to the relativized setting—e.g., $K^A = \{i : \phi^{A}_i(i){\downarrow}\}$ is an example of a set which is computably enumerable in $A$ but not computable in $A$.
 
 We may now state the definition of *Turing reducibility* as follows:
 
@@ -1189,7 +1189,7 @@ $$\textrm{deg}_T(A) \vee \textrm{deg}_T(B) =_{\textrm{df}} \textrm{deg}(A \oplus
 
 on the degrees $\mathbf{a} = \textrm{deg}_T(A)$ and $\mathbf{b} = \textrm{deg}_T(B)$. Then it is not difficult to see that $\mathbf{a} \vee \mathbf{b}$ is the *least upper bound* of $\mathbf{a}$ and $\mathbf{b}$ with respect to the structure $\mathcal{D}_T$. Like the *m*-degrees, $\mathcal{D}_T$ and $\mathcal{E}_T$ both form an *upper semi-lattice*—i.e., a partial order in which least upper bounds always exist.[^note-28]
 
-Given $A \subseteq \mathbb{N}$, we may also consider $K^A =\{n : \phi^{A}_n(n) \darrow\}$—i.e., the set considered above which corresponds to the Diagonal Halting Problem relativized to the oracle $A$. $K^A$ is referred to as the *jump* of $A$ for which we also write $A'$. This notation is also used to denote an operation on Turing degrees by setting $\mathbf{a}' = \textrm{deg}_T(A')$ for some representative $A \in \mathbf{a}$. The following collects together several facts about the jump operation on both sets and degrees:
+Given $A \subseteq \mathbb{N}$, we may also consider $K^A =\{n : \phi^{A}_n(n) {\downarrow}\}$—i.e., the set considered above which corresponds to the Diagonal Halting Problem relativized to the oracle $A$. $K^A$ is referred to as the *jump* of $A$ for which we also write $A'$. This notation is also used to denote an operation on Turing degrees by setting $\mathbf{a}' = \textrm{deg}_T(A')$ for some representative $A \in \mathbf{a}$. The following collects together several facts about the jump operation on both sets and degrees:
 
 **Proposition 3.7:** For any set $A, B \subseteq \mathbb{N}$ with $\textrm{deg}_T(A) = \mathbf{a}$ and $\textrm{deg}_T(B) = \mathbf{b}$:
 
@@ -1220,8 +1220,8 @@ $$ \mathbf{0} <_T \mathbf{0}' < _T\mathbf{0}'' <_T \ldots <_T \mathbf{0}^{(n)} <
 As depicted in Figure 2, it is possible to use this sequence to classify many of the problems defined in Section 3.2:
 
 1. $\mathbf{0} = \textrm{deg}_T(\emptyset) = \{A : A \text{ is computable}\}$
-1. $\mathbf{0}' = \textrm{deg}_T(K) = \textrm{deg}_T(\HP)$
-1. $\mathbf{0}'' = \textrm{deg}_T(\TOT) = \textrm{deg}_T(\textit{FIN})$
+1. $\mathbf{0}' = \textrm{deg}_T(K) = \textrm{deg}_T(\textit{HP})$
+1. $\mathbf{0}'' = \textrm{deg}_T(\textit{TOT}) = \textrm{deg}_T(\textit{FIN})$
 
 Such classifications illustrate how the position of a set within $\mathcal{D}_T$ can be understood as a measure of how far away it is from being computable—i.e., of its *degree of unsolvability* or *difficulty*. However unlike other conventional measurement scales, the structure of $\mathcal{D}_T$ is neither simple nor is it always straightforward to discern. Some evidence to this effect was provided by the fact that the answer to the following question was posed but left unanswered by Post (1944)[^post-1944]:[^note-29]
 
@@ -1239,7 +1239,7 @@ The proof of Friedberg-Muchnik Theorem (3.8) required the development of a new t
 1. it may happen that by satisfying some requirement $R_i$ at stage $s$ the process causes another requirement $R_j$ to become unsatisfied (i.e., stage $s$ *injures* $R_j$);
 1. in this case, the priority ordering is consulted in order to determine what action to take.
 
-In the case of Theorem 3.8, this technique is used to simultaneously construct the two c.e. sets $A$ and $B$ of degree intermediate between $\mathbf{0}$ and $\mathbf{0}'$ by alternating between the requirements $R_{2i}$ which entail that $A \neq \{n : \phi^{B}_i(n) \darrow = 1\}$ at even stages to ensure $A \nleq_T B$ and requirements $R_{2i+1}$ which entail that $B \neq \{n : \phi^{A}_i(n) \darrow = 1\}$ at odd stages so as to ensure $B \nleq_T A$.
+In the case of Theorem 3.8, this technique is used to simultaneously construct the two c.e. sets $A$ and $B$ of degree intermediate between $\mathbf{0}$ and $\mathbf{0}'$ by alternating between the requirements $R_{2i}$ which entail that $A \neq \{n : \phi^{B}_i(n) {\downarrow} = 1\}$ at even stages to ensure $A \nleq_T B$ and requirements $R_{2i+1}$ which entail that $B \neq \{n : \phi^{A}_i(n) {\downarrow} = 1\}$ at odd stages so as to ensure $B \nleq_T A$.
 
 Sophisticated application of the priority method have been employed in computability theory from the 1960s onward to investigate the structure of $\mathcal{D}_T$ and $\mathcal{E}_T$.[^note-30] Some illustrative results which can be obtained either in this manner or more elementary techniques are as follows:
 
@@ -1295,7 +1295,7 @@ holds in the standard model $\mathfrak{N}$ for all $\vec{m} \in \mathbb{N}^k$.
 
 Theorem 3.9 can be demonstrated by first observing that the truth of a $\Sigma^0_1$-formula $\varphi^k_e(\vec{x})$ is equivalent to $\mathfrak{N} \models \psi^k_e(n,\vec{m})$ for some $n \in \mathbb{N}$. Next note that the sequence of observations recorded in Section 2.1.2 suffices to show that all $\Delta^0_0$-definable relations are primitive recursive. We may thus consider an algorithm which on input $e,\vec{m}$ uses $e$ to construct $\psi^k_e(x,\vec{y})$ and then performs an unbounded search for an $n$ such that $\psi^k_e(n,\vec{m})$ holds. By an appeal to Church’s Thesis (which can, of course, be replaced by an explicit construction) there is a computable function $f(e)$ for which we have the following:
 
-$$\mathfrak{N} \models \varphi^k_e(\vec{m}) \text{ if and only if } \mu s(T_k(f(e),\vec{m},s)) \darrow$$
+$$\mathfrak{N} \models \varphi^k_e(\vec{m}) \text{ if and only if } \mu s(T_k(f(e),\vec{m},s)) {\downarrow}$$
 
 In order to construct the formula $\sigma_{k,1}(e,\vec{y})$ promised by Theorem 3.9, observe that standard techniques from the arithmetization of syntax allow us to obtain a $\Delta^0_1$-formula $\tau_k(x,\vec{y},z)$ which defines the Kleene $T$-predicate $T_k(x,\vec{y},z)$ introduced in Section 2.2.2. We may finally define $\sigma_{k,1}(e,\vec{y}) = \exists z \tau_k(f(e),\vec{y},z)$. The first part of Proposition 3.8 now follows by letting $e$ be such that $\textrm{dom}(\phi^k_e(\vec{x})) = R$ and then taking $\sigma_{k,1}(e_0,\vec{x}) \in \Sigma^0_1$ where $e_0$ is such that $f(e_0) = e$. This is often formulated as what is known as the *Enumeration Theorem* which can be compared to Theorem 3.2:
 
@@ -1315,7 +1315,7 @@ $$\exists \vec{x}_1 \forall \vec{x}_2 \exists \vec{x}_3 \ldots \mathsf{Q} \vec{x
 
 $$\forall \vec{x}_1 \exists \vec{x}_2 \forall \vec{x}_3 \ldots \mathsf{Q} \vec{x}_n \varphi(\vec{x}_1,\vec{x}_2,\vec{x}_3,\ldots,\vec{x}_n).$$
 
-The notations $\Sigma^0_n$, $\Pi^0_n$, and $\Delta^0_n$ are also standardly used to denote the classes of sets and relations which are definable by a formula in the corresponding syntactic class. For instance it follows from the second part of Proposition 3.8 that $\textit{PRIMES}$ is $\Delta^0_1$ (since it is computable) and from the first part that $\HP$ and $K$ are $\Sigma^0_1$ (since they are c.e.). It thus follows that their complements $\overline{HP}$ and $\overline{K}$ are both $\Pi^0_1$. It is also not hard to see that $\TOT$ is $\Pi^0_2$ as the fact that $\phi_x(y)$ is total may be expressed as $\forall y \exists z \tau_1(x,y,z)$ by using the arithmetized formulation of the $T$-predicate introduced above. Similarly, $\textit{FIN}$ is $\Sigma^0_2$-definable since the fact that $\phi_x(y)$ is defined for only finitely many arguments is expressible as $\exists u \forall y\forall z(u < y \rightarrow \neg \tau_1(x,y,z))$.
+The notations $\Sigma^0_n$, $\Pi^0_n$, and $\Delta^0_n$ are also standardly used to denote the classes of sets and relations which are definable by a formula in the corresponding syntactic class. For instance it follows from the second part of Proposition 3.8 that $\textit{PRIMES}$ is $\Delta^0_1$ (since it is computable) and from the first part that $\textit{HP}$ and $K$ are $\Sigma^0_1$ (since they are c.e.). It thus follows that their complements $\overline{HP}$ and $\overline{K}$ are both $\Pi^0_1$. It is also not hard to see that $\textit{TOT}$ is $\Pi^0_2$ as the fact that $\phi_x(y)$ is total may be expressed as $\forall y \exists z \tau_1(x,y,z)$ by using the arithmetized formulation of the $T$-predicate introduced above. Similarly, $\textit{FIN}$ is $\Sigma^0_2$-definable since the fact that $\phi_x(y)$ is defined for only finitely many arguments is expressible as $\exists u \forall y\forall z(u < y \rightarrow \neg \tau_1(x,y,z))$.
 
 It is a consequence of the Prenex Normal Form Theorem for first-order logic that every $\mathcal{L}_a$-formula $\varphi(\vec{y})$ is provably equivalent to one of the form $\mathsf{Q}_1 x_1 \mathsf{Q}_2 x_2 \ldots \mathsf{Q}_{n} \varphi(\vec{x},\vec{y})$ for $\mathsf{Q}_i \equiv \exists$ or $\forall$ (e.g., Boolos, Burgess, & Jeffrey 2007: ch. 19.1)[^boolos-2007]. It thus follows that up to provable equivalence, every such formula is $\Sigma^0_n$ or $\Pi^0_n$ for some $n \in \mathbb{N}$. Since it is conventional to allow that blocks of quantifiers may be empty in the Definition 3.15, it follows that
 

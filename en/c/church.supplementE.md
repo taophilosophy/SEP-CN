@@ -88,9 +88,9 @@ Two forms are *concept-concurrent* if they agree in their concept value for ever
 
 To conclude our discussion of compositionality, it should be noted that what Church’s (Comp) principles can explain is how we are able to understand new complex *names* by calculating which of a stock of familiar complex concepts they express. While this explanation is an impressive achievement, it leaves unexplained how we are also able to grasp new complex *concepts* that we have not previously entertained but which have, as constituents, concepts with which we are familiar. Addressing this aspect of the problem of compositionality from within a Fregean framework like Church’s arguably requires the notion of a *canonical* concept of a concept (see E.III below). Since Church did not introduce such a notion explicitly, applying it to compositionality is beyond the scope of this entry.
 
-According to Church (1941, 1956a), one can, by the process known as “functional abstraction”, obtain a closed expression or “name” of the function corresponding to a given form by prefixing “$\lambda x$” to that form (as is discussed in [supplement D](church.supplementD.md)). For example, prefixing “$\lambda x$” to the singulary form “$x$ is a planet” yields the closed expression “$\lambda x \hdot x$ is a planet”. According to Church, this expresses a class concept—in this case the concept of the class of planets—and designates the characteristic function of this class, the function that that maps any potential value of $x$ to truth iff it is a planet. In this way, one can designate the function that corresponds semantically to the form.
+According to Church (1941, 1956a), one can, by the process known as “functional abstraction”, obtain a closed expression or “name” of the function corresponding to a given form by prefixing “$\lambda x$” to that form (as is discussed in [supplement D](church.supplementD.md)). For example, prefixing “$\lambda x$” to the singulary form “$x$ is a planet” yields the closed expression “$\lambda x \mathbin{\mathbf{.}} x$ is a planet”. According to Church, this expresses a class concept—in this case the concept of the class of planets—and designates the characteristic function of this class, the function that that maps any potential value of $x$ to truth iff it is a planet. In this way, one can designate the function that corresponds semantically to the form.
 
-Here we see an important departure from Frege (1892b), who insisted that functions are *incomplete abstractions* (they are “unsaturated”), and so are not the kind of complete thing (or object) that can be designated. In particular, Frege insisted that the function *___ is a horse* is not a function, since “*___ is a horse*” appears to designate it, thereby suggesting that it is an object and not a function. This consequence of Frege’s rather inflexible attitude towards functions is extremely odd, if not paradoxical, and can be avoided by Church’s proposal that the function in question can be designated by “$\lambda x \hdot x$ is a horse”. (Church’s proposal is endorsed by Burge [2005b, 2019] and Kaplan [2005]; cf. Terrance Parsons [1986].)
+Here we see an important departure from Frege (1892b), who insisted that functions are *incomplete abstractions* (they are “unsaturated”), and so are not the kind of complete thing (or object) that can be designated. In particular, Frege insisted that the function *___ is a horse* is not a function, since “*___ is a horse*” appears to designate it, thereby suggesting that it is an object and not a function. This consequence of Frege’s rather inflexible attitude towards functions is extremely odd, if not paradoxical, and can be avoided by Church’s proposal that the function in question can be designated by “$\lambda x \mathbin{\mathbf{.}} x$ is a horse”. (Church’s proposal is endorsed by Burge [2005b, 2019] and Kaplan [2005]; cf. Terrance Parsons [1986].)
 
 ### E.3 The Logic of Sense and Denotation
 
@@ -140,15 +140,15 @@ $a$ is taught by $a.$
 
 **(3)**
 
-$\lambda x \hdot x$ is taught by $a a.$
+$\lambda x \mathbin{\mathbf{.}} x$ is taught by $a a.$
 
 **(4)**
 
-$\lambda x \hdot a$ is taught by $x a.$
+$\lambda x \mathbin{\mathbf{.}} a$ is taught by $x a.$
 
 **(5)**
 
-$\lambda x \hdot x$ is taught by $x a.$
+$\lambda x \mathbin{\mathbf{.}} x$ is taught by $x a.$
 
 In Peter’s case, it seems plausible that he might believe that (2) but *not* believe that (5) as well as not being in a position to appreciate that his beliefs are inconsistent (Salmón 2010). It is unclear how this can be explained by Alternative (1), which would have it that (1)–(5) express the same proposition (see Russell 1905; Kripke 2005; Salmón 2010 and the citations therein for further discussion).
 
@@ -166,7 +166,7 @@ The criterion that Church seems to favor, for the purposes of analyzing attribut
 
 Moreover, as Church argues, Carnap’s semantic requirement that the counterparts be cointensional (or necessarily materially equivalent) is too weak (1954). Consider Fermat’s Last Theorem, which is highly non-trivial (and was still unproven when Church gave the example):
 
-$$ \nsim [(\exists x)(\exists y)(\exists z)(\textrm{positive integers } x, y, z) x^n+ y^n = z^n \cdot n \gt 2]]$$
+$$ \mathord{\sim} [(\exists x)(\exists y)(\exists z)(\textrm{positive integers } x, y, z) x^n+ y^n = z^n \cdot n \gt 2]]$$
 
 Suppose that we introduce into a language $L$ two number-theoretic predicates “$P$” and “$Q$”, and stipulate in the meta-language that
 
@@ -194,7 +194,7 @@ This takes care of the above counterexample to intensional isomorphism, since �
 
 This fine-grained criterion will individuate propositions finely enough for the purposes of analyzing attributions of propositional attitudes in LSD. However, it arguably individuates propositions too finely for some purposes. Consider, once again:
 
-$$\nsim [(\exists x)(\exists y)(\exists z)(\textrm{positive integers }x, y, z) [x^n + y^n = z^n \cdot n \gt 2]]$$
+$$\mathord{\sim} [(\exists x)(\exists y)(\exists z)(\textrm{positive integers }x, y, z) [x^n + y^n = z^n \cdot n \gt 2]]$$
 
 and
 
@@ -222,7 +222,7 @@ Hammurabi wishes to know whether [the unique $x: x$ is the first planet seen shi
 
 While Church evidently considers Russell’s philosophy of language to be worthy of serious consideration (1943a; 1956a: §00; 1951b: fn. 14), he also considers the distinction between primary and secondary occurrences of descriptions to be an unwelcome complication imposed by the theory of descriptions (1982: fn. 2). Moreover, in later work (1989), Church shows that Russell’s theory of descriptions is not sufficient to provide an adequate analysis of attributions of propositional attitudes if descriptions are eliminated from $(2^{ndry})$ using the method of *PM* (1925–27 edition, \*14) along with its principle of extensionality for propositional functions. The important moral is that the *intensional* propositional functions from Russell’s earlier (1905; PM) are also crucial to his solution.
 
-Church also observes in his (1984) that in the system of *PM* the correspondents of verbs of propositional attitude would have to be functions and that such functions cannot vary in adicity. How, then, can one express attributions of propositional attitudes, which may be of varying complexity? Church introduces a connective for propositional identity for which we will use a bold equality sign, so that (in addition to identities between propositional variables such as “$p = q$”) identities between *wffs* are well formed. (The connective is governed by fifteen axioms discussed in section 4 and [supplement F](church.supplementF.md).) With this in hand, constructions such as “$p \sequiv$ All planets are massive” are well formed; so we can say, for example, “$p \sequiv$ All planets are massive & Believes (Sam, $p)$”.
+Church also observes in his (1984) that in the system of *PM* the correspondents of verbs of propositional attitude would have to be functions and that such functions cannot vary in adicity. How, then, can one express attributions of propositional attitudes, which may be of varying complexity? Church introduces a connective for propositional identity for which we will use a bold equality sign, so that (in addition to identities between propositional variables such as “$p = q$”) identities between *wffs* are well formed. (The connective is governed by fifteen axioms discussed in section 4 and [supplement F](church.supplementF.md).) With this in hand, constructions such as “$p \mathrel{≣}$ All planets are massive” are well formed; so we can say, for example, “$p \mathrel{≣}$ All planets are massive & Believes (Sam, $p)$”.
 
 As for the failure of Leibniz’s law, instead of appealing to the theory of descriptions, Church proposes a neo-Russellian logistic theory, not of concepts (as in LSD) but of structured entities that are *un-conceptualized*—in the sense that they do not consist of concepts—, which he calls “propositional surrogates” (1989, 1995c). Unlike the neo-Russellian structured *propositions* of Kaplan (1989), these surrogates are composed entirely out of semantic extensions. Further, because they correspond structurally to complex expressions, which consist of predicates or relations with $n$ argument places, the surrogates themselves are also structured complexes—specifically, ordered $n+1$-tuples composed of semantic extensions. These extensions include individuals (the designata of names), “propositional functions” in Church’s sense of functions from individuals to truth values (such as that associated with “$x$ is a planet”), functions from objects to objects (such as that associated with “$x$”s mother’), as well as functions from functions to either individuals or truth values. These, he suggests, can provide an analysis of attributions of propositional attitudes (in a way that is inspired by Ajdukiewicz (1960, 1967)).
 
@@ -232,21 +232,21 @@ For example, according to this proposal,
 
 George IV wishes to know whether Scott is the author of *Waverley*
 
-has two different readings, according to which George IV is related to different surrogates. To find the first reading, we rewrite (1) as follows (where where $G =$ “George IV” and $\stK \sequiv$ “wishes to know whether”)
+has two different readings, according to which George IV is related to different surrogates. To find the first reading, we rewrite (1) as follows (where where $G =$ “George IV” and $\mathbf{K} \mathrel{≣}$ “wishes to know whether”)
 
-$$\tag{2} \stK (G, \lambda X \lambda x \lambda y \hdot Xxy, =, \textit{the author of Waverley}, \textit{Scott})$$
+$$\tag{2} \mathbf{K} (G, \lambda X \lambda x \lambda y \mathbin{\mathbf{.}} Xxy, =, \textit{the author of Waverley}, \textit{Scott})$$
 
-$\stK$ is a function *from* George IV, *and* the function designated by “$\lambda X \lambda x \lambda y \hdot Xxy$”, *together with* the latter function’s three arguments, to a truth value. Further, we assume that the adicity of $\stK$ shouldn’t vary depending on the adicity of the function that occupies its 2ⁿᵈ argument position (although see Taylor & Hazen 1992); and so we keep $\stK$’s first argument (George IV) and replace the others with an ordered *n*-tuple consisting of the aforementioned function *and* its arguments:
+$\mathbf{K}$ is a function *from* George IV, *and* the function designated by “$\lambda X \lambda x \lambda y \mathbin{\mathbf{.}} Xxy$”, *together with* the latter function’s three arguments, to a truth value. Further, we assume that the adicity of $\mathbf{K}$ shouldn’t vary depending on the adicity of the function that occupies its 2ⁿᵈ argument position (although see Taylor & Hazen 1992); and so we keep $\mathbf{K}$’s first argument (George IV) and replace the others with an ordered *n*-tuple consisting of the aforementioned function *and* its arguments:
 
-$$\tag{3} \stK (G, \langle \lambda X \lambda x \lambda y \hdot Xxy, =, \textit{the author of Waverley}, \textit{Scott} \rangle)$$
+$$\tag{3} \mathbf{K} (G, \langle \lambda X \lambda x \lambda y \mathbin{\mathbf{.}} Xxy, =, \textit{the author of Waverley}, \textit{Scott} \rangle)$$
 
 What (3) says is that George IV wishes to know about the relation of identity, the author of *Waverley*, and Scott, whether the second stands in the first to the third. Since the author of *Waverley* = Scott, we can obtain:
 
-$$\tag{4} \stK (G, \langle \lambda X \lambda x \lambda y \hdot Xxy, =, \textit{Scott}, \textit{Scott} \rangle.)$$
+$$\tag{4} \mathbf{K} (G, \langle \lambda X \lambda x \lambda y \mathbin{\mathbf{.}} Xxy, =, \textit{Scott}, \textit{Scott} \rangle.)$$
 
 On the other hand, (1) can also be read as reporting that George IV wishes to know whether
 
-$$\tag{5} \stK (G, \langle \lambda X \lambda f \lambda x \lambda y \hdot X (f x,) y, =, \textit{the author of}, \textit{Waverley}, \textit{Scott} \rangle)$$
+$$\tag{5} \mathbf{K} (G, \langle \lambda X \lambda f \lambda x \lambda y \mathbin{\mathbf{.}} X (f x,) y, =, \textit{the author of}, \textit{Waverley}, \textit{Scott} \rangle)$$
 
 That is, George IV wishes to know about the relation of identity, the function *the author of*, *Waverley*, and Scott, whether the second applied to the third stands in the first to the fourth. Intuitively, wishing to know *de re* about the author of *Waverley* is wishing to know about Scott, since the author of *Waverley* = Scott. Wishing to know *de re* about *the author of* and *Waverley* without having applied the former to the latter, is not wishing to know about Scott. So, if Sam hasn’t applied the function, he may wish to know (5) but not (4).
 

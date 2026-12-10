@@ -80,25 +80,25 @@ The third section of DNLR, as the title “Application of the Algebraic Signs to
 
 | Predicates | Peirce’s terminology | Letters | Examples |
 | ---------- | -------------------- | ------- | -------- |
-| unary | absolute terms | $\unary{a}, \unary{b}, \unary{c},$… (Roman alphabet) | Frenchman $(\unary{f})$, violinist $(\unary{u})$,… |
-| binary | simple relative terms | $\binary{a}, \binary{b}, \binary{c}$,… (italics) | wife $(\binary{w})$), lover $(\binary{l})$, owner $(\binary{o})$,… |
-| ternary | conjugative terms | $\ternary{a}, \ternary{b}, \ternary{c}$… (Kennerly [Kennerley]) | giver to — of — $(\ternary{g})$ |
+| unary | absolute terms | $\mathrm{a}, \mathrm{b}, \mathrm{c},$… (Roman alphabet) | Frenchman $(\mathrm{f})$, violinist $(\mathrm{u})$,… |
+| binary | simple relative terms | $\mathit{a}, \mathit{b}, \mathit{c}$,… (italics) | wife $(\mathit{w})$), lover $(\mathit{l})$, owner $(\mathit{o})$,… |
+| ternary | conjugative terms | $\boldsymbol{a}, \boldsymbol{b}, \boldsymbol{c}$… (Kennerly [Kennerley]) | giver to — of — $(\boldsymbol{g})$ |
 
-For the rest of the third section, four kinds of algebraic signs are introduced to be applied on these predicate letters: the inclusion sign ($\inclusion$), the addition sign ($\cunion$), the multiplication sign (juxtaposition or “,”), and the involution sign (exponentiation).
+For the rest of the third section, four kinds of algebraic signs are introduced to be applied on these predicate letters: the inclusion sign ($\mathbin{-\kern-.5em<}$), the addition sign ($\mathbin{+\kern-.3em,}$), the multiplication sign (juxtaposition or “,”), and the involution sign (exponentiation).
 
-First, he combines the sign equality “=” and the sign $<$ for “less than” to come up with the sign “$\inclusion;$” to represent inclusion:
+First, he combines the sign equality “=” and the sign $<$ for “less than” to come up with the sign “$\mathbin{-\kern-.5em<};$” to represent inclusion:
 
 > Thus,
 >
-> $$\unary{f} \inclusion \unary{m}$$
+> $$\mathrm{f} \mathbin{-\kern-.5em<} \mathrm{m}$$
 >
 > means “every Frenchman is a man”, without saying whether there are any other men or not. So,
 >
-> $$\binary{m} \inclusion \binary{l}$$
+> $$\mathit{m} \mathbin{-\kern-.5em<} \mathit{l}$$
 >
 > will mean that every mother of anything is a lover of the same thing; although this interpretation in some degree anticipates a convention to be made further on. (DNLR [CP 3.66])
 
-Note that “$\unary{f} \inclusion \binary{m}$” (unlike “$\unary{f} \inclusion \unary{m}$”) would be ungrammatical since $\binary{m}$, being a binary predicate, cannot have an inclusion relation with a unary predicate $\unary{f}$.
+Note that “$\mathrm{f} \mathbin{-\kern-.5em<} \mathit{m}$” (unlike “$\mathrm{f} \mathbin{-\kern-.5em<} \mathrm{m}$”) would be ungrammatical since $\mathit{m}$, being a binary predicate, cannot have an inclusion relation with a unary predicate $\mathrm{f}$.
 
 For the sign of addition, Peirce brings in Boolean sign $+$, but with slight variation:
 
@@ -108,19 +108,19 @@ For the sign of addition, Peirce brings in Boolean sign $+$, but with slight var
 >
 > denotes everything denoted by $x$, and *besides*, everything denoted by $y$.…But if there is anything which is denoted by both the terms of the sum, the latter no longer stands for any logical term on account of its implying that the objects denoted by one term are to be taken *besides* the objects denoted by the other. For example,
 >
-> $$\unary{f} + \unary{u}$$
+> $$\mathrm{f} + \mathrm{u}$$
 >
 > means all Frenchmen besides all violinists, and, therefore, considered as a logical term, implies that all French violinists are *besides themselves*. For this reason alone…I preferred to take as the regular addition of logic a non-invertible process, such that
 >
-> $$\unary{m} \cunion \unary{b}$$
+> $$\mathrm{m} \mathbin{+\kern-.3em,} \mathrm{b}$$
 >
 > stands for all men and black things, without implication that the black things are to be taken besides the men. (DNLR [CP 3.67])
 
-Hence, Peirce’s slightly modified addition sign, $\cunion$ , denotes inclusive disjunction. “$\unary{f} \cunion \unary{u}$” denotes all those who are either a Frenchman or a violinist. The notation does not imply that no Frenchman is a violinist or no violinist is a Frenchman. Even though Peirce’s example is limited to unary predicates, we can extend the idea to binary. Using modern notation, $$\binary{l} \cunion \binary{s} = \{\langle x, y\rangle \mid lover(x, y) \lor servant(x,y)\}.$$ That is, it corresponds to a union of relations.
+Hence, Peirce’s slightly modified addition sign, $\mathbin{+\kern-.3em,}$ , denotes inclusive disjunction. “$\mathrm{f} \mathbin{+\kern-.3em,} \mathrm{u}$” denotes all those who are either a Frenchman or a violinist. The notation does not imply that no Frenchman is a violinist or no violinist is a Frenchman. Even though Peirce’s example is limited to unary predicates, we can extend the idea to binary. Using modern notation, $$\mathit{l} \mathbin{+\kern-.3em,} \mathit{s} = \{\langle x, y\rangle \mid lover(x, y) \lor servant(x,y)\}.$$ That is, it corresponds to a union of relations.
 
 When the multiplication sign enters the picture, the logic of relations becomes powerful, and here is Peirce’s hallmark for the interpretation of multiplication:
 
-> I shall adopt for the conception of multiplication *the application of a relation*, in such a way that, for example, $\binary{l}\unary{w}$ shall denote whatever is a lover of a woman.…$\binary{s}(\unary{m} \cunion \unary{w})$ will, then, denote whatever is a servant of anything of the class composed of men and women taken together. (DNLR [CP 3.68])
+> I shall adopt for the conception of multiplication *the application of a relation*, in such a way that, for example, $\mathit{l}\mathrm{w}$ shall denote whatever is a lover of a woman.…$\mathit{s}(\mathrm{m} \mathbin{+\kern-.3em,} \mathrm{w})$ will, then, denote whatever is a servant of anything of the class composed of men and women taken together. (DNLR [CP 3.68])
 
 When polyadic predicates are in the picture, how to form a new relation becomes more interesting and complicated. This is why the multiplication operation of relative product is extremely important for further work on relational logic. A product between two predicates is much more interesting than an addition between two, depending on what kinds of predicates are involved:
 
@@ -132,44 +132,44 @@ Let’s try to understand Peirce’s concept of relative product in terms of mod
 
 Let
 
-* “$\unary{w}$” be a unary predicate, being a woman,
-* “$\unary{u}$” be a unary predicate, being a violinist,
-* “$\binary{l}$” a binary predicate, being a lover of, and
-* “$\binary{s}$” be a binary one, being a servant of.
+* “$\mathrm{w}$” be a unary predicate, being a woman,
+* “$\mathrm{u}$” be a unary predicate, being a violinist,
+* “$\mathit{l}$” a binary predicate, being a lover of, and
+* “$\mathit{s}$” be a binary one, being a servant of.
 
 Then,
 
-* $\unary{w}\bcomma\unary{u} = \{x \mid \textit{woman}(x) \land \textit{violinist}(x)\}$.[^note-12]
-* $\binary{l}\unary{w} = \{ x \mid \exists y (\textit{lover}(x, y) \land \textit{woman}(y))\}$.
-* $\binary{l}\binary{s} = \{ \langle x, z\rangle \mid \exists y (\textit{lover}(x, y) \land \textit{servant}(y, z))\}$.
+* $\mathrm{w}\mathord{,}\mathrm{u} = \{x \mid \textit{woman}(x) \land \textit{violinist}(x)\}$.[^note-12]
+* $\mathit{l}\mathrm{w} = \{ x \mid \exists y (\textit{lover}(x, y) \land \textit{woman}(y))\}$.
+* $\mathit{l}\mathit{s} = \{ \langle x, z\rangle \mid \exists y (\textit{lover}(x, y) \land \textit{servant}(y, z))\}$.
 
 In this modern translation, the existence of an existential quantifier is noticeable, even though Peirce himself did not mention it at all in DNLR.
 
 Hidden quantifier implication becomes even more obvious in the operation of involution below.
 
-> I shall take involution in such a sense that $x^y$ will denote everything which is an $x$ for every individual of $y$. Thus $\binary{l}^{\unary{w}}$ will be a lover of every woman. (DNLR [CP 3.77])
+> I shall take involution in such a sense that $x^y$ will denote everything which is an $x$ for every individual of $y$. Thus $\mathit{l}^{\mathrm{w}}$ will be a lover of every woman. (DNLR [CP 3.77])
 
-That is, $\binary{l}^{\unary{w}} = \{ x \mid \forall y (\textit{woman} (y) \rightarrow \textit{lover} (x,y))\}$. Here, a universal quantifier is present!
+That is, $\mathit{l}^{\mathrm{w}} = \{ x \mid \forall y (\textit{woman} (y) \rightarrow \textit{lover} (x,y))\}$. Here, a universal quantifier is present!
 
 Before we go into the details of Peirce’s quantifiers, let’s summarize algebraic signs Peirce adopted to handle polyadic predicates:
 
 | Algebraic Signs | Meanings/ Operations | Examples |
 | --------------- | -------------------- | -------- |
-| $\inclusion$ | inclusion | $\unary{w} \inclusion \unary{u}$ $\quad\forall x (\textit{woman} (x) \rightarrow \textit{violinist}(x))$ $\binary{l} \inclusion \binary{s}$ $\quad\forall x \forall y (\textit{lover}(x, y) \rightarrow \textit{servant}(x, y))$ |
-| $\cunion$ | union | $\unary{w} \cunion \binary{u}$ $\quad\{ x\mid \textit{woman}(x) \lor \textit{violinist}(x)\}$ $\binary{l} \cunion \binary{s}$ $\quad\{ \langle x, y \rangle \mid \textit{lover}(x,y) \lor \textit{servant} (x, y)\}$ |
-| $\bcomma$ | intersection | $\unary{w}\bcomma \unary{u}$ $\quad\{ x\mid \textit{woman}(x) \land \textit{violinist}(x)\}$ |
-| (no comma) | relative product | $\binary{l}\unary{w}$ (a lover of *some* woman) $\quad\{ x \mid \exists y (\textit{lover}(x, y) \land \textit{woman}(y))\}$ $\binary{l}\binary{s} = \{ \langle x, z \rangle \mid \exists y (\textit{lover}(x, y) \land \textit{servant}(y, z)\}$ |
-| $x^y$ | $x$ of every $y$ | $\binary{l}^{\unary{w}}$ (a lover of *every* woman) $\{ x \mid \forall y (\textit{woman} (y) \rightarrow \textit{lover} (x,y)\}$ |
+| $\mathbin{-\kern-.5em<}$ | inclusion | $\mathrm{w} \mathbin{-\kern-.5em<} \mathrm{u}$ $\quad\forall x (\textit{woman} (x) \rightarrow \textit{violinist}(x))$ $\mathit{l} \mathbin{-\kern-.5em<} \mathit{s}$ $\quad\forall x \forall y (\textit{lover}(x, y) \rightarrow \textit{servant}(x, y))$ |
+| $\mathbin{+\kern-.3em,}$ | union | $\mathrm{w} \mathbin{+\kern-.3em,} \mathit{u}$ $\quad\{ x\mid \textit{woman}(x) \lor \textit{violinist}(x)\}$ $\mathit{l} \mathbin{+\kern-.3em,} \mathit{s}$ $\quad\{ \langle x, y \rangle \mid \textit{lover}(x,y) \lor \textit{servant} (x, y)\}$ |
+| $\mathord{,}$ | intersection | $\mathrm{w}\mathord{,} \mathrm{u}$ $\quad\{ x\mid \textit{woman}(x) \land \textit{violinist}(x)\}$ |
+| (no comma) | relative product | $\mathit{l}\mathrm{w}$ (a lover of *some* woman) $\quad\{ x \mid \exists y (\textit{lover}(x, y) \land \textit{woman}(y))\}$ $\mathit{l}\mathit{s} = \{ \langle x, z \rangle \mid \exists y (\textit{lover}(x, y) \land \textit{servant}(y, z)\}$ |
+| $x^y$ | $x$ of every $y$ | $\mathit{l}^{\mathrm{w}}$ (a lover of *every* woman) $\{ x \mid \forall y (\textit{woman} (y) \rightarrow \textit{lover} (x,y)\}$ |
 
-Let’s focus on hidden but assumed presence of quantifiers in the case of multiplication and exponentiation: $\binary{l}\unary{w}$ is interpreted as “a lover of some woman” and $l^{\unary{w}}$ as “a lover of every woman”. Interestingly, in the process of introducing polyadic predicates, Peirce ends up bringing in quantifiers, *some* and *every*. On the other hand, considering that Aristotle’s syllogisms have two quantifiers, Peirce’s algebraic notation for quantifiers—*some* and *every*—should not surprise us. However, a crucial aspect of this development is that Boole’s unsatisfactory representation of existential propositions (as opposed to universal propositions) pushed Peirce and his student O. H. Mitchell to go beyond Boole’s logic.[^note-13] The way Peirce interprets a relative product—“$\binary{l}\unary{w}$” meaning “lover of some woman”—allows an existential quantifier to be expressed implicitly in terms of multiplication.
+Let’s focus on hidden but assumed presence of quantifiers in the case of multiplication and exponentiation: $\mathit{l}\mathrm{w}$ is interpreted as “a lover of some woman” and $l^{\mathrm{w}}$ as “a lover of every woman”. Interestingly, in the process of introducing polyadic predicates, Peirce ends up bringing in quantifiers, *some* and *every*. On the other hand, considering that Aristotle’s syllogisms have two quantifiers, Peirce’s algebraic notation for quantifiers—*some* and *every*—should not surprise us. However, a crucial aspect of this development is that Boole’s unsatisfactory representation of existential propositions (as opposed to universal propositions) pushed Peirce and his student O. H. Mitchell to go beyond Boole’s logic.[^note-13] The way Peirce interprets a relative product—“$\mathit{l}\mathrm{w}$” meaning “lover of some woman”—allows an existential quantifier to be expressed implicitly in terms of multiplication.
 
-Let us see several different ways Peirce pursued to represent existential statements in a more explicit way. In the above for “$\binary{l}\unary{w}$”, the existential quantifier is carried out in the way relation $\binary{l}$ is applied to a unary predicate “$\unary{w}$”, but not explicitly. There are several different explicit ways Peirce represents existential statements. One method: borrowing exponentiation (in which a binary predicate is applied to a unary predicate, e.g., $\binary{l}^{\unary{w}}$), Peirce expresses an existential statement as a contradiction of a universal statement:
+Let us see several different ways Peirce pursued to represent existential statements in a more explicit way. In the above for “$\mathit{l}\mathrm{w}$”, the existential quantifier is carried out in the way relation $\mathit{l}$ is applied to a unary predicate “$\mathrm{w}$”, but not explicitly. There are several different explicit ways Peirce represents existential statements. One method: borrowing exponentiation (in which a binary predicate is applied to a unary predicate, e.g., $\mathit{l}^{\mathrm{w}}$), Peirce expresses an existential statement as a contradiction of a universal statement:
 
-> Particular [existential] propositions are expressed by the consideration that they are contradictory of universal propositions. Thus, as $\unary{h}\bcomma(1-\unary{b})=0$ means every horse is black, so $0^{\unary{h}, (1-\unary{b})} = 0$ means that some horse is not black; and as $\unary{h}\bcomma \unary{b}= 0$ means that no horse is black, so $0^{\unary{h}, \unary{b}} = 0$ means that some horse is black. (DNLR [CP 3.141])
+> Particular [existential] propositions are expressed by the consideration that they are contradictory of universal propositions. Thus, as $\mathrm{h}\mathord{,}(1-\mathrm{b})=0$ means every horse is black, so $0^{\mathrm{h}, (1-\mathrm{b})} = 0$ means that some horse is not black; and as $\mathrm{h}\mathord{,} \mathrm{b}= 0$ means that no horse is black, so $0^{\mathrm{h}, \mathrm{b}} = 0$ means that some horse is black. (DNLR [CP 3.141])
 
 The number 1 represents the universe class and 0 the null class. However, Peirce’s notation of exponentiation whose base is 0 has some slightly different nuance. Let’s recall Peirce’s exponentiation operation:
 
-$$ \binary{l}^{\unary{w}} = \{ x \mid \forall y (\textit{woman} (y) \rightarrow \textit{lover}(x,y))\}. $$
+$$ \mathit{l}^{\mathrm{w}} = \{ x \mid \forall y (\textit{woman} (y) \rightarrow \textit{lover}(x,y))\}. $$
 
 Then,
 
@@ -179,49 +179,49 @@ $$ 0^{0} = \{ x \mid \forall y (\textit{null-class}(y) \rightarrow \textit{null-
 
 There is no $y$ such that $\textit{null-class}(y)$, since noting could be in the *null-class*. Hence, vacuously, every object in the domain gets in $0^{0}$. That is, the class of things which has no relation to the null class is the universe class which is represented by 1. Hence, $0^{0} = 1$.
 
-Suppose $\unary{m}\not = 0$.
+Suppose $\mathrm{m}\not = 0$.
 
-$$ 0^{\unary{m}} = \{ x \mid \forall y (\textit{non-null-class}(y) \rightarrow \textit{null-relation}(x,y))\}. $$
+$$ 0^{\mathrm{m}} = \{ x \mid \forall y (\textit{non-null-class}(y) \rightarrow \textit{null-relation}(x,y))\}. $$
 
-Since nothing can bear the null-relation to every member of any non-null class, $0^{\unary{m}} = 0$. Hence, we get the following exponentiation notation:
+Since nothing can bear the null-relation to every member of any non-null class, $0^{\mathrm{m}} = 0$. Hence, we get the following exponentiation notation:
 
 $$\tag{*} \begin{align} 0^x = 0 &\quad \textrm{if } x \not =0\\ 0^x = 1 &\quad \textrm{if } x =0\\ \end{align} $$
 
 Using this result, let’s unpack Peirce’s above quotation:
 
 1. 1 represents the universe class and 0 the null class. (Boolean symbols)
-2. “$\unary{h}\bcomma(1-\unary{b})$” denotes the class of non-black horses. (Multiplication operation for intersection)
-3. “$\unary{h}\bcomma(1-\unary{b})=0$” says that there is nothing that is non-black horse. I.e., every horse is black. (by 1 and 2)
-4. “$\unary{h}\bcomma(1-\unary{b}) \not = 0$” means it is not the case that every horse is black. I.e., some horse is not black. (by 3)
-5. Since $\unary{h}\bcomma (1-\unary{b}) \not = 0, 0^{\unary{h},(1-\unary{b})} = 0$ (by (\*) above)
+2. “$\mathrm{h}\mathord{,}(1-\mathrm{b})$” denotes the class of non-black horses. (Multiplication operation for intersection)
+3. “$\mathrm{h}\mathord{,}(1-\mathrm{b})=0$” says that there is nothing that is non-black horse. I.e., every horse is black. (by 1 and 2)
+4. “$\mathrm{h}\mathord{,}(1-\mathrm{b}) \not = 0$” means it is not the case that every horse is black. I.e., some horse is not black. (by 3)
+5. Since $\mathrm{h}\mathord{,} (1-\mathrm{b}) \not = 0, 0^{\mathrm{h},(1-\mathrm{b})} = 0$ (by (\*) above)
 
-Similarly, “$\unary{h}\bcomma\unary{b}=0$” means no horse is black. Hence, “$\unary{h}\bcomma \unary{b} \not = 0$” says some horse is black. Therefore, “$0^{\unary{h}\bcomma\unary{b}} = 0$” (being the exponent being not-zero) means that some horse is black.
+Similarly, “$\mathrm{h}\mathord{,}\mathrm{b}=0$” means no horse is black. Hence, “$\mathrm{h}\mathord{,} \mathrm{b} \not = 0$” says some horse is black. Therefore, “$0^{\mathrm{h}\mathord{,}\mathrm{b}} = 0$” (being the exponent being not-zero) means that some horse is black.
 
 The method presented in DNLR [CP 3.141] is interesting for several reasons. First of all, Peirce maintains Boole’s theme that all propositions are represented as equations. Another is that Peirce utilizes the contradictory relation between universal and existential propositions. Even more interestingly and importantly, Peirce brings in his exponentiation notation, exponentiation between relation to property (that is, between binary to unary predicates), to express existential statements.
 
 After the rather complicated presentation of existential statements, focusing on the exponent part, Peirce suggests another, much simpler, way to express existential statements by using the inequality sign:
 
-> Particular [Existential] propositions may also be expressed by means of the signs of inequality. Thus, some animals are horses, may be written $\unary{a}\bcomma\unary{h} > 0$. (DNLR [CP 3.143])
+> Particular [Existential] propositions may also be expressed by means of the signs of inequality. Thus, some animals are horses, may be written $\mathrm{a}\mathord{,}\mathrm{h} > 0$. (DNLR [CP 3.143])
 
-Another method Peirce adopts is to utilize the sign $\inclusion$ for inclusion and the sign $\bar{ \ \ }$ for complement. That is,
+Another method Peirce adopts is to utilize the sign $\mathbin{-\kern-.5em<}$ for inclusion and the sign $\bar{ \ \ }$ for complement. That is,
 
-| All $a$ is $b$. | $a \inclusion b$ |
+| All $a$ is $b$. | $a \mathbin{-\kern-.5em<} b$ |
 | --------------- | ---------------- |
-| No $a$ is $b$. | $a \inclusion \bar{b}$ |
-| Some $a$ is $b$. | $\overline{[a \inclusion \bar{b}]}$ |
-| Some $a$ is not $b$. | $\overline{[a \inclusion b]}$ |
+| No $a$ is $b$. | $a \mathbin{-\kern-.5em<} \bar{b}$ |
+| Some $a$ is $b$. | $\overline{[a \mathbin{-\kern-.5em<} \bar{b}]}$ |
+| Some $a$ is not $b$. | $\overline{[a \mathbin{-\kern-.5em<} b]}$ |
 
-However, these explicit ways to handle existential statements are limited to unary predicates or Aristotelian syllogisms, and cannot go beyond them. Instead, we would like to examine Peirce’s multiplication and exponential expressions between relations and properties more carefully. Let’s recall $\binary{l}\unary{w}$ means “a lover of some woman” while $\binary{l}^{\unary{w}}$ “a lover of every woman”. Here Peirce’s proposal for individual terms gets in the picture so that existential and universal quantifiers may become more explicitly represented. Peirce suggests individuals be denoted by capitals (DNLR [CP 3.96]). For example, for unary predicate $\unary{w}$, if $\unary{w} > 0$, then $\unary{w} = \unary{W}' \cunion \unary{W}'' \cunion \unary{W}''' \cunion \cdots$, where each of $\unary{W}'$, $\unary{W}''$, $\unary{W}'''$,…denotes an individual woman. Hence,
+However, these explicit ways to handle existential statements are limited to unary predicates or Aristotelian syllogisms, and cannot go beyond them. Instead, we would like to examine Peirce’s multiplication and exponential expressions between relations and properties more carefully. Let’s recall $\mathit{l}\mathrm{w}$ means “a lover of some woman” while $\mathit{l}^{\mathrm{w}}$ “a lover of every woman”. Here Peirce’s proposal for individual terms gets in the picture so that existential and universal quantifiers may become more explicitly represented. Peirce suggests individuals be denoted by capitals (DNLR [CP 3.96]). For example, for unary predicate $\mathrm{w}$, if $\mathrm{w} > 0$, then $\mathrm{w} = \mathrm{W}' \mathbin{+\kern-.3em,} \mathrm{W}'' \mathbin{+\kern-.3em,} \mathrm{W}''' \mathbin{+\kern-.3em,} \cdots$, where each of $\mathrm{W}'$, $\mathrm{W}''$, $\mathrm{W}'''$,…denotes an individual woman. Hence,
 
-$$ \begin{align} \binary{l}\unary{w} & = \binary{l}(\unary{W}' \cunion \unary{W}'' \cunion \unary{W}''' \cunion \cdots)\\ &= \binary{l}\unary{W}' \cunion \binary{l}\unary{W}'' \cunion \binary{l}\unary{W}''' \cunion \cdots\\ \binary{l}^{\unary{w}} &= \binary{l}^{(\unary{W} ' \cunion \unary{W}'' \cunion \unary{W}''' \cunion \cdots)}\\ & = \binary{l}^{\unary{W}'}, \binary{l}^{\unary{W}''}, \binary{l}^{\unary{W}'''},\ldots\\ & = \binary{l}\unary{W}', \binary{l}\unary{W}'', \binary{l}\unary{W}''',\ldots (\binary{l}^{\unary{W}}=\binary{l}\unary{W}, \unary{W} \textrm{ being an individual term.}) \end{align} $$
+$$ \begin{align} \mathit{l}\mathrm{w} & = \mathit{l}(\mathrm{W}' \mathbin{+\kern-.3em,} \mathrm{W}'' \mathbin{+\kern-.3em,} \mathrm{W}''' \mathbin{+\kern-.3em,} \cdots)\\ &= \mathit{l}\mathrm{W}' \mathbin{+\kern-.3em,} \mathit{l}\mathrm{W}'' \mathbin{+\kern-.3em,} \mathit{l}\mathrm{W}''' \mathbin{+\kern-.3em,} \cdots\\ \mathit{l}^{\mathrm{w}} &= \mathit{l}^{(\mathrm{W} ' \mathbin{+\kern-.3em,} \mathrm{W}'' \mathbin{+\kern-.3em,} \mathrm{W}''' \mathbin{+\kern-.3em,} \cdots)}\\ & = \mathit{l}^{\mathrm{W}'}, \mathit{l}^{\mathrm{W}''}, \mathit{l}^{\mathrm{W}'''},\ldots\\ & = \mathit{l}\mathrm{W}', \mathit{l}\mathrm{W}'', \mathit{l}\mathrm{W}''',\ldots (\mathit{l}^{\mathrm{W}}=\mathit{l}\mathrm{W}, \mathrm{W} \textrm{ being an individual term.}) \end{align} $$
 
 At this point, Peirce makes a connection (i) between existential statements and the sign $\Sigma$ (as logical addition) and (ii) between universal statements and *Π* (as logical multiplication), and the following passage is a precursor for the notations which appear in subsequent papers:
 
-$$\Pi' \inclusion \Sigma',$$
+$$\Pi' \mathbin{-\kern-.5em<} \Sigma',$$
 
 where $\Pi'$ and $\Sigma'$ signify that the addition and the multiplication with commas are to be used. From this it follows that
 
-$$s^{\unary{w}} \inclusion s\unary{w}. \qquad \textrm{(DNLR [CP 3.97])}$$
+$$s^{\mathrm{w}} \mathbin{-\kern-.5em<} s\mathrm{w}. \qquad \textrm{(DNLR [CP 3.97])}$$
 
 We have now come quite close to a modern notation of quantifiers. Dipert emphasizes the significance of Peirce’s notations found in DNLR:
 
@@ -229,49 +229,49 @@ We have now come quite close to a modern notation of quantifiers. Dipert emphasi
 
 Ten years later, in a more comprehensive and more survey-style paper, “On the algebra of logic” (1880), we find Peirce’s ideas of DNLR emerge more tightly and more systematically. Below we will now summarize the developments of quantification presented in “Brief description of the algebra of relatives” (1882a), “The logic of relatives” (1883a), and “On the algebra of logic: A contribution to the philosophy of notations” (1885a plus 1885b).
 
-First, he modifies the previous idea of representing a property in terms of individual terms and extends it to relations. In DNLR (1870), “$\unary{w}$”, which stands for the property “being a woman”, is expressed as
+First, he modifies the previous idea of representing a property in terms of individual terms and extends it to relations. In DNLR (1870), “$\mathrm{w}$”, which stands for the property “being a woman”, is expressed as
 
-$$\unary{w} = \unary{W}' + \unary{W}'' + \unary{W}''' + \cdots$$
+$$\mathrm{w} = \mathrm{W}' + \mathrm{W}'' + \mathrm{W}''' + \cdots$$
 
-(where $\unary{W}'$,… denotes each individual woman). However, in 1882a, Peirce expresses a unary predicate using coefficients: For each unary predicate $x$ and for each object $a$ in the domain, Peirce defines the coefficient $(x)_a$ in the following way.
+(where $\mathrm{W}'$,… denotes each individual woman). However, in 1882a, Peirce expresses a unary predicate using coefficients: For each unary predicate $x$ and for each object $a$ in the domain, Peirce defines the coefficient $(x)_a$ in the following way.
 
-Continuing the example for the unary predicate $\unary{w},$ suppose the domain has objects $\unary{A},$ $\unary{B},$ $\unary{C},$….[^note-14] Some object is a woman and some is not. A coefficient $(\unary{w})_a$ is defined as follows:
+Continuing the example for the unary predicate $\mathrm{w},$ suppose the domain has objects $\mathrm{A},$ $\mathrm{B},$ $\mathrm{C},$….[^note-14] Some object is a woman and some is not. A coefficient $(\mathrm{w})_a$ is defined as follows:
 
-$$ \begin{align} (\unary{w})_{a} A & = 1 \textrm{ if } A \textrm{ is woman.}\\ & = 0 \textrm{ if } A \textrm{ is not a woman.}\\ \end{align} $$
+$$ \begin{align} (\mathrm{w})_{a} A & = 1 \textrm{ if } A \textrm{ is woman.}\\ & = 0 \textrm{ if } A \textrm{ is not a woman.}\\ \end{align} $$
 
 Then,
 
-$$ \begin{align} \unary{w} & = (w)_{a} A + (w)_{b} B+ (w)_{c} C + \cdots\\ & = \Sigma_{i} (w)_{i} \binary{I}.\\ \end{align} $$
+$$ \begin{align} \mathrm{w} & = (w)_{a} A + (w)_{b} B+ (w)_{c} C + \cdots\\ & = \Sigma_{i} (w)_{i} \mathit{I}.\\ \end{align} $$
 
 A unary predicate is successfully represented as a sum of individuals. Moving on to a binary predicate, a relation is modeled by a pair of objects:[^note-15]
 
 > A dual relative term [binary predicate], such as “lover”, “benefactor”, “servant”, is a common name signifying a pair of objects. (1883a [CP 3.328])
 
-And he expresses a pair of objects as “$A:B$”, where $A$ and $B$ are individual objects. Let $\binary{l}$ stand for “a lover”. Peirce defines a coefficient for each ordered pair of objects in the following way:
+And he expresses a pair of objects as “$A:B$”, where $A$ and $B$ are individual objects. Let $\mathit{l}$ stand for “a lover”. Peirce defines a coefficient for each ordered pair of objects in the following way:
 
-$$ \begin{align} (\binary{l})_{i, j} (A_i: A_j) & = 1 \textrm{ if } A_i \textrm{ is a lover of } A_j.\\ & = 0 \textrm{ if } A_i \textrm{ is not a lover of } A_j.\\ \end{align} $$
+$$ \begin{align} (\mathit{l})_{i, j} (A_i: A_j) & = 1 \textrm{ if } A_i \textrm{ is a lover of } A_j.\\ & = 0 \textrm{ if } A_i \textrm{ is not a lover of } A_j.\\ \end{align} $$
 
 Then,
 
-$$ \begin{align} \binary{l} & = (l)_{1,1}(A_{1}: A_{1}) + (l)_{1,2}(A_{1}: A_{2}) + (l)_{2,1}(A_{2}: A_{1}) + (l)_{2,2}(A_{2}: A_{2}) + \cdots\\ & = \Sigma_{i} \Sigma_{j}(l)_{i,j}(A_i: A_j).\\ \end{align} $$
+$$ \begin{align} \mathit{l} & = (l)_{1,1}(A_{1}: A_{1}) + (l)_{1,2}(A_{1}: A_{2}) + (l)_{2,1}(A_{2}: A_{1}) + (l)_{2,2}(A_{2}: A_{2}) + \cdots\\ & = \Sigma_{i} \Sigma_{j}(l)_{i,j}(A_i: A_j).\\ \end{align} $$
 
-Peirce’s generalization for a unary predicate $\unary{x}$ and a binary predicate $\binary{l}$ goes like this (1883a [CP 3.329]):
+Peirce’s generalization for a unary predicate $\mathrm{x}$ and a binary predicate $\mathit{l}$ goes like this (1883a [CP 3.329]):
 
-$$ \begin{align} \unary{x} & = \Sigma_{i} (\unary{x})_i \binary{I} & \textrm{ (1882a [CP 3.306])}\\ \binary{l} & = \Sigma_{i} \Sigma_{j}(\binary{l})_{i,j}(I: J) &\textrm{ (1883a [CP 3.329])}\\ \end{align} $$
+$$ \begin{align} \mathrm{x} & = \Sigma_{i} (\mathrm{x})_i \mathit{I} & \textrm{ (1882a [CP 3.306])}\\ \mathit{l} & = \Sigma_{i} \Sigma_{j}(\mathit{l})_{i,j}(I: J) &\textrm{ (1883a [CP 3.329])}\\ \end{align} $$
 
-This is what Peirce had in mind when he wrote “Every term [predicate] may be conceived as a limitless logical sum of individuals” (1880 [CP 3.217]). We take only objects whose coefficients are 1. Suppose $A$, $B$, and $D$ are women. Applying Peirce’s sign “+” as inclusive-or, $\unary{w} = \{ A, B, D\}$. Suppose $A$ is a lover of $C$, and $B$ is a lover of $D$. Then, $l = \{( A: C), (B: D)\}$.[^note-16]
+This is what Peirce had in mind when he wrote “Every term [predicate] may be conceived as a limitless logical sum of individuals” (1880 [CP 3.217]). We take only objects whose coefficients are 1. Suppose $A$, $B$, and $D$ are women. Applying Peirce’s sign “+” as inclusive-or, $\mathrm{w} = \{ A, B, D\}$. Suppose $A$ is a lover of $C$, and $B$ is a lover of $D$. Then, $l = \{( A: C), (B: D)\}$.[^note-16]
 
-The next task is how to utilize this tool to express an existential proposition. If there is at least one woman, say $K$, in the domain, there is at least one coefficient $\unary{w}_k$ such that it is 1. Hence, the sum of coefficients of the individuals in the domain is greater than 0. That is, $\Sigma_{i} w_i > 0$. If nobody is a woman, we will get $\Sigma_{i} w_i = 0$. In the case of the universal proposition that everybody is a woman, the product of coefficients is 0 as long as one coefficient is 0, that is, there is one person who is not a woman. That is, $\Pi_{i} w_i = 0$. When everybody is a woman, $\Pi _{i} w_i = 1$.
+The next task is how to utilize this tool to express an existential proposition. If there is at least one woman, say $K$, in the domain, there is at least one coefficient $\mathrm{w}_k$ such that it is 1. Hence, the sum of coefficients of the individuals in the domain is greater than 0. That is, $\Sigma_{i} w_i > 0$. If nobody is a woman, we will get $\Sigma_{i} w_i = 0$. In the case of the universal proposition that everybody is a woman, the product of coefficients is 0 as long as one coefficient is 0, that is, there is one person who is not a woman. That is, $\Pi_{i} w_i = 0$. When everybody is a woman, $\Pi _{i} w_i = 1$.
 
 While the Boolean approach for quantifiers is limited to term logic, this way of handling quantifiers is so general that we can apply it directly to relations as well, as the following passage states:
 
 > Any proposition whatever is equivalent to saying that some complexus of aggregates [sums] and products of such numerical coefficients is greater than zero. Thus,
 >
-> $$\Sigma_{i}\Sigma_{j} \binary{l}_{ij} > 0$$
+> $$\Sigma_{i}\Sigma_{j} \mathit{l}_{ij} > 0$$
 >
 > means that something is a lover of something; and
 >
-> $$\Pi_{i}\Sigma_{j} \binary{l}_{ij} > 0.$$
+> $$\Pi_{i}\Sigma_{j} \mathit{l}_{ij} > 0.$$
 >
 > means that everything is a lover of something. (1883a [CP 3.351])
 
@@ -279,7 +279,7 @@ And Peirce proposes to drop the $“>0”$ part:
 
 > We shall, however, naturally omit, in writing the inequality, the $“>0”$ which terminates them all; and the above two propositions will appear as
 >
-> $\Sigma_{i}\Sigma_{j} \binary{l}_{ij}$ and $\Pi_{i}\Sigma_{j} \binary{l}_{ij}.\qquad$ (1883a [CP 3.351])
+> $\Sigma_{i}\Sigma_{j} \mathit{l}_{ij}$ and $\Pi_{i}\Sigma_{j} \mathit{l}_{ij}.\qquad$ (1883a [CP 3.351])
 
 Getting to Peirce’s 1883 paper, we witness two significant steps taken: One is the use of index-subscripts in a crucial way, and the other is the alternation of $\Sigma$ and *Π*. After dropping “$>0$” Peirce draws our attention to the role of subscripts:
 
@@ -295,7 +295,7 @@ Getting to Peirce’s 1883 paper, we witness two significant steps taken: One is
 
 The order of index-subscripts is crucial to make a distinction between these two propositions. On the other hand, a difference between “Everybody loves some woman” and “There is a woman everybody loves” relies on the order of *Π* and $\Sigma$:
 
-$$\Pi_i \Sigma_j (\binary{l})_{ij} ({\unary{w}})_j \quad \textrm{ vs.}\quad \Sigma_j \Pi_i (\binary{l})_{ij }({\unary{w}})_j.$$
+$$\Pi_i \Sigma_j (\mathit{l})_{ij} ({\mathrm{w}})_j \quad \textrm{ vs.}\quad \Sigma_j \Pi_i (\mathit{l})_{ij }({\mathrm{w}})_j.$$
 
 Finally in “On the Algebra of Logic: A contribution to the philosophy of notation” (1885a) all of these developments—(i) $\Sigma$ (sum) for *some* and *Π* (product) for *all*, (ii) utilizing coefficients and their subscripts to drop denotation of individuals (e.g., from $(l)_{ij} (A_{i}: A_{j})$ to $(l)_{ij}$), (iii) mixing $\Sigma$ and *Π*, and (iv) omitting the “$>0$” part—have become official:
 

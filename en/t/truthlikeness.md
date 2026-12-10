@@ -106,9 +106,9 @@ Finally, how might strength determine verisimilitude amongst false theories? The
 
 Popper crafted his initial proposal in terms of the true and false consequences of a theory. Any sentence at all that follows from a theory is counted as a consequence that, if true, contributes to its overall truthlikeness, and if false, detracts from that. But it has struck many that this both involves an enormous amount of double counting, and that it is the indiscriminate counting of arbitrary consequences that lies behind the Tichý-Miller trivialization result.
 
-Consider a very simple framework with three primitive sentences: $h$ (for the state *hot*), $r$ (for *rainy*) and $w$ (for *windy*). This framework generates a very small space of eight possibilities. The eight maximal conjunctions (like $h \amp r \amp w, {\sim}h \amp r \amp w,$ etc.) of the three primitive sentences and of their negations express those possibilities.
+Consider a very simple framework with three primitive sentences: $h$ (for the state *hot*), $r$ (for *rainy*) and $w$ (for *windy*). This framework generates a very small space of eight possibilities. The eight maximal conjunctions (like $h \mathbin{\&} r \mathbin{\&} w, {\sim}h \mathbin{\&} r \mathbin{\&} w,$ etc.) of the three primitive sentences and of their negations express those possibilities.
 
-Suppose that in fact it is hot, rainy and windy (expressed by the maximal conjunction $h \amp r \amp w)$. Then the claim that it is cold, dry and still (expressed by the sentence ${\sim}h \amp{\sim}r \amp{\sim}w)$ is further from the truth than the claim that it is cold, rainy and windy (expressed by the sentence ${\sim}h \amp r \amp w)$. And the claim that it is cold, dry and windy (expressed by the sentence ${\sim}h \amp{\sim}r \amp w)$ is somewhere between the two. These kinds of judgements, which seem both innocent and intuitively correct, Popper’s theory cannot accommodate. And if they are to be accommodated we cannot treat all true and false consequences alike. For the three false claims mentioned here have exactly the same number of true and false consequences (this is the problem we called *the relative worthlessness of all falsehoods*).
+Suppose that in fact it is hot, rainy and windy (expressed by the maximal conjunction $h \mathbin{\&} r \mathbin{\&} w)$. Then the claim that it is cold, dry and still (expressed by the sentence ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w)$ is further from the truth than the claim that it is cold, rainy and windy (expressed by the sentence ${\sim}h \mathbin{\&} r \mathbin{\&} w)$. And the claim that it is cold, dry and windy (expressed by the sentence ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&} w)$ is somewhere between the two. These kinds of judgements, which seem both innocent and intuitively correct, Popper’s theory cannot accommodate. And if they are to be accommodated we cannot treat all true and false consequences alike. For the three false claims mentioned here have exactly the same number of true and false consequences (this is the problem we called *the relative worthlessness of all falsehoods*).
 
 Clearly, if we are going to measure closeness to truth by counting true and false consequences, some true consequences should count more than others. For example, $h$ and $r$ are both true, and ${\sim}h$ and ${\sim}r$ are false. The former should surely count in favor of a claim, and the latter against. But ${\sim}h\rightarrow{\sim}r$ is true and $h\rightarrow{\sim}r$ is false. After we have counted the truth $h$ in favor of a claim’s truthlikeness and the falsehood ${\sim}r$ against it, should we also count the true consequence ${\sim}h\rightarrow{\sim}r$ in favor, and the falsehood $h\rightarrow{\sim}r$ against? Surely this is both unnecessary and misleading. And it is precisely counting sentences like these that renders Popper’s account susceptible to the Tichý-Miller argument.
 
@@ -120,17 +120,17 @@ This idea was first explored by Mortensen in his 1983, but he abandoned the basi
 
 One possible relevance criterion that the $h$-$r$-$w$ framework might suggest is *atomicity*. This amounts to identifying relevant consequences as *basic* ones, i.e., atomic sentences or their negations (Cevolani, Crupi and Festa 2011; Cevolani, Festa and Kuipers 2013)[^cevolani-2011][^cevolani-2013]. But even if we could avoid the problem of saying what it is for a sentence to be atomic, since many distinct propositions imply the same atomic sentences, this criterion would not satisfy the requirement that $A$ be equivalent to $A_R$. For example, $(h\vee r)$ and $({\sim}h\vee{\sim}r)$, like tautologies, imply no atomic sentences at all. This latter problem can be solved by resorting to the notion of *partial consequence*; interestingly, the resulting account becomes virtually indentical to one version of the likeness approach (Cevolani and Festa 2020)[^cevolani-2020].
 
-Burger and Heidema 1994 compare theories by positive and negative sentences. A positive sentence is one that can be constructed out of $\amp,$ $\vee$ and any true basic sentence. A negative sentence is one that can be constructed out of $\amp,$ $\vee$ and any false basic sentence. Call a sentence *pure* if it is either positive or negative. If we take the relevance criterion to be *purity*, and combine that with the relevant consequence schema above, we have Burger and Heidema’s proposal, which yields a reasonable set of intuitive judgments. Unfortunately purity (like atomicity) does not quite satisfy the constraint that $A$ be equivalent to the class of its relevant consequences. For example, if $h$ and $r$ are both true then $({\sim}h\vee r)$ and $(h\vee{\sim}r)$ both have the same pure consequences (namely, none).
+Burger and Heidema 1994 compare theories by positive and negative sentences. A positive sentence is one that can be constructed out of $\mathbin{\&},$ $\vee$ and any true basic sentence. A negative sentence is one that can be constructed out of $\mathbin{\&},$ $\vee$ and any false basic sentence. Call a sentence *pure* if it is either positive or negative. If we take the relevance criterion to be *purity*, and combine that with the relevant consequence schema above, we have Burger and Heidema’s proposal, which yields a reasonable set of intuitive judgments. Unfortunately purity (like atomicity) does not quite satisfy the constraint that $A$ be equivalent to the class of its relevant consequences. For example, if $h$ and $r$ are both true then $({\sim}h\vee r)$ and $(h\vee{\sim}r)$ both have the same pure consequences (namely, none).
 
 Schurz and Weingartner 2010 use the following notion of relevance $S$: being equivalent to a disjunction of atomic propositions or their negations. With this criterion they can accommodate a range of intuitive judgments in the simple weather framework that Popper’s account cannot.
 
 For example, where $\gt_S$ is the relation of *greater S-truthlikeness* we capture the following relations among false claims, which, on Popper’s account, are mostly incommensurable:
 
-$$ (h \amp{\sim}r) \gt_S ({\sim}r) \gt_S ({\sim}h \amp{\sim}r). $$
+$$ (h \mathbin{\&}{\sim}r) \gt_S ({\sim}r) \gt_S ({\sim}h \mathbin{\&}{\sim}r). $$
 
 and
 
-$$ (h\vee r) \gt_S ({\sim}r) \gt_S ({\sim}h\vee{\sim}r) \gt_S ({\sim}h \amp{\sim}r). $$
+$$ (h\vee r) \gt_S ({\sim}r) \gt_S ({\sim}h\vee{\sim}r) \gt_S ({\sim}h \mathbin{\&}{\sim}r). $$
 
 The relevant consequence approach faces three major hurdles.
 
@@ -182,7 +182,7 @@ One objection to Hilpinen’s proposal (like Lewis’s proposal for counterfactu
 
 Examples and counterexamples in Tichý 1974 are exceedingly simple, utilizing the little propositional framework introduced above, with three primitives – $h$ (for the state *hot*), $r$ (for *rainy*) and $w$ (for *windy*). Corresponding to the eight-members of the logical space generated by distributions of truth values through the three basic conditions, there are eight maximal conjunctions (or constituents):
 
-<table> <tbody> <tr> <td>$w_1$</td> <td>$h \amp r \amp w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_5$</td> <td>${\sim}h \amp r \amp w$</td> </tr> <tr> <td>$w_2$</td> <td>$h \amp r \amp{\sim}w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_6$</td> <td>${\sim}h \amp r \amp{\sim}w$</td> </tr> <tr> <td>$w_3$</td> <td>$h \amp{\sim}r \amp w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_7$</td> <td>${\sim}h \amp{\sim}r \amp w$</td> </tr> <tr> <td>$w_4$</td> <td>$h \amp{\sim}r \amp{\sim}w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_8$</td> <td>${\sim}h \amp{\sim}r \amp{\sim}w$</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>$w_1$</td> <td>$h \mathbin{\&} r \mathbin{\&} w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_5$</td> <td>${\sim}h \mathbin{\&} r \mathbin{\&} w$</td> </tr> <tr> <td>$w_2$</td> <td>$h \mathbin{\&} r \mathbin{\&}{\sim}w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_6$</td> <td>${\sim}h \mathbin{\&} r \mathbin{\&}{\sim}w$</td> </tr> <tr> <td>$w_3$</td> <td>$h \mathbin{\&}{\sim}r \mathbin{\&} w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_7$</td> <td>${\sim}h \mathbin{\&}{\sim}r \mathbin{\&} w$</td> </tr> <tr> <td>$w_4$</td> <td>$h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$</td> <td>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td> <td>$w_8$</td> <td>${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$</td> </tr> </tbody> </table>
 
 Worlds differ in the distributions of these traits, and a natural, albeit simple, suggestion is to measure the likeness between two worlds by the number of agreements on traits. This is tantamount to taking distance to be measured by the size of the symmetric difference of generating states – the so-called city-block measure. As is well known, this will generate a genuine metric, in particular satisfying the triangular inequality. If $w_1$ is the actual world this immediately induces a system of nested spheres, but one in which the spheres come with numbers attached:
 
@@ -204,19 +204,19 @@ This way of representing the space makes a clearer connection between distances 
 
 Now that we have numerical distances between worlds, numerical measures of propositional likeness to, and distance from, the truth can be defined as some function of the distances, from the actual world, of worlds in the range of a proposition. But which function is the right one? This is the *extension problem*.
 
-Suppose that $h \amp r \amp w$ is the whole truth about the weather. Following Hilpinen, we might consider overall distance of a propositions from the truth to be some function of the distances from actuality of two extreme worlds. Let *truth*$(A)$ be the truth value of $A$ in the actual world. Let *min*$(A)$ be the distance from actuality of that world in $A$ closest to the actual world, and *max*$(A)$ be the distance from actuality of that world in $A$ furthest from the actual world. Table 1 display the values of the *min* and *max* functions for some representative propositions.
+Suppose that $h \mathbin{\&} r \mathbin{\&} w$ is the whole truth about the weather. Following Hilpinen, we might consider overall distance of a propositions from the truth to be some function of the distances from actuality of two extreme worlds. Let *truth*$(A)$ be the truth value of $A$ in the actual world. Let *min*$(A)$ be the distance from actuality of that world in $A$ closest to the actual world, and *max*$(A)$ be the distance from actuality of that world in $A$ furthest from the actual world. Table 1 display the values of the *min* and *max* functions for some representative propositions.
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***min*$(\boldsymbol{A})$** | ***max*$(\boldsymbol{A})$** |
 | ---------------- | ----------------------------- | --------------------------- | --------------------------- |
-| $h \amp r \amp w$ | true | 0 | 0 |
-| $h \amp r$ | true | 0 | 1 |
-| $h \amp r \amp{\sim}$w | false | 1 | 1 |
+| $h \mathbin{\&} r \mathbin{\&} w$ | true | 0 | 0 |
+| $h \mathbin{\&} r$ | true | 0 | 1 |
+| $h \mathbin{\&} r \mathbin{\&}{\sim}$w | false | 1 | 1 |
 | $h$ | true | 0 | 2 |
-| $h \amp{\sim}r$ | false | 1 | 2 |
+| $h \mathbin{\&}{\sim}r$ | false | 1 | 2 |
 | ${\sim}h$ | false | 1 | 3 |
-| ${\sim}h \amp{\sim}r \amp w$ | false | 2 | 2 |
-| ${\sim}h \amp{\sim}r$ | false | 2 | 3 |
-| ${\sim}h \amp{\sim}r \amp{\sim}w$ | false | 3 | 3 |
+| ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&} w$ | false | 2 | 2 |
+| ${\sim}h \mathbin{\&}{\sim}r$ | false | 2 | 3 |
+| ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ | false | 3 | 3 |
 
 *Table 1*. The *min* and *max* functions.
 
@@ -228,19 +228,19 @@ A simple measure which does count all worlds is average distance from the actual
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***average*$(\boldsymbol{A})$** |
 | ---------------- | ----------------------------- | ------------------------------- |
-| $h \amp r \amp w$ | true | 0 |
-| $h \amp r$ | true | 0.5 |
-| $h \amp r \amp{\sim}$w | false | 1.0 |
+| $h \mathbin{\&} r \mathbin{\&} w$ | true | 0 |
+| $h \mathbin{\&} r$ | true | 0.5 |
+| $h \mathbin{\&} r \mathbin{\&}{\sim}$w | false | 1.0 |
 | $h$ | true | 1.3 |
-| $h \amp{\sim}r$ | false | 1.5 |
+| $h \mathbin{\&}{\sim}r$ | false | 1.5 |
 | ${\sim}h$ | false | 1.7 |
-| ${\sim}h \amp{\sim}r \amp w$ | false | 2.0 |
-| ${\sim}h \amp{\sim}r$ | false | 2.5 |
-| ${\sim}h \amp{\sim}r \amp{\sim}w$ | false | 3.0 |
+| ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&} w$ | false | 2.0 |
+| ${\sim}h \mathbin{\&}{\sim}r$ | false | 2.5 |
+| ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ | false | 3.0 |
 
 *Table 2*. The *average* function.
 
-This ordering looks promising. Propositions are closer to the truth the more they get the basic weather traits right, further away the more mistakes they make. A false proposition may be made either worse or better by strengthening $(h \amp r \amp{\sim}w$ is better than ${\sim}w$ while ${\sim}h \amp{\sim}r \amp{\sim}w$ is worse). A false proposition (like $h \amp r \amp{\sim}w)$ can be closer to the truth than some true propositions (like $h)$. And so on.
+This ordering looks promising. Propositions are closer to the truth the more they get the basic weather traits right, further away the more mistakes they make. A false proposition may be made either worse or better by strengthening $(h \mathbin{\&} r \mathbin{\&}{\sim}w$ is better than ${\sim}w$ while ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ is worse). A false proposition (like $h \mathbin{\&} r \mathbin{\&}{\sim}w)$ can be closer to the truth than some true propositions (like $h)$. And so on.
 
 These judgments may be sufficient to show that *average* is superior to *min-max-average*, at least on this group of propositions, but they are clearly not sufficient to show that averaging is the right procedure. What we need are some straightforward and compelling general desiderata which jointly yield a single correct function. In the absence of such a proof, we can only resort to case by case comparisons.
 
@@ -258,37 +258,37 @@ Let’s then consider other measures, like the *sum* function – the sum of the
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***sum*$(\boldsymbol{A})$** |
 | ---------------- | ----------------------------- | --------------------------- |
-| $h \amp r \amp w$ | true | 0 |
-| $h \amp r$ | true | 1 |
-| $h \amp r \amp{\sim}$w | false | 1 |
+| $h \mathbin{\&} r \mathbin{\&} w$ | true | 0 |
+| $h \mathbin{\&} r$ | true | 1 |
+| $h \mathbin{\&} r \mathbin{\&}{\sim}$w | false | 1 |
 | $h$ | true | 4 |
-| $h \amp{\sim}r$ | false | 3 |
+| $h \mathbin{\&}{\sim}r$ | false | 3 |
 | ${\sim}h$ | false | 8 |
-| ${\sim}h \amp{\sim}r \amp w$ | false | 2 |
-| ${\sim}h \amp{\sim}r$ | false | 5 |
-| $h \amp{\sim}r \amp{\sim}w$ | false | 3 |
+| ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&} w$ | false | 2 |
+| ${\sim}h \mathbin{\&}{\sim}r$ | false | 5 |
+| $h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ | false | 3 |
 
 *Table 4*. The *sum* function.
 
-The *sum* function is an interesting measure in its own right. While, like *average*, it is sensitive to the distances of all worlds in a proposition from the actual world, it is not plausible as a measure of distance from the truth, and indeed no one has proposed it as such a measure. What *sum* does measure is a certain kind of distance-weighted *logical weakness*. In general the weaker a proposition is, the larger its *sum* value. But adding words far from the actual world makes the *sum* value larger than adding worlds closer to it. This guarantees, for example, that of two truths the *sum* of the logically weaker is always greater than the *sum* of the stronger. Thus *sum* might play a role in capturing the value of content for truths. But it also delivers the implausible value of content for falsehoods. If you think that there is anything to the likeness program it is hardly plausible that the falsehood ${\sim}h \amp{\sim}r \amp{\sim}w$ is closer to the truth than its consequence ${\sim}h$. Niiniluoto argues that *sum* is a good likeness-based candidate for measuring Hilpinen’s “information factor”. It is obviously much more sensitive than is *max* to the proposition’s informativeness about the location of the truth.
+The *sum* function is an interesting measure in its own right. While, like *average*, it is sensitive to the distances of all worlds in a proposition from the actual world, it is not plausible as a measure of distance from the truth, and indeed no one has proposed it as such a measure. What *sum* does measure is a certain kind of distance-weighted *logical weakness*. In general the weaker a proposition is, the larger its *sum* value. But adding words far from the actual world makes the *sum* value larger than adding worlds closer to it. This guarantees, for example, that of two truths the *sum* of the logically weaker is always greater than the *sum* of the stronger. Thus *sum* might play a role in capturing the value of content for truths. But it also delivers the implausible value of content for falsehoods. If you think that there is anything to the likeness program it is hardly plausible that the falsehood ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ is closer to the truth than its consequence ${\sim}h$. Niiniluoto argues that *sum* is a good likeness-based candidate for measuring Hilpinen’s “information factor”. It is obviously much more sensitive than is *max* to the proposition’s informativeness about the location of the truth.
 
 Niiniluoto thus proposes, as a measure of distance from the truth, the average of this information factor and Hilpinen’s truth factor: *min-sum-average*. Averaging the more sensitive information factor (*sum*) and the closeness-to-being-true factor (*min*) yields some interesting results (see Table 5).
 
 | $\boldsymbol{A}$ | ***truth*$(\boldsymbol{A})$** | ***min-sum-average*$(\boldsymbol{A})$** |
 | ---------------- | ----------------------------- | --------------------------------------- |
-| $h \amp r \amp w$ | true | 0 |
-| $h \amp r$ | true | 0.5 |
-| $h \amp r \amp{\sim}$w | false | 1 |
+| $h \mathbin{\&} r \mathbin{\&} w$ | true | 0 |
+| $h \mathbin{\&} r$ | true | 0.5 |
+| $h \mathbin{\&} r \mathbin{\&}{\sim}$w | false | 1 |
 | $h$ | true | 2 |
-| $h \amp{\sim}r$ | false | 2 |
+| $h \mathbin{\&}{\sim}r$ | false | 2 |
 | ${\sim}h$ | false | 4.5 |
-| ${\sim}h \amp{\sim}r \amp w$ | false | 2 |
-| ${\sim}h \amp{\sim}r$ | false | 3.5 |
-| ${\sim}h \amp{\sim}r \amp{\sim}w$ | false | 3 |
+| ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&} w$ | false | 2 |
+| ${\sim}h \mathbin{\&}{\sim}r$ | false | 3.5 |
+| ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ | false | 3 |
 
 *Table 5*. The *min-sum-average* function.
 
-For example, this measure deems $h \amp r \amp w$ more truthlike than $h \amp r$, and the latter more truthlike than $h$. And in general *min-sum-average* delivers the value of content for truths. For any two truths the *min* factor is the same (0), and the *sum* factor increases as content decreases. Furthermore, unlike the symmetric difference measures, *min-sum-average* doesn’t deliver the objectionable value of contents for falsehoods. For example, ${\sim}h \amp{\sim}r \amp{\sim}w$ is deemed further from the truth than ${\sim}h$. But *min-sum-average* is not quite home free, at least from an intuitive point of view. For example, ${\sim}h \amp{\sim}r \amp{\sim}w$ is deemed closer to the truth than ${\sim}h \amp{\sim}r$. This is because what ${\sim}h \amp{\sim}r \amp{\sim}w$ loses in closeness to the actual world (*min*) it makes up for by an increase in strength (*sum*).
+For example, this measure deems $h \mathbin{\&} r \mathbin{\&} w$ more truthlike than $h \mathbin{\&} r$, and the latter more truthlike than $h$. And in general *min-sum-average* delivers the value of content for truths. For any two truths the *min* factor is the same (0), and the *sum* factor increases as content decreases. Furthermore, unlike the symmetric difference measures, *min-sum-average* doesn’t deliver the objectionable value of contents for falsehoods. For example, ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ is deemed further from the truth than ${\sim}h$. But *min-sum-average* is not quite home free, at least from an intuitive point of view. For example, ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ is deemed closer to the truth than ${\sim}h \mathbin{\&}{\sim}r$. This is because what ${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$ loses in closeness to the actual world (*min*) it makes up for by an increase in strength (*sum*).
 
 In deciding how to proceed here we confront a methodological problem. The methodology favored by Tichý is very much bottom-up. For the purposes of deciding between rival accounts it takes the intuitive data very seriously. Popper (along with Popperians like Miller) favor a more top-down approach. They are suspicious of folk intuitions, and sometimes appear to be in the business of constructing a new concept rather than explicating an existing one. They place enormous weight on certain plausible general principles, largely those that fit in with other principles of their overall theory of science: for example, the principle that strength is a virtue and that the stronger of two true theories (and maybe even of two false theories) is the closer to the truth. A third approach, one which lies between these two extremes, is that of reflective equilibrium. This recognizes the claims of both intuitive judgements on low-level cases, and plausible high-level principles, and enjoins us to bring principle and judgement into equilibrium, possibly by tinkering with both. Neither intuitive low-level judgements nor plausible high-level principles are given advance priority. The protagonist in the truthlikeness debate who has argued most consistently for this approach is Niiniluoto.
 
@@ -330,7 +330,7 @@ Take our simple weather-framework above. This trafficks in three primitives – 
 
 Now it appears as though we can describe the same sets of weather states in the new $h$-$m$-$a$-ese language based on the above conditions. Table 7 shows the translations of four representative theories between the two languages.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><em>$h$-$r$-$w$-ese</em></td> <td><em>$h$-$m$-$a$-ese</em></td> </tr> <tr> <td>$T$</td> <td>$h \amp r \amp w$</td> <td>$h \amp m \amp a$</td> </tr> <tr> <td>$A$</td> <td>${\sim}h \amp r \amp w$</td> <td>${\sim}h \amp{\sim}m \amp{\sim}a$</td> </tr> <tr> <td>$B$</td> <td>${\sim}h \amp{\sim}r \amp w$</td> <td>${\sim}h \amp m \amp{\sim}a$</td> </tr> <tr> <td>$C$</td> <td>${\sim}h \amp{\sim}r \amp{\sim}w$</td> <td>${\sim}h \amp m \amp a$</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td><em>$h$-$r$-$w$-ese</em></td> <td><em>$h$-$m$-$a$-ese</em></td> </tr> <tr> <td>$T$</td> <td>$h \mathbin{\&} r \mathbin{\&} w$</td> <td>$h \mathbin{\&} m \mathbin{\&} a$</td> </tr> <tr> <td>$A$</td> <td>${\sim}h \mathbin{\&} r \mathbin{\&} w$</td> <td>${\sim}h \mathbin{\&}{\sim}m \mathbin{\&}{\sim}a$</td> </tr> <tr> <td>$B$</td> <td>${\sim}h \mathbin{\&}{\sim}r \mathbin{\&} w$</td> <td>${\sim}h \mathbin{\&} m \mathbin{\&}{\sim}a$</td> </tr> <tr> <td>$C$</td> <td>${\sim}h \mathbin{\&}{\sim}r \mathbin{\&}{\sim}w$</td> <td>${\sim}h \mathbin{\&} m \mathbin{\&} a$</td> </tr> </tbody> </table>
 
 *Table 7*.
 
@@ -351,16 +351,16 @@ To see this consider our simple weather frameworks. Suppose that all I learn is 
 
 This objection would fail if there were empirical indicators not just of which atomic states obtain, but also of which are the genuine ones, the ones that really carve reality at the joints. Obviously the framework would have to contain more than just $h, m$ and $a$. It would have to contain resources for describing the states that indicate whether these were genuine universals. Maybe whether they enter into genuine causal relations will be crucial, for example. Once we can distribute probabilities over the candidates for the real universals, then we can use those probabilities to weight the various possible distances which a hypothesis might be from any given theory.
 
-The second live response is both more modest and more radical. It is more modest in that it is not hostage to the objective priority of a particular conceptual scheme, whether that priority is accessed a *priori* or *a posteriori*. It is more radical in that it denies a premise of the invariance argument that at first blush is apparently obvious. It denies the equivalence of the two conceptual schemes. It denies that $h \amp r \amp w$, for example, expresses the very same proposition as $h \amp m \amp a$ expresses. If we deny translatability then we can grant the invariance principle, and grant the judgements of distance in both cases, but remain untroubled. There is no contradiction (Tichý 1978)[^tichý-1978].
+The second live response is both more modest and more radical. It is more modest in that it is not hostage to the objective priority of a particular conceptual scheme, whether that priority is accessed a *priori* or *a posteriori*. It is more radical in that it denies a premise of the invariance argument that at first blush is apparently obvious. It denies the equivalence of the two conceptual schemes. It denies that $h \mathbin{\&} r \mathbin{\&} w$, for example, expresses the very same proposition as $h \mathbin{\&} m \mathbin{\&} a$ expresses. If we deny translatability then we can grant the invariance principle, and grant the judgements of distance in both cases, but remain untroubled. There is no contradiction (Tichý 1978)[^tichý-1978].
 
 At first blush this response seems somewhat desperate. Haven’t the respective conditions been *defined* in such a way that they are simple equivalents by fiat? That would, of course, be the case if $m$ and $a$ had been introduced as defined terms into $h$-$r$-$w$. But if that were the intention then the likeness theorist could retort that the calculation of distances should proceed in terms of the primitives, not the introduced terms. However, that is not the only way the argument can be read. We are asked to contemplate two partially overlapping sequences of conditions, and two spaces of possibilities generated by those two sequences. We can thus think of each possibility as a point in a simple three dimensional space. These points are ordered triples of 0s and 1s, the $n$th entry being 0 if the $n$th condition is satisfied and 1 if it isn’t. Thinking of possibilities in this way, we already have rudimentary geometrical features generated simply by the selection of generating conditions. Points are adjacent if they differ on only one dimension. A path is a sequence of adjacent points. A point $q$ is between two points $p$ and $r$ if $q$ lies on a shortest path from $p$ to $r$. A region of possibility space is convex if it is closed under the betweenness relation – anything between two points in the region is also in the region (Oddie 1987, Goldstick and O’Neill 1988)[^goldstick-1988][^oddie-1987].
 
-Evidently we have two spaces of possibilities, S1 and S2, and the question now arises whether a sentence interpreted over one of these spaces expresses the very same thing as any sentence interpreted over the other. Does $h \amp r \amp w$ express the same thing as $h \amp m \amp a$? $h \amp r \amp w$ expresses (the singleton of) $u_1$ (which is the entity $\langle 1,1,1\rangle$ in S1 or $\langle 1,1,1\rangle_{S1})$ and $h \amp m \amp a$ expresses $v_1$ (the entity $\langle 1,1,1\rangle_{S2}). {\sim}h \amp r \amp w$ expresses $u_2 (\langle 0,1,1\rangle_{S1})$, a point adjacent to that expressed by $h \amp r \amp w$. However ${\sim}h \amp{\sim}m \amp{\sim}a$ expresses $v_8 (\langle 0,0,0\rangle_{S2})$, which is not adjacent to $v_1 (\langle 1,1,1\rangle_{S2})$. So now we can construct a simple proof that the two sentences do not express the same thing.
+Evidently we have two spaces of possibilities, S1 and S2, and the question now arises whether a sentence interpreted over one of these spaces expresses the very same thing as any sentence interpreted over the other. Does $h \mathbin{\&} r \mathbin{\&} w$ express the same thing as $h \mathbin{\&} m \mathbin{\&} a$? $h \mathbin{\&} r \mathbin{\&} w$ expresses (the singleton of) $u_1$ (which is the entity $\langle 1,1,1\rangle$ in S1 or $\langle 1,1,1\rangle_{S1})$ and $h \mathbin{\&} m \mathbin{\&} a$ expresses $v_1$ (the entity $\langle 1,1,1\rangle_{S2}). {\sim}h \mathbin{\&} r \mathbin{\&} w$ expresses $u_2 (\langle 0,1,1\rangle_{S1})$, a point adjacent to that expressed by $h \mathbin{\&} r \mathbin{\&} w$. However ${\sim}h \mathbin{\&}{\sim}m \mathbin{\&}{\sim}a$ expresses $v_8 (\langle 0,0,0\rangle_{S2})$, which is not adjacent to $v_1 (\langle 1,1,1\rangle_{S2})$. So now we can construct a simple proof that the two sentences do not express the same thing.
 
 * $u_1$ is adjacent to $u_2$.
 * $v_1$ is not adjacent to $v_8$.
 * *Therefore*, either $u_1$ is not identical to $v_1$, or $u_2$ is not identical $v_8$.
-* *Therefore*, either $h \amp r \amp w$ and $h \amp m \amp a$ do not express the same proposition, or ${\sim}h \amp r \amp w$ and ${\sim}h \amp{\sim}m \amp{\sim}a$ do not express the same proposition.
+* *Therefore*, either $h \mathbin{\&} r \mathbin{\&} w$ and $h \mathbin{\&} m \mathbin{\&} a$ do not express the same proposition, or ${\sim}h \mathbin{\&} r \mathbin{\&} w$ and ${\sim}h \mathbin{\&}{\sim}m \mathbin{\&}{\sim}a$ do not express the same proposition.
 
 Thus at least one of the two required intertranslatability claims fails, and $h$-$r$-$w$-ese is not intertranslatable with $h$-$m$-$a$-ese. The important point here is that a space of possibilities already comes with a structure and the points in such a space cannot be individuated without reference to rest of the space and its structure. The identity of a possibility is bound up with its geometrical relations to other possibilities. Different relations, different possibilities. This kind of response has also been endorsed in the very different truth-maker proposal put forward in Fine (2021, 2022)[^fine-2021][^fine-2022].
 
@@ -368,7 +368,7 @@ This kind of rebuttal to the Miller argument would have radical implications for
 
 This idea meshes well with recent work on conceptual spaces in Gärdenfors (2000)[^gärdenfors-2000][^gärdenfors-2000-2]. Gärdenfors is concerned both with the semantics and the nature of genuine properties, and his bold and simple hypothesis is that properties carve out convex regions of an $n$-dimensional quality space. He supports this hypothesis with an impressive array of logical, linguistic and empirical data. (Looking back at our little spaces above it is not hard to see that the convex regions are those that correspond to the generating (or atomic) conditions and conjunctions of those. See Burger and Heidema 1994.) While Gärdenfors is dealing with properties, it is not hard to see that similar considerations apply to propositions, since propositions can be regarded as 0-ary properties.
 
-Ultimately, however, this response may seem less than entirely satisfactory by itself. If the choice of a conceptual space is merely a matter of taste then we may be forced to embrace a radical kind of incommensurability. Those who talk $h$-$r$-$w$-ese and conjecture ${\sim}h \amp r \amp w$ on the basis of the available evidence will be close to the truth. Those who talk $h$-$m$-$a$-ese while exposed to the “same” circumstances would presumably conjecture ${\sim}h \amp{\sim}m \amp{\sim}a$ on the basis of the “same” evidence (or the corresponding evidence that they gather). If in fact $h \amp r \amp w$ is the truth (in $h$-$r$-$w$-ese) then the $h$-$r$-$w$ weather researchers will be close to the truth. But the $h$-$m$-$a$ researchers will be very far from the truth.
+Ultimately, however, this response may seem less than entirely satisfactory by itself. If the choice of a conceptual space is merely a matter of taste then we may be forced to embrace a radical kind of incommensurability. Those who talk $h$-$r$-$w$-ese and conjecture ${\sim}h \mathbin{\&} r \mathbin{\&} w$ on the basis of the available evidence will be close to the truth. Those who talk $h$-$m$-$a$-ese while exposed to the “same” circumstances would presumably conjecture ${\sim}h \mathbin{\&}{\sim}m \mathbin{\&}{\sim}a$ on the basis of the “same” evidence (or the corresponding evidence that they gather). If in fact $h \mathbin{\&} r \mathbin{\&} w$ is the truth (in $h$-$r$-$w$-ese) then the $h$-$r$-$w$ weather researchers will be close to the truth. But the $h$-$m$-$a$ researchers will be very far from the truth.
 
 This may not be an explicit contradiction, but it should be worrying all the same. Realists started out with the ambition of defending a concept of truthlikeness which would enable them to embrace both fallibilism and optimism. But what the likeness theorists seem to have ended up with here is something that suggests a rather unpalatable incommensurability of competing conceptual frameworks. To avoid this, the realist will need to affirm that some conceptual frameworks really are better than others. Some really do “carve reality at the joints” and others don’t. But is that something the realist should be reluctant to affirm?
 
@@ -410,7 +410,7 @@ Already we have here the germ of the idea central to the truthlikeness program: 
 
 Our interest in the concept of truthlikeness seems grounded in the value of highly truthlike theories. And that, in turn, seems grounded in the value of truth.
 
-Let’s start with the putative value of truth. Truth is not, of course, a good-making property of the objects of belief states. The proposition $h \amp r \amp w$ is not a better *proposition* when it happens to be hot, rainy and windy than when it happens to be cold, dry and still. Rather, the cognitive state of *believing* $h \amp r \amp w$ is often deemed to be a good state to be in if the proposition is true, not good if it is false. So the state of *believing truly* is better than the state of *believing falsely*.
+Let’s start with the putative value of truth. Truth is not, of course, a good-making property of the objects of belief states. The proposition $h \mathbin{\&} r \mathbin{\&} w$ is not a better *proposition* when it happens to be hot, rainy and windy than when it happens to be cold, dry and still. Rather, the cognitive state of *believing* $h \mathbin{\&} r \mathbin{\&} w$ is often deemed to be a good state to be in if the proposition is true, not good if it is false. So the state of *believing truly* is better than the state of *believing falsely*.
 
 At least some, perhaps most, of the value of believing truly can be accounted for instrumentally. Desires mesh with beliefs to produce actions that will best achieve what is desired. True beliefs will generally do a better job of this than false beliefs. If you are thirsty and you believe the glass in front of you contains safe drinking water rather than lethal poison then you will be motivated to drink. And if you do drink, you will be better off if the belief you acted on was true (you quench your thirst) rather than false (you end up dead).
 

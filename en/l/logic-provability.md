@@ -14,17 +14,17 @@ Two strands of research have led to the birth of provability logic. The first on
 
 The other strand starts from research in meta-mathematics: what can mathematical theories say about themselves by encoding interesting properties? In 1952, L. Henkin posed a deceptively simple question inspired by [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md). In order to formulate Henkin’s question, some more background is needed. As a reminder, Gödel’s first incompleteness theorem states that, for a sufficiently strong formal theory like Peano Arithmetic, any sentence asserting its own unprovability is in fact unprovable. On the other hand, from “outside” the formal theory, one can see that such a sentence is true in the standard model, pointing to an important distinction between truth and provability.
 
-More formally, let $\ulcorner A \urcorner$ denote the Gödel number of arithmetical formula $A$, which is the result of assigning a numerical code to $A$. Let $\Prov$ be the formalized provability predicate for Peano Arithmetic, which is of the form $\exists p \, \Proof(p,x)$. Here, $\Proof$ is the formalized proof predicate of Peano Arithmetic, and $\Proof(p,x)$ stands for “Gödel number $p$ codes a correct proof from the axioms of Peano Arithmetic of the formula with Gödel number $x$”. (For a more precise formulation, see Smoryński (1985)[^smoryński-1985], Davis (1958)[^davis-1958].) Now, suppose that Peano Arithmetic proves $A \leftrightarrow \neg$ $\Prov (\ulcorner A \urcorner)$, then by Gödel’s result, $A$ is not provable in Peano Arithmetic, and thus it is true, for in fact the self-referential sentence $A$ states “I am not provable”.
+More formally, let $\ulcorner A \urcorner$ denote the Gödel number of arithmetical formula $A$, which is the result of assigning a numerical code to $A$. Let ${\textsf{Prov}}$ be the formalized provability predicate for Peano Arithmetic, which is of the form $\exists p \, {\textsf{Proof}}(p,x)$. Here, ${\textsf{Proof}}$ is the formalized proof predicate of Peano Arithmetic, and ${\textsf{Proof}}(p,x)$ stands for “Gödel number $p$ codes a correct proof from the axioms of Peano Arithmetic of the formula with Gödel number $x$”. (For a more precise formulation, see Smoryński (1985)[^smoryński-1985], Davis (1958)[^davis-1958].) Now, suppose that Peano Arithmetic proves $A \leftrightarrow \neg$ ${\textsf{Prov}} (\ulcorner A \urcorner)$, then by Gödel’s result, $A$ is not provable in Peano Arithmetic, and thus it is true, for in fact the self-referential sentence $A$ states “I am not provable”.
 
-Henkin on the other hand wanted to know whether anything could be said about sentences asserting their own provability: supposing that Peano Arithmetic proves $B \leftrightarrow \Prov(\ulcorner B \urcorner)$, what does this imply about $B$? Three years later, M. Löb took up the challenge and answered Henkin’s question in a surprising way. Even though all sentences provable in Peano Arithmetic are indeed true about the natural numbers, Löb showed that the formalized version of this fact, $\Prov(\ulcorner B \urcorner) \rightarrow B$, can be proved in Peano Arithmetic only in the trivial case that Peano Arithmetic already proves $B$ itself. This result, now called Löb’s theorem, immediately answers Henkin’s question. (For a proof of Löb’s theorem, see Section 4.) Löb also showed a formalized version of his theorem, namely that Peano Arithmetic proves
+Henkin on the other hand wanted to know whether anything could be said about sentences asserting their own provability: supposing that Peano Arithmetic proves $B \leftrightarrow {\textsf{Prov}}(\ulcorner B \urcorner)$, what does this imply about $B$? Three years later, M. Löb took up the challenge and answered Henkin’s question in a surprising way. Even though all sentences provable in Peano Arithmetic are indeed true about the natural numbers, Löb showed that the formalized version of this fact, ${\textsf{Prov}}(\ulcorner B \urcorner) \rightarrow B$, can be proved in Peano Arithmetic only in the trivial case that Peano Arithmetic already proves $B$ itself. This result, now called Löb’s theorem, immediately answers Henkin’s question. (For a proof of Löb’s theorem, see Section 4.) Löb also showed a formalized version of his theorem, namely that Peano Arithmetic proves
 
-$$ \Prov(\ulcorner \Prov(\ulcorner B\urcorner ) \rightarrow B\urcorner ) \rightarrow \Prov(\ulcorner B \urcorner ). $$
+$$ {\textsf{Prov}}(\ulcorner {\textsf{Prov}}(\ulcorner B\urcorner ) \rightarrow B\urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner B \urcorner ). $$
 
-In the same paper, Löb formulated three conditions on the provability predicate of Peano Arithmetic, that form a useful modification of the complicated conditions that Hilbert and Bernays introduced in 1939 for their proof of Gödel’s second incompleteness theorem. In the following, derivability of $A$ from Peano Arithmetic is denoted by $\PA \vdash A$:
+In the same paper, Löb formulated three conditions on the provability predicate of Peano Arithmetic, that form a useful modification of the complicated conditions that Hilbert and Bernays introduced in 1939 for their proof of Gödel’s second incompleteness theorem. In the following, derivability of $A$ from Peano Arithmetic is denoted by $\mbox{PA} \vdash A$:
 
-1. If $\PA \vdash A$, then $\PA \vdash \Prov(\ulcorner A \urcorner )$;
-1. $\PA \vdash \Prov(\ulcorner A\rightarrow B\urcorner) \rightarrow ( \Prov(\ulcorner A \urcorner ) \rightarrow \Prov(\ulcorner B \urcorner ));$
-1. $\PA \vdash \Prov(\ulcorner A \urcorner ) \rightarrow \Prov(\ulcorner \Prov(\ulcorner A \urcorner ) \urcorner ).$
+1. If $\mbox{PA} \vdash A$, then $\mbox{PA} \vdash {\textsf{Prov}}(\ulcorner A \urcorner )$;
+1. $\mbox{PA} \vdash {\textsf{Prov}}(\ulcorner A\rightarrow B\urcorner) \rightarrow ( {\textsf{Prov}}(\ulcorner A \urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner B \urcorner ));$
+1. $\mbox{PA} \vdash {\textsf{Prov}}(\ulcorner A \urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner {\textsf{Prov}}(\ulcorner A \urcorner ) \urcorner ).$
 
 These Löb conditions, as they are called nowadays, seem to cry out for a modal logical investigation, where the modality $\Box$ stands for provability in PA. Ironically, the first time that the formalized version of Löb’s theorem was stated as the modal principle
 
@@ -34,7 +34,7 @@ was in a paper by Smiley in 1963 about the logical basis of ethics, which did no
 
 ## 2. The axiom system of propositional provability logic
 
-The logical language of propositional provability logic contains, in addition to propositional atoms and the usual truth-functional operators as well as the contradiction symbol $\bot$, a modal operator $\Box$ with intended meaning “is provable in $T$,” where $T$ is a sufficiently strong formal theory, let us say Peano Arithmetic (see Section 4). $\Diamond A$ is an abbreviation for $\neg\,\Box\neg\, A$. Thus, the language is the same as that of modal systems such as K and S4 presented in the entry [modal logic](../l/logic-modal.md).
+The logical language of propositional provability logic contains, in addition to propositional atoms and the usual truth-functional operators as well as the contradiction symbol $\bot$, a modal operator $\Box$ with intended meaning “is provable in $T$,” where $T$ is a sufficiently strong formal theory, let us say Peano Arithmetic (see Section 4). $\unicode{x2B26} A$ is an abbreviation for $\neg\,\Box\neg\, A$. Thus, the language is the same as that of modal systems such as K and S4 presented in the entry [modal logic](../l/logic-modal.md).
 
 ### 2.1 Axioms and rules
 
@@ -48,9 +48,9 @@ $$\tag{Distribution Axiom} \Box(A \rightarrow B) \rightarrow (\Box A \rightarrow
 
 Furthermore, it is closed under the Modus Ponens Rule, which allows to derive $B$ from $A \rightarrow B$ and $A$, and the Generalization Rule, which says that if $A$ is a theorem of GL, then so is $\Box A$.
 
-The notion $\GL \vdash A$ denotes provability of a modal formula $A$ in propositional provability logic. It is not difficult to see that the modal axiom $\Box A \rightarrow \Box\Box A$ (known as Axiom 4 of modal logic) is indeed provable in GL. To prove this, one uses the substitution $A \wedge \Box A$ for $A$ in the axiom (GL). Then, seeing that the antecedent of the resulting implication follows from $\Box A$, one applies the Distribution Axiom and the Generalization Rule as well as some propositional logic.
+The notion $\mbox{GL} \vdash A$ denotes provability of a modal formula $A$ in propositional provability logic. It is not difficult to see that the modal axiom $\Box A \rightarrow \Box\Box A$ (known as Axiom 4 of modal logic) is indeed provable in GL. To prove this, one uses the substitution $A \wedge \Box A$ for $A$ in the axiom (GL). Then, seeing that the antecedent of the resulting implication follows from $\Box A$, one applies the Distribution Axiom and the Generalization Rule as well as some propositional logic.
 
-Note that GL proves many unexpected theorems that are not shared with other well-known modal logics such as K and S4. For example, one instantiation of the axiom GL is $\Box(\Box\bot \rightarrow \bot) \rightarrow \Box\bot$, from which it follows by the other axioms and rules that $\Box\Diamond A \rightarrow \Box B$ for any formulas $A$ and $B$.[^note-1] Unless explicitly stated otherwise, in the sequel “provability logic” stands for the system GL of propositional provability logic.
+Note that GL proves many unexpected theorems that are not shared with other well-known modal logics such as K and S4. For example, one instantiation of the axiom GL is $\Box(\Box\bot \rightarrow \bot) \rightarrow \Box\bot$, from which it follows by the other axioms and rules that $\Box\unicode{x2B26} A \rightarrow \Box B$ for any formulas $A$ and $B$.[^note-1] Unless explicitly stated otherwise, in the sequel “provability logic” stands for the system GL of propositional provability logic.
 
 As to the *proof theory* of provability logic, Valentini (1983)[^valentini-1983] proved that a standard sequent calculus formulation of GL obeys *cut elimination*, which means, roughly formulated, that each formula provable from GL in the sequent calculus also has a GL sequent proof “without detours” (see the entry [the development of proof theory](../p/proof-theory-development.md) for a precise explanation of cut elimination). In recent years, there has been renewed interest in the proof theory of GL, see for example Goré and Ramanayake (2008, 2012) and Goré, Ramanayake and Shillito (2021). Cut-elimination leads to the desirable *subformula property* for GL, because all formulas that appear in a cut-free proof are subformulas of the endsequent formulas.
 
@@ -62,13 +62,13 @@ An intriguing new proof-theoretical development is Shamkanov’s expansion of se
 
 The main “modal” result about provability logic is the fixed point theorem, which D. de Jongh and G. Sambin independently proved in 1975 (Sambin 1976, Smoryński 1985, de Jongh forthcoming)[^smoryński-1985][^sambin-1976]. Even though it is formulated and proved by strictly modal methods, the fixed point theorem still has great arithmetical significance. It says essentially that self-reference is not really necessary, in the following sense. Suppose that all occurrences of the propositional variable $p$ in a given formula $A(p)$ are under the scope of the provability operator, for example $A(p) = \neg\Box p$, or $A(p) = \Box(p \rightarrow q)$. Then there is a formula $B$ in which $p$ does not appear, such that all propositional variables that occur in $B$ already appear in $A(p),$ and such that
 
-$$ \GL \vdash B \leftrightarrow A(B). $$
+$$ \mbox{GL} \vdash B \leftrightarrow A(B). $$
 
-This formula $B$ is called a *fixed point* of $A(p)$. Moreover, the fixed point is unique, or more accurately, if there is another formula $C$ such that $ \GL \vdash C \leftrightarrow A(C)$, then we must have $ \GL \vdash B \leftrightarrow C$. Most proofs in the literature give an algorithm by which one can compute the fixed point (see Smoryński 1985, Boolos 1993, Sambin and Valentini 1982, Lindström 2006)[^boolos-1993][^smoryński-1985][^sambin-1982][^lindström-2006][^sambin-1982-2][^lindström-2006-2]. A particularly short and clear proof, as well as a very efficient algorithm to compute fixed points, can be found in Reidhaar-Olson (1990)[^reidhaar-olson-1990].
+This formula $B$ is called a *fixed point* of $A(p)$. Moreover, the fixed point is unique, or more accurately, if there is another formula $C$ such that $ \mbox{GL} \vdash C \leftrightarrow A(C)$, then we must have $ \mbox{GL} \vdash B \leftrightarrow C$. Most proofs in the literature give an algorithm by which one can compute the fixed point (see Smoryński 1985, Boolos 1993, Sambin and Valentini 1982, Lindström 2006)[^boolos-1993][^smoryński-1985][^sambin-1982][^lindström-2006][^sambin-1982-2][^lindström-2006-2]. A particularly short and clear proof, as well as a very efficient algorithm to compute fixed points, can be found in Reidhaar-Olson (1990)[^reidhaar-olson-1990].
 
 For example, suppose that $A(p) = \neg \, \Box p$. Then the fixed point produced by such an algorithm is $\neg \, \Box\bot$, and indeed one can prove that
 
-$$ \GL \vdash \neg\,\Box\bot \leftrightarrow \neg\,\Box(\neg\,\Box\bot). $$
+$$ \mbox{GL} \vdash \neg\,\Box\bot \leftrightarrow \neg\,\Box(\neg\,\Box\bot). $$
 
 If this is read arithmetically, the direction from left to right is just the formalized version of Gödel’s second incompleteness theorem: if a sufficiently strong formal theory $T$ like Peano Arithmetic does not prove a contradiction, then it is not provable in $T$ that $T$ does not prove a contradiction. Thus, sufficiently strong consistent arithmetical theories cannot prove their own consistency. We will turn to study the relation between provability logic and arithmetic more precisely in Section 4, but to that end another “modal” aspect of GL needs to be provided first: semantics.
 
@@ -114,17 +114,17 @@ If every finite subset $\Delta$ of *Γ* has a model on an appropriate $S$-frame,
 
 As a counterexample, take the infinite set of formulas
 
-$$\begin{align} \Gamma &= \{\Diamond p_0, \Box(p_0 \rightarrow \Diamond p_1), \Box(p_1 \rightarrow \Diamond p_2), \Box(p_2 \rightarrow \Diamond p_3), \ldots, \\ &\qquad\ \Box(p_n \rightarrow \Diamond p_{n+1}), \ldots\} \end{align}$$
+$$\begin{align} \Gamma &= \{\unicode{x2B26} p_0, \Box(p_0 \rightarrow \unicode{x2B26} p_1), \Box(p_1 \rightarrow \unicode{x2B26} p_2), \Box(p_2 \rightarrow \unicode{x2B26} p_3), \ldots, \\ &\qquad\ \Box(p_n \rightarrow \unicode{x2B26} p_{n+1}), \ldots\} \end{align}$$
 
 Then for every finite subset $\Delta$ of *Γ*, one can construct a model on a transitive, conversely well-founded frame and a world in the model where all formulas of $\Delta$ are true. So by modal soundness, GL does not prove $\bot$ from $\Delta$ for any finite $\Delta \subseteq \Gamma$, and *a fortiori* GL does not prove $\bot$ from *Γ*, as any GL-proof is finite. On the other hand, it is easy to see that there is no model on a transitive, conversely well-founded frame where in any world, all formulas of *Γ* hold. Thus $\bot$ follows semantically from *Γ*, but is not provable from it in GL, contradicting the condition of strong completeness.[^note-2]
 
 ### 3.4 Topological semantics for provability logic
 
-As an alternative to possible worlds semantics, many modal logics may be given topological semantics. Clearly, propositions can be interpreted as subsets of a topological space. It is also easy to see that the propositional connective $\wedge$ corresponds to the set-theoretic operation $\cap$, while $\vee$ corresponds to $\cup$, $\neg$ corresponds to the set-theoretic complement, and $\rightarrow$ corresponds to $\subseteq$. Modal logics that contain the reflection axiom $\Box A \rightarrow A$ enjoy a particularly natural interpretation of the modal operators as well. For these logics, $\Diamond$ corresponds to the closure operator in a topological space, while $\Box$ corresponds to the interior. To see why these interpretations are appropriate, notice that the reflection axiom corresponds to the fact that each set is included in its closure and each set includes its interior.
+As an alternative to possible worlds semantics, many modal logics may be given topological semantics. Clearly, propositions can be interpreted as subsets of a topological space. It is also easy to see that the propositional connective $\wedge$ corresponds to the set-theoretic operation $\cap$, while $\vee$ corresponds to $\cup$, $\neg$ corresponds to the set-theoretic complement, and $\rightarrow$ corresponds to $\subseteq$. Modal logics that contain the reflection axiom $\Box A \rightarrow A$ enjoy a particularly natural interpretation of the modal operators as well. For these logics, $\unicode{x2B26}$ corresponds to the closure operator in a topological space, while $\Box$ corresponds to the interior. To see why these interpretations are appropriate, notice that the reflection axiom corresponds to the fact that each set is included in its closure and each set includes its interior.
 
 However, provability logic does *not* prove reflection, as the instantiation $\Box\bot \rightarrow \bot$ of reflection would lead to a contradiction with the axiom (GL).
 
-Provability logic therefore needs a different approach. Based on a suggestion by J. McKinsey and A. Tarski (1944), L. Esakia (1981, 2003)[^esakia-1981][^esakia-2003] investigated the interpretation of $\Diamond$ as the derived set operator $d$, which maps a set $B$ to the set of its limit points $d(B)$. To explain the consequences of this interpretation of $\Diamond$, we need two more definitions, namely of the concepts *dense-in-itself* and *scattered*. A subset $B$ of a topological space is called *dense-in-itself* if $B \subseteq d(B)$. A topological space is called *scattered* if it has no non-empty subset that is dense-in-itself. The ordinals in their interval topology form examples of scattered spaces. Esakia (1981)[^esakia-1981] proved an important correspondence: he showed that a topological space *satisfies the axiom GL* if and only if the space is *scattered*. This correspondence soon led to the result, independently found by Abashidze (1985)[^abashidze-1985] and Blass (1990)[^blass-1990], that provability logic is complete with respect to any ordinal $\ge \omega^\omega$.
+Provability logic therefore needs a different approach. Based on a suggestion by J. McKinsey and A. Tarski (1944), L. Esakia (1981, 2003)[^esakia-1981][^esakia-2003] investigated the interpretation of $\unicode{x2B26}$ as the derived set operator $d$, which maps a set $B$ to the set of its limit points $d(B)$. To explain the consequences of this interpretation of $\unicode{x2B26}$, we need two more definitions, namely of the concepts *dense-in-itself* and *scattered*. A subset $B$ of a topological space is called *dense-in-itself* if $B \subseteq d(B)$. A topological space is called *scattered* if it has no non-empty subset that is dense-in-itself. The ordinals in their interval topology form examples of scattered spaces. Esakia (1981)[^esakia-1981] proved an important correspondence: he showed that a topological space *satisfies the axiom GL* if and only if the space is *scattered*. This correspondence soon led to the result, independently found by Abashidze (1985)[^abashidze-1985] and Blass (1990)[^blass-1990], that provability logic is complete with respect to any ordinal $\ge \omega^\omega$.
 
 In the previous decades, topological semantics for provability logic has seen a veritable revival, especially in the study of Japaridze’s bimodal provability logic GLB, an extension of GL (Japaridze 1986)[^japaridze-1986]. The logic GLB turns out to be *modally incomplete* with respect to its possible worlds semantics, in the sense that it does not correspond to any class of frames.[^note-3] This feature places bimodal GLB in sharp contrast with unimodal GL, which corresponds to the class of finite transitive irreflexive trees, as mentioned above. Beklemishev et al. (2009) showed that GLB is, however, complete with respect to its *topological* semantics (see also Beklemishev 2009, Icard 2011)[^beklemishev-2009][^beklemishev-2009-2][^icard-2011]. Intriguing reverberations of Esakia’s correspondence between GL and scattered topological spaces can even be found in topological studies of spatial and epistemic logics (see Aiello et al. 2007)[^aiello-2007]. (See Section 5.4 for further discussion about GLB).
 
@@ -134,79 +134,79 @@ From the time GL was formulated, researchers wondered whether it was adequate fo
 
 * $f(\bot)=\bot;$
 * $f$ respects the logical connectives, for example, $f(B \rightarrow C) = (f(B) \rightarrow f(C));$ and
-* $\Box$ is translated as the provability predicate $\Prov$, so $f(\Box B) = \Prov(\ulcorner f(B)\urcorner ).$
+* $\Box$ is translated as the provability predicate ${\textsf{Prov}}$, so $f(\Box B) = {\textsf{Prov}}(\ulcorner f(B)\urcorner ).$
 
 ### 4.1 Arithmetical soundness
 
 It was already clear in the early 1970s that GL is *arithmetically sound* with respect to PA, formally:
 
-$$ \text{If } \GL \vdash A, \text{then for all realizations } f, \PA \vdash f(A).$$
+$$ \text{If } \mbox{GL} \vdash A, \text{then for all realizations } f, \mbox{PA} \vdash f(A).$$
 
 To give some taste of meta-mathematics, let us sketch the soundness proof.
 
 **Proof sketch of arithmetical soundness**. PA indeed proves realizations of propositional tautologies, and provability of the Distribution Axiom of GL translates to
 
-$$ \PA \vdash \Prov(\ulcorner A \rightarrow B\urcorner ) \rightarrow (\Prov(\ulcorner A\urcorner ) \rightarrow \Prov(\ulcorner B\urcorner )) $$
+$$ \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner A \rightarrow B\urcorner ) \rightarrow ({\textsf{Prov}}(\ulcorner A\urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner B\urcorner )) $$
 
 for all formulas *A* and *B*, which is just Löb’s second derivability condition (see Section 1). Moreover, PA obeys Modus Ponens, as well as the translation of the Generalization Rule:
 
-$$ \text{If } \PA \vdash A, \text{then } \PA \vdash \Prov(\ulcorner A\urcorner ), $$
+$$ \text{If } \mbox{PA} \vdash A, \text{then } \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner A\urcorner ), $$
 
 which is just Löb’s first derivability condition. Finally, the translation of the main axiom (GL) is indeed provable in PA:
 
-$$ \PA \vdash \Prov(\ulcorner \Prov(\ulcorner A\urcorner ) \rightarrow A\urcorner ) \rightarrow \Prov(\ulcorner A\urcorner ). $$
+$$ \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner {\textsf{Prov}}(\ulcorner A\urcorner ) \rightarrow A\urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner A\urcorner ). $$
 
 This is exactly the formalized version of Löb’s theorem mentioned in Section 1.
 
 Let us give a sketch of the proof of Löb’s theorem itself from his derivability conditions (the proof of the formalized version is similar). The proof is based on Gödel’s diagonalization lemma, which says that for any arithmetical formula $C(x)$ there is an arithmetical formula $B$ such that
 
-$$ \PA \vdash B \leftrightarrow C(\ulcorner B\urcorner ). $$
+$$ \mbox{PA} \vdash B \leftrightarrow C(\ulcorner B\urcorner ). $$
 
 In words, the formula $B$ says “I have property $C$.”
 
-**Proof of Löb’s theorem:**. Suppose that $\PA \vdash \Prov(\ulcorner A\urcorner ) \rightarrow A$; we need to show that $\PA \vdash A$. By the diagonalization lemma, there is a formula $B$ such that
+**Proof of Löb’s theorem:**. Suppose that $\mbox{PA} \vdash {\textsf{Prov}}(\ulcorner A\urcorner ) \rightarrow A$; we need to show that $\mbox{PA} \vdash A$. By the diagonalization lemma, there is a formula $B$ such that
 
-$$ \PA \vdash B \leftrightarrow (\Prov(\ulcorner B\urcorner ) \rightarrow A). $$
+$$ \mbox{PA} \vdash B \leftrightarrow ({\textsf{Prov}}(\ulcorner B\urcorner ) \rightarrow A). $$
 
 From this it follows by Löb’s first and second derivability conditions plus some propositional reasoning that
 
-$$ \PA \vdash \Prov(\ulcorner B\urcorner ) \leftrightarrow \Prov(\ulcorner \Prov(\ulcorner B\urcorner ) \rightarrow A\urcorner ). $$
+$$ \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner B\urcorner ) \leftrightarrow {\textsf{Prov}}(\ulcorner {\textsf{Prov}}(\ulcorner B\urcorner ) \rightarrow A\urcorner ). $$
 
 Thus, again by Löb’s second condition,
 
-$$ \PA \vdash \Prov(\ulcorner B\urcorner ) \rightarrow (\Prov(\ulcorner \Prov(\ulcorner B\urcorner ) \urcorner ) \rightarrow \Prov(\ulcorner A\urcorner )). $$
+$$ \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner B\urcorner ) \rightarrow ({\textsf{Prov}}(\ulcorner {\textsf{Prov}}(\ulcorner B\urcorner ) \urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner A\urcorner )). $$
 
 On the other hand Löb’s third condition gives
 
-$$ \PA \vdash \Prov(\ulcorner B\urcorner ) \rightarrow \Prov(\ulcorner \Prov(\ulcorner B\urcorner )\urcorner ), $$
+$$ \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner B\urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner {\textsf{Prov}}(\ulcorner B\urcorner )\urcorner ), $$
 
 thus
 
-$$ \PA \vdash \Prov(\ulcorner B\urcorner ) \rightarrow \Prov(\ulcorner A\urcorner ). $$
+$$ \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner B\urcorner ) \rightarrow {\textsf{Prov}}(\ulcorner A\urcorner ). $$
 
-Together with the assumption that $PA \vdash \Prov(\ulcorner A\urcorner ) \rightarrow A$, this gives
+Together with the assumption that $PA \vdash {\textsf{Prov}}(\ulcorner A\urcorner ) \rightarrow A$, this gives
 
-$$ \PA \vdash \Prov(\ulcorner B\urcorner ) \rightarrow A. $$
+$$ \mbox{PA} \vdash {\textsf{Prov}}(\ulcorner B\urcorner ) \rightarrow A. $$
 
-Finally, the equation produced by the diagonalization lemma implies that $\PA \vdash B$, so $\PA \vdash \Prov(\ulcorner B\urcorner )$, thus
+Finally, the equation produced by the diagonalization lemma implies that $\mbox{PA} \vdash B$, so $\mbox{PA} \vdash {\textsf{Prov}}(\ulcorner B\urcorner )$, thus
 
-$$ \PA \vdash A, $$
+$$ \mbox{PA} \vdash A, $$
 
 as desired.
 
-Note that substituting $\bot$ for $A$ in Löb’s theorem, we derive that $\PA \vdash \neg\, \Prov(\ulcorner \bot\urcorner )$ implies $\PA \vdash \bot$, which is just the contraposition of Gödel’s second incompleteness theorem.
+Note that substituting $\bot$ for $A$ in Löb’s theorem, we derive that $\mbox{PA} \vdash \neg\, {\textsf{Prov}}(\ulcorner \bot\urcorner )$ implies $\mbox{PA} \vdash \bot$, which is just the contraposition of Gödel’s second incompleteness theorem.
 
 ### 4.2 Arithmetical completeness
 
 The landmark result in provability logic is R. Solovay’s arithmetical completeness theorem of 1976, showing that GL is indeed adequate for Peano Arithmetic:
 
-$$ \GL \vdash A \text{ if and only if for all realizations } f, \PA \vdash f(A). $$
+$$ \mbox{GL} \vdash A \text{ if and only if for all realizations } f, \mbox{PA} \vdash f(A). $$
 
 This theorem says essentially that the modal logic GL captures everything that Peano Arithmetic can truthfully say in modal terms about its own provability predicate. The direction from left to right, arithmetical soundness of GL, is discussed above. Solovay set out to prove the other, much more difficult, direction by contraposition. His proof is based on intricate self-referential techniques, and only a small glimpse can be given here.
 
 The modal completeness theorem by Segerberg was an important first step in Solovay’s proof of arithmetical completeness of GL with respect to Peano Arithmetic. Suppose that GL does not prove the modal formula $A$. Then, by modal completeness, there is a finite transitive irreflexive tree such that $A$ is false at the root of that tree. Now Solovay devised an ingenious way to simulate such a finite tree in the language of Peano Arithmetic. Thus he found a realization $f$ from modal formulas to sentences of arithmetic, such that Peano Arithmetic does not prove $f(A)$.
 
-Solovay’s completeness theorem provides an alternative way to construct many arithmetical sentences that are not provable in Peano Arithmetic. For example, it is easy to make a possible worlds model to show that GL does not prove $\Box p \vee \Box\neg\, p$, so by Solovay’s theorem, there is an arithmetical sentence $f(p)$ such that Peano Arithmetic does not prove $\Prov(\ulcorner f(p)\urcorner ) \vee \Prov(\ulcorner \neg\, f(p)\urcorner )$. In particular, this implies that neither $f(p)$ nor $\neg\, f(p)$ is provable in Peano Arithmetic; for suppose on the contrary that $\PA \vdash f(p)$, then by Löb’s first condition and propositional logic, $\PA \vdash \Prov(\ulcorner f(p)\urcorner ) \vee \Prov(\ulcorner \neg\, f(p)\urcorner )$, leading to a contradiction, and similarly if one supposes that $\PA \vdash \neg\, f(p)$.
+Solovay’s completeness theorem provides an alternative way to construct many arithmetical sentences that are not provable in Peano Arithmetic. For example, it is easy to make a possible worlds model to show that GL does not prove $\Box p \vee \Box\neg\, p$, so by Solovay’s theorem, there is an arithmetical sentence $f(p)$ such that Peano Arithmetic does not prove ${\textsf{Prov}}(\ulcorner f(p)\urcorner ) \vee {\textsf{Prov}}(\ulcorner \neg\, f(p)\urcorner )$. In particular, this implies that neither $f(p)$ nor $\neg\, f(p)$ is provable in Peano Arithmetic; for suppose on the contrary that $\mbox{PA} \vdash f(p)$, then by Löb’s first condition and propositional logic, $\mbox{PA} \vdash {\textsf{Prov}}(\ulcorner f(p)\urcorner ) \vee {\textsf{Prov}}(\ulcorner \neg\, f(p)\urcorner )$, leading to a contradiction, and similarly if one supposes that $\mbox{PA} \vdash \neg\, f(p)$.
 
 Solovay’s theorem is so significant because it shows that an interesting fragment of an undecidable formal theory like Peano Arithmetic—namely that which arithmetic can express in propositional terms about its own provability predicate—can be studied by means of a decidable modal logic, GL, with a perspicuous possible worlds semantics.
 
@@ -218,11 +218,11 @@ In this section, some trends in research on provability logic are discussed. One
 
 Since the late 1980s, logicians have investigated many other systems of arithmetic that are weaker than Peano Arithmetic. Often these logicians took their inspiration from computability issues, for example the study of functions computable in polynomial time. They have given a partial answer to the question: “For which theories of arithmetic does Solovay’s arithmetical completeness theorem (with respect to the appropriate provability predicate) still hold?” To discuss this question, two concepts are needed. $\Delta_0$-formulas are arithmetical formulas in which all quantifiers are bounded by a term, for example
 
-$$ \forall y \le \bs\bs 0 \: \forall z \le y \: \forall x \le y + z \: (x + y \le (y+(y+z))), $$
+$$ \forall y \le {\bf s}{\bf s} 0 \: \forall z \le y \: \forall x \le y + z \: (x + y \le (y+(y+z))), $$
 
-where $\bs$ is the successor operator (“$+1$”). The arithmetical theory $I \Delta_0$ (where I stands for “induction”), is similar to Peano Arithmetic, except that it allows less induction: the induction scheme
+where ${\bf s}$ is the successor operator (“$+1$”). The arithmetical theory $I \Delta_0$ (where I stands for “induction”), is similar to Peano Arithmetic, except that it allows less induction: the induction scheme
 
-$$ A(0) \wedge \forall x\, (A(x) \rightarrow A(\bs x)) \rightarrow \forall x \, A(x) $$
+$$ A(0) \wedge \forall x\, (A(x) \rightarrow A({\bf s} x)) \rightarrow \forall x \, A(x) $$
 
 is restricted to $\Delta_0$-formulas $A$.
 
@@ -231,9 +231,9 @@ As De Jongh and others (1991) pointed out, arithmetical completeness certainly h
 1. $T$ proves induction for $\Delta_0$-formulas, and $T$ proves EXP, the formula expressing that for all $x$, its power $2^x$ exists. In more standard notation: $T$ extends $I \Delta_0$+EXP;
 1. $T$ does not prove any false sentences of the form $\exists x\, A(x)$, with $A(x)$ a $\Delta_0$-formula.
 
-For such theories, arithmetical soundness and completeness of GL hold, provided that $\Box$ translates to $\Prov_T$, a natural provability predicate with respect to a sufficiently simple axiomatization of $T$. Thus for modal sentences $A$:
+For such theories, arithmetical soundness and completeness of GL hold, provided that $\Box$ translates to ${\textsf{Prov}}_T$, a natural provability predicate with respect to a sufficiently simple axiomatization of $T$. Thus for modal sentences $A$:
 
-$$ \GL \vdash A \text{ if and only if for all realizations } f,T \vdash f(A). $$
+$$ \mbox{GL} \vdash A \text{ if and only if for all realizations } f,T \vdash f(A). $$
 
 It is not clear yet whether Condition 1 gives a lower bound on the scope of provability logic. For example, it is still an open question whether GL is the provability logic of $I \Delta_0+\Omega_1$, a theory which is somewhat weaker than $I \Delta_0$+EXP in that $\Omega_1$ is the axiom asserting that for all $x$, its power $x^{\log(x)}$ exists. Provability logic GL is arithmetically sound with respect to $I \Delta_0+\Omega_1$, but except for some partial results by Berarducci and Verbrugge (1993), providing arithmetic realizations consistent with $I \Delta_0+\Omega_1$ for a restricted class of sentences consistent with GL, the question remains open. Its answer may hinge on open problems in computational complexity theory.
 
@@ -241,7 +241,7 @@ The above result by De Jongh et al. shows a strong feature of provability logic:
 
 ### 5.2 Interpretability logic
 
-In order to be able to speak in a modal language about important distinctions between theories, researchers have extended provability logic in many different ways. Let us mention a few. One extension is to add a binary modality $\interprets$, where for a given arithmetical theory $T$, the modal sentence $A \interprets B$ is meant to stand for “$T+B$ is interpretable in $T+A$” (Švejdar, 1983). De Jongh and Veltman (1990) investigated modal semantics for several interpretability logics, while De Jongh and Visser (1991) proved the explicit fixed-point property for the most important ones. Visser characterized the interpretability logic of the most common finitely axiomatized theories, and Berarducci and Shavrukov independently characterized the one for PA, which is not finitely axiomatizable. It appears that indeed, the interpretability logic of finitely axiomatizable theories is different from the interpretability logic of Peano Arithmetic (see Montagna 1987; Visser 1990, 1998; Berarducci 1990, Shavrukov 1988; Joosten and Visser 2000)[^visser-1998][^berarducci-1990][^joosten-2000][^montagna-1987][^shavrukov-1988][^visser-1990][^visser-1998-2].
+In order to be able to speak in a modal language about important distinctions between theories, researchers have extended provability logic in many different ways. Let us mention a few. One extension is to add a binary modality $\vartriangleright$, where for a given arithmetical theory $T$, the modal sentence $A \vartriangleright B$ is meant to stand for “$T+B$ is interpretable in $T+A$” (Švejdar, 1983). De Jongh and Veltman (1990) investigated modal semantics for several interpretability logics, while De Jongh and Visser (1991) proved the explicit fixed-point property for the most important ones. Visser characterized the interpretability logic of the most common finitely axiomatized theories, and Berarducci and Shavrukov independently characterized the one for PA, which is not finitely axiomatizable. It appears that indeed, the interpretability logic of finitely axiomatizable theories is different from the interpretability logic of Peano Arithmetic (see Montagna 1987; Visser 1990, 1998; Berarducci 1990, Shavrukov 1988; Joosten and Visser 2000)[^visser-1998][^berarducci-1990][^joosten-2000][^montagna-1987][^shavrukov-1988][^visser-1990][^visser-1998-2].
 
 ### 5.3 Propositional quantifiers
 
@@ -253,13 +253,13 @@ saying that for any two sentences there is a third sentence which is provable if
 
 ### 5.4 Japaridze’s bimodal and polymodal provability logics
 
-Japaridze’s (1988)[^japaridze-1988] bimodal logic GLB has two $\Box$-like provability operators, denoted by $[0]$ and $[1]$, with their dual $\Diamond$-like operators $\langle 0\rangle$ and $\langle 1\rangle$, respectively. In Japaridze’s interpretation, one can think of $[0]$ as standing for the standard provability predicate in Peano Arithmetic. On the other hand, $[1]$ corresponds to a stronger provability predicate, namely *ω*-*provabilty*.
+Japaridze’s (1988)[^japaridze-1988] bimodal logic GLB has two $\Box$-like provability operators, denoted by $[0]$ and $[1]$, with their dual $\unicode{x2B26}$-like operators $\langle 0\rangle$ and $\langle 1\rangle$, respectively. In Japaridze’s interpretation, one can think of $[0]$ as standing for the standard provability predicate in Peano Arithmetic. On the other hand, $[1]$ corresponds to a stronger provability predicate, namely *ω*-*provabilty*.
 
-Let us define the concepts that are needed to understand this intended interpretation of GLB. An arithmetical theory $T$ is defined to be *ω*-*consistent* if and only if for all formulas A with free variable $x$, $T\vdash \neg\, A(I_n)$ for all $n$ implies that $T \not\vdash \exists x \, A(x)$; here, $I_n$ is the numeral of $n$, i.e., the term $\bs\bs\ldots\bs 0$ with $n$ occurrences of the successor operator $\bs$. Peano Arithmetic (PA) is the most well-known example of an *ω*-consistent theory (see also [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md)). Now let PA$^+$ be the arithmetical theory whose axioms are those of PA together with all sentences $\forall x \, \neg \, A(x)$ such that for every $n$, PA$\vdash \neg \, A(I_n)$. Now *ω*-provability is simply provability in PA$^+$, so it is the dual of *ω*-consistency.
+Let us define the concepts that are needed to understand this intended interpretation of GLB. An arithmetical theory $T$ is defined to be *ω*-*consistent* if and only if for all formulas A with free variable $x$, $T\vdash \neg\, A(I_n)$ for all $n$ implies that $T \not\vdash \exists x \, A(x)$; here, $I_n$ is the numeral of $n$, i.e., the term ${\bf s}{\bf s}\ldots{\bf s} 0$ with $n$ occurrences of the successor operator ${\bf s}$. Peano Arithmetic (PA) is the most well-known example of an *ω*-consistent theory (see also [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md)). Now let PA$^+$ be the arithmetical theory whose axioms are those of PA together with all sentences $\forall x \, \neg \, A(x)$ such that for every $n$, PA$\vdash \neg \, A(I_n)$. Now *ω*-provability is simply provability in PA$^+$, so it is the dual of *ω*-consistency.
 
 Japaridze’s bimodal provability logic GLB can be axiomatized by the axioms and rules of GL (see Section 2), formulated separately for [0] and [1]. In addition, GLB has two mixed axioms, namely: $$\tag{Monotonicity} [0] A \rightarrow [1] A $$ $$\tag{\(\Pi^0_1\)-completeness} \langle 0\rangle A \rightarrow [1]\langle 0\rangle A $$ Japaridze’s logic is decidable and has a reasonable Kripke semantics, and it is arithmetically sound and complete with respect to Peano Arithmetic (Japaridze 1988, Boolos 1993)[^boolos-1993][^japaridze-1988].
 
-A polymodal analogue of Japaridze’s GLB, named GLP, has received a lot of attention in recent years. GLP has infinitely many $\Box$-like provability operators, denoted by boxes $[n]$ for every natural number $n$, with their dual $\Diamond$-like operators $\langle n\rangle$. Again, one can think of $[0]$ as standing for the standard provability predicate in Peano Arithmetic, $\langle 1\rangle$ for *ω*-provability, etcetera. GLP has been axiomatized by starting from the axioms and rules of GL (see Section 2), formulated separately for each $[n]$. In addition, GLP has three mixed axiom schemes, namely, as formulated by Beklemishev (2010): $$ [m] A \rightarrow [n] A, \mbox{ for } m \leq n $$ $$ \langle k\rangle A \rightarrow [n]\langle k\rangle A, \mbox{ for } k \lt n $$ $$ [m] A \rightarrow [n][m] A, \mbox{ for } m \leq n $$
+A polymodal analogue of Japaridze’s GLB, named GLP, has received a lot of attention in recent years. GLP has infinitely many $\Box$-like provability operators, denoted by boxes $[n]$ for every natural number $n$, with their dual $\unicode{x2B26}$-like operators $\langle n\rangle$. Again, one can think of $[0]$ as standing for the standard provability predicate in Peano Arithmetic, $\langle 1\rangle$ for *ω*-provability, etcetera. GLP has been axiomatized by starting from the axioms and rules of GL (see Section 2), formulated separately for each $[n]$. In addition, GLP has three mixed axiom schemes, namely, as formulated by Beklemishev (2010): $$ [m] A \rightarrow [n] A, \mbox{ for } m \leq n $$ $$ \langle k\rangle A \rightarrow [n]\langle k\rangle A, \mbox{ for } k \lt n $$ $$ [m] A \rightarrow [n][m] A, \mbox{ for } m \leq n $$
 
 GLP has been endowed with a Kripke semantics with respect to which it is complete, and has also been shown to be arithmetically complete with respect to Peano Arithmetic (see Beklemishev 2010a, 2011a)[^beklemishev-2010a][^beklemishev-2011a]. Just like for GL, the decision problem for GLP is PSPACE-complete (Shapirovsky 2008)[^shapirovsky-2008], while its closed fragment is polynomial time decidable (Pakhomov 2014)[^pakhomov-2014].
 
@@ -273,7 +273,7 @@ Over the last three decades, a number of results have been proved about the poly
 
 ### 5.5 Predicate provability logic
 
-Finally, one can of course study predicate provability logic. The language is that of predicate logic without function symbols, together with the operator $\Box$. Here, the situation becomes much more complex than in the case of propositional provability logic. To begin with, the straightforward quantified version of GL does not have the fixed-point property, is not complete with respect to any class of Kripke frames, and is not arithmetically complete with respect to Peano Arithmetic (Montagna, 1984; see Rybakov 2023 for recent generalizations)[^montagna-1984][^rybakov-2023]. The question then arises: Is there any nicely axiomatized predicate provability logic that is adequate, proving exactly the valid principles of provability? The answer is unfortunately a resounding no: Vardanyan (1986)[^vardanyan-1986] has proved on the basis of ideas by Artemov (1985a)[^artemov-1985a] that the set of sentences of predicate provability logic all of whose realizations are provable in PA is not even recursively enumerable but $\Pi^0_2$-complete, so it has no reasonable axiomatization. Visser and De Jonge (2006) showed that there is no escape from Vardanyan’s theorem by proving a generalization: For a wide range of arithmetical theories $T$, the set of sentences of predicate provability logic all of whose realizations are provable in $T$ turns out to be $\Pi^0_2$-complete as well. Recently, however, Borges and Joosten (2020, 2022) showed that a fragment of predicate provability logic based on a strictly positive language containing the propositional connective $\wedge$, the modal operator $\Diamond$, and the quantifier $\forall$ is arithmetically complete and still decidable.
+Finally, one can of course study predicate provability logic. The language is that of predicate logic without function symbols, together with the operator $\Box$. Here, the situation becomes much more complex than in the case of propositional provability logic. To begin with, the straightforward quantified version of GL does not have the fixed-point property, is not complete with respect to any class of Kripke frames, and is not arithmetically complete with respect to Peano Arithmetic (Montagna, 1984; see Rybakov 2023 for recent generalizations)[^montagna-1984][^rybakov-2023]. The question then arises: Is there any nicely axiomatized predicate provability logic that is adequate, proving exactly the valid principles of provability? The answer is unfortunately a resounding no: Vardanyan (1986)[^vardanyan-1986] has proved on the basis of ideas by Artemov (1985a)[^artemov-1985a] that the set of sentences of predicate provability logic all of whose realizations are provable in PA is not even recursively enumerable but $\Pi^0_2$-complete, so it has no reasonable axiomatization. Visser and De Jonge (2006) showed that there is no escape from Vardanyan’s theorem by proving a generalization: For a wide range of arithmetical theories $T$, the set of sentences of predicate provability logic all of whose realizations are provable in $T$ turns out to be $\Pi^0_2$-complete as well. Recently, however, Borges and Joosten (2020, 2022) showed that a fragment of predicate provability logic based on a strictly positive language containing the propositional connective $\wedge$, the modal operator $\unicode{x2B26}$, and the quantifier $\forall$ is arithmetically complete and still decidable.
 
 ### 5.6 Other generalizations
 
@@ -299,13 +299,13 @@ For the reader who would like to contribute to the area of provability logic and
 
 ## 6. Philosophical significance
 
-Even though propositional provability logic is a modal logic with a kind of “necessity” operator, it withstands Quine’s (1976) controversial critique of modal notions as unintelligible, already because of its clear and unambiguous arithmetic interpretation. For example, unlike for many other modal logics, formulas with nested modalities like $\Box\Diamond p \rightarrow \Box\bot$ are not problematic, nor are there any disputes about which ones should be tautologies. In fact, provability logic embodies all the desiderata that Quine (1953)[^quine-1953] set out for syntactic treatments of modality.
+Even though propositional provability logic is a modal logic with a kind of “necessity” operator, it withstands Quine’s (1976) controversial critique of modal notions as unintelligible, already because of its clear and unambiguous arithmetic interpretation. For example, unlike for many other modal logics, formulas with nested modalities like $\Box\unicode{x2B26} p \rightarrow \Box\bot$ are not problematic, nor are there any disputes about which ones should be tautologies. In fact, provability logic embodies all the desiderata that Quine (1953)[^quine-1953] set out for syntactic treatments of modality.
 
 Quine’s main arrows were pointed towards modal predicate logics, especially the construction of sentences that contain modal operators under the scope of quantifiers (“quantifying in”). In predicate provability logic, however, where quantifiers range over natural numbers, both *de dicto* and *de re* modalities have straightforward interpretations, contrary to the case of other modal logics (see the note on the *de dicto* / *de re* distinction). For example, formulas like
 
 $$ \forall x\, \Box\, \exists y \,(y=x) $$
 
-are not at all problematic. If the number $n$ is assigned to $x$, then $\Box \,\exists y\,(y = x)$ is true with respect to this assignment iff the sentence $\exists y\,(y=I_n)$ is provable in Peano Arithmetic; here, $I_n$ is the numeral of $n$, i.e., the term $\bs\bs\ldots\bs 0$ with $n$ occurrences of the successor operator $\bs$. This sentence is true for all $n$ in the standard model of the natural numbers, and $\forall x \,\Box\, \exists y \,(y = x)$ is even provable in Peano Arithmetic.
+are not at all problematic. If the number $n$ is assigned to $x$, then $\Box \,\exists y\,(y = x)$ is true with respect to this assignment iff the sentence $\exists y\,(y=I_n)$ is provable in Peano Arithmetic; here, $I_n$ is the numeral of $n$, i.e., the term ${\bf s}{\bf s}\ldots{\bf s} 0$ with $n$ occurrences of the successor operator ${\bf s}$. This sentence is true for all $n$ in the standard model of the natural numbers, and $\forall x \,\Box\, \exists y \,(y = x)$ is even provable in Peano Arithmetic.
 
 By the way, the Barcan Formula
 
@@ -323,7 +323,7 @@ $$ \mbox{S5} \vdash \Box A \rightarrow A, (\text{if one knows } A, \text{ then }
 
 The analogous principle clearly does not hold for GL: after all,
 
-$$ \text{if } \GL \vdash \Box A \rightarrow A, \text{ then } \GL \vdash A. $$
+$$ \text{if } \mbox{GL} \vdash \Box A \rightarrow A, \text{ then } \mbox{GL} \vdash A. $$
 
 Thus, it seems misguided to compare the strength of both notions or to combine them in one modal system.
 
@@ -399,7 +399,7 @@ This 2024 version of the article on provability logic is dedicated to the memory
 
 ## Notes（原文脚注）
 
-[^note-1]: Below we will present a more detailed proof sketch of GL $\vdash \Box\Diamond A \rightarrow \Box B$, a simple but surprising theorem that was suggested to us by Nils Kurbis. Let us first gather some ingredients. Note that in the modal logic K, so certainly in GL, we have that for each formula $ C $, the two formulas $ C \rightarrow \bot$ and $\neg C$ are logically equivalent and may be replaced by each other. The same holds for the two formulas $\Diamond C$ and $\neg\Box\neg C$. Moreover, by the Generalization Rule, the Distribution Axiom, and the Modus Ponens rule, we have the following derived rule for all formulas $C, D$: If GL $\vdash C \rightarrow D$, then GL $\vdash \Box C \rightarrow \Box D$. Here follows the promised proof sketch.
+[^note-1]: Below we will present a more detailed proof sketch of GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box B$, a simple but surprising theorem that was suggested to us by Nils Kurbis. Let us first gather some ingredients. Note that in the modal logic K, so certainly in GL, we have that for each formula $ C $, the two formulas $ C \rightarrow \bot$ and $\neg C$ are logically equivalent and may be replaced by each other. The same holds for the two formulas $\unicode{x2B26} C$ and $\neg\Box\neg C$. Moreover, by the Generalization Rule, the Distribution Axiom, and the Modus Ponens rule, we have the following derived rule for all formulas $C, D$: If GL $\vdash C \rightarrow D$, then GL $\vdash \Box C \rightarrow \Box D$. Here follows the promised proof sketch.
 
 1. GL $\vdash \bot \rightarrow \neg A$ (tautology of propositional logic)
 1. GL $\vdash \Box \bot \rightarrow \Box\neg A$ (from line 1 by the derived rule above)
@@ -407,15 +407,15 @@ This 2024 version of the article on provability logic is dedicated to the memory
 1. GL $\vdash \Box\bot \rightarrow \Box B$ (from line 3 by the derived rule above)
 1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box\bot $ (axiom GL)
 1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box B $ (from lines 4, 5 by hypothetical syllogism)
-1. GL $\vdash \Diamond A \rightarrow (\Box \bot \rightarrow \bot) $ (from line 2 by contraposition and the above-mentioned equivalences)
-1. GL $\vdash \Box\Diamond A \rightarrow \Box(\Box \bot \rightarrow \bot) $ (from line 7 by the derived rule above)
-1. GL $\vdash \Box\Diamond A \rightarrow \Box B $ (from lines 6, 8 by hypothetical syllogism).
+1. GL $\vdash \unicode{x2B26} A \rightarrow (\Box \bot \rightarrow \bot) $ (from line 2 by contraposition and the above-mentioned equivalences)
+1. GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box(\Box \bot \rightarrow \bot) $ (from line 7 by the derived rule above)
+1. GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box B $ (from lines 6, 8 by hypothetical syllogism).
 
-Note that semantically, it is easy to see that the formula $\Box\Diamond A \rightarrow \Box B $ is valid on transitive, conversely well-founded frames (see Section 3). After all, each formula of the form $\Box\Diamond A$ can only hold in the end-points of transitive, conversely well-founded frames; and in all the end-points of such frames, we also have $\Box\bot$, and therefore $\Box B$ for every formula $B$.
+Note that semantically, it is easy to see that the formula $\Box\unicode{x2B26} A \rightarrow \Box B $ is valid on transitive, conversely well-founded frames (see Section 3). After all, each formula of the form $\Box\unicode{x2B26} A$ can only hold in the end-points of transitive, conversely well-founded frames; and in all the end-points of such frames, we also have $\Box\bot$, and therefore $\Box B$ for every formula $B$.
 
-[^note-2]: It turns out that almost the same counterexample works for intuitionistic provability logic, even for the version without $\Diamond$, which was proved by Ian Shillito (2023, Theorem 13.2.1). As suggested by Rosalie Iemhoff, one only needs to replace each $\Diamond$ in the example above by $\neg\Box\neg$.
+[^note-2]: It turns out that almost the same counterexample works for intuitionistic provability logic, even for the version without $\unicode{x2B26}$, which was proved by Ian Shillito (2023, Theorem 13.2.1). As suggested by Rosalie Iemhoff, one only needs to replace each $\unicode{x2B26}$ in the example above by $\neg\Box\neg$.
 
-[^note-3]: Holliday and Litak (2019) strengthened this result by showing that GLB is not only Kripke frame incomplete, but even incomplete with respect to Boolean algebras for which the $\Diamond$ operator is *completely additive*, that is, for any set $X$ of elements, if $\bigvee X$ exists, then $\bigvee\{\Diamond x \mid x \in X \}$ also exists and $\Diamond\bigvee X = \bigvee\{\Diamond x \mid x \in X \}$. One of the nice aspects of their result is that the bimodal provability logic GLB is the first naturally occurring modal logic that shows such incompleteness with respect to completely additive Boolean algebras. Note that the logic that Van Benthem (1979)[^benthem-1979] originally used to show the existence of a modally incomplete logic was also a (slightly artificial) variation on provability logic, namely, $K$ with the extra axiom $\Box\Diamond\top\rightarrow \Box(\Box(\Box p \rightarrow p) \rightarrow p)$, a weakening of GL.
+[^note-3]: Holliday and Litak (2019) strengthened this result by showing that GLB is not only Kripke frame incomplete, but even incomplete with respect to Boolean algebras for which the $\unicode{x2B26}$ operator is *completely additive*, that is, for any set $X$ of elements, if $\bigvee X$ exists, then $\bigvee\{\unicode{x2B26} x \mid x \in X \}$ also exists and $\unicode{x2B26}\bigvee X = \bigvee\{\unicode{x2B26} x \mid x \in X \}$. One of the nice aspects of their result is that the bimodal provability logic GLB is the first naturally occurring modal logic that shows such incompleteness with respect to completely additive Boolean algebras. Note that the logic that Van Benthem (1979)[^benthem-1979] originally used to show the existence of a modally incomplete logic was also a (slightly artificial) variation on provability logic, namely, $K$ with the extra axiom $\Box\unicode{x2B26}\top\rightarrow \Box(\Box(\Box p \rightarrow p) \rightarrow p)$, a weakening of GL.
 
 [^artemov-2006]: Artemov, S.N., 2006, “Modal Logic in Mathematics,” in P. Blackburn, et al. (eds.), *Handbook of Modal Logic*, Amsterdam: Elsevier, pp. 927–970.
 

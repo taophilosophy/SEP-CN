@@ -289,7 +289,7 @@ In the argument below, ‘$L$’ is an abbreviation for a sentence expressing a 
 
 The argument is a conditional proof: Assume determinism and show that it follows that no one has, or ever had, a choice about *any* true proposition, including propositions about the apparently free actions of human beings.
 
-| 1. | $\Box((H \amp L) \supset P)$ | definition of determinism |
+| 1. | $\Box((H \mathbin{\&} L) \supset P)$ | definition of determinism |
 | -- | ---------------------------- | ------------------------- |
 | 2. | $\Box(H \supset(L \supset P)$ | from 1, by modal and sentential logic |
 | 3. | $\mathbf{N}(H \supset(L \supset P))$ | from 2, by rule Alpha |
@@ -312,7 +312,7 @@ $\Box$(it’s true that it will rain tomorrow $\supset$ it will rain tomorrow) I
 
 Another example:
 
-$\Box((H \amp L) \supset P)$ $H \amp L$ Therefore, $\Box P$
+$\Box((H \mathbin{\&} L) \supset P)$ $H \mathbin{\&} L$ Therefore, $\Box P$
 
 On the other hand, the following is a valid inference:
 
@@ -330,7 +330,7 @@ Incompatibilists were unmoved by this response, saying, in effect, that the vali
 
 More recently, van Inwagen has conceded that Beta is invalid (van Inwagen 2000)[^inwagen-2000]. McKay and Johnson (1996) showed that Beta entails Agglomeration:
 
-$\mathbf{N}p$ $\mathbf{N}q$ Therefore, $\mathbf{N}(p \amp q)$
+$\mathbf{N}p$ $\mathbf{N}q$ Therefore, $\mathbf{N}(p \mathbin{\&} q)$
 
 Agglomeration is uncontroversially invalid. To see this, let ‘$p$’ abbreviate ‘The coin does not land heads’, let ‘q’ abbreviate ‘The coin does not land tails’, and suppose that it’s a fair coin which isn’t tossed but someone could have tossed it (McKay and Johnson 1996)[^mckay-1996].
 
@@ -344,14 +344,14 @@ It has also been suggested (Finch & Warfield 1998)[^finch-1998] that the Consequ
 
 This would yield the following argument:
 
-| $\mathbf{N}(L \amp H)$ | fixity of laws and past |
+| $\mathbf{N}(L \mathbin{\&} H)$ | fixity of laws and past |
 | ---------------------- | ----------------------- |
-| $\Box((L \amp H) \supset P)$ | determinism |
+| $\Box((L \mathbin{\&} H) \supset P)$ | determinism |
 | NP | from 1, 2 by Beta 2 |
 
 Other ways of repairing the argument have been proposed by O’Connor 1993 and Huemer 2000.
 
-So it still looks as though the compatibilist is in trouble. For it seems plausible to suppose that there is nothing that we are able to do that *might* make it the case that either $H$ or $L$ is false. And it seems plausible to suppose that we have no choice about whether $(H \amp L)$. We need to dig deeper to criticize the argument.
+So it still looks as though the compatibilist is in trouble. For it seems plausible to suppose that there is nothing that we are able to do that *might* make it the case that either $H$ or $L$ is false. And it seems plausible to suppose that we have no choice about whether $(H \mathbin{\&} L)$. We need to dig deeper to criticize the argument.
 
 David Lewis tells us to think of the argument as a reductio (Lewis 1981)[^lewis-1981]. A compatibilist is someone who claims that the truth of determinism is compatible with the existence of the kinds of abilities that we assume we have in typical choice situations. Let’s call these ‘ordinary abilities’. The Consequence argument, as Lewis articulates it, says that if we assume that a deterministic agent has ordinary abilities, we are forced to credit her with incredible abilities as well.
 

@@ -24,11 +24,11 @@ $\epsilon[\lambda z \, z+2^{2}=5] = \epsilon[\lambda z \, z+2^{2}=5]$
 
 So we may conjoin this fact and the result of *λ*-Abstraction to produce:
 
-$\epsilon[\lambda z \, z+2^{2}=5] \eqclose \epsilon[\lambda z \, z+2^{2}=5] \amp [\lambda z \, z+2^{2}=5]1$
+$\epsilon[\lambda z \, z+2^{2}=5] \,{=}\, \epsilon[\lambda z \, z+2^{2}=5] \mathbin{\&} [\lambda z \, z+2^{2}=5]1$
 
 Then, by existential generalization on the concept $[\lambda z \, z+2^{2}=5]$, it follows that:
 
-$\exists G[\epsilon[\lambda z \, z+2^{2}=5] \eqclose \epsilon G \amp G1]$
+$\exists G[\epsilon[\lambda z \, z+2^{2}=5] \,{=}\, \epsilon G \mathbin{\&} G1]$
 
 And, finally, by the definition of membership, we obtain:
 

@@ -38,7 +38,7 @@ This section surveys Marcus’s early formal papers, published from 1946 to 1953
 
 For the propositional part, Barcan follows exactly Lewis’s axiomatization of the system, which she supplements with axioms and rules for quantification. Most of the axioms are versions of standard propositional and quantified axioms, but formulated for strict instead of material implication.[^note-2]
 
-Barcan uses Greek letters in the metalanguage: upper case Greek letters represent well-formed formulas (wff’s) and lower case Greek letters represent (individual, propositional and functional) variables. Axioms are given as schemata, thus eliminating the need for Lewis’s rule of uniform substitution. Negation, conjunction, the existential quantifier and the possibility operator (the diamond $\modalD$) are taken as primitive. Disjunction, material implication (the conditional), material equivalence (the biconditional), the universal quantifier and the necessity operator (the box $\modalB$) are defined in their terms. $(A \Rightarrow B)$ is defined as $\nsim\modalD (A \land \nsim B)$, which is equivalent to $\modalB (A \rightarrow B)$.
+Barcan uses Greek letters in the metalanguage: upper case Greek letters represent well-formed formulas (wff’s) and lower case Greek letters represent (individual, propositional and functional) variables. Axioms are given as schemata, thus eliminating the need for Lewis’s rule of uniform substitution. Negation, conjunction, the existential quantifier and the possibility operator (the diamond $\mathord{\Diamond}$) are taken as primitive. Disjunction, material implication (the conditional), material equivalence (the biconditional), the universal quantifier and the necessity operator (the box $\mathord{\square}$) are defined in their terms. $(A \Rightarrow B)$ is defined as $\mathord{\sim}\mathord{\Diamond} (A \land \mathord{\sim} B)$, which is equivalent to $\mathord{\square} (A \rightarrow B)$.
 
 *Barcan’s 1946 Quantified S2 System*
 
@@ -49,11 +49,11 @@ Barcan uses Greek letters in the metalanguage: upper case Greek letters represen
 * $((A\land B) \land \Gamma) \Rightarrow (A\land (B \land \Gamma))$
 * $((A\Rightarrow B) \land (B\Rightarrow \Gamma)) \Rightarrow (A\Rightarrow \Gamma)$
 * $((A\land (A\Rightarrow B) )\Rightarrow B$
-* $\modalD (A\land B) \Rightarrow \modalD A$
+* $\mathord{\Diamond} (A\land B) \Rightarrow \mathord{\Diamond} A$
 * $(\forall \alpha) A \Rightarrow B$, where *α* and *β* are individual variables, no free occurrence of *α* in $A$ is in a wf’d part of $A$ of the form $(\forall \beta)\Gamma$ and $B$ results from the substitution of *β* for all free occurrences of *α* in $A$.
 * $(\forall \alpha) (A \rightarrow B) \Rightarrow ((\forall \alpha) A \rightarrow (\forall \alpha B))$
 * $A \Rightarrow (\forall \alpha) A$, where *α* is not free in $A$.
-* $\modalD (\exists \alpha)A \Rightarrow (\exists\alpha)\modalD A$
+* $\mathord{\Diamond} (\exists \alpha)A \Rightarrow (\exists\alpha)\mathord{\Diamond} A$
 * *Rules of Inference*
 * Modus Ponens for $\Rightarrow$: from $A$ and $(A \Rightarrow B)$ infer $B$.
 * Adjunction: from $A$ and $B$ infer $(A \land B)$.
@@ -64,11 +64,11 @@ Though formulated for strict implication ($\Rightarrow$), most axioms, as well a
 
 The rest of the paper proceeds purely syntactically. Among other results, Barcan proves the converse of the Barcan formula:
 
-$$\tag*{37.} \vdash (\exists\alpha)\modalD A \Rightarrow \modalD (\exists\alpha)A $$
+$$\tag*{37.} \vdash (\exists\alpha)\mathord{\Diamond} A \Rightarrow \mathord{\Diamond} (\exists\alpha)A $$
 
 System S2 is not strong enough to prove BF, which is thus assumed as an axiom. In these early papers, Barcan does not discuss the semantic significance of the Barcan formula (BF) and its converse (CBF).
 
-The paper ends with a brief discussion of the stronger system S4 which extends S2 by the addition of its characteristic axiom $\vdash\modalD\modalD A \Rightarrow \modalD A$ (axiom 4 in current terminology) equivalent to $\vdash\modalB A \Rightarrow \modalB\modalB A$, and includes the proof of a key theorem (XIX\*) which together with axiom 4 will be employed to prove the deduction theorem for S4.
+The paper ends with a brief discussion of the stronger system S4 which extends S2 by the addition of its characteristic axiom $\vdash\mathord{\Diamond}\mathord{\Diamond} A \Rightarrow \mathord{\Diamond} A$ (axiom 4 in current terminology) equivalent to $\vdash\mathord{\square} A \Rightarrow \mathord{\square}\mathord{\square} A$, and includes the proof of a key theorem (XIX\*) which together with axiom 4 will be employed to prove the deduction theorem for S4.
 
 ### 2.2 Deducibility and the Deduction Theorem
 
@@ -78,15 +78,15 @@ The deduction theorem holds for a system S if whenever $A_1, A_2, \ldots , A_n \
 
 Barcan’s proof that the deduction theorem does not hold for S2 employs a matrix by Parry (1934)[^parry-1934] which satisfies all the axioms and rules of S2, but not the characteristic axiom of S3:
 
-$$\vdash (A \Rightarrow B) \Rightarrow (\modalB A \Rightarrow \modalB B).$$
+$$\vdash (A \Rightarrow B) \Rightarrow (\mathord{\square} A \Rightarrow \mathord{\square} B).$$
 
 Parry’s result establishes that S3 is a stronger system than S2. Barcan points out that it also establishes that the deduction theorem fails for S2, given that in S2 the following holds:
 
-$$(A \Rightarrow B) \vdash (\modalB A \Rightarrow \modalB B);$$
+$$(A \Rightarrow B) \vdash (\mathord{\square} A \Rightarrow \mathord{\square} B);$$
 
 but
 
-$$\vdash (A \Rightarrow B) \Rightarrow (\modalB A \Rightarrow \modalB B)$$
+$$\vdash (A \Rightarrow B) \Rightarrow (\mathord{\square} A \Rightarrow \mathord{\square} B)$$
 
 does not hold.
 
@@ -100,29 +100,29 @@ For the strict conditional, Barcan proves the following restricted deduction the
 
 XXIX\*.
 
-If $A_1, A_2, \ldots , A_n \vdash B$ and if $$\begin{align*} \vdash A_1 & \Leftrightarrow \modalB\Gamma_1,\\ \vdash A_2 & \Leftrightarrow \modalB\Gamma_2,\\ &\;\;\vdots\\ \vdash A_n &\Leftrightarrow \modalB\Gamma_n,\\ \end{align*}$$ then $A_1, A_2, \ldots , A_{n-1} \vdash A_n \Rightarrow B$.
+If $A_1, A_2, \ldots , A_n \vdash B$ and if $$\begin{align*} \vdash A_1 & \Leftrightarrow \mathord{\square}\Gamma_1,\\ \vdash A_2 & \Leftrightarrow \mathord{\square}\Gamma_2,\\ &\;\;\vdots\\ \vdash A_n &\Leftrightarrow \mathord{\square}\Gamma_n,\\ \end{align*}$$ then $A_1, A_2, \ldots , A_{n-1} \vdash A_n \Rightarrow B$.
 
 Thus, Barcan concludes that the proof of the deduction theorem for strict implication goes through only for arguments whose premises are provably equivalent to necessities.
 
-In her 1953 paper “Strict Implication, Deducibility and the Deduction Theorem” Barcan focuses exclusively on S4 and distinguishes three forms of the deduction theorem for any notion $\notionI$ of implication, including the material and strict conditional:
+In her 1953 paper “Strict Implication, Deducibility and the Deduction Theorem” Barcan focuses exclusively on S4 and distinguishes three forms of the deduction theorem for any notion $\mathbin{I}$ of implication, including the material and strict conditional:
 
 **I.**
 
-If $A_1, A_2, \ldots , A_n \vdash B$ then $A_1, A_2, \ldots , A_{n-1} \vdash A_n \notionI B$
+If $A_1, A_2, \ldots , A_n \vdash B$ then $A_1, A_2, \ldots , A_{n-1} \vdash A_n \mathbin{I} B$
 
 **II.**
 
-If $A_1, A_2, \ldots , A_n \vdash B$ then $\vdash (A_1\land A_2 \land \ldots \land A_{n-1} \land A_n) \notionI B$
+If $A_1, A_2, \ldots , A_n \vdash B$ then $\vdash (A_1\land A_2 \land \ldots \land A_{n-1} \land A_n) \mathbin{I} B$
 
 **III.**
 
-If $A_1\vdash B$ then $\vdash A_1 \notionI B$
+If $A_1\vdash B$ then $\vdash A_1 \mathbin{I} B$
 
 In 1946 her focus was just on theorem I. She now proves that II and III hold unrestrictedly for strict implication too, that is, they hold even from premises that are not provably equivalent to necessities. The stronger form of the deduction theorem I instead cannot be similarly proved and the restriction to necessary premises remains in place.
 
-In her 1953 paper, Barcan also discusses interpretative questions. In these early papers she, like Lewis, interprets modal systems as designed to represent and formalize a system-independent, proof-theoretic notion of deducibility or entailment. Strict implication ($\Rightarrow$) represents this target notion. In the formal systems, the notion of consistency, represented by the $\modalD$ sign, is taken as primitive, and strict implication is defined in its terms: if $(A \land \nsim B)$ is inconsistent, i.e., $\neg\modalD (A \land \nsim B)$, then $A$ strictly implies $B$, i.e., $(A\Rightarrow B)$. Necessity is similarly defined in terms of (in)consistency: if $\nsim A$ is inconsistent, i.e., $\nsim\modalD\nsim A$, then $A$ is necessary, i.e., $\modalB A$. The interpretative focus on strict implication as deducibility explains why Lewis and Barcan did not set apart the non-modal base from the modal part of the systems, given that deducibility—the notion the systems aim to formalize—is represented as strict implication, which is not defined in terms of material implication. It also explains the focus on the weaker non-normal systems.
+In her 1953 paper, Barcan also discusses interpretative questions. In these early papers she, like Lewis, interprets modal systems as designed to represent and formalize a system-independent, proof-theoretic notion of deducibility or entailment. Strict implication ($\Rightarrow$) represents this target notion. In the formal systems, the notion of consistency, represented by the $\mathord{\Diamond}$ sign, is taken as primitive, and strict implication is defined in its terms: if $(A \land \mathord{\sim} B)$ is inconsistent, i.e., $\neg\mathord{\Diamond} (A \land \mathord{\sim} B)$, then $A$ strictly implies $B$, i.e., $(A\Rightarrow B)$. Necessity is similarly defined in terms of (in)consistency: if $\mathord{\sim} A$ is inconsistent, i.e., $\mathord{\sim}\mathord{\Diamond}\mathord{\sim} A$, then $A$ is necessary, i.e., $\mathord{\square} A$. The interpretative focus on strict implication as deducibility explains why Lewis and Barcan did not set apart the non-modal base from the modal part of the systems, given that deducibility—the notion the systems aim to formalize—is represented as strict implication, which is not defined in terms of material implication. It also explains the focus on the weaker non-normal systems.
 
-In contrast, in his 1946 paper developing a system of quantified modal logic Carnap starts by briefly mentioning that $\necessityN p$ (where “N” is the necessity operator) can be defined in terms of Lewis’s $\modalD$, but then immediately proceeds to define all the logical modalities in terms of N and clearly takes the idea of logical necessity as the fundamental one also from an interpretative point of view. Carnap also distinguishes the propositional and the functional calculus from the modal calculi “constructed by the addition of ‘N’” (1946: 33). This interpretative concern leads Carnap to focus on S5 and propels his formal semantics. It is fair to say that Barcan and Carnap developed independently the first quantified systems of modal logic in the early 1940s, but at the time Barcan’s focus was syntactical and her first published philosophical considerations (in 1953) were still driven by Lewis’s interpretative concerns about deducibility, itself a syntactic notion. However, in later work Barcan underlines also Lewis’s informal interpretation of the modalities in terms of possible worlds (see 1968: 88; 1981b: 279; 1990a: 232; and Frauchiger 2015: 149–150)[^frauchiger-2015].
+In contrast, in his 1946 paper developing a system of quantified modal logic Carnap starts by briefly mentioning that $\mathord{\mathrm{N}} p$ (where “N” is the necessity operator) can be defined in terms of Lewis’s $\mathord{\Diamond}$, but then immediately proceeds to define all the logical modalities in terms of N and clearly takes the idea of logical necessity as the fundamental one also from an interpretative point of view. Carnap also distinguishes the propositional and the functional calculus from the modal calculi “constructed by the addition of ‘N’” (1946: 33). This interpretative concern leads Carnap to focus on S5 and propels his formal semantics. It is fair to say that Barcan and Carnap developed independently the first quantified systems of modal logic in the early 1940s, but at the time Barcan’s focus was syntactical and her first published philosophical considerations (in 1953) were still driven by Lewis’s interpretative concerns about deducibility, itself a syntactic notion. However, in later work Barcan underlines also Lewis’s informal interpretation of the modalities in terms of possible worlds (see 1968: 88; 1981b: 279; 1990a: 232; and Frauchiger 2015: 149–150)[^frauchiger-2015].
 
 The 1953 paper challenges Lewis’s claim that S2 is the right system to represent deducibility. Lewis had argued that S3 was too strong and settled on S2. Barcan instead claims that the correct system must be such that at least some form of the deduction theorem for strict implication holds for it. Thus, to be adequate a system must be at least as strong as S4. In fact, only a normal system with the rule of necessitation will have the strength to prove some version of the deduction theorem for the strict conditional. However, Barcan does not elaborate on why she thinks that the deduction theorem must hold if deducibility is to be properly represented.
 
@@ -140,74 +140,74 @@ If $A$ and $B$ are as in 2.3, $\hat\alpha_1\hat\alpha_2 \ldots \hat\alpha_n A$ i
 
 Barcan introduces two identity relations (and their negations), material identity and unqualified identity, defined as follows in terms of indiscernibility:
 
-$$ \begin{align*} \mID &=_{\df} \hat\alpha_1\hat\alpha_2 (\forall \theta)(\theta(\hat\alpha_1)\rightarrow \theta(\hat\alpha_2))\\ \uID & =_{\df} \hat\alpha_1\hat\alpha_2 (\forall \theta)(\theta(\hat\alpha_1)\Rightarrow \theta(\hat\alpha_2)).\\ \end{align*}$$
+$$ \begin{align*} \mathbin{I_m} &=_{\textit{df}} \hat\alpha_1\hat\alpha_2 (\forall \theta)(\theta(\hat\alpha_1)\rightarrow \theta(\hat\alpha_2))\\ \mathbin{I} & =_{\textit{df}} \hat\alpha_1\hat\alpha_2 (\forall \theta)(\theta(\hat\alpha_1)\Rightarrow \theta(\hat\alpha_2)).\\ \end{align*}$$
 
 From which the following theorems follow:[^note-3]
 
-$$\vdash\beta_1\mID\beta_2 \Leftrightarrow (\forall \theta) (\theta(\beta_1)\leftrightarrow\theta(\beta_2))$$
+$$\vdash\beta_1\mathbin{I_m}\beta_2 \Leftrightarrow (\forall \theta) (\theta(\beta_1)\leftrightarrow\theta(\beta_2))$$
 
 and
 
-$$\tag*{2.5} \vdash\beta_1\uID\beta_2 \Leftrightarrow (\forall \theta) (\theta(\beta_1)\Leftrightarrow\theta(\beta_2)). \label{th2.5}$$
+$$\tag*{2.5} \vdash\beta_1\mathbin{I}\beta_2 \Leftrightarrow (\forall \theta) (\theta(\beta_1)\Leftrightarrow\theta(\beta_2)). \label{th2.5}$$
 
 So, by definition an object $\beta_2$ is materially identical to $\beta_1$ just in case it has all the properties of $\beta_1$; and $\beta_2$ is identical to $\beta_1$ just in case for any property of $\beta_1$ it is necessary that $\beta_2$ bears it too.[^note-4] From this it follows, given symmetry, that material identity consists in actually sharing all properties and identity consists in necessarily sharing all properties. Various other theorems are stated without proof, including the reflexivity, symmetry and transitivity of both material identity and identity.
 
 The following are the S2² results pertaining to (the necessity of) identity and material identity proved or stated by Barcan.
 
-$$ \begin{align} \tag*{2.6} \vdash \beta \uID \beta\label{th2.6}\\ \tag*{2.18} \vdash \beta \mID \beta\label{th2.18}\\ \tag*{2.24} \vdash \modalB (\beta \mID \beta)\label{th2.24}\\ \end{align} $$
+$$ \begin{align} \tag*{2.6} \vdash \beta \mathbin{I} \beta\label{th2.6}\\ \tag*{2.18} \vdash \beta \mathbin{I_m} \beta\label{th2.18}\\ \tag*{2.24} \vdash \mathord{\square} (\beta \mathbin{I_m} \beta)\label{th2.24}\\ \end{align} $$
 
-Barcan does not take identity as primitive, so neither \\ref{th2.6} nor \\ref{th2.18} are axioms. The proof of \\ref{th2.6} must clearly start from $\vdash (\Phi \beta \Leftrightarrow \Phi \beta)$ (recall that Barcan’s systems are axiomatized for strict implication) and make use of second-order universal generalization and of theorem \\ref{th2.5}. \\ref{th2.18} can be similarly derived but using also $\vdash (\modalB A \Rightarrow A)$ (a theorem of S2 for Barcan, now standardly assumed as axiom T) to get $\vdash (\Phi \beta \leftrightarrow \Phi \beta)$. Finally, \\ref{th2.24} can be derived from \\ref{th2.6} using this instance of the second-order Barcan formula (not by necessitation of \\ref{th2.18} as necessitation is not a valid S2 rule):
+Barcan does not take identity as primitive, so neither \\ref{th2.6} nor \\ref{th2.18} are axioms. The proof of \\ref{th2.6} must clearly start from $\vdash (\Phi \beta \Leftrightarrow \Phi \beta)$ (recall that Barcan’s systems are axiomatized for strict implication) and make use of second-order universal generalization and of theorem \\ref{th2.5}. \\ref{th2.18} can be similarly derived but using also $\vdash (\mathord{\square} A \Rightarrow A)$ (a theorem of S2 for Barcan, now standardly assumed as axiom T) to get $\vdash (\Phi \beta \leftrightarrow \Phi \beta)$. Finally, \\ref{th2.24} can be derived from \\ref{th2.6} using this instance of the second-order Barcan formula (not by necessitation of \\ref{th2.18} as necessitation is not a valid S2 rule):
 
-$$\vdash (\forall \theta) \modalB (\theta(\beta)\rightarrow\theta(\beta)) \Rightarrow \modalB (\forall \theta) (\theta(\beta)\rightarrow\theta(\beta).$$
+$$\vdash (\forall \theta) \mathord{\square} (\theta(\beta)\rightarrow\theta(\beta)) \Rightarrow \mathord{\square} (\forall \theta) (\theta(\beta)\rightarrow\theta(\beta).$$
 
-Recall that $(\forall \theta) \modalB (\theta(\beta)\rightarrow\theta(\beta))$ is none but $(\forall \theta) (\theta(\beta)\Rightarrow\theta(\beta))$, the definiens of (strict) identity. The consequent is the necessitation of the definiens of material identity. Barcan states without proof these ‘unexciting’ results. She doesn’t even prove the strict equivalence of identity to the necessity of material identity:
+Recall that $(\forall \theta) \mathord{\square} (\theta(\beta)\rightarrow\theta(\beta))$ is none but $(\forall \theta) (\theta(\beta)\Rightarrow\theta(\beta))$, the definiens of (strict) identity. The consequent is the necessitation of the definiens of material identity. Barcan states without proof these ‘unexciting’ results. She doesn’t even prove the strict equivalence of identity to the necessity of material identity:
 
-$$\tag*{2.23} \vdash \modalB (\beta_1 \mID \beta_2) \Leftrightarrow \beta_1 \uID \beta_2\label{ex2.23}$$
+$$\tag*{2.23} \vdash \mathord{\square} (\beta_1 \mathbin{I_m} \beta_2) \Leftrightarrow \beta_1 \mathbin{I} \beta_2\label{ex2.23}$$
 
-as its proof clearly depends just on the second-order BF and CBF, given that by definition $\modalB (\beta_1 \mID \beta_2)$ and $(\beta_1 \uID \beta_2)$ are equivalent to $\modalB (\forall \theta) (\theta(\beta_1)\leftrightarrow \theta(\beta_2))$ and $(\forall \theta) \modalB (\theta(\beta_1)\leftrightarrow\theta(\beta_2))$, respectively. So, by the second-order CBF (the left-to-right direction) if it is necessary that $\beta_1$ and $\beta_2$ are indiscernible, namely that they share all their properties, then it strictly follows that all properties are necessarily shared by them, i.e., no property can differentiate them. And by the second-order BF (the right-to-left direction) if no property can differentiate $\beta_1$ and $\beta_2$, then it strictly follows that they are necessarily indiscernible. This result is model-theoretically guaranteed if the second-order quantifiers range over an invariant domain of properties (and relations) assigned to all the worlds of a model.
+as its proof clearly depends just on the second-order BF and CBF, given that by definition $\mathord{\square} (\beta_1 \mathbin{I_m} \beta_2)$ and $(\beta_1 \mathbin{I} \beta_2)$ are equivalent to $\mathord{\square} (\forall \theta) (\theta(\beta_1)\leftrightarrow \theta(\beta_2))$ and $(\forall \theta) \mathord{\square} (\theta(\beta_1)\leftrightarrow\theta(\beta_2))$, respectively. So, by the second-order CBF (the left-to-right direction) if it is necessary that $\beta_1$ and $\beta_2$ are indiscernible, namely that they share all their properties, then it strictly follows that all properties are necessarily shared by them, i.e., no property can differentiate them. And by the second-order BF (the right-to-left direction) if no property can differentiate $\beta_1$ and $\beta_2$, then it strictly follows that they are necessarily indiscernible. This result is model-theoretically guaranteed if the second-order quantifiers range over an invariant domain of properties (and relations) assigned to all the worlds of a model.
 
 This must have been Barcan’s assumed reading as it matches her reading of the first-order quantifiers (see section 6 of this entry) and is quite natural in the second-order case. On an alternative reading, assigning to each world its domain of properties and relations, the result holds if the world-relative domains are constant: in this case \\ref{ex2.23} can be read as stating the equivalence between the possibility that a property distinguishes $\beta_1$ and $\beta_2$ and some actual property possibly distinguishing them.
 
 Barcan’s focus is on the more interesting result that identity can be proved to be equivalent to material identity (and not just to the necessity of material identity as in \\ref{ex2.23}). Their equivalence is material ($\leftrightarrow$) in S2² and strict ($\Leftrightarrow$) in S4² (1947: 15). The following is Barcan’s proof of the material equivalence of material identity and identity in S2².[^note-5]
 
-$$\tag*{2.31} \vdash (\beta_1 \mID \beta_2) \leftrightarrow (\beta_1 \uID \beta_2)\label{ex2.31}$$
+$$\tag*{2.31} \vdash (\beta_1 \mathbin{I_m} \beta_2) \leftrightarrow (\beta_1 \mathbin{I} \beta_2)\label{ex2.31}$$
 
 Proof:
 
-1. $(\beta_1 \mID \beta_2) \rightarrow ((\beta_1 \uID \beta_1)\rightarrow (\beta_1 \uID \beta_2))$
-2. $(\beta_1 \mID \beta_2) \rightarrow (\beta_1 \uID \beta_2)$
-3. $(\beta_1 \uID \beta_2) \rightarrow (\beta_1 \mID \beta_2)$
-4. $(\beta_1 \mID \beta_2) \leftrightarrow (\beta_1 \uID \beta_2)$
+1. $(\beta_1 \mathbin{I_m} \beta_2) \rightarrow ((\beta_1 \mathbin{I} \beta_1)\rightarrow (\beta_1 \mathbin{I} \beta_2))$
+2. $(\beta_1 \mathbin{I_m} \beta_2) \rightarrow (\beta_1 \mathbin{I} \beta_2)$
+3. $(\beta_1 \mathbin{I} \beta_2) \rightarrow (\beta_1 \mathbin{I_m} \beta_2)$
+4. $(\beta_1 \mathbin{I_m} \beta_2) \leftrightarrow (\beta_1 \mathbin{I} \beta_2)$
 
-The first step of the proof follows from the definition of $\mID$. If $\beta_2$ is materially identical to $\beta_1$, it has all the properties of $\beta_1$. So, if one of $\beta_1$’s properties is to be strictly, that is, necessarily identical to $\beta_1$, i.e., $\hat\alpha(\beta_1 \uID \alpha)$, then $\beta_2$ has that property too. The abstraction axiom is also needed to transform expressions like $\hat\alpha(\beta_1 \uID \alpha)(\beta)$ into $(\beta_1 \uID \beta)$. Given \\ref{th2.6}, that is $\vdash \beta_1 \uID \beta_1$, step 2 follows from 1. Step 3 follows from $\vdash \modalB (\beta_1 \mID \beta_2) \Rightarrow (\beta_1 \mID \beta_2)$ and \\ref{ex2.23}, the equivalence of identity to the necessity of material identity: if the necessity of material identity strictly and so materially implies material identity so does identity, by substitutivity of equivalents. Step 4 combines 2 and 3.
+The first step of the proof follows from the definition of $\mathbin{I_m}$. If $\beta_2$ is materially identical to $\beta_1$, it has all the properties of $\beta_1$. So, if one of $\beta_1$’s properties is to be strictly, that is, necessarily identical to $\beta_1$, i.e., $\hat\alpha(\beta_1 \mathbin{I} \alpha)$, then $\beta_2$ has that property too. The abstraction axiom is also needed to transform expressions like $\hat\alpha(\beta_1 \mathbin{I} \alpha)(\beta)$ into $(\beta_1 \mathbin{I} \beta)$. Given \\ref{th2.6}, that is $\vdash \beta_1 \mathbin{I} \beta_1$, step 2 follows from 1. Step 3 follows from $\vdash \mathord{\square} (\beta_1 \mathbin{I_m} \beta_2) \Rightarrow (\beta_1 \mathbin{I_m} \beta_2)$ and \\ref{ex2.23}, the equivalence of identity to the necessity of material identity: if the necessity of material identity strictly and so materially implies material identity so does identity, by substitutivity of equivalents. Step 4 combines 2 and 3.
 
 The interesting part of the proof is the first two steps proving the left-to-right direction, where we move from the statement that $\beta_1$ and $\beta_2$ are actually indiscernible to their being necessarily indiscernible (as far as actual properties are concerned, if the domain of properties is world-relative). This direction is the one for which in S2² only the material conditional holds. Barcan’s proof of this result will inevitably remind us of Kripke’s proof of the necessity of identity in the opening pages of “Identity and Necessity” (1971). Barcan’s and Kripke’s proofs have a similar structure. We start with (some form of) identity between *x* and *y* implying their indiscernibility, and given that one of the properties of *x* is to be (in some sense) necessarily identical to *x* we conclude that *y* too bears that property. But there are differences too. Kripke’s starting point is primitive identity which implies indiscernibility (by Leibniz Law) but is not defined in its terms. So, Kripke derives the unqualified necessity of identity. Barcan’s starting point is material identity defined as indiscernibility, no property differentiates the two objects, from which it is derived that no property can differentiate them. Moreover, Kripke’s proof is not stated in terms of properties at all, rather necessary statements. Barcan’s is in terms of properties, though as referents of abstracts derived from formulas (on this point see Wiggins 1976a and 1976b)[^wiggins-1976a][^wiggins-1976b]. Also, as far as Barcan’s result is concerned, the objects may indeed still be two if *I* as defined is still not genuine identity, i.e., should necessary indiscernibility not suffice for identity.
 
 Next, Barcan proves the following results which hold only in the stronger system S4²: the strict equivalence of identity and the necessity of identity (theorem \\ref{ex2.32}) and the strict equivalence of identity and material identity (theorem \\ref{ex2.33}).
 
-Concerning the strict equivalence of identity and the necessity of identity, the proof makes use of the characteristic axiom of S4. Given the strict equivalence in S4 of $\modalB A$ and $\modalB\modalB A$, we have that the necessity of the necessity of material identity is strictly equivalent to the necessity of material identity $\vdash \modalB \modalB (\beta_1 \mID \beta_2)\Leftrightarrow\modalB(\beta_1 \mID \beta_2)$. And since the necessity of material identity is strictly equivalent to identity (theorem \\ref{ex2.23}) $(\beta_1 \uID \beta_2)$ can replace $\modalB (\beta_1 \mID \beta_2)$ in the above equivalence, resulting in:
+Concerning the strict equivalence of identity and the necessity of identity, the proof makes use of the characteristic axiom of S4. Given the strict equivalence in S4 of $\mathord{\square} A$ and $\mathord{\square}\mathord{\square} A$, we have that the necessity of the necessity of material identity is strictly equivalent to the necessity of material identity $\vdash \mathord{\square} \mathord{\square} (\beta_1 \mathbin{I_m} \beta_2)\Leftrightarrow\mathord{\square}(\beta_1 \mathbin{I_m} \beta_2)$. And since the necessity of material identity is strictly equivalent to identity (theorem \\ref{ex2.23}) $(\beta_1 \mathbin{I} \beta_2)$ can replace $\mathord{\square} (\beta_1 \mathbin{I_m} \beta_2)$ in the above equivalence, resulting in:
 
-$$\tag*{2.32*} \vdash \modalB (\beta_1 \uID \beta_2) \Leftrightarrow \beta_1 \uID \beta_2.\label{ex2.32}$$
+$$\tag*{2.32*} \vdash \mathord{\square} (\beta_1 \mathbin{I} \beta_2) \Leftrightarrow \beta_1 \mathbin{I} \beta_2.\label{ex2.32}$$
 
 Concerning the strict equivalence of identity and material identity:
 
-$$\tag*{2.33*} \vdash (\beta_1 \mID \beta_2) \Leftrightarrow (\beta_1 \uID \beta_2)\label{ex2.33}$$
+$$\tag*{2.33*} \vdash (\beta_1 \mathbin{I_m} \beta_2) \Leftrightarrow (\beta_1 \mathbin{I} \beta_2)\label{ex2.33}$$
 
 this is simply the necessitation of \\ref{ex2.31} and necessitation is a valid S4 rule, though Barcan does not appear to be aware of the validity of necessitation in 1947. She first mentions the rule with a reference to McKinsey and Tarski (1948) in her 1953 paper, when she uses it to extend her results on the deduction theorem for S4. So, her proof of \\ref{ex2.33} is more complex and starts similarly to her proof of \\ref{ex2.31}. For the hard left-to-right side, we start from
 
-$$\vdash (\beta_1 \mID \beta_2) \Rightarrow ((\beta_1 \uID \beta_1)\rightarrow (\beta_1 \uID \beta_2))$$
+$$\vdash (\beta_1 \mathbin{I_m} \beta_2) \Rightarrow ((\beta_1 \mathbin{I} \beta_1)\rightarrow (\beta_1 \mathbin{I} \beta_2))$$
 
-from which, given $\vdash(\beta_1 \uID \beta_1)$, in S4 we can derive
+from which, given $\vdash(\beta_1 \mathbin{I} \beta_1)$, in S4 we can derive
 
-$$\vdash ((\beta_1 \mID \beta_2) \land (\beta_1 \uID \beta_1))\Rightarrow(\beta_1 \uID \beta_2).$$
+$$\vdash ((\beta_1 \mathbin{I_m} \beta_2) \land (\beta_1 \mathbin{I} \beta_1))\Rightarrow(\beta_1 \mathbin{I} \beta_2).$$
 
-Then given $\vdash\modalB (\beta_1 \uID \beta_1)$, whose proof requires \\ref{ex2.32}, we can prove
+Then given $\vdash\mathord{\square} (\beta_1 \mathbin{I} \beta_1)$, whose proof requires \\ref{ex2.32}, we can prove
 
-$$\vdash (\beta_1 \mID \beta_2) \Rightarrow (\beta_1 \uID \beta_2).$$
+$$\vdash (\beta_1 \mathbin{I_m} \beta_2) \Rightarrow (\beta_1 \mathbin{I} \beta_2).$$
 
 From \\ref{ex2.32} and \\ref{ex2.33} it also follows that material identity is necessarily equivalent to the necessity of identity:
 
-$$\vdash \modalB (\beta_1 \uID \beta_2) \Leftrightarrow \beta_1 \mID \beta_2.$$
+$$\vdash \mathord{\square} (\beta_1 \mathbin{I} \beta_2) \Leftrightarrow \beta_1 \mathbin{I_m} \beta_2.$$
 
 Figures 1 and 2 graphically represent the results holding for S2² and S4² respectively.
 
@@ -219,9 +219,9 @@ Figures 1 and 2 graphically represent the results holding for S2² and S4² resp
 
 *Figure 2:* Valid implications in S4²
 
-To sum up, in 1947 Barcan proves that in S4² the material identity of two objects necessarily implies not just their strict identity and the necessity of their material identity, but also the necessity of their strict identity, because $(\forall \theta) (\theta(\beta_1)\leftrightarrow\theta(\beta_2))$ strictly implies $\modalB(\forall \theta) \modalB(\theta(\beta_1)\leftrightarrow\theta(\beta_2))$. This means that the actual indiscernibility of $\beta_1$ and $\beta_2$ implies the impossibility that any property might distinguish them.
+To sum up, in 1947 Barcan proves that in S4² the material identity of two objects necessarily implies not just their strict identity and the necessity of their material identity, but also the necessity of their strict identity, because $(\forall \theta) (\theta(\beta_1)\leftrightarrow\theta(\beta_2))$ strictly implies $\mathord{\square}(\forall \theta) \mathord{\square}(\theta(\beta_1)\leftrightarrow\theta(\beta_2))$. This means that the actual indiscernibility of $\beta_1$ and $\beta_2$ implies the impossibility that any property might distinguish them.
 
-It is unclear which of Barcan’s two main theorems, that material identity implies strict identity or that strict identity implies the necessity of strict identity, best deserves to be called the necessity of identity. The $\beta_1 \mID \beta_2$ to $\beta_1 \uID \beta_2$ implication moves from a non-modal notion to a modal one, yet the starting point, material identity, can hardly be regarded as identity. On the other hand, the $\beta_1 \uID \beta_2$ to $\modalB(\beta_1 \uID \beta_2)$ implication proves the necessity of a relation that has a stronger claim to be called identity, but that is already a form of necessity to start with, and hence requires axiom 4 to be established.
+It is unclear which of Barcan’s two main theorems, that material identity implies strict identity or that strict identity implies the necessity of strict identity, best deserves to be called the necessity of identity. The $\beta_1 \mathbin{I_m} \beta_2$ to $\beta_1 \mathbin{I} \beta_2$ implication moves from a non-modal notion to a modal one, yet the starting point, material identity, can hardly be regarded as identity. On the other hand, the $\beta_1 \mathbin{I} \beta_2$ to $\mathord{\square}(\beta_1 \mathbin{I} \beta_2)$ implication proves the necessity of a relation that has a stronger claim to be called identity, but that is already a form of necessity to start with, and hence requires axiom 4 to be established.
 
 This however does not detract from the fact that Barcan’s proofs incorporate the key idea that given the indiscernibility of two objects, their modal profiles will also go hand in hand, so that necessary properties (including the necessary identity to one of them) will also be shared.[^note-6] Moreover, Barcan immediately understood her result to simply be the necessity of identity. For example already in her Review of Smullyan she states and makes use of the following results: “$N(\alpha = \alpha)$, $(\alpha = \beta)\Rightarrow(N(\alpha = \alpha)\rightarrow N(\alpha = \beta))$, $(\alpha = \beta)\Rightarrow N(\alpha = \beta)$” (1948: 150).
 
@@ -429,9 +429,9 @@ Marcus argues that Quine’s characterization of Aristotelian essentialism is wr
 
 According to weak essentialism (WE) there is some non-universal, necessary attribute $\hat{y}Ay$ that only some objects bear. According to strong essentialism (SE) some attribute applies to some objects necessarily and to others only contingently (1967: 93):
 
-$$\tag{WE} (\exists x)(\exists z)(\modalB (x\in \hat{y}Ay) \land \neg\modalB (z\in \hat{y}Ay))$$ $$\tag{SE} (\exists x)(\exists z)(\modalB (x\in \hat{y}Ay) \land (z\in \hat{y}Ay)\land \neg\modalB (z\in \hat{y}Ay))$$
+$$\tag{WE} (\exists x)(\exists z)(\mathord{\square} (x\in \hat{y}Ay) \land \neg\mathord{\square} (z\in \hat{y}Ay))$$ $$\tag{SE} (\exists x)(\exists z)(\mathord{\square} (x\in \hat{y}Ay) \land (z\in \hat{y}Ay)\land \neg\mathord{\square} (z\in \hat{y}Ay))$$
 
-Both weak and strong essentialism can be proved in a system of QML like S5² with identity and abstracts, under the assumption that there are at least two individuals. Given that $a$ and $b$ are distinct objects, the property of being necessarily identical to $a$ applies to $a$ but not to $b$, i.e., the following holds: $\modalB (a\in \hat{y}(aIy))$ and $\neg\modalB (b\in \hat{y}(aIy))$ (1967: 94). This satisfies weak essentialism.
+Both weak and strong essentialism can be proved in a system of QML like S5² with identity and abstracts, under the assumption that there are at least two individuals. Given that $a$ and $b$ are distinct objects, the property of being necessarily identical to $a$ applies to $a$ but not to $b$, i.e., the following holds: $\mathord{\square} (a\in \hat{y}(aIy))$ and $\neg\mathord{\square} (b\in \hat{y}(aIy))$ (1967: 94). This satisfies weak essentialism.
 
 Strong essentialism is also provable under the assumption that there are two objects $a$ and $b$ such that $Fa$ and $\neg Fb$ hold (where $F$ is an atomic contingent predicate). In this case, the quite unnatural attribute of *being F or being such that b is not F*, namely, $\hat{y}(Fy\vee\neg Fb)$, this complex attribute holds necessarily of $b$ but only contingently of $a$, given that $(Fb\vee\neg Fb)$ is a logical truth, but $(Fa\vee\neg Fb)$ is just empirically true (1967: 95).
 
@@ -439,7 +439,7 @@ These however are benign forms of ‘essentialism’ which can be explained away
 
 ### 5.2 Genuine Aristotelian Essentialism
 
-Genuine Aristotelian essentialism, claims Marcus, is sortal and general. Neither universal, tautological attributes (like self-identity) nor fully individuative predicates (like a full description down to uniqueness) are essential. Essential sortal attributes are properties like *man* or *mammal* which no object can have *per accidens*. Moreover, not all properties of an object are essential to it. Marcus proposes the following as a definition of Aristotelian essentialism (1971: 198): $$\tag{AE} (\forall x)(Fx\rightarrow\modalB Fx)\land (\exists x)(\modalB Fx \land Gx \land \neg\modalB Gx)\land (\exists x)\neg\modalB Fx$$ Marcus claims that Aristotelian essentialism is concerned with a form of natural necessity. Rather than being an obscure old metaphysical theory, as Quine thought, Aristotelian essentialism is presupposed by scientific discourse. Essential properties are dispositional properties that an object cannot cease to have without ceasing to exist. As an example she considers the case
+Genuine Aristotelian essentialism, claims Marcus, is sortal and general. Neither universal, tautological attributes (like self-identity) nor fully individuative predicates (like a full description down to uniqueness) are essential. Essential sortal attributes are properties like *man* or *mammal* which no object can have *per accidens*. Moreover, not all properties of an object are essential to it. Marcus proposes the following as a definition of Aristotelian essentialism (1971: 198): $$\tag{AE} (\forall x)(Fx\rightarrow\mathord{\square} Fx)\land (\exists x)(\mathord{\square} Fx \land Gx \land \neg\mathord{\square} Gx)\land (\exists x)\neg\mathord{\square} Fx$$ Marcus claims that Aristotelian essentialism is concerned with a form of natural necessity. Rather than being an obscure old metaphysical theory, as Quine thought, Aristotelian essentialism is presupposed by scientific discourse. Essential properties are dispositional properties that an object cannot cease to have without ceasing to exist. As an example she considers the case
 
 1. of a sample $s$ of gold ($Gs$) which when immersed in aqua regia ($Rs$) will necessarily dissolve ($Ds$).
 
@@ -450,17 +450,17 @@ Reading the necessity as causal necessity, it follows that
 
 Formally:
 
-$$\tag{1} \modalB ((\textit{Gs} \land \textit{Rs})\rightarrow \textit{Ds})$$ $$\tag{2} \modalB (\textit{Gs}\rightarrow (\textit{Rs}\rightarrow \textit{Ds}))\label{ex5_2}$$ $$\tag{3} \modalB (\textit{Rs}\rightarrow (\textit{Gs}\rightarrow \textit{Ds}))\label{ex5_3}$$
+$$\tag{1} \mathord{\square} ((\textit{Gs} \land \textit{Rs})\rightarrow \textit{Ds})$$ $$\tag{2} \mathord{\square} (\textit{Gs}\rightarrow (\textit{Rs}\rightarrow \textit{Ds}))\label{ex5_2}$$ $$\tag{3} \mathord{\square} (\textit{Rs}\rightarrow (\textit{Gs}\rightarrow \textit{Ds}))\label{ex5_3}$$
 
 However, from (\\ref{ex5_2}) it also follows that being immersed in aqua regia causes $s$, which is a piece of gold, to dissolve:
 
-$$\tag{4} \modalB (\textit{Rs}\rightarrow \textit{Ds});\label{ex5_4}$$
+$$\tag{4} \mathord{\square} (\textit{Rs}\rightarrow \textit{Ds});\label{ex5_4}$$
 
 but from (\\ref{ex5_3}) it does not follow that being a sample of gold causes $s$ to dissolve:
 
-$$\tag{5} \neg \modalB (\textit{Gs}\rightarrow Ds).\label{ex5_5}$$
+$$\tag{5} \neg \mathord{\square} (\textit{Gs}\rightarrow Ds).\label{ex5_5}$$
 
-How so? The reason is that being gold is an essential property of $s$, $\modalB \textit{Gs}$, and from this and (\\ref{ex5_2}) the necessity of the consequent, i.e., (\\ref{ex5_4}), follows; but being immersed in aqua regia is not essential to $s$, $\neg\modalB \textit{Rs}$, hence the necessity of the consequent of (\\ref{ex5_3}) cannot be proved, and (\\ref{ex5_5}) holds. Thus, dissolving if put in aqua regia $\hat{y}(Ry\rightarrow Dy)$ is an essential property of gold; but dissolving if made of gold $\hat{y}(Gy\rightarrow Dy)$ is not an essential property of things immersed in aqua regia. There is no natural kind *things put in aqua regia* that might ground such a bizarre disposition (1971: 200–202). On Aristotelian essentialism see also Marcus 1975/76: 44–45.
+How so? The reason is that being gold is an essential property of $s$, $\mathord{\square} \textit{Gs}$, and from this and (\\ref{ex5_2}) the necessity of the consequent, i.e., (\\ref{ex5_4}), follows; but being immersed in aqua regia is not essential to $s$, $\neg\mathord{\square} \textit{Rs}$, hence the necessity of the consequent of (\\ref{ex5_3}) cannot be proved, and (\\ref{ex5_5}) holds. Thus, dissolving if put in aqua regia $\hat{y}(Ry\rightarrow Dy)$ is an essential property of gold; but dissolving if made of gold $\hat{y}(Gy\rightarrow Dy)$ is not an essential property of things immersed in aqua regia. There is no natural kind *things put in aqua regia* that might ground such a bizarre disposition (1971: 200–202). On Aristotelian essentialism see also Marcus 1975/76: 44–45.
 
 ## 6. Actualism and the Barcan Formula
 
@@ -468,13 +468,13 @@ Marcus’s papers most relevant to this subsection are: “Dispensing with Possi
 
 In Barcan’s S2¹ and S4¹ 1946 systems the quantifiers and the modal operators interact in the most straightforward way (Deutsch 1994; Linsky & Zalta 1994)[^deutsch-1994][^linsky-1994]. The rules of the propositional modal systems and of predicate logic are just combined with no modification. For example, the proof of the converse Barcan formula:
 
-$$\tag{CBF} (\exists\alpha)\modalD A \Rightarrow \modalD (\exists\alpha)A$$
+$$\tag{CBF} (\exists\alpha)\mathord{\Diamond} A \Rightarrow \mathord{\Diamond} (\exists\alpha)A$$
 
-starts from the first-order-logic theorem $\vdash A \Rightarrow (\exists\alpha)A$, to which it applies first a modal rule of propositional S2 (if $\vdash A \Rightarrow B$ then $\vdash \modalD A \Rightarrow \modalD B$) to derive $\vdash \modalD A \Rightarrow \modalD (\exists\alpha)A$, and then a standard first-order-logic rule to get the final result.
+starts from the first-order-logic theorem $\vdash A \Rightarrow (\exists\alpha)A$, to which it applies first a modal rule of propositional S2 (if $\vdash A \Rightarrow B$ then $\vdash \mathord{\Diamond} A \Rightarrow \mathord{\Diamond} B$) to derive $\vdash \mathord{\Diamond} A \Rightarrow \mathord{\Diamond} (\exists\alpha)A$, and then a standard first-order-logic rule to get the final result.
 
 These systems are not strong enough to prove the Barcan formula:
 
-$$\tag{BF} \modalD (\exists \alpha)A \Rightarrow (\exists\alpha)\modalD A$$
+$$\tag{BF} \mathord{\Diamond} (\exists \alpha)A \Rightarrow (\exists\alpha)\mathord{\Diamond} A$$
 
 which is thus assumed as an axiom.
 

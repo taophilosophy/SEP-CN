@@ -23,17 +23,17 @@ The original (and arguably most straightforward) way to take care of this is via
 * **Chains:** Take an information frame $\mathbf{F} := \langle S, \sqsubseteq \rangle$. A subset $s$ of this partial order $\sqsubseteq$ will be *totally ordered* iff for all $x, y \in s$, either $x \sqsubseteq y$ or $y \sqsubseteq x. s$ will be *maximally totally ordered* iff $s$ is totally ordered, and there is no $y \in \mathbf{F}$ such that $y \not\in s$ and $s \cup \{y\}$ is a total order also. $s$ is a **chain** when $s$ is a maximal total order.
 * **Bars:** $A$ subset $s' \subset S \mathbf{bars}$ an information state $x$ iff every chain $s$ through $x$ intersects $s'$.
 
-The Beth model for disjunction (where $\llbracket{.}\rrbracket$ is an evaluation function) is as follows:
+The Beth model for disjunction (where $[\![{.}]\!]$ is an evaluation function) is as follows:
 
-$$\tag{24} x \Vdash A \vee B \text{ iff } \llbracket A\rrbracket \cup \llbracket B\rrbracket \text{ bars } x $$
+$$\tag{24} x \Vdash A \vee B \text{ iff } [\![ A]\!] \cup [\![ B]\!] \text{ bars } x $$
 
-That is, for any possible course of research through $x$ (i.e., on any chain through $x)$ either $A$ will be established or $B$ will be established. The other connectives remain the same, with the caveat the propositions are closed under barring. That is, we get $x \in$ $\llbracket$$A$$\rrbracket$ whenever we have it for some $x$ that $\llbracket$$A$$\rrbracket$ bars $x$. This makes sense on our interpretation, since if *α* knows that $A$ will be established at *any* stage of research extending the present stage, then *α* will have established $A$ at the present stage.
+That is, for any possible course of research through $x$ (i.e., on any chain through $x)$ either $A$ will be established or $B$ will be established. The other connectives remain the same, with the caveat the propositions are closed under barring. That is, we get $x \in$ $[\![$$A$$]\!]$ whenever we have it for some $x$ that $[\![$$A$$]\!]$ bars $x$. This makes sense on our interpretation, since if *α* knows that $A$ will be established at *any* stage of research extending the present stage, then *α* will have established $A$ at the present stage.
 
 Considerable work has been done in order to reveal the connections between modal information theory and constructive logic systems by van Benthem (2009). van Benthem begins by taking an informationalised model condition for the universal modality to be the following:
 
 $$\tag{25} x \Vdash \Box \phi \text{ iff } \phi \text{ is true at all future states } y \sqsupseteq x $$
 
-From here van Benthem may define constructive implication with the informationalised universal modal operator as $\Box(\phi \rightarrow \psi)$. Atomic propositions are upwardly preserved due to the addition of the atomic persistence law $p \rightarrow \Box p$. The existential modal operator $\Diamond$ is not persistent however, as facts higher up the information ordering may negate any proposition falling within the scope of $\Diamond$. Hence there is no constructive counterpart to the existential modality, and “Modulo a few technicalities, the intuitionistic language is the ‘persistent fragment’ of the modal one….”, van Benthem (2009: 257). In this case, we have a single constructive logic/modal logic framework that contains multiple views of informational processes.
+From here van Benthem may define constructive implication with the informationalised universal modal operator as $\Box(\phi \rightarrow \psi)$. Atomic propositions are upwardly preserved due to the addition of the atomic persistence law $p \rightarrow \Box p$. The existential modal operator $\unicode{x2B26}$ is not persistent however, as facts higher up the information ordering may negate any proposition falling within the scope of $\unicode{x2B26}$. Hence there is no constructive counterpart to the existential modality, and “Modulo a few technicalities, the intuitionistic language is the ‘persistent fragment’ of the modal one….”, van Benthem (2009: 257). In this case, we have a single constructive logic/modal logic framework that contains multiple views of informational processes.
 
 ### Algebraic and Other Approaches to Modal Information Theory and Related Areas.
 

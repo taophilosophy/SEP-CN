@@ -20,37 +20,37 @@ One rather promising source of natural partitions (Tichý 1976, Niiniluoto 1977)
 
 In the simplest case a framework of three basic monadic attributes $(F,G$ and $H)$ gives rise to eight complex attributes: – Carnap’s $Q$-predicates:
 
-$$\tag{\(Q_1\)} F(x) \amp G(x) \amp H(x)$$ $$\tag{\(Q_2\)} F(x) \amp G(x) \amp{\sim}H(x)$$
+$$\tag{\(Q_1\)} F(x) \mathbin{\&} G(x) \mathbin{\&} H(x)$$ $$\tag{\(Q_2\)} F(x) \mathbin{\&} G(x) \mathbin{\&}{\sim}H(x)$$
 
 $\ \vdots$
 
-$$\tag{\(Q_8\)} {\sim}F(x) \amp{\sim}G(x) \amp{\sim}H(x)$$
+$$\tag{\(Q_8\)} {\sim}F(x) \mathbin{\&}{\sim}G(x) \mathbin{\&}{\sim}H(x)$$
 
 The simplest constituents run through these $Q$ – predicates (or *attributive constituents*) specifying for each one whether or not it is instantiated.
 
-$$\tag{\(C_1\)} \exists xQ_1 (x) \amp \exists xQ_2 (x) \amp \cdots \amp \exists xQ_7 (x) \amp \exists xQ_8 (x) $$ $$\tag{\(C_2\)} \exists xQ_1 (x) \amp \exists xQ_2 (x) \amp \cdots \amp \exists xQ_7 (x) \amp{\sim}\exists xQ_8 (x) $$
+$$\tag{\(C_1\)} \exists xQ_1 (x) \mathbin{\&} \exists xQ_2 (x) \mathbin{\&} \cdots \mathbin{\&} \exists xQ_7 (x) \mathbin{\&} \exists xQ_8 (x) $$ $$\tag{\(C_2\)} \exists xQ_1 (x) \mathbin{\&} \exists xQ_2 (x) \mathbin{\&} \cdots \mathbin{\&} \exists xQ_7 (x) \mathbin{\&}{\sim}\exists xQ_8 (x) $$
 
 $\ \vdots$
 
-$$\tag{\(C_{255}\)} {\sim}\exists xQ_1 (x) \amp{\sim}\exists xQ_2 (x) \amp \cdots \amp {\sim}\exists xQ_7 (x) \amp \exists xQ_8 (x) $$ $$\tag{\(C_{256}\)} {\sim}\exists xQ_1 (x) \amp{\sim}\exists xQ_2 (x) \amp \cdots \amp {\sim} \exists xQ_7(x) \amp{\sim}\exists xQ_8 (x) $$
+$$\tag{\(C_{255}\)} {\sim}\exists xQ_1 (x) \mathbin{\&}{\sim}\exists xQ_2 (x) \mathbin{\&} \cdots \mathbin{\&} {\sim}\exists xQ_7 (x) \mathbin{\&} \exists xQ_8 (x) $$ $$\tag{\(C_{256}\)} {\sim}\exists xQ_1 (x) \mathbin{\&}{\sim}\exists xQ_2 (x) \mathbin{\&} \cdots \mathbin{\&} {\sim} \exists xQ_7(x) \mathbin{\&}{\sim}\exists xQ_8 (x) $$
 
 In effect the partition induced by the set constituents corresponds to the question: *Which $Q$-predicates are instantiated*? A complete answer to that question will specify one of the constituents, an incomplete answer will specify a disjunction of such.
 
 Note that the last constituent in this listing, $C_{256}$, is logically inconsistent. Given that the set of $Q$-predicates is jointly exhaustive, each individual has to satisfy one of them, so at least one of them has to be instantiated. Once such inconsistent constituents are omitted, every sentence in a monadic language (without identity or constants) is equivalent to a disjunction of a unique set of these constituents. (In the simple monadic case here there is only one inconsistent constituent, but in the general case there are many inconsistent constituents. Identifying inconsistent constituents is equivalent to the decision problem for first-order logic.)
 
-For example, the sentence $\forall x (F(x) \amp G(x) \amp H(x))$ is logically equivalent to:
+For example, the sentence $\forall x (F(x) \mathbin{\&} G(x) \mathbin{\&} H(x))$ is logically equivalent to:
 
-$$\tag{\(C_{64}\)} \exists xQ_1 (x) \amp{\sim} \exists xQ_2 (x) \amp \cdots \amp {\sim}\exists xQ_7 (x) \amp{\sim} \exists xQ_8 (x). $$
+$$\tag{\(C_{64}\)} \exists xQ_1 (x) \mathbin{\&}{\sim} \exists xQ_2 (x) \mathbin{\&} \cdots \mathbin{\&} {\sim}\exists xQ_7 (x) \mathbin{\&}{\sim} \exists xQ_8 (x). $$
 
-The sentence $\forall x({\sim}F(x) \amp G(x) \amp H(x))$ is logically equivalent to:
+The sentence $\forall x({\sim}F(x) \mathbin{\&} G(x) \mathbin{\&} H(x))$ is logically equivalent to:
 
-$$\tag{\(C_{128}\)} {\sim}\exists xQ_1(x) \amp \exists xQ_2(x) \amp \cdots \amp {\sim}\exists xQ_7(x) \amp{\sim}\exists xQ_8(x). $$
+$$\tag{\(C_{128}\)} {\sim}\exists xQ_1(x) \mathbin{\&} \exists xQ_2(x) \mathbin{\&} \cdots \mathbin{\&} {\sim}\exists xQ_7(x) \mathbin{\&}{\sim}\exists xQ_8(x). $$
 
-The sentence $\forall x({\sim}F(x) \amp{\sim}G(x) \amp{\sim}H(x))$ is logically equivalent to:
+The sentence $\forall x({\sim}F(x) \mathbin{\&}{\sim}G(x) \mathbin{\&}{\sim}H(x))$ is logically equivalent to:
 
-$$\tag{\(C_{255}\)} {\sim}\exists xQ_1 (x) \amp{\sim}\exists xQ_2 (x) \amp \cdots \amp {\sim}\exists xQ_7(x) \amp \exists xQ_8(x). $$
+$$\tag{\(C_{255}\)} {\sim}\exists xQ_1 (x) \mathbin{\&}{\sim}\exists xQ_2 (x) \mathbin{\&} \cdots \mathbin{\&} {\sim}\exists xQ_7(x) \mathbin{\&} \exists xQ_8(x). $$
 
-More typically, a sentence is equivalent to disjunction of constituents. For example the sentence $\forall x(G(x) \amp H(x))$ is logically equivalent to:
+More typically, a sentence is equivalent to disjunction of constituents. For example the sentence $\forall x(G(x) \mathbin{\&} H(x))$ is logically equivalent to:
 
 $$ C_{64}\vee C_{128}. $$
 
@@ -68,7 +68,7 @@ Niiniluoto first proposed this as the appropriate distance measure for these con
 
 Note that on the Clifford measure the distance between $C_{64}$ (which says that $Q_1$ is the only instantiated $Q$-predicate) and $C_{128}$ (which says that $Q_2$ is the only instantiated $Q$-predicate) is the same as the distance between $C_{64}$ and $C_{255}$ (which says that $Q_8$ is the only instantiated $Q$-predicate).
 
-$$\tag{\(C_{255}\)} {\sim}\exists xQ_1(x) \amp{\sim}\exists xQ_2(x) \amp \cdots \amp {\sim}\exists xQ_7 (x) \amp \exists xQ_8 (x) $$
+$$\tag{\(C_{255}\)} {\sim}\exists xQ_1(x) \mathbin{\&}{\sim}\exists xQ_2(x) \mathbin{\&} \cdots \mathbin{\&} {\sim}\exists xQ_7 (x) \mathbin{\&} \exists xQ_8 (x) $$
 
 $C_{64}$ says that everything has $F$, $G$ and $H$; $C_{128}$, that everything has ${\sim}F, G$ and $H$; $C_{255}$, that everything has ${\sim}F, {\sim}G$ and ${\sim}H$. If the likeness intuitions in the weather framework have anything to them, then $C_{128}$ is closer to $C_{64}$ than $C_{255}$ is. Tichý (1976 and 1978) captured this intuition by first measuring the distances between $Q$-predicates using the city-block measure. Then the basic idea is to extend this distances between sets of $Q$-predicates by identifying the “minimal routes” from one set of such $Q$-predicates to another. The distance between two sets of $Q$-predicates is the distance along some minimal route.
 

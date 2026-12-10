@@ -411,7 +411,7 @@ A final paraphrase-type view of our talk of properties and relations can be give
 
 **[P3b]**
 
-$\exists X(Xm \amp Xv)$,
+$\exists X(Xm \mathbin{\&} Xv)$,
 
 where “*m*” denotes Mars, “*v*” denotes Venus, “$\exists$” is a second-order quantifier that quantifies over predicate positions, and “*X*” is a second-order variable. Now, on one way of indicating what [P3b] means—and until recently, this was the standard reading of such sentences—[P3b] is no help to anti-platonists because it commits to the existence of properties. But in recent years, higher-order metaphysicians have pointed out that we don’t have to interpret higher-order sentences like [P3b] as being about properties. Rather, we can just learn higher-order languages on their own terms, *without translating them into English*, and we can take [P3b] as saying something that isn’t about properties at all. It’s simply a higher-order way of generalizing from [P3]. (Dorr forthcoming develops an argument for a view of this kind, but see also Bacon 2024 and Fritz & Jones 2024b.)[^bacon-2024][^fritz-2024b] The most interesting version of the higher-order view, in my opinion, is the view that commits to the idea that the higher-order sentences in question are true *paraphrases*, capturing the actual meanings of ordinary-language claims about properties, as opposed to replacements. But the paraphrase version of the view is a controversial empirical claim, and it’s not clear that there’s very good evidence for it.
 

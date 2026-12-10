@@ -6,14 +6,14 @@
 
 ## Appendix D: Normal modal logic
 
-Given a finite nonempty set $\sA$ of “agents,’ a *normal multi-modal logic with modals $[a]$ for each $a\in\sA$* is a theory that contains each of the following axiom schemes and rules:
+Given a finite nonempty set ${\mathcal A}$ of “agents,’ a *normal multi-modal logic with modals $[a]$ for each $a\in{\mathcal A}$* is a theory that contains each of the following axiom schemes and rules:
 
 * CL. Axiom schemes for classical propositional logic
-* K. $[a](F\to G)\to([a]F\to[a]G)$ for each $a\in\sA$
+* K. $[a](F\to G)\to([a]F\to[a]G)$ for each $a\in{\mathcal A}$
 * *Modus Ponens*: from $F\to G$ and *F*, infer *G*
-* Modal Necessitation Rule: from *F*, infer $[a]F$ for any $a\in\sA$
+* Modal Necessitation Rule: from *F*, infer $[a]F$ for any $a\in{\mathcal A}$
 
-and may also include one or more of the following optional axiom schemes for one or more $a\in\sA$:
+and may also include one or more of the following optional axiom schemes for one or more $a\in{\mathcal A}$:
 
 * T. $[a]F\to F$
 * D. $\lnot[a]\bot$

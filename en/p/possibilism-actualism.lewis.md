@@ -16,25 +16,25 @@ A detailed account of Lewis’s theory of worlds can be found in [§2.1](../p/po
 1. All worlds, hence all the things that exist in them, are on an ontological par; they all exist in exactly the same sense. There is thus no distinguished mode of being indicated by “actual” and its cognates and no distinguished actual world.
 1. As a corollary to thesis 4, “actual” and “the actual world” are indexical expressions like “present” and “the present moment”: an utterance of “the actual world” simply indicates the world of the speaker; likewise, to say that an object is actual is to say nothing more than that it exists in the same world as the speaker.
 1. Modality is not primitive. As in standard possible world semantics, modal operators are understood semantically as quantifiers over worlds, and worlds themselves, as seen above, are defined in non-modal terms.
-1. Because nothing exists in more than one Lewisian world, *ipso facto* nothing in one world has properties in another. Lewis thus accommodates the intuitive truth of *de re* modal propositions[^note-95] like *Prevost could have been a mathematician instead of a priest*, $\Diamond (\sfT\sfb \land \neg \sfP\sfb)$, by means of his doctrine of *counterparts*, where (roughly) an object $a$ in a world $w$ is a counterpart of an object $b$ if $a$ resembles $b$ more than any other object in $w$ does.[^note-96] Thus, in particular, $\Diamond (\sfT\sfb \land \neg \sfP\sfb)$ is true just in case there is a world $w$ in which some *counterpart* of Prevost is a mathematician and not a priest.
+1. Because nothing exists in more than one Lewisian world, *ipso facto* nothing in one world has properties in another. Lewis thus accommodates the intuitive truth of *de re* modal propositions[^note-95] like *Prevost could have been a mathematician instead of a priest*, $\Diamond (\mathsf{T}\mathsf{b} \land \neg \mathsf{P}\mathsf{b})$, by means of his doctrine of *counterparts*, where (roughly) an object $a$ in a world $w$ is a counterpart of an object $b$ if $a$ resembles $b$ more than any other object in $w$ does.[^note-96] Thus, in particular, $\Diamond (\mathsf{T}\mathsf{b} \land \neg \mathsf{P}\mathsf{b})$ is true just in case there is a world $w$ in which some *counterpart* of Prevost is a mathematician and not a priest.
 
 As per thesis 4, Lewis roundly rejects bi-modalism (argued with particular vigor in Lewis 1990)—there is no distinguished mode of being that we in the actual world exhibit that the inhabitants of other worlds do not. Hence, if “actual” and its cognates are taken to indicate the mode of being that you and I share, as they do in the classical possibilism-actualism debate, Lewis is clearly an actualist: to be actual (in this sense) is just to be and, hence, all things in all worlds are equally actual. Hence, he will agree that there neither are nor could be things that fail to be actual (in this sense) and, hence, as per **Act**, that there neither are nor could be things that *contingently* fail to be actual. Moreover, because worlds and their inhabitants are all concrete for Lewis, there are, necessarily, no non-concrete things and, hence, *ipso facto*, necessarily, there are no *contingently* non-concrete things; that is, on Lewis’s understanding of contingency, there is no world in which something fails to be concrete but, in some other world, has a concrete counterpart. Hence, he is also an actualist in the sense of **Act<sub>C</sub>** which, as noted, is independent of the bi-modal conception.[^note-97]
 
 Unfortunately, things often get a bit murky in discussions of Lewis because, as noted in thesis 5, he does not use the word “actual” to indicate the mode of being that we enjoy (and that, according to the classical possibilist, some things do not) but, rather, to indicate *this* world and its inhabitants. And, of course, Lewis believes there are many things that are not actual in *this* sense, many things that only exist in other worlds—which things he labels *possibilia*, their existing as robustly and in the same sense as we notwithstanding. And that of course is why Lewis is often said to be a possibilist.
 
-We can express Lewis’s brand of possibilism formally by extending the language $\scrL_\Box$ to a language $\scrL^{+}_\Box$ with two “outer” quantifiers *Π* and $\Sigma$, that is, quantifiers ranging unrestrictedly over everything in every world of the Lewisian universe (Hazen 1976: §4). The usual quantifiers, as in standard possible world semantics, will be restricted to the world(s) introduced by the given modal context (= the actual world in non-modal contexts). With this additional apparatus we can define an actuality predicate that, at each world, will be true of exactly the things that exist in that world and thus reflect the idea that “actual” is an indexical:
+We can express Lewis’s brand of possibilism formally by extending the language $\mathscr{L}_\Box$ to a language $\mathscr{L}^{+}_\Box$ with two “outer” quantifiers *Π* and $\Sigma$, that is, quantifiers ranging unrestrictedly over everything in every world of the Lewisian universe (Hazen 1976: §4). The usual quantifiers, as in standard possible world semantics, will be restricted to the world(s) introduced by the given modal context (= the actual world in non-modal contexts). With this additional apparatus we can define an actuality predicate that, at each world, will be true of exactly the things that exist in that world and thus reflect the idea that “actual” is an indexical:
 
 **DefA!**$_\boldsymbol{\exists}$:
 
-$\sfA!_{\exists}\sfx \eqdf \exists \sfy\, \sfy=\sfx$
+$\mathsf{A}!_{\exists}\mathsf{x} \mathbin{=_{\textit{df}}} \exists \mathsf{y}\, \mathsf{y}=\mathsf{x}$
 
 Lewis’s brand of possibilism can now be expressed formally as the thesis that there are (unrestrictedly) things that are not actual in the given sense but which could have been:
 
-**Poss**$_{\sfA!_{\exists}}$:
+**Poss**$_{\mathsf{A}!_{\exists}}$:
 
-$\Sigma \sfx (\neg \sfA!_{\exists}\sfx \land \Diamond \sfA!_{\exists}\sfx)$
+$\Sigma \mathsf{x} (\neg \mathsf{A}!_{\exists}\mathsf{x} \land \Diamond \mathsf{A}!_{\exists}\mathsf{x})$
 
-As we can now clearly see, the claim “There are things that are not actual but which could have been” in Lewis’s mouth—formally, **Poss**$_{\sfA!_{\exists}}$—does not express what it does for the classical possibilist—formally, **Poss**$_{\sfA!}.$ For Lewis, actuality is relational—it is a property one thing has relative to another just in case they are both parts of the same world. Hence, the fact that there are things that fail to be actual in his sense, i.e., actual relative to me (say), is no more *ontologically* significant than the fact that, say, there are things that fail to be within five meters of me. Non-actual objects in Lewis’s sense are no different, ontologically, from actual objects; they are simply not *here* (in the broadest possible sense). But, in the context of the possibilism-actualism debate, the difference between actual and merely possible objects is not simply a difference in relative location, it is an absolute, qualitative difference, regardless of whether this is understood in terms of modes of being or concreteness. Hence, Lewis’s relativized distinction between the actual and the merely possible does not correspond to “what is at stake in the actualism–possibilism debate” (Williamson 2013: 22). See Linsky and Zalta 1991 for related discussion.
+As we can now clearly see, the claim “There are things that are not actual but which could have been” in Lewis’s mouth—formally, **Poss**$_{\mathsf{A}!_{\exists}}$—does not express what it does for the classical possibilist—formally, **Poss**$_{\mathsf{A}!}.$ For Lewis, actuality is relational—it is a property one thing has relative to another just in case they are both parts of the same world. Hence, the fact that there are things that fail to be actual in his sense, i.e., actual relative to me (say), is no more *ontologically* significant than the fact that, say, there are things that fail to be within five meters of me. Non-actual objects in Lewis’s sense are no different, ontologically, from actual objects; they are simply not *here* (in the broadest possible sense). But, in the context of the possibilism-actualism debate, the difference between actual and merely possible objects is not simply a difference in relative location, it is an absolute, qualitative difference, regardless of whether this is understood in terms of modes of being or concreteness. Hence, Lewis’s relativized distinction between the actual and the merely possible does not correspond to “what is at stake in the actualism–possibilism debate” (Williamson 2013: 22). See Linsky and Zalta 1991 for related discussion.
 
 However, in an important 2006 paper, Phillip Bricker pointed out that a seemingly minor but arguably essential amendment to Lewis’s metaphysics yields an unambiguously possibilist variant. To motivate the amendment, Bricker argues as follows:
 
@@ -50,15 +50,15 @@ There are *possibilia*, that is, things that are not *actually* concrete but whi
 
 that is, formally:
 
-**$\textbf{Poss}_{\sfA!\sfC!}$:**
+**$\textbf{Poss}_{\mathsf{A}!\mathsf{C}!}$:**
 
-$\Sigma \sfx(\neg (\sfA!_{\exists}\sfx \land \sfC!\sfx) \land \Diamond \sfC!\sfx)$
+$\Sigma \mathsf{x}(\neg (\mathsf{A}!_{\exists}\mathsf{x} \land \mathsf{C}!\mathsf{x}) \land \Diamond \mathsf{C}!\mathsf{x})$
 
 Its denial in turn yields what would seem to be the only conceivable form of actualism in the context of Leibnizian realism, viz.,
 
-**$\textbf{Act}_{\sfA!\sfC!}$:**
+**$\textbf{Act}_{\mathsf{A}!\mathsf{C}!}$:**
 
-$\neg\Sigma \sfx(\neg (\sfA!_{\exists}\sfx \land \sfC!\sfx) \land \Diamond \sfC!\sfx)$
+$\neg\Sigma \mathsf{x}(\neg (\mathsf{A}!_{\exists}\mathsf{x} \land \mathsf{C}!\mathsf{x}) \land \Diamond \mathsf{C}!\mathsf{x})$
 
 which, in effect, says that the actual world is the only possible world.[^note-101]
 
@@ -82,6 +82,6 @@ On the reasonable assumption that *being gold* entails existence within some cau
 
 [^note-101]: 101\. This is rather easier to see in the equivalent form
 
-$$\Pi \sfx ((\sfA!_{\exists}\sfx \land \sfC!\sfx) \lor \neg\Diamond \sfC!\sfx).$$
+$$\Pi \mathsf{x} ((\mathsf{A}!_{\exists}\mathsf{x} \land \mathsf{C}!\mathsf{x}) \lor \neg\Diamond \mathsf{C}!\mathsf{x}).$$
 
-The right disjunct here will be false for any value of $\sfx$ in the Leibnizian realist’s metaphysics, since every object is concrete in the world in which it exists. And, by $\textbf{DefA!}_{\exists},$ $\Pi \sfx (\sfA!_{\exists}\sfx \land \sfC!\sfx)$ is $\Pi \sfx (\exists \sfy\,\sfy=\sfx \land \sfC!\sfx)$ which, since everything is concrete in Lewis’s metaphysics, is equivalent to $\Pi \sfx \exists \sfy\,\sfy=\sfx$, i.e., everything there (unrestrictedly) is exists in the actual world. Since, for the Leibnizian, nothing can exist in more than one world, this is true only if the actual world is the only world there is.
+The right disjunct here will be false for any value of $\mathsf{x}$ in the Leibnizian realist’s metaphysics, since every object is concrete in the world in which it exists. And, by $\textbf{DefA!}_{\exists},$ $\Pi \mathsf{x} (\mathsf{A}!_{\exists}\mathsf{x} \land \mathsf{C}!\mathsf{x})$ is $\Pi \mathsf{x} (\exists \mathsf{y}\,\mathsf{y}=\mathsf{x} \land \mathsf{C}!\mathsf{x})$ which, since everything is concrete in Lewis’s metaphysics, is equivalent to $\Pi \mathsf{x} \exists \mathsf{y}\,\mathsf{y}=\mathsf{x}$, i.e., everything there (unrestrictedly) is exists in the actual world. Since, for the Leibnizian, nothing can exist in more than one world, this is true only if the actual world is the only world there is.

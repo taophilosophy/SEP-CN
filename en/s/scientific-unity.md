@@ -156,7 +156,7 @@ A criterion of unity defended for its epistemic virtue in relation to evidence i
 
 On the Bayesian approach, the rational comparison and acceptance of probabilistic beliefs in the light of empirical data is constrained by Bayes’ Theorem for conditional probabilities (where $h$ and $d$ are the hypothesis and the data respectively):
 
-$$ \P(h \mid d) = \frac{\P(d \mid h) \cdot \P(h)}{P(d)} $$
+$$ \mathrm{P}(h \mid d) = \frac{\mathrm{P}(d \mid h) \cdot \mathrm{P}(h)}{P(d)} $$
 
 One explicit Bayesian account of unification as an epistemic, methodological virtue, has introduced the following measure of unity: a hypothesis $h$ unifies phenomena $p$ and $q$ to the degree that given $h, p$ is statistically/probabilistically relevant to (or correlated with) $q$ (Myrvold 2003; for a probabilistically equivalent measure of unity in Bayesian terms see McGrew 2003; on the equivalence, Schupbach 2005)[^mcgrew-2003][^myrvold-2003]. This measure of unity has been criticized as neither necessary nor sufficient (Lange 2004; Lange’s criticism assumes the unification–explanation link; in a rebuttal, Schupbach 2005 rejects this and other assumptions behind Lange’s criticism)[^lange-2004]. In a recent development, Myrvold argues for mutual information unification, i.e., that hypotheses are said to be supported by their ability to increase the amount of what he calls the mutual information of the set of evidence statements (see Myrvold 2017)[^myrvold-2017]. The explanatory unification contributed by hypotheses about common causes is an instance of the information condition.
 

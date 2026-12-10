@@ -218,7 +218,7 @@ Alternatively, in the notation of the predicate calculus, we write
 
 **(1″)**
 
-$\exists x[(Kx \amp \forall y(Ky \rightarrow y=x)) \amp Bx]$.
+$\exists x[(Kx \mathbin{\&} \forall y(Ky \rightarrow y=x)) \mathbin{\&} Bx]$.
 
 In contrast, by allowing $s$ to abbreviate the name “Scott”, Russell assigns sentence (2) the very different logical form
 
@@ -242,7 +242,7 @@ is not at all equivalent to the sentence
 
 **(4)**
 
-$\exists x[(Axw \amp \forall y(Ayw \rightarrow y=x)) \amp x=s]$.
+$\exists x[(Axw \mathbin{\&} \forall y(Ayw \rightarrow y=x)) \mathbin{\&} x=s]$.
 
 Sentence (3), for example, is a necessary truth, while sentence (4) is not.
 
@@ -258,7 +258,7 @@ In contrast, the claim that a golden mountain does not exist may be true since, 
 
 **(6)**
 
-$\neg\exists x(Gx \amp Mx)$.
+$\neg\exists x(Gx \mathbin{\&} Mx)$.
 
 Russell’s most important writings relating to his theory of descriptions include not only “On Denoting” (1905), but also *The Principles of Mathematics* (1903), *Principia Mathematica* (1910) and *Introduction to Mathematical Philosophy* (1919). (See too Kaplan 1970, Kroon 2009, Stevens 2011 and Pollock 2022.)[^kaplan-1970][^kroon-2009][^pollock-2022][^stevens-2011]
 

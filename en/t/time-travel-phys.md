@@ -256,47 +256,47 @@ A quantum system starts in state $S_1$, interacts with its older self, after the
 
 *Figure 10* [An extended description of figure 10 is in the supplement.]
 
-Deutsch assumes that the set of possible states of this system are the mixed states, i.e., are represented by the density matrices over the Hilbert space of that system. Deutsch then shows that for any initial state $S_1$, any unitary interaction between the older and younger self, and any unitary development during time travel, there is a consistent solution, i.e., there is at least one pair of states $S_2$ and $S_3$ such that when $S_1$ interacts with $S_3$ it will change to state $S_2$ and $S_2$ will then develop into $S_3$. The states $S_2, S_3$ and $S_4$ will typically be not be pure states, i.e., will be non-trivial mixed states, even if $S_1$ is pure. In order to understand how this leads to interpretational problems let us give an example. Consider a system that has a two dimensional Hilbert space with as a basis the states $\vc{+}$ and $\vc{-}$. Let us suppose that when state $\vc{+}$ of the young system encounters state $\vc{+}$ of the older system, they interact and the young system develops into state $\vc{-}$ and the old system remains in state $\vc{+}$. In obvious notation:
+Deutsch assumes that the set of possible states of this system are the mixed states, i.e., are represented by the density matrices over the Hilbert space of that system. Deutsch then shows that for any initial state $S_1$, any unitary interaction between the older and younger self, and any unitary development during time travel, there is a consistent solution, i.e., there is at least one pair of states $S_2$ and $S_3$ such that when $S_1$ interacts with $S_3$ it will change to state $S_2$ and $S_2$ will then develop into $S_3$. The states $S_2, S_3$ and $S_4$ will typically be not be pure states, i.e., will be non-trivial mixed states, even if $S_1$ is pure. In order to understand how this leads to interpretational problems let us give an example. Consider a system that has a two dimensional Hilbert space with as a basis the states ${\lvert{+}\rangle}$ and ${\lvert{-}\rangle}$. Let us suppose that when state ${\lvert{+}\rangle}$ of the young system encounters state ${\lvert{+}\rangle}$ of the older system, they interact and the young system develops into state ${\lvert{-}\rangle}$ and the old system remains in state ${\lvert{+}\rangle}$. In obvious notation:
 
-$$\vc{+}_1 \vc{+}_3 \text{ develops into } \vc{-}_2 \vc{+}_4.$$
+$${\lvert{+}\rangle}_1 {\lvert{+}\rangle}_3 \text{ develops into } {\lvert{-}\rangle}_2 {\lvert{+}\rangle}_4.$$
 
 Similarly, suppose that:
 
-$$\begin{align} &\vc{+}_1 \vc{-}_3 \text{ develops into } \vc{+}_2 \vc{-}_4, \\ &\vc{-}_1 \vc{+}_3 \text{ develops into } \vc{-}_2 \vc{-}_4, \text{ and} \\ &\vc{-}_1 \vc{-}_3 \text{ develops into } \vc{+}_2 \vc{+}_4. \end{align}$$
+$$\begin{align} &{\lvert{+}\rangle}_1 {\lvert{-}\rangle}_3 \text{ develops into } {\lvert{+}\rangle}_2 {\lvert{-}\rangle}_4, \\ &{\lvert{-}\rangle}_1 {\lvert{+}\rangle}_3 \text{ develops into } {\lvert{-}\rangle}_2 {\lvert{-}\rangle}_4, \text{ and} \\ &{\lvert{-}\rangle}_1 {\lvert{-}\rangle}_3 \text{ develops into } {\lvert{+}\rangle}_2 {\lvert{+}\rangle}_4. \end{align}$$
 
-Let us furthermore assume that there is no development of the state of the system during time travel, i.e., that $\vc{+}_2$ develops into $\vc{+}_3$, and that $\vc{-}_2$ develops into $\vc{-}_3$.
+Let us furthermore assume that there is no development of the state of the system during time travel, i.e., that ${\lvert{+}\rangle}_2$ develops into ${\lvert{+}\rangle}_3$, and that ${\lvert{-}\rangle}_2$ develops into ${\lvert{-}\rangle}_3$.
 
-Now, if the only possible states of the system were $\vc{+}$ and $\vc{-}$ (i.e., if there were no superpositions or mixtures of these states), then there is a constraint on initial states: initial state $\vc{+}_1$ is impossible. For if $\vc{+}_1$ interacts with $\vc{+}_3$ then it will develop into $\vc{-}_2$, which, during time travel, will develop into $\vc{-}_3$, which inconsistent with the assumed state $\vc{+}_3$. Similarly if $\vc{+}_1$ interacts with $\vc{-}_3$ it will develop into $\vc{+}_2$, which will then develop into $\vc{+}_3$ which is also inconsistent. Thus the system can not start in state $\vc{+}_1$.
+Now, if the only possible states of the system were ${\lvert{+}\rangle}$ and ${\lvert{-}\rangle}$ (i.e., if there were no superpositions or mixtures of these states), then there is a constraint on initial states: initial state ${\lvert{+}\rangle}_1$ is impossible. For if ${\lvert{+}\rangle}_1$ interacts with ${\lvert{+}\rangle}_3$ then it will develop into ${\lvert{-}\rangle}_2$, which, during time travel, will develop into ${\lvert{-}\rangle}_3$, which inconsistent with the assumed state ${\lvert{+}\rangle}_3$. Similarly if ${\lvert{+}\rangle}_1$ interacts with ${\lvert{-}\rangle}_3$ it will develop into ${\lvert{+}\rangle}_2$, which will then develop into ${\lvert{+}\rangle}_3$ which is also inconsistent. Thus the system can not start in state ${\lvert{+}\rangle}_1$.
 
-But, says Deutsch, in quantum mechanics such a system can also be in any mixture of the states $\vc{+}$ and $\vc{-}$. Suppose that the older system, prior to the interaction, is in a state $S_3$ which is an equal mixture of 50% $\vc{+}_3$ and 50% $\vc{-}_3$. Then the younger system during the interaction will develop into a mixture of 50% $\vc{+}_2$ and 50% $\vc{-}_2$, which will then develop into a mixture of 50% $\vc{+}_3$ and 50% $\vc{-}_3$, which is consistent! More generally Deutsch uses a fixed point theorem to show that no matter what the unitary development during interaction is, and no matter what the unitary development during time travel is, for any state $S_1$ there is always a state $S_3$ (which typically is not a pure state) which causes $S_1$ to develop into a state $S_2$ which develops into that state $S_3$. Thus quantum mechanics comes to the rescue: it shows in all generality that no constraints on initial states are needed!
+But, says Deutsch, in quantum mechanics such a system can also be in any mixture of the states ${\lvert{+}\rangle}$ and ${\lvert{-}\rangle}$. Suppose that the older system, prior to the interaction, is in a state $S_3$ which is an equal mixture of 50% ${\lvert{+}\rangle}_3$ and 50% ${\lvert{-}\rangle}_3$. Then the younger system during the interaction will develop into a mixture of 50% ${\lvert{+}\rangle}_2$ and 50% ${\lvert{-}\rangle}_2$, which will then develop into a mixture of 50% ${\lvert{+}\rangle}_3$ and 50% ${\lvert{-}\rangle}_3$, which is consistent! More generally Deutsch uses a fixed point theorem to show that no matter what the unitary development during interaction is, and no matter what the unitary development during time travel is, for any state $S_1$ there is always a state $S_3$ (which typically is not a pure state) which causes $S_1$ to develop into a state $S_2$ which develops into that state $S_3$. Thus quantum mechanics comes to the rescue: it shows in all generality that no constraints on initial states are needed!
 
-One might wonder why Deutsch appeals to mixed states: will superpositions of states $\vc{+}$ and $\vc{-}$ not suffice? Unfortunately such an idea does not work. Suppose again that the initial state is $\vc{+}_1$. One might suggest that that if state $S_3$ is
+One might wonder why Deutsch appeals to mixed states: will superpositions of states ${\lvert{+}\rangle}$ and ${\lvert{-}\rangle}$ not suffice? Unfortunately such an idea does not work. Suppose again that the initial state is ${\lvert{+}\rangle}_1$. One might suggest that that if state $S_3$ is
 
-$$\sqt \vc{+}_3 + \sqt \vc{-}_3$$
+$${\frac{1}{\sqrt{2}}} {\lvert{+}\rangle}_3 + {\frac{1}{\sqrt{2}}} {\lvert{-}\rangle}_3$$
 
-one will obtain a consistent development. For one might think that when initial state $\vc{+}_1$ encounters the superposition
+one will obtain a consistent development. For one might think that when initial state ${\lvert{+}\rangle}_1$ encounters the superposition
 
-$$\sqt\vc{+}_3 + \sqt\vc{-}_3,$$
+$${\frac{1}{\sqrt{2}}}{\lvert{+}\rangle}_3 + {\frac{1}{\sqrt{2}}}{\lvert{-}\rangle}_3,$$
 
 it will develop into superposition
 
-$$\sqt\vc{+}_2 + \sqt\vc{-}_2,$$
+$${\frac{1}{\sqrt{2}}}{\lvert{+}\rangle}_2 + {\frac{1}{\sqrt{2}}}{\lvert{-}\rangle}_2,$$
 
 and that this in turn will develop into
 
-$$\sqt\vc{+}_3 + \sqt\vc{-}_3,$$
+$${\frac{1}{\sqrt{2}}}{\lvert{+}\rangle}_3 + {\frac{1}{\sqrt{2}}}{\lvert{-}\rangle}_3,$$
 
-as desired. However this is not correct. For initial state $\vc{+}_1$ when it encounters
+as desired. However this is not correct. For initial state ${\lvert{+}\rangle}_1$ when it encounters
 
-$$\sqt\vc{+}_3 + \sqt\vc{-}_3,$$
+$${\frac{1}{\sqrt{2}}}{\lvert{+}\rangle}_3 + {\frac{1}{\sqrt{2}}}{\lvert{-}\rangle}_3,$$
 
 will develop into the entangled state
 
-$$\sqt\vc{-}_2\vc{+}_4 + \sqt\vc{+}_2\vc{-}_4.$$
+$${\frac{1}{\sqrt{2}}}{\lvert{-}\rangle}_2{\lvert{+}\rangle}_4 + {\frac{1}{\sqrt{2}}}{\lvert{+}\rangle}_2{\lvert{-}\rangle}_4.$$
 
-In so far as one can speak of the state of the young system after this interaction, it is in the mixture of 50% $\vc{+}_2$ and 50% $\vc{-}_2$, not in the superposition
+In so far as one can speak of the state of the young system after this interaction, it is in the mixture of 50% ${\lvert{+}\rangle}_2$ and 50% ${\lvert{-}\rangle}_2$, not in the superposition
 
-$$\sqt\vc{+}_2 + \sqt\vc{-}_2.$$
+$${\frac{1}{\sqrt{2}}}{\lvert{+}\rangle}_2 + {\frac{1}{\sqrt{2}}}{\lvert{-}\rangle}_2.$$
 
 So Deutsch does need his recourse to mixed states.
 
@@ -304,7 +304,7 @@ This clarification of why Deutsch needs his mixtures does however indicate a ser
 
 How does Deutsch avoid these complications? Deutsch assumes a mixed state $S_3$ of the older system prior to the interaction with the younger system. He lets it interact with an arbitrary pure state $S_1$ younger system. After this interaction there is an entangled state $S'$ of the two systems. Deutsch computes the mixed state $S_2$ of the younger system which is implied by this entangled state $S'$. His demand for consistency then is just that this mixed state $S_2$ develops into the mixed state $S_3$. Now it is not at all clear that this is a legitimate way to simplify the problem of time travel in quantum mechanics. But even if we grant him this simplification there is a problem: how are we to understand these mixtures?
 
-If we take an ignorance interpretation of mixtures we run into trouble. For suppose that we assume that in each individual case each older system is either in state $\vc{+}_3$ or in state $\vc{-}_3$ prior to the interaction. Then we regain our paradox. Deutsch instead recommends the following, many worlds, picture of mixtures. Suppose we start with state $\vc{+}_1$ in all worlds. In some of the many worlds the older system will be in the $\vc{+}_3$ state, let us call them *A*-worlds, and in some worlds, *B*-worlds, it will be in the $\vc{-}_3$ state. Thus in *A*-worlds after interaction we will have state $\vc{-}_2$ , and in *B*-worlds we will have state $\vc{+}_2$. During time travel the $\vc{-}_2$ state will remain the same, i.e., turn into state $\vc{-}_3$, but the systems in question will travel from *A*-worlds to *B*-worlds. Similarly the $\vc{+}$ $_2$ states will travel from the *B*-worlds to the *A*-worlds, thus preserving consistency.
+If we take an ignorance interpretation of mixtures we run into trouble. For suppose that we assume that in each individual case each older system is either in state ${\lvert{+}\rangle}_3$ or in state ${\lvert{-}\rangle}_3$ prior to the interaction. Then we regain our paradox. Deutsch instead recommends the following, many worlds, picture of mixtures. Suppose we start with state ${\lvert{+}\rangle}_1$ in all worlds. In some of the many worlds the older system will be in the ${\lvert{+}\rangle}_3$ state, let us call them *A*-worlds, and in some worlds, *B*-worlds, it will be in the ${\lvert{-}\rangle}_3$ state. Thus in *A*-worlds after interaction we will have state ${\lvert{-}\rangle}_2$ , and in *B*-worlds we will have state ${\lvert{+}\rangle}_2$. During time travel the ${\lvert{-}\rangle}_2$ state will remain the same, i.e., turn into state ${\lvert{-}\rangle}_3$, but the systems in question will travel from *A*-worlds to *B*-worlds. Similarly the ${\lvert{+}\rangle}$ $_2$ states will travel from the *B*-worlds to the *A*-worlds, thus preserving consistency.
 
 Now whatever one thinks of the merits of many worlds interpretations, and of this understanding of it applied to mixtures, in the end one does not obtain genuine time travel in Deutsch’s account. The systems in question travel from one time in one world to another time in another world, but no system travels to an earlier time in the same world. (This is so at least in the normal sense of the word “world”, the sense that one means when, for instance, one says “there was, and will be, only one Elvis Presley in this world.”) Thus, even if it were a reasonable view, it is not quite as interesting as it may have initially seemed. (See Wallace 2012 for a more sympathetic treatment, that explores several further implications of accepting time travel in conjunction with the many worlds interpretation.)[^wallace-2012]
 

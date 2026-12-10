@@ -163,7 +163,7 @@ The cardinality of a group is traditionally referred to as its *order*. A group 
 *Examples*
 
 * The monoid of integers under addition, because every integer $x$ has inverse $-x$.
-* The set $\{0, 1\}$ of bits (binary digits) under the operation $\XOR$, because each bit is its own inverse: $0 \XOR 0 = 1 \XOR 1 = 0$. This is just the case $n = 2$ of the monoid $\{0,1,2,\ldots,n-1\}$ of integers mod(ulo) $n$ under addition mod $n$ (e.g. $3 + 4 = 2$ (mod 5)). Here 0 is its own inverse and the inverse of $m$ when nonzero is $n - m$.
+* The set $\{0, 1\}$ of bits (binary digits) under the operation $\mathbin{\mathrm{\scriptsize XOR}}$, because each bit is its own inverse: $0 \mathbin{\mathrm{\scriptsize XOR}} 0 = 1 \mathbin{\mathrm{\scriptsize XOR}} 1 = 0$. This is just the case $n = 2$ of the monoid $\{0,1,2,\ldots,n-1\}$ of integers mod(ulo) $n$ under addition mod $n$ (e.g. $3 + 4 = 2$ (mod 5)). Here 0 is its own inverse and the inverse of $m$ when nonzero is $n - m$.
 * The monoid $S_X$ of bijections or permutations $f: X \rightarrow X$ under composition, because every permutation has an inverse $f^{-1}$. When $X$ has $n$ elements $S_n$ is of order $n!$. $S_n$ is abelian if and only if $n \le 2$.
 * The monoid of rotations of the plane about a point under composition, because every rotation can be reversed. This group is called the circle group, denoted SO(2).
 * The monoid of rotations of three-dimensional space about a point under composition, again because every rotation can be reversed. This group is denoted SO(3).

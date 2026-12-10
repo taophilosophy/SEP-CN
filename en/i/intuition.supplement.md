@@ -17,17 +17,17 @@ As this sketch would have it, the proposition which entails the falsity of the a
 
 **(1)**
 
-$\Diamond \exists x\exists p\textrm{GC}(x, p)$
+$\unicode{x2B26} \exists x\exists p\textrm{GC}(x, p)$
 
 **(2)**
 
-$\Box \forall x\forall p (\textrm{GC}(x, p) \supset (\textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p)))$
+$\Box \forall x\forall p (\textrm{GC}(x, p) \supset (\textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p)))$
 
 Therefore,
 
 **(3)**
 
-$\Diamond \exists x\exists p (\textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p))$
+$\unicode{x2B26} \exists x\exists p (\textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p))$
 
 (3) contradicts the JTB theory, construed as
 
@@ -39,17 +39,17 @@ Williamson’s own response to this worry is to weaken (2) to a counterfactual c
 
 **(1)**
 
-$\Diamond \exists x\exists p\,\textrm{GC}(x, p)$
+$\unicode{x2B26} \exists x\exists p\,\textrm{GC}(x, p)$
 
 **(2c)**
 
-$\exists x\exists p\,\textrm{GC}(x, p) \boxright \forall x\forall p (\textrm{GC}(x, p) \supset (\textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p)))$
+$\exists x\exists p\,\textrm{GC}(x, p) \mathbin{\Box\kern-1.5pt\hbox{\(\mathord{\rightarrow}\)}} \forall x\forall p (\textrm{GC}(x, p) \supset (\textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p)))$
 
 Therefore,
 
 **(3)**
 
-$\Diamond \exists x\exists p (\textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p))$
+$\unicode{x2B26} \exists x\exists p (\textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p))$
 
 (Williamson admits (2007: 195–6) that (2c) is not a completely adequate formalization of the anaphora in the ordinary language subjunctive he seeks to capture—“If a thinker were to stand to a proposition as in the Gettier text, he/she would have justified belief in it without knowledge.”)
 
@@ -61,7 +61,7 @@ A third solution (Williamson 2007: 202), is to weaken (2c) to:
 
 **(2pc)**
 
-$\Diamond(\exists x\exists p\, \textrm{GC}(x, p) \boxright \forall x\forall p (\textrm{GC}(x, p) \supset (\textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p)))).$
+$\unicode{x2B26}(\exists x\exists p\, \textrm{GC}(x, p) \mathbin{\Box\kern-1.5pt\hbox{\(\mathord{\rightarrow}\)}} \forall x\forall p (\textrm{GC}(x, p) \supset (\textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p)))).$
 
 (2pc) would avoid the concerns noted above about (2c) and Williamson allows that S5 would enable us to deduce (3) from (1) and (2pc). Still, he rejects this reconstruction because it requires, unlike the argument from (1) and (2c), (a) the correctness of the relevant principles of S5 and (b) the attribution of a commitment to such principles to people who have never considered them.
 
@@ -69,17 +69,17 @@ A fourth solution, defended by Ichikawa and Jarvis (2009), appeals to the distin
 
 **(1f)**
 
-$\Diamond g$
+$\unicode{x2B26} g$
 
 **(2f)**
 
-$\Box(g \supset \exists x\exists p (\textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p)))$
+$\Box(g \supset \exists x\exists p (\textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p)))$
 
 Therefore,
 
 **(3)**
 
-$\exists x\exists p (\textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p))$
+$\exists x\exists p (\textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p))$
 
 One worry about this account is that statements about fictional truth are, on the most influential account (Lewis 1978), analyzed in counterfactual terms. On such a view, which set of propositions constitutes the set to which a given agent is related by encountering a fictional text depends on contingent facts about what their world is like. Hence, as Williamson (2009: 466) points out, contingencies can prevent one from knowing the truth of the relevant instance of (2f), even if one has encountered and understood the Gettier text. (See Malmgren 2011 for further objections to this proposal and to other attempts to rescue (2) by changing its embedded proposition.)
 
@@ -89,7 +89,7 @@ A sixth solution (Malmgren 2011) holds that the Gettier premise is the simple cl
 
 (1\*)
 
-$\Diamond \exists x\exists p (\textrm{GC}(x, p) \amp \textrm{JTB}(x, p) \amp{\sim}\mathrm{K}(x, p))$
+$\unicode{x2B26} \exists x\exists p (\textrm{GC}(x, p) \mathbin{\&} \textrm{JTB}(x, p) \mathbin{\&}{\sim}\mathrm{K}(x, p))$
 
 (1\*) entails, without the aid of other premises, (3). That there are possible realizations of the Gettier text in which the person would fail to have JTB but not knowledge is irrelevant to the truth of (1\*).
 
@@ -108,16 +108,16 @@ However, there may be cases in which the relevant second premise is not, even fo
 
 **(1)**
 
-$\Diamond \exists x\exists p\, \textrm{ED} (x, p)$
+$\unicode{x2B26} \exists x\exists p\, \textrm{ED} (x, p)$
 
 **(2)**
 
-$\Box \forall x\forall p\,\textrm{ED}(x, p) \supset (\mathrm{J}(x, p) \amp{\sim}\mathrm{R}(x, p)))$
+$\Box \forall x\forall p\,\textrm{ED}(x, p) \supset (\mathrm{J}(x, p) \mathbin{\&}{\sim}\mathrm{R}(x, p)))$
 
 Therefore,
 
 **(3)**
 
-$\Diamond \exists x\exists p (\textrm{J}(x, p) \amp{\sim}\textrm{R}(x, p))$
+$\unicode{x2B26} \exists x\exists p (\textrm{J}(x, p) \mathbin{\&}{\sim}\textrm{R}(x, p))$
 
 (3) contradicts a reliabilist theory of justified belief according to which $\Box \forall x\forall p (\mathrm{J}(x, p) = \mathrm{R}(x, p))$.

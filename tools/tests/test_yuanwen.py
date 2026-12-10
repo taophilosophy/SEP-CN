@@ -58,7 +58,7 @@ class TestInline(unittest.TestCase):
         # \rA 会被 TeX 当重音渲染；转换层读宏并展开。
         text = r'''
         window.MathJax = {
-            tex: { macros: {
+            TeX: { Macros: {
                 rA: "\\text{A}",
                 turnstile: ['\\mathbin{\\scriptsize #1}', 1],
             } }

@@ -180,11 +180,11 @@ The notion of a referential NP also plays a central role in the tradition of Mon
 
 Another role entities may play in the semantic structure of sentences is that of implicit arguments, that is, arguments of predicates that are not also the semantic values of referential NPs. For example, on Davidson‘s (1967) influential analysis of adverbial modification, the sentence *John walked slowly* states that there is an event which, together with John, is an argument of *walk* and of which *slowly* (now treated as a predicate of events) is true
 
-$$\exists e(\textrm{walk}(e, \textrm{John}) \amp \textrm{slowly}(e)).$$
+$$\exists e(\textrm{walk}(e, \textrm{John}) \mathbin{\&} \textrm{slowly}(e)).$$
 
 The very same considerations that lead Davidson to posit events as implicit arguments apply to adjectives and motivate tropes as arguments of adjectives. *John is profoundly happy* will then state that there is a happiness trope that, together with John, is an argument of *happy* and of which *profoundly* is true
 
-$$\exists t(\textrm{happy}(t, \textrm{John}) \amp \textrm{profoundly}(t)).$$
+$$\exists t(\textrm{happy}(t, \textrm{John}) \mathbin{\&} \textrm{profoundly}(t)).$$
 
 Instead of tropes, degrees have been used widely as implicit arguments of adjectives (Kennedy 2007; Wellwood 2015)[^kennedy-2007][^wellwood-2015]. Other implicit arguments proposed in the literature are implicit location arguments for weather predicates (*it is raining*) (Perry 1986)[^perry-1986] and implicit taste parameters for predicates of personal taste (Stephenson 2007)[^stephenson-2007]. Implicit arguments are posited when expressions appear to act as predicates targeting entities for which there are no overt NPs in the syntactic context.
 

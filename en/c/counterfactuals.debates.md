@@ -25,12 +25,12 @@ Throughout, we minimally assume $\leq_w$ is a total preorder (see section 5.1) a
 * **Replacement of Equivalent Antecedents (REA):** if $\vDash {{A}} \equiv {{B}}$, then $\vDash ({{A}} \mathbin{>} {{C}}) \equiv ({{B}} \mathbin{>} {{C}})$
 * **T Axiom:** $A \vDash \neg({{A}} \mathbin{>} \bot)$
 
-Regarding the T Axiom, note that $\neg({{A}} \mathbin{>} \bot)$ is true iff there is an accessible ${{A}}$-world, i.e., ${{A}}$ is possible. Similarly, $\neg{{A}} \mathbin{>} \bot$ is true iff $\neg{{A}}$ is true at no accessible world, i.e., ${{A}}$ is necessary. This gives us a way to define $\Box$ and $\Diamond$ in terms of $\mathbin{>}$, which we implicitly use below:
+Regarding the T Axiom, note that $\neg({{A}} \mathbin{>} \bot)$ is true iff there is an accessible ${{A}}$-world, i.e., ${{A}}$ is possible. Similarly, $\neg{{A}} \mathbin{>} \bot$ is true iff $\neg{{A}}$ is true at no accessible world, i.e., ${{A}}$ is necessary. This gives us a way to define $\Box$ and $\unicode{x2B26}$ in terms of $\mathbin{>}$, which we implicitly use below:
 
 * $\Box{{A}} \mathrel{\colon=} (\neg{{A}} \mathbin{>} \bot)$
-* $\Diamond{{A}} \mathrel{\colon=} \neg({{A}} \mathbin{>} \bot)$
+* $\unicode{x2B26}{{A}} \mathrel{\colon=} \neg({{A}} \mathbin{>} \bot)$
 
-With these definitions, the statement of the T Axiom above reduces to the typical statement from modal logic (viz., ${{A}} \vDash \Diamond{{A}}$, or, equivalently, $\Box{{A}} \vDash {{A}}$).
+With these definitions, the statement of the T Axiom above reduces to the typical statement from modal logic (viz., ${{A}} \vDash \unicode{x2B26}{{A}}$, or, equivalently, $\Box{{A}} \vDash {{A}}$).
 
 ### A.1 Centering Principles
 
@@ -112,7 +112,7 @@ The first point of disagreement was over uniqueness:
 Assuming the limit assumption (section B.3), uniqueness corresponds to the following principles (which are provably equivalent using the minimal principles above):
 
 * **Conditional Excluded Middle (CEM)**: $\vDash ({{A}} \mathbin{>} {{C}}) \vee ({{A}} \mathbin{>} \neg{{C}})$
-* **Negation Commutativity**: $\Diamond{{A}} \vDash \neg({{A}} \mathbin{>} {{C}}) \equiv ({{A}} \mathbin{>} \neg{{C}})$
+* **Negation Commutativity**: $\unicode{x2B26}{{A}} \vDash \neg({{A}} \mathbin{>} {{C}}) \equiv ({{A}} \mathbin{>} \neg{{C}})$
 * **Disjunction Distributivity**: ${{A}} \mathbin{>} ({{B}} \vee {{C}}) \vDash ({{A}} \mathbin{>} {{B}}) \vee ({{A}} \mathbin{>} {{C}})$
 
 Stalnaker (1968: 46, 1981) famously defended these principles. Lewis (1973b: §3.4) famously rejected them.
@@ -143,7 +143,7 @@ Yet (A6a) is equivalent to the negation of (A5b), and (A6b) is equivalent to the
 
 * **Duality**: $\vDash ({{A}} \mathbin{>}_m {{C}}) \equiv \neg({{A}} \mathbin{>} \neg{{C}})$, where $\mathbin{>}_m$ symbolizes *might*-counterfactuals
 
-More generally, CEM and Duality together entail the collapse of *might*- and *would*-counterfactuals, i.e., that ${{A}} \mathbin{>}_m {{C}}$ is equivalent to $\Diamond{{A}} \wedge ({{A}} \mathbin{>} {{C}})$!
+More generally, CEM and Duality together entail the collapse of *might*- and *would*-counterfactuals, i.e., that ${{A}} \mathbin{>}_m {{C}}$ is equivalent to $\unicode{x2B26}{{A}} \wedge ({{A}} \mathbin{>} {{C}})$!
 
 At the same time, there is linguistic support for these uniqueness principles. Many of their instances sound correct.
 
@@ -187,17 +187,17 @@ a. If John had been invited, he might have come to the party. ${{I}} \mathbin{>}
 
 **b.**
 
-It might be that if John had been invited, he would have come to the party. $\Diamond_m({{I}} \mathbin{>} {{C}})$
+It might be that if John had been invited, he would have come to the party. $\unicode{x2B26}_m({{I}} \mathbin{>} {{C}})$
 
 **b.**
 
-If John had been invited, it might be that he would have come to the party. ${{I}} \mathbin{>} \Diamond_m{{C}}$
+If John had been invited, it might be that he would have come to the party. ${{I}} \mathbin{>} \unicode{x2B26}_m{{C}}$
 
 Either way, the clash between *would* and *might* is explained in the same way one explains the infelicity of epistemic contradictions (cf. DeRose 1999; Williams 2010; Moss 2013; Mandelkern 2018c; Kocurek 2022; Schultheis 2024):
 
 **(A11)**
 
-\#It’s raining and it might not be raining. ${{R}} \wedge \Diamond_m{{R}}$
+\#It’s raining and it might not be raining. ${{R}} \wedge \unicode{x2B26}_m{{R}}$
 
 The debates over CEM and Duality continue to attract arguments on each side (van Fraassen 1976; Higginbotham 1986, 2003; DeRose 1994, 1999; von Fintel and Iatridou 2002; J. Bennett 2003; Kaufmann 2009; Williams 2010; Klinedinst 2011; Swanson 2012; Bacon 2015; Santorio 2017; Mandelkern 2018c, 2024; Cariani and Goldstein 2020; Kocurek 2022; Schultheis 2024; Willer 2025).
 

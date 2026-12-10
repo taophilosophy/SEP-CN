@@ -129,10 +129,10 @@ Most of these philosophical advances are reactions to the use of probability by 
 
 In 1961 Henry Kyburg pointed out that this policy conflicted with a principle of agglomeration: If you rationally believe $p$ and rationally believe $q$ then you rationally believe both $p$ and $q$. Little pictures of the same scene should sum to a bigger picture of the same scene. If rational belief can be based on an acceptance rule that only requires a high probability, there will be rational belief in a contradiction! To see why, suppose the acceptance rule permits belief in any proposition that has a probability of at least .99. Given a lottery with 100 tickets and exactly one winner, the probability of ‘Ticket $n$ is a loser’ licenses belief. Symbolize propositions about ticket $n$ being a loser as $p_n$. Symbolize ‘I rationally believe’ as $B$. Belief in a contradiction follows:
 
-1. $B{\sim}(p_1 \amp p_2 \amp \ldots \amp p_{100})$, by the probabilistic acceptance rule.
-2. $Bp_1 \amp Bp_2 \amp \ldots \amp Bp_{100}$, by the probabilistic acceptance rule.
-3. $B(p_1 \amp p_2 \amp \ldots \amp p_{100})$, from (2) and the principle that rational belief agglomerates.
-4. $B[(p_1 \amp p_2 \amp \ldots \amp p_{100}) \amp{\sim}(p_1 \amp p_2 \amp \ldots \amp p_{100})]$, from (1) and (3) by the principle that rational belief agglomerates.
+1. $B{\sim}(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})$, by the probabilistic acceptance rule.
+2. $Bp_1 \mathbin{\&} Bp_2 \mathbin{\&} \ldots \mathbin{\&} Bp_{100}$, by the probabilistic acceptance rule.
+3. $B(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})$, from (2) and the principle that rational belief agglomerates.
+4. $B[(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100}) \mathbin{\&}{\sim}(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})]$, from (1) and (3) by the principle that rational belief agglomerates.
 
 More informally, the acceptance rule implies this: each belief that a particular ticket will lose is probable enough to justify believing it. By repeated applications of the agglomeration principle, conjoining all of these justified beliefs together gives a justified belief. Finally, conjoining that belief with the justified belief that one of tickets is a winner gives the contradictory belief to the to the effect that each will lose and one will win. Yet by agglomeration that too is justified.
 
@@ -140,7 +140,7 @@ Since belief in an obvious contradiction is a paradigm example of irrationality,
 
 ## 4. Preface Paradox
 
-In the preface of *Introduction to the Foundations of Mathematics*, Raymond Wilder (1952, iv) apologizes for the errors in the text. The 1982 reprint has three pages of errata that vindicate Wilder’s humility. D. C. Makinson (1965, 205)[^makinson-1965] quotes Wilder’s 1952 apology and extracts a paradox: Wilder rationally believes each of the assertions in his book. But since Wilder regards himself as fallible, he rationally believes the conjunction of all his assertions is false. If the agglomeration principle holds, $(Bp \amp Bq) \rightarrow B(p \amp q)$, Wilder would rationally believe the conjunction of all assertions in his book and also rationally disbelieve the same thing!
+In the preface of *Introduction to the Foundations of Mathematics*, Raymond Wilder (1952, iv) apologizes for the errors in the text. The 1982 reprint has three pages of errata that vindicate Wilder’s humility. D. C. Makinson (1965, 205)[^makinson-1965] quotes Wilder’s 1952 apology and extracts a paradox: Wilder rationally believes each of the assertions in his book. But since Wilder regards himself as fallible, he rationally believes the conjunction of all his assertions is false. If the agglomeration principle holds, $(Bp \mathbin{\&} Bq) \rightarrow B(p \mathbin{\&} q)$, Wilder would rationally believe the conjunction of all assertions in his book and also rationally disbelieve the same thing!
 
 The preface paradox does not rely on a probabilistic acceptance rule. The preface belief is organically generated in a qualitative fashion. The author is merely reflecting on his humbling resemblance to other authors who are fallible, his own past failing that he subsequently discovered, his imperfection in fact checking, and so on.
 
@@ -161,7 +161,7 @@ If you know that your beliefs are jointly inconsistent but deny this makes for a
 
 The resemblance between the preface paradox and the surprise test paradox becomes more visible through an intermediate case. The preface of Siddhartha Mukherjee’s *The Emperor of All Maladies: A Biography of Cancer* warns: “In cases where there was no prior public knowledge, or when interviewees requested privacy, I have used a false name, and deliberately confounded identities to make it difficult to track.” (2010, xiv) Those who refuse consent to be lied to are free to close Doctor Mukherjee’s chronicle. But nearly all readers think the physician’s trade-off between lies and new information is acceptable. They rationally anticipate being rationally misled. Nevertheless, these readers learn much about the history of cancer. Similarly, students who are warned that they will receive a surprise test rationally expect to be rationally misled about the day of the test. The prospect of being misled does not lead them to drop the course.
 
-The preface paradox pressures Kyburg to extend his tolerance of joint inconsistency to the acceptance of contradictions. For Makinson’s original specimen is a logician’s regret at affirming *contradictions* rather than false contingent statements. Consider a logic student who is required to pick one hundred truths from a mixed list of tautologies and contradictions (Sorensen 2001, 156–158)[^sorensen-2001]. Although the modest student believes each of his answers, $A_1, A_2, \ldots, A_{100}$, he also believes that at least of one these answers is false. This ensures he believes a contradiction. If any of his answers is false, then the student believes a contradiction (because the only falsehoods on the question list are contradictions). If all of his test answers are true, then the student believes the following contradiction: ${\sim}(A_1 \amp A_2 \amp \ldots \amp A_{100})$. After all, a conjunction of tautologies is itself a tautology and the negation of any tautology is a contradiction.
+The preface paradox pressures Kyburg to extend his tolerance of joint inconsistency to the acceptance of contradictions. For Makinson’s original specimen is a logician’s regret at affirming *contradictions* rather than false contingent statements. Consider a logic student who is required to pick one hundred truths from a mixed list of tautologies and contradictions (Sorensen 2001, 156–158)[^sorensen-2001]. Although the modest student believes each of his answers, $A_1, A_2, \ldots, A_{100}$, he also believes that at least of one these answers is false. This ensures he believes a contradiction. If any of his answers is false, then the student believes a contradiction (because the only falsehoods on the question list are contradictions). If all of his test answers are true, then the student believes the following contradiction: ${\sim}(A_1 \mathbin{\&} A_2 \mathbin{\&} \ldots \mathbin{\&} A_{100})$. After all, a conjunction of tautologies is itself a tautology and the negation of any tautology is a contradiction.
 
 If paradoxes were always sets of propositions or arguments or conclusions, then they would always be meaningful. But some paradoxes are semantically flawed (Sorensen 2003b, 352)[^sorensen-2003b] and some have answers that are backed by a pseudo-argument employing a defective “lemma” that lacks a truth-value. Kurt Grelling’s paradox, for instance, opens with a distinction between autological and heterological words. An autological word describes itself, e.g., ‘polysyllabic’ is polysllabic, ‘English’ is English, ‘noun’ is a noun, etc. A heterological word does not describe itself, e.g., ‘monosyllabic’ is not monosyllabic, ‘Chinese’ is not Chinese, ‘verb’ is not a verb, etc. Now for the riddle: Is ‘heterological’ heterological or autological? If ‘heterological’ is heterological, then since it describes itself, it is autological. But if ‘heterological’ is autological, then since it is a word that does not describe itself, it is heterological. The common solution to this puzzle is that ‘heterological’, as defined by Grelling, is not a well-defined predicate (Thomson 1962)[^thomson-1962]. In other words, “Is ‘heterological’ heterological?” is without meaning. There can be no predicate that applies to all and only those predicates it does not apply to for the same reason that there can be no barber who shaves all and only those people who do not shave themselves.
 
@@ -241,14 +241,14 @@ Frederic Fitch (1963)[^fitch-1963] reports that in 1945 he first learned of this
 
 Assume there is a true sentence of the form ‘$p$ but $p$ is not known’. Although this sentence is consistent, modest principles of epistemic logic imply that sentences of this form are unknowable.
 
-| 1. | $K(p \amp{\sim}Kp)$ | (Assumption) |
+| 1. | $K(p \mathbin{\&}{\sim}Kp)$ | (Assumption) |
 | -- | ------------------- | ------------ |
-| 2. | $Kp \amp K{\sim}Kp$ | 1, Knowledge distributes over conjunction |
+| 2. | $Kp \mathbin{\&} K{\sim}Kp$ | 1, Knowledge distributes over conjunction |
 | 3. | ${\sim}Kp$ | 2, Knowledge implies truth (from the second conjunct) |
-| 4. | $Kp \amp{\sim}Kp$ | 2, 3 by conjunction elimination of the first conjunct and then conjunction introduction |
-| 5. | ${\sim}K(p \amp{\sim}Kp)$ | 1, 4 Reductio ad absurdum |
+| 4. | $Kp \mathbin{\&}{\sim}Kp$ | 2, 3 by conjunction elimination of the first conjunct and then conjunction introduction |
+| 5. | ${\sim}K(p \mathbin{\&}{\sim}Kp)$ | 1, 4 Reductio ad absurdum |
 
-Since all the assumptions are discharged, the conclusion is a necessary truth. So it is a necessary truth that $p \amp{\sim}Kp$ is not known. In other words, $p \amp{\sim}Kp$ is unknowable.
+Since all the assumptions are discharged, the conclusion is a necessary truth. So it is a necessary truth that $p \mathbin{\&}{\sim}Kp$ is not known. In other words, $p \mathbin{\&}{\sim}Kp$ is unknowable.
 
 The cautious draw a conditional moral: If there are actual unknown truths, there are unknowable truths. After all, some philosophers will reject the antecedent because they believe there is an omniscient being.
 
@@ -268,7 +268,7 @@ Church’s referee report was composed in 1945. The timing and structure of his 
 
 I went to the pictures last Tuesday, but I don’t believe that I did.
 
-Moore’s problem is to explain what is odd about declarative utterances such as (M). This explanation needs to encompass both readings of (M): ‘$p \amp B{\sim}p$’ and ‘$p \amp{\sim}Bp$’. (This scope ambiguity is exploited by a popular joke: René Descartes sits in a bar, having a drink. The bartender asks him if he would care for another. “I think not,” he says, and disappears. The joke is commonly criticized as fallacious. But it is not given Descartes’ belief that he is essentially a thinking being.)
+Moore’s problem is to explain what is odd about declarative utterances such as (M). This explanation needs to encompass both readings of (M): ‘$p \mathbin{\&} B{\sim}p$’ and ‘$p \mathbin{\&}{\sim}Bp$’. (This scope ambiguity is exploited by a popular joke: René Descartes sits in a bar, having a drink. The bartender asks him if he would care for another. “I think not,” he says, and disappears. The joke is commonly criticized as fallacious. But it is not given Descartes’ belief that he is essentially a thinking being.)
 
 The common explanation of Moore’s absurdity is that the speaker has managed to contradict himself without uttering a contradiction. So the sentence is odd because it is a counterexample to the generalization that anyone who contradicts himself utters a contradiction.
 

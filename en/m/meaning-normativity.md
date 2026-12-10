@@ -32,21 +32,21 @@ If you want to make the hut habitable, you ought to heat it (von Wright 1963: 10
 
 Among non-instrumental norms we can further distinguish between prescriptions and other norms for action, and thirdly between constitutive and non-constitutive rules or norms.[^note-7]
 
-Prescriptions can typically be formulated in deontic vocabulary, i.e., in terms of what is prescribed, forbidden, or allowed/proscribed.[^note-8] They can be conditional (CP) or unconditional (P). For conditional prescriptions, we can distinguish between those where the deontic operator (“ought”, “should”) takes wide scope over the conditional $(\CP_w )$, and those where it takes narrow scope $(\CP_n )$:
+Prescriptions can typically be formulated in deontic vocabulary, i.e., in terms of what is prescribed, forbidden, or allowed/proscribed.[^note-8] They can be conditional (CP) or unconditional (P). For conditional prescriptions, we can distinguish between those where the deontic operator (“ought”, “should”) takes wide scope over the conditional $(\textrm{CP}_w )$, and those where it takes narrow scope $(\textrm{CP}_n )$:
 
 **(P)**
 
 You ought to do $X$.
 
-**$(\CP_w )$**
+**$(\textrm{CP}_w )$**
 
 You ought to (if $C$ then do $X)$.
 
-**$(\CP_n )$**
+**$(\textrm{CP}_n )$**
 
 If $C$, you ought to (do $X)$.
 
-The main difference between $(\CP_w )$ and $(\CP_n )$ is that on $(\CP_w )$, there are two ways of discharging your obligation: by doing $X$ or by making it the case that $C$ is not fulfilled. Not so on $(\CP_n )$: once $C$ is fulfilled, you must do $X$. Only on $(\CP_n )$, that is, can the consequent be detached.
+The main difference between $(\textrm{CP}_w )$ and $(\textrm{CP}_n )$ is that on $(\textrm{CP}_w )$, there are two ways of discharging your obligation: by doing $X$ or by making it the case that $C$ is not fulfilled. Not so on $(\textrm{CP}_n )$: once $C$ is fulfilled, you must do $X$. Only on $(\textrm{CP}_n )$, that is, can the consequent be detached.
 
 For prescriptions, two principles are usually taken to hold intuitively. These are the principle that *ought* implies *can*, and the principle that *ought* implies the possibility of violation. Both principles are somewhat controversial, but have initial plausibility as there would not seem to be much point to prescribing, forbidding, or allowing impossible things (cf. Williamson 2000: 241)[^williamson-2000].
 
@@ -84,43 +84,43 @@ The classic defense of ME normativity can be found in Paul Boghossian (1989a)[^b
 
 > The fact that the expression means something implies, that is, a whole set of *normative* truths about my behavior with that expression: namely, that my use is correct in application to certain objects and not in application to others. (1989a: 513; see also Blackburn 1984: 281; Miller 1998: 198; Whiting 2007 and 2009.)[^blackburn-1984][^miller-1998][^whiting-2007][^whiting-2009]
 
-The strategy, therefore, is to move from (CM), to a normative conclusion, $(\ME_1)$:
+The strategy, therefore, is to move from (CM), to a normative conclusion, $(\textrm{ME}_1)$:
 
 **(CM)**
 
 For any speaker $S$, and any time $t$: if “green” means *green* for $S$ at $t$, then it is correct for $S$ to apply “green” to an object $x$ iff $x$ is green at $t$.
 
-**$(\ME_1)$**
+**$(\textrm{ME}_1)$**
 
 For any speaker $S$, and any time $t$: if “green” means *green* for $S$ at $t$, then $S$ ought to apply “green” to an object $x$ iff $x$ is green at $t$.
 
-(CM) can hardly be challenged: Meaningful expressions have semantic correctness conditions. Of course, there is some controversy as to how these correctness conditions are to be construed, whether the basic notion of semantic correctness is that of truth or warranted assertability, for instance. However, it cannot be questioned that some notion of semantic correctness is required. This, indeed, seems to be part of the very concept of meaning. If, therefore, the notion of semantic correctness is an essentially normative notion, we would have a very direct argument in support of ME normativity, based simply on conceptual entailments. Before discussing the argument, let us make some preliminary remarks concerning $(\ME_1)$.
+(CM) can hardly be challenged: Meaningful expressions have semantic correctness conditions. Of course, there is some controversy as to how these correctness conditions are to be construed, whether the basic notion of semantic correctness is that of truth or warranted assertability, for instance. However, it cannot be questioned that some notion of semantic correctness is required. This, indeed, seems to be part of the very concept of meaning. If, therefore, the notion of semantic correctness is an essentially normative notion, we would have a very direct argument in support of ME normativity, based simply on conceptual entailments. Before discussing the argument, let us make some preliminary remarks concerning $(\textrm{ME}_1)$.
 
 First, what is it to apply an expression? It should be clear that the relevant notion of application is that of *predication*. For instance, we apply a predicate such as “green” when we use it in an assertion, to predicate a property of an object $x$. In the case of singular terms, similarly, what is of relevance is referential use.[^note-11] The notion of application, hence, is more narrow than that of *use*, since we use our terms in a wide variety of ways that do not include the expression of judgments, as when we ask a question or make a hypothetical statement (see Millar 2004: 162; Reiland forthcominga)[^millar-2004].
 
-Second, how should the deontic operator in $(\ME_1)$ be construed? Since $(\ME_1)$ involves an embedded conditional, we may in fact distinguish between three readings, a narrow scope reading, an intermediate and a wide scope reading:
+Second, how should the deontic operator in $(\textrm{ME}_1)$ be construed? Since $(\textrm{ME}_1)$ involves an embedded conditional, we may in fact distinguish between three readings, a narrow scope reading, an intermediate and a wide scope reading:
 
-**$(\ME_{1}')$**
+**$(\textrm{ME}_{1}')$**
 
 If “green” means *green* for $S$ at $t$, then ($S$ ought to (apply “green” to $x)$ iff $x$ is green).
 
-**$(\ME_{1}'')$**
+**$(\textrm{ME}_{1}'')$**
 
 If “green” means *green* for $S$ at $t$, then ($S$ ought to (apply “green” to $x$ iff $x$ is green)).
 
-**$(\ME_{1}''')$**
+**$(\textrm{ME}_{1}''')$**
 
 $S$ ought to (if “green” means *green* for $S$ at $t$, apply “green” to $x$ iff $x$ is green).
 
 In the debate, all three construals can be found. Thus, it has been suggested that the intermediate scope interpretation best captures the intuition that if $S$ means *green* by “green” she is thereby obligated to use the term in certain ways (under certain conditions), without (as on the narrow scope reading) implying that the obligation is conditional on $x$ being green (Hattiangadi 2006: 225, fn 4)[^hattiangadi-2006]. Another issue concerns the possibility of detaching. Some favor the narrow scope reading, since it allows one to detach the “ought”, and supports the intuition that the semantic obligation can only be discharged one way: in this case, by applying “green” to green objects (Bykvist & Hattiangadi 2007: 283)[^bykvist-2007][^hattiangadi-2007]. Others prefer the wide scope reading, precisely because it does not allow one to detach “ought” and hence implies a more disjunctive obligation: $S$ ought either to apply “green” to green objects, or not mean *green* by “green” (Gampel 1997: 228; Millar 2004: 168–169)[^gampel-1997][^millar-2004].
 
-A related question is whether $(\ME_1)$ clashes with the widely endorsed principle that *ought* implies *can*. As it stands, $(\ME_1)$ can be read as implying that $S$ has an obligation to apply “green” to all green objects, an obligation that cannot possibly be fulfilled (Hattiangadi 2007: 180)[^hattiangadi-2007]. One response to this is to endorse the wide scope reading, $(\ME_1 ''')$, since it allows the subject to discharge her obligation by not meaning *green* by “green”—something that does seem to be in her power. Another response consists in removing the biconditional in $(\ME_1)$, replacing it with a weaker principle (Whiting 2007: 137)[^whiting-2007]:
+A related question is whether $(\textrm{ME}_1)$ clashes with the widely endorsed principle that *ought* implies *can*. As it stands, $(\textrm{ME}_1)$ can be read as implying that $S$ has an obligation to apply “green” to all green objects, an obligation that cannot possibly be fulfilled (Hattiangadi 2007: 180)[^hattiangadi-2007]. One response to this is to endorse the wide scope reading, $(\textrm{ME}_1 ''')$, since it allows the subject to discharge her obligation by not meaning *green* by “green”—something that does seem to be in her power. Another response consists in removing the biconditional in $(\textrm{ME}_1)$, replacing it with a weaker principle (Whiting 2007: 137)[^whiting-2007]:
 
-**$(\ME_2)$**
+**$(\textrm{ME}_2)$**
 
 For any speaker $S$, and any time $t$: if “green” means *green* for $S$ at $t$, then $S$ ought to apply “green” to an object $x$ only if $x$ is green at $t$.
 
-The question has been raised, however, whether $(\ME_2)$ is sufficiently strong to support ME normativity. The trouble is that $(\ME_2)$ does not seem to place any normative constraints on the subject’s behavior. If $x$ is green, it no longer follows that $S$ ought to apply “green” to $x$, whereas if $x$ is not green it just follows that it is not the case that $S$ ought to apply “green” to $x$. The latter, it has been stressed, is distinct from the claim that $S$ ought not to apply “green” to $x$—for instance, it is compatible with it being permissible to apply “green” to $x$ (Bykvist & Hattiangadi 2007: 280)[^bykvist-2007][^hattiangadi-2007]. This means that $(\ME_2)$ fails to support the claim that when $S$ applies a term in a way that is semantically incorrect, then she has done what she ought not do: “semantically incorrect” and “ought not” thus come apart.
+The question has been raised, however, whether $(\textrm{ME}_2)$ is sufficiently strong to support ME normativity. The trouble is that $(\textrm{ME}_2)$ does not seem to place any normative constraints on the subject’s behavior. If $x$ is green, it no longer follows that $S$ ought to apply “green” to $x$, whereas if $x$ is not green it just follows that it is not the case that $S$ ought to apply “green” to $x$. The latter, it has been stressed, is distinct from the claim that $S$ ought not to apply “green” to $x$—for instance, it is compatible with it being permissible to apply “green” to $x$ (Bykvist & Hattiangadi 2007: 280)[^bykvist-2007][^hattiangadi-2007]. This means that $(\textrm{ME}_2)$ fails to support the claim that when $S$ applies a term in a way that is semantically incorrect, then she has done what she ought not do: “semantically incorrect” and “ought not” thus come apart.
 
 In response it has been suggested that “ought” in (ME1) is replaced by a “may”. This allows the normativist to retain the biconditional and yet avoid the troubles caused by the principle that *ought* implies *can*: That an action is correct implies only that one *may* do it, not that one is *obligated* to do it, and there is no principle that *ought* implies *can*. If “green” is true of green objects only then $S$ may apply “green” to an object if and only if it is green, and this is not in conflict with the fact that the subject is not able to apply “green” to every green object there is (Whiting 2009: 544 and 2010: 216; Peregrin 2012: 88)[^peregrin-2012][^whiting-2009][^whiting-2010].
 
@@ -202,7 +202,7 @@ Arguably, a Lewisian convention is not normative; it does, for instance, not see
 
 The connection between meaning and *use* provides another starting point for MD normativism, the thought being that it is not how we are *disposed* to use an expression that determines its meaning, but how we are *supposed* to use it (cf. Glock 2000; Brandom 1994: 159)[^brandom-1994][^glock-2000]. The most common form of MD normativism thus holds that the meanings of linguistic expressions are (at least partially) determined by *rules for their use*. At a minimum, such MD normativism claims that the following is an essential truth about meaning, or more precisely about a linguistic expression $e$’s having a meaning $M$ (for a speaker, or group of speakers, $S$ at a time $t)$:
 
-**$(\MD_R)$**
+**$(\textrm{MD}_R)$**
 
 $e$ means $M$ for $S$ at $t$ only if there is a rule $R$ for the use of $e$ in force for $S$ at $t$.[^note-30]
 
@@ -212,13 +212,13 @@ This idea was famously formulated by Ludwig Wittgenstein, who wrote in his so-ca
 
 It is quite plausible to read Wittgenstein as here espousing a strong version of MD normativism.
 
-$(\MD_R)$ is compatible with claiming that meaning is *solely* a matter of the norms or rules governing the use of linguistic expressions, no matter how they are *actually used* (e.g., Hlobil 2015)[^hlobil-2015], but MD normativism can take less radical forms, too. One might for instance think that speakers’ dispositions to use expressions do play a role in meaning determination, but argue that only a certain kind of disposition is relevant, a kind that can only be specified by means of its normative properties. In this vein, Wedgwood argues more generally that it is only “rational” dispositions that determine intentional content (where rationality is taken to be a normative property; cf. Wedgwood 2007: 167ff; 2009)[^wedgwood-2007]. Normative teleosemantics can be construed as making a similar move: Here, it is those dispositions realizing the biological function of the mechanism of using an expression that determine meaning (where biological functions are taken to be something normative; cf. Millikan 1990, Neander 1995)[^millikan-1990][^neander-1995].
+$(\textrm{MD}_R)$ is compatible with claiming that meaning is *solely* a matter of the norms or rules governing the use of linguistic expressions, no matter how they are *actually used* (e.g., Hlobil 2015)[^hlobil-2015], but MD normativism can take less radical forms, too. One might for instance think that speakers’ dispositions to use expressions do play a role in meaning determination, but argue that only a certain kind of disposition is relevant, a kind that can only be specified by means of its normative properties. In this vein, Wedgwood argues more generally that it is only “rational” dispositions that determine intentional content (where rationality is taken to be a normative property; cf. Wedgwood 2007: 167ff; 2009)[^wedgwood-2007]. Normative teleosemantics can be construed as making a similar move: Here, it is those dispositions realizing the biological function of the mechanism of using an expression that determine meaning (where biological functions are taken to be something normative; cf. Millikan 1990, Neander 1995)[^millikan-1990][^neander-1995].
 
 One might also think that meaning is determined on a non-normative basis, but by a normative principle. Davidson (1970)[^davidson-1970] famously used the claim that meaning and intentional content are determined by the “principle of charity” to argue for a kind of non-reductive naturalism. According to Davidson, speakers essentially are by and large rational and beliefs by their nature “veridical”, i.e., by and large true (Davidson 1986a)[^davidson-1986a]. According to the principle of charity, the best interpretation of a speaker $S$ therefore optimises overall coherence, or rationality, and truth across $S$’s utterances, propositional attitudes, and intentional actions (e.g., Davidson 1973, 1974, 1991; see also Glüer 2011: ch. 3)[^davidson-1973][^davidson-1974][^davidson-1991][^glüer-2011]. Because of its appeal to rationality, the principle of charity has been interpreted as a normative principle, and Davidson as a normativist (see for instance, McDowell 1984; Hornsby 1997: 87; Gampel 1997; Hurley 1998: 5; Glock 2000; Jackman 2004 [Other Internet Resources]; Wedgwood 2007: 161ff; Kriegel 2010; Liebesman 2018)[^gampel-1997][^glock-2000][^hornsby-1997][^hurley-1998][^kriegel-2010][^liebesman-2018][^mcdowell-1984][^wedgwood-2007]. This is controversial, however; it has been argued that its constitutive role in fact prevents the principle of charity from being normative: It determines what meaningful utterances (contentful mental states) *are*, not how anything *should be* or what anyone *should do* (cf. Glüer 2001; Wikforss 2001; Schroeder 2003; Engel 2007: 187ff; for a different argument, see Bilgrami 1992: 102ff.)[^bilgrami-1992][^engel-2007][^glüer-2001][^schroeder-2003][^wikforss-2001]. Quite independently, the claim that rationality is essentially normative is of course itself controversial (cf. Schnädelbach 1990; Kolodny 2005; Broome 2007; Glüer & Wikforss 2013a, 2018)[^broome-2007][^glüer-2018][^glüer-2013a][^glüer-2018-2][^kolodny-2005][^schnädelbach-1990][^wikforss-2018].
 
 Other influential ideas behind MD normativism include Wittgenstein-inspired skepticism towards meanings as “Platonic entities”; in this tradition, meanings and concepts themselves are construed as products of our norms or conventions (cf. for instance, Baker & Hacker 1985: 269ff)[^baker-1985]. Another idea derives from meaning’s psychological role: It has been argued that, since competent speakers are guided in their use of expressions by the knowledge of their meanings, a knowledge that is general in form, such guidance must be construed as guidance by rules (cf., for instance, Boghossian 2008: 489)[^boghossian-2008].
 
-In the next two sections we shall look a little closer at $(\MD_R)$.
+In the next two sections we shall look a little closer at $(\textrm{MD}_R)$.
 
 #### 2.2.1 Meaning Determining Rules or Norms
 
@@ -314,27 +314,27 @@ According to the most common proposal, the normativity of belief derives from th
 
 In response, it has been argued that what is essential to belief is merely that beliefs have contents that are true or false, not that one ought to believe a content if and only if it is true. The appearance of normativity, it is suggested, derives from other sources. For instance, as epistemic agents, we seek truth. And having true beliefs is essential to fulfilling our goals. This just shows that true beliefs have an instrumental value, and fails to support the normativity of belief thesis. Moreover, it is argued, even if it is claimed that truth has a non-instrumental value, the value in question is derived from moral or other values, not from the nature of belief as such (Papineau & Tanney 1999, 2013; Dretske 2000; Davidson 2001a; Horwich 2013; Bergamaschi Ganapini 2021)[^bergamaschi-2021][^davidson-2001a][^dretske-2000][^horwich-2013][^papineau-2013][^papineau-1999].
 
-Questions have also been raised concerning how the norm of belief is to be understood. With respect to meaning the question arose whether $(\ME_1)$ violates the principle that *ought* implies *can*. In the case of belief, a similar worry arises if the norm of belief is formulated in a parallel fashion, by proceeding from the correctness conditions of beliefs to normative consequences:
+Questions have also been raised concerning how the norm of belief is to be understood. With respect to meaning the question arose whether $(\textrm{ME}_1)$ violates the principle that *ought* implies *can*. In the case of belief, a similar worry arises if the norm of belief is formulated in a parallel fashion, by proceeding from the correctness conditions of beliefs to normative consequences:
 
 **(CB)**
 
 The belief that $p$ is correct if and only if $p$.
 
-**$(\NB_1)$**
+**$(\textrm{NB}_1)$**
 
 $ S$ ought to believe that $p$ if and only if $p$.
 
-The trouble is that $(\NB_1)$ implies that $S$ ought to believe everything that is true, an impossible task. This difficulty, it has been argued, is not solved by appealing to a wide-scope reading of “ought” since there are values of $p$ that are such that $S$ could neither bring it about that $p$ is false, nor bring it about that she believes $p$ (Bykvist & Hattiangadi 2007: 284)[^bykvist-2007][^hattiangadi-2007].[^note-45] The most common reaction, instead, is to weaken the norm (Boghossian 2003: 37)[^boghossian-2003]:
+The trouble is that $(\textrm{NB}_1)$ implies that $S$ ought to believe everything that is true, an impossible task. This difficulty, it has been argued, is not solved by appealing to a wide-scope reading of “ought” since there are values of $p$ that are such that $S$ could neither bring it about that $p$ is false, nor bring it about that she believes $p$ (Bykvist & Hattiangadi 2007: 284)[^bykvist-2007][^hattiangadi-2007].[^note-45] The most common reaction, instead, is to weaken the norm (Boghossian 2003: 37)[^boghossian-2003]:
 
-**$(\NB_2)$**
+**$(\textrm{NB}_2)$**
 
 $ S$ ought to believe that $p$ only if $p$.
 
-This norm does not imply that $S$ ought to believe everything that is true, and hence does not put impossible demands on $S$. However, as noted in the discussion of $(\ME_1)$ above, the question arises whether $(\NB_2)$ suffices to provide any real constraints on $S$‘s belief formation. If $p$ is true it does not follow that $S$ ought to believe $p$, and if $p$ is false it merely follows that it is not the case that $S$ ought to believe $p$—not that $S$ ought not to believe $p$ (Bykvist & Hattiangadi 2007: 280)[^bykvist-2007][^hattiangadi-2007].[^note-46] In response, normativists have made the same move as in the case of meaning, and suggested that the “ought” in $(\NB_1)$ is replaced with a “may” (Whiting 2010: 216–217; 2013: 125)[^whiting-2010]. It has been objected that this is too weak since it undermines the fundamental role of the norm of truth when it comes to explaining other evidential and inferential norms (Bykvist & Hattiangadi 2013: 113–114)[^bykvist-2013] and to accounting for some key feature of doxastic deliberation (Sullivan-Bissett & Noordhof 2020)[^sullivan-bissett-2020].[^note-47]
+This norm does not imply that $S$ ought to believe everything that is true, and hence does not put impossible demands on $S$. However, as noted in the discussion of $(\textrm{ME}_1)$ above, the question arises whether $(\textrm{NB}_2)$ suffices to provide any real constraints on $S$‘s belief formation. If $p$ is true it does not follow that $S$ ought to believe $p$, and if $p$ is false it merely follows that it is not the case that $S$ ought to believe $p$—not that $S$ ought not to believe $p$ (Bykvist & Hattiangadi 2007: 280)[^bykvist-2007][^hattiangadi-2007].[^note-46] In response, normativists have made the same move as in the case of meaning, and suggested that the “ought” in $(\textrm{NB}_1)$ is replaced with a “may” (Whiting 2010: 216–217; 2013: 125)[^whiting-2010]. It has been objected that this is too weak since it undermines the fundamental role of the norm of truth when it comes to explaining other evidential and inferential norms (Bykvist & Hattiangadi 2013: 113–114)[^bykvist-2013] and to accounting for some key feature of doxastic deliberation (Sullivan-Bissett & Noordhof 2020)[^sullivan-bissett-2020].[^note-47]
 
 Adopting a different tack the normativist could say that the relevant norms should be understood in terms of the “telos” of belief: Just as a map is a map (giving a correct or incorrect picture of the world) only insofar as it is designed to represent the world, and in this sense ought to represent the world correctly, so a belief can be said to be correct or incorrect only insofar as representing the world belongs to its telos, to what it ought to do. Since this type of “ought” applies to the representing objects (such as maps or beliefs) and not to agents, it is argued, they are not action-guiding and the principle that *ought* implies *can* does not apply (Jarvis 2012)[^jarvis-2012].[^note-48]
 
-Another set of questions concerns the fact that $(\NB_1)$ is an objective norm.[^note-49] Unlike a subjective norm, such as “$S$ ought to believe that $p$ only if $S$ has evidence for $p$”, $(\NB_1)$ does not engage with $S$‘s reasons, her beliefs and desires, and this raises the question of how $(\NB_1)$ can serve to guide our belief formation. Objective norms can guide only via our beliefs, and it has been argued that this raises two worries for $(\NB_1$). In order to be guided by $(\NB_1$), $S$ would have to have a belief about whether $p$ is true. This means, first, that in order to be guided by $(\NB_1$) the subject would already have had to form a belief as to whether $p$ and hence the guidance comes too late; and, second, that whatever conclusion the subject comes to as to whether $p$, the norm tells her to hold that very belief (if she forms the belief that $p$ the norm gives her a reason to believe $p$ and if she forms the belief that not-$p$ the norm gives her a reason to believe not-$p$) (Glüer & Wikforss 2009: 44)[^glüer-2009].[^note-50] It is therefore disputed whether $(\NB_1)$ can be said to be a norm of belief, regulating our belief formation.[^note-51]
+Another set of questions concerns the fact that $(\textrm{NB}_1)$ is an objective norm.[^note-49] Unlike a subjective norm, such as “$S$ ought to believe that $p$ only if $S$ has evidence for $p$”, $(\textrm{NB}_1)$ does not engage with $S$‘s reasons, her beliefs and desires, and this raises the question of how $(\textrm{NB}_1)$ can serve to guide our belief formation. Objective norms can guide only via our beliefs, and it has been argued that this raises two worries for $(\textrm{NB}_1$). In order to be guided by $(\textrm{NB}_1$), $S$ would have to have a belief about whether $p$ is true. This means, first, that in order to be guided by $(\textrm{NB}_1$) the subject would already have had to form a belief as to whether $p$ and hence the guidance comes too late; and, second, that whatever conclusion the subject comes to as to whether $p$, the norm tells her to hold that very belief (if she forms the belief that $p$ the norm gives her a reason to believe $p$ and if she forms the belief that not-$p$ the norm gives her a reason to believe not-$p$) (Glüer & Wikforss 2009: 44)[^glüer-2009].[^note-50] It is therefore disputed whether $(\textrm{NB}_1)$ can be said to be a norm of belief, regulating our belief formation.[^note-51]
 
 Another key challenge to the idea that belief is essentially normative is that belief seems to be subject to multiple normative standards. In addition to the idea that one should only believe what is true or follow the evidence, there are now also several arguments for the claim that at times pragmatic and moral norms govern belief as well and these may be normatively heavier than any epistemic norm at play (Marušić 2011; Reisner 2018; Basu 201; Leary 2017; Rinard 2019)[^leary-2017][^marušić-2011][^rinard-2019][^reisner-2018] . If so, then there are no essential or constitutive normative requirements for belief: though there might be distinctive correctness conditions for belief (as in CB) these do not appear to be genuinely normative or do not seem to explain what “one just plain ought” to believe such and such (Maguire & Woods 2020; Bergamaschi Ganapini 2021)[^bergamaschi-2021][^maguire-2020].
 
@@ -362,7 +362,7 @@ Arguments from concept grasp, again, typically appeal to the idea that there are
 
 Like MD normativism, CD normativism is a foundational claim: Intentional content is (at least partially) metaphysically determined by rules or norms, content facts are, if you will, (at least partially) “grounded” by normative facts. Since the relevant norms or rules govern intentional mental states, the CD normativist typically tries to find a particular kind of state plausibly subject to rules or norms that by the same token (at least partially) determine contents for states of this kind. As truth and inference are intimately connected with both content and belief, the debate focuses on norms for *belief*.
 
-Besides *truth* norms like ($\NB_1)$ and $(\NB_2)$ above, two further kinds of candidate norms of belief have been discussed: *knowledge* norms, and norms of *rationality, justification, or inference*.[^note-54] CD normativism then is the claim that beliefs cannot have content unless rules or norms of at least one of these kinds are in force for them. Strong versions of CD normativism hold that CD norms also determine which contents beliefs have. And again, being in force can roughly be interpreted in three ways: As requiring the subject to *follow* the relevant rule or norm $R$, to *accept $R$* in a sense not requiring (general) following, or as independent of the subject’s attitudes and intentional states towards $R$ (see above, section 2.2.1).
+Besides *truth* norms like ($\textrm{NB}_1)$ and $(\textrm{NB}_2)$ above, two further kinds of candidate norms of belief have been discussed: *knowledge* norms, and norms of *rationality, justification, or inference*.[^note-54] CD normativism then is the claim that beliefs cannot have content unless rules or norms of at least one of these kinds are in force for them. Strong versions of CD normativism hold that CD norms also determine which contents beliefs have. And again, being in force can roughly be interpreted in three ways: As requiring the subject to *follow* the relevant rule or norm $R$, to *accept $R$* in a sense not requiring (general) following, or as independent of the subject’s attitudes and intentional states towards $R$ (see above, section 2.2.1).
 
 As in the case of meaning, CD normativism most often is a form of *guidance normativism* construing belief formation as an essentially rule-guided activity. Those inspired by pragmatism and/or Wittgensteinian anti-platonism might also think of the relevant rules as “of our own making” (Baker & Hacker 1985; Brandom 1994)[^baker-1985][^brandom-1994]. A fairly common idea is that believers follow basic, objective norms such as truth or knowledge norms *by means of* being guided by subjective ones such as the rules of rationality (Boghossian 2003)[^boghossian-2003], but others take subjective rules as basic,[^note-55] or argue that the nature of belief is given by subjective and objective norms in combination (Wedgwood 2007: 162)[^wedgwood-2007].
 
@@ -469,15 +469,15 @@ This is not true, however, of radically quietist readings of Wittgenstein accord
 
 [^note-29]: Another set of questions arises from the commonly held view that normative facts themselves supervene upon or are grounded in non-normative facts. Consequently, even if meaning facts were grounded in normative facts, the latter might be located on some intermediate level of the order of metaphysical determination/grounding. MD normativism thus might come in more or less ambitious forms. For instance, it might just be a claim to the effect that the “immediate” grounds of meaning facts are normative. But it might also try to employ a distinction between levels of determination or grounding that are truly constitutive of a phenomenon and those that are not (cf. M. Greenberg 2005)[^greenberg-2005]. Or it might be combined with the claim that normative facts do not supervene on, or are grounded in, non-normative facts (see also Liebesman 2018)[^liebesman-2018].
 
-[^note-30]: We might have the more ambitious goal of using conditionals like $(\MD_R )$ to *analyze* meaning in terms of (systems of) rules. This would presumably require not only strengthening such conditionals into bi-conditionals, but also specifying the relevant rules in non-semantic terms. That is, we would need to distinguish the meaning determining rules from other rules governing the use of expressions—without using semantic vocabulary. It is not clear that that is possible. For discussion, see Pagin 1987, esp. chapter 2.
+[^note-30]: We might have the more ambitious goal of using conditionals like $(\textrm{MD}_R )$ to *analyze* meaning in terms of (systems of) rules. This would presumably require not only strengthening such conditionals into bi-conditionals, but also specifying the relevant rules in non-semantic terms. That is, we would need to distinguish the meaning determining rules from other rules governing the use of expressions—without using semantic vocabulary. It is not clear that that is possible. For discussion, see Pagin 1987, esp. chapter 2.
 
 [^note-31]: Glock (2000)[^glock-2000] suggests that rules of form (CR) can *indirectly* determine meaning, for instance by taking this form:
 
-**$(\CR_1)$**
+**$(\textrm{CR}_1)$**
 
 In $C$, uttering $s$ counts as saying that $p$,
 
-where $s$ is a sentence. It’s not obvious, however, that such a rule is truly constitutive; it does not seem to create the possibility of performing actions of the relevant kind, i.e., *saying that* $p.$ Rather, saying that $p$ seems to be possible independently of $(\CR_1)$. $(\CR_1)$ only provides one (among many possible) means of performing an action of this kind (cf. Glüer & Pagin 1998: 218f)[^glüer-1998].
+where $s$ is a sentence. It’s not obvious, however, that such a rule is truly constitutive; it does not seem to create the possibility of performing actions of the relevant kind, i.e., *saying that* $p.$ Rather, saying that $p$ seems to be possible independently of $(\textrm{CR}_1)$. $(\textrm{CR}_1)$ only provides one (among many possible) means of performing an action of this kind (cf. Glüer & Pagin 1998: 218f)[^glüer-1998].
 
 [^note-32]: The acceptance required for the rules to be in force sometimes is argued to be very general and/or rather minimal. No particular rule needs to be accepted by, or guide the individual speaker. What is required instead is that their performances are *appropriately assessable* by other speakers (cf. Peregrin 2012; Kiesselbach 2014, 2020; Hlobil 2015 [all taking inspiration from Brandom 1994]; for critical discussion, cf. Kaluziński 2016; Reinikainen 2020)[^brandom-1994][^hlobil-2015][^kaluziński-2016][^kiesselbach-2014][^kiesselbach-2020][^peregrin-2012][^reinikainen-2020].
 
@@ -485,7 +485,7 @@ where $s$ is a sentence. It’s not obvious, however, that such a rule is truly 
 
 [^note-34]: Applying a traditional belief-desire model, Glüer and Pagin (1998) suggest understanding guidance by a rule $R$ in general by means of the following practical syllogism:
 
-**$(\PA_1)$**
+**$(\textrm{PA}_1)$**
 
 I want to do what $R$ requires,
 
@@ -493,11 +493,11 @@ I want to do what $R$ requires,
 
 $R$ requires that I *Φ*,
 
-**$(\PA_2)$**
+**$(\textrm{PA}_2)$**
 
 So, I want to *Φ*,
 
-where $(\PA_i )$ is a pro-attitude (desire, intention, acceptance), and (B) a belief. They also argue that if a meaning determining rule $R$ for an expression $e$ requires $e$ to be used correctly, there is no room for such rules in the explanation of speech acts: If a speaker wants to say that $p$, a rule requiring them to use $e$ correctly not only is of no help, there is no “slot” in the practical syllogism into which it would coherently fit (Glüer & Pagin 1998: 223f)[^glüer-1998]. It would thus seem that if an intentional condition on guidance by meaning determining rules can be integrated into a general model of reasons explanation, an alternative way of doing that is required.
+where $(\textrm{PA}_i )$ is a pro-attitude (desire, intention, acceptance), and (B) a belief. They also argue that if a meaning determining rule $R$ for an expression $e$ requires $e$ to be used correctly, there is no room for such rules in the explanation of speech acts: If a speaker wants to say that $p$, a rule requiring them to use $e$ correctly not only is of no help, there is no “slot” in the practical syllogism into which it would coherently fit (Glüer & Pagin 1998: 223f)[^glüer-1998]. It would thus seem that if an intentional condition on guidance by meaning determining rules can be integrated into a general model of reasons explanation, an alternative way of doing that is required.
 
 [^note-35]: Hlobil (2015)[^hlobil-2015] argues that following a rule $R$ does not require “any *prior or independent* attitude towards $R$” (391, emph. added). The idea seems to be that there are kinds of rule-guided activity where performing the relevant act simply coincides with having the required attitude. The attitude is that of *trying to get it right.* And a case in point, according to Hlobil, is reasoning: “your trying to reason correctly just is your reasoning” (ibid.). But even if every act of reasoning also was an act of trying to reason correctly, one might wonder why we should think that the reverse holds. One might worry, that is, that it is possible to try to reason correctly and yet fail to reason (at all).
 
@@ -537,7 +537,7 @@ Ginsborg’s thought then seems to be that we are *entitled* to our intuitive ju
 
 [^note-44]: Alex Byrne calls this the “pleonastic sense of ‘concept’” (Byrne 2005)[^byrne-2005]. Note the contrast with the meaning of linguistic expressions that this notion of concept induces: On this notion of concept, the connection between a concept and “its meaning” or “its content” is not arbitrary, or even contingent; quite the contrary, a concept would naturally seem to *be* a meaning or a content; the meaning or content of the corresponding linguistic expression. There is here, thus, no route to normativism via arbitrariness; rather, the idea of norms governing the “use” of concepts seems to derive from the idea of essential relations, such as inferential relations, between contents.
 
-[^note-45]: In the case of belief there is also the general question of whether beliefs are voluntary in the first place (Alston 1988; Shah & Velleman 2005; B. Williams 1973; McHugh 2013, 2014; Booth 2917; Bergamaschi Ganapini forthcoming; Vermaire 2022)[^alston-1988][^mchugh-2013][^mchugh-2014][^mchugh-2014-2][^shah-2005][^vermaire-2022][^williams-1973]. If not, the idea that belief is intrinsically prescriptive stands in *prima facie* conflict with the principle that “ought” implies “can”. In this respect, both $(\NB_1)$ and $(\NB_2)$ are, *prima facie*, more problematic than $(\ME_1)$, since the application of expressions is something that is clearly within the voluntary control of $S$ (see Schmidt 2020 for an argument for why responsibility for our attitudes does not require control over them; Côté-Bouchard 2019 for a novel take on this issue)[^côté-bouchard-2019][^schmidt-2020].
+[^note-45]: In the case of belief there is also the general question of whether beliefs are voluntary in the first place (Alston 1988; Shah & Velleman 2005; B. Williams 1973; McHugh 2013, 2014; Booth 2917; Bergamaschi Ganapini forthcoming; Vermaire 2022)[^alston-1988][^mchugh-2013][^mchugh-2014][^mchugh-2014-2][^shah-2005][^vermaire-2022][^williams-1973]. If not, the idea that belief is intrinsically prescriptive stands in *prima facie* conflict with the principle that “ought” implies “can”. In this respect, both $(\textrm{NB}_1)$ and $(\textrm{NB}_2)$ are, *prima facie*, more problematic than $(\textrm{ME}_1)$, since the application of expressions is something that is clearly within the voluntary control of $S$ (see Schmidt 2020 for an argument for why responsibility for our attitudes does not require control over them; Côté-Bouchard 2019 for a novel take on this issue)[^côté-bouchard-2019][^schmidt-2020].
 
 [^note-46]: Another proposal is that the norm of belief is made conditional on $S$ considering whether $p$: “If $S$ considers whether $p$, then $S$ ought to believe $p$ iff $p$ is true” (Wedgwood 2002: 273)[^wedgwood-2002]. This proposal is criticized by Bykvist & Hattiangadi (2007: 281)[^hattiangadi-2007] and Greenberg (2020)[^greenberg-2020]. For a response to Bykvist & Hattiangadi (2007)[^hattiangadi-2007], see Wedgwood (2013)[^wedgwood-2013]. More recently, Greenberg (2020)[^greenberg-2020] has argued for a “conditional truth norm” (initially put forward by McHugh 2012)[^mchugh-2012]: “If one has some doxastic attitude towards $p$, one ought to believe that $p$ if and only if $p$ is true”.
 
@@ -545,11 +545,11 @@ Ginsborg’s thought then seems to be that we are *entitled* to our intuitive ju
 
 [^note-48]: Since the appeal to teleological norms involves the idea that the norms constitutive of a telos *determine* mental content it constitutes a form of CD normativism (see section 3.2).
 
-[^note-49]: So is $(\NB_2)$, of course, and the same questions concerning guidance can be raised with respect to it.
+[^note-49]: So is $(\textrm{NB}_2)$, of course, and the same questions concerning guidance can be raised with respect to it.
 
 [^note-50]: For criticisms of the so-called “no-guidance argument”, cf. Steglich-Petersen 2010; 2013a. For responses, see Glüer & Wikforss 2010b; 2015b.
 
-[^note-51]: It has also been argued that the problem concerning guidance is solved if $(\NB_1)$ is supplemented with the subjective norms of rationality: $(\NB_1)$ guides, but *via* these further norms (Boghossian 2003: 39; Gibbard 2005: 343; Shah 2003: 471; Wedgwood 2002: 282)[^boghossian-2003][^gibbard-2005][^shah-2003][^wedgwood-2002]. See section 3.2 below. For a critical discussion of the appeal to subjective norms in defense of belief normativism see Glüer & Wikforss (2015b).
+[^note-51]: It has also been argued that the problem concerning guidance is solved if $(\textrm{NB}_1)$ is supplemented with the subjective norms of rationality: $(\textrm{NB}_1)$ guides, but *via* these further norms (Boghossian 2003: 39; Gibbard 2005: 343; Shah 2003: 471; Wedgwood 2002: 282)[^boghossian-2003][^gibbard-2005][^shah-2003][^wedgwood-2002]. See section 3.2 below. For a critical discussion of the appeal to subjective norms in defense of belief normativism see Glüer & Wikforss (2015b).
 
 [^note-52]: Note, also, that the argument presupposes that conceptual necessity implies metaphysical necessity. Otherwise it might be asked why the alleged conceptual links between the concepts of content and belief should entail that what is essential to belief is also essential to content.
 

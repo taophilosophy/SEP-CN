@@ -152,7 +152,7 @@ This would cash out to:
 
 And that can hold in two circumstances. Either tomorrow, Alexander will not be in Corinth, but will be the day after. Or, tomorrow, Alexander will not be in Corinth but will be the day after. The Diodorean modal scheme also allows synchronous future contingents, when at some future time (possibly $p$ and possibly not-$p)$:
 
-> $\langle F\rangle$($\Diamond p$ and $\Diamond$not-$p$).
+> $\langle F\rangle$($\unicode{x2B26} p$ and $\unicode{x2B26}$not-$p$).
 
 By substitution, this would result in:
 

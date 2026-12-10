@@ -106,7 +106,7 @@ $$ \neg \neg p \vdash p, $$
 
 nor the following quantifier exchange rule:
 
-$$ \neg \forall x\P[x] \vdash \exists x\neg\P[x]. $$
+$$ \neg \forall x\mathrm{P}[x] \vdash \exists x\neg\mathrm{P}[x]. $$
 
 Without double negation elimination one cannot derive Fitch’s conclusion ‘all truths are known’ (at line 11) from ‘there is not a truth that is unknown’ (line 10). Consider line 10,
 
@@ -152,7 +152,7 @@ This claim is classically, but not intuitionistically, equivalent to the non-omn
 
 $$ \exists p(p \wedge \neg Kp). $$
 
-That is because in intuitionistic logic the quantifier exchange rule, $\neg \forall x\P[x] \vdash \exists x \neg\P[x],$ is not unrestrictedly valid. Importantly the expression of non-omniscience at line $12, \neg \forall p(p \rightarrow Kp)$, is only classically, and not intuitionistically, inconsistent with line $10, \neg \exists p(p \wedge \neg Kp)$. So the intuitionist anti-realist can consistently give expression to the truism that we are non-omniscient (with line 12) while accepting the intuitionistic consequence derived at line 10. In effect, the anti-realist admits both that no truths are unknown and that not all truths are known. The satisfiability of this claim on intuitionistic grounds is demonstrated by Williamson (1988, 1992)[^williamson-1988][^williamson-1992].
+That is because in intuitionistic logic the quantifier exchange rule, $\neg \forall x\mathrm{P}[x] \vdash \exists x \neg\mathrm{P}[x],$ is not unrestrictedly valid. Importantly the expression of non-omniscience at line $12, \neg \forall p(p \rightarrow Kp)$, is only classically, and not intuitionistically, inconsistent with line $10, \neg \exists p(p \wedge \neg Kp)$. So the intuitionist anti-realist can consistently give expression to the truism that we are non-omniscient (with line 12) while accepting the intuitionistic consequence derived at line 10. In effect, the anti-realist admits both that no truths are unknown and that not all truths are known. The satisfiability of this claim on intuitionistic grounds is demonstrated by Williamson (1988, 1992)[^williamson-1988][^williamson-1992].
 
 ### 3.4 The Undecidedness Paradox of Knowability
 
@@ -222,7 +222,7 @@ What are situations? The above example seems to suggest that situations are worl
 
 Making explicit the situation-theoretic distinction between ‘knowing in’ and ‘knowing about’, we may reinterpret the knowability principle: for each statement $p$ and situation $s$, if $p$ is true in $s$ then there is a situation $s^*$ in which it is known that $p$ is true in $s$. Edgington requires of knowability the less general thesis: if $p$ is true in an actual situation $s$ then there is a possible situation $s^*$ in which it is known that $p$ is true in $s$. Call this E-knowability or EKP:
 
-$$\tag{EKP} \A p \rightarrow \Diamond K\A p, $$
+$$\tag{EKP} \mathrm{A} p \rightarrow \Diamond K\mathrm{A} p, $$
 
 where A is the actuality operator which may be read ‘In some actual situation’, and $\Diamond$ is the possibility operator to be read ‘In some possible situation’.
 
@@ -236,11 +236,11 @@ The lesson is this. Since, for some $p, p \wedge \neg Kp$ is actually the case, 
 
 ### 4.2 Problems for Situations
 
-Since the actuality operator *rigidly* designates actual situations, the truth-value of statements of the form $\A p$ will not vary across possible situations. ‘$\A p$’ entails ‘in every situation $\A p$’. Thus, as Edgington is aware, if $\A p$ then it is necessary that $\A p$. This by itself poses a problem for EKP. The criticism is that Edgington’s approach is not general enough. Anyone who is likely to endorse the knowability principle is likely to think that it holds of all truths, not just those necessary truths involving the actuality operator. EKP appears to be a very limited thesis failing to specify an epistemic constraint on contingent truth (Williamson 1987a)[^williamson-1987a].
+Since the actuality operator *rigidly* designates actual situations, the truth-value of statements of the form $\mathrm{A} p$ will not vary across possible situations. ‘$\mathrm{A} p$’ entails ‘in every situation $\mathrm{A} p$’. Thus, as Edgington is aware, if $\mathrm{A} p$ then it is necessary that $\mathrm{A} p$. This by itself poses a problem for EKP. The criticism is that Edgington’s approach is not general enough. Anyone who is likely to endorse the knowability principle is likely to think that it holds of all truths, not just those necessary truths involving the actuality operator. EKP appears to be a very limited thesis failing to specify an epistemic constraint on contingent truth (Williamson 1987a)[^williamson-1987a].
 
 Further criticisms emerge when we attempt to say something informative about what constitutes non-actual knowledge of what is actually the case, so-called transworld knowability. If there is such non-actual knowledge, there is non-actual thought about an actual situation. So the non-actual thinker somehow has a concept of an actual situation. But how is it possible for a non-actual thinker to have a concept that is specifically about situations in this the actual world. It will not do for the thinker to express the thought ‘actually $p$’, since ‘actually’ will designate rigidly only situations in her own world. Moreover, since there is no causal link between the actual world $w_1$ and the relevant non-actual world $w_2$, it is unclear how non-actual thought in $w_2$ can be uniquely about $w_1$ (Williamson, 1987a: 257–258)[^williamson-1987a]. Therefore, it is unclear how there might be non-actual knowledge about what is actually the case.
 
-Of course actual knowledge about the non-actual is no better at singling out worlds. The special problem for the non-actual knower is that the content of her thought must be precisely the content that we grasp when we consider the truth of $\A p$. Being in the actual world we are able to single out this world uniquely. When we consider the truth of $\A p$ our context fixes the content of A specifically. So if it really is $\A p$ that is knowable by a non-actual knower, then it must be $\A p$ that she grasps—that is, it must be the very same concept that we grasp. But how this is possible is precisely the problem.
+Of course actual knowledge about the non-actual is no better at singling out worlds. The special problem for the non-actual knower is that the content of her thought must be precisely the content that we grasp when we consider the truth of $\mathrm{A} p$. Being in the actual world we are able to single out this world uniquely. When we consider the truth of $\mathrm{A} p$ our context fixes the content of A specifically. So if it really is $\mathrm{A} p$ that is knowable by a non-actual knower, then it must be $\mathrm{A} p$ that she grasps—that is, it must be the very same concept that we grasp. But how this is possible is precisely the problem.
 
 Related and additional criticisms of Edgington’s proposal appear in Wright (1987)[^wright-1987], Williamson (1987b; 2000b)[^williamson-1987b][^williamson-2000b] and Percival (1991)[^percival-1991]. Formal developments on the proposal, including points that address some of these concerns appear in Rabinowicz and Segerberg (1994), Lindström (1997)[^lindström-1997], Rückert (2003)[^rückert-2003], Edgington (2010)[^edgington-2010], Fara (2010)[^fara-2010], Proietti and Sandu (2010), and Schlöder (2019)[^schlöder-2019].
 

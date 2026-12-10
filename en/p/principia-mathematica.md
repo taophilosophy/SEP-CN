@@ -52,7 +52,7 @@ As with many works in mathematics, the later progress of the field of symbolic l
 
 Achieving *Principia’s* main goal proved to be a challenge. An initial response among mathematicians and logicians in Germany and Poland was to decry the decline in standards of formal rigor set by Frege. This complaint was voiced by Frege himself, in a letter to Philip Jourdain in 1912:
 
-> …I do not understand the English language well enough to be able to say definitely that Russell’s theory (*Principia Mathematica I*, 54ff) agrees with my theory of functions of the first, second, etc. levels. It does seem so. But I do not understand all of it. It is not quite clear to me what Russell intends with his designation $\phi \bang \hat{x}$. I never know for sure whether he is speaking of a sign or of its content. (Frege 1980: 78)[^frege-1980]
+> …I do not understand the English language well enough to be able to say definitely that Russell’s theory (*Principia Mathematica I*, 54ff) agrees with my theory of functions of the first, second, etc. levels. It does seem so. But I do not understand all of it. It is not quite clear to me what Russell intends with his designation $\phi \mathord{\kern.1em !\kern.1em} \hat{x}$. I never know for sure whether he is speaking of a sign or of its content. (Frege 1980: 78)[^frege-1980]
 
 This claim that the notion of “propositional function” is subject to use-mention confusions has persisted to this day. This entry will present a modernized version of the syntax of PM, combined with an account of the notation for types in the works of Alonzo Church (1974, 1976)[^church-1974][^church-1976]. Modern theories of types allow for a coherent syntax for higher-order languages which many find adequate to meet these objections. The complaint about the formulation of the syntax of PM was repeated and a further difficulty was expressed by Gödel (1944 [1951]) in his influential survey of PM:
 
@@ -163,7 +163,7 @@ As T.S. Eliot points out, the book also did a great deal to promote clarity in t
 
 > how much the work of logicians has done to make of English a language in which it is possible to think clearly and exactly on any subject. The *Principia Mathematica* are perhaps a greater contribution to our language than they are to mathematics. (1927: 291)
 
-The book is also not without some self-deprecating humour. As Blackwell points out (2011: 158, 160), the authors twice poke fun at the length and tedium of the project’s many logical derivations. In Volume I, the authors explain that one cannot list all the non-intensional functions of $\phi \bang \hat{z}$ “because life is too short” (1910 [1925: 73]); and in Volume 3, after over 1,800 pages of dense symbolism, the authors end Part IV, Section D, on Cyclic Families, with the comment,
+The book is also not without some self-deprecating humour. As Blackwell points out (2011: 158, 160), the authors twice poke fun at the length and tedium of the project’s many logical derivations. In Volume I, the authors explain that one cannot list all the non-intensional functions of $\phi \mathord{\kern.1em !\kern.1em} \hat{z}$ “because life is too short” (1910 [1925: 73]); and in Volume 3, after over 1,800 pages of dense symbolism, the authors end Part IV, Section D, on Cyclic Families, with the comment,
 
 > We have given proofs rather shortly in this Section, particularly in the case of purely arithmetical lemmas, of which the proofs are perfectly straightforward, but tedious if written out at length. (1913 [1927: 461])
 
@@ -177,30 +177,30 @@ Readers today (i.e., those who have learned logic in the last few decades of the
 
 #### 4.1.1 Propositional Logic in PM
 
-The system of *propositional logic* of PM can be seen as a system of *sentential logic* consisting of a language and rules of inference. PM contains the first presentation of symbolic logic that deals with propositional logic as a separate theory. Frege had involved quantification from the beginning, while Peano’s system was interpretable as about propositions and classes with some different principles holding for each interpretation. The propositional logic of PM is unusual for modern readers, for various reasons having to do with its origins in Russell’s earlier work on logic. One is that the axioms of propositional logic are not stated using only the primitive connectives of the logic, which are $\lnot$ and $\lor$, but instead only use $\lor$, and $\supset$ which is a defined connective.
+The system of *propositional logic* of PM can be seen as a system of *sentential logic* consisting of a language and rules of inference. PM contains the first presentation of symbolic logic that deals with propositional logic as a separate theory. Frege had involved quantification from the beginning, while Peano’s system was interpretable as about propositions and classes with some different principles holding for each interpretation. The propositional logic of PM is unusual for modern readers, for various reasons having to do with its origins in Russell’s earlier work on logic. One is that the axioms of propositional logic are not stated using only the primitive connectives of the logic, which are ${\mathord{\sim}}$ and $\lor$, but instead only use $\lor$, and $\supset$ which is a defined connective.
 
-In this section we will use *A*, *B*, etc. as meta-linguistic variables for formulas. The formulas constructed from atomic propositions with the connectives are said to express *elementary propositions* to distinguish them from propositions involving quantifiers and propositional functions. The system is organized axiomatically; the axioms, called “primitive propositions” or “Pp”, are presented with the characteristic ‘$\supset$’ of material implication, which is defined with $\lnot$ and $\lor$. The connectives $\amp$ and $\equiv$ are also defined, but not needed in the statements of the axioms. This peculiarity has its origins in Russell’s view from 1903 that
+In this section we will use *A*, *B*, etc. as meta-linguistic variables for formulas. The formulas constructed from atomic propositions with the connectives are said to express *elementary propositions* to distinguish them from propositions involving quantifiers and propositional functions. The system is organized axiomatically; the axioms, called “primitive propositions” or “Pp”, are presented with the characteristic ‘$\supset$’ of material implication, which is defined with ${\mathord{\sim}}$ and $\lor$. The connectives $\mathbin{\&}$ and $\equiv$ are also defined, but not needed in the statements of the axioms. This peculiarity has its origins in Russell’s view from 1903 that
 
 > The propositional calculus is characterized by the fact that all its propositions have as hypothesis and as consequent the assertion of a material implication. (1903: 13)
 
-All of the “primitive propositions” of *The Principles of Mathematics* are stated with only material implication as a primitive connective. The connectives $\amp$,$\lor$ and $\equiv$ are defined as might be expected. The notion of negation, expressed by $\lnot$, is defined using a notion of quantification over propositions ( $\lnot A$ means that *A* implies all propositions). By 1906 Russell had decided to use $\lnot$ as a primitive connective, and no longer used propositional quantifiers, allowing $\supset$ to be defined, while the primitive propositions were still stated with $\supset$ and $\lor$. That the system of propositional logic in PM was the result of an evolution of changes in choices of primitives is mirrored in the choice of theorems that are proved in the first chapters. While most are proved because they will be used later in PM, some remain simply as remants of the earlier systems. In particular PM contains several theorems that were primitive propositions in earlier systems, though not used in what follows. In fact one primitive proposition of PoM, known as “Peirce’s law” ($[(p \supset q )\supset p ] \supset p$) appears to have been proved in an early version of PM as ∗2·7 but simply deleted (and its number not reassigned to another theorem) simply to save space (see Linsky 2016)[^linsky-2016].
+All of the “primitive propositions” of *The Principles of Mathematics* are stated with only material implication as a primitive connective. The connectives $\mathbin{\&}$,$\lor$ and $\equiv$ are defined as might be expected. The notion of negation, expressed by ${\mathord{\sim}}$, is defined using a notion of quantification over propositions ( ${\mathord{\sim}} A$ means that *A* implies all propositions). By 1906 Russell had decided to use ${\mathord{\sim}}$ as a primitive connective, and no longer used propositional quantifiers, allowing $\supset$ to be defined, while the primitive propositions were still stated with $\supset$ and $\lor$. That the system of propositional logic in PM was the result of an evolution of changes in choices of primitives is mirrored in the choice of theorems that are proved in the first chapters. While most are proved because they will be used later in PM, some remain simply as remants of the earlier systems. In particular PM contains several theorems that were primitive propositions in earlier systems, though not used in what follows. In fact one primitive proposition of PoM, known as “Peirce’s law” ($[(p \supset q )\supset p ] \supset p$) appears to have been proved in an early version of PM as ∗2·7 but simply deleted (and its number not reassigned to another theorem) simply to save space (see Linsky 2016)[^linsky-2016].
 
 The notion of truth-functional *semantics* for propositional logic, using the familiar truth tables, and the notion of *completeness* of an axiom system, were not developed until soon after the publication of PM by Bernays (1926)[^bernays-1926]. As a result there is no attempt to find a short list of axioms that will be complete, and so at later stages of the work there is no simple appeal to “tautological consequences” which might be easily justified by semantic considerations.
 
 The language of propositional logic in PM consists of a vocabulary comprising:
 
 * Atomic proposition variables: *p*, *q*, *r*, $p_1$, … (There are no proposition constants.)
-* Sentential connectives. Primitive: $\lnot$ and $\lor$. Defined: $\supset$, $\amp$, $\equiv$.
+* Sentential connectives. Primitive: ${\mathord{\sim}}$ and $\lor$. Defined: $\supset$, $\mathbin{\&}$, $\equiv$.
 * Punctuation: $($, $)$, $[$, $]$, $\{$, $\}$, etc.
 
 The well formed formulas (*wffs*) are defined as follows:
 
 * Atomic proposition variables are *wffs*.
-* If *A* and *B* are *wffs* then so are: $\lnot A$ and $A \lor B$
+* If *A* and *B* are *wffs* then so are: ${\mathord{\sim}} A$ and $A \lor B$
 
 The other familiar connectives are defined:
 
-* Definitions $$\begin{align} \tag*{∗1·01} {A \supset B} & \eqdf \lnot {A \lor B}\\ \tag*{∗3·01} {A \amp B} & \eqdf {\lnot(\lnot A \lor \lnot B})\\ \tag*{∗4·01}({A \equiv B} & \eqdf {(A \supset B) \amp (B \supset A)}\\ \end{align} $$
+* Definitions $$\begin{align} \tag*{∗1·01} {A \supset B} & \mathrel{=_{\textit{df}}} {\mathord{\sim}} {A \lor B}\\ \tag*{∗3·01} {A \mathbin{\&} B} & \mathrel{=_{\textit{df}}} {{\mathord{\sim}}({\mathord{\sim}} A \lor {\mathord{\sim}} B})\\ \tag*{∗4·01}({A \equiv B} & \mathrel{=_{\textit{df}}} {(A \supset B) \mathbin{\&} (B \supset A)}\\ \end{align} $$
 * Axioms $$\begin{align} \tag*{Pp ∗1·2} (p \lor p ) & \supset p\\ \tag*{Pp ∗1·3} q & \supset (p \lor q )\\ \tag*{Pp ∗1·4} (p \lor q ) & \supset (q \lor p)\\ \tag*{Pp ∗1·5} [p \lor ( q \lor r )] & \supset [q \lor ( p \lor r )]\\ \tag*{Pp ∗1·6} ( q \supset r ) & \supset [ (p \lor q ) \supset (p \lor r ) ]\\ \end{align}$$
 
 In 1926 Paul Bernays showed that this could be reduced by one, as axiom 4 (∗1·5) can be proved from the others.
@@ -211,7 +211,7 @@ In 1926 Paul Bernays showed that this could be reduced by one, as axiom 4 (∗1�
 
 The informal statement of a rule of substitution, stated at (PM 98), is easily seen to be a *derived rule*, in that any proof of the formula $A$ can be turned into a proof of $A'$ by making appropriate substitutions of the axioms and repeating all of the proofs leading up to $A$ with those replacements made. However, this sort of meta-theorem is not discussed in PM, where tacitly throughout instances of earlier theorems and definitional equivalents are used in proofs without remark.
 
-In this article sentence letters $p$, $q$, and $r$, are to be interpreted as real variables ranging over propositions, in which case instances would be derived by instantiation from generalizations over all propositions. The announcement in the Introduction, that “after the early part of the work, variable propositions and variable functions will hardly ever occur” (PM 5) and that “the use of propositions as apparent variables requires an apparatus not required elsewhere, …” ($\ast 14 \cdot 3$), thus presumably up to the introduction of classes and relations in extension at $\ast 20$, is not a rejection of all mention of propositions in PM. Rather, theorems with bound propositional variables are to be avoided. We treat the axioms as containing real (free) variables over propositions. For example, consider an instance of a principle, say Taut $\ast 1\cdot 2 \vdash : p \lor p \supset p$. Then where $\lnot p$ “is written in place of $p$, giving $\lnot p \lor \lnot p \supset \lnot p$”, the instance of the axiom comes from first a generalization over $p$ and then instantiation to another propositional term, $\lnot p$ (PM 98). This is form in which the rule of substitution appears.
+In this article sentence letters $p$, $q$, and $r$, are to be interpreted as real variables ranging over propositions, in which case instances would be derived by instantiation from generalizations over all propositions. The announcement in the Introduction, that “after the early part of the work, variable propositions and variable functions will hardly ever occur” (PM 5) and that “the use of propositions as apparent variables requires an apparatus not required elsewhere, …” ($\ast 14 \cdot 3$), thus presumably up to the introduction of classes and relations in extension at $\ast 20$, is not a rejection of all mention of propositions in PM. Rather, theorems with bound propositional variables are to be avoided. We treat the axioms as containing real (free) variables over propositions. For example, consider an instance of a principle, say Taut $\ast 1\cdot 2 \vdash : p \lor p \supset p$. Then where ${\mathord{\sim}} p$ “is written in place of $p$, giving ${\mathord{\sim}} p \lor {\mathord{\sim}} p \supset {\mathord{\sim}} p$”, the instance of the axiom comes from first a generalization over $p$ and then instantiation to another propositional term, ${\mathord{\sim}} p$ (PM 98). This is form in which the rule of substitution appears.
 
 In our notation we follow PM and use $p$ and $q$ rather than schematic letters $A$, $B$, etc. The rule of substitution thus is derived from the tacit use of universal instantiation for propositions. This interpretation of the letters as variables will also assist in the presentation of quantificational logic in PM below. (For a comparison with other systems of propositional logic, however, it is possible to treat the letters $p$ and $q$ as schematic letters.)
 
@@ -277,7 +277,7 @@ Ramsey’s introduction of the simple theory of types was immediately influentia
 
 * (argument) variables: $x_{\mathbf{\tau}}$, $y_{\mathbf{\tau}}$, $z_{\mathbf{\tau}}$, …for each type *τ*
 * *n*-place propositional function variables: $\phi_{\tau}^{n}, \psi_{\tau}^{n}$, …($n \geq 1$), where *τ* is a type symbol. ($R^n,S^n, \ldots$ ($n \geq 1$) for *relations in extension*.) *χ* is used for a higher-order function of functions, as in $\chi (\phi)$, and *Φ* for the next order, as in $\Phi (\chi)$
-* connectives: $\lnot$, $\lor$
+* connectives: ${\mathord{\sim}}$, $\lor$
 * punctuation: $($, $)$, $[$, $]$, $\{$, $\}$, etc.
 * the quantifier symbols: $\forall$ and $\exists$
 * the lambda symbol: *λ*
@@ -302,7 +302,7 @@ We then can define the *well formed formulas* (wffs) and *terms* of quantificati
 * If $\phi_{\tau}^{n}$ is an *n*-place propositional function variable of *r*-type $(\tau_1 \ldots, \tau_n) /k$ and $x_{i} $ for $ ( 0 \leq i \leq n ) $ are terms of of *r*-types $\tau_1 \ldots, \tau_n$, respectively, then $\phi (x_1, \ldots x_n)$ is a *wff*. (The variables $x_n$ are called “argument” variables. They will include *individual variables* of *r*-type *ι*, but also variables of higher types. The variable *φ* can occur as a predicate in $\phi(x)$ and as an argument in $\Psi (\phi)$, and cannot be of type *ι* to occur in a *wff*.)
 * If *x* is a variable of type $ \tau $ and *A* is a *wff* then $\lambda x A$ is a *term* of *r*-type $(\tau)/n$ (where *n* is one more than the highest order of any bound variable in *A* and at least as high as the order of any free variable in *A*).
 * If *x* is an individual variable of type *τ* and *A* is a wff in which *x* occurs $free$ then $\forall x A$ and $\exists x A$ are wffs.
-* If *A* and *B* are wffs, then so are $\lnot A$, $A \amp B$, $A \lor B$, $A \supset B$, and $A \equiv B$. The conventional precedence ordering of connectives will allow for fewer punctuation signs to indicate scope of connectives, thus $A \lor B \supset C$ is read as $( A \lor B) \supset C$
+* If *A* and *B* are wffs, then so are ${\mathord{\sim}} A$, $A \mathbin{\&} B$, $A \lor B$, $A \supset B$, and $A \equiv B$. The conventional precedence ordering of connectives will allow for fewer punctuation signs to indicate scope of connectives, thus $A \lor B \supset C$ is read as $( A \lor B) \supset C$
 
 The comprehension principle for a system of higher-order logic, or set theory, states which formulas express a property or set. Within a type theory this allows for what looks like an “unrestricted” comprehension principle, in that for every well formed expression *A* with a free variable, *x*, there is a property which is satisfied by precisely the entities satisfying the formula. It is the restrictions of types that block the paradoxes, as the problematic formulas “is not a member of itself” and “does not apply to itself” are ruled out by the system of types. The comprehension principle then is characterized by an infinite set of sentences of the form of:
 
@@ -328,9 +328,9 @@ Again, the reader interested in what distinguishes the logicist project in PM ca
 
 The extension to functions of more than one variable is obvious, and below, some applications will employ this extension.
 
-The existential quantifier and the other familiar connectives $\supset$, $\amp$ and $\equiv$ are defined as for propositional logic (in what follows *A* is now an arbitrary (possibly quantificational) formula):
+The existential quantifier and the other familiar connectives $\supset$, $\mathbin{\&}$ and $\equiv$ are defined as for propositional logic (in what follows *A* is now an arbitrary (possibly quantificational) formula):
 
-$$ \tag*{∗10·01} \exists x A \eqdf \lnot \forall x \lnot A $$
+$$ \tag*{∗10·01} \exists x A \mathrel{=_{\textit{df}}} {\mathord{\sim}} \forall x {\mathord{\sim}} A $$
 
 * Axioms of ∗10: All instances of propositional theorems where wffs are uniformly substituted for propositional variables.
 
@@ -366,11 +366,11 @@ The resolution of this in the system of PM is to adopt an axiom which guarantees
 
 Axiom of reducibility:
 
-$$ \tag*{Pp ∗12·1} \forall \psi \exists \phi \forall x_{\tau} [\psi (x) \equiv \phi \bang(x) ] $$
+$$ \tag*{Pp ∗12·1} \forall \psi \exists \phi \forall x_{\tau} [\psi (x) \equiv \phi \mathord{\kern.1em !\kern.1em}(x) ] $$
 
-where $\phi \bang$ is a *predicative function*.
+where $\phi \mathord{\kern.1em !\kern.1em}$ is a *predicative function*.
 
-The exclamation mark “$\bang$” is used in PM to indicate *predicative functions*. In Church’s system of *r*-types this is expressed by saying that the variable *x* is of *r*-type *τ* and *φ* is of *r*-type $(\tau )/1$ and *ψ* is of *r*-type $(\tau) /n$. In other words, *φ* is of the lowest order compatible with its arguments. This notion of predicative functions is taken from the Introduction. In ∗12 Whitehead and Russell propose a narrower conception of predicative function, by which *φ* must be a *matrix*, or function in the definition of which no quantifiers at all appear. See the accompanying entry on [the notation in *Principia Mathematica*.](../p/pm-notation.md)
+The exclamation mark “$\mathord{\kern.1em !\kern.1em}$” is used in PM to indicate *predicative functions*. In Church’s system of *r*-types this is expressed by saying that the variable *x* is of *r*-type *τ* and *φ* is of *r*-type $(\tau )/1$ and *ψ* is of *r*-type $(\tau) /n$. In other words, *φ* is of the lowest order compatible with its arguments. This notion of predicative functions is taken from the Introduction. In ∗12 Whitehead and Russell propose a narrower conception of predicative function, by which *φ* must be a *matrix*, or function in the definition of which no quantifiers at all appear. See the accompanying entry on [the notation in *Principia Mathematica*.](../p/pm-notation.md)
 
 It has seemed to some, beginning with Chwistek 1912 and 1922, and continuing through Copi 1950, that the axiom of reducibility is technically faulty, leading to an inconsistency, or at least redundancy, in the system of PM. Ramsey early on (1925) argued that the supposed contradiction in fact demonstrated that certain predicative functions are indefinable. Church (1976)[^church-1976] confirms this assessment, and uses the presentation of *r*-types we describe here to show rigorously the limitations on what functions are definable in the system of PM.
 
@@ -380,9 +380,9 @@ The interaction of this axiom with the theory of classes in PM will be explained
 
 Contemporary logic follows Frege in treating *identity*, represented by $=$, as a logical notion. In PM the notion of identity is defined following Leibniz as indiscernibility, i.e. indiscernible objects are identical. That is, $\forall \phi ( \phi x \equiv \phi y) \supset x = y$. But since the axiom of reducibility guarantees that if there is any type of function on which *x* and *y* differ, they will differ on some predicative function, PM uses the following definition of identity:
 
-$$ \tag*{∗13·01} x_{\tau} = y_{\tau} \eqdf \forall \phi [ \phi \bang (x) \supset \phi \bang(y) ], $$
+$$ \tag*{∗13·01} x_{\tau} = y_{\tau} \mathrel{=_{\textit{df}}} \forall \phi [ \phi \mathord{\kern.1em !\kern.1em} (x) \supset \phi \mathord{\kern.1em !\kern.1em}(y) ], $$
 
-for $\phi \bang$ a predicative function.
+for $\phi \mathord{\kern.1em !\kern.1em}$ a predicative function.
 
 In contemporary systems of logic an axiom or rule of inference allows that if $x = y$, then for any predicate *φ*, $\phi x \equiv \phi y$. In other words, identicals are indiscernible. The given definition of identity only suffices if it is not possible that entities *x* and *y* which share all predicative properties, cannot be distinguished by some property of a higher order. The axiom of reducibility guarantees that *x* and *y* sharing properties of any given higher order will entail sharing predicative properties, and so by the definition of identity, $x = y$.
 
@@ -396,49 +396,49 @@ Definite descriptions are expressions of the form “the *φ*” which occur in 
 
 Contextual definition of Definite Descriptions
 
-$$ \tag*{∗14·01} \psi ( \imath x \phi (x) ) \eqdf \exists x \forall y \{ [ \phi ( y) \equiv y = x ] \amp \psi (x)\} $$
+$$ \tag*{∗14·01} \psi ( \imath x \phi (x) ) \mathrel{=_{\textit{df}}} \exists x \forall y \{ [ \phi ( y) \equiv y = x ] \mathbin{\&} \psi (x)\} $$
 
-The use of the expression $\eqdf$, which makes it appear that both flanking expressions are terms, disguises the fact that in this case of a “contextual definition” what occurs on each side are formulas, the right hand side replacing the left hand side, thus “eliminating” the definite description.
+The use of the expression $\mathrel{=_{\textit{df}}}$, which makes it appear that both flanking expressions are terms, disguises the fact that in this case of a “contextual definition” what occurs on each side are formulas, the right hand side replacing the left hand side, thus “eliminating” the definite description.
 
 To distinguish the two readings of the expression “The present King of France is not bald”, according to the “scope” of the description (with respect to negation), PM uses a “scope indicator” $ [ \imath x \phi ( x )]$ before the formula from which the description is to be eliminated by the definition above. Symbolize “The present King of France” as $\imath x K(x)$ and “*x* is bald” as $ B(x)$, and the two readings will be symbolized as:
 
-$$ [\imath x K(x)] \lnot B(\imath x K(x)), $$
+$$ [\imath x K(x)] {\mathord{\sim}} B(\imath x K(x)), $$
 
 which, eliminating the description by definition, becomes:
 
-$$ \exists x \forall y \{ [K(x) \equiv y = x ] \amp \lnot B(x) \} $$
+$$ \exists x \forall y \{ [K(x) \equiv y = x ] \mathbin{\&} {\mathord{\sim}} B(x) \} $$
 
 which is the reading on which there is exactly one present King of France and he is not bald, and:
 
-$$\lnot [\imath x K(x)]B(\imath x K(x)),$$
+$${\mathord{\sim}} [\imath x K(x)]B(\imath x K(x)),$$
 
 which, eliminating the description by definition, becomes:
 
-$$ \lnot ( \exists x \forall y \{ [K(x) \equiv y = x ] \amp B(x) \} )$$
+$$ {\mathord{\sim}} ( \exists x \forall y \{ [K(x) \equiv y = x ] \mathbin{\&} B(x) \} )$$
 
-The latter is the reading on which it is not the case that there is one and only one present King of France and he is bald. That may be true if there is not exactly one present King of France, as is actually the case, as France has no King. In such a case the description is not “proper”, which is expressed with a special symbol in PM, $E\bang$, defined as:
+The latter is the reading on which it is not the case that there is one and only one present King of France and he is bald. That may be true if there is not exactly one present King of France, as is actually the case, as France has no King. In such a case the description is not “proper”, which is expressed with a special symbol in PM, $E\mathord{\kern.1em !\kern.1em}$, defined as:
 
 *proper description*
 
-$$ \tag*{∗14·02} E\bang (\imath x \phi (x)) \eqdf \exists x \forall y [ \phi (y) \equiv y = x ] $$
+$$ \tag*{∗14·02} E\mathord{\kern.1em !\kern.1em} (\imath x \phi (x)) \mathrel{=_{\textit{df}}} \exists x \forall y [ \phi (y) \equiv y = x ] $$
 
 In theorem ∗14·3 we find one of the rare occurrences of bound variables ranging over propositions *p* and *q* of functions that are not predicative. (Suppose that *p* and *q* are of some *r*-type $()/n$ and *f* is a function of those propositions, *f* might have *r*-type $(()/n)/m$ for $m, n > 1$.) Here we also see an occurrence of a formula $\imath x \phi (x)$ in subject position expressing a proposition as an argument of such a function. These expressions do not figure in theorems later in PM and only occasionally in the introductory material of some sections. Theorem ∗14·3 asserts that in truth-functional contexts the scope of a (proper) description does not affect the truth value of a proposition in which it occurs:
 
-$$ \tag*{∗14·3} \begin{align} \{ \forall p \forall q [ ( p \equiv q ) \supset (\Phi(p) \equiv \Phi(q) )] \amp E\bang ( \imath x \phi(x) ) \} \supset \\ \{ \Phi [\imath x \phi (x) ]\chi(\imath x \phi (x) )\equiv [\imath x \phi (x)] \Phi(\chi(\imath x \phi (x ))) \} \end{align} $$
+$$ \tag*{∗14·3} \begin{align} \{ \forall p \forall q [ ( p \equiv q ) \supset (\Phi(p) \equiv \Phi(q) )] \mathbin{\&} E\mathord{\kern.1em !\kern.1em} ( \imath x \phi(x) ) \} \supset \\ \{ \Phi [\imath x \phi (x) ]\chi(\imath x \phi (x) )\equiv [\imath x \phi (x)] \Phi(\chi(\imath x \phi (x ))) \} \end{align} $$
 
 This theorem is another indication of the way in which the philosophical basis of PM, with its propositional functions that are intensional, is left behind as the mathematical content of PM is introduced with the definition of classes in the next sections.
 
 ##### The “No-Classes” Theory of Classes
 
-The theory of sets (*classes*) in PM is based on a number of contextual definitions, similar in some ways to the theory of descriptions. In what follows we will occasionally use the expression “class” for the PM notion, to remind the reader of the differences between this and an axiomatic theory of sets, such as ZF: not to indicate that these are “proper classes” in the sense used in ZF or VGB class theory, but to indicate an expression that does not define a set, such as $\{ x \mid x = x \}$, which is true of the *universe* $\rV$ and so too “large” to be a set.
+The theory of sets (*classes*) in PM is based on a number of contextual definitions, similar in some ways to the theory of descriptions. In what follows we will occasionally use the expression “class” for the PM notion, to remind the reader of the differences between this and an axiomatic theory of sets, such as ZF: not to indicate that these are “proper classes” in the sense used in ZF or VGB class theory, but to indicate an expression that does not define a set, such as $\{ x \mid x = x \}$, which is true of the *universe* $\mathrm{V}$ and so too “large” to be a set.
 
 The basic definition eliminates terms for classes from contexts in which they occur, just as the theory of definite descriptions eliminates descriptions occuring in the positions of terms:
 
 Contextual definition of classes
 
-$$ \phi \{x \mid \psi (x) \} \eqdf \exists \chi \left [ \begin{split} \forall x [ \chi \bang (x) \equiv \psi (x) ] \\ {} \amp \phi (\lambda x \chi (x)) \end{split} \right] \tag*{∗20·01} $$
+$$ \phi \{x \mid \psi (x) \} \mathrel{=_{\textit{df}}} \exists \chi \left [ \begin{split} \forall x [ \chi \mathord{\kern.1em !\kern.1em} (x) \equiv \psi (x) ] \\ {} \mathbin{\&} \phi (\lambda x \chi (x)) \end{split} \right] \tag*{∗20·01} $$
 
-for $\chi \bang$ a predicative function.
+for $\chi \mathord{\kern.1em !\kern.1em}$ a predicative function.
 
 In other words, an expression seeming to attribute the property *φ* to a class $\{x \mid \psi (x) \}$ is true if and only if there is some predicative property *χ*, which is co-extensive with *ψ*, which really has the property *φ*.
 
@@ -446,33 +446,33 @@ The notion of membership ($\in$) which is the one non-logical relation symbol of
 
 Definition of $\in$
 
-$$ \tag*{∗20·02} x \in \phi \eqdf \phi \bang (x) $$
+$$ \tag*{∗20·02} x \in \phi \mathrel{=_{\textit{df}}} \phi \mathord{\kern.1em !\kern.1em} (x) $$
 
 for *φ* a predicative function.
 
-The principal role of this “no-classes” theory of classes, as it is called, is to show how the theory of types resolves the paradoxes that had afflicted the naive theory of classes in *The Principles of Mathematics* and was seen by Russell to afflict Frege’s theory. After these foundational sections, all the individual variables that appear in PM should be seen as ranging over classes (and, as will be explained below, the relation symbols are to be interpreted as ranging over relations in extension). The paradoxes appear in different forms, as seen in the Introduction to PM, but the resolution of the paradox of “the class of all classes which do not belong to themselves”, which appears in Russell’s initial letter to Frege, will be used as our example. This class, which leads directly to a contradiction, would appear in contemporary notation as $\{ x \mid x \notin x \}$. The paradox arises when one asks whether that class is a member of itself or not. The expression that it is a member of itself $\{ x \mid x \notin x \} \in \{ x \mid x \notin x \}$ will have two class expressions to be eliminated by the first definition, and then several uses of the relation symbol $\in$ which will also be eliminated. In the end there will be an expression $\lnot (\phi_{\tau} \in \psi_{\tau})$, which is not legitimate, since this is not well-formed for any ${\tau}$. A function must be of a higher order than its arguments.
+The principal role of this “no-classes” theory of classes, as it is called, is to show how the theory of types resolves the paradoxes that had afflicted the naive theory of classes in *The Principles of Mathematics* and was seen by Russell to afflict Frege’s theory. After these foundational sections, all the individual variables that appear in PM should be seen as ranging over classes (and, as will be explained below, the relation symbols are to be interpreted as ranging over relations in extension). The paradoxes appear in different forms, as seen in the Introduction to PM, but the resolution of the paradox of “the class of all classes which do not belong to themselves”, which appears in Russell’s initial letter to Frege, will be used as our example. This class, which leads directly to a contradiction, would appear in contemporary notation as $\{ x \mid x \notin x \}$. The paradox arises when one asks whether that class is a member of itself or not. The expression that it is a member of itself $\{ x \mid x \notin x \} \in \{ x \mid x \notin x \}$ will have two class expressions to be eliminated by the first definition, and then several uses of the relation symbol $\in$ which will also be eliminated. In the end there will be an expression ${\mathord{\sim}} (\phi_{\tau} \in \psi_{\tau})$, which is not legitimate, since this is not well-formed for any ${\tau}$. A function must be of a higher order than its arguments.
 
 The effect of these two definitions is to demonstrate that classes fall into a simple theory of types, and while subject to these type restrictions, all of the inferences involving class expressions observe classical quantification theory as stated in ∗10 above. The definitions of existential and universal quantification are simple. Note that Russell uses Greek letters (*α*, *β*,…) to range over classes:
 
 Definition of quantification over “all classes”
 
-$$ \tag*{∗20·07} \forall \alpha \chi (\alpha) \eqdf \forall \phi \chi ( \{ x \mid \phi \bang(x) \})$$
+$$ \tag*{∗20·07} \forall \alpha \chi (\alpha) \mathrel{=_{\textit{df}}} \forall \phi \chi ( \{ x \mid \phi \mathord{\kern.1em !\kern.1em}(x) \})$$
 
-for $\phi \bang$ a predicative function.
+for $\phi \mathord{\kern.1em !\kern.1em}$ a predicative function.
 
 Definition of quantification over “some classes”
 
-$$ \tag*{∗20·071} \exists \alpha \chi ( \alpha ) \eqdf \exists \phi \chi \{ x \mid \phi \bang(x) \}$$
+$$ \tag*{∗20·071} \exists \alpha \chi ( \alpha ) \mathrel{=_{\textit{df}}} \exists \phi \chi \{ x \mid \phi \mathord{\kern.1em !\kern.1em}(x) \}$$
 
-for $\phi \bang$ a predicative function.
+for $\phi \mathord{\kern.1em !\kern.1em}$ a predicative function.
 
 The definition of $\in$ is extended to classes without change:
 
 Definition of membership of a class in a function
 
-$$ \tag*{∗20·07} \alpha \in \psi \eqdf \psi \bang ( \alpha) $$
+$$ \tag*{∗20·07} \alpha \in \psi \mathrel{=_{\textit{df}}} \psi \mathord{\kern.1em !\kern.1em} ( \alpha) $$
 
-for $\psi \bang$ a predicative function.
+for $\psi \mathord{\kern.1em !\kern.1em}$ a predicative function.
 
 The remainder of ∗20 consists of theorems proving that the theorems of quantificational logic developed in ∗10 apply as well to expressions about classes, with the “Greek” variables $\alpha, \beta, \ldots$ in the place of individual variables $x, y, \ldots$. Because formulas with Greek variables look and behave the same as individual variables with respect to quantificational logic, it is possible to overlook the interaction of the theory of classes with the theory of types. As Gödel points out in the passage quoted above (Gödel 1944 [1951: 126])[^gödel-1944], the “contextual definitions” of class variables *α*, *β*, etc. do not specify the elimination of class abstracts from all possible contexts, and in particular those that talk about classes. Linsky (2004)[^linsky-2004] argues that PM has no notation for classes of propositional functions to distinguish them from classes of classes, although one could be added. This is another indication of the turn in PM after the intial sections (up to ∗21) to an extensional system of classes and relations.
 
@@ -516,7 +516,7 @@ As presented in PM, however, the no-classes theory differs significantly from ZF
 
 Contextual definition of a relation in extension
 
-$$ \phi \{x ; y \mid \psi (x,y) \} \eqdf \exists \chi \left[ \begin{split} \forall x \forall y [ \chi \bang (x,y) \equiv \psi (x,y)] \\ {} \amp \phi ( \lambda x \lambda y \: \chi (x,y)) \end{split} \right ] \tag*{∗20·01} $$
+$$ \phi \{x ; y \mid \psi (x,y) \} \mathrel{=_{\textit{df}}} \exists \chi \left[ \begin{split} \forall x \forall y [ \chi \mathord{\kern.1em !\kern.1em} (x,y) \equiv \psi (x,y)] \\ {} \mathbin{\&} \phi ( \lambda x \lambda y \: \chi (x,y)) \end{split} \right ] \tag*{∗20·01} $$
 
 (Note: The use of this unusual notation $\phi \{x; y \mid \psi (x,y) \}$ in this one definition is meant to avoid the implication that a relation is interpreted as a set of ordered pairs that would be represented by the contemporary notation $\phi \{\langle x,y \rangle \mid \psi (x,y) \}$. The PM notation for propositional functions, as in $\phi \hat{x}$, uses a caret over the variable where we would write $\lambda x \phi(x)$. The PM notation for a class is $\hat{x} \phi (x)$. A two-place propositional function is identified with variables also with carets: $\phi (\hat{x} \hat{y})$ and the corresponding relation $\hat{x} \hat{y} \phi (x,y)$. This notation does not identify relations as classes of ordered pairs, and that is how our blend of PM and contemporary notation in $\phi \{x ; y \mid \psi (x,y) \}$ is to be taken.)
 
@@ -530,45 +530,45 @@ It is certainly true that the remainder of PM is devoted to the theory of indivi
 
 Our interpretation of this change in attention to classes and relations indicated by the shift in notation is that it indicates the extent to which the solution to the paradoxes, which required a ramified theory of (possibly intensional) propositional functions, may have superseded a logic based on an unproblematic notion of class and mathematical functions and relations between them, which appeared in the body of *The Principles of Mathematics* before Russell’s attention was drawn to the paradoxes. In the summary of the later sections of PM that follows below, it will appear that in fact the symbolic development follows very closely that of PoM from ten years earlier. While we do not know much about the order in which sections of PM were composed, it will appear from this change of attention from propositional functions to classes and relations, that the later parts are in fact an earlier stratum in the conceptual development of the project that started out as a symbolic “Volume II” to follow PoM.
 
-To remind the reader of the change from talking of propositional functions to relations in extension, two further notational alterations are introduced. Greek letters such as *α*, *β*, etc. , will be used as variables for ranging over classes as well. The individual variables which are ambiguous with respect to type, “typically ambiguous”, will now also range over classes. A function *φ* of two variables *x* and *y* is indicated with the arguments in parentheses after the function variable: $\phi(x, y)$. A two-place relation *R* holding between *x* and *y* is written $x \relR y$, with the *R* in “infix” position. The obvious limitation of this notation is that it is not readily extended to three-place relations, adding a third variable, say *z*. We will follow the practice in PM and write $x \relR y$ for binary relations. PM only requires binary relations for most of the three volumes, although the projected volume IV on geometry would need a notation for “*x* is between *y* and *z*”, as can be seen from Henry Sheffer’s unpublished notes from Russell’s lectures on geometry from 1910 at Cambridge. There he uses the notation $y\rels{B}(x,y)$ which blends the two styles.
+To remind the reader of the change from talking of propositional functions to relations in extension, two further notational alterations are introduced. Greek letters such as *α*, *β*, etc. , will be used as variables for ranging over classes as well. The individual variables which are ambiguous with respect to type, “typically ambiguous”, will now also range over classes. A function *φ* of two variables *x* and *y* is indicated with the arguments in parentheses after the function variable: $\phi(x, y)$. A two-place relation *R* holding between *x* and *y* is written $x \mathord{R} y$, with the *R* in “infix” position. The obvious limitation of this notation is that it is not readily extended to three-place relations, adding a third variable, say *z*. We will follow the practice in PM and write $x \mathord{R} y$ for binary relations. PM only requires binary relations for most of the three volumes, although the projected volume IV on geometry would need a notation for “*x* is between *y* and *z*”, as can be seen from Henry Sheffer’s unpublished notes from Russell’s lectures on geometry from 1910 at Cambridge. There he uses the notation $y\mathord{B}(x,y)$ which blends the two styles.
 
 ##### The Algebra of Classes
 
-The notions of the subset relation and the intersection and union of sets are defined in PM exactly as they are now (albeit with different terminology). The complement of a set and the universal class $\rV$are not allowed in set theory, and are rejected as “proper classes”. In PM, as they only are a set of entities of a given type *τ*, they form a set of the next higher type, $(\tau)/1$. The complement of a set of a given type is the set of all entities (of that type) that are not in the set. Each empty set will be the complement of the universal set (of a given type *τ* ) and so there will be the empty set of type *τ*.
+The notions of the subset relation and the intersection and union of sets are defined in PM exactly as they are now (albeit with different terminology). The complement of a set and the universal class $\mathrm{V}$are not allowed in set theory, and are rejected as “proper classes”. In PM, as they only are a set of entities of a given type *τ*, they form a set of the next higher type, $(\tau)/1$. The complement of a set of a given type is the set of all entities (of that type) that are not in the set. Each empty set will be the complement of the universal set (of a given type *τ* ) and so there will be the empty set of type *τ*.
 
-$$ \begin{align} \alpha \subseteq \beta & \eqdf \forall x (x \in \alpha \supset x \in \beta) \tag*{∗22·01}\\ \alpha \cap \beta & \eqdf \{x \mid ( x \in \alpha \amp x \in \beta ) \tag*{∗22·02}\\ \alpha \cup \beta & \eqdf \{ x \mid (x \in \alpha \lor x \in \beta ) \tag*{∗22·03}\\ \end{align} $$
+$$ \begin{align} \alpha \subseteq \beta & \mathrel{=_{\textit{df}}} \forall x (x \in \alpha \supset x \in \beta) \tag*{∗22·01}\\ \alpha \cap \beta & \mathrel{=_{\textit{df}}} \{x \mid ( x \in \alpha \mathbin{\&} x \in \beta ) \tag*{∗22·02}\\ \alpha \cup \beta & \mathrel{=_{\textit{df}}} \{ x \mid (x \in \alpha \lor x \in \beta ) \tag*{∗22·03}\\ \end{align} $$
 
-The type subscript *τ* is added below as a reminder that the notions of universal set $\rV$ and complement are each with regard to a given type (and so an empty set $\emptyset$ will recur in each type.)
+The type subscript *τ* is added below as a reminder that the notions of universal set $\mathrm{V}$ and complement are each with regard to a given type (and so an empty set $\emptyset$ will recur in each type.)
 
-$$ \begin{align} - \alpha &\eqdf \{ x_{\tau} \mid \lnot (x \in \alpha )\}\tag*{∗22·04}\\ {\alpha - \beta} & \eqdf {\alpha \cap {- \beta}}\tag*{∗22·05}\\ \end{align} $$
+$$ \begin{align} - \alpha &\mathrel{=_{\textit{df}}} \{ x_{\tau} \mid {\mathord{\sim}} (x \in \alpha )\}\tag*{∗22·04}\\ {\alpha - \beta} & \mathrel{=_{\textit{df}}} {\alpha \cap {- \beta}}\tag*{∗22·05}\\ \end{align} $$
 
 ##### The Universal Class and the Empty Class
 
-$$\tag*{∗24·01} \rV_{\tau + 1} \eqdf \{ x_{\tau} \mid (x = x) \} $$
+$$\tag*{∗24·01} \mathrm{V}_{\tau + 1} \mathrel{=_{\textit{df}}} \{ x_{\tau} \mid (x = x) \} $$
 
-The subscript on ‘$\rV$’ indicates that the universe of classes of a given (simple) type *τ* will be a member of the next type. There is no class of all classes of whatever type. This is in common with axiomatic set theory which holds that there is no set of all sets.
+The subscript on ‘$\mathrm{V}$’ indicates that the universe of classes of a given (simple) type *τ* will be a member of the next type. There is no class of all classes of whatever type. This is in common with axiomatic set theory which holds that there is no set of all sets.
 
-$$\tag*{∗24·02} \emptyset_{\tau} \eqdf - \rV_{\tau} $$
+$$\tag*{∗24·02} \emptyset_{\tau} \mathrel{=_{\textit{df}}} - \mathrm{V}_{\tau} $$
 
 ##### Mathematical Functions in PM
 
 The logic of PM is based on *propositions*, *propositional functions* and *relations in extension*, unlike Frege’s which deals with objects, in particular, truth values, and functions, with the special case of concepts, which are functions from objects to truth values. PM reduces mathematical functions to “functional relations” in a way that is familiar from elementary courses. If there is a binary relation which has a unique second argument for each first argument, i.e.,
 
-$$\forall x \exists y [x \relR y \amp \forall z (x \relR z \supset z = y)]$$
+$$\forall x \exists y [x \mathord{R} y \mathbin{\&} \forall z (x \mathord{R} z \supset z = y)]$$
 
 then one can introduce a new function symbol $f_R$, such that
 
-$$\forall x \forall y (x\relR y \equiv f_R(x) = y).$$
+$$\forall x \forall y (x\mathord{R} y \equiv f_R(x) = y).$$
 
 Similarly for an $n+1$ -place relation for each $x_1$, …, $x_n$ there is a unique *y* such that $R(x_1, \ldots, x_n, y)$, then one can introduce an *n*-place function *g* mapping $x_1, \ldots, x_n$ onto *y*. In PM the expressions for mathematical functions are definite descriptions, referring to the last argument of a relation as the “value” of the function described by that relation. We will use the expression $f_R$ to refer to the functional term referring to the function derived from a relation *R*. PM uses the explicit definite description “the *R* of *y*” (written $ R`y $ ) where we would use the functional expression $f_R$. The definition of a *monadic functional term* then is:
 
-$$ \tag*{∗30·01} f_Ry \eqdf (\imath x)(x \relR y) $$
+$$ \tag*{∗30·01} f_Ry \mathrel{=_{\textit{df}}} (\imath x)(x \mathord{R} y) $$
 
 with the general form for an *n*-place functional term *g* derived from an $n+1$ -place relation *S* (following Russell’s notation in lectures):
 
-$$g_S(x_1, \ldots, x_n) \eqdf (\imath y )(x_1 S x_2, \ldots, x_n, y)$$
+$$g_S(x_1, \ldots, x_n) \mathrel{=_{\textit{df}}} (\imath y )(x_1 S x_2, \ldots, x_n, y)$$
 
-(The diligent reader will find that this presentation does not follow PM exactly. The example “the father of” based on a relation *R* expressing “*x* is the father of *y*” would make “the *R* of *x*” actually refer to the unique *x* which is the father of *y*, and so what has been explained above is appropriate to the *converse* of that relation, $\relbR$. The practice of reading the argument of a relational function as the *x* and the value as the *y* is so well established that we have taken a liberty with the actual definitions in PM.)
+(The diligent reader will find that this presentation does not follow PM exactly. The example “the father of” based on a relation *R* expressing “*x* is the father of *y*” would make “the *R* of *x*” actually refer to the unique *x* which is the father of *y*, and so what has been explained above is appropriate to the *converse* of that relation, $\mathord{\breve{R}}$. The practice of reading the argument of a relational function as the *x* and the value as the *y* is so well established that we have taken a liberty with the actual definitions in PM.)
 
 Recall that from this point on in PM, the relations are to be considered as “relations in extension” and so it is easy to see how one can treat the relations as ordered $n+1$-tuples of which the last member is unique given the first *n* arguments. In particular, a monadic function *f* can be seen in the familiar way as a set of ordered pairs (of $\langle x, f_R(x) \rangle$) for each argument *x* in the domain of the function.
 
@@ -576,17 +576,17 @@ Given the treatment of “relations” as “relations in extension” it is no 
 
 ##### The Converse of a Relation
 
-$$ \tag*{∗31·02} {\relbR} = \{\lambda x \lambda y (y \relR x)\} $$
+$$ \tag*{∗31·02} {\mathord{\breve{R}}} = \{\lambda x \lambda y (y \mathord{R} x)\} $$
 
 or, in terms of pairs:
 
-$${\relbR} = \{ \langle x, y \rangle \mid (y \relR x) \}$$
+$${\mathord{\breve{R}}} = \{ \langle x, y \rangle \mid (y \mathord{R} x) \}$$
 
 ##### Domains, Ranges and Fields of Relations
 
 The notions of the *domain*, *range*, and *field* of a relation are also given a contemporary definition (and so also the notions of the *domain*, *range* and *field* of a function).
 
-$$ \begin{align} \tag*{∗33·11} \Domain \; R &\eqdf \{x \mid \exists y ( x \relR y ) \}\\ \tag*{∗33·111} \Range \; R &\eqdf \{y \mid \exists x (x \relR y) \}\\ \tag*{∗33·112} Field \; R &\eqdf \{x \mid \exists y (x \relR y \vee y \relR x ) \} \\ \end{align} $$
+$$ \begin{align} \tag*{∗33·11} \textit{Domain} \; R &\mathrel{=_{\textit{df}}} \{x \mid \exists y ( x \mathord{R} y ) \}\\ \tag*{∗33·111} \textit{Range} \; R &\mathrel{=_{\textit{df}}} \{y \mid \exists x (x \mathord{R} y) \}\\ \tag*{∗33·112} Field \; R &\mathrel{=_{\textit{df}}} \{x \mid \exists y (x \mathord{R} y \vee y \mathord{R} x ) \} \\ \end{align} $$
 
 Note that it is possible that a relation can have its domain in one type and range in another. This adds complications in the theory of cardinal numbers when a relation of similarity (equinumerosity) holds between classes of different types. (See the discussion of ∗100 below.)
 
@@ -594,29 +594,29 @@ Note that it is possible that a relation can have its domain in one type and ran
 
 The *composition* of relations *R* and *S* is called their *relative product* and uses a different symbol $R\mid S$ where we write $R \circ S$:
 
-$$ \tag*{∗34·01} R \circ S \eqdf \lambda x \lambda z \{ \exists y ( x \relR y \amp y \relS z ) \} $$
+$$ \tag*{∗34·01} R \circ S \mathrel{=_{\textit{df}}} \lambda x \lambda z \{ \exists y ( x \mathord{R} y \mathbin{\&} y \mathord{S} z ) \} $$
 
 ##### Restricted Relations
 
 The *restriction* of (the *range* of) a relation *R* to a particular class *β* is defined this way: :
 
-$$ \tag*{∗35·02} R \upharpoonright \beta \eqdf \lambda x \lambda y (x \relR y \amp y \in \beta) $$
+$$ \tag*{∗35·02} R \upharpoonright \beta \mathrel{=_{\textit{df}}} \lambda x \lambda y (x \mathord{R} y \mathbin{\&} y \in \beta) $$
 
-In his survey of PM, Quine (1951: 155)[^quine-1951] complains that these last 100 pages of Part I are occupied with proving theorems relating redundant definitions of the same notions. Thus PM defines the notion of domain and range and then introduces notions that again define the same classes, which are then proved to be equivalent. PM defines the notation of ‘$R\pmdq\beta$’ to be read as “the terms which have the relation *R* to members of *β*” and uses the example:
+In his survey of PM, Quine (1951: 155)[^quine-1951] complains that these last 100 pages of Part I are occupied with proving theorems relating redundant definitions of the same notions. Thus PM defines the notion of domain and range and then introduces notions that again define the same classes, which are then proved to be equivalent. PM defines the notation of ‘$R``\beta$’ to be read as “the terms which have the relation *R* to members of *β*” and uses the example:
 
-> If *β* is the class of great men, and *R* is the relation of wife to husband, $R\pmdq\beta$ will mean “wives of great men”. (PM I [1925]: 278)
+> If *β* is the class of great men, and *R* is the relation of wife to husband, $R``\beta$ will mean “wives of great men”. (PM I [1925]: 278)
 
 In contemporary logic with the notation of set theory used above, there is no need for a special symbol for this notion, as it is written as:
 
-$$ \tag*{∗37·01} R\pmsq \pmsq \beta \eqdf \{ x \mid \exists y (y \in \beta) \amp x \relR y \} $$
+$$ \tag*{∗37·01} R` ` \beta \mathrel{=_{\textit{df}}} \{ x \mid \exists y (y \in \beta) \mathbin{\&} x \mathord{R} y \} $$
 
 ##### [1925]Products and Sums of Classes of Classes
 
-$$ \tag*{∗40·01} {} \cap \alpha \eqdf \{ x \mid \forall \beta (\beta \in \alpha \supset x \in \beta) \} $$
+$$ \tag*{∗40·01} {} \cap \alpha \mathrel{=_{\textit{df}}} \{ x \mid \forall \beta (\beta \in \alpha \supset x \in \beta) \} $$
 
 This is the *intersection* of *α*.
 
-$$ \tag*{∗40·02} {} \cup \alpha \eqdf \{ x \mid \exists \beta (\beta \in \alpha \amp x \in \beta) \} $$
+$$ \tag*{∗40·02} {} \cup \alpha \mathrel{=_{\textit{df}}} \{ x \mid \exists \beta (\beta \in \alpha \mathbin{\&} x \in \beta) \} $$
 
 is the *union* of *α*.
 
@@ -624,13 +624,13 @@ is the *union* of *α*.
 
 #### The Cardinal Number 1
 
-$$ \tag*{∗52·01} 1 \eqdf \{ \alpha \mid \exists x ( \alpha = \{x \} ) \} $$
+$$ \tag*{∗52·01} 1 \mathrel{=_{\textit{df}}} \{ \alpha \mid \exists x ( \alpha = \{x \} ) \} $$
 
 So the cardinal number 1 is the class of all singletons. There will be a different number 1 for each type of *x*. Frege, by contrast, defines the natural number 1 as the extension of a certain concept, namely being identical with the number 0, which itself is the extension of the (empty) concept of not being self-identical. In axiomatic set theory the natural numbers are particular finite ordinals, in particular the series with 0 as the empty set $\emptyset$: 1 is $\{ 0 \}$, 2 is $\{0, 1 \}$, and so on. This construction is named the *von Neumann ordinals*.
 
 ##### Pairs
 
-$$ \tag*{∗54·02} 2 \eqdf \{ \alpha \mid \exists x \exists y (x \neq y \amp \alpha = \{y \} \cup \{ x \} ) \} $$
+$$ \tag*{∗54·02} 2 \mathrel{=_{\textit{df}}} \{ \alpha \mid \exists x \exists y (x \neq y \mathbin{\&} \alpha = \{y \} \cup \{ x \} ) \} $$
 
 Similarly, the number 2 is the class of all pairs, rather than a particular pair. In the type theory of PM there will be distinct couples for the types of *y* and *x*. When they are of the same type the couple is called “homogeneous”. Even with homogeneous pairs there will be distinct classes of pairs for each type, and thus a different number 2 for each type. The same notion applies to relations.
 
@@ -638,15 +638,15 @@ Similarly, the number 2 is the class of all pairs, rather than a particular pair
 
 The notion of an ordered pair, called an “*ordinal couple*” is defined as:
 
-$$ \tag*{∗55·01} \langle x, y \rangle \eqdf \textrm{ the extension of } \lambda x \lambda y (x \in \{x \} \amp y \in \{y\}) $$
+$$ \tag*{∗55·01} \langle x, y \rangle \mathrel{=_{\textit{df}}} \textrm{ the extension of } \lambda x \lambda y (x \in \{x \} \mathbin{\&} y \in \{y\}) $$
 
-The idea is that the order of the relation $\lambda x \lambda y (x \in \{x\} \amp y \in \{y\})$ determines the first and second element of the ordered pair. It is a relation in extension, which is the analogue of a property in extension or class. A relation in extension has a distinction between the first and second elements due to the order of the defining relation. The closest in contemporary language would be:
+The idea is that the order of the relation $\lambda x \lambda y (x \in \{x\} \mathbin{\&} y \in \{y\})$ determines the first and second element of the ordered pair. It is a relation in extension, which is the analogue of a property in extension or class. A relation in extension has a distinction between the first and second elements due to the order of the defining relation. The closest in contemporary language would be:
 
-$$\phi \langle x, y \rangle \eqdf \exists \psi \forall u \forall v ( \psi (u, v) \equiv \lambda x \lambda y [ x \in \{x\} \amp y \in \{y\} ] (u, v) \amp \phi (\psi) ) $$
+$$\phi \langle x, y \rangle \mathrel{=_{\textit{df}}} \exists \psi \forall u \forall v ( \psi (u, v) \equiv \lambda x \lambda y [ x \in \{x\} \mathbin{\&} y \in \{y\} ] (u, v) \mathbin{\&} \phi (\psi) ) $$
 
 Given the definition of extensions of relations this is the version of the no-classes theory for relations. After attending classes given by Russell the year before, and having several discussions, Norbert Wiener (1914)[^wiener-1914] proposed the following definition (in modern notation):
 
-$$\langle x, y \rangle \eqdf \{\{\{ x\}, \emptyset \}, \{\{ y\}\}\} \textrm{ where } \emptyset \textrm{ is the empty set.}$$
+$$\langle x, y \rangle \mathrel{=_{\textit{df}}} \{\{\{ x\}, \emptyset \}, \{\{ y\}\}\} \textrm{ where } \emptyset \textrm{ is the empty set.}$$
 
 Wiener’s accomplishment was to capture the ordering of the pair which in PM is captured by the ordering of the arguments of relations with the unordered notion of set membership.
 
@@ -656,21 +656,21 @@ The paperback abridged edition of *PM to ∗56* only goes this far, so the remai
 
 ##### Relative Types
 
-This section presents a discussion of relations between individuals of distinct types, introducing a notation for types, $t\pmsq x$ for the type to which *x* belongs. This section is little used in Volume I. The special consequences for this notion when dealing with relative types of cardinal numbers is the topic of the Preface to Volume II, which was added after the first volume was already in print. The delay due to working out these details partially explains the three-year gap between the publication of Volume I in 1910 and the remaining volumes II and III in 1913. Section ∗65 (On the Typical Definition of Ambiguous Symbols), is a discussion of *typical ambiguity*, the ambiguity of variables with respect to type.
+This section presents a discussion of relations between individuals of distinct types, introducing a notation for types, $t` x$ for the type to which *x* belongs. This section is little used in Volume I. The special consequences for this notion when dealing with relative types of cardinal numbers is the topic of the Preface to Volume II, which was added after the first volume was already in print. The delay due to working out these details partially explains the three-year gap between the publication of Volume I in 1910 and the remaining volumes II and III in 1913. Section ∗65 (On the Typical Definition of Ambiguous Symbols), is a discussion of *typical ambiguity*, the ambiguity of variables with respect to type.
 
-$$ \tag*{∗70·01} f: \alpha \rightarrow \beta \eqdf $$
+$$ \tag*{∗70·01} f: \alpha \rightarrow \beta \mathrel{=_{\textit{df}}} $$
 
-The functions *f* from *α* onto *β*, that is, the $\Domain \; f = \alpha$ and $\Range \; f = \beta$
+The functions *f* from *α* onto *β*, that is, the $\textit{Domain} \; f = \alpha$ and $\textit{Range} \; f = \beta$
 
 ##### Similarity of Classes
 
-$$ \tag*{∗73·01} \alpha \approx \beta \eqdf (\exists f) f : \alpha \stackrel{1-1}{\longrightarrow} \beta. $$
+$$ \tag*{∗73·01} \alpha \approx \beta \mathrel{=_{\textit{df}}} (\exists f) f : \alpha \stackrel{1-1}{\longrightarrow} \beta. $$
 
 There is a one-one function mapping *α* onto *β* (*similarity* of *α* and *β*). Contemporary discussions say that *α* and *β* are *equinumerous*. Difficulties arise with respect to the definition of cardinal numbers when the relation of similarity they involve is one that has a domain and range in different types. See ∗100 below.
 
 The main theorem in this chapter is a proof of the Cantor-Bernstein theorem, that if a set *α* is similar to a subset *z* of another set *β* and *β* is similar to a subset *δ* of *α* then *α* and *β* are themselves similar:
 
-$$ \forall \alpha \forall \beta \forall \gamma \forall \delta \left[\left ( \begin{split} \alpha \approx \gamma & {}\amp \beta \approx \delta \\ &{} \amp \gamma \subseteq \beta \\ &{} \amp \delta \subseteq \alpha \\ \end{split} \right) \supset \alpha \approx \beta \right] \tag*{∗73·88} $$
+$$ \forall \alpha \forall \beta \forall \gamma \forall \delta \left[\left ( \begin{split} \alpha \approx \gamma & {}\mathbin{\&} \beta \approx \delta \\ &{} \mathbin{\&} \gamma \subseteq \beta \\ &{} \mathbin{\&} \delta \subseteq \alpha \\ \end{split} \right) \supset \alpha \approx \beta \right] \tag*{∗73·88} $$
 
 The proof here explicitly follows the proof by Ernst Zermelo from 1908. Whitehead and Russell call this the “Schröder-Bernstein” theorem.
 
@@ -678,21 +678,21 @@ The proof here explicitly follows the proof by Ernst Zermelo from 1908. Whitehea
 
 The multiplicative axiom, or “axiom” of choice, is not an axiom of PM, what is termed a “primitive proposition”, but is instead a defined expression that is added as an hypothesis to theorems for which it is used. This reflects the emerging awareness at the time of the role of the axiom of choice in various proofs, in particular, Zermelo’s proof that every class can be *well-ordered*.
 
-$${}\ \begin{aligned}&\textrm{Multiplicative}\\ &\textrm{Axiom} \end{aligned} \eqdf \forall \alpha \left\{ \begin{split} &\forall \beta (\beta \in \alpha \supset \beta \neq \emptyset ) \amp {}\\ &\;\;\forall \beta \forall \delta \left [ \left( \begin{split} \beta & \in \alpha \amp {}\\ \delta & \in \alpha \amp {}\\ \beta & \neq \delta \end{split} \right) \supset (\beta \cap \delta = \emptyset) \right] \supset \\ &\;\;\;\; \exists \beta \forall \delta \exists \gamma \left[ \begin{split} & \delta \in \alpha \supset \\ & \delta \cap {} \beta = \{\gamma\} \end{split} \right] \end{split} \right\} \tag*{∗88·03} $$
+$${}\ \begin{aligned}&\textrm{Multiplicative}\\ &\textrm{Axiom} \end{aligned} \mathrel{=_{\textit{df}}} \forall \alpha \left\{ \begin{split} &\forall \beta (\beta \in \alpha \supset \beta \neq \emptyset ) \mathbin{\&} {}\\ &\;\;\forall \beta \forall \delta \left [ \left( \begin{split} \beta & \in \alpha \mathbin{\&} {}\\ \delta & \in \alpha \mathbin{\&} {}\\ \beta & \neq \delta \end{split} \right) \supset (\beta \cap \delta = \emptyset) \right] \supset \\ &\;\;\;\; \exists \beta \forall \delta \exists \gamma \left[ \begin{split} & \delta \in \alpha \supset \\ & \delta \cap {} \beta = \{\gamma\} \end{split} \right] \end{split} \right\} \tag*{∗88·03} $$
 
 If *α* is a class of mutually exclusive, non-empty, classes, then there is a (“choice”) set *β* such that the intersection of *β* with each member of $ \delta $ of *α* is a unique (chosen) member of $\delta $.
 
-##### $\Rast$ The Ancestral Relation
+##### $\mathrm{R}^{\ast}$ The Ancestral Relation
 
-$$ \quad\Rast \eqdf \left \{ \begin{split} & \langle x, y \rangle \mid (\exists u x\relR u \lor \exists u uRx ) \amp {} \\ & \forall \alpha \left [ \left[ \begin{split} & x \in \alpha \amp {}\\ &\forall z \forall w (z \in \alpha \amp zRw \supset w \in \alpha ) \end{split} \right] \supset y \in \alpha \right] \end{split}\right \} \tag*{∗90·01} $$
+$$ \quad\mathrm{R}^{\ast} \mathrel{=_{\textit{df}}} \left \{ \begin{split} & \langle x, y \rangle \mid (\exists u x\mathord{R} u \lor \exists u uRx ) \mathbin{\&} {} \\ & \forall \alpha \left [ \left[ \begin{split} & x \in \alpha \mathbin{\&} {}\\ &\forall z \forall w (z \in \alpha \mathbin{\&} zRw \supset w \in \alpha ) \end{split} \right] \supset y \in \alpha \right] \end{split}\right \} \tag*{∗90·01} $$
 
 This follows Frege’s definition, namely, that *y* is in all the *R*-hereditary classes that contain *x* or (*x* is in the field of *R* ).
 
 ##### The Powers of a Relation
 
-The “powers” of a relation $R (\textrm{Pot}\pmsq R)$ are the relations *R*, $R^2$, $R^3$, …where
+The “powers” of a relation $R (\textrm{Pot}` R)$ are the relations *R*, $R^2$, $R^3$, …where
 
-$${R^2 \eqdf R \circ R},\quad {R^{n+1} \eqdf R \circ R^n},\quad \ldots$$
+$${R^2 \mathrel{=_{\textit{df}}} R \circ R},\quad {R^{n+1} \mathrel{=_{\textit{df}}} R \circ R^n},\quad \ldots$$
 
 These definitions begin with ∗91·03, using the notion of the ancestral of a higher-order relation between relations defined beginning with *R*.
 
@@ -708,11 +708,11 @@ The writing of this preface delayed the publication of the second volume of PM, 
 
 #### Definition of cardinal numbers
 
-$$ \tag*{∗100·01} \rN_c \eqdf \{ x \mid \forall y (y \in x \leftrightarrow \forall z \forall w (z,w \in y \leftrightarrow z \approx w) \} $$
+$$ \tag*{∗100·01} \mathrm{N}_c \mathrel{=_{\textit{df}}} \{ x \mid \forall y (y \in x \leftrightarrow \forall z \forall w (z,w \in y \leftrightarrow z \approx w) \} $$
 
 *Cardinal numbers* are classes of equinumerous (similar) classes. We can add a notion of the *number* of a class to allow for a direct comparison with Frege:
 
-$$\# \{x \mid \phi ( x) \} \eqdf \{ y \mid y \approx \{x \mid \phi (x) \} \}.$$
+$$\# \{x \mid \phi ( x) \} \mathrel{=_{\textit{df}}} \{ y \mid y \approx \{x \mid \phi (x) \} \}.$$
 
 (In set theory of course this is too large to be a set, and so is just a “proper class”.)
 
@@ -732,23 +732,23 @@ The antecedent guarantees that *α* and *β* are of the same type, and so the ca
 
 ##### 0 Defined
 
-$$ \tag*{∗101·1} 0 \eqdf \# \emptyset $$
+$$ \tag*{∗101·1} 0 \mathrel{=_{\textit{df}}} \# \emptyset $$
 
 The class of all classes equinumerous with the empty set is just the singleton containing the empty set, so $0 = \{ \emptyset \}$.
 
 ##### The *Arithmetical Sum* of Classes and Cardinals
 
-$$ \tag*{∗110·01} \alpha + \beta \eqdf [\{ \beta \cap \emptyset \} \times \{\alpha \}] \cup [ \{ \alpha \times \{ \beta \} ] $$
+$$ \tag*{∗110·01} \alpha + \beta \mathrel{=_{\textit{df}}} [\{ \beta \cap \emptyset \} \times \{\alpha \}] \cup [ \{ \alpha \times \{ \beta \} ] $$
 
-(If $ \alpha, \beta \neq \emptyset $ , otherwise $ \alpha + \emptyset = \alpha, \emptyset + \beta = \beta $ ). This qualification is hidden in PM by the use of expressions for functional relations that are sometimes undefined. The *arithmetic sum* of *α* and *β* is the union of *α* and *β* after they are made disjoint by summing the pairing the elements of *β* with elements of $\{ \alpha \}$ and the elements of *α* with the elements of $\{ \beta \}$. (The *Cartesian product* of $ \gamma $ and $ \delta $, $ \gamma \times \delta $, is $ \{ \langle x, y \rangle | x \in \gamma \; \amp \; y \in \delta \} $). The classes *α* and *β* are intersected with the empty class, $\emptyset$, to adjust the type of the elements of the sum. It is more recognizable to contemporary set theory by the equivalent definition (subject to the same exception when :
+(If $ \alpha, \beta \neq \emptyset $ , otherwise $ \alpha + \emptyset = \alpha, \emptyset + \beta = \beta $ ). This qualification is hidden in PM by the use of expressions for functional relations that are sometimes undefined. The *arithmetic sum* of *α* and *β* is the union of *α* and *β* after they are made disjoint by summing the pairing the elements of *β* with elements of $\{ \alpha \}$ and the elements of *α* with the elements of $\{ \beta \}$. (The *Cartesian product* of $ \gamma $ and $ \delta $, $ \gamma \times \delta $, is $ \{ \langle x, y \rangle | x \in \gamma \; \mathbin{\&} \; y \in \delta \} $). The classes *α* and *β* are intersected with the empty class, $\emptyset$, to adjust the type of the elements of the sum. It is more recognizable to contemporary set theory by the equivalent definition (subject to the same exception when :
 
-$$\alpha + \beta \eqdf \{ \langle \emptyset, x \rangle | x \in \alpha \} \cup \{ \langle y, \emptyset \rangle | y \in \beta \} $$
+$$\alpha + \beta \mathrel{=_{\textit{df}}} \{ \langle \emptyset, x \rangle | x \in \alpha \} \cup \{ \langle y, \emptyset \rangle | y \in \beta \} $$
 
 The *cardinal sum* of *y* and *x*
 
-$$ \tag*{∗110·02} {}\quad y +_c x = \{ z \mid \exists \alpha \exists \beta [( y = \# \alpha \amp x = \# \beta) \amp z \approx \alpha + \beta ] \} $$
+$$ \tag*{∗110·02} {}\quad y +_c x = \{ z \mid \exists \alpha \exists \beta [( y = \# \alpha \mathbin{\&} x = \# \beta) \mathbin{\&} z \approx \alpha + \beta ] \} $$
 
-$y +_c x$ expresses the *cardinal addition* of cardinals *y* and *x*. It is the arithmetical sum of “homogeneous cardinals”, cardinals of a uniform type, to which *α* and *β* are related by $\rN_0 c$ (itself defined at [∗103·01]). The notation indicating that *α* is a homogeneous cardinal *α* is $\rN_0 c\pmsq\alpha$, which we might write as $\#_0$ in an extension of our contemporary notation replacing $\#$ above.
+$y +_c x$ expresses the *cardinal addition* of cardinals *y* and *x*. It is the arithmetical sum of “homogeneous cardinals”, cardinals of a uniform type, to which *α* and *β* are related by $\mathrm{N}_0 c$ (itself defined at [∗103·01]). The notation indicating that *α* is a homogeneous cardinal *α* is $\mathrm{N}_0 c`\alpha$, which we might write as $\#_0$ in an extension of our contemporary notation replacing $\#$ above.
 
 The reader can now appreciate the notorious fact that $1 +1=2$, the most elementary truth of arithmetic, is not proved until page 83 of Volume II of *Principia Mathematica*, and even then, almost as an afterthought:
 
@@ -778,28 +778,28 @@ The solution in PM is to guarantee that for each finite set of *n* individuals o
 
 In axiomatic set theory the “axiom of infinity” guarantees the existence of a particular set, the ordinal *ω*:
 
-$$ \exists x [ \emptyset \in x \amp \forall y ( y \in x \supset y \cup \{ y\} \in x ) ] $$
+$$ \exists x [ \emptyset \in x \mathbin{\&} \forall y ( y \in x \supset y \cup \{ y\} \in x ) ] $$
 
 The *inductive cardinals* (natural numbers) are defined as the numbers bearing the ancestral of the $+_1$ relation to 0. Given that the $+_1$ relation is the PM account of *successor*, this is the same definition as for Frege.
 
 *Inductive Cardinals* N
 
-$$ \tag*{∗120·01} \rN \eqdf \{x\mid 0 \relSast x \} $$
+$$ \tag*{∗120·01} \mathrm{N} \mathrel{=_{\textit{df}}} \{x\mid 0 \mathord{S^{\ast}} x \} $$
 
-The *inductive cardinals* N are the familiar *natural numbers*, namely 0 and all those cardinal numbers that are related to 0 by the ancestral of the “successor relation” *S*, where $x\relS y$ just in case $y = x +1$.
+The *inductive cardinals* N are the familiar *natural numbers*, namely 0 and all those cardinal numbers that are related to 0 by the ancestral of the “successor relation” *S*, where $x\mathord{S} y$ just in case $y = x +1$.
 
-$$ \tag*{∗120·03} \textrm{Axiom of Infinity} \eqdf \forall y ( y \in \{x\mid 0\relSast x \} \supset y \neq \emptyset ) $$
+$$ \tag*{∗120·03} \textrm{Axiom of Infinity} \mathrel{=_{\textit{df}}} \forall y ( y \in \{x\mid 0\mathord{S^{\ast}} x \} \supset y \neq \emptyset ) $$
 
 This axiom of infinity asserts that all inductive cardinals are non-empty. (Recall that $0 = \{\emptyset \}$, and so 0 is not empty.) The axiom is not a “primitive proposition” but instead to be listed as an “hypothesis” where used, that is as the antecedent of a conditional, where the consequent will be said to depend on the axiom. Technically is not an *axiom* of PM as ∗120·03 is a *definition*, so this is just further defined notation in PM!
 
 Whitehead and Russell do carry out the step of the logicist program of deriving Peano’s postulates based on the prior definitions of the notions of natural number, 0, and successor, as Russell describes the project later (Russell 1919)[^russell-1919]. This is in fact what is done in PM’s ∗120 “Inductive Cardinals”, but it is not described as such, either there or in introductory material. The results are not proved separately, but as they appear in a development of various results about natural numbers. Indeed some, such as ∗120·31, can only be seen to be versions of a Peano axiom with a bit of work.
 
-1. 0 is a natural number. $$ \tag*{∗120·12} 0 \in \rN $$
-2. The successor of any number is a number. $$ \tag*{∗120·121} n \in \rN \supset n +_c 1 \in \rN $$
+1. 0 is a natural number. $$ \tag*{∗120·12} 0 \in \mathrm{N} $$
+2. The successor of any number is a number. $$ \tag*{∗120·121} n \in \mathrm{N} \supset n +_c 1 \in \mathrm{N} $$
 3. No two numbers have the same successor (assuming the axiom of infinity). $$ \tag*{∗120·31} \ \textrm{Axiom of Infinity} \supset (n +_{c} 1 = m +_{c} 1 \supset n = m) $$
 4. Given the way that the successor operation is defined, it is not a matter of logic that there is an extra individual to add to a set of size *n* to give one of size $n +_{c} 1$. This is guaranteed by adding the axiom of infinity as an hypothesis to the theorem.
 5. 0 is not the successor of any number. $$ \tag*{∗120·124} n +_{c} 1 \neq 0 $$
-6. Any property *φ* which belongs to 0, and belongs to the successor of *m* provided that it belongs to *m*, belongs to all natural numbers *n*. $$ \tag*{∗120·13} \forall n \{ [ n \in \rN \; \amp \; \forall m( \phi m \supset \phi (m +_c 1)) \; \amp \; \phi \: 0] \supset \phi n \} $$
+6. Any property *φ* which belongs to 0, and belongs to the successor of *m* provided that it belongs to *m*, belongs to all natural numbers *n*. $$ \tag*{∗120·13} \forall n \{ [ n \in \mathrm{N} \; \mathbin{\&} \; \forall m( \phi m \supset \phi (m +_c 1)) \; \mathbin{\&} \; \phi \: 0] \supset \phi n \} $$
 
 In contemporary set theory the notion of the successor of a number is defined directly for the ordinals as $s(x) = x \cup \{x \} $ rather than by adding 1, and addition is defined using the familiar recursive definition:
 
@@ -839,17 +839,17 @@ As use of the axiom of choice is explicitly indicated, and many results do not u
 
 ### 5.3 Part IV: Relation Arithmetic
 
-*Relation arithmetic* is the study of the generalization of cardinal and ordinal numbers to classes of similar classes where similarity is based on an arbitrary relation. A relation *P* is similar to a relation *Q* if there is a one-to-one relation *S* (a *correlator*) relating the domain of *P* to the domain of *Q* so that if $x\relP y$ for some *x* and *y* then if $x\relS w$ and $w\relQ z$ then $z \relbS y$. The mapping *S* is an isomorphism between the relations *P* and *Q*. A *relation number* will then be a class of relations that are similar to each other. Relation arithmetic then generalizes the notions of cardinal arithmetic, such as sum and product, to arbitrary relation numbers. Russell himself expressed regret that the material in Part IV of PM was not more carefully studied by his contemporaries (Russell 1959: 86)[^russell-1959]. If a series $ \relP $ is well-ordered, then the class of relations ordinally similar to $ \relP $ will be an ordinal number. The sums of ordinal numbers are studied in Tarski 1956, but there has been little interest in the more general notion of relation arithmetic presented in these sections of PM. See Solomon 1989.
+*Relation arithmetic* is the study of the generalization of cardinal and ordinal numbers to classes of similar classes where similarity is based on an arbitrary relation. A relation *P* is similar to a relation *Q* if there is a one-to-one relation *S* (a *correlator*) relating the domain of *P* to the domain of *Q* so that if $x\mathord{P} y$ for some *x* and *y* then if $x\mathord{S} w$ and $w\mathord{Q} z$ then $z \mathord{\breve{S}} y$. The mapping *S* is an isomorphism between the relations *P* and *Q*. A *relation number* will then be a class of relations that are similar to each other. Relation arithmetic then generalizes the notions of cardinal arithmetic, such as sum and product, to arbitrary relation numbers. Russell himself expressed regret that the material in Part IV of PM was not more carefully studied by his contemporaries (Russell 1959: 86)[^russell-1959]. If a series $ \mathord{P} $ is well-ordered, then the class of relations ordinally similar to $ \mathord{P} $ will be an ordinal number. The sums of ordinal numbers are studied in Tarski 1956, but there has been little interest in the more general notion of relation arithmetic presented in these sections of PM. See Solomon 1989.
 
 #### Ordinal Similarity
 
-* ∗151·01*P* and *Q* are *similar ordinally* $$ \eqdf \exists S [S: \Domain \; P \stackrel{1-1}{\longrightarrow} \Domain \; Q \amp P = S \circ Q \circ {\relbS} ] $$
+* ∗151·01*P* and *Q* are *similar ordinally* $$ \mathrel{=_{\textit{df}}} \exists S [S: \textit{Domain} \; P \stackrel{1-1}{\longrightarrow} \textit{Domain} \; Q \mathbin{\&} P = S \circ Q \circ {\mathord{\breve{S}}} ] $$
 
-*P* and *Q* are *similar ordinally*, written $P \smor Q$, just in case there is a one-to-one mapping $ \relS $ of the domain of *P* into the domain of *Q* such if $x\relP y$, $x \relS z$, and $ z \relQ w $ then $w \relbS y$.
+*P* and *Q* are *similar ordinally*, written $P \mathbin{\textit{smor}} Q$, just in case there is a one-to-one mapping $ \mathord{S} $ of the domain of *P* into the domain of *Q* such if $x\mathord{P} y$, $x \mathord{S} z$, and $ z \mathord{Q} w $ then $w \mathord{\breve{S}} y$.
 
 The *sum* of series *P* and *Q*, $P \oplus Q$, is defined as:
 
-$$\begin{align} \tag*{∗160·01} &\ P \oplus Q \eqdf \\ &\quad\{ \langle x, y \rangle | \; x\relP y \lor x \relQ y \lor [ \exists z (z\relP x \lor x\relP z)\; \amp \; \exists z (z\relQ y \lor y\relQ z ) ] \} \end{align}$$
+$$\begin{align} \tag*{∗160·01} &\ P \oplus Q \mathrel{=_{\textit{df}}} \\ &\quad\{ \langle x, y \rangle | \; x\mathord{P} y \lor x \mathord{Q} y \lor [ \exists z (z\mathord{P} x \lor x\mathord{P} z)\; \mathbin{\&} \; \exists z (z\mathord{Q} y \lor y\mathord{Q} z ) ] \} \end{align}$$
 
 As it is put in the headnote to ∗160:
 
@@ -859,9 +859,9 @@ The *product* of series *P* and *Q*, $Q \otimes P$, relates pairs of members of 
 
 As it is put in the headnote to ∗166:
 
-> The product $ \relQ \otimes P $ is … a relation which has for its field all the couples that can be formed by choosing a the referent in $C ‘ P $ and the relatum in $C ‘ Q $. These couples are arranged by $ \relQ \otimes \relP $ on the following principle: If the relatum of the one couple has the relation $ \relQ $ to the relatum of the other, we put the one before the other, and if the relata of the two couples are equal while the referent of the one has the relation $ \relP $ to the referent of the other, we put the one before the other.
+> The product $ \mathord{Q} \otimes P $ is … a relation which has for its field all the couples that can be formed by choosing a the referent in $C ‘ P $ and the relatum in $C ‘ Q $. These couples are arranged by $ \mathord{Q} \otimes \mathord{P} $ on the following principle: If the relatum of the one couple has the relation $ \mathord{Q} $ to the relatum of the other, we put the one before the other, and if the relata of the two couples are equal while the referent of the one has the relation $ \mathord{P} $ to the referent of the other, we put the one before the other.
 
-$$\begin{align} \tag*{∗166·112} &\ \langle x, z \rangle Q \otimes P \langle y, w \rangle {}\\ &\quad\equiv [ ( x,y \in Field \; P \; \amp \; z,w \in Field \; Q ) \; \amp \; zQw ] \lor ( z = w \; \amp \; xPy ) \end{align}$$
+$$\begin{align} \tag*{∗166·112} &\ \langle x, z \rangle Q \otimes P \langle y, w \rangle {}\\ &\quad\equiv [ ( x,y \in Field \; P \; \mathbin{\&} \; z,w \in Field \; Q ) \; \mathbin{\&} \; zQw ] \lor ( z = w \; \mathbin{\&} \; xPy ) \end{align}$$
 
 (Notice that while the $ sum $ of two binary relations is a binary relation, their $ product $ is a relation between pairs. This is the generalization from classes to relations of the fact that the cardinality of the relative product of two classes is the cardinality of the class of ordered pairs of elements taken one from each.) It is possible to prove results that show the differences between products and sums of relations and of numbers. The product of relations is associative:
 
@@ -879,7 +879,7 @@ For the purposes of defining rational and real numbers as relations between rela
 
 > … *α* is said to precede *β* … if we consider the two classes $\alpha - \beta$ and $\beta - \alpha$, there are members of $\alpha - \beta$ which are not preceded by any members of $\beta - \alpha$. (Vol. II, 1912: 411 and 1927: 399)
 
-* ∗170·01 $\alpha $ precedes $ \beta $ in the relation $P $ $$ \alpha P_{lc}\beta \equiv \exists x \{ x \in ( \alpha - \beta) \amp \lnot [ \exists y (y \in \beta - \alpha \amp y\relP x)] \} $$
+* ∗170·01 $\alpha $ precedes $ \beta $ in the relation $P $ $$ \alpha P_{lc}\beta \equiv \exists x \{ x \in ( \alpha - \beta) \mathbin{\&} {\mathord{\sim}} [ \exists y (y \in \beta - \alpha \mathbin{\&} y\mathord{P} x)] \} $$
 
 The notions of the sum and product of relation numbers are defined as the relation numbers of the sum and product of the relations, with adjustments made so that the types of the relations are uniform, and the numbers contain disjoint relations, as was seen in the definition of sum for cardinal numbers in ∗110 above. If *x* and *y* are relation numbers, their sum is $x \dot{+} y$ and the product is $x \dot{\times} y$.
 
@@ -893,7 +893,7 @@ $$ \tag*{∗184·42} ( x \dot{+} \rho) \dot{\times} y = (x \dot{\times} y) \dot{
 
 ### 5.4 Part V: Series
 
-A *series* (*linear ordering*) is defined as a relation that is *irreflexive* $\forall x (\lnot x\relR x)$, *transitive* $\forall x \forall y \forall z (x\relR y \amp y\relR z \supset x\relR z)$, and *connected* $\forall x \forall y (x\relR y \lor y\relR x)$. (∗204·01) (These properties are restricted to a specific domain for each relation. Thus a connected relation will hold between any two members of a given domain.) This is now called a *linear ordering* of a given set.
+A *series* (*linear ordering*) is defined as a relation that is *irreflexive* $\forall x ({\mathord{\sim}} x\mathord{R} x)$, *transitive* $\forall x \forall y \forall z (x\mathord{R} y \mathbin{\&} y\mathord{R} z \supset x\mathord{R} z)$, and *connected* $\forall x \forall y (x\mathord{R} y \lor y\mathord{R} x)$. (∗204·01) (These properties are restricted to a specific domain for each relation. Thus a connected relation will hold between any two members of a given domain.) This is now called a *linear ordering* of a given set.
 
 #### Sequents
 
@@ -903,7 +903,7 @@ A *series* (*linear ordering*) is defined as a relation that is *irreflexive* $\
 
 > We call a relation “Dedekindian” when it is such that every class [bounded from above] has either a maximum or a sequent with respect to it. (PM Vol. II, “Summary of ∗214”, 1912: 684 or 1927: 659)
 
-In other words, the relation $R$ such as $ \pmlt $ is *Dedekindian* when every class $\alpha $ has either a maximum or a sequent with respect to $ R $. This is the standard definition by which every segment with an upper bound has a least upper bound. That least upper bound will either be the maximum of the set or the least individual greater than all members of the set.
+In other words, the relation $R$ such as $ < $ is *Dedekindian* when every class $\alpha $ has either a maximum or a sequent with respect to $ R $. This is the standard definition by which every segment with an upper bound has a least upper bound. That least upper bound will either be the maximum of the set or the least individual greater than all members of the set.
 
 ## 6. Volume III
 
@@ -951,13 +951,13 @@ In ∗300–∗314, positive and negative integers, ratios and real numbers are 
 
 #### Ratios
 
-$$ R n/m S \eqdf \forall x \forall y ( x\rels{R^n} y \supset x\rels{S^m}y) $$
+$$ R n/m S \mathrel{=_{\textit{df}}} \forall x \forall y ( x\mathord{R^n} y \supset x\mathord{S^m}y) $$
 
 for *n*, *m* relatively prime.
 
-Relations *R* and *S* stand in the *ratio* of *n* to *m* when $x\rels{R^n} y$ then $x\rels{S^m} y$, where $R^n$ is the *n*-th power of *R* and $S^m$ is the *m*-th power of *S* (see ∗91). The ratio of two relations is represented by numbers *n* and *m* that are *relatively prime*, namely, if
+Relations *R* and *S* stand in the *ratio* of *n* to *m* when $x\mathord{R^n} y$ then $x\mathord{S^m} y$, where $R^n$ is the *n*-th power of *R* and $S^m$ is the *m*-th power of *S* (see ∗91). The ratio of two relations is represented by numbers *n* and *m* that are *relatively prime*, namely, if
 
-$$\forall j \forall k \forall l [(n = j \times l \amp m = k \times l )\supset l = 1].$$
+$$\forall j \forall k \forall l [(n = j \times l \mathbin{\&} m = k \times l )\supset l = 1].$$
 
 *Ratios* thus are relations between relations. *Rational numbers*, in keeping with the generalized notions of all numbers in PM, will be classes of similar ratios, and thus the work of developing the theory of rational, and then real numbers, is carried out in terms of ratios and relations between ratios.
 

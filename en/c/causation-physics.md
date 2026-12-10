@@ -179,11 +179,11 @@ Some authors have challenged premise 5 of the time-asymmetry challenge, accordin
 
 Under certain plausible assumptions an initial independence or initial randomness assumption allows us to derive a principle of the common cause (first proposed by Hans Reichenbach (1956)[^reichenbach-1956]), according to which spatially distant correlated events *A* and *B* that are not related as cause and effect possess a common cause in their past that explains the correlation and screens off the correlation between *A* and *B* (Arntzenius 1999 [2010])[^arntzenius-1999]. That is, formally, if
 
-$$ \tag{1} P(A \amp B) > P(A)P(B), $$
+$$ \tag{1} P(A \mathbin{\&} B) > P(A)P(B), $$
 
 Then there is some event *C* in the past of *A* and *B* that explains the correlation between *A* and *B* and which satisfies:
 
-$$\tag{2} P(A\amp B |C) = P(A|C) P(B|C) $$
+$$\tag{2} P(A\mathbin{\&} B |C) = P(A|C) P(B|C) $$
 
 A central feature of common cause reasoning is that it allows inferences from local data without full knowledge of the state of the world (or the state of a larger system) on a complete final value surface—states to which we very often do not have full access. Common-cause reasoning not only is a core function of causal representations in commonsense contexts but also is a central and ineliminable inference pattern in physics.
 

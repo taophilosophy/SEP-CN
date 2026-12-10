@@ -18,19 +18,19 @@ For convenience, we set out definitions again here:
 
 **(DS1.1)**
 
-$x$ is weakly located at $y$ $=_{\df}$ $x$ is exactly located at something that overlaps $y$. $$\WKL(x, y) =_{\df} \exists z[L(x, z) \amp O(z, y)]$$
+$x$ is weakly located at $y$ $=_{\textit{df}}$ $x$ is exactly located at something that overlaps $y$. $$\textit{WKL}(x, y) =_{\textit{df}} \exists z[L(x, z) \mathbin{\&} O(z, y)]$$
 
 **(DS1.2)**
 
-$x$ is entirely located at $y$ $=_{\df}$ $x$ is exactly located at some part of $y$. $$\EL(x, y) =_{\df} \exists z[L(x, z) \amp P(z, y)]$$
+$x$ is entirely located at $y$ $=_{\textit{df}}$ $x$ is exactly located at some part of $y$. $$\textit{EL}(x, y) =_{\textit{df}} \exists z[L(x, z) \mathbin{\&} P(z, y)]$$
 
 **(DS1.3)**
 
-$x$ is pervasively located at $y$ $=_{\df}$ $x$ is exactly located at something of which $y$ is a part. $$PL(x, y) =_{\df} \exists z[L(x, z) \amp P(y, z)]$$
+$x$ is pervasively located at $y$ $=_{\textit{df}}$ $x$ is exactly located at something of which $y$ is a part. $$PL(x, y) =_{\textit{df}} \exists z[L(x, z) \mathbin{\&} P(y, z)]$$
 
 One important fact about (DS1.1) is that it makes
 
-* **Exactness** If a thing is weakly located somewhere, then it’s exactly located somewhere. $$\forall x\forall y[\WKL (x, y) \rightarrow \exists zL(x, z)]$$
+* **Exactness** If a thing is weakly located somewhere, then it’s exactly located somewhere. $$\forall x\forall y[\textit{WKL} (x, y) \rightarrow \exists zL(x, z)]$$
 
 an analytic and hence necessary truth (Parsons 2007). This is important because there are reasons to doubt that Exactness is necessary. At least two exotic cases pose problems for Exactness. The first is
 
@@ -51,7 +51,7 @@ A system in which weak location is primitive may fare better with the two cases 
 
 **(DS2.1)**
 
-$x$ is exactly located at $y$ $=_{\df}$ $x$ is weakly located at all and only those entities that overlap $y$. $$L(x, y) =_{\df} \forall z[\WKL(x, z) \leftrightarrow O(y, z)]$$
+$x$ is exactly located at $y$ $=_{\textit{df}}$ $x$ is weakly located at all and only those entities that overlap $y$. $$L(x, y) =_{\textit{df}} \forall z[\textit{WKL}(x, z) \leftrightarrow O(y, z)]$$
 
 The remainder of System 2 results from dropping (DS1.1) and retaining (DS1.2) and (DS1.3). One potential virtue of System 2 is that it does not make Exactness analytic. Having dropped the definition of weak location in terms of exact location, nothing forces us to deny the possibility of something that is weakly located at certain regions while not being exactly located anywhere. This is just what we wanted to say about the pointy object $o_p$ in gunky space. So here System 2 improves on System 1.
 
@@ -59,7 +59,7 @@ System 2 does not help, however, with Almond in the void. Since the almond is we
 
 A second problem for System 2 and (DS2.1) arises from the fact that they make
 
-* **Quasi-functionality** Nothing has two different exact locations, unless each of those locations overlaps exactly the same things as the other—i.e., unless they mereologically coincide. $$\forall x\forall y\forall z[(L(x, y) \amp L(x, z)) \rightarrow CO(y, z)]$$
+* **Quasi-functionality** Nothing has two different exact locations, unless each of those locations overlaps exactly the same things as the other—i.e., unless they mereologically coincide. $$\forall x\forall y\forall z[(L(x, y) \mathbin{\&} L(x, z)) \rightarrow CO(y, z)]$$
 
 an analytic and hence necessary truth. There are many who would deny Quasi-functionality, and there are others who would deny that it is necessary. (It is worth noting that in the presence of a suitably extensional mereology Quasi-functionality entails full-blown Functionality).
 
@@ -71,19 +71,19 @@ As with the two previous cases, not everyone will grant the possibility of Time 
 
 ### System 3: Primitive Weak Location, with Eagle-style Definitions
 
-The fact that System 2 entails Quasi-functionality motivates the following system of definitions due to Eagle (2010a, 2016a,b). To be precise, Eagle starts with a relation he calls “occupation” and stipulates that an entity occupies a region iff the entity can, in whole or in part, be found at that region. We take this relation to be weak location. Indeed, Eagle (2019) considers the general consequences of taking weak location as primitive, independently of particular definitions of other locative notions in terms of it. One possibility is to define Containment $(\CN)$, Filling $(F)$, and Exact Location as follows. (For a thorough assessment of Eagle’s theory of location see Costa and Calosi (2022) and Payton 2023.)
+The fact that System 2 entails Quasi-functionality motivates the following system of definitions due to Eagle (2010a, 2016a,b). To be precise, Eagle starts with a relation he calls “occupation” and stipulates that an entity occupies a region iff the entity can, in whole or in part, be found at that region. We take this relation to be weak location. Indeed, Eagle (2019) considers the general consequences of taking weak location as primitive, independently of particular definitions of other locative notions in terms of it. One possibility is to define Containment $(\textit{CN})$, Filling $(F)$, and Exact Location as follows. (For a thorough assessment of Eagle’s theory of location see Costa and Calosi (2022) and Payton 2023.)
 
 **(DS3.1)**
 
-$x$ is contained in $y =_{\df}$ each part of $x$ occupies a part of $y$. $$\CN(x, y) =_{\df} \forall w [P(w, x) \rightarrow \exists z [P(z, y) \amp \WKL (w, z)]]$$
+$x$ is contained in $y =_{\textit{df}}$ each part of $x$ occupies a part of $y$. $$\textit{CN}(x, y) =_{\textit{df}} \forall w [P(w, x) \rightarrow \exists z [P(z, y) \mathbin{\&} \textit{WKL} (w, z)]]$$
 
 **(DS3.2)**
 
-$x$ fills $y =_{\df}$ each part of $y$ is occupied by $x$. $$F(x, y) =_{\df} \forall w [P(w, y) \rightarrow \WKL(x, w)]$$
+$x$ fills $y =_{\textit{df}}$ each part of $y$ is occupied by $x$. $$F(x, y) =_{\textit{df}} \forall w [P(w, y) \rightarrow \textit{WKL}(x, w)]$$
 
 **(DS3.3)**
 
-$x$ is exactly located at $y$ $=_{\df}$ $x$ is contained in $y$, $x$ fills $y$, and there are no proper parts of $y$ that $x$ is contained in and fills. $$ \begin{align} L(x, y) =_{\df}\ &\CN(x, y) \amp F(x, y) \amp {}\\ &\neg\exists w [PP(w, y) \amp \CN(x, w) \amp F(x, w)] \end{align} $$
+$x$ is exactly located at $y$ $=_{\textit{df}}$ $x$ is contained in $y$, $x$ fills $y$, and there are no proper parts of $y$ that $x$ is contained in and fills. $$ \begin{align} L(x, y) =_{\textit{df}}\ &\textit{CN}(x, y) \mathbin{\&} F(x, y) \mathbin{\&} {}\\ &\neg\exists w [PP(w, y) \mathbin{\&} \textit{CN}(x, w) \mathbin{\&} F(x, w)] \end{align} $$
 
 System 3 entails neither Exactness nor Quasi-Functionality. Failure of Exactness entails that it can handle pointy objects in gunky space. One might be tempted to run the same argument for Time Travelling Suzy. Things are however a little more nuanced. Suppose that Adult Suzy at $r_A$ has a part that Baby Suzy at $r_B$ does not have, and that Baby Suzy at $r_B$ has a part that Adult Suzy at $r_A$ does not have. If so, Suzy will be only contained at the sum of $r_A$ and $r_B$ (i.e., $r_A +r_B$) and will be uniquely exactly located there. Intuitively, this is not the correct result. Even in the absence of mereological change a slightly modified Time Travelling Suzy scenario raises problems of over-generation of exact locations. Suppose Suzy travels back in time to visit herself and is exactly located at two *congruent* regions $r_A$ and $r_B$, as before. We stipulate that $r_A$ is the sum of two regions $r_A$-left and $r_A$-right. The same for $r_B$. Furthermore, Suzy$_A$ is the sum of Suzy$_A$-left and Suzy$_A$-right, that are exactly located at $r_A$-left and $r_A$-right respectively. Now consider the region $r$ which is the sum of $r_A$-left and $r_B$-right $(r = r_A$-left $+ r_B$-right). The definitions above entail that Suzy is exactly located at $r_A$, and at $r_B$, but also at the disconnected region $r$.
 
@@ -101,11 +101,11 @@ Next, we consider a system of definitions (due to Correia 2022) on which entire 
 
 **(DS4.1)**
 
-$x$ is exactly located at $y$ $=_{\df}$ $x$ is entirely located at $y$ but not at any proper part of $y$ (Correia 2022: 567). $$L(x, y) =_{\df} \EL(x, y) \amp {\sim} \exists z[\PP(z, y) \amp \EL(x, z)]$$
+$x$ is exactly located at $y$ $=_{\textit{df}}$ $x$ is entirely located at $y$ but not at any proper part of $y$ (Correia 2022: 567). $$L(x, y) =_{\textit{df}} \textit{EL}(x, y) \mathbin{\&} {\sim} \exists z[\textit{PP}(z, y) \mathbin{\&} \textit{EL}(x, z)]$$
 
 **(DS4.2)**
 
-$x$ is weakly located at $y$ $=_{\df}$ $x$ is entirely located at some region $z$ such that for any $w$, if $w$ is a part of $z$ and $x$ is entirely located at $w$, then $w$ overlaps $y$ (Correia 2022: 568). $$\begin{align} WKL(x, y)\,=_{df}\,&\exists z [\text{EL}(x, z)\ \land \\ &\forall w [(P(w, z) \land \text{ EL}(x, w)) \rightarrow \text{ O}(w, y)]] \end{align}$$
+$x$ is weakly located at $y$ $=_{\textit{df}}$ $x$ is entirely located at some region $z$ such that for any $w$, if $w$ is a part of $z$ and $x$ is entirely located at $w$, then $w$ overlaps $y$ (Correia 2022: 568). $$\begin{align} WKL(x, y)\,=_{df}\,&\exists z [\text{EL}(x, z)\ \land \\ &\forall w [(P(w, z) \land \text{ EL}(x, w)) \rightarrow \text{ O}(w, y)]] \end{align}$$
 
 Correia (2022) goes on to define pervasive location in terms of entire location; we leave this out to save space. What is important here is to note that System 3 handles both Time traveling Suzy and Pointy objects in gunky space.
 
@@ -130,7 +130,7 @@ A fifth system of definitions may improve on the four considered so far. The fif
 * **Plural pervasive location**: one or more entities $xx$ are plurally pervasively located at region $y$ if and only if:
 * $xx$ collectively completely fill $y$,
 * each of $xx$ ‘helps’ to fill $y$, that is, each of $xx$ is at least weakly located at $y$, and
-* if there is just one of $xx$, then that thing has a size that is at least as great as the size of $y$ (Loss 2019, 2023). In symbols: $\PPL(xx, y)$.
+* if there is just one of $xx$, then that thing has a size that is at least as great as the size of $y$ (Loss 2019, 2023). In symbols: $\textit{PPL}(xx, y)$.
 
 The four locative relations we have considered so far are all, we assume, singular in both argument places. Plural pervasive location, however, has a plural argument place for occupants. Its first argument place can take either a single thing or more things collectively.
 
@@ -140,23 +140,23 @@ The final clause in our gloss of plural pervasive location is needed to ensure t
 
 Let object $o_m$ be a square, one square meter in area. Suppose that $o_m$ is multilocated: it is exactly located at the square region $r_7$ and also exactly located at the square region $r_8$. These regions do not overlap. The fusion of $r_7$ and $r_8 (r_7 +r_8)$ is a rectangle, two square meters in area. Must $o_m$ be plurally pervasively located at $r_7 +r_8$?
 
-There seem to be two relations in the vicinity of plural pervasive location, and the answer to the foregoing question depends on which relation we are asking about. One of them, call it $\PPL_A$, obeys an additivity principle:
+There seem to be two relations in the vicinity of plural pervasive location, and the answer to the foregoing question depends on which relation we are asking about. One of them, call it $\textit{PPL}_A$, obeys an additivity principle:
 
-* **$\boldsymbol{\PPL_A}$ Additivity**. For any $x$, any $yy$, and any $z$, if $z$ is a fusion of $yy$ and $x$ is plurally pervasively located$_A$ at each of $yy$, then $x$ is plurally pervasively located$_A$ at $z$.
+* **$\boldsymbol{\textit{PPL}_A}$ Additivity**. For any $x$, any $yy$, and any $z$, if $z$ is a fusion of $yy$ and $x$ is plurally pervasively located$_A$ at each of $yy$, then $x$ is plurally pervasively located$_A$ at $z$.
 
-If our question about $r_7 +r_8$ was about $\PPL_A$, then the answer is ‘Yes’. Object $o_m$ is exactly located at $r_7$, so it is plurally pervasively located there. Likewise, for $r_8$. So, given $\PPL_A$ Additivity, $o_m$ is plurally pervasively located$_A$ at their fusion, $r_7 +r_8$.
+If our question about $r_7 +r_8$ was about $\textit{PPL}_A$, then the answer is ‘Yes’. Object $o_m$ is exactly located at $r_7$, so it is plurally pervasively located there. Likewise, for $r_8$. So, given $\textit{PPL}_A$ Additivity, $o_m$ is plurally pervasively located$_A$ at their fusion, $r_7 +r_8$.
 
-However, it seems that we can also grasp a *PPL*-like relation, call it $\PPL_N$, that is not additive in this way. If our question is about $\PPL_N$, then the answer is presumably ‘No’. An object bears $\PPL_N$ only to those regions that are the same size or smaller than the object. When an object is multilocated, it may be exactly located at each of several regions but not at their fusion. Likewise, such an object may be plurally pervasively located$_N$ at each of several regions but not their fusion. This seems to be the case with $o_m$. It is one square meter in area: that is its one and only size. It is not, for example, two square meters in area. The region $r_7 +r_8$, on the other hand, is two square meters in area. Since this is not the same size or smaller than the size of $o_m$, we should say that $o_m$ is not plurally pervasively located$_N$ at $r_7 +r_8$. Object $o$ is not big enough to be plurally pervasively located$_N$ at $r_7 +r_8$.
+However, it seems that we can also grasp a *PPL*-like relation, call it $\textit{PPL}_N$, that is not additive in this way. If our question is about $\textit{PPL}_N$, then the answer is presumably ‘No’. An object bears $\textit{PPL}_N$ only to those regions that are the same size or smaller than the object. When an object is multilocated, it may be exactly located at each of several regions but not at their fusion. Likewise, such an object may be plurally pervasively located$_N$ at each of several regions but not their fusion. This seems to be the case with $o_m$. It is one square meter in area: that is its one and only size. It is not, for example, two square meters in area. The region $r_7 +r_8$, on the other hand, is two square meters in area. Since this is not the same size or smaller than the size of $o_m$, we should say that $o_m$ is not plurally pervasively located$_N$ at $r_7 +r_8$. Object $o$ is not big enough to be plurally pervasively located$_N$ at $r_7 +r_8$.
 
 This completes our preamble. If we invoke the ‘is one of’ predicate from plural logic, symbolized as ‘$\prec$’, then we can state System 5 as follows:
 
 **(DS5.1)**
 
-$x$ is exactly located at $y$ $=_{\df}$ $x$ is plurally pervasively located at $y$ but not at anything that has $y$ as a proper part (Loss 2023). $$L(x, y) =_{\df} \PPL(x, y) \amp \forall z[(\PPL(x, z) \amp P(y, z)) \rightarrow z=y]$$
+$x$ is exactly located at $y$ $=_{\textit{df}}$ $x$ is plurally pervasively located at $y$ but not at anything that has $y$ as a proper part (Loss 2023). $$L(x, y) =_{\textit{df}} \textit{PPL}(x, y) \mathbin{\&} \forall z[(\textit{PPL}(x, z) \mathbin{\&} P(y, z)) \rightarrow z=y]$$
 
 **(DS5.2)**
 
-$x$ is weakly located at $y$ $=_{\df}$ $x$ is one of some things that are plurally pervasively located at $y$. $$\WKL(x, y) =_{\df} \exists xx[x\prec xx \amp \PPL(xx, y)]$$
+$x$ is weakly located at $y$ $=_{\textit{df}}$ $x$ is one of some things that are plurally pervasively located at $y$. $$\textit{WKL}(x, y) =_{\textit{df}} \exists xx[x\prec xx \mathbin{\&} \textit{PPL}(xx, y)]$$
 
 Notice that both exact and weak location are defined so that both of their argument positions are singular, though they are defined in term of plural pervasive location. It is also worth noting that while System 5 adopts Loss’s definition of exact location, it does not adopt his complex definition of weak location. The definition we consider here is simpler.
 

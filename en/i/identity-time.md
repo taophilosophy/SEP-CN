@@ -331,11 +331,11 @@ Despite this putative conflict with LL, some philosophers are prepared to defend
 
 In the Ship of Theseus case, a temporary identity theorist will hold that Replacement and Reassembly are identical at $t_1$, but distinct ships at $t_2$. This does not contradict the transitivity of identity, which, they accept in the following, modified, sense as the Transitivity of Temporary Identity (Gallois 1998, 70)[^gallois-1998]:
 
-$$\tag{TTI} \forall x\forall y\forall z[(\text{At } t: x=y \amp \text{ At } t: y=z) \rightarrow \text{ At } t: x=z]. $$
+$$\tag{TTI} \forall x\forall y\forall z[(\text{At } t: x=y \mathbin{\&} \text{ At } t: y=z) \rightarrow \text{ At } t: x=z]. $$
 
 According to the temporary identity theory, temporary identity is identity. Because of this, it should be a transitive relation. Ralf Bader argues that the temporary identity relation fails even this version of transitivity of identity. To see why, imagine two objects $B$ and $D$, at $t$. Later at $t', B$ and $D$ both undergo fission. Simultaneously as the fissions, a product of $B$’s fission and a product of D’s fission fuse. The outcome of these simultaneous fusion and fissions is that, at $t'$ there are three objects: $A, C$, and $E. B$ has split into $A$ and $C, D$ has split into $C$ and $E$. In this case, the following is true:
 
-$$ \text{At } t: A=C \amp \text{ At }t: C=E $$
+$$ \text{At } t: A=C \mathbin{\&} \text{ At }t: C=E $$
 
 Given TTI, this would entail
 

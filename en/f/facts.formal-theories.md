@@ -36,7 +36,7 @@ We let the *product* of some given sets of facts $G, H,\ldots$ be the set of all
 
 1. For $F$ a $n$-place predicate and $n_1 , \ldots ,n_n$ constants, $V_w (F(n_1 , \ldots ,n_n)) = \{[R$; $a_1 , \ldots ,a_n]\}$ and $F_w (F(n_1 , \ldots ,n_n)) = \{[S$; $a_1 , \ldots ,a_n]\}$, where $R$ is the relation expressed by $F, S$ is the dual of $R$, and each $n_i$ designates the corresponding $a_i$;
 2. $V_w (\neg A) = F_w (A)$, and $F_w (\neg A) = T_w (A)$;
-3. $V_w (A \amp B) =$ the product of $V_w (A)$ and $V_w (B)$, and $F_w (A \amp B) =$ the union of $F_w (A)$ and $F_w (B)$;
+3. $V_w (A \mathbin{\&} B) =$ the product of $V_w (A)$ and $V_w (B)$, and $F_w (A \mathbin{\&} B) =$ the union of $F_w (A)$ and $F_w (B)$;
 4. $V_w (\forall x\phi(x)) =$ the product of all the sets $V_w (\phi(n))$ for $n$ a name of some member of $D_w$, and $F_w (\forall x\phi(x)) =$ the union of all the sets $F_w (\phi(n))$ for $n$ a name of some member of $D_w$.
 
 It is then easy to verify that for every sentence $A$ of our language, $A$ is true in world $w$ iff some verifier of $A$ relative to $w$ exists in $w$, and $A$ is false in world $w$ iff some falsifier of $A$ relative to $w$ exists in $w$.

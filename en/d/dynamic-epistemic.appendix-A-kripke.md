@@ -18,11 +18,11 @@ Figure A1 pictures a Kripke model *M*. This model consists of two worlds: an “
 
 Formally, the notion of Kripke model is defined as follows.
 
-**Kripke model.** Given a nonempty set $\sP$ of propositional letters and a finite nonempty set $\sA$ of agents, a *Kripke model* is a structure $$ M=(W,R,V) $$ consisting of
+**Kripke model.** Given a nonempty set ${\mathcal P}$ of propositional letters and a finite nonempty set ${\mathcal A}$ of agents, a *Kripke model* is a structure $$ M=(W,R,V) $$ consisting of
 
 * a nonempty set *W* of *worlds* identifying the possible states of affairs that might obtain,
-* a function $R:\sA\to \wp(W\times W)$ that assigns to each agent *a* a binary *possibility relation* $R_a\subseteq W\times W$ with $wR_av$ indicating that agent *a* will entertain world *v* as a candidate for the actual world whenever we assume that *w* is in fact actual), and
-* a *propositional valuation* $V:\sP\to \wp(W)$ mapping each propositional letter $p\in\sP$ to the set $V(p)\subseteq W$ of worlds at which that letter is true.
+* a function $R:{\mathcal A}\to \wp(W\times W)$ that assigns to each agent *a* a binary *possibility relation* $R_a\subseteq W\times W$ with $wR_av$ indicating that agent *a* will entertain world *v* as a candidate for the actual world whenever we assume that *w* is in fact actual), and
+* a *propositional valuation* $V:{\mathcal P}\to \wp(W)$ mapping each propositional letter $p\in{\mathcal P}$ to the set $V(p)\subseteq W$ of worlds at which that letter is true.
 
 Notation: if *M* is a Kripke model, then adding a superscript *M* to a symbol in $\{W,R,V\}$ is used to denote a component of the triple that makes up *M* in such a way that $(W^M,R^M,V^M)=M$. An *a-arrow* (sometimes also called an *$R_a$-arrow*) is a pair of worlds $(w,v)$ satisfying $wR_av$, which says that the *a*-arrow points from the source world *w* to the target world *v*. A *pointed Kripke model*, sometimes called a *scenario* or a *situation*, is a pair $(M,w)$ consisting of a Kripke model *M* and a world $w\in W^M$ (called the *point*) that designates the state of affairs that we (the formal modelers) currently assume to be actual. In drawing a Kripke model, worlds are indicated as circles labeled by their names, a letter *p* is true at a world *w* (i.e., $w\in V(p)$) if and only if *p* is listed inside the circle for world *w*, and arrows between worlds are drawn explicitly, often with a single arrow labeled by a set or a list of agents denoting a family of arrows, one for each agent in the set or list. If the model is pointed, the point is indicated by a double circle. See Figure A1 above for an example drawing.
 
@@ -30,9 +30,9 @@ For a given possibility relation $R_a$, some combination of relational propertie
 
 The collection of formulas interpreted on pointed Kripke models generally contains at least the formulas coming from a modal language \\eqref{ML } defined by the following grammar:
 
-$$\begin{gather*}\taglabel{ML } F \ccoloneqq p \mid F \wedge F \mid \neg F \mid [a]F \\ \small p \in \sP,\; a \in \sA \end{gather*}$$
+$$\begin{gather*}{\tag{ML }\label{ML }} F \;{\mathrel{::=}}\; p \mid F \wedge F \mid \neg F \mid [a]F \\ \small p \in {\mathcal P},\; a \in {\mathcal A} \end{gather*}$$
 
-In words, the above “Backus–Naur Form” for defining symbolic notation defines the formulas of the language \\eqref{ML } (a.k.a., the “\\eqref{ML }-formulas”) as follows. First, each of the letters *p* coming from a given nonempty set $\sP$ of propositional letters is an \\eqref{ML }-formula. Second, given \\eqref{ML }-formulas $F_1$ and $F_2$, each of the following is also an \\eqref{ML }-formula: the conjunction $F_1\land F_2$, the negation $\lnot F_1$, and the modal expression $[a]F_1$ obtained using an *a* coming from a given finite (and nonempty) set $\sA$ of agent names. (The symbol “$[a]$” is called a *modal operator*, a *modality*, or a *modal*.) Third, something is an \\eqref{ML }-formula if and only if it can be formed from a propositional letter by way of conjunction, negation, or addition of a modal in the manner just specified. And this defines the collection of \\eqref{ML }-formulas. When convenient, we will identify the expression “\\eqref{ML }” with the set of \\eqref{ML }-formulas. Other languages we define later will also be defined by Backus–Naur notation using similar notational conventions.
+In words, the above “Backus–Naur Form” for defining symbolic notation defines the formulas of the language \\eqref{ML } (a.k.a., the “\\eqref{ML }-formulas”) as follows. First, each of the letters *p* coming from a given nonempty set ${\mathcal P}$ of propositional letters is an \\eqref{ML }-formula. Second, given \\eqref{ML }-formulas $F_1$ and $F_2$, each of the following is also an \\eqref{ML }-formula: the conjunction $F_1\land F_2$, the negation $\lnot F_1$, and the modal expression $[a]F_1$ obtained using an *a* coming from a given finite (and nonempty) set ${\mathcal A}$ of agent names. (The symbol “$[a]$” is called a *modal operator*, a *modality*, or a *modal*.) Third, something is an \\eqref{ML }-formula if and only if it can be formed from a propositional letter by way of conjunction, negation, or addition of a modal in the manner just specified. And this defines the collection of \\eqref{ML }-formulas. When convenient, we will identify the expression “\\eqref{ML }” with the set of \\eqref{ML }-formulas. Other languages we define later will also be defined by Backus–Naur notation using similar notational conventions.
 
 We make use of the usual notational abbreviations (from classical propositional logic) when writing formulas containing Boolean connectives other than conjunction ($\land$) or negation ($\lnot$); this includes, among others, appropriate abbreviations for material implication ($\to$), disjunction ($\lor$), the always-true propositional constant $\top$ for truth, and the always-false propositional constant $\bot$ for falsehood. The formula $[a]F$ is assigned either the epistemic reading “agent *a* knows *F*” or the doxastic reading “agent *a* believes *F*”, with the particular choice of reading depending on the situation to be modeled. Formulas are therefore used to express Boolean combinations of “ontic” (i.e., non-epistemic and non-doxastic) statements along with statements of agents’ knowledge (or beliefs). As an example, the formula $p\land\lnot [a]p$, which says that “*p* is true and agent *a* does not know that *p* is true”, expresses an ontic fact *p* along with the negation of the epistemic statement $[a]p$. (Here an epistemic reading of $\lnot [a]p$ was taken; a doxastic one could have been used just as well.) For a set *B* of agents, we make the following abbreviation:
 
@@ -40,19 +40,19 @@ $$ [B]F \text{ denotes } \bigwedge_{a\in B}[a]F. $$
 
 which is the conjunction of all formulas $[a]F$ with *a* ranging over the set *B*. The formula $[B]F$ therefore says, “everyone in group *B* knows (or believes) *F*”. If common knowledge is to be included in the language for the purposes of a particular scenario, then the grammar \\eqref{ML+C} is used:
 
-$$\begin{gather*}\taglabel{ML+C} F \ccoloneqq p \mid F \wedge F \mid \neg F \mid [a]F \mid [B*]F \\ \small p \in \sP,\; a \in \sA,\; B\subseteq\sA \end{gather*}$$
+$$\begin{gather*}{\tag{ML+C}\label{ML+C}} F \;{\mathrel{::=}}\; p \mid F \wedge F \mid \neg F \mid [a]F \mid [B*]F \\ \small p \in {\mathcal P},\; a \in {\mathcal A},\; B\subseteq{\mathcal A} \end{gather*}$$
 
-The formula $[B*]F$ is read epistemically as “*F* is common knowledge among group *B*” and doxastically as “*F* is common belief among group *B*”. The expression $[C]F$ is used as an abbreviation for $[\sA]F$ (“it is common knowledge that *F* is true” or “it is common belief that *F* is true”). Sometimes authors choose to restrict grammar \\eqref{ML+C} by requiring that the common knowledge group is always the full group of agents (i.e., $B=\sA$), but we will not do this here.
+The formula $[B*]F$ is read epistemically as “*F* is common knowledge among group *B*” and doxastically as “*F* is common belief among group *B*”. The expression $[C]F$ is used as an abbreviation for $[{\mathcal A}]F$ (“it is common knowledge that *F* is true” or “it is common belief that *F* is true”). Sometimes authors choose to restrict grammar \\eqref{ML+C} by requiring that the common knowledge group is always the full group of agents (i.e., $B={\mathcal A}$), but we will not do this here.
 
 Each of the modal operators written between square brackets has a “dual” form defined by way of abbreviation and written using angled brackets:
 
-* The dual $\langle a\rangle$ of $[a]$ is an abbreviation defined by setting $\langle a\rangle F \coloneqq \lnot[a]\lnot F$.
-* Given a set *B* of agents, the dual $\langle B\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B\rangle F \coloneqq \lnot[B]\lnot F$.
-* Given a set *B* of agents, the dual $\langle B*\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B*\rangle F \coloneqq \lnot[B*]\lnot F$.
+* The dual $\langle a\rangle$ of $[a]$ is an abbreviation defined by setting $\langle a\rangle F {\mathrel{\;:=\;}} \lnot[a]\lnot F$.
+* Given a set *B* of agents, the dual $\langle B\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B\rangle F {\mathrel{\;:=\;}} \lnot[B]\lnot F$.
+* Given a set *B* of agents, the dual $\langle B*\rangle$ of $[B]$ is an abbreviation defined by setting $\langle B*\rangle F {\mathrel{\;:=\;}} \lnot[B*]\lnot F$.
 
 The dual form of an operator expresses consistency. For example, $\langle a\rangle F$ says, “*F* is consistent with agent *a*’s beliefs”. A knowledge reading is also possible.
 
-Some languages extend \\eqref{ML } by addition of the *universal modality* $\forall$. The formula $[\forall]F$ says that *F* is true at every world in the Kripke model. The dual of the universal modality is the *existential modality*, written for convenience as $[\exists]$ and defined as the abbreviation $[\exists]F\coloneqq\lnot[\forall]\lnot F$. The formula $[\exists]F$ says that *F* is true at some world in the model.
+Some languages extend \\eqref{ML } by addition of the *universal modality* $\forall$. The formula $[\forall]F$ says that *F* is true at every world in the Kripke model. The dual of the universal modality is the *existential modality*, written for convenience as $[\exists]$ and defined as the abbreviation $[\exists]F{\mathrel{\;:=\;}}\lnot[\forall]\lnot F$. The formula $[\exists]F$ says that *F* is true at some world in the model.
 
 The binary truth relation $\models$ between pointed models (written without delimiting parentheses) and formulas is defined inductively as follows:
 
@@ -64,7 +64,7 @@ The binary truth relation $\models$ between pointed models (written without deli
 * $M,w\models [B*]F$ holds if and only if $M,v\models F$ for each *v* satisfying $w(R_B)^*v$.
 * $M,w\models [\forall]F$ holds if and only if $M,v\models F$ for each $v\in W$.
 
-The relation $R_B\coloneqq\bigcup_{a\in A} R_a$ is the union of all relations $R_a$ with *a* in *B*, so that $xR_By$ holds if and only if $xR_ay$ holds for some *a* in *B*. The relation $(R_B)^*$ is the *reflexive-transitive closure* of $R_B$, so that $x(R_B)^*y$ holds if and only if $x=y$ or there is a finite sequence
+The relation $R_B{\mathrel{\;:=\;}}\bigcup_{a\in A} R_a$ is the union of all relations $R_a$ with *a* in *B*, so that $xR_By$ holds if and only if $xR_ay$ holds for some *a* in *B*. The relation $(R_B)^*$ is the *reflexive-transitive closure* of $R_B$, so that $x(R_B)^*y$ holds if and only if $x=y$ or there is a finite sequence
 
 $$ x R_B z_1 R_B z_2 R_B \cdots R_B z_n R_B y $$
 
@@ -74,7 +74,7 @@ of $R_B$-arrows connecting *x* to *y*. Said roughly, $R_B$ says what is consider
 * $M,w\models[b]\lnot[a]p$ — “agent *b* knows that agent *a* does not know *p*”; and
 * $M,w\models[C]\lnot([a]p\lor[a]\lnot p)$ — “it is common knowledge that agent *a* does not know whether *p* is true”.
 
-If $\sC_*$ is a collection of pointed Kripke models, then $\sC_*\models G$ means that *G* is true at each pointed model in collection $\sC_*$. Finally, $\models G$ means that *G* is true at all pointed Kripke models. For example, one can readily verify that
+If ${\mathcal C}_*$ is a collection of pointed Kripke models, then ${\mathcal C}_*\models G$ means that *G* is true at each pointed model in collection ${\mathcal C}_*$. Finally, $\models G$ means that *G* is true at all pointed Kripke models. For example, one can readily verify that
 
 $$\begin{equation*}\tag{K} \models[a](F\to G)\to([a]F\to[a]G), \end{equation*}$$
 

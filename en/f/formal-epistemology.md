@@ -365,7 +365,7 @@ The **NEC** rule looks immediately suspect: doesn’t it make everything true kn
 
 The three axiom schemas **P**, **K**, and **T**, together with the derivation rules **MP** and **NEC**, complete our minimal epistemic modal logic. They allow us to derive some basic theorems, one of which we’ll use in the next section:
 
-**Theorem ($\bwedge$-distribution).** $K(\phi \wedge \psi) \supset (K \phi \wedge K \psi)$
+**Theorem ($\boldsymbol{\wedge}$-distribution).** $K(\phi \wedge \psi) \supset (K \phi \wedge K \psi)$
 
 (See the technical supplement for a proof). This theorem says roughly that if you know a conjunction, then you know each conjunct. At least, each conjunct follows from what you know (I’ll be leaving this qualifier implicit from now on), which seems pretty sensible.
 
@@ -381,7 +381,7 @@ With this addition to our language in place, we can derive the following lemma (
 
 **Lemma (Unknowns are Unknowable).** $ \neg \Diamond K(\phi \wedge \neg K \phi)$
 
-This lemma basically says you can’t know a fact of the sort, “*φ* is true but I don’t know it’s true”, which seems pretty sensible. If you knew such a conjunction, the second conjunct would have to be true, which conflicts with your knowing the first conjunct. (This is where **$\bwedge$-distribution** proves useful.)
+This lemma basically says you can’t know a fact of the sort, “*φ* is true but I don’t know it’s true”, which seems pretty sensible. If you knew such a conjunction, the second conjunct would have to be true, which conflicts with your knowing the first conjunct. (This is where **$\boldsymbol{\wedge}$-distribution** proves useful.)
 
 Yet this plausible looking lemma leads almost immediately to the unknowability of some truths. Suppose for *reductio* that everything true could be known, at least in principle. That is, suppose we took as an axiom:
 
