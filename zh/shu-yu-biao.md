@@ -1922,6 +1922,9 @@
 | conscious state | conscious state | 意识状态 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | cognitive phenomenology | cognitive phenomenology | 认知现象学 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | cinematic model | cinematic model | 电影模型 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| computational model | computational model | 计算模型 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| central processor | central processor | 中央处理器 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| classical computationalism | classical computationalism | 古典计算主义 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4300,6 +4303,7 @@
 | inner sense | inner sense | 内感觉 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | intentional object | intentional object | 意向对象 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | immediate experience | immediate experience | 直接经验 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| intentional description | intentional description | 意向描述 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5500,6 +5504,8 @@
 | manipulation cases | manipulation cases | 操纵案例 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement） | 2026-12-10 |
 | material mode | material mode | 实质方式 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“实质说话方式” | 2026-12-10 |
 | mental representation | mental representation | 心理表征 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| machine functionalism | machine functionalism | 机器功能主义 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| mental computation | mental computation | 心理计算 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5816,6 +5822,7 @@
 | normative foundations | normative foundations | 规范基础 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 | national socialism | national socialism | 国家社会主义 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 | normal observers | normal observers | 正常观察者 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| neural network | neural network | 神经网络 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 ## O
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7417,6 +7424,7 @@
 | reduction sentence | reduction sentence | 还原语句 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | reductive intentionalism | reductive intentionalism | 还原论意向主义 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | retentional model | retentional model | 滞留模型 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| representational properties | representational properties | 表征性质 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 ## S
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8460,6 +8468,7 @@
 | subjective character | subjective character | 主观特征 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | sensory experience | sensory experience | 感觉经验 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
 | subjective experience | subjective experience | 主观经验 | consciousness-intentionality | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| scientific psychology | scientific psychology | 科学心理学 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8999,6 +9008,7 @@
 | temporal passage | temporal passage | 时间流逝 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | temporal properties | temporal properties | 时间性质 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | temporal extension | temporal extension | 时间延展 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| turing machine | turing machine | 图灵机 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 ## U
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

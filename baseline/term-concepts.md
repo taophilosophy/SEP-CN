@@ -183,3 +183,13 @@
 | retentional model | 以滞留与期待说明时间经验的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal；retention 从胡塞尔中译“滞留” | 2026-12-10 |
 | temporal extension | 经验或对象在时间上的延展 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | phenomenal unity | 意识经验在现象上的统一性 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| turing machine | 按纸带、状态与转移规则进行符号操作的抽象计算装置 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| neural network | 由大量简单单元连接而成、可学习权重的计算系统 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| computational model | 用计算过程刻画认知机制的模型 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| machine functionalism | 以图灵机状态刻画心理状态的功能主义 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| intentional description | 按命题态度与语义内容刻画心理状态的描述方式 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| representational properties | 心理状态所具有的关于对象的内容特征 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| central processor | 认知系统中执行统一调度的核心处理部件 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| mental computation | 心灵所进行的符号操作或信息加工 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| scientific psychology | 以实验方法研究心理现象的科学学科 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| classical computationalism | 认为认知是经典符号计算的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |

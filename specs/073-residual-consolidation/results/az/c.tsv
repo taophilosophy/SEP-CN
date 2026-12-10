@@ -88,7 +88,7 @@ computability	可计算性与复杂度 Computability and Complexity (Neil Immerm
 computation-physicalsystems	物理系统中的计算 Computation in Physical Systems (Gualtiero Piccinini)	18817	2936	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computational-complexity	计算复杂性理论 Computational Complexity Theory (Walter Dean)	36284	3609	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computational-linguistics	计算语言学 Computational Linguistics (Lenhart Schubert)	46589	11289	0	0	0	待执行	results/az/c/candidates-summary.tsv
-computational-mind	心灵计算理论 The Computational Theory of Mind (Michael Rescorla)	21888	5499	0	0	0	待执行	results/az/c/candidates-summary.tsv
+computational-mind	心灵计算理论 The Computational Theory of Mind (Michael Rescorla)	21888	5499	10	0	0	部分	results/az/c/adjudication-b19.tsv; tasks/manifests/2026-12-10-azc-b19.json
 computational-philosophy	计算哲学 Computational Philosophy (Patrick Grim、Daniel Singer)	24542	3827	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computer-science	计算机科学哲学 The Philosophy of Computer Science (Nicola Angius、Giuseppe Primiero、Raymond Turner)	21399	3345	0	0	0	待执行	results/az/c/candidates-summary.tsv
 computing-history	现代计算机发展史 The Modern History of Computing (B. Jack Copeland)	7924	1767	0	0	0	待执行	results/az/c/candidates-summary.tsv

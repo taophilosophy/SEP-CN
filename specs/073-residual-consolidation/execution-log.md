@@ -437,6 +437,14 @@
 4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,414、`check --idempotent` true、`check-md` 0、`check junk` 0。
 5. **证据**：`results/az/c/adjudication-b18.tsv`、`tasks/manifests/2026-12-10-azc-b18.json`、`checkpoint.json`、`gates.log`。
 
+## 2026-12-10 — I-c B19 批（心灵计算理论 10 条）
+
+1. **写入**：turing machine→图灵机、neural network→神经网络、computational model→计算模型、machine functionalism→机器功能主义、intentional description→意向描述、representational properties→表征性质、central processor→中央处理器、mental computation→心理计算、scientific psychology→科学心理学、classical computationalism→古典计算主义；首见 computational-mind；TBX 9,414→9,424，概念行累计 184 条。
+2. **核证**：Tavily 检索机器功能主义、古典计算主义、计算主义中文用例（2026-12-10）。
+3. **学科域**：computational-mind 在 `zh/mu-lu-s.md` 属“计算与信息哲学”下“人工智能与认知”，记 `科学、逻辑与数学.计算与信息哲学`。
+4. **门禁**：`term-concepts --strict` 0、`check terms` hard 0、`render --check` up_to_date 9,424、`check --idempotent` true、`check-md` 0、`check junk` 0。
+5. **证据**：`results/az/c/adjudication-b19.tsv`、`tasks/manifests/2026-12-10-azc-b19.json`、`checkpoint.json`、`gates.log`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
