@@ -1,0 +1,35 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+color concepts	用语言或知觉归类颜色的心智表征，争论其是否独立于语词	形而上学与认识论.心灵哲学	关联:color terms,color perception	D2	color
+surface colors	物体表面反射或散射光线形成的颜色，与光源色相对	形而上学与认识论.心灵哲学	关联:color constancy,color vision	D1	color.color-science-complexities
+light sources	自身发出可见辐射、充当颜色知觉刺激物的物体	形而上学与认识论.心灵哲学	关联:viewing conditions,color vision	D1	color.color-science-complexities
+visual system	自视网膜至视觉皮层、承担光信号转导与整合的神经通路	形而上学与认识论.心灵哲学	关联:color vision	D1	color.color-special-topics
+qualitative character	经验中被直接感受到、难以语词穷尽的性质维度	形而上学与认识论.心灵哲学	关联:subjective character,qualitative consciousness	D1	consciousness-intentionality
+noematic sense	现象学中意向活动所意指内容的意义成分，与意向作用相对	形而上学与认识论.心灵哲学	关联:intentional object,cognitive phenomenology	D1	consciousness-intentionality
+higher-order perception	以内感觉把一阶心理状态当作对象把握的主张	形而上学与认识论.心灵哲学	下位:higher-order theories；关联:inner sense	D1	consciousness-intentionality.consciousness-self
+visual consciousness	以视觉经验为内容的意识状态，呈现空间与颜色属性	形而上学与认识论.心灵哲学	关联:sensory experience,conscious state	D1	consciousness-intentionality
+deep neural networks	多层非线性单元堆叠、经数据训练自动提取特征的连接主义模型	科学、逻辑与数学.计算与信息哲学	上位:neural network；关联:classical computationalism	D1	computational-mind
+logic gates	实现基本布尔运算、可级联成计算电路的元件	科学、逻辑与数学.计算与信息哲学	关联:turing machine	D1	computational-mind
+neurophysiological description	以神经结构与电化学过程为词汇刻画认知活动的说明层次	科学、逻辑与数学.计算与信息哲学	关联:computational description,intentional description	D1	computational-mind
+turing-style computation	按有限状态与读写规则逐步操作符号的计算形式	科学、逻辑与数学.计算与信息哲学	关联:turing machine,computational model	D1	computational-mind
+machine states	自动机在某一时刻的内部配置，由当前符号与内部状态确定	科学、逻辑与数学.计算与信息哲学	关联:turing machine	D1	computational-mind
+indefinite exclusive cp-laws	只排除若干未具体指明的干扰因素的排他性定律形式	科学、逻辑与数学.一般科学哲学	上位:exclusive cp-laws	D1	ceteris-paribus
+strict laws	无例外适用、不含模糊限制词的定律	科学、逻辑与数学.一般科学哲学	关联:normic laws,special science laws	D1	ceteris-paribus
+universal laws	对某类对象全体成员均成立、不限于特定时空的规律陈述	科学、逻辑与数学.一般科学哲学	关联:normic laws,special science laws	D1	ceteris-paribus
+background conditions	定律生效时默认成立、通常不写入前件的环境性前提	科学、逻辑与数学.一般科学哲学	关联:disturbing factors,normal conditions	D1	ceteris-paribus
+normality conditions	以信念度或排序函数刻画、判定何谓正常情形的语义前提	科学、逻辑与数学.一般科学哲学	关联:normal conditions,disturbing factors	D1	ceteris-paribus
+great refusal	马尔库塞主张对发达工业社会一切统治形式作总体否定的立场	西方哲学史.现代哲学	关联:critical theory,frankfurt school	D1	critical-theory
+psychoanalytic theory	以无意识冲突与压抑解释心理病理及社会现象的理论体系	西方哲学史.现代哲学	关联:critical theory	D1	critical-theory
+instrumental rationality	以手段对目的的有效性为尺度、被批判理论视为支配形式的理性	西方哲学史.现代哲学	关联:critical theory,frankfurt school	D1	critical-theory
+communicative reason	以语言交往中相互理解与共识为根据的理性形式	西方哲学史.现代哲学	关联:discourse theory,critical theory	D1	critical-theory
+atomic weight	按同位素丰度加权、以碳十二为基准的元素原子平均质量	科学、逻辑与数学.物理科学哲学	关联:atomic number	D1	chemistry
+compositional formula	仅表明分子中各元素原子数目比例、不表连接方式的化学式	科学、逻辑与数学.物理科学哲学	关联:molecular structure	D1	chemistry
+pure substances	由单一化学物种构成、组成固定且各部分均一的物质	科学、逻辑与数学.物理科学哲学	关联:molecular structure	D1	chemistry
+quantum chemistry	用量子力学计算电子结构与成键的化学分支	科学、逻辑与数学.物理科学哲学	关联:electron density,chemical bond	D1	chemistry
+structural formulas	用元素符号与短线标出原子排列及成键方式的化学式	科学、逻辑与数学.物理科学哲学	关联:molecular structure,structural conception	D1	chemistry
+conscious mental states	主体当下亲身感受到、可作内省报告的心理状态	形而上学与认识论.心灵哲学	关联:conscious state,conscious awareness	D1	consciousness
+conscious self	在经验中被认作当下拥有其心理生活的那一个自我	形而上学与认识论.心灵哲学	关联:conscious awareness	D2	consciousness
+narrative consciousness	由自传式叙述与自我解释组织起来的意识形式	形而上学与认识论.心灵哲学		D2	consciousness
+absurd reasoning	加缪由荒诞感受推出反抗姿态的论证方式	西方哲学史.现代哲学		D1	camus
+superior man	卡利克勒斯指自然禀赋与能力超出常人、理应统治他人者	西方哲学史.古代哲学	关联:conventional justice,immoralism	D1	callicles-thrasymachus
+real ruler	塞拉西马柯指严格按技艺行事、不犯错误的统治者	西方哲学史.古代哲学	关联:conventional justice	D1	callicles-thrasymachus
+immoralist challenge	以“为何要正义”诘问道德、要求为其提供辩护的论题	西方哲学史.古代哲学	关联:immoralism,conventional justice	D1	callicles-thrasymachus

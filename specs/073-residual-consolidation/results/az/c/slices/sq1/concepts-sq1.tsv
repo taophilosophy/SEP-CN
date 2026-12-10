@@ -1,0 +1,26 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+observation terms	直接由观察谓词界定、不依赖科学理论的科学语言基本词项	西方哲学史.现代哲学	关联:observation language	D1	carnap
+confirmation measures	把证据对假说的支持程度表示为 0 到 1 之间数值的函数	西方哲学史.现代哲学	关联:ramsey sentence	D1	carnap.inductive-logic
+theoretical language	由理论词项构成、不能完全还原为观察语句的科学语言层次	西方哲学史.现代哲学	关联:observation language	D1	carnap
+faithful model assumption	断定模型状态空间与目标系统真实可能状态密切对应的方法论预设	科学、逻辑与数学.一般科学哲学	关联:faithful model；关联:target system	D1	chaos
+time series	按相继时刻依次记录某量观测值所形成的有序数据列	科学、逻辑与数学.一般科学哲学	关联:state space	D1	chaos
+planck’s constant	联系辐射量子能量与频率、标定经典描述失效界限的基本物理常量	科学、逻辑与数学.物理科学哲学	关联:quantum chaology	D1	chaos
+infinite binary sequences	由 0 与 1 组成、没有末项的符号串，是随机性判定的对象	科学、逻辑与数学.一般科学哲学	关联:binary sequence；关联:infinite sequence	D1	chance-randomness
+chance process	结果取决于客观机遇、可反复产生不确定结局的物理过程	科学、逻辑与数学.一般科学哲学	关联:fair coin；关联:single-case chance	D1	chance-randomness
+open set	由基本集取任意并集得出的点集，是测度可加性适用的一般对象	科学、逻辑与数学.数学哲学	关联:basic set	D1	chance-randomness.algorithmic-randomness
+classical incompatibilist argument	以无可避免为由推出自由与决定论不相容的推理形式	形而上学与认识论.行动哲学	关联:consequence argument；关联:source incompatibilist argument	D1	compatibilism
+classical compatibilism	以霍布斯、休谟为代表、把自由理解为不受外部阻碍的立场	形而上学与认识论.行动哲学	关联:classical compatibilist	D1	compatibilism
+morally reactive attitudes	以怨恨、感激等情感回应为内容、构成责任实践基础的人际态度	形而上学与认识论.行动哲学	关联:reactive attitudes	D1	compatibilism
+reasons-responsive mechanism	驱动行动、并对相关理由保持适度敏感的心理运作方式	形而上学与认识论.行动哲学	关联:guidance control；关联:regulative control	D1	compatibilism
+autonomous agency	行动者依其反思认可的信念与价值自行决定行动的能力	形而上学与认识论.行动哲学	关联:self-control	D1	compatibilism.supplement
+real self	经反思认同而真正代表行动者本人的欲望层级结构	形而上学与认识论.行动哲学	关联:second-order desires	D1	compatibilism.supplement
+willing addict	既有吸毒的一阶欲望、又认同该欲望而不图摆脱的成瘾者	形而上学与认识论.行动哲学	关联:first-order desires；关联:second-order desires	D1	compatibilism
+morally responsible agency	行动者足以承受道德褒贬的能动状态与能力	形而上学与认识论.行动哲学	关联:responsible agency	D1	compatibilism
+retentionalism	把时间经验解释为当下时刻包含对刚逝内容之保持的理论	形而上学与认识论.心灵哲学	关联:retentional model	D1	consciousness-temporal
+objective duration	被经验对象在公共时间中实际占有的间隔，与主观感受相对	形而上学与认识论.心灵哲学	关联:phenomenal duration	D2	consciousness-temporal.figdesc
+temporal structure	经验或事件序列中各时刻之间的先后、间隔与并存关系	形而上学与认识论.心灵哲学	关联:temporal experience	D1	consciousness-temporal
+pure coordination	各参与者收益一致、只要选择同一选项便能互利的博弈情境	科学、逻辑与数学.社会科学哲学	关联:coordination equilibrium	D1	common-knowledge
+common prior	各方在信念更新前共享同一概率分布的建模设定	科学、逻辑与数学.社会科学哲学	关联:aumann correlated equilibrium；关联:bayesian rationality	D1	common-knowledge
+best response	在他人策略既定下使自身收益最大化的策略选择	科学、逻辑与数学.社会科学哲学	关联:pure strategy	D1	common-knowledge
+payoff structure	博弈中各策略组合所对应结果被赋予数值的分布格局	科学、逻辑与数学.社会科学哲学	关联:strategic form	D1	common-knowledge
+symmetric reasoners	彼此之间一方由某命题推得另一命题、各方皆然的认知主体	科学、逻辑与数学.社会科学哲学	关联:common knowledge	D1	common-knowledge

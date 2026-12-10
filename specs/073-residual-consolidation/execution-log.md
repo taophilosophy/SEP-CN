@@ -472,6 +472,18 @@
 7. **首批并行起跑**：I-c 剩余件切片 4 片共 30 件（cap 10/5/10/10，入册上限 238 条），切片与候选摘表落 `results/az/c/slices/`，契约 `BRIEF.md`，子代理 sq1–sq4 并行只读产出，写库待主代理串行。
 8. **未提交工作树**（非本卡范围，待裁）：`rules/adr/0124`（M，MathJax 3.2.2）、`rules/adr/0125`（新，恢复 MathJax 4）二者口径互斥；`specs/008/results/orig-missing.txt`（M）、`rules/reference/translation-methodology/`（新，未跟踪）。
 
+## 2026-12-10 — I-c 首批并行裁定与写库（sq1／sq2／sq3；sq4 在跑）
+
+1. **并行**：四片只读裁定（sq1 6 件／sq2 12 件／sq3 6 件／sq4 6 件），契约 `results/az/c/slices/BRIEF.md`；子代理未写库、未提交。
+2. **校验**：`bin/azc_slice_validate.py`（V1–V9）独立复算。sq1 0 问题、sq2 0 问题；sq3 1 问题＝`turing machine` 与库内重复（根因：候选表 v2 冻结于 2026-12-09，B19 于 12-10 已登记该键，池态过期）。
+3. **写库计划**：`bin/azc_write_plan.py` 以**当前 TBX 键**为权威做 N1／N2／N3 规范化，剔除 3 条（`turing machine`、`turing’s thesis` 均 already_in_tbx；`confirmation measures` 系本批首条冒烟写入），计划 111 条；关系列归一为全角冒号＋分号（`关联：a；关联：b`）。
+4. **写入**：`bin/azc_write_apply.py --all` 单线程逐条 `termbase add`，111／111 成功；加冒烟 1 条，本批共写 **112 条**，TBX 9,443→**9,555**。
+5. **概念层**：`termbase render` 只重建两登记册，`baseline/term-concepts.md` **无生成器**（唯一读取方 `termbase extract`），而 `check term-concepts --strict` 恰读该文件；故按既有批次同一路径，用 `bin/azc_concepts_append.py` 追加 113 行，并剔除误入的 `turing’s thesis` 1 行（与库内 `Turing's thesis` 同指），实际净增 112 行。
+6. **门禁**：`check terms` 0／`check term-concepts --strict` 0／`render --check` 0（9,555）／`check --idempotent` true／`check-md` 0／`relations --all` 0／`coverage` 0。
+7. **记账**：`c.tsv` 逐件回填（171 行；21 件更新）；`checkpoint.json` `registered_total` 204→**316**、`concept_rows` 316、状态 `sq-batch-1-complete`。
+8. **产物**：`writeplan-2026-12-10.tsv`、`writeplan-rejects.tsv`、`write-apply-2026-12-10.log`、`tasks/manifests/2026-12-10-azc-sq1/2/3.json`。
+9. **发现（交 A 组／069）**：装配产物 `baseline/term-concepts.md` 缺“由 TBX 生成”的路径，目前只能追加维护，属装配链缺口；建议 069 增 `termbase render --kind concepts` 或等价生成器，以免手工维护漂移。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

@@ -781,6 +781,14 @@
 | analytic-synthetic distinction | analytic-synthetic distinction | 分析—综合区分 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | alternative possibilities | alternative possibilities | 可供取舍的可能性 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | antisemitism | antisemitism | 反犹主义 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| autonomous agency | autonomous agency | 自主能动性 | compatibilism.supplement | 多译形择一（自主性／自主能动性），取与在册「责任能动性」同族之形；来源：Mele 自主性论述中文评述（2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
+| atomic weight | atomic weight | 原子量 | chemistry | 学界通行直译（与已登记 atomic number 成对）；首见 chemistry | 2026-12-10 |
+| absurd reasoning | absurd reasoning | 荒诞推理 | camus | 加缪《西西弗神话》自述用语，原文加引号反复出现；汉译多作“荒诞推理”；Tavily 核证 2026-12-10；首见 camus | 2026-12-10 |
+| antecedent strengthening | antecedent strengthening | 前件强化 | counterfactuals | 学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇谓其在反事实语境下通常无效 | 2026-12-10 |
+| accessible world | accessible world | 可及世界 | counterfactuals | 学界通行（模态逻辑，accessibility）；首见 counterfactuals；本篇指相对给定世界可考察的其他可能情形 | 2026-12-10 |
+| act-consequentialist counterpart theory | act-consequentialist counterpart theory | 行为后果论对应理论 | consequentializing | 本篇专名义（Portmore）：与目标学说在每一可能世界给出同一组道义判断的后果论理论；WebSearch 核证 2026-12-10（Portmore 2007 摘要“same set of deontic verdicts”）；取“对应理论”以免与刘易斯 counterpart theory 混 | 2026-12-10 |
+| agent-centered restrictions | agent-centered restrictions | 以行为者为中心的约束 | consequentializing | 学界通行；WebSearch 核证 2026-12-10（《哲学动态》2023 年第 6 期张会永文作“以行为者为中心的约束”）；亦作“以行动者为中心的限制” | 2026-12-10 |
+| act-consequentialist theory | act-consequentialist theory | 行为后果论理论 | consequentializing | 学界通行；act-consequentialism 依库内 consequentialism＝后果论 定“行为后果论”；首见 consequentializing | 2026-12-10 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1042,6 +1050,10 @@
 | basic set | basic set | 基本集 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | bohmian mechanics | bohmian mechanics | 玻姆力学 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | best system | best system | 最佳系统 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| best response | best response | 最优反应 | common-knowledge | 博弈论通行直译；来源：CORE Econ 中文版 §4.3「最优反应」（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| background conditions | background conditions | 背景条件 | ceteris-paribus | 学界通行直译（与 disturbing factors 相对）；首见 ceteris-paribus | 2026-12-10 |
+| bloom’s taxonomy | bloom’s taxonomy | 布卢姆分类学 | critical-thinking | 学界通行（教育学；Bloom 通行作“布卢姆”，亦作“布鲁姆”）；首见 critical-thinking；指认知目标层级分类 | 2026-12-10 |
+| best outcome | best outcome | 最佳后果 | consequentializing | 学界通行（后果论）；outcome 在本篇作“后果”；首见 consequentializing；候选池误标 person，按术语登记 | 2026-12-10 |
 ## C
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1931,6 +1943,21 @@
 | cartesian theater | cartesian theater | 笛卡尔剧场 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 | cerebral celebrity | cerebral celebrity | 大脑名人 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 | conscious awareness | conscious awareness | 意识觉察 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| confirmation measures | confirmation measures | 确证测度 | carnap.inductive-logic | 多译形择一（确证度／确证测度），取「确证测度」；来源：《概率确证测度的评估与选择》（中山大学逻辑与认知研究所 studiesinlogic，2026-12-10 检索）；首见 carnap.inductive-logic | 2026-12-10 |
+| chance process | chance process | 机会过程 | chance-randomness | 多译形择一（机会过程／机遇过程），取「机会过程」；来源：有道词典 chance process 词条（2026-12-10 检索）；首见 chance-randomness | 2026-12-10 |
+| classical incompatibilist argument | classical incompatibilist argument | 古典不相容论论证 | compatibilism | 仿在册「古典相容论者」（古典相容论者）定名；学界通行；首见 compatibilism | 2026-12-10 |
+| classical compatibilism | classical compatibilism | 古典相容论 | compatibilism | 仿在册「古典相容论者」定名；学界通行；首见 compatibilism | 2026-12-10 |
+| common prior | common prior | 共同先验 | common-knowledge | 多译形择一（共同先验／共同先验假设），取「共同先验」；来源：知经「共同先验」词条、Edgepedia「相关均衡」（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| color concepts | color concepts | 颜色概念 | color | 学界通行直译（颜色哲学／语言哲学，维特根斯坦“颜色概念的逻辑”用法）；首见 color | 2026-12-10 |
+| communicative reason | communicative reason | 交往理性 | critical-theory | 多译：交往理性／沟通理性；中国社会科学网多篇以“交往理性”为主形；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| compositional formula | compositional formula | 组成式 | chemistry | 只表元素组成比的化学式；科普中国“化学式”条目作“化学组成式”；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| conscious mental states | conscious mental states | 意识心理状态 | consciousness | 学界通行直译；首见 consciousness | 2026-12-10 |
+| conscious self | conscious self | 意识自我 | consciousness | 学界通行直译（自我意识讨论）；首见 consciousness | 2026-12-10 |
+| critical thinking dispositions | critical thinking dispositions | 批判性思维倾向 | critical-thinking | 学界通行（批判性思维研究，dispositions／abilities 二分）；首见 critical-thinking；与库内 critical thinking＝批判性思维 同族 | 2026-12-10 |
+| critical thinking abilities | critical thinking abilities | 批判性思维能力 | critical-thinking | 学界通行；首见 critical-thinking；本篇与 dispositions 对举，指可经训练获得的能力 | 2026-12-10 |
+| critical thinking skills | critical thinking skills | 批判性思维技能 | critical-thinking | 学界通行；首见 critical-thinking；本篇与 ability 通用，取“技能”分流操作层面 | 2026-12-10 |
+| critical thinker | critical thinker | 批判性思维者 | critical-thinking | 学界通行；首见 critical-thinking；本篇界定为在适当场合倾向并能够审慎推理的人 | 2026-12-10 |
+| counterfactual reasoning | counterfactual reasoning | 反事实推理 | counterfactuals | 学界通行（逻辑学／认知科学）；首见 counterfactuals；与库内 counterfactual conditional＝反事实条件句 同域而分列 | 2026-12-10 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2445,6 +2472,12 @@
 | disturbing factors | disturbing factors | 干扰因素 | ceteris-paribus | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
 | discourse theory | discourse theory | 话语理论 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；亦译“商谈理论” | 2026-12-10 |
 | disclosive critique | disclosive critique | 揭示性批判 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；学界未见固定中译，通行直译 | 2026-12-10 |
+| deep neural networks | deep neural networks | 深度神经网络 | computational-mind | 学界通行直译（机器学习／认知科学）；首见 computational-mind | 2026-12-10 |
+| designatum | designatum | 所指 | church | 弗雷格语义学用语，与 sense 对举；SEP“Church”supplement E 明言 sense 决定 designatum，WebSearch 核证 2026-12-10；亦作“指称物” | 2026-12-10 |
+| disjunctive antecedents | disjunctive antecedents | 析取前件 | counterfactuals | 学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇讨论其可否分解 | 2026-12-10 |
+| ding | ding | 鼎 | chinese-change.appendix | 卦名，原文具见 en/c/chinese-change.appendix.md:82“Ding 鼎（The Cauldron）”；首见 chinese-change.appendix | 2026-12-10 |
+| decision method | decision method | 判定方法 | church-turing | 学界通行；首见 church-turing；与 decision problem（问题）分列，指判定该类问题的机械程序 | 2026-12-10 |
+| deontic verdicts | deontic verdicts | 道义判断 | consequentializing | 学界通行（规范伦理学 deontic）；首见 consequentializing；与评价性判断（好／更好）对举 | 2026-12-10 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2995,6 +3028,9 @@
 | elementary experiences | elementary experiences | 基本经验 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | external questions | external questions | 外部问题 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例 | 2026-12-10 |
 | extensional model | extensional model | 延展模型 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| entscheidungsproblem | entscheidungsproblem | 判定问题 | church-turing | 德文原词，学界通行译“判定问题”；与库内 decision problem＝判定问题 一致；首见 church-turing，指希尔伯特所提判定性问题 | 2026-12-10 |
+| effective method | effective method | 能行方法 | church-turing | 学界通行（可计算性）；WebSearch 核证 2026-12-10（科普中国《判定问题》“能行的方法”）；亦作“有效方法”，取前者以免与 everyday 义混 | 2026-12-10 |
+| effectively calculable | effectively calculable | 能行可计算 | church-turing | 学界通行；WebSearch 核证 2026-12-10（科普中国《能行性和一般递归》“能行可计算函数”）；丘奇本篇旧译“有效可算”，取现行形 | 2026-12-10 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3291,6 +3327,9 @@
 | formal mode | formal mode | 形式方式 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“形式说话方式” | 2026-12-10 |
 | frankfurt school | frankfurt school | 法兰克福学派 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Frankfurt School 的审定名词库凭证（termonline-all·新闻学与传播学，2026-10-31 浏览器通道） | 2026-12-10 |
 | formal syntactic description | formal syntactic description | 形式句法描述 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| faithful model assumption | faithful model assumption | 忠实模型假设 | chaos | 直译合成，成分在册（「忠实模型」忠实模型）；学界通行（混沌建模争论，Werndl 一系）；首见 chaos | 2026-12-10 |
+| functional calculus | functional calculus | 函项演算 | church-turing | 学界通行（数理逻辑）；首见 church-turing；本篇指丘奇的一阶函项演算 | 2026-12-10 |
+| footian procedure | footian procedure | 富特式程序 | consequentializing | Foot 通行译“富特”（菲利帕·富特），-footian 构词作“富特式”；WebSearch 2026-12-10 检索知网 Portmore 论文中译仅见机译（“以施动者为中心的后果性限制”），不可采；存疑后定，待复核；候选池误标 person | 2026-12-10 |
 ## G
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3531,6 +3570,9 @@
 | global lyapunov exponent | global lyapunov exponent | 全局李雅普诺夫指数 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | genealogical critique | genealogical critique | 谱系学批判 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 | global workspace | global workspace | 全局工作空间 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| great refusal | great refusal | 大拒绝 | critical-theory | 马尔库塞专门用语；百度百科“大拒绝”、人民论坛网、中国社会科学院马克思主义研究院文均用之；Tavily 核证 2026-12-10；首见 critical-theory；候选池误标 person | 2026-12-10 |
+| grelling’s paradox | grelling’s paradox | 格雷林悖论 | church | 语义悖论通行译名；WebSearch 核证 2026-12-10（MathWorld 中文版“格雷林悖论”；另见“格雷林-纳尔逊悖论”）；亦作“格瑞林悖论” | 2026-12-10 |
+| ge | ge | 革 | chinese-change.appendix | 卦名，原文具见 en/c/chinese-change.appendix.md:81“Ge 革（Radical Change）”；首见 chinese-change.appendix | 2026-12-10 |
 ## H
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3810,6 +3852,9 @@
 
 | human interests | human interests | 人类旨趣 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；《知识与人类旨趣》 | 2026-12-10 |
 | higher-order theories | higher-order theories | 高阶理论 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| higher-order perception | higher-order perception | 高阶知觉 | consciousness-intentionality.consciousness-self | 学界通行直译（高阶理论族，与“内感觉”同系）；files=2 入队；首见 consciousness-intentionality.consciousness-self | 2026-12-10 |
+| heterological | heterological | 异谓的 | church | 与“自谓的”对举的语义悖论用语；WebSearch 核证 2026-12-10（MathWorld 中文版“异谓悖论”）；亦作“它谓的” | 2026-12-10 |
+| hedonic utility | hedonic utility | 快乐效用 | consequentializing | 边沁式功利主义的计量对象；WebSearch 核证 2026-12-10（边沁《道德与立法原理》中文材料：快乐与痛苦的数量核算）；亦作“享乐效用”，多译法择一 | 2026-12-10 |
 ## I
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4313,6 +4358,12 @@
 | immediate experience | immediate experience | 直接经验 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | intentional description | intentional description | 意向描述 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | intentional realism | intentional realism | 意向实在论 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind；承 specs/058 语料回收大写键 Intentional realism 的凭证（学界通行译名，审定库无对口命中，2026-11-23） | 2026-12-10 |
+| infinite binary sequences | infinite binary sequences | 无限二进制序列 | chance-randomness | 合成直译，二成分均在册（「二进制序列」「无限序列」）；首见 chance-randomness | 2026-12-10 |
+| indefinite exclusive cp-laws | indefinite exclusive cp-laws | 不定排他性 CP 定律 | ceteris-paribus | 与已登记 exclusive cp-laws 同族（Schurz／Earman 分类）；CP 保留缩写；首见 ceteris-paribus | 2026-12-10 |
+| instrumental rationality | instrumental rationality | 工具理性 | critical-theory | 学界通行直译（韦伯—法兰克福学派；原文亦作 means-end reasoning）；首见 critical-theory | 2026-12-10 |
+| immoralist challenge | immoralist challenge | 非道德主义挑战 | callicles-thrasymachus | 与已登记 immoralism（非道德主义）同族的固定论题名（为何要正义）；首见 callicles-thrasymachus | 2026-12-10 |
+| intuitive logic | intuitive logic | 直观逻辑 | church | 本篇指未形式化的日常推理，与形式化演算对举，非“直觉主义逻辑”；WebSearch 核证 2026-12-10（SEOP Church 条 2.2 节语境）；直译，防与 intuitionistic logic（直觉主义逻辑）混 | 2026-12-10 |
+| indicative conditionals | indicative conditionals | 直陈条件句 | counterfactuals | 学界通行（语言学／逻辑学）；首见 counterfactuals；与 subjunctive conditional＝虚拟条件句对举 | 2026-12-10 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4390,6 +4441,7 @@
 | justified belief | — | 得到辩护的信念 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | justified true belief | — | 被证成的真信念（亦作“被证成的真信念”） | justep-coherence | 学界惯例（JTB 通行译法）；旧键“justified true belief（JTB）”并入（2026-11-21 撞形处置；旧键首现：knowledge-analysis） | 2026-11-21 |
 
+| jiji | jiji | 既济 | chinese-change | 卦名，原文具见同篇“Jiji 既濟（Ferrying Complete, #63）”；首见 chinese-change；繁体原文，主形取简体 | 2026-12-10 |
 ## K
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4540,6 +4592,7 @@
 
 | kolmogorov randomness | kolmogorov randomness | 柯尔莫哥洛夫随机性 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | knowledge hierarchy | knowledge hierarchy | 知识层级 | common-knowledge | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| kun | kun | 坤 | chinese-change | 卦名，原文具见同篇“Kun ䷁[2]”（第 177 行）；首见 chinese-change | 2026-12-10 |
 ## L
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4853,6 +4906,11 @@
 | logical syntax of language | logical syntax of language | 语言的逻辑句法 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | linguistic framework | linguistic framework | 语言框架 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
 | logical foundations | logical foundations | 逻辑基础 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| light sources | light sources | 光源 | color.color-science-complexities | 学界通行直译（颜色科学：光源色与物体色并列）；首见 color.color-science-complexities | 2026-12-10 |
+| logic gates | logic gates | 逻辑门 | computational-mind | 学界通行直译（McCulloch–Pitts 传统）；首见 computational-mind | 2026-12-10 |
+| logistic method | logistic method | 逻辑方法 | church | 学界通行（逻辑学）；SEP/SEOP“Alonzo Church”条释 logistic method 为建立形式化语言之方法，WebSearch 核证 2026-12-10；亦作“形式化方法”，多译法择一，取前形 | 2026-12-10 |
+| limit assumption | limit assumption | 极限假设 | counterfactuals | 刘易斯 1973 用语；WebSearch 核证 2026-12-10（Semantics and Pragmatics 10:18“The Limit Assumption”条释义）；亦作“极限假定” | 2026-12-10 |
+| line statements | line statements | 爻辞 | chinese-change | 系于每卦六爻之下的占断文字；原文“hexagram and line statements”；首见 chinese-change；与卦辞分列 | 2026-12-10 |
 ## M
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5518,6 +5576,9 @@
 | memory locations | memory locations | 记忆位置 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | meta-mental consciousness | meta-mental consciousness | 元心理意识 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 | multiple drafts | multiple drafts | 多重草稿 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| morally responsible agency | morally responsible agency | 道德责任能动性 | compatibilism | 在册「责任能动性」责任能动性之道德限定形；来源：费希尔一系中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| morally reactive attitudes | morally reactive attitudes | 道德反应态度 | compatibilism | 在册「反应性态度」反应性态度之道德限定形，直译合成；来源：斯特劳森《自由与怨恨》中译通行语境（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| machine states | machine states | 机器状态 | computational-mind | 学界通行直译（自动机理论，与中央处理器配套）；首见 computational-mind | 2026-12-10 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5835,6 +5896,12 @@
 | national socialism | national socialism | 国家社会主义 | critical-theory | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
 | normal observers | normal observers | 正常观察者 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
 | neural network | neural network | 神经网络 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| noematic sense | noematic sense | 意向相关项意义 | consciousness-intentionality | 多译：诺耶玛意义／意向相关项意义；中文维基“诺耶玛”、倪梁康《胡塞尔现象学概念通释》以“意向相关项”为主形；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| neurophysiological description | neurophysiological description | 神经生理学描述 | computational-mind | 学界通行直译（与 computational／intentional description 并列的描述层次）；首见 computational-mind | 2026-12-10 |
+| normality conditions | normality conditions | 常态条件 | ceteris-paribus | 学界通行直译（Spohn／Schurz 的 normality 语义）；首见 ceteris-paribus | 2026-12-10 |
+| narrative consciousness | narrative consciousness | 叙事意识 | consciousness | 学界通行直译（叙事自我／意识流对照）；首见 consciousness | 2026-12-10 |
+| normal form | normal form | 范式 | church | 学界通行（数理逻辑，公式的标准句法形式）；首见 church；候选池标 italic，按术语登记 | 2026-12-10 |
+| non-consequentialist theory | non-consequentialist theory | 非后果论理论 | consequentializing | 学界通行（规范伦理学）；词干依库内 consequentialism＝后果论（亦作“后果主义”）；首见 consequentializing | 2026-12-10 |
 ## O
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6056,6 +6123,11 @@
 
 | outcome sequence | outcome sequence | 结果序列 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | observation language | observation language | 观察语言 | carnap | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| observation terms | observation terms | 观察词项 | carnap | 学界通行（科学哲学：观察词项／理论词项对举）；既有 zh 译可指（在册「观察语言」近族）；首见 carnap | 2026-12-10 |
+| open set | open set | 开集 | chance-randomness.algorithmic-randomness | 数学通行直译（拓扑学「开集」；正文以基本集之并集定义）；既有 zh 译可指（在册「基本集」基本集）；首见 chance-randomness.algorithmic-randomness | 2026-12-10 |
+| objective duration | objective duration | 客观持续时间 | consciousness-temporal.figdesc | 仿在册「现象持续时间」定名（现象持续时间），直译合成；首见 consciousness-temporal.figdesc | 2026-12-10 |
+| observation statements | observation statements | 观察陈述 | critical-thinking | 学界通行（科学哲学；与理论陈述对举）；首见 critical-thinking，主文亦见 | 2026-12-10 |
+| ordering semantics | ordering semantics | 排序语义学 | counterfactuals | 学界通行（模态与条件句语义，以相似度或优先序为基本结构）；首见 counterfactuals | 2026-12-10 |
 ## P
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6946,6 +7018,13 @@
 | perceptual psychology | perceptual psychology | 知觉心理学 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | property dualism | property dualism | 属性二元论 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
 | phenomenal structure | phenomenal structure | 现象结构 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| planck’s constant | planck’s constant | 普朗克常数 | chaos | 物理学通行直译（《物理学名词》体系；大陆通作「普朗克常数」）；首见 chaos | 2026-12-10 |
+| pure coordination | pure coordination | 纯协调 | common-knowledge | 博弈论通行直译（纯协调博弈；与在册「协调均衡」同族）；首见 common-knowledge | 2026-12-10 |
+| payoff structure | payoff structure | 收益结构 | common-knowledge | 多译形择一（payoff 有收益／支付两译，取「收益」）；来源：博弈论术语表（payoff 收益，2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| psychoanalytic theory | psychoanalytic theory | 精神分析理论 | critical-theory | 学界通行直译（批判理论吸收弗洛伊德的环节）；首见 critical-theory | 2026-12-10 |
+| pure substances | pure substances | 纯净物 | chemistry | 学界通行直译（亚里士多德同质部分讨论的核心对象）；首见 chemistry | 2026-12-10 |
+| problem solving | problem solving | 问题解决 | critical-thinking | 学界通行（认知心理学）；首见 critical-thinking；本篇与 critical thinking 分列，勿混 | 2026-12-10 |
+| propositional calculus | propositional calculus | 命题演算 | church-turing | 学界通行（逻辑学）；首见 church-turing；与库内 first-order logic＝一阶逻辑 同域分列 | 2026-12-10 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7036,6 +7115,9 @@
 | quantum chaology | quantum chaology | 量子混沌学 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | quantum system | quantum system | 量子系统 | chaos | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
 | qualitative consciousness | qualitative consciousness | 质性意识 | consciousness | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| qualitative character | qualitative character | 质性特征 | consciousness-intentionality | 学界通行直译（心灵哲学，与 qualia 同义域）；首见 consciousness-intentionality | 2026-12-10 |
+| quantum chemistry | quantum chemistry | 量子化学 | chemistry | 学界通行直译（化学分支）；首见 chemistry | 2026-12-10 |
+| qian | qian | 乾 | chinese-change | 卦名，原文具见 en/c/chinese-change.md:61“Qian 乾（䷀ The Creative, #1）”；首见 chinese-change | 2026-12-10 |
 ## R
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7442,6 +7524,12 @@
 | retentional model | retentional model | 滞留模型 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | representational properties | representational properties | 表征性质 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | representational theory of mind | representational theory of mind | 心灵表征理论 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| reasons-responsive mechanism | reasons-responsive mechanism | 理由响应机制 | compatibilism | 多译形择一（理由回应性／理由响应／对理由敏感），取「理由响应」；来源：费希尔与拉维扎《责任与控制》中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| real self | real self | 真实自我 | compatibilism.supplement | 多译形择一（真我／真实自我），取「真实自我」；来源：法兰克福层级理论中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
+| retentionalism | retentionalism | 滞留论 | consciousness-temporal | 胡塞尔 retention（滞留）通行中译＋「论」后缀；来源：孟强《第三滞留的现象学起源》（中国社会科学院哲学研究所，2026-12-10 检索）；首见 consciousness-temporal | 2026-12-10 |
+| real ruler | real ruler | 真正的统治者 | callicles-thrasymachus | Thrasymachus 的 ho ontōs archōn；中译作“严格意义上的统治者”，取“真正的统治者”；Tavily 核证 2026-12-10；首见 callicles-thrasymachus | 2026-12-10 |
+| reflective thinking | reflective thinking | 反思性思维 | critical-thinking | 学界通行（教育学；杜威用语）；首见 critical-thinking；依 rules/03 语境分流 reflection→反思，勿作“反映” | 2026-12-10 |
+| right-making feature | right-making feature | 正当性特征 | consequentializing | 元伦理学 right-making 通作“使……正当”；WebSearch 2026-12-10（《哲学动态》2023(6) 张会永文、Portmore 2007 摘要）未见该词定译，取“正当性特征”短式，存疑后定 | 2026-12-10 |
 ## S
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -8488,6 +8576,16 @@
 | scientific psychology | scientific psychology | 科学心理学 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | syntactic description | syntactic description | 句法描述 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
 | structuralist computationalism | structuralist computationalism | 结构主义计算主义 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| symmetric reasoners | symmetric reasoners | 对称推理者 | common-knowledge | 正文形式定义（A*-symmetric reasoners），直译；来源：Vanderschraaf & Sillari 原文术语（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| surface colors | surface colors | 表面色 | color.color-science-complexities | 学界通行直译（颜色科学：表面色对孔径色）；首见 color.color-science-complexities，main 亦见 | 2026-12-10 |
+| strict laws | strict laws | 严格定律 | ceteris-paribus | 学界通行直译（与 cp-laws 相对）；首见 ceteris-paribus | 2026-12-10 |
+| structural formulas | structural formulas | 结构式 | chemistry | 学界通行直译（与组成式相对）；首见 chemistry | 2026-12-10 |
+| superior man | superior man | 强者 | callicles-thrasymachus | ho kreittōn／beltiōn；中译多用“强者”，罗素《西方哲学史》译本作“优秀者”；Tavily 核证 2026-12-10；首见 callicles-thrasymachus | 2026-12-10 |
+| semantical paradoxes | semantical paradoxes | 语义悖论 | church | 学界通行（逻辑学／语言哲学）；首见 church；本篇与“antinomy”分列，含格雷林悖论一类 | 2026-12-10 |
+| standardized tests | standardized tests | 标准化测验 | critical-thinking | 学界通行（教育测量）；首见 critical-thinking；本篇指测量倾向与能力的常模测验 | 2026-12-10 |
+| suspend judgment | suspend judgment | 悬置判断 | critical-thinking | 学界通行（认识论，suspension of judgment）；首见 critical-thinking；亦作“搁置判断” | 2026-12-10 |
+| strict analysis | strict analysis | 严格分析 | counterfactuals | 与“变严格分析”对举；WebSearch 核证 2026-12-10（同上论文“常严格蕴含分析／变严格蕴含分析”）；取短式，亦作“严格蕴含分析” | 2026-12-10 |
+| sobel sequences | sobel sequences | Sobel 序列 | counterfactuals | 反例序列专名；WebSearch 核证 2026-12-10（北京大学上述论文作“Sobel序列”）；专名保留拉丁形，不音译 | 2026-12-10 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9028,6 +9126,11 @@
 | temporal properties | temporal properties | 时间性质 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | temporal extension | temporal extension | 时间延展 | consciousness-temporal | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
 | turing machine | turing machine | 图灵机 | computational-mind | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| theoretical language | theoretical language | 理论语言 | carnap | 学界通行（分析哲学／科学哲学：观察语言—理论语言对举）；既有 zh 译可指（在册「观察语言」「理论概念」）；首见 carnap | 2026-12-10 |
+| time series | time series | 时间序列 | chaos | 统计学通行直译（时间序列分析）；首见 chaos | 2026-12-10 |
+| temporal structure | temporal structure | 时间结构 | consciousness-temporal | 学界通行直译（时间结构／时间经验在册）；首见 consciousness-temporal | 2026-12-10 |
+| turing-style computation | turing-style computation | 图灵式计算 | computational-mind | 学界通行直译（计算主义）；首见 computational-mind | 2026-12-10 |
+| truth values | truth values | 真值 | church | 学界通行（逻辑学／语言哲学）；首见 church；本篇与 sense and reference 同一语义层用语，未标审定 | 2026-12-10 |
 ## U
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9185,6 +9288,9 @@
 | universal test | universal test | 通用检验 | chance-randomness | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
 | ultimate source | ultimate source | 终极来源 | compatibilism | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
 | unique hues | unique hues | 独特色相 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| universal laws | universal laws | 普遍定律 | ceteris-paribus | 学界通行直译；首见 ceteris-paribus | 2026-12-10 |
+| universal turing machine | universal turing machine | 通用图灵机 | church-turing | 学界通行；首见 church-turing；以编码程序为输入而模拟任一图灵机 | 2026-12-10 |
+| ultimate right-making feature | ultimate right-making feature | 终极正当性特征 | consequentializing | 同上词族加“终极”限定；篇中定义为其余正当性理由皆可归约于其上的那一项；首见 consequentializing | 2026-12-10 |
 ## V
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9353,6 +9459,9 @@
 | vyatireka | व्यतिरेक | 异无（异品无） | early-modern-india | 学界惯例；因明“异品无”通行（agreement in absence；与 anvaya 同有对举）；凭证 2026-11-10；FLAG 裁定 2026-11-21：与 anvaya 同有（同品有）对举；原译“同无”与自注矛盾，系“异无”之误 | 2026-11-21 |
 
 | viewing conditions | viewing conditions | 观察条件 | color | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| visual system | visual system | 视觉系统 | color.color-special-topics | 学界通行直译（视觉科学／计算神经科学）；首见 color.color-special-topics | 2026-12-10 |
+| visual consciousness | visual consciousness | 视觉意识 | consciousness-intentionality | 学界通行直译（知觉哲学）；首见 consciousness-intentionality | 2026-12-10 |
+| variably strict | variably strict | 变严格 | counterfactuals | 学界通行（条件句语义）；WebSearch 核证 2026-12-10（北京大学逻辑学论文《反事实条件句与Sobel序列》作“变严格蕴含分析”）；本篇作定语用 | 2026-12-10 |
 ## W
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9479,6 +9588,8 @@
 | wuwei / effortless action | 無爲 | 无为（無爲） | japanese-aesthetics | 学界惯例（中国哲学/道家通行译法“无为”）；2026-11-23 合并同日重复登记形（同概念异拼写：effortless action） | 2026-11-02 |
 | wuxing / wu xing | 五行 | 五行（five phases 五行；不取“五元素”） | zhu-xi 首译 | 学界通行（汉代宇宙论通名；汉字回译）；凭证 2026-11-15；旧键“wu xing”并入（2026-11-21 逐行研判；旧键首现：chinese-phil-science）；2026-11-23 合并同日重复登记形（同概念异拼写：wu xing） | 2026-11-21 |
 
+| willing addict | willing addict | 心甘情愿的瘾君子 | compatibilism | 多译形择一，取「心甘情愿的瘾君子」（与「不情愿的瘾君子」对举）；来源：法兰克福《意志的自由与个人的概念》中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| weiji | weiji | 未济 | chinese-change | 卦名，原文具见同篇“Weiji 未濟（Ferrying Incomplete, #64）”；首见 chinese-change；繁体原文，主形取简体 | 2026-12-10 |
 ## X
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9544,6 +9655,7 @@
 | yūgen | 幽玄 | 幽玄 | japanese-aesthetics | 学界惯例（日本美学/能乐研究通行译法“幽玄”） | 2026-11-02 |
 | ψ-ontic | ψ-ontic | ψ-本体论的 | quantum-bayesian | Harrigan & Spekkens 2010 术语；保留希腊字母；凭证 2026-11-12；原文列联网查证：012 B1 先例：键即原词（ψ 为量子力学波函数记号，非希腊语词）（2026-11-13 查，凭证 orig-verify-2026-11-13-b2.tsv） | 2026-11-13 |
 
+| yarrow stalks | yarrow stalks | 蓍草 | chinese-change | 揲蓍起卦所用蓍茎；原文见同篇揲蓍段“fifty yarrow stalks”；首见 chinese-change | 2026-12-10 |
 ## Z
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

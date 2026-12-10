@@ -1,0 +1,244 @@
+[
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "color",
+  "new_terms": 4,
+  "merges": [
+   "color experience→color experiences（单数并入，待裁定）",
+   "irrealism→color irrealism（截断并入）",
+   "realist primitivism／primitivist realism→color primitivism（词序变体，待裁定）"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "consciousness-intentionality",
+  "new_terms": 4,
+  "merges": [
+   "reductive intentionalist→reductive intentionalism（单数并入）",
+   "logical investigation→logical investigations（正名后再入工作行）"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "computational-mind",
+  "new_terms": 5,
+  "merges": [
+   "computational models→computational model",
+   "memory location→memory locations",
+   "formal syntactic→formal syntactic description"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "ceteris-paribus",
+  "new_terms": 5,
+  "merges": [
+   "exclusive cp-law→exclusive cp-laws",
+   "counterfactual supposition→counterfactual suppositions",
+   "caeteris paribus→ceteris paribus"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "critical-theory",
+  "new_terms": 4,
+  "merges": [],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "chemistry",
+  "new_terms": 5,
+  "merges": [
+   "chemical reaction／chemical reactions（择一）",
+   "chemical bonding→chemical bond"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "consciousness",
+  "new_terms": 3,
+  "merges": [
+   "conscious mental state→conscious mental states"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "cancer",
+  "new_terms": 0,
+  "merges": [],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "cambridge-platonists",
+  "new_terms": 0,
+  "merges": [
+   "john smith→（待限定后的专名）"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "camus",
+  "new_terms": 1,
+  "merges": [
+   "ms→《西西弗神话》（正名登记，缩写作别名）"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "callicles-thrasymachus",
+  "new_terms": 3,
+  "merges": [
+   "real ruler’→real ruler（引号截断并入）"
+  ],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": 2,
+  "slug": "campanella",
+  "new_terms": 0,
+  "merges": [],
+  "basis": "片 2 只读裁定；依据见 adjudication-sq2.tsv 的 basis 列（A_direct 直译／B_check 留检索日期与来源名／C_deferred 记理由）",
+  "date": "2026-12-10",
+  "owner": "sq2",
+  "outputs": [
+   "adjudication-sq2.tsv",
+   "concepts-sq2.tsv",
+   "persons-sq2.tsv",
+   "counts-sq2.tsv",
+   "manifest-draft-sq2.json",
+   "findings-sq2.md"
+  ]
+ }
+]

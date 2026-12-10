@@ -1,0 +1,283 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "slice": "sq1",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 24,
+  "rejected": [
+    {
+      "slice": "sq1",
+      "slug": "carnap",
+      "key": "confirmation measures",
+      "reason": "already_in_tbx",
+      "detail": ""
+    }
+  ],
+  "slugs": {
+    "carnap": {
+      "new_terms": [
+        {
+          "key": "theoretical language",
+          "translation": "理论语言",
+          "definition": "由理论词项构成、不能完全还原为观察语句的科学语言层次",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "关联：observation language",
+          "anchor": "carnap",
+          "basis": "学界通行（分析哲学／科学哲学：观察语言—理论语言对举）；既有 zh 译可指（在册「观察语言」「理论概念」）；首见 carnap"
+        },
+        {
+          "key": "observation terms",
+          "translation": "观察词项",
+          "definition": "直接由观察谓词界定、不依赖科学理论的科学语言基本词项",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "关联：observation language",
+          "anchor": "carnap",
+          "basis": "学界通行（科学哲学：观察词项／理论词项对举）；既有 zh 译可指（在册「观察语言」近族）；首见 carnap"
+        }
+      ]
+    },
+    "chaos": {
+      "new_terms": [
+        {
+          "key": "faithful model assumption",
+          "translation": "忠实模型假设",
+          "definition": "断定模型状态空间与目标系统真实可能状态密切对应的方法论预设",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：faithful model；关联：target system",
+          "anchor": "chaos",
+          "basis": "直译合成，成分在册（「忠实模型」忠实模型）；学界通行（混沌建模争论，Werndl 一系）；首见 chaos"
+        },
+        {
+          "key": "time series",
+          "translation": "时间序列",
+          "definition": "按相继时刻依次记录某量观测值所形成的有序数据列",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：state space",
+          "anchor": "chaos",
+          "basis": "统计学通行直译（时间序列分析）；首见 chaos"
+        },
+        {
+          "key": "planck’s constant",
+          "translation": "普朗克常数",
+          "definition": "联系辐射量子能量与频率、标定经典描述失效界限的基本物理常量",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：quantum chaology",
+          "anchor": "chaos",
+          "basis": "物理学通行直译（《物理学名词》体系；大陆通作「普朗克常数」）；首见 chaos"
+        }
+      ]
+    },
+    "chance-randomness": {
+      "new_terms": [
+        {
+          "key": "infinite binary sequences",
+          "translation": "无限二进制序列",
+          "definition": "由 0 与 1 组成、没有末项的符号串，是随机性判定的对象",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：binary sequence；关联：infinite sequence",
+          "anchor": "chance-randomness",
+          "basis": "合成直译，二成分均在册（「二进制序列」「无限序列」）；首见 chance-randomness"
+        },
+        {
+          "key": "chance process",
+          "translation": "机会过程",
+          "definition": "结果取决于客观机遇、可反复产生不确定结局的物理过程",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：fair coin；关联：single-case chance",
+          "anchor": "chance-randomness",
+          "basis": "多译形择一（机会过程／机遇过程），取「机会过程」；来源：有道词典 chance process 词条（2026-12-10 检索）；首见 chance-randomness"
+        },
+        {
+          "key": "open set",
+          "translation": "开集",
+          "definition": "由基本集取任意并集得出的点集，是测度可加性适用的一般对象",
+          "subject_field": "科学、逻辑与数学.数学哲学",
+          "relation": "关联：basic set",
+          "anchor": "chance-randomness.algorithmic-randomness",
+          "basis": "数学通行直译（拓扑学「开集」；正文以基本集之并集定义）；既有 zh 译可指（在册「基本集」基本集）；首见 chance-randomness.algorithmic-randomness"
+        }
+      ]
+    },
+    "compatibilism": {
+      "new_terms": [
+        {
+          "key": "morally responsible agency",
+          "translation": "道德责任能动性",
+          "definition": "行动者足以承受道德褒贬的能动状态与能力",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：responsible agency",
+          "anchor": "compatibilism",
+          "basis": "在册「责任能动性」责任能动性之道德限定形；来源：费希尔一系中文评述（2026-12-10 检索）；首见 compatibilism"
+        },
+        {
+          "key": "morally reactive attitudes",
+          "translation": "道德反应态度",
+          "definition": "以怨恨、感激等情感回应为内容、构成责任实践基础的人际态度",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：reactive attitudes",
+          "anchor": "compatibilism",
+          "basis": "在册「反应性态度」反应性态度之道德限定形，直译合成；来源：斯特劳森《自由与怨恨》中译通行语境（episteme-self 2026-12-10 检索）；首见 compatibilism"
+        },
+        {
+          "key": "reasons-responsive mechanism",
+          "translation": "理由响应机制",
+          "definition": "驱动行动、并对相关理由保持适度敏感的心理运作方式",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：guidance control；关联：regulative control",
+          "anchor": "compatibilism",
+          "basis": "多译形择一（理由回应性／理由响应／对理由敏感），取「理由响应」；来源：费希尔与拉维扎《责任与控制》中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism"
+        },
+        {
+          "key": "willing addict",
+          "translation": "心甘情愿的瘾君子",
+          "definition": "既有吸毒的一阶欲望、又认同该欲望而不图摆脱的成瘾者",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：first-order desires；关联：second-order desires",
+          "anchor": "compatibilism",
+          "basis": "多译形择一，取「心甘情愿的瘾君子」（与「不情愿的瘾君子」对举）；来源：法兰克福《意志的自由与个人的概念》中文评述（2026-12-10 检索）；首见 compatibilism"
+        },
+        {
+          "key": "classical incompatibilist argument",
+          "translation": "古典不相容论论证",
+          "definition": "以无可避免为由推出自由与决定论不相容的推理形式",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：consequence argument；关联：source incompatibilist argument",
+          "anchor": "compatibilism",
+          "basis": "仿在册「古典相容论者」（古典相容论者）定名；学界通行；首见 compatibilism"
+        },
+        {
+          "key": "autonomous agency",
+          "translation": "自主能动性",
+          "definition": "行动者依其反思认可的信念与价值自行决定行动的能力",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：self-control",
+          "anchor": "compatibilism.supplement",
+          "basis": "多译形择一（自主性／自主能动性），取与在册「责任能动性」同族之形；来源：Mele 自主性论述中文评述（2026-12-10 检索）；首见 compatibilism.supplement"
+        },
+        {
+          "key": "classical compatibilism",
+          "translation": "古典相容论",
+          "definition": "以霍布斯、休谟为代表、把自由理解为不受外部阻碍的立场",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：classical compatibilist",
+          "anchor": "compatibilism",
+          "basis": "仿在册「古典相容论者」定名；学界通行；首见 compatibilism"
+        },
+        {
+          "key": "real self",
+          "translation": "真实自我",
+          "definition": "经反思认同而真正代表行动者本人的欲望层级结构",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：second-order desires",
+          "anchor": "compatibilism.supplement",
+          "basis": "多译形择一（真我／真实自我），取「真实自我」；来源：法兰克福层级理论中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism.supplement"
+        }
+      ]
+    },
+    "consciousness-temporal": {
+      "new_terms": [
+        {
+          "key": "temporal structure",
+          "translation": "时间结构",
+          "definition": "经验或事件序列中各时刻之间的先后、间隔与并存关系",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：temporal experience",
+          "anchor": "consciousness-temporal",
+          "basis": "学界通行直译（时间结构／时间经验在册）；首见 consciousness-temporal"
+        },
+        {
+          "key": "objective duration",
+          "translation": "客观持续时间",
+          "definition": "被经验对象在公共时间中实际占有的间隔，与主观感受相对",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：phenomenal duration",
+          "anchor": "consciousness-temporal.figdesc",
+          "basis": "仿在册「现象持续时间」定名（现象持续时间），直译合成；首见 consciousness-temporal.figdesc"
+        },
+        {
+          "key": "retentionalism",
+          "translation": "滞留论",
+          "definition": "把时间经验解释为当下时刻包含对刚逝内容之保持的理论",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：retentional model",
+          "anchor": "consciousness-temporal",
+          "basis": "胡塞尔 retention（滞留）通行中译＋「论」后缀；来源：孟强《第三滞留的现象学起源》（中国社会科学院哲学研究所，2026-12-10 检索）；首见 consciousness-temporal"
+        }
+      ]
+    },
+    "common-knowledge": {
+      "new_terms": [
+        {
+          "key": "pure coordination",
+          "translation": "纯协调",
+          "definition": "各参与者收益一致、只要选择同一选项便能互利的博弈情境",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "关联：coordination equilibrium",
+          "anchor": "common-knowledge",
+          "basis": "博弈论通行直译（纯协调博弈；与在册「协调均衡」同族）；首见 common-knowledge"
+        },
+        {
+          "key": "symmetric reasoners",
+          "translation": "对称推理者",
+          "definition": "彼此之间一方由某命题推得另一命题、各方皆然的认知主体",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "关联：common knowledge",
+          "anchor": "common-knowledge",
+          "basis": "正文形式定义（A*-symmetric reasoners），直译；来源：Vanderschraaf & Sillari 原文术语（2026-12-10 检索）；首见 common-knowledge"
+        },
+        {
+          "key": "payoff structure",
+          "translation": "收益结构",
+          "definition": "博弈中各策略组合所对应结果被赋予数值的分布格局",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "关联：strategic form",
+          "anchor": "common-knowledge",
+          "basis": "多译形择一（payoff 有收益／支付两译，取「收益」）；来源：博弈论术语表（payoff 收益，2026-12-10 检索）；首见 common-knowledge"
+        },
+        {
+          "key": "best response",
+          "translation": "最优反应",
+          "definition": "在他人策略既定下使自身收益最大化的策略选择",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "关联：pure strategy",
+          "anchor": "common-knowledge",
+          "basis": "博弈论通行直译；来源：CORE Econ 中文版 §4.3「最优反应」（2026-12-10 检索）；首见 common-knowledge"
+        },
+        {
+          "key": "common prior",
+          "translation": "共同先验",
+          "definition": "各方在信念更新前共享同一概率分布的建模设定",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "关联：aumann correlated equilibrium；关联：bayesian rationality",
+          "anchor": "common-knowledge",
+          "basis": "多译形择一（共同先验／共同先验假设），取「共同先验」；来源：知经「共同先验」词条、Edgepedia「相关均衡」（2026-12-10 检索）；首见 common-knowledge"
+        }
+      ]
+    }
+  },
+  "gates": {
+    "check terms": 0,
+    "check term-concepts --strict": 0,
+    "termbase render --check": 0,
+    "termbase check --idempotent": 0,
+    "termbase check-md": 0,
+    "termbase relations --all": 0,
+    "termbase coverage": 0
+  },
+  "outputs": [
+    "results/az/c/slices/sq1/adjudication-sq1.tsv",
+    "results/az/c/slices/sq1/concepts-sq1.tsv",
+    "results/az/c/slices/sq1/findings-sq1.md",
+    "results/az/c/writeplan-2026-12-10.tsv"
+  ],
+  "note": "new_terms 为实际写入 TBX 的条目；rejected 为写库前按当前 TBX 键剔除的过期池态／跨片重复。",
+  "smoke_write": {
+    "key": "confirmation measures",
+    "translation": "确证测度",
+    "slug": "carnap",
+    "note": "本批首条冒烟写入（验证写入链路），先于 writeplan 生成，故不在 new_terms；sq1 实际写入 25 条"
+  },
+  "new_terms_total_including_smoke": 25
+}

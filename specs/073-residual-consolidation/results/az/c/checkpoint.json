@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b21-complete",
+  "status": "sq-batch-1-complete",
   "at": "2026-12-10",
   "baseline": {
     "head": "1ca9f66c9",
@@ -248,9 +248,10 @@
     "cerebral celebrity",
     "conscious awareness",
     "multiple drafts",
-    "phenomenal structure"
+    "phenomenal structure",
+    "(本批明细见 writeplan-2026-12-10.tsv)"
   ],
-  "concept_rows": 204,
+  "concept_rows": 316,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -543,5 +544,58 @@
     "concept_rows": 10,
     "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
     "adjudication": "results/az/c/adjudication-b21.tsv"
+  },
+  "registered_total": 316,
+  "sq_batches": {
+    "sq1": {
+      "slugs": [
+        "carnap",
+        "chaos",
+        "chance-randomness",
+        "compatibilism",
+        "consciousness-temporal",
+        "common-knowledge"
+      ],
+      "terms": 25
+    },
+    "sq2": {
+      "slugs": [
+        "color",
+        "consciousness-intentionality",
+        "computational-mind",
+        "ceteris-paribus",
+        "critical-theory",
+        "chemistry",
+        "consciousness",
+        "cancer",
+        "cambridge-platonists",
+        "camus",
+        "callicles-thrasymachus",
+        "campanella"
+      ],
+      "terms": 34
+    },
+    "sq3": {
+      "slugs": [
+        "church",
+        "critical-thinking",
+        "counterfactuals",
+        "chinese-change",
+        "church-turing",
+        "consequentializing"
+      ],
+      "terms": 55
+    },
+    "sq4": {
+      "slugs": [
+        "computation-physicalsystems",
+        "collective-responsibility",
+        "cosmological-argument",
+        "causal-models",
+        "causation-metaphysics",
+        "computational-linguistics"
+      ],
+      "terms": 54
+    }
   }
 }

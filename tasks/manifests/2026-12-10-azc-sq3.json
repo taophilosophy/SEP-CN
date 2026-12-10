@@ -1,0 +1,544 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "slice": "sq3",
+  "date": "2026-12-10",
+  "owner": "sq3",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 53,
+  "rejected": [
+    {
+      "slice": "sq3",
+      "slug": "church-turing",
+      "key": "turing machine",
+      "reason": "already_in_tbx",
+      "detail": ""
+    },
+    {
+      "slice": "sq3",
+      "slug": "church-turing",
+      "key": "turing’s thesis",
+      "reason": "already_in_tbx",
+      "detail": ""
+    }
+  ],
+  "slugs": {
+    "church": {
+      "new_terms": [
+        {
+          "key": "truth values",
+          "translation": "真值",
+          "definition": "命题所具有的、决定其真假归属的语义值，通常分真与假两类。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：sense and reference",
+          "anchor": "church",
+          "basis": "学界通行（逻辑学／语言哲学）；首见 church；本篇与 sense and reference 同一语义层用语，未标审定"
+        },
+        {
+          "key": "normal form",
+          "translation": "范式",
+          "definition": "公式经有穷次等价变换后达到的、具有固定句法结构的标准形式，便于比较与判定。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：first-order logic",
+          "anchor": "church",
+          "basis": "学界通行（数理逻辑，公式的标准句法形式）；首见 church；候选池标 italic，按术语登记"
+        },
+        {
+          "key": "logistic method",
+          "translation": "逻辑方法",
+          "definition": "以符号逻辑的形式语言与演绎规则整理哲学论证的研究进路，强调形式化与可检验性。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：formalization；关联：calculus",
+          "anchor": "church",
+          "basis": "学界通行（逻辑学）；SEP/SEOP“Alonzo Church”条释 logistic method 为建立形式化语言之方法，WebSearch 核证 2026-12-10；亦作“形式化方法”，多译法择一，取前形"
+        },
+        {
+          "key": "intuitive logic",
+          "translation": "直观逻辑",
+          "definition": "未加形式化、依循日常推理直觉进行的思维活动，与形式化演算相对。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：formalization",
+          "anchor": "church",
+          "basis": "本篇指未形式化的日常推理，与形式化演算对举，非“直觉主义逻辑”；WebSearch 核证 2026-12-10（SEOP Church 条 2.2 节语境）；直译，防与 intuitionistic logic（直觉主义逻辑）混"
+        },
+        {
+          "key": "designatum",
+          "translation": "所指",
+          "definition": "语词在语义解释下所标识的对象或外延，与语词的意义相对。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "关联：denotation；关联：sense and reference",
+          "anchor": "church",
+          "basis": "弗雷格语义学用语，与 sense 对举；SEP“Church”supplement E 明言 sense 决定 designatum，WebSearch 核证 2026-12-10；亦作“指称物”"
+        },
+        {
+          "key": "grelling’s paradox",
+          "translation": "格雷林悖论",
+          "definition": "由“异谓的”一词的自指应用引出的语义矛盾：该词适用于自身当且仅当它不适用于自身。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：paradox",
+          "anchor": "church",
+          "basis": "语义悖论通行译名；WebSearch 核证 2026-12-10（MathWorld 中文版“格雷林悖论”；另见“格雷林-纳尔逊悖论”）；亦作“格瑞林悖论”"
+        },
+        {
+          "key": "heterological",
+          "translation": "异谓的",
+          "definition": "形容词的一种自指属性：该词所表达的性质不适用于该词自身，如“德语”一词本身并非德语。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：paradox",
+          "anchor": "church",
+          "basis": "与“自谓的”对举的语义悖论用语；WebSearch 核证 2026-12-10（MathWorld 中文版“异谓悖论”）；亦作“它谓的”"
+        },
+        {
+          "key": "semantical paradoxes",
+          "translation": "语义悖论",
+          "definition": "因语言表达式指称自身而产生的矛盾，如说谎者悖论与理查德悖论等。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：paradox",
+          "anchor": "church",
+          "basis": "学界通行（逻辑学／语言哲学）；首见 church；本篇与“antinomy”分列，含格雷林悖论一类"
+        }
+      ]
+    },
+    "critical-thinking": {
+      "new_terms": [
+        {
+          "key": "critical thinking dispositions",
+          "translation": "批判性思维倾向",
+          "definition": "个体在适宜时机自发从事审慎推理的稳定心理习性，含开放、求真与存疑等成分。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通行（批判性思维研究，dispositions／abilities 二分）；首见 critical-thinking；与库内 critical thinking＝批判性思维 同族"
+        },
+        {
+          "key": "critical thinking abilities",
+          "translation": "批判性思维能力",
+          "definition": "完成解释、分析、评估与推论等审慎思维任务所需的、可经训练获得的本领。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通行；首见 critical-thinking；本篇与 dispositions 对举，指可经训练获得的能力"
+        },
+        {
+          "key": "critical thinking skills",
+          "translation": "批判性思维技能",
+          "definition": "在识别论证结构、评估证据与推断结论等环节中经练习形成的操作本领。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通行；首见 critical-thinking；本篇与 ability 通用，取“技能”分流操作层面"
+        },
+        {
+          "key": "critical thinker",
+          "translation": "批判性思维者",
+          "definition": "在适当场合倾向于并且能够进行审慎推理以达成判断的人。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通行；首见 critical-thinking；本篇界定为在适当场合倾向并能够审慎推理的人"
+        },
+        {
+          "key": "reflective thinking",
+          "translation": "反思性思维",
+          "definition": "对信念的根据及其引致结论作主动、持续而细致考察的思维活动（杜威用语）。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通行（教育学；杜威用语）；首见 critical-thinking；依 rules/03 语境分流 reflection→反思，勿作“反映”"
+        },
+        {
+          "key": "standardized tests",
+          "translation": "标准化测验",
+          "definition": "施测程序、题目与评分均经统一规定、可与常模比较的测量工具。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：cognitive development",
+          "anchor": "critical-thinking",
+          "basis": "学界通行（教育测量）；首见 critical-thinking；本篇指测量倾向与能力的常模测验"
+        },
+        {
+          "key": "observation statements",
+          "translation": "观察陈述",
+          "definition": "记录可直接感知之观察结果的单称命题，在科学哲学中充当检验理论的基底。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "",
+          "anchor": "critical-thinking",
+          "basis": "学界通行（科学哲学；与理论陈述对举）；首见 critical-thinking，主文亦见"
+        },
+        {
+          "key": "problem solving",
+          "translation": "问题解决",
+          "definition": "面对障碍时搜寻并实施达成目标之步骤的认知过程。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通行（认知心理学）；首见 critical-thinking；本篇与 critical thinking 分列，勿混"
+        },
+        {
+          "key": "bloom’s taxonomy",
+          "translation": "布卢姆分类学",
+          "definition": "对认知领域教育目标按记忆、理解、应用等层级排列的分类体系。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：cognitive development",
+          "anchor": "critical-thinking",
+          "basis": "学界通行（教育学；Bloom 通行作“布卢姆”，亦作“布鲁姆”）；首见 critical-thinking；指认知目标层级分类"
+        },
+        {
+          "key": "suspend judgment",
+          "translation": "悬置判断",
+          "definition": "在证据不足时暂不作出肯定或否定断定、保持悬疑的认知状态。",
+          "subject_field": "形而上学与认识论.认识论",
+          "relation": "关联：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通行（认识论，suspension of judgment）；首见 critical-thinking；亦作“搁置判断”"
+        }
+      ]
+    },
+    "counterfactuals": {
+      "new_terms": [
+        {
+          "key": "variably strict",
+          "translation": "变严格",
+          "definition": "条件句语义分析的一类做法：后件须在前件为真的最接近世界中成立，而世界的相似度排序随前件不同而改变。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：counterfactual conditional；关联：modal logic",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（条件句语义）；WebSearch 核证 2026-12-10（北京大学逻辑学论文《反事实条件句与Sobel序列》作“变严格蕴含分析”）；本篇作定语用"
+        },
+        {
+          "key": "antecedent strengthening",
+          "translation": "前件强化",
+          "definition": "由“若 A 则 B”推出“若 A 且 C 则 B”的推理模式，在反事实语境中通常无效。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：counterfactual conditional",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇谓其在反事实语境下通常无效"
+        },
+        {
+          "key": "ordering semantics",
+          "translation": "排序语义学",
+          "definition": "以可能世界之间的相似度或优先次序为基本结构来解释条件句真值的理论。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：modal logic；关联：similarity",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（模态与条件句语义，以相似度或优先序为基本结构）；首见 counterfactuals"
+        },
+        {
+          "key": "strict analysis",
+          "translation": "严格分析",
+          "definition": "把条件句化归为严格蕴含的一类语义方案：后件须在所有前件成立的世界中为真。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：strict implication；关联：counterfactual conditional",
+          "anchor": "counterfactuals",
+          "basis": "与“变严格分析”对举；WebSearch 核证 2026-12-10（同上论文“常严格蕴含分析／变严格蕴含分析”）；取短式，亦作“严格蕴含分析”"
+        },
+        {
+          "key": "accessible world",
+          "translation": "可及世界",
+          "definition": "相对于给定世界而言，模态算子所能考察的其他可能情形。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：possible world；关联：modal logic",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（模态逻辑，accessibility）；首见 counterfactuals；本篇指相对给定世界可考察的其他可能情形"
+        },
+        {
+          "key": "limit assumption",
+          "translation": "极限假设",
+          "definition": "任一可满足的前件都存在最接近的现实化世界这一预设，用以简化条件句的真值条件。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：possible world；关联：similarity",
+          "anchor": "counterfactuals",
+          "basis": "刘易斯 1973 用语；WebSearch 核证 2026-12-10（Semantics and Pragmatics 10:18“The Limit Assumption”条释义）；亦作“极限假定”"
+        },
+        {
+          "key": "disjunctive antecedents",
+          "translation": "析取前件",
+          "definition": "以“或”连接的复合前件；其反事实解读可否分解为各析取支，学界有争议。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：counterfactual conditional",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇讨论其可否分解"
+        },
+        {
+          "key": "sobel sequences",
+          "translation": "Sobel 序列",
+          "definition": "用以反驳前件强化的反事实条件句序列，由索贝尔提出并经刘易斯转述。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：counterfactual conditional",
+          "anchor": "counterfactuals",
+          "basis": "反例序列专名；WebSearch 核证 2026-12-10（北京大学上述论文作“Sobel序列”）；专名保留拉丁形，不音译"
+        },
+        {
+          "key": "indicative conditionals",
+          "translation": "直陈条件句",
+          "definition": "以陈述语气表达的条件句，通常不假定前件为假，与虚拟语气相对。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：subjunctive conditional；关联：counterfactual conditional",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（语言学／逻辑学）；首见 counterfactuals；与 subjunctive conditional＝虚拟条件句对举"
+        },
+        {
+          "key": "counterfactual reasoning",
+          "translation": "反事实推理",
+          "definition": "以与事实相反的前提设想后果并据以推断的思维过程。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：counterfactual conditional",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（逻辑学／认知科学）；首见 counterfactuals；与库内 counterfactual conditional＝反事实条件句 同域而分列"
+        }
+      ]
+    },
+    "chinese-change": {
+      "new_terms": [
+        {
+          "key": "qian",
+          "translation": "乾",
+          "definition": "六十四卦之首，由六条阳爻组成，象天，象征刚健创生之力。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Book of Changes；关联：yang",
+          "anchor": "chinese-change",
+          "basis": "卦名，原文具见 en/c/chinese-change.md:61“Qian 乾（䷀ The Creative, #1）”；首见 chinese-change"
+        },
+        {
+          "key": "kun",
+          "translation": "坤",
+          "definition": "六十四卦之二，由六条阴爻组成，象地，象征柔顺承载之德。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Book of Changes；关联：yin",
+          "anchor": "chinese-change",
+          "basis": "卦名，原文具见同篇“Kun ䷁[2]”（第 177 行）；首见 chinese-change"
+        },
+        {
+          "key": "ge",
+          "translation": "革",
+          "definition": "六十四卦之一，卦象为泽上火下，喻时应除旧更新而后取信于人。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Book of Changes",
+          "anchor": "chinese-change.appendix",
+          "basis": "卦名，原文具见 en/c/chinese-change.appendix.md:81“Ge 革（Radical Change）”；首见 chinese-change.appendix"
+        },
+        {
+          "key": "ding",
+          "translation": "鼎",
+          "definition": "六十四卦之一，卦象为火上木下，喻养贤与确立新秩序。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Book of Changes",
+          "anchor": "chinese-change.appendix",
+          "basis": "卦名，原文具见 en/c/chinese-change.appendix.md:82“Ding 鼎（The Cauldron）”；首见 chinese-change.appendix"
+        },
+        {
+          "key": "jiji",
+          "translation": "既济",
+          "definition": "六十四卦之一，六爻俱得其位，象征事已成就而须守成。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Book of Changes",
+          "anchor": "chinese-change",
+          "basis": "卦名，原文具见同篇“Jiji 既濟（Ferrying Complete, #63）”；首见 chinese-change；繁体原文，主形取简体"
+        },
+        {
+          "key": "weiji",
+          "translation": "未济",
+          "definition": "六十四卦之末，六爻皆不得位，象征事未竟而尚可图。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Book of Changes",
+          "anchor": "chinese-change",
+          "basis": "卦名，原文具见同篇“Weiji 未濟（Ferrying Incomplete, #64）”；首见 chinese-change；繁体原文，主形取简体"
+        },
+        {
+          "key": "line statements",
+          "translation": "爻辞",
+          "definition": "系于每卦六爻之下、说明各爻吉凶的简短占断文字。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：Book of Changes；关联：divination",
+          "anchor": "chinese-change",
+          "basis": "系于每卦六爻之下的占断文字；原文“hexagram and line statements”；首见 chinese-change；与卦辞分列"
+        },
+        {
+          "key": "yarrow stalks",
+          "translation": "蓍草",
+          "definition": "用于起卦的多年生草本茎秆，经分合揲算以定爻。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：divination",
+          "anchor": "chinese-change",
+          "basis": "揲蓍起卦所用蓍茎；原文见同篇揲蓍段“fifty yarrow stalks”；首见 chinese-change"
+        }
+      ]
+    },
+    "church-turing": {
+      "new_terms": [
+        {
+          "key": "entscheidungsproblem",
+          "translation": "判定问题",
+          "definition": "希尔伯特提出：是否存在能行程序判定一阶逻辑任一公式的有效性。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：decision problem；关联：first-order logic",
+          "anchor": "church-turing",
+          "basis": "德文原词，学界通行译“判定问题”；与库内 decision problem＝判定问题 一致；首见 church-turing，指希尔伯特所提判定性问题"
+        },
+        {
+          "key": "functional calculus",
+          "translation": "函项演算",
+          "definition": "以函项与自变项为基本单位、刻画命题间推导关系的符号系统。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：first-order logic；关联：lambda calculus",
+          "anchor": "church-turing",
+          "basis": "学界通行（数理逻辑）；首见 church-turing；本篇指丘奇的一阶函项演算"
+        },
+        {
+          "key": "effective method",
+          "translation": "能行方法",
+          "definition": "依有限条精确指令、无需洞见而在有穷步内给出结果的程序。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：computability theory；关联：algorithm",
+          "anchor": "church-turing",
+          "basis": "学界通行（可计算性）；WebSearch 核证 2026-12-10（科普中国《判定问题》“能行的方法”）；亦作“有效方法”，取前者以免与 everyday 义混"
+        },
+        {
+          "key": "effectively calculable",
+          "translation": "能行可计算",
+          "definition": "可凭遵循机械规则的步骤在有穷时间内求出函数值的性质。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：computable function；关联：recursive function",
+          "anchor": "church-turing",
+          "basis": "学界通行；WebSearch 核证 2026-12-10（科普中国《能行性和一般递归》“能行可计算函数”）；丘奇本篇旧译“有效可算”，取现行形"
+        },
+        {
+          "key": "universal turing machine",
+          "translation": "通用图灵机",
+          "definition": "能模拟任何其他图灵机运行的单一图灵机，以编码程序为输入。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computability theory；关联：algorithm",
+          "anchor": "church-turing",
+          "basis": "学界通行；首见 church-turing；以编码程序为输入而模拟任一图灵机"
+        },
+        {
+          "key": "decision method",
+          "translation": "判定方法",
+          "definition": "对某类问题的一切实例都能在有穷步内给出是或否答案的机械程序。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：decision problem；关联：decidability",
+          "anchor": "church-turing",
+          "basis": "学界通行；首见 church-turing；与 decision problem（问题）分列，指判定该类问题的机械程序"
+        },
+        {
+          "key": "propositional calculus",
+          "translation": "命题演算",
+          "definition": "以命题变项与真值联结词构成、研究复合命题推理的形式系统。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：first-order logic；关联：axiom",
+          "anchor": "church-turing",
+          "basis": "学界通行（逻辑学）；首见 church-turing；与库内 first-order logic＝一阶逻辑 同域分列"
+        }
+      ]
+    },
+    "consequentializing": {
+      "new_terms": [
+        {
+          "key": "non-consequentialist theory",
+          "translation": "非后果论理论",
+          "definition": "把行为正当性的最终依据置于规则、德性或动机等非结果因素的道义学说。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：consequentialism",
+          "anchor": "consequentializing",
+          "basis": "学界通行（规范伦理学）；词干依库内 consequentialism＝后果论（亦作“后果主义”）；首见 consequentializing"
+        },
+        {
+          "key": "deontic verdicts",
+          "translation": "道义判断",
+          "definition": "关于行为是否正当、义务性或可允许的规范性结论，与评价性判断相区别。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：obligation；关联：supererogation",
+          "anchor": "consequentializing",
+          "basis": "学界通行（规范伦理学 deontic）；首见 consequentializing；与评价性判断（好／更好）对举"
+        },
+        {
+          "key": "act-consequentialist counterpart theory",
+          "translation": "行为后果论对应理论",
+          "definition": "以行为后果论框架重述目标学说，使其在每一可能世界给出相同道义判断的理论。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：consequentialism",
+          "anchor": "consequentializing",
+          "basis": "本篇专名义（Portmore）：与目标学说在每一可能世界给出同一组道义判断的后果论理论；WebSearch 核证 2026-12-10（Portmore 2007 摘要“same set of deontic verdicts”）；取“对应理论”以免与刘易斯 counterpart theory 混"
+        },
+        {
+          "key": "footian procedure",
+          "translation": "富特式程序",
+          "definition": "据以判定两种行为何者更佳的假想比较程序，为后果论化所借用。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "",
+          "anchor": "consequentializing",
+          "basis": "Foot 通行译“富特”（菲利帕·富特），-footian 构词作“富特式”；WebSearch 2026-12-10 检索知网 Portmore 论文中译仅见机译（“以施动者为中心的后果性限制”），不可采；存疑后定，待复核；候选池误标 person"
+        },
+        {
+          "key": "hedonic utility",
+          "translation": "快乐效用",
+          "definition": "某一后果所含快乐总量减去痛苦总量所得的净余额。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：utilitarianism；关联：well-being",
+          "anchor": "consequentializing",
+          "basis": "边沁式功利主义的计量对象；WebSearch 核证 2026-12-10（边沁《道德与立法原理》中文材料：快乐与痛苦的数量核算）；亦作“享乐效用”，多译法择一"
+        },
+        {
+          "key": "right-making feature",
+          "translation": "正当性特征",
+          "definition": "使一个行为成为正当的根据或理由所指向的方面。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：obligation",
+          "anchor": "consequentializing",
+          "basis": "元伦理学 right-making 通作“使……正当”；WebSearch 2026-12-10（《哲学动态》2023(6) 张会永文、Portmore 2007 摘要）未见该词定译，取“正当性特征”短式，存疑后定"
+        },
+        {
+          "key": "ultimate right-making feature",
+          "translation": "终极正当性特征",
+          "definition": "诸正当性根据中最为根本、其余理由皆可归约于其上的那一项。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：obligation",
+          "anchor": "consequentializing",
+          "basis": "同上词族加“终极”限定；篇中定义为其余正当性理由皆可归约于其上的那一项；首见 consequentializing"
+        },
+        {
+          "key": "agent-centered restrictions",
+          "translation": "以行为者为中心的约束",
+          "definition": "禁止行动者为促成更大总体善而违背某些道德要求的原则。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：obligation",
+          "anchor": "consequentializing",
+          "basis": "学界通行；WebSearch 核证 2026-12-10（《哲学动态》2023 年第 6 期张会永文作“以行为者为中心的约束”）；亦作“以行动者为中心的限制”"
+        },
+        {
+          "key": "act-consequentialist theory",
+          "translation": "行为后果论理论",
+          "definition": "仅按行为后果的评价优劣判定行为正当性的目的论伦理学说。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：consequentialism",
+          "anchor": "consequentializing",
+          "basis": "学界通行；act-consequentialism 依库内 consequentialism＝后果论 定“行为后果论”；首见 consequentializing"
+        },
+        {
+          "key": "best outcome",
+          "translation": "最佳后果",
+          "definition": "在可选方案对应的诸后果中评价排序最高的那一个。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：consequentialism；关联：value",
+          "anchor": "consequentializing",
+          "basis": "学界通行（后果论）；outcome 在本篇作“后果”；首见 consequentializing；候选池误标 person，按术语登记"
+        }
+      ]
+    }
+  },
+  "gates": {
+    "check terms": 0,
+    "check term-concepts --strict": 0,
+    "termbase render --check": 0,
+    "termbase check --idempotent": 0,
+    "termbase check-md": 0,
+    "termbase relations --all": 0,
+    "termbase coverage": 0
+  },
+  "outputs": [
+    "results/az/c/slices/sq3/adjudication-sq3.tsv",
+    "results/az/c/slices/sq3/concepts-sq3.tsv",
+    "results/az/c/slices/sq3/findings-sq3.md",
+    "results/az/c/writeplan-2026-12-10.tsv"
+  ],
+  "note": "new_terms 为实际写入 TBX 的条目；rejected 为写库前按当前 TBX 键剔除的过期池态／跨片重复。"
+}
