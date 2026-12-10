@@ -19,6 +19,8 @@ from tools.yuanwen import (  # noqa: E402
     link_citations,
     iter_math_spans,
     normalize_prooftree,
+    expand_macros,
+    parse_macros_text,
     protect_cross_block_math,
     render_blocks,
     restore_cross_block_math,
@@ -50,6 +52,26 @@ class TestInline(unittest.TestCase):
         self.assertEqual(out, '$' + src[2:-2] + '$')
         self.assertEqual(out.count('$'), 2)
         self.assertEqual(list(iter_math_spans(src)), [(0, len(src))])
+
+    def test_local_macros_expand(self):
+        # logic-propositional 判例：local.js 的 rA／turnstile 未加载时，
+        # \rA 会被 TeX 当重音渲染；转换层读宏并展开。
+        text = r'''
+        window.MathJax = {
+            tex: { macros: {
+                rA: "\\text{A}",
+                turnstile: ['\\mathbin{\\scriptsize #1}', 1],
+            } }
+        };
+        '''
+        macros = parse_macros_text(text)
+        self.assertEqual(macros['rA'], (r'\text{A}', 0))
+        self.assertEqual(macros['turnstile'], (r'\mathbin{\scriptsize #1}', 1))
+        self.assertEqual(expand_macros(r'\rA', macros), r'\text{A}')
+        self.assertEqual(
+            expand_macros(r'\turnstile{\CPC}', macros),
+            r'\mathbin{\scriptsize \CPC}',
+        )
 
     def test_prooftree_commands_normalized(self):
         # MathJax 4 的 bussproofs 对 \Axiom$…$ 抛 getSemantics null；

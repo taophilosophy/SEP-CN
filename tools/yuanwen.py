@@ -67,6 +67,228 @@ def normalize_prooftree(text):
     return PROOFTREE_RE.sub(_block, text)
 
 
+# --------------------------------------------------------- local.js macros ----
+# 上游 html/<slug>/local.js 的 tex.macros：SEP 用 rA／CPC／turnstile 等宏；
+# 站点不加载 local.js，缺宏时 TeX 会把 \rA 当重音 \r + A 静默渲染成错误字形。
+# 转换层在这里读宏并在数学体内展开，保留站点零执行上游 JS 的边界。
+
+_ACTIVE_MACROS = {}
+
+
+def _js_unquote(text, i):
+    """从 text[i] 的引号开始解析 JS 字符串，返回 (值, 结束位置)。"""
+    quote = text[i]
+    if quote not in "'\"":
+        raise ValueError('not a string')
+    i += 1
+    out = []
+    while i < len(text):
+        ch = text[i]
+        if ch == quote:
+            return ''.join(out), i + 1
+        if ch == '\\':
+            if i + 1 >= len(text):
+                break
+            nxt = text[i + 1]
+            if nxt == 'n':
+                out.append('\n')
+                i += 2
+            elif nxt == 't':
+                out.append('\t')
+                i += 2
+            elif nxt == 'r':
+                out.append('\r')
+                i += 2
+            elif nxt == 'u' and i + 5 < len(text):
+                out.append(chr(int(text[i + 2:i + 6], 16)))
+                i += 6
+            else:
+                # \\ -> \，\" -> "，\' -> '；TeX 命令在 JS 里写 \\text，落到 \text
+                out.append(nxt)
+                i += 2
+            continue
+        out.append(ch)
+        i += 1
+    raise ValueError('unterminated string')
+
+
+def _skip_js_ws(text, i):
+    while i < len(text):
+        if text[i] in ' \t\r\n':
+            i += 1
+        elif text.startswith('//', i):
+            j = text.find('\n', i)
+            i = len(text) if j < 0 else j + 1
+        elif text.startswith('/*', i):
+            j = text.find('*/', i + 2)
+            i = len(text) if j < 0 else j + 2
+        else:
+            break
+    return i
+
+
+def parse_macros_text(text):
+    """解析 local.js 里 `macros: { … }` 的宏表 → {name: (definition, argc)}。
+
+    只接受该对象的字面量（字符串或 [字符串, 数字]）；解析失败返回 {}，
+    不执行上游 JS。
+    """
+    m = re.search(r'\bmacros\s*:', text)
+    if not m:
+        return {}
+    i = _skip_js_ws(text, m.end())
+    if i >= len(text) or text[i] != '{':
+        return {}
+    i += 1
+    macros = {}
+    while True:
+        i = _skip_js_ws(text, i)
+        if i >= len(text) or text[i] == '}':
+            break
+        if text[i] in "'\"":
+            key, i = _js_unquote(text, i)
+        else:
+            j = i
+            while j < len(text) and (text[j].isalnum() or text[j] in '_$'):
+                j += 1
+            key = text[i:j]
+            i = j
+        i = _skip_js_ws(text, i)
+        if i >= len(text) or text[i] != ':':
+            break
+        i = _skip_js_ws(text, i + 1)
+        if i < len(text) and text[i] in "'\"":
+            value, i = _js_unquote(text, i)
+            macros[key] = (value, 0)
+        elif i < len(text) and text[i] == '[':
+            i = _skip_js_ws(text, i + 1)
+            if i >= len(text) or text[i] not in "'\"":
+                break
+            value, i = _js_unquote(text, i)
+            i = _skip_js_ws(text, i)
+            argc = 0
+            if i < len(text) and text[i] == ',':
+                i = _skip_js_ws(text, i + 1)
+                j = i
+                while j < len(text) and text[j].isdigit():
+                    j += 1
+                if j > i:
+                    argc = int(text[i:j])
+                    i = j
+                i = _skip_js_ws(text, i)
+            if i >= len(text) or text[i] != ']':
+                break
+            i += 1
+            macros[key] = (value, argc)
+        else:
+            break
+        i = _skip_js_ws(text, i)
+        if i < len(text) and text[i] == ',':
+            i += 1
+    return macros
+
+
+def load_local_macros(slug):
+    path = repo_path('html', slug, 'local.js')
+    if not os.path.exists(path):
+        return {}
+    try:
+        return parse_macros_text(read_text(path))
+    except (ValueError, OSError):
+        return {}
+
+
+def _brace_arg(text, i):
+    """text[i] == '{'；返回 (内文, 结束后位置)；不平衡返回 (None, i)。"""
+    depth = 1
+    j = i + 1
+    out = []
+    while j < len(text):
+        ch = text[j]
+        if ch == '\\' and j + 1 < len(text):
+            out.append(text[j:j + 2])
+            j += 2
+            continue
+        if ch == '{':
+            depth += 1
+        elif ch == '}':
+            depth -= 1
+            if depth == 0:
+                return ''.join(out), j + 1
+        out.append(ch)
+        j += 1
+    return None, i
+
+
+def expand_macros(tex, macros=None, depth=0):
+    """把数学体里的 local.js 宏展开；宏自身递归，深度上限 8。"""
+    if macros is None:
+        macros = _ACTIVE_MACROS
+    if not macros or depth > 8 or '\\' not in tex:
+        return tex
+    out = []
+    i = 0
+    n = len(tex)
+    while i < n:
+        ch = tex[i]
+        if ch != '\\':
+            out.append(ch)
+            i += 1
+            continue
+        if i + 1 < n and tex[i + 1] == '\\':
+            out.append('\\\\')
+            i += 2
+            continue
+        j = i + 1
+        while j < n and tex[j].isalpha():
+            j += 1
+        name = tex[i + 1:j]
+        if name and name in macros:
+            definition, argc = macros[name]
+            k = j
+            args = []
+            ok = True
+            for _ in range(argc):
+                while k < n and tex[k] in ' \t\r\n':
+                    k += 1
+                if k < n and tex[k] == '{':
+                    arg, k2 = _brace_arg(tex, k)
+                    if arg is None:
+                        ok = False
+                        break
+                    args.append(arg)
+                    k = k2
+                else:
+                    ok = False
+                    break
+            if ok:
+                repl = definition
+                for idx, arg in enumerate(args, 1):
+                    repl = repl.replace('#%d' % idx, arg)
+                out.append(expand_macros(repl, macros, depth + 1))
+                i = k
+                continue
+        out.append('\\')
+        i += 1
+    return ''.join(out)
+
+
+def expand_macros_in_markdown(md, macros=None):
+    """对 md 内的 $…$／$$…$$ 数学体展开 local 宏（离线补修 en 用）。"""
+    if macros is None:
+        macros = _ACTIVE_MACROS
+    if not macros:
+        return md
+
+    def _repl(m):
+        seg = m.group(0)
+        if seg.startswith('$$'):
+            return '$$' + expand_macros(seg[2:-2], macros) + '$$'
+        return '$' + expand_macros(seg[1:-1], macros) + '$'
+
+    return re.sub(r'(\$\$[\s\S]*?\$\$|(?<!\\)\$[^$\n]+\$)', _repl, md)
+
+
 def _math_span_end(s, i, opener, closer):
     r"""从 i 起的平衡定界符跨度结束位置；不匹配返回 None。
 
@@ -242,9 +464,9 @@ def restore_cross_block_math(text, stash):
     for key, inner in stash.items():
         v = re.sub(r'[ \t\r\n\f\v]+', ' ', unescape(inner)).strip()
         if v.startswith('\\(') and v.endswith('\\)'):
-            v = '$' + v[2:-2] + '$'
+            v = '$' + expand_macros(v[2:-2]) + '$'
         elif v.startswith('\\[') and v.endswith('\\]'):
-            v = '$$' + v[2:-2] + '$$'
+            v = '$$' + expand_macros(v[2:-2]) + '$$'
         text = text.replace(key, v)
     return normalize_prooftree(text)
 
@@ -836,7 +1058,7 @@ def inline_to_md(html, slug=None):
         # 显示体（`\[…\]`）内 `$…$` 是真嵌套数学（qm-consistent-histories
         # 判例），只转义边缘、不碰内部。
         if v.startswith('\\(') and v.endswith('\\)'):
-            body = _esc_math_dollar(v[2:-2])
+            body = _esc_math_dollar(expand_macros(v[2:-2]))
             if not body.strip():
                 # 空公式 `\(\)`（propositional-function 判例）：不产 `$$`；但也不能丢——
                 # H0 原文确有此定界符，丢了 B3.2 文字流不等（全库仅 1 处），
@@ -865,7 +1087,7 @@ def inline_to_md(html, slug=None):
                 else:
                     v = '$' + body + '$'
         elif v.startswith('\\[') and v.endswith('\\]'):
-            v = '$$' + _esc_math_dollar(v[2:-2], display=True) + '$$'
+            v = '$$' + _esc_math_dollar(expand_macros(v[2:-2]), display=True) + '$$'
         s = s.replace('\x00%d\x00' % idx, v)
         s = s.replace('\x15%d\x15' % idx, v)
     # 裸排显示环境还原：补 `$$` 包裹（防 markdown 吃 `\\` 行分隔，ADR-0049
@@ -873,7 +1095,7 @@ def inline_to_md(html, slug=None):
     # 会把多行 `$$…$$` 拆开，右逆无法整段占位（specs/032 F1）。
     for idx, val in enumerate(env_store):
         v = re.sub(r'[ \t\r\n\f\v]+', ' ', unescape(val)).strip()
-        s = s.replace('\x14%d\x14' % idx, '$$' + v + '$$')
+        s = s.replace('\x14%d\x14' % idx, '$$' + expand_macros(v) + '$$')
     # 二次清扫（2026-11-25，logic-intensional 判例）：裸排环境内容里可能有行内
     # 公式占位（`\mbox{for every \(f\)-variant …}`）。占位先于环境入库，环境
     # 还原在其后，首轮替换已过 → 不补扫就把 NUL 哨兵泄漏进 md（12 处）。
@@ -887,10 +1109,10 @@ def inline_to_md(html, slug=None):
             continue
         v = re.sub(r'[ \t\r\n\f\v]+', ' ', unescape(val)).strip()
         if v.startswith('\\(') and v.endswith('\\)'):
-            body = _esc_math_dollar(v[2:-2])
+            body = _esc_math_dollar(expand_macros(v[2:-2]))
             v = ('\\(' + body + '\\)') if body.strip() else r'\(\)'
         elif v.startswith('\\[') and v.endswith('\\]'):
-            v = '$$' + _esc_math_dollar(v[2:-2], display=True) + '$$'
+            v = '$$' + _esc_math_dollar(expand_macros(v[2:-2]), display=True) + '$$'
         s = s.replace(key, v)
     s = wrap_naked_envs(s)
     for idx, val in enumerate(tstore):
@@ -1958,6 +2180,8 @@ def fix_crossrefs(md):
 
 
 def convert_entry(slug):
+    global _ACTIVE_MACROS
+    _ACTIVE_MACROS = load_local_macros(slug)
     src_dir = repo_path('html', slug)
     idx_path = os.path.join(src_dir, 'index.html')
     if not os.path.exists(idx_path):
