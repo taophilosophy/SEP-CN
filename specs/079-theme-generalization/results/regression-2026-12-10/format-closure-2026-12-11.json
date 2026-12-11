@@ -25,6 +25,8 @@
     "issues": 0,
     "files": 2424
   },
+  "real_fix_files": 14,
+  "dollar_display_residual": "infinity／formal-belief／rationality 的 \\$N 正文币值仍会被 builder wrap_math 误包装；与本轮 \\$$ 修复分开，未扩面。",
   "checker_fixes": [
     "数学体、行内代码、图片 alt、链接目标、HTML 标签不参与文本层实体检查",
     "只有奇数个反斜杠后的 $ 才是转义；\\\\$ 仍是定界符",
@@ -44,15 +46,71 @@
       "path": "en/d/decision-theory-descriptive.md",
       "line": 275,
       "before": "$$5$ / $$4.75$ / $$4.5$ / $$4.25$ / $$4$",
-      "after": "&#36;$5$ / &#36;$4.75$ / &#36;$4.5$ / &#36;$4.25$ / &#36;$4$",
-      "basis": "上游 <td>$\\(5\\)</td>：字面 $ + 数学 5；实体避开站点 $$ 显示公式扫描"
+      "after": "$\\$5$ / $\\$4.75$ / $\\$4.5$ / $\\$4.25$ / $\\$4$",
+      "basis": "字面 $ 与数字同置数学体；\\$$ 与 &#36;$ 都会与后续 $ 连成 $$"
     },
     {
       "path": "en/d/decision-theory-descriptive.md",
       "line": 120,
       "before": "\\\\$$5$M",
-      "after": "&#36;$5$M",
-      "basis": "上游 $\(5\)M；首次 \\$$ 仍触发显示公式回归，改 &#36;"
+      "after": "$\\$5$M",
+      "basis": "同上；首处 $\\$1$M 一并修正"
+    },
+    {
+      "path": "en/d/dutch-book.md",
+      "line": 87,
+      "before": "\\$$Sq$",
+      "after": "$\\$Sq$",
+      "basis": "字面美元 + 数学 Sq"
+    },
+    {
+      "path": "en/d/dutch-book.md",
+      "line": 155,
+      "before": "\\$$Sq$",
+      "after": "$\\$Sq$",
+      "basis": "同上"
+    },
+    {
+      "path": "en/f/formal-belief.md",
+      "line": 296,
+      "before": "\\$$a$ / \\$$-b$",
+      "after": "$\\$a$ / $\\$-b$",
+      "basis": "字面美元 + 数学 a/-b"
+    },
+    {
+      "path": "en/f/formal-belief.md",
+      "line": 298,
+      "before": "\\$$1 - r",
+      "after": "$\\$1 - r",
+      "basis": "字面美元 + 数学式"
+    },
+    {
+      "path": "en/i/infinity.md",
+      "line": 652,
+      "before": "\\$$2^n$",
+      "after": "$\\$2^n$",
+      "basis": "字面美元 + 数学 2^n"
+    },
+    {
+      "path": "en/i/infinity.md",
+      "line": 654,
+      "before": "\\$$2^n$",
+      "after": "$\\$2^n$",
+      "basis": "同上"
+    },
+    {
+      "path": "en/r/rationality-normative-nonutility.md",
+      "line": 103,
+      "before": "\\$$2^n$",
+      "after": "$\\$2^n$",
+      "basis": "同上"
+    },
+    {
+      "path": "en/r/rationality-normative-utility.md",
+      "line": 378,
+      "before": "\\$$2^n$",
+      "after": "$\\$2^n$",
+      "basis": "同上"
     },
     {
       "path": "en/t/taxation.md",

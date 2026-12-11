@@ -149,16 +149,15 @@
 
 - 检查器修正：`check_format_closure` 原先逐字符数 `$`／把每个裸 `&` 当实体错误，en 全库报 22,277 条（1,785 件）。现改为：数学体、行内代码、图片 alt、链接目标与 HTML 标签不参与文本层实体检查；只有奇数个反斜杠后的 `$` 才是转义（`\\$` 仍是定界符）；代码围栏行重置连续空行状态；裸 `&` 与未知 `&name;` 按 CommonMark 字面文本处理，只有已知实体缺分号才报 `html-entity`；URL 查询串 `&lang=`／`&wr_id=` 不再误判。新增 8 条边界单测，`test_format_closure` 共 30 项全过。
 - 全库复扫：`en/**/*.md` **2,424 件、0 issue**；`logic-propositional` 由 10 条降为 0（7 条在数学体内，2 条正文 `&` 已实体化，1 条为数学 `\&`）。
-- 真实缺陷修复 8 件：`decision-causal` 的 `<td>$0</td>`→`$\$0$`；`decision-theory-descriptive` 的 5 个 `$$X$`→`&#36;$X$` 及 `\\$$5$M`→`&#36;$5$M`（首次部署用 `\$$` 仍被站点数学包装器读成 `$$` 显示公式，已改实体）；`taxation` 表格 15 个裸 `$`→`&#36;`；`typelogical-grammar` 的类型表达式 `)$<em>np</em>`→`)\\(<em>np</em>`；`feminist-science`／`friedrich-lange`／`realism` 的 Related Entries 去掉前导 `|`；`en/SUMMARY.md` 补文件末 LF。
+- 真实缺陷修复 14 个 en 文件：`decision-causal` 的 `<td>$0</td>`→`$\$0$`；`decision-theory-descriptive` 的 5 个 `$$X$` 及两处 `\\$$5$M` 改为数学体内 `$\$X$`（`\$$`／`&#36;$` 均会被 builder 读成 `$$`，故统一为 `$\$…$`）；`taxation` 表格 15 个裸 `$`→`&#36;`；`typelogical-grammar` 的类型表达式 `)$<em>np</em>`→`)\\(<em>np</em>`；`feminist-science`／`friedrich-lange`／`realism` 的 Related Entries 去掉前导 `|`；`en/SUMMARY.md` 补文件末 LF。另修 5 件同类字面美元连缀：`dutch-book`、`formal-belief`、`infinity`、`rationality-normative-nonutility`、`rationality-normative-utility`，统一为 `$\$…$`。
 - 5 条 `consecutive-blank` 为围栏状态假阳性（README、OSCAR、digital-art、linguistics），未改正文。
 - 15 条 `&llquo;`／`&eeacute;`／`&qamp;`／`&rt;`／`&uum;`／`&nash;`／`&q;`／`&dq;`／`&hl;`／`&view;`／`&G;` 是上游 `&amp;name;` 的可见字面残迹，en 镜像按零信任原样保留；CommonMark 视未知名字为字面文本，不计格式缺陷；若更正走勘误／补丁池，不改 en。
-- 基线：8 个主件 `yuanwen.sha256`／`converted_at` 已更新；`check_yuanwen_fidelity` 2,421 件 0 issue，补丁池 4 条 0 失配，`baseline_audit` 5,042 哈希 0 失败。
+- 5 件 `\$$` 连缀（`dutch-book`、`formal-belief`、`infinity`、`rationality ×2`）已改为 `$\$…$`；线上 `infinity` 等仍有 `\$N` 形式的正文币值被 builder `wrap_math` 误包装出的 `&lt;span` 残迹，属既有 builder 问题，未在本轮扩面。
+- 基线：13 个主件 `yuanwen.sha256`／`converted_at` 已更新；`check_yuanwen_fidelity` 2,421 件 0 issue，补丁池 4 条 0 失配，`baseline_audit` 5,042 哈希 0 失败。
 - 门禁：`check_all` 27 项 26 绿；管线单测 988 项中 6 项 Rust parity 失败（catalog／catalog_drift／fetch_audit／math_zh_en／pairs／terms），与本轮格式修改无关；Python golden 回放另有 11 项独立失败，属当前工作区既有漂移。`check_fidelity` 黄金已因 `SUMMARY.md` 末行修复重录（2,420→2,421）。证据：`format-closure-2026-12-11.json`。
 
 ### 10.4 提交与推送状态
 
-- 内容仓、主题仓、壳仓 `git log origin/main..main` 均为空；本复核证据 `review-2026-12-11.json` 与本补遗随本次提交推送。
-- 相关提交：`faa7a68e0`（宏展开）、`caef09b6e`（批量）、`e6e83b2`（html 扩展）、`61787a2`（docs 指针）、`69050c3`（并发组）、`8498aabe3`（报告）、本补遗提交。
-
-
-
+- 内容仓 `git log origin/main..main` 为空；本轮提交 `241cebeb6`（检查器＋首批修复）、`e418ac33f`（decision-theory 实体）、`9cfc9e476`（5 件实体中间态）、`402eea62c`（统一 `$\$…$`）及本补遗。
+- 部署：取消旧 pending `48607034483`；`48681128472`（首版，暴露 `$$` 回归）、`48684221321`（表格恢复但字面美元仍为 `$$`）、`48687614265`（最终 `$\$…$` 版；sync 59s／build 10m08s／deploy 2m19s，成功）。
+- 线上复核：12 个受影响页均 200、控制台 0；`decision-theory-descriptive` 4 个表／42 个表内 mjx，`decision-causal` 3 个表／8 个，`logic-propositional` 726 个；`taxation` 文本 `$100,000` 正常；3 个 Related Entries 页正常。
