@@ -33658,9 +33658,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/d/decision-theory-descriptive.md",
-        "sha256": "414e52a62549a4f4e445ae9b1e9a914cd58921c2871bbafe67c9cb56a7a77be3",
+        "sha256": "15d926ddf9cac14f0458cb93c04bad238b112891cd0ca7937f2134daa91fba36",
         "source_sha256": "379a16645cffe1ce8ecadb0708c236addc7be96a63c31fa70b4ffa97c3f4cdb0",
-        "converted_at": "2026-12-11T00:41:46Z",
+        "converted_at": "2026-12-11T01:06:23Z",
         "cite_markers": 79,
         "cite_defs": 106,
         "supplements": [],
@@ -39734,9 +39734,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/d/dutch-book.md",
-        "sha256": "f850e34e6c566bb35baa9ef1adffc9ddcf0c0cb3440ce65fdb2a03ebd3f7169e",
+        "sha256": "4331b75fd28f3619cc9b7dff299deecab832cbab31ef46053680f812db5bf1ae",
         "source_sha256": "ad7faa2d6a78844d81c8df6cf0b6fa8388a4ed4765ffa194d0537a7e0c92edf4",
-        "converted_at": "2026-12-11T00:51:10Z",
+        "converted_at": "2026-12-11T01:06:23Z",
         "cite_markers": 74,
         "cite_defs": 59,
         "supplements": [],
@@ -53398,9 +53398,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/f/formal-belief.md",
-        "sha256": "0d0a870b9813d8452f9c33166cb6fcc7e827d8044eff850d6578f34497860f31",
+        "sha256": "75aeac6f91516e56d80ec7960ad6bbc047f6d0d8b297be03184c6b42c687e54f",
         "source_sha256": "dd80702bfa5f30e6aa4827d6d4a300d8b78ebb7078796dbd7919597ee5d91323",
-        "converted_at": "2026-12-11T00:51:11Z",
+        "converted_at": "2026-12-11T01:06:23Z",
         "cite_markers": 240,
         "cite_defs": 271,
         "supplements": [],
@@ -70078,9 +70078,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/i/infinity.md",
-        "sha256": "75caa53d689315318e0ee534fa5ebb7f324ab1a0a92e027994c3f4abc37982b6",
+        "sha256": "47a1b6a711692b6587c337fe47c2ab5e35e2b9dbb8efa05562f4760ca99810e4",
         "source_sha256": "a00f3b5e61d0f68fedab631ea342400be776a16a5e74d6355e388caba1fd8bec",
-        "converted_at": "2026-12-11T00:51:11Z",
+        "converted_at": "2026-12-11T01:06:23Z",
         "cite_markers": 303,
         "cite_defs": 445,
         "supplements": [
@@ -125784,9 +125784,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/rationality-normative-nonutility.md",
-        "sha256": "a05f93165f2e481209a243a85b043947f09bde8497e0de624acb14fc9bbba858",
+        "sha256": "f88a3abd155c1db60755d6e3b0c7b4a71377df5c4cebbd6cfb8cb0742b2bce4c",
         "source_sha256": "8c1c3fad4ba31b032b3f8670d01bcaba8191f4d192edd4659114bcf2446494f6",
-        "converted_at": "2026-12-11T00:51:11Z",
+        "converted_at": "2026-12-11T01:06:23Z",
         "cite_markers": 226,
         "cite_defs": 165,
         "supplements": [],
@@ -125857,9 +125857,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/rationality-normative-utility.md",
-        "sha256": "e023c0b5ea3e8b8f8b361aef78007b392aeedd7e566647a59e6fadf8848c9097",
+        "sha256": "029d1f7183bd4873d3039bc476c9478c3987a683725709e00ce4963f72a888c5",
         "source_sha256": "c556a59fd8cb91798cceff3de6feb503f447071e1016bba621b5627ca482309c",
-        "converted_at": "2026-12-11T00:51:11Z",
+        "converted_at": "2026-12-11T01:06:23Z",
         "cite_markers": 60,
         "cite_defs": 68,
         "supplements": [],
@@ -155636,5 +155636,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T00:51:11Z"
+  "updated_at": "2026-12-11T01:06:23Z"
 }

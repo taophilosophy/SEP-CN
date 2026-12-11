@@ -84,7 +84,7 @@ Thus, for each axiom, the individual bets involved in making the book are fair, 
 
 ### 1.2 A Detailed Version of the Dutch Book Argument
 
-The Dutch Book argument has often been presented as establishing that degrees of belief that violate the axioms are irrational because they can (or do) lead to bad consequences. It assumes that an agent’s degrees of belief are associated with her betting quotients such that (1) for an agent with degree of belief $q$ in $M$ a bet on or against $M$ at corresponding odds will be acceptable. With payoffs in dollars and stake $S$, this amounts to the claim that the agent should be willing to take either direction of a bet with a cost of &#36;$Sq$ that pays
+The Dutch Book argument has often been presented as establishing that degrees of belief that violate the axioms are irrational because they can (or do) lead to bad consequences. It assumes that an agent’s degrees of belief are associated with her betting quotients such that (1) for an agent with degree of belief $q$ in $M$ a bet on or against $M$ at corresponding odds will be acceptable. With payoffs in dollars and stake $S$, this amounts to the claim that the agent should be willing to take either direction of a bet with a cost of $\$Sq$ that pays
 
 | $\$S$ | if $M$ |
 | ----- | ------ |
@@ -152,7 +152,7 @@ In “Truth and Probability”, Ramsey assumes that, at least under idealized co
 
 ### 2.2 Depragmatized Arguments
 
-Several philosophers have sought to establish coherence as a consistency constraint on degrees of belief through a version of the DBA that does not presuppose any definite connection between degrees of belief and preference (Christensen 1996, 2004; Howson and Urbach 1993; Hellman 1997)[^christensen-1996][^christensen-2004][^howson-1993]. These so-called *depragmatized* arguments purport to improve upon Ramsey’s treatment by making clear how coherence is supposed to mirror the ordinary notion of consistency. Howson and Urbach attempt this by identifying an agent’s degree of belief in $M$ with the bets she regards as fair, such that for credence $q$ in $M$, a bet with cost &#36;$Sq$ that pays
+Several philosophers have sought to establish coherence as a consistency constraint on degrees of belief through a version of the DBA that does not presuppose any definite connection between degrees of belief and preference (Christensen 1996, 2004; Howson and Urbach 1993; Hellman 1997)[^christensen-1996][^christensen-2004][^howson-1993]. These so-called *depragmatized* arguments purport to improve upon Ramsey’s treatment by making clear how coherence is supposed to mirror the ordinary notion of consistency. Howson and Urbach attempt this by identifying an agent’s degree of belief in $M$ with the bets she regards as fair, such that for credence $q$ in $M$, a bet with cost $\$Sq$ that pays
 
 | $\$S$ | if $M$ |
 | ----- | ------ |
