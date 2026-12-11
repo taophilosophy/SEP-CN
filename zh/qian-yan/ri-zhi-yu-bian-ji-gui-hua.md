@@ -400,3 +400,13 @@
 * **任务与门禁**：两件 `task create --kind retranslate`＋`clear`（version_pin 2026-12-05／2026-12-03）；`check catalog-network --gate` 五门全绿；fidelity 2,420 件绿；`check_all` 27 项仅 1 红（判据登记表一致性，ST5 指并行会话在途的 `specs/060` q1 台账未提交）。
 * **黄金与工具**：按录制纪律重录 9 例失效 golden；`sep golden --all` 28/31（余 3 为 073-C2 已登记项）；附带修 `tools/check_academic.py` 未剪 `target` 目录（cargo doc 产物误计 nonentry，Rust 侧本已剪枝）。详情 `specs/054-catalog-network-replay/execution-log.md`。
 
+## 2026-12-11 学术翻译方法论 skill 化、实测与仓库布局复原
+
+* **skill 化**：`rules/reference/translation-methodology` 改造为符合 agentskills.io 规范的 skill 包：`SKILL.md`、`references/`、`assets/templates/`、`scripts/`、`SECURITY.md`、`CONTRIBUTING.md`、`CHANGELOG.md`、`LICENSE`、`.github/workflows/validate.yml`。原 51 个文档零删减（41 个分册＋1 个总览＋9 个模板），仅更新相对链接；另新增总览、索引、安全与贡献文件。
+* **通读复核**：56 个文件全部通读；修正开工询问硬步骤、版本索引、清理路径、lint 配置归属、官方校验命令、CHANGELOG 计数；新增“译后对照与差异定性”（C-1–C-6）、“图仅文字占位”处理、代码标识符行内代码规则、交付签收的质量等级声明边界。
+* **安全审计**：新增只读 `scripts/validate_skill.py`（frontmatter、命名、链接闭包、孤儿文件、版本一致、文件预算、秘密模式、绝对路径、脚本只读与危险调用）与 `scripts/check_output.py`（交付物编码、标题层级、脚注配对、表格列数、代码围栏、相对链接、直角引号）；`SECURITY.md` 写威胁模型、数据边界与报告渠道；CI Action 钉 40 位 SHA。校验结果：skills-ref `Valid skill`；自带校验 0 错；56 个 md 分批 markdownlint 0 issues；测试交付物 `check_output` 0 错。
+* **4.3BSD 实测**：三片段（1.1 历史、4.3 上下文切换、词汇表 A–C）按 R1＋Q-A 配置执行；N=8,969，Critical 0，Major 0（初译 6 项已修复），Minor 1（`multis` 待考），D=0.446；译后对照发现 5 组风格差异与 1 处既有疑似误译（`translations down the name tree` 应作“遍历”）；DEV-001 同人复核、DEV-002 图文本化，委托人书面接受。测试产物在 `4.3BSD/.work/tm-test/` 与 `4.3BSD/output/tm-test/`，本地忽略，未入库。
+* **上传与安装**：GitHub `FreeBSD-Ask/translation-methodology`（public，BSD-2-Clause，main `87e4114`）；本地安装 `~/.zcode/skills/translation-methodology`，skills-ref Valid、自带校验 0 错、ZCode 已发现该技能。
+* **布局复原**：SEP-CN 内 `rules/reference/translation-methodology` 恢复改造前 52 文件原布局（00-guide 至 09-appendix、README、.gitignore）；`rules/README.md` 描述恢复 v1.0；skill 本体只留 GitHub 与本地安装目录。
+* **未做**：Q-A 独立第二人审校（DEV-001）；原始 PDF 逐页对照（DEV-002）；4.3BSD 跟踪文件未改。
+
