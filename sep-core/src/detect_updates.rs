@@ -528,6 +528,10 @@ pub fn run(
         Vec::new()
     };
     let queue = build_queue(&web_items, &arch_items);
+    let queue_slugs: Vec<String> = queue
+        .iter()
+        .filter_map(|q| q["slug"].as_str().map(String::from))
+        .collect();
     let feed_list = feed_items.unwrap_or_default();
     let mut doc = json!({
         "generated_at": crate::summary_sync::utcnow_iso(),
@@ -568,6 +572,15 @@ pub fn run(
             root.join(md)
         };
         let _ = std::fs::write(dst, render_queue_md(&doc) + "\n");
+    }
+    // 1.3 门（073-A2.5b）：队列中本地有 en 件的复检；默认只报告不改退出码。
+    if !queue_slugs.is_empty()
+        && let Some(obj) = doc.as_object_mut()
+    {
+        obj.insert(
+            "en_gate".to_string(),
+            crate::checks::en_lint::lint_slugs(root, &queue_slugs, false),
+        );
     }
     if quiet {
         doc = Value::Null;

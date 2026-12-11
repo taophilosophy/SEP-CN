@@ -205,6 +205,58 @@ pub fn lint_md(md: &str, path: &str, root: &Path, strict: bool) -> Report {
     }
 }
 
+/// 按 slug 汇总受影响 en 件（主件＋补充件），供 1.3 门内联调用。
+/// 无件时返回 `status: skipped`，避免把“没有可查对象”误报成绿。
+pub fn lint_slugs(root: &Path, slugs: &[String], strict: bool) -> serde_json::Value {
+    let mut paths: Vec<String> = Vec::new();
+    // 字母目录以实际落盘为准（不按 slug 首字符猜，18thGerman-preKant 等判例）。
+    let letters: Vec<String> = std::fs::read_dir(root.join("en"))
+        .map(|rd| {
+            rd.flatten()
+                .filter(|e| e.path().is_dir())
+                .map(|e| e.file_name().to_string_lossy().to_string())
+                .collect()
+        })
+        .unwrap_or_default();
+    for slug in slugs {
+        for letter in &letters {
+            let dir = root.join("en").join(letter);
+            if dir.join(format!("{slug}.md")).is_file() {
+                paths.push(format!("en/{letter}/{slug}.md"));
+            }
+            let prefix = format!("{slug}.");
+            if let Ok(rd) = std::fs::read_dir(&dir) {
+                for e in rd.flatten() {
+                    let n = e.file_name().to_string_lossy().to_string();
+                    if n.starts_with(&prefix) && n.ends_with(".md") {
+                        paths.push(format!("en/{letter}/{n}"));
+                    }
+                }
+            }
+        }
+    }
+    paths.sort();
+    paths.dedup();
+    if paths.is_empty() {
+        return json!({"status": "skipped", "files": 0, "issues": [], "missing": [], "pass": true});
+    }
+    let env = run(root, &paths, strict);
+    let mut data = env.data;
+    if let Some(obj) = data.as_object_mut() {
+        let failed = obj
+            .get("issues")
+            .and_then(|v| v.as_array())
+            .is_some_and(|a| !a.is_empty())
+            || (strict
+                && obj
+                    .get("missing")
+                    .and_then(|v| v.as_array())
+                    .is_some_and(|a| !a.is_empty()));
+        obj.insert("status".to_string(), json!(if failed { "fail" } else { "pass" }));
+    }
+    data
+}
+
 /// 只读子命令：`sep check en-lint <路径>... [--strict]`。
 pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
     if paths.is_empty() {
@@ -308,5 +360,29 @@ mod tests {
     fn fence_contents_ignored() {
         let issues = check_text("# T\n\n```md\n- a\n# h\n```\n\n正文\n", "x.md");
         assert!(issues.is_empty(), "{issues:?}");
+    }
+
+    #[test]
+    fn lint_slugs_covers_main_and_supplements() {
+        let tmp = std::env::temp_dir().join(format!("sep-en-lint-slug-{}", std::process::id()));
+        let dir = tmp.join("en/a");
+        let _ = std::fs::create_dir_all(&dir);
+        std::fs::write(dir.join("x.md"), "# x\n\n正文\n").unwrap();
+        std::fs::write(dir.join("x.sup.md"), "# x\n\n- 列表\n").unwrap();
+        let data = lint_slugs(&tmp, &["x".to_string()], false);
+        assert_eq!(data["files"], 2, "{data}");
+        assert_eq!(data["status"], "fail", "{data}");
+        assert_eq!(data["issues"][0]["rule"], "MD004", "{data}");
+        let _ = std::fs::remove_dir_all(&tmp);
+    }
+
+    #[test]
+    fn lint_slugs_skips_when_no_files() {
+        let tmp = std::env::temp_dir().join(format!("sep-en-lint-none-{}", std::process::id()));
+        let _ = std::fs::create_dir_all(&tmp);
+        let data = lint_slugs(&tmp, &["zzz".to_string()], false);
+        assert_eq!(data["status"], "skipped", "{data}");
+        assert_eq!(data["files"], 0, "{data}");
+        let _ = std::fs::remove_dir_all(&tmp);
     }
 }

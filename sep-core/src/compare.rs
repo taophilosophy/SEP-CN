@@ -645,15 +645,24 @@ pub fn run(root: &Path, slugs: &[String], html_path: Option<&str>, bundle_path: 
     }
     let mut results = Vec::new();
     let mut code = EXIT_OK;
+    let mut changed_slugs: Vec<String> = Vec::new();
     for slug in slugs {
         let single = slugs.len() == 1;
         let new_html = if single { html_path } else { None };
         let bundle_dir = if single { bundle_path.map(Path::new) } else { None };
         let (res, rc) = compare_slug(root, slug, new_html, bundle_dir);
+        if rc == 1 {
+            changed_slugs.push(slug.clone());
+        }
         code = code.max(rc);
         results.push(res);
     }
-    let env = Envelope::new("compare", code).with_data(json!({"results": results}));
+    let mut data = json!({"results": results});
+    // 1.3 门（073-A2.5b）：只对有变更的 slug 复检现盘 en 件；默认只报告不改退出码。
+    if !changed_slugs.is_empty() {
+        data["en_gate"] = crate::checks::en_lint::lint_slugs(root, &changed_slugs, false);
+    }
+    let env = Envelope::new("compare", code).with_data(data);
     if code == EXIT_DATA_ERROR {
         env.with_errors(vec![Diagnostic::error("E_COMPARE", "比较失败")])
     } else {

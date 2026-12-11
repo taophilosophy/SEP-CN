@@ -1144,7 +1144,16 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         },
         Command::Task { command } => {
             let ctx = task::Ctx::new(root);
-            let out = match command {
+            // 1.3 门（073-A2.5b）：reopen 仅上游同步分支复检 en 件。
+            let reopen_en_slug = match &command {
+                TaskCommand::Reopen {
+                    slug,
+                    upstream_sync: true,
+                    ..
+                } => Some(slug.clone()),
+                _ => None,
+            };
+            let mut out = match command {
                 TaskCommand::Show { slug } => task::show(&ctx, &slug),
                 TaskCommand::Plan => task::plan(&ctx),
                 TaskCommand::Create {
@@ -1247,6 +1256,14 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     return backfill::run(root, all, &slugs, limit, apply, recheck, jobs);
                 }
             };
+            if let (Some(slug), Ok(v)) = (reopen_en_slug, out.as_mut())
+                && let Some(obj) = v.as_object_mut()
+            {
+                obj.insert(
+                    "en_gate".to_string(),
+                    crate::checks::en_lint::lint_slugs(root, &[slug], false),
+                );
+            }
             match out {
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
                 Err(e) => {
