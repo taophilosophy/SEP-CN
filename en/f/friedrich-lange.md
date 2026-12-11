@@ -287,7 +287,7 @@ Friedrich Albert Lange is a figure whose influence and thought remains to be jud
 
 ## Related Entries
 
-| [Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Kant, Immanuel](../k/kant.md) | [Marx, Karl](../m/marx.md) | [Natorp, Paul](../n/natorp.md) | [neo-Kantianism](../n/neo-kantianism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [socialism](../s/socialism.md)
+[Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Kant, Immanuel](../k/kant.md) | [Marx, Karl](../m/marx.md) | [Natorp, Paul](../n/natorp.md) | [neo-Kantianism](../n/neo-kantianism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [socialism](../s/socialism.md)
 
 ### Acknowledgments
 

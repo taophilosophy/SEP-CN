@@ -1,0 +1,172 @@
+{
+  "schema": "sep-cn-format-closure/1",
+  "checked_at": "2026-12-11T00:13:20Z",
+  "scope": "en/**/*.md",
+  "files": 2424,
+  "before": {
+    "checker_math_strip_only": {
+      "issues": 22277,
+      "files": 1785,
+      "rules": {
+        "html-entity": 22263,
+        "consecutive-blank": 5,
+        "final-newline": 1,
+        "math-delim": 5,
+        "table-sep": 3
+      }
+    },
+    "logic_propositional": {
+      "issues": 10,
+      "html_entity": 10,
+      "note": "7 条在数学体内（TeX \\& 或对齐 &），2 条正文 &，1 条数学 \\& 初判"
+    }
+  },
+  "after": {
+    "issues": 0,
+    "files": 2424
+  },
+  "checker_fixes": [
+    "数学体、行内代码、图片 alt、链接目标、HTML 标签不参与文本层实体检查",
+    "只有奇数个反斜杠后的 $ 才是转义；\\\\$ 仍是定界符",
+    "代码围栏行重置 consecutive-blank 的上一行状态",
+    "裸 & 与未知 &name; 按 CommonMark 字面文本处理；只有已知实体缺分号才报 html-entity",
+    "URL 查询串中的 &lang=、&wr_id= 等不再误判为实体"
+  ],
+  "content_fixes": [
+    {
+      "path": "en/d/decision-causal.md",
+      "line": 159,
+      "before": "<td>$0</td>",
+      "after": "<td>$\\$0$</td>",
+      "basis": "上游 \\(\\$0\\)，币值在数学体内"
+    },
+    {
+      "path": "en/d/decision-theory-descriptive.md",
+      "line": 275,
+      "before": "$$5$ / $$4.75$ / $$4.5$ / $$4.25$ / $$4$",
+      "after": "\\$$5$ / \\$$4.75$ / \\$$4.5$ / \\$$4.25$ / \\$$4$",
+      "basis": "上游 <td>$\\(5\\)</td>：字面 $ + 数学 5"
+    },
+    {
+      "path": "en/d/decision-theory-descriptive.md",
+      "line": 120,
+      "before": "\\\\$$5$M",
+      "after": "\\$$5$M",
+      "basis": "上游 $\\(5\\)M，去掉重复转义"
+    },
+    {
+      "path": "en/t/taxation.md",
+      "line": 29,
+      "before": "15 个裸 $（$100,000 等）",
+      "after": "15 个 &#36;",
+      "basis": "raw HTML 表格内的字面美元；实体在浏览器还原为 $"
+    },
+    {
+      "path": "en/t/typelogical-grammar.md",
+      "line": 147,
+      "before": ")$<em>np</em>",
+      "after": ")\\(<em>np</em>",
+      "basis": "上游类型表达式 ((np\\s)/np)\\(np\\s) 的字面反斜杠，非数学定界符"
+    },
+    {
+      "path": "en/f/feminist-science.md",
+      "line": 356,
+      "before": "| [cognitivism ...",
+      "after": "[cognitivism ...",
+      "basis": "Related Entries 规范形态为无前导竖线的管道分隔行"
+    },
+    {
+      "path": "en/f/friedrich-lange.md",
+      "line": 290,
+      "before": "| [Cassirer ...",
+      "after": "[Cassirer ...",
+      "basis": "同上"
+    },
+    {
+      "path": "en/r/realism.md",
+      "line": 445,
+      "before": "| [cognitivism ...",
+      "after": "[cognitivism ...",
+      "basis": "同上"
+    },
+    {
+      "path": "en/SUMMARY.md",
+      "line": 2789,
+      "before": "文件末无换行",
+      "after": "文件末 LF",
+      "basis": "final-newline"
+    },
+    {
+      "path": "en/l/logic-propositional.md",
+      "line": 557,
+      "before": "Troelstra & van Dalen",
+      "after": "Troelstra &amp; van Dalen",
+      "basis": "正文 & 实体化"
+    },
+    {
+      "path": "en/l/logic-propositional.md",
+      "line": 718,
+      "before": "Logique & Analyse",
+      "after": "Logique &amp; Analyse",
+      "basis": "正文 & 实体化"
+    }
+  ],
+  "false_positive_groups": {
+    "consecutive_blank": {
+      "count": 5,
+      "files": [
+        "en/README.md:10",
+        "en/a/artificial-intelligence.oscar.md:46",
+        "en/a/artificial-intelligence.oscar.md:71",
+        "en/d/digital-art.md:26",
+        "en/l/linguistics.md:765"
+      ],
+      "reason": "代码围栏前的空行状态未重置，围栏后的首个空行被误判为连续空行"
+    },
+    "math_delimiters": {
+      "count": 5,
+      "reason": "数学体内 \\&、\\$、偶数反斜杠 \\\\$、图片 alt 的 $1M 被旧计数误判"
+    }
+  },
+  "upstream_literal_entities": {
+    "count": 15,
+    "tokens": [
+      "&llquo; en/b/biology-philosophy.md:617",
+      "&eeacute; en/b/bodin.md:267",
+      "&qamp; en/b/brentano.md:262",
+      "&rt; en/c/climate-science.md:460",
+      "&uum; en/c/cusanus.md:276",
+      "&nash; en/e/epistemology.md:975",
+      "&q; en/g/godwin.md:134",
+      "&q; en/g/godwin.md:211",
+      "&dq; en/h/henricus-regius.md:137",
+      "&dq; en/h/henricus-regius.md:141",
+      "&hl; en/h/henricus-regius.md:145",
+      "&hl; en/h/henricus-regius.md:149",
+      "&view; en/l/logic-informal.md:25",
+      "&G; en/t/theophrastus.md:46",
+      "&G; en/t/theophrastus.md:179"
+    ],
+    "decision": "上游 HTML 为 &amp;name;，浏览器显示字面 &name;；en 镜像原样保留，按 CommonMark 属字面文本，不是格式实体错误。若需更正，走勘误/补丁池，不改 en 文本。"
+  },
+  "baseline_updated": [
+    "logic-propositional",
+    "decision-causal",
+    "decision-theory-descriptive",
+    "feminist-science",
+    "friedrich-lange",
+    "realism",
+    "taxation",
+    "typelogical-grammar"
+  ],
+  "gates": {
+    "format_closure": "2424 files / 0 issues",
+    "yuanwen_fidelity": "2421 checked / 0 issues",
+    "en_patches": "4 checked / 0 mismatch",
+    "baseline_audit": "1875 audited / 5042 hashes / 0 fail",
+    "unit_format_yuanwen": "122 tests OK",
+    "unit_all": "988 tests / 6 failures (Rust parity: catalog, catalog_drift, fetch_audit, math_zh_en, pairs, terms) / 5 skipped",
+    "check_all": "27 gates / 26 OK / pipeline unit tests fail on the 6 Rust parity cases",
+    "note": "Rust parity 6 项与本轮格式修改无关；Python golden 回放 --all 也另有 11 项失败，属当前工作区独立漂移。check_fidelity 已因 en/SUMMARY.md 末行修复重录（2420→2421）。"
+  }
+}

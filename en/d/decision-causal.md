@@ -156,7 +156,7 @@ An act’s expected utility is partition invariant if and only if it is the same
 
 Partition invariance ensures that various representations of the same decision problem yield solutions that agree. Take Newcomb’s problem with Figure 2’s representation.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>Right prediction</td> <td>Wrong prediction</td> </tr> <tr> <td>Take only one box</td> <td>$\$1{,}000{,}000$</td> <td>$0</td> </tr> <tr> <td>Take two boxes</td> <td>$\$1{,}000$</td> <td>$\$1{,}001{,}000$</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td>Right prediction</td> <td>Wrong prediction</td> </tr> <tr> <td>Take only one box</td> <td>$\$1{,}000{,}000$</td> <td>$\$0$</td> </tr> <tr> <td>Take two boxes</td> <td>$\$1{,}000$</td> <td>$\$1{,}001{,}000$</td> </tr> </tbody> </table>
 
 *Figure 2.* New States for Newcomb’s Problem
 

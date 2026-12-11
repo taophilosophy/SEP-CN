@@ -554,7 +554,7 @@ The Gödel/Gentzen (1933) translation $t_\text{G}$ is defined by:
 * $t_\text{G} (\text{B}\vee\text{C})$ is $\neg (\neg t_\text{G}(\text{B})\wedge\neg t_\text{G}(\text{C}))$
 * $t_\text{G}(\text{B}\supset\text{C})$ is $t_\text{G}(\text{B})\supset t_\text{G}(\text{C})$
 
-It is easy to show that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{CPC}\ }\end{array}\kern-.3em}\text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{K}(\text{A}$) if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{G}(\text{A}$). Unlike $t_\text{V}$, the schemes of Kolmogorov and of Gödel/Gentzen can be extended to quantifiers. The latter can be further extended to theories of arithmetic and to set theory (see Troelstra & van Dalen 1988)[^troelstra-1988].
+It is easy to show that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{CPC}\ }\end{array}\kern-.3em}\text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{K}(\text{A}$) if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{G}(\text{A}$). Unlike $t_\text{V}$, the schemes of Kolmogorov and of Gödel/Gentzen can be extended to quantifiers. The latter can be further extended to theories of arithmetic and to set theory (see Troelstra &amp; van Dalen 1988)[^troelstra-1988].
 
 In 1933b, Gödel provided similar translation from ipc to the modal logic S4. S4 is cpc supplemented with a new primitive symbol $\Box$ so that, if A is a formula, then $\Box\text{A}$ is a formula, a new rule of inference
 
@@ -715,7 +715,7 @@ An excellent presentation of the rapid historical development of the subject in 
 
 [^post-1921]: Post, Emil L., 1921, “Introduction to a General Theory of Elementary Propositions”, *American Journal of Mathematics*, 43(3): 163–185. doi:10.2307/2370324
 
-[^priest-1992]: Priest, Graham, 1992, “What is a non-normal world?”, *Logique & Analyse*, 139–140: 291–302.
+[^priest-1992]: Priest, Graham, 1992, “What is a non-normal world?”, *Logique &amp; Analyse*, 139–140: 291–302.
 
 [^prucnal-1976]: Prucnal, Tadeusz, 1976, “Structural Completeness of Medvedev’s Propositional Calculus”, *Reports on Mathematical Logic*, 6: 103–105.
 

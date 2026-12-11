@@ -33463,9 +33463,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/d/decision-causal.md",
-        "sha256": "032e8324263a0c4b6736c5b16a23d377c85d036833dc77b09feb96ad17d0315c",
+        "sha256": "1b620ee6c2c9f2670540e0b8c6aaa6a82963b0fff916218dc5a6afaa3922446e",
         "source_sha256": "4400df46349b3698705cc617799f2bc83781f942f1058bdd99d9a174b31007f8",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-10T23:54:48Z",
         "cite_markers": 90,
         "cite_defs": 102,
         "supplements": [],
@@ -33658,9 +33658,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/d/decision-theory-descriptive.md",
-        "sha256": "67ba7bec2626926b6375d92f8504e22f869638fc0e6da2af0438315a881b6071",
+        "sha256": "b186d66d93d033e792134796ca2d333f6a00a2b58089156e12f41431b81956e0",
         "source_sha256": "379a16645cffe1ce8ecadb0708c236addc7be96a63c31fa70b4ffa97c3f4cdb0",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-10T23:54:48Z",
         "cite_markers": 79,
         "cite_defs": 106,
         "supplements": [],
@@ -51562,9 +51562,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/f/feminist-science.md",
-        "sha256": "fd37cb82a6f06d94290f98e31a0799374c0f911a8cb0e000ce2b8a4dd8b48658",
+        "sha256": "02b23eb929b44175c9d5ca44da1719f91f9a772adabf068d56885ad4ca6ca0d6",
         "source_sha256": "28452a651fc9ee42efcd1aa7370832f6c157e27de5ee3fb89c34faaf20dd3a8f",
-        "converted_at": "2026-12-07T08:36:39Z",
+        "converted_at": "2026-12-10T23:54:48Z",
         "cite_markers": 160,
         "cite_defs": 208,
         "supplements": [],
@@ -57301,9 +57301,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/f/friedrich-lange.md",
-        "sha256": "567abee987a638f00f96e8788032ce857535edada1dd1811a38a4fc228a618ce",
+        "sha256": "176a933c2c2644ee6257bed885db815f9c2917ab93977100203a7b18e141a1e0",
         "source_sha256": "261185363c7899e0a678727539f0f70c5c814bfe048f27b1b2525cc254f04cfc",
-        "converted_at": "2026-12-07T08:38:24Z",
+        "converted_at": "2026-12-10T23:54:48Z",
         "cite_markers": 120,
         "cite_defs": 165,
         "supplements": [],
@@ -89150,7 +89150,7 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-propositional.md",
-        "sha256": "58f66e73eec78783413335bb1a3aa9180ef5a964c633068ee3f4a3b082add4ed",
+        "sha256": "fa4a3a042a83c5eeb964a4d82962dd2d8306bc323aa72e967bd458f6ca111cf8",
         "source_sha256": "6d10b64cb000c43bbacb3b0c097a552c60762e2eca2413503c15db60105ca0b6",
         "cite_markers": 21,
         "cite_defs": 55,
@@ -89159,7 +89159,7 @@
           "en/assets/logic-propositional/large-figure.svg"
         ],
         "notes": 0,
-        "converted_at": "2026-12-10T14:54:55Z"
+        "converted_at": "2026-12-10T23:54:48Z"
       }
     },
     {
@@ -126210,9 +126210,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/realism.md",
-        "sha256": "4312522e7b832b25b23a096a21b7a029aaf252fd68a803c65cc14bd46592e59d",
+        "sha256": "88cd5bd4e1ebd944d3463fe893697188481e8868599435b8a950981e0b533f6f",
         "source_sha256": "8a9082d60b7c4b07641fc8458cad7110c3986e47b91f7d9c39c9293fb41cc750",
-        "converted_at": "2026-12-07T09:42:17Z",
+        "converted_at": "2026-12-10T23:54:48Z",
         "cite_markers": 77,
         "cite_defs": 128,
         "supplements": [],
@@ -145038,9 +145038,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/t/taxation.md",
-        "sha256": "23507afff9ba273067326d0350ddee7ea5a6890112b56796aef1507daa88d46f",
+        "sha256": "35f0be50769b9f6f6e01de421c65e0eea3f6f07eddb10f8ea2ff025692d71081",
         "source_sha256": "b745b285b22ee763955695ebf1c3fa9be78fda2ee1539f09987f9d07e4c665e2",
-        "converted_at": "2026-12-07T09:52:18Z",
+        "converted_at": "2026-12-10T23:54:48Z",
         "cite_markers": 164,
         "cite_defs": 154,
         "supplements": [],
@@ -150602,9 +150602,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/t/typelogical-grammar.md",
-        "sha256": "77aa01385c5ecff7dbe9ba62d5971df0f59c191f9a90abaf213d6b7e44f9ffbc",
+        "sha256": "32dee72463fea2384eeb8d2e3d21b8e7eed159e71ab48f632518a297c16e5771",
         "source_sha256": "aa68cc3932933f1d7246c3ff495d80f007df7711887f6f5b870ab377ba26c76e",
-        "converted_at": "2026-12-07T09:54:36Z",
+        "converted_at": "2026-12-10T23:54:48Z",
         "cite_markers": 59,
         "cite_defs": 89,
         "supplements": [],
@@ -155636,5 +155636,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-10T16:33:12Z"
+  "updated_at": "2026-12-10T23:54:48Z"
 }

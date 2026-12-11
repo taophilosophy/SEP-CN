@@ -4,14 +4,14 @@
   "python",
   "tools/check_yuanwen_fidelity.py"
  ],
- "commit": "b9ef34e3addfc96b577d8c8b00ec36316c6da269",
+ "commit": "58edf0bb316f60d1f340a59a503240b5852143be",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "check_fidelity",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-12-06T09:26:40+08:00",
+ "recorded_at": "2026-12-11T08:14:08+08:00",
  "result_schema": {
   "required": [
    "checked",

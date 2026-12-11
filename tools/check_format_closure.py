@@ -18,6 +18,53 @@ sys.path.insert(
 
 HEADING_RE = re.compile(r"^(#{1,6})\s+\S")
 ENTITY_RE = re.compile(r"&(?:amp|lt|gt|quot|apos|#\d+|#x[0-9A-Fa-f]+);")
+# 行内代码、数学体、图片 alt 都不属于 Markdown 文本层的 HTML 实体语境：
+# 数学内 `\&` 是 TeX 命令，`$1M` 之类只是 alt 文字，不能当 $ 定界符。
+CODE_SPAN_RE = re.compile(r"`+[^`]*`+")
+MATH_SPAN_RE = re.compile(
+    r"(\$\$[\s\S]*?\$\$|(?<!\\)\$[^$\n]+\$|\\\(.*?\\\)|\\\[.*?\\\])"
+)
+IMAGE_ALT_RE = re.compile(r"!\[[^\]]*\]")
+LINK_DEST_RE = re.compile(r"\]\([^)]*\)")
+HTML_TAG_RE = re.compile(r"<[^>]*>")
+COMMON_ENTITIES = {"amp", "lt", "gt", "quot", "apos", "nbsp"}
+
+
+def _text_only(line):
+    """去掉行内代码/数学/图片 alt/链接目标/HTML 标签，留下 Markdown 文本层。"""
+    line = CODE_SPAN_RE.sub(" ", line)
+    line = MATH_SPAN_RE.sub(" ", line)
+    line = LINK_DEST_RE.sub("]", line)
+    line = IMAGE_ALT_RE.sub(" ", line)
+    return HTML_TAG_RE.sub(" ", line)
+
+
+def _delim_only(line):
+    """留下参与 $ 配对计数的文本：去行内代码/图片 alt/转义美元。
+
+    只有**奇数个**反斜杠前的 `$` 才是转义；`\\\\$`（两个反斜杠）里的 `$`
+    仍是定界符。旧实现 replace("\\$", "") 会把后者误删。
+    """
+    line = CODE_SPAN_RE.sub(" ", line)
+    line = IMAGE_ALT_RE.sub(" ", line)
+    return ESCAPED_DOLLAR_RE.sub(r"\1", line)
+
+
+ESCAPED_DOLLAR_RE = re.compile(r"(?<!\\)((?:\\\\)*)\\\$")
+ENTITY_NO_SEMI_RE = re.compile(r"&([A-Za-z][A-Za-z0-9]*)(?![A-Za-z0-9;])")
+
+
+def _bad_entity(text):
+    """只把「已知 HTML5 实体名但缺分号」判为 html-entity。
+
+    裸 `&` 是 Markdown 字面量（“A & B”“R&D”）；`&foo;` 是未知名字，
+    CommonMark 按字面文本处理（上游 `&amp;llquo;` 的转义残迹即属此类，
+    由 en 镜像原样保留，不是格式错误）。`&amp B` 才是真缺分号。
+    """
+    for m in ENTITY_NO_SEMI_RE.finditer(text):
+        if m.group(1) in COMMON_ENTITIES:
+            return m.group(0)
+    return None
 
 
 def check_text(text, path="<text>"):
@@ -33,6 +80,7 @@ def check_text(text, path="<text>"):
         if line.lstrip().startswith("```"):
             fence_count += 1
             in_fence = not in_fence
+            prev_blank = False
             continue
         if in_fence:
             continue
@@ -63,11 +111,11 @@ def check_text(text, path="<text>"):
             sep = [c.strip() for c in nxt.strip().strip("|").split("|")] if "|" in nxt else []
             if not (sep and all(re.match(r"^:?-+:?$", c) for c in sep if c)):
                 issues.append({"path": path, "line": i, "rule": "table-sep", "detail": "表块缺对齐行"})
-        if line.count("$") % 2:
+        if _delim_only(line).count("$") % 2:
             math_open = not math_open
-        for m in re.finditer(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9A-Fa-f]+);)", line):
-            issues.append({"path": path, "line": i, "rule": "html-entity", "detail": "未转义 &"})
-            break
+        bad = _bad_entity(_text_only(line))
+        if bad:
+            issues.append({"path": path, "line": i, "rule": "html-entity", "detail": "非法实体 %s" % bad})
     if fence_count % 2:
         issues.append({"path": path, "line": len(lines), "rule": "code-fence", "detail": "代码围栏未闭合"})
     if math_open:

@@ -37,9 +37,15 @@
     "risk": "卡住的旧 run（pre-batch）若日后执行，可能覆盖批量宏展开结果；需监控或重跑"
   },
   "format": {
-    "logic_propositional_html_entity": 10,
-    "pre_existing": 9,
-    "math_escaped_ampersand": 1
+    "logic_propositional_html_entity_before": 10,
+    "logic_propositional_html_entity_after": 0,
+    "en_files": 2424,
+    "en_issues_after": 0,
+    "checker_tests": 30,
+    "real_fix_files": 8,
+    "upstream_literal_entities": 15,
+    "evidence": "format-closure-2026-12-11.json",
+    "note": "数学体/代码/alt/链接/URL 不再误判；5 条连续空行为围栏状态假阳性；上游 &amp;name; 残迹原样保留"
   },
   "commits": [
     "faa7a68e0",

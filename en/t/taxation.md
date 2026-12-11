@@ -26,7 +26,7 @@ Suppose that a small society has three members—A, B, and C—who earn pre-tax 
 
 Suppose, for simplicity, that neither tax affects labor supply or any other choice. Then the following table shows what each person pays under each plan, and what each person ends up with after paying taxes and receiving the demogrant:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><strong>Pre-Tax <br /> Income</strong></td> <td><strong>Tax (Flat)</strong></td> <td><strong>Tax (Prog.)</strong></td> <td><strong>Take-Home <br /> (Flat)</strong></td> <td><strong>Take-Home <br /> (Prog.)</strong></td> </tr> <tr> <td>A</td> <td>$100,000</td> <td>$25,000</td> <td>$20,000</td> <td>$125,000</td> <td>$130,000</td> </tr> <tr> <td>B</td> <td>$200,000</td> <td>$50,000</td> <td>$40,000</td> <td>$200,000</td> <td>$210,000</td> </tr> <tr> <td>C</td> <td>$300,000</td> <td>$75,000</td> <td>$90,000</td> <td>$275,000</td> <td>$260,000</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td>&nbsp;</td> <td><strong>Pre-Tax <br /> Income</strong></td> <td><strong>Tax (Flat)</strong></td> <td><strong>Tax (Prog.)</strong></td> <td><strong>Take-Home <br /> (Flat)</strong></td> <td><strong>Take-Home <br /> (Prog.)</strong></td> </tr> <tr> <td>A</td> <td>&#36;100,000</td> <td>&#36;25,000</td> <td>&#36;20,000</td> <td>&#36;125,000</td> <td>&#36;130,000</td> </tr> <tr> <td>B</td> <td>&#36;200,000</td> <td>&#36;50,000</td> <td>&#36;40,000</td> <td>&#36;200,000</td> <td>&#36;210,000</td> </tr> <tr> <td>C</td> <td>&#36;300,000</td> <td>&#36;75,000</td> <td>&#36;90,000</td> <td>&#36;275,000</td> <td>&#36;260,000</td> </tr> </tbody> </table>
 
 How should the society choose between the tax schedules?
 

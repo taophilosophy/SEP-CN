@@ -43,11 +43,47 @@ class FormatClosureTest(unittest.TestCase):
     def test_math_paired_ok(self):
         self.assertNotIn("math-delim", rules("公式 $x$。\n"))
 
-    def test_html_entity(self):
-        self.assertIn("html-entity", rules("A & B\n"))
+    def test_bare_ampersand_ok(self):
+        self.assertNotIn("html-entity", rules("A & B\n"))
+
+    def test_unknown_entity_literal_ok(self):
+        self.assertNotIn("html-entity", rules("A &foo; B\n"))
+
+    def test_entity_missing_semicolon(self):
+        self.assertIn("html-entity", rules("A &amp B\n"))
+
+    def test_entity_in_url_ignored(self):
+        self.assertNotIn("html-entity", rules("[x](https://e.test/?a=1&lang=fr)\n"))
+
+    def test_word_after_ampersand_ok(self):
+        self.assertNotIn("html-entity", rules("Nolan &and Nelson 2006\n"))
+
+    def test_named_entity_ok(self):
+        self.assertNotIn("html-entity", rules("A &nbsp; B\n"))
 
     def test_html_entity_escaped_ok(self):
         self.assertNotIn("html-entity", rules("A &amp; B\n"))
+
+    def test_math_escaped_ampersand_is_not_entity(self):
+        self.assertNotIn("html-entity", rules("$a \\& b$\n"))
+
+    def test_prose_ampersand_next_to_math(self):
+        self.assertIn("html-entity", rules("$x \\& y$ and A &amp B\n"))
+
+    def test_escaped_dollar_is_not_delimiter(self):
+        self.assertNotIn("math-delim", rules("Cost is \\$5 and \\$6.\n"))
+
+    def test_even_backslashes_do_not_escape_dollar(self):
+        self.assertNotIn("math-delim", rules("$a$\\\\$b$\n"))
+
+    def test_image_alt_dollar_is_not_delimiter(self):
+        self.assertNotIn("math-delim", rules("![label '$1M'](../assets/x.svg)\n"))
+
+    def test_inline_code_dollar_is_not_delimiter(self):
+        self.assertNotIn("math-delim", rules("`$x$`\n"))
+
+    def test_fence_ampersand_ignored(self):
+        self.assertNotIn("html-entity", rules("```\nA & B\n```\n"))
 
     def test_trailing_space(self):
         self.assertIn("trailing-space", rules("正文。 \n"))
@@ -60,6 +96,9 @@ class FormatClosureTest(unittest.TestCase):
 
     def test_single_blank_ok(self):
         self.assertNotIn("consecutive-blank", rules("甲\n\n乙\n"))
+
+    def test_blank_around_fence_ok(self):
+        self.assertNotIn("consecutive-blank", rules("甲\n\n```\nx\n```\n\n乙\n"))
 
     def test_final_newline(self):
         self.assertIn("final-newline", rules("正文。"))
