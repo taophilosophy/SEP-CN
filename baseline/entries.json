@@ -33658,9 +33658,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/d/decision-theory-descriptive.md",
-        "sha256": "b186d66d93d033e792134796ca2d333f6a00a2b58089156e12f41431b81956e0",
+        "sha256": "414e52a62549a4f4e445ae9b1e9a914cd58921c2871bbafe67c9cb56a7a77be3",
         "source_sha256": "379a16645cffe1ce8ecadb0708c236addc7be96a63c31fa70b4ffa97c3f4cdb0",
-        "converted_at": "2026-12-10T23:54:48Z",
+        "converted_at": "2026-12-11T00:41:46Z",
         "cite_markers": 79,
         "cite_defs": 106,
         "supplements": [],
@@ -155636,5 +155636,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-10T23:54:48Z"
+  "updated_at": "2026-12-11T00:41:46Z"
 }

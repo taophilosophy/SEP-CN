@@ -149,7 +149,7 @@
 
 - 检查器修正：`check_format_closure` 原先逐字符数 `$`／把每个裸 `&` 当实体错误，en 全库报 22,277 条（1,785 件）。现改为：数学体、行内代码、图片 alt、链接目标与 HTML 标签不参与文本层实体检查；只有奇数个反斜杠后的 `$` 才是转义（`\\$` 仍是定界符）；代码围栏行重置连续空行状态；裸 `&` 与未知 `&name;` 按 CommonMark 字面文本处理，只有已知实体缺分号才报 `html-entity`；URL 查询串 `&lang=`／`&wr_id=` 不再误判。新增 8 条边界单测，`test_format_closure` 共 30 项全过。
 - 全库复扫：`en/**/*.md` **2,424 件、0 issue**；`logic-propositional` 由 10 条降为 0（7 条在数学体内，2 条正文 `&` 已实体化，1 条为数学 `\&`）。
-- 真实缺陷修复 8 件：`decision-causal` 的 `<td>$0</td>`→`$\$0$`；`decision-theory-descriptive` 的 5 个 `$$X$`→`\$$X$` 及 `\\$$5$M`→`\$$5$M`；`taxation` 表格 15 个裸 `$`→`&#36;`；`typelogical-grammar` 的类型表达式 `)$<em>np</em>`→`)\\(<em>np</em>`；`feminist-science`／`friedrich-lange`／`realism` 的 Related Entries 去掉前导 `|`；`en/SUMMARY.md` 补文件末 LF。
+- 真实缺陷修复 8 件：`decision-causal` 的 `<td>$0</td>`→`$\$0$`；`decision-theory-descriptive` 的 5 个 `$$X$`→`&#36;$X$` 及 `\\$$5$M`→`&#36;$5$M`（首次部署用 `\$$` 仍被站点数学包装器读成 `$$` 显示公式，已改实体）；`taxation` 表格 15 个裸 `$`→`&#36;`；`typelogical-grammar` 的类型表达式 `)$<em>np</em>`→`)\\(<em>np</em>`；`feminist-science`／`friedrich-lange`／`realism` 的 Related Entries 去掉前导 `|`；`en/SUMMARY.md` 补文件末 LF。
 - 5 条 `consecutive-blank` 为围栏状态假阳性（README、OSCAR、digital-art、linguistics），未改正文。
 - 15 条 `&llquo;`／`&eeacute;`／`&qamp;`／`&rt;`／`&uum;`／`&nash;`／`&q;`／`&dq;`／`&hl;`／`&view;`／`&G;` 是上游 `&amp;name;` 的可见字面残迹，en 镜像按零信任原样保留；CommonMark 视未知名字为字面文本，不计格式缺陷；若更正走勘误／补丁池，不改 en。
 - 基线：8 个主件 `yuanwen.sha256`／`converted_at` 已更新；`check_yuanwen_fidelity` 2,421 件 0 issue，补丁池 4 条 0 失配，`baseline_audit` 5,042 哈希 0 失败。
