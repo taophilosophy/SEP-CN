@@ -453,7 +453,11 @@ pub enum ConvertCommand {
         from: Option<String>,
     },
     /// 全库重放：逐件与 en/ 现有镜像比对
-    CheckAll,
+    CheckAll {
+        /// 与 en/ 的归一镜像（ADR-0121）比对（12-07 全量归一后的生产口径）
+        #[arg(long)]
+        normalize: bool,
+    },
     /// zh/SUMMARY.md → en/SUMMARY.md 镜像（默认 dry-run）
     Summary {
         #[arg(long)]
@@ -1340,7 +1344,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::All { write, normalize, from } => {
                 yuanwen::convert_all(root, write, normalize, from.as_deref())
             }
-            ConvertCommand::CheckAll => yuanwen::check_all(root),
+            ConvertCommand::CheckAll { normalize } => yuanwen::check_all(root, normalize),
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },
         Command::Termbase { command } => termbase::run(root, command),

@@ -510,10 +510,24 @@
 5. **同步**：`tasks.md` rev 7 头注与 A2／A3 行、计数；`plan.md` P2／P4 出口、A0.0／A3.2 检查点、回退行；`spec.md` §6.2 与风险行；本记录。
 6. **未执行**：未删任何 Python、未动 CI、未跑迁移、未写库；本会话只改文档。
 
+## 2026-12-11 — A0.0 存量 Python 替换差异复核与首轮删除（用户指令）
+
+1. **清单**：`tools/*.py` 195 件（非测试 112：ported 92 在树＋2 此前已删、partial 5、missing 4、retire 13；golden 2；tests 81；台账外 4）。以当前 Python 为 oracle 逐件比对：92 件已替换件中 35 件自批次 parity 后有改动（安全写路径加固为主，转换器 12-10/12-11 为功能性）。
+2. **删除 20 件**（替换确认即删）：`build_term_pair_index`、`campaign`、`check_all`、`check_catalog_network`、`check_mulu_s`、`check_render_artifacts`、`drift_scan`、`fetch_catalog`、`journal_migrate`、`journal_view`、`replay_state`、`roundtrip_drift`、`spec_index`、`standards_table`、`summary_sync`、`sync_official_snapshot`、`term_coverage`、`term_relations`、`check_citation_overlap`、`check_term_anchor`。`tools/*.py` 195→175。
+3. **Rust 跟随修正**：① 新增 `sep-core/src/yuanwen/macros.rs`（local.js 宏解析／递归展开、prooftree 规范化、平衡 `\(…\)` 跨度）并接入跨块／行内／环境还原，补 12-10/12-11 Python 三项功能改动；② `format_closure` 移植 12-11 判据（已知实体缺分号、奇数反斜杠转义、围栏重置空行），删去 Python 没有的 math-html／paren／bracket 三条误报规则；③ `catalog_network` G2 改 `gen_en_summary --check` 同口径；④ `stages` aggregate 支持显式 `carrier`，`rules/pipeline.json` 指 `sep-core/src/checks/all.rs`。
+4. **真实缺口登记（4 件，均有测试消费者）**：`logic_audit`（candidates 42 vs 54）、`punct_audit`（P-13 13 vs 17）、`register_audit`（issues 6 vs 10）、`check_terms`（dangling 0 vs 15、warnings 143 vs 132）。golden 以当前 Python 重录后仍红，属迁移未完备，非本轮删除所致。
+5. **缓删 1 件**：`check_summary.py`（Rust 无 `--sync-headers`，H1 同步工作流依赖）。
+6. **测试迁移**：`test_check_all.py` 迁 `sep check --list-gates --json`（skipUnless 二进制，4/4 绿）；`test_rust_parity` 的 `fetch_audit` 退出码改 golden 驱动。
+7. **golden 重录 6 例**：`catalog_drift`、`check_catalog`、`check_pairs`、`fetch_audit`、`check_math_zh_en`、`check_terms`（当前 Python oracle）。
+8. **验证**：format-closure 全库 2,424 件双端 0／0；catalog-network G1–G5 全绿；pair-index 四部深等（167,947／22,365／171,337／124,796＋标准库 3,911）；term_relations 报告 416,142 字节逐字节相等；`sep check --all` 待终跑；`cargo test --lib` 469 passed。
+9. **消费者**：81 个测试文件的传递闭包 77 个模块未动；CI 无 `python tools/` 调用；文档命令同步 `AGENTS.md`、`rules/01`、`rules/03`、`rules/06`、`rules/README`、`rules/05/ci-workflows`、`rules/05/tools.md`、`specs/001/contracts/cli.md`。
+10. **证据**：`results/a0-0-report.md`、`a0-0-python-rust-diff.tsv`、`a0-0-inventory.tsv`、`a0-0-postport.tsv`、`a0-0-consumers.tsv`、`a0-0-fc-parity.json`。
+11. **授权**：用户 2026-12-11 批准本会话使用多个子代理（范围 073）；按 ADR-0034 例外登记。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
 - DC-1／DC-2／DC-3、T050、shared 归属句、`bundle` 落点、任务账契约仍待裁。
 - T037 术语在线四件待有效会话恢复后复评；A4.3 的 4 周净构需日历时间。
 - 0124／0125 MathJax 口径互斥待裁。
-- golden 6 例重录（A3.1／Z1 前置，须早于对件删除；rev 3 口径：A0.0 复核＋替换确认即删）。
+- 转换器对件删除待 A3.1 测试迁移与 en/ 全量归一决策；四件真实缺口待修（logic／punct／register audit、check_terms）。

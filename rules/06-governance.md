@@ -64,7 +64,7 @@
 
 ## 质量门与完成定义
 
-* **一键全量复核**：`python tools/check_all.py`——迁移期门禁清单以 `sep check --list-gates` 为准（`sep-core/src/checks/all.rs` 为唯一事实源，ADR-0107；`tools/check_all.py --list-gates` 只作对账；本文件不复制项数，ADR-0015）；`--all` 另加基线审计、英文镜像复核与分歧深核。收工前与推审前必跑。
+* **一键全量复核**：`sep check --all`——门禁清单以 `sep check --list-gates` 为准（`sep-core/src/checks/all.rs` 为唯一事实源，ADR-0107；本文件不复制项数，ADR-0015）；`--all` 另加基线审计、英文镜像复核与分歧深核。收工前与推审前必跑。
 * **Rust 工程门**：结构、工具链、依赖、构建、缓存、清理、发布与脚本迁移以 [05/rust-engineering.md](05/rust-engineering.md) 为准；Rust 侧 `cargo fmt --check`、`cargo test`、`cargo clippy -D warnings -D unsafe_code`、`cargo deny check`、`cargo doc -D warnings` 应全绿。
 * **文档任务 done** = 六道与 s2.4/s2.5 前置环节全部完成（状态机 `r3_reviewed → done`，含 `s2.4_termchecked`/`s2.5_checked`，ADR-0040/0043；**r3 终审仅用户显式指定的会话执行，未指定时条目停 r2_reviewed、done 冻结，ADR-0054**）+ 学术规范挂钩通过（s3/r3 自动跑 `check_academic --docs --strict`，0 硬错误）+ `tools/check_style.py` 0 issue + markdownlint 绿 + CI 全绿。
 * **结构改动 done** = `check_summary.py` 与 `check_mulu_s.py` 报告 0 坏链 0 标题不一致；`rebuild_dir.py check` 镜像无缺口。

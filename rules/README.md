@@ -165,7 +165,7 @@
 * 发现 `html/` 文字缺陷（typo、年份、人名、条目重复、缺空格）→ **不改 html/**（绝对冻结，与原始钉逐字节一致）：文字层入全局勘误表（`baseline/en-errata/en-errata.md`）＋中文译注承载；格式层入 `baseline/en-patches/` 补丁池（一补丁一文件，转换层应用，命中计数硬校验）；`en/` 忠实于 HTML 文字（[ADR-0062](adr/0062-en原始物文字冻结与全局勘误表.md)、[ADR-0076](adr/0076-英文侧审计产物三类目制.md)）。
 * 想推进终审（sg-03）→ 不进行：仅用户显式指定的会话执行（`advance --step sg-03 --mandate "<指定记录>"`），未指定时条目停 sg-02_checked、done 冻结（[04](04-translation-workflow.md)、[ADR-0054](adr/0054-终审须用户显式指定会话.md)）。
 * 引号、空格、表格格式 → 按 [02](02-style.md)，机器可判部分用 `tools/check_style.py` 预检。
-* 学术规范（参考文献/译注/版本事实）→ 按 [07](07-academic-norms.md)，定点 `tools/check_academic.py --docs <路径> --strict`；收工前 `python tools/check_all.py` 一键全量。
+* 学术规范（参考文献/译注/版本事实）→ 按 [07](07-academic-norms.md)，定点 `sep check academic --docs <路径> --strict`；收工前 `sep check --all` 一键全量。
 * 推送 → 先 `git pull --rebase`，被拒不硬推；force push 属用户授权期专属（[06](06-governance.md)）。
 * 批量或破坏性动作 → 先满足宪法附加约束（可信基线 + 可回溯），见 [06](06-governance.md)。
 * 批次/阶段符合性自检、信息项凭证规格、评审与度量口径 → 按 [09](09-process-standard.md) 三张自检单与字段表（ADR-0044）。

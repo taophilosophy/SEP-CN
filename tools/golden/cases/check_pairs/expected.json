@@ -3048,13 +3048,13 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "书目条数 zh 0 vs en 46（容差 2）",
+    "detail": "书目条数 zh 0 vs en 51（容差 2）",
     "line": 0,
     "path": "zh/c/chinese-logic-language.md",
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 26（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 27（偏差超 10%）",
     "line": 0,
     "path": "zh/c/chinese-logic-language.md",
     "rule": "count-vs-source"
@@ -4734,7 +4734,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 117（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 118（偏差超 10%）",
     "line": 0,
     "path": "zh/d/decision-causal.md",
     "rule": "count-vs-source"
@@ -4752,7 +4752,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 441（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 444（偏差超 10%）",
     "line": 0,
     "path": "zh/d/decision-theory-descriptive.md",
     "rule": "count-vs-source"
@@ -6288,7 +6288,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "节标题数 zh 0 vs en 24（容差 2）",
+    "detail": "节标题数 zh 0 vs en 25（容差 2）",
     "line": 0,
     "path": "zh/e/epistemology-naturalized.md",
     "rule": "count-vs-source"
@@ -7608,13 +7608,13 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "节标题数 zh 0 vs en 28（容差 2）",
+    "detail": "节标题数 zh 0 vs en 15（容差 2）",
     "line": 0,
     "path": "zh/f/folkpsych-simulation.md",
     "rule": "count-vs-source"
    },
    {
-    "detail": "书目条数 zh 0 vs en 136（容差 2）",
+    "detail": "书目条数 zh 0 vs en 133（容差 2）",
     "line": 0,
     "path": "zh/f/folkpsych-simulation.md",
     "rule": "count-vs-source"
@@ -7662,7 +7662,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 1041（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 1042（偏差超 10%）",
     "line": 0,
     "path": "zh/f/formal-belief.md",
     "rule": "count-vs-source"
@@ -7800,7 +7800,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "书目条数 zh 0 vs en 269（容差 2）",
+    "detail": "书目条数 zh 0 vs en 271（容差 2）",
     "line": 0,
     "path": "zh/f/free-will-foreknowledge.md",
     "rule": "count-vs-source"
@@ -8322,7 +8322,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 443（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 433（偏差超 10%）",
     "line": 0,
     "path": "zh/g/generalized-quantifiers.md",
     "rule": "count-vs-source"
@@ -10398,13 +10398,13 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "节标题数 zh 0 vs en 20（容差 2）",
+    "detail": "节标题数 zh 0 vs en 25（容差 2）",
     "line": 0,
     "path": "zh/j/japanese-confucian.md",
     "rule": "count-vs-source"
    },
    {
-    "detail": "书目条数 zh 0 vs en 75（容差 2）",
+    "detail": "书目条数 zh 0 vs en 169（容差 2）",
     "line": 0,
     "path": "zh/j/japanese-confucian.md",
     "rule": "count-vs-source"
@@ -11049,6 +11049,12 @@
     "detail": "节标题数 zh 0 vs en 18（容差 2）",
     "line": 0,
     "path": "zh/k/kochen-specker.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "书目条数 zh 51 vs en 59（容差 2）",
+    "line": 0,
+    "path": "zh/k/kokugaku-school.md",
     "rule": "count-vs-source"
    },
    {
@@ -12060,7 +12066,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 122（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 115（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-deontic.figdesc.md",
     "rule": "count-vs-source"
@@ -12084,7 +12090,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 129（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 203（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-deontic.supplement.md",
     "rule": "count-vs-source"
@@ -12612,7 +12618,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 809（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 760（偏差超 10%）",
     "line": 0,
     "path": "zh/l/logic-propositional.md",
     "rule": "count-vs-source"
@@ -14256,13 +14262,13 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "节标题数 zh 0 vs en 19（容差 2）",
+    "detail": "节标题数 zh 0 vs en 18（容差 2）",
     "line": 0,
     "path": "zh/m/moral-epistemology-a-priori.md",
     "rule": "count-vs-source"
    },
    {
-    "detail": "书目条数 zh 0 vs en 43（容差 2）",
+    "detail": "书目条数 zh 0 vs en 151（容差 2）",
     "line": 0,
     "path": "zh/m/moral-epistemology-a-priori.md",
     "rule": "count-vs-source"
@@ -15576,7 +15582,13 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "节标题数 zh 0 vs en 35（容差 2）",
+    "detail": "节标题数 zh 0 vs en 30（容差 2）",
+    "line": 0,
+    "path": "zh/p/perception-contents.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "书目条数 zh 0 vs en 248（容差 2）",
     "line": 0,
     "path": "zh/p/perception-contents.md",
     "rule": "count-vs-source"
@@ -16680,7 +16692,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 404（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 337（偏差超 10%）",
     "line": 0,
     "path": "zh/p/principia-mathematica.md",
     "rule": "count-vs-source"
@@ -17826,13 +17838,13 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "节标题数 zh 0 vs en 10（容差 2）",
+    "detail": "节标题数 zh 0 vs en 11（容差 2）",
     "line": 0,
     "path": "zh/r/rationalism-empiricism.md",
     "rule": "count-vs-source"
    },
    {
-    "detail": "书目条数 zh 0 vs en 46（容差 2）",
+    "detail": "书目条数 zh 0 vs en 48（容差 2）",
     "line": 0,
     "path": "zh/r/rationalism-empiricism.md",
     "rule": "count-vs-source"
@@ -17868,7 +17880,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 400（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 401（偏差超 10%）",
     "line": 0,
     "path": "zh/r/rationality-normative-nonutility.md",
     "rule": "count-vs-source"
@@ -19014,6 +19026,12 @@
     "rule": "count-vs-source"
    },
    {
+    "detail": "书目条数 zh 0 vs en 196（容差 2）",
+    "line": 0,
+    "path": "zh/s/schutz.md",
+    "rule": "count-vs-source"
+   },
+   {
     "detail": "节标题数 zh 0 vs en 15（容差 2）",
     "line": 0,
     "path": "zh/s/science-big-data.md",
@@ -19201,6 +19219,12 @@
    },
    {
     "detail": "节标题数 zh 0 vs en 26（容差 2）",
+    "line": 0,
+    "path": "zh/s/scientific-revolutions.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "书目条数 zh 0 vs en 192（容差 2）",
     "line": 0,
     "path": "zh/s/scientific-revolutions.md",
     "rule": "count-vs-source"
@@ -20316,13 +20340,13 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "节标题数 zh 0 vs en 20（容差 2）",
+    "detail": "节标题数 zh 0 vs en 19（容差 2）",
     "line": 0,
     "path": "zh/s/sport.md",
     "rule": "count-vs-source"
    },
    {
-    "detail": "书目条数 zh 0 vs en 238（容差 2）",
+    "detail": "书目条数 zh 0 vs en 255（容差 2）",
     "line": 0,
     "path": "zh/s/sport.md",
     "rule": "count-vs-source"
@@ -20533,6 +20557,12 @@
    },
    {
     "detail": "节标题数 zh 0 vs en 20（容差 2）",
+    "line": 0,
+    "path": "zh/s/stumpf.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "书目条数 zh 0 vs en 207（容差 2）",
     "line": 0,
     "path": "zh/s/stumpf.md",
     "rule": "count-vs-source"

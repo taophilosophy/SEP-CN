@@ -880,7 +880,7 @@ def main(argv=None):
         if len(lib_bad) > 10:
             warns.append("…（其余 %d 条见清单）" % (len(lib_bad) - 10))
     elif not injected and not os.path.exists(pair_index_path):
-        print("审定引用配对检查：索引缺失，跳过（python -I tools/build_term_pair_index.py 预建）")
+        print("审定引用配对检查：索引缺失，跳过（sep registry pair-index 预建）")
     if (not injected or "--std-index" in argv) and os.path.exists(std_index_path):
         std_index = term_pairing.load_index(std_index_path)
         std_bad = audit_std_pairs(reg1_rows, std_index)

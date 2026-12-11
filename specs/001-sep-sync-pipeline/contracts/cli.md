@@ -28,7 +28,7 @@
 ## fetch_catalog.py — 目录快照
 
 ```text
-用法: python tools/fetch_catalog.py
+用法: sep fetch catalog
 输出: {"fetched_at", "entries", "aliases", "raw", "new_vs_baseline": {added, removed, renamed, alias_changed}}
 行为: 抓取 contents.html 存 en/_catalog/<时间戳>-contents.html；解析出
       {slug, title, authors, alias_of, level} 全量清单存 baseline/catalog.json；

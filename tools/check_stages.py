@@ -210,7 +210,12 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
             return True, "manual:%s" % (c.get("note") or "")
         if kind == "aggregate":
             host = c.get("of")
-            path = os.path.join(ROOT, "tools", "%s.py" % host)
+            # 显式 carrier（Rust 聚合门等）；缺省仍按 tools/<host>.py 解析。
+            carrier = c.get("carrier")
+            rel = carrier or os.path.join("tools", "%s.py" % host)
+            if ".." in rel.replace("\\", "/").split("/"):
+                return (False, "aggregate:%s（carrier 越界）" % host)
+            path = os.path.join(ROOT, rel)
             return (os.path.exists(path), "aggregate:%s" % host)
         return (False, "未知 carrier kind=%s" % kind)
 
@@ -352,7 +357,11 @@ def _criterion_carrier(pipe, name):
         return True, "manual:%s" % (c.get("note") or "")
     if kind == "aggregate":
         host = c.get("of")
-        path = os.path.join(ROOT, "tools", "%s.py" % host)
+        carrier = c.get("carrier")
+        rel = carrier or os.path.join("tools", "%s.py" % host)
+        if ".." in rel.replace("\\", "/").split("/"):
+            return (False, "aggregate:%s（carrier 越界）" % host)
+        path = os.path.join(ROOT, rel)
         return (os.path.exists(path), "aggregate:%s" % host)
     return (False, "未知 carrier kind=%s" % kind)
 

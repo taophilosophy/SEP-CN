@@ -6,7 +6,7 @@
 的配对判据验证，库名（审定公布／海峡两岸／标准文件／其他）如实区分。
 
 本模块是唯一实现，供三处共用：
-  * `tools/build_term_pair_index.py` —— 从 24k 份缓存预建条目索引（gz 落盘）；
+  * `sep registry pair-index` —— 从 24k 份缓存预建条目索引（gz 落盘）；
   * `tools/check_terms.py` —— 审定引用配对检查（告警）；
   * `specs/058-term-full-reextraction/bin/audit_fuzzy_basis.py` —— 全量批量审计。
 """

@@ -14,6 +14,7 @@ use std::sync::LazyLock;
 pub mod citations;
 pub mod inline;
 pub mod list;
+pub mod macros;
 pub mod normalize;
 pub mod notes;
 pub mod patches;
@@ -27,7 +28,6 @@ static BLOCK_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| {
 static IMPLIED_END_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r"(?i)</p\s*>|</li\s*>|</blockquote\s*>|<(?:p|div|ul|ol|dl|table|blockquote|pre|h[1-6])\b").unwrap()
 });
-static CROSS_MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)(\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
 static CROSS_BLOCK_TAG_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)</?(?:p|div|table|ul|ol|blockquote|h[1-6]|dl|pre)\b").unwrap());
 static CROSS_HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<h[1-6]\b").unwrap());
@@ -142,22 +142,21 @@ pub fn protect_cross_block_math(region: &str) -> (String, Vec<(String, String)>)
     let mut stash: Vec<(String, String)> = Vec::new();
     let mut out = String::with_capacity(region.len());
     let mut last = 0usize;
-    for cap in CROSS_MATH_RE.captures_iter(region) {
-        let Some(m) = cap.get(0) else { continue };
-        let inner = cap.get(1).map_or("", |x| x.as_str());
+    for (start, end) in macros::math_spans(region, false) {
+        let inner = &region[start..end];
+        out.push_str(&region[last..start]);
         let protect = CROSS_BLOCK_TAG_RE.is_match(inner)
             && !CROSS_HEADING_RE.is_match(inner)
             && CROSS_BLOCK_COUNT_RE.find_iter(inner).count() <= 2
             && inner.len() <= 4000;
-        out.push_str(&region[last..m.start()]);
         if protect {
             let key = format!("\x00M{}\x00", stash.len());
             stash.push((key.clone(), inner.to_string()));
             out.push_str(&key);
         } else {
-            out.push_str(m.as_str());
+            out.push_str(inner);
         }
-        last = m.end();
+        last = end;
     }
     out.push_str(&region[last..]);
     (out, stash)
@@ -172,13 +171,13 @@ pub fn restore_cross_block_math(text: &str, stash: &[(String, String)]) -> Strin
             .trim()
             .to_string();
         if v.starts_with("\\(") && v.ends_with("\\)") {
-            v = format!("${}$", &v[2..v.len() - 2]);
+            v = format!("${}$", macros::expand_active(&v[2..v.len() - 2]));
         } else if v.starts_with("\\[") && v.ends_with("\\]") {
-            v = format!("$${}$$", &v[2..v.len() - 2]);
+            v = format!("$${}$$", macros::expand_active(&v[2..v.len() - 2]));
         }
         out = out.replace(key, &v);
     }
-    out
+    macros::normalize_prooftree(&out)
 }
 
 pub fn div_kind(attrs: &str) -> &'static str {
@@ -321,6 +320,8 @@ fn article_from_html(html: &str) -> (String, Vec<(String, String)>) {
 }
 
 fn article_and_stash(root: &std::path::Path, slug: &str) -> Result<(String, Vec<(String, String)>), String> {
+    // 上游 local.js 宏表按词条生效（生产入口与调试入口共用；补充材料沿用主 slug）。
+    macros::set_active(macros::load(root, slug));
     let html = patched_index(root, slug)?;
     Ok(article_from_html(&html))
 }
@@ -937,7 +938,7 @@ pub fn convert_all(root: &std::path::Path, write: bool, normalize: bool, from: O
 }
 
 /// 全库重放：逐件转换并与 `en/` 现有镜像比对（主 md＋补充材料）。
-pub fn check_all(root: &std::path::Path) -> crate::Envelope {
+pub fn check_all(root: &std::path::Path, normalize_md: bool) -> crate::Envelope {
     let tasks = root.join("tasks");
     let mut slugs: Vec<String> = Vec::new();
     if let Ok(dirs) = std::fs::read_dir(&tasks) {
@@ -969,7 +970,7 @@ pub fn check_all(root: &std::path::Path) -> crate::Envelope {
         let results: Vec<(String, SnapshotResult)> = chunk
             .par_iter()
             .map(|slug| {
-                let env = entry_slug(root, slug, false, false);
+                let env = entry_slug(root, slug, false, normalize_md);
                 let n = done.fetch_add(1, std::sync::atomic::Ordering::Relaxed) + 1;
                 if n.is_multiple_of(50) || n == slugs.len() {
                     eprintln!("[check-all] {n}/{} last={slug}", slugs.len());

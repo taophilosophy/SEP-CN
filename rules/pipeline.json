@@ -790,6 +790,7 @@
   "ci_all": {
    "kind": "aggregate",
    "of": "check_all",
+   "carrier": "sep-core/src/checks/all.rs",
    "workflow": ".github/workflows/checks.yml",
    "level": "hard"
   },

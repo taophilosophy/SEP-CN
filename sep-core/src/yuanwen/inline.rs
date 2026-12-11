@@ -228,7 +228,6 @@ pub(crate) fn greek_uni() -> &'static [(&'static str, char)] {
 }
 
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
-static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
 static TAGLIKE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"</?[a-zA-Z][a-zA-Z0-9]*(?:[\s/>]|$)").unwrap());
 static ENV_SPAN_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
     FancyRegex::new(
@@ -720,7 +719,7 @@ fn greek_of(name: &str) -> Option<char> {
 fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
     let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
     if v.starts_with("\\(") && v.ends_with("\\)") {
-        let body = esc_math_dollar(&v[2..v.len() - 2], false);
+        let body = esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), false);
         if body.trim().is_empty() {
             return r"\(\)".to_string();
         }
@@ -742,7 +741,10 @@ fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
         return format!("${body}$");
     }
     if v.starts_with("\\[") && v.ends_with("\\]") {
-        return format!("$${}$$", esc_math_dollar(&v[2..v.len() - 2], true));
+        return format!(
+            "$${}$$",
+            esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), true)
+        );
     }
     v
 }
@@ -766,16 +768,23 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
     s = balanced_subsup(s, "sup");
 
     let mut store: Vec<String> = Vec::new();
-    s = MATH_RE
-        .replace_all(&s, |caps: &regex::Captures| {
-            let m = caps.get(0).unwrap().as_str();
-            if TAGLIKE_RE.is_match(m) {
-                return m.to_string();
-            }
-            store.push(m.to_string());
-            format!("\x00{}\x00", store.len() - 1)
-        })
-        .to_string();
+    // 平衡匹配 `\(…\)`／`\[…\]`（prooftree 内层公式判例），与 Python `iter_math_spans` 同序。
+    let mut math_stashed = String::with_capacity(s.len());
+    let mut last_math = 0usize;
+    for (start, end) in super::macros::math_spans(&s, true) {
+        math_stashed.push_str(&s[last_math..start]);
+        let span = &s[start..end];
+        // 护栏（D16）：含标签的 \(…\) 是未配对定界符，按普通文本走标签管线。
+        if TAGLIKE_RE.is_match(span) {
+            math_stashed.push_str(span);
+        } else {
+            store.push(span.to_string());
+            math_stashed.push_str(&format!("\x00{}\x00", store.len() - 1));
+        }
+        last_math = end;
+    }
+    math_stashed.push_str(&s[last_math..]);
+    s = math_stashed;
     let mut env_store: Vec<String> = Vec::new();
     s = ENV_SPAN_RE
         .replace_all(&s, |caps: &fancy_regex::Captures| {
@@ -833,7 +842,10 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
     }
     for (idx, val) in env_store.iter().enumerate() {
         let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
-        s = s.replace(&format!("\x14{idx}\x14"), &format!("$${v}$$"));
+        s = s.replace(
+            &format!("\x14{idx}\x14"),
+            &format!("$${}$$", super::macros::expand_active(&v)),
+        );
     }
     for (idx, val) in store.iter().enumerate() {
         let key = format!("\x00{idx}\x00");
@@ -842,14 +854,17 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         }
         let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
         let v = if v.starts_with("\\(") && v.ends_with("\\)") {
-            let body = esc_math_dollar(&v[2..v.len() - 2], false);
+            let body = esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), false);
             if body.trim().is_empty() {
                 r"\(\)".to_string()
             } else {
                 format!("\\({body}\\)")
             }
         } else if v.starts_with("\\[") && v.ends_with("\\]") {
-            format!("$${}$$", esc_math_dollar(&v[2..v.len() - 2], true))
+            format!(
+                "$${}$$",
+                esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), true)
+            )
         } else {
             v
         };
@@ -868,7 +883,7 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         // 嵌套表段原样还原：不解码、不归一（HTML 段不参与 markdown 处理）。
         s = s.replace(&format!("\x00T{i}\x00"), v);
     }
-    s
+    super::macros::normalize_prooftree(&s)
 }
 
 #[cfg(test)]

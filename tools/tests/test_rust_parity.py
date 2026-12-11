@@ -26,6 +26,12 @@ def _py_expected(case):
         return json.load(f)["stdout_json"]
 
 
+def _py_exit(case):
+    with open(os.path.join(REPO, "tools", "golden", "cases", case,
+                           "expected.json"), encoding="utf-8") as f:
+        return json.load(f)["exit_code"]
+
+
 def _drop(obj, *keys):
     obj = json.loads(json.dumps(obj))
     for k in keys:
@@ -222,7 +228,7 @@ class RustParityTest(unittest.TestCase):
 
     def test_fetch_audit_parity(self):
         rc, out = _rust(["fetch", "audit", "--all", "--no-fix"])
-        self.assertEqual(rc, 1)
+        self.assertEqual(rc, _py_exit("fetch_audit"))
         got = _drop(out["data"], "ran_at")
         self.assertEqual(got, _drop(_py_expected("fetch_audit"), "ran_at"))
 

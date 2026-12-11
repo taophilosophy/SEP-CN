@@ -1,6 +1,7 @@
 //! ex-05 格式闭合检查（自 `tools/check_format_closure.py` 迁移；rules/11 §6 八项）。
 
 use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
 use serde_json::{Value, json};
 use std::path::Path;
@@ -8,12 +9,48 @@ use std::sync::LazyLock;
 
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6})\s+\S").unwrap());
 static TABLE_SEP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^:?-+:?$").unwrap());
-static ENTITY_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^&(?:amp|lt|gt|quot|apos|#\d+|#x[0-9A-Fa-f]+);").unwrap());
-// 行内公式里出现 HTML 标签，说明 Markdown 已把 `_`／`*`／`[` 等当强调或链接拆坏公式
-// （2026-12-07 已修构建器；旧 en 镜像重转前仍会命中）。
-static MATH_HTML_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\$[^$\n]*<(?:sup|sub|em|strong)\b[^$\n]*\$").unwrap());
+// 行内代码、数学体、图片 alt 都不属于 Markdown 文本层的 HTML 实体语境：
+// 数学内 `\&` 是 TeX 命令，`$1M` 之类只是 alt 文字，不能当 $ 定界符（2026-12-11）。
+static CODE_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`+[^`]*`+").unwrap());
+static MATH_SPAN_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(\$\$[\s\S]*?\$\$|(?<!\\)\$[^$\n]+\$|\\\(.*?\\\)|\\\[.*?\\\])").unwrap());
+static IMAGE_ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"!\[[^\]]*\]").unwrap());
+static LINK_DEST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\]\([^)]*\)").unwrap());
+static HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]*>").unwrap());
+static ESCAPED_DOLLAR_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)((?:\\\\)*)\\\$").unwrap());
+static ENTITY_NO_SEMI_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"&([A-Za-z][A-Za-z0-9]*)(?![A-Za-z0-9;])").unwrap());
+const COMMON_ENTITIES: [&str; 6] = ["amp", "lt", "gt", "quot", "apos", "nbsp"];
+
+/// 去掉行内代码/数学/图片 alt/链接目标/HTML 标签，留下 Markdown 文本层。
+fn text_only(line: &str) -> String {
+    let line = CODE_SPAN_RE.replace_all(line, " ");
+    let line = MATH_SPAN_RE.replace_all(&line, " ");
+    let line = LINK_DEST_RE.replace_all(&line, "]");
+    let line = IMAGE_ALT_RE.replace_all(&line, " ");
+    HTML_TAG_RE.replace_all(&line, " ").to_string()
+}
+
+/// 留下参与 `$` 配对计数的文本：去行内代码/图片 alt/转义美元。
+///
+/// 只有**奇数个**反斜杠前的 `$` 才是转义；`\\\\$`（两个反斜杠）里的 `$`
+/// 仍是定界符。旧实现 replace("\\$", "") 会把后者误删。
+fn delim_only(line: &str) -> String {
+    let line = CODE_SPAN_RE.replace_all(line, " ");
+    let line = IMAGE_ALT_RE.replace_all(&line, " ");
+    ESCAPED_DOLLAR_RE.replace_all(&line, "$1").to_string()
+}
+
+/// 只把「已知 HTML5 实体名但缺分号」判为 html-entity；裸 `&` 是字面量。
+fn bad_entity(text: &str) -> Option<String> {
+    for caps in ENTITY_NO_SEMI_RE.captures_iter(text).flatten() {
+        let name = caps.get(1).map_or("", |m| m.as_str());
+        if COMMON_ENTITIES.contains(&name) {
+            return caps.get(0).map(|m| m.as_str().to_string());
+        }
+    }
+    None
+}
 
 fn issue(path: &str, line: usize, rule: &str, detail: &str) -> Value {
     json!({"path": path, "line": line, "rule": rule, "detail": detail})
@@ -32,6 +69,7 @@ fn check_text(text: &str, path: &str) -> Vec<Value> {
         if line.trim_start().starts_with("```") {
             fence_count += 1;
             in_fence = !in_fence;
+            prev_blank = false;
             continue;
         }
         if in_fence {
@@ -71,22 +109,11 @@ fn check_text(text: &str, path: &str) -> Vec<Value> {
                 issues.push(issue(path, i, "table-sep", "表块缺对齐行"));
             }
         }
-        if line.matches('$').count() % 2 == 1 {
+        if delim_only(line).matches('$').count() % 2 == 1 {
             math_open = !math_open;
         }
-        if MATH_HTML_RE.is_match(line) {
-            issues.push(issue(
-                path,
-                i,
-                "math-html",
-                "行内公式含 HTML 标签（Markdown 已拆坏公式）",
-            ));
-        }
-        for (pos, _) in line.match_indices('&') {
-            if !ENTITY_RE.is_match(&line[pos..]) {
-                issues.push(issue(path, i, "html-entity", "未转义 &"));
-                break;
-            }
+        if let Some(bad) = bad_entity(&text_only(line)) {
+            issues.push(issue(path, i, "html-entity", &format!("非法实体 {bad}")));
         }
     }
     if fence_count % 2 == 1 {
@@ -94,13 +121,6 @@ fn check_text(text: &str, path: &str) -> Vec<Value> {
     }
     if math_open {
         issues.push(issue(path, lines.len(), "math-delim", "行内 $ 定界符未闭合"));
-    }
-    // `\(`／`\)`、`\[`／`\]` 是 SEP 公式的主要形态，配对数量必须相等。
-    if text.matches("\\(").count() != text.matches("\\)").count() {
-        issues.push(issue(path, lines.len(), "math-paren", "\\( 与 \\) 数量不等"));
-    }
-    if text.matches("\\[").count() != text.matches("\\]").count() {
-        issues.push(issue(path, lines.len(), "math-bracket", "\\[ 与 \\] 数量不等"));
     }
     if !text.is_empty() && !text.ends_with('\n') {
         issues.push(issue(path, lines.len(), "final-newline", "文件末缺换行"));
@@ -177,10 +197,11 @@ mod tests {
     }
 
     #[test]
-    fn math_html_and_delimiters() {
-        let issues = check_text("公式 $x<sup>2</sup>$ 与 \\(y\n", "x.md");
-        assert!(issues.iter().any(|i| i["rule"] == "math-html"), "{issues:?}");
-        assert!(issues.iter().any(|i| i["rule"] == "math-paren"), "{issues:?}");
+    fn math_html_is_not_a_rule() {
+        // Python 现行八项判据不含 math-html／math-paren／math-bracket；
+        // HTML 表格里的 `$…$` 与 `<em>` 不再误报。
+        let issues = check_text("<td>$E$</td><td><em>X</em></td>\n", "x.md");
+        assert!(!issues.iter().any(|i| i["rule"] == "math-html"), "{issues:?}");
     }
 
     #[test]
@@ -191,9 +212,33 @@ mod tests {
 
     #[test]
     fn consecutive_blank_and_entity() {
-        let issues = check_text("a\n\n\nb & c\n", "x.md");
+        let issues = check_text("a\n\n\nb &amp c\n", "x.md");
         assert!(issues.iter().any(|i| i["rule"] == "consecutive-blank"));
         assert!(issues.iter().any(|i| i["rule"] == "html-entity"));
+    }
+
+    #[test]
+    fn bare_amp_and_unknown_entity_pass() {
+        // 裸 `&` 是字面量；`&foo;` 未知名字按文本（2026-12-11 判据）。
+        let issues = check_text("A & B\n\n&amp;llquo;\n", "x.md");
+        assert!(!issues.iter().any(|i| i["rule"] == "html-entity"), "{issues:?}");
+    }
+
+    #[test]
+    fn escaped_dollar_parity_counts_odd_backslashes() {
+        // `\$` 不计入定界符；`\\$` 里的 `$` 仍计。
+        assert!(check_text("a \\$ b\n", "x.md").is_empty());
+        assert!(
+            check_text("a \\\\$ b\n", "x.md")
+                .iter()
+                .any(|i| i["rule"] == "math-delim")
+        );
+    }
+
+    #[test]
+    fn math_and_code_entities_are_ignored() {
+        let issues = check_text("公式 $a \\& b$ 与 `&amp` 都不算实体。\n", "x.md");
+        assert!(!issues.iter().any(|i| i["rule"] == "html-entity"), "{issues:?}");
     }
 
     // 073-A3.1：补正例（与 `test_format_closure.py` 的 *_ok 组对齐）。

@@ -19,8 +19,8 @@
 
 * **2026-12-02 全 Rust 裁定（ADR-0107）**：CI 目标态全线 `sep`；已删 `uv-shadow.yml`（与 `checks.yml` 重复跑 `check_all`）与 `render-artifact-audit.yml`（入库后从未运行）。迁移期先补 Rust 门、与 Python 逐字段对账后才删 Python；`checks.yml`／`catalog-drift.yml` 已切 Rust（2026-12-03），`en-roundtrip.yml` 已于 2026-12-03（T056＋T069 衔接）全线切 `sep`（divergence／fidelity／en-patches／assemble／roundtrip-drift），工作流内无 `setup-python`。
 * **2026-12-03 三项裁定（070 登记，暂不执行）**：① `create-pdf.yml` **豁免**“工作流无 `setup-python`”判据（PDF 链保留 Python 3.15＋`pdf-generator/mdconv.py`，ADR-0107 §5）；② `specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` 由 070 T056 迁 Rust，完成后 `en-roundtrip.yml` 方可去 Python（**同日执行：两脚本已删、全工作流切 `sep`**）；③ 069 T028 的 G9 前提按 extract 语义对账放行。证据 `specs/070-full-rust-migration/results/rulings-2026-12-03.md`。
-* 不要新增与上述约定冲突的本地规则；需要新检查时先改 `tools/check_all.py` 的 `GATES`（CI 矩阵自动跟随）并在此登记。
-* CI 红灯定位：打开 `checks.yml` 里红色的矩阵作业（作业名即门禁名），按其 `run` 命令在本地复现（如 `python tools/check_summary.py`）；各工具退出码语义见其 docstring，不按文字推断。门禁清单与本地 `check_all.py` 同源，不存在“CI 多查一项”。
+* 不要新增与上述约定冲突的本地规则；需要新检查时先改 `sep-core/src/checks/all.rs` 的 `gates()`（CI 矩阵自动跟随）并在此登记。
+* CI 红灯定位：打开 `checks.yml` 里红色的矩阵作业（作业名即门禁名），按其 `run` 命令在本地复现（如 `sep check summary`）；各命令退出码语义见 `rules/05/tools.md`，不按文字推断。门禁清单与本地 `sep check --all` 同源，不存在“CI 多查一项”。
 * lint 配置统一在根目录 `.markdownlint-cli2.jsonc`（规则、纳入范围、按文件豁免），这是唯一一份（`.github/.markdownlint.json` 等价副本与 `.github/.autocorrectrc` 已于 2026-11-16 退役，ADR-0061）；autocorrect 配置为根 `.autocorrectrc`；`html/`（原文照录）与 `.zcode/`（本地工具）不参与 lint。
 * 各工作流在文件顶部声明**最小 `permissions:`**（2026-11-15 按 CodeQL `actions/missing-workflow-permissions` 全量补齐）：只读校验类 `contents: read`；以 issue 反馈结果的加 `issues: write`；自动修复后开 PR 的加 `contents: write` + `pull-requests: write`。新增工作流照此就地声明，不依赖仓库默认权限。
 * 修改工作流须同步更新本表（变更管理见 [06-governance.md](../06-governance.md)）。

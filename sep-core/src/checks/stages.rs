@@ -113,10 +113,16 @@ fn carrier_ok(root: &Path, pipe: &Value, name: &str) -> (bool, String) {
             "manual" => (true, "manual".to_string()),
             "aggregate" => {
                 let host = s(c, "of");
-                (
-                    root.join("tools").join(format!("{host}.py")).exists(),
-                    format!("aggregate:{host}"),
-                )
+                // 显式 carrier（Rust 聚合门等）；缺省仍按 tools/<host>.py 解析。
+                let carrier = s(c, "carrier");
+                let rel = if carrier.is_empty() {
+                    format!("tools/{host}.py")
+                } else if carrier.split(['/', '\\']).any(|p| p == "..") {
+                    return (false, format!("aggregate:{host}（carrier 越界）"));
+                } else {
+                    carrier
+                };
+                (root.join(rel).exists(), format!("aggregate:{host}"))
             }
             _ => (false, format!("未知 carrier kind={kind}")),
         }

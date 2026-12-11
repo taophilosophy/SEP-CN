@@ -418,14 +418,22 @@ fn g1(root: &Path) -> Value {
 }
 
 fn g2(root: &Path) -> Value {
-    let env = crate::yuanwen::write_summary(root, false);
-    let matches = env.data.get("matches").and_then(|x| x.as_bool()).unwrap_or(false);
-    let detail = if matches {
-        "en/SUMMARY.md 与 zh/SUMMARY.md 重放一致".to_string()
+    // 与 Python `gen_en_summary --check` 同口径：zh/SUMMARY.md → en/SUMMARY-en.md 纯函数重放。
+    let env = crate::checks::gen_en_summary::run(root, None, None, true, false, false);
+    let ok = env.ok;
+    let detail = if ok {
+        format!(
+            "en/SUMMARY-en.md 最新（条目 {}；跳过 {}）",
+            env.data.get("emitted").and_then(serde_json::Value::as_u64).unwrap_or(0),
+            env.data.get("skipped").and_then(serde_json::Value::as_u64).unwrap_or(0),
+        )
     } else {
-        "en/SUMMARY.md 与重放结果不一致".to_string()
+        env.errors.first().map_or_else(
+            || "en/SUMMARY-en.md 与重放结果不一致".to_string(),
+            |e| e.message.clone(),
+        )
     };
-    json!({"gate": "G2", "ok": matches, "detail": detail})
+    json!({"gate": "G2", "ok": ok, "detail": detail})
 }
 
 fn gate(root: &Path) -> Envelope {
