@@ -375,7 +375,7 @@ Skyrms suggests augmenting the laws of classical probability with an extra requi
 
 A utility function $U$ is bounded above if there is a limit to how good things can be according to $U$, or more formally, if there is some least natural number $sup$ such that for every $A$ in $U$’s domain, $U(A) \le sup$. Likewise, $U$ is bounded below if there is a limit to how bad things can be according to $U$, or more formally, if there is some greatest natural number $inf$ such that for every $A$ in $U$’s domain, $U(A) \ge inf$. Expected utility theory can run into trouble when utility functions are unbounded above, below, or both.
 
-One problematic example is the St. Petersburg game, originally published by Bernoulli. Suppose that a coin is tossed until it lands tails for the first time. If it lands tails on the first toss, you win \$2; if it lands tails on the second toss, you win \$4; if it lands tails on the third toss, you win \$8, and if it lands tails on the $n$th toss, you win \$$2^n$. Assuming each dollar is worth one utile, the expected value of the St Petersburg game is
+One problematic example is the St. Petersburg game, originally published by Bernoulli. Suppose that a coin is tossed until it lands tails for the first time. If it lands tails on the first toss, you win \$2; if it lands tails on the second toss, you win \$4; if it lands tails on the third toss, you win \$8, and if it lands tails on the $n$th toss, you win &#36;$2^n$. Assuming each dollar is worth one utile, the expected value of the St Petersburg game is
 
 $$ (\tfrac{1}{2} \cdot 2) + (\tfrac{1}{4} \cdot 4) + (\tfrac{1}{8} \cdot 8) + \cdots + (\tfrac{1}{2^n} \cdot 2^n) + \cdots $$ or $$ 1 + 1 + 1 + \cdots = \infty $$
 

@@ -649,9 +649,9 @@ Pollock (1983) offers the following puzzle. You have a bottle of Ever-better win
 
 ### 7.2 Infinitely many states: the St. Petersburg paradox
 
-A fair coin is tossed. If it comes up heads, you receive \$2. If it comes up tails, the coin is tossed for a second time. If it then comes up heads, you receive \$4. If it comes up tails, the coin is tossed for a third time. If it then comes up heads, you receive \$8. If it comes up tails, the coin is tossed for a fourth time. And so on. We continue until the coin comes up heads. If this takes n tosses, then you win \$$2^n$.
+A fair coin is tossed. If it comes up heads, you receive \$2. If it comes up tails, the coin is tossed for a second time. If it then comes up heads, you receive \$4. If it comes up tails, the coin is tossed for a third time. If it then comes up heads, you receive \$8. If it comes up tails, the coin is tossed for a fourth time. And so on. We continue until the coin comes up heads. If this takes n tosses, then you win &#36;$2^n$.
 
-How much should you be prepared to pay to play this game? You have a 1/2 chance of winning \$2; and a 1/4 chance of winning \$4; and a 1/8 chance of winning \$8; ….; and a $1/2^n$ chance of winning \$$2^n$; and … . Hence, your expected payoff from playing the St. Petersburg game is infinite:
+How much should you be prepared to pay to play this game? You have a 1/2 chance of winning \$2; and a 1/4 chance of winning \$4; and a 1/8 chance of winning \$8; ….; and a $1/2^n$ chance of winning &#36;$2^n$; and … . Hence, your expected payoff from playing the St. Petersburg game is infinite:
 
 $$\begin{align} (\frac{1}{2}\times 2) &+ (\frac{1}{4} \times 4) + (\frac{1}{8} \times 8) + \cdots + (\frac{1}{2^n} \times 2^n) + \cdots \\ &= 1 + 1 + 1 + \cdots \end{align}$$
 
