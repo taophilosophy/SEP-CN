@@ -629,7 +629,7 @@ pub fn apply_add(root: &Path, slug: &str, title_zh: &str, file_name: Option<&str
                 .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
         }
     }
-    let conv = crate::yuanwen::entry_slug(root, slug, true, false);
+    let conv = crate::yuanwen::entry_slug(root, slug, true, true);
     crate::Envelope::new("catalog.summary-add", crate::EXIT_OK).with_data(json!({
         "added": slug,
         "file": rel,

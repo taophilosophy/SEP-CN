@@ -524,6 +524,14 @@
 10. **证据**：`results/a0-0-report.md`、`a0-0-python-rust-diff.tsv`、`a0-0-inventory.tsv`、`a0-0-postport.tsv`、`a0-0-consumers.tsv`、`a0-0-fc-parity.json`。
 11. **授权**：用户 2026-12-11 批准本会话使用多个子代理（范围 073）；按 ADR-0034 例外登记。
 
+## 2026-12-12 — A2.2b／A2.3b 首增量（多子代理只读探查＋主代理落码）
+
+1. **探查**：三个只读子代理分别交付 A2.2b／A2.3b／A2.5b 现状地图（file:line 级），主代理复核后落码；子代理未写库、未提交。
+2. **落码**：新增 `sep-core/src/checks/en_lint.rs`（MD004／MD022／MD049／HTML 纯度／本地链接缺失），`sep check en-lint <路径>... [--strict]`；`entry_slug` 主件＋补充件挂 `en_lint` 内存复检；`apply-add` 转换 `normalize` 由 false 改 true；删除归一器把有序列表每项强改 `1.` 的缺陷。
+3. **验证**：`cargo test --locked --lib` 477 passed；clippy／fmt 0；`action --normalize` 与盘面 178,346 字节逐字节全等；`convert check-all --normalize` 主件全等 917→1195、补充 448→472；`action` en-lint issues 0；缺失链接基线 30 处／19 目标（`results/a2-5b-known-missing.tsv`）。
+4. **发现**：`rebuild_catalog` 实测不写 `en/`（任务书口径待改）；`compare`／`detect-updates`／`reopen` 均不写 `en/`（1.3 须自定义受影响件）；HTML 纯度 196 处会被 CommonMark 吞、20 处为字面文本；ADR-0122 的 262／132 已过期为 30／19；`rules/pipeline.json` 的 markdownlint 仍登记 `warn`，与 12-08 升硬门不一致。
+5. **未做**：MD060 表格对齐、跨页锚点解析（移植壳仓 `anchor_key`）、1.3 三命令接线、196 处纯度修复（需批准写 en）、golden／e2e。证据 `results/a2-2b-3b-report.md`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

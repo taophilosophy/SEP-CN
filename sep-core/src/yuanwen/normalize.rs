@@ -13,7 +13,6 @@ static FENCE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*(```+|~~~+)
 static FENCE_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)(```+|~~~+)(.*)$").unwrap());
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^#{1,6}\s").unwrap());
 static ORDERED_TEXT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*[*+-]\s+)(\d+)\.(\s+)").unwrap());
-static ORDERED_ITEM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)(\d+)([.)])(\s+)").unwrap());
 static LINK_LABEL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(!?\[)([^\[\]]*)(\]\([^)]*\))").unwrap());
 static NESTED_LINK_LABEL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(!?\[)([ \t]*)(\[[^\]\n]+\])([ \t]*)(\]\([^)]*\))").unwrap());
@@ -104,33 +103,9 @@ fn normalize_list_markers(lines: &mut [String], fences: &[bool]) {
     }
 }
 
-fn normalize_ordered_lists(lines: &mut [String], fences: &[bool]) {
-    for (i, line) in lines.iter_mut().enumerate() {
-        if fences[i] {
-            continue;
-        }
-        let bytes = line.as_bytes();
-        let mut pos = 0usize;
-        loop {
-            while pos < bytes.len() && (bytes[pos] == b' ' || bytes[pos] == b'\t') {
-                pos += 1;
-            }
-            if pos < bytes.len() && bytes[pos] == b'>' {
-                pos += 1;
-                continue;
-            }
-            break;
-        }
-        let rest = &line[pos..];
-        if let Some(c) = ORDERED_ITEM_RE.captures(rest) {
-            let indent = c.get(1).map_or("", |m| m.as_str()).to_string();
-            let punct = c.get(3).map_or(".", |m| m.as_str()).to_string();
-            let ws = c.get(4).map_or(" ", |m| m.as_str()).to_string();
-            let suffix = rest[c.get(0).unwrap().end()..].to_string();
-            line.replace_range(pos.., &format!("{indent}1{punct}{ws}{suffix}"));
-        }
-    }
-}
+// 有序列表编号不在此改写：转换器（list.rs）已按列表顺序输出 1./2./3.，满足
+// MD029 “one_or_ordered”；旧实现把每项强改为 1.，与 Python 及 en/ 镜像的顺序
+// 编号不一致（073-A2.3b 判例，2026-12-12）。
 
 fn normalize_link_labels(lines: &mut [String], fences: &[bool]) {
     for (i, line) in lines.iter_mut().enumerate() {
@@ -976,7 +951,6 @@ pub fn normalize_markdown(input: &str) -> String {
     let fences = fence_flags(&lines);
     strip_trailing_spaces(&mut lines, &fences);
     normalize_list_markers(&mut lines, &fences);
-    normalize_ordered_lists(&mut lines, &fences);
     normalize_link_labels(&mut lines, &fences);
     fix_malformed_anchors(&mut lines, &fences);
     fix_spaced_autolinks(&mut lines, &fences);

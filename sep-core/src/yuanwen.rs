@@ -732,7 +732,8 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
                     ]);
                 }
             }
-            supplements.push(json!({"base": base, "markdown": sp}));
+            let supp_lint = crate::checks::en_lint::lint_md(&sp, &format!("en/{letter}/{slug}.{base}.md"), root, false);
+            supplements.push(json!({"base": base, "markdown": sp, "en_lint": supp_lint}));
             supp_files.push(format!("{slug}.{base}.md"));
         }
     }
@@ -847,9 +848,11 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
         }
         written = true;
     }
+    let lint_main = crate::checks::en_lint::lint_md(&md, &format!("en/{letter}/{slug}.md"), root, false);
     crate::Envelope::new("convert.entry", crate::EXIT_OK).with_data(json!({
         "slug": slug,
         "markdown": md,
+        "en_lint": lint_main,
         "cite_markers": cite_markers,
         "cite_defs": keys.len(),
         "notes": note_defs.len(),

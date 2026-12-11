@@ -755,6 +755,14 @@ pub enum CheckCommand {
         #[arg(num_args = 1..)]
         paths: Vec<String>,
     },
+    /// en 侧 lint 门（073-A2.2b／A2.3b；ADR-0121／0122）
+    EnLint {
+        #[arg(num_args = 1..)]
+        paths: Vec<String>,
+        /// 缺失本地链接也判红（默认只报告）
+        #[arg(long)]
+        strict: bool,
+    },
     Catalog,
     /// Q 台账与 TBX 双登记（073-F3）
     CitationOverlap,
@@ -1392,6 +1400,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     }
                     CheckCommand::StandardMonitor => checks::standard_monitor::run(root),
                     CheckCommand::FormatClosure { paths } => checks::format_closure::run(root, &paths),
+                    CheckCommand::EnLint { paths, strict } => checks::en_lint::run(root, &paths, strict),
                     CheckCommand::Catalog => checks::catalog::run(root),
                     CheckCommand::Pairs { all, gate, paths } => checks::pairs::run(root, all, gate, &paths),
                     CheckCommand::CitationOverlap => checks::citation_overlap::run(root),
