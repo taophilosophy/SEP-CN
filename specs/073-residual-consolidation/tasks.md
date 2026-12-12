@@ -34,7 +34,7 @@
 - [ ] A2.3 T032 entries.json 更新（parity 已完成：全库 1873＋545 全等、--write 免抖动字节相同；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-3-report.md`）
 - [ ] A2.4 T033 辅助链 parity 汇总（parity 已完成：9 ported＋2 retire、三门绿；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-4-report.md`）
 - [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
-- [ ] A2.2b 1.1 lint 门：`apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响 `en/` 件后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121/0122）——**进行中（2026-12-12 首增量）**：共享 `en_lint` 模块与 `sep check en-lint` 落地、`entry_slug` 内存复检；修 `apply-add` 归一开关与有序列表编号缺陷（归一全库主件全等 917→1195）；`rebuild_catalog` 实测不写 en（口径待改）；**补遗首增量（2026-12-12）**：MD060、跨页／notes 锚点解析、已知缺失基线已落（`results/a2-lint-supplement-report.md`）；余硬红开关／三命令 e2e／golden／196 处纯度修复（`results/a2-2b-3b-report.md`）
+- [x] A2.2b 1.1 lint 门：**写 `en/` 命令面＝`apply-add`**（经 `entry_slug` 产主件＋补充件）；重建后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121/0122）——**完成（2026-12-13）**：首增量（2026-12-12）共享 `en_lint` 模块与 `sep check en-lint` 落地、`entry_slug` 内存复检；修 `apply-add` 归一开关与有序列表编号缺陷（归一全库主件全等 917→1195）；补遗（2026-12-12）MD060、跨页／notes 锚点解析、已知缺失基线（`results/a2-lint-supplement-report.md`）；**收口（2026-12-13）**：`apply-add` 挂 `en_gate`（现盘主件＋补充件复检），默认只报告、`--en-lint-gate` 红退 1；e2e 12/12（`bin/a2_2b_e2e.py`）；**口径修正**：`rebuild_catalog` 只写 baseline 两账、summary 其余子命令不写 `en/`（Python 原版文件头即注“不写回 en/_catalog/”），均不属门面；余 113 处 HTML 纯度待 ADR（与 A2.3b 同留项）、`rules/pipeline.json` markdownlint 登记待 ADR
 - [x] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接（ADR-0121/0122）——**主体完成（2026-12-13）**：`sep check en-lint`（MD004／MD022／MD049／MD060／HTML 纯度／本地链接／锚点）；判据与真实 markdownlint 对拍一致（MD060 94/94）；en 全库 markdownlint **0 issue**；MD060 255→0、MD049 53→0、锚点缺失 5→0、缺失链接 30 全在基线；新增 `sep convert normalize` 与 6 例 golden（en_lint_clean／md004／md022／md049／md060／links）；**HTML 纯度 113 处留项**：须先立 ADR 定表示层口径（回转义破坏 I2/I3）；证据 `results/a2-lint-supplement-report.md`
 - [x] A2.5b 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint＋本地链接检查，缺失目标入报告（ADR-0121/0122）——**完成（2026-12-12）**：三命令接共享 `en_lint`（compare 取变更 slug、detect-updates 取队列、reopen 仅 `--upstream-sync`）；默认只报告，`--en-lint-gate` 硬红（compare 3／detect-updates 1／reopen 3）；已知缺失基线只对新增判红；e2e 9/9；证据 `results/a2-5b-report.md`、`bin/a2_5b_e2e.py`
 
@@ -172,7 +172,7 @@
 | A0.0 存量 Python 复核 | 1 | 1 | 0 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
-| A | 39 | 27 | 12 |
+| A | 39 | 28 | 11 |
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -182,8 +182,10 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 114 | 53 | 61 |
+| 合计 | 114 | 54 | 60 |
 
 > 2026-12-13 rev 10：A2.3b 主体完成（A 组 27／39、合计 53／61）；en 全库 lint 0 issue、锚点 0 缺失、缺失链接 30 全在基线；HTML 纯度 113 处留项待 ADR。A2.2b 仍进行中。A2.2／A2.3／A2.4 仍因“对件删除未执行”保持重开（删除受 A3.1 测试消费者约束）。
+
+> 2026-12-13 rev 11：A2.2b 完成（A 组 28／39、合计 54／61）——1.1 门面口径修正为“写 `en/` 命令面＝`apply-add`”（`rebuild_catalog`／summary 其余子命令经核验不写 en，Python 原版同）；`apply-add` 挂 `en_gate`＋`--en-lint-gate` 红退 1；e2e 12/12。`sep check --all` 26/27，唯一红 `unittest`＝`test_terms_parity` 既有缺口（Rust `dangling` 未实现 15 条＋审定配对告警多 11 条，未重录快照），仍列“四件真实缺口”。证据 `results/a2-2b-close-report.md`、`bin/a2_2b_e2e.py`。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

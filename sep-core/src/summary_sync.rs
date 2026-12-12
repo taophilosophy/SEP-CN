@@ -537,7 +537,13 @@ pub fn apply_remove(root: &Path, slug: &str, yes: bool) -> crate::Envelope {
 }
 
 /// `apply-add`：SUMMARY 插入 + 建桩 + baseline.zh_doc + 转换。
-pub fn apply_add(root: &Path, slug: &str, title_zh: &str, file_name: Option<&str>) -> crate::Envelope {
+pub fn apply_add(
+    root: &Path,
+    slug: &str,
+    title_zh: &str,
+    file_name: Option<&str>,
+    en_lint_gate: bool,
+) -> crate::Envelope {
     let Some(rec) = entry_from_baseline(root, slug) else {
         return crate::Envelope::new("catalog.summary-add", crate::EXIT_DATA_ERROR).with_errors(vec![
             crate::Diagnostic::error("E_SUMMARY", format!("词条 {slug} 不在基线，先 fetch_entry")),
@@ -630,7 +636,7 @@ pub fn apply_add(root: &Path, slug: &str, title_zh: &str, file_name: Option<&str
         }
     }
     let conv = crate::yuanwen::entry_slug(root, slug, true, true);
-    crate::Envelope::new("catalog.summary-add", crate::EXIT_OK).with_data(json!({
+    let mut data = json!({
         "added": slug,
         "file": rel,
         "summary_line": inserted_at + 1,
@@ -638,7 +644,16 @@ pub fn apply_add(root: &Path, slug: &str, title_zh: &str, file_name: Option<&str
         "link_text": link_text,
         "convert_ok": conv.ok,
         "todo": format!("git add zh/{rel} zh/SUMMARY.md baseline/entries.json 后提交"),
-    }))
+    });
+    // 1.1 门（073-A2.2b）：转换后对现盘 en 件（主件＋补充件）只读复检。
+    // 默认只报告；`--en-lint-gate` 时红→EXIT_VIOLATION（本命令 1 未被占用）。
+    let gate = crate::checks::en_lint::lint_slugs(root, &[slug.to_string()], en_lint_gate);
+    let mut code = crate::EXIT_OK;
+    if en_lint_gate && gate.get("status").and_then(|v| v.as_str()) == Some("fail") {
+        code = crate::EXIT_VIOLATION;
+    }
+    data["en_gate"] = gate;
+    crate::Envelope::new("catalog.summary-add", code).with_data(data)
 }
 
 /// `apply-rename`：git mv + 全库链接改写 + baseline 更新（默认 dry-run）。

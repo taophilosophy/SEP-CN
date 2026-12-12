@@ -123,7 +123,7 @@
 | ---- | ---- | ---- | ---- |
 | A2.1 | T039 | 共享库四 partial：`axis_lib`／`common`／`naming_lib`／`register_lib`；调用方全切 Rust；仅测试消费的 API 列清单 | 无 Python import；两库 partial 关闭或转“仅测试 API 待删”；`cargo test` 绿 |
 | A2.2 | T031 | `fetch`／`fetch_all` partial 收口；apply-add 实跑验收；drift `--assembly`；A0.0 复核通过后对件即删；notes 按 en 折叠：只登记 `files[].kind = "notes"`，不建独立任务／`SUMMARY`／`mu-lu-s` 行 | 最新快照四方重建与钉存全等；G1–G5；A0.0 该件结论＋本件验收全等即 `git rm`（rev 3）；无独立 notes 条目 |
-| A2.2b | 2026-12-10 新增 | 1.1 lint 门：`apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响 `en/` 件后，跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121／0122） | 受影响件 0 issue；本地链接无缺失或逐条入报告；门可红可绿；不改 `en/` 正文 |
+| A2.2b | 2026-12-10 新增；2026-12-13 口径修正 | 1.1 lint 门：**写 `en/` 的命令面＝`apply-add`**（经 `entry_slug` 产主件＋补充件）；重建后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121／0122）。`rebuild_catalog` 只写 `baseline/catalog-skeleton.json`／`catalog-residual.json`，summary 其余子命令不写 `en/`，均不属门面（Python 原版文件头即注明“不写回 en/_catalog/”） | 受影响件 0 issue；本地链接无缺失或逐条入报告；默认只报告、`--en-lint-gate` 红退 1；不改 `en/` 正文 |
 | A2.3 | T032 | 转换链残项：`baseline/entries.json` 更新；A0.0 复核通过后对件即删；notes 并入主词条 `## Notes（原文脚注）`（中文 `## 脚注`），不产独立 notes 文件 | 全库 1,873＋545 全等（第四次全库已有基线）；entries 更新可复算；无 Python 调用；A0.0 该件结论＋验收全等即删（rev 3）；`en/`／`zh/` 无独立 notes 文件 |
 | A2.3b | 2026-12-10 新增 | 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接；golden 覆盖 MD004／MD022／MD049／MD060 与相对／绝对／归档链接；锚点判据与壳仓 `anchor_key` 同口径（剥标签／实体、只留 ASCII 字母数字小写、顺序游标）；`notes.html#note-N` 按 §6.1 折叠后目标落在主词条 notes 节 | 216 处／52 件裸尖括号（`results/en-md-purity-violations.tsv`）清零或逐条登记；13 处跨页标题锚点与 60 处 notes 锚点判据不误报；golden 全绿 |
 | A2.4 | T033 | 辅助链残项：确认 divergence／patch pool／roundtrip 全迁；A0.0 复核通过后对件即删 | 逐项 parity 报告；A0.0 该件结论＋验收全等即 `git rm`（rev 3） |

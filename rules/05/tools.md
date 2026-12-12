@@ -81,7 +81,7 @@
 | `progress.py` | 生成 `PROGRESS.md` 进度汇总（自动生成，不手改）；含二维账与“账实不符”行（引用 `check_taskfile_invariant`） |
 | `check_taskfile_invariant.py` | 任务账本↔译文一致性（specs/051，2026-11-19 起**严格档入 CI**）：I1 `cleared` ⟹ 译文仅 H1；I2 有正文 ⟹ journal 至少一个 `pass`；另列 `zh-doc-missing`／`maintenance-doc-missing` |
 | `mandatory_backfill.py` | 强制集回补（specs/052/ADR-0075）：按现行判据重算 ex-04/rv-01/rv-02，记 pass/fail；状态不迁移，fail 即停。**暂缓迁 Rust（2026-12-04）**：依赖 `check_terms --docs` 定点模式，该模式仍为 Python（T091） |
-| `summary_sync.py` | SUMMARY/mu-lu-s 目录同步与 intake（`apply-add` 为新词条接入唯一入口，职责权属见 specs/001 cli.md；report/apply-add/remove） |
+| `summary_sync.py` | SUMMARY/mu-lu-s 目录同步与 intake（`apply-add` 为新词条接入唯一入口，职责权属见 specs/001 cli.md；report/apply-add/remove）。**2026-12-11 A0.0 已删除**；现为 `sep catalog`（`summary-add --en-lint-gate` 即 1.1 lint 门：默认只报告，红退 1，073-A2.2b） |
 | `sync_guard.py` | 双机同步护栏：`pull`（fetch＋rebase＋判弃自检实拦，ADR-0028）与 `status`（未推送自查；收工核对 `git log origin/main..main` 为空，ADR-0059）。**已迁 `sep sync pull|status`（T068）**；本行保留至 T041 删除 Python |
 | `rebuild_dir.py` | 上游同构重建（ADR-0007 立项）：现役面＝`check` 镜像覆盖核验（rules/06 结构改动 done 判据）；`toletters` 为 ADR-0009 一次性迁移；rebuild/stubs/yuanwen 遗留废弃（specs/040 F-26） |
 | `repair_loop.py` | 断链递归修复（2026-10-27 一次性工具，留档） |

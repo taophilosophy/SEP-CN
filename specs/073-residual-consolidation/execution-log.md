@@ -543,6 +543,15 @@
 7. **验证**：`cargo test --lib` 495 passed；clippy／fmt 0；`sep golden --all` 33/37（4 红为既有登记缺口 design／punct／register audit、check_terms）；`sep check --all` 26/27（唯一红同前）；en 全库 markdownlint 0 issue。
 8. **证据**：`results/a2-lint-supplement-report.md`、`a2-lint-supplement-scan.json`。
 
+## 2026-12-13 — A2.2b 收口（1.1 lint 门）
+
+1. **口径修正（事实核验后）**：任务书原列 `apply-add`／`rebuild_catalog`／`summary_sync` 三路径；实查写 `en/` 的只有 `apply-add`（经 `entry_slug`）。`rebuild_catalog` 只写 `baseline/catalog-skeleton.json`／`catalog-residual.json`，Python 原版文件头亦注“不写回 en/_catalog/”——**非移植缺口，是任务书文字错误**。任务书与 `tasks.md` 同步改为“写 `en/` 命令面＝`apply-add`”。
+2. **门实现**：`apply_add` 转换后调 `en_lint::lint_slugs` 对现盘主件＋补充件复检（与 1.3 门同函数同判据），`data.en_gate` 带报告；默认只报告，`summary-add --en-lint-gate` 红退 `EXIT_VIOLATION`（1；本命令 0／2／3 已占用，1 空闲且与 `check en-lint` 同值）。
+3. **e2e 12/12**（`bin/a2_2b_e2e.py`）：绿例 pass；红例（html 含 `../nonexistent/` → en 件生成缺失本地链接）无 gate 退 0 且 `missing` 逐条入报告、有 gate 退 1。夹具要点：`baseline/en-patches/INDEX.json`（`{"patches": []}`）是转换器硬前置。
+4. **验证**：`cargo test --lib` 495 passed；clippy／fmt 0；`sep check --all` 26/27。
+5. **唯一红项归因（既有缺口，非本轮）**：`unittest` 红＝`test_rust_parity.test_terms_parity`。实测三方对照——Rust `dangling=0`／warnings 143，Python `dangling=15`／warnings 132，快照同 Python 旧值：① Rust 未实现 `dangling` 判据（Python 15 条）；② “审定引用无配对”告警 Rust 多 11 条（判据面分歧）。按 oracle 不可写原则**不重录快照掩盖**，维持登记于“四件真实缺口”清单。
+6. **证据**：`results/a2-2b-close-report.md`、`bin/a2_2b_e2e.py`；`rules/05/tools.md` 的 `summary_sync.py` 行同步为“已删、现为 `sep catalog`”。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

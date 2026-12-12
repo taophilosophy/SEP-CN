@@ -524,6 +524,9 @@ pub enum CatalogCommand {
         title_zh: String,
         #[arg(long)]
         file: Option<String>,
+        /// 1.1 门：转换后对受影响 en 件只读复检，红则退 1（073-A2.2b）
+        #[arg(long = "en-lint-gate")]
+        en_lint_gate: bool,
     },
     /// 删除词条：SUMMARY 行＋stub＋baseline（默认 dry-run）
     SummaryRemove {
@@ -1368,9 +1371,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 }
             }
             CatalogCommand::SummaryReport => summary_sync::report(root),
-            CatalogCommand::SummaryAdd { slug, title_zh, file } => {
-                summary_sync::apply_add(root, &slug, &title_zh, file.as_deref())
-            }
+            CatalogCommand::SummaryAdd {
+                slug,
+                title_zh,
+                file,
+                en_lint_gate,
+            } => summary_sync::apply_add(root, &slug, &title_zh, file.as_deref(), en_lint_gate),
             CatalogCommand::SummaryRemove { slug, yes } => summary_sync::apply_remove(root, &slug, yes),
             CatalogCommand::SummaryRename { slug, new_slug, yes } => {
                 summary_sync::apply_rename(root, &slug, &new_slug, yes)
