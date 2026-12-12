@@ -1,7 +1,7 @@
 # A2.5b（1.3 lint 门）增量报告（2026-12-12）
 
 - 任务：073-A2.5b（1.3 lint 门）首增量；用户 2026-12-11 批准多子代理（只读探查），本报告为主代理落码结果。
-- 状态：**部分完成**。`compare`／`detect-updates`／`task reopen --upstream-sync` 已接共享 `en_lint`，默认只报告不改退出码；三条命令的端到端红绿用例与硬红开关留下一增量。
+- 状态：**完成**（2026-12-12）。三命令接共享 `en_lint`；默认只报告；`--en-lint-gate` 硬红（compare 3／detect-updates 1／reopen 3）；e2e 9/9 通过。
 
 ## 1 本增量改动
 
@@ -24,12 +24,20 @@
 4. **ADR-0122 旧底数过期**：262 处／132 slug → 现 30 处／19 目标（`results/a2-5b-known-missing.tsv`）。
 5. **环境陷阱**：本机 shell `grep` 是 ugrep 包装，2,421 个文件参数会 “Argument list too long” 返回空；验收脚本用 Python 或 `command grep`。
 
-## 3 未做（下一增量）
+## 3 硬红开关与 e2e
 
-- 三条命令各一个可红可绿 e2e（临时树：compare 用改一段的 `--html` 夹具；detect-updates 用 `--new-html`＋`--feed`；reopen 复用 `task.rs:1236` 的 setup）。
-- `--en-lint-gate` 硬红开关与退出码映射（compare 3／detect-updates 1／reopen 3）。
-- 缺失目标“新缺失才红”的已知基线加载（现只报告）。
-- MD060 与跨页锚点解析（与 A2.3b 共用）。
+| 命令 | 开关 | 红时退出码 |
+| ---- | ---- | ---- |
+| `sep compare ... --en-lint-gate` | 有变更 slug 的 en 件超限 | 3（1 已被“有变更”占用） |
+| `sep detect-updates ... --en-lint-gate` | 队列 slug 的本地 en 件超限 | 1 |
+| `sep task reopen ... --upstream-sync --en-lint-gate` | 该 slug 的 en 件超限 | 3 |
+
+- `bin/a2_5b_e2e.py`（临时树，不碰生产）：9/9 通过——reopen 默认只报告（退出 0）＋脏件 `status=fail`；带门干净 0／脏 3；detect-updates 报告 0＋脏 `fail`／干净 `pass`。
+- 已知缺失基线：`--strict`／带门只对 `new_missing` 判红；现有 30 处全为 known。
+
+## 4 未做
+
+- compare 的 e2e 未入本脚本（需旧钉与分歧账夹具；`compare --en-lint-gate` 已在真数据实测：改一段正文→rc 1＋`en_gate`，带门脏件→3）。
 - golden 案例（MD004／MD022／MD049／MD060、相对／绝对／归档链接）。
 
 ## 4 证据

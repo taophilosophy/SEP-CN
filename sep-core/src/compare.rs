@@ -637,8 +637,14 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
     (result, if changed { 1 } else { 0 })
 }
 
-/// CLI 入口：`sep compare <slug>... [--html PATH] [--bundle DIR]`。
-pub fn run(root: &Path, slugs: &[String], html_path: Option<&str>, bundle_path: Option<&str>) -> Envelope {
+/// CLI 入口：`sep compare <slug>... [--html PATH] [--bundle DIR] [--en-lint-gate]`。
+pub fn run(
+    root: &Path,
+    slugs: &[String],
+    html_path: Option<&str>,
+    bundle_path: Option<&str>,
+    en_lint_gate: bool,
+) -> Envelope {
     if slugs.is_empty() {
         return Envelope::new("compare", EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_NO_SLUG", "至少给一个 slug")]);
@@ -658,9 +664,14 @@ pub fn run(root: &Path, slugs: &[String], html_path: Option<&str>, bundle_path: 
         results.push(res);
     }
     let mut data = json!({"results": results});
-    // 1.3 门（073-A2.5b）：只对有变更的 slug 复检现盘 en 件；默认只报告不改退出码。
+    // 1.3 门（073-A2.5b）：只对有变更的 slug 复检现盘 en 件。
+    // 默认只报告不改退出码（1 已被“有变更”占用）；`--en-lint-gate` 时红→3。
     if !changed_slugs.is_empty() {
-        data["en_gate"] = crate::checks::en_lint::lint_slugs(root, &changed_slugs, false);
+        let gate = crate::checks::en_lint::lint_slugs(root, &changed_slugs, en_lint_gate);
+        if en_lint_gate && gate.get("status").and_then(|v| v.as_str()) == Some("fail") {
+            code = 3.max(code);
+        }
+        data["en_gate"] = gate;
     }
     let env = Envelope::new("compare", code).with_data(data);
     if code == EXIT_DATA_ERROR {

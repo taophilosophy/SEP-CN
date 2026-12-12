@@ -4,7 +4,7 @@
 //! 合并为待办队列（NEW → retranslate，REVISED → update）。只报告，不改内容文件。
 
 use crate::http::{BASE, get};
-use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
@@ -418,6 +418,7 @@ pub fn run(
     md: Option<&str>,
     verify_web: bool,
     no_write: bool,
+    en_lint_gate: bool,
     quiet: bool,
 ) -> Envelope {
     let mut sources = serde_json::Map::new();
@@ -573,19 +574,21 @@ pub fn run(
         };
         let _ = std::fs::write(dst, render_queue_md(&doc) + "\n");
     }
-    // 1.3 门（073-A2.5b）：队列中本地有 en 件的复检；默认只报告不改退出码。
+    // 1.3 门（073-A2.5b）：队列中本地有 en 件的复检；默认只报告，
+    // `--en-lint-gate` 时超限退出码 1（队列自身不改变退出码）。
+    let mut gate_failed = false;
     if !queue_slugs.is_empty()
         && let Some(obj) = doc.as_object_mut()
     {
-        obj.insert(
-            "en_gate".to_string(),
-            crate::checks::en_lint::lint_slugs(root, &queue_slugs, false),
-        );
+        let gate = crate::checks::en_lint::lint_slugs(root, &queue_slugs, en_lint_gate);
+        gate_failed = en_lint_gate && gate.get("status").and_then(|v| v.as_str()) == Some("fail");
+        obj.insert("en_gate".to_string(), gate);
     }
     if quiet {
         doc = Value::Null;
     }
-    Envelope::new("detect-updates", EXIT_OK).with_data(doc)
+    let code = if gate_failed { EXIT_VIOLATION } else { EXIT_OK };
+    Envelope::new("detect-updates", code).with_data(doc)
 }
 
 #[cfg(test)]

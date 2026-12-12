@@ -256,6 +256,9 @@ pub enum Command {
         /// 指定新包目录（含 index.html 与次级页；主件未变时按 bundle sha 判定）
         #[arg(long)]
         bundle: Option<String>,
+        /// en lint 超限即红（compare 用 3；默认只报告）
+        #[arg(long = "en-lint-gate")]
+        en_lint_gate: bool,
     },
     /// 阶段派生视图（1.3 阶段迁移）
     Stage {
@@ -326,6 +329,9 @@ pub enum Command {
         verify_web: bool,
         #[arg(long = "no-write")]
         no_write: bool,
+        /// en lint 超限即红（退出码 1；默认只报告）
+        #[arg(long = "en-lint-gate")]
+        en_lint_gate: bool,
         #[arg(long)]
         quiet: bool,
     },
@@ -609,6 +615,9 @@ pub enum TaskCommand {
         actor: String,
         #[arg(long = "upstream-sync")]
         upstream_sync: bool,
+        /// en lint 超限即红（退出码 3；默认只报告；仅 `--upstream-sync` 生效）
+        #[arg(long = "en-lint-gate")]
+        en_lint_gate: bool,
     },
     /// 建账（1.3.1；kind 仅 retranslate）
     Create {
@@ -1145,13 +1154,14 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         Command::Task { command } => {
             let ctx = task::Ctx::new(root);
             // 1.3 门（073-A2.5b）：reopen 仅上游同步分支复检 en 件。
-            let reopen_en_slug = match &command {
+            let (reopen_en_slug, reopen_gate) = match &command {
                 TaskCommand::Reopen {
                     slug,
                     upstream_sync: true,
+                    en_lint_gate,
                     ..
-                } => Some(slug.clone()),
-                _ => None,
+                } => (Some(slug.clone()), *en_lint_gate),
+                _ => (None, false),
             };
             let mut out = match command {
                 TaskCommand::Show { slug } => task::show(&ctx, &slug),
@@ -1218,6 +1228,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     reason,
                     actor,
                     upstream_sync,
+                    ..
                 } => task::reopen(&ctx, &slug, &reason, &actor, upstream_sync),
                 TaskCommand::Advance {
                     slug,
@@ -1256,15 +1267,18 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     return backfill::run(root, all, &slugs, limit, apply, recheck, jobs);
                 }
             };
+            // 1.3 门：默认只报告；`--en-lint-gate` 且红 → 退出码 3（Precondition 档）。
+            let mut gate_failed = false;
             if let (Some(slug), Ok(v)) = (reopen_en_slug, out.as_mut())
                 && let Some(obj) = v.as_object_mut()
             {
-                obj.insert(
-                    "en_gate".to_string(),
-                    crate::checks::en_lint::lint_slugs(root, &[slug], false),
-                );
+                let gate = crate::checks::en_lint::lint_slugs(root, &[slug], reopen_gate);
+                gate_failed = reopen_gate && gate.get("status").and_then(|x| x.as_str()) == Some("fail");
+                obj.insert("en_gate".to_string(), gate);
             }
             match out {
+                Ok(_) if gate_failed => Envelope::new("task", 3)
+                    .with_errors(vec![Diagnostic::error("E_EN_LINT", "en lint 未通过（--en-lint-gate）")]),
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
                 Err(e) => {
                     Envelope::new("task", e.exit_code()).with_errors(vec![Diagnostic::error("E_TASK", e.message)])
@@ -1292,7 +1306,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             channels,
             report,
         } => drift_scan::run(root, limit, only.as_deref(), channels, report),
-        Command::Compare { slugs, html, bundle } => compare::run(root, &slugs, html.as_deref(), bundle.as_deref()),
+        Command::Compare {
+            slugs,
+            html,
+            bundle,
+            en_lint_gate,
+        } => compare::run(root, &slugs, html.as_deref(), bundle.as_deref(), en_lint_gate),
         Command::DetectUpdates {
             new_html,
             feed,
@@ -1304,6 +1323,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             md,
             verify_web,
             no_write,
+            en_lint_gate,
             quiet,
         } => detect_updates::run(
             root,
@@ -1317,6 +1337,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             md.as_deref(),
             verify_web,
             no_write,
+            en_lint_gate,
             quiet,
         ),
         Command::Journal { command } => match command {
