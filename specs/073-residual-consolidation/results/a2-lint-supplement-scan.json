@@ -1,0 +1,256 @@
+{
+ "files": 2424,
+ "issues_total": 421,
+ "by_rule": {
+  "MD049": 53,
+  "html-purity": 113,
+  "MD060": 255
+ },
+ "files_with_issues": 145,
+ "top_files": [
+  {
+   "path": "en/p/pm-notation.md",
+   "issues": 36,
+   "rules": {
+    "MD049": 1,
+    "MD060": 35
+   }
+  },
+  {
+   "path": "en/p/presentism.md",
+   "issues": 18,
+   "rules": {
+    "html-purity": 17,
+    "MD049": 1
+   }
+  },
+  {
+   "path": "en/l/logic-manyvalued.md",
+   "issues": 17,
+   "rules": {
+    "MD060": 17
+   }
+  },
+  {
+   "path": "en/k/kant-spacetime.md",
+   "issues": 16,
+   "rules": {
+    "html-purity": 16
+   }
+  },
+  {
+   "path": "en/p/possibilism-actualism.md",
+   "issues": 14,
+   "rules": {
+    "MD060": 14
+   }
+  },
+  {
+   "path": "en/f/future-contingents.md",
+   "issues": 9,
+   "rules": {
+    "MD060": 9
+   }
+  },
+  {
+   "path": "en/s/simplicius.commentaries.md",
+   "issues": 9,
+   "rules": {
+    "html-purity": 9
+   }
+  },
+  {
+   "path": "en/f/formal-belief.md",
+   "issues": 8,
+   "rules": {
+    "MD060": 8
+   }
+  },
+  {
+   "path": "en/i/ibn-sina-logic.appendix-b.md",
+   "issues": 8,
+   "rules": {
+    "MD060": 8
+   }
+  },
+  {
+   "path": "en/i/ibn-sina-logic.md",
+   "issues": 8,
+   "rules": {
+    "MD060": 8
+   }
+  },
+  {
+   "path": "en/r/reasoning-automated.md",
+   "issues": 8,
+   "rules": {
+    "MD060": 8
+   }
+  },
+  {
+   "path": "en/p/phil-multimodallogic.md",
+   "issues": 7,
+   "rules": {
+    "MD060": 7
+   }
+  },
+  {
+   "path": "en/t/truth-revision.md",
+   "issues": 7,
+   "rules": {
+    "MD060": 7
+   }
+  },
+  {
+   "path": "en/l/logic-relevance.md",
+   "issues": 6,
+   "rules": {
+    "MD060": 6
+   }
+  },
+  {
+   "path": "en/n/normativity-metaethics.md",
+   "issues": 6,
+   "rules": {
+    "html-purity": 6
+   }
+  },
+  {
+   "path": "en/d/disjunction.md",
+   "issues": 5,
+   "rules": {
+    "MD060": 5
+   }
+  },
+  {
+   "path": "en/l/logic-ai.md",
+   "issues": 5,
+   "rules": {
+    "MD060": 5
+   }
+  },
+  {
+   "path": "en/l/logic-deontic.md",
+   "issues": 5,
+   "rules": {
+    "MD060": 5
+   }
+  },
+  {
+   "path": "en/p/peirce-logic.md",
+   "issues": 5,
+   "rules": {
+    "MD060": 5
+   }
+  },
+  {
+   "path": "en/p/propositional-function.md",
+   "issues": 5,
+   "rules": {
+    "MD049": 5
+   }
+  },
+  {
+   "path": "en/t/truthlikeness.md",
+   "issues": 5,
+   "rules": {
+    "MD060": 5
+   }
+  },
+  {
+   "path": "en/d/dialectical-school.md",
+   "issues": 4,
+   "rules": {
+    "html-purity": 4
+   }
+  },
+  {
+   "path": "en/f/francis-marchia.primum.md",
+   "issues": 4,
+   "rules": {
+    "html-purity": 4
+   }
+  },
+  {
+   "path": "en/g/goedel-incompleteness.sup1.md",
+   "issues": 4,
+   "rules": {
+    "MD060": 4
+   }
+  },
+  {
+   "path": "en/h/hempel.md",
+   "issues": 4,
+   "rules": {
+    "MD049": 4
+   }
+  },
+  {
+   "path": "en/l/logic-combinatory.md",
+   "issues": 4,
+   "rules": {
+    "MD060": 4
+   }
+  },
+  {
+   "path": "en/l/logic-dynamic.md",
+   "issues": 4,
+   "rules": {
+    "MD060": 4
+   }
+  },
+  {
+   "path": "en/l/logic-epistemic.md",
+   "issues": 4,
+   "rules": {
+    "MD060": 4
+   }
+  },
+  {
+   "path": "en/l/logic-propositional.md",
+   "issues": 4,
+   "rules": {
+    "MD060": 4
+   }
+  },
+  {
+   "path": "en/m/moral-dilemmas.md",
+   "issues": 4,
+   "rules": {
+    "MD060": 4
+   }
+  }
+ ],
+ "missing_total": 30,
+ "known_missing": 30,
+ "new_missing": 0,
+ "missing_targets": [
+  "a/actualism",
+  "b/bradley-moral-political",
+  "c/causation-process",
+  "c/concepts-god",
+  "c/croce-aesthetics",
+  "e/epigenesis",
+  "e/ethics-computer",
+  "e/evolutionary-genetics",
+  "f/feminism-approaches",
+  "f/feminist-history-of-philosophy",
+  "h/heredity",
+  "p/pineal-gland",
+  "p/plato-utopia",
+  "p/privacy-medicine",
+  "p/pufendorf-moral",
+  "s/scientific-explanation",
+  "t/theory-bioethics",
+  "t/time-experience",
+  "w/wisdom"
+ ],
+ "anchors_missing": [
+  "evil#note-alternate",
+  "logic-normative#note-origref13",
+  "natural-deduction#note-note24figa",
+  "natural-deduction#note-note25figa",
+  "possibilism-actualism#note-ProofOfCBFBox"
+ ],
+ "date": "2026-12-12"
+}

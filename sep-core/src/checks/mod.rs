@@ -13,6 +13,7 @@ pub mod doc_shape;
 pub mod doc_size;
 pub mod en_integrity;
 pub mod en_lint;
+pub mod en_lint_anchor;
 pub mod en_source;
 pub mod false_positives;
 pub mod fidelity;
