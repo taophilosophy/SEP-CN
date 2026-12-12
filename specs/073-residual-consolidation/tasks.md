@@ -35,7 +35,7 @@
 - [ ] A2.4 T033 辅助链 parity 汇总（parity 已完成：9 ported＋2 retire、三门绿；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-4-report.md`）
 - [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
 - [ ] A2.2b 1.1 lint 门：`apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响 `en/` 件后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121/0122）——**进行中（2026-12-12 首增量）**：共享 `en_lint` 模块与 `sep check en-lint` 落地、`entry_slug` 内存复检；修 `apply-add` 归一开关与有序列表编号缺陷（归一全库主件全等 917→1195）；`rebuild_catalog` 实测不写 en（口径待改）；**补遗首增量（2026-12-12）**：MD060、跨页／notes 锚点解析、已知缺失基线已落（`results/a2-lint-supplement-report.md`）；余硬红开关／三命令 e2e／golden／196 处纯度修复（`results/a2-2b-3b-report.md`）
-- [ ] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接；golden 覆盖 MD004／MD022／MD049／MD060 与相对／绝对／归档链接（ADR-0121/0122）；**前置盘点（2026-12-08）**：`bin/md_purity_audit.py` 检出表格外裸尖括号 216 处／52 件，清单 `results/en-md-purity-violations.tsv`；**锚点判据补充（A0b 实测）**：en 侧跨页标题锚点 13 处全部依赖上游短 id（与标题文字 slug 无一相同），判据须与壳仓 builder `anchor_key` 同口径（剥标签/实体、只留 ASCII 字母数字小写、顺序游标），否则全数误报；另有 60 处 `notes.html#note-N`（34 件）指向注释页，同属“锚点目标须存在”的检查对象（按 §6.1 折叠后目标落在主词条 notes 节内，不得要求独立 notes 页）——**进行中（2026-12-12 首增量）**：MD004／MD022／MD049／HTML 纯度（CommonMark 标签口径，196 会被吞／20 字面不判）／本地链接缺失（30 处／19 目标基线）已落；**补遗首增量（2026-12-12）**：MD060（compact＋aligned_delimiter）、跨页／notes 锚点解析（`en_lint_anchor.rs`）、已知缺失基线已落；余 196 处纯度修复／golden（`results/a2-lint-supplement-report.md`）
+- [x] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接（ADR-0121/0122）——**主体完成（2026-12-13）**：`sep check en-lint`（MD004／MD022／MD049／MD060／HTML 纯度／本地链接／锚点）；判据与真实 markdownlint 对拍一致（MD060 94/94）；en 全库 markdownlint **0 issue**；MD060 255→0、MD049 53→0、锚点缺失 5→0、缺失链接 30 全在基线；新增 `sep convert normalize` 与 6 例 golden（en_lint_clean／md004／md022／md049／md060／links）；**HTML 纯度 113 处留项**：须先立 ADR 定表示层口径（回转义破坏 I2/I3）；证据 `results/a2-lint-supplement-report.md`
 - [x] A2.5b 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint＋本地链接检查，缺失目标入报告（ADR-0121/0122）——**完成（2026-12-12）**：三命令接共享 `en_lint`（compare 取变更 slug、detect-updates 取队列、reopen 仅 `--upstream-sync`）；默认只报告，`--en-lint-gate` 硬红（compare 3／detect-updates 1／reopen 3）；已知缺失基线只对新增判红；e2e 9/9；证据 `results/a2-5b-report.md`、`bin/a2_5b_e2e.py`
 
 > **notes 归属（2026-12-09 用户裁定：按 en 做，详见 `spec.md` §6.1）**：1.1 只登记 `files[].kind = "notes"` 资产，不建独立任务／`SUMMARY`／`mu-lu-s` 行；1.2 并入主词条 `## Notes（原文脚注）`（中文 `## 脚注`），不产独立 notes 文件；1.3 notes 变更随主词条重译，不新建 notes 任务；补充材料仍为点号独立页并随主任务 `scope_files` 交割。判据：`en/`／`zh/` 无独立 notes 文件。
@@ -172,7 +172,7 @@
 | A0.0 存量 Python 复核 | 1 | 1 | 0 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
-| A | 39 | 26 | 13 |
+| A | 39 | 27 | 12 |
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -182,8 +182,8 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 114 | 52 | 62 |
+| 合计 | 114 | 53 | 61 |
 
-> 2026-12-12 rev 9：A0.0 完成、A2.5b 完成（A 组 26／39、合计 52／62）；A2.2b／A2.3b 仍进行中（余 196 处纯度修复与 golden）。A2.2／A2.3／A2.4 仍因“对件删除未执行”保持重开（删除受 A3.1 测试消费者约束）。
+> 2026-12-13 rev 10：A2.3b 主体完成（A 组 27／39、合计 53／61）；en 全库 lint 0 issue、锚点 0 缺失、缺失链接 30 全在基线；HTML 纯度 113 处留项待 ADR。A2.2b 仍进行中。A2.2／A2.3／A2.4 仍因“对件删除未执行”保持重开（删除受 A3.1 测试消费者约束）。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

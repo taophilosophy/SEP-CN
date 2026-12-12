@@ -532,6 +532,17 @@
 4. **发现**：`rebuild_catalog` 实测不写 `en/`（任务书口径待改）；`compare`／`detect-updates`／`reopen` 均不写 `en/`（1.3 须自定义受影响件）；HTML 纯度 196 处会被 CommonMark 吞、20 处为字面文本；ADR-0122 的 262／132 已过期为 30／19；`rules/pipeline.json` 的 markdownlint 仍登记 `warn`，与 12-08 升硬门不一致。
 5. **未做**：MD060 表格对齐、跨页锚点解析（移植壳仓 `anchor_key`）、1.3 三命令接线、196 处纯度修复（需批准写 en）、golden／e2e。证据 `results/a2-2b-3b-report.md`。
 
+## 2026-12-12～13 — A2.3b 批量修复与判据对齐（用户批准 421 处批量修）
+
+1. **判据对齐（关键）**：以真实 markdownlint v0.42.2 为权威口径对拍，修正三处偏差——MD060 列宽须计入转义反斜杠、表内内联 HTML 照判（94/94 一致）；MD049 不判 URL／链接目标／表格单元格；`en/SUMMARY*.md` 按配置 ignores 豁免。
+2. **批量修复**：MD060 255→0、MD049 53→0（前者弃用 `markdownlint --fix`〔对 MD060 无 fix 效果〕，改用新增 `sep convert normalize --write` 定点归一 27 件）；31 件经转换器 `--normalize --write` 重新生成，`fidelity` 归零。
+3. **锚点 5→0**：定性为转换器缺陷（非数字引用一律加 `note-` 前缀）；修 `inline.rs` 规则；另登记 2 处上游／历史死锚（`logic-classical#2`／`#Sema`）入豁免。
+4. **HTML 纯度 113 留项**：上游以 `&lt;…&gt;` 实体写的字面尖括号，解码后成标签形态；实测回转义触发 `reassemble` parity 失败（违反 ADR-0062 I2/I3），须先立 ADR 定表示层口径。
+5. **golden**：新增 6 例（en_lint_clean／md004／md022／md049／md060／links）全绿；`check_pairs` 因重生成致公式计数 1042→1041 已按当前 Python 重录。
+6. **事故与纠正**：`bun x markdownlint --fix` 曾按配置 globs 误扫全仓致 937 件改动，已全部回滚；仅保留本轮 38 件 en 重生成＋6 golden＋fixtures。
+7. **验证**：`cargo test --lib` 495 passed；clippy／fmt 0；`sep golden --all` 33/37（4 红为既有登记缺口 design／punct／register audit、check_terms）；`sep check --all` 26/27（唯一红同前）；en 全库 markdownlint 0 issue。
+8. **证据**：`results/a2-lint-supplement-report.md`、`a2-lint-supplement-scan.json`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
