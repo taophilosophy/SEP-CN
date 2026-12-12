@@ -1,0 +1,22 @@
+{
+ "name": "en_lint_links",
+ "command": [
+  "sep",
+  "check",
+  "en-lint",
+  "tools/golden/fixtures/en-lint/links.md"
+ ],
+ "sep_command": [
+  "check",
+  "en-lint",
+  "tools/golden/fixtures/en-lint/links.md"
+ ],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "timeout": 120,
+ "fixture": "tools/golden/fixtures/en-lint/links.md",
+ "recorded_at": "2026-12-12",
+ "artifacts": [],
+ "float_tolerance": 0
+}

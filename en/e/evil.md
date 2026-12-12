@@ -225,8 +225,10 @@ Finally, Rowe points out that:
 
 > … in considering the inference from P to Q it is very important to distinguish two criticisms:
 >
+>
 > 1. One is entitled to infer Q from P only if she has a good reason to think that if some good had J it would be a good that she knows of.
 > 2. One is entitled to infer Q from P only if she has no reason to think that if some good had J it would likely not be a good that she knows of.
+>
 >
 > Plantinga’s criticism is of type (A). For the reason given, it is not a cogent criticism. But a criticism of type (B) is entirely proper to advance against any inductive inference of the sort we are considering. (1991, 73–4)
 

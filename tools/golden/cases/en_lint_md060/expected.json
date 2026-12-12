@@ -1,0 +1,21 @@
+{
+ "exit_code": 1,
+ "stdout_json": {
+  "files": 1,
+  "issues": [
+   {
+    "path": "tools/golden/fixtures/en-lint/md060.md",
+    "line": 4,
+    "rule": "MD060",
+    "detail": "分隔行管道未与表头对齐"
+   }
+  ],
+  "missing": [],
+  "known_missing": [],
+  "new_missing": [],
+  "anchors_unverified": 0,
+  "anchors_missing": [],
+  "strict": false,
+  "pass": false
+ }
+}

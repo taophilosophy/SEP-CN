@@ -206,7 +206,7 @@ After the rather complicated presentation of existential statements, focusing on
 Another method Peirce adopts is to utilize the sign $\mathbin{-\kern-.5em<}$ for inclusion and the sign $\bar{ \ \ }$ for complement. That is,
 
 | All $a$ is $b$. | $a \mathbin{-\kern-.5em<} b$ |
-| --------------- | ---------------- |
+| --------------- | ---------------------------- |
 | No $a$ is $b$. | $a \mathbin{-\kern-.5em<} \bar{b}$ |
 | Some $a$ is $b$. | $\overline{[a \mathbin{-\kern-.5em<} \bar{b}]}$ |
 | Some $a$ is not $b$. | $\overline{[a \mathbin{-\kern-.5em<} b]}$ |

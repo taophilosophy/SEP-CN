@@ -242,7 +242,7 @@ Frederic Fitch (1963)[^fitch-1963] reports that in 1945 he first learned of this
 Assume there is a true sentence of the form ‘$p$ but $p$ is not known’. Although this sentence is consistent, modest principles of epistemic logic imply that sentences of this form are unknowable.
 
 | 1. | $K(p \mathbin{\&}{\sim}Kp)$ | (Assumption) |
-| -- | ------------------- | ------------ |
+| -- | --------------------------- | ------------ |
 | 2. | $Kp \mathbin{\&} K{\sim}Kp$ | 1, Knowledge distributes over conjunction |
 | 3. | ${\sim}Kp$ | 2, Knowledge implies truth (from the second conjunct) |
 | 4. | $Kp \mathbin{\&}{\sim}Kp$ | 2, 3 by conjunction elimination of the first conjunct and then conjunction introduction |

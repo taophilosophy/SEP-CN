@@ -154,7 +154,7 @@ $$ \mathbf{p}(B \text{ if } A) = \mathbf{p}_A (B) = \frac{\mathbf{p}(A \mathbin{
 Call a set of mutually exclusive and jointly exhaustive propositions a partition. The lines of a truth table constitute a partition. One’s degrees of belief in the members of a partition, idealized as precise, should sum to 100%. That is all there is to the claim that degrees of belief should have the structure of probabilities. Consider a partition of the form $\{A \mathbin{\&} B, A \mathbin{\&}{\sim}B, {\sim}A\}$. Suppose someone X thinks it 50% likely that ${\sim}A$ (hence 50% likely that $A), 40$% likely that $A \mathbin{\&} B$, and 10% likely that $A \mathbin{\&}{\sim}B$. Think of this distribution as displayed geometrically, as follows. Draw a long narrow horizontal rectangle. Divide it in half by a vertical line. Write “${\sim}A$” in the right-hand half. Divide the left-hand half with another vertical line, in the ratio 4:1, with the larger part on the left. Write “$A \mathbin{\&} B$” and “$A \mathbin{\&}{\sim}B$” in the larger and smaller cells respectively.
 
 | $A \mathbin{\&} B$ | $A \mathbin{\&}{\sim}B$ | ${\sim}A$ |
-| ---------- | --------------- | --------- |
+| ------------------ | ----------------------- | --------- |
 
 (Note that as $\{A \mathbin{\&} B, A \mathbin{\&}{\sim}B, {\sim}A\}$ and $\{A, {\sim}A\}$ are both partitions, it follows that $\mathbf{p}(A) = \mathbf{p}(A \mathbin{\&} B) + \mathbf{p}(A \mathbin{\&}{\sim}B)$.)
 

@@ -211,7 +211,7 @@ The solution Prior himself favored is based on so-called Peircean models. Prior 
 In order to define the Peircean models according to Prior’s first attempt, it is assumed that there is a valuation function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of a Peircean model, $\textit{Peirce}(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$ and any chronicle $c$ with $t \in c$:
 
 | (a) | $\textit{Peirce}(t,c, p)=1$ | iff | $\textit{TRUE}(p,t)=1$, where $p$ is any propositional constant. |
-| --- | ------------------- | --- | -------------------------------------------------------- |
+| --- | --------------------------- | --- | ---------------------------------------------------------------- |
 | (b) | $\textit{Peirce}(t,c, p\wedge q)=1$ | iff | both $\textit{Peirce}(t,c,p)=1$ and $\textit{Peirce}(t,c,q) =1$ |
 | (c) | $\textit{Peirce}(t,c,{\sim}p)=1$ | iff | not $\textit{Peirce}(t,c,p)=1$ |
 | (d) | $\textit{Peirce}(t,c,Fp) =1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $t \lt t'$ such that $\textit{Peirce}(t',c',p) = 1$ |
@@ -223,7 +223,7 @@ Strictly speaking, (a)–(f) do not define the function $Peirce$. These conditio
 In the Peircean system another future operator corresponding to the notion of “possible future” may also be defined, i.e.,
 
 | (g) | $\textit{Peirce}(t,c,fp) = 1$ | iff | $\textit{Peirce}(t',c',p) = 1$ for some $c'$ with $t \in c'$ and some $t' \in c'$ with $t \lt t'$ |
-| --- | --------------------- | --- | ----------------------------------------------------------------------------------------- |
+| --- | ----------------------------- | --- | ------------------------------------------------------------------------------------------------- |
 
 In addition, $G$ may be defined as ${\sim}f{\sim}$ and $g$ as ${\sim}F{\sim}$. In this way the Peircean system comprises four different future-oriented operators $(f, g, F, G)$.
 
@@ -234,7 +234,7 @@ $\textit{Peirce}(t,c,q) = 1$ can be read ‘$q$ is true at $t$ in the chronicle 
 To obtain a metric version of the Peircean system, a duration function has to be added. Let $\textit{dur}(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’, where $t_1$ and $t_2$ belong to the same chronicle, and where $x$ is a positive number[^note-3]. Using this function (d) and (e) above are replaced by:
 
 | $(\text{d}')$ | $\textit{Peirce}(t,c,F(x)p) = 1$ | iff | for all $c'$ with $t \in c'$ there is some $t' \in c'$ with $\textit{dur}(t,t',x)$ such that $\textit{Peirce}(t',c',p) = 1$ |
-| ------------- | ------------------------ | --- | ----------------------------------------------------------------------------------------------------------- |
+| ------------- | -------------------------------- | --- | --------------------------------------------------------------------------------------------------------------------------- |
 | $(\text{e}')$ | $\textit{Peirce}(t,c,P(x)p) = 1$ | iff | $\textit{Peirce}(t',c,p) = 1$ for some $t' \in c$ with $\textit{dur}(t',t,x)$ |
 
 Given the truth clauses (a)–(e), the modality introduced in (f) is rather trivial. For instance it follows that
@@ -292,7 +292,7 @@ In *Past, Present and Future* Prior presented his so-called Ockhamist system, wh
 As with the Peircean semantics, it is assumed that there is a truth-function, *TRUE*, which gives a truth-value (0 or 1) for any propositional constant at any moment in TIME. On this basis, the valuation function of an Ockhamist model, $\textit{Ock}(t,c,p)$ can be defined recursively for any wff $p$, any moment of time $t$, and any chronicle $c$ with $t \in c$:
 
 | (a) | $\textit{Ock}(t,c,p)=1$ | iff | $\textit{TRUE}(p,t)=1$, where $p$ is any propositional constant. |
-| --- | --------------- | --- | -------------------------------------------------------- |
+| --- | ----------------------- | --- | ---------------------------------------------------------------- |
 | (b) | $\textit{Ock}(t,c,p\wedge q)=1$ | iff | both $\textit{Ock}(t,c,p)=1$ and $\textit{Ock}(t,c,q)=1$ |
 | (c) | $\textit{Ock}(t,c,{\sim}p)=1$ | iff | not $\textit{Ock}(t,c,p)=1$ |
 | (d) | $\textit{Ock}(t,c,Fp)=1$ | iff | $\textit{Ock}(t',c,p)=1$ for some $t' \in c$ with $t \lt t'$ |
@@ -310,7 +310,7 @@ Prior himself did not accept the view represented in the Ockhamist system, but a
 To obtain a metric version of the Ockhamist system, a duration function has to be added. Let $\textit{dur}(t_1,t_2,x)$ stand for the statement ‘$t_1$ is $x$ time units before $t_2$’. Using this formalism, (d) and (e) are replaced by:
 
 | $(\text{d}')$ | $\textit{Ock}(t,c,F(x)p) = 1$ | iff | $\textit{Ock}(t',c,p) = 1$ for some $t' \in c$ with $\textit{dur}(t,t',x)$ |
-| ------------- | --------------------- | --- | ---------------------------------------------------------- |
+| ------------- | ----------------------------- | --- | -------------------------------------------------------------------------- |
 | $(\text{e}')$ | $\textit{Ock}(t,c,P(x)p) = 1$ | iff | $\textit{Ock}(t',c,p) = 1$ for some $t' \in c$ with $\textit{dur}(t',t,x)$ |
 
 It can be verified that neither $P(x)q \supset \Box P(x)q$ nor $Pq \supset \Box Pq$ are Ockham-valid for all $q$. Let for instance $q$ stand for $F(y)p$. It is easy to verify that $P(x)F(y)p \supset \Box P(x)F(y)p$ will not in general hold in an Ockhamistic branching time model. This may be illustrated using the following diagram, in which it is easily seen that $\textit{Ock}(t, c_1, P(x)F(y)p) = 1$, whereas $\textit{Ock}(t, c_1, \Box P(x)F(y)p) = 0$ since $\textit{Ock}(t, c_2, P(x)F(y)p) = 0$.
@@ -420,7 +420,7 @@ This seems to be much more natural in relation to the notion of a true futurist 
 In general, we can inductively define a chronicle-independent valuation function, using *TRUE*, which as mentioned in section 4.2 gives a truth-value (0 or 1) for any propositional constant at any moment in TIME, and using the TRL-function. On this basis, the valuation function, $T(t,p)$ can be defined recursively for any wff $p$, and any moment of time $t$:
 
 | (a) | $T(t, p) = 1$ | iff | $\textit{TRUE}(p,t) = 1$, where $p$ is any propositional constant. |
-| --- | ------------- | --- | ---------------------------------------------------------- |
+| --- | ------------- | --- | ------------------------------------------------------------------ |
 | (b) | $T(t, p\wedge q) = 1$ | iff | both $T(t,p) = 1$ and $T(t,q) = 1$ |
 | (c) | $T(t,{\sim}p) = 1$ | iff | not $T(t,p) = 1$ |
 | (d) | $T(t,Pq) = 1$ | iff | there is some $t'$ with $t'\lt t$ and $T(t',q) = 1$ |
@@ -433,7 +433,7 @@ This means that sentences only involving tenses are what Belnap (in honor of Car
 As in sections 4.2 and 5.1, it is possible to extend the language in order to take metrical notions into consideration:
 
 | $T(t,P(x)q) = 1$ | iff | $\exists t'{:} \textit{dur}(t',t,x) \mathbin{\&} T(t',q) = 1$ |
-| ---------------- | --- | --------------------------------------------- |
+| ---------------- | --- | ------------------------------------------------------------- |
 | $T(t,F(x)q) = 1$ | iff | $\exists t'{:} \textit{dur}(t,t',x) \mathbin{\&} t' \in \textit{TRL}(t) \mathbin{\&} T(t',q) = 1$ |
 
 Belnap and Green have argued that the constraints on the TRL-function should give rise to a logic in which the following theorems hold:
@@ -652,7 +652,7 @@ At this point it is worth noting, that Prior when working with the draft for his
 
 [^de-2016]: De Florio, C. and Frigerio, A., 2016, “The Costs of Ockhamism”, *Axiomathes*, 26[4]:489–507.
 
-[^de-2019]: –––, 2019, “The Thin Red Line, Molinism, and the Flow of Time”, *Journal of Logic, Language and Information*, [http://doi.org/10.1007/s10849-019-09304-4](http://doi.org/10.1007/s10849-019-09304-4) (article in press).
+[^de-2019]: –––, 2019, “The Thin Red Line, Molinism, and the Flow of Time”, *Journal of Logic, Language and Information*, [<http://doi.org/10.1007/s10849-019-09304-4](http://doi.org/10.1007/s10849-019-09304-4)> (article in press).
 
 [^de-2020]: –––, 2020, “Perspectival Semantics and the Open Future”, *The Metaphysics of Time, Logic and Philosophy of Time*, David Jakobsen, Per Hasle, and Peter Øhrstrøm (eds.), Aalborg: Aalborg University Press, vol. 4.
 

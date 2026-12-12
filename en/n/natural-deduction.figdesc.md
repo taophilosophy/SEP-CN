@@ -60,6 +60,7 @@ The paragraphs preceding and following the figure in the body give additional in
 Figures 1, 2, and 3 are displaying the same proof in three different ways. Figure 3 displays it in the Fitch style. The number of each step is on the far left. A sublist indicates a subproof and each subproof has a vertical line on the left for the full height of the subproof (the step numbers as to the left of this). The words “fitch bar” indicate a short horizontal bar between the preceding and succeeding lines. The word “rule:” doesn't actually appear but indicates what follows, the rule, is on the far right.
 
 *
+
 * 1 $((p\rightarrow q) \land (\neg r\rightarrow \neg q))$
 * fitch bar
 * 2 $p$
@@ -259,7 +260,7 @@ The second (b) described from the bottom up is
 * branch 1: above and to the left is $a=b$
 * branch 2: above and to the right is $F(a)$
 
-### [Figures in note 24](notes.html#note-note24figa) description
+### [Figures in note 24](notes.html#note24figa) description
 
 Note 24 has five Gentzen style proofs.
 
@@ -306,7 +307,7 @@ Figure (e):
 * above is ⋮
 * above is $[\neg \phi]$
 
-### [Figures in note 25](notes.html#note-note25figa) description
+### [Figures in note 25](notes.html#note25figa) description
 
 Six Fitch style proofs.
 

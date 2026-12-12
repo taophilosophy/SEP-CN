@@ -309,7 +309,7 @@ In realistic scientific cases, we never directly observe the true probability di
 The most important principle connecting the causal structure on $\mathbf{V}$, as represented in a graph $\mathbf{G}$, and the probability distribution P on $\mathbf{V}$ is the *Markov Condition* (MC). Let us first consider the case where $\mathbf{G}$ is a DAG. Then P satisfies the *Markov Condition* (MC) relative to $\mathbf{G}$ if and only it satisfies these three conditions:
 
 | (MC<sub>Screening_off</sub>) | For every variable *X* in $\mathbf{V}$, and every set of variables $\mathbf{Y} \subseteq \mathbf{V} \setminus \textbf{DE}(X)$, $\mathrm{P}(X \mid \textbf{PA}(X) \mathbin{\&} \mathbf{Y}) = \mathrm{P}(X \mid \textbf{PA}(X))$. |
-| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | (MC<sub>Factorization</sub>) | Let $\mathbf{V} = \{X_1, X_2 , \ldots ,X_n\}$. Then $\mathrm{P}(X_1, X_2 , \ldots ,X_n) = \prod_i \mathrm{P}(X_i \mid \textbf{PA}(X_i))$. |
 | (MC<sub>*d*-separation</sub>) | Let $X, Y \in \mathbf{V}, \mathbf{Z} \subseteq \mathbf{V} \setminus \{X, Y\}$. Then $\mathrm{P}(X, Y \mid \mathbf{Z}) = \mathrm{P}(X \mid \mathbf{Z}) \times \mathrm{P}(Y \mid \mathbf{Z})$ if $\mathbf{Z}$ *d*-separates *X* and *Y* in $\mathbf{G}$ (explained below). |
 
@@ -345,7 +345,7 @@ MC is not expected to hold for arbitrary sets of variables $\mathbf{V}$, even wh
 
 If there are latent common causes, we expect MC<sub>Screening off</sub> and MC<sub>Factorization</sub> to fail if we apply them in a naïve way. For example, suppose that the true causal structure on $\mathbf{V} = \{X, Y, Z\}$ is shown by the ADMG in Figure 7.
 
-![a diagram of three letters. X has an arrow to its right pointing to Y which in turn has an arrow to its right to Z; a double headed curved arrow connects X and Z. ](../assets/causation-probabilistic/figure7.svg)
+![a diagram of three letters. X has an arrow to its right pointing to Y which in turn has an arrow to its right to Z; a double headed curved arrow connects X and Z.](../assets/causation-probabilistic/figure7.svg)
 
 *Figure 7*
 

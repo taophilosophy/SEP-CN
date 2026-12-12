@@ -1,0 +1,26 @@
+{
+ "exit_code": 0,
+ "stdout_json": {
+  "files": 1,
+  "issues": [],
+  "missing": [
+   {
+    "source": "tools/golden/fixtures/en-lint/clean.md",
+    "target": "a/x",
+    "link": "](../a/x.md)"
+   }
+  ],
+  "known_missing": [],
+  "new_missing": [
+   {
+    "source": "tools/golden/fixtures/en-lint/clean.md",
+    "target": "a/x",
+    "link": "](../a/x.md)"
+   }
+  ],
+  "anchors_unverified": 0,
+  "anchors_missing": [],
+  "strict": false,
+  "pass": true
+ }
+}

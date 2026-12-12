@@ -292,7 +292,7 @@ In what follows the empty set is denoted by 0, $\{0\}$ by 1, and $\{0, 1\}$ by 2
 We formulate the following choice principles—here $X$ is an arbitrary set, ${\mathrm{Fun}}(X)$ the class of functions with domain $X$ and $\phi(x,y)$ an arbitrary formula of the language of set theory with at most the free variables $x$, $y$:
 
 | **AC**$_X$ | $\forall x\in X\ \exists y \phi(x,y) \rightarrow \exists f \in {\mathrm{Fun}}(X)\ \forall x \in X\ \phi(x,fx)$ |
-| ---------- | ---------------------------------------------------------------------------------------------------- |
+| ---------- | -------------------------------------------------------------------------------------------------------------- |
 | **AC**$^*_X$ | ${\exists f \,{\in}\, {\mathrm{Fun}}(X)} [{\forall x\,{\in}\, X}\ \exists y \phi(x,y) \rightarrow {\forall x \,{\in}\, X}\ \phi(x,fx)]$ |
 | **DAC**$_X$ | $\forall f \,{\in}\, Fun(X)\ {\exists x \,{\in}\, X}\ \phi(x,fx) \rightarrow {\exists x \,{\in}\, X}\ \forall y \phi(x,y)$ |
 | **DAC**$^*_X$ | ${\exists f \,{\in}\, {\mathrm{Fun}}(X)}\ [{\exists x\,{\in}\, X}\ \phi(x,fx) \rightarrow {\exists x \,{\in}\, X}\ \forall y \phi(x,y)]$ |

@@ -17,7 +17,7 @@ To begin with, to each primitive symbol $s$ of the language of the formalized sy
 For example, in the case of the standard language of arithmetic, with symbols $0, ', +, \times , =$, (, ), $\neg , \rightarrow , \forall$ (for simplicity, let us assume that $\neg , \rightarrow$ and $\forall$ are the only primitive logical symbols, and that $\wedge , \vee , \leftrightarrow$ and $\exists$ are defined with the help of them), one might proceed, e.g., as follows:
 
 | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} 0{\text{’}}) = 1$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {=}{\text{’}}) = 5$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} \neg{\text{’}}) = 9$ |
-| ---------------------- | ------------------------ | ------------------------- |
+| ------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------- |
 | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}}\,'\,{\text{’}}) = 2$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} ({\text{’}} ) = 6$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} \forall{\text{’}}) = 10$ |
 | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {+}{\text{’}}) = 3$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} ){\text{’}}) = 7$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} x_i{\text{’}}) = 11 + i$ |
 | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {\times}{\text{’}}) = 4$ | $\boldsymbol{\raise1pt{\scriptsize\#}}({\text{‘}} {\rightarrow}{\text{’}}) = 8$ | |

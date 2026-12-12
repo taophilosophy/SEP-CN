@@ -6,14 +6,14 @@
   "--gate",
   "--all"
  ],
- "commit": "273f25195e4e8f17399e1bd1e9f7568639eec9db",
+ "commit": "d20a447db824c84093ef7d2630d61b5ebc7986e1",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "check_pairs",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-12-11T15:25:44+08:00",
+ "recorded_at": "2026-12-13T00:20:22+08:00",
  "result_schema": {
   "required": [
    "files",

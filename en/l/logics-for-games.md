@@ -212,7 +212,7 @@ Finally, modal logic has many complete proof systems for capturing the valid con
 
 ### 2.5 Modal Neighborhood Logic for Powers
 
-Besides extensive form games, standard modal logic is also suitable for the power perspective on game structure. Sometimes, one ignores the internal mechanisms of a game altogether, merely viewing it as a black box social mechanisms where players control outcomes to a certain extent. In this perspective, a player can *force* the outcome of the game to be in some set *X* if she commands a strategy that ensures the game to end up in an outcome of *X*, no matter what the other players do (van der Hoek & Pauly 2007)[^hoek-2007]. Similarly, a player can force that some proposition *φ* holds if she has the power to enforce that the game ends in a *φ* state. The collection of all sets of outcomes an agent can force are often called her *forcing powers*. In classical game theory, these forcing powers sometimes go by the name of *effectivity functions* (Peleg 1997)[^peleg-1997], which are often also studied for coalitions of players (see Pauly 2001; Goranko, Jamroga, & Turrini 2013; and the entry on [logics for analyzing power in normal form games](../l/logic-power-games.md)).
+Besides extensive form games, standard modal logic is also suitable for the power perspective on game structure. Sometimes, one ignores the internal mechanisms of a game altogether, merely viewing it as a black box social mechanisms where players control outcomes to a certain extent. In this perspective, a player can *force* the outcome of the game to be in some set *X* if she commands a strategy that ensures the game to end up in an outcome of *X*, no matter what the other players do (van der Hoek & Pauly 2007)[^hoek-2007]. Similarly, a player can force that some proposition *φ* holds if she has the power to enforce that the game ends in a *φ* state. The collection of all sets of outcomes an agent can force are often called her *forcing powers*. In classical game theory, these forcing powers sometimes go by the name of *effectivity functions* (Peleg 1997)[^peleg-1997], which are often also studied for coalitions of players (see Pauly 2001; Goranko, Jamroga, & Turrini 2013; and the entry on [logics for analyzing power in normal form games](../l/logic-power-games.md))[^goranko-2013][^pauly-2001].
 
 **Example** Powers in extensive games.
 
@@ -261,7 +261,7 @@ In terms of matching logical languages, this suggest a *multi-modal* approach, w
 Games in strategic form can be viewed naturally as models for a modal language of choice and uncertainty, where each *state* *m* consists of a strategy profiles, i.e., a sequence $(m_1,m_2\ldots)$ listing each player’s choice of action. For convenience, the preference modality has been included:
 
 | $\mathcal{G},m\vDash[\approx_i]\varphi$ | Given the opponents’ actions, *φ* holds whatever *i* does. |
-| ------------------------------ | ---------------------------------------------------------- |
+| --------------------------------------- | ---------------------------------------------------------- |
 | $\mathcal{G},m\vDash[\equiv_i]\varphi$ | Given *i*’s choice, *φ* holds whatever the opponents do. |
 | $\mathcal{G},m\vDash[\preceq_i]\varphi$ | *φ* holds in all states at least as good as the current one. |
 
@@ -269,7 +269,7 @@ This multi-modal language can express a variety of statements about strategic fo
 
 | ${\langle\approx_i\rangle\langle\equiv_i\rangle} \varphi$ | *φ* is a possible outcome of the game |
 | --------------------------------------------------------- | ------------------------------------- |
-| ${[\approx_i][\equiv_i]}\varphi$ | all outcomes of the game satisfy *φ* |
+| ${[\approx_i]\[\equiv_i]}\varphi$ | all outcomes of the game satisfy *φ* |
 | $[\preceq_i]\langle\preceq_i\rangle\varphi$ | some optimal states for player *i* satisfy *φ* |
 
 In the case of two players, one agent’s choices corresponds to the other’s uncertainty and vice versa. This shows in the validity of principles such as
@@ -278,7 +278,7 @@ $$[\equiv_i]\varphi\leftrightarrow[\approx_j]\varphi$$
 
 More generally, the logic of matrix games includes the $\mathsf{S}5$ axioms for both $[\approx_i]$ and $[\equiv_i]$, but also the commutation law
 
-$$[\approx_i] [\equiv_i]\varphi\leftrightarrow[\equiv_i][\approx_i]\varphi$$
+$$[\approx_i] [\equiv_i]\varphi\leftrightarrow[\equiv_i]\[\approx_i]\varphi$$
 
 expressing the grid-like structure of matrix games. This logic bears some resemblance to STIT-type logics of actions (Herzig & Lorini 2010)[^herzig-2010]. Technically, a grid structure in models allows for encoding of undecidable computational problems (Blackburn, de Rijke, & Venema 2001)[^blackburn-2001], rendering it an open problem whether expressive modal logics of game matrices are decidable.
 

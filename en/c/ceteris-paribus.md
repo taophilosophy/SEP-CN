@@ -120,10 +120,12 @@ The fact that test procedures for scientific theories or hypotheses are reliable
 
 > Letting ‘$Tx$’ mean ‘$x$ is a thread’; ‘$Wx$’ mean the complex statement ‘$x$ is loaded with a weight exceeding that which characterizes its tensile strength’; and ‘$Bx$’ mean ‘$x$ breaks’ we write the inference schema:
 >
+>
 > > | (I) | a) | $L(Tx \mathbin{\&} Wx, Bx)$ |
-> > | --- | -- | ------------------- |
+> > | --- | -- | --------------------------- |
 > > | | b) | $Tx \mathbin{\&} Wx$ |
 > > | | c) | $Bx$ |
+>
 >
 > where the function $L(Tx \mathbin{\&} Wx, Bx)$ indicates that there is a lawlike connection between the conjunction ‘$Tx \mathbin{\&} Wx$’ and ‘$Bx$’ but leaves the nature of the connection unspecified. (Canfield & Lehrer 1961, 205)[^canfield-1961]
 
@@ -251,9 +253,11 @@ So, Fodor’s idea is that the additional factors whose existence is required by
 
 > (7) A factor $C$ is a completer relative to a realizer $R$ of $A$ and a consequent predicate $B$ iff:
 >
+>
 > 1. $R$ and $C$ is strictly sufficient for $B$
 > 2. $R$ on its own is not strictly sufficient for $B$
 > 3. $C$ on its own is not strictly sufficient for $B$.
+>
 >
 > (Fodor 1991, 23)[^fodor-1991]
 
@@ -284,6 +288,7 @@ For the cp-law to be acceptable in spite of the counter-instance we need indepen
 Pietroski and Rey (1995, 92) take a cp-law to be non-vacuously true and hence epistemically acceptable iff (in simplified words) the following conditions are met:
 
 > (10) cp$(A\rightarrow B)$ is non-vacuously true iff
+>
 >
 > 1. ‘$A$’ and ‘$B$’ are otherwise nomological and
 > 2. For all $x$, if $Ax$, then (either $Bx$ or there exists an independently confirmable factor that explains why $\neg Bx)$, and

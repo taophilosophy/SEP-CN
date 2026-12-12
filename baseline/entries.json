@@ -11847,9 +11847,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/a/axiom-choice.md",
-        "sha256": "5fcce308076352856e7a68a8cf388a1f566c821b7ab2ef5c3ed536ea7852959c",
+        "sha256": "2f6d7ebd4a5a36e14d72fa6788c24687fe5909a7057429e9868b547128b2b77b",
         "source_sha256": "4a723bef8246464d1506436bcf37b6dc8ceba6803b397435f51baa5b669e9c8f",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:26Z",
         "cite_markers": 42,
         "cite_defs": 90,
         "supplements": [
@@ -18713,9 +18713,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/causal-models.md",
-        "sha256": "bfabfd83e5cfd3338d4fe38fc755116d0645aea9446707011f0ed2fe675d693e",
+        "sha256": "36c8b5815cc70156799d280295fdb081c2ea72571c37d1cd448da3dc12a942e6",
         "source_sha256": "2601ce2f1bdc159541bab5e26012c23c932d2732f182bcfa3966e7f52463a71a",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:28Z",
         "cite_markers": 64,
         "cite_defs": 121,
         "supplements": [
@@ -19599,9 +19599,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/causation-probabilistic.md",
-        "sha256": "e5c7b9047cd9e286ff66056a6844db36bc43e2a36063288f4e5ece7a0abccf5c",
+        "sha256": "66312887f9ae514faa0961c97915a891b144614a0f9e78006565fe77ff43e763",
         "source_sha256": "ee3712727253d4d544160a8638b5c1870efa9de38f4ef3827d61f20e1268531f",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:29Z",
         "cite_markers": 40,
         "cite_defs": 67,
         "supplements": [],
@@ -20559,9 +20559,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/ceteris-paribus.md",
-        "sha256": "a1dd538d318335f9f2ae0c5c049e9ab07876ff900fc4f4a7f0c813f0c0251a63",
+        "sha256": "73ad257b290bc947716935a7de189ce1d6217a6a7dd3b9f874cefe8d29c8e361",
         "source_sha256": "dd757f04f851a8c37c6f1db73c1f6b2120c922ead8726673f7296e23d3c276ec",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:31Z",
         "cite_markers": 364,
         "cite_defs": 213,
         "supplements": [],
@@ -26962,9 +26962,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/conditionals.md",
-        "sha256": "7b9ab18f68db8d3b494c4af35c73dcd08a145c009f78de6883b594d5655a84bf",
+        "sha256": "7d0cdcf62d4f1a9597998161a0191110a8d1d6a16ac05927593ce1b0c84e9c72",
         "source_sha256": "1844803edf9ceaf021960a4b3e4d087d104a14f95b02f22033b2bac2e8aa6b6c",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:31Z",
         "cite_markers": 60,
         "cite_defs": 86,
         "supplements": [],
@@ -43070,9 +43070,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/e/epistemic-paradoxes.md",
-        "sha256": "13342885eb61984093a5ff0d7e653075e110ad6f948729f98e08cb37d7641a39",
+        "sha256": "d7b852a6d92c8e651c2deb77cbea1fb0af51329ef99f5af47da122bf4c347148",
         "source_sha256": "2af6ea8b2d0fcef8fecbadad6efee93d9c17458ceeee2c443b14f63f0c37755f",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:32Z",
         "cite_markers": 47,
         "cite_defs": 72,
         "supplements": [],
@@ -47229,9 +47229,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/e/evil.md",
-        "sha256": "d1ff0c1611bf0ca671372bf33d2fc105345df9e68d3eed93f440b53e96a03bba",
+        "sha256": "292f802b6a217979c87b579bd62b0867c49c5c6e9f38cc0dd5c95746c4fc3d5e",
         "source_sha256": "1e042e12854f077b908814861f7b9a9263ba3959baea3e291ffd270b6694fc65",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:34Z",
         "cite_markers": 25,
         "cite_defs": 77,
         "supplements": [
@@ -53398,10 +53398,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/f/formal-belief.md",
-        "sha256": "75aeac6f91516e56d80ec7960ad6bbc047f6d0d8b297be03184c6b42c687e54f",
+        "sha256": "7572f764ee49ac1ba4836e0714d8bf8552d53504769aa8c9c2ba30e9dbbb3032",
         "source_sha256": "dd80702bfa5f30e6aa4827d6d4a300d8b78ebb7078796dbd7919597ee5d91323",
-        "converted_at": "2026-12-11T01:06:23Z",
-        "cite_markers": 240,
+        "converted_at": "2026-12-12T15:51:37Z",
+        "cite_markers": 244,
         "cite_defs": 271,
         "supplements": [],
         "images": [],
@@ -57687,9 +57687,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/f/future-contingents.md",
-        "sha256": "f18b57a2b7739a31c275f1da1b7537d260499296f7728d9d2f79df966cf12457",
+        "sha256": "325c8bb1e87edb6e658edfeda5da2c8e0b186e6249c08c16fe91554cece14d34",
         "source_sha256": "800cfb4de44e86467f43da37dea633f291c66fa5f97684b2c6de0d446c113c74",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:38Z",
         "cite_markers": 81,
         "cite_defs": 71,
         "supplements": [],
@@ -60966,10 +60966,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/g/goedel-incompleteness.md",
-        "sha256": "cb5e02459ba72b6d4730488c4883c3100cf44ccaf0137d80c64ec3a205d9e287",
+        "sha256": "b28c1099c1fe86e30a99baf780f9eb15f28a8749524395972117187ecd13a2ce",
         "source_sha256": "1700465a3cd0f84ce892a4379ef90bc68be4e6b60143031b50d0171f030989f1",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 101,
+        "converted_at": "2026-12-12T15:51:39Z",
+        "cite_markers": 103,
         "cite_defs": 142,
         "supplements": [
           "goedel-incompleteness.sup1.md",
@@ -69080,9 +69080,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/i/implicature-optimality-games.md",
-        "sha256": "e6a34f10e9d2bcfce4811baa93d94fb28df7880ebb3a19d16672415d49f40d73",
+        "sha256": "6a751afe900f5865f8c6852706bfc8b7a6f1f937dd9b16e0b3d0349d55cd5832",
         "source_sha256": "eaa8353960e4867488a081f742bbe77f698e9ef5637a6736d9d5b6248fbb7a10",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:40Z",
         "cite_markers": 84,
         "cite_defs": 65,
         "supplements": [],
@@ -69489,10 +69489,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/i/incompatibilism-arguments.md",
-        "sha256": "ce2010ac294991486b82b39782f6127d5d3f3bfbade629cf64bd48556ba4dd9f",
+        "sha256": "9ece018624688bccbed485211ed8ec1fa12d9a0b375a2e9174312d4ddd6a55d9",
         "source_sha256": "d0d6493b91857f0bb77b64503872a076f77d03089f43ceae70eac42247b226d8",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 278,
+        "converted_at": "2026-12-12T15:51:42Z",
+        "cite_markers": 283,
         "cite_defs": 263,
         "supplements": [],
         "images": [],
@@ -81049,10 +81049,10 @@
       ],
       "yuanwen": {
         "md": "en/l/legal-probabilism.md",
-        "sha256": "9e721b1bc34220c6491a2dc1481678b0d44fb73b03216bb12e9d85b1b0f03d4e",
+        "sha256": "a6da19a9881048c9a53214c765245875f3de7ebbaae254e1c5d603b7fea4c655",
         "source_sha256": "0d90b290e7e8225e3a0146765ef1be725fd74976ee9fd520599579da51eecc78",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 271,
+        "converted_at": "2026-12-12T15:51:43Z",
+        "cite_markers": 280,
         "cite_defs": 230,
         "supplements": [
           "legal-probabilism.figdesc.md"
@@ -82577,9 +82577,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/lewis-ci.md",
-        "sha256": "95aca2964fe7a45d0f0abd4c23d518f67f86781d7bb6319e631dab41d5d5c5ed",
+        "sha256": "ec7e91e9e06baa4a3d1815abd65330e991bfb7bf2cccc4f09952b0dc123a7887",
         "source_sha256": "4fddc0f0bac207d9b87e0ef9808d34c6bfcb1c9839346c388c1928c4d378550b",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:44Z",
         "cite_markers": 32,
         "cite_defs": 71,
         "supplements": [],
@@ -84653,9 +84653,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-ai.md",
-        "sha256": "0cf055495ca62a765e5fd4280005030c25cbb71299a5defd39ba11fb1903b483",
+        "sha256": "15669262f478052a5e7d5d9ae879f5e7eec94f162926e5c6c72438eb1a7cb178",
         "source_sha256": "47a26682dd9b847b81806efff120f9a64f032311d8e49e88e88933386dd35cc7",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:45Z",
         "cite_markers": 12,
         "cite_defs": 253,
         "supplements": [],
@@ -85044,10 +85044,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-classical.md",
-        "sha256": "480c9b865a0e3d04356c8137b609403bbe3de06db933ac0dfc786ccc67fca52a",
+        "sha256": "180bbfa7aa769369b07e5ecad64e1c0214f4bcfa8806720c15e5146c60f34a2d",
         "source_sha256": "e1f21892694a345d157579c6c53f8c09a31be00d733cac7b11492a4f609671d3",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 0,
+        "converted_at": "2026-12-12T15:51:47Z",
+        "cite_markers": 1,
         "cite_defs": 50,
         "supplements": [],
         "images": [],
@@ -85711,9 +85711,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-deontic.md",
-        "sha256": "c6e87cb09b87c8bac9c4f66632ba7f29fc6dfa231fb32a64482beeacbfc790f5",
+        "sha256": "2c6b5e8b16be04fe6dcca6dd953e36e0ab657459fd7981b7600c4f45cdb5ddcf",
         "source_sha256": "a1a9f94a45bf91abdc4e8dd59d058789f9a127f8e109b04df22134e9a31b3059",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:50Z",
         "cite_markers": 80,
         "cite_defs": 256,
         "supplements": [
@@ -87620,9 +87620,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-intuitionistic.md",
-        "sha256": "cf485b0e1e528d544a38bc75c1b2d3a9b79c226c76dbc5bc4b63f196c6b22a89",
+        "sha256": "a9870b5f0bf889fe1f0957ecb3e3f30932696249a58900ae3cb057136949f7cb",
         "source_sha256": "256a254015a42856f7de10fada1ae7e17828310ac451d7acc6bb11b6300fc2bc",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:51Z",
         "cite_markers": 0,
         "cite_defs": 120,
         "supplements": [],
@@ -88065,10 +88065,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-manyvalued.md",
-        "sha256": "1440a5005608817fa87888f4ea72d099ecc968d6e0f9083ce6059b78f305f603",
+        "sha256": "6e75e4012df7f641d7903f37d5ccb80c2e9a6d569b177d2fb5f88810d6d6e742",
         "source_sha256": "5a549597b7c78fe2d5d3252f0bc4bcf0e1e48afeff6314e1f05a9dd505773169",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 229,
+        "converted_at": "2026-12-12T15:51:53Z",
+        "cite_markers": 232,
         "cite_defs": 234,
         "supplements": [],
         "images": [
@@ -88539,9 +88539,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-nonmonotonic.md",
-        "sha256": "2110a832b04a11b7210dad4085f76f5e09a2f45cc73b43efab2f825cf12052a8",
+        "sha256": "c071f02c771114a4cb2bf96bcae4db61d9d256fab93b9fc8fa7459f8d788edd4",
         "source_sha256": "1838f1e16c13ed5cd46d7b716f124f1cce076a5aac3934b89d59331445fe4a85",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:51:54Z",
         "cite_markers": 125,
         "cite_defs": 125,
         "supplements": [
@@ -88624,10 +88624,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-normative.md",
-        "sha256": "870685bf4ba8ebb96cdedbd2dbcdbd4f208c8d996492961fa9d2a0f2d50359a1",
+        "sha256": "1ae5f719ee83d67ee62d770b0118fb7da1eee363a7b86b9b7c53dfaa6befdb03",
         "source_sha256": "a771e9a31a67b8551c1277691e410f97b240c7d709295ce6dc32cf1bc8d71611",
-        "converted_at": "2026-12-07T08:56:08Z",
-        "cite_markers": 103,
+        "converted_at": "2026-12-12T15:51:55Z",
+        "cite_markers": 105,
         "cite_defs": 99,
         "supplements": [
           "logic-normative.bridge-principles.md"
@@ -89150,16 +89150,16 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-propositional.md",
-        "sha256": "fa4a3a042a83c5eeb964a4d82962dd2d8306bc323aa72e967bd458f6ca111cf8",
+        "sha256": "4adc5913ddffb939b16cba03835e6de2b02cf57e3a2e0ba85067a9f2ff8331d7",
         "source_sha256": "6d10b64cb000c43bbacb3b0c097a552c60762e2eca2413503c15db60105ca0b6",
+        "converted_at": "2026-12-12T15:51:56Z",
         "cite_markers": 21,
         "cite_defs": 55,
         "supplements": [],
         "images": [
           "en/assets/logic-propositional/large-figure.svg"
         ],
-        "notes": 0,
-        "converted_at": "2026-12-10T23:54:48Z"
+        "notes": 0
       }
     },
     {
@@ -90665,10 +90665,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logics-for-games.md",
-        "sha256": "18ac9ac1aec56cdb8ab293f546874c6c7e591af7e90f078d32ae96d86e8c4cf9",
+        "sha256": "a8efe08e34ce45a3571ad4ffedbb834f0cf9c2c27848873e92aaffdc50f5f44f",
         "source_sha256": "92c8c54bcaed7206059d0d6bd947f2696673977e3e376284126e52ff9ae5686f",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 324,
+        "converted_at": "2026-12-12T15:51:59Z",
+        "cite_markers": 326,
         "cite_defs": 279,
         "supplements": [
           "logics-for-games.figdesc.md"
@@ -100604,9 +100604,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/m/moral-dilemmas.md",
-        "sha256": "4e44f22729dce7f02276bc48af6aa8d39013c6a09ca7029e4e51707045b0ed4e",
+        "sha256": "37b5aaa9b0004632c919dd1397f5cdcdb8b379e45445154be928f5357af20768",
         "source_sha256": "4918292fab615865d2e35ae505a498e5d8a1a2fd38be83617b8abfc6b8e56703",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:52:00Z",
         "cite_markers": 67,
         "cite_defs": 138,
         "supplements": [],
@@ -102936,9 +102936,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/n/natural-deduction.md",
-        "sha256": "5f66886431b6ea34ce49b821765512d45afedf7d3b91b2075c3a23bc25186400",
+        "sha256": "34f064141cf58f0534a06f1de022e4fa3a0725609a78585a5638d3e2cbf78f42",
         "source_sha256": "8f6e3b0103cf59bcfe73a1fe3fdaa9e212bd1fc517bbb49a54548c129bc4503c",
-        "converted_at": "2026-12-07T09:04:18Z",
+        "converted_at": "2026-12-12T15:52:01Z",
         "cite_markers": 89,
         "cite_defs": 75,
         "supplements": [
@@ -110459,9 +110459,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/peirce-logic.md",
-        "sha256": "bb58c3beca246b6401a4087413821a23cc676fb25aafe3f2d0b702550e0feca0",
+        "sha256": "2a463becfdffb9ccecf52cfee4c6dce77af95d66f59950cd6ab624ac4de9625a",
         "source_sha256": "d24f99c0d0c3204a9c6f2114e2168bc968c123f44ed8561d310e7d03621b8867",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:52:03Z",
         "cite_markers": 56,
         "cite_defs": 90,
         "supplements": [],
@@ -112340,10 +112340,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/phil-multimodallogic.md",
-        "sha256": "8b4875efb5ac38202b1f6fb4a8f61ee9c5be8e1901b5ea6615152280cf6b28ba",
+        "sha256": "a669456de3223ee01b5f2775df4174828de5150e0e14bd8a49ba275f56789edc",
         "source_sha256": "c63c0df968f8fe5ec29806d1b6d614b80977e25081059fd2db9eaa9570735859",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 164,
+        "converted_at": "2026-12-12T15:52:05Z",
+        "cite_markers": 166,
         "cite_defs": 164,
         "supplements": [
           "phil-multimodallogic.appendix.md",
@@ -115943,9 +115943,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/pm-notation.md",
-        "sha256": "a57c75fa4ad0a12de59777d6f848fc9004ce63614e4caba74e613e2fadd57e23",
+        "sha256": "1e5aa0f8b90e2c051ca36be39773e774349e516defe8a5b165fc502b73c63919",
         "source_sha256": "2d0fd00933cb5493aa773b43062e6e4d95c6180e8815ef1434f126ef40b7cc6d",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:52:06Z",
         "cite_markers": 9,
         "cite_defs": 21,
         "supplements": [
@@ -116880,9 +116880,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/possibilism-actualism.md",
-        "sha256": "226778142bdbf94322d7d4aef69a0ac94d82c34cddc684b6e6655c0ad336c05d",
+        "sha256": "87e583a871ebbfceeecc4cb4963df33bf70823c1621e7742e95e98c8809d68bb",
         "source_sha256": "d9ae18c62d79dfca7a467444bf9884e7d790c799474c6e4da71a276bd2b2ddad",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:52:09Z",
         "cite_markers": 136,
         "cite_defs": 187,
         "supplements": [
@@ -126684,9 +126684,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/reasoning-automated.md",
-        "sha256": "866b7322706969d3bcfece834dbe7bc4eb1ea3823f4d7e92755c98fd0f1ed3c5",
+        "sha256": "7d1297b40f87906b02cf176e0a28823cc36f8c86023878ba7b4f27fc721b23a1",
         "source_sha256": "aa14997e67884ad3e570198f40662f52253ea506acbb4dc883ff185385803d6a",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-12T15:52:12Z",
         "cite_markers": 208,
         "cite_defs": 214,
         "supplements": [],
@@ -145552,10 +145552,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/t/tense-aspect.md",
-        "sha256": "c3f4d3db73c7adc3fab6230d14f58410724c47dde4daa8f7a66e46ba8da0ded3",
+        "sha256": "76a6d4b06b2d9207e351e5a694f7dad4e7e211cff9244394be4bc91f5a589413",
         "source_sha256": "c89e46a8c295a84136909f67319c807a8d7bcdb4e2ca98c97a3523b9bd154149",
-        "converted_at": "2026-12-10T16:33:12Z",
-        "cite_markers": 107,
+        "converted_at": "2026-12-12T15:52:13Z",
+        "cite_markers": 108,
         "cite_defs": 97,
         "supplements": [],
         "images": [
@@ -155636,5 +155636,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T01:06:23Z"
+  "updated_at": "2026-12-12T15:52:13Z"
 }

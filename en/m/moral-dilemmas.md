@@ -50,7 +50,7 @@ $$\tag{PD} \Box(A \rightarrow B) \rightarrow(OA \rightarrow OB). $$
 
 Intuitively, PD just says that if doing $A$ brings about $B$, and if $A$ is obligatory (morally required), then $B$ is obligatory (morally required). The *first argument* that generates inconsistency can now be stated. Premises (1), (2), and (3) represent the claim that moral dilemmas exist.
 
-<table> <tr> <td>1.</td> <td>$OA$</td> <td></td></tr> <tr> <td>2.</td> <td>$OB$</td> <td></td></tr> <tr> <td>3.</td> <td>$\neg C (A \mathbin{\&} B)$</td> <td>[where &lsquo;$\neg C$&rsquo; means &lsquo;cannot&rsquo;]</td></tr> <tr> <td>4.</td> <td>$\Box(A \rightarrow B) \rightarrow(OA \rightarrow OB)$</td> <td>[where &lsquo;$\Box$&rsquo; means physical necessity]</td></tr> <tr> <td>5.</td> <td>$\Box \neg(B \mathbin{\&} A)$</td> <td>(from 3)</td></tr> <tr> <td>6.</td> <td>$\Box(B \rightarrow \neg A)$</td> <td>(from 5)</td></tr> <tr> <td>7.</td> <td>$\Box(B \rightarrow \neg A) \rightarrow(OB \rightarrow O\neg A)$</td> <td>(an instantiation of 4)</td></tr> <tr> <td>8.</td> <td>$OB \rightarrow O\neg A$</td> <td>(from 6 and 7)</td></tr> <tr> <td>9.</td> <td>$O\neg A$</td> <td>(from 2 and 8)</td></tr> <tr> <td>10.</td> <td>$OA \text{ and } O\neg A$</td> <td>(from 1 and 9)</td></tr> </table>
+<table> <tr> <td>1.</td> <td>$OA$</td> <td></td></tr> <tr> <td>2.</td> <td>$OB$</td> <td></td></tr> <tr> <td>3.</td> <td>$\neg C (A \amp B)$</td> <td>[where &lsquo;$\neg C$&rsquo; means &lsquo;cannot&rsquo;]</td></tr> <tr> <td>4.</td> <td>$\Box(A \rightarrow B) \rightarrow(OA \rightarrow OB)$</td> <td>[where &lsquo;$\Box$&rsquo; means physical necessity]</td></tr> <tr> <td>5.</td> <td>$\Box \neg(B \amp A)$</td> <td>(from 3)</td></tr> <tr> <td>6.</td> <td>$\Box(B \rightarrow \neg A)$</td> <td>(from 5)</td></tr> <tr> <td>7.</td> <td>$\Box(B \rightarrow \neg A) \rightarrow(OB \rightarrow O\neg A)$</td> <td>(an instantiation of 4)</td></tr> <tr> <td>8.</td> <td>$OB \rightarrow O\neg A$</td> <td>(from 6 and 7)</td></tr> <tr> <td>9.</td> <td>$O\neg A$</td> <td>(from 2 and 8)</td></tr> <tr> <td>10.</td> <td>$OA \text{ and } O\neg A$</td> <td>(from 1 and 9)</td></tr> </table>
 
 Line (10) directly conflicts with PC. And from PC and (1), we can conclude:
 
@@ -84,12 +84,12 @@ And like the first, this second argument shows that the existence of dilemmas le
 The other principle, endorsed by most systems of deontic logic, says that if an agent is required to do each of two actions, she is required to do both. We may represent this as
 
 | 5. | $(OA \mathbin{\&} OB) \rightarrow O(A\mathbin{\&} B)$ | (for all $A$ and all $B$) |
-| -- | ------------------------------------- | ------------------------- |
+| -- | ----------------------------------------------------- | ------------------------- |
 
 The argument then proceeds:
 
 | 6. | $O(A \mathbin{\&} B) \rightarrow C(A \mathbin{\&} B)$ | (an instance of 4) |
-| -- | ------------------------------------- | ------------------ |
+| -- | ----------------------------------------------------- | ------------------ |
 | 7. | $OA \mathbin{\&} OB$ | (from 1 and 2) |
 | 8. | $O(A \mathbin{\&} B)$ | (from 5 and 7) |
 | 9. | $\neg O(A \mathbin{\&} B)$ | (from 3 and 6) |

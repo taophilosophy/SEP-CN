@@ -68,7 +68,7 @@ There are two different kinds of conflict that can arise in the context of non-m
 
 Conflicts of type (*i*) must be resolved in favor of the hard facts by retracting the conflicting defeasible conclusion. More interesting are mechanisms to resolve conflicts of type (*ii*). In order to analyze these, we will make use of schematic inference graphs (similar to the ones used in Inheritance Networks, see below). For instance, our previous example featuring the bird Tweety is illustrated as follows:
 
-> ![a triangle diagram where Penguin has a thick arrow to Bird and Bird a normal arrow to flies but the arrow from Penguin to flies is crossed out. ](../assets/logic-nonmonotonic/tweety.png)
+> ![a triangle diagram where Penguin has a thick arrow to Bird and Bird a normal arrow to flies but the arrow from Penguin to flies is crossed out.](../assets/logic-nonmonotonic/tweety.png)
 
 We use the following conventions: double arrows signify deductive or strict (i.e., nondefeasible) inferences, single arrows signify defeasible inferences, and strikethrough arrows signify that the negation of the pointed formula is implied. So, we can read the diagram as follows: Penguins are birds (no exceptions); Birds usually fly; and Penguins usually don’t fly.
 
@@ -398,7 +398,7 @@ One of the most remarkable facts in the study of NMLs is that various other sema
 Many of these approaches use structures $S = (\Omega, \Pi)$ where $\Omega$ is again a set of classical models and *Π* is a mapping with the domain $\wp(\Omega)$ (the set of subsets of $\Omega$) and an ordered co-domain $(D, <)$. The exact nature of $(D, <)$ depends on the given approach and we give some examples below. The basic common idea is to let $\phi \mathop{{\rvert}\!{\sim}}^S \psi$ in case $\Pi([\phi \wedge \psi])$ is preferable to $\Pi([\phi \wedge \neg \psi])$ in view of $<$. The following table lists some proposals which we discuss some more below:
 
 | *Π* | $\phi \mathop{{\rvert}\!{\sim}}^S \psi$ iff | Structures |
-| --- | --------------------- | ---------- |
+| --- | ------------------------------------------- | ---------- |
 | possibility measure | $\pi([\phi]) = 0$ or | possibilistic structures |
 | $\pi: \wp(\Omega) \rightarrow [0,1]$ | $\pi([\phi \wedge \psi]) > \pi([\phi \wedge \neg \psi])$ | |
 | ordinal ranking function | $\kappa([\phi]) = \infty$ or | ordinal ranking structures |

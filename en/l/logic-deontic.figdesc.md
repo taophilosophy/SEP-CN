@@ -22,11 +22,11 @@ Implication lines connect Necessary to Possible and Impossible to Non-Necessary.
 A hexagon with the corners labeled clockwise as
 
 1. $\mathord{\textbf{O}\mathrm{B}} p$
-1. $\mathord{\textbf{I}\mathrm{M}} p$
-1. $\mathord{\textbf{N}\mathrm{O}} p$
-1. $\mathord{\textbf{O}\mathrm{M}} p$
-1. $\mathord{\textbf{P}\mathrm{E}} p$
-1. $\mathord{\textbf{O}\mathrm{P}} p$
+2. $\mathord{\textbf{I}\mathrm{M}} p$
+3. $\mathord{\textbf{N}\mathrm{O}} p$
+4. $\mathord{\textbf{O}\mathrm{M}} p$
+5. $\mathord{\textbf{P}\mathrm{E}} p$
+6. $\mathord{\textbf{O}\mathrm{P}} p$
 
 Using the same legend as figure 2, the following lines connect each corner to all the others
 
@@ -55,9 +55,9 @@ Using the same legend as figure 2, the following lines connect each corner to al
 A square with the four corners labeled in clockwise order as
 
 1. All $x:Px$
-1. No $x:Px$
-1. Some $x:Px$
-1. Some $x: \neg Px$
+2. No $x:Px$
+3. Some $x:Px$
+4. Some $x: \neg Px$
 
 Assuming the legend from figure 2 Implication lines connect corner 1 to corner 4 and corner 2 to corner 3. A Contraries line connects corners 1 and 2. A Subcontraries line connects corners 3 and 4. Contradictories lines connect corners 1 and 3 and also corners 2 and 4.
 
@@ -66,8 +66,8 @@ Assuming the legend from figure 2 Implication lines connect corner 1 to corner 4
 Three boxes containing respectively the phrases:
 
 1. All $x:Px$
-1. Some $x: Px$ & Some $x: \neg Px$
-1. No $x: Px$
+2. Some $x: Px$ & Some $x: \neg Px$
+3. No $x: Px$
 
 The first and second are braced as “Some $x: p$”. The second and third are braced as “Some $x: \neg p$”.
 
@@ -76,11 +76,11 @@ The first and second are braced as “Some $x: p$”. The second and third are b
 A diagram of six boxes in a row. All boxes have a blue dot at the bottom and $A^i$ below.
 
 1. first box is labeled “$\mathord{\textbf{O}\mathrm{B}} p$:” and contains “All $p$”
-1. second box is labeled “$\mathord{\textbf{P}\mathrm{E}} p$:” and contains “Some $p$”
-1. third box is labeled “$\mathord{\textbf{I}\mathrm{M}} p$:” and contains “No $p$”
-1. fourth box is labeled “$\mathord{\textbf{O}\mathrm{M}} p$:” and contains “Some $\neg p$”
-1. fifth box is labeled “$\mathord{\textbf{O}\mathrm{P}} p$:” and contains “Some $p$ and Some $\neg p$”
-1. sixth box is labeled “$\mathord{\textbf{N}\mathrm{O}} p$:” and contains “All $p$ or No $p$”
+2. second box is labeled “$\mathord{\textbf{P}\mathrm{E}} p$:” and contains “Some $p$”
+3. third box is labeled “$\mathord{\textbf{I}\mathrm{M}} p$:” and contains “No $p$”
+4. fourth box is labeled “$\mathord{\textbf{O}\mathrm{M}} p$:” and contains “Some $\neg p$”
+5. fifth box is labeled “$\mathord{\textbf{O}\mathrm{P}} p$:” and contains “Some $p$ and Some $\neg p$”
+6. sixth box is labeled “$\mathord{\textbf{N}\mathrm{O}} p$:” and contains “All $p$ or No $p$”
 
 ### Figure 9 description
 
@@ -95,11 +95,11 @@ Two overlapping blue boxes. In the intersection of the two boxes is a blue dot. 
 Six pairs of two overlapping blue boxes. Below each pair is “$R^i$”. Each pair also has a blue dot in the intersection of the two boxes.
 
 1. first pair is labelled “$\mathord{\textbf{O}\mathrm{B}} p:$ DEM” and has the blue dot labelled “All $p$”.
-1. second pair is labelled “$\mathord{\textbf{P}\mathrm{E}} p:$ DEM” and has the blue dot labelled “Some $p$”.
-1. third pair is labelled “$\mathord{\textbf{I}\mathrm{M}} p:$ DEM” and has the blue dot labelled “No $p$”.
-1. fourth pair is labelled “$\mathord{\textbf{O}\mathrm{M}} p:$ DEM” and has the blue dot labelled “Some $\neg p$”.
-1. fifth pair is labelled “$\mathord{\textbf{O}\mathrm{P}} p:$ DEM” and has the blue dot labelled “Some $p$ and Some $\neg p$”.
-1. sixth pair is labelled “$\mathord{\textbf{N}\mathrm{O}} p:$ DEM” and has the blue dot labelled “All $p$ or No $p$”.
+2. second pair is labelled “$\mathord{\textbf{P}\mathrm{E}} p:$ DEM” and has the blue dot labelled “Some $p$”.
+3. third pair is labelled “$\mathord{\textbf{I}\mathrm{M}} p:$ DEM” and has the blue dot labelled “No $p$”.
+4. fourth pair is labelled “$\mathord{\textbf{O}\mathrm{M}} p:$ DEM” and has the blue dot labelled “Some $\neg p$”.
+5. fifth pair is labelled “$\mathord{\textbf{O}\mathrm{P}} p:$ DEM” and has the blue dot labelled “Some $p$ and Some $\neg p$”.
+6. sixth pair is labelled “$\mathord{\textbf{N}\mathrm{O}} p:$ DEM” and has the blue dot labelled “All $p$ or No $p$”.
 
 ## Long descriptions for some figures in the [supplement to Deontic Logic](logic-deontic.supplement.md)
 
@@ -108,8 +108,8 @@ Six pairs of two overlapping blue boxes. Below each pair is “$R^i$”. Each pa
 A graph of three dots: $i, j, k$.
 
 1. first dot is labelled $i$. There is the comment “So $\neg\mathord{\textbf{O}\mathrm{B}}(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
-1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\mathord{\textbf{O}\mathrm{B}} p$ and $\neg(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
-1. third dot is labelled $k$ and has $p$ above it. There is no comment.
+2. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\mathord{\textbf{O}\mathrm{B}} p$ and $\neg(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
+3. third dot is labelled $k$ and has $p$ above it. There is no comment.
 
 An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An arrow also points from dot $k$ back to itself.
 
@@ -118,8 +118,8 @@ An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An 
 A graph of four dots: $i, j, k, l$. Similar to figure D.1.
 
 1. first dot is labelled $i$. There is the comment “So $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$ and $\neg\mathord{\textbf{O}\mathrm{B}}(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
-1. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\neg(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
-1. third dot is labelled $k$ and has $p$ above it. There is no comment.
-1. fourth dot is labelled $l$.
+2. second dot is labelled $j$ and has $\neg p$ above it. There is the comment “So $\neg(\mathord{\textbf{O}\mathrm{B}} p \rightarrow p)$”.
+3. third dot is labelled $k$ and has $p$ above it. There is no comment.
+4. fourth dot is labelled $l$.
 
 An arrow points from dot $i$ to dot $j$ and another from dot $j$ to dot $k$. An arrow also points from dot $k$ back to itself. In addition an arrow points from dot $i$ to dot $l$ and another from dot $l$ to dot $j$.

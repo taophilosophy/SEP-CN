@@ -55,7 +55,7 @@ $$ \begin{aligned} f_1^1(\mathbf{T})&=f_1^1(\mathbf{F})=\mathbf{T},\\ f_2^1(\mat
 One sees that $f_1^1$ performs no operation on its input and is essentially the same as $\top$. $f_4^1$ is similarly an impostor: $\bot$ dressed up as a unary function. One can quickly check that the number of *n*-ary truth functions is $2^{2^n}$—there being 2 possible output values on each of the $2^n$ possible *n*-tuples of input values, and that at each stage, a number of truth functions are impostors from lower arity. A case of special interest are the sixteen binary truth functions, which one can fully individuate by specifying their range on the 4 possible input values:
 
 | input | $\langle\mathbf{T}, \mathbf{T}\rangle$ | $\langle\mathbf{T}, \mathbf{F}\rangle$ | $\langle\mathbf{F}, \mathbf{T}\rangle$ | $\langle\mathbf{F}, \mathbf{F}\rangle$ |
-| ----- | ------------------------ | ------------------------ | ------------------------ | ------------------------ |
+| ----- | -------------------------------------- | -------------------------------------- | -------------------------------------- | -------------------------------------- |
 | $f_1^2$ | $\mathbf{T}$ | $\mathbf{T}$ | $\mathbf{T}$ | $\mathbf{T}$ |
 | $f_2^2$ | $\mathbf{T}$ | $\mathbf{T}$ | $\mathbf{T}$ | $\mathbf{F}$ |
 | $f_3^2$ | $\mathbf{T}$ | $\mathbf{T}$ | $\mathbf{F}$ | $\mathbf{T}$ |
@@ -334,7 +334,7 @@ In the consistency proof, P is the property of being interpreted as a constant 0
 For a more interesting example, consider the interpretation of $\supset$ and $\neg$ in terms of trivalent functions given by the following tables:
 
 | A | B | $\text{A}\supset\text{B}$ |
-| - | - | --------------- |
+| - | - | ------------------------- |
 | 0 | 0 | 0 |
 | 1 | 0 | 0 |
 | 2 | 0 | 0 |
@@ -346,7 +346,7 @@ For a more interesting example, consider the interpretation of $\supset$ and $\n
 | 2 | 2 | 0 |
 
 | A | $\neg\text{A}$ |
-| - | --------- |
+| - | -------------- |
 | 0 | 2 |
 | 1 | 2 |
 | 2 | 0 |
@@ -554,7 +554,7 @@ The Gödel/Gentzen (1933) translation $t_\text{G}$ is defined by:
 * $t_\text{G} (\text{B}\vee\text{C})$ is $\neg (\neg t_\text{G}(\text{B})\wedge\neg t_\text{G}(\text{C}))$
 * $t_\text{G}(\text{B}\supset\text{C})$ is $t_\text{G}(\text{B})\supset t_\text{G}(\text{C})$
 
-It is easy to show that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{CPC}\ }\end{array}\kern-.3em}\text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{K}(\text{A}$) if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{G}(\text{A}$). Unlike $t_\text{V}$, the schemes of Kolmogorov and of Gödel/Gentzen can be extended to quantifiers. The latter can be further extended to theories of arithmetic and to set theory (see Troelstra &amp; van Dalen 1988)[^troelstra-1988].
+It is easy to show that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{CPC}\ }\end{array}\kern-.3em}\text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{K}(\text{A}$) if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em}t_\text{G}(\text{A}$). Unlike $t_\text{V}$, the schemes of Kolmogorov and of Gödel/Gentzen can be extended to quantifiers. The latter can be further extended to theories of arithmetic and to set theory (see Troelstra & van Dalen 1988)[^troelstra-1988].
 
 In 1933b, Gödel provided similar translation from ipc to the modal logic S4. S4 is cpc supplemented with a new primitive symbol $\Box$ so that, if A is a formula, then $\Box\text{A}$ is a formula, a new rule of inference
 
@@ -715,7 +715,7 @@ An excellent presentation of the rapid historical development of the subject in 
 
 [^post-1921]: Post, Emil L., 1921, “Introduction to a General Theory of Elementary Propositions”, *American Journal of Mathematics*, 43(3): 163–185. doi:10.2307/2370324
 
-[^priest-1992]: Priest, Graham, 1992, “What is a non-normal world?”, *Logique &amp; Analyse*, 139–140: 291–302.
+[^priest-1992]: Priest, Graham, 1992, “What is a non-normal world?”, *Logique & Analyse*, 139–140: 291–302.
 
 [^prucnal-1976]: Prucnal, Tadeusz, 1976, “Structural Completeness of Medvedev’s Propositional Calculus”, *Reports on Mathematical Logic*, 6: 103–105.
 

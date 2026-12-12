@@ -21,7 +21,7 @@ The first condition requires that $i$ is an optimal interpretation of form $f$. 
 Bi-OT accounts for classical Quantity implicatures. A convenient (though controversial) example is the ‘exactly’-interpretation of number terms. Let us assume, for the sake of example, that number terms semantically have an ‘at least’-meaning.[^note-1] Still, we want to account for the intuition that the sentence “Three children came to the party” is normally interpreted as saying that *exactly* three children came to the party. One way to do this is to assume that the alternative expressions that the speaker could use are of the form “(*At least*) $n$ children came to the party”, while the alternative interpretations for the hearer are of type $i_n$ meaning that “*Exactly* $n$ children came to the party”.[^note-2] If we assume, again for the sake of example, that all relevant interpretations are considered equally likely and that it is already commonly assumed that some children came, but not more than four, the strongly optimal form-interpretation pairs can be read off the following table:
 
 | $P(i\mid [\![ f]\!])$ | $i_1$ | $i_2$ | $i_3$ | $i_4$ |
-| --------------------------------- | ----- | ----- | ----- | ----- |
+| --------------------- | ----- | ----- | ----- | ----- |
 | ‘one’ | $\Rightarrow$¼ | ¼ | ¼ | ¼ |
 | ‘two’ | 0 | $\Rightarrow ⅓$ | $⅓$ | $⅓$ |
 | ‘three’ | 0 | 0 | $\Rightarrow$ ½ | ½ |
@@ -40,7 +40,7 @@ With numeral terms, the semantic meanings of the alternative expressions give ri
 Suppose that John and Bill are the only relevant persons and that it is presupposed that somebody came to the party. In that case the table that illustrates bidirectional optimality reasoning looks as follows (where $i_x$ is the interpretation that only $x$ came):
 
 | $P(i\mid [\![ f]\!])$ | $i_j$ | $i_b$ | $i_{jb}$ |
-| --------------------------------- | ----- | ----- | -------- |
+| --------------------- | ----- | ----- | -------- |
 | ‘John’ | $\Rightarrow ½$ | 0 | $½$ |
 | ‘Bill’ | 0 | $\Rightarrow ½$ | $½$ |
 | ‘John and Bill’ | 0 | 0 | $\Rightarrow 1$ |
@@ -100,7 +100,7 @@ A crucial difference between iterated best response approaches and the previousl
 
 To illustrate how iterated best response reasoning works in a simple (cooperative) case, let us look briefly at numerical expressions again. Take a signaling game with 4 states, or worlds, $W = \{w_1, w_2, w_3, w_4\}$ where the indices give the exact/maximal number of children that came to our party, and four messages $F = \{$‘one’,‘two’,‘three’, ‘four’$\}$, as shorthand for ‘$n$ children came to our party’. On a neo-Gricean ‘at least’-interpretation of numerals, the meanings of the numeral expressions form an implication chain:
 
-$$ [\![ `\text{four}{\text{’}} ]\!] \subset [\![ `\text{three}{\text{’}} ]\!] \subset [\![ `\text{two}{\text{’}} ]\!] \subset [\![ `\text{one}{\text{’}} ]\!], $$
+$$ [\![ \`\text{four}{\text{’}} ]\!] \subset [\![ \`\text{three}{\text{’}} ]\!] \subset [\![ \`\text{two}{\text{’}} ]\!] \subset [\![ \`\text{one}{\text{’}} ]\!], $$
 
 because, for instance, $[\![$‘three’$]\!] = \{w_3, w_4\}$. A literal interpreter, who is otherwise oblivious to contextual factors, would respond to every message by choosing any true interpretation with equal probability. So, for instance, if the literal interpreter hears ‘three’, he would choose $w_3$ or $w_4$, each with probability $½$. But that means that an optimal choice of expression for a speaker who wants to communicate that the actual world is $w_3$ would be ‘three’, because this maximizes the chance that the literal interpreter selects $w_3$. Concretely, if the speaker chooses ‘one’, the chance that the literal listener chooses $w_3$ is ¼; for ‘two’ it’s ⅓; for ‘three’ it’s $½$, and for ‘four’ it’s zero, because $w_3$ is not an element of $[\![$‘three’$]\!]$. So, a rational Gricean speaker selects $[\![$‘three’$]\!]$ in $w_3$ and nowhere else, as is easy to see by a parallel argument for all other states. But that means that a Gricean interpreter who hears ‘three’ will infer that the actual world must be $w_3$.
 

@@ -81,7 +81,7 @@ $$ \neg, \mathbin{\&}, \vee, \rightarrow, \forall, \exists, (, ) $$
 We give a recursive definition of a *formula* of $\mathcal{L}1K{=}$:
 
 1. All atomic formulas of $\mathcal{L}1K{=}$ are formulas of $\mathcal{L}1K{=}$.
-1. If *θ* is a formula of $\mathcal{L}1K{=}$, then so is $\neg \theta$.
+2. If *θ* is a formula of $\mathcal{L}1K{=}$, then so is $\neg \theta$.
 
 A formula corresponding to $\neg \theta$ thus says that it is not the case that *θ*. The symbol “$\neg$” is called “negation”, and is a unary connective.
 
@@ -230,15 +230,15 @@ The name DNE stands for “double-negation elimination”. There is some controv
 To illustrate the parts of the deductive system $D$ presented thus far, we show that $\vdash(A \vee \neg A)$:
 
 1. $\{\neg(A \vee \neg A), A\}\vdash \neg(A \vee \neg A)$, by (As)
-1. $\{\neg(A \vee \neg A), A\}\vdash A$, by (As).
-1. $\{\neg(A \vee \neg A), A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (ii).
-1. $\{\neg(A \vee \neg A)\}\vdash \neg A$, by $(\neg$I), from (i) and (iii).
-1. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg(A \vee \neg A)$, by (As)
-1. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg A$, by (As)
-1. $\{\neg(A \vee \neg A), \neg A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (vi).
-1. $\{\neg(A \vee \neg A)\}\vdash \neg \neg A$, by $(\neg$I), from (v) and (vii).
-1. $\vdash \neg \neg(A \vee \neg A)$, by $(\neg$I), from (iv) and (viii).
-1. $\vdash(A \vee \neg A)$, by (DNE), from (ix).
+2. $\{\neg(A \vee \neg A), A\}\vdash A$, by (As).
+3. $\{\neg(A \vee \neg A), A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (ii).
+4. $\{\neg(A \vee \neg A)\}\vdash \neg A$, by $(\neg$I), from (i) and (iii).
+5. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg(A \vee \neg A)$, by (As)
+6. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg A$, by (As)
+7. $\{\neg(A \vee \neg A), \neg A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (vi).
+8. $\{\neg(A \vee \neg A)\}\vdash \neg \neg A$, by $(\neg$I), from (v) and (vii).
+9. $\vdash \neg \neg(A \vee \neg A)$, by $(\neg$I), from (iv) and (viii).
+10. $\vdash(A \vee \neg A)$, by (DNE), from (ix).
 
 The principle $(\theta \vee \neg \theta)$ is sometimes called the *law of excluded middle*. It is not valid in intuitionistic logic.
 
@@ -544,7 +544,7 @@ Combined, the proofs of the downward and upward Löwenheim-Skolem theorems show 
 
 These results indicate a weakness in the expressive resources of first-order languages like $\mathcal{L}1K{=}$. No satisfiable set of sentences can guarantee that its models are all denumerably infinite, nor can any satisfiable set of sentences guarantee that its models are uncountable. So in a sense, first-order languages cannot express the notion of “denumerably infinite”, at least not in the model theory. (See the entry on [second-order and higher-order logic](../l/logic-higher-order.md).)
 
-Let $A$ be any set of sentences in a first-order language $\mathcal{L}1K{=}$, where $K$ includes terminology for arithmetic, and assume that every member of $A$ is true of the natural numbers. We can even let $A$ be the set of all sentences in $\mathcal{L}1K{=}$ that are true of the natural numbers. Then $A$ has uncountable models, indeed models of any infinite cardinality. Such interpretations are among those that are sometimes called *unintended*, or *non-standard* models of arithmetic. Let $B$ be any set of first-order sentences that are true of the real numbers, and let $C$ be any first-order axiomatization of set theory. Then if $B$ and $C$ are satisfiable (in infinite interpretations), then each of them has denumerably infinite models. That is, any first-order, satisfiable set theory or theory of the real numbers, has (unintended) models the size of the natural numbers. This is despite the fact that a sentence (seemingly) stating that the universe is uncountable is provable in most set-theories. This situation, known as the *Skolem paradox*, has generated much discussion, but we must refer the reader elsewhere for a sample of it (see the entry on [Skolem’s paradox](../p/paradox-skolem.md) and Shapiro 1996).
+Let $A$ be any set of sentences in a first-order language $\mathcal{L}1K{=}$, where $K$ includes terminology for arithmetic, and assume that every member of $A$ is true of the natural numbers. We can even let $A$ be the set of all sentences in $\mathcal{L}1K{=}$ that are true of the natural numbers. Then $A$ has uncountable models, indeed models of any infinite cardinality. Such interpretations are among those that are sometimes called *unintended*, or *non-standard* models of arithmetic. Let $B$ be any set of first-order sentences that are true of the real numbers, and let $C$ be any first-order axiomatization of set theory. Then if $B$ and $C$ are satisfiable (in infinite interpretations), then each of them has denumerably infinite models. That is, any first-order, satisfiable set theory or theory of the real numbers, has (unintended) models the size of the natural numbers. This is despite the fact that a sentence (seemingly) stating that the universe is uncountable is provable in most set-theories. This situation, known as the *Skolem paradox*, has generated much discussion, but we must refer the reader elsewhere for a sample of it (see the entry on [Skolem’s paradox](../p/paradox-skolem.md) and Shapiro 1996)[^shapiro-1996].
 
 ## 6. The One Right Logic?
 

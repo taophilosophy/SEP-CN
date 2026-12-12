@@ -1,34 +1,16 @@
 {
  "files": 2424,
- "issues_total": 421,
+ "issues_total": 113,
  "by_rule": {
-  "MD049": 53,
-  "html-purity": 113,
-  "MD060": 255
+  "html-purity": 113
  },
- "files_with_issues": 145,
+ "files_with_issues": 43,
  "top_files": [
   {
-   "path": "en/p/pm-notation.md",
-   "issues": 36,
-   "rules": {
-    "MD049": 1,
-    "MD060": 35
-   }
-  },
-  {
    "path": "en/p/presentism.md",
-   "issues": 18,
-   "rules": {
-    "html-purity": 17,
-    "MD049": 1
-   }
-  },
-  {
-   "path": "en/l/logic-manyvalued.md",
    "issues": 17,
    "rules": {
-    "MD060": 17
+    "html-purity": 17
    }
   },
   {
@@ -39,20 +21,6 @@
    }
   },
   {
-   "path": "en/p/possibilism-actualism.md",
-   "issues": 14,
-   "rules": {
-    "MD060": 14
-   }
-  },
-  {
-   "path": "en/f/future-contingents.md",
-   "issues": 9,
-   "rules": {
-    "MD060": 9
-   }
-  },
-  {
    "path": "en/s/simplicius.commentaries.md",
    "issues": 9,
    "rules": {
@@ -60,101 +28,10 @@
    }
   },
   {
-   "path": "en/f/formal-belief.md",
-   "issues": 8,
-   "rules": {
-    "MD060": 8
-   }
-  },
-  {
-   "path": "en/i/ibn-sina-logic.appendix-b.md",
-   "issues": 8,
-   "rules": {
-    "MD060": 8
-   }
-  },
-  {
-   "path": "en/i/ibn-sina-logic.md",
-   "issues": 8,
-   "rules": {
-    "MD060": 8
-   }
-  },
-  {
-   "path": "en/r/reasoning-automated.md",
-   "issues": 8,
-   "rules": {
-    "MD060": 8
-   }
-  },
-  {
-   "path": "en/p/phil-multimodallogic.md",
-   "issues": 7,
-   "rules": {
-    "MD060": 7
-   }
-  },
-  {
-   "path": "en/t/truth-revision.md",
-   "issues": 7,
-   "rules": {
-    "MD060": 7
-   }
-  },
-  {
-   "path": "en/l/logic-relevance.md",
-   "issues": 6,
-   "rules": {
-    "MD060": 6
-   }
-  },
-  {
    "path": "en/n/normativity-metaethics.md",
    "issues": 6,
    "rules": {
     "html-purity": 6
-   }
-  },
-  {
-   "path": "en/d/disjunction.md",
-   "issues": 5,
-   "rules": {
-    "MD060": 5
-   }
-  },
-  {
-   "path": "en/l/logic-ai.md",
-   "issues": 5,
-   "rules": {
-    "MD060": 5
-   }
-  },
-  {
-   "path": "en/l/logic-deontic.md",
-   "issues": 5,
-   "rules": {
-    "MD060": 5
-   }
-  },
-  {
-   "path": "en/p/peirce-logic.md",
-   "issues": 5,
-   "rules": {
-    "MD060": 5
-   }
-  },
-  {
-   "path": "en/p/propositional-function.md",
-   "issues": 5,
-   "rules": {
-    "MD049": 5
-   }
-  },
-  {
-   "path": "en/t/truthlikeness.md",
-   "issues": 5,
-   "rules": {
-    "MD060": 5
    }
   },
   {
@@ -172,52 +49,171 @@
    }
   },
   {
-   "path": "en/g/goedel-incompleteness.sup1.md",
-   "issues": 4,
+   "path": "en/a/aristotle-commentators.md",
+   "issues": 3,
    "rules": {
-    "MD060": 4
+    "html-purity": 3
    }
   },
   {
-   "path": "en/h/hempel.md",
-   "issues": 4,
+   "path": "en/b/boyle.md",
+   "issues": 3,
    "rules": {
-    "MD049": 4
+    "html-purity": 3
    }
   },
   {
-   "path": "en/l/logic-combinatory.md",
-   "issues": 4,
+   "path": "en/g/grounding.md",
+   "issues": 3,
    "rules": {
-    "MD060": 4
+    "html-purity": 3
    }
   },
   {
-   "path": "en/l/logic-dynamic.md",
-   "issues": 4,
+   "path": "en/j/justice-distributive.bib.md",
+   "issues": 3,
    "rules": {
-    "MD060": 4
+    "html-purity": 3
    }
   },
   {
-   "path": "en/l/logic-epistemic.md",
-   "issues": 4,
+   "path": "en/o/olivi.md",
+   "issues": 3,
    "rules": {
-    "MD060": 4
+    "html-purity": 3
    }
   },
   {
-   "path": "en/l/logic-propositional.md",
-   "issues": 4,
+   "path": "en/s/simplicius.md",
+   "issues": 3,
    "rules": {
-    "MD060": 4
+    "html-purity": 3
    }
   },
   {
-   "path": "en/m/moral-dilemmas.md",
-   "issues": 4,
+   "path": "en/b/buridan.md",
+   "issues": 2,
    "rules": {
-    "MD060": 4
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/h/heraclitus.md",
+   "issues": 2,
+   "rules": {
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/h/heytesbury.md",
+   "issues": 2,
+   "rules": {
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/k/kant-mathematics.md",
+   "issues": 2,
+   "rules": {
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/k/kilvington.md",
+   "issues": 2,
+   "rules": {
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/l/lakatos.md",
+   "issues": 2,
+   "rules": {
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/l/logic-ancient.md",
+   "issues": 2,
+   "rules": {
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/p/practical-reason-med.md",
+   "issues": 2,
+   "rules": {
+    "html-purity": 2
+   }
+  },
+  {
+   "path": "en/a/ancient-political.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/a/aristotle-mathematics.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/a/aristotle-psychology.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/b/benjamin.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/b/burley.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/d/dilthey.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/e/empedocles.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/e/evolution-development.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/f/feminist-sex-markets.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
+   }
+  },
+  {
+   "path": "en/f/fundamentality.md",
+   "issues": 1,
+   "rules": {
+    "html-purity": 1
    }
   }
  ],
@@ -245,12 +241,6 @@
   "t/time-experience",
   "w/wisdom"
  ],
- "anchors_missing": [
-  "evil#note-alternate",
-  "logic-normative#note-origref13",
-  "natural-deduction#note-note24figa",
-  "natural-deduction#note-note25figa",
-  "possibilism-actualism#note-ProofOfCBFBox"
- ],
+ "anchors_missing": [],
  "date": "2026-12-12"
 }

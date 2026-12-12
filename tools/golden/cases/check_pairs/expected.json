@@ -7662,7 +7662,7 @@
     "rule": "count-vs-source"
    },
    {
-    "detail": "公式数 zh 0 vs yuanwen 1042（偏差超 10%）",
+    "detail": "公式数 zh 0 vs yuanwen 1041（偏差超 10%）",
     "line": 0,
     "path": "zh/f/formal-belief.md",
     "rule": "count-vs-source"

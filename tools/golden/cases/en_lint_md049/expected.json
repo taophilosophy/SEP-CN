@@ -1,0 +1,21 @@
+{
+ "exit_code": 1,
+ "stdout_json": {
+  "files": 1,
+  "issues": [
+   {
+    "path": "tools/golden/fixtures/en-lint/md049.md",
+    "line": 3,
+    "rule": "MD049",
+    "detail": "强调应用星号 `*` 而非下划线"
+   }
+  ],
+  "missing": [],
+  "known_missing": [],
+  "new_missing": [],
+  "anchors_unverified": 0,
+  "anchors_missing": [],
+  "strict": false,
+  "pass": false
+ }
+}

@@ -34,7 +34,7 @@ At a first approximation, nomological determinism (henceforth “determinism”)
 
 For a more precise articulation of determinism, the contemporary literature offers us two main choices.
 
-Determinism is standardly defined in terms of entailment, along these lines: A complete description of the state of the world at any time together with a complete specification of the laws entails a complete description of the state of the world at any other time. (Hoefer 2002, Mele 2009, Beebee 2013; see also van Inwagen 1983, Ginet 1990, and the Encyclopedia entry on [causal determinism](../d/determinism-causal.md)).
+Determinism is standardly defined in terms of entailment, along these lines: A complete description of the state of the world at any time together with a complete specification of the laws entails a complete description of the state of the world at any other time. (Hoefer 2002, Mele 2009, Beebee 2013; see also van Inwagen 1983, Ginet 1990, and the Encyclopedia entry on [causal determinism](../d/determinism-causal.md))[^beebee-2013][^ginet-1990][^hoefer-2002][^mele-2009][^inwagen-1983].
 
 Alternatively, following D. Lewis 1973, we might understand determinism as the thesis that our world is governed by a set of natural laws which is such that *any two possible worlds with our laws* which are exactly alike at any time are also exactly alike at every other time (see also Earman 1986)[^earman-1986]. This second definition of determinism is stronger than the first; if a possible world is deterministic according to the Lewis/Earman definition, it is deterministic according to the Entailment definition, but not vice versa.
 
@@ -290,7 +290,7 @@ In the argument below, ‘$L$’ is an abbreviation for a sentence expressing a 
 The argument is a conditional proof: Assume determinism and show that it follows that no one has, or ever had, a choice about *any* true proposition, including propositions about the apparently free actions of human beings.
 
 | 1. | $\Box((H \mathbin{\&} L) \supset P)$ | definition of determinism |
-| -- | ---------------------------- | ------------------------- |
+| -- | ------------------------------------ | ------------------------- |
 | 2. | $\Box(H \supset(L \supset P)$ | from 1, by modal and sentential logic |
 | 3. | $\mathbf{N}(H \supset(L \supset P))$ | from 2, by rule Alpha |
 | 4. | $\mathbf{N}H$ | premise, fixity of past |
@@ -345,7 +345,7 @@ It has also been suggested (Finch & Warfield 1998)[^finch-1998] that the Consequ
 This would yield the following argument:
 
 | $\mathbf{N}(L \mathbin{\&} H)$ | fixity of laws and past |
-| ---------------------- | ----------------------- |
+| ------------------------------ | ----------------------- |
 | $\Box((L \mathbin{\&} H) \supset P)$ | determinism |
 | NP | from 1, 2 by Beta 2 |
 

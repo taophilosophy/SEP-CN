@@ -148,7 +148,7 @@ SDL can be seen as a normalized version of von Wright’s original proposal in v
 Below we list some theorems and two important derived rules of SDL.[^note-21]
 
 | $\neg \mathord{\textbf{O}\mathrm{B}} \bot$ | ($\mathord{\textbf{O}\mathrm{B}}$-OD) |
-| --------------- | ---------- |
+| ------------------------------------------ | ------------------------------------- |
 | $\mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q)$ | ($\mathord{\textbf{O}\mathrm{B}}$-M) |
 | $\mathord{\textbf{O}\mathrm{B}} p \vee \mathord{\textbf{O}\mathrm{P}} p \vee \mathord{\textbf{I}\mathrm{M}} p$ | ($\mathord{\textbf{O}\mathrm{B}}$-Exhaustion) |
 | $\mathord{\textbf{O}\mathrm{B}} \top$ | ($\mathord{\textbf{O}\mathrm{B}}$-N) |
@@ -255,7 +255,7 @@ So in K*d*, $p$ is *obligatory* if $p$ is necessitated by all normative demands 
 Proofs of SDL-ish formulas are then just K-proofs of the corresponding modal formulae involving “$d$”.[^note-35] It is well-known that all theorems of SDL are derivable in K*d* and conversely, that if some formula in the language of SDL is not a theorem of SDL, then its translation following the Kangerian reduction is also not a theorem of K*d*.[^note-36] In addition to containing all theorems of SDL, we note a few theorems that are specific to K*d* because of the non-overlapping syntactic ingredients, $d, \Box$, and $\Diamond$:
 
 | $\vdash \mathord{\textbf{O}\mathrm{B}} d $ | $(\mathord{\textbf{O}\mathrm{B}} d)$ |
-| --------------- | --------- |
+| ------------------------------------------ | ------------------------------------ |
 | $\vdash \Box(p \rightarrow q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} q)$ | (RM’) |
 | $\vdash \Box p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$ | (Nec’) |
 | $\vdash \mathord{\textbf{O}\mathrm{B}} p \rightarrow \Diamond p$ | (“Kant’s Law”)[^note-37] |
@@ -496,7 +496,7 @@ $\mathord{\textbf{B}\mathrm{A}} p \rightarrow p$ ($\mathord{\textbf{B}\mathrm{A}
 Taken together, these principles entail that, relative to a fixed proposition $p$ and an agent, a threefold partition emerges:
 
 | $\mathord{\textbf{B}\mathrm{A}} p$ | $\mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{B}\mathrm{A}} {\neg p}$ |
-| ------- | ------- | -------------- |
+| ---------------------------------- | ---------------------------------- | ----------------------------------------- |
 
 *Fig. 13*
 
@@ -559,14 +559,14 @@ Logics that combine operators for (impersonal) obligation and agency have been v
 One way in which agency operators have been fruitfully employed is in the study of what are called *normative positions*.[^note-68] A set of normative positions is intended to describe the set of mutually exclusive and jointly exhaustive positions that a person or set of persons may be in regarding a proposition and with respect to a logic governing a set of selected primitive normative statuses and agency operators. Recall the partition regarding how Jane Doe may be positioned agentially with respect to $p$: she may either bring about $p$, bring about its negation, or be passive with respect to $p$. Now also recall our partition with respect obligation from Section 1:
 
 | $\mathord{\textbf{O}\mathrm{B}} p$ | $\mathord{\textbf{P}\mathrm{E}} p \mathbin{\&} \mathord{\textbf{P}\mathrm{E}} {\neg p}$ | $\mathord{\textbf{I}\mathrm{M}} {p}$ |
-| ------- | ------------------------- | --------- |
+| ---------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------ |
 
 *Fig. 14*
 
 We might consider “merging” these two partitions, as it were, and try to get a representation of the possible ways Jane Doe may be positioned normatively with respect to her agency regarding $p$. Given certain choices of logic for $\mathord{\textbf{B}\mathrm{A}}$ and for $\mathord{\textbf{O}\mathrm{B}}$, we obtain a set of mutually exclusive and exhaustive “normative positions”:
 
 | $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} p$ | $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{B}\mathrm{A}} \neg p$ | $\mathord{\textbf{O}\mathrm{B}} \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{P}\mathrm{V}} p$ | $\mathord{\textbf{O}\mathrm{B}} \neg \mathord{\textbf{B}\mathrm{A}} p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{B}\mathrm{A}} \neg p$ $\mathord{\textbf{P}\mathrm{E}} \mathord{\textbf{P}\mathrm{V}} p$ |
-| ----------- | ---------------- | ----------- | ---------------------------------------- | --------------------------------------------- | --------------------------------------------- | --------------------------------------------- |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 #### 5.2.4 Challenges to the Meinong-Chisholm Analysis
 
@@ -747,7 +747,7 @@ Let us note that a long-ignored and challenging further puzzle for conflicting o
 An altogether different approach towards conflicting obligations consists in distinguishing between *prima facie* (or *pro tanto*) obligations, and all-things considered (*pro toto*) obligations, and insisting that SDL and its siblings are logics of the latter notion. This distinction has been famous at least since (Ross 1939)[^ross-1939]. It can be illustrated by *Plato’s Dilemma* (Lemmon 1962a)[^lemmon-1962a]:[^note-94]
 
 1. I’m obligated to meet you now for a light lunch meeting at the restaurant.
-1. I’m obligated to rush my choking child to the hospital.
+2. I’m obligated to rush my choking child to the hospital.
 
 Here we seem to have an indirect non-explicit conflict of obligations, if we assume that satisfying both obligations is practically impossible. Yet, unlike in our prior example, where the two promises might naturally have been on a par, we would all agree that the obligation to help my child *overrides* my obligation to meet you for lunch. In other words, the first obligation is *defeated* by the second obligation, which *takes precedence*. Ordinarily, we would also assume that no other obligation overrides my obligation to rush my child to the hospital, so that this obligation is an *all things considered non-overridden obligation*, but not so for the obligation to meet you for lunch. Furthermore, we are also prone to say that the situation is one where the general obligation we have to keep our appointments (or to keep our promises, still more generally) has an *exception*—the circumstances are extenuating.
 
