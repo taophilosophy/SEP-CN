@@ -248,10 +248,15 @@ def _first_targets(fs):
 
 
 def _first_exists(ref):
-    """`X.supplement` 落在 html/X/supplement.html；其余按 html/<slug>/ 目录判。"""
-    m = re.match(r"^(.+)\.supplement$", ref)
+    """`<slug>.<base>` 落在 html/<slug>/<base>.html（ADR-0009 补编件，含 legacy
+    supplement.html）；其余按 html/<slug>/ 目录判。与 Rust `first_exists` 同口径。"""
+    m = re.match(r"^(.+)\.([A-Za-z0-9_-]+)$", ref)
     if m:
-        return os.path.exists(os.path.join(ROOT, "html", m.group(1), "supplement.html"))
+        pkg = os.path.join(ROOT, "html", m.group(1))
+        return (
+            os.path.isfile(os.path.join(pkg, m.group(2) + ".html"))
+            or os.path.isfile(os.path.join(pkg, "supplement.html"))
+        )
     return os.path.isdir(os.path.join(ROOT, "html", ref))
 
 
@@ -782,6 +787,7 @@ def gate_json(argv=None):
         "dangling": [],
         "exit": 0,
     }
+    reg_rows = []
     for label, path, warn_orig in tables:
         full, parse_w = parse_registry_full(path)
         rows = [(t, trans, fs, basis, date, ln) for t, _orig, trans, fs, basis, date, ln in full]
@@ -794,12 +800,38 @@ def gate_json(argv=None):
         out["hard"].extend("%s %s" % (label, x) for x in errors)
         out["warnings"].extend("%s %s" % (label, x) for x in warns)
         if warn_orig:
+            reg_rows = rows
             for term, lineno in orig_missing(full):
                 out["orig_missing"].append({"table": label, "term": term, "line": lineno})
                 out["warnings"].append("非英语术语缺原文（提醒）: %s %s（行 %d）" % (label, term, lineno))
             out["dangling"] = [
                 {"term": t, "ref": r, "line": ln} for t, r, ln in term_dangling_first(rows)
             ]
+    # 审定／标准库引用配对与库名如实（ADR-0088）：与 Rust `audit_pairs` 同面同序
+    # （pair→lib→std，各前 10 条＋“其余 N 条”汇总），供 Rust parity 全等比对。
+    if reg_rows:
+        if os.path.exists(PAIR_INDEX):
+            idx = term_pairing.load_index(PAIR_INDEX)
+            pair_bad = audit_basis_pairs(reg_rows, idx)
+            for term, trans, v, ln in pair_bad[:10]:
+                out["warnings"].append("审定引用无配对（告警）: %s「%s」档 %s（行 %d）" % (term, trans, v, ln))
+            if len(pair_bad) > 10:
+                out["warnings"].append("…（其余 %d 条见清单）" % (len(pair_bad) - 10))
+            lib_bad = []
+            for term, _trans, _fs, basis, _d, ln in reg_rows:
+                for msg in term_pairing.audit_citation_libs(idx, term, basis):
+                    lib_bad.append((msg, ln))
+            for msg, ln in lib_bad[:10]:
+                out["warnings"].append("引证库名失实（告警）: %s（行 %d）" % (msg, ln))
+            if len(lib_bad) > 10:
+                out["warnings"].append("…（其余 %d 条见清单）" % (len(lib_bad) - 10))
+        if os.path.exists(STD_PAIR_INDEX):
+            sidx = term_pairing.load_index(STD_PAIR_INDEX)
+            std_bad = audit_std_pairs(reg_rows, sidx)
+            for term, trans, v, ln in std_bad[:10]:
+                out["warnings"].append("标准库引用无配对（告警）: %s「%s」档 %s（行 %d）" % (term, trans, v, ln))
+            if len(std_bad) > 10:
+                out["warnings"].append("…（其余 %d 条见清单）" % (len(std_bad) - 10))
     out["exit"] = 1 if out["hard"] else 0
     print(json.dumps(out, ensure_ascii=False, indent=1))
     return out["exit"]

@@ -572,6 +572,14 @@
 6. **`rules/pipeline.json` 登记同步**：`criteria_carrier.markdownlint.level` `warn`→`hard`（ADR-0121 §121 已定 lint-en 硬门），`advisory_note` 订正两面口径；`check stages` 绿。
 7. **证据**：`results/a2-3c-report.md` §7–§9、`results/a2-3c-patch-audit-esc.tsv`、`results/a2-3c-patch-audit-all.tsv`、`bin/a2_3c_audit_esc.py`、`bin/a2_3c_audit_all.py`。
 
+## 2026-12-13 — check_terms parity 收口（“四件真实缺口”之一）
+
+1. **`dangling` 口径分歧（Python 过时）**：Python `_first_exists` 用 ADR-0009 前口径（要求 `html/<ref>/` 目录），把 `<slug>.<base>` 补编引用（`carnap.inductive-logic` 等）全判悬空（15 条假阳性）；Rust 已按现行口径落 `html/<slug>/<base>.html`（含 legacy `supplement.html`）。**改 Python 对齐 Rust**，双实现 dangling 均 0。
+2. **接口面分歧（11 条告警差）**：Python `gate_json` 按 T091 设计只出登记册自洽／缺原文／dangling，不含审定／标准库配对（`audit_pairs` 面）；Rust `check terms` 全量输出。以 Rust 为现行命令面，给 `gate_json` 补齐 pair→lib→std（各前 10 条＋“其余 N 条”汇总），顺序与 Rust 一致。
+3. **重录快照**：`tools/golden/cases/check_terms/expected.json`（143 warnings）与 `check_terms_fixture/expected.json`（exit 1、3 warnings）按当前 Python 重录。
+4. **验证**：Python／Rust `check terms` 输出**逐字段全等**（`py==rust`）；`test_rust_parity` 32 项通过（3 skipped 既有）、`test_terms_parity` 与 `test_terms_fixture_parity` 绿；`sep golden --all` **34/37**（余 3 红：logic／punct／register audit）；`unittest` 门随 `test_terms_parity` 转绿。
+5. **余项**：“四件真实缺口”减为三件（logic audit／punct audit／register audit），三者均为 Python 基线与快照未同步（`@unittest.skip` 标注 073-C2 误报词表已改判定）。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

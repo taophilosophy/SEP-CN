@@ -191,4 +191,6 @@
 
 > 2026-12-13 rev 12：A2.3c 完成（A 组 29／39、合计 55／59）——用户裁定弃行内代码改反斜杠转义：`\<…\>` 两端成对，判据与 `en_lint::literal_tag_spans` 同源；45 件重生成，**html-purity 113→0、markdownlint 全库 0、en_lint 全库 0**；顺带修两处重生成回归（MD029 列表全 `1.`、MD051 转脚注引用）与三类判据分叉（尾管道不计、`\` 计宽、MD049 掩码）；reassemble parity 判据收窄；`cargo test` 499 passed、`check --all` 26/27（红项同 rev 11）。证据 `results/a2-3c-report.md`。
 
+> 2026-12-13 rev 13：**check_terms parity 收口**——“四件真实缺口”减为三件（logic／punct／register audit）。① Python `_first_exists` 对齐 ADR-0009 现行口径（`<slug>.<base>` → `html/<slug>/<base>.html`），15 条 dangling 假阳性归零；② `gate_json` 补齐审定／标准库配对与库名失实告警（pair→lib→std，与 Rust `audit_pairs` 同面同序）；③ `check_terms`／`check_terms_fixture` 快照按当前 Python 重录；④ Python／Rust 输出逐字段全等，`test_rust_parity` 32 项通过，**`sep check --all` 27/27 全绿**，`golden --all` 34/37。证据 `execution-log.md` 同日条。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
