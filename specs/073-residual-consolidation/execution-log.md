@@ -580,6 +580,13 @@
 4. **验证**：Python／Rust `check terms` 输出**逐字段全等**（`py==rust`）；`test_rust_parity` 32 项通过（3 skipped 既有）、`test_terms_parity` 与 `test_terms_fixture_parity` 绿；`sep golden --all` **34/37**（余 3 红：logic／punct／register audit）；`unittest` 门随 `test_terms_parity` 转绿。
 5. **余项**：“四件真实缺口”减为三件（logic audit／punct audit／register audit），三者均为 Python 基线与快照未同步（`@unittest.skip` 标注 073-C2 误报词表已改判定）。
 
+## 2026-12-14 — A0.0 四件缺口清零与裁定 5 实施
+
+1. **logic／punct／register 三件 parity**：根因是 **Python 三器从未接入误报词表**（`tools/data/inspection-false-positives.json`，Rust `checks::false_positives` 已读）。`axis_lib` 新增 `FalsePositives`（detector＋rule＋scope detail/line/any、rule `*` 通配、缺失/坏正则显式记 errors），三件 scan 接入并输出 `false_positive_list`；踩坑：词表用 POSIX 字符类 `[[:space:]]`，**Python `re` 不支持**（当字面类），加载时转 `\s` 等。三件双端**逐字段全等**，三处 `@unittest.skip` 解除。
+2. **裁定 5（跨页脚注）实施**：Zola 实测——主件脚注定义 id 是 **`note-N`**（`fn-` 前缀死锚）、补充件内 `[^note-N]` 无定义时原样输出字面、跨页链接 `../<letter>/<slug>.md#note-N` 是唯一可用形态。`fix_crossrefs` 增 `cross_page` 参数：本件有定义→同页（`#note-N`／`[^note-N]`），补充件无定义→跨页链接；`HREF_NOTES` 的 `#fn-note-N` 同步修正；补充件 md 首次接入 `fix_crossrefs`。Python `_fix_notes_links`／`fix_crossrefs` 同步。
+3. **验证**：`levinas.supplements` 1 行转跨页（目标达成）、`ibn-sina-logic` HTML 表→md 表＋`[^note-23]`、`levinas.md` 列表归一；**`sep check --all` 27/27、`test_rust_parity` 32/32（0 skipped）、en_lint 全库 0、真实 markdownlint 2,424 件 0、fidelity 0**；`cargo test` yuanwen::inline 12/12。
+4. **意义**：A0.0 登记的“四件真实 Rust 缺口”全部清零，92 件 ported Python 的删除障碍从“parity 未全等”收敛为**仅剩 A3.1 测试消费者**（67 个模块被 `tools/tests` import）。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

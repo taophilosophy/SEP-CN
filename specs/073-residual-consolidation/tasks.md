@@ -193,4 +193,6 @@
 
 > 2026-12-13 rev 13：**check_terms parity 收口**——“四件真实缺口”减为三件（logic／punct／register audit）。① Python `_first_exists` 对齐 ADR-0009 现行口径（`<slug>.<base>` → `html/<slug>/<base>.html`），15 条 dangling 假阳性归零；② `gate_json` 补齐审定／标准库配对与库名失实告警（pair→lib→std，与 Rust `audit_pairs` 同面同序）；③ `check_terms`／`check_terms_fixture` 快照按当前 Python 重录；④ Python／Rust 输出逐字段全等，`test_rust_parity` 32 项通过，**`sep check --all` 27/27 全绿**，`golden --all` 34/37。证据 `execution-log.md` 同日条。
 
+> 2026-12-14 rev 14：**A0.0 四件真实缺口清零**——① logic／punct／register 三件 parity 收口：Python 侧三器未接 `tools/data/inspection-false-positives.json` 误报词表，`axis_lib` 新增 `FalsePositives`（与 Rust `checks::false_positives` 同判据，含 POSIX 字符类转换坑），三件双端**逐字段全等**，三处 `@unittest.skip` 解除；② 裁定 5 实施：`fix_crossrefs` 增 `cross_page`（补充件 notes 链接转跨页 `../<letter>/<slug>.md#note-N`），`#fn-note-N` 修正为 `#note-N`（Zola 实测脚注 id），补充件接入该规则，Python 同步；`levinas.supplements`／`ibn-sina-logic` 重生成验证。**`sep check --all` 27/27、`test_rust_parity` 32/32（0 skipped）、en_lint／markdownlint／fidelity 全库 0**。证据 `execution-log.md` 同日条。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
