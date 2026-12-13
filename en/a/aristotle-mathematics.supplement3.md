@@ -38,29 +38,36 @@ Simple modern proof:
 
 > For *n* > 0,
 >
+>
 > > | *A*<sub>*n*</sub> | = | *A*<sub>*n-1*</sub> − *B*<sub>*n*</sub> |
 > > | ----------------- | - | --------------------------------------- |
 > > | | = | *A*<sub>*n−1*</sub> − *e* *A*<sub>*n-1*</sub> |
 > > | | = | *A*<sub>*n−1*</sub> (1−*e*) |
 > > | | = | *A*<sub>*0*</sub> (1-*e*)<sup>*n*</sup> |
 >
+>
 > Hence,
+>
 >
 > > | *B*<sub>*n*</sub> | = | *e* *A*<sub>*n−1*</sub> |
 > > | ----------------- | - | ----------------------- |
 > > | | = | *e* (1−*e*)<sup>*n−1*</sup> |
 >
+>
 > And,
+>
 >
 > > | *B*<sub>*0*</sub> + … + *B*<sub>*n*</sub> + … | = | *B*<sub>*0*</sub> + *e* *A*<sub>*0*</sub> (1-*e*)⁰ + … + *e* *A*<sub>*0*</sub> (1-*e*)<sup>*n-1*</sup> + … |
 > > | --------------------------------------------- | - | ---------------------------------------------------------------------------------------------------------- |
 > > | | = | *B*<sub>*0*</sub> + *e* *A*<sub>*0*</sub> [(1−*e*)<sup>*0*</sup> + … + (1−*e*)<sup>*n*−1</sup> + … ] |
+>
 >
 > Since 0 < *e* < 1, it follows that 0 < 1 − *e* < 1, while for 0 < *q* < 1,
 >
 > > 1 + *q* + … + *q*<sup>*n*</sup> + … = 1/(1−*q*).
 >
 > Hence,
+>
 >
 > > | *B*<sub>*0*</sub> + … + *B*<sub>*n*</sub> + … | = | *B*<sub>*0*</sub> + *e* *A*<sub>*0*</sub> (1/(1-(1-*e*)) |
 > > | --------------------------------------------- | - | -------------------------------------------------------- |
@@ -81,7 +88,7 @@ Euclid needs the series *A*, *A*<sub>*0*</sub>, …, *A*<sub>*n*</sub>, … to b
 Hence, we can have Aristotle's series described in two ways:
 
 1. **Convergent series by division**: We may start with *A* and take portions of *A*. Note that Aristotle uses ‘division’ instead of ‘subtraction’ because he conceives of the magnitude as being divided. The word does not mean ‘division’ in the sense of the arithmetic operation. The series *A*, *A*<sub>*0*</sub>, …, *A*<sub>*n*</sub>, … , approaches a point or a magnitude of less dimension than *A*
-2. **Convergent series by addition**: We may start with *B*<sub>*0*</sub> and add on the magnitudes *B*<sub>*n+1*</sub> that we take away from each *A*<sub>*n*</sub>. In other words, *C*<sub>*0*</sub>, … , *C*<sub>*n*</sub>, … converges on *A*, but never exceeds it.
+1. **Convergent series by addition**: We may start with *B*<sub>*0*</sub> and add on the magnitudes *B*<sub>*n+1*</sub> that we take away from each *A*<sub>*n*</sub>. In other words, *C*<sub>*0*</sub>, … , *C*<sub>*n*</sub>, … converges on *A*, but never exceeds it.
 
 It is also obvious, as Aristotle claims, that every convergent series by addition is identical with some convergent series by division.
 
@@ -98,7 +105,7 @@ Aristotle recognizes, but does not treat separately a corresponding **non-conver
 Aristotle distinguishes two further ways of looking at an infinite series.
 
 1. **The infinite series in potentiality**: The series is not actually ever completed. What make the series infinite is simply the fact that a next step in the series is always possible.
-2. **The infinite series in actuality**: We conceive of the series as completed.
+1. **The infinite series in actuality**: We conceive of the series as completed.
 
 When we combine the two notion of an infinite series by addition or by division with the notions of a potential or actual series to construct four notions of the infinite.
 

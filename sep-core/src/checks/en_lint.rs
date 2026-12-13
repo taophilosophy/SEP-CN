@@ -21,7 +21,14 @@ static EMPH_RE: LazyLock<FancyRegex> =
 static CODE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`+[^`]*`+").unwrap());
 static URL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"https?://[^\s)"]+"#).unwrap());
 static LINK_DEST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\]\([^)]*\)").unwrap());
-static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$[\s\S]*?\$\$|\$[^$\n]+\$").unwrap());
+static MATH_RE: LazyLock<Regex> = LazyLock::new(|| {
+    // `$…$`／`$$…$$` 与 `\(…\)`／`\[…\]`（en 行内数学两种定界并存）
+    Regex::new(r"\$\$[\s\S]*?\$\$|\$[^$\n]+\$|\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]").unwrap()
+});
+/// 反斜杠转义序列（`\_`、`\*`、`\<` 等）：被转义的字符是字面，不参与强调/纯度判据
+static ESCAPED_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\\.").unwrap());
+/// 裸上下标记法（`2^{ℵ_{α}}`、`ℵ_{δ}`）：数学下标不是强调
+static SUPSUB_BRACE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\^\{[^}]*\}|_\{[^}]*\}").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
     // CommonMark 标签语法：标签名＋属性名（字母/下划线/冒号起头）＋可选引号值；
     // `<this very thought won’t …>` 等不合法形态按字面文本，不判纯度。
@@ -115,12 +122,31 @@ fn split_known(
     (k, n)
 }
 
+/// 文本中“字面标签形态”的区间：匹配 CommonMark 标签语法且非白名单。
+/// 转换器（`yuanwen::inline`）与判据（`check_text`）共用，保证同源——
+/// 转换器所修的正是此处会判红的对象。
+pub(crate) fn literal_tag_spans(s: &str) -> Vec<std::ops::Range<usize>> {
+    TAG_RE
+        .captures_iter(s)
+        .filter_map(|c| {
+            let name = c.get(1)?.as_str().to_ascii_lowercase();
+            if INLINE_OK.contains(&name.as_str()) {
+                return None;
+            }
+            Some(c.get(0)?.range())
+        })
+        .collect()
+}
+
 fn mask_inline(line: &str) -> String {
-    // 代码、数学、URL、链接目标都不属文本层（MD049 不判 URL 下划线）。
+    // 代码、数学、URL、链接目标都不属文本层（MD049 不判 URL 下划线）；
+    // 最后剥反斜杠转义序列（`\_` 是字面下划线，不构成强调；`\<` 已转义不判纯度）。
     let line = CODE_RE.replace_all(line, " ");
     let line = URL_RE.replace_all(&line, " ");
     let line = LINK_DEST_RE.replace_all(&line, "]");
-    MATH_RE.replace_all(&line, " ").to_string()
+    let line = MATH_RE.replace_all(&line, " ");
+    let line = SUPSUB_BRACE_RE.replace_all(&line, " ");
+    ESCAPED_RE.replace_all(&line, " ").to_string()
 }
 
 /// 单文件判据（纯函数；不读盘、不查链接目标）。
@@ -181,7 +207,13 @@ pub fn check_text(md: &str, path: &str) -> Vec<Issue> {
             }
         }
         let masked = mask_inline(line);
-        if let Ok(Some(_)) = EMPH_RE.find(&masked) {
+        // Markdown 管道表格行内的 `_` 是字面（markdownlint 同判，073-A2.3b 判例）
+        let bare = trimmed.trim_start_matches('>').trim_start();
+        let pipe_row = bare.starts_with('|');
+        if !in_table
+            && !pipe_row
+            && let Ok(Some(_)) = EMPH_RE.find(&masked)
+        {
             issues.push(Issue {
                 path: path.to_string(),
                 line: no,
@@ -277,7 +309,10 @@ fn row_cells(line: &str) -> Option<(Vec<usize>, Vec<String>)> {
     let mut chars = body.chars().peekable();
     while let Some(ch) = chars.next() {
         if ch == '\\' {
+            // 反斜杠自身也占显示宽度（源文本宽度与转义语义无关；
+            // 漏计会让含 LaTeX `\alpha` 的表头整体低估，073-A2.3c 判例）
             cur.push(ch);
+            width += display_width(&ch.to_string());
             if let Some(n) = chars.next() {
                 cur.push(n);
                 width += display_width(&n.to_string());
@@ -399,7 +434,12 @@ fn check_md060(lines: &[&str], path: &str) -> Vec<Issue> {
                 }
             }
         }
-        if hp != dp {
+        // 与 markdownlint `aligned_delimiter` 同口径：只比**列间**管道的有效位置，
+        // 首尾管道不计（md060.mjs 的 tableCellDivider 不含首尾；尾管道恒等于行宽，
+        // 计入必误报，073-A2.3c 判例）。
+        let hp_mid = &hp[1..hp.len().saturating_sub(1)];
+        let dp_mid = &dp[1..dp.len().saturating_sub(1)];
+        if hp_mid != dp_mid {
             issues.push(Issue {
                 path: path.to_string(),
                 line: i + 2,
@@ -656,6 +696,18 @@ mod tests {
     fn md049_ignores_url_and_link_destination() {
         let md = "# T\n\nhttp://x.org/a_4_b/ 与 [x](http://y.org/c_5_d/)\n";
         assert!(!check_text(md, "x.md").iter().any(|i| i.rule == "MD049"));
+    }
+
+    #[test]
+    fn md049_ignores_escaped_underscores_math_and_pipe_tables() {
+        // 转义下划线（书名占位）、`\(…\)` 数学下标、管道表格内 `_` 均非强调
+        let md = "# T\n\n* \\_\\_\\_\\_, 1882\n\n\\(\\alpha_1\\) 与 `_x_`\n\n\
+                  | a | b |\n| --- | --- |\n| x\\_\\_ | y |\n\n\
+                  [^note-3]: 2^{ℵ_{α}} = ℵ_{α+1}\n";
+        let issues = check_text(md, "x.md");
+        assert!(!issues.iter().any(|i| i.rule == "MD049"), "{issues:?}");
+        // 真下划线强调仍判
+        assert!(check_text("# T\n\n_强调_\n", "x.md").iter().any(|i| i.rule == "MD049"));
     }
 
     #[test]

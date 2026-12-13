@@ -55,13 +55,13 @@ So far, we have considered four grounding claims, namely:
 
 Now, you might think there is something to grounding, yet at the same time, think that these claims aren’t true. As for the second and fourth examples above, perhaps there are no modes or conjunctive facts. But these are illustrative cases—these claims, whether true or not, help communicate the relevant notion of grounding and thus contribute to fixing the topic of discussion. Let’s try to get a better sense of what the range of illustrative cases looks like.
 
-While there are perhaps different ways of usefully typing illustrative cases, here we focus on three categories. Importantly, this taxonomy isn’t intended to be exhaustive, and it may be that these categories aren’t exclusive either. First, there are *metaphysical* cases, cases in which entities that $[P],$ $[P'],$ … concern are metaphysically linked with entities $[Q]$ concerns. Our initial example of the truckers picketing is such a case. In this case, [The truckers are picketing] concerns the property of picketing, and [The truckers are striking] concerns the property of striking. Plausibly, the property of striking is a functional property (a property whose nature is exhausted by its causal role), one functionally realized by the property of picketing on this occasion (as opposed to, say, the property of engaging in a work slowdown). The brittleness and mode examples look like metaphysical cases as well, where mereological realization and mode determination yoke the relevant entities in these cases, respectively. For other cases of this type, consider the following sentences, where "{Beijing}" refers to the set whose sole member is Beijing, and <The truck is red> refers to the proposition that the truck is red:
+While there are perhaps different ways of usefully typing illustrative cases, here we focus on three categories. Importantly, this taxonomy isn’t intended to be exhaustive, and it may be that these categories aren’t exclusive either. First, there are *metaphysical* cases, cases in which entities that $[P],$ $[P'],$ … concern are metaphysically linked with entities $[Q]$ concerns. Our initial example of the truckers picketing is such a case. In this case, [The truckers are picketing] concerns the property of picketing, and [The truckers are striking] concerns the property of striking. Plausibly, the property of striking is a functional property (a property whose nature is exhausted by its causal role), one functionally realized by the property of picketing on this occasion (as opposed to, say, the property of engaging in a work slowdown). The brittleness and mode examples look like metaphysical cases as well, where mereological realization and mode determination yoke the relevant entities in these cases, respectively. For other cases of this type, consider the following sentences, where "{Beijing}" refers to the set whose sole member is Beijing, and \<The truck is red\> refers to the proposition that the truck is red:
 
 * [Beijing exists] grounds [{Beijing} exists].
 * [The grains of sand exist] grounds [The heap of sand exists].
-* [The truck is red] grounds [<The truck is red> is true].
+* [The truck is red] grounds [\<The truck is red\> is true].
 
-Plausibly, Beijing stands in the set formation relation to {Beijing}, the grains of sand compose the heap, and the truck is a truthmaker for <The truck is red> (i.e., the former makes the latter true).
+Plausibly, Beijing stands in the set formation relation to {Beijing}, the grains of sand compose the heap, and the truck is a truthmaker for \<The truck is red\> (i.e., the former makes the latter true).
 
 Second, there are *logical* cases, grounding claims that correspond to certain logical inference rules, particularly introduction rules (cf. McSweeney 2020 and Merlo 2020)[^mcsweeney-2020][^merlo-2020]. Just which introduction rules are relevant here will depend, in part, upon whether grounding is worldly in nature (see §2.1 for discussion). The conjunctive case concerning the bowl being brittle and the truckers striking above is such a case, which of course corresponds to conjunction introduction. For other examples, consider the following two cases, which correspond to disjunction and existential introduction, respectively:
 
@@ -316,8 +316,8 @@ Turning to grounding-to-essence principles, some, such as Correia (2013)[^correi
 You might think that, if $[P]$, $[P'],$ … grounds $[Q],$ then part of what it is to $[Q]$ is that if $[P],$ $[P'],$ … obtains then $[Q]$ obtains. As Fine (2012a)[^fine-2012a] notes, however, there are potential counterexamples. While [Socrates is a philosopher] grounds [Someone is a philosopher], on the face of it no essential truth about the latter encodes information about Socrates in particular. One possibility is to weaken the proposal so that the essential truths may characterize either $[P],$ $[P'],$ … or $[Q]$. (A further consideration is whether we should understand this principle as allowing for the relevant essential truths to be irreducibly collective.) Fine (2012a)[^fine-2012a] takes a different route, claiming that, whenever some facts ground another fact, there will be some true generalization of this grounding connection that
 
 1. doesn’t mention the grounds;
-2. suffices, together with the grounds, for the grounded; and
-3. is an essential truth about the grounded.
+1. suffices, together with the grounds, for the grounded; and
+1. is an essential truth about the grounded.
 
 With respect to the case just mentioned, Fine proposes that this is the relevant generalization: for any *x*, if *x* is a philosopher, then [*x* is a philosopher] grounds [Someone is a philosopher]. Fine notes that this principle, if true, suggests a top-down approach to establishing what grounds what, one where we begin with those facts we take to be grounded and then work our way down to their grounds.
 
@@ -336,7 +336,7 @@ Returning to absolute fundamentality, you might worry that the above account lea
 With this in mind, we might revise the simple account of absolute fundamentality above as follows: to be fundamental is to be a member of some collection of facts, *F*, such that
 
 1. each fact among *F* is both ungrounded and grounds some fact; and
-2. facts among *F* ground all the grounded facts.
+1. facts among *F* ground all the grounded facts.
 
 We might wish to add further conditions ensuring that *F* is *minimal* (there is no proper sub-collection of *F* that grounds all the grounded facts) and *F* is *unique*—*F* is the only collection that satisfies these conditions. Another option is to interpret completeness (or unique minimal completeness) as being characteristic but not definitional of absolute fundamentality (Bennett 2017: Ch. 5)[^bennett-2017]. (Whether definitional or not, the grounding role that absolutely fundamental facts play potentially makes the cost of positing such facts worth paying—see Bliss 2019 for discussion.)[^bliss-2019] Still another option for the grounding theorist is to be a pluralist about notions of absolute fundamentality, characterizing independence, completeness, and perhaps further notions as well such as *ineliminability*, granting that they might (in special cases) pull apart. (See Raven 2016 for discussion of ineliminability in this context.)[^raven-2016]
 

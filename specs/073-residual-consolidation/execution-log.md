@@ -552,6 +552,16 @@
 5. **唯一红项归因（既有缺口，非本轮）**：`unittest` 红＝`test_rust_parity.test_terms_parity`。实测三方对照——Rust `dangling=0`／warnings 143，Python `dangling=15`／warnings 132，快照同 Python 旧值：① Rust 未实现 `dangling` 判据（Python 15 条）；② “审定引用无配对”告警 Rust 多 11 条（判据面分歧）。按 oracle 不可写原则**不重录快照掩盖**，维持登记于“四件真实缺口”清单。
 6. **证据**：`results/a2-2b-close-report.md`、`bin/a2_2b_e2e.py`；`rules/05/tools.md` 的 `summary_sync.py` 行同步为“已删、现为 `sep catalog`”。
 
+## 2026-12-13 — A2.3c HTML 纯度修复（反斜杠转义）
+
+1. **方案（用户裁定）**：弃行内代码，改反斜杠转义 `\<…\>`（两端成对）。四方案实测：命名实体 `&lt;` 破坏 I3（`lt`／`gt` 字母入字母多重集）；行内代码使含强调样本 `*b*` 变字面星号；数字实体与反斜杠均 I3 安全，反斜杠源码可读且 `en_lint` 天然放行（`\>` 破坏标签语法）。Zola／pandoc 双测渲染为普通文本、强调保留。
+2. **实现**：`en_lint::literal_tag_spans` 为判据单一来源，`inline::escape_literal_tags` 在 `unescape` 后调用；Python `yuanwen.py` 同步 `LITERAL_TAG_RE`／`_escape_literal_tags`。无需例外清单——含强调的 4 处本不在 113 内（不匹配标签语法，渲染不丢字）。
+3. **重生成**：写前前置门（`bin/a2_3c_precheck.py`）归一后比对，差异仅本次规则＋既有修正（引用标记、有序编号）；45 件 `--normalize --write`（`bin/a2_3c_regen.py`）。
+4. **两处回归（转换器层修复）**：MD029——列表被段落打断时递增编号违规，恢复全 `1.` 归一（Python `list_to_md` 同步）；MD051——`[note N](notes.html#note-N)` 改转脚注引用 `[^note-N]`（原 `#fn-note-N` 被判无效片段）。
+5. **判据分叉（既有缺陷，本轮暴露）**：`en_lint` 假红 310 处——MD060 尾管道计入位置比较（官方只比列间）、`row_cells` 漏计 `\` 自身宽度；MD049 未掩码转义下划线／`\(…\)` 数学／裸上下标／管道表格。修后 en_lint 全库 **0**，与 markdownlint 一致。上轮 A2.3b 同类修复未落进提交，教训：门面类改动收工须**全库复扫**并纳入提交。
+6. **验证**：html-purity 113→0；markdownlint en 2,422 件 0；en_lint 2,424 件 0；`cargo test` 499 passed；clippy／fmt 0；fidelity --gate 0；golden 33/37（4 红既有）；`sep check --all` 26/27（红项同 rev 11）。
+7. **证据**：`results/a2-3c-report.md`、`bin/a2_3c_precheck.py`、`bin/a2_3c_regen.py`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

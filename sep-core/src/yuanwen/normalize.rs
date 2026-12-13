@@ -100,12 +100,26 @@ fn normalize_list_markers(lines: &mut [String], fences: &[bool]) {
         if rest == "-" || rest.starts_with("- ") || rest.starts_with("-\t") {
             line.replace_range(pos..pos + 1, "*");
         }
+        // 有序列表归一为全 `1.`：MD029 `one_or_ordered` 下，列表一旦被段落/空行
+        // 打断，递增编号（`4.` 起头）即违规；全 1 与渲染编号一致，且与旧盘面
+        // 历史形态相同（073-A2.3c 判例，2026-12-13）。
+        let rest = &line[pos..];
+        let digits = rest.bytes().take_while(|b| b.is_ascii_digit()).count();
+        let ol_digits = if digits > 0 && digits + 1 < rest.len() {
+            let b = rest.as_bytes();
+            if (b[digits] == b'.' || b[digits] == b')') && (b[digits + 1] == b' ' || b[digits + 1] == b'\t') {
+                Some(digits)
+            } else {
+                None
+            }
+        } else {
+            None
+        };
+        if let Some(d) = ol_digits {
+            line.replace_range(pos..pos + d, "1");
+        }
     }
 }
-
-// 有序列表编号不在此改写：转换器（list.rs）已按列表顺序输出 1./2./3.，满足
-// MD029 “one_or_ordered”；旧实现把每项强改为 1.，与 Python 及 en/ 镜像的顺序
-// 编号不一致（073-A2.3b 判例，2026-12-12）。
 
 fn normalize_link_labels(lines: &mut [String], fences: &[bool]) {
     for (i, line) in lines.iter_mut().enumerate() {
@@ -991,6 +1005,17 @@ mod tests {
     #[test]
     fn list_marker_to_asterisk() {
         assert_eq!(normalize_markdown("- a\n  - b\n"), "* a\n  * b");
+    }
+
+    #[test]
+    fn ordered_list_markers_become_one() {
+        // MD029 one_or_ordered：列表被段落打断时递增编号违规，统一为全 1
+        assert_eq!(
+            normalize_markdown("1. a\n2. b\n   3) c\n10.\tt\n"),
+            "1. a\n1. b\n   1) c\n1.\tt"
+        );
+        // 正文里的年份等非列表形态不动
+        assert_eq!(normalize_markdown("in 2020. Text"), "in 2020. Text");
     }
 
     #[test]

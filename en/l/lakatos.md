@@ -148,12 +148,12 @@ Secondly the hard core theses *by themselves* are often devoid of empirical cons
 
 What happens when refutation strikes, that is when the hard core in conjunction with the auxiliary hypotheses entails empirical predictions which turn out to be false? What we have essentially is a *modus tollens* argument in which science supplies one of the premises and nature (plus experiment and observation) supplies the other:
 
-1. If <hard core plus auxiliary hypotheses>, then *O* (where *O* represents some observation statement);
-2. Not-*O* (Nature shouts “no”: the predictions don’t pan out);
+1. If \<hard core plus auxiliary hypotheses\>, then *O* (where *O* represents some observation statement);
+1. Not-*O* (Nature shouts “no”: the predictions don’t pan out);
 
 Therefore
 
-1. Not <hard core plus auxiliary hypotheses>.
+1. Not \<hard core plus auxiliary hypotheses\>.
 
 But logic leaves us with a choice. The *conjunction* of the hard core plus the auxiliary hypotheses has to go, but we can retain either the hard core or the auxiliary hypotheses. What Lakatos calls *the negative heuristic* of the research programme, bids us retain the hard core but modify the auxiliary hypotheses:
 

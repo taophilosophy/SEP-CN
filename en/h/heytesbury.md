@@ -394,7 +394,7 @@ Bradwardine, Thomas | [Burley \[Burleigh\], Walter](../b/burley.md) | [consequen
 
 [^note-16]: Weisheipl claims that Heytesbury accepted Ockham’s view of simple supposition based on indirect evidence (Weisheipl 1968: 198)[^weisheipl-1968]. See Read 2023 for more details concerning scholastic views of simple supposition.
 
-[^note-17]: Courtenay mentions that Heytesbury is often listed among the members of “the English school of nominalism” (2008: 107). Sylla is more specific, linking Heytesbury’s nominalist to “ontological minimalism, namely the view that many nouns correspond to mental concepts and not to something existing in the external world” (2000: 456–457), rather than to a specific theory of abstract objects. To mention a medieval witness, Simon de Lendenaria confronts “via realis” with “via ¨Hent<isberi>” and relates such an interpretation to the debates on whether number is objectively different from the things which are counted and whether there is an objective difference between “permanent” and “successive” objects (1494: fol. 171vb, 174ra and 180ra).
+[^note-17]: Courtenay mentions that Heytesbury is often listed among the members of “the English school of nominalism” (2008: 107). Sylla is more specific, linking Heytesbury’s nominalist to “ontological minimalism, namely the view that many nouns correspond to mental concepts and not to something existing in the external world” (2000: 456–457), rather than to a specific theory of abstract objects. To mention a medieval witness, Simon de Lendenaria confronts “via realis” with “via ¨Hent\<isberi\>” and relates such an interpretation to the debates on whether number is objectively different from the things which are counted and whether there is an objective difference between “permanent” and “successive” objects (1494: fol. 171vb, 174ra and 180ra).
 
 [^note-18]: To be sure, *proprietates terminorum* is not the only solution to these problems available in fourteenth-century logic. As opposed to the bottom-up theories of *suppositio*, the top-down quasi-inferentialist approach (which Heytesbury adopts in, e.g., [SophAs] 402) resulted in the genre of “*probationes terminorum*” (cf. de Rijk 1982)[^rijk-1982].
 
@@ -460,7 +460,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^note-45]: The Latin reads:
 
-> *Item sequitur, quod cum mobile aliquod ab aliquo gradu exclusive ad alium gradum inclusive vel exclusive intendat motum suum uniformiter, quod ipsum plus pertransibit quam subduplum ad illud quod ipsum uniformiter pertransiret in aequali tempore secundum istum gradum ad quem stabit intensio sui motus, quia totus ille motus correspondebit <gradui> suo medio qui maior est quam subduplus ad gradum terminantem illam latitudinem acquirendam.* (DML 2020: § 28, 272)
+> *Item sequitur, quod cum mobile aliquod ab aliquo gradu exclusive ad alium gradum inclusive vel exclusive intendat motum suum uniformiter, quod ipsum plus pertransibit quam subduplum ad illud quod ipsum uniformiter pertransiret in aequali tempore secundum istum gradum ad quem stabit intensio sui motus, quia totus ille motus correspondebit \<gradui\> suo medio qui maior est quam subduplus ad gradum terminantem illam latitudinem acquirendam.* (DML 2020: § 28, 272)
 
 [^note-46]: The Latin reads:
 

@@ -48,7 +48,7 @@ The Open Future response raises further questions about the correct way to link 
 
 Tensed Proposition: “Sullivan is eating a burrito”.
 
-Tenseless Proposition: “Sullivan eats a burrito at <insert present time stamp>”.
+Tenseless Proposition: “Sullivan eats a burrito at \<insert present time stamp\>”.
 
 The tensed proposition will no longer be true when Sullivan finishes her lunch. So it has, at best, a temporary truth value. The tenseless proposition expresses something like “Sullivan eats a burrito at 3pm on July 20th 2019”. That proposition is always true.
 
@@ -175,7 +175,7 @@ There is, however, a natural three-dimensionalist response to this argument. It 
 **The Tensed Conception of Semantics**
 
 1. Propositions have truth values at times rather than *simpliciter* and can, in principle, change their truth values over time.
-2. We cannot eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
+1. We cannot eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
 
 On this view, a sentence like “Sullivan is eating a burrito” expresses a proposition that used to be true, but is false now.
 
@@ -184,7 +184,7 @@ The alternative to the tensed conception of semantics is *the tenseless concepti
 **The Tenseless Conception of Semantics**
 
 1. Propositions have truth values *simpliciter* rather than at times, and so cannot change their truth values over time.
-2. We can in principle eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
+1. We can in principle eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
 
 Consideration of Lewis’s argument from temporary intrinsics has shown that a three-dimensionalist should probably endorse the tensed conception of semantics, in order to account for changing truths about the world and its objects. And once we have seen this, it also becomes clear that A-theorists, presentists, and proponents of the growing block theory all have similar reasons for adopting the tensed conception of semantics. For the A-theorist is committed to there being changing truths about which times and events are future, which are present, and which are past; and presentists and growing block theorists are both committed to there being changing truths about what exists.
 
@@ -199,11 +199,11 @@ The guiding thought behind the Static Theory of Time is that time is like space.
 **The Static Theory of Time**
 
 1. The universe is spread out in four similar dimensions, which together make up a unified, four-dimensional manifold, appropriately called *spacetime*.
-2. Any physical object that is located at different times has a different temporal part for each moment at which it is located.
-3. There are no genuine and irreducible A-properties; all talk that appears to be about A-properties can be correctly analyzed in terms of B-relations. Likewise, the temporal facts about the world include facts about B-relations, but they do not include any facts about A-properties.
-4. The correct ontology does not change over time, and it always includes objects from every region of spacetime.
-5. Propositions have truth values *simpliciter* rather than at times, and so cannot change their truth values over time. Also, we can in principle eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
-6. There is no dynamic aspect to time; time does not pass.
+1. Any physical object that is located at different times has a different temporal part for each moment at which it is located.
+1. There are no genuine and irreducible A-properties; all talk that appears to be about A-properties can be correctly analyzed in terms of B-relations. Likewise, the temporal facts about the world include facts about B-relations, but they do not include any facts about A-properties.
+1. The correct ontology does not change over time, and it always includes objects from every region of spacetime.
+1. Propositions have truth values *simpliciter* rather than at times, and so cannot change their truth values over time. Also, we can in principle eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
+1. There is no dynamic aspect to time; time does not pass.
 
 Static Theorists of course admit that time *seems* special to us, and that it seems to pass. But they insist that this is just a feature of consciousness—of how we perceive the world—and not a feature of reality that is independent of us.
 
@@ -212,11 +212,11 @@ The second of the main ways of thinking about time is the Dynamic Theory of Time
 **The Dynamic Theory of Time**
 
 1. The universe is spread out in the three dimensions of physical space, and time, like modality, is a completely different kind of dimension from the spatial dimensions.
-2. Any physical object that is located at different times is wholly present at each moment at which it is located.
-3. There are genuine and irreducible A-properties, which cannot be correctly analyzed in terms of B-relations. The temporal facts about the world include ever-changing facts involving A-properties, including facts about which times are past, which time is present, and which times are future.
-4. The correct ontology changes over time, and it is always true that only present objects exist.
-5. Propositions have truth values at times rather than *simpliciter* and can, in principle, change their truth values over time. Also, we cannot eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
-6. The passage of time is a real and mind-independent phenomenon.
+1. Any physical object that is located at different times is wholly present at each moment at which it is located.
+1. There are genuine and irreducible A-properties, which cannot be correctly analyzed in terms of B-relations. The temporal facts about the world include ever-changing facts involving A-properties, including facts about which times are past, which time is present, and which times are future.
+1. The correct ontology changes over time, and it is always true that only present objects exist.
+1. Propositions have truth values at times rather than *simpliciter* and can, in principle, change their truth values over time. Also, we cannot eliminate verbal tenses like *is*, *was*, and *will be* from an ideal language.
+1. The passage of time is a real and mind-independent phenomenon.
 
 Opponents of the Dynamic Theory (and sometimes proponents as well) like to characterize the theory using the metaphor of a moving spotlight that slides along the temporal dimension, brightly illuminating just one moment of time, the present, while the future is a foggy region of potential and the past is a shadowy realm of what has been. The moving spotlight is an intuitively appealing way to capture the central idea behind the Dynamic Theory, but in the end, it is just a metaphor. What the metaphor represents is the idea that A-properties like *being future*, *being present*, and *being past* are objective and metaphysically significant properties of times, events, and things. Also, the metaphor of the moving spotlight represents the fact that, according to the Dynamic Theory, each time undergoes a somewhat peculiar but inexorable process, sometimes called *temporal becoming*. It goes from being in the distant future to the near future, has a brief moment of glory in the present, and then recedes forever further and further into the past.
 
@@ -271,7 +271,7 @@ According to standard presentations of special relativity, there is no fact of t
 A different way of describing the relativity of simultaneity involves the combination of two claims:
 
 1. the claim that whether two spatially separated events happen at the same time depends on the reference frame you use to describe them, and
-2. the claim that no reference frame is privileged.
+1. the claim that no reference frame is privileged.
 
 This way of putting the relativity of simultaneity requires a new bit of technical jargon: the notion of a reference frame. For our purposes, a *reference frame* is nothing more than a coordinate system that is used to identify the same point in space at different times. Someone on a steadily moving train, for instance, will naturally use a reference frame that is different from someone who is standing on the station platform, since it is natural for the person on the train to think of themselves as stationary, while for the person on the platform it seems obvious that they are moving.
 

@@ -1,0 +1,67 @@
+# A2.3c HTML 纯度修复（反斜杠转义）报告（2026-12-13）
+
+- 任务：073-A2.3c。用户 2026-12-13 裁定：弃行内代码方案，改**反斜杠转义**。
+- 结论：**完成**。113 处→0；真实 markdownlint 全库 0 issue；顺带修复 2 处重生成回归与 3 类判据分叉。
+
+## 1 缺陷与方案
+
+上游以 HTML 实体 `&lt;life&gt;`、`&lt;dicendum&gt;` 写的**字面尖括号**，解码后成 CommonMark 标签形态。Zola 0.23.6 实测输出 `<p>… <life is good> …</p>`——未知元素被浏览器丢弃，**正文文字真丢失**。
+
+四方案实测（I3 字母多重集、markdownlint 0.42.2、Zola 渲染、pandoc 两方言）：
+
+| 表示 | I3 | 渲染 | 含强调样本 |
+| ---- | ---- | ---- | ---- |
+| 裸 `<…>`（修复前） | 基准 | **丢字** | 斜体保留 |
+| 命名实体 `&lt;` | **+lt/gt 字母，破坏** | 普通文本 | 保留 |
+| 数字实体 `&#60;` | 不变 | 普通文本 | 保留 |
+| 行内代码 | 不变 | 等宽，`*b*` 变字面星号 | **回归** |
+| **反斜杠 `\<…\>`（采用）** | **不变**（反斜杠非字母） | 普通文本 | **保留** |
+
+用户裁定行内代码后改提“只给 < 和 > 加转义”，实测反斜杠方案在三项上均优于行内代码，且 `en_lint` 天然放行（`\>` 破坏标签语法）。**必须两端成对**：只转 `<` 仍被判纯度红（实测），恰好当“成对”守卫。
+
+另核实：`{ancient-political}` 类 4 处含强调样本**本不在 113 内**（不匹配 CommonMark 标签语法，渲染也不丢字），故转义方案**无需任何例外清单**。
+
+## 2 实现
+
+- `en_lint::literal_tag_spans`：新 `pub(crate)` 判据函数（TAG_RE ＋ INLINE_OK 白名单），转换器与判据共用——**转换器所修的正是判据所判的对象**。
+- `inline::escape_literal_tags`：`unescape` 与空白折叠之后、数学占位恢复之前调用；非白名单标签形态两端加 `\`，前导反斜杠奇偶判定（`\<` 已转义不重复）。
+- Python `tools/yuanwen.py` 同步：`LITERAL_TAG_RE` ＋ `_escape_literal_tags`，同规则同位置。
+- 单测：`literal_angle_brackets_escaped`（含“不匹配语法不处理”与白名单反例）。
+
+## 3 重生成与两处回归修复
+
+写前前置门（`bin/a2_3c_precheck.py`）：42 主 slug＋补充件逐件 dry-run，归一后与盘面比较——差异仅限本次规则＋转换器既有修正（引用标记补齐、有序编号），全过后 45 件 `--normalize --write` 重生成（`bin/a2_3c_regen.py`）。
+
+重生成暴露两处真实回归，均在转换器层修复（禁手改 en）：
+
+| 回归 | 定性 | 修法 |
+| ---- | ---- | ---- |
+| MD029 有序列表（`ibn-rushd-natural` 6 处） | 列表被段落打断时递增编号违规（配置 `one_or_ordered`） | `normalize_list_markers` 恢复全 `1.` 归一；Python `list_to_md` 同步 |
+| MD051 脚注回指（`fundamentality` 1 处） | `[note N](notes.html#note-N)` 被转 `#fn-note-N`，markdownlint 判无效片段 | `fix_crossrefs` 改为转脚注引用 `[^note-N]`（渲染器自生成回链）；Python `_fix_notes_links` 同步 |
+
+## 4 判据分叉修复（既有缺陷，本轮暴露）
+
+复扫发现 `en_lint` 与真实 markdownlint 分叉 310 处假红（上轮 `a2-lint-supplement-scan` 报 0，属分批扫描漏报）。三类根因：
+
+1. **MD060 尾管道**（257 处）：`row_cells` 把行首行尾管道都放进位置表，尾管道恒等于行宽，表头与分隔行必然不等。官方 `md060.mjs` 的 `aligned_delimiter` **只比列间管道**（`tableCellDivider` 不含首尾）。
+2. **MD060 反斜杠宽度**（190 处）：`row_cells` 转义分支漏计 `\` 自身显示宽度，含 LaTeX 的表头整体低估。
+3. **MD049 误报**（53 处）：转义下划线（`\_\_\_\_` 书名占位）、`\(…\)`／`\[…\]` 数学、裸上下标 `2^{ℵ_{α}}`、URL 内转义、管道表格内 `_` 均非强调。
+
+修法：位置比较收窄为中间管道；`\` 计宽；掩码补 `ESCAPED_RE`、数学两定界、`SUPSUB_BRACE_RE`；MD049 跳过 HTML 表格与管道表格行。新增回归测试 `md049_ignores_escaped_underscores_math_and_pipe_tables`。
+
+## 5 验证
+
+- `html-purity`：113→**0**（全库 2,424 件分批复扫）。
+- 真实 markdownlint 0.42.2：en 全库 2,422 件 **0 issue**。
+- `en_lint` 全库：**0 issue**（2,424 件分批；判据与 markdownlint 完全一致）。
+- `cargo test --locked --lib`：**499 passed, 0 failed**（`en_lint` 27、`yuanwen` 76、`reassemble` parity ok）。
+- `cargo clippy --all-targets -- -D warnings -D unsafe_code`：0；`cargo fmt --all -- --check`：0。
+- `sep check fidelity --gate`：exit 0、issues 0。
+- `sep golden --all`：33/37（4 红为既有登记缺口：logic／punct／register audit、check_terms；本轮未新增）。
+- `reassemble` parity：判据收窄（夹具为 Python 历史输出、oracle 不可写；两侧把奇数反斜杠后的 `<`／`>` 归一后严格比，其余差异照判）。
+
+## 6 余项
+
+1. `rules/pipeline.json` 的 markdownlint 登记仍 `warn`（与 12-08 硬门裁定不一致），待 ADR。
+2. `check_terms` parity 既有缺口（`dangling` 未实现 15 条、审定配对告警多 11 条），未重录快照。
+3. 上轮 A2.3b 的三项判据修复（尾管道、反斜杠宽度、MD049 掩码）当时未落进提交，本轮补落——说明“提交后复扫全库”应作为门面类改动的收工硬步骤。

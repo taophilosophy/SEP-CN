@@ -101,8 +101,8 @@ Finally, it is obvious from his account in E 5 that Kilwardby is opposing contem
 First, according to Kilwardby, such a theory claims that there is one last form which is the perfection of the composite; second, that all the other forms informing matter would be corrupted by this perfective form, hence, only one form would remain in the whole composite; third, that one and the same form is responsible for all the operations the being performs. Kilwardby argues against this theory—which resembles but is not to be identified with any of the theories presented in E 5—with an array of objections, of which the most relevant are:
 
 1. to have a perfection corrupting rather than perfecting that which it is supposed to perfect makes not only useless the work of nature in producing those forms, but it also leaves unaccounted for how the parts of the body remain the same if everything is corrupted down to prime matter[^note-6];
-2. if the human composite is constituted only by prime matter (*materia nuda*) and the last form (intellective), then how can we account for transubstantiation, incarnation, and resurrection?
-3. if the same (intellective) form performs all the operations, it means that the intellective soul operates both through bodily organs (as in digesting and perceiving) and without bodily organs (as in understanding). Moreover, this constitutes, according to Kilwardby, a violation of the Aristotelian principle according to which the diversity of objects implies a diversity of powers which implies a diversity of forms.
+1. if the human composite is constituted only by prime matter (*materia nuda*) and the last form (intellective), then how can we account for transubstantiation, incarnation, and resurrection?
+1. if the same (intellective) form performs all the operations, it means that the intellective soul operates both through bodily organs (as in digesting and perceiving) and without bodily organs (as in understanding). Moreover, this constitutes, according to Kilwardby, a violation of the Aristotelian principle according to which the diversity of objects implies a diversity of powers which implies a diversity of forms.
 
 Kilwardby concludes that such a position is incomprehensible and leads to major philosophical and theological difficulties; it should therefore be avoided.
 
@@ -464,7 +464,7 @@ Time, hence, is dependent for its definition on motion (NSLP 7, 54). The continu
 
 [^note-11]: The ontology of species is a problematic and controversial aspect of medieval theories of perception and cannot be analyzed here. Kilwardby does not go into much detail on the subject, but this absence seems to be more motivated by a lack of doubts than by lack of clarity.
 
-[^note-12]: “Si quis requirit hic cuiusmodi corpus est iste spiritus qui est per se et primum instrumentum animae, <dicendum> quod sit corpus compositum ex quattuor elementis ita quod ex subtilissimis eorum partibus et summe defecatis, adeo ut non sit iste spiritus corpus per se uisibile.” DSF 174, 95.31–4. See Lewry 1983a, and Veenstra 2004.
+[^note-12]: “Si quis requirit hic cuiusmodi corpus est iste spiritus qui est per se et primum instrumentum animae, \<dicendum\> quod sit corpus compositum ex quattuor elementis ita quod ex subtilissimis eorum partibus et summe defecatis, adeo ut non sit iste spiritus corpus per se uisibile.” DSF 174, 95.31–4. See Lewry 1983a, and Veenstra 2004.
 
 [^note-13]: The argument rests on two assumptions: (i) different species cannot exist in different intellects and still represent (*indicare*) one and the same thing; (ii) the same species cannot be present in numerically distinct intellects (QLIIS 78, 215).
 

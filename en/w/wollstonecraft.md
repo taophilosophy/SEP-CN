@@ -216,7 +216,7 @@ The following is a selection. Note also, the introductions to the various editio
 
 [^hints-nd]: *Hints.*
 
-[^edited-1995-3]: Edited by Sylvana Tomaselli in <A Vindication of the Rights of Men with A Vindication of the Rights of Woman and Hints>. Cambridge: Cambridge University Press, 1995.
+[^edited-1995-3]: Edited by Sylvana Tomaselli in \<A Vindication of the Rights of Men with A Vindication of the Rights of Woman and Hints\>. Cambridge: Cambridge University Press, 1995.
 
 [^emigrants-1794]: *The Emigrants, &c., or: The History of an Expatriated Family, Being a Delineation of English Manners, Drawn from Real Character, written in America*, by G. Imlay, esq., Dublin: C. Brown, 1794.
 

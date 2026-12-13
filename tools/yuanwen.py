@@ -354,6 +354,30 @@ IMPLIED_END_RE = re.compile(
     re.I)
 # HTML 标签形态（浏览器一致语义）：<name 后随空白/></；<y 是数学比较不是标签
 TAGLIKE_RE = re.compile(r'</?[a-zA-Z][a-zA-Z0-9]*(?:[\s/>]|$)')
+# 073-A2.3c：CommonMark 会当标签吞掉的严格标签语法（与 Rust en_lint::TAG_RE 同源）
+LITERAL_TAG_RE = re.compile(
+    r'</?([A-Za-z][A-Za-z0-9-]*)'
+    r'(?:\s+[A-Za-z_:][A-Za-z0-9_.:-]*(?:\s*=\s*(?:[^"\'<>`\s]+|\'[^\']*\'|"[^"]*"))?)*'
+    r'\s*/?>'
+)
+INLINE_OK_TAGS = ('sub', 'sup', 'br', 'wbr', 'span', 'img')
+
+
+def _escape_literal_tags(s):
+    """文本层字面标签（上游 `&lt;…&gt;` 实体解码所得）两端加反斜杠，渲染为
+    字面尖括号而非被 CommonMark 当 HTML 吞掉。判据与 Rust
+    `checks::en_lint::literal_tag_spans` 同源（073-A2.3c）。"""
+    def _repl(m):
+        if m.group(1).lower() in INLINE_OK_TAGS:
+            return m.group(0)
+        lead = 0
+        i = m.start() - 1
+        while i >= 0 and s[i] == '\\':
+            lead += 1
+            i -= 1
+        head = '\\' if lead % 2 == 0 else ''
+        return head + m.group(0)[:-1] + '\\>'
+    return LITERAL_TAG_RE.sub(_repl, s)
 # SEP 用 <!--pdf include <table>…--> / <!--pdf exclude begin--> 注释开关
 # 切换 PDF/HTML 两版内容；正确闭合的注释须在切块前剥除，否则切分器会把
 # 注释里的标签当真块（编辑性注释政策一贯为丢弃）
@@ -1047,6 +1071,8 @@ def inline_to_md(html, slug=None):
     s = re.sub(r'<[^>]+>', '', s)
     s = unescape(s)
     s = re.sub(r'[ \t\r\n\f\v]+', ' ', s).strip()
+    # 073-A2.3c：真标签已在上一步剥除，此处的 <…> 均来自上游实体（字面尖括号）
+    s = _escape_literal_tags(s)
     for idx, val in enumerate(store):
         # 恢复的数学内容：实体解码 + 定界符统一为 LaTeX（$…$ / $$…$$）；
         # sub/sup 已在占位前转纯文本。内部空白折叠为单空格（LaTeX 语义
@@ -1268,7 +1294,7 @@ def list_to_md(inner, ordered, slug, indent=0):
     out = []
     pad = ' ' * indent
     items = re.split(r'<li[^>]*>', inner, flags=re.I)[1:]
-    for idx, it in enumerate(items, 1):
+    for it in items:
         it = re.sub(r'</li>\s*$', '', it.strip(), flags=re.I)
         sub = ''
         sm = re.search(r'(<ul[^>]*>.*</ul>|<ol[^>]*>.*</ol>)\s*$', it, re.S | re.I)
@@ -1279,7 +1305,9 @@ def list_to_md(inner, ordered, slug, indent=0):
             sub = '\n' + list_to_md(re.sub(r'(?:(?:^<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$))', '', sub_html,
                                            count=1, flags=re.I),
                                     sub_o, slug, indent + 2)
-        marker = ('%d. ' % idx) if ordered else '- '
+        # 有序列表统一 `1. `（MD029 one_or_ordered：列表被段落打断时递增编号违规；
+        # 与 Rust normalize 同规则，073-A2.3c 判例）
+        marker = '1. ' if ordered else '- '
         segs = _split_tables(it)
         if not any(t for t, _ in segs):
             out.append(('%s%s%s' % (pad, marker, inline_to_md(it, slug))) + sub)
@@ -2067,7 +2095,9 @@ def _en_index():
 
 
 def _fix_notes_links(md):
-    """表格/原生 HTML 里的 notes.html#note-N → Zola 脚注定义锚点 #fn-note-N。
+    """表格/原生 HTML 里的 notes.html#note-N → Zola 脚注定义锚点 #fn-note-N；
+    正文整链接 `[note N](notes.html#note-N)` → 脚注引用 `[^note-N]`（渲染器自生成
+    回链，markdownlint 的 MD051 不以裸 fragment 判无效；073-A2.3c 判例）。
 
     正文 <sup> 引用已由 inline_to_md 转成 [^note-N]；原样透传的 HTML 表格不经过
     该分支（buddhism-tiantai 判例），这里按“同名脚注定义存在”才改，避免悬空。
@@ -2083,10 +2113,10 @@ def _fix_notes_links(md):
 
     def md_repl(m):
         ref = repl(m.group(1))
-        return '](#fn-%s)' % ref if ref else m.group(0)
+        return '[^%s]' % ref if ref else m.group(0)
 
     md = re.sub(r'href="notes\.html#(note-[A-Za-z0-9_-]+)"', html_repl, md)
-    return re.sub(r'\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)', md_repl, md)
+    return re.sub(r'\[[^\]]*\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)', md_repl, md)
 
 
 def _fix_entry_links(md):

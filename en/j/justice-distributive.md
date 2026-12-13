@@ -139,8 +139,8 @@ Another complaint against welfarism is that it ignores, and in fact cannot even 
 The various proposed [desert](../d/desert.md)-based principles of distribution differ primarily according to what they identify as the basis for deserving. While Aristotle proposed virtue, or moral character, to be the best desert-basis for economic distribution, contemporary desert theorists have proposed desert-bases that are more practically implemented in complex modern societies. Most contemporary desert theorists have pursued John Locke’s lead in this respect. Locke argued people deserve to have those items produced by their toil and industry, the products (or the value thereof) being a fitting reward for their effort (see Miller 1989)[^miller-1989]. Locke’s underlying idea was to guarantee to individuals the fruits of their own labor and abstinence. Most contemporary proposals for desert-bases fit into one of three broad categories:
 
 1. Contribution: People should be rewarded for their work activity according to the value of their contribution to the social product. (Miller 1976, Miller 1989, Riley 1989)[^miller-1989][^miller-1976][^riley-1989]
-2. Effort: People should be rewarded according to the effort they expend in their work activity (Sadurski 1985a,b, Milne 1986)[^milne-1986][^sadurski-1985a].
-3. Compensation: People should be rewarded according to the costs they incur in their work activity (Dick 1975, Lamont 1997)[^dick-1975][^lamont-1997].
+1. Effort: People should be rewarded according to the effort they expend in their work activity (Sadurski 1985a,b, Milne 1986)[^milne-1986][^sadurski-1985a].
+1. Compensation: People should be rewarded according to the costs they incur in their work activity (Dick 1975, Lamont 1997)[^dick-1975][^lamont-1997].
 
 According to the contemporary desert theorist, people freely apply their abilities and talents, in varying degrees, to socially productive work. People come to deserve varying levels of income by providing goods and services desired by others (Feinberg 1970)[^feinberg-1970]. Distributive systems are just insofar as they distribute incomes according to the different levels earned or deserved by the individuals in the society for their productive labors, efforts, or contributions.
 
@@ -166,9 +166,11 @@ Nozick proposes a 3-part “Entitlement Theory”.
 
 > If the world were wholly just, the following definition would exhaustively cover the subject of justice in holdings:
 >
+>
 > 1. A person who acquires a holding in accordance with the principle of justice in acquisition is entitled to that holding.
-> 2. A person who acquires a holding in accordance with the principle of justice in transfer, from someone else entitled to the holding, is entitled to the holding.
-> 3. No one is entitled to a holding except by (repeated) applications of (a) and (b).
+> 1. A person who acquires a holding in accordance with the principle of justice in transfer, from someone else entitled to the holding, is entitled to the holding.
+> 1. No one is entitled to a holding except by (repeated) applications of (a) and (b).
+>
 >
 > The complete principle of distributive justice would say simply that a distribution is just if everyone is entitled to the holdings they possess under the distribution (Nozick, p.151).
 
@@ -179,10 +181,10 @@ The obvious objection to this claim is that it is not clear why the first people
 Will Kymlicka has given a summary of the steps in Nozick’s self-ownership argument:
 
 1. People own themselves.
-2. The world is initially unowned.
-3. You can acquire absolute rights over a disproportionate share of the world, if you do not worsen the condition of others.
-4. It is relatively easy, without worsening the condition of others, to acquire absolute rights over a disproportionate share of the world. Therefore:
-5. Once private property has been appropriated, a free market in capital and labor is morally required (Kymlicka 1990, p. 112)[^kymlicka-1990][^kymlicka-1990-2].
+1. The world is initially unowned.
+1. You can acquire absolute rights over a disproportionate share of the world, if you do not worsen the condition of others.
+1. It is relatively easy, without worsening the condition of others, to acquire absolute rights over a disproportionate share of the world. Therefore:
+1. Once private property has been appropriated, a free market in capital and labor is morally required (Kymlicka 1990, p. 112)[^kymlicka-1990][^kymlicka-1990-2].
 
 The assessment of this argument is quite complex, but the difficulties mentioned above with the proviso call into question claims (3) and (4). The challenge for libertarians then is to find a plausible reading of (3) which will yield (4). Moreover, Nozick extends the operation of the proviso to apply both to acquisitions and transfers, compounding the problem (Nozick, 1974, p. 174)[^nozick-1974].
 

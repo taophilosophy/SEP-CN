@@ -220,7 +220,7 @@ Apart from the relatively rare explicit citations from the *Purifications*, scho
 > * Thousands of them, asking where is the road to benefit:
 > * Some of them desire prophecies, others ask to hear,
 > * For illnesses of all kinds, a healing utterance,
-> * Pierced for a long time by terrible <pains>. (B 112 = D 4)
+> * Pierced for a long time by terrible \<pains\>. (B 112 = D 4)
 
 This audacious beginning is intended to shock and awe, although Empedocles’ subsequent redefinition of the gods and his distance from them somewhat tempers this initial impression (Trépanier 2004)[^trépanier-2004]. In what follows the fragments of the *Purifications* disclose an ancient decree and an “oracle of Necessity” of transmigration for fallen daemons, “spirits”, as punishment for their alliance with Strife through bloodshed and perjury (B 115 = D 10 and 11). After becoming polluted, the daemon is successively rejected by the elements and banished from the divine for 30,000 seasons. Startlingly, Empedocles reveals that he too is a participant in this cosmic migration. Incarnation has the potential to expiate the crime of the daemon, and by moving through a series of lives as plants, animals, and finally, humans, he returns to the banquets of the gods. But in order to achieve this enlightened state, the daemon must adhere to a rigid ethical program, refusing meat, beans, and the bay leaf, and heterosexual sex as well. These injunctions constitute a thoroughgoing indictment of traditional Greek religion.
 

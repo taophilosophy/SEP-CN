@@ -78,8 +78,8 @@ All basic syllogisms consist of three categorical sentences, in which the two pr
 *A* is also called the major term, *C* the minor term. Each figure can further be classified according to whether or not both premises are universal. Aristotle went systematically through the fifty-eight possible premise combinations and showed that fourteen have a conclusion following of necessity from them, i.e. are syllogisms. His procedure was this: He assumed that the syllogisms of the first figure are complete and not in need of proof, since they are evident. By contrast, the syllogisms of the second and third figures are incomplete and in need of proof. He proves them by reducing them to syllogisms of the first figure and thereby ‘completing’ them. For this he makes use of three methods:
 
 1. conversion (*antistrophê*): a categorical sentence is converted by interchanging its terms. Aristotle recognizes and establishes three conversion rules: ‘from *A*e*B* infer *B*e*A*’; ‘from *A*i*B* infer *B*i*A*’ and ‘from *A*a*B* infer *B*i*A*’. All but two second and third figure syllogisms can be proved by premise conversion.
-2. *reductio ad impossibile* (*apagôgê*): the remaining two are proved by reduction to the impossible, where the contradictory of an assumed conclusion together with one of the premises is used to deduce by a first figure syllogism a conclusion that is incompatible with the other premise. Using the semantic relations between opposites established earlier the assumed conclusion is thus established.
-3. exposition or setting-out (*ekthesis*): this method, which Aristotle uses in addition to (i) and (ii), involves choosing or ‘setting out’ some additional term, say *D*, that falls in the non-empty intersection delimited by two premises, say *AxB* and *AxC*, and using *D* to justify the inference from the premises to a particular conclusion, *BxC*. It is debated whether ‘*D*’ represents a singular or a general term and whether exposition constitutes proof.
+1. *reductio ad impossibile* (*apagôgê*): the remaining two are proved by reduction to the impossible, where the contradictory of an assumed conclusion together with one of the premises is used to deduce by a first figure syllogism a conclusion that is incompatible with the other premise. Using the semantic relations between opposites established earlier the assumed conclusion is thus established.
+1. exposition or setting-out (*ekthesis*): this method, which Aristotle uses in addition to (i) and (ii), involves choosing or ‘setting out’ some additional term, say *D*, that falls in the non-empty intersection delimited by two premises, say *AxB* and *AxC*, and using *D* to justify the inference from the premises to a particular conclusion, *BxC*. It is debated whether ‘*D*’ represents a singular or a general term and whether exposition constitutes proof.
 
 For each of the thirty-four premise combinations that allow no conclusion Aristotle proves by counterexample that they allow no conclusion. As his overall result, he acknowledges four first figure syllogisms (later named Barbara, Celarent, Darii, Ferio), four second figure syllogisms (Camestres, Cesare, Festino, Baroco) and six third figure syllogisms (Darapti, Felapton, Disamis, Datisi, Bocardo, Ferison); these were later called the modes or moods of the figures. (The names are mnemonics: e.g. each vowel, or the first three in cases where the name has more than three, indicates in order whether the first and second premises and the conclusion were sentences of type *a*, *e*, *i* or *o*.) Aristotle implicitly recognized that by using the conversion rules on the conclusions we obtain eight further syllogisms (*An. Pr.* 53a3–14), and that of the premise combinations rejected as non-syllogistic, some (five, in fact) will yield a conclusion in which the minor term is predicated of the major (*An. Pr.* 29a19–27). Moreover, in the *Topics* Aristotle accepted the rules ‘from *A*a*B* infer *A*i*B*’ and ‘from *A*e*B* infer *A*o*B*’. By using these on the conclusions five further syllogisms could be proved, though Aristotle did not mention this.
 
@@ -116,7 +116,7 @@ Theophrastus introduced the so-called prosleptic premises and syllogisms (Theoph
 where Φ(*X*) and Ψ(*X*) stand for categorical sentences in which the variable *X* occurs in place of one of the terms. For example:
 
 1. *A* [holds] of all of that of all of which *B* [holds].
-2. *A* [holds] of none of that which [holds] of all *B*.
+1. *A* [holds] of none of that which [holds] of all *B*.
 
 Theophrastus considered such premises to contain three terms, two of which are definite (*A*, *B*), one indefinite (‘that’, or the bound variable *X*). We can represent (1) and (2) as
 
@@ -236,8 +236,8 @@ In terms of contemporary logic, Stoic syllogistic is best understood as a substr
 
 All basic indemonstrables consist of a non-simple assertible as leading premiss and a simple assertible as co-assumption, and have another simple assertible as conclusion. They were defined by five standardized meta-linguistic descriptions of the forms of the arguments (S. E. *M* 8.224–5; D. L. 7.80–1):
 
-* A first indemonstrable is an argument that concludes from a conditional and its antecedent the consequent <of the conditional>
-* A second indemonstrable is an argument that concludes from a conditional and the contradictory of the consequent the contradictory of the antecedent <of the conditional>.
+* A first indemonstrable is an argument that concludes from a conditional and its antecedent the consequent \<of the conditional\>
+* A second indemonstrable is an argument that concludes from a conditional and the contradictory of the consequent the contradictory of the antecedent \<of the conditional\>.
 * A third indemonstrable is an argument that concludes from the negation of a conjunction and one of the conjuncts the contradictory of the other conjunct.
 * A fourth indemonstrable is an argument that concludes from a disjunction and one of the disjuncts the contradictory of the other disjunct.
 * A fifth indemonstrable is an argument that concludes from a disjunction and the contradictory of one of its disjuncts the other disjunct.

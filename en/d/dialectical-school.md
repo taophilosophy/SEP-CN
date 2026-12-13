@@ -15,9 +15,9 @@ The Dialecticians were traditionally counted among the philosophers of the Megar
 But the modern scholarly reason for positing the Dialectical School as separate from the Megaric School has four basic elements.
 
 1. We should distinguish a ‘lineage’ (*diadoche*) from a ‘sect’ (*hairesis*), which are the two main ways ancient historiographers grouped philosophers. The first is the genealogy of a philosopher in terms of teacher-student relationships. The second is a ‘school’ in the sense of set of philosophers with a shared core of doctrines, and some institutional connection, for example a series of scholarchs. Everyone agrees that Diodorus and Philo are in the lineage of Euclides of Megara.
-2. There was a Megaric Sect, which included at least Euclides and Stilpo of Megara.
-3. There was a Dialectical Sect, identified by 4th and 3rd century contemporaries, which was not just a phase of or part of the Megaric sect. It included Diodorus and Philo.
-4. The Dialectical Sect was one of the ten ethical sects identified by Diogenes Laertius (DL 1.19).
+1. There was a Megaric Sect, which included at least Euclides and Stilpo of Megara.
+1. There was a Dialectical Sect, identified by 4th and 3rd century contemporaries, which was not just a phase of or part of the Megaric sect. It included Diodorus and Philo.
+1. The Dialectical Sect was one of the ten ethical sects identified by Diogenes Laertius (DL 1.19).
 
 (3) is the important claim for establishing that there was a separate Dialectical School. Sedley defends (3) with the following argument: Stilpo won over three students ‘from the Dialecticians’ (DL 2.114). Since Stilpo was a member of the Megaric School this must mean that the ‘Dialecticians’ were a separate, and rival, group from Stilpo’s Megaric sect (Sedley 1977, 75–76)[^sedley-1977].
 
@@ -95,7 +95,7 @@ In Philo’s system this amounts to the fact that every proposition is either in
 
 We know a little more about Diodorus’ modal theory (in addition to the passages cited for Philo, see Epictetus, *Dissertations* 2.19, Cicero, *On Fat*e 12, 13, 17; Plutarch, *Stoic Refutations* 1055e-f). Still, again only one text reports all four definitions of Diodorus’ modal notions:
 
-> Possible is that which either is or will be <true>; impossible that which is false and will not be true; necessary that which is true and will not be false; non-necessary that which either is false already or will be false. (Boethius, *On Aristotle’s On Interpretation* 2.II.234–235)
+> Possible is that which either is or will be \<true\>; impossible that which is false and will not be true; necessary that which is true and will not be false; non-necessary that which either is false already or will be false. (Boethius, *On Aristotle’s On Interpretation* 2.II.234–235)
 
 Two of these modal accounts are disjunctions, the other two are conjunctions. Provided that Diodorus accepted the principle of bivalence, these definitions, too, satisfy the modal requirements (i) to (iv) above, as can be checked easily.
 
@@ -111,7 +111,7 @@ Diodorus’ definition of that which is possible can be split into two distinct 
 
 Despite being widely known in antiquity, the argument has not come down to us. All we have is one brief passage:
 
-> The Master argument seems to have been developed from the following starting points: There is a general conflict between the following three <statements>: (I) every past true <proposition> is necessary; and (II) the impossible does not follow from the possible; and (III) something is possible which neither is true nor will be true. Being aware of this conflict, Diodorus used the plausibility of the first two <statements> in order to show that (IV) nothing is possible that neither is nor will be true. (Epictetus, Dissertations 2.19.1)
+> The Master argument seems to have been developed from the following starting points: There is a general conflict between the following three \<statements\>: (I) every past true \<proposition\> is necessary; and (II) the impossible does not follow from the possible; and (III) something is possible which neither is true nor will be true. Being aware of this conflict, Diodorus used the plausibility of the first two \<statements\> in order to show that (IV) nothing is possible that neither is nor will be true. (Epictetus, Dissertations 2.19.1)
 
 This is usually understood as implying that the argument was grounded on statements (I) and (II), and had (IV), which is the contradictory of (III), as conclusion; and this is about as far as the passages lead us. But how did the argument run? There is a large and technical literature on the Master Argument and this entry can only offer an orientation to it. We can divide approaches into four groups along two axes, an approach suggested by (Uckelman 2023, 246 [Other Internet Resources]) and (Foster 2008, 21)[^foster-2008]. The first axis is whether the propositions in question are temporally definite or temporally indefinite, particularly in premise (I). The second axis is whether the ‘follows’ relation is a temporal succession relation or a logical consequence relation, particularly in (II). Temporally indefinite propositions are tensed propositions which can change their truth value over time, such as ‘it is day’, a proposition that is true once and false once in each twenty-four hour period. The truth-value of the proposition depends on the time of the valuation. Temporally definite propositions are such that there is an explicit or implicit indexing to a particular time, such as ‘it is day at noon on 31st October 2022’. Such a proposition is, as it were, always true (or false): the truth-value does not depend on the time of evaluation. In terms of ‘follows’, we might interpret (II) as a principle that the passage of time does not affect whether something is possible: once something is possible, it will not become impossible. (Rescher 1966)[^rescher-1966] and (Zeller 1882)[^zeller-1882] take this line. The alternative is to take ‘follows’ as a logical consequence relation. In that case, (II) amounts to the claim that there is not logical entailment from a possible proposition to an impossible one.
 
@@ -131,11 +131,11 @@ The first statement is less clear. It runs
 
 **(I)**
 
-Every past true <proposition> is necessary.
+Every past true \<proposition\> is necessary.
 
 The Greek term used for ‘past’ (*parelêluthos*) is a standard Stoic expression for past propositions, meaning not that the proposition itself subsisted in the past, but that it is in some sense about the past. The principle occurs also in Cicero, together with some explication:
 
-> All true <propositions> of the past are necessary … since they are unalterable, i.e. since past <propositions> cannot change from true to false. (Cicero, *On Fate* 14)
+> All true \<propositions\> of the past are necessary … since they are unalterable, i.e. since past \<propositions\> cannot change from true to false. (Cicero, *On Fate* 14)
 
 From this passage we may infer that it was a peculiarity of all past true propositions that they cannot change their truth-value to falsehood; and that because of this they are necessary. This suggests that the past true propositions at issue do not include all propositions in the past tense, but that they were those propositions which correspond to some past state or event. For instance, the true past proposition ‘I went to Athens’ corresponds to the event of my having gone to Athens. It can never become false, once it is true. Assume that I went to Athens last month. Then the proposition ‘I went to Athens’ is not only true now, it will also be true tomorrow, the day after, and in fact always from now on. The truth of the proposition is based on the fact that there has been a case of my going to Athens, and — whatever happens from now on — this cannot unhappen. (One can bring out this feature more clearly by reformulating the proposition as ‘It has been the case that I went to Athens’). On the other hand, the proposition ‘You have not been to Athens’ does not correspond to a past state or event. Suppose that up to now you never went to Athens. Then the proposition is true now. Now suppose in addition that you will go to Athens next week. After you have gone there, the proposition ‘You have not been to Athens’ is no longer true. Hence it is not necessary now. (This proposition cannot be correctly paraphrased as ‘It has been the case that you were not in Athens’). We may hence reformulate statement (I) as
 

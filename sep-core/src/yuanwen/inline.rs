@@ -508,6 +508,32 @@ fn esc_lit(seg: &str) -> String {
     t.replace('$', "\\$")
 }
 
+/// 文本层字面标签转义（073-A2.3c）：`unescape` 后成 CommonMark 标签形态、
+/// 非白名单的 `<…>`（上游 `&lt;…&gt;` 实体写的字面尖括号）两端加反斜杠，
+/// 渲染为字面文本而非被当 HTML 吞掉。判据与 `checks::en_lint` 同源。
+pub(crate) fn escape_literal_tags(s: &str) -> String {
+    let spans = crate::checks::en_lint::literal_tag_spans(s);
+    if spans.is_empty() {
+        return s.to_string();
+    }
+    let mut out = String::with_capacity(s.len() + spans.len() * 2);
+    let mut last = 0usize;
+    for r in spans {
+        out.push_str(&s[last..r.start]);
+        let tag = &s[r.clone()];
+        // 前导反斜杠为奇数时 `<` 已被转义，不重复加（`\\<` 偶数个则仍裸）。
+        let lead = s[..r.start].chars().rev().take_while(|c| *c == '\\').count();
+        if lead % 2 == 0 {
+            out.push('\\');
+        }
+        out.push_str(&tag[..tag.len() - 1]);
+        out.push_str("\\>");
+        last = r.end;
+    }
+    out.push_str(&s[last..]);
+    out
+}
+
 fn noteref_ref(ref_: &str) -> String {
     ref_.strip_prefix("note-").unwrap_or(ref_).to_string()
 }
@@ -633,8 +659,12 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
 pub fn fix_crossrefs(md: &str) -> String {
     static HREF_NOTES: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r#"href="notes\.html#(note-[A-Za-z0-9_-]+)""#).unwrap());
-    static MD_NOTES: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap());
+    static MD_NOTES: LazyLock<Regex> = LazyLock::new(|| {
+        // 整条链接（含显示文字）：`[note 10](notes.html#note-10)` → `[^note-10]`。
+        // 转脚注引用而非 `#fn-note-N` 链接：渲染器自生成回链，markdownlint 的
+        // MD051（link-fragments）不以裸 fragment 判无效（073-A2.3c 判例）。
+        Regex::new(r"\[[^\]]*\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap()
+    });
     static HREF_REL: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r#"href="\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^"]*)?""#).unwrap());
     static MD_REL: LazyLock<Regex> =
@@ -654,7 +684,7 @@ pub fn fix_crossrefs(md: &str) -> String {
     let out = MD_NOTES.replace_all(&out, |caps: &regex::Captures<'_>| {
         let r = &caps[1];
         if has_note(r) {
-            format!("](#fn-{r})")
+            format!("[^{r}]")
         } else {
             caps[0].to_string()
         }
@@ -834,6 +864,9 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
     s = TAG_STRIP_RE.replace_all(&s, "").to_string();
     s = unescape(&s);
     s = WS_RE.replace_all(&s, " ").trim().to_string();
+    // 073-A2.3c：真标签此前已被 TAG_STRIP_RE 剥除，此处的 `<…>` 均来自上游实体
+    // （`&lt;…&gt;` 的字面尖括号），转反斜杠以免被 CommonMark 当 HTML 吞掉。
+    s = escape_literal_tags(&s);
 
     for (idx, val) in store.iter().enumerate() {
         let v = restore_math_value(val, idx, &s);
@@ -954,5 +987,32 @@ mod tests {
         let out = inline_to_md("V<sub>α</sub>", None);
         set_supsub_html(false);
         assert_eq!(out, "V<sub>α</sub>");
+    }
+
+    #[test]
+    fn literal_angle_brackets_escaped() {
+        // 上游 `&lt;…&gt;` 实体：解码后成标签形态，两端加反斜杠，渲染为字面尖括号
+        assert_eq!(inline_to_md("&lt;life&gt;", None), r"\<life\>");
+        assert_eq!(
+            inline_to_md("&lt;Socrates was wise&gt;", None),
+            r"\<Socrates was wise\>"
+        );
+        // 不匹配 CommonMark 标签语法（属性名含撇号）：按字面渲染，无需转义
+        assert_eq!(inline_to_md("&lt;this won’t&gt;", None), "<this won’t>");
+        // 白名单标签不进转义路径（真 `<sub>` 由 supsub 处理，见上两例）
+        assert_eq!(
+            crate::checks::en_lint::literal_tag_spans("<sub>x</sub> <life>"),
+            vec![13..19]
+        );
+    }
+
+    #[test]
+    fn notes_link_becomes_footnote_ref() {
+        // 同名脚注定义存在：整链接转脚注引用（markdownlint MD051 不判裸 fragment）
+        let md = "see [note 10](notes.html#note-10) below\n\n[^note-10]: def";
+        assert_eq!(fix_crossrefs(md), "see [^note-10] below\n\n[^note-10]: def");
+        // 无定义：保留原样，避免悬空
+        let md2 = "see [note 3](notes.html#note-3)";
+        assert_eq!(fix_crossrefs(md2), md2);
     }
 }

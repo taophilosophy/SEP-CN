@@ -153,7 +153,7 @@ A third analysis can be found in R. Lanier Anderson’s *The Poverty of Conceptu
 
 Accordingly, Anderson’s argument is intended to reflect Kant’s conclusion from his hundred dollars example: “what would exist would not be the same as what I had thought in my concept” (A600/B628). More specifically, Anderson argues that if our modal terms were predicates, then the non-actual possible would have as one of its marks, non-actual possibility; whereas the actual would have existence as one of its marks. As a result, if one were to consider the actualization of some non-actual possible *P*, *P*-*actualized* would no longer be the same *P* as the *P* of *P*-*non-actual possible*. As Anderson explains:
 
-> the supposition that <existence> would determine the concept of a thing is incompatible with its logical function of a modal category, which is to separate the actual objects from the merely possible ones *without altering the contents of the things’ concepts*. (Anderson 2015: 322)[^anderson-2015]
+> the supposition that \<existence\> would determine the concept of a thing is incompatible with its logical function of a modal category, which is to separate the actual objects from the merely possible ones *without altering the contents of the things’ concepts*. (Anderson 2015: 322)[^anderson-2015]
 
 ##### 3.1.2.2 Cosmological Argument
 
@@ -231,7 +231,7 @@ Kant then goes on to explain that hope is
 
 > simultaneously practical and theoretical, so that the practical leads like a clue to a reply to the theoretical question and, in its highest form, the speculative question.
 
-Kant further describes hope in relation to our interest in happiness (A805/B833). The latter point perhaps connects more specifically with how Kant frames the highest good in the *Critique of Pure Reason* versus later work. Nevertheless, despite how Kant highlights the question of hope in this text, it does not receive the same level of exposition as knowledge, opinion or faith. For further discussion of Kant on hope, see the section on Kant in the entry on [hope](../h/hope.md).
+Kant further describes hope in relation to our interest in happiness (A805/B833). The latter point perhaps connects more specifically with how Kant frames the highest good in the *Critique of Pure Reason* versus later work. Nevertheless, despite how Kant highlights the question of hope in this text, it does not receive the same level of exposition as knowledge, opinion or faith. For further discussion of Kant on hope, see the section on Kant in the entry on [hope](../h/hope.md#ImmaKant).
 
 ### 3.4 The Highest Good
 

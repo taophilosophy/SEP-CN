@@ -149,7 +149,7 @@
 * Hurrell, Andrew, 2001, “Global Inequality and International Institutions,” *Metaphilosophy*, 32(1/2): 34–57.
 * Jencks, Christopher, 1972, *Inequality*, Middlesex, England: Penguin Books Ltd.
 * Jones, Charles, 1999, *Global justice : Defending Cosmopolitanism*, Oxford ; New York: Oxford University Press.
-* Jones, Peter, 2000, “Global Distributive Justice,” in *<I>Ethics in International Affairs: Theories and Cases<D>*, Lanham: Rowman and Littlefield.
+* Jones, Peter, 2000, “Global Distributive Justice,” in *\<I\>Ethics in International Affairs: Theories and Cases\<D\>*, Lanham: Rowman and Littlefield.
 * Joseph, Keith and Sumption, Jonathan, 1979, *Equality*, London, U.K.: John Murray.
 * Kang, Sung-Hak, 2003, “Free Will and Distributive Justice: A Reply to Smilansky,” *Philosophia: Philosophical Quarterly of Israel*, 31(1–2): 107–126.
 * Keller, Simon, 2002, “Expensive Tastes and Distributive Justice,” *Social Theory and Practice: An International and Interdisciplinary Journal of Social Philosophy*, 28(4): 529–552.
@@ -222,7 +222,7 @@
 * Nozick, Robert, 1974, *Anarchy, State and Utopia*, New York: Basic Books.
 * Nussbaum, Martha C., 1999, *Sex and Social Justice*, Oxford: Oxford University Press.
 * Olsaretti, Serena, 2003a, *Desert and Justice*, Oxford: Clarendon Press.
-* –––, 2003b, “Distributive Justice and Compensatory Desert,” in *<I>Desert and Justice<D>, Olsaretti, Serena (ed)*, Oxford: Clarendon Press.
+* –––, 2003b, “Distributive Justice and Compensatory Desert,” in *\<I\>Desert and Justice\<D\>, Olsaretti, Serena (ed)*, Oxford: Clarendon Press.
 * –––, 2004, *Liberty, Desert and the Market : a Philosophical Study*, Cambridge: Cambridge University Press.
 * Osberg, Lars (ed.), 1991, *Economic Inequality and Poverty: International Perspectives*, New York: M. E. Sharpe.
 * Pateman, Carol, 1988, *The Sexual Contact*, Stanford: Stanford University Press.
@@ -268,7 +268,7 @@
 * Schaar, John, 1964, “Some Ways of Thinking about Equality”, *Journal of Politics*, 26: 867–895.
 * Schaller, Walter E., 1997, “Expensive Preferences and the Priority of Right: A Critique of Welfare-egalitarianism,” *Journal of Political Philosophy*, 5(3): 254–273.
 * Scheffler, Samuel, 1995, “Individual Responsibility in a Global Age,” *Social Philosophy and Policy*, 12: 219–236.
-* –––, 2003a, “Distributive Justice and Economic Desert,” in *<I>Desert and Justice<D>, Olsaretti, Serena (ed)*, Oxford: Clarendon Press.
+* –––, 2003a, “Distributive Justice and Economic Desert,” in *\<I\>Desert and Justice\<D\>, Olsaretti, Serena (ed)*, Oxford: Clarendon Press.
 * –––, 2003b, “What is Egalitarianism?”, *Philosophy and Public Affairs*, 31(1): 5–39.
 * Schmidtz, David, 1991, *The Limits of Government: An Essay on the Public Goods Argument*, Boulder, CO: Westview.
 * –––, 2006, *The Elements of Justice*, Cambridge University Press.

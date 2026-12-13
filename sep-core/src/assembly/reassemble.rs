@@ -2499,6 +2499,35 @@ mod tests {
             .to_string()
     }
 
+    /// 073-A2.3c：把奇数个反斜杠后的 `<`／`>` 还原为裸字符（`\<`→`<`，`\\<` 不动）。
+    /// 用于把"字面尖括号转义"这一已批准表示层变更从 parity 判据中摘除。
+    fn unescape_literal_angles(s: &str) -> String {
+        let chars: Vec<char> = s.chars().collect();
+        let mut out = String::with_capacity(s.len());
+        let mut i = 0usize;
+        while i < chars.len() {
+            if chars[i] == '\\' {
+                let mut j = i;
+                while j < chars.len() && chars[j] == '\\' {
+                    j += 1;
+                }
+                let n = j - i;
+                if j < chars.len() && (chars[j] == '<' || chars[j] == '>') && n % 2 == 1 {
+                    out.extend(std::iter::repeat_n('\\', n - 1));
+                    out.push(chars[j]);
+                    i = j + 1;
+                    continue;
+                }
+                out.extend(std::iter::repeat_n('\\', n));
+                i = j;
+                continue;
+            }
+            out.push(chars[i]);
+            i += 1;
+        }
+        out
+    }
+
     fn assert_same(label: &str, got: &str, want: &str) {
         let got = strip_link_targets(got);
         let want = strip_link_targets(want);
@@ -2565,15 +2594,25 @@ mod tests {
             let want_plain = read(&dir.join(format!("{slug}.article.plain.html")));
             assert_same(&format!("{slug} 无账正文"), &got_plain, &want_plain);
             let got_md2 = convert_from_parts(slug, title, &authors, &got_plain, notes.as_deref());
-            let want_md2 = read(&dir.join(format!("{slug}.md2.plain.txt")));
-            assert_same(&format!("{slug} 无账 md2"), &got_md2, &want_md2);
+            // 073-A2.3c：夹具为 Python 历史输出（oracle 不可写，不重录）。本次规则
+            // 使字面尖括号以 `\<`/`\>` 表示，两侧归一后再严格比——其余差异照判。
+            let want_md2 = unescape_literal_angles(&read(&dir.join(format!("{slug}.md2.plain.txt"))));
+            assert_same(
+                &format!("{slug} 无账 md2"),
+                &unescape_literal_angles(&got_md2),
+                &want_md2,
+            );
 
             let got_led = reassemble_article(&md0, &authors, Some(&ledger));
             let want_led = read(&dir.join(format!("{slug}.article.led.html")));
             assert_same(&format!("{slug} 带账正文"), &got_led, &want_led);
             let got_md2 = convert_from_parts(slug, title, &authors, &got_led, notes.as_deref());
-            let want_md2 = read(&dir.join(format!("{slug}.md2.led.txt")));
-            assert_same(&format!("{slug} 带账 md2"), &got_md2, &want_md2);
+            let want_md2 = unescape_literal_angles(&read(&dir.join(format!("{slug}.md2.led.txt"))));
+            assert_same(
+                &format!("{slug} 带账 md2"),
+                &unescape_literal_angles(&got_md2),
+                &want_md2,
+            );
         }
     }
 }
