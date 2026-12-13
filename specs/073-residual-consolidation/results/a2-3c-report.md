@@ -103,13 +103,15 @@
 | 规则 | 对拍方法 | 结果 |
 | ---- | ---- | ---- |
 | 字面尖括号转义 | en 每处 `\<…\>` 回 `html/<slug>/{index,notes}.html` 找 `&lt;…&gt;`（空白归一，上游实体常跨行） | **189/189 精确命中**（`results/a2-3c-patch-audit-esc.tsv` 逐条） |
-| notes 链接转脚注引用 | HTML `notes.html#note-N` 逐条查 en 侧 `[^note-N]`／定义／残留 | 11,471 条转脚注引用；**64 条残留（29 件，定义均存在）**；1 条“未体现”经查是跨条目绝对 URL（见 9.3） |
+| notes 链接转脚注引用 | HTML 本件 `notes.html#note-N` 逐条查对应 en 件（index／notes 归主件、`<base>.html` 归补充件；绝对 URL 跨条目外链不参与） | 11,470 条转脚注引用；**62 条残留（27 件）**；**0 条未体现** |
 | 有序列表全 `1.` | 4 件重生成件 en 无递增编号残留 | 全部通过 |
 
-### 9.3 复核发现的两类既有缺口（登记，不局部修）
+### 9.3 复核发现的既有缺口（登记，不局部修）
 
-1. **notes 残留 64 条／29 件**（`kant-hume-causality` 10、`mathphil-indis` 8、`berlin` 5…）：`[note N](notes.html#note-N)` 未转脚注引用，且对应 `[^note-N]:` 定义存在。根因：这些件不在 45 件重生成名单——属 **en 树混合态**（A2.2b 已登记的 680 主件差异面），待全量归一决策后统一重生成，不局部修以免混入未归一差异。
-2. **跨条目绝对 URL notes 锚点丢失 1 处**：`html/argument/supplement.html` 的 `<a href="https://plato.stanford.edu/entries/mohist-canons/notes.html#note-25">Mohist canons (note 25)</a>`，en 为 `[Mohist canons](../m/mohist-canons.md)`——锚点与显示文字“note 25”均丢失。既有转换缺陷（非本轮规则），登记待修。
+1. **notes 残留 62 条／27 件**（`kant-hume-causality` 10、`mathphil-indis` 8、`berlin` 5…）：
+   - 其中 **61 条对应 `[^note-N]:` 定义存在**（件未重生成）——属 **en 树混合态**（A2.2b 已登记的 680 主件差异面），待全量归一决策后统一重生成。
+   - **1 条跨件脚注**：`levinas.supplements` 引用**主件** `note-12`（上游 `supplements.html` 指向 `notes.html#note-12`，定义在主件 notes）。`fix_crossrefs` 的 `has_note` 只查本件 md 故不转；正确形态（同页脚注引用还是跨页锚点链接）需跨页脚注口径，登记待裁。
+2. **原“argument 跨条目锚点丢失”经复核为方法误报**：`en/a/argument.supplement.md` 实为 `[Mohist canons (note 25)](https://plato.stanford.edu/entries/mohist-canons/notes.html#note-25)`——文字与锚点完整，绝对 URL 外链保留正确。复核脚本已修正（绝对 URL 先从 HTML 剔除、补充件按 `<base>.html` 归属）。
 
 ### 9.4 25 件差异评估（若重生成会带入的既有修正）
 

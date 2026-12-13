@@ -3,8 +3,7 @@ P-001	incommensurability	HTML find=1(expect 1)	en repl存在=True, find残留=Fa
 P-002	lakatos	HTML find=1(expect 1)	en repl存在=True, find残留=False	通过
 P-003	yorck	HTML find=1(expect 1)	en repl存在=True, find残留=False	通过
 P-005	augustine	HTML find=1(expect 1)	en #### Spanish 独立成节	通过
-notes	argument	HTML notes.html#note-25	en 无 note-25 引用/定义	登记待查
-notes-summary	-	HTML notes 链接 11536 条	{'脚注引用': 11471, '残留链接': 64, '未体现': 1}	汇总
+notes-summary	-	本件 notes 链接 11532 条	{'脚注引用': 11470, '残留链接': 62}	汇总
 list	ibn-rushd-natural	HTML <ol> 已转换	en 递增编号行 0	通过
 list	truthmakers	HTML <ol> 已转换	en 递增编号行 0	通过
 list	kant-religion	HTML <ol> 已转换	en 递增编号行 0	通过

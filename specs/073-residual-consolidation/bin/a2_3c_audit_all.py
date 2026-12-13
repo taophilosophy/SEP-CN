@@ -45,17 +45,23 @@ def main() -> int:
     rows.append(("P-005", "augustine", "HTML find=1(expect 1)", "en #### Spanish 独立成节", "通过" if ok else "不过"))
     bad += 0 if ok else 1
 
-    # 2) notes 链接：HTML 侧每条 notes.html#note-N，查 en 侧脚注引用/定义
+    # 2) notes 链接：HTML 侧每条本件 notes.html#note-N，查对应 en 件的脚注引用/定义
+    # 归属：index.html/notes.html → 主件；<base>.html → <slug>.<base>.md；
+    # 绝对 URL（.../entries/<other>/notes.html#...）是跨条目外链，不参与本件判定。
+    ABS_URL = re.compile(r"https?://[^\s\"]+")
     stat = Counter()
+    uncovered = 0
     for hp in sorted((REPO / "html").rglob("*.html")):
-        html = hp.read_text(encoding="utf-8", errors="replace")
+        raw = hp.read_text(encoding="utf-8", errors="replace")
+        html = ABS_URL.sub(" ", raw)  # 剔除外链后再提取本件 notes 锚点
         refs = set(re.findall(r"notes\.html#(note-[A-Za-z0-9_-]+)", html))
         if not refs:
             continue
-        slug_dir = hp.parent.name
-        # 主件的 en（点号 html 归属主 slug）
-        mslug = slug_dir.split(".")[0]
-        ep = en_path(mslug)
+        slug_dir, stem = hp.parent.name.split(".")[0], hp.stem
+        if stem in ("index", "notes"):
+            ep = en_path(slug_dir)
+        else:
+            ep = REPO / "en" / slug_dir[0] / f"{slug_dir}.{stem}.md"
         if not ep.is_file():
             continue
         en = ep.read_text(encoding="utf-8", errors="replace")
@@ -66,8 +72,10 @@ def main() -> int:
             verdict = "脚注引用" if has_ref and not resid else ("残留链接" if resid else "未体现")
             stat[verdict] += 1
             if verdict == "未体现":
-                rows.append(("notes", mslug, f"HTML notes.html#{ref}", f"en 无 {ref} 引用/定义", "登记待查"))
-    rows.append(("notes-summary", "-", f"HTML notes 链接 {sum(stat.values())} 条", str(dict(stat)), "汇总"))
+                uncovered += 1
+                rows.append(("notes", f"{slug_dir}/{stem}", f"HTML notes.html#{ref}", "en 无引用/定义", "登记待查"))
+    rows.append(("notes-summary", "-", f"本件 notes 链接 {sum(stat.values())} 条", str(dict(stat)), "汇总"))
+    bad += uncovered
 
     # 3) 有序列表：本轮重生成件的 en 无递增编号残留
     for slug in ["ibn-rushd-natural", "truthmakers", "kant-religion", "heytesbury"]:
