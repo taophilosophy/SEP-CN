@@ -78,3 +78,39 @@
 | 渲染 | 三处真实转义行（`<life>`／`<a claim>`／`<p>`）Zola 构建 | 输出 `&lt;life&gt;`／`&lt;a claim`／`&lt;p&gt;`，全部正确 |
 | diff 类别 | `8098a9f23` 的 en diff 逐行分类 | + 行 303：转义 115／引用 73／列表 `1.` 158／脚注定义 8／空引用行 13，**无未分类实质内容** |
 | 残留判红 | 全库 `check en-lint` 复扫 | `html-purity` 0 件 |
+
+## 8 补遗（2026-12-13）
+
+1. **`rules/pipeline.json` 登记同步**：`criteria_carrier.markdownlint.level` `warn`→`hard`。依据 ADR-0121 §121——`format.yml` 的 `lint-en` 作业 2026-12-08 全量清零后已升 main push 硬门（只读 `--no-globs "en/**/*.md"`）；`advisory_note` 同处订正为“en 面硬门／中文面 lint 作业仍告警级（ADR-0061 行文限于此面）”。`check stages` 门复跑绿。
+2. **双实现边界对拍**：`_escape_literal_tags` 对 `<x>`／已转义 `\<x>`（奇，不重复加）／`\\<x>`（偶，补一个）／`<x/>`／白名单 `<sub>`／不匹配语法 `<the x won’t>` 六例输出与 Rust 逻辑一致。
+3. **既有遗留登记（非本轮范围）**：`en/` 内 HTML 表格 `href="notes.html#note-N"` 残留 1 处（`ibn-sina-logic`，定义存在性未判）、md 链接形态 `[note N](notes.html#note-N)` 残留 40 处（所在件未重生成或定义缺失，`fix_crossrefs` 按“定义存在才改”保留）。markdownlint 全库 0 不判此项；属 A2.3b en 残留治理的既有面，不在 A2.3c 转义范围。
+
+## 9 全部既有补丁逐条复核（2026-12-13，回 HTML／en 双侧）
+
+### 9.1 补丁池 4 条（`baseline/en-patches/`）
+
+| 补丁 | HTML 侧 | en 侧 | 判定 |
+| ---- | ---- | ---- | ---- |
+| P-001 incommensurability | find `Einstein1949b` 命中 1 = expect | `Einstein 1949b` 存在、find 残留 0 | 通过 |
+| P-002 lakatos | find `Lakatos1978a` 命中 1 = expect | `Lakatos 1978a` 存在、find 残留 0 | 通过 |
+| P-003 yorck | find `pp.23` 命中 1 = expect | `pp. 23` 存在、find 残留 0 | 通过 |
+| P-005 augustine | find `<h4>Spanish</h4> </li>` 命中 1 = expect | en `#### Spanish` 独立成节（结构错位已修） | 通过 |
+
+补丁命中门 `sep check en-integrity --all`：exit 0，1,875 clean、hard_findings 0。
+
+### 9.2 本轮转换规则（逐条对拍）
+
+| 规则 | 对拍方法 | 结果 |
+| ---- | ---- | ---- |
+| 字面尖括号转义 | en 每处 `\<…\>` 回 `html/<slug>/{index,notes}.html` 找 `&lt;…&gt;`（空白归一，上游实体常跨行） | **189/189 精确命中**（`results/a2-3c-patch-audit-esc.tsv` 逐条） |
+| notes 链接转脚注引用 | HTML `notes.html#note-N` 逐条查 en 侧 `[^note-N]`／定义／残留 | 11,471 条转脚注引用；**64 条残留（29 件，定义均存在）**；1 条“未体现”经查是跨条目绝对 URL（见 9.3） |
+| 有序列表全 `1.` | 4 件重生成件 en 无递增编号残留 | 全部通过 |
+
+### 9.3 复核发现的两类既有缺口（登记，不局部修）
+
+1. **notes 残留 64 条／29 件**（`kant-hume-causality` 10、`mathphil-indis` 8、`berlin` 5…）：`[note N](notes.html#note-N)` 未转脚注引用，且对应 `[^note-N]:` 定义存在。根因：这些件不在 45 件重生成名单——属 **en 树混合态**（A2.2b 已登记的 680 主件差异面），待全量归一决策后统一重生成，不局部修以免混入未归一差异。
+2. **跨条目绝对 URL notes 锚点丢失 1 处**：`html/argument/supplement.html` 的 `<a href="https://plato.stanford.edu/entries/mohist-canons/notes.html#note-25">Mohist canons (note 25)</a>`，en 为 `[Mohist canons](../m/mohist-canons.md)`——锚点与显示文字“note 25”均丢失。既有转换缺陷（非本轮规则），登记待修。
+
+### 9.4 25 件差异评估（若重生成会带入的既有修正）
+
+前置门逐件比较：4 件完全一致、25 件有差异，类别为 notes 引用化、列表全 `1.`、被引锚点补全（`../f/frege.md#AnaStaNum`）、引用标记补齐（`[^dawkins-1976]`）、孤立希腊字母转文字（`$\varphi$`→`*φ*`）、特殊表格转 md 表（`ibn-sina-logic`），另有段落换行等未归一残留。**结论：不局部重生成**，与 9.3 同因。

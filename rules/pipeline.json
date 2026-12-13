@@ -543,7 +543,7 @@
    "criteria_advisory": [
     "markdownlint"
    ],
-   "advisory_note": "markdownlint 由 format.yml 以 continue-on-error 告警级执行（ADR-0061 裁定），不入 s2.4/S3 硬拦退出码；本仓无同名本地工具，2026-11-18 由 criteria_carrier 声明承载体与级别。",
+   "advisory_note": "markdownlint 分两面：`en/` 面由 format.yml 的 lint-en 作业以硬门执行（ADR-0121 §121，2026-12-08 全量清零后升 main push 硬门，只读 --no-globs）；中文面 lint 作业仍 continue-on-error 告警级（ADR-0061 的行文限于此面）。criteria_carrier 的 level 记 en 面实际拦截强度（hard，2026-12-13 登记同步）。",
    "object_class": "format"
   },
   {
@@ -784,7 +784,7 @@
    "runner": "bunx markdownlint-cli2",
    "config": ".markdownlint-cli2.jsonc",
    "workflow": ".github/workflows/format.yml",
-   "level": "warn",
+   "level": "hard",
    "node": "S3"
   },
   "ci_all": {
