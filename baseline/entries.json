@@ -121159,6 +121159,67 @@
       }
     },
     {
+      "slug": "pseudo-scotus",
+      "fetched_at": "2026-12-13T16:11:11Z",
+      "source_url": "https://plato.stanford.edu/entries/pseudo-scotus/",
+      "title": "Pseudo-Scotus",
+      "authors": [
+        "Schuman, Boaz Faraday"
+      ],
+      "pubinfo": {
+        "first_published": "Dec 10, 2026",
+        "substantive_revision": null
+      },
+      "in_article_markers": true,
+      "zh_doc": null,
+      "archinfo": {
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "new publication",
+        "history": []
+      },
+      "archive_edition": null,
+      "files": [
+        {
+          "path": "html/pseudo-scotus/index.html",
+          "sha256": "b41147628c409df7af6c4da998ab049cc1c9fa12fc02c6c3eda62a250046da44",
+          "bytes": 110725,
+          "kind": "main"
+        },
+        {
+          "path": "html/pseudo-scotus/notes.html",
+          "sha256": "6e86e098be42951dd0724d9ddee4473351ac31b06873122b89c66b7770a3f738",
+          "bytes": 12476,
+          "kind": "notes"
+        },
+        {
+          "path": "html/pseudo-scotus/figdesc.html",
+          "sha256": "a331e7890c5f744fbb3a12e3c39ec95bc7ca34aceb72c8110121fd341759001b",
+          "bytes": 13259,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/pseudo-scotus/figure1.svg",
+          "sha256": "36089fe5b07e671b6dc066f43578a38794a1d2f670cee67876370cb39c8e4bf1",
+          "bytes": 50150,
+          "kind": "image"
+        },
+        {
+          "path": "html/pseudo-scotus/figure2.svg",
+          "sha256": "4a3e8e846cd51146762edc6f1eac4e785974d18b600137bfd9d8f0c5c7c0e3c9",
+          "bytes": 26298,
+          "kind": "image"
+        },
+        {
+          "path": "html/pseudo-scotus/local.js",
+          "sha256": "162f9a917636559566d8e2386e6ec359b8f11fc3009fb5169ebb0fe6bfc35d1a",
+          "bytes": 407,
+          "kind": "script"
+        }
+      ],
+      "missing": []
+    },
+    {
       "slug": "psychiatry",
       "fetched_at": "2026-10-26T20:45:20Z",
       "source_url": "https://plato.stanford.edu/entries/psychiatry/",
@@ -139278,24 +139339,29 @@
     },
     {
       "slug": "social-procedures",
-      "fetched_at": "2026-11-25T03:33:19Z",
+      "fetched_at": "2026-12-13T16:11:24Z",
       "source_url": "https://plato.stanford.edu/entries/social-procedures/",
       "title": "Formal Approaches to Social Procedures",
       "authors": [
         "van Eijck, Jan",
-        "Verbrugge, Rineke (L.C.)"
+        "Verbrugge, Rineke (L.C.)",
+        "Klein, Dominik"
       ],
       "pubinfo": {
         "first_published": "Sep 8, 2014",
-        "substantive_revision": "Nov 7, 2019"
+        "substantive_revision": "Dec 9, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/s/social-procedures.md",
       "archinfo": {
-        "latest_edition": "Winter 2024",
-        "latest_change_type": "minor correction",
-        "pending_change_type": null,
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Winter 2024",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Summer 2023",
             "change_type": "minor correction"
@@ -139330,18 +139396,18 @@
           }
         ]
       },
-      "archive_edition": "Winter 2024",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/social-procedures/index.html",
-          "sha256": "b0a2311b4426396323f371a258899eaee203bbd104e053befbd0c3fb15d815a7",
-          "bytes": 67666,
+          "sha256": "bb114b867e095279e302e22c2f3a2297202ed9b86c9ae40a6be1094ee14ab54f",
+          "bytes": 92684,
           "kind": "main"
         },
         {
           "path": "html/social-procedures/notes.html",
-          "sha256": "504aa0b63355b12b9d117ed529a3da0f9635c472ce6b931f2e41f1891bfb76c7",
-          "bytes": 13736,
+          "sha256": "3e6e691b420376bfde6fb553df81273ab8d28c8fa8bbb43bac6724b0b0b28792",
+          "bytes": 14567,
           "kind": "notes"
         },
         {
@@ -139351,18 +139417,7 @@
           "kind": "script"
         }
       ],
-      "missing": [],
-      "yuanwen": {
-        "md": "en/s/social-procedures.md",
-        "sha256": "25f7310350365e4c10b83f2098f7e77a3504073140d9208598d45a7531b7dc31",
-        "source_sha256": "b0a2311b4426396323f371a258899eaee203bbd104e053befbd0c3fb15d815a7",
-        "converted_at": "2026-12-07T14:50:59Z",
-        "cite_markers": 42,
-        "cite_defs": 61,
-        "supplements": [],
-        "images": [],
-        "notes": 3
-      }
+      "missing": []
     },
     {
       "slug": "socialism",
@@ -150779,22 +150834,28 @@
     },
     {
       "slug": "understanding",
-      "fetched_at": "2026-10-26T21:18:36Z",
+      "fetched_at": "2026-12-13T16:11:27Z",
       "source_url": "https://plato.stanford.edu/entries/understanding/",
       "title": "Understanding",
       "authors": [
-        "Grimm, Stephen"
+        "Grimm, Stephen",
+        "Khalifa, Kareem"
       ],
       "pubinfo": {
         "first_published": "May 6, 2021",
-        "substantive_revision": null
+        "substantive_revision": "Dec 9, 2026"
       },
       "in_article_markers": true,
       "zh_doc": "zh/u/understanding.md",
       "archinfo": {
-        "latest_edition": "Winter 2025",
-        "latest_change_type": "minor correction",
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "substantive content change",
         "history": [
+          {
+            "edition": "Winter 2025",
+            "change_type": "minor correction"
+          },
           {
             "edition": "Winter 2024",
             "change_type": "minor correction"
@@ -150805,12 +150866,12 @@
           }
         ]
       },
-      "archive_edition": "Winter 2025",
+      "archive_edition": null,
       "files": [
         {
           "path": "html/understanding/index.html",
-          "sha256": "e0e306d5a087b2b84033a5701fc2fb87c335d66b2e0fbd6052d03f1e6ffb4bff",
-          "bytes": 127002,
+          "sha256": "17b3b9835cef15c9e9cc96cc4017091c7e73b0464b54a6d998dbe87ff6b82e07",
+          "bytes": 168438,
           "kind": "main"
         },
         {
@@ -150818,22 +150879,15 @@
           "sha256": "15c8ff16f0ada0da6f52de91f73d9235a34ab604d93e1dcba4ca3537ac83ba8b",
           "bytes": 15248,
           "kind": "image"
+        },
+        {
+          "path": "html/understanding/local.js",
+          "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
+          "bytes": 22,
+          "kind": "script"
         }
       ],
-      "missing": [],
-      "yuanwen": {
-        "md": "en/u/understanding.md",
-        "sha256": "21e088cf173fca6cfa1a97aea3d0679ce7f8dd4f6133f7040e653036c6b37550",
-        "source_sha256": "e0e306d5a087b2b84033a5701fc2fb87c335d66b2e0fbd6052d03f1e6ffb4bff",
-        "converted_at": "2026-12-07T09:54:44Z",
-        "cite_markers": 220,
-        "cite_defs": 183,
-        "supplements": [],
-        "images": [
-          "en/assets/understanding/figure1.svg"
-        ],
-        "notes": 0
-      }
+      "missing": []
     },
     {
       "slug": "universals-medieval",
@@ -155636,5 +155690,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T04:15:54Z"
+  "updated_at": "2026-12-13T16:11:32Z"
 }

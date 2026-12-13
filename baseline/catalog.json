@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T03:07:02Z",
-  "source": "html/_catalog/20261209T030640Z-contents.html",
+  "fetched_at": "2026-12-13T16:07:49Z",
+  "source": "html/_catalog/20261213T160734Z-contents.html",
   "items": [
     {
       "slug": "18thGerman-preKant",
@@ -1553,7 +1553,7 @@
       "authors": "Hendrik Lorenz",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2465,
+      "doc_order": 2466,
       "has_children": false,
       "bundle": [
         {
@@ -1785,7 +1785,7 @@
       "authors": "Denis Cleary",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2299,
+      "doc_order": 2300,
       "has_children": false,
       "bundle": [
         {
@@ -2998,7 +2998,7 @@
       "authors": "Frederick C. Beiser",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2234,
+      "doc_order": 2235,
       "has_children": false,
       "bundle": [
         {
@@ -3195,7 +3195,7 @@
       "authors": "Neera K. Badhwar and Roderick T. Long",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2190,
+      "doc_order": 2191,
       "has_children": false,
       "bundle": [
         {
@@ -3807,7 +3807,7 @@
       "authors": "Bernard Boxill and J. Angelo Corlett",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2264,
+      "doc_order": 2265,
       "has_children": false,
       "bundle": [
         {
@@ -4884,7 +4884,7 @@
       "authors": "Lauren Ross and James Woodward",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2348,
+      "doc_order": 2349,
       "has_children": false,
       "bundle": [
         {
@@ -7384,7 +7384,7 @@
       "authors": "Marion Smiley",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2274,
+      "doc_order": 2275,
       "has_children": false,
       "bundle": [
         {
@@ -8222,7 +8222,7 @@
       "authors": "Kevin Schilbrack",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2250,
+      "doc_order": 2251,
       "has_children": false,
       "bundle": [
         {
@@ -9078,7 +9078,7 @@
       "authors": "Peter Koellner",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2405,
+      "doc_order": 2406,
       "has_children": false,
       "bundle": [
         {
@@ -9127,7 +9127,7 @@
       "authors": "Fred D’Agostino, Gerald Gaus, and John Thrasher",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2448,
+      "doc_order": 2449,
       "has_children": false,
       "bundle": [
         {
@@ -11410,7 +11410,7 @@
       "authors": "Mats Wahlberg",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2276,
+      "doc_order": 2277,
       "has_children": false,
       "bundle": [
         {
@@ -11429,7 +11429,7 @@
       "authors": "William F. Vallicella",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2422,
+      "doc_order": 2423,
       "has_children": false,
       "bundle": [
         {
@@ -11965,7 +11965,7 @@
       "authors": "Rick Nouwen, Adrian Brasoveanu, Jan van Eijck, and Albert Visser",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2391,
+      "doc_order": 2392,
       "has_children": false,
       "bundle": [
         {
@@ -12711,7 +12711,7 @@
       "authors": "Sherrilyn Roush",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2381,
+      "doc_order": 2382,
       "has_children": false,
       "bundle": [
         {
@@ -12899,7 +12899,7 @@
       "authors": "Pascale Hugon",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2578,
+      "doc_order": 2579,
       "has_children": false,
       "bundle": [
         {
@@ -12994,7 +12994,7 @@
       "authors": "Marcus Giaquinto",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2668,
+      "doc_order": 2669,
       "has_children": false,
       "bundle": [
         {
@@ -13227,7 +13227,7 @@
       "authors": "Jack Zupko",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2572,
+      "doc_order": 2573,
       "has_children": false,
       "bundle": [
         {
@@ -13623,7 +13623,7 @@
       "authors": "Shannon Vallor",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2453,
+      "doc_order": 2454,
       "has_children": false,
       "bundle": [
         {
@@ -13866,7 +13866,7 @@
       "authors": "Stephen M. Downes",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2133,
+      "doc_order": 2134,
       "has_children": false,
       "bundle": [
         {
@@ -15391,7 +15391,7 @@
       "authors": "Rolando Pérez",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2319,
+      "doc_order": 2320,
       "has_children": false,
       "bundle": [
         {
@@ -18312,7 +18312,7 @@
       "authors": "Andrea Staiti and Luca Oliva",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2280,
+      "doc_order": 2281,
       "has_children": false,
       "bundle": [
         {
@@ -18354,7 +18354,7 @@
       "authors": "Desmond Clarke and Erik-Jan Bos",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2233,
+      "doc_order": 2234,
       "has_children": false,
       "bundle": [
         {
@@ -19799,7 +19799,7 @@
       "authors": "Peter Koellner",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2407,
+      "doc_order": 2408,
       "has_children": false,
       "bundle": [
         {
@@ -20659,7 +20659,7 @@
       "authors": "Pierfrancesco Basile",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2679,
+      "doc_order": 2680,
       "has_children": false,
       "bundle": [
         {
@@ -21163,7 +21163,7 @@
       "authors": "Andrea Sangiacomo and Christian Henkel",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2515,
+      "doc_order": 2516,
       "has_children": false,
       "bundle": [
         {
@@ -21974,7 +21974,7 @@
       "authors": "Dan Breazeale and John Walsh",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2241,
+      "doc_order": 2242,
       "has_children": false,
       "bundle": [
         {
@@ -22129,7 +22129,7 @@
       "authors": "Carsten Held",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2158,
+      "doc_order": 2159,
       "has_children": false,
       "bundle": [
         {
@@ -22518,7 +22518,7 @@
       "authors": "Peter Koellner",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2408,
+      "doc_order": 2409,
       "has_children": false,
       "bundle": [
         {
@@ -22970,7 +22970,7 @@
       "authors": "Zachary Hoskins and Antony Duff",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2141,
+      "doc_order": 2142,
       "has_children": false,
       "bundle": [
         {
@@ -25635,7 +25635,7 @@
       "authors": "Lodi Nauta",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2650,
+      "doc_order": 2651,
       "has_children": false,
       "bundle": [
         {
@@ -25915,7 +25915,7 @@
       "authors": "John Conley",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2369,
+      "doc_order": 2370,
       "has_children": false,
       "bundle": [
         {
@@ -26320,7 +26320,7 @@
       "authors": "Martha Bolton",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2416,
+      "doc_order": 2417,
       "has_children": false,
       "bundle": [
         {
@@ -26384,7 +26384,7 @@
       "authors": "Paolo Mancosu",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2517,
+      "doc_order": 2518,
       "has_children": false,
       "bundle": [
         {
@@ -26498,7 +26498,7 @@
       "authors": "David Leopold",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2506,
+      "doc_order": 2507,
       "has_children": false,
       "bundle": [
         {
@@ -26791,7 +26791,7 @@
       "authors": "Henrik Lagerlund",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2530,
+      "doc_order": 2531,
       "has_children": false,
       "bundle": [
         {
@@ -26814,7 +26814,7 @@
       "authors": "Stephen Read",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2552,
+      "doc_order": 2553,
       "has_children": false,
       "bundle": [
         {
@@ -27751,7 +27751,7 @@
       "authors": "Theo M. V. Janssen and Thomas Ede Zimmermann",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2392,
+      "doc_order": 2393,
       "has_children": false,
       "bundle": [
         {
@@ -28802,7 +28802,7 @@
       "authors": "Andrew Chignell and Derk Pereboom",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2567,
+      "doc_order": 2568,
       "has_children": false,
       "bundle": [
         {
@@ -29470,7 +29470,7 @@
       "authors": "Lawrence S. Moss and Maricarmen Martinez",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2409,
+      "doc_order": 2410,
       "has_children": false,
       "bundle": [
         {
@@ -29924,7 +29924,7 @@
       "authors": "Stephen Wilkinson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2317,
+      "doc_order": 2318,
       "has_children": false,
       "bundle": [
         {
@@ -30148,7 +30148,7 @@
       "authors": "Jan Sprenger and Naftali Weinberger",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2424,
+      "doc_order": 2425,
       "has_children": false,
       "bundle": [
         {
@@ -30214,7 +30214,7 @@
       "authors": "Martin Peterson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2495,
+      "doc_order": 2496,
       "has_children": false,
       "bundle": [
         {
@@ -30233,7 +30233,7 @@
       "authors": "Aaron Smuts",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2528,
+      "doc_order": 2529,
       "has_children": false,
       "bundle": [
         {
@@ -30248,7 +30248,7 @@
       "authors": "Nick Huggett",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2727,
+      "doc_order": 2728,
       "has_children": false,
       "bundle": [
         {
@@ -30819,7 +30819,7 @@
       "authors": "Samuel Kerstein",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2601,
+      "doc_order": 2602,
       "has_children": false,
       "bundle": [
         {
@@ -30932,7 +30932,7 @@
       "authors": "Mark Wynn",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2256,
+      "doc_order": 2257,
       "has_children": false,
       "bundle": [
         {
@@ -31217,7 +31217,7 @@
       "authors": "Charles Taliaferro",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2257,
+      "doc_order": 2258,
       "has_children": false,
       "bundle": [
         {
@@ -31286,7 +31286,7 @@
       "authors": "Christopher Hitchcock and Miklós Rédei",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2236,
+      "doc_order": 2237,
       "has_children": false,
       "bundle": [
         {
@@ -32020,7 +32020,7 @@
       "authors": "Suzanne Dovi and Wendy Salkin",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2266,
+      "doc_order": 2267,
       "has_children": false,
       "bundle": [
         {
@@ -32875,7 +32875,7 @@
       "authors": "Peter Schroeder-Heister",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2393,
+      "doc_order": 2394,
       "has_children": false,
       "bundle": [
         {
@@ -33236,7 +33236,7 @@
       "authors": "Sven Ove Hansson",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2342,
+      "doc_order": 2343,
       "has_children": false,
       "bundle": [
         {
@@ -33246,12 +33246,21 @@
       ]
     },
     {
+      "slug": "pseudo-scotus",
+      "title": "Pseudo-Scotus",
+      "authors": "Boaz Faraday Schuman",
+      "alias_of": null,
+      "level": 1,
+      "doc_order": 2129,
+      "has_children": false
+    },
+    {
       "slug": "psychiatry",
       "title": "psychiatry, philosophy of",
       "authors": "Dominic Murphy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2130,
+      "doc_order": 2131,
       "has_children": false,
       "bundle": [
         {
@@ -33270,7 +33279,7 @@
       "authors": "Martin Kusch",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2131,
+      "doc_order": 2132,
       "has_children": false,
       "bundle": [
         {
@@ -33312,7 +33321,7 @@
       "authors": "Megan Delehanty and Anya Plutynski",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2134,
+      "doc_order": 2135,
       "has_children": false,
       "bundle": [
         {
@@ -33327,7 +33336,7 @@
       "authors": "Julian Reiss",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2135,
+      "doc_order": 2136,
       "has_children": false,
       "bundle": [
         {
@@ -33350,7 +33359,7 @@
       "authors": "Jonathan Quong",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2139,
+      "doc_order": 2140,
       "has_children": false,
       "bundle": [
         {
@@ -33365,7 +33374,7 @@
       "authors": "Ruth Faden, Justin Bernstein, and Sirine Shebaya",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2137,
+      "doc_order": 2138,
       "has_children": false,
       "bundle": [
         {
@@ -33384,7 +33393,7 @@
       "authors": "Axel Gosseries and Tom Parr",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2138,
+      "doc_order": 2139,
       "has_children": false,
       "bundle": [
         {
@@ -33403,7 +33412,7 @@
       "authors": "Michael Seidler",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2140,
+      "doc_order": 2141,
       "has_children": false,
       "bundle": [
         {
@@ -33418,7 +33427,7 @@
       "authors": "Richard Bett",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2142,
+      "doc_order": 2143,
       "has_children": false,
       "bundle": [
         {
@@ -33433,7 +33442,7 @@
       "authors": "Carl Huffman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2144,
+      "doc_order": 2145,
       "has_children": false,
       "bundle": [
         {
@@ -33448,7 +33457,7 @@
       "authors": "Carl Huffman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2145,
+      "doc_order": 2146,
       "has_children": false,
       "bundle": [
         {
@@ -33478,7 +33487,7 @@
       "authors": "Jenann Ismael",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2151,
+      "doc_order": 2152,
       "has_children": true,
       "bundle": [
         {
@@ -33509,7 +33518,7 @@
       "authors": "Sheldon Goldstein",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2153,
+      "doc_order": 2154,
       "has_children": false,
       "bundle": [
         {
@@ -33532,7 +33541,7 @@
       "authors": "Giancarlo Ghirardi and Angelo Bassi",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2154,
+      "doc_order": 2155,
       "has_children": false,
       "bundle": [
         {
@@ -33551,7 +33560,7 @@
       "authors": "Robert B. Griffiths",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2155,
+      "doc_order": 2156,
       "has_children": false,
       "bundle": [
         {
@@ -33570,7 +33579,7 @@
       "authors": "Jan Faye",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2156,
+      "doc_order": 2157,
       "has_children": false,
       "bundle": [
         {
@@ -33585,7 +33594,7 @@
       "authors": "Guido Bacciagaluppi",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2163,
+      "doc_order": 2164,
       "has_children": false,
       "bundle": [
         {
@@ -33608,7 +33617,7 @@
       "authors": "Jeffrey Barrett",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2157,
+      "doc_order": 2158,
       "has_children": false,
       "bundle": [
         {
@@ -33627,7 +33636,7 @@
       "authors": "Lev Vaidman",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2159,
+      "doc_order": 2160,
       "has_children": false,
       "bundle": [
         {
@@ -33646,7 +33655,7 @@
       "authors": "Olimpia Lombardi and Dennis Dieks",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2160,
+      "doc_order": 2161,
       "has_children": false,
       "bundle": [
         {
@@ -33665,7 +33674,7 @@
       "authors": "Carlo Rovelli",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2161,
+      "doc_order": 2162,
       "has_children": false,
       "bundle": [
         {
@@ -33684,7 +33693,7 @@
       "authors": "Simon Friederich and Peter W. Evans",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2162,
+      "doc_order": 2163,
       "has_children": false,
       "bundle": [
         {
@@ -33703,7 +33712,7 @@
       "authors": "Harald Atmanspacher",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2166,
+      "doc_order": 2167,
       "has_children": false,
       "bundle": [
         {
@@ -33742,7 +33751,7 @@
       "authors": "Jeffrey Bub",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2173,
+      "doc_order": 2174,
       "has_children": false,
       "bundle": [
         {
@@ -33761,7 +33770,7 @@
       "authors": "Arthur Fine",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2167,
+      "doc_order": 2168,
       "has_children": false,
       "bundle": [
         {
@@ -33776,7 +33785,7 @@
       "authors": "Steven French and Tomasz Bigaj",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2168,
+      "doc_order": 2169,
       "has_children": false,
       "bundle": [
         {
@@ -33807,7 +33816,7 @@
       "authors": "Wayne Myrvold",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2171,
+      "doc_order": 2172,
       "has_children": false,
       "bundle": [
         {
@@ -33826,7 +33835,7 @@
       "authors": "Fred Kronz and Tracy Lupher",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2169,
+      "doc_order": 2170,
       "has_children": false,
       "bundle": [
         {
@@ -33849,7 +33858,7 @@
       "authors": "Michael Cuffaro and Amit Hagar",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2172,
+      "doc_order": 2173,
       "has_children": false,
       "bundle": [
         {
@@ -33888,7 +33897,7 @@
       "authors": "Alexander Wilce",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2176,
+      "doc_order": 2177,
       "has_children": false,
       "bundle": [
         {
@@ -33915,7 +33924,7 @@
       "authors": "Jan Hilgevoord and Jos Uffink",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2635,
+      "doc_order": 2636,
       "has_children": false,
       "bundle": [
         {
@@ -33938,7 +33947,7 @@
       "authors": "Michael Tye",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2147,
+      "doc_order": 2148,
       "has_children": true,
       "bundle": [
         {
@@ -33953,7 +33962,7 @@
       "authors": "Alex Byrne",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2148,
+      "doc_order": 2149,
       "has_children": false,
       "bundle": [
         {
@@ -34004,7 +34013,7 @@
       "authors": "Martine Nida-Rümelin and Donnchadh O Conaill",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2149,
+      "doc_order": 2150,
       "has_children": false,
       "bundle": [
         {
@@ -34042,7 +34051,7 @@
       "authors": "Gabriel Uzquiano",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2150,
+      "doc_order": 2151,
       "has_children": false,
       "bundle": [
         {
@@ -34065,7 +34074,7 @@
       "authors": "Richard Healey",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2165,
+      "doc_order": 2166,
       "has_children": false,
       "bundle": [
         {
@@ -34088,7 +34097,7 @@
       "authors": "Meinard Kuhlmann",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2174,
+      "doc_order": 2175,
       "has_children": false,
       "bundle": [
         {
@@ -34115,7 +34124,7 @@
       "authors": "Steven Weinstein and Dean Rickles",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2175,
+      "doc_order": 2176,
       "has_children": false,
       "bundle": [
         {
@@ -34134,7 +34143,7 @@
       "authors": "Charles Cross and Floris Roelofsen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2178,
+      "doc_order": 2179,
       "has_children": false,
       "bundle": [
         {
@@ -34161,7 +34170,7 @@
       "authors": "Peter Hylton and Gary Kemp",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2179,
+      "doc_order": 2180,
       "has_children": true,
       "bundle": [
         {
@@ -34180,7 +34189,7 @@
       "authors": "Thomas Forster",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2181,
+      "doc_order": 2182,
       "has_children": false,
       "bundle": [
         {
@@ -34199,7 +34208,7 @@
       "authors": "Herman Cappelen, Ernest Lepore, and Matthew McKeever",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2182,
+      "doc_order": 2183,
       "has_children": false,
       "bundle": [
         {
@@ -34222,7 +34231,7 @@
       "authors": "Michael James and Adam Burgos",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2183,
+      "doc_order": 2184,
       "has_children": true,
       "bundle": [
         {
@@ -34237,7 +34246,7 @@
       "authors": "Ana María Mora-Márquez and Iacopo Costa",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2186,
+      "doc_order": 2187,
       "has_children": false,
       "bundle": [
         {
@@ -34260,7 +34269,7 @@
       "authors": "Fraser MacBride, Mathieu Marion, María José Frápolli, Dorothy Edgington, Edward Elliott, Sebastian Lutz, and Jeffrey Paris",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2187,
+      "doc_order": 2188,
       "has_children": true,
       "bundle": [
         {
@@ -34283,7 +34292,7 @@
       "authors": "Partha Dasgupta",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2188,
+      "doc_order": 2189,
       "has_children": false,
       "bundle": [
         {
@@ -34306,7 +34315,7 @@
       "authors": "Erland Sellberg",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2189,
+      "doc_order": 2190,
       "has_children": false,
       "bundle": [
         {
@@ -34321,7 +34330,7 @@
       "authors": "Peter West, Kevin Lower, Natalia Strok, Pedro Pricladnitzky, Fabio Malfara, Manuel Fasko, and Christopher P. Noble",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2196,
+      "doc_order": 2197,
       "has_children": false,
       "bundle": [
         {
@@ -34336,7 +34345,7 @@
       "authors": "Peter Markie and M. Folescu",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2197,
+      "doc_order": 2198,
       "has_children": false,
       "bundle": [
         {
@@ -34351,7 +34360,7 @@
       "authors": "Thomas Nickles",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2202,
+      "doc_order": 2203,
       "has_children": false,
       "bundle": [
         {
@@ -34366,7 +34375,7 @@
       "authors": "Niko Kolodny and John Brunero",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2203,
+      "doc_order": 2204,
       "has_children": false,
       "bundle": [
         {
@@ -34385,7 +34394,7 @@
       "authors": "Lara Buchak",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2195,
+      "doc_order": 2196,
       "has_children": false,
       "bundle": [
         {
@@ -34404,7 +34413,7 @@
       "authors": "R. A. Briggs",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2194,
+      "doc_order": 2195,
       "has_children": false,
       "bundle": [
         {
@@ -34423,7 +34432,7 @@
       "authors": "Benjamin Kiesewetter and Alex Worsnip",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2204,
+      "doc_order": 2205,
       "has_children": false,
       "bundle": [
         {
@@ -34446,7 +34455,7 @@
       "authors": "Patrick McAllister",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2205,
+      "doc_order": 2206,
       "has_children": false,
       "bundle": [
         {
@@ -34469,7 +34478,7 @@
       "authors": "Leif Wenar",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2206,
+      "doc_order": 2207,
       "has_children": false,
       "bundle": [
         {
@@ -34503,7 +34512,7 @@
       "authors": "Alexander Miller",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2207,
+      "doc_order": 2208,
       "has_children": true,
       "bundle": [
         {
@@ -34552,7 +34561,7 @@
       "authors": "Drew Khlentzos",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2208,
+      "doc_order": 2209,
       "has_children": false,
       "bundle": [
         {
@@ -34587,7 +34596,7 @@
       "authors": "Stathis Psillos",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2213,
+      "doc_order": 2214,
       "has_children": false,
       "bundle": [
         {
@@ -34633,7 +34642,7 @@
       "authors": "Frederic Portoraro",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2216,
+      "doc_order": 2217,
       "has_children": false,
       "bundle": [
         {
@@ -34652,7 +34661,7 @@
       "authors": "Robert Koons",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2218,
+      "doc_order": 2219,
       "has_children": false,
       "bundle": [
         {
@@ -34703,7 +34712,7 @@
       "authors": "Henry S. Richardson",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2219,
+      "doc_order": 2220,
       "has_children": false,
       "bundle": [
         {
@@ -34718,7 +34727,7 @@
       "authors": "Michael Ridge",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2221,
+      "doc_order": 2222,
       "has_children": false,
       "bundle": [
         {
@@ -34737,7 +34746,7 @@
       "authors": "Stephen Finlay and Mark Schroeder",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2222,
+      "doc_order": 2223,
       "has_children": false,
       "bundle": [
         {
@@ -34756,7 +34765,7 @@
       "authors": "Maria Alvarez and Jonathan Way",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2223,
+      "doc_order": 2224,
       "has_children": false,
       "bundle": [
         {
@@ -34771,7 +34780,7 @@
       "authors": "Mattias Iser",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2224,
+      "doc_order": 2225,
       "has_children": false,
       "bundle": [
         {
@@ -34786,7 +34795,7 @@
       "authors": "Linda Radzik and Colleen Murphy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2225,
+      "doc_order": 2226,
       "has_children": false,
       "bundle": [
         {
@@ -34801,7 +34810,7 @@
       "authors": "Walter Dean and Alberto Naibo",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2226,
+      "doc_order": 2227,
       "has_children": false,
       "bundle": [
         {
@@ -34840,7 +34849,7 @@
       "authors": "Christian Barry",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2227,
+      "doc_order": 2228,
       "has_children": false,
       "bundle": [
         {
@@ -34859,7 +34868,7 @@
       "authors": "Ingo Brigandt and Alan Love",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2229,
+      "doc_order": 2230,
       "has_children": false,
       "bundle": [
         {
@@ -34882,7 +34891,7 @@
       "authors": "Eliot Michaelson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2231,
+      "doc_order": 2232,
       "has_children": false,
       "bundle": [
         {
@@ -34901,7 +34910,7 @@
       "authors": "Carl Knight",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2232,
+      "doc_order": 2233,
       "has_children": false,
       "bundle": [
         {
@@ -34916,7 +34925,7 @@
       "authors": "Clark Glymour and Frederick Eberhardt",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2235,
+      "doc_order": 2236,
       "has_children": true,
       "bundle": [
         {
@@ -34955,7 +34964,7 @@
       "authors": "Ryan Nichols and Gideon Yaffe",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2237,
+      "doc_order": 2238,
       "has_children": true,
       "bundle": [
         {
@@ -34974,7 +34983,7 @@
       "authors": "Terence Cuneo",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2238,
+      "doc_order": 2239,
       "has_children": false,
       "bundle": [
         {
@@ -34989,7 +34998,7 @@
       "authors": "Rebecca Copenhaver",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2239,
+      "doc_order": 2240,
       "has_children": false,
       "bundle": [
         {
@@ -35008,7 +35017,7 @@
       "authors": "Alessandro Salice, James DuBois, and Barry Smith",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2240,
+      "doc_order": 2241,
       "has_children": false,
       "bundle": [
         {
@@ -35023,7 +35032,7 @@
       "authors": "Jan Woleński",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2242,
+      "doc_order": 2243,
       "has_children": false,
       "bundle": [
         {
@@ -35038,7 +35047,7 @@
       "authors": "Fraser MacBride",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2243,
+      "doc_order": 2244,
       "has_children": true,
       "bundle": [
         {
@@ -35057,7 +35066,7 @@
       "authors": "Jeffrey Brower",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2244,
+      "doc_order": 2245,
       "has_children": false,
       "bundle": [
         {
@@ -35076,7 +35085,7 @@
       "authors": "Maria Baghramian and J. Adam Carter",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2245,
+      "doc_order": 2246,
       "has_children": true,
       "bundle": [
         {
@@ -35091,7 +35100,7 @@
       "authors": "Alvin Goldman and Bob Beddor",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2247,
+      "doc_order": 2248,
       "has_children": false,
       "bundle": [
         {
@@ -35110,7 +35119,7 @@
       "authors": "Mikel Burley",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2249,
+      "doc_order": 2250,
       "has_children": false,
       "bundle": [
         {
@@ -35129,7 +35138,7 @@
       "authors": "Peter Forrest",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2251,
+      "doc_order": 2252,
       "has_children": false,
       "bundle": [
         {
@@ -35144,7 +35153,7 @@
       "authors": "Jason Marsh",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2252,
+      "doc_order": 2253,
       "has_children": false,
       "bundle": [
         {
@@ -35159,7 +35168,7 @@
       "authors": "John Hare and Jennifer Herdt",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2254,
+      "doc_order": 2255,
       "has_children": false,
       "bundle": [
         {
@@ -35174,7 +35183,7 @@
       "authors": "Chris Eberle and Terence Cuneo",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2258,
+      "doc_order": 2259,
       "has_children": false,
       "bundle": [
         {
@@ -35193,7 +35202,7 @@
       "authors": "Helen De Cruz",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2259,
+      "doc_order": 2260,
       "has_children": false,
       "bundle": [
         {
@@ -35208,7 +35217,7 @@
       "authors": "J. L. Schellenberg",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2260,
+      "doc_order": 2261,
       "has_children": false,
       "bundle": [
         {
@@ -35223,7 +35232,7 @@
       "authors": "Mark Webb",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2262,
+      "doc_order": 2263,
       "has_children": false,
       "bundle": [
         {
@@ -35238,7 +35247,7 @@
       "authors": "Michael Scott",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2263,
+      "doc_order": 2264,
       "has_children": false,
       "bundle": [
         {
@@ -35257,7 +35266,7 @@
       "authors": "David Basinger",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2261,
+      "doc_order": 2262,
       "has_children": false,
       "bundle": [
         {
@@ -35276,7 +35285,7 @@
       "authors": "John S. Wilkins and Pierrick Bourrat",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2265,
+      "doc_order": 2266,
       "has_children": false,
       "bundle": [
         {
@@ -35330,7 +35339,7 @@
       "authors": "Frank Lovett",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2269,
+      "doc_order": 2270,
       "has_children": false,
       "bundle": [
         {
@@ -35345,7 +35354,7 @@
       "authors": "Gustaf Arrhenius, Jesper Ryberg, and Torbjörn Tännsjö",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2270,
+      "doc_order": 2271,
       "has_children": false,
       "bundle": [
         {
@@ -35368,7 +35377,7 @@
       "authors": "Robin S. Dillon",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2272,
+      "doc_order": 2273,
       "has_children": false,
       "bundle": [
         {
@@ -35383,7 +35392,7 @@
       "authors": "Benedict Eastaugh",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2277,
+      "doc_order": 2278,
       "has_children": false,
       "bundle": [
         {
@@ -35402,7 +35411,7 @@
       "authors": "Allen Buchanan and Alexander Motchoulski",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2278,
+      "doc_order": 2279,
       "has_children": false,
       "bundle": [
         {
@@ -35432,7 +35441,7 @@
       "authors": "Paul Streveler",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2279,
+      "doc_order": 2280,
       "has_children": false,
       "bundle": [
         {
@@ -35451,7 +35460,7 @@
       "authors": "David Pellauer, Bernard Dauenhauer, and Scott Davidson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2281,
+      "doc_order": 2282,
       "has_children": false,
       "bundle": [
         {
@@ -35466,7 +35475,7 @@
       "authors": "Leif Wenar and Rowan Cruft",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2282,
+      "doc_order": 2283,
       "has_children": true,
       "bundle": [
         {
@@ -35489,7 +35498,7 @@
       "authors": "David William Archard",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2283,
+      "doc_order": 2284,
       "has_children": false,
       "bundle": [
         {
@@ -35504,7 +35513,7 @@
       "authors": "Peter Jones",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2285,
+      "doc_order": 2286,
       "has_children": false,
       "bundle": [
         {
@@ -35519,7 +35528,7 @@
       "authors": "James Nickel and Adam Etinson",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2286,
+      "doc_order": 2287,
       "has_children": false,
       "bundle": [
         {
@@ -35534,7 +35543,7 @@
       "authors": "Joseph LaPorte",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2289,
+      "doc_order": 2290,
       "has_children": false,
       "bundle": [
         {
@@ -35557,7 +35566,7 @@
       "authors": "Sven Ove Hansson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2290,
+      "doc_order": 2291,
       "has_children": false,
       "bundle": [
         {
@@ -35618,7 +35627,7 @@
       "authors": "Bjørn Ramberg and Susan Dieleman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2296,
+      "doc_order": 2297,
       "has_children": false,
       "bundle": [
         {
@@ -35633,7 +35642,7 @@
       "authors": "Wayne Cristaudo",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2297,
+      "doc_order": 2298,
       "has_children": false,
       "bundle": [
         {
@@ -35652,7 +35661,7 @@
       "authors": "Benjamin Pollock",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2298,
+      "doc_order": 2299,
       "has_children": false,
       "bundle": [
         {
@@ -35667,7 +35676,7 @@
       "authors": "Christopher Bertram",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2301,
+      "doc_order": 2302,
       "has_children": false,
       "bundle": [
         {
@@ -35682,7 +35691,7 @@
       "authors": "Kelly A. Parker and Scott Pratt",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2303,
+      "doc_order": 2304,
       "has_children": false,
       "bundle": [
         {
@@ -35717,7 +35726,7 @@
       "authors": "Alexander Miller and Olivia Sultanescu",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2305,
+      "doc_order": 2306,
       "has_children": false,
       "bundle": [
         {
@@ -35740,7 +35749,7 @@
       "authors": "Kristen Rundle and Jeremy Waldron",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2307,
+      "doc_order": 2308,
       "has_children": false,
       "bundle": [
         {
@@ -35755,7 +35764,7 @@
       "authors": "Andrew David Irvine",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2308,
+      "doc_order": 2309,
       "has_children": true,
       "bundle": [
         {
@@ -35806,7 +35815,7 @@
       "authors": "Charles Pigden",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2310,
+      "doc_order": 2311,
       "has_children": false,
       "bundle": [
         {
@@ -35821,7 +35830,7 @@
       "authors": "Harry Deutsch, Oliver Marshall, and Andrew David Irvine",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2311,
+      "doc_order": 2312,
       "has_children": false,
       "bundle": [
         {
@@ -35890,7 +35899,7 @@
       "authors": "Julia Tanney",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2312,
+      "doc_order": 2313,
       "has_children": false,
       "bundle": [
         {
@@ -35921,7 +35930,7 @@
       "authors": "Gyongyi Hegedus",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2313,
+      "doc_order": 2314,
       "has_children": false,
       "bundle": [
         {
@@ -35940,7 +35949,7 @@
       "authors": "James Blumenthal and James Apple",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2314,
+      "doc_order": 2315,
       "has_children": false,
       "bundle": [
         {
@@ -35959,7 +35968,7 @@
       "authors": "Jonathan C. Gold",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2316,
+      "doc_order": 2317,
       "has_children": false,
       "bundle": [
         {
@@ -35978,7 +35987,7 @@
       "authors": "Herman Saatkamp and Martin Coleman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2321,
+      "doc_order": 2322,
       "has_children": false,
       "bundle": [
         {
@@ -35993,7 +36002,7 @@
       "authors": "Jack Reynolds and Pierre-Jean Renaudie",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2322,
+      "doc_order": 2323,
       "has_children": false,
       "bundle": [
         {
@@ -36012,7 +36021,7 @@
       "authors": "Zachary Davis and Anthony Steinbock",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2324,
+      "doc_order": 2325,
       "has_children": false,
       "bundle": [
         {
@@ -36031,7 +36040,7 @@
       "authors": "Andrew Bowie",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2325,
+      "doc_order": 2326,
       "has_children": false,
       "bundle": [
         {
@@ -36046,7 +36055,7 @@
       "authors": "John Corcoran and Idris Samawi Hamid",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2326,
+      "doc_order": 2327,
       "has_children": false,
       "bundle": [
         {
@@ -36065,7 +36074,7 @@
       "authors": "Lydia L. Moland",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2327,
+      "doc_order": 2328,
       "has_children": false,
       "bundle": [
         {
@@ -36084,7 +36093,7 @@
       "authors": "Allen Speight",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2329,
+      "doc_order": 2330,
       "has_children": false,
       "bundle": [
         {
@@ -36099,7 +36108,7 @@
       "authors": "Katia D. Hay",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2328,
+      "doc_order": 2329,
       "has_children": false,
       "bundle": [
         {
@@ -36114,7 +36123,7 @@
       "authors": "Michael Forster",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2330,
+      "doc_order": 2331,
       "has_children": false,
       "bundle": [
         {
@@ -36133,7 +36142,7 @@
       "authors": "Thomas Oberdan and Friedrich Stadler",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2331,
+      "doc_order": 2332,
       "has_children": false,
       "bundle": [
         {
@@ -36148,7 +36157,7 @@
       "authors": "Lars Vinx",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2332,
+      "doc_order": 2333,
       "has_children": false,
       "bundle": [
         {
@@ -36163,7 +36172,7 @@
       "authors": "Daniel Weidner",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2333,
+      "doc_order": 2334,
       "has_children": false,
       "bundle": [
         {
@@ -36178,7 +36187,7 @@
       "authors": "Volker Peckhaus",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2334,
+      "doc_order": 2335,
       "has_children": false,
       "bundle": [
         {
@@ -36193,7 +36202,7 @@
       "authors": "Chris Fraser",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2335,
+      "doc_order": 2336,
       "has_children": false,
       "bundle": [
         {
@@ -36232,7 +36241,7 @@
       "authors": "Thomas Izbicki and Matthias Kaufmann",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2336,
+      "doc_order": 2337,
       "has_children": false,
       "bundle": [
         {
@@ -36247,7 +36256,7 @@
       "authors": "Robert Wicks",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2337,
+      "doc_order": 2338,
       "has_children": true,
       "bundle": [
         {
@@ -36262,7 +36271,7 @@
       "authors": "Sandra Shapshay",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2338,
+      "doc_order": 2339,
       "has_children": false,
       "bundle": [
         {
@@ -36277,7 +36286,7 @@
       "authors": "Michael Barber",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2339,
+      "doc_order": 2340,
       "has_children": false,
       "bundle": [
         {
@@ -36292,7 +36301,7 @@
       "authors": "Sabina Leonelli",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2358,
+      "doc_order": 2359,
       "has_children": false,
       "bundle": [
         {
@@ -36358,7 +36367,7 @@
       "authors": "Nora Mills Boyd and James Bogen",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2343,
+      "doc_order": 2344,
       "has_children": false,
       "bundle": [
         {
@@ -36373,7 +36382,7 @@
       "authors": "Jutta Schickore",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2345,
+      "doc_order": 2346,
       "has_children": false,
       "bundle": [
         {
@@ -36388,7 +36397,7 @@
       "authors": "James Woodward and Lauren Ross",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2347,
+      "doc_order": 2348,
       "has_children": false,
       "bundle": [
         {
@@ -36411,7 +36420,7 @@
       "authors": "Helen Longino",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2350,
+      "doc_order": 2351,
       "has_children": false,
       "bundle": [
         {
@@ -36426,7 +36435,7 @@
       "authors": "Brian Hepburn and Hanne Andersen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2351,
+      "doc_order": 2352,
       "has_children": false,
       "bundle": [
         {
@@ -36445,7 +36454,7 @@
       "authors": "Julian Reiss and Jan Sprenger",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2352,
+      "doc_order": 2353,
       "has_children": false,
       "bundle": [
         {
@@ -36464,7 +36473,7 @@
       "authors": "David Ludwig and Stéphanie Ruphy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2353,
+      "doc_order": 2354,
       "has_children": false,
       "bundle": [
         {
@@ -36479,7 +36488,7 @@
       "authors": "Ilkka Niiniluoto",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2354,
+      "doc_order": 2355,
       "has_children": false,
       "bundle": [
         {
@@ -36498,7 +36507,7 @@
       "authors": "Anjan Chakravartty",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2355,
+      "doc_order": 2356,
       "has_children": true,
       "bundle": [
         {
@@ -36513,7 +36522,7 @@
       "authors": "Raphael van Riel and Robert Van Gulick",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2228,
+      "doc_order": 2229,
       "has_children": true,
       "bundle": [
         {
@@ -36532,7 +36541,7 @@
       "authors": "Roman Frigg and James Nguyen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2357,
+      "doc_order": 2358,
       "has_children": false,
       "bundle": [
         {
@@ -36555,7 +36564,7 @@
       "authors": "Fiona Fidler and John Wilcox",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2268,
+      "doc_order": 2269,
       "has_children": false,
       "bundle": [
         {
@@ -36578,7 +36587,7 @@
       "authors": "Thomas Nickles",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2359,
+      "doc_order": 2360,
       "has_children": false,
       "bundle": [
         {
@@ -36593,7 +36602,7 @@
       "authors": "Kyle Stanford",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2636,
+      "doc_order": 2637,
       "has_children": false,
       "bundle": [
         {
@@ -36612,7 +36621,7 @@
       "authors": "Jordi Cat",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2344,
+      "doc_order": 2345,
       "has_children": false,
       "bundle": [
         {
@@ -36635,7 +36644,7 @@
       "authors": "Alexander Broadie and Craig Smith",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2365,
+      "doc_order": 2366,
       "has_children": false,
       "bundle": [
         {
@@ -36650,7 +36659,7 @@
       "authors": "Gordon Graham",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2366,
+      "doc_order": 2367,
       "has_children": false,
       "bundle": [
         {
@@ -36680,7 +36689,7 @@
       "authors": "Allen Buchanan and Elizabeth Levinson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2372,
+      "doc_order": 2373,
       "has_children": false,
       "bundle": [
         {
@@ -36722,7 +36731,7 @@
       "authors": "Joel Smith",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2377,
+      "doc_order": 2378,
       "has_children": true,
       "bundle": [
         {
@@ -36753,7 +36762,7 @@
       "authors": "Shaun Gallagher and Dan Zahavi",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2378,
+      "doc_order": 2379,
       "has_children": false,
       "bundle": [
         {
@@ -36772,7 +36781,7 @@
       "authors": "Ian Deweese-Boyd",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2379,
+      "doc_order": 2380,
       "has_children": false,
       "bundle": [
         {
@@ -36787,7 +36796,7 @@
       "authors": "Helen Frowe and Jonathan Parry",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2380,
+      "doc_order": 2381,
       "has_children": false,
       "bundle": [
         {
@@ -36802,7 +36811,7 @@
       "authors": "Brie Gertler and Matt Duncan",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2382,
+      "doc_order": 2383,
       "has_children": true,
       "bundle": [
         {
@@ -36860,7 +36869,7 @@
       "authors": "Andy Egan and Michael G. Titelbaum",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2384,
+      "doc_order": 2385,
       "has_children": false,
       "bundle": [
         {
@@ -36906,7 +36915,7 @@
       "authors": "Thomas Bolander",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2385,
+      "doc_order": 2386,
       "has_children": false,
       "bundle": [
         {
@@ -36929,7 +36938,7 @@
       "authors": "Willem deVries and Carl Sachs",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2387,
+      "doc_order": 2388,
       "has_children": false,
       "bundle": [
         {
@@ -36944,7 +36953,7 @@
       "authors": "Stephan Meier-Oeser",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2397,
+      "doc_order": 2398,
       "has_children": false,
       "bundle": [
         {
@@ -36963,7 +36972,7 @@
       "authors": "Katja Vogt",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2398,
+      "doc_order": 2399,
       "has_children": false,
       "bundle": [
         {
@@ -36978,7 +36987,7 @@
       "authors": "Gary Hatfield",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2399,
+      "doc_order": 2400,
       "has_children": false,
       "bundle": [
         {
@@ -36997,7 +37006,7 @@
       "authors": "Joan Bagaria",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2402,
+      "doc_order": 2403,
       "has_children": true,
       "bundle": [
         {
@@ -37024,7 +37033,7 @@
       "authors": "Laura Crosilla",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2404,
+      "doc_order": 2405,
       "has_children": false,
       "bundle": [
         {
@@ -37055,7 +37064,7 @@
       "authors": "M. Randall Holmes",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2403,
+      "doc_order": 2404,
       "has_children": false,
       "bundle": [
         {
@@ -37074,7 +37083,7 @@
       "authors": "José Ferreirós",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2406,
+      "doc_order": 2407,
       "has_children": false,
       "bundle": [
         {
@@ -37093,7 +37102,7 @@
       "authors": "Raja Halwani",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2411,
+      "doc_order": 2412,
       "has_children": false,
       "bundle": [
         {
@@ -37108,7 +37117,7 @@
       "authors": "Benjamin Morison",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2412,
+      "doc_order": 2413,
       "has_children": false,
       "bundle": [
         {
@@ -37154,7 +37163,7 @@
       "authors": "Michael B. Gill",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2413,
+      "doc_order": 2414,
       "has_children": true,
       "bundle": [
         {
@@ -37169,7 +37178,7 @@
       "authors": "Neil Dalal",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2320,
+      "doc_order": 2321,
       "has_children": false,
       "bundle": [
         {
@@ -37184,7 +37193,7 @@
       "authors": "Charles Goodman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2315,
+      "doc_order": 2316,
       "has_children": false,
       "bundle": [
         {
@@ -37218,7 +37227,7 @@
       "authors": "Alessandro Conti",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2415,
+      "doc_order": 2416,
       "has_children": false,
       "bundle": [
         {
@@ -37233,7 +37242,7 @@
       "authors": "Barton Schultz",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2417,
+      "doc_order": 2418,
       "has_children": false,
       "bundle": [
         {
@@ -37263,7 +37272,7 @@
       "authors": "Philippe Schlenker, Jonathan Lamberton, and Jeremy Kuhn",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2418,
+      "doc_order": 2419,
       "has_children": false,
       "bundle": [
         {
@@ -37406,7 +37415,7 @@
       "authors": "Arvind-Pal S. Mandair",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2419,
+      "doc_order": 2420,
       "has_children": false,
       "bundle": [
         {
@@ -37425,7 +37434,7 @@
       "authors": "Ana María Mora-Márquez",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2420,
+      "doc_order": 2421,
       "has_children": false,
       "bundle": [
         {
@@ -37444,7 +37453,7 @@
       "authors": "A. Rebecca Rozelle-Stone and Benjamin P. Davis",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2685,
+      "doc_order": 2686,
       "has_children": false,
       "bundle": [
         {
@@ -37459,7 +37468,7 @@
       "authors": "Alan Baker",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2421,
+      "doc_order": 2422,
       "has_children": true,
       "bundle": [
         {
@@ -37482,7 +37491,7 @@
       "authors": "Christoph Helmig",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2423,
+      "doc_order": 2424,
       "has_children": false,
       "bundle": [
         {
@@ -37501,7 +37510,7 @@
       "authors": "Eric Winsberg and Ramon Alvarado",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2425,
+      "doc_order": 2426,
       "has_children": false,
       "bundle": [
         {
@@ -37516,7 +37525,7 @@
       "authors": "Kevin Timpe",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2426,
+      "doc_order": 2427,
       "has_children": false,
       "bundle": [
         {
@@ -37531,7 +37540,7 @@
       "authors": "Julie Brumberg-Chaumont and E. Jennifer Ashworth",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2428,
+      "doc_order": 2429,
       "has_children": false,
       "bundle": [
         {
@@ -37546,7 +37555,7 @@
       "authors": "Angelika Kratzer",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2430,
+      "doc_order": 2431,
       "has_children": false,
       "bundle": [
         {
@@ -37577,7 +37586,7 @@
       "authors": "Timothy Perrine",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2431,
+      "doc_order": 2432,
       "has_children": false,
       "bundle": [
         {
@@ -37596,7 +37605,7 @@
       "authors": "Juan Comesaña and Peter Klein",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2432,
+      "doc_order": 2433,
       "has_children": true,
       "bundle": [
         {
@@ -37619,7 +37628,7 @@
       "authors": "Katja Vogt",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2434,
+      "doc_order": 2435,
       "has_children": false,
       "bundle": [
         {
@@ -37634,7 +37643,7 @@
       "authors": "Gary Ebbs",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2435,
+      "doc_order": 2436,
       "has_children": false,
       "bundle": [
         {
@@ -37653,7 +37662,7 @@
       "authors": "Plínio Junqueira Smith and Otávio Bueno",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2436,
+      "doc_order": 2437,
       "has_children": false,
       "bundle": [
         {
@@ -37668,7 +37677,7 @@
       "authors": "Charles Bolyard",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2437,
+      "doc_order": 2438,
       "has_children": false,
       "bundle": [
         {
@@ -37706,7 +37715,7 @@
       "authors": "Gregg Caruso",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2433,
+      "doc_order": 2434,
       "has_children": false,
       "bundle": [
         {
@@ -37721,7 +37730,7 @@
       "authors": "Samuel Fleischacker",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2441,
+      "doc_order": 2442,
       "has_children": false,
       "bundle": [
         {
@@ -37736,7 +37745,7 @@
       "authors": "Christian List",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2442,
+      "doc_order": 2443,
       "has_children": false,
       "bundle": [
         {
@@ -37759,7 +37768,7 @@
       "authors": "Ron Mallon",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2446,
+      "doc_order": 2447,
       "has_children": false,
       "bundle": [
         {
@@ -37778,7 +37787,7 @@
       "authors": "Seumas Miller",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2450,
+      "doc_order": 2451,
       "has_children": false,
       "bundle": [
         {
@@ -37793,7 +37802,7 @@
       "authors": "Stuart White",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2452,
+      "doc_order": 2453,
       "has_children": false,
       "bundle": [
         {
@@ -37812,7 +37821,7 @@
       "authors": "Cristina Bicchieri, Ryan Muldoon, and Alessandro Sontuoso",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2454,
+      "doc_order": 2455,
       "has_children": false,
       "bundle": [
         {
@@ -37839,7 +37848,7 @@
       "authors": "Brian Epstein",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2455,
+      "doc_order": 2456,
       "has_children": false,
       "bundle": [
         {
@@ -37855,10 +37864,10 @@
     {
       "slug": "social-procedures",
       "title": "social procedures, formal approaches",
-      "authors": "Jan van Eijck and Rineke (L.C.) Verbrugge",
+      "authors": "Jan van Eijck, Rineke (L.C.) Verbrugge, and Dominik Klein",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2456,
+      "doc_order": 2457,
       "has_children": false,
       "bundle": [
         {
@@ -37881,7 +37890,7 @@
       "authors": "Pablo Gilabert and Martin O’Neill",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2451,
+      "doc_order": 2452,
       "has_children": false,
       "bundle": [
         {
@@ -37900,7 +37909,7 @@
       "authors": "Catherine Driscoll",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2457,
+      "doc_order": 2458,
       "has_children": false,
       "bundle": [
         {
@@ -37919,7 +37928,7 @@
       "authors": "Debra Nails and S. Sara Monoson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2458,
+      "doc_order": 2459,
       "has_children": false,
       "bundle": [
         {
@@ -37950,7 +37959,7 @@
       "authors": "Andrea Sangiovanni and Juri Viehoff",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2459,
+      "doc_order": 2460,
       "has_children": false,
       "bundle": [
         {
@@ -37984,7 +37993,7 @@
       "authors": "Sandrine Berges",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2460,
+      "doc_order": 2461,
       "has_children": false,
       "bundle": [
         {
@@ -37999,7 +38008,7 @@
       "authors": "Fabienne Pironet and Joke Spruyt",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2461,
+      "doc_order": 2462,
       "has_children": false,
       "bundle": [
         {
@@ -38014,7 +38023,7 @@
       "authors": "C.C.W. Taylor and Mi-Kyoung Lee",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2462,
+      "doc_order": 2463,
       "has_children": false,
       "bundle": [
         {
@@ -38029,7 +38038,7 @@
       "authors": "Diana Raffman and Dominic Hyde",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2463,
+      "doc_order": 2464,
       "has_children": false,
       "bundle": [
         {
@@ -38052,7 +38061,7 @@
       "authors": "Max A. Freund and Richard E. Grandy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2464,
+      "doc_order": 2465,
       "has_children": false,
       "bundle": [
         {
@@ -38071,7 +38080,7 @@
       "authors": "Roberto Casati, Jerome Dokic, and Elvira Di Bona",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2466,
+      "doc_order": 2467,
       "has_children": false,
       "bundle": [
         {
@@ -38086,7 +38095,7 @@
       "authors": "Daniel Philpott",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2467,
+      "doc_order": 2468,
       "has_children": false,
       "bundle": [
         {
@@ -38101,7 +38110,7 @@
       "authors": "Steven Savitt",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2471,
+      "doc_order": 2472,
       "has_children": false,
       "bundle": [
         {
@@ -38136,7 +38145,7 @@
       "authors": "Allen Janis",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2472,
+      "doc_order": 2473,
       "has_children": false,
       "bundle": [
         {
@@ -38159,7 +38168,7 @@
       "authors": "John D. Norton, Oliver Pooley, and James Read",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2473,
+      "doc_order": 2474,
       "has_children": false,
       "bundle": [
         {
@@ -38262,7 +38271,7 @@
       "authors": "Robert DiSalle",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2474,
+      "doc_order": 2475,
       "has_children": false,
       "bundle": [
         {
@@ -38321,7 +38330,7 @@
       "authors": "Erik Curiel, Manus Visser, and Juliusz Doboszewski",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2475,
+      "doc_order": 2476,
       "has_children": false,
       "bundle": [
         {
@@ -38400,7 +38409,7 @@
       "authors": "JB Manchak and Bryan W. Roberts",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2476,
+      "doc_order": 2477,
       "has_children": false,
       "bundle": [
         {
@@ -38483,7 +38492,7 @@
       "authors": "Nick Huggett, Carl Hoefer, and James Read",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2470,
+      "doc_order": 2471,
       "has_children": false,
       "bundle": [
         {
@@ -38510,7 +38519,7 @@
       "authors": "Carl Hoefer, Nick Huggett, and James Read",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2469,
+      "doc_order": 2470,
       "has_children": false,
       "bundle": [
         {
@@ -38548,7 +38557,7 @@
       "authors": "Marc Ereshefsky",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2477,
+      "doc_order": 2478,
       "has_children": false,
       "bundle": [
         {
@@ -38563,7 +38572,7 @@
       "authors": "Mitchell Green",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2480,
+      "doc_order": 2481,
       "has_children": false,
       "bundle": [
         {
@@ -38582,7 +38591,7 @@
       "authors": "David Weinstein",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2481,
+      "doc_order": 2482,
       "has_children": false,
       "bundle": [
         {
@@ -38601,7 +38610,7 @@
       "authors": "Russell Dancy and Giulia De Cesaris",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2482,
+      "doc_order": 2483,
       "has_children": false,
       "bundle": [
         {
@@ -38624,7 +38633,7 @@
       "authors": "Steven Nadler",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2483,
+      "doc_order": 2484,
       "has_children": true,
       "bundle": [
         {
@@ -38639,7 +38648,7 @@
       "authors": "Noa Shein",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2489,
+      "doc_order": 2490,
       "has_children": false,
       "bundle": [
         {
@@ -38658,7 +38667,7 @@
       "authors": "Karolina Hübner",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2484,
+      "doc_order": 2485,
       "has_children": false,
       "bundle": [
         {
@@ -38673,7 +38682,7 @@
       "authors": "Samuel Newlands",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2485,
+      "doc_order": 2486,
       "has_children": false,
       "bundle": [
         {
@@ -38696,7 +38705,7 @@
       "authors": "Richard Manning",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2486,
+      "doc_order": 2487,
       "has_children": false,
       "bundle": [
         {
@@ -38715,7 +38724,7 @@
       "authors": "Justin Steinberg",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2487,
+      "doc_order": 2488,
       "has_children": false,
       "bundle": [
         {
@@ -38730,7 +38739,7 @@
       "authors": "Michael LeBuffe",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2488,
+      "doc_order": 2489,
       "has_children": false,
       "bundle": [
         {
@@ -38745,7 +38754,7 @@
       "authors": "John William Devine and Francisco Javier Lopez Frias",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2491,
+      "doc_order": 2492,
       "has_children": false,
       "bundle": [
         {
@@ -38764,7 +38773,7 @@
       "authors": "Terence Parsons and Graziana Ciola",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2492,
+      "doc_order": 2493,
       "has_children": false,
       "bundle": [
         {
@@ -38795,7 +38804,7 @@
       "authors": "Allison Aitken",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2493,
+      "doc_order": 2494,
       "has_children": false,
       "bundle": [
         {
@@ -38818,7 +38827,7 @@
       "authors": "Nilanjan Das",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2494,
+      "doc_order": 2495,
       "has_children": false,
       "bundle": [
         {
@@ -38837,7 +38846,7 @@
       "authors": "Mark Textor",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2496,
+      "doc_order": 2497,
       "has_children": false,
       "bundle": [
         {
@@ -38864,7 +38873,7 @@
       "authors": "Jan-Willem Romeijn",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2500,
+      "doc_order": 2501,
       "has_children": false,
       "bundle": [
         {
@@ -38883,7 +38892,7 @@
       "authors": "Jos Uffink",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2498,
+      "doc_order": 2499,
       "has_children": false,
       "bundle": [
         {
@@ -38914,7 +38923,7 @@
       "authors": "Roman Frigg and Charlotte Werndl",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2499,
+      "doc_order": 2500,
       "has_children": false,
       "bundle": [
         {
@@ -38961,7 +38970,7 @@
       "authors": "Michael Beaney and Siobhan Chapman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2501,
+      "doc_order": 2502,
       "has_children": false,
       "bundle": [
         {
@@ -38980,7 +38989,7 @@
       "authors": "Thomas Szanto and Dermot Moran",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2502,
+      "doc_order": 2503,
       "has_children": false,
       "bundle": [
         {
@@ -39010,7 +39019,7 @@
       "authors": "Daniel Boisvert and Teemu Toppinen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2504,
+      "doc_order": 2505,
       "has_children": false,
       "bundle": [
         {
@@ -39029,7 +39038,7 @@
       "authors": "Marion Durand, Simon Shogry, and Dirk Baltzly",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2507,
+      "doc_order": 2508,
       "has_children": false,
       "bundle": [
         {
@@ -39044,7 +39053,7 @@
       "authors": "Leora Batnitzky",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2508,
+      "doc_order": 2509,
       "has_children": false,
       "bundle": [
         {
@@ -39059,7 +39068,7 @@
       "authors": "Paul Snowdon and Anil Gomes",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2509,
+      "doc_order": 2510,
       "has_children": false,
       "bundle": [
         {
@@ -39074,7 +39083,7 @@
       "authors": "James Ladyman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2513,
+      "doc_order": 2514,
       "has_children": false,
       "bundle": [
         {
@@ -39112,7 +39121,7 @@
       "authors": "Rasmus Grønfeldt Winther",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2362,
+      "doc_order": 2363,
       "has_children": false,
       "bundle": [
         {
@@ -39143,7 +39152,7 @@
       "authors": "Denis Fisette",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2514,
+      "doc_order": 2515,
       "has_children": false,
       "bundle": [
         {
@@ -39158,7 +39167,7 @@
       "authors": "Christopher Shields and Daniel Schwartz",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2518,
+      "doc_order": 2519,
       "has_children": false,
       "bundle": [
         {
@@ -39177,7 +39186,7 @@
       "authors": "Howard Robinson and Ralph Weir",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2519,
+      "doc_order": 2520,
       "has_children": false,
       "bundle": [
         {
@@ -39219,7 +39228,7 @@
       "authors": "Roxanne Marcotte",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2521,
+      "doc_order": 2522,
       "has_children": false,
       "bundle": [
         {
@@ -39238,7 +39247,7 @@
       "authors": "Michael Cholbi and Brent Kious",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2522,
+      "doc_order": 2523,
       "has_children": false,
       "bundle": [
         {
@@ -39253,7 +39262,7 @@
       "authors": "David Heyd",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2523,
+      "doc_order": 2524,
       "has_children": false,
       "bundle": [
         {
@@ -39268,7 +39277,7 @@
       "authors": "Brian McLaughlin and Karen Bennett",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2524,
+      "doc_order": 2525,
       "has_children": true,
       "bundle": [
         {
@@ -39287,7 +39296,7 @@
       "authors": "Tristram McPherson",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2525,
+      "doc_order": 2526,
       "has_children": false,
       "bundle": [
         {
@@ -39302,7 +39311,7 @@
       "authors": "Willi Goetschel",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2527,
+      "doc_order": 2528,
       "has_children": false,
       "bundle": [
         {
@@ -39317,7 +39326,7 @@
       "authors": "Dominic Hyde, Filippo Casati, and Zach Weber",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2531,
+      "doc_order": 2532,
       "has_children": false,
       "bundle": [
         {
@@ -39355,7 +39364,7 @@
       "authors": "Roberto Granieri and Christian Wildberg",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2534,
+      "doc_order": 2535,
       "has_children": false,
       "bundle": [
         {
@@ -39370,7 +39379,7 @@
       "authors": "Sara Green",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2535,
+      "doc_order": 2536,
       "has_children": false,
       "bundle": [
         {
@@ -39401,7 +39410,7 @@
       "authors": "Mario Gómez-Torrente",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2537,
+      "doc_order": 2538,
       "has_children": true,
       "bundle": [
         {
@@ -39420,7 +39429,7 @@
       "authors": "Wilfrid Hodges",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2538,
+      "doc_order": 2539,
       "has_children": false,
       "bundle": [
         {
@@ -39439,7 +39448,7 @@
       "authors": "Andreas Blank",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2539,
+      "doc_order": 2540,
       "has_children": false,
       "bundle": [
         {
@@ -39454,7 +39463,7 @@
       "authors": "Adam Kern",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2540,
+      "doc_order": 2541,
       "has_children": false,
       "bundle": [
         {
@@ -39473,7 +39482,7 @@
       "authors": "Maarten Franssen, Ibo van de Poel, Michael Klenk, and Filippo Santoni de Sio",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2542,
+      "doc_order": 2543,
       "has_children": false,
       "bundle": [
         {
@@ -39488,7 +39497,7 @@
       "authors": "Del Ratzsch and Jeffrey Koperski",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2544,
+      "doc_order": 2545,
       "has_children": false,
       "bundle": [
         {
@@ -39511,7 +39520,7 @@
       "authors": "Colin Allen and Jacob Neal",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2545,
+      "doc_order": 2546,
       "has_children": false,
       "bundle": [
         {
@@ -39526,7 +39535,7 @@
       "authors": "Michaela Boenke",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2547,
+      "doc_order": 2548,
       "has_children": false,
       "bundle": [
         {
@@ -39541,7 +39550,7 @@
       "authors": "Katherine Hawley",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2549,
+      "doc_order": 2550,
       "has_children": false,
       "bundle": [
         {
@@ -39556,7 +39565,7 @@
       "authors": "Friedrich Hamm and Oliver Bott",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2550,
+      "doc_order": 2551,
       "has_children": false,
       "bundle": [
         {
@@ -39591,7 +39600,7 @@
       "authors": "Margaret Moore",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2553,
+      "doc_order": 2554,
       "has_children": false,
       "bundle": [
         {
@@ -39606,7 +39615,7 @@
       "authors": "Igor Primoratz",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2554,
+      "doc_order": 2555,
       "has_children": false,
       "bundle": [
         {
@@ -39621,7 +39630,7 @@
       "authors": "Nick Leonard",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2556,
+      "doc_order": 2557,
       "has_children": false,
       "bundle": [
         {
@@ -39640,7 +39649,7 @@
       "authors": "James R. Hamilton",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2558,
+      "doc_order": 2559,
       "has_children": false,
       "bundle": [
         {
@@ -39659,7 +39668,7 @@
       "authors": "Laura W. Ekstrom",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2566,
+      "doc_order": 2567,
       "has_children": false,
       "bundle": [
         {
@@ -39674,7 +39683,7 @@
       "authors": "Peter Adamson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2568,
+      "doc_order": 2569,
       "has_children": false,
       "bundle": [
         {
@@ -39689,7 +39698,7 @@
       "authors": "Katerina Ierodiakonou",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2569,
+      "doc_order": 2570,
       "has_children": false,
       "bundle": [
         {
@@ -39704,7 +39713,7 @@
       "authors": "Holger Andreas",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2570,
+      "doc_order": 2571,
       "has_children": false,
       "bundle": [
         {
@@ -39746,7 +39755,7 @@
       "authors": "Pekka Väyrynen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2571,
+      "doc_order": 2572,
       "has_children": false,
       "bundle": [
         {
@@ -39799,7 +39808,7 @@
       "authors": "Rick Anthony Furtak",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2573,
+      "doc_order": 2574,
       "has_children": false,
       "bundle": [
         {
@@ -39814,7 +39823,7 @@
       "authors": "James Robert Brown and Yiftach Fehige",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2575,
+      "doc_order": 2576,
       "has_children": false,
       "bundle": [
         {
@@ -39861,7 +39870,7 @@
       "authors": "James T. Robinson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2577,
+      "doc_order": 2578,
       "has_children": false,
       "bundle": [
         {
@@ -39876,7 +39885,7 @@
       "authors": "Nina Emery, Ned Markosian, and Meghan Sullivan",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2579,
+      "doc_order": 2580,
       "has_children": true,
       "bundle": [
         {
@@ -39891,7 +39900,7 @@
       "authors": "John Earman, Christian Wüthrich, and JB Manchak",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2583,
+      "doc_order": 2584,
       "has_children": false,
       "bundle": [
         {
@@ -39926,7 +39935,7 @@
       "authors": "Craig Callender",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2582,
+      "doc_order": 2583,
       "has_children": false,
       "bundle": [
         {
@@ -39945,7 +39954,7 @@
       "authors": "Nicholas J.J. Smith",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2584,
+      "doc_order": 2585,
       "has_children": true,
       "bundle": [
         {
@@ -39968,7 +39977,7 @@
       "authors": "Christopher Smeenk, Frank Arntzenius, and Tim Maudlin",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2585,
+      "doc_order": 2586,
       "has_children": false,
       "bundle": [
         {
@@ -40051,7 +40060,7 @@
       "authors": "Richard Bett",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2586,
+      "doc_order": 2587,
       "has_children": false,
       "bundle": [
         {
@@ -40066,7 +40075,7 @@
       "authors": "Rainer Forst",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2587,
+      "doc_order": 2588,
       "has_children": false,
       "bundle": [
         {
@@ -40081,7 +40090,7 @@
       "authors": "Arthur Ripstein",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2588,
+      "doc_order": 2589,
       "has_children": false,
       "bundle": [
         {
@@ -40096,7 +40105,7 @@
       "authors": "Seumas Miller",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2589,
+      "doc_order": 2590,
       "has_children": false,
       "bundle": [
         {
@@ -40115,7 +40124,7 @@
       "authors": "Matthew Fulkerson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2590,
+      "doc_order": 2591,
       "has_children": false,
       "bundle": [
         {
@@ -40134,7 +40143,7 @@
       "authors": "Perry Zurn",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2599,
+      "doc_order": 2600,
       "has_children": false,
       "bundle": [
         {
@@ -40153,7 +40162,7 @@
       "authors": "Robert Stern and Tony Cheng",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2592,
+      "doc_order": 2593,
       "has_children": true,
       "bundle": [
         {
@@ -40168,7 +40177,7 @@
       "authors": "Russell Goodman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2594,
+      "doc_order": 2595,
       "has_children": false,
       "bundle": [
         {
@@ -40183,7 +40192,7 @@
       "authors": "Wouter Goris and Jan Aertsen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2595,
+      "doc_order": 2596,
       "has_children": false,
       "bundle": [
         {
@@ -40202,7 +40211,7 @@
       "authors": "Rebecca Chan",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2596,
+      "doc_order": 2597,
       "has_children": false,
       "bundle": [
         {
@@ -40221,7 +40230,7 @@
       "authors": "Luca Moretti and Tommaso Piazza",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2598,
+      "doc_order": 2599,
       "has_children": false,
       "bundle": [
         {
@@ -40252,7 +40261,7 @@
       "authors": "Dale Tuggy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2602,
+      "doc_order": 2603,
       "has_children": false,
       "bundle": [
         {
@@ -40307,7 +40316,7 @@
       "authors": "Anna-Sofia Maurin",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2603,
+      "doc_order": 2604,
       "has_children": false,
       "bundle": [
         {
@@ -40326,7 +40335,7 @@
       "authors": "Carolyn McLeod",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2604,
+      "doc_order": 2605,
       "has_children": false,
       "bundle": [
         {
@@ -40345,7 +40354,7 @@
       "authors": "Michael Glanzberg",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2605,
+      "doc_order": 2606,
       "has_children": true,
       "bundle": [
         {
@@ -40364,7 +40373,7 @@
       "authors": "Volker Halbach, Graham E. Leigh, and Mateusz Łełyk",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2606,
+      "doc_order": 2607,
       "has_children": false,
       "bundle": [
         {
@@ -40383,7 +40392,7 @@
       "authors": "James O. Young",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2607,
+      "doc_order": 2608,
       "has_children": false,
       "bundle": [
         {
@@ -40398,7 +40407,7 @@
       "authors": "Marian David",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2608,
+      "doc_order": 2609,
       "has_children": false,
       "bundle": [
         {
@@ -40413,7 +40422,7 @@
       "authors": "Bradley Armour-Garb, Daniel Stoljar, and James Woodbridge",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2609,
+      "doc_order": 2610,
       "has_children": false,
       "bundle": [
         {
@@ -40432,7 +40441,7 @@
       "authors": "Richard Gaskin",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2610,
+      "doc_order": 2611,
       "has_children": false,
       "bundle": [
         {
@@ -40455,7 +40464,7 @@
       "authors": "Nikolaj Jang Lee Linding Pedersen and Cory Wright",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2611,
+      "doc_order": 2612,
       "has_children": false,
       "bundle": [
         {
@@ -40474,7 +40483,7 @@
       "authors": "John Capps",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2612,
+      "doc_order": 2613,
       "has_children": false,
       "bundle": [
         {
@@ -40489,7 +40498,7 @@
       "authors": "Jeremy Wyatt",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2613,
+      "doc_order": 2614,
       "has_children": false,
       "bundle": [
         {
@@ -40512,7 +40521,7 @@
       "authors": "Philip Kremer and Edoardo Rivello",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2614,
+      "doc_order": 2615,
       "has_children": false,
       "bundle": [
         {
@@ -40535,7 +40544,7 @@
       "authors": "Yaroslav Shramko and Heinrich Wansing",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2618,
+      "doc_order": 2619,
       "has_children": false,
       "bundle": [
         {
@@ -40578,7 +40587,7 @@
       "authors": "Graham Oddie and Gustavo Cevolani",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2616,
+      "doc_order": 2617,
       "has_children": false,
       "bundle": [
         {
@@ -40645,7 +40654,7 @@
       "authors": "Fraser MacBride and Christopher Daly",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2617,
+      "doc_order": 2618,
       "has_children": false,
       "bundle": [
         {
@@ -40660,7 +40669,7 @@
       "authors": "Gareth Sparham and Chandra Chiara Ehm",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2619,
+      "doc_order": 2620,
       "has_children": false,
       "bundle": [
         {
@@ -40679,7 +40688,7 @@
       "authors": "Andrew Hodges",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2620,
+      "doc_order": 2621,
       "has_children": false,
       "bundle": [
         {
@@ -40694,7 +40703,7 @@
       "authors": "Liesbeth De Mol",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2621,
+      "doc_order": 2622,
       "has_children": false,
       "bundle": [
         {
@@ -40801,7 +40810,7 @@
       "authors": "Graham Oppy and David Dowe",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2622,
+      "doc_order": 2623,
       "has_children": false,
       "bundle": [
         {
@@ -40816,7 +40825,7 @@
       "authors": "Arianna Betti",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2624,
+      "doc_order": 2625,
       "has_children": false,
       "bundle": [
         {
@@ -40835,7 +40844,7 @@
       "authors": "Laura Schroeter",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2395,
+      "doc_order": 2396,
       "has_children": false,
       "bundle": [
         {
@@ -40870,7 +40879,7 @@
       "authors": "Sonam Thakchoe",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2625,
+      "doc_order": 2626,
       "has_children": false,
       "bundle": [
         {
@@ -40889,7 +40898,7 @@
       "authors": "Sonam Thakchoe",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2626,
+      "doc_order": 2627,
       "has_children": false,
       "bundle": [
         {
@@ -40908,7 +40917,7 @@
       "authors": "Thierry Coquand",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2628,
+      "doc_order": 2629,
       "has_children": true,
       "bundle": [
         {
@@ -40927,7 +40936,7 @@
       "authors": "Christoph Benzmüller and Peter Andrews",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2629,
+      "doc_order": 2630,
       "has_children": false,
       "bundle": [
         {
@@ -40950,7 +40959,7 @@
       "authors": "Peter Dybjer and Erik Palmgren",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2631,
+      "doc_order": 2632,
       "has_children": false,
       "bundle": [
         {
@@ -40992,7 +41001,7 @@
       "authors": "David Liebesman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2627,
+      "doc_order": 2628,
       "has_children": false,
       "bundle": [
         {
@@ -41011,7 +41020,7 @@
       "authors": "Seyed N. Mousavian, Suzanne Sumner, Mehdi Aminrazavi, and Glen Van Brummelen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2634,
+      "doc_order": 2635,
       "has_children": false,
       "bundle": [
         {
@@ -41031,10 +41040,10 @@
     {
       "slug": "understanding",
       "title": "understanding",
-      "authors": "Stephen Grimm",
+      "authors": "Stephen Grimm and Kareem Khalifa",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2637,
+      "doc_order": 2638,
       "has_children": false,
       "bundle": [
         {
@@ -41053,7 +41062,7 @@
       "authors": "Gyula Klima",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2642,
+      "doc_order": 2643,
       "has_children": false,
       "bundle": [
         {
@@ -41092,7 +41101,7 @@
       "authors": "Julia Driver",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2644,
+      "doc_order": 2645,
       "has_children": false,
       "bundle": [
         {
@@ -41107,7 +41116,7 @@
       "authors": "Roy Sorensen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2646,
+      "doc_order": 2647,
       "has_children": false,
       "bundle": [
         {
@@ -41126,7 +41135,7 @@
       "authors": "Timothy Stoll",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2648,
+      "doc_order": 2649,
       "has_children": false,
       "bundle": [
         {
@@ -41141,7 +41150,7 @@
       "authors": "Henrik Andersson and Nien-hê Hsieh",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2652,
+      "doc_order": 2653,
       "has_children": false,
       "bundle": [
         {
@@ -41156,7 +41165,7 @@
       "authors": "Michael J. Zimmerman and Ben Bradley",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2653,
+      "doc_order": 2654,
       "has_children": false,
       "bundle": [
         {
@@ -41175,7 +41184,7 @@
       "authors": "Elinor Mason",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2655,
+      "doc_order": 2656,
       "has_children": false,
       "bundle": [
         {
@@ -41194,7 +41203,7 @@
       "authors": "Mark Schroeder",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2656,
+      "doc_order": 2657,
       "has_children": false,
       "bundle": [
         {
@@ -41217,7 +41226,7 @@
       "authors": "Jonathan C. Gold",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2657,
+      "doc_order": 2658,
       "has_children": false,
       "bundle": [
         {
@@ -41236,7 +41245,7 @@
       "authors": "Tyler Doggett",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2658,
+      "doc_order": 2659,
       "has_children": false,
       "bundle": [
         {
@@ -41251,7 +41260,7 @@
       "authors": "Timothy Costelloe",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2662,
+      "doc_order": 2663,
       "has_children": false,
       "bundle": [
         {
@@ -41270,7 +41279,7 @@
       "authors": "Thomas Uebel",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2663,
+      "doc_order": 2664,
       "has_children": false,
       "bundle": [
         {
@@ -41285,7 +41294,7 @@
       "authors": "Lorenzo Casini",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2670,
+      "doc_order": 2671,
       "has_children": false,
       "bundle": [
         {
@@ -41300,7 +41309,7 @@
       "authors": "J.B. Shank",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2672,
+      "doc_order": 2673,
       "has_children": false,
       "bundle": [
         {
@@ -41319,7 +41328,7 @@
       "authors": "Mark Murphy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2674,
+      "doc_order": 2675,
       "has_children": false,
       "bundle": [
         {
@@ -41334,7 +41343,7 @@
       "authors": "Jason Brennan",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2675,
+      "doc_order": 2676,
       "has_children": true,
       "bundle": [
         {
@@ -41353,7 +41362,7 @@
       "authors": "Eric Pacuit",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2676,
+      "doc_order": 2677,
       "has_children": false,
       "bundle": [
         {
@@ -41395,7 +41404,7 @@
       "authors": "Bryan Van Norden",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2677,
+      "doc_order": 2678,
       "has_children": false,
       "bundle": [
         {
@@ -41414,7 +41423,7 @@
       "authors": "Seth Lazar",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2678,
+      "doc_order": 2679,
       "has_children": false,
       "bundle": [
         {
@@ -41433,7 +41442,7 @@
       "authors": "Robert Carter and Erin McCarthy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2681,
+      "doc_order": 2682,
       "has_children": false,
       "bundle": [
         {
@@ -41448,7 +41457,7 @@
       "authors": "Sarah Stroud and Larisa Svirsky",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2682,
+      "doc_order": 2683,
       "has_children": false,
       "bundle": [
         {
@@ -41467,7 +41476,7 @@
       "authors": "Sung Ho Kim",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2683,
+      "doc_order": 2684,
       "has_children": false,
       "bundle": [
         {
@@ -41482,7 +41491,7 @@
       "authors": "Chris Tucker",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2684,
+      "doc_order": 2685,
       "has_children": false,
       "bundle": [
         {
@@ -41497,7 +41506,7 @@
       "authors": "Roger Crisp",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2688,
+      "doc_order": 2689,
       "has_children": true,
       "bundle": [
         {
@@ -41512,7 +41521,7 @@
       "authors": "Maria Carla Galavotti",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2318,
+      "doc_order": 2319,
       "has_children": false,
       "bundle": [
         {
@@ -41531,7 +41540,7 @@
       "authors": "John L. Bell and Herbert Korté",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2690,
+      "doc_order": 2691,
       "has_children": false,
       "bundle": [
         {
@@ -41630,7 +41639,7 @@
       "authors": "Laura J. Snyder",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2691,
+      "doc_order": 2692,
       "has_children": false,
       "bundle": [
         {
@@ -41645,7 +41654,7 @@
       "authors": "Ronald Desmet and Andrew David Irvine",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2693,
+      "doc_order": 2694,
       "has_children": false,
       "bundle": [
         {
@@ -41683,7 +41692,7 @@
       "authors": "Katherina Kinzel",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2701,
+      "doc_order": 2702,
       "has_children": false,
       "bundle": [
         {
@@ -41698,7 +41707,7 @@
       "authors": "Alan Kim",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2718,
+      "doc_order": 2719,
       "has_children": false,
       "bundle": [
         {
@@ -41721,7 +41730,7 @@
       "authors": "Neil Lewis and Katrin Fischer",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2694,
+      "doc_order": 2695,
       "has_children": false,
       "bundle": [
         {
@@ -41736,7 +41745,7 @@
       "authors": "Kevin Guilfoy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2695,
+      "doc_order": 2696,
       "has_children": false,
       "bundle": [
         {
@@ -41751,7 +41760,7 @@
       "authors": "Anthony Skelton",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2300,
+      "doc_order": 2301,
       "has_children": false,
       "bundle": [
         {
@@ -41785,7 +41794,7 @@
       "authors": "Sara L. Uckelman",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2697,
+      "doc_order": 2698,
       "has_children": false,
       "bundle": [
         {
@@ -41804,7 +41813,7 @@
       "authors": "Sophie-Grace Chappell and Nicholas Smyth",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2698,
+      "doc_order": 2699,
       "has_children": false,
       "bundle": [
         {
@@ -41823,7 +41832,7 @@
       "authors": "Keith Campbell, James Franklin, and Douglas Ehring",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2699,
+      "doc_order": 2700,
       "has_children": false,
       "bundle": [
         {
@@ -41838,7 +41847,7 @@
       "authors": "Mathieu Marion",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2700,
+      "doc_order": 2701,
       "has_children": false,
       "bundle": [
         {
@@ -41853,7 +41862,7 @@
       "authors": "Shane Ryan and Sharon Ryan",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2703,
+      "doc_order": 2704,
       "has_children": false,
       "bundle": [
         {
@@ -41868,7 +41877,7 @@
       "authors": "Anat Biletzki and Anat Matar",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2704,
+      "doc_order": 2705,
       "has_children": true,
       "bundle": [
         {
@@ -41887,7 +41896,7 @@
       "authors": "Garry Hagberg",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2705,
+      "doc_order": 2706,
       "has_children": false,
       "bundle": [
         {
@@ -41906,7 +41915,7 @@
       "authors": "Ian Proops",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2706,
+      "doc_order": 2707,
       "has_children": false,
       "bundle": [
         {
@@ -41925,7 +41934,7 @@
       "authors": "Victor Rodych",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2707,
+      "doc_order": 2708,
       "has_children": false,
       "bundle": [
         {
@@ -41948,7 +41957,7 @@
       "authors": "John T. Slotemaker and Jeffrey C. Witt",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2708,
+      "doc_order": 2709,
       "has_children": false,
       "bundle": [
         {
@@ -41963,7 +41972,7 @@
       "authors": "Matt Hettche and Corey Dyck",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2709,
+      "doc_order": 2710,
       "has_children": false,
       "bundle": [
         {
@@ -41982,7 +41991,7 @@
       "authors": "Sylvana Tomaselli",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2710,
+      "doc_order": 2711,
       "has_children": false,
       "bundle": [
         {
@@ -42020,7 +42029,7 @@
       "authors": "Michael Cholbi",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2712,
+      "doc_order": 2713,
       "has_children": false,
       "bundle": [
         {
@@ -42035,7 +42044,7 @@
       "authors": "Catherine Lu",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2713,
+      "doc_order": 2714,
       "has_children": false,
       "bundle": [
         {
@@ -42050,7 +42059,7 @@
       "authors": "Jean De Groot",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2717,
+      "doc_order": 2718,
       "has_children": false,
       "bundle": [
         {
@@ -42069,7 +42078,7 @@
       "authors": "Alessandro Conti",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2719,
+      "doc_order": 2720,
       "has_children": false,
       "bundle": [
         {
@@ -42084,7 +42093,7 @@
       "authors": "Giulia De Cesaris and Russell Dancy",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2720,
+      "doc_order": 2721,
       "has_children": false,
       "bundle": [
         {
@@ -42099,7 +42108,7 @@
       "authors": "James Lesher",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2721,
+      "doc_order": 2722,
       "has_children": false,
       "bundle": [
         {
@@ -42114,7 +42123,7 @@
       "authors": "Paul R. Goldin",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2722,
+      "doc_order": 2723,
       "has_children": false,
       "bundle": [
         {
@@ -42133,7 +42142,7 @@
       "authors": "Szilvia Szanyi",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2723,
+      "doc_order": 2724,
       "has_children": false,
       "bundle": [
         {
@@ -42152,7 +42161,7 @@
       "authors": "Ingo Farin",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2724,
+      "doc_order": 2725,
       "has_children": false,
       "bundle": [
         {
@@ -42171,7 +42180,7 @@
       "authors": "Heikki Mikkeli and Tawrin Baker",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2725,
+      "doc_order": 2726,
       "has_children": false,
       "bundle": [
         {
@@ -42186,7 +42195,7 @@
       "authors": "John Palmer",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2726,
+      "doc_order": 2727,
       "has_children": true,
       "bundle": [
         {
@@ -42217,7 +42226,7 @@
       "authors": "Michael Hallett",
       "alias_of": null,
       "level": 2,
-      "doc_order": 2410,
+      "doc_order": 2411,
       "has_children": false,
       "bundle": [
         {
@@ -42236,7 +42245,7 @@
       "authors": "Kirill Thompson",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2731,
+      "doc_order": 2732,
       "has_children": false,
       "bundle": [
         {
@@ -42255,7 +42264,7 @@
       "authors": "Chad Hansen",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2730,
+      "doc_order": 2731,
       "has_children": false,
       "bundle": [
         {
@@ -42270,7 +42279,7 @@
       "authors": "Robert Kirk",
       "alias_of": null,
       "level": 1,
-      "doc_order": 2732,
+      "doc_order": 2733,
       "has_children": false,
       "bundle": [
         {
@@ -45996,854 +46005,854 @@
       "label": "psyche",
       "href_text": "soul, ancient theories of",
       "level": 1,
-      "doc_order": 2129
+      "doc_order": 2130
     },
     {
       "slug": "skepticism-ancient",
       "label": "Pyrrhonism",
       "href_text": "skepticism: ancient",
       "level": 1,
-      "doc_order": 2143
+      "doc_order": 2144
     },
     {
       "slug": "qing-philosophy",
       "label": "Qing philosophy",
       "href_text": "Chinese Philosophy: Qing philosophy",
       "level": 1,
-      "doc_order": 2146
+      "doc_order": 2147
     },
     {
       "slug": "bell-theorem",
       "label": "Bell’s Theorem",
       "href_text": "Bell’s Theorem",
       "level": 2,
-      "doc_order": 2152
+      "doc_order": 2153
     },
     {
       "slug": "qt-issues",
       "label": "the measurement problem",
       "href_text": "quantum theory: philosophical issues in",
       "level": 2,
-      "doc_order": 2170
+      "doc_order": 2171
     },
     {
       "slug": "qt-uncertainty",
       "label": "uncertainty principle in",
       "href_text": "Uncertainty Principle",
       "level": 2,
-      "doc_order": 2177
+      "doc_order": 2178
     },
     {
       "slug": "mathphil-indis",
       "label": "indispensability argument",
       "href_text": "mathematics, philosophy of: indispensability arguments in the",
       "level": 2,
-      "doc_order": 2180
+      "doc_order": 2181
     },
     {
       "slug": "aesthetics-race",
       "label": "and aesthetics",
       "href_text": "aesthetics: and race",
       "level": 2,
-      "doc_order": 2184
+      "doc_order": 2185
     },
     {
       "slug": "critical-phil-race",
       "label": "critical philosophy of",
       "href_text": "critical philosophy of race",
       "level": 2,
-      "doc_order": 2185
+      "doc_order": 2186
     },
     {
       "slug": "chance-randomness",
       "label": "versus chance",
       "href_text": "chance: versus randomness",
       "level": 2,
-      "doc_order": 2192
+      "doc_order": 2193
     },
     {
       "slug": "epistemology-bayesian",
       "label": "Bayesian",
       "href_text": "epistemology: Bayesian",
       "level": 2,
-      "doc_order": 2199
+      "doc_order": 2200
     },
     {
       "slug": "bounded-rationality",
       "label": "bounded",
       "href_text": "bounded rationality",
       "level": 2,
-      "doc_order": 2200
+      "doc_order": 2201
     },
     {
       "slug": "epistemic-game",
       "label": "epistemic foundations of game theory",
       "href_text": "game theory: epistemic foundations of",
       "level": 2,
-      "doc_order": 2201
+      "doc_order": 2202
     },
     {
       "slug": "moral-realism",
       "label": "moral",
       "href_text": "moral realism",
       "level": 2,
-      "doc_order": 2209
+      "doc_order": 2210
     },
     {
       "slug": "realism-intl-relations",
       "label": "political, in international relations",
       "href_text": "political realism: in international relations",
       "level": 2,
-      "doc_order": 2210
+      "doc_order": 2211
     },
     {
       "slug": "scientific-realism",
       "label": "scientific",
       "href_text": "scientific realism",
       "level": 2,
-      "doc_order": 2211
+      "doc_order": 2212
     },
     {
       "slug": "structural-realism",
       "label": "structural",
       "href_text": "structural realism",
       "level": 2,
-      "doc_order": 2212
+      "doc_order": 2213
     },
     {
       "slug": "religious-commitment-reason",
       "label": "reason and religious commitment",
       "href_text": "religious commitment and reason",
       "level": 1,
-      "doc_order": 2214
+      "doc_order": 2215
     },
     {
       "slug": "reasoning-analogy",
       "label": "by analogy",
       "href_text": "analogy and analogical reasoning",
       "level": 2,
-      "doc_order": 2217
+      "doc_order": 2218
     },
     {
       "slug": "physics-interrelate",
       "label": "in physics",
       "href_text": "physics: intertheory relations in",
       "level": 2,
-      "doc_order": 2230
+      "doc_order": 2231
     },
     {
       "slug": "moral-relativism",
       "label": "moral",
       "href_text": "moral relativism",
       "level": 2,
-      "doc_order": 2246
+      "doc_order": 2247
     },
     {
       "slug": "feminist-religion",
       "label": "feminist philosophy of",
       "href_text": "feminist philosophy, interventions: philosophy of religion",
       "level": 2,
-      "doc_order": 2253
+      "doc_order": 2254
     },
     {
       "slug": "natural-theology",
       "label": "natural",
       "href_text": "theology, natural and natural religion",
       "level": 2,
-      "doc_order": 2255
+      "doc_order": 2256
     },
     {
       "slug": "scientific-representation",
       "label": "representation, scientific",
       "href_text": "scientific representation",
       "level": 1,
-      "doc_order": 2267
+      "doc_order": 2268
     },
     {
       "slug": "imaginative-resistance",
       "label": "resistance, imaginative",
       "href_text": "imaginative resistance",
       "level": 1,
-      "doc_order": 2271
+      "doc_order": 2272
     },
     {
       "slug": "justice-retributive",
       "label": "retributive justice",
       "href_text": "justice: retributive",
       "level": 1,
-      "doc_order": 2275
+      "doc_order": 2276
     },
     {
       "slug": "civil-rights",
       "label": "civil",
       "href_text": "civil rights",
       "level": 2,
-      "doc_order": 2284
+      "doc_order": 2285
     },
     {
       "slug": "legal-rights",
       "label": "legal",
       "href_text": "legal rights",
       "level": 2,
-      "doc_order": 2287
+      "doc_order": 2288
     },
     {
       "slug": "territorial-rights",
       "label": "territorial",
       "href_text": "territorial rights and justice",
       "level": 2,
-      "doc_order": 2288
+      "doc_order": 2289
     },
     {
       "slug": "shaaban-robert-ethics",
       "label": "virtue ethics",
       "href_text": "African Philosophy: Shaaban Robert’s virtue ethics",
       "level": 2,
-      "doc_order": 2292
+      "doc_order": 2293
     },
     {
       "slug": "ethics-ai",
       "label": "ethics of",
       "href_text": "artificial intelligence: ethics of",
       "level": 2,
-      "doc_order": 2294
+      "doc_order": 2295
     },
     {
       "slug": "special-obligations",
       "label": "role obligations",
       "href_text": "obligations: special",
       "level": 1,
-      "doc_order": 2295
+      "doc_order": 2296
     },
     {
       "slug": "sylvan-routley",
       "label": "Routley [Sylvan], Richard",
       "href_text": "Sylvan, Richard",
       "level": 1,
-      "doc_order": 2302
+      "doc_order": 2303
     },
     {
       "slug": "richard-sophister",
       "label": "Rufus, Richard",
       "href_text": "Richard the Sophister",
       "level": 1,
-      "doc_order": 2304
+      "doc_order": 2305
     },
     {
       "slug": "consequentialism-rule",
       "label": "rule consequentialism",
       "href_text": "consequentialism: rule",
       "level": 1,
-      "doc_order": 2306
+      "doc_order": 2307
     },
     {
       "slug": "logical-atomism",
       "label": "logical atomism",
       "href_text": "logical atomism: Russell’s",
       "level": 2,
-      "doc_order": 2309
+      "doc_order": 2310
     },
     {
       "slug": "skepticism",
       "label": "scepticism",
       "href_text": "skepticism",
       "level": 1,
-      "doc_order": 2323
+      "doc_order": 2324
     },
     {
       "slug": "models-science",
       "label": "models in",
       "href_text": "models in science",
       "level": 2,
-      "doc_order": 2341
+      "doc_order": 2342
     },
     {
       "slug": "realism-theory-change",
       "label": "and theory change",
       "href_text": "realism: and theory change in science",
       "level": 2,
-      "doc_order": 2356
+      "doc_order": 2357
     },
     {
       "slug": "incommensurability",
       "label": "incommensurability of",
       "href_text": "incommensurability: of scientific theories",
       "level": 2,
-      "doc_order": 2361
+      "doc_order": 2362
     },
     {
       "slug": "scientific-underdetermination",
       "label": "underdetermination of",
       "href_text": "underdetermination, of scientific theories",
       "level": 2,
-      "doc_order": 2363
+      "doc_order": 2364
     },
     {
       "slug": "scottus-eriugena",
       "label": "Scottus [Scotus] Eriugena [Erigena], John",
       "href_text": "Eriugena, John Scottus",
       "level": 1,
-      "doc_order": 2367
+      "doc_order": 2368
     },
     {
       "slug": "duns-scotus",
       "label": "Scotus, John Duns",
       "href_text": "Duns Scotus, John",
       "level": 1,
-      "doc_order": 2368
+      "doc_order": 2369
     },
     {
       "slug": "ethics-search",
       "label": "search engines and ethics",
       "href_text": "ethics: search engines and",
       "level": 1,
-      "doc_order": 2370
+      "doc_order": 2371
     },
     {
       "slug": "montaigne",
       "label": "Sebond, Raymond",
       "href_text": "Montaigne, Michel de",
       "level": 1,
-      "doc_order": 2371
+      "doc_order": 2372
     },
     {
       "slug": "qualities-prim-sec",
       "label": "secondary qualities, in early modern philosophy",
       "href_text": "primary and secondary qualities in early modern philosophy",
       "level": 1,
-      "doc_order": 2373
+      "doc_order": 2374
     },
     {
       "slug": "feminism-self",
       "label": "feminist perspectives on the",
       "href_text": "feminist philosophy, topics: perspectives on the self",
       "level": 2,
-      "doc_order": 2375
+      "doc_order": 2376
     },
     {
       "slug": "self-knowledge",
       "label": "knowledge",
       "href_text": "self-knowledge",
       "level": 2,
-      "doc_order": 2376
+      "doc_order": 2377
     },
     {
       "slug": "self-knowledge-externalism",
       "label": "and externalism",
       "href_text": "externalism: and self-knowledge",
       "level": 2,
-      "doc_order": 2383
+      "doc_order": 2384
     },
     {
       "slug": "respect",
       "label": "self-respect",
       "href_text": "respect",
       "level": 1,
-      "doc_order": 2386
+      "doc_order": 2387
     },
     {
       "slug": "meaning-holism",
       "label": "semantic holism",
       "href_text": "meaning holism",
       "level": 1,
-      "doc_order": 2388
+      "doc_order": 2389
     },
     {
       "slug": "defaults-semantics-pragmatics",
       "label": "defaults in",
       "href_text": "defaults in semantics and pragmatics",
       "level": 2,
-      "doc_order": 2390
+      "doc_order": 2391
     },
     {
       "slug": "sign-language-semantics",
       "label": "of sign language",
       "href_text": "sign language semantics",
       "level": 2,
-      "doc_order": 2394
+      "doc_order": 2395
     },
     {
       "slug": "fitting-attitude-theories",
       "label": "sensibility theory",
       "href_text": "fitting attitude theories of value",
       "level": 1,
-      "doc_order": 2400
+      "doc_order": 2401
     },
     {
       "slug": "moral-sentimentalism",
       "label": "sentimentalism, moral",
       "href_text": "moral sentimentalism",
       "level": 1,
-      "doc_order": 2401
+      "doc_order": 2402
     },
     {
       "slug": "emotions-17th18th",
       "label": "theory of emotion",
       "href_text": "emotion: 17th and 18th century theories of",
       "level": 2,
-      "doc_order": 2414
+      "doc_order": 2415
     },
     {
       "slug": "skepticism-moral",
       "label": "moral",
       "href_text": "moral skepticism",
       "level": 2,
-      "doc_order": 2438
+      "doc_order": 2439
     },
     {
       "slug": "paradox-skolem",
       "label": "Skolem’s paradox",
       "href_text": "paradox: Skolem’s",
       "level": 1,
-      "doc_order": 2439
+      "doc_order": 2440
     },
     {
       "slug": "scottish-18th",
       "label": "Smith, Adam",
       "href_text": "Scottish Philosophy: in the 18th Century",
       "level": 1,
-      "doc_order": 2440
+      "doc_order": 2441
     },
     {
       "slug": "animal-social-cognition",
       "label": "animal",
       "href_text": "animal: social cognition",
       "level": 2,
-      "doc_order": 2444
+      "doc_order": 2445
     },
     {
       "slug": "contractarianism",
       "label": "social contract",
       "href_text": "contractarianism",
       "level": 1,
-      "doc_order": 2447
+      "doc_order": 2448
     },
     {
       "slug": "epistemology-social",
       "label": "social epistemology",
       "href_text": "epistemology: social",
       "level": 1,
-      "doc_order": 2449
+      "doc_order": 2450
     },
     {
       "slug": "inner-speech",
       "label": "inner",
       "href_text": "inner speech",
       "level": 2,
-      "doc_order": 2479
+      "doc_order": 2480
     },
     {
       "slug": "emotions-17th18th",
       "label": "theory of emotion",
       "href_text": "emotion: 17th and 18th century theories of",
       "level": 2,
-      "doc_order": 2490
+      "doc_order": 2491
     },
     {
       "slug": "stem-cells",
       "label": "stem cell research, ethics of",
       "href_text": "ethics, biomedical: stem cell research",
       "level": 1,
-      "doc_order": 2503
+      "doc_order": 2504
     },
     {
       "slug": "scottish-18th",
       "label": "Stewart, Dugald",
       "href_text": "Scottish Philosophy: in the 18th Century",
       "level": 1,
-      "doc_order": 2505
+      "doc_order": 2506
     },
     {
       "slug": "structuralism-mathematics",
       "label": "in mathematics",
       "href_text": "mathematics, philosophy of: structuralism",
       "level": 2,
-      "doc_order": 2511
+      "doc_order": 2512
     },
     {
       "slug": "physics-structuralism",
       "label": "in physics",
       "href_text": "physics: structuralism in",
       "level": 2,
-      "doc_order": 2512
+      "doc_order": 2513
     },
     {
       "slug": "logic-substructural",
       "label": "substructural logics",
       "href_text": "logic: substructural",
       "level": 1,
-      "doc_order": 2520
+      "doc_order": 2521
     },
     {
       "slug": "advance-directives",
       "label": "surrogate decision-making for incompetent individuals",
       "href_text": "advance directives",
       "level": 1,
-      "doc_order": 2526
+      "doc_order": 2527
     },
     {
       "slug": "symmetry-breaking",
       "label": "symmetry and symmetry breaking",
       "href_text": "physics: symmetry and symmetry breaking",
       "level": 1,
-      "doc_order": 2532
+      "doc_order": 2533
     },
     {
       "slug": "analytic-synthetic",
       "label": "synthetic",
       "href_text": "analytic/synthetic distinction",
       "level": 1,
-      "doc_order": 2533
+      "doc_order": 2534
     },
     {
       "slug": "daoism",
       "label": "Taoism",
       "href_text": "Daoism",
       "level": 1,
-      "doc_order": 2536
+      "doc_order": 2537
     },
     {
       "slug": "episteme-techne",
       "label": "techne",
       "href_text": "episteme and techne",
       "level": 1,
-      "doc_order": 2541
+      "doc_order": 2542
     },
     {
       "slug": "content-teleological",
       "label": "teleological theories of mental content",
       "href_text": "mental content: teleological theories of",
       "level": 2,
-      "doc_order": 2546
+      "doc_order": 2547
     },
     {
       "slug": "consciousness-temporal",
       "label": "temporal consciousness",
       "href_text": "consciousness: temporal",
       "level": 1,
-      "doc_order": 2548
+      "doc_order": 2549
     },
     {
       "slug": "aesthetic-testimony",
       "label": "testimony, aesthetic",
       "href_text": "aesthetic testimony",
       "level": 1,
-      "doc_order": 2557
+      "doc_order": 2558
     },
     {
       "slug": "atheism-agnosticism",
       "label": "atheism and agnosticism",
       "href_text": "atheism and agnosticism",
       "level": 2,
-      "doc_order": 2560
+      "doc_order": 2561
     },
     {
       "slug": "monotheism",
       "label": "monotheism",
       "href_text": "monotheism",
       "level": 2,
-      "doc_order": 2561
+      "doc_order": 2562
     },
     {
       "slug": "panentheism",
       "label": "panentheism",
       "href_text": "panentheism",
       "level": 2,
-      "doc_order": 2562
+      "doc_order": 2563
     },
     {
       "slug": "pantheism",
       "label": "pantheism",
       "href_text": "pantheism",
       "level": 2,
-      "doc_order": 2563
+      "doc_order": 2564
     },
     {
       "slug": "process-theism",
       "label": "process",
       "href_text": "process theism",
       "level": 2,
-      "doc_order": 2564
+      "doc_order": 2565
     },
     {
       "slug": "skeptical-theism",
       "label": "skeptical",
       "href_text": "skeptical theism",
       "level": 2,
-      "doc_order": 2565
+      "doc_order": 2566
     },
     {
       "slug": "associationist-thought",
       "label": "thought, associationist theories of",
       "href_text": "associationist theories of thought",
       "level": 1,
-      "doc_order": 2574
+      "doc_order": 2575
     },
     {
       "slug": "callicles-thrasymachus",
       "label": "Thrasymachus",
       "href_text": "Plato: Callicles and Thrasymachus",
       "level": 1,
-      "doc_order": 2576
+      "doc_order": 2577
     },
     {
       "slug": "spacetime-bebecome",
       "label": "being and becoming in modern physics",
       "href_text": "space and time: being and becoming in modern physics",
       "level": 2,
-      "doc_order": 2580
+      "doc_order": 2581
     },
     {
       "slug": "branching-time",
       "label": "branching",
       "href_text": "branching time",
       "level": 2,
-      "doc_order": 2581
+      "doc_order": 2582
     },
     {
       "slug": "paradox-of-tragedy",
       "label": "tragedy, paradox of",
       "href_text": "paradox of tragedy",
       "level": 1,
-      "doc_order": 2591
+      "doc_order": 2592
     },
     {
       "slug": "kant-transcendental",
       "label": "Kant",
       "href_text": "Kant, Immanuel: transcendental arguments",
       "level": 2,
-      "doc_order": 2593
+      "doc_order": 2594
     },
     {
       "slug": "feminism-trans",
       "label": "trans issues, feminist perspectives on",
       "href_text": "feminist philosophy, topics: perspectives on trans issues",
       "level": 1,
-      "doc_order": 2597
+      "doc_order": 2598
     },
     {
       "slug": "identity-transworld",
       "label": "transworld identity",
       "href_text": "identity: transworld",
       "level": 1,
-      "doc_order": 2600
+      "doc_order": 2601
     },
     {
       "slug": "tarski-truth",
       "label": "Tarski’s theory of truth",
       "href_text": "Tarski, Alfred: truth definitions",
       "level": 2,
-      "doc_order": 2615
+      "doc_order": 2616
     },
     {
       "slug": "scottish-18th",
       "label": "Turnbull, George",
       "href_text": "Scottish Philosophy: in the 18th Century",
       "level": 1,
-      "doc_order": 2623
+      "doc_order": 2624
     },
     {
       "slug": "type-theory-intuitionistic",
       "label": "constructive",
       "href_text": "type theory: intuitionistic",
       "level": 2,
-      "doc_order": 2630
+      "doc_order": 2631
     },
     {
       "slug": "god-ultimates",
       "label": "and God",
       "href_text": "God: and other ultimates",
       "level": 2,
-      "doc_order": 2633
+      "doc_order": 2634
     },
     {
       "slug": "selection-units",
       "label": "units and levels of natural selection",
       "href_text": "natural selection: units and levels of",
       "level": 1,
-      "doc_order": 2638
+      "doc_order": 2639
     },
     {
       "slug": "scientific-unity",
       "label": "unity of science",
       "href_text": "science: unity of",
       "level": 1,
-      "doc_order": 2639
+      "doc_order": 2640
     },
     {
       "slug": "binarium",
       "label": "universal hylomorphism",
       "href_text": "binarium famosissimum",
       "level": 1,
-      "doc_order": 2640
+      "doc_order": 2641
     },
     {
       "slug": "properties",
       "label": "universals",
       "href_text": "properties",
       "level": 1,
-      "doc_order": 2641
+      "doc_order": 2642
     },
     {
       "slug": "consequentialism",
       "label": "utilitarianism",
       "href_text": "consequentialism",
       "level": 1,
-      "doc_order": 2643
+      "doc_order": 2644
     },
     {
       "slug": "consequentialism-rule",
       "label": "rule",
       "href_text": "consequentialism: rule",
       "level": 2,
-      "doc_order": 2645
+      "doc_order": 2646
     },
     {
       "slug": "problem-of-many",
       "label": "vagueness of composition",
       "href_text": "many, problem of",
       "level": 1,
-      "doc_order": 2647
+      "doc_order": 2648
     },
     {
       "slug": "logical-truth",
       "label": "validity",
       "href_text": "logical truth",
       "level": 1,
-      "doc_order": 2649
+      "doc_order": 2650
     },
     {
       "slug": "knowledge-value",
       "label": "of knowledge",
       "href_text": "knowledge, value of",
       "level": 2,
-      "doc_order": 2654
+      "doc_order": 2655
     },
     {
       "slug": "original-position",
       "label": "veil of ignorance",
       "href_text": "original position",
       "level": 1,
-      "doc_order": 2659
+      "doc_order": 2660
     },
     {
       "slug": "intensional-trans-verbs",
       "label": "verbs, intensional transitive",
       "href_text": "intensional transitive verbs",
       "level": 1,
-      "doc_order": 2660
+      "doc_order": 2661
     },
     {
       "slug": "truthlikeness",
       "label": "verisimilitude",
       "href_text": "truthlikeness",
       "level": 1,
-      "doc_order": 2661
+      "doc_order": 2662
     },
     {
       "slug": "ethics-ancient",
       "label": "ancient theories of",
       "href_text": "ethics: ancient",
       "level": 2,
-      "doc_order": 2665
+      "doc_order": 2666
     },
     {
       "slug": "ethics-virtue",
       "label": "virtue ethics",
       "href_text": "ethics: virtue",
       "level": 1,
-      "doc_order": 2666
+      "doc_order": 2667
     },
     {
       "slug": "james-viterbo",
       "label": "Viterbo, James of",
       "href_text": "James of Viterbo",
       "level": 1,
-      "doc_order": 2669
+      "doc_order": 2670
     },
     {
       "slug": "freewill",
       "label": "volition",
       "href_text": "free will",
       "level": 1,
-      "doc_order": 2671
+      "doc_order": 2672
     },
     {
       "slug": "doxastic-voluntarism",
       "label": "voluntarism, doxastic",
       "href_text": "doxastic voluntarism",
       "level": 1,
-      "doc_order": 2673
+      "doc_order": 2674
     },
     {
       "slug": "transmission-justification-warrant",
       "label": "warrant, transmission of",
       "href_text": "transmission of justification and warrant",
       "level": 1,
-      "doc_order": 2680
+      "doc_order": 2681
     },
     {
       "slug": "economic-justice",
       "label": "welfare economics",
       "href_text": "economics and economic justice",
       "level": 1,
-      "doc_order": 2686
+      "doc_order": 2687
     },
     {
       "slug": "ramsey-economics",
       "label": "intergenerational, and Ramsey",
       "href_text": "Ramsey, Frank: and intergenerational welfare economics",
       "level": 2,
-      "doc_order": 2687
+      "doc_order": 2688
     },
     {
       "slug": "disability-well-being",
       "label": "and disability",
       "href_text": "disability: and well-being",
       "level": 2,
-      "doc_order": 2689
+      "doc_order": 2690
     },
     {
       "slug": "cambridge-platonists",
       "label": "Whichcote, Benjamin",
       "href_text": "Cambridge Platonists",
       "level": 1,
-      "doc_order": 2692
+      "doc_order": 2693
     },
     {
       "slug": "ockham",
       "label": "William of Ockham",
       "href_text": "Ockham, William",
       "level": 1,
-      "doc_order": 2696
+      "doc_order": 2697
     },
     {
       "slug": "word-meaning",
       "label": "word meaning",
       "href_text": "meaning: of words",
       "level": 1,
-      "doc_order": 2711
+      "doc_order": 2712
     },
     {
       "slug": "impossible-worlds",
       "label": "impossible",
       "href_text": "impossible worlds",
       "level": 2,
-      "doc_order": 2715
+      "doc_order": 2716
     },
     {
       "slug": "possible-worlds",
       "label": "possible",
       "href_text": "possible worlds",
       "level": 2,
-      "doc_order": 2716
+      "doc_order": 2717
     },
     {
       "slug": "zermelo-set-theory",
       "label": "axiomatization of set theory",
       "href_text": "set theory: Zermelo’s axiomatization of",
       "level": 2,
-      "doc_order": 2729
+      "doc_order": 2730
     }
   ],
   "cluster_mothers": [
@@ -47580,207 +47589,207 @@
     {
       "label": "psychology",
       "level": 1,
-      "doc_order": 2132
+      "doc_order": 2133
     },
     {
       "label": "public health",
       "level": 1,
-      "doc_order": 2136
+      "doc_order": 2137
     },
     {
       "label": "quantum theory",
       "level": 1,
-      "doc_order": 2164
+      "doc_order": 2165
     },
     {
       "label": "randomness",
       "level": 1,
-      "doc_order": 2191
+      "doc_order": 2192
     },
     {
       "label": "rational choice, normative",
       "level": 1,
-      "doc_order": 2193
+      "doc_order": 2194
     },
     {
       "label": "rationality",
       "level": 1,
-      "doc_order": 2198
+      "doc_order": 2199
     },
     {
       "label": "reasoning",
       "level": 1,
-      "doc_order": 2215
+      "doc_order": 2216
     },
     {
       "label": "reasons for action",
       "level": 1,
-      "doc_order": 2220
+      "doc_order": 2221
     },
     {
       "label": "religion",
       "level": 1,
-      "doc_order": 2248
+      "doc_order": 2249
     },
     {
       "label": "responsibility",
       "level": 1,
-      "doc_order": 2273
+      "doc_order": 2274
     },
     {
       "label": "Robert, Shaaban",
       "level": 1,
-      "doc_order": 2291
+      "doc_order": 2292
     },
     {
       "label": "robotics",
       "level": 1,
-      "doc_order": 2293
+      "doc_order": 2294
     },
     {
       "label": "science",
       "level": 1,
-      "doc_order": 2340
+      "doc_order": 2341
     },
     {
       "label": "scientific explanation",
       "level": 1,
-      "doc_order": 2346
+      "doc_order": 2347
     },
     {
       "label": "scientific knowledge",
       "level": 1,
-      "doc_order": 2349
+      "doc_order": 2350
     },
     {
       "label": "scientific theories",
       "level": 1,
-      "doc_order": 2360
+      "doc_order": 2361
     },
     {
       "label": "Scottish Philosophy",
       "level": 1,
-      "doc_order": 2364
+      "doc_order": 2365
     },
     {
       "label": "self",
       "level": 1,
-      "doc_order": 2374
+      "doc_order": 2375
     },
     {
       "label": "semantics",
       "level": 1,
-      "doc_order": 2389
+      "doc_order": 2390
     },
     {
       "label": "semiotics",
       "level": 1,
-      "doc_order": 2396
+      "doc_order": 2397
     },
     {
       "label": "singular terms",
       "level": 1,
-      "doc_order": 2427
+      "doc_order": 2428
     },
     {
       "label": "situations",
       "level": 1,
-      "doc_order": 2429
+      "doc_order": 2430
     },
     {
       "label": "social cognition",
       "level": 1,
-      "doc_order": 2443
+      "doc_order": 2444
     },
     {
       "label": "social construction",
       "level": 1,
-      "doc_order": 2445
+      "doc_order": 2446
     },
     {
       "label": "space and time",
       "level": 1,
-      "doc_order": 2468
+      "doc_order": 2469
     },
     {
       "label": "speech",
       "level": 1,
-      "doc_order": 2478
+      "doc_order": 2479
     },
     {
       "label": "statistical physics",
       "level": 1,
-      "doc_order": 2497
+      "doc_order": 2498
     },
     {
       "label": "structuralism",
       "level": 1,
-      "doc_order": 2510
+      "doc_order": 2511
     },
     {
       "label": "style",
       "level": 1,
-      "doc_order": 2516
+      "doc_order": 2517
     },
     {
       "label": "syllogism",
       "level": 1,
-      "doc_order": 2529
+      "doc_order": 2530
     },
     {
       "label": "teleology",
       "level": 1,
-      "doc_order": 2543
+      "doc_order": 2544
     },
     {
       "label": "terms, properties of",
       "level": 1,
-      "doc_order": 2551
+      "doc_order": 2552
     },
     {
       "label": "testimony",
       "level": 1,
-      "doc_order": 2555
+      "doc_order": 2556
     },
     {
       "label": "theism",
       "level": 1,
-      "doc_order": 2559
+      "doc_order": 2560
     },
     {
       "label": "ultimates",
       "level": 1,
-      "doc_order": 2632
+      "doc_order": 2633
     },
     {
       "label": "value",
       "level": 1,
-      "doc_order": 2651
+      "doc_order": 2652
     },
     {
       "label": "virtue",
       "level": 1,
-      "doc_order": 2664
+      "doc_order": 2665
     },
     {
       "label": "visual thinking in mathematics",
       "level": 1,
-      "doc_order": 2667
+      "doc_order": 2668
     },
     {
       "label": "wisdom",
       "level": 1,
-      "doc_order": 2702
+      "doc_order": 2703
     },
     {
       "label": "worlds",
       "level": 1,
-      "doc_order": 2714
+      "doc_order": 2715
     },
     {
       "label": "Zermelo, Ernst",
       "level": 1,
-      "doc_order": 2728
+      "doc_order": 2729
     }
   ]
 }
