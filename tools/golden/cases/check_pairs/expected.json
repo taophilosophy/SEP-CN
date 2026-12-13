@@ -2,7 +2,7 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "files": 2420,
+  "files": 2421,
   "issues": [
    {
     "path": "zh/1/18thGerman-preKant.md",
@@ -17115,6 +17115,24 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "书目条数 zh 0 vs en 141（容差 2）"
+   },
+   {
+    "path": "zh/p/pseudo-scotus.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "节标题数 zh 0 vs en 20（容差 2）"
+   },
+   {
+    "path": "zh/p/pseudo-scotus.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 80（容差 2）"
+   },
+   {
+    "path": "zh/p/pseudo-scotus.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "公式数 zh 0 vs yuanwen 50（偏差超 10%）"
    },
    {
     "path": "zh/p/psychiatry.md",

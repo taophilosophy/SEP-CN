@@ -2,68 +2,68 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
+  "ok": true,
   "gates": [
    {
+    "gate": "G1",
+    "ok": true,
     "checks": [
      {
       "equal": true,
-      "ok": true,
+      "sha_rebuilt": "2e89958595a08e1e74c36fdb287929a3b76de97dcbd02483623cc43a4b557d1e",
+      "sha_snapshot": "2e89958595a08e1e74c36fdb287929a3b76de97dcbd02483623cc43a4b557d1e",
+      "snapshot": "20261213T160734Z-contents.html",
       "residual_used": 194,
-      "sha_rebuilt": "74bce9c74835bb9216e640078c3e29037bed6e54a7c07510137211902118ce39",
-      "sha_snapshot": "74bce9c74835bb9216e640078c3e29037bed6e54a7c07510137211902118ce39",
-      "snapshot": "20261209T030640Z-contents.html",
-      "tag": "latest"
+      "tag": "latest",
+      "ok": true
      },
      {
       "equal": true,
-      "ok": true,
-      "residual_used": 194,
       "sha_rebuilt": "9a230fc0802d3c33febe295ea4d4432becccf6176693b7e353fbb9f826701631",
       "sha_snapshot": "9a230fc0802d3c33febe295ea4d4432becccf6176693b7e353fbb9f826701631",
       "snapshot": "20261027T171130Z-contents.html",
-      "tag": "20261027"
+      "residual_used": 194,
+      "tag": "20261027",
+      "ok": true
      }
-    ],
-    "gate": "G1",
-    "ok": true
+    ]
    },
    {
-    "detail": "词条 1875；分组行 820；跳过 16\nenglish summary: 最新（en\\SUMMARY-en.md）",
     "gate": "G2",
-    "ok": true
+    "ok": true,
+    "detail": "english summary: 最新（en/SUMMARY-en.md）"
    },
    {
     "gate": "G3",
     "ok": true
    },
    {
-    "extra": [],
-    "extra_count": 0,
     "gate": "G4",
     "ok": true,
-    "suspended": [],
+    "upstream": 1876,
     "unmapped": [],
     "unmapped_count": 0,
-    "upstream": 1875
+    "extra": [],
+    "extra_count": 0,
+    "suspended": []
    },
    {
-    "account": 1875,
-    "account_mismatch": [],
+    "gate": "G5",
+    "ok": true,
+    "snapshot": "20261213T160734Z-contents.html",
+    "baseline_fetched_at": "2026-12-13 16:07:34 UTC",
+    "main_old": 1876,
+    "main_new": 1876,
+    "account": 1876,
+    "main_added": [],
+    "main_removed": [],
     "alias_added": [],
     "alias_removed": [],
+    "title_changed": [],
     "authors_changed": [],
-    "baseline_fetched_at": "2026-12-05 23:01:02 UTC",
-    "duplicates": [],
-    "gate": "G5",
-    "main_added": [],
-    "main_new": 1875,
-    "main_old": 1875,
-    "main_removed": [],
-    "ok": true,
-    "snapshot": "20261209T030640Z-contents.html",
-    "title_changed": []
+    "account_mismatch": [],
+    "duplicates": []
    }
-  ],
-  "ok": true
+  ]
  }
 }

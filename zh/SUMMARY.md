@@ -2156,6 +2156,7 @@
 * [普罗塔戈拉 Protagoras (Mauro Bonazzi)](p/protagoras.md)
 * [神意 Divine Providence (Hugh J. McCann、Daniel M. Johnson)](p/providence-divine.md)
 * [伪狄奥尼修斯 Pseudo-Dionysius the Areopagite (Kevin Corrigan、L. Michael Harrington)](p/pseudo-dionysius-areopagite.md)
+* [伪司各脱 Pseudo-Scotus (Boaz Faraday Schuman)](p/pseudo-scotus.md)
 * \*科学与伪科学——见科学：科学与伪科学 Science and Pseudo-Science — see science: and pseudo-science
 * \*灵魂——见古代灵魂理论 psyche — see Ancient Theories of Soul
 * [精神病学哲学 Philosophy of Psychiatry (Dominic Murphy)](p/psychiatry.md)

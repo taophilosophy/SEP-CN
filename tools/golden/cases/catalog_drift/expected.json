@@ -2,7 +2,7 @@
  "exit_code": 1,
  "stderr_text": "",
  "stdout_json": {
-  "generated_at": "2026-12-13T16:47:19Z",
+  "generated_at": "2026-12-13T19:44:50Z",
   "upstream": {
    "items": 1876,
    "alias_rows": 652,
@@ -17,9 +17,7 @@
    "alias_removed": []
   },
   "local": {
-   "upstream_missing_in_summary": [
-    "pseudo-scotus"
-   ],
+   "upstream_missing_in_summary": [],
    "summary_only_upstream": [],
    "upstream_missing_in_mulu": [
     "pseudo-scotus"

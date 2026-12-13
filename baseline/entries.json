@@ -121171,7 +121171,7 @@
         "substantive_revision": null
       },
       "in_article_markers": true,
-      "zh_doc": null,
+      "zh_doc": "zh/p/pseudo-scotus.md",
       "archinfo": {
         "latest_edition": null,
         "latest_change_type": null,
@@ -121217,7 +121217,23 @@
           "kind": "script"
         }
       ],
-      "missing": []
+      "missing": [],
+      "yuanwen": {
+        "md": "en/p/pseudo-scotus.md",
+        "sha256": "cd0d8ef760157692a0ea64e6d2806563d7bd2aa3cddd113217a91d248861d17c",
+        "source_sha256": "b41147628c409df7af6c4da998ab049cc1c9fa12fc02c6c3eda62a250046da44",
+        "converted_at": "2026-12-13T19:21:29Z",
+        "cite_markers": 80,
+        "cite_defs": 80,
+        "supplements": [
+          "pseudo-scotus.figdesc.md"
+        ],
+        "images": [
+          "en/assets/pseudo-scotus/figure1.svg",
+          "en/assets/pseudo-scotus/figure2.svg"
+        ],
+        "notes": 1
+      }
     },
     {
       "slug": "psychiatry",
@@ -155690,5 +155706,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T16:11:32Z"
+  "updated_at": "2026-12-13T19:21:29Z"
 }

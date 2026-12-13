@@ -2126,6 +2126,7 @@
 * [Protagoras (Mauro Bonazzi)](p/protagoras.md)
 * [Divine Providence (Hugh J. McCann, Daniel M. Johnson)](p/providence-divine.md)
 * [Pseudo-Dionysius the Areopagite (Kevin Corrigan, L. Michael Harrington)](p/pseudo-dionysius-areopagite.md)
+* [Pseudo-Scotus (Boaz Faraday Schuman)](p/pseudo-scotus.md)
 * Science and Pseudo-Science — see science: and pseudo-science
 * psyche — see Ancient Theories of Soul
 * [Philosophy of Psychiatry (Dominic Murphy)](p/psychiatry.md)

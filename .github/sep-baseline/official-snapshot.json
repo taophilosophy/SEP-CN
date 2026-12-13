@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05 23:01:02 UTC",
+ "fetched_at": "2026-12-13 16:07:34 UTC",
  "main": {
   "abduction": {
    "title": "abduction",
@@ -5737,6 +5737,10 @@
    "title": "Pseudo-Dionysius the Areopagite",
    "authors": "Kevin Corrigan and L. Michael Harrington"
   },
+  "pseudo-scotus": {
+   "title": "Pseudo-Scotus",
+   "authors": "Boaz Faraday Schuman"
+  },
   "psychiatry": {
    "title": "psychiatry, philosophy of",
    "authors": "Dominic Murphy"
@@ -6703,7 +6707,7 @@
   },
   "social-procedures": {
    "title": "social procedures, formal approaches",
-   "authors": "Jan van Eijck and Rineke (L.C.) Verbrugge"
+   "authors": "Jan van Eijck, Rineke (L.C.) Verbrugge, and Dominik Klein"
   },
   "sociobiology": {
    "title": "sociobiology",
@@ -7251,7 +7255,7 @@
   },
   "understanding": {
    "title": "understanding",
-   "authors": "Stephen Grimm"
+   "authors": "Stephen Grimm and Kareem Khalifa"
   },
   "universals-medieval": {
    "title": "the medieval problem of",

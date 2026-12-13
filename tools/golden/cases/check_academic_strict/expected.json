@@ -2,18 +2,18 @@
  "exit_code": 1,
  "stderr_text": "",
  "stdout_json": {
+  "stats": {
+   "entry": 15,
+   "stub": 2407,
+   "nonentry": 0,
+   "inflight": 0
+  },
+  "tasks": 1878,
   "hard": [
    "[biblio-missing] sep-core/SUPPLY-CHAIN.md 非存根词条无“参考文献”节",
    "[scholar-tools-missing] sep-core/SUPPLY-CHAIN.md 非存根词条无“学术工具/如何引用本词条”",
    "[baseline-lookup-miss] sep-core/SUPPLY-CHAIN.md 未能在 baseline 定位，pubinfo 不核"
   ],
-  "stats": {
-   "entry": 15,
-   "inflight": 0,
-   "nonentry": 0,
-   "stub": 2406
-  },
-  "tasks": 1877,
   "warnings": []
  }
 }

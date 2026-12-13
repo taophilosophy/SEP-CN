@@ -2,14 +2,14 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "hard": [],
   "stats": {
    "entry": 15,
-   "inflight": 0,
+   "stub": 2407,
    "nonentry": 0,
-   "stub": 2406
+   "inflight": 0
   },
-  "tasks": 1877,
+  "tasks": 1878,
+  "hard": [],
   "warnings": [
    "[biblio-missing] sep-core/SUPPLY-CHAIN.md 非存根词条无“参考文献”节",
    "[scholar-tools-missing] sep-core/SUPPLY-CHAIN.md 非存根词条无“学术工具/如何引用本词条”",
