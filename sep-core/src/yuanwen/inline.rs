@@ -653,17 +653,21 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
 ///
 /// normalize 会把特殊表格保留为原始 HTML，表格里的 `<a href>` 不经过
 /// `link_replace`；这里对最终 md 统一处理：
-/// - `href="notes.html#note-N"` → `href="#fn-note-N"`（同名脚注定义存在时）；
+/// - `notes.html#note-N`：本件有同名脚注定义 → 同页（`href="#note-N"`／`[^note-N]`）；
+///   否则若给 `cross_page`（补充件）→ 跨页 `../<letter>/<slug>.md#note-N`；
 /// - `href="../<slug>/"` / `]( ../<slug>/ )` → `../<letter>/<slug>.md`；
 /// - `href="../<letter>/<Name>.md"` 首字母大写按 `normalize_entry_slug` 归一。
-pub fn fix_crossrefs(md: &str) -> String {
+///
+/// 注：Zola（pulldown-cmark）脚注定义 id 为 `note-N`（实测 2026-12-14），
+/// 曾误写 `fn-note-N` 造成表格内死锚（073-A2.3d 判例）。
+pub fn fix_crossrefs(md: &str, cross_page: Option<&str>) -> String {
     static HREF_NOTES: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r#"href="notes\.html#(note-[A-Za-z0-9_-]+)""#).unwrap());
     static MD_NOTES: LazyLock<Regex> = LazyLock::new(|| {
         // 整条链接（含显示文字）：`[note 10](notes.html#note-10)` → `[^note-10]`。
-        // 转脚注引用而非 `#fn-note-N` 链接：渲染器自生成回链，markdownlint 的
+        // 转脚注引用而非 fragment 链接：渲染器自生成回链，markdownlint 的
         // MD051（link-fragments）不以裸 fragment 判无效（073-A2.3c 判例）。
-        Regex::new(r"\[[^\]]*\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap()
+        Regex::new(r"\[([^\]]*)\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap()
     });
     static HREF_REL: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r#"href="\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^"]*)?""#).unwrap());
@@ -673,18 +677,27 @@ pub fn fix_crossrefs(md: &str) -> String {
         LazyLock::new(|| Regex::new(r#"href="\.\./([A-Za-z0-9])/([A-Za-z0-9._-]+\.md)""#).unwrap());
 
     let has_note = |ref_: &str| md.contains(&format!("[^{ref_}]:"));
+    // 跨页基底（补充件 → 主件）；None（主件）时无定义即保留原样。
+    let cross = |r: &str| -> Option<String> {
+        cross_page.map(|s| format!("../{}/{s}.md#{r}", entry_letter(s)))
+    };
     let out = HREF_NOTES.replace_all(md, |caps: &regex::Captures<'_>| {
         let r = &caps[1];
         if has_note(r) {
-            format!("href=\"#fn-{r}\"")
+            format!("href=\"#{r}\"")
+        } else if let Some(url) = cross(r) {
+            format!("href=\"{url}\"")
         } else {
             caps[0].to_string()
         }
     });
     let out = MD_NOTES.replace_all(&out, |caps: &regex::Captures<'_>| {
-        let r = &caps[1];
+        let text = &caps[1];
+        let r = &caps[2];
         if has_note(r) {
             format!("[^{r}]")
+        } else if let Some(url) = cross(r) {
+            format!("[{text}]({url})")
         } else {
             caps[0].to_string()
         }
@@ -1010,9 +1023,37 @@ mod tests {
     fn notes_link_becomes_footnote_ref() {
         // 同名脚注定义存在：整链接转脚注引用（markdownlint MD051 不判裸 fragment）
         let md = "see [note 10](notes.html#note-10) below\n\n[^note-10]: def";
-        assert_eq!(fix_crossrefs(md), "see [^note-10] below\n\n[^note-10]: def");
+        assert_eq!(fix_crossrefs(md, None), "see [^note-10] below\n\n[^note-10]: def");
         // 无定义：保留原样，避免悬空
         let md2 = "see [note 3](notes.html#note-3)";
-        assert_eq!(fix_crossrefs(md2), md2);
+        assert_eq!(fix_crossrefs(md2, None), md2);
+    }
+
+    #[test]
+    fn notes_link_cross_page_for_supplement() {
+        // 补充件（本件无定义）：转跨页链接，锚点用 Zola 脚注 id `note-N`（非 fn-）
+        let md = "see [note 12](notes.html#note-12)";
+        assert_eq!(
+            fix_crossrefs(md, Some("levinas")),
+            "see [note 12](../l/levinas.md#note-12)"
+        );
+        // 本件自带定义时仍转同页脚注引用
+        let md2 = "see [note 12](notes.html#note-12)\n\n[^note-12]: x";
+        assert_eq!(
+            fix_crossrefs(md2, Some("levinas")),
+            "see [^note-12]\n\n[^note-12]: x"
+        );
+        // HTML 表格内 href：本件定义 → `#note-N`（曾误写 `#fn-note-N`，死锚）
+        let md3 = "<a href=\"notes.html#note-3\">3</a>\n\n[^note-3]: y";
+        assert_eq!(
+            fix_crossrefs(md3, None),
+            "<a href=\"#note-3\">3</a>\n\n[^note-3]: y"
+        );
+        // HTML 表格内 href + 补充件无定义 → 跨页 href
+        let md4 = "<a href=\"notes.html#note-3\">3</a>";
+        assert_eq!(
+            fix_crossrefs(md4, Some("levinas")),
+            "<a href=\"../l/levinas.md#note-3\">3</a>"
+        );
     }
 }

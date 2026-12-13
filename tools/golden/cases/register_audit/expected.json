@@ -2,270 +2,213 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
+  "schema": "register-audit/v1",
   "files": [
    {
-    "issues": 10,
     "path": "zh/a/action.md",
+    "slug": "action",
+    "sections": 8,
+    "issues": 6,
     "samples": [
      {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
       "detail": "用戴维森的例子：如果我扳动开关，我也打开了灯，并惊动了窃贼。",
-      "label": "口语/网络词：贼",
-      "line": 33,
-      "rule": "R-e",
       "verdict": "pending"
      },
      {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
       "detail": "按戴维森的观点，“扳动开关”“打开灯”与“惊动窃贼”都是对同一行动的描述。",
-      "label": "口语/网络词：贼",
-      "line": 33,
-      "rule": "R-e",
       "verdict": "pending"
      },
      {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
       "detail": "如果我扳动开关导致了灯亮并使窃贼警觉，那么我也打开了灯并惊动了窃贼。",
-      "label": "口语/网络词：贼",
-      "line": 33,
-      "rule": "R-e",
       "verdict": "pending"
      },
      {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
       "detail": "惊动窃贼之所以是行动，是因为这些相同的身体运动在另一种描述下属于意向行动（扳动开关）。",
-      "label": "口语/网络词：贼",
-      "line": 33,
-      "rule": "R-e",
       "verdict": "pending"
      },
      {
-      "detail": "或者，如果他意识到绳子上有安全扣系在腰间，他也不会改变行为）。",
-      "label": "“……者，……也”",
+      "rule": "R-d",
       "line": 57,
-      "rule": "R-d",
+      "label": "“……者，……也”",
+      "detail": "或者，如果他意识到绳子上有安全扣系在腰间，他也不会改变行为）。",
       "verdict": "pending"
      },
      {
-      "detail": "按此观点，意图做 φ 就是以 φ 作为自己实践推理的结论。",
-      "label": "文言连词“是以”",
-      "line": 71,
-      "rule": "R-d",
+      "rule": "R-e",
+      "line": 187,
+      "label": "口语/网络词：贼",
+      "detail": "行动直接卷入因果关系：对戴维森的例子（第 4–5 页）略作改动——窃贼进入我家，可能使我打开灯，而开灯又可能使他受惊。",
       "verdict": "pending"
      }
-    ],
-    "sections": 8,
-    "slug": "action"
+    ]
    },
    {
-    "issues": 3,
     "path": "zh/a/axiom-choice.md",
-    "samples": [
-     {
-      "detail": "$Sym(V)$ 也是以 $A$ 为原子集的集合论的一个模型，而 *π* 诱导出 $Sym(V)$ 的一个自同构。",
-      "label": "文言连词“是以”",
-      "line": 85,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "对任意的双重索引集族 $\\{M_{i,j}: i \\in I,j \\in J\\}$，其中 $J^I$ 是以 $I$ 为定义域、取值于 $J$ 的一切函数所构成的集合：",
-      "label": "文言连词“是以”",
-      "line": 159,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "我们表述以下选择原理——这里 $X$ 是任意集合，$\\mathrm{Fun}(X)$ 是以 $X$ 为定义域的函数所构成的类，$\\phi(x,y)$ 是集合论语言中至多以 $x$、…",
-      "label": "文言连词“是以”",
-      "line": 292,
-      "rule": "R-d",
-      "verdict": "pending"
-     }
-    ],
+    "slug": "axiom-choice",
     "sections": 5,
-    "slug": "axiom-choice"
+    "issues": 0,
+    "samples": []
    },
    {
-    "issues": 3,
     "path": "zh/d/digital-art.md",
-    "samples": [
-     {
-      "detail": "第二件作品涉及的影像最初是以数字方式捕获的。",
-      "label": "文言连词“是以”",
-      "line": 50,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "文学的媒介既不是纸和墨，也不是抽象的词汇符号，而是以某些方式使用的字母和词语。",
-      "label": "文言连词“是以”",
-      "line": 104,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "再作比较：传统悲剧总是以悲剧收场，而一些高度可变的作品既可以以悲剧收场，也可以以完全不悲剧的方式收场。",
-      "label": "文言连词“是以”",
-      "line": 138,
-      "rule": "R-d",
-      "verdict": "pending"
-     }
-    ],
+    "slug": "digital-art",
     "sections": 5,
-    "slug": "digital-art"
+    "issues": 0,
+    "samples": []
    },
    {
-    "issues": 0,
     "path": "zh/e/environmental-aesthetics.md",
-    "samples": [],
+    "slug": "environmental-aesthetics",
     "sections": 4,
-    "slug": "environmental-aesthetics"
-   },
-   {
-    "issues": 8,
-    "path": "zh/h/habermas.md",
-    "samples": [
-     {
-      "detail": "这确保了理性论证以普遍的有效性标准为尺度，而不是以对话者的相对地位为尺度，并且能够作为一种合作性地寻求真理与正义的活动发挥作用（1962 [1989: 54]）。",
-      "label": "文言连词“是以”",
-      "line": 35,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "最理想的情形，是以体现可普遍化利益的规范为基础，通过商谈加以证成；",
-      "label": "文言连词“是以”",
-      "line": 59,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "不过，哈贝马斯关注的重点是以言行事行为。",
-      "label": "文言连词“是以”",
-      "line": 98,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "在强交往行为中，决定意义的理由之所以能指导行动，是因为它们是以共享的主体间规范为基础的实践理由（1999a [1998b chapter 7: 326–7]）。",
-      "label": "文言连词“是以”",
-      "line": 128,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "在 *Moral Consciousness and Communicative Action* 中，他把商谈伦理呈现为一种认知主义道德说明，用来驳斥道德怀疑论者，其依据是连怀疑论…",
-      "label": "“……者，……也”",
-      "line": 343,
-      "rule": "R-d",
-      "verdict": "pending"
-     },
-     {
-      "detail": "弱的对话性是指关于哪条规范能满足所有相关者利益的独立判断彼此一致，这些判断是以零敲碎打的方式拼合起来的（McMahon 2000: 521）[^mcmahon-2000]。",
-      "label": "文言连词“是以”",
-      "line": 367,
-      "rule": "R-d",
-      "verdict": "pending"
-     }
-    ],
-    "sections": 7,
-    "slug": "habermas"
-   },
-   {
-    "issues": 1,
-    "path": "zh/i/imprecise-probabilities.md",
-    "samples": [
-     {
-      "detail": "非精确概率论者则认为，即便在这种意义上理想的行动者，在不处于理想 **证据** 位置时，也可能（甚至 **应当**）无法持有精确概率信念。",
-      "label": "“……者，……也”",
-      "line": 125,
-      "rule": "R-d",
-      "verdict": "pending"
-     }
-    ],
-    "sections": 4,
-    "slug": "imprecise-probabilities"
-   },
-   {
-    "issues": 1,
-    "path": "zh/j/japanese-aesthetics.md",
-    "samples": [
-     {
-      "detail": "依道而动，就是以自然的自发性而动，作为著名概念“无为”（wuwei 無爲）的体现。",
-      "label": "文言连词“是以”",
-      "line": 165,
-      "rule": "R-d",
-      "verdict": "pending"
-     }
-    ],
-    "sections": 10,
-    "slug": "japanese-aesthetics"
-   },
-   {
-    "issues": 2,
-    "path": "zh/k/kokugaku-school.md",
-    "samples": [
-     {
-      "detail": "贞雄断言，皇国日本将因自身财富的增长而在世界上无敌，并征服蛮夷诸国。",
-      "label": "口语/网络词：蛮",
-      "line": 177,
-      "rule": "R-e",
-      "verdict": "pending"
-     },
-     {
-      "detail": "在另一些和歌中，她哀叹把生丝卖给外国，抱怨自己宁愿拒绝对外贸易的眼前之利，也不愿把生丝卖给“蛮夷”。",
-      "label": "口语/网络词：蛮",
-      "line": 202,
-      "rule": "R-e",
-      "verdict": "pending"
-     }
-    ],
-    "sections": 6,
-    "slug": "kokugaku-school"
-   },
-   {
-    "issues": 1,
-    "path": "zh/l/logic-dynamic.md",
-    "samples": [
-     {
-      "detail": "它关涉形如 $\\{A\\}\\alpha\\{B\\}$ 的陈述的真——意思是：以前提条件 $A$ 开始，程序 *α* 总是以 $B$ 为后条件——并以公理化方式定义。",
-      "label": "文言连词“是以”",
-      "line": 21,
-      "rule": "R-d",
-      "verdict": "pending"
-     }
-    ],
-    "sections": 5,
-    "slug": "logic-dynamic"
-   },
-   {
     "issues": 0,
-    "path": "zh/l/logic-preference.md",
-    "samples": [],
-    "sections": 8,
-    "slug": "logic-preference"
+    "samples": []
    },
    {
+    "path": "zh/h/habermas.md",
+    "slug": "habermas",
+    "sections": 7,
     "issues": 2,
-    "path": "zh/n/newton-principia.md",
     "samples": [
      {
-      "detail": "除了把第二定律的 F=ma 形式归给《原理》之外，关于牛顿三条运动定律最普遍的误解，也许是以为仅凭这三条定律就足以解决经典力学中的一切问题。",
-      "label": "文言连词“是以”",
-      "line": 147,
       "rule": "R-d",
+      "line": 345,
+      "label": "“……者，……也”",
+      "detail": "在 *Moral Consciousness and Communicative Action* 中，他把商谈伦理呈现为一种认知主义道德说明，用来驳斥道德怀疑论者，其依据是连怀疑论…",
       "verdict": "pending"
      },
      {
-      "detail": "对这三者，牛顿都从圆轨道出发，因此它们也涉及对理想化的偏离。",
-      "label": "“……者，……也”",
-      "line": 241,
       "rule": "R-d",
+      "line": 451,
+      "label": "“……者，……也”",
+      "detail": "在这个意义上，正如商谈伦理把道德规范的验证交给话语参与者，法与民主的话语理论也必须尽可能把确立权利体系的政治过程留给公民自己。",
       "verdict": "pending"
      }
-    ],
+    ]
+   },
+   {
+    "path": "zh/i/imprecise-probabilities.md",
+    "slug": "imprecise-probabilities",
+    "sections": 4,
+    "issues": 1,
+    "samples": [
+     {
+      "rule": "R-d",
+      "line": 127,
+      "label": "“……者，……也”",
+      "detail": "非精确概率论者则认为，即便在这种意义上理想的行动者，在不处于理想 **证据** 位置时，也可能（甚至 **应当**）无法持有精确概率信念。",
+      "verdict": "pending"
+     }
+    ]
+   },
+   {
+    "path": "zh/j/japanese-aesthetics.md",
+    "slug": "japanese-aesthetics",
     "sections": 10,
-    "slug": "newton-principia"
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/k/kokugaku-school.md",
+    "slug": "kokugaku-school",
+    "sections": 6,
+    "issues": 2,
+    "samples": [
+     {
+      "rule": "R-e",
+      "line": 177,
+      "label": "口语/网络词：蛮",
+      "detail": "贞雄断言，皇国日本将因自身财富的增长而在世界上无敌，并征服蛮夷诸国。",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-e",
+      "line": 202,
+      "label": "口语/网络词：蛮",
+      "detail": "在另一些和歌中，她哀叹把生丝卖给外国，抱怨自己宁愿拒绝对外贸易的眼前之利，也不愿把生丝卖给“蛮夷”。",
+      "verdict": "pending"
+     }
+    ]
+   },
+   {
+    "path": "zh/l/logic-dynamic.md",
+    "slug": "logic-dynamic",
+    "sections": 5,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/l/logic-preference.md",
+    "slug": "logic-preference",
+    "sections": 8,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/n/newton-principia.md",
+    "slug": "newton-principia",
+    "sections": 10,
+    "issues": 1,
+    "samples": [
+     {
+      "rule": "R-d",
+      "line": 241,
+      "label": "“……者，……也”",
+      "detail": "对这三者，牛顿都从圆轨道出发，因此它们也涉及对理想化的偏离。",
+      "verdict": "pending"
+     }
+    ]
    }
   ],
   "problems": [],
-  "schema": "register-audit/v1"
+  "false_positive_list": {
+   "version": 2,
+   "updated": "2026-12-05",
+   "path": "tools/data/inspection-false-positives.json",
+   "entries": 4,
+   "rules": [
+    {
+     "detector": "logic",
+     "rule": "L-3/4/5/6",
+     "scope": "detail",
+     "date": "2026-12-05",
+     "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）；按 op 字段精确匹配，不扫 en／zh 文本"
+    },
+    {
+     "detector": "register",
+     "rule": "R-d",
+     "scope": "detail",
+     "date": "2026-12-05",
+     "reason": "“是＋以……”为现代汉语常见结构，非文言判据命中（064 G31；t188-review I2）"
+    },
+    {
+     "detector": "measure",
+     "rule": "M-6",
+     "scope": "line",
+     "date": "2026-12-05",
+     "reason": "跨纪元／跨域数值范围连接号混用属正常语境（064 G31；t189-review M-6）"
+    },
+    {
+     "detector": "punct",
+     "rule": "P-13",
+     "scope": "line",
+     "date": "2026-12-05",
+     "reason": "页码范围用 en dash 属排版惯例，非数值范围（064 G31；t190-review P-13）"
+    }
+   ],
+   "suppressed": 19,
+   "errors": []
+  }
  }
 }

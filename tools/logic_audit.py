@@ -288,11 +288,22 @@ def main():
         ap.error("需要路径或 --all")
 
     report = {"schema": "logic-audit/v1", "files": [], "problems": []}
+    suppressed_total = 0
     for p in ax.target_paths(args.paths):
         text = ax.read_doc(p)
         slug = ax.slug_of(p)
         rows = skeleton(slug, text)
         cand = candidates(slug, text)
+        # 稳定误报词表（073-C2；按 op 字段精确匹配，不扫 en／zh 文本）
+        fp = ax.false_positives()
+        kept, suppressed = [], 0
+        for it in cand:
+            if fp.suppress("logic", it["rule"], it.get("op", ""), ""):
+                suppressed += 1
+                continue
+            kept.append(it)
+        cand = kept
+        suppressed_total += suppressed
         if args.init:
             os.makedirs(STATE_DIR, exist_ok=True)
             with writable_path(os.path.join(STATE_DIR, slug + ".logic.jsonl")).open("w", encoding="utf-8", newline="\n") as f:
@@ -311,6 +322,7 @@ def main():
             }
         )
 
+    report["false_positive_list"] = ax.false_positives().summary(suppressed_total)
     if args.out:
         ax.emit(report, args.out)
     if args.json:

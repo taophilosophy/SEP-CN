@@ -489,7 +489,12 @@ In each case and figure, Avicenna distinguishes the moods also according to the 
 
 1. universal affirmative conditional premise
 
-   <table class="cellpad-med-dense vert-top smaller"> <tr> <td>Hyp. Barbara $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td>$(\textrm{a-}\mathbb{C})p\textrm{-BaC; AaB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AaC}$<sup>[<a href="notes.html#note-23" id="ref-23">23</a>]</sup></td> </tr> <tr> <td colspan="2"> <p> Always, if H is Z, then every B is C; Every A is B &#8866; Always, if H is Z, then every A is C</p></td> </tr> <tr> <td>Hyp. Celarent $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td>$(\textrm{a-}\mathbb{C})p\textrm{-BeC; AaB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AeC}$</td> </tr> <tr> <td>Hyp. Darii $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td> $(\textrm{a-}\mathbb{C})p\textrm{-BaC; AiB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AiC}$</td> </tr> <tr> <td>Hyp. Ferio $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ </td> <td> $(\textrm{a-}\mathbb{C})p\textrm{-BeC; AiB} &#8866; (\textrm{a-}\mathbb{C})p\textrm{-AoC}$</td> </tr> </table>
+   | Hyp. Barbara $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BaC; AaB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AaC}$[^note-23] |
+   | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+   | Always, if H is Z, then every B is C; Every A is B ⊢ Always, if H is Z, then every A is C | |
+   | Hyp. Celarent $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BeC; AaB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AeC}$ |
+   | Hyp. Darii $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BaC; AiB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AiC}$ |
+   | Hyp. Ferio $(\textrm{a-}\mathbb{C})\textrm{-Cat-}(\textrm{a-}\mathbb{C})$ | $(\textrm{a-}\mathbb{C})p\textrm{-BeC; AiB} ⊢ (\textrm{a-}\mathbb{C})p\textrm{-AoC}$ |
 
 When the conditional premise is (e-$\mathbb{C}$), (i-$\mathbb{C}$) or (o-$\mathbb{C}$), the moods are four in each case, in virtue of the canonical equivalences.
 

@@ -308,3 +308,101 @@ def emit(payload, out=None, as_json=False):
             json.dump(payload, f, ensure_ascii=False, indent=1)
     if as_json:
         print(json.dumps(payload, ensure_ascii=False, indent=1))
+
+
+# ---- 机检稳定误报词表（073-C2／064 G31；与 Rust checks::false_positives 同判据）----
+
+FP_LIST_REL = "tools/data/inspection-false-positives.json"
+_FP_CACHE = {}
+
+
+class FalsePositives:
+    """四器共用词表：命中即抑制该条诊断。
+
+    scope：`detail`（诊断文本）／`line`（源行全文）／`any`（两者之一）；rule 支持 `*`。
+    词表缺失或条目坏正则不阻断检查，记入 `errors` 并在报告中显式列出。
+    """
+
+    def __init__(self, root=None):
+        self.version = 0
+        self.updated = ""
+        self.path = FP_LIST_REL
+        self.entries = []
+        self.errors = []
+        try:
+            data = json.loads(read_text(os.path.join(root or ROOT, FP_LIST_REL)))
+        except Exception as ex:  # 缺失／非合法 JSON：本次不抑制
+            self.errors.append("词表不可用：%s（%s）" % (FP_LIST_REL, ex))
+            return
+        self.version = data.get("version", 0)
+        self.updated = data.get("updated", "")
+        for i, e in enumerate(data.get("entries") or []):
+            det, rule, scope, pat = (
+                e.get("detector", ""),
+                e.get("rule", ""),
+                e.get("scope", "detail"),
+                e.get("pattern", ""),
+            )
+            if not det or not rule or not pat:
+                self.errors.append("条目 %d 缺 detector/rule/pattern" % i)
+                continue
+            if scope not in ("detail", "line", "any"):
+                self.errors.append("条目 %d scope 非法：%s" % (i, scope))
+                continue
+            # Python re 不支持 POSIX 字符类（Rust regex 支持）：转常用等价
+            pat = (
+                pat.replace("[[:space:]]", r"\s")
+                .replace("[[:digit:]]", r"\d")
+                .replace("[[:alpha:]]", r"[A-Za-z]")
+                .replace("[[:alnum:]]", r"[0-9A-Za-z]")
+            )
+            try:
+                rx = re.compile(pat)
+            except re.error as ex2:
+                self.errors.append("条目 %d 正则非法：%s" % (i, ex2))
+                continue
+            self.entries.append(
+                {
+                    "detector": det,
+                    "rule": rule,
+                    "scope": scope,
+                    "re": rx,
+                    "reason": e.get("reason", ""),
+                    "date": e.get("date", ""),
+                }
+            )
+
+    def suppress(self, detector, rule, detail="", line=""):
+        for e in self.entries:
+            if e["detector"] not in (detector, "*") or e["rule"] not in (rule, "*"):
+                continue
+            scope = e["scope"]
+            if scope == "line" and e["re"].search(line or ""):
+                return True
+            if scope == "any" and (e["re"].search(detail or "") or e["re"].search(line or "")):
+                return True
+            if scope == "detail" and e["re"].search(detail or ""):
+                return True
+        return False
+
+    def summary(self, suppressed):
+        return {
+            "version": self.version,
+            "updated": self.updated,
+            "path": self.path,
+            "entries": len(self.entries),
+            "rules": [
+                {k: e[k] for k in ("detector", "rule", "scope", "date", "reason")}
+                for e in self.entries
+            ],
+            "suppressed": suppressed,
+            "errors": self.errors,
+        }
+
+
+def false_positives(root=None):
+    """词表单例（同一进程内复用）。"""
+    key = root or ROOT
+    if key not in _FP_CACHE:
+        _FP_CACHE[key] = FalsePositives(key)
+    return _FP_CACHE[key]

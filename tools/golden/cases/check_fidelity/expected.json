@@ -6,18 +6,7 @@
   "checked": 2423,
   "deep_checked": 0,
   "math_asymmetric": 0,
-  "issues": [
-   {
-    "slug": "social-procedures",
-    "rule": "no-baseline",
-    "detail": "基线无 yuanwen 转换记录"
-   },
-   {
-    "slug": "understanding",
-    "rule": "no-baseline",
-    "detail": "基线无 yuanwen 转换记录"
-   }
-  ],
-  "issue_total": 2
+  "issues": [],
+  "issue_total": 0
  }
 }

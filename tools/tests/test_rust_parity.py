@@ -142,7 +142,6 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(_drop(out["data"], "false_positive_list"), _drop(_py_expected("measure_audit"), "false_positive_list"))
 
-    @unittest.skip("073-C2 误报词表已改判定，Python 基线与快照未同步；同步后恢复")
     def test_punct_audit_parity(self):
         rc, out = _rust(["audit", "punct", "--all"])
         self.assertEqual(rc, 0)
@@ -186,13 +185,11 @@ class RustParityTest(unittest.TestCase):
         exp = _drop(_py_expected("en_integrity"), "ran_at", "evidence")
         self.assertEqual(got, exp)
 
-    @unittest.skip("073-C2 误报词表已改判定，Python 基线与快照未同步；同步后恢复")
     def test_logic_audit_parity(self):
         rc, out = _rust(["audit", "logic", "--all"])
         self.assertEqual(rc, 0)
         self.assertEqual(_drop(out["data"], "false_positive_list"), _drop(_py_expected("logic_audit"), "false_positive_list"))
 
-    @unittest.skip("073-C2 误报词表已改判定，Python 基线与快照未同步；同步后恢复")
     def test_register_audit_parity(self):
         rc, out = _rust(["audit", "register", "--all"])
         self.assertEqual(rc, 0)

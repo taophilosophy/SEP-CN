@@ -67229,9 +67229,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/i/ibn-sina-logic.md",
-        "sha256": "9b85f5ad4648523e265219a1a025cc74af6d95c40fc7db2cd15f82cca459b950",
+        "sha256": "47b98ecac29e8aaade2d04a9dbd0e40210c7ca1de5d00929d3a6815e4abea1af",
         "source_sha256": "5675e04388869b05effdfdcd5b8992ba1e6601a135993596eba89ec92bdc6cf8",
-        "converted_at": "2026-12-10T16:33:12Z",
+        "converted_at": "2026-12-13T22:58:29Z",
         "cite_markers": 62,
         "cite_defs": 120,
         "supplements": [
@@ -82502,9 +82502,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/levinas.md",
-        "sha256": "47ce723aa728b558c534000eb8fe479f74efaf82379a1d605071bfe517d5bc79",
+        "sha256": "6228c04d543f9a6c935d154edbe683ad7f60d94e4c623223b62ccb03f863e798",
         "source_sha256": "f53d7a62ef885de73851992e66ec1226b74206e2670ed34c7f677c9041cb5ce7",
-        "converted_at": "2026-12-07T08:53:15Z",
+        "converted_at": "2026-12-13T22:58:28Z",
         "cite_markers": 0,
         "cite_defs": 0,
         "supplements": [
@@ -155730,5 +155730,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T20:12:28Z"
+  "updated_at": "2026-12-13T22:58:29Z"
 }

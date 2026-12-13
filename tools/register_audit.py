@@ -112,7 +112,21 @@ def scan_text(text, slug):
 def scan(path):
     text = ax.read_doc(path)
     slug = ax.slug_of(path)
-    return slug, scan_text(text, slug)
+    data = scan_text(text, slug)
+    # 稳定误报词表（073-C2；detail 精确匹配＋行上下文，与 Rust 同判据）
+    fp = ax.false_positives()
+    lines = text.splitlines()
+    kept, suppressed = [], 0
+    for it in data["issues"]:
+        ln = it.get("line") or 0
+        line_text = lines[ln - 1] if 0 < ln <= len(lines) else ""
+        if fp.suppress("register", it["rule"], it.get("detail", ""), line_text):
+            suppressed += 1
+            continue
+        kept.append(it)
+    data["issues"] = kept
+    data["_fp_suppressed"] = suppressed
+    return slug, data
 
 
 def report_path(slug):
@@ -171,6 +185,7 @@ def main():
         ap.error("需要路径或 --all")
 
     report = {"schema": "register-audit/v1", "files": [], "problems": []}
+    suppressed_total = 0
     for p in ax.target_paths(args.paths):
         slug, data = scan(p)
         if args.init:
@@ -181,6 +196,7 @@ def main():
         probs = gate(slug, data) if args.gate else []
         for x in probs:
             report["problems"].append("%s: %s" % (slug, x))
+        suppressed_total += data.get("_fp_suppressed", 0)
         report["files"].append(
             {
                 "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
@@ -191,6 +207,7 @@ def main():
             }
         )
 
+    report["false_positive_list"] = ax.false_positives().summary(suppressed_total)
     if args.out:
         ax.emit(report, args.out)
     if args.json:

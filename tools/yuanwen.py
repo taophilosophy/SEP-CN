@@ -2094,10 +2094,14 @@ def _en_index():
     return _EN_INDEX_CACHE
 
 
-def _fix_notes_links(md):
-    """表格/原生 HTML 里的 notes.html#note-N → Zola 脚注定义锚点 #fn-note-N；
-    正文整链接 `[note N](notes.html#note-N)` → 脚注引用 `[^note-N]`（渲染器自生成
-    回链，markdownlint 的 MD051 不以裸 fragment 判无效；073-A2.3c 判例）。
+def _fix_notes_links(md, cross_page=None):
+    """notes 链接归一（073-A2.3c／A2.3d 判例）：
+
+    * 本件有同名脚注定义：HTML 表格 href → `#note-N`（Zola 脚注 id 是 `note-N`，
+      曾误写 `#fn-note-N` 成死锚）；正文整链接 → 脚注引用 `[^note-N]`。
+    * 本件无定义且给 `cross_page`（补充件）：转跨页 `../<letter>/<slug>.md#note-N`
+      ——补充件独立页渲染，同页脚注引用会原样输出字面，跨页链接是唯一可用形态。
+    * 其余保留原样，避免悬空。
 
     正文 <sup> 引用已由 inline_to_md 转成 [^note-N]；原样透传的 HTML 表格不经过
     该分支（buddhism-tiantai 判例），这里按“同名脚注定义存在”才改，避免悬空。
@@ -2107,16 +2111,27 @@ def _fix_notes_links(md):
             return ref
         return None
 
+    def cross(ref):
+        if not cross_page:
+            return None
+        return '../%s/%s.md#%s' % (cross_page[0].lower(), cross_page, ref)
+
     def html_repl(m):
         ref = repl(m.group(1))
-        return 'href="#fn-%s"' % ref if ref else m.group(0)
+        if ref:
+            return 'href="#%s"' % ref
+        url = cross(m.group(1))
+        return 'href="%s"' % url if url else m.group(0)
 
     def md_repl(m):
-        ref = repl(m.group(1))
-        return '[^%s]' % ref if ref else m.group(0)
+        text, ref = m.group(1), m.group(2)
+        if repl(ref):
+            return '[^%s]' % ref
+        url = cross(ref)
+        return '[%s](%s)' % (text, url) if url else m.group(0)
 
     md = re.sub(r'href="notes\.html#(note-[A-Za-z0-9_-]+)"', html_repl, md)
-    return re.sub(r'\[[^\]]*\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)', md_repl, md)
+    return re.sub(r'\[([^\]]*)\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)', md_repl, md)
 
 
 def _fix_entry_links(md):
@@ -2201,9 +2216,11 @@ def _fix_local_link_case(md):
     return re.sub(r'\.\./([A-Za-z0-9])/([A-Za-z0-9._-]+\.md)', repl, md)
 
 
-def fix_crossrefs(md):
-    """转换层交叉引用修正（幂等；只改可解析到本地主条目的链接）。"""
-    md = _fix_notes_links(md)
+def fix_crossrefs(md, cross_page=None):
+    """转换层交叉引用修正（幂等；只改可解析到本地主条目的链接）。
+
+    `cross_page` 传主 slug（补充件场景）：本件无脚注定义的 notes 链接转跨页。"""
+    md = _fix_notes_links(md, cross_page)
     md = _fix_entry_links(md)
     md = _fix_related_links(md)
     return _fix_local_link_case(md)
