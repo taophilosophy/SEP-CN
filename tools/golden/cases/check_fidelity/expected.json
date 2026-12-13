@@ -2,11 +2,22 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
+  "schema": "sep-cn-yuanwen-fidelity/1",
   "checked": 2421,
   "deep_checked": 0,
-  "issue_total": 0,
-  "issues": [],
   "math_asymmetric": 0,
-  "schema": "sep-cn-yuanwen-fidelity/1"
+  "issues": [
+   {
+    "slug": "social-procedures",
+    "rule": "no-baseline",
+    "detail": "基线无 yuanwen 转换记录"
+   },
+   {
+    "slug": "understanding",
+    "rule": "no-baseline",
+    "detail": "基线无 yuanwen 转换记录"
+   }
+  ],
+  "issue_total": 2
  }
 }

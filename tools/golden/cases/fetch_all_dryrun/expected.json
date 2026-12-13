@@ -2,10 +2,10 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "config": "B",
   "dry_run": true,
+  "config": "B",
+  "total": 1876,
   "resume_skip": 0,
-  "total": 1875,
-  "would_fetch": 1875
+  "would_fetch": 1876
  }
 }

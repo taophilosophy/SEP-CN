@@ -1,30 +1,34 @@
 {
- "exit_code": 0,
+ "exit_code": 1,
  "stderr_text": "",
  "stdout_json": {
-  "assembly": null,
+  "generated_at": "2026-12-13T16:47:19Z",
+  "upstream": {
+   "items": 1876,
+   "alias_rows": 652,
+   "cluster_mothers": 187
+  },
   "catalog": {
    "added": [],
-   "alias_added": [],
-   "alias_removed": [],
-   "authors_changed": [],
    "removed": [],
-   "renamed": []
+   "renamed": [],
+   "authors_changed": [],
+   "alias_added": [],
+   "alias_removed": []
   },
-  "changed": false,
-  "generated_at": "2026-12-11T07:37:17Z",
   "local": {
-   "mulu_only_upstream": [],
+   "upstream_missing_in_summary": [
+    "pseudo-scotus"
+   ],
    "summary_only_upstream": [],
-   "upstream_missing_in_mulu": [],
-   "upstream_missing_in_summary": []
+   "upstream_missing_in_mulu": [
+    "pseudo-scotus"
+   ],
+   "mulu_only_upstream": []
   },
-  "snapshot": "20261209T030640Z-contents.html",
   "suspended": [],
-  "upstream": {
-   "alias_rows": 652,
-   "cluster_mothers": 187,
-   "items": 1875
-  }
+  "assembly": null,
+  "changed": true,
+  "snapshot": "20261213T160734Z-contents.html"
  }
 }

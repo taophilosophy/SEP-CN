@@ -234,7 +234,8 @@ class RustParityTest(unittest.TestCase):
 
     def test_catalog_drift_parity(self):
         rc, out = _rust(["fetch", "drift", "--latest"])
-        self.assertEqual(rc, 0)
+        # 漂移态 rc=1（有上游变更）；按快照读，不写死 0
+        self.assertEqual(rc, _py_exit("catalog_drift"))
         got = _drop(out["data"], "generated_at")
         self.assertEqual(got, _drop(_py_expected("catalog_drift"), "generated_at"))
 
