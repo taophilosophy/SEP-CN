@@ -562,6 +562,16 @@
 6. **验证**：html-purity 113→0；markdownlint en 2,422 件 0；en_lint 2,424 件 0；`cargo test` 499 passed；clippy／fmt 0；fidelity --gate 0；golden 33/37（4 红既有）；`sep check --all` 26/27（红项同 rev 11）。
 7. **证据**：`results/a2-3c-report.md`、`bin/a2_3c_precheck.py`、`bin/a2_3c_regen.py`。
 
+## 2026-12-13 — A2.3c 全部既有补丁逐条复核（用户指令）
+
+1. **补丁池 4 条**：P-001／P-002／P-003（空隙类）HTML find 各命中 1 = expect、en 替换形态存在且 find 残留 0；P-005（结构错位）HTML find 1、en `#### Spanish` 独立成节——**4/4 通过**。补丁命中门 `check en-integrity --all` 绿（1,875 clean、0 hard）。
+2. **转义规则**：189 处 `\<…\>` 逐条回上游 `&lt;…&gt;`（空白归一，上游实体常跨行）——**189/189 精确命中**。
+3. **notes 规则**：本件 notes 链接 11,470 条转脚注引用、**62 条残留（27 件）**、0 未体现。62 条中 61 条定义存在但件未重生成（en 树混合态既有欠账）；1 条 `levinas.supplements` 引用主件 `note-12`（`has_note` 只查本件），正确形态待跨页脚注口径裁定。
+4. **列表规则**：4 件重生成件无递增编号残留。
+5. **两处方法误报已更正**：`argument` 跨条目链接实为外链完整保留（非缺陷）；notes 归属须按 index／notes→主件、`<base>.html`→补充件映射，绝对 URL 外链不参与本件判定。
+6. **`rules/pipeline.json` 登记同步**：`criteria_carrier.markdownlint.level` `warn`→`hard`（ADR-0121 §121 已定 lint-en 硬门），`advisory_note` 订正两面口径；`check stages` 绿。
+7. **证据**：`results/a2-3c-report.md` §7–§9、`results/a2-3c-patch-audit-esc.tsv`、`results/a2-3c-patch-audit-all.tsv`、`bin/a2_3c_audit_esc.py`、`bin/a2_3c_audit_all.py`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
