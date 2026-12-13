@@ -139433,7 +139433,18 @@
           "kind": "script"
         }
       ],
-      "missing": []
+      "missing": [],
+      "yuanwen": {
+        "md": "en/s/social-procedures.md",
+        "sha256": "2bd4a0f12e6e0cbd19b4ddb25435cf479c432adc011781d8139a2492fe2ef55a",
+        "source_sha256": "bb114b867e095279e302e22c2f3a2297202ed9b86c9ae40a6be1094ee14ab54f",
+        "converted_at": "2026-12-13T20:12:28Z",
+        "cite_markers": 74,
+        "cite_defs": 102,
+        "supplements": [],
+        "images": [],
+        "notes": 4
+      }
     },
     {
       "slug": "socialism",
@@ -150903,7 +150914,20 @@
           "kind": "script"
         }
       ],
-      "missing": []
+      "missing": [],
+      "yuanwen": {
+        "md": "en/u/understanding.md",
+        "sha256": "f6cddeb46325069060f7d00edc53503d4056fc5949211eabdefebb709f22f445",
+        "source_sha256": "17b3b9835cef15c9e9cc96cc4017091c7e73b0464b54a6d998dbe87ff6b82e07",
+        "converted_at": "2026-12-13T20:12:28Z",
+        "cite_markers": 367,
+        "cite_defs": 287,
+        "supplements": [],
+        "images": [
+          "en/assets/understanding/figure1.svg"
+        ],
+        "notes": 0
+      }
     },
     {
       "slug": "universals-medieval",
@@ -155706,5 +155730,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T19:21:29Z"
+  "updated_at": "2026-12-13T20:12:28Z"
 }
