@@ -476,4 +476,20 @@ mod tests {
             vec!["L1", "L3"]
         );
     }
+
+    #[test]
+    fn gap_cases_clean_inline_block_unicode() {
+        assert!(build_items("# 样本\n\n正文没有引文。\n", "demo").is_empty());
+        let items = build_items(
+            "# 样本\n\n他说：“凡不可说的，应当沉默。”\n\n> 这是一段足够长的英文引文，用于引块候选测试。\n",
+            "demo",
+        );
+        assert!(items.iter().any(|i| i.form == "inline"), "{items:?}");
+        assert!(items.iter().any(|i| i.form == "block"), "{items:?}");
+        let items = build_items(
+            "# 样本\n\n“这是一段足够长的中文引文，用于 Unicode 引号测试。”\n",
+            "demo",
+        );
+        assert!(!items.is_empty());
+    }
 }

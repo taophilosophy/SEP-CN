@@ -11,7 +11,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools import axis_lib as ax  # noqa: E402
-from tools import cite_audit, grammar_audit, logic_audit, measure_audit, punct_audit, register_audit, task_ops  # noqa: E402  # noqa: E402
+from tools import cite_audit, grammar_audit, logic_audit, task_ops  # noqa: E402
 from tools.tests.contained_io import write_text  # noqa: E402
 
 
@@ -76,29 +76,11 @@ class TestSixInstruments(unittest.TestCase):
         slug, items = cite_audit.scan(self.path)
         self.assertTrue(any("凡不可说" in it["english"] or it["quote_lang"] == "zh" for it in items))
 
-    def test_measure_flags_missing_space(self):
-        slug, data = measure_audit.scan(self.path)
-        rules = {i["rule"] for i in data["issues"]}
-        self.assertIn("M-2", rules)
-
-    def test_punct_flags_ascii_quote_and_ellipsis(self):
-        slug, data = punct_audit.scan(self.path)
-        rules = {i["rule"] for i in data["issues"]}
-        self.assertIn("P-8", rules)
-        self.assertIn("P-11", rules)
-
     def test_grammar_false_positive_whitelist(self):
         p = os.path.join(self.tmp.name, "fp.md")
         write_text(p, "# 样本\n\n正如他所说的一样，彻底根治并非易事。\n", self.tmp.name, newline="\n")
         slug, issues = grammar_audit.scan(p)
         self.assertFalse(any(i["rule"] == "G-5" for i in issues))
-
-    def test_register_flags_classical_and_you(self):
-        p = os.path.join(self.tmp.name, "reg.md")
-        write_text(p, "# 样本\n\n## 1. 节\n\n您认为此事可行。\n\n古人云，大道之行也。\n", self.tmp.name, newline="\n")
-        slug, data = register_audit.scan(p)
-        rules = {i["rule"] for i in data["issues"]}
-        self.assertIn("R-f", rules)
 
     def test_logic_skeleton_covers_sentences(self):
         p = os.path.join(self.tmp.name, "logic.md")

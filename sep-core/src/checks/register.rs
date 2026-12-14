@@ -350,7 +350,8 @@ mod tests {
     fn absolute_line_numbers() {
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
         let lex = load_lexicon(root);
-        let text = "## 1. Alpha\n\n这是第一段，长度足够进入扫描范围。\n\n## 2. Beta\n\n这里出现“您”这个称谓，句子也足够长。\n";
+        let text =
+            "## 1. Alpha\n\n这是第一段，长度足够进入扫描范围。\n\n## 2. Beta\n\n这里出现“您”这个称谓，句子也足够长。\n";
         let (sections, issues) = scan_text(text, "demo", &lex);
         let hits: Vec<&Value> = issues
             .iter()
@@ -359,5 +360,15 @@ mod tests {
         assert_eq!(hits.len(), 1, "{issues:?}");
         assert_eq!(hits[0].get("line").and_then(|l| l.as_u64()), Some(7), "{:?}", hits[0]);
         assert_eq!(sections.len(), 2, "{sections:?}");
+    }
+
+    #[test]
+    fn address_hit_and_academic_ok() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
+        let lex = load_lexicon(root);
+        let (_s, issues) = scan_text("## 1. 节\n\n您认为此事可行。\n", "demo", &lex);
+        assert!(issues.iter().any(|i| i["rule"] == "R-f"), "{issues:?}");
+        let (_s, issues) = scan_text("## 1. 节\n\n本文认为此说可行。\n", "demo", &lex);
+        assert!(!issues.iter().any(|i| i["rule"] == "R-f"), "{issues:?}");
     }
 }

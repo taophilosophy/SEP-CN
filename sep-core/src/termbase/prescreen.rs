@@ -356,4 +356,47 @@ mod tests {
             bad.join("\n")
         );
     }
+
+    #[test]
+    fn classify_rejects_deterministic_residue() {
+        for (term, typ, want) in [
+            ("mid cdot", "phrase", "残渣:latex"),
+            ("am in pain", "quoted", "泛词:子句片段"),
+            ("Kant argues", "phrase", "泛词:子句片段"),
+            ("suárez- suárez-", "foreign", "残渣:连字符"),
+            ("good", "quoted", "泛词:单字"),
+            ("Thābit b. For", "arabic", "残渣:书目"),
+            ("之乎者也矣焉哉", "cjk", "残渣:cjk虚词"),
+        ] {
+            let got = classify(term, typ).map(|(cat, _)| cat);
+            assert_eq!(got, Some(want), "{term}");
+        }
+    }
+
+    #[test]
+    fn classify_keeps_real_terms() {
+        for (term, typ) in [
+            ("natural kind", "phrase"),
+            ("ontological commitment", "phrase"),
+            ("problem of evil", "topic"),
+            ("identity of indiscernibles", "topic"),
+            ("true belief", "phrase"),
+            ("florbian transfer", "quoted"),
+        ] {
+            assert_eq!(classify(term, typ), None, "{term}");
+        }
+    }
+
+    #[test]
+    fn classify_rejects_foreign_fragment() {
+        assert_eq!(
+            classify("Gödel published", "foreign").map(|(cat, _)| cat),
+            Some("残渣:外语残片")
+        );
+        assert_eq!(
+            classify("Künne chap", "foreign").map(|(cat, _)| cat),
+            Some("残渣:外语残片")
+        );
+        assert_eq!(classify("Wirklichkeit", "foreign"), None);
+    }
 }

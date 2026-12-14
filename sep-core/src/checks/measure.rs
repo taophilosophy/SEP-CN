@@ -481,8 +481,14 @@ mod tests {
 
     fn tables() -> Tables {
         Tables {
-            units: default_units().into_iter().map(|(k, v)| (k.to_string(), v.to_string())).collect(),
-            bad: default_bad().into_iter().map(|(k, v)| (k.to_string(), v.to_string())).collect(),
+            units: default_units()
+                .into_iter()
+                .map(|(k, v)| (k.to_string(), v.to_string()))
+                .collect(),
+            bad: default_bad()
+                .into_iter()
+                .map(|(k, v)| (k.to_string(), v.to_string()))
+                .collect(),
             no_space: ["%", "‰", "°", "′", "″"].iter().map(|x| x.to_string()).collect(),
         }
     }
@@ -515,5 +521,11 @@ mod tests {
     fn non_unit_token_skipped() {
         let m = scan_text("5G 网络与 3D 打印都不是量值。", "demo", &tables());
         assert!(m.items.is_empty(), "{:?}", m.items);
+    }
+
+    #[test]
+    fn space_ok_no_m2() {
+        let m = scan_text("速度达到 5 km。", "demo", &tables());
+        assert!(!m.issues.iter().any(|i| i.rule == "M-2"), "{:?}", m.issues);
     }
 }

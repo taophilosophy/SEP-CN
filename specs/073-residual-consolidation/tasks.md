@@ -212,4 +212,6 @@
 
 > 2026-12-15 rev 18：**A3.1 第 5 批（三审计器）**——`measure_audit`／`punct_audit`／`register_audit` 三件＋三测试删除；Python 单测 4／5／1 例先移植进 Rust（`checks/measure.rs`／`punct.rs`／`register.rs`，10/10 绿），golden 三例保留、`pipeline.json` 承载体 `kind=rust` 登记（level=warn）；死引用重生成 36 条。`tools/*.py` 131→125、tests 60→57、台账已删 66→72。
 
+> 2026-12-15 rev 19：**A3.1 第 6 批＋第 5 批补漏**——① 补漏：`test_axis_gap_cases.py` 仍导入已删三审计器，把 Register／Measure／Punct／Cite gap 用例移植进 Rust（register 地址正反例、measure 空格负例、punct ASCII 引号／省略号、cite gap 3 例），移除 Python 侧 12 例与四模块导入；② `term_prescreen` 删件：当前 Python 重跑 280 例分类夹具 **0 差异**，Rust fixture＋3 例分类单测全绿，`git rm` 两件、`tools.md` 标删。`tools/*.py` 125→123、tests 57→56、台账已删 72→74；导入面重生成 40 模块／40 测试／63 引用。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

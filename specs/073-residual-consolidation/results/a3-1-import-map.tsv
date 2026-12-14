@@ -1,23 +1,13 @@
 module	test_file	kind	names
 axis_lib	test_axis_gap_cases.py	from-tools-import	
-cite_audit	test_axis_gap_cases.py	from-tools-import	
 grammar_audit	test_axis_gap_cases.py	from-tools-import	
 logic_audit	test_axis_gap_cases.py	from-tools-import	
-measure_audit	test_axis_gap_cases.py	from-tools-import	
-punct_audit	test_axis_gap_cases.py	from-tools-import	
-register_audit	test_axis_gap_cases.py	from-tools-import	
 biblio_audit	test_biblio_audit.py	from-import	likely_chinese, probe_text
 catalog_drift	test_catalog_drift.py	from-import	_slugs_from_md, drift_report, render_md  # noqa: E402
 detect_updates	test_catalog_drift.py	from-import	build_queue, filter_window, parse_new_html  # noqa: E402
 check_academic	test_check_academic.py	from-tools-import	
-check_images	test_check_images.py	from-tools-import	
-check_junk	test_check_junk.py	from-import	is_az_gates_log, root_allow, root_hits  # noqa: E402
-check_math	test_check_math.py	from-import	_content_present, classify_formula, raw_formulas
 check_math_zh	test_check_math_zh.py	from-tools-import	
 check_pairs	test_check_pairs_rules.py	from-tools-import	
-check_prose	test_check_prose.py	from-import	check_file  # noqa: E402
-common	test_check_prose.py	from-import	write_text  # noqa: E402
-check_quotes	test_check_quotes.py	from-import	EXCLUDE_PREFIX, scan  # noqa: E402
 naming_lib	test_check_stages.py	from-tools-import	
 check_style	test_check_style.py	from-import	check_file  # noqa: E402
 common	test_check_style.py	from-import	write_text  # noqa: E402
@@ -25,9 +15,7 @@ check_tables_images	test_check_tables_images.py	from-tools-import
 check_taskfile_invariant	test_check_taskfile_invariant.py	from-tools-import	
 check_terms	test_check_terms.py	from-tools-import	
 check_terms	test_check_terms_person_terminal.py	from-tools-import	
-check_v2	test_check_v2.py	from-tools-import	
 cite_audit	test_cite_audit.py	from-tools-import	
-clean	test_clean.py	from-tools-import	
 cnki_query	test_cnki_query.py	from-tools-import	
 common	test_common.py	from-import	sha256_file, write_json_verified, write_text  # noqa: E402
 parser	test_common.py	from-tools-import	
@@ -45,31 +33,21 @@ fetch_all	test_fetch_all.py	from-tools-import
 common	test_fetch_audit.py	from-import	repo_path
 fetch_audit	test_fetch_audit.py	from-tools-import	
 fetch_entry	test_fetch_entry.py	from-import	entry_base, is_soft404
-check_format_closure	test_format_closure.py	from-tools-import	
-gen_en_summary	test_gen_en_summary.py	from-import	build, english_title  # noqa: E402
-check_governance	test_governance.py	from-tools-import	
 check_math_zh	test_greek_style.py	from-import	check_file  # noqa: E402
 check_pairs	test_greek_style.py	from-import	GREEK_LONE_RE, check_counts  # noqa: E402
 logic_audit	test_logic_scope.py	from-tools-import	
 mandatory_backfill	test_mandatory_backfill.py	from-tools-import	
-measure_audit	test_measure_audit.py	from-tools-import	
-mech_audit	test_mech_audit.py	from-tools-import	
-check_model_registry	test_model_registry.py	from-tools-import	
 check_stages	test_naming.py	from-import	check, load_pipeline  # noqa: E402
 naming_lib	test_naming.py	from-tools-import	
 progress	test_progress.py	from-tools-import	
-punct_audit	test_punct_audit.py	from-tools-import	
-qa_sample	test_qa_sample.py	from-tools-import	
 check_qa_scorecard	test_qa_scorecard.py	from-tools-import	
 common	test_rebuild_catalog.py	from-import	repo_path  # noqa: E402
 parser	test_rebuild_catalog.py	from-tools-import	
-register_audit	test_register_audit.py	from-tools-import	
 check_terms	test_register_lib.py	from-tools-import	
 cnki_query	test_register_lib.py	from-tools-import	
 register_lib	test_register_lib.py	from-tools-import	
 registry_azsort	test_register_lib.py	from-tools-import	
 registry_azsort	test_registry_azsort.py	from-tools-import	
-check_risk_matrix	test_risk_matrix.py	from-tools-import	
 cnki_query	test_security_hardening.py	from-import	redact_secrets  # noqa: E402
 common	test_security_hardening.py	from-import	contained_path  # noqa: E402
 fetch	test_security_hardening.py	from-import	FetchError, _validate_url  # noqa: E402
@@ -79,21 +57,8 @@ axis_lib	test_six_axis.py	from-tools-import
 cite_audit	test_six_axis.py	from-tools-import	
 grammar_audit	test_six_axis.py	from-tools-import	
 logic_audit	test_six_axis.py	from-tools-import	
-measure_audit	test_six_axis.py	from-tools-import	
-punct_audit	test_six_axis.py	from-tools-import	
-qchain	test_six_axis.py	from-tools-import	
-register_audit	test_six_axis.py	from-tools-import	
 task_ops	test_six_axis.py	from-tools-import	
-stage_of	test_stage_of.py	from-tools-import	
-check_standard_monitor	test_standard_monitor.py	from-tools-import	
-check_t175	test_t175.py	from-tools-import	
 common	test_task_ops.py	from-import	read_text, write_text  # noqa: E402
-term_audit	test_term_audit.py	from-tools-import	
-check_term_concepts	test_term_concepts.py	from-import	check, rows  # noqa: E402
-term_flow	test_term_flow_quotes.py	from-import	_quote_norm, build_row  # noqa: E402
-term_grade	test_term_grade.py	from-import	grade
 term_harvest	test_term_harvest.py	from-tools-import	
 term_pairing	test_term_pairing.py	from-tools-import	
-check_term_pool	test_term_prescreen.py	from-tools-import	
-term_prescreen	test_term_prescreen.py	from-tools-import	
 check_yuanwen_fidelity	test_yuanwen_fidelity.py	from-tools-import	

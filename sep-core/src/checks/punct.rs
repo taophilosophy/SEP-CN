@@ -507,7 +507,10 @@ mod tests {
     use super::*;
 
     fn rules() -> Rules {
-        Rules { clauses: HashMap::new(), hard: default_hard() }
+        Rules {
+            clauses: HashMap::new(),
+            hard: default_hard(),
+        }
     }
 
     fn has(m: &Manifest, rule: &str) -> bool {
@@ -542,5 +545,13 @@ mod tests {
     fn half_width_after_han() {
         let m = scan_text("第 5 章, 101–105。", "demo", &rules());
         assert!(has(&m, "P-20"), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn ascii_quote_and_ellipsis() {
+        let m = scan_text("他说\"好\"，然后走了...", "demo", &rules());
+        let hit: Vec<&str> = m.issues.iter().map(|i| i.rule).collect();
+        assert!(hit.contains(&"P-8"), "{hit:?}");
+        assert!(hit.contains(&"P-11"), "{hit:?}");
     }
 }
