@@ -511,9 +511,7 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         TermbaseCommand::Prescreen { pool, out, dry_run } => {
             prescreen::run(root, pool.as_deref(), out.as_deref(), dry_run)
         }
-        TermbaseCommand::Grade { pool, out, dry_run } => {
-            grade::run(root, pool.as_deref(), out.as_deref(), dry_run)
-        }
+        TermbaseCommand::Grade { pool, out, dry_run } => grade::run(root, pool.as_deref(), out.as_deref(), dry_run),
         TermbaseCommand::Harvest {
             letter,
             refresh,

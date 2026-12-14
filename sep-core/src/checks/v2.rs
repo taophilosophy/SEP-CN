@@ -843,7 +843,11 @@ mod tests {
 
     #[test]
     fn model_valid_passes() {
-        assert!(check_model(&valid_model()).is_empty(), "{:?}", check_model(&valid_model()));
+        assert!(
+            check_model(&valid_model()).is_empty(),
+            "{:?}",
+            check_model(&valid_model())
+        );
     }
 
     #[test]
@@ -865,7 +869,11 @@ mod tests {
     #[test]
     fn qa_missing_categories_flagged() {
         let errs = check_qa(&json!({}), &json!({}));
-        assert_eq!(errs.iter().filter(|e| e.starts_with("缺类别")).count(), QA_CATEGORIES.len(), "{errs:?}");
+        assert_eq!(
+            errs.iter().filter(|e| e.starts_with("缺类别")).count(),
+            QA_CATEGORIES.len(),
+            "{errs:?}"
+        );
     }
 
     #[test]
@@ -911,7 +919,11 @@ mod tests {
         mutate(&mut ok);
         assert!(check_ai(&ok).is_empty(), "{:?}", check_ai(&ok));
         ok["disclosure"] = json!({"public": true});
-        assert!(check_ai(&ok).iter().any(|e| e.contains("不设公开 AI 披露")), "{:?}", check_ai(&ok));
+        assert!(
+            check_ai(&ok).iter().any(|e| e.contains("不设公开 AI 披露")),
+            "{:?}",
+            check_ai(&ok)
+        );
     }
 
     #[test]
