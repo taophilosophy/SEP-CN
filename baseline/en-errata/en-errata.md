@@ -805,3 +805,14 @@
 | computational-complexity | note-8（`notes.html`；en `c/computational-complexity.md` L754） | `<a href="../recursive-functions/#1.6">Ackermann function</a>` | ③结构错位（锚点目标缺失：`recursive-functions` 全页无 `1.6` 锚点；§1.6 实际 id 为 `ChurThes`（“Church's Thesis”），而链接文字所指 Ackermann 函数在 §1.4 `AckePeteFunc`） | 目标二义：按链接文字应指 §1.4（`AckePeteFunc`），按节号应指 §1.6（`ChurThes`）。**不猜改** | 该译注随 `computational-complexity` 重译时按定夺结果承载（原句为脚注 8 括注） | 上游 `html/computational-complexity/notes.html` 与 `html/recursive-functions/index.html` 逐锚点对照（2026-12-08）；SEP 线上 notes 页 href 同为 `#1.6` |
 
 **处置**：`html/` 冻结（ADR-0062）、`en/` 忠实照录，故该锚点不改；站点层在壳仓 `tools/linkcheck-ignore.txt` 显式豁免并留证（一条一因）。另 16 处同类断锚已修，修法与验证见 `specs/073-residual-consolidation/results/shell-ci-anchor-fix.md`。
+
+## 二十六、2026-12-13 壳站 CI 链接检查新发现（上游死锚二例）
+
+> 来源：壳仓 `站点部署` 自 2026-12-12 22:02（UTC）起连续红灯，`tools/linkcheck.py` 报 2 处“锚点不存在”（`public/en/*`）。逐条回源并核对现网：两处均为**上游自身死锚**——上游 href 与现网逐字一致，目标页在冻结快照与现网均无该 id。A2.3b（`80fcf762c`）按 ADR-0122 把 SEP 链接本地化后，原本按外链跳过的死锚变为站内链，遂被站内检查捕获。
+
+| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| phil-multimodallogic | appendix 补充材料（`appendix.html`；en `p/phil-multimodallogic.appendix.md` L21） | `<a href="../logic-classical/#2">first-order predicate language</a>` | ③结构错位（锚点目标缺失：`logic-classical` 全页无 `2` 锚点；§2 “Language” 实际 id 为 `Lan`） | 按节号与链接文字均指 §2 `Lan`；上游死链，**不猜改 en** | 待该件重译时按 §2（`Lan`）呈现；属链接形态，无需译注 | 上游 `html/phil-multimodallogic/appendix.html` L187；`html/logic-classical/index.html` 全页锚点对照（`Lan`／`Sem` 实存、无 `2`）；2026-12-13 现网 appendix 仍作 `#2`、logic-classical 仍无 `2` 锚点 |
+| possibilism-actualism | note-30（`notes.html`；en `p/possibilism-actualism.md` L1147） | `<a href="https://plato.stanford.edu/entries/logic-classical/#Sema">§4 of the entry on classical logic</a>` | ③结构错位（`Sema` 锚点缺失：§4 “Semantics” 实际 id 为 `Sem`） | 按节号指 §4 `Sem`；上游死链，**不猜改 en** | 待重译时按 §4（`Sem`）呈现；属链接形态，无需译注 | 上游 `html/possibilism-actualism/notes.html` L355；`html/logic-classical/index.html` 锚点对照；2026-12-13 现网 notes 仍作 `#Sema`、目标页无 `Sema` |
+
+**处置**：`html/` 冻结（ADR-0062）、`en/` 忠实照录，故两处锚点均不改；壳仓 `tools/linkcheck-ignore.txt` 显式豁免并逐条留证（一条一因）。两处目标按节号均可唯一判定（§2 `Lan`／§4 `Sem`），但按“不猜改”口径仍不在 `en/` 改链；如后续用户裁定允许修锚，可按参考读法落 patch。修法与验证见 `specs/073-residual-consolidation/results/shell-ci-anchor-fix.md` §6。

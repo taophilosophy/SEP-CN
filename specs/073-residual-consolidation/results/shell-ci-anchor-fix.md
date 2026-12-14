@@ -47,3 +47,14 @@
 1. **en 侧跨页标题锚点共 13 处，全部依赖上游短 id**（`#KolmCompRand`、`#2` 一类，与按标题文字生成的 slug 无一相同）。lint 门若只按标题文字校验锚点会全数误报——判据须与 builder 同口径（`anchor_key`：剥标签/实体、只留 ASCII 字母数字、小写，顺序游标匹配）。
 2. **另有 60 处 `notes.html#note-N`**（34 件）指向另一文件，属注释页锚点，不在本轮断链面内，但同样是“锚点目标须存在”的检查对象。
 3. **来源分布**（17 处）：12 处在 `en/c/computational-complexity.md` 正文跨页 `[…](../x/y.md#Anchor)` 链接，1 处在该件脚注 8（`recursive-functions#1.6`），4 处在 `en/p/pm-notation.md` 正文表格里的原生 HTML `<a href="#VariCons">` 一类。`Related Entries` 行本身在 en 侧全部无锚点。
+
+## 6 补记（2026-12-13）：A2.3b 本地化后新暴露的两处上游死锚
+
+> 壳仓 `站点部署` 自 2026-12-12 22:02（UTC）起连续红灯，`linkcheck` 报 2 处“锚点不存在”（`broken=2`）。回源与现网复核均为上游自身死锚，处置同 §4：`html/`／`en/` 零改动，站点层豁免。
+
+| 链接页 | 目标 | 上游原文 | 目标页实际锚点 |
+| ---- | ---- | ---- | ---- |
+| `en/p/phil-multimodallogic.appendix.md` L21 | `../l/logic-classical.md#2` | `html/phil-multimodallogic/appendix.html` L187 `href="../logic-classical/#2"` | §2 “Language” 为 `Lan`，全页无 `2` |
+| `en/p/possibilism-actualism.md` L1147（note-30） | `../l/logic-classical.md#Sema` | `html/possibilism-actualism/notes.html` L355 `href="…/logic-classical/#Sema"` | §4 “Semantics” 为 `Sem`，全页无 `Sema` |
+
+诱因：A2.3b（`80fcf762c`）按 ADR-0122 本地化 SEP 链接，死锚由“外链跳过”变为“站内校验”。处置：壳仓 `tools/linkcheck-ignore.txt` 增两条显式豁免（逐条留证）；勘误登记见 `baseline/en-errata/en-errata.md` §二十六。本地重建复现 `broken=2`，加豁免后 `broken=0 ignored=3`。
