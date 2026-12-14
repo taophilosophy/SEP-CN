@@ -9,7 +9,7 @@
 > 2026-12-10 rev 6（主代理独立复核后修正，经用户批准 P0）：① A2.2b／A2.3b／A2.5b 三个 1.x lint 门（ADR-0121／0122）入册，A 组 36→39，合计 110→113；② B1–B4 已勾而表未更新，B 组 0→4 完成；③ B5 关闭（`check_stages` 原红已消，红项 0；证据 `results/b5-close-2026-12-10.md`）；④ A4.3 由“部分”改判“待执行（等日历）”——results 无 netbuild 记录，0/4 不成立“部分”；⑤ 计数由表载 110／48／62 改为实测 113／53／60；⑥ 用户授权本会话滚动多个子代理，范围限 073（ADR-0034 的当轮显式批准例外），登记见 `execution-log.md`。任务书 §11 的 108 口径未含 A0b／A0c／三 lint 门，待任务书 rev 3 一并更新（需用户批准），本文件以实测为准。
 > 2026-12-10 rev 7（用户裁定，任务书 rev 3 同步）：Python 删除改为 **A0.0 复核＋替换确认即删**——对件 Rust 替换先经 A0.0 以**当前** Python 重跑差异复核（禁引用移植时旧 parity），再通过本件验收（parity 全等／测试等价／CI 同面实跑绿）后当场 `git rm`，不再归 A3.2；A3.2 收窄为 13 retire＋6 Tier C＋uv 链路与终验。A2.2／A2.3／A2.4 原“删 Python 归 A3.2”注记与 A3.1 旧迁移口径作废，改为 A0.0 复核＋验收全等即删（rev 7）；新增 A0.0 单列计数，合计 114／50／64（A2.2／A2.3／A2.4 因删除未执行重开）。
 > 2026-12-11 rev 8：A0.0 首轮完成，计数 114／51／63（A 组 25／39）；删除 20 件、缓删 1 件、修 Rust 3 组老化、登记 4 件真实缺口。证据 `results/a0-0-report.md`。
-> 2026-12-15 rev 16（草案，待用户签认）：用户裁定**目标面＝仓内可执行面清零**（tools＋tests＋golden＋活跃 specs 脚本＋CI＋文档命令；约 446 件历史 specs 脚本冻结登记、不迁 Rust）。补遗新增 A0.0b（单列）与 A3.5／A3.6／A3.7／A3.8（A 组 39→43）；**计数口径修正**：A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数；A2.8 留项、A3.0 伞任务计入剩余。实测 A 组 27 完成／16 剩余；合计 119／54／65（草案）。本 rev 只改卡，未执行。
+> 2026-12-15 rev 16（用户签认 2026-12-15）：用户裁定**目标面＝仓内可执行面清零**（tools＋tests＋golden＋活跃 specs 脚本＋CI＋文档命令；约 446 件历史 specs 脚本冻结登记、不迁 Rust）。补遗新增 A0.0b（单列）与 A3.5／A3.6／A3.7／A3.8（A 组 39→43）；**计数口径修正**：A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数；A2.8 留项、A3.0 伞任务计入剩余。实测 A 组 27 完成／16 剩余；合计 119／54／65（入册时）。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
@@ -19,7 +19,7 @@
 ## A 必要前提与 I 组交付门（43；A0.0／A0.0b 单列）
 
 - [x] A0.0 存量 Python 替换差异复核（**完成首轮**：`tools/*.py` 195→175，20 件 `git rm`；缓删 `check_summary.py`（Rust 缺 `--sync-headers`）；Rust 跟随修正转换器 12-10/12-11 三项＋format-closure 12-11＋catalog-network G2；发现 4 件真实缺口 `logic/punct/register audit`＋`check_terms`；全库 format-closure 2,424 件 0/0、catalog-network G1–G5 全绿、pair-index 四部深等、term_relations 逐字节相等；golden 6 例重录；证据 `results/a0-0-report.md`、`a0-0-python-rust-diff.tsv`）
-- [ ] A0.0b 台账与死引用刷新（**草案待签**：tool-inventory 195→131 逐件对账（66 条已删、2 条台账外入账）、a0-0-report 标“历史快照”或回写、活跃文档死引用入 `results/a0-0b-deadrefs.tsv` 并给去向；验收 `git ls-files 'tools/*.py'` 与台账 0 差异、死引用 0 未登记）
+- [x] A0.0b 台账与死引用刷新（**完成（2026-12-15）**：tool-inventory 195→131 逐件对账（66 条已删标日期／提交、2 条台账外入账，盘上＝ported 48／partial 4／missing 4／retire 13＋golden 2＋tests 60）；a0-0-report 标历史快照；死引用 35 条／18 文件入 `results/a0-0b-deadrefs.tsv`（34 待 A3.5、1 历史注记）；`rules/05/tools.md` 计数同步）
 - [x] A0 I 组开工门（7 条全绿＋用户签“可开工”并批准写库；证据 `results/handoff-gate-074.md`）
 - [x] A1.1 T001 路径与表头修复（Rust 主＋Python oracle；3 回归；证据 `results/a1-1-1-2-report.md`）
 - [x] A1.2 T002 `--all` 模式（1,889 件；分节 TSV；`results/a1-relations-all.tsv`）
@@ -52,10 +52,10 @@
 - [ ] A3.2 T041 残项收口与终验：13 retire（含 `tools/__init__.py`）＋6 Tier C＋uv 链路；85 ported／9 partial／81 测试已随对件删除，不重复；终验 `git ls-files 'tools/*.py'` 为空
 - [ ] A3.3 T042 `git ls-files 'tools/*.py'` 为空＋CI 绿
 - [ ] A3.4 T055／T069 unittest 门移除＋CI 去 Python＋红项演练（**补遗验收**：CodeQL 去 `python` 语言、`sonar.yml` 去 3 个 python 规则键、`checks.yml` 去 setup-python；`create-pdf.yml` 豁免单独登记）
-- [ ] A3.5 文档与契约命令清零（**草案待签**：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts 等 `python tools/…` 换 `sep` 等价；ADR 与历史 results 豁免；验收白名单外 `rg 'python tools/'` 0）
-- [ ] A3.6 specs 活跃证据脚本退役（**草案待签**：14 件逐件迁 `sep` 子命令／Rust 测试／结果快照；035 `entry_pdf` 随 PDF 豁免；验收活跃引用 0 或逐条豁免）
-- [ ] A3.7 历史 specs .py 冻结登记（**草案待签**：约 446 件一次性脚本建 `results/py-history-manifest.tsv`，不迁 Rust、不进删除面；与 `git ls-files` 对账 0 漏登）
-- [ ] A3.8 零 Python 防复发门（**草案待签**：`sep check python-zero`；`tools/*.py`=0、`specs/**/*.py` ⊆ 冻结清单、活跃文档引用 0；新增即红）
+- [ ] A3.5 文档与契约命令清零（**补遗**：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts 等 `python tools/…` 换 `sep` 等价；ADR 与历史 results 豁免；验收白名单外 `rg 'python tools/'` 0）
+- [ ] A3.6 specs 活跃证据脚本退役（**补遗**：14 件逐件迁 `sep` 子命令／Rust 测试／结果快照；035 `entry_pdf` 随 PDF 豁免；验收活跃引用 0 或逐条豁免）
+- [ ] A3.7 历史 specs .py 冻结登记（**补遗**：约 446 件一次性脚本建 `results/py-history-manifest.tsv`，不迁 Rust、不进删除面；与 `git ls-files` 对账 0 漏登）
+- [ ] A3.8 零 Python 防复发门（**补遗**：`sep check python-zero`；`tools/*.py`=0、`specs/**/*.py` ⊆ 冻结清单、活跃文档引用 0；新增即红）
 - [ ] A4.1 T064 `cli/*` 域拆分（lib.rs 减负；语义不变）
 - [ ] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）——**待执行（等日历）**：2026-12-10 复核 `results/` 无任何 `netbuild-*.md`，0/4，原“部分完成”不成立
@@ -177,7 +177,7 @@
 | 组 | 单元 | 已完成 | 剩余 |
 | ---- | ----: | ----: | ----: |
 | A0.0 存量 Python 复核 | 1 | 1 | 0 |
-| A0.0b 台账与死引用刷新（补遗草案） | 1 | 0 | 1 |
+| A0.0b 台账与死引用刷新 | 1 | 1 | 0 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
 | A | 43 | 27 | 16 |
@@ -190,7 +190,7 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 54 | 65 |
+| 合计 | 119 | 55 | 64 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
@@ -206,6 +206,8 @@
 
 > 2026-12-14 rev 15：**A3.1 测试脱钩启动＋试点**——① 清点：`tools/tests` 对 67 个 `tools/*.py` 有 98 条引用（65 测试文件），清单落 `results/a3-1-import-map.tsv`（`bin/a3_1_import_map.py` 生成）；② 新增承载体 kind `rust`（`stages.rs::carrier_ok`＋`check_stages.py` 两处同口径、越界防护），使 Python 对件删除后判据由 `sep-core` 源码承接，不再依赖 `tools/<name>.py` 默认解析；③ 试点删除 `check_quotes.py`／`check_junk.py`＋两测试文件（Rust 8＋9 例单测与 golden 覆盖），`pipeline.json` 两条登记、`tools.md` 同步；**单测 973 OK（2 skipped 既有）、门禁 27/27、parity 32/32**。余 65 模块按“单引用件→共享库（common／axis_lib 等）”分批。证据 `results/a3-1-import-map.tsv`、`execution-log.md` 同日条。
 
-> 2026-12-15 rev 16（草案，待签）：补遗 A0.0b＋A3.5–A3.8 入册；A3.1 口径改为实测 60 件（58 `test_*`＋2 辅助）并拆 A3.1b／A3.1c；A3.4 增补 CI Python 面验收。复核实测（本轮）：`sep check --all` 27/27（193s，unittest 门 164s 占 85%）、`cargo test --locked` 525 passed、`golden --all` 53/53、`tools/*.py` 131（69＋2 golden＋60 tests）、`*.py` 591（specs 460）。证据见本轮复核记录（`execution-log.md` 待补）。
+> 2026-12-15 rev 16（用户签认）：补遗 A0.0b＋A3.5–A3.8 入册；A3.1 口径改为实测 60 件（58 `test_*`＋2 辅助）并拆 A3.1b／A3.1c；A3.4 增补 CI Python 面验收。复核实测（本轮）：`sep check --all` 27/27（193s，unittest 门 164s 占 85%）、`cargo test --locked` 525 passed、`golden --all` 53/53、`tools/*.py` 131（69＋2 golden＋60 tests）、`*.py` 591（specs 460）。
+
+> 2026-12-15 rev 17：**A0.0b 完成**——台账 197 条（131 tracked＋66 deleted，0 路径差）、2 条台账外入账；a0-0-report 标历史快照；死引用 35 条／18 文件入 `results/a0-0b-deadrefs.tsv`（34 待 A3.5、1 历史注记）；`rules/05/tools.md` 计数改为 131（69／2／60）。计数 119／55／64。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

@@ -1,29 +1,31 @@
 {
  "schema": "sep-cn-tool-inventory/1",
- "generated": "2026-12-05",
+ "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 195,
-  "nontest": 112,
+  "total": 131,
+  "nontest": 69,
   "golden": 2,
-  "tests": 81,
+  "tests": 60,
+  "deleted": 66,
   "rust": {
-   "retire": 13,
-   "partial": 5,
+   "ported": 48,
+   "partial": 4,
    "missing": 4,
-   "ported": 90
+   "retire": 13
   },
   "batch": {
-   "T041": 1,
-   "T039": 5,
-   "T035": 37,
-   "T038": 7,
-   "T036": 15,
-   "T031": 11,
-   "T033": 11,
-   "T034": 16,
+   "T031": 6,
    "T032": 4,
-   "T037": 5
+   "T033": 7,
+   "T034": 12,
+   "T035": 21,
+   "T036": 5,
+   "T037": 5,
+   "T038": 3,
+   "T039": 5,
+   "T040": 62,
+   "T041": 1
   }
  },
  "entries": [
@@ -34,7 +36,8 @@
    "batch": "T041",
    "rust": "retire",
    "deps": [],
-   "notes": "Python 包标记，随 Python 退役删除"
+   "notes": "Python 包标记，随 Python 退役删除",
+   "state": "tracked"
   },
   {
    "path": "tools/axis_lib.py",
@@ -43,7 +46,8 @@
    "batch": "T039",
    "rust": "ported",
    "deps": [],
-   "notes": "六轴共享库；axis.rs 已覆盖保护/分句/引号等；2026-12-05 A2.1 收口：仅测试 API（blank_from）待删（A3.1／A3.2）"
+   "notes": "六轴共享库；axis.rs 已覆盖保护/分句/引号等；2026-12-05 A2.1 收口：仅测试 API（blank_from）待删（A3.1／A3.2）",
+   "state": "tracked"
   },
   {
    "path": "tools/baseline_audit.py",
@@ -52,7 +56,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "基线完整性审计；已迁 sep audit baseline（T068）"
+   "notes": "基线完整性审计；已迁 sep audit baseline（T068）",
+   "state": "tracked"
   },
   {
    "path": "tools/bench_check_all.py",
@@ -61,7 +66,8 @@
    "batch": "T038",
    "rust": "retire",
    "deps": [],
-   "notes": "性能基准；retire（2026-12-04）：一次性 T065 基准已产 `results/t065-bench.json`，对照半 PY_GATES 随 T041 删除后失对象；Windows ctypes 绑定；后续用 CI 时长与体积报告（见 `results/t068-retire-oneoff.md`）"
+   "notes": "性能基准；retire（2026-12-04）：一次性 T065 基准已产 `results/t065-bench.json`，对照半 PY_GATES 随 T041 删除后失对象；Windows ctypes 绑定；后续用 CI 时长与体积报告（见 `results/t068-retire-oneoff.md`）",
+   "state": "tracked"
   },
   {
    "path": "tools/biblio_audit.py",
@@ -70,7 +76,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "参考文献盘点；2026-12-04：`sep audit biblio` 已迁；全库 1873 件 JSON 逐字段全等（除 ran_at）"
+   "notes": "参考文献盘点；2026-12-04：`sep audit biblio` 已迁；全库 1873 件 JSON 逐字段全等（除 ran_at）",
+   "state": "tracked"
   },
   {
    "path": "tools/build_term_pair_index.py",
@@ -79,7 +86,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "审定配对索引；2026-12-04：`sep registry pair-index` 已迁；主库 24104 缓存→167947 条、标准库 1198→3911 条，records／by_key／en／cn 四部与 Python 全等"
+   "notes": "审定配对索引；2026-12-04：`sep registry pair-index` 已迁；主库 24104 缓存→167947 条、标准库 1198→3911 条，records／by_key／en／cn 四部与 Python 全等",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/campaign.py",
@@ -88,7 +98,10 @@
    "batch": "T038",
    "rust": "ported",
    "deps": [],
-   "notes": "批次调度统计；2026-12-04：`sep campaign init|status|claim|release|advance|next|slugs` 已迁；迁移中发现并修正 Python 根级 SUMMARY.md 路径失效（ADR-0009 后应读 zh/SUMMARY.md，原 status 直接崩溃）；临时树 19 步对拍计数／退出码全等，账本时间戳归一后逐字节相等"
+   "notes": "批次调度统计；2026-12-04：`sep campaign init|status|claim|release|advance|next|slugs` 已迁；迁移中发现并修正 Python 根级 SUMMARY.md 路径失效（ADR-0009 后应读 zh/SUMMARY.md，原 status 直接崩溃）；临时树 19 步对拍计数／退出码全等，账本时间戳归一后逐字节相等",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/catalog_drift.py",
@@ -97,7 +110,8 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "sep fetch drift"
+   "notes": "sep fetch drift",
+   "state": "tracked"
   },
   {
    "path": "tools/check_academic.py",
@@ -106,7 +120,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check academic"
+   "notes": "sep check academic",
+   "state": "tracked"
   },
   {
    "path": "tools/check_all.py",
@@ -115,7 +130,10 @@
    "batch": "T035",
    "rust": "partial",
    "deps": [],
-   "notes": "sep check --all 仅覆盖 8 门，未覆盖 24 门编排"
+   "notes": "sep check --all 仅覆盖 8 门，未覆盖 24 门编排",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/check_catalog_network.py",
@@ -124,7 +142,10 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check catalog"
+   "notes": "sep check catalog",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/check_doc_shape.py",
@@ -133,7 +154,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "ADR-0092 形态门"
+   "notes": "ADR-0092 形态门",
+   "state": "tracked"
   },
   {
    "path": "tools/check_doc_size.py",
@@ -142,7 +164,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check doc-size"
+   "notes": "sep check doc-size",
+   "state": "tracked"
   },
   {
    "path": "tools/check_en_patches.py",
@@ -151,7 +174,8 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "补丁池离线校验"
+   "notes": "补丁池离线校验",
+   "state": "tracked"
   },
   {
    "path": "tools/check_format_closure.py",
@@ -160,7 +184,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "ex-05 八项；已迁 sep check format-closure（T068）"
+   "notes": "ex-05 八项；已迁 sep check format-closure（T068）",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_governance.py",
@@ -169,7 +196,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "记录/度量治理；`sep check v2` 的 governance 子项已覆盖（T035：逐项与 Python 一致）"
+   "notes": "记录/度量治理；`sep check v2` 的 governance 子项已覆盖（T035：逐项与 Python 一致）",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_images.py",
@@ -178,7 +208,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "图片引用"
+   "notes": "图片引用",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_junk.py",
@@ -187,7 +220,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check junk"
+   "notes": "sep check junk",
+   "state": "deleted",
+   "deleted_commit": "f5f5f9e4c",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_layout.py",
@@ -196,7 +232,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "rules/layout.json 四面"
+   "notes": "rules/layout.json 四面",
+   "state": "tracked"
   },
   {
    "path": "tools/check_math.py",
@@ -205,7 +242,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "数学保真；已迁 sep check math（T068）"
+   "notes": "数学保真；已迁 sep check math（T068）",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_math_zh.py",
@@ -214,7 +254,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check math-zh"
+   "notes": "sep check math-zh",
+   "state": "tracked"
   },
   {
    "path": "tools/check_model_registry.py",
@@ -223,7 +264,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "模型/提示登记；`sep check v2` 的 model_registry 子项已覆盖（T035）"
+   "notes": "模型/提示登记；`sep check v2` 的 model_registry 子项已覆盖（T035）",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_mulu_s.py",
@@ -232,7 +276,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "分类目录 mu-lu-s"
+   "notes": "分类目录 mu-lu-s",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/check_pairs.py",
@@ -243,7 +290,8 @@
    "deps": [
     "naming_lib"
    ],
-   "notes": "sep check pairs"
+   "notes": "sep check pairs",
+   "state": "tracked"
   },
   {
    "path": "tools/check_prose.py",
@@ -252,7 +300,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "prose.rs 模块存在，CLI 未接；2026-12-04：`sep check prose` CLI 已迁；全库 1917 件与 Python 逐字段全等（0 差异）"
+   "notes": "prose.rs 模块存在，CLI 未接；2026-12-04：`sep check prose` CLI 已迁；全库 1917 件与 Python 逐字段全等（0 差异）",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_qa_scorecard.py",
@@ -261,7 +312,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "ISO 5060 评分卡；`sep check v2` 的 qa_scorecard 子项已覆盖（T035）"
+   "notes": "ISO 5060 评分卡；`sep check v2` 的 qa_scorecard 子项已覆盖（T035）",
+   "state": "tracked"
   },
   {
    "path": "tools/check_quotes.py",
@@ -270,7 +322,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check quotes"
+   "notes": "sep check quotes",
+   "state": "deleted",
+   "deleted_commit": "f5f5f9e4c",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_render_artifacts.py",
@@ -279,7 +334,10 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "渲染残留"
+   "notes": "渲染残留",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/check_risk_matrix.py",
@@ -288,7 +346,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "风险矩阵；`sep check v2` 的 risk_matrix 子项已覆盖（T035）"
+   "notes": "风险矩阵；`sep check v2` 的 risk_matrix 子项已覆盖（T035）",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_stages.py",
@@ -297,7 +358,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check stages"
+   "notes": "sep check stages",
+   "state": "tracked"
   },
   {
    "path": "tools/check_standard_monitor.py",
@@ -306,7 +368,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "标准状态监测；已迁 sep check standard-monitor（T068）"
+   "notes": "标准状态监测；已迁 sep check standard-monitor（T068）",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_style.py",
@@ -315,7 +380,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check style"
+   "notes": "sep check style",
+   "state": "tracked"
   },
   {
    "path": "tools/check_summary.py",
@@ -324,7 +390,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check summary"
+   "notes": "sep check summary",
+   "state": "tracked"
   },
   {
    "path": "tools/check_t175.py",
@@ -333,7 +400,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "T175 清单；`sep check v2` 的 t175 子项已覆盖（T035）"
+   "notes": "T175 清单；`sep check v2` 的 t175 子项已覆盖（T035）",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_tables_images.py",
@@ -342,7 +412,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "表格图片预检；2026-12-04：`sep check tables-images` 已迁；zh／yuanwen／corpus 三模式与 Python 全等（zh 1890 件、corpus 599 条）"
+   "notes": "表格图片预检；2026-12-04：`sep check tables-images` 已迁；zh／yuanwen／corpus 三模式与 Python 全等（zh 1890 件、corpus 599 条）",
+   "state": "tracked"
   },
   {
    "path": "tools/check_taskfile_invariant.py",
@@ -351,7 +422,8 @@
    "batch": "T034",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check taskfile"
+   "notes": "sep check taskfile",
+   "state": "tracked"
   },
   {
    "path": "tools/check_tbx_quality.py",
@@ -360,7 +432,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "TBX 样本质量；`sep check v2` 的 tbx 子项已覆盖（T035）"
+   "notes": "TBX 样本质量；`sep check v2` 的 tbx 子项已覆盖（T035）",
+   "state": "deleted",
+   "deleted_commit": "4a51732e7",
+   "deleted_date": "2026-12-05"
   },
   {
    "path": "tools/check_term_concepts.py",
@@ -369,7 +444,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "术语概念层"
+   "notes": "术语概念层",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_term_pool.py",
@@ -378,7 +456,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "候选池术语性；2026-12-04：`sep check term-pool` 已迁；71936 候选（new 非人名 48774）I1/I2 与 Python 同为 0 违例，manifest 同名"
+   "notes": "候选池术语性；2026-12-04：`sep check term-pool` 已迁；71936 候选（new 非人名 48774）I1/I2 与 Python 同为 0 违例，manifest 同名",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_terms.py",
@@ -387,7 +468,8 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check terms"
+   "notes": "sep check terms",
+   "state": "tracked"
   },
   {
    "path": "tools/check_v2.py",
@@ -396,7 +478,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "流程 v2 聚合门"
+   "notes": "流程 v2 聚合门",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/check_yuanwen_fidelity.py",
@@ -405,7 +490,8 @@
    "batch": "T032",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check fidelity（I2/I3）"
+   "notes": "sep check fidelity（I2/I3）",
+   "state": "tracked"
   },
   {
    "path": "tools/cite_audit.py",
@@ -414,7 +500,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep audit cite"
+   "notes": "sep audit cite",
+   "state": "tracked"
   },
   {
    "path": "tools/clean.py",
@@ -423,7 +510,10 @@
    "batch": "T038",
    "rust": "ported",
    "deps": [],
-   "notes": "sep clean 与 clean --cache"
+   "notes": "sep clean 与 clean --cache",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/cnki_query.py",
@@ -432,7 +522,8 @@
    "batch": "T037",
    "rust": "retire",
    "deps": [],
-   "notes": "CNKI 通道已禁用，不迁"
+   "notes": "CNKI 通道已禁用，不迁",
+   "state": "tracked"
   },
   {
    "path": "tools/common.py",
@@ -441,7 +532,8 @@
    "batch": "T039",
    "rust": "ported",
    "deps": [],
-   "notes": "Rust std/sha2/serde 已替代主要能力；2026-12-05 A2.1 收口：find_zh_doc／zh_doc_from_lines 挂 A2.5，其余能力覆盖无同名 API"
+   "notes": "Rust std/sha2/serde 已替代主要能力；2026-12-05 A2.1 收口：find_zh_doc／zh_doc_from_lines 挂 A2.5，其余能力覆盖无同名 API",
+   "state": "tracked"
   },
   {
    "path": "tools/compare.py",
@@ -450,7 +542,8 @@
    "batch": "T034",
    "rust": "ported",
    "deps": [],
-   "notes": "段落级变更比较；已迁 sep compare（2026-12-03 清单修正，原漏记）"
+   "notes": "段落级变更比较；已迁 sep compare（2026-12-03 清单修正，原漏记）",
+   "state": "tracked"
   },
   {
    "path": "tools/compose_from_ledger.py",
@@ -459,7 +552,8 @@
    "batch": "T034",
    "rust": "retire",
    "deps": [],
-   "notes": "specs/040 F-25 已废弃"
+   "notes": "specs/040 F-25 已废弃",
+   "state": "tracked"
   },
   {
    "path": "tools/detect_updates.py",
@@ -468,7 +562,8 @@
    "batch": "T034",
    "rust": "ported",
    "deps": [],
-   "notes": "上游变更检测"
+   "notes": "上游变更检测",
+   "state": "tracked"
   },
   {
    "path": "tools/divergence.py",
@@ -477,7 +572,8 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "分歧账合并核验"
+   "notes": "分歧账合并核验",
+   "state": "tracked"
   },
   {
    "path": "tools/drift_scan.py",
@@ -486,7 +582,10 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "回源 sha 核对"
+   "notes": "回源 sha 核对",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/en_integrity.py",
@@ -495,7 +594,8 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check en-integrity"
+   "notes": "sep check en-integrity",
+   "state": "tracked"
   },
   {
    "path": "tools/en_patch_lib.py",
@@ -504,7 +604,8 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "补丁池解析/准入"
+   "notes": "补丁池解析/准入",
+   "state": "tracked"
   },
   {
    "path": "tools/en_source_audit.py",
@@ -513,7 +614,8 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "sep check en-source"
+   "notes": "sep check en-source",
+   "state": "tracked"
   },
   {
    "path": "tools/extract_text.py",
@@ -522,7 +624,8 @@
    "batch": "T032",
    "rust": "ported",
    "deps": [],
-   "notes": "sep convert extract"
+   "notes": "sep convert extract",
+   "state": "tracked"
   },
   {
    "path": "tools/fetch.py",
@@ -531,7 +634,8 @@
    "batch": "T031",
    "rust": "partial",
    "deps": [],
-   "notes": "http.rs/fetch.rs 已覆盖重试与逐跳"
+   "notes": "http.rs/fetch.rs 已覆盖重试与逐跳",
+   "state": "tracked"
   },
   {
    "path": "tools/fetch_all.py",
@@ -540,7 +644,8 @@
    "batch": "T031",
    "rust": "partial",
    "deps": [],
-   "notes": "sep fetch --all"
+   "notes": "sep fetch --all",
+   "state": "tracked"
   },
   {
    "path": "tools/fetch_audit.py",
@@ -549,7 +654,8 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "sep fetch audit"
+   "notes": "sep fetch audit",
+   "state": "tracked"
   },
   {
    "path": "tools/fetch_catalog.py",
@@ -558,7 +664,10 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "sep fetch catalog"
+   "notes": "sep fetch catalog",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/fetch_entry.py",
@@ -567,7 +676,8 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "sep fetch entry"
+   "notes": "sep fetch entry",
+   "state": "tracked"
   },
   {
    "path": "tools/gen_en_summary.py",
@@ -576,7 +686,10 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "en/SUMMARY-en.md"
+   "notes": "en/SUMMARY-en.md",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/golden/fixtures/fake_tool.py",
@@ -585,7 +698,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "黄金 runner 迁 Rust"
+   "notes": "黄金 runner 迁 Rust",
+   "state": "tracked"
   },
   {
    "path": "tools/golden/run_golden.py",
@@ -594,7 +708,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "黄金 runner 迁 Rust"
+   "notes": "黄金 runner 迁 Rust",
+   "state": "tracked"
   },
   {
    "path": "tools/grammar_audit.py",
@@ -603,7 +718,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep audit grammar"
+   "notes": "sep audit grammar",
+   "state": "tracked"
   },
   {
    "path": "tools/indep_review.py",
@@ -614,7 +730,8 @@
    "deps": [
     "naming_lib"
    ],
-   "notes": "ADR-0103 双审豁免后独立形态审校不再设门"
+   "notes": "ADR-0103 双审豁免后独立形态审校不再设门",
+   "state": "tracked"
   },
   {
    "path": "tools/journal_lib.py",
@@ -623,7 +740,8 @@
    "batch": "T034",
    "rust": "ported",
    "deps": [],
-   "notes": "journal 写入原语"
+   "notes": "journal 写入原语",
+   "state": "tracked"
   },
   {
    "path": "tools/journal_migrate.py",
@@ -632,7 +750,10 @@
    "batch": "T034",
    "rust": "ported",
    "deps": [],
-   "notes": "steps → ndjson 迁移"
+   "notes": "steps → ndjson 迁移",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/journal_view.py",
@@ -643,7 +764,10 @@
    "deps": [
     "naming_lib"
    ],
-   "notes": "journal 派生视图"
+   "notes": "journal 派生视图",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/logic_audit.py",
@@ -652,7 +776,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep audit logic"
+   "notes": "sep audit logic",
+   "state": "tracked"
   },
   {
    "path": "tools/mandatory_backfill.py",
@@ -663,7 +788,8 @@
    "deps": [
     "naming_lib"
    ],
-   "notes": "强制集回补；2026-12-06 迁 `sep task backfill`（073-A2.9）：`check terms --docs` 定点已就绪（A2.5）；目标面／三节点判据／账本 indent=1／幂等与 --recheck 均有单测；现行 journal 11 件已全部 pass，回补面闭合"
+   "notes": "强制集回补；2026-12-06 迁 `sep task backfill`（073-A2.9）：`check terms --docs` 定点已就绪（A2.5）；目标面／三节点判据／账本 indent=1／幂等与 --recheck 均有单测；现行 journal 11 件已全部 pass，回补面闭合",
+   "state": "tracked"
   },
   {
    "path": "tools/measure_audit.py",
@@ -672,7 +798,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep audit measure"
+   "notes": "sep audit measure",
+   "state": "tracked"
   },
   {
    "path": "tools/mech_audit.py",
@@ -681,7 +808,10 @@
    "batch": "T038",
    "rust": "ported",
    "deps": [],
-   "notes": "机械替换回溯；已迁 sep mech-audit（zh/ 优先修正、autojunk=True、13 单测，2026-12-03）"
+   "notes": "机械替换回溯；已迁 sep mech-audit（zh/ 优先修正、autojunk=True、13 单测，2026-12-03）",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/migrate_exec.py",
@@ -690,7 +820,8 @@
    "batch": "T034",
    "rust": "retire",
    "deps": [],
-   "notes": "拼音→slug 迁移"
+   "notes": "拼音→slug 迁移",
+   "state": "tracked"
   },
   {
    "path": "tools/migrate_state_names.py",
@@ -699,7 +830,8 @@
    "batch": "T034",
    "rust": "retire",
    "deps": [],
-   "notes": "旧状态名迁移；retire（2026-12-04）：一次性迁移已完成（报告 `specs/060-*/results/state-migration.json`），干跑 1873 件待迁移 0；稳态由 naming.json 别名与读侧归一承接（见 `results/t068-retire-oneoff.md`）"
+   "notes": "旧状态名迁移；retire（2026-12-04）：一次性迁移已完成（报告 `specs/060-*/results/state-migration.json`），干跑 1873 件待迁移 0；稳态由 naming.json 别名与读侧归一承接（见 `results/t068-retire-oneoff.md`）",
+   "state": "tracked"
   },
   {
    "path": "tools/naming_lib.py",
@@ -708,7 +840,8 @@
    "batch": "T039",
    "rust": "ported",
    "deps": [],
-   "notes": "命名登记与别名；Rust 等价：`journal::Registry`（try_identifier／normalize_state／node_of_state）、`checks::stages::validate_naming`（登记表自洽校验）、`checks::academic::step_matches`（读侧归一）。未单列 label／name／steps_table 等仅测试消费的读取 API；2026-12-05 A2.1 收口：仅测试 API 8 项待删（A3.1／A3.2）"
+   "notes": "命名登记与别名；Rust 等价：`journal::Registry`（try_identifier／normalize_state／node_of_state）、`checks::stages::validate_naming`（登记表自洽校验）、`checks::academic::step_matches`（读侧归一）。未单列 label／name／steps_table 等仅测试消费的读取 API；2026-12-05 A2.1 收口：仅测试 API 8 项待删（A3.1／A3.2）",
+   "state": "tracked"
   },
   {
    "path": "tools/net_guard.py",
@@ -717,7 +850,8 @@
    "batch": "T039",
    "rust": "ported",
    "deps": [],
-   "notes": "公网护栏；validate_public_url→sep check net-guard、open_public→--fetch（重定向逐跳）；en_source --net 已接（T068）"
+   "notes": "公网护栏；validate_public_url→sep check net-guard、open_public→--fetch（重定向逐跳）；en_source --net 已接（T068）",
+   "state": "tracked"
   },
   {
    "path": "tools/parser.py",
@@ -726,7 +860,8 @@
    "batch": "T032",
    "rust": "ported",
    "deps": [],
-   "notes": "parser.rs 覆盖 parse_entry/archinfo/catalog"
+   "notes": "parser.rs 覆盖 parse_entry/archinfo/catalog",
+   "state": "tracked"
   },
   {
    "path": "tools/patch_pack.py",
@@ -737,7 +872,8 @@
    "deps": [
     "patch_codec"
    ],
-   "notes": "补丁池列式化打包"
+   "notes": "补丁池列式化打包",
+   "state": "tracked"
   },
   {
    "path": "tools/progress.py",
@@ -748,7 +884,8 @@
    "deps": [
     "naming_lib"
    ],
-   "notes": "PROGRESS.md 生成"
+   "notes": "PROGRESS.md 生成",
+   "state": "tracked"
   },
   {
    "path": "tools/punct_audit.py",
@@ -757,7 +894,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep audit punct"
+   "notes": "sep audit punct",
+   "state": "tracked"
   },
   {
    "path": "tools/qa_sample.py",
@@ -766,7 +904,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "ISO 5060 抽样"
+   "notes": "ISO 5060 抽样",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/qchain.py",
@@ -775,7 +916,10 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "六轴编排（sep audit --axis all 已部分替代）"
+   "notes": "六轴编排（sep audit --axis all 已部分替代）",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/rebuild_catalog.py",
@@ -784,7 +928,8 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "目录域装配"
+   "notes": "目录域装配",
+   "state": "tracked"
   },
   {
    "path": "tools/rebuild_dir.py",
@@ -793,7 +938,8 @@
    "batch": "T033",
    "rust": "retire",
    "deps": [],
-   "notes": "上游同构重建"
+   "notes": "上游同构重建",
+   "state": "tracked"
   },
   {
    "path": "tools/regex_audit.py",
@@ -802,7 +948,8 @@
    "batch": "T035",
    "rust": "retire",
    "deps": [],
-   "notes": "Rust regex 迁移审计，迁移完成后退役"
+   "notes": "Rust regex 迁移审计，迁移完成后退役",
+   "state": "tracked"
   },
   {
    "path": "tools/register_audit.py",
@@ -811,7 +958,8 @@
    "batch": "T035",
    "rust": "ported",
    "deps": [],
-   "notes": "sep audit register"
+   "notes": "sep audit register",
+   "state": "tracked"
   },
   {
    "path": "tools/register_lib.py",
@@ -820,7 +968,8 @@
    "batch": "T039",
    "rust": "ported",
    "deps": [],
-   "notes": "登记册解析/折叠；Rust 等价：`termbase::fold`（norm_key_quote／norm_key／fold_nfd／bucket_of，260 例夹具）、`checks::terms::registry_rows`（split_row／is_data_row／parse_registry 投影）、`registry_azsort`（分节与守恒）。未暴露 8 列 nation／years 字段（当前无 Rust 消费方）；2026-12-05 A2.1 收口：仅测试 API 待删（A3.1／A3.2）"
+   "notes": "登记册解析/折叠；Rust 等价：`termbase::fold`（norm_key_quote／norm_key／fold_nfd／bucket_of，260 例夹具）、`checks::terms::registry_rows`（split_row／is_data_row／parse_registry 投影）、`registry_azsort`（分节与守恒）。未暴露 8 列 nation／years 字段（当前无 Rust 消费方）；2026-12-05 A2.1 收口：仅测试 API 待删（A3.1／A3.2）",
+   "state": "tracked"
   },
   {
    "path": "tools/registry_azsort.py",
@@ -829,7 +978,8 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "登记册 A–Z 重排；2026-12-04：`sep registry azsort` 已迁；乱序副本写回与 Python 逐字节相等；同时修正 Python 人名册判定 bug（basename 比较恒假）"
+   "notes": "登记册 A–Z 重排；2026-12-04：`sep registry azsort` 已迁；乱序副本写回与 Python 逐字节相等；同时修正 Python 人名册判定 bug（basename 比较恒假）",
+   "state": "tracked"
   },
   {
    "path": "tools/repair_loop.py",
@@ -838,7 +988,8 @@
    "batch": "T034",
    "rust": "retire",
    "deps": [],
-   "notes": "布局修复循环"
+   "notes": "布局修复循环",
+   "state": "tracked"
   },
   {
    "path": "tools/replay_state.py",
@@ -847,7 +998,10 @@
    "batch": "T034",
    "rust": "ported",
    "deps": [],
-   "notes": "journal 状态重放"
+   "notes": "journal 状态重放",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/roundtrip_drift.py",
@@ -856,7 +1010,10 @@
    "batch": "T033",
    "rust": "ported",
    "deps": [],
-   "notes": "EN 互转漂移"
+   "notes": "EN 互转漂移",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/spec_index.py",
@@ -865,7 +1022,10 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "sep specs index"
+   "notes": "sep specs index",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/stage_of.py",
@@ -874,7 +1034,10 @@
    "batch": "T034",
    "rust": "ported",
    "deps": [],
-   "notes": "阶段派生视图"
+   "notes": "阶段派生视图",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/standards_table.py",
@@ -883,7 +1046,10 @@
    "batch": "T038",
    "rust": "ported",
    "deps": [],
-   "notes": "标准表生成"
+   "notes": "标准表生成",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/summary_sync.py",
@@ -892,7 +1058,10 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "SUMMARY/目录同步"
+   "notes": "SUMMARY/目录同步",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/sync_guard.py",
@@ -901,7 +1070,8 @@
    "batch": "T038",
    "rust": "ported",
    "deps": [],
-   "notes": "双机同步护栏；`sep sync pull|status` 已迁（T068，2026-12-03）"
+   "notes": "双机同步护栏；`sep sync pull|status` 已迁（T068，2026-12-03）",
+   "state": "tracked"
   },
   {
    "path": "tools/sync_official_snapshot.py",
@@ -910,7 +1080,10 @@
    "batch": "T031",
    "rust": "ported",
    "deps": [],
-   "notes": "sep catalog snapshot"
+   "notes": "sep catalog snapshot",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/task_ops.py",
@@ -919,7 +1092,8 @@
    "batch": "T034",
    "rust": "partial",
    "deps": [],
-   "notes": "sep task show/clear/reopen 初版"
+   "notes": "sep task show/clear/reopen 初版",
+   "state": "tracked"
   },
   {
    "path": "tools/term_audit.py",
@@ -928,7 +1102,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "两登记册逐条审阅；2026-12-04：`sep termbase audit` 已迁（含 cnki_query.safe_key 希腊音译）；14221 行（术语 9243＋人名 4978）四态与 Python 全等（一致 2184／不一致 1069／查无 9685／未查证 1283，维基 17），JSON 逐字段全等、MD 除日期行全等（日期取 UTC）"
+   "notes": "两登记册逐条审阅；2026-12-04：`sep termbase audit` 已迁（含 cnki_query.safe_key 希腊音译）；14221 行（术语 9243＋人名 4978）四态与 Python 全等（一致 2184／不一致 1069／查无 9685／未查证 1283，维基 17），JSON 逐字段全等、MD 除日期行全等（日期取 UTC）",
+   "state": "deleted",
+   "deleted_commit": "15ecfc46b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/term_coverage.py",
@@ -937,7 +1114,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "术语落地覆盖；2026-12-04：`sep termbase coverage` 已迁；按 zh/<letter>/<slug> 布局解析（修 Python 根级 [a-z1]/ 失效）；14 词条／14221 行／677 缺口与 Python 修正版逐字段全等"
+   "notes": "术语落地覆盖；2026-12-04：`sep termbase coverage` 已迁；按 zh/<letter>/<slug> 布局解析（修 Python 根级 [a-z1]/ 失效）；14 词条／14221 行／677 缺口与 Python 修正版逐字段全等",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/term_flow.py",
@@ -946,7 +1126,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "落册流水线；2026-12-04：`sep termbase flow --spec [--dry-run]` 已迁；临时树对拍两登记册与池三文件逐字节相等（插入 5／跳过 1／published 3、同主形告警）；缺锚点 exit 1 不写盘、干跑不写与 Python 同"
+   "notes": "落册流水线；2026-12-04：`sep termbase flow --spec [--dry-run]` 已迁；临时树对拍两登记册与池三文件逐字节相等（插入 5／跳过 1／published 3、同主形告警）；缺锚点 exit 1 不写盘、干跑不写与 Python 同",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/term_grade.py",
@@ -955,7 +1138,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "候选池分档；2026-12-04：`sep termbase grade` 已迁；57099 条 new（A 11557／B 33326／C 3891／P 8325）与 Python 逐字段全等，MD 除日期行全等（报告日期取 UTC）"
+   "notes": "候选池分档；2026-12-04：`sep termbase grade` 已迁；57099 条 new（A 11557／B 33326／C 3891／P 8325）与 Python 逐字段全等，MD 除日期行全等（报告日期取 UTC）",
+   "state": "deleted",
+   "deleted_commit": "15ecfc46b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/term_harvest.py",
@@ -964,7 +1150,8 @@
    "batch": "T036",
    "rust": "partial",
    "deps": [],
-   "notes": "候选提取；2026-12-04：`termhood_ok` 守卫迁 `src/term_hood.rs`（280 例夹具全等）；五路提取引擎与缓存待迁"
+   "notes": "候选提取；2026-12-04：`termhood_ok` 守卫迁 `src/term_hood.rs`（280 例夹具全等）；五路提取引擎与缓存待迁",
+   "state": "tracked"
   },
   {
    "path": "tools/term_pairing.py",
@@ -973,7 +1160,8 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "审定引用配对；2026-12-04：索引构建面已迁 `sep registry pair-index`（四部全等）；分类判定（classify_row／needs_pairing／库名如实）待接线；2026-12-04：分类判定（classify_row／classify_std_row／needs_pairing／audit_citation_libs）全迁并接线 `sep check terms`；五份告警清单与 Python 逐字节一致"
+   "notes": "审定引用配对；2026-12-04：索引构建面已迁 `sep registry pair-index`（四部全等）；分类判定（classify_row／needs_pairing／库名如实）待接线；2026-12-04：分类判定（classify_row／classify_std_row／needs_pairing／audit_citation_libs）全迁并接线 `sep check terms`；五份告警清单与 Python 逐字节一致",
+   "state": "tracked"
   },
   {
    "path": "tools/term_prescreen.py",
@@ -982,7 +1170,8 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "候选预筛；2026-12-04：`sep termbase prescreen` 已迁；干跑 48774 保留／0 噪声与 Python 同；280 例分类夹具全等；写回副本池与 manifest 全等（manifest 日期 UTC）"
+   "notes": "候选预筛；2026-12-04：`sep termbase prescreen` 已迁；干跑 48774 保留／0 噪声与 Python 同；280 例分类夹具全等；写回副本池与 manifest 全等（manifest 日期 UTC）",
+   "state": "tracked"
   },
   {
    "path": "tools/term_relations.py",
@@ -991,7 +1180,10 @@
    "batch": "T036",
    "rust": "ported",
    "deps": [],
-   "notes": "三表术语关系；2026-12-04：`sep termbase relations` 已迁；按 zh/<letter>/<slug> 解析（修 Python 根级路径失效）；75 行报告与 Python 修正版逐行全等（报告头日期 UTC 与本地日期在 00:00–08:00 差一日）"
+   "notes": "三表术语关系；2026-12-04：`sep termbase relations` 已迁；按 zh/<letter>/<slug> 解析（修 Python 根级路径失效）；75 行报告与 Python 修正版逐行全等（报告头日期 UTC 与本地日期在 00:00–08:00 差一日）",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
   },
   {
    "path": "tools/term_tbx.py",
@@ -1002,7 +1194,10 @@
    "deps": [
     "roxmltree"
    ],
-   "notes": "TBX 导出/校验（069 正本）；2026-12-04：`sep termbase tbx` 已迁（roxmltree 只读解析）；导出 9244 概念逐字节相等；校验 terms 9244／persons 4935／sample 10 与 Python JSON 全等且 exit 0；迁移样本 TBX＋两视图逐字节相等；重复键／空键 exit 3 同 Python"
+   "notes": "TBX 导出/校验（069 正本）；2026-12-04：`sep termbase tbx` 已迁（roxmltree 只读解析）；导出 9244 概念逐字节相等；校验 terms 9244／persons 4935／sample 10 与 Python JSON 全等且 exit 0；迁移样本 TBX＋两视图逐字节相等；重复键／空键 exit 3 同 Python",
+   "state": "deleted",
+   "deleted_commit": "4a51732e7",
+   "deleted_date": "2026-12-05"
   },
   {
    "path": "tools/termonline_token.py",
@@ -1011,7 +1206,8 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线 token 解密（ctypes DPAPI）；ADR-0113 显式留项：会话过期无法试金石，不新增 DPAPI 依赖，恢复会话后复评"
+   "notes": "术语在线 token 解密（ctypes DPAPI）；ADR-0113 显式留项：会话过期无法试金石，不新增 DPAPI 依赖，恢复会话后复评",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/__init__.py",
@@ -1020,7 +1216,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_adr0063.py",
@@ -1033,7 +1230,8 @@
     "check_pairs",
     "check_yuanwen_fidelity"
    ],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_axis_gap_cases.py",
@@ -1042,7 +1240,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_biblio_audit.py",
@@ -1051,7 +1250,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_catalog_drift.py",
@@ -1060,7 +1260,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_academic.py",
@@ -1069,7 +1270,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_all.py",
@@ -1078,7 +1280,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_doc_size.py",
@@ -1087,7 +1290,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_images.py",
@@ -1096,7 +1300,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_check_junk.py",
@@ -1105,7 +1312,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "f5f5f9e4c",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_check_layout.py",
@@ -1114,7 +1324,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_math.py",
@@ -1123,7 +1334,10 @@
    "batch": "T040",
    "rust": "ported",
    "deps": [],
-   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除"
+   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_check_math_zh.py",
@@ -1132,7 +1346,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_pairs_rules.py",
@@ -1141,7 +1356,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_prose.py",
@@ -1150,7 +1366,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_check_quotes.py",
@@ -1159,7 +1378,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "f5f5f9e4c",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_check_stages.py",
@@ -1168,7 +1390,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_style.py",
@@ -1177,7 +1400,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_summary_headers.py",
@@ -1186,7 +1410,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_summary_nav.py",
@@ -1195,7 +1420,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_tables_images.py",
@@ -1204,7 +1430,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_taskfile_invariant.py",
@@ -1213,7 +1440,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_terms.py",
@@ -1222,7 +1450,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_terms_person_terminal.py",
@@ -1231,7 +1460,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_check_v2.py",
@@ -1240,7 +1470,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_cite_audit.py",
@@ -1249,7 +1482,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_clean.py",
@@ -1258,7 +1492,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_cnki_query.py",
@@ -1267,7 +1504,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_common.py",
@@ -1276,7 +1514,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_compare.py",
@@ -1285,7 +1524,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_divergence.py",
@@ -1294,7 +1534,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_doc_shape.py",
@@ -1303,7 +1544,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_en_integrity.py",
@@ -1312,7 +1554,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_en_patch_pool.py",
@@ -1323,7 +1566,8 @@
    "deps": [
     "check_en_patches"
    ],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_en_patch_reverse.py",
@@ -1332,7 +1576,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_en_patches_dir.py",
@@ -1343,7 +1588,8 @@
    "deps": [
     "yuanwen"
    ],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_en_source_audit.py",
@@ -1352,7 +1598,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_fetch_all.py",
@@ -1361,7 +1608,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_fetch_audit.py",
@@ -1370,7 +1618,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_fetch_entry.py",
@@ -1379,7 +1628,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_format_closure.py",
@@ -1388,7 +1638,10 @@
    "batch": "T040",
    "rust": "ported",
    "deps": [],
-   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除"
+   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_gen_en_summary.py",
@@ -1397,7 +1650,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_golden.py",
@@ -1406,7 +1662,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_governance.py",
@@ -1415,7 +1672,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_greek_style.py",
@@ -1424,7 +1684,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_logic_scope.py",
@@ -1433,7 +1694,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_mandatory_backfill.py",
@@ -1442,7 +1704,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_measure_audit.py",
@@ -1451,7 +1714,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_mech_audit.py",
@@ -1460,7 +1724,10 @@
    "batch": "T040",
    "rust": "ported",
    "deps": [],
-   "notes": "13 单测已迁 mech_audit.rs；Python 文件待 T041 删"
+   "notes": "13 单测已迁 mech_audit.rs；Python 文件待 T041 删",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_model_registry.py",
@@ -1469,7 +1736,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_naming.py",
@@ -1478,7 +1748,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_patch_codec.py",
@@ -1489,7 +1760,8 @@
    "deps": [
     "patch_codec"
    ],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_progress.py",
@@ -1498,7 +1770,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_punct_audit.py",
@@ -1507,7 +1780,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_qa_sample.py",
@@ -1516,7 +1790,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_qa_scorecard.py",
@@ -1525,7 +1802,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_rebuild_catalog.py",
@@ -1534,7 +1812,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_register_audit.py",
@@ -1543,7 +1822,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_register_lib.py",
@@ -1552,7 +1832,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_registry_azsort.py",
@@ -1561,7 +1842,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_risk_matrix.py",
@@ -1570,7 +1852,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_rust_parity.py",
@@ -1579,7 +1864,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_security_hardening.py",
@@ -1588,7 +1874,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_six_axis.py",
@@ -1597,7 +1884,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_stage_of.py",
@@ -1606,7 +1894,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_standard_monitor.py",
@@ -1615,7 +1906,10 @@
    "batch": "T040",
    "rust": "ported",
    "deps": [],
-   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除"
+   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除",
+   "state": "deleted",
+   "deleted_commit": "93246b50b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_sync_guard.py",
@@ -1624,7 +1918,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_t175.py",
@@ -1633,7 +1928,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "b2e556822",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_task_ops.py",
@@ -1642,7 +1940,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_tbx_quality.py",
@@ -1651,7 +1950,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "4a51732e7",
+   "deleted_date": "2026-12-05"
   },
   {
    "path": "tools/tests/test_term_audit.py",
@@ -1660,7 +1962,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "15ecfc46b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_term_concepts.py",
@@ -1669,7 +1974,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_term_flow_quotes.py",
@@ -1678,7 +1986,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "cb956c56b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_term_grade.py",
@@ -1687,7 +1998,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "15ecfc46b",
+   "deleted_date": "2026-12-14"
   },
   {
    "path": "tools/tests/test_term_harvest.py",
@@ -1696,7 +2010,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_term_pairing.py",
@@ -1705,7 +2020,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_term_prescreen.py",
@@ -1714,7 +2030,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_term_tbx.py",
@@ -1723,7 +2040,10 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "deleted",
+   "deleted_commit": "4a51732e7",
+   "deleted_date": "2026-12-05"
   },
   {
    "path": "tools/tests/test_yuanwen.py",
@@ -1732,7 +2052,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_yuanwen_backslash.py",
@@ -1741,7 +2062,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tests/test_yuanwen_fidelity.py",
@@ -1750,7 +2072,8 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "迁 cargo test 或黄金 runner",
+   "state": "tracked"
   },
   {
    "path": "tools/tl_browser_batch.py",
@@ -1759,7 +2082,8 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线浏览器通道；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评"
+   "notes": "术语在线浏览器通道；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评",
+   "state": "tracked"
   },
   {
    "path": "tools/tl_crawler.py",
@@ -1771,7 +2095,8 @@
     "cryptography",
     "playwright"
    ],
-   "notes": "术语在线 HTTP 爬虫；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评"
+   "notes": "术语在线 HTTP 爬虫；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评",
+   "state": "tracked"
   },
   {
    "path": "tools/tl_jwt_crawl.py",
@@ -1780,7 +2105,8 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线 JWT 直连；ADR-0113 显式留项：会话过期无法试金石；恢复有效会话后以三条查询试金石，通过再迁 HTTP 面"
+   "notes": "术语在线 JWT 直连；ADR-0113 显式留项：会话过期无法试金石；恢复有效会话后以三条查询试金石，通过再迁 HTTP 面",
+   "state": "tracked"
   },
   {
    "path": "tools/wipe_history.py",
@@ -1789,7 +2115,8 @@
    "batch": "T034",
    "rust": "retire",
    "deps": [],
-   "notes": "置空翻译历史"
+   "notes": "置空翻译历史",
+   "state": "tracked"
   },
   {
    "path": "tools/wipe_translations.py",
@@ -1798,7 +2125,8 @@
    "batch": "T034",
    "rust": "retire",
    "deps": [],
-   "notes": "全库置空"
+   "notes": "全库置空",
+   "state": "tracked"
   },
   {
    "path": "tools/yuanwen.py",
@@ -1807,7 +2135,34 @@
    "batch": "T032",
    "rust": "ported",
    "deps": [],
-   "notes": "html → en 镜像生成"
+   "notes": "html → en 镜像生成",
+   "state": "tracked"
+  },
+  {
+   "path": "tools/tests/contained_io.py",
+   "purpose": "台账外补登（测试辅助／测试）",
+   "chain": "test",
+   "batch": "T040",
+   "rust": "missing",
+   "deps": [],
+   "notes": "2026-12-15 A0.0b 台账外补登",
+   "state": "tracked"
+  },
+  {
+   "path": "tools/tests/test_check_summary_counts.py",
+   "purpose": "台账外补登（测试辅助／测试）",
+   "chain": "test",
+   "batch": "T040",
+   "rust": "missing",
+   "deps": [],
+   "notes": "2026-12-15 A0.0b 台账外补登",
+   "state": "tracked"
   }
- ]
+ ],
+ "refresh": {
+  "task": "073-A0.0b",
+  "source": "git ls-files 'tools/*.py'",
+  "tracked": 131,
+  "deleted_entries": 66
+ }
 }

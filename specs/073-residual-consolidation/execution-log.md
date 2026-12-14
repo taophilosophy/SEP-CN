@@ -633,6 +633,13 @@
 3. **补遗草案（未执行，待签）**：A0.0b 台账与证据刷新（单列）；A3.5 文档与契约命令清零；A3.6 specs 活跃证据脚本退役（14 件）；A3.7 历史 specs .py 冻结登记（约 446 件，用户裁定不迁 Rust）；A3.8 零 Python 防复发门；A3.4 增补 CI Python 面验收。计数草案 A 43、合计 119（54 完成／65 剩余）。
 4. **口径修正（待签后生效）**：A0.0／A2.3c 不计入 A 组完成数；A2.8 留项、A3.0 伞任务计入剩余；`tasks.md` rev 16 与任务书 rev 4 草案同步。
 
+## 2026-12-15 — A0.0b 完成：台账刷新与死引用清单
+
+1. **台账刷新**：`tool-inventory.json` 按当前树逐件对账：197 条＝131 tracked（69 非测试＋2 golden＋60 测试；ported 48／partial 4／missing 4／retire 13）＋66 deleted（删除日期与提交逐条回填：12-05 4、12-11 18、12-14 44）；2 条台账外补登（`tests/contained_io.py`、`tests/test_check_summary_counts.py`）。tracked 与 `git ls-files 'tools/*.py'` 0 差异。
+2. **证据刷新**：`a0-0-report.md` 顶部标“历史快照（2026-12-11）”，不再作当前证据；4 缺口清零、27/27、53/53 指向当前记录。
+3. **死引用**：活跃文档 35 条／18 文件入 `results/a0-0b-deadrefs.tsv`（34 待 A3.5 改写、1 历史注记保留）；`rules/05/tools.md` 计数改为 131／69／2／60 并加 A0.0b 行。
+4. **验证**：`git ls-files 'tools/*.py'` 与台账 tracked 集合 diff 空；66 deleted 全有 commit/date；死引用行 disposition 0 空。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
