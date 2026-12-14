@@ -474,3 +474,46 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn tables() -> Tables {
+        Tables {
+            units: default_units().into_iter().map(|(k, v)| (k.to_string(), v.to_string())).collect(),
+            bad: default_bad().into_iter().map(|(k, v)| (k.to_string(), v.to_string())).collect(),
+            no_space: ["%", "‰", "°", "′", "″"].iter().map(|x| x.to_string()).collect(),
+        }
+    }
+
+    #[test]
+    fn citation_key_not_measure() {
+        let m = scan_text("这里引用 1992a 与 1971c，均非量值。", "demo", &tables());
+        assert!(m.items.is_empty(), "{:?}", m.items);
+        assert!(m.issues.is_empty(), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn units_and_spacing() {
+        let m = scan_text("距离 5km，温度 25 °C，比例 25%。", "demo", &tables());
+        let units: Vec<String> = m.items.iter().map(|i| i.unit.clone()).collect();
+        assert_eq!(units, vec!["km", "°C", "%"]);
+        let rules: Vec<(&str, usize)> = m.issues.iter().map(|i| (i.rule, i.line)).collect();
+        assert!(rules.contains(&("M-2", 1)), "{rules:?}");
+        assert_eq!(rules.iter().filter(|(r, _)| *r == "M-2").count(), 1);
+    }
+
+    #[test]
+    fn plural_unit() {
+        let m = scan_text("路程约 30 miles。", "demo", &tables());
+        assert_eq!(m.items[0].unit, "mile");
+        assert!(m.issues.iter().any(|i| i.rule == "M-1"));
+    }
+
+    #[test]
+    fn non_unit_token_skipped() {
+        let m = scan_text("5G 网络与 3D 打印都不是量值。", "demo", &tables());
+        assert!(m.items.is_empty(), "{:?}", m.items);
+    }
+}

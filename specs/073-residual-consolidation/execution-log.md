@@ -640,6 +640,13 @@
 3. **死引用**：活跃文档 35 条／18 文件入 `results/a0-0b-deadrefs.tsv`（34 待 A3.5 改写、1 历史注记保留）；`rules/05/tools.md` 计数改为 131／69／2／60 并加 A0.0b 行。
 4. **验证**：`git ls-files 'tools/*.py'` 与台账 tracked 集合 diff 空；66 deleted 全有 commit/date；死引用行 disposition 0 空。
 
+## 2026-12-15 — A3.1 第 5 批：三审计器删件（measure／punct／register）
+
+1. **测试先移植**：Python 单测逐项移植至 Rust——`checks/measure.rs` 4 例（引用键不计量值、单位与空格、复数单位、非单位 token 跳过）、`checks/punct.rs` 5 例（法语撇号、段落换行、行内引号空隙、英文引号空格、汉字后半角）、`checks/register.rs` 1 例（节内句定位回指全文绝对行号）；`cargo test --lib` 三组 10/10 绿。
+2. **删除**：`git rm tools/measure_audit.py`、`punct_audit.py`、`register_audit.py` 及对应三测试；`rules/pipeline.json` 增三承载体（`kind=rust`、`level=warn`）；`rules/05/tools.md` 三行标“2026-12-15 A3.1 已删”。
+3. **死引用**：`results/a0-0b-deadrefs.tsv` 补登 4 行（rules/02 1 待 A3.5；tools.md 3 历史注记），共 39 条。
+4. **验证**：见同批提交的门禁／golden／单测结果。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

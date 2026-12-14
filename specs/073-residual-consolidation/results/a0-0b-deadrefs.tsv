@@ -34,3 +34,7 @@ specs/001-sep-sync-pipeline/contracts/cli.md	57	tools/compare_versions.py	待 A3
 tools/README.md	38	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 tools/README.md	40	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	python tools/check_junk.py                   # 垃圾/产物入库门禁
 tools/README.md	42	tools/clean.py	待 A3.5 改写为 sep 等价命令	python tools/clean.py                       # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）
+rules/02-style.md	9	tools/punct_audit.py	待 A3.5 改写为 sep 等价命令	本节下列标点体例为条文描述；机检判据自 ADR-0079 起归独立工序 q6_punct_checked（tools/punct_audit.py）
+rules/05/tools.md	38	tools/register_audit.py	历史注记（保留）	register_audit.py 行已标 2026-12-15 A3.1 已删
+rules/05/tools.md	39	tools/measure_audit.py	历史注记（保留）	measure_audit.py 行已标 2026-12-15 A3.1 已删
+rules/05/tools.md	40	tools/punct_audit.py	历史注记（保留）	punct_audit.py 行已标 2026-12-15 A3.1 已删

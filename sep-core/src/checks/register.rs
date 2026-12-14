@@ -339,3 +339,25 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::Value;
+    use std::path::Path;
+
+    #[test]
+    fn absolute_line_numbers() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
+        let lex = load_lexicon(root);
+        let text = "## 1. Alpha\n\n这是第一段，长度足够进入扫描范围。\n\n## 2. Beta\n\n这里出现“您”这个称谓，句子也足够长。\n";
+        let (sections, issues) = scan_text(text, "demo", &lex);
+        let hits: Vec<&Value> = issues
+            .iter()
+            .filter(|i| i.get("rule").and_then(|r| r.as_str()) == Some("R-f"))
+            .collect();
+        assert_eq!(hits.len(), 1, "{issues:?}");
+        assert_eq!(hits[0].get("line").and_then(|l| l.as_u64()), Some(7), "{:?}", hits[0]);
+        assert_eq!(sections.len(), 2, "{sections:?}");
+    }
+}

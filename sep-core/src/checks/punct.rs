@@ -501,3 +501,46 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn rules() -> Rules {
+        Rules { clauses: HashMap::new(), hard: default_hard() }
+    }
+
+    fn has(m: &Manifest, rule: &str) -> bool {
+        m.issues.iter().any(|i| i.rule == rule)
+    }
+
+    #[test]
+    fn apostrophe_not_quote_pair() {
+        let m = scan_text("法语 point d’appui 不是单引号对。", "demo", &rules());
+        assert!(!has(&m, "P-8"), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn paragraph_break_not_quote_gap() {
+        let m = scan_text("段落一结束。\n\n“段落二以引文开头。”", "demo", &rules());
+        assert!(!has(&m, "P-18"), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn inline_quote_gap_flagged() {
+        let m = scan_text("他说 “你好”，随后离开。", "demo", &rules());
+        assert!(has(&m, "P-18"), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn english_quote_space_not_flagged() {
+        let m = scan_text("> a product of “reeducation” in English.", "demo", &rules());
+        assert!(!has(&m, "P-18"), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn half_width_after_han() {
+        let m = scan_text("第 5 章, 101–105。", "demo", &rules());
+        assert!(has(&m, "P-20"), "{:?}", m.issues);
+    }
+}

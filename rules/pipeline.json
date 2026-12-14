@@ -799,6 +799,21 @@
    "path": "sep-core/src/checks/prose.rs",
    "level": "hard"
   },
+  "measure_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/measure.rs",
+   "level": "warn"
+  },
+  "punct_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/punct.rs",
+   "level": "warn"
+  },
+  "register_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/register.rs",
+   "level": "warn"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",
