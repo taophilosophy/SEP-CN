@@ -11,11 +11,11 @@
 
 任何任务开工前，先按 `rules/08-intent-first.md` 写方向声明：复述用户到底要什么、目标/非目标与验收判据；需求含糊先问不猜。
 
-1. **翻译 / 校对词条**：在 [PROGRESS.md](PROGRESS.md) 与 `tasks/` 领取任务 → `python tools/task_ops.py create <slug> --kind retranslate`（前置：词条已建英文基线）→ 按六道状态机推进（一校→二校→三校→初审→复审→终审，禁止跳步）→ 每步留 `evidence` 凭证 → 完成即提交（中文一行信息）。
+1. **翻译 / 校对词条**：在 [PROGRESS.md](PROGRESS.md) 与 `tasks/` 领取任务 → `sep task create <slug> --kind retranslate`（前置：词条已建英文基线）→ 按六道状态机推进（一校→二校→三校→初审→复审→终审，禁止跳步）→ 每步留 `evidence` 凭证 → 完成即提交（中文一行信息）。
 2. **新词条 / 新页面**：文件与路径由 ykla 统一创建；缺条目请开 issue。
 3. **术语**：先登记 `shu-yu-biao.md`（人名登记 `ren-ming-biao.md`）后使用（见 `rules/03-terminology.md`；ADR-0036 发布词汇表已并网删除）。
-4. **改结构 / 标题**：只改 `SUMMARY.md`，各文件 H1 由 CI 同步；分类目录 `mu-lu-s.md` 改动后跑 `python tools/check_mulu_s.py`。
-5. **提交前**：跑 `python tools/check_all.py`（六项门禁 + 单元测试）；定点再用 `python tools/check_style.py <改动文件>`；lint 用 `bunx markdownlint-cli2`。
+4. **改结构 / 标题**：只改 `SUMMARY.md`，各文件 H1 由 CI 同步；分类目录 `mu-lu-s.md` 改动后跑 `sep check mulu`。
+5. **提交前**：跑 `sep check --all`（全部门禁 + 单元测试）；定点再用 `sep check style <改动文件>`；lint 用 `bunx markdownlint-cli2`。
 
 ## 本地预览阅读站
 
@@ -24,8 +24,10 @@
 ```sh
 git clone https://github.com/taophilosophy/taophilosophy.github.io
 cd taophilosophy.github.io && git submodule update --init && bun install
-bun run build    # Rust 构建器 → Zola → Pagefind
-bun run serve    # 本地预览；需 Zola 0.23.6 在 PATH
+cargo run --manifest-path builder/Cargo.toml -- --docs docs --out content --static static
+zola build             # 需 Zola 0.23.6 在 PATH
+pagefind --site public  # 可选：重建搜索索引
+bun run serve          # 本地预览
 ```
 
 本仓不持有 `package.json` / `bun.lock`，不在本仓跑包管理。包管理统一 bun（ADR-0014），不使用 npm / npx。构建细节（构建器、主题契约、搜索、URL 约定）见 [specs/072-zola-site/spec.md](specs/072-zola-site/spec.md)。
@@ -33,7 +35,7 @@ bun run serve    # 本地预览；需 Zola 0.23.6 在 PATH
 ## 历史说明
 
 * 早期条目由机器翻译（GPT-3.5，工具链与参数见 git 历史）生成，质量不达标。项目已裁定 **全量重译**：既有译文不作底稿或修改依据，一律以新抓取的英文源为唯一底稿（宪法 I、FR-013）。
-* 当前进度见 [PROGRESS.md](PROGRESS.md)（由 `tools/progress.py` 自动生成）。
+* 当前进度见 [PROGRESS.md](PROGRESS.md)（由 `sep progress` 自动生成）。
 
 ## 许可
 

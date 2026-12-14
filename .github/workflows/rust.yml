@@ -120,6 +120,36 @@ jobs:
         working-directory: sep-core
         run: cargo deny --config ../deny.toml check
 
+  # 测试覆盖率：报告（lcov 产物）＋行覆盖最低门 50%（2026-12-14 用户批准）。
+  # 现状约 51.75%，阈值先防倒退，逐模块补测后再提高。
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+
+      - name: 安装 Rust stable（含 llvm-tools）
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca  # stable
+        with:
+          toolchain: stable
+          components: llvm-tools-preview
+
+      - name: 安装 cargo-llvm-cov
+        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347  # v2.90.17
+        with:
+          tool: cargo-llvm-cov
+
+      - name: 覆盖率（行覆盖门 50%）
+        working-directory: sep-core
+        run: cargo llvm-cov --locked --lcov --output-path ../coverage.lcov --fail-under-lines 50
+
+      - name: 上传覆盖率报告
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: coverage-lcov
+          path: coverage.lcov
+          retention-days: 14
+
   # 069 T047（073-B3）：登记表 TBX 作业。TBX 未入库时整组显式 skip 并打印原因。
   termbase:
     runs-on: ubuntu-latest
