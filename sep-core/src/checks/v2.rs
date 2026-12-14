@@ -786,3 +786,142 @@ pub fn run(root: &Path) -> Envelope {
     let code = if total == 0 { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.v2", code).with_data(Value::Object(out))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    fn level(method: &str, publication: bool) -> Value {
+        json!({"name": "n", "criteria": ["c"], "method": method, "review": ["r"], "publication": publication})
+    }
+
+    fn valid_risk() -> Value {
+        json!({
+            "levels": {"A": level("human-led", true), "B": level("llm-pe-full", true), "C": level("llm-light", false)},
+            "publication": {"pe_level": "full", "forbid": ["raw", "light"], "critical": 0}
+        })
+    }
+
+    fn model_rec(id: &str) -> Value {
+        json!({"id": id, "provider": "p", "model": "m", "version": "1", "date": "2026-12-01",
+               "params": {"temperature": 0}, "system_prompt": "s",
+               "terminology_version": "v", "data_terms": "d"})
+    }
+
+    fn valid_model() -> Value {
+        json!({"models": [model_rec("m1")]})
+    }
+
+    #[test]
+    fn risk_valid_passes() {
+        assert!(check_risk(&valid_risk()).is_empty(), "{:?}", check_risk(&valid_risk()));
+    }
+
+    #[test]
+    fn risk_missing_level_flagged() {
+        let d = json!({"levels": {"A": level("human-led", true)}, "publication": {"pe_level": "full", "forbid": ["raw", "light"], "critical": 0}});
+        let errs = check_risk(&d);
+        assert!(errs.iter().any(|e| e.contains("缺风险级 B")), "{errs:?}");
+    }
+
+    #[test]
+    fn risk_wrong_method_flagged() {
+        let mut d = valid_risk();
+        d["levels"]["A"]["method"] = json!("llm-light");
+        let errs = check_risk(&d);
+        assert!(errs.iter().any(|e| e.contains("方法应为 human-led")), "{errs:?}");
+    }
+
+    #[test]
+    fn risk_c_cannot_publish() {
+        let mut d = valid_risk();
+        d["levels"]["C"]["publication"] = json!(true);
+        let errs = check_risk(&d);
+        assert!(errs.iter().any(|e| e.contains("C 级不得出版")), "{errs:?}");
+    }
+
+    #[test]
+    fn model_valid_passes() {
+        assert!(check_model(&valid_model()).is_empty(), "{:?}", check_model(&valid_model()));
+    }
+
+    #[test]
+    fn model_empty_flagged() {
+        let errs = check_model(&json!({"models": []}));
+        assert!(errs.iter().any(|e| e.contains("models 为空")), "{errs:?}");
+    }
+
+    #[test]
+    fn model_duplicate_id_and_bad_date_flagged() {
+        let d = json!({"models": [model_rec("dup"), model_rec("dup")]});
+        let errs = check_model(&d);
+        assert!(errs.iter().any(|e| e.contains("重复模型 id")), "{errs:?}");
+        let bad = json!({"models": [{"id": "x", "date": "2026/12/01", "params": {}}]});
+        let errs2 = check_model(&bad);
+        assert!(errs2.iter().any(|e| e.contains("date 非 YYYY-MM-DD")), "{errs2:?}");
+    }
+
+    #[test]
+    fn qa_missing_categories_flagged() {
+        let errs = check_qa(&json!({}), &json!({}));
+        assert_eq!(errs.iter().filter(|e| e.starts_with("缺类别")).count(), QA_CATEGORIES.len(), "{errs:?}");
+    }
+
+    #[test]
+    fn qa_bad_severity_flagged() {
+        let mut card = json!({});
+        for key in QA_CATEGORIES {
+            card["categories"][key] = json!({"process": "p", "severity": "weird", "weight": 1});
+        }
+        let errs = check_qa(&card, &json!({}));
+        assert!(errs.iter().any(|e| e.contains("severity 非法")), "{errs:?}");
+    }
+
+    #[test]
+    fn retention_missing_type_flagged() {
+        let errs = check_retention(&json!({}));
+        assert_eq!(errs.len(), ARCHIVE_TYPES.len(), "{errs:?}");
+        assert!(errs[0].starts_with("留存缺"));
+    }
+
+    #[test]
+    fn metrics_pending_pilot_requires_null_baseline() {
+        let mut d = json!({"status": "pending_pilot"});
+        for key in METRICS {
+            d["metrics"][key] = json!({"source": "s", "baseline": null, "threshold": null});
+        }
+        assert!(check_metrics(&d).is_empty(), "{:?}", check_metrics(&d));
+        d["metrics"][METRICS[0]]["baseline"] = json!(3);
+        let errs = check_metrics(&d);
+        assert!(errs.iter().any(|e| e.contains("pending_pilot")), "{errs:?}");
+    }
+
+    #[test]
+    fn ai_disclosure_is_rejected() {
+        let mutate = |d: &mut Value| {
+            d["risk_register"] = json!([{"id": "r1", "risk": "x", "likelihood": "l", "impact": "i",
+                "mitigation": "m", "owner": "o", "status": "s"}]);
+            d["impact_assessment"] = json!({"note": "x"});
+            d["model_change_regression"] = json!({"note": "x"});
+            d["vendor_data_terms"] = json!({"note": "x"});
+            d["incident_handling"] = json!({"steps": ["s"]});
+        };
+        let mut ok = json!({});
+        mutate(&mut ok);
+        assert!(check_ai(&ok).is_empty(), "{:?}", check_ai(&ok));
+        ok["disclosure"] = json!({"public": true});
+        assert!(check_ai(&ok).iter().any(|e| e.contains("不设公开 AI 披露")), "{:?}", check_ai(&ok));
+    }
+
+    #[test]
+    fn postpub_missing_entry_flagged() {
+        let errs = check_postpub(&json!({}));
+        assert_eq!(errs.len(), POST_ENTRIES.len(), "{errs:?}");
+        let mut d = json!({});
+        for key in POST_ENTRIES {
+            d["entries"][key] = json!({"owner": "o", "trigger": "t", "evidence": "e"});
+        }
+        assert!(check_postpub(&d).is_empty(), "{:?}", check_postpub(&d));
+    }
+}

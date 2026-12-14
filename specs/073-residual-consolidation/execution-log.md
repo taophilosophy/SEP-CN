@@ -611,6 +611,13 @@
 4. **验证**：单测 **833 OK**（2 skipped 既有）、门禁 **27/27**、parity **32/32**、golden **51/51**。
 5. **剩余需改造 11 件**：v2 四子项（补 `v2.rs` 单测或新增子命令后判定）、`term_audit`／`term_grade`／`mandatory_backfill`（加 `--dry-run`／`--no-ledger` 后可录）、`detect_updates`（补夹具）、`check_tables_images`（解 `mandatory_backfill` import）、`compare`（变更分支需 `--no-write`）、`fetch_audit`（`--fix` 联网未迁）。
 
+## 2026-12-14 — A3.1 第 3 批：v2 子项补单测、删 4 件
+
+1. **v2.rs 补单测（0→13 例）**：覆盖 `check_risk`（合法／缺级／错方法／C 不得出版）、`check_model`（合法／空／重复 id＋坏日期）、`check_qa`（缺类别／severity 非法）、`check_retention`（缺类型）、`check_metrics`（pending_pilot 须 null 基线）、`check_ai`（合法／disclosure 须拒）、`check_postpub`（缺项／合法）。踩坑：`empty()` 视空对象为空——`params`／治理节须给**非空对象**样例。
+2. **删除 4 件**：`check_governance`、`check_model_registry`、`check_risk_matrix`、`check_t175`（各含测试）——四件的 Rust 逻辑在 `checks/v2.rs`，由 13 例单测＋聚合 golden `check_v2` 承接；`tools.md` 四行标删。
+3. **验证**：`cargo test` v2 13/13；单测 **812 OK**（2 skipped 既有）、门禁 **27/27**、parity **32/32**。
+4. **累计**：A3.1 已删 **19 件**（6＋9＋4）；`tools` 根 Python 92→73。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
