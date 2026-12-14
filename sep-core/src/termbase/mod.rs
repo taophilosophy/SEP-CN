@@ -299,6 +299,9 @@ pub enum TermbaseCommand {
         pool: Option<String>,
         #[arg(long)]
         out: Option<String>,
+        /// 只报告不写盘（073-A3.1：golden 回放与 dry-run 用）
+        #[arg(long = "dry-run")]
+        dry_run: bool,
     },
     /// 两登记册凭证审阅（四态＋维基来源排查；只报告不修改）
     Audit {
@@ -310,6 +313,9 @@ pub enum TermbaseCommand {
         queries: Option<String>,
         #[arg(long)]
         out: Option<String>,
+        /// 只报告不写盘（073-A3.1：golden 回放与 dry-run 用）
+        #[arg(long = "dry-run")]
+        dry_run: bool,
     },
     /// rowspec 落册流水线（登记册插入＋池 publish；锚点缺失不写盘）
     Flow {
@@ -505,7 +511,9 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         TermbaseCommand::Prescreen { pool, out, dry_run } => {
             prescreen::run(root, pool.as_deref(), out.as_deref(), dry_run)
         }
-        TermbaseCommand::Grade { pool, out } => grade::run(root, pool.as_deref(), out.as_deref()),
+        TermbaseCommand::Grade { pool, out, dry_run } => {
+            grade::run(root, pool.as_deref(), out.as_deref(), dry_run)
+        }
         TermbaseCommand::Harvest {
             letter,
             refresh,
@@ -531,12 +539,14 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             registry2,
             queries,
             out,
+            dry_run,
         } => audit::run(
             root,
             registry.as_deref(),
             registry2.as_deref(),
             queries.as_deref(),
             out.as_deref(),
+            dry_run,
         ),
         TermbaseCommand::Flow { spec, dry_run } => flow::run(root, spec.as_deref(), dry_run),
         TermbaseCommand::Tbx {

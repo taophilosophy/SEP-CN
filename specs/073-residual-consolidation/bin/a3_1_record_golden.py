@@ -25,6 +25,8 @@ CASES = {
     "qchain": (["qchain", "zh/a/action.md"], []),
     "stage_of": (["stage", "action"], []),
     "term_flow": (["termbase", "flow", "--spec", "specs/011-translation-review/results/rowspec-traditional.json", "--dry-run"], []),
+    "term_audit": (["termbase", "audit", "--dry-run"], []),
+    "term_grade": (["termbase", "grade", "--dry-run"], []),
     "check_math": (["check", "math"], []),
     "check_standard_monitor": (["check", "standard-monitor"], []),
     "check_format_closure": (["check", "format-closure", "en/a/action.md"], []),

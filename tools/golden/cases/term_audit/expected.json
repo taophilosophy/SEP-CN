@@ -1,0 +1,25 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "rows": 15007,
+  "terms": 10029,
+  "persons": 4978,
+  "providers": [
+   "termonline-all",
+   "termonline-standard",
+   "web-authority",
+   "youdao-aux"
+  ],
+  "counts": {
+   "未查证": 1900,
+   "查无": 9836,
+   "一致": 2188,
+   "不一致": 1083
+  },
+  "wiki": 21,
+  "summary": "一致=2188 不一致=1083 未查证=1900 查无=9836",
+  "out_md": null,
+  "out_json": null
+ }
+}

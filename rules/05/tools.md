@@ -63,13 +63,13 @@
 | `en_integrity.py` | 英文镜像逐词条深度复核（纯离线）：页面真实性（SEP 签名/截断/零字节）、引用闭包按上游 URL 语义解析（大小写精确、跨词条与子目录资产）、目录结构一致性（在盘文件＝被引用（含跨词条入站）∪已登记，否则游离）、数学形态盘点；全量凭证 `specs/001-sep-sync-pipeline/en-integrity-full.json` |
 | `biblio_audit.py` | 参考文献结构盘点与中文文献定位（ADR-0011）：条目量/链接域统计；三探针（实体解码汉字/典籍专名/作者位拼音）标出需按 ADR-0011 还原的词条与条目，供 tr-03 一校与质检定位。**已迁 `sep audit biblio`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `cnki_query.py` | 术语依据查询（ADR-0012 译名依据源）：知网系权威源（CNKI 翻译助手、术语在线）在线查询与缓存；2026-11-14 起为存量凭证通道，不再新增查询（rules/03） |
-| `term_audit.py` | 两登记册凭证审阅（specs/008 US-3）：四态判定＋维基来源排查。**已迁 `sep termbase audit`（T068，2026-12-04）**；14221 行四态与 Python 全等，JSON／MD 除日期行全等 |
+| `term_audit.py` | 两登记册凭证审阅（specs/008 US-3）：四态判定＋维基来源排查。**已迁 `sep termbase audit`（T068，2026-12-04）**；14221 行四态与 Python 全等，JSON／MD 除日期行全等。**2026-12-14 A3.1 已删**（Rust `sep termbase audit --dry-run` 承接，golden `term_audit`） |
 | `term_flow.py` | 术语落册统一流水线（specs/008）：rowspec 驱动登记册插入＋池 publish，锚点缺失不写盘。**已迁 `sep termbase flow`（T068，2026-12-04）**；登记册与池逐字节相等，缺锚点／干跑不写与 Python 同。**自 069 T032（2026-12-05）起归档只读：实写拒绝，仅留 `--dry-run`**。**2026-12-14 A3.1 已删**（Rust `sep termbase flow` 承接，golden `term_flow`） |
 | `sep termbase tbx`（Rust） | 术语表 TBX 导出／校验／迁移样本（ADR-0086／ADR-0094）。**已迁 `sep termbase tbx`（T068，2026-12-04）**；导出 9244 概念逐字节相等，校验三件 TBX 与 Python JSON 全等，样本三文件逐字节相等。**Python 版已于 T028（2026-12-05）删除** |
 | `term_harvest.py` | 候选收割（specs/008 池裁定流水线）：逐篇遍历 `en/` 提取术语/人名候选。`termhood_ok` 守卫已迁 Rust（`src/term_hood.rs`，280 例夹具全等），提取引擎待迁 |
 | `check_term_pool.py` | 候选池术语性门禁（specs/050）：I1 new 非人名不得违反 termhood_ok、I2 自动预筛可追溯。**已迁 `sep check term-pool`（T068，2026-12-04）**；本行保留至 T041 删除 Python。**2026-12-14 A3.1 已删**（Rust `sep check term-pool` 承接，golden `check_term_pool`） |
 | `term_prescreen.py` | 候选池自动预筛（specs/050）：对 new 候选打 `rejected:自动预筛-*` 并落 manifest。**已迁 `sep termbase prescreen`（T068，2026-12-04）**；280 例分类夹具与 Python 全等，写回副本池与 manifest 全等 |
-| `term_grade.py` | 候选池 A/B/C 分档提议（specs/050 §6）：只给建议档位与理由，不登记、不译名。**已迁 `sep termbase grade`（T068，2026-12-04）**；57099 条 new 分档与 Python 逐字段全等 |
+| `term_grade.py` | 候选池 A/B/C 分档提议（specs/050 §6）：只给建议档位与理由，不登记、不译名。**已迁 `sep termbase grade`（T068，2026-12-04）**；57099 条 new 分档与 Python 逐字段全等。**2026-12-14 A3.1 已删**（Rust `sep termbase grade --dry-run` 承接，golden `term_grade`） |
 | `campaign.py` | 全局统计表与批次调度（specs/005 并行设计）：a–z 批次账本（认领/阶段/断点续上），计数实时推导零漂移，多会话独立无耦合。**已迁 `sep campaign`（T068，2026-12-04）**；修 Python 根级 SUMMARY 路径失效，19 步对拍全等 |
 | `check_math_zh.py` | 译文侧公式体例门禁（021 战役，D26 接线）：C1 宏残留/C2 内侧空白/C3 不可见字符/C4 未转义 %#/C5 中文入公式/C6 裸 $/C7 未转义货币/C8 英连接语/C9 散文 `\\(` 九类；默认 C1–C6+C8 硬错误，`--strict` 加 C7/C9（check_all 与 rv-09/sg-03 任务门用 strict） |
 | `check_pairs.py` | 格式配对与一致性预检（ADR-0046，**告警级**，不进 CI）：全角括号/书名号配对与方向（序次语 N）豁免）、文内作者-年份引注与书目一致（en 书目交叉、破折号承接链）、书目键重复、节/书目/公式数量对照（zh vs en/yuanwen）、相对链接悬空、出版信息行形态、省略号六连点；输出 JSON，默认退出码 0，`--strict` 升硬 |

@@ -93,7 +93,7 @@ fn most_common(m: &Map<String, Value>) -> Vec<(String, u64)> {
     items
 }
 
-pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>) -> Envelope {
+pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) -> Envelope {
     let pool_path = pool.map_or_else(|| root.join("tasks/term-pool.json"), |p| root.join(p));
     let out_dir = out.map_or_else(|| root.join("specs/008-terminology-campaign/results"), |p| root.join(p));
     if !pool_path.is_file() {
@@ -153,9 +153,7 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>) -> Envelope {
         "bytype": Value::Object(bytype.clone()),
         "buckets": Value::Object(buckets_map.clone()),
     });
-    let _ = std::fs::create_dir_all(&out_dir);
     let jp = out_dir.join(format!("grade-{today}.json"));
-    let _ = std::fs::write(&jp, to_indent1(&manifest));
     let mut lines = vec![
         format!("# 候选池 A/B/C 分档提议 {today}"),
         String::new(),
@@ -198,12 +196,22 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>) -> Envelope {
     }
     let md = format!("{}\n", lines.join("\n"));
     let mp = out_dir.join(format!("grade-{today}.md"));
-    let _ = std::fs::write(&mp, md);
+    // dry-run：只报告不落盘（073-A3.1）；输出路径字段置 null 以保确定性
+    if !dry_run {
+        let _ = std::fs::create_dir_all(&out_dir);
+        let _ = std::fs::write(&jp, to_indent1(&manifest));
+        let _ = std::fs::write(&mp, md);
+    }
+    let (out_json, out_md) = if dry_run {
+        (Value::Null, Value::Null)
+    } else {
+        (json!(rel_display(root, &jp)), json!(rel_display(root, &mp)))
+    };
     Envelope::new("termbase.grade", EXIT_OK).with_data(json!({
         "total_new": total,
         "counts": Value::Object(counts),
-        "out_json": rel_display(root, &jp),
-        "out_md": rel_display(root, &mp),
+        "out_json": out_json,
+        "out_md": out_md,
     }))
 }
 
@@ -218,5 +226,28 @@ mod tests {
         assert_eq!(grade(&json!({"en":"Introduction","type":"topic","freq":9})).0, "C");
         assert_eq!(grade(&json!({"en":"sublime","type":"quoted","freq":5})).0, "B");
         assert_eq!(grade(&json!({"en":"John Smith","type":"person","freq":5})).0, "P");
+    }
+
+    #[test]
+    fn dry_run_reports_without_writing() {
+        // 073-A3.1：dry-run 只报告——out_* 为 null 且不落盘（golden 回放只读前提）
+        let root = std::env::temp_dir().join(format!("sep-grade-dry-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("tasks")).expect("dir");
+        std::fs::write(
+            root.join("tasks/term-pool.json"),
+            r#"{"candidates":[{"en":"realism","type":"ism","freq":5,"status":"new"}]}"#,
+        )
+        .expect("pool");
+        let env = run(&root, None, None, true);
+        let data = env.data;
+        assert_eq!(data["total_new"], 1, "{data}");
+        assert!(data["out_json"].is_null(), "{data}");
+        assert!(data["out_md"].is_null(), "{data}");
+        assert!(
+            !root.join("specs/008-terminology-campaign/results").exists(),
+            "dry-run 不得建目录或写报告"
+        );
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

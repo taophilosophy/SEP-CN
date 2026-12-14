@@ -256,6 +256,7 @@ pub fn run(
     registry2: Option<&str>,
     queries: Option<&str>,
     out: Option<&str>,
+    dry_run: bool,
 ) -> Envelope {
     let reg1: PathBuf = registry.map_or_else(|| root.join("zh/shu-yu-biao.md"), |p| root.join(p));
     let reg2: PathBuf = registry2.map_or_else(|| root.join("zh/ren-ming-biao.md"), |p| root.join(p));
@@ -401,17 +402,22 @@ pub fn run(
         );
     }
     let md = format!("{}\n", lines.join("\n"));
-    let _ = std::fs::create_dir_all(&out_dir);
     let md_path = out_dir.join(format!("audit-{today}.md"));
     let js_path = out_dir.join(format!("audit-{today}.json"));
-    write_atomic(&md_path, &md);
+    // dry-run：只报告不落盘（073-A3.1）；输出路径字段置 null 以保确定性
+    if !dry_run {
+        let _ = std::fs::create_dir_all(&out_dir);
+        write_atomic(&md_path, &md);
+    }
     let payload = json!({
         "date": today,
         "providers": providers,
         "counts": Value::Object(counts.clone()),
         "results": results,
     });
-    write_atomic(&js_path, &to_indent1(&payload));
+    if !dry_run {
+        write_atomic(&js_path, &to_indent1(&payload));
+    }
     let mut sorted: Vec<(&String, &Value)> = counts.iter().collect();
     sorted.sort_by_key(|(k, _)| k.as_str());
     let summary = sorted
@@ -427,8 +433,8 @@ pub fn run(
         "counts": counts,
         "wiki": wiki_rows,
         "summary": summary,
-        "out_md": rel_display(root, &md_path),
-        "out_json": rel_display(root, &js_path),
+        "out_md": if dry_run { Value::Null } else { json!(rel_display(root, &md_path)) },
+        "out_json": if dry_run { Value::Null } else { json!(rel_display(root, &js_path)) },
     }))
 }
 

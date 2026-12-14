@@ -618,6 +618,14 @@
 3. **验证**：`cargo test` v2 13/13；单测 **812 OK**（2 skipped 既有）、门禁 **27/27**、parity **32/32**。
 4. **累计**：A3.1 已删 **19 件**（6＋9＋4）；`tools` 根 Python 92→73。
 
+## 2026-12-14 — A3.1 第 4 批：termbase dry-run 与删 2 件
+
+1. **`--dry-run` 开关**：`termbase grade`／`termbase audit` 此前**无条件写** `specs/008-terminology-campaign/results/` 下带当日日期的报告（`audit::run` 的 `create_dir`＋两处 `write_atomic`、`grade::run` 的两处 `fs::write`），无法进 golden。`termbase/mod.rs` 两变体加 `#[arg(long = "dry-run")]`，`audit.rs`／`grade.rs` 的 `run` 加参数：dry-run 时跳过建目录与写盘，`out_md`／`out_json` 置 `null`（保输出确定性）。
+2. **单测**：`grade.rs` 加 `dry_run_reports_without_writing`（tempdir 最小池：`total_new=1`、`out_*` 为 null、不建结果目录）；`termbase` 62 例全过。
+3. **golden**：录 `term_audit`（`termbase audit --dry-run`）与 `term_grade`（`termbase grade --dry-run`）两例；**golden --all 53/53**。
+4. **删除 2 件**：`term_audit.py`、`term_grade.py`（各含测试）；`tools.md` 两行标删。
+5. **累计**：A3.1 已删 **21 件**；`tools` 根 Python 92→71。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
