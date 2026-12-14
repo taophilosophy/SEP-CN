@@ -678,9 +678,7 @@ pub fn fix_crossrefs(md: &str, cross_page: Option<&str>) -> String {
 
     let has_note = |ref_: &str| md.contains(&format!("[^{ref_}]:"));
     // 跨页基底（补充件 → 主件）；None（主件）时无定义即保留原样。
-    let cross = |r: &str| -> Option<String> {
-        cross_page.map(|s| format!("../{}/{s}.md#{r}", entry_letter(s)))
-    };
+    let cross = |r: &str| -> Option<String> { cross_page.map(|s| format!("../{}/{s}.md#{r}", entry_letter(s))) };
     let out = HREF_NOTES.replace_all(md, |caps: &regex::Captures<'_>| {
         let r = &caps[1];
         if has_note(r) {
@@ -1039,16 +1037,10 @@ mod tests {
         );
         // 本件自带定义时仍转同页脚注引用
         let md2 = "see [note 12](notes.html#note-12)\n\n[^note-12]: x";
-        assert_eq!(
-            fix_crossrefs(md2, Some("levinas")),
-            "see [^note-12]\n\n[^note-12]: x"
-        );
+        assert_eq!(fix_crossrefs(md2, Some("levinas")), "see [^note-12]\n\n[^note-12]: x");
         // HTML 表格内 href：本件定义 → `#note-N`（曾误写 `#fn-note-N`，死锚）
         let md3 = "<a href=\"notes.html#note-3\">3</a>\n\n[^note-3]: y";
-        assert_eq!(
-            fix_crossrefs(md3, None),
-            "<a href=\"#note-3\">3</a>\n\n[^note-3]: y"
-        );
+        assert_eq!(fix_crossrefs(md3, None), "<a href=\"#note-3\">3</a>\n\n[^note-3]: y");
         // HTML 表格内 href + 补充件无定义 → 跨页 href
         let md4 = "<a href=\"notes.html#note-3\">3</a>";
         assert_eq!(
