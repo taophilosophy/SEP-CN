@@ -139,11 +139,16 @@ jobs:
         with:
           tool: cargo-llvm-cov
 
-      - name: 覆盖率（行覆盖门 50%）
+      - name: 覆盖率（生成 lcov）
         working-directory: sep-core
-        run: cargo llvm-cov --locked --lcov --output-path ../coverage.lcov --fail-under-lines 50
+        run: cargo llvm-cov --locked --lcov --output-path ../coverage.lcov
+
+      - name: 覆盖率（行覆盖门 50%，打印汇总）
+        working-directory: sep-core
+        run: cargo llvm-cov report --summary-only --fail-under-lines 50
 
       - name: 上传覆盖率报告
+        if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
         with:
           name: coverage-lcov
