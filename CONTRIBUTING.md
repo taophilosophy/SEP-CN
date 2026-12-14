@@ -24,7 +24,7 @@
 ```sh
 git clone https://github.com/taophilosophy/taophilosophy.github.io
 cd taophilosophy.github.io && git submodule update --init && bun install
-cargo run --manifest-path builder/Cargo.toml -- --docs docs --out content --static static
+cargo run --manifest-path builder/Cargo.toml --bin sep-site-builder -- --docs docs --out content --static static
 zola build             # 需 Zola 0.23.6 在 PATH
 pagefind --site public  # 可选：重建搜索索引
 bun run serve          # 本地预览
