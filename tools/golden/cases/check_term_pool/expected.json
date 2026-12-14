@@ -1,0 +1,17 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "pool": "tasks/term-pool.json",
+  "candidates": 71936,
+  "manifest": "specs/008-terminology-campaign/results/prescreen-2026-11-18.json",
+  "manifest_keys": 11267,
+  "i1_ok": true,
+  "i1_count": 0,
+  "i1": [],
+  "i2_ok": true,
+  "i2_count": 0,
+  "i2": [],
+  "ok": true
+ }
+}

@@ -603,6 +603,14 @@
 4. **验证**：单测 **900 OK**（2 skipped 既有）、`sep check --all` **27/27**、`test_rust_parity` **32/32**、`golden --all` **42/42**。
 5. **剩余 38 件改造路径**：① 无 golden 件按录制脚本批量补（约 25 件，命令需确定性；带参命令须固定 fixture）；② 跨引用件先改调用方或等 A3.2 retire；③ 0 单测件（`check_doc_shape`／v2 五子项／`check_term_concepts`／`check_term_pool`／`grammar.rs` 等）需补 Rust 单测或接受 golden 即契约。
 
+## 2026-12-14 — A3.1 第 2 批：补录 9 例 golden、删 9 件对件
+
+1. **勘察（3 子代理只读）**：21 件可录制性——可录制 10、需改造 11、不可删 0。硬缺口：v2 四子项（governance／model_registry／risk_matrix／t175）**无独立子命令**（逻辑内嵌 `checks/v2.rs`，只能录聚合 `check v2`）；`termbase audit`／`termbase grade`／`task backfill` **默认写日期报告／账本且无 `--dry-run`**；`detect_updates` 缺专用夹具。
+2. **补录 9 例**：`check_images`（`--gate`，state 报告 gitignored 且幂等，`report*` 入 dynamic_fields）、`check_prose`（fixture `zh/a/action.md`）、`check_v2`（聚合门，一次覆盖五子项校验面）、`check_term_concepts`（钉 registry/concepts/since）、`check_term_pool`（钉 pool/manifest）、`qa_sample`（钉 ratio/segments）、`qchain`（state gitignored）、`stage_of`（`stage action`）、`term_flow`（`--dry-run`，wrote=false）；**golden --all 51/51**。
+3. **删除 9 件**：`check_images`、`check_prose`、`check_v2`、`check_term_concepts`、`check_term_pool`、`qa_sample`、`qchain`、`stage_of`、`term_flow`（各含测试；`check_term_pool`／`qchain` 的混合测试按类／按例修剪）；`pipeline.json` 补 `check_images`／`check_prose` 两条 `rust` 承载体；`tools.md` 七模块八行标删。
+4. **验证**：单测 **833 OK**（2 skipped 既有）、门禁 **27/27**、parity **32/32**、golden **51/51**。
+5. **剩余需改造 11 件**：v2 四子项（补 `v2.rs` 单测或新增子命令后判定）、`term_audit`／`term_grade`／`mandatory_backfill`（加 `--dry-run`／`--no-ledger` 后可录）、`detect_updates`（补夹具）、`check_tables_images`（解 `mandatory_backfill` import）、`compare`（变更分支需 `--no-write`）、`fetch_audit`（`--fix` 联网未迁）。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

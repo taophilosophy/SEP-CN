@@ -1,0 +1,15 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "term_flow",
+ "sep_command": [
+  "termbase",
+  "flow",
+  "--spec",
+  "specs/011-translation-review/results/rowspec-traditional.json",
+  "--dry-run"
+ ]
+}

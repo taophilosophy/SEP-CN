@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""term_prescreen / check_term_pool 单元测试（specs/050 治标+口径）。"""
+"""term_prescreen 单元测试（specs/050 治标+口径；check_term_pool 已随 073-A3.1 删除，契约转 golden check_term_pool）。"""
 
 import json
 import os
@@ -9,7 +9,7 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools import check_term_pool, term_prescreen
+from tools import term_prescreen
 
 
 class PrescreenClassifyTests(unittest.TestCase):
@@ -41,37 +41,6 @@ class PrescreenClassifyTests(unittest.TestCase):
         self.assertEqual(term_prescreen.classify("Künne chap", "foreign")[0], "残渣:外语残片")
         # 纯原文术语保留
         self.assertIsNone(term_prescreen.classify("Wirklichkeit", "foreign")[0])
-
-
-class CheckTermPoolGateTests(unittest.TestCase):
-    def _write(self, data):
-        f = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
-        json.dump(data, f, ensure_ascii=False)
-        f.close()
-        self.addCleanup(os.unlink, f.name)
-        return f.name
-
-    def test_green_pool(self):
-        pool = {
-            "candidates": [
-                {"en": "ontological commitment", "type": "phrase", "status": "new"},
-                {"en": "good", "type": "quoted", "status": "rejected:自动预筛-泛词:单字"},
-            ]
-        }
-        manifest = {"rejected": {"泛词:单字": ["good"]}}
-        p, m = self._write(pool), self._write(manifest)
-        self.assertEqual(check_term_pool.main(["--pool", p, "--manifest", m]), 0)
-
-    def test_regression_and_orphan_red(self):
-        pool = {
-            "candidates": [
-                {"en": "am in pain", "type": "quoted", "status": "new"},  # I1 回归
-                {"en": "rogue-term", "type": "phrase", "status": "rejected:自动预筛-泛词:单字"},  # I2 孤儿
-            ]
-        }
-        manifest = {"rejected": {"泛词:单字": ["good"]}}
-        p, m = self._write(pool), self._write(manifest)
-        self.assertEqual(check_term_pool.main(["--pool", p, "--manifest", m]), 1)
 
 
 if __name__ == "__main__":

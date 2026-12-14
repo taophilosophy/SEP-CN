@@ -1,0 +1,20 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "tbx": [],
+  "risk_matrix": [],
+  "model_registry": [],
+  "qa_scorecard": [],
+  "archive": [],
+  "retention": [],
+  "metrics": [],
+  "ai": [],
+  "postpub": [],
+  "rule_sync": [],
+  "pilot_plan": [],
+  "g5": [],
+  "closure": [],
+  "ok": true
+ }
+}

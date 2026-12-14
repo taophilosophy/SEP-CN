@@ -1,0 +1,16 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "check_term_pool",
+ "sep_command": [
+  "check",
+  "term-pool",
+  "--pool",
+  "tasks/term-pool.json",
+  "--manifest",
+  "specs/008-terminology-campaign/results/prescreen-2026-11-18.json"
+ ]
+}

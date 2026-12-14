@@ -11,7 +11,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools import axis_lib as ax  # noqa: E402
-from tools import cite_audit, grammar_audit, logic_audit, measure_audit, punct_audit, qchain, register_audit, task_ops  # noqa: E402  # noqa: E402
+from tools import cite_audit, grammar_audit, logic_audit, measure_audit, punct_audit, register_audit, task_ops  # noqa: E402  # noqa: E402
 from tools.tests.contained_io import write_text  # noqa: E402
 
 
@@ -118,10 +118,6 @@ class TestSixInstruments(unittest.TestCase):
         write_text(p, "# 样本\n\n他昨天去了图书馆，读了一本书，然后回家了。\n", self.tmp.name, newline="\n")
         rows = logic_audit.skeleton("triv", ax.read_doc(p))
         self.assertTrue(any(r["verdict"] == "trivial" for r in rows))
-
-    def test_qchain_order(self):
-        self.assertEqual([x[0] for x in qchain.ORDER], ["rv-03", "rv-04", "rv-05", "rv-06", "rv-07", "rv-08"])
-
 
 if __name__ == "__main__":
     unittest.main()

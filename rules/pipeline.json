@@ -789,6 +789,16 @@
    "path": "sep-core/src/checks/junk.rs",
    "level": "hard"
   },
+  "check_images": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/images.rs",
+   "level": "hard"
+  },
+  "check_prose": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/prose.rs",
+   "level": "hard"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",

@@ -1,0 +1,12 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "stage_of",
+ "sep_command": [
+  "stage",
+  "action"
+ ]
+}

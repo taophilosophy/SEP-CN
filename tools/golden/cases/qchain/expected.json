@@ -1,0 +1,71 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "schema": "qchain/v1",
+  "gate": false,
+  "nodes": {
+   "rv-03": {
+    "tool": "cite_audit.py",
+    "rc": 0,
+    "summary": {
+     "files": 1,
+     "items": 64,
+     "problems": 0
+    },
+    "problems": []
+   },
+   "rv-04": {
+    "tool": "logic_audit.py",
+    "rc": 0,
+    "summary": {
+     "files": 1,
+     "items": 828,
+     "problems": 0
+    },
+    "problems": []
+   },
+   "rv-05": {
+    "tool": "grammar_audit.py",
+    "rc": 0,
+    "summary": {
+     "files": 1,
+     "items": 9,
+     "problems": 0
+    },
+    "problems": []
+   },
+   "rv-06": {
+    "tool": "register_audit.py",
+    "rc": 0,
+    "summary": {
+     "files": 1,
+     "items": 6,
+     "problems": 0
+    },
+    "problems": []
+   },
+   "rv-07": {
+    "tool": "measure_audit.py",
+    "rc": 0,
+    "summary": {
+     "files": 1,
+     "items": 1,
+     "problems": 0
+    },
+    "problems": []
+   },
+   "rv-08": {
+    "tool": "punct_audit.py",
+    "rc": 0,
+    "summary": {
+     "files": 1,
+     "items": 15,
+     "problems": 0
+    },
+    "problems": []
+   }
+  },
+  "failed_nodes": 0
+ }
+}

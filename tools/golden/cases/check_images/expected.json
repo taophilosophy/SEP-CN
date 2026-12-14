@@ -1,0 +1,24 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "md_files": 3844,
+  "readable": 75,
+  "dangling": [],
+  "case": [],
+  "remote": [],
+  "absolute": [
+   [
+    "specs/008-terminology-campaign/results/audit-2026-11-19.md",
+    "/root/syzx/static/spz/jsjkx3.02.0250.001.png"
+   ]
+  ],
+  "zh_base_bad": [],
+  "asset_orphan": [],
+  "asset_mismatch": [],
+  "html_only": [],
+  "mirror_skipped": false,
+  "report": "C:\\Users\\ykla\\Documents\\SEP-CN\\state\\image-report.md",
+  "report_written": true
+ }
+}

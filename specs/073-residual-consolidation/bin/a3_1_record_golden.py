@@ -16,6 +16,15 @@ BIN = REPO / ("sep-core/target/release/sep.exe" if sys.platform == "win32" else 
 
 CASES = {
     # case 名: (sep_command argv（不含 --json）, dynamic_fields)
+    "check_images": (["check", "images", "--gate"], ["report", "report_written"]),
+    "check_prose": (["check", "prose", "zh/a/action.md"], []),
+    "check_v2": (["check", "v2"], []),
+    "check_term_concepts": (["check", "term-concepts", "--registry", "zh/shu-yu-biao.md", "--concepts", "baseline/term-concepts.md", "--since", "2026-12-01"], []),
+    "check_term_pool": (["check", "term-pool", "--pool", "tasks/term-pool.json", "--manifest", "specs/008-terminology-campaign/results/prescreen-2026-11-18.json"], []),
+    "qa_sample": (["qa-sample", "zh/a/action.md", "--min-ratio", "0.1", "--min-segments", "20"], []),
+    "qchain": (["qchain", "zh/a/action.md"], []),
+    "stage_of": (["stage", "action"], []),
+    "term_flow": (["termbase", "flow", "--spec", "specs/011-translation-review/results/rowspec-traditional.json", "--dry-run"], []),
     "check_math": (["check", "math"], []),
     "check_standard_monitor": (["check", "standard-monitor"], []),
     "check_format_closure": (["check", "format-closure", "en/a/action.md"], []),

@@ -1,0 +1,10 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "since": "2026-12-01",
+  "strict": false,
+  "missing": [],
+  "missing_count": 0
+ }
+}

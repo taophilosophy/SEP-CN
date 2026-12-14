@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "slug": "action",
+  "state": "done",
+  "stage": "4.3",
+  "derived_from": "state=done",
+  "next": null,
+  "name": "signoff.acceptance",
+  "label": "交付验收（终审；--mandate）"
+ }
+}
