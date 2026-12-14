@@ -3,13 +3,13 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 125,
-  "nontest": 66,
+  "total": 123,
+  "nontest": 65,
   "golden": 2,
-  "tests": 57,
-  "deleted": 72,
+  "tests": 56,
+  "deleted": 74,
   "rust": {
-   "ported": 45,
+   "ported": 44,
    "partial": 4,
    "missing": 4,
    "retire": 13
@@ -20,11 +20,11 @@
    "T033": 7,
    "T034": 12,
    "T035": 18,
-   "T036": 5,
+   "T036": 4,
    "T037": 5,
    "T038": 3,
    "T039": 5,
-   "T040": 59,
+   "T040": 58,
    "T041": 1
   }
  },
@@ -1177,7 +1177,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "候选预筛；2026-12-04：`sep termbase prescreen` 已迁；干跑 48774 保留／0 噪声与 Python 同；280 例分类夹具全等；写回副本池与 manifest 全等（manifest 日期 UTC）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "a179ff439",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/term_relations.py",
@@ -2043,7 +2045,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "a179ff439",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_term_tbx.py",
@@ -2174,7 +2178,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 125,
-  "deleted_entries": 72
+  "tracked": 123,
+  "deleted_entries": 74
  }
 }
