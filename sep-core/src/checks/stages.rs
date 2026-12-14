@@ -124,6 +124,15 @@ fn carrier_ok(root: &Path, pipe: &Value, name: &str) -> (bool, String) {
                 };
                 (root.join(rel).exists(), format!("aggregate:{host}"))
             }
+            // Rust 承载体（073-A3.1）：Python 对件删除后，判据由 sep-core 源码承接；
+            // 路径须在仓内且存在（命令面由 check --list-gates 另校验）。
+            "rust" => {
+                let rel = s(c, "path");
+                if rel.is_empty() || rel.split(['/', '\\']).any(|p| p == "..") {
+                    return (false, "rust:path 缺失或越界".to_string());
+                }
+                (root.join(&rel).is_file(), format!("rust:{rel}"))
+            }
             _ => (false, format!("未知 carrier kind={kind}")),
         }
     } else {

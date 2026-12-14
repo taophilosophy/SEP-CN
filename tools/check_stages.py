@@ -217,6 +217,12 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
                 return (False, "aggregate:%s（carrier 越界）" % host)
             path = os.path.join(ROOT, rel)
             return (os.path.exists(path), "aggregate:%s" % host)
+        if kind == "rust":
+            # Rust 承载体（073-A3.1）：Python 对件删除后判据由 sep-core 源码承接
+            rel = c.get("path") or ""
+            if not rel or ".." in rel.replace("\\", "/").split("/"):
+                return (False, "rust:path 缺失或越界")
+            return (os.path.isfile(os.path.join(ROOT, rel)), "rust:%s" % rel)
         return (False, "未知 carrier kind=%s" % kind)
 
     dangling_carrier = []
@@ -363,6 +369,12 @@ def _criterion_carrier(pipe, name):
             return (False, "aggregate:%s（carrier 越界）" % host)
         path = os.path.join(ROOT, rel)
         return (os.path.exists(path), "aggregate:%s" % host)
+    if kind == "rust":
+        # Rust 承载体（073-A3.1）：与 S5 `_carrier_ok` 同口径
+        rel = c.get("path") or ""
+        if not rel or ".." in rel.replace("\\", "/").split("/"):
+            return (False, "rust:path 缺失或越界")
+        return (os.path.isfile(os.path.join(ROOT, rel)), "rust:%s" % rel)
     return (False, "未知 carrier kind=%s" % kind)
 
 

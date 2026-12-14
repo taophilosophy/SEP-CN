@@ -587,6 +587,14 @@
 3. **验证**：`levinas.supplements` 1 行转跨页（目标达成）、`ibn-sina-logic` HTML 表→md 表＋`[^note-23]`、`levinas.md` 列表归一；**`sep check --all` 27/27、`test_rust_parity` 32/32（0 skipped）、en_lint 全库 0、真实 markdownlint 2,424 件 0、fidelity 0**；`cargo test` yuanwen::inline 12/12。
 4. **意义**：A0.0 登记的“四件真实 Rust 缺口”全部清零，92 件 ported Python 的删除障碍从“parity 未全等”收敛为**仅剩 A3.1 测试消费者**（67 个模块被 `tools/tests` import）。
 
+## 2026-12-14 — A3.1 测试脱钩：清点与试点
+
+1. **清点**：`bin/a3_1_import_map.py` 扫 `tools/tests`，67 个 `tools/*.py` 被 98 条引用（65 测试文件）触及；清单 `results/a3-1-import-map.tsv`。引用形态：`from tools.X import fn` 为主（直接调 Python 函数做单测）。
+2. **承载体机制扩展（关键前置）**：`pipeline.json` 的 S5／ST11 承载体此前默认按 `tools/<判据名>.py` 解析——删 py 即"承载体悬挂"。新增 `kind: "rust"`（`path` 指向 sep-core 源码，存在且不越界即解析成功；`stages.rs::carrier_ok` 与 `check_stages.py` 两处**同口径**同步）。这使 A3.1 的删除不再破坏阶段判据登记。
+3. **试点**：`check_quotes`（Rust 8 例单测＋golden `check_quotes`）与 `check_junk`（9 例单测＋golden `check_junk`）双覆盖，`git rm` 两模块＋两测试文件；`pipeline.json` 两登记（`rust` kind）、`rules/05/tools.md` 标已删；`bench_check_all.py`／`mandatory_backfill.py` 的旧路径引用属 A3.2 retire 面（bench 已含更早失效项），不阻塞。
+4. **验证**：单测 **973 OK（2 skipped 既有）**、`sep check --all` **27/27**、`test_rust_parity` **32/32**。
+5. **下一步**：余 65 模块按批次——先"单引用＋golden 覆盖"件（check_academic／check_doc_shape／check_format_closure 等约 40 件），再共享库（common／axis_lib／naming_lib／register_lib／en_patch_lib／term_pairing）与多引用件（check_terms／cite_audit／三轴）。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

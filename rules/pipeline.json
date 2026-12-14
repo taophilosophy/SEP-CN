@@ -779,6 +779,16 @@
    "rule": "errata-apply",
    "level": "hard"
   },
+  "check_quotes": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/quotes.rs",
+   "level": "hard"
+  },
+  "check_junk": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/junk.rs",
+   "level": "hard"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",

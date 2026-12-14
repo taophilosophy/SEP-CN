@@ -195,4 +195,6 @@
 
 > 2026-12-14 rev 14：**A0.0 四件真实缺口清零**——① logic／punct／register 三件 parity 收口：Python 侧三器未接 `tools/data/inspection-false-positives.json` 误报词表，`axis_lib` 新增 `FalsePositives`（与 Rust `checks::false_positives` 同判据，含 POSIX 字符类转换坑），三件双端**逐字段全等**，三处 `@unittest.skip` 解除；② 裁定 5 实施：`fix_crossrefs` 增 `cross_page`（补充件 notes 链接转跨页 `../<letter>/<slug>.md#note-N`），`#fn-note-N` 修正为 `#note-N`（Zola 实测脚注 id），补充件接入该规则，Python 同步；`levinas.supplements`／`ibn-sina-logic` 重生成验证。**`sep check --all` 27/27、`test_rust_parity` 32/32（0 skipped）、en_lint／markdownlint／fidelity 全库 0**。证据 `execution-log.md` 同日条。
 
+> 2026-12-14 rev 15：**A3.1 测试脱钩启动＋试点**——① 清点：`tools/tests` 对 67 个 `tools/*.py` 有 98 条引用（65 测试文件），清单落 `results/a3-1-import-map.tsv`（`bin/a3_1_import_map.py` 生成）；② 新增承载体 kind `rust`（`stages.rs::carrier_ok`＋`check_stages.py` 两处同口径、越界防护），使 Python 对件删除后判据由 `sep-core` 源码承接，不再依赖 `tools/<name>.py` 默认解析；③ 试点删除 `check_quotes.py`／`check_junk.py`＋两测试文件（Rust 8＋9 例单测与 golden 覆盖），`pipeline.json` 两条登记、`tools.md` 同步；**单测 973 OK（2 skipped 既有）、门禁 27/27、parity 32/32**。余 65 模块按“单引用件→共享库（common／axis_lib 等）”分批。证据 `results/a3-1-import-map.tsv`、`execution-log.md` 同日条。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
