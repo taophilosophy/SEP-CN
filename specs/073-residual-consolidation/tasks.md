@@ -210,6 +210,6 @@
 
 > 2026-12-15 rev 17：**A0.0b 完成**——台账 197 条（131 tracked＋66 deleted，0 路径差）、2 条台账外入账；a0-0-report 标历史快照；死引用 35 条／18 文件入 `results/a0-0b-deadrefs.tsv`（34 待 A3.5、1 历史注记）；`rules/05/tools.md` 计数改为 131（69／2／60）。计数 119／55／64。
 
-> 2026-12-15 rev 18：**A3.1 第 5 批（三审计器）**——`measure_audit`／`punct_audit`／`register_audit` 三件＋三测试删除；Python 单测 4／5／1 例先移植进 Rust（`checks/measure.rs`／`punct.rs`／`register.rs`，10/10 绿），golden 三例保留、`pipeline.json` 承载体 `kind=rust` 登记（level=warn）；死引用补登至 39 条。`tools/*.py` 131→128、tests 60→57。
+> 2026-12-15 rev 18：**A3.1 第 5 批（三审计器）**——`measure_audit`／`punct_audit`／`register_audit` 三件＋三测试删除；Python 单测 4／5／1 例先移植进 Rust（`checks/measure.rs`／`punct.rs`／`register.rs`，10/10 绿），golden 三例保留、`pipeline.json` 承载体 `kind=rust` 登记（level=warn）；死引用重生成 36 条。`tools/*.py` 131→125、tests 60→57、台账已删 66→72。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

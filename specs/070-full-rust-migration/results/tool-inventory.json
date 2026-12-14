@@ -3,13 +3,13 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 131,
-  "nontest": 69,
+  "total": 125,
+  "nontest": 66,
   "golden": 2,
-  "tests": 60,
-  "deleted": 66,
+  "tests": 57,
+  "deleted": 72,
   "rust": {
-   "ported": 48,
+   "ported": 45,
    "partial": 4,
    "missing": 4,
    "retire": 13
@@ -19,12 +19,12 @@
    "T032": 4,
    "T033": 7,
    "T034": 12,
-   "T035": 21,
+   "T035": 18,
    "T036": 5,
    "T037": 5,
    "T038": 3,
    "T039": 5,
-   "T040": 62,
+   "T040": 59,
    "T041": 1
   }
  },
@@ -799,7 +799,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep audit measure",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "92d1d0b1a",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/mech_audit.py",
@@ -895,7 +897,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep audit punct",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "92d1d0b1a",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/qa_sample.py",
@@ -959,7 +963,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep audit register",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "92d1d0b1a",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/register_lib.py",
@@ -1715,7 +1721,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "92d1d0b1a",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_mech_audit.py",
@@ -1781,7 +1789,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "92d1d0b1a",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_qa_sample.py",
@@ -1823,7 +1833,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "92d1d0b1a",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_register_lib.py",
@@ -2162,7 +2174,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 131,
-  "deleted_entries": 66
+  "tracked": 125,
+  "deleted_entries": 72
  }
 }

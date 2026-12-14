@@ -10,6 +10,7 @@ rules/01-repository-structure.md	71	tools/check_junk.py	历史注记（保留）
 rules/01-repository-structure.md	75	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	* **门禁双向核对**（`python tools/check_junk.py`）：跟踪清单 ∩ 白名单 + 工作区 `os.listdir` ∩ 白名单。根级散件无论被 `git add -A` 扫入还是被忽略规则遮住，一律红灯；CI 
 rules/02-style.md	122	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	上表之外，以下条款给出可判定阈值与 A 批实译判例；机检部分由 `tools/check_prose.py` 预检（告警级，登记见 [05](05/index.md)）。告警逐条人工判断后修改或豁免，机器不替代逐句校对：
 rules/02-style.md	49	tools/check_render_artifacts.py	待 A3.5 改写为 sep 等价命令	* 强调语法有效性（用户裁定 2026-10-30，ADR-0019）：**`**` 星号内侧禁空格**——`** 内容 **` 违反 CommonMark 翼规则永不渲染，页面显示裸 `**`（A 批 9 词条 237 对实测）；编号记号
+rules/02-style.md	9	tools/punct_audit.py	待 A3.5 改写为 sep 等价命令	本节下列标点体例为**条文描述**；机检判据自 ADR-0079 起归独立工序 `q6_punct_checked`（`tools/punct_audit.py`，GB/T 15834-2011 十七种标点逐种建判据，见 `specs/06
 rules/03-terminology.md	230	tools/mech_audit.py	待 A3.5 改写为 sep 等价命令	* **作业顺序**：①跑 `check_terms --docs <词条>`（必要时补 `sep termbase coverage`／`sep termbase relations`）取告警 → ②逐条定性 D1–D5 → ③D3–D5
 rules/03-terminology.md	244	tools/check_term_pool.py	待 A3.5 改写为 sep 等价命令	`type=person` 跳过（人名走人名表）。口径由 `tools/check_term_pool.py --gate` 把关（两条不变量：
 rules/04-translation-workflow.md	34	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	| tr-04 | 二校（语言） | 消除欧化句、倒装、死译，打磨口吻与流畅（含 [02](02-style.md) 反欧化条款）；通读语体，确认现代汉语学术书面语、无文言仿古、破折号未滥用、量词“一个”未滥用（[02](02-style.
@@ -17,9 +18,9 @@ rules/05/ci-workflows.md	36	tools/roundtrip_drift.py	待 A3.5 改写为 sep 等�
 rules/05/index.md	23	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* 新增门禁/工具时：先改 `sep-core/src/checks/all.rs` 的 `gates()`（`sep check --list-gates` 是唯一事实源，CI 矩阵自动跟随），再在 [tools.md](tools.md
 rules/05/index.md	25	tools/check_v2.py	待 A3.5 改写为 sep 等价命令	* 流程 v2 校验（T172–T175）：`tools/check_v2.py` 聚合 TBX、风险矩阵、模型登记、评分卡、治理与 T175 清单六项，已入 `check_all` GATES；子工具见 [tools.md](tools.
 rules/05/judgment-rights.md	20	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* **升门四件套登记（rules/08 §14，specs/040 F-10）**：每条门禁的机检谓词、预期命中数、幂等证明与一行回退登记于 `tools/check_all.py` 的 GATES 注释块；新增门禁的 PR 须附首次全量
-rules/05/tools.md	103	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	python tools/check_prose.py a/某词条.md      # 语言质量（欧化）预检（告警级，ADR-0020）
-rules/05/tools.md	104	tools/check_all.py	待 A3.5 改写为 sep 等价命令	python tools/check_all.py                    # 一键全量合规复核（收工前/推审前）
-rules/05/tools.md	106	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
+rules/05/tools.md	104	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	python tools/check_prose.py a/某词条.md      # 语言质量（欧化）预检（告警级，ADR-0020）
+rules/05/tools.md	105	tools/check_all.py	待 A3.5 改写为 sep 等价命令	python tools/check_all.py                    # 一键全量合规复核（收工前/推审前）
+rules/05/tools.md	107	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 rules/06-governance.md	12	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
 rules/06-governance.md	43	tools/clean.py	待 A3.5 改写为 sep 等价命令	6. **`script/` 为个人草稿区** （gitignore），一次性脚本与临时日志放这里；沉淀为正式工具的脚本移入 `tools/` 并登记 README；`script/tmp/` 临时文件用 `tools/clean.py` 
 rules/09-process-standard.md	136	tools/qa_sample.py	待 A3.5 改写为 sep 等价命令	* 评分卡与抽样（T173）：`rules/qa-scorecard.json`；计分 `python tools/check_qa_scorecard.py --score <findings>`；抽样 `python tools/qa_
@@ -34,7 +35,3 @@ specs/001-sep-sync-pipeline/contracts/cli.md	57	tools/compare_versions.py	待 A3
 tools/README.md	38	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 tools/README.md	40	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	python tools/check_junk.py                   # 垃圾/产物入库门禁
 tools/README.md	42	tools/clean.py	待 A3.5 改写为 sep 等价命令	python tools/clean.py                       # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）
-rules/02-style.md	9	tools/punct_audit.py	待 A3.5 改写为 sep 等价命令	本节下列标点体例为条文描述；机检判据自 ADR-0079 起归独立工序 q6_punct_checked（tools/punct_audit.py）
-rules/05/tools.md	38	tools/register_audit.py	历史注记（保留）	register_audit.py 行已标 2026-12-15 A3.1 已删
-rules/05/tools.md	39	tools/measure_audit.py	历史注记（保留）	measure_audit.py 行已标 2026-12-15 A3.1 已删
-rules/05/tools.md	40	tools/punct_audit.py	历史注记（保留）	punct_audit.py 行已标 2026-12-15 A3.1 已删

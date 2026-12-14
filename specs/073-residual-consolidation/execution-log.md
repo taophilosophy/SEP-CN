@@ -644,8 +644,8 @@
 
 1. **测试先移植**：Python 单测逐项移植至 Rust——`checks/measure.rs` 4 例（引用键不计量值、单位与空格、复数单位、非单位 token 跳过）、`checks/punct.rs` 5 例（法语撇号、段落换行、行内引号空隙、英文引号空格、汉字后半角）、`checks/register.rs` 1 例（节内句定位回指全文绝对行号）；`cargo test --lib` 三组 10/10 绿。
 2. **删除**：`git rm tools/measure_audit.py`、`punct_audit.py`、`register_audit.py` 及对应三测试；`rules/pipeline.json` 增三承载体（`kind=rust`、`level=warn`）；`rules/05/tools.md` 三行标“2026-12-15 A3.1 已删”。
-3. **死引用**：`results/a0-0b-deadrefs.tsv` 补登 4 行（rules/02 1 待 A3.5；tools.md 3 历史注记），共 39 条。
-4. **验证**：见同批提交的门禁／golden／单测结果。
+3. **死引用**：`results/a0-0b-deadrefs.tsv` 重生成 36 条（新增 rules/02 `punct_audit.py` 1 行；tools.md 三行为工具名不含 `tools/` 前缀，不入路径死引用清单）。
+4. **验证**：`cargo test --locked` 535 passed（524 lib/bin＋4 golden＋3 merkle＋4 termbase）；`sep check --all` 25/27 绿（红项 layout／junk 均因本地未跟踪根目录 `.screenshots`，与本批无关，CI 不受影响）；`sep golden --all` 52/53（唯一红 check_junk 同因 `.screenshots`）；本批三例 golden（measure／punct／register）全绿。
 
 ## 待批
 
