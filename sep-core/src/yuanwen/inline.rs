@@ -654,7 +654,9 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
 /// normalize 会把特殊表格保留为原始 HTML，表格里的 `<a href>` 不经过
 /// `link_replace`；这里对最终 md 统一处理：
 /// - `notes.html#note-N`：本件有同名脚注定义 → 同页（`href="#note-N"`／`[^note-N]`）；
-///   否则若给 `cross_page`（补充件）→ 跨页 `../<letter>/<slug>.md#note-N`；
+///   否则若给 `cross_page`（补充件）→ 跨页 `../<letter>/<slug>.md#fn-note-N`；
+///   （跨页目标是 Markdown 脚注定义，Zola `bottom_footnotes` 渲染 id 为 `fn-note-N`，
+///   实测 `public/en/l/levinas/index.html`；同页 HTML 表格内的 `#note-N` 判例见下。）
 /// - `href="../<slug>/"` / `]( ../<slug>/ )` → `../<letter>/<slug>.md`；
 /// - `href="../<letter>/<Name>.md"` 首字母大写按 `normalize_entry_slug` 归一。
 ///
@@ -678,7 +680,7 @@ pub fn fix_crossrefs(md: &str, cross_page: Option<&str>) -> String {
 
     let has_note = |ref_: &str| md.contains(&format!("[^{ref_}]:"));
     // 跨页基底（补充件 → 主件）；None（主件）时无定义即保留原样。
-    let cross = |r: &str| -> Option<String> { cross_page.map(|s| format!("../{}/{s}.md#{r}", entry_letter(s))) };
+    let cross = |r: &str| -> Option<String> { cross_page.map(|s| format!("../{}/{s}.md#fn-{r}", entry_letter(s))) };
     let out = HREF_NOTES.replace_all(md, |caps: &regex::Captures<'_>| {
         let r = &caps[1];
         if has_note(r) {
@@ -1029,11 +1031,11 @@ mod tests {
 
     #[test]
     fn notes_link_cross_page_for_supplement() {
-        // 补充件（本件无定义）：转跨页链接，锚点用 Zola 脚注 id `note-N`（非 fn-）
+        // 补充件（本件无定义）：转跨页链接，锚点用 Zola 脚注定义 id `fn-note-N`
         let md = "see [note 12](notes.html#note-12)";
         assert_eq!(
             fix_crossrefs(md, Some("levinas")),
-            "see [note 12](../l/levinas.md#note-12)"
+            "see [note 12](../l/levinas.md#fn-note-12)"
         );
         // 本件自带定义时仍转同页脚注引用
         let md2 = "see [note 12](notes.html#note-12)\n\n[^note-12]: x";
@@ -1041,11 +1043,11 @@ mod tests {
         // HTML 表格内 href：本件定义 → `#note-N`（曾误写 `#fn-note-N`，死锚）
         let md3 = "<a href=\"notes.html#note-3\">3</a>\n\n[^note-3]: y";
         assert_eq!(fix_crossrefs(md3, None), "<a href=\"#note-3\">3</a>\n\n[^note-3]: y");
-        // HTML 表格内 href + 补充件无定义 → 跨页 href
+        // HTML 表格内 href + 补充件无定义 → 跨页 href（目标为脚注定义 id fn-note-3）
         let md4 = "<a href=\"notes.html#note-3\">3</a>";
         assert_eq!(
             fix_crossrefs(md4, Some("levinas")),
-            "<a href=\"../l/levinas.md#note-3\">3</a>"
+            "<a href=\"../l/levinas.md#fn-note-3\">3</a>"
         );
     }
 }
