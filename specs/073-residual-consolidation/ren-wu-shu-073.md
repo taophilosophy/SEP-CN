@@ -2,6 +2,7 @@
 
 - 出单：2026-12-04（用户指令）
 - 状态：**任务书 rev 3（2026-12-10）；原 074 并入 I 组、原 075 并入 H 组，两号销号；只出卡、基线、补遗分析，不执行**。执行按组、按批另行批准；写库、删 Python、改 CI、改结构均属破坏性或高影响动作，须先干跑再执行。
+- rev 4 草案（2026-12-15，待用户签认）：目标面裁定为**仓内可执行面清零**（tools＋tests＋golden＋活跃 specs 脚本＋CI＋文档命令）；历史 specs .py 冻结登记、不迁 Rust。补遗新增 A0.0b（单列）与 A3.5–A3.8；计数 A 组 43、合计 119（草案）。本稿只出卡，未执行。
 - rev 3（2026-12-10 用户裁定）：① **删除口径改为“替换确认即删”**——每件 Python 的 Rust 替换件先经 **A0.0 以当前 Python 全量复核**，再通过该件验收（parity 全等／测试等价／CI 同面实跑绿），方可在同批 `git rm`；仍有 Python 消费者的，随该消费者迁移完成即删并登记依赖；不得引用移植时的旧 parity 报告；不再积压到 A3.2 批量删除。A3.2 收窄为退役项、Tier C、uv 链路与终验。② 计数口径补齐：A0.0、A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门入册，A 组 36→39，合计 108→114（与 `tasks.md` 实测一致）。本次只改卡，不执行。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
@@ -58,6 +59,19 @@
 - **验收**：“已替换未删”件 0 未复核；每件有当前 parity 证据与差异结论；每件有消费者清单与删除时点结论；未复核件不得进入“替换确认即删”流程；清单与 `git ls-files '*.py'` 可对账；不把旧 parity 报告当当前证据。
 - **证据**：`results/a0-0-*`、`git ls-files` 前后、逐件 parity 输出。
 - **依赖**：无（A 组开工先做本件）；其结论是对件删除的唯一放行依据；不阻塞 I 组（A0）与不涉及删除的只读工作。输出是 A2／A3.1／B3 对件删除的前置。
+
+### 073-A0.0b 台账与证据刷新（2026-12-15 补遗草案；单列计数）
+
+- **状态**：草案待签。不占源任务号，单列计数。
+- **目标**：把删除台账、A0.0 复核报告与当前树对齐，消除“旧报告当当前证据”；活跃文档死引用逐条有去向。
+- **任务**：
+  1. 按当前树重建 `tool-inventory.json`：195 条中 66 条已不在盘（标注删除批次与日期）、2 条台账外入账（`tests/contained_io.py`、`tests/test_check_summary_counts.py`）；现状 131 件＝69 非测试非 golden＋2 golden＋60 测试；ported 48／partial 4／missing 6（2 golden＋术语在线 4）／retire 13。
+  2. `results/a0-0-report.md` 标注“历史快照（2026-12-11）”或回写：4 件真实缺口已由 rev 14 清零、golden 已 53/53、门禁已 27/27；不得再以旧报告作当前证据。
+  3. 活跃文档死引用清单（至少含 `check_all`、`check_mulu_s`、`check_junk`、`clean`、`journal_view`、`check_term_concepts`、`roundtrip_drift`）入 `results/a0-0b-deadrefs.tsv`，逐条给去向（A3.5 改写／ADR 历史豁免／删除引用行）。
+  4. `rules/05/tools.md` 的 85／9／5／13 计数改为与台账实测一致。
+- **验收**：`git ls-files 'tools/*.py'` 与台账逐件 0 差异；a0-0-report 不再被当作当前证据；死引用 0 未登记；`tools.md` 计数与实测一致。
+- **证据**：`results/a0-0b-*.tsv`、台账 diff、报告标注。
+- **依赖**：无；A3.5 之前完成。
 
 ### 073-A0 I 组开工门（交付门）
 
@@ -147,14 +161,19 @@
 | ID | 源 | 任务 | 验收 |
 | ---- | ---- | ---- | ---- |
 | A3.0 | T068 | 伞任务：Tier A＋B 本地长期脚本全 Rust；`rules/05/tools.md` 同步；文档无 `python tools/` | Tier A＋B Python 计数 0；登记表与 `sep` 命令一一对应；T041 后复核 |
-| A3.1 | T040 | 测试迁移：77 个 `tools/tests/test_*.py`＋2 个 golden runner 迁 `cargo test`／`sep golden`；以当前 Python 测试为 oracle 逐文件对拍，迁一件、验一件、删一件（A0.0 同规） | 每个 Python 测试文件删除前有当前对拍等价证据；`cargo test` 全绿且总数不低于 309＋迁移新增；`sep golden --all` 31/31；无 Python 测试门 |
+| A3.1 | T040 | 测试与 golden 迁移：按当树实测 60 件测试（58 `test_*`＋2 辅助）分三批（单引用件→共享库→oracle 型＋辅助，即 A3.1b）；golden 53 案例中 31 件 python-oracle 换轨（A3.1c）；以当前 Python 测试为 oracle 逐文件对拍，迁一件、验一件、删一件（A0.0 同规） | 每个 Python 测试文件删除前有当前对拍等价证据；`cargo test` 全绿且总数不低于 525；`sep golden --all` 53/53 且 python 命令 0 条；无 Python 测试门 |
 | A3.2 | T041 | 残项收口与终验：13 retire（含 `tools/__init__.py`）＋6 个 T056 Tier C＋`pyproject.toml`／`uv.lock`／`uv-shadow.yml` 链路；核对 A2／A3.1 是否已按“A0.0 复核＋替换确认即删”删净（85 ported／9 partial／81 测试不在本任务重复删除） | `git ls-files 'tools/*.py'` 为空；`uv` 链路删除；未删净件逐件列原因；删除用 `git rm`，禁 `git add -f` |
 | A3.3 | T042 | 零 Python 门禁：`sep check`／`fetch`／`audit`／`termbase` 覆盖全部原命令；CI 绿 | `git ls-files 'tools/*.py'` 为空；`sep --help` 覆盖登记表；CI 实际运行绿 |
-| A3.4 | T055／T069 | CI 收口：移除 `unittest` 门；CodeQL 去 `python` 语言；白名单外无 `setup-python`／`python tools/`／内联 Python；红项演练 | 25 门全 `sep`；工作流 grep 0；红→绿演练日志；CI 时长 ≤ 基线＋20% |
+| A3.4 | T055／T069 | CI 收口：移除 `unittest` 门；CodeQL 去 `python` 语言；白名单外无 `setup-python`／`python tools/`／内联 Python；红项演练（补遗验收：`sonar.yml` 去 3 个 python 规则键；`create-pdf.yml` 豁免单独登记） | 25 门全 `sep`；工作流 grep 0；红→绿演练日志；CI 时长 ≤ 基线＋20% |
+| A3.5 | 2026-12-15 补遗 | 文档与契约命令清零：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts、`journal/README.md`、`baseline/term-concepts.md`、`.github/pull_request_template.md` 中 `python tools/…` 换 `sep` 等价；ADR 与历史 `results/` 豁免不改写；死引用随之清零 | 白名单外 `rg 'python tools/'` 0；命令抽样 ≥3 件可跑；死引用 0 未登记；证据 `results/a3-5-*` |
+| A3.6 | 2026-12-15 补遗 | specs 活跃证据脚本退役：059 `recheck`、073 `p11_triage`／`p11_reclass`／`d7_check`／`citations_ledger`、060 `nonlatin_scan`、058 `term_collision_notes`、044 `b0_scan_all`、039 `migrate_en_patches`、013 `gnd_triage`、078 `audit`、062 `phase12`、070 `t013_check` 逐件三选一（迁 `sep` 子命令／改 Rust 测试／转结果快照）；035 `entry_pdf` 随 PDF 豁免 | 活跃引用 0 或逐条豁免登记；清单与 `git ls-files 'specs/**/*.py'` 对账；证据 `results/a3-6-specs-scripts.tsv` |
+| A3.7 | 2026-12-15 补遗（用户裁定） | 历史 specs .py 冻结登记：约 446 件一次性脚本（058 178／021 46 等）不迁 Rust、不进删除面；建 `results/py-history-manifest.tsv`（路径／sha256／所属规格／用途／最后引用日期）；口径写入 `rules/05/tools.md` | 0 漏登；manifest 与 `git ls-files` 可对账；历史脚本不得再被当活跃证据引用 |
+| A3.8 | 2026-12-15 补遗 | 零 Python 防复发门：新增 `sep check python-zero`（判据：`tools/*.py`＝0；`specs/**/*.py` ⊆ 冻结清单；活跃文档 python 引用 0；白名单：ADR／历史 results／`create-pdf`）；计入 `--list-gates`；规则写明禁止新增 .py | 门可红可绿＋3 反例；`--list-gates` 与实现一致；CI 矩阵自动纳入；证据 `results/a3-8-*` |
 
 - **依赖**：A3.1→A3.2→A3.3；A3.4 等 A3.1（unittest 门最后移除）；`create-pdf.yml` 按 2026-12-03 裁定豁免。
 - **证据**：`results/a3-*`、`git ls-files`、CI 运行记录、红项演练日志。
 - **注意**：先补后删（ADR-0107）不变；删的时点按 2026-12-10 用户裁定改为“A0.0 复核＋替换确认即删”——每件 Python 先经 A0.0 以当前 Python 重跑差异复核，再由该件 Rust 替换通过本件验收（parity 全等／测试等价／CI 同面实跑绿）后同批 `git rm`，不再归拢 A3.2；仍有 Python 消费者的，随该消费者迁移完成即删并登记依赖；T037 留项单独列明。禁在替换未验收或 A0.0 未复核前删除，禁为清零降判据。
+- **补遗口径（rev 4 草案，2026-12-15）**：A3.1 原“77 测试”为旧口径，实测 60 件（58 `test_*`＋2 辅助），按 `results/a3-1-import-map.tsv` 分三批（单引用件→共享库→oracle 型＋辅助），即 A3.1b；golden 53 案例中 31 件以 Python 为 oracle（其中 5 例所指工具已删），换轨归 A3.1c，验收为 `golden --all` 53/53 且 `meta.json` 中 python 命令 0 条。A3.4 补遗验收见其行注。
 
 ### 073-A4 Rust 工程治理残项（源 070-T064–T067）
 
@@ -617,10 +636,11 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 
 | 组 | 执行单元 | 说明 |
 | ---- | ----: | ---- |
-| A | 39 | A0 1＋A1 10＋A2 12（含 A2.2b／A2.3b／A2.5b 三 lint 门）＋A3 5＋A4 4＋A5 7 |
-| A0.0 | 1 | 存量 Python 替换差异复核（2026-12-10 用户指令；单列，不计入 A 组 39） |
-| A0b | 1 | 壳站 CI 全绿（2026-12-08 用户指令；单列，不计入 A 组 39） |
-| A0c | 1 | 部署触发链改造（2026-12-09 用户指令；单列，不计入 A 组 39） |
+| A | 43 | A0 1＋A1 10＋A2 12（含 A2.2b／A2.3b／A2.5b 三 lint 门）＋A3 9（原 5＋A3.5–A3.8 补遗）＋A4 4＋A5 7 |
+| A0.0 | 1 | 存量 Python 替换差异复核（2026-12-10 用户指令；单列，不计入 A 组 43） |
+| A0.0b | 1 | 台账与证据刷新（2026-12-15 补遗草案；单列，不计入 A 组 43） |
+| A0b | 1 | 壳站 CI 全绿（2026-12-08 用户指令；单列，不计入 A 组 43） |
+| A0c | 1 | 部署触发链改造（2026-12-09 用户指令；单列，不计入 A 组 43） |
 | B | 5 | B1–B5 |
 | C | 3 | C1–C3 |
 | D | 7 | D1–D7 |
@@ -630,9 +650,9 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 | H | 4 | H1–H4（H0 已完成，不计） |
 | I | 35 | I0＋27 波＋I28＋I29–I33＋I34 |
 | Z | 8 | Z1–Z8 |
-| **合计** | **114** | 108＋A0.0＋A0b＋A0c＋三 lint 门；T068 为伞任务，与 A2／A3 重叠计数 |
+| **合计** | **119** | 114＋A3.5–A3.8 四单元＋A0.0b 单列；T068 为伞任务，与 A2／A3 重叠计数 |
 
-- 源任务映射：070 未完成 30 项＋071 未完成 36 项＋原 074 35 单元＋原 075 3 批次＝104 项；另设 A0／A1.10／E5／H4／Z7 等收口单元，合计 108；再计入 A0.0／A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门，合计 114（T068 伞任务只计一次）。
+- 源任务映射：070 未完成 30 项＋071 未完成 36 项＋原 074 35 单元＋原 075 3 批次＝104 项；另设 A0／A1.10／E5／H4／Z7 等收口单元，合计 108；再计入 A0.0／A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门，合计 114（T068 伞任务只计一次）。rev 4 草案（2026-12-15）再增 A0.0b 与 A3.5–A3.8，合计 119；A0.0／A0.0b 单列，A 组为 43。
 - 批次：A 组按 A0.0→A1→A2→A5→A3→A4 分 6 批（A0.0 为删除前置）；B 组 5 批；C／D／E／F／G／H 各按任务分批；I 组按 8 批（P0＋6 大节＋8 中节＋8 小节＋W2＋W4＋回传）；Z 组 1 批＋Z7 复算 1 批。具体批次在 `plan.md`。A3.2 只作残项收口与终验，不再承担批量删除。
 - 检查点：A0.0、A0、A2.7、A3.2、A5.7、B1／B3／B5、D7、E5、F3、G2、H4、I34、Z3、Z7。
 

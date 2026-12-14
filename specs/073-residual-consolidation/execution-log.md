@@ -626,10 +626,17 @@
 4. **删除 2 件**：`term_audit.py`、`term_grade.py`（各含测试）；`tools.md` 两行标删。
 5. **累计**：A3.1 已删 **21 件**；`tools` 根 Python 92→71。
 
+## 2026-12-15 — A 组复核与补遗草案（待用户签认）
+
+1. **复核（只读）**：`sep check --all` 27/27（193s；`unittest` 门 164s 占 85%）、`cargo test --locked` 525 passed、`golden --all` 53/53；`tools/*.py` 131（69 非测试非 golden＋2 golden＋60 测试）、`*.py` 591（specs 460）。4 个子代理并行只读审计（用户当轮批准），主代理独立复算关键数字。
+2. **发现**：台账 195 条中 66 条已删未销、2 条台账外；tasks.md A 组“29／10”混入 A0.0 与 A2.3c，实际 27 完成／12 未勾（含 A2.8 留项、A3.0 伞任务）；表脚 55／59 与行和 56／58 不符；`a0-0-report.md` 仍记 4 缺口待修（rev 14 已清零）；golden 53 案例中 31 件以 Python 为 oracle（5 例所指工具已删）；活跃文档多处死引用（`check_all`／`check_mulu_s`／`check_junk`／`clean`／`journal_view`／`check_term_concepts`／`roundtrip_drift`）。
+3. **补遗草案（未执行，待签）**：A0.0b 台账与证据刷新（单列）；A3.5 文档与契约命令清零；A3.6 specs 活跃证据脚本退役（14 件）；A3.7 历史 specs .py 冻结登记（约 446 件，用户裁定不迁 Rust）；A3.8 零 Python 防复发门；A3.4 增补 CI Python 面验收。计数草案 A 43、合计 119（54 完成／65 剩余）。
+4. **口径修正（待签后生效）**：A0.0／A2.3c 不计入 A 组完成数；A2.8 留项、A3.0 伞任务计入剩余；`tasks.md` rev 16 与任务书 rev 4 草案同步。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
 - DC-1／DC-2／DC-3、T050、shared 归属句、`bundle` 落点、任务账契约仍待裁。
 - T037 术语在线四件待有效会话恢复后复评；A4.3 的 4 周净构需日历时间。
 - 0124／0125 MathJax 口径互斥待裁。
-- 转换器对件删除待 A3.1 测试迁移与 en/ 全量归一决策；四件真实缺口待修（logic／punct／register audit、check_terms）。
+- 转换器对件删除待 A3.1 测试迁移与 en/ 全量归一决策；四件真实缺口已按 rev 14 清零（logic／punct／register audit、check_terms）。
