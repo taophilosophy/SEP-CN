@@ -1,0 +1,10 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "emitted": 1876,
+  "groups": 820,
+  "skipped": 16,
+  "up_to_date": true
+ }
+}

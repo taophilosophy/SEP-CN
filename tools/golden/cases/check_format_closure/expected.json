@@ -1,0 +1,11 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "files": [
+   "en/a/action.md"
+  ],
+  "issues": [],
+  "pass": true
+ }
+}

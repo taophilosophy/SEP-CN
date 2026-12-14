@@ -595,6 +595,14 @@
 4. **验证**：单测 **973 OK（2 skipped 既有）**、`sep check --all` **27/27**、`test_rust_parity` **32/32**。
 5. **下一步**：余 65 模块按批次——先"单引用＋golden 覆盖"件（check_academic／check_doc_shape／check_format_closure 等约 40 件），再共享库（common／axis_lib／naming_lib／register_lib／en_patch_lib／term_pairing）与多引用件（check_terms／cite_audit／三轴）。
 
+## 2026-12-14 — A3.1 第 1 批删除（6 件）与勘察修正
+
+1. **勘察（3 子代理只读，用户当轮批准）**：44 件中**严格五条件**（Rust cmd＋单测＋golden＋测试 1:1＋无跨引用）达标仅 `clean` 1 件；3 件不可删（`check_qa_scorecard` 的 `score()` 无 Rust 对应、`fetch_audit` 的 `--fix` 联网补抓未迁、`check_doc_shape` 被 `check_stages` import）；其余 39 件“需改造”——主因 **无 golden（约 25 件）**、跨引用未解（5 件：progress←mandatory_backfill、registry_azsort←tl_browser_batch、task_ops←wipe_translations、term_harvest←3 py、grammar_audit←qchain/task_ops 子进程）、测试非 1:1 或 Rust 0 单测。
+2. **golden 补录（解锁主路径）**：新增 `bin/a3_1_record_golden.py`（sep_command→meta.json＋expected.json；`sep golden` 只需 `sep_command`／`compare_mode`／`dynamic_fields`）。补录 5 例：`check_math`、`check_standard_monitor`、`check_format_closure`（须固定输入 `en/a/action.md`）、`mech_audit`（须 slug `action`）、`gen_en_summary`（`--check`）；**golden --all 42/42**。
+3. **删除 6 件**：`clean`、`check_math`、`check_standard_monitor`、`check_format_closure`、`mech_audit`、`gen_en_summary`（各含测试文件；`clean`／`check_math`／`mech_audit`／`gen_en_summary` 的 `tools.md` 行标删；`check_standard_monitor`／`check_format_closure` 无独立行）。
+4. **验证**：单测 **900 OK**（2 skipped 既有）、`sep check --all` **27/27**、`test_rust_parity` **32/32**、`golden --all` **42/42**。
+5. **剩余 38 件改造路径**：① 无 golden 件按录制脚本批量补（约 25 件，命令需确定性；带参命令须固定 fixture）；② 跨引用件先改调用方或等 A3.2 retire；③ 0 单测件（`check_doc_shape`／v2 五子项／`check_term_concepts`／`check_term_pool`／`grammar.rs` 等）需补 Rust 单测或接受 golden 即契约。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

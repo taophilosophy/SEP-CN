@@ -1,0 +1,13 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "check_format_closure",
+ "sep_command": [
+  "check",
+  "format-closure",
+  "en/a/action.md"
+ ]
+}

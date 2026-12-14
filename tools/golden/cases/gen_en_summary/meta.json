@@ -1,0 +1,13 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "gen_en_summary",
+ "sep_command": [
+  "check",
+  "gen-en-summary",
+  "--check"
+ ]
+}

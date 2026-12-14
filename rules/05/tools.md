@@ -53,8 +53,8 @@
 | `term_pairing.py` | 审定引用配对判据共享实现（ADR-0088）：**已全量迁 Rust（T068，2026-12-04）**——索引构建 `sep registry pair-index`（四部全等）；分类判定（classify／needs_pairing／库名如实）已接线 `sep check terms`，五份告警清单与 Python 输出逐字节一致；本行保留至 T041 删除 Python |
 | `sep termbase tbx`（Rust） | 术语导出 TBX Core（DCT 风格）：GB/T 44227-2024（MOD ISO 30042:2019），只读 `shu-yu-biao.md`＋`baseline/term-concepts.md`、确定性排序、XML 良构；`--out` 落盘（ADR-0086 §10.6）。Python 版已于 T028（2026-12-05）删除 |
 | `register_lib.py` | 登记册共享解析/折叠库（specs/033）：键折叠三口径唯一实现——A `norm_key_quote`（引号折叠，登记册↔正文比对）、B `norm_key`（基础折叠，候选/凭证/核销）、C `fold_nfd`（azsort 节内排序内层，禁改）；行解析 `split_row`/`is_data_row`/`parse_registry*` 与 A–Z 分节 `bucket_of`；消费方（check_terms/registry_azsort/term_*）一律引用，禁再复制函数体。**已全量迁 Rust（073-A2.1，2026-12-05）**：`termbase::fold`＋`registry_azsort`＋`termbase::md` 覆盖；仅测试 API 随库删除；本行保留至 T041 删除 Python |
-| `mech_audit.py` | 机械替换回溯审计（specs/031，ADR-0048 决策 4/7）：对指定词条历次修复 commit 逐行 diff 分类 `pure`（仅标点变动）/`conn`（≤4 字小块）/`susp`（相似 0.85–0.95），**只产候选不作定性**；`--since`、`--marker`、`--out`（默认 `state/mech-audit-latest.json`） |
-| `check_math.py` | 数学保真门禁（2026-10-27 裁定）：原始 HTML 每条公式内容必须原样出现在 yuanwen 产物；占位符残留、行内 `$` 失衡为硬错误（退出码 1） |
+| `mech_audit.py` | 机械替换回溯审计（specs/031，ADR-0048 决策 4/7）：对指定词条历次修复 commit 逐行 diff 分类 `pure`（仅标点变动）/`conn`（≤4 字小块）/`susp`（相似 0.85–0.95），**只产候选不作定性**；`--since`、`--marker`、`--out`（默认 `state/mech-audit-latest.json`）。**2026-12-14 A3.1 已删**（Rust `sep mech-audit` 承接，13 单测＋golden `mech_audit`） |
+| `check_math.py` | 数学保真门禁（2026-10-27 裁定）：原始 HTML 每条公式内容必须原样出现在 yuanwen 产物；占位符残留、行内 `$` 失衡为硬错误（退出码 1）。**2026-12-14 A3.1 已删**（Rust `sep check math` 承接，4 单测＋golden `check_math`） |
 | `check_doc_size.py` | 单体文件大小门禁（ADR-0004）：叙事/规则/规格类 md 超 1000 行或 100KB 即退出码 1；约束性规则 `rules/0X.md` 超 300 行或 30KB 须拆 `rules/0X/` 目录（`rules/05` 为本规则 2026-11-19 拆分实例）；登记册与生成物豁免 |
 | `check_doc_shape.py` | 文档形态三件套门禁（ADR-0092）：`specs/<NNN>-*` 必有 `spec.md`；有 `tasks.md` 则须有 `plan.md`；规则头部禁手写 `applies_to`；`pipeline.json` 判据 owner 与承载体完整；只读，`--json` 出机读 |
 | `check_academic.py` | 哲学学术规范门禁（rules/07、specs/003）：非存根词条的参考文献/学术工具/译注/脚注配对、任务版本钉；`--docs <路径>...` 定点、`--strict` 告警升硬；CI 无 `en/` 原始包时注号定义（`note-*`）的补充材料跨文件引用无从核对，降级 `orphan-def-unverified` 告警（本地 `check_all` 有 en/ 时照常硬拦） |
@@ -77,7 +77,7 @@
 | `check_layout.py` | 目录布局一致性门禁（ADR-0067）：`rules/layout.json` 为唯一事实源，L1 根⊆声明／L2 `rules/01` 表≡源（双向）／L3 容器有索引或写明理由的 `index_exempt`／L4 specs 容器 schema（必需 `spec.md`、禁 `tmp/`、规格根禁 JSON、`execution-log` 两形态不并存）；只读，`--json` 出机读 |
 | `spec_index.py` | 生成 `specs/README.md` 索引（ADR-0067，生成物不手改）；`--check` 只校验一致性（CI 可用） |
 | `indep_review.py` | 形态横向清账扫描器（ADR-0047，rv-09 前置独立步骤，**告警级**，不进 CI）：六类判据 `bib-heading-form`（参考文献节名正典，W7）、`pubinfo-form`（出版信息行形态＋与 en 源有无一致，W8）、`bib-subsection`（文献分类子标题丢失）、`style`（check_style 全则，O1）、`quote-adjacent`（引号↔西文邻接，O2，脚注键/链接/转写撇号已遮蔽）、`pairs`（ADR-0046 七则）；默认只扫已译集合，`--letter` 分字头、`--class` 单类、`--all-files` 含存根、`--classes` 列判据 |
-| `clean.py` | 本地垃圾清理器：默认／`--check` 只读列出目标（有垃圾退 0）；`--check --strict` 仅在保护件缺失或目标越界时退 1；`--go` 删除未跟踪缓存与临时文件（不触碰跟踪文件，跳过 .git/node_modules/en/html/baseline/script 等保护目录）；已入 `check_all` 的 clean 门禁 |
+| `clean.py` | 本地垃圾清理器：默认／`--check` 只读列出目标（有垃圾退 0）；`--check --strict` 仅在保护件缺失或目标越界时退 1；`--go` 删除未跟踪缓存与临时文件（不触碰跟踪文件，跳过 .git/node_modules/en/html/baseline/script 等保护目录）；已入 `check_all` 的 clean 门禁。**2026-12-14 A3.1 已删**（Rust `sep clean` 承接，10 单测＋golden `clean_check`） |
 | `progress.py` | 生成 `PROGRESS.md` 进度汇总（自动生成，不手改）；含二维账与“账实不符”行（引用 `check_taskfile_invariant`） |
 | `check_taskfile_invariant.py` | 任务账本↔译文一致性（specs/051，2026-11-19 起**严格档入 CI**）：I1 `cleared` ⟹ 译文仅 H1；I2 有正文 ⟹ journal 至少一个 `pass`；另列 `zh-doc-missing`／`maintenance-doc-missing` |
 | `mandatory_backfill.py` | 强制集回补（specs/052/ADR-0075）：按现行判据重算 ex-04/rv-01/rv-02，记 pass/fail；状态不迁移，fail 即停。**暂缓迁 Rust（2026-12-04）**：依赖 `check_terms --docs` 定点模式，该模式仍为 Python（T091） |
@@ -88,7 +88,7 @@
 | `term_coverage.py` / `term_relations.py` | 术语落地全覆盖核验与三表关系审计（specs/008 常态流程；只报告不修改，告警走 rules/03 三出口）。**两者均已迁（T068，2026-12-04）**：`term_coverage`→`sep termbase coverage`（按 `zh/<letter>/<slug>` 解析，修 Python 根级 `[a-z1]/` 失效；14 词条／677 缺口全等）；`term_relations`→`sep termbase relations`（75 行报告逐行全等；报告头日期取 UTC，本地 00:00–08:00 会与 Python 本地日期差一日） |
 | `term_flow.py` | 术语落册统一流水线（rowspec 驱动幂等落册，specs/008）。**自 069 T032 起归档只读（仅 `--dry-run`）** |
 | `registry_azsort.py` | 登记册 A–Z 分节重排（行序守恒门＋幂等，specs/033 消费方）。**已迁 `sep registry azsort`（T068，2026-12-04）**；迁移中发现并修正 Python 侧人名册判定 bug（`basename(path) == PERSON_FILE` 恒假，会把人名表按术语表头重写）；本行保留至 T041 删除 Python |
-| `gen_en_summary.py` | 生成 GitBook 英文空间 TOC `en/SUMMARY-en.md`（ADR-0056，生成物不手改）；`--check` 只校验（已并入 `check_catalog_network.py` 的 G2 门） |
+| `gen_en_summary.py` | 生成 GitBook 英文空间 TOC `en/SUMMARY-en.md`（ADR-0056，生成物不手改）；`--check` 只校验（已并入 `check_catalog_network.py` 的 G2 门）。**2026-12-14 A3.1 已删**（Rust `sep check gen-en-summary` 承接，golden `gen_en_summary`） |
 | `en_patch_lib.py` | 补丁池唯一解析实现（目录正本三律＋C2 准入谓词＋`origin` 出处二分类，ADR-0062/0063/0085；消费方＝yuanwen.py/check_en_patches.py） |
 | `common.py` | 管线共享库（UTF-8 读写＋写后读回核验、SHA-256、SUMMARY 三级 zh_doc 匹配；非 CLI）。**大部分已由 Rust std／sha2／serde 承接（073-A2.1，2026-12-05）**；`find_zh_doc`／`zh_doc_from_lines` 挂 A2.5；本行保留至 T041 删除 Python |
 | `compose_from_ledger.py` | 【已废弃留档】旧布局（tasks/h/）账本拼装器（specs/040 F-25） |
