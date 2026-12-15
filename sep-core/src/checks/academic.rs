@@ -586,30 +586,32 @@ fn check_footnotes(
     }
 }
 
-fn step_matches(value: &str, expected: &[&str], aliases: &HashSet<String>) -> bool {
-    aliases.contains(value) && expected.contains(&value)
+fn step_matches(value: &str, expected: &[&str], aliases: &HashMap<String, String>) -> bool {
+    let canonical = aliases.get(value).map(String::as_str).unwrap_or(value);
+    expected.contains(&canonical)
 }
 
-fn load_naming(root: &Path) -> HashSet<String> {
+fn load_naming(root: &Path) -> HashMap<String, String> {
     let path = root.join("rules").join("naming.json");
     let Some(text) = read_text(&path) else {
-        return HashSet::new();
+        return HashMap::new();
     };
     let Ok(v) = serde_json::from_str::<serde_json::Value>(&text) else {
-        return HashSet::new();
+        return HashMap::new();
     };
-    let mut aliases = HashSet::new();
+    let mut aliases = HashMap::new();
     if let Some(nodes) = v.get("nodes").and_then(|x| x.as_array()) {
         for node in nodes {
-            if let Some(id) = node.get("identifier").and_then(|x| x.as_str()) {
-                aliases.insert(id.to_string());
-            }
+            let Some(id) = node.get("identifier").and_then(|x| x.as_str()) else {
+                continue;
+            };
+            aliases.insert(id.to_string(), id.to_string());
             if let Some(name) = node.get("name").and_then(|x| x.as_str()) {
-                aliases.insert(name.to_string());
+                aliases.insert(name.to_string(), id.to_string());
             }
             for a in node.get("aliases").and_then(|x| x.as_array()).into_iter().flatten() {
                 if let Some(a) = a.as_str() {
-                    aliases.insert(a.to_string());
+                    aliases.insert(a.to_string(), id.to_string());
                 }
             }
         }
@@ -622,7 +624,7 @@ fn check_tasks(
     hard: &mut Vec<String>,
     warns: &mut Vec<String>,
     records: &[serde_json::Value],
-    aliases: &HashSet<String>,
+    aliases: &HashMap<String, String>,
 ) -> usize {
     let tasks_dir = root.join("tasks");
     if !tasks_dir.is_dir() {
@@ -1026,6 +1028,9 @@ mod tests {
         copy_dir(&src, &root);
         fs::create_dir_all(root.join("baseline")).unwrap();
         fs::copy(root.join("baseline.json"), root.join("baseline/entries.json")).unwrap();
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
+        fs::create_dir_all(root.join("rules")).unwrap();
+        fs::copy(repo.join("rules/naming.json"), root.join("rules/naming.json")).unwrap();
         root
     }
 
@@ -1080,6 +1085,124 @@ mod tests {
         let env = run(&root, None, true);
         let hard = strings(&env, "hard").join("\n");
         assert!(hard.contains("biblio-missing"), "{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn pubinfo_entries_and_dates() {
+        let root = fixture("pubinfo");
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        assert!(hard.contains("[pubinfo-missing] argument/beta-li-si.md"), "{hard}");
+        assert!(
+            hard.contains("[pubinfo-mismatch] argument/epsilon-wang-wu.md"),
+            "{hard}"
+        );
+        assert!(hard.contains("2002 年 4 月 10 日"), "{hard}");
+        assert!(hard.contains("2003 年 4 月 10 日"), "{hard}");
+        assert_eq!(hard.lines().filter(|l| l.contains("[pubinfo-missing]")).count(), 1);
+        assert_eq!(hard.lines().filter(|l| l.contains("[pubinfo-mismatch]")).count(), 1);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn footnote_orphans_and_unverified_note_defs() {
+        let root = fixture("footnote");
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        let warns = strings(&env, "warnings").join("\n");
+        assert!(hard.contains("[orphan-ref] argument/delta-doc.md"), "{hard}");
+        assert!(hard.contains("[orphan-def] argument/delta-doc.md"), "{hard}");
+        assert!(hard.contains("[^k2]"), "{hard}");
+        assert!(hard.contains("[^k3]"), "{hard}");
+        assert!(
+            warns.contains("[orphan-def-unverified] argument/eta-notes.md"),
+            "{warns}"
+        );
+        assert!(warns.contains("[^note-7]"), "{warns}");
+        assert!(!hard.contains("[orphan-def] argument/eta-notes.md"), "{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn task_pin_and_evidence_reported() {
+        let root = fixture("task");
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        assert!(hard.contains("[task-pin-missing]"), "{hard}");
+        assert!(hard.contains("archive_edition"), "{hard}");
+        assert!(hard.contains("[task-evidence-missing]"), "{hard}");
+        assert!(hard.contains("步骤 s2"), "{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn stub_inflight_and_scaffold_skips() {
+        let root = fixture("stats");
+        let env = run(&root, None, false);
+        assert_eq!(env.data["stats"]["stub"], 1);
+        assert_eq!(env.data["stats"]["inflight"], 3);
+        let joined = format!(
+            "{}\n{}",
+            strings(&env, "hard").join("\n"),
+            strings(&env, "warnings").join("\n")
+        );
+        for needle in [
+            "[biblio-missing] argument/theta-inflight.md",
+            "[orphan-ref] argument/theta-inflight.md",
+            "[scholar-tools-missing] argument/theta-inflight.md",
+            "_batch_prompts",
+            "_workspace_note",
+            "routine-drift",
+        ] {
+            assert!(!joined.contains(needle), "不应出现 {needle}：{joined}");
+        }
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn done_entry_tail_still_enforced() {
+        let root = fixture("done");
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        let warns = strings(&env, "warnings").join("\n");
+        assert!(
+            format!("{hard}\n{warns}").contains("[biblio-missing] argument/zeta-done.md"),
+            "{hard}\n{warns}"
+        );
+        assert!(hard.contains("[orphan-ref] argument/zeta-done.md"), "{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn docs_mode_clean_and_missing_file() {
+        let root = fixture("docs");
+        let clean = root.join("argument/alpha-zhang-san.md");
+        let env = run(&root, Some(&[clean.to_string_lossy().to_string()]), false);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert!(strings(&env, "hard").is_empty());
+        let env = run(&root, Some(&["argument/no-such.md".into()]), false);
+        assert_eq!(env.exit_code, 2);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn style_attest_cutoff_and_exemptions() {
+        let root = fixture("attest");
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        let lines: Vec<&str> = hard
+            .lines()
+            .filter(|l| l.contains("task-style-attest") && l.contains("attest-cutoff"))
+            .collect();
+        assert_eq!(lines.len(), 1, "{hard}");
+        assert!(lines[0].contains("步骤 r1"), "{hard}");
+        assert!(!hard.contains("attest-cutoff.json 步骤 s2"), "{hard}");
+        assert!(!hard.contains("[task-style-attest] tasks/t/attest-ok.json"), "{hard}");
+        assert!(
+            !hard.contains("[task-style-attest] tasks/t/attest-pre-done.json"),
+            "{hard}"
+        );
         let _ = fs::remove_dir_all(&root);
     }
 }

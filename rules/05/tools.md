@@ -58,7 +58,7 @@
 | `check_math.py` | 数学保真门禁（2026-10-27 裁定）：原始 HTML 每条公式内容必须原样出现在 yuanwen 产物；占位符残留、行内 `$` 失衡为硬错误（退出码 1）。**2026-12-14 A3.1 已删**（Rust `sep check math` 承接，4 单测＋golden `check_math`） |
 | `check_doc_size.py` | 单体文件大小门禁（ADR-0004）：叙事/规则/规格类 md 超 1000 行或 100KB 即退出码 1；约束性规则 `rules/0X.md` 超 300 行或 30KB 须拆 `rules/0X/` 目录（`rules/05` 为本规则 2026-11-19 拆分实例）；登记册与生成物豁免 |
 | `check_doc_shape.py` | 文档形态三件套门禁（ADR-0092）：`specs/<NNN>-*` 必有 `spec.md`；有 `tasks.md` 则须有 `plan.md`；规则头部禁手写 `applies_to`；`pipeline.json` 判据 owner 与承载体完整；只读，`--json` 出机读 |
-| `check_academic.py` | 哲学学术规范门禁（rules/07、specs/003）：非存根词条的参考文献/学术工具/译注/脚注配对、任务版本钉；`--docs <路径>...` 定点、`--strict` 告警升硬；CI 无 `en/` 原始包时注号定义（`note-*`）的补充材料跨文件引用无从核对，降级 `orphan-def-unverified` 告警（本地 `check_all` 有 en/ 时照常硬拦） |
+| `check_academic.py` | 哲学学术规范门禁（rules/07、specs/003）：非存根词条的参考文献/学术工具/译注/脚注配对、任务版本钉；`--docs <路径>...` 定点、`--strict` 告警升硬；CI 无 `en/` 原始包时注号定义（`note-*`）的补充材料跨文件引用无从核对，降级 `orphan-def-unverified` 告警（本地 `check_all` 有 en/ 时照常硬拦）。**2026-12-15 A3.1 已删**（Rust `sep check academic` 承接＋单测 10 例＋golden 两例；补修步骤别名解析缺口） |
 | `compare.py` | 段落级变更比较（spec 001 US-3）：抓取英文源最新快照（不覆盖 en/ 基线）与基线比较，节级 added/removed/moved + 段落级 diff，映射中文文档与节行号；无 zh_doc 标注待建任务 |
 | `fetch_audit.py` | 抓取完整性主动闭环：校验每词条包内全部被引用资产在包内，缺件自动补抓（404=缺省件登记）；引用闭包迭代至不动点（一切形如文件名的裸引用皆词条资产——页面/图片/词条自有 js/css/媒体；注释剥离＋实体反解后统计，与浏览器语义一致） |
 | `en_integrity.py` | 英文镜像逐词条深度复核（纯离线）：页面真实性（SEP 签名/截断/零字节）、引用闭包按上游 URL 语义解析（大小写精确、跨词条与子目录资产）、目录结构一致性（在盘文件＝被引用（含跨词条入站）∪已登记，否则游离）、数学形态盘点；全量凭证 `specs/001-sep-sync-pipeline/en-integrity-full.json`。**2026-12-15 A3.1 已删**（Rust `sep check en-integrity` 承接＋单测 16 例＋golden `en_integrity`） |
@@ -106,7 +106,7 @@
   python tools/check_summary.py                # 目录结构审计（门禁）
   python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
   python tools/check_doc_size.py             # 单体文件大小（门禁）
-  python tools/check_academic.py --docs a/某词条.md --strict   # 学术规范定点（rv-09/sg-03 校次）
+  sep check academic --docs a/某词条.md --strict   # 学术规范定点（rv-09/sg-03 校次）
   python tools/compare.py <slug>               # 段落级变更比较（更新任务输入，spec 001 US-3）
   python tools/baseline_audit.py [slug...]     # 基线完整性（需本地 en/ 原始物，不进 CI）
   python tools/progress.py                     # 重新生成 PROGRESS.md

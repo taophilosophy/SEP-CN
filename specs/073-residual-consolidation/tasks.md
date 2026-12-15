@@ -224,4 +224,6 @@
 
 > 2026-12-15 rev 24：**A3.1 第 11 批（en_integrity）**——18 例 Python 单测迁 Rust（新增 8 例：clean counts、case／missing、cross／unmirrored、orphans／registered／fetched、comments／subdir／not-sep、suspect／truncated／nested／empty、inbound、default-absent），`checks/en_integrity.rs` 16 例全绿；`pipeline.json` 承载体 `kind=rust`（hard）；`git rm` 模块与测试。`tools/*.py` 109→107、tests 50→49、台账已删 88→90。
 
+> 2026-12-15 rev 25：**A3.1 第 12 批（check_academic）**——20 例 Python 单测迁 Rust（fixture 直跑；新增 10 例覆盖 pubinfo／脚注孤儿／note 未核／任务钉与证据／存根／在途／done 仍把关／下划线脚手架／docs 模式／语体留痕 cutoff），`checks/academic.rs` 10 例全绿；**修真实缺口**：`step_matches` 未把 `r1`／`s2` 别名解析到 `sg-01`／`tr-04`（`load_naming` 改 alias→identifier 映射）；`pipeline.json` 承载体 `kind=rust`（hard）；`git rm` 模块与测试（fixture 保留给 Rust）。`tools/*.py` 107→105、tests 49→48、台账已删 90→92。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
