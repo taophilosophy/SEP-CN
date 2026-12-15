@@ -240,3 +240,43 @@ pub fn get(root: &Path, url: &str, dest: Option<&Path>, retries: usize) -> Resul
         detail: "retry exhausted".to_string(),
     }))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn allows_sep_hosts() {
+        for url in [
+            "https://plato.stanford.edu/entries/abduction/",
+            "http://www.plato.stanford.edu/contents.html",
+            "https://plato.stanford.edu:443/contents.html",
+            "http://plato.stanford.edu:80/contents.html",
+        ] {
+            assert!(validate_url(url).is_ok(), "{url}");
+        }
+    }
+
+    #[test]
+    fn rejects_other_schemes_and_hosts() {
+        for url in [
+            "file:///etc/passwd",
+            "http://127.0.0.1/x",
+            "https://evil.example/x",
+            "ftp://plato.stanford.edu/x",
+        ] {
+            assert!(validate_url(url).is_err(), "{url}");
+        }
+    }
+
+    #[test]
+    fn rejects_nonstandard_port_and_userinfo() {
+        for url in [
+            "https://plato.stanford.edu:8443/x",
+            "http://plato.stanford.edu:443/x",
+            "https://user:pass@plato.stanford.edu/x",
+        ] {
+            assert!(validate_url(url).is_err(), "{url}");
+        }
+    }
+}

@@ -3,24 +3,23 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 34,
-  "nontest": 15,
+  "total": 32,
+  "nontest": 13,
   "golden": 2,
   "tests": 17,
-  "deleted": 163,
+  "deleted": 165,
   "rust": {
-   "ported": 7,
-   "partial": 2,
+   "ported": 6,
+   "partial": 1,
    "missing": 4,
    "retire": 2
   },
   "batch": {
-   "T031": 1,
    "T032": 2,
    "T033": 1,
    "T036": 2,
    "T037": 5,
-   "T039": 3,
+   "T039": 2,
    "T040": 19,
    "T041": 1
   }
@@ -688,7 +687,9 @@
    "rust": "partial",
    "deps": [],
    "notes": "http.rs/fetch.rs 已覆盖重试与逐跳",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "9f8160970",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/fetch_all.py",
@@ -928,7 +929,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "公网护栏；validate_public_url→sep check net-guard、open_public→--fetch（重定向逐跳）；en_source --net 已接（T068）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "9f8160970",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/parser.py",
@@ -2353,7 +2356,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 34,
-  "deleted_entries": 163
+  "tracked": 32,
+  "deleted_entries": 165
  }
 }

@@ -7,7 +7,7 @@
 | 模块 | 职责 |
 | ---- | ---- |
 | `common.py` | 公共件：路径解析、JSON 读写校验、时间戳 |
-| `fetch.py` | 抓取层：退避重试、逐请求留痕、失败显式化（请求间隔规则已于 2026-11-18 废除，ADR-0069） |
+| `fetch.py` | **已删（2026-12-16 A3.1）**：抓取传输层迁 Rust `http.rs`／`fetch.rs`（退避重试、逐请求留痕、失败显式化；请求间隔规则已于 2026-11-18 废除，ADR-0069）；`net_guard.py` 同批迁 `sep check net-guard` |
 | `fetch_catalog.py` | 全目录抓取（contents.html）与结构解析 |
 | `fetch_entry.py` | **已删（2026-12-16 A3.1）**：单词条包抓取迁 `sep fetch entry`（正文、脚注、补充材料、图片、pubinfo） |
 | `extract_text.py` / `parser.py` | 原始 HTML → 提取文本（含数学与上下标实体解码）；`extract_text.py` 已删（2026-12-16 A3.1），迁 `sep convert extract` |
