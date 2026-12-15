@@ -160,8 +160,9 @@ fn find_zh_doc(slug: &str, title_en: Option<&str>, text: &str, lines: &[&str]) -
     let first = slug.chars().next()?;
     let exact = format!("]({first}/{slug}.md)");
     if let Some(pos) = text.find(&exact) {
-        let start = text[..pos].rfind('[').map(|i| i + 1).unwrap_or(0);
-        let end = pos + 2 + first.len_utf8() + slug.len() + 3;
+        // 只取路径段（`](` 之后到 `)` 之前），与 Python `re.search(...).group(1)` 同义。
+        let start = pos + 2;
+        let end = start + first.len_utf8() + 1 + slug.len() + 3;
         if end <= text.len() {
             let path = &text[start..end];
             if !path.to_lowercase().contains("-see-") {
@@ -454,4 +455,184 @@ pub fn run(root: &Path, gate_only: bool) -> Envelope {
             .with_errors(vec![Diagnostic::error("E_INPUT", "需 --gate（--build-mulu 尚未迁移）")]);
     }
     gate(root)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-catnet-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn normalize_and_unescape_helpers() {
+        assert_eq!(normalize_key("a/b.md"), "zh/a/b.md");
+        assert_eq!(normalize_key("zh/a/b.md"), "zh/a/b.md");
+        assert_eq!(normalize_key("../a/b.md"), "a/b.md");
+        assert_eq!(unescape_md(r"\*甲 \[x\] \* 乙"), "*甲 [x] * 乙");
+    }
+
+    #[test]
+    fn summary_path_text_collects_links_and_detects_conflict() {
+        let root = unique("spt");
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "* [Alpha](a/alpha.md)\n  * [Beta](../b/beta.md)\n* \u{5b57}面行\n",
+        );
+        let m = summary_path_text(&root).expect("spt");
+        assert_eq!(m.get("zh/a/alpha.md").map(String::as_str), Some("Alpha"));
+        assert_eq!(m.get("b/beta.md").map(String::as_str), Some("Beta"));
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "* [Alpha](a/alpha.md)\n* [Alpha2](a/alpha.md)\n",
+        );
+        let err = summary_path_text(&root).expect_err("conflict");
+        assert!(err.contains("重复且文字不一致"), "{err}");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    fn mulu_fixture(tag: &str) -> std::path::PathBuf {
+        let root = unique(tag);
+        write(&root, "zh/SUMMARY.md", "* [Alpha](a/alpha.md)\n* [Beta](b/beta.md)\n");
+        write(
+            &root,
+            "baseline/mulu-map.json",
+            &json!({
+                "skeleton": {
+                    "fixed_rows": [[1, "<!--head-->"], [3, "<!--mid-->"]],
+                    "tail": ["<!--tail-->"]
+                },
+                "rows": [
+                    {"order": 1, "indent": 0, "kind": "link", "path": "a/alpha.md", "text": "Alpha"},
+                    {"order": 3, "indent": 2, "kind": "label", "text": "分组"},
+                    {"order": 4, "indent": 0, "kind": "link", "path": "b/beta.md", "text": "Beta"}
+                ]
+            })
+            .to_string(),
+        );
+        root
+    }
+
+    #[test]
+    fn replay_mulu_rebuilds_and_checks_text_following_summary() {
+        let root = mulu_fixture("ok");
+        let out = replay_mulu(&root).expect("replay");
+        assert_eq!(
+            out,
+            "<!--head-->\n* [Alpha](a/alpha.md)\n<!--mid-->\n  * \\*分组\n* [Beta](b/beta.md)\n<!--tail-->"
+        );
+        // g3 全等 → ok
+        write(&root, "zh/mu-lu-s.md", &out);
+        let g = g3(&root);
+        assert_eq!(g["ok"], true, "{g}");
+        // 文字不跟随 SUMMARY → 报错
+        write(
+            &root,
+            "baseline/mulu-map.json",
+            &json!({"skeleton": {"fixed_rows": [], "tail": []}, "rows": [{"order": 0, "indent": 0, "kind": "link", "path": "a/alpha.md", "text": "阿尔法"}]}).to_string(),
+        );
+        let err = replay_mulu(&root).expect_err("follow");
+        assert!(err.contains("文字未跟随 SUMMARY"), "{err}");
+        // SUMMARY 缺路径 → 报错（map 仍引用 beta，SUMMARY 已删 beta）
+        write(&root, "zh/SUMMARY.md", "* [Alpha](a/alpha.md)\n");
+        write(
+            &root,
+            "baseline/mulu-map.json",
+            &json!({"skeleton": {"fixed_rows": [], "tail": []}, "rows": [{"order": 0, "indent": 0, "kind": "link", "path": "b/beta.md", "text": "Beta"}]}).to_string(),
+        );
+        let err = replay_mulu(&root).expect_err("missing");
+        assert!(err.contains("SUMMARY 缺 mu-lu-s 链接路径"), "{err}");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn find_zh_doc_prefers_exact_then_slug_then_title() {
+        let lines = vec![
+            "* [Alpha](a/alpha.md)",
+            "* [Beta](b/beta.md)",
+            "* [See](c/alpha-see-x.md)",
+        ];
+        let text = lines.join("\n");
+        assert_eq!(
+            find_zh_doc("alpha", None, &text, &lines),
+            Some("a/alpha.md".to_string())
+        );
+        // 精确含 -see- 时跳过，落到同名文件匹配
+        let lines2 = vec!["* [Alpha](a/alpha.md)", "* [Alpha See](a/alpha-see-x.md)"];
+        let text2 = lines2.join("\n");
+        assert_eq!(
+            find_zh_doc("alpha", None, &text2, &lines2),
+            Some("a/alpha.md".to_string())
+        );
+        // slug 不存在但标题命中（两词以上）
+        assert_eq!(
+            find_zh_doc("gamma", Some("Natural Kind"), &text, &lines),
+            None,
+            "无标题命中时返回 None"
+        );
+        let lines3 = vec!["* [Natural Kind Theory](d/nat.md)"];
+        let text3 = lines3.join("\n");
+        assert_eq!(
+            find_zh_doc("gamma", Some("Natural Kind Theory"), &text3, &lines3),
+            Some("d/nat.md".to_string())
+        );
+        // 标题命中多条不唯一 → None
+        let lines4 = vec!["* [A Natural Kind](a/n.md)", "* [B Natural Kind](b/n.md)"];
+        let text4 = lines4.join("\n");
+        assert_eq!(find_zh_doc("gamma", Some("Natural Kind"), &text4, &lines4), None);
+    }
+
+    #[test]
+    fn g4_flags_unmapped_and_extra_and_suspended() {
+        let root = unique("g4");
+        write(&root, "zh/SUMMARY.md", "* [Alpha](a/alpha.md)\n* [Extra](e/extra.md)\n");
+        write(
+            &root,
+            "baseline/catalog.json",
+            &json!({"items": [{"slug": "alpha", "title": "Alpha"}, {"slug": "missing", "title": "Missing"}]})
+                .to_string(),
+        );
+        let g = g4(&root);
+        assert_eq!(g["ok"], false);
+        assert_eq!(g["unmapped_count"], 1);
+        assert_eq!(g["extra_count"], 1);
+        // 挂起清单消解 extra
+        write(
+            &root,
+            "specs/001-sep-sync-pipeline/catalog-verdict.json",
+            &json!({"remove": [{"path": "zh/e/extra.md"}]}).to_string(),
+        );
+        let g = g4(&root);
+        assert_eq!(g["extra_count"], 0, "{g}");
+        assert!(g["suspended"].as_array().expect("sus").iter().any(|v| v == "extra"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_requires_gate_flag() {
+        let root = unique("run");
+        let env = run(&root, false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = run(&root, true);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "缺账应红：{:?}", env.data["gates"]);
+        let _ = fs::remove_dir_all(&root);
+    }
 }
