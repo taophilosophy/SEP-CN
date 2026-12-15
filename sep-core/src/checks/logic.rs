@@ -402,3 +402,87 @@ pub fn run(
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn scope_pattern_en_zh_orders() {
+        assert_eq!(
+            scope_pattern("Not all A are B", &EN_NEG, &EN_QUANT),
+            Some((true, false))
+        );
+        assert_eq!(
+            scope_pattern("All A are not B", &EN_NEG, &EN_QUANT),
+            Some((false, true))
+        );
+        assert_eq!(
+            scope_pattern("并非所有 A 都是 B", &ZH_NEG, &ZH_QUANT),
+            Some((true, false))
+        );
+        assert_eq!(
+            scope_pattern("所有 A 都不是 B", &ZH_NEG, &ZH_QUANT),
+            Some((false, true))
+        );
+        assert_eq!(
+            scope_pattern("非所有 A 都是 B", &ZH_NEG, &ZH_QUANT),
+            Some((true, false))
+        );
+        assert_eq!(scope_pattern("A 是 B", &ZH_NEG, &ZH_QUANT), None);
+        assert_eq!(scope_pattern("Some A are B", &EN_NEG, &EN_QUANT), None);
+    }
+
+    #[test]
+    fn scope_candidates_signal_levels() {
+        let c = scope_candidates("## s", 1, "Not all A are B", 1, "所有 A 都不是 B");
+        assert_eq!(c.len(), 1);
+        assert_eq!(c[0]["rule"], "L-3/4 scope");
+        assert_eq!(c[0]["signal"], "strong");
+        assert_eq!(c[0]["en_pattern"], "neg_first");
+        assert_eq!(c[0]["zh_pattern"], "quant_first");
+
+        assert!(scope_candidates("## s", 1, "All A are not B", 1, "所有 A 都不是 B").is_empty());
+        let c = scope_candidates("## s", 1, "All A are not B", 1, "非所有 A 都是 B");
+        assert_eq!(c.len(), 1);
+        assert_eq!(c[0]["signal"], "strong");
+        let c = scope_candidates("## s", 1, "Not every A is B", 1, "每个 A 都不是 B");
+        assert_eq!(c.len(), 1);
+        assert_eq!(c[0]["signal"], "strong");
+        let c = scope_candidates(
+            "## s",
+            1,
+            "Not all A are B. All C are not D.",
+            1,
+            "所有 A 都不是 B。所有 C 都是 D。",
+        );
+        assert_eq!(c.len(), 1);
+        assert_eq!(c[0]["signal"], "partial");
+        assert!(scope_candidates("## s", 1, "No A is B", 1, "所有 A 都是 B").is_empty());
+        assert!(scope_candidates("## s", 1, "All A are B", 1, "所有 A 都是 B").is_empty());
+    }
+
+    #[test]
+    fn scope_known_blind_spots_silent() {
+        for (en, zh) in [
+            ("All ravens are black", "所有渡鸦都是黑色的"),
+            ("It would seem to follow that P", "由此可以推出 P"),
+        ] {
+            assert!(scope_candidates("## s", 1, en, 1, zh).is_empty(), "{en} / {zh}");
+        }
+    }
+
+    #[test]
+    fn skeleton_pending_and_trivial_channels() {
+        let rows = skeleton(
+            "logic",
+            "所有天鹅都是白的，但有些鸟不是。\n\n如果下雨，那么地面会湿。\n",
+        );
+        assert!(rows.len() >= 2, "{rows:?}");
+        assert!(rows.iter().all(|r| r["verdict"] == "pending"), "{rows:?}");
+        let rows = skeleton("triv", "他昨天去了图书馆，读了一本书，然后回家了。\n");
+        assert!(rows.iter().any(|r| r["verdict"] == "trivial"), "{rows:?}");
+        let rows = skeleton("uni", "如果\u{00a0}下雨，那么地面会湿。\n");
+        assert!(!rows.is_empty(), "{rows:?}");
+    }
+}

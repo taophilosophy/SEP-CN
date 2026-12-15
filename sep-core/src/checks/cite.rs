@@ -492,4 +492,12 @@ mod tests {
         );
         assert!(!items.is_empty());
     }
+
+    #[test]
+    fn quote_level_and_scan_unicode() {
+        assert!(!is_quote_level("dharma"));
+        assert!(is_quote_level("the unexamined life is not worth living"));
+        let items = build_items("# 样本\n\n他说：“凡不可说的，应当沉默。”\n", "demo");
+        assert!(items.iter().any(|i| i.quote_lang == "zh"), "{items:?}");
+    }
 }

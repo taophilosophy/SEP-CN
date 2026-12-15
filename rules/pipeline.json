@@ -819,6 +819,16 @@
    "path": "sep-core/src/checks/fidelity.rs",
    "level": "hard"
   },
+  "cite_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/cite.rs",
+   "level": "warn"
+  },
+  "logic_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/logic.rs",
+   "level": "warn"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",
