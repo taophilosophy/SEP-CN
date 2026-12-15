@@ -1093,4 +1093,232 @@ mod tests {
         check_tail_order("x.md", text, &mut issues);
         assert!(issues.iter().any(|i| i.rule == "tail-order"), "{issues:?}");
     }
+
+    // 073-A3.1：对齐 `test_adr0063.py` 与 `test_greek_style.py` 的剩余断言。
+
+    #[test]
+    fn tail_order_missing_section_reported() {
+        let text = "# 题\n\n## 1. 一\n\n## 参考文献\n\n## 学术工具\n";
+        let mut issues = Vec::new();
+        check_tail_order("t.md", text, &mut issues);
+        assert_eq!(issues[0].rule, "tail-order");
+        assert!(issues[0].detail.contains("相关词条"), "{issues:?}");
+    }
+
+    #[test]
+    fn heading_tail_sections_untouched() {
+        let mut issues = Vec::new();
+        check_heading_number("t.md", "## 参考文献\n", None, &mut issues);
+        assert!(issues.is_empty(), "{issues:?}");
+    }
+
+    #[test]
+    fn h1_en_title_must_match_yuanwen() {
+        let mut issues = Vec::new();
+        check_h1_form("t.md", "# 溯因 (Igor Douven)\n", &mut issues, Some("# Abduction\n"));
+        assert!(issues.iter().any(|i| i.detail.contains("英文题")), "{issues:?}");
+    }
+
+    #[test]
+    fn hard_rules_membership() {
+        for rule in [
+            "tail-order",
+            "heading-number",
+            "h1-form",
+            "errata-apply",
+            "pubinfo-form",
+        ] {
+            assert!(HARD_RULES.contains(&rule), "{rule}");
+        }
+    }
+
+    fn errata_demo() -> HashMap<String, Vec<(String, String)>> {
+        let mut map = HashMap::new();
+        map.insert(
+            "demo".to_string(),
+            vec![("`Calchi 2020`".to_string(), "句内译注".to_string())],
+        );
+        map
+    }
+
+    fn errata_rules(text: &str) -> Vec<&'static str> {
+        let mut issues = Vec::new();
+        check_errata("x/demo.md", "demo", text, &errata_demo(), &mut issues);
+        issues
+            .into_iter()
+            .filter(|i| i.rule == "errata-apply")
+            .map(|i| i.rule)
+            .collect()
+    }
+
+    #[test]
+    fn errata_note_quoting_wrong_form_exempt() {
+        let text = "见 Calchi 2023（译注：上游正文此处作 Calchi 2020，译文从文献表。）\n";
+        assert!(errata_rules(text).is_empty());
+    }
+
+    #[test]
+    fn errata_body_wrong_form_still_reported() {
+        let text = "正文仍作 Calchi 2020（译注：上游正文作 Calchi 2020。）\n";
+        assert_eq!(errata_rules(text).len(), 1);
+    }
+
+    #[test]
+    fn errata_nested_parens_inside_note_masked() {
+        let text = "见 Calchi 2023（译注：上游作 Calchi 2020，与文献表唯一 Calchi 条目（2023）矛盾。）\n";
+        assert!(errata_rules(text).is_empty());
+    }
+
+    #[test]
+    fn errata_halfwidth_note_also_masked() {
+        assert!(errata_rules("见 Calchi 2023(译注：上游作 Calchi 2020。)\n").is_empty());
+    }
+
+    #[test]
+    fn errata_section_carrier_satisfies() {
+        let text =
+            "见 Calchi 2023。\n\n## 译者注释\n\n① 位置：首段。上游正文作 Calchi 2020，系年份笔误，译文从文献表。\n";
+        assert!(errata_rules(text).is_empty());
+    }
+
+    #[test]
+    fn errata_body_with_section_still_reported() {
+        let text = "正文仍作 Calchi 2020。\n\n## 译者注释\n\n① 位置：首段。上游正文作 Calchi 2020，系年份笔误。\n";
+        assert_eq!(errata_rules(text).len(), 1);
+    }
+
+    fn note_full(body_anchors: &str, entries: &str) -> String {
+        format!(
+            "# 测试条 (Author)\n\n{body_anchors}\n\n## 参考文献\n\n[^k]: Book.\n\n\
+             ## 学术工具\n\n## 其他网络资源\n\n## 相关词条\n\n## 脚注\n\n\
+             [^note-1]: note.\n\n## 译者注释\n\n{entries}\n"
+        )
+    }
+
+    fn note_rules(text: &str) -> Vec<&'static str> {
+        let mut issues = Vec::new();
+        check_note_anchor("x/demo.md", text, &mut issues);
+        issues
+            .into_iter()
+            .filter(|i| i.rule == "note-anchor")
+            .map(|i| i.rule)
+            .collect()
+    }
+
+    #[test]
+    fn note_no_section_no_anchor_clean() {
+        assert!(note_rules("# 测试条 (Author)\n\n正文没有锚点。\n").is_empty());
+    }
+
+    #[test]
+    fn note_symmetric_clean() {
+        let text = note_full(
+            "第一句。① 第二句。②",
+            "① 位置：首段。上游作“x”，系排印；译文按“x”处理。\n② 位置：次段。上游作“y”；译文按“y”处理。\n",
+        );
+        assert!(note_rules(&text).is_empty(), "{:?}", note_rules(&text));
+    }
+
+    #[test]
+    fn note_empty_section_rejected() {
+        assert_eq!(note_rules(&note_full("没有锚点。", "")).len(), 1);
+    }
+
+    #[test]
+    fn note_asymmetric_rejected() {
+        let text = note_full("第一句。①", "① 位置：首段。说明。\n② 位置：次段。说明。\n");
+        assert_eq!(note_rules(&text).len(), 1);
+    }
+
+    #[test]
+    fn note_broken_sequence_rejected() {
+        let text = note_full("第一句。① 第二句。③", "① 位置：首段。说明。\n③ 位置：次段。说明。\n");
+        assert!(!note_rules(&text).is_empty());
+    }
+
+    #[test]
+    fn note_anchor_must_hug_sentence_end() {
+        let text = note_full("一句① 又一句。②", "① 位置：首段。说明。\n② 位置：次段。说明。\n");
+        assert_eq!(note_rules(&text).len(), 1);
+    }
+
+    #[test]
+    fn note_anchor_without_section_rejected() {
+        assert_eq!(note_rules("# 测试条 (Author)\n\n一句。①\n").len(), 1);
+    }
+
+    #[test]
+    fn note_blockquote_and_footnote_defs_ignored() {
+        let text = note_full(
+            "> 引文里不应计锚 ①\n\n[^k]: 定义行 ②\n\n第一句。①",
+            "① 位置：首段。说明。\n",
+        );
+        assert!(note_rules(&text).is_empty(), "{:?}", note_rules(&text));
+    }
+
+    fn gate_root(tag: &str, state: Option<&str>) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-pairs-gate-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh/x")).unwrap();
+        std::fs::create_dir_all(root.join("rules")).unwrap();
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
+        let _ = std::fs::copy(repo.join("rules/naming.json"), root.join("rules/naming.json"));
+        std::fs::write(
+            root.join("zh/x/x.md"),
+            "# 测试条 (Author)\n\n## 1. 一\n\n## 参考文献\n\n## 学术工具\n",
+        )
+        .unwrap();
+        if let Some(state) = state {
+            std::fs::create_dir_all(root.join("tasks/x")).unwrap();
+            std::fs::write(
+                root.join("tasks/x/x.json"),
+                json!({"slug": "x", "state": state}).to_string(),
+            )
+            .unwrap();
+        }
+        root
+    }
+
+    #[test]
+    fn gate_in_scope_blocks_and_out_of_scope_warns() {
+        let paths = vec!["zh/x/x.md".to_string()];
+        for (tag, state, exit, want_in, want_out) in [
+            ("rv02", Some("rv-02_checked"), EXIT_VIOLATION, true, false),
+            ("rv01", Some("rv-01_checked"), EXIT_VIOLATION, true, false),
+            ("cleared", Some("cleared"), EXIT_OK, false, true),
+            ("none", None, EXIT_OK, false, true),
+        ] {
+            let root = gate_root(tag, state);
+            let env = run(&root, false, true, &paths);
+            assert_eq!(env.exit_code, exit, "{tag}: {}", env.data);
+            let gate = &env.data["gate"];
+            if want_in {
+                assert!(gate["hard_in_scope"].as_u64().unwrap_or(0) >= 1, "{tag}: {gate}");
+            }
+            if want_out {
+                assert!(gate["out_of_scope_warn"].as_u64().unwrap_or(0) >= 1, "{tag}: {gate}");
+            }
+            let _ = std::fs::remove_dir_all(&root);
+        }
+    }
+
+    #[test]
+    fn greek_lone_regex_scope() {
+        let s = "$\\omega$ $\\omega'$ $\\omega_1$ $\\le$";
+        assert_eq!(RE_MATH_CMD.find_iter(s).count(), 1, "只剔纯孤立希腊字母");
+    }
+
+    #[test]
+    fn counts_greek_normalization_parity() {
+        let spans = (0..30).map(|i| format!("$x_{{{i}}}$")).collect::<Vec<_>>().join(" ");
+        let lone = ["$\\omega$", "$\\varphi$", "$\\alpha$", "$\\beta$", "$\\pi$"].join(" ");
+        let mut ok = Vec::new();
+        check_counts("x.md", &spans, None, Some(&spans), &mut ok);
+        assert!(ok.is_empty(), "未回改：30 对 30 应平：{ok:?}");
+        let zh_converted = format!("{spans} 首现。 又见。");
+        let yw = format!("{spans} {lone}");
+        let mut ok = Vec::new();
+        check_counts("x.md", &zh_converted, None, Some(&yw), &mut ok);
+        assert!(ok.is_empty(), "回改后：归一 25 对 25 不告警：{ok:?}");
+    }
 }

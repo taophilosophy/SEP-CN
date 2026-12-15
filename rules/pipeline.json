@@ -774,9 +774,8 @@
  "criteria_carrier": {
   "note": "判据 → 承载体。本地工具判据默认承载体为 tools/<名>.py（level=hard），不在此登记；此处只登记例外三型：axis（宿主工具内的一条规则）、external（CI/第三方工具）、aggregate（多门禁合取）。level 记实际拦截强度，缺省 hard；S5 谓词核对：①承载体可解析；②硬拦位判据不得由告警级承载；③告警位判据不得同时占硬拦位。",
   "errata_check": {
-   "kind": "axis",
-   "of": "check_pairs",
-   "rule": "errata-apply",
+   "kind": "rust",
+   "path": "sep-core/src/checks/pairs.rs",
    "level": "hard"
   },
   "check_quotes": {
@@ -847,6 +846,21 @@
   "check_terms": {
    "kind": "rust",
    "path": "sep-core/src/checks/terms.rs",
+   "level": "hard"
+  },
+  "check_style": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/style.rs",
+   "level": "hard"
+  },
+  "check_pairs": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/pairs.rs",
+   "level": "hard"
+  },
+  "check_math_zh": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/math_zh.rs",
    "level": "hard"
   },
   "markdownlint": {

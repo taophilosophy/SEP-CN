@@ -722,4 +722,95 @@ mod tests {
         check_line("x", 1, "don't 与 O’Connor。", &mut issues);
         assert!(!issues.iter().any(|i| i.rule == "curly-quotes"), "{issues:?}");
     }
+
+    /// 073-A3.1：对齐 `test_check_style.py` 的文件级正反例。
+    fn file_issues(tag: &str, text: &str) -> Vec<&'static str> {
+        let root = std::env::temp_dir().join(format!("sep-style-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        std::fs::write(root.join("t.md"), text).unwrap();
+        let (issues, _warnings) = check_file("t.md", &root, false);
+        let _ = std::fs::remove_dir_all(&root);
+        issues.into_iter().map(|i| i.rule).collect()
+    }
+
+    #[test]
+    fn fixture_clean_chinese() {
+        let rules = file_issues("clean", "# 标题\n\n这是“引号”和 **加粗** 以及 SEP 词条的空格。\n");
+        assert!(rules.is_empty(), "{rules:?}");
+    }
+
+    #[test]
+    fn crlf_bold_at_eol_not_flagged() {
+        let rules = file_issues(
+            "crlf",
+            "## T\n\n**首次发表于 2004 年 8 月 3 日。**\r\n\r\n正文一段。\r\n",
+        );
+        assert!(rules.is_empty(), "{rules:?}");
+    }
+
+    #[test]
+    fn bold_after_closing_quote_allowed() {
+        let rules = file_issues("bold-quote", "他说“……为真”**之前** 就已出现。\n");
+        assert!(rules.is_empty(), "{rules:?}");
+    }
+
+    #[test]
+    fn uncurly_pair_flagged() {
+        assert!(file_issues("uncurly", "他说“你好。\n").contains(&"curly-quotes"));
+    }
+
+    #[test]
+    fn cjk_spacing_flagged() {
+        assert!(file_issues("cjk", "使用SEP词条。\n").contains(&"cjk-spacing"));
+    }
+
+    #[test]
+    fn asciiart_flagged() {
+        assert!(file_issues("asciiart", "见 xref:other[链接]。\n").contains(&"no-asciiart"));
+    }
+
+    #[test]
+    fn code_block_and_inline_code_exempt() {
+        let rules = file_issues(
+            "code",
+            "```sh\nls -l \"路径\"\n```\n\n正文引用 `ls -l \"x\"` 保持原样。\n",
+        );
+        assert!(rules.is_empty(), "{rules:?}");
+    }
+
+    #[test]
+    fn footnote_key_apostrophe_not_quote() {
+        assert!(file_issues("fnkey", "见 Zhmud 1989[^zhmud’-1989]。\n").is_empty());
+    }
+
+    #[test]
+    fn transliteration_apostrophe_before_digit() {
+        assert!(file_issues("translit-digit", "校勘本见 Zakariyya’ 1962 年版。\n").is_empty());
+    }
+
+    #[test]
+    fn transliteration_apostrophe_in_h1() {
+        assert!(file_issues("translit-h1", "# 精诚兄弟社 Ikhwān al-Safā’ (Carmela Baffioni)\n").is_empty());
+    }
+
+    #[test]
+    fn ayn_inside_latin_not_quote_spacing() {
+        assert!(file_issues("ayn", "即（*me-ha-he‘der*）之义。\n").is_empty());
+    }
+
+    #[test]
+    fn denotation_brackets_are_notation() {
+        assert!(file_issues("denotation", "条目 $P(i_2 \\mid [\\![$‘two’$]\\!]) = ⅓$ 高于备选。\n").is_empty());
+    }
+
+    #[test]
+    fn quoted_latin_word_pair_not_split() {
+        assert!(file_issues("latin-pair", "因此，‘ate’（吃）和 ‘left’（离开）都算。\n").is_empty());
+    }
+
+    #[test]
+    fn real_unpaired_quote_still_flagged() {
+        assert!(file_issues("unpaired", "观点：有一种‘义务’……去做事情”。\n").contains(&"curly-quotes"));
+    }
 }

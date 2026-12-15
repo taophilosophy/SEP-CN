@@ -554,6 +554,55 @@ mod tests {
     }
 
     #[test]
+    fn c4_percent_and_hash() {
+        assert!(codes("c4p", "公式 $a % b$。\n").contains(&"C4"));
+        assert!(codes("c4h", "公式 $a # b$。\n").contains(&"C4"));
+    }
+
+    #[test]
+    fn c8_english_connector() {
+        assert!(codes("c8", "公式 $\\text{and}$。\n").contains(&"C8"));
+    }
+
+    #[test]
+    fn c9_prose_paren_math() {
+        assert!(codes("c9", "正文 \\(x+y\\) 旧记法。\n").contains(&"C9"));
+    }
+
+    #[test]
+    fn c10_isolated_greek() {
+        assert!(codes("c10", "符号 $\\omega$。\n").contains(&"C10"));
+    }
+
+    #[test]
+    fn c10_primed_composite_subscripted_upright_exempt() {
+        assert!(!codes("c10p", "则 $\\omega'$ 取距 *ω* 最近的那个。\n").contains(&"C10"));
+        assert!(!codes("c10c", "即若 $\\varphi \\in A$，则 $\\neg\\varphi$ 亦在。\n").contains(&"C10"));
+        assert!(!codes("c10s", "第一条把 $\\alpha_1$ 换成 $\\mathsf{skip}$。\n").contains(&"C10"));
+        assert!(!codes("c10u", "Δ 是 *IC* 融合算子。\n").contains(&"C10"));
+    }
+
+    #[test]
+    fn c10_is_warn_level() {
+        let root = std::env::temp_dir().join(format!("sep-mathzh-warn-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("tools/data")).unwrap();
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
+        for name in ["sep-macro-names.json", "mathjax3-macros.json"] {
+            let src = repo.join("tools/data").join(name);
+            if src.is_file() {
+                let _ = fs::copy(&src, root.join("tools/data").join(name));
+            }
+        }
+        fs::write(root.join("action.md"), "解释 $\\omega$ 与 *K* 之间。\n").unwrap();
+        let env = run(&root, &["action.md".to_string()], false);
+        assert_eq!(env.exit_code, EXIT_OK, "C10 是告警级，不得影响退出码");
+        let issues = env.data["issues"].as_array().cloned().unwrap_or_default();
+        assert!(issues.iter().any(|i| i["code"] == "C10"), "{issues:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
     fn c2_inner_space() {
         assert!(codes("c2", "公式 $ x $。\n").contains(&"C2"));
     }

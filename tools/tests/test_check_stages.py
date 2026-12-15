@@ -28,16 +28,13 @@ class CheckStagesTest(unittest.TestCase):
         hits = check(pipe, stage_track=False)
         self.assertTrue(all(h["ok"] for h in hits), [h for h in hits if not h["ok"]])
 
-    def test_carrier_axis_resolves(self):
-        """axis 型判据（errata_check → check_pairs#errata-apply）应被解析为真实承载体。"""
+    def test_carrier_errata_rust_resolves(self):
+        """errata_check 已随 check_pairs 迁 Rust：承载体须为存在的 Rust 源码。"""
         pipe = load_pipeline()
         self.assertIn("errata_check", pipe["criteria_carrier"])
         c = pipe["criteria_carrier"]["errata_check"]
-        self.assertEqual(c["kind"], "axis")
-        host = os.path.join(REPO, "tools", "%s.py" % c["of"])
-        self.assertTrue(os.path.exists(host))
-        with open(host, encoding="utf-8") as fh:
-            self.assertIn(c["rule"], fh.read())
+        self.assertEqual(c["kind"], "rust")
+        self.assertTrue(os.path.exists(os.path.join(REPO, c["path"])))
 
     def test_negative_dual_gate(self):
         """构造判据双硬拦，S2 应失败。"""

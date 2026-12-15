@@ -21,7 +21,7 @@
 
 | 工具 | 职责 |
 | ---- | ---- |
-| `check_style.py` | 体例检查（宪法 VI）：curly-quotes、bold-spacing、cjk-spacing、no-html、no-text-fence、no-asciiart、italic-cjk；输出 JSON，退出码 0/1；`--connector-scan` 附数字区间连接号形态告警（connector-form，GB/T 15834 §4.13，ADR-0041：只报不拦、不计退出码、不进 CI；引注编号/页码/参考文献照录豁免） |
+| `check_style.py` | **已删（2026-12-15 A3.1）**：体例检查迁 `sep check style`（curly-quotes、quote-spacing、bold-spacing、cjk-spacing、no-html、no-text-fence、no-asciiart、italic-cjk；`--connector-scan` 连接号形态告警） |
 | `check_summary.py` | SUMMARY 结构审计（条目解析、缺失文件、命名、重复）；硬错误退出码 1 |
 | `check_mulu_s.py` | 分类目录 ↔ SUMMARY 对应性检测；坏链/路径错/标题不一致为硬错误（退出码 1），覆盖缺口与重复收录仅报告 |
 | `check_terms.py` | **已删（2026-12-15 A3.1）**：术语一致性检查迁 `sep check terms`（登记册自洽硬错误、缺原文提醒、首现悬空、配对告警、`--docs` 核销、`--ledger`／`--check-ledger`） |
@@ -33,7 +33,7 @@
 ## 快速命令
 
 ```sh
-python tools/check_style.py a/某词条.md      # 译文体例预检
+sep check style a/某词条.md                 # 译文体例预检
 python tools/check_summary.py                # 目录结构审计（门禁）
 python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 python tools/baseline_audit.py [slug...]     # 基线完整性（需本地 en/ 原始物）

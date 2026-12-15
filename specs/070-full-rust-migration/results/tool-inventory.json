@@ -3,28 +3,28 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 102,
-  "nontest": 54,
+  "total": 93,
+  "nontest": 49,
   "golden": 2,
-  "tests": 46,
-  "deleted": 95,
+  "tests": 42,
+  "deleted": 104,
   "rust": {
-   "ported": 36,
+   "ported": 33,
    "partial": 3,
    "missing": 4,
-   "retire": 11
+   "retire": 9
   },
   "batch": {
    "T031": 6,
    "T032": 3,
    "T033": 5,
    "T034": 10,
-   "T035": 14,
+   "T035": 10,
    "T036": 3,
    "T037": 5,
-   "T038": 2,
+   "T038": 1,
    "T039": 5,
-   "T040": 48,
+   "T040": 44,
    "T041": 1
   }
  },
@@ -67,7 +67,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "性能基准；retire（2026-12-04）：一次性 T065 基准已产 `results/t065-bench.json`，对照半 PY_GATES 随 T041 删除后失对象；Windows ctypes 绑定；后续用 CI 时长与体积报告（见 `results/t068-retire-oneoff.md`）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/biblio_audit.py",
@@ -257,7 +259,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check math-zh",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/check_model_registry.py",
@@ -293,7 +297,9 @@
     "naming_lib"
    ],
    "notes": "sep check pairs",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/check_prose.py",
@@ -383,7 +389,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check style",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/check_summary.py",
@@ -472,8 +480,8 @@
    "deps": [],
    "notes": "sep check terms",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "509b33a80",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/check_v2.py",
@@ -743,7 +751,9 @@
     "naming_lib"
    ],
    "notes": "ADR-0103 双审豁免后独立形态审校不再设门",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/journal_lib.py",
@@ -1377,7 +1387,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_check_pairs_rules.py",
@@ -1387,7 +1399,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_check_prose.py",
@@ -1431,7 +1445,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_check_summary_headers.py",
@@ -1482,8 +1498,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "509b33a80",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_check_terms_person_terminal.py",
@@ -1494,8 +1510,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "509b33a80",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_check_v2.py",
@@ -1725,7 +1741,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_logic_scope.py",
@@ -2220,7 +2238,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 102,
-  "deleted_entries": 95
+  "tracked": 93,
+  "deleted_entries": 104
  }
 }
