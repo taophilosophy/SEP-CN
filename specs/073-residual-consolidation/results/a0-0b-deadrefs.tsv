@@ -30,7 +30,6 @@ rules/04-translation-workflow.md	46	tools/en_source_audit.py	待 A3.5 改写为 
 rules/04-translation-workflow.md	94	tools/indep_review.py	待 A3.5 改写为 sep 等价命令	* **执行面**：`python tools/indep_review.py --scan [--letter X] [--class C]`（六类扫描器，默认只扫已译集合）；按字头 A–Z 并行，四步闭环（扫描→裁定→修复→复算），三份
 rules/05/ci-workflows.md	36	tools/roundtrip_drift.py	待 A3.5 改写为 sep 等价命令	**B3.2 页面级判定（已入 CI，2026-11-20；2026-12-03 T056 切 Rust）**：`sep assemble page --all`（只读判官：rule／pool／gap／stale 四态，产物 `specs/
 rules/05/index.md	23	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* 新增门禁/工具时：先改 `sep-core/src/checks/all.rs` 的 `gates()`（`sep check --list-gates` 是唯一事实源，CI 矩阵自动跟随），再在 [tools.md](tools.md
-rules/05/index.md	25	tools/check_v2.py	待 A3.5 改写为 sep 等价命令	* 流程 v2 校验（T172–T175）：`tools/check_v2.py` 聚合 TBX、风险矩阵、模型登记、评分卡、治理与 T175 清单六项，已入 `check_all` GATES；子工具见 [tools.md](tools.
 rules/05/judgment-rights.md	20	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* **升门四件套登记（rules/08 §14，specs/040 F-10）**：每条门禁的机检谓词、预期命中数、幂等证明与一行回退登记于 `tools/check_all.py` 的 GATES 注释块；新增门禁的 PR 须附首次全量
 rules/06-governance.md	11	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	| 目录结构与标题 | `zh/SUMMARY.md` | 各文件 H1（CI 同步，别名行不覆盖）；`tools/check_summary.py` |
 rules/06-governance.md	12	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
@@ -47,7 +46,6 @@ rules/09-process-standard.md	131	tools/check_pairs.py	待 A3.5 改写为 sep 等
 rules/09-process-standard.md	92	tools/check_doc_shape.py	待 A3.5 改写为 sep 等价命令	* **机检**：`python tools/check_doc_shape.py`；正反例 `tools/tests/test_doc_shape.py`。
 rules/09-process-standard.md	92	tools/tests/test_doc_shape.py	待 A3.5 改写为 sep 等价命令	* **机检**：`python tools/check_doc_shape.py`；正反例 `tools/tests/test_doc_shape.py`。
 rules/10-standards-clauses.md	48	tools/check_style.py	待 A3.5 改写为 sep 等价命令	**机检子集**（只有这四类进机检，其余为人工复核）：8.1→`cjk-spacing`、8.2→`quote-spacing`、5.8.2→`curly-quotes`、5.12.2／12.2.2→`connector-form`。新增机
-rules/10-standards-clauses.md	90	tools/qa_sample.py	待 A3.5 改写为 sep 等价命令	* 抽样：`python tools/qa_sample.py <zh-doc>`；H2 分层、每层≥1 段、总量≥max(20, 10%)、`sha256(slug+段序号)` 定序；任一样本 Critical 即转全量复核。
 rules/README.md	161	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	* 改标题 → 只改 `zh/SUMMARY.md`，再跑 `python tools/check_summary.py --sync-headers` 同步 H1；门禁与 CI 同器实拦，CI 不写回（[01](01-repository
 rules/README.md	167	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* 引号、空格、表格格式 → 按 [02](02-style.md)，机器可判部分用 `tools/check_style.py` 预检。
 rules/README.md	173	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	* 根目录出现散件/未知目录 → 迁 `script/`（本地草稿）、`state/`（运行态）或 `specs/<NNN>-*/bin|results/`（入库凭证）；根目录白名单见 [01](01-repository-structur

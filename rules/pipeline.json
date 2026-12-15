@@ -858,6 +858,11 @@
    "path": "sep-core/src/checks/summary.rs",
    "level": "hard"
   },
+  "check_en_patches": {
+   "kind": "rust",
+   "path": "sep-core/src/yuanwen/patches.rs",
+   "level": "hard"
+  },
   "check_terms": {
    "kind": "rust",
    "path": "sep-core/src/checks/terms.rs",

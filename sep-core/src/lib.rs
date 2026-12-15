@@ -963,7 +963,11 @@ pub enum CheckCommand {
         #[arg(long = "check-ledger")]
         check_ledger: Option<String>,
     },
-    V2,
+    /// 流程 v2 校验；`--score findings.json` 按 ISO 5060 评分卡计分
+    V2 {
+        #[arg(long)]
+        score: Option<String>,
+    },
     EnSource {
         #[arg(long)]
         all: bool,
@@ -1566,7 +1570,10 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                             )
                         }
                     }
-                    CheckCommand::V2 => checks::v2::run(root),
+                    CheckCommand::V2 { score } => match score {
+                        Some(p) => checks::v2::score_file(root, &p),
+                        None => checks::v2::run(root),
+                    },
                     CheckCommand::EnSource {
                         all,
                         net,

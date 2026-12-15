@@ -3,13 +3,13 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 74,
-  "nontest": 40,
+  "total": 68,
+  "nontest": 37,
   "golden": 2,
-  "tests": 32,
-  "deleted": 123,
+  "tests": 29,
+  "deleted": 129,
   "rust": {
-   "ported": 24,
+   "ported": 21,
    "partial": 3,
    "missing": 4,
    "retire": 9
@@ -17,14 +17,14 @@
   "batch": {
    "T031": 5,
    "T032": 3,
-   "T033": 5,
+   "T033": 4,
    "T034": 9,
-   "T035": 3,
+   "T035": 1,
    "T036": 3,
    "T037": 5,
    "T038": 1,
    "T039": 5,
-   "T040": 34,
+   "T040": 31,
    "T041": 1
   }
  },
@@ -58,8 +58,8 @@
    "deps": [],
    "notes": "基线完整性审计；已迁 sep audit baseline（T068）",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "12e9cea6b",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/bench_check_all.py",
@@ -82,8 +82,8 @@
    "deps": [],
    "notes": "参考文献盘点；2026-12-04：`sep audit biblio` 已迁；全库 1873 件 JSON 逐字段全等（除 ran_at）",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "12e9cea6b",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/build_term_pair_index.py",
@@ -187,7 +187,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "补丁池离线校验",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "47e4606f1",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/check_format_closure.py",
@@ -331,7 +333,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "ISO 5060 评分卡；`sep check v2` 的 qa_scorecard 子项已覆盖（T035）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "47e4606f1",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/check_quotes.py",
@@ -377,7 +381,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check stages",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "47e4606f1",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/check_standard_monitor.py",
@@ -690,8 +696,8 @@
    "deps": [],
    "notes": "sep fetch audit",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "12e9cea6b",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/fetch_catalog.py",
@@ -756,8 +762,8 @@
    "deps": [],
    "notes": "sep audit grammar",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "12e9cea6b",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/indep_review.py",
@@ -1298,8 +1304,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "12e9cea6b",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_biblio_audit.py",
@@ -1310,8 +1316,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "12e9cea6b",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_catalog_drift.py",
@@ -1461,7 +1467,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "47e4606f1",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_check_style.py",
@@ -1677,7 +1685,9 @@
     "yuanwen"
    ],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "47e4606f1",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_en_source_audit.py",
@@ -1710,8 +1720,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "12e9cea6b",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_fetch_entry.py",
@@ -1905,7 +1915,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "47e4606f1",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_rebuild_catalog.py",
@@ -2276,7 +2288,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 74,
-  "deleted_entries": 123
+  "tracked": 68,
+  "deleted_entries": 129
  }
 }

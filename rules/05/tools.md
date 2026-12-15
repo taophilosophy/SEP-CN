@@ -2,7 +2,7 @@
 
 ## Rust 迁移状态（070 W6 T068）
 
-- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-15 A3.1 第 15 批后：盘上共 81 件 `tools/*.py`＝非测试 44（ported 28／partial 3／missing 4／retire 9）＋golden 2＋tests 35；台账另记已删 116 条（含删除日期与提交）。
+- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-15 A3.1 第 17 批后：盘上共 68 件 `tools/*.py`＝非测试 37（ported 21／partial 3／missing 4／retire 9）＋golden 2＋tests 29；台账另记已删 129 条（含删除日期与提交）。
 - Rust 映射与分层规则：`rules/05/rust-engineering.md` §8；Tier A＋B 全迁，Tier C 分类留档，Tier D 只清理。
 - 已迁并进门禁的代表：`sep check --list-gates`、`sep check v2`、`sep termbase extract|check|render`、`sep golden`、`sep clean --cache`、`sep catalog`、`sep journal`、`sep task`、`sep compare`、`sep stage`、`sep progress`。
 - T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）、`sep check tables-images [--yuanwen] [--corpus <out>] [--gate]`（2026-12-04 迁，zh／yuanwen／corpus 三模式与 Python 全等）、`sep registry azsort [路径...] [--apply] [--allow-dirty]`（2026-12-04 迁，乱序副本写回与 Python 逐字节相等，守恒／幂等规则一致）、`sep registry pair-index [--out] [--std-out]`（2026-12-04 迁，主库 167947 条＋标准库 3911 条，records／by_key／en／cn 四部与 Python 全等）、`sep termbase coverage [词条...]`（2026-12-04 迁，14 个非存根词条／14221 登记行／677 缺口与 Python 修正版逐字段全等）、`sep termbase relations [词条...] [--out]`（2026-12-04 迁，75 行报告与 Python 修正版逐行全等；报告头日期取 UTC）、`sep check term-pool [--pool] [--manifest]`（2026-12-04 迁，I1/I2 与 Python 同判：71936 候选／new 非人名 48774 全过，280 例 termhood 夹具全等）、`sep termbase prescreen [--pool] [--out] [--dry-run]`（2026-12-04 迁，干跑 48774 保留／0 噪声与 Python 同；写回副本池与 manifest 全等；manifest 日期取 UTC）、`sep termbase grade [--pool] [--out]`（2026-12-04 迁，57099 条 new 分档与 Python 逐字段全等，MD 除日期行全等；报告日期取 UTC）、`sep termbase audit [--registry] [--registry2] [--queries] [--out]`（2026-12-04 迁，14221 行四态与 Python 全等：一致 2184／不一致 1069／查无 9685／未查证 1283，维基 17；JSON 逐字段全等、MD 除日期行全等；日期取 UTC）、`sep termbase flow --spec <rowspec.json> [--dry-run]`（2026-12-04 迁，临时树对拍两登记册与池逐字节相等；缺锚点 exit 1 不写盘、干跑不写均与 Python 同）、`sep termbase tbx [--out] [--check] [--sample-out --sample-views]`（2026-12-04 迁，roxmltree 只读解析；导出 9244 概念逐字节相等，校验三件 TBX 与 Python JSON 全等，迁移样本三文件逐字节相等）、`sep campaign init|status|claim|release|advance|next|slugs`（2026-12-04 迁，修 Python 根级 SUMMARY 失效；临时树 19 步计数／退出码全等，账本时间戳归一后逐字节相等）；`sep check terms` 已接 ADR-0088 配对与库名如实战警（五份清单逐字节一致）、`sep check en-lint <路径>... [--strict]`（2026-12-12，073-A2.2b／A2.3b 首增量：MD004／MD022／MD049／HTML 纯度／本地链接缺失；`entry_slug` 主件与补充件同口径复检）。
@@ -24,7 +24,9 @@
 | `task_ops.py` | 文档任务状态机（show / create / advance / clear / block / competence；状态机与闸门见 rules/04）。**2026-12-15 A3.1 已删**（Rust `sep task` 承接＋单测 41 例） |
 | `check_risk_matrix.py` | 风险分级矩阵校验（T172；A／B／C、出版 full PE、Critical＝0）。**2026-12-14 A3.1 已删**（Rust `sep check v2` 聚合＋`v2.rs` 13 例单测承接，golden `check_v2`） |
 | `check_model_registry.py` | 模型／提示登记校验（T172；provider／model／version／params／数据条款）。**2026-12-14 A3.1 已删**（Rust `sep check v2` 聚合＋`v2.rs` 13 例单测承接，golden `check_v2`） |
-| `check_qa_scorecard.py` | ISO 5060 评分卡校验与计分（T173；`--score` 按件计分） |
+| `check_qa_scorecard.py` | ISO 5060 评分卡校验与计分（T173；`--score` 按件计分）。**2026-12-15 A3.1 已删**（Rust `sep check v2` 校验＋`--score` 计分承接，`v2.rs` 单测 11 例＋golden `check_v2`） |
+| `check_en_patches.py` | 补丁池目录正本离线校验（命中计数＝expect、C2 准入、INDEX 一致性、git apply 预演、公共性探针；ADR-0062/0063/0085）。**2026-12-15 A3.1 已删**（Rust `sep check en-patches` 承接＋单测 20 例） |
+| `check_stages.py` | 判据登记表核对（S1–S7 链闭合／判据唯一／强制集／类型／承载体／对象域／命名对应＋ST1–ST14 阶段轨）。**2026-12-15 A3.1 已删**（Rust `sep check stages` 承接＋反例单测，golden `check_stages`） |
 | `qa_sample.py` | H2 分层抽样计划（T173；每层≥1、总量≥max(20,10%)、sha256 定序）。**2026-12-14 A3.1 已删**（Rust `sep qa-sample` 承接，golden `qa_sample`） |
 | `check_governance.py` | 归档／留存／度量／AI 治理／发布后校验（T174）。**2026-12-14 A3.1 已删**（Rust `sep check v2` 聚合＋`v2.rs` 13 例单测承接，golden `check_v2`） |
 | `check_t175.py` | T175 差异表／pilot 计划／G5／收口校验。**2026-12-14 A3.1 已删**（Rust `sep check v2` 聚合＋`v2.rs` 13 例单测承接，golden `check_v2`） |
@@ -90,7 +92,7 @@
 | `term_flow.py` | 术语落册统一流水线（rowspec 驱动幂等落册，specs/008）。**自 069 T032 起归档只读（仅 `--dry-run`）**。**2026-12-14 A3.1 已删**（Rust `sep termbase flow` 承接，golden `term_flow`） |
 | `registry_azsort.py` | 登记册 A–Z 分节重排（行序守恒门＋幂等，specs/033 消费方）。**已迁 `sep registry azsort`（T068，2026-12-04）**；迁移中发现并修正 Python 侧人名册判定 bug（`basename(path) == PERSON_FILE` 恒假，会把人名表按术语表头重写）；本行保留至 T041 删除 Python |
 | `gen_en_summary.py` | 生成 GitBook 英文空间 TOC `en/SUMMARY-en.md`（ADR-0056，生成物不手改）；`--check` 只校验（已并入 `check_catalog_network.py` 的 G2 门）。**2026-12-14 A3.1 已删**（Rust `sep check gen-en-summary` 承接，golden `gen_en_summary`） |
-| `en_patch_lib.py` | 补丁池唯一解析实现（目录正本三律＋C2 准入谓词＋`origin` 出处二分类，ADR-0062/0063/0085；消费方＝yuanwen.py/check_en_patches.py） |
+| `en_patch_lib.py` | 补丁池唯一解析实现（目录正本三律＋C2 准入谓词＋`origin` 出处二分类，ADR-0062/0063/0085；消费方＝yuanwen.py；离线体检由 Rust `sep check en-patches` 承接） |
 | `common.py` | 管线共享库（UTF-8 读写＋写后读回核验、SHA-256、SUMMARY 三级 zh_doc 匹配；非 CLI）。**大部分已由 Rust std／sha2／serde 承接（073-A2.1，2026-12-05）**；`find_zh_doc`／`zh_doc_from_lines` 挂 A2.5；本行保留至 T041 删除 Python |
 | `compose_from_ledger.py` | 【已废弃留档】旧布局（tasks/h/）账本拼装器（specs/040 F-25） |
 | `migrate_exec.py` | 【已废弃留档】拼音 slug 迁移执行器（ADR-0007/0008 后布局已不存在） |

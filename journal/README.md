@@ -11,7 +11,7 @@
 ## 怎么读
 
 * 派生视图：`python tools/journal_view.py`（只读，不写文件）。
-* 节点集与判据归属：`rules/pipeline.json`（唯一事实源，`tools/check_stages.py` 校验）。
+* 节点集与判据归属：`rules/pipeline.json`（唯一事实源，`sep check stages` 校验）。
 * 事件模型：`rules/journal-schema.json`。
 
 ## 迁移口径（2026-11-18）

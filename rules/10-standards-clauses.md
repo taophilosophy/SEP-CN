@@ -86,8 +86,8 @@
 
 **机读与工具（T173／ADR-0095）**：
 
-* 评分卡：`rules/qa-scorecard.json`（七类、严重度权重、公式、阈值、抽样）；校验与计分 `python tools/check_qa_scorecard.py [--score findings.json]`。
-* 抽样：`python tools/qa_sample.py <zh-doc>`；H2 分层、每层≥1 段、总量≥max(20, 10%)、`sha256(slug+段序号)` 定序；任一样本 Critical 即转全量复核。
+* 评分卡：`rules/qa-scorecard.json`（七类、严重度权重、公式、阈值、抽样）；校验与计分 `sep check v2 [--score findings.json]`。
+* 抽样：`sep qa-sample <zh-doc>`；H2 分层、每层≥1 段、总量≥max(20, 10%)、`sha256(slug+段序号)` 定序；任一样本 Critical 即转全量复核。
 * 评估者：`rules/evaluator-registry.json`；资格记录沿用 T171 `competences`；校准模板见 `results/t173-calibration-template.md`，阈值先测后定。
 * 口径分写：出版编校用 CY/T 266-2023 的 1/10000；GB/T 19682-2005 的 1.5‰ 只作服务基线，不作出版门；`project_spec.qa_level` 须写明所用门。
 

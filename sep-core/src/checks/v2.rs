@@ -186,6 +186,12 @@ fn check_model(d: &Value) -> Vec<String> {
 }
 
 fn check_qa(card: &Value, ev: &Value) -> Vec<String> {
+    let mut errors = check_qa_card(card);
+    errors.extend(check_qa_evaluator(ev));
+    errors
+}
+
+fn check_qa_card(card: &Value) -> Vec<String> {
     let mut errors = Vec::new();
     let cats = card
         .get("categories")
@@ -277,7 +283,11 @@ fn check_qa(card: &Value, ev: &Value) -> Vec<String> {
         errors.push("sampling.manual.critical_escalation 须为 full".to_string());
     }
 
-    // evaluator registry
+    errors
+}
+
+fn check_qa_evaluator(ev: &Value) -> Vec<String> {
+    let mut errors = Vec::new();
     let roles = ev.get("roles").and_then(|x| x.as_object()).cloned().unwrap_or_default();
     for key in ["evaluator", "arbiter"] {
         let Some(rec) = roles.get(key).and_then(|x| x.as_object()) else {
@@ -327,6 +337,129 @@ fn check_qa(card: &Value, ev: &Value) -> Vec<String> {
         }
     }
     errors
+}
+
+/// ISO 5060 计分（自 `tools/check_qa_scorecard.py` 的 `score()` 迁移）。
+pub fn score(card: &Value, words: i64, items: &[Value]) -> Result<Value, String> {
+    if words <= 0 {
+        return Err("words 须为正数".to_string());
+    }
+    let cats = card
+        .get("categories")
+        .and_then(|x| x.as_object())
+        .ok_or("评分卡缺 categories")?;
+    let sev = card
+        .get("severity")
+        .and_then(|x| x.as_object())
+        .ok_or("评分卡缺 severity")?;
+    let mut penalty: i64 = 0;
+    let mut critical: i64 = 0;
+    for item in items {
+        let cat_name = item.get("category").and_then(|x| x.as_str()).unwrap_or("");
+        let Some(cat) = cats.get(cat_name) else {
+            return Err(format!("未知类别: {cat_name:?}"));
+        };
+        let level = item.get("severity").and_then(|x| x.as_str()).unwrap_or("");
+        let Some(sev_weight) = sev.get(level).and_then(|x| x.as_i64()) else {
+            return Err(format!("未知严重度: {level:?}"));
+        };
+        let count = item.get("count").and_then(|x| x.as_i64()).unwrap_or(0);
+        if count < 0 {
+            return Err("count 不得为负".to_string());
+        }
+        let weight = cat.get("weight").and_then(|x| x.as_i64()).unwrap_or(0);
+        penalty += weight * sev_weight * count;
+        if level == "Critical" {
+            critical += count;
+        }
+    }
+    let normed = penalty as f64 / words as f64 * 1000.0;
+    let cal = card
+        .get("calibration")
+        .and_then(|x| x.get("parameters"))
+        .cloned()
+        .unwrap_or(Value::Null);
+    let pt = cal.get("passing_threshold").and_then(|x| x.as_f64()).unwrap_or(90.0);
+    let app = cal
+        .get("acceptable_penalty_points")
+        .and_then(|x| x.as_f64())
+        .unwrap_or(10.0);
+    let mut score_value = if pt > 0.0 && pt < 100.0 && app > 0.0 {
+        pt + (1.0 - normed / app) * (100.0 - pt)
+    } else {
+        100.0 - normed
+    };
+    if score_value < 0.0 {
+        score_value = 0.0;
+    }
+    let th = card
+        .get("thresholds")
+        .and_then(|x| x.as_object())
+        .ok_or("评分卡缺 thresholds")?;
+    let pub_th = th
+        .get("publication")
+        .and_then(|x| x.as_object())
+        .ok_or("评分卡缺 thresholds.publication")?;
+    let svc_th = th
+        .get("service")
+        .and_then(|x| x.as_object())
+        .ok_or("评分卡缺 thresholds.service")?;
+    let pub_crit = pub_th.get("critical").and_then(|x| x.as_i64()).unwrap_or(0);
+    let pub_min = pub_th.get("min_score").and_then(|x| x.as_f64()).unwrap_or(0.0);
+    let svc_crit = svc_th.get("critical").and_then(|x| x.as_i64()).unwrap_or(0);
+    let svc_min = svc_th.get("min_score").and_then(|x| x.as_f64()).unwrap_or(0.0);
+    let rounded = (score_value * 100.0).round() / 100.0;
+    Ok(json!({
+        "words": words,
+        "penalty": penalty,
+        "score": rounded,
+        "critical": critical,
+        "pass_publication": critical <= pub_crit && score_value >= pub_min,
+        "pass_service": critical <= svc_crit && score_value >= svc_min,
+        "scorecard_version": card.get("version").cloned().unwrap_or(Value::Null),
+    }))
+}
+
+/// `sep check v2 --score <findings>`：校验评分卡与评估者登记后按 findings 计分。
+pub fn score_file(root: &Path, findings_rel: &str) -> Envelope {
+    let card = match load(root, "rules/qa-scorecard.json") {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("check.v2", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_INPUT", e)]);
+        }
+    };
+    let mut errors = check_qa_card(&card);
+    match load(root, "rules/evaluator-registry.json") {
+        Ok(ev) => errors.extend(check_qa_evaluator(&ev)),
+        Err(e) => errors.push(format!("evaluator registry: {e}")),
+    }
+    let findings = match load(root, findings_rel) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("check.v2", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_INPUT", e)]);
+        }
+    };
+    let Some(words) = findings.get("words").and_then(|x| x.as_i64()) else {
+        return Envelope::new("check.v2", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![crate::Diagnostic::error("E_INPUT", "findings.words 缺失或非整数")]);
+    };
+    let items: Vec<Value> = findings
+        .get("items")
+        .and_then(|x| x.as_array())
+        .cloned()
+        .unwrap_or_default();
+    let mut result = match score(&card, words, &items) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("check.v2", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_SCORE", e)]);
+        }
+    };
+    result["errors"] = json!(errors);
+    let code = if errors.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
+    Envelope::new("check.v2", code).with_data(result)
 }
 
 fn check_archive(root: &Path, schema: &Value, manifest: &Value) -> Vec<String> {
@@ -811,6 +944,136 @@ mod tests {
 
     fn valid_model() -> Value {
         json!({"models": [model_rec("m1")]})
+    }
+
+    // 073-A3.1：对齐 `test_qa_scorecard.py`（ISO 5060 校验与计分）。
+
+    fn repo_root() -> std::path::PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .unwrap_or(Path::new("."))
+            .to_path_buf()
+    }
+
+    fn repo_card() -> Value {
+        load(&repo_root(), "rules/qa-scorecard.json").unwrap()
+    }
+
+    fn repo_evaluator() -> Value {
+        load(&repo_root(), "rules/evaluator-registry.json").unwrap()
+    }
+
+    #[test]
+    fn qa_repo_scorecard_valid() {
+        assert!(
+            check_qa_card(&repo_card()).is_empty(),
+            "{:?}",
+            check_qa_card(&repo_card())
+        );
+    }
+
+    #[test]
+    fn qa_missing_category_rejected() {
+        let mut d = repo_card();
+        d["categories"].as_object_mut().unwrap().remove("design");
+        assert!(check_qa_card(&d).iter().any(|e| e.contains("缺类别 design")));
+    }
+
+    #[test]
+    fn qa_severity_and_metric_rules() {
+        let mut d = repo_card();
+        d["categories"]["accuracy"]["severity"] = json!("Fatal");
+        assert!(!check_qa_card(&d).is_empty());
+        let mut d = repo_card();
+        d["metrics"]["publication"]["limit"] = json!("1.5‰");
+        assert!(check_qa_card(&d).iter().any(|e| e.contains("publication.limit")));
+    }
+
+    #[test]
+    fn qa_sampling_rules() {
+        let mut d = repo_card();
+        d["sampling"]["manual"]["order"] = json!("manual");
+        assert!(check_qa_card(&d).iter().any(|e| e.contains("sha256")));
+    }
+
+    #[test]
+    fn qa_score_zero_findings() {
+        let r = score(&repo_card(), 10000, &[]).unwrap();
+        assert_eq!(r["score"], 100.0);
+        assert_eq!(r["pass_publication"], true);
+    }
+
+    #[test]
+    fn qa_critical_fails_publication() {
+        let r = score(
+            &repo_card(),
+            1_000_000_000,
+            &[json!({"category": "accuracy", "severity": "Critical", "count": 1})],
+        )
+        .unwrap();
+        assert_eq!(r["critical"], 1);
+        assert_eq!(r["pass_publication"], false);
+    }
+
+    #[test]
+    fn qa_penalty_math() {
+        let r = score(
+            &repo_card(),
+            1000,
+            &[json!({"category": "accuracy", "severity": "Critical", "count": 1})],
+        )
+        .unwrap();
+        assert_eq!(r["penalty"], 100);
+        assert_eq!(r["score"], 0.0);
+    }
+
+    #[test]
+    fn qa_calibrated_formula() {
+        let mut d = repo_card();
+        d["calibration"]["parameters"] = json!({"passing_threshold": 80, "acceptable_penalty_points": 10});
+        let r = score(
+            &d,
+            1000,
+            &[json!({"category": "linguistic", "severity": "Minor", "count": 1})],
+        )
+        .unwrap();
+        assert_eq!(r["penalty"], 5);
+        assert_eq!(r["score"], 90.0);
+    }
+
+    #[test]
+    fn qa_unknown_category_rejected() {
+        let err = score(
+            &repo_card(),
+            1000,
+            &[json!({"category": "bogus", "severity": "Minor", "count": 1})],
+        )
+        .unwrap_err();
+        assert!(err.contains("未知类别"), "{err}");
+    }
+
+    #[test]
+    fn qa_evaluator_registry_valid_and_negative() {
+        assert!(check_qa_evaluator(&repo_evaluator()).is_empty());
+        let mut d = repo_evaluator();
+        d["calibration"]["threshold"] = Value::Null;
+        d["calibration"]["threshold_status"] = json!("set");
+        assert!(!check_qa_evaluator(&d).is_empty());
+        let mut d = repo_evaluator();
+        d["roles"].as_object_mut().unwrap().remove("arbiter");
+        assert!(!check_qa_evaluator(&d).is_empty());
+    }
+
+    #[test]
+    fn qa_single_evaluator_requires_disclosure_fields() {
+        let mut d = repo_evaluator();
+        d["calibration"]["method"] = json!("single");
+        assert!(check_qa_evaluator(&d).is_empty(), "{:?}", check_qa_evaluator(&d));
+        d["calibration"]["record_fields"]
+            .as_array_mut()
+            .unwrap()
+            .retain(|x| x.as_str() != Some("disclosure"));
+        assert!(check_qa_evaluator(&d).iter().any(|e| e.contains("disclosure")));
     }
 
     #[test]

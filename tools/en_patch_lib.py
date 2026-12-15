@@ -6,7 +6,7 @@
   baseline/en-patches/INDEX.json   生成物（禁手改）
 
 本模块是**唯一解析实现**：转换器（`tools/yuanwen.py`）、离线体检
-（`tools/check_en_patches.py`）与迁移脚本共用，避免三处各写一套。
+（`sep check en-patches`，Rust）与迁移脚本共用，避免三处各写一套。
 
 补丁语义（行锚定）：
   每个 *.patch 恰含 1 个减行与 1 个加行；`find` 取减行全文、`replace` 取加行全文。

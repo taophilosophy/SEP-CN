@@ -23,7 +23,7 @@
 
 ## 公共性探针
 
-`python tools/check_en_patches.py` 对每条空白差补丁提取变更核心 token，统计它在其他词条中的命中：
+`sep check en-patches` 对每条空白差补丁提取变更核心 token，统计它在其他词条中的命中：
 
 * 他件命中 ≥1 → 输出 `PUBLIC …（候选升档）`，计入 `public_candidates`；
 * 只告警不拦；标记差补丁不探（标签同形≠同一缺陷）；

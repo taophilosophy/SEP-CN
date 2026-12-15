@@ -275,7 +275,7 @@
    "stmt": "差异必属 format_only 或 substantive；无法归类从宽判 substantive",
    "check": {
     "kind": "gate",
-    "ref": "check_en_patches.py"
+    "ref": "sep check en-patches"
    },
    "source": [
     "C18"
@@ -288,7 +288,7 @@
    "stmt": "format_only 只以虚拟补丁表达，物理文件均不改",
    "check": {
     "kind": "gate",
-    "ref": "check_en_patches.py"
+    "ref": "sep check en-patches"
    },
    "source": [
     "C19"

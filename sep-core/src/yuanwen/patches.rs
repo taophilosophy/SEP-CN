@@ -390,6 +390,238 @@ pub fn check(
 mod tests {
     use super::*;
 
+    fn tmp(tag: &str) -> PathBuf {
+        let d = std::env::temp_dir().join(format!("sep-en-patches-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&d);
+        fs::create_dir_all(&d).unwrap();
+        d
+    }
+
+    fn repo_root() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .unwrap_or(Path::new("."))
+            .to_path_buf()
+    }
+
+    fn sample_patch() -> String {
+        patch_text(Some("upstream-typo"))
+    }
+
+    #[test]
+    fn load_missing_dir_hard_fails() {
+        let d = tmp("missing");
+        assert!(load_from(&d.join("nope")).is_err());
+    }
+
+    #[test]
+    fn load_empty_dir_hard_fails() {
+        let d = tmp("empty");
+        assert!(load_from(&d).is_err());
+    }
+
+    #[test]
+    fn load_index_zero_count_is_legal_empty_pool() {
+        let d = tmp("zero");
+        fs::write(
+            d.join("INDEX.json"),
+            r#"{"schema":"sep-cn-en-patches-dir/1","count":0,"patches":[]}"#,
+        )
+        .unwrap();
+        assert!(load_from(&d).unwrap().is_empty());
+    }
+
+    #[test]
+    fn load_ignores_legacy_single_file() {
+        let d = tmp("legacy");
+        fs::write(d.join("en-patches.json"), r#"{"patches":[]}"#).unwrap();
+        assert!(load_from(&d).is_err(), "旧单文件布局不得被当作正本");
+    }
+
+    #[test]
+    fn load_parses_find_replace_expect() {
+        let d = tmp("parse");
+        fs::write(d.join("P-900.patch"), sample_patch()).unwrap();
+        let out = load_from(&d).unwrap();
+        let p = &out["x"][0];
+        assert_eq!(p.id, "P-1");
+        assert_eq!(p.slug, "x");
+        assert_eq!(p.expect, 1);
+        assert_eq!(p.find, "old");
+        assert_eq!(p.replace, "new");
+        assert_eq!(p.context, vec!["a line".to_string(), "d line".to_string()]);
+    }
+
+    #[test]
+    fn parse_rejects_multi_minus_and_missing_field() {
+        let two = sample_patch() + "-second removed line\n";
+        assert!(parse_patch(&two, "p.patch").is_err());
+        let missing = sample_patch().replace("# source: s\n", "");
+        assert!(parse_patch(&missing, "p.patch").is_err());
+    }
+
+    #[test]
+    fn load_malformed_patch_hard_fails() {
+        let d = tmp("malformed");
+        let broken = sample_patch().replace("-old\n", "");
+        fs::write(d.join("P-902.patch"), broken).unwrap();
+        assert!(load_from(&d).is_err(), "缺减行不得静默跳过");
+    }
+
+    #[test]
+    fn real_pool_passes_admission() {
+        let pool = load(&repo_root()).unwrap();
+        let mut ids = HashSet::new();
+        let mut n = 0;
+        for (slug, items) in &pool {
+            for p in items {
+                assert_eq!(&p.slug, slug);
+                assert!(
+                    p.patch_file.replace('\\', "/").contains("baseline/en-patches/"),
+                    "{}",
+                    p.patch_file
+                );
+                assert!(
+                    admission(&p.find, &p.replace).is_some(),
+                    "池内补丁 {} 应过准入谓词（文字层禁入池）",
+                    p.id
+                );
+                ids.insert(p.id.clone());
+                n += 1;
+            }
+        }
+        assert!(n >= 3, "现役补丁池不应为空（实为 {n}）");
+        assert!(ids.contains("P-001") && ids.contains("P-003"), "{ids:?}");
+    }
+
+    #[test]
+    fn real_pool_reverses_to_identity() {
+        let root = repo_root();
+        let pool = load(&root).unwrap();
+        let mut checked = 0;
+        for (slug, items) in &pool {
+            let mut groups: HashMap<String, Vec<&Patch>> = HashMap::new();
+            for p in items {
+                groups.entry(basename(&p.file)).or_default().push(p);
+            }
+            for (fname, group) in groups {
+                let path = root.join("html").join(slug).join(&fname);
+                let Ok(text) = fs::read_to_string(&path) else {
+                    continue;
+                };
+                let mut forward = text.clone();
+                for p in &group {
+                    let n = forward.matches(&p.find).count();
+                    assert_eq!(n, p.expect, "正向 {slug}/{fname} {}", p.id);
+                    for ctx in &p.context {
+                        if !ctx.is_empty() {
+                            assert!(forward.contains(ctx), "上下文失配 {slug}/{fname} {}", p.id);
+                        }
+                    }
+                    forward = forward.replace(&p.find, &p.replace);
+                }
+                let mut back = forward.clone();
+                for p in group.iter().rev() {
+                    let n = back.matches(&p.replace).count();
+                    assert_eq!(n, p.expect, "逆应用 {slug}/{fname} {}", p.id);
+                    back = back.replace(&p.replace, &p.find);
+                }
+                assert_eq!(back, text, "unpatch∘patch ≠ id（{slug}/{fname}）");
+                assert_eq!(
+                    apply(&pool, slug, text.clone(), &fname).unwrap(),
+                    forward,
+                    "正向须与生产链同源（{slug}/{fname}）"
+                );
+                checked += 1;
+            }
+        }
+        assert!(checked > 0, "现役池应至少覆盖一个文件");
+    }
+
+    #[test]
+    fn apply_is_file_scoped() {
+        let mk = |file: &str, find: &str, replace: &str| Patch {
+            id: "P-1".into(),
+            slug: "x".into(),
+            file: file.into(),
+            expect: 1,
+            find: find.into(),
+            replace: replace.into(),
+            context: Vec::new(),
+            patch_file: "p.patch".into(),
+        };
+        let mut map = HashMap::new();
+        map.insert(
+            "x".to_string(),
+            vec![
+                mk("html/x/index.html", "old", "new"),
+                mk("html/x/notes.html", "alpha", "beta"),
+            ],
+        );
+        assert_eq!(apply(&map, "x", "old alpha".into(), "index.html").unwrap(), "new alpha");
+        assert_eq!(
+            apply(&map, "x", "old alpha".into(), "notes.html").unwrap(),
+            "old beta",
+            "index.html 补丁不得作用于 notes.html"
+        );
+        assert_eq!(apply(&map, "x", "old".into(), "index.html").unwrap(), "new");
+    }
+
+    #[test]
+    fn public_hits_counts_files() {
+        let d = tmp("public");
+        for (slug, body) in [("a", "x Einstein1949b y"), ("b", "no hit"), ("c", "x Einstein1949b y")] {
+            fs::create_dir_all(d.join("html").join(slug)).unwrap();
+            fs::write(d.join("html").join(slug).join("index.html"), body).unwrap();
+        }
+        let keys: HashSet<String> = ["Einstein1949b".to_string()].into_iter().collect();
+        let hits = public_hits(&d, &keys);
+        let mut got = hits["Einstein1949b"].clone();
+        got.sort();
+        assert_eq!(got, vec!["a".to_string(), "c".to_string()]);
+    }
+
+    #[test]
+    fn index_issues_consistency_and_tamper() {
+        let d = tmp("index");
+        let body = sample_patch();
+        fs::write(d.join("P-900.patch"), &body).unwrap();
+        let sha = sha256_hex(body.as_bytes());
+        let idx = json!({
+            "schema": "sep-cn-en-patches-dir/1",
+            "count": 1,
+            "patches": [{"id": "P-900", "slug": "x", "file": "html/x/index.html",
+                         "expect": 1, "category": "c", "source": "s",
+                         "patch": "baseline/en-patches/P-900.patch", "sha256": sha}]
+        });
+        fs::write(d.join("INDEX.json"), idx.to_string()).unwrap();
+        assert!(index_issues(&d).is_empty(), "{:?}", index_issues(&d));
+        fs::write(d.join("P-900.patch"), format!("{body}\n")).unwrap();
+        let issues = index_issues(&d);
+        assert!(issues.iter().any(|m| m.contains("sha256")), "{issues:?}");
+    }
+
+    #[test]
+    fn index_missing_flagged() {
+        let d = tmp("index-missing");
+        assert!(!index_issues(&d).is_empty());
+    }
+
+    #[test]
+    fn check_real_repo_is_green() {
+        let env = check(&repo_root(), None, None, true, false, true);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["mismatch"], 0, "{}", env.data);
+        assert!(env.data["patches"].as_u64().unwrap_or(0) >= 3, "{}", env.data);
+    }
+
+    #[test]
+    fn check_missing_pool_is_input_error() {
+        let d = tmp("check-missing");
+        let env = check(&d, None, None, true, false, true);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{:?}", env.errors);
+    }
+
     #[test]
     fn parse_minimal_patch() {
         let t = "# id: P-1\n# slug: x\n# file: html/x/index.html\n# expect: 1\n# category: c\n# source: s\n# origin: upstream-typo\n--- a\n+++ b\n@@ -1 +1 @@\n-old\n+new\n";
@@ -438,9 +670,11 @@ mod tests {
         lines.extend([
             "--- a".to_string(),
             "+++ b".to_string(),
-            "@@ -1 +1 @@".to_string(),
+            "@@ -1,3 +1,3 @@".to_string(),
+            " a line".to_string(),
             "-old".to_string(),
             "+new".to_string(),
+            " d line".to_string(),
         ]);
         lines.join("\n") + "\n"
     }

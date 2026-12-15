@@ -1400,7 +1400,7 @@
    "std": "ISO/IEC 11179-5:2015／GB/T 18391.5-2009",
    "clause": "标识与名称分离、唯一、稳定、不复用",
    "owner": "rules/naming.json",
-   "tool": "check_stages S7",
+   "tool": "sep check stages S7",
    "status": "adopted"
   },
   {
@@ -1408,7 +1408,7 @@
    "std": "ISO/IEC/IEEE 12207:2026",
    "clause": "配置标识与生命周期过程",
    "owner": "rules/09 过程标准化",
-   "tool": "check_stages/check_layout",
+   "tool": "sep check stages/check layout",
    "status": "adopted"
   },
   {

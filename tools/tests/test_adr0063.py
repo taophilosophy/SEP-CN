@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from check_en_patches import admission  # noqa: E402
+from tools.en_patch_lib import admission  # noqa: E402
 
 
 class TestPatchAdmission(unittest.TestCase):

@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """命名登记表读取与别名解析（ADR-0080）。
 
-单一事实源：rules/naming.json。本模块只读，不做判据裁决（裁决在 check_stages S7）。
+单一事实源：rules/naming.json。本模块只读，不做判据裁决（裁决在 `sep check stages` S7）。
 三层：identifier（永不变）／name（可演进）／state（identifier 派生）；历史 journal
 与 tasks.steps 里的旧节点名经 aliases 归一，记录本身不改写（ISO 15489-1、P5）。
 
-不导入 pipeline.json：避免与 task_ops／check_stages 形成循环依赖；两者的一致性由 S7 交叉核对。
+不导入 pipeline.json：避免与 task_ops／`sep check stages` 形成循环依赖；两者的一致性由 S7 交叉核对。
 """
 
 import json
@@ -188,7 +188,7 @@ def validate(path=None):
     for c in reg.get("revert_checkpoints", []):
         if c not in used:
             errs.append("revert_checkpoints 含未知节点: %s" % c)
-    # v2 阶段轨块（063 §1.3–§1.8）：结构自洽；跨文件核对在 check_stages ST1–ST14
+    # v2 阶段轨块（063 §1.3–§1.8）：结构自洽；跨文件核对在 `sep check stages` ST1–ST14
     if reg.get("schema") == "sep-naming/v2":
         stages = reg.get("stages")
         campaigns = reg.get("campaigns")

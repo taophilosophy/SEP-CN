@@ -143,13 +143,32 @@ fn carrier_ok(root: &Path, pipe: &Value, name: &str) -> (bool, String) {
 
 pub fn run(root: &Path) -> Envelope {
     let pipe_path = root.join("rules").join("pipeline.json");
-    let naming_path = root.join("rules").join("naming.json");
     let pipe = match load_json(&pipe_path) {
         Ok(v) => v,
         Err(e) => {
             return Envelope::new("check.stages", 2).with_errors(vec![Diagnostic::error("E_INPUT", e)]);
         }
     };
+    let hits = evaluate(root, &pipe);
+    finish(hits, arr(&pipe, "nodes").len())
+}
+
+/// S1–S7＋阶段轨；拆出以便反例测试注入改动后的 pipeline／naming。
+fn evaluate(root: &Path, pipe: &Value) -> Vec<Hit> {
+    let mut hits = evaluate_structure(root, pipe);
+    match load_json(&root.join("rules").join("naming.json")) {
+        Ok(reg) => evaluate_registry(root, pipe, &reg, &mut hits),
+        Err(e) => hits.push(Hit {
+            code: "S7".into(),
+            name: "登记表自洽".into(),
+            ok: false,
+            detail: e,
+        }),
+    }
+    hits
+}
+
+fn evaluate_structure(root: &Path, pipe: &Value) -> Vec<Hit> {
     let mut hits: Vec<Hit> = Vec::new();
     let mut rec = |code: &str, name: &str, ok: bool, detail: String| {
         hits.push(Hit {
@@ -160,14 +179,14 @@ pub fn run(root: &Path) -> Envelope {
         });
     };
 
-    let nodes = arr(&pipe, "nodes");
+    let nodes = arr(pipe, "nodes");
     let by: HashMap<String, &Value> = nodes.iter().map(|n| (s(n, "id"), n)).collect();
     let ids: HashSet<String> = by.keys().cloned().collect();
     let mand: HashSet<String> = arr(pipe.get("mandatory_minimum").unwrap_or(&Value::Null), "nodes")
         .iter()
         .map(|v| v.as_str().unwrap_or_default().to_string())
         .collect();
-    let owner: HashMap<String, Vec<String>> = obj(&pipe, "criteria_owner")
+    let owner: HashMap<String, Vec<String>> = obj(pipe, "criteria_owner")
         .iter()
         .filter(|(k, _)| k.as_str() != "note")
         .map(|(k, v)| {
@@ -297,7 +316,7 @@ pub fn run(root: &Path) -> Envelope {
     let mut owner_keys: Vec<String> = owner.keys().cloned().collect();
     owner_keys.sort();
     for g in &owner_keys {
-        let (ok, detail) = carrier_ok(root, &pipe, g);
+        let (ok, detail) = carrier_ok(root, pipe, g);
         if !ok {
             dangling_carrier.push(format!("{g}->{detail}"));
         }
@@ -320,7 +339,7 @@ pub fn run(root: &Path) -> Envelope {
         })
         .collect();
     for g in &hard_gates {
-        let c = obj(&pipe, "criteria_carrier").get(g);
+        let c = obj(pipe, "criteria_carrier").get(g);
         let lvl = c.map(|v| s(v, "level")).unwrap_or_else(|| "hard".to_string());
         if lvl != "hard" {
             level_bad.push(format!("{g}（level={lvl}）"));
@@ -334,7 +353,7 @@ pub fn run(root: &Path) -> Envelope {
     );
 
     // S6
-    let domains = obj(&pipe, "criteria_domain");
+    let domains = obj(pipe, "criteria_domain");
     let undeclared: Vec<String> = owner_keys
         .iter()
         .filter(|g| g.as_str() != "note" && !domains.contains_key(*g))
@@ -381,16 +400,23 @@ pub fn run(root: &Path) -> Envelope {
     );
     rec("S6", "节点对象类未过载（提示，≤3）", true, "无".into());
 
-    // S7：登记表自洽＋与管线一致
-    let reg = match load_json(&naming_path) {
-        Ok(v) => v,
-        Err(e) => {
-            rec("S7", "登记表自洽", false, e);
-            return finish(hits, nodes.len());
-        }
+    hits
+}
+
+fn evaluate_registry(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
+    let mut rec = |code: &str, name: &str, ok: bool, detail: String| {
+        hits.push(Hit {
+            code: code.into(),
+            name: name.into(),
+            ok,
+            detail,
+        });
     };
-    let mut reg_errs = validate_naming(&reg);
-    let reg_ids: HashSet<String> = arr(&reg, "nodes").iter().map(|n| s(n, "identifier")).collect();
+    let nodes = arr(pipe, "nodes");
+    let ids: HashSet<String> = nodes.iter().map(|n| s(n, "id")).collect();
+    // S7：登记表自洽＋与管线一致
+    let mut reg_errs = validate_naming(reg);
+    let reg_ids: HashSet<String> = arr(reg, "nodes").iter().map(|n| s(n, "identifier")).collect();
     if reg_ids != ids {
         let missing: Vec<_> = ids.difference(&reg_ids).cloned().collect();
         let extra: Vec<_> = reg_ids.difference(&ids).cloned().collect();
@@ -438,7 +464,7 @@ pub fn run(root: &Path) -> Envelope {
     rec("S7", "命名属性不在管线重复", dup.is_empty(), format!("重复={dup:?}"));
     // 历史节点名与任务状态
     let mut aliases: HashMap<String, String> = HashMap::new();
-    for n in arr(&reg, "nodes") {
+    for n in arr(reg, "nodes") {
         let ident = s(n, "identifier");
         aliases.insert(ident.clone(), ident.clone());
         aliases.insert(s(n, "name"), ident.clone());
@@ -458,17 +484,17 @@ pub fn run(root: &Path) -> Envelope {
         unresolved.is_empty(),
         format!("解析失败={unresolved:?}"),
     );
-    let mut known_states: HashSet<String> = arr(&reg, "non_node_states")
+    let mut known_states: HashSet<String> = arr(reg, "non_node_states")
         .iter()
         .filter_map(|x| x.as_str())
         .map(|x| x.to_string())
         .collect();
-    for n in arr(&reg, "nodes") {
+    for n in arr(reg, "nodes") {
         if let Some(st) = n.get("state").and_then(|v| v.as_str()) {
             known_states.insert(st.to_string());
         }
     }
-    for k in obj(&reg, "state_aliases").keys() {
+    for k in obj(reg, "state_aliases").keys() {
         known_states.insert(k.clone());
     }
     let stray: Vec<String> = task_states(root)
@@ -477,8 +503,7 @@ pub fn run(root: &Path) -> Envelope {
         .collect();
     rec("S7", "任务状态名在词表内", stray.is_empty(), format!("游离={stray:?}"));
 
-    stage_track(root, &pipe, &reg, &mut hits);
-    finish(hits, nodes.len())
+    stage_track(root, pipe, reg, hits);
 }
 
 fn finish(hits: Vec<Hit>, node_count: usize) -> Envelope {
@@ -695,6 +720,37 @@ fn task_states(root: &Path) -> Vec<String> {
         .filter_map(|v| v.get("state").and_then(|x| x.as_str()).map(|s| s.to_string()))
         .collect();
     out.into_iter().collect()
+}
+
+/// ST5：marks 源文件零改写（工作树脏改即红；无 .git 时跳过）。
+fn mark_git_bad(root: &Path, marks: &[Value]) -> Vec<String> {
+    let mut bad = Vec::new();
+    if !root.join(".git").is_dir() {
+        return bad;
+    }
+    for m in marks {
+        let sources: Vec<String> = arr(m, "sources")
+            .iter()
+            .filter_map(|x| x.as_str())
+            .filter(|sp| root.join(sp).exists())
+            .map(|x| x.to_string())
+            .collect();
+        if sources.is_empty() {
+            continue;
+        }
+        let Ok(out) = std::process::Command::new("git")
+            .args(["status", "--porcelain", "--"])
+            .args(&sources)
+            .current_dir(root)
+            .output()
+        else {
+            continue;
+        };
+        if !String::from_utf8_lossy(&out.stdout).trim().is_empty() {
+            bad.push(format!("{} 源文件有未提交改动", s(m, "prefix")));
+        }
+    }
+    bad
 }
 
 fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
@@ -947,11 +1003,13 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
             }
         }
     }
+    let git_bad = mark_git_bad(root, marks);
+    let mark_ok = src_bad.is_empty() && git_bad.is_empty();
     rec(
         "ST5",
         "marks 源文件零改写",
-        src_bad.is_empty(),
-        format!("不符={src_bad:?}"),
+        mark_ok,
+        format!("不符={:?}", [src_bad, git_bad].concat()),
     );
 
     // ST6
@@ -1346,9 +1404,229 @@ mod tests {
 
     #[test]
     fn repo_pipeline_is_green() {
-        let env = run(&repo_root());
-        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
-        assert_eq!(env.data["failed"], 0, "{}", env.data);
+        let root = repo_root();
+        // 本地工作树可能带未提交改动（ST5 会如实红）；CI/收工时须全绿。
+        let dirty = std::process::Command::new("git")
+            .args(["status", "--porcelain"])
+            .current_dir(&root)
+            .output()
+            .map(|o| !String::from_utf8_lossy(&o.stdout).trim().is_empty())
+            .unwrap_or(false);
+        let env = run(&root);
         assert!(env.data["total"].as_u64().unwrap_or(0) > 0);
+        let fails: Vec<&Value> = env.data["results"]
+            .as_array()
+            .map(|a| a.iter().filter(|r| r["ok"] == false).collect())
+            .unwrap_or_default();
+        if dirty {
+            assert!(
+                fails
+                    .iter()
+                    .all(|r| r["code"] == "ST5" && r["name"] == "marks 源文件零改写"),
+                "脏工作树下只允许 ST5 源文件项红：{fails:?}"
+            );
+        } else {
+            assert!(fails.is_empty(), "{fails:?}");
+            assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        }
+    }
+
+    // ---- S1/S2/S5/S6/S7 与 ST3/ST4/ST8 反例（自 test_check_stages.py／test_naming.py 移植）----
+
+    fn repo_pipeline() -> Value {
+        let text = fs::read_to_string(repo_root().join("rules/pipeline.json")).unwrap();
+        serde_json::from_str(&text).unwrap()
+    }
+
+    fn tmp(tag: &str) -> PathBuf {
+        let d = std::env::temp_dir().join(format!("sep-stages-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&d);
+        fs::create_dir_all(&d).unwrap();
+        d
+    }
+
+    fn node_mut<'a>(pipe: &'a mut Value, id: &str) -> &'a mut Value {
+        pipe["nodes"]
+            .as_array_mut()
+            .unwrap()
+            .iter_mut()
+            .find(|n| n["id"].as_str() == Some(id))
+            .unwrap()
+    }
+
+    fn has_fail(hits: &[Hit], code: &str, name: &str) -> bool {
+        hits.iter().any(|h| h.code == code && h.name == name && !h.ok)
+    }
+
+    #[test]
+    fn carrier_errata_is_rust_and_resolves() {
+        let pipe = repo_pipeline();
+        let c = &pipe["criteria_carrier"]["errata_check"];
+        assert_eq!(c["kind"], "rust", "{c}");
+        let rel = c["path"].as_str().unwrap();
+        assert!(repo_root().join(rel).is_file(), "{rel}");
+    }
+
+    #[test]
+    fn s2_dual_gate_red() {
+        let mut pipe = repo_pipeline();
+        node_mut(&mut pipe, "tr-03")["criteria"] = json!(["check_pairs", "check_style"]);
+        let hits = evaluate_structure(&repo_root(), &pipe);
+        assert!(has_fail(&hits, "S2", "判据硬拦唯一"), "{hits:?}");
+    }
+
+    #[test]
+    fn s1_break_chain_red() {
+        let mut pipe = repo_pipeline();
+        node_mut(&mut pipe, "ex-03")["prev"] = Value::Null;
+        let hits = evaluate_structure(&repo_root(), &pipe);
+        assert!(has_fail(&hits, "S1", "链首唯一"), "{hits:?}");
+    }
+
+    #[test]
+    fn s5_dangling_carrier_red() {
+        let mut pipe = repo_pipeline();
+        node_mut(&mut pipe, "tr-03")["criteria"] = json!(["nonexistent_tool"]);
+        pipe["criteria_owner"]["nonexistent_tool"] = json!(["tr-03"]);
+        let hits = evaluate_structure(&repo_root(), &pipe);
+        assert!(has_fail(&hits, "S5", "判据承载体可解析"), "{hits:?}");
+    }
+
+    #[test]
+    fn s5_warn_carrier_on_hard_gate_red() {
+        let mut pipe = repo_pipeline();
+        pipe["criteria_carrier"]["check_style"] =
+            json!({"kind": "external", "config": ".nonexistent.jsonc", "level": "warn"});
+        let hits = evaluate_structure(&repo_root(), &pipe);
+        assert!(has_fail(&hits, "S5", "硬拦判据不由告警级承载"), "{hits:?}");
+    }
+
+    #[test]
+    fn s6_multi_criteria_declares_object_class() {
+        let pipe = repo_pipeline();
+        for n in arr(&pipe, "nodes") {
+            let crit = arr(n, "criteria").iter().filter(|x| !x.is_null()).count();
+            if crit > 1 {
+                assert!(!n.get("object_class").is_none_or(|v| v.is_null()), "{}", s(n, "id"));
+            }
+        }
+    }
+
+    #[test]
+    fn s6_merge_detected() {
+        let mut pipe = repo_pipeline();
+        let crit = node_mut(&mut pipe, "rv-09")["criteria"].clone();
+        let mut merged: Vec<Value> = crit.as_array().cloned().unwrap_or_default();
+        merged.push(json!("cite_audit"));
+        merged.push(json!("logic_audit"));
+        node_mut(&mut pipe, "rv-09")["criteria"] = Value::Array(merged);
+        let hits = evaluate_structure(&repo_root(), &pipe);
+        assert!(
+            hits.iter().any(|h| h.code == "S6" && !h.ok),
+            "静默归并应被 S6 拦截：{hits:?}"
+        );
+    }
+
+    #[test]
+    fn st4_ex04_lodged_in_12_is_red() {
+        let pipe = repo_pipeline();
+        let mut reg = real_registry();
+        for st in reg["stages"].as_array_mut().unwrap() {
+            if st["id"] == "1.3.3" {
+                st["nodes"] = json!([]);
+            } else if st["id"] == "1.2.4" {
+                st["nodes"] = json!(["ex-04"]);
+            }
+        }
+        let mut hits = Vec::new();
+        stage_track(&repo_root(), &pipe, &reg, &mut hits);
+        assert!(has_fail(&hits, "ST4", "ex 寄居表逐条一致"), "{hits:?}");
+    }
+
+    #[test]
+    fn st3_tr03_in_24_is_red() {
+        let pipe = repo_pipeline();
+        let mut reg = real_registry();
+        for st in reg["stages"].as_array_mut().unwrap() {
+            if st["id"] == "2.3" {
+                st["nodes"] = json!([]);
+            } else if st["id"] == "2.4" {
+                st["nodes"] = json!(["tr-04", "tr-03"]);
+            }
+        }
+        let mut hits = Vec::new();
+        stage_track(&repo_root(), &pipe, &reg, &mut hits);
+        assert!(hits.iter().any(|h| h.code == "ST3" && !h.ok), "{hits:?}");
+    }
+
+    #[test]
+    fn st8_stage_token_in_tasks_is_red() {
+        let d = tmp("stage-write");
+        fs::create_dir_all(d.join("tasks")).unwrap();
+        fs::write(d.join("tasks/t.json"), r#"{"kind":"retranslate","state":"1.2.3"}"#).unwrap();
+        assert!(!write_ban(&d).is_empty(), "阶段号写入应被拦截");
+    }
+
+    #[test]
+    fn s7_new_node_without_registry_entry_is_red() {
+        let mut pipe = repo_pipeline();
+        pipe["nodes"].as_array_mut().unwrap().push(json!({
+            "id": "rv-20", "prev": "sg-03", "type": "stage", "seg": "seg3",
+            "criteria": [], "mandatory": false
+        }));
+        let hits = evaluate(&repo_root(), &pipe);
+        assert!(has_fail(&hits, "S7", "登记表与管线一一对应"), "{hits:?}");
+    }
+
+    #[test]
+    fn s7_unresolved_historical_node_is_red() {
+        let d = tmp("journal");
+        fs::create_dir_all(d.join("rules")).unwrap();
+        fs::create_dir_all(d.join("journal")).unwrap();
+        fs::copy(repo_root().join("rules/naming.json"), d.join("rules/naming.json")).unwrap();
+        fs::write(d.join("journal/events.ndjson"), "{\"node\":\"phantom-node\"}\n").unwrap();
+        let hits = evaluate(&d, &repo_pipeline());
+        assert!(has_fail(&hits, "S7", "历史节点名可归一"), "{hits:?}");
+    }
+
+    #[test]
+    fn s7_stray_task_state_is_red() {
+        let d = tmp("task-state");
+        fs::create_dir_all(d.join("rules")).unwrap();
+        fs::create_dir_all(d.join("tasks")).unwrap();
+        fs::copy(repo_root().join("rules/naming.json"), d.join("rules/naming.json")).unwrap();
+        fs::write(d.join("tasks/t.json"), r#"{"kind":"retranslate","state":"halfway"}"#).unwrap();
+        let hits = evaluate(&d, &repo_pipeline());
+        assert!(has_fail(&hits, "S7", "任务状态名在词表内"), "{hits:?}");
+    }
+
+    #[test]
+    fn st5_dirty_mark_source_is_red() {
+        let d = tmp("mark-dirty");
+        fs::create_dir_all(d.join("rules")).unwrap();
+        fs::write(d.join("rules/pipe.json"), "a").unwrap();
+        let git = |args: &[&str]| {
+            std::process::Command::new("git")
+                .args(args)
+                .current_dir(&d)
+                .output()
+                .unwrap()
+        };
+        git(&["init", "-q"]);
+        git(&["-c", "user.name=t", "-c", "user.email=t@example.com", "add", "."]);
+        git(&[
+            "-c",
+            "user.name=t",
+            "-c",
+            "user.email=t@example.com",
+            "commit",
+            "-qm",
+            "x",
+        ]);
+        fs::write(d.join("rules/pipe.json"), "b").unwrap();
+        let marks = vec![json!({"prefix": "P", "sources": ["rules/pipe.json"]})];
+        assert_eq!(mark_git_bad(&d, &marks), vec!["P 源文件有未提交改动".to_string()]);
+        let clean = tmp("mark-clean");
+        assert!(mark_git_bad(&clean, &marks).is_empty(), "无 .git 时跳过");
     }
 }

@@ -22,5 +22,5 @@
 
 * 新增门禁/工具时：先改 `sep-core/src/checks/all.rs` 的 `gates()`（`sep check --list-gates` 是唯一事实源，CI 矩阵自动跟随），再在 [tools.md](tools.md) 工具表与 [ci-workflows.md](ci-workflows.md) 工作流条目登记；迁移期 `tools/check_all.py --list-gates` 只作对账，不得另立清单。判定权归属在 [judgment-rights.md](judgment-rights.md) 认领。
 * Rust 工程改动（结构、Cargo、缓存、发布、脚本迁移、CI 白名单）先读 [rust-engineering.md](rust-engineering.md)；预算数值以 ADR-0111 表 1 为准，标准登记以 `rules/standards.json` 为准。
-* 流程 v2 校验（T172–T175）：`tools/check_v2.py` 聚合 TBX、风险矩阵、模型登记、评分卡、治理与 T175 清单六项，已入 `check_all` GATES；子工具见 [tools.md](tools.md)。
+* 流程 v2 校验（T172–T175）：`sep check v2` 聚合 TBX、风险矩阵、模型登记、评分卡、治理与 T175 清单六项，已入 `check --all` GATES；`--score <findings>` 按 ISO 5060 评分卡计分；子工具见 [tools.md](tools.md)。
 * 本目录内引用其他规则用相对路径 `../0X-*.md`，引用 ADR 用 `../adr/`。
