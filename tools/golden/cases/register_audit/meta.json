@@ -1,14 +1,11 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/register_audit.py",
-  "--all",
-  "--json"
- ],
+ "command": [],
  "commit": "d0066eb190d6949195f7d778f184cfb4abac514e",
  "compare_mode": "canonical-json",
- "dynamic_fields": ["false_positive_list"],
+ "dynamic_fields": [
+  "false_positive_list"
+ ],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "register_audit",

@@ -1,12 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/check_terms.py",
-  "--json",
-  "--registry",
-  "tools/golden/fixtures/registry-errors.md"
- ],
+ "command": [],
  "commit": "3429cea99235e1676d62684c9a261f3a38224d46",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],

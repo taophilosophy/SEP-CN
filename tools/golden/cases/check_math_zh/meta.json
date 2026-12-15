@@ -1,10 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/check_math_zh.py",
-  "--json"
- ],
+ "command": [],
  "commit": "a2dba106811beddddf5b1164fae22debbc63c829",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],

@@ -1,10 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/check_academic.py",
-  "--json"
- ],
+ "command": [],
  "commit": "6a3f1f27c79e2bc4e2c721764eebeac93f2569b5",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],

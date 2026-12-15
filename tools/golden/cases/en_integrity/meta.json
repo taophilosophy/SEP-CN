@@ -1,12 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/en_integrity.py",
-  "action",
-  "habermas",
-  "digital-art"
- ],
+ "command": [],
  "commit": "6292c98a0ce0b3fcaab5a7ad0a00b3bf599a2598",
  "compare_mode": "canonical-json",
  "dynamic_fields": [

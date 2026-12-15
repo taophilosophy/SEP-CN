@@ -1,11 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/fetch_entry.py",
-  "--parse-only",
-  "html/action/index.html"
- ],
+ "command": [],
  "commit": "0c8776b4c3db91e6f5963613bea0e056c780baf8",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],

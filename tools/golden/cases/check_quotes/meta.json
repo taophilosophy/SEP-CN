@@ -1,10 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/check_quotes.py",
-  "--json"
- ],
+ "command": [],
  "commit": "40ae2fa445d13075844cced27a5cc88a7f2a6bfc",
  "compare_mode": "canonical-json",
  "dynamic_fields": [

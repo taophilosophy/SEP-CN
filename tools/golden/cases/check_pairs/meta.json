@@ -1,11 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/check_pairs.py",
-  "--gate",
-  "--all"
- ],
+ "command": [],
  "commit": "d20a447db824c84093ef7d2630d61b5ebc7986e1",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],

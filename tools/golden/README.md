@@ -19,7 +19,7 @@ tools/golden/
 | 字段 | 必填 | 说明 |
 | ---- | ---- | ---- |
 | `name` | 是 | 案例名，与目录同名；`^[A-Za-z0-9][A-Za-z0-9._-]*$` |
-| `command` | 是 | argv 列表；首项 `python`／`python3` 运行时替换为当前解释器 |
+| `command` | 是 | argv 列表；首项 `python`／`python3` 运行时替换为当前解释器；Rust 契约轨道留空数组 `[]`（A3.1c 换轨后 53 例均无 Python 命令，回放由 `sep_command` 驱动） |
 | `compare_mode` | 是 | `byte`／`canonical-json`／`artifacts` |
 | `exit_code` | 是 | 期望退出码（录制时写入 expected，meta 中仅为声明） |
 | `result_schema` | 否 | 结果结构说明（人读；机检由比对承担） |

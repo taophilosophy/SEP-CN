@@ -1,11 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/fetch_catalog.py",
-  "--parse-only",
-  "html/_catalog/20261128T014744Z-contents.html"
- ],
+ "command": [],
  "commit": "0c8776b4c3db91e6f5963613bea0e056c780baf8",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],

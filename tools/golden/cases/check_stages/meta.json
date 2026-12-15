@@ -1,10 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/check_stages.py",
-  "--json"
- ],
+ "command": [],
  "commit": "00a9a46d38c5b4b90ab37526a759cfad949b4f81",
  "compare_mode": "canonical-json",
  "dynamic_fields": [

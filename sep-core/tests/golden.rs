@@ -44,6 +44,33 @@ fn golden_cases_all_mapped() {
 }
 
 #[test]
+fn golden_metas_have_no_python_command() {
+    let dir = repo_root().join("tools/golden/cases");
+    let mut count = 0u64;
+    let mut bad = Vec::new();
+    for entry in fs::read_dir(&dir).expect("读案例目录失败") {
+        let entry = entry.expect("读目录项失败");
+        let meta_path = entry.path().join("meta.json");
+        if !meta_path.is_file() {
+            continue;
+        }
+        let raw = fs::read_to_string(&meta_path).expect("读 meta.json 失败");
+        let meta: Value = serde_json::from_str(&raw).expect("解析 meta.json 失败");
+        count += 1;
+        if let Some(argv) = meta.get("command").and_then(Value::as_array)
+            && argv
+                .first()
+                .and_then(Value::as_str)
+                .is_some_and(|c| c == "python" || c == "python3")
+        {
+            bad.push(entry.file_name().to_string_lossy().into_owned());
+        }
+    }
+    assert!(count >= 53, "案例数 {count}");
+    assert!(bad.is_empty(), "残留 python 命令：{bad:?}");
+}
+
+#[test]
 fn golden_replays_frozen_entry_parse() {
     let output = sep(&["golden", "fetch_entry_parse", "--json"]);
     assert!(

@@ -1,11 +1,6 @@
 {
  "artifacts": [],
- "command": [
-  "python",
-  "tools/check_taskfile_invariant.py",
-  "--strict",
-  "--json"
- ],
+ "command": [],
  "commit": "268550a2d1987796964d8ddc864bcd5f4c3ca1c9",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
