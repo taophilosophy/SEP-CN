@@ -1,5 +1,6 @@
 file	line	ref	disposition	context
 .github/pull_request_template.md	15	tools/check_all.py	待 A3.5 改写为 sep 等价命令	- [ ] `python tools/check_all.py`（或相关 `sep check <gate>`）
+AGENTS.md	41	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	4. **看进度与任务**：`zh/PROGRESS.md`、`python tools/task_ops.py show <slug>`。
 baseline/term-concepts.md	6	tools/check_term_concepts.py	待 A3.5 改写为 sep 等价命令	> 校验：`python tools/check_term_concepts.py`（告警级；`--strict` 时新行缺概念即退出 1）。
 journal/README.md	13	tools/journal_view.py	待 A3.5 改写为 sep 等价命令	* 派生视图：`python tools/journal_view.py`（只读，不写文件）。
 journal/README.md	9	tools/journal_migrate.py	待 A3.5 改写为 sep 等价命令	* 本目录由 `tools/journal_migrate.py`（一次性迁移，ADR-0068 W1）生成；后续推进由 `tools/journal_ops.py` 写入（W3 起）。
@@ -14,6 +15,11 @@ rules/02-style.md	9	tools/punct_audit.py	待 A3.5 改写为 sep 等价命令	本
 rules/03-terminology.md	230	tools/mech_audit.py	待 A3.5 改写为 sep 等价命令	* **作业顺序**：①跑 `check_terms --docs <词条>`（必要时补 `sep termbase coverage`／`sep termbase relations`）取告警 → ②逐条定性 D1–D5 → ③D3–D5
 rules/03-terminology.md	242	tools/term_prescreen.py	待 A3.5 改写为 sep 等价命令	治标：存量候选池由 `tools/term_prescreen.py` 套同一套守卫预筛，确定性/高置信噪声置
 rules/03-terminology.md	244	tools/check_term_pool.py	待 A3.5 改写为 sep 等价命令	`type=person` 跳过（人名走人名表）。口径由 `tools/check_term_pool.py --gate` 把关（两条不变量：
+rules/04-translation-workflow.md	134	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	* **进入方式**：仅当用户在会话中显式指定该会话执行终审（指明范围——件或批次），该会话方可对指定范围执行 `python tools/task_ops.py advance <slug> --step sg-03 --mandate 
+rules/04-translation-workflow.md	149	tools/task_ops.py	历史注记（保留）	1. `python tools/task_ops.py reopen <slug> --actor <执行者> --reason <原因>`：done 打回 pending，旧 steps 保留为历史；
+rules/04-translation-workflow.md	150	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	2. `python tools/task_ops.py clear <slug>`：正文置空至 H1（基线 gate 照常）；
+rules/04-translation-workflow.md	157	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	1. `python tools/task_ops.py reopen <slug> --actor <执行者> --reason <原因> --clear`（ADR-0050 原子两步：reopen→clear，clear 的基线 gat
+rules/04-translation-workflow.md	3	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	本规则展开宪法第 IV 条（流程先行）与第 VI 条（体例即契约），落地 `specs/001-sep-sync-pipeline/spec.md` 的 FR-011/012/013。全流程的过程架构、信息项五属性与符合性自检见 [09](
 rules/04-translation-workflow.md	34	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	| tr-04 | 二校（语言） | 消除欧化句、倒装、死译，打磨口吻与流畅（含 [02](02-style.md) 反欧化条款）；通读语体，确认现代汉语学术书面语、无文言仿古、破折号未滥用、量词“一个”未滥用（[02](02-style.
 rules/05/ci-workflows.md	36	tools/roundtrip_drift.py	待 A3.5 改写为 sep 等价命令	**B3.2 页面级判定（已入 CI，2026-11-20；2026-12-03 T056 切 Rust）**：`sep assemble page --all`（只读判官：rule／pool／gap／stale 四态，产物 `specs/
 rules/05/index.md	23	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* 新增门禁/工具时：先改 `sep-core/src/checks/all.rs` 的 `gates()`（`sep check --list-gates` 是唯一事实源，CI 矩阵自动跟随），再在 [tools.md](tools.md
@@ -22,10 +28,13 @@ rules/05/judgment-rights.md	20	tools/check_all.py	待 A3.5 改写为 sep 等价�
 rules/05/tools.md	104	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	python tools/check_prose.py a/某词条.md      # 语言质量（欧化）预检（告警级，ADR-0020）
 rules/05/tools.md	105	tools/check_all.py	待 A3.5 改写为 sep 等价命令	python tools/check_all.py                    # 一键全量合规复核（收工前/推审前）
 rules/05/tools.md	107	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
+rules/05/tools.md	113	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py show <slug>         # 查任务状态
 rules/06-governance.md	12	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
+rules/06-governance.md	17	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	| 文档任务状态 | `tasks/<首字母>/<slug>.json` | `tools/task_ops.py show` |
 rules/06-governance.md	43	tools/clean.py	待 A3.5 改写为 sep 等价命令	6. **`script/` 为个人草稿区** （gitignore），一次性脚本与临时日志放这里；沉淀为正式工具的脚本移入 `tools/` 并登记 README；`script/tmp/` 临时文件用 `tools/clean.py` 
 rules/09-process-standard.md	136	tools/qa_sample.py	待 A3.5 改写为 sep 等价命令	* 评分卡与抽样（T173）：`rules/qa-scorecard.json`；计分 `python tools/check_qa_scorecard.py --score <findings>`；抽样 `python tools/qa_
 rules/09-process-standard.md	142	tools/check_governance.py	待 A3.5 改写为 sep 等价命令	* **归档包**：`rules/archive-schema.json` 定 spec／source／tbx／model／review／scorecard／editing／release 八类；`results/t174-archive-
+rules/09-process-standard.md	58	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	**能力记录**（ISO 17100 3.1.3–3.1.7）：任务 JSON 的 `competences[actor]` 逐人登记 `qualification`／`experience`／`domain`／`training` 四项，
 rules/09-process-standard.md	70	tools/check_model_registry.py	待 A3.5 改写为 sep 等价命令	* 校验：`python tools/check_risk_matrix.py`、`python tools/check_model_registry.py`。
 rules/09-process-standard.md	70	tools/check_risk_matrix.py	待 A3.5 改写为 sep 等价命令	* 校验：`python tools/check_risk_matrix.py`、`python tools/check_model_registry.py`。
 rules/10-standards-clauses.md	90	tools/qa_sample.py	待 A3.5 改写为 sep 等价命令	* 抽样：`python tools/qa_sample.py <zh-doc>`；H2 分层、每层≥1 段、总量≥max(20, 10%)、`sha256(slug+段序号)` 定序；任一样本 Critical 即转全量复核。
@@ -33,6 +42,21 @@ rules/README.md	173	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	* �
 rules/reference/gong-cheng-fang-fa.md	95	tools/check_all.py	待 A3.5 改写为 sep 等价命令	python tools/check_all.py
 specs/001-sep-sync-pipeline/contracts/cli.md	161	tools/check_math.py	待 A3.5 改写为 sep 等价命令	用法: python tools/check_math.py [slug...]
 specs/001-sep-sync-pipeline/contracts/cli.md	57	tools/compare_versions.py	待 A3.5 改写为 sep 等价命令	用法: python tools/compare_versions.py <slug> [--old <快照标识>] [--new <快照标识>]
+specs/001-sep-sync-pipeline/contracts/cli.md	76	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	用法: python tools/task_ops.py <命令> <slug> [参数]
+tasks/README.md	13	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	* 文件由 `tools/task_ops.py` 创建与推进，**不要手改状态字段**；`evidence` 等叙述字段可由执行会话补写。
+tasks/README.md	51	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	## 操作（`python tools/task_ops.py`）
+tasks/README.md	54	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py create <slug> --kind retranslate                    # 建重译任务（前置：基线已登记；zh-doc 可自动定位）
+tasks/README.md	55	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py create <slug> --kind update --from <变更清单.json>   # 建更新任务（--from 指向 baseline/changes/ 下清单）
+tasks/README.md	56	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py show <slug>                                          # 查看当前状态与步骤
+tasks/README.md	57	tools/task_ops.py	历史注记（保留）	python tools/task_ops.py reopen <slug> --actor <执行者> --reason <原因>        # done 任务返工打回 pending（旧 steps 保留为历史）
+tasks/README.md	58	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py clear <slug>                                         # 清空既有正文（retranslate 专用，前置：基线可信）
+tasks/README.md	59	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py advance <slug> --step s0|draft|s1|s2|s24|s25|s3|r1|r2|r3|done --actor <执行者> --evidence <凭证说明>
+tasks/README.md	60	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py advance <slug> --step r3 --actor <执行者> --evidence <凭证说明> --mandate "<用户指定记录>"   # 终审：仅用户显式指定的会话
+tasks/README.md	61	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py source-audit <slug> --actor <执行者> --evidence <凭证说明>   # 在途/done 存量补课（ADR-0052，状态不迁移）
+tasks/README.md	62	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py advance <slug> --unblock --evidence <解除说明>        # 解除阻塞
+tasks/README.md	63	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py block <slug> --reason <原因>                          # 标记阻塞
+tasks/README.md	64	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py revert-state <slug> --to s2.5_checked|s2.4_termchecked --reason <因>   # 受控回退（源态 s2.5_checked 及其
 tools/README.md	38	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 tools/README.md	40	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	python tools/check_junk.py                   # 垃圾/产物入库门禁
 tools/README.md	42	tools/clean.py	待 A3.5 改写为 sep 等价命令	python tools/clean.py                       # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）
+tools/README.md	44	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py show <slug>         # 查任务状态
