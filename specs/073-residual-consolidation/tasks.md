@@ -238,4 +238,6 @@
 
 > 2026-12-16 rev 31：**A3.1 第 18 批（catalog_drift／detect_updates）**——两器删件（`check_images.py` 已在更早批次删除）：`fetch.rs` 新增 5 例（`slugs_from_md`／`drift_report` 五轴／suspended 本地免噪／clean 渲染／rename）、`detect_updates.rs` 新增 4 例（多条目解析／窗口过滤／`filter_synced`／web＋archinfo 合并）、`parser.rs` 新增 2 例（archinfo 未归档／已归档）；`sep detect-updates --new-html` 与 Python HEAD 逐字段全等（仅 `generated_at`）；golden `catalog_drift` 回放不受影响。`tools/*.py` 68→65、tests 29→28、台账已删 129→132；`sep check --all` 27/27、`golden --all` 53/53、`cargo test` 791 passed、clippy 0、fmt 0；Python 365 OK（2 skipped）。
 
+> 2026-12-16 rev 32：**A3.1 第 19 批（compare／fetch_entry／extract_text＋fetch_all 连带）**——`compare.rs` 新增 6 例（parse_sections／diff_sections 四例／map_zh 编号标题）、`fetch/entry.rs` 新增 6 例（is_soft404／entry_base／main_sha_of／journal_lock 幂等／merge_files／upsert 护栏，**补真实缺口**：`upsert` 拒绝无 files 记录）、`convert_extract.rs` 新增 2 例（确定性／实体数学保留，顺带对齐 `substantive_revision` 空串→`(same)`）；`compare` 与 `extract` CLI 对 Python 逐字段／逐字节对拍一致；`fetch_all.py` 为 `fetch_entry.py` 唯一 Python 消费者同批删除；`test_common` 移除 TestExtract、`test_golden` 移除 Python 回放用例。`tools/*.py` 65→58、tests 28→25、台账已删 132→139；`sep check --all` 27/27、`golden --all` 53/53、`cargo test` 812 passed、clippy 0、fmt 0；Python 341 OK（2 skipped）。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

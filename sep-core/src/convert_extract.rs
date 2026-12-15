@@ -58,6 +58,7 @@ fn render_blocks(entry: &Value) -> String {
                 b.get("first_published").and_then(|v| v.as_str()).unwrap_or(""),
                 b.get("substantive_revision")
                     .and_then(|v| v.as_str())
+                    .filter(|s| !s.is_empty())
                     .unwrap_or("(same)"),
             ),
             "h2" | "h3" | "h4" => {
@@ -184,5 +185,32 @@ mod tests {
 [FIGURE] (unlabelled) | src=figure1.jpg | alt=图\n\n\
 [LI] 条目\n"
         );
+    }
+
+    // 073-A3.1 第 19 批：对齐 `test_common.py` 的 TestExtract（`extract_text.render_blocks`）。
+
+    fn fixture(name: &str) -> String {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .expect("sep-core 应有仓库父目录")
+            .to_path_buf();
+        std::fs::read_to_string(root.join("tools/tests/fixtures").join(name)).expect("读 fixture")
+    }
+
+    #[test]
+    fn render_blocks_is_deterministic() {
+        let html = fixture("entry-quine.html");
+        let e1 = crate::parser::parse_entry(&html);
+        let e2 = crate::parser::parse_entry(&html);
+        assert_eq!(render_blocks(&e1), render_blocks(&e2));
+    }
+
+    #[test]
+    fn render_blocks_decodes_entities_and_keeps_math() {
+        let html = fixture("entry-set-theory.html");
+        let entry = crate::parser::parse_entry(&html);
+        let out = render_blocks(&entry);
+        assert!(!out.contains("&mdash;"), "实体未解码");
+        assert!(out.contains("\\("), "数学定界符丢失");
     }
 }

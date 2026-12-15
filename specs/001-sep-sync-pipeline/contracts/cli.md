@@ -12,10 +12,10 @@
 * **路径**：以仓库根为基准解析相对路径；Windows/Unix 兼容；可执行工具自带 sys.path 引导。
 * **防丢**：JSON 落盘一律经 `common.write_json_verified()`（写后读回哈希复核）。
 
-## fetch_entry.py — 抓取词条包
+## fetch-entry（Rust `sep fetch entry`；Python 对件 2026-12-16 A3.1 删除） — 抓取词条包
 
 ```text
-用法: python tools/fetch_entry.py <slug>... [--force] [--delay N]
+用法: sep fetch entry <slug>... [--force] [--archive-edition <ed>] [--parse-only HTML]
 输出: {"fetched": [{slug, files: N, missing: [...], archive_edition, result?}], "failures": [...]}
 行为: 逐词条抓取 /entries/<slug>/index.html；解析正文内对 *.html 与图片的
       相对引用，续抓 notes.html、补充材料、图片；404 记入 missing（缺省件）；
@@ -61,10 +61,10 @@
       baseline/changes/<slug>-<日期>.json；zh_doc 按 zh/SUMMARY.md 映射。
 ```
 
-## extract_text.py — 正文提取
+## extract（Rust `sep convert extract`；Python 对件 2026-12-16 A3.1 删除） — 正文提取
 
 ```text
-用法: python tools/extract_text.py <slug>... [--to <输出路径>]
+用法: sep convert extract <slug>... [--to <输出路径>]
 输出: {"results": [{slug, source, sha256_in, sha256_out, blocks, out, at}]}
 行为: 从原始 HTML 提取带节号结构的纯文本（块序列），写入 en/<slug>.txt；
       提取结果可由原始物重算复核（同哈希输入必得同哈希输出）。
@@ -143,10 +143,10 @@
       SEP 宏保真保留（展开按 C1 家法在翻译期执行）。
 ```
 
-## fetch_all.py — 全量抓取+镜像驱动（2026-10-27 新增）
+## fetch-all（Rust `sep fetch`；Python 对件 2026-12-16 A3.1 删除） — 全量抓取+镜像驱动（2026-10-27 新增）
 
 ```text
-用法: python tools/fetch_all.py [--config A|B] [--limit N] [--only slug...]
+用法: sep fetch [--config A|B] [--limit N] [--only slug...]
                                 [--resume] [--no-convert]
 输出: stderr 进度；stdout JSON {total, fetched, converted, failures, elapsed_s}
 行为: 对 baseline/catalog.json 全部非别名词条并发抓取+转换；
@@ -165,10 +165,10 @@
       一并报告。退出码 1 = 有失真。
 ```
 
-## compare.py — 段落级变更比较（US-3，2026-10-27 实现落地）
+## compare（Rust `sep compare`；Python 对件 2026-12-16 A3.1 删除） — 段落级变更比较（US-3，2026-10-27 实现落地）
 
 ```text
-用法: python tools/compare.py <slug>... [--html PATH]
+用法: sep compare <slug>... [--html PATH]
 输出: {"results": [{slug, changed, sections_changed, changes: [{type, anchor, title,
        excerpt, zh_doc, zh_section, zh_line}], compared_at, new_snapshot}]}
 行为: 抓取英文源最新快照到 script/tmp/compare-<slug>.html（礼貌 5 秒，不覆盖 en/ 基线），
@@ -179,7 +179,7 @@
       英文源与原始网页钉一致（files[].sha256 相同）时报"无变更"；
       无 zh_doc 者标注"待建任务/待译名登记"。
 退出码: 0 无变更/成功；1 有变更（管线感知）；2 用法/抓取失败。
-单元测试: tools/tests/test_compare.py（CI 跑）。
+单元测试: sep-core/src/compare.rs（Rust；Python 对件已删）。
 ```
 
 ## 职责权属（防矛盾依赖，2026-10-27 依赖审查）
@@ -188,13 +188,13 @@
 | --- | --- | --- |
 | 新词条接入（intake） | `summary_sync.py apply-add` | 建桩 + SUMMARY 字母序插入 + baseline.zh_doc + en 转换，一条命令闭环 |
 | 批量骨架补建 | `rebuild_dir.py stubs` | 一次性重建工具，勿与 apply-add 混用于单词条 |
-| 词条包抓取与登记 | `fetch_entry.py` | baseline 唯一抓取登记方 |
+| 词条包抓取与登记 | `sep fetch entry`（Rust） | baseline 唯一抓取登记方 |
 | 包内资产补齐 | `fetch_audit.py` | 只补缺件，**不写 baseline**（审计 JSON 即凭证，哈希由下次 fetch_entry 收敛） |
 | 英文镜像深度复核 | `en_integrity.py` | 只读审计，不补抓不落盘 en/ 以外文件；逐词条凭证 JSON（specs/001-sep-sync-pipeline/en-integrity-full.json）；游离件、大小写错名、截断页为硬发现 |
-| 变更检测→比较 | `fetch_catalog.py` → `compare.py` | compare 对有变更条目产出持久变更文件 specs/001-sep-sync-pipeline/compare/<slug>.json，作 update 任务 changes: 证据 |
+| 变更检测→比较 | `sep fetch catalog` → `sep compare` | compare 对有变更条目产出持久变更文件 specs/001-sep-sync-pipeline/compare/<slug>.json，作 update 任务 changes: 证据 |
 | en/ 冻结、上游真变与核验 | `divergence.py`（register / carry / unregister / verify / patch / list）；补丁池 `baseline/en-patches/`（一补丁一文件 `<id>.patch`＋`INDEX.json` 生成物）＋`sep check en-patches`（Rust） | **ADR-0062**：`en/` 与原始钉逐字节一致，文字层与格式层变动一律禁止；文字缺陷入全局勘误表（`baseline/en-errata/en-errata.md`，ADR-0076）＋中文译注，格式问题入补丁池由转换层应用（`find/replace/expect` 命中计数硬校验）。分歧账（ADR-0045）只用于**上游真变**：`carry <path> --new <快照>` 三方合并自动随迁（hunk 相交退出码 3 转人工，`--merged` 复跑；解决件=纯上游则自动注销留 tombstone），随迁即归档新上游快照（results/upstream-snapshots/）并前移原始钉；未登记静默改动由 verify 门禁红灯 |
 | 补丁池离线校验 | `sep check en-patches`（Rust） | 逐条校验补丁在当前 `html/` 上的命中计数等于 `expect`（上游漂移→失配即报）；转换层（`tools/yuanwen.py` 与 Rust `yuanwen::patches`）同源校验，失配即该件转换硬失败 |
-| 全量回源 sha 核对 | `drift_scan.py` | 只读审计：1872 词条 live index.html 对原始钉核对（并发豁免配置 64路×10s，留痕 http-log）；报告落盘 results/drift-scan-<ts>.json；真漂移清单供 compare.py/update 任务消费；不写 en/ 不动台账 |
+| 全量回源 sha 核对 | `drift_scan.py` | 只读审计：1872 词条 live index.html 对原始钉核对（并发豁免配置 64路×10s，留痕 http-log）；报告落盘 results/drift-scan-<ts>.json；真漂移清单供 `sep compare`/update 任务消费；不写 en/ 不动台账 |
 | 任务状态机 | `task_ops.py` | s0 挂 en_integrity＋en_source_audit（ADR-0052）；s3/r3 挂 check_academic --strict＋check_math_zh --strict；r3 须 --mandate 用户指定终审会话（ADR-0054，缺失即拒）；s24 挂 check_terms＋check_pairs --gate＋check_style（ADR-0063 双轴）、s25 挂 check_math_zh（默认档）＋check_style（specs/028 O1，ADR-0040/0043）；update 任务 s0/s1/s2/s24/s25 证据必须 changes: 开头；进 s3 前历史须有 s0 记录；revert-state 受控回退（合法前驱由 ORDER 单一事实源推导，specs/040） |
 | 登记册解析/折叠原语 | `register_lib.py`（specs/033） | 两登记册键折叠（A/B/C 三口径）、行解析与 A–Z 分节的唯一实现；check_terms/registry_azsort/term_* 为消费方，禁本地副本；口径增删须走 specs/033 §4.5 并全消费方复验 |
 | H1 同步 | `check_summary.py --sync-headers`（本地）；CI 只读校验 | 本地只读 SUMMARY；别名行不覆盖条目标题；远端不写回（ADR-0024） |

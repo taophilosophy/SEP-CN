@@ -10,7 +10,7 @@
 | ---- | ---- | ---- |
 | 目录结构与标题 | `zh/SUMMARY.md` | 各文件 H1（CI 同步，别名行不覆盖）；`tools/check_summary.py` |
 | 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
-| 英文原文镜像 | `en/<letter>/<slug>.md`（管线转换，不入库） | `tools/compare.py`、`rebuild_dir.py check`、`baseline_audit.py` |
+| 英文原文镜像 | `en/<letter>/<slug>.md`（管线转换，不入库） | `sep compare`、`rebuild_dir.py check`、`baseline_audit.py` |
 | 术语译法 | `zh/shu-yu-biao.md` 登记册（ADR-0036 改名） | ——（发布词汇表已并网删除，ADR-0036） |
 | 人名译法 | `zh/ren-ming-biao.md` 登记册（ADR-0012） | ——（发布词汇表已并网删除，ADR-0036） |
 | 词条版本事实 | `baseline/` 元数据清单 | `tools/baseline_audit.py` |
@@ -69,7 +69,7 @@
 * **文档任务 done** = 六道与 s2.4/s2.5 前置环节全部完成（状态机 `r3_reviewed → done`，含 `s2.4_termchecked`/`s2.5_checked`，ADR-0040/0043；**r3 终审仅用户显式指定的会话执行，未指定时条目停 r2_reviewed、done 冻结，ADR-0054**）+ 学术规范挂钩通过（s3/r3 自动跑 `check_academic --docs --strict`，0 硬错误）+ `tools/check_style.py` 0 issue + markdownlint 绿 + CI 全绿。
 * **结构改动 done** = `check_summary.py` 与 `check_mulu_s.py` 报告 0 坏链 0 标题不一致；`rebuild_dir.py check` 镜像无缺口。
 * **术语改动 done** = 登记册新行有首现与裁定日期（ADR-0036：发布词汇表已并网删除，无同步步骤）。
-* **更新任务输入** = `tools/compare.py <slug>` 的段落级变更清单（spec 001 US-3），evidence 以 `changes:` 开头引用。
+* **更新任务输入** = `sep compare <slug>` 的段落级变更清单（spec 001 US-3），evidence 以 `changes:` 开头引用。
 * **完成定义以验收判据为准**：不以工具使用、流程走完、文档篇幅或工时衡量；收工自检“本次改变了哪个决策、产物或门禁”（[08](08-intent-first.md)）。
 * 每次提交 = 一个可回溯单元：中文一行提交信息 + 相关文件 + 必要凭证（任务 JSON 的 evidence、demo 日志）。
 

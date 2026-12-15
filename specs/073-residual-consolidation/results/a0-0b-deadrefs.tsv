@@ -55,7 +55,6 @@ rules/reference/gong-cheng-fang-fa.md	98	tools/check_terms.py	待 A3.5 改写为
 specs/001-sep-sync-pipeline/contracts/cli.md	109	tools/check_style.py	待 A3.5 改写为 sep 等价命令	用法: python tools/check_style.py <路径>...
 specs/001-sep-sync-pipeline/contracts/cli.md	120	tools/baseline_audit.py	待 A3.5 改写为 sep 等价命令	用法: python tools/baseline_audit.py [slug...]
 specs/001-sep-sync-pipeline/contracts/cli.md	161	tools/check_math.py	待 A3.5 改写为 sep 等价命令	用法: python tools/check_math.py [slug...]
-specs/001-sep-sync-pipeline/contracts/cli.md	41	tools/detect_updates.py	待 A3.5 改写为 sep 等价命令	用法: python tools/detect_updates.py [--new-html <路径>] [--feed <路径>] [--months N]
 specs/001-sep-sync-pipeline/contracts/cli.md	57	tools/compare_versions.py	待 A3.5 改写为 sep 等价命令	用法: python tools/compare_versions.py <slug> [--old <快照标识>] [--new <快照标识>]
 specs/001-sep-sync-pipeline/contracts/cli.md	76	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	用法: python tools/task_ops.py <命令> <slug> [参数]
 tasks/README.md	13	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	* 文件由 `tools/task_ops.py` 创建与推进，**不要手改状态字段**；`evidence` 等叙述字段可由执行会话补写。

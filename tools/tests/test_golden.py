@@ -108,10 +108,6 @@ class GoldenTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             rg._repo_file("../x")
 
-    def test_check_stages_case_replays(self):
-        # check_stages.py 已删（073-A3.1 第 17 批）；改取 Python 侧仍在的案例验证回放器。
-        self.assertEqual(rg.replay("fetch_entry_parse"), 0)
-
 
 if __name__ == "__main__":
     unittest.main()

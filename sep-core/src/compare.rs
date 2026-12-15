@@ -816,4 +816,104 @@ mod tests {
         assert!(none[0]["zh_section"].as_str().unwrap().contains("待建任务"));
         std::fs::remove_dir_all(&root).ok();
     }
+
+    // 073-A3.1 第 19 批：对齐 `test_compare.py`。
+
+    const HTML_TWO_SECTIONS: &str = r#"<!-- BEGIN ARTICLE HTML -->
+<p>导言段落。</p>
+<h2><a id="sec-1">1. First Section</a></h2>
+<p>第一段。</p>
+<p>第二段。</p>
+<h2><a id="sec-2">2. Second Section</a></h2>
+<p>表格与列表内容。</p>
+<!-- END ARTICLE HTML -->
+"#;
+
+    #[test]
+    fn parse_sections_two_sections_anchors_and_normalization() {
+        let secs = parse_sections(HTML_TWO_SECTIONS);
+        let anchors: Vec<&str> = secs.iter().map(|s| s.anchor.as_str()).collect();
+        assert_eq!(anchors, vec!["(intro)", "sec-1", "sec-2"]);
+        assert!(secs[0].paras[0].contains("导言段落。"), "{:?}", secs[0].paras);
+        assert!(
+            secs[1].paras.iter().any(|p| p.contains("第一段。")),
+            "{:?}",
+            secs[1].paras
+        );
+        for s in &secs {
+            for p in &s.paras {
+                assert_eq!(p, p.trim(), "段落须规范化：{p:?}");
+            }
+        }
+    }
+
+    #[test]
+    fn diff_sections_no_change_is_empty() {
+        let old = parse_sections(HTML_TWO_SECTIONS);
+        let new = parse_sections(HTML_TWO_SECTIONS);
+        assert!(diff_sections(&old, &new).is_empty());
+    }
+
+    #[test]
+    fn diff_sections_modified_paragraph() {
+        let modified = HTML_TWO_SECTIONS.replace("第二段。", "第二段（修订版）。");
+        let changes = diff_sections(&parse_sections(HTML_TWO_SECTIONS), &parse_sections(&modified));
+        let types: Vec<&str> = changes.iter().filter_map(|c| c["type"].as_str()).collect();
+        assert!(types.contains(&"removed") && types.contains(&"added"), "{types:?}");
+        assert!(
+            changes
+                .iter()
+                .any(|c| c["type"] == "added" && c["excerpt"].as_str().unwrap_or("").contains("修订版")),
+            "{changes:?}"
+        );
+        assert!(changes.iter().all(|c| c["anchor"] == "sec-1"), "{changes:?}");
+    }
+
+    #[test]
+    fn diff_sections_removed_and_added_section() {
+        let removed = HTML_TWO_SECTIONS.replace(
+            "<h2><a id=\"sec-2\">2. Second Section</a></h2>\n<p>表格与列表内容。</p>\n",
+            "",
+        );
+        let changes = diff_sections(&parse_sections(HTML_TWO_SECTIONS), &parse_sections(&removed));
+        assert!(
+            changes.iter().any(|c| c["type"] == "removed" && c["anchor"] == "sec-2"),
+            "{changes:?}"
+        );
+        let added = HTML_TWO_SECTIONS.replace(
+            "<!-- END ARTICLE HTML -->",
+            "<h2><a id=\"sec-3\">3. Third Section</a></h2>\n<p>新节内容。</p>\n<!-- END ARTICLE HTML -->",
+        );
+        let changes = diff_sections(&parse_sections(HTML_TWO_SECTIONS), &parse_sections(&added));
+        assert!(
+            changes.iter().any(|c| c["type"] == "added" && c["anchor"] == "sec-3"),
+            "{changes:?}"
+        );
+    }
+
+    #[test]
+    fn diff_sections_intro_modified_detected() {
+        let old_html = r#"<!-- BEGIN ARTICLE HTML -->
+<p>导言旧句。</p>
+<h2><a id="sec-1">1. First Section</a></h2>
+<p>第一段。</p>
+<!-- END ARTICLE HTML -->
+"#;
+        let new_html = old_html.replace("导言旧句。", "导言新句（上游修订）。");
+        let changes = diff_sections(&parse_sections(old_html), &parse_sections(&new_html));
+        assert!(changes.iter().any(|c| c["anchor"] == "(intro)"), "{changes:?}");
+    }
+
+    #[test]
+    fn map_zh_numbered_heading_line() {
+        let root = std::env::temp_dir().join(format!("sep-compare-map-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("a")).unwrap();
+        std::fs::write(root.join("a").join("x.md"), "# X\n\n## 3. Third Section\n\n正文。\n").unwrap();
+        let mut changes = vec![json!({"type":"added","anchor":"sec-3","title":"3. Third Section","excerpt":""})];
+        map_zh(&root, &mut changes, "a/x.md");
+        assert_eq!(changes[0]["zh_line"], 3);
+        assert_eq!(changes[0]["zh_section"], "3. Third Section");
+        std::fs::remove_dir_all(&root).ok();
+    }
 }

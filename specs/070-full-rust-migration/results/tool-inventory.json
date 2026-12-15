@@ -3,28 +3,28 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 65,
-  "nontest": 35,
+  "total": 58,
+  "nontest": 31,
   "golden": 2,
-  "tests": 28,
-  "deleted": 132,
+  "tests": 25,
+  "deleted": 139,
   "rust": {
-   "ported": 19,
-   "partial": 3,
+   "ported": 16,
+   "partial": 2,
    "missing": 4,
    "retire": 9
   },
   "batch": {
-   "T031": 4,
-   "T032": 3,
+   "T031": 2,
+   "T032": 2,
    "T033": 4,
-   "T034": 8,
+   "T034": 7,
    "T035": 1,
    "T036": 3,
    "T037": 5,
    "T038": 1,
    "T039": 5,
-   "T040": 30,
+   "T040": 27,
    "T041": 1
   }
  },
@@ -118,8 +118,8 @@
    "deps": [],
    "notes": "sep fetch drift",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "474092220",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/check_academic.py",
@@ -581,7 +581,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "段落级变更比较；已迁 sep compare（2026-12-03 清单修正，原漏记）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/compose_from_ledger.py",
@@ -602,8 +604,8 @@
    "deps": [],
    "notes": "上游变更检测",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "474092220",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/divergence.py",
@@ -669,7 +671,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep convert extract",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/fetch.py",
@@ -689,7 +693,9 @@
    "rust": "partial",
    "deps": [],
    "notes": "sep fetch --all",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/fetch_audit.py",
@@ -723,7 +729,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep fetch entry",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/gen_en_summary.py",
@@ -1332,8 +1340,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "474092220",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_check_academic.py",
@@ -1623,7 +1631,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_divergence.py",
@@ -1715,7 +1725,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_fetch_audit.py",
@@ -1737,7 +1749,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_format_closure.py",
@@ -2294,7 +2308,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 65,
-  "deleted_entries": 132
+  "tracked": 58,
+  "deleted_entries": 139
  }
 }

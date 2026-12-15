@@ -89,23 +89,6 @@ class TestParser(unittest.TestCase):
         self.assertTrue(any(h["edition"] == "Winter 2019" for h in ai["history"]))
 
 
-class TestExtract(unittest.TestCase):
-    def test_deterministic(self):
-        from tools.extract_text import render_blocks
-
-        e1 = parser.parse_entry(fix("entry-quine.html"))
-        e2 = parser.parse_entry(fix("entry-quine.html"))
-        self.assertEqual(render_blocks(e1), render_blocks(e2))
-
-    def test_entities_decoded_math_preserved(self):
-        from tools.extract_text import render_blocks
-
-        e = parser.parse_entry(fix("entry-set-theory.html"))
-        out = render_blocks(e)
-        self.assertNotIn("&mdash;", out)
-        self.assertIn("\\(", out)
-
-
 if __name__ == "__main__":
     unittest.main()
 

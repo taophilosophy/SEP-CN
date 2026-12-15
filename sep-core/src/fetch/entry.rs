@@ -16,6 +16,11 @@ use std::sync::Mutex;
 
 static SOFT404_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)<title>\s*(?:Document Not Found|Update Your Link)").unwrap());
+
+/// SEP 对不存在/已撤稿 URL 返回 HTTP 200 + 错误页正文（软 404）。
+pub fn is_soft404(head_html: &str) -> bool {
+    SOFT404_RE.is_match(head_html)
+}
 static SCRIPT_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?:src|href)="([A-Za-z0-9][A-Za-z0-9._-]*\.(?:js|css))""#).unwrap());
 static LOG_LOCK: Mutex<()> = Mutex::new(());
@@ -76,6 +81,17 @@ impl BaselineState {
 
     pub fn upsert(&mut self, root: &Path, mut rec: Value) -> Result<(), String> {
         let slug = rec.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string();
+        let has_files = rec
+            .get("files")
+            .and_then(|f| f.as_array())
+            .is_some_and(|a| !a.is_empty());
+        if !has_files {
+            // 护栏（2026-11-25）：fetch_one 的 unchanged 结果无 files，误交 upsert 会把整条
+            // 钉账替换成残记录（files[].sha256 丢失）。只接受带 files 的完整记录。
+            return Err(format!(
+                "upsert_baseline 拒绝无 files 的记录（slug={slug:?}）：unchanged 结果不得覆盖钉账"
+            ));
+        }
         let new_main = main_sha_of(rec.get("files"));
         let mut entries = self.entries();
         let mut old_main = None;
@@ -365,7 +381,7 @@ pub fn fetch_one(
         return json!({"slug": slug, "error": format!("index.html HTTP {status}")});
     }
     let head = String::from_utf8_lossy(&data[..data.len().min(4096)]);
-    if SOFT404_RE.is_match(&head) {
+    if is_soft404(&head) {
         return json!({"slug": slug, "error": format!("soft 404（SEP 错误页，词条不在或已撤稿）: {base}")});
     }
     let idx_path = edir.join("index.html");
@@ -733,5 +749,120 @@ mod tests {
         assert_has(&d.manifest, "a.html", "manifest existing");
         assert_has(&d.manifest, "b.html", "manifest closure");
         assert_has(&d.manifest, "n.html", "manifest notes");
+    }
+
+    // 073-A3.1 第 19 批：对齐 `test_fetch_entry.py` 与 `test_fetch_all.py`。
+
+    #[test]
+    fn soft404_error_pages_detected_and_real_entry_passes() {
+        assert!(is_soft404("<html><head><title>Document Not Found</title></head>"));
+        assert!(is_soft404(
+            "<title> Update Your Link (Stanford Encyclopedia of Philosophy)</title>"
+        ));
+        assert!(is_soft404("<TITLE>document not found</TITLE>"));
+        let page = "<!DOCTYPE html><html lang=\"en\"><head><title>Abduction (Stanford Encyclopedia of Philosophy)</title><meta name=\"citation_title\" content=\"Abduction\"/></head>";
+        assert!(!is_soft404(page));
+        assert!(!is_soft404("<title>Alcmaeon [Internet Encyclopedia]</title>"));
+    }
+
+    #[test]
+    fn entry_base_live_and_archive_edition() {
+        assert_eq!(
+            entry_base("abduction", None),
+            "https://plato.stanford.edu/entries/abduction/"
+        );
+        assert_eq!(
+            entry_base("pineal-gland", Some("spr2017")),
+            "https://plato.stanford.edu/archives/spr2017/entries/pineal-gland/"
+        );
+    }
+
+    #[test]
+    fn main_sha_of_extracts_main_kind_only() {
+        assert_eq!(main_sha_of(None), None);
+        assert_eq!(main_sha_of(Some(&json!([]))), None);
+        assert_eq!(main_sha_of(Some(&json!([{"sha256": "a", "kind": "notes"}]))), None);
+        assert_eq!(
+            main_sha_of(Some(&json!([
+                {"sha256": "a", "kind": "notes"},
+                {"sha256": "b", "kind": "main"}
+            ]))),
+            Some("b".to_string())
+        );
+    }
+
+    #[test]
+    fn journal_lock_is_idempotent_and_seq_increments() {
+        let tmp = TempRoot::new("lock");
+        let rec = json!({
+            "fetched_at": "2026-11-21T00:00:00Z",
+            "pubinfo": {"first_published": "Feb 8, 2006", "substantive_revision": "Nov 20, 2026"},
+            "source_url": "https://plato.stanford.edu/entries/x/"
+        });
+        journal_lock(&tmp.0, "x", None, Some("shaA"), &rec).unwrap();
+        let path = tmp.0.join("journal").join("x").join("x.ndjson");
+        let read = || -> Vec<Value> {
+            fs::read_to_string(&path)
+                .unwrap_or_default()
+                .lines()
+                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+                .collect()
+        };
+        let events = read();
+        assert_eq!(events.len(), 1);
+        assert_eq!(events[0]["type"], "lock");
+        assert_eq!(events[0]["sha256"], "shaA");
+        assert_eq!(events[0]["seq"], 1);
+        assert_eq!(events[0]["actor"], "fetch_entry");
+        assert_eq!(events[0]["pubinfo_date"], "Nov 20, 2026");
+        journal_lock(&tmp.0, "x", Some("shaA"), Some("shaA"), &rec).unwrap();
+        assert_eq!(read().len(), 1, "sha 相同不落（幂等）");
+        journal_lock(&tmp.0, "x", Some("shaA"), Some("shaB"), &rec).unwrap();
+        let events = read();
+        assert_eq!(events.len(), 2);
+        assert_eq!(events[1]["seq"], 2);
+        assert_eq!(events[1]["sha256"], "shaB");
+    }
+
+    #[test]
+    fn merge_files_retains_old_keeps_order_and_appends_new() {
+        let old = vec![
+            json!({"path": "en/x/index.html", "sha256": "a"}),
+            json!({"path": "en/x/fig-old.svg", "sha256": "b"}),
+            json!({"path": "en/x/notes.html", "sha256": "c"}),
+        ];
+        let new = vec![
+            json!({"path": "en/x/index.html", "sha256": "A"}),
+            json!({"path": "en/x/notes.html", "sha256": "C"}),
+            json!({"path": "en/x/fig-new.svg", "sha256": "D"}),
+        ];
+        let merged = merge_files(&old, Some(&new));
+        let paths: Vec<&str> = merged.iter().filter_map(|f| f["path"].as_str()).collect();
+        assert_eq!(
+            paths,
+            vec![
+                "en/x/index.html",
+                "en/x/fig-old.svg",
+                "en/x/notes.html",
+                "en/x/fig-new.svg"
+            ]
+        );
+        assert_eq!(merged[0]["sha256"], "A", "钉前移");
+        assert_eq!(merged[1]["sha256"], "b", "旧钉保留（注册残件）");
+        assert_eq!(merged[3]["sha256"], "D", "新件追加");
+        let only_new = merge_files(&[], Some(&vec![json!({"path": "p", "sha256": "1"})]));
+        assert_eq!(only_new.len(), 1);
+        let only_old = merge_files(&[json!({"path": "p", "sha256": "1"})], None);
+        assert_eq!(only_old.len(), 1);
+    }
+
+    #[test]
+    fn upsert_rejects_record_without_files() {
+        let tmp = TempRoot::new("upsert-guard");
+        let mut state = BaselineState::load(&tmp.0);
+        let err = state
+            .upsert(&tmp.0, json!({"slug": "x", "result": "unchanged"}))
+            .unwrap_err();
+        assert!(err.contains("拒绝无 files"), "{err}");
     }
 }
