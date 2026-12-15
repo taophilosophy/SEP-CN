@@ -77,9 +77,11 @@
 | [070-full-rust-migration](070-full-rust-migration/spec.md) | 070 — 064／069 剩余工作合并、全量 Rust 化与缓存治理 | rev 3（2026-12-03 增补 Rust 工程治理任务书与 T063–T070；用户 2026-12-03 批准开工，T063 已完成；rev 2 为 2026-12-01 全量复核 064 后并入 E2E 残留 G13／G14／G26／G28／G29／G31／G32／G33、形态门与状态同步；rev 1 经用户 2026-12-01 批准：合并 064 剩余与 069 全部剩余；所有 `tools/*.py` 与 1.1／1.2／1.3 全链按 Rust 重写；全项目双审豁免；新增缓存清理机制并立刻执行） | ✓ | ✓ | — |
 | [071-az-term-person-sweep](071-az-term-person-sweep/spec.md) | 071 — AZ 全量遍历：术语／人名登记收口与概念层生成 | rev 2（2026-12-04），**任务书修订已获用户指令批准并落纸；写库动作仍按批次另行批准** | ✓ | ✓ | 单文件 |
 | [072-zola-site](072-zola-site/spec.md) | 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind） | rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；**主站已切 Zola 并上线，VitePress 已退役；后续硬化项待批准** | ✓ | ✓ | — |
-| [073-residual-consolidation](073-residual-consolidation/spec.md) | 073 — 070 剩余与 071 合并收口（含 074／075 补遗） | rev 2（2026-12-04）；**原 074（AZ 遍历）并入 073-I，原 075（P11 别名行）并入 073-H，两号销号**；本卡只出任务书、合并映射、进度基线与补遗分析，不执行迁移、写库、删除、CI 变更；执行须按批次另行批准 | ✓ | ✓ | 单文件 |
+| [073-residual-consolidation](073-residual-consolidation/spec.md) | 073 — 070 剩余与 071 合并收口（含 074／075 补遗） | rev 3（2026-12-10）；**原 074（AZ 遍历）并入 073-I，原 075（P11 别名行）并入 073-H，两号销号**；本卡只出任务书、合并映射、进度基线与补遗分析，不执行迁移、写库、删除、CI 变更；执行须按批次另行批准。rev 3 追加 §6.2：A0.0 存量 Python 复核＋替换确认即删。 | ✓ | ✓ | 目录 |
 | [076-073-supplement](076-073-supplement/spec.md) | 076 — 073 补遗：并入 074／075、并行性与完备性复核 | 补遗完成（2026-12-04）；本卡是 073 的补遗记录，不另设执行任务；074／075 已销号 | — | ✓ | 单文件 |
 | [077-image-two-copy](077-image-two-copy/spec.md) | 077 — 图片两套制：html 原始钉＋en/assets 唯一派生库 | 实施中（2026-12-05 开工） | — | ✓ | 单文件 |
 | [078-independent-security-audit](078-independent-security-audit/spec.md) | 078 — 独立全量安全审计（2026-12-08） | 执行完成（2026-12-08；结论见 `results/report.md`） | ✓ | ✓ | — |
+| [079-theme-generalization](079-theme-generalization/spec.md) | 079 — 主题通用化：核心＋预设＋按卷 TOC（2026-12-08） | 执行中（用户 2026-12-08 全部批准，含子代理滚动批准） | — | ✓ | — |
+| [080-coverage-backfill](080-coverage-backfill/spec.md) | 080 — sep-core 测试覆盖率补测（2026-12-15 立项） | 立项（未开工） | — | — | — |
 
-共 75 个规格目录。
+共 77 个规格目录。
