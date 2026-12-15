@@ -814,6 +814,11 @@
    "path": "sep-core/src/checks/register.rs",
    "level": "warn"
   },
+  "check_yuanwen_fidelity": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/fidelity.rs",
+   "level": "hard"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",

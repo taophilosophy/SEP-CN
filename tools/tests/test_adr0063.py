@@ -21,7 +21,6 @@ from check_pairs import (  # noqa: E402
     check_heading_number,
     check_tail_order,
 )
-from check_yuanwen_fidelity import chars, digit_count, multiset_diff  # noqa: E402
 
 
 class TestPatchAdmission(unittest.TestCase):
@@ -118,40 +117,6 @@ class TestHardRules(unittest.TestCase):
     def test_hard_rules_membership(self):
         for r in ("tail-order", "heading-number", "h1-form", "errata-apply", "pubinfo-form"):
             self.assertIn(r, HARD_RULES)
-
-
-class TestFidelity(unittest.TestCase):
-    """I3 字母多重集判据：移位合法、丢字叠字必现。"""
-
-    def test_equal_after_reorder(self):
-        a = "alpha beta gamma"
-        b = "gamma beta alpha"
-        self.assertIsNone(multiset_diff(a, b))
-
-    def test_duplicate_title_detected(self):
-        # 缺陷形态＝md 比源多出一份文字（30 件重复 H1 即此面）
-        d = multiset_diff("Bertrand Russell preamble text", "Bertrand Russell Bertrand Russell preamble text")
-        self.assertIsNotNone(d)
-        self.assertEqual(d["n_missing"], 0)
-        self.assertGreater(d["n_extra"], 0)
-        self.assertIn("Bertrand", d["words"])
-
-    def test_dropped_word_detected(self):
-        d = multiset_diff("the mean of the nature", "the mean of nature")
-        self.assertIsNotNone(d)
-        self.assertEqual(d["n_missing"], 3)  # 丢了 "the" 的三字母
-
-    def test_superscript_forms_equivalent(self):
-        # 数字化入软信号不入主判据：G₁ 与 G1 的字母流同为 ['G']
-        self.assertEqual(chars("G₁"), chars("G1"))
-        self.assertEqual(digit_count("G1"), 1)
-        self.assertIsNone(multiset_diff("G1 model", "G₁ model"))
-
-    def test_digit_count_soft_signal(self):
-        self.assertEqual(digit_count("a1b22"), 3)
-
-    def test_greek_letters_counted(self):
-        self.assertEqual(len(chars("φψ")), 2)
 
 
 class TestErrataApplyNotes(unittest.TestCase):

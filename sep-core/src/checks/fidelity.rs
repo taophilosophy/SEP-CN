@@ -1060,4 +1060,134 @@ mod tests {
             "应报 text-stream-diff：{issues:?}"
         );
     }
+
+    #[test]
+    fn strip_math_ex_spans_and_sentinel() {
+        for input in [r"a \(x+y\) b", r"a \(\mathbf{Fx}\) b", "a $$x\n+y$$ b"] {
+            let (t, s) = strip_math_ex(input, true);
+            assert_eq!(s.spans, 1, "{input}");
+            assert_eq!(s.oversize, 0, "{input}");
+            assert_eq!(s.unclosed, 0, "{input}");
+            assert_eq!(t, format!("a {SENTINEL} b"), "{input}");
+        }
+        let (t, s) = strip_math_ex(r"\(f(\left(x\right))\)", true);
+        assert_eq!(s.spans, 1);
+        assert_eq!(t, SENTINEL.to_string());
+    }
+
+    #[test]
+    fn strip_math_ex_escaped_unclosed_oversize() {
+        let (t, s) = strip_math_ex(r"价格 \$5 与 \$7", true);
+        assert_eq!((s.spans, s.oversize, s.unclosed), (0, 0, 0));
+        assert!(t.contains('5'), "{t}");
+        let (_t, s) = strip_math_ex("a $x b", true);
+        assert_eq!((s.spans, s.unclosed), (0, 1));
+        let body = "q".repeat(7000);
+        let (_t, s) = strip_math_ex(&format!("${body}$ tail"), true);
+        assert_eq!((s.spans, s.oversize), (1, 1));
+    }
+
+    #[test]
+    fn strip_math_ex_symmetry_and_wrapper() {
+        let (_ta, sa) = strip_math_ex(r"\(x\) and \(y\)", true);
+        let (_tb, sb) = strip_math_ex("$x and y$", true);
+        assert_eq!(sa.spans, 2);
+        assert_eq!(sb.spans, 1);
+        assert_ne!(sa.spans, sb.spans);
+        assert_eq!(strip_math_ex(r"\(x\)", true).0, SENTINEL.to_string());
+        assert_eq!(strip_math_ex(r"\(\alpha\)", true).0, SENTINEL.to_string());
+        let (_t, s) = strip_math_ex(r"\(a\) b \(c\)", true);
+        assert_eq!(s.spans, 2);
+    }
+
+    #[test]
+    fn md_text_url_and_asset_targets_stripped() {
+        let t = md_text("[[[F] available online](https://founders.archives.gov/doc-1)]\n").0;
+        assert!(!t.contains("https") && !t.contains("founders"), "{t}");
+        assert!(t.contains("available online"), "{t}");
+        let t = md_text("[x](https://en.wikipedia.org/wiki/Foo_(bar))\n").0;
+        assert!(!t.contains("wikipedia") && !t.contains("bar"), "{t}");
+        let t = md_text("![long enough description text for the figure here](assets/a/b1.png)\n").0;
+        assert!(!t.contains("assets") && !t.contains("b1"), "{t}");
+    }
+
+    #[test]
+    fn md_text_html_fragments_and_entities() {
+        let t = md_text("<table><tr><td>alpha</td><td>beta</td></tr></table>\n").0;
+        assert!(t.contains("alpha") && t.contains("beta"), "{t}");
+        for tag in ["table", "tr", "td"] {
+            assert!(!t.contains(tag), "{tag} in {t}");
+        }
+        let t = md_text("a&nbsp;b\n").0;
+        assert!(!t.contains("nbsp"), "{t}");
+        let t = md_text("<table><tr><td colspan=\"2\">cell</td></tr></table>\n").0;
+        assert!(t.contains("cell"), "{t}");
+        for tag in ["table", "tr", "td", "colspan"] {
+            assert!(!t.contains(tag), "{tag} in {t}");
+        }
+    }
+
+    #[test]
+    fn md_text_alt_threshold_and_angle_prose() {
+        let t = md_text("![icon](a.png) ![a figure description that is long enough to count](b.png)\n").0;
+        assert!(!t.contains("icon"), "{t}");
+        assert!(t.contains("figure description"), "{t}");
+        let t = md_text("<I will go to the store in virtue of this thought>\n").0;
+        assert!(t.contains("store") && t.contains("virtue"), "{t}");
+    }
+
+    #[test]
+    fn md_text_marker_parenthetical_and_fences() {
+        let t = md_text("见前文[^walhof-2022](on many of the topics, see also the chapters)\n").0;
+        assert!(t.contains("chapters") && t.contains("topics"), "{t}");
+        let t = md_text("```\n<clause>\n<noun>freeway</noun>\n```\n").0;
+        assert!(t.contains("freeway"), "{t}");
+        let t = md_text("```\n\\begin{array}{c} x \\end{array}\n```\n").0;
+        assert!(!t.contains("begin"), "{t}");
+    }
+
+    #[test]
+    fn iter_entries_scope_dirs_and_filters() {
+        let tmp = TempRoot::new("scope");
+        let root = &tmp.0;
+        write_text(&root.join("en").join("a").join("abduction.md"), "# t\n");
+        write_text(&root.join("en").join("1").join("18thGerman-preKant.md"), "# t\n");
+        write_text(&root.join("en").join("a").join("abduction.notes.md"), "# s\n");
+        fs::create_dir_all(root.join("en").join("ab")).expect("容器目录");
+        let keys = |only: Option<&str>| -> Vec<String> {
+            iter_entries(root, only, None, None)
+                .into_iter()
+                .map(|e| e.key)
+                .collect()
+        };
+        let all = keys(None);
+        assert!(all.contains(&"18thGerman-preKant".to_string()), "{all:?}");
+        assert!(all.contains(&"abduction".to_string()), "{all:?}");
+        assert!(all.contains(&"abduction.notes".to_string()), "{all:?}");
+        assert!(!all.contains(&"ab".to_string()), "{all:?}");
+        assert_eq!(keys(Some("18thGerman-preKant")), vec!["18thGerman-preKant"]);
+        let dotted = iter_entries(root, Some("abduction.notes"), None, None);
+        assert_eq!(dotted.len(), 1);
+        assert!(dotted[0].relpath.to_string_lossy().ends_with("abduction.notes.md"));
+    }
+
+    #[test]
+    fn adr0063_fidelity_multiset_cases() {
+        assert_eq!(multiset_diff("alpha beta gamma", "gamma beta alpha"), None);
+        let d = multiset_diff(
+            "Bertrand Russell preamble text",
+            "Bertrand Russell Bertrand Russell preamble text",
+        )
+        .expect("重复题名应报差");
+        assert_eq!(d.0, 0);
+        assert!(d.1 > 0);
+        assert!(d.4.contains("Bertrand"), "{d:?}");
+        let d = multiset_diff("the mean of the nature", "the mean of nature").expect("丢字应报差");
+        assert_eq!(d.0, 3);
+        assert_eq!(chars("G₁"), chars("G1"));
+        assert_eq!(digit_count("G1"), 1);
+        assert_eq!(multiset_diff("G1 model", "G₁ model"), None);
+        assert_eq!(digit_count("a1b22"), 3);
+        assert_eq!(chars("φψ").len(), 2);
+    }
 }
