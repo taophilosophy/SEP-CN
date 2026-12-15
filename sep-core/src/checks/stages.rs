@@ -1629,4 +1629,16 @@ mod tests {
         let clean = tmp("mark-clean");
         assert!(mark_git_bad(&clean, &marks).is_empty(), "无 .git 时跳过");
     }
+
+    #[test]
+    fn s7_registry_reusing_reserved_number_is_red() {
+        let mut reg = real_registry();
+        reg["nodes"][0]["identifier"] = json!("ex-07");
+        reg["nodes"][0]["state"] = Value::Null;
+        let errs = validate_naming(&reg);
+        assert!(
+            errs.iter().any(|e| e.contains("预留") || e.contains("一一对应")),
+            "{errs:?}"
+        );
+    }
 }

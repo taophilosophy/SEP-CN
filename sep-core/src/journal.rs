@@ -267,4 +267,97 @@ mod tests {
         assert_eq!(reg.node_of_state("old_state").as_deref(), Some("tr-02"));
         std::fs::remove_dir_all(&root).ok();
     }
+
+    fn repo_root() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap().to_path_buf()
+    }
+
+    fn repo_naming() -> Value {
+        let text = std::fs::read_to_string(repo_root().join("rules/naming.json")).unwrap();
+        serde_json::from_str(&text).unwrap()
+    }
+
+    #[test]
+    fn repo_registry_counts_and_state_derivation() {
+        let reg = repo_naming();
+        let nodes = reg["nodes"].as_array().unwrap();
+        assert_eq!(nodes.len(), 22);
+        let count_prefix = |p: &str| {
+            nodes
+                .iter()
+                .filter(|n| n["identifier"].as_str().unwrap_or("").starts_with(p))
+                .count()
+        };
+        assert_eq!(count_prefix("ex-"), 5);
+        assert_eq!(count_prefix("tr-"), 5);
+        assert_eq!(count_prefix("rv-"), 9);
+        assert_eq!(count_prefix("sg-"), 3);
+        for n in nodes {
+            if let Some(st) = n["state"].as_str() {
+                let id = n["identifier"].as_str().unwrap();
+                assert_eq!(st, format!("{id}_checked"));
+            }
+        }
+        let rv03 = nodes.iter().find(|n| n["identifier"] == "rv-03").unwrap();
+        assert_eq!(rv03["name"], "review.cite");
+    }
+
+    #[test]
+    fn historical_aliases_resolve_to_identifiers() {
+        let r = Registry::load(&repo_root()).unwrap();
+        let cases = [
+            ("P1", "ex-01"),
+            ("s0", "ex-04"),
+            ("draft", "tr-02"),
+            ("s2.4", "rv-01"),
+            ("s24", "rv-01"),
+            ("global", "rv-02"),
+            ("s25", "rv-02"),
+            ("audit", "rv-02"),
+            ("q1", "rv-03"),
+            ("q6", "rv-08"),
+            ("S3", "rv-09"),
+            ("s3", "rv-09"),
+            ("R1", "sg-01"),
+            ("r3", "sg-03"),
+        ];
+        for (old, new) in cases {
+            assert_eq!(r.try_identifier(old).as_deref(), Some(new), "{old}");
+        }
+        assert_eq!(r.try_identifier("rv-03").as_deref(), Some("rv-03"));
+        assert_eq!(r.try_identifier("review.cite").as_deref(), Some("rv-03"));
+        assert_eq!(r.try_identifier("no-such-node"), None);
+    }
+
+    #[test]
+    fn state_aliases_cover_legacy_states() {
+        let r = Registry::load(&repo_root()).unwrap();
+        for st in [
+            "drafted",
+            "s0_source_checked",
+            "s1_checked",
+            "s2_checked",
+            "s2.4_termchecked",
+            "s2.5_checked",
+            "q1_cite_checked",
+            "q6_punct_checked",
+            "s3_checked",
+            "r1_reviewed",
+            "r3_reviewed",
+        ] {
+            assert!(r.normalize_state(st).ends_with("_checked"), "{st}");
+        }
+        assert_eq!(r.normalize_state("pending"), "pending");
+    }
+
+    #[test]
+    fn every_step_spelling_has_identifier_and_state() {
+        let r = Registry::load(&repo_root()).unwrap();
+        for spelling in ["s0", "rv-04", "review.punctuation", "R3", "q1"] {
+            let id = r
+                .try_identifier(spelling)
+                .unwrap_or_else(|| panic!("{spelling} 应可解析"));
+            assert!(r.node_to_state.contains_key(&id), "{spelling} → {id} 无状态");
+        }
+    }
 }

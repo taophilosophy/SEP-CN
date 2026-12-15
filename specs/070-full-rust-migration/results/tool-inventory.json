@@ -3,13 +3,13 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 37,
-  "nontest": 17,
+  "total": 34,
+  "nontest": 15,
   "golden": 2,
-  "tests": 18,
-  "deleted": 160,
+  "tests": 17,
+  "deleted": 163,
   "rust": {
-   "ported": 9,
+   "ported": 7,
    "partial": 2,
    "missing": 4,
    "retire": 2
@@ -18,11 +18,10 @@
    "T031": 1,
    "T032": 2,
    "T033": 1,
-   "T034": 1,
    "T036": 2,
    "T037": 5,
-   "T039": 4,
-   "T040": 20,
+   "T039": 3,
+   "T040": 19,
    "T041": 1
   }
  },
@@ -805,7 +804,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "journal 写入原语",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "650bf9bd6",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/journal_migrate.py",
@@ -915,7 +916,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "命名登记与别名；Rust 等价：`journal::Registry`（try_identifier／normalize_state／node_of_state）、`checks::stages::validate_naming`（登记表自洽校验）、`checks::academic::step_matches`（读侧归一）。未单列 label／name／steps_table 等仅测试消费的读取 API；2026-12-05 A2.1 收口：仅测试 API 8 项待删（A3.1／A3.2）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "650bf9bd6",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/net_guard.py",
@@ -1907,7 +1910,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "650bf9bd6",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_patch_codec.py",
@@ -2348,7 +2353,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 37,
-  "deleted_entries": 160
+  "tracked": 34,
+  "deleted_entries": 163
  }
 }
