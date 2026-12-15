@@ -200,6 +200,9 @@ struct CacheTarget {
     retention_days: u32,
     eligible: bool,
     reason: &'static str,
+    /// 逐文件保留期模式（state／script）：超过保留期的文件数与字节数。
+    eligible_files: usize,
+    eligible_bytes: u64,
 }
 
 #[derive(Debug, Serialize)]
@@ -259,6 +262,62 @@ fn age_days(newest: Option<SystemTime>) -> u32 {
     }
 }
 
+/// 逐文件保留期：返回目录下 mtime 距今 ≥ `retention` 天的普通文件（不跟随符号链接）。
+/// 用于 `state/`（运行报告，30 天）与 `script/`（会话草稿，7 天）：按目录整体删除
+/// 会被“最近有新文件”无限推迟，故按文件年龄精细清理。
+fn expired_files(path: &Path, retention: u32) -> Vec<PathBuf> {
+    let cut_secs = retention as u64 * 86_400;
+    let now = SystemTime::now();
+    let mut out = Vec::new();
+    let mut stack = vec![path.to_path_buf()];
+    while let Some(dir) = stack.pop() {
+        let Ok(entries) = fs::read_dir(&dir) else { continue };
+        for entry in entries.flatten() {
+            let p = entry.path();
+            let Ok(meta) = fs::symlink_metadata(&p) else { continue };
+            if meta.file_type().is_symlink() {
+                continue;
+            }
+            if meta.is_dir() {
+                stack.push(p);
+            } else if let Ok(modified) = meta.modified() {
+                let age = now.duration_since(modified).map(|d| d.as_secs()).unwrap_or(0);
+                if age >= cut_secs {
+                    out.push(p);
+                }
+            }
+        }
+    }
+    out.sort();
+    out
+}
+
+/// 删除 `expired_files` 列出的文件并回收空目录（自底向上；不删根目录本身）。
+fn prune_expired(root: &Path, rel: &str, retention: u32) -> Result<usize, String> {
+    let base = root.join(rel);
+    let files = expired_files(&base, retention);
+    let count = files.len();
+    let mut dirs: HashSet<PathBuf> = HashSet::new();
+    for f in &files {
+        fs::remove_file(f).map_err(|e| format!("{}：{e}", f.display()))?;
+        let mut parent = f.parent();
+        while let Some(dir) = parent {
+            if dir == base || !dir.starts_with(&base) {
+                break;
+            }
+            dirs.insert(dir.to_path_buf());
+            parent = dir.parent();
+        }
+    }
+    // 由深到浅清理空目录；非空目录保留。
+    let mut ordered: Vec<PathBuf> = dirs.into_iter().collect();
+    ordered.sort_by_key(|p| std::cmp::Reverse(p.components().count()));
+    for dir in ordered {
+        let _ = fs::remove_dir(&dir);
+    }
+    Ok(count)
+}
+
 /// 缓存清理：只处理白名单缓存目录；默认干跑，`--go` 才删除。
 /// `include_target` 允许删除 Rust 构建目录与 sccache；
 /// `include_mimosa` 允许删除安全扫描插件缓存（约 90 万文件）；
@@ -297,8 +356,8 @@ pub fn run_cache(
             };
             let budget = budget_for(kind);
             let retention = retention_days_for(kind);
-            if meta.file_type().is_symlink() {
-                return Some(CacheTarget {
+            let excluded = |reason: &'static str| {
+                Some(CacheTarget {
                     path: (*rel).to_string(),
                     kind,
                     files: 0,
@@ -308,48 +367,46 @@ pub fn run_cache(
                     age_days: 0,
                     retention_days: retention,
                     eligible: false,
-                    reason: "symlink",
-                });
+                    reason,
+                    eligible_files: 0,
+                    eligible_bytes: 0,
+                })
+            };
+            if meta.file_type().is_symlink() {
+                return excluded("symlink");
             }
             if !meta.is_dir() {
                 return None;
             }
             let canon = fs::canonicalize(&path).unwrap_or_else(|_| path.clone());
             if !canon.starts_with(&root_canon) {
-                return Some(CacheTarget {
-                    path: (*rel).to_string(),
-                    kind,
-                    files: 0,
-                    bytes: 0,
-                    budget_bytes: budget,
-                    over_budget: false,
-                    age_days: 0,
-                    retention_days: retention,
-                    eligible: false,
-                    reason: "outside-root",
-                });
+                return excluded("outside-root");
             }
             if under(rel, &NEVER_DELETE) {
-                return Some(CacheTarget {
-                    path: (*rel).to_string(),
-                    kind,
-                    files: 0,
-                    bytes: 0,
-                    budget_bytes: budget,
-                    over_budget: false,
-                    age_days: 0,
-                    retention_days: retention,
-                    eligible: false,
-                    reason: "protected",
-                });
+                return excluded("protected");
             }
             let (files, bytes, newest) = dir_usage(&path);
             let age = age_days(newest);
+            // 逐文件保留期：state（运行报告）与 script（会话草稿）按文件年龄删旧留新，
+            // 避免目录里只要有一个新文件就把整目录永久挡在保留期内。
+            let per_file = matches!(*kind, "run-report" | "session-draft");
+            let (eligible_files, eligible_bytes) = if per_file {
+                let expired = expired_files(&path, retention);
+                let eb: u64 = expired
+                    .iter()
+                    .filter_map(|p| fs::symlink_metadata(p).ok())
+                    .map(|m| m.len())
+                    .sum();
+                (expired.len(), eb)
+            } else {
+                (0, 0)
+            };
+            let has_expired = eligible_files > 0;
             let over_retention = age >= retention;
-            let eligible = *eligible_by_flag && over_retention;
+            let eligible = *eligible_by_flag && if per_file { has_expired } else { over_retention };
             let reason = if !*eligible_by_flag {
                 "flag-required"
-            } else if !over_retention {
+            } else if !(if per_file { has_expired } else { over_retention }) {
                 "retention"
             } else {
                 "eligible"
@@ -365,6 +422,8 @@ pub fn run_cache(
                 retention_days: retention,
                 eligible,
                 reason,
+                eligible_files,
+                eligible_bytes,
             })
         })
         .collect();
@@ -387,6 +446,15 @@ pub fn run_cache(
     if go {
         for target in &targets {
             if !target.eligible || under(&target.path, &NEVER_DELETE) {
+                continue;
+            }
+            let per_file = matches!(target.kind, "run-report" | "session-draft");
+            if per_file {
+                match prune_expired(root, &target.path, target.retention_days) {
+                    Ok(0) => {}
+                    Ok(n) => deleted.push(format!("{}（{n} 个过期文件）", target.path)),
+                    Err(err) => failures.push(err),
+                }
                 continue;
             }
             let path = root.join(&target.path);
@@ -685,6 +753,57 @@ mod tests {
         let again = run_cache(&root, true, false, false, false, false, false);
         assert_eq!(again.exit_code, EXIT_OK);
         assert!(again.data["deleted"].as_array().expect("deleted").is_empty());
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_state_script_prune_expired_files_only() {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-cache-perfile-{}-{nanos}", std::process::id()));
+        fs::create_dir_all(root.join("state/sub")).expect("state");
+        fs::create_dir_all(root.join("script/old")).expect("script old");
+        fs::create_dir_all(root.join("script/new")).expect("script new");
+        // state：旧文件 40 天（>30 应删）＋新文件（应留）
+        fs::write(root.join("state/old.log"), b"old").expect("old log");
+        fs::write(root.join("state/sub/old2.json"), b"old2").expect("old json");
+        fs::write(root.join("state/fresh.json"), b"fresh").expect("fresh");
+        backdate(&root.join("state/old.log"), 40);
+        backdate(&root.join("state/sub/old2.json"), 40);
+        // script：旧文件 10 天（>7 应删）＋新文件（应留）
+        fs::write(root.join("script/old/draft.md"), b"draft").expect("draft");
+        fs::write(root.join("script/new/keep.md"), b"keep").expect("keep");
+        backdate(&root.join("script/old/draft.md"), 10);
+
+        let dry = run_cache(&root, false, false, false, true, true, false);
+        let targets = dry.data["targets"].as_array().expect("targets");
+        let state = targets.iter().find(|t| t["path"] == "state").expect("state target");
+        assert_eq!(state["eligible"], true);
+        assert_eq!(state["eligible_files"], 2);
+        assert_eq!(state["eligible_bytes"], 7); // "old" 3 + "old2" 4
+        let script = targets.iter().find(|t| t["path"] == "script").expect("script target");
+        assert_eq!(script["eligible"], true);
+        assert_eq!(script["eligible_files"], 1);
+
+        let go = run_cache(&root, true, false, false, true, true, false);
+        assert_eq!(go.exit_code, EXIT_OK);
+        assert!(!root.join("state/old.log").exists());
+        assert!(!root.join("state/sub/old2.json").exists());
+        assert!(root.join("state/fresh.json").exists(), "新文件不得删除");
+        assert!(!root.join("script/old/draft.md").exists());
+        assert!(root.join("script/new/keep.md").exists(), "新文件不得删除");
+        // 空目录被回收，但根目录保留
+        assert!(!root.join("state/sub").exists());
+        assert!(!root.join("script/old").exists());
+        assert!(root.join("state").exists());
+        assert!(root.join("script").exists());
+        let gone = go.data["deleted"].as_array().expect("deleted");
+        assert!(
+            gone.iter()
+                .any(|v| v.as_str().is_some_and(|s| s.starts_with("state（2 个过期文件）")))
+        );
         fs::remove_dir_all(root).expect("cleanup");
     }
 }
