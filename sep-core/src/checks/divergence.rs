@@ -422,11 +422,16 @@ fn three_way_merge(
     theirs: &[u8],
     labels: (&str, &str, &str),
 ) -> Result<(Vec<u8>, i32), String> {
-    let stamp: String = crate::summary_sync::utcnow_iso()
-        .chars()
-        .filter(|c| !matches!(c, ':' | '-'))
-        .collect();
-    let dir = std::env::temp_dir().join(format!("divcarry-{}-{stamp}", std::process::id()));
+    // 唯一临时目录：进程内并发测试会同时调用本函数；只用 pid＋秒级时间戳会在
+    // 同秒内碰撞，先删目录的一方让另一方的 `git merge-file` 失败（退出码 128）。
+    // 故加入全局原子计数与纳秒时间戳，确保每个调用独占目录。
+    static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+    let seq = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let nanos = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_nanos())
+        .unwrap_or(0);
+    let dir = std::env::temp_dir().join(format!("divcarry-{}-{nanos}-{seq}", std::process::id()));
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
     let result = (|| {
@@ -970,6 +975,25 @@ mod tests {
         assert_eq!(code, 0);
         let text = String::from_utf8_lossy(&merged);
         assert!(text.contains('A') && text.contains('C'), "{text}");
+    }
+
+    // 并发回归：多个线程同时调用必须各自成功（临时目录曾按 pid＋秒级时间戳命名，
+    // 同秒并发会互删目录，导致 `git merge-file` 退出码 128；CI Ubuntu 实测复现）。
+    #[test]
+    fn three_way_merge_is_concurrency_safe() {
+        let handles: Vec<_> = (0..8)
+            .map(|_| {
+                std::thread::spawn(|| {
+                    three_way_merge(b"a\nb\nc\n", b"A\nb\nc\n", b"a\nb\nC\n", ("l", "b", "u"))
+                        .map(|(merged, code)| (code, String::from_utf8_lossy(&merged).into_owned()))
+                })
+            })
+            .collect();
+        for handle in handles {
+            let (code, text) = handle.join().expect("线程不应 panic").expect("合并应成功");
+            assert_eq!(code, 0, "{text}");
+            assert!(text.contains('A') && text.contains('C'), "{text}");
+        }
     }
 
     #[test]
