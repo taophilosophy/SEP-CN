@@ -468,4 +468,98 @@ mod tests {
         let refs = iter_refs("行内 `![图](a.png)` 代码。");
         assert!(refs.is_empty(), "{refs:?}");
     }
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-img-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn norm_and_is_img_helpers() {
+        let p = Path::new("a/../b/c.png");
+        assert_eq!(norm(p), PathBuf::from("b/c.png"));
+        assert!(is_img(Path::new("X.PNG")));
+        assert!(!is_img(Path::new("x.txt")));
+        assert_eq!(rel(Path::new("/r"), Path::new("/r/a/b")), "a/b");
+    }
+
+    #[test]
+    fn exact_exists_distinguishes_case() {
+        let root = unique("case");
+        write(&root, "dir/Img.png", "x");
+        assert!(exact_exists(&root.join("dir/Img.png")));
+        assert!(!exact_exists(&root.join("dir/img.png")));
+        assert_eq!(
+            case_hit(&root.join("dir/img.png")).map(|p| rel(&root, &p)),
+            Some("dir/Img.png".to_string())
+        );
+        assert!(case_hit(&root.join("nope/x.png")).is_none());
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn mirror_assets_flags_orphan_mismatch_and_html_only() {
+        let root = unique("mirror");
+        write(&root, "en/assets/demo/a.png", "same");
+        write(&root, "html/demo/a.png", "same");
+        write(&root, "en/assets/demo/orphan.png", "x");
+        write(&root, "html/demo/mismatch.png", "aaaa");
+        write(&root, "en/assets/demo/mismatch.png", "bbbb");
+        write(&root, "html/demo/only.png", "x");
+        let m = mirror_assets(&root);
+        assert_eq!(
+            m.orphan,
+            vec![("demo/orphan.png".to_string(), "html 无对应".to_string())]
+        );
+        assert!(m.mismatch.iter().any(|(r, _)| r == "demo/mismatch.png"));
+        assert!(m.html_only.iter().any(|(r, _)| r == "demo/only.png"));
+        // 缺 en/assets → skipped
+        let empty = unique("skip");
+        std::fs::create_dir_all(empty.join("html")).expect("html");
+        let m = mirror_assets(&empty);
+        assert!(m.skipped);
+        std::fs::remove_dir_all(&empty).ok();
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn scan_and_run_gate_detects_dangling_and_zh_base() {
+        let root = unique("run");
+        write(&root, "zh/z/demo.md", "![图](../../assets/demo/a.png)\n");
+        write(&root, "zh/z/missing.md", "![图](../../en/assets/demo/none.png)\n");
+        write(&root, "zh/z/good.md", "![图](../../en/assets/demo/a.png)\n");
+        write(&root, "assets/demo/a.png", "x");
+        write(&root, "en/assets/demo/a.png", "x");
+        let res = scan(&root);
+        assert_eq!(res.zh_base_bad.len(), 1);
+        assert_eq!(res.dangling.len(), 1);
+        // demo.md 的旧基座引用本身指向存在的 assets 文件 → 计入可解析；基座违规单列
+        assert_eq!(res.readable, 2);
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert!(root.join("state/image-report.md").is_file());
+        // 无违规时不写报告并删除旧报告
+        let clean = unique("clean");
+        write(&clean, "zh/z/good.md", "![图](../../en/assets/demo/a.png)\n");
+        write(&clean, "en/assets/demo/a.png", "x");
+        write(&clean, "state/image-report.md", "old");
+        let env = run(&clean, true, None);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert!(!clean.join("state/image-report.md").exists());
+        std::fs::remove_dir_all(&clean).expect("cleanup");
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
 }
