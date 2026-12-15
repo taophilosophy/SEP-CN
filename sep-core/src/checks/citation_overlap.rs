@@ -128,6 +128,9 @@ pub fn run(root: &Path) -> Envelope {
 #[cfg(test)]
 mod tests {
     use super::norm;
+    use super::*;
+    use crate::termbase::tbx::{Kind, Record};
+    use std::fs;
 
     #[test]
     fn norm_strips_markup_and_case() {
@@ -136,5 +139,96 @@ mod tests {
             "veritas est adaequatio rei et intellectus"
         );
         assert_eq!(norm("  A  b "), "a b");
+    }
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-cov-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    fn tbx_fixture(root: &Path, key: &str, source: &str) {
+        let mut rec = Record::base(Kind::Terms, key, source, "译");
+        rec.date = "2026-12-01".to_string();
+        let recs = vec![rec];
+        let c = tbx::counts(&recs);
+        write(
+            root,
+            "baseline/termbase/terms.tbx",
+            &tbx::serialize(Kind::Terms, &recs, &c),
+        );
+        let mut prec = Record::base(Kind::Persons, "Abelard", "Abelard", "阿伯拉尔");
+        prec.date = "2026-12-01".to_string();
+        let precs = vec![prec];
+        let pc = tbx::counts(&precs);
+        write(
+            root,
+            "baseline/termbase/persons.tbx",
+            &tbx::serialize(Kind::Persons, &precs, &pc),
+        );
+    }
+
+    #[test]
+    fn run_reports_missing_citations_or_tbx() {
+        let root = unique("missing");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        write(
+            &root,
+            "baseline/citations/citations.json",
+            &json!({"citations": []}).to_string(),
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "缺 TBX 应数据错误");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_passes_without_overlap() {
+        let root = unique("ok");
+        tbx_fixture(&root, "此在", "Dasein");
+        write(
+            &root,
+            "baseline/citations/citations.json",
+            &json!({"citations": [{"id": "Q1", "q_layer": true, "quote": "完全不同的话"}]}).to_string(),
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["q_layer"], 1);
+        assert_eq!(env.data["hits"], 0);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_flags_overlap_with_key_or_source() {
+        let root = unique("hit");
+        tbx_fixture(&root, "此在", "Dasein");
+        write(
+            &root,
+            "baseline/citations/citations.json",
+            &json!({"citations": [
+                {"id": "Q1", "q_layer": true, "quote": "Dasein."},
+                {"id": "Q2", "q_layer": false, "quote": "此在"}
+            ]})
+            .to_string(),
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["hits"], 1, "{:?}", env.data);
+        assert_eq!(env.data["details"][0]["field"], "source");
+        // 非 Q 层不参与
+        fs::remove_dir_all(&root).expect("cleanup");
     }
 }
