@@ -232,4 +232,6 @@
 
 > 2026-12-15 rev 28：**A3.1 第 15 批（summary／doc_size／doc_shape／layout／taskfile）**——五门禁小件全量删件：summary 14 例（三分账／H1 转义括号／`--sync-headers` 幂等／无链接分组／别名残片）、doc_size 9 例、doc_shape 11 例、layout 16 例、taskfile 7 例迁 Rust（五模块合计 54 例）；**补 Rust 缺口**：`sep check summary --sync-headers`（写回后残差门）与 `--headers`；**修真实缺口**：layout L4 `exclusive_pairs` 只查目录未查文件（现按子项全集判，暴露并整改 `specs/073/execution-log.md` 与目录并存——主日志迁入 `execution-log/2026-12-04.md`）。全量 JSON parity：summary／doc_size／layout／taskfile **逐字段全等**，doc_shape 仅 `root` 元数据表示（`.` vs 绝对路径）不同、issues 全等。消费面：`check_stages` ST14 改本地过渡实现、`progress.py` 改调 Rust `sep check taskfile`。`pipeline.json` 增 `check_summary` 承载体（rust／hard）；`tools/*.py` 93→81、tests 42→35、台账已删 104→116。
 
+> 2026-12-15 rev 29：**A3.1 第 16 批（baseline／biblio／grammar／fetch 四分析器）**——`baseline_audit`（双账哈希）、`biblio_audit`（三探针）、`grammar_audit`（G-5／G-7 与误报白名单）、`fetch_audit`（引用闭包）删件；新增 Rust 测试 11 例（grammar 4、biblio 4、parser 引用闭包 3），其中 `test_six_axis`／`test_axis_gap_cases` 的语法轴断言随迁后移除。全量 parity：baseline 三件与 Python 除 `at` 时间戳外**逐字段全等**；biblio 全库除 `ran_at` 外全等；grammar／fetch 由 golden 两例覆盖。`pipeline.json` 增 `fetch_audit`（rust／hard，ex-01 gate_owner）与 `grammar_audit`（rust／warn，rv-05）承载体；`AGENTS.md` 抓取完整性条款改指 `sep fetch audit`。`tools/*.py` 81→74、tests 35→32、台账已删 116→123。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

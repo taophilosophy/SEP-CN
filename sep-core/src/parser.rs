@@ -828,4 +828,29 @@ mod tests {
         let refs = package_asset_refs(html);
         assert_eq!(refs, vec!["fig1.svg".to_string(), "s1.html".to_string()]);
     }
+
+    // 073-A3.1：对齐 `test_fetch_audit.py` 的引用闭包语义。
+
+    #[test]
+    fn package_asset_refs_bare_assets_and_media() {
+        let html = r#"<p><img src="fig1.png"><script src="local.js"><a href="notes.html"><a href="sound.au"><embed src="movie.qt"></p>"#;
+        let refs: std::collections::BTreeSet<String> = package_asset_refs(html).into_iter().collect();
+        let want: std::collections::BTreeSet<String> = ["fig1.png", "local.js", "notes.html", "sound.au", "movie.qt"]
+            .into_iter()
+            .map(str::to_string)
+            .collect();
+        assert_eq!(refs, want);
+    }
+
+    #[test]
+    fn package_asset_refs_comments_entities_framework_excluded() {
+        let html = r#"<!-- <img src="ghost.png"> --><a href="m&#97;ilto:a@b.c">mail</a><a href="../../js/sep.js">site</a><a href="https://x.org/y">ext</a><a href="index.html">self</a><a href="supp.html?q=1#s">supp</a>"#;
+        assert_eq!(package_asset_refs(html), vec!["supp.html".to_string()]);
+    }
+
+    #[test]
+    fn package_asset_refs_junk_shape_excluded() {
+        let html = r#"<a href="&nbsp;">n</a><a href="m&x">junk</a><a href="plainword">w</a>"#;
+        assert!(package_asset_refs(html).is_empty(), "{:?}", package_asset_refs(html));
+    }
 }

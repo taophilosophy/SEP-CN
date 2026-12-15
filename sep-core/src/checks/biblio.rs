@@ -242,4 +242,41 @@ mod tests {
         assert_eq!(tops[0], ("b.org".to_string(), 2));
         assert_eq!(tops[1], ("a.org".to_string(), 1));
     }
+
+    // 073-A3.1：对齐 `test_biblio_audit.py` 的探针口径。
+
+    #[test]
+    fn probe_cjk_and_kana() {
+        let p = probe_text("Yan Buke 阎步克, 2001, 《乐师与史官》");
+        assert_eq!(p["cjk"], true);
+        assert_eq!(p["kana"], false);
+        assert!(likely_chinese(&p));
+        assert_eq!(probe_text("Kasulis 2002, ほとけ")["kana"], true);
+    }
+
+    #[test]
+    fn probe_classic_terms() {
+        let p = probe_text("Analects 2.3; Zhuangzi, ch. 2; Daodejing");
+        let hits = p["classic_hits"].as_array().cloned().unwrap_or_default();
+        let joined = hits.iter().filter_map(|v| v.as_str()).collect::<Vec<_>>().join("|");
+        assert!(joined.contains("Analects"), "{joined}");
+        assert!(joined.contains("Zhuangzi"), "{joined}");
+        assert!(likely_chinese(&p));
+    }
+
+    #[test]
+    fn probe_authorpos_threshold() {
+        let one = probe_text("Long, A. A., 1986, ...");
+        assert_eq!(one["authorpos_hits"], 1);
+        assert!(!likely_chinese(&one), "单个作者位姓氏不判中");
+        let two = probe_text("Long, A. A., 1986. Wang, K., 1999.");
+        assert!(two["authorpos_hits"].as_u64().unwrap_or(0) >= 2);
+        assert!(likely_chinese(&two));
+    }
+
+    #[test]
+    fn probe_english_biblio_clean() {
+        let p = probe_text("Achinstein, P., 2001. The Book of Evidence, Oxford.");
+        assert!(!likely_chinese(&p));
+    }
 }

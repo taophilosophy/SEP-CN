@@ -18,7 +18,7 @@
 | `fetch.py` / `fetch_catalog.py` / `fetch_entry.py` | SEP 抓取（正文、目录、词条包；退避重试与失败显式化；2026-11-18 起无最小请求间隔，ADR-0069）。`fetch_catalog.py --snapshot-only`＝只落 `en/_catalog` 快照不写账（CI 巡检用）；`--reparse`／`--reparse-snap`＝离线重解析建账 |
 | `fetch_all.py` | 全量抓取+原文镜像驱动器（并发路数 A=16 / B=64（默认），不设节拍；`--resume` 断点续跑；逐条留痕 `script/fetch-all-log.jsonl`） |
 | `extract_text.py` / `parser.py` / `yuanwen.py` | 原始 HTML → 提取文本（`en/`、`html/`，ADR-0027 起入库，随抓取批提交）；数学保真（2026-10-27 裁定）：跨块公式保护、公式内部原样保留，仅定界符统一 `$`/`$$`、空白折叠、表格内竖线一律以 `&#124;` 保义 |
-| `baseline_audit.py` | 基线清单审计（哈希、版本钉一致性）；双账感知（ADR-0046）：已登记分歧且账目相符者计入 `divergent_registered` 不作 `hash_fail` |
+| `baseline_audit.py` | 基线清单审计（哈希、版本钉一致性）；双账感知（ADR-0046）：已登记分歧且账目相符者计入 `divergent_registered` 不作 `hash_fail`。**2026-12-15 A3.1 已删**（Rust `sep audit baseline` 承接） |
 | `divergence.py` | 原始物分歧账门禁（ADR-0045）：`verify` 三账一致（台账原始钉 ↔ 现文件 ↔ 登记；未登记的静默改 `en/` 即退出码 1，CI 经 check_all 覆盖）；`--deep` 加核 `base_commit` 的 git blob（本地，需完整历史）；`register`/`carry`（三方合并逆向补丁随迁，冲突退出码 3 转人工，`--merged` 复跑，随迁即归档新上游快照并前移钉）/`unregister`/`patch`/`list` |
 | `drift_scan.py` | 全量回源 sha 核对（ADR-0045 跟进项，一次性豁免令 2026-11-15）：1872 词条 live index.html 对原始钉只读审计；64路×10s 已验证并发配置，逐请求留痕、429/5xx 退避不变；报告落盘 specs/001 results/drift-scan-<ts>.json；不进 CI（批量任务按需跑） |
 | `task_ops.py` | 文档任务状态机（show / create / advance / clear / block / competence；状态机与闸门见 rules/04）。**2026-12-15 A3.1 已删**（Rust `sep task` 承接＋单测 41 例） |
@@ -34,7 +34,7 @@
 | `cite_audit.py` | rv-03 引文锁定（ADR-0079）：直引清单与 `state/axis/<slug>.cite.json`；`--init` 生清单、`--gate` 校 C-1/C-2/C-6/C-7、`--check-hash` 守恒核对。**2026-12-15 A3.1 已删**（Rust `sep audit cite` 承接＋单测 6 例＋golden `cite_audit`） |
 | `logic_audit.py` | rv-04 逻辑一致性（ADR-0079）：逐句骨架 `state/axis/<slug>.logic.jsonl`＋算子配对初筛（all/some/no/not/if/unless/must/should/may）＋辖域初筛（否定×量词同句模式集合，`L-3/4 scope`，strong／partial 两级）；只产候选，人审为判（specs/067）。**2026-12-15 A3.1 已删**（Rust `sep audit logic` 承接＋单测 4 例＋golden `logic_audit`） |
 | `lean_arbitration`（按需，不计入管线） | rv-04 `unformalized` 出口的离线仲裁（specs/067 D-3）：两方读法各自形式化为命题骨架，Lean 判等价并输出分岔点；只定位分歧、不裁决，二进制不入库；`logic-skeleton.jsonl` 追加 `lean_arbitration` 字段（trigger／readings／verdict／divergence_point／evidence）；不进门禁与 CI |
-| `grammar_audit.py` | rv-05 语法（ADR-0079）：句法三型启发式＋复用 `check_prose` 十一条（映射 G-9…G-16）＋和制汉语词表（G-17…G-19）；`--init` 写 `state/axis/<slug>.grammar.json` |
+| `grammar_audit.py` | rv-05 语法（ADR-0079）：句法三型启发式＋复用 `check_prose` 十一条（映射 G-9…G-16）＋和制汉语词表（G-17…G-19）；`--init` 写 `state/axis/<slug>.grammar.json`。**2026-12-15 A3.1 已删**（Rust `sep audit grammar` 承接） |
 | `register_audit.py` | rv-06 语域（ADR-0079）：逐节档位骨架＋文言/口语/称谓候选（R-d/R-e/R-f）；语义判断归人审。**2026-12-15 A3.1 已删**（Rust `sep audit register` 承接＋单测 1 例＋golden `register_audit`） |
 | `measure_audit.py` | rv-07 计量（ADR-0079）：单位白名单与量纲（`tools/data/units.json`）、数值-单位空格、同量单位集合、数值范围连接号；`--init` 写 `state/axis/<slug>.measure.json`。**2026-12-15 A3.1 已删**（Rust `sep audit measure` 承接＋单测 4 例＋golden `measure_audit`） |
 | `punct_audit.py` | rv-08 标点（ADR-0079）：GB/T 15834 十七种标点机检子集（条款映射 `tools/data/punct-rules.json`）；`--init` 写 `state/axis/<slug>.punct.json`。**2026-12-15 A3.1 已删**（Rust `sep audit punct` 承接＋单测 5 例＋golden `punct_audit`） |
@@ -60,9 +60,9 @@
 | `check_doc_shape.py` | 文档形态三件套门禁（ADR-0092）：`specs/<NNN>-*` 必有 `spec.md`；有 `tasks.md` 则须有 `plan.md`；规则头部禁手写 `applies_to`；`pipeline.json` 判据 owner 与承载体完整；只读，`--json` 出机读。**2026-12-15 A3.1 已删**（Rust `sep check doc-shape` 承接） |
 | `check_academic.py` | 哲学学术规范门禁（rules/07、specs/003）：非存根词条的参考文献/学术工具/译注/脚注配对、任务版本钉；`--docs <路径>...` 定点、`--strict` 告警升硬；CI 无 `en/` 原始包时注号定义（`note-*`）的补充材料跨文件引用无从核对，降级 `orphan-def-unverified` 告警（本地 `check_all` 有 en/ 时照常硬拦）。**2026-12-15 A3.1 已删**（Rust `sep check academic` 承接＋单测 10 例＋golden 两例；补修步骤别名解析缺口） |
 | `compare.py` | 段落级变更比较（spec 001 US-3）：抓取英文源最新快照（不覆盖 en/ 基线）与基线比较，节级 added/removed/moved + 段落级 diff，映射中文文档与节行号；无 zh_doc 标注待建任务 |
-| `fetch_audit.py` | 抓取完整性主动闭环：校验每词条包内全部被引用资产在包内，缺件自动补抓（404=缺省件登记）；引用闭包迭代至不动点（一切形如文件名的裸引用皆词条资产——页面/图片/词条自有 js/css/媒体；注释剥离＋实体反解后统计，与浏览器语义一致） |
+| `fetch_audit.py` | 抓取完整性主动闭环：校验每词条包内全部被引用资产在包内，缺件自动补抓（404=缺省件登记）；引用闭包迭代至不动点（一切形如文件名的裸引用皆词条资产——页面/图片/词条自有 js/css/媒体；注释剥离＋实体反解后统计，与浏览器语义一致）。**2026-12-15 A3.1 已删**（Rust `sep fetch audit` 承接） |
 | `en_integrity.py` | 英文镜像逐词条深度复核（纯离线）：页面真实性（SEP 签名/截断/零字节）、引用闭包按上游 URL 语义解析（大小写精确、跨词条与子目录资产）、目录结构一致性（在盘文件＝被引用（含跨词条入站）∪已登记，否则游离）、数学形态盘点；全量凭证 `specs/001-sep-sync-pipeline/en-integrity-full.json`。**2026-12-15 A3.1 已删**（Rust `sep check en-integrity` 承接＋单测 16 例＋golden `en_integrity`） |
-| `biblio_audit.py` | 参考文献结构盘点与中文文献定位（ADR-0011）：条目量/链接域统计；三探针（实体解码汉字/典籍专名/作者位拼音）标出需按 ADR-0011 还原的词条与条目，供 tr-03 一校与质检定位。**已迁 `sep audit biblio`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
+| `biblio_audit.py` | 参考文献结构盘点与中文文献定位（ADR-0011）：条目量/链接域统计；三探针（实体解码汉字/典籍专名/作者位拼音）标出需按 ADR-0011 还原的词条与条目，供 tr-03 一校与质检定位。**2026-12-15 A3.1 已删**（Rust `sep audit biblio` 承接，探针 4 例对拍） |
 | `cnki_query.py` | 术语依据查询（ADR-0012 译名依据源）：知网系权威源（CNKI 翻译助手、术语在线）在线查询与缓存；2026-11-14 起为存量凭证通道，不再新增查询（rules/03） |
 | `term_audit.py` | 两登记册凭证审阅（specs/008 US-3）：四态判定＋维基来源排查。**已迁 `sep termbase audit`（T068，2026-12-04）**；14221 行四态与 Python 全等，JSON／MD 除日期行全等。**2026-12-14 A3.1 已删**（Rust `sep termbase audit --dry-run` 承接，golden `term_audit`） |
 | `term_flow.py` | 术语落册统一流水线（specs/008）：rowspec 驱动登记册插入＋池 publish，锚点缺失不写盘。**已迁 `sep termbase flow`（T068，2026-12-04）**；登记册与池逐字节相等，缺锚点／干跑不写与 Python 同。**自 069 T032（2026-12-05）起归档只读：实写拒绝，仅留 `--dry-run`**。**2026-12-14 A3.1 已删**（Rust `sep termbase flow` 承接，golden `term_flow`） |
@@ -108,7 +108,7 @@
   sep check doc-size                           # 单体文件大小（门禁）
   sep check academic --docs a/某词条.md --strict   # 学术规范定点（rv-09/sg-03 校次）
   sep compare <slug>                           # 段落级变更比较（更新任务输入，spec 001 US-3）
-  python tools/baseline_audit.py [slug...]     # 基线完整性（需本地 en/ 原始物，不进 CI）
+  sep audit baseline [slug...]                # 基线完整性（需本地 en/ 原始物，不进 CI）
   sep progress                                 # 重新生成 PROGRESS.md
   sep task show <slug>                         # 查任务状态
   ```

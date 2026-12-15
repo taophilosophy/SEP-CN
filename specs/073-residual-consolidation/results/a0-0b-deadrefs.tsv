@@ -34,6 +34,7 @@ rules/05/index.md	25	tools/check_v2.py	待 A3.5 改写为 sep 等价命令	* 流
 rules/05/judgment-rights.md	20	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* **升门四件套登记（rules/08 §14，specs/040 F-10）**：每条门禁的机检谓词、预期命中数、幂等证明与一行回退登记于 `tools/check_all.py` 的 GATES 注释块；新增门禁的 PR 须附首次全量
 rules/06-governance.md	11	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	| 目录结构与标题 | `zh/SUMMARY.md` | 各文件 H1（CI 同步，别名行不覆盖）；`tools/check_summary.py` |
 rules/06-governance.md	12	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
+rules/06-governance.md	16	tools/baseline_audit.py	待 A3.5 改写为 sep 等价命令	| 词条版本事实 | `baseline/` 元数据清单 | `tools/baseline_audit.py` |
 rules/06-governance.md	17	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	| 文档任务状态 | `tasks/<首字母>/<slug>.json` | `tools/task_ops.py show` |
 rules/06-governance.md	43	tools/clean.py	待 A3.5 改写为 sep 等价命令	6. **`script/` 为个人草稿区** （gitignore），一次性脚本与临时日志放这里；沉淀为正式工具的脚本移入 `tools/` 并登记 README；`script/tmp/` 临时文件用 `tools/clean.py` 
 rules/06-governance.md	69	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* **文档任务 done** = 六道与 s2.4/s2.5 前置环节全部完成（状态机 `r3_reviewed → done`，含 `s2.4_termchecked`/`s2.5_checked`，ADR-0040/0043；**r3
@@ -41,6 +42,7 @@ rules/07-academic-norms.md	25	tools/cite_audit.py	待 A3.5 改写为 sep 等价�
 rules/07-academic-norms.md	3	tools/check_academic.py	待 A3.5 改写为 sep 等价命令	本规则把“符合哲学学术规范”落为可执行、可机检的条文，约束全部词条译文（含集群子词条与补充材料）。它不替代 [02](02-style.md)、[03](03-terminology.md)、[04](04-translation-work
 rules/07-academic-norms.md	58	tools/check_terms.py	待 A3.5 改写为 sep 等价命令	| rv-01 术语校 | `python tools/check_terms.py --docs <路径>` 0 硬错误（登记册自洽；告警留 evidence）；逐条对照两登记册核验正文用词（ADR-0043） |
 rules/07-academic-norms.md	59	tools/check_math_zh.py	待 A3.5 改写为 sep 等价命令	| rv-02 审计已译 | `python tools/check_math_zh.py <路径>` 0 硬错误（默认档；strict 升档留 rv-09/sg-03）；三向比对记录、密度统计与脚注键位配对核验入 evidence（ADR
+rules/07-academic-norms.md	76	tools/biblio_audit.py	待 A3.5 改写为 sep 等价命令	* 全库门禁：`sep check academic`（词条文档 + 任务版本钉）；定点：`--docs <路径>...`；`--strict` 把告警升为硬错误。疑似中国文献条目定位：`python tools/biblio_audit.
 rules/09-process-standard.md	131	tools/check_pairs.py	待 A3.5 改写为 sep 等价命令	四方对照表钉死于 [specs/004 §五](../specs/004-engineering-doctrine/spec.md)（MQM 维 × A–D 类 × Critical/Major/Minor × 译者–R5 成因）；任何会话
 rules/09-process-standard.md	92	tools/check_doc_shape.py	待 A3.5 改写为 sep 等价命令	* **机检**：`python tools/check_doc_shape.py`；正反例 `tools/tests/test_doc_shape.py`。
 rules/09-process-standard.md	92	tools/tests/test_doc_shape.py	待 A3.5 改写为 sep 等价命令	* **机检**：`python tools/check_doc_shape.py`；正反例 `tools/tests/test_doc_shape.py`。
@@ -53,6 +55,7 @@ rules/reference/ci-hui-biao-fu-he-bao-gao.md	125	tools/check_terms.py	待 A3.5 �
 rules/reference/gong-cheng-fang-fa.md	103	tools/check_terms.py	历史注记（保留）	**门禁分工**（ADR-0036 起单门）：`tools/check_terms.py`（specs/002，CI 侧）查两登记册自洽（废弃行、裁定日期、同键重复、译法列混 slug）。原 `script/glossary_lint.py
 rules/reference/gong-cheng-fang-fa.md	98	tools/check_terms.py	待 A3.5 改写为 sep 等价命令	python tools/check_terms.py           # 两登记册一致性门禁（CI 已接入，他会话维护）
 specs/001-sep-sync-pipeline/contracts/cli.md	109	tools/check_style.py	待 A3.5 改写为 sep 等价命令	用法: python tools/check_style.py <路径>...
+specs/001-sep-sync-pipeline/contracts/cli.md	120	tools/baseline_audit.py	待 A3.5 改写为 sep 等价命令	用法: python tools/baseline_audit.py [slug...]
 specs/001-sep-sync-pipeline/contracts/cli.md	161	tools/check_math.py	待 A3.5 改写为 sep 等价命令	用法: python tools/check_math.py [slug...]
 specs/001-sep-sync-pipeline/contracts/cli.md	57	tools/compare_versions.py	待 A3.5 改写为 sep 等价命令	用法: python tools/compare_versions.py <slug> [--old <快照标识>] [--new <快照标识>]
 specs/001-sep-sync-pipeline/contracts/cli.md	76	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	用法: python tools/task_ops.py <命令> <slug> [参数]

@@ -843,6 +843,16 @@
    "path": "sep-core/src/checks/academic.rs",
    "level": "hard"
   },
+  "fetch_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/fetch.rs",
+   "level": "hard"
+  },
+  "grammar_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/grammar.rs",
+   "level": "warn"
+  },
   "check_summary": {
    "kind": "rust",
    "path": "sep-core/src/checks/summary.rs",

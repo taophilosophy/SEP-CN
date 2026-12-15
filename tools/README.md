@@ -12,7 +12,7 @@
 | `fetch_entry.py` | 单词条包抓取：正文、脚注、补充材料、图片、pubinfo |
 | `extract_text.py` / `parser.py` | 原始 HTML → 提取文本（含数学与上下标实体解码） |
 | `yuanwen.py` | `yuanwen/` 英文原文对照文本管理 |
-| `baseline_audit.py` | 基线审计：对 `baseline/entries.json` 登记物复算 SHA-256 并核对存在（依赖本地 `en/` 原始物，不进 CI） |
+| `baseline_audit.py` | **已删（2026-12-15 A3.1）**：基线审计迁 `sep audit baseline`（对 `baseline/entries.json` 复算 SHA-256；依赖本地 `en/`，不进 CI） |
 | `task_ops.py` | 文档任务状态机：show / create / advance / clear / block（契约见 `specs/001-sep-sync-pipeline/contracts/cli.md`） |
 | `sync_guard.py` | 双机同步护栏（ADR-0028）：`pull` 包装 rebase 并判弃自检（patch-identical 放行、其余判弃即事故），`status` 积压自查。**已迁 `sep sync pull|status`（T068）**；本行保留至 T041 删除 Python |
 | `tests/` | unittest 单元测试 + 金样本 fixtures（CI 门禁项） |
@@ -36,7 +36,7 @@
 sep check style a/某词条.md                 # 译文体例预检
 sep check summary                          # 目录结构审计（门禁）
 python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
-python tools/baseline_audit.py [slug...]     # 基线完整性（需本地 en/ 原始物）
+sep audit baseline [slug...]                # 基线完整性（需本地 en/ 原始物）
 python tools/check_junk.py                   # 垃圾/产物入库门禁
 sep check terms                            # 术语一致性门禁（登记册自洽／首现／配对）
 python tools/clean.py                       # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）
@@ -52,4 +52,4 @@ bunx markdownlint-cli2                       # lint（配置见 .markdownlint-cl
 * 工具全量清单与逐项职责以 `rules/05-ci-and-tools.md` 为准；本文件只列常驻入口，避免两处清单漂移。
 * 一次性脚本、临时日志放 `script/`（gitignore 草稿区），沉淀为正式工具时迁入本目录并补登记。
 * 管线行为变更须同步 `rules/05-ci-and-tools.md` 与 `specs/001-sep-sync-pipeline/contracts/cli.md`。
-* 门禁项随 `.github/workflows/checks.yml` 在 push 时自动运行；`baseline_audit.py` 因依赖本地原始物仅在本地执行。
+* 门禁项随 `.github/workflows/checks.yml` 在 push 时自动运行；`sep audit baseline` 因依赖本地原始物仅在本地执行。

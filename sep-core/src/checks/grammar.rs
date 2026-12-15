@@ -323,3 +323,41 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// 073-A3.1：对齐 `test_axis_gap_cases.py`／`test_six_axis.py` 的语法轴断言。
+    fn rules(tag: &str, text: &str) -> Vec<&'static str> {
+        let root = std::env::temp_dir().join(format!("sep-grammar-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        let p = root.join("sample.md");
+        std::fs::write(&p, text).unwrap();
+        let (_slug, issues) = scan(&root, &p, "sample.md");
+        let _ = std::fs::remove_dir_all(&root);
+        issues.into_iter().map(|i| i.rule).collect()
+    }
+
+    #[test]
+    fn g7_mismatched_conjunction_flagged() {
+        assert!(rules("g7", "# 样本\n\n无论天气如何，他也坚持出门。\n").contains(&"G-7"));
+    }
+
+    #[test]
+    fn g7_clean_sentence_not_flagged() {
+        assert!(!rules("g7-clean", "# 样本\n\n无论天气如何，他都坚持出门。\n").contains(&"G-7"));
+    }
+
+    #[test]
+    fn unicode_sentence_returns_issues() {
+        let _ = rules("unicode", "# 样本\n\n这次学习使我明白了“道理”二字。\n");
+    }
+
+    #[test]
+    fn g5_false_positive_whitelist() {
+        let found = rules("g5-fp", "# 样本\n\n正如他所说的一样，彻底根治并非易事。\n");
+        assert!(!found.contains(&"G-5"), "{found:?}");
+    }
+}
