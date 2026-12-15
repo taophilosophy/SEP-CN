@@ -216,4 +216,6 @@
 
 > 2026-12-15 rev 20：**A3.1 第 7 批（fidelity）**——`check_yuanwen_fidelity` 删件：strip_math 10 例、md 侧向 11 例、iter_entries 枚举 5 例逐项移植（新增 8 组 Rust 测试；supplement 3 例为既有覆盖），`test_adr0063.py` 的 `TestFidelity` 6 例亦随迁并移除；`checks/fidelity.rs` 16 例全绿；`check_fidelity`／`check_fidelity_deep` 两 golden 绿；`pipeline.json` 承载体 `kind=rust`／`level=hard`（gate_owner 节点）；`git rm` 模块与测试。`tools/*.py` 123→121、tests 56→55、台账已删 74→76。
 
+> 2026-12-15 rev 21：**A3.1 第 8 批（task_ops 共享状态机）**——`task_ops.py` 删件：38 例 Python 单测按类移植（新增 29 例 Rust 测试；门禁用 `cfg(test)` 线程级旁路对齐 Python monkeypatch；补齐 `project_spec` 未知字段／空值的真实校验缺口），`sep task` 单测 41 例绿；`test_six_axis` 的 ORDER／expected_prev 迁 Rust；retire `wipe_translations.py` 作为唯一 task_ops 消费者一并删除。`tools/*.py` 121→118、tests 55→54、台账已删 76→79。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

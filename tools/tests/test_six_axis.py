@@ -11,30 +11,11 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools import axis_lib as ax  # noqa: E402
-from tools import cite_audit, grammar_audit, logic_audit, task_ops  # noqa: E402
+from tools import cite_audit, grammar_audit, logic_audit  # noqa: E402
 from tools.tests.contained_io import write_text  # noqa: E402
 
 
 class TestAxisLib(unittest.TestCase):
-    def test_order_has_q_chain(self):
-        order = task_ops.ORDER["retranslate"]
-        axis_states = [
-            "rv-03_checked",
-            "rv-04_checked",
-            "rv-05_checked",
-            "rv-06_checked",
-            "rv-07_checked",
-            "rv-08_checked",
-        ]
-        qs = [s for s in order if s in axis_states]
-        self.assertEqual(qs, axis_states)
-        self.assertLess(order.index("rv-02_checked"), order.index("rv-03_checked"))
-        self.assertLess(order.index("rv-08_checked"), order.index("rv-09_checked"))
-
-    def test_skip_q_node_rejected(self):
-        self.assertEqual(task_ops.expected_prev("retranslate", "rv-05"), "rv-04_checked")
-        self.assertEqual(task_ops.expected_prev("retranslate", "rv-09"), "rv-08_checked")
-
     def test_protect_masks_code_math_url(self):
         text = "正文$公式$。`code`\n\n```\nblock\n```\n\nhttps://x.y 收尾。"
         masked = ax.protect(text)

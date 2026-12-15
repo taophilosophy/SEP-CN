@@ -21,7 +21,7 @@
 | `baseline_audit.py` | 基线清单审计（哈希、版本钉一致性）；双账感知（ADR-0046）：已登记分歧且账目相符者计入 `divergent_registered` 不作 `hash_fail` |
 | `divergence.py` | 原始物分歧账门禁（ADR-0045）：`verify` 三账一致（台账原始钉 ↔ 现文件 ↔ 登记；未登记的静默改 `en/` 即退出码 1，CI 经 check_all 覆盖）；`--deep` 加核 `base_commit` 的 git blob（本地，需完整历史）；`register`/`carry`（三方合并逆向补丁随迁，冲突退出码 3 转人工，`--merged` 复跑，随迁即归档新上游快照并前移钉）/`unregister`/`patch`/`list` |
 | `drift_scan.py` | 全量回源 sha 核对（ADR-0045 跟进项，一次性豁免令 2026-11-15）：1872 词条 live index.html 对原始钉只读审计；64路×10s 已验证并发配置，逐请求留痕、429/5xx 退避不变；报告落盘 specs/001 results/drift-scan-<ts>.json；不进 CI（批量任务按需跑） |
-| `task_ops.py` | 文档任务状态机（show / create / advance / clear / block / competence；状态机与闸门见 rules/04） |
+| `task_ops.py` | 文档任务状态机（show / create / advance / clear / block / competence；状态机与闸门见 rules/04）。**2026-12-15 A3.1 已删**（Rust `sep task` 承接＋单测 41 例） |
 | `check_risk_matrix.py` | 风险分级矩阵校验（T172；A／B／C、出版 full PE、Critical＝0）。**2026-12-14 A3.1 已删**（Rust `sep check v2` 聚合＋`v2.rs` 13 例单测承接，golden `check_v2`） |
 | `check_model_registry.py` | 模型／提示登记校验（T172；provider／model／version／params／数据条款）。**2026-12-14 A3.1 已删**（Rust `sep check v2` 聚合＋`v2.rs` 13 例单测承接，golden `check_v2`） |
 | `check_qa_scorecard.py` | ISO 5060 评分卡校验与计分（T173；`--score` 按件计分） |
