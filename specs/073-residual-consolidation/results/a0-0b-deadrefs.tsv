@@ -21,6 +21,7 @@ rules/04-translation-workflow.md	150	tools/task_ops.py	待 A3.5 改写为 sep �
 rules/04-translation-workflow.md	157	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	1. `python tools/task_ops.py reopen <slug> --actor <执行者> --reason <原因> --clear`（ADR-0050 原子两步：reopen→clear，clear 的基线 gat
 rules/04-translation-workflow.md	3	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	本规则展开宪法第 IV 条（流程先行）与第 VI 条（体例即契约），落地 `specs/001-sep-sync-pipeline/spec.md` 的 FR-011/012/013。全流程的过程架构、信息项五属性与符合性自检见 [09](
 rules/04-translation-workflow.md	34	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	| tr-04 | 二校（语言） | 消除欧化句、倒装、死译，打磨口吻与流畅（含 [02](02-style.md) 反欧化条款）；通读语体，确认现代汉语学术书面语、无文言仿古、破折号未滥用、量词“一个”未滥用（[02](02-style.
+rules/04-translation-workflow.md	46	tools/en_integrity.py	待 A3.5 改写为 sep 等价命令	* **HTML 本体核查**（`html/<slug>/index.html` 为 canon）：格式（页面真实性、截断、结构）＋内容正确性（typo 嫌疑、死链、图片、公式、表格、交叉引用锚点、注释配对、段落）。机检 `tools/en
 rules/04-translation-workflow.md	46	tools/en_source_audit.py	待 A3.5 改写为 sep 等价命令	* **HTML 本体核查**（`html/<slug>/index.html` 为 canon）：格式（页面真实性、截断、结构）＋内容正确性（typo 嫌疑、死链、图片、公式、表格、交叉引用锚点、注释配对、段落）。机检 `tools/en
 rules/05/ci-workflows.md	36	tools/roundtrip_drift.py	待 A3.5 改写为 sep 等价命令	**B3.2 页面级判定（已入 CI，2026-11-20；2026-12-03 T056 切 Rust）**：`sep assemble page --all`（只读判官：rule／pool／gap／stale 四态，产物 `specs/
 rules/05/index.md	23	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* 新增门禁/工具时：先改 `sep-core/src/checks/all.rs` 的 `gates()`（`sep check --list-gates` 是唯一事实源，CI 矩阵自动跟随），再在 [tools.md](tools.md

@@ -3,13 +3,13 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 109,
-  "nontest": 57,
+  "total": 107,
+  "nontest": 56,
   "golden": 2,
-  "tests": 50,
-  "deleted": 88,
+  "tests": 49,
+  "deleted": 90,
   "rust": {
-   "ported": 39,
+   "ported": 38,
    "partial": 3,
    "missing": 4,
    "retire": 11
@@ -17,14 +17,14 @@
   "batch": {
    "T031": 6,
    "T032": 3,
-   "T033": 6,
+   "T033": 5,
    "T034": 10,
    "T035": 15,
    "T036": 4,
    "T037": 5,
    "T038": 2,
    "T039": 5,
-   "T040": 52,
+   "T040": 51,
    "T041": 1
   }
  },
@@ -599,7 +599,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check en-integrity",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "350640f19",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/en_patch_lib.py",
@@ -1579,7 +1581,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "350640f19",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_en_patch_pool.py",
@@ -2206,7 +2210,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 109,
-  "deleted_entries": 88
+  "tracked": 107,
+  "deleted_entries": 90
  }
 }
