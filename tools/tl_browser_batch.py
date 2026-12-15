@@ -91,15 +91,16 @@ def emit(out_path, pool=False, letter=None, table=None, unverified=False):
     table       term / person 限表（默认两表）
     unverified  跳过已查证键（termonline-all/standard 存在 ok/empty 凭证）
     """
-    from tools import check_terms, cnki_query, registry_azsort
+    from tools import cnki_query, registry_azsort
+    from tools.register_lib import norm_key_quote, parse_registry, person_path, term_path
 
     out_path = str(writable_path(out_path))
     args = type("Args", (), {"from_registry": True, "pool": pool, "terms": []})()
     pairs = cnki_query.collect_terms(args)
     if table:
-        want = check_terms.REGISTRY if table == "term" else check_terms.REGISTRY2
-        rows, _ = check_terms.parse_registry(want)
-        keep = {check_terms.norm_key(r[0]) for r in rows}
+        want = term_path() if table == "term" else person_path()
+        rows, _ = parse_registry(want)
+        keep = {norm_key_quote(r[0]) for r in rows}
         pairs = [(k, d) for k, d in pairs if k in keep]
     done = _verified_keys() if unverified else set()
     items, skipped = [], 0

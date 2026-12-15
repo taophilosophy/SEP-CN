@@ -18,7 +18,15 @@ use serde_json::{Value, json};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicBool, Ordering};
 use std::time::{Duration, Instant};
+
+/// 回放中标志：检查器据此跳过会污染工作树的清单写盘（只验 stdout 视图）。
+static REPLAYING: AtomicBool = AtomicBool::new(false);
+
+pub(crate) fn replaying() -> bool {
+    REPLAYING.load(Ordering::Relaxed)
+}
 
 #[derive(Debug, Deserialize)]
 struct Meta {
@@ -259,7 +267,10 @@ fn parse_and_run(root: &Path, argv: &[String]) -> Result<Envelope, String> {
     args.extend(argv.iter().cloned());
     args.push("--json".to_string());
     let cli = Cli::try_parse_from(&args).map_err(|e| format!("sep_command 解析失败：{e}"))?;
-    Ok(crate::run(cli.command, root))
+    REPLAYING.store(true, Ordering::Relaxed);
+    let result = crate::run(cli.command, root);
+    REPLAYING.store(false, Ordering::Relaxed);
+    Ok(result)
 }
 
 fn fail(name: &str, mapped: bool, failures: Vec<String>) -> CaseResult {

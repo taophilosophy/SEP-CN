@@ -844,6 +844,11 @@
    "path": "sep-core/src/checks/academic.rs",
    "level": "hard"
   },
+  "check_terms": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/terms.rs",
+   "level": "hard"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",

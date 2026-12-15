@@ -34,7 +34,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # 脚本直跑时保证 from tools import 可用
 from tools.common import writable_path  # noqa: E402
-from tools.register_lib import norm_key, norm_key_quote, person_path, term_path  # noqa: E402
+from tools.register_lib import norm_key, norm_key_quote, parse_registry, person_path, term_path  # noqa: E402
 
 CORPUS = os.path.join(ROOT, "en")
 POOL = os.path.join(ROOT, "tasks", "term-pool.json")
@@ -732,20 +732,18 @@ def load_registered_keys():
     """已登记键（A 口径 norm_key_quote，specs/033）：两登记册 + 旧候选池 + 新候选池。
 
     2026-11-18 specs/050 §7：池侧原用 B 口径 norm_key（不折叠撇号），与登记册侧
-    （check_terms.norm_key 实际是 A 口径）不对称，致 ʿ/’ 与 ' 变体（如 ʿaql↔'aql、
+    （register_lib.norm_key_quote 实际是 A 口径）不对称，致 ʿ/’ 与 ' 变体（如 ʿaql↔'aql、
     Bayes’ Theorem↔bayes' theorem）漏扣。统一改 A 口径折叠撇号，消除漏扣。
     """
-    from tools import check_terms
-
     keys = set()
     for path in (REGISTRY, REGISTRY2):
-        rows, _ = check_terms.parse_registry(path)
+        rows, _ = parse_registry(path)
         for row in rows:
-            keys.add(check_terms.norm_key(row[0]))
+            keys.add(norm_key_quote(row[0]))
             # 归并行变体拆分（ADR-0013：「主形 / 他形」逐变体作键）
             for part in re.split(r"\s*/\s*", row[0]):
                 if part.strip():
-                    keys.add(check_terms.norm_key(part))
+                    keys.add(norm_key_quote(part))
     for pool_path in (POOL,):
         if os.path.exists(pool_path):
             try:

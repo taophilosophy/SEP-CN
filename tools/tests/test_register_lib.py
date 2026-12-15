@@ -9,12 +9,13 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools import check_terms, cnki_query, register_lib, registry_azsort  # noqa: E402
+from tools import cnki_query, register_lib, registry_azsort  # noqa: E402
 from tools.register_lib import (
     bucket_of,
     fold_nfd,
     norm_key,  # noqa: E402
     norm_key_quote,
+    parse_registry,
     parse_registry2_full,
 )
 
@@ -109,9 +110,6 @@ class TestParse(unittest.TestCase):
 class TestConsumerAliases(unittest.TestCase):
     """库出口与消费工具旧名一致（specs/033 FR-2 再出口纪律）。"""
 
-    def test_check_terms_norm_key_is_a(self):
-        self.assertIs(check_terms.norm_key, register_lib.norm_key_quote)
-
     def test_azsort_norm_key_is_c(self):
         self.assertIs(registry_azsort.norm_key, register_lib.fold_nfd)
         self.assertIs(registry_azsort.bucket_of, register_lib.bucket_of)
@@ -119,18 +117,16 @@ class TestConsumerAliases(unittest.TestCase):
     def test_cnki_norm_key_is_b(self):
         self.assertIs(cnki_query.norm_key, register_lib.norm_key)
 
-    def test_parse_roundtrip_via_check_terms(self):
+    def test_parse_roundtrip_via_register_lib(self):
         src = "# 术语表\n\n| k1 | — | 译一 | s1 | 依据 | 2026-11-04 |\n| k2 | — | 译二 | s2 | 依据 | 2026-11-05 |\n"
         fd, path = tempfile.mkstemp(suffix=".md")
         with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
             f.write(src)
         self.addCleanup(os.unlink, path)
-        rows, _w = check_terms.parse_registry(path)
+        rows, _w = parse_registry(path)
         self.assertEqual([r[0] for r in rows], ["k1", "k2"])
 
     def test_paths_match_lib_constants(self):
-        self.assertEqual(check_terms.REGISTRY, register_lib.term_path())
-        self.assertEqual(check_terms.REGISTRY2, register_lib.person_path())
         self.assertEqual(os.path.basename(register_lib.term_path()), "shu-yu-biao.md")
         self.assertEqual(os.path.basename(register_lib.person_path()), "ren-ming-biao.md")
 

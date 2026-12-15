@@ -2,7 +2,7 @@
 
 ## Rust 迁移状态（070 W6 T068）
 
-- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-15 A3.1 第 12 批后：盘上共 105 件 `tools/*.py`＝非测试 55（ported 37／partial 3／missing 4／retire 11）＋golden 2＋tests 48；台账另记已删 92 条（含删除日期与提交）。
+- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-15 A3.1 第 13 批后：盘上共 102 件 `tools/*.py`＝非测试 54（ported 36／partial 3／missing 4／retire 11）＋golden 2＋tests 46；台账另记已删 95 条（含删除日期与提交）。
 - Rust 映射与分层规则：`rules/05/rust-engineering.md` §8；Tier A＋B 全迁，Tier C 分类留档，Tier D 只清理。
 - 已迁并进门禁的代表：`sep check --list-gates`、`sep check v2`、`sep termbase extract|check|render`、`sep golden`、`sep clean --cache`、`sep catalog`、`sep journal`、`sep task`、`sep compare`、`sep stage`、`sep progress`。
 - T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）、`sep check tables-images [--yuanwen] [--corpus <out>] [--gate]`（2026-12-04 迁，zh／yuanwen／corpus 三模式与 Python 全等）、`sep registry azsort [路径...] [--apply] [--allow-dirty]`（2026-12-04 迁，乱序副本写回与 Python 逐字节相等，守恒／幂等规则一致）、`sep registry pair-index [--out] [--std-out]`（2026-12-04 迁，主库 167947 条＋标准库 3911 条，records／by_key／en／cn 四部与 Python 全等）、`sep termbase coverage [词条...]`（2026-12-04 迁，14 个非存根词条／14221 登记行／677 缺口与 Python 修正版逐字段全等）、`sep termbase relations [词条...] [--out]`（2026-12-04 迁，75 行报告与 Python 修正版逐行全等；报告头日期取 UTC）、`sep check term-pool [--pool] [--manifest]`（2026-12-04 迁，I1/I2 与 Python 同判：71936 候选／new 非人名 48774 全过，280 例 termhood 夹具全等）、`sep termbase prescreen [--pool] [--out] [--dry-run]`（2026-12-04 迁，干跑 48774 保留／0 噪声与 Python 同；写回副本池与 manifest 全等；manifest 日期取 UTC）、`sep termbase grade [--pool] [--out]`（2026-12-04 迁，57099 条 new 分档与 Python 逐字段全等，MD 除日期行全等；报告日期取 UTC）、`sep termbase audit [--registry] [--registry2] [--queries] [--out]`（2026-12-04 迁，14221 行四态与 Python 全等：一致 2184／不一致 1069／查无 9685／未查证 1283，维基 17；JSON 逐字段全等、MD 除日期行全等；日期取 UTC）、`sep termbase flow --spec <rowspec.json> [--dry-run]`（2026-12-04 迁，临时树对拍两登记册与池逐字节相等；缺锚点 exit 1 不写盘、干跑不写均与 Python 同）、`sep termbase tbx [--out] [--check] [--sample-out --sample-views]`（2026-12-04 迁，roxmltree 只读解析；导出 9244 概念逐字节相等，校验三件 TBX 与 Python JSON 全等，迁移样本三文件逐字节相等）、`sep campaign init|status|claim|release|advance|next|slugs`（2026-12-04 迁，修 Python 根级 SUMMARY 失效；临时树 19 步计数／退出码全等，账本时间戳归一后逐字节相等）；`sep check terms` 已接 ADR-0088 配对与库名如实战警（五份清单逐字节一致）、`sep check en-lint <路径>... [--strict]`（2026-12-12，073-A2.2b／A2.3b 首增量：MD004／MD022／MD049／HTML 纯度／本地链接缺失；`entry_slug` 主件与补充件同口径复检）。
@@ -48,7 +48,7 @@
 | `catalog_drift.py` | 上游目录四方漂移巡检（specs/054 运营化，`catalog-drift.yml` 调用）：上游 contents.html ↔ catalog 账／SUMMARY／mu-lu-s，报增删、改名、作者变、别名变与两向覆盖缺口；`--assembly` 加做 B3.2 装配核验（残差超 A5 四类即格式层漂移）；`--latest` 取最新快照；只报告，退出码 1＝有漂移 |
 | `detect_updates.py` | 上游变更检测（specs/001 T020-21 契约）：`new.html` 的 NEW/REVISED（默认 90 天窗；`sep.xml` 已失效记 `feed=unavailable`）＋ `archinfo.cgi` 版次核对 → 队列（new→retranslate／revised→update）；`--verify-web` 抓 index.html 核内容钉剔除假阳性（列表标改、实际与钉一致）；`synced_skipped`（`fetched_at` ≥ 事件日）与 `verified_same` 两栏解释被剔原因；`--no-write` 仅抑制默认 `baseline/queue.json` |
 | `check_tables_images.py` | 表格与图片预检（ADR-0037，**告警级**，不进 CI）：表块结构（缺分隔行、列数不一致）、单元格全角空格与多空格填充、表内未译英文散文候选、学术工具节表形态、图片 alt 非中文、引用基座违规与解析失败；`--yuanwen` 扫镜像结构项、`--corpus` 出并集清单；默认退出码 0，`--gate` 时基座违规/解析失败升硬（图片项与 `check_images.py --gate` 重叠处以后者入闸为准）。**已迁 `sep check tables-images`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
-| `check_terms.py` | 术语一致性门禁（specs/002、specs/031）：两登记册自洽（废弃链断裂、同键同译法重复为硬错误，退出码 1）；缺依据/裁定日期、非英语术语缺原文、人名缺籍属生卒为告警；`--docs` 定点核销告警级；`--ledger <路径>` 写判读台账骨架、`--check-ledger <路径>` 校验台账闭合（D 类/三出口/证据/凭证/复核人，ADR-0048） |
+| `check_terms.py` | 术语一致性门禁（specs/002、specs/031）：两登记册自洽（废弃链断裂、同键同译法重复为硬错误，退出码 1）；缺依据/裁定日期、非英语术语缺原文、人名缺籍属生卒为告警；`--docs` 定点核销告警级；`--ledger <路径>` 写判读台账骨架、`--check-ledger <路径>` 校验台账闭合（D 类/三出口/证据/凭证/复核人，ADR-0048）。**2026-12-15 A3.1 已删**（Rust `sep check terms` 承接，含人名报表与台账） |
 | `check_term_concepts.py` | 术语概念层校验（ADR-0084 D5=B）：2026-12-01 起新登记术语须有定义＋学科域；`--since` 改起点、`--strict` 升硬。**2026-12-14 A3.1 已删**（Rust `sep check term-concepts` 承接，golden `check_term_concepts`） |
 | `build_term_pair_index.py` | 预建审定条目配对索引（ADR-0088）：扫 termonline 缓存建 records＋by_key／en／cn 三映射并 gzip 落盘。**已迁 `sep registry pair-index`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `term_pairing.py` | 审定引用配对判据共享实现（ADR-0088）：**已全量迁 Rust（T068，2026-12-04）**——索引构建 `sep registry pair-index`（四部全等）；分类判定（classify／needs_pairing／库名如实）已接线 `sep check terms`，五份告警清单与 Python 输出逐字节一致；本行保留至 T041 删除 Python |
@@ -100,17 +100,17 @@
 * 快速命令：
 
   ```sh
-  python tools/check_style.py a/某词条.md      # 译文体例预检
-  python tools/check_prose.py a/某词条.md      # 语言质量（欧化）预检（告警级，ADR-0020）
-  python tools/check_all.py                    # 一键全量合规复核（收工前/推审前）
-  python tools/check_summary.py                # 目录结构审计（门禁）
-  python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
-  python tools/check_doc_size.py             # 单体文件大小（门禁）
+  sep check style a/某词条.md                  # 译文体例预检
+  sep check prose a/某词条.md                  # 语言质量（欧化）预检（告警级，ADR-0020）
+  sep check --all                              # 一键全量合规复核（收工前/推审前）
+  sep check summary                            # 目录结构审计（门禁）
+  sep check mulu                               # 分类目录对应性（门禁）
+  sep check doc-size                           # 单体文件大小（门禁）
   sep check academic --docs a/某词条.md --strict   # 学术规范定点（rv-09/sg-03 校次）
-  python tools/compare.py <slug>               # 段落级变更比较（更新任务输入，spec 001 US-3）
+  sep compare <slug>                           # 段落级变更比较（更新任务输入，spec 001 US-3）
   python tools/baseline_audit.py [slug...]     # 基线完整性（需本地 en/ 原始物，不进 CI）
-  python tools/progress.py                     # 重新生成 PROGRESS.md
-  python tools/task_ops.py show <slug>         # 查任务状态
+  sep progress                                 # 重新生成 PROGRESS.md
+  sep task show <slug>                         # 查任务状态
   ```
 
 * markdownlint（配置驱动，仓库根目录执行；包管理统一 bun，不使用 npm，见 [ADR-0014](../adr/0014-包管理统一bun弃用npm.md)）：

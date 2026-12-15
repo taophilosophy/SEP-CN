@@ -3,13 +3,13 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 105,
-  "nontest": 55,
+  "total": 102,
+  "nontest": 54,
   "golden": 2,
-  "tests": 48,
-  "deleted": 92,
+  "tests": 46,
+  "deleted": 95,
   "rust": {
-   "ported": 37,
+   "ported": 36,
    "partial": 3,
    "missing": 4,
    "retire": 11
@@ -20,11 +20,11 @@
    "T033": 5,
    "T034": 10,
    "T035": 14,
-   "T036": 4,
+   "T036": 3,
    "T037": 5,
    "T038": 2,
    "T039": 5,
-   "T040": 50,
+   "T040": 48,
    "T041": 1
   }
  },
@@ -471,7 +471,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check terms",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/check_v2.py",
@@ -1479,7 +1481,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_check_terms_person_terminal.py",
@@ -1489,7 +1493,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_check_v2.py",
@@ -2214,7 +2220,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 105,
-  "deleted_entries": 92
+  "tracked": 102,
+  "deleted_entries": 95
  }
 }

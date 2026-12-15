@@ -946,6 +946,15 @@ pub enum CheckCommand {
         /// 定点核销判读台账（JSON，可选）
         #[arg(long)]
         ledger: Option<String>,
+        /// 测试注入：审定配对索引路径
+        #[arg(long = "pair-index")]
+        pair_index: Option<String>,
+        /// 测试注入：标准库配对索引路径
+        #[arg(long = "std-index")]
+        std_index: Option<String>,
+        /// 台账闭合校验（D 类／三出口／证据／凭证／复核人）
+        #[arg(long = "check-ledger")]
+        check_ledger: Option<String>,
     },
     V2,
     EnSource {
@@ -1528,13 +1537,26 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                         registry2,
                         docs,
                         ledger,
-                    } => checks::terms::run(
-                        root,
-                        registry.as_deref(),
-                        registry2.as_deref(),
-                        &docs,
-                        ledger.as_deref(),
-                    ),
+                        pair_index,
+                        std_index,
+                        check_ledger,
+                    } => {
+                        if let Some(path) = check_ledger {
+                            checks::terms::check_ledger(root, &path)
+                        } else {
+                            checks::terms::run_opts(
+                                root,
+                                &checks::terms::Options {
+                                    registry: registry.as_deref(),
+                                    registry2: registry2.as_deref(),
+                                    docs: &docs,
+                                    ledger: ledger.as_deref(),
+                                    pair_index: pair_index.as_deref(),
+                                    std_index: std_index.as_deref(),
+                                },
+                            )
+                        }
+                    }
                     CheckCommand::V2 => checks::v2::run(root),
                     CheckCommand::EnSource {
                         all,

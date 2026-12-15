@@ -421,14 +421,14 @@ def query_with_retry(provider, term, retries=(15, 30, 60), timeout=30):
 
 def collect_terms(args):
     """--from-registry / --pool / --terms 三来源归并，返回 [(key, display)]。"""
-    from tools import check_terms
+    from tools.register_lib import norm_key_quote, parse_registry
 
     pairs = {}
     if args.from_registry:
         for path in (REGISTRY, REGISTRY2):
-            rows, _ = check_terms.parse_registry(path)
+            rows, _ = parse_registry(path)
             for row in rows:
-                key = check_terms.norm_key(row[0])
+                key = norm_key_quote(row[0])
                 pairs.setdefault(key, row[0])
     if args.pool:
         if os.path.exists(POOL):

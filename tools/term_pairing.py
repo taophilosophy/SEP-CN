@@ -7,7 +7,7 @@
 
 本模块是唯一实现，供三处共用：
   * `sep registry pair-index` —— 从 24k 份缓存预建条目索引（gz 落盘）；
-  * `tools/check_terms.py` —— 审定引用配对检查（告警）；
+  * `sep check terms`（Rust `sep-core/src/checks/terms.rs`）—— 审定引用配对检查（告警）；
   * `specs/058-term-full-reextraction/bin/audit_fuzzy_basis.py` —— 全量批量审计。
 """
 

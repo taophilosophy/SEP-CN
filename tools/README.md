@@ -24,7 +24,7 @@
 | `check_style.py` | 体例检查（宪法 VI）：curly-quotes、bold-spacing、cjk-spacing、no-html、no-text-fence、no-asciiart、italic-cjk；输出 JSON，退出码 0/1；`--connector-scan` 附数字区间连接号形态告警（connector-form，GB/T 15834 §4.13，ADR-0041：只报不拦、不计退出码、不进 CI；引注编号/页码/参考文献照录豁免） |
 | `check_summary.py` | SUMMARY 结构审计（条目解析、缺失文件、命名、重复）；硬错误退出码 1 |
 | `check_mulu_s.py` | 分类目录 ↔ SUMMARY 对应性检测；坏链/路径错/标题不一致为硬错误（退出码 1），覆盖缺口与重复收录仅报告 |
-| `check_terms.py` | 术语一致性检查（specs/002）：登记册 ↔ 词汇表译法冲突与登记册自洽为硬错误（退出码 1），词汇表滞后与缺裁定日期为告警；`--docs <路径>...` 定点核销 |
+| `check_terms.py` | **已删（2026-12-15 A3.1）**：术语一致性检查迁 `sep check terms`（登记册自洽硬错误、缺原文提醒、首现悬空、配对告警、`--docs` 核销、`--ledger`／`--check-ledger`） |
 | `check_junk.py` | 垃圾/产物入库门禁（ADR-0003 + ADR-0027）：扫描 git 跟踪清单，缓存、构建产物、系统杂物命中即退出码 1（`en/`、`yuanwen/` 已入库，不再判违规） |
 | `clean.py` | 本地垃圾清理器：默认／`--check` 只读列出目标（有垃圾退 0），`--check --strict` 仅保护件缺失/越界退 1，`--go` 删除未跟踪缓存与临时文件（不触碰跟踪文件，跳过 .git/node_modules/en/yuanwen/baseline/script 等保护目录） |
 | `gen_en_summary.py` | 生成英文空间目录 `yuanwen/SUMMARY-en.md`（ADR-0056）：从 `SUMMARY.md` 派生英文标题与相对路径，母词条占位行按 ADR-0057 §6 输出无链接分组行；校验目标存在、零汉字残留、分组行不含链接语法；确定性输出，`--check` 只校验不写回，`--no-groups` 为回退形态 |
@@ -38,7 +38,7 @@ python tools/check_summary.py                # 目录结构审计（门禁）
 python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 python tools/baseline_audit.py [slug...]     # 基线完整性（需本地 en/ 原始物）
 python tools/check_junk.py                   # 垃圾/产物入库门禁
-python tools/check_terms.py                  # 术语一致性门禁（登记册 ↔ 词汇表）
+sep check terms                            # 术语一致性门禁（登记册自洽／首现／配对）
 python tools/clean.py                       # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）
 python tools/progress.py                     # 重新生成 PROGRESS.md
 python tools/task_ops.py show <slug>         # 查任务状态
