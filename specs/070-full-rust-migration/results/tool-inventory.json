@@ -3,13 +3,13 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 107,
-  "nontest": 56,
+  "total": 105,
+  "nontest": 55,
   "golden": 2,
-  "tests": 49,
-  "deleted": 90,
+  "tests": 48,
+  "deleted": 92,
   "rust": {
-   "ported": 38,
+   "ported": 37,
    "partial": 3,
    "missing": 4,
    "retire": 11
@@ -19,12 +19,12 @@
    "T032": 3,
    "T033": 5,
    "T034": 10,
-   "T035": 15,
+   "T035": 14,
    "T036": 4,
    "T037": 5,
    "T038": 2,
    "T039": 5,
-   "T040": 51,
+   "T040": 50,
    "T041": 1
   }
  },
@@ -121,7 +121,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check academic",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "d587b0033",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/check_all.py",
@@ -1295,7 +1297,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "d587b0033",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_check_all.py",
@@ -2210,7 +2214,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 107,
-  "deleted_entries": 90
+  "tracked": 105,
+  "deleted_entries": 92
  }
 }
