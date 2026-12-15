@@ -3,28 +3,28 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 114,
-  "nontest": 60,
+  "total": 109,
+  "nontest": 57,
   "golden": 2,
-  "tests": 52,
-  "deleted": 83,
+  "tests": 50,
+  "deleted": 88,
   "rust": {
-   "ported": 41,
+   "ported": 39,
    "partial": 3,
    "missing": 4,
-   "retire": 12
+   "retire": 11
   },
   "batch": {
    "T031": 6,
    "T032": 3,
-   "T033": 7,
+   "T033": 6,
    "T034": 10,
-   "T035": 16,
+   "T035": 15,
    "T036": 4,
    "T037": 5,
-   "T038": 3,
+   "T038": 2,
    "T039": 5,
-   "T040": 54,
+   "T040": 52,
    "T041": 1
   }
  },
@@ -619,7 +619,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check en-source",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "b99c3bcd9",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/extract_text.py",
@@ -795,7 +797,9 @@
     "naming_lib"
    ],
    "notes": "强制集回补；2026-12-06 迁 `sep task backfill`（073-A2.9）：`check terms --docs` 定点已就绪（A2.5）；目标面／三节点判据／账本 indent=1／幂等与 --recheck 均有单测；现行 journal 11 件已全部 pass，回补面闭合",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "b99c3bcd9",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/measure_audit.py",
@@ -959,7 +963,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "Rust regex 迁移审计，迁移完成后退役",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "b99c3bcd9",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/register_audit.py",
@@ -1617,7 +1623,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "b99c3bcd9",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_fetch_all.py",
@@ -1725,7 +1733,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "b99c3bcd9",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_measure_audit.py",
@@ -2196,7 +2206,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 114,
-  "deleted_entries": 83
+  "tracked": 109,
+  "deleted_entries": 88
  }
 }
