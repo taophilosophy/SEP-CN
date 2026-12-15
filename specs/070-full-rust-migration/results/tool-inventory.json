@@ -759,8 +759,8 @@
    "deps": [],
    "notes": "黄金 runner 迁 Rust",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "3a32a414c",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/golden/run_golden.py",
@@ -771,8 +771,8 @@
    "deps": [],
    "notes": "黄金 runner 迁 Rust",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "3a32a414c",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/grammar_audit.py",
@@ -1827,8 +1827,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "3a32a414c",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_governance.py",
