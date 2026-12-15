@@ -114,3 +114,64 @@ pub fn rebuild(root: &Path, kind_name: &str, dry_run: bool) -> Envelope {
         "rendered": rendered.data,
     }))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tbrep-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    #[test]
+    fn repair_rejects_unknown_kind() {
+        let root = unique("kind");
+        let env = repair(&root, "foo", true);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        assert_eq!(env.errors[0].code, "E_KIND");
+        let env2 = rebuild(&root, "foo", true);
+        assert_eq!(env2.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn repair_dry_run_reports_would_without_writing() {
+        let root = unique("dry");
+        fs::create_dir_all(root.join("baseline/termbase")).expect("dir");
+        let env = repair(&root, "terms", true);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["action"], "repair");
+        assert_eq!(env.data["dry_run"], true);
+        assert_eq!(env.data["present"], false);
+        assert!(
+            env.data["would"]
+                .as_str()
+                .expect("would")
+                .contains("git checkout HEAD -- baseline/termbase/terms.tbx")
+        );
+        assert_eq!(env.data["current_check_ok"], false);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn rebuild_reports_missing_tbx_and_dry_run() {
+        let root = unique("rebuild");
+        let env = rebuild(&root, "persons", true);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::create_dir_all(root.join("baseline/termbase")).expect("dir");
+        fs::write(root.join("baseline/termbase/persons.tbx"), "x").expect("write");
+        let env2 = rebuild(&root, "persons", true);
+        assert_eq!(env2.exit_code, EXIT_OK);
+        assert_eq!(env2.data["action"], "rebuild");
+        assert_eq!(env2.data["dry_run"], true);
+        assert!(env2.data["would"].as_str().expect("would").contains("render TBX"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

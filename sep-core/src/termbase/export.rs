@@ -186,3 +186,73 @@ pub fn run(root: &Path, kind_name: &str, style: &str, out: Option<&str>, check: 
     }
     env
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tbexp-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn fixture(tag: &str) -> std::path::PathBuf {
+        let root = unique(tag);
+        fs::create_dir_all(root.join("baseline/termbase")).expect("dir");
+        let mut rec = Record::base(Kind::Terms, "此在", "Dasein", "此在");
+        rec.definition = "定义".to_string();
+        rec.date = "2026-12-01".to_string();
+        let recs = vec![rec];
+        let c = tbx::counts(&recs);
+        let text = tbx::serialize(Kind::Terms, &recs, &c);
+        fs::write(root.join("baseline/termbase/terms.tbx"), text).expect("write tbx");
+        root
+    }
+
+    #[test]
+    fn export_dca_check_is_deterministic_and_field_equivalent() {
+        let root = fixture("ok");
+        let env = run(&root, "terms", "dca", None, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["entries"], 1);
+        assert_eq!(env.data["deterministic"], true);
+        assert_eq!(env.data["field_equivalent"], true);
+        assert_eq!(env.data["check_only"], true);
+        let sha = env.data["sha256"].as_str().expect("sha");
+        assert_eq!(sha.len(), 64);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn export_writes_out_and_rejects_path_escape() {
+        let root = fixture("out");
+        fs::create_dir_all(root.join("out")).expect("out dir");
+        let env = run(&root, "terms", "dca", Some("out/dca.tbx"), false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["written"], "out/dca.tbx");
+        let written = fs::read_to_string(root.join("out/dca.tbx")).expect("read");
+        assert!(written.contains("style=\"dca\""));
+        let bad = run(&root, "terms", "dca", Some("../escape.tbx"), false);
+        assert_eq!(bad.exit_code, EXIT_VIOLATION);
+        assert!(bad.errors.iter().any(|e| e.code == "E_PATH"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn export_rejects_bad_style_kind_and_missing_file() {
+        let root = fixture("bad");
+        let env = run(&root, "terms", "dct", None, true);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = run(&root, "nope", "dca", None, true);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = run(&root, "persons", "dca", None, true);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

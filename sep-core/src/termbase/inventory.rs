@@ -123,3 +123,104 @@ pub fn run(root: &Path, inventory: bool, limits: bool) -> Envelope {
     }
     env
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tbinv-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    #[test]
+    fn inventory_missing_dir_reports_input_missing() {
+        let root = unique("nodir");
+        let env = run(&root, true, false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn inventory_ok_with_required_files_and_extra_allowed() {
+        let root = unique("ok");
+        fs::create_dir_all(root.join("baseline/termbase")).expect("dir");
+        for f in ["terms.tbx", "persons.tbx", "quotations.tbx"] {
+            fs::write(
+                root.join("baseline/termbase").join(f),
+                "<tbx><conceptEntry id=\"x\"/></tbx>",
+            )
+            .expect("write");
+        }
+        let env = run(&root, true, false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["extra"].as_array().expect("extra").len(), 0);
+        assert_eq!(env.data["missing"].as_array().expect("missing").len(), 0);
+        assert_eq!(env.data["files"].as_array().expect("files").len(), 3);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn inventory_flags_extra_and_missing_files() {
+        let root = unique("mismatch");
+        fs::create_dir_all(root.join("baseline/termbase")).expect("dir");
+        fs::write(root.join("baseline/termbase/terms.tbx"), "x").expect("write");
+        fs::write(root.join("baseline/termbase/rogue.tbx"), "x").expect("write");
+        let env = run(&root, true, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["extra"].as_array().expect("extra"), &vec![json!("rogue.tbx")]);
+        assert_eq!(
+            env.data["missing"].as_array().expect("missing"),
+            &vec![json!("persons.tbx")]
+        );
+        // 不启用 inventory 时集合不符不报错
+        let env2 = run(&root, false, false);
+        assert_eq!(env2.exit_code, EXIT_OK);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn inventory_honours_manifest_volumes() {
+        let root = unique("manifest");
+        fs::create_dir_all(root.join("baseline/termbase")).expect("dir");
+        fs::write(
+            root.join("baseline/termbase/manifest.json"),
+            json!({"volumes": [{"file": "terms.tbx"}, {"file": "persons.tbx"}]}).to_string(),
+        )
+        .expect("manifest");
+        fs::write(root.join("baseline/termbase/terms.tbx"), "x").expect("write");
+        let env = run(&root, true, false);
+        assert_eq!(env.data["manifest"], true);
+        assert_eq!(
+            env.data["missing"].as_array().expect("missing"),
+            &vec![json!("persons.tbx")]
+        );
+        // 非法 manifest JSON
+        fs::write(root.join("baseline/termbase/manifest.json"), "not json").expect("bad manifest");
+        let env2 = run(&root, true, false);
+        assert!(env2.errors.iter().any(|e| e.code == "E_TBX_INVENTORY"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn inventory_limits_flag_requires_manifest() {
+        let root = unique("limits");
+        fs::create_dir_all(root.join("baseline/termbase")).expect("dir");
+        let many = "<conceptEntry ".repeat(50_001);
+        fs::write(root.join("baseline/termbase/terms.tbx"), many).expect("write");
+        fs::write(root.join("baseline/termbase/persons.tbx"), "x").expect("write");
+        let env = run(&root, false, true);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert!(env.errors.iter().any(|e| e.code == "E_TBX_LIMITS"), "{:?}", env.errors);
+        let files = env.data["files"].as_array().expect("files");
+        let terms = files.iter().find(|f| f["file"] == "terms.tbx").expect("terms");
+        assert_eq!(terms["over_limit"], true);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}
