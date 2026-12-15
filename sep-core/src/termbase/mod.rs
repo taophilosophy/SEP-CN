@@ -569,3 +569,91 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         ),
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tbmod-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    #[test]
+    fn dispatch_export_repair_and_inventory_errors() {
+        let root = unique("errors");
+        // Export：未知 style 立即拒绝（不读文件）
+        let env = run(
+            &root,
+            TermbaseCommand::Export {
+                kind: "terms".into(),
+                style: "dct".into(),
+                out: None,
+                check: true,
+            },
+        );
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        // Repair：未知 kind
+        let env = run(
+            &root,
+            TermbaseCommand::Repair {
+                kind: "foo".into(),
+                dry_run: true,
+            },
+        );
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        // Check inventory：缺目录
+        let env = run(
+            &root,
+            TermbaseCommand::Check {
+                kind: "terms".into(),
+                idempotent: false,
+                inventory: true,
+                limits: false,
+            },
+        );
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        // Check 普通档：缺 TBX
+        let env = run(
+            &root,
+            TermbaseCommand::Check {
+                kind: "terms".into(),
+                idempotent: false,
+                inventory: false,
+                limits: false,
+            },
+        );
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn dispatch_extract_missing_and_rebuild_missing() {
+        let root = unique("extract");
+        let env = run(
+            &root,
+            TermbaseCommand::Extract {
+                terms_md: None,
+                persons_md: None,
+                concepts: None,
+                out_dir: None,
+            },
+        );
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        let env = run(
+            &root,
+            TermbaseCommand::Rebuild {
+                kind: "persons".into(),
+                dry_run: true,
+            },
+        );
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
+    }
+}
