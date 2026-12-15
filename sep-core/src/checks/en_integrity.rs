@@ -739,4 +739,277 @@ mod tests {
             ("entry", "abduction", "fig1.png")
         );
     }
+
+    struct Tmp(PathBuf);
+
+    impl Tmp {
+        fn new(tag: &str) -> Self {
+            let root = std::env::temp_dir().join(format!("sep-en-integrity-{}-{tag}", std::process::id()));
+            let _ = fs::remove_dir_all(&root);
+            fs::create_dir_all(&root).unwrap();
+            Self(root)
+        }
+    }
+
+    impl Drop for Tmp {
+        fn drop(&mut self) {
+            let _ = fs::remove_dir_all(&self.0);
+        }
+    }
+
+    fn w(root: &Path, rel: &str, text: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).unwrap();
+        }
+        fs::write(p, text).unwrap();
+    }
+
+    fn set(items: &[&str]) -> HashSet<String> {
+        items.iter().map(|s| s.to_string()).collect()
+    }
+
+    fn audit(root: &Path, slug: &str, registered: &[&str], inbound: &[&str], defaults: &[&str]) -> (Value, usize) {
+        let pool = crate::patch_pool::load(root);
+        audit_dir(
+            &root.join("html"),
+            slug,
+            &set(registered),
+            &set(inbound),
+            &set(defaults),
+            &pool,
+        )
+    }
+
+    const PAGE: &str = r#"<!DOCTYPE html>
+<html><head><meta charset="utf-8" />
+<title>Alpha (Stanford Encyclopedia of Philosophy)</title>
+<script src="../../MathJax/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+</head><body>
+<p>正文 \(x^2\) 公式。</p>
+<img src="fig1.png" alt="figure" />
+<img src="eqn2.gif" alt="equation" />
+<a href="notes.html">Notes</a>
+<a href="../beta/fig-shared.png">shared figure</a>
+<a href="../beta/">related entry</a>
+<a href="../../css/style.css">css</a>
+<a href="https://example.org/x">ext</a>
+</body></html>"#;
+
+    fn base_fixture(tag: &str) -> Tmp {
+        let t = Tmp::new(tag);
+        w(&t.0, "html/alpha/index.html", PAGE);
+        w(&t.0, "html/alpha/fig1.png", "png");
+        w(&t.0, "html/alpha/eqn2.gif", "gif");
+        w(&t.0, "html/alpha/notes.html", "<html><body>notes</body></html>");
+        w(&t.0, "html/beta/fig-shared.png", "png");
+        t
+    }
+
+    #[test]
+    fn clean_package_counts() {
+        let t = base_fixture("clean");
+        let (res, hard) = audit(
+            &t.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html"],
+            &[],
+            &[],
+        );
+        assert_eq!(hard, 0, "{res}");
+        assert_eq!(res["info"]["pages"], 2);
+        assert_eq!(res["info"]["site_refs"]["css"], 1);
+        assert_eq!(res["info"]["site_refs"]["MathJax"], 1);
+        assert_eq!(res["info"]["external_refs"]["example.org"], 1);
+        assert!(res.get("mathjax").is_some());
+        assert_eq!(res["math_asset_refs"], json!(["eqn2.gif"]));
+    }
+
+    #[test]
+    fn case_mismatch_and_missing_asset() {
+        let t = base_fixture("case");
+        fs::remove_file(t.0.join("html/alpha/fig1.png")).unwrap();
+        w(&t.0, "html/alpha/Fig1.png", "png");
+        let (res, hard) = audit(&t.0, "alpha", &["index.html", "eqn2.gif", "notes.html"], &[], &[]);
+        assert_eq!(
+            res["case_mismatch"],
+            json!([{"ref": "fig1.png", "on_disk": "Fig1.png"}])
+        );
+        assert!(res.get("missing_assets").is_none());
+        assert!(hard >= 1);
+        let t2 = base_fixture("miss");
+        fs::remove_file(t2.0.join("html/alpha/fig1.png")).unwrap();
+        let (res, _h) = audit(&t2.0, "alpha", &["index.html", "eqn2.gif", "notes.html"], &[], &[]);
+        assert_eq!(res["missing_assets"], json!(["fig1.png"]));
+    }
+
+    #[test]
+    fn cross_entry_missing_and_unmirrored() {
+        let t = base_fixture("cross");
+        fs::remove_file(t.0.join("html/beta/fig-shared.png")).unwrap();
+        let (res, _h) = audit(
+            &t.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html"],
+            &[],
+            &[],
+        );
+        assert_eq!(
+            res["cross_entry_missing"],
+            json!([{"entry": "beta", "asset": "fig-shared.png"}])
+        );
+        let t2 = base_fixture("unmirrored");
+        fs::remove_dir_all(t2.0.join("html/beta")).unwrap();
+        let (res, hard) = audit(
+            &t2.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html"],
+            &[],
+            &[],
+        );
+        assert_eq!(hard, 0);
+        assert!(res.get("cross_entry_missing").is_none());
+        assert_eq!(res["info"]["cross_links_unmirrored"], 1);
+    }
+
+    #[test]
+    fn orphans_registered_missing_and_fetched_not_registered() {
+        let t = base_fixture("orphan");
+        w(&t.0, "html/alpha/leftover.html", "<html></html>");
+        w(&t.0, "html/alpha/stray.dat", "x");
+        let (res, hard) = audit(
+            &t.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html", "leftover.html"],
+            &[],
+            &[],
+        );
+        assert_eq!(res["registered_orphans"], json!(["leftover.html"]));
+        assert_eq!(res["unregistered_orphans"], json!(["stray.dat"]));
+        assert_eq!(hard, 1);
+        let t2 = base_fixture("regmiss");
+        let (res, _h) = audit(
+            &t2.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html", "ghost.png"],
+            &[],
+            &[],
+        );
+        assert_eq!(res["registered_missing"], json!(["ghost.png"]));
+        let t3 = base_fixture("fetched");
+        w(&t3.0, "html/alpha/newfig.png", "png");
+        w(&t3.0, "html/alpha/notes.html", "<html><img src=\"newfig.png\"></html>");
+        let (res, hard) = audit(
+            &t3.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html"],
+            &[],
+            &[],
+        );
+        assert_eq!(res["fetched_not_registered"], json!(["newfig.png"]));
+        assert_eq!(hard, 0);
+    }
+
+    #[test]
+    fn comments_subdir_and_not_sep_pages() {
+        let t = base_fixture("comment");
+        let page = format!("{PAGE}\n<!-- <img src=\"commented.png\" /> -->");
+        w(&t.0, "html/alpha/index.html", &page);
+        let (res, hard) = audit(
+            &t.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html"],
+            &[],
+            &[],
+        );
+        assert!(res.get("missing_assets").is_none());
+        assert_eq!(hard, 0);
+        let t2 = Tmp::new("subdir");
+        w(
+            &t2.0,
+            "html/gam/index.html",
+            "<html><title>G (Stanford Encyclopedia of Philosophy)</title><img src=\"BN/x.png\"></html>",
+        );
+        w(&t2.0, "html/gam/BN/x.png", "png");
+        let (res, hard) = audit(&t2.0, "gam", &["index.html"], &[], &[]);
+        assert_eq!(hard, 0, "{res}");
+        fs::remove_file(t2.0.join("html/gam/BN/x.png")).unwrap();
+        let (res, _h) = audit(&t2.0, "gam", &["index.html"], &[], &[]);
+        assert_eq!(res["missing_assets"], json!(["BN/x.png"]));
+        let t3 = Tmp::new("fake");
+        w(
+            &t3.0,
+            "html/fake/index.html",
+            "<html><body>totally not SEP</body></html>",
+        );
+        let (res, _h) = audit(&t3.0, "fake", &["index.html"], &[], &[]);
+        assert_eq!(res["not_sep_page"], json!(["index.html"]));
+    }
+
+    #[test]
+    fn suspect_truncated_nested_and_empty() {
+        let t = Tmp::new("suspect");
+        w(
+            &t.0,
+            "html/bad/index.html",
+            "<html><title>X (Stanford Encyclopedia of Philosophy)</title><body><h1>Just a moment…</h1></body></html>",
+        );
+        let (res, _h) = audit(&t.0, "bad", &["index.html"], &[], &[]);
+        assert!(res.get("suspect_page").is_some(), "{res}");
+        w(&t.0, "html/bad/index.html", "<html><body>no close");
+        let (res, _h) = audit(&t.0, "bad", &["index.html"], &[], &[]);
+        assert_eq!(res["truncated"], json!(["index.html"]));
+        let t2 = Tmp::new("nested");
+        w(&t2.0, "html/bad/sub/x.png", "png");
+        w(&t2.0, "html/bad/index.html", PAGE);
+        w(&t2.0, "html/bad/empty.png", "");
+        let (res, _h) = audit(&t2.0, "bad", &["index.html"], &[], &[]);
+        assert_eq!(res["nested_dirs"], json!(["sub"]));
+        assert_eq!(res["empty_files"], json!(["empty.png"]));
+    }
+
+    #[test]
+    fn inbound_cross_ref_not_orphan() {
+        let t = base_fixture("inbound");
+        w(
+            &t.0,
+            "html/beta/index.html",
+            "<html><title>B (Stanford Encyclopedia of Philosophy)</title><body>b</body></html>",
+        );
+        w(&t.0, "html/beta/appendix.html", "<html></html>");
+        w(
+            &t.0,
+            "html/gam/index.html",
+            "<html><title>G (Stanford Encyclopedia of Philosophy)</title><a href=\"../beta/appendix.html\">app</a></html>",
+        );
+        let inb = inbound_map(&t.0.join("html"), &["alpha".into(), "beta".into(), "gam".into()]);
+        let beta = inb.get("beta").cloned().unwrap_or_default();
+        assert!(beta.contains("appendix.html"));
+        assert!(beta.contains("fig-shared.png"));
+        let (res, hard) = audit(
+            &t.0,
+            "beta",
+            &["index.html", "fig-shared.png"],
+            &beta.iter().map(String::as_str).collect::<Vec<_>>(),
+            &[],
+        );
+        assert_eq!(hard, 0, "{res}");
+        assert_eq!(res["fetched_not_registered"], json!(["appendix.html"]));
+        assert!(res.get("registered_orphans").is_none());
+    }
+
+    #[test]
+    fn default_absent_is_info_only() {
+        let t = base_fixture("defaults");
+        fs::remove_file(t.0.join("html/alpha/fig1.png")).unwrap();
+        let (res, _h) = audit(
+            &t.0,
+            "alpha",
+            &["index.html", "eqn2.gif", "notes.html"],
+            &[],
+            &["fig1.png"],
+        );
+        assert!(res.get("missing_assets").is_none());
+        assert_eq!(res["default_absent"], json!(["fig1.png"]));
+    }
 }

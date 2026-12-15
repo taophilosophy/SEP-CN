@@ -222,4 +222,6 @@
 
 > 2026-12-15 rev 23：**A3.1 第 10 批（en_source 解锁链）**——删除 `mandatory_backfill.py`（`sep task backfill` 承接；补账名分离／干跑不写／缺 zh_doc 失败 3 例）、`regex_audit.py`（retire）、`en_source_audit.py`（2 例已被 en_source.rs 覆盖；`_net_check` 阻断 URL 断言移植）；`test_security_hardening` 移除 Python 侧依赖；`pipeline.json` 承载体 `kind=rust`（warn）。`tools/*.py` 114→109、tests 52→50、台账已删 83→88。
 
+> 2026-12-15 rev 24：**A3.1 第 11 批（en_integrity）**——18 例 Python 单测迁 Rust（新增 8 例：clean counts、case／missing、cross／unmirrored、orphans／registered／fetched、comments／subdir／not-sep、suspect／truncated／nested／empty、inbound、default-absent），`checks/en_integrity.rs` 16 例全绿；`pipeline.json` 承载体 `kind=rust`（hard）；`git rm` 模块与测试。`tools/*.py` 109→107、tests 50→49、台账已删 88→90。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

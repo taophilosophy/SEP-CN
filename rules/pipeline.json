@@ -834,6 +834,11 @@
    "path": "sep-core/src/checks/en_source.rs",
    "level": "hard"
   },
+  "en_integrity": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/en_integrity.rs",
+   "level": "hard"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",
