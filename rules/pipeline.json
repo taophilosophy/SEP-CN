@@ -783,6 +783,11 @@
    "path": "sep-core/src/checks/quotes.rs",
    "level": "hard"
   },
+  "divergence": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/divergence.rs",
+   "level": "hard"
+  },
   "check_tables_images": {
    "kind": "rust",
    "path": "sep-core/src/checks/tables_images.rs",

@@ -329,7 +329,7 @@ fn process(root: &Path, path: &Path, allow_dirty: bool, apply: bool) -> Result<P
         .into();
     let status = if residual != 0 {
         "refused-residual"
-    } else if !git_clean(root, &rel) && !allow_dirty {
+    } else if !allow_dirty && !git_clean(root, &rel) {
         "refused-dirty"
     } else if !apply {
         "dry-run"
@@ -417,6 +417,39 @@ pub fn run(root: &Path, paths: &[String], apply: bool, allow_dirty: bool) -> Env
 mod tests {
     use super::*;
 
+    const TITLE: &str = "# 译者说明：术语对照表\n";
+    const ROWS_A: [&str; 2] = [
+        "| Aardvark | — | 土豚 | entry-a | 说明；凭证 2026-11-01 | 2026-11-01 |\n",
+        "| Abacus | — | 算盘 | entry-ab | 说明；凭证 2026-11-02 | 2026-11-02 |\n",
+    ];
+    const ROWS_B: [&str; 1] = ["| Bacon | — | 培根 | entry-b | 说明；凭证 2026-11-03 | 2026-11-03 |\n"];
+
+    fn render_text(lines: &[String]) -> String {
+        let scanned = scan(lines).unwrap();
+        let (out, _) = render(&scanned.header, &scanned.rows, &scanned.docs, false);
+        out
+    }
+
+    fn sample_lines(b_first: bool) -> Vec<String> {
+        let mut out: Vec<String>;
+        if b_first {
+            out = vec![TITLE.into(), "\n".into(), "## B\n".into(), "\n".into()];
+            out.extend(ROWS_B.iter().map(|s| s.to_string()));
+            out.push("\n".into());
+            out.push("## A\n".into());
+            out.push("\n".into());
+            out.extend(ROWS_A.iter().map(|s| s.to_string()));
+        } else {
+            out = vec![TITLE.into(), "\n".into(), "## A\n".into(), "\n".into()];
+            out.extend(ROWS_A.iter().map(|s| s.to_string()));
+            out.push("\n".into());
+            out.push("## B\n".into());
+            out.push("\n".into());
+            out.extend(ROWS_B.iter().map(|s| s.to_string()));
+        }
+        out
+    }
+
     #[test]
     fn split_row_trims_pipes() {
         assert_eq!(split_row("| a | b |"), vec!["a", "b"]);
@@ -430,5 +463,59 @@ mod tests {
         assert!(is_registration(&split_row(
             "| 键 | 原文 | 译法 | 首现 | 依据 | 2026-01-01 |"
         )));
+    }
+
+    #[test]
+    fn first_letter_header_before_rows_not_duplicated() {
+        let out = render_text(&sample_lines(false));
+        assert_eq!(out.matches("\n## A\n").count(), 1, "{out}");
+        assert_eq!(out.matches("\n## B\n").count(), 1, "{out}");
+    }
+
+    #[test]
+    fn letter_header_render_idempotent() {
+        let once = render_text(&sample_lines(false));
+        let twice_lines: Vec<String> = once.split_inclusive('\n').map(str::to_string).collect();
+        let twice = render_text(&twice_lines);
+        assert_eq!(once, twice);
+    }
+
+    #[test]
+    fn rows_conserved_in_reorder() {
+        let out = render_text(&sample_lines(true));
+        for row in ROWS_A.iter().chain(ROWS_B.iter()) {
+            assert!(out.contains(row), "缺行 {row}");
+        }
+        let data: Vec<&str> = out
+            .split_inclusive('\n')
+            .map(|l| l.trim_end_matches('\n'))
+            .filter(|l| l.starts_with('|') && !TERM_HEADER.contains(l) && !PERSON_HEADER.contains(l))
+            .collect();
+        assert_eq!(data.len(), 3, "{out}");
+        assert_eq!(out.matches(TERM_HEADER[0]).count(), 2, "{out}");
+        assert_eq!(out.matches(TERM_HEADER[1]).count(), 2, "{out}");
+    }
+
+    #[test]
+    fn explicit_path_only_one_file() {
+        let path = std::env::temp_dir().join(format!("azsort-explicit-{}.md", std::process::id()));
+        let content = format!("{TITLE}\n## A\n\n{}", ROWS_A.concat());
+        std::fs::write(&path, content).unwrap();
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
+        let env = run(repo, &[path.to_str().unwrap().to_string()], false, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let files = env.data["files"].as_array().unwrap();
+        assert_eq!(files.len(), 1);
+        let out_path = files[0]["path"].as_str().unwrap();
+        assert!(
+            out_path.ends_with(path.file_name().unwrap().to_str().unwrap()),
+            "{out_path}"
+        );
+        assert!(!out_path.contains(TERM_FILE), "{out_path}");
+        assert!(!out_path.contains(PERSON_FILE), "{out_path}");
+        assert_eq!(files[0]["status"], "dry-run");
+        assert_eq!(files[0]["rows_before"], 2);
+        assert_eq!(files[0]["rows_after"], 2);
+        let _ = std::fs::remove_file(&path);
     }
 }

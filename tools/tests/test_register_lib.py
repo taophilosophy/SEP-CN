@@ -9,7 +9,7 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools import cnki_query, register_lib, registry_azsort  # noqa: E402
+from tools import cnki_query, register_lib  # noqa: E402
 from tools.register_lib import (
     bucket_of,
     fold_nfd,
@@ -108,11 +108,7 @@ class TestParse(unittest.TestCase):
 
 
 class TestConsumerAliases(unittest.TestCase):
-    """库出口与消费工具旧名一致（specs/033 FR-2 再出口纪律）。"""
-
-    def test_azsort_norm_key_is_c(self):
-        self.assertIs(registry_azsort.norm_key, register_lib.fold_nfd)
-        self.assertIs(registry_azsort.bucket_of, register_lib.bucket_of)
+    """库出口与消费工具旧名一致（specs/033 FR-2 再出口纪律；azsort 别名随 2026-12-16 A3.1 删件移除）。"""
 
     def test_cnki_norm_key_is_b(self):
         self.assertIs(cnki_query.norm_key, register_lib.norm_key)

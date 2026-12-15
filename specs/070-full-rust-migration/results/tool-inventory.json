@@ -3,26 +3,26 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 52,
-  "nontest": 28,
+  "total": 46,
+  "nontest": 25,
   "golden": 2,
-  "tests": 22,
-  "deleted": 145,
+  "tests": 19,
+  "deleted": 151,
   "rust": {
-   "ported": 13,
+   "ported": 10,
    "partial": 2,
    "missing": 4,
    "retire": 9
   },
   "batch": {
-   "T031": 2,
+   "T031": 1,
    "T032": 2,
-   "T033": 4,
+   "T033": 3,
    "T034": 6,
-   "T036": 3,
+   "T036": 2,
    "T037": 5,
    "T039": 5,
-   "T040": 24,
+   "T040": 21,
    "T041": 1
   }
  },
@@ -615,7 +615,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "分歧账合并核验",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "c39d64207",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/drift_scan.py",
@@ -997,7 +999,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "目录域装配",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "c39d64207",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/rebuild_dir.py",
@@ -1051,7 +1055,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "登记册 A–Z 重排；2026-12-04：`sep registry azsort` 已迁；乱序副本写回与 Python 逐字节相等；同时修正 Python 人名册判定 bug（basename 比较恒假）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "c39d64207",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/repair_loop.py",
@@ -1649,7 +1655,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "c39d64207",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_doc_shape.py",
@@ -1955,7 +1963,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "c39d64207",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_register_audit.py",
@@ -1987,7 +1997,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "c39d64207",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_risk_matrix.py",
@@ -2318,7 +2330,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 52,
-  "deleted_entries": 145
+  "tracked": 46,
+  "deleted_entries": 151
  }
 }

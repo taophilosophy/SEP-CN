@@ -87,12 +87,12 @@ def _verified_keys():
 def emit(out_path, pool=False, letter=None, table=None, unverified=False):
     """产出批次清单：登记册（+可选池）全量，归并行拆变体。
 
-    letter      只取首字母分节为该字母的条目（A–Z；`#` 非拉丁起首，见 registry_azsort）
+    letter      只取首字母分节为该字母的条目（A–Z；`#` 非拉丁起首，见 register_lib.bucket_of）
     table       term / person 限表（默认两表）
     unverified  跳过已查证键（termonline-all/standard 存在 ok/empty 凭证）
     """
-    from tools import cnki_query, registry_azsort
-    from tools.register_lib import norm_key_quote, parse_registry, person_path, term_path
+    from tools import cnki_query
+    from tools.register_lib import bucket_of, norm_key_quote, parse_registry, person_path, term_path
 
     out_path = str(writable_path(out_path))
     args = type("Args", (), {"from_registry": True, "pool": pool, "terms": []})()
@@ -105,7 +105,7 @@ def emit(out_path, pool=False, letter=None, table=None, unverified=False):
     done = _verified_keys() if unverified else set()
     items, skipped = [], 0
     for key, display in pairs:
-        if letter and registry_azsort.bucket_of(display).casefold() != letter.casefold():
+        if letter and bucket_of(display).casefold() != letter.casefold():
             continue
         if key in done or (unverified and cnki_query.safe_key(key) in done):
             skipped += 1

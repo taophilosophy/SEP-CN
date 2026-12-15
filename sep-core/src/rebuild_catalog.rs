@@ -262,10 +262,17 @@ fn snapshot_path(root: &Path, snap: Option<&str>) -> Result<PathBuf, String> {
         .ok_or_else(|| "html/_catalog 无快照".to_string())
 }
 
+fn basename_any(text: &str) -> String {
+    text.replace('\\', "/").rsplit('/').next().unwrap_or("").to_string()
+}
+
+fn same_bytes(old: &[u8], new: &[u8]) -> bool {
+    Sha256::digest(old) == Sha256::digest(new)
+}
+
 fn same_snapshot_content(root: &Path, source: Option<&str>, snap: &Path, snap_bytes: &[u8]) -> bool {
     let Some(source) = source else { return true };
-    let src_name = source.replace('\\', "/");
-    let src_name = src_name.rsplit('/').next().unwrap_or("");
+    let src_name = basename_any(source);
     let snap_name = snap.file_name().map_or("", |x| x.to_str().unwrap_or(""));
     if src_name == snap_name {
         return true;
@@ -276,7 +283,7 @@ fn same_snapshot_content(root: &Path, source: Option<&str>, snap: &Path, snap_by
         root.join(source)
     };
     match std::fs::read(&path) {
-        Ok(bytes) => Sha256::digest(&bytes) == Sha256::digest(snap_bytes),
+        Ok(bytes) => same_bytes(&bytes, snap_bytes),
         Err(_) => false,
     }
 }
@@ -342,7 +349,12 @@ pub fn check_paths(
         return crate::Envelope::new("catalog.rebuild", crate::EXIT_VIOLATION).with_data(json!({
             "equal": false,
             "error": "账与快照不同时点",
-            "account_source": account.get("source").cloned().unwrap_or(Value::Null),
+            "account_source": account
+                .get("source")
+                .and_then(|v| v.as_str())
+                .map(basename_any)
+                .map(Value::String)
+                .unwrap_or(Value::Null),
             "snapshot": snap_path.file_name().map_or("", |x| x.to_str().unwrap_or("")),
         }));
     }
@@ -543,6 +555,40 @@ pub fn build_catalog_ledger(root: &Path, snap: Option<&str>, out: Option<&str>) 
 mod tests {
     use super::*;
 
+    const FIXTURE: &str = r#"<!DOCTYPE html>
+<head><title>T</title></head>
+<body>
+<a id="a"></a>
+<h2>A</h2>
+<ul>
+<li> <a href="entries/alpha/"><strong>alpha</strong></a> (A One) </li>
+<li> alpha-old &mdash; see <a href="entries/alpha/">alpha</a> </li>
+<li> group-label
+   <ul>
+   <li> <a href="entries/alpha-sub/"><strong>alpha sub</strong></a> </li>
+   </ul></li>
+<li> <a href="entries/beta/"><strong>beta</strong></a> (B Two)
+</ul>
+</body>"#;
+    const SNAP_NAME: &str = "20261111T000000Z-contents.html";
+
+    fn account_from_fixture() -> Value {
+        let full = crate::parser::parse_catalog_full(FIXTURE);
+        let mut items = full["items"].as_array().cloned().unwrap_or_default();
+        items.sort_by_key(|x| x["slug"].as_str().unwrap_or("").to_string());
+        let mut aliases = full["alias_rows"].as_array().cloned().unwrap_or_default();
+        aliases.sort_by_key(|x| x["doc_order"].as_i64().unwrap_or(0));
+        let mut clusters = full["cluster_mothers"].as_array().cloned().unwrap_or_default();
+        clusters.sort_by_key(|x| x["doc_order"].as_i64().unwrap_or(0));
+        json!({
+            "fetched_at": Value::Null,
+            "source": format!("en/_catalog/{SNAP_NAME}"),
+            "items": items,
+            "alias_rows": aliases,
+            "cluster_mothers": clusters,
+        })
+    }
+
     #[test]
     fn event_rendering() {
         let ev = json!({"doc_order": 1, "slug": "x", "title": "A & B", "authors": "Cé"});
@@ -556,5 +602,161 @@ mod tests {
     fn variant_predicate() {
         assert_eq!(strip_variants("a </li>", "a").unwrap(), vec!["no-close-li"]);
         assert_eq!(strip_variants("a", "a").unwrap(), Vec::<String>::new());
+    }
+
+    #[test]
+    fn basename_any_cross_platform() {
+        let win = "C:\\Users\\x\\SEP-CN\\en\\_catalog\\20261114T231750Z-contents.html";
+        let posix = "en/_catalog/20261114T231750Z-contents.html";
+        let want = "20261114T231750Z-contents.html";
+        assert_eq!(basename_any(win), want);
+        assert_eq!(basename_any(posix), want);
+    }
+
+    #[test]
+    fn same_bytes_content_equal() {
+        assert!(same_bytes(b"<html>same</html>", b"<html>same</html>"));
+        assert!(!same_bytes(b"<html>same</html>", b"<html>changed</html>"));
+    }
+
+    #[test]
+    fn strip_variants_cases() {
+        assert_eq!(strip_variants("<li> x </li>", "<li> x </li>"), Some(vec![]));
+        assert_eq!(
+            strip_variants("<li> x", "<li> x </li>"),
+            Some(vec!["no-close-li".to_string()])
+        );
+        assert_eq!(
+            strip_variants("<li> <em>x</em>", "<li> x </li>"),
+            Some(vec!["inline-markup".to_string(), "no-close-li".to_string()])
+        );
+        let got = "<li> <strong>Grüne-Yanoff</strong></a>";
+        let want = "<li> <strong>Gr&uuml;ne-Yanoff</strong></a>";
+        assert_eq!(strip_variants(got, want), Some(vec!["entity-encoding".to_string()]));
+        let got = "<li> <a href=\"entries/x/\"><strong>x </strong></a> (A)";
+        let want = "<li> <a href=\"entries/x/\"><strong>x</strong></a> (A) </li>";
+        let kinds = strip_variants(got, want).unwrap();
+        assert_eq!(kinds.len(), 2, "{kinds:?}");
+        assert!(kinds.contains(&"trailing-space".to_string()), "{kinds:?}");
+        assert!(kinds.contains(&"no-close-li".to_string()), "{kinds:?}");
+        assert_eq!(strip_variants("<li> 完全不同", "<li> x </li>"), None);
+    }
+
+    #[test]
+    fn fixture_roundtrip_sha() {
+        let account = account_from_fixture();
+        let lines: Vec<String> = FIXTURE.split('\n').map(str::to_string).collect();
+        let events = events_from_account(&account);
+        let (resid, skeleton, tail, unmatched) = align_events(&lines, &events);
+        assert!(unmatched.is_empty(), "{unmatched:?}");
+        let skel_doc = json!({"source_snapshot": SNAP_NAME, "fixed_rows": skeleton, "tail": tail});
+        let resid_doc = json!({"source_snapshot": SNAP_NAME, "count": resid.len(), "entries": resid});
+        let rebuilt = rebuild(&account, &skel_doc, &resid_doc);
+        assert_eq!(rebuilt, FIXTURE);
+    }
+
+    #[test]
+    fn residual_kind_inventory() {
+        let account = account_from_fixture();
+        let lines: Vec<String> = FIXTURE.split('\n').map(str::to_string).collect();
+        let events = events_from_account(&account);
+        let (resid, _, _, _) = align_events(&lines, &events);
+        let allowed = ["trailing-space", "inline-markup", "no-close-li", "entity-encoding"];
+        for e in &resid {
+            let kinds = e["kind"].as_array().unwrap();
+            for k in kinds {
+                let k = k.as_str().unwrap();
+                assert!(allowed.contains(&k), "{e}");
+            }
+        }
+        assert!(
+            resid
+                .iter()
+                .any(|e| e["kind"].as_array().unwrap().iter().any(|k| k == "no-close-li")),
+            "{resid:?}"
+        );
+    }
+
+    #[test]
+    fn render_forms() {
+        let ev_canon = json!({"slug": "s", "title": "t", "authors": "A", "level": 1, "doc_order": 0});
+        assert_eq!(
+            render_event(&ev_canon),
+            "<li> <a href=\"entries/s/\"><strong>t</strong></a> (A) </li>"
+        );
+        let ev_alias = json!({"slug": "s", "label": "old", "href_text": "t", "level": 2, "doc_order": 1});
+        assert_eq!(
+            render_event(&ev_alias),
+            "   <li> old &mdash; see <a href=\"entries/s/\">t</a> </li>"
+        );
+        let ev_mother = json!({"label": "g", "level": 1, "doc_order": 2});
+        assert_eq!(render_event(&ev_mother), "<li> g");
+    }
+
+    fn repo_root() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap().to_path_buf()
+    }
+
+    #[test]
+    fn snapshot_path_accepts_inside_catalog() {
+        let repo = repo_root();
+        let dir = repo.join("html").join("_catalog");
+        let mut snaps: Vec<String> = std::fs::read_dir(&dir)
+            .unwrap()
+            .filter_map(|e| e.ok())
+            .filter_map(|e| e.file_name().into_string().ok())
+            .filter(|n| n.ends_with("-contents.html"))
+            .collect();
+        snaps.sort();
+        let name = snaps.last().expect("html/_catalog 应有快照");
+        let expected = dir.join(name).canonicalize().unwrap();
+        assert_eq!(snapshot_path(&repo, Some(name)).unwrap(), expected);
+    }
+
+    fn guard_root(tag: &str) -> PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-rebuild-guard-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("html/_catalog")).unwrap();
+        std::fs::write(root.join("html/_catalog/snap-contents.html"), "old").unwrap();
+        std::fs::write(root.join("README.md"), "readme").unwrap();
+        std::fs::create_dir_all(root.join("html/_catalog-evil")).unwrap();
+        std::fs::write(root.join("html/_catalog-evil/x-contents.html"), "evil").unwrap();
+        root
+    }
+
+    #[test]
+    fn snapshot_path_rejects_parent_traversal() {
+        let root = guard_root("parent");
+        let err = snapshot_path(&root, Some("../../README.md")).unwrap_err();
+        assert!(err.contains("越界"), "{err}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn snapshot_path_rejects_outside_absolute() {
+        let root = guard_root("abs");
+        let outside = std::env::temp_dir().join(format!("sep-rebuild-outside-{}.html", std::process::id()));
+        std::fs::write(&outside, "outside").unwrap();
+        let err = snapshot_path(&root, Some(outside.to_str().unwrap())).unwrap_err();
+        assert!(err.contains("越界"), "{err}");
+        let _ = std::fs::remove_file(&outside);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn snapshot_path_rejects_prefix_sibling() {
+        let root = guard_root("sibling");
+        let err = snapshot_path(&root, Some("../_catalog-evil/x-contents.html")).unwrap_err();
+        assert!(err.contains("越界"), "{err}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn check_paths_rejects_before_read() {
+        let root = guard_root("compute");
+        let env = check_paths(&root, Some("../../README.md"), None, None, None);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        assert!(env.errors[0].message.contains("越界"), "{:?}", env.errors);
+        std::fs::remove_dir_all(&root).ok();
     }
 }
