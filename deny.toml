@@ -10,6 +10,9 @@ yanked = "deny"
 ignore = []
 
 [licenses]
+# 允许集（不是要求集）：依赖树随升级会减少某些许可证的实际出现，
+# 不应因此报“未遇到”警告（cargo-deny L006）。
+unused-allowed-license = "allow"
 allow = [
   "MIT",
   "Apache-2.0",

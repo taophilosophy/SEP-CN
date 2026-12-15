@@ -371,7 +371,7 @@
 | ---- | ---- | ---- | ---- |
 | `sccache` | 编译缓存 | 本地；可选 CI | 钉版；报命中率与净构复验；不替代 registry 缓存 |
 | `cargo-nextest` | 测试运行器 | 本地；可选 CI | 与 `cargo test` 同 pass／fail；不改变门禁判据 |
-| `cargo-llvm-cov` | 覆盖率 | 本地／CI 报告 | 先建基线＋ratchet；未裁阈值前不硬拦 |
+| `cargo-llvm-cov` | 覆盖率 | 本地／CI 报告 | 基线＋ratchet；2026-12-14 用户批准 CI 硬门 46%（CI Linux 实测 46.13%；Windows 本地同套测试 51.75%），后续按 `specs/080-coverage-backfill` 逐级上调 |
 | `zizmor` | GitHub Actions 安全分析 | 本地；进 CI 须归“分析”类并增 §7.2 行 | 只产报告；规则稳定前不阻断 |
 | `cargo-spdx`／`syft` | SPDX 3.0.1 SBOM | release | 钉版；SPDX 3.0.1 校验；不声称 ISO 编号 |
 | `cargo-bloat` | 体积分析 | 本地／报告 | 基线；对照 10 MB 预算 |
