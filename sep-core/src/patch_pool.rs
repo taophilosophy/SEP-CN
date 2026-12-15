@@ -125,3 +125,93 @@ pub fn apply(pool: &PatchPool, slug: &str, fname: &str, text: &str) -> (String, 
     }
     (out, mismatches)
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-ppool-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn patch_text(id: &str, slug: &str, file: &str, expect: &str, minus: &str, plus: &str) -> String {
+        format!(
+            "# id: {id}\n# slug: {slug}\n# file: {file}\n# expect: {expect}\n--- a\n+++ b\n@@ -1 +1 @@\n-{minus}\n+{plus}\n"
+        )
+    }
+
+    #[test]
+    fn parse_patch_extracts_metadata_and_single_hunk() {
+        let text = patch_text("p1", "demo", "en/demo/index.html", "1", "<b>a</b>", "<b>A</b>");
+        let p = parse_patch(&text).expect("parse");
+        assert_eq!(p.id, "p1");
+        assert_eq!(p.slug, "demo");
+        assert_eq!(p.file, "en/demo/index.html");
+        assert_eq!(p.expect, 1);
+        assert_eq!(p.find, "<b>a</b>");
+        assert_eq!(p.replace, "<b>A</b>");
+        // 两减行 → 报错
+        let bad = text.replace("-<b>a</b>\n", "-<b>a</b>\n-<b>c</b>\n");
+        assert!(parse_patch(&bad).is_err());
+        // expect 不可解析
+        let bad2 = patch_text("p2", "demo", "index.html", "x", "a", "b");
+        let err = parse_patch(&bad2).expect_err("expect");
+        assert!(err.contains("expect 不可解析"), "{err}");
+    }
+
+    #[test]
+    fn load_reads_patch_files_and_skips_invalid() {
+        let root = unique("load");
+        let dir = root.join("baseline/en-patches");
+        fs::create_dir_all(&dir).expect("dir");
+        fs::write(
+            dir.join("a.patch"),
+            patch_text("p1", "demo", "en/demo/index.html", "1", "old", "new"),
+        )
+        .expect("write");
+        fs::write(dir.join("bad.patch"), "not a patch").expect("bad");
+        fs::write(dir.join("note.txt"), "ignored").expect("txt");
+        let pool = load(&root);
+        assert_eq!(pool.by_slug.get("demo").map(Vec::len), Some(1));
+        // 缺目录 → 空池
+        assert!(load(&unique("empty")).by_slug.is_empty());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn apply_matches_by_basename_and_counts_expect() {
+        let root = unique("apply");
+        let dir = root.join("baseline/en-patches");
+        fs::create_dir_all(&dir).expect("dir");
+        fs::write(
+            dir.join("a.patch"),
+            patch_text("p1", "demo", "baseline/en-patches/foo/index.html", "2", "ab", "AB"),
+        )
+        .expect("write");
+        let pool = load(&root);
+        // 文件名匹配且命中 2 次 → 替换
+        let (out, mis) = apply(&pool, "demo", "index.html", "ab ab cd");
+        assert_eq!(out, "AB AB cd");
+        assert!(mis.is_empty());
+        // 命中数不符 → 失配登记且不替换
+        let (out, mis) = apply(&pool, "demo", "index.html", "ab cd");
+        assert_eq!(out, "ab cd");
+        assert_eq!(mis, vec![("p1".to_string(), 1, 2)]);
+        // 文件名不符 → 跳过
+        let (out, mis) = apply(&pool, "demo", "other.html", "ab ab");
+        assert_eq!(out, "ab ab");
+        assert!(mis.is_empty());
+        // 未知 slug → 原样
+        let (out, mis) = apply(&pool, "nope", "index.html", "ab ab");
+        assert_eq!(out, "ab ab");
+        assert!(mis.is_empty());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}
