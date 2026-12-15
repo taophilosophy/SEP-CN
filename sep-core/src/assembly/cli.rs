@@ -370,3 +370,67 @@ pub fn page(root: &Path, slugs: &[String], all: bool, build: bool, dry: bool, ou
         "out": out_path.to_string_lossy(),
     }))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-asmcli-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    #[test]
+    fn read_text_strips_bom() {
+        let root = unique("bom");
+        fs::create_dir_all(&root).expect("dir");
+        fs::write(root.join("bom.txt"), "\u{feff}hello").expect("write");
+        assert_eq!(read_text(&root.join("bom.txt")).expect("read"), "hello");
+        assert!(read_text(&root.join("missing.txt")).is_err());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn load_baseline_indexes_entries_by_slug() {
+        let root = unique("baseline");
+        fs::create_dir_all(root.join("baseline")).expect("dir");
+        fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [{"slug": "a", "yuanwen": {"md": "yuanwen/a.md"}}, {"noslug": true}]}).to_string(),
+        )
+        .expect("write");
+        let map = load_baseline(&root).expect("baseline");
+        assert_eq!(map.len(), 1);
+        assert!(map.contains_key("a"));
+        fs::write(root.join("baseline/entries.json"), "not json").expect("bad");
+        assert!(load_baseline(&root).is_err());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn first_diff_reports_context_window() {
+        let md0 = "header\n\n第一段相同。\n\n原文甲。\n\n结尾。\n";
+        let md2 = "header\n\n第一段相同。\n\n组装乙。\n\n结尾。\n";
+        let d = first_diff(md0, md2);
+        assert_eq!(d["op"], "replace");
+        assert!(d["md"].as_str().expect("md").contains("原文甲"));
+        assert!(d["asm"].as_str().expect("asm").contains("组装乙"));
+    }
+
+    #[test]
+    fn write_json_creates_parent_and_trailing_newline() {
+        let root = unique("wjson");
+        let p = root.join("deep/nested/out.json");
+        write_json(&p, &json!({"a": 1})).expect("write");
+        let text = fs::read_to_string(&p).expect("read");
+        assert!(text.ends_with('\n'));
+        assert_eq!(serde_json::from_str::<Value>(&text).expect("json")["a"], 1);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

@@ -537,3 +537,127 @@ pub fn run_check(root: &Path, kind_name: &str, idempotent: bool) -> Envelope {
             "idempotent": idempotent
         }))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tbext-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    fn fixture(tag: &str) -> std::path::PathBuf {
+        let root = unique(tag);
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "## A\n\n| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| 此在 | Dasein | 此在 | a/demo | ADR | 2026-12-01 |\n",
+        );
+        write(
+            &root,
+            "zh/ren-ming-biao.md",
+            "## A\n\n| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Abelard | — | 阿伯拉尔 | 法国 | 1079-1142 | a/abelard | ADR | 2026-12-01 |\n",
+        );
+        write(
+            &root,
+            "baseline/term-concepts.md",
+            "| 键 | 定义 | 学科域 | 概念关系 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| 此在 | 定义 | 形而上学 | — | ADR | 2026-12-01 |\n",
+        );
+        root
+    }
+
+    #[test]
+    fn extract_writes_tbx_and_report() {
+        let root = fixture("ok");
+        let env = run_extract(&root, None, None, None, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["terms"]["entries"], 1);
+        assert_eq!(env.data["persons"]["entries"], 1);
+        assert_eq!(env.data["checks"]["serialization_idempotent"], true);
+        assert!(root.join("baseline/termbase/terms.tbx").is_file());
+        assert!(root.join("baseline/termbase/persons.tbx").is_file());
+        assert!(
+            root.join("specs/069-tbx-standardization/results/m1/extract-report.json")
+                .is_file()
+        );
+        // 抽取产物可被 check 复核
+        let check = run_check(&root, "terms", true);
+        assert_eq!(check.exit_code, EXIT_OK, "{:?}", check.errors);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn extract_reports_missing_inputs_and_duplicate_concept_keys() {
+        let root = unique("missing");
+        let env = run_extract(&root, None, None, None, None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let root2 = fixture("dup");
+        write(
+            &root2,
+            "baseline/term-concepts.md",
+            "| 键 | 定义 | 学科域 | 概念关系 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| 此在 | 定义 | 形而上学 | — | ADR | 2026-12-01 |\n| 此在 | 定义2 | 形而上学 | — | ADR | 2026-12-02 |\n",
+        );
+        let env2 = run_extract(&root2, None, None, None, None);
+        assert_eq!(env2.exit_code, EXIT_DATA_ERROR);
+        assert!(env2.errors.iter().any(|e| e.message.contains("概念表重复键")));
+        fs::remove_dir_all(&root2).expect("cleanup");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn extract_flags_concept_only_keys_and_row_mismatch() {
+        let root = fixture("concept-only");
+        write(
+            &root,
+            "baseline/term-concepts.md",
+            "| 键 | 定义 | 学科域 | 概念关系 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| 此在 | 定义 | 形而上学 | — | ADR | 2026-12-01 |\n| 孤键 | 定义 | 形而上学 | — | ADR | 2026-12-01 |\n",
+        );
+        let env = run_extract(&root, None, None, None, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(env.errors.iter().any(|e| e.message.contains("概念表键未在术语表出现")));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn check_reports_bad_kind_missing_file_and_parse_error() {
+        let root = fixture("check");
+        let env = run_check(&root, "foo", false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        assert_eq!(env.errors[0].code, "E_KIND");
+        let env = run_check(&root, "terms", false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        write(&root, "baseline/termbase/terms.tbx", "not xml");
+        let env = run_check(&root, "terms", false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.errors[0].code, "E_PARSE");
+        // profile 不符
+        let mut rec = Record::base(Kind::Persons, "Abelard", "Abelard", "阿伯拉尔");
+        rec.date = "2026-12-01".to_string();
+        let recs = vec![rec];
+        let c = tbx::counts(&recs);
+        write(
+            &root,
+            "baseline/termbase/terms.tbx",
+            &tbx::serialize(Kind::Persons, &recs, &c),
+        );
+        let env = run_check(&root, "terms", false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert!(env.errors.iter().any(|e| e.message.contains("profile")));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

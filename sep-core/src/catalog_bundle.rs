@@ -187,3 +187,125 @@ fn write_atomic(path: &Path, text: &str) -> std::io::Result<()> {
     std::fs::write(&tmp, text)?;
     std::fs::rename(tmp, path)
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-bundle-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(p, content).expect("write");
+    }
+
+    fn catalog_with(items: Value) -> String {
+        json!({"fetched_at": "2026-12-01T00:00:00Z", "items": items}).to_string()
+    }
+
+    #[test]
+    fn run_reports_missing_or_invalid_catalog() {
+        let root = unique("missing");
+        let env = run(&root, false, true, &[]);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        write(&root, "baseline/catalog.json", "not json");
+        let env = run(&root, false, true, &[]);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        write(&root, "baseline/catalog.json", "{}");
+        let env = run(&root, false, true, &[]);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn scan_package_collects_nested_files_with_relative_paths_and_sha() {
+        let root = unique("scan");
+        write(&root, "html/demo/index.html", "index");
+        write(&root, "html/demo/sub/a.txt", "a");
+        let bundle = scan_package(&root, "demo").expect("scan");
+        assert_eq!(bundle.len(), 2);
+        assert!(
+            bundle
+                .iter()
+                .any(|(f, h)| f == "index.html" && h == &sha256_file(&root.join("html/demo/index.html")).unwrap())
+        );
+        assert!(bundle.iter().any(|(f, _)| f == "sub/a.txt"));
+        // 无包目录 → 空清单
+        assert!(scan_package(&root, "nope").expect("scan").is_empty());
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn check_flags_changed_and_missing_packages_without_writing() {
+        let root = unique("check");
+        write(
+            &root,
+            "baseline/catalog.json",
+            &catalog_with(json!([
+                {"slug": "demo", "bundle": []},
+                {"slug": "nopkg"}
+            ])),
+        );
+        write(&root, "html/demo/index.html", "index");
+        let env = run(&root, false, true, &[]);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["checked"], 2);
+        assert_eq!(env.data["changed"].as_array().expect("changed").len(), 2);
+        assert_eq!(env.data["missing_package"], json!(["nopkg"]));
+        // 干跑不写
+        let before = std::fs::read_to_string(root.join("baseline/catalog.json")).expect("read");
+        assert!(before.contains("\"bundle\":[]") || before.contains("\"bundle\": []"));
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn write_updates_catalog_and_projection_then_check_is_ok() {
+        let root = unique("write");
+        write(&root, "baseline/catalog.json", &catalog_with(json!([{"slug": "demo"}])));
+        write(&root, "html/demo/index.html", "index");
+        let env = run(&root, true, false, &[]);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        let cat: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/catalog.json")).unwrap()).unwrap();
+        assert_eq!(cat["items"][0]["bundle"].as_array().expect("bundle").len(), 1);
+        let proj: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/bundles.json")).unwrap()).unwrap();
+        assert_eq!(proj["source"], "baseline/catalog.json");
+        assert_eq!(proj["catalog_fetched_at"], "2026-12-01T00:00:00Z");
+        assert_eq!(proj["bundles"]["demo"].as_array().expect("demo").len(), 1);
+        let again = run(&root, false, true, &[]);
+        assert_eq!(again.exit_code, EXIT_OK);
+        assert!(again.data["changed"].as_array().expect("changed").is_empty());
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn write_with_slug_filter_is_rejected_and_filter_limits_check() {
+        let root = unique("filter");
+        write(
+            &root,
+            "baseline/catalog.json",
+            &catalog_with(json!([
+                {"slug": "a"}, {"slug": "b"}
+            ])),
+        );
+        write(&root, "html/a/x.txt", "x");
+        let bad = run(&root, true, false, &["a".to_string()]);
+        assert_eq!(bad.exit_code, crate::EXIT_DATA_ERROR);
+        let env = run(&root, false, true, &["a".to_string()]);
+        assert_eq!(env.data["checked"], 1);
+        assert_eq!(env.data["changed"], json!(["a"]));
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+}
