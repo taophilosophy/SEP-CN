@@ -20,6 +20,7 @@ rules/02-style.md	48	tools/check_math_zh.py	待 A3.5 改写为 sep 等价命令	
 rules/02-style.md	49	tools/check_render_artifacts.py	待 A3.5 改写为 sep 等价命令	* 强调语法有效性（用户裁定 2026-10-30，ADR-0019）：**`**` 星号内侧禁空格**——`** 内容 **` 违反 CommonMark 翼规则永不渲染，页面显示裸 `**`（A 批 9 词条 237 对实测）；编号记号
 rules/02-style.md	9	tools/punct_audit.py	待 A3.5 改写为 sep 等价命令	本节下列标点体例为**条文描述**；机检判据自 ADR-0079 起归独立工序 `q6_punct_checked`（`tools/punct_audit.py`，GB/T 15834-2011 十七种标点逐种建判据，见 `specs/06
 rules/03-terminology.md	230	tools/mech_audit.py	待 A3.5 改写为 sep 等价命令	* **作业顺序**：①跑 `check_terms --docs <词条>`（必要时补 `sep termbase coverage`／`sep termbase relations`）取告警 → ②逐条定性 D1–D5 → ③D3–D5
+rules/03-terminology.md	234	tools/term_harvest.py	待 A3.5 改写为 sep 等价命令	治本：术语候选提取不再是“标签+词频”的盲目扫描，入池前过 `tools/term_harvest.py`
 rules/03-terminology.md	242	tools/term_prescreen.py	待 A3.5 改写为 sep 等价命令	治标：存量候选池由 `tools/term_prescreen.py` 套同一套守卫预筛，确定性/高置信噪声置
 rules/03-terminology.md	244	tools/check_term_pool.py	待 A3.5 改写为 sep 等价命令	`type=person` 跳过（人名走人名表）。口径由 `tools/check_term_pool.py --gate` 把关（两条不变量：
 rules/03-terminology.md	250	tools/check_terms.py	待 A3.5 改写为 sep 等价命令	* 三审三校中三校（体例）的登记册一致性检查可人工执行；工具化校验已落地为 `tools/check_terms.py --docs`（登记册“首现”驱动的正文定点核对，告警级，specs/002），反向缺口用 `sep termbase 
@@ -59,6 +60,7 @@ specs/001-sep-sync-pipeline/contracts/cli.md	120	tools/baseline_audit.py	待 A3.
 specs/001-sep-sync-pipeline/contracts/cli.md	161	tools/check_math.py	待 A3.5 改写为 sep 等价命令	用法: python tools/check_math.py [slug...]
 specs/001-sep-sync-pipeline/contracts/cli.md	57	tools/compare_versions.py	待 A3.5 改写为 sep 等价命令	用法: python tools/compare_versions.py <slug> [--old <快照标识>] [--new <快照标识>]
 specs/001-sep-sync-pipeline/contracts/cli.md	76	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	用法: python tools/task_ops.py <命令> <slug> [参数]
+tasks/README.md	10	tools/term_harvest.py	待 A3.5 改写为 sep 等价命令	* 例外：`tasks/term-pool.json` 为 **术语工作池** 数据文件（`tools/term_harvest.py`、`term_flow.py`、`cnki_query.py` 硬编码路径读取），非任务记录，不迁移。
 tasks/README.md	13	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	* 文件由 `tools/task_ops.py` 创建与推进，**不要手改状态字段**；`evidence` 等叙述字段可由执行会话补写。
 tasks/README.md	51	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	## 操作（`python tools/task_ops.py`）
 tasks/README.md	54	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py create <slug> --kind retranslate                    # 建重译任务（前置：基线已登记；zh-doc 可自动定位）

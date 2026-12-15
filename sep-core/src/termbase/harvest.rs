@@ -8,7 +8,7 @@
 
 use crate::term_hood::{NONASCII_LATIN_RE, WORD_RE, termhood_ok};
 use crate::termbase::fold::{norm_key, norm_key_quote};
-use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
 use serde_json::{Map, Value, json};
@@ -270,7 +270,10 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
         .map(|p| root.join(p))
         .unwrap_or_else(|| root.join("en"));
     if !corpus.is_dir() {
-        return fail(format!("语料目录缺失: {}", corpus.display()));
+        return Envelope::new("termbase.harvest", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "harvest",
+            format!("语料目录缺失: {}", corpus.display()),
+        )]);
     }
     let cache_dir = args
         .cache
@@ -841,5 +844,186 @@ mod tests {
             "a/abduction.peirce.md".trim_end_matches(".md").replace('/', "."),
             "a.abduction.peirce"
         );
+    }
+
+    // ---- 073-A3.1 第 26 批：对齐 test_term_harvest.py 五例 ----
+
+    const DOC1: &str = "# Test Entry
+
+The *quuxological realism* view and the *quuxological realism* again.
+“florbian transfer” is quoted here. Florbian transfer appears often.
+Many scholars defend quuxianism today. Quuxianism matters.
+Zorpia Theoretica holds it. Zorpia Theoretica defends it.
+Zorpia Theoretica rejects rivals.
+
+dialetheism is already registered and must not enter the pool.
+";
+    const DOC2: &str = "# Test Entry Two
+
+Florbian transfer and florbian transfer once more, plus prose about
+the quaristic sublation mechanism across pages. Zorpia Theoretica wrote it,
+and Zorpia Theoretica revised it twice over.
+";
+
+    fn harvest_repo() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap().to_path_buf()
+    }
+
+    fn harvest_tmp(tag: &str) -> PathBuf {
+        let tmp = std::env::temp_dir().join(format!("sep-harvest-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&tmp);
+        std::fs::create_dir_all(tmp.join("corpus/a")).unwrap();
+        std::fs::write(tmp.join("corpus/a/doc-one.md"), DOC1).unwrap();
+        std::fs::write(tmp.join("corpus/a/doc-two.md"), DOC2).unwrap();
+        tmp
+    }
+
+    fn harvest_args(tmp: &Path, letter: Option<&str>) -> HarvestArgs {
+        HarvestArgs {
+            letter: letter.map(str::to_string),
+            refresh: false,
+            corpus: Some(tmp.join("corpus").to_string_lossy().into_owned()),
+            pool: Some(tmp.join("pool.json").to_string_lossy().into_owned()),
+            cache: Some(tmp.join("cache").to_string_lossy().into_owned()),
+            docs: Vec::new(),
+            write: true,
+        }
+    }
+
+    fn read_pool(tmp: &Path) -> Value {
+        let raw = std::fs::read_to_string(tmp.join("pool.json")).unwrap();
+        serde_json::from_str(&raw).unwrap()
+    }
+
+    #[test]
+    fn extraction_and_diff() {
+        let tmp = harvest_tmp("extract");
+        let env = run(&harvest_repo(), &harvest_args(&tmp, Some("a")));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let pool = read_pool(&tmp);
+        let mut keys: HashMap<String, &Value> = HashMap::new();
+        for c in pool["candidates"].as_array().unwrap() {
+            keys.insert(c["en"].as_str().unwrap_or("").case_fold().collect(), c);
+        }
+        assert!(keys.contains_key("quuxological realism"), "{keys:?}");
+        assert_eq!(keys["quuxological realism"]["type"], "italic");
+        assert!(keys.contains_key("quuxianism"));
+        assert!(keys.contains_key("florbian transfer"));
+        assert!(keys.contains_key("zorpia theoretica"));
+        assert!(!keys.contains_key("dialetheism"));
+        assert!(!keys.contains_key("the quaristic"));
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn resume_is_idempotent() {
+        let tmp = harvest_tmp("resume");
+        let repo = harvest_repo();
+        run(&repo, &harvest_args(&tmp, Some("a")));
+        let first = read_pool(&tmp);
+        let n1 = first["meta"]["candidates"].as_u64().unwrap();
+        let files1 = first["meta"]["files_processed"].as_u64().unwrap();
+        let mut freq1: HashMap<String, u64> = HashMap::new();
+        for c in first["candidates"].as_array().unwrap() {
+            freq1.insert(
+                c["en"].as_str().unwrap_or("").to_string(),
+                c["freq"].as_u64().unwrap_or(0),
+            );
+        }
+        run(&repo, &harvest_args(&tmp, Some("a")));
+        let second = read_pool(&tmp);
+        assert_eq!(second["meta"]["candidates"].as_u64().unwrap(), n1);
+        assert_eq!(second["meta"]["files_processed"].as_u64().unwrap(), files1);
+        for c in second["candidates"].as_array().unwrap() {
+            let en = c["en"].as_str().unwrap_or("");
+            assert_eq!(c["freq"].as_u64().unwrap_or(0), freq1[en], "{en}");
+        }
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn arabic_names_and_folding() {
+        let tmp = harvest_tmp("arabic");
+        std::fs::write(
+            tmp.join("corpus/a/doc-arabic.md"),
+            "Fakhr al-Qūx al-Zâhir and Ibn Quxâz both wrote on kalam. \
+             Ikhwān al-Quxāʾ compiled the epistles. Al-Qûxbârî met \
+             al-Quxbari in thought. Ibn Quxâz reappears here. \
+             Abu Nasr al-Quxbari agrees.",
+        )
+        .unwrap();
+        let env = run(&harvest_repo(), &harvest_args(&tmp, Some("a")));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let pool = read_pool(&tmp);
+        let mut keys: HashMap<String, &Value> = HashMap::new();
+        for c in pool["candidates"].as_array().unwrap() {
+            keys.insert(c["en"].as_str().unwrap_or("").to_string(), c);
+        }
+        assert!(keys.contains_key("Fakhr al-Qūx al-Zâhir"), "{keys:?}");
+        assert_eq!(keys["Fakhr al-Qūx al-Zâhir"]["type"], "arabic");
+        let merged: Vec<&String> = keys
+            .keys()
+            .filter(|k| k.case_fold().collect::<String>().replace("abu nasr ", "") == "al-quxbari")
+            .collect();
+        assert!(!merged.is_empty(), "{:?}", keys.keys().collect::<Vec<_>>());
+        assert!(keys.contains_key("Ibn Quxâz"));
+        assert_eq!(keys["Ibn Quxâz"]["type"], "arabic");
+        for c in pool["candidates"].as_array().unwrap() {
+            if c["en"] == "United Provinces" {
+                assert_ne!(c["type"], "arabic");
+            }
+        }
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn termhood_guard_rejects_noise() {
+        let tmp = harvest_tmp("noise");
+        std::fs::write(
+            tmp.join("corpus/a/doc-noise.md"),
+            "The reader says “good” and “true” and “yes” throughout.\n\
+             It takes place too much; this makes sense in many cases.\n\
+             之乎者也矣焉哉\n\
+             ## Introduction\n\
+             ## Further Reading\n\
+             $$x \\rightarrow \\cdot$$ inline math\n\
+             Thābit b. For wrote nothing. Zorpian mereology matters.\n",
+        )
+        .unwrap();
+        let env = run(&harvest_repo(), &harvest_args(&tmp, Some("a")));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let pool = read_pool(&tmp);
+        let keys: HashSet<String> = pool["candidates"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|c| c["en"].as_str().unwrap_or("").case_fold().collect())
+            .collect();
+        for bad in [
+            "good",
+            "true",
+            "yes",
+            "take place",
+            "takes place",
+            "makes sense",
+            "之乎者也矣焉哉",
+            "introduction",
+            "reading",
+            "b. for",
+        ] {
+            assert!(!keys.contains(bad), "泛词/残渣不应入池: {bad}");
+        }
+        assert!(keys.contains("quuxological realism"));
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn missing_corpus_errors() {
+        let tmp = harvest_tmp("missing");
+        let mut args = harvest_args(&tmp, Some("a"));
+        args.corpus = Some(tmp.join("nope").to_string_lossy().into_owned());
+        let env = run(&harvest_repo(), &args);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::remove_dir_all(&tmp).ok();
     }
 }

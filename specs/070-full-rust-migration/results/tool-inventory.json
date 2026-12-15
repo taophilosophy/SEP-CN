@@ -3,24 +3,23 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 30,
-  "nontest": 12,
+  "total": 28,
+  "nontest": 11,
   "golden": 2,
-  "tests": 16,
-  "deleted": 167,
+  "tests": 15,
+  "deleted": 169,
   "rust": {
    "ported": 5,
-   "partial": 1,
+   "partial": 0,
    "missing": 4,
    "retire": 2
   },
   "batch": {
    "T032": 2,
    "T033": 1,
-   "T036": 1,
    "T037": 5,
    "T039": 2,
-   "T040": 18,
+   "T040": 17,
    "T041": 1
   }
  },
@@ -1253,7 +1252,9 @@
    "rust": "partial",
    "deps": [],
    "notes": "候选提取；2026-12-04：`termhood_ok` 守卫迁 `src/term_hood.rs`（280 例夹具全等）；五路提取引擎与缓存待迁",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "6bca418b8",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/term_pairing.py",
@@ -2197,7 +2198,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "6bca418b8",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_term_pairing.py",
@@ -2360,7 +2363,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 30,
-  "deleted_entries": 167
+  "tracked": 28,
+  "deleted_entries": 169
  }
 }
