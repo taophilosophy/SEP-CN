@@ -117,3 +117,99 @@ fn err_env(msg: String) -> Envelope {
     Envelope::new("check.term-concepts", crate::EXIT_DATA_ERROR)
         .with_errors(vec![crate::Diagnostic::error("E_INPUT", msg)])
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tcon-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn rows_parses_table_and_skips_separator() {
+        let root = unique("rows");
+        write(
+            &root,
+            "t.md",
+            "| 键 | 定义 | 学科域 |\n| --- | --- | --- |\n| 此在 | 定义 | 形而上学 |\n\n正文\n",
+        );
+        let r = rows(&root.join("t.md")).expect("rows");
+        assert_eq!(r.len(), 1);
+        assert_eq!(r[0].get("键").map(String::as_str), Some("此在"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn check_flags_new_keys_missing_definition_or_domain() {
+        let reg_rows = vec![
+            BTreeMap::from([
+                ("键".to_string(), "此在".to_string()),
+                ("裁定日期".to_string(), "2026-12-01".to_string()),
+            ]),
+            BTreeMap::from([
+                ("键".to_string(), "旧词".to_string()),
+                ("裁定日期".to_string(), "2026-01-01".to_string()),
+            ]),
+            BTreeMap::from([
+                ("键".to_string(), "无日".to_string()),
+                ("裁定日期".to_string(), "bad".to_string()),
+            ]),
+        ];
+        let con_rows = vec![
+            BTreeMap::from([
+                ("键".to_string(), "此在".to_string()),
+                ("定义".to_string(), "".to_string()),
+                ("学科域".to_string(), "形而上学".to_string()),
+            ]),
+            BTreeMap::from([
+                ("键".to_string(), "旧词".to_string()),
+                ("定义".to_string(), "定义".to_string()),
+                ("学科域".to_string(), "伦理学".to_string()),
+            ]),
+        ];
+        let missing = check(&reg_rows, &con_rows, "2026-06-01");
+        assert_eq!(missing, vec![("此在".to_string(), "2026-12-01".to_string())]);
+        // since 提前到更早：旧词已有概念行，仍只缺此在
+        let missing2 = check(&reg_rows, &con_rows, "2025-01-01");
+        assert_eq!(missing2.len(), 1);
+    }
+
+    #[test]
+    fn run_strict_vs_not_strict_and_missing_files() {
+        let root = unique("run");
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 裁定日期 |\n| --- | --- |\n| 此在 | 2026-12-01 |\n",
+        );
+        write(
+            &root,
+            "baseline/term-concepts.md",
+            "| 键 | 定义 | 学科域 |\n| --- | --- | --- |\n",
+        );
+        let loose = run(&root, None, None, "2026-06-01", false);
+        assert_eq!(loose.exit_code, EXIT_OK);
+        assert_eq!(loose.data["missing_count"], 1);
+        let strict = run(&root, None, None, "2026-06-01", true);
+        assert_eq!(strict.exit_code, EXIT_VIOLATION);
+        let missing = run(&root, Some("no/such.md"), None, "2026-06-01", true);
+        assert_eq!(missing.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

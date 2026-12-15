@@ -130,3 +130,117 @@ pub fn run(root: &Path, pool: Option<&str>, manifest: Option<&str>) -> Envelope 
     }
     env
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tpool-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn missing_pool_reports_input_missing() {
+        let root = unique("missing");
+        let env = run(&root, None, None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn pool_passes_when_candidates_termhood_ok_and_no_orphans() {
+        let root = unique("ok");
+        write(
+            &root,
+            "tasks/term-pool.json",
+            &json!({"candidates": [
+                {"status": "new", "type": "quoted", "en": "supervenience"},
+                {"status": "new", "type": "person", "en": "the argument is valid"},
+                {"status": "rejected:自动预筛-短语", "en": "make a difference"},
+                {"status": "done", "type": "phrase", "en": "good"}
+            ]})
+            .to_string(),
+        );
+        write(
+            &root,
+            "specs/008-terminology-campaign/results/prescreen-2026-12-01.json",
+            &json!({"rejected": {"短语": ["make a difference"]}}).to_string(),
+        );
+        let env = run(&root, None, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["candidates"], 4);
+        assert_eq!(env.data["i1_count"], 0);
+        assert_eq!(env.data["i2_count"], 0);
+        assert_eq!(env.data["manifest_keys"], 1);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn pool_flags_regression_and_orphan_when_manifest_given() {
+        let root = unique("bad");
+        write(
+            &root,
+            "tasks/term-pool.json",
+            &json!({"candidates": [
+                {"status": "new", "type": "phrase", "en": "the argument is valid"},
+                {"status": "rejected:自动预筛-短语", "en": "natural kind"}
+            ]})
+            .to_string(),
+        );
+        write(
+            &root,
+            "specs/008-terminology-campaign/results/prescreen-2026-12-01.json",
+            &json!({"rejected": {"短语": []}}).to_string(),
+        );
+        let env = run(&root, None, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["i1_count"], 1);
+        assert_eq!(env.data["i2_count"], 1);
+        assert_eq!(env.data["i1"][0]["en"], "the argument is valid");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn pool_uses_latest_prescreen_manifest() {
+        let root = unique("latest");
+        write(
+            &root,
+            "tasks/term-pool.json",
+            &json!({"candidates": [{"status": "rejected:自动预筛-短语", "en": "natural kind"}]}).to_string(),
+        );
+        write(
+            &root,
+            "specs/008-terminology-campaign/results/prescreen-2026-11-01.json",
+            &json!({"rejected": {}}).to_string(),
+        );
+        write(
+            &root,
+            "specs/008-terminology-campaign/results/prescreen-2026-12-01.json",
+            &json!({"rejected": {"短语": ["natural kind"]}}).to_string(),
+        );
+        let env = run(&root, None, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert!(
+            env.data["manifest"]
+                .as_str()
+                .expect("manifest")
+                .ends_with("prescreen-2026-12-01.json")
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}
