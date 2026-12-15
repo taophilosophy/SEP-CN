@@ -220,4 +220,6 @@
 
 > 2026-12-15 rev 22：**A3.1 第 9 批（cite／logic 审计器）**——`test_six_axis` 剩余 cite／logic 断言迁 Rust（quote_level、scan Unicode、skeleton pending／trivial），`checks/cite.rs` 6 例、`checks/logic.rs` 4 例全绿；golden 两例绿；`pipeline.json` 承载体 `kind=rust`（warn）；`git rm` 两模块两测试。`tools/*.py` 118→114、tests 54→52、台账已删 79→83。
 
+> 2026-12-15 rev 23：**A3.1 第 10 批（en_source 解锁链）**——删除 `mandatory_backfill.py`（`sep task backfill` 承接；补账名分离／干跑不写／缺 zh_doc 失败 3 例）、`regex_audit.py`（retire）、`en_source_audit.py`（2 例已被 en_source.rs 覆盖；`_net_check` 阻断 URL 断言移植）；`test_security_hardening` 移除 Python 侧依赖；`pipeline.json` 承载体 `kind=rust`（warn）。`tools/*.py` 114→109、tests 52→50、台账已删 83→88。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

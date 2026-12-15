@@ -308,11 +308,7 @@ pub fn run(
             .with_errors(vec![Diagnostic::error("E_INPUT", "无目标件")]);
     }
     let date = crate::task::now_iso()[..10].to_string();
-    let ledger = format!(
-        "backfill-{}{}.json",
-        date.replace('-', ""),
-        if full { "" } else { "-partial" }
-    );
+    let ledger = ledger_name(&date, full);
     let batch = Batch {
         date: date.clone(),
         gate_version: gate_version(root),
@@ -382,6 +378,14 @@ fn reindent_one(text: &str) -> String {
         .join("\n")
 }
 
+fn ledger_name(date: &str, full: bool) -> String {
+    format!(
+        "backfill-{}{}.json",
+        date.replace('-', ""),
+        if full { "" } else { "-partial" }
+    )
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -438,5 +442,37 @@ mod tests {
     fn reindent_matches_python_indent_one() {
         let text = "{\n  \"a\": 1,\n  \"b\": {\n    \"c\": 2\n  }\n}";
         assert_eq!(reindent_one(text), "{\n \"a\": 1,\n \"b\": {\n  \"c\": 2\n }\n}");
+    }
+
+    #[test]
+    fn ledger_names_separate_full_and_partial() {
+        let full = ledger_name("2026-12-06", true);
+        let partial = ledger_name("2026-12-06", false);
+        assert!(full.ends_with(".json"));
+        assert!(!full.contains("-partial"));
+        assert!(partial.contains("-partial"));
+        assert_ne!(full, partial);
+    }
+
+    #[test]
+    fn dry_run_writes_no_events_and_missing_zh_doc_fails() {
+        let root = fixture("dry");
+        let batch = Batch {
+            date: "2026-12-06".into(),
+            gate_version: "test@1".into(),
+            ledger: "backfill-20261206-partial.json".into(),
+        };
+        let reg = journal::Registry::load(&root).ok();
+        let before = fs::read_to_string(root.join("journal/a/a.ndjson")).unwrap();
+        let rec = process(&root, "a", false, false, &batch, reg.as_ref());
+        let after = fs::read_to_string(root.join("journal/a/a.ndjson")).unwrap();
+        assert_eq!(before, after, "干跑不得写事件");
+        assert!(rec["nodes"].as_object().is_some());
+        let mut task: Value = serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
+        task["zh_doc"] = json!("");
+        fs::write(root.join("tasks/a/a.json"), serde_json::to_string(&task).unwrap()).unwrap();
+        let bad = process(&root, "a", true, true, &batch, reg.as_ref());
+        assert_eq!(bad["nodes"]["ex-04"]["status"], "fail");
+        let _ = fs::remove_dir_all(&root);
     }
 }

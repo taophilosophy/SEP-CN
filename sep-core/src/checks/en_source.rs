@@ -796,4 +796,23 @@ mod tests {
             "{hard:?}"
         );
     }
+
+    #[test]
+    fn blocked_url_is_not_net_checked() {
+        let root = std::env::temp_dir().join(format!("sep-en-source-{}-blocked", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("state")).unwrap();
+        let mut warn = Vec::new();
+        let mut counts = BTreeMap::new();
+        net_check(
+            &root,
+            &["http://127.0.0.1/x".to_string()],
+            &mut warn,
+            &mut counts,
+            false,
+        );
+        assert_eq!(warn[0]["cls"], "blocked_url", "{warn:?}");
+        assert_eq!(counts.get("net_checked").copied().unwrap_or(0), 0);
+        let _ = fs::remove_dir_all(&root);
+    }
 }

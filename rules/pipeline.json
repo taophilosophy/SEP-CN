@@ -829,6 +829,11 @@
    "path": "sep-core/src/checks/logic.rs",
    "level": "warn"
   },
+  "en_source_audit": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/en_source.rs",
+   "level": "hard"
+  },
   "markdownlint": {
    "kind": "external",
    "runner": "bunx markdownlint-cli2",
