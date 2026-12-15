@@ -785,7 +785,14 @@ pub enum CheckCommand {
         gate: bool,
         paths: Vec<String>,
     },
-    Summary,
+    Summary {
+        /// 只以 H1 一致性定退出码（CI 用）
+        #[arg(long)]
+        headers: bool,
+        /// 按 SUMMARY 条目文字同步 H1（本地用，写回后复算残差）
+        #[arg(long = "sync-headers")]
+        sync_headers: bool,
+    },
     Taskfile {
         #[arg(long)]
         strict: bool,
@@ -1457,7 +1464,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Catalog => checks::catalog::run(root),
                     CheckCommand::Pairs { all, gate, paths } => checks::pairs::run(root, all, gate, &paths),
                     CheckCommand::CitationOverlap => checks::citation_overlap::run(root),
-                    CheckCommand::Summary => checks::summary::run(root),
+                    CheckCommand::Summary { headers, sync_headers } => {
+                        checks::summary::run_opts(root, sync_headers, headers)
+                    }
                     CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
                     CheckCommand::Fidelity {
                         slug,

@@ -219,13 +219,21 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
                 }
             }
         }
+        let children: BTreeSet<String> = dirs.iter().chain(files.iter()).cloned().collect();
         for (a, b) in &pairs {
-            if dirs.contains(a) && dirs.contains(b) {
+            if children.contains(a) && children.contains(b) {
                 hard.push(json!([rel, format!("并存：{a} 与 {b}")]));
             }
         }
     }
     (hard, warn)
+}
+
+fn check_l2(declared: &BTreeSet<String>, table: &BTreeSet<String>) -> (Vec<String>, Vec<String>) {
+    (
+        declared.difference(table).cloned().collect(),
+        table.difference(declared).cloned().collect(),
+    )
 }
 
 pub fn run(root: &Path) -> Envelope {
@@ -239,8 +247,7 @@ pub fn run(root: &Path) -> Envelope {
         Err(err) => return err_env(err),
     };
     let l1 = check_l1(root, &declared);
-    let l2_missing: Vec<String> = declared.difference(&table).cloned().collect();
-    let l2_extra: Vec<String> = table.difference(&declared).cloned().collect();
+    let (l2_missing, l2_extra) = check_l2(&declared, &table);
     let l3 = check_l3(root, &layout);
     let (l4, l4_warn) = check_l4(root, &layout);
     let hard = !l1.is_empty() || !l2_missing.is_empty() || !l2_extra.is_empty() || !l3.is_empty() || !l4.is_empty();
@@ -300,6 +307,120 @@ mod tests {
         let declared: std::collections::BTreeSet<String> = ["zh".to_string()].into_iter().collect();
         let bad = check_l1(&root, &declared);
         assert_eq!(bad, vec!["extra".to_string()]);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    fn repo_layout() -> Value {
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
+        load_layout(repo).expect("读仓库 layout.json 失败")
+    }
+
+    fn temp(tag: &str) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-layout-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        root
+    }
+
+    fn mk_spec(root: &Path, name: &str, children: &[&str]) {
+        let d = root.join("specs").join(name);
+        std::fs::create_dir_all(&d).unwrap();
+        for c in children {
+            let p = d.join(c);
+            if c.ends_with('/') {
+                std::fs::create_dir_all(p).unwrap();
+            } else {
+                std::fs::write(p, "").unwrap();
+            }
+        }
+    }
+
+    #[test]
+    fn declared_paths_cover_containers() {
+        let declared = declared_paths(&repo_layout());
+        for p in ["rules", "specs", "en", "html", "zh", ".github", "AGENTS.md"] {
+            assert!(declared.contains(p), "{p} 未声明");
+        }
+        for c in "abcdefghijklmnopqrstuvwxyz1".chars() {
+            assert!(!declared.contains(&c.to_string()));
+        }
+    }
+
+    #[test]
+    fn l2_identical_and_missing_extra() {
+        let a: BTreeSet<String> = ["rules".into(), "specs".into()].into_iter().collect();
+        assert_eq!(check_l2(&a, &a), (Vec::new(), Vec::new()));
+        let b: BTreeSet<String> = ["rules".into(), "tools".into()].into_iter().collect();
+        assert_eq!(check_l2(&a, &b), (vec!["specs".to_string()], vec!["tools".to_string()]));
+    }
+
+    #[test]
+    fn l4_canonical_passes() {
+        let root = temp("l4-canon");
+        mk_spec(&root, "001-demo", &["spec.md", "bin/", "results/", "notes.md"]);
+        let (hard, warn) = check_l4(&root, &repo_layout());
+        assert!(hard.is_empty(), "{hard:?}");
+        assert!(warn.is_empty(), "{warn:?}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn l4_missing_spec_flagged() {
+        let root = temp("l4-nospec");
+        mk_spec(&root, "001-demo", &["report.md"]);
+        let (hard, _) = check_l4(&root, &repo_layout());
+        assert!(hard.iter().any(|w| w.to_string().contains("缺 spec.md")), "{hard:?}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn l4_forbidden_tmp_flagged() {
+        let root = temp("l4-tmp");
+        mk_spec(&root, "001-demo", &["spec.md", "tmp/"]);
+        let (hard, _) = check_l4(&root, &repo_layout());
+        assert!(hard.iter().any(|w| w.to_string().contains("禁止子目录")), "{hard:?}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn l4_root_json_flagged_and_exception_allowed() {
+        let root = temp("l4-json");
+        mk_spec(&root, "001-demo", &["spec.md", "ledger.json"]);
+        let (hard, _) = check_l4(&root, &repo_layout());
+        assert!(
+            hard.iter().any(|w| w.to_string().contains("规格根不得放 JSON")),
+            "{hard:?}"
+        );
+        mk_spec(&root, "005-translation-campaign", &["spec.md", "ledger.json"]);
+        let (hard, _) = check_l4(&root, &repo_layout());
+        assert!(
+            !hard
+                .iter()
+                .any(|w| w.to_string().contains("005-translation-campaign/ledger.json")),
+            "{hard:?}"
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn l4_execution_log_pair_and_bad_dirname() {
+        let root = temp("l4-pair");
+        mk_spec(&root, "001-demo", &["spec.md", "execution-log.md", "execution-log/"]);
+        let (hard, _) = check_l4(&root, &repo_layout());
+        assert!(hard.iter().any(|w| w.to_string().contains("并存")), "{hard:?}");
+        mk_spec(&root, "script", &["x.md"]);
+        let (hard, _) = check_l4(&root, &repo_layout());
+        assert!(hard.iter().any(|w| w.to_string().contains("目录名不符")), "{hard:?}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn l4_unknown_subdir_warns_only() {
+        let root = temp("l4-warn");
+        mk_spec(&root, "001-demo", &["spec.md", "weird/"]);
+        let (hard, warn) = check_l4(&root, &repo_layout());
+        assert!(hard.is_empty(), "{hard:?}");
+        assert!(warn.iter().any(|w| w.to_string().contains("未知子目录")), "{warn:?}");
         let _ = std::fs::remove_dir_all(&root);
     }
 }

@@ -266,4 +266,27 @@ mod tests {
         );
         fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
+
+    #[test]
+    fn limits_for_specs_and_rule_paths() {
+        // 073-A3.1：对齐 `test_limits_for_paths`（规则文件专用阈值只认 rules/0X-*.md）。
+        assert_eq!(limits_for("specs/001-x/spec.md"), (LIMIT_LINES, LIMIT_BYTES));
+        assert_eq!(
+            limits_for("rules/05-ci-and-tools.md"),
+            (RULE_LIMIT_LINES, RULE_LIMIT_BYTES)
+        );
+        assert_eq!(limits_for("rules/adr/0005-目录重建.md"), (LIMIT_LINES, LIMIT_BYTES));
+    }
+
+    #[test]
+    fn repo_gate_clean() {
+        // 073-A3.1：对齐 `test_repo_gate_clean`——当前树不得有超限件。
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
+        let rows = scan(root).expect("扫描失败");
+        let violations: Vec<_> = rows
+            .into_iter()
+            .filter(|(path, lines, bytes)| !is_exempt(path) && over_limit(*lines, *bytes, limits_for(path)))
+            .collect();
+        assert!(violations.is_empty(), "{violations:?}");
+    }
 }

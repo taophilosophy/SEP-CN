@@ -22,7 +22,7 @@
 | 工具 | 职责 |
 | ---- | ---- |
 | `check_style.py` | **已删（2026-12-15 A3.1）**：体例检查迁 `sep check style`（curly-quotes、quote-spacing、bold-spacing、cjk-spacing、no-html、no-text-fence、no-asciiart、italic-cjk；`--connector-scan` 连接号形态告警） |
-| `check_summary.py` | SUMMARY 结构审计（条目解析、缺失文件、命名、重复）；硬错误退出码 1 |
+| `check_summary.py` | **已删（2026-12-15 A3.1）**：SUMMARY 结构审计与 H1 一致性迁 `sep check summary`（含 `--sync-headers`） |
 | `check_mulu_s.py` | 分类目录 ↔ SUMMARY 对应性检测；坏链/路径错/标题不一致为硬错误（退出码 1），覆盖缺口与重复收录仅报告 |
 | `check_terms.py` | **已删（2026-12-15 A3.1）**：术语一致性检查迁 `sep check terms`（登记册自洽硬错误、缺原文提醒、首现悬空、配对告警、`--docs` 核销、`--ledger`／`--check-ledger`） |
 | `check_junk.py` | 垃圾/产物入库门禁（ADR-0003 + ADR-0027）：扫描 git 跟踪清单，缓存、构建产物、系统杂物命中即退出码 1（`en/`、`yuanwen/` 已入库，不再判违规） |
@@ -34,7 +34,7 @@
 
 ```sh
 sep check style a/某词条.md                 # 译文体例预检
-python tools/check_summary.py                # 目录结构审计（门禁）
+sep check summary                          # 目录结构审计（门禁）
 python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 python tools/baseline_audit.py [slug...]     # 基线完整性（需本地 en/ 原始物）
 python tools/check_junk.py                   # 垃圾/产物入库门禁

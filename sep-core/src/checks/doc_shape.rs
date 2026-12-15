@@ -152,3 +152,138 @@ pub fn run(root: &Path) -> Envelope {
         "issues": issues,
     }))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::path::PathBuf;
+
+    fn temp(tag: &str) -> PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-docshape-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        root
+    }
+
+    fn put(path: &Path, text: &str) {
+        if let Some(parent) = path.parent() {
+            std::fs::create_dir_all(parent).unwrap();
+        }
+        std::fs::write(path, text).unwrap();
+    }
+
+    fn rules(issues: &[Value]) -> Vec<String> {
+        issues
+            .iter()
+            .filter_map(|i| i["rule"].as_str().map(str::to_string))
+            .collect()
+    }
+
+    #[test]
+    fn spec_only_card_ok() {
+        let root = temp("spec-only");
+        put(&root.join("specs/001-card/spec.md"), "# 卡\n");
+        assert!(check_specs(&root).is_empty());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn plan_only_ok_and_full_triple_ok() {
+        let root = temp("plan-full");
+        put(&root.join("specs/002-plan/spec.md"), "# 卡\n");
+        put(&root.join("specs/002-plan/plan.md"), "# 方案\n");
+        for n in ["spec", "plan", "tasks"] {
+            put(&root.join("specs/003-full").join(format!("{n}.md")), "# x\n");
+        }
+        assert!(check_specs(&root).is_empty());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn tasks_without_plan_rejected() {
+        let root = temp("tasks-no-plan");
+        put(&root.join("specs/004-bad/spec.md"), "# 卡\n");
+        put(&root.join("specs/004-bad/tasks.md"), "# 任务\n");
+        assert!(rules(&check_specs(&root)).contains(&"triple-incomplete".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_spec_rejected() {
+        let root = temp("no-spec");
+        put(&root.join("specs/005-bad/plan.md"), "# 方案\n");
+        assert!(rules(&check_specs(&root)).contains(&"spec-missing".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    fn scope_root(tag: &str, hand_scope: bool, criteria: &[&str], owner: &str, carrier: &str) -> PathBuf {
+        let root = temp(tag);
+        put(
+            &root.join("rules/09-test.md"),
+            if hand_scope { "applies_to: x\n" } else { "# 规则\n" },
+        );
+        put(&root.join("tools/check_a.py"), "# tool\n");
+        let crit = serde_json::to_string(criteria).unwrap();
+        put(
+            &root.join("rules/pipeline.json"),
+            &format!(
+                "{{\"nodes\":[{{\"id\":\"n1\",\"criteria\":{crit}}}],\"criteria_owner\":{owner},\"criteria_carrier\":{carrier}}}"
+            ),
+        );
+        root
+    }
+
+    #[test]
+    fn rule_scope_clean_ok() {
+        let root = scope_root("scope-clean", false, &["check_a"], r#"{"check_a":["n1"]}"#, "{}");
+        assert!(check_rule_scope(&root).is_empty(), "{:?}", check_rule_scope(&root));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_hand_scope_rejected() {
+        let root = scope_root("scope-hand", true, &["check_a"], r#"{"check_a":["n1"]}"#, "{}");
+        assert!(rules(&check_rule_scope(&root)).contains(&"hand-scope".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_owner_missing_rejected() {
+        let root = scope_root("scope-owner", false, &["check_a"], "{}", "{}");
+        assert!(rules(&check_rule_scope(&root)).contains(&"owner-missing".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_carrier_missing_rejected() {
+        let root = scope_root("scope-carrier", false, &["check_b"], r#"{"check_b":["n1"]}"#, "{}");
+        assert!(rules(&check_rule_scope(&root)).contains(&"carrier-missing".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_carrier_exception_ok() {
+        let root = scope_root(
+            "scope-ext",
+            false,
+            &["ext"],
+            r#"{"ext":["n1"]}"#,
+            r#"{"ext":{"kind":"external"}}"#,
+        );
+        assert!(check_rule_scope(&root).is_empty(), "{:?}", check_rule_scope(&root));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_orphan_owner_rejected() {
+        let root = scope_root(
+            "scope-orphan",
+            false,
+            &["check_a"],
+            r#"{"check_a":["n1"],"check_c":["n9"]}"#,
+            "{}",
+        );
+        assert!(rules(&check_rule_scope(&root)).contains(&"orphan-owner".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+}

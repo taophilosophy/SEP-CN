@@ -461,6 +461,49 @@ def _scan_stage_write_ban(tasks_dir=None, journal_dir=None):
     return bad
 
 
+def _rule_scope_issues():
+    """ST14 过渡实现（073-A3.1 第 15 批）：check_doc_shape.py 删件后、本文件删件前
+    保留同口径的作用域检查（手写 applies_to／owner 闭合／承载体存在）。"""
+    import json as _json
+    import re as _re
+
+    issues = []
+    rules_dir = os.path.join(ROOT, "rules")
+    if not os.path.isdir(rules_dir):
+        return issues
+    for name in sorted(os.listdir(rules_dir)):
+        if not _re.match(r"^0\d-.*\.md$", name):
+            continue
+        p = os.path.join(rules_dir, name)
+        with open(p, encoding="utf-8") as f:
+            head = "".join(f.readline() for _ in range(20))
+        if _re.search(r"(?mi)^\s*applies_to\s*:", head):
+            issues.append({"rule": "hand-scope", "detail": "%s 手写 applies_to" % name})
+    pj = os.path.join(rules_dir, "pipeline.json")
+    if not os.path.isfile(pj):
+        return issues
+    with open(pj, encoding="utf-8") as f:
+        pipe = _json.load(f)
+    owner = pipe.get("criteria_owner", {})
+    carrier = pipe.get("criteria_carrier", {})
+    used = set()
+    for node in pipe.get("nodes", []):
+        for c in node.get("criteria", []):
+            used.add(c)
+            if c not in owner:
+                issues.append({"rule": "owner-missing", "detail": "节点 %s 判据 %s 无 owner" % (node.get("id"), c)})
+    for c in owner:
+        if c == "note":
+            continue
+        if c not in used:
+            issues.append({"rule": "orphan-owner", "detail": "owner 键 %s 无节点引用" % c})
+        if c in carrier:
+            continue
+        if not os.path.isfile(os.path.join(ROOT, "tools", c + ".py")):
+            issues.append({"rule": "carrier-missing", "detail": "判据 %s 无承载体" % c})
+    return issues
+
+
 def _check_stage_track(pipe, reg, check_git=True):
     """ST1–ST14：阶段轨（063 ST1–ST9；064 AX15–AX19→ST10–ST14）。"""
     hits = []
@@ -744,10 +787,7 @@ def _check_stage_track(pipe, reg, check_git=True):
 
     # ---- ST14 规则作用域（AX19）----
     try:
-        sys.path.insert(0, ROOT)
-        from tools import check_doc_shape
-
-        scope_issues = check_doc_shape.check_rule_scope(ROOT)
+        scope_issues = _rule_scope_issues()
     except (ImportError, OSError, ValueError) as exc:
         scope_issues = [{"rule": "scope-check-error", "detail": str(exc)}]
     rec(

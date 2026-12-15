@@ -141,7 +141,145 @@ fn first_line(path: &Path) -> Option<String> {
     Some(text.split('\n').next().unwrap_or_default().to_string())
 }
 
+/// SUMMARY 正式条目行 → (title, path)；标题贪婪捕获到最后一个 `](`，兼容转义方括号。
+fn header_rows(text: &str) -> Vec<(String, String)> {
+    let re = Regex::new(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$").unwrap();
+    let mut out = Vec::new();
+    for raw in text.split('\n') {
+        let s = raw.trim_end_matches('\r');
+        if let Some(c) = re.captures(s) {
+            out.push((
+                c.get(1).map(|m| m.as_str()).unwrap_or_default().to_string(),
+                c.get(2).map(|m| m.as_str()).unwrap_or_default().to_string(),
+            ));
+        }
+    }
+    out
+}
+
+/// H1 与 SUMMARY 条目文字不一致清单；空标题返回 Err（对应 Python SystemExit）。
+fn header_mismatches(root: &Path, text: &str) -> Result<Vec<Mismatch>, String> {
+    let mut out = Vec::new();
+    for (title, path) in header_rows(text) {
+        if path == "../README.md" || is_alias(&title) {
+            continue;
+        }
+        let full = resolve(root, &path);
+        if !full.is_file() {
+            continue;
+        }
+        let Some(first) = first_line(&full) else {
+            continue;
+        };
+        if first.trim() == "---" {
+            continue;
+        }
+        let want = unescape_title(&title);
+        let have = first.trim_start_matches('#').trim().to_string();
+        if want.is_empty() {
+            return Err(path);
+        }
+        if want != have {
+            out.push(Mismatch {
+                path,
+                summary: want,
+                h1: have,
+            });
+        }
+    }
+    Ok(out)
+}
+
+fn rewrite_h1(root: &Path, rel: &str, want: &str) -> Result<(), String> {
+    let full = resolve(root, rel);
+    let base = fs::canonicalize(root).map_err(|e| format!("根不可读: {e}"))?;
+    let target = fs::canonicalize(&full).map_err(|e| format!("{} 不可读: {e}", full.display()))?;
+    if !target.starts_with(&base) {
+        return Err(format!("{} 越界", full.display()));
+    }
+    let raw = fs::read(&full).map_err(|e| e.to_string())?;
+    let bom = raw.starts_with(&[0xef, 0xbb, 0xbf]);
+    let body = if bom { &raw[3..] } else { &raw };
+    let text = String::from_utf8_lossy(body);
+    let nl = if text.contains("\r\n") { "\r\n" } else { "\n" };
+    let parts: Vec<&str> = text.split(nl).collect();
+    let mut out = format!("# {want}");
+    for part in parts.iter().skip(1) {
+        out.push_str(nl);
+        out.push_str(part);
+    }
+    let mut bytes = Vec::with_capacity(out.len() + 3);
+    if bom {
+        bytes.extend_from_slice(&[0xef, 0xbb, 0xbf]);
+    }
+    bytes.extend_from_slice(out.as_bytes());
+    fs::write(&full, bytes).map_err(|e| e.to_string())
+}
+
+/// `--sync-headers`：按 SUMMARY 条目文字改写 H1，写回后复算残差（rules/05 后置门）。
+fn sync_headers(root: &Path) -> Envelope {
+    let summary = root.join("zh").join("SUMMARY.md");
+    let Ok(text) = fs::read_to_string(&summary) else {
+        return Envelope::new("check.summary.sync", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
+    };
+    let mut synced = 0usize;
+    let mut changes = Vec::new();
+    for (title, path) in header_rows(&text) {
+        if path == "../README.md" || is_alias(&title) {
+            continue;
+        }
+        let full = resolve(root, &path);
+        if !full.is_file() {
+            continue;
+        }
+        let want = unescape_title(&title);
+        if want.is_empty() {
+            return Envelope::new("check.summary.sync", 3).with_errors(vec![Diagnostic::error(
+                "E_EMPTY_TITLE",
+                format!("SUMMARY 条目文字为空：{path}"),
+            )]);
+        }
+        let Some(have) = first_line(&full) else { continue };
+        if have.trim() == "---" {
+            continue;
+        }
+        let have = have.trim_start_matches('#').trim().to_string();
+        if want == have {
+            continue;
+        }
+        if let Err(err) = rewrite_h1(root, &path, &want) {
+            return Envelope::new("check.summary.sync", EXIT_VIOLATION)
+                .with_errors(vec![Diagnostic::error("E_WRITE", err)]);
+        }
+        synced += 1;
+        changes.push(json!({"path": path, "from": have, "to": want}));
+    }
+    let residual = header_mismatches(root, &text).map(|m| m.len()).unwrap_or(0);
+    let exit = if residual == 0 { EXIT_OK } else { EXIT_VIOLATION };
+    let mut envelope = Envelope::new("check.summary.sync", exit).with_data(json!({
+        "synced": synced,
+        "residual": residual,
+        "changes": changes,
+    }));
+    if residual > 0 {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_RESIDUAL",
+            format!("{residual} 处 H1 残差未归零"),
+        )]);
+    }
+    envelope
+}
+
 pub fn run(root: &Path) -> Envelope {
+    run_opts(root, false, false)
+}
+
+/// `headers_only`：只以 H1 一致性定退出码（Python `--headers`，CI 用）。
+pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
+    if sync {
+        return sync_headers(root);
+    }
     let summary_path = root.join("zh").join("SUMMARY.md");
     let Ok(text) = fs::read_to_string(&summary_path) else {
         return Envelope::new("check.summary", 2).with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
@@ -149,7 +287,6 @@ pub fn run(root: &Path) -> Envelope {
     let line_re = Regex::new(r"^\s*\*\s+(.*)$").unwrap();
     let title_re = Regex::new(r"\[([^]]*)\]").unwrap();
     let path_re = Regex::new(r"\]\(([^)]*)\)").unwrap();
-    let header_re = Regex::new(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$").unwrap();
     let func_start = Regex::new(r"^(and|of|in|on|to|for|with|is|are)\b").unwrap();
     let func_end = Regex::new(r"\b(and|or|of|in|on|to|for|with)$").unwrap();
 
@@ -200,44 +337,16 @@ pub fn run(root: &Path) -> Envelope {
         }
     }
 
-    // H1 一致性
-    let mut mismatch = Vec::new();
-    for raw in text.split('\n') {
-        let s = raw.trim_end_matches('\r');
-        let Some(caps) = header_re.captures(s) else {
-            continue;
-        };
-        let title = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
-        let path = caps.get(2).map(|m| m.as_str()).unwrap_or_default();
-        if path == "../README.md" || is_alias(title) {
-            continue;
-        }
-        let full = resolve(root, path);
-        if !full.is_file() {
-            continue;
-        }
-        let Some(first) = first_line(&full) else {
-            continue;
-        };
-        if first.trim() == "---" {
-            continue;
-        }
-        let want = unescape_title(title);
-        let have = first.trim_start_matches('#').trim().to_string();
-        if want.is_empty() {
+    // H1 一致性（与 --sync-headers 共用同一解析）
+    let mismatch = match header_mismatches(root, &text) {
+        Ok(rows) => rows,
+        Err(path) => {
             return Envelope::new("check.summary", 3).with_errors(vec![Diagnostic::error(
                 "E_EMPTY_TITLE",
                 format!("SUMMARY 条目文字为空：{path}"),
             )]);
         }
-        if want != have {
-            mismatch.push(Mismatch {
-                path: path.to_string(),
-                summary: want,
-                h1: have,
-            });
-        }
-    }
+    };
 
     // 别名片段
     let titles = load_baseline_titles(root);
@@ -394,7 +503,17 @@ pub fn run(root: &Path) -> Envelope {
         hard,
         ok: hard == 0,
     };
-    let exit = if hard == 0 { EXIT_OK } else { EXIT_VIOLATION };
+    let exit = if headers_only {
+        if report.h1_mismatch.is_empty() {
+            EXIT_OK
+        } else {
+            EXIT_VIOLATION
+        }
+    } else if hard == 0 {
+        EXIT_OK
+    } else {
+        EXIT_VIOLATION
+    };
     let mut envelope =
         Envelope::new("check.summary", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if hard > 0 {
@@ -415,5 +534,274 @@ mod tests {
     #[test]
     fn unescape_handles_brackets() {
         assert_eq!(unescape_title("\\[Abailard\\] *x*"), "[Abailard] *x*");
+    }
+
+    // 073-A3.1：对齐 `test_check_summary_counts/headers/nav.py` 的三组口径。
+
+    fn temp(tag: &str) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-summary-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        root
+    }
+
+    fn put(path: &Path, text: &str) {
+        if let Some(parent) = path.parent() {
+            std::fs::create_dir_all(parent).unwrap();
+        }
+        std::fs::write(path, text).unwrap();
+    }
+
+    fn data(root: &Path) -> serde_json::Value {
+        run(root).data
+    }
+
+    #[test]
+    fn counts_three_way_account() {
+        let root = temp("counts");
+        put(&root.join("README.md"), "# 首页\n");
+        put(&root.join("zh/a/a.md"), "# 词条 A\n");
+        put(&root.join("zh/a/b.md"), "# 词条 B\n");
+        put(&root.join("zh/guan-yu/guan-yu-sep.md"), "# 关于 SEP\n");
+        put(
+            &root.join("zh/SUMMARY.md"),
+            "* [首页](../README.md)\n\n* \\*分组标签\n  * [词条 A](a/a.md)\n  * [词条 B](a/b.md)\n\n\
+             * \\*偶然属性——见本质属性与偶然属性 accidental properties — see essential vs. accidental properties\n\n\
+             * [关于 SEP](guan-yu/guan-yu-sep.md)\n",
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let d = data(&root);
+        assert_eq!(d["entries"], 4);
+        assert_eq!(d["nav_groups"], 2);
+        assert_eq!(d["entries"].as_u64().unwrap() + d["nav_groups"].as_u64().unwrap(), 6);
+        assert_eq!(d["paths_by_top_dir"]["a"], 2);
+        assert_eq!(d["paths_by_top_dir"]["guan-yu"], 1);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    fn headers_root(tag: &str, summary_lines: &[&str]) -> std::path::PathBuf {
+        let root = temp(tag);
+        put(
+            &root.join("zh/SUMMARY.md"),
+            &format!("# Table of contents\n\n{}\n", summary_lines.join("\n")),
+        );
+        root
+    }
+
+    #[test]
+    fn headers_escaped_brackets_parse_in_full() {
+        let root = headers_root(
+            "headers-brackets",
+            &["* [格鲁派 Gelukpa \\[dge lugs pa\\] (Douglas Duckworth)](g/gelukpa.md)"],
+        );
+        put(
+            &root.join("zh/g/gelukpa.md"),
+            "# 格鲁派 Gelukpa [dge lugs pa] (Douglas Duckworth)\n",
+        );
+        let env = run_opts(&root, false, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(env.data["h1_mismatch"].as_array().unwrap().is_empty());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn headers_mismatch_is_hard_error() {
+        let root = headers_root(
+            "headers-mismatch",
+            &["* [知识的价值 The Value of Knowledge (Duncan Pritchard)](k/knowledge-value.md)"],
+        );
+        put(
+            &root.join("zh/k/knowledge-value.md"),
+            "# 知识的价值 knowledge, value of (Duncan Pritchard)\n",
+        );
+        let env = run_opts(&root, false, true);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["h1_mismatch"][0]["path"], "k/knowledge-value.md");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn headers_skip_alias_readme_placeholder_frontmatter() {
+        let root = headers_root(
+            "headers-skip",
+            &[
+                "* [\\*知识——见知识的价值 knowledge — see knowledge, value of](k/knowledge-value.md)",
+                "* [\\*知识 knowledge](../README.md)",
+                "* [首页](../README.md)",
+                "* [分类目录](../mu-lu-s.md)",
+            ],
+        );
+        put(
+            &root.join("zh/k/knowledge-value.md"),
+            "# 知识的价值 The Value of Knowledge\n",
+        );
+        put(&root.join("README.md"), "# 斯坦福哲学百科全书简体中文版\n");
+        put(&root.join("mu-lu-s.md"), "---\noutline: [1, 6]\n---\n");
+        let env = run_opts(&root, false, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn sync_rewrites_h1_idempotently() {
+        let root = headers_root(
+            "sync",
+            &["* [韩国佛教 Korean Buddhism (Lucy Hyekyung Jee)](k/korean-buddhism.md)"],
+        );
+        put(
+            &root.join("zh/k/korean-buddhism.md"),
+            "# 韩国佛教 Buddhism\n\n正文段落\n",
+        );
+        let env = run_opts(&root, true, false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["synced"], 1);
+        assert_eq!(env.data["residual"], 0);
+        let text = std::fs::read_to_string(root.join("zh/k/korean-buddhism.md")).unwrap();
+        assert_eq!(text, "# 韩国佛教 Korean Buddhism (Lucy Hyekyung Jee)\n\n正文段落\n");
+        let again = run_opts(&root, true, false);
+        assert_eq!(again.data["synced"], 0);
+        assert_eq!(again.data["residual"], 0);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    fn nav_root(tag: &str, rows: &[&str]) -> std::path::PathBuf {
+        let root = temp(tag);
+        put(&root.join("README.md"), "# 斯坦福哲学百科全书简体中文版\n");
+        put(&root.join("zh/a/a.md"), "# 词条 A\n");
+        put(&root.join("zh/SUMMARY.md"), &format!("{}\n", rows.join("\n")));
+        root
+    }
+
+    #[test]
+    fn linkless_nav_row_passes() {
+        let root = nav_root(
+            "nav-ok",
+            &[
+                "* [斯坦福哲学百科全书简体中文版](../README.md)",
+                "",
+                "## A",
+                "",
+                "* \\*分组标签",
+                "  * [词条 A](a/a.md)",
+            ],
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["nav_groups"], 1);
+        assert_eq!(env.data["empty_nav_groups"].as_array().unwrap().len(), 0);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn empty_nav_row_fails() {
+        let root = nav_root(
+            "nav-empty",
+            &[
+                "* [斯坦福哲学百科全书简体中文版](../README.md)",
+                "",
+                "## A",
+                "",
+                "* \\*空分组标签",
+                "* [词条 A](a/a.md)",
+            ],
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["empty_nav_groups"].as_array().unwrap().len(), 1);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn broken_link_still_unparsed() {
+        let root = nav_root(
+            "nav-broken",
+            &[
+                "* [斯坦福哲学百科全书简体中文版](../README.md)",
+                "",
+                "## A",
+                "",
+                "* [词条 A](a/a.md",
+            ],
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["unparsed"], 1);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn headers_mode_ignores_nav_rows() {
+        let root = nav_root(
+            "nav-headers",
+            &[
+                "* [斯坦福哲学百科全书简体中文版](../README.md)",
+                "",
+                "## A",
+                "",
+                "* \\*分组标签",
+                "  * [词条 A](a/a.md)",
+            ],
+        );
+        let env = run_opts(&root, false, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(env.data["h1_mismatch"].as_array().unwrap().is_empty());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn childless_alias_row_passes() {
+        let root = nav_root(
+            "nav-alias",
+            &[
+                "* [斯坦福哲学百科全书简体中文版](../README.md)",
+                "",
+                "## A",
+                "",
+                "* \\*某某——见词条 A some thing — see A",
+                "* [词条 A](a/a.md)",
+            ],
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["empty_nav_groups"].as_array().unwrap().len(), 0);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    fn alias_root(tag: &str, alias: &str) -> std::path::PathBuf {
+        let root = nav_root(
+            tag,
+            &[
+                "* [斯坦福哲学百科全书简体中文版](../README.md)",
+                "",
+                "## A",
+                "",
+                alias,
+                "* [词条 A](a/a.md)",
+            ],
+        );
+        put(
+            &root.join("baseline/entries.json"),
+            "{\"entries\":[{\"slug\":\"a\",\"title\":\"A Thing\"}]}",
+        );
+        root
+    }
+
+    #[test]
+    fn alias_fragment_gate_catches_truncation() {
+        let root = alias_root("alias-bad", "* \\*某某 thing of — see A");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["alias_fragments"].as_array().unwrap().len(), 1);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn alias_fragment_gate_passes_complete_title() {
+        let root = alias_root("alias-ok", "* \\*某某 A Thing — see A");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["alias_fragments"].as_array().unwrap().len(), 0);
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

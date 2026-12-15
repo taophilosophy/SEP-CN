@@ -267,6 +267,27 @@ def count_skeletons(journal_slugs=None, summary_paths=None, root=ROOT):
     }
 
 
+def _invariant_violations():
+    """账实违例（过渡，073-A3.1）：调 Rust `sep check taskfile`；二进制缺失即返回 None。"""
+    import shutil
+    import subprocess
+
+    exe = os.path.join(ROOT, "sep-core", "target", "release", "sep.exe")
+    if not os.path.isfile(exe):
+        exe = shutil.which("sep") or ""
+    if not exe:
+        return None
+    proc = subprocess.run(
+        [exe, "check", "taskfile", "--json"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    data = json.loads(proc.stdout or "{}").get("data") or {}
+    return data.get("violations") or []
+
+
 def main():
     per_letter, total_alias = load_summary()
     baseline = load_baseline()
@@ -298,14 +319,10 @@ def main():
     full = nodes | mand
     skel_stat = count_skeletons(journal_slugs=set(passed))
     # 账实一致性（specs/051）：清账不变量与过程记录不变量的违例数。只读引用
-    # check_taskfile_invariant.check，不重复实现判据；异常时降级为 None，
+    # Rust `sep check taskfile`，不重复实现判据；异常时降级为 None，
     # 不让进度生成本身因判官故障而失败。
     try:
-        if ROOT not in sys.path:
-            sys.path.insert(0, ROOT)
-        from tools.check_taskfile_invariant import check as _chk_invariant
-
-        inv = _chk_invariant(ROOT)
+        inv = _invariant_violations()
     except Exception:  # noqa: BLE001 —— 视图层不承担判据失败
         inv = None
     untracked = total_formal - len(passed)  # 全库正式词条中无 journal 记录者

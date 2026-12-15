@@ -239,4 +239,116 @@ mod tests {
     fn body_cjk_counts_only_cjk() {
         assert_eq!(body_cjk("abc 汉字 def 两字"), 4);
     }
+
+    // 073-A3.1：对齐 `test_check_taskfile_invariant.py` 的清账／过程记录不变量。
+
+    fn temp(tag: &str) -> PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-taskfile-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        root
+    }
+
+    fn mk(root: &Path, slug: &str, state: &str, cjk: usize, passes: &[&str], kind: &str, zh: bool) {
+        let letter = &slug[..1];
+        if zh {
+            let p = root.join(letter).join(format!("{slug}.md"));
+            fs::create_dir_all(p.parent().unwrap()).unwrap();
+            let body = format!("# 标题 Title (Author)\n\n{}\n", "学".repeat(cjk));
+            fs::write(p, body).unwrap();
+        }
+        let task = json!({
+            "slug": slug,
+            "state": state,
+            "kind": kind,
+            "zh_doc": format!("{letter}/{slug}.md"),
+            "steps": [],
+        });
+        let tp = root.join("tasks").join(letter).join(format!("{slug}.json"));
+        fs::create_dir_all(tp.parent().unwrap()).unwrap();
+        fs::write(tp, task.to_string()).unwrap();
+        let jp = root.join("journal").join(letter).join(format!("{slug}.ndjson"));
+        fs::create_dir_all(jp.parent().unwrap()).unwrap();
+        let body: String = passes
+            .iter()
+            .map(|n| format!("{}\n", json!({"type": "pass", "node": n})))
+            .collect();
+        fs::write(jp, body).unwrap();
+    }
+
+    fn rules(root: &Path) -> Vec<String> {
+        let env = run(root, false);
+        env.data["violations"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .filter_map(|v| v["rule"].as_str().map(str::to_string))
+            .collect()
+    }
+
+    #[test]
+    fn clean_entries_pass() {
+        let root = temp("clean");
+        mk(&root, "a-ok", "cleared", 0, &[], "retranslate", true);
+        mk(
+            &root,
+            "a-done",
+            "done",
+            800,
+            &["draft", "s1", "s2", "S3"],
+            "retranslate",
+            true,
+        );
+        assert!(rules(&root).is_empty(), "{:?}", rules(&root));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn cleared_but_bodied_detected() {
+        let root = temp("cleared-bodied");
+        mk(&root, "a-wip", "cleared", 500, &[], "retranslate", true);
+        assert!(rules(&root).contains(&"I1-cleared-but-bodied".to_string()));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn body_without_any_pass_detected() {
+        let root = temp("no-pass");
+        mk(&root, "a-nopass", "drafted", 500, &[], "retranslate", true);
+        assert!(rules(&root).contains(&"I2-body-without-pass".to_string()));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn skeleton_cleared_not_flagged() {
+        let root = temp("skeleton");
+        mk(&root, "a-skel", "cleared", 0, &[], "retranslate", true);
+        assert!(rules(&root).is_empty());
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn maintenance_doc_missing_separate_rule() {
+        let root = temp("maintenance");
+        mk(&root, "b-maint", "done", 0, &[], "glossary-maintenance", false);
+        assert_eq!(rules(&root), vec!["maintenance-doc-missing".to_string()]);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn translation_doc_missing_rule() {
+        let root = temp("zh-missing");
+        mk(&root, "c-gone", "done", 0, &[], "retranslate", false);
+        assert_eq!(rules(&root), vec!["zh-doc-missing".to_string()]);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn strict_mode_exit_code() {
+        let root = temp("strict");
+        mk(&root, "a-wip", "cleared", 500, &[], "retranslate", true);
+        assert_eq!(run(&root, false).exit_code, EXIT_OK);
+        assert_eq!(run(&root, true).exit_code, EXIT_VIOLATION);
+        let _ = fs::remove_dir_all(&root);
+    }
 }

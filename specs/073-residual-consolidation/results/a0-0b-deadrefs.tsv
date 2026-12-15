@@ -3,8 +3,13 @@ baseline/term-concepts.md	6	tools/check_term_concepts.py	待 A3.5 改写为 sep 
 journal/README.md	13	tools/journal_view.py	待 A3.5 改写为 sep 等价命令	* 派生视图：`python tools/journal_view.py`（只读，不写文件）。
 journal/README.md	9	tools/journal_migrate.py	待 A3.5 改写为 sep 等价命令	* 本目录由 `tools/journal_migrate.py`（一次性迁移，ADR-0068 W1）生成；后续推进由 `tools/journal_ops.py` 写入（W3 起）。
 journal/README.md	9	tools/journal_ops.py	待 A3.5 改写为 sep 等价命令	* 本目录由 `tools/journal_migrate.py`（一次性迁移，ADR-0068 W1）生成；后续推进由 `tools/journal_ops.py` 写入（W3 起）。
+rules/01-repository-structure.md	132	tools/check_doc_size.py	待 A3.5 改写为 sep 等价命令	* 门禁 `python tools/check_doc_size.py`（本地与 `checks.yml`）；SEP 词条本体不在管辖内。
 rules/01-repository-structure.md	15	tools/gen_en_summary.py	待 A3.5 改写为 sep 等价命令	| `.gitbook.yaml` | GitBook 空间内容配置（ADR-0056）：根层一份对应中文空间（`summary: zh/SUMMARY.md`）；`en/.gitbook.yaml` 对应英文空间，其 `structure
+rules/01-repository-structure.md	67	tools/check_layout.py	待 A3.5 改写为 sep 等价命令	> 上表与 `rules/layout.json` 同源：路径集合由 `tools/check_layout.py` 的 L2 谓词双向核对（缺一或多一即红，ADR-0067）。新增根级条目须先登记 layout.json 并走 ADR。
 rules/01-repository-structure.md	71	tools/check_junk.py	历史注记（保留）	根目录是**可枚举的契约面**：只允许登记在 `tools/check_junk.py` 的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档
+rules/01-repository-structure.md	83	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	* **改标题只改 `zh/SUMMARY.md` 一处**；各文件 H1 必须与条目文字一致，本地门禁与 CI 用同一检查器 `tools/check_summary.py` 实拦；改后跑 `python tools/check_summ
+rules/01-repository-structure.md	83	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	* **改标题只改 `zh/SUMMARY.md` 一处**；各文件 H1 必须与条目文字一致，本地门禁与 CI 用同一检查器 `tools/check_summary.py` 实拦；改后跑 `python tools/check_summ
+rules/01-repository-structure.md	86	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	* 别名词条行（含 `— see`）左侧英文必须写目标词条的**完整标题**（`baseline/entries.json` 的 `title`），不得留截断片段（`in biology`、`and informed consent`）或索
 rules/02-style.md	122	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	上表之外，以下条款给出可判定阈值与 A 批实译判例；机检部分由 `tools/check_prose.py` 预检（告警级，登记见 [05](05/index.md)）。告警逐条人工判断后修改或豁免，机器不替代逐句校对：
 rules/02-style.md	157	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* 本地预检：`python tools/check_style.py <路径>...`（规则：curly-quotes、quote-spacing、bold-spacing、cjk-spacing、no-html、no-text-fenc
 rules/02-style.md	158	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* 连接号形态预检（告警级，ADR-0041）：`python tools/check_style.py <路径>... --connector-scan`——数字区间连接号三形核查（GB/T 15834 §4.13），warnings 不
@@ -27,6 +32,7 @@ rules/05/ci-workflows.md	36	tools/roundtrip_drift.py	待 A3.5 改写为 sep 等�
 rules/05/index.md	23	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* 新增门禁/工具时：先改 `sep-core/src/checks/all.rs` 的 `gates()`（`sep check --list-gates` 是唯一事实源，CI 矩阵自动跟随），再在 [tools.md](tools.md
 rules/05/index.md	25	tools/check_v2.py	待 A3.5 改写为 sep 等价命令	* 流程 v2 校验（T172–T175）：`tools/check_v2.py` 聚合 TBX、风险矩阵、模型登记、评分卡、治理与 T175 清单六项，已入 `check_all` GATES；子工具见 [tools.md](tools.
 rules/05/judgment-rights.md	20	tools/check_all.py	待 A3.5 改写为 sep 等价命令	* **升门四件套登记（rules/08 §14，specs/040 F-10）**：每条门禁的机检谓词、预期命中数、幂等证明与一行回退登记于 `tools/check_all.py` 的 GATES 注释块；新增门禁的 PR 须附首次全量
+rules/06-governance.md	11	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	| 目录结构与标题 | `zh/SUMMARY.md` | 各文件 H1（CI 同步，别名行不覆盖）；`tools/check_summary.py` |
 rules/06-governance.md	12	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
 rules/06-governance.md	17	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	| 文档任务状态 | `tasks/<首字母>/<slug>.json` | `tools/task_ops.py show` |
 rules/06-governance.md	43	tools/clean.py	待 A3.5 改写为 sep 等价命令	6. **`script/` 为个人草稿区** （gitignore），一次性脚本与临时日志放这里；沉淀为正式工具的脚本移入 `tools/` 并登记 README；`script/tmp/` 临时文件用 `tools/clean.py` 
@@ -36,8 +42,11 @@ rules/07-academic-norms.md	3	tools/check_academic.py	待 A3.5 改写为 sep 等�
 rules/07-academic-norms.md	58	tools/check_terms.py	待 A3.5 改写为 sep 等价命令	| rv-01 术语校 | `python tools/check_terms.py --docs <路径>` 0 硬错误（登记册自洽；告警留 evidence）；逐条对照两登记册核验正文用词（ADR-0043） |
 rules/07-academic-norms.md	59	tools/check_math_zh.py	待 A3.5 改写为 sep 等价命令	| rv-02 审计已译 | `python tools/check_math_zh.py <路径>` 0 硬错误（默认档；strict 升档留 rv-09/sg-03）；三向比对记录、密度统计与脚注键位配对核验入 evidence（ADR
 rules/09-process-standard.md	131	tools/check_pairs.py	待 A3.5 改写为 sep 等价命令	四方对照表钉死于 [specs/004 §五](../specs/004-engineering-doctrine/spec.md)（MQM 维 × A–D 类 × Critical/Major/Minor × 译者–R5 成因）；任何会话
+rules/09-process-standard.md	92	tools/check_doc_shape.py	待 A3.5 改写为 sep 等价命令	* **机检**：`python tools/check_doc_shape.py`；正反例 `tools/tests/test_doc_shape.py`。
+rules/09-process-standard.md	92	tools/tests/test_doc_shape.py	待 A3.5 改写为 sep 等价命令	* **机检**：`python tools/check_doc_shape.py`；正反例 `tools/tests/test_doc_shape.py`。
 rules/10-standards-clauses.md	48	tools/check_style.py	待 A3.5 改写为 sep 等价命令	**机检子集**（只有这四类进机检，其余为人工复核）：8.1→`cjk-spacing`、8.2→`quote-spacing`、5.8.2→`curly-quotes`、5.12.2／12.2.2→`connector-form`。新增机
 rules/10-standards-clauses.md	90	tools/qa_sample.py	待 A3.5 改写为 sep 等价命令	* 抽样：`python tools/qa_sample.py <zh-doc>`；H2 分层、每层≥1 段、总量≥max(20, 10%)、`sha256(slug+段序号)` 定序；任一样本 Critical 即转全量复核。
+rules/README.md	161	tools/check_summary.py	待 A3.5 改写为 sep 等价命令	* 改标题 → 只改 `zh/SUMMARY.md`，再跑 `python tools/check_summary.py --sync-headers` 同步 H1；门禁与 CI 同器实拦，CI 不写回（[01](01-repository
 rules/README.md	167	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* 引号、空格、表格格式 → 按 [02](02-style.md)，机器可判部分用 `tools/check_style.py` 预检。
 rules/README.md	173	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	* 根目录出现散件/未知目录 → 迁 `script/`（本地草稿）、`state/`（运行态）或 `specs/<NNN>-*/bin|results/`（入库凭证）；根目录白名单见 [01](01-repository-structur
 rules/reference/ci-hui-biao-fu-he-bao-gao.md	125	tools/check_terms.py	待 A3.5 改写为 sep 等价命令	同期他会话上线 `tools/check_terms.py`（specs/002，CI 侧译法集合比对门禁），与本工具形成双门禁分工：其强在中文译法集合与登记册自洽，本工具强在英文键归一与结构检查；协作中发现并修复登记簿人名表缺裁定日期列（
