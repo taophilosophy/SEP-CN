@@ -311,3 +311,121 @@ pub fn verify(root: &Path, manifest_path: &str) -> Envelope {
     }
     env
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-merkle-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn tree_root_single_pair_and_promotion() {
+        // 空集合：sha256("") 固定值
+        let (root, promoted) = tree_root(&[]);
+        assert_eq!(root, "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855");
+        assert!(promoted.is_empty());
+        // 单叶：根＝叶
+        let leaf = "aa".repeat(32);
+        let (r, p) = tree_root(&[leaf.clone()]);
+        assert_eq!(r, leaf);
+        assert!(p.is_empty());
+        // 双叶：父＝sha256(hex32(a)‖hex32(b))
+        let (r2, p2) = tree_root(&[leaf.clone(), leaf.clone()]);
+        let mut h = Sha256::new();
+        h.update(hex32(&leaf));
+        h.update(hex32(&leaf));
+        assert_eq!(r2, format!("{:x}", h.finalize()));
+        assert!(p2.is_empty());
+        // 三叶：奇节点提升记入 promoted
+        let (_, p3) = tree_root(&[leaf.clone(), leaf.clone(), leaf.clone()]);
+        assert_eq!(p3, vec![leaf]);
+    }
+
+    #[test]
+    fn sorted_rows_are_byte_order_stable() {
+        let rows = vec![
+            ("b/z".to_string(), "x".to_string(), 1),
+            ("a/b".to_string(), "y".to_string(), 2),
+            ("a/a".to_string(), "z".to_string(), 3),
+        ];
+        let sorted = sorted_rows(rows);
+        assert_eq!(
+            sorted.iter().map(|r| r.0.as_str()).collect::<Vec<_>>(),
+            vec!["a/a", "a/b", "b/z"]
+        );
+    }
+
+    #[test]
+    fn build_and_verify_roundtrip_for_tree_form() {
+        let root = unique("ok");
+        write(&root, "data/a.txt", "alpha");
+        write(&root, "data/sub/b.txt", "beta");
+        let env = build(&root, &["data".to_string()], "tree", Some("out/manifest.json"));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["count"], 2);
+        assert!(root.join("out/manifest.json").is_file());
+        let verified = verify(&root, "out/manifest.json");
+        assert_eq!(verified.exit_code, EXIT_OK, "{:?}", verified.data);
+        assert_eq!(verified.data["root_ok"], true);
+        // 改内容 → 校验红且定位首个分歧
+        write(&root, "data/a.txt", "ALPHA!");
+        let verified = verify(&root, "out/manifest.json");
+        assert_eq!(verified.exit_code, EXIT_VIOLATION);
+        assert_eq!(verified.data["first_diff"], "data/a.txt");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn build_flat_and_set_forms_and_error_paths() {
+        let root = unique("forms");
+        write(&root, "d/x", "1");
+        let flat = build(&root, &["d".to_string()], "flat", None);
+        assert_eq!(flat.exit_code, EXIT_OK);
+        let set = build(&root, &["d".to_string()], "set", None);
+        assert_eq!(set.exit_code, EXIT_OK);
+        assert_ne!(flat.data["root"], set.data["root"]);
+        // 未知 form
+        let env = build(&root, &["d".to_string()], "bogus", None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        // 缺目录
+        let env = build(&root, &["nope".to_string()], "tree", None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        // --dir 含 ..
+        let env = build(&root, &["../x".to_string()], "tree", None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        // --out 含 ..
+        let env = build(&root, &["d".to_string()], "tree", Some("../m.json"));
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn verify_reports_missing_and_bad_manifest() {
+        let root = unique("verify");
+        let env = verify(&root, "../m.json");
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = verify(&root, "no.json");
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        write(&root, "bad.json", "not json");
+        let env = verify(&root, "bad.json");
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}
