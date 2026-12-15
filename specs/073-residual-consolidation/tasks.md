@@ -234,4 +234,6 @@
 
 > 2026-12-15 rev 29：**A3.1 第 16 批（baseline／biblio／grammar／fetch 四分析器）**——`baseline_audit`（双账哈希）、`biblio_audit`（三探针）、`grammar_audit`（G-5／G-7 与误报白名单）、`fetch_audit`（引用闭包）删件；新增 Rust 测试 11 例（grammar 4、biblio 4、parser 引用闭包 3），其中 `test_six_axis`／`test_axis_gap_cases` 的语法轴断言随迁后移除。全量 parity：baseline 三件与 Python 除 `at` 时间戳外**逐字段全等**；biblio 全库除 `ran_at` 外全等；grammar／fetch 由 golden 两例覆盖。`pipeline.json` 增 `fetch_audit`（rust／hard，ex-01 gate_owner）与 `grammar_audit`（rust／warn，rv-05）承载体；`AGENTS.md` 抓取完整性条款改指 `sep fetch audit`。`tools/*.py` 81→74、tests 35→32、台账已删 116→123。
 
+> 2026-12-15 rev 30：**A3.1 第 17 批（check_en_patches／check_qa_scorecard／check_stages）**——三器删件：en patches 15 例（池缺失／空池／INDEX／可逆／文件域／探针／篡改）迁 `yuanwen::patches`（20 例）；qa 计分新增 `score`／`score_file` 与 `sep check v2 --score`（11 例，与 Python 逐字段全等）；stages 拆 `evaluate` 并移植 S1／S2／S5／S6／S7 与 ST3／ST4／ST8 共 13 例反例（17 例全绿），**补真实缺口**：ST5 未查 marks 源文件未提交改动（新增 `mark_git_bad`，脏改即红）。`pipeline.json` 增 `check_en_patches` 承载体（rust／hard）；`en_patch_lib.py` 保留（yuanwen.py 消费），离线体检由 `sep check en-patches` 承接。`tools/*.py` 74→68、tests 32→29、台账已删 123→129；`sep check --all` 27/27、`golden --all` 53/53、`cargo test` 791 passed、clippy 0、fmt 0；Python 376 OK（2 skipped）。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
