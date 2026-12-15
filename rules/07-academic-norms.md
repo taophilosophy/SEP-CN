@@ -57,7 +57,7 @@
 | tr-03 一校 | 逐节核对版本事实行、引注与文献条目（对照 `en/`/`html/` 逐条搬运，留凭证） |
 | rv-01 术语校 | `python tools/check_terms.py --docs <路径>` 0 硬错误（登记册自洽；告警留 evidence）；逐条对照两登记册核验正文用词（ADR-0043） |
 | rv-02 审计已译 | `python tools/check_math_zh.py <路径>` 0 硬错误（默认档；strict 升档留 rv-09/sg-03）；三向比对记录、密度统计与脚注键位配对核验入 evidence（ADR-0040/0043） |
-| rv-09 三校 | `python tools/check_academic.py --docs <路径> --strict` 0 硬错误；`check_style.py` 照旧 |
+| rv-09 三校 | `sep check academic --docs <路径> --strict` 0 硬错误；`sep check style` 照旧 |
 | sg-03 终审 | 复核结构完整性；CI 全绿（含 check_academic）为验收线；仅用户显式指定的会话执行（ADR-0054），未指定时停 sg-02_checked |
 
 ## 缺陷分类与处置（2026-11-15 自散页《翻译工程标准》S5 折叠收编）
@@ -73,6 +73,6 @@
 
 ## 检查
 
-* 全库门禁：`python tools/check_academic.py`（词条文档 + 任务版本钉）；定点：`--docs <路径>...`；`--strict` 把告警升为硬错误。疑似中国文献条目定位：`python tools/biblio_audit.py <slug>...`（[ADR-0011](adr/0011-引文原文语言与中文文献翻译.md)）。
+* 全库门禁：`sep check academic`（词条文档 + 任务版本钉）；定点：`--docs <路径>...`；`--strict` 把告警升为硬错误。疑似中国文献条目定位：`python tools/biblio_audit.py <slug>...`（[ADR-0011](adr/0011-引文原文语言与中文文献翻译.md)）。
 * 存根词条（仅 H1，非空行 ≤10）与别名/占位词条不适用结构类检查。
 * 检查器只报告不修复；修复由译文会话按报告执行，修弱势方。

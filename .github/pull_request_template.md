@@ -12,7 +12,7 @@
 
 ## 证据
 
-- [ ] `python tools/check_all.py`（或相关 `sep check <gate>`）
+- [ ] `sep check --all`（或相关 `sep check <gate>`）
 - [ ] `cargo test --locked`
 - [ ] `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`
 - [ ] `cargo deny check`

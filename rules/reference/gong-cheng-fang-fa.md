@@ -91,8 +91,8 @@ v3 新增三查（首跑 22 条，精化后全部处置）：
 ## S7 质量门命令
 
 ```sh
-# 一键全量质量门（mu-lu-s 检测 + tasks/*.json 合法性 + markdownlint；词汇表 lint 随 ADR-0036 退役）
-python tools/check_all.py
+# 一键全量质量门（门禁清单以 sep check --list-gates 为准）
+sep check --all
 
 # 单项
 python tools/check_terms.py           # 两登记册一致性门禁（CI 已接入，他会话维护）

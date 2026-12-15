@@ -11,7 +11,7 @@ use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 const HEADER: &str = "# 规格目录索引\n\n\
-<!-- 本文件由 `tools/spec_index.py` 生成，不手改；门禁 check_layout 的 L3 以此文件为 specs 的索引。 -->\n\n\
+<!-- 本文件由 `sep specs index` 生成，不手改；门禁 check_layout 的 L3 以此文件为 specs 的索引。 -->\n\n\
 容器 schema 见 `rules/layout.json` 的 `specs_container`：必需 `spec.md`；\
 禁止 `tmp/`、`__pycache__/`；规格根不得放 JSON（`results/` 承载）；\
 `execution-log.md` 与 `execution-log/` 二选一。\n\n\

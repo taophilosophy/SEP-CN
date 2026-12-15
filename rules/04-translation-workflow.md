@@ -1,6 +1,6 @@
 # 翻译与三审三校流程
 
-本规则展开宪法第 IV 条（流程先行）与第 VI 条（体例即契约），落地 `specs/001-sep-sync-pipeline/spec.md` 的 FR-011/012/013。全流程的过程架构、信息项五属性与符合性自检见 [09](09-process-standard.md)（ADR-0044）。任务状态的机器可判定载体是 `tasks/` 下的 JSON 文档任务（协议见 `tasks/README.md`，操作用 `python tools/task_ops.py`）。
+本规则展开宪法第 IV 条（流程先行）与第 VI 条（体例即契约），落地 `specs/001-sep-sync-pipeline/spec.md` 的 FR-011/012/013。全流程的过程架构、信息项五属性与符合性自检见 [09](09-process-standard.md)（ADR-0044）。任务状态的机器可判定载体是 `tasks/` 下的 JSON 文档任务（协议见 `tasks/README.md`，操作用 `sep task`）。
 
 > **机检为筛、人审为判**（[ADR-0070](adr/0070-机检为筛人审为判.md)，2026-11-18 全流程原则）：一切机检/自动判据（B0/B1、`check_*`、`--gate`/`--strict`、CI）定位是**全量初筛**，缩小人审范围；**人审是唯一裁判**。任何环节不得以“机检全绿”替代人审或表述为“已验证”；人审（rv-01 三轴复核、rv-02 逐段、rv-09 校读、sg 链（终审））须覆盖 ADR-0070 附录的机检盲区清单。
 
@@ -131,7 +131,7 @@
 sg-03 终审**必须由用户显式指定会话进行，否则不进行 sg-03**：
 
 * **默认停 sg-02_checked**：sg-02 完成即止，任何会话不得自行推进 sg-03_checked；done 相应冻结（done 的前置仍是 sg-03_checked，不因本裁定放宽）。
-* **进入方式**：仅当用户在会话中显式指定该会话执行终审（指明范围——件或批次），该会话方可对指定范围执行 `python tools/task_ops.py advance <slug> --step sg-03 --mandate "<用户指定记录：何时/何范围>"`；`--mandate` 必填（机检硬门，缺失即拒），step 记录留 `mandate` 字段，收工审计核对指定记录与用户当轮发言对得上。
+* **进入方式**：仅当用户在会话中显式指定该会话执行终审（指明范围——件或批次），该会话方可对指定范围执行 `sep task advance <slug> --step sg-03 --mandate "<用户指定记录：何时/何范围>"`；`--mandate` 必填（机检硬门，缺失即拒），step 记录留 `mandate` 字段，收工审计核对指定记录与用户当轮发言对得上。
 * **指定不继承**：指定只在被指定的会话与范围内有效，下一次终审须重新指定；工具无法自证会话身份，指定记录的真实性属审计面（与 ADR-0051 `--upstream-sync` 凭证审计同构）。
 * **既有门不变**：复核独立性（上文）与学术挂钩（`check_academic --strict`，[07](07-academic-norms.md)）在 sg-03 照常机检；终审 actor 分离为硬门（ADR-0093），冷置不再替代分离。
 * **不追溯**：已 done 件维持 done；在途件停 sg-02_checked 等待指定，或经 ADR-0043 `revert-state` 受控回退重走复核。
@@ -146,15 +146,15 @@ sg-03 终审**必须由用户显式指定会话进行，否则不进行 sg-03**�
 
 已 done 词条经通读判为文言或半文半白（[02](02-style.md)“语体与文风”）的，**不修补、不以旧译为底稿**：
 
-1. `python tools/task_ops.py reopen <slug> --actor <执行者> --reason <原因>`：done 打回 pending，旧 steps 保留为历史；
-2. `python tools/task_ops.py clear <slug>`：正文置空至 H1（基线 gate 照常）；
+1. `sep task reopen <slug> --actor <执行者> --reason <原因>`：done 打回 pending，旧 steps 保留为历史；
+2. `sep task clear <slug>`：正文置空至 H1（基线 gate 照常）；
 3. 按重译流程重新初译（tr-02）；旧账本只作历史凭证，新初译稿必须新建账本，不得沿用旧 step2。
 
 ### 上游更新引发的置空返工（ADR-0050，2026-11-15 用户裁定）
 
 已 done 词条因上游实质修订（真漂移、compare 变更文件在案）被 reopen 的，**同语体返工流程：置空仅留 H1、按新源全量重译，不以旧译为底稿**：
 
-1. `python tools/task_ops.py reopen <slug> --actor <执行者> --reason <原因> --clear`（ADR-0050 原子两步：reopen→clear，clear 的基线 gate 照常）；
+1. `sep task reopen <slug> --actor <执行者> --reason <原因> --clear`（ADR-0050 原子两步：reopen→clear，clear 的基线 gate 照常）；
 2. `compare/<slug>.json` 变更文件降级为重译时的**审读辅助**（知道上游改了什么），不再是逐段补丁指令；`changes:` 证据要求保留；
 3. 边界：在途件（tr-02_checked…sg-03_checked，含 rv-02_checked）遇上游实质修订经 `reopen --upstream-sync` 打回置空重译（ADR-0051 sg-03 四闸；原“rv-02_checked 不适用＋派工单 A2 流水吸收”边界随 ADR-0050 边界一作废）；换血重发件（上游同 slug 新写）的 H1 作者行经 SUMMARY↔H1 同步机制随新译落成更新，不单独改 H1。
 

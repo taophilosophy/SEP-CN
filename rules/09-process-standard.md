@@ -55,7 +55,7 @@
 | QA lead | C | C | I | C | R/A | C | C | R |
 | AI／数据 steward | C | C | C | I | I | I | C | C |
 
-**能力记录**（ISO 17100 3.1.3–3.1.7）：任务 JSON 的 `competences[actor]` 逐人登记 `qualification`／`experience`／`domain`／`training` 四项，均为必填；`sg-01`／`sg-02`／`sg-03` 推进前由 `task_ops.py` 校验，缺项即拒。登记命令：`python tools/task_ops.py competence <slug> --actor <actor> --qualification ... --experience ... --domain ... --training ...`。
+**能力记录**（ISO 17100 3.1.3–3.1.7）：任务 JSON 的 `competences[actor]` 逐人登记 `qualification`／`experience`／`domain`／`training` 四项，均为必填；`sg-01`／`sg-02`／`sg-03` 推进前由 `sep task` 校验，缺项即拒。登记命令：`sep task competence <slug> --actor <actor> --qualification ... --experience ... --domain ... --training ...`。
 
 **独立性**：tr-02、sg-01、sg-02、sg-03 的 actor 两两不同；领域审校与校对独立于译者；`sg-01`／`sg-02` 与初译同人的 V01 偏离已撤销（`rules/standards.json` 不再登记），冷置／密度补偿不适用于任何审校环节。
 
@@ -67,7 +67,7 @@
 * QE／COMET 只作分流，不作发布门。
 * 风险分级见 `rules/risk-matrix.json`：A 人工为主，B full PE，C 仅内部。
 * 模型／提示／参数登记见 `baseline/model-registry.json`；模型或提示变更须重跑固定样本与评分卡。
-* 校验：`python tools/check_risk_matrix.py`、`python tools/check_model_registry.py`。
+* 校验：`sep check v2`（聚合六子检查器，含风险分级矩阵与模型／提示登记校验）。
 
 ## 3. 信息项规范（15289 对齐）
 
@@ -133,13 +133,13 @@
 ## 5. 度量与测量过程（ISO/IEC 15939）
 
 * 测量三要素应成对登记：**指标—数据源—判定阈值**。已运行指标：门禁硬错误数（check_all，门禁清单以 `--list-gates` 为准）、灭错率候选（校对规程 75%/75%/≤1‱ 模型）、差错率候选（CY/T 266 四档）、密度统计（破折号/“一个”/AI 词）。
-* 评分卡与抽样（T173）：`rules/qa-scorecard.json`；计分 `python tools/check_qa_scorecard.py --score <findings>`；抽样 `python tools/qa_sample.py <zh-doc>`；评估者登记 `rules/evaluator-registry.json`。
+* 评分卡与抽样（T173）：`rules/qa-scorecard.json`；计分 `python tools/check_qa_scorecard.py --score <findings>`；抽样 `sep qa-sample <zh-doc>`；评估者登记 `rules/evaluator-registry.json`。
 * 新指标入 rules/05 登记表并声明：数据源（哪份信息项）、采集命令、阈值来源（标准条款或基线报告）；无阈值来源的指标只报告不判定。
 * 量化验收线研究（specs/028 校者）产出基线报告后方可立判定阈值；不以无基线的阈值设门。
 
 ### 5.1 记录、归档、度量与 AI 治理（T174／ADR-0096）
 
-* **归档包**：`rules/archive-schema.json` 定 spec／source／tbx／model／review／scorecard／editing／release 八类；`results/t174-archive-template.json` 为项目级示例；每件须有 path／sha256／date／owner／status，缺项即红；校验 `python tools/check_governance.py`。
+* **归档包**：`rules/archive-schema.json` 定 spec／source／tbx／model／review／scorecard／editing／release 八类；`results/t174-archive-template.json` 为项目级示例；每件须有 path／sha256／date／owner／status，缺项即红；校验 `sep check v2`。
 * **留存**：`rules/retention.json` 定八类记录的留存期限、销毁条件、访问级别与责任人；永久留存，销毁只走 ADR；对齐 ISO 15489-1／GB/T 26162。
 * **度量**：`rules/metrics-baseline.json` 定 Critical、出版差错率（1/10000）、Major／Minor 密度、返工率、PE 工时、审校一致性、发布后勘误、周期成本八项；`pending_pilot` 时 baseline／threshold 均为 null，先测基线再定阈值。
 * **AI 治理**：`rules/ai-governance.json` 定风险登记、影响评估、模型变更回归、供应商与数据条款、事件处理；对齐 ISO/IEC 42001／23894；不设公开 AI 披露。
