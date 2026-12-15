@@ -3,13 +3,13 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 118,
-  "nontest": 62,
+  "total": 114,
+  "nontest": 60,
   "golden": 2,
-  "tests": 54,
-  "deleted": 79,
+  "tests": 52,
+  "deleted": 83,
   "rust": {
-   "ported": 43,
+   "ported": 41,
    "partial": 3,
    "missing": 4,
    "retire": 12
@@ -19,12 +19,12 @@
    "T032": 3,
    "T033": 7,
    "T034": 10,
-   "T035": 18,
+   "T035": 16,
    "T036": 4,
    "T037": 5,
    "T038": 3,
    "T039": 5,
-   "T040": 56,
+   "T040": 54,
    "T041": 1
   }
  },
@@ -503,7 +503,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep audit cite",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "f666ff987",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/clean.py",
@@ -779,7 +781,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep audit logic",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "f666ff987",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/mandatory_backfill.py",
@@ -1495,7 +1499,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "f666ff987",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_clean.py",
@@ -1707,7 +1713,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "f666ff987",
+   "deleted_date": "2026-12-15"
   },
   {
    "path": "tools/tests/test_mandatory_backfill.py",
@@ -2188,7 +2196,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 118,
-  "deleted_entries": 79
+  "tracked": 114,
+  "deleted_entries": 83
  }
 }

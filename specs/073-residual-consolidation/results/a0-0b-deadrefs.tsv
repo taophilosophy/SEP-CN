@@ -32,6 +32,7 @@ rules/05/tools.md	113	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	pyth
 rules/06-governance.md	12	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
 rules/06-governance.md	17	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	| 文档任务状态 | `tasks/<首字母>/<slug>.json` | `tools/task_ops.py show` |
 rules/06-governance.md	43	tools/clean.py	待 A3.5 改写为 sep 等价命令	6. **`script/` 为个人草稿区** （gitignore），一次性脚本与临时日志放这里；沉淀为正式工具的脚本移入 `tools/` 并登记 README；`script/tmp/` 临时文件用 `tools/clean.py` 
+rules/07-academic-norms.md	25	tools/cite_audit.py	待 A3.5 改写为 sep 等价命令	* 判据全文与清单模型见 `specs/060-six-axis-quality-gates/checklists/q1-cite.md`（C-1…C-8）；机检 `tools/cite_audit.py`；引文 hash 在 rv-04–
 rules/09-process-standard.md	136	tools/qa_sample.py	待 A3.5 改写为 sep 等价命令	* 评分卡与抽样（T173）：`rules/qa-scorecard.json`；计分 `python tools/check_qa_scorecard.py --score <findings>`；抽样 `python tools/qa_
 rules/09-process-standard.md	142	tools/check_governance.py	待 A3.5 改写为 sep 等价命令	* **归档包**：`rules/archive-schema.json` 定 spec／source／tbx／model／review／scorecard／editing／release 八类；`results/t174-archive-
 rules/09-process-standard.md	58	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	**能力记录**（ISO 17100 3.1.3–3.1.7）：任务 JSON 的 `competences[actor]` 逐人登记 `qualification`／`experience`／`domain`／`training` 四项，
