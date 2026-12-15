@@ -6,9 +6,7 @@
 
 ```
 tools/golden/
-  run_golden.py          录制／回放器
   README.md              本文件
-  fixtures/fake_tool.py  正反例用假工具
   cases/<case>/
     meta.json            案例定义（命令、比对方式、动态字段）
     expected.json        录制结果（回放比对基准）
@@ -48,11 +46,6 @@ tools/golden/
 ## 用法
 
 ```bash
-python tools/golden/run_golden.py --list
-python tools/golden/run_golden.py --record check_doc_size
-python tools/golden/run_golden.py check_doc_size
-python tools/golden/run_golden.py --all
-
 # Rust 回放（070-5 T040；比对 envelope data／exit_code，不比对 stderr）
 cd sep-core && cargo build
 ./target/debug/sep golden --list --json
@@ -65,6 +58,8 @@ Rust 回放以各案例 `meta.json` 的 `sep_command` 为映射，进程内走�
 clap 解析和调度；`dynamic_fields` 双侧剔除后深度比对 `data`，退出码比对
 `envelope.exit_code`。与 Python 回放器的显式差异见
 `specs/070-full-rust-migration/results/070-5/golden-map.md` §2。
+2026-12-16 A3.1：Python 录制／回放器（`run_golden.py`／`fake_tool.py`）已删；
+53 例 `meta.json` 的 `command` 均已换轨为空数组，`expected.json` 冻结自现行契约。
 
 ## 已录案例
 

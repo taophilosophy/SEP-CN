@@ -3,11 +3,11 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 28,
+  "total": 25,
   "nontest": 11,
-  "golden": 2,
-  "tests": 15,
-  "deleted": 169,
+  "golden": 0,
+  "tests": 14,
+  "deleted": 172,
   "rust": {
    "ported": 5,
    "partial": 0,
@@ -19,7 +19,7 @@
    "T033": 1,
    "T037": 5,
    "T039": 2,
-   "T040": 17,
+   "T040": 14,
    "T041": 1
   }
  },
@@ -758,7 +758,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "黄金 runner 迁 Rust",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/golden/run_golden.py",
@@ -768,7 +770,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "黄金 runner 迁 Rust",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/grammar_audit.py",
@@ -1822,7 +1826,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_governance.py",
@@ -2363,7 +2369,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 28,
-  "deleted_entries": 169
+  "tracked": 25,
+  "deleted_entries": 172
  }
 }
