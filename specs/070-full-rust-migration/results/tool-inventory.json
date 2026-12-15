@@ -3,26 +3,26 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 46,
-  "nontest": 25,
+  "total": 37,
+  "nontest": 17,
   "golden": 2,
-  "tests": 19,
-  "deleted": 151,
+  "tests": 18,
+  "deleted": 160,
   "rust": {
-   "ported": 10,
+   "ported": 9,
    "partial": 2,
    "missing": 4,
-   "retire": 9
+   "retire": 2
   },
   "batch": {
    "T031": 1,
    "T032": 2,
-   "T033": 3,
-   "T034": 6,
+   "T033": 1,
+   "T034": 1,
    "T036": 2,
    "T037": 5,
-   "T039": 5,
-   "T040": 21,
+   "T039": 4,
+   "T040": 20,
    "T041": 1
   }
  },
@@ -45,7 +45,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "六轴共享库；axis.rs 已覆盖保护/分句/引号等；2026-12-05 A2.1 收口：仅测试 API（blank_from）待删（A3.1／A3.2）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/baseline_audit.py",
@@ -593,7 +595,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "specs/040 F-25 已废弃",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/detect_updates.py",
@@ -887,7 +891,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "拼音→slug 迁移",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/migrate_state_names.py",
@@ -897,7 +903,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "旧状态名迁移；retire（2026-12-04）：一次性迁移已完成（报告 `specs/060-*/results/state-migration.json`），干跑 1873 件待迁移 0；稳态由 naming.json 别名与读侧归一承接（见 `results/t068-retire-oneoff.md`）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/naming_lib.py",
@@ -939,7 +947,9 @@
     "patch_codec"
    ],
    "notes": "补丁池列式化打包",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/progress.py",
@@ -1011,7 +1021,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "上游同构重建",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/regex_audit.py",
@@ -1067,7 +1079,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "布局修复循环",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/replay_state.py",
@@ -2041,7 +2055,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_stage_of.py",
@@ -2280,7 +2296,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "置空翻译历史",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "18c532353",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/wipe_translations.py",
@@ -2330,7 +2348,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 46,
-  "deleted_entries": 151
+  "tracked": 37,
+  "deleted_entries": 160
  }
 }

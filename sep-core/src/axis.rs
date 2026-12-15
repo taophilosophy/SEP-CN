@@ -431,3 +431,29 @@ pub fn snippet(s: &str, n: usize) -> String {
         format!("{}…", flat.chars().take(n).collect::<String>())
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn protect_masks_code_math_url_with_equal_length() {
+        let text = "正文$公式$。`code`\n\n```\nblock\n```\n\nhttps://x.y 收尾。";
+        let masked = protect(text);
+        assert!(!masked.contains("公式"));
+        assert!(!masked.contains("code"));
+        assert!(!masked.contains("block"));
+        assert!(!masked.contains("https"));
+        assert_eq!(masked.chars().count(), text.chars().count());
+    }
+
+    #[test]
+    fn lang_of_detects_none_german_greek_and_transliteration() {
+        assert_eq!(lang_of("the spirit of the age"), "none");
+        assert_eq!(lang_of("der Geist der Zeit"), "german");
+        assert_eq!(lang_of("ἡ ψυχὴ ἀθάνατος"), "greek");
+        let lang = lang_of("dharma svabhāva");
+        let tag = bcp47(lang);
+        assert!(matches!(tag, "en" | "unclassified"), "lang={lang} tag={tag}");
+    }
+}
