@@ -876,4 +876,92 @@ mod tests {
         assert!(items[1].get("bundle").is_none());
         assert_eq!(items[2]["bundle"][0], "y.html");
     }
+
+    // 073-A3.1 第 18 批：对齐 `test_catalog_drift.py`。
+
+    fn set(xs: &[&str]) -> BTreeSet<String> {
+        xs.iter().map(|s| s.to_string()).collect()
+    }
+
+    fn full(items: Value, alias: Value) -> Value {
+        json!({"items": items, "alias_rows": alias, "cluster_mothers": []})
+    }
+
+    fn drift_fixtures() -> (Value, Value) {
+        let base = full(
+            json!([
+                {"slug": "alpha", "title": "alpha", "authors": "A"},
+                {"slug": "beta", "title": "beta", "authors": "B"},
+                {"slug": "gone", "title": "gone", "authors": "G"}
+            ]),
+            json!([{"slug": "alpha"}]),
+        );
+        let up = full(
+            json!([
+                {"slug": "alpha", "title": "alpha", "authors": "A"},
+                {"slug": "beta", "title": "beta", "authors": "B2"},
+                {"slug": "newone", "title": "new one", "authors": "N"}
+            ]),
+            json!([{"slug": "alpha"}, {"slug": "newone"}]),
+        );
+        (up, base)
+    }
+
+    #[test]
+    fn slugs_from_md_skips_navigation_and_see_rows() {
+        let text = "* [甲 Alpha (A)](a/alpha.md)\n  * [乙 Beta (B)](b/beta.md)\n\
+                    * [丙_alias — see gamma](g/gamma-see-gamma.md)\n\
+                    * [导航](qian-yan/x.md)\n* 无链接分组行\n";
+        assert_eq!(slugs_from_md(text), set(&["alpha", "beta"]));
+    }
+
+    #[test]
+    fn drift_report_changed_axes() {
+        let (up, base) = drift_fixtures();
+        let local = set(&["alpha", "beta"]);
+        let rep = drift_report(&up, &base, &local, &local, &BTreeSet::new());
+        assert_eq!(rep["changed"], true);
+        assert_eq!(rep["catalog"]["added"], json!(["newone"]));
+        assert_eq!(rep["catalog"]["removed"], json!(["gone"]));
+        assert_eq!(rep["catalog"]["authors_changed"][0]["slug"], "beta");
+        assert_eq!(rep["catalog"]["alias_added"], json!(["newone"]));
+        assert_eq!(rep["local"]["upstream_missing_in_summary"], json!(["newone"]));
+    }
+
+    #[test]
+    fn drift_report_suspended_not_counted_locally() {
+        let (up, base) = drift_fixtures();
+        let local = set(&["alpha", "beta"]);
+        let rep = drift_report(&up, &base, &local, &local, &set(&["gone"]));
+        assert_eq!(rep["catalog"]["removed"], json!(["gone"]), "账层仍如实报告");
+        assert_eq!(rep["local"]["summary_only_upstream"], json!([]));
+    }
+
+    #[test]
+    fn drift_report_clean_and_render() {
+        let (_, base) = drift_fixtures();
+        let local = set(&["alpha", "beta", "gone"]);
+        let rep = drift_report(&base, &base, &local, &local, &BTreeSet::new());
+        assert_eq!(rep["changed"], false);
+        assert!(render_drift_md(&rep).contains("上游目录漂移巡检"));
+    }
+
+    #[test]
+    fn drift_report_rename_detected() {
+        let (_, base) = drift_fixtures();
+        let up = full(
+            json!([
+                {"slug": "alpha", "title": "alpha renamed", "authors": "A"},
+                {"slug": "beta", "title": "beta", "authors": "B"},
+                {"slug": "gone", "title": "gone", "authors": "G"}
+            ]),
+            json!([{"slug": "alpha"}]),
+        );
+        let local = set(&["alpha", "beta", "gone"]);
+        let rep = drift_report(&up, &base, &local, &local, &BTreeSet::new());
+        assert_eq!(
+            rep["catalog"]["renamed"],
+            json!([{"slug": "alpha", "old": "alpha", "new": "alpha renamed"}])
+        );
+    }
 }

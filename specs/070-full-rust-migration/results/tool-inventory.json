@@ -3,28 +3,28 @@
  "generated": "2026-12-15",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 68,
-  "nontest": 37,
+  "total": 65,
+  "nontest": 35,
   "golden": 2,
-  "tests": 29,
-  "deleted": 129,
+  "tests": 28,
+  "deleted": 132,
   "rust": {
-   "ported": 21,
+   "ported": 19,
    "partial": 3,
    "missing": 4,
    "retire": 9
   },
   "batch": {
-   "T031": 5,
+   "T031": 4,
    "T032": 3,
    "T033": 4,
-   "T034": 9,
+   "T034": 8,
    "T035": 1,
    "T036": 3,
    "T037": 5,
    "T038": 1,
    "T039": 5,
-   "T040": 31,
+   "T040": 30,
    "T041": 1
   }
  },
@@ -117,7 +117,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep fetch drift",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/check_academic.py",
@@ -599,7 +601,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "上游变更检测",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/divergence.py",
@@ -1327,7 +1331,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "",
+   "deleted_date": ""
   },
   {
    "path": "tools/tests/test_check_academic.py",
@@ -2288,7 +2294,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 68,
-  "deleted_entries": 129
+  "tracked": 65,
+  "deleted_entries": 132
  }
 }

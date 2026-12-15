@@ -783,6 +783,27 @@ mod tests {
     use super::*;
 
     #[test]
+    fn parse_archinfo_pending_after_freeze() {
+        // 冻结后修订：只说「is not yet archived」，无 archive edition 行。
+        let html = r#"<p>The latest version of the entry "<i>Johann Georg Hamann</i>"
+            (substantive content change) is not yet archived and may change before it is archived</p>"#;
+        let ai = parse_archinfo(html);
+        assert!(ai["latest_edition"].is_null());
+        assert_eq!(ai["pending_change_type"], "substantive content change");
+    }
+
+    #[test]
+    fn parse_archinfo_archived_edition() {
+        let html = "<p>This is a file in the archives of the Stanford Encyclopedia of \
+                    Philosophy. Please note that the following archive edition: \
+                    Summer 2025 (substantive content change) is the most recent.</p>";
+        let ai = parse_archinfo(html);
+        assert_eq!(ai["latest_edition"], "Summer 2025");
+        assert_eq!(ai["latest_change_type"], "substantive content change");
+        assert!(ai["pending_change_type"].is_null());
+    }
+
+    #[test]
     fn supplement_links_accept_attribute_order_and_fragment() {
         // axiom-choice 判例：href 不是 <a> 的首属性。
         let html = r#"<a name="ChoiceType" href="choice-and-type-theory.html">The Axiom</a>"#;

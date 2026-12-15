@@ -35,12 +35,12 @@
       与上次快照 diff。
 ```
 
-## detect_updates.py — 更新检测（2026-11-19 实现，T020-21）
+## detect-updates（Rust `sep detect-updates`；Python 对件 2026-12-16 A3.1 删除） — 更新检测（2026-11-19 实现，T020-21）
 
 ```text
-用法: python tools/detect_updates.py [--new-html <路径>] [--feed <路径>] [--months N]
-                                     [--archinfo] [--archinfo-max N] [--only <slug>...]
-                                     [--out <路径>] [--md <路径>] [--no-write]
+用法: sep detect-updates [--new-html <路径>] [--feed <路径>] [--months N]
+                         [--archinfo] [--archinfo-max N] [--only <slug>...]
+                         [--out <路径>] [--md <路径>] [--no-write]
 输出: {"sources", "from_web": [{slug,title,authors,event: new|revised,date,when,changes}],
        "from_rss": [...], "from_archinfo": [{slug,baseline_edition,latest_edition,change_type,pending}],
        "queue": [{slug,action: retranslate|update,reason,sources,title,changes}]}

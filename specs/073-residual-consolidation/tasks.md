@@ -236,4 +236,6 @@
 
 > 2026-12-15 rev 30：**A3.1 第 17 批（check_en_patches／check_qa_scorecard／check_stages）**——三器删件：en patches 15 例（池缺失／空池／INDEX／可逆／文件域／探针／篡改）迁 `yuanwen::patches`（20 例）；qa 计分新增 `score`／`score_file` 与 `sep check v2 --score`（11 例，与 Python 逐字段全等）；stages 拆 `evaluate` 并移植 S1／S2／S5／S6／S7 与 ST3／ST4／ST8 共 13 例反例（17 例全绿），**补真实缺口**：ST5 未查 marks 源文件未提交改动（新增 `mark_git_bad`，脏改即红）。`pipeline.json` 增 `check_en_patches` 承载体（rust／hard）；`en_patch_lib.py` 保留（yuanwen.py 消费），离线体检由 `sep check en-patches` 承接。`tools/*.py` 74→68、tests 32→29、台账已删 123→129；`sep check --all` 27/27、`golden --all` 53/53、`cargo test` 791 passed、clippy 0、fmt 0；Python 376 OK（2 skipped）。
 
+> 2026-12-16 rev 31：**A3.1 第 18 批（catalog_drift／detect_updates）**——两器删件（`check_images.py` 已在更早批次删除）：`fetch.rs` 新增 5 例（`slugs_from_md`／`drift_report` 五轴／suspended 本地免噪／clean 渲染／rename）、`detect_updates.rs` 新增 4 例（多条目解析／窗口过滤／`filter_synced`／web＋archinfo 合并）、`parser.rs` 新增 2 例（archinfo 未归档／已归档）；`sep detect-updates --new-html` 与 Python HEAD 逐字段全等（仅 `generated_at`）；golden `catalog_drift` 回放不受影响。`tools/*.py` 68→65、tests 29→28、台账已删 129→132；`sep check --all` 27/27、`golden --all` 53/53、`cargo test` 791 passed、clippy 0、fmt 0；Python 365 OK（2 skipped）。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

@@ -637,4 +637,72 @@ mod tests {
         assert_eq!(q[0]["action"], "retranslate");
         assert_eq!(q[1]["action"], "update");
     }
+
+    // 073-A3.1 第 18 批：对齐 `test_catalog_drift.py` 的 detect_updates 组。
+
+    const NEW_FIXTURE: &str = r#"<ul>
+<li> <a href="entries/hamann/"><strong>Johann Georg Hamann</strong></a> (Gwen Griffith-Dickson) [REVISED: <em>September 23, 2026</em>]<div class="small">Changes to: Main text, Bibliography</div></li>
+<li> <a href="entries/aesthetics-race/"><strong>Aesthetics and Race</strong></a> (Monique Roelofs) [NEW: <em>September 22, 2026</em>]</li>
+<li> <a href="entries/old-entry/"><strong>Old Entry</strong></a> (Someone) [REVISED: <em>January 02, 2020</em>]</li>
+</ul>
+"#;
+
+    #[test]
+    fn parse_new_html_multi_items_with_changes() {
+        let items = parse_new_html(NEW_FIXTURE);
+        let slugs: Vec<&str> = items.iter().filter_map(|i| i["slug"].as_str()).collect();
+        assert_eq!(slugs, vec!["hamann", "aesthetics-race", "old-entry"]);
+        assert_eq!(items[0]["event"], "revised");
+        assert!(items[0]["changes"].as_str().unwrap().contains("Main text"));
+        assert_eq!(items[1]["event"], "new");
+        assert_eq!(items[1]["title"], "Aesthetics and Race");
+    }
+
+    #[test]
+    fn filter_window_excludes_old_entries() {
+        // 用 365 天窗（而非脚本默认 90）避免测试随日历腐化；2020 条目仍须被排除。
+        let (picked, undated) = filter_window(&parse_new_html(NEW_FIXTURE), 365);
+        assert_eq!(undated, 0);
+        let slugs: Vec<&str> = picked.iter().filter_map(|i| i["slug"].as_str()).collect();
+        assert!(slugs.contains(&"hamann"), "{slugs:?}");
+        assert!(!slugs.contains(&"old-entry"), "{slugs:?}");
+    }
+
+    #[test]
+    fn filter_synced_drops_entries_pinned_after_event() {
+        let base = json!({"entries": [
+            {"slug": "done-one", "fetched_at": "2026-11-19T00:00:00Z"},
+            {"slug": "stale-one", "fetched_at": "2026-10-26T00:00:00Z"}
+        ]});
+        let web = vec![
+            json!({"slug": "done-one", "event": "revised", "when": "2026-11-17"}),
+            json!({"slug": "stale-one", "event": "revised", "when": "2026-11-17"}),
+            json!({"slug": "brand-new", "event": "new", "when": "2026-11-17"}),
+        ];
+        let (kept, skipped) = filter_synced(&web, &base);
+        assert_eq!(skipped, 1);
+        let slugs: Vec<&str> = kept.iter().filter_map(|i| i["slug"].as_str()).collect();
+        assert_eq!(slugs, vec!["stale-one", "brand-new"]);
+    }
+
+    #[test]
+    fn queue_merges_web_and_archinfo_sources() {
+        let web = vec![
+            json!({"slug": "aesthetics-race", "event": "new", "date": "September 22, 2026",
+                   "when": "2026-09-22", "title": "x", "changes": ""}),
+            json!({"slug": "hamann", "event": "revised", "date": "September 23, 2026",
+                   "when": "2026-09-23", "title": "y", "changes": "Main text"}),
+        ];
+        let arch = vec![json!({"slug": "hamann", "baseline_edition": "Summer 2025",
+                               "latest_edition": "Fall 2026",
+                               "change_type": "substantive content change"})];
+        let q = build_queue(&web, &arch);
+        assert!(
+            q.iter()
+                .any(|r| r["slug"] == "aesthetics-race" && r["action"] == "retranslate")
+        );
+        assert!(q.iter().any(|r| r["slug"] == "hamann" && r["action"] == "update"));
+        let ham = q.iter().find(|r| r["slug"] == "hamann").unwrap();
+        assert!(ham["sources"].as_array().unwrap().len() >= 2, "{ham}");
+    }
 }
