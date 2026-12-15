@@ -23,6 +23,7 @@ rules/03-terminology.md	230	tools/mech_audit.py	待 A3.5 改写为 sep 等价命
 rules/03-terminology.md	242	tools/term_prescreen.py	待 A3.5 改写为 sep 等价命令	治标：存量候选池由 `tools/term_prescreen.py` 套同一套守卫预筛，确定性/高置信噪声置
 rules/03-terminology.md	244	tools/check_term_pool.py	待 A3.5 改写为 sep 等价命令	`type=person` 跳过（人名走人名表）。口径由 `tools/check_term_pool.py --gate` 把关（两条不变量：
 rules/03-terminology.md	250	tools/check_terms.py	待 A3.5 改写为 sep 等价命令	* 三审三校中三校（体例）的登记册一致性检查可人工执行；工具化校验已落地为 `tools/check_terms.py --docs`（登记册“首现”驱动的正文定点核对，告警级，specs/002），反向缺口用 `sep termbase 
+rules/03-terminology.md	42	tools/term_pairing.py	待 A3.5 改写为 sep 等价命令	（告警）；判据实现 `tools/term_pairing.py`，索引 `sep registry pair-index` 预建。
 rules/03-terminology.md	81	tools/check_terms.py	待 A3.5 改写为 sep 等价命令	3. “依据”必填，按”译名依据优先级”取档并附查询日期；缺列由 `tools/check_terms.py` 告警施压补齐。
 rules/04-translation-workflow.md	34	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	| tr-04 | 二校（语言） | 消除欧化句、倒装、死译，打磨口吻与流畅（含 [02](02-style.md) 反欧化条款）；通读语体，确认现代汉语学术书面语、无文言仿古、破折号未滥用、量词“一个”未滥用（[02](02-style.
 rules/04-translation-workflow.md	35	tools/check_style.py	待 A3.5 改写为 sep 等价命令	| rv-09 | 三校（体例） | 引号、空格、格式检查；连接号三形、表号表题与表身空值、顿号新规、题注细则按 [ADR-0041](adr/0041-标准对齐基线与偏离登记.md) 规范清单核验（2026-11-14 软件工程理论增补，

@@ -271,6 +271,11 @@ fn cn_hit(rec: &[String], forms: &HashSet<String>) -> bool {
 
 /// 单行判定：返回 verdict ∈ pair/en-only/cn-only/tw-only/none（判据见 ADR-0088）。
 pub fn classify_row(key: &str, zh: &str, basis: &str, index: &Index) -> &'static str {
+    classify_row_hit(key, zh, basis, index).0
+}
+
+/// 单行判定并返回命中记录 `[cn, en, std, code, lib]`（none 时为空表；与 Python `classify_row` 同形）。
+pub fn classify_row_hit(key: &str, zh: &str, basis: &str, index: &Index) -> (&'static str, Vec<String>) {
     let forms = zh_forms(zh, basis);
     let stems = stems_of(key);
     let ids = pool_ids(index, key, &stems, &forms);
@@ -279,21 +284,34 @@ pub fn classify_row(key: &str, zh: &str, basis: &str, index: &Index) -> &'static
         .map(|i| &index.records[*i])
         .filter(|r| r[4] == LIB_AUDIT)
         .collect();
-    let en_hits: Vec<&&Vec<String>> = audit_pool.iter().filter(|r| en_hit(r, &stems)).collect();
-    if en_hits.iter().any(|r| cn_hit(r, &forms)) {
-        return "pair";
+    let mut en_hits: Vec<&Vec<String>> = Vec::new();
+    let mut cn_hits: Vec<&Vec<String>> = Vec::new();
+    for r in audit_pool.iter().copied() {
+        let e = en_hit(r, &stems);
+        let c = cn_hit(r, &forms);
+        if e && c {
+            return ("pair", r.clone());
+        }
+        if e {
+            en_hits.push(r);
+        }
+        if c {
+            cn_hits.push(r);
+        }
     }
-    if !en_hits.is_empty() {
-        return "en-only";
+    if let Some(r) = en_hits.first() {
+        return ("en-only", (*r).clone());
     }
-    if audit_pool.iter().any(|r| cn_hit(r, &forms)) {
-        return "cn-only";
+    if let Some(r) = cn_hits.first() {
+        return ("cn-only", (*r).clone());
     }
-    let tw = ids.iter().any(|i| {
+    for i in &ids {
         let r = &index.records[*i];
-        r[4] == LIB_TW && (en_hit(r, &stems) || cn_hit(r, &forms))
-    });
-    if tw { "tw-only" } else { "none" }
+        if r[4] == LIB_TW && (en_hit(r, &stems) || cn_hit(r, &forms)) {
+            return ("tw-only", r.clone());
+        }
+    }
+    ("none", vec![String::new(); 5])
 }
 
 /// 标准文件术语库（GB 标准）配对判定：同 classify_row，条目全按标准库计。
@@ -717,5 +735,201 @@ mod tests {
         let idx = demo_index();
         let bad = audit_citation_libs(&idx, "反本质论", "审定公布库作“反本质论”");
         assert!(bad.iter().any(|m| m.contains("索引内只见tw")));
+    }
+
+    // ---- 073-A3.1 第 25 批：对齐 test_term_pairing.py 35 例断言 ----
+
+    fn mini_index(records: &[[&str; 5]]) -> Index {
+        let mut idx = Index {
+            records: records
+                .iter()
+                .map(|r| r.iter().map(|s| s.to_string()).collect())
+                .collect(),
+            ..Default::default()
+        };
+        let recs = idx.records.clone();
+        for (i, rec) in recs.iter().enumerate() {
+            for e in en_stems(&rec[1]) {
+                idx.en.push(&e, i);
+            }
+            for ck in cn_keys(&rec[0]) {
+                idx.cn.push(&ck, i);
+            }
+        }
+        idx
+    }
+
+    #[test]
+    fn strong_cases() {
+        assert_eq!(strong("Bohr's principle"), "bohrprinciple");
+        assert_eq!(strong("局域性"), "局域性");
+        assert_eq!(strong("abc"), "abc");
+    }
+
+    #[test]
+    fn en_stems_cases() {
+        assert!(en_stems("analytic sets").contains("analyticset"));
+        assert!(!en_stems("localization").is_disjoint(&en_stems("localisation")));
+        assert!(!en_stems("causal relation; causation").is_disjoint(&en_stems("causation")));
+    }
+
+    #[test]
+    fn cn_keys_cases() {
+        let keys = cn_keys("优先[方]法");
+        assert_eq!(keys.len(), 2);
+        assert!(keys.contains("优先法") && keys.contains("优先方法"));
+        assert!(cn_keys("初等等价[的]").contains("初等等价"));
+        assert_eq!(cn_keys("范式（paradigm）"), HashSet::from(["范式".to_string()]));
+    }
+
+    #[test]
+    fn zh_forms_quoted_and_shending() {
+        let zh = "公民不服从（审定作“公民抗命”）";
+        let forms = zh_forms(zh, "");
+        assert!(forms.contains(&strong("公民抗命")));
+        assert!(forms.contains(&strong("公民不服从")));
+    }
+
+    #[test]
+    fn lib_of_physics_and_baike() {
+        assert_eq!(lib_of("物理学名词"), Some(LIB_AUDIT));
+        assert_eq!(lib_of("海峡两岸心理学名词"), Some(LIB_TW));
+        assert_eq!(lib_of("国家标准文件"), Some(LIB_STD));
+        assert_eq!(lib_of("大数据百科术语辞典"), Some(LIB_OTHER));
+        assert_eq!(lib_of(""), None);
+    }
+
+    #[test]
+    fn classify_row_cases() {
+        let records = [
+            ["停机问题", "halting problem", "自然辩证法名词", "03.662", "audit"],
+            [
+                "偶适概括",
+                "accidental regularities; uniformities; generalizations",
+                "自然辩证法名词",
+                "03.210",
+                "audit",
+            ],
+            ["个体主义者", "individualist", "海峡两岸心理学名词", "", "tw"],
+            ["侏儒", "dwarf", "兽医学名词", "", "audit"],
+        ];
+        let idx = mini_index(&records);
+        let (v, ev) = classify_row_hit("halting problem", "停机问题", "审定名词库", &idx);
+        assert_eq!(v, "pair");
+        assert_eq!(ev[0], "停机问题");
+        let (v, _) = classify_row_hit("dwarf", "小矮人", "审定名词库", &idx);
+        assert_eq!(v, "en-only");
+        let (v, ev) = classify_row_hit("accidental generalization", "偶适概括", "审定名词库", &idx);
+        assert_eq!(v, "cn-only");
+        assert_eq!(ev[0], "偶适概括");
+        let (v, ev) = classify_row_hit("individualist", "个体主义者", "审定名词库", &idx);
+        assert_eq!(v, "tw-only");
+        assert_eq!(ev[4], "tw");
+        let (v, _) = classify_row_hit("knowing how", "知道如何", "审定名词库", &idx);
+        assert_eq!(v, "none");
+        let idx2 = mini_index(&[[
+            "中文屋论证",
+            "Chinese room argument",
+            "自然辩证法名词",
+            "03.581",
+            "audit",
+        ]]);
+        let (v, _) = classify_row_hit(
+            "Chinese Room / Chinese Room argument",
+            "中文屋（亦作“中文屋论证”）",
+            "审定名词库",
+            &idx2,
+        );
+        assert_eq!(v, "pair");
+    }
+
+    #[test]
+    fn needs_pairing_cases() {
+        assert!(needs_pairing("审定名词库（termonline-all，凭证 2026-11-23）"));
+        for text in [
+            "审定库无对口条目（2026-11-26 界面精确匹配复核：未审定）",
+            "学界通行汉译；审定库无查询件（目录现查）",
+            "审定库无精确命中，2026-11-25",
+            "审定作“局域性”（物理学名词；界面复核）；本行“定域性”为通行形",
+            "学界通行译名；凭证 2026-11-07",
+            "审定库无对口条目（2026-11-25 界面复核：未审定；原“审定库复核一致”表述作废）",
+            "审定名词库“性别歧视”对应 gender discrimination（计划生育名词）",
+            "审定作“潜变量”（社会学名词·数据分析，2025）",
+            "审定库无 transcendence 对口（2026-11-26 配对复核）",
+        ] {
+            assert!(!needs_pairing(text), "{text}");
+        }
+        for text in [
+            "审定名词库（termonline-all，凭证）；与本行义务论用法一致",
+            "审定义务论；与本行差异在域",
+            "审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29）",
+            "审定库命中；译法列作亦作“X”",
+            "知网系 GB 标准库查证：首屏无该键配对条目（命中均为模糊邻居）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29）",
+        ] {
+            assert!(needs_pairing(text), "{text}");
+        }
+    }
+
+    #[test]
+    fn claim_text_and_explicit_citation_cases() {
+        assert_eq!(
+            claim_text("建构主义（亦作“建构论”）", "学界通行；凭证 2026-11-07"),
+            "学界通行；凭证 2026-11-07"
+        );
+        assert!(claim_text("建构主义（审定作“构造主义”）", "凭证 2026-11-07").contains("审定"));
+        assert!(explicit_citation("审定作“诠释学”（hermeneutics，自然辩证法名词）"));
+        assert!(!explicit_citation("审定名词库（termonline-all，凭证）；亦作“解释学”"));
+    }
+
+    #[test]
+    fn citation_libs_cases() {
+        let records = [
+            ["畸形", "malformation", "海峡两岸解剖与组织胚胎学名词", "", "tw"],
+            ["诠释学", "hermeneutics", "自然辩证法名词", "", "audit"],
+            ["一阐提", "Icchantika", "中华思想文化术语传播工程", "", "other"],
+        ];
+        let idx = mini_index(&records);
+        let claims = citation_claims("审定名词库（termonline-all·地理学）作“反本质论”");
+        assert_eq!(claims[0].0, LIB_AUDIT);
+        let claims = citation_claims("海峡两岸名词对照库·心理学作“亲和性”");
+        assert_eq!(claims[0].0, LIB_TW);
+        assert!(citation_claims("删亦作“纯音乐”（撞形处置）").is_empty());
+        let bad = audit_citation_libs(
+            &idx,
+            "abnormality",
+            "审定名词库（termonline-all·解剖与组织胚胎学，凭证）作“畸形”",
+        );
+        assert_eq!(bad.len(), 1, "{bad:?}");
+        assert!(bad[0].contains("tw"), "{bad:?}");
+        assert!(audit_citation_libs(&idx, "hermeneutics", "审定作“诠释学”（自然辩证法名词）").is_empty());
+        let bad = audit_citation_libs(
+            &idx,
+            "icchantika",
+            "审定名词库（termonline-all·中华思想文化术语传播工程）作“一阐提”",
+        );
+        assert!(bad.iter().any(|m| m.contains("既称审定")), "{bad:?}");
+        let idx2 = mini_index(&[["平等", "Equality", "中华思想文化术语传播工程", "", "other"]]);
+        let text = "审定库复核查无（缓存通道 2026-10-29）；2026-11-26 界面复核：审定公布库无，\
+                    其他术语库“中华思想文化术语传播工程”作“平等”（Equality，历史）";
+        assert!(
+            audit_citation_libs(&idx2, "isonomia", text).is_empty(),
+            "{:?}",
+            audit_citation_libs(&idx2, "isonomia", text)
+        );
+        assert!(audit_citation_libs(&idx, "cardinal", "审定名词库（数学名词 01.0125，1993）作“基数”").is_empty());
+    }
+
+    #[test]
+    fn multi_form_trans_cases() {
+        let idx = mini_index(&[["构造主义", "constructivism", "自然辩证法名词", "03.272", "audit"]]);
+        assert_eq!(
+            classify_row("constructivism", "构造主义；建构主义", "审定名词库", &idx),
+            "pair"
+        );
+        let idx = mini_index(&[["斯多葛学派", "Stoics", "自然辩证法名词", "02.142", "audit"]]);
+        assert_eq!(
+            classify_row("Stoic", "斯多葛／斯多葛学派（亦作“斯多亚”）", "审定名词库", &idx),
+            "pair"
+        );
     }
 }
