@@ -333,3 +333,117 @@ impl Library {
         }))
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-pg-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn load_json_reports_missing_and_invalid() {
+        let root = unique("load");
+        assert!(load_json(&root.join("nope.json")).is_err());
+        write(&root, "bad.json", "not json");
+        let err = load_json(&root.join("bad.json")).expect_err("invalid");
+        assert!(err.contains("JSON 非法"), "{err}");
+        write(&root, "ok.json", &json!({"a": [1]}).to_string());
+        let v = load_json(&root.join("ok.json")).expect("ok");
+        assert_eq!(v["a"][0], 1);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn array_entries_returns_empty_for_missing_or_non_array() {
+        let v = json!({"entries": [{"a": 1}]});
+        assert_eq!(array_entries(&v, "entries").len(), 1);
+        assert!(array_entries(&v, "none").is_empty());
+        assert!(array_entries(&json!({"entries": "x"}), "entries").is_empty());
+    }
+
+    #[test]
+    fn preload_skeletons_keys_by_kind_and_id() {
+        let root = unique("skel");
+        write(&root, "baseline/en-template/skeleton/headA-e1.html", "<head>");
+        write(&root, "baseline/en-template/skeleton/pre-e1.html", "<pre>");
+        write(&root, "baseline/en-template/skeleton/ignored.txt", "x");
+        write(&root, "baseline/en-template/skeleton/nodash.html", "x");
+        let skel = preload_skeletons(&root).expect("skel");
+        assert_eq!(skel.len(), 2);
+        assert_eq!(skel[&("headA".to_string(), "e1".to_string())], "<head>");
+        let missing = preload_skeletons(&unique("noskel")).expect_err("missing dir");
+        assert!(missing.contains("读"), "{missing}");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn library_new_reads_layout_ledger_and_baseline() {
+        let root = unique("lib");
+        write(
+            &root,
+            "baseline/en-template/page-layout.json",
+            &json!({"entries": [{"slug": "demo", "era": {}, "title_html": "<title>x</title>"}]}).to_string(),
+        );
+        write(
+            &root,
+            "baseline/en-template/article-ledger.json",
+            &json!({"entries": {"demo": {"links": []}}}).to_string(),
+        );
+        write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [{"slug": "demo", "yuanwen": {"md": "yuanwen/demo.md"}}]}).to_string(),
+        );
+        write(&root, "baseline/en-template/skeleton/headA-e1.html", "");
+        let lib = Library::new(&root).expect("lib");
+        assert!(lib.recs.contains_key("demo"));
+        assert!(lib.led.contains_key("demo"));
+        assert!(lib.base.contains_key("demo"));
+        let (page, info) = lib.assemble("demo").expect("assemble");
+        assert!(page.is_none());
+        assert_eq!(info["skipped"], "no yuanwen md");
+        let (page, info) = lib.assemble("nope").expect("assemble");
+        assert!(page.is_none());
+        assert_eq!(info["skipped"], "no layout");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn judge_reports_gap_for_missing_en_package() {
+        let root = unique("judge");
+        write(
+            &root,
+            "baseline/en-template/page-layout.json",
+            &json!({"entries": []}).to_string(),
+        );
+        write(
+            &root,
+            "baseline/en-template/article-ledger.json",
+            &json!({"entries": {}}).to_string(),
+        );
+        write(&root, "baseline/entries.json", &json!({"entries": []}).to_string());
+        fs::create_dir_all(root.join("baseline/en-template/skeleton")).expect("skeleton dir");
+        let lib = Library::new(&root).expect("lib");
+        let v = lib.judge("ghost");
+        assert_eq!(v["status"], "gap");
+        assert_eq!(v["skipped"], "no en");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

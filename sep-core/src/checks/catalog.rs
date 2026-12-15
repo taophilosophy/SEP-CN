@@ -750,3 +750,126 @@ pub fn run(root: &Path) -> Envelope {
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-cat-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn enc_escapes_markup_and_entities() {
+        assert_eq!(enc("a & b < c > d"), "a &amp; b &lt; c &gt; d");
+        assert!(enc("é").starts_with('&'));
+        assert_eq!(enc("plain ASCII"), "plain ASCII");
+    }
+
+    #[test]
+    fn render_event_covers_item_alias_and_label() {
+        let item = json!({"slug": "abduction", "title": "Abduction", "authors": "Douven"});
+        let s = render_event(&item);
+        assert!(s.contains("<a href=\"entries/abduction/\">"));
+        assert!(s.contains("<strong>Abduction</strong>"));
+        assert!(s.contains("(Douven)"));
+        let alias = json!({"label": "阿伯拉尔", "href_text": "Abelard", "slug": "abelard", "level": 2});
+        let s = render_event(&alias);
+        assert!(s.starts_with("   <li>"));
+        assert!(s.contains("&mdash; see"));
+        assert!(s.contains("<a href=\"entries/abelard/\">"));
+        let label = json!({"label": "分组行"});
+        assert!(render_event(&label).contains(&format!("<li> {}", enc("分组行"))));
+        let empty_label = json!({"label": ""});
+        assert!(render_event(&empty_label).contains("<li> "));
+    }
+
+    #[test]
+    fn rebuild_uses_skel_fix_pool_then_events() {
+        let account = json!({"items": [
+            {"slug": "a", "title": "A", "doc_order": 1},
+            {"slug": "b", "title": "B", "doc_order": 2}
+        ]});
+        let skel = json!({"fixed_rows": [[1, "<li> fixed </li>"]], "tail": ["</ul>"]});
+        let resid = json!({"count": 1, "entries": [{"doc_order": 2, "line": "<li> residual </li>"}]});
+        let out = rebuild(&account, &skel, &resid);
+        let lines: Vec<&str> = out.split('\n').collect();
+        assert_eq!(lines[0], "<li> fixed </li>");
+        assert!(lines[1].contains("<strong>A</strong>"));
+        assert_eq!(lines[2], "<li> residual </li>");
+        assert_eq!(lines[3], "</ul>");
+    }
+
+    #[test]
+    fn same_snapshot_content_detects_same_and_different_time() {
+        let root = unique("snap");
+        let snap = root.join("html/_catalog/x-contents.html");
+        write(&root, "html/_catalog/x-contents.html", "abc");
+        let account = json!({"source": "html/_catalog/x-contents.html"});
+        assert!(same_snapshot_content(&root, &account, &snap, b"abc"));
+        assert!(same_snapshot_content(&root, &account, &snap, b"zzz")); // 同名文件视为同时点
+        let other = json!({"source": "baseline/catalog.json"});
+        write(&root, "baseline/catalog.json", "zzz");
+        assert!(same_snapshot_content(&root, &other, &snap, b"zzz"));
+        write(&root, "baseline/catalog.json", "abc");
+        assert!(!same_snapshot_content(&root, &other, &snap, b"zzz"));
+        let empty = json!({});
+        assert!(same_snapshot_content(&root, &empty, &snap, b"anything"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn compute_reports_unreadable_snapshot_and_equal_when_rebuild_matches() {
+        let root = unique("compute");
+        write(
+            &root,
+            "baseline/catalog.json",
+            &json!({"items": [{"slug": "a", "title": "A", "doc_order": 1}]}).to_string(),
+        );
+        write(
+            &root,
+            "baseline/catalog-skeleton.json",
+            &json!({"fixed_rows": [], "tail": []}).to_string(),
+        );
+        write(
+            &root,
+            "baseline/catalog-residual.json",
+            &json!({"entries": []}).to_string(),
+        );
+        let snap = root.join("html/_catalog/s-contents.html");
+        // 用空 skeleton/account 复算出的内容写回快照再比对
+        let account = json!({"items": []});
+        let skel = json!({"fixed_rows": [], "tail": []});
+        let resid = json!({"entries": []});
+        let expected = rebuild(&account, &skel, &resid);
+        write(&root, "html/_catalog/s-contents.html", &expected);
+        // 账源改为快照同名 → 同时点
+        write(
+            &root,
+            "baseline/catalog.json",
+            &json!({"source": "html/_catalog/s-contents.html", "items": []}).to_string(),
+        );
+        let v = compute(&root, &snap, None, None, None);
+        assert_eq!(v["equal"], true, "{v}");
+        let missing = root.join("html/_catalog/none-contents.html");
+        let v = compute(&root, &missing, None, None, None);
+        assert_eq!(v["equal"], false);
+        assert!(v["error"].as_str().expect("error").contains("快照不可读"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}
