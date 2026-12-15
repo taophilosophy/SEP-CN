@@ -195,3 +195,90 @@ pub fn run(root: &Path) -> Envelope {
 fn err_env(msg: String) -> Envelope {
     Envelope::new("check.mulu", crate::EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error("E_MULU", msg)])
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-mulu-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn helpers_unescape_and_fake() {
+        assert_eq!(unescape(r"\*甲 \[x\] \* 乙"), "*甲 [x] * 乙");
+        assert_eq!(summary_key("a/b.md"), "zh/a/b.md");
+        assert_eq!(summary_key("../a/b.md"), "a/b.md");
+        assert!(is_fake("递归 — see 递归"));
+        assert!(!is_fake("递归 — see recursion"));
+        assert!(!is_fake("普通标题"));
+    }
+
+    #[test]
+    fn run_passes_on_consistent_fixture() {
+        let root = unique("ok");
+        write(&root, "zh/a/alpha.md", "# Alpha\n");
+        write(&root, "zh/b/beta.md", "# Beta\n");
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "# Table of contents\n\n* [Alpha](a/alpha.md)\n* [Beta](b/beta.md)\n",
+        );
+        write(
+            &root,
+            "zh/mu-lu-s.md",
+            "# 分类目录\n\n## 分类\n\n* [Alpha](a/alpha.md)\n* [Beta](b/beta.md)\n",
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["hard_errors"], 0);
+        assert_eq!(env.data["summary_paths"], 2);
+        assert_eq!(env.data["mulu_paths"], 2);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_flags_broken_not_in_summary_title_diff_and_empty_section() {
+        let root = unique("bad");
+        write(&root, "zh/a/alpha.md", "# Alpha\n");
+        write(&root, "zh/z/ghost.md", "# Ghost\n");
+        write(&root, "zh/SUMMARY.md", "* [Alpha](a/alpha.md)\n");
+        write(
+            &root,
+            "zh/mu-lu-s.md",
+            "# 分类目录\n\n## 空节\n\n## 分类\n\n* [Alpha 改名](a/alpha.md)\n* [Ghost](z/ghost.md)\n* [Missing](a/missing.md)\n",
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.data);
+        assert_eq!(env.data["broken"].as_array().expect("broken").len(), 1);
+        assert_eq!(env.data["not_in_summary"].as_array().expect("not_in_summary").len(), 2);
+        assert_eq!(env.data["title_diff"].as_array().expect("title_diff").len(), 1);
+        assert!(!env.data["empty_sections"].as_array().expect("empty").is_empty());
+        assert!(env.data["hard_errors"].as_u64().expect("hard") > 0);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_reports_missing_files() {
+        let root = unique("missing");
+        let env = run(&root);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        assert!(env.errors[0].message.contains("zh"));
+        let _ = fs::remove_dir_all(&root);
+    }
+}

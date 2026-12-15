@@ -83,3 +83,96 @@ pub fn run(root: &Path, write: bool) -> Envelope {
         "cited": cited,
     }))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-stdtab-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn fixture(tag: &str) -> std::path::PathBuf {
+        let root = unique(tag);
+        fs::create_dir_all(root.join("rules")).expect("rules dir");
+        fs::write(
+            root.join("rules/standards.json"),
+            serde_json::json!({
+                "cited": [
+                    {"domain": "标点", "std": "GB/T 15834-2011", "status": "现行", "owner": "rules/02"},
+                    {"domain": "引文", "std": "GB/T 7714-2025", "status": "现行", "owner": "rules/07"}
+                ]
+            })
+            .to_string(),
+        )
+        .expect("standards.json");
+        fs::write(
+            root.join("rules/README.md"),
+            "# 规则\n\n<!-- standards:begin -->\n旧表\n<!-- standards:end -->\n尾\n",
+        )
+        .expect("README");
+        root
+    }
+
+    #[test]
+    fn render_builds_table_from_cited() {
+        let root = fixture("render");
+        let (table, cited) = render(&root).expect("render");
+        assert_eq!(cited, 2);
+        assert!(
+            table.contains("| 标点 | GB/T 15834-2011 | 现行 | rules/02 |"),
+            "{table}"
+        );
+        assert!(table.contains("| 引文 | GB/T 7714-2025 | 现行 | rules/07 |"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn rewrite_reports_missing_markers() {
+        assert!(rewrite("没有标记", "t").is_err());
+        assert!(rewrite("<!-- standards:begin -->\nx", "t").is_err());
+        let r = rewrite("前<!-- standards:begin -->\nold\n<!-- standards:end -->后", "NEW").expect("ok");
+        assert_eq!(r, "前<!-- standards:begin -->\nNEW\n<!-- standards:end -->后");
+    }
+
+    #[test]
+    fn run_detects_drift_and_writes_only_when_asked() {
+        let root = fixture("run");
+        let env = run(&root, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["matches"], false);
+        assert_eq!(env.data["cited"], 2);
+        // 干跑不写
+        let before = fs::read_to_string(root.join("rules/README.md")).expect("read");
+        assert!(before.contains("旧表"));
+        // --write 写回且第二次匹配
+        let env2 = run(&root, true);
+        assert_eq!(env2.exit_code, EXIT_OK);
+        assert_eq!(env2.data["written"], true);
+        let after = fs::read_to_string(root.join("rules/README.md")).expect("read");
+        assert!(after.contains("| 标点 | GB/T 15834-2011 | 现行 | rules/02 |"));
+        let env3 = run(&root, false);
+        assert_eq!(env3.exit_code, EXIT_OK);
+        assert_eq!(env3.data["matches"], true);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_reports_missing_standards_or_readme() {
+        let root = unique("missing");
+        fs::create_dir_all(root.join("rules")).expect("rules dir");
+        let env = run(&root, false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::write(root.join("rules/standards.json"), "{}").expect("standards.json");
+        let env2 = run(&root, false);
+        assert_eq!(env2.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

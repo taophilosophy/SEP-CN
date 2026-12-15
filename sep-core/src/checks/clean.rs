@@ -458,6 +458,11 @@ pub fn run_cache(
                 continue;
             }
             let path = root.join(&target.path);
+            if !path.exists() {
+                // 已被更早的 per-file 清理回收（如 script 逐文件清空 script/__pycache__），
+                // 视为已删除，保持 --go 幂等。
+                continue;
+            }
             match fs::remove_dir_all(&path) {
                 Ok(()) => deleted.push(target.path.clone()),
                 Err(err) => failures.push(format!("{}：{err}", target.path)),
