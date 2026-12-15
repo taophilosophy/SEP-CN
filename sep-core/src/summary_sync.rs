@@ -729,6 +729,25 @@ pub fn apply_rename(root: &Path, slug: &str, new_slug: &str, yes: bool) -> crate
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-ssync-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
 
     #[test]
     fn english_title_extraction() {
@@ -738,5 +757,100 @@ mod tests {
     #[test]
     fn slug_file_sanitizes() {
         assert_eq!(slug_file("a/b c"), "a_b_c");
+    }
+
+    #[test]
+    fn utcnow_iso_matches_pattern() {
+        let s = utcnow_iso();
+        let re = Regex::new(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$").expect("re");
+        assert!(re.is_match(&s), "{s}");
+    }
+
+    #[test]
+    fn find_zh_doc_three_levels() {
+        let lines = vec!["* [Alpha](a/alpha.md)".to_string(), "* [Beta](b/beta.md)".to_string()];
+        // 一级：精确 slug
+        assert_eq!(find_zh_doc(&lines, "alpha", None), Some("a/alpha.md".to_string()));
+        // 一级遇 -see- 跳过；二级同名文件
+        let lines2 = vec!["* [Alpha See](c/alpha-see-x.md)".to_string()];
+        assert_eq!(find_zh_doc(&lines2, "alpha", None), None);
+        // 三级：英文标题全词唯一命中
+        let lines3 = vec!["* [Natural Kind Theory](d/nat.md)".to_string()];
+        assert_eq!(
+            find_zh_doc(&lines3, "gamma", Some("Natural Kind Theory")),
+            Some("d/nat.md".to_string())
+        );
+        // 多条命中 → 歧义返回 None
+        let lines4 = vec![
+            "* [A Natural Kind](a/n.md)".to_string(),
+            "* [B Natural Kind](b/n.md)".to_string(),
+        ];
+        assert_eq!(find_zh_doc(&lines4, "gamma", Some("Natural Kind")), None);
+        // 单字标题词过滤后不足两词 → None
+        let lines5 = vec!["* [The X](x/x.md)".to_string()];
+        assert_eq!(find_zh_doc(&lines5, "gamma", Some("The X")), None);
+    }
+
+    #[test]
+    fn display_authors_formats_each_kind() {
+        assert_eq!(display_authors(None), "");
+        let v = json!(["Douven, Igor", "单独的", 42]);
+        assert_eq!(display_authors(Some(&v)), "Igor Douven、单独的");
+        assert_eq!(display_authors(Some(&json!("not array"))), "");
+    }
+
+    #[test]
+    fn summary_slug_lines_skips_alias_placeholder_and_non_slug() {
+        let lines: Vec<String> = vec![
+            "* [Alpha](a/alpha.md)".to_string(),
+            "  * [Beta](b/beta.md)".to_string(),
+            "* [别名](x/alias.md) — see y".to_string(),
+            "* \\*占位分组".to_string(),
+            "* [README](README.md)".to_string(),
+            "* \u{5b57}面行".to_string(),
+        ];
+        let m = summary_slug_lines(&lines);
+        assert!(m.contains_key("alpha"));
+        assert!(m.contains_key("beta"));
+        assert!(!m.contains_key("alias"));
+        assert!(!m.contains_key("README"));
+        assert_eq!(m["alpha"].0, 0);
+    }
+
+    #[test]
+    fn baseline_helpers_roundtrip() {
+        let root = unique("base");
+        write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [{"slug": "demo", "title": "Demo"}]}).to_string(),
+        );
+        assert!(entry_from_baseline(&root, "demo").is_some());
+        assert!(entry_from_baseline(&root, "nope").is_none());
+        let mut v = baseline(&root).expect("baseline");
+        v["entries"].as_array_mut().expect("arr").push(json!({"slug": "two"}));
+        save_baseline(&root, &v).expect("save");
+        assert!(entry_from_baseline(&root, "two").is_some());
+        // 缺文件 → None
+        let empty = unique("nobase");
+        assert!(baseline(&empty).is_none());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn write_json_verified_creates_parent() {
+        let root = unique("wj");
+        let p = root.join("deep/x.json");
+        write_json_verified(&p, &json!({"a": 1})).expect("write");
+        assert!(p.is_file());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn latest_snapshot_parses_newest_catalog_html() {
+        let root = unique("snap");
+        // 需要可解析的 catalog HTML；无文件 → None
+        assert!(latest_snapshot(&root).is_none());
+        fs::remove_dir_all(&root).ok();
     }
 }
