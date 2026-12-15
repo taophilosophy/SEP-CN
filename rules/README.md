@@ -45,7 +45,7 @@
 | 执行记录 | `specs/<NNN>-*/execution-log.md`（超限按 ADR-0004 拆为 `execution-log/index.md`；+ demo-log、分析记录） | 干执行凭证与流程修订输入 | 该工程会话 |
 | 散页标准 | ~~`zh/fang-fa-lun/`~~ **已折叠收编（2026-11-15）**：正反误用手册与分档裁定、别名重名 → [03](03-terminology.md)；缺陷分类 A–D → [07](07-academic-norms.md)；提交纪律细节 → [06](06-governance.md)；历史冻结版存 `rules/reference/`；`zh/fang-fa-lun/` 退役留存根 | 治理会话 |
 | 任务状态 | `tasks/<slug>.json` | 翻译/更新任务 | 对应会话 |
-| 进度汇总 | `zh/PROGRESS.md`（生成物，不手改） | `tools/progress.py` 输出 | 管线 |
+| 进度汇总 | `zh/PROGRESS.md`（生成物，不手改） | `sep progress` 输出 | 管线 |
 
 > 生成物不承载规则：`zh/PROGRESS.md`、Qoder 仓库 Wiki（`.qoder/repowiki`，2026-10-28 折叠退役，ADR-0015）均非事实源；与它们冲突时以本目录与 `specs/` 为准。
 

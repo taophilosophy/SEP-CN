@@ -39,7 +39,7 @@
 | `LICENSE` | 许可（BSD-2-Clause；SEP 文本另受 CC BY-NC-SA 约束） | 是 |
 | `README.md` | 访客说明；不承载规则 | 是 |
 | `zh/RELEASE-NOTES.md` | 发布说明；按版本追加 | 是 |
-| `zh/PROGRESS.md` | 进度汇总（受控生成物，`tools/progress.py` 输出，不手改） | 是 |
+| `zh/PROGRESS.md` | 进度汇总（受控生成物，`sep progress` 输出，不手改） | 是 |
 | `public/` | 站点静态资产 | 是 |
 | `rules/` | 全局规则与 ADR（宪法为上位；ADR 只追加） | 是 |
 | `package.json`、`bun.lock` | 历史豁免：依赖与构建入口已迁构建壳（ADR-0055） | 否 |

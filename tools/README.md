@@ -14,7 +14,7 @@
 | `yuanwen.py` | `yuanwen/` 英文原文对照文本管理 |
 | `baseline_audit.py` | **已删（2026-12-15 A3.1）**：基线审计迁 `sep audit baseline`（对 `baseline/entries.json` 复算 SHA-256；依赖本地 `en/`，不进 CI） |
 | `task_ops.py` | 文档任务状态机：show / create / advance / clear / block（契约见 `specs/001-sep-sync-pipeline/contracts/cli.md`） |
-| `sync_guard.py` | 双机同步护栏（ADR-0028）：`pull` 包装 rebase 并判弃自检（patch-identical 放行、其余判弃即事故），`status` 积压自查。**已迁 `sep sync pull|status`（T068）**；本行保留至 T041 删除 Python |
+| `sync_guard.py` | **已删（2026-12-16 A3.1）**：双机同步护栏迁 `sep sync pull|status`（ADR-0028；patch-identical 放行、其余判弃即事故；`status` 积压自查） |
 | `tests/` | unittest 单元测试 + 金样本 fixtures（CI 门禁项） |
 
 ## 目录治理工具（CI 门禁项）
@@ -28,7 +28,7 @@
 | `check_junk.py` | 垃圾/产物入库门禁（ADR-0003 + ADR-0027）：扫描 git 跟踪清单，缓存、构建产物、系统杂物命中即退出码 1（`en/`、`yuanwen/` 已入库，不再判违规） |
 | `clean.py` | 本地垃圾清理器：默认／`--check` 只读列出目标（有垃圾退 0），`--check --strict` 仅保护件缺失/越界退 1，`--go` 删除未跟踪缓存与临时文件（不触碰跟踪文件，跳过 .git/node_modules/en/yuanwen/baseline/script 等保护目录） |
 | `gen_en_summary.py` | 生成英文空间目录 `yuanwen/SUMMARY-en.md`（ADR-0056）：从 `SUMMARY.md` 派生英文标题与相对路径，母词条占位行按 ADR-0057 §6 输出无链接分组行；校验目标存在、零汉字残留、分组行不含链接语法；确定性输出，`--check` 只校验不写回，`--no-groups` 为回退形态 |
-| `progress.py` | 从 SUMMARY/baseline/tasks 生成 `PROGRESS.md` 进度汇总（自动生成，不手改） |
+| `progress.py` | **已删（2026-12-16 A3.1）**：从 SUMMARY/baseline/tasks 生成 `PROGRESS.md` 迁 `sep progress`（自动生成，不手改） |
 
 ## 快速命令
 
@@ -40,7 +40,7 @@ sep audit baseline [slug...]                # 基线完整性（需本地 en/ �
 python tools/check_junk.py                   # 垃圾/产物入库门禁
 sep check terms                            # 术语一致性门禁（登记册自洽／首现／配对）
 python tools/clean.py                       # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）
-python tools/progress.py                     # 重新生成 PROGRESS.md
+sep progress                                # 重新生成 PROGRESS.md
 python tools/task_ops.py show <slug>         # 查任务状态
 python -m unittest discover -s tools/tests   # 管线单元测试
 bunx markdownlint-cli2                       # lint（配置见 .markdownlint-cli2.jsonc；ADR-0014 只用 bunx）

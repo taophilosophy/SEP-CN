@@ -1,15 +1,15 @@
 {
  "schema": "sep-cn-tool-inventory/1",
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 58,
-  "nontest": 31,
+  "total": 52,
+  "nontest": 28,
   "golden": 2,
-  "tests": 25,
-  "deleted": 139,
+  "tests": 22,
+  "deleted": 145,
   "rust": {
-   "ported": 16,
+   "ported": 13,
    "partial": 2,
    "missing": 4,
    "retire": 9
@@ -18,13 +18,11 @@
    "T031": 2,
    "T032": 2,
    "T033": 4,
-   "T034": 7,
-   "T035": 1,
+   "T034": 6,
    "T036": 3,
    "T037": 5,
-   "T038": 1,
    "T039": 5,
-   "T040": 27,
+   "T040": 24,
    "T041": 1
   }
  },
@@ -443,7 +441,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "表格图片预检；2026-12-04：`sep check tables-images` 已迁；zh／yuanwen／corpus 三模式与 Python 全等（zh 1890 件、corpus 599 条）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "7c080fc79",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/check_taskfile_invariant.py",
@@ -582,8 +582,8 @@
    "deps": [],
    "notes": "段落级变更比较；已迁 sep compare（2026-12-03 清单修正，原漏记）",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "6fc1fdfc0",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/compose_from_ledger.py",
@@ -672,8 +672,8 @@
    "deps": [],
    "notes": "sep convert extract",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "6fc1fdfc0",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/fetch.py",
@@ -694,8 +694,8 @@
    "deps": [],
    "notes": "sep fetch --all",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "6fc1fdfc0",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/fetch_audit.py",
@@ -730,8 +730,8 @@
    "deps": [],
    "notes": "sep fetch entry",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "6fc1fdfc0",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/gen_en_summary.py",
@@ -949,7 +949,9 @@
     "naming_lib"
    ],
    "notes": "PROGRESS.md 生成",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "7c080fc79",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/punct_audit.py",
@@ -1141,7 +1143,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "双机同步护栏；`sep sync pull|status` 已迁（T068，2026-12-03）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "7c080fc79",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/sync_official_snapshot.py",
@@ -1529,7 +1533,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "7c080fc79",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_check_taskfile_invariant.py",
@@ -1632,8 +1638,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "6fc1fdfc0",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_divergence.py",
@@ -1726,8 +1732,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "6fc1fdfc0",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_fetch_audit.py",
@@ -1750,8 +1756,8 @@
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
    "state": "deleted",
-   "deleted_commit": "",
-   "deleted_date": ""
+   "deleted_commit": "6fc1fdfc0",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_format_closure.py",
@@ -1901,7 +1907,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "7c080fc79",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_punct_audit.py",
@@ -2055,7 +2063,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "7c080fc79",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_t175.py",
@@ -2308,7 +2318,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 58,
-  "deleted_entries": 139
+  "tracked": 52,
+  "deleted_entries": 145
  }
 }

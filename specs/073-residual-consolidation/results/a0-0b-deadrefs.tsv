@@ -14,6 +14,7 @@ rules/02-style.md	122	tools/check_prose.py	待 A3.5 改写为 sep 等价命令	�
 rules/02-style.md	157	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* 本地预检：`python tools/check_style.py <路径>...`（规则：curly-quotes、quote-spacing、bold-spacing、cjk-spacing、no-html、no-text-fenc
 rules/02-style.md	158	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* 连接号形态预检（告警级，ADR-0041）：`python tools/check_style.py <路径>... --connector-scan`——数字区间连接号三形核查（GB/T 15834 §4.13），warnings 不
 rules/02-style.md	3	tools/check_style.py	待 A3.5 改写为 sep 等价命令	译文以“像中文学术作者直接写作的论文”为标尺：用现代汉语学术书面语，准确、平实、可读；忠实原文的论证与语气，不译成文言或半文半白，也不译成欧化汉语或翻译腔。原文的讽刺、调侃与举例色彩在学术语域内保留，不拔高成官样文章。本规则的机器可判定部分
+rules/02-style.md	38	tools/check_tables_images.py	待 A3.5 改写为 sep 等价命令	* 表格文字（用户裁定 2026-11-13，[ADR-0037](adr/0037-表格与图片体例.md)）：表头与单元格的说明、描述性文字一律译中文；表内西文文献条目骨架照录＋书名括注通行汉译（查证到实书才译，查不到保持原样并登记）；中
 rules/02-style.md	47	tools/check_style.py	待 A3.5 改写为 sep 等价命令	* 斜体与加粗（用户裁定 2026-10-29）：**中文强调不使用斜体 `*中文*`，使用加粗 `**中文**`**（中文排版无斜体传统，CJK 斜体渲染歪斜难读）；拉丁/希腊/希伯来字母的书名、术语与逻辑符号（如 *dharma*、*s
 rules/02-style.md	48	tools/check_math_zh.py	待 A3.5 改写为 sep 等价命令	* 孤立希腊字母（用户裁定 2026-11-15，[ADR-0049](adr/0049-孤立希腊字母文字化体例.md)）：正文行间**孤立**希腊字母不用公式定界符，转裸 Unicode——变量加斜体（`$\varphi$`→`*φ*`）
 rules/02-style.md	49	tools/check_render_artifacts.py	待 A3.5 改写为 sep 等价命令	* 强调语法有效性（用户裁定 2026-10-30，ADR-0019）：**`**` 星号内侧禁空格**——`** 内容 **` 违反 CommonMark 翼规则永不渲染，页面显示裸 `**`（A 批 9 词条 237 对实测）；编号记号
@@ -70,6 +71,7 @@ tasks/README.md	61	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python 
 tasks/README.md	62	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py advance <slug> --unblock --evidence <解除说明>        # 解除阻塞
 tasks/README.md	63	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py block <slug> --reason <原因>                          # 标记阻塞
 tasks/README.md	64	tools/task_ops.py	待 A3.5 改写为 sep 等价命令	python tools/task_ops.py revert-state <slug> --to s2.5_checked|s2.4_termchecked --reason <因>   # 受控回退（源态 s2.5_checked 及其
+tasks/README.md	8	tools/progress.py	待 A3.5 改写为 sep 等价命令	* 例外：`tasks/term-candidates.json` 为 **术语候选清单** （词汇表复核流程的中间记录，无 slug/state），不属于文档任务；`tools/progress.py` 统计时自动跳过。
 tools/README.md	38	tools/check_mulu_s.py	待 A3.5 改写为 sep 等价命令	python tools/check_mulu_s.py                 # 分类目录对应性（门禁）
 tools/README.md	40	tools/check_junk.py	待 A3.5 改写为 sep 等价命令	python tools/check_junk.py                   # 垃圾/产物入库门禁
 tools/README.md	42	tools/clean.py	待 A3.5 改写为 sep 等价命令	python tools/clean.py                       # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）

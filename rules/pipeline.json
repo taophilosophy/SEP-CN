@@ -783,6 +783,11 @@
    "path": "sep-core/src/checks/quotes.rs",
    "level": "hard"
   },
+  "check_tables_images": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/tables_images.rs",
+   "level": "hard"
+  },
   "check_junk": {
    "kind": "rust",
    "path": "sep-core/src/checks/junk.rs",

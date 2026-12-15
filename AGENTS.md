@@ -72,4 +72,4 @@
 
 ## 现状与进度
 
-阶段、计数与主战场一律看 `zh/PROGRESS.md`（`tools/progress.py` 生成）与 `specs/005-translation-campaign/session-handoff.md`（开工卡：status、next、claim）；**本文件不复制数字**（ADR-0015）。多机克隆与同步协议（定岗已取消，ADR-0066；只经 `origin/main` 同步）见 `rules/06-governance.md` 的多机并行一节。Rust 工程治理（W6，T063–T070）的裁定与状态看 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md` §10 与 `results/w6-rulings.md`；约束正文见 `rules/05/rust-engineering.md`。T063 完成，T064–T067 主要完成，T068–T070 进行中；未完成的 Python 入口仍按现行规则运行。
+阶段、计数与主战场一律看 `zh/PROGRESS.md`（`sep progress` 生成）与 `specs/005-translation-campaign/session-handoff.md`（开工卡：status、next、claim）；**本文件不复制数字**（ADR-0015）。多机克隆与同步协议（定岗已取消，ADR-0066；只经 `origin/main` 同步）见 `rules/06-governance.md` 的多机并行一节。Rust 工程治理（W6，T063–T070）的裁定与状态看 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md` §10 与 `results/w6-rulings.md`；约束正文见 `rules/05/rust-engineering.md`。T063 完成，T064–T067 主要完成，T068–T070 进行中；未完成的 Python 入口仍按现行规则运行。

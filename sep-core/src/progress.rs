@@ -226,7 +226,7 @@ fn load_journal(root: &Path) -> Result<JournalLoad, String> {
                 break;
             };
             if ev["type"].as_str() == Some("pass")
-                && let Some(n) = ev["node"].as_str()
+                && let Some(n) = ev["node"].as_str().filter(|s| !s.is_empty())
             {
                 done.insert(reg.try_identifier(n).unwrap_or_else(|| n.to_string()));
                 if ev["note"].as_str().is_some_and(|x| x.starts_with("backfill:")) {
@@ -572,6 +572,229 @@ mod tests {
         assert_eq!(s.skeleton, 1);
         assert_eq!(s.body, 1);
         assert_eq!(s.skeleton_offledger, 1);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    fn write_naming(root: &Path) {
+        std::fs::create_dir_all(root.join("rules")).unwrap();
+        let naming = r#"{
+  "nodes": [
+    {"identifier": "tr-02", "name": "translate.draft", "aliases": ["draft"], "state": "tr-02_checked"},
+    {"identifier": "tr-03", "name": "translate.accuracy", "aliases": ["s1"], "state": "tr-03_checked"},
+    {"identifier": "tr-04", "name": "translate.fluency", "aliases": ["s2"], "state": "tr-04_checked"},
+    {"identifier": "rv-09", "name": "review.style", "aliases": ["S3", "s3"], "state": "rv-09_checked"},
+    {"identifier": "sg-01", "name": "signoff.verity", "aliases": ["R1", "r1"], "state": "sg-01_checked"},
+    {"identifier": "sg-02", "name": "signoff.coherence", "aliases": ["R2", "r2"], "state": "sg-02_checked"},
+    {"identifier": "sg-03", "name": "signoff.acceptance", "aliases": ["R3", "r3"], "state": "sg-03_checked"}
+  ]
+}"#;
+        std::fs::write(root.join("rules").join("naming.json"), naming).unwrap();
+    }
+
+    fn write_ndjson(root: &Path, slug: &str, events: &[Value]) {
+        let letter = slug
+            .chars()
+            .next()
+            .map(|c| c.to_string())
+            .unwrap_or_else(|| "0".to_string());
+        let dir = root.join("journal").join(letter);
+        std::fs::create_dir_all(&dir).unwrap();
+        let text: String = events.iter().map(|e| format!("{e}\n")).collect();
+        std::fs::write(dir.join(format!("{slug}.ndjson")), text).unwrap();
+    }
+
+    #[test]
+    fn journal_core_done_folds_pass_set() {
+        let root = tmp("journal-core");
+        write_naming(&root);
+        write_ndjson(
+            &root,
+            "a-full",
+            &[
+                json!({"type": "lock", "sha256": "0".repeat(64)}),
+                json!({"type": "pass", "node": "draft"}),
+                json!({"type": "pass", "node": "s1"}),
+                json!({"type": "pass", "node": "s2"}),
+                json!({"type": "pass", "node": "S3"}),
+                json!({"type": "pass", "node": "R1"}),
+                json!({"type": "pass", "node": "R2"}),
+                json!({"type": "pass", "node": "R3"}),
+            ],
+        );
+        write_ndjson(
+            &root,
+            "b-part",
+            &[
+                json!({"type": "pass", "node": "draft"}),
+                json!({"type": "pass", "node": "s1"}),
+            ],
+        );
+        write_ndjson(
+            &root,
+            "c-idle",
+            &[json!({"type": "import", "synthetic": true, "basis": "state:pending"})],
+        );
+        let (passed, node_count, _) = load_journal(&root).unwrap();
+        let keys: Vec<&str> = passed.keys().map(String::as_str).collect();
+        assert_eq!(keys, vec!["a-full", "b-part", "c-idle"]);
+        let core: BTreeSet<String> = CORE.iter().map(|s| (*s).to_string()).collect();
+        let core_done: Vec<&str> = passed
+            .iter()
+            .filter(|(_, d)| core.is_subset(d))
+            .map(|(s, _)| s.as_str())
+            .collect();
+        assert_eq!(core_done, vec!["a-full"]);
+        assert_eq!(node_count.get("tr-03"), Some(&2));
+        assert_eq!(node_count.get("sg-03"), Some(&1));
+        assert!(passed["c-idle"].is_empty());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn journal_empty_dir_returns_empty() {
+        let root = tmp("journal-empty");
+        write_naming(&root);
+        std::fs::create_dir_all(root.join("journal")).unwrap();
+        let (passed, node_count, backfilled) = load_journal(&root).unwrap();
+        assert!(passed.is_empty());
+        assert!(node_count.is_empty());
+        assert!(backfilled.is_empty());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn journal_ignores_non_pass_events() {
+        let root = tmp("journal-mixed");
+        write_naming(&root);
+        write_ndjson(
+            &root,
+            "x-mixed",
+            &[
+                json!({"type": "rework", "from_node": "s2.4"}),
+                json!({"type": "pass", "node": "draft"}),
+                json!({"type": "lock", "sha256": "1".repeat(64)}),
+            ],
+        );
+        let (passed, _, _) = load_journal(&root).unwrap();
+        let done: Vec<&str> = passed["x-mixed"].iter().map(String::as_str).collect();
+        assert_eq!(done, vec!["tr-02"]);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn backfill_marks_only_backfill_passes() {
+        let root = tmp("backfill");
+        write_naming(&root);
+        write_ndjson(
+            &root,
+            "a-bf",
+            &[json!({"type": "pass", "node": "s0", "note": "backfill:2026-11-19（现行判据重算）"})],
+        );
+        write_ndjson(
+            &root,
+            "b-plain",
+            &[
+                json!({"type": "pass", "node": "s0"}),
+                json!({"type": "pass", "node": "s1", "note": "常规推进"}),
+            ],
+        );
+        write_ndjson(
+            &root,
+            "c-fail",
+            &[json!({"type": "fail", "node": "s0", "note": "backfill:2026-11-19", "reason": "x"})],
+        );
+        let (_, _, backfilled) = load_journal(&root).unwrap();
+        assert_eq!(backfilled.into_iter().collect::<Vec<_>>(), vec!["a-bf".to_string()]);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn backfill_missing_journal_dir_is_empty() {
+        let root = tmp("backfill-missing");
+        write_naming(&root);
+        let (_, _, backfilled) = load_journal(&root).unwrap();
+        assert!(backfilled.is_empty());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    fn skeleton_fixture(tag: &str) -> PathBuf {
+        let root = tmp(tag);
+        std::fs::create_dir_all(root.join("zh").join("a")).unwrap();
+        let mut lines = vec![
+            "# SUMMARY".to_string(),
+            String::new(),
+            "## a".to_string(),
+            String::new(),
+        ];
+        let body = format!(
+            "{}{}",
+            "# 标题 Title (Author)\n\n",
+            "哲学论证的内容段落，足够长以过阈值，".repeat(12)
+        );
+        let cases: [(&str, bool, &str); 5] = [
+            ("a-inledger-skel", false, "linked"),
+            ("a-offledger-skel", false, "linked"),
+            ("a-with-body", true, "linked"),
+            ("a-alias", true, "alias"),
+            ("a-mother", true, "mother"),
+        ];
+        for (slug, has_body, kind) in cases {
+            let text = if has_body {
+                body.clone()
+            } else {
+                "# 标题 Title (Author)\n\n".to_string()
+            };
+            std::fs::write(root.join("zh").join("a").join(format!("{slug}.md")), text).unwrap();
+            match kind {
+                "linked" => lines.push(format!("* [标题 Title (Author)](a/{slug}.md)")),
+                "alias" => lines.push("* \\*标题——见别处 (X — see Y)".to_string()),
+                _ => lines.push("* \\*分类名".to_string()),
+            }
+        }
+        std::fs::write(root.join("zh").join("SUMMARY.md"), format!("{}\n", lines.join("\n"))).unwrap();
+        root
+    }
+
+    fn skeleton_stats(root: &Path, journal_slugs: HashSet<String>) -> (usize, Skeleton) {
+        let summary = load_summary(root).unwrap();
+        let formal = summary.formal_paths.len();
+        let s = count_skeletons(root, &summary.formal_paths, &journal_slugs);
+        (formal, s)
+    }
+
+    #[test]
+    fn skeleton_counts_only_linked_nonalias() {
+        let root = skeleton_fixture("skel-formal");
+        let (formal, _) = skeleton_stats(&root, HashSet::new());
+        assert_eq!(formal, 3);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn skeleton_and_body_split() {
+        let root = skeleton_fixture("skel-split");
+        let (_, s) = skeleton_stats(&root, HashSet::new());
+        assert_eq!(s.skeleton, 2);
+        assert_eq!(s.body, 1);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn skeleton_onledger_offledger_split() {
+        let root = skeleton_fixture("skel-ledger");
+        let slugs: HashSet<String> = ["a-inledger-skel".to_string()].into_iter().collect();
+        let (_, s) = skeleton_stats(&root, slugs);
+        assert_eq!(s.skeleton_onledger, 1);
+        assert_eq!(s.skeleton_offledger, 1);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn skeleton_identity_sum() {
+        let root = skeleton_fixture("skel-identity");
+        let (formal, s) = skeleton_stats(&root, HashSet::new());
+        assert_eq!(s.skeleton, s.skeleton_onledger + s.skeleton_offledger);
+        assert_eq!(formal, s.skeleton + s.body);
         std::fs::remove_dir_all(&root).ok();
     }
 }

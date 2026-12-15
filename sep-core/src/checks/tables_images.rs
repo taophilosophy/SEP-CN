@@ -246,7 +246,8 @@ pub(crate) fn check_file(path: &Path, yuanwen: bool) -> Vec<(usize, &'static str
                 let excerpt: String = alt.chars().take(40).collect();
                 issues.push((i + 1, "alt-lang", format!("alt 非中文：{}", py_repr(&excerpt))));
             }
-            if !(src.starts_with("../assets/") || src.starts_with("../../assets/")) {
+            // ADR-0115 两套制：根 assets 已注销，中文引用基座唯一合法前缀。
+            if !src.starts_with("../../en/assets/") {
                 issues.push((i + 1, "img-base", format!("基座违规：{src}")));
             }
             if !base.join(src).is_file() {
@@ -511,5 +512,183 @@ mod tests {
         let words: Vec<&str> = EN_WORD_RE.find_iter(&cleaned).map(|m| m.as_str()).collect();
         assert!(words.len() >= 4);
         assert!(CJK_RE.is_match(&cleaned));
+    }
+
+    struct TempTree {
+        root: PathBuf,
+    }
+
+    impl TempTree {
+        fn new(tag: &str) -> Self {
+            let root = std::env::temp_dir().join(format!("sep-tables-images-{}-{tag}", std::process::id()));
+            let _ = std::fs::remove_dir_all(&root);
+            std::fs::create_dir_all(&root).unwrap();
+            TempTree { root }
+        }
+
+        fn write(&self, rel: &str, text: &str) -> PathBuf {
+            let p = self.root.join(rel);
+            if let Some(parent) = p.parent() {
+                std::fs::create_dir_all(parent).unwrap();
+            }
+            std::fs::write(&p, text).unwrap();
+            p
+        }
+    }
+
+    impl Drop for TempTree {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.root);
+        }
+    }
+
+    fn scan(tag: &str, text: &str) -> (TempTree, Vec<(usize, &'static str, String)>) {
+        let tree = TempTree::new(tag);
+        let p = tree.write("zh/a/slug.md", text);
+        let issues = check_file(&p, false);
+        (tree, issues)
+    }
+
+    fn rules_of(tag: &str, text: &str) -> Vec<&'static str> {
+        let (_tree, issues) = scan(tag, text);
+        issues.into_iter().map(|(_, rule, _)| rule).collect()
+    }
+
+    // ---- 表格形态 ----
+
+    #[test]
+    fn table_aligned_ok() {
+        let text = "| 甲 | 乙 |\n| --- | --- |\n| 一 | 二 |\n";
+        let rules = rules_of("aligned", text);
+        assert!(!rules.contains(&"table-cols"), "{rules:?}");
+        assert!(!rules.contains(&"table-no-sep"), "{rules:?}");
+    }
+
+    #[test]
+    fn table_col_mismatch_rejected() {
+        let text = "| 甲 | 乙 |\n| --- | --- |\n| 一 | 二 | 三 |\n";
+        assert!(rules_of("col-mismatch", text).contains(&"table-cols"));
+    }
+
+    #[test]
+    fn table_missing_separator_rejected() {
+        let text = "| 甲 | 乙 |\n| 一 | 二 |\n";
+        assert!(rules_of("no-sep", text).contains(&"table-no-sep"));
+    }
+
+    // ---- 表格体例 ----
+
+    #[test]
+    fn table_fullwidth_space_rejected() {
+        let text = "| 甲 | 乙 |\n| --- | --- |\n| 一\u{3000} | 二 |\n";
+        assert!(rules_of("fullwidth", text).contains(&"table-fullwidth"));
+    }
+
+    #[test]
+    fn table_compact_padding_rejected() {
+        let text = "| 甲 | 乙 |\n| --- | --- |\n| 一  | 二 |\n";
+        assert!(rules_of("compact", text).contains(&"table-compact"));
+    }
+
+    #[test]
+    fn table_single_space_ok() {
+        let text = "| 甲 | 乙 |\n| --- | --- |\n| 一 | 二 |\n";
+        assert!(!rules_of("single-space", text).contains(&"table-compact"));
+    }
+
+    #[test]
+    fn academic_tools_table_rejected() {
+        let text = "## 学术工具\n\n| 甲 | 乙 |\n| --- | --- |\n| 一 | 二 |\n";
+        assert!(rules_of("academic-table", text).contains(&"academic-table"));
+    }
+
+    #[test]
+    fn academic_tools_list_ok() {
+        let text = "## 学术工具\n\n* [如何引用](https://example.org)。\n";
+        assert!(!rules_of("academic-list", text).contains(&"academic-table"));
+    }
+
+    #[test]
+    fn table_english_cell_candidate() {
+        let text = "| Term | Definition |\n| --- | --- |\n| one two three four | five six seven eight |\n";
+        assert!(rules_of("en-prose", text).contains(&"table-en-prose"));
+    }
+
+    #[test]
+    fn table_chinese_cell_ok() {
+        let text = "| 甲 | 乙 |\n| --- | --- |\n| 一二三四 | 二 |\n";
+        assert!(!rules_of("zh-cell", text).contains(&"table-en-prose"));
+    }
+
+    // ---- 图片 ----
+
+    fn scan_image(tag: &str, text: &str, make_asset: bool) -> Vec<(usize, &'static str, String)> {
+        let tree = TempTree::new(tag);
+        if make_asset {
+            // 词条位于 zh/a/，`../assets/x.png` 解析到 zh/assets/x.png。
+            tree.write("zh/assets/x.png", "");
+        }
+        let p = tree.write("zh/a/slug.md", text);
+        check_file(&p, false)
+    }
+
+    fn image_rules(tag: &str, text: &str, make_asset: bool) -> Vec<&'static str> {
+        scan_image(tag, text, make_asset)
+            .into_iter()
+            .map(|(_, rule, _)| rule)
+            .collect()
+    }
+
+    #[test]
+    fn image_alt_chinese_ok() {
+        let rules = image_rules("alt-zh", "![图](../assets/x.png)\n", true);
+        assert!(!rules.contains(&"alt-lang"), "{rules:?}");
+    }
+
+    #[test]
+    fn image_alt_english_rejected() {
+        let rules = image_rules("alt-en", "![cat](../assets/x.png)\n", true);
+        assert!(rules.contains(&"alt-lang"), "{rules:?}");
+    }
+
+    #[test]
+    fn image_base_rejected() {
+        let rules = image_rules("base-plain", "![图](x.png)\n", false);
+        assert!(rules.contains(&"img-base"), "{rules:?}");
+    }
+
+    #[test]
+    fn image_base_entry_depth_ok() {
+        let rules = image_rules("base-depth", "![图](../../en/assets/x.png)\n", false);
+        assert!(!rules.contains(&"img-base"), "{rules:?}");
+    }
+
+    #[test]
+    fn image_base_old_root_assets_rejected() {
+        let rules = image_rules("base-old-root", "![图](../../assets/x.png)\n", false);
+        assert!(rules.contains(&"img-base"), "{rules:?}");
+    }
+
+    #[test]
+    fn iter_zh_covers_current_layout() {
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
+        let files = iter_zh(repo);
+        assert!(files.len() > 1000, "iter_zh 仅 {} 件", files.len());
+        for p in &files {
+            let norm = p.to_string_lossy().replace('\\', "/");
+            assert!(norm.contains("/zh/"), "{norm}");
+        }
+    }
+
+    #[test]
+    fn image_resolve_rejected() {
+        let rules = image_rules("resolve-miss", "![图](../assets/missing.png)\n", false);
+        assert!(rules.contains(&"img-resolve"), "{rules:?}");
+    }
+
+    #[test]
+    fn image_resolve_ok() {
+        let rules = image_rules("resolve-ok", "![图](../assets/x.png)\n", true);
+        assert!(!rules.contains(&"img-resolve"), "{rules:?}");
     }
 }
