@@ -204,6 +204,7 @@ pub fn run(
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::fs;
 
     #[test]
     fn english_title_tail_and_head() {
@@ -212,5 +213,81 @@ mod tests {
             Some("\\*Confucianism")
         );
         assert_eq!(english_title("美学 aesthetics").as_deref(), Some("aesthetics"));
+    }
+
+    #[test]
+    fn english_title_rejects_pure_cjk_and_handles_commas() {
+        assert_eq!(english_title("纯汉字标题"), None);
+        assert_eq!(
+            english_title("哲学 philosophy、ethics").as_deref(),
+            Some("philosophy, ethics")
+        );
+    }
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-en-sum-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn build_filters_translates_and_emits_groups() {
+        let root = unique("build");
+        write(&root, "en/a/alpha.md", "# Alpha\n");
+        write(&root, "en/b/beta.md", "# Beta\n");
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "# Table of contents\n\n## A\n\n* [Alpha 阿尔法](a/alpha.md)\n* [别名](a/alias.md) — see b/beta.md\n* \\*分组 Group\n* [Beta 贝塔](../b/beta.md)\n* [Missing 缺](m/missing.md)\n",
+        );
+        let g = build(&root.join("zh/SUMMARY.md"), &root.join("en"), true).expect("build");
+        assert_eq!(g.emitted, 1, "{}", g.text);
+        assert_eq!(g.group, 1);
+        assert!(g.text.contains("* [Alpha](a/alpha.md)"));
+        assert!(g.text.contains("* Group"));
+        assert!(!g.text.contains("alias.md"));
+        assert_eq!(g.skipped.len(), 3, "{:?}", g.skipped);
+        // no_groups：分组行不输出
+        let g2 = build(&root.join("zh/SUMMARY.md"), &root.join("en"), false).expect("build");
+        assert_eq!(g2.group, 0);
+        assert!(!g2.text.contains("Group"));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_check_and_write_roundtrip() {
+        let root = unique("run");
+        write(&root, "en/a/alpha.md", "# Alpha\n");
+        write(&root, "zh/SUMMARY.md", "* [Alpha 阿尔法](a/alpha.md)\n");
+        let check = run(&root, None, None, true, false, false);
+        assert_eq!(check.exit_code, crate::EXIT_VIOLATION, "目标缺失应红");
+        assert_eq!(check.data["emitted"], 1);
+        let written = run(&root, None, None, false, false, false);
+        assert_eq!(written.exit_code, crate::EXIT_OK);
+        assert_eq!(written.data["written"], true);
+        let check = run(&root, None, None, true, false, false);
+        assert_eq!(check.exit_code, crate::EXIT_OK);
+        assert_eq!(check.data["up_to_date"], true);
+        // 无可生成条目 → 拒绝
+        write(&root, "zh/SUMMARY.md", "* [纯汉字](a/alpha.md)\n");
+        let env = run(&root, None, None, false, false, false);
+        assert_eq!(env.exit_code, crate::EXIT_VIOLATION);
+        // 摘要缺失 → 输入缺失
+        fs::remove_file(root.join("zh/SUMMARY.md")).expect("rm");
+        let env = run(&root, None, None, true, false, false);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
     }
 }
