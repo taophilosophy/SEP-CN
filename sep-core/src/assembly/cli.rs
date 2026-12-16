@@ -39,11 +39,15 @@ static META_AUTHOR_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"<meta name="citation_author" content="([^"]*)""#).unwrap());
 /// ADR-0122：en 的 Related Entries 交叉引用已本地化为 `[文字](../<letter>/<slug>.md)`，
 /// 而重组器按上游 HTML 只还原链接文字。往返等值因此只看链接文字、不比链接目标，
-/// 与 `assembly::reassemble` 测试的 parity 口径一致。
-static LINK_TARGET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[([^\[\]]*)\]\([^)]*\)").unwrap());
+/// 与 `assembly::reassemble` 测试的 parity 口径一致。标签内 `\[`/`\]` 是显示层
+/// 方括号转义（如 `Ibn Sina \[Avicenna\]`），比较前还原为字面括号。
+static LINK_TARGET_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\([^)]*\)").unwrap());
 
 fn strip_link_targets(s: &str) -> String {
-    LINK_TARGET_RE.replace_all(s, "$1").to_string()
+    LINK_TARGET_RE
+        .replace_all(s, |c: &regex::Captures| c[1].replace("\\[", "[").replace("\\]", "]"))
+        .to_string()
 }
 
 fn read_text(path: &Path) -> Result<String, String> {
@@ -130,7 +134,8 @@ fn judge_slug(
         .filter_map(|c| c.get(1))
         .map(|m| crate::html_entities::unescape(m.as_str()))
         .collect();
-    let notes_path = root.join("en").join(slug).join("notes.html");
+    // notes.html 属上游 html 包（html/<slug>/notes.html），不在 en/ 派生树里。
+    let notes_path = root.join("html").join(slug).join("notes.html");
     let notes_html = if notes_path.exists() {
         let raw = match read_text(&notes_path) {
             Ok(v) => v,
@@ -466,6 +471,11 @@ mod tests {
     fn strip_link_targets_keeps_text_only() {
         assert_eq!(strip_link_targets("[条目](../a/alpha.md) 与 [x](y)"), "条目 与 x");
         assert_eq!(strip_link_targets("无链接"), "无链接");
+        // 标签内方括号转义 → 字面括号（ADR-0122 显示层）
+        assert_eq!(
+            strip_link_targets("[Ibn Sina \\[Avicenna\\]](../i/ibn-sina.md)"),
+            "Ibn Sina [Avicenna]"
+        );
     }
 
     #[test]
@@ -499,17 +509,19 @@ mod tests {
         fs::remove_dir_all(&root).expect("cleanup");
     }
 
-    /// 真实件往返：ADR-0122 后等值判据只看链接文字（sign-language-semantics
-    /// 是 053 B3.1 校准集里目前仍为不动点的样本）。
+    /// 真实件往返：ADR-0122 后等值判据只看链接文字。两件样本分别覆盖
+    /// 无笔记（Related Entries 本地链接）与有笔记（html/<slug>/notes.html）两条路径。
     #[test]
-    fn judge_slug_real_entry_matches_with_link_text_scope() {
+    fn judge_slug_real_entries_match_with_link_text_scope() {
         let repo = repo_root();
         let baseline = load_baseline(&repo).expect("baseline");
         let patches = crate::yuanwen::patches::load(&repo).expect("patches");
-        let r = judge_slug(&repo, "sign-language-semantics", &baseline, &patches);
-        assert_eq!(r["ok"], true, "{r}");
-        assert!(r["md_len"].as_u64().unwrap_or(0) > 0);
-        assert_eq!(r["b0_mini"]["parses"], true);
+        for slug in ["sign-language-semantics", "abhidharma"] {
+            let r = judge_slug(&repo, slug, &baseline, &patches);
+            assert_eq!(r["ok"], true, "{slug}: {r}");
+            assert!(r["md_len"].as_u64().unwrap_or(0) > 0, "{slug}");
+            assert_eq!(r["b0_mini"]["parses"], true, "{slug}");
+        }
     }
 
     #[test]

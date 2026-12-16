@@ -52,6 +52,26 @@ static CITE_ANY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]
 static VIS_NUM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\d+\]").unwrap());
 static DOLLAR_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$[^$]*\$").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
+
+/// 链接文字内的 `\[`/`\]` 是 ADR-0122 的方括号转义，不是 `\[…\]` 数学定界符。
+/// 在标签内就地换成控制符占位，避免被 `scan_stash_math` 收成显示公式。
+fn stash_label_brackets(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut last = 0usize;
+    for m in LINK_SUB_RE.captures_iter(s) {
+        let Some(lm) = m.get(1) else { continue };
+        if lm.start() < last {
+            continue;
+        }
+        out.push_str(&s[last..lm.start()]);
+        out.push_str(&s[lm.start()..lm.end()].replace("\\[", "\x1c").replace("\\]", "\x1d"));
+        last = lm.end();
+    }
+    if last < s.len() {
+        out.push_str(&s[last..]);
+    }
+    out
+}
 static LEAD_BQ_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?:>\s*)+").unwrap());
 static LEAD_MARK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?:\d+|[a-z]{1,3})[.)]|^[-+]").unwrap());
 
@@ -1613,6 +1633,9 @@ impl Reassembler {
             }
             out
         };
+        // 链接文字内的 `\[`/`\]` 是 ADR-0122 的方括号转义，不是 `\[…\]` 数学；
+        // 先按标签就地占位，避免被 scan_stash_math 误判为显示公式。
+        s = stash_label_brackets(&s);
         // 数学先占位——TeX 内的 _{x}/^{x} 不得被 sub/sup 规则改写
         let mut math_store: Vec<String> = Vec::new();
         s = scan_stash_math(&s, &mut math_store);
@@ -1675,6 +1698,8 @@ impl Reassembler {
         s = s.replace('\x1a', "-");
         s = s.replace('\x0b', "_");
         s = s.replace('\x0c', "`");
+        s = s.replace('\x1c', "[");
+        s = s.replace('\x1d', "]");
         for (idx, tag) in tbl_store.iter().enumerate() {
             s = s.replace(&format!("\x07T{idx}\x07"), &table_restore(tag));
         }
@@ -2558,6 +2583,14 @@ mod tests {
             ctx(&a),
             ctx(&b)
         );
+    }
+
+    #[test]
+    fn escaped_brackets_in_link_label_stay_literal() {
+        let md = "# Alpha\n\n[Galen](../g/galen.md) | [Ibn Sina \\[Avicenna\\]](../i/ibn-sina.md)\n";
+        let html = reassemble_article(md, &[], None);
+        assert!(html.contains("Ibn Sina [Avicenna]"), "html={html}");
+        assert!(!html.contains("$$Avicenna$$"), "html={html}");
     }
 
     #[test]
