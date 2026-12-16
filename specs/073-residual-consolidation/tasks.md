@@ -262,4 +262,6 @@
 
 > 2026-12-16 rev 43：**A3.1 第 29 批（补丁三测试删件）**——`test_adr0063`（4 例）／`test_en_patch_pool`（8 例）／`test_en_patch_reverse`（4 例）删件，由 `yuanwen::patches` 20 例单测承接；`sep check en-patches` 4/4 绿。`rules/05/tools.md` 计数改 20／11／0／9、已删 177。Python 单测 175 OK（2 skipped）。`tools/*.py` 23→20、tests 12→9、台账已删 174→177。
 
+> 2026-12-16 rev 44：**A3.1 第 30 批（test_register_lib 删件）**——`termbase/fold.rs` 新增 `register_lib_folds_and_buckets_match_python`、`checks/terms.rs` 新增 `register_lib_parse_cases_match_python`；删除 `tools/tests/test_register_lib.py`（提交 `4ed27f8d0`）。`rules/05/tools.md` 计数改 19／11／0／8、已删 178。Python 单测 160 OK（2 skipped）。`tools/*.py` 20→19、tests 9→8、台账已删 177→178。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

@@ -171,6 +171,35 @@ mod tests {
     }
 
     #[test]
+    fn register_lib_folds_and_buckets_match_python() {
+        // 073-A3.1：对齐 test_register_lib.py 的 TestFolds／TestBucket。
+        for ch in ["ʾ", "ʿ", "’", "‘", "ʼ", "′", "`"] {
+            let k = format!("al-Ṣafā{ch}");
+            assert_eq!(norm_key(&k), format!("al-safa{ch}"));
+            assert_eq!(norm_key_quote(&k), "al-safa'");
+        }
+        assert_eq!(norm_key("*Nō*"), "no");
+        assert_eq!(fold_nfd("*Nō*"), "*no*");
+        for s in ["A Priori", "  Ibn  SINA  ", "modus ponens"] {
+            assert_eq!(norm_key(s), norm_key_quote(s));
+            assert_eq!(norm_key(s), fold_nfd(s.trim()));
+        }
+        assert_eq!(norm_key("Ikhwān  al-ṢAFĀʾ"), "ikhwan al-safaʾ");
+        assert_eq!(norm_key_quote("Ikhwān  al-ṢAFĀʾ"), "ikhwan al-safa'");
+        assert_eq!(bucket_of("《Logic》"), 'L');
+        assert_eq!(bucket_of("ʿilm"), 'I');
+        assert_eq!(bucket_of("Łukasiewicz"), 'L');
+        assert_eq!(bucket_of("Øhrstrøm"), 'O');
+        assert_eq!(bucket_of("Æthelstan"), 'A');
+        assert_eq!(bucket_of("ß"), 'S');
+        assert_eq!(bucket_of("ω-consistency"), 'O');
+        assert_eq!(bucket_of("φ"), 'F');
+        assert_eq!(bucket_of("阿字观"), '#');
+        assert_eq!(bucket_of("أبو بكر"), '#');
+        assert_eq!(bucket_of("1/18thGerman-preKant"), '#');
+    }
+
+    #[test]
     fn whitespace_collapses() {
         assert_eq!(norm_key("  a\t\tb\n c "), "a b c");
         assert_eq!(fold_nfd("a \u{3000} b"), "a b");

@@ -1510,6 +1510,57 @@ mod tests {
     }
 
     #[test]
+    fn register_lib_parse_cases_match_python() {
+        // 073-A3.1：对齐 test_register_lib.py 的 TestParse／TestConsumerAliases 解析组。
+        let root = temp_root("regparse");
+        let six = root.join("six.md");
+        put(&six, "| a priori | a priori | 先天 | x | 学界惯例 | 2026-11-01 |\n");
+        let (rows, warns) = parse_registry(&six);
+        assert_eq!(rows.len(), 1);
+        assert_eq!(rows[0].term, "a priori");
+        assert_eq!(rows[0].orig.as_deref(), Some("a priori"));
+        assert_eq!(rows[0].trans, "先天");
+        assert_eq!(rows[0].first, "x");
+        assert_eq!(rows[0].basis, "学界惯例");
+        assert_eq!(rows[0].date, "2026-11-01");
+        assert!(warns.is_empty(), "{warns:?}");
+        let eight = root.join("eight.md");
+        put(
+            &eight,
+            "| Abelard Peter | — | 阿伯拉尔 | 法国 | 1079–1142 | y | 依据 | 2026-11-02 |\n",
+        );
+        let persons = parse_person(&eight);
+        assert_eq!(persons.len(), 1);
+        assert_eq!(persons[0].term, "Abelard Peter");
+        assert_eq!(persons[0].nation.as_deref(), Some("法国"));
+        assert_eq!(persons[0].years.as_deref(), Some("1079–1142"));
+        assert_eq!(persons[0].first, "y");
+        assert_eq!(persons[0].basis, "依据");
+        assert_eq!(persons[0].line, 1);
+        let missing = root.join("missing.md");
+        put(&missing, "| k | — | 译 | x |  | 2026-11-03 |\n");
+        let (_rows, warns) = parse_registry(&missing);
+        assert_eq!(warns.len(), 1);
+        assert!(warns[0].contains("缺依据列"), "{warns:?}");
+        let header = root.join("header.md");
+        put(&header, "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n");
+        let (rows, warns) = parse_registry(&header);
+        assert!(rows.is_empty());
+        assert!(warns.is_empty());
+        let doc = root.join("doc.md");
+        put(
+            &doc,
+            "# 术语表\n\n| k1 | — | 译一 | s1 | 依据 | 2026-11-04 |\n| k2 | — | 译二 | s2 | 依据 | 2026-11-05 |\n",
+        );
+        let (rows, _) = parse_registry(&doc);
+        assert_eq!(
+            rows.iter().map(|r| r.term.as_str()).collect::<Vec<_>>(),
+            vec!["k1", "k2"]
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
     fn person_table_exempt_from_orig_warning() {
         let repo = repo_root();
         let env = run(
