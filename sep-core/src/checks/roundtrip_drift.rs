@@ -354,4 +354,135 @@ mod tests {
         assert_eq!(p["x"], "rule");
         assert_eq!(p["y"], "gap");
     }
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-rdrift-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn lst_lists_and_caps() {
+        assert_eq!(lst(&[]), "（无）");
+        let items: Vec<String> = (0..45).map(|i| format!("s{i}")).collect();
+        let s = lst(&items);
+        assert!(s.contains("- `s0`"));
+        assert!(s.contains("另 5 件"));
+    }
+
+    #[test]
+    fn run_detects_all_signal_kinds() {
+        let root = unique("run");
+        // fresh：a 由 ok→fail、b 由 fail→ok、c 新增、d 被删；
+        write(
+            &root,
+            "fresh.json",
+            &json!({"entries": [
+                {"slug": "a", "ok": false},
+                {"slug": "b", "ok": true},
+                {"slug": "c", "ok": true},
+                {"slug": "z", "skipped": true}
+            ]})
+            .to_string(),
+        );
+        write(
+            &root,
+            "base.json",
+            &json!({"entries": [
+                {"slug": "a", "ok": true},
+                {"slug": "b", "ok": false},
+                {"slug": "d", "ok": true}
+            ]})
+            .to_string(),
+        );
+        write(
+            &root,
+            "div.json",
+            &json!({"failures": [{"path": "en/x/index.html"}]}).to_string(),
+        );
+        write(
+            &root,
+            "page.json",
+            &json!({"entries": [
+                {"slug": "p1", "status": "gap"},
+                {"slug": "p2", "status": "rule"},
+                {"slug": "p3", "status": "pool"}
+            ]})
+            .to_string(),
+        );
+        write(
+            &root,
+            "pagebase.json",
+            &json!({"entries": [
+                {"slug": "p1", "status": "rule"},
+                {"slug": "p2", "status": "gap"},
+                {"slug": "p4", "status": "rule"}
+            ]})
+            .to_string(),
+        );
+        let report = run(
+            root.join("fresh.json").to_str().expect("p"),
+            root.join("base.json").to_str().expect("p"),
+            Some(root.join("div.json").to_str().expect("p")),
+            "0",
+            Some(root.join("page.json").to_str().expect("p")),
+            Some(root.join("pagebase.json").to_str().expect("p")),
+            Some(root.join("out/report.json").to_str().expect("p")),
+            Some(root.join("out/report.md").to_str().expect("p")),
+            true,
+        )
+        .expect("run");
+        assert_eq!(report["changed"], true);
+        assert_eq!(report["en_pin_drift"], 1);
+        assert_eq!(report["i2_failed"], false);
+        assert_eq!(report["newly_failing"], json!(["a"]));
+        assert_eq!(report["newly_passing"], json!(["b"]));
+        assert_eq!(report["added_slugs"], json!(["c", "z"]));
+        assert_eq!(report["removed_slugs"], json!(["d"]));
+        assert_eq!(report["page"]["bad"], 1);
+        assert_eq!(report["page_regressed"], json!(["p1"]));
+        assert_eq!(report["page_improved"], json!(["p2"]));
+        assert_eq!(report["page_added"], json!(["p3"]));
+        assert_eq!(report["page_removed"], json!(["p4"]));
+        assert!(root.join("out/report.json").is_file());
+        let md = std::fs::read_to_string(root.join("out/report.md")).expect("md");
+        assert!(md.contains("### ① en 钉漂移"));
+        // I2 红 → changed 且 md 提示
+        let report = run(
+            root.join("fresh.json").to_str().expect("p"),
+            root.join("base.json").to_str().expect("p"),
+            None,
+            "3",
+            None,
+            None,
+            None,
+            Some(root.join("out/i2.md").to_str().expect("p")),
+            true,
+        )
+        .expect("run");
+        assert_eq!(report["i2_failed"], true);
+        let md = std::fs::read_to_string(root.join("out/i2.md")).expect("md");
+        assert!(md.contains("### ② I2 红灯"));
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_reports_missing_inputs() {
+        let root = unique("missing");
+        let err = run("nope.json", "nope2.json", None, "0", None, None, None, None, true).expect_err("missing");
+        assert!(err.contains("缺输入"), "{err}");
+        std::fs::remove_dir_all(&root).ok();
+    }
 }
