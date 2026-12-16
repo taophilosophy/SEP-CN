@@ -120,8 +120,8 @@ jobs:
         working-directory: sep-core
         run: cargo deny --config ../deny.toml check
 
-  # 测试覆盖率：报告（lcov 产物）＋行覆盖最低门 56%（按 specs/080 逐级上调；
-  # 上调条件：当级连续两次 CI 绿后升下一级（56→60）。
+  # 测试覆盖率：报告（lcov 产物）＋行覆盖最低门 60%（specs/080 终级目标；
+  # 2026-12-16 由 56% 连续两次 CI 绿后上调）。
   coverage:
     runs-on: ubuntu-latest
     steps:
@@ -143,9 +143,9 @@ jobs:
         working-directory: sep-core
         run: cargo llvm-cov --locked --lcov --output-path ../coverage.lcov
 
-      - name: 覆盖率（行覆盖门 56%，打印汇总）
+      - name: 覆盖率（行覆盖门 60%，打印汇总）
         working-directory: sep-core
-        run: cargo llvm-cov report --summary-only --fail-under-lines 56
+        run: cargo llvm-cov report --summary-only --fail-under-lines 60
 
       - name: 上传覆盖率报告
         if: always()
