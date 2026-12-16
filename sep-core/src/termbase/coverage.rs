@@ -272,6 +272,25 @@ pub fn run(root: &Path, docs: &[String]) -> Envelope {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tcov-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
 
     #[test]
     fn translations_split_and_notes() {
@@ -288,5 +307,120 @@ mod tests {
         let p = en_pattern("a fortiori argument");
         assert!(p.contains(r"\s+"));
         assert!(p.ends_with("s?"));
+    }
+
+    #[test]
+    fn translations_handles_prefix_paren_and_quote_variants() {
+        let t = translations("（限定语）主形／别名；又一名");
+        assert!(t.contains("主形"));
+        assert!(t.contains("别名"));
+        assert!(t.contains("又一名"));
+        assert!(!t.iter().any(|v| v.contains("限定语")));
+        // 连续引号变体吸收
+        let t2 = translations("主形（亦作“甲”“乙”）");
+        assert!(t2.contains("甲"));
+        assert!(t2.contains("乙"));
+        // 拆分标点覆盖 ／ ; ， ； 、
+        let t3 = translations("a／b；c、d;e，f");
+        for v in ["a", "b", "c", "d", "e", "f"] {
+            assert!(t3.contains(v), "{t3:?}");
+        }
+    }
+
+    #[test]
+    fn find_worded_enforces_latin_boundaries_and_plural() {
+        let re = Regex::new(&en_pattern("term")).expect("re");
+        assert!(find_worded(&re, "a term here").is_some());
+        assert!(find_worded(&re, "terms").is_some());
+        // 前置拉丁字母 → 不是词界
+        assert!(find_worded(&re, "xterm").is_none());
+        // 后置 ascii 字母 → 不是词界
+        assert!(find_worded(&re, "terminal").is_none());
+        // 非拉丁前置（中文）允许
+        assert!(find_worded(&re, "术语term").is_some());
+    }
+
+    #[test]
+    fn excerpt_centers_window_and_normalizes_spaces() {
+        let text =
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.";
+        let e = excerpt(text, 30, 40);
+        assert!(e.contains("consectetur") || e.contains("dolor"), "{e}");
+        assert!(!e.contains("  "));
+    }
+
+    #[test]
+    fn nonstub_docs_skips_short_and_non_letter_dirs() {
+        let root = unique("nonstub");
+        // a/ 下长文与短文；_x/ 非字母目录
+        write(
+            &root,
+            "zh/a/long.md",
+            "# T\n\nl1\nl2\nl3\nl4\nl5\nl6\nl7\nl8\nl9\nl10\n",
+        );
+        write(&root, "zh/a/short.md", "# T\n\n只有一行\n");
+        write(
+            &root,
+            "zh/_x/skip.md",
+            "# T\n\nl1\nl2\nl3\nl4\nl5\nl6\nl7\nl8\nl9\nl10\n",
+        );
+        let docs = nonstub_docs(&root);
+        assert_eq!(docs, vec!["zh/a/long.md".to_string()]);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn load_en_strips_fences_and_reference_tail() {
+        let root = unique("loaden");
+        write(
+            &root,
+            "en/a/demo.md",
+            "# Demo\n\nA term appears. `code` here.\n\n```\nterm in fence\n```\n\n## References\n\n- term in refs\n",
+        );
+        let doc = root.join("zh/a/demo.md");
+        let text = load_en(&root, &doc);
+        assert!(text.contains("A term appears."));
+        assert!(!text.contains("term in fence"));
+        assert!(!text.contains("term in refs"));
+        // 缺 en 文件 → 空
+        assert!(load_en(&root, &root.join("zh/z/none.md")).is_empty());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_reports_gap_for_untranslated_registered_term() {
+        let root = unique("run");
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| supervenience | — | 随附性 | a/demo | ADR | 2026-12-01 |\n",
+        );
+        write(
+            &root,
+            "zh/a/demo.md",
+            "# 演示\n\n这里完全没有对应的中文译法。\n\n一\n二\n三\n四\n五\n六\n七\n八\n九\n十\n",
+        );
+        write(
+            &root,
+            "en/a/demo.md",
+            "# Demo\n\nThe notion of supervenience is central.\n",
+        );
+        let env = run(&root, &[]);
+        assert_eq!(env.data["docs_checked"], 1);
+        let gaps = env.data["gaps"].as_array().expect("gaps");
+        assert_eq!(gaps.len(), 1);
+        assert_eq!(gaps[0]["term"], "supervenience");
+        // 译文含变体 → 无缺口
+        write(
+            &root,
+            "zh/a/demo.md",
+            "# 演示\n\n随附性是核心。\n\n一\n二\n三\n四\n五\n六\n七\n八\n九\n十\n",
+        );
+        let env = run(&root, &[]);
+        assert!(env.data["gaps"].as_array().expect("gaps").is_empty());
+        // 显式 docs 清单
+        let env = run(&root, &["zh/a/demo.md".to_string()]);
+        assert_eq!(env.data["docs_checked"], 1);
+        fs::remove_dir_all(&root).expect("cleanup");
     }
 }
