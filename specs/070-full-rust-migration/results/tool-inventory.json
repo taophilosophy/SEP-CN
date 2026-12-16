@@ -1,18 +1,18 @@
 {
  "schema": "sep-cn-tool-inventory/1",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 14,
-  "nontest": 11,
+  "total": 0,
+  "nontest": 0,
   "golden": 0,
-  "tests": 3,
-  "deleted": 183,
+  "tests": 0,
+  "deleted": 197,
   "rust": {
-   "ported": 5,
+   "ported": 0,
    "partial": 0,
-   "missing": 4,
-   "retire": 2
+   "missing": 0,
+   "retire": 0
   },
   "batch": {
    "T032": 2,
@@ -32,7 +32,9 @@
    "rust": "retire",
    "deps": [],
    "notes": "Python 包标记，随 Python 退役删除",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/axis_lib.py",
@@ -559,8 +561,10 @@
    "batch": "T037",
    "rust": "retire",
    "deps": [],
-   "notes": "CNKI 通道已禁用，不迁",
-   "state": "tracked"
+   "notes": "CNKI 通道已禁用，不迁；2026-12-17 ADR-0126 冻结退役",
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/common.py",
@@ -570,7 +574,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "Rust std/sha2/serde 已替代主要能力；2026-12-05 A2.1 收口：find_zh_doc／zh_doc_from_lines 挂 A2.5，其余能力覆盖无同名 API",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/compare.py",
@@ -652,7 +658,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "补丁池解析/准入",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "525da5727",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/en_source_audit.py",
@@ -944,7 +952,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "parser.rs 覆盖 parse_entry/archinfo/catalog",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "525da5727",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/patch_pack.py",
@@ -1066,7 +1076,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "登记册解析/折叠；Rust 等价：`termbase::fold`（norm_key_quote／norm_key／fold_nfd／bucket_of，260 例夹具）、`checks::terms::registry_rows`（split_row／is_data_row／parse_registry 投影）、`registry_azsort`（分节与守恒）。未暴露 8 列 nation／years 字段（当前无 Rust 消费方）；2026-12-05 A2.1 收口：仅测试 API 待删（A3.1／A3.2）",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/registry_azsort.py",
@@ -1317,8 +1329,10 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线 token 解密（ctypes DPAPI）；ADR-0113 显式留项：会话过期无法试金石，不新增 DPAPI 依赖，恢复会话后复评",
-   "state": "tracked"
+   "notes": "术语在线 token 解密（ctypes DPAPI）；ADR-0113 显式留项：会话过期无法试金石，不新增 DPAPI 依赖，恢复会话后复评；2026-12-17 ADR-0126 冻结退役",
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/tests/__init__.py",
@@ -1328,7 +1342,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/tests/test_adr0063.py",
@@ -1654,7 +1670,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/tests/test_common.py",
@@ -2305,8 +2323,10 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线浏览器通道；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评",
-   "state": "tracked"
+   "notes": "术语在线浏览器通道；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评；2026-12-17 ADR-0126 冻结退役",
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/tl_crawler.py",
@@ -2318,8 +2338,10 @@
     "cryptography",
     "playwright"
    ],
-   "notes": "术语在线 HTTP 爬虫；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评",
-   "state": "tracked"
+   "notes": "术语在线 HTTP 爬虫；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评；2026-12-17 ADR-0126 冻结退役",
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/tl_jwt_crawl.py",
@@ -2328,8 +2350,10 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线 JWT 直连；ADR-0113 显式留项：会话过期无法试金石；恢复有效会话后以三条查询试金石，通过再迁 HTTP 面",
-   "state": "tracked"
+   "notes": "术语在线 JWT 直连；ADR-0113 显式留项：会话过期无法试金石；恢复有效会话后以三条查询试金石，通过再迁 HTTP 面；2026-12-17 ADR-0126 冻结退役",
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/wipe_history.py",
@@ -2363,7 +2387,9 @@
    "rust": "ported",
    "deps": [],
    "notes": "html → en 镜像生成",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "525da5727",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/tests/contained_io.py",
@@ -2373,7 +2399,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "2026-12-15 A0.0b 台账外补登",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "2442fe7e6",
+   "deleted_date": "2026-12-17"
   },
   {
    "path": "tools/tests/test_check_summary_counts.py",
@@ -2391,7 +2419,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 14,
-  "deleted_entries": 183
+  "tracked": 0,
+  "deleted_entries": 197
  }
 }

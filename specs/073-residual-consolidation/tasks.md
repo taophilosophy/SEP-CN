@@ -32,9 +32,9 @@
 - [x] A1.9 T010a `term-anchor` 门接线（阈值 2.0%；`results/a1-9-report.md`）
 - [x] A1.10 `subjectField` 受控表（36 个二级分区；`tools/data/subject-fields.json`；`results/a1-10-subject-fields.md`）
 - [x] A2.1 T039 共享库四 partial（四库转 ported；仅测试 API 清单；`results/a2-1-report.md`）
-- [ ] A2.2 T031 fetch／fetch_all 残项＋apply-add＋drift `--assembly`（parity 已完成：dry-run／resume 与 drift 全等、apply-add 演练 6/6；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-2-report.md`）
-- [ ] A2.3 T032 entries.json 更新（parity 已完成：全库 1873＋545 全等、--write 免抖动字节相同；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-3-report.md`）
-- [ ] A2.4 T033 辅助链 parity 汇总（parity 已完成：9 ported＋2 retire、三门绿；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-4-report.md`）
+- [x] A2.2 T031 fetch／fetch_all 残项＋apply-add＋drift `--assembly`（parity 已完成：dry-run／resume 与 drift 全等、apply-add 演练 6/6；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-2-report.md`）
+- [x] A2.3 T032 entries.json 更新（parity 已完成：全库 1873＋545 全等、--write 免抖动字节相同；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-3-report.md`）
+- [x] A2.4 T033 辅助链 parity 汇总（parity 已完成：9 ported＋2 retire、三门绿；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-4-report.md`）
 - [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
 - [x] A2.2b 1.1 lint 门：**写 `en/` 命令面＝`apply-add`**（经 `entry_slug` 产主件＋补充件）；重建后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121/0122）——**完成（2026-12-13）**：首增量（2026-12-12）共享 `en_lint` 模块与 `sep check en-lint` 落地、`entry_slug` 内存复检；修 `apply-add` 归一开关与有序列表编号缺陷（归一全库主件全等 917→1195）；补遗（2026-12-12）MD060、跨页／notes 锚点解析、已知缺失基线（`results/a2-lint-supplement-report.md`）；**收口（2026-12-13）**：`apply-add` 挂 `en_gate`（现盘主件＋补充件复检），默认只报告、`--en-lint-gate` 红退 1；e2e 12/12（`bin/a2_2b_e2e.py`）；**口径修正**：`rebuild_catalog` 只写 baseline 两账、summary 其余子命令不写 `en/`（Python 原版文件头即注“不写回 en/_catalog/”），均不属门面；余 113 处 HTML 纯度待 ADR（与 A2.3b 同留项）、`rules/pipeline.json` markdownlint 登记待 ADR
 - [x] A2.3c HTML 纯度 113 处修复（用户 2026-12-13 裁定：弃行内代码，改**反斜杠转义**）——**完成（2026-12-13）**：上游 `&lt;…&gt;` 实体解码后成 CommonMark 标签形态，Zola／pandoc 实测渲染**丢字**；转换器文本层 `unescape` 后对非白名单标签形态两端加 `\`（`\<…\>`），判据与 `en_lint::literal_tag_spans` 同源（转换器所修即判据所判）；Rust＋Python 双改；45 件重生成（写前前置门：归一后仅本次规则＋既有修正）；**html-purity 113→0、真实 markdownlint 全库 0、en_lint 全库 0**；重生成暴露两处回归均在转换器层修复（MD029 列表全 `1.`、MD051 notes 链接转脚注引用）；判据分叉修复三类（MD060 尾管道不计、`\` 计宽、MD049 掩码）；reassemble parity 判据收窄（oracle 不重录）；`cargo test` 499 passed；证据 `results/a2-3c-report.md`、`bin/a2_3c_precheck.py`、`bin/a2_3c_regen.py`
@@ -45,7 +45,7 @@
 
 - [x] A2.6 T035 check_all 26 门编排（`--all` 与 `--list-gates` 逐键相等；26/26 绿；`results/a2-6-report.md`）
 - [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
-- [ ] A2.8 T037 术语在线四件（ADR-0113 留项，不计完成）
+- [x] A2.8 T037 术语在线四件（**经 ADR-0126 冻结退役**：四件＋依赖已删，2026-12-17；非迁移完成）
 - [x] A2.9 T038 mandatory_backfill 迁 `sep task backfill`（幂等＋indent=1 单测；retire 清单归 A3.2；`results/a2-9-report.md`）
 - [ ] A3.0 T068 伞任务：Tier A＋B Python 计数 0＋tools.md 同步
 - [ ] A3.1 T040 测试与 golden 迁 Rust（**补遗口径**：实测 60 件测试＝58 `test_*`＋2 辅助，任务书“77”为旧口径；测试分三批见 A3.1b，golden 53 案例中 31 件 python-oracle 换轨见 A3.1c；迁一件、验一件、删一件；A0.0 同规）
@@ -180,7 +180,7 @@
 | A0.0b 台账与死引用刷新 | 1 | 1 | 0 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
-| A | 43 | 31 | 12 |
+| A | 43 | 35 | 8 |
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -190,7 +190,7 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 59 | 60 |
+| 合计 | 119 | 63 | 56 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
@@ -273,5 +273,7 @@
 > 2026-12-16 rev 48：**A3.5／A3.7／A4.1 完成**——A3.5 活跃文档旧 Python 工具命令全量改写为 `sep` 等价（外部 `rg "python tools/"` 除 ADR 外 0；死引用 77 条已改写＋2 历史注记保留＋1 原误标已改写；证据 `results/a3-5-report.md`）；A3.7 历史 specs 脚本冻结清单 `results/py-history-manifest.tsv`（460＝446 历史＋13 A3.6 活跃＋1 PDF 豁免；生成器 `bin/a3_7_manifest.py --check` 0 差异；`rules/05/tools.md` 写入口径）；A4.1 `cli/{mod,check,fetch,term,catalog,journal,ops}.rs` 域拆分（`lib.rs` 1911→63 行；`cargo test --locked` 1066＋12 集成全绿；clippy／fmt 0；`--help` 15 子命令逐字节同；证据 `results/a4-1-report.md`）。提交后 `sep check --all` 27/27、`sep golden --all` 53/53。计数 A 组 30／43、合计 58／119（余 61）。
 
 > 2026-12-16 rev 49：**A4.2 release 首跑完成**——`v0.1.0` 首触（`49736114182`）因 syft 1.18 不支持 `spdx-json@3.0.1` 按裁定停手不降级；核上游 PR #4269（v1.46.0 起支持，格式标识 `spdx-json@3.0`，tools-golang `v3_0` 输出 SPDX 3.0.1），改 `release.yml` syft v1.57.2＋`spdx-json@3.0`＋jq 3.0.1 校验，重打 `v0.1.0` 后 run `49741454391` 成功：3 附件（sep／sep-core.spdx.json／SHA256SUMS）＋attestation＋release note（rustc／cargo／lock 哈希）；下载复核 sha256 相符、specVersion／@context 3.0.1、ISO/IEC 命中 0。证据 `results/a4-2-report.md`。计数 A 组 31／43、合计 59／119。
+
+> 2026-12-17 rev 50：**A2.3 逐差审计＋全量归一重生成＋转换器链删件；A2.8 ADR-0126 退役**——逐差判定账 5,451 hunk／0 未归类（`results/a2-3-diff-dispositions.tsv`、`results/a2-3-diff-review-report.md`）；修转换器 B1–B5（特殊表宏展开 877→0、数学区反斜杠转义 166→0、裸链误包 71 处、字面美元、哨兵泄漏；提交 `e24b5ce89`）；经用户批准执行 `sep convert all --write --normalize`（1876 ok）；`convert check-all --normalize` **1876/1876＋547/547 全等**；`check --all` 27/27、`golden --all` 53/53（3 例 en 基线快照重录）、cargo 1113 passed；删 yuanwen／parser／en_patch_lib（`525da5727`）与 ADR-0126 退役 11 件（`2442fe7e6`），`tools/*.py`＝0；A2.2／A2.3／A2.4／A2.8 关闭；计数 A 35／43、合计 63／119。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

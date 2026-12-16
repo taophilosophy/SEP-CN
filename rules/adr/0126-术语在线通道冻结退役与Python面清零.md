@@ -13,7 +13,7 @@
 1. **冻结退役**：`termonline_token.py`、`tl_browser_batch.py`、`tl_crawler.py`、`tl_jwt_crawl.py`、`cnki_query.py` 不再作为 `tools/` 在盘工具维护，按 A3.2 退役流程 `git rm`；`tools/tests/test_cnki_query.py`、`tools/tests/contained_io.py`、`tools/tests/__init__.py` 与 `tools/__init__.py` 随最后的 Python 测试一并删除。代码与历史行为保留在 Git 历史，可从对应删除提交回溯；`tool-inventory.json` 逐件标删（删除日期与提交）。
 2. **依赖闭合**：转换器链三件（`yuanwen.py`／`parser.py`／`en_patch_lib.py`）按 A2.3 的 A0.0 复核＋验收结论先行删除；此后 `common.py`、`register_lib.py` 在本仓无 Python 消费者，同批删除，不留空壳共享库。
 3. **口径**：本次为**退役**而非“已迁 Rust”。`cnki_query` 仍记 `retire`；术语在线四件在台账记 `missing→deleted`（退役豁免，原因指向本 ADR）。ADR-0113 的①（留项）与④（不得删）由本 ADR 取代，其余条款（不新增依赖、凭证纪律、复评条件）保留为历史口径；未来如用户提供有效会话并要求重抓，须从 Git 历史取回四件并按 ADR-0113 第 3 条重新做 ≥3 试金石，不得直接复活为在盘工具。
-4. **收口记录**：A2.8 状态记“经 ADR-0126 冻结退役，不计完成”（留项转退役）；A3.2／A3.3／A3.8 以本 ADR 为 `tools/*.py` 清零依据；`rules/05/tools.md` 对应行标删并注本 ADR。
+4. **收口记录**：A2.8 以本 ADR 关闭（冻结退役，非迁移完成）；A3.2／A3.3／A3.8 以本 ADR 为 `tools/*.py` 清零依据；`rules/05/tools.md` 对应行标删并注本 ADR。
 
 ## 后果
 
