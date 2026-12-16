@@ -202,3 +202,84 @@ pub fn run(
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::path::PathBuf;
+
+    fn unique_root(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-fetch-all-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).expect("root");
+        root
+    }
+
+    #[test]
+    fn invalid_config_rejected_before_catalog_read() {
+        let root = unique_root("config");
+        let env = run(&root, None, Some("C"), None, false, true);
+        assert_eq!(env.exit_code, 2);
+        assert!(env.errors.iter().any(|e| e.code == "E_INPUT"), "{:?}", env.errors);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn missing_and_empty_catalog_yield_zero_total() {
+        let root = unique_root("catalog");
+        // 无清单 → 输入错误
+        let env = run(&root, None, Some("B"), None, false, true);
+        assert_eq!(env.exit_code, 2);
+        assert!(env.errors.iter().any(|e| e.code == "E_INPUT"));
+        // 空清单 → 无待处理词条，不启动运行时
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::write(root.join("baseline/catalog.json"), r#"{"items": []}"#).unwrap();
+        let env2 = run(&root, None, Some("A"), None, false, true);
+        assert_eq!(env2.exit_code, crate::EXIT_OK);
+        assert_eq!(env2.data["error"].as_str(), Some("无待处理词条"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn resume_skips_complete_entries_without_network() {
+        let root = unique_root("resume");
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::create_dir_all(root.join("html/x")).unwrap();
+        std::fs::write(root.join("html/x/a.html"), "<html></html>").unwrap();
+        std::fs::write(root.join("baseline/catalog.json"), r#"{"items": [{"slug": "alpha"}]}"#).unwrap();
+        std::fs::write(
+            root.join("baseline/entries.json"),
+            r#"{"entries": [{"slug": "alpha", "files": [{"path": "html/x/a.html"}]}]}"#,
+        )
+        .unwrap();
+        let env = run(&root, None, Some("B"), None, true, true);
+        assert_eq!(env.exit_code, crate::EXIT_OK);
+        assert_eq!(env.data["error"].as_str(), Some("无待处理词条"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn flog_appends_jsonl_and_checkpoint_writes_status() {
+        let root = unique_root("log");
+        std::fs::create_dir_all(root.join("script")).unwrap();
+        flog(&root, &json!({"slug": "alpha", "ok": true}));
+        flog(&root, &json!({"slug": "beta", "ok": false}));
+        let log = std::fs::read_to_string(log_path(&root)).expect("log");
+        assert_eq!(log.lines().count(), 2);
+        assert!(log.lines().next().unwrap().contains("\"alpha\""));
+        checkpoint(&root, 3, 1, 8, 64);
+        let status: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("script/fetch-all-status.json")).expect("status"))
+                .expect("json");
+        assert_eq!(status["done"], 3);
+        assert_eq!(status["failed"], 1);
+        assert_eq!(status["total"], 8);
+        assert_eq!(status["remaining"], 4);
+        assert_eq!(status["config"]["channels"], 64);
+        std::fs::remove_dir_all(&root).ok();
+    }
+}
