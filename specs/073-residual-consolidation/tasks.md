@@ -266,4 +266,6 @@
 
 > 2026-12-16 rev 45：**A3.1 第 31 批（test_common 删件）**——`parser.rs` 新增 5 例、`checks/catalog.rs` 新增 `zh_doc_from_lines` 1 例；删除 `tools/tests/test_common.py`（提交 `be124ba6c`，13 例）。`tools/*.py` 19→18、tests 8→7、台账已删 178→179；Python 单测 147 OK（0 skipped）。
 
+> 2026-12-16 rev 46：**A3.1 第 32 批（test_rust_parity／test_security_hardening 特殊删件）**——前者 32 例由 `sep golden --all` 53/53＋`audit_chain` 既有单测承接，后者测 Python 路径钳制／脱敏助手（随 `a3-1-test-map` 特殊删除）；提交 `763ea67ef`。`tools/*.py` 18→16、tests 7→5、台账已删 179→181；Python 单测 109 OK（0 skipped）。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
