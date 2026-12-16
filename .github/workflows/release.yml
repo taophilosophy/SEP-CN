@@ -31,13 +31,17 @@ jobs:
       - name: 安装 Syft
         uses: anchore/sbom-action/download-syft@dfcb83b97731532d72be422cbc51ee64adb6fd56  # v0.24.4
         with:
-          syft-version: v1.18.0
+          syft-version: v1.57.2
 
       - name: 生成 SPDX 3.0.1 SBOM
         run: |
           syft version
-          syft scan dir:. -o spdx-json@3.0.1 > sep-core.spdx.json
+          # syft ≥ v1.46.0 才支持 SPDX 3（格式版本标识为 spdx-json@3.0），
+          # 其编码器（tools-golang v3_0）输出 SPDX 3.0.1（specVersion 3.0.1）。
+          syft scan dir:. -o spdx-json@3.0 > sep-core.spdx.json
           test -s sep-core.spdx.json
+          jq -e '."@context" | contains("3.0.1")' sep-core.spdx.json >/dev/null
+          jq -e '[."@graph"[] | select(.type == "CreationInfo") | .specVersion] | index("3.0.1") != null' sep-core.spdx.json >/dev/null
 
       - name: 生成 SHA-256 校验和
         run: |
