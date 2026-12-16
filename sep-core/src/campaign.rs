@@ -488,6 +488,7 @@ pub fn run(root: &Path, command: CampaignCommand) -> Envelope {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::fs;
 
     #[test]
     fn batch_of_letters_digits_other() {
@@ -501,5 +502,180 @@ mod tests {
         assert_eq!(parse_iso_seconds("1970-01-01T00:00:00Z"), Some(0));
         assert_eq!(parse_iso_seconds("2026-11-29T12:00:00Z"), Some(1_795_953_600));
         assert_eq!(parse_iso_seconds("bogus"), None);
+        assert_eq!(parse_iso_seconds("1970-01-01T00:00:00+00:00"), Some(0));
+    }
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = SystemTime::now().duration_since(UNIX_EPOCH).expect("clock").as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-camp-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(p, content).expect("write");
+    }
+
+    fn fixture(tag: &str) -> std::path::PathBuf {
+        let root = unique(tag);
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "# Table of contents\n\n* [Alpha 阿尔法](a/alpha.md)\n* [别名词条](b/beta.md) — see a/alpha.md\n* [Beta 贝塔](b/beta.md)\n",
+        );
+        write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [{"slug": "alpha"}, {"slug": "beta"}]}).to_string(),
+        );
+        write(&root, "en/a/alpha.md", "# Alpha\n");
+        write(&root, "tasks/a/alpha.json", &json!({"state": "done"}).to_string());
+        root
+    }
+
+    #[test]
+    fn summary_entries_skips_aliases_and_strips_slug() {
+        let root = fixture("entries");
+        let e = summary_entries(&root).expect("entries");
+        assert_eq!(e.len(), 2, "{e:?}");
+        assert_eq!(e[0], ("alpha".to_string(), "Alpha 阿尔法".to_string()));
+        assert_eq!(e[1].0, "beta");
+        // 缺 SUMMARY → 错误
+        fs::remove_file(root.join("zh/SUMMARY.md")).expect("rm");
+        assert!(summary_entries(&root).is_err());
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn init_status_claim_release_advance_slugs() {
+        let root = fixture("flow");
+        let env = run(&root, CampaignCommand::Init);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["added"], 27);
+        // 幂等：再跑 added=0
+        let env = run(&root, CampaignCommand::Init);
+        assert_eq!(env.data["added"], 0);
+        // Status
+        let env = run(&root, CampaignCommand::Status { batch: None });
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["total"], 2);
+        assert_eq!(env.data["done"], 1);
+        let rows = env.data["rows"].as_array().expect("rows");
+        let a = rows.iter().find(|r| r["batch"] == "a").expect("a row");
+        assert_eq!(a["total"], 1);
+        assert_eq!(a["baseline"], 1);
+        assert_eq!(a["yuanwen"], 1);
+        assert_eq!(a["done"], 1);
+        // Status 指定批次
+        let env = run(
+            &root,
+            CampaignCommand::Status {
+                batch: Some("b".to_string()),
+            },
+        );
+        assert_eq!(env.data["batches"], 1);
+        assert_eq!(env.data["total"], 1);
+        // Claim / 抢占
+        let env = run(
+            &root,
+            CampaignCommand::Claim {
+                batch: "a".to_string(),
+                session: Some("sess-1".to_string()),
+                force: false,
+            },
+        );
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["session"], "sess-1");
+        let again = run(
+            &root,
+            CampaignCommand::Claim {
+                batch: "a".to_string(),
+                session: Some("sess-2".to_string()),
+                force: false,
+            },
+        );
+        assert_eq!(again.exit_code, EXIT_VIOLATION);
+        let forced = run(
+            &root,
+            CampaignCommand::Claim {
+                batch: "a".to_string(),
+                session: Some("sess-2".to_string()),
+                force: true,
+            },
+        );
+        assert_eq!(forced.exit_code, EXIT_OK);
+        // 非法批次
+        let bad = run(
+            &root,
+            CampaignCommand::Claim {
+                batch: "ab".to_string(),
+                session: None,
+                force: false,
+            },
+        );
+        assert_eq!(bad.exit_code, 2);
+        // Release
+        let env = run(&root, CampaignCommand::Release { batch: "a".to_string() });
+        assert_eq!(env.exit_code, EXIT_OK);
+        let err = run(&root, CampaignCommand::Release { batch: "a".to_string() });
+        assert_eq!(err.exit_code, EXIT_VIOLATION);
+        // Advance 只进不退
+        let env = run(
+            &root,
+            CampaignCommand::Advance {
+                batch: "a".to_string(),
+                phase: "fetch".to_string(),
+                note: Some("n1".to_string()),
+            },
+        );
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["note"], "n1");
+        let back = run(
+            &root,
+            CampaignCommand::Advance {
+                batch: "a".to_string(),
+                phase: "pending".to_string(),
+                note: None,
+            },
+        );
+        assert_eq!(back.exit_code, EXIT_VIOLATION);
+        let bad = run(
+            &root,
+            CampaignCommand::Advance {
+                batch: "a".to_string(),
+                phase: "bogus".to_string(),
+                note: None,
+            },
+        );
+        assert_eq!(bad.exit_code, 2);
+        // Slugs
+        let env = run(&root, CampaignCommand::Slugs { batch: "b".to_string() });
+        assert_eq!(env.data["slugs"], json!(["beta"]));
+        let bad = run(
+            &root,
+            CampaignCommand::Slugs {
+                batch: "zz".to_string(),
+            },
+        );
+        assert_eq!(bad.exit_code, 2);
+        // Next：跳过已完成／已认领
+        let env = run(&root, CampaignCommand::Next { phase: None });
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_ne!(env.data["batch"], "a");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn status_and_next_require_inputs() {
+        let root = unique("missing");
+        let env = run(&root, CampaignCommand::Status { batch: None });
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = run(&root, CampaignCommand::Next { phase: None });
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
     }
 }
